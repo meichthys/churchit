@@ -13,7 +13,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] A change to a screen that a manual picture shows takes that picture again with `uv run docs/screenshots.py <picture>`, cropped to the part that the text talks about. The pre-commit hook and the `manual-pictures` check name these pictures (`test_manual_hygiene`).
 - [ ] A manual, field description or README line that names an AI feature says that it needs AI turned on ([Documentation obligations](../../../AGENTS.md#documentation-obligations)).
 - [ ] A new user-facing feature is in the README feature list.
-- [ ] User-facing text is in `_()` or `__()`.
+- [ ] User-facing text is in `_()` or `__()` as one whole sentence with numbered placeholders, never an f-string or joined fragments. A label that a constant holds is marked with `N_()` ([Translations](../../../AGENTS.md#translations)).
 - [ ] A full date in a page, email, notification, print or stored title uses the long form `LONG_DATE_FORMAT` ("EEEE, MMMM d, yyyy"), and a stored title uses `churchit.utils.get_dated_title`. Only a tight space (portal list, table column, Kanban card, name tag) uses the System Settings format ([House style](../../../AGENTS.md#house-style)).
 - [ ] A message about a fund goes through `fund.show_fund_change` or `fund.warn_of_negative_balance`, and an amount in it through `fund.format_amount`, never a written '$' or a raw float ([Giving and the fund ledger](../../../AGENTS.md#giving-and-the-fund-ledger)).
 - [ ] A currency comes from `giving_settings.get_currency()`, and a shipped number card or chart leaves `currency` empty ([Giving and the fund ledger](../../../AGENTS.md#giving-and-the-fund-ledger)).
