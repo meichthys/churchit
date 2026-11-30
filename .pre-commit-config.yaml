@@ -77,6 +77,10 @@ repos:
       - id: eslint
         types_or: [javascript]
         args: ['--quiet']
+        additional_dependencies:
+          - eslint@10.16.0
+          - '@eslint/js@10.0.1'
+          - globals@17.14.0
         # Ignore any files that might contain jinja / bundles. Frappe renders web
         # form scripts through Jinja, so list any that use it here.
         exclude: |
