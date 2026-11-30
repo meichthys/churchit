@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-11-15 05:40:15.427908",
+ "modified": "2026-11-30 15:30:00",
  "modified_by": "Administrator",
  "module": "Church Operations",
  "name": "Room Booking",
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "A clash with another booking of the same room refuses to save, so the diary cannot double-book itself. When the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>",
+   "description": "A booking that clashes with another booking of the same room does not save, unless both bookings have Can Share Room ticked or you tick Request Anyway. When the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>",
    "fieldname": "room",
    "fieldtype": "Link",
    "has_next_condition": 1,
