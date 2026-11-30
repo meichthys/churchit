@@ -52,7 +52,7 @@ Each internet address can send the form at most 10 times a minute. On a busy Sun
 
 For a paper card, add a photo of it and type the card from the photo:
 
-1. Open **Connection Card Photos** (Card Photos in the sidebar) and click **Add**. You need the Church People Editor or Church Manager role.
+1. Open **Card Photos** (in the Visitors & Follow-up folder) and click **Add**. You need the Church People Editor or Church Manager role.
 2. Attach one clear photo of one card, taken from above, and save. The photo is a private file.
 3. Click **Copy by Hand**. A new Connection Card opens with the photo at the top. Type what the card shows and save. The photo then shows Imported, and the follow-up starts as for any card.
 
