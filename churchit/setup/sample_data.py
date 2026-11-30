@@ -68,6 +68,7 @@ _DELETE_STEPS = [
 	(False, "Song", {}),
 	(False, "Prayer", {}),
 	(True, "Fund Transfer", {}),
+	(False, "Ministry Team Position", {}),
 	(False, "Ministry", {"ministry_name": ["!=", "General"]}),
 	(False, "Group Join Request", {}),
 	(False, "Group", {}),
@@ -183,6 +184,14 @@ def get_status() -> dict:
 
 def create_sample_data():
 	"""Create all sample data in dependency order."""
+	frappe.flags.in_sample_setup = True
+	try:
+		_create_sample_data()
+	finally:
+		frappe.flags.in_sample_setup = False
+
+
+def _create_sample_data():
 	get_root_church()
 
 	position_refs = _create_positions()
@@ -207,10 +216,12 @@ def create_sample_data():
 	group_roles = _get_group_role_refs()
 
 	_create_collections(people, funds)
+	_create_demo_giving_history(people, funds)
 	_create_expenses(expense_types)
 	_set_sample_fund_goal(funds)
 	_create_budget(expense_types)
 	_create_pledges(people, funds)
+	_create_demo_giving_statement(people)
 	_create_form(people)
 
 	_create_prayer_requests(people)
@@ -226,6 +237,7 @@ def create_sample_data():
 	_create_function_sign_ups(people, sign_up_items)
 	_create_paid_sign_ups(people)
 	_create_function_check_ins(people)
+	_create_past_sunday_attendance(people)
 	_create_meeting_minutes(people)
 	_create_bulletin()
 	_set_live_stream()
@@ -243,6 +255,7 @@ def create_sample_data():
 	_create_group_join_request(people, groups)
 
 	_create_ministries(groups)
+	_create_ministry_team_positions(people)
 
 	_create_fund_transfers(funds)
 
@@ -274,6 +287,14 @@ def create_sample_data():
 
 def delete_sample_data():
 	"""Execute all deletion steps"""
+	frappe.flags.in_sample_setup = True
+	try:
+		_delete_sample_data()
+	finally:
+		frappe.flags.in_sample_setup = False
+
+
+def _delete_sample_data():
 	get_root_church()
 
 	# The doctypes this delete empties. Their history goes first: deleting a record unlinks the old
@@ -795,6 +816,21 @@ def _build_people():
 			[],
 			"Peanuts",
 		),
+		(
+			# Links to demo@demo.com, so the demo login lands in a working portal.
+			"Demo",
+			"User",
+			"Unknown",
+			1,
+			"2000-01-01",
+			1,
+			"1999-12-25",
+			"1985-01-15",
+			"+1 202-555-0999",
+			"demo@demo.com",
+			[],
+			None,
+		),
 	]
 
 
@@ -902,13 +938,18 @@ def _create_people(position_refs):
 
 _CHURCH_MANAGER_EMAIL = "mary.johnson@example.com"
 _CHURCH_MEMBER_EMAIL = "james.wilson@example.com"
+_DEMO_EMAIL = "demo@demo.com"
+# Matthew 10:8b, the verse behind the project's "freely give" licence, is what
+# the README and the shields.io badge advertise as the demo login password.
+_DEMO_PASSWORD = "Matthew10:8b"
 
-# Demo logins: (email, person, role profile). Each password is set to the account's
-# own email address on every run, so the credentials are self-evident when
-# demonstrating the app and survive whatever else touched the account.
-# Mary manages everything; the next four each hold one staff role profile, so each
-# desk role can be tried as its own login. James is a rank-and-file member and lands
-# in the portal, which is the only way to see the member experience.
+# Demo logins: (email, person, role profile). Each password is set on every run,
+# so the credentials are self-evident when demonstrating the app and survive
+# whatever else touched the account. Mary manages everything; the next four
+# each hold one staff role profile, so each desk role can be tried as its own
+# login. James and Demo User each land in the portal, so the member experience
+# works for both the James Wilson login and the generic demo@demo.com login
+# that the README advertises.
 _SAMPLE_USERS = (
 	(_CHURCH_MANAGER_EMAIL, "Mary Johnson", "Church Manager"),
 	("sarah.wilson@example.com", "Sarah Wilson", "Church Office"),
@@ -916,6 +957,7 @@ _SAMPLE_USERS = (
 	("david.thompson@example.com", "David Thompson", "Church Care Team"),
 	("lisa.thompson@example.com", "Lisa Thompson", "Church Check-In Volunteer"),
 	(_CHURCH_MEMBER_EMAIL, "James Wilson", "Church User"),
+	(_DEMO_EMAIL, "Demo User", "Church User"),
 )
 
 
@@ -942,8 +984,9 @@ def _create_sample_users(people):
 		# Asserted on every run, not just when the User is new: the accounts outlive
 		# a delete/recreate of the sample people, which would otherwise leave the
 		# login with no Person and no portal data behind it, and the password must
-		# always be the email address.
-		frappe.utils.password.update_password(email, email)
+		# always match the README. The demo login uses Matthew 10:8b, every other
+		# login uses its own email address, so the credentials are self-evident.
+		frappe.utils.password.update_password(email, _DEMO_PASSWORD if email == _DEMO_EMAIL else email)
 		person_name = people.get(person)
 		if person_name:
 			frappe.db.set_value("Person", person_name, "user", email)
@@ -1537,6 +1580,59 @@ def _create_collections(people, funds):
 			doc.submit()
 
 
+def _create_demo_giving_history(people, funds):
+	"""Submitted 2025 Collections giving Demo User a year of $25 gifts, so the demo login has a Giving Statement.
+
+	Four dates across 2025 keep each quarter represented without flooding the sample collection list.
+	"""
+	demo = people.get("Demo User")
+	if not demo:
+		return
+	check = _resolve_link("Payment Type", "type", "Check")
+	for month, day in ((3, 9), (6, 8), (9, 14), (12, 14)):
+		date = f"2025-{month:02d}-{day:02d} 10:30:00"
+		if frappe.db.exists("Collection", {"date": date}):
+			continue
+		doc = frappe.get_doc(
+			{
+				"doctype": "Collection",
+				"date": date,
+				"notes": "Sunday offering.",
+				"expected_total": 25,
+				"donations": [
+					{
+						"amount": 25,
+						"payment_type": check,
+						"fund": funds["General"],
+						"person": demo,
+						"check_number": f"7{month:02d}{day:02d}",
+					}
+				],
+			}
+		)
+		doc.insert(ignore_permissions=True)
+		doc.submit()
+
+
+def _create_demo_giving_statement(people):
+	"""A 2025 Giving Statement for Demo User. The statement rebuilds its own lines from the submitted collections."""
+	demo = people.get("Demo User")
+	if not demo:
+		return
+	if frappe.db.exists(
+		"Giving Statement", {"person": demo, "from_date": "2025-01-01", "to_date": "2025-12-31"}
+	):
+		return
+	frappe.get_doc(
+		{
+			"doctype": "Giving Statement",
+			"person": demo,
+			"from_date": "2025-01-01",
+			"to_date": "2025-12-31",
+		}
+	).insert(ignore_permissions=True)
+
+
 # ---------------------------------------------------------------------------
 # Expenses (submittable, saved as Draft)
 # ---------------------------------------------------------------------------
@@ -1659,6 +1755,7 @@ def _create_pledges(people, funds):
 		("Robert Johnson", 1200, "Yearly"),
 		("James Wilson", 500, "One Time"),
 		("David Thompson", 50, "Monthly"),
+		("Demo User", 25, "Weekly"),
 	):
 		_insert_if_missing(
 			"Pledge",
@@ -1766,6 +1863,16 @@ def _create_prayer_requests(people):
 			"request": "Requesting prayer for upcoming medical tests next week. The doctors want to rule out some concerns, so I'm trusting God for clear results and wisdom for my medical team. Thank you for standing with us in prayer.",
 			"end_date": _near_date(3),
 		},
+		{
+			# The demo portal login shows this request on its My Prayer Requests page.
+			"title": "Wisdom at Work",
+			"status": _status["Being Prayed For"],
+			"type": _type["Unspoken"],
+			"requestor": people["Demo User"],
+			"request": "Asking for wisdom and patience as I take on new responsibilities at work this month.",
+			"visibility": "Whole Church",
+			"owner": _DEMO_EMAIL,
+		},
 	]
 	for req in requests:
 		existing = frappe.db.exists(
@@ -1777,8 +1884,13 @@ def _create_prayer_requests(people):
 		)
 		if existing:
 			continue
+		owner = req.pop("owner", None)
 		with _as_quiet_import():
-			frappe.new_doc("Prayer Request").update(req).insert(ignore_permissions=True)
+			doc = frappe.new_doc("Prayer Request").update(req)
+			doc.insert(ignore_permissions=True)
+		if owner and frappe.db.exists("User", owner):
+			# The portal's My Prayer Requests page filters by owner, not by requestor.
+			doc.db_set("owner", owner, update_modified=False)
 
 
 # ---------------------------------------------------------------------------
@@ -2396,6 +2508,7 @@ def _create_function_check_ins(people):
 		"Mary Johnson",
 		"David Thompson",
 		"Martha Evans",
+		"Demo User",
 	]
 	for key in check_in_people:
 		person = people.get(key)
@@ -2416,21 +2529,52 @@ def _create_function_check_ins(people):
 			).insert(ignore_permissions=True)
 
 
+def _create_past_sunday_attendance(people):
+	"""Two past Sunday Worship services, each with regulars and Demo User in the attendance table.
+
+	Gives the member portal's Attendance page real history to show for the demo login.
+	"""
+	function_type = _resolve_link("Function Type", "type", "Sunday Morning Service")
+	if not function_type:
+		return
+	confirmed = frappe.db.get_value("Function Attendance Type", {"type": "Confirmed"}, "name")
+	if not confirmed:
+		return
+	attenders = [
+		people.get(key)
+		for key in ("Demo User", "James Wilson", "Sarah Wilson", "Robert Johnson", "Mary Johnson")
+	]
+	attenders = [p for p in attenders if p]
+	for days_ago in (7, 14):
+		start_date = _near_date(-days_ago)
+		if frappe.db.exists("Function", {"function_name": "Sunday Worship", "start_date": start_date}):
+			continue
+		doc = frappe.get_doc(
+			{
+				"doctype": "Function",
+				"function_name": "Sunday Worship",
+				"type": function_type,
+				"start_date": start_date,
+				"start_time": "10:00:00",
+				"end_time": "11:30:00",
+				"description": "Sunday morning worship service with sermon, hymns, and fellowship.",
+				"allow_sign_ups": 0,
+				"attendance": [{"person": p, "attendance_type": confirmed} for p in attenders],
+			}
+		)
+		doc.insert(ignore_permissions=True)
+
+
 # ---------------------------------------------------------------------------
 # Bible Memory
 # ---------------------------------------------------------------------------
 
 
 def _create_bible_memory_items():
-	"""Create sample Bible Memory Items + Memory Sessions for the sample
-	Church Manager user (Mary Johnson). Skipped if the user is missing.
+	"""Create sample Bible Memory Items + Memory Sessions for the Church Manager and the demo login.
 
 	References are written as they are stored, so a second run finds them."""
-	user = _CHURCH_MANAGER_EMAIL
-	if not frappe.db.exists("User", user):
-		return
-
-	specs = [
+	manager_specs = [
 		{
 			"reference": "John 3:16",
 			"translation": "KJV",
@@ -2464,7 +2608,7 @@ def _create_bible_memory_items():
 			"progress": 25,
 			"memorized": 0,
 			"times_memorized": 0,
-			"assigned_by": user,
+			"assigned_by": _CHURCH_MANAGER_EMAIL,
 			"sessions": [
 				{"mode": "Blur", "mistakes": 0, "progress_delta": 5, "day_offset": -4},
 			],
@@ -2478,7 +2622,27 @@ def _create_bible_memory_items():
 			"sessions": [],
 		},
 	]
+	demo_specs = [
+		{
+			"reference": "Matthew 10:8",
+			"translation": "BSB",
+			"progress": 40,
+			"memorized": 0,
+			"times_memorized": 0,
+			"sessions": [
+				{"mode": "Type", "mistakes": 2, "progress_delta": 20, "day_offset": -5},
+				{"mode": "Blur", "mistakes": 0, "progress_delta": 20, "day_offset": -2},
+			],
+		},
+	]
+	for user, specs in ((_CHURCH_MANAGER_EMAIL, manager_specs), (_DEMO_EMAIL, demo_specs)):
+		_insert_bible_memory_for(user, specs)
 
+
+def _insert_bible_memory_for(user, specs):
+	"""Insert the Bible Memory Items and Memory Sessions of *specs* under *user*. Skipped if the user is missing."""
+	if not frappe.db.exists("User", user):
+		return
 	for spec in specs:
 		passage = {"bible_reference": spec["reference"], "translation": spec["translation"]}
 		if not frappe.db.exists("Bible Translation", spec["translation"]):
@@ -2756,6 +2920,7 @@ def _create_groups(people, group_roles):
 				{"person": people["Robert Johnson"], "group_role": group_roles["Leader"]},
 				{"person": people["David Thompson"], "group_role": group_roles["Member"]},
 				{"person": people["Michael Grant"], "group_role": group_roles["Member"]},
+				{"person": people["Demo User"], "group_role": group_roles["Member"]},
 			],
 		},
 		{
@@ -2861,6 +3026,22 @@ def _create_ministries(groups):
 	for ministry in ministries:
 		name = _insert_if_missing("Ministry", {"ministry_name": ministry["ministry_name"]}, **ministry)
 		_backdate("Ministry", name, ministry["start_date"])
+
+
+def _create_ministry_team_positions(people):
+	"""One Worship Ministry position with Demo User on it, so the Serving page shows a team role."""
+	ministry = frappe.db.get_value("Ministry", {"ministry_name": "Worship Ministry"}, "name")
+	demo = people.get("Demo User")
+	if not ministry or not demo:
+		return
+	_insert_if_missing(
+		"Ministry Team Position",
+		{"position_name": "Sound Desk", "ministry": ministry},
+		position_name="Sound Desk",
+		ministry=ministry,
+		description="Runs the sound board during Sunday services.",
+		people=[{"person": demo, "max_times_per_month": 2}],
+	)
 
 
 # ---------------------------------------------------------------------------
