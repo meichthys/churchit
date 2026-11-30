@@ -36,7 +36,7 @@ Giving statements are tax receipts, so they show only gifts to funds that have *
 
 The fund reports are in the **Fund Activity** folder: Fund Balances, Fund Transactions, Transactions by Date, Fund Goals (the funds with a goal, with what is left to raise) and the **Fund Goals Dashboard**, which shows the balance of each fund and the progress toward each goal.
 
-The **Income Statement**, in the Accounting folder, shows the income, the expenses and the net of each fund, for the last 12 months at first. The transaction reports name the record behind each row: a Collection, an Expense or a Fund Transfer.
+The **Income Statement**, in the Accounting folder, shows the income, the expenses and the net of each fund, from January 1 to today at first. The transaction reports name the record behind each row: a Collection, an Expense or a Fund Transfer.
 
 ## Funds with more than one church
 

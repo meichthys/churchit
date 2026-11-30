@@ -205,7 +205,7 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 
 ### Operations
 - Task tracking with document references, assignees, a Tasks Board by status and a reminder to them the day before a task is due
-- Work orders for assets and rooms, with priority and requester, and an Open Work Orders report
+- Work orders for assets and rooms, with priority and requester, and an Open Church Work Orders report
 - Equipment loans: check equipment out and in on its booking, and an Assets on Loan report that shows late returns first
 - Asset tracking (location, details, status)
 - Room booking with approvers for each room, blocked times, and conflicts that an approver resolves by keeping one booking or sharing the room
@@ -494,7 +494,7 @@ bench export-fixtures --app churchit
 
 ### After-install data: user-owned starter data (applied once, on new installs only)
 
-We use `patches/after_install/` for shipping default documents. Users can modify or delete them freely and they will not be recreated on migration or upgrade. Examples: default funds, event types, Bible translations, web pages, etc.
+We use `patches/after_install/` for shipping default documents. Users can modify or delete them freely and they will not be recreated on migration or upgrade. Examples: function types, Bible translations, web pages, etc.
 
 This data is loaded by the `after_install` hook (`churchit.patches.after_install.execute`) which runs only when the app is first installed on a new site. Existing sites are not affected.
 

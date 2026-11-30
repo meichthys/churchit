@@ -10,6 +10,7 @@ These notifications are on when Churchit is installed. A System Manager can chan
 - **New Prayer Request for the Prayer Team**, **Approved Prayer Request for the Prayer Team** and **New Private Prayer Request** (see the [Prayers manual](../prayers/README.md)).
 - **New Care Request**, **New Alms Request** and **Alms Request Approved** (see the People and Finances manuals).
 - **Church Task Due** and **Room Booking Decided** (see the [Operations manual](../operations/README.md)).
+- **Position Aged Out**: emails the Church Managers when a position ends because its holder grew older than its Maximum Age (see [Roles in the church](../people/person.md#roles-in-the-church)).
 
 The reminders for overdue follow-up cards, overdue care requests and planned visits are turned on and off in **People Settings**, under Reminders. A System Manager can change their text in Notifications, but not turn them on or off there.
 
