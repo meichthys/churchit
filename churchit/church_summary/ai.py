@@ -15,7 +15,7 @@ from datetime import date, timedelta
 from urllib.parse import urlencode
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.desk.doctype.notification_type.notification_type import seed_type_into_settings
 from frappe.permissions import SYSTEM_USER_ROLE
 from frappe.utils import cint, escape_html, get_url_to_form, get_url_to_list, getdate, today
@@ -33,7 +33,7 @@ from churchit.church_prayers.prayer_access import PRAYER_REQUEST, PRIVATE
 # The records whose to-dos ask the caller to follow someone up.
 FOLLOW_UP_DOCTYPES = (CARD, "Care Request")
 
-WEEKLY_NOTE = "Weekly AI note"
+WEEKLY_NOTE = N_("Weekly AI note")
 # A user default that only its user sets (set_weekly_note); it survives a cache clear.
 NOTE_KEY = "churchit_weekly_ai_note"
 NOTE_JOB = "churchit.church_summary.ai.run_weekly_note"

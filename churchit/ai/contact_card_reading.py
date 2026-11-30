@@ -15,7 +15,7 @@ import json
 from datetime import date
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.core.doctype.access_log.access_log import make_access_log
 from frappe.model.document import Document
 from frappe.permissions import SYSTEM_USER_ROLE
@@ -37,7 +37,7 @@ from churchit.church_people.contact_cards import (
 )
 from churchit.church_people.imports.record import ADDRESS_COLUMNS
 
-FEATURE = "Contact card reading"
+FEATURE = N_("Contact card reading")
 CHECK = "churchit.ai.contact_card_reading.check_card"
 # The details of a card that the prompt holds, as the card printed them; never the emergency contact.
 CARD_PARTS = ("emails", "phones", "addresses", "birthday", "anniversary")

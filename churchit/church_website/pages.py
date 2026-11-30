@@ -6,7 +6,7 @@
 from urllib.parse import urlencode, urlsplit
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.utils import cint, get_url
 from frappe.website.page_renderers.base_renderer import BaseRenderer
 from frappe.website.page_renderers.not_found_page import NotFoundPage
@@ -29,49 +29,50 @@ FILE_ROUTES = frozenset(
 	{"manifest.json", "podcast.xml", "robots.txt", "sitemap.xml", "sw.js", "website_script.js"}
 )
 
-# route: (label, the Church Features field whose module owns the page, or None)
+# route: (label, the Church Features field whose module owns the page, or None). N_ marks a label for
+# translation and keeps it as it is: Church Features stores it, and pwa.py translates it where it shows.
 SHIPPED_PAGES: dict[str, tuple[str, str | None]] = {
-	"about": ("About", None),
-	"contact": ("Contact", None),
-	"beliefs": ("Beliefs", None),
-	"locations": ("Locations", None),
-	"form": ("Forms", None),
-	"live": ("Watch Live", None),
-	"directory": ("Member Directory", "enable_people"),
-	"household": ("My Household", "enable_people"),
-	"find-a-group": ("Find a Group", "enable_people"),
-	"group-leader": ("Lead a Group", "enable_people"),
-	"groups": ("Groups", "enable_people"),
-	"group-files": ("Group Files", "enable_people"),
-	"personal-details": ("Personal Details", "enable_people"),
-	"update-your-details": ("Update Your Details", "enable_people"),
-	"connection-card": ("Connection Card", "enable_people"),
-	"care-request": ("Care Request", "enable_people"),
-	"ministries": ("Ministries", "enable_ministries"),
-	"calendar": ("Calendar", "enable_ministries"),
-	"register": ("Register", "enable_ministries"),
-	"function-sign-up": ("Function Sign-Up", "enable_ministries"),
-	"attendance": ("Attendance", "enable_ministries"),
-	"check-in-kiosk": ("Check In", "enable_ministries"),
-	"ministry-team": ("Ministry Team", "enable_ministries"),
-	"ministry-team-response": ("Ministry Team Request", "enable_ministries"),
-	"prayer-request": ("Prayer Request", "enable_prayers"),
-	"prayer-request-anonymous": ("Prayer Request (Anonymous)", "enable_prayers"),
-	"community-prayer-requests": ("Community Prayer Requests", "enable_prayers"),
-	"sermons": ("Sermons", "enable_study"),
-	"sermon": ("Sermon", "enable_study"),
-	"podcast.xml": ("Podcast", "enable_study"),
-	"sermon_presentation": ("Sermon Presentation", "enable_study"),
-	"bible": ("Bible", "enable_study"),
-	"memorize": ("Bible Memory", "enable_study"),
-	"bulletins": ("Bulletins", "enable_communications"),
-	"announcements": ("Announcements", "enable_communications"),
-	"missions": ("Missions", "enable_missions"),
-	"room-request": ("Book a Room", "enable_operations"),
-	"give": ("Give", "enable_finances"),
-	"statements": ("Giving Statements", "enable_finances"),
-	"pledge": ("Pledge", "enable_finances"),
-	"alms-request": ("Alms Request", "enable_finances"),
+	"about": (N_("About"), None),
+	"contact": (N_("Contact"), None),
+	"beliefs": (N_("Beliefs"), None),
+	"locations": (N_("Locations"), None),
+	"form": (N_("Forms"), None),
+	"live": (N_("Watch Live"), None),
+	"directory": (N_("Member Directory"), "enable_people"),
+	"household": (N_("My Household"), "enable_people"),
+	"find-a-group": (N_("Find a Group"), "enable_people"),
+	"group-leader": (N_("Lead a Group"), "enable_people"),
+	"groups": (N_("Groups"), "enable_people"),
+	"group-files": (N_("Group Files"), "enable_people"),
+	"personal-details": (N_("Personal Details"), "enable_people"),
+	"update-your-details": (N_("Update Your Details"), "enable_people"),
+	"connection-card": (N_("Connection Card"), "enable_people"),
+	"care-request": (N_("Care Request"), "enable_people"),
+	"ministries": (N_("Ministries"), "enable_ministries"),
+	"calendar": (N_("Calendar"), "enable_ministries"),
+	"register": (N_("Register"), "enable_ministries"),
+	"function-sign-up": (N_("Function Sign-Up"), "enable_ministries"),
+	"attendance": (N_("Attendance"), "enable_ministries"),
+	"check-in-kiosk": (N_("Check In"), "enable_ministries"),
+	"ministry-team": (N_("Ministry Team"), "enable_ministries"),
+	"ministry-team-response": (N_("Ministry Team Request"), "enable_ministries"),
+	"prayer-request": (N_("Prayer Request"), "enable_prayers"),
+	"prayer-request-anonymous": (N_("Prayer Request (Anonymous)"), "enable_prayers"),
+	"community-prayer-requests": (N_("Community Prayer Requests"), "enable_prayers"),
+	"sermons": (N_("Sermons"), "enable_study"),
+	"sermon": (N_("Sermon"), "enable_study"),
+	"podcast.xml": (N_("Podcast"), "enable_study"),
+	"sermon_presentation": (N_("Sermon Presentation"), "enable_study"),
+	"bible": (N_("Bible"), "enable_study"),
+	"memorize": (N_("Bible Memory"), "enable_study"),
+	"bulletins": (N_("Bulletins"), "enable_communications"),
+	"announcements": (N_("Announcements"), "enable_communications"),
+	"missions": (N_("Missions"), "enable_missions"),
+	"room-request": (N_("Book a Room"), "enable_operations"),
+	"give": (N_("Give"), "enable_finances"),
+	"statements": (N_("Giving Statements"), "enable_finances"),
+	"pledge": (N_("Pledge"), "enable_finances"),
+	"alms-request": (N_("Alms Request"), "enable_finances"),
 }
 # The pages that tell a visitor about the church. With the public website off they are off for members
 # too, with every published Web Page that is not members-only.

@@ -95,14 +95,16 @@ frappe.pages["sample-data"].on_page_show = function (wrapper) {
 					fieldtype: "HTML",
 					options: `
 						<div style="color: var(--ink-red-7); margin-bottom: 12px;">
-							<p style="margin-bottom: 8px;"><strong>🛑 This cannot be undone.</strong></p>
-							<p style="margin-bottom: 8px;">This will permanently delete <strong>ALL</strong> records in:</p>
-							<p style="margin-bottom: 8px;">
-								Persons, Families, Groups, Missionaries, Prayer Requests, Functions,
-								Question Sets, Collections, Pledges, Expenses, Funds, Sermon Handouts,
-								Bible Memory <em>…and more.</em>
-							</p>
-							<p style="margin-bottom: 0;">Any data you created after installation will <strong>also be deleted</strong>.</p>
+							<p style="margin-bottom: 8px;"><strong>🛑 ${__("This cannot be undone.")}</strong></p>
+							<p style="margin-bottom: 8px;">${__(
+								"This will permanently delete <strong>ALL</strong> records in:",
+							)}</p>
+							<p style="margin-bottom: 8px;">${__(
+								"Persons, Families, Groups, Missionaries, Prayer Requests, Functions, Question Sets, Collections, Pledges, Expenses, Funds, Sermon Handouts, Bible Memory <em>…and more.</em>",
+							)}</p>
+							<p style="margin-bottom: 0;">${__(
+								"Any data you created after installation will <strong>also be deleted</strong>.",
+							)}</p>
 						</div>
 					`,
 				},

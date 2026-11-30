@@ -382,11 +382,13 @@
 
 	function render_draft(result) {
 		const lines = result.questions
-			? result.questions.map(
-					(row) =>
-						`${row.label} (${__(row.question_type)}${
-							row.is_required ? ", " + __("required") : ""
-						})`,
+			? result.questions.map((row) =>
+					row.is_required
+						? __("{0} ({1}, required)", [
+								row.label,
+								__(row.question_type),
+							])
+						: __("{0} ({1})", [row.label, __(row.question_type)]),
 				)
 			: result.steps;
 		const items = lines.map((line) => `<li>${escape(line)}</li>`).join("");

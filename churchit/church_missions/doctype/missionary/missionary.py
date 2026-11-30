@@ -52,8 +52,9 @@ class Missionary(Document):
 				frappe.throw(_("A positive Support Amount is required to auto-create expenses."))
 			if self.support_frequency not in FREQUENCY_STEP:
 				frappe.throw(
-					f"Support Frequency '{self.support_frequency}' is not supported for "
-					"auto-creating expenses."
+					_("Support Frequency '{0}' is not supported for auto-creating expenses.").format(
+						self.support_frequency
+					)
 				)
 
 	def validate_support_dates(self):

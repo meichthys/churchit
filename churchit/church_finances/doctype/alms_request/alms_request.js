@@ -8,7 +8,9 @@ frappe.ui.form.on("Alms Request", {
 			frm.set_df_property(
 				"recipient",
 				"description",
-				`Alms are requested for this ${frm.doc.recipient_type}.`,
+				__("Alms are requested for this {0}.", [
+					__(frm.doc.recipient_type),
+				]),
 			);
 		}
 	},

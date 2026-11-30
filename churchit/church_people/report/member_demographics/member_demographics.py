@@ -1,5 +1,5 @@
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.query_builder.functions import Coalesce, Count
 
 from churchit.church_people.derived import has_known_age
@@ -7,12 +7,12 @@ from churchit.church_people.membership import is_active_member
 from churchit.church_scope import scoped
 
 AGE_BUCKETS = (
-	("0-12 (Children)", 0, 12),
-	("13-17 (Teens)", 13, 17),
-	("18-29 (Young Adults)", 18, 29),
-	("30-44 (Adults)", 30, 44),
-	("45-64 (Middle Adults)", 45, 64),
-	("65+ (Seniors)", 65, 150),
+	(N_("0-12 (Children)"), 0, 12),
+	(N_("13-17 (Teens)"), 13, 17),
+	(N_("18-29 (Young Adults)"), 18, 29),
+	(N_("30-44 (Adults)"), 30, 44),
+	(N_("45-64 (Middle Adults)"), 45, 64),
+	(N_("65+ (Seniors)"), 65, 150),
 )
 
 
@@ -52,7 +52,7 @@ def get_data(filters=None):
 			.where(is_active_member(Person) & has_known_age(Person) & Person.age[low:high])
 			.groupby(Person.gender)
 		)
-		rows.append(_tally(label, scoped(bucket, Person, filters).run(as_dict=True)))
+		rows.append(_tally(_(label), scoped(bucket, Person, filters).run(as_dict=True)))
 
 	unknown_query = (
 		frappe.qb.from_(Person)
@@ -62,6 +62,6 @@ def get_data(filters=None):
 	)
 	unknown = scoped(unknown_query, Person, filters).run(as_dict=True)
 	if unknown:
-		rows.append(_tally("Unknown Age", unknown))
+		rows.append(_tally(_("Unknown Age"), unknown))
 
 	return rows

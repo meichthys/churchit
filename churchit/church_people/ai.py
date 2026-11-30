@@ -17,7 +17,7 @@ from html import unescape
 from urllib.parse import urlencode
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.core.doctype.access_log.access_log import make_access_log
 from frappe.desk import query_report
 from frappe.model import get_permitted_fields
@@ -56,20 +56,20 @@ MAX_TEXT = 500
 LIVING = ["Person", "is_deceased", "=", 0]
 DATE_OPERATORS = ("timespan", "previous", "next")
 OPERATOR_WORDS = {
-	"=": "is",
-	"!=": "is not",
-	">": "is after or above",
-	"<": "is before or below",
-	">=": "is on or after, or at least",
-	"<=": "is on or before, or at most",
-	"like": "contains",
-	"not like": "does not contain",
-	"in": "is one of",
-	"not in": "is none of",
-	"between": "is between",
-	"timespan": "is within",
-	"previous": "is within the previous",
-	"next": "is within the next",
+	"=": N_("is"),
+	"!=": N_("is not"),
+	">": N_("is after or above"),
+	"<": N_("is before or below"),
+	">=": N_("is on or after, or at least"),
+	"<=": N_("is on or before, or at most"),
+	"like": N_("contains"),
+	"not like": N_("does not contain"),
+	"in": N_("is one of"),
+	"not in": N_("is none of"),
+	"between": N_("is between"),
+	"timespan": N_("is within"),
+	"previous": N_("is within the previous"),
+	"next": N_("is within the next"),
 }
 PERSON_BRIEFING = "AI: Person briefing"
 GROUP_BRIEFING = "AI: Group briefing"

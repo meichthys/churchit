@@ -6,7 +6,7 @@
 No Family shows only when the Problem filter picks it, because a person with no family is a household of one."""
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.utils import validate_email_address
 
 from churchit.church_people.derived import CHILD
@@ -16,14 +16,14 @@ from churchit.church_scope import get_church_columns, scoped
 from churchit.contacts import ADDRESS_DOCTYPE, EMAIL_DOCTYPE, PHONE_DOCTYPE, phone_digits
 from churchit.utils import set_report_link_titles
 
-NO_WAY_TO_REACH = "No Way to Reach"
-INVALID_EMAIL = "Invalid Email"
-INVALID_PHONE = "Invalid Phone Number"
-EMAIL_BOUNCED = "Email Bounced"
-MAIL_RETURNED = "Mail Returned"
-POSSIBLE_DUPLICATE_OPEN = "Possible Duplicate"
-CHILD_WITHOUT_BIRTH_DATE = "Child Without Birth Date"
-NO_FAMILY = "No Family"
+NO_WAY_TO_REACH = N_("No Way to Reach")
+INVALID_EMAIL = N_("Invalid Email")
+INVALID_PHONE = N_("Invalid Phone Number")
+EMAIL_BOUNCED = N_("Email Bounced")
+MAIL_RETURNED = N_("Mail Returned")
+POSSIBLE_DUPLICATE_OPEN = N_("Possible Duplicate")
+CHILD_WITHOUT_BIRTH_DATE = N_("Child Without Birth Date")
+NO_FAMILY = N_("No Family")
 # A phone number has at least this many digits and, by the international standard (E.164), at most 15.
 PHONE_DIGITS_RANGE = range(7, 16)
 

@@ -5,6 +5,7 @@ from datetime import date, datetime, time, timedelta
 from urllib.parse import urlencode
 
 import frappe
+from frappe import _
 from frappe.rate_limiter import rate_limit
 from frappe.utils import add_days, add_months, flt, get_time, get_url, getdate, now_datetime, sbool
 
@@ -38,7 +39,7 @@ LIVE_LEAD_TIME = timedelta(minutes=15)
 
 def get_context(context):
 	context.no_cache = 1
-	context.title = "Calendar"
+	context.title = _("Calendar")
 	# Public calendar shows -1 month to +6 months from today.
 	today = getdate()
 	context.window_start = add_months(today, -1)

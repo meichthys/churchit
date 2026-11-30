@@ -10,7 +10,7 @@ only when it is one of those types, and the form fills it unsaved.
 """
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.core.doctype.access_log.access_log import make_access_log
 from frappe.rate_limiter import rate_limit
 
@@ -25,7 +25,7 @@ ROLES = ("Church Finance", "Church Manager")
 EXPENSE_FIELDS = ("church", "vendor", "notes", "missionary")
 MAX_NOTES = 1000
 MAX_TYPES = 300
-NO_MATCH = "AI did not find a matching expense type."
+NO_MATCH = N_("AI did not find a matching expense type.")
 INSTRUCTIONS = """Choose the expense type of a church expense from the vendor and the notes in the data block.
 Answer with one JSON object and nothing else. Shape: {{"church": "{church}", "type": "<expense type>"}}.
 Use one of these expense types, written as listed, or "" when none fits: {types}"""

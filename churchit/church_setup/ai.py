@@ -12,7 +12,7 @@ action or a name outside the allowed lists is left out. A workflow draft opens w
 """
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.permissions import SYSTEM_USER_ROLE
 from frappe.rate_limiter import rate_limit
 from frappe.utils import cint, cstr, strip_html_tags
@@ -93,7 +93,7 @@ def draft_question_set(description: str) -> dict:
 		f"Answer with JSON only, in this form: {QUESTION_SET_ANSWER}"
 	)
 	return runner.start(
-		"Describe the form",
+		N_("Describe the form"),
 		f"{instructions}\n\nThe staff member asks for this form: {get_description(description)}",
 		reference_doctype=QUESTION_SET,
 		check="churchit.church_setup.ai.check_question_set",
@@ -113,7 +113,7 @@ def draft_followup_workflow(description: str) -> dict:
 	frappe.only_for(SYSTEM_USER_ROLE, message=True)
 	frappe.has_permission(WORKFLOW, "create", throw=True)
 	return runner.start(
-		"Describe the process",
+		N_("Describe the process"),
 		get_workflow_prompt(get_description(description)),
 		reference_doctype=WORKFLOW,
 		check="churchit.church_setup.ai.check_followup_workflow",

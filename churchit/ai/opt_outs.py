@@ -20,7 +20,7 @@ from collections import defaultdict
 from collections.abc import Iterable
 
 import frappe
-from frappe import _
+from frappe import N_, _
 
 from churchit.ai.switch import is_ai_on
 from churchit.church_people.privacy import PERSONAL_DOCTYPES, RECORDS_ABOUT_THE_PERSON
@@ -28,24 +28,24 @@ from churchit.church_scope import SHARED_BY_FIELD, allowed_churches, is_multi_ch
 
 CHURCH_FIELD = "keep_away_from_ai"
 PERSON_FIELD = "exclude_from_ai"
-REFUSAL = (
+REFUSAL = N_(
 	"Churchit's AI features leave this record out, because its church or the person it is about asked "
 	"for that."
 )
-CHURCH_REFUSAL = "Your church keeps its records away from churchit's AI features."
+CHURCH_REFUSAL = N_("Your church keeps its records away from churchit's AI features.")
 AI_OFF = "Off"
 AI_ON = "On"
 AI_KEPT_AWAY = "Kept Away"
 # What the opt-outs show beside their checkbox, so that people know whether AI is in use.
 STAFF_AI_STATES = {
-	AI_OFF: "AI is off on this site. This choice applies when someone turns AI on.",
-	AI_ON: "AI is turned on for this site.",
-	AI_KEPT_AWAY: "AI is turned on for this site, but {0} keeps away from it.",
+	AI_OFF: N_("AI is off on this site. This choice applies when someone turns AI on."),
+	AI_ON: N_("AI is turned on for this site."),
+	AI_KEPT_AWAY: N_("AI is turned on for this site, but {0} keeps away from it."),
 }
 MEMBER_AI_STATES = {
-	AI_OFF: "The church does not use AI now. Your choice applies if the church turns AI on.",
-	AI_ON: "The church uses AI now.",
-	AI_KEPT_AWAY: "Your church keeps away from AI, so its AI features leave you out now.",
+	AI_OFF: N_("The church does not use AI now. Your choice applies if the church turns AI on."),
+	AI_ON: N_("The church uses AI now."),
+	AI_KEPT_AWAY: N_("Your church keeps away from AI, so its AI features leave you out now."),
 }
 
 
