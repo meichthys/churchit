@@ -451,7 +451,7 @@ Every pull request runs the same lint and format checks with [pre-commit.ci](htt
    bench --site churchit.localhost run-tests --app churchit
    ```
 
-The hooks are listed in `.pre-commit-config.yaml`. Frappe renders web form scripts (`web_form/*/*.js`) through Jinja. If your script uses Jinja tags, add the file to the `exclude` list of the prettier and eslint hooks, or the JavaScript parser fails on it. Global names that churchit defines for the browser, such as `church`, go in the `globals` list of `.eslintrc`.
+The hooks are listed in `.pre-commit-config.yaml`. Frappe renders web form scripts (`web_form/*/*.js`) through Jinja. If your script uses Jinja tags, add the file to the `exclude` list of the prettier and eslint hooks, or the JavaScript parser fails on it. Global names that churchit defines for the browser, such as `church`, go in the `globals` list of `eslint.config.js`.
 
 See `AGENTS.md` for the cross-cutting rules that are easy to miss, especially church scoping.
 
