@@ -12,6 +12,23 @@ from churchit.church_scope import is_multi_church
 # Position Type fields that restrict who may hold the role.
 RESTRICTION_FIELDS = ("membership_requirement", "gender", "marital_status", "minimum_age", "maximum_age")
 
+AGED_OUT_NOTIFICATION = "Position Aged Out"
+# The scheduler sets doc.flags.aged_out_positions on each affected Person before it fires this method.
+# Frappe refuses Method and Value Change events on a child table, so the notification lives on Person.
+AGED_OUT_METHOD = "position_aged_out"
+AGED_OUT_SUBJECT = "Position ended: {{ doc.full_name }} aged out of a role"
+AGED_OUT_MESSAGE = """<p>The daily job ended a position today{% if church_name(doc) %} at {{ church_name(doc) | e }}{% endif %} because the holder grew past the Position Type's Maximum Age.</p>
+
+<ul>
+  <li><strong>Person:</strong> {{ doc.full_name | e }}</li>
+  {% for row in doc.flags.get("aged_out_positions") or [] %}
+  <li><strong>Position:</strong> {{ row.position | e }} (ended {{ frappe.utils.formatdate(row.end_date, "EEEE, MMMM d, yyyy") }})</li>
+  {% endfor %}
+</ul>
+
+<p><a href="{{ frappe.utils.get_url_to_form(doc.doctype, doc.name) }}">Open the person</a></p>
+"""
+
 
 class PositionType(Document):
 	pass
@@ -138,9 +155,10 @@ def _started_position_rows(person: Document) -> list:
 def end_aged_out_positions() -> None:
 	"""Daily scheduler: end each open position whose holder is older than the Position Type's Maximum Age.
 
-	The end date is today, so the person's record shows when they aged out.
+	The end date is today, so the person's record shows when they aged out, and the Church Managers of
+	each affected person's church get one email listing every position that ended for that person.
 	"""
-	# church-scope: scheduled daily job: ends positions regardless of church
+	# church-scope: scheduled daily job: ends positions regardless of church, notification is scoped per Person
 	types = frappe.get_all(
 		"Position Type",
 		filters={"maximum_age": (">", 0)},
@@ -151,20 +169,54 @@ def end_aged_out_positions() -> None:
 	position = frappe.qb.DocType("Position")
 	person = frappe.qb.DocType("Person")
 	today = nowdate()
+	aged_by_person: dict[str, list[dict]] = {}
 	for position_type in types:
 		rows = (
 			frappe.qb.from_(position)
 			.join(person)
 			.on(person.name == position.parent)
-			.select(position.name)
+			.select(position.name, position.parent)
 			.where(position.parenttype == "Person")
 			.where(position.position == position_type.name)
 			.where(position.end_date.isnull())
 			.where(person.age > position_type.maximum_age)
-			.run(pluck=True)
+			.run(as_dict=True)
 		)
-		for row_name in rows:
-			frappe.db.set_value("Position", row_name, "end_date", today)
+		for row in rows:
+			frappe.db.set_value("Position", row.name, "end_date", today)
+			aged_by_person.setdefault(row.parent, []).append(
+				{"position": position_type.name, "end_date": today}
+			)
+	for person_name, aged in aged_by_person.items():
+		doc = frappe.get_doc("Person", person_name)
+		doc.flags.aged_out_positions = aged
+		doc.run_notifications(AGED_OUT_METHOD)
+
+
+def create_position_aged_out_notification() -> None:
+	"""Insert the Notification that tells Church Managers a position ended because the holder aged out, once.
+
+	It is not standard, because production cannot enable a shipped one, and a church may change it.
+	"""
+	if frappe.db.exists("Notification", AGED_OUT_NOTIFICATION):
+		return
+	frappe.get_doc(
+		{
+			"doctype": "Notification",
+			"name": AGED_OUT_NOTIFICATION,
+			"subject": AGED_OUT_SUBJECT,
+			"document_type": "Person",
+			"event": "Method",
+			"method": AGED_OUT_METHOD,
+			"channel": "Email",
+			"enabled": 1,
+			"is_standard": 0,
+			"send_system_notification": 1,
+			"recipients": [{"receiver_by_role": "Church Manager"}],
+			"message_type": "HTML",
+			"message": AGED_OUT_MESSAGE,
+		}
+	).insert(ignore_permissions=True)
 
 
 def get_holder_in_church(position_type: str, person: str, church: str | None) -> str | None:

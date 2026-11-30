@@ -1,11 +1,15 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
+from unittest.mock import patch
+
 import frappe
 from frappe.utils import add_years, today
 
 from churchit.church_people.doctype.position_type.position_type import (
+	AGED_OUT_NOTIFICATION,
 	assign_position_to_person,
+	create_position_aged_out_notification,
 	end_aged_out_positions,
 )
 from churchit.tests.helpers import (
@@ -220,3 +224,29 @@ class TestPositionRestrictions(RollbackEachTest):
 			frappe.db.get_value("Position", {"parent": person.name}, "end_date"),
 			frappe.utils.getdate(year_ago),
 		)
+
+	def test_end_aged_out_positions_emails_the_church_manager(self):
+		create_position_aged_out_notification()
+		position_type = make_position_type("_Test Youth Group Leader", maximum_age=25)
+		over_age = make_person("_Test Aged Out", "Role", life_events=[birth(30)])
+		row = {"parenttype": "Person", "parentfield": "positions", "parent": over_age.name, "idx": 1}
+		frappe.get_doc({"doctype": "Position", "position": position_type, **row}).db_insert()
+		in_age = make_person("_Test Still In", "Role", life_events=[birth(20)])
+		assign_position_to_person(position_type, in_age.name)
+
+		# A Notification sends no email while the site has no outgoing account.
+		with (
+			patch("churchit.church_communications.outgoing_email.can_send_email", return_value=True),
+			patch("frappe.sendmail") as sendmail,
+		):
+			end_aged_out_positions()
+		aged = [call.kwargs for call in sendmail.call_args_list if "aged out" in call.kwargs["subject"]]
+		self.assertEqual(len(aged), 1, "one email per aged-out person, none for in-age rows")
+		self.assertIn("_Test Aged Out", aged[0]["subject"])
+		self.assertIn("_Test Youth Group Leader", aged[0]["message"])
+
+	def test_the_aged_out_notification_is_not_standard_and_enabled(self):
+		create_position_aged_out_notification()
+		notification = frappe.get_doc("Notification", AGED_OUT_NOTIFICATION)
+		self.assertEqual((notification.is_standard, notification.enabled), (0, 1))
+		self.assertEqual((notification.event, notification.method), ("Method", "position_aged_out"))
