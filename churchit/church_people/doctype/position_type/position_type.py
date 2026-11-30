@@ -5,8 +5,12 @@ import frappe
 from frappe import _
 from frappe.model.document import Document
 from frappe.query_builder.functions import Coalesce
+from frappe.utils import nowdate
 
 from churchit.church_scope import is_multi_church
+
+# Position Type fields that restrict who may hold the role.
+RESTRICTION_FIELDS = ("membership_requirement", "gender", "marital_status", "minimum_age", "maximum_age")
 
 
 class PositionType(Document):
@@ -54,22 +58,113 @@ def refuse_second_holders(person: Document) -> None:
 			)
 
 
+def refuse_unqualified(person: Document) -> None:
+	"""Person validate: refuse a position that this save gives *person* whose restrictions they do not meet.
+
+	Only the positions that this save starts are checked, so people who took a role before a restriction
+	existed can still be saved. A person with no birth date is not refused on age, because a church that
+	needs an age restriction records birth dates.
+	"""
+	started = _started_position_rows(person)
+	if not started:
+		return
+	types = {
+		row.name: row
+		for row in frappe.get_all(
+			"Position Type",
+			filters={"name": ("in", [row.position for row in started])},
+			fields=["name", *RESTRICTION_FIELDS],
+		)
+	}
+	for row in started:
+		if problem := _restriction_problem(person, types.get(row.position)):
+			frappe.throw(problem, title=_("Not Qualified"))
+
+
+def _restriction_problem(person: Document, position_type) -> str | None:
+	"""A sentence naming the restriction on *position_type* that *person* fails, or None."""
+	if not position_type:
+		return None
+	name = frappe.bold(position_type.name)
+	if position_type.membership_requirement and person.membership != position_type.membership_requirement:
+		return _("{0} is for people whose Membership is {1}.").format(
+			name, _(position_type.membership_requirement)
+		)
+	if position_type.gender and person.gender != position_type.gender:
+		return _("{0} is for people whose Gender is {1}.").format(name, _(position_type.gender))
+	if position_type.marital_status and person.marital_status != position_type.marital_status:
+		return _("{0} is for people whose Marital Status is {1}.").format(
+			name, _(position_type.marital_status)
+		)
+	if not person.birth_date:
+		return None
+	age = person.age
+	if position_type.minimum_age and age < position_type.minimum_age:
+		return _("{0} is for people at least {1} years old.").format(name, position_type.minimum_age)
+	if position_type.maximum_age and age > position_type.maximum_age:
+		return _("{0} is for people no older than {1} years.").format(name, position_type.maximum_age)
+	return None
+
+
 def get_started_single_person_roles(person: Document) -> list[str]:
-	"""The single-person roles of the open positions that this save of *person* starts: a new row, a row
-	whose position changed or whose end date was cleared, and every open row when the person changes church."""
-	before = person.get_doc_before_save()
-	earlier = {row.name: row for row in before.positions} if before else {}
-	has_moved = bool(before) and before.church != person.church
-	started = set()
-	for row in person.positions:
-		old = earlier.get(row.name)
-		if not row.end_date and (has_moved or not old or old.position != row.position or old.end_date):
-			started.add(row.position)
+	"""The single-person roles of the open positions that this save of *person* starts."""
+	started = {row.position for row in _started_position_rows(person)}
 	if not started:
 		return []
 	return frappe.get_all(
 		"Position Type", filters={"name": ("in", list(started)), "is_single_person_role": 1}, pluck="name"
 	)
+
+
+def _started_position_rows(person: Document) -> list:
+	"""The open position rows that this save of *person* starts: a new row, a row whose position changed
+	or whose end date was cleared, and every open row when the person changes church."""
+	before = person.get_doc_before_save()
+	earlier = {row.name: row for row in before.positions} if before else {}
+	has_moved = bool(before) and before.church != person.church
+	return [
+		row
+		for row in person.positions
+		if not row.end_date
+		and (
+			has_moved
+			or row.name not in earlier
+			or earlier[row.name].position != row.position
+			or earlier[row.name].end_date
+		)
+	]
+
+
+def end_aged_out_positions() -> None:
+	"""Daily scheduler: end each open position whose holder is older than the Position Type's Maximum Age.
+
+	The end date is today, so the person's record shows when they aged out.
+	"""
+	# church-scope: scheduled daily job: ends positions regardless of church
+	types = frappe.get_all(
+		"Position Type",
+		filters={"maximum_age": (">", 0)},
+		fields=["name", "maximum_age"],
+	)
+	if not types:
+		return
+	position = frappe.qb.DocType("Position")
+	person = frappe.qb.DocType("Person")
+	today = nowdate()
+	for position_type in types:
+		rows = (
+			frappe.qb.from_(position)
+			.join(person)
+			.on(person.name == position.parent)
+			.select(position.name)
+			.where(position.parenttype == "Person")
+			.where(position.position == position_type.name)
+			.where(position.end_date.isnull())
+			.where(person.age > position_type.maximum_age)
+			.run(pluck=True)
+		)
+		for row_name in rows:
+			frappe.db.set_value("Position", row_name, "end_date", today)
 
 
 def get_holder_in_church(position_type: str, person: str, church: str | None) -> str | None:

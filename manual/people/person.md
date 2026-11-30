@@ -132,6 +132,8 @@ Add the person's roles, such as Elder or Sunday School Teacher, in the **Positio
 
 - Tick **Is Single-Person Role** for a role that one person holds at a time, such as Pastor. Churchit then refuses to give it to a second person of the same church while someone holds it with no End Date.
 
+- Set **Restrictions** on a position type (Membership, Gender, Marital Status, Minimum Age, Maximum Age) to limit who may hold it. A person who does not meet every restriction set is refused when the role is added. A person with no birth date on file is not refused on age. A position with a Maximum Age is ended for someone the day they grow older than it.
+
 - The End Date of a position cannot be before its Start Date.
 
 - The **Person Positions Ending This Month** report shows the positions that end in the next 60 days.
