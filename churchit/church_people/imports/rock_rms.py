@@ -10,7 +10,8 @@ on), so a report set up once maps as it is. Id and Family Id (the person's Prima
 numbered by each Rock server, so they find the same people again only in the church that imported them.
 
 Rock has no head of household: the first Adult of a family in the file becomes its Primary Contact.
-Rock's genders (Male, Female, Unknown) and family roles (Adult, Child) are Churchit's own.
+Rock's family roles (Adult, Child) are Churchit's own. Rock's gender is Male, Female or Unknown;
+Unknown maps to Churchit's Unverified, so a church sets a verified gender on the person later.
 
 Sources:
 - Export a Report to Excel, the only whole-list export: https://community.rockrms.com/ask/using/917
@@ -28,6 +29,7 @@ from churchit.church_people.imports.record import Household, ImportedPerson, cle
 
 ROCK_RMS = "Rock RMS"
 FAMILY_ROLES = {"Adult": ADULT, "Child": CHILD}
+GENDERS = {"Male": "Male", "Female": "Female"}
 
 
 class RockRMSImportProvider(SourceProvider):
@@ -44,5 +46,9 @@ class RockRMSImportProvider(SourceProvider):
 				may_be_primary_contact=role == ADULT,
 			)
 		return ImportedPerson.from_row(
-			self.system, row, row.get("gender") or None, household, is_deceased=bool(row.get("is_deceased"))
+			self.system,
+			row,
+			GENDERS.get(row.get("gender")),
+			household,
+			is_deceased=bool(row.get("is_deceased")),
 		)

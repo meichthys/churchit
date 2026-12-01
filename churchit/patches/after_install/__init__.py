@@ -981,10 +981,14 @@ def _hide_default_workspaces():
 def _clean_gender_options():
 	"""Remove non-biblical genders from Frappe's default gender list.
 
-	Keeps only Male, Female, and Unknown.
+	Keeps only Male, Female, and Unverified. Unverified is the starting point
+	for a person whose gender has not yet been confirmed: Marital Status and
+	Spouse stay hidden on the form until a church sets Male or Female.
 	"""
+	if not frappe.db.exists("Gender", "Unverified"):
+		frappe.get_doc({"doctype": "Gender", "gender": "Unverified"}).insert(ignore_permissions=True)
 	for gender in frappe.db.get_all("Gender"):
-		if gender.name not in ("Male", "Female", "Unknown"):
+		if gender.name not in ("Male", "Female", "Unverified"):
 			frappe.delete_doc("Gender", gender.name, force=True)
 
 

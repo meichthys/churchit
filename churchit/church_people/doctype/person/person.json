@@ -193,6 +193,7 @@
   },
   {
    "allow_in_quick_entry": 1,
+   "depends_on": "eval:[\"Male\", \"Female\"].includes(doc.gender)",
    "fieldname": "family",
    "fieldtype": "Link",
    "in_list_view": 1,
@@ -395,11 +396,11 @@
   },
   {
    "allow_in_quick_entry": 1,
-   "default": "Unknown",
+   "default": "Unverified",
    "fieldname": "gender",
    "fieldtype": "Select",
    "label": "Gender",
-   "options": "Female\nMale\nUnknown",
+   "options": "Female\nMale\nUnverified",
    "print_hide": 1
   },
   {
@@ -422,6 +423,7 @@
    "search_index": 1
   },
   {
+   "depends_on": "eval:[\"Male\", \"Female\"].includes(doc.gender)",
    "description": "Only Married and Widowed people have a Spouse and an Anniversary. Another status removes the spouse from both people. The Wedding life event stays.",
    "fieldname": "marital_status",
    "fieldtype": "Link",
@@ -1047,7 +1049,7 @@
    "link_fieldname": "person"
   }
  ],
- "modified": "2026-11-25 23:00:00.000000",
+ "modified": "2026-12-01 16:30:00.000000",
  "modified_by": "Administrator",
  "module": "Church People",
  "name": "Person",
