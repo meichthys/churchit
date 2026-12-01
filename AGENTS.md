@@ -1869,8 +1869,8 @@ no year stays without a year.
 ## Translations
 
 Churchit ships gettext files in `churchit/locale/`: `main.pot` (every string) and one `<locale>.po`
-per language (`es`, `pt_BR`, `fr`, `de`, `ko`, `zh`). `bench build` compiles them, and Frappe shows
-them to a user whose language is set. A string with no translation shows in English.
+per language (`es`, `pt_BR`, `fr`, `de`, `sw`, `id`, `ko`, `zh`). `bench build` compiles them,
+and Frappe shows them to a user whose language is set. A string with no translation shows in English.
 
 - Wrap a whole sentence in `_()` or `__()` with numbered placeholders:
   `_("{0} belongs to another church.").format(name)`. Never an f-string or joined fragments, which

@@ -37,7 +37,7 @@ Delete All Data deletes every record of those kinds, also the records that you m
 
 **Can I use Churchit in another language?**
 
-Yes. Churchit comes in English, Spanish, Brazilian Portuguese, French, German, Korean and Simplified Chinese. A System Manager sets the language for the whole site in **System Settings**. A staff member can pick their own language in **Settings** in the user menu, and a System Manager can set a member's language on their user. A visitor to the public website sees the language of their browser. To offer Korean, a System Manager first ticks **Enabled** on Korean in the **Language** list. AI made the first translations, so a native speaker may find a word to improve. Tell us on [GitHub](https://github.com/meichthys/churchit/issues).
+Yes. Churchit comes in English, Spanish, Brazilian Portuguese, French, German, Swahili, Indonesian, Korean and Simplified Chinese. A System Manager sets the language for the whole site in **System Settings**. A staff member can pick their own language in **Settings** in the user menu, and a System Manager can set a member's language on their user. A visitor to the public website sees the language of their browser. To offer Swahili, Indonesian or Korean, a System Manager first ticks **Enabled** on that language in the **Language** list. AI made the first translations, so a native speaker may find a word to improve. Tell us on [GitHub](https://github.com/meichthys/churchit/issues).
 
 **Why is Churchit free? Is there a catch?**
 
