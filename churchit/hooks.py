@@ -106,6 +106,7 @@ web_include_js = [
 	"/assets/churchit/js/nav_active_state.js",
 	"/assets/churchit/js/pwa.js",
 	"/assets/churchit/js/questions.js",
+	"/assets/churchit/js/login_portal_button.js",
 ]
 
 # include js, css files in header of web form
