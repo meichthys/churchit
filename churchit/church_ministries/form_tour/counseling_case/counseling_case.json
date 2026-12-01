@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-11-15 05:40:15.440669",
+ "modified": "2026-11-30 15:30:00",
  "modified_by": "Administrator",
  "module": "Church Ministries",
  "name": "Counseling Case",
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Only a Church Manager can open a counseling case; a Church User cannot read one at all. Name the counselor so the case is not anonymous inside that group.",
+   "description": "Only Church Pastoral Care, Church Manager and System Manager users can open a counseling case. Other staff and members cannot read it. Name the counselor, so that the users who can open the case know who leads it.",
    "fieldname": "counselor",
    "fieldtype": "Link",
    "has_next_condition": 0,
