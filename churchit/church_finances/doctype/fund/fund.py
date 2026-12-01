@@ -10,7 +10,7 @@ from frappe.query_builder.functions import Max
 from frappe.utils import flt, fmt_money, get_link_to_form, get_url, getdate
 from frappe.utils.print_format_generator import get_qr_code
 
-from churchit.church_scope import is_multi_church
+from churchit.church_scope import SHARED, is_multi_church
 from churchit.unique_names import refuse_a_second_with_this_name
 
 
@@ -21,6 +21,26 @@ class Fund(Document):
 		)
 		if self.is_goal_period_reversed:
 			frappe.throw(_("The End Date cannot be before the Start Date."))
+		if self.is_default:
+			self._clear_other_defaults()
+
+	def _clear_other_defaults(self):
+		"""Clear *is_default* on other funds whose church matches this one.
+
+		A per-church fund competes only with its own church's funds, a shared fund only with
+		other shared funds. The reader picks a church's own default before a shared one.
+		``ensure_church`` empties ``church`` on a shared fund after this validate, so the
+		shared case is settled by checking ``is_shared``.
+		"""
+		scope_church = SHARED if self.is_shared else (self.church or SHARED)
+		# church-scope: the filter names the church whose other defaults we clear.
+		others = frappe.get_all(
+			"Fund",
+			filters={"is_default": 1, "church": scope_church, "name": ("!=", self.name)},
+			pluck="name",
+		)
+		for name in others:
+			frappe.db.set_value("Fund", name, "is_default", 0)
 
 	def before_save(self):
 		self.recalculate_balance()
@@ -42,6 +62,23 @@ class Fund(Document):
 
 	def update_goal_progress(self):
 		self.goal_progress = get_goal_progress(self.balance, self.goal_amount)
+
+
+def get_default_fund(church: str | None = None) -> str | None:
+	"""Name of the fund the Church Manager marked as the default for *church*, or None.
+
+	A church's own default wins over a shared one, so a branch that picks its own is not
+	overridden by the main church's shared default.
+	"""
+	if church is None:
+		from churchit.church_foundations.doctype.church.church import selected_church_name
+
+		church = selected_church_name()
+	filters = {"is_default": 1, "church": ("in", [church, SHARED])} if church else {"is_default": 1}
+	# Own-church rows sort before shared rows (empty string).
+	# church-scope: the filter names the church, with the shared records.
+	funds = frappe.get_all("Fund", filters=filters, fields=["name"], order_by="church desc", limit=1)
+	return funds[0].name if funds else None
 
 
 def get_goal_progress(balance: float, goal_amount: float) -> float:

@@ -84,17 +84,15 @@ function get_fund_filters(frm) {
 	return church_name ? { church: ["in", [church_name, ""]] } : {};
 }
 
-// Giving Settings' Default Fund starts the first row, and a row added later when none is above it.
+// The Fund marked Default Fund starts the first row, and a row added later when none is above it.
 function set_default_fund(frm) {
 	frappe.db
-		.get_single_value("Giving Settings", "default_fund")
-		.then((fund) =>
-			fund
-				? frappe.db.get_list("Fund", {
-						filters: { name: fund, ...get_fund_filters(frm) },
-					})
-				: [],
-		)
+		.get_list("Fund", {
+			filters: { is_default: 1, ...get_fund_filters(frm) },
+			fields: ["name"],
+			order_by: "church desc",
+			limit: 1,
+		})
 		.then((funds) => {
 			frm.default_fund = funds.length ? funds[0].name : null;
 			(frm.doc.donations || []).forEach((row) => {
