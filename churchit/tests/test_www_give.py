@@ -350,7 +350,6 @@ class TestGiveLinksAndOtherWays(RollbackEachTest):
 			{
 				"enabled": 1,
 				"allow_anonymous": 1,
-				"default_fund": None,
 				"other_ways_to_give": "<p>_Test the site's bank details</p>",
 				"gateways": [],
 				"church_wording": [],

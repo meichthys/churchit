@@ -20,6 +20,8 @@ The church raises money for a new roof. You add a Building Fund with a Goal Amou
 
 - **Allow giving to this fund** puts the fund on the Give page.
 
+- **Default Fund** marks the fund that Churchit picks first for a new donation row, a new expense type and the Give page. Only one fund can be the default for a church.
+
 - Two funds of one church cannot have the same name.
 
 - Do not type rows in the Ledger by hand: the balance follows the rows. Use a fund transfer or an expense instead.

@@ -25,8 +25,6 @@ Other settings on the Online Giving and Messages tabs:
 
 - **Allow Anonymous (Guest) Giving**: on at first, so guests can give without a login. When you turn it off, a guest must sign in first, and each gift is linked to a person.
 
-- **Default Fund**: the fund that the Give page chooses first, and the first fund of a new donation row.
-
 - **Thank You Message**: what the giver sees after a gift. The giver also gets a receipt by email, from the Email Template **Donation Acknowledgment**.
 
 **Choose a gateway.** Churchit works with Stripe and PayPal.
