@@ -1064,7 +1064,6 @@ def _create_default_life_event_types():
 		"Baptism",
 		"Membership",
 		"Wedding",
-		"Confirmation",
 		"Graduation",
 		"Dedication",
 		"Conversion",
