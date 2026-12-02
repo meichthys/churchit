@@ -38,7 +38,7 @@ Other statuses: **Cancelled** frees the room, and anyone who may change the book
 
 ## When two bookings clash
 
-Two bookings of one room cannot overlap. When a new booking clashes, Churchit refuses it and names the bookings in the way, with their purpose and time. It counts the bookings of other churches but does not name them.
+Churchit refuses a booking that clashes with another booking of the same room, unless both bookings have Can Share Room ticked. It names the bookings in the way, with their purpose and time. It counts the bookings of other churches but does not name them.
 
 If you still need the room, tick **Request Anyway** in the **If the Room Is Taken** section and save. The booking gets the status **Conflict**, and each approver gets a To Do. A Conflict booking does not stop other people from booking the room. The approver opens it and clicks **Actions**, then one of these:
 

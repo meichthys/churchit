@@ -132,9 +132,11 @@ Add the person's roles, such as Elder or Sunday School Teacher, in the **Positio
 
 - Tick **Is Single-Person Role** for a role that one person holds at a time, such as Pastor. Churchit then refuses to give it to a second person of the same church while someone holds it with no End Date.
 
+- Set **Restrictions** on a position type (Membership, Gender, Marital Status, Minimum Age, Maximum Age) to limit who may hold it. A person who does not meet every restriction set is refused when the role is added. A person with no birth date on file is not refused on age. A position with a Maximum Age is ended for someone the day they grow older than it, and the Church Managers are emailed.
+
 - The End Date of a position cannot be before its Start Date.
 
-- The **Person Positions Ending This Month** report shows the positions that end in the next 60 days.
+- The **Positions Ending** report (in the Dates folder) shows the positions that end in the next 60 days.
 
 ## Photo and the directory
 
@@ -251,7 +253,7 @@ You cannot undo Remove Personal Data.
 
 When a System Manager approves a member's Personal Data Deletion Request, Churchit removes the data in the same way.
 
-**On a schedule.** In **People Settings**, set **Remove Personal Data After (Years Inactive)**. Each day, Churchit then removes the personal data of up to 50 people who have been Inactive that long, the earliest first, and adds a comment with the reason. People who have died are kept. 0 (the default) never removes data. The Personal Data Due for Removal report (in the Data folder) shows who is next and when. To keep a person's data, set their Status back to Active before that date.
+**On a schedule.** In **People Settings**, set **Remove Personal Data After (Years Inactive)**. Each day, Churchit then removes the personal data of up to 50 people who have been Inactive that long, the earliest first, and adds a comment with the reason. People who have died are kept. 0 (the default) never removes data. The Data Due for Removal report (in the Data folder) shows who is next and when. To keep a person's data, set their Status back to Active before that date.
 
 :::caution[Deleting a person]
 Deleting a person is different: it removes the person from their family and spouse, removes the relationships that others have with them, and deletes their membership history, so they drop out of the Membership Changes report. Use Remove Personal Data when someone asks to be forgotten, and Merge for a duplicate.

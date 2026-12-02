@@ -64,7 +64,7 @@ On Monday morning the church secretary opens Awaiting Approval and finds four re
 
 ## Status and End Date
 
-A new request starts as **Requested**. The other statuses are **Being Prayed For** and **Answered**. Only Church Manager, Church Pastoral Care and System Manager users can change the status. Members, the prayer team and other staff can see it but not change it.
+A new request starts as **Requested**. The other statuses are **Being Prayed For** and **Answered**. Church Manager, Church Pastoral Care and System Manager users can set any status. The member who made a request can only mark it Answered, or set it back to Requested (see [The Prayer List in the member portal](#the-prayer-list-in-the-member-portal)). The prayer team and other staff can see the status but not change it.
 
 When the status changes to Answered, Churchit fills in **Answered On** with that day. The Prayers Answered This Month card and the reports of answered prayers count by this date. If you move the request away from Answered, Answered On is cleared.
 

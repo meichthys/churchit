@@ -185,14 +185,21 @@ class TestSampleDataLoader(FrappeTestCase):
 		sample_data.create_sample_data()
 		self.assertEqual(counts(), before)
 
-	def test_demo_passwords_are_the_email_on_every_run(self):
+	def test_demo_passwords_are_set_on_every_run(self):
+		"""Every login's password is the email, except demo@demo.com which the
+		README advertises as Matthew10:8b."""
 		from frappe.utils.password import check_password
 
 		frappe.utils.password.update_password(sample_data._CHURCH_MANAGER_EMAIL, "something-else")
+		frappe.utils.password.update_password(sample_data._DEMO_EMAIL, "something-else")
 		sample_data.create_sample_data()
 		self.assertEqual(
 			check_password(sample_data._CHURCH_MANAGER_EMAIL, sample_data._CHURCH_MANAGER_EMAIL),
 			sample_data._CHURCH_MANAGER_EMAIL,
+		)
+		self.assertEqual(
+			check_password(sample_data._DEMO_EMAIL, sample_data._DEMO_PASSWORD),
+			sample_data._DEMO_EMAIL,
 		)
 
 	def test_demo_logins_are_linked_to_their_person(self):
@@ -209,6 +216,7 @@ class TestSampleDataLoader(FrappeTestCase):
 			for email, _person, _profile in sample_data._SAMPLE_USERS
 		}
 		self.assertEqual(types.pop(sample_data._CHURCH_MEMBER_EMAIL), "Website User")
+		self.assertEqual(types.pop(sample_data._DEMO_EMAIL), "Website User")
 		self.assertEqual(set(types.values()), {"System User"})
 
 	def test_the_member_has_giving_to_show_on_a_statement(self):
@@ -257,6 +265,37 @@ class TestSampleDataLoader(FrappeTestCase):
 		)
 		self.assertTrue(people_card)
 		self.assertEqual(summary_card, people_card)
+
+	def test_the_demo_login_lands_in_a_lived_in_portal(self):
+		"""Every card on the member portal has something for the demo login to show."""
+		demo = frappe.db.get_value("Person", {"user": sample_data._DEMO_EMAIL}, "name")
+		self.assertTrue(demo, "the demo login must be linked to a Person")
+		checks = {
+			"group membership": ("Group Member", {"person": demo, "parenttype": "Group"}),
+			"past attendance": ("Function Attendance", {"person": demo, "parenttype": "Function"}),
+			"check-in": ("Function Check-In", {"person": demo}),
+			"ministry team role": (
+				"Ministry Team Position Person",
+				{"person": demo, "parenttype": "Ministry Team Position"},
+			),
+			"prayer request": ("Prayer Request", {"owner": sample_data._DEMO_EMAIL}),
+			"Bible memory": ("Bible Memory Item", {"user": sample_data._DEMO_EMAIL}),
+			"pledge": ("Pledge", {"person": demo}),
+			"donation": ("Donation", {"person": demo, "parenttype": "Collection"}),
+			"giving statement": ("Giving Statement", {"person": demo}),
+		}
+		for label, (doctype, filters) in checks.items():
+			self.assertTrue(frappe.db.exists(doctype, filters), f"demo login has no {label}")
+
+	def test_the_demo_giving_statement_has_lines_from_its_collections(self):
+		demo = frappe.db.get_value("Person", {"user": sample_data._DEMO_EMAIL}, "name")
+		statement = frappe.db.get_value(
+			"Giving Statement", {"person": demo, "from_date": "2025-01-01", "to_date": "2025-12-31"}, "name"
+		)
+		self.assertTrue(statement)
+		doc = frappe.get_doc("Giving Statement", statement)
+		self.assertTrue(doc.lines, "the 2025 statement has no donation lines")
+		self.assertEqual(doc.total_amount, sum(line.amount for line in doc.lines))
 
 
 class TestSampleDataRoundTrip(FrappeTestCase):

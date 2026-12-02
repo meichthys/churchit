@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-11-15 05:40:15.442586",
+ "modified": "2026-12-01 14:23:30.000000",
  "modified_by": "Administrator",
  "module": "Church Finances",
  "name": "Fund",
@@ -50,6 +50,24 @@
    "popover_element": 0,
    "position": "Bottom",
    "title": "Online Giving",
+   "ui_tour": 0
+  },
+  {
+   "description": "Tick this to start new donations and expense types with this fund. Only one fund can be the default for this church.",
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "has_next_condition": 0,
+   "hide_buttons": 0,
+   "is_table_field": 0,
+   "label": "Default Fund",
+   "modal_trigger": 0,
+   "next_on_click": 0,
+   "next_step_condition": "",
+   "offset_x": 0,
+   "offset_y": 0,
+   "popover_element": 0,
+   "position": "Bottom",
+   "title": "Default Fund",
    "ui_tour": 0
   },
   {

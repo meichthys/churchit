@@ -18,6 +18,7 @@
   "balance",
   "allow_giving",
   "is_tax_deductible",
+  "is_default",
   "goal_section",
   "goal_amount",
   "goal_progress",
@@ -85,6 +86,14 @@
    "fieldtype": "Check",
    "in_list_view": 1,
    "label": "Tax Deductible",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "description": "Start new donations and expense types with this fund. Only one fund can be the default for this church.",
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "label": "Default Fund",
    "show_description_on_click": 1
   },
   {
@@ -197,7 +206,7 @@
    "link_fieldname": "fund"
   }
  ],
- "modified": "2026-11-15 05:48:14.961325",
+ "modified": "2026-12-01 14:23:30.000000",
  "modified_by": "Administrator",
  "module": "Church Finances",
  "name": "Fund",

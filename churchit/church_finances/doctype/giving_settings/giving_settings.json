@@ -14,7 +14,6 @@
   "section_break_gateway",
   "gateways",
   "section_break_defaults",
-  "default_fund",
   "column_break_funds",
   "currency",
   "messages_tab",
@@ -75,13 +74,6 @@
   {
    "fieldname": "column_break_funds",
    "fieldtype": "Column Break"
-  },
-  {
-   "description": "Pre-selected fund on the giving page. Leave blank to let the giver choose.",
-   "fieldname": "default_fund",
-   "fieldtype": "Link",
-   "label": "Default Fund",
-   "options": "Fund"
   },
   {
    "fieldname": "section_break_message",
@@ -160,7 +152,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-11-17 09:12:03.705359",
+ "modified": "2026-12-01 14:23:30.000000",
  "modified_by": "Administrator",
  "module": "Church Finances",
  "name": "Giving Settings",

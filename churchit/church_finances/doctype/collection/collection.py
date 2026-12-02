@@ -204,8 +204,12 @@ class Collection(Document):
 		"""Queue a recount of the Weekly Metrics of this collection's week, when the daily job no longer recounts it.
 
 		The daily job recounts this week and last week. `record_week` writes every church's row, so one
-		job for each week is enough, and it keeps two jobs from adding the same row.
+		job for each week is enough, and it keeps two jobs from adding the same row. Sample setup runs
+		its own `record_recent_weeks` after it submits every collection, so a per-collection job in that
+		run would only outlive the delete and write rows back after it empties the table.
 		"""
+		if frappe.flags.in_sample_setup:
+			return
 		week_start = get_first_day_of_week(getdate(self.date))
 		if week_start >= add_days(get_first_day_of_week(today()), -7):
 			return

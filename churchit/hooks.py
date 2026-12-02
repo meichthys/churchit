@@ -106,6 +106,7 @@ web_include_js = [
 	"/assets/churchit/js/nav_active_state.js",
 	"/assets/churchit/js/pwa.js",
 	"/assets/churchit/js/questions.js",
+	"/assets/churchit/js/login_portal_button.js",
 ]
 
 # include js, css files in header of web form
@@ -625,6 +626,7 @@ scheduler_events = {
 		"churchit.church_missions.doctype.missionary.missionary.create_missionary_expenses",
 		"churchit.church_people.doctype.background_check.background_check.expire_background_checks",
 		"churchit.church_people.derived.refresh_daily",
+		"churchit.church_people.doctype.position_type.position_type.end_aged_out_positions",
 		"churchit.church_people.summaries.refresh_daily",
 		"churchit.church_ministries.doctype.ministry_team_assignment.ministry_team_assignment.send_team_emails",
 		"churchit.church_people.followup.wake_snoozed_cards",

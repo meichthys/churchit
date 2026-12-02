@@ -7,6 +7,7 @@ import frappe
 from frappe import _
 from frappe.utils import flt, get_fullname, sbool
 
+from churchit.church_finances.doctype.fund.fund import get_default_fund
 from churchit.church_finances.doctype.giving_settings.giving_settings import (
 	GivingSettings,
 	get_currency,
@@ -53,7 +54,7 @@ def get_context(context):
 		order_by="fund",
 	)
 	# A give link (?fund=&amount=) chooses only a fund this page offers.
-	chosen_fund = frappe.form_dict.get("fund") or settings.default_fund
+	chosen_fund = frappe.form_dict.get("fund") or get_default_fund(church)
 	context.default_fund = chosen_fund if chosen_fund in {fund.name for fund in context.funds} else None
 	amount = flt(frappe.form_dict.get("amount"))
 	context.amount = amount if amount > 0 else None
