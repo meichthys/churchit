@@ -35,7 +35,7 @@ README = os.path.join(APP_ROOT, "README.md")
 DEPLOY_README = os.path.join(APP_ROOT, "deploy", "README.md")
 
 # Relative README links are rewritten to the file on GitHub's default branch.
-REPO_BLOB_URL = "https://github.com/meichthys/churchit/blob/HEAD"
+REPO_BLOB_URL = "https://github.com/meichthys/churchit/blob/version-16"
 INSTALL_HEADING = "## 📥 Installing Churchit"
 FIRST_STEPS_HEADING = "### First steps after installing"
 DOMAIN_HEADING = "### Setting up a public domain"
