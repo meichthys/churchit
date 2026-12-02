@@ -25,8 +25,6 @@ Other settings on the Online Giving and Messages tabs:
 
 - **Allow Anonymous (Guest) Giving**: on at first, so guests can give without a login. When you turn it off, a guest must sign in first, and each gift is linked to a person.
 
-- **Default Fund**: the fund that the Give page chooses first, and the first fund of a new donation row.
-
 - **Thank You Message**: what the giver sees after a gift. The giver also gets a receipt by email, from the Email Template **Donation Acknowledgment**.
 
 **Choose a gateway.** Churchit works with Stripe and PayPal.
@@ -107,9 +105,9 @@ A function sign-up or a form with a price takes an online payment through the sa
 
 When the gateway charged a wrong amount, or charged a record that is already paid, Churchit records nothing and alerts the Church Finance users. Each day it also alerts them about payments that a gateway charged but that are not recorded.
 
-For a sign-up paid in cash or by check, open the sign-up and click **Payment**, then **Record Offline Payment**. Churchit makes no collection, so put the money in the weekly collection.
+For a sign-up paid in cash or by check, open the sign-up and click **Actions**, then **Record Offline Payment**. Churchit makes no collection, so put the money in the weekly collection.
 
-When a paid sign-up is cancelled or declined, or loses its place, its **Payment Status** is **Refund Due** and Church Finance gets an alert. Refund it at the payment processor and cancel its collection or add a negative donation, then click **Payment**, then **Record Refund** on the sign-up (or **Record Refund** on the Form Response).
+When a paid sign-up is cancelled or declined, or loses its place, its **Payment Status** is **Refund Due** and Church Finance gets an alert. Refund it at the payment processor and cancel its collection or add a negative donation, then click **Actions**, then **Record Refund** on the sign-up. For a paid form, refund it at the payment processor, then open the Form Response and click **Record Refund**.
 
 ## With more than one church
 

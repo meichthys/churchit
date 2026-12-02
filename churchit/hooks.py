@@ -106,6 +106,7 @@ web_include_js = [
 	"/assets/churchit/js/nav_active_state.js",
 	"/assets/churchit/js/pwa.js",
 	"/assets/churchit/js/questions.js",
+	"/assets/churchit/js/login_portal_button.js",
 ]
 
 # include js, css files in header of web form
@@ -119,6 +120,8 @@ web_include_js = [
 doctype_js = {
 	# Filters the payments app's unfiltered "Gateway Settings" doctype picker.
 	"Payment Gateway": "public/js/payment_gateway.js",
+	# Suggests the states of the address's country.
+	"Address": "public/js/address.js",
 	# Offers to un-publish the Web Page behind a removed navbar/footer link.
 	"Website Settings": "public/js/website_settings.js",
 	# A QR code of a web form's address, to print on a bulletin or a welcome card.
@@ -448,6 +451,7 @@ doc_events = {
 		],
 	},
 	"Address": {
+		"validate": "churchit.church_people.address_states.set_state",
 		"on_update": "churchit.church_people.geocoding.queue_geocode",
 	},
 	"Communication": {
@@ -622,6 +626,7 @@ scheduler_events = {
 		"churchit.church_missions.doctype.missionary.missionary.create_missionary_expenses",
 		"churchit.church_people.doctype.background_check.background_check.expire_background_checks",
 		"churchit.church_people.derived.refresh_daily",
+		"churchit.church_people.doctype.position_type.position_type.end_aged_out_positions",
 		"churchit.church_people.summaries.refresh_daily",
 		"churchit.church_ministries.doctype.ministry_team_assignment.ministry_team_assignment.send_team_emails",
 		"churchit.church_people.followup.wake_snoozed_cards",

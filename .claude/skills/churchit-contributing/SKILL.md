@@ -96,7 +96,7 @@ See "Commits" and "Pull requests" below. Do not push or open the pull request un
 
 ### JavaScript
 
-- Pre-commit runs prettier and eslint. Add a global that churchit defines for the browser, such as `church`, to `.eslintrc`.
+- Pre-commit runs prettier and eslint. Add a global that churchit defines for the browser, such as `church`, to the `globals` list of `eslint.config.js`.
 - Wrap user-facing text in `__()`.
 - Call a read method with GET: `frappe.xcall(method, args, "GET")`.
 - Read church state from `frappe.boot.churchit`, not from a server call.

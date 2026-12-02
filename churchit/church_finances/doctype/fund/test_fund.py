@@ -11,6 +11,7 @@ from frappe.utils import now
 from churchit.church_finances.doctype.fund.fund import (
 	add_transaction,
 	format_amount,
+	get_default_fund,
 	remove_transactions,
 	warn_of_negative_balance,
 )
@@ -261,3 +262,56 @@ class TestFundNamesAcrossChurches(RollbackEachTest):
 		theirs.is_shared = 1
 
 		self.assertRaises(frappe.ValidationError, theirs.save, ignore_permissions=True)
+
+
+class TestDefaultFund(RollbackEachTest):
+	def fund(self, name, **values):
+		return frappe.get_doc({"doctype": "Fund", "fund": name, **values}).insert(ignore_permissions=True)
+
+	def test_ticking_a_second_default_clears_the_first(self):
+		first = self.fund("_Test Default A", is_default=1)
+		second = self.fund("_Test Default B", is_default=1)
+
+		self.assertFalse(frappe.db.get_value("Fund", first.name, "is_default"))
+		self.assertTrue(frappe.db.get_value("Fund", second.name, "is_default"))
+
+	def test_get_default_fund_returns_the_ticked_fund(self):
+		self.fund("_Test Default Plain")
+		chosen = self.fund("_Test Default Chosen", is_default=1)
+
+		self.assertEqual(get_default_fund(church=""), chosen.name)
+
+	def test_get_default_fund_is_none_when_no_fund_is_ticked(self):
+		self.fund("_Test Default None")
+		self.assertIsNone(get_default_fund(church=""))
+
+
+class TestDefaultFundAcrossChurches(RollbackEachTest):
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		_root, cls.branch_a, cls.branch_b = make_two_churches()
+		cls.addClassCleanup(frappe.clear_cache)
+
+	def fund(self, church, name="_Test Default Scoped Fund", **values):
+		return frappe.get_doc({"doctype": "Fund", "fund": name, "church": church, **values}).insert(
+			ignore_permissions=True
+		)
+
+	def test_each_church_keeps_its_own_default(self):
+		a = self.fund(self.branch_a, "_Test Default A Fund", is_default=1)
+		b = self.fund(self.branch_b, "_Test Default B Fund", is_default=1)
+
+		self.assertEqual(get_default_fund(self.branch_a), a.name)
+		self.assertEqual(get_default_fund(self.branch_b), b.name)
+
+	def test_a_shared_default_serves_a_church_that_has_none(self):
+		shared = self.fund(self.branch_a, "_Test Shared Default Fund", is_shared=1, is_default=1)
+
+		self.assertEqual(get_default_fund(self.branch_b), shared.name)
+
+	def test_a_branchs_own_default_wins_over_a_shared_default(self):
+		self.fund(self.branch_a, "_Test Shared Over Branch", is_shared=1, is_default=1)
+		own = self.fund(self.branch_b, "_Test Branch Own Default", is_default=1)
+
+		self.assertEqual(get_default_fund(self.branch_b), own.name)

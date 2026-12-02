@@ -36,7 +36,7 @@ Each donation row has **Person**, **Amount**, **Fund**, **Check #** and **Paymen
 
 - In **Person**, type a name or an envelope number to find the giver. Link every gift that you can to a person: only linked gifts are on giving statements and personal reports. A gift with the Payment Type **Check** must have a Person and a Check #.
 
-- Press Tab to move to the next column. Tab in Payment Type adds a new row. A new row starts with the fund and the payment type of the row above it. The first row uses the **Default Fund** of **Giving Settings**.
+- Press Tab to move to the next column. Tab in Payment Type adds a new row. A new row starts with the fund and the payment type of the row above it. The first row uses the fund that is marked as the **Default Fund**.
 
 - When one check is for two funds, enter it as two donations, one for each fund, with the same check number.
 
