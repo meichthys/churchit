@@ -193,7 +193,6 @@
   },
   {
    "allow_in_quick_entry": 1,
-   "depends_on": "eval:[\"Male\", \"Female\"].includes(doc.gender)",
    "fieldname": "family",
    "fieldtype": "Link",
    "in_list_view": 1,
@@ -397,7 +396,7 @@
   {
    "allow_in_quick_entry": 1,
    "default": "Unverified",
-   "description": "Family, Marital Status and Spouse stay hidden until the gender is Male or Female.",
+   "description": "Marital Status and Spouse stay hidden until the gender is Male or Female.",
    "fieldname": "gender",
    "fieldtype": "Select",
    "label": "Gender",
@@ -1051,7 +1050,7 @@
    "link_fieldname": "person"
   }
  ],
- "modified": "2026-12-01 23:00:00.000000",
+ "modified": "2026-12-01 23:05:00.000000",
  "modified_by": "Administrator",
  "module": "Church People",
  "name": "Person",
