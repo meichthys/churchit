@@ -44,7 +44,7 @@ BLOCK_ROWS = {
 BLOCK_ORDER = ("paragraph", "onboarding", "shortcut", "number_card", "chart")
 
 # A count shortcut spans every church's records, so these doctypes get none.
-DOCTYPES_WITHOUT_COUNT_SHORTCUTS = ("Person", "Family")
+DOCTYPES_WITHOUT_COUNT_SHORTCUTS = ("Cit Person", "Cit Family")
 
 # The most of each block a module workspace shows. A shortcut to a page (a Page or a URL, such as the
 # Rolodex, a station or a map) does not count as an attention shortcut.
@@ -178,12 +178,12 @@ class TestWorkspaceHygiene(FrappeTestCase):
 
 	def test_conditions_with_javascript_dates_are_read(self):
 		week = (
-			'[["Function", "start_date", "between", '
+			'[["Cit Event", "start_date", "between", '
 			"[frappe.datetime.get_today(), frappe.datetime.add_days(frappe.datetime.get_today(), 7)]]]"
 		)
 		self.assertFalse(has_five_parts(week))
-		self.assertFalse(has_five_parts('[["Care Request", "caregiver", "=", frappe.session.user]]'))
-		self.assertTrue(has_five_parts('[["Function", "start_date", ">=", frappe.datetime.get_today(), 1]]'))
+		self.assertFalse(has_five_parts('[["Cit Care Request", "caregiver", "=", frappe.session.user]]'))
+		self.assertTrue(has_five_parts('[["Cit Event", "start_date", ">=", frappe.datetime.get_today(), 1]]'))
 
 	def test_shortcut_colors_come_from_frappes_list(self):
 		colors = get_frappe_shortcut_colors()

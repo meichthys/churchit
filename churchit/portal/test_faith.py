@@ -6,18 +6,18 @@ from unittest.mock import patch
 import frappe
 from frappe.exceptions import PermissionError, ValidationError
 
-from churchit.church_study.doctype.bible_memory_item.bible_memory_item import (
+from churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item import (
 	assign_memory,
 	complete_session,
 	record_mistake,
 )
-from churchit.church_website.pages import sync_page_switches
+from churchit.cit_website.pages import sync_page_switches
 from churchit.portal import faith
 from churchit.portal.test_boot import switch_page
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
-	make_function,
+	make_event,
 	make_person,
 	make_translation,
 	make_two_churches,
@@ -51,7 +51,7 @@ class FaithTestCase(RollbackEachTest):
 	def make_item(self, user=None, **values):
 		return frappe.get_doc(
 			{
-				"doctype": "Bible Memory Item",
+				"doctype": "Cit Bible Memory Item",
 				"bible_reference": REFERENCE,
 				"translation": self.translation,
 				"user": user or self.member,
@@ -63,7 +63,9 @@ class FaithTestCase(RollbackEachTest):
 		frappe.set_user(self.manager)
 		assign_memory(REFERENCE, self.translation, users=[self.member])
 		frappe.set_user(self.member)
-		return frappe.db.get_value("Bible Memory Item", {"user": self.member, "bible_reference": REFERENCE})
+		return frappe.db.get_value(
+			"Cit Bible Memory Item", {"user": self.member, "bible_reference": REFERENCE}
+		)
 
 
 class TestMemoryList(FaithTestCase):
@@ -94,8 +96,8 @@ class TestMemoryList(FaithTestCase):
 		self.assertEqual(item["assigned_by_name"], "Manager")
 
 	def test_a_translation_with_no_text_gets_no_preview_and_no_download(self):
-		frappe.db.set_value("Bible Translation", self.translation, "status", "No Text")
-		frappe.clear_document_cache("Bible Translation", self.translation)
+		frappe.db.set_value("Cit Bible Translation", self.translation, "status", "No Text")
+		frappe.clear_document_cache("Cit Bible Translation", self.translation)
 		self.make_item()
 		frappe.set_user(self.member)
 
@@ -124,7 +126,7 @@ class TestAddAndRemove(FaithTestCase):
 
 		result = faith.add_memory_item("jn 1:1", self.translation)
 
-		item = frappe.get_doc("Bible Memory Item", result["name"])
+		item = frappe.get_doc("Cit Bible Memory Item", result["name"])
 		self.assertEqual((item.user, item.bible_reference, item.assigned_by), (self.member, REFERENCE, None))
 
 	def test_refuses_a_reference_that_cannot_be_read_and_a_duplicate(self):
@@ -137,8 +139,8 @@ class TestAddAndRemove(FaithTestCase):
 			faith.add_memory_item(REFERENCE, self.translation)
 
 	def test_refuses_a_translation_that_is_not_readable(self):
-		frappe.db.set_value("Bible Translation", self.translation, "status", "Failed")
-		frappe.clear_document_cache("Bible Translation", self.translation)
+		frappe.db.set_value("Cit Bible Translation", self.translation, "status", "Failed")
+		frappe.clear_document_cache("Cit Bible Translation", self.translation)
 		frappe.set_user(self.member)
 
 		with self.assertRaises(PermissionError):
@@ -152,7 +154,7 @@ class TestAddAndRemove(FaithTestCase):
 		faith.remove_memory_item(own.name)
 		faith.remove_memory_item(assigned)
 
-		self.assertFalse(frappe.db.exists("Bible Memory Item", {"user": self.member}))
+		self.assertFalse(frappe.db.exists("Cit Bible Memory Item", {"user": self.member}))
 
 	def test_refuses_removing_another_members_passage(self):
 		theirs = self.make_item(self.other)
@@ -161,7 +163,7 @@ class TestAddAndRemove(FaithTestCase):
 		with self.assertRaises(PermissionError):
 			faith.remove_memory_item(theirs.name)
 
-		self.assertTrue(frappe.db.exists("Bible Memory Item", theirs.name))
+		self.assertTrue(frappe.db.exists("Cit Bible Memory Item", theirs.name))
 
 	def test_a_manager_cannot_remove_through_the_app_what_is_not_theirs(self):
 		theirs = self.make_item(self.member)
@@ -189,7 +191,7 @@ class TestAssignedPassage(FaithTestCase):
 		with patch(PUBLISH) as publish:
 			assign_memory(REFERENCE, self.translation, users=[self.member])
 
-		name = frappe.db.get_value("Bible Memory Item", {"user": self.member})
+		name = frappe.db.get_value("Cit Bible Memory Item", {"user": self.member})
 		publish.assert_any_call(
 			"churchit_portal", {"topic": "memory", "name": name}, user=self.member, after_commit=True
 		)
@@ -215,12 +217,12 @@ class TestAssignedPassage(FaithTestCase):
 
 		for user in (self.member, staff):
 			frappe.set_user(user)
-			self.assertEqual(frappe.get_list("Bible Memory Item", filters={"user": self.other}), [])
+			self.assertEqual(frappe.get_list("Cit Bible Memory Item", filters={"user": self.other}), [])
 
 	def test_practice_refuses_text_that_is_not_readable(self):
 		item = self.make_item()
-		frappe.db.set_value("Bible Translation", self.translation, "status", "Failed")
-		frappe.clear_document_cache("Bible Translation", self.translation)
+		frappe.db.set_value("Cit Bible Translation", self.translation, "status", "Failed")
+		frappe.clear_document_cache("Cit Bible Translation", self.translation)
 		frappe.set_user(self.member)
 
 		with self.assertRaises(ValidationError):
@@ -231,17 +233,17 @@ class TestAssignedPassage(FaithTestCase):
 		frappe.set_user(self.member)
 
 		with self.assertRaises(PermissionError):
-			frappe.client.set_value("Bible Memory Item", theirs.name, "user", self.member)
+			frappe.client.set_value("Cit Bible Memory Item", theirs.name, "user", self.member)
 
-		self.assertEqual(frappe.db.get_value("Bible Memory Item", theirs.name, "user"), self.other)
+		self.assertEqual(frappe.db.get_value("Cit Bible Memory Item", theirs.name, "user"), self.other)
 
 	def test_a_manager_can_still_change_the_user_of_an_item(self):
 		item = self.make_item(self.other)
 		frappe.set_user(self.manager)
 
-		frappe.client.set_value("Bible Memory Item", item.name, "user", self.member)
+		frappe.client.set_value("Cit Bible Memory Item", item.name, "user", self.member)
 
-		self.assertEqual(frappe.db.get_value("Bible Memory Item", item.name, "user"), self.member)
+		self.assertEqual(frappe.db.get_value("Cit Bible Memory Item", item.name, "user"), self.member)
 
 	def test_the_list_names_each_translation(self):
 		frappe.set_user(self.member)
@@ -252,15 +254,15 @@ class TestAssignedPassage(FaithTestCase):
 
 
 class TestBulletins(FaithTestCase):
-	def make_bulletin(self, function_name, church, publish=1):
-		function = make_function(function_name, church=church)
-		return frappe.get_doc({"doctype": "Bulletin", "function": function.name, "publish": publish}).insert(
+	def make_bulletin(self, event_name, church, publish=1):
+		event = make_event(event_name, church=church)
+		return frappe.get_doc({"doctype": "Cit Bulletin", "event": event.name, "publish": publish}).insert(
 			ignore_permissions=True
 		)
 
 	def test_lists_this_churchs_published_bulletins_with_both_links(self):
 		for church in (self.church_a, self.church_b):
-			frappe.db.set_value("Church", church, "publish", 1)
+			frappe.db.set_value("Cit Church", church, "publish", 1)
 		mine = self.make_bulletin("_Test Faith Mine", self.church_a)
 		self.make_bulletin("_Test Faith Theirs", self.church_b)
 		self.make_bulletin("_Test Faith Draft", self.church_a, publish=0)

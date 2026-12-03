@@ -10,10 +10,10 @@ import frappe
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils.global_search import search, sync_global_search
 
-from churchit.church_people.privacy import PERSONAL_DOCTYPES, RECORDS_ABOUT_THE_PERSON, anonymize
-from churchit.church_people.test_household import link_user, make_household, set_adult_age
-from churchit.church_people.test_merge import make_family
-from churchit.patches.v1_0 import add_churchit_to_global_search
+from churchit.cit_people.privacy import PERSONAL_DOCTYPES, RECORDS_ABOUT_THE_PERSON, anonymize
+from churchit.cit_people.test_household import link_user, make_household, set_adult_age
+from churchit.cit_people.test_merge import make_family
+from churchit.patches.after_install import add_to_global_search, get_searched_doctypes
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
@@ -22,10 +22,10 @@ from churchit.tests.helpers import (
 	set_private_people,
 )
 
-SEARCHED_DOCTYPES = add_churchit_to_global_search.get_searched_doctypes()
+SEARCHED_DOCTYPES = get_searched_doctypes()
 # Records about one person's care, prayer or history, which the search bar never shows.
 SENSITIVE_DOCTYPES = {
-	"Prayer",
+	"Cit Prayer",
 	*(doctype for doctype, _field in PERSONAL_DOCTYPES + RECORDS_ABOUT_THE_PERSON),
 }
 SURNAME = "Zebulonquix"
@@ -46,7 +46,7 @@ def forget_search_rows(word: str, *records) -> None:
 
 def allow_searched_doctypes(case) -> None:
 	"""List the searched doctypes in Global Search Settings for the class of *case*, whatever the site holds."""
-	add_churchit_to_global_search.execute()
+	add_to_global_search(SEARCHED_DOCTYPES)
 	case.addClassCleanup(frappe.cache.hdel, "global_search", "search_priorities")
 
 
@@ -96,26 +96,26 @@ class TestAddChurchitToGlobalSearch(RollbackEachTest):
 
 	def test_the_missing_doctypes_go_first_and_their_records_are_indexed(self):
 		self.addCleanup(forget_search_rows, SURNAME)
-		self.set_listed("Web Page", "Group", "Contact")
+		self.set_listed("Web Page", "Cit Group", "Contact")
 		# A save only queues its search row, and the queue is written every 15 minutes.
-		group = frappe.get_doc({"doctype": "Group", "group_name": f"{SURNAME} Choir"}).insert(
+		group = frappe.get_doc({"doctype": "Cit Group", "group_name": f"{SURNAME} Choir"}).insert(
 			ignore_permissions=True
 		)
-		self.assertNotIn(("Group", group.name), found(SURNAME))
+		self.assertNotIn(("Cit Group", group.name), found(SURNAME))
 
-		add_churchit_to_global_search.execute()
-		add_churchit_to_global_search.execute()
+		add_to_global_search(SEARCHED_DOCTYPES)
+		add_to_global_search(SEARCHED_DOCTYPES)
 
-		missing = [doctype for doctype in SEARCHED_DOCTYPES if doctype != "Group"]
-		self.assertEqual(self.get_listed(), [*missing, "Web Page", "Group", "Contact"])
-		self.assertIn(("Group", group.name), found(SURNAME))
+		missing = [doctype for doctype in SEARCHED_DOCTYPES if doctype != "Cit Group"]
+		self.assertEqual(self.get_listed(), [*missing, "Web Page", "Cit Group", "Contact"])
+		self.assertIn(("Cit Group", group.name), found(SURNAME))
 
 	def test_a_later_addition_keeps_the_rows_the_site_took_out(self):
-		self.set_listed("Person", "Group", "Contact")
+		self.set_listed("Cit Person", "Cit Group", "Contact")
 
-		add_churchit_to_global_search.add_to_global_search(["Belief"])
+		add_to_global_search(["Cit Belief"])
 
-		self.assertEqual(self.get_listed(), ["Person", "Group", "Belief", "Contact"])
+		self.assertEqual(self.get_listed(), ["Cit Person", "Cit Group", "Cit Belief", "Contact"])
 
 	def test_a_row_of_an_uninstalled_apps_doctype_is_dropped(self):
 		self.set_listed("Contact")
@@ -132,7 +132,7 @@ class TestAddChurchitToGlobalSearch(RollbackEachTest):
 		).db_insert()
 		self.assertEqual(self.get_listed(), ["Contact", "Uninstalled App Record"])
 
-		add_churchit_to_global_search.execute()
+		add_to_global_search(SEARCHED_DOCTYPES)
 
 		self.assertEqual(self.get_listed(), [*SEARCHED_DOCTYPES, "Contact"])
 
@@ -165,11 +165,13 @@ class TestSearchFollowsReadPermission(FrappeTestCase):
 	def assert_finds_what_the_list_shows(self, user):
 		frappe.set_user(user)
 		listed = {
-			("Person", name)
-			for name in frappe.get_list("Person", filters={"last_name": SURNAME}, pluck="name")
+			("Cit Person", name)
+			for name in frappe.get_list("Cit Person", filters={"last_name": SURNAME}, pluck="name")
 		}
-		families = frappe.get_list("Family", filters={"family_name": ("like", f"%{SURNAME}%")}, pluck="name")
-		listed |= {("Family", name) for name in families}
+		families = frappe.get_list(
+			"Cit Family", filters={"family_name": ("like", f"%{SURNAME}%")}, pluck="name"
+		)
+		listed |= {("Cit Family", name) for name in families}
 
 		self.assertEqual(found(SURNAME), listed)
 		return listed
@@ -179,7 +181,7 @@ class TestSearchFollowsReadPermission(FrappeTestCase):
 
 		results = self.assert_finds_what_the_list_shows(self.manager_b)
 
-		self.assertTrue({("Person", self.person_a), ("Person", self.person_b)} <= results)
+		self.assertTrue({("Cit Person", self.person_a), ("Cit Person", self.person_b)} <= results)
 
 	def test_a_private_directory_hides_another_churchs_people_and_families(self):
 		set_private_people(True)
@@ -187,14 +189,16 @@ class TestSearchFollowsReadPermission(FrappeTestCase):
 
 		results = self.assert_finds_what_the_list_shows(self.manager_b)
 
-		self.assertIn(("Person", self.person_b), results)
-		self.assertNotIn(("Person", self.person_a), results)
-		self.assertNotIn(("Family", self.family_a), results)
+		self.assertIn(("Cit Person", self.person_b), results)
+		self.assertNotIn(("Cit Person", self.person_a), results)
+		self.assertNotIn(("Cit Family", self.family_a), results)
 
 	def test_a_portal_member_finds_only_their_own_household(self):
 		results = self.assert_finds_what_the_list_shows(self.member)
 
-		self.assertEqual(results, {("Person", self.father), ("Person", self.son), ("Family", self.family)})
+		self.assertEqual(
+			results, {("Cit Person", self.father), ("Cit Person", self.son), ("Cit Family", self.family)}
+		)
 
 
 class TestRemovePersonalData(RollbackEachTest):
@@ -210,7 +214,7 @@ class TestRemovePersonalData(RollbackEachTest):
 		family = make_family(f"{SURNAME} - {first_name}", person, wife)
 		sermon = frappe.get_doc(
 			{
-				"doctype": "Sermon",
+				"doctype": "Cit Sermon",
 				"title": f"{first_name} {SURNAME} {sermon_word}",
 				"prepared_by": person.name,
 			}
@@ -218,7 +222,8 @@ class TestRemovePersonalData(RollbackEachTest):
 		self.addCleanup(forget_search_rows, SURNAME, person, wife, family, sermon)
 		sync_global_search()
 		self.assertEqual(
-			found(first_name), {("Person", person.name), ("Family", family.name), ("Sermon", sermon.name)}
+			found(first_name),
+			{("Cit Person", person.name), ("Cit Family", family.name), ("Cit Sermon", sermon.name)},
 		)
 
 		anonymize(person.name)
@@ -226,7 +231,8 @@ class TestRemovePersonalData(RollbackEachTest):
 		self.assertEqual(found(first_name), set())
 		sync_global_search()
 		self.assertEqual(found(first_name), set())
-		self.assertEqual(found(sermon_word), {("Sermon", sermon.name)})
+		self.assertEqual(found(sermon_word), {("Cit Sermon", sermon.name)})
 		self.assertEqual(
-			found(SURNAME), {("Person", person.name), ("Person", wife.name), ("Family", family.name)}
+			found(SURNAME),
+			{("Cit Person", person.name), ("Cit Person", wife.name), ("Cit Family", family.name)},
 		)

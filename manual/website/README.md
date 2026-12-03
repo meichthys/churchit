@@ -1,6 +1,6 @@
 ---
 title: Website
-workspace: churchit/church_website/workspace/manual:_website/manual:_website.json
+workspace: churchit/cit_website/workspace/manual:_website/manual:_website.json
 desk_title: 🌐Website Manual
 ---
 Churchit gives your church two places on the internet. The **website** is public: anyone can read it without a login. It fills itself from your records, so when you publish a sermon, a belief, a missionary or an event, it shows on the website at once. The **member portal** is a private app for your members, where each person sees their own household, sign-ups, giving and groups.

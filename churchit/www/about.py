@@ -3,7 +3,7 @@
 
 from frappe.www.about import get_context as frappe_context
 
-from churchit.church_foundations.doctype.church.church import get_church
+from churchit.cit_foundations.doctype.cit_church.cit_church import get_church
 
 sitemap = 1
 

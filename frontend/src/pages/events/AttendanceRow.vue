@@ -1,6 +1,6 @@
 <template>
 	<IndexRow
-		:title="row.function_name"
+		:title="row.event_name"
 		:facts="row.start_date ? [] : [row.date_display]"
 		:fresh="fresh"
 	>
@@ -16,7 +16,7 @@
 				:model-value="row.attendance_type"
 				:options="options"
 				:disabled="change.loading"
-				:aria-label="__('Your attendance at {0}', [row.function_name])"
+				:aria-label="__('Your attendance at {0}', [row.event_name])"
 				@update:model-value="save"
 			/>
 			<StatusBadge
@@ -50,8 +50,8 @@ const emit = defineEmits<{ changed: [] }>();
 
 const change = useFrappeAction<
 	unknown,
-	{ function: string; attendance_type: string }
->("churchit.church_ministries.member_attendance.change_own_attendance");
+	{ event: string; attendance_type: string }
+>("churchit.cit_ministries.member_attendance.change_own_attendance");
 
 const CHOICE_LABELS: Record<string, string> = {
 	Confirmed: __("I was there"),
@@ -89,7 +89,7 @@ const theme = computed(() =>
 async function save(value: string) {
 	try {
 		await change.submit({
-			function: props.row.function,
+			event: props.row.event,
 			attendance_type: value,
 		});
 		toast.success(__("Saved."));

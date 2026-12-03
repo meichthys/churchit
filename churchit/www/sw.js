@@ -44,7 +44,7 @@ self.addEventListener("fetch", (event) => {
 	}
 });
 
-// Web Push from churchit.church_communications.push: the payload is JSON with title, body and url.
+// Web Push from churchit.cit_communications.push: the payload is JSON with title, body and url.
 self.addEventListener("push", (event) => {
 	const message = event.data ? event.data.json() : {};
 	event.waitUntil(

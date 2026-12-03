@@ -6,7 +6,7 @@
 
    Colors come only from Frappe's Espresso tokens (--surface-*, --ink-*,
    --outline-*), which frappe-ui shares, and from --accent. The Website Theme's
-   palette sets them (church_website/palette.py); the Standard theme keeps
+   palette sets them (cit_website/palette.py); the Standard theme keeps
    Frappe's own values. The shared type and rules are in order_of_service.css,
    the fonts in fonts.css.
    ========================================================================== */
@@ -667,7 +667,7 @@ a.es-button {
 
 /* The brand links home, so the menu button's list leaves out the Home link.
    A signed-in visitor's navbar on a multi-church site also holds Locations and
-   Members' Corner (body.has-locations-menu, set by church_website/context.py),
+   Members' Corner (body.has-locations-menu, set by cit_website/context.py),
    so Home leaves the bar below 1280px too, to keep the links on one row. */
 @media (max-width: 1199.98px) {
   .navbar-collapse
@@ -1036,7 +1036,7 @@ body[frappe-session-status="logged-in"] .btn-login-area {
 }
 
 /* ---- The church's blocks ------------------------------------------------------
-   church_website/web_template: the blocks a Page Builder Web Page, such as the
+   cit_website/web_template: the blocks a Page Builder Web Page, such as the
    home page, is built from. Frappe draws each in its own section and container;
    these set what is inside in the Order of Service look, closer together than
    Frappe's own sections. */

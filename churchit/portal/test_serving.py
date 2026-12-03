@@ -8,15 +8,15 @@ from unittest.mock import patch
 import frappe
 from frappe.utils import add_days, add_to_date, getdate, now_datetime
 
-from churchit.church_foundations.church_access import set_user_church
-from churchit.church_operations.doctype.room_booking.test_room_request import make_room
-from churchit.church_website.pages import sync_page_switches
+from churchit.cit_foundations.church_access import set_user_church
+from churchit.cit_operations.doctype.cit_room_booking.test_room_request import make_room
+from churchit.cit_website.pages import sync_page_switches
 from churchit.portal import serving
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
 	ensure_user,
-	make_function,
+	make_event,
 	make_person,
 	make_team_assignment,
 	make_team_position,
@@ -25,7 +25,7 @@ from churchit.tests.helpers import (
 
 
 def ministry_name_of(name):
-	return frappe.db.get_value("Ministry", name, "ministry_name")
+	return frappe.db.get_value("Cit Ministry", name, "ministry_name")
 
 
 PUBLISH = "churchit.portal.realtime.frappe.publish_realtime"
@@ -40,7 +40,7 @@ class TestServing(RollbackEachTest):
 		cls.member = make_person("_Test Portal Serving", "Member", church=cls.branch_a, user=cls.email)
 		cls.other = make_person("_Test Portal Serving", "Other", church=cls.branch_a)
 		ministry = ensure(
-			"Ministry",
+			"Cit Ministry",
 			{"ministry_name": "_Test Portal Ministry"},
 			{"ministry_name": "_Test Portal Ministry", "church": cls.branch_a},
 		)
@@ -50,11 +50,11 @@ class TestServing(RollbackEachTest):
 			ministry_name=ministry_name_of(ministry),
 			church=cls.branch_a,
 		)
-		function = make_function(
+		event = make_event(
 			"_Test Portal Serving Sunday", start_date=add_days(getdate(), 5), church=cls.branch_a
 		)
-		cls.mine = make_team_assignment(function.name, cls.position.name, cls.member.name)
-		cls.theirs = make_team_assignment(function.name, cls.position.name, cls.other.name)
+		cls.mine = make_team_assignment(event.name, cls.position.name, cls.member.name)
+		cls.theirs = make_team_assignment(event.name, cls.position.name, cls.other.name)
 		cls.addClassCleanup(frappe.clear_cache)
 
 	def setUp(self):
@@ -77,7 +77,7 @@ class TestServing(RollbackEachTest):
 		self.assertIn("_Test Portal Greeter", row["position"])
 
 	def test_an_accepted_assignment_needs_no_answer(self):
-		frappe.db.set_value("Ministry Team Assignment", self.mine.name, "status", "Accepted")
+		frappe.db.set_value("Cit Ministry Team Assignment", self.mine.name, "status", "Accepted")
 
 		row = serving.get_serving()["assignments"][0]
 
@@ -87,7 +87,7 @@ class TestServing(RollbackEachTest):
 	def test_blocks_and_positions_are_the_members_own(self):
 		frappe.get_doc(
 			{
-				"doctype": "Ministry Team Block",
+				"doctype": "Cit Ministry Team Block",
 				"person": self.member.name,
 				"from_date": add_days(getdate(), 2),
 				"to_date": add_days(getdate(), 3),
@@ -95,7 +95,7 @@ class TestServing(RollbackEachTest):
 		).insert(ignore_permissions=True)
 		frappe.get_doc(
 			{
-				"doctype": "Ministry Team Block",
+				"doctype": "Cit Ministry Team Block",
 				"person": self.other.name,
 				"from_date": add_days(getdate(), 2),
 				"to_date": add_days(getdate(), 3),
@@ -129,30 +129,30 @@ class TestServing(RollbackEachTest):
 	def switch_off(self, route):
 		frappe.set_user("Administrator")
 		sync_page_switches()
-		features = frappe.get_single("Church Features")
+		features = frappe.get_single("Cit Features")
 		features.get("website_pages", {"route": route})[0].enabled = 0
 		features.save()
 		frappe.clear_cache()
 		frappe.set_user(self.email)
 
 	def test_only_an_https_meeting_link_is_sent(self):
-		function = frappe.db.get_value("Ministry Team Assignment", self.mine.name, "function")
-		frappe.db.set_value("Function", function, "meeting_url", "javascript:alert(1)")
+		event = frappe.db.get_value("Cit Ministry Team Assignment", self.mine.name, "event")
+		frappe.db.set_value("Cit Event", event, "meeting_url", "javascript:alert(1)")
 
 		self.assertIsNone(serving.get_serving()["assignments"][0]["meeting_url"])
 
-		frappe.db.set_value("Function", function, "meeting_url", "https://example.com/meet")
+		frappe.db.set_value("Cit Event", event, "meeting_url", "https://example.com/meet")
 		self.assertEqual(serving.get_serving()["assignments"][0]["meeting_url"], "https://example.com/meet")
 
-	def test_a_function_is_read_once_for_several_assignments(self):
+	def test_an_event_is_read_once_for_several_assignments(self):
 		second = make_team_position(
 			"_Test Portal Usher",
 			[self.member.name],
 			ministry_name=ministry_name_of(self.position.ministry),
 			church=self.branch_a,
 		)
-		function = frappe.db.get_value("Ministry Team Assignment", self.mine.name, "function")
-		make_team_assignment(function, second.name, self.member.name)
+		event = frappe.db.get_value("Cit Ministry Team Assignment", self.mine.name, "event")
+		make_team_assignment(event, second.name, self.member.name)
 
 		with patch.object(serving, "get_team_schedule", wraps=serving.get_team_schedule) as schedule:
 			rows = serving.get_serving()["assignments"]
@@ -171,12 +171,12 @@ class TestServing(RollbackEachTest):
 
 	def test_a_declined_replacement_tells_the_person_who_asked(self):
 		frappe.set_user("Administrator")
-		function = frappe.db.get_value("Ministry Team Assignment", self.mine.name, "function")
-		frappe.delete_doc("Ministry Team Assignment", self.theirs.name, force=True)
+		event = frappe.db.get_value("Cit Ministry Team Assignment", self.mine.name, "event")
+		frappe.delete_doc("Cit Ministry Team Assignment", self.theirs.name, force=True)
 		request = frappe.get_doc(
 			{
-				"doctype": "Ministry Team Assignment",
-				"function": function,
+				"doctype": "Cit Ministry Team Assignment",
+				"event": event,
 				"position": self.position.name,
 				"person": self.other.name,
 				"replaces": self.mine.name,
@@ -201,7 +201,7 @@ class TestServing(RollbackEachTest):
 		frappe.set_user("Administrator")
 
 		with patch(PUBLISH) as publish:
-			frappe.delete_doc("Ministry Team Assignment", self.mine.name, force=True)
+			frappe.delete_doc("Cit Ministry Team Assignment", self.mine.name, force=True)
 
 		publish.assert_any_call(
 			"churchit_portal",
@@ -211,13 +211,13 @@ class TestServing(RollbackEachTest):
 		)
 
 	def test_a_new_assignment_tells_the_person_once_committed(self):
-		function = make_function(
+		event = make_event(
 			"_Test Portal Serving Later", start_date=add_days(getdate(), 6), church=self.branch_a
 		)
 		frappe.set_user("Administrator")
 
 		with patch(PUBLISH) as publish:
-			assignment = make_team_assignment(function.name, self.position.name, self.member.name)
+			assignment = make_team_assignment(event.name, self.position.name, self.member.name)
 
 		publish.assert_any_call(
 			"churchit_portal",
@@ -254,9 +254,9 @@ class TestRooms(RollbackEachTest):
 		frappe.flags.in_web_form = False
 		frappe.set_user("Administrator")
 		for name in frappe.get_all(
-			"Room Booking", filters={"room": ("in", [self.room_a, self.room_b])}, pluck="name"
+			"Cit Room Booking", filters={"room": ("in", [self.room_a, self.room_b])}, pluck="name"
 		):
-			frappe.delete_doc("Room Booking", name, force=True, ignore_permissions=True)
+			frappe.delete_doc("Cit Room Booking", name, force=True, ignore_permissions=True)
 		super().tearDown()
 
 	def book(self, hour=9, room=None, **values):
@@ -278,7 +278,7 @@ class TestRooms(RollbackEachTest):
 	def test_a_request_takes_the_members_own_person_and_lists_for_them_only(self):
 		result = self.book()
 
-		self.assertEqual(frappe.db.get_value("Room Booking", result["name"], "requester"), self.member)
+		self.assertEqual(frappe.db.get_value("Cit Room Booking", result["name"], "requester"), self.member)
 		self.assertEqual([row["name"] for row in serving.get_room_requests()["items"]], [result["name"]])
 		frappe.set_user(self.other_email)
 		self.assertEqual(serving.get_room_requests()["items"], [])
@@ -289,12 +289,12 @@ class TestRooms(RollbackEachTest):
 
 	def test_the_member_rules_hold_even_for_staff_with_a_person(self):
 		frappe.set_user("Administrator")
-		frappe.db.set_value("Person", self.member, "user", "Administrator")
+		frappe.db.set_value("Cit Person", self.member, "user", "Administrator")
 		past = add_to_date(now_datetime(), hours=-3)
 
 		with self.assertRaisesRegex(frappe.ValidationError, "has not passed yet"):
 			serving.request_room(self.room_a, str(past), str(add_to_date(past, hours=1)), "_Test late")
-		frappe.db.set_value("Person", self.member, "user", self.email)
+		frappe.db.set_value("Cit Person", self.member, "user", self.email)
 
 	def test_another_members_request_cannot_be_read_or_changed(self):
 		name = self.book()["name"]
@@ -328,7 +328,7 @@ class TestRooms(RollbackEachTest):
 
 	def test_a_cancelled_request_cannot_be_changed(self):
 		name = self.book()["name"]
-		frappe.db.set_value("Room Booking", name, "status", "Cancelled")
+		frappe.db.set_value("Cit Room Booking", name, "status", "Cancelled")
 
 		with self.assertRaises(frappe.PermissionError):
 			serving.update_room_request(
@@ -339,7 +339,7 @@ class TestRooms(RollbackEachTest):
 		name = self.book()["name"]
 		frappe.set_user("Administrator")
 		sync_page_switches()
-		features = frappe.get_single("Church Features")
+		features = frappe.get_single("Cit Features")
 		features.get("website_pages", {"route": "room-request"})[0].enabled = 0
 		features.save()
 		frappe.clear_cache()
@@ -369,7 +369,7 @@ class TestRooms(RollbackEachTest):
 
 	def test_a_denied_request_cannot_be_changed(self):
 		name = self.book()["name"]
-		frappe.db.set_value("Room Booking", name, "status", "Denied")
+		frappe.db.set_value("Cit Room Booking", name, "status", "Denied")
 
 		self.assertFalse(serving.get_room_request(name)["can_edit"])
 		with self.assertRaises(frappe.PermissionError):
@@ -381,7 +381,7 @@ class TestRooms(RollbackEachTest):
 		name = self.book()["name"]
 		past = add_to_date(now_datetime(), days=-2)
 		frappe.db.set_value(
-			"Room Booking", name, {"start_datetime": past, "end_datetime": add_to_date(past, hours=1)}
+			"Cit Room Booking", name, {"start_datetime": past, "end_datetime": add_to_date(past, hours=1)}
 		)
 
 		self.assertFalse(serving.get_room_request(name)["can_edit"])
@@ -396,7 +396,7 @@ class TestRooms(RollbackEachTest):
 		past_start = add_to_date(now_datetime(), days=-2)
 		past = self.book(hour=15)["name"]
 		frappe.db.set_value(
-			"Room Booking",
+			"Cit Room Booking",
 			past,
 			{"start_datetime": past_start, "end_datetime": add_to_date(past_start, hours=1)},
 		)
@@ -419,7 +419,7 @@ class TestRooms(RollbackEachTest):
 		frappe.set_user("Administrator")
 
 		with patch(PUBLISH) as publish:
-			frappe.delete_doc("Room Booking", name, force=True)
+			frappe.delete_doc("Cit Room Booking", name, force=True)
 
 		publish.assert_any_call(
 			"churchit_portal", {"topic": "rooms", "name": name}, user=self.email, after_commit=True
@@ -431,7 +431,7 @@ class TestRooms(RollbackEachTest):
 		frappe.set_user("Administrator")
 
 		with patch(PUBLISH) as publish:
-			booking = frappe.get_doc("Room Booking", name)
+			booking = frappe.get_doc("Cit Room Booking", name)
 			booking.status = "Approved"
 			booking.save()
 

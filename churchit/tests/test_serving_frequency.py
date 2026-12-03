@@ -6,19 +6,19 @@
 import frappe
 from frappe.utils import add_days, getdate
 
-from churchit.church_ministries.availability import get_problems, is_available
-from churchit.church_ministries.doctype.function.function import get_time_window
-from churchit.church_ministries.member_ministry_team import get_own_positions, set_own_frequency
+from churchit.cit_ministries.availability import get_problems, is_available
+from churchit.cit_ministries.doctype.cit_event.cit_event import get_time_window
+from churchit.cit_ministries.member_ministry_team import get_own_positions, set_own_frequency
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
-	make_function,
+	make_event,
 	make_person,
 	make_team_assignment,
 	make_team_position,
 )
 
-ROW = "Ministry Team Position Person"
+ROW = "Cit Ministry Team Position Person"
 
 
 class TestServingFrequency(RollbackEachTest):
@@ -41,7 +41,7 @@ class TestServingFrequency(RollbackEachTest):
 	def set_limit(self, person, limit):
 		row = frappe.db.get_value(ROW, {"parent": self.greeter.name, "person": person})
 		frappe.db.set_value(ROW, row, "max_times_per_month", limit)
-		frappe.clear_document_cache("Ministry Team Position", self.greeter.name)
+		frappe.clear_document_cache("Cit Ministry Team Position", self.greeter.name)
 
 	def test_a_member_sees_and_sets_how_often_they_serve_in_their_positions(self):
 		frappe.set_user(self.email)
@@ -53,7 +53,7 @@ class TestServingFrequency(RollbackEachTest):
 		)
 		frappe.set_user("Administrator")
 		self.assertEqual(self.limit_of(self.greeter, self.stranger), 0)
-		position = frappe.get_cached_doc("Ministry Team Position", self.greeter.name)
+		position = frappe.get_cached_doc("Cit Ministry Team Position", self.greeter.name)
 		self.assertEqual([row.max_times_per_month for row in position.people], [2, 0])
 
 	def test_a_member_sets_only_their_own_row(self):
@@ -70,7 +70,7 @@ class TestServingFrequency(RollbackEachTest):
 		self.assertEqual(self.limit_of(self.greeter, self.member), 0)
 
 	def test_a_desk_form_opened_before_the_member_set_their_value_cannot_overwrite_it(self):
-		stale = frappe.get_doc("Ministry Team Position", self.greeter.name)
+		stale = frappe.get_doc("Cit Ministry Team Position", self.greeter.name)
 		frappe.set_user(self.email)
 		set_own_frequency(self.greeter.name, 3)
 
@@ -88,10 +88,10 @@ class TestServingFrequency(RollbackEachTest):
 
 	def test_a_person_at_their_monthly_limit_is_not_available_and_the_assignment_warns(self):
 		day = getdate("2031-07-06")
-		served = make_function("_Test Frequency First", start_date=day)
-		declined = make_function("_Test Frequency Declined", start_date=add_days(day, 1))
-		next_month = make_function("_Test Frequency August", start_date="2031-08-03")
-		sunday = make_function("_Test Frequency Sunday", start_date=add_days(day, 7))
+		served = make_event("_Test Frequency First", start_date=day)
+		declined = make_event("_Test Frequency Declined", start_date=add_days(day, 1))
+		next_month = make_event("_Test Frequency August", start_date="2031-08-03")
+		sunday = make_event("_Test Frequency Sunday", start_date=add_days(day, 7))
 		make_team_assignment(served.name, self.greeter.name, self.member, status="Accepted")
 		make_team_assignment(declined.name, self.greeter.name, self.member, status="Declined")
 		start, end = get_time_window(sunday)
@@ -109,18 +109,18 @@ class TestServingFrequency(RollbackEachTest):
 		self.set_limit(self.member, 0)
 		self.assertTrue(is_available(self.member, start, end, self.greeter.name, sunday.name))
 
-	def test_the_function_being_assigned_does_not_count_against_the_limit(self):
-		sunday = make_function("_Test Frequency Own", start_date="2031-07-13")
+	def test_the_event_being_assigned_does_not_count_against_the_limit(self):
+		sunday = make_event("_Test Frequency Own", start_date="2031-07-13")
 		make_team_assignment(sunday.name, self.greeter.name, self.member)
 		self.set_limit(self.member, 1)
 
 		self.assertTrue(is_available(self.member, *get_time_window(sunday), self.greeter.name, sunday.name))
 
-	def assignment(self, function):
+	def assignment(self, event):
 		return frappe.get_doc(
 			{
-				"doctype": "Ministry Team Assignment",
-				"function": function.name,
+				"doctype": "Cit Ministry Team Assignment",
+				"event": event.name,
 				"position": self.greeter.name,
 				"person": self.member,
 			}

@@ -3,7 +3,7 @@
 		<p class="text-lg text-ink-gray-6 md:text-md">
 			{{
 				__(
-					"See the functions you accepted in the calendar on your phone or computer. It keeps itself up to date.",
+					"See the events you accepted in the calendar on your phone or computer. It keeps itself up to date.",
 				)
 			}}
 		</p>
@@ -71,7 +71,7 @@ const emit = defineEmits<{ changed: [] }>();
 
 const copied = ref(false);
 const makeKey = useFrappeAction(
-	"churchit.church_ministries.member_ministry_team.make_own_calendar_key",
+	"churchit.cit_ministries.member_ministry_team.make_own_calendar_key",
 );
 
 async function makeNewKey() {

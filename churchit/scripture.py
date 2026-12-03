@@ -23,9 +23,9 @@ from frappe.utils import escape_html, strip_html
 from pythonbible.regular_expressions import SCRIPTURE_REFERENCE_REGULAR_EXPRESSION
 from pythonbible.roman_numeral_util import convert_all_roman_numerals_to_integers
 
-from churchit.church_foundations.doctype.church.church import get_church, inherited_value
+from churchit.cit_foundations.doctype.cit_church.cit_church import get_church, inherited_value
 
-TRANSLATION = "Bible Translation"
+TRANSLATION = "Cit Bible Translation"
 FREE_USE_BIBLE_API = "Free Use Bible API"
 FREE_USE_BIBLE_API_URL = "https://bible.helloao.org/api"
 CSV_COLUMNS = ("book", "chapter", "verse", "text")
@@ -47,12 +47,12 @@ JOINING_TEXT = re.compile(r"(?:\s|[,;.&-]|\band\b|\([^)]*\))*", re.IGNORECASE)
 
 # Fields holding Bible references: tidied on save, and given suggestions in the desk.
 REFERENCE_FIELDS = {
-	"Belief": ["bible_references"],
-	"Bible Memory Item": ["bible_reference"],
-	"Bulletin": ["verse"],
-	"Church": ["church_verse"],
-	"Sermon": ["scripture"],
-	"Sermon Slide": ["scripture"],
+	"Cit Belief": ["bible_references"],
+	"Cit Bible Memory Item": ["bible_reference"],
+	"Cit Bulletin": ["verse"],
+	"Cit Church": ["church_verse"],
+	"Cit Sermon": ["scripture"],
+	"Cit Sermon Slide": ["scripture"],
 }
 
 
@@ -358,7 +358,9 @@ def get_reference_preview(text: str, church: str | None = None, translation: str
 	references, problem = read_reference(text)
 	if problem:
 		return {"problem": strip_html(problem)}
-	if church and not (frappe.db.exists("Church", church) and frappe.has_permission("Church", doc=church)):
+	if church and not (
+		frappe.db.exists("Cit Church", church) and frappe.has_permission("Cit Church", doc=church)
+	):
 		church = None
 	return get_printable_passage(format_references(references), church, translation, PREVIEW_LENGTH)
 

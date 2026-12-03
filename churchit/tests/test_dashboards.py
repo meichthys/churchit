@@ -9,13 +9,13 @@ import frappe
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils import add_days, add_years, getdate, now
 
-from churchit.church_finances.dashboard_chart_source.finance_summary import finance_summary
-from churchit.church_finances.dashboard_chart_source.fund_goal_progress import fund_goal_progress
-from churchit.church_finances.dashboard_chart_source.giving_by_fund import giving_by_fund
-from churchit.church_people.dashboard_chart_source.life_events import life_events
-from churchit.church_people.dashboard_chart_source.people_added import people_added
-from churchit.church_people.number_card.anniversaries_this_week import anniversaries_this_week
-from churchit.church_people.number_card.birthdays_this_week import birthdays_this_week
+from churchit.cit_finances.dashboard_chart_source.finance_summary import finance_summary
+from churchit.cit_finances.dashboard_chart_source.fund_goal_progress import fund_goal_progress
+from churchit.cit_finances.dashboard_chart_source.giving_by_fund import giving_by_fund
+from churchit.cit_people.dashboard_chart_source.life_events import life_events
+from churchit.cit_people.dashboard_chart_source.people_added import people_added
+from churchit.cit_people.number_card.anniversaries_this_week import anniversaries_this_week
+from churchit.cit_people.number_card.birthdays_this_week import birthdays_this_week
 from churchit.dashboard import (
 	bucket_label,
 	count_in_readers_churches,
@@ -23,21 +23,21 @@ from churchit.dashboard import (
 	time_buckets,
 	total_of_saved_list,
 )
-from churchit.tests.helpers import ensure, ensure_user, make_function, make_person, make_primary_contact
+from churchit.tests.helpers import ensure, ensure_user, make_event, make_person, make_primary_contact
 
 
 class TestWeeklyAttendanceCard(FrappeTestCase):
-	def test_counts_attendance_rows_on_recent_functions(self):
+	def test_counts_attendance_rows_on_recent_events(self):
 		before = count_weekly_attendance()["value"]
 
-		recent = make_function("_Test Recent Service", start_date=getdate())
+		recent = make_event("_Test Recent Service", start_date=getdate())
 		for first_name in ("_Test Attendee One", "_Test Attendee Two"):
 			recent.append(
 				"attendance", {"person": make_person(first_name).name, "attendance_type": "Confirmed"}
 			)
 		recent.save(ignore_permissions=True)
 
-		stale = make_function("_Test Old Service", start_date=add_days(getdate(), -30))
+		stale = make_event("_Test Old Service", start_date=add_days(getdate(), -30))
 		stale.append(
 			"attendance", {"person": make_person("_Test Attendee Old").name, "attendance_type": "Confirmed"}
 		)
@@ -45,31 +45,31 @@ class TestWeeklyAttendanceCard(FrappeTestCase):
 
 		result = count_weekly_attendance()
 		self.assertEqual(result["value"], before + 2)
-		self.assertEqual(result["route"], ["List", "Function"])
+		self.assertEqual(result["route"], ["List", "Cit Event"])
 
 
 class TestCountLeavesNobodyOutOfANotEqualFilter(FrappeTestCase):
 	"""A card counts a person with an empty field in "!=" and "not in" like the list does."""
 
 	def test_people_with_no_membership_are_not_equal_to_a_membership(self):
-		ensure("Membership Type", {"type": "Member"})
+		ensure("Cit Membership Type", {"type": "Member"})
 		make_person("_Test Count Empty")
 		make_person("_Test Count Member", membership="Member")
 		for operator, value in (("!=", "Member"), ("not in", ["Member"])):
 			with self.subTest(operator=operator):
-				filters = [["Person", "membership", operator, value]]
-				listed = len(frappe.get_list("Person", filters=filters, pluck="name"))
-				self.assertEqual(count_in_readers_churches("Person", filters)["value"], listed)
+				filters = [["Cit Person", "membership", operator, value]]
+				listed = len(frappe.get_list("Cit Person", filters=filters, pluck="name"))
+				self.assertEqual(count_in_readers_churches("Cit Person", filters)["value"], listed)
 		self.assertGreaterEqual(listed, 1)
 
 
 class TestPeopleNumberCards(FrappeTestCase):
 	def setUp(self):
-		ensure("Life Event Type", {"type": "Birth"})
+		ensure("Cit Life Event Type", {"type": "Birth"})
 
 	def test_birthdays_this_week_counts_birth_events_in_the_current_week(self):
 		before = birthdays_this_week.get_count()
-		person = frappe.get_doc({"doctype": "Person", "first_name": "_Test Birthday Person"})
+		person = frappe.get_doc({"doctype": "Cit Person", "first_name": "_Test Birthday Person"})
 		person.append("life_events", {"event_type": "Birth", "date": add_years(getdate(), -20)})
 		person.insert(ignore_permissions=True)
 		self.assertEqual(birthdays_this_week.get_count(), before + 1)
@@ -77,7 +77,7 @@ class TestPeopleNumberCards(FrappeTestCase):
 	def test_anniversaries_this_week_counts_primary_contacts_only(self):
 		before = anniversaries_this_week.get_count()
 		anniversary = add_years(getdate(), -5)
-		family = frappe.get_doc({"doctype": "Family", "family_name": "_Test Anniversary Family"}).insert(
+		family = frappe.get_doc({"doctype": "Cit Family", "family_name": "_Test Anniversary Family"}).insert(
 			ignore_permissions=True
 		)
 		make_primary_contact(
@@ -89,11 +89,11 @@ class TestPeopleNumberCards(FrappeTestCase):
 
 class TestFinanceChartSources(FrappeTestCase):
 	def _fund(self, name, **values):
-		return frappe.get_doc({"doctype": "Fund", "fund": name, **values}).insert(ignore_permissions=True)
+		return frappe.get_doc({"doctype": "Cit Fund", "fund": name, **values}).insert(ignore_permissions=True)
 
 	def test_fund_goal_progress_lists_goal_bearing_funds_with_balance_and_goal(self):
 		goal_fund = self._fund("_Test Goal Chart Fund", goal_amount=400)
-		goal_fund.append("transactions", {"amount": 100, "source_type": "Donation", "source": "TEST"})
+		goal_fund.append("transactions", {"amount": 100, "source_type": "Cit Donation", "source": "TEST"})
 		goal_fund.flags.ignore_links = True
 		goal_fund.save(ignore_permissions=True)
 		self._fund("_Test No Goal Fund")
@@ -107,9 +107,11 @@ class TestFinanceChartSources(FrappeTestCase):
 
 	def test_giving_by_fund_sums_submitted_collections_only(self):
 		fund = self._fund("_Test Giving Chart Fund")
-		payment_type = ensure("Payment Type", {"type": "Cash"})
+		payment_type = ensure("Cit Payment Type", {"type": "Cash"})
 		for amount, submit in ((30, True), (20, True), (500, False)):
-			collection = frappe.get_doc({"doctype": "Collection", "date": now(), "expected_total": amount})
+			collection = frappe.get_doc(
+				{"doctype": "Cit Collection", "date": now(), "expected_total": amount}
+			)
 			collection.append(
 				"donations", {"payment_type": payment_type, "fund": fund.name, "amount": amount}
 			)
@@ -149,7 +151,9 @@ class TestFinanceChartSources(FrappeTestCase):
 class TestPeopleAddedChart(FrappeTestCase):
 	def test_a_person_added_on_the_first_of_a_month_is_counted_once(self):
 		person = make_person("_Test Added On The First")
-		frappe.db.set_value("Person", person.name, "creation", "2011-02-01 09:00:00", update_modified=False)
+		frappe.db.set_value(
+			"Cit Person", person.name, "creation", "2011-02-01 09:00:00", update_modified=False
+		)
 
 		chart = people_added.get(
 			timespan="Select Date Range",
@@ -189,7 +193,7 @@ class TestPeopleChartPeriods(FrappeTestCase):
 
 
 def make_quarterly_chart(chart_name, source, event_type=None):
-	filters = [["Life Event", "event_type", "=", event_type, False]] if event_type else []
+	filters = [["Cit Life Event", "event_type", "=", event_type, False]] if event_type else []
 	return frappe.get_doc(
 		{
 			"doctype": "Dashboard Chart",
@@ -226,11 +230,13 @@ class TestSavedListCards(FrappeTestCase):
 				self.assertEqual(frappe.db.get_value("Report", report, "ref_doctype"), doctype)
 
 	def test_the_giving_card_sums_this_months_submitted_collections(self):
-		payment_type = ensure("Payment Type", {"type": "Cash"})
-		fund = ensure("Fund", {"fund": "_Test Saved List Fund"})
+		payment_type = ensure("Cit Payment Type", {"type": "Cash"})
+		fund = ensure("Cit Fund", {"fund": "_Test Saved List Fund"})
 		before = total_of_saved_list("Collections This Month", "Sum", "total_amount")["value"]
 		for amount, submit in ((30, True), (500, False)):
-			collection = frappe.get_doc({"doctype": "Collection", "date": now(), "expected_total": amount})
+			collection = frappe.get_doc(
+				{"doctype": "Cit Collection", "date": now(), "expected_total": amount}
+			)
 			collection.append("donations", {"payment_type": payment_type, "fund": fund, "amount": amount})
 			collection.insert(ignore_permissions=True)
 			if submit:

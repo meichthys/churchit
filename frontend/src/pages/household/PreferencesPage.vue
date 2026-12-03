@@ -244,13 +244,13 @@ type PushState = "unsupported" | "checking" | "blocked" | "off" | "on";
 
 const preferences = useRead<Preferences>("account.get_preferences");
 const setPreference = useFrappeAction<{ message: string }, Record<string, any>>(
-	"churchit.church_communications.preferences.set_preference",
+	"churchit.cit_communications.preferences.set_preference",
 );
 const subscribe = useFrappeAction<unknown, Record<string, any>>(
-	"churchit.church_communications.push.subscribe",
+	"churchit.cit_communications.push.subscribe",
 );
 const unsubscribe = useFrappeAction<unknown, Record<string, any>>(
-	"churchit.church_communications.push.unsubscribe",
+	"churchit.cit_communications.push.unsubscribe",
 );
 const { mark, isFresh } = useFreshInk();
 const saving = ref("");

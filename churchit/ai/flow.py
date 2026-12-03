@@ -22,9 +22,9 @@ from frappe.flow.lib.tool import ToolContext, tool
 from churchit.ai import drafts, guide, manual_knowledge
 from churchit.ai.flow_models import OFFICE, PRIVATE_WORK, WRITER
 from churchit.ai.switch import is_ai_on
-from churchit.church_ministries import ai as ministries
-from churchit.church_people import ai as people
-from churchit.church_summary import ai as summary
+from churchit.cit_ministries import ai as ministries
+from churchit.cit_people import ai as people
+from churchit.cit_summary import ai as summary
 
 # Flow fills in {{ full_name }}, {{ user }} and {{ today }} at the start of each chat.
 OFFICE_INSTRUCTIONS = (

@@ -7,21 +7,21 @@ import frappe
 from frappe import _
 from frappe.utils import flt, get_fullname, sbool
 
-from churchit.church_finances.doctype.fund.fund import get_default_fund
-from churchit.church_finances.doctype.giving_settings.giving_settings import (
-	GivingSettings,
+from churchit.church_scope import church_filters
+from churchit.cit_finances.doctype.cit_fund.cit_fund import get_default_fund
+from churchit.cit_finances.doctype.cit_giving_settings.cit_giving_settings import (
+	CitGivingSettings,
 	get_currency,
 )
-from churchit.church_finances.payments import get_fee_to_cover, get_payment_url
-from churchit.church_foundations.doctype.church.church import selected_church_name
-from churchit.church_scope import church_filters
+from churchit.cit_finances.payments import get_fee_to_cover, get_payment_url
+from churchit.cit_foundations.doctype.cit_church.cit_church import selected_church_name
 from churchit.contacts import get_primary_email
 
 no_cache = 1
 
 
 def get_context(context):
-	settings: GivingSettings = frappe.get_cached_doc("Giving Settings")
+	settings: CitGivingSettings = frappe.get_cached_doc("Cit Giving Settings")
 	church = selected_church_name()
 	context.no_cache = 1
 	context.title = _("Give")
@@ -48,7 +48,7 @@ def get_context(context):
 	# Funds the giver can choose from (name = link value, fund = display label).
 	# Only funds explicitly opted in via "Allow giving to this fund" are offered.
 	context.funds = frappe.get_all(
-		"Fund",
+		"Cit Fund",
 		filters=church_filters(church, allow_giving=1),
 		fields=["name", "fund"],
 		order_by="fund",
@@ -73,11 +73,14 @@ def get_context(context):
 	context.envelope_number = None
 	if context.is_logged_in:
 		person = frappe.db.get_value(
-			"Person", {"user": frappe.session.user}, ["name", "full_name", "envelope_number"], as_dict=True
+			"Cit Person",
+			{"user": frappe.session.user},
+			["name", "full_name", "envelope_number"],
+			as_dict=True,
 		)
 		if person:
 			context.donor_name = person.full_name or ""
-			context.donor_email = get_primary_email("Person", person.name) or ""
+			context.donor_email = get_primary_email("Cit Person", person.name) or ""
 			context.envelope_number = person.envelope_number
 		if not context.donor_name:
 			context.donor_name = get_fullname(frappe.session.user)
@@ -99,7 +102,7 @@ def start_donation(
 
 	The gateway calls back into ``OnlineDonation.on_payment_authorized`` once the donor pays.
 	"""
-	settings = frappe.get_cached_doc("Giving Settings")
+	settings = frappe.get_cached_doc("Cit Giving Settings")
 	if not settings.enabled:
 		frappe.throw(_("Online giving is currently unavailable."))
 
@@ -109,7 +112,9 @@ def start_donation(
 
 	# The fund settles which church the gift belongs to, else the page that took it.
 	# The gift records that church, so it matches the gateway that takes the money.
-	fund_row = frappe.db.get_value("Fund", fund, ["allow_giving", "church"], as_dict=True) if fund else None
+	fund_row = (
+		frappe.db.get_value("Cit Fund", fund, ["allow_giving", "church"], as_dict=True) if fund else None
+	)
 	if not fund_row or not fund_row.allow_giving:
 		frappe.throw(_("Please choose a valid fund."))
 	church = fund_row.church or selected_church_name()
@@ -119,7 +124,7 @@ def start_donation(
 	# Resolve the giver's Person from the session; never trust a client-supplied person.
 	person = None
 	if frappe.session.user != "Guest":
-		person = frappe.db.get_value("Person", {"user": frappe.session.user}, "name")
+		person = frappe.db.get_value("Cit Person", {"user": frappe.session.user}, "name")
 
 	if not person:
 		if not settings.allow_anonymous:
@@ -130,7 +135,7 @@ def start_donation(
 	currency = get_currency()
 	gift = frappe.get_doc(
 		{
-			"doctype": "Online Donation",
+			"doctype": "Cit Online Donation",
 			"church": church,
 			"amount": amount,
 			"fund": fund,
@@ -153,7 +158,7 @@ def start_donation(
 		currency,
 		church,
 		_("Church Donation"),
-		_("Online gift to the {0} fund").format(frappe.db.get_value("Fund", fund, "fund") or fund),
+		_("Online gift to the {0} fund").format(frappe.db.get_value("Cit Fund", fund, "fund") or fund),
 		gift.payment_gateway,
 		payer_name=donor_name,
 		payer_email=email,

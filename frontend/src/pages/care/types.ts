@@ -25,7 +25,7 @@ export interface PrayerComment {
 export interface PrayerForm {
 	types: { name: string; description: string | null }[];
 	visibilities: { name: string; description: string }[];
-	recipient_doctypes: string[];
+	recipient_types: { value: string; label: string }[];
 	me: { name: string; full_name: string };
 }
 

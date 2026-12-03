@@ -4,11 +4,11 @@
 {% block header %}<h1>{{ _("Announcements") }}</h1>{% endblock %}
 
 {% block page_content %}
-<div class="announcements" id="announcements" data-live="Bulletin">
+<div class="announcements" id="announcements" data-live="Cit Bulletin">
 	{% for bulletin in bulletins %}
 	<section class="announcement">
-		<h2>{{ bulletin.function_name | e }}</h2>
-		<p class="t-dateline">{{ frappe.utils.formatdate(bulletin.function_date, "EEEE, MMMM d, yyyy") }}</p>
+		<h2>{{ bulletin.event_name | e }}</h2>
+		<p class="t-dateline">{{ frappe.utils.formatdate(bulletin.event_date, "EEEE, MMMM d, yyyy") }}</p>
 		<div>{{ bulletin.announcements }}</div>
 	</section>
 	{% else %}

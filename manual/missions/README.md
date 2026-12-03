@@ -1,6 +1,6 @@
 ---
 title: Missions
-workspace: churchit/church_missions/workspace/manual:_missions/manual:_missions.json
+workspace: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json
 desk_title: 🌍Missions Manual
 ---
 The Missions module keeps a record of the missionaries that your church supports and the agencies that send them. Use it to record how much the church gives, to keep the letters that missionaries send, and to show your missionaries on the website, in the bulletin and in the Church Directory.

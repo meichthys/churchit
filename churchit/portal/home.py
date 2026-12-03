@@ -10,16 +10,16 @@ from frappe.model import get_permitted_fields
 from frappe.utils import add_days, cint, format_time, formatdate, getdate, today
 from frappe.utils.html_utils import sanitize_html
 
-from churchit.church_ministries.doctype.ministry_team_assignment.ministry_team_assignment import (
+from churchit.church_scope import church_filters, church_query_filters, session_church
+from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_team_assignment import (
 	DECLINED,
 	PENDING,
 )
-from churchit.church_ministries.member_attendance import get_upcoming_sign_ups
-from churchit.church_ministries.member_ministry_team import get_own_assignments
-from churchit.church_ministries.pre_check_in import get_functions
-from churchit.church_prayers.prayer_access import get_community_filters, get_open_request_filters
-from churchit.church_scope import church_filters, church_query_filters, session_church
-from churchit.church_website.pages import (
+from churchit.cit_ministries.member_attendance import get_upcoming_sign_ups
+from churchit.cit_ministries.member_ministry_team import get_own_assignments
+from churchit.cit_ministries.pre_check_in import get_events
+from churchit.cit_prayers.prayer_access import get_community_filters, get_open_request_filters
+from churchit.cit_website.pages import (
 	can_open_members_only_pages,
 	get_hidden_pages,
 	get_members_only_pages,
@@ -84,28 +84,28 @@ def get_entries(person: str, is_on: Callable[[str], bool]) -> list[dict]:
 
 
 def get_sign_up_entries(person: str) -> list[dict]:
-	"""A Function Sign-Up of the member, with its Function's start time."""
-	functions = get_upcoming_sign_ups(person, include_today=True)
-	# church-scope: the Functions of the member's own sign-ups, by name
+	"""An Event Sign-Up of the member, with its Event's start time."""
+	events = get_upcoming_sign_ups(person, include_today=True)
+	# church-scope: the Events of the member's own sign-ups, by name
 	times = dict(
 		frappe.get_all(
-			"Function",
-			filters={"name": ("in", [function.name for function in functions] or [""])},
+			"Cit Event",
+			filters={"name": ("in", [event.name for event in events] or [""])},
 			fields=["name", "start_time"],
 			as_list=True,
 		)
 	)
 	return [
 		{
-			"key": f"sign-up:{function.name}",
+			"key": f"sign-up:{event.name}",
 			"kind": "sign-up",
-			"title": function.function_name,
-			"date": str(function.start_date),
-			"time": get_time(times.get(function.name)),
-			"status": function.status,
-			"route": f"/function-sign-up/{function.sign_up}" if function.sign_up else None,
+			"title": event.event_name,
+			"date": str(event.start_date),
+			"time": get_time(times.get(event.name)),
+			"status": event.status,
+			"route": f"/event-sign-up/{event.sign_up}" if event.sign_up else None,
 		}
-		for function in functions
+		for event in events
 	]
 
 
@@ -115,7 +115,7 @@ def get_serving_entries(person: str) -> list[dict]:
 		{
 			"key": f"serving:{row.name}",
 			"kind": "serving",
-			"title": row.function_name,
+			"title": row.event_name,
 			"date": str(row.start_date),
 			"time": get_time(row.start_time),
 			"who": row.position,
@@ -134,24 +134,26 @@ def get_group_entries(person: str) -> list[dict]:
 		return []
 	# church-scope: the meetings of the member's own groups
 	meetings = frappe.get_all(
-		"Function",
+		"Cit Event",
 		filters={
 			"group": ("in", groups),
 			"auto_repeat": 0,
 			"did_not_meet": 0,
 			"start_date": ("between", [today(), add_days(today(), LOOK_AHEAD_DAYS)]),
 		},
-		fields=["name", "group", "function_name", "start_date", "start_time"],
+		fields=["name", "group", "event_name", "start_date", "start_time"],
 	)
 	# church-scope: the titles of the member's own groups
 	titles = dict(
-		frappe.get_all("Group", filters={"name": ("in", groups)}, fields=["name", "group_name"], as_list=True)
+		frappe.get_all(
+			"Cit Group", filters={"name": ("in", groups)}, fields=["name", "group_name"], as_list=True
+		)
 	)
 	return [
 		{
 			"key": f"group:{meeting.name}",
 			"kind": "group",
-			"title": titles.get(meeting.group) or meeting.function_name,
+			"title": titles.get(meeting.group) or meeting.event_name,
 			"date": str(meeting.start_date),
 			"time": get_time(meeting.start_time),
 			"status": None,
@@ -166,7 +168,7 @@ def get_requests_to_answer(person: str) -> list[dict]:
 	return [
 		{
 			"name": row.name,
-			"title": row.function_name,
+			"title": row.event_name,
 			"position": row.position,
 			"date": str(row.start_date),
 			"date_display": formatdate(row.start_date, LONG_DATE_FORMAT),
@@ -178,21 +180,21 @@ def get_requests_to_answer(person: str) -> list[dict]:
 
 
 def get_check_in(person: str) -> dict | None:
-	"""Who the member may check in now, while a Function is open for it. None when none is open."""
+	"""Who the member may check in now, while an Event is open for it. None when none is open."""
 	try:
 		require_page("household")
 	except frappe.PermissionError:
 		return None
 
-	functions = get_functions()
-	if not functions:
+	events = get_events()
+	if not events:
 		return None
 
 	_family, rows = get_member_rows(person)
 	return {
-		"functions": [
-			{"name": function.name, "title": function.function_name, "time": get_time(function.start_time)}
-			for function in functions
+		"events": [
+			{"name": event.name, "title": event.event_name, "time": get_time(event.start_time)}
+			for event in events
 		],
 		"people": [
 			{"name": member.name, "display_name": member.display_name} for member in get_check_in_people(rows)
@@ -203,20 +205,20 @@ def get_check_in(person: str) -> dict | None:
 def get_notices() -> list[dict]:
 	"""The announcements the member's own church shares from its newest published bulletins."""
 	bulletins = frappe.get_all(
-		"Bulletin",
+		"Cit Bulletin",
 		filters=church_filters(
 			session_church(),
 			**{"publish": 1, "share_announcements": 1, "announcements": ("is", "set")},
 		),
-		fields=["name", "function_name", "function_date", "announcements"],
-		order_by="function_date desc",
+		fields=["name", "event_name", "event_date", "announcements"],
+		order_by="event_date desc",
 		limit=NOTICE_BULLETINS,
 	)
 	return [
 		{
 			"name": bulletin.name,
-			"title": bulletin.function_name,
-			"date_display": formatdate(bulletin.function_date, LONG_DATE_FORMAT),
+			"title": bulletin.event_name,
+			"date_display": formatdate(bulletin.event_date, LONG_DATE_FORMAT),
 			"announcements": sanitize_html(bulletin.announcements, always_sanitize=True),
 		}
 		for bulletin in bulletins
@@ -226,10 +228,10 @@ def get_notices() -> list[dict]:
 def get_newest_bulletin() -> dict | None:
 	"""The newest published bulletin the member reads, to open or to download as a PDF."""
 	bulletins = frappe.get_all(
-		"Bulletin",
+		"Cit Bulletin",
 		filters={"publish": 1, **church_query_filters({})},
-		fields=["name", "function_name", "function_date"],
-		order_by="function_date desc",
+		fields=["name", "event_name", "event_date"],
+		order_by="event_date desc",
 		limit=1,
 	)
 	if not bulletins:
@@ -237,8 +239,8 @@ def get_newest_bulletin() -> dict | None:
 	bulletin = bulletins[0]
 	return {
 		"name": bulletin.name,
-		"title": bulletin.function_name,
-		"date_display": formatdate(bulletin.function_date, LONG_DATE_FORMAT),
+		"title": bulletin.event_name,
+		"date_display": formatdate(bulletin.event_date, LONG_DATE_FORMAT),
 	}
 
 
@@ -266,9 +268,9 @@ def get_prayer_requests() -> list[dict]:
 	"""The newest requests the church shares for prayer, as the community page lists them."""
 	open_filters, or_filters = get_open_request_filters()
 	conditions = {**get_community_filters(), **open_filters}
-	allowed = get_permitted_fields("Prayer Request")
+	allowed = get_permitted_fields("Cit Prayer Request")
 	rows = frappe.get_list(
-		"Prayer Request",
+		"Cit Prayer Request",
 		fields=[field for field in ("name", "title", "request", "prayer_count") if field in allowed],
 		filters=[[field, *condition] for field, condition in conditions.items()],
 		or_filters=or_filters,

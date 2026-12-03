@@ -7,7 +7,7 @@ import frappe
 from frappe import _
 
 from churchit.church_scope import session_person
-from churchit.church_website.pages import get_hidden_pages, is_page_off
+from churchit.cit_website.pages import get_hidden_pages, is_page_off
 
 
 def require_person() -> str:

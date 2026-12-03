@@ -48,7 +48,7 @@ const props = defineProps<{ request: JoinRequest; fresh?: boolean }>();
 const emit = defineEmits<{ decided: [] }>();
 
 const decide = useFrappeAction<{ status: string }, Record<string, unknown>>(
-	"churchit.church_people.group_api.decide_join_request",
+	"churchit.cit_people.group_api.decide_join_request",
 );
 const approving = ref(false);
 const status = ref<string | null>(null);

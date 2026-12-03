@@ -1,24 +1,24 @@
 <template>
 	<PageHead
 		:crumbs="[
-			{ label: __('Sign-Ups'), route: '/function-sign-up' },
-			{ label: detail.data?.function_name || name },
+			{ label: __('Sign-Ups'), route: '/event-sign-up' },
+			{ label: detail.data?.event_name || name },
 		]"
-		back="/function-sign-up/list"
+		back="/event-sign-up/list"
 	>
 		<template v-if="detail.data" #actions>
 			<Button
 				v-if="detail.data.can_edit"
 				:label="__('Change')"
 				icon-left="lucide-pencil"
-				:route="`/function-sign-up/${name}/edit`"
+				:route="`/event-sign-up/${name}/edit`"
 			/>
 		</template>
 	</PageHead>
 	<PageBody>
 		<LoadState :resource="detail" v-slot="{ data }">
 			<Masthead
-				:title="data.function_name"
+				:title="data.event_name"
 				:label="boot.church?.title"
 				:dateline="data.date_long"
 			>
@@ -42,7 +42,7 @@
 						size="lg"
 						icon-left="lucide-pencil"
 						:label="__('Change my sign-up')"
-						:route="`/function-sign-up/${name}/edit`"
+						:route="`/event-sign-up/${name}/edit`"
 					/>
 				</div>
 			</Masthead>
@@ -275,6 +275,6 @@ async function confirmCancel() {
 	}
 	isCancelling.value = false;
 	toast.success(__("Your sign-up is cancelled."));
-	router.replace("/function-sign-up/list");
+	router.replace("/event-sign-up/list");
 }
 </script>

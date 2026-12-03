@@ -23,8 +23,8 @@
 				>
 					<li v-for="row in current(data.items)" :key="row.name">
 						<IndexRow
-							:title="row.function_name"
-							:route="`/function-sign-up/${row.name}`"
+							:title="row.event_name"
+							:route="`/event-sign-up/${row.name}`"
 							:facts="[row.attendee_names.join(', ')]"
 							:status="row.status"
 							:fresh="isFresh(row.name)"
@@ -61,8 +61,8 @@
 				>
 					<li v-for="row in earlier(data.items)" :key="row.name">
 						<IndexRow
-							:title="row.function_name"
-							:route="`/function-sign-up/${row.name}`"
+							:title="row.event_name"
+							:route="`/event-sign-up/${row.name}`"
 							:facts="[row.date_display]"
 							:status="row.status"
 							:fresh="isFresh(row.name)"
@@ -81,16 +81,16 @@
 				>
 					<li v-for="row in data.items" :key="row.name">
 						<IndexRow
-							:title="row.function_name"
+							:title="row.event_name"
 							v-bind="
 								row.signs_up_in === 'app'
 									? {
-											route: `/function-sign-up/new?function=${encodeURIComponent(
+											route: `/event-sign-up/new?event=${encodeURIComponent(
 												row.name,
 											)}`,
 										}
 									: {
-											href: `/register?function=${encodeURIComponent(
+											href: `/register?event=${encodeURIComponent(
 												row.name,
 											)}`,
 										}
@@ -134,7 +134,7 @@ import { formatTime } from "@/format";
 import { __ } from "@/translate";
 
 import SignUpTabs from "./SignUpTabs.vue";
-import type { OpenFunction, SignUpRow } from "./types";
+import type { OpenEvent, SignUpRow } from "./types";
 import { useLiveList } from "./useLiveList";
 
 const route = useRoute();
@@ -142,7 +142,7 @@ const router = useRouter();
 const tab = computed(() => (route.query.tab === "open" ? "open" : "upcoming"));
 
 const signUps = useRead<{ items: SignUpRow[] }>("events.get_sign_ups");
-const open = useRead<{ items: OpenFunction[] }>("events.get_open_functions");
+const open = useRead<{ items: OpenEvent[] }>("events.get_open_events");
 
 const today = new Date().toLocaleDateString("en-CA");
 
@@ -158,7 +158,7 @@ const current = (items: SignUpRow[]) =>
 		.sort((a, b) => (a.start_date || "").localeCompare(b.start_date || ""));
 const earlier = (items: SignUpRow[]) => items.filter((row) => !isCurrent(row));
 
-function openFacts(row: OpenFunction): string[] {
+function openFacts(row: OpenEvent): string[] {
 	const facts = [
 		row.all_day
 			? __("All day")
@@ -173,7 +173,7 @@ function openFacts(row: OpenFunction): string[] {
 }
 
 function openTab() {
-	router.push({ path: "/function-sign-up/list", query: { tab: "open" } });
+	router.push({ path: "/event-sign-up/list", query: { tab: "open" } });
 }
 
 const { isFresh } = useLiveList(

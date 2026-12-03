@@ -6,8 +6,8 @@
 import frappe
 from frappe.utils import cint
 
-from churchit.church_people import directory
 from churchit.church_scope import session_church
+from churchit.cit_people import directory
 from churchit.portal.access import require_page, require_person
 
 
@@ -19,7 +19,7 @@ def get_directory() -> dict:
 	"""
 	person = require_person()
 	require_page("directory")
-	if not cint(frappe.db.get_single_value("People Settings", "member_directory")):
+	if not cint(frappe.db.get_single_value("Cit People Settings", "member_directory")):
 		raise frappe.DoesNotExistError
 
 	if not directory.is_directory_member(person):

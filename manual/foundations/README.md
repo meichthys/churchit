@@ -1,6 +1,6 @@
 ---
 title: Foundations
-workspace: churchit/church_foundations/workspace/manual:_foundations/manual:_foundations.json
+workspace: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json
 desk_title: 📃Foundations Manual
 ---
 The Foundations module holds what your church is and believes: the Church record with its name, address and settings, your statement of beliefs, and the weekly numbers of church life. It also explains how Churchit works when one organization has more than one church, how to send records to other systems, and how Churchit uses AI when your church turns it on.

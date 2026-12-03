@@ -24,4 +24,4 @@ def notify(user: str | None, topic: str, name: str | None = None) -> None:
 def notify_person(person: str | None, topic: str, name: str | None = None) -> None:
 	"""notify() the login of *person*, when they have one."""
 	if person:
-		notify(frappe.db.get_value("Person", person, "user"), topic, name)
+		notify(frappe.db.get_value("Cit Person", person, "user"), topic, name)

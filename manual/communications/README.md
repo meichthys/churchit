@@ -1,6 +1,6 @@
 ---
 title: Communications
-workspace: churchit/church_communications/workspace/manual:_communications/manual:_communications.json
+workspace: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json
 desk_title: ✉️Communications Manual
 ---
 The Communications module is how the church tells people things. Send a Church Email by email or text message to the whole church or to one group, print and share the weekly bulletin, keep the letters that the church receives, and respect each person's choice about how you may contact them.

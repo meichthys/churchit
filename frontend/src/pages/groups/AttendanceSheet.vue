@@ -82,7 +82,7 @@ const open = defineModel<boolean>("open", { default: false });
 const didNotMeet = ref(false);
 const here = reactive(new Set<string>());
 const save = useFrappeAction<unknown, Record<string, unknown>>(
-	"churchit.church_people.group_meetings.record_group_attendance",
+	"churchit.cit_people.group_meetings.record_group_attendance",
 );
 
 watch(open, (isOpen) => {
@@ -116,7 +116,7 @@ async function submit() {
 				.map((person) => person.name);
 	const done = await save
 		.submit({
-			function: props.meeting.name,
+			event: props.meeting.name,
 			present,
 			absent,
 			did_not_meet: didNotMeet.value ? 1 : 0,

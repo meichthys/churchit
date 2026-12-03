@@ -16,10 +16,10 @@ from frappe.templates.includes.comments.comments import EMAIL_PATTERN, URLS_COMM
 from frappe.utils import cint, formatdate, getdate, now_datetime, sbool, strip_html
 from frappe.utils.html_utils import clean_html
 
-from churchit.church_finances.doctype.alms_request.alms_request import is_reviewed
-from churchit.church_people.member_access import RECIPIENT_DOCTYPES, get_recipient_filters
-from churchit.church_prayers.doctype.prayer_request.prayer_request import ANSWERED, REQUESTED
-from churchit.church_prayers.prayer_access import (
+from churchit.cit_finances.doctype.cit_alms_request.cit_alms_request import is_reviewed
+from churchit.cit_people.member_access import RECIPIENT_DOCTYPES, get_recipient_filters
+from churchit.cit_prayers.doctype.cit_prayer_request.cit_prayer_request import ANSWERED, REQUESTED
+from churchit.cit_prayers.prayer_access import (
 	COMMUNITY_FIELDS,
 	PRAYER_TEAM,
 	PRAYER_TEAM_ROLE,
@@ -29,7 +29,10 @@ from churchit.church_prayers.prayer_access import (
 from churchit.portal.access import require_page, require_person
 from churchit.portal.realtime import notify, notify_person
 
-COMMENT_PAGES = {"prayer-request": ("Prayer Request", "prayer"), "alms-request": ("Alms Request", "alms")}
+COMMENT_PAGES = {
+	"prayer-request": ("Cit Prayer Request", "prayer"),
+	"alms-request": ("Cit Alms Request", "alms"),
+}
 # The pages whose requests name someone they are for: only these search for a recipient.
 RECIPIENT_PAGES = ("prayer-request", "alms-request")
 # How many saves and deletes a member may make a minute: the limits Frappe sets on its web forms.
@@ -80,7 +83,7 @@ def get_my_prayer_requests() -> dict:
 	require_person()
 	require_page("prayer-request")
 	rows = frappe.get_list(
-		"Prayer Request",
+		"Cit Prayer Request",
 		filters={"owner": frappe.session.user},
 		fields=[*COMMUNITY_FIELDS, "recipient_type", "recipient", "approved_for_list"],
 		order_by="modified desc",
@@ -95,14 +98,16 @@ def get_prayer_form() -> dict:
 	person = require_person()
 	require_page("prayer-request")
 	return {
-		"types": get_options("Prayer Request Type"),
+		"types": get_options("Cit Prayer Request Type"),
 		"visibilities": [
 			{"name": "Private", "description": _("Only you and the pastoral care team.")},
 			{"name": "Prayer Team", "description": _("Also the prayer team.")},
 			{"name": "Whole Church", "description": _("Every member, on the prayer list.")},
 		],
+		"recipient_types": [{"value": doctype, "label": _(doctype)} for doctype in RECIPIENT_DOCTYPES],
+		# Builds of the app before the rename read it; remove it in the next release.
 		"recipient_doctypes": list(RECIPIENT_DOCTYPES),
-		"me": {"name": person, "full_name": frappe.db.get_value("Person", person, "full_name")},
+		"me": {"name": person, "full_name": frappe.db.get_value("Cit Person", person, "full_name")},
 	}
 
 
@@ -125,7 +130,7 @@ def save_prayer_request(
 	"""
 	require_person()
 	require_page("prayer-request")
-	doc = get_own("Prayer Request", name, "write") if name else frappe.new_doc("Prayer Request")
+	doc = get_own("Cit Prayer Request", name, "write") if name else frappe.new_doc("Cit Prayer Request")
 	values = {
 		"title": title,
 		"type": type,
@@ -148,9 +153,9 @@ def set_prayer_request_answered(name: str, answered: bool) -> dict:
 	"""
 	require_person()
 	require_page("prayer-request")
-	doc = get_own("Prayer Request", name, "write")
+	doc = get_own("Cit Prayer Request", name, "write")
 	status = ANSWERED if sbool(answered) else REQUESTED
-	doc.status = frappe.db.get_value("Prayer Request Status", {"status": status}, "name")
+	doc.status = frappe.db.get_value("Cit Prayer Request Status", {"status": status}, "name")
 	if not doc.status:
 		frappe.throw(_("Ask the church office to add the prayer request status {0}.").format(status))
 	# Status is permlevel 1, which a member does not write: get_own checked the request is theirs.
@@ -167,8 +172,8 @@ def delete_prayer_request(name: str) -> None:
 	"""
 	require_person()
 	require_page("prayer-request")
-	get_own("Prayer Request", name, "delete")
-	frappe.delete_doc("Prayer Request", name)
+	get_own("Cit Prayer Request", name, "delete")
+	frappe.delete_doc("Cit Prayer Request", name)
 
 
 @frappe.whitelist(methods=["GET"])
@@ -200,14 +205,14 @@ def get_prayed_today(person: str, names: list[str]) -> set[str]:
 	"""The requests among *names* that *person* recorded a prayer for today."""
 	# church-scope: the member's own prayers, by person
 	prayers = frappe.get_all(
-		"Prayer", filters={"person": person, "date": (">=", getdate(now_datetime()))}, pluck="name"
+		"Cit Prayer", filters={"person": person, "date": (">=", getdate(now_datetime()))}, pluck="name"
 	)
 	if not prayers or not names:
 		return set()
 	return set(
 		frappe.get_all(
-			"Prayer Topic",
-			filters={"parenttype": "Prayer", "parent": ("in", prayers), "topic": ("in", names)},
+			"Cit Prayer Topic",
+			filters={"parenttype": "Cit Prayer", "parent": ("in", prayers), "topic": ("in", names)},
 			pluck="topic",
 		)
 	)
@@ -223,7 +228,7 @@ def get_community_requests() -> dict:
 	require_page("community-prayer-requests")
 	filters, or_filters = get_open_request_filters()
 	rows = frappe.get_list(
-		"Prayer Request",
+		"Cit Prayer Request",
 		filters={**get_community_filters(), **filters},
 		or_filters=or_filters,
 		fields=COMMUNITY_FIELDS,
@@ -240,8 +245,10 @@ def get_community_request(name: str) -> dict:
 	"""One prayer request from the prayer list, with its comments. Reads only."""
 	person = require_person()
 	require_page("community-prayer-requests")
-	request = frappe.get_doc("Prayer Request", name)
-	if not (request.has_webform_permission() or frappe.has_permission("Prayer Request", "read", doc=request)):
+	request = frappe.get_doc("Cit Prayer Request", name)
+	if not (
+		request.has_webform_permission() or frappe.has_permission("Cit Prayer Request", "read", doc=request)
+	):
 		frappe.throw(_("This prayer request is not on your prayer list."), frappe.PermissionError)
 
 	row = get_prayer_row({field: request.get(field) for field in COMMUNITY_FIELDS})
@@ -253,7 +260,7 @@ def get_community_request(name: str) -> dict:
 	}
 
 
-def get_comments(name: str, doctype: str = "Prayer Request") -> list[dict]:
+def get_comments(name: str, doctype: str = "Cit Prayer Request") -> list[dict]:
 	"""Comments on a request that are published or the member's own, by name and time only."""
 	rows = frappe.get_all(
 		"Comment",
@@ -299,8 +306,10 @@ def add_prayer_comment(prayer_request: str, comment: str) -> dict:
 	"""
 	require_person()
 	require_page("community-prayer-requests")
-	request = frappe.get_doc("Prayer Request", prayer_request)
-	if not (request.has_webform_permission() or frappe.has_permission("Prayer Request", "read", doc=request)):
+	request = frappe.get_doc("Cit Prayer Request", prayer_request)
+	if not (
+		request.has_webform_permission() or frappe.has_permission("Cit Prayer Request", "read", doc=request)
+	):
 		frappe.throw(
 			_("You can comment only on a prayer request on your prayer list."), frappe.PermissionError
 		)
@@ -345,7 +354,7 @@ def get_my_care_requests() -> dict:
 	require_person()
 	require_page("care-request")
 	rows = frappe.get_list(
-		"Care Request",
+		"Cit Care Request",
 		filters={"owner": frappe.session.user},
 		fields=["name", "category", "urgency", "status", "submitted_on", "description", "preferred_contact"],
 		order_by="modified desc",
@@ -361,9 +370,9 @@ def get_care_form() -> dict:
 	require_person()
 	require_page("care-request")
 	return {
-		"categories": get_options("Care Request Type"),
-		"urgencies": get_select_options("Care Request", "urgency"),
-		"preferred_contacts": get_select_options("Care Request", "preferred_contact"),
+		"categories": get_options("Cit Care Request Type"),
+		"urgencies": get_select_options("Cit Care Request", "urgency"),
+		"preferred_contacts": get_select_options("Cit Care Request", "preferred_contact"),
 		"default_urgency": "Medium",
 	}
 
@@ -383,7 +392,7 @@ def save_care_request(
 	"""
 	require_person()
 	require_page("care-request")
-	doc = get_own("Care Request", name, "write") if name else frappe.new_doc("Care Request")
+	doc = get_own("Cit Care Request", name, "write") if name else frappe.new_doc("Cit Care Request")
 	values = {
 		"category": category,
 		"urgency": urgency,
@@ -399,7 +408,7 @@ def get_my_alms_requests() -> dict:
 	person = require_person()
 	require_page("alms-request")
 	rows = frappe.get_list(
-		"Alms Request",
+		"Cit Alms Request",
 		filters={"owner": frappe.session.user},
 		fields=[
 			"name",
@@ -433,7 +442,7 @@ def get_my_alms_requests() -> dict:
 	return {
 		"items": items,
 		"can_add": True,
-		"me": {"name": person, "full_name": frappe.db.get_value("Person", person, "full_name")},
+		"me": {"name": person, "full_name": frappe.db.get_value("Cit Person", person, "full_name")},
 	}
 
 
@@ -453,7 +462,7 @@ def save_alms_request(
 	"""
 	require_person()
 	require_page("alms-request")
-	doc = get_own("Alms Request", name, "write") if name else frappe.new_doc("Alms Request")
+	doc = get_own("Cit Alms Request", name, "write") if name else frappe.new_doc("Cit Alms Request")
 	values = {
 		"recipient_type": recipient_type,
 		"recipient": recipient,
@@ -469,5 +478,5 @@ def delete_alms_request(name: str) -> None:
 	"""Delete one of the member's own benevolence requests before the care team reviews it. Changes data."""
 	require_person()
 	require_page("alms-request")
-	get_own("Alms Request", name, "delete")
-	frappe.delete_doc("Alms Request", name)
+	get_own("Cit Alms Request", name, "delete")
+	frappe.delete_doc("Cit Alms Request", name)

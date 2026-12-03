@@ -1,5 +1,5 @@
 <div class="row justify-content-center">
-{% set belief_docs = frappe.get_list("Belief", fields=["name", "title", "belief_statement", "bible_references"], filters=selected_church_filters(publish=1), ignore_permissions=True) %}
+{% set belief_docs = frappe.get_list("Cit Belief", fields=["name", "title", "belief_statement", "bible_references"], filters=selected_church_filters(publish=1), ignore_permissions=True) %}
 {% if belief_docs %}
 {% for belief in belief_docs %}
     <div class="col-md-4 mb-4">

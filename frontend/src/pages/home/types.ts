@@ -30,7 +30,7 @@ export interface AnswerRequest {
 export interface Home {
 	person: string;
 	check_in: {
-		functions: { name: string; title: string; time: string | null }[];
+		events: { name: string; title: string; time: string | null }[];
 		people: { name: string; display_name: string }[];
 	} | null;
 	needs_answer: AnswerRequest[];

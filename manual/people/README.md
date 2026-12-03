@@ -1,6 +1,6 @@
 ---
 title: People
-workspace: churchit/church_people/workspace/manual:_people/manual:_people.json
+workspace: churchit/cit_people/workspace/manual:_people/manual:_people.json
 desk_title: 👥People Manual
 ---
 The People module is the heart of Churchit: it keeps every person and family your church knows, from the first-time visitor to the longtime member. Use it to keep contact details up to date, organize small groups, welcome and follow up visitors, care for people in need, and print the church directory.

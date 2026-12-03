@@ -14,7 +14,7 @@
 		/>
 		<LoadState :resource="preCheckIn" v-slot="{ data }">
 			<EmptyState
-				v-if="!data.functions.length"
+				v-if="!data.events.length"
 				:title="closedTitle(data)"
 				:body="closedBody(data)"
 			>
@@ -48,20 +48,20 @@
 						:title="__('Who is coming')"
 					/>
 					<TabButtons
-						v-if="data.functions.length > 1"
-						v-model="functionName"
+						v-if="data.events.length > 1"
+						v-model="eventName"
 						class="mb-4"
 						:options="
-							data.functions.map((row) => ({
-								label: row.function_name,
+							data.events.map((row) => ({
+								label: row.event_name,
 								value: row.name,
 							}))
 						"
 					/>
 					<p v-else class="mb-4 text-lg text-ink-gray-8 md:text-md">
-						{{ data.functions[0].function_name
-						}}<template v-if="data.functions[0].start_time">
-							· <TimeText :value="data.functions[0].start_time!"
+						{{ data.events[0].event_name
+						}}<template v-if="data.events[0].start_time">
+							· <TimeText :value="data.events[0].start_time!"
 						/></template>
 					</p>
 					<ul
@@ -105,7 +105,7 @@
 									/>{{
 										__("In at {0}", [
 											formatTime(
-												person.checked_in[functionName],
+												person.checked_in[eventName],
 											),
 										])
 									}}
@@ -144,12 +144,12 @@
 					</h2>
 					<CheckInPass
 						:church-name="boot.church?.title || ''"
-						:function-name="passFunction?.function_name || ''"
-						:time="passFunction?.start_time ?? null"
+						:event-name="passEvent?.event_name || ''"
+						:time="passEvent?.start_time ?? null"
 						:today="today"
 						:qr-code="pass.qr_code"
 						:valid-until="validUntil"
-						:rooms="passFunction?.rooms.join(', ') || ''"
+						:rooms="passEvent?.rooms.join(', ') || ''"
 						:people="stub"
 						:is-done="isDone"
 						:strip="strip"
@@ -201,23 +201,23 @@ interface Person {
 	checked_in: Record<string, string>;
 }
 
-interface CheckInFunction {
+interface CheckInEvent {
 	name: string;
-	function_name: string;
+	event_name: string;
 	time: string | null;
 	start_time: string | null;
 	rooms: string[];
 }
 
 interface PreCheckIn {
-	functions: CheckInFunction[];
+	events: CheckInEvent[];
 	people: Person[];
 	opens_minutes: number | null;
 	has_pickup_codes: boolean;
 }
 
 interface Pass {
-	function: string;
+	event: string;
 	persons: string[];
 	qr_code: string;
 	ends: string;
@@ -230,7 +230,7 @@ const code = useRead<{ qr_code: string; ends: string }, Record<string, any>>(
 	"household.get_check_in_code",
 	{ immediate: false },
 );
-const functionName = ref("");
+const eventName = ref("");
 const chosen = reactive<Record<string, boolean>>({});
 const pass = ref<Pass | null>(null);
 const strip = ref(__("Waiting for the scan"));
@@ -248,8 +248,8 @@ const selected = computed(() =>
 		.filter((person) => chosen[person.name] && !isIn(person))
 		.map((person) => person.name),
 );
-const passFunction = computed(() =>
-	preCheckIn.data?.functions.find((row) => row.name === pass.value?.function),
+const passEvent = computed(() =>
+	preCheckIn.data?.events.find((row) => row.name === pass.value?.event),
 );
 const hasChildren = computed(() =>
 	people.value.some(
@@ -270,7 +270,7 @@ const stub = computed(() =>
 		.map((person) => ({
 			name: person.name,
 			display_name: person.display_name,
-			at: person.checked_in[pass.value!.function] ?? null,
+			at: person.checked_in[pass.value!.event] ?? null,
 		})),
 );
 const isDone = computed(
@@ -281,8 +281,8 @@ watch(
 	() => preCheckIn.data,
 	(data) => {
 		if (!data) return;
-		if (!data.functions.some((row) => row.name === functionName.value))
-			functionName.value = data.functions[0]?.name ?? "";
+		if (!data.events.some((row) => row.name === eventName.value))
+			eventName.value = data.events[0]?.name ?? "";
 		for (const person of data.people)
 			if (!(person.name in chosen)) chosen[person.name] = true;
 	},
@@ -290,7 +290,7 @@ watch(
 );
 
 function isIn(person: Person): boolean {
-	return Boolean(person.checked_in[functionName.value]);
+	return Boolean(person.checked_in[eventName.value]);
 }
 
 function closedTitle(data: PreCheckIn): string {
@@ -316,7 +316,7 @@ async function makePass() {
 	const persons = selected.value;
 	const result = await code
 		.submit({
-			function: functionName.value,
+			event: eventName.value,
 			persons: JSON.stringify(persons),
 		})
 		.catch((error: unknown) => {
@@ -326,7 +326,7 @@ async function makePass() {
 		});
 	if (!result) return;
 	pass.value = {
-		function: functionName.value,
+		event: eventName.value,
 		persons,
 		qr_code: result.qr_code,
 		ends: result.ends,
@@ -339,12 +339,12 @@ async function showScan(previous: Pass, before: Set<string>) {
 	const arrived = people.value.filter(
 		(person) =>
 			previous.persons.includes(person.name) &&
-			person.checked_in[previous.function] &&
+			person.checked_in[previous.event] &&
 			!before.has(person.name),
 	);
 	if (!arrived.length) return;
 	const names = arrived.map((person) => person.display_name.split(" ")[0]);
-	const at = formatTime(arrived[0].checked_in[previous.function]);
+	const at = formatTime(arrived[0].checked_in[previous.event]);
 	strip.value = __("{0} checked in at {1}", [
 		new Intl.ListFormat(boot.lang).format(names),
 		at,
@@ -358,14 +358,14 @@ useLiveRefresh(["check-in"], () => {
 	if (!pass.value) return void preCheckIn.reload();
 	const before = new Set(
 		people.value
-			.filter((person) => person.checked_in[pass.value!.function])
+			.filter((person) => person.checked_in[pass.value!.event])
 			.map((person) => person.name),
 	);
 	void showScan(pass.value, before);
 });
 
 const reopenTimer = setInterval(() => {
-	if (preCheckIn.data && !preCheckIn.data.functions.length)
+	if (preCheckIn.data && !preCheckIn.data.events.length)
 		void preCheckIn.reload();
 }, REOPEN_CHECK_MS);
 onBeforeUnmount(() => {

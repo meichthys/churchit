@@ -32,7 +32,7 @@ From the tray, **Email** writes to everyone saved (in BCC), **Print** prints the
 
 - **Edit** gives one field the same value for everyone, such as Membership. A person whose value cannot be saved, such as an envelope number that someone else has, keeps the old value, and a message says why. With 20 people or more, the change runs in the background: reload the page after a moment. To make people Inactive, use **Mark Inactive**, which asks for the reason.
 
-- **Check In** checks them in to a [Function](../ministries/functions.md). **Add to Group** adds them to a group. **Add Tags** tags them. **Assign To** gives a staff member a to-do for each person.
+- **Check In** checks them in to an [Event](../ministries/events.md). **Add to Group** adds them to a group. **Add Tags** tags them. **Assign To** gives a staff member a to-do for each person.
 
 - **New Church Email**, **Email Household Adults**, **Verify Contact Info** and **Print Name Tags** work as in the People list (see [Lists of People](lists-of-people.md)).
 

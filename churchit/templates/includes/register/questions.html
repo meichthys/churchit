@@ -1,4 +1,4 @@
-{#- A part of the /register page: the function's questions, asked of each person who comes. The answers go in
+{#- A part of the /register page: the event's questions, asked of each person who comes. The answers go in
 the hidden answers input by person: "" is the registrant, and another key is the person or typed name of a row
 of the household part's attendees input (register.get_answer_rows). -#}
 <style>
@@ -48,7 +48,7 @@ frappe.ready(function () {
 	frappe.call({
 		method: 'churchit.www.register.get_questions',
 		type: 'GET',
-		args: churchit.with_church({ function: {{ function.name | tojson }} }),
+		args: churchit.with_church({ event: {{ event.name | tojson }} }),
 		callback: function (r) {
 			fields = r.message || [];
 			if (!fields.length) return;

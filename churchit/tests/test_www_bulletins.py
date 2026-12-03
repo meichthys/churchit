@@ -6,11 +6,11 @@ from frappe.tests.utils import FrappeTestCase
 from frappe.utils import set_request
 from frappe.website.serve import get_response
 
-from churchit.church_website.published_fields import MEMBERS, published_field_map
+from churchit.cit_website.published_fields import MEMBERS, published_field_map
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
-	make_function,
+	make_event,
 	make_person,
 	make_two_churches,
 )
@@ -50,7 +50,7 @@ class TestBulletinsPageChurches(RollbackEachTest):
 		_root, cls.church_a, cls.church_b = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
 		for church in (cls.church_a, cls.church_b):
-			frappe.db.set_value("Church", church, "publish", 1)
+			frappe.db.set_value("Cit Church", church, "publish", 1)
 		cls.member = ensure_user("_test_bulletins_member_a@example.com", "Reader")
 		make_person("_Test Bulletins", "Reader", church=cls.church_a, user=cls.member)
 
@@ -58,10 +58,10 @@ class TestBulletinsPageChurches(RollbackEachTest):
 		frappe.local.form_dict = frappe._dict()
 		super().tearDown()
 
-	def make_bulletin(self, function_name, church, publish=1, **values):
-		function = make_function(function_name, church=church)
+	def make_bulletin(self, event_name, church, publish=1, **values):
+		event = make_event(event_name, church=church)
 		return frappe.get_doc(
-			{"doctype": "Bulletin", "function": function.name, "publish": publish, **values}
+			{"doctype": "Cit Bulletin", "event": event.name, "publish": publish, **values}
 		).insert(ignore_permissions=True)
 
 	def serve(self, **query):
@@ -113,7 +113,7 @@ class TestBulletinsPageChurches(RollbackEachTest):
 			self.assertNotIn("_Test Bulletins", response.get_data(as_text=True))
 
 	def test_the_digital_bulletin_is_members_only(self):
-		published = published_field_map()["Bulletin"]
+		published = published_field_map()["Cit Bulletin"]
 		for fieldname in ("welcome", "announcements", "cover_image"):
 			self.assertIn(
 				{"title": "Bulletins", "route": ROUTE, "access": MEMBERS}, published[fieldname], fieldname

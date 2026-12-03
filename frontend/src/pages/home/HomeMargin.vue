@@ -135,7 +135,7 @@ const installable = computed(
 );
 
 function pdfUrl(name: string): string {
-	return `/api/method/churchit.church_communications.doctype.bulletin.bulletin.download_pdf?name=${encodeURIComponent(
+	return `/api/method/churchit.cit_communications.doctype.cit_bulletin.cit_bulletin.download_pdf?name=${encodeURIComponent(
 		name,
 	)}`;
 }

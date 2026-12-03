@@ -5,9 +5,9 @@ import frappe
 from frappe.permissions import get_doc_permissions
 from frappe.tests.utils import FrappeTestCase
 
-from churchit.church_foundations.church_access import set_include_branches
-from churchit.church_ministries.page.check_in import check_in as check_in_station
-from churchit.church_people.dashboard_chart_source.people_added import people_added
+from churchit.cit_foundations.church_access import set_include_branches
+from churchit.cit_ministries.page.check_in import check_in as check_in_station
+from churchit.cit_people.dashboard_chart_source.people_added import people_added
 from churchit.dashboard import count_families, count_people
 from churchit.tests.helpers import (
 	assert_scoped,
@@ -37,7 +37,7 @@ class TestPeopleDirectory(FrappeTestCase):
 		cls.person_a = make_person("_Test Directory", "Alpha", church=cls.branch_a).name
 		cls.person_b = make_person("_Test Directory", "Bravo", church=cls.branch_b).name
 		cls.family_a = frappe.get_doc(
-			{"doctype": "Family", "family_name": "_Test Directory Family", "church": cls.branch_a}
+			{"doctype": "Cit Family", "family_name": "_Test Directory Family", "church": cls.branch_a}
 		).insert(ignore_permissions=True)
 		cls.addClassCleanup(frappe.clear_cache)
 
@@ -52,55 +52,55 @@ class TestPeopleDirectory(FrappeTestCase):
 
 	def test_every_church_reads_another_churchs_people_and_families(self):
 		frappe.set_user(self.manager_b)
-		self.assertIn(self.person_a, frappe.get_list("Person", pluck="name"))
-		self.assertIn(self.family_a.name, frappe.get_list("Family", pluck="name"))
-		self.assertTrue(frappe.has_permission("Person", "read", doc=self.person_a))
-		self.assertTrue(frappe.has_permission("Family", "read", doc=self.family_a.name))
+		self.assertIn(self.person_a, frappe.get_list("Cit Person", pluck="name"))
+		self.assertIn(self.family_a.name, frappe.get_list("Cit Family", pluck="name"))
+		self.assertTrue(frappe.has_permission("Cit Person", "read", doc=self.person_a))
+		self.assertTrue(frappe.has_permission("Cit Family", "read", doc=self.family_a.name))
 
 	def test_the_desk_form_still_loads_another_churchs_person(self):
 		"""A form load asks for every right at once; refusing it would take reading away too."""
 		frappe.set_user(self.manager_b)
-		permissions = get_doc_permissions(frappe.get_doc("Person", self.person_a))
+		permissions = get_doc_permissions(frappe.get_doc("Cit Person", self.person_a))
 		self.assertTrue(permissions.get("read"))
 
 	def test_only_a_persons_own_church_may_change_them(self):
 		frappe.set_user(self.manager_b)
-		self.assertFalse(frappe.has_permission("Person", "write", doc=self.person_a))
-		self.assertFalse(frappe.has_permission("Family", "write", doc=self.family_a.name))
+		self.assertFalse(frappe.has_permission("Cit Person", "write", doc=self.person_a))
+		self.assertFalse(frappe.has_permission("Cit Family", "write", doc=self.family_a.name))
 		with self.assertRaises(frappe.PermissionError):
-			frappe.delete_doc("Person", self.person_a)
+			frappe.delete_doc("Cit Person", self.person_a)
 
 		frappe.set_user(self.manager_a)
-		person = frappe.get_doc("Person", self.person_a)
+		person = frappe.get_doc("Cit Person", self.person_a)
 		person.alergies = "_Test Directory Edit"
 		person.save()
 
 	def test_reading_another_churchs_family_does_not_let_a_person_join_it(self):
 		"""A household Adult may collect its children, so only a user who sees both churches joins them."""
 		frappe.set_user(self.manager_b)
-		person = frappe.get_doc("Person", self.person_b)
+		person = frappe.get_doc("Cit Person", self.person_b)
 		person.family = self.family_a.name
 		with self.assertRaises(frappe.PermissionError):
 			person.save()
 		frappe.set_user("Administrator")
 
-		members = [row.member for row in frappe.get_doc("Family", self.family_a.name).members]
+		members = [row.member for row in frappe.get_doc("Cit Family", self.family_a.name).members]
 		self.assertNotIn(self.person_b, members)
 
 	def test_editing_the_church_field_cannot_take_a_person_over(self):
 		frappe.set_user(self.manager_b)
-		person = frappe.get_doc("Person", self.person_a)
+		person = frappe.get_doc("Cit Person", self.person_a)
 		person.church = self.branch_b
 		with self.assertRaises(frappe.PermissionError):
 			person.save()
-		self.assertEqual(frappe.db.get_value("Person", self.person_a, "church"), self.branch_a)
+		self.assertEqual(frappe.db.get_value("Cit Person", self.person_a, "church"), self.branch_a)
 
 	def test_a_new_person_cannot_be_placed_in_another_church(self):
 		frappe.set_user(self.manager_b)
 		with self.assertRaises(frappe.PermissionError):
 			frappe.get_doc(
 				{
-					"doctype": "Person",
+					"doctype": "Cit Person",
 					"first_name": "_Test Directory",
 					"last_name": "Planted",
 					"church": self.branch_a,
@@ -109,11 +109,11 @@ class TestPeopleDirectory(FrappeTestCase):
 
 	def test_a_parent_church_changes_branch_people_only_with_branches_included(self):
 		frappe.set_user(self.parent_manager)
-		self.assertTrue(frappe.has_permission("Person", "read", doc=self.person_a))
-		self.assertFalse(frappe.has_permission("Person", "write", doc=self.person_a))
+		self.assertTrue(frappe.has_permission("Cit Person", "read", doc=self.person_a))
+		self.assertFalse(frappe.has_permission("Cit Person", "write", doc=self.person_a))
 
 		set_include_branches(True)
-		self.assertTrue(frappe.has_permission("Person", "write", doc=self.person_a))
+		self.assertTrue(frappe.has_permission("Cit Person", "write", doc=self.person_a))
 		set_include_branches(False)
 
 	def test_the_check_in_station_finds_every_churchs_people(self):
@@ -129,12 +129,12 @@ class TestPeopleDirectory(FrappeTestCase):
 	def test_directory_cards_and_chart_count_only_the_readers_churches(self):
 		"""Frappe's own counts would total every church now that the directory is open."""
 		frappe.set_user(self.manager_b)
-		mine = frappe.get_all("Person", filters={"church": self.branch_b}, pluck="name")
+		mine = frappe.get_all("Cit Person", filters={"church": self.branch_b}, pluck="name")
 		self.assertEqual(count_people()["value"], len(mine))
-		families = frappe.get_all("Family", filters={"church": self.branch_b}, pluck="name")
+		families = frappe.get_all("Cit Family", filters={"church": self.branch_b}, pluck="name")
 		self.assertEqual(count_families()["value"], len(families))
 
-		name_filter = [["Person", "first_name", "=", "_Test Directory", False]]
+		name_filter = [["Cit Person", "first_name", "=", "_Test Directory", False]]
 		self.assertEqual(count_people(name_filter)["value"], 1)
 
 		chart = people_added.get(timespan="Last Month", time_interval="Monthly")
@@ -144,6 +144,6 @@ class TestPeopleDirectory(FrappeTestCase):
 		set_private_people(True)
 		self.addCleanup(set_private_people, False)
 
-		assert_scoped(self, "Person", self.manager_b, self.person_b, self.person_a)
+		assert_scoped(self, "Cit Person", self.manager_b, self.person_b, self.person_a)
 		frappe.set_user(self.manager_b)
-		self.assertNotIn(self.family_a.name, frappe.get_list("Family", pluck="name"))
+		self.assertNotIn(self.family_a.name, frappe.get_list("Cit Family", pluck="name"))

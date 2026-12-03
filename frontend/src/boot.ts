@@ -36,7 +36,7 @@ export interface Boot {
 	time_format: string;
 	first_day_of_the_week: string;
 	currency: string;
-	/** enabled: the church uses self check-in (a steady rule); open: a Function is open for it now. */
+	/** enabled: the church uses self check-in (a steady rule); open: an Event is open for it now. */
 	check_in: { enabled: boolean; open: boolean };
 	push_public_key: string | null;
 	offer_app_install: boolean;
@@ -56,7 +56,7 @@ declare global {
 export const boot: Boot = window.churchit;
 
 /** Whether *page* (an old route such as "household") is switched off or hidden for this member,
- * matching whole route segments as church_website.pages.is_page_off does. */
+ * matching whole route segments as cit_website.pages.is_page_off does. */
 export function isPageHidden(page: string): boolean {
 	const route = page.replace(/^\/+|\/+$/g, "").toLowerCase();
 	return boot.hidden_pages.some((hidden) => route === hidden || route.startsWith(hidden + "/"));

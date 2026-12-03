@@ -17,14 +17,14 @@ from churchit.ai import opt_outs, reports, writing
 from churchit.ai.switch import extend_bootinfo
 from churchit.ai.test_runner import STAFF, FlowRunnerTestCase, staff_user
 from churchit.ai.test_triage import TriageFlowCase
-from churchit.church_foundations.church_access import set_user_church
-from churchit.church_operations import ai as operations_ai
-from churchit.church_people import ai_actions
-from churchit.church_people.followup import CARD
-from churchit.church_people.test_ai import AITestCase, as_user, set_ai
-from churchit.church_people.test_ai_actions import data_of, run_action
 from churchit.church_scope import root_church
-from churchit.church_study import ai as study_ai
+from churchit.cit_foundations.church_access import set_user_church
+from churchit.cit_operations import ai as operations_ai
+from churchit.cit_people import ai_actions
+from churchit.cit_people.followup import CARD
+from churchit.cit_people.test_ai import AITestCase, as_user, set_ai
+from churchit.cit_people.test_ai_actions import data_of, run_action
+from churchit.cit_study import ai as study_ai
 from churchit.tests.helpers import ensure_user, make_person, make_two_churches
 
 LAST_NAME = "_Test Opt Outs"
@@ -34,7 +34,7 @@ MANAGER_ALL = "_test_opt_outs_manager_all@example.com"
 
 
 def keep_away(church: str, value: int = 1) -> None:
-	frappe.db.set_value("Church", church, opt_outs.CHURCH_FIELD, value)
+	frappe.db.set_value("Cit Church", church, opt_outs.CHURCH_FIELD, value)
 
 
 def record(doctype: str, **values) -> str:
@@ -70,49 +70,51 @@ class TestWhatIsKeptAway(OptOutTestCase):
 	def test_a_person_who_keeps_out_and_every_person_of_a_church_that_keeps_away(self):
 		people = [self.kept_in, self.left_out, self.of_b]
 
-		self.assertEqual(opt_outs.get_kept_away("Person", people), {self.left_out, self.of_b})
-		self.assertTrue(opt_outs.is_kept_away("Church", self.branch_b))
-		self.assertFalse(opt_outs.is_kept_away("Church", self.branch_a))
+		self.assertEqual(opt_outs.get_kept_away("Cit Person", people), {self.left_out, self.of_b})
+		self.assertTrue(opt_outs.is_kept_away("Cit Church", self.branch_b))
+		self.assertFalse(opt_outs.is_kept_away("Cit Church", self.branch_a))
 
 		keep_away(self.branch_b, 0)
-		self.assertEqual(opt_outs.get_kept_away("Person", people), {self.left_out})
+		self.assertEqual(opt_outs.get_kept_away("Cit Person", people), {self.left_out})
 
 	def test_a_request_of_such_a_church_or_about_such_a_person_is_kept_away(self):
 		"""The records that suggestions on new requests read (churchit.ai.triage)."""
-		prayer = {"doctype": "Prayer Request", "title": "Pray", "church": self.branch_a}
+		prayer = {"doctype": "Cit Prayer Request", "title": "Pray", "church": self.branch_a}
 		requests = {
 			record(**prayer, requestor=self.kept_in): False,
 			record(**{**prayer, "church": self.branch_b}, requestor=self.kept_in): True,
 			record(**prayer, requestor=self.left_out): True,
-			record(**prayer, requestor=self.kept_in, recipient_type="Person", recipient=self.of_b): True,
-			record(**prayer, requestor=self.kept_in, recipient_type="Group", recipient=self.of_b): False,
+			record(**prayer, requestor=self.kept_in, recipient_type="Cit Person", recipient=self.of_b): True,
+			record(**prayer, requestor=self.kept_in, recipient_type="Cit Group", recipient=self.of_b): False,
 		}
 		self.assertEqual(
-			opt_outs.get_kept_away("Prayer Request", requests),
+			opt_outs.get_kept_away("Cit Prayer Request", requests),
 			{name for name, kept in requests.items() if kept},
 		)
 
-		care = record("Care Request", person=self.of_b, church=self.branch_a, description="Meals")
+		care = record("Cit Care Request", person=self.of_b, church=self.branch_a, description="Meals")
 		card = record(CARD, person=self.left_out, church=self.branch_a, status="Open")
 		other_card = record(CARD, person=self.kept_in, church=self.branch_a, status="Open")
-		self.assertTrue(opt_outs.is_kept_away("Care Request", care), "Its person's church keeps away")
+		self.assertTrue(opt_outs.is_kept_away("Cit Care Request", care), "Its person's church keeps away")
 		self.assertTrue(opt_outs.is_kept_away(CARD, card))
 		self.assertFalse(opt_outs.is_kept_away(CARD, other_card))
 
 	def test_a_shared_record_follows_the_church_that_shared_it(self):
-		shared = {"doctype": "Meeting Minutes", "title": "Joint", "church": "", "is_shared": 1}
+		shared = {"doctype": "Cit Meeting Minutes", "title": "Joint", "church": "", "is_shared": 1}
 		minutes_b = record(**shared, shared_by_church=self.branch_b, meeting_date=today())
 		minutes_a = record(**shared, shared_by_church=self.branch_a, meeting_date=today())
 
-		self.assertEqual(opt_outs.get_kept_away("Meeting Minutes", [minutes_a, minutes_b]), {minutes_b})
+		self.assertEqual(opt_outs.get_kept_away("Cit Meeting Minutes", [minutes_a, minutes_b]), {minutes_b})
 
 	def test_a_record_without_a_church_is_the_only_churchs_on_a_single_church_site(self):
-		minutes = record("Meeting Minutes", title="Board", church="", meeting_date=today())
+		minutes = record("Cit Meeting Minutes", title="Board", church="", meeting_date=today())
 		keep_away(root_church())
 
-		self.assertFalse(opt_outs.is_kept_away("Meeting Minutes", minutes), "Several churches: it names none")
+		self.assertFalse(
+			opt_outs.is_kept_away("Cit Meeting Minutes", minutes), "Several churches: it names none"
+		)
 		with patch("churchit.ai.opt_outs.is_multi_church", return_value=False):
-			self.assertTrue(opt_outs.is_kept_away("Meeting Minutes", minutes))
+			self.assertTrue(opt_outs.is_kept_away("Cit Meeting Minutes", minutes))
 
 	def test_the_buttons_hide_only_for_a_user_whose_churches_all_keep_away(self):
 		self.assertTrue(opt_outs.is_user_kept_away(MANAGER_B))
@@ -127,14 +129,16 @@ class TestTheLineBesideEachOptOut(OptOutTestCase):
 		return doc.get_onload().ai_state
 
 	def test_the_person_and_church_forms_say_whether_ai_is_in_use_for_the_church(self):
-		branch_b = frappe.db.get_value("Church", self.branch_b, "church_name")
-		self.assertEqual(self.onload("Person", self.left_out), opt_outs.STAFF_AI_STATES[opt_outs.AI_ON])
-		self.assertIn(branch_b, self.onload("Person", self.of_b), "It names the church that keeps away")
-		self.assertEqual(self.onload("Church", self.branch_b), self.onload("Person", self.of_b))
+		branch_b = frappe.db.get_value("Cit Church", self.branch_b, "church_name")
+		self.assertEqual(self.onload("Cit Person", self.left_out), opt_outs.STAFF_AI_STATES[opt_outs.AI_ON])
+		self.assertIn(branch_b, self.onload("Cit Person", self.of_b), "It names the church that keeps away")
+		self.assertEqual(self.onload("Cit Church", self.branch_b), self.onload("Cit Person", self.of_b))
 
 		set_ai(0)
 		off = opt_outs.STAFF_AI_STATES[opt_outs.AI_OFF]
-		self.assertEqual([self.onload("Person", self.of_b), self.onload("Church", self.branch_a)], [off, off])
+		self.assertEqual(
+			[self.onload("Cit Person", self.of_b), self.onload("Cit Church", self.branch_a)], [off, off]
+		)
 
 	def test_a_member_reads_whether_their_church_uses_ai_now(self):
 		self.assertEqual(opt_outs.get_ai_state(self.branch_a), opt_outs.AI_ON)
@@ -150,33 +154,33 @@ class TestBriefMeAndNotes(OptOutTestCase):
 	def test_a_brief_or_a_note_on_such_a_person_is_refused(self):
 		for person in (self.left_out, self.of_b):
 			with self.subTest(person):
-				self.refused(self.manager, ai_actions.brief, "Person", person)
+				self.refused(self.manager, ai_actions.brief, "Cit Person", person)
 				self.refused(self.manager, ai_actions.draft_note, person, "Visited today.")
 
-		_result, call = run_action(self.manager, ai_actions.brief, "Person", self.kept_in)
+		_result, call = run_action(self.manager, ai_actions.brief, "Cit Person", self.kept_in)
 		self.assertIn(f"Kept In {LAST_NAME}", data_of(call))
 
 	def test_a_group_brief_leaves_out_such_people(self):
 		members = [{"person": person} for person in (self.kept_in, self.left_out, self.of_b)]
-		group = {"doctype": "Group", "group_name": "_Test Opt Outs Group", "church": self.branch_a}
+		group = {"doctype": "Cit Group", "group_name": "_Test Opt Outs Group", "church": self.branch_a}
 		group = frappe.get_doc({**group, "members": members}).insert(ignore_permissions=True).name
 
-		_result, call = run_action(self.manager, ai_actions.brief, "Group", group)
+		_result, call = run_action(self.manager, ai_actions.brief, "Cit Group", group)
 
 		self.assertIn(f"Kept In {LAST_NAME}", data_of(call))
 		self.assertNotIn("Left Out", data_of(call))
 		self.assertNotIn("Branch B", data_of(call))
 
 	def test_a_group_of_a_church_that_keeps_away_is_refused(self):
-		group = {"doctype": "Group", "group_name": "_Test Opt Outs Group B", "church": self.branch_b}
+		group = {"doctype": "Cit Group", "group_name": "_Test Opt Outs Group B", "church": self.branch_b}
 		group = frappe.get_doc(group).insert(ignore_permissions=True).name
 
-		self.refused(MANAGER_B, ai_actions.brief, "Group", group)
+		self.refused(MANAGER_B, ai_actions.brief, "Cit Group", group)
 
 	def test_a_briefing_leaves_out_such_relatives_and_the_records_of_such_a_church(self):
 		visit = {"person": self.kept_in, "visit_date": today()}
-		visit_a = record("Visitation Log", **visit, church=self.branch_a)
-		visit_b = record("Visitation Log", **visit, church=self.branch_b)
+		visit_a = record("Cit Visitation Log", **visit, church=self.branch_a)
+		visit_b = record("Cit Visitation Log", **visit, church=self.branch_b)
 		card_b = record(CARD, person=self.kept_in, church=self.branch_b, status="Open")
 		briefing = {
 			"summary": {"full_name": "Kept In", "spouse": self.left_out},
@@ -185,7 +189,7 @@ class TestBriefMeAndNotes(OptOutTestCase):
 			"records": {
 				"total": 2,
 				"rows": [
-					{"url": frappe.utils.get_url_to_form("Visitation Log", name)}
+					{"url": frappe.utils.get_url_to_form("Cit Visitation Log", name)}
 					for name in (visit_a, visit_b)
 				],
 			},
@@ -212,8 +216,8 @@ class TestExplain(OptOutTestCase):
 
 	def test_a_row_that_names_such_a_person_or_church_in_a_link_is_left_out(self):
 		columns = [
-			{"fieldname": "person", "fieldtype": "Link", "options": "Person"},
-			{"fieldname": "church", "fieldtype": "Link", "options": "Church"},
+			{"fieldname": "person", "fieldtype": "Link", "options": "Cit Person"},
+			{"fieldname": "church", "fieldtype": "Link", "options": "Cit Church"},
 			{"fieldname": "count", "fieldtype": "Int"},
 		]
 		rows = [
@@ -223,7 +227,7 @@ class TestExplain(OptOutTestCase):
 			["Total", None, 6],
 		]
 
-		self.assertEqual(reports.without_kept_away("Group", columns, rows), [rows[0], rows[3]])
+		self.assertEqual(reports.without_kept_away("Cit Group", columns, rows), [rows[0], rows[3]])
 
 	def test_a_report_that_can_hold_rows_of_such_a_church_needs_a_church_filter_that_leaves_it_out(self):
 		"""A total names no record but counts that church's records, so a reader of several churches picks one."""
@@ -249,13 +253,13 @@ class TestExplain(OptOutTestCase):
 
 class TestOtherActions(OptOutTestCase):
 	def test_draft_with_ai_action_items_and_study_helpers_refuse_a_record_of_such_a_church(self):
-		group = {"doctype": "Group", "group_name": "_Test Opt Outs Draft", "church": self.branch_b}
+		group = {"doctype": "Cit Group", "group_name": "_Test Opt Outs Draft", "church": self.branch_b}
 		group_b = frappe.get_doc(group).insert(ignore_permissions=True).name
-		minutes = {"doctype": "Meeting Minutes", "title": "Board", "meeting_date": today()}
+		minutes = {"doctype": "Cit Meeting Minutes", "title": "Board", "meeting_date": today()}
 		minutes_b = frappe.get_doc({**minutes, "church": self.branch_b, "minutes": "<p>Paint.</p>"})
-		sermon_b = frappe.get_doc({"doctype": "Sermon", "title": "Grace", "church": self.branch_b})
+		sermon_b = frappe.get_doc({"doctype": "Cit Sermon", "title": "Grace", "church": self.branch_b})
 
-		self.refused(MANAGER_B, writing.draft_text, "Group", "description", "write", group_b, "Welcome")
+		self.refused(MANAGER_B, writing.draft_text, "Cit Group", "description", "write", group_b, "Welcome")
 		self.refused(MANAGER_B, operations_ai.action_items, minutes_b.insert(ignore_permissions=True).name)
 		self.refused(
 			MANAGER_B, study_ai.study_helper, sermon_b.insert(ignore_permissions=True).name, "questions"
@@ -263,7 +267,7 @@ class TestOtherActions(OptOutTestCase):
 
 		keep_away(self.branch_b, 0)
 		_result, call = run_action(
-			MANAGER_B, writing.draft_text, "Group", "description", "write", group_b, "Welcome"
+			MANAGER_B, writing.draft_text, "Cit Group", "description", "write", group_b, "Welcome"
 		)
 		self.assertIsNotNone(call, "A church that takes AI again gets its drafts")
 
@@ -271,12 +275,20 @@ class TestOtherActions(OptOutTestCase):
 		values = json.dumps({"church": self.branch_b})
 		with self.assertRaisesRegex(frappe.PermissionError, "Your church keeps its records away"):
 			run_action(
-				MANAGER_B, writing.draft_text, "Group", "description", "write", None, "Welcome", None, values
+				MANAGER_B,
+				writing.draft_text,
+				"Cit Group",
+				"description",
+				"write",
+				None,
+				"Welcome",
+				None,
+				values,
 			)
 
 		keep_away(self.branch_b, 0)
 		_result, call = run_action(
-			MANAGER_B, writing.draft_text, "Group", "description", "write", None, "Welcome", None, values
+			MANAGER_B, writing.draft_text, "Cit Group", "description", "write", None, "Welcome", None, values
 		)
 		self.assertIsNotNone(call)
 
@@ -327,6 +339,6 @@ class TestSuggestions(TriageFlowCase):
 		request = self.prayer_request(requestor=self.person)
 		self.run_job(request)[0].assert_called_once()
 
-		frappe.db.set_value("Person", self.person, opt_outs.PERSON_FIELD, 1)
+		frappe.db.set_value("Cit Person", self.person, opt_outs.PERSON_FIELD, 1)
 
 		self.run_job(request)[0].assert_not_called()

@@ -127,7 +127,7 @@
 						<FileUploader
 							v-if="data.can_change_photo"
 							:file-types="'image/*'"
-							doctype="Family"
+							doctype="Cit Family"
 							:docname="data.family.name"
 							:private="false"
 							:validate-file="validatePhoto"
@@ -284,7 +284,7 @@ function validatePhoto(file: File): string | undefined {
 async function savePhoto(family: string, fileUrl: string) {
 	const isSaved = await photoAction
 		.submit({
-			doctype: "Family",
+			doctype: "Cit Family",
 			name: family,
 			fieldname: "photo",
 			value: fileUrl,

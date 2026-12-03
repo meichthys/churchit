@@ -1,4 +1,4 @@
-{% set schedule = schedules[row.function] %}
+{% set schedule = schedules[row.event] %}
 {% if schedule.rows or schedule.need_notes %}
 <details class="team-schedule">
 	<summary>{{ _("Schedule") }}</summary>

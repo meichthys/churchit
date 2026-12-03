@@ -6,12 +6,12 @@
 <div class="my-account-container" style="max-width: 36rem;">
 	<h3 class="mb-4">{{ _("Ministry Team Request") }}</h3>
 
-	<p>{{ _("{0}, will you serve at this function?").format(request.first_name | e) }}</p>
+	<p>{{ _("{0}, will you serve at this event?").format(request.first_name | e) }}</p>
 	<dl>
 		<dt>{{ _("Position") }}</dt>
 		<dd>{{ request.position | e }} ({{ request.ministry | e }})</dd>
-		<dt>{{ _("Function") }}</dt>
-		<dd>{{ request.function | e }}</dd>
+		<dt>{{ _("Event") }}</dt>
+		<dd>{{ request.event | e }}</dd>
 		<dt>{{ _("When") }}</dt>
 		<dd>{{ request.date }}{% if request.time %}, {{ request.time }}{% endif %}</dd>
 	</dl>
@@ -26,7 +26,7 @@
 	{% endif %}
 
 	{% if has_started %}
-		<p class="text-muted">{{ _("This function has already started, so the answer can no longer change.") }}</p>
+		<p class="text-muted">{{ _("This event has already started, so the answer can no longer change.") }}</p>
 	{% else %}
 		{% if request.status != "Accepted" and not replaced_by %}
 			<button class="btn btn-primary team-answer" data-status="Accepted">{{ _("Accept") }}</button>
@@ -70,7 +70,7 @@ frappe.ready(function () {
 			var reason = document.getElementById("team-reason");
 			button.disabled = true;
 			frappe.call({
-				method: "churchit.church_ministries.member_ministry_team.answer_by_key",
+				method: "churchit.cit_ministries.member_ministry_team.answer_by_key",
 				args: { key: "{{ key }}", status: button.dataset.status, reason: reason ? reason.value : null },
 				callback: function () { window.location.reload(); },
 				error: function () { button.disabled = false; },
@@ -83,7 +83,7 @@ frappe.ready(function () {
 		find.addEventListener("click", function () {
 			find.disabled = true;
 			frappe.call({
-				method: "churchit.church_ministries.member_ministry_team.get_replacement_candidates_by_key",
+				method: "churchit.cit_ministries.member_ministry_team.get_replacement_candidates_by_key",
 				type: "GET",
 				args: { key: "{{ key }}" },
 				callback: function (r) {
@@ -102,7 +102,7 @@ frappe.ready(function () {
 		ask.addEventListener("click", function () {
 			ask.disabled = true;
 			frappe.call({
-				method: "churchit.church_ministries.member_ministry_team.ask_for_replacement_by_key",
+				method: "churchit.cit_ministries.member_ministry_team.ask_for_replacement_by_key",
 				args: { key: "{{ key }}", replacement: document.getElementById("team-replacement").value },
 				callback: function () { window.location.reload(); },
 				error: function () { ask.disabled = false; },

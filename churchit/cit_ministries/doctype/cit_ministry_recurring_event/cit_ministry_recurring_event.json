@@ -1,0 +1,46 @@
+{
+ "actions": [],
+ "creation": "2026-05-16 00:00:00",
+ "description": "Convenience link to an Event template (auto_repeat=1) that produces recurring events for this Ministry.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-ministries",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "event",
+  "repeat_frequency"
+ ],
+ "fields": [
+  {
+   "columns": 6,
+   "fieldname": "event",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Event Template",
+   "options": "Cit Event",
+   "reqd": 1
+  },
+  {
+   "columns": 4,
+   "fetch_from": "event.repeat_frequency",
+   "fieldname": "repeat_frequency",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Repeat Frequency",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-10-31 13:14:57.000000",
+ "modified_by": "Administrator",
+ "module": "Cit Ministries",
+ "name": "Cit Ministry Recurring Event",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

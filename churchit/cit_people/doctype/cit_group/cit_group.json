@@ -1,0 +1,319 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "GRP-.####",
+ "creation": "2026-03-19 18:42:32.635733",
+ "description": "A collection of people with a related purpose (e.g. Sunday School class, ministry, small group, committee, etc.)",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-people",
+ "engine": "InnoDB",
+ "field_order": [
+  "details_tab",
+  "section_break_x4tp",
+  "group_name",
+  "group_type",
+  "church",
+  "description",
+  "column_break_details",
+  "status",
+  "meets",
+  "section_break_members",
+  "members",
+  "joining_tab",
+  "public",
+  "show_in_portal",
+  "show_in_directory",
+  "column_break_joining",
+  "requires_approval",
+  "capacity",
+  "close_enrollment_on",
+  "section_break_requirements",
+  "needs_background_check",
+  "checks_apply_to",
+  "column_break_requirements",
+  "required_checks",
+  "block_without_checks",
+  "connections_tab"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_x4tp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_details",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Cit Group Status"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_preview": 1,
+   "label": "Description"
+  },
+  {
+   "description": "When and where the group meets, from its recurring Event. Set Up Meetings changes it.",
+   "fieldname": "meets",
+   "fieldtype": "Small Text",
+   "label": "Meets",
+   "no_copy": 1,
+   "read_only": 1,
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "section_break_members",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "People who belong to this group.",
+   "fieldname": "members",
+   "fieldtype": "Table",
+   "label": "Members",
+   "options": "Cit Group Member"
+  },
+  {
+   "fieldname": "group_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "label": "Name",
+   "reqd": 1
+  },
+  {
+   "description": "Choosing a type fills in the settings on the Joining tab. You can change them.",
+   "fieldname": "group_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Group Type",
+   "options": "Cit Group Type",
+   "show_description_on_click": 1
+  },
+  {
+   "depends_on": "eval:!(frappe.boot.churchit && frappe.boot.churchit.single_church)",
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "in_standard_filter": 0,
+   "label": "Church",
+   "options": "Cit Church"
+  },
+  {
+   "default": "0",
+   "description": "Anyone can join public groups.",
+   "fieldname": "public",
+   "fieldtype": "Check",
+   "label": "Public",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "description": "Make this group visible on the /groups portal page to members (and to anyone if the group is Public).",
+   "fieldname": "show_in_portal",
+   "fieldtype": "Check",
+   "label": "Show in Portal",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "description": "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked.",
+   "fieldname": "show_in_directory",
+   "fieldtype": "Check",
+   "label": "Show in Directory",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "depends_on": "public",
+   "description": "A person who joins from the portal sends a request, and a leader approves it. Untick to let people join at once.",
+   "fieldname": "requires_approval",
+   "fieldtype": "Check",
+   "label": "Requires Approval",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "description": "The most members the group takes. When it is full, nobody can join from the portal. 0 means no limit.",
+   "fieldname": "capacity",
+   "fieldtype": "Int",
+   "label": "Capacity",
+   "non_negative": 1,
+   "show_description_on_click": 1
+  },
+  {
+   "description": "After this date nobody can join or request to join from the portal.",
+   "fieldname": "close_enrollment_on",
+   "fieldtype": "Date",
+   "label": "Close Enrollment On",
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "section_break_requirements",
+   "fieldtype": "Section Break",
+   "label": "Requirements"
+  },
+  {
+   "default": "0",
+   "description": "Tick this when the group's leaders, or all its members, need a current, cleared Background Check, for example in a youth group.",
+   "fieldname": "needs_background_check",
+   "fieldtype": "Check",
+   "label": "Needs Background Check",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "Leaders",
+   "depends_on": "needs_background_check",
+   "description": "Who needs the checks: the people in a role that leads the group, or every member.",
+   "fieldname": "checks_apply_to",
+   "fieldtype": "Select",
+   "label": "Checks Apply To",
+   "options": "Leaders\nEveryone",
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "column_break_requirements",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "needs_background_check",
+   "description": "The checks the group needs, such as Child Safety Training. Each one must be cleared and current. Leave it blank to accept any cleared check.",
+   "fieldname": "required_checks",
+   "fieldtype": "Table MultiSelect",
+   "label": "Required Checks",
+   "options": "Cit Group Required Check",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "depends_on": "needs_background_check",
+   "description": "Refuse to add someone without the checks, instead of only warning.",
+   "fieldname": "block_without_checks",
+   "fieldtype": "Check",
+   "label": "Block People Without Checks"
+  },
+  {
+   "fieldname": "details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "joining_tab",
+   "fieldtype": "Tab Break",
+   "label": "Joining"
+  },
+  {
+   "fieldname": "column_break_joining",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "connections_tab",
+   "fieldtype": "Tab Break",
+   "label": "Connections",
+   "show_dashboard": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "group": "Ministry",
+   "link_doctype": "Cit Ministry",
+   "link_fieldname": "group"
+  },
+  {
+   "group": "Meetings",
+   "link_doctype": "Cit Event",
+   "link_fieldname": "group"
+  },
+  {
+   "group": "Join Requests",
+   "link_doctype": "Cit Group Join Request",
+   "link_fieldname": "group"
+  },
+  {
+   "group": "Files",
+   "link_doctype": "Cit Group File",
+   "link_fieldname": "group"
+  }
+ ],
+ "modified": "2026-11-15 15:07:54.396139",
+ "modified_by": "Administrator",
+ "module": "Cit People",
+ "name": "Cit Group",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Staff",
+   "select": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church People Editor",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "group_type",
+ "show_preview_popup": 1,
+ "show_title_field_in_link": 1,
+ "sort_field": "group_name",
+ "sort_order": "ASC",
+ "states": [
+  {
+   "color": "Green",
+   "title": "Active"
+  },
+  {
+   "color": "Gray",
+   "title": "Inactive"
+  }
+ ],
+ "title_field": "group_name",
+ "track_changes": 1
+}

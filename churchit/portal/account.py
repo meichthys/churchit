@@ -9,15 +9,15 @@ from frappe.rate_limiter import rate_limit
 from frappe.utils import cint
 
 from churchit.ai.opt_outs import get_member_ai_state
-from churchit.church_communications.preferences import get_member_preferences
-from churchit.church_communications.push import get_public_key
-from churchit.church_foundations.doctype.church.church import address_line
-from churchit.church_people.member_access import (
+from churchit.church_scope import session_person
+from churchit.cit_communications.preferences import get_member_preferences
+from churchit.cit_communications.push import get_public_key
+from churchit.cit_foundations.doctype.cit_church.cit_church import address_line
+from churchit.cit_people.member_access import (
 	PERSONAL_DETAILS,
 	PERSONAL_DETAILS_EDITABLE,
 	PERSONAL_DETAILS_READ_ONLY,
 )
-from churchit.church_scope import session_person
 from churchit.contacts import EMAIL_DOCTYPE, PHONE_DOCTYPE, search_holders
 from churchit.portal.access import require_page, require_person
 
@@ -47,9 +47,9 @@ def get_personal_details(person: str | None = None) -> dict:
 	own = require_person()
 	require_page(PERSONAL_DETAILS)
 	person = person or own
-	frappe.has_permission("Person", "read", doc=person, throw=True)
+	frappe.has_permission("Cit Person", "read", doc=person, throw=True)
 
-	doc = frappe.get_doc("Person", person)
+	doc = frappe.get_doc("Cit Person", person)
 	fields = get_form_fields()
 	plain = [name for name in fields if name not in CONTACT_COLUMNS and name != "addresses"]
 	return {
@@ -70,7 +70,7 @@ def get_personal_details(person: str | None = None) -> dict:
 		"options": get_options(),
 		"notes": {
 			"ai_state": get_member_ai_state(doc.church),
-			"directory_off": not cint(frappe.db.get_single_value("People Settings", "member_directory")),
+			"directory_off": not cint(frappe.db.get_single_value("Cit People Settings", "member_directory")),
 		},
 	}
 
@@ -87,7 +87,7 @@ def get_contact_row(row, value_field: str) -> dict:
 	for column in CONTACT_COLUMNS["emails" if value_field == "email_address" else "phones"]:
 		result[column] = row.get(column)
 	if row.shared_from:
-		result["shared_from_title"] = frappe.db.get_value("Person", row.shared_from, "display_name")
+		result["shared_from_title"] = frappe.db.get_value("Cit Person", row.shared_from, "display_name")
 	return result
 
 
@@ -115,12 +115,12 @@ def get_address_rows(doc) -> list[dict]:
 
 def get_options() -> dict:
 	"""The choices for the Select and Link fields: every type."""
-	genders = frappe.get_meta("Person").get_field("gender").options.split("\n")
+	genders = frappe.get_meta("Cit Person").get_field("gender").options.split("\n")
 	return {
 		"genders": [gender for gender in genders if gender],
-		"email_types": frappe.get_all("Email Type", pluck="name", order_by="name"),
-		"phone_types": frappe.get_all("Phone Type", pluck="name", order_by="name"),
-		"marital_statuses": frappe.get_all("Marital Status", pluck="name", order_by="name"),
+		"email_types": frappe.get_all("Cit Email Type", pluck="name", order_by="name"),
+		"phone_types": frappe.get_all("Cit Phone Type", pluck="name", order_by="name"),
+		"marital_statuses": frappe.get_all("Cit Marital Status", pluck="name", order_by="name"),
 	}
 
 
@@ -140,7 +140,7 @@ def save_personal_details(
 	"""
 	require_person()
 	require_page(PERSONAL_DETAILS)
-	doc = frappe.get_doc("Person", person)
+	doc = frappe.get_doc("Cit Person", person)
 	doc.check_permission("write")
 	if str(doc.modified) != modified:
 		frappe.throw(
@@ -173,7 +173,7 @@ def save_personal_details(
 def check_shared_from(target, shared_from: str | None) -> None:
 	"""Refuse a new or changed Shared From that names a person the member may not read, as get_holders hides them."""
 	if shared_from and shared_from != target.get("shared_from"):
-		frappe.has_permission("Person", "read", doc=shared_from, throw=True)
+		frappe.has_permission("Cit Person", "read", doc=shared_from, throw=True)
 
 
 def set_contact_rows(doc, fieldname: str, rows: list[dict]) -> None:
@@ -189,7 +189,7 @@ def set_contact_rows(doc, fieldname: str, rows: list[dict]) -> None:
 		check_shared_from(target, row.get("shared_from"))
 		for column in columns:
 			target.set(column, row.get(column) or None)
-		target.shared_from_type = "Person" if target.shared_from else None
+		target.shared_from_type = "Cit Person" if target.shared_from else None
 	for leftover in existing.values():
 		doc.remove(leftover)
 
@@ -202,12 +202,12 @@ def get_holders(kind: str, value: str, person: str) -> dict:
 	"""
 	require_person()
 	require_page(PERSONAL_DETAILS)
-	frappe.has_permission("Person", "read", doc=person, throw=True)
+	frappe.has_permission("Cit Person", "read", doc=person, throw=True)
 	if kind not in HOLDER_TABLES:
 		frappe.throw(_("Choose email or phone."))
 
 	filters = {"child_doctype": HOLDER_TABLES[kind], "value": value, "parent": person}
-	rows = search_holders("Person", "", "name", 0, 20, filters)
+	rows = search_holders("Cit Person", "", "name", 0, 20, filters)
 	return {"items": [{"name": name, "title": title} for name, title in rows]}
 
 

@@ -5,21 +5,21 @@
 
 import frappe
 
-from churchit.church_finances.doctype.pledge.test_pledge import make_campaign, make_fund, make_pledge
-from churchit.church_foundations.church_access import set_user_church
-from churchit.church_ministries.member_sign_ups import get_sign_up_summary
-from churchit.church_people.test_merge import make_family
+from churchit.cit_finances.doctype.cit_pledge.test_cit_pledge import make_campaign, make_fund, make_pledge
+from churchit.cit_foundations.church_access import set_user_church
+from churchit.cit_ministries.member_sign_ups import get_sign_up_summary
+from churchit.cit_people.test_merge import make_family
 from churchit.portal.events import get_sign_up, get_sign_ups
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
-	make_function,
+	make_event,
 	make_person,
 	make_two_churches,
 )
 
-PLEDGE = "Pledge"
-SIGN_UP = "Function Sign-Up"
+PLEDGE = "Cit Pledge"
+SIGN_UP = "Cit Event Sign-Up"
 
 
 class TestMemberOwnRecords(RollbackEachTest):
@@ -37,7 +37,7 @@ class TestMemberOwnRecords(RollbackEachTest):
 			make_fund("_Test Own Records Fund B", cls.branch_b).name,
 			cls.branch_b,
 		).name
-		cls.function = make_function("_Test Own Records Picnic", church=cls.branch_a, allow_sign_ups=1).name
+		cls.event = make_event("_Test Own Records Picnic", church=cls.branch_a, allow_sign_ups=1).name
 		cls.member = ensure_user("_test_own_records_member@example.com", "OwnRecords")
 		cls.person = make_person("_Test Own Records", "Member", church=cls.branch_a, user=cls.member).name
 		cls.neighbour = ensure_user("_test_own_records_neighbour@example.com", "OwnRecordsNeighbour")
@@ -54,7 +54,7 @@ class TestMemberOwnRecords(RollbackEachTest):
 
 	def sign_up(self, person):
 		"""A sign-up that staff record for *person*."""
-		return frappe.get_doc({"doctype": SIGN_UP, "function": self.function, "person": person}).insert(
+		return frappe.get_doc({"doctype": SIGN_UP, "event": self.event, "person": person}).insert(
 			ignore_permissions=True
 		)
 
@@ -78,11 +78,11 @@ class TestMemberOwnRecords(RollbackEachTest):
 		child_user = ensure_user("_test_own_records_child@example.com", "OwnRecordsChild")
 		child = make_person("_Test Own Records", "Child", church=self.branch_a, user=child_user)
 		family = make_family(
-			"_Test Own Records Household", frappe.get_doc("Person", self.person), spouse, child
+			"_Test Own Records Household", frappe.get_doc("Cit Person", self.person), spouse, child
 		)
 		for member, role in ((self.person, "Adult"), (spouse.name, "Adult"), (child.name, "Child")):
 			frappe.db.set_value(
-				"Family Members", {"parent": family.name, "member": member}, "household_role", role
+				"Cit Family Members", {"parent": family.name, "member": member}, "household_role", role
 			)
 		household = make_pledge(self.campaign_a, self.person, family=family.name).name
 		personal = make_pledge(self.campaign_a, self.person).name
@@ -143,9 +143,9 @@ class TestMemberOwnRecords(RollbackEachTest):
 	def test_a_sign_up_page_sums_it_up_and_offers_cancel_only_on_the_members_own(self):
 		recorded = self.sign_up(self.person).name
 		theirs = self.sign_up(self.neighbours_person).name
-		lunch = make_function("_Test Own Records Lunch", church=self.branch_a, allow_sign_ups=1).name
+		lunch = make_event("_Test Own Records Lunch", church=self.branch_a, allow_sign_ups=1).name
 		frappe.set_user(self.member)
-		own = frappe.get_doc({"doctype": SIGN_UP, "function": lunch}).insert().name
+		own = frappe.get_doc({"doctype": SIGN_UP, "event": lunch}).insert().name
 
 		summary = get_sign_up_summary(recorded)
 		self.assertEqual((summary["status"], summary["can_cancel"]), ("Confirmed", False))
@@ -155,13 +155,13 @@ class TestMemberOwnRecords(RollbackEachTest):
 			get_sign_up_summary(theirs)
 
 	def test_a_waitlisted_sign_up_page_shows_no_amount_due(self):
-		camp = make_function("_Test Own Records Camp", church=self.branch_a, allow_sign_ups=1, capacity=1)
+		camp = make_event("_Test Own Records Camp", church=self.branch_a, allow_sign_ups=1, capacity=1)
 		camp.append("selections", {"selection": "_Test Adult", "price": 20})
 		camp.save(ignore_permissions=True)
 		for person in (self.neighbours_person, self.person):
 			attendees = [{"person": person, "selection": "_Test Adult"}]
 			waiting = frappe.get_doc(
-				{"doctype": SIGN_UP, "function": camp.name, "person": person, "attendees": attendees}
+				{"doctype": SIGN_UP, "event": camp.name, "person": person, "attendees": attendees}
 			).insert(ignore_permissions=True)
 		frappe.set_user(self.member)
 
@@ -178,7 +178,7 @@ class TestMemberOwnRecords(RollbackEachTest):
 
 	def test_a_member_still_reads_and_changes_what_they_made(self):
 		frappe.set_user(self.member)
-		own = frappe.get_doc({"doctype": SIGN_UP, "function": self.function}).insert()
+		own = frappe.get_doc({"doctype": SIGN_UP, "event": self.event}).insert()
 
 		self.assertIn(own.name, frappe.get_list(SIGN_UP, pluck="name"))
 		self.assertTrue(frappe.has_permission(SIGN_UP, "write", doc=own.name))

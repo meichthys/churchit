@@ -15,9 +15,9 @@ import frappe
 from frappe import _
 from frappe.utils import get_datetime, get_system_timezone, get_url, strip_html_tags
 
-from churchit.church_foundations.doctype.church.church import get_church
-from churchit.church_people.directory import is_public
 from churchit.church_scope import church_filters, is_multi_church
+from churchit.cit_foundations.doctype.cit_church.cit_church import get_church
+from churchit.cit_people.directory import is_public
 
 base_template_path = "www/podcast.xml"
 no_cache = 1
@@ -96,7 +96,7 @@ def get_episodes(church: str | None) -> list[frappe._dict]:
 	A sermon without public audio of its own uses its newest presentation that has some.
 	"""
 	sermons = frappe.get_all(
-		"Sermon",
+		"Cit Sermon",
 		filters=church_filters(church, publish=1),
 		fields=["name", "title", "scripture", "notes", "audio_recording", "sermon_date", "creation"],
 	)
@@ -104,9 +104,9 @@ def get_episodes(church: str | None) -> list[frappe._dict]:
 		return []
 
 	presentations = frappe.get_all(
-		"Sermon Presentation",
+		"Cit Sermon Presentation",
 		filters={
-			"parenttype": "Sermon",
+			"parenttype": "Cit Sermon",
 			"parent": ("in", [sermon.name for sermon in sermons]),
 			"audio_recording": ("is", "set"),
 		},

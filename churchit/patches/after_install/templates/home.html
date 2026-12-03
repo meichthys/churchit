@@ -1,8 +1,8 @@
 {% set church = get_church() %}
 {% if church %}
 {%- set upcoming = frappe.get_all(
-	"Function",
-	fields=["name", "function_name", "title", "start_date", "start_time", "all_day", "description"],
+	"Cit Event",
+	fields=["name", "event_name", "title", "start_date", "start_time", "all_day", "description"],
 	filters=selected_church_filters(publish=1, is_link_only=0, auto_repeat=0, start_date=[">=", frappe.utils.nowdate()]),
 	order_by="start_date asc, start_time asc",
 	limit=4,
@@ -10,7 +10,7 @@
 {%- set off_pages = get_switched_off_pages() -%}
 {%- set sermons_on = "sermons" not in off_pages -%}
 {%- set sermons = frappe.get_all(
-	"Sermon",
+	"Cit Sermon",
 	fields=["name", "title", "notes", "handout", "audio_recording", "prepared_by"],
 	filters=selected_church_filters(publish=1),
 	order_by="sermon_date desc, modified desc",
@@ -24,9 +24,9 @@
 {#- a stat with nothing behind it reads worse than no stat, so drop the zeroes -#}
 {%- set stats = [
 	{"number": (frappe.utils.date_diff(frappe.utils.nowdate(), church.founding_date) // 365) if church.founding_date else 0, "label": _("Years serving")},
-	{"number": frappe.db.count("Ministry", selected_church_filters(publish=1)), "label": _("Ministries")},
-	{"number": frappe.db.count("Missionary", selected_church_filters(publish=1)), "label": _("Missionaries supported")},
-	{"number": frappe.db.count("Sermon", selected_church_filters(publish=1)) if sermons_on else 0, "label": _("Sermons online")},
+	{"number": frappe.db.count("Cit Ministry", selected_church_filters(publish=1)), "label": _("Ministries")},
+	{"number": frappe.db.count("Cit Missionary", selected_church_filters(publish=1)), "label": _("Missionaries supported")},
+	{"number": frappe.db.count("Cit Sermon", selected_church_filters(publish=1)) if sermons_on else 0, "label": _("Sermons online")},
 ] | selectattr("number") | list -%}
 
 <section class="home-hero">
@@ -46,7 +46,7 @@
 	<section class="card home-aside" aria-labelledby="home-next-gathering">
 		<div class="card-body">
 			<div class="home-aside-label">{{ _("Next gathering") }}</div>
-			<h2 class="home-aside-title" id="home-next-gathering">{{ next_up.function_name or next_up.title }}</h2>
+			<h2 class="home-aside-title" id="home-next-gathering">{{ next_up.event_name or next_up.title }}</h2>
 			<div class="home-aside-when">
 				{{ frappe.utils.format_date(next_up.start_date, "EEEE, MMMM d, yyyy") }}
 				{%- if not next_up.all_day and next_up.start_time %} · {{ frappe.utils.format_time(next_up.start_time, "h:mm a") }}{% endif -%}
@@ -90,7 +90,7 @@
 			<span class="home-eyebrow"><span aria-hidden="true">🎧</span> {{ _("Latest message") }}</span>
 			<h2 class="home-panel-title">{{ latest.title }}</h2>
 			{% if latest.prepared_by %}
-			<div class="home-panel-meta">{{ frappe.db.get_value("Person", latest.prepared_by, "full_name") }}</div>
+			<div class="home-panel-meta">{{ frappe.db.get_value("Cit Person", latest.prepared_by, "full_name") }}</div>
 			{% endif %}
 			{% if latest.notes and not latest.handout %}
 			{#- the opening paragraph is the summary; the rest is the outline, which glues together badly -#}
@@ -112,7 +112,7 @@
 				{% for event in upcoming[1:] %}
 				<li>
 					<span class="home-schedule-date">{{ frappe.utils.format_date(event.start_date) }}</span>
-					<span class="home-schedule-name">{{ event.function_name or event.title }}</span>
+					<span class="home-schedule-name">{{ event.event_name or event.title }}</span>
 					{% if not event.all_day and event.start_time %}
 					<span class="home-schedule-time">{{ frappe.utils.format_time(event.start_time, "h:mm a") }}</span>
 					{% endif %}

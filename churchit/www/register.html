@@ -5,13 +5,13 @@
 
 {% block page_content %}
 <div class="register-page" style="max-width: 560px;">
-	{% if function %}
-	<h2 class="h4 mb-1">{{ function.function_name | e }}</h2>
-	<p class="text-muted">{{ function.when }}</p>
-	{% if function.description %}<p>{{ function.description | e }}</p>{% endif %}
+	{% if event %}
+	<h2 class="h4 mb-1">{{ event.event_name | e }}</h2>
+	<p class="text-muted">{{ event.when }}</p>
+	{% if event.description %}<p>{{ event.description | e }}</p>{% endif %}
 
 	<form id="register-form">
-		<input type="hidden" name="function" value="{{ function.name | e }}">
+		<input type="hidden" name="event" value="{{ event.name | e }}">
 		{#- A signed-in member registers as their own Person, so their account fills in the name and email. -#}
 		{% set own_name = registrant.full_name if registrant else "" %}
 		{% set own_email = registrant.email if registrant else "" %}
@@ -55,23 +55,23 @@
 		<p id="register-amount" style="display: none;"></p>
 		<p>
 			<a class="btn btn-default mr-2" id="register-calendar" style="display: none;">{{ _("Add to calendar") }}</a>
-			{% if registrant and "function-sign-up" not in get_switched_off_pages() %}<a class="btn btn-default mr-2" href="/function-sign-up/list">{{ _("See your sign-ups") }}</a>{% endif %}
+			{% if registrant and "event-sign-up" not in get_switched_off_pages() %}<a class="btn btn-default mr-2" href="/event-sign-up/list">{{ _("See your sign-ups") }}</a>{% endif %}
 			<a class="btn btn-primary" id="register-pay" style="display: none;">{{ _("Pay now") }}</a>
 		</p>
 	</div>
 	{% else %}
-	{% if is_unknown_function %}
-	<div class="alert alert-info" role="alert">{{ _("This function is not open for registration.") }}
-		{%- if login_url %} {{ _("Some functions are open only to members who sign in.") }} <a class="alert-link" href="{{ login_url | e }}">{{ _("Sign in") }}</a>{% endif %}</div>
+	{% if is_unknown_event %}
+	<div class="alert alert-info" role="alert">{{ _("This event is not open for registration.") }}
+		{%- if login_url %} {{ _("Some events are open only to members who sign in.") }} <a class="alert-link" href="{{ login_url | e }}">{{ _("Sign in") }}</a>{% endif %}</div>
 	{% endif %}
-	<div id="register-open" data-live="Function">
-	{% if functions %}
+	<div id="register-open" data-live="Cit Event">
+	{% if events %}
 	<ul class="ch-index">
-		{% for item in functions %}
+		{% for item in events %}
 		<li>
-			<a class="ch-row" href="/register?function={{ item.name | urlencode }}">
+			<a class="ch-row" href="/register?event={{ item.name | urlencode }}">
 				<span class="ch-row-main">
-					<span class="ch-row-title">{{ item.function_name | e }}</span>
+					<span class="ch-row-title">{{ item.event_name | e }}</span>
 					<span class="ch-facts"><span>{{ item.when }}</span></span>
 				</span>
 			</a>
@@ -87,7 +87,7 @@
 	{% endif %}
 </div>
 
-{% if function %}
+{% if event %}
 <script>
 frappe.ready(function () {
 	const form = document.getElementById('register-form');

@@ -2,7 +2,7 @@
   Order of Service: the type, rules and motion that the website and the member app share, set like the
   weekly bulletin a member picks up at the door. The website loads this file (hooks.py web_include_css)
   and frontend/src/style.css imports it. Colors come only from the Espresso tokens, which the Website
-  Theme's palette sets (church_website/palette.py), and from --accent, the one color that marks "now"
+  Theme's palette sets (cit_website/palette.py), and from --accent, the one color that marks "now"
   and "do this". --font-serif names Newsreader (css/fonts.css).
 */
 :root {

@@ -125,7 +125,7 @@ class TestManualHygiene(FrappeTestCase):
 		self.assertEqual({os.path.basename(folder) for folder in get_folders()}, listed)
 
 	def test_every_link_opens_a_page_of_the_manual_or_a_website(self):
-		"""A site path such as /desk/person opens nothing on the wiki, which is a site of its own."""
+		"""A site path such as /desk/cit-person opens nothing on the wiki, which is a site of its own."""
 		broken = [
 			(os.path.relpath(path, SOURCES), target)
 			for path in get_sources()
@@ -168,8 +168,8 @@ class TestManualHygiene(FrappeTestCase):
 	def test_a_change_to_a_screen_names_its_pictures(self):
 		"""The pre-commit hook and the manual-pictures workflow name them, so that someone looks again."""
 		changed = [
-			"churchit/church_people/doctype/family/family.json",
-			"churchit/church_people/doctype/family/family.py",
+			"churchit/cit_people/doctype/cit_family/cit_family.json",
+			"churchit/cit_people/doctype/cit_family/cit_family.py",
 		]
 
 		self.assertEqual([shot.name for shot in get_stale_shots(changed)], ["people/family"])

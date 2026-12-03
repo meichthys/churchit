@@ -1,0 +1,26 @@
+{
+ "add_total_row": 0,
+ "creation": "2026-06-01 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Report",
+ "is_standard": "Yes",
+ "modified": "2026-12-03 02:01:55.636506",
+ "modified_by": "Administrator",
+ "module": "Cit Finances",
+ "name": "Budget vs Actual",
+ "owner": "Administrator",
+ "ref_doctype": "Cit Budget",
+ "report_name": "Budget vs Actual",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Church Manager"
+  },
+  {
+   "role": "Church Finance"
+  }
+ ]
+}

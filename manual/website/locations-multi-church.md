@@ -3,7 +3,7 @@ title: Locations (Multi-Church)
 emoji: 📍
 sidebar_position: 9
 ---
-When your church has more than one location, the website can show all of them. Switch on **Enable Multi-Church** in the Multi-Church section of **Church Features** (see the [Foundations manual](../foundations/README.md)). Then open each [Church](../foundations/churches.md) and tick **Publish** to put it on the website. A church that you do not publish does not appear anywhere on the site.
+When your church has more than one location, the website can show all of them. Switch on **Enable Multi-Church** in the Multi-Church section of **Churchit Features** (see the [Foundations manual](../foundations/README.md)). Then open each [Church](../foundations/churches.md) and tick **Publish** to put it on the website. A church that you do not publish does not appear anywhere on the site.
 
 When two or more churches are published, a **Locations** item appears at the end of the website menu. It lists every published church, with (selected) after the church that the page shows. **All locations** opens the Locations page, with a card for each church: its photo, mission statement, description and address. The photo is the Image of the Church, and visitors see it only when it is a public file (see [Sermon Podcast](../study/sermon-podcast.md) in the Study manual for how to make an image public).
 

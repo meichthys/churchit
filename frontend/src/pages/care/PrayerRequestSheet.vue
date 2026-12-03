@@ -51,7 +51,7 @@
 				type="select"
 				:label="__('Prayer for')"
 				size="lg"
-				:options="recipientTypes"
+				:options="data.recipient_types"
 			/>
 			<RecipientPicker
 				v-model="form.recipient"
@@ -126,19 +126,13 @@ const form = reactive({
 	type: "",
 	visibility: "Private",
 	urgent: false,
-	recipient_type: "Person",
+	recipient_type: "Cit Person",
 	recipient: null as string | null,
 	request: "",
 });
 
 const types = computed(() =>
 	props.data.types.map((type) => ({ label: type.name, value: type.name })),
-);
-const recipientTypes = computed(() =>
-	props.data.recipient_doctypes.map((name) => ({
-		label: __(name),
-		value: name,
-	})),
 );
 const isRequestRequired = computed(
 	() => !["Unspoken", "Salvation"].includes(form.type),
@@ -156,7 +150,7 @@ function reset() {
 		type: request?.type || "",
 		visibility: request?.visibility || "Private",
 		urgent: Boolean(request?.urgent),
-		recipient_type: request?.recipient_type || "Person",
+		recipient_type: request?.recipient_type || "Cit Person",
 		recipient: request ? request.recipient || null : props.data.me.name,
 		request: request?.request || "",
 	});

@@ -47,7 +47,7 @@
 	async function get_receives_texts(phone_type) {
 		if (!phone_type) return 1;
 		const { message } = await frappe.db.get_value(
-			"Phone Type",
+			"Cit Phone Type",
 			phone_type,
 			"receives_texts",
 		);
@@ -109,10 +109,10 @@
 	}
 
 	for (const parent of [
-		"Person",
-		"Family",
-		"Missionary",
-		"Missionary Agency",
+		"Cit Person",
+		"Cit Family",
+		"Cit Missionary",
+		"Cit Missionary Agency",
 	]) {
 		frappe.ui.form.on(parent, {
 			setup: set_shared_from_queries,
@@ -120,7 +120,7 @@
 		});
 	}
 
-	frappe.ui.form.on("Email Address", {
+	frappe.ui.form.on("Cit Email Address", {
 		emails_add: set_shared_from_type,
 		is_primary(frm, cdt, cdn) {
 			clear_flag_on_siblings(frm, cdt, cdn, "is_primary");
@@ -130,7 +130,7 @@
 		},
 	});
 
-	frappe.ui.form.on("Phone Number", {
+	frappe.ui.form.on("Cit Phone Number", {
 		phones_add: add_phone,
 		phone_type: set_receives_texts,
 		is_primary(frm, cdt, cdn) {
@@ -141,7 +141,7 @@
 		},
 	});
 
-	frappe.ui.form.on("Postal Address", {
+	frappe.ui.form.on("Cit Postal Address", {
 		is_primary(frm, cdt, cdn) {
 			clear_flag_on_siblings(frm, cdt, cdn, "is_primary");
 		},

@@ -7,8 +7,8 @@ from urllib.parse import quote
 import frappe
 from frappe.utils import add_days, today
 
-from churchit.church_finances.doctype.pledge.test_pledge import make_campaign, make_fund, make_pledge
-from churchit.church_website.pages import sync_page_switches
+from churchit.cit_finances.doctype.cit_pledge.test_cit_pledge import make_campaign, make_fund, make_pledge
+from churchit.cit_website.pages import sync_page_switches
 from churchit.portal import giving
 from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, make_person, make_two_churches
 
@@ -18,7 +18,7 @@ PERIOD = ("2029-01-01", "2029-12-31")
 
 
 def switch_page(route, enabled):
-	features = frappe.get_single("Church Features")
+	features = frappe.get_single("Cit Features")
 	features.get("website_pages", {"route": route})[0].enabled = enabled
 	features.save()
 
@@ -58,7 +58,7 @@ class TestMemberAppGiving(RollbackEachTest):
 	def make_statement(self, person, **values):
 		return frappe.get_doc(
 			{
-				"doctype": "Giving Statement",
+				"doctype": "Cit Giving Statement",
 				"person": person,
 				"from_date": PERIOD[0],
 				"to_date": PERIOD[1],
@@ -82,10 +82,10 @@ class TestMemberAppGiving(RollbackEachTest):
 	def test_a_pledge_counts_the_members_gifts_toward_it(self):
 		self.as_staff(make_pledge, self.campaign_a, self.person, amount=500)
 		frappe.set_user("Administrator")
-		payment_type = ensure("Payment Type", {"type": "Cash"})
+		payment_type = ensure("Cit Payment Type", {"type": "Cash"})
 		frappe.get_doc(
 			{
-				"doctype": "Collection",
+				"doctype": "Cit Collection",
 				"date": today(),
 				"church": self.branch_a,
 				"expected_total": 120,
@@ -120,7 +120,7 @@ class TestMemberAppGiving(RollbackEachTest):
 
 	def test_a_pledge_has_no_give_link_when_the_fund_takes_no_gifts(self):
 		fund, _pledge = self.make_give_pledge()
-		frappe.db.set_value("Fund", fund, "allow_giving", 0)
+		frappe.db.set_value("Cit Fund", fund, "allow_giving", 0)
 
 		self.assertIsNone(giving.get_pledges()["items"][0]["give_path"])
 
@@ -137,10 +137,10 @@ class TestMemberAppGiving(RollbackEachTest):
 	def test_a_pledge_has_no_give_link_when_it_is_fully_given(self):
 		fund, _pledge = self.make_give_pledge()
 		frappe.set_user("Administrator")
-		payment_type = ensure("Payment Type", {"type": "Cash"})
+		payment_type = ensure("Cit Payment Type", {"type": "Cash"})
 		frappe.get_doc(
 			{
-				"doctype": "Collection",
+				"doctype": "Cit Collection",
 				"date": today(),
 				"church": self.branch_a,
 				"expected_total": 500,
@@ -159,7 +159,7 @@ class TestMemberAppGiving(RollbackEachTest):
 	def test_the_amounts_use_the_site_currency_not_the_online_gifts_currency(self):
 		"""Giving Settings names the currency that online gifts are charged in, which can differ."""
 		self.as_staff(make_pledge, self.campaign_a, self.person, amount=500)
-		frappe.db.set_single_value("Giving Settings", "currency", "USD")
+		frappe.db.set_single_value("Cit Giving Settings", "currency", "USD")
 		get_default = frappe.db.get_default
 
 		with patch.object(
@@ -182,20 +182,20 @@ class TestMemberAppGiving(RollbackEachTest):
 
 	def test_a_pledge_staff_made_cannot_be_edited_and_is_marked_so(self):
 		self.as_staff(make_pledge, self.campaign_a, self.person)
-		frappe.db.set_value("Pledge", {"person": self.person}, "owner", "Administrator")
+		frappe.db.set_value("Cit Pledge", {"person": self.person}, "owner", "Administrator")
 
 		self.assertFalse(giving.get_pledges()["items"][0]["can_edit"])
 
 	def test_a_pledge_to_an_ended_campaign_cannot_be_edited(self):
 		self.as_staff(make_pledge, self.ended_a, self.person)
-		frappe.db.set_value("Pledge", {"person": self.person}, "owner", self.member)
+		frappe.db.set_value("Cit Pledge", {"person": self.person}, "owner", self.member)
 
 		self.assertFalse(giving.get_pledges()["items"][0]["can_edit"])
 
 	def test_a_member_makes_a_pledge_for_themselves(self):
 		name = giving.save_pledge(self.campaign_a, 120, "Monthly")
 
-		pledge = frappe.get_doc("Pledge", name)
+		pledge = frappe.get_doc("Cit Pledge", name)
 		self.assertEqual((pledge.person, pledge.amount, pledge.frequency), (self.person, 120, "Monthly"))
 
 	def test_a_member_cannot_pledge_to_another_churchs_or_an_ended_campaign(self):
@@ -208,7 +208,7 @@ class TestMemberAppGiving(RollbackEachTest):
 		theirs = self.as_staff(make_pledge, self.campaign_a, self.other_person).name
 
 		self.assertEqual(giving.save_pledge(self.campaign_a, 75, "Weekly", own), own)
-		self.assertEqual(frappe.db.get_value("Pledge", own, "amount"), 75)
+		self.assertEqual(frappe.db.get_value("Cit Pledge", own, "amount"), 75)
 		with self.assertRaises(frappe.PermissionError):
 			giving.save_pledge(self.campaign_a, 75, "Weekly", theirs)
 
@@ -226,7 +226,7 @@ class TestMemberAppGiving(RollbackEachTest):
 
 		name = giving.save_pledge(self.campaign_a, 40, "One Time")
 
-		self.assertEqual(frappe.db.get_value("Pledge", name, "person"), person)
+		self.assertEqual(frappe.db.get_value("Cit Pledge", name, "person"), person)
 
 	def test_staff_cannot_take_over_another_persons_pledge(self):
 		staff = ensure_user(
@@ -239,8 +239,8 @@ class TestMemberAppGiving(RollbackEachTest):
 		with self.assertRaises(frappe.PermissionError):
 			giving.save_pledge(self.campaign_a, 600, "One Time", desk_pledge)
 
-		self.assertEqual(frappe.db.get_value("Pledge", desk_pledge, "person"), self.other_person)
-		self.assertEqual(frappe.db.get_value("Pledge", desk_pledge, "amount"), 500)
+		self.assertEqual(frappe.db.get_value("Cit Pledge", desk_pledge, "person"), self.other_person)
+		self.assertEqual(frappe.db.get_value("Cit Pledge", desk_pledge, "amount"), 500)
 
 	def test_a_login_with_no_person_is_refused(self):
 		frappe.set_user(ensure_user("portal-giving-nobody@example.com", "Nobody"))
@@ -275,13 +275,13 @@ class TestMemberAppGiving(RollbackEachTest):
 		self.assertEqual(items[0]["to_date"], PERIOD[1])
 
 	def test_a_household_statement_is_listed_for_every_member(self):
-		family = frappe.get_doc({"doctype": "Family", "family_name": "_Test Portal Household"}).insert(
+		family = frappe.get_doc({"doctype": "Cit Family", "family_name": "_Test Portal Household"}).insert(
 			ignore_permissions=True
 		)
 		spouse = self.as_staff(
 			make_person, "_Test Portal", "Spouse", family=family.name, church=self.branch_a
 		).name
-		frappe.db.set_value("Person", self.person, "family", family.name)
+		frappe.db.set_value("Cit Person", self.person, "family", family.name)
 		household = self.make_statement(spouse, family=family.name).name
 
 		self.assertIn(household, [row["name"] for row in giving.get_statements()["items"]])

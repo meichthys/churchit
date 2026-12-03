@@ -3,8 +3,8 @@
 
 """Groups in the member app: my groups, one group, the files of my groups, and the leader's page.
 
-Changes go through add_group_file here and the existing endpoints: church_people.group_api (join, leave,
-decide, message) and church_people.group_meetings.record_group_attendance.
+Changes go through add_group_file here and the existing endpoints: cit_people.group_api (join, leave,
+decide, message) and cit_people.group_meetings.record_group_attendance.
 """
 
 import frappe
@@ -12,23 +12,23 @@ from frappe import _
 from frappe.rate_limiter import rate_limit
 from frappe.utils import cint, formatdate, get_time, getdate, today
 
-from churchit.church_communications.sending import can_send_texts
-from churchit.church_ministries.doctype.ministry_team_assignment.ministry_team_assignment import (
+from churchit.cit_communications.sending import can_send_texts
+from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_team_assignment import (
 	can_send_email,
 )
-from churchit.church_people.directory import (
+from churchit.cit_people.directory import (
 	directory_filters,
 	get_primary_emails,
 	get_primary_phones,
 	is_directory_member,
 	is_public,
 )
-from churchit.church_people.doctype.group_file.group_file import PRIVATE_FILES, is_web_link
-from churchit.church_people.group_api import get_open_join_requests, joinable_public_groups
-from churchit.church_people.group_leaders import get_leaders, get_led_groups, require_leader
-from churchit.church_people.group_meetings import get_group_meetings, get_meets, get_roster
-from churchit.church_people.membership import living_people_filter
-from churchit.church_website.pages import get_hidden_pages, is_page_off
+from churchit.cit_people.doctype.cit_group_file.cit_group_file import PRIVATE_FILES, is_web_link
+from churchit.cit_people.group_api import get_open_join_requests, joinable_public_groups
+from churchit.cit_people.group_leaders import get_leaders, get_led_groups, require_leader
+from churchit.cit_people.group_meetings import get_group_meetings, get_meets, get_roster
+from churchit.cit_people.membership import living_people_filter
+from churchit.cit_website.pages import get_hidden_pages, is_page_off
 from churchit.portal.access import require_page, require_person
 from churchit.utils import LONG_DATE_FORMAT
 
@@ -100,7 +100,7 @@ def add_group_file(group: str, title: str, attached_file: str) -> dict:
 	require_leader(group)
 
 	doc = frappe.get_doc(
-		{"doctype": "Group File", "group": group, "title": title, "attached_file": attached_file}
+		{"doctype": "Cit Group File", "group": group, "title": title, "attached_file": attached_file}
 	)
 	# A leader with a staff role may hold no create right on Group File in the desk.
 	doc.insert(ignore_permissions=True)
@@ -122,7 +122,7 @@ def get_leader_view(group: str | None = None) -> dict:
 	# church-scope: the groups the session Person leads
 	names = dict(
 		frappe.get_all(
-			"Group", filters={"name": ("in", led or [""])}, fields=["name", "group_name"], as_list=True
+			"Cit Group", filters={"name": ("in", led or [""])}, fields=["name", "group_name"], as_list=True
 		)
 	)
 	requests = get_open_join_requests(led)
@@ -147,11 +147,11 @@ def get_portal_groups(
 
 	# church-scope: the groups of one person's own member rows
 	my_groups = frappe.get_all(
-		"Group Member", {"person": person, "parenttype": "Group"}, pluck="parent", distinct=True
+		"Cit Group Member", {"person": person, "parenttype": "Cit Group"}, pluck="parent", distinct=True
 	)
 	led_groups = get_led_groups(person)
 	rows = frappe.get_list(
-		"Group",
+		"Cit Group",
 		fields=fields,
 		distinct=True,
 		filters=[*(filters or []), ["name", "in", my_groups or [""]]],
@@ -171,14 +171,14 @@ def get_leader_names(groups: list[str]) -> dict[str, str]:
 	"""{group: its living leaders' names, comma separated}: a member sees who leads their own group."""
 	# church-scope: the leaders of groups the reader is a member of
 	rows = frappe.get_all(
-		"Group Member",
-		filters={"parenttype": "Group", "parent": ("in", groups), "group_role.is_leader": 1},
+		"Cit Group Member",
+		filters={"parenttype": "Cit Group", "parent": ("in", groups), "group_role.is_leader": 1},
 		fields=["parent", "person"],
 	)
 	# church-scope: the leaders' names, a leader being known to their own group
 	names = dict(
 		frappe.get_all(
-			"Person",
+			"Cit Person",
 			filters=[{"name": ("in", [row.person for row in rows])}, living_people_filter()],
 			fields=["name", "full_name"],
 			order_by="full_name asc",
@@ -210,16 +210,16 @@ def get_upcoming_meetings(group: str) -> list[dict]:
 	"""The next meetings of *group*, soonest first. The caller has checked that the member is in the group."""
 	# church-scope: the meetings of a group the caller found the session Person is in
 	rows = frappe.get_all(
-		"Function",
+		"Cit Event",
 		filters={"group": group, "auto_repeat": 0, "start_date": (">=", today())},
-		fields=["name", "function_name", "start_date", "start_time", "all_day", "address"],
+		fields=["name", "event_name", "start_date", "start_time", "all_day", "address"],
 		order_by="start_date asc, start_time asc",
 		limit=UPCOMING_MEETINGS,
 	)
 	return [
 		{
 			"name": row.name,
-			"title": row.function_name,
+			"title": row.event_name,
 			"date": str(getdate(row.start_date)),
 			"date_label": formatdate(row.start_date, LONG_DATE_FORMAT),
 			"time": None
@@ -234,7 +234,7 @@ def get_upcoming_meetings(group: str) -> list[dict]:
 def get_files_of(groups: list[str]) -> list[dict]:
 	"""The Group Files of *groups* that the session user may read, newest first."""
 	rows = frappe.get_list(
-		"Group File",
+		"Cit Group File",
 		filters={"group": ("in", groups or [""])},
 		fields=["name", "title", "group", "group_name", "attached_file", "creation"],
 		order_by="creation desc",
@@ -259,7 +259,7 @@ def get_file_groups(person: str) -> list[dict]:
 	"""The groups *person* leads, as the choices for the group of a new file."""
 	# church-scope: only the groups the member leads, whatever their church
 	return frappe.get_all(
-		"Group",
+		"Cit Group",
 		filters={"name": ("in", get_led_groups(person) or [""])},
 		fields=["name as value", "group_name as label"],
 		order_by="group_name",
@@ -285,7 +285,7 @@ def get_leader_group(name: str, group_name: str, join_requests: list[frappe._dic
 		"meetings": [
 			{
 				"name": meeting.name,
-				"title": meeting.function_name,
+				"title": meeting.event_name,
 				"date": str(getdate(meeting.start_date)),
 				"time": meeting.start_time and get_time(meeting.start_time).strftime("%H:%M:%S"),
 				"did_not_meet": bool(meeting.did_not_meet),
@@ -322,7 +322,7 @@ def get_upcoming(group: str) -> frappe._dict:
 	"""The date of *group*'s next meeting after today, and whether a schedule of the group still runs."""
 	# church-scope: the meetings of one group, which the session user leads
 	next_date = frappe.db.get_value(
-		"Function",
+		"Cit Event",
 		{"group": group, "auto_repeat": 0, "start_date": (">", today())},
 		"start_date",
 		order_by="start_date asc",
@@ -351,7 +351,7 @@ def get_member_roster(group: str, viewer: str) -> list[dict]:
 	# church-scope: the members of that group, by name
 	listed = set(
 		frappe.get_all(
-			"Person",
+			"Cit Person",
 			filters=[
 				directory_filters(name=("in", [person.name for person in roster]), hide_from_directory=0),
 				living_people_filter(),
@@ -359,7 +359,7 @@ def get_member_roster(group: str, viewer: str) -> list[dict]:
 			pluck="name",
 		)
 	)
-	shows_contacts = cint(frappe.db.get_single_value("People Settings", "member_directory")) and (
+	shows_contacts = cint(frappe.db.get_single_value("Cit People Settings", "member_directory")) and (
 		is_directory_member(viewer)
 	)
 	sharing = [person for person in roster if person.name in listed and shows_contacts]

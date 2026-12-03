@@ -1,7 +1,7 @@
 // This source code is freely given for the sake of the gospel (Matthew 10:8)
 // and is licensed under MIT No Attribution (MIT-0).
 
-// Live website pages. church_website/live.py tells every open page, through Frappe's
+// Live website pages. cit_website/live.py tells every open page, through Frappe's
 // website room, the doctype of a public record that changed. A part of a page that shows
 // such records carries an id and data-live="<Doctype>,<Doctype>". When one of those
 // changes, the page reads itself again from the server, puts in each part that changed

@@ -1,0 +1,38 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2026-10-31 01:34:38.000000",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "json": "{\"filters\": [[\"Cit Alms Request\", \"status\", \"in\", [\"Pending\", \"Approved\"]]], \"fields\": [[\"name\", \"Cit Alms Request\"], [\"docstatus\", \"Cit Alms Request\"], [\"title\", \"Cit Alms Request\"], [\"status\", \"Cit Alms Request\"], [\"amount\", \"Cit Alms Request\"], [\"expense_type\", \"Cit Alms Request\"], [\"creation\", \"Cit Alms Request\"]], \"order_by\": \"`tabCit Alms Request`.`creation` asc\", \"add_totals_row\": 0, \"page_length\": 100, \"column_widths\": {\"name\": 120, \"title\": 240, \"status\": 120, \"amount\": 120, \"expense_type\": 120, \"creation\": 120}, \"group_by\": null}",
+ "letterhead": null,
+ "modified": "2026-12-03 02:01:55.636506",
+ "modified_by": "Administrator",
+ "module": "Cit Finances",
+ "name": "Pending Alms Requests",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Cit Alms Request",
+ "report_name": "Pending Alms Requests",
+ "report_type": "Report Builder",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Church Manager"
+  },
+  {
+   "role": "Church Pastoral Care"
+  },
+  {
+   "role": "Church Finance"
+  }
+ ],
+ "timeout": 0
+}

@@ -35,8 +35,7 @@ MANAGER = "_test_flow_models_system_manager@example.com"
 OTHER_MANAGER = "_test_flow_models_other_manager@example.com"
 CHURCH_MANAGER = "_test_flow_models_church_manager@example.com"
 FOUNDATIONS_MANUAL = (
-	Path(churchit.__file__).parent
-	/ "church_foundations/workspace/manual:_foundations/manual:_foundations.json"
+	Path(churchit.__file__).parent / "cit_foundations/workspace/manual:_foundations/manual:_foundations.json"
 )
 
 
@@ -309,5 +308,6 @@ def get_manual_text() -> str:
 
 
 def join_names(names: tuple[str, ...], conjunction: str) -> str:
-	"""'A, B and C': the way the manual lists doctypes."""
-	return f"{', '.join(names[:-1])} {conjunction} {names[-1]}"
+	"""'A, B and C': the way the manual lists doctypes, by their English labels."""
+	labels = [frappe._(name, lang="en") for name in names]
+	return f"{', '.join(labels[:-1])} {conjunction} {labels[-1]}"

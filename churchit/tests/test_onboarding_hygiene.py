@@ -21,7 +21,7 @@ from churchit.tests.test_desk_ui_hygiene import assert_list_ratchet, get_enclosi
 
 # The Church onboarding belongs on Summary, the page a new church lands on, so Settings and Help
 # offer none of their own.
-MODULES_WITHOUT_ONBOARDING = {"Church Setup", "Church Help"}
+MODULES_WITHOUT_ONBOARDING = {"Cit Setup", "Cit Help"}
 
 # frappe's onboarding widget runs a tour from these two actions only (create_entry and
 # show_form_tour in public/js/frappe/widgets/onboarding_widget.js). "Go to Page" and

@@ -1,0 +1,246 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "FAM-.####",
+ "creation": "2025-08-22 00:15:20.425153",
+ "description": "A household of people ('Person's). The family is named after its Primary Contact, and each member's relationship is to that person.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-people",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_acrr",
+  "family_name",
+  "church",
+  "primary_contact",
+  "column_break_pmch",
+  "photo",
+  "member_count",
+  "members_section",
+  "members",
+  "home_address_section",
+  "addresses",
+  "contact_information_section",
+  "phones",
+  "emails",
+  "legacy_section",
+  "legacy_system",
+  "legacy_id",
+  "church_fields_tab"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_pmch",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Tick the address that gets mail.",
+   "fieldname": "home_address_section",
+   "fieldtype": "Section Break",
+   "label": "Home Address"
+  },
+  {
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:(doc.phones || []).length || (doc.emails || []).length",
+   "description": "Shared by the whole household. A phone or email for one person goes on that Person.",
+   "fieldname": "contact_information_section",
+   "fieldtype": "Section Break",
+   "label": "Household Phone and Email"
+  },
+  {
+   "fieldname": "addresses",
+   "fieldtype": "Table",
+   "label": "Addresses",
+   "options": "Cit Postal Address"
+  },
+  {
+   "fieldname": "phones",
+   "fieldtype": "Table",
+   "label": "Phone Numbers",
+   "options": "Cit Phone Number"
+  },
+  {
+   "fieldname": "emails",
+   "fieldtype": "Table",
+   "label": "Emails",
+   "options": "Cit Email Address"
+  },
+  {
+   "fieldname": "legacy_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.legacy_id",
+   "description": "The system this record was imported from.",
+   "fieldname": "legacy_system",
+   "fieldtype": "Data",
+   "label": "Imported From",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.legacy_id",
+   "description": "This record's ID in the system it was imported from, so a later import updates it instead of adding it again.",
+   "fieldname": "legacy_id",
+   "fieldtype": "Data",
+   "label": "Imported ID",
+   "read_only": 1,
+   "search_index": 1,
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "church_fields_tab",
+   "fieldtype": "Tab Break",
+   "label": "Church Fields"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "family_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_standard_filter": 1,
+   "label": "Name",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:!(frappe.boot.churchit && frappe.boot.churchit.single_church) || !!(frappe.boot.churchit && frappe.boot.churchit.shared_people)",
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "ignore_user_permissions": 1,
+   "in_standard_filter": 0,
+   "label": "Church",
+   "options": "Cit Church"
+  },
+  {
+   "description": "The family member the family is named after. Every other member's relationship is to this person.",
+   "fieldname": "primary_contact",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Primary Contact",
+   "options": "Cit Person",
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "in_preview": 1,
+   "label": "Photo"
+  },
+  {
+   "fieldname": "member_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Members",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_acrr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "members",
+   "fieldtype": "Table",
+   "label": "Family Members",
+   "options": "Cit Family Members"
+  },
+  {
+   "fieldname": "members_section",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "image_field": "photo",
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Cit Person",
+   "link_fieldname": "family"
+  },
+  {
+   "link_doctype": "Cit Alms Request",
+   "link_fieldname": "recipient"
+  },
+  {
+   "link_doctype": "Cit Authorized Pickup",
+   "link_fieldname": "family"
+  }
+ ],
+ "modified": "2026-11-15 02:36:18.637797",
+ "modified_by": "Administrator",
+ "module": "Cit People",
+ "name": "Cit Family",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Staff",
+   "select": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church People Editor",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Check-In",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Church User",
+   "write": 1
+  }
+ ],
+ "quick_entry": 0,
+ "row_format": "Dynamic",
+ "show_preview_popup": 1,
+ "show_title_field_in_link": 1,
+ "sort_field": "family_name",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "family_name",
+ "track_changes": 1
+}

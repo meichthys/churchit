@@ -1,6 +1,6 @@
 ---
 title: Prayers
-workspace: churchit/church_prayers/workspace/manual:_prayers/manual:_prayers.json
+workspace: churchit/cit_prayers/workspace/manual:_prayers/manual:_prayers.json
 desk_title: 🙏Prayers Manual
 ---
 The Prayers module collects the prayer requests of your church and the prayers that people offer for them. Members share requests in the member portal, guests send them from the website, and staff add them in the desk. Each request says who may read it, from the pastors only to the whole church.

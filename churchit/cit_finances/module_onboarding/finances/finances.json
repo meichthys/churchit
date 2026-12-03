@@ -1,0 +1,44 @@
+{
+ "allow_roles": [
+  {
+   "role": "Administrator"
+  },
+  {
+   "role": "Church Manager"
+  }
+ ],
+ "creation": "2026-06-27 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "documentation_url": "https://github.com/meichthys/churchit",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-12-03 02:01:55.636506",
+ "modified_by": "Administrator",
+ "module": "Cit Finances",
+ "name": "Finances",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "step": "Fund"
+  },
+  {
+   "step": "Collection"
+  },
+  {
+   "step": "Vendor"
+  },
+  {
+   "step": "Expense"
+  },
+  {
+   "step": "Budget"
+  },
+  {
+   "step": "Giving Settings"
+  }
+ ],
+ "subtitle": "Funds, collections, vendors, expenses, budgets, and online giving.",
+ "success_message": "Your finances are wired up. Gifts and spending now flow into Fund balances and reports.",
+ "title": "\ud83d\udcb0 Setting Up Church Finances"
+}

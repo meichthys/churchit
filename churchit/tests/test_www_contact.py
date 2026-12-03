@@ -6,7 +6,7 @@ from frappe.tests.utils import FrappeTestCase
 from frappe.utils import set_request
 from frappe.website.serve import get_response
 
-from churchit.church_foundations.doctype.church.church import get_church
+from churchit.cit_foundations.doctype.cit_church.cit_church import get_church
 from churchit.tests.helpers import make_address
 from churchit.www.contact import get_context
 
@@ -17,7 +17,7 @@ def fresh_church():
 	Saving the cached copy leaves it holding a timestamp the rolled-back row no
 	longer has, and the next save fails as a stale document.
 	"""
-	return frappe.get_doc("Church", get_church().name)
+	return frappe.get_doc("Cit Church", get_church().name)
 
 
 def contact_settings(**values):

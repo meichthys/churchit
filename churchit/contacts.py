@@ -41,13 +41,13 @@ EMAIL_FIELD = "emails"
 PHONE_FIELD = "phones"
 ADDRESS_FIELD = "addresses"
 
-EMAIL_DOCTYPE = "Email Address"
-PHONE_DOCTYPE = "Phone Number"
-ADDRESS_DOCTYPE = "Postal Address"
+EMAIL_DOCTYPE = "Cit Email Address"
+PHONE_DOCTYPE = "Cit Phone Number"
+ADDRESS_DOCTYPE = "Cit Postal Address"
 
 # Doctypes that carry the contact tables. Used to bound the parenttype that can
 # reach the SQL builders below.
-CONTACT_PARENTS = ("Person", "Family", "Missionary", "Missionary Agency")
+CONTACT_PARENTS = ("Cit Person", "Cit Family", "Cit Missionary", "Cit Missionary Agency")
 
 # (parent fieldname, child doctype, value fieldname, label) for the three tables
 CONTACT_TABLES = (
@@ -81,9 +81,9 @@ OTHER_ADDRESS_TYPE = "Other"
 def create_default_contact_types():
 	"""Seed the Email / Phone / Address Type lookups. Safe to re-run."""
 	for doctype, defaults in (
-		("Email Type", DEFAULT_EMAIL_TYPES),
-		("Phone Type", DEFAULT_PHONE_TYPES),
-		("Address Type", DEFAULT_ADDRESS_TYPES),
+		("Cit Email Type", DEFAULT_EMAIL_TYPES),
+		("Cit Phone Type", DEFAULT_PHONE_TYPES),
+		("Cit Address Type", DEFAULT_ADDRESS_TYPES),
 	):
 		if not frappe.db.exists("DocType", doctype):
 			continue
@@ -91,7 +91,7 @@ def create_default_contact_types():
 			if frappe.db.exists(doctype, type_name):
 				continue
 			values = {"doctype": doctype, "type": type_name}
-			if doctype == "Phone Type":
+			if doctype == "Cit Phone Type":
 				values["receives_texts"] = type_name not in NO_TEXT_PHONE_TYPES
 			frappe.get_doc(values).insert(ignore_permissions=True)
 
@@ -260,17 +260,17 @@ def _primary_subquery(child_doctype, value_field, parent, parenttype, flag="is_p
 	)
 
 
-def primary_email_query(parent, parenttype="Person"):
+def primary_email_query(parent, parenttype="Cit Person"):
 	"""Subquery for the primary email of the row *parent* is on."""
 	return _primary_subquery(EMAIL_DOCTYPE, "email_address", parent, parenttype)
 
 
-def primary_phone_query(parent, parenttype="Person"):
+def primary_phone_query(parent, parenttype="Cit Person"):
 	"""Subquery for the primary phone of the row *parent* is on."""
 	return _primary_subquery(PHONE_DOCTYPE, "phone_number", parent, parenttype)
 
 
-def primary_address_query(parent, parenttype="Person"):
+def primary_address_query(parent, parenttype="Cit Person"):
 	"""Subquery for the primary Address name of the row *parent* is on."""
 	return _primary_subquery(ADDRESS_DOCTYPE, "address", parent, parenttype)
 
@@ -328,7 +328,7 @@ def set_receives_texts(row) -> None:
 	if row.texts_from_type == row.phone_type:
 		return
 	if row.phone_type:
-		row.receives_texts = cint(frappe.db.get_value("Phone Type", row.phone_type, "receives_texts"))
+		row.receives_texts = cint(frappe.db.get_value("Cit Phone Type", row.phone_type, "receives_texts"))
 	row.texts_from_type = row.phone_type
 
 
