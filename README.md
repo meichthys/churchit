@@ -293,14 +293,14 @@ For Windows/macOS steps, password resets, and uninstalling, see the [self-hostin
 
 ```bash
 # Replace "church" with your bench name and church.example.org with your domain.
-pilot -b church get-app https://github.com/meichthys/churchit --install-dependencies
+pilot -b church get-app https://github.com/meichthys/churchit --branch version-16 --install-dependencies
 pilot -b church new-site church.example.org --apps churchit
 pilot -b church setup production
 ```
 
 **To update:** `pilot -b church update`.
 
-On a plain `bench` (without Pilot), the equivalent is `bench get-app https://github.com/meichthys/churchit`, `bench --site <your-site> install-app churchit`, and `bench update` to upgrade.
+On a plain `bench` (without Pilot), the equivalent is `bench get-app https://github.com/meichthys/churchit --branch version-16`, `bench --site <your-site> install-app churchit`, and `bench update` to upgrade.
 
 The member portal at /portal is an app that the build makes (it needs Node and Yarn, as every Frappe app with a front end does). `get-app`, `update` and Frappe Cloud build it for you. If you pull Churchit by hand, run `bench build --app churchit` afterwards: until it runs, /portal and the old member page addresses, which open /portal, answer "Page not found".
 
