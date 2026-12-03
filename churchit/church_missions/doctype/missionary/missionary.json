@@ -14,17 +14,18 @@
   "status",
   "church",
   "agency",
-  "country",
   "mission_statement",
   "column_break_vedu",
   "publish",
   "sensitive",
   "website",
   "photo",
+  "location_section",
+  "location_address",
+  "country",
+  "geolocation",
   "people_section",
   "people",
-  "location_section",
-  "geolocation",
   "contact_tab",
   "contact_information_section",
   "emails",
@@ -60,6 +61,7 @@
    "search_index": 1
   },
   {
+   "description": "Filled in from the Map Address when one is set.",
    "fieldname": "country",
    "fieldtype": "Link",
    "in_filter": 1,
@@ -67,13 +69,21 @@
    "in_preview": 1,
    "in_standard_filter": 1,
    "label": "Country",
-   "options": "Country"
+   "options": "Country",
+   "read_only_depends_on": "eval:doc.location_address"
+  },
+  {
+   "description": "Address to place the map pin on. Kept apart from the mailing Addresses.",
+   "fieldname": "location_address",
+   "fieldtype": "Link",
+   "label": "Map Address",
+   "options": "Address"
   },
   {
    "description": "Sensitive missionaries are left off the public missions map.",
    "fieldname": "geolocation",
    "fieldtype": "Geolocation",
-   "label": "Location"
+   "label": "Field Location"
   },
   {
    "fieldname": "addresses",
@@ -270,10 +280,11 @@
   },
   {
    "collapsible": 1,
-   "description": "The pin on the missions map. Choosing a country places it.",
+   "collapsible_depends_on": "eval:doc.location_address || doc.country",
+   "description": "Where this missionary serves. Picking a Map Address places the pin on the missions map.",
    "fieldname": "location_section",
    "fieldtype": "Section Break",
-   "label": "Location"
+   "label": "Field Location"
   },
   {
    "fieldname": "contact_tab",
@@ -312,7 +323,7 @@
    "link_fieldname": "missionary"
   }
  ],
- "modified": "2026-11-15 05:47:03.693728",
+ "modified": "2026-12-02 23:58:03.000000",
  "modified_by": "Administrator",
  "module": "Church Missions",
  "name": "Missionary",

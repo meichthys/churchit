@@ -6,7 +6,6 @@ from unittest import mock
 import frappe
 import requests
 
-from churchit.church_missions.doctype.missionary import missionary
 from churchit.church_people import geocoding
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_address
 
@@ -170,14 +169,6 @@ class TestGeocoding(RollbackEachTest):
 				geocoding.get_address_coordinates(self.address.name)
 		finally:
 			frappe.set_user("Administrator")
-
-	def test_the_missionary_country_pin_obeys_the_lookup_setting(self):
-		with mock.patch.object(missionary, "get_coordinates", return_value=(39.8, -98.6)) as get_coordinates:
-			self.assertEqual(missionary.get_country_coordinates("United States"), (39.8, -98.6))
-			frappe.db.set_single_value("People Settings", "look_up_addresses", 0)
-			self.assertEqual(missionary.get_country_coordinates("United States"), (0, 0))
-
-		get_coordinates.assert_called_once_with("United States")
 
 	def test_turning_the_lookup_on_queues_the_addresses_that_missed_out(self):
 		settings = frappe.get_single("People Settings")

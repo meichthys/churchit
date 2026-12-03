@@ -42,35 +42,27 @@ frappe.ui.form.on("Missionary", {
 		}).appendTo(grid.grid_buttons);
 	},
 
-	// The server looks the country up, so People Settings can turn it off, as for Church Location.address.
-	// Only fills an empty pin, so a manually placed one is never overwritten.
-	country(frm) {
-		if (!frm.doc.country || frm.doc.geolocation) return;
+	// Picking a Map Address replaces the pin. The user chose this address, so a
+	// manually placed pin is replaced too; clearing the address leaves the pin alone.
+	location_address(frm) {
+		if (!frm.doc.location_address) return;
 
 		frappe
-			.xcall(
-				"churchit.church_missions.doctype.missionary.missionary.get_country_coordinates",
-				{
-					country: frm.doc.country,
-				},
-				"GET",
-			)
-			.then(([latitude, longitude]) => {
-				if ((!latitude && !longitude) || frm.doc.geolocation) return;
-				const geojson = JSON.stringify({
-					type: "FeatureCollection",
-					features: [
-						{
-							type: "Feature",
-							geometry: {
-								type: "Point",
-								coordinates: [longitude, latitude],
-							},
-							properties: {},
-						},
-					],
-				});
-				frm.set_value("geolocation", geojson);
+			.xcall("churchit.church_people.geocoding.get_address_coordinates", {
+				address: frm.doc.location_address,
+			})
+			.then((coordinates) => {
+				// No answer while address lookups are off.
+				if (!coordinates) return;
+				const [latitude, longitude] = coordinates;
+				if (!latitude && !longitude) {
+					frappe.msgprint(__("Address could not be geocoded."));
+					return;
+				}
+				frm.set_value(
+					"geolocation",
+					church.point_geojson(latitude, longitude),
+				);
 			});
 	},
 });

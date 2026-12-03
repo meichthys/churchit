@@ -311,7 +311,6 @@ ROUTINE_COLLAPSED = {
 	"Church AI Settings.warning_turning_off_section": "A warning to read before AI is turned on; it holds no data",
 	"Church AI Settings.warning_no_switch_section": "A warning to read before AI is turned on; it holds no data",
 	"Church AI Settings.warning_knowledge_section": "A warning to read before AI is turned on; it holds no data",
-	"Missionary.location_section": "The map pin, which choosing a country places",
 }
 
 # Doctype: why its Version rows may stay after Remove Personal Data. A gap line is a leak to close in
