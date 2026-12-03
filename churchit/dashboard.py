@@ -172,7 +172,7 @@ def bucket_label(start, time_interval):
 		return formatdate(start, "d MMM")
 	if time_interval == "Quarterly":
 		quarter = (start.month - 1) // 3 + 1
-		return f"Q{quarter} {start.year}"
+		return _("Q{0} {1}", context="Chart label: quarter and year").format(quarter, start.year)
 	if time_interval == "Yearly":
 		return str(start.year)
 	return formatdate(start, "MMM YYYY")

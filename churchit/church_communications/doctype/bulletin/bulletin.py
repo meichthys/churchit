@@ -188,4 +188,4 @@ def download_pdf(name: str) -> None:
 	pdf_generator = None if get_wkhtmltopdf_version() != "0" else "chrome"
 	download_print_pdf("Bulletin", name, format=PRINT_FORMAT, no_letterhead=1, pdf_generator=pdf_generator)
 	function_date = frappe.db.get_value("Bulletin", name, "function_date")
-	frappe.local.response.filename = f"Bulletin {formatdate(function_date, 'yyyy-MM-dd')}.pdf"
+	frappe.local.response.filename = _("Bulletin {0}.pdf").format(formatdate(function_date, "yyyy-MM-dd"))

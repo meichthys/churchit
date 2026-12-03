@@ -23,7 +23,7 @@ import re
 from collections.abc import Iterable
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.permissions import SYSTEM_USER_ROLE
 from frappe.utils import escape_html
 
@@ -45,8 +45,8 @@ RECORD_LABELS = ("No training", "Zero retention", "Local")
 PRIVATE_LABELS = ("Zero retention", "Local")
 # Person fields that no churchit AI feature sends (roadmap Q5).
 PERSON_HEALTH_FIELDS = ("alergies", "medical_notes", "emergency_contact_name", "emergency_contact_phone")
-UNUSABLE = "The AI answer could not be used."
-NOT_FINISHED = "The AI did not finish its answer. Try again, or ask your administrator to check Flow."
+UNUSABLE = N_("The AI answer could not be used.")
+NOT_FINISHED = N_("The AI did not finish its answer. Try again, or ask your administrator to check Flow.")
 FENCED_BLOCK = re.compile(r"```(?:json)?\s*(.*?)\s*```", re.DOTALL | re.IGNORECASE)
 THINKING = re.compile(r"<think>.*?</think>", re.DOTALL | re.IGNORECASE)
 DATA_END = re.compile(r"<\s*/\s*data", re.IGNORECASE)

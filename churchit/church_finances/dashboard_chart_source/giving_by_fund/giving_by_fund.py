@@ -1,4 +1,5 @@
 import frappe
+from frappe import _
 from frappe.query_builder.functions import Coalesce, Sum
 from frappe.utils import get_year_start, today
 from pypika import Order
@@ -42,5 +43,5 @@ def get(
 	rows = scoped(query, Collection, {}).run(as_dict=True)
 	return {
 		"labels": [r["label"] for r in rows],
-		"datasets": [{"name": "Giving by Fund", "values": [float(r["total"] or 0) for r in rows]}],
+		"datasets": [{"name": _("Giving by Fund"), "values": [float(r["total"] or 0) for r in rows]}],
 	}

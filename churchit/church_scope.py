@@ -346,8 +346,8 @@ def belongs_to_another_church(owner_church):
 	return owner_church not in (allowed_churches() or [])
 
 
-def only_the_sharing_church_may(doc, action):
-	"""Refuse *action* on a record another church shared with this one.
+def only_the_sharing_church_may(doc, message):
+	"""Refuse an action on a record another church shared with this one, with *message* ({0} the church, {1} the doctype).
 
 	A shared record is readable and writable by every church, so without this a
 	branch could untick the box on something the main church shared, or delete it
@@ -362,9 +362,8 @@ def only_the_sharing_church_may(doc, action):
 		return
 
 	frappe.throw(
-		_("Only {0} can {1} this {2}, because they shared it with your church.").format(
+		message.format(
 			frappe.db.get_value("Church", owner_church, "church_name") or owner_church,
-			action,
 			_(doc.doctype),
 		),
 		frappe.PermissionError,
@@ -377,7 +376,10 @@ def refuse_unsharing_by_another_church(doc):
 		return
 	if not is_being_unshared(doc):
 		return
-	only_the_sharing_church_may(doc.get_doc_before_save(), _("stop sharing"))
+	only_the_sharing_church_may(
+		doc.get_doc_before_save(),
+		_("Only {0} can stop sharing this {1}, because they shared it with your church."),
+	)
 
 
 def refuse_deleting_another_churches_record(doc, method=None):
@@ -390,7 +392,9 @@ def refuse_deleting_another_churches_record(doc, method=None):
 		return
 	if not is_shareable(doc) or not cint(doc.get(SHARED_FIELD)):
 		return
-	only_the_sharing_church_may(doc, _("delete"))
+	only_the_sharing_church_may(
+		doc, _("Only {0} can delete this {1}, because they shared it with your church.")
+	)
 
 
 def restamp_dependents(doc):

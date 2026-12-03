@@ -1876,6 +1876,33 @@ pattern in Jinja and Notification JSON). Only a tight space (a portal list, a ta
 card, a name tag) uses `formatdate` with no pattern, the System Settings format. A month and day with
 no year stays without a year.
 
+## Translations
+
+Churchit ships gettext files in `churchit/locale/`: `main.pot` (every string) and one `<locale>.po`
+per language (`es`, `pt_BR`, `fr`, `de`, `sw`, `id`, `ko`, `zh`). `bench build` compiles them,
+and Frappe shows them to a user whose language is set. A string with no translation shows in English.
+
+- Wrap a whole sentence in `_()` or `__()` with numbered placeholders:
+  `_("{0} belongs to another church.").format(name)`. Never an f-string or joined fragments, which
+  the extractor cannot read or a translator cannot order.
+- `_(variable)` is only for a value the extractor already found: a constant marked with
+  `N_("...")` where it is defined, or a Select option from doctype JSON. A stored value (a Select
+  option, a record name, a stored title) is never translated before it is saved.
+- Text cached for every user (Redis, a site-wide cache, a doctype's dashboard data) stays in English
+  and is translated where it is shown, or it would show in the language of whoever filled the cache.
+- Frappe finds strings in doctype, report, workspace and web form JSON by itself.
+  `churchit/translations.py`, named in `babel_extractors.csv`, reads two more: the Jinja in Print
+  Format JSON, and a `__()` in a portal `.vue` file whose arguments span lines.
+- Frappe merges every app's translations into one dictionary, so a Churchit translation of a string
+  that Frappe also uses replaces Frappe's on every screen. Keep Frappe's translation, unless the
+  church sense is the one users see most (Function, Key, Release, Position, Translation and Manual
+  keep the church sense). A new label that means something other than Frappe's word gets its own
+  English text, such as "Song Key".
+- After a change adds or changes strings, run `bench generate-pot-file --app churchit` and
+  `bench update-po-files --app churchit`, and commit both. Translate the new entries when you can.
+- `test_translations` checks that each translation keeps its source's placeholders, Jinja and HTML
+  tags.
+
 ## People events and history
 
 `church_people/events.py` emits the people events from `Person.on_update`; its docstring lists them

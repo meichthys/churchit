@@ -252,7 +252,11 @@ function show_background_check_status(frm) {
 		.then((rows) => {
 			if (!rows || !rows.length || frm.doc.name !== person) return;
 			const check = rows[0];
-			let label = `${__("Background Check")}: ${__(check.status)} (${check.check_type})`;
+			const status = __(check.status);
+			let label = __("Background Check: {0} ({1})", [
+				status,
+				check.check_type,
+			]);
 			if (check.status !== "Cleared") {
 				const color = check.status === "Not Cleared" ? "red" : "orange";
 				frm.dashboard.set_headline_alert(
@@ -262,7 +266,11 @@ function show_background_check_status(frm) {
 				return;
 			}
 			if (check.expires_on) {
-				label += ` ${__("until")} ${frappe.datetime.str_to_user(check.expires_on)}`;
+				label = __("Background Check: {0} ({1}) until {2}", [
+					status,
+					check.check_type,
+					frappe.datetime.str_to_user(check.expires_on),
+				]);
 			}
 			frm.dashboard.add_indicator(label, "green");
 		});

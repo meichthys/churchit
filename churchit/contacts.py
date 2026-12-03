@@ -32,7 +32,7 @@ import re
 
 import frappe
 import phonenumbers
-from frappe import _
+from frappe import N_, _
 from frappe.utils import cint, get_link_to_form
 from pypika import Order
 
@@ -51,9 +51,9 @@ CONTACT_PARENTS = ("Person", "Family", "Missionary", "Missionary Agency")
 
 # (parent fieldname, child doctype, value fieldname, label) for the three tables
 CONTACT_TABLES = (
-	(EMAIL_FIELD, EMAIL_DOCTYPE, "email_address", "email address"),
-	(PHONE_FIELD, PHONE_DOCTYPE, "phone_number", "phone number"),
-	(ADDRESS_FIELD, ADDRESS_DOCTYPE, "address", "address"),
+	(EMAIL_FIELD, EMAIL_DOCTYPE, "email_address", N_("email address")),
+	(PHONE_FIELD, PHONE_DOCTYPE, "phone_number", N_("phone number")),
+	(ADDRESS_FIELD, ADDRESS_DOCTYPE, "address", N_("address")),
 )
 
 # Tables whose values identify one person. A household shares its address, so it is not here.
@@ -417,8 +417,10 @@ def _reject_duplicates(rows, child_doctype, value_field, label):
 		key = contact_key(child_doctype, value)
 		if key in seen:
 			frappe.throw(
-				_("{0} is listed twice. Please remove the duplicate {1}.").format(frappe.bold(value), label),
-				title=_("Duplicate {0}").format(label.title()),
+				_("{0} is listed twice. Please remove the duplicate {1}.").format(
+					frappe.bold(value), _(label)
+				),
+				title=_("Duplicate {0}").format(_(label.title())),
 			)
 		seen.add(key)
 
@@ -445,7 +447,7 @@ def _validate_values_held_elsewhere(doc, before, fieldname, child_doctype, value
 					"{0} is already on {1}. If this is the same person, update that record instead. "
 					"If they share it, set Shared From on this row to {1}."
 				).format(frappe.bold(value), _describe_holder(doc.doctype, holder)),
-				title=_("{0} Already in Use").format(label.title()),
+				title=_("{0} Already in Use").format(_(label.title())),
 			)
 
 

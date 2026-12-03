@@ -11,7 +11,7 @@ the person picks its owner with Assign To after saving, so the AI never assigns 
 import json
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.core.doctype.access_log.access_log import make_access_log
 from frappe.core.utils import html_to_plain_text
 from frappe.rate_limiter import rate_limit
@@ -29,7 +29,7 @@ from churchit.church_people.ai_actions import (
 	to_paragraphs,
 )
 
-ACTION_ITEMS = "Action items"
+ACTION_ITEMS = N_("Action items")
 MAX_MINUTES = 12000
 MAX_TASKS = 20
 MAX_TITLE = 140

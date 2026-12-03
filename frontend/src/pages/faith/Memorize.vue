@@ -75,14 +75,15 @@
 								class="mt-1 text-lg text-ink-gray-6 md:text-md"
 							>
 								{{
-									__("Assigned by {0}", [
-										item.assigned_by_name,
-									])
-								}}<template v-if="item.group_name">
-									{{
-										__("through {0}", [item.group_name])
-									}}</template
-								>
+									item.group_name
+										? __("Assigned by {0} through {1}", [
+												item.assigned_by_name,
+												item.group_name,
+											])
+										: __("Assigned by {0}", [
+												item.assigned_by_name,
+											])
+								}}
 							</p>
 							<p
 								v-if="item.preview"

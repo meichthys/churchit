@@ -30,7 +30,7 @@ def _parse_display_fields(raw):
 
 def _render_field(val, df, show_label):
 	"""Render a single field value as HTML for the presentation."""
-	label = df.label if df else "Field"
+	label = _(df.label) if df else _("Field")
 	fieldtype = df.fieldtype if df else "Data"
 
 	if fieldtype in ("Text Editor", "HTML"):
@@ -46,7 +46,7 @@ def _render_field(val, df, show_label):
 		return f"<p><strong>{label}:</strong> {link}</p>" if show_label else f"<p>{link}</p>"
 
 	if fieldtype == "Check":
-		text = "Yes" if val else "No"
+		text = _("Yes") if val else _("No")
 		return f"<p><strong>{label}:</strong> {text}</p>" if show_label else f"<p>{text}</p>"
 
 	return f"<p><strong>{label}:</strong> {val}</p>" if show_label else f"<p>{val}</p>"

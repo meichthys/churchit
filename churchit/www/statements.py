@@ -2,6 +2,7 @@
 # and is licensed under MIT No Attribution (MIT-0).
 
 import frappe
+from frappe import _
 
 no_cache = 1
 
@@ -21,7 +22,7 @@ def get_context(context):
 
 	context.no_cache = 1
 	context.show_sidebar = 1
-	context.title = "Giving Statements"
+	context.title = _("Giving Statements")
 	context.statement = open_own_statement(requested, person)
 
 

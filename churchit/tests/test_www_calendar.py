@@ -401,6 +401,22 @@ class TestCalendarSubscribeLinks(RollbackEachTest):
 		self.assertIn("openModal(info.event, info.el)", html)
 		self.assertIn("opener = element || document.activeElement", html)
 
+	def test_dates_follow_the_language_of_the_page(self):
+		"""English keeps the browser's date order; another language formats dates and the calendar in it."""
+		frappe.set_user("Guest")
+		set_request(method="GET", path="calendar", query_string=urlencode({"church": self.branch_a}))
+		self.addCleanup(setattr, frappe.local, "request", None)
+		self.addCleanup(setattr, frappe.local, "lang", frappe.local.lang)
+		frappe.local.form_dict = frappe._dict(church=self.branch_a)
+
+		for lang in ("en", "es"):
+			frappe.local.lang = lang
+			html = get_response("calendar").get_data(as_text=True)
+			self.assertIn(f'var LANG = "{lang}";', html)
+			self.assertIn("if (!LANG || LANG === 'en') LANG = undefined;", html)
+			self.assertIn("locale: LANG,", html)
+			self.assertIn("toLocaleDateString(LANG, DATE_FORMAT)", html)
+
 
 class TestCalendarMeetingLink(RollbackEachTest):
 	def test_a_published_function_sends_its_meeting_link(self):

@@ -55,11 +55,11 @@ function build_field_row_html(df, sel, cdn) {
 				<input type="checkbox" class="field-label-check" ${label_checked} ${disabled}>
 			</td>
 			<td>
-				${df.label || df.fieldname}
+				${df.label ? __(df.label) : df.fieldname}
 				<span style="color: var(--text-muted);">(${df.fieldname})</span>
 			</td>
 			<td>
-				<span style="color: var(--text-muted);">${df.fieldtype}</span>
+				<span style="color: var(--text-muted);">${__(df.fieldtype)}</span>
 			</td>
 		</tr>`;
 }
@@ -77,7 +77,7 @@ function render_fields_selector(frm, cdt, cdn) {
 
 	if (!row.slide_type) {
 		wrapper.html(
-			'<p class="text-muted">Select a Slide Type to choose display fields.</p>',
+			`<p class="text-muted">${__("Select a Slide Type to choose display fields.")}</p>`,
 		);
 		return;
 	}
@@ -109,7 +109,7 @@ function render_fields_selector(frm, cdt, cdn) {
 
 		if (!fields_list.length) {
 			wrapper.html(
-				`<p class="text-muted">No displayable fields found for ${row.slide_type}.</p>`,
+				`<p class="text-muted">${__("No displayable fields found for {0}.", [__(row.slide_type)])}</p>`,
 			);
 			return;
 		}
@@ -134,11 +134,11 @@ function render_fields_selector(frm, cdt, cdn) {
 				<thead>
 					<tr>
 						<th style="width: 30px;"></th>
-						<th style="width: 40px; text-align: center;">Show</th>
-						<th style="width: 50px; text-align: center;">Title</th>
-						<th style="width: 70px; text-align: center;">Show Label</th>
-						<th>Field</th>
-						<th>Type</th>
+						<th style="width: 40px; text-align: center;">${__("Show")}</th>
+						<th style="width: 50px; text-align: center;">${__("Title")}</th>
+						<th style="width: 70px; text-align: center;">${__("Show Label")}</th>
+						<th>${__("Field")}</th>
+						<th>${__("Type")}</th>
 					</tr>
 				</thead>
 				<tbody>
@@ -199,7 +199,7 @@ frappe.ui.form.on("Sermon", {
 	refresh(frm) {
 		if (frm.doc.publish) {
 			frm.set_intro(
-				"🌐 This sermon is published to the public website",
+				"🌐 " + __("This sermon is published to the public website"),
 				"blue",
 			);
 		}

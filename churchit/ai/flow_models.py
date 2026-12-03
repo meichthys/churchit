@@ -8,13 +8,14 @@ when it loads, because the desk boot reads is_flow_ready.
 """
 
 import frappe
+from frappe import N_
 from frappe.custom.doctype.custom_field.custom_field import create_custom_fields
 from frappe.utils import now_datetime
 
 from churchit.ai.switch import has_flow
 
-DEFAULT_LABEL = "Unknown"
-PRIVACY_LABELS = (DEFAULT_LABEL, "May train", "No training", "Zero retention", "Local")
+DEFAULT_LABEL = N_("Unknown")
+PRIVACY_LABELS = (DEFAULT_LABEL, N_("May train"), N_("No training"), N_("Zero retention"), N_("Local"))
 # A model with one of these labels may keep church data or train on it, or nobody has said.
 UNSAFE_LABELS = (DEFAULT_LABEL, "May train")
 LABEL_FIELD = "church_privacy_label"
@@ -31,10 +32,10 @@ PRIVACY_LABEL_FIELDS = {
 		{
 			"fieldname": LABEL_FIELD,
 			"fieldtype": "Select",
-			"label": "Privacy Label",
+			"label": N_("Privacy Label"),
 			"options": "\n".join(PRIVACY_LABELS),
 			"default": DEFAULT_LABEL,
-			"description": "Who sees what this model is sent. Set it from the provider's terms.",
+			"description": N_("Who sees what this model is sent. Set it from the provider's terms."),
 			"insert_after": "extra_params",
 			"no_copy": 1,
 		},
@@ -42,7 +43,7 @@ PRIVACY_LABEL_FIELDS = {
 			"fieldname": BY_FIELD,
 			"fieldtype": "Link",
 			"options": "User",
-			"label": "Label Set By",
+			"label": N_("Label Set By"),
 			"read_only": 1,
 			"no_copy": 1,
 			"insert_after": LABEL_FIELD,
@@ -50,7 +51,7 @@ PRIVACY_LABEL_FIELDS = {
 		{
 			"fieldname": ON_FIELD,
 			"fieldtype": "Datetime",
-			"label": "Label Set On",
+			"label": N_("Label Set On"),
 			"read_only": 1,
 			"no_copy": 1,
 			"insert_after": BY_FIELD,

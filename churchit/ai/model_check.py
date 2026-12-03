@@ -22,7 +22,7 @@ from collections.abc import Callable
 from typing import NamedTuple
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.rate_limiter import rate_limit
 from frappe.utils import today
 
@@ -33,7 +33,7 @@ from churchit.church_people import ai_actions
 from churchit.church_prayers.prayer_access import PRAYER_REQUEST
 from churchit.church_summary import ai as summary
 
-FEATURE = "Model check"
+FEATURE = N_("Model check")
 MANAGERS = ("System Manager", "Church Manager")
 CHECKS_AN_HOUR = 3
 CASES_FILE = ("tests", "ai_evals", "model_check.json")

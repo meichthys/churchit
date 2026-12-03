@@ -1,5 +1,5 @@
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.model.document import Document
 from frappe.query_builder.functions import Sum
 from frappe.utils import add_months, add_years, cint, get_first_day, get_last_day, getdate, nowdate
@@ -8,7 +8,7 @@ from frappe.utils.nestedset import get_descendants_of
 from churchit.church_scope import church_query_filters, default_church, is_multi_church
 from churchit.query import Date
 
-COMPARISON_WINDOWS = ("Same Period Last Year", "Last Month", "Last Quarter", "Last 12 Months")
+COMPARISON_WINDOWS = (N_("Same Period Last Year"), N_("Last Month"), N_("Last Quarter"), N_("Last 12 Months"))
 
 
 class ChurchBudget(Document):

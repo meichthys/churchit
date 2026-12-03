@@ -98,11 +98,12 @@ def get_grade_problem(bounds, person) -> str | None:
 	if grade is None:
 		return _("No graduation year, and this function has a grade limit.")
 
-	label = get_grade(person.graduation_year, bounds.start_date) or _("Not in school yet")
+	label = get_grade(person.graduation_year, bounds.start_date)
+	label = _(label) if label else _("Not in school yet")
 	if bounds.min_grade and grade < GRADES.index(bounds.min_grade):
-		return _("{0}, below the lowest grade of {1}.").format(label, bounds.min_grade)
+		return _("{0}, below the lowest grade of {1}.").format(label, _(bounds.min_grade))
 	if bounds.max_grade and grade > GRADES.index(bounds.max_grade):
-		return _("{0}, above the highest grade of {1}.").format(label, bounds.max_grade)
+		return _("{0}, above the highest grade of {1}.").format(label, _(bounds.max_grade))
 	return None
 
 
