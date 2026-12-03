@@ -109,7 +109,7 @@ const form = reactive(empty());
 watch(open, (value) => value && Object.assign(form, empty()));
 
 const add = useFrappeAction<void, Record<string, string | number>>(
-	"churchit.church_ministries.member_ministry_team.add_own_block",
+	"churchit.cit_ministries.member_ministry_team.add_own_block",
 );
 
 async function save() {

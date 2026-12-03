@@ -38,7 +38,7 @@ const emit = defineEmits<{ done: [] }>();
 const join = useFrappeAction<
 	{ requested?: boolean; joined?: boolean },
 	Record<string, unknown>
->("churchit.church_people.group_api.join_group");
+>("churchit.cit_people.group_api.join_group");
 
 async function send() {
 	const result = await join

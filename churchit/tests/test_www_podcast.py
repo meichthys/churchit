@@ -10,9 +10,9 @@ from frappe.tests.utils import FrappeTestCase
 from frappe.utils import CallbackManager, get_datetime, getdate, set_request
 from frappe.website.serve import get_response
 
-from churchit.church_website.context import update_website_context
-from churchit.church_website.pages import sync_page_switches
-from churchit.church_website.published_fields import published_field_map
+from churchit.cit_website.context import update_website_context
+from churchit.cit_website.pages import sync_page_switches
+from churchit.cit_website.published_fields import published_field_map
 from churchit.tests.helpers import RollbackEachTest, force_single_church, make_two_churches
 from churchit.www.podcast import get_public_file_sizes
 
@@ -24,7 +24,7 @@ def make_sermon(title, audio=None, private=False, presentations=(), **values):
 	values.setdefault("publish", 1)
 	sermon = frappe.get_doc(
 		{
-			"doctype": "Sermon",
+			"doctype": "Cit Sermon",
 			"title": title,
 			"presentation_history": [
 				{"date": date, "audio_recording": url} for date, url, _ in presentations
@@ -34,7 +34,7 @@ def make_sermon(title, audio=None, private=False, presentations=(), **values):
 	).insert(ignore_permissions=True)
 	if audio:
 		attach(sermon, audio, private)
-		frappe.db.set_value("Sermon", sermon.name, "audio_recording", audio)
+		frappe.db.set_value("Cit Sermon", sermon.name, "audio_recording", audio)
 	for _date, url, is_private in presentations:
 		attach(sermon, url, is_private)
 	return sermon
@@ -48,7 +48,7 @@ def attach(sermon, url, is_private):
 			"file_url": url,
 			"file_size": 4096,
 			"is_private": int(is_private),
-			"attached_to_doctype": "Sermon",
+			"attached_to_doctype": "Cit Sermon",
 			"attached_to_name": sermon.name,
 			"attached_to_field": "audio_recording",
 		}
@@ -167,7 +167,7 @@ class TestPodcastFeed(RollbackEachTest):
 		self.addCleanup(setattr, frappe.local, "path", getattr(frappe.local, "path", None))
 		frappe.local.path = "sermons"
 		sync_page_switches()
-		features = frappe.get_single("Church Features")
+		features = frappe.get_single("Cit Features")
 		features.get("website_pages", {"route": "podcast.xml"})[0].enabled = 0
 		features.save()
 
@@ -185,10 +185,10 @@ class TestPodcastFeed(RollbackEachTest):
 
 	def test_the_feed_badges_what_it_shows_and_not_staff_notes(self):
 		published = published_field_map()
-		self.assertIn("podcast", [source["route"] for source in published["Sermon"]["audio_recording"]])
-		self.assertIn("audio_recording", published["Sermon Presentation"])
-		self.assertIn("date", published["Sermon Presentation"])
-		self.assertNotIn("notes", published["Sermon Presentation"])
+		self.assertIn("podcast", [source["route"] for source in published["Cit Sermon"]["audio_recording"]])
+		self.assertIn("audio_recording", published["Cit Sermon Presentation"])
+		self.assertIn("date", published["Cit Sermon Presentation"])
+		self.assertNotIn("notes", published["Cit Sermon Presentation"])
 
 
 class TestPodcastFeedOfOneChurch(RollbackEachTest):
@@ -197,8 +197,8 @@ class TestPodcastFeedOfOneChurch(RollbackEachTest):
 		super().setUpClass()
 		_root, cls.branch_a, cls.branch_b = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
-		frappe.db.set_value("Church", cls.branch_a, "publish", 1)
-		frappe.db.set_value("Church", cls.branch_b, "publish", 1)
+		frappe.db.set_value("Cit Church", cls.branch_a, "publish", 1)
+		frappe.db.set_value("Cit Church", cls.branch_b, "publish", 1)
 
 	def tearDown(self):
 		frappe.local.form_dict = frappe._dict()
@@ -222,7 +222,7 @@ class TestPodcastFeedOfOneChurch(RollbackEachTest):
 
 		channel = feed.find("channel")
 		self.assertEqual(
-			channel.findtext("title"), frappe.db.get_value("Church", self.branch_a, "church_name")
+			channel.findtext("title"), frappe.db.get_value("Cit Church", self.branch_a, "church_name")
 		)
 		self_link = channel.find("{http://www.w3.org/2005/Atom}link").get("href")
 		self.assertTrue(self_link.endswith("/podcast.xml?" + urlencode({"church": self.branch_a})), self_link)
@@ -243,16 +243,16 @@ class TestRecordingPrivacyFollowsPublish(FrappeTestCase):
 		# A move queues a move back for a rollback; this test deletes its file instead.
 		self.addCleanup(setattr, frappe.db, "after_rollback", frappe.db.after_rollback)
 		frappe.db.after_rollback = CallbackManager()
-		self.sermon = frappe.get_doc({"doctype": "Sermon", "title": "_Test Podcast Privacy"})
+		self.sermon = frappe.get_doc({"doctype": "Cit Sermon", "title": "_Test Podcast Privacy"})
 		self.sermon.insert(ignore_permissions=True)
-		self.addCleanup(frappe.delete_doc, "Sermon", self.sermon.name, force=True)
+		self.addCleanup(frappe.delete_doc, "Cit Sermon", self.sermon.name, force=True)
 		self.file = frappe.get_doc(
 			{
 				"doctype": "File",
 				"file_name": f"_test_{frappe.generate_hash(length=8)}.mp3",
 				"content": frappe.generate_hash(),
 				"is_private": 1,
-				"attached_to_doctype": "Sermon",
+				"attached_to_doctype": "Cit Sermon",
 				"attached_to_name": self.sermon.name,
 				"attached_to_field": "audio_recording",
 			}
@@ -271,11 +271,12 @@ class TestRecordingPrivacyFollowsPublish(FrappeTestCase):
 		self.assertTrue(self.file.file_url.startswith("/files/"))
 		row = self.sermon.presentation_history[0]
 		self.assertEqual(
-			frappe.db.get_value("Sermon Presentation", row.name, "audio_recording"), self.file.file_url
+			frappe.db.get_value("Cit Sermon Presentation", row.name, "audio_recording"), self.file.file_url
 		)
-		self.assertIsNone(frappe.db.get_value("Sermon", self.sermon.name, "audio_recording"))
+		self.assertIsNone(frappe.db.get_value("Cit Sermon", self.sermon.name, "audio_recording"))
 		self.assertEqual(
-			frappe.db.get_value("Sermon", self.sermon.name, "modified"), get_datetime(self.sermon.modified)
+			frappe.db.get_value("Cit Sermon", self.sermon.name, "modified"),
+			get_datetime(self.sermon.modified),
 		)
 
 		# The open form saves again without a reload.
@@ -285,5 +286,5 @@ class TestRecordingPrivacyFollowsPublish(FrappeTestCase):
 		self.file.reload()
 		self.assertTrue(self.file.is_private)
 		self.assertEqual(
-			frappe.db.get_value("Sermon Presentation", row.name, "audio_recording"), self.file.file_url
+			frappe.db.get_value("Cit Sermon Presentation", row.name, "audio_recording"), self.file.file_url
 		)

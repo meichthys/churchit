@@ -3,11 +3,11 @@
 
 window.church = window.church || {};
 
-// Name tag printing shared by the Check-In Station and the Person / Function
+// Name tag printing shared by the Check-In Station and the Person / Event
 // Check-In lists. The server renders the tags for the printing method chosen
 // in Check-In Settings; this gets them onto paper from the browser side.
 church.name_tags = {
-	method: "churchit.church_ministries.doctype.function_check_in.function_check_in.print_name_tags",
+	method: "churchit.cit_ministries.doctype.cit_event_check_in.cit_event_check_in.print_name_tags",
 
 	// args: { check_ins: [...] } or { persons: [...] }
 	print_for(args) {

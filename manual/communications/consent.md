@@ -27,7 +27,7 @@ A Communication Purpose is a reason the church contacts people, such as Church N
 | **Church News** | A new Church Email. |
 | **Group Messages** | A Church Email sent from a Group. |
 | **Child Safety** | A page to parents from the Check-In Station. |
-| **Event Registrations** | Reminders of a function sign-up. |
+| **Event Registrations** | Reminders of an event sign-up. |
 | **Serving** | Ministry team requests and reminders. A person gets a ministry team text only with text consent for Serving, but the ministry team emails go to everyone asked to serve. |
 
 You can add your own purposes.

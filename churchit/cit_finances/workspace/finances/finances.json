@@ -1,0 +1,87 @@
+{
+ "charts": [
+  {
+   "chart_name": "Weekly Giving 52 Weeks",
+   "label": "Weekly Giving"
+  },
+  {
+   "chart_name": "Giving by Fund",
+   "label": "Giving by Fund (This Year)"
+  },
+  {
+   "chart_name": "Expenses Over Time",
+   "label": "Expenses"
+  },
+  {
+   "chart_name": "Budget Summary",
+   "label": "Budget Summary"
+  }
+ ],
+ "content": "[{\"id\": \"mncYXd3Fp_\", \"type\": \"paragraph\", \"data\": {\"text\": \"<i>\\\"Which of you, wishing to build a tower, does not first sit down and count the cost to see if he has the resources to complete it?\\\"</i> (Luke 14:28)\", \"col\": 12}}, {\"id\": \"GF0ykBf4ar\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Finances\", \"col\": 12}}, {\"id\": \"GifWitNoPer\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Gifts with No Person\", \"col\": 6}}, {\"id\": \"DonNeeRev\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Donations Needing Review\", \"col\": 6}}, {\"id\": \"PenExp\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Pending Expenses\", \"col\": 6}}, {\"id\": \"PenAlmReq\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Pending Alms Requests\", \"col\": 6}}, {\"id\": \"WeeGiv\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Weekly Giving\", \"col\": 12}}, {\"id\": \"GivByFun\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Giving by Fund (This Year)\", \"col\": 6}}, {\"id\": \"Exp\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Expenses\", \"col\": 6}}, {\"id\": \"BudSum\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Budget Summary\", \"col\": 12}}]",
+ "creation": "2026-07-07 19:43:06.652775",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "income",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Finances",
+ "links": [],
+ "modified": "2026-12-03 02:01:55.636506",
+ "modified_by": "Administrator",
+ "module": "Cit Finances",
+ "name": "Finances",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Church Manager"
+  },
+  {
+   "role": "Church Finance"
+  }
+ ],
+ "sequence_id": 5.0,
+ "shortcuts": [
+  {
+   "color": "Orange",
+   "label": "Gifts with No Person",
+   "link_to": "Gifts with No Person",
+   "report_ref_doctype": "Cit Online Donation",
+   "type": "Report"
+  },
+  {
+   "color": "Red",
+   "label": "Donations Needing Review",
+   "link_to": "Donations Needing Review",
+   "report_ref_doctype": "Cit Online Donation",
+   "type": "Report"
+  },
+  {
+   "color": "Orange",
+   "label": "Pending Expenses",
+   "link_to": "Pending Expenses",
+   "report_ref_doctype": "Cit Expense",
+   "type": "Report"
+  },
+  {
+   "color": "Orange",
+   "label": "Pending Alms Requests",
+   "link_to": "Pending Alms Requests",
+   "report_ref_doctype": "Cit Alms Request",
+   "type": "Report"
+  }
+ ],
+ "standard": 1,
+ "title": "Finances",
+ "type": "Workspace"
+}

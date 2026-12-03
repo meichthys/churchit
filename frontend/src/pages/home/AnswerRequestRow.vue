@@ -49,7 +49,7 @@ const props = defineProps<{ request: AnswerRequest; fresh?: boolean }>();
 const emit = defineEmits<{ answered: [] }>();
 
 const answer = useFrappeAction<null, { assignment: string; status: string }>(
-	"churchit.church_ministries.member_ministry_team.answer_own_assignment",
+	"churchit.cit_ministries.member_ministry_team.answer_own_assignment",
 );
 
 async function send(status: "Accepted" | "Declined") {

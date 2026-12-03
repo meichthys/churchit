@@ -22,7 +22,7 @@ from churchit.ai.guide import (
 	has_guide_pointer,
 )
 from churchit.ai.switch import SETTINGS
-from churchit.church_foundations.church_access import set_user_church
+from churchit.cit_foundations.church_access import set_user_church
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_two_churches
 
 APP = Path(frappe.get_app_path("churchit"))

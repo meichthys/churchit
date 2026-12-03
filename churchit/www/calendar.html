@@ -272,7 +272,7 @@
 		return new Date(value.length === 10 ? value + 'T00:00:00' : value);
 	}
 
-	// A ?event= link opens one Function, link-only ones too.
+	// A ?event= link opens one Event, link-only ones too.
 	function openLinkedEvent() {
 		var name = new URLSearchParams(window.location.search).get('event');
 		if (!name) return;
@@ -336,8 +336,8 @@
 		});
 		calendar.render();
 		openLinkedEvent();
-		// A Function published, changed or taken off the website shows without a reload.
-		churchit.live.on(['Function'], function () {
+		// An Event published, changed or taken off the website shows without a reload.
+		churchit.live.on(['Cit Event'], function () {
 			calendar.refetchEvents();
 		});
 

@@ -9,9 +9,9 @@ from zoneinfo import ZoneInfo
 import frappe
 from frappe.utils import add_days, get_html_for_route, get_system_timezone, getdate
 
-from churchit.church_foundations.church_access import set_user_church
-from churchit.church_ministries.doctype.function.function import get_team_schedule
-from churchit.church_ministries.member_ministry_team import (
+from churchit.cit_foundations.church_access import set_user_church
+from churchit.cit_ministries.doctype.cit_event.cit_event import get_team_schedule
+from churchit.cit_ministries.member_ministry_team import (
 	add_own_block,
 	answer_by_key,
 	answer_own_assignment,
@@ -22,11 +22,11 @@ from churchit.church_ministries.member_ministry_team import (
 	make_own_calendar_key,
 	remove_own_block,
 )
-from churchit.church_website.pages import sync_page_switches
+from churchit.cit_website.pages import sync_page_switches
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
-	make_function,
+	make_event,
 	make_person,
 	make_team_assignment,
 	make_team_position,
@@ -45,9 +45,9 @@ class TestMinistryTeamResponse(RollbackEachTest):
 		cls.member = make_person("_Test Team Page", "Member", user=cls.email)
 		cls.stranger = make_person("_Test Team Page", "Stranger")
 		cls.position = make_team_position("_Test Page Greeter", [cls.member.name, cls.stranger.name])
-		function = make_function("_Test Team Page Sunday", start_date=add_days(getdate(), 5))
-		cls.mine = make_team_assignment(function.name, cls.position.name, cls.member.name)
-		cls.theirs = make_team_assignment(function.name, cls.position.name, cls.stranger.name)
+		event = make_event("_Test Team Page Sunday", start_date=add_days(getdate(), 5))
+		cls.mine = make_team_assignment(event.name, cls.position.name, cls.member.name)
+		cls.theirs = make_team_assignment(event.name, cls.position.name, cls.stranger.name)
 
 	def setUp(self):
 		super().setUp()
@@ -59,19 +59,19 @@ class TestMinistryTeamResponse(RollbackEachTest):
 		return context
 
 	def status(self, assignment):
-		return frappe.db.get_value("Ministry Team Assignment", assignment.name, "status")
+		return frappe.db.get_value("Cit Ministry Team Assignment", assignment.name, "status")
 
 	def test_a_member_sees_only_their_own_assignments(self):
 		frappe.set_user(self.email)
 		listed = [row.name for row in get_own_assignments(self.member.name)]
 		self.assertEqual(listed, [self.mine.name])
 
-	def test_a_function_stays_listed_until_it_ends(self):
+	def test_an_event_stays_listed_until_it_ends(self):
 		today = getdate()
-		retreat = make_function(
+		retreat = make_event(
 			"_Test Team Page Retreat", start_date=add_days(today, -1), end_date=add_days(today, 1)
 		)
-		ended = make_function(
+		ended = make_event(
 			"_Test Team Page Past", start_date=add_days(today, -3), end_date=add_days(today, -1)
 		)
 		running = make_team_assignment(retreat.name, self.position.name, self.member.name)
@@ -81,27 +81,32 @@ class TestMinistryTeamResponse(RollbackEachTest):
 		listed = {row.name: row.has_started for row in get_own_assignments(self.member.name)}
 		self.assertEqual(listed, {running.name: True, self.mine.name: False})
 
-	def test_a_member_sees_the_schedule_of_each_function_they_serve_at(self):
-		song = frappe.get_doc({"doctype": "Song", "title": "_Test Team Page Hymn"}).insert(
+	def test_a_member_sees_the_schedule_of_each_event_they_serve_at(self):
+		song = frappe.get_doc({"doctype": "Cit Song", "title": "_Test Team Page Hymn"}).insert(
 			ignore_permissions=True
 		)
 		start = f"{add_days(getdate(), 6)} 10:00:00"
-		function = make_function(
+		event = make_event(
 			"_Test Team Page Schedule",
 			start_date=add_days(getdate(), 6),
 			schedule=[
 				{"start": start, "description": "Welcome"},
-				{"start": start, "item_type": "Song", "item": song.name, "description": "Everyone stands"},
+				{
+					"start": start,
+					"item_type": "Cit Song",
+					"item": song.name,
+					"description": "Everyone stands",
+				},
 			],
 		)
-		make_team_assignment(function.name, self.position.name, self.member.name)
+		make_team_assignment(event.name, self.position.name, self.member.name)
 
-		schedule = get_team_schedule(frappe.get_doc("Function", function.name), self.member.name)
+		schedule = get_team_schedule(frappe.get_doc("Cit Event", event.name), self.member.name)
 		self.assertEqual(
 			[(row.time, row.title, row.detail) for row in schedule.rows],
 			[("10:00 AM", "Welcome", None), ("10:00 AM", "_Test Team Page Hymn", "Everyone stands")],
 		)
-		empty = get_team_schedule(frappe.get_doc("Function", self.mine.function), self.member.name)
+		empty = get_team_schedule(frappe.get_doc("Cit Event", self.mine.event), self.member.name)
 		self.assertEqual(empty.rows, [])
 
 	def test_a_member_answers_their_own_assignment_and_no_one_elses(self):
@@ -155,7 +160,7 @@ class TestMinistryTeamResponse(RollbackEachTest):
 
 	def test_the_request_page_does_not_link_to_a_switched_off_ministry_team_page(self):
 		sync_page_switches()
-		features = frappe.get_single("Church Features")
+		features = frappe.get_single("Cit Features")
 		features.get("website_pages", {"route": "ministry-team"})[0].enabled = 0
 		features.save()
 		frappe.set_user("Guest")
@@ -187,7 +192,7 @@ class TestMinistryTeamResponse(RollbackEachTest):
 
 	def test_a_member_subscribes_to_a_calendar_of_what_they_accepted(self):
 		day = add_days(getdate(), 8)
-		accepted = make_function(
+		accepted = make_event(
 			"_Test Team Page Accepted", start_date=day, start_time="09:30:00", end_time="11:00:00"
 		)
 		make_team_assignment(accepted.name, self.position.name, self.member.name, status="Accepted")
@@ -211,7 +216,7 @@ class TestMinistryTeamResponse(RollbackEachTest):
 	def test_a_new_calendar_link_stops_the_old_one(self):
 		frappe.set_user(self.email)
 		make_own_calendar_key()
-		old_key = frappe.db.get_value("Person", self.member.name, "team_calendar_key")
+		old_key = frappe.db.get_value("Cit Person", self.member.name, "team_calendar_key")
 		make_own_calendar_key()
 
 		with self.assertRaises(frappe.PermissionError):
@@ -220,11 +225,11 @@ class TestMinistryTeamResponse(RollbackEachTest):
 			self.calendar("")
 
 	def test_an_unchanged_team_feed_keeps_its_etag_and_answers_304(self):
-		accepted = make_function("_Test Team Page Etag", start_date=add_days(getdate(), 9))
+		accepted = make_event("_Test Team Page Etag", start_date=add_days(getdate(), 9))
 		make_team_assignment(accepted.name, self.position.name, self.member.name, status="Accepted")
 		frappe.set_user(self.email)
 		make_own_calendar_key()
-		key = frappe.db.get_value("Person", self.member.name, "team_calendar_key")
+		key = frappe.db.get_value("Cit Person", self.member.name, "team_calendar_key")
 
 		first = self.calendar(key)
 		self.assertIn("_Test Team Page Etag", unfold(first))
@@ -237,7 +242,7 @@ class TestMinistryTeamResponse(RollbackEachTest):
 	def test_a_member_cannot_remove_someone_elses_block(self):
 		theirs = frappe.get_doc(
 			{
-				"doctype": "Ministry Team Block",
+				"doctype": "Cit Ministry Team Block",
 				"person": self.stranger.name,
 				"from_date": getdate(),
 				"to_date": getdate(),
@@ -257,12 +262,10 @@ class TestCalendarKeyPermission(RollbackEachTest):
 		_root, branch_a, branch_b = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
 		# Branch B's manager must see the person, so the test shows that only the field is hidden.
-		cls.addClassCleanup(
-			set_private_people, frappe.db.get_single_value("Church Features", "private_people")
-		)
+		cls.addClassCleanup(set_private_people, frappe.db.get_single_value("Cit Features", "private_people"))
 		set_private_people(False)
 		cls.person = make_person("_Test Calendar Key", "Holder", church=branch_a).name
-		frappe.db.set_value("Person", cls.person, "team_calendar_key", "_test_calendar_key")
+		frappe.db.set_value("Cit Person", cls.person, "team_calendar_key", "_test_calendar_key")
 		cls.managers = []
 		for email, church in (
 			("_test_key_manager_a@example.com", branch_a),
@@ -274,10 +277,10 @@ class TestCalendarKeyPermission(RollbackEachTest):
 	def test_staff_cannot_read_a_calendar_key(self):
 		for manager in self.managers:
 			frappe.set_user(manager)
-			person = frappe.get_doc("Person", self.person)
+			person = frappe.get_doc("Cit Person", self.person)
 			person.apply_fieldlevel_read_permissions()
 			self.assertIsNone(person.get("team_calendar_key"), manager)
 			rows = frappe.get_list(
-				"Person", filters={"name": self.person}, fields=["name", "team_calendar_key"]
+				"Cit Person", filters={"name": self.person}, fields=["name", "team_calendar_key"]
 			)
 			self.assertEqual([row.get("team_calendar_key") for row in rows], [None], manager)

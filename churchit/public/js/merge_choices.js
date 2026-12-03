@@ -2,7 +2,7 @@
 // and is licensed under MIT No Attribution (MIT-0).
 
 // The merge dialogs of Person and Possible Duplicate: one radio per field where both people have a
-// different value, from churchit.church_people.merge.get_merge_choices. get_taken() returns the
+// different value, from churchit.cit_people.merge.get_merge_choices. get_taken() returns the
 // fields to take from the person merged in, for merge_people's take_from_removed.
 (function () {
 	window.churchit = window.churchit || {};
@@ -17,7 +17,7 @@
 			$wrapper.data({ keep, remove }).empty();
 			if (!keep || !remove) return;
 			const choices = await frappe.xcall(
-				"churchit.church_people.merge.get_merge_choices",
+				"churchit.cit_people.merge.get_merge_choices",
 				{ keep, remove },
 				"GET",
 			);

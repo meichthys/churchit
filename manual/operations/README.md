@@ -1,6 +1,6 @@
 ---
 title: Operations
-workspace: churchit/church_operations/workspace/manual:_operations/manual:_operations.json
+workspace: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json
 desk_title: 🛠️ Operations Manual
 ---
 The Operations module helps you run the church buildings and the church office. Use it to book rooms and equipment, keep a list of what the church owns, give jobs and repairs to people, and keep the minutes of your meetings.

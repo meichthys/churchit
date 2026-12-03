@@ -4,8 +4,8 @@
 import frappe
 from frappe import _
 
-from churchit.church_foundations.doctype.church.church import get_church, inherited_value
-from churchit.church_study.media import get_embed_url
+from churchit.cit_foundations.doctype.cit_church.cit_church import get_church, inherited_value
+from churchit.cit_study.media import get_embed_url
 
 no_cache = 1
 sitemap = 0

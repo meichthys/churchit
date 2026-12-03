@@ -54,9 +54,9 @@ On the Automation tab, under **Start a Card When**, add a row for each event tha
 
 - **Connection Card**: a guest sends a card. Which is the interest they ticked.
 
-- **First Check-In**: a person checks in for the first time ever (volunteer check-ins do not count). Which is the Function Type.
+- **First Check-In**: a person checks in for the first time ever (volunteer check-ins do not count). Which is the Event Type.
 
-- **Signed Up**: a sign-up becomes Confirmed. Which is the Function Type. A card starts for each attendee who has a Person.
+- **Signed Up**: a sign-up becomes Confirmed. Which is the Event Type. A card starts for each attendee who has a Person.
 
 - **Form Submitted**: a person sends a form. Which is the Question Set.
 
@@ -68,7 +68,7 @@ On the Automation tab, under **Start a Card When**, add a row for each event tha
 
 - **Step Reached** and **Card Closed**: a card on another workflow reaches a step (type the **Step**, or leave it empty for every step) or closes. The new card shows the first card as its **Source**. A workflow cannot start itself, and it can start only from a workflow of the same church.
 
-If the person already has an open card on the workflow, no second card starts. For a shared function or form, the person's own church does the follow-up.
+If the person already has an open card on the workflow, no second card starts. For a shared event or form, the person's own church does the follow-up.
 
 :::note[Example]
 When a Welcome card closes, you want new members to get a Membership Class card. Add a trigger **Card Closed** with Which set to Welcome on the Membership Class workflow.

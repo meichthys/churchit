@@ -1,6 +1,6 @@
 // Renders the missionary map on the public /missions page. A loaded-everywhere
 // script guarded by path, since Web Page content has no per-page script hook.
-// Leaflet comes from church_website/context.py on this path.
+// Leaflet comes from cit_website/context.py on this path.
 (function () {
 	const path = window.location.pathname.replace(/\/$/, "");
 	if (path !== "/missions") return;
@@ -59,7 +59,7 @@
 
 	frappe
 		.call({
-			method: "churchit.church_missions.doctype.missionary.missionary.get_public_map_markers",
+			method: "churchit.cit_missions.doctype.cit_missionary.cit_missionary.get_public_map_markers",
 			type: "GET",
 			args: churchit.with_church({}),
 		})

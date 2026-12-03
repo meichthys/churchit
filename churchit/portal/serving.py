@@ -10,14 +10,14 @@ from frappe import _
 from frappe.rate_limiter import rate_limit
 from frappe.utils import format_date, format_datetime, get_datetime, now_datetime
 
-from churchit.church_ministries.doctype.function.function import get_team_schedule
-from churchit.church_ministries.member_ministry_team import (
+from churchit.cit_ministries.doctype.cit_event.cit_event import get_team_schedule
+from churchit.cit_ministries.member_ministry_team import (
 	get_calendar_links,
 	get_own_assignments,
 	get_own_blocks,
 	get_own_positions,
 )
-from churchit.church_operations.doctype.room_booking.room_booking import get_bookable_rooms
+from churchit.cit_operations.doctype.cit_room_booking.cit_room_booking import get_bookable_rooms
 from churchit.portal.access import require_page, require_person
 from churchit.utils import LONG_DATE_FORMAT
 
@@ -55,21 +55,21 @@ def get_serving() -> dict:
 def get_assignment_row(row: frappe._dict, person: str, schedules: dict[str, frappe._dict]) -> dict:
 	"""One assignment with the answers the member may still give and the team's schedule for it.
 
-	*schedules* holds the schedule of each function already read, so a function is read once.
+	*schedules* holds the schedule of each event already read, so an event is read once.
 	"""
 	is_open = not row.has_started and not row.replaced_by
-	if row.function not in schedules:
-		# church-scope: the schedule of a function the member's own assignment names
-		function = frappe.get_doc("Function", row.function)
-		schedules[row.function] = get_team_schedule(function, person)
-	schedule = schedules[row.function]
+	if row.event not in schedules:
+		# church-scope: the schedule of an event the member's own assignment names
+		event = frappe.get_doc("Cit Event", row.event)
+		schedules[row.event] = get_team_schedule(event, person)
+	schedule = schedules[row.event]
 
 	return {
 		"name": row.name,
 		"status": row.status,
 		"decline_reason": row.decline_reason,
-		"function": row.function,
-		"function_name": row.function_name,
+		"event": row.event,
+		"event_name": row.event_name,
 		"position": row.position,
 		"start_date": str(row.start_date),
 		"end_date": str(row.end_date) if row.end_date else None,
@@ -133,7 +133,7 @@ def get_room_requests() -> dict:
 	require_page("room-request")
 
 	bookings = frappe.get_list(
-		"Room Booking",
+		"Cit Room Booking",
 		filters={"requester": person, "status": ("!=", "Blocked")},
 		fields=BOOKING_FIELDS,
 		order_by="start_datetime asc",
@@ -151,7 +151,7 @@ def get_room_request(name: str) -> dict:
 	person = require_person()
 	require_page("room-request")
 
-	booking = frappe.get_doc("Room Booking", name)
+	booking = frappe.get_doc("Cit Room Booking", name)
 	booking.check_permission("read")
 	if booking.requester != person or booking.status == "Blocked":
 		frappe.throw(_("This request is not yours."), frappe.PermissionError)
@@ -164,7 +164,7 @@ def is_editable(booking, end) -> bool:
 	return (
 		booking.status not in LOCKED_BOOKING_STATUSES
 		and end >= now_datetime()
-		and frappe.has_permission("Room Booking", "write", doc=booking.name)
+		and frappe.has_permission("Cit Room Booking", "write", doc=booking.name)
 	)
 
 
@@ -174,7 +174,7 @@ def get_booking_row(booking) -> dict:
 	return {
 		"name": booking.name,
 		"room": booking.room,
-		"room_name": frappe.db.get_value("Room", booking.room, "room_name") if booking.room else None,
+		"room_name": frappe.db.get_value("Cit Room", booking.room, "room_name") if booking.room else None,
 		"purpose": booking.purpose,
 		"notes": booking.notes,
 		"status": booking.status,
@@ -215,7 +215,7 @@ def request_room(
 
 	booking = frappe.get_doc(
 		{
-			"doctype": "Room Booking",
+			"doctype": "Cit Room Booking",
 			"requester": person,
 			"room": room,
 			"start_datetime": start_datetime,
@@ -242,7 +242,7 @@ def update_room_request(
 	person = require_person()
 	require_page("room-request")
 
-	booking = frappe.get_doc("Room Booking", name)
+	booking = frappe.get_doc("Cit Room Booking", name)
 	booking.check_permission("write")
 	if (
 		booking.requester != person

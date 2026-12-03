@@ -9,7 +9,7 @@
 			<div class="min-w-0">
 				<p class="t-label text-ink-gray-7">{{ churchName }}</p>
 				<p class="mt-2 text-xl-semibold text-ink-gray-9">
-					{{ functionName }}
+					{{ eventName }}
 				</p>
 				<p v-if="time" class="mt-0.5 text-lg text-ink-gray-7">
 					<TimeText :value="time" />
@@ -108,7 +108,7 @@ import { __ } from "@/translate";
 
 defineProps<{
 	churchName: string;
-	functionName: string;
+	eventName: string;
 	time: string | null;
 	today: string;
 	qrCode: string;

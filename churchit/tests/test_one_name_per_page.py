@@ -14,7 +14,7 @@ RETITLED_REPORTS = {
 	"Visitation Followups Needed": "Follow-ups Needed",
 	"New Members Last 90 Days": "New Members",
 	"Person Positions Ending This Month": "Positions Ending",
-	"Function Attendance by Type": "Check-Ins by Function",
+	"Event Attendance by Type": "Check-Ins by Event",
 }
 
 # Reports whose page title is longer than the 24 characters a sidebar label keeps. A Report
@@ -45,7 +45,7 @@ class TestOneNamePerPage(FrappeTestCase):
 
 	def test_a_report_label_is_the_report_name_less_a_repeated_module_word(self):
 		"""A report that sets no title opens under its own name, so its label is that name."""
-		for sidebar in frappe.get_all("Sidebar", filters={"module": ("like", "Church %")}, pluck="name"):
+		for sidebar in frappe.get_all("Sidebar", filters={"module": ("like", "Cit %")}, pluck="name"):
 			for item in get_sidebar_items(sidebar):
 				if item.link_type != "Report" or item.link_to in set(RETITLED_REPORTS) | LONG_TITLE_REPORTS:
 					continue

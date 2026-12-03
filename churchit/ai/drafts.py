@@ -28,14 +28,14 @@ SCALAR_TYPES = (str, int, float, bool, type(None))
 # Fields whose save sends a message, found in each controller.
 SENDING_FIELDS = {
 	# ChurchEmail.send moves the status, and Send At moves a scheduled message.
-	"Church Email": ("status", "send_after"),
+	"Cit Church Email": ("status", "send_after"),
 	# MinistryTeamAssignment.on_update emails the team coordinator when the status becomes Declined.
-	"Ministry Team Assignment": ("status",),
+	"Cit Ministry Team Assignment": ("status",),
 	# followup.start_cards opens cards on an active workflow, and its actions send email and texts.
-	"Follow-up Workflow": ("is_active",),
+	"Cit Follow-up Workflow": ("is_active",),
 }
 # The value of a sending field that sends nothing, which a draft keeps: Active defaults to on.
-QUIET_VALUES = {("Follow-up Workflow", "is_active"): 0}
+QUIET_VALUES = {("Cit Follow-up Workflow", "is_active"): 0}
 
 
 @frappe.whitelist(methods=["POST"])

@@ -1,7 +1,7 @@
-{% set missionary_docs = frappe.get_list("Missionary", fields=["name", "title", "agency", "photo", "country", "website", "sensitive"], filters=selected_church_filters(publish=1, status=("!=", "Inactive")), ignore_permissions=True) %}
+{% set missionary_docs = frappe.get_list("Cit Missionary", fields=["name", "title", "agency", "photo", "country", "website", "sensitive"], filters=selected_church_filters(publish=1, status=("!=", "Inactive")), ignore_permissions=True) %}
 {% if missionary_docs %}
 {%- set agency_ids = missionary_docs | map(attribute="agency") | select | unique | list -%}
-{%- set agency_names = dict(frappe.get_all("Missionary Agency", filters={"name": ("in", agency_ids)}, fields=["name", "agency_name"], as_list=True)) if agency_ids else {} -%}
+{%- set agency_names = dict(frappe.get_all("Cit Missionary Agency", filters={"name": ("in", agency_ids)}, fields=["name", "agency_name"], as_list=True)) if agency_ids else {} -%}
 {%- set country_ids = missionary_docs | map(attribute="country") | select | unique | list -%}
 {%- set country_codes = dict(frappe.get_all("Country", filters={"name": ("in", country_ids)}, fields=["name", "code"], as_list=True)) if country_ids else {} %}
 <div class="missions-map-card">

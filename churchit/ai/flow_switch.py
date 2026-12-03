@@ -25,22 +25,22 @@ from churchit.ai.switch import SETTINGS, is_ai_on
 
 # Doctypes that guests and members write. Their text can hold instructions for an agent.
 GUEST_DOCTYPES = (
-	"Alms Request",
-	"Care Request",
+	"Cit Alms Request",
+	"Cit Care Request",
 	"Comment",
 	"Communication",
-	"Connection Card",
-	"Form Response",
-	"Function Sign-Up",
-	"Group File",
-	"Group Join Request",
-	"Ministry Team Assignment",
-	"Ministry Team Block",
-	"Online Donation",
-	"Person",
-	"Prayer",
-	"Prayer Request",
-	"Room Booking",
+	"Cit Connection Card",
+	"Cit Form Response",
+	"Cit Event Sign-Up",
+	"Cit Group File",
+	"Cit Group Join Request",
+	"Cit Ministry Team Assignment",
+	"Cit Ministry Team Block",
+	"Cit Online Donation",
+	"Cit Person",
+	"Cit Prayer",
+	"Cit Prayer Request",
+	"Cit Room Booking",
 )
 # Frappe doctypes that hold church people's data or copies of church records.
 PEOPLE_DOCTYPES = (
@@ -75,15 +75,15 @@ FLOW_DATA_DOCTYPES = (
 	"Flow Session Message",
 )
 # The doctypes whose records are people. A churchit doctype that links to one holds data about people.
-PERSON_LINKS = ("Contact", "Family", "Person", "User")
+PERSON_LINKS = ("Contact", "Cit Family", "Cit Person", "User")
 # Churchit doctypes that link to people but hold public content or setup.
 PUBLIC_AND_SETUP_DOCTYPES = (
-	"Follow-up Step",
-	"Ministry",
-	"Room Approver",
-	"Sermon",
-	"Sermon Presentation",
-	"Sermon Series",
+	"Cit Follow-up Step",
+	"Cit Ministry",
+	"Cit Room Approver",
+	"Cit Sermon",
+	"Cit Sermon Presentation",
+	"Cit Sermon Series",
 )
 # Churchit doctypes about people that link to no person: a Collection totals each person's gifts, a
 # Missionary can serve in a closed country and the Expense of its support names it, each import row
@@ -91,19 +91,19 @@ PUBLIC_AND_SETUP_DOCTYPES = (
 # a Group File is only for a group's members, and a Financial Transaction names its giver through a
 # Dynamic Link.
 SENSITIVE_DOCTYPES = (
-	"Breeze Import",
-	"Church Email",
-	"Collection",
+	"Cit Breeze Import",
+	"Cit Church Email",
+	"Cit Collection",
 	# Its rows hold notes about people and the photos of their returned cards.
-	"Contact Verification",
-	"Expense",
-	"Financial Transaction",
-	"Giving Import",
-	"Group File",
-	"Missionary",
-	"People Import",
-	"Planning Center Import",
-	"Rock RMS Import",
+	"Cit Contact Verification",
+	"Cit Expense",
+	"Cit Financial Transaction",
+	"Cit Giving Import",
+	"Cit Group File",
+	"Cit Missionary",
+	"Cit People Import",
+	"Cit Planning Center Import",
+	"Cit Rock RMS Import",
 )
 # What a knowledge source reads. Flow reads the source again when one of them changes.
 READ_FIELDS = ("source_type", "content", "file", "url", "reference_doctype", "filters", "content_fields")
@@ -336,8 +336,8 @@ def get_field_options(doctypes: list[str], fieldtypes: tuple[str, ...]) -> defau
 
 
 def fill_blocked_knowledge_doctypes() -> None:
-	"""after_install and a v1_0 patch: start an empty Blocked from Flow Knowledge with the recommended
-	doctypes. A list with rows stays as it is, so it is safe to run again."""
+	"""after_install: start an empty Blocked from Flow Knowledge with the recommended doctypes. A list
+	with rows stays as it is, so it is safe to run again."""
 	settings = frappe.get_single(SETTINGS)
 	if not settings.blocked_knowledge_doctypes:
 		add_recommended_knowledge_doctypes(settings)
@@ -349,7 +349,8 @@ def forget_missing_blocked_doctypes(app_name: str | None = None) -> None:
 	uninstall the app's doctypes, without checking links, and such a row fails every save of Church AI
 	Settings, turning AI off included."""
 	frappe.db.delete(
-		"Church AI Blocked DocType", {"document_type": ("not in", frappe.get_all("DocType", pluck="name"))}
+		"Cit Church AI Blocked DocType",
+		{"document_type": ("not in", frappe.get_all("DocType", pluck="name"))},
 	)
 	if app_name:
 		frappe.db.commit()  # nosemgrep: frappe-manual-commit (an uninstall commits before its hooks)

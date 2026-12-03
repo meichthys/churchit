@@ -23,7 +23,7 @@ export function useAction<T, P extends BasicParams = undefined>(path: string, op
 }
 
 /** A POST to a whitelisted method by its dotted path, for the few changes the app makes through an existing
- * tested endpoint, such as churchit.church_communications.preferences.set_preference. */
+ * tested endpoint, such as churchit.cit_communications.preferences.set_preference. */
 export function useFrappeAction<T, P extends BasicParams = undefined>(method: string, options: CallOptions<T, P> = {}) {
 	return useCall<T, P>({ url: `/api/v2/method/${method}`, method: "POST", immediate: false, onError: reportError, ...options });
 }

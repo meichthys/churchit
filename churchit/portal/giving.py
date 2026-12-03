@@ -8,9 +8,9 @@ from frappe import _
 from frappe.rate_limiter import rate_limit
 from frappe.utils import flt, formatdate, getdate, today
 
-from churchit.church_finances.doctype.fund.fund import format_amount, get_give_path
-from churchit.church_finances.doctype.pledge.pledge import get_open_campaigns
-from churchit.church_finances.report.pledge_progress.pledge_progress import get_received_for_pledge
+from churchit.cit_finances.doctype.cit_fund.cit_fund import format_amount, get_give_path
+from churchit.cit_finances.doctype.cit_pledge.cit_pledge import get_open_campaigns
+from churchit.cit_finances.report.pledge_progress.pledge_progress import get_received_for_pledge
 from churchit.portal.access import require_page, require_person
 
 
@@ -21,7 +21,7 @@ def get_pledges() -> dict:
 	require_page("pledge")
 
 	rows = frappe.get_list(
-		"Pledge",
+		"Cit Pledge",
 		filters={"person": person},
 		fields=["name", "campaign", "amount", "frequency", "modified"],
 		order_by="creation desc",
@@ -30,7 +30,7 @@ def get_pledges() -> dict:
 	campaigns = {
 		campaign.name: campaign
 		for campaign in frappe.get_all(
-			"Pledge Campaign",
+			"Cit Pledge Campaign",
 			filters={"name": ("in", [row.campaign for row in rows] or [""])},
 			fields=["name", "title", "fund", "church", "start_date", "end_date"],
 		)
@@ -38,7 +38,7 @@ def get_pledges() -> dict:
 	# church-scope: whether the funds of those campaigns take gifts, by name
 	giving_funds = set(
 		frappe.get_all(
-			"Fund",
+			"Cit Fund",
 			filters={
 				"name": ("in", [campaign.fund for campaign in campaigns.values()] or [""]),
 				"allow_giving": 1,
@@ -52,7 +52,7 @@ def get_pledges() -> dict:
 		"campaigns": [{"name": name, "title": title} for name, title in open_campaigns.items()],
 		# reversed: rows run newest first, and the newest pledge to a campaign wins.
 		"existing": {row.campaign: row.name for row in reversed(rows)},
-		"frequencies": frappe.get_meta("Pledge").get_field("frequency").options.split("\n"),
+		"frequencies": frappe.get_meta("Cit Pledge").get_field("frequency").options.split("\n"),
 	}
 
 
@@ -77,7 +77,7 @@ def get_pledge_row(
 		"remaining_display": format_amount(max(flt(row.amount) - given, 0)),
 		"percent": percent,
 		"can_edit": row.campaign in open_campaigns
-		and bool(frappe.has_permission("Pledge", "write", doc=row.name)),
+		and bool(frappe.has_permission("Cit Pledge", "write", doc=row.name)),
 		"give_path": get_give_path(campaign.fund, campaign.church)
 		if is_giving_open(campaign, giving_funds) and percent < 100
 		else None,
@@ -104,10 +104,10 @@ def save_pledge(campaign: str, amount: float, frequency: str, name: str | None =
 	require_page("pledge")
 
 	if name:
-		pledge = frappe.get_doc("Pledge", name)
+		pledge = frappe.get_doc("Cit Pledge", name)
 		pledge.check_permission("write")
 	else:
-		pledge = frappe.new_doc("Pledge")
+		pledge = frappe.new_doc("Cit Pledge")
 
 	pledge.update({"campaign": campaign, "amount": flt(amount), "frequency": frequency})
 	# Staff with a Person use the app too, so the member rules cannot key on a Website User alone.
@@ -122,7 +122,7 @@ def get_statements() -> dict:
 	person = require_person()
 	require_page("statements")
 
-	own = frappe.db.get_value("Person", person, ["name", "family"], as_dict=True)
+	own = frappe.db.get_value("Cit Person", person, ["name", "family"], as_dict=True)
 	return {
 		"items": [
 			{
@@ -146,7 +146,7 @@ def get_own_statements(person):
 
 	# church-scope: the signed-in member's own statements, by their person and family
 	return frappe.get_all(
-		"Giving Statement",
+		"Cit Giving Statement",
 		or_filters=or_filters,
 		fields=["name", "title", "from_date", "to_date", "total_amount"],
 		order_by="to_date desc",

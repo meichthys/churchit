@@ -1,6 +1,6 @@
 // Light/dark mode for the public site. The visitor's choice is kept in
 // localStorage and applied as data-theme on <html>, the attribute frappe's own
-// dark tokens key off. church_website.context inlines this into <head> so it
+// dark tokens key off. cit_website.context inlines this into <head> so it
 // runs before the first paint; until a choice is made, the system setting wins.
 // The theme-color meta (browser chrome, status bar of the installed app)
 // follows along: pwa.head_tags puts it just ahead of this script with both

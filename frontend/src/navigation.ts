@@ -26,7 +26,7 @@ export interface MenuSection {
 /** The icon of each page, by its old route. Tailwind draws only the lucide classes written out in full,
  * so the server sends no icon names. */
 const ICONS: Record<string, string> = {
-	"function-sign-up": "lucide-calendar-check",
+	"event-sign-up": "lucide-calendar-check",
 	attendance: "lucide-clipboard-check",
 	"ministry-team": "lucide-hand-helping",
 	groups: "lucide-users-round",
@@ -109,7 +109,7 @@ const allItems = sections.flatMap((section) => section.items);
  * The rule depends on the church, not the day, so the tabs never move under a member's thumb. */
 export const tabs: MenuItem[] = [
 	thisWeek,
-	checkIn || asTab(findRoute("function-sign-up"), __("Sign-ups")),
+	checkIn || asTab(findRoute("event-sign-up"), __("Sign-ups")),
 	asTab(findRoute("groups"), __("Groups")),
 	asTab(findRoute("community-prayer-requests") || findRoute("prayer-request"), __("Prayer")),
 ].filter((item): item is MenuItem => Boolean(item));

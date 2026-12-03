@@ -14,17 +14,21 @@ import frappe
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils import add_years, getdate, nowdate
 
-from churchit.church_finances.dashboard_chart_source.finance_summary import finance_summary
-from churchit.church_finances.report.donations import donations
-from churchit.church_finances.report.donations_by_person import donations_by_person
-from churchit.church_finances.report.expenses import expenses
-from churchit.church_finances.report.income_statement import income_statement
-from churchit.church_finances.report.person_donations import person_donations
-from churchit.church_ministries.report.church_attendance import church_attendance
-from churchit.church_ministries.report.function_attendance_by_person import function_attendance_by_person
-from churchit.church_ministries.report.function_attendance_by_type import function_attendance_by_type
-from churchit.church_people.report.person_birthdays_this_week import person_birthdays_this_week
-from churchit.tests.helpers import ensure, make_function, make_person
+from churchit.cit_finances.dashboard_chart_source.finance_summary import finance_summary
+from churchit.cit_finances.report.donations import donations
+from churchit.cit_finances.report.donations_by_person import donations_by_person
+from churchit.cit_finances.report.expenses import expenses
+from churchit.cit_finances.report.income_statement import income_statement
+from churchit.cit_finances.report.person_donations import person_donations
+from churchit.cit_ministries.report.church_attendance import church_attendance
+from churchit.cit_ministries.report.event_attendance_by_person import (
+	event_attendance_by_person,
+)
+from churchit.cit_ministries.report.event_attendance_by_type import (
+	event_attendance_by_type,
+)
+from churchit.cit_people.report.person_birthdays_this_week import person_birthdays_this_week
+from churchit.tests.helpers import ensure, make_event, make_person
 
 APP_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
@@ -57,8 +61,8 @@ class TestReportsExecute(FrappeTestCase):
 
 class TestBirthdaysThisWeekReport(FrappeTestCase):
 	def test_birthdays_match_on_month_and_day_regardless_of_year(self):
-		ensure("Life Event Type", {"type": "Birth"})
-		person = frappe.get_doc({"doctype": "Person", "first_name": "_Test Weekly Birthday"})
+		ensure("Cit Life Event Type", {"type": "Birth"})
+		person = frappe.get_doc({"doctype": "Cit Person", "first_name": "_Test Weekly Birthday"})
 		person.append("life_events", {"event_type": "Birth", "date": add_years(getdate(), -21)})
 		person.insert(ignore_permissions=True)
 
@@ -68,12 +72,14 @@ class TestBirthdaysThisWeekReport(FrappeTestCase):
 
 class TestDonationReports(FrappeTestCase):
 	def make_submitted_collection(self, giver, amount):
-		collection = frappe.get_doc({"doctype": "Collection", "date": nowdate(), "expected_total": amount})
+		collection = frappe.get_doc(
+			{"doctype": "Cit Collection", "date": nowdate(), "expected_total": amount}
+		)
 		collection.append(
 			"donations",
 			{
-				"payment_type": ensure("Payment Type", {"type": "Cash"}),
-				"fund": ensure("Fund", {"fund": "_Test Report Fund"}),
+				"payment_type": ensure("Cit Payment Type", {"type": "Cash"}),
+				"fund": ensure("Cit Fund", {"fund": "_Test Report Fund"}),
 				"amount": amount,
 				"person": giver,
 			},
@@ -100,16 +106,16 @@ class TestDonationReports(FrappeTestCase):
 	def test_drafts_are_left_out(self):
 		giver = make_person("_Test Draft Giver").name
 		kept = self.make_submitted_collection(giver, 30)
-		draft = frappe.get_doc({"doctype": "Collection", "date": nowdate(), "expected_total": 70})
+		draft = frappe.get_doc({"doctype": "Cit Collection", "date": nowdate(), "expected_total": 70})
 		draft.append("donations", {**kept.donations[0].as_dict(no_default_fields=True), "amount": 70})
 		draft.insert(ignore_permissions=True)
 		expense_type = ensure(
-			"Expense Type",
+			"Cit Expense Type",
 			{"type": "_Test Draft Type"},
 			{"type": "_Test Draft Type", "fund": kept.donations[0].fund},
 		)
 		draft_expense = frappe.get_doc(
-			{"doctype": "Expense", "title": "_Test Draft Spend", "type": expense_type, "amount": 5}
+			{"doctype": "Cit Expense", "title": "_Test Draft Spend", "type": expense_type, "amount": 5}
 		).insert(ignore_permissions=True)
 
 		self.assertNotIn(draft.name, {row.name for row in donations.execute({})[1]})
@@ -126,12 +132,12 @@ class TestFinanceReportDates(FrappeTestCase):
 
 	def make_late_gift(self, date, amount):
 		giver = make_person("_Test Late Giver").name
-		fund = ensure("Fund", {"fund": "_Test Late Fund"})
-		collection = frappe.get_doc({"doctype": "Collection", "date": date, "expected_total": amount})
+		fund = ensure("Cit Fund", {"fund": "_Test Late Fund"})
+		collection = frappe.get_doc({"doctype": "Cit Collection", "date": date, "expected_total": amount})
 		collection.append(
 			"donations",
 			{
-				"payment_type": ensure("Payment Type", {"type": "Cash"}),
+				"payment_type": ensure("Cit Payment Type", {"type": "Cash"}),
 				"fund": fund,
 				"amount": amount,
 				"person": giver,
@@ -169,12 +175,12 @@ class TestFinanceReportDates(FrappeTestCase):
 class TestAttendanceReports(FrappeTestCase):
 	def test_checked_in_people_count_as_attending(self):
 		person = make_person("_Test Checked In").name
-		function = make_function("_Test Checked In Service", start_date=nowdate())
-		function.append("attendance", {"person": person, "attendance_type": "Checked-In"})
-		function.save(ignore_permissions=True)
+		event = make_event("_Test Checked In Service", start_date=nowdate())
+		event.append("attendance", {"person": person, "attendance_type": "Checked-In"})
+		event.save(ignore_permissions=True)
 
 		self.assertIn(person, [row.person for row in church_attendance.execute({})[1]])
-		by_person = function_attendance_by_person.execute({"person": person})[1]
-		self.assertEqual([row.function for row in by_person], [function.name])
-		by_type = {row.function: row.attendance_count for row in function_attendance_by_type.execute({})[1]}
-		self.assertEqual(by_type.get(function.name), 1)
+		by_person = event_attendance_by_person.execute({"person": person})[1]
+		self.assertEqual([row.event for row in by_person], [event.name])
+		by_type = {row.event: row.attendance_count for row in event_attendance_by_type.execute({})[1]}
+		self.assertEqual(by_type.get(event.name), 1)

@@ -9,7 +9,7 @@ from frappe.website.path_resolver import resolve_path
 from frappe.website.serve import get_response
 
 from churchit.church_scope import root_church
-from churchit.church_website.pages import sync_page_switches
+from churchit.cit_website.pages import sync_page_switches
 from churchit.portal import access, realtime
 from churchit.portal.boot import get_boot
 from churchit.portal.nav import APP_PAGES, get_menu
@@ -21,7 +21,7 @@ NO_PERSON = "portal-boot-no-person@example.com"
 
 
 def switch_page(route, enabled):
-	features = frappe.get_single("Church Features")
+	features = frappe.get_single("Cit Features")
 	features.get("website_pages", {"route": route})[0].enabled = enabled
 	features.save()
 
@@ -35,7 +35,8 @@ class TestMemberPortalPage(RollbackEachTest):
 		ensure_user(MEMBER, "Boot")
 		ensure_user(NO_PERSON, "Nobody")
 		cls.person = (
-			frappe.db.get_value("Person", {"user": MEMBER}) or make_person("Boot", "Member", user=MEMBER).name
+			frappe.db.get_value("Cit Person", {"user": MEMBER})
+			or make_person("Boot", "Member", user=MEMBER).name
 		)
 
 	def tearDown(self):
@@ -52,7 +53,7 @@ class TestMemberPortalPage(RollbackEachTest):
 		self.addCleanup(frappe.cache.delete_value, "website_redirects")
 		expected = {
 			"/household": "/portal/household",
-			"/function-sign-up/new?function=FN-1": "/portal/function-sign-up/new?function=FN-1",
+			"/event-sign-up/new?event=EVT-1": "/portal/event-sign-up/new?event=EVT-1",
 			"/group-leader?group=GRP-1": "/portal/group-leader?group=GRP-1",
 			"/bulletins": "/portal/bulletins",
 		}
@@ -110,7 +111,7 @@ class TestMemberPortalPage(RollbackEachTest):
 		self.assertEqual(app["person"], self.person)
 		self.assertEqual(app["user"]["name"], MEMBER)
 		self.assertFalse(app["user"]["is_staff"])
-		church = frappe.db.get_value("Person", self.person, "church") or root_church()
+		church = frappe.db.get_value("Cit Person", self.person, "church") or root_church()
 		self.assertEqual(app["church"]["name"], church)
 		self.assertEqual(frappe.as_json(boot), frappe.as_json(frappe.parse_json(frappe.as_json(boot))))
 

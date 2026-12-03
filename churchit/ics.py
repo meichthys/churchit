@@ -13,9 +13,9 @@ from frappe.rate_limiter import rate_limit
 from frappe.utils import add_months, get_host_name, get_system_timezone, getdate
 from werkzeug.wrappers import Response
 
-from churchit.church_foundations.doctype.church.church import selected_church_name
-from churchit.church_ministries.doctype.function.function import get_time_window
 from churchit.church_scope import church_filters
+from churchit.cit_foundations.doctype.cit_church.cit_church import selected_church_name
+from churchit.cit_ministries.doctype.cit_event.cit_event import get_time_window
 from churchit.www.calendar import _format_address
 
 # RFC 5545 3.1: a content line holds at most 75 octets, not counting the line break.
@@ -42,14 +42,14 @@ def fold(line: str) -> str:
 
 def make_event(
 	uid: str,
-	function,
+	event,
 	summary: str,
 	stamp: datetime,
 	description: str | None = None,
 	location: str | None = None,
 	url: str | None = None,
 ) -> list[str]:
-	"""One VEVENT at the times of *function*, stamped with *stamp*, when its content last changed.
+	"""One VEVENT at the times of *event*, stamped with *stamp*, when its content last changed.
 
 	*uid* names the record on this site; the event keeps it for as long as the record lives.
 	"""
@@ -57,7 +57,7 @@ def make_event(
 		"BEGIN:VEVENT",
 		f"UID:{uid}@{get_host_name()}",
 		f"DTSTAMP:{as_calendar_time(stamp)}",
-		*calendar_times(function),
+		*calendar_times(event),
 		f"SUMMARY:{calendar_text(summary)}",
 	]
 	if description:
@@ -98,10 +98,10 @@ def calendar_response(body: str, filename: str) -> Response:
 	return response
 
 
-def calendar_times(function) -> list[str]:
-	"""DTSTART and DTEND of *function*: whole days when it has no start time, else UTC times."""
-	start, end = get_time_window(function)
-	if function.all_day or not function.start_time:
+def calendar_times(event) -> list[str]:
+	"""DTSTART and DTEND of *event*: whole days when it has no start time, else UTC times."""
+	start, end = get_time_window(event)
+	if event.all_day or not event.start_time:
 		# The end of an all-day event is the day after its last day.
 		return [f"DTSTART;VALUE=DATE:{start:%Y%m%d}", f"DTEND;VALUE=DATE:{end + timedelta(days=1):%Y%m%d}"]
 	return [f"DTSTART:{as_calendar_time(start)}", f"DTEND:{as_calendar_time(end)}"]
@@ -122,7 +122,7 @@ def calendar_text(value: str) -> str:
 @frappe.whitelist(allow_guest=True, methods=["GET"])
 @rate_limit(limit=300, seconds=60 * 60)
 def get_public_calendar(ministry: str | None = None) -> Response:
-	"""The selected church's published Functions over the /calendar window, as an iCalendar feed. Reads only.
+	"""The selected church's published Events over the /calendar window, as an iCalendar feed. Reads only.
 
 	Anyone may read it, guests included. The church comes from ``?church=``. A ``?ministry=`` that is
 	not published gives an empty calendar.
@@ -137,14 +137,14 @@ def get_public_calendar(ministry: str | None = None) -> Response:
 		filters["associated_ministry"] = ministry
 
 	rows = []
-	if not ministry or frappe.db.exists("Ministry", {"name": ministry, "publish": 1}):
+	if not ministry or frappe.db.exists("Cit Ministry", {"name": ministry, "publish": 1}):
 		rows = frappe.get_all(
-			"Function",
+			"Cit Event",
 			filters=filters,
 			or_filters=[["end_date", ">=", window_start], ["start_date", ">=", window_start]],
 			fields=[
 				"name",
-				"function_name",
+				"event_name",
 				"title",
 				"start_date",
 				"start_time",
@@ -164,7 +164,7 @@ def get_public_calendar(ministry: str | None = None) -> Response:
 		make_event(
 			row.name,
 			row,
-			row.function_name or row.title or row.name,
+			row.event_name or row.title or row.name,
 			row.modified,
 			description=row.description,
 			location=_format_address(row.address, addresses),
@@ -172,5 +172,5 @@ def get_public_calendar(ministry: str | None = None) -> Response:
 		)
 		for row in rows
 	]
-	name = church and frappe.db.get_value("Church", church, "church_name")
+	name = church and frappe.db.get_value("Cit Church", church, "church_name")
 	return calendar_response(make_calendar(name or _("Calendar"), events), "calendar.ics")

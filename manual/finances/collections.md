@@ -3,7 +3,7 @@ title: Collections
 emoji: 💵
 sidebar_position: 2
 ---
-A Collection is the money that the church received at one service or event (a [Function](../ministries/functions.md)), such as the Sunday offering. It holds one row for each gift: a donation. Each donation says who gave, how much, to which fund and how.
+A Collection is the money that the church received at one service or event (an [Event](../ministries/events.md)), such as the Sunday offering. It holds one row for each gift: a donation. Each donation says who gave, how much, to which fund and how.
 
 <picture>
   <source srcset="../../churchit/public/manual/finances/collections-dark.webp" media="(prefers-color-scheme: dark)">
@@ -18,7 +18,7 @@ After the Sunday service, two counters open a new Collection for Sunday Worship.
 
 1. Open **Collections** and click **Add Collection**.
 
-2. Choose the **Function** where you took the collection. Today's services are at the top of the list. Churchit sets the **Date** to the day and time of that service. Keep the date of the day the gifts were received, also when you enter the collection days later: giving statements count each gift by this date.
+2. Choose the **Event** where you took the collection. Today's services are at the top of the list. Churchit sets the **Date** to the day and time of that service. Keep the date of the day the gifts were received, also when you enter the collection days later: giving statements count each gift by this date.
 
 3. Count the money and type the total in **Expected Total**, for example the total of the deposit slip.
 
@@ -28,7 +28,7 @@ After the Sunday service, two counters open a new Collection for Sunday Worship.
 
 6. Check the collection and click **Submit**. Churchit refuses to submit a collection that has an imbalance: find the missing or wrong gift first.
 
-Linking each collection to its Function lets you later compare the giving of each kind of service.
+Linking each collection to its Event lets you later compare the giving of each kind of service.
 
 ## Enter donations
 

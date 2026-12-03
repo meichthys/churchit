@@ -1,0 +1,74 @@
+{
+ "add_total_row": 1,
+ "add_translate_data": 0,
+ "columns": [
+  {
+   "fieldname": "fund",
+   "fieldtype": "Link",
+   "label": "Fund",
+   "options": "Cit Fund",
+   "width": 0
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "width": 0
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Data",
+   "label": "Notes",
+   "width": 0
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Datetime",
+   "label": "Date",
+   "width": 0
+  },
+  {
+   "fieldname": "source_type",
+   "fieldtype": "Link",
+   "label": "Source Type",
+   "options": "DocType",
+   "width": 0
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Dynamic Link",
+   "label": "Source",
+   "options": "source_type",
+   "width": 0
+  }
+ ],
+ "creation": "2025-10-02 00:08:03.097873",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letterhead": null,
+ "modified": "2026-12-03 02:01:55.636506",
+ "modified_by": "Administrator",
+ "module": "Cit Finances",
+ "name": "Fund Transactions",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Cit Fund",
+ "report_name": "Fund Transactions",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Church Manager"
+  },
+  {
+   "role": "Church Finance"
+  }
+ ],
+ "timeout": 0
+}

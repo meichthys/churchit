@@ -19,7 +19,7 @@ church.report_filters = function () {
 			fieldname: "church",
 			label: __("Church"),
 			fieldtype: "Link",
-			options: "Church",
+			options: "Cit Church",
 			default: boot.include_branches ? null : boot.church,
 		},
 	];
@@ -37,7 +37,7 @@ church.toggle_branch_churches = function () {
 		() => {
 			frappe
 				.xcall(
-					"churchit.church_foundations.church_access.set_include_branches",
+					"churchit.cit_foundations.church_access.set_include_branches",
 					{
 						include,
 					},
@@ -53,7 +53,7 @@ church.toggle_branch_churches = function () {
 // matching list filter, which has no `depends_on` of its own.
 church.has_church_field = function (frm) {
 	const field = frappe.meta.get_docfield(frm.doctype, "church", frm.doc.name);
-	return Boolean(field && field.options === "Church");
+	return Boolean(field && field.options === "Cit Church");
 };
 
 // Fill the church in before the user ever sees the form. An empty church means
@@ -93,11 +93,11 @@ church.note_shared_by_another_church = function (frm) {
 			),
 			"blue",
 		);
-	const title = frappe.utils.get_link_title("Church", owner);
+	const title = frappe.utils.get_link_title("Cit Church", owner);
 	if (title) {
 		note(title);
 	} else {
-		frappe.utils.fetch_link_title("Church", owner).then(note);
+		frappe.utils.fetch_link_title("Cit Church", owner).then(note);
 	}
 };
 
@@ -132,16 +132,20 @@ church.lock_another_churchs_people = function (frm) {
 			__("This belongs to {0}. Only that church can change it.", [name]),
 			"blue",
 		);
-	const title = frappe.utils.get_link_title("Church", frm.doc.church);
+	const title = frappe.utils.get_link_title("Cit Church", frm.doc.church);
 	if (title) {
 		note(title);
 	} else {
-		frappe.utils.fetch_link_title("Church", frm.doc.church).then(note);
+		frappe.utils.fetch_link_title("Cit Church", frm.doc.church).then(note);
 	}
 };
 
-frappe.ui.form.on("Person", { refresh: church.lock_another_churchs_people });
-frappe.ui.form.on("Family", { refresh: church.lock_another_churchs_people });
+frappe.ui.form.on("Cit Person", {
+	refresh: church.lock_another_churchs_people,
+});
+frappe.ui.form.on("Cit Family", {
+	refresh: church.lock_another_churchs_people,
+});
 
 // Persistent note while branch churches are included, in the same spot and
 // style as Frappe's own announcement widget at the top of the desk.
@@ -173,7 +177,7 @@ church.show_branches_banner = function () {
 	banner.find(".churchit-expand-filters input").on("change", (event) => {
 		frappe
 			.xcall(
-				"churchit.church_foundations.church_access.set_church_filter_expansion",
+				"churchit.cit_foundations.church_access.set_church_filter_expansion",
 				{
 					expand: event.target.checked,
 				},
@@ -219,7 +223,7 @@ church.show_branches_banner = function () {
 				operator === "=" &&
 				value &&
 				field &&
-				field.options === "Church"
+				field.options === "Cit Church"
 			) {
 				return [
 					doctype,

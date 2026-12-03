@@ -9,7 +9,7 @@ Your website starts with these pages: Home, Beliefs, Sermons, Missions, Ministri
 - **Sermons**: the published sermons, the newest first (see the [Study manual](../study/README.md)).
 - **Missions**: the published missionaries that are not Inactive and not Sensitive (see the [Missions manual](../missions/README.md)).
 - **Ministries**: the published ministries whose status is Active.
-- **Calendar**: the published functions (see [Calendar](calendar.md) below).
+- **Calendar**: the published events (see [Calendar](calendar.md) below).
 
 <picture>
   <source srcset="../../churchit/public/manual/website/website-dark.webp" media="(prefers-color-scheme: dark)">
@@ -35,7 +35,7 @@ To make a new page, click **Add Web Page**, write it and tick **Published**. Pub
 The home page welcomes a visitor and shows what is happening now. It is built from blocks, one after the other:
 
 - **Church Welcome**: the name of the church, its Mission Statement, the photo and verse of the [Church](../foundations/churches.md), when it meets, and a stream that is live now.
-- **Church Events**: the next published functions, with **Register** when a function takes sign-ups.
+- **Church Events**: the next published events, with **Register** when an event takes sign-ups.
 - **Church Sermons**: the newest sermons and the podcast.
 - **Church Announcements**: the announcements of the newest shared bulletin.
 - **Church Ministries**: the active published ministries.
@@ -44,7 +44,7 @@ The home page welcomes a visitor and shows what is happening now. It is built fr
 
 A block with nothing to show stays out of sight.
 
-**When the church meets.** The welcome lists each published function that repeats, for example "Weekly on Sunday at 10:00 AM". To show your Sunday service there, make it a repeating function on the calendar (see [Recurring Functions](../ministries/recurring-functions.md)). Without one, the welcome names the next function.
+**When the church meets.** The welcome lists each published event that repeats, for example "Weekly on Sunday at 10:00 AM". To show your Sunday service there, make it a repeating event on the calendar (see [Recurring Events](../ministries/recurring-events.md)). Without one, the welcome names the next event.
 
 **Change the home page.** Open the **home** Web Page. Each row in the content table is one block: drag a row to move it, tick **Hide Block** to hide it, or click **Edit Values** to give it another title or show more items. You can also add Frappe's own blocks, such as a text section with an image. The same blocks work on any Web Page whose Content Type is Page Builder. To go back to the earlier home page, set the Content Type to HTML.
 

@@ -1,0 +1,44 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2026-10-31 02:11:40.000000",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "json": "{\"filters\": [[\"Cit Connection Card\", \"status\", \"=\", \"New\"]], \"fields\": [[\"name\", \"Cit Connection Card\"], [\"docstatus\", \"Cit Connection Card\"], [\"full_name\", \"Cit Connection Card\"], [\"visit\", \"Cit Connection Card\"], [\"phone\", \"Cit Connection Card\"], [\"email\", \"Cit Connection Card\"], [\"creation\", \"Cit Connection Card\"]], \"order_by\": \"`tabCit Connection Card`.`creation` asc\", \"add_totals_row\": 0, \"page_length\": 100, \"column_widths\": {\"name\": 120, \"full_name\": 240, \"visit\": 120, \"phone\": 120, \"email\": 120, \"creation\": 120}, \"group_by\": null}",
+ "letterhead": null,
+ "modified": "2026-12-03 02:01:55.636506",
+ "modified_by": "Administrator",
+ "module": "Cit People",
+ "name": "New Connection Cards",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Cit Connection Card",
+ "report_name": "New Connection Cards",
+ "report_type": "Report Builder",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Church Manager"
+  },
+  {
+   "role": "Church People Editor"
+  },
+  {
+   "role": "Church Pastoral Care"
+  },
+  {
+   "role": "Church Staff"
+  },
+  {
+   "role": "Church Follow-up"
+  }
+ ],
+ "timeout": 0
+}

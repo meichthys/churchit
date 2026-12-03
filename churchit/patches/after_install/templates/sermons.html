@@ -3,7 +3,7 @@
 {%- set page_number = [frappe.utils.cint(frappe.form_dict.page), 1] | max -%}
 {%- set sermon_fields = ["name", "title", "sermon_date", "scripture", "notes", "handout", "audio_recording", "prepared_by", "series"] -%}
 {%- set sermon_rows = frappe.get_all(
-    "Sermon",
+    "Cit Sermon",
     fields=sermon_fields,
     filters=selected_church_filters(publish=1),
     or_filters=[["title", "like", "%" ~ q ~ "%"], ["scripture", "like", "%" ~ q ~ "%"]] if q else None,
@@ -16,18 +16,18 @@
 {%- set published_sermons = sermon_rows[:page_length] -%}
 {%- set page_series_ids = published_sermons | map(attribute="series") | select | unique | list -%}
 {%- set series_by_name = {} -%}
-{%- for series in (frappe.get_all("Sermon Series", fields=["name", "series_name", "description", "image"], filters=selected_church_filters(publish=1, name=("in", page_series_ids)), ignore_permissions=True) if page_series_ids else []) -%}
+{%- for series in (frappe.get_all("Cit Sermon Series", fields=["name", "series_name", "description", "image"], filters=selected_church_filters(publish=1, name=("in", page_series_ids)), ignore_permissions=True) if page_series_ids else []) -%}
   {%- set _ = series_by_name.update({series.name: series}) -%}
 {%- endfor -%}
 {%- set series_sermons = frappe.get_all(
-    "Sermon",
+    "Cit Sermon",
     fields=sermon_fields,
     filters=selected_church_filters(publish=1, series=("in", series_by_name.keys() | list)),
     ignore_permissions=True,
     order_by="sermon_date desc, modified desc"
 ) if series_by_name else [] -%}
 {%- set preacher_ids = (published_sermons + series_sermons) | map(attribute="prepared_by") | select | unique | list -%}
-{%- set preachers = dict(frappe.get_all("Person", filters={"name": ("in", preacher_ids)}, fields=["name", "full_name"], as_list=True)) if preacher_ids else {} -%}
+{%- set preachers = dict(frappe.get_all("Cit Person", filters={"name": ("in", preacher_ids)}, fields=["name", "full_name"], as_list=True)) if preacher_ids else {} -%}
 {%- set off_pages = get_switched_off_pages() -%}
 
 <div class="sermon-tools">
@@ -63,7 +63,7 @@
   {% endif %}
 {%- endmacro -%}
 
-<div id="sermon-list" data-live="Sermon,Sermon Series">
+<div id="sermon-list" data-live="Cit Sermon,Cit Sermon Series">
 {% if published_sermons %}
   {%- set shown_series = [] -%}
   <ul class="sermon-index">

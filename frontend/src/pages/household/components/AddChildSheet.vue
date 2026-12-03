@@ -97,7 +97,7 @@ const lastName = ref("");
 const birthday = ref("");
 const gender = ref<string | null>(null);
 const action = useFrappeAction<string, Record<string, any>>(
-	"churchit.church_people.member_access.add_household_child",
+	"churchit.cit_people.member_access.add_household_child",
 );
 
 const canSubmit = computed(() =>

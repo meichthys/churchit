@@ -7,27 +7,27 @@ from unittest.mock import patch
 
 import frappe
 
-from churchit.church_communications.consent import allowed, get_consent_rows
-from churchit.church_communications.doctype.communication_consent.communication_consent import (
+from churchit.cit_communications.consent import allowed, get_consent_rows
+from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
 	EMAIL,
 	GIVEN,
 	SMS,
 	WITHDRAWN,
 	record,
 )
-from churchit.church_communications.doctype.communication_purpose.communication_purpose import (
+from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
 	CHURCH_NEWS,
 	PASTORAL_CARE,
 )
-from churchit.church_communications.newsletter import set_subscribed
-from churchit.church_communications.preferences import set_preference
-from churchit.church_communications.test_preferences import (
+from churchit.cit_communications.newsletter import set_subscribed
+from churchit.cit_communications.preferences import set_preference
+from churchit.cit_communications.test_preferences import (
 	MEMBER_EMAIL,
 	MEMBER_PHONE,
 	PreferencesTestCase,
 	set_sms_gateway,
 )
-from churchit.church_website.pages import sync_page_switches
+from churchit.cit_website.pages import sync_page_switches
 from churchit.portal import account
 
 
@@ -66,7 +66,7 @@ class TestPreferencesApi(PreferencesTestCase):
 			self.assertEqual(choice[EMAIL], allowed(self.person, EMAIL, purpose), purpose)
 
 	def test_the_consent_rows_are_read_once_for_all_purposes(self):
-		with patch("churchit.church_communications.consent.get_consent_rows", wraps=get_consent_rows) as read:
+		with patch("churchit.cit_communications.consent.get_consent_rows", wraps=get_consent_rows) as read:
 			result = account.get_preferences()
 
 		self.assertGreater(len(result["purposes"]), 1)

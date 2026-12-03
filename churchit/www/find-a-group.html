@@ -159,7 +159,7 @@ frappe.ready(function () {
 	if (list.dataset.isGuest === "1") return;
 	// The member's own groups and requests come from these calls, so the public page reads neither.
 	frappe.call({
-		method: "churchit.church_people.group_api.get_member_groups",
+		method: "churchit.cit_people.group_api.get_member_groups",
 		type: "GET",
 		callback: function (r) {
 			var mine = r.message || [];
@@ -169,7 +169,7 @@ frappe.ready(function () {
 		},
 	});
 	frappe.call({
-		method: "churchit.church_people.group_api.joinable_public_groups",
+		method: "churchit.cit_people.group_api.joinable_public_groups",
 		type: "GET",
 		callback: function (r) {
 			var requested = (r.message || []).filter(function (g) { return g.requested; })
@@ -185,7 +185,7 @@ frappe.ready(function () {
 		var card = button.closest(".find-group");
 		button.disabled = true;
 		frappe.call({
-			method: "churchit.church_people.group_api.join_group",
+			method: "churchit.cit_people.group_api.join_group",
 			args: { group: card.dataset.group },
 			callback: function (r) {
 				if (r.message.requested) {

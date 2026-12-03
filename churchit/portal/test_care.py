@@ -6,7 +6,7 @@ from unittest.mock import patch
 import frappe
 from frappe.utils import getdate, set_request
 
-from churchit.church_prayers.api import create_prayer
+from churchit.cit_prayers.api import create_prayer
 from churchit.portal import care
 from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, make_person, make_two_churches
 
@@ -25,9 +25,9 @@ def make_prayer_request(user, title, **values):
 	try:
 		return frappe.get_doc(
 			{
-				"doctype": "Prayer Request",
+				"doctype": "Cit Prayer Request",
 				"title": title,
-				"type": ensure("Prayer Request Type", {"type": "Health"}),
+				"type": ensure("Cit Prayer Request Type", {"type": "Health"}),
 				"visibility": "Whole Church",
 				**values,
 			}
@@ -55,12 +55,12 @@ class CareCase(RollbackEachTest):
 		return [call for call in publish.call_args_list if call.args[0] == "churchit_portal"]
 
 	def switch_off(self, route):
-		features = frappe.get_single("Church Features")
+		features = frappe.get_single("Cit Features")
 		features.get("website_pages", {"route": route})[0].enabled = 0
 		features.save()
 
 	def person_of(self, user):
-		return frappe.db.get_value("Person", {"user": user}, "name")
+		return frappe.db.get_value("Cit Person", {"user": user}, "name")
 
 
 class TestPrayerLists(CareCase):
@@ -84,12 +84,22 @@ class TestPrayerLists(CareCase):
 			[row["name"] for row in form["visibilities"]], ["Private", "Prayer Team", "Whole Church"]
 		)
 
+	def test_the_form_labels_each_recipient_type_as_the_desk_does(self):
+		"""The app gets no translations in English, so the server labels "Cit Person" as "Person"."""
+		self.addCleanup(setattr, frappe.local, "lang", frappe.local.lang)
+		frappe.local.lang = "en"
+		frappe.set_user(self.member)
+		choices = care.get_prayer_form()["recipient_types"]
+
+		self.assertIn({"value": "Cit Person", "label": "Person"}, choices)
+		self.assertEqual([choice for choice in choices if choice["label"].startswith("Cit ")], [])
+
 	def test_the_prayer_list_shows_open_requests_of_the_members_church(self):
 		shown = make_prayer_request(self.neighbour, "_Test Shown")
 		private = make_prayer_request(self.neighbour, "_Test Private", visibility="Private")
 		elsewhere = make_prayer_request(self.stranger, "_Test Elsewhere")
 		unapproved = make_prayer_request(self.neighbour, "_Test Unapproved")
-		frappe.db.set_value("Prayer Request", unapproved.name, "approved_for_list", 0)
+		frappe.db.set_value("Cit Prayer Request", unapproved.name, "approved_for_list", 0)
 		ended = make_prayer_request(self.neighbour, "_Test Ended", end_date="2000-01-01 00:00:00")
 
 		frappe.set_user(self.member)
@@ -172,7 +182,7 @@ class TestPraying(CareCase):
 		self.assertEqual(row["prayer_count"], 1)
 
 	def test_praying_and_a_comment_tell_the_person_who_asked_not_the_login_that_saved_it(self):
-		asker = frappe.db.get_value("Person", {"user": self.neighbour})
+		asker = frappe.db.get_value("Cit Person", {"user": self.neighbour})
 		request = make_prayer_request(
 			"Administrator", "_Test Asked For", requestor=asker, church=self.church, approved_for_list=1
 		)
@@ -271,11 +281,11 @@ class TestRequestComments(CareCase):
 
 	def test_the_owner_comments_on_an_alms_request(self):
 		frappe.set_user(self.member)
-		person = frappe.db.get_value("Person", {"user": self.member}, "name")
+		person = frappe.db.get_value("Cit Person", {"user": self.member}, "name")
 		alms = frappe.get_doc(
 			{
-				"doctype": "Alms Request",
-				"recipient_type": "Person",
+				"doctype": "Cit Alms Request",
+				"recipient_type": "Cit Person",
 				"recipient": person,
 				"description": "Rent",
 				"amount": 50,
@@ -316,14 +326,14 @@ class TestCareAndAlms(CareCase):
 	@classmethod
 	def setUpClass(cls):
 		super().setUpClass()
-		cls.category = ensure("Care Request Type", {"type": "_Test Meals"})
+		cls.category = ensure("Cit Care Request Type", {"type": "_Test Meals"})
 
 	def make_care(self, user, **values):
 		frappe.set_user(user)
 		try:
 			return frappe.get_doc(
 				{
-					"doctype": "Care Request",
+					"doctype": "Cit Care Request",
 					"category": self.category,
 					"description": "Needs a hand",
 					**values,
@@ -337,8 +347,8 @@ class TestCareAndAlms(CareCase):
 		try:
 			return frappe.get_doc(
 				{
-					"doctype": "Alms Request",
-					"recipient_type": "Person",
+					"doctype": "Cit Alms Request",
+					"recipient_type": "Cit Person",
 					"recipient": recipient,
 					"description": "Rent",
 					"amount": 50,
@@ -362,21 +372,26 @@ class TestCareAndAlms(CareCase):
 		person = self.person_of(staff)
 		frappe.set_user(staff)
 		need = {"category": self.category, "description": "_Test staff need"}
-		help_for_me = {"recipient_type": "Person", "recipient": person, "description": "Rent", "amount": 5}
+		help_for_me = {
+			"recipient_type": "Cit Person",
+			"recipient": person,
+			"description": "Rent",
+			"amount": 5,
+		}
 
 		request = care.save_care_request(**need)["name"]
 		alms = care.save_alms_request(**help_for_me)["name"]
 		self.assertEqual(
-			frappe.db.get_value("Alms Request", alms, ["status", "requestor"]), ("Pending", person)
+			frappe.db.get_value("Cit Alms Request", alms, ["status", "requestor"]), ("Pending", person)
 		)
 
-		frappe.db.set_value("Care Request", request, "status", "In Progress")
-		frappe.db.set_value("Alms Request", alms, "status", "Approved")
+		frappe.db.set_value("Cit Care Request", request, "status", "In Progress")
+		frappe.db.set_value("Cit Alms Request", alms, "status", "Approved")
 		care.save_care_request(**need, name=request)
 		care.save_alms_request(**{**help_for_me, "amount": 6}, name=alms)
 
-		self.assertEqual(frappe.db.get_value("Care Request", request, "status"), "In Progress")
-		self.assertEqual(frappe.db.get_value("Alms Request", alms, ["status", "amount"]), ("Approved", 6))
+		self.assertEqual(frappe.db.get_value("Cit Care Request", request, "status"), "In Progress")
+		self.assertEqual(frappe.db.get_value("Cit Alms Request", alms, ["status", "amount"]), ("Approved", 6))
 
 	def test_the_care_form_lists_the_types_and_choices(self):
 		frappe.set_user(self.member)
@@ -399,12 +414,12 @@ class TestCareAndAlms(CareCase):
 		)
 
 	def test_alms_can_change_only_before_the_review(self):
-		person = frappe.db.get_value("Person", {"user": self.member}, "name")
+		person = frappe.db.get_value("Cit Person", {"user": self.member}, "name")
 		pending = self.make_alms(self.member, person)
 		reviewed = self.make_alms(self.member, person)
-		frappe.db.set_value("Alms Request", reviewed.name, "status", "Approved")
+		frappe.db.set_value("Cit Alms Request", reviewed.name, "status", "Approved")
 		other = self.make_alms(
-			self.neighbour, frappe.db.get_value("Person", {"user": self.neighbour}, "name")
+			self.neighbour, frappe.db.get_value("Cit Person", {"user": self.neighbour}, "name")
 		)
 
 		frappe.set_user(self.member)
@@ -417,7 +432,7 @@ class TestCareAndAlms(CareCase):
 		self.assertEqual(care.get_my_alms_requests()["me"]["name"], person)
 
 	def test_an_alms_decision_tells_the_owner(self):
-		person = frappe.db.get_value("Person", {"user": self.member}, "name")
+		person = frappe.db.get_value("Cit Person", {"user": self.member}, "name")
 		request = self.make_alms(self.member, person)
 
 		with patch(PUBLISH) as publish:
@@ -441,7 +456,7 @@ class TestCareAndAlms(CareCase):
 
 	def test_recipient_search_stays_in_the_members_church(self):
 		frappe.set_user(self.member)
-		found = care.search_recipients("prayer-request", "Person", "_Test Care")["items"]
+		found = care.search_recipients("prayer-request", "Cit Person", "_Test Care")["items"]
 		labels = [row["label"] for row in found]
 
 		self.assertIn("_Test Care _test_portal_care_b", labels)
@@ -449,7 +464,7 @@ class TestCareAndAlms(CareCase):
 
 	def test_recipient_search_names_only_the_doctypes_a_request_may_name(self):
 		frappe.set_user(self.member)
-		for doctype in ("User", "Counseling Case"):
+		for doctype in ("User", "Cit Counseling Case"):
 			with self.assertRaises(frappe.PermissionError):
 				care.search_recipients("alms-request", doctype, "admin")
 
@@ -459,8 +474,8 @@ class TestCareAndAlms(CareCase):
 
 		for page in ("prayer-request", "care-request", "household"):
 			with self.subTest(page=page), self.assertRaises(frappe.PermissionError):
-				care.search_recipients(page, "Person", "_Test Care")
-		self.assertTrue(care.search_recipients("alms-request", "Person", "_Test Care")["items"])
+				care.search_recipients(page, "Cit Person", "_Test Care")
+		self.assertTrue(care.search_recipients("alms-request", "Cit Person", "_Test Care")["items"])
 
 
 class TestSavingRequests(CareCase):
@@ -469,20 +484,20 @@ class TestSavingRequests(CareCase):
 	@classmethod
 	def setUpClass(cls):
 		super().setUpClass()
-		cls.prayer_type = ensure("Prayer Request Type", {"type": "Health"})
-		cls.category = ensure("Care Request Type", {"type": "_Test Meals"})
-		ensure("Prayer Request Status", {"status": "Answered"})
+		cls.prayer_type = ensure("Cit Prayer Request Type", {"type": "Health"})
+		cls.category = ensure("Cit Care Request Type", {"type": "_Test Meals"})
+		ensure("Cit Prayer Request Status", {"status": "Answered"})
 
 	def save_prayer(self, user, **values):
 		frappe.set_user(user)
 		values = {"title": "_Test Saved", "type": self.prayer_type, "visibility": "Whole Church", **values}
-		return frappe.get_doc("Prayer Request", care.save_prayer_request(**values)["name"])
+		return frappe.get_doc("Cit Prayer Request", care.save_prayer_request(**values)["name"])
 
 	def help_for(self, user, **values):
 		"""The fields of a benevolence request *user* sends for themselves."""
 		person = self.person_of(user)
 		return {
-			"recipient_type": "Person",
+			"recipient_type": "Cit Person",
 			"recipient": person,
 			"description": "Rent",
 			"amount": 50,
@@ -492,7 +507,7 @@ class TestSavingRequests(CareCase):
 	def test_a_prayer_request_names_the_member_and_keeps_the_chosen_recipient(self):
 		neighbour = self.person_of(self.neighbour)
 
-		request = self.save_prayer(self.member, recipient_type="Person", recipient=neighbour, urgent=1)
+		request = self.save_prayer(self.member, recipient_type="Cit Person", recipient=neighbour, urgent=1)
 
 		self.assertEqual(request.requestor, self.person_of(self.member))
 		self.assertEqual(request.recipient, neighbour)
@@ -515,7 +530,7 @@ class TestSavingRequests(CareCase):
 
 		self.assertEqual(
 			frappe.db.get_value(
-				"Prayer Request", saved["name"], ["status", "approved_for_list", "requestor"]
+				"Cit Prayer Request", saved["name"], ["status", "approved_for_list", "requestor"]
 			),
 			("Requested", 1, self.person_of(self.member)),
 		)
@@ -529,7 +544,7 @@ class TestSavingRequests(CareCase):
 			title="_Test Changed", type=self.prayer_type, visibility="Private", name=request.name
 		)
 		self.assertEqual(
-			frappe.db.get_value("Prayer Request", request.name, ["title", "visibility"]),
+			frappe.db.get_value("Cit Prayer Request", request.name, ["title", "visibility"]),
 			("_Test Changed", "Private"),
 		)
 
@@ -539,7 +554,7 @@ class TestSavingRequests(CareCase):
 			)
 		with self.assertRaises(frappe.PermissionError):
 			care.delete_prayer_request(theirs.name)
-		self.assertEqual(frappe.db.get_value("Prayer Request", theirs.name, "title"), "_Test Saved")
+		self.assertEqual(frappe.db.get_value("Cit Prayer Request", theirs.name, "title"), "_Test Saved")
 
 	def test_a_member_marks_only_their_own_prayer_request_answered(self):
 		request = self.save_prayer(self.member)
@@ -548,23 +563,25 @@ class TestSavingRequests(CareCase):
 		frappe.set_user(self.member)
 		care.set_prayer_request_answered(request.name, answered="true")
 		self.assertEqual(
-			frappe.db.get_value("Prayer Request", request.name, ["status", "answered_on"]),
+			frappe.db.get_value("Cit Prayer Request", request.name, ["status", "answered_on"]),
 			("Answered", getdate()),
 		)
 
 		care.set_prayer_request_answered(request.name, answered="false")
 		self.assertEqual(
-			frappe.db.get_value("Prayer Request", request.name, ["status", "answered_on"]),
+			frappe.db.get_value("Cit Prayer Request", request.name, ["status", "answered_on"]),
 			("Requested", None),
 		)
 
 		with self.assertRaises(frappe.PermissionError):
 			care.set_prayer_request_answered(theirs.name, answered="true")
-		self.assertEqual(frappe.db.get_value("Prayer Request", theirs.name, "status"), "Requested")
+		self.assertEqual(frappe.db.get_value("Cit Prayer Request", theirs.name, "status"), "Requested")
 
 	def test_a_recipient_from_another_church_is_refused(self):
 		with self.assertRaises(frappe.PermissionError):
-			self.save_prayer(self.member, recipient_type="Person", recipient=self.person_of(self.stranger))
+			self.save_prayer(
+				self.member, recipient_type="Cit Person", recipient=self.person_of(self.stranger)
+			)
 
 	def test_staff_who_ask_in_the_app_name_themselves_and_only_their_churchs_recipients(self):
 		staff = add_member("_test_portal_care_desk@example.com", self.church, "Church Staff")
@@ -573,12 +590,12 @@ class TestSavingRequests(CareCase):
 
 		self.assertEqual(request.requestor, self.person_of(staff))
 		with self.assertRaises(frappe.PermissionError):
-			self.save_prayer(staff, recipient_type="Person", recipient=self.person_of(self.stranger))
+			self.save_prayer(staff, recipient_type="Cit Person", recipient=self.person_of(self.stranger))
 
 	def test_a_member_deletes_their_prayer_request_until_someone_prays_for_it(self):
 		request = self.save_prayer(self.member)
 		care.delete_prayer_request(request.name)
-		self.assertFalse(frappe.db.exists("Prayer Request", request.name))
+		self.assertFalse(frappe.db.exists("Cit Prayer Request", request.name))
 
 		prayed = self.save_prayer(self.member)
 		frappe.set_user(self.neighbour)
@@ -593,16 +610,16 @@ class TestSavingRequests(CareCase):
 		name = care.save_care_request(category=self.category, description="_Test meals", urgency="High")[
 			"name"
 		]
-		request = frappe.get_doc("Care Request", name)
+		request = frappe.get_doc("Cit Care Request", name)
 		self.assertEqual(
 			(request.person, request.status, request.urgency),
 			(self.person_of(self.member), "Requested", "High"),
 		)
 
-		frappe.db.set_value("Care Request", name, "status", "In Progress")
+		frappe.db.set_value("Cit Care Request", name, "status", "In Progress")
 		care.save_care_request(category=self.category, description="_Test meals for two", name=name)
 		self.assertEqual(
-			frappe.db.get_value("Care Request", name, ["description", "status"]),
+			frappe.db.get_value("Cit Care Request", name, ["description", "status"]),
 			("_Test meals for two", "In Progress"),
 		)
 
@@ -619,20 +636,20 @@ class TestSavingRequests(CareCase):
 		pending = care.save_alms_request(**self.help_for(self.member))["name"]
 		reviewed = care.save_alms_request(**self.help_for(self.member, description="Food"))["name"]
 		self.assertEqual(
-			frappe.db.get_value("Alms Request", pending, ["requestor", "status"]),
+			frappe.db.get_value("Cit Alms Request", pending, ["requestor", "status"]),
 			(self.person_of(self.member), "Pending"),
 		)
 
-		frappe.db.set_value("Alms Request", reviewed, "status", "Approved")
+		frappe.db.set_value("Cit Alms Request", reviewed, "status", "Approved")
 		with self.assertRaises(frappe.PermissionError):
 			care.save_alms_request(**self.help_for(self.member, amount=500), name=reviewed)
 		with self.assertRaises(frappe.PermissionError):
 			care.delete_alms_request(reviewed)
 
 		care.save_alms_request(**self.help_for(self.member, amount=60), name=pending)
-		self.assertEqual(frappe.db.get_value("Alms Request", pending, "amount"), 60)
+		self.assertEqual(frappe.db.get_value("Cit Alms Request", pending, "amount"), 60)
 		care.delete_alms_request(pending)
-		self.assertFalse(frappe.db.exists("Alms Request", pending))
+		self.assertFalse(frappe.db.exists("Cit Alms Request", pending))
 
 	def test_a_member_cannot_change_or_delete_another_members_benevolence_request(self):
 		frappe.set_user(self.neighbour)

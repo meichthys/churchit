@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:type",
+ "creation": "2025-08-31 23:41:14.325452",
+ "description": "The kinds of church gathering: for example Sunday service, community event or private event.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-ministries",
+ "engine": "InnoDB",
+ "field_order": [
+  "type",
+  "template_event",
+  "allow_self_check_in",
+  "section_break_pepr",
+  "description"
+ ],
+ "fields": [
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Type of Event",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "Select an existing event here to use it as a template for creating future events of the same type.",
+   "fieldname": "template_event",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "in_list_view": 1,
+   "label": "Template Event",
+   "options": "Cit Event",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "description": "Members may check themselves in to Events of this type at a self check-in kiosk or with a pre check-in code.",
+   "fieldname": "allow_self_check_in",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Allow Self Check-In",
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "section_break_pepr",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Cit Event",
+   "link_fieldname": "type"
+  }
+ ],
+ "modified": "2026-11-15 05:42:25.572430",
+ "modified_by": "Administrator",
+ "module": "Cit Ministries",
+ "name": "Cit Event Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Staff",
+   "select": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "type",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "type"
+}

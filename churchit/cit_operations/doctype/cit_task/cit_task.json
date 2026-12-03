@@ -1,0 +1,279 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "TASK-.####",
+ "creation": "2025-12-15 00:41:21.858015",
+ "description": "Things that need to get done (Like a checklist or ToDo list)",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-operations",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_fgnk",
+  "title",
+  "church",
+  "status",
+  "priority",
+  "due_date",
+  "column_break_yrnx",
+  "task_type",
+  "parent_task",
+  "is_group",
+  "section_break_work_order",
+  "requester",
+  "column_break_work_order",
+  "asset",
+  "room",
+  "section_break_ysry",
+  "notes",
+  "section_break_kwag",
+  "task_items",
+  "hidden_fields_section",
+  "old_parent",
+  "lft",
+  "rgt"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_fgnk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "lft",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Left",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "rgt",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Right",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "default": "0",
+   "description": "Tick to let other tasks name this one as their Parent Task.",
+   "fieldname": "is_group",
+   "fieldtype": "Check",
+   "label": "Is Group"
+  },
+  {
+   "fieldname": "old_parent",
+   "fieldtype": "Link",
+   "label": "Old Parent",
+   "options": "Cit Task"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1,
+   "width": "220px"
+  },
+  {
+   "depends_on": "eval:!(frappe.boot.churchit && frappe.boot.churchit.single_church)",
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "in_standard_filter": 0,
+   "label": "Church",
+   "options": "Cit Church"
+  },
+  {
+   "default": "Task",
+   "fieldname": "task_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Type",
+   "options": "Task\nWork Order"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "due_date",
+   "fieldtype": "Datetime",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Due Date"
+  },
+  {
+   "default": "Medium",
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Priority",
+   "options": "Low\nMedium\nHigh\nUrgent"
+  },
+  {
+   "fieldname": "column_break_yrnx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ysry",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "notes",
+   "fieldtype": "Text Editor",
+   "label": "Notes",
+   "max_height": "20rem"
+  },
+  {
+   "fieldname": "hidden_fields_section",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Hidden Fields"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "description": "If this task is a sub-task, select the parent task here.",
+   "fieldname": "parent_task",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Parent Task",
+   "options": "Cit Task"
+  },
+  {
+   "depends_on": "eval:doc.task_type=='Work Order'",
+   "fieldname": "section_break_work_order",
+   "fieldtype": "Section Break",
+   "label": "Work Order"
+  },
+  {
+   "fieldname": "requester",
+   "fieldtype": "Link",
+   "label": "Requested By",
+   "options": "Cit Person"
+  },
+  {
+   "fieldname": "column_break_work_order",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "asset",
+   "fieldtype": "Link",
+   "label": "Asset",
+   "options": "Cit Asset"
+  },
+  {
+   "fieldname": "room",
+   "fieldtype": "Link",
+   "label": "Room",
+   "options": "Cit Room"
+  },
+  {
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:(doc.task_items || []).length",
+   "fieldname": "section_break_kwag",
+   "fieldtype": "Section Break",
+   "label": "Linked Records"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "description": "Records this task is about, such as a Person or an Event. Tick Done as each one is finished.",
+   "fieldname": "task_items",
+   "fieldtype": "Table",
+   "label": "Task Items",
+   "options": "Cit Task Item"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Status",
+   "options": "Open\nAssigned\nIn Progress\nCompleted",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_tree": 1,
+ "links": [],
+ "modified": "2026-11-14 18:01:02.000000",
+ "modified_by": "Administrator",
+ "module": "Cit Operations",
+ "name": "Cit Task",
+ "naming_rule": "Expression",
+ "nsm_parent_field": "parent_task",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Staff",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "status, due_date",
+ "show_preview_popup": 1,
+ "show_title_field_in_link": 1,
+ "sort_field": "due_date",
+ "sort_order": "ASC",
+ "states": [
+  {
+   "color": "Orange",
+   "title": "Open"
+  },
+  {
+   "color": "Purple",
+   "title": "Assigned"
+  },
+  {
+   "color": "Blue",
+   "title": "In Progress"
+  },
+  {
+   "color": "Green",
+   "title": "Completed"
+  }
+ ],
+ "title_field": "title",
+ "track_changes": 1
+}

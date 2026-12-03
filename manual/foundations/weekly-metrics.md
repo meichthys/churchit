@@ -20,9 +20,9 @@ The elders want to know whether Easter brought lasting growth. They open Weekly 
 
 - You cannot add or change a record by hand. A Church Manager can delete one.
 
-**What the numbers count.** Attendance adds the attendance of each function that starts in the week. A function shared with all churches counts once, for the church that shared it. Giving adds every submitted collection of the week, the same total as the Weekly Giving chart, with sign-up and form payments. Givers counts each person who gave money in the week once.
+**What the numbers count.** Attendance adds the attendance of each event that starts in the week. An event shared with all churches counts once, for the church that shared it. Giving adds every submitted collection of the week, the same total as the Weekly Giving chart, with sign-up and form payments. Givers counts each person who gave money in the week once.
 
-Only Church Finance, Church Manager and System Manager users see the giving numbers. The **Summary** workspace shows the Attendance by Week chart, the Giving by Week chart (for finance users and managers) and the **Weekly Attendance** card, which adds the attendance of this week's functions so far.
+Only Church Finance, Church Manager and System Manager users see the giving numbers. The **Summary** workspace shows the Attendance by Week chart, the Giving by Week chart (for finance users and managers) and the **Weekly Attendance** card, which adds the attendance of this week's events so far.
 
 **Fill the past year.** On a new site, Church Managers can click **Fill the Last 52 Weeks** on the Weekly Metrics list. It fills the attendance, first-time visitors and giving of the past weeks in the background: refresh the list in a few minutes.
 

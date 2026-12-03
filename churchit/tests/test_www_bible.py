@@ -74,11 +74,11 @@ class TestBiblePage(FrappeTestCase):
 		self.assertNotIn(self.imported, [translation.name for translation in context.translations])
 
 	def test_a_translation_that_failed_to_download_is_not_offered(self):
-		original = frappe.db.get_value("Bible Translation", self.free, "status")
-		frappe.db.set_value("Bible Translation", self.free, "status", "Failed")
-		self.addCleanup(frappe.db.set_value, "Bible Translation", self.free, "status", original)
+		original = frappe.db.get_value("Cit Bible Translation", self.free, "status")
+		frappe.db.set_value("Cit Bible Translation", self.free, "status", "Failed")
+		self.addCleanup(frappe.db.set_value, "Cit Bible Translation", self.free, "status", original)
 		other = make_translation(self, "_TBG", TEXT, free=True)
-		self.addCleanup(frappe.db.set_value, "Bible Translation", other, "status", "Ready")
+		self.addCleanup(frappe.db.set_value, "Cit Bible Translation", other, "status", "Ready")
 
 		context = self.context(translation=self.free)
 
@@ -103,7 +103,7 @@ class TestBiblePage(FrappeTestCase):
 
 	def test_the_fallback_never_starts_a_download(self):
 		waiting = make_translation(self, "_TBN", TEXT, free=True)
-		frappe.db.set_value("Bible Translation", waiting, "status", "No Text")
+		frappe.db.set_value("Cit Bible Translation", waiting, "status", "No Text")
 
 		with patch.object(bible, "get_books", side_effect=frappe.PermissionError) as get_books:
 			context = self.context(translation=self.free)

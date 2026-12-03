@@ -5,8 +5,8 @@ import frappe
 from frappe.exceptions import PermissionError
 from frappe.tests.utils import FrappeTestCase
 
-from churchit.church_foundations.church_access import set_user_church
 from churchit.church_scope import default_church
+from churchit.cit_foundations.church_access import set_user_church
 from churchit.tests.helpers import (
 	ensure_root_church,
 	ensure_user,
@@ -22,7 +22,7 @@ NOT_PUBLIC = "<p>This slide is not public</p>"
 def make_song(title, slides, **values):
 	return frappe.get_doc(
 		{
-			"doctype": "Song",
+			"doctype": "Cit Song",
 			"title": title,
 			"slides": [{"content": f"<p>{text}</p>"} for text in slides],
 			**values,
@@ -33,10 +33,10 @@ def make_song(title, slides, **values):
 def make_sermon(title, songs, church, **values):
 	sermon = frappe.get_doc(
 		{
-			"doctype": "Sermon",
+			"doctype": "Cit Sermon",
 			"title": title,
 			"publish": 1,
-			"slides": [{"slide_type": "Song", "slide": song} for song in songs],
+			"slides": [{"slide_type": "Cit Song", "slide": song} for song in songs],
 			**values,
 		}
 	).insert(ignore_permissions=True)
@@ -56,7 +56,7 @@ class TestSermonPresentationSongs(FrappeTestCase):
 	def setUpClass(cls):
 		super().setUpClass()
 		cls.root = ensure_root_church()
-		frappe.db.set_value("Church", cls.root, "ccli_license_number", "_A5ROOT")
+		frappe.db.set_value("Cit Church", cls.root, "ccli_license_number", "_A5ROOT")
 		cls.staff = ensure_user("_test_a5_staff@example.com", "_Test A5 Staff", roles=("Church Staff",))
 		cls.nobody = ensure_user("_test_a5_nobody@example.com", "_Test A5 Nobody", roles=())
 		cls.licensed = make_song(
@@ -116,9 +116,7 @@ class TestSermonPresentationSongs(FrappeTestCase):
 		self.assertNotIn("_a5_secret", str(slides))
 
 	def test_a_single_church_site_shows_the_root_churchs_license(self):
-		self.addCleanup(
-			set_multi_church, frappe.db.get_single_value("Church Features", "enable_multi_church")
-		)
+		self.addCleanup(set_multi_church, frappe.db.get_single_value("Cit Features", "enable_multi_church"))
 		force_single_church()
 		sermon = make_sermon("_Test A5 Single Church Sermon", [self.licensed.name], None)
 		frappe.set_user(self.staff)
@@ -139,7 +137,7 @@ class TestSermonPresentationSongs(FrappeTestCase):
 		self.assertEqual(context.sermon_title, "_Test A5 Licensed Song")
 		self.assertEqual(len(context.slides), 4)
 		self.assertIn(
-			f"CCLI License # {frappe.db.get_value('Church', default_church(), 'ccli_license_number')}",
+			f"CCLI License # {frappe.db.get_value('Cit Church', default_church(), 'ccli_license_number')}",
 			context.slides[-1]["content"],
 		)
 
@@ -158,8 +156,8 @@ class TestSongLicenseOfEachChurch(FrappeTestCase):
 		super().setUpClass()
 		_root, cls.branch_a, branch_b = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
-		frappe.db.set_value("Church", cls.branch_a, "ccli_license_number", "_A5LICENSEA")
-		frappe.db.set_value("Church", branch_b, "ccli_license_number", "_A5LICENSEB")
+		frappe.db.set_value("Cit Church", cls.branch_a, "ccli_license_number", "_A5LICENSEA")
+		frappe.db.set_value("Cit Church", branch_b, "ccli_license_number", "_A5LICENSEB")
 		cls.manager_b = ensure_user(
 			"_test_a5_manager_b@example.com", "_Test A5 Manager", roles=("Church Manager",)
 		)

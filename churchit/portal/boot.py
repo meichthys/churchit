@@ -13,12 +13,12 @@ from frappe.translate import get_all_translations
 from frappe.utils import get_fullname
 from frappe.utils.jinja_globals import is_rtl
 
-from churchit.church_communications.push import get_public_key
-from churchit.church_finances.doctype.giving_settings.giving_settings import get_currency
-from churchit.church_ministries.pre_check_in import get_functions
 from churchit.church_scope import is_feature_enabled, root_church, session_church, session_person
-from churchit.church_website.pages import is_page_off, is_public_website_on
-from churchit.church_website.palette import get_accent
+from churchit.cit_communications.push import get_public_key
+from churchit.cit_finances.doctype.cit_giving_settings.cit_giving_settings import get_currency
+from churchit.cit_ministries.pre_check_in import get_events
+from churchit.cit_website.pages import is_page_off, is_public_website_on
+from churchit.cit_website.palette import get_accent
 from churchit.portal.nav import get_menu
 
 
@@ -80,7 +80,7 @@ def get_church_summary() -> dict | None:
 	name = session_church() or root_church()
 	if not name:
 		return None
-	church = frappe.get_cached_doc("Church", name)
+	church = frappe.get_cached_doc("Cit Church", name)
 	return {
 		"name": church.name,
 		"title": church.church_name,
@@ -91,22 +91,22 @@ def get_church_summary() -> dict | None:
 
 def get_household_title(person: str | None) -> str | None:
 	""" "The Wilson Family" for a member in a Family, as the household page names it."""
-	family = person and frappe.db.get_value("Person", person, "family")
+	family = person and frappe.db.get_value("Cit Person", person, "family")
 	if not family:
 		return None
-	family_name = frappe.db.get_value("Family", family, "family_name") or ""
+	family_name = frappe.db.get_value("Cit Family", family, "family_name") or ""
 	return _("The {0} Family").format(family_name.rpartition(" - ")[0] or family_name)
 
 
 def get_check_in(person: str | None, hidden: set[str]) -> dict:
 	"""Whether the app offers check-in to this member (their church uses self check-in), and whether
-	a Function is open for it now. The first is a steady rule, so the app's tabs do not change by the day."""
+	an Event is open for it now. The first is a steady rule, so the app's tabs do not change by the day."""
 	enabled = bool(
 		person
 		and not is_page_off("household", hidden)
-		and frappe.db.exists("Function Type", {"allow_self_check_in": 1})
+		and frappe.db.exists("Cit Event Type", {"allow_self_check_in": 1})
 	)
-	return {"enabled": enabled, "open": enabled and bool(get_functions())}
+	return {"enabled": enabled, "open": enabled and bool(get_events())}
 
 
 def get_website_home() -> str | None:

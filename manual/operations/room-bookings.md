@@ -67,7 +67,7 @@ The sanctuary floor is refinished in the first week of March. The facilities man
 
 ## Book equipment
 
-To book a [Church Asset](assets.md), such as a projector or the church van, first tick **Bookable** on the asset. Then choose it in **Equipment** on a Room Booking. Leave **Room** empty to book only equipment. A booking of equipment only is approved at once and belongs to your church.
+To book a [Asset](assets.md), such as a projector or the church van, first tick **Bookable** on the asset. Then choose it in **Equipment** on a Room Booking. Leave **Room** empty to book only equipment. A booking of equipment only is approved at once and belongs to your church.
 
 Equipment can be in only one booking at a time, and a Conflict booking holds its equipment too. If another booking has the equipment at that time, Churchit refuses the booking and names the other one.
 
@@ -87,15 +87,15 @@ The Assets on Loan report shows all equipment that is out and not returned. The 
 Deacon Smith borrows the projector for a weekend retreat. The office books the projector from Friday to Monday with no room and clicks Check Out when he picks it up. On Tuesday the projector is still not back, so it is at the top of Assets on Loan. When he returns it, the office clicks Check In.
 :::
 
-## Rooms for a Function
+## Rooms for an Event
 
-To book rooms for a [Function](../ministries/functions.md), open the Function and click **Actions**, then **Book a Room**. Choose one or more rooms and any equipment, check the Requester and the times, and click **Book**. Each room gets its own booking, and the equipment goes with the first booking that saves.
+To book rooms for an [Event](../ministries/events.md), open the Event and click **Actions**, then **Book a Room**. Choose one or more rooms and any equipment, check the Requester and the times, and click **Book**. Each room gets its own booking, and the equipment goes with the first booking that saves.
 
-- When a Function is deleted, its bookings are deleted too.
+- When an Event is deleted, its bookings are deleted too.
 
-- A recurring Function copies the Requested and Approved bookings of its first Function to each new one. A copy that clashes becomes a Conflict. A copy that cannot be saved, for example in a blocked time, is skipped, and a comment on the new Function says so.
+- A recurring Event copies the Requested and Approved bookings of its first Event to each new one. A copy that clashes becomes a Conflict. A copy that cannot be saved, for example in a blocked time, is skipped, and a comment on the new Event says so.
 
-- The public church calendar shows the rooms of a Function's approved bookings.
+- The public church calendar shows the rooms of an Event's approved bookings.
 
 ## Room requests from members
 

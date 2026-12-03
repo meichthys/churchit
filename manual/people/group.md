@@ -22,7 +22,7 @@ The Tuesday Night Bible Study is a public small group of up to 12 people, led by
 4. On the **Joining** tab, choose who can see and join the group (see below).
 5. Save.
 
-To give the group a regular meeting time, click **Actions**, then **Set Up Meetings** (see [Group meetings](../ministries/recurring-functions.md#group-meetings) in the Ministries manual). **Meets** then shows when and where the group meets, such as Weekly on Tuesday at 7:00 PM. The Connections tab shows the group's ministry, meetings, join requests and files. To email the group, use **Email Group** or **Email Selected** under the Members table, or **Actions**, then **Send Church Email**.
+To give the group a regular meeting time, click **Actions**, then **Set Up Meetings** (see [Group meetings](../ministries/recurring-events.md#group-meetings) in the Ministries manual). **Meets** then shows when and where the group meets, such as Weekly on Tuesday at 7:00 PM. The Connections tab shows the group's ministry, meetings, join requests and files. To email the group, use **Email Group** or **Email Selected** under the Members table, or **Actions**, then **Send Church Email**.
 
 ## Group types and roles
 

@@ -6,7 +6,7 @@ from urllib.parse import urlencode
 import frappe
 from frappe import _
 
-from churchit.church_communications.doctype.bulletin.sections import BulletinSections
+from churchit.cit_communications.doctype.cit_bulletin.sections import BulletinSections
 
 no_cache = 1
 
@@ -29,9 +29,9 @@ def get_context(context):
 
 def get_digital_bulletin(name):
 	"""The bulletin *name* to read in the browser, when the member may read it."""
-	if not frappe.db.exists("Bulletin", name):
+	if not frappe.db.exists("Cit Bulletin", name):
 		raise frappe.PageDoesNotExistError
-	doc: BulletinSections = frappe.get_doc("Bulletin", name)
+	doc: BulletinSections = frappe.get_doc("Cit Bulletin", name)
 	if not frappe.has_website_permission(doc):
 		raise frappe.PageDoesNotExistError
 	return doc

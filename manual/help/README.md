@@ -1,6 +1,6 @@
 ---
 title: Getting Started
-workspace: churchit/church_help/workspace/help/help.json
+workspace: churchit/cit_help/workspace/help/help.json
 ---
 *"If any of you lacks wisdom, you should ask God, who gives generously to all without finding fault, and it will be given to you."* (James 1:5)
 

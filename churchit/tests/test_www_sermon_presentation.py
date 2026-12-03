@@ -9,7 +9,7 @@ from frappe.tests.utils import FrappeTestCase
 from frappe.utils import set_request
 from frappe.website.serve import get_response
 
-from churchit.church_website.published_fields import published_field_map
+from churchit.cit_website.published_fields import published_field_map
 from churchit.tests.helpers import ensure_user, make_person, make_translation
 from churchit.www.sermon_presentation import (
 	_build_content_from_selected_fields,
@@ -80,7 +80,7 @@ class TestSermonPresentationPage(FrappeTestCase):
 	def setUpClass(cls):
 		super().setUpClass()
 		cls.preacher = make_person("_Test Preaching", "Pastor")
-		cls.song = frappe.get_doc({"doctype": "Song", "title": "_Test Hymn", "ccli": "12345"}).insert(
+		cls.song = frappe.get_doc({"doctype": "Cit Song", "title": "_Test Hymn", "ccli": "12345"}).insert(
 			ignore_permissions=True
 		)
 
@@ -93,12 +93,12 @@ class TestSermonPresentationPage(FrappeTestCase):
 
 	def _sermon(self, title, **values):
 		sermon = frappe.get_doc(
-			{"doctype": "Sermon", "title": title, "prepared_by": self.preacher.name, **values}
+			{"doctype": "Cit Sermon", "title": title, "prepared_by": self.preacher.name, **values}
 		)
 		sermon.append(
 			"slides",
 			{
-				"slide_type": "Song",
+				"slide_type": "Cit Song",
 				"slide": self.song.name,
 				"display_fields": json.dumps(
 					[{"fieldname": "title", "is_title": 1}, {"fieldname": "ccli", "show_label": 1}]
@@ -106,7 +106,7 @@ class TestSermonPresentationPage(FrappeTestCase):
 				"notes": "Sing softly",
 			},
 		)
-		sermon.append("slides", {"slide_type": "Song", "slide": "SONG-DOES-NOT-EXIST"})
+		sermon.append("slides", {"slide_type": "Cit Song", "slide": "SONG-DOES-NOT-EXIST"})
 		# A slide whose record was deleted after the sermon was planned.
 		sermon.flags.ignore_links = True
 		return sermon.insert(ignore_permissions=True)
@@ -168,10 +168,15 @@ class TestSermonPresentationPage(FrappeTestCase):
 	def test_guest_sees_no_person_slide(self):
 		person = make_person("_Test Slide", "Member")
 		belief = frappe.get_doc(
-			{"doctype": "Belief", "title": "_Test Grace", "belief_statement": "Saved by grace", "publish": 1}
+			{
+				"doctype": "Cit Belief",
+				"title": "_Test Grace",
+				"belief_statement": "Saved by grace",
+				"publish": 1,
+			}
 		).insert(ignore_permissions=True)
 		missionary = frappe.get_doc(
-			{"doctype": "Missionary", "title": "_Test Sent One", "publish": 1, "support_amount": 4321}
+			{"doctype": "Cit Missionary", "title": "_Test Sent One", "publish": 1, "support_amount": 4321}
 		).insert(ignore_permissions=True)
 		every_field = json.dumps(
 			[
@@ -181,14 +186,14 @@ class TestSermonPresentationPage(FrappeTestCase):
 		)
 		sermon = frappe.get_doc(
 			{
-				"doctype": "Sermon",
+				"doctype": "Cit Sermon",
 				"title": "_Test Slides Sermon",
 				"publish": 1,
 				"slides": [
-					{"slide_type": "Person", "slide": person.name, "display_fields": every_field},
-					{"slide_type": "Belief", "slide": belief.name, "display_fields": every_field},
-					{"slide_type": "Missionary", "slide": missionary.name, "display_fields": every_field},
-					{"slide_type": "Missionary", "slide": missionary.name},
+					{"slide_type": "Cit Person", "slide": person.name, "display_fields": every_field},
+					{"slide_type": "Cit Belief", "slide": belief.name, "display_fields": every_field},
+					{"slide_type": "Cit Missionary", "slide": missionary.name, "display_fields": every_field},
+					{"slide_type": "Cit Missionary", "slide": missionary.name},
 				],
 			}
 		).insert(ignore_permissions=True)
@@ -214,7 +219,7 @@ class TestSermonPresentationPage(FrappeTestCase):
 		imported = make_translation(self, "_TSQ", [("PSA", 23, 1, "The LORD is my shepherd.")])
 		sermon = frappe.get_doc(
 			{
-				"doctype": "Sermon",
+				"doctype": "Cit Sermon",
 				"title": "_Test Scripture Sermon",
 				"publish": 1,
 				"slides": [
@@ -234,17 +239,19 @@ class TestSermonPresentationPage(FrappeTestCase):
 	def test_a_slide_shows_no_field_the_viewer_cannot_read(self):
 		person = make_person("_Test Private", "Slide")
 		frappe.db.set_value(
-			"Person", person.name, {"medical_notes": "_SECRET MEDICAL", "team_calendar_key": "_SECRETKEY"}
+			"Cit Person", person.name, {"medical_notes": "_SECRET MEDICAL", "team_calendar_key": "_SECRETKEY"}
 		)
 		private_fields = json.dumps(
 			[{"fieldname": f} for f in ("first_name", "medical_notes", "team_calendar_key")]
 		)
 		sermon = frappe.get_doc(
 			{
-				"doctype": "Sermon",
+				"doctype": "Cit Sermon",
 				"title": "_Test Private Fields Sermon",
 				"publish": 1,
-				"slides": [{"slide_type": "Person", "slide": person.name, "display_fields": private_fields}],
+				"slides": [
+					{"slide_type": "Cit Person", "slide": person.name, "display_fields": private_fields}
+				],
 			}
 		).insert(ignore_permissions=True)
 
@@ -264,7 +271,7 @@ class TestSermonPresentationPage(FrappeTestCase):
 		def routes(doctype, fieldname):
 			return {source["route"] for source in published.get(doctype, {}).get(fieldname, [])}
 
-		self.assertIn("sermon-presentation", routes("Missionary", "title"))
-		self.assertIn("sermon-presentation", routes("Belief", "belief_statement"))
-		self.assertNotIn("sermon-presentation", routes("Missionary", "support_amount"))
-		self.assertNotIn("sermon-presentation", routes("Missionary", "notes"))
+		self.assertIn("sermon-presentation", routes("Cit Missionary", "title"))
+		self.assertIn("sermon-presentation", routes("Cit Belief", "belief_statement"))
+		self.assertNotIn("sermon-presentation", routes("Cit Missionary", "support_amount"))
+		self.assertNotIn("sermon-presentation", routes("Cit Missionary", "notes"))

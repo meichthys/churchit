@@ -26,7 +26,7 @@ Staff and volunteers who work in the desk need a user with a **Role Profile** th
 | **Church Office** | Also adds and changes people, families, groups and member transfers (the Church People Editor role). |
 | **Church Care Team** | Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role). |
 | **Church Treasurer** | Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role). |
-| **Church Check-In Volunteer** | Uses the [Check-In Station](../ministries/function-check-ins.md) only. |
+| **Church Check-In Volunteer** | Uses the [Check-In Station](../ministries/event-check-ins.md) only. |
 | **Church Follow-up Team** | Works on follow-up cards only. |
 | **Church Branch Manager** | Everything in one branch church, but not the website and the shared reports and dashboards. |
 | **Church Manager** | Everything, including settings. |

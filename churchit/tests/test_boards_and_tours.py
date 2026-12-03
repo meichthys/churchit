@@ -18,7 +18,7 @@ import frappe
 from frappe.desk.doctype.kanban_board.kanban_board import get_kanban_board_data
 from frappe.tests.utils import FrappeTestCase
 
-from churchit.church_foundations.church_access import set_user_church
+from churchit.cit_foundations.church_access import set_user_church
 from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, make_person, make_two_churches
 from churchit.tests.test_desk_ui_hygiene import (
 	APP_DIR,
@@ -159,14 +159,14 @@ class TestCareBoard(RollbackEachTest):
 	@classmethod
 	def setUpClass(cls):
 		super().setUpClass()
-		cls.category = ensure("Care Request Type", {"type": "_Test Board Need"})
+		cls.category = ensure("Cit Care Request Type", {"type": "_Test Board Need"})
 		cls.manager = ensure_user("_test_board_manager@example.com", "Board Manager", ["Church Manager"])
 		cls.check_in = ensure_user("_test_board_check_in@example.com", "Board Check In", ["Church Check-In"])
 
 	def make_request(self, person, status="Requested", **values):
 		return frappe.get_doc(
 			{
-				"doctype": "Care Request",
+				"doctype": "Cit Care Request",
 				"person": person.name,
 				"category": self.category,
 				"description": "_Test board need",
@@ -181,7 +181,7 @@ class TestCareBoard(RollbackEachTest):
 		working = self.make_request(person, "In Progress")
 		finished = [self.make_request(person, "Resolved").name, self.make_request(person, "Closed").name]
 
-		columns = load_board(self.manager, "Care Requests", "Care Request")
+		columns = load_board(self.manager, "Care Requests", "Cit Care Request")
 
 		self.assertEqual(list(columns), ["Requested", "Triaged", "In Progress", "Resolved"])
 		self.assertIn(requested.name, columns["Requested"])
@@ -192,7 +192,7 @@ class TestCareBoard(RollbackEachTest):
 		self.make_request(make_person("_Test Board", "Hidden"))
 
 		with self.assertRaises(frappe.PermissionError):
-			load_board(self.check_in, "Care Requests", "Care Request")
+			load_board(self.check_in, "Care Requests", "Cit Care Request")
 
 	def test_a_branch_user_sees_only_the_cards_of_their_church(self):
 		_root, branch_a, branch_b = make_two_churches()
@@ -201,7 +201,7 @@ class TestCareBoard(RollbackEachTest):
 		mine = self.make_request(make_person("_Test Board", "Mine", church=branch_a), church=branch_a)
 		theirs = self.make_request(make_person("_Test Board", "Theirs", church=branch_b), church=branch_b)
 
-		cards = list(chain.from_iterable(load_board(manager_a, "Care Requests", "Care Request").values()))
+		cards = list(chain.from_iterable(load_board(manager_a, "Care Requests", "Cit Care Request").values()))
 
 		self.assertIn(mine.name, cards)
 		self.assertNotIn(theirs.name, cards)

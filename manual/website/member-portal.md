@@ -11,7 +11,7 @@ A visitor who is not signed in goes to the login page. It tells them to ask the 
 
 On a computer, the menu is a column on the left. On a phone, five tabs sit at the bottom: **This week**, **Check-in** (or **Sign-Ups** when your church does not use self check-in), **Groups**, **Prayer** and **More**, which opens everything else.
 
-The menu is the **Menu** table in **Portal Settings** (in the Setup folder of the Web Site sidebar). The **Role** on each row decides who sees it. To add, remove or rename a page in the menu, change that table. A row for a page outside the app, such as a members-only page, opens that page. A page that is turned off in Church Features leaves the menu.
+The menu is the **Menu** table in **Portal Settings** (in the Setup folder of the Web Site sidebar). The **Role** on each row decides who sees it. To add, remove or rename a page in the menu, change that table. A row for a page outside the app, such as a members-only page, opens that page. A page that is turned off in Churchit Features leaves the menu.
 
 ## What members can do
 
@@ -25,7 +25,7 @@ The menu is the **Menu** table in **Portal Settings** (in the Setup folder of th
 
 - **Preferences**: how the member gets each kind of message, notifications on the device, the install button and light or dark mode.
 
-- **Sign-Ups**: **Upcoming** lists the member's places at functions with their status (Confirmed, Pending, Waitlisted or Cancelled). **Open** lists the functions that take sign-ups now. **Attended** is the attendance history. A function with questions or choices opens the church's sign-up page, [/register](../ministries/function-sign-ups.md). While sign-ups are open, a member can change or cancel a sign-up, and a freed place goes to the next person on the waitlist.
+- **Sign-Ups**: **Upcoming** lists the member's places at events with their status (Confirmed, Pending, Waitlisted or Cancelled). **Open** lists the events that take sign-ups now. **Attended** is the attendance history. An event with questions or choices opens the church's sign-up page, [/register](../ministries/event-sign-ups.md). While sign-ups are open, a member can change or cancel a sign-up, and a freed place goes to the next person on the waitlist.
 
 - **Serving**: where the member is asked to serve. A member can ask someone else on the team to take their place, add the dates they cannot serve, and set how often they serve (see the [Ministries manual](../ministries/README.md)).
 

@@ -31,7 +31,7 @@ class TestPick(FrappeTestCase):
 	"""Reading contact values off an in-memory document."""
 
 	def _person(self, emails=(), phones=(), addresses=()):
-		person = frappe.new_doc("Person")
+		person = frappe.new_doc("Cit Person")
 		for email, is_primary in emails:
 			person.append("emails", {"email_address": email, "is_primary": is_primary})
 		for phone, is_primary in phones:
@@ -81,26 +81,26 @@ class TestContactLookups(RollbackEachTest):
 		self.emailless = make_person("_Test Lookup", "Emailless")
 
 	def test_single_record_lookups(self):
-		self.assertEqual(get_primary_email("Person", self.person.name), "home@example.com")
-		self.assertEqual(get_primary_phone("Person", self.person.name), "555-0100")
-		self.assertEqual(get_primary_address("Person", self.person.name), self.home)
-		self.assertEqual(get_mailing_address("Person", self.person.name), self.box)
-		self.assertIsNone(get_primary_email("Person", self.emailless.name))
-		self.assertIsNone(get_primary_email("Person", None))
+		self.assertEqual(get_primary_email("Cit Person", self.person.name), "home@example.com")
+		self.assertEqual(get_primary_phone("Cit Person", self.person.name), "555-0100")
+		self.assertEqual(get_primary_address("Cit Person", self.person.name), self.home)
+		self.assertEqual(get_mailing_address("Cit Person", self.person.name), self.box)
+		self.assertIsNone(get_primary_email("Cit Person", self.emailless.name))
+		self.assertIsNone(get_primary_email("Cit Person", None))
 
 	def test_mailing_lookup_falls_back_to_primary(self):
 		person = make_person("_Test Lookup", "Home Only")
 		person.append("addresses", {"address": self.home})
 		person.save(ignore_permissions=True)
-		self.assertEqual(get_mailing_address("Person", person.name), self.home)
+		self.assertEqual(get_mailing_address("Cit Person", person.name), self.home)
 
 	def test_bulk_email_map_skips_records_without_email(self):
-		by_person = get_primary_emails("Person", [self.person.name, self.emailless.name, None])
+		by_person = get_primary_emails("Cit Person", [self.person.name, self.emailless.name, None])
 		self.assertEqual(by_person, {self.person.name: "home@example.com"})
-		self.assertEqual(get_primary_emails("Person", []), {})
+		self.assertEqual(get_primary_emails("Cit Person", []), {})
 
 	def test_report_subqueries_resolve_the_primary_value(self):
-		Person = frappe.qb.DocType("Person")
+		Person = frappe.qb.DocType("Cit Person")
 		row = (
 			frappe.qb.from_(Person)
 			.select(
@@ -118,13 +118,13 @@ class TestContactLookups(RollbackEachTest):
 			primary_email_query(frappe.qb.DocType("User"), parenttype="User")
 
 	def test_get_emails_for_returns_found_and_missing(self):
-		result = get_emails_for("Person", frappe.as_json([self.person.name, self.emailless.name]))
+		result = get_emails_for("Cit Person", frappe.as_json([self.person.name, self.emailless.name]))
 		self.assertEqual(result, {"emails": ["home@example.com"], "missing": [self.emailless.name]})
 
 	def test_get_emails_for_enforces_read_permission(self):
 		frappe.set_user(ensure_user("_test_contact_nobody@example.com", "_Test Nobody", roles=()))
 		with self.assertRaises(PermissionError):
-			get_emails_for("Person", [self.person.name])
+			get_emails_for("Cit Person", [self.person.name])
 
 	def test_get_emails_for_rejects_other_doctypes(self):
 		with self.assertRaises(ValidationError):
@@ -200,17 +200,17 @@ class TestValidateContactTables(RollbackEachTest):
 
 	def test_a_new_address_on_a_bounced_row_unticks_email_bounced(self):
 		person = self._person("Bounced", emails=[{"email_address": "old@example.com"}])
-		frappe.db.set_value("Email Address", person.emails[0].name, "is_bounced", 1)
+		frappe.db.set_value("Cit Email Address", person.emails[0].name, "is_bounced", 1)
 		person.reload()
 
 		person.emails[0].email_address = "new@example.com"
 		person.save(ignore_permissions=True)
 
-		self.assertEqual(frappe.db.get_value("Email Address", person.emails[0].name, "is_bounced"), 0)
+		self.assertEqual(frappe.db.get_value("Cit Email Address", person.emails[0].name, "is_bounced"), 0)
 
 	def test_email_bounced_stays_while_the_address_is_the_same(self):
 		person = self._person("Kept", emails=[{"email_address": "kept@example.com"}])
-		frappe.db.set_value("Email Address", person.emails[0].name, "is_bounced", 1)
+		frappe.db.set_value("Cit Email Address", person.emails[0].name, "is_bounced", 1)
 		person.reload()
 
 		person.emails[0].email_address = "KEPT@example.com"
@@ -232,7 +232,7 @@ class TestContactDetailsBelongToOneRecord(RollbackEachTest):
 
 	def _person_with(self, name, **row):
 		fieldname = "emails" if "email_address" in row else "phones"
-		person = frappe.new_doc("Person")
+		person = frappe.new_doc("Cit Person")
 		person.update({"first_name": "_Test Unique", "last_name": name})
 		person.append(fieldname, row)
 		return person.insert(ignore_permissions=True)
@@ -254,11 +254,11 @@ class TestContactDetailsBelongToOneRecord(RollbackEachTest):
 			"Spouse",
 			email_address="unique.holder@example.com",
 			shared_from=self.holder.name,
-			shared_from_type="Person",
+			shared_from_type="Cit Person",
 		)
 		self.holder.save(ignore_permissions=True)
 		self.assertEqual(person.emails[0].shared_from, self.holder.name)
-		self.assertEqual(person.emails[0].shared_from_type, "Person")
+		self.assertEqual(person.emails[0].shared_from_type, "Cit Person")
 
 	def test_several_people_may_share_with_one_holder(self):
 		for name in ("Spouse", "Child"):
@@ -266,7 +266,7 @@ class TestContactDetailsBelongToOneRecord(RollbackEachTest):
 				name,
 				email_address="unique.holder@example.com",
 				shared_from=self.holder.name,
-				shared_from_type="Person",
+				shared_from_type="Cit Person",
 			)
 
 	def test_shared_from_must_name_a_record_that_has_it(self):
@@ -276,7 +276,7 @@ class TestContactDetailsBelongToOneRecord(RollbackEachTest):
 				"Copy",
 				email_address="unique.holder@example.com",
 				shared_from=other.name,
-				shared_from_type="Person",
+				shared_from_type="Cit Person",
 			)
 
 	def test_a_row_may_not_be_shared_from_its_own_record(self):
@@ -285,7 +285,7 @@ class TestContactDetailsBelongToOneRecord(RollbackEachTest):
 			self.holder.save(ignore_permissions=True)
 
 	def test_a_family_may_hold_a_members_email(self):
-		family = frappe.get_doc({"doctype": "Family", "family_name": "_Test Unique"})
+		family = frappe.get_doc({"doctype": "Cit Family", "family_name": "_Test Unique"})
 		family.append("emails", {"email_address": "unique.holder@example.com"})
 		family.insert(ignore_permissions=True)
 
@@ -295,13 +295,13 @@ class TestContactDetailsBelongToOneRecord(RollbackEachTest):
 		for parent, number in ((spouse.name, "+1 (202) 555-0147"), (self.holder.name, "+1 (202) 555-0198")):
 			frappe.get_doc(
 				{
-					"doctype": "Phone Number",
-					"parenttype": "Person",
+					"doctype": "Cit Phone Number",
+					"parenttype": "Cit Person",
 					"parentfield": "phones",
 					"parent": parent,
 					"phone_number": number,
 					"phone_type": "Mobile",
-					"shared_from_type": "Person",
+					"shared_from_type": "Cit Person",
 					"idx": 2,
 				}
 			).db_insert()
@@ -317,7 +317,7 @@ class TestContactDetailsBelongToOneRecord(RollbackEachTest):
 			"Spouse",
 			email_address="unique.holder@example.com",
 			shared_from=self.holder.name,
-			shared_from_type="Person",
+			shared_from_type="Cit Person",
 		)
 		person.emails[0].shared_from = None
 		with self.assertRaises(ValidationError):
@@ -328,17 +328,17 @@ class TestContactDetailsBelongToOneRecord(RollbackEachTest):
 			"Spouse",
 			email_address="unique.holder@example.com",
 			shared_from=self.holder.name,
-			shared_from_type="Person",
+			shared_from_type="Cit Person",
 		)
 		make_person("_Test Unique", "Other")
 
 		def search(txt, parent):
 			filters = {
-				"child_doctype": "Email Address",
+				"child_doctype": "Cit Email Address",
 				"value": "unique.holder@example.com",
 				"parent": parent,
 			}
-			return [row[0] for row in search_holders("Person", txt, "name", 0, 20, filters)]
+			return [row[0] for row in search_holders("Cit Person", txt, "name", 0, 20, filters)]
 
 		self.assertEqual(sorted(search("", "new-person-1")), sorted([self.holder.name, spouse.name]))
 		self.assertEqual(search("", spouse.name), [self.holder.name])
@@ -359,13 +359,25 @@ class TestContactDetailsBelongToOneRecord(RollbackEachTest):
 class TestDefaultContactTypes(FrappeTestCase):
 	def test_seeding_is_idempotent(self):
 		create_default_contact_types()
-		before = frappe.db.count("Email Type"), frappe.db.count("Phone Type"), frappe.db.count("Address Type")
+		before = (
+			frappe.db.count("Cit Email Type"),
+			frappe.db.count("Cit Phone Type"),
+			frappe.db.count("Cit Address Type"),
+		)
 		create_default_contact_types()
 		self.assertEqual(
-			(frappe.db.count("Email Type"), frappe.db.count("Phone Type"), frappe.db.count("Address Type")),
+			(
+				frappe.db.count("Cit Email Type"),
+				frappe.db.count("Cit Phone Type"),
+				frappe.db.count("Cit Address Type"),
+			),
 			before,
 		)
-		for doctype, name in (("Email Type", "Home"), ("Phone Type", "Mobile"), ("Address Type", "Other")):
+		for doctype, name in (
+			("Cit Email Type", "Home"),
+			("Cit Phone Type", "Mobile"),
+			("Cit Address Type", "Other"),
+		):
 			self.assertTrue(frappe.db.exists(doctype, name))
 
 
@@ -376,19 +388,9 @@ class TestPhoneDigits(RollbackEachTest):
 
 		person.phones[0].phone_number = "217.555.0211"
 		person.save()
-		self.assertEqual(frappe.db.get_value("Phone Number", person.phones[0].name, "digits"), "2175550211")
-
-	def test_the_patch_fills_the_digits_saved_before_they_were_kept(self):
-		from churchit.patches.v1_0 import fill_phone_digits
-
-		person = make_person("_Test Digits", "Patched", phones=[{"phone_number": "(217) 555-0212"}])
-		row = person.phones[0].name
-		frappe.db.set_value("Phone Number", row, "digits", None)
-
-		fill_phone_digits.execute()
-		fill_phone_digits.execute()
-
-		self.assertEqual(frappe.db.get_value("Phone Number", row, "digits"), "2175550212")
+		self.assertEqual(
+			frappe.db.get_value("Cit Phone Number", person.phones[0].name, "digits"), "2175550211"
+		)
 
 
 class TestPhoneFormat(RollbackEachTest):
@@ -419,30 +421,15 @@ class TestPhoneFormat(RollbackEachTest):
 		self.assertEqual(person.phones[0].digits, "2175550216")
 		self.assertEqual(person.primary_phone, "(217) 555-0216")
 
-	def test_the_patch_formats_the_numbers_saved_before(self):
-		from churchit.patches.v1_0 import format_phone_numbers
-
-		person = make_person("_Test Format", "Patched", phones=[{"phone_number": "(217) 555-0217"}])
-		row = person.phones[0].name
-		frappe.db.set_value("Phone Number", row, "phone_number", "217-555-0217")
-		frappe.db.set_value("Person", person.name, "emergency_contact_phone", "2175550218")
-
-		format_phone_numbers.execute()
-
-		self.assertEqual(frappe.db.get_value("Phone Number", row, "phone_number"), "(217) 555-0217")
-		self.assertEqual(
-			frappe.db.get_value("Person", person.name, "emergency_contact_phone"), "(217) 555-0218"
-		)
-
 
 class TestReceivesTexts(RollbackEachTest):
 	"""Which phone numbers get texts."""
 
 	def setUp(self):
 		super().setUp()
-		frappe.db.set_value("Phone Type", "Home", "receives_texts", 0)
-		frappe.db.set_value("Phone Type", "Mobile", "receives_texts", 1)
-		frappe.db.set_value("Phone Type", "Work", "receives_texts", 1)
+		frappe.db.set_value("Cit Phone Type", "Home", "receives_texts", 0)
+		frappe.db.set_value("Cit Phone Type", "Mobile", "receives_texts", 1)
+		frappe.db.set_value("Cit Phone Type", "Work", "receives_texts", 1)
 
 	def _person(self, *phones):
 		return make_person("_Test Texts", "Person", phones=list(phones))
@@ -480,26 +467,12 @@ class TestReceivesTexts(RollbackEachTest):
 			{"phone_number": "555 010 0305", "phone_type": "Home", "is_primary": 1},
 			{"phone_number": "555 010 0306", "phone_type": "Mobile"},
 		)
-		self.assertEqual(get_text_numbers("Person", [person.name]), {})
+		self.assertEqual(get_text_numbers("Cit Person", [person.name]), {})
 		self.assertEqual(
-			get_text_numbers("Person", [person.name], use_other_numbers=True), {person.name: "555 010 0306"}
+			get_text_numbers("Cit Person", [person.name], use_other_numbers=True),
+			{person.name: "555 010 0306"},
 		)
 
 		person.phones[0].receives_texts = 1
 		person.save()
-		self.assertEqual(get_text_numbers("Person", [person.name]), {person.name: "555 010 0305"})
-
-	def test_the_patch_sets_each_number_from_its_type(self):
-		from churchit.patches.v1_0 import set_phone_numbers_receive_texts
-
-		person = self._person({"phone_number": "555 010 0307", "phone_type": "Home"})
-		row = person.phones[0].name
-		frappe.db.set_value("Phone Type", "Home", "receives_texts", 1)
-		frappe.db.set_value("Phone Number", row, {"receives_texts": 1, "texts_from_type": None})
-
-		set_phone_numbers_receive_texts.execute()
-
-		self.assertEqual(frappe.db.get_value("Phone Type", "Home", "receives_texts"), 0)
-		self.assertEqual(
-			frappe.db.get_value("Phone Number", row, ["receives_texts", "texts_from_type"]), (0, "Home")
-		)
+		self.assertEqual(get_text_numbers("Cit Person", [person.name]), {person.name: "555 010 0305"})

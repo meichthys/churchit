@@ -4,7 +4,7 @@
 import frappe
 from frappe import _
 
-from churchit.church_ministries.member_ministry_team import (
+from churchit.cit_ministries.member_ministry_team import (
 	can_pass_on,
 	get_assignment_by_key,
 	get_pending_replacement,

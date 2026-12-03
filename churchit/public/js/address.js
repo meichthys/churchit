@@ -15,7 +15,7 @@ frappe.ui.form.on("Address", {
 async function set_state_options(frm) {
 	const states = frm.doc.country
 		? await frappe.xcall(
-				"churchit.church_people.address_states.get_state_names",
+				"churchit.cit_people.address_states.get_state_names",
 				{ country: frm.doc.country },
 				"GET",
 			)

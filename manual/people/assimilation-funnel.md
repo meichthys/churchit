@@ -3,7 +3,7 @@ title: Assimilation Funnel
 emoji: 🪜
 sidebar_position: 11
 ---
-The Assimilation Funnel report shows how far new people go after their first visit. Set **First Visit From** and **First Visit To** (the last 3 months at first). It lists each living person whose first attended function is in those dates, with four steps:
+The Assimilation Funnel report shows how far new people go after their first visit. Set **First Visit From** and **First Visit To** (the last 3 months at first). It lists each living person whose first attended event is in those dates, with four steps:
 
 - **First Visit**: every person in the list.
 - **Came Back**: attended again within **Came Back Within (Weeks)** (8 at first).

@@ -1,3 +1,6 @@
+# Frappe reads every public name in this module as a hook, so an imported value takes a private name.
+from churchit.moved_methods import MOVED_METHODS as _moved_methods
+
 app_name = "churchit"
 app_title = "Churchit"
 app_publisher = "meichthys"
@@ -10,8 +13,8 @@ develop_version = "develop"
 # Frappe's method discovery shows agents the source of churchit's whitelisted methods (A0.3).
 expose_discovery_source = True
 
-update_website_context = "churchit.church_website.context.update_website_context"
-before_request = ["churchit.church_website.context.before_request"]
+update_website_context = "churchit.cit_website.context.update_website_context"
+before_request = ["churchit.cit_website.context.before_request"]
 
 fixtures = [
 	{
@@ -19,7 +22,7 @@ fixtures = [
 		# The module filter keeps out the fields other apps, such as ERPNext, add to the same doctypes.
 		"filters": [
 			["dt", "in", ["Communication", "Contact Us Settings", "Portal Settings"]],
-			["module", "=", "Church Customizations"],
+			["module", "=", "Cit Customizations"],
 		],
 	},
 	{
@@ -40,10 +43,10 @@ fixtures = [
 	{"dt": "Role Profile", "filters": [["Name", "like", "Church%"]]},
 	# These attendance types are fixtures since they are referenced in code (attendance total calculation, sign-up, check-in, and the portal Attendance page).
 	{
-		"dt": "Function Attendance Type",
+		"dt": "Cit Event Attendance Type",
 		"filters": [["type", "in", ["Confirmed", "Assumed", "Signed-Up", "Checked-In", "Absent"]]],
 	},
-	{"dt": "Notification", "filters": [["module", "like", "Church%"]]},
+	{"dt": "Notification", "filters": [["module", "like", "Cit%"]]},
 	# The map block on the Missions workspace and the preview on Web Site.
 	# App-owned: the workspace JSON references each by name and is re-synced on
 	# every migrate, so they have to be re-applied alongside it.
@@ -92,7 +95,7 @@ app_include_js = [
 
 # include js, css files in header of web template
 # The website's look for every Website Theme ("Order of Service", the member app's look); the theme's
-# palette colors it (church_website/palette.py).
+# palette colors it (cit_website/palette.py).
 web_include_css = [
 	"/assets/churchit/css/fonts.css",
 	"/assets/churchit/css/order_of_service.css",
@@ -174,7 +177,7 @@ website_redirects = [
 			"preferences",
 			"directory",
 			"attendance",
-			"function-sign-up",
+			"event-sign-up",
 			"ministry-team",
 			"room-request",
 			"groups",
@@ -213,19 +216,19 @@ website_route_rules = [
 # page. Shipped pages a church switched off answer 404 before Frappe's own renderers or its page
 # cache run, and members-only Web Pages send guests to the login page.
 page_renderer = [
-	"churchit.church_website.pwa.AppStartPage",
-	"churchit.church_website.pages.ClosedWebsitePage",
-	"churchit.church_website.pages.SwitchedOffPage",
-	"churchit.church_website.pages.MembersOnlyPage",
+	"churchit.cit_website.pwa.AppStartPage",
+	"churchit.cit_website.pages.ClosedWebsitePage",
+	"churchit.cit_website.pages.SwitchedOffPage",
+	"churchit.cit_website.pages.MembersOnlyPage",
 ]
 
 # A members-only Web Page stays out of guest search, a switched-off web form takes no submission, and a
 # Notification sends no email while no Email Account can send it.
 extend_doctype_class = {
-	"Web Page": ["churchit.church_website.pages.MembersOnlyWebPage"],
-	"Web Form": ["churchit.church_website.pages.SwitchedOffWebForm"],
-	"Notification": ["churchit.church_communications.outgoing_email.EmailOnlyWithAnAccount"],
-	"Email Template": ["churchit.church_communications.sending.ChurchNameInEmailTemplates"],
+	"Web Page": ["churchit.cit_website.pages.MembersOnlyWebPage"],
+	"Web Form": ["churchit.cit_website.pages.SwitchedOffWebForm"],
+	"Notification": ["churchit.cit_communications.outgoing_email.EmailOnlyWithAnAccount"],
+	"Email Template": ["churchit.cit_communications.sending.ChurchNameInEmailTemplates"],
 }
 
 # website user home page (by Role)
@@ -244,23 +247,23 @@ extend_doctype_class = {
 
 jinja = {
 	"methods": [
-		"churchit.church_communications.consent.consent_renewal_link",
-		"churchit.church_finances.doctype.giving_statement.giving_statement.statement_header",
-		"churchit.church_foundations.doctype.church.church.church_name",
-		"churchit.church_foundations.doctype.church.church.get_church",
-		"churchit.church_foundations.doctype.church.church.get_letterhead_church",
-		"churchit.church_people.household.salutation",
+		"churchit.cit_communications.consent.consent_renewal_link",
+		"churchit.cit_finances.doctype.cit_giving_statement.cit_giving_statement.statement_header",
+		"churchit.cit_foundations.doctype.cit_church.cit_church.church_name",
+		"churchit.cit_foundations.doctype.cit_church.cit_church.get_church",
+		"churchit.cit_foundations.doctype.cit_church.cit_church.get_letterhead_church",
+		"churchit.cit_people.household.salutation",
 		"churchit.church_scope.church_filters",
 		"churchit.church_scope.selected_church_filters",
-		# What the church's Web Template blocks show (church_website/web_template).
-		"churchit.church_website.blocks.get_church_announcements",
-		"churchit.church_website.blocks.get_church_events",
-		"churchit.church_website.blocks.get_church_ministries",
-		"churchit.church_website.blocks.get_church_next_steps",
-		"churchit.church_website.blocks.get_church_sermons",
-		"churchit.church_website.blocks.get_church_visit",
-		"churchit.church_website.blocks.get_church_welcome",
-		"churchit.church_website.pages.get_switched_off_pages",
+		# What the church's Web Template blocks show (cit_website/web_template).
+		"churchit.cit_website.blocks.get_church_announcements",
+		"churchit.cit_website.blocks.get_church_events",
+		"churchit.cit_website.blocks.get_church_ministries",
+		"churchit.cit_website.blocks.get_church_next_steps",
+		"churchit.cit_website.blocks.get_church_sermons",
+		"churchit.cit_website.blocks.get_church_visit",
+		"churchit.cit_website.blocks.get_church_welcome",
+		"churchit.cit_website.pages.get_switched_off_pages",
 		"churchit.scripture.get_passage_text",
 		"churchit.www.podcast.get_feed_url",
 		# The Member QR Card print format draws its code with Frappe's own QR function.
@@ -272,14 +275,14 @@ jinja = {
 # ------------
 
 # Frappe keeps one doctype per name, so refuse a site where another app shares one of ours.
-before_install = "churchit.church_setup.app_clashes.refuse_clashing_installed_apps"
+before_install = "churchit.cit_setup.app_clashes.refuse_clashing_installed_apps"
 after_install = "churchit.patches.after_install.execute"
 
 # Workspaces ship as standard records, so migrate re-imports them and resets the
 # visibility Church Features set. Re-apply it, and add newly shipped dock entries.
 after_migrate = [
-	"churchit.church_setup.doctype.church_features.church_features.apply_on_migrate",
-	"churchit.church_summary.home.add_return_to_framework_dock",
+	"churchit.cit_setup.doctype.cit_features.cit_features.apply_on_migrate",
+	"churchit.cit_summary.home.add_return_to_framework_dock",
 	# A Frappe patch can turn MCP on directly; keep it closed while AI is off.
 	"churchit.ai.switch.close_mcp_while_ai_off",
 	# On a Frappe with Flow, the privacy label on Flow Model.
@@ -289,7 +292,14 @@ after_migrate = [
 	# With AI on and a Flow embedding model, the manuals become the Church Office agent's knowledge.
 	"churchit.ai.manual_knowledge.queue_sync",
 	# The published-field scan is cached; a migrate can change web pages, web forms and doctypes.
-	"churchit.church_website.published_fields.clear_published_field_cache",
+	"churchit.cit_website.published_fields.clear_published_field_cache",
+]
+
+# `migrate --skip-failing` would go on after a failed rename, and the model sync would then make new,
+# empty "Cit " doctypes beside the old ones that hold the data.
+never_skip_patches = [
+	"churchit.patches.v2_0.rename_to_cit",
+	"churchit.patches.v2_0.finish_rename_to_cit",
 ]
 
 # Frappe collects the login notes on `on_login`, which runs before the session
@@ -298,7 +308,7 @@ after_migrate = [
 # also links the account to their Person.
 on_session_creation = [
 	"frappe.desk.doctype.note.note._get_unseen_notes",
-	"churchit.church_people.accounts.link_portal_user",
+	"churchit.cit_people.accounts.link_portal_user",
 ]
 
 setup_wizard_requires = "/assets/churchit/js/setup_wizard.js"
@@ -319,7 +329,7 @@ setup_wizard_complete = [
 # Name of the app being installed is passed as an argument
 
 before_app_install = [
-	"churchit.church_setup.app_clashes.refuse_clashing_app",
+	"churchit.cit_setup.app_clashes.refuse_clashing_app",
 	"churchit.patches.after_install.remember_letter_head",
 ]
 after_app_install = "churchit.patches.after_install.keep_church_letter_head"
@@ -350,7 +360,7 @@ after_app_uninstall = "churchit.ai.flow_switch.forget_missing_blocked_doctypes"
 
 # Role-based notification recipients stay inside the document's church.
 override_doctype_class = {
-	"Notification": "churchit.church_communications.scoped_notification.ScopedNotification",
+	"Notification": "churchit.cit_communications.scoped_notification.ScopedNotification",
 }
 
 # Document Events
@@ -358,27 +368,27 @@ override_doctype_class = {
 # Hook on document methods and events
 
 has_permission = {
-	"Person": [
+	"Cit Person": [
 		"churchit.church_scope.refuse_changing_another_churches_people",
-		"churchit.church_people.member_access.refuse_other_people_to_members",
+		"churchit.cit_people.member_access.refuse_other_people_to_members",
 	],
-	"Family": [
+	"Cit Family": [
 		"churchit.church_scope.refuse_changing_another_churches_people",
-		"churchit.church_people.member_access.refuse_other_families_to_members",
+		"churchit.cit_people.member_access.refuse_other_families_to_members",
 	],
-	"Person Note": "churchit.church_people.notes.has_note_permission",
-	"Prayer Request": "churchit.church_prayers.prayer_access.has_prayer_permission",
-	"Follow-up Card": "churchit.church_people.followup.has_card_permission",
-	"Group File": "churchit.church_people.member_access.has_group_file_permission",
-	"Pledge": "churchit.church_people.member_access.has_own_record_permission",
-	"Bible Memory Item": "churchit.church_study.doctype.bible_memory_item.bible_memory_item.has_own_item_permission",
-	"Function Sign-Up": "churchit.church_people.member_access.has_own_record_permission",
-	"Push Subscription": "churchit.church_communications.push.has_subscription_permission",
+	"Cit Person Note": "churchit.cit_people.notes.has_note_permission",
+	"Cit Prayer Request": "churchit.cit_prayers.prayer_access.has_prayer_permission",
+	"Cit Follow-up Card": "churchit.cit_people.followup.has_card_permission",
+	"Cit Group File": "churchit.cit_people.member_access.has_group_file_permission",
+	"Cit Pledge": "churchit.cit_people.member_access.has_own_record_permission",
+	"Cit Bible Memory Item": "churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.has_own_item_permission",
+	"Cit Event Sign-Up": "churchit.cit_people.member_access.has_own_record_permission",
+	"Cit Push Subscription": "churchit.cit_communications.push.has_subscription_permission",
 	# While AI is off no Flow chat starts or continues (churchit.ai.flow_switch). Never run without Flow.
 	"Flow Agent": "churchit.ai.flow_switch.has_agent_permission",
 	"Flow Session": "churchit.ai.flow_switch.has_session_permission",
-	"Meeting Minutes": "churchit.church_operations.doctype.meeting_minutes.meeting_minutes.has_minutes_permission",
-	"Number Card": "churchit.church_summary.card_access.has_card_permission",
+	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.has_minutes_permission",
+	"Number Card": "churchit.cit_summary.card_access.has_card_permission",
 }
 
 # A portal member lists only their own Person, a Note Category limits who reads its
@@ -388,34 +398,34 @@ has_permission = {
 # Published minutes, and a user who reads only their own prayer or care requests gets no card that
 # counts every request. Church scoping never uses this.
 permission_query_conditions = {
-	"Person": "churchit.church_people.member_access.person_query_conditions",
-	"Family": "churchit.church_people.member_access.family_query_conditions",
-	"Prayer Request": "churchit.church_prayers.prayer_access.prayer_query_conditions",
-	"Person Note": "churchit.church_people.notes.note_query_conditions",
-	"Follow-up Card": "churchit.church_people.followup.card_query_conditions",
-	"Group File": "churchit.church_people.member_access.group_file_query_conditions",
-	"Pledge": "churchit.church_people.member_access.own_records_query_conditions",
-	"Bible Memory Item": "churchit.church_study.doctype.bible_memory_item.bible_memory_item.own_items_query_conditions",
-	"Function Sign-Up": "churchit.church_people.member_access.own_records_query_conditions",
-	"Push Subscription": "churchit.church_communications.push.subscription_query_conditions",
+	"Cit Person": "churchit.cit_people.member_access.person_query_conditions",
+	"Cit Family": "churchit.cit_people.member_access.family_query_conditions",
+	"Cit Prayer Request": "churchit.cit_prayers.prayer_access.prayer_query_conditions",
+	"Cit Person Note": "churchit.cit_people.notes.note_query_conditions",
+	"Cit Follow-up Card": "churchit.cit_people.followup.card_query_conditions",
+	"Cit Group File": "churchit.cit_people.member_access.group_file_query_conditions",
+	"Cit Pledge": "churchit.cit_people.member_access.own_records_query_conditions",
+	"Cit Bible Memory Item": "churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.own_items_query_conditions",
+	"Cit Event Sign-Up": "churchit.cit_people.member_access.own_records_query_conditions",
+	"Cit Push Subscription": "churchit.cit_communications.push.subscription_query_conditions",
 	"Flow Agent": "churchit.ai.flow_switch.agent_query_conditions",
-	"Meeting Minutes": "churchit.church_operations.doctype.meeting_minutes.meeting_minutes.minutes_query_conditions",
-	"Number Card": "churchit.church_summary.card_access.card_query_conditions",
+	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.minutes_query_conditions",
+	"Number Card": "churchit.cit_summary.card_access.card_query_conditions",
 }
 
 # A person's notes, visits, care requests, life events, transfers and connection cards show on their
 # timeline, to the users who may read them.
 additional_timeline_content = {
-	"Person": [
-		"churchit.church_people.notes.get_timeline_notes",
-		"churchit.church_people.history.get_timeline_content",
+	"Cit Person": [
+		"churchit.cit_people.notes.get_timeline_notes",
+		"churchit.cit_people.history.get_timeline_content",
 	]
 }
 
 # Follow-up workflows that start when a person's membership changes or a life event is added.
 churchit_people_events = {
-	"membership_changed": ["churchit.church_people.followup.on_membership_changed"],
-	"life_event_added": ["churchit.church_people.followup.on_life_event_added"],
+	"membership_changed": ["churchit.cit_people.followup.on_membership_changed"],
+	"life_event_added": ["churchit.cit_people.followup.on_life_event_added"],
 }
 
 # Every doctype with a `church` Link gets it defaulted (or refused) on save, and
@@ -431,81 +441,81 @@ churchit_people_events = {
 # signs in only people with an AI role, System Managers hear when a person first
 # connects an AI app, and open website pages hear when a record they show changes.
 # Frappe reads every public name in this module as a hook, so the shared path is private.
-_live_website_hook = "churchit.church_website.live.notify_change"
+_live_website_hook = "churchit.cit_website.live.notify_change"
 doc_events = {
 	"*": {
 		# Only someone across every church changes a lookup that every church picks from (church_access.GLOBAL_LOOKUPS).
 		"validate": [
 			"churchit.church_scope.ensure_church",
-			"churchit.church_foundations.church_access.refuse_changing_global_lookup",
+			"churchit.cit_foundations.church_access.refuse_changing_global_lookup",
 		],
-		"before_rename": "churchit.church_foundations.church_access.refuse_changing_global_lookup",
+		"before_rename": "churchit.cit_foundations.church_access.refuse_changing_global_lookup",
 		"before_cancel": "churchit.church_scope.refuse_changing_another_churches_record",
 		"before_update_after_submit": "churchit.church_scope.refuse_changing_another_churches_record",
-		"on_update": "churchit.church_people.summaries.on_change",
-		"on_cancel": "churchit.church_people.summaries.on_change",
+		"on_update": "churchit.cit_people.summaries.on_change",
+		"on_cancel": "churchit.cit_people.summaries.on_change",
 		"on_trash": [
 			"churchit.church_scope.refuse_deleting_another_churches_record",
-			"churchit.church_foundations.church_access.refuse_changing_global_lookup",
-			"churchit.church_people.summaries.on_change",
+			"churchit.cit_foundations.church_access.refuse_changing_global_lookup",
+			"churchit.cit_people.summaries.on_change",
 		],
 	},
 	"Address": {
-		"validate": "churchit.church_people.address_states.set_state",
-		"on_update": "churchit.church_people.geocoding.queue_geocode",
+		"validate": "churchit.cit_people.address_states.set_state",
+		"on_update": "churchit.cit_people.geocoding.queue_geocode",
 	},
 	"Communication": {
-		"after_insert": "churchit.church_communications.bounces.record_bounce",
+		"after_insert": "churchit.cit_communications.bounces.record_bounce",
 	},
 	"DocShare": {
-		"validate": "churchit.church_foundations.church_access.refuse_sharing_outside_the_church",
+		"validate": "churchit.cit_foundations.church_access.refuse_sharing_outside_the_church",
 	},
 	"Email Unsubscribe": {
-		"after_insert": "churchit.church_communications.consent.record_unsubscribe",
+		"after_insert": "churchit.cit_communications.consent.record_unsubscribe",
 	},
 	"File": {
-		"before_insert": "churchit.church_people.member_access.make_group_files_private",
+		"before_insert": "churchit.cit_people.member_access.make_group_files_private",
 	},
-	"Function Check-In": {
-		"after_insert": "churchit.church_people.followup.on_check_in",
+	"Cit Event Check-In": {
+		"after_insert": "churchit.cit_people.followup.on_check_in",
 	},
-	"Function Sign-Up": {
-		"on_update": "churchit.church_people.followup.on_sign_up",
+	"Cit Event Sign-Up": {
+		"on_update": "churchit.cit_people.followup.on_sign_up",
 	},
-	"Group": {
-		"on_trash": "churchit.church_study.doctype.bible_memory_item.bible_memory_item.clear_group",
+	"Cit Group": {
+		"on_trash": "churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.clear_group",
 	},
 	"Notification Log": {
-		"after_insert": "churchit.church_communications.outgoing_email.forget_no_account_message",
+		"after_insert": "churchit.cit_communications.outgoing_email.forget_no_account_message",
 	},
-	"Person": {
-		"on_trash": "churchit.church_people.duplicates.drop_pairs",
+	"Cit Person": {
+		"on_trash": "churchit.cit_people.duplicates.drop_pairs",
 	},
 	# With AI and suggestions on, a reviewer's AI run suggests next steps on a new request.
-	"Prayer Request": {
+	"Cit Prayer Request": {
 		"after_insert": "churchit.ai.triage.dispatch",
-		"on_update": "churchit.church_setup.doctype.church_ai_suggestion.church_ai_suggestion.follow_request_church",
-		"on_trash": "churchit.church_setup.doctype.church_ai_suggestion.church_ai_suggestion.delete_with_request",
+		"on_update": "churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion.follow_request_church",
+		"on_trash": "churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion.delete_with_request",
 	},
-	"Care Request": {
+	"Cit Care Request": {
 		"after_insert": "churchit.ai.triage.dispatch",
-		"on_update": "churchit.church_setup.doctype.church_ai_suggestion.church_ai_suggestion.follow_request_church",
-		"on_trash": "churchit.church_setup.doctype.church_ai_suggestion.church_ai_suggestion.delete_with_request",
+		"on_update": "churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion.follow_request_church",
+		"on_trash": "churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion.delete_with_request",
 	},
-	"Follow-up Card": {
+	"Cit Follow-up Card": {
 		"after_insert": "churchit.ai.triage.dispatch",
 	},
 	# With AI on, the photo of a paper connection card is read into a draft for a person to check.
-	"Connection Card Photo": {
+	"Cit Connection Card Photo": {
 		"after_insert": "churchit.ai.card_capture.dispatch",
 	},
 	"ToDo": {
-		"after_insert": "churchit.church_operations.doctype.church_task.church_task.on_assignment",
-		"validate": "churchit.church_operations.doctype.church_task.church_task.refuse_moved_assignment",
+		"after_insert": "churchit.cit_operations.doctype.cit_task.cit_task.on_assignment",
+		"validate": "churchit.cit_operations.doctype.cit_task.cit_task.refuse_moved_assignment",
 	},
 	"Web Form Request": {
-		"validate": "churchit.church_people.details_link.close_details_request",
-		"on_update": "churchit.church_people.contact_cards.mark_answered_online",
+		"validate": "churchit.cit_people.details_link.close_details_request",
+		"on_update": "churchit.cit_people.contact_cards.mark_answered_online",
 	},
 	"System Settings": {
 		"validate": "churchit.ai.switch.refuse_mcp_while_ai_off",
@@ -532,39 +542,39 @@ doc_events = {
 		"after_insert": "churchit.ai.switch.tell_system_managers_of_new_ai_app",
 	},
 	"Personal Data Deletion Request": {
-		"on_change": "churchit.church_people.privacy.anonymize_on_data_deletion",
+		"on_change": "churchit.cit_people.privacy.anonymize_on_data_deletion",
 	},
 	"User": {
-		"validate": "churchit.church_summary.home.land_on_summary",
-		"after_insert": "churchit.church_foundations.church_access.scope_new_user",
+		"validate": "churchit.cit_summary.home.land_on_summary",
+		"after_insert": "churchit.cit_foundations.church_access.scope_new_user",
 		"on_update": [
-			"churchit.church_communications.push.delete_user_subscriptions",
-			"churchit.church_setup.doctype.church_features.user_dock.sync_user_on_roles_change",
+			"churchit.cit_communications.push.delete_user_subscriptions",
+			"churchit.cit_setup.doctype.cit_features.user_dock.sync_user_on_roles_change",
 		],
-		"on_trash": "churchit.church_communications.push.delete_user_subscriptions",
+		"on_trash": "churchit.cit_communications.push.delete_user_subscriptions",
 	},
 	"Web Page": {
 		"on_update": [
-			"churchit.church_website.menu.sync_web_page",
-			"churchit.church_website.published_fields.clear_published_field_cache",
+			"churchit.cit_website.menu.sync_web_page",
+			"churchit.cit_website.published_fields.clear_published_field_cache",
 		],
 		"on_trash": [
-			"churchit.church_website.menu.remove_from_menu",
-			"churchit.church_website.published_fields.clear_published_field_cache",
+			"churchit.cit_website.menu.remove_from_menu",
+			"churchit.cit_website.published_fields.clear_published_field_cache",
 		],
 	},
 	"Web Form": {
-		"on_update": "churchit.church_website.published_fields.clear_published_field_cache",
-		"on_trash": "churchit.church_website.published_fields.clear_published_field_cache",
+		"on_update": "churchit.cit_website.published_fields.clear_published_field_cache",
+		"on_trash": "churchit.cit_website.published_fields.clear_published_field_cache",
 	},
-	# Open website pages read themselves again when a record they show changes (church_website/live.py).
-	"Function": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
-	"Sermon": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
-	"Sermon Series": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
-	"Bulletin": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
-	"Ministry": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
+	# Open website pages read themselves again when a record they show changes (cit_website/live.py).
+	"Cit Event": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
+	"Cit Sermon": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
+	"Cit Sermon Series": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
+	"Cit Bulletin": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
+	"Cit Ministry": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
 	# A changed color of the website's theme reaches pages that Frappe keeps in its page cache.
-	"Color": {"on_update": "churchit.church_website.palette.clear_pages_on_color_change"},
+	"Color": {"on_update": "churchit.cit_website.palette.clear_pages_on_color_change"},
 }
 
 # Desk: whether multi-church is on and whether the user may include branches, and the tags
@@ -572,8 +582,8 @@ doc_events = {
 extend_bootinfo = [
 	"churchit.church_scope.extend_bootinfo",
 	"churchit.scripture.extend_bootinfo",
-	"churchit.church_communications.staff_chat.extend_bootinfo",
-	"churchit.church_website.pwa.extend_bootinfo",
+	"churchit.cit_communications.staff_chat.extend_bootinfo",
+	"churchit.cit_website.pwa.extend_bootinfo",
 	"churchit.ai.switch.extend_bootinfo",
 	"churchit.ai.writing.extend_bootinfo",
 ]
@@ -620,30 +630,30 @@ standard_navbar_items = [
 
 scheduler_events = {
 	"daily": [
-		"churchit.church_ministries.recurrence.create_scheduled_functions",
-		"churchit.church_ministries.attendance.refresh_started_totals",
-		"churchit.church_finances.doctype.online_donation.online_donation.alert_unrecorded_gifts",
-		"churchit.church_missions.doctype.missionary.missionary.create_missionary_expenses",
-		"churchit.church_people.doctype.background_check.background_check.expire_background_checks",
-		"churchit.church_people.derived.refresh_daily",
-		"churchit.church_people.doctype.position_type.position_type.end_aged_out_positions",
-		"churchit.church_people.summaries.refresh_daily",
-		"churchit.church_ministries.doctype.ministry_team_assignment.ministry_team_assignment.send_team_emails",
-		"churchit.church_people.followup.wake_snoozed_cards",
-		"churchit.church_people.followup.start_smart_list_cards",
-		"churchit.church_people.privacy.remove_due_personal_data",
-		"churchit.church_people.group_meetings.send_attendance_reminders",
-		"churchit.church_ministries.doctype.function_sign_up.function_sign_up.send_reminders",
-		"churchit.church_summary.metrics.record_recent_weeks",
+		"churchit.cit_ministries.recurrence.create_scheduled_events",
+		"churchit.cit_ministries.attendance.refresh_started_totals",
+		"churchit.cit_finances.doctype.cit_online_donation.cit_online_donation.alert_unrecorded_gifts",
+		"churchit.cit_missions.doctype.cit_missionary.cit_missionary.create_missionary_expenses",
+		"churchit.cit_people.doctype.cit_background_check.cit_background_check.expire_background_checks",
+		"churchit.cit_people.derived.refresh_daily",
+		"churchit.cit_people.doctype.cit_position_type.cit_position_type.end_aged_out_positions",
+		"churchit.cit_people.summaries.refresh_daily",
+		"churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_team_assignment.send_team_emails",
+		"churchit.cit_people.followup.wake_snoozed_cards",
+		"churchit.cit_people.followup.start_smart_list_cards",
+		"churchit.cit_people.privacy.remove_due_personal_data",
+		"churchit.cit_people.group_meetings.send_attendance_reminders",
+		"churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.send_reminders",
+		"churchit.cit_summary.metrics.record_recent_weeks",
 	],
-	"weekly_long": ["churchit.church_people.duplicates.scan"],
+	"weekly_long": ["churchit.cit_people.duplicates.scan"],
 	"cron": {
 		"*/5 * * * *": [
-			"churchit.church_communications.doctype.church_email.church_email.send_scheduled",
-			"churchit.church_ministries.doctype.function_sign_up.function_sign_up.release_expired_holds",
+			"churchit.cit_communications.doctype.cit_church_email.cit_church_email.send_scheduled",
+			"churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.release_expired_holds",
 		],
 		# Monday morning: the weekly AI note to each user who asked for one.
-		"0 6 * * 1": ["churchit.church_summary.ai.queue_weekly_notes"],
+		"0 6 * * 1": ["churchit.cit_summary.ai.queue_weekly_notes"],
 	},
 }
 
@@ -669,7 +679,9 @@ override_whitelisted_methods = {
 	"frappe.core.doctype.data_import.data_import.download_template": "churchit.exports.download_template",
 	# Frappe's portal list API lists every published Web Page to any signed-in user; this one leaves
 	# out members-only pages for a non-member.
-	"frappe.www.list.get_list_data": "churchit.church_website.pages.get_list_data",
+	"frappe.www.list.get_list_data": "churchit.cit_website.pages.get_list_data",
+	# The old paths of the methods that moved with the rename to "Cit ", for one release.
+	**_moved_methods,
 }
 
 # Churchit's agents for Flow, Frappe's AI agents. A Frappe without Flow never reads this hook.
@@ -679,11 +691,11 @@ flow_agents = ["churchit.ai.flow.agents"]
 # (churchit.ai.runner), survive a full clear_cache, such as a migrate or a Church Features save.
 persistent_cache_keys = ["churchit:ai_draft:*", "churchit:ai_run:*"]
 
-# A Person Link field also finds people by phone number or email address, and a Function Link field
-# offers the coming functions first.
+# A Person Link field also finds people by phone number or email address, and an Event Link field
+# offers the coming events first.
 standard_queries = {
-	"Person": "churchit.church_people.search.search_people",
-	"Function": "churchit.church_ministries.search.search_functions",
+	"Cit Person": "churchit.cit_people.search.search_people",
+	"Cit Event": "churchit.cit_ministries.search.search_events",
 }
 
 # The search bar (Ctrl+K) finds these records by their title field. Never add a record about one person's
@@ -692,40 +704,42 @@ standard_queries = {
 # sites through a new patch that calls `add_to_global_search` with only the new doctypes.
 global_search_doctypes = {
 	"Default": [
-		{"doctype": "Person", "index": 0},
-		{"doctype": "Family", "index": 1},
-		{"doctype": "Group", "index": 2},
-		{"doctype": "Sermon", "index": 3},
-		{"doctype": "Function", "index": 4},
-		{"doctype": "Song", "index": 5},
-		{"doctype": "Ministry", "index": 6},
-		{"doctype": "Sermon Series", "index": 7},
-		{"doctype": "Missionary", "index": 8},
-		{"doctype": "Missionary Agency", "index": 9},
-		{"doctype": "Fund", "index": 10},
-		{"doctype": "Vendor", "index": 11},
-		{"doctype": "Room", "index": 12},
-		{"doctype": "Church Location", "index": 13},
-		{"doctype": "Church Asset", "index": 14},
-		{"doctype": "Bulletin", "index": 15},
-		{"doctype": "Belief", "index": 16},
+		{"doctype": "Cit Person", "index": 0},
+		{"doctype": "Cit Family", "index": 1},
+		{"doctype": "Cit Group", "index": 2},
+		{"doctype": "Cit Sermon", "index": 3},
+		{"doctype": "Cit Event", "index": 4},
+		{"doctype": "Cit Song", "index": 5},
+		{"doctype": "Cit Ministry", "index": 6},
+		{"doctype": "Cit Sermon Series", "index": 7},
+		{"doctype": "Cit Missionary", "index": 8},
+		{"doctype": "Cit Missionary Agency", "index": 9},
+		{"doctype": "Cit Fund", "index": 10},
+		{"doctype": "Cit Vendor", "index": 11},
+		{"doctype": "Cit Room", "index": 12},
+		{"doctype": "Cit Location", "index": 13},
+		{"doctype": "Cit Asset", "index": 14},
+		{"doctype": "Cit Bulletin", "index": 15},
+		{"doctype": "Cit Belief", "index": 16},
 	]
 }
 
 # Data Import targets that read another system's people export, or Churchit's own spreadsheet,
 # and build Address, Family and Person records from each row.
 data_import_providers = {
-	"People Import": "churchit.church_people.imports.people.PeopleImportProvider",
-	"Planning Center Import": "churchit.church_people.imports.planning_center.PlanningCenterImportProvider",
-	"Rock RMS Import": "churchit.church_people.imports.rock_rms.RockRMSImportProvider",
-	"Breeze Import": "churchit.church_people.imports.breeze.BreezeImportProvider",
-	"Giving Import": "churchit.church_finances.imports.giving.GivingImportProvider",
+	"Cit People Import": "churchit.cit_people.imports.people.PeopleImportProvider",
+	"Cit Planning Center Import": "churchit.cit_people.imports.planning_center.PlanningCenterImportProvider",
+	"Cit Rock RMS Import": "churchit.cit_people.imports.rock_rms.RockRMSImportProvider",
+	"Cit Breeze Import": "churchit.cit_people.imports.breeze.BreezeImportProvider",
+	"Cit Giving Import": "churchit.cit_finances.imports.giving.GivingImportProvider",
 }
 
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
-override_doctype_dashboards = {"User": "churchit.church_people.doctype.person.person.get_user_dashboard_data"}
+override_doctype_dashboards = {
+	"User": "churchit.cit_people.doctype.cit_person.cit_person.get_user_dashboard_data"
+}
 
 # exempt linked doctypes from being automatically cancelled
 #
@@ -734,7 +748,7 @@ override_doctype_dashboards = {"User": "churchit.church_people.doctype.person.pe
 # Ignore links to specified DocTypes when deleting documents
 # -----------------------------------------------------------
 
-ignore_links_on_delete = ["Person Group", "Person Ministry Team", "Person Team Position"]
+ignore_links_on_delete = ["Cit Person Group", "Cit Person Ministry Team", "Cit Person Team Position"]
 
 # Request Events
 # ----------------
@@ -753,7 +767,7 @@ ignore_links_on_delete = ["Person Group", "Person Ministry Team", "Person Team P
 # address alone, so it would download, and a deletion would redact, a spouse's or a family's row of a shared
 # address. A deletion request anonymizes the whole Person through doc_events instead.
 user_data_fields = [
-	{"doctype": "Person", "filter_by": "user"},
+	{"doctype": "Cit Person", "filter_by": "user"},
 ]
 
 # Authentication and authorization

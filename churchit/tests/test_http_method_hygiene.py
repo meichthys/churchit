@@ -34,23 +34,23 @@ PUBLIC_BIBLE_TEXT = (
 # Whitelisted callables that change data and take GET on purpose, and why another site gains nothing
 # by starting one.
 GET_BY_DESIGN = {
-	"churchit.church_communications.consent.renew_consent": (
+	"churchit.cit_communications.consent.renew_consent": (
 		"the signed link of the Consent Renewal email, which a mail client opens with GET; the "
 		"signature is the check, not the session"
 	),
-	"churchit.church_communications.newsletter.unsubscribe": (
+	"churchit.cit_communications.newsletter.unsubscribe": (
 		"the signed link at the foot of every Church Email; GET only shows a confirm button and the POST "
 		"acts; the signature is the check, not the session"
 	),
-	"churchit.church_people.ai.get_group_briefing": (
+	"churchit.cit_people.ai.get_group_briefing": (
 		"an AI app reads a briefing with GET, so MCP runs it with read permission; it writes only the "
 		"Access Log entry of the read"
 	),
-	"churchit.church_people.ai.get_person_briefing": (
+	"churchit.cit_people.ai.get_person_briefing": (
 		"an AI app reads a briefing with GET, so MCP runs it with read permission; it writes only the "
 		"Access Log entry of the read"
 	),
-	"churchit.church_people.report.church_directory_report.church_directory_report.download_directory_pdf": (
+	"churchit.cit_people.report.church_directory_report.church_directory_report.download_directory_pdf": (
 		"Print Directory opens it in a new tab with GET; it writes only the Access Log entry of the "
 		"download and, for the church verse, the Bible text download of get_books, and the PDF goes "
 		"to the browser that asked"
@@ -73,16 +73,16 @@ ALL_VERBS = {
 		"replaces Frappe's own method of that name (override_whitelisted_methods), which takes every "
 		"verb, so a caller of Frappe's method keeps working"
 	),
-	"churchit.church_communications.doctype.church_email.church_email.ChurchEmail.get_recipient_count": (
+	"churchit.cit_communications.doctype.cit_church_email.cit_church_email.CitChurchEmail.get_recipient_count": (
 		"Document method that frm.call runs with POST and the form's unsaved copy; it only counts"
 	),
-	"churchit.church_communications.doctype.church_email.church_email.ChurchEmail.get_preview": (
+	"churchit.cit_communications.doctype.cit_church_email.cit_church_email.CitChurchEmail.get_preview": (
 		"Document method that frm.call runs with POST and the form's unsaved copy; it only renders"
 	),
-	"churchit.church_finances.doctype.church_budget.church_budget.ChurchBudget.get_progress": (
+	"churchit.cit_finances.doctype.cit_budget.cit_budget.CitBudget.get_progress": (
 		"Document method that frm.call runs with POST and the form's unsaved copy; it only totals"
 	),
-	"churchit.church_finances.doctype.church_budget.church_budget.ChurchBudget.add_all_expense_types": (
+	"churchit.cit_finances.doctype.cit_budget.cit_budget.CitBudget.add_all_expense_types": (
 		"Document method that frm.call runs with POST and the form's unsaved copy; it adds rows to "
 		"that copy and stores nothing"
 	),
@@ -94,7 +94,7 @@ DASHBOARD_COUNT = "a number card method that Frappe's number card widget calls w
 
 # Signed links that a mail client opens with GET, which shows a confirm button that posts the same link.
 CONFIRM_PAGE_POSTS = {
-	"churchit.church_communications.newsletter.unsubscribe": (
+	"churchit.cit_communications.newsletter.unsubscribe": (
 		"a mail link scanner opens the signed link with GET, so only the button's POST unsubscribes"
 	),
 }
@@ -102,33 +102,33 @@ CONFIRM_PAGE_POSTS = {
 # Reads that take GET and POST because a script that Frappe owns posts, so churchit cannot drop POST.
 # A read with a caller under public/js takes POST too, for one release (see the next test).
 CORE_SCRIPT_POSTS = {
-	"churchit.church_website.pages.get_list_data": (
+	"churchit.cit_website.pages.get_list_data": (
 		"overrides frappe.www.list.get_list_data, which Frappe's web form list script calls with POST"
 	),
 	"churchit.dashboard.count_families": DASHBOARD_COUNT,
 	"churchit.dashboard.count_people": DASHBOARD_COUNT,
 	"churchit.dashboard.count_weekly_attendance": DASHBOARD_COUNT,
-	"churchit.church_finances.dashboard_chart_source.finance_summary.finance_summary.get": CHART_SOURCE,
-	"churchit.church_finances.dashboard_chart_source.fund_goal_progress.fund_goal_progress.get": CHART_SOURCE,
-	"churchit.church_finances.dashboard_chart_source.giving_by_fund.giving_by_fund.get": CHART_SOURCE,
-	"churchit.church_people.dashboard_chart_source.life_events.life_events.get": CHART_SOURCE,
-	"churchit.church_people.dashboard_chart_source.people_added.people_added.get": CHART_SOURCE,
-	"churchit.church_prayers.dashboard_chart_source.active_prayer_requests_by_type.active_prayer_requests_by_type.get": CHART_SOURCE,
+	"churchit.cit_finances.dashboard_chart_source.finance_summary.finance_summary.get": CHART_SOURCE,
+	"churchit.cit_finances.dashboard_chart_source.fund_goal_progress.fund_goal_progress.get": CHART_SOURCE,
+	"churchit.cit_finances.dashboard_chart_source.giving_by_fund.giving_by_fund.get": CHART_SOURCE,
+	"churchit.cit_people.dashboard_chart_source.life_events.life_events.get": CHART_SOURCE,
+	"churchit.cit_people.dashboard_chart_source.people_added.people_added.get": CHART_SOURCE,
+	"churchit.cit_prayers.dashboard_chart_source.active_prayer_requests_by_type.active_prayer_requests_by_type.get": CHART_SOURCE,
 }
 for _card in (
-	"church_missions.number_card.missionaries.missionaries.get_value",
-	"church_people.number_card.anniversaries_this_week.anniversaries_this_week.get_count",
-	"church_people.number_card.birthdays_this_week.birthdays_this_week.get_count",
-	"church_people.number_card.first_time_visitors.first_time_visitors.get_count",
-	"church_people.number_card.groups.groups.get_value",
-	"church_people.number_card.inactivity_candidates.inactivity_candidates.get_count",
-	"church_people.number_card.new_members_30_days.new_members_30_days.get_count",
-	"church_prayers.number_card.active_prayer_requests.active_prayer_requests.get_value",
-	"church_prayers.number_card.prayer_request_comments.prayer_request_comments.get_count",
-	"church_setup.number_card.ai_sends_this_month.ai_sends_this_month.get_value",
-	"church_setup.number_card.total_answered_prayers_this_month.total_answered_prayers_this_month.get_value",
-	"church_setup.number_card.total_collection_this_month.total_collection_this_month.get_value",
-	"church_setup.number_card.total_expenses_this_month.total_expenses_this_month.get_value",
+	"cit_missions.number_card.missionaries.missionaries.get_value",
+	"cit_people.number_card.anniversaries_this_week.anniversaries_this_week.get_count",
+	"cit_people.number_card.birthdays_this_week.birthdays_this_week.get_count",
+	"cit_people.number_card.first_time_visitors.first_time_visitors.get_count",
+	"cit_people.number_card.groups.groups.get_value",
+	"cit_people.number_card.inactivity_candidates.inactivity_candidates.get_count",
+	"cit_people.number_card.new_members_30_days.new_members_30_days.get_count",
+	"cit_prayers.number_card.active_prayer_requests.active_prayer_requests.get_value",
+	"cit_prayers.number_card.prayer_request_comments.prayer_request_comments.get_count",
+	"cit_setup.number_card.ai_sends_this_month.ai_sends_this_month.get_value",
+	"cit_setup.number_card.total_answered_prayers_this_month.total_answered_prayers_this_month.get_value",
+	"cit_setup.number_card.total_collection_this_month.total_collection_this_month.get_value",
+	"cit_setup.number_card.total_expenses_this_month.total_expenses_this_month.get_value",
 ):
 	CORE_SCRIPT_POSTS[f"churchit.{_card}"] = NUMBER_CARD
 
@@ -138,9 +138,9 @@ LONG_LIST = "a list view posts the names of every selected record, which can pas
 # reads them with GET.
 LONG_LIST_POSTS = {
 	"churchit.contacts.get_emails_for": LONG_LIST,
-	"churchit.church_people.list_actions.get_household_adult_emails": LONG_LIST,
-	"churchit.church_people.list_actions.get_household_emails": LONG_LIST,
-	"churchit.church_people.list_actions.get_people_emails": LONG_LIST,
+	"churchit.cit_people.list_actions.get_household_adult_emails": LONG_LIST,
+	"churchit.cit_people.list_actions.get_household_emails": LONG_LIST,
+	"churchit.cit_people.list_actions.get_people_emails": LONG_LIST,
 }
 
 PUBLIC_SCRIPTS = os.path.join(APP_DIR, "public", "js")

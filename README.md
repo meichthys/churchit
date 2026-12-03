@@ -69,7 +69,7 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 
 ### Groups
 - Group types (Small Group, Class, Support Group, Youth Group) that fill in a new group's defaults
-- Group meetings are Functions: Set Up Meetings makes a group's recurring schedule, and the group shows when and where it meets
+- Group meetings are Events: Set Up Meetings makes a group's recurring schedule, and the group shows when and where it meets
 - A capacity, a closing date and leader approval for each group; members ask to join from the portal or from the public Find a Group page
 - Find a Group: a public page with a map and type and day filters, which shows the city of each group's meeting place but never the street
 - Lead a Group: on the portal, leaders see their members, record attendance, approve or deny join requests and message their group. They get a reminder the day after a meeting with no attendance recorded
@@ -79,7 +79,7 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 
 ### Portal & Website
 - Portal invitations "Invite to Portal" auto-creates a user account and sends a welcome email
-- A member app at /portal, built with Frappe UI, for phones and computers: the member's week (sign-ups, serving, group meetings and notices), a check-in pass that shows each person as they are checked in, personal details, a member directory with per-person sharing, communication preferences, prayer, care and benevolence requests, function sign-ups and attendance, serving, groups with the people in each group, group leading, room requests, Bible memory practice, a Bible reader, bulletins, pledges and giving statements
+- A member app at /portal, built with Frappe UI, for phones and computers: the member's week (sign-ups, serving, group meetings and notices), a check-in pass that shows each person as they are checked in, personal details, a member directory with per-person sharing, communication preferences, prayer, care and benevolence requests, event sign-ups and attendance, serving, groups with the people in each group, group leading, room requests, Bible memory practice, a Bible reader, bulletins, pledges and giving statements
 - The member app updates by itself when something changes (a waitlist place, a check-in, a join request), and takes its colors from the website theme
 - Household adults add their children on My Household
 - Save contact on each Member Directory entry: a contact card with only the details the entry shows
@@ -88,52 +88,52 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 - Anonymous prayer request submission (no login required)
 - Publishable beliefs/statement of faith
 - Members-only web pages: tick Members Only on a Web Page, and visitors go to the login page
-- Turn each shipped website page off in Church Features: the page answers "Page not found" and its menu, footer and portal links go
-- Turn the whole public website off in Church Features when the church has its own website: visitors get the login page, and members keep the member portal. A new site starts with the public website off
+- Turn each shipped website page off in Churchit Features: the page answers "Page not found" and its menu, footer and portal links go
+- Turn the whole public website off in Churchit Features when the church has its own website: visitors get the login page, and members keep the member portal. A new site starts with the public website off
 - A Watch Live page (/live) that plays the church's live stream, or a branch's parent's, and a Watch live button on streamed events in the calendar
 - Publishable missionary profiles with sensitive-info redaction
 - One look for the website and the member app, set like a printed bulletin, in a palette the church picks: **Churchit** (the default), **Harbor**, **Meadow**, **Indigo**, **Vesper** or **Slate**, or Frappe's plain **Standard** colors. Pick one in the theme picker under Website Settings → Website Theme, preview it first, or duplicate a theme and change its colors. Each has a light and a dark mode; visitors switch with the sun/moon button in the navbar, and it follows their system setting until they do
 - A home page that welcomes visitors: when and where the church meets, what is coming up, recent sermons with the podcast, announcements, ministries, next steps and how to visit. It is built from blocks that a church moves, retitles or hides in the desk, as with Frappe's own page blocks
 - Website pages update by themselves when staff publish or change an event, a sermon or announcements: the home page, the Calendar, the Sermons, Announcements and Register pages
 
-### Functions (Events) & Attendance
-- Function (event) tracking with types, scheduling, person & item sign-ups, check-ins, and attendance tracking
+### Events & Attendance
+- Event tracking with types, scheduling, person & item sign-ups, check-ins, and attendance tracking
 - Event registration: guests and members register on the public Register page between open and close dates (the page is not in the website menu until you add it), and bring their household or others they name
-- A capacity for each function and each selection (such as Adult or Child), limited sign-up items, a waitlist that fills freed seats, and sign-up approval by staff
-- Prices for selections and items, discount codes, early bird and group discounts, a one-click Freely Given discount that makes a function free, and online payment with a Pay now link; Finance records offline payments and refunds
+- A capacity for each event and each selection (such as Adult or Child), limited sign-up items, a waitlist that fills freed seats, and sign-up approval by staff
+- Prices for selections and items, discount codes, early bird and group discounts, a one-click Freely Given discount that makes an event free, and online payment with a Pay now link; Finance records offline payments and refunds
 - Registration questions for each attendee, a confirmation email with a calendar file, and reminders by email and text before the event
 - Check-In Station: search by name or phone number or scan a Member QR Card, check whole families in with a tap, and add first-time visitors on the spot after the station offers people already on file. Each person shows their grade and allergies, and check-in volunteers also see medical notes and an emergency contact
 - A live list at the station that shows the check-ins and checkouts of other stations within seconds, with photos, the booked rooms and a name or code filter. From it, undo, reprint, check out people who have no pickup tag, and page a child's parents by text or email
 - Pickup: verify a pickup code, typed or scanned from the QR code on the pickup tag, and record who collected each child. Authorized Pickups and Pickup Restrictions say who may and who may not collect a child, and only a Church Manager can override a restriction
-- Age and grade limits on a function, room capacity from its room bookings (warn or block), and a headcount for people in the room who are not checked in by name: the attendance total uses the larger count
-- Volunteer check-in from a Team tab that lists the function's accepted ministry team, with the position on the volunteer's name tag
-- Self check-in kiosk: a family types its phone number on a tablet at the door, picks who to check in, and takes its name tags. Only Function types that allow self check-in, and only from a set number of minutes before the start to the end
-- Pre check-in: a member opens Check-in in the member app, picks who is coming to today's function and shows a QR code at the Check-In Station or the kiosk. The code works only until the function ends
+- Age and grade limits on an event, room capacity from its room bookings (warn or block), and a headcount for people in the room who are not checked in by name: the attendance total uses the larger count
+- Volunteer check-in from a Team tab that lists the event's accepted ministry team, with the position on the volunteer's name tag
+- Self check-in kiosk: a family types its phone number on a tablet at the door, picks who to check in, and takes its name tags. Only Event types that allow self check-in, and only from a set number of minutes before the start to the end
+- Pre check-in: a member opens Check-in in the member app, picks who is coming to today's event and shows a QR code at the Check-In Station or the kiosk. The code works only until the event ends
 - Name tags: printed per check-in through the browser's print dialog (any printer), or silently in ZPL to Zebra label printers such as the ZD421 via Zebra Browser Print, QZ Tray, or straight over the network. Optional pickup codes for children's ministry print on each tag and on a parent pickup tag; a household keeps one code for the day. Each kind of check-in (Regular, Guest, Volunteer) can print its own tag. The label layouts are Print Formats a church can copy and customize
-- Recurring functions: every n days, weeks, months or years, on a day of the month or a weekday of the month (the second Sunday), created weeks ahead for the calendar, with skip dates and room bookings
-- Calendar view (Private & Public). The public calendar shows the rooms, a map, an online meeting link and a link to open each function, and it can include the functions of branch churches
+- Recurring events: every n days, weeks, months or years, on a day of the month or a weekday of the month (the second Sunday), created weeks ahead for the calendar, with skip dates and room bookings
+- Calendar view (Private & Public). The public calendar shows the rooms, a map, an online meeting link and a link to open each event, and it can include the events of branch churches
 - A public calendar feed that visitors subscribe to in their phone or computer calendar, for the whole church or one published ministry, with Subscribe and Download .ics links on the Calendar page
-- Link-only functions that do not show on the calendar, the feed, the home page or the Register list, but open from their link
+- Link-only events that do not show on the calendar, the feed, the home page or the Register list, but open from their link
 - Attendance types (Confirmed, Assumed, Absent, etc.)
 - Songs with authors, copyright, key, tempo and themes as tags, and a Song Usage report that counts displayed, printed, streamed and recorded uses to copy into CCLI
 - Song arrangements with ChordPro chord charts in any key, and slides made from the chart
-- Rehearsal charts, recordings and links on each song, which only the people serving at a function with the song can open
+- Rehearsal charts, recordings and links on each song, which only the people serving at an event with the song can open
 - Import ChordPro and SongSelect (.usr) song files, add any of 33 public-domain hymns with chord charts and slides, and export songs as OpenLyrics (FreeShow, OpenLP, Quelea) or ChordPro
 - Service plans with song keys, arrangements, section headers and notes for the team
-- Reports: attendance by function, attendance by person, function count by type
+- Reports: attendance by event, attendance by person, event count by type
 
 ### Ministry Teams
 - Ministry team positions (e.g. Greeter, Usher, Nursery Worker) with the people who can fill each one, and an optional background check rule
-- Team needs on each function, copied to recurring functions from their template
+- Team needs on each event, copied to recurring events from their template
 - Assignments that ask one person to fill one position, with warnings for blocked dates, double booking, missing background checks, the monthly limit and missing email addresses
 - Fill Open Needs: one click asks free people from each position's roster, those who served longest ago first
 - Request and reminder emails with accept and decline links that work without signing in, texts to people who agreed to get them, and an email to the ministry's coordinator for each decline
 - Volunteers who cannot come ask someone else on the team to take their place, from the portal or the request email
-- A portal page where members answer their requests, see the plan, notes and rehearsal media of each function they serve at, block out dates once or on repeat (weekly, every other week, or monthly on the same weekday), and set how many times a month they serve in each position
-- A calendar link that shows each member the functions they accepted in their phone or computer calendar
-- Email the Team on a function: one email, in BCC, to everyone asked to serve who has not declined
-- Ministry Team Schedule report: what each function needs, who is asked, and which places are still open
-- Ministry Team Grid report: several weeks of positions and functions in one grid, with a click to fill an open place
+- A portal page where members answer their requests, see the plan, notes and rehearsal media of each event they serve at, block out dates once or on repeat (weekly, every other week, or monthly on the same weekday), and set how many times a month they serve in each position
+- A calendar link that shows each member the events they accepted in their phone or computer calendar
+- Email the Team on an event: one email, in BCC, to everyone asked to serve who has not declined
+- Ministry Team Schedule report: what each event needs, who is asked, and which places are still open
+- Ministry Team Grid report: several weeks of positions and events in one grid, with a click to fill an open place
 
 ### Sermons & Presentations
 - Sermon management with slides referencing any church document
@@ -147,8 +147,8 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 - Sermon podcast: an RSS feed at /podcast.xml of each church's published sermons with audio, for Apple Podcasts, Spotify and other podcast apps
 
 ### Bulletins
-- Printed bulletins per function: a half-fold Letter sheet with a cover image, verse of the week, welcome and announcements
-- Sections switched on per bulletin, with defaults in Bulletin Settings: contact information, church verse, order of worship, church leadership by configurable roles, upcoming functions, ministries, missionary of the week (rotated weekly, with override), picked prayer requests, birthdays and anniversaries, and a 2-up sermon handout insert
+- Printed bulletins per event: a half-fold Letter sheet with a cover image, verse of the week, welcome and announcements
+- Sections switched on per bulletin, with defaults in Bulletin Settings: contact information, church verse, order of worship, church leadership by configurable roles, upcoming events, ministries, missionary of the week (rotated weekly, with override), picked prayer requests, birthdays and anniversaries, and a 2-up sermon handout insert
 - Published bulletins for members of the church, to read in the browser or download as a PDF
 - Public announcements: a bulletin can share its announcements, and nothing else, on the Announcements page
 
@@ -209,7 +209,7 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 - Equipment loans: check equipment out and in on its booking, and an Assets on Loan report that shows late returns first
 - Asset tracking (location, details, status)
 - Room booking with approvers for each room, blocked times, and conflicts that an approver resolves by keeping one booking or sharing the room
-- Equipment booking (bookable Church Assets) with a room or on its own, and several rooms for a Function from one dialog. Each church names its rooms freely, so two campuses can each have a Sanctuary
+- Equipment booking (bookable Assets) with a room or on its own, and several rooms for an event from one dialog. Each church names its rooms freely, so two campuses can each have a Sanctuary
 - Room setups (such as Banquet or Theatre) and room questions on each booking, and a Setup Sheet to print for the people who set up the room
 - A room calendar in the desk, a Room Usage report, and a Book a Room page where members ask for a room
 - Letter tracking from people and missionaries
@@ -217,10 +217,10 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 ### Reports
 - Churches overview (people and family counts)
 - People report (filterable by name, family, role, membership, baptism)
-- Function attendance by type and by person, with a group filter
-- Function Registrations: one row per attendee with the status, the payment and a column for each question
+- Event attendance by type and by person, with a group filter
+- Event Registrations: one row per attendee with the status, the payment and a column for each question
 - Group attendance: meetings held, average attendance and attendance rate for each group
-- Function count by type
+- Event count by type
 - Room Usage: one row per room booking in a date range with its room, equipment, hours, status and requester
 - Weekly Metrics: a stored record of each week's attendance, first-time visitors, members, people in groups and serving, and giving, with charts on the Summary workspace
 - Church directory (printable, with photos, roles, family grouping, and other options)
@@ -229,13 +229,13 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 ### Administration
 - Role-based access: a Church Manager, desk roles for staff (Staff, People Editor, Pastoral Care, Finance, Check-In) bundled into role profiles, Church User for portal members, and Church Check-In Kiosk for a self check-in device
 - Optional multi-church mode: branch or satellite churches under one main church, with every record and user scoped to a church (parent-church users can include branches), per-church emails and notifications, and a Locations switcher on the public website
-- A people directory shared by every church: any church can look up a person or family, only their own church can change them, and a Church Features option keeps each church's people private instead
+- A people directory shared by every church: any church can look up a person or family, only their own church can change them, and a Churchit Features option keeps each church's people private instead
 - Songs, sermons, vendors, rooms, assets, funds and ministries can be shared with every church, so branches reuse the main church's library and give to joint funds, while each gift and expense keeps the church that gave or spent it
 - AI is off by default. A Church Manager or System Manager turns it on in AI Settings, and until then Frappe's MCP server stays closed for every app on the site. When AI is on and a System Manager opens MCP, a Church Manager, a System Manager or a person with the Church AI User role can connect an AI app, such as Claude or ChatGPT. The app can see and change everything its user can see and change, and a hosted app sends what it reads to the company that runs it. AI Settings says this before anyone turns AI on. System Managers hear when a person connects an AI app, and the Connected AI Apps report lists the connections. See "AI and your church's data" in Manual: Foundations, and the unpublished starter page "How We Use AI". The [`skills/churchit`](skills/churchit) folder teaches an AI app how to work with Churchit.
 - A connected AI app can answer the weekly office questions (first-time guests with no follow-up, people not seen, birthdays and anniversaries, groups that need attention, open team positions and what needs your attention this week), make a smart list from a sentence, brief you on a person or a group, and draft a record or a change. A draft is a link that opens the form filled in and not saved. You check it and save, and the timeline then says that AI helped. Churchit never saves a record for an AI app. A button on the AI Access panel lets a System Manager add one sentence to System Settings Agent Instructions, so that each app reads Churchit's guide first. "Connect an AI app" in Manual: Foundations has a dated list of apps (Claude, ChatGPT, Gemini, LM Studio, Open WebUI, Claude Code and frappectl) with the plan, the training setting to turn off and where the data goes.
 - On a Frappe with Flow, Frappe's AI agents (in the development version of Frappe), the same switch stops new Flow chats, Flow triggers and new Flow knowledge sources, and a new Flow chat asks before each change. Churchit refuses a Flow knowledge source on a DocType in the Blocked from Flow Knowledge list of AI Settings, which starts with the records that hold data about people, and warns about a source on other church records. It warns about a Flow trigger that runs as Administrator or watches text that guests or members write, on the trigger and on the AI Access panel. Each Flow Model gets a Privacy Label, your note on what its provider does with the data, and the AI Access panel warns about a model that is Unknown or may train. "AI Setup for System Managers" in Manual: Foundations has a dated guide to AI providers and says how to set a spend limit. The Docker setup can start the Flow server that Flow needs ([Flow server for AI](deploy/README.md#flow-server-for-ai-optional)).
 - On a Frappe with Flow, Churchit adds three agents once a System Manager saves a chat model: Church Office, Writer and Private Work. Church Office is for your staff. It reads with your own permissions, answers the same office questions and gives draft links, and it has no web, memory or write tool. Writer and Private Work have no tools. When AI is on and Flow Knowledge Settings has an enabled embedding model, Churchit adds its manuals to Flow, so that Church Office answers how-to questions from them. Flow sends the manual text, and no church records, to that model.
-- On a Frappe with Flow and with AI turned on, Churchit's own AI buttons in the desk ask a model for a suggestion, and a person checks it and saves it. They are Describe People (a People list from a sentence), Brief Me (on a person or a group), Draft Note With AI (a Person Note or a Visitation Log from rough notes), Suggest Mapping (the headings of an import file), Find Action Items (Church Tasks from Meeting Minutes), Draft with AI (write, shorten, change the tone of or translate a text field, and alt text for a web page), Study with AI (discussion questions, a summary, handout blanks, a devotional and a post from a sermon), Describe the Form and Describe the Process (a Question Set or a Follow-up Workflow from a sentence), Explain (a report), Suggest Songs (up to 8 songs of your own list for a function), Suggest Type (an expense type from the notes and a vendor ticked Is a Business), Explain Match (why two possible duplicates may be one person), Suggest Fixes (a corrected email address or phone number for the People Data Quality report), Read Card with AI (a photo of a returned Contact Verification card) and Translate with AI (a draft translation of a public web page, which someone fluent must check). Nothing saves or sends by itself, and each run is a chat in the person's own Flow chat list, which nobody can continue or share. A request goes to the Writer agent, or to Private Work when it holds a record of a DocType in the Only for Local or Zero Retention Models list of AI Settings (care, counseling, notes, prayer, giving, background checks, meeting minutes and connection cards, by default). Churchit refuses a request when the Privacy Label of the agent's model is too weak. The AI never writes a sermon or a prayer.
+- On a Frappe with Flow and with AI turned on, Churchit's own AI buttons in the desk ask a model for a suggestion, and a person checks it and saves it. They are Describe People (a People list from a sentence), Brief Me (on a person or a group), Draft Note With AI (a Person Note or a Visitation Log from rough notes), Suggest Mapping (the headings of an import file), Find Action Items (Tasks from Meeting Minutes), Draft with AI (write, shorten, change the tone of or translate a text field, and alt text for a web page), Study with AI (discussion questions, a summary, handout blanks, a devotional and a post from a sermon), Describe the Form and Describe the Process (a Question Set or a Follow-up Workflow from a sentence), Explain (a report), Suggest Songs (up to 8 songs of your own list for an event), Suggest Type (an expense type from the notes and a vendor ticked Is a Business), Explain Match (why two possible duplicates may be one person), Suggest Fixes (a corrected email address or phone number for the People Data Quality report), Read Card with AI (a photo of a returned Contact Verification card) and Translate with AI (a draft translation of a public web page, which someone fluent must check). Nothing saves or sends by itself, and each run is a chat in the person's own Flow chat list, which nobody can continue or share. A request goes to the Writer agent, or to Private Work when it holds a record of a DocType in the Only for Local or Zero Retention Models list of AI Settings (care, counseling, notes, prayer, giving, background checks, meeting minutes and connection cards, by default). Churchit refuses a request when the Privacy Label of the agent's model is too weak. The AI never writes a sermon or a prayer.
 - On a Frappe with Flow and with AI turned on, AI can read a photo of a paper connection card into a draft that a person checks beside the photo. Otherwise, or whenever staff prefer, Copy by Hand opens a new Connection Card with the photo at the top for a person to type. The photo is a private file. It goes only to a model labelled Zero retention or Local while Connection Card Photo is in the Only for Local or Zero Retention Models list, as it is by default. The draft becomes a Connection Card only when a person saves it. How well a model reads real handwriting is not measured yet; the target is 90 percent of the fields right on 20 cards.
 - On a Frappe with Flow and with AI turned on, a staff member can turn on a Weekly AI Note on the Summary workspace. Each Monday AI writes five sentences from the numbers of the 6 weeks before this week (attendance, first-time visitors, people serving, the person's own open follow-ups and prayer requests that wait), with no giving figures, names or record text, and the note arrives in the bell and by email with links to the lists behind the numbers.
 - On a Frappe with Flow and with AI turned on, Churchit can suggest the next step on a new prayer request (a type, urgency, flags and a wording for the whole church that the AI is asked to keep free of names), on a new care request (a category and urgency) and on a new follow-up card from a connection card or a form (a workflow, a reason and a first email to open as a draft). It is off until a Church Manager ticks it and names a reviewer for each church (with more than one church, a Church Manager with no church restriction or a System Manager). Only Church Pastoral Care, Church Manager and System Manager users read a suggestion on a request. A background job runs it as the reviewer, only on a model whose Privacy Label allows the records, and a Private prayer request never goes. AI never replies, publishes, sends or assigns, except that a possible risk of harm on a prayer request assigns its suggestion, not the request, to Church Pastoral Care. AI can miss a risk, so staff read every request.
@@ -307,7 +307,7 @@ The member portal at /portal is an app that the build makes (it needs Node and Y
 
 Frappe makes PDFs with wkhtmltopdf. On a server without it, the bulletin PDF uses Frappe's Chrome engine instead, which downloads Chromium into the bench the first time. To use a Chromium that is already installed, set `chromium_path` in `common_site_config.json`.
 
-Churchit cannot share a site with an app that ships a doctype, report or other standard record of the same name. Today this includes Frappe Learning (Function) and Frappe Suite (Email Address, Slide). Installing Churchit on such a site, or installing such an app on a Churchit site, stops with an error that names the shared records.
+Churchit cannot share a site with an app that ships a doctype, report or other standard record of the same name. Installing Churchit on such a site, or installing such an app on a Churchit site, stops with an error that names the shared records.
 
 #### Churchit and ERPNext on one site
 
@@ -335,11 +335,27 @@ When both apps are on one site:
 | Gender | Churchit keeps only Male, Female and Unknown. Installing Churchit on an ERPNext site deletes the other genders, so update the employees and contacts that used one. |
 | Apps screen | Every desk user sees an ERPNext tile. Users without ERPNext roles cannot use it. Desk users who can open Summary go to Summary after login. Other desk users go to their own default. |
 
-Churchit renamed four records so that ERPNext and Frappe HR can use their names. For ERPNext, **Budget** is now **Church Budget**, **Location** is now **Church Location**, and the **Open Work Orders** report is now **Open Church Work Orders**. For Frappe HR, **Skill** is now **Church Skill**. Migrate moves the records, the links to them, your customizations, each user's list settings, and the Report Builder reports, number cards, dashboard charts, saved list filters and Kanban boards of the renamed doctypes. Update anything else that uses the old names, such as Client Scripts, Server Scripts, query reports, bookmarks (`/desk/budget`, `/desk/skill`) and API calls (`/api/resource/Location`, `/api/resource/Skill`).
-
 **MCP after an update:** Churchit closes Frappe's MCP server (**System Settings > AI Agents > Enable MCP**, which a Frappe 16 update turned on in October 2026) until a church turns on AI. MCP is one setting for the site, so ERPNext and the other apps on the site lose MCP too. To open it again, turn on AI in **Settings > Module Settings > AI Settings**, then tick **Enable MCP** in System Settings. Only a Church Manager, a System Manager or a person with the new **Church AI User** role can then connect an AI app; give that role on the User record to the other people who need it. Each System Manager gets one bell notice that says so.
 
 To make the site reachable from the internet with your own domain, see [Setting up a public domain](#setting-up-a-public-domain).
+
+### Updating to the Cit names
+
+Every Churchit doctype and module now has an internal name that starts with "Cit ", such as `Cit Person` and `Cit People`. The desk still shows the same names, except:
+
+- Function is now Event. Its form shows **Church Event**, and the other Function names change in the same way, such as **Event Sign-Up** and the **Event Registrations** report.
+- Church Asset, Church Budget, Church Location, Church Skill, Church Task and Church Task Item lose "Church".
+- Church Features is now **Churchit Features**.
+
+To update:
+
+1. First update to the last release before this change, and migrate. If you skip this step, the migrate of this update stops with an error. Keep the backup you made.
+2. Pause the scheduler and let the job queue empty. Restart the workers with the new code before you migrate. If a failed update leaves a site half renamed, restore the backup. Never run the old code on that site.
+3. Update and migrate. Migrate moves your data, the links to it, your settings, translations, and your saved reports, Save As copies and cards to the new names. It also updates the copies your church made of Churchit's Notifications where their text still matches, and the renamed fields where charts, calendar views and customizations name them. Each line it could not update is listed in Error Log under a title that starts with "Churchit rename:".
+4. Browsers keep Churchit's desk scripts for up to 12 hours. After the update, every desk user must hard-refresh (Ctrl+Shift+R) or clear the browser cache. Reload every open kiosk tab.
+5. Change your Client Scripts, Server Scripts and API calls to the new internal names, such as `frappe.get_all("Cit Person")` or `/api/resource/Cit%20Person`. Desk addresses change too: `/desk/person` is now `/desk/cit-person`. Also check the Notifications, Email Templates, Print Formats and Web Pages that your church wrote itself, and the Error Log entries from step 3. They must use the renamed fields: `function` is now `event`, `function_name` is now `event_name`, and so on. The API names follow the doctype in the same way: `function` becomes `event` in method parameters, response keys, report filters (`function_type` is now `event_type`) and template variables. The member page `/function-sign-up` is now `/event-sign-up`, and registration links use `?event=` (`/register?event=<ID>`). Old links and bookmarks stop working, so send the new links again. New events are numbered `EVT-` and new sign-ups `ESU-`. Existing records keep their numbers. The Notification "Church Task Due" is now "Task Due".
+
+For developers: `scripts/rename_to_cit.py` converts a branch that started before this change.
 
 ### Online payments (optional)
 
@@ -374,7 +390,7 @@ Until the Payments app is installed, **Giving Settings** shows a notice, and Chu
 
    Combine profiles when one person has several jobs. Open the `Role Permissions Manager` to see exactly what each role can do.
 4. Members do not need a desk login. Use **Invite to Portal** on their Person. It gives them the `Church User` role, which reaches the portal and their own records only.
-5. The public website starts off, because most churches already have a website. Visitors who are not signed in get only the login page, and members keep the member portal. To open the website, type `Church Features` in the search bar, clear **Turn Off the Public Website** in the **Website Pages** section and save.
+5. The public website starts off, because most churches already have a website. Visitors who are not signed in get only the login page, and members keep the member portal. To open the website, type `Churchit Features` in the search bar, clear **Turn Off the Public Website** in the **Website Pages** section and save.
 
 ### Setting up a public domain
 
@@ -399,7 +415,7 @@ Putting a site on the internet has security risks. Use a strong `Administrator` 
 
 The public pages (Home, Beliefs, Sermons, Missions, Ministries) are `Web Page` records, created once when the app is installed. They belong to your church: edit them freely, and upgrades will not overwrite them.
 
-- Open **Website → Web Page** and pick a page. The content is in **Main Section (HTML)**. Content Type is `HTML` with **Dynamic Template** checked, so the HTML is a Jinja template that can read published records, e.g. `{% set sermons = frappe.get_all("Sermon", filters={"publish": 1}) %}` or `{% set church = get_church() %}`. The page then updates itself as you publish records.
+- Open **Website → Web Page** and pick a page. The content is in **Main Section (HTML)**. Content Type is `HTML` with **Dynamic Template** checked, so the HTML is a Jinja template that can read published records, e.g. `{% set sermons = frappe.get_all("Cit Sermon", filters={"publish": 1}) %}` or `{% set church = get_church() %}`. The page then updates itself as you publish records.
 - For a page you would rather write by hand, switch Content Type to `Rich Text` or `Markdown` and use the editor instead.
 - Per-page styles go in the **Custom CSS** tab (tick *Insert Style*). The site-wide look is the Website Theme, chosen in Website Settings.
 - To get a shipped page back to its original look, copy the template from [`churchit/patches/after_install/templates/`](churchit/patches/after_install/templates/) into **Main Section (HTML)**. Those files are also a good starting point for a new page.
@@ -425,7 +441,7 @@ Disclaimer:This app was developed pre-AI but AI is used in current development o
 
 Contributions are very welcome! If you plan any large contributions, please let me know first so we can coordinate and make the chances of a merged pull-request more likely.
 
-- Doctype Naming: I've generally been using a single fieldname for the doctype names when the records in the doctype have low chance of clashing. If there is a higher chance of clashing, I've been using multiple fields in the name along with a `{#}` auto increment. The number of digits in the auto-increment are just sane values that should never be exceeded. I then specify the Title Field in the View Settings, and check the `Show Title in LInk Fields` option. This mostly hides the autonumber name from the user and lets the user only see the not-so-confusing name specified in the `Title Field` (sometimes I create a custom field to concatenate values - since the `Title Field` cannot take multiple fields at once afaik.)
+- Doctype Naming: the name of a new doctype is "Cit " and its English label, such as `Cit Person`. The desk shows the label, so add it to `churchit/translations/en.csv` and to each `churchit/locale/*.po` (see "Adding a doctype" in `AGENTS.md`). For the names of its records, I've generally been using a single fieldname when the records in the doctype have low chance of clashing. If there is a higher chance of clashing, I've been using multiple fields in the name along with a `{#}` auto increment. The number of digits in the auto-increment are just sane values that should never be exceeded. I then specify the Title Field in the View Settings, and check the `Show Title in LInk Fields` option. This mostly hides the autonumber name from the user and lets the user only see the not-so-confusing name specified in the `Title Field` (sometimes I create a custom field to concatenate values - since the `Title Field` cannot take multiple fields at once afaik.)
 
 ## Before you open a pull request
 
@@ -459,10 +475,11 @@ See `AGENTS.md` for the cross-cutting rules that are easy to miss, especially ch
 If you work with Claude Code, the `churchit-contributing` skill (`.claude/skills/`) guides each change through these rules, and the `churchit-reviewer` agent (`.claude/agents/`) checks your branch before you open the pull request.
 
 ## Steps for adding a new doctype:
+  - Name the doctype "Cit " and its English label, and add the label to `churchit/translations/en.csv` and to each `churchit/locale/*.po` (see Doctype Naming above).
   - Add a doctype description on the settings tab
   - Add fields for the doctype (if necessary add field descriptions).
   - Add permissions to the doctype for `Church Manager` and for the desk role that owns its area, and read for `Church Staff` if staff look it up. Give `Church User` only `if_owner` rights, for records a member makes on the portal. See "Roles" in `AGENTS.md`. (Not necessary for child tables)
-  - If the records belong to one church, add a `church` Link to `Church` (`hidden: 1`, `in_standard_filter: 0`; `fetch_from` the parent link with `read_only: 1` when the record hangs off another church-scoped record). `Church Features` reveals it in multi-church mode and `churchit.church_scope.ensure_church` fills it. Reports over the doctype must go through `churchit.church_scope` and spread `church.report_filters()` into their filters.
+  - If the records belong to one church, add a `church` Link to `Cit Church` (`hidden: 1`, `in_standard_filter: 0`; `fetch_from` the parent link with `read_only: 1` when the record hangs off another church-scoped record). `Cit Features` reveals it in multi-church mode and `churchit.church_scope.ensure_church` fills it. Reports over the doctype must go through `churchit.church_scope` and spread `church.report_filters()` into their filters.
   - Read church-scoped records with `frappe.get_list`, which applies the reader's church for you. `frappe.qb`, `frappe.get_all` and `frappe.db.count` carry no permission filter, so scope those yourself with `churchit.church_scope` (`scoped()` for query builder, `church_query_filters()` for the reader's churches, `church_filters()` for one known church). `tests/test_church_scope_hygiene.py` fails on an unscoped one until it is scoped or the function holding it carries a `# church-scope:` comment with the reason it is safe. See "Reading data" in `AGENTS.md`.
   - Add the doctype to the relevant workspace and to its module's sidebar in `churchit/<module>/sidebar/`. (not necessary for child tables)
   - Document the doctype in the module's manual, in Markdown under `manual/<module>/`. The manuals are the in-app documentation, so update them whenever user-facing behavior changes. `python docs/build_manuals.py` (the pre-commit hook runs it) builds the `Manual: <Module>` workspace from the Markdown. Then run `bench migrate`.
@@ -486,7 +503,7 @@ We use fixtures to load data/configurations that the user should not change. If 
 - `Role Profile`: church-specific user role profiles
 - `Property Setter`: customizations to built-in Frappe doctypes
 
-The Property Setters that reveal the `church` field once multi-church is enabled are deliberately not fixtures: `Church Features` creates and removes them on the site, so a single-church site never carries them.
+The Property Setters that reveal the `church` field once multi-church is enabled are deliberately not fixtures: `Cit Features` creates and removes them on the site, so a single-church site never carries them.
 
 To add a new fixture, add an entry to the `fixtures` list in `hooks.py` and run:
 ```bash
@@ -495,7 +512,7 @@ bench export-fixtures --app churchit
 
 ### After-install data: user-owned starter data (applied once, on new installs only)
 
-We use `patches/after_install/` for shipping default documents. Users can modify or delete them freely and they will not be recreated on migration or upgrade. Examples: function types, Bible translations, web pages, etc.
+We use `patches/after_install/` for shipping default documents. Users can modify or delete them freely and they will not be recreated on migration or upgrade. Examples: event types, Bible translations, web pages, etc.
 
 This data is loaded by the `after_install` hook (`churchit.patches.after_install.execute`) which runs only when the app is first installed on a new site. Existing sites are not affected.
 
@@ -527,8 +544,8 @@ import frappe
 
 
 def execute():
-	if not frappe.db.exists("Function Attendance Type", "Livestream"):
-		frappe.get_doc({"doctype": "Function Attendance Type", "type": "Livestream"}).insert()
+	if not frappe.db.exists("Cit Event Attendance Type", "Livestream"):
+		frappe.get_doc({"doctype": "Cit Event Attendance Type", "type": "Livestream"}).insert()
 ```
 
 Then append to `patches.txt` (always append, never insert above existing entries):
@@ -552,8 +569,8 @@ import frappe
 
 
 def execute():
-	if frappe.db.exists("Event Attendance Type", "Old Type"):
-		frappe.delete_doc("Event Attendance Type", "Old Type", force=True)
+	if frappe.db.exists("Cit Event Attendance Type", "Old Type"):
+		frappe.delete_doc("Cit Event Attendance Type", "Old Type", force=True)
 ```
 
 Then append to `patches.txt` (always append, never insert above existing entries):

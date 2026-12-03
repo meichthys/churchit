@@ -58,7 +58,7 @@ Record birth, baptism, membership, marriage and death in the **Life Events** tab
 
 - A date cannot be in the future, and a death or wedding cannot be before the birth. A person has one Birth and one Death event. The Birth, Death and Wedding types cannot be renamed or deleted, because Churchit fills in fields from them.
 
-- When you add a person who has died to a function's attendance after the date of death, or to a group, a sign-up or a pledge, Churchit saves it with an orange warning. History is often entered late.
+- When you add a person who has died to an event's attendance after the date of death, or to a group, a sign-up or a pledge, Churchit saves it with an orange warning. History is often entered late.
 
 **Life Stage** is Adult or Child. It comes from the person's household role in their family, or else from their age: a person is an Adult from the **Adult Age** in **People Settings** (18 at first). Ages and life stages update every night.
 
@@ -245,7 +245,7 @@ You cannot undo Remove Personal Data.
 
 - The person leaves their family and their spouse, and loses their relationships. A family with no members left is anonymized too.
 
-- Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on function sign-ups are removed, also on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name.
+- Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on event sign-ups are removed, also on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name.
 
 - Emails and texts sent to the person lose their address and text. Other records that name the person keep the link but lose the person's name and email.
 

@@ -119,11 +119,11 @@ Share With Church does not publish the letter anywhere. Letters are for the chur
 A prayer letter from the Smiths arrives by email. You attach it and tick Share With Church. On Sunday the pastor reads it from the pulpit. On Monday you type Sunday's date in Shared Date, and the letter leaves the Letters Not Yet Read list.
 :::
 
-Use the **Related Documents** table for other records about the missionary, such as a Person, a [Function](../ministries/functions.md) or a [Collection](../finances/collections.md).
+Use the **Related Documents** table for other records about the missionary, such as a Person, an [Event](../ministries/events.md) or a [Collection](../finances/collections.md).
 
 ## Where missionaries show up
 
-- **Website**: the Missions page shows the published missionaries that are not Inactive or Sensitive. The page goes away when your church turns Missions off in **Church Features**.
+- **Website**: the Missions page shows the published missionaries that are not Inactive or Sensitive. The page goes away when your church turns Missions off in **Churchit Features**.
 
 - **Bulletin**: the Missionary of the Week changes each week, in turn through the missionaries in title order. Churchit skips Inactive missionaries, missionaries whose Support End Date has passed and, unless Bulletin Settings allows it, Sensitive ones. You can choose another missionary on the bulletin. A Sensitive missionary chosen by hand cannot be saved unless Bulletin Settings allows it. The bulletin shows the photo, the country, the agency and the Mission Statement.
 

@@ -21,7 +21,7 @@ from churchit.ai.exposure import get_churchit_agent_lines
 from churchit.ai.flow_models import is_flow_ready
 from churchit.ai.manual_knowledge import KNOWLEDGE_BASE
 from churchit.ai.switch import SETTINGS, has_flow
-from churchit.church_foundations.church_access import set_user_church
+from churchit.cit_foundations.church_access import set_user_church
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_person, make_two_churches
 
 OFFICE = "churchit/Church Office"
@@ -211,8 +211,8 @@ class TestOfficeTools(FlowAgentsTestCase):
 		"""Arguments for each churchit tool, by its function name."""
 		return {
 			"get_agent_guide": {},
-			"propose": {"doctype": "Group", "values": {"group_name": GROUP_NAME}},
-			"get_smart_list_url": {"filters": [["Person", "first_name", "=", "_Test Office"]]},
+			"propose": {"doctype": "Cit Group", "values": {"group_name": GROUP_NAME}},
+			"get_smart_list_url": {"filters": [["Cit Person", "first_name", "=", "_Test Office"]]},
 			"get_smart_list_people": {"report": "_Test Office Report"},
 			"first_time_guests_without_follow_up": {},
 			"people_not_seen": {},
@@ -255,7 +255,7 @@ class TestOfficeTools(FlowAgentsTestCase):
 
 	def test_two_churches_get_their_own_people_and_groups(self):
 		"""Every church reads the whole directory, but a count of people covers the reader's churches."""
-		filters = [["Person", "first_name", "=", "_Test Office"]]
+		filters = [["Cit Person", "first_name", "=", "_Test Office"]]
 		readers = ((self.staff_a, self.group_a, self.group_b), (self.staff_b, self.group_b, self.group_a))
 		for reader, mine, theirs in readers:
 			with self.subTest(reader=reader):
@@ -282,13 +282,13 @@ class TestOfficeTools(FlowAgentsTestCase):
 			TOOL_CALLBACK,
 			session_id=chat.name,
 			tool="churchit__propose",
-			args={"doctype": "Group", "values": {"group_name": GROUP_NAME}},
+			args={"doctype": "Cit Group", "values": {"group_name": GROUP_NAME}},
 		)
 
 		self.assertFalse(answer["is_error"], answer["content"])
 		url = json.loads(answer["content"])["url"]
 		self.assertIn("?ai_draft=", url)
-		self.assertFalse(frappe.db.exists("Group", {"group_name": GROUP_NAME}))
+		self.assertFalse(frappe.db.exists("Cit Group", {"group_name": GROUP_NAME}))
 		frappe.set_user(self.manager_a)
 		draft = drafts.get_saved_draft(url.split("ai_draft=")[1])
 		self.assertEqual((draft["values"], draft["source"]), ({"group_name": GROUP_NAME}, MODEL))
@@ -301,7 +301,7 @@ def church_user(email: str, roles: tuple, church: str) -> str:
 
 
 def make_group(group_name: str, church: str) -> str:
-	group = {"doctype": "Group", "group_name": group_name, "church": church}
+	group = {"doctype": "Cit Group", "group_name": group_name, "church": church}
 	return frappe.get_doc(group).insert(ignore_permissions=True).name
 
 

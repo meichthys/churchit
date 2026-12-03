@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "creation": "2025-09-23 21:49:59.122163",
+ "description": "A letter sent to the church.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-communications",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "date",
+  "file",
+  "column_break_zdbp",
+  "is_private",
+  "share_with_church",
+  "shared_date",
+  "section_break_qmpt",
+  "content"
+ ],
+ "fields": [
+  {
+   "allow_in_quick_entry": 1,
+   "columns": 2,
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date Received",
+   "reqd": 1
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "columns": 3,
+   "fieldname": "file",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "File"
+  },
+  {
+   "fieldname": "column_break_zdbp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "description": "Keep this letter in the office. Do not read it to the church or publish it.",
+   "fieldname": "is_private",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Private"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "columns": 1,
+   "default": "0",
+   "depends_on": "eval:!doc.is_private",
+   "description": "If this letter should be shared with the church.",
+   "fieldname": "share_with_church",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Share With Church"
+  },
+  {
+   "depends_on": "eval:!doc.is_private",
+   "description": "The date the letter was shared to the church.",
+   "fieldname": "shared_date",
+   "fieldtype": "Date",
+   "label": "Shared Date"
+  },
+  {
+   "fieldname": "section_break_qmpt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "description": "Content of letter (if not sent as a file)",
+   "fieldname": "content",
+   "fieldtype": "Text Editor",
+   "label": "Content"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-15 05:39:22.959895",
+ "modified_by": "Administrator",
+ "module": "Cit Communications",
+ "name": "Cit Letter",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "idx",
+ "sort_order": "ASC",
+ "states": []
+}

@@ -53,7 +53,7 @@ const count = computed(
 	() => props.request.prayer_count + (prayed.value ? 1 : 0),
 );
 const pray = useFrappeAction<{ name: string }, { prayer_request: string }>(
-	"churchit.church_prayers.api.create_prayer",
+	"churchit.cit_prayers.api.create_prayer",
 );
 
 async function send() {

@@ -103,5 +103,5 @@ export interface LeaderView {
 	can_send_texts: boolean;
 }
 
-// Attendance types that count as present (church_ministries/attendance.py COUNTED_TYPES).
+// Attendance types that count as present (cit_ministries/attendance.py COUNTED_TYPES).
 export const COUNTED_ATTENDANCE = ["Confirmed", "Assumed", "Checked-In"];

@@ -26,7 +26,7 @@ class TestStatementsPage(FrappeTestCase):
 	def _statement(self, person, **values):
 		return frappe.get_doc(
 			{
-				"doctype": "Giving Statement",
+				"doctype": "Cit Giving Statement",
 				"person": person,
 				"from_date": PERIOD[0],
 				"to_date": PERIOD[1],
@@ -60,7 +60,7 @@ class TestStatementsPage(FrappeTestCase):
 		self.assertEqual(self._context().statement.name, mine.name)
 
 	def test_a_household_statement_opens_for_the_spouse(self):
-		family = frappe.get_doc({"doctype": "Family", "family_name": "_Test Portal Household"}).insert(
+		family = frappe.get_doc({"doctype": "Cit Family", "family_name": "_Test Portal Household"}).insert(
 			ignore_permissions=True
 		)
 		spouse = make_person("_Test Portal", "Spouse", family=family.name)

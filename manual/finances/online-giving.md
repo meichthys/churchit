@@ -101,7 +101,7 @@ Refund the gift at the payment processor first. Churchit does not send money bac
 
 ## Payments for sign-ups and forms
 
-A function sign-up or a form with a price takes an online payment through the same gateways (see the [Ministries manual](../ministries/README.md) for prices). Each payment comes in as a submitted collection with one row for the fund of the function or the form, and no person, so it is not on a giving statement.
+An event sign-up or a form with a price takes an online payment through the same gateways (see the [Ministries manual](../ministries/README.md) for prices). Each payment comes in as a submitted collection with one row for the fund of the event or the form, and no person, so it is not on a giving statement.
 
 When the gateway charged a wrong amount, or charged a record that is already paid, Churchit records nothing and alerts the Church Finance users. Each day it also alerts them about payments that a gateway charged but that are not recorded.
 

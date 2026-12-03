@@ -4,8 +4,8 @@
 import frappe
 from frappe.core.doctype.doctype.test_doctype import new_doctype
 
-from churchit.church_people.merge import merge_people
-from churchit.church_people.privacy import anonymize
+from churchit.cit_people.merge import merge_people
+from churchit.cit_people.privacy import anonymize
 from churchit.questions import NO, YES, get_fields, set_answers, validate_answers
 from churchit.tests.helpers import RollbackEachTest, ensure_root_church, force_single_church, make_person
 
@@ -25,7 +25,7 @@ ANSWERS = {"your_name": "Ann", "agrees_to_the_rules": 1}
 
 def make_question_set(title, questions=QUESTIONS, **values):
 	return frappe.get_doc(
-		{"doctype": "Question Set", "title": title, "questions": questions, **values}
+		{"doctype": "Cit Question Set", "title": title, "questions": questions, **values}
 	).insert(ignore_permissions=True)
 
 
@@ -45,7 +45,7 @@ class TestQuestions(RollbackEachTest):
 		cls.question_set = make_question_set("_Test Camp Questions").name
 
 	def test_answer_names_are_made_from_the_questions(self):
-		names = [row.fieldname for row in frappe.get_doc("Question Set", self.question_set).questions]
+		names = [row.fieldname for row in frappe.get_doc("Cit Question Set", self.question_set).questions]
 
 		self.assertEqual(names[:3], ["your_name", "anything_else", "t_shirt_size"])
 
@@ -137,14 +137,14 @@ class TestAnswersOnARecord(RollbackEachTest):
 		# Making a doctype commits, so it comes before every other write of the class.
 		drop_doctype(cls.doctype)
 		drop_doctype(cls.attendee_doctype)
-		person = {"fieldname": "person", "fieldtype": "Link", "options": "Person", "label": "Person"}
+		person = {"fieldname": "person", "fieldtype": "Link", "options": "Cit Person", "label": "Person"}
 		new_doctype(cls.attendee_doctype, fields=[person], istable=1).insert()
 		new_doctype(
 			cls.doctype,
 			fields=[
 				person,
 				{"fieldname": "attendees", "fieldtype": "Table", "options": cls.attendee_doctype},
-				{"fieldname": "answers", "fieldtype": "Table", "options": "Question Answer"},
+				{"fieldname": "answers", "fieldtype": "Table", "options": "Cit Question Answer"},
 			],
 			track_changes=1,
 		).insert()
@@ -170,7 +170,7 @@ class TestAnswersOnARecord(RollbackEachTest):
 
 	def get_answers(self, record):
 		return frappe.get_all(
-			"Question Answer",
+			"Cit Question Answer",
 			filters={"parenttype": self.doctype, "parent": record},
 			fields=["label", "answer"],
 			order_by="idx",

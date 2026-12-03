@@ -207,7 +207,7 @@ When someone is left out, Churchit's AI leaves out every record about them too: 
 
 - Text that only mentions a person, such as a note or meeting minutes about someone else, is not found.
 
-- Other churches can still read the people of a church in the shared People directory. To stop that, tick Keep People and Families Private to Each Church in Church Features.
+- Other churches can still read the people of a church in the shared People directory. To stop that, tick Keep People and Families Private to Each Church in Churchit Features.
 
 ## See what Churchit's AI sent
 

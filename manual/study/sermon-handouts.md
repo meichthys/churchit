@@ -3,7 +3,7 @@ title: Sermon Handouts
 emoji: ✍️
 sidebar_position: 5
 ---
-A Sermon Handout is a fill-in-the-blank outline of a sermon for listeners. It prints as the sermon notes insert of the [Bulletin](../communications/bulletins.md) of a Function that has the sermon on its schedule. It also shows on the sermon's page on the website.
+A Sermon Handout is a fill-in-the-blank outline of a sermon for listeners. It prints as the sermon notes insert of the [Bulletin](../communications/bulletins.md) of an Event that has the sermon on its schedule. It also shows on the sermon's page on the website.
 
 <picture>
   <source srcset="../../churchit/public/manual/study/sermon-handouts-dark.webp" media="(prefers-color-scheme: dark)">

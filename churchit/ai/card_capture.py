@@ -33,8 +33,8 @@ from churchit.ai.flow_models import is_flow_ready
 from churchit.ai.opt_outs import is_kept_away, refuse_kept_away
 from churchit.ai.switch import has_flow, is_ai_on, require_ai
 from churchit.ai.triage import get_choices, get_options
-from churchit.church_people.ai_actions import HOUR, JSON_ONLY, RUNS_AN_HOUR
-from churchit.church_people.doctype.connection_card_photo.connection_card_photo import (
+from churchit.cit_people.ai_actions import HOUR, JSON_ONLY, RUNS_AN_HOUR
+from churchit.cit_people.doctype.cit_connection_card_photo.cit_connection_card_photo import (
 	COPY,
 	FAILED,
 	PHOTO,
@@ -42,14 +42,14 @@ from churchit.church_people.doctype.connection_card_photo.connection_card_photo 
 	READY,
 	WAITING,
 )
-from churchit.church_people.doctype.person.person import get_display_name
+from churchit.cit_people.doctype.cit_person.cit_person import get_display_name
 
 FEATURE = N_("Card reading")
 JOB = "churchit.ai.card_capture.read_photo"
 STORE = "churchit.ai.card_capture.store"
-CARD = "Connection Card"
-INTEREST = "Connection Card Interest"
-RELATION = "Person Relation Type"
+CARD = "Cit Connection Card"
+INTEREST = "Cit Connection Card Interest"
+RELATION = "Cit Person Relation Type"
 # The Connection Card fields AI may fill. The consent ticks, the spam trap (website), the church and
 # the processing fields stay with a person.
 CARD_FIELDS = (

@@ -4,8 +4,8 @@
 // Draft with AI (churchit.ai.writing): a link beside each field that the boot names
 // (frappe.boot.churchit.ai_writing). It writes, shortens, changes the tone of or translates the
 // field's text, or writes alt text for a page's images, and fills the field unsaved when the person
-// chooses Use. The Sermon form's study helpers (churchit.church_study.ai) and a new Question Set's or
-// Follow-up Workflow's Describe button (churchit.church_setup.ai) are here too. Nothing is saved or sent.
+// chooses Use. The Sermon form's study helpers (churchit.cit_study.ai) and a new Question Set's or
+// Follow-up Workflow's Describe button (churchit.cit_setup.ai) are here too. Nothing is saved or sent.
 (function () {
 	const METHOD = "churchit.ai.writing.draft_text";
 	const LINK_CLASS = "churchit-ai-writing";
@@ -268,7 +268,7 @@
 				() =>
 					churchit.ai.run_action({
 						title: label,
-						method: "churchit.church_study.ai.study_helper",
+						method: "churchit.cit_study.ai.study_helper",
 						args: { sermon: frm.doc.name, purpose },
 						render: (result) => render_study(purpose, result),
 						on_use: (result) => use_study(frm, purpose, result),
@@ -306,7 +306,7 @@
 		if (purpose === "series_description") {
 			return frappe
 				.xcall("churchit.ai.drafts.propose", {
-					doctype: "Sermon Series",
+					doctype: "Cit Sermon Series",
 					name: frm.doc.series,
 					values: { description: frappe.markdown(result.text) },
 				})
@@ -424,21 +424,21 @@
 		});
 	}
 
-	frappe.ui.form.on("Sermon", { refresh: add_study_buttons });
-	frappe.ui.form.on("Question Set", {
+	frappe.ui.form.on("Cit Sermon", { refresh: add_study_buttons });
+	frappe.ui.form.on("Cit Question Set", {
 		refresh: (frm) =>
 			add_describe_button(
 				frm,
-				"churchit.church_setup.ai.draft_question_set",
+				"churchit.cit_setup.ai.draft_question_set",
 				__("Describe the Form"),
 				__("What should the form ask?"),
 			),
 	});
-	frappe.ui.form.on("Follow-up Workflow", {
+	frappe.ui.form.on("Cit Follow-up Workflow", {
 		refresh: (frm) =>
 			add_describe_button(
 				frm,
-				"churchit.church_setup.ai.draft_followup_workflow",
+				"churchit.cit_setup.ai.draft_followup_workflow",
 				__("Describe the Process"),
 				__("What should happen, step by step?"),
 			),

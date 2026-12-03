@@ -7,9 +7,9 @@ export interface SignUpItem {
 	is_limited: boolean;
 }
 
-export interface OpenFunction {
+export interface OpenEvent {
 	name: string;
-	function_name: string;
+	event_name: string;
 	start_date: string | null;
 	date_display: string;
 	date_long: string;
@@ -24,8 +24,8 @@ export interface OpenFunction {
 
 export interface SignUpRow {
 	name: string;
-	function: string;
-	function_name: string;
+	event: string;
+	event_name: string;
 	status: string;
 	attendee_names: string[];
 	can_cancel: boolean;
@@ -51,16 +51,16 @@ export interface SignUpDetail extends SignUpRow {
 export interface AttendanceData {
 	choices: string[];
 	upcoming: {
-		function: string;
-		function_name: string;
+		event: string;
+		event_name: string;
 		status: string;
 		sign_up: string | null;
 		start_date: string | null;
 		date_display: string;
 	}[];
 	past: {
-		function: string;
-		function_name: string;
+		event: string;
+		event_name: string;
 		attendance_type: string;
 		is_changeable: boolean;
 		start_date: string | null;

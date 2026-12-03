@@ -20,20 +20,20 @@ from frappe.utils import (
 from frappe.utils.verified_command import verify_request
 from werkzeug.wrappers import Response
 
-from churchit.church_finances.doctype.giving_settings.giving_settings import get_currency
-from churchit.church_finances.payments import get_payment_url
-from churchit.church_foundations.doctype.church.church import selected_church_name
-from churchit.church_ministries.doctype.function.function import TIME_FORMAT
-from churchit.church_ministries.doctype.function_sign_up.function_sign_up import (
+from churchit.church_scope import church_filters, session_church, session_person
+from churchit.cit_finances.doctype.cit_giving_settings.cit_giving_settings import get_currency
+from churchit.cit_finances.payments import get_payment_url
+from churchit.cit_foundations.doctype.cit_church.cit_church import selected_church_name
+from churchit.cit_ministries.doctype.cit_event.cit_event import TIME_FORMAT
+from churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up import (
 	CONFIRMED,
 	WAITLISTED,
-	get_function_calendar,
+	get_event_calendar_file,
 	is_in_sign_up_window,
 )
-from churchit.church_ministries.sign_up_amounts import CODE, get_function_rows, is_freely_given
-from churchit.church_people.household import members
-from churchit.church_people.member_access import is_portal_member
-from churchit.church_scope import church_filters, session_church, session_person
+from churchit.cit_ministries.sign_up_amounts import CODE, get_event_rows, is_freely_given
+from churchit.cit_people.household import members
+from churchit.cit_people.member_access import is_portal_member
 from churchit.contacts import get_primary_email
 from churchit.ics import calendar_response
 from churchit.questions import get_fields
@@ -45,46 +45,46 @@ CALENDAR_METHOD = "/api/method/churchit.www.register.get_event_calendar"
 
 
 def get_context(context):
-	"""The Register page: the upcoming functions that take sign-ups from the visitor (`get_open_functions`)."""
+	"""The Register page: the upcoming events that take sign-ups from the visitor (`get_open_events`)."""
 	context.no_cache = 1
 	context.title = _("Register")
-	context.functions = get_open_functions()
-	for function in context.functions:
-		function.when = format_date(function.start_date)
-		if function.start_time and not function.all_day:
-			function.when += ", " + format_time(function.start_time, TIME_FORMAT)
-	chosen = frappe.form_dict.get("function")
-	context.function = next((function for function in context.functions if function.name == chosen), None)
-	context.is_unknown_function = bool(chosen and not context.function)
-	if context.is_unknown_function and frappe.session.user == "Guest":
-		# A function for members only opens once the guest signs in, so the sign-in comes back here.
+	context.events = get_open_events()
+	for event in context.events:
+		event.when = format_date(event.start_date)
+		if event.start_time and not event.all_day:
+			event.when += ", " + format_time(event.start_time, TIME_FORMAT)
+	chosen = frappe.form_dict.get("event")
+	context.event = next((event for event in context.events if event.name == chosen), None)
+	context.is_unknown_event = bool(chosen and not context.event)
+	if context.is_unknown_event and frappe.session.user == "Guest":
+		# An event for members only opens once the guest signs in, so the sign-in comes back here.
 		context.login_url = "/login?" + urlencode(
-			{"redirect-to": "/register?" + urlencode({"function": chosen})}
+			{"redirect-to": "/register?" + urlencode({"event": chosen})}
 		)
-	# A link-only function opens from its link but is not listed.
-	context.functions = [function for function in context.functions if not function.is_link_only]
-	if context.function:
+	# A link-only event opens from its link but is not listed.
+	context.events = [event for event in context.events if not event.is_link_only]
+	if context.event:
 		context.registrant = get_registrant()
-		context.has_discount_code = has_discount_code(context.function.name)
+		context.has_discount_code = has_discount_code(context.event.name)
 
 
-def get_open_functions(**filters) -> list[frappe._dict]:
-	"""The functions from today on that the visitor may sign up for now.
+def get_open_events(**filters) -> list[frappe._dict]:
+	"""The events from today on that the visitor may sign up for now.
 
-	A signed-in member gets their own church's functions that take sign-ups, as the Function Sign-Up form
-	offers them (`is_open_for_sign_up`). Anyone else gets the selected church's published functions that take
+	A signed-in member gets their own church's events that take sign-ups, as the Event Sign-Up form
+	offers them (`is_open_for_sign_up`). Anyone else gets the selected church's published events that take
 	guest sign-ups.
 	"""
 	if is_portal_member() and session_person():
 		church = session_church()
 	else:
 		church, filters = selected_church_name(), {**filters, "publish": 1, "allow_guest_sign_ups": 1}
-	functions = frappe.get_all(
-		"Function",
+	events = frappe.get_all(
+		"Cit Event",
 		filters=church_filters(church, allow_sign_ups=1, start_date=(">=", today()), **filters),
 		fields=[
 			"name",
-			"function_name",
+			"event_name",
 			"start_date",
 			"start_time",
 			"all_day",
@@ -95,7 +95,7 @@ def get_open_functions(**filters) -> list[frappe._dict]:
 		],
 		order_by="start_date, start_time",
 	)
-	return [function for function in functions if is_in_sign_up_window(function)]
+	return [event for event in events if is_in_sign_up_window(event)]
 
 
 def get_registrant() -> frappe._dict | None:
@@ -103,15 +103,15 @@ def get_registrant() -> frappe._dict | None:
 	person = session_person() if is_portal_member() else None
 	if not person:
 		return None
-	email = get_primary_email("Person", person) or frappe.get_cached_value(
+	email = get_primary_email("Cit Person", person) or frappe.get_cached_value(
 		"User", frappe.session.user, "email"
 	)
-	return frappe._dict(full_name=frappe.db.get_value("Person", person, "full_name"), email=email)
+	return frappe._dict(full_name=frappe.db.get_value("Cit Person", person, "full_name"), email=email)
 
 
-def has_discount_code(function: str) -> bool:
-	"""True when *function* has a Code discount that is still valid, so the form asks for a code."""
-	rows = get_function_rows("Function Sign-Up Discount", function, ["kind", "code", "valid_until"])
+def has_discount_code(event: str) -> bool:
+	"""True when *event* has a Code discount that is still valid, so the form asks for a code."""
+	rows = get_event_rows("Cit Event Sign-Up Discount", event, ["kind", "code", "valid_until"])
 	on_date = getdate(today())
 	return any(
 		row.kind == CODE and row.code and getdate(row.valid_until or on_date) >= on_date for row in rows
@@ -121,7 +121,7 @@ def has_discount_code(function: str) -> bool:
 @frappe.whitelist(allow_guest=True, methods=["POST"])
 @rate_limit(limit=10, seconds=60 * 60)
 def sign_up(
-	function: str,
+	event: str,
 	registrant_name: str,
 	email: str,
 	phone: str | None = None,
@@ -130,49 +130,49 @@ def sign_up(
 	website: str | None = None,
 	**form,
 ) -> dict:
-	"""Register for an open function from /register. Changes data.
+	"""Register for an open event from /register. Changes data.
 
 	*form* holds the inputs the page's includes add.
 
 	The status, amounts and person are worked out on the server. A signed-in member signs up as their
 	own Person, and a guest's person is linked after the commit.
 	"""
-	if not get_open_functions(name=function):
-		frappe.throw(_("This function is not open for registration."), frappe.PermissionError)
+	if not get_open_events(name=event):
+		frappe.throw(_("This event is not open for registration."), frappe.PermissionError)
 	# Only a bot fills in the hidden website field. It is told the same as a person.
 	if website:
 		return {"status": CONFIRMED}
 	validate_email_address(email, throw=True)
 
-	function_doc = frappe.get_doc("Function", function)
+	event_doc = frappe.get_doc("Cit Event", event)
 	registrant_name = registrant_name.strip()
-	attendees = get_attendee_rows(function_doc, {**form, "registrant_name": registrant_name})
+	attendees = get_attendee_rows(event_doc, {**form, "registrant_name": registrant_name})
 	doc = frappe.get_doc(
 		{
-			"doctype": "Function Sign-Up",
-			"function": function,
+			"doctype": "Cit Event Sign-Up",
+			"event": event,
 			"registrant_name": registrant_name,
 			"email": email.strip(),
 			"phone": phone,
 			"notes": notes,
 			"discount_code": discount_code,
 			"attendees": attendees,
-			"answers": get_answer_rows(function_doc, form, attendees),
+			"answers": get_answer_rows(event_doc, form, attendees),
 		}
 		# Keep the attendee row names that the answers name: insert renames every child row otherwise.
 	).insert(ignore_permissions=True, set_child_names=False)
 	return {"status": doc.status, **get_calendar_link(doc), **get_payment_link(doc)}
 
 
-def get_attendee_rows(function_doc: Document, form: dict) -> list[dict]:
+def get_attendee_rows(event_doc: Document, form: dict) -> list[dict]:
 	"""Attendee rows beyond the registrant's own, which `set_attendees` adds, from the `attendees` input: a JSON
 	list of the household members a signed-in member ticked (`person`) and the names anyone typed
 	(`attendee_name`), each with its `selection`.
 
-	On a function with selections the registrant's own row comes first, with the `selection` they chose. The
+	On an event with selections the registrant's own row comes first, with the `selection` they chose. The
 	household is worked out again from the session, and a Person outside it is refused.
 	"""
-	rows = [get_registrant_row(form)] if function_doc.selections else []
+	rows = [get_registrant_row(form)] if event_doc.selections else []
 	household = get_household()
 	for attendee in read_attendees(form.get("attendees")):
 		if row := get_attendee_row(attendee, household):
@@ -216,30 +216,32 @@ def read_attendees(value: str | None) -> list[dict]:
 def get_household() -> dict[str, str]:
 	"""{person: full name} of the other living people of the signed-in member's household; none for a guest."""
 	own = session_person() if is_portal_member() else None
-	family = own and frappe.db.get_value("Person", own, "family")
+	family = own and frappe.db.get_value("Cit Person", own, "family")
 	people = [person for person in members(family) if person != own] if family else []
 	if not people:
 		return {}
 	# church-scope: the member's own household, from their family's roster
 	full_names = dict(
-		frappe.get_all("Person", filters={"name": ("in", people)}, fields=["name", "full_name"], as_list=True)
+		frappe.get_all(
+			"Cit Person", filters={"name": ("in", people)}, fields=["name", "full_name"], as_list=True
+		)
 	)
 	return {person: full_names[person] for person in people}
 
 
 @frappe.whitelist(allow_guest=True, methods=["GET"])
 @rate_limit(limit=300, seconds=60 * 60)
-def get_attendee_choices(function: str) -> dict:
-	"""What /register offers the attendees of an open function: its selections and a member's household. Reads only.
+def get_attendee_choices(event: str) -> dict:
+	"""What /register offers the attendees of an open event: its selections and a member's household. Reads only.
 
 	The page fetches it, so its HTML holds no household name.
 	"""
-	if not get_open_functions(name=function):
-		frappe.throw(_("This function is not open for registration."), frappe.PermissionError)
-	# church-scope: the selections of the open function checked above
+	if not get_open_events(name=event):
+		frappe.throw(_("This event is not open for registration."), frappe.PermissionError)
+	# church-scope: the selections of the open event checked above
 	selections = frappe.get_all(
-		"Function Sign-Up Selection",
-		filters={"parent": function, "parenttype": "Function"},
+		"Cit Event Sign-Up Selection",
+		filters={"parent": event, "parenttype": "Cit Event"},
 		fields=["selection", "price", "description"],
 		order_by="idx",
 	)
@@ -247,19 +249,19 @@ def get_attendee_choices(function: str) -> dict:
 	for row in selections:
 		row.price = fmt_money(row.price, currency=currency) if flt(row.price) else ""
 	household = [{"person": person, "full_name": name} for person, name in get_household().items()]
-	discounts = get_function_rows(
-		"Function Sign-Up Discount", function, ["kind", "amount", "percent", "valid_until"]
+	discounts = get_event_rows(
+		"Cit Event Sign-Up Discount", event, ["kind", "amount", "percent", "valid_until"]
 	)
 	freely_given = is_freely_given(discounts, getdate(today()))
 	return {"selections": selections, "household": household, "freely_given": freely_given}
 
 
-def get_answer_rows(function_doc: Document, form: dict, attendees: list[dict]) -> list[dict]:
+def get_answer_rows(event_doc: Document, form: dict, attendees: list[dict]) -> list[dict]:
 	"""Question Answer rows from the `answers` input: a JSON object of each attendee's answers by question.
 
 	The key "" is the registrant, whose attendee row the save adds. Another key is an attendee row's person, or
 	its name as typed. Each attendee row gets its name here, so that its answers can name it. The save checks
-	the answers against the function's Question Set (`set_attendee_answers`).
+	the answers against the event's Question Set (`set_attendee_answers`).
 	"""
 	answers = frappe.parse_json(form.get("answers") or "{}")
 	if not isinstance(answers, dict) or not all(isinstance(given, dict) for given in answers.values()):
@@ -281,11 +283,11 @@ def get_answer_rows(function_doc: Document, form: dict, attendees: list[dict]) -
 
 @frappe.whitelist(allow_guest=True, methods=["GET"])
 @rate_limit(limit=300, seconds=60 * 60)
-def get_questions(function: str) -> list[dict]:
-	"""The questions /register asks each attendee: the fields of the open function's Question Set. Reads only."""
-	if not get_open_functions(name=function):
-		frappe.throw(_("This function is not open for registration."), frappe.PermissionError)
-	question_set = frappe.db.get_value("Function", function, "question_set")
+def get_questions(event: str) -> list[dict]:
+	"""The questions /register asks each attendee: the fields of the open event's Question Set. Reads only."""
+	if not get_open_events(name=event):
+		frappe.throw(_("This event is not open for registration."), frappe.PermissionError)
+	question_set = frappe.db.get_value("Cit Event", event, "question_set")
 	return get_fields(question_set) if question_set else []
 
 
@@ -293,7 +295,7 @@ def get_calendar_link(sign_up: Document) -> dict:
 	"""Keys for the success view's "Add to calendar" link (`calendar_url`), once the sign-up is Confirmed."""
 	if sign_up.status != CONFIRMED:
 		return {}
-	query = {"function": sign_up.function}
+	query = {"event": sign_up.event}
 	if church := selected_church_name():
 		query["church"] = church
 	return {"calendar_url": f"{CALENDAR_METHOD}?{urlencode(query)}"}
@@ -301,12 +303,12 @@ def get_calendar_link(sign_up: Document) -> dict:
 
 @frappe.whitelist(allow_guest=True, methods=["GET"])
 @rate_limit(limit=300, seconds=60 * 60)
-def get_event_calendar(function: str) -> Response:
-	"""The calendar file of a function /register offers, for its "Add to calendar" link. Reads only."""
-	# Only what /register lists, so that nobody walks the sequential names through past and far-off functions.
-	if not get_open_functions(name=function):
-		raise frappe.DoesNotExistError(_("This function is not open for registration."))
-	return calendar_response(get_function_calendar(function), "event.ics")
+def get_event_calendar(event: str) -> Response:
+	"""The calendar file of an event /register offers, for its "Add to calendar" link. Reads only."""
+	# Only what /register lists, so that nobody walks the sequential names through past and far-off events.
+	if not get_open_events(name=event):
+		raise frappe.DoesNotExistError(_("This event is not open for registration."))
+	return calendar_response(get_event_calendar_file(event), "event.ics")
 
 
 def get_payment_link(sign_up: Document) -> dict:
@@ -332,7 +334,7 @@ def pay(sign_up: str, **signed_params) -> None:
 	if not verify_request():
 		return
 
-	doc = frappe.get_doc("Function Sign-Up", sign_up)
+	doc = frappe.get_doc("Cit Event Sign-Up", sign_up)
 	if not doc.is_payable:
 		frappe.respond_as_web_page(
 			_("Nothing to pay"),
@@ -341,15 +343,15 @@ def pay(sign_up: str, **signed_params) -> None:
 		)
 		return
 
-	function_name = frappe.db.get_value("Function", doc.function, "function_name")
+	event_name = frappe.db.get_value("Cit Event", doc.event, "event_name")
 	frappe.local.response["type"] = "redirect"
 	frappe.local.response["location"] = get_payment_url(
 		doc,
 		doc.amount_to_pay,
 		get_currency(),
 		doc.payment_church,
-		function_name,
-		_("Registration for {0}").format(function_name),
+		event_name,
+		_("Registration for {0}").format(event_name),
 		payer_name=doc.registrant_name or None,
 		payer_email=doc.email or None,
 	)

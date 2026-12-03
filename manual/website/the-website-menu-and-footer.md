@@ -17,7 +17,7 @@ The website menu is the **Top Bar Items** table in **Website Settings**, on the 
 
 6. Drag the row up or down to move the item, then save.
 
-With more than one church, a menu item opens the page of the church that the visitor chose. When you remove a link from the menu, the page stays online. After you save, Churchit offers to un-publish each Web Page that the link opened. Answer **No** to keep the page open by its address. When a page is off in Church Features, the menu hides its item.
+With more than one church, a menu item opens the page of the church that the visitor chose. When you remove a link from the menu, the page stays online. After you save, Churchit offers to un-publish each Web Page that the link opened. Answer **No** to keep the page open by its address. When a page is off in Churchit Features, the menu hides its item.
 
 ## Logo
 
@@ -27,7 +27,7 @@ To show your logo in the menu bar, open the **Navbar** tab of **Website Settings
 
 Every page ends with a short footer. It shows the church name and founding year from the [Church](../foundations/churches.md) record, the phone number from **Contact Us Settings**, the church address (it opens in OpenStreetMap), and the copyright from the **Footer** tab of Website Settings.
 
-The footer links are **I'm New** (the Connection Card), **Prayer Request** (the prayer request form for visitors) and **Member Portal**. Change them in the **Footer Items** table on the Footer tab of Website Settings. When a page is off in Church Features, its link goes too. If you remove all the footer links on purpose, an update of Churchit does not put them back.
+The footer links are **I'm New** (the Connection Card), **Prayer Request** (the prayer request form for visitors) and **Member Portal**. Change them in the **Footer Items** table on the Footer tab of Website Settings. When a page is off in Churchit Features, its link goes too. If you remove all the footer links on purpose, an update of Churchit does not put them back.
 
 The login page also shows the footer, with help on how to get a login from the church office and a link to fill in a Connection Card. To hide it, clear **Show Footer on Login** in Website Settings.
 
