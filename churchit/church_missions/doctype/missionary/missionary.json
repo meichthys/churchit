@@ -280,7 +280,7 @@
   },
   {
    "collapsible": 1,
-   "collapsible_depends_on": "eval:doc.location_address",
+   "collapsible_depends_on": "eval:doc.location_address || doc.country",
    "description": "Where this missionary serves. Picking a Map Address places the pin on the missions map.",
    "fieldname": "location_section",
    "fieldtype": "Section Break",
@@ -323,7 +323,7 @@
    "link_fieldname": "missionary"
   }
  ],
- "modified": "2026-12-02 23:42:46.000000",
+ "modified": "2026-12-02 23:58:03.000000",
  "modified_by": "Administrator",
  "module": "Church Missions",
  "name": "Missionary",
