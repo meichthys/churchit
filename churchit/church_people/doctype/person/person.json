@@ -23,8 +23,8 @@
   "inactive_reason",
   "inactive_since",
   "column_break_household",
-  "gender",
   "family",
+  "gender",
   "marital_status",
   "spouse",
   "anniversary",
@@ -395,12 +395,14 @@
   },
   {
    "allow_in_quick_entry": 1,
-   "default": "Unknown",
+   "default": "Unverified",
+   "description": "Marital Status and Spouse stay hidden until the gender is Male or Female.",
    "fieldname": "gender",
    "fieldtype": "Select",
    "label": "Gender",
-   "options": "Female\nMale\nUnknown",
-   "print_hide": 1
+   "options": "Female\nMale\nUnverified",
+   "print_hide": 1,
+   "show_description_on_click": 1
   },
   {
    "fieldname": "section_break_eqre",
@@ -422,6 +424,7 @@
    "search_index": 1
   },
   {
+   "depends_on": "eval:[\"Male\", \"Female\"].includes(doc.gender)",
    "description": "Only Married and Widowed people have a Spouse and an Anniversary. Another status removes the spouse from both people. The Wedding life event stays.",
    "fieldname": "marital_status",
    "fieldtype": "Link",
@@ -1047,7 +1050,7 @@
    "link_fieldname": "person"
   }
  ],
- "modified": "2026-11-25 23:00:00.000000",
+ "modified": "2026-12-01 23:07:00.000000",
  "modified_by": "Administrator",
  "module": "Church People",
  "name": "Person",

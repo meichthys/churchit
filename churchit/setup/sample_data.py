@@ -820,7 +820,7 @@ def _build_people():
 			# Links to demo@demo.com, so the demo login lands in a working portal.
 			"Demo",
 			"User",
-			"Unknown",
+			"Unverified",
 			1,
 			"2000-01-01",
 			1,

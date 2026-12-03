@@ -63,7 +63,7 @@ from churchit.contacts import (
 # How a Person was first created; Desk is the field's default.
 SOURCE_IMPORT = "Import"
 SOURCE_CHECK_IN = "Check-In"
-UNKNOWN_GENDER = "Unknown"
+UNVERIFIED_GENDER = "Unverified"
 # The giving (2) and care (3) summaries, which count one church's records.
 CHURCH_ONLY_PERMLEVELS = (2, 3)
 
@@ -396,7 +396,7 @@ class Person(Document):
 		"""Fill this person's blank fields from *removed*. A spouse comes with the marital status that goes with them."""
 		if not self.spouse and removed.spouse:
 			self.spouse, self.marital_status = removed.spouse, removed.marital_status
-		if self.gender == UNKNOWN_GENDER:
+		if self.gender == UNVERIFIED_GENDER:
 			self.gender = removed.gender
 		fill_blanks(self, removed, typed_fields(self))
 		take_import_id(self, removed)

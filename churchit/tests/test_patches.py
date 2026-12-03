@@ -49,6 +49,7 @@ from churchit.patches.v1_0 import (
 	rename_agency_logo_field,
 	rename_records_that_clash_with_erpnext,
 	rename_skill_that_clashes_with_frappe_hr,
+	rename_unknown_gender_to_unverified,
 	restamp_shared_fund_transfers,
 	restore_shipped_people_charts,
 	scope_website_pages_to_church,
@@ -1567,3 +1568,31 @@ class TestRelabelVisitationFollowUpsCard(RollbackEachTest):
 		relabel_visitation_follow_ups_card.execute()
 
 		self.assertEqual(frappe.db.get_value("Custom Workspace", "People", ["content", "modified"]), before)
+
+
+class TestRenameUnknownGenderToUnverified(RollbackEachTest):
+	"""People whose gender was Unknown move to Unverified; the Gender list follows."""
+
+	def test_a_person_with_unknown_gender_moves_to_unverified(self):
+		person = make_person("_Test Unknown Gender", "_Test Rename")
+		frappe.db.set_value("Person", person.name, "gender", "Unknown")
+
+		rename_unknown_gender_to_unverified.execute()
+
+		self.assertEqual(frappe.db.get_value("Person", person.name, "gender"), "Unverified")
+
+	def test_the_gender_record_is_renamed(self):
+		if not frappe.db.exists("Gender", "Unknown"):
+			frappe.get_doc({"doctype": "Gender", "gender": "Unknown"}).insert(ignore_permissions=True)
+		if frappe.db.exists("Gender", "Unverified"):
+			frappe.delete_doc("Gender", "Unverified", force=True)
+
+		rename_unknown_gender_to_unverified.execute()
+
+		self.assertTrue(frappe.db.exists("Gender", "Unverified"))
+		self.assertFalse(frappe.db.exists("Gender", "Unknown"))
+
+	def test_running_twice_is_safe(self):
+		rename_unknown_gender_to_unverified.execute()
+		rename_unknown_gender_to_unverified.execute()
+		self.assertTrue(frappe.db.exists("Gender", "Unverified"))

@@ -90,7 +90,7 @@ def deleted_copies(doctype, name):
 
 class TestMergePeople(RollbackEachTest):
 	def test_the_kept_values_win_and_blank_fields_are_filled(self):
-		kept = make_person("_Test Kept", "Merge", nickname="Kit", gender="Unknown")
+		kept = make_person("_Test Kept", "Merge", nickname="Kit", gender="Unverified")
 		removed = make_person(
 			"_Test Removed", "Merge", nickname="Remy", middle_name="Quinn", gender="Female", alergies="Kiwi"
 		)

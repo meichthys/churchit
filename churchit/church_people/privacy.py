@@ -64,7 +64,7 @@ from churchit.church_people import weddings
 from churchit.church_people.contact_cards import forget_card_photos
 from churchit.church_people.derived import BIRTH, WEDDING
 from churchit.church_people.doctype.person.person import (
-	UNKNOWN_GENDER,
+	UNVERIFIED_GENDER,
 	get_display_name,
 	remove_relationships_with,
 )
@@ -349,7 +349,7 @@ def get_identity(doc: Document) -> tuple[set[str], set[str]]:
 def strip_person(doc: Document) -> None:
 	"""Clear what says who *doc* is, keeping the last name and the life events and positions a church counts."""
 	doc.update({fieldname: None for fieldname in PERSONAL_FIELDS})
-	doc.update({"first_name": ANONYMIZED, "gender": UNKNOWN_GENDER, "hide_from_directory": 1})
+	doc.update({"first_name": ANONYMIZED, "gender": UNVERIFIED_GENDER, "hide_from_directory": 1})
 	for fieldname in PERSONAL_TABLES:
 		doc.set(fieldname, [])
 	doc.set("life_events", [row for row in doc.life_events if row.event_type not in (BIRTH, WEDDING)])
