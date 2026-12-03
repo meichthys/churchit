@@ -22,6 +22,7 @@
   "photo",
   "location_section",
   "location_address",
+  "country",
   "geolocation",
   "people_section",
   "people",
@@ -60,6 +61,7 @@
    "search_index": 1
   },
   {
+   "description": "Filled in from the Map Address when one is set.",
    "fieldname": "country",
    "fieldtype": "Link",
    "in_filter": 1,
@@ -67,7 +69,8 @@
    "in_preview": 1,
    "in_standard_filter": 1,
    "label": "Country",
-   "options": "Country"
+   "options": "Country",
+   "read_only_depends_on": "eval:doc.location_address"
   },
   {
    "description": "Address to place the map pin on. Kept apart from the mailing Addresses.",
@@ -277,6 +280,7 @@
   },
   {
    "collapsible": 1,
+   "collapsible_depends_on": "eval:doc.location_address",
    "description": "Where this missionary serves. Picking a Map Address places the pin on the missions map.",
    "fieldname": "location_section",
    "fieldtype": "Section Break",
@@ -319,7 +323,7 @@
    "link_fieldname": "missionary"
   }
  ],
- "modified": "2026-12-01 16:00:00.000000",
+ "modified": "2026-12-02 23:42:46.000000",
  "modified_by": "Administrator",
  "module": "Church Missions",
  "name": "Missionary",

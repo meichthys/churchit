@@ -8,6 +8,7 @@ from frappe import _
 from frappe.utils import flt, getdate
 
 from churchit.church_foundations.doctype.church.church import selected_church_name
+from churchit.church_people.geocoding import PIN_DECIMALS
 from churchit.church_people.group_meetings import describe_schedule_time
 from churchit.church_scope import church_filters, requested_church
 
@@ -15,8 +16,6 @@ no_cache = 1
 sitemap = 1
 
 WEEKDAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
-# Two decimals put the pin about a kilometre from the place, so a pin never marks a home.
-PIN_DECIMALS = 2
 OPEN, FULL, CLOSED = "open", "full", "closed"
 
 

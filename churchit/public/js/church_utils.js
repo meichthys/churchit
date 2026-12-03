@@ -267,6 +267,20 @@ church.set_church_doctype_query = function (frm, fieldname, child_table) {
 		});
 };
 
+// A Geolocation field value with one pin. GeoJSON puts the longitude first.
+church.point_geojson = function (latitude, longitude) {
+	return JSON.stringify({
+		type: "FeatureCollection",
+		features: [
+			{
+				type: "Feature",
+				geometry: { type: "Point", coordinates: [longitude, latitude] },
+				properties: {},
+			},
+		],
+	});
+};
+
 // Make Script Report Link cells show the linked doc's title while staying clickable.
 //
 // Reports built on `churchit.utils.set_report_link_titles` ship a

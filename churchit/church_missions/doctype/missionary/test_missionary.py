@@ -12,7 +12,7 @@ from churchit.church_missions.doctype.missionary.missionary import (
 	get_map_markers,
 	get_public_map_markers,
 )
-from churchit.tests.helpers import ensure_user
+from churchit.tests.helpers import ensure_user, make_address
 
 TEST_POINT_GEOJSON = (
 	'{"type":"FeatureCollection","features":[{"type":"Feature",'
@@ -188,6 +188,16 @@ class TestMissionary(FrappeTestCase):
 		self.assertNotIn(f"{TEST_MISSIONARY_TITLE} Gone", titles)
 		self.assertEqual(result["hidden_count"], hidden_count_before)
 
+	def test_map_markers_round_the_pin_so_it_never_marks_a_home(self):
+		self._make_missionary(
+			auto_create_expenses=0,
+			geolocation=TEST_POINT_GEOJSON.replace("-77.03, 38.9", "-77.036543, 38.897676"),
+			publish=1,
+		)
+
+		marker = next(m for m in get_public_map_markers()["markers"] if m["title"] == TEST_MISSIONARY_TITLE)
+		self.assertEqual((marker["latitude"], marker["longitude"]), (38.9, -77.04))
+
 	def test_turning_on_auto_create_queues_the_due_expenses(self):
 		missionary = self._make_missionary(auto_create_expenses=0)
 
@@ -254,6 +264,21 @@ class TestMissionaryRules(FrappeTestCase):
 			self.missionary().insert(ignore_permissions=True)
 
 		self.assertIn("There is already a missionary called", str(caught.exception))
+
+	def test_a_map_address_sets_the_country(self):
+		address = make_address("_Test Missionary Field", country="Kenya")
+		self.addCleanup(address.delete)
+		doc = self.missionary(country="United States", location_address=address.name)
+		doc.insert(ignore_permissions=True)
+		self.addCleanup(doc.delete)
+
+		self.assertEqual(doc.country, "Kenya")
+
+	def test_no_map_address_keeps_the_country(self):
+		doc = self.missionary(country="Kenya").insert(ignore_permissions=True)
+		self.addCleanup(doc.delete)
+
+		self.assertEqual(doc.country, "Kenya")
 
 	def test_a_support_end_before_its_start_is_refused(self):
 		doc = self.missionary(support_start_date="2026-06-01", support_end_date="2026-05-01")

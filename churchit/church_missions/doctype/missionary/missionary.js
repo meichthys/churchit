@@ -61,24 +61,11 @@ frappe.ui.form.on("Missionary", {
 				}
 				frm.set_value(
 					"geolocation",
-					point_geojson(latitude, longitude),
+					church.point_geojson(latitude, longitude),
 				);
 			});
 	},
 });
-
-function point_geojson(latitude, longitude) {
-	return JSON.stringify({
-		type: "FeatureCollection",
-		features: [
-			{
-				type: "Feature",
-				geometry: { type: "Point", coordinates: [longitude, latitude] },
-				properties: {},
-			},
-		],
-	});
-}
 
 function add_family(frm, family) {
 	frm.call("add_family", { family }).then(async (r) => {

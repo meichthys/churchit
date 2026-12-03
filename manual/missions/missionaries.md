@@ -23,7 +23,7 @@ The Smith family serves in Kenya with a mission agency, and your church gives th
 
 The form has these tabs:
 
-- **Details**: the Status, the Agency, the photo, the **Mission Statement**, the Publish and Sensitive boxes, the **People** table and the **Field Location** of the map pin. The Mission Statement is one or two sentences about their work. The bulletin and the Church Directory print it under the missionary's name.
+- **Details**: the Status, the Agency, the photo, the **Mission Statement**, the Publish and Sensitive boxes, the **People** table, and the **Field Location** with the **Country** and the map pin. The Mission Statement is one or two sentences about their work. The bulletin and the Church Directory print it under the missionary's name.
 
 - **Contact**: the **Emails**, **Phone Numbers** and **Addresses** tables. They work as on a Person. Mark one email and one phone as primary, and tick **Mailing** on the address that gets mail from the church. The tables show **Bounced** and **Returned** when email or mail sent there came back.
 
@@ -67,13 +67,13 @@ Add a photo when you can. The website shows it on the missionary's card and on t
 
 ## Place the missionary on the map
 
-The **Field Location** section on the Details tab holds the pin on the missions map. Click **Field Location** to open it. Two ways to place the pin:
+The **Field Location** section on the Details tab holds the **Country** and the pin on the missions map. It opens by itself when a Map Address is set. Otherwise, click **Field Location** to open it. Two ways to place the pin:
 
-- Pick a **Map Address**. Churchit places the pin on that address and fills in the country for the website card and the bulletin. The Map Address is kept apart from the Addresses on the Contact tab, because a missionary often gets mail where they do not serve. Pick a new Address for the serving town, or one of the mailing addresses when it is the same place.
+- Pick a **Map Address**. Churchit places the pin on that address. When you save, it fills in the Country from the address for the website card and the bulletin. You cannot change the Country while a Map Address is set. The Map Address is kept apart from the Addresses on the Contact tab, because a missionary often gets mail where they do not serve. Pick a new Address for the serving town, or one of the mailing addresses when it is the same place.
 
 - Drag the pin to the exact spot on the map.
 
-A missionary with no pin still has a card on the website, but no pin on the map.
+A missionary with no pin still has a card on the website, but no pin on the map. The website map and the Missionary Map on the workspace show each pin within about 1 km of its spot, so a pin never marks a home.
 
 Churchit places the pin only while **Look Up Addresses for the Map** is on in **People Settings**. It is on unless your church turns it off. When it is off, place the pin by hand.
 

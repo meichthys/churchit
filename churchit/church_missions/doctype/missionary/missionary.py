@@ -6,10 +6,11 @@ import json
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import add_days, add_months, add_years, getdate, today
+from frappe.utils import add_days, add_months, add_years, flt, getdate, today
 
 from churchit.church_foundations.doctype.church.church import selected_church_name
 from churchit.church_missions.doctype.missionary_status.missionary_status import INACTIVE
+from churchit.church_people.geocoding import PIN_DECIMALS
 from churchit.church_scope import church_filters
 from churchit.contacts import validate_contact_tables
 from churchit.unique_names import refuse_a_second_with_this_name
@@ -146,7 +147,10 @@ def get_public_map_markers() -> dict:
 
 
 def _build_markers(missionaries, include_name=False) -> list[dict]:
-	"""Marker dicts (title, photo, country, latitude, longitude) for missionaries with a Point geolocation."""
+	"""Marker dicts (title, photo, country, latitude, longitude) for missionaries with a Point geolocation.
+
+	The pin is rounded, because a Map Address can be a home address.
+	"""
 	markers = []
 	for missionary in missionaries:
 		coordinates = _get_point_coordinates(missionary.geolocation)
@@ -157,8 +161,8 @@ def _build_markers(missionaries, include_name=False) -> list[dict]:
 			"title": missionary.title,
 			"photo": missionary.photo,
 			"country": missionary.country,
-			"latitude": latitude,
-			"longitude": longitude,
+			"latitude": round(flt(latitude), PIN_DECIMALS),
+			"longitude": round(flt(longitude), PIN_DECIMALS),
 		}
 		if include_name:
 			marker["name"] = missionary.name
