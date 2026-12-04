@@ -2600,6 +2600,17 @@ and closes every assignment when the task is Completed. Never save or insert a T
 `on_update`, because the ToDo hook saves the task. Work order links (`requester`, `asset`, `room`)
 go through `refuse_another_churches_record` when the link or the task's church changes.
 
+## Bible translations
+
+The app ships no Bible Translation. The setup wizard's Bible slide (`public/js/setup_wizard.js`)
+lists the Free Use Bible API's translations from `cit_study/bible_catalog.get_catalog`, and the
+`setup_wizard_complete` hook adds only the ones ticked: the default downloads at once, each other one
+the first time someone reads it (`scripture.is_readable`). Its hook runs before the sample data's,
+which reads the church's default translation, so sample data on a site with no translation has no
+Bible Memory. `get_catalog` calls the API in the request, not on the long queue, because the
+picker needs the list now: it needs create on Bible Translation and keeps the list in Redis for a
+day. Do not add translations in `after_install`.
+
 ## Bible memory
 
 Bible Memory Item `group` is set only by `assign_memory`, on the items it makes for the group's

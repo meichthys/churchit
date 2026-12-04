@@ -38,6 +38,7 @@ from churchit.cit_people.membership import MEMBER, REGULAR_ATTENDER
 from churchit.cit_summary import metrics
 from churchit.contacts import get_primary_email
 from churchit.query import this_week
+from churchit.scripture import get_default_translation
 
 _PATHWAY = "Next Steps"
 # (step, its smart list, the list's Person filters), in the order people usually take them.
@@ -2581,13 +2582,16 @@ def _create_past_sunday_attendance(people):
 
 
 def _create_bible_memory_items():
-	"""Create sample Bible Memory Items + Memory Sessions for the Church Manager and the demo login.
+	"""Create sample Bible Memory Items + Memory Sessions for the Church Manager and the demo login,
+	in the church's default translation. A site with no translation gets none.
 
 	References are written as they are stored, so a second run finds them."""
+	translation = get_default_translation(root_church())
+	if not translation:
+		return
 	manager_specs = [
 		{
 			"reference": "John 3:16",
-			"translation": "KJV",
 			"progress": 100,
 			"memorized": 1,
 			"memorized_on": _near_date(-14),
@@ -2601,7 +2605,6 @@ def _create_bible_memory_items():
 		},
 		{
 			"reference": "Psalms 23:1-6",
-			"translation": "KJV",
 			"progress": 60,
 			"memorized": 0,
 			"times_memorized": 0,
@@ -2614,7 +2617,6 @@ def _create_bible_memory_items():
 		},
 		{
 			"reference": "Romans 8:28",
-			"translation": "BSB",
 			"progress": 25,
 			"memorized": 0,
 			"times_memorized": 0,
@@ -2625,7 +2627,6 @@ def _create_bible_memory_items():
 		},
 		{
 			"reference": "Philippians 4:13",
-			"translation": "BSB",
 			"progress": 0,
 			"memorized": 0,
 			"times_memorized": 0,
@@ -2635,7 +2636,6 @@ def _create_bible_memory_items():
 	demo_specs = [
 		{
 			"reference": "Matthew 10:8",
-			"translation": "BSB",
 			"progress": 40,
 			"memorized": 0,
 			"times_memorized": 0,
@@ -2646,17 +2646,15 @@ def _create_bible_memory_items():
 		},
 	]
 	for user, specs in ((_CHURCH_MANAGER_EMAIL, manager_specs), (_DEMO_EMAIL, demo_specs)):
-		_insert_bible_memory_for(user, specs)
+		_insert_bible_memory_for(user, specs, translation)
 
 
-def _insert_bible_memory_for(user, specs):
+def _insert_bible_memory_for(user, specs, translation):
 	"""Insert the Bible Memory Items and Memory Sessions of *specs* under *user*. Skipped if the user is missing."""
 	if not frappe.db.exists("User", user):
 		return
 	for spec in specs:
-		passage = {"bible_reference": spec["reference"], "translation": spec["translation"]}
-		if not frappe.db.exists("Cit Bible Translation", spec["translation"]):
-			continue
+		passage = {"bible_reference": spec["reference"], "translation": translation}
 		if frappe.db.exists("Cit Bible Memory Item", {"user": user, **passage}):
 			continue
 		item = frappe.get_doc(
@@ -2692,8 +2690,9 @@ def _insert_bible_memory_for(user, specs):
 
 
 def _create_sermons(people, series_refs=None, handout=None):
-	"""Create sample sermons with Scripture slides, and slides showing people,
-	missionaries, and beliefs."""
+	"""Create sample sermons with Scripture slides in the church's default translation, and slides
+	showing people, missionaries, and beliefs."""
+	translation = get_default_translation(root_church())
 
 	def belief(title):
 		return frappe.db.get_value("Cit Belief", {"title": title}, "name")
@@ -2722,7 +2721,7 @@ def _create_sermons(people, series_refs=None, handout=None):
 			"slides": [
 				{
 					"scripture": "Psalms 23:1-6",
-					"translation": "KJV",
+					"translation": translation,
 					"notes": "<p>Read the full Psalm slowly before beginning the exposition.</p>",
 				},
 				{"slide_type": "Cit Belief", "slide": belief("God")},
@@ -2736,7 +2735,7 @@ def _create_sermons(people, series_refs=None, handout=None):
 					"slide": missionary("Michael & Anna Grant"),
 					"notes": "<p>Remind the congregation that the Shepherd cares for sheep across the world.</p>",
 				},
-				{"scripture": "John 3:16", "translation": "KJV"},
+				{"scripture": "John 3:16", "translation": translation},
 			],
 		},
 		{
@@ -2795,7 +2794,7 @@ def _create_sermons(people, series_refs=None, handout=None):
 					"slide": missionary("Thomas Reed"),
 					"notes": "<p>Sensitive: share only the prayer points, not the field.</p>",
 				},
-				{"scripture": "John 3:16", "translation": "KJV"},
+				{"scripture": "John 3:16", "translation": translation},
 			],
 		},
 	]

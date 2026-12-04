@@ -3,11 +3,14 @@
 
 """Install-time seeding must be safe to run again, and a patch must run on the schema it finds."""
 
+from unittest import mock
+
 import frappe
 from frappe.modules.patch_handler import update_patch_log
 from frappe.tests.utils import FrappeTestCase
 
 from churchit.church_scope import is_multi_church
+from churchit.cit_study.doctype.cit_bible_translation.cit_bible_translation import CitBibleTranslation
 from churchit.patches import after_install
 from churchit.tests.helpers import (
 	RollbackEachTest,
@@ -134,7 +137,6 @@ class TestAfterInstall(FrappeTestCase):
 		self.assertEqual(self._lookup_counts(), counts)
 
 		self.assertEqual(frappe.db.count("Cit Church", {"parent_church": ("is", "not set")}), 1)
-		self.assertTrue(frappe.db.exists("Cit Bible Translation", {"source": "Free Use Bible API"}))
 		self.assertTrue(frappe.db.exists("Module Profile", "Church"))
 		self.assertEqual(frappe.get_doc("Website Settings").home_page, "home")
 		self.assertEqual(frappe.get_doc("Website Settings").website_theme, "Churchit")
@@ -182,11 +184,19 @@ class TestAfterInstall(FrappeTestCase):
 		self.assertEqual([row.route for row in menu].count("groups"), 1)
 		self.assertEqual(next(row.role for row in menu if row.route == "groups"), "Church User")
 
-	def test_only_the_default_translation_downloads_up_front(self):
-		"""The BSB downloads at install; every other free translation waits to be opened."""
-		self.assertFalse(after_install.should_skip_download("BSB", "BSB"))
-		self.assertTrue(after_install.should_skip_download("KJV", "eng_kjv"))
-		self.assertFalse(after_install.should_skip_download("NIV", None))
+	def test_install_adds_no_bible_translation(self):
+		"""Not even on a site with none yet: the setup wizard adds the ones the church picks."""
+		exists = frappe.db.exists
+
+		def no_translation_yet(doctype, *args, **kwargs):
+			return None if doctype == "Cit Bible Translation" else exists(doctype, *args, **kwargs)
+
+		with (
+			mock.patch.object(frappe.db, "exists", no_translation_yet),
+			mock.patch.object(CitBibleTranslation, "db_insert") as insert,
+		):
+			after_install.execute()
+		insert.assert_not_called()
 
 
 class TestPreModelSync(RollbackEachTest):

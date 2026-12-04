@@ -313,7 +313,9 @@ on_session_creation = [
 
 setup_wizard_requires = "/assets/churchit/js/setup_wizard.js"
 
+# The Bible translations come first, so the sample data reads the default one.
 setup_wizard_complete = [
+	"churchit.cit_study.bible_catalog.setup_wizard_complete",
 	"churchit.setup.sample_data.setup_wizard_complete",
 ]
 
@@ -689,7 +691,12 @@ flow_agents = ["churchit.ai.flow.agents"]
 
 # AI drafts (churchit.ai.drafts), and the caller and the answer of each AI action run
 # (churchit.ai.runner), survive a full clear_cache, such as a migrate or a Church Features save.
-persistent_cache_keys = ["churchit:ai_draft:*", "churchit:ai_run:*"]
+persistent_cache_keys = [
+	"churchit:ai_draft:*",
+	"churchit:ai_run:*",
+	# The setup wizard clears the cache between showing the Bible picker and adding the picks.
+	"churchit.cit_study.bible_catalog.download_catalog*",
+]
 
 # A Person Link field also finds people by phone number or email address, and an Event Link field
 # offers the coming events first.

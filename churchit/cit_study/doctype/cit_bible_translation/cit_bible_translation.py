@@ -17,7 +17,7 @@ class CitBibleTranslation(Document):
 			if not self.source_id:
 				frappe.throw(_("Enter the translation's Free Use Bible API ID, such as BSB."))
 			changed = self.has_value_changed("source") or self.has_value_changed("source_id")
-			# flags.skip_download: seeded without fetching its text yet, by after_install or the
+			# flags.skip_download: added without fetching its text yet, by the setup wizard or the
 			# migration patch; churchit.scripture.is_readable downloads it the first time it is read.
 			if changed and not self.flags.skip_download:
 				self.status = "Downloading"

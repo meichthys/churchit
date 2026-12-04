@@ -30,7 +30,13 @@ from churchit.cit_people.report.person_positions_ending_this_month import (
 )
 from churchit.dashboard import count_people
 from churchit.setup import sample_data
-from churchit.tests.helpers import ensure_root_church, ensure_user, make_person
+from churchit.tests.helpers import (
+	RollbackEachTest,
+	ensure_root_church,
+	ensure_user,
+	make_person,
+	make_translation,
+)
 
 # One or two doctypes per module, enough to prove each section of the loader ran.
 SEEDED_DOCTYPES = (
@@ -155,6 +161,9 @@ class TestSampleDataLoader(FrappeTestCase):
 	@classmethod
 	def setUpClass(cls):
 		super().setUpClass()
+		# A new site has no translation until the setup wizard adds the ones the church picks.
+		translation = make_translation(cls, "_TSD", [("JHN", 3, 16, "For God so loved the world.")])
+		frappe.db.set_value("Cit Church", ensure_root_church(), "default_bible_translation", translation)
 		sample_data.create_sample_data()
 
 	def test_seeds_every_module(self):
@@ -623,6 +632,38 @@ class TestSampleDataStatus(FrappeTestCase):
 		frappe.set_user(ensure_user("_test_sample_member@example.com", "_Test Member"))
 		with self.assertRaises(frappe.PermissionError):
 			sample_data.get_status()
+
+
+class TestSampleBibleMemory(RollbackEachTest):
+	"""Sample Bible Memory is in the church's default translation, and a site with none gets none."""
+
+	def setUp(self):
+		super().setUp()
+		ensure_user(sample_data._DEMO_EMAIL, "Demo")
+		self.church = ensure_root_church()
+
+	def test_the_passages_are_in_the_default_translation(self):
+		translation = frappe.get_doc(
+			{
+				"doctype": "Cit Bible Translation",
+				"abbreviation": "_TSM",
+				"translation": "_Test",
+				"source": "User Import",
+			}
+		).insert(ignore_permissions=True)
+		frappe.db.set_value("Cit Church", self.church, "default_bible_translation", translation.name)
+		sample_data._create_bible_memory_items()
+		self.assertTrue(
+			frappe.db.exists(
+				"Cit Bible Memory Item", {"user": sample_data._DEMO_EMAIL, "translation": "_TSM"}
+			)
+		)
+
+	def test_a_site_with_no_translation_gets_none(self):
+		frappe.db.set_value("Cit Church", self.church, "default_bible_translation", None)
+		before = frappe.db.count("Cit Bible Memory Item")
+		sample_data._create_bible_memory_items()
+		self.assertEqual(frappe.db.count("Cit Bible Memory Item"), before)
 
 
 class TestThisWeekIn(FrappeTestCase):
