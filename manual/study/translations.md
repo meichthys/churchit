@@ -10,13 +10,15 @@ A Bible Translation holds the whole text of one translation of the Bible, such a
   <img src="../../churchit/public/manual/study/translations-light.webp" alt="The Bible Translation list, with each translation's status, language and text source">
 </picture>
 
-Churchit comes with common English translations:
+A new site has no translations. The setup wizard asks which ones your church reads: search the list of the Free Use Bible API by name or language, tick each translation that you want, and choose one as your church's default. Churchit adds only the translations that you tick.
 
-- The **BSB** (Berean Standard Bible) downloads its text when Churchit is installed.
+- The default translation downloads its text during setup.
 
-- The other free translations (the KJV, WEB, ASV, BBE and Douay-Rheims) download their text the first time someone opens them. The first opening can take a little longer.
+- Each other translation downloads its text the first time someone opens it. The first opening can take a little longer.
 
-- Translations that are not free, such as the NIV or the ESV, show the status **No Text** until your church imports its own licensed copy.
+- Translations that are not free, such as the NIV or the ESV, are not in the list. To use one, import your church's licensed copy (see below).
+
+Until a translation is ready, the Bible reader shows a message instead of the text.
 
 A translation is ready to read when its **Status** is **Ready**. A translation that is still Downloading, or whose download Failed, is not offered to readers. If a translation cannot open, the reader shows another one with a short notice. A Ready translation has a **Read** button that opens it in the reader.
 

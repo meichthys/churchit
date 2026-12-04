@@ -120,10 +120,6 @@ def execute():
 	_create_default_ministry()
 	add_volunteer_tag_format()
 
-	# Bible translations, and the one the main church reads by default
-	_create_bible_translations()
-	set_default_bible_translation()
-
 	# Module access control
 	_create_module_profile()
 	# Administrator and other existing desk users open Summary after login.
@@ -513,94 +509,6 @@ def _create_default_ministry():
 		status="Active",
 		mission_statement="The default ministry for general church events.",
 	)
-
-
-# ---------------------------------------------------------------------------
-# Bible translations
-# ---------------------------------------------------------------------------
-
-# Translations the Free Use Bible API publishes free to use: abbreviation -> its id there.
-FREE_USE_TRANSLATIONS = {
-	"ASV": "eng_asv",
-	"BBE": "eng_bbe",
-	"BSB": "BSB",
-	"DRB": "eng_dra",
-	"KJV": "eng_kjv",
-	"WEB": "ENGWEBP",
-}
-DEFAULT_BIBLE_TRANSLATION = "BSB"
-
-
-def should_skip_download(abbreviation, source_id):
-	"""True for every free translation but the site's default, which waits to download its text
-	until a church first opens it (see churchit.scripture.is_readable)."""
-	return bool(source_id) and abbreviation != DEFAULT_BIBLE_TRANSLATION
-
-
-def _create_bible_translations():
-	"""Seed common English translations.
-
-	The default one (the BSB) downloads its text now. The other free ones download the first
-	time a church opens them (see churchit.scripture.is_readable), so installing the app does
-	not fetch every translation's text up front. The rest wait for a church to import a copy
-	it is licensed to use.
-	"""
-	translations = [
-		("King James Version", "KJV"),
-		("New International Version", "NIV"),
-		("English Standard Version", "ESV"),
-		("New Living Translation", "NLT"),
-		("Christian Standard Bible", "CSB"),
-		("New King James Version", "NKJV"),
-		("New American Standard Bible", "NASB"),
-		("New American Bible Revised Edition", "NABRE"),
-		("The Message", "MSG"),
-		("Amplified Bible", "AMP"),
-		("New Revised Standard Version", "NRSV"),
-		("American Standard Version", "ASV"),
-		("Douay-Rheims Bible", "DRB"),
-		("Revised Standard Version", "RSV"),
-		("Jerusalem Bible", "JB"),
-		("New Jerusalem Bible", "NJB"),
-		("Common English Bible", "CEB"),
-		("Good News Translation", "GNT"),
-		("Contemporary English Version", "CEV"),
-		("New English Translation", "NET"),
-		("New International Reader's Version", "NIrV"),
-		("Complete Jewish Bible", "CJB"),
-		("The Passion Translation", "TPT"),
-		("The Living Bible", "LIVING"),
-		("Modern English Version", "MEV"),
-		("New Century Version", "NCV"),
-		("The Voice", "VOICE"),
-		("World English Bible", "WEB"),
-		("Berean Standard Bible", "BSB"),
-		("Bible in Basic English", "BBE"),
-	]
-	for title, abbreviation in translations:
-		if frappe.db.exists("Cit Bible Translation", abbreviation):
-			continue
-		doc = frappe.get_doc(
-			{
-				"doctype": "Cit Bible Translation",
-				"abbreviation": abbreviation,
-				"translation": title,
-				"language": "English",
-				"source": "Free Use Bible API" if abbreviation in FREE_USE_TRANSLATIONS else "User Import",
-				"source_id": FREE_USE_TRANSLATIONS.get(abbreviation),
-			}
-		)
-		doc.flags.skip_download = should_skip_download(abbreviation, FREE_USE_TRANSLATIONS.get(abbreviation))
-		doc.insert(ignore_permissions=True)
-
-
-def set_default_bible_translation():
-	"""Give the main church a default translation, unless it has one."""
-	church = frappe.db.get_value("Cit Church", {"parent_church": ("is", "not set")}, "name")
-	if not church or not frappe.db.exists("Cit Bible Translation", DEFAULT_BIBLE_TRANSLATION):
-		return
-	if not frappe.db.get_value("Cit Church", church, "default_bible_translation"):
-		frappe.db.set_value("Cit Church", church, "default_bible_translation", DEFAULT_BIBLE_TRANSLATION)
 
 
 # ---------------------------------------------------------------------------

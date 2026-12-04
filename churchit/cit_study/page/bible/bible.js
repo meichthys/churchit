@@ -68,9 +68,7 @@ class BibleReader {
 		const [, translation, book, chapter] = frappe.get_route();
 		const translations = await this.translations;
 		if (!translations.length) {
-			this.$text.html(
-				`<p class="text-muted">${__("No Bible translation is ready to read yet.")}</p>`,
-			);
+			this.show_no_translation();
 			return;
 		}
 		const chosen =
@@ -92,6 +90,20 @@ class BibleReader {
 			"GET",
 		);
 		if (request === this.request) this.render(items);
+	}
+
+	show_no_translation() {
+		this.$text.html(
+			`<p class="text-muted">${__(
+				"No Bible translation is ready to read yet. A Church Manager adds translations in Bible Translation, and the text shows here.",
+			)}</p>`,
+		);
+		if (frappe.model.can_create("Cit Bible Translation")) {
+			$('<button class="btn btn-default btn-sm"></button>')
+				.text(__("Add Bible Translation"))
+				.on("click", () => frappe.new_doc("Cit Bible Translation"))
+				.appendTo(this.$text);
+		}
 	}
 
 	get_books(translation) {

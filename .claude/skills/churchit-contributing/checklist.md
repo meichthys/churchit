@@ -80,6 +80,7 @@ Work through "Every change" and each section that the change touches. Each item 
 [README "Managing App Data"](../../../README.md#managing-app-data), `test_patches`, `test_json_hygiene`.
 
 - [ ] The mechanism fits the owner of the data. A fixture is app-owned and comes back on each migrate. `patches/after_install/` is starter data for new sites only. A versioned patch in `patches/v2_0/` changes existing sites.
+- [ ] No Bible Translation in `after_install`: the setup wizard adds the ones the church picks ([Bible translations](../../../AGENTS.md#bible-translations)).
 - [ ] A new patch is the last line of its section in `patches.txt`: `[pre_model_sync]` for work on the old schema, `[post_model_sync]` for work on the new one.
 - [ ] A patch is safe to run twice, and it checks that a record, column or table exists before it uses it.
 - [ ] A patch that reads a removed field or doctype uses `frappe.qb.DocType` or SQL behind `frappe.db.has_column` or `frappe.db.table_exists`, not `frappe.get_all`, because the metadata can be gone.

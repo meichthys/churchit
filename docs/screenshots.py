@@ -7,7 +7,7 @@
 Each Shot is one feature on that page, and build_docs.py renders the page from
 SHOTS. Each ManualShot is one picture in manual/, cropped to the part of the page
 that the text talks about. Run it against a site that holds only the sample data,
-from the app root:
+with Bible translations ticked in the setup wizard, from the app root:
 
     uvx --from playwright==1.63.0 playwright install chromium     # once
     uv run docs/screenshots.py                                    # every shot and picture
