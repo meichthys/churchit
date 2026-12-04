@@ -26,9 +26,9 @@ A translation is ready to read when its **Status** is **Ready**. A translation t
 
 1. Open **Bible Translations** and click **Add Bible Translation**.
 
-2. Type the **Abbreviation**, such as WEB. This short name shows everywhere in the app.
+2. Choose **Free Use Bible API** as the **Text Source**.
 
-3. Choose **Free Use Bible API** as the **Text Source**, and type the translation's id from the [Free Use Bible API list](https://bible.helloao.org/api/available_translations.json), such as BSB or eng_kjv.
+3. In **Free Use Bible API ID**, search by name, language or ID, and pick the translation. Churchit fills in the **Abbreviation**, the name and the language if they are empty. The abbreviation shows everywhere in the app, so you can change it to a short name that your church knows, such as WEB.
 
 4. Save. The text downloads by itself within a minute or two, and the Status changes from Downloading to Ready. Churchit fills in the language and the website of the translation if they are empty.
 
