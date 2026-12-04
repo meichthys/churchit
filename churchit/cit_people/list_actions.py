@@ -10,8 +10,8 @@ import frappe
 from frappe import _
 
 from churchit.cit_communications.consent import allowed_people, people_with_email, refused_values
-from churchit.cit_communications.doctype.cit_church_email.cit_church_email import CHOSEN_PEOPLE
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import EMAIL
+from churchit.cit_communications.doctype.cit_email.cit_email import CHOSEN_PEOPLE
 from churchit.cit_people.household import ADULT, members
 from churchit.cit_people.membership import INACTIVE
 from churchit.contacts import get_primary_emails
@@ -101,7 +101,7 @@ def new_church_email(people: str | list[str]) -> str:
 	people = get_permitted("Cit Person", people, "email")
 	email = frappe.get_doc(
 		{
-			"doctype": "Cit Church Email",
+			"doctype": "Cit Email",
 			"send_to": CHOSEN_PEOPLE,
 			"people": [{"person": person} for person in people],
 		}

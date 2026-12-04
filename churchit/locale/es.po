@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-03 11:43-0856\n"
-"PO-Revision-Date: 2026-12-01 00:37-1904\n"
+"POT-Creation-Date: 2026-12-04 00:31-0656\n"
+"PO-Revision-Date: 2026-12-01 00:37-2056\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: es\n"
 "Language-Team: church@meichthys.com\n"
@@ -3173,13 +3173,13 @@ msgid "1 missionary not shown for their safety"
 msgstr "1 misionero no se muestra por su seguridad"
 
 #: churchit/ai/exposure.py:136
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:123
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:123
 #: churchit/cit_people/page/rolodex/rolodex.js:1251
 #: churchit/public/js/ai_people.js:198 churchit/public/js/people_actions.js:329
 msgid "1 person"
 msgstr "1 persona"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:289
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:289
 msgid "1 person gets this."
 msgstr "1 persona recibe esto."
 
@@ -7419,7 +7419,7 @@ msgstr "Una Solicitud de cuidado registra que alguien necesita ayuda práctica: 
 msgid "A Church Email sends one message to many people at once, by email or by text message. Each person gets their own copy, so no one sees the other addresses or numbers. Churchit leaves out the people who asked not to get this kind of message."
 msgstr "Un Correo de la iglesia envía un mensaje a muchas personas a la vez, por correo electrónico o por mensaje de texto. Cada persona recibe su propia copia, así que nadie ve las otras direcciones o números. Churchit deja fuera a las personas que pidieron no recibir este tipo de mensaje."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:44
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:44
 msgid "A Church Manager sends this message."
 msgstr "Un Administrador de la iglesia envía este mensaje."
 
@@ -7470,7 +7470,7 @@ msgstr ""
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
 msgstr "Una Familia es un hogar: las personas que viven juntas, como los padres y sus hijos. La familia guarda la dirección del hogar, su foto, el rol de cada persona en él y quién puede recoger a sus niños después del check-in. Una persona solo puede estar en un hogar."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:255
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:255
 msgid "A Flow knowledge source with the Source Type DocType copies records into a knowledge base: each record of its Reference DocType that matches its Filters, with the fields in its Content Fields. Flow does not check who may read each record. It sends the copied text to the embedding model that is set in Flow, and copies the changed records again at each sync, each day when Auto Sync is on."
 msgstr "Una fuente de conocimiento de Flow con el Source Type DocType copia registros en una base de conocimiento: cada registro de su DocType de referencia que coincide con sus Filtros, con los campos de sus Content Fields. Flow no verifica quién puede leer cada registro. Envía el texto copiado al modelo de embeddings configurado en Flow, y vuelve a copiar los registros cambiados en cada sincronización, cada día cuando Auto Sync está activado."
 
@@ -7848,7 +7848,7 @@ msgstr "Un conjunto de personas con un propósito en común (p. ej., clase de es
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
 msgstr ""
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:160
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:160
 msgid "A connected AI app can see and change everything that its user can see and change. A hosted AI app sends everything it reads to the company that runs it."
 msgstr "Una aplicación de IA conectada puede ver y cambiar todo lo que su usuario puede ver y cambiar. Una aplicación de IA alojada envía todo lo que lee a la empresa que la administra."
 
@@ -7998,12 +7998,12 @@ msgid "A headcount cannot be negative."
 msgstr "El conteo de personas no puede ser negativo."
 
 #. Description of the 'I Understand What an AI App Can See, Change and Send'
-#. (Check) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:66
+#. (Check) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:66
 msgid "A hosted AI app sends what it reads to its company. Needed to turn AI on."
 msgstr "Una aplicación de IA alojada envía lo que lee a su empresa. Es necesario para activar la IA."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:182
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:182
 msgid "A hosted AI app, such as Claude, ChatGPT or Gemini, sends everything it reads to the company that runs it. That company's terms then apply to your church's data."
 msgstr "Una aplicación de IA alojada, como Claude, ChatGPT o Gemini, envía todo lo que lee a la empresa que la administra. Entonces los términos de esa empresa se aplican a los datos de su iglesia."
 
@@ -8101,7 +8101,7 @@ msgstr "Un enlace al material, como una grabación en otro sitio."
 msgid "A list remembers the filters and the sort that you last used on it. The number next to <b>Filters</b> at the top of the list shows how many filters are on. Click the x next to it to clear them. A shortcut with a count, or a link from another page, also puts its filter on the list."
 msgstr "Una lista recuerda los filtros y el orden que usó en ella la última vez. El número junto a <b>Filtros</b>, en la parte superior de la lista, muestra cuántos filtros están activos. Haga clic en la x junto a él para quitarlos. Un acceso directo con un conteo, o un enlace desde otra página, también aplica su filtro a la lista."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:185
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:185
 msgid "A local AI model on your own computer, for example in Ollama or LM Studio, keeps the data on that computer."
 msgstr "Un modelo de IA local en su propia computadora, por ejemplo en Ollama o LM Studio, mantiene los datos en esa computadora."
 
@@ -8174,7 +8174,7 @@ msgid "A message needs the saved record it is about."
 msgstr "Un mensaje necesita el registro guardado al que se refiere."
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:5
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:5
 msgid "A message the church sends to many people at once, by email or by text: everyone whose Status is Active, only the active members, the members of one Group, a smart list or people you choose. Each person gets their own copy, and only people who allow its Purpose get it. An email has a link to stop the church's emails, and files attached to it are sent with it."
 msgstr "Un mensaje que la iglesia envía a muchas personas a la vez, por correo electrónico o por mensaje de texto: a todos los que tienen el Estado Activo, solo a los miembros activos, a los miembros de un grupo, a una lista inteligente o a las personas que usted elija. Cada persona recibe su propia copia, y solo lo reciben las personas que permiten su Propósito. Un correo electrónico tiene un enlace para dejar de recibir los correos de la iglesia, y los archivos adjuntos se envían con él."
 
@@ -8660,8 +8660,8 @@ msgstr "Una habilidad, interés o don espiritual que una persona puede tener. To
 msgid "A slide in a Sermon: a document from the Church App, or a passage of Scripture"
 msgstr "Una diapositiva de un sermón: un documento de la aplicación de la iglesia o un pasaje de la Escritura"
 
-#. Description of the 'Smart List' (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:125
+#. Description of the 'Smart List' (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:125
 msgid "A smart list: a saved Report Builder list of people or a saved Attendance Count."
 msgstr "Una lista inteligente: una lista de personas guardada en el Generador de reportes o un Conteo de asistencia guardado."
 
@@ -8771,15 +8771,15 @@ msgstr "Un flujo puede hacer trabajo por sí solo cuando una tarjeta se abre, al
 msgid "A {0} keeps its ID. To combine two records of one {0}, merge one into the other."
 msgstr "Un registro de {0} conserva su ID. Para combinar dos registros de {0} que son el mismo, fusione uno con el otro."
 
-#. Label of the exposure_html (HTML) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:311
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:261
+#. Label of the exposure_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:311
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:261
 msgid "AI Access"
 msgstr "Acceso de IA"
 
-#. Label of the exposure_section (Section Break) field in DocType 'Cit Church
-#. AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:256
+#. Label of the exposure_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:256
 msgid "AI Access on This Site"
 msgstr "Acceso de IA en este sitio"
 
@@ -8872,7 +8872,7 @@ msgstr "La IA no encontró marcas en la tarjeta."
 msgid "AI found no name on this card. Check the photo, or read it again."
 msgstr "La IA no encontró ningún nombre en esta tarjeta. Revise la foto o léala de nuevo."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:239
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:239
 msgid "AI in other apps on this site, such as Frappe Builder, Frappe Assistant Core and Raven."
 msgstr "La IA de otras aplicaciones de este sitio, como Frappe Builder, Frappe Assistant Core y Raven."
 
@@ -8930,8 +8930,8 @@ msgid "AI suggests and never replies or assigns. Use a suggestion only after you
 msgstr "La IA sugiere y nunca responde ni asigna. Use una sugerencia solo después de revisarla."
 
 #. Description of the 'Suggest Next Steps on New Requests' (Check) field in
-#. DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:230
+#. DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:230
 msgid "AI suggests next steps on new requests for a reviewer. It never replies."
 msgstr "La IA sugiere próximos pasos en las peticiones nuevas para un revisor. Nunca responde."
 
@@ -8956,8 +8956,8 @@ msgid "API keys"
 msgstr "Claves de API"
 
 #. Description of the 'Warning: No Switch Stops Every Use of AI' (Section
-#. Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:163
+#. Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:163
 msgid "API keys, copy and paste, other apps' AI and browser assistants."
 msgstr "Claves de API, copiar y pegar, la IA de otras aplicaciones y los asistentes del navegador."
 
@@ -9033,10 +9033,10 @@ msgid "Accounting"
 msgstr "Contabilidad"
 
 #. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
-#. Church Giving Wording'
 #. Giving Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:39
+#. Giving Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:121
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:39
 msgid "Acknowledgment Text"
 msgstr "Texto de reconocimiento"
 
@@ -9075,7 +9075,7 @@ msgid "Action items"
 msgstr "Acciones pendientes"
 
 #. Label of the actions (Table) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:28
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:28
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.js:28
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.js:138
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:218
@@ -9133,16 +9133,14 @@ msgid "Active Member"
 msgstr "Miembro activo"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
-#. Settings'
+#. Sections'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
-#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Church
-#. Bulletin Sections'
-#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Church
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
+#. Settings'
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
 #. Label of the active_members (Int) field in DocType 'Cit Weekly Metrics'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:130
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:163
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:130
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:74
 msgid "Active Members"
 msgstr "Miembros activos"
@@ -9151,13 +9149,13 @@ msgstr "Miembros activos"
 msgid "Active Only"
 msgstr "Solo activos"
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
 msgid "Active People"
 msgstr "Personas activas"
 
-#. Description of the 'Send To' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:106
+#. Description of the 'Send To' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:106
 msgid "Active People is everyone whose Status is Active. Active Members is only those whose Membership is Member. People who have died, and anyone who does not allow the Purpose, are always left out."
 msgstr "Personas activas son todos los que tienen el Estado Activo. Miembros activos son solo aquellos cuya Membresía es Miembro. Las personas fallecidas, y cualquiera que no permita el Propósito, siempre se omiten."
 
@@ -9690,9 +9688,8 @@ msgstr "Adulto del hogar"
 msgid "Adult: a responsible adult of the household. Other Adult: lives here without authority over the children. Child: a dependent. Filled from the relationship and age when left blank."
 msgstr "Adulto: un adulto responsable del hogar. Otro adulto: vive aquí sin autoridad sobre los niños. Niño: una persona a cargo. Si se deja en blanco, se llena a partir de la relación y la edad."
 
-#. Option for the 'Household Members' (Select) field in DocType 'Cit Church
-#. Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:157
+#. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:157
 msgid "Adults"
 msgstr "Adultos"
 
@@ -9701,9 +9698,8 @@ msgstr "Adultos"
 msgid "Adults already collect, so only an Other Adult or someone outside the household can be added, once for each family. Deleting a family deletes its Authorized Pickups. Verify Pickup at the Check-In Station shows these people with their photos (see the <a href=\"/desk/manual%3A-ministries\">Ministries manual</a>). Only Church Manager and Church People Editor users of the family's church can open Authorized Pickups. Do not write custody details in the notes: use a Pickup Restriction."
 msgstr "Los Adultos ya pueden recoger, así que solo se puede agregar a una persona con el rol Otro adulto o a alguien de fuera del hogar, una vez por familia. Al eliminar una familia se eliminan sus Personas autorizadas para recoger. Verificar recogida en la Estación de check-in muestra a estas personas con sus fotos (vea el <a href=\"/desk/manual%3A-ministries\">manual de Ministerios</a>). Solo los usuarios de Administrador de la iglesia y Editor de personas de la iglesia que pertenecen a la iglesia de la familia pueden abrir las Personas autorizadas para recoger. No escriba detalles de custodia en las notas: use una Restricción de recogida."
 
-#. Option for the 'Household Members' (Select) field in DocType 'Cit Church
-#. Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:157
+#. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:157
 msgid "Adults and Other Adults"
 msgstr "Adultos y otros adultos"
 
@@ -9794,11 +9790,11 @@ msgstr "Nombre de la agencia"
 msgid "Agent Instructions"
 msgstr "Instrucciones para agentes"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:300
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:300
 msgid "Agent Instructions already name the Churchit guide."
 msgstr "Las Instrucciones para agentes ya nombran la guía de Churchit."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:299
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:299
 msgid "Agent Instructions now name the Churchit guide."
 msgstr "Las Instrucciones para agentes ahora nombran la guía de Churchit."
 
@@ -9966,8 +9962,8 @@ msgid "Also block everyone in this person's family."
 msgstr "Bloquear también a todos los miembros de la familia de esta persona."
 
 #. Description of the 'Include Their Households' (Check) field in DocType 'Cit
-#. Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:146
+#. Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:146
 msgid "Also send to the people in each recipient's Family. Each person gets one copy."
 msgstr "Enviar también a las personas de la Familia de cada destinatario. Cada persona recibe una sola copia."
 
@@ -10057,23 +10053,22 @@ msgstr "Monto por pagar"
 msgid "Amount spent against this expense type within the budget period (computed)."
 msgstr "Monto gastado en este tipo de gasto dentro del período del presupuesto (calculado)."
 
-#. Label of the warning_app_html (HTML) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:98
+#. Label of the warning_app_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:98
 msgid "An AI App Can See and Change What Its User Can"
 msgstr "Una aplicación de IA puede ver y cambiar lo mismo que su usuario"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:177
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:177
 msgid "An AI app can change records as fast as it can read them, many records in the time a person changes one."
 msgstr "Una aplicación de IA puede cambiar registros tan rápido como los lee: muchos registros en el tiempo en que una persona cambia uno."
 
 #. Description of the 'Warning: An AI App Can See and Change What Its User Can'
-#. (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:90
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:90
 msgid "An AI app works as the person who connected it."
 msgstr "Una aplicación de IA trabaja como la persona que la conectó."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:174
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:174
 msgid "An AI app works as the person who connected it. It can see and change everything that person can see and change in the desk. If the person can read care notes, counseling, medical notes, giving or the details of children, the AI app can read them too."
 msgstr "Una aplicación de IA trabaja como la persona que la conectó. Puede ver y cambiar en el escritorio todo lo que esa persona puede ver y cambiar. Si la persona puede leer notas de cuidado, consejería, notas médicas, ofrendas o los datos de los niños, la aplicación de IA también puede leerlos."
 
@@ -10248,12 +10243,11 @@ msgstr "Una petición urgente aparece primero en la Lista de oración y en el bo
 
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_anniversaries (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:243
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:105
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:112
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:105
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_people/report/church_directory_report/church_directory.html:600
 #: churchit/templates/print_formats/bulletin.html:199
@@ -10262,11 +10256,10 @@ msgid "Anniversaries"
 msgstr "Aniversarios"
 
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the anniversary_scope (Select) field in DocType 'Cit Church
-#. Bulletin Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:136
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:169
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:136
 msgid "Anniversaries For"
 msgstr "Aniversarios de"
 
@@ -11255,10 +11248,10 @@ msgid "Bank Reconciliation Report"
 msgstr "Reporte de conciliación bancaria"
 
 #. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
-#. Church Giving Wording'
 #. Giving Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:42
+#. Giving Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:90
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:42
 msgid "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off."
 msgstr "Datos para transferencia bancaria, transferencia automática o envío por correo postal. La página Ofrendar muestra este texto debajo del formulario, también cuando las ofrendas en línea están desactivadas."
 
@@ -11306,8 +11299,8 @@ msgstr "Tenga claros estos límites:"
 msgid "Beats per minute."
 msgstr "Pulsos por minuto."
 
-#. Label of the intro_html (HTML) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:50
+#. Label of the intro_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:50
 msgid "Before You Turn AI On"
 msgstr "Antes de activar la IA"
 
@@ -11482,12 +11475,11 @@ msgid "Birthday: {0}"
 msgstr "Cumpleaños: {0}"
 
 #. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin'
+#. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin Sections'
 #. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin Settings'
-#. Label of the show_birthdays (Check) field in DocType 'Cit Church Bulletin
-#. Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:237
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:99
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:106
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:99
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_people/report/church_directory_report/church_directory.html:580
 #: churchit/templates/print_formats/bulletin.html:194
@@ -11496,11 +11488,10 @@ msgid "Birthdays"
 msgstr "Cumpleaños"
 
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the birthday_scope (Select) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:129
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:162
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:129
 msgid "Birthdays For"
 msgstr "Cumpleaños de"
 
@@ -11550,9 +11541,9 @@ msgid "Blocked"
 msgstr "Bloqueado"
 
 #. Label of the blocked_knowledge_doctypes (Table MultiSelect) field in DocType
-#. 'Cit Church AI Settings'
+#. 'Cit AI Settings'
 #: churchit/ai/flow_switch.py:236
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:196
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:196
 msgid "Blocked from Flow Knowledge"
 msgstr "Bloqueado para el conocimiento de Flow"
 
@@ -11695,17 +11686,17 @@ msgid "Browse all sermons"
 msgstr "Ver todos los sermones"
 
 #. Label of the user_agent (Data) field in DocType 'Cit Push Subscription'
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
 #: churchit/cit_communications/doctype/cit_push_subscription/cit_push_subscription.json:50
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "Browser"
 msgstr "Navegador"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:245
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:245
 msgid "Browser extensions and browser assistants that read the desk page."
 msgstr "Extensiones y asistentes del navegador que leen la página del escritorio."
 
@@ -11875,7 +11866,7 @@ msgstr "Llamada"
 msgid "Call this one"
 msgstr "Llamarme a este número"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:233
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:233
 msgid "Calls to the REST API with an API key. A key gives a script or an AI tool its owner's access, so a System Manager makes keys only for people they trust."
 msgstr "Llamadas a la REST API con una clave de API. Una clave da a un script o a una herramienta de IA el acceso de su dueño, así que un Administrador del sistema crea claves solo para personas en quienes confía."
 
@@ -12260,8 +12251,8 @@ msgid "Charts and recordings for rehearsal. The team of an event with this song 
 msgstr "Hojas de acordes y grabaciones para ensayar. El equipo de una actividad con esta canción las ve en la página Equipo de ministerio."
 
 #. Description of the 'Warning: Turning AI On Starts Flow's Agents at Once'
-#. (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:139
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:139
 msgid "Chats and triggers start at once, and frappe/Flow can change what you can."
 msgstr "Los chats y los disparadores comienzan de inmediato, y frappe/Flow puede cambiar lo que usted puede cambiar."
 
@@ -12379,9 +12370,9 @@ msgstr "Revise primero el campo <b>Iglesia</b> en su registro de Persona. Para u
 msgid "Check the Date"
 msgstr "Revise la fecha"
 
-#. Label of the check_models (Button) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:61
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:251
+#. Label of the check_models (Button) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:61
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:251
 msgid "Check the Models"
 msgstr "Revisar los modelos"
 
@@ -12648,13 +12639,13 @@ msgstr "Opciones para cada asistente, como Adulto y Niño, cada una con un preci
 msgid "Choose 0 or more times a month."
 msgstr "Elija 0 o más veces al mes."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:111
 msgid "Choose Another Reviewer"
 msgstr "Elegir otro revisor"
 
-#. Label of the warning_turning_on_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_turning_on_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:134
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:134
 msgid "Choose Who Can Use AI Before You Turn It On"
 msgstr "Elija quién puede usar la IA antes de activarla"
 
@@ -12762,7 +12753,7 @@ msgstr "Elija un salón para la configuración {0}."
 msgid "Choose a room or some equipment to book."
 msgstr "Elija un salón o algo de equipamiento para reservar."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:75
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:75
 msgid "Choose a smart list: a saved Report Builder list of people or a saved Attendance Count."
 msgstr "Elija una lista inteligente: una lista de personas guardada en el Generador de reportes o un Conteo de asistencia guardado."
 
@@ -12881,31 +12872,31 @@ msgstr "Hoja de acordes"
 msgid "ChordPro"
 msgstr "ChordPro"
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
 msgid "Chosen People"
 msgstr "Personas seleccionadas"
 
 #. Label of the church (Link) field in DocType 'Cit Bulletin'
-#. Label of the church (Link) field in DocType 'Cit Church Bulletin Sections'
-#. Label of the church (Link) field in DocType 'Cit Church Email'
+#. Label of the church (Link) field in DocType 'Cit Bulletin Sections'
 #. Label of the church (Link) field in DocType 'Cit Communication Consent'
+#. Label of the church (Link) field in DocType 'Cit Email'
 #. Label of the church (Link) field in DocType 'Cit Alms Request'
 #. Label of the church (Link) field in DocType 'Cit Budget'
-#. Label of the church (Link) field in DocType 'Cit Church Giving Wording'
 #. Label of the church (Link) field in DocType 'Cit Collection'
 #. Label of the church (Link) field in DocType 'Cit Expense'
 #. Label of the church (Link) field in DocType 'Cit Fund'
 #. Label of the church (Link) field in DocType 'Cit Fund Transfer'
 #. Label of the church (Link) field in DocType 'Cit Giving Gateway'
 #. Label of the church (Link) field in DocType 'Cit Giving Statement'
+#. Label of the church (Link) field in DocType 'Cit Giving Wording'
 #. Label of the church (Link) field in DocType 'Cit GL Account Mapping'
 #. Label of the church (Link) field in DocType 'Cit Online Donation'
 #. Label of the church (Link) field in DocType 'Cit Pledge'
 #. Label of the church (Link) field in DocType 'Cit Pledge Campaign'
 #. Label of the church (Link) field in DocType 'Cit Vendor'
 #. Label of the church (Link) field in DocType 'Cit Belief'
-#. Label of the church (Link) field in DocType 'Cit Church Check In Printer'
+#. Label of the church (Link) field in DocType 'Cit Check In Printer'
 #. Label of the church (Link) field in DocType 'Cit Counseling Case'
 #. Label of the church (Link) field in DocType 'Cit Event'
 #. Label of the church (Link) field in DocType 'Cit Event Check-In'
@@ -12947,8 +12938,8 @@ msgstr "Personas seleccionadas"
 #. Label of the church (Link) field in DocType 'Cit Prayer'
 #. Label of the church (Link) field in DocType 'Cit Prayer Request'
 #. Label of a field in the prayer-request-anonymous Web Form
-#. Label of the church (Link) field in DocType 'Cit Church AI Reviewer'
-#. Label of the church (Link) field in DocType 'Cit Church AI Suggestion'
+#. Label of the church (Link) field in DocType 'Cit AI Reviewer'
+#. Label of the church (Link) field in DocType 'Cit AI Suggestion'
 #. Label of the church (Link) field in DocType 'Cit Form Response'
 #. Label of the church (Link) field in DocType 'Cit Question Set'
 #. Label of a Sidebar Item
@@ -12959,18 +12950,18 @@ msgstr "Personas seleccionadas"
 #. Label of the church (Link) field in DocType 'Cit Weekly Metrics'
 #: churchit/ai/writing.py:283 churchit/church_scope.py:256
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:60
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:37
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:59
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:37
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:48
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:59
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:122
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.json:37
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:23
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:45
 #: churchit/cit_finances/doctype/cit_expense/cit_expense.json:42
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:47
 #: churchit/cit_finances/doctype/cit_fund_transfer/cit_fund_transfer.json:52
 #: churchit/cit_finances/doctype/cit_giving_gateway/cit_giving_gateway.json:54
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:55
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:23
 #: churchit/cit_finances/doctype/cit_gl_account_mapping/cit_gl_account_mapping.json:55
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:62
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:36
@@ -12978,7 +12969,7 @@ msgstr "Personas seleccionadas"
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:43
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:38
 #: churchit/cit_foundations/report/churches/churches.py:21
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:28
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:28
 #: churchit/cit_ministries/doctype/cit_counseling_case/cit_counseling_case.json:50
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:120
 #: churchit/cit_ministries/doctype/cit_event_check_in/cit_event_check_in.json:67
@@ -13022,8 +13013,8 @@ msgstr "Personas seleccionadas"
 #: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:45
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:46
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:58
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:18
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:47
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:18
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:47
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:40
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:65
 #: churchit/cit_setup/sidebar/settings/settings.json:34
@@ -13037,11 +13028,11 @@ msgstr "Personas seleccionadas"
 msgid "Church"
 msgstr "Iglesia"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:150
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:150
 msgid "Church AI Settings apply to every church. You can turn AI off, turn the suggestions off and block more DocTypes. Only a System Manager or a Church Manager with no church restriction can turn AI or the suggestions on, remove a DocType from a list or change the reviewers."
 msgstr "La Configuración de IA de la iglesia se aplica a todas las iglesias. Usted puede desactivar la IA, desactivar las sugerencias y bloquear más DocTypes. Solo un Administrador del sistema o un Administrador de la iglesia sin restricción de iglesia puede activar la IA o las sugerencias, quitar un DocType de una lista o cambiar los revisores."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:153
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:153
 msgid "Church AI Settings apply to every church. You can turn AI off. Only a System Manager or a Church Manager with no church restriction can turn it on."
 msgstr "La Configuración de IA de la iglesia se aplica a todas las iglesias. Usted puede desactivar la IA. Solo un Administrador del sistema o un Administrador de la iglesia sin restricción de iglesia puede activarla."
 
@@ -13182,12 +13173,11 @@ msgstr "Título de la historia de la iglesia"
 
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_church_image (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:215
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:81
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:84
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:81
 msgid "Church Image"
 msgstr "Imagen de la iglesia"
 
@@ -13207,14 +13197,13 @@ msgstr "Presentación de la iglesia"
 
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_church_roles (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:191
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:57
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:60
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:57
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_customizations/custom/about_us_settings.json:96
 #: churchit/templates/print_formats/bulletin.html:92
@@ -13230,9 +13219,9 @@ msgstr "Vida de la iglesia"
 #. Title of an Onboarding Step
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:284
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:224
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:232
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:149
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:60
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:232
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:168
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.json:131
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:194
@@ -13324,8 +13313,8 @@ msgstr "Vida de la iglesia"
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:230
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:62
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:63
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:287
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:116
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:287
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:116
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:229
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:154
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:182
@@ -13441,7 +13430,7 @@ msgstr "Los usuarios de Oficina de la iglesia escriben Correos de la iglesia y b
 #: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:137
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:256
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:81
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:121
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:121
 msgid "Church Pastoral Care"
 msgstr "Cuidado pastoral de la iglesia"
 
@@ -13462,9 +13451,9 @@ msgstr "Los usuarios con Cuidado pastoral de la iglesia, Administrador de la igl
 
 #. Name of a role
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:302
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:250
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:159
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:72
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:250
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:253
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:319
 #: churchit/cit_people/doctype/cit_authorized_pickup/cit_authorized_pickup.json:106
@@ -13521,9 +13510,9 @@ msgstr "Cargos de la iglesia"
 
 #. Name of a role
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:294
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:242
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:174
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:67
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:242
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:123
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:328
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:753
@@ -13581,7 +13570,7 @@ msgstr "Cargos de la iglesia"
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:268
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:72
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:73
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:293
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:293
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:204
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:188
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:178
@@ -13636,13 +13625,12 @@ msgstr "Usuario de la iglesia"
 
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_church_verse (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:209
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:75
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:78
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:75
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:277
 msgid "Church Verse"
 msgstr "Versículo de la iglesia"
@@ -13835,14 +13823,14 @@ msgstr "Churchit marca ese texto como información, no como instrucciones, para 
 msgid "Churchit places the pin only while <b>Look Up Addresses for the Map</b> is on in <b>People Settings</b>. It is on unless your church turns it off. When it is off, place the pin by hand."
 msgstr "Churchit coloca el marcador solo mientras <b>Buscar direcciones para el mapa</b> está activado en <b>Configuración de personas</b>. Está activado, salvo que su iglesia lo desactive. Cuando está desactivado, coloque el marcador a mano."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:82
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:82
 #, python-brace-format
 msgid "Churchit recommends keeping {0} in Only for Local or Zero Retention Models. Churchit's own AI features can now send these records to a model labelled No training."
 msgstr "Churchit recomienda mantener {0} en Solo para modelos locales o sin retención. Las características de IA propias de Churchit ahora pueden enviar estos registros a un modelo con la etiqueta Sin entrenamiento."
 
 #. Description of the 'Blocked from Flow Knowledge' (Table MultiSelect) field
-#. in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:193
+#. in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:193
 msgid "Churchit refuses a Flow knowledge source that reads one of these."
 msgstr "Churchit rechaza una fuente de conocimiento de Flow que lee uno de estos."
 
@@ -13851,7 +13839,7 @@ msgstr "Churchit rechaza una fuente de conocimiento de Flow que lee uno de estos
 msgid "Churchit refuses a booking that clashes with another booking of the same room, unless both bookings have Can Share Room ticked. It names the bookings in the way, with their purpose and time. It counts the bookings of other churches but does not name them."
 msgstr ""
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:261
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:261
 msgid "Churchit refuses a new knowledge source, or a change that makes one read, on a DocType in the Blocked from Flow Knowledge list below. A source that is already saved keeps its daily copy: the AI Access panel lists it."
 msgstr "Churchit rechaza una fuente de conocimiento nueva sobre un DocType de la lista Bloqueado para el conocimiento de Flow de abajo, o un cambio que haga que una fuente lea uno de ellos. Una fuente que ya está guardada conserva su copia diaria: el panel Acceso de IA la muestra."
 
@@ -13916,7 +13904,7 @@ msgstr "Churchit empieza con tipos de actividad como Culto dominical matutino, R
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit desactivó el acceso de IA (MCP) en este sitio"
 
-#: churchit/patches/v2_0/finish_rename_to_cit.py:56
+#: churchit/patches/v2_0/finish_rename_to_cit.py:72
 #: churchit/patches/v2_0/rename_to_cit.py:135
 #: churchit/patches/v2_0/rename_to_cit.py:239
 msgid "Churchit update stopped"
@@ -13940,8 +13928,8 @@ msgid "Churchit's AI features leave this record out, because its church or the p
 msgstr "Las características de IA de churchit omiten este registro, porque su iglesia o la persona a la que se refiere lo pidió."
 
 #. Description of the 'Only for Local or Zero Retention Models' (Table
-#. MultiSelect) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:211
+#. MultiSelect) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:211
 msgid "Churchit's AI features send these only to Local or Zero retention models."
 msgstr "Las características de IA de Churchit envían estos registros solo a modelos locales o sin retención."
 
@@ -13949,7 +13937,7 @@ msgstr "Las características de IA de Churchit envían estos registros solo a mo
 msgid "Churchit's AI writes study helpers for a sermon, never a sermon or a prayer."
 msgstr "La IA de Churchit escribe ayudas de estudio para un sermón, nunca un sermón ni una oración."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:189
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:189
 msgid "Churchit's own AI buttons and suggestions send the records that they name, and only to a model whose privacy label allows them: No training, Zero retention or Local, and for a DocType in Only for Local or Zero Retention Models, Zero retention or Local."
 msgstr "Los botones y las sugerencias de IA propios de Churchit envían los registros que nombran, y solo a un modelo cuya etiqueta de privacidad lo permite: Sin entrenamiento, Sin retención o Local; y para un DocType en Solo para modelos locales o sin retención, Sin retención o Local."
 
@@ -13968,9 +13956,29 @@ msgstr "Las características de IA propias de Churchit. Envían datos a un model
 msgid "Churchit's own people spreadsheet, one row per person, for Data Import. Download its template from a new Data Import. It keeps no records: each row adds or updates a Person, their Family and their Address."
 msgstr "La hoja de cálculo de personas propia de Churchit, una fila por persona, para Importación de Datos. Descargue su plantilla desde una nueva Importación de Datos. No guarda registros: cada fila agrega o actualiza una Persona, su Familia y su Dirección."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:55
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:55
 msgid "Churchit's sample tasks, with made-up data, run one after another on the models of the Writer and Private Work agents. A hosted model bills each task, and a local model can take an hour, so keep the dialog open until the result shows. Each task leaves a chat in your Flow chat list. Start the check?"
 msgstr "Las tareas de ejemplo de Churchit, con datos inventados, se ejecutan una tras otra en los modelos de los agentes Writer y Private Work. Un modelo alojado cobra cada tarea, y un modelo local puede tardar una hora, así que mantenga el diálogo abierto hasta que aparezca el resultado. Cada tarea deja un chat en su lista de chats de Flow. ¿Iniciar la revisión?"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_blocked_doctype/cit_ai_blocked_doctype.json:27
+msgid "Cit AI Blocked DocType"
+msgstr "DocType bloqueado para la IA de la iglesia"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:38
+msgid "Cit AI Reviewer"
+msgstr "Revisor de IA de la iglesia"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:270
+msgid "Cit AI Settings"
+msgstr "Configuración de IA de la iglesia"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:104
+msgid "Cit AI Suggestion"
+msgstr "Sugerencia de IA de la iglesia"
 
 #. Name of a DocType
 #: churchit/cit_people/doctype/cit_address_type/cit_address_type.json:20
@@ -14048,6 +14056,11 @@ msgid "Cit Bulletin Role"
 msgstr "Cargo del boletín"
 
 #. Name of a DocType
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:151
+msgid "Cit Bulletin Sections"
+msgstr "Secciones del boletín de la iglesia"
+
+#. Name of a DocType
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:205
 msgid "Cit Bulletin Settings"
 msgstr "Configuración de boletines"
@@ -14073,6 +14086,11 @@ msgid "Cit Case Type"
 msgstr "Tipo de caso"
 
 #. Name of a DocType
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:84
+msgid "Cit Check In Printer"
+msgstr "Impresora de check-in de la iglesia"
+
+#. Name of a DocType
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:216
 msgid "Cit Check-In Settings"
 msgstr "Configuración de check-in"
@@ -14089,51 +14107,6 @@ msgstr "Formato de etiqueta de check-in"
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:295
 msgid "Cit Church"
 msgstr "Iglesia"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_blocked_doctype/cit_church_ai_blocked_doctype.json:27
-msgid "Cit Church AI Blocked DocType"
-msgstr "DocType bloqueado para la IA de la iglesia"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:38
-msgid "Cit Church AI Reviewer"
-msgstr "Revisor de IA de la iglesia"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:270
-msgid "Cit Church AI Settings"
-msgstr "Configuración de IA de la iglesia"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:104
-msgid "Cit Church AI Suggestion"
-msgstr "Sugerencia de IA de la iglesia"
-
-#. Name of a DocType
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:151
-msgid "Cit Church Bulletin Sections"
-msgstr "Secciones del boletín de la iglesia"
-
-#. Name of a DocType
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:84
-msgid "Cit Church Check In Printer"
-msgstr "Impresora de check-in de la iglesia"
-
-#. Name of a DocType
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:208
-msgid "Cit Church Email"
-msgstr "Correo de la iglesia"
-
-#. Name of a DocType
-#: churchit/cit_communications/doctype/cit_church_email_person/cit_church_email_person.json:28
-msgid "Cit Church Email Person"
-msgstr "Destinatario del correo de la iglesia"
-
-#. Name of a DocType
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:54
-msgid "Cit Church Giving Wording"
-msgstr "Textos de ofrendas de la iglesia"
 
 #. Name of a DocType
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:168
@@ -14211,9 +14184,19 @@ msgid "Cit Donation"
 msgstr "Donación"
 
 #. Name of a DocType
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:208
+msgid "Cit Email"
+msgstr "Correo de la iglesia"
+
+#. Name of a DocType
 #: churchit/cit_people/doctype/cit_email_address/cit_email_address.json:96
 msgid "Cit Email Address"
 msgstr "Dirección de correo electrónico"
+
+#. Name of a DocType
+#: churchit/cit_communications/doctype/cit_email_person/cit_email_person.json:28
+msgid "Cit Email Person"
+msgstr "Destinatario del correo de la iglesia"
 
 #. Name of a DocType
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:20
@@ -14400,6 +14383,11 @@ msgstr "Constancia de ofrendas"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:80
 msgid "Cit Giving Statement Line"
 msgstr "Línea de constancia de ofrendas"
+
+#. Name of a DocType
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:54
+msgid "Cit Giving Wording"
+msgstr "Textos de ofrendas de la iglesia"
 
 #. Name of a DocType
 #: churchit/cit_people/doctype/cit_group/cit_group.json:251
@@ -15278,8 +15266,8 @@ msgid "Connected apps"
 msgstr "Aplicaciones conectadas"
 
 #. Description of the 'Warning: Turning AI Off Does Not Sign Out Connected
-#. Apps' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:151
+#. Apps' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:151
 msgid "Connected apps keep their tokens, and API keys keep working."
 msgstr "Las aplicaciones conectadas conservan sus tokens, y las claves de API siguen funcionando."
 
@@ -15361,15 +15349,14 @@ msgstr "Detalles de contacto"
 #. Label of the show_contact_information (Check) field in DocType 'Cit
 #. Bulletin'
 #. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_contact_information (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:179
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:45
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:48
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:45
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:63
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:135
 msgid "Contact Information"
@@ -15980,11 +15967,10 @@ msgstr "Días atrás"
 msgid "Days Before the Visit"
 msgstr "Días antes de la visita"
 
+#. Label of the celebration_days (Int) field in DocType 'Cit Bulletin Sections'
 #. Label of the celebration_days (Int) field in DocType 'Cit Bulletin Settings'
-#. Label of the celebration_days (Int) field in DocType 'Cit Church Bulletin
-#. Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:143
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:181
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:143
 msgid "Days From Event Date"
 msgstr "Días desde la fecha de la actividad"
 
@@ -16540,13 +16526,12 @@ msgstr ""
 "\n"
 "Un usuario sin perfil de rol no puede abrir el escritorio. Un Administrador del sistema puede crear usuarios."
 
-#. Label of the document_type (Link) field in DocType 'Cit Church AI Blocked
-#. DocType'
-#: churchit/cit_setup/doctype/cit_church_ai_blocked_doctype/cit_church_ai_blocked_doctype.json:16
+#. Label of the document_type (Link) field in DocType 'Cit AI Blocked DocType'
+#: churchit/cit_setup/doctype/cit_ai_blocked_doctype/cit_ai_blocked_doctype.json:16
 msgid "DocType"
 msgstr "DocType"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:140
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:140
 #, python-brace-format
 msgid "DocTypes added to the list: {0}."
 msgstr "DocTypes agregados a la lista: {0}."
@@ -16630,10 +16615,10 @@ msgstr "Descargar código QR"
 msgid "Downloading"
 msgstr "Descargando"
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 #. Label of the draft (JSON) field in DocType 'Cit Connection Card Photo'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:91
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:105
 #: churchit/public/js/ai_people.js:93 churchit/public/js/ai_people.js:113
@@ -16965,9 +16950,9 @@ msgstr "Otros enlaces"
 msgid "Em"
 msgstr "Em"
 
-#. Option for the 'Send As' (Select) field in DocType 'Cit Church Email'
 #. Option for the 'Channel' (Select) field in DocType 'Cit Communication
 #. Consent'
+#. Option for the 'Send As' (Select) field in DocType 'Cit Email'
 #. Label of the email (Data) field in DocType 'Cit Giving Import'
 #. Label of the email (Data) field in DocType 'Cit Giving Statement'
 #. Label of the email (Data) field in DocType 'Cit Online Donation'
@@ -16987,8 +16972,8 @@ msgstr "Em"
 #. Question'
 #. Label of a Sidebar Item
 #. Label of a field in the form Web Form
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:42
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:62
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:42
 #: churchit/cit_finances/doctype/cit_giving_import/cit_giving_import.json:81
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:104
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement_list.js:146
@@ -17690,17 +17675,14 @@ msgid "Every {0} years"
 msgstr "Cada {0} años"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
-#. Settings'
+#. Sections'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
-#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Church
-#. Bulletin Sections'
-#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Church
-#. Option for the 'Household Members' (Select) field in DocType 'Cit Church
-#. Email'
+#. Settings'
+#. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
 #. Option for the 'Checks Apply To' (Select) field in DocType 'Cit Group'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:130
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:163
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:130
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:157
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:157
 #: churchit/cit_people/doctype/cit_group/cit_group.json:179
 msgid "Everyone"
 msgstr "Todos"
@@ -17731,13 +17713,13 @@ msgstr "Todos hicieron check-in. Hoy ya no necesitará el código."
 msgid "Everyone sees the records of their own church, and nothing of the others. Someone at a branch sees that branch's events, prayer requests and giving. The main church's records stay out of their way, and theirs stay out of the main church's."
 msgstr "Cada uno ve los registros de su propia iglesia, y nada de las demás. Alguien de una iglesia filial ve las actividades, las peticiones de oración y las ofrendas de esa iglesia filial. Los registros de la iglesia principal no le estorban, y los suyos no estorban a la iglesia principal."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:258
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:258
 msgid "Everyone who chats with an agent that has the knowledge base can read the copied text, whatever their own permissions. A chat and an AI app work with the person's own permissions, but a knowledge base does not. So set Roles on each agent that has a knowledge base. An agent with no Roles is open to every Flow User, and System Managers can use every agent. A sub-agent works for everyone who can use the agent that has it, so set Roles on that agent too."
 msgstr "Todos los que chatean con un agente que tiene la base de conocimiento pueden leer el texto copiado, sin importar sus propios permisos. Un chat y una aplicación de IA funcionan con los permisos propios de la persona, pero una base de conocimiento no. Por eso, configure Roles en cada agente que tenga una base de conocimiento. Un agente sin Roles está abierto a todos los usuarios con el rol Flow User, y los Administradores del sistema pueden usar todos los agentes. Un subagente trabaja para todos los que pueden usar el agente que lo tiene, así que configure Roles también en ese agente."
 
 #. Description of the 'Warning: Flow Knowledge Copies Records Without Checking
-#. Permissions' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:176
+#. Permissions' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:176
 msgid "Everyone who uses an agent can read what its knowledge copied."
 msgstr "Todos los que usan un agente pueden leer lo que copió su conocimiento."
 
@@ -17968,7 +17950,7 @@ msgstr "F#m"
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:73
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:48
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:85
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:111
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:92
 msgid "Failed"
 msgstr "Fallido"
@@ -18196,8 +18178,8 @@ msgstr "Si se deja vacío, se calcula con la vigencia del tipo de verificación.
 msgid "Filled on the primary row only, so a Notification goes to one address."
 msgstr "Se llena solo en la fila principal, para que una Notificación vaya a una sola dirección."
 
-#. Description of the 'Template' (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:166
+#. Description of the 'Template' (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:166
 msgid "Fills in the Subject and Message. You can change them after. Only templates that use the person placeholders are listed. A System Manager adds templates."
 msgstr "Completa el Asunto y el Mensaje. Puede cambiarlos después. Solo se muestran las plantillas que usan los marcadores de la persona. Un Administrador del sistema agrega las plantillas."
 
@@ -18386,10 +18368,10 @@ msgstr "Visitantes por primera vez"
 msgid "Fixed Fee"
 msgstr "Comisión fija"
 
-#. Label of the suggested_flags (Small Text) field in DocType 'Cit Church AI
+#. Label of the suggested_flags (Small Text) field in DocType 'Cit AI
 #. Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:88
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:85
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:85
 msgid "Flags"
 msgstr "Señales"
 
@@ -18397,15 +18379,15 @@ msgstr "Señales"
 msgid "Flow"
 msgstr "Flow"
 
-#. Label of the knowledge_section (Section Break) field in DocType 'Cit Church
-#. AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:190
+#. Label of the knowledge_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:190
 msgid "Flow Knowledge"
 msgstr "Conocimiento de Flow"
 
-#. Label of the warning_knowledge_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_knowledge_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:184
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:184
 msgid "Flow Knowledge Copies Records Without Checking Permissions"
 msgstr "El conocimiento de Flow copia registros sin verificar los permisos"
 
@@ -18720,7 +18702,7 @@ msgstr "Los agentes de IA de Frappe vienen con una versión posterior de Frappe.
 msgid "Frappe's AI agents in the desk. A chat works with the person's own permissions. While AI is off, Flow refuses new chats, new messages except Administrator's, triggers and new knowledge sources. It still shows its chat button to Flow Users, and then says that no agent is enabled."
 msgstr "Los agentes de IA de Frappe en el escritorio. Un chat funciona con los permisos propios de la persona. Mientras la IA está desactivada, Flow rechaza chats nuevos, mensajes nuevos (excepto los del Administrador), disparadores y fuentes de conocimiento nuevas. Aún muestra su botón de chat a los usuarios con el rol Flow User, y luego dice que no hay ningún agente habilitado."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:214
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:214
 msgid "Frappe's general assistant agent, frappe/Flow, can add, change and delete every record that the person can. To stop that, clear Enabled on it in the Flow Agent list right after you turn AI on. While AI is off, a System Manager cannot open an agent."
 msgstr "El agente asistente general de Frappe, frappe/Flow, puede agregar, cambiar y eliminar todos los registros que la persona puede. Para evitarlo, desmarque Habilitado en él, en la lista Flow Agent, justo después de activar la IA. Mientras la IA está desactivada, un Administrador del sistema no puede abrir un agente."
 
@@ -19444,8 +19426,8 @@ msgstr "Año de graduación"
 msgid "Greetings in the name of our Lord Jesus Christ."
 msgstr "Saludos en el nombre de nuestro Señor Jesucristo."
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#. Label of the group (Link) field in DocType 'Cit Church Email'
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#. Label of the group (Link) field in DocType 'Cit Email'
 #. Label of the group (Link) field in DocType 'Cit Event'
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Sign-Up Discount'
 #. Label of the group (Link) field in DocType 'Cit Ministry'
@@ -19455,8 +19437,8 @@ msgstr "Saludos en el nombre de nuestro Señor Jesucristo."
 #. Label of the group (Link) field in DocType 'Cit Group Join Request'
 #. Label of the group (Link) field in DocType 'Cit Person Group'
 #. Label of the group (Link) field in DocType 'Cit Bible Memory Item'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:119
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:119
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:160
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:25
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:94
@@ -19566,7 +19548,7 @@ msgstr "El grupo es obligatorio."
 msgid "Group not found."
 msgstr "No se encontró el grupo."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:104
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:104
 #, python-brace-format
 msgid "Group {0} belongs to another church."
 msgstr "El grupo {0} pertenece a otra iglesia."
@@ -19624,7 +19606,7 @@ msgstr "Invitado"
 msgid "Guest: a visitor added at the station. Volunteer: someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
 msgstr "Invitado: un visitante agregado en la estación. Voluntario: alguien que sirve en la actividad. Un voluntario no recibe código de recogida y no inicia ninguna tarjeta de seguimiento."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:195
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:195
 msgid "Guests and members write prayer requests, connection cards, forms and emails. This text can hold instructions meant for the AI. Keep the AI app's setting that asks you before every change turned on, and read each change before you approve it."
 msgstr "Los invitados y los miembros escriben peticiones de oración, tarjetas de conexión, formularios y correos electrónicos. Este texto puede contener instrucciones dirigidas a la IA. Mantenga activada la opción de la aplicación de IA que le pregunta antes de cada cambio, y lea cada cambio antes de aprobarlo."
 
@@ -19891,9 +19873,8 @@ msgstr "Dirección de casa"
 msgid "Home and mailing address"
 msgstr "Dirección de casa y postal"
 
-#. Label of the warning_data_html (HTML) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:110
+#. Label of the warning_data_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:110
 msgid "Hosted AI Sends What It Reads to Another Company"
 msgstr "La IA alojada envía lo que lee a otra empresa"
 
@@ -19924,11 +19905,11 @@ msgstr "Direcciones del hogar"
 msgid "Household ID"
 msgstr "ID del hogar"
 
-#. Label of the household_roles (Select) field in DocType 'Cit Church Email'
+#. Label of the household_roles (Select) field in DocType 'Cit Email'
 #. Label of the household_members (Table) field in DocType 'Cit Connection
 #. Card'
 #. Label of a field in the connection-card Web Form
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:156
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:156
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:144
 #: churchit/cit_people/web_form/connection_card/connection_card.json:95
 msgid "Household Members"
@@ -20037,8 +20018,8 @@ msgstr "Cuántos días después de la fecha de la actividad se buscan actividade
 msgid "How many minutes before an Event starts the self check-in kiosk and pre check-in codes accept it. They stop when the Event ends."
 msgstr "Cuántos minutos antes del comienzo de una Actividad el quiosco de check-in autónomo y los códigos de check-in previo empiezan a aceptar el check-in. Dejan de aceptarlo cuando la Actividad termina."
 
-#. Description of the 'Number Sent' (Int) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:92
+#. Description of the 'Number Sent' (Int) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:92
 msgid "How many people it was sent to."
 msgstr "A cuántas personas se envió."
 
@@ -20120,8 +20101,8 @@ msgstr "Himnos"
 msgid "I Am"
 msgstr "Soy"
 
-#. Label of the acknowledged (Check) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:69
+#. Label of the acknowledged (Check) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:69
 msgid "I Understand What an AI App Can See, Change and Send"
 msgstr "Entiendo lo que una aplicación de IA puede ver, cambiar y enviar"
 
@@ -20548,15 +20529,15 @@ msgid "Include Branch Churches"
 msgstr "Incluir iglesias filiales"
 
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
+#. Bulletin Sections'
 #. Bulletin Settings'
-#. Church Bulletin Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:123
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:150
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:123
 msgid "Include Sensitive Missionaries"
 msgstr "Incluir misioneros sensibles"
 
-#. Label of the include_household (Check) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:149
+#. Label of the include_household (Check) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:149
 msgid "Include Their Households"
 msgstr "Incluir sus hogares"
 
@@ -20981,11 +20962,10 @@ msgstr "Tipos de grupo, como Grupo pequeño, Clase o Grupo de apoyo. Un tipo da 
 msgid "Label"
 msgstr "Etiqueta"
 
+#. Label of the label_height (Float) field in DocType 'Cit Check In Printer'
 #. Label of the label_height (Float) field in DocType 'Cit Check-In Settings'
-#. Label of the label_height (Float) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:70
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:92
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:70
 msgid "Label Height (in)"
 msgstr "Alto de la etiqueta (pulg.)"
 
@@ -20997,11 +20977,10 @@ msgstr "Etiqueta definida por"
 msgid "Label Set On"
 msgstr "Etiqueta definida el"
 
+#. Label of the label_width (Float) field in DocType 'Cit Check In Printer'
 #. Label of the label_width (Float) field in DocType 'Cit Check-In Settings'
-#. Label of the label_width (Float) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:65
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:84
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:65
 msgid "Label Width (in)"
 msgstr "Ancho de la etiqueta (pulg.)"
 
@@ -21268,9 +21247,9 @@ msgstr "Déjelo en blanco para empezar con cualquiera. La opción Entra en una l
 msgid "Leave blank to use the budget covering today"
 msgstr "Déjelo en blanco para usar el presupuesto que incluye la fecha de hoy"
 
-#. Description of the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:34
+#. Description of the 'Name Tag Printing' (Select) field in DocType 'Cit Check
+#. In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:34
 msgid "Leave blank to use the method set above."
 msgstr "Déjelo en blanco para usar el método definido arriba."
 
@@ -21280,8 +21259,8 @@ msgstr "Déjelo en blanco para usar el método definido arriba."
 msgid "Leave empty to repeat with no end."
 msgstr "Déjelo vacío para repetir sin fin."
 
-#. Description of the 'Send At' (Datetime) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:77
+#. Description of the 'Send At' (Datetime) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:77
 msgid "Leave empty to send it when you click Send, or pick a time to send it then."
 msgstr "Déjelo vacío para enviarlo cuando haga clic en Enviar, o elija una hora para enviarlo en ese momento."
 
@@ -21299,8 +21278,8 @@ msgstr "Déjelo vacío para usar la divisa del sitio."
 msgid "Leave group"
 msgstr "Salir del grupo"
 
-#. Description of the 'Church' (Link) field in DocType 'Cit Church AI Reviewer'
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:14
+#. Description of the 'Church' (Link) field in DocType 'Cit AI Reviewer'
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:14
 msgid "Leave it empty on a site with one church."
 msgstr "Déjelo vacío en un sitio con una sola iglesia."
 
@@ -21361,12 +21340,12 @@ msgstr "Tabloide"
 msgid "Left"
 msgstr "Izquierda"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:177
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:177
 #, python-brace-format
 msgid "Left out because emails to them came back: {0}."
 msgstr "Se omitieron porque los correos que se les enviaron fueron devueltos: {0}."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:143
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:143
 #, python-brace-format
 msgid "Left out because they did not agree to get {0} by text: {1}."
 msgstr "Se omitieron porque no aceptaron recibir {0} por mensaje de texto: {1}."
@@ -21376,12 +21355,12 @@ msgstr "Se omitieron porque no aceptaron recibir {0} por mensaje de texto: {1}."
 msgid "Left out because they do not allow email: {0}."
 msgstr "Se omitieron porque no permiten correo electrónico: {0}."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:164
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:164
 #, python-brace-format
 msgid "Left out because they do not allow {0} by email: {1}."
 msgstr "Se omitieron porque no permiten {0} por correo electrónico: {1}."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:171
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:171
 #, python-brace-format
 msgid "Left out because they stopped all emails from the church: {0}."
 msgstr "Se omitieron porque dejaron de recibir todos los correos de la iglesia: {0}."
@@ -22509,10 +22488,10 @@ msgid "Merging…"
 msgstr "Fusionando…"
 
 #. Label of the section_break_message (Section Break) field in DocType 'Cit
-#. Church Email'
-#. Label of the message (Text Editor) field in DocType 'Cit Church Email'
+#. Email'
+#. Label of the message (Text Editor) field in DocType 'Cit Email'
 #. Label of the message (Small Text) field in DocType 'Cit Group Join Request'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:162
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:162
 #: churchit/cit_communications/sending.py:292
 #: churchit/cit_people/doctype/cit_follow_up_action/cit_follow_up_action.py:57
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:91
@@ -22585,9 +22564,8 @@ msgstr "Grado mínimo"
 
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_ministries (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #. Title of an Onboarding Step
 #. Name of a report
 #. Title of a Sidebar
@@ -22596,8 +22574,8 @@ msgstr "Grado mínimo"
 #. Label of a number card in the Ministries Workspace
 #. Label of the enable_ministries (Check) field in DocType 'Cit Features'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:203
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:69
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:72
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:69
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_ministries/onboarding_step/ministry/ministry.json:20
 #: churchit/cit_ministries/report/ministries/ministries.json:20
@@ -22798,12 +22776,11 @@ msgstr "Estados de misionero"
 #. Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_missionary (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:147
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:87
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:94
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:87
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/templates/print_formats/bulletin.html:204
 #: churchit/www/bulletins.html:33
@@ -22867,9 +22844,9 @@ msgstr "Número de celular"
 msgid "Mode"
 msgstr "Modo"
 
-#. Label of the model_check_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:246
+#. Label of the model_check_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:246
 msgid "Model Check"
 msgstr "Revisión de modelos"
 
@@ -23113,12 +23090,12 @@ msgstr "Sufijo del nombre"
 msgid "Name Tag Format"
 msgstr "Formato de etiqueta de nombre"
 
+#. Label of the name_tag_printing (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Label of the name_tag_printing (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Label of the name_tag_printing (Select) field in DocType 'Cit Church Check
-#. In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:38
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:46
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:38
 msgid "Name Tag Printing"
 msgstr "Impresión de etiquetas de nombre"
 
@@ -23216,12 +23193,12 @@ msgstr "Saldo de fondo negativo"
 msgid "Net"
 msgstr "Neto"
 
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "Network Printer"
 msgstr "Impresora de red"
 
@@ -23490,9 +23467,9 @@ msgstr "Sin foto"
 msgid "No Statements Made"
 msgstr "No se crearon constancias"
 
-#. Label of the warning_no_switch_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_no_switch_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:171
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:171
 msgid "No Switch Stops Every Use of AI"
 msgstr "Ningún interruptor detiene todo uso de la IA"
 
@@ -23594,7 +23571,7 @@ msgstr "No se encontraron campos para mostrar en {0}."
 msgid "No email address for {0}"
 msgstr "No hay dirección de correo electrónico para {0}"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:182
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:182
 #: churchit/public/js/people_actions.js:115
 #, python-brace-format
 msgid "No email address for {0}."
@@ -23685,11 +23662,11 @@ msgstr "No se encontró a nadie con esta tarjeta."
 msgid "No one found."
 msgstr "No se encontró a nadie."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:119
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:119
 msgid "No one gets this email. Check Send To and Purpose."
 msgstr "Nadie recibe este correo electrónico. Revise Enviar a y Propósito."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:116
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:116
 msgid "No one gets this text. Check Send To and Purpose: texts go only to people who agreed to get them."
 msgstr "Nadie recibe este mensaje de texto. Revise Enviar a y Propósito: los mensajes de texto solo llegan a las personas que aceptaron recibirlos."
 
@@ -23766,7 +23743,7 @@ msgstr "Todavía no hay personas."
 msgid "No phone number on file"
 msgstr "No hay número de teléfono registrado"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:149
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:149
 #, python-brace-format
 msgid "No phone number that gets texts for {0}."
 msgstr "No hay un número de teléfono que reciba mensajes de texto para {0}."
@@ -24237,8 +24214,8 @@ msgstr "Noviembre"
 msgid "Now"
 msgstr "Ahora"
 
-#. Label of the recipients (Int) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:96
+#. Label of the recipients (Int) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:96
 msgid "Number Sent"
 msgstr "Cantidad de envíos"
 
@@ -24269,9 +24246,9 @@ msgstr "Desactivado"
 msgid "Off by default. Emails each giver a receipt. Needs an outgoing Email Account."
 msgstr "Desactivado por defecto. Envía a cada ofrendante un recibo por correo electrónico. Necesita una cuenta de correo electrónico saliente."
 
-#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit Church
-#. AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:58
+#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:58
 msgid "Off: MCP stays closed. API keys and connected apps still reach the REST API."
 msgstr "Desactivado: MCP permanece cerrado. Las claves de API y las aplicaciones conectadas todavía pueden acceder a la REST API."
 
@@ -24425,7 +24402,7 @@ msgstr "En la página Servicio, <b>Mostrar el programa</b> abre el orden del cul
 msgid "On the Support tab, record the <b>Support Amount</b>, the <b>Support Frequency</b>, the <b>Support Start Date</b> and the <b>Support End Date</b>. The end date cannot be before the start date. After the Support End Date, the bulletin no longer picks the missionary as the Missionary of the Week. The website still shows them until you set the status to Inactive."
 msgstr "En la pestaña Sostenimiento, registre el <b>Monto de sostenimiento</b>, la <b>Frecuencia de sostenimiento</b>, la <b>Fecha de inicio del sostenimiento</b> y la <b>Fecha de fin del sostenimiento</b>. La fecha de fin no puede ser anterior a la fecha de inicio. Después de la Fecha de fin del sostenimiento, el boletín ya no elige al misionero como Misionero de la semana. El sitio web lo sigue mostrando hasta que usted cambie el estado a Inactivo."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:211
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:211
 msgid "On this site, turning AI on starts Flow, Frappe's AI agents, at once. People with the Flow User role, and System Managers, can chat with AI agents in the desk. A chat works with the person's own permissions and sends what it reads to the AI model that a System Manager added in Flow. Each Flow trigger that is on can start chats, and those chats approve their own changes."
 msgstr "En este sitio, activar la IA inicia de inmediato Flow, los agentes de IA de Frappe. Las personas con el rol Flow User y los Administradores del sistema pueden chatear con agentes de IA en el escritorio. Un chat funciona con los permisos propios de la persona y envía lo que lee al modelo de IA que un Administrador del sistema agregó en Flow. Cada disparador de Flow que está activado puede iniciar chats, y esos chats aprueban sus propios cambios."
 
@@ -24450,16 +24427,16 @@ msgid "One browser that allowed notifications from the member app. A member sees
 msgstr "Un navegador que aceptó notificaciones de la aplicación de miembros. Un miembro ve solo los suyos; un navegador que el servicio push ya no reconoce se elimina."
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:5
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:5
 msgid "One church's bulletin sections, used instead of the settings above."
 msgstr "Las secciones del boletín de una iglesia, que se usan en lugar de la configuración de arriba."
 
 #. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:5
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:5
 msgid "One church's name tag printer, standing in for the settings above."
 msgstr "La impresora de etiquetas de nombre de una iglesia, en lugar de la configuración de arriba."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:187
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:187
 #, python-brace-format
 msgid "One copy to a shared email address also reaches {0}."
 msgstr "Una copia a una dirección de correo electrónico compartida también llega a {0}."
@@ -24492,7 +24469,7 @@ msgid "One of the workflow's steps. Leave blank for every step."
 msgstr "Uno de los pasos del flujo. Déjelo en blanco para todos los pasos."
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_church_email_person/cit_church_email_person.json:4
+#: churchit/cit_communications/doctype/cit_email_person/cit_email_person.json:4
 msgid "One person a Church Email is sent to, when it is sent to Chosen People."
 msgstr "Una persona a la que se envía un Correo de la iglesia, cuando se envía a Personas seleccionadas."
 
@@ -24536,7 +24513,7 @@ msgstr "Una fila por ofrenda. Deje Persona en blanco para efectivo anónimo. Div
 msgid "One run of a follow-up workflow action on a card. A run is kept so that the action never runs twice for the same event."
 msgstr "Una ejecución de una acción de un flujo de seguimiento sobre una tarjeta. La ejecución se guarda para que la acción nunca se ejecute dos veces por el mismo evento."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:155
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:155
 #, python-brace-format
 msgid "One text to a shared phone number also reaches {0}."
 msgstr "Un mensaje de texto a un número de teléfono compartido también llega a {0}."
@@ -24658,7 +24635,7 @@ msgstr "Solo un Administrador de la iglesia, un Administrador del sistema o una 
 msgid "Only a Church Manager, a System Manager or a person with the Church AI User role can connect an AI app."
 msgstr "Solo un Administrador de la iglesia, un Administrador del sistema o una persona con el rol Usuario de IA de la iglesia puede conectar una aplicación de IA."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:203
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:203
 msgid "Only a Church Manager, a System Manager or a person with the Church AI User role can connect an AI app. A System Manager gives that role on the person's User record. Give it only to people you trust to send what they can read to an AI company."
 msgstr "Solo un Administrador de la iglesia, un Administrador del sistema o una persona con el rol Usuario de IA de la iglesia puede conectar una aplicación de IA. Un Administrador del sistema da ese rol en el registro de Usuario de la persona. Déselo solo a personas en quienes confía para enviar lo que pueden leer a una empresa de IA."
 
@@ -24692,19 +24669,19 @@ msgstr "Solo un Administrador del sistema puede crear o eliminar los datos de ej
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "Solo un Administrador del sistema puede crear o eliminar los datos de ejemplo. Haga clic en <b>Eliminar todos los datos</b> en la misma página para quitarlos. El siguiente registro nuevo de cada tipo vuelve a empezar en el número 1, como PRSN-0001. Quite los datos de ejemplo antes de que su iglesia empiece a usar el sitio."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:98
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:98
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Solo un Administrador del sistema o un Administrador de la iglesia con acceso a todas las iglesias puede cambiar las sugerencias en peticiones nuevas o sus revisores."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:53
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:53
 msgid "Only a System Manager or a Church Manager of every church can remove a DocType from Blocked from Flow Knowledge."
 msgstr "Solo un Administrador del sistema o un Administrador de la iglesia con acceso a todas las iglesias puede quitar un DocType de Bloqueado para el conocimiento de Flow."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:75
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:75
 msgid "Only a System Manager or a Church Manager of every church can remove a DocType from Only for Local or Zero Retention Models."
 msgstr "Solo un Administrador del sistema o un Administrador de la iglesia con acceso a todas las iglesias puede quitar un DocType de Solo para modelos locales o sin retención."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:48
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:48
 msgid "Only a System Manager or a Church Manager of every church can turn AI on."
 msgstr "Solo un Administrador del sistema o un Administrador de la iglesia con acceso a todas las iglesias puede activar la IA."
 
@@ -24773,8 +24750,8 @@ msgid "Only an approver of this room can remove its blocked time."
 msgstr "Solo un aprobador de este salón puede quitar su horario bloqueado."
 
 #. Label of the private_model_doctypes (Table MultiSelect) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:214
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:214
 msgid "Only for Local or Zero Retention Models"
 msgstr "Solo para modelos locales o sin retención"
 
@@ -25015,7 +24992,7 @@ msgstr "Posibles duplicados abiertos"
 msgid "Open Progress"
 msgstr "Abrir avance"
 
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.js:7
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.js:7
 msgid "Open Request"
 msgstr "Abrir petición"
 
@@ -25208,12 +25185,11 @@ msgstr "O actualice en línea:"
 
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_order_of_worship (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:185
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:51
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:54
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:51
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/templates/print_formats/bulletin.html:150
 #: churchit/www/bulletins.html:33
@@ -25269,12 +25245,11 @@ msgstr "Nombre de la otra persona"
 msgid "Other Phone Number"
 msgstr "Otro número de teléfono"
 
-#. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Church
-#. Giving Wording'
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:45
+#. Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:93
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:45
 #: churchit/www/give.html:9
 msgid "Other Ways to Give"
 msgstr "Otras formas de ofrendar"
@@ -25466,7 +25441,7 @@ msgstr "¿Es parte de la iglesia pero aún no tiene usuario? Pida a {0}la oficin
 msgid "Passages you are memorizing"
 msgstr "Pasajes que está memorizando"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:111
 msgid "Passed"
 msgstr "Aprobado"
 
@@ -25688,7 +25663,7 @@ msgstr "Respuestas de equipo pendientes"
 msgid "Pennies"
 msgstr "Monedas de 1 centavo"
 
-#. Label of the people (Table MultiSelect) field in DocType 'Cit Church Email'
+#. Label of the people (Table MultiSelect) field in DocType 'Cit Email'
 #. Group in Cit Event's connections
 #. Label of the people (Table) field in DocType 'Cit Ministry Team Position'
 #. Label of the people (Table) field in DocType 'Cit Missionary'
@@ -25699,7 +25674,7 @@ msgstr "Monedas de 1 centavo"
 #. Name of a Workspace
 #. Label of the enable_people (Check) field in DocType 'Cit Features'
 #. Title of an Onboarding Step
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:136
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:136
 #: churchit/cit_foundations/report/churches/churches.py:25
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:676
 #: churchit/cit_ministries/doctype/cit_ministry_team_position/cit_ministry_team_position.json:95
@@ -25888,8 +25863,8 @@ msgstr "Intentos perfectos"
 msgid "Permanently Delete All Data?"
 msgstr "¿Eliminar todos los datos de forma permanente?"
 
-#. Label of the person (Link) field in DocType 'Cit Church Email Person'
 #. Label of the person (Link) field in DocType 'Cit Communication Consent'
+#. Label of the person (Link) field in DocType 'Cit Email Person'
 #. Label of the person (Link) field in DocType 'Cit Donation'
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
@@ -25923,9 +25898,9 @@ msgstr "¿Eliminar todos los datos de forma permanente?"
 #. Label of the person (Link) field in DocType 'Cit Visitation Log'
 #. Label of the person (Link) field in DocType 'Cit Prayer'
 #. Label of the person (Link) field in DocType 'Cit Form Response'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:252
-#: churchit/cit_communications/doctype/cit_church_email_person/cit_church_email_person.json:17
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:27
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:252
+#: churchit/cit_communications/doctype/cit_email_person/cit_email_person.json:17
 #: churchit/cit_finances/doctype/cit_donation/cit_donation.json:56
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:110
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:43
@@ -26312,14 +26287,13 @@ msgstr "Fijada"
 msgid "Place"
 msgstr "Lugar"
 
-#. Description of the 'Text' (Small Text) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:194
+#. Description of the 'Text' (Small Text) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:194
 msgid "Placeholders such as {{ first_name }} are filled in for each person. Up to 160 characters is one text."
 msgstr "Los marcadores como {{ first_name }} se completan para cada persona. Hasta 160 caracteres caben en un solo mensaje de texto."
 
-#. Description of the 'Message' (Text Editor) field in DocType 'Cit Church
-#. Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:184
+#. Description of the 'Message' (Text Editor) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:184
 msgid "Placeholders such as {{ first_name }} are filled in for each person: first_name, last_name, display_name and full_name."
 msgstr "Los marcadores como {{ first_name }} se completan para cada persona: first_name, last_name, display_name y full_name."
 
@@ -26571,9 +26545,8 @@ msgstr "Posibles duplicados. Al guardar la tarjeta, se vinculan o se agregan las
 msgid "Possible risk of harm"
 msgstr "Posible riesgo de daño"
 
-#. Description of the 'Flags' (Small Text) field in DocType 'Cit Church AI
-#. Suggestion'
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:82
+#. Description of the 'Flags' (Small Text) field in DocType 'Cit AI Suggestion'
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:82
 msgid "Possible risk of harm assigns this suggestion to Pastoral Care. AI can miss a risk, so read every request."
 msgstr "La señal Posible riesgo de daño asigna esta sugerencia a Cuidado pastoral. La IA puede no detectar un riesgo, así que lea cada petición."
 
@@ -26668,14 +26641,13 @@ msgstr "Petición de oración (anónima)"
 #. Label of the prayer_requests (Table) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_prayer_requests (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:165
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:93
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:100
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:93
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:50
 #: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:19
@@ -26760,8 +26732,8 @@ msgid "Prayer requests, care requests, counseling cases and notes about people n
 msgstr "Las peticiones de oración, las solicitudes de cuidado, los casos de consejería y las notas sobre personas nunca aparecen aquí. Un registro nuevo o con un nombre nuevo aparece en un plazo de 15 minutos. Para un nombre corto o común, abra la lista y escríbalo en el filtro de nombre."
 
 #. Description of the 'Warning: Text That Guests and Members Write Can Steer
-#. the AI' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:114
+#. the AI' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:114
 msgid "Prayer requests, connection cards and forms can hold instructions for the AI."
 msgstr "Las peticiones de oración, las tarjetas de conexión y los formularios pueden contener instrucciones para la IA."
 
@@ -26866,8 +26838,8 @@ msgstr "Presione <b>Shift+/</b> en cualquier página para ver todos los atajos d
 msgid "Press Enter to turn the card."
 msgstr "Presione Enter para voltear la tarjeta."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:30
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:244
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:30
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:244
 #: churchit/public/js/website_settings.js:158
 msgid "Preview"
 msgstr "Vista previa"
@@ -27075,8 +27047,8 @@ msgid "Printed on the cover of the Church Directory."
 msgstr "Se imprime en la portada del directorio de la iglesia."
 
 #. Description of the 'Acknowledgment Text' (Small Text) field in DocType 'Cit
-#. Church Giving Wording'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:36
+#. Giving Wording'
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:36
 msgid "Printed on this church's giving statements."
 msgstr "Se imprime en las constancias de ofrendas de esta iglesia."
 
@@ -27085,35 +27057,31 @@ msgstr "Se imprime en las constancias de ofrendas de esta iglesia."
 msgid "Printed {0}"
 msgstr "Impreso el {0}"
 
+#. Label of the label_dpi (Select) field in DocType 'Cit Check In Printer'
 #. Label of the label_dpi (Select) field in DocType 'Cit Check-In Settings'
-#. Label of the label_dpi (Select) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:75
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:101
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:75
 msgid "Printer DPI"
 msgstr "DPI de la impresora"
 
+#. Label of the printer_host (Data) field in DocType 'Cit Check In Printer'
 #. Label of the printer_host (Data) field in DocType 'Cit Check-In Settings'
-#. Label of the printer_host (Data) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:51
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:56
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:51
 msgid "Printer Host"
 msgstr "Host de la impresora"
 
+#. Label of the printer_name (Data) field in DocType 'Cit Check In Printer'
 #. Label of the printer_name (Data) field in DocType 'Cit Check-In Settings'
-#. Label of the printer_name (Data) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:46
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:72
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:46
 msgid "Printer Name"
 msgstr "Nombre de la impresora"
 
+#. Label of the printer_port (Int) field in DocType 'Cit Check In Printer'
 #. Label of the printer_port (Int) field in DocType 'Cit Check-In Settings'
-#. Label of the printer_port (Int) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:56
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:65
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:56
 msgid "Printer Port"
 msgstr "Puerto de la impresora"
 
@@ -27185,8 +27153,8 @@ msgid "Private Key"
 msgstr "Clave privada"
 
 #. Label of the private_records_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:208
+#. AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:208
 msgid "Private Records"
 msgstr "Registros privados"
 
@@ -27322,14 +27290,14 @@ msgstr "Sermones publicados"
 msgid "Published sermons of the series"
 msgstr "Sermones publicados de la serie"
 
-#. Label of the purpose (Link) field in DocType 'Cit Church Email'
 #. Label of the purpose (Link) field in DocType 'Cit Communication Consent'
 #. Label of the purpose (Data) field in DocType 'Cit Communication Purpose'
+#. Label of the purpose (Link) field in DocType 'Cit Email'
 #. Label of the purpose (Data) field in DocType 'Cit Room Booking'
 #. Label of the purpose (Link) field in DocType 'Cit Follow-up Action'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:50
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:71
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:18
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:50
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:378
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:92
 #: churchit/cit_operations/print_format/setup_sheet/setup_sheet.json:1
@@ -27380,12 +27348,12 @@ msgstr "Código QR"
 msgid "QR code"
 msgstr "Código QR"
 
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "QZ Tray"
 msgstr "QZ Tray"
 
@@ -27502,7 +27470,7 @@ msgstr "Lea un capítulo en las versiones de la iglesia"
 msgid "Read and comment"
 msgstr "Leer y comentar"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:163
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:163
 msgid "Read each warning below before you turn AI on."
 msgstr "Lea cada advertencia de abajo antes de activar la IA."
 
@@ -27622,12 +27590,12 @@ msgid "Recipient Type"
 msgstr "Tipo de beneficiario"
 
 #. Label of the section_break_recipients (Section Break) field in DocType 'Cit
-#. Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:102
+#. Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:102
 msgid "Recipients"
 msgstr "Destinatarios"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:85
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:85
 msgid "Recommended DocType Removed"
 msgstr "DocType recomendado quitado"
 
@@ -27855,7 +27823,7 @@ msgstr "Rechazar que se agregue a alguien sin las verificaciones, en lugar de so
 msgid "Refuse to assign someone without the checks, instead of only warning."
 msgstr "Rechazar la asignación de alguien sin las verificaciones, en lugar de solo advertir."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:81
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:81
 msgid "Refused by Churchit's input checks, with no model"
 msgstr "Rechazadas por las verificaciones de entrada de Churchit, sin modelo"
 
@@ -28080,7 +28048,7 @@ msgstr "Eliminado porque la persona está inactiva desde {0}, hace {1} años o m
 msgid "Removed {0} from the website menu."
 msgstr "Se quitó {0} del menú del sitio web."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:206
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:206
 msgid "Removing the role stops the person's AI app from using MCP at once. An app that is already connected keeps working with the REST API until you delete the person's tokens."
 msgstr "Al quitar el rol, la aplicación de IA de la persona deja de usar MCP de inmediato. Una aplicación que ya está conectada sigue funcionando con la REST API hasta que usted elimine los tokens de la persona."
 
@@ -28205,13 +28173,13 @@ msgstr "Reimprimir etiqueta de nombre"
 
 #. Label of the request (Small Text) field in DocType 'Cit Prayer Request'
 #. Label of a field in the prayer-request-anonymous Web Form
-#. Label of the reference_name (Dynamic Link) field in DocType 'Cit Church AI
+#. Label of the reference_name (Dynamic Link) field in DocType 'Cit AI
 #. Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:155
 #: churchit/cit_prayers/report/active_prayer_list/active_prayer_list.py:25
 #: churchit/cit_prayers/report/prayer_requests_recently_answered/prayer_requests_recently_answered.py:21
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:156
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:36
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:36
 #: churchit/public/js/ai_writing.js:84
 #: frontend/src/pages/care/PrayerRequestSheet.vue:68
 #: frontend/src/pages/serving/RoomRequestPage.vue:5
@@ -28233,9 +28201,8 @@ msgstr "Petición enviada"
 msgid "Request Statuses"
 msgstr "Estados de petición"
 
-#. Label of the reference_doctype (Link) field in DocType 'Cit Church AI
-#. Suggestion'
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:27
+#. Label of the reference_doctype (Link) field in DocType 'Cit AI Suggestion'
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:27
 msgid "Request Type"
 msgstr "Tipo de petición"
 
@@ -28460,18 +28427,17 @@ msgstr "Invitado que regresa"
 msgid "Reviewed"
 msgstr "Revisado"
 
-#. Label of the user (Link) field in DocType 'Cit Church AI Reviewer'
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:26
+#. Label of the user (Link) field in DocType 'Cit AI Reviewer'
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:26
 msgid "Reviewer"
 msgstr "Revisor"
 
-#. Label of the triage_reviewers (Table) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:239
+#. Label of the triage_reviewers (Table) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:239
 msgid "Reviewers"
 msgstr "Revisores"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:230
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:230
 msgid "Revoke a connected app in the OAuth Bearer Token list"
 msgstr "Revoque una aplicación conectada en la lista Token de portador OAuth"
 
@@ -28701,7 +28667,7 @@ msgstr "Fila {0}: elija una lista inteligente, una lista de personas guardada en
 msgid "Row {0}: choose one of this event's selections."
 msgstr "Fila {0}: elija una de las selecciones de esta actividad."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:134
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:134
 #, python-brace-format
 msgid "Row {0}: choose the church that {1} reviews."
 msgstr "Fila {0}: elija la iglesia que {1} revisa."
@@ -28711,7 +28677,7 @@ msgstr "Fila {0}: elija la iglesia que {1} revisa."
 msgid "Row {0}: choose the workflow whose cards start this one."
 msgstr "Fila {0}: elija el flujo cuyas tarjetas inician este."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:136
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:136
 #, python-brace-format
 msgid "Row {0}: each church has one reviewer."
 msgstr "Fila {0}: cada iglesia tiene un solo revisor."
@@ -28776,7 +28742,7 @@ msgstr "Fila {0}: {1} pertenece a otra iglesia, así que solo esa iglesia puede 
 msgid "Row {0}: {1} belongs to another church, so you cannot name them as a spouse."
 msgstr ""
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:145
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:145
 #, python-brace-format
 msgid "Row {0}: {1} cannot read the {2} records of this church, so they cannot review them."
 msgstr "Fila {0}: {1} no puede leer los registros de {2} de esta iglesia, así que no puede revisarlos."
@@ -28786,7 +28752,7 @@ msgstr "Fila {0}: {1} no puede leer los registros de {2} de esta iglesia, así q
 msgid "Row {0}: {1} cannot see {2}'s records, so they cannot take this step."
 msgstr "Fila {0}: {1} no puede ver los registros de {2}, así que no puede encargarse de este paso."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:151
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:151
 #, python-brace-format
 msgid "Row {0}: {1} cannot select a {2}, so their suggestions cannot name one."
 msgstr "Fila {0}: {1} no puede seleccionar un registro de {2}, así que sus sugerencias no pueden nombrar ninguno."
@@ -28816,7 +28782,7 @@ msgstr "Fila {0}: {1} no es un paso de este flujo."
 msgid "Row {0}: {1} is not a step of {2}."
 msgstr "Fila {0}: {1} no es un paso de {2}."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:138
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:138
 #, python-brace-format
 msgid "Row {0}: {1} is not an enabled desk user."
 msgstr "Fila {0}: {1} no es un usuario del escritorio habilitado."
@@ -28878,7 +28844,7 @@ msgstr "Los datos de ejemplo están cargados."
 msgid "Sample data lets you explore Churchit with a pre-populated church: people and families, groups, follow-up, missionaries, giving and pledges, expenses, prayer requests, events with paid sign-ups, forms, songs, rooms and equipment, tasks, sermons with handouts, bulletins, a members-only web page, and related Bible study data."
 msgstr "Los datos de ejemplo le permiten explorar Churchit con una iglesia ya cargada: personas y familias, grupos, seguimiento, misioneros, ofrendas y promesas, gastos, peticiones de oración, actividades con inscripciones pagadas, formularios, canciones, salones y equipamiento, tareas, sermones con bosquejos, boletines, una página web solo para miembros y datos relacionados de estudio bíblico."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:64
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:64
 msgid "Sample tasks with made-up data. Nothing was stored."
 msgstr "Tareas de ejemplo con datos inventados. No se guardó nada."
 
@@ -28956,7 +28922,7 @@ msgstr "Guarde la importación para ver la nueva asignación en la vista previa.
 msgid "Save the settings first, then print a test tag."
 msgstr "Primero guarde la configuración y luego imprima una etiqueta de prueba."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:133
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:133
 msgid "Save the settings first, then use the recommended list."
 msgstr "Guarde primero la configuración y luego use la lista recomendada."
 
@@ -29042,9 +29008,9 @@ msgstr "Fila {0} del programa: usted no puede usar esta canción."
 msgid "Schedule row {0}: {1} has no arrangement named {2}."
 msgstr "Fila {0} del programa: {1} no tiene ningún arreglo llamado {2}."
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
 #. Option for the 'Status' (Select) field in DocType 'Cit Visitation Log'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 #: churchit/cit_people/doctype/cit_visitation_log/cit_visitation_log.json:90
 msgid "Scheduled"
 msgstr "Programado"
@@ -29250,7 +29216,7 @@ msgstr "Apertura del check-in autónomo (minutos antes del comienzo)"
 #. Button label of the connection-card Web Form
 #. Button label of the prayer-request-anonymous Web Form
 #. Button label of the form Web Form
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:39
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:39
 #: churchit/cit_people/web_form/connection_card/connection_card.json:10
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:10
 #: churchit/cit_setup/web_form/form/form.json:10 churchit/www/contact.html:54
@@ -29261,13 +29227,13 @@ msgstr "Apertura del check-in autónomo (minutos antes del comienzo)"
 msgid "Send"
 msgstr "Enviar"
 
-#. Label of the channel (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:41
+#. Label of the channel (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:41
 msgid "Send As"
 msgstr "Enviar como"
 
-#. Label of the send_after (Datetime) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:80
+#. Label of the send_after (Datetime) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:80
 msgid "Send At"
 msgstr "Fecha de envío"
 
@@ -29293,11 +29259,11 @@ msgstr "Clave de envío"
 msgid "Send Requests Now"
 msgstr "Enviar solicitudes ahora"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:36
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:36
 msgid "Send Test Email"
 msgstr "Enviar correo de prueba"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:35
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:35
 msgid "Send Test Text"
 msgstr "Enviar mensaje de texto de prueba"
 
@@ -29306,8 +29272,8 @@ msgstr "Enviar mensaje de texto de prueba"
 msgid "Send Text"
 msgstr "Enviar mensaje de texto"
 
-#. Label of the send_to (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:110
+#. Label of the send_to (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:110
 msgid "Send To"
 msgstr "Enviar a"
 
@@ -29338,22 +29304,22 @@ msgstr "Envíe los datos de la persona nueva como un conjunto de campos."
 msgid "Send the text of each new or changed church address, without a name, to the OpenStreetMap search service (Nominatim), so it shows on the Map of Addresses. Addresses linked to other records, such as ERPNext customers, suppliers or companies, are never sent. Turn this off to keep every address on this site. Addresses not on the map yet then stay off it."
 msgstr "Envía el texto de cada dirección nueva o modificada de la iglesia, sin nombre, al servicio de búsqueda de OpenStreetMap (Nominatim), para que aparezca en el Mapa de direcciones. Las direcciones vinculadas a otros registros, como clientes, proveedores o empresas de ERPNext, nunca se envían. Desactive esta opción para mantener todas las direcciones en este sitio. Las direcciones que todavía no están en el mapa se quedan fuera de él."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:233
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:233
 #, python-brace-format
 msgid "Send this email to {0} at {1}?"
 msgstr "¿Enviar este correo electrónico a {0} el {1}?"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:229
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:229
 #, python-brace-format
 msgid "Send this email to {0} now?"
 msgstr "¿Enviar este correo electrónico a {0} ahora?"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:232
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:232
 #, python-brace-format
 msgid "Send this text to {0} at {1}?"
 msgstr "¿Enviar este mensaje de texto a {0} el {1}?"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:228
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:228
 #, python-brace-format
 msgid "Send this text to {0} now?"
 msgstr "¿Enviar este mensaje de texto a {0} ahora?"
@@ -29362,8 +29328,8 @@ msgstr "¿Enviar este mensaje de texto a {0} ahora?"
 msgid "Send us a prayer request. We will pray."
 msgstr "Envíenos una petición de oración. Oraremos por usted."
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 msgid "Sending"
 msgstr "Enviando"
 
@@ -29383,13 +29349,13 @@ msgstr "Sensible"
 msgid "Sensitive missionaries are left off the public missions map."
 msgstr "Los misioneros sensibles no aparecen en el mapa público de misiones."
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 msgid "Sent"
 msgstr "Enviado"
 
-#. Label of the sent_on (Datetime) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:87
+#. Label of the sent_on (Datetime) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:87
 msgid "Sent On"
 msgstr "Enviado el"
 
@@ -29445,12 +29411,11 @@ msgstr "Fecha del sermón"
 
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_sermon_handout (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:250
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:111
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:118
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:111
 msgid "Sermon Handout Insert"
 msgstr "Inserto con el bosquejo del sermón"
 
@@ -29556,11 +29521,11 @@ msgstr "Sesiones"
 msgid "Sessions (Confidential)"
 msgstr "Sesiones (confidenciales)"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:313
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:313
 msgid "Set In"
 msgstr "Se configura en"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:143
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:143
 msgid "Set Send At, or choose Actions, Unschedule to keep this message as a draft."
 msgstr "Defina la Fecha de envío, o elija Acciones, Quitar programación para dejar este mensaje como borrador."
 
@@ -30090,8 +30055,8 @@ msgid "Showing events from {0} through {1}."
 msgstr "Se muestran los eventos del {0} al {1}."
 
 #. Description of the 'Thank You Message' (Small Text) field in DocType 'Cit
-#. Church Giving Wording'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:29
+#. Giving Wording'
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:29
 msgid "Shown after a gift on this church's Give page."
 msgstr "Se muestra después de una ofrenda en la página Ofrendar de esta iglesia."
 
@@ -30381,11 +30346,11 @@ msgstr "Diapositivas"
 msgid "Small Text"
 msgstr "Texto pequeño"
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#. Label of the smart_list (Link) field in DocType 'Cit Church Email'
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#. Label of the smart_list (Link) field in DocType 'Cit Email'
 #. Label of the smart_list (Link) field in DocType 'Cit Pathway Step'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:128
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:128
 #: churchit/cit_people/doctype/cit_pathway_step/cit_pathway_step.json:27
 msgid "Smart List"
 msgstr "Lista inteligente"
@@ -30636,7 +30601,7 @@ msgstr "El personal y los voluntarios que trabajan en el escritorio necesitan un
 msgid "Staff open the app on the desk, and members on the member portal. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
 msgstr "El personal abre la aplicación desde el escritorio, y los miembros desde el portal de miembros. Mantenga presionado el ícono en un celular (o haga clic derecho en él en una computadora) para ir directamente a la página Calendario, Petición de oración, Ofrendar o Sermones."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:236
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:236
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "Personal que copia y pega datos de la iglesia en una herramienta de IA. Solo la política de su iglesia puede impedirlo."
 
@@ -30715,7 +30680,7 @@ msgstr "Comienza"
 msgid "Starts with every open request that is not private. Remove or add rows for this bulletin."
 msgstr "Comienza con todas las peticiones abiertas que no son privadas. Quite o agregue filas para este boletín."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:254
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:254
 msgid "Starts with the first person it goes to."
 msgstr "Comienza con la primera persona a la que se envía."
 
@@ -30726,7 +30691,7 @@ msgstr "Comienza con la primera persona a la que se envía."
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:221
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:60
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:84
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:312
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:312
 msgid "State"
 msgstr "Estado"
 
@@ -30749,8 +30714,8 @@ msgstr "Constancias listas"
 msgid "Statements cannot be emailed until a System Manager sets up outgoing email. You can still print them from the list (select, then Actions > Print)."
 msgstr "No se pueden enviar constancias por correo electrónico hasta que un Administrador del sistema configure el correo saliente. Puede imprimirlas desde la lista (selecciónelas y luego Acciones > Imprimir)."
 
-#. Label of the status (Select) field in DocType 'Cit Church Email'
 #. Label of the status (Select) field in DocType 'Cit Communication Consent'
+#. Label of the status (Select) field in DocType 'Cit Email'
 #. Label of the status (Select) field in DocType 'Cit Alms Request'
 #. Label of the section_break_status (Section Break) field in DocType 'Cit
 #. Budget'
@@ -30790,8 +30755,8 @@ msgstr "No se pueden enviar constancias por correo electrónico hasta que un Adm
 #. Label of a list column in the prayer-request-anonymous Web Form
 #. Label of the status (Select) field in DocType 'Cit Form Response'
 #. Label of the status (Select) field in DocType 'Cit Bible Translation'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:72
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:81
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:72
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:73
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.json:71
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:72
@@ -30964,9 +30929,9 @@ msgstr "Manual de Estudio"
 msgid "Study with AI"
 msgstr "Estudiar con IA"
 
-#. Label of the subject (Data) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:302
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:178
+#. Label of the subject (Data) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:302
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:178
 #: churchit/cit_communications/sending.py:292
 #: churchit/cit_people/doctype/cit_follow_up_action/cit_follow_up_action.py:57
 #: frontend/src/pages/groups/MessageSheet.vue:26
@@ -31036,9 +31001,9 @@ msgstr "Sugerir asignación"
 msgid "Suggest Mapping works on churchit's imports only."
 msgstr "Sugerir asignación funciona solo con las importaciones de churchit."
 
-#. Label of the suggest_request_triage (Check) field in DocType 'Cit Church AI
+#. Label of the suggest_request_triage (Check) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:233
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:233
 msgid "Suggest Next Steps on New Requests"
 msgstr "Sugerir próximos pasos en peticiones nuevas"
 
@@ -31064,31 +31029,28 @@ msgstr "Sugerido"
 msgid "Suggested Category"
 msgstr "Categoría sugerida"
 
-#. Label of the suggested_type (Data) field in DocType 'Cit Church AI
-#. Suggestion'
+#. Label of the suggested_type (Data) field in DocType 'Cit AI Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:82
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:58
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:58
 msgid "Suggested Type"
 msgstr "Tipo sugerido"
 
-#. Label of the suggested_urgency (Data) field in DocType 'Cit Church AI
-#. Suggestion'
+#. Label of the suggested_urgency (Data) field in DocType 'Cit AI Suggestion'
 #: churchit/cit_people/doctype/cit_care_request/cit_care_request.js:37
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:73
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:73
 msgid "Suggested Urgency"
 msgstr "Urgencia sugerida"
 
-#. Label of the public_wording (Small Text) field in DocType 'Cit Church AI
+#. Label of the public_wording (Small Text) field in DocType 'Cit AI
 #. Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:91
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:93
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:93
 msgid "Suggested Wording"
 msgstr "Redacción sugerida"
 
-#. Label of the suggested_urgent (Check) field in DocType 'Cit Church AI
-#. Suggestion'
+#. Label of the suggested_urgent (Check) field in DocType 'Cit AI Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:84
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:66
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:66
 msgid "Suggested as Urgent"
 msgstr "Sugerido como urgente"
 
@@ -31105,9 +31067,9 @@ msgstr "Sugerencia. Revísela antes de usarla."
 msgid "Suggestions are off at first. To turn them on, a Church Manager or a System Manager ticks <b>Suggest Next Steps on New Requests</b> in the Suggestions on New Requests part of AI Settings, and adds one row in <b>Reviewers</b> for each church."
 msgstr "Las sugerencias están desactivadas al principio. Para activarlas, un Administrador de la iglesia o un Administrador del sistema marca <b>Sugerir próximos pasos en peticiones nuevas</b> en la parte Sugerencias en peticiones nuevas de Configuración de IA, y agrega una fila en <b>Revisores</b> para cada iglesia."
 
-#. Label of the triage_section (Section Break) field in DocType 'Cit Church AI
+#. Label of the triage_section (Section Break) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:226
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:226
 msgid "Suggestions on New Requests"
 msgstr "Sugerencias en peticiones nuevas"
 
@@ -31181,9 +31143,9 @@ msgstr "Cambiar entre modo claro y oscuro"
 #. Name of a role
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:272
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:214
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:220
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:136
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:47
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:220
 #: churchit/cit_communications/doctype/cit_push_settings/cit_push_settings.json:63
 #: churchit/cit_communications/doctype/cit_push_subscription/cit_push_subscription.json:75
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:156
@@ -31276,8 +31238,8 @@ msgstr "Cambiar entre modo claro y oscuro"
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:218
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:50
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:51
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:278
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:278
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:111
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:219
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:142
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:170
@@ -31451,8 +31413,8 @@ msgstr "Avísenos que piensa venir a una actividad."
 msgid "Tells AI apps where to sign in."
 msgstr "Indica a las aplicaciones de IA dónde iniciar sesión."
 
-#. Label of the email_template (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:169
+#. Label of the email_template (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:169
 msgid "Template"
 msgstr "Plantilla"
 
@@ -31480,18 +31442,18 @@ msgstr "Fin del período"
 msgid "Term Start"
 msgstr "Inicio del período"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:206
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:206
 #, python-brace-format
 msgid "Test sent to {0}"
 msgstr "Prueba enviada a {0}"
 
-#. Label of the text_message (Small Text) field in DocType 'Cit Church Email'
+#. Label of the text_message (Small Text) field in DocType 'Cit Email'
 #. Option for the 'Preferred Contact' (Select) field in DocType 'Cit Care
 #. Request'
 #. Option for the 'Contact' (Select) field in DocType 'Cit Person Note'
 #. Label of the text_section (Section Break) field in DocType 'Cit Bible
 #. Translation'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:197
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:197
 #: churchit/cit_communications/sending.py:292
 #: churchit/cit_people/doctype/cit_care_request/cit_care_request.json:126
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:77
@@ -31525,9 +31487,9 @@ msgstr "Archivo de texto"
 msgid "Text Me Church News and Events"
 msgstr "Enviarme por mensaje de texto noticias y eventos de la iglesia"
 
-#. Option for the 'Send As' (Select) field in DocType 'Cit Church Email'
+#. Option for the 'Send As' (Select) field in DocType 'Cit Email'
 #. Label of the message (Small Text) field in DocType 'Cit Follow-up Action'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:42
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:42
 #: churchit/cit_people/doctype/cit_follow_up_action/cit_follow_up_action.json:71
 #: churchit/cit_setup/ai.py:320
 msgid "Text Message"
@@ -31538,9 +31500,8 @@ msgstr "Mensaje de texto"
 msgid "Text Source"
 msgstr "Origen del texto"
 
-#. Label of the warning_text_html (HTML) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:122
+#. Label of the warning_text_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:122
 msgid "Text That Guests and Members Write Can Steer the AI"
 msgstr "El texto que escriben los invitados y los miembros puede dirigir a la IA"
 
@@ -31558,8 +31519,8 @@ msgstr "Mensajes de texto"
 msgid "Texts From Type"
 msgstr "Mensajes de texto según el tipo"
 
-#. Description of the 'Send As' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:36
+#. Description of the 'Send As' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:36
 msgid "Texts go through the SMS Settings, only to people who agreed to get texts."
 msgstr "Los mensajes de texto se envían por medio de Ajustes de SMS, solo a las personas que aceptaron recibir mensajes de texto."
 
@@ -31575,12 +31536,11 @@ msgstr "Mensajes de texto: {0}"
 msgid "Thank You"
 msgstr "Gracias"
 
-#. Label of the thank_you_message (Small Text) field in DocType 'Cit Church
-#. Giving Wording'
 #. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:33
+#. Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:87
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:33
 msgid "Thank You Message"
 msgstr "Mensaje de agradecimiento"
 
@@ -31634,8 +31594,8 @@ msgid "That card is hidden by the search or filters."
 msgstr "La búsqueda o los filtros ocultan esa tarjeta."
 
 #. Description of the 'Warning: Hosted AI Sends What It Reads to Another
-#. Company' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:102
+#. Company' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:102
 msgid "That company's terms apply. A local model keeps the data on your computer."
 msgstr "Se aplican los términos de esa empresa. Un modelo local mantiene los datos en su computadora."
 
@@ -32502,7 +32462,7 @@ msgstr "La línea de derechos de autor de la canción, tal como la da la editori
 msgid "The cover shows the church's name, address, website, mission statement and Church Verse from the Church record. A branch with no website prints its parent church's website."
 msgstr "La portada muestra el nombre de la iglesia, la dirección, el sitio web, la declaración de misión y el Versículo de la iglesia del registro Iglesia. Una filial sin sitio web imprime el sitio web de su iglesia principal."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:249
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:249
 msgid "The daily copy of a Flow knowledge source that already reads church records or a blocked DocType. The AI Access panel lists each one. Delete it, or untick its Auto Sync."
 msgstr "La copia diaria de una fuente de conocimiento de Flow que ya lee registros de la iglesia o un DocType bloqueado. El panel Acceso de IA muestra cada una. Elimínela o desmarque su Auto Sync."
 
@@ -32889,7 +32849,7 @@ msgstr "El enlace registra un nuevo sí para cada propósito de correo electrón
 msgid "The link works once, for 7 days. To send a new link, click Send Details Link again. The item shows only when you can change the person and they have a primary email. The person's timeline shows when you sent it. The site must have an outgoing email account."
 msgstr "El enlace funciona una sola vez, durante 7 días. Para enviar un enlace nuevo, haga clic otra vez en Enviar enlace de datos. La opción aparece solo cuando usted puede cambiar a la persona y ella tiene un correo electrónico principal. La línea de tiempo de la persona muestra cuándo lo envió. El sitio debe tener una cuenta de correo electrónico saliente."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:141
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:141
 msgid "The list already has every recommended DocType."
 msgstr "La lista ya tiene todos los DocTypes recomendados."
 
@@ -32907,7 +32867,7 @@ msgstr "La lista muestra el estado de cada tarjeta: <b>Nuevo</b> hasta que Churc
 msgid "The list shows each passage under <b>Learning</b> until its progress reaches 100%. Only Type can take a passage to 100%. Blur stops at 99%. At 100% the passage moves to <b>Memorized</b>. A mistake later takes it back to Learning, so keep practicing."
 msgstr "La lista muestra cada pasaje en <b>Aprendiendo</b> hasta que su avance llega al 100%. Solo el modo Tipo puede llevar un pasaje al 100%. El modo Difuminar se detiene en el 99%. Al 100%, el pasaje pasa a <b>Memorizado</b>. Un error más adelante lo devuelve a Aprendiendo, así que siga practicando."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:264
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:264
 msgid "The list starts with the recommended DocTypes: the Churchit and Frappe records that hold data about people, and Flow's own records of chats and knowledge. You can remove a DocType or add one. A source on a Churchit or recommended DocType that is not in the list saves, with a warning. A source on any other DocType saves with no warning, so add each DocType that holds data about people, such as those of other apps. The Use the Recommended List button adds back each recommended DocType that is missing, and keeps the ones you added. Press it again after each update of Churchit or Frappe."
 msgstr "La lista comienza con los DocTypes recomendados: los registros de Churchit y de Frappe que contienen datos sobre personas, y los registros propios de Flow de chats y conocimiento. Puede quitar un DocType o agregar uno. Una fuente sobre un DocType de Churchit o un DocType recomendado que no está en la lista se guarda, con una advertencia. Una fuente sobre cualquier otro DocType se guarda sin advertencia, así que agregue cada DocType que contenga datos sobre personas, como los de otras aplicaciones. El botón Usar la lista recomendada vuelve a agregar cada DocType recomendado que falta y conserva los que usted agregó. Púlselo de nuevo después de cada actualización de Churchit o de Frappe."
 
@@ -33528,7 +33488,7 @@ msgstr "La versión en la que se imprimen los versículos en los boletines y las
 msgid "The translation's id in the <a href=\"https://bible.helloao.org/api/available_translations.json\" target=\"_blank\">Free Use Bible API list</a>, such as BSB or eng_kjv."
 msgstr "El id de la versión en la <a href=\"https://bible.helloao.org/api/available_translations.json\" target=\"_blank\">lista de Free Use Bible API</a>, como BSB o eng_kjv."
 
-#: churchit/patches/v2_0/finish_rename_to_cit.py:53
+#: churchit/patches/v2_0/finish_rename_to_cit.py:69
 #, python-brace-format
 msgid "The update did not add the field {0} to {1}. Restore the backup taken before the update and ask for help."
 msgstr ""
@@ -33742,7 +33702,7 @@ msgstr "Estas ofrendas en línea se cobraron, pero siguen en estado Pendiente: {
 msgid "These people are not in this group: {0}"
 msgstr "Estas personas no están en este grupo: {0}"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:118
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:118
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.py:70
 #, python-brace-format
 msgid "These people belong to another church: {0}."
@@ -34046,29 +34006,29 @@ msgstr "Este acceso funciona en {0}, no en {1}."
 msgid "This memory item belongs to another member. Pick one from your own list."
 msgstr "Este pasaje para memorizar pertenece a otro miembro. Elija uno de su propia lista."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:220
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:220
 msgid "This message has already been sent or scheduled."
 msgstr "Este mensaje ya se envió o se programó."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:72
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:132
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:72
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:132
 msgid "This message has been sent, so it can no longer be changed."
 msgstr "Este mensaje ya se envió, así que ya no se puede cambiar."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:440
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:440
 #, python-brace-format
 msgid "This message is a draft again, because sending stopped: {0}. Anyone who already got it does not get it again."
 msgstr "Este mensaje volvió a ser un borrador porque el envío se detuvo: {0}. Quienes ya lo recibieron no lo recibirán otra vez."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:65
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:65
 msgid "This message is being sent. Reload the page to see when it is done."
 msgstr "Este mensaje se está enviando. Vuelva a cargar la página para ver cuándo termina."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:137
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:137
 msgid "This message is scheduled to send. Ask a Church Manager to unschedule it before you change it."
 msgstr "Este mensaje está programado para enviarse. Pida a un Administrador de la iglesia que quite la programación antes de cambiarlo."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:51
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:51
 #, python-brace-format
 msgid "This message will be sent at {0}."
 msgstr "Este mensaje se enviará el {0}."
@@ -34284,11 +34244,11 @@ msgstr "Esta inscripción está pagada, así que solo un Administrador de la igl
 msgid "This site cannot send email yet. Ask the church office."
 msgstr "Este sitio aún no puede enviar correos electrónicos. Consulte a la oficina de la iglesia."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:379
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:379
 msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Email > Email Accounts)."
 msgstr "Este sitio todavía no puede enviar correos electrónicos. Pida a un Administrador del sistema que agregue una Cuenta de correo electrónico saliente (Configuración > Correo electrónico > Cuentas de correo electrónico)."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:374
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:374
 msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Module Settings > SMS Settings)."
 msgstr "Este sitio todavía no puede enviar mensajes de texto. Pida a un Administrador del sistema que complete los Ajustes de SMS (Configuración > Configuración de módulos > Ajustes de SMS)."
 
@@ -34452,7 +34412,7 @@ msgstr "Marque esta casilla cuando solo se conocen el mes y el día. En ese caso
 msgid "Tick when this vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only when this is ticked."
 msgstr "Marque esta casilla cuando este proveedor sea una empresa, tienda u organización, no una persona. Cuando la IA está activada, Sugerir tipo envía el nombre de un proveedor solo si esta casilla está marcada."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:117
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:117
 #, python-brace-format
 msgid "Tick {0} to turn AI on."
 msgstr "Marque {0} para activar la IA."
@@ -34571,8 +34531,8 @@ msgstr "Veces que se usó"
 msgid "Title"
 msgstr "Título"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:293
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:301
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:293
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:301
 #: frontend/src/pages/serving/BlockSheet.vue:27
 msgid "To"
 msgstr "A"
@@ -35096,15 +35056,13 @@ msgstr "Primero active la IA en la Configuración de IA de la iglesia."
 msgid "Turn on Multi-Church? When you save, every existing record gets the main church and every existing user is limited to it. You cannot turn it off again while branch churches exist."
 msgstr "¿Activar Varias iglesias? Al guardar, cada registro existente recibe la iglesia principal y cada usuario existente queda limitado a ella. No puede volver a desactivarlo mientras existan iglesias filiales."
 
-#. Label of the acknowledged_on (Datetime) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:85
+#. Label of the acknowledged_on (Datetime) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:85
 msgid "Turned On"
 msgstr "Activado el"
 
-#. Label of the acknowledged_by (Link) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:78
+#. Label of the acknowledged_by (Link) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:78
 msgid "Turned On By"
 msgstr "Activado por"
 
@@ -35113,31 +35071,31 @@ msgstr "Activado por"
 msgid "Turning"
 msgstr "Cumple"
 
-#. Label of the warning_turning_off_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_turning_off_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:159
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:159
 msgid "Turning AI Off Does Not Sign Out Connected Apps"
 msgstr "Desactivar la IA no cierra la sesión de las aplicaciones conectadas"
 
-#. Label of the warning_flow_agents_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_flow_agents_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:147
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:147
 msgid "Turning AI On Starts Flow's Agents at Once"
 msgstr "Activar la IA inicia de inmediato los agentes de Flow"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:224
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:224
 msgid "Turning AI off also stops new Flow chats, Flow triggers and new knowledge sources, but not a reply that Flow is writing at that moment, and after that only Administrator can stop the reply. So to stop a reply that changes records, first clear Enabled on its agent in the Flow Agent list, because Flow checks it before the agent uses each tool. Then turn AI off. People can still read their earlier chats, and Administrator can still continue them."
 msgstr "Desactivar la IA también detiene los chats nuevos de Flow, los disparadores de Flow y las fuentes de conocimiento nuevas, pero no una respuesta que Flow está escribiendo en ese momento, y después de eso solo Administrator puede detener la respuesta. Así que, para detener una respuesta que cambia registros, primero desmarque Habilitado en su agente, en la lista Flow Agent, porque Flow lo revisa antes de que el agente use cada herramienta. Luego desactive la IA. Las personas todavía pueden leer sus chats anteriores, y Administrator todavía puede continuarlos."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:124
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:124
 msgid "Turning AI off closed Frappe's MCP server in System Settings."
 msgstr "Al desactivar la IA se cerró el servidor MCP de Frappe en Configuración del Sistema."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:220
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:220
 msgid "Turning AI off closes MCP. It does not sign out the AI apps that are already connected: their tokens still work with the REST API until you revoke them. It does not stop API keys either."
 msgstr "Desactivar la IA cierra MCP. No cierra la sesión de las aplicaciones de IA que ya están conectadas: sus tokens siguen funcionando con la REST API hasta que usted los revoque. Tampoco detiene las claves de API."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:200
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:200
 msgid "Turning AI on does not open MCP by itself. After that, a System Manager can turn on Frappe's MCP server in System Settings, on the AI Agents tab. MCP is how an AI app, such as Claude or ChatGPT, connects to this site."
 msgstr "Activar la IA no abre MCP por sí solo. Después de eso, un Administrador del sistema puede activar el servidor MCP de Frappe en Configuración del Sistema, en la pestaña Agentes de IA. MCP es la forma en que una aplicación de IA, como Claude o ChatGPT, se conecta a este sitio."
 
@@ -35380,7 +35338,7 @@ msgstr "Libro desconocido en el archivo de texto: {0}"
 msgid "Unpaid"
 msgstr "Sin pagar"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:59
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:59
 msgid "Unschedule"
 msgstr "Quitar programación"
 
@@ -35460,21 +35418,19 @@ msgstr "Próximamente"
 
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_upcoming_events (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:197
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:63
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:66
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:63
 msgid "Upcoming Events"
 msgstr "Próximas actividades"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the upcoming_events_days (Int) field in DocType 'Cit Church
-#. Bulletin Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:117
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:142
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:117
 msgid "Upcoming Events (Days)"
 msgstr "Próximas actividades (días)"
 
@@ -35581,8 +35537,8 @@ msgstr "Usar"
 msgid "Use <b>Skills, Interests and Gifts</b> on the Records tab to record what the person can do, what they like to do and their spiritual gifts. Each Skill has a category: Skill, Interest or Spiritual Gift. Churchit starts with twelve spiritual gifts from Romans 12, 1 Corinthians 12, Ephesians 4 and 1 Peter 4. Church Managers and Church People Editors can add more."
 msgstr "Use <b>Habilidades, intereses y dones</b> en la pestaña Registros para anotar lo que la persona sabe hacer, lo que le gusta hacer y sus dones espirituales. Cada Habilidad tiene una categoría: Habilidad, Interés o Don espiritual. Churchit empieza con doce dones espirituales de Romanos 12, 1 Corintios 12, Efesios 4 y 1 Pedro 4. Los Administradores de la iglesia y los Editores de personas de la iglesia pueden agregar más."
 
-#. Label of the enabled (Check) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:61
+#. Label of the enabled (Check) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:61
 msgid "Use AI in Churchit"
 msgstr "Usar IA en Churchit"
 
@@ -35653,11 +35609,10 @@ msgstr "Use la tabla <b>Documentos relacionados</b> para otros registros sobre e
 msgid "Use the <b>Relationships</b> table to record a relative who lives in another household, for example a grandparent. Record the relationship on one person only: the other person sees it on their Connections tab. Use the Family's Members table for people in the same household: you cannot choose the person themselves or someone in the same family."
 msgstr "Use la tabla <b>Relaciones</b> para registrar a un pariente que vive en otro hogar, por ejemplo un abuelo. Registre la relación en una sola persona: la otra persona la ve en su pestaña Conexiones. Use la tabla Miembros de la Familia para las personas del mismo hogar: no puede elegir a la misma persona ni a alguien de la misma familia."
 
-#. Label of the use_recommended_list (Button) field in DocType 'Cit Church AI
+#. Label of the use_recommended_list (Button) field in DocType 'Cit AI
 #. Settings'
-#. Label of the use_recommended_private_list (Button) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:202
+#. Label of the use_recommended_private_list (Button) field in DocType 'Cit AI
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:202
 msgid "Use the Recommended List"
 msgstr "Usar la lista recomendada"
 
@@ -35972,51 +35927,51 @@ msgstr "Inscripciones en lista de espera"
 msgid "Warn"
 msgstr "Advertir"
 
-#. Label of the warning_app_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:93
+#. Label of the warning_app_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:93
 msgid "Warning: An AI App Can See and Change What Its User Can"
 msgstr "Advertencia: una aplicación de IA puede ver y cambiar lo mismo que su usuario"
 
 #. Label of the warning_turning_on_section (Section Break) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:129
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:129
 msgid "Warning: Choose Who Can Use AI Before You Turn It On"
 msgstr "Advertencia: elija quién puede usar la IA antes de activarla"
 
 #. Label of the warning_knowledge_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:179
+#. AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:179
 msgid "Warning: Flow Knowledge Copies Records Without Checking Permissions"
 msgstr "Advertencia: el conocimiento de Flow copia registros sin verificar los permisos"
 
-#. Label of the warning_data_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:105
+#. Label of the warning_data_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:105
 msgid "Warning: Hosted AI Sends What It Reads to Another Company"
 msgstr "Advertencia: la IA alojada envía lo que lee a otra empresa"
 
 #. Label of the warning_no_switch_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:166
+#. AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:166
 msgid "Warning: No Switch Stops Every Use of AI"
 msgstr "Advertencia: ningún interruptor detiene todo uso de la IA"
 
-#. Label of the warning_text_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:117
+#. Label of the warning_text_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:117
 msgid "Warning: Text That Guests and Members Write Can Steer the AI"
 msgstr "Advertencia: el texto que escriben los invitados y los miembros puede dirigir a la IA"
 
 #. Label of the warning_turning_off_section (Section Break) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:154
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:154
 msgid "Warning: Turning AI Off Does Not Sign Out Connected Apps"
 msgstr "Advertencia: desactivar la IA no cierra la sesión de las aplicaciones conectadas"
 
 #. Label of the warning_flow_agents_section (Section Break) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:142
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:142
 msgid "Warning: Turning AI On Starts Flow's Agents at Once"
 msgstr "Advertencia: activar la IA inicia de inmediato los agentes de Flow"
 
@@ -36094,7 +36049,7 @@ msgstr "Páginas web por tipo"
 msgid "Web Site"
 msgstr "Sitio de la iglesia"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:242
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:242
 msgid "Webhooks and Server Scripts that send records to an AI service."
 msgstr "Webhooks y Scripts del servidor que envían registros a un servicio de IA."
 
@@ -36270,7 +36225,7 @@ msgid "Well Done! You're well on your way to setting up your Church."
 msgstr "¡Bien hecho! Va por buen camino para configurar su iglesia."
 
 #. Description of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:5
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:5
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers read it. AI never changes the request; a person decides."
 msgstr "Lo que la IA sugirió para una nueva petición de oración o solicitud de cuidado: su tipo, su urgencia, las señales que encontró y, para una petición de oración, una redacción para toda la iglesia. Solo Cuidado pastoral de la iglesia, los Administradores de la iglesia y los Administradores del sistema la leen. La IA nunca cambia la petición; una persona decide."
 
@@ -36340,8 +36295,8 @@ msgstr "Lo que la iglesia guarda sobre usted y lo que ven los demás miembros"
 msgid "What the guest said about themselves. A person added from the card is a Visitor whatever they picked."
 msgstr "Lo que el invitado dijo de sí mismo. Una persona agregada desde la tarjeta es Visitante, sin importar lo que eligió."
 
-#. Description of the 'Purpose' (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:47
+#. Description of the 'Purpose' (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:47
 msgid "What the message is about. Only people who allow this purpose get it."
 msgstr "De qué trata el mensaje. Solo lo reciben las personas que permiten este propósito."
 
@@ -36852,7 +36807,7 @@ msgid "Wherever Churchit asks for a Bible reference, type it the way you would w
 msgstr "Dondequiera que Churchit pida una referencia bíblica, escríbala como la escribiría normalmente, como Juan 3:16, rom 8:28-30 o Salmo 23. Separe varios pasajes con punto y coma: Romanos 3:23; Efesios 2:8-9. Mientras escribe, el escritorio le sugiere pasajes."
 
 #. Description of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:4
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:4
 msgid "Whether AI apps may connect to this site. Off by default: while it is off, Frappe's MCP server stays closed and churchit's own AI features do not run."
 msgstr "Indica si las aplicaciones de IA pueden conectarse a este sitio. Está desactivado de forma predeterminada: mientras está desactivado, el servidor MCP de Frappe permanece cerrado y las características de IA propias de churchit no se ejecutan."
 
@@ -36928,8 +36883,8 @@ msgid "Who Is With You?"
 msgstr "¿Quién viene con usted?"
 
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
-#. (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:126
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:126
 msgid "Who can connect an AI app once MCP is open, and how to take that away."
 msgstr "Quién puede conectar una aplicación de IA una vez que MCP está abierto, y cómo quitarle ese acceso."
 
@@ -37005,9 +36960,8 @@ msgstr "Todo el hogar"
 msgid "Whole household"
 msgstr "Todo el hogar"
 
-#. Description of the 'Reviewers' (Table) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:236
+#. Description of the 'Reviewers' (Table) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:236
 msgid "Whose AI runs suggest for each church's new requests."
 msgstr "La persona en cuyo nombre la IA hace las sugerencias para las peticiones nuevas de cada iglesia."
 
@@ -37130,14 +37084,14 @@ msgstr "Errores por palabra"
 msgid "Wording Per Church"
 msgstr "Textos por iglesia"
 
-#. Description of the 'Suggested Wording' (Small Text) field in DocType 'Cit
-#. Church AI Suggestion'
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:90
+#. Description of the 'Suggested Wording' (Small Text) field in DocType 'Cit AI
+#. Suggestion'
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:90
 msgid "Wording for the whole church that AI is asked to keep free of names, health and contact details. Check it. The request keeps its own text."
 msgstr "Redacción para toda la iglesia que se pide a la IA mantener libre de nombres, datos de salud y datos de contacto. Revísela. La petición conserva su propio texto."
 
 #. Description of a DocType
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:5
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:5
 msgid "Wording one church uses on its giving page and statements, instead of the site-wide text."
 msgstr "Textos que una iglesia usa en su página de ofrendas y en sus constancias, en lugar del texto de todo el sitio."
 
@@ -37250,11 +37204,11 @@ msgstr "Primero escriba algo."
 msgid "Write the Contact Address as mailto: and an email address, such as mailto:office@example.org."
 msgstr "Escriba la Dirección de contacto como mailto: y una dirección de correo electrónico, como mailto:office@example.org."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:254
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:254
 msgid "Write the Subject and the Message before you send."
 msgstr "Escriba el Asunto y el Mensaje antes de enviar."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:250
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:250
 msgid "Write the Text before you send."
 msgstr "Escriba el Texto antes de enviar."
 
@@ -38026,12 +37980,12 @@ msgstr "Código postal"
 msgid "ZPL Format"
 msgstr "Formato ZPL"
 
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "Zebra Browser Print"
 msgstr "Zebra Browser Print"
 
@@ -38215,7 +38169,7 @@ msgid "nickname of first name"
 msgstr "apodo del primer nombre"
 
 #: churchit/ai/exposure.py:455
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:89
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:89
 msgid "no model"
 msgstr "sin modelo"
 
@@ -38318,7 +38272,7 @@ msgstr "fue bautizado el día {0} de {1} de {2} en {3}."
 msgid "was received into membership at {0} on the {1} day of {2}, {3}."
 msgstr "fue recibido como miembro en {0} el día {1} de {2} de {3}."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:110
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:110
 msgid "your church"
 msgstr "su iglesia"
 
@@ -38677,7 +38631,7 @@ msgstr "{0} tarjetas"
 msgid "{0} cards saved."
 msgstr "{0} tarjetas guardadas."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:295
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:295
 #, python-brace-format
 msgid "{0} characters."
 msgstr "{0} caracteres."
@@ -38722,7 +38676,7 @@ msgstr "{0} falleció el {1}, antes de la fecha de este registro ({2}). Verifiqu
 msgid "{0} does not carry contact tables"
 msgstr "{0} no tiene tablas de contacto"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:269
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:269
 #, python-brace-format
 msgid "{0} does not get this message. Pick someone it goes to."
 msgstr "{0} no recibe este mensaje. Elija a alguien que sí lo reciba."
@@ -38987,7 +38941,7 @@ msgstr "{0} aparece dos veces. Elimine el duplicado ({1})."
 msgid "{0} is marked sensitive. Turn on Include Sensitive Missionaries in Bulletin Settings to feature them in a bulletin."
 msgstr "{0} está marcado como sensible. Active Incluir misioneros sensibles en Configuración de boletines para destacarlo en un boletín."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:109
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:109
 #, python-brace-format
 msgid "{0} is no longer an enabled desk user, so nobody reviews the new requests of {1}."
 msgstr "{0} ya no es un usuario del escritorio habilitado, así que nadie revisa las peticiones nuevas de {1}."
@@ -39229,7 +39183,7 @@ msgstr "{0} mensajes enviados."
 msgid "{0} min"
 msgstr "{0} min"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:127
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:127
 #, python-brace-format
 msgid "{0} min {1} s"
 msgstr "{0} min {1} s"
@@ -39284,7 +39238,7 @@ msgstr "{0} de 100 aprendido, 1 vez sin errores"
 msgid "{0} of 100 learned, {1} perfect runs"
 msgstr "{0} de 100 aprendido, {1} veces sin errores"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:83
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:83
 #, python-brace-format
 msgid "{0} of {1}"
 msgstr "{0} de {1}"
@@ -39294,7 +39248,7 @@ msgstr "{0} de {1}"
 msgid "{0} of {1} signed up so far"
 msgstr "{0} de {1} inscritos hasta ahora"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:95
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:95
 #, python-brace-format
 msgid "{0} of {1} tasks passed in {2}."
 msgstr "{0} de {1} tareas aprobadas en {2}."
@@ -39331,14 +39285,14 @@ msgid "{0} open"
 msgstr "{0} abiertos"
 
 #: churchit/ai/exposure.py:136
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:123
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:123
 #: churchit/cit_people/page/rolodex/rolodex.js:1251
 #: churchit/public/js/ai_people.js:198 churchit/public/js/people_actions.js:329
 #, python-brace-format
 msgid "{0} people"
 msgstr "{0} personas"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:290
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:290
 #, python-brace-format
 msgid "{0} people get this."
 msgstr "{0} personas reciben esto."
@@ -39370,7 +39324,7 @@ msgstr "{0} registró que el grupo no se reunió."
 msgid "{0} recorded the attendance: {1} present, {2} absent."
 msgstr "{0} registró la asistencia: {1} presentes, {2} ausentes."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:126
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:126
 #, python-brace-format
 msgid "{0} s"
 msgstr "{0} s"
@@ -39564,7 +39518,7 @@ msgstr "{0}, por debajo del grado mínimo de {1}."
 msgid "{0}, freely given"
 msgstr "{0}, de gracia"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:88
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:88
 #, python-brace-format
 msgid "{0}, labelled {1}"
 msgstr "{0}, con la etiqueta {1}"

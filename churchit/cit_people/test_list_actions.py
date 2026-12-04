@@ -230,7 +230,7 @@ class TestNewChurchEmail(RollbackEachTest):
 		cls.people = [make_person("_Test List", f"Chosen {n}").name for n in (1, 2)]
 
 	def test_the_picked_people_start_a_draft_church_email(self):
-		email = frappe.get_doc("Cit Church Email", new_church_email(self.people))
+		email = frappe.get_doc("Cit Email", new_church_email(self.people))
 
 		self.assertEqual((email.status, email.send_to), ("Draft", "Chosen People"))
 		self.assertEqual([row.person for row in email.people], self.people)

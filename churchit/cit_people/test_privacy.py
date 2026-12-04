@@ -137,10 +137,10 @@ class TestAnonymizePerson(RollbackEachTest):
 		person = self.make_member()
 		create_communication_purposes()
 		email = frappe.get_doc(
-			{"doctype": "Cit Church Email", "subject": "_Test Privacy", "message": "Dear {{ first_name }}"}
+			{"doctype": "Cit Email", "subject": "_Test Privacy", "message": "Dear {{ first_name }}"}
 		).insert()
 		text = frappe.get_doc(
-			{"doctype": "Cit Church Email", "channel": "Text Message", "text_message": "Hi {{ first_name }}"}
+			{"doctype": "Cit Email", "channel": "Text Message", "text_message": "Hi {{ first_name }}"}
 		).insert()
 		Delivery(email).record(
 			Recipient(person.name, "_test.hidden@example.com"),

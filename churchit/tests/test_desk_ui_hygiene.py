@@ -308,20 +308,20 @@ COLLAPSIBLE_EXCEPTIONS = {}
 ROUTINE_COLLAPSED = {
 	"Cit Bible Memory Item.internal_section": "Mistake counts per word that the Bible Memory page keeps",
 	"Cit Bulletin.section_break_sections": "Print toggles that Bulletin Settings defaults, set once",
-	"Cit Church AI Settings.warning_app_section": "A warning to read before AI is turned on; it holds no data",
-	"Cit Church AI Settings.warning_data_section": "A warning to read before AI is turned on; it holds no data",
-	"Cit Church AI Settings.warning_text_section": "A warning to read before AI is turned on; it holds no data",
-	"Cit Church AI Settings.warning_turning_on_section": "A warning to read before AI is turned on; it holds no data",
-	"Cit Church AI Settings.warning_flow_agents_section": "A warning to read before AI is turned on; it holds no data",
-	"Cit Church AI Settings.warning_turning_off_section": "A warning to read before AI is turned on; it holds no data",
-	"Cit Church AI Settings.warning_no_switch_section": "A warning to read before AI is turned on; it holds no data",
-	"Cit Church AI Settings.warning_knowledge_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_app_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_data_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_text_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_turning_on_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_flow_agents_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_turning_off_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_no_switch_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_knowledge_section": "A warning to read before AI is turned on; it holds no data",
 }
 
 # Doctype: why its Version rows may stay after Remove Personal Data. A gap line is a leak to close in
 # cit_people/privacy.py. test_privacy_history.is_gap reads a line that holds " gap:" as a gap.
 PERSON_HISTORY_EXCEPTIONS = {
-	"Cit Church Email": "Kept for its other recipients; anonymizing removes the person's name and email from its history",
+	"Cit Email": "Kept for its other recipients; anonymizing removes the person's name and email from its history",
 	"Cit Task": "Kept for the task; anonymizing removes the person's name and email from its history",
 	"Cit Collection": "Kept for its other donors; anonymizing removes the person's name and email from its history",
 	"Cit Contact Verification": "Kept for its other people; anonymizing removes the person's name and email from its history",

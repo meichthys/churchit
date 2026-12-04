@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-03 11:43-0856\n"
-"PO-Revision-Date: 2026-12-01 00:37-1904\n"
+"POT-Creation-Date: 2026-12-04 00:31-0656\n"
+"PO-Revision-Date: 2026-12-01 00:37-2056\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: sw\n"
 "Language-Team: church@meichthys.com\n"
@@ -3173,13 +3173,13 @@ msgid "1 missionary not shown for their safety"
 msgstr "Mmisionari 1 haonyeshwi kwa ajili ya usalama wake"
 
 #: churchit/ai/exposure.py:136
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:123
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:123
 #: churchit/cit_people/page/rolodex/rolodex.js:1251
 #: churchit/public/js/ai_people.js:198 churchit/public/js/people_actions.js:329
 msgid "1 person"
 msgstr "Mtu 1"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:289
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:289
 msgid "1 person gets this."
 msgstr "Mtu 1 atapokea ujumbe huu."
 
@@ -7419,7 +7419,7 @@ msgstr "Hitaji la utunzaji linarekodi kwamba mtu anahitaji msaada wa vitendo: ch
 msgid "A Church Email sends one message to many people at once, by email or by text message. Each person gets their own copy, so no one sees the other addresses or numbers. Churchit leaves out the people who asked not to get this kind of message."
 msgstr "Barua pepe ya kanisa inatuma ujumbe mmoja kwa watu wengi kwa wakati mmoja, kwa barua pepe au kwa ujumbe mfupi. Kila mtu anapata nakala yake mwenyewe, hivyo hakuna anayeona anwani au namba za wengine. Churchit inawaacha nje watu walioomba wasipate ujumbe wa aina hii."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:44
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:44
 msgid "A Church Manager sends this message."
 msgstr "Msimamizi wa kanisa hutuma ujumbe huu."
 
@@ -7470,7 +7470,7 @@ msgstr ""
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
 msgstr "Familia ni kaya moja: watu wanaoishi pamoja, kama wazazi na watoto wao. Familia inashikilia anwani ya kaya, picha yake, jukumu la kila mtu ndani yake, na nani anaruhusiwa kuwachukua watoto wake baada ya kuwasili. Mtu anaweza kuwa katika kaya moja tu."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:255
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:255
 msgid "A Flow knowledge source with the Source Type DocType copies records into a knowledge base: each record of its Reference DocType that matches its Filters, with the fields in its Content Fields. Flow does not check who may read each record. It sends the copied text to the embedding model that is set in Flow, and copies the changed records again at each sync, each day when Auto Sync is on."
 msgstr "Chanzo cha maarifa cha Flow chenye Source Type DocType hunakili rekodi kwenye hifadhi ya maarifa: kila rekodi ya Reference DocType yake inayolingana na Filters zake, pamoja na sehemu zilizo katika Content Fields zake. Flow haikagui nani anaruhusiwa kusoma kila rekodi. Hutuma maandishi yaliyonakiliwa kwa modeli ya embedding iliyowekwa katika Flow, na hunakili tena rekodi zilizobadilika katika kila usawazishaji, kila siku wakati Auto Sync imewashwa."
 
@@ -7848,7 +7848,7 @@ msgstr "Mkusanyiko wa watu wenye lengo linalohusiana (k.m. darasa la Shule ya Ju
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
 msgstr ""
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:160
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:160
 msgid "A connected AI app can see and change everything that its user can see and change. A hosted AI app sends everything it reads to the company that runs it."
 msgstr "Programu ya AI iliyounganishwa inaweza kuona na kubadilisha kila kitu ambacho mtumiaji wake anaweza kuona na kubadilisha. Programu ya AI inayopangishwa hutuma kila kitu inachosoma kwa kampuni inayoiendesha."
 
@@ -7998,12 +7998,12 @@ msgid "A headcount cannot be negative."
 msgstr "Idadi ya waliohudhuria haiwezi kuwa hasi."
 
 #. Description of the 'I Understand What an AI App Can See, Change and Send'
-#. (Check) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:66
+#. (Check) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:66
 msgid "A hosted AI app sends what it reads to its company. Needed to turn AI on."
 msgstr "Programu ya AI inayopangishwa hutuma kile inachosoma kwa kampuni yake. Inahitajika ili kuwasha AI."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:182
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:182
 msgid "A hosted AI app, such as Claude, ChatGPT or Gemini, sends everything it reads to the company that runs it. That company's terms then apply to your church's data."
 msgstr "Programu ya AI inayopangishwa, kama Claude, ChatGPT au Gemini, hutuma kila kitu inachosoma kwa kampuni inayoiendesha. Kisha masharti ya kampuni hiyo yanahusu data za kanisa lako."
 
@@ -8101,7 +8101,7 @@ msgstr "Kiungo cha nyenzo, k.m. rekodi ya sauti kwenye tovuti nyingine."
 msgid "A list remembers the filters and the sort that you last used on it. The number next to <b>Filters</b> at the top of the list shows how many filters are on. Click the x next to it to clear them. A shortcut with a count, or a link from another page, also puts its filter on the list."
 msgstr "Orodha hukumbuka vichujio na mpangilio uliotumia mara ya mwisho. Namba iliyo karibu na <b>Vichujio</b> juu ya orodha inaonyesha vichujio vingapi vimewashwa. Bofya x iliyo karibu nayo ili kuviondoa. Njia ya mkato yenye hesabu, au kiungo kutoka ukurasa mwingine, pia huweka kichujio chake kwenye orodha."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:185
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:185
 msgid "A local AI model on your own computer, for example in Ollama or LM Studio, keeps the data on that computer."
 msgstr "Modeli ya AI ya ndani kwenye kompyuta yako mwenyewe, kwa mfano katika Ollama au LM Studio, huweka data kwenye kompyuta hiyo."
 
@@ -8174,7 +8174,7 @@ msgid "A message needs the saved record it is about."
 msgstr "Ujumbe unahitaji rekodi iliyohifadhiwa unaoihusu."
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:5
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:5
 msgid "A message the church sends to many people at once, by email or by text: everyone whose Status is Active, only the active members, the members of one Group, a smart list or people you choose. Each person gets their own copy, and only people who allow its Purpose get it. An email has a link to stop the church's emails, and files attached to it are sent with it."
 msgstr "Ujumbe ambao kanisa hutuma kwa watu wengi kwa wakati mmoja, kwa barua pepe au kwa ujumbe mfupi: kila mtu ambaye Hali yake ni Amilifu, washirika amilifu pekee, wanakikundi wa Kikundi kimoja, orodha mahiri au watu unaowachagua. Kila mtu hupata nakala yake mwenyewe, na ni watu wanaoruhusu Madhumuni yake tu wanaoupokea. Barua pepe ina kiungo cha kusimamisha barua pepe za kanisa, na faili zilizoambatishwa nayo hutumwa pamoja nayo."
 
@@ -8660,8 +8660,8 @@ msgstr "Ujuzi, hamu au karama ya kiroho ambayo mtu anaweza kuwa nayo. Orodha ina
 msgid "A slide in a Sermon: a document from the Church App, or a passage of Scripture"
 msgstr "Slaidi katika Mahubiri: rekodi kutoka kwenye programu ya kanisa, au kifungu cha Maandiko"
 
-#. Description of the 'Smart List' (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:125
+#. Description of the 'Smart List' (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:125
 msgid "A smart list: a saved Report Builder list of people or a saved Attendance Count."
 msgstr "Orodha mahiri: orodha ya watu iliyohifadhiwa katika Kijenzi cha ripoti (Report Builder) au Idadi ya mahudhurio iliyohifadhiwa."
 
@@ -8771,15 +8771,15 @@ msgstr "Mtiririko unaweza kufanya kazi wenyewe kadi inapofunguliwa, inapofikia h
 msgid "A {0} keeps its ID. To combine two records of one {0}, merge one into the other."
 msgstr "{0} inabaki na kitambulisho chake. Ili kuunganisha rekodi mbili za {0} moja, unganisha moja ndani ya nyingine."
 
-#. Label of the exposure_html (HTML) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:311
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:261
+#. Label of the exposure_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:311
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:261
 msgid "AI Access"
 msgstr "Ufikiaji wa AI"
 
-#. Label of the exposure_section (Section Break) field in DocType 'Cit Church
-#. AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:256
+#. Label of the exposure_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:256
 msgid "AI Access on This Site"
 msgstr "Ufikiaji wa AI kwenye tovuti hii"
 
@@ -8872,7 +8872,7 @@ msgstr "AI haikupata alama zozote kwenye kadi."
 msgid "AI found no name on this card. Check the photo, or read it again."
 msgstr "AI haikupata jina kwenye kadi hii. Kagua picha, au isome tena."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:239
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:239
 msgid "AI in other apps on this site, such as Frappe Builder, Frappe Assistant Core and Raven."
 msgstr "AI katika programu nyingine kwenye tovuti hii, kama Frappe Builder, Frappe Assistant Core na Raven."
 
@@ -8930,8 +8930,8 @@ msgid "AI suggests and never replies or assigns. Use a suggestion only after you
 msgstr "AI inapendekeza tu, haijibu wala haikabidhi kamwe. Tumia pendekezo baada ya kulikagua tu."
 
 #. Description of the 'Suggest Next Steps on New Requests' (Check) field in
-#. DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:230
+#. DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:230
 msgid "AI suggests next steps on new requests for a reviewer. It never replies."
 msgstr "AI hupendekeza hatua zinazofuata kwenye maombi mapya kwa ajili ya mpitiaji. Haijibu kamwe."
 
@@ -8956,8 +8956,8 @@ msgid "API keys"
 msgstr "Funguo za API"
 
 #. Description of the 'Warning: No Switch Stops Every Use of AI' (Section
-#. Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:163
+#. Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:163
 msgid "API keys, copy and paste, other apps' AI and browser assistants."
 msgstr "Funguo za API, kunakili na kubandika, AI ya programu nyingine na wasaidizi wa kivinjari."
 
@@ -9033,10 +9033,10 @@ msgid "Accounting"
 msgstr "Uhasibu"
 
 #. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
-#. Church Giving Wording'
 #. Giving Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:39
+#. Giving Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:121
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:39
 msgid "Acknowledgment Text"
 msgstr "Maandishi ya shukrani"
 
@@ -9075,7 +9075,7 @@ msgid "Action items"
 msgstr "Mambo ya kutekeleza"
 
 #. Label of the actions (Table) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:28
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:28
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.js:28
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.js:138
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:218
@@ -9133,16 +9133,14 @@ msgid "Active Member"
 msgstr "Mshirika amilifu"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
-#. Settings'
+#. Sections'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
-#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Church
-#. Bulletin Sections'
-#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Church
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
+#. Settings'
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
 #. Label of the active_members (Int) field in DocType 'Cit Weekly Metrics'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:130
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:163
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:130
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:74
 msgid "Active Members"
 msgstr "Washirika amilifu"
@@ -9151,13 +9149,13 @@ msgstr "Washirika amilifu"
 msgid "Active Only"
 msgstr "Amilifu tu"
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
 msgid "Active People"
 msgstr "Watu amilifu"
 
-#. Description of the 'Send To' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:106
+#. Description of the 'Send To' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:106
 msgid "Active People is everyone whose Status is Active. Active Members is only those whose Membership is Member. People who have died, and anyone who does not allow the Purpose, are always left out."
 msgstr "Watu amilifu ni kila mtu ambaye Hali yake ni Amilifu. Washirika amilifu ni wale tu ambao Uanachama wao ni Mshirika. Watu waliofariki, na yeyote asiyeruhusu Madhumuni, huachwa nje kila wakati."
 
@@ -9690,9 +9688,8 @@ msgstr "Mtu mzima wa kaya"
 msgid "Adult: a responsible adult of the household. Other Adult: lives here without authority over the children. Child: a dependent. Filled from the relationship and age when left blank."
 msgstr "Mtu mzima: mtu mzima anayewajibika katika kaya. Mtu mzima mwingine: anaishi hapa bila mamlaka juu ya watoto. Mtoto: mtegemezi. Hujazwa kutokana na uhusiano na umri ikiachwa tupu."
 
-#. Option for the 'Household Members' (Select) field in DocType 'Cit Church
-#. Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:157
+#. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:157
 msgid "Adults"
 msgstr "Watu wazima"
 
@@ -9701,9 +9698,8 @@ msgstr "Watu wazima"
 msgid "Adults already collect, so only an Other Adult or someone outside the household can be added, once for each family. Deleting a family deletes its Authorized Pickups. Verify Pickup at the Check-In Station shows these people with their photos (see the <a href=\"/desk/manual%3A-ministries\">Ministries manual</a>). Only Church Manager and Church People Editor users of the family's church can open Authorized Pickups. Do not write custody details in the notes: use a Pickup Restriction."
 msgstr "Watu wazima tayari wanaruhusiwa kuwachukua watoto, kwa hiyo ni Mtu mzima mwingine au mtu nje ya kaya pekee anayeweza kuongezwa, mara moja kwa kila familia. Ukifuta familia, Wachukuaji walioidhinishwa wake wanafutwa. Hakiki mchukuaji kwenye Kituo cha kuwasili kinaonyesha watu hawa pamoja na picha zao (angalia <a href=\"/desk/manual%3A-ministries\">Mwongozo: Huduma</a>). Ni watumiaji wa Msimamizi wa kanisa na Mhariri wa watu wa kanisa wa kanisa la familia hiyo pekee wanaoweza kufungua Wachukuaji walioidhinishwa. Usiandike taarifa za malezi (custody) kwenye madokezo: tumia Zuio la kumchukua mtoto."
 
-#. Option for the 'Household Members' (Select) field in DocType 'Cit Church
-#. Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:157
+#. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:157
 msgid "Adults and Other Adults"
 msgstr "Watu wazima na watu wazima wengine"
 
@@ -9794,11 +9790,11 @@ msgstr "Jina la shirika"
 msgid "Agent Instructions"
 msgstr "Maelekezo kwa mawakala"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:300
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:300
 msgid "Agent Instructions already name the Churchit guide."
 msgstr "Maelekezo kwa mawakala tayari yanataja mwongozo wa Churchit."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:299
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:299
 msgid "Agent Instructions now name the Churchit guide."
 msgstr "Maelekezo kwa mawakala sasa yanataja mwongozo wa Churchit."
 
@@ -9966,8 +9962,8 @@ msgid "Also block everyone in this person's family."
 msgstr "Pia zuia kila mtu katika familia ya mtu huyu."
 
 #. Description of the 'Include Their Households' (Check) field in DocType 'Cit
-#. Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:146
+#. Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:146
 msgid "Also send to the people in each recipient's Family. Each person gets one copy."
 msgstr "Tuma pia kwa watu walio katika Familia ya kila mpokeaji. Kila mtu hupata nakala moja."
 
@@ -10057,23 +10053,22 @@ msgstr "Kiasi kinachodaiwa"
 msgid "Amount spent against this expense type within the budget period (computed)."
 msgstr "Kiasi kilichotumika kwa aina hii ya gharama ndani ya kipindi cha bajeti (kinakokotolewa)."
 
-#. Label of the warning_app_html (HTML) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:98
+#. Label of the warning_app_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:98
 msgid "An AI App Can See and Change What Its User Can"
 msgstr "Programu ya AI inaweza kuona na kubadilisha kile ambacho mtumiaji wake anaweza"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:177
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:177
 msgid "An AI app can change records as fast as it can read them, many records in the time a person changes one."
 msgstr "Programu ya AI inaweza kubadilisha rekodi haraka kama inavyoweza kuzisoma, rekodi nyingi katika muda ambao mtu hubadilisha moja."
 
 #. Description of the 'Warning: An AI App Can See and Change What Its User Can'
-#. (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:90
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:90
 msgid "An AI app works as the person who connected it."
 msgstr "Programu ya AI hufanya kazi kama mtu aliyeiunganisha."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:174
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:174
 msgid "An AI app works as the person who connected it. It can see and change everything that person can see and change in the desk. If the person can read care notes, counseling, medical notes, giving or the details of children, the AI app can read them too."
 msgstr "Programu ya AI hufanya kazi kama mtu aliyeiunganisha. Inaweza kuona na kubadilisha kila kitu ambacho mtu huyo anaweza kuona na kubadilisha kwenye dawati. Ikiwa mtu huyo anaweza kusoma madokezo ya utunzaji, ushauri nasaha, madokezo ya kitabibu, utoaji au taarifa za watoto, programu ya AI inaweza kuvisoma pia."
 
@@ -10248,12 +10243,11 @@ msgstr "Hitaji la dharura huonekana kwanza kwenye Orodha ya maombi na katika kij
 
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_anniversaries (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:243
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:105
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:112
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:105
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_people/report/church_directory_report/church_directory.html:600
 #: churchit/templates/print_formats/bulletin.html:199
@@ -10262,11 +10256,10 @@ msgid "Anniversaries"
 msgstr "Kumbukumbu za ndoa"
 
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the anniversary_scope (Select) field in DocType 'Cit Church
-#. Bulletin Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:136
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:169
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:136
 msgid "Anniversaries For"
 msgstr "Kumbukumbu za ndoa za nani"
 
@@ -11255,10 +11248,10 @@ msgid "Bank Reconciliation Report"
 msgstr "Ripoti ya ulinganisho wa benki"
 
 #. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
-#. Church Giving Wording'
 #. Giving Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:42
+#. Giving Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:90
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:42
 msgid "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off."
 msgstr "Maelezo ya uhamisho wa benki, agizo la kudumu au posta. Ukurasa wa Toa mchango huonyesha maandishi haya chini ya fomu, hata wakati utoaji mtandaoni umezimwa."
 
@@ -11306,8 +11299,8 @@ msgstr "Kuwa wazi kuhusu vikomo hivi:"
 msgid "Beats per minute."
 msgstr "Mapigo kwa dakika."
 
-#. Label of the intro_html (HTML) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:50
+#. Label of the intro_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:50
 msgid "Before You Turn AI On"
 msgstr "Kabla ya kuwasha AI"
 
@@ -11482,12 +11475,11 @@ msgid "Birthday: {0}"
 msgstr "Siku ya kuzaliwa: {0}"
 
 #. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin'
+#. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin Sections'
 #. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin Settings'
-#. Label of the show_birthdays (Check) field in DocType 'Cit Church Bulletin
-#. Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:237
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:99
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:106
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:99
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_people/report/church_directory_report/church_directory.html:580
 #: churchit/templates/print_formats/bulletin.html:194
@@ -11496,11 +11488,10 @@ msgid "Birthdays"
 msgstr "Siku za kuzaliwa"
 
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the birthday_scope (Select) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:129
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:162
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:129
 msgid "Birthdays For"
 msgstr "Siku za kuzaliwa za nani"
 
@@ -11550,9 +11541,9 @@ msgid "Blocked"
 msgstr "Imezuiwa"
 
 #. Label of the blocked_knowledge_doctypes (Table MultiSelect) field in DocType
-#. 'Cit Church AI Settings'
+#. 'Cit AI Settings'
 #: churchit/ai/flow_switch.py:236
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:196
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:196
 msgid "Blocked from Flow Knowledge"
 msgstr "Imezuiwa kwenye maarifa ya Flow"
 
@@ -11695,17 +11686,17 @@ msgid "Browse all sermons"
 msgstr "Tazama mahubiri yote"
 
 #. Label of the user_agent (Data) field in DocType 'Cit Push Subscription'
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
 #: churchit/cit_communications/doctype/cit_push_subscription/cit_push_subscription.json:50
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "Browser"
 msgstr "Kivinjari"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:245
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:245
 msgid "Browser extensions and browser assistants that read the desk page."
 msgstr "Viendelezi vya kivinjari na wasaidizi wa kivinjari wanaosoma ukurasa wa dawati."
 
@@ -11875,7 +11866,7 @@ msgstr "Kupiga simu"
 msgid "Call this one"
 msgstr "Nipigie kwa namba hii"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:233
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:233
 msgid "Calls to the REST API with an API key. A key gives a script or an AI tool its owner's access, so a System Manager makes keys only for people they trust."
 msgstr "Maombi kwa REST API kwa kutumia ufunguo wa API. Ufunguo humpa hati (script) au zana ya AI ufikiaji wa mmiliki wake, kwa hiyo Msimamizi wa mfumo hutengeneza funguo kwa watu anaowaamini tu."
 
@@ -12260,8 +12251,8 @@ msgid "Charts and recordings for rehearsal. The team of an event with this song 
 msgstr "Chati na rekodi za sauti kwa ajili ya mazoezi. Timu ya shughuli yenye wimbo huu huziona kwenye ukurasa wa Timu ya huduma."
 
 #. Description of the 'Warning: Turning AI On Starts Flow's Agents at Once'
-#. (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:139
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:139
 msgid "Chats and triggers start at once, and frappe/Flow can change what you can."
 msgstr "Mazungumzo na vianzishi huanza mara moja, na frappe/Flow inaweza kubadilisha kile unachoweza."
 
@@ -12379,9 +12370,9 @@ msgstr "Kagua kwanza sehemu ya <b>Kanisa</b> kwenye rekodi yake ya Mtu. Kwa akau
 msgid "Check the Date"
 msgstr "Kagua tarehe"
 
-#. Label of the check_models (Button) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:61
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:251
+#. Label of the check_models (Button) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:61
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:251
 msgid "Check the Models"
 msgstr "Kagua modeli"
 
@@ -12648,13 +12639,13 @@ msgstr "Machaguo kwa kila mhudhuriaji, kama Mtu mzima na Mtoto, kila moja likiwa
 msgid "Choose 0 or more times a month."
 msgstr "Chagua mara 0 au zaidi kwa mwezi."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:111
 msgid "Choose Another Reviewer"
 msgstr "Chagua mpitiaji mwingine"
 
-#. Label of the warning_turning_on_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_turning_on_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:134
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:134
 msgid "Choose Who Can Use AI Before You Turn It On"
 msgstr "Chagua nani anaweza kutumia AI kabla ya kuiwasha"
 
@@ -12762,7 +12753,7 @@ msgstr "Chagua chumba kwa ajili ya mpangilio {0}."
 msgid "Choose a room or some equipment to book."
 msgstr "Chagua chumba au vifaa vya kuwekea nafasi."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:75
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:75
 msgid "Choose a smart list: a saved Report Builder list of people or a saved Attendance Count."
 msgstr "Chagua orodha mahiri: orodha ya watu iliyohifadhiwa katika Kijenzi cha ripoti (Report Builder) au Idadi ya mahudhurio iliyohifadhiwa."
 
@@ -12881,31 +12872,31 @@ msgstr "Chati ya kodi"
 msgid "ChordPro"
 msgstr "ChordPro"
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
 msgid "Chosen People"
 msgstr "Watu waliochaguliwa"
 
 #. Label of the church (Link) field in DocType 'Cit Bulletin'
-#. Label of the church (Link) field in DocType 'Cit Church Bulletin Sections'
-#. Label of the church (Link) field in DocType 'Cit Church Email'
+#. Label of the church (Link) field in DocType 'Cit Bulletin Sections'
 #. Label of the church (Link) field in DocType 'Cit Communication Consent'
+#. Label of the church (Link) field in DocType 'Cit Email'
 #. Label of the church (Link) field in DocType 'Cit Alms Request'
 #. Label of the church (Link) field in DocType 'Cit Budget'
-#. Label of the church (Link) field in DocType 'Cit Church Giving Wording'
 #. Label of the church (Link) field in DocType 'Cit Collection'
 #. Label of the church (Link) field in DocType 'Cit Expense'
 #. Label of the church (Link) field in DocType 'Cit Fund'
 #. Label of the church (Link) field in DocType 'Cit Fund Transfer'
 #. Label of the church (Link) field in DocType 'Cit Giving Gateway'
 #. Label of the church (Link) field in DocType 'Cit Giving Statement'
+#. Label of the church (Link) field in DocType 'Cit Giving Wording'
 #. Label of the church (Link) field in DocType 'Cit GL Account Mapping'
 #. Label of the church (Link) field in DocType 'Cit Online Donation'
 #. Label of the church (Link) field in DocType 'Cit Pledge'
 #. Label of the church (Link) field in DocType 'Cit Pledge Campaign'
 #. Label of the church (Link) field in DocType 'Cit Vendor'
 #. Label of the church (Link) field in DocType 'Cit Belief'
-#. Label of the church (Link) field in DocType 'Cit Church Check In Printer'
+#. Label of the church (Link) field in DocType 'Cit Check In Printer'
 #. Label of the church (Link) field in DocType 'Cit Counseling Case'
 #. Label of the church (Link) field in DocType 'Cit Event'
 #. Label of the church (Link) field in DocType 'Cit Event Check-In'
@@ -12947,8 +12938,8 @@ msgstr "Watu waliochaguliwa"
 #. Label of the church (Link) field in DocType 'Cit Prayer'
 #. Label of the church (Link) field in DocType 'Cit Prayer Request'
 #. Label of a field in the prayer-request-anonymous Web Form
-#. Label of the church (Link) field in DocType 'Cit Church AI Reviewer'
-#. Label of the church (Link) field in DocType 'Cit Church AI Suggestion'
+#. Label of the church (Link) field in DocType 'Cit AI Reviewer'
+#. Label of the church (Link) field in DocType 'Cit AI Suggestion'
 #. Label of the church (Link) field in DocType 'Cit Form Response'
 #. Label of the church (Link) field in DocType 'Cit Question Set'
 #. Label of a Sidebar Item
@@ -12959,18 +12950,18 @@ msgstr "Watu waliochaguliwa"
 #. Label of the church (Link) field in DocType 'Cit Weekly Metrics'
 #: churchit/ai/writing.py:283 churchit/church_scope.py:256
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:60
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:37
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:59
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:37
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:48
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:59
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:122
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.json:37
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:23
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:45
 #: churchit/cit_finances/doctype/cit_expense/cit_expense.json:42
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:47
 #: churchit/cit_finances/doctype/cit_fund_transfer/cit_fund_transfer.json:52
 #: churchit/cit_finances/doctype/cit_giving_gateway/cit_giving_gateway.json:54
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:55
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:23
 #: churchit/cit_finances/doctype/cit_gl_account_mapping/cit_gl_account_mapping.json:55
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:62
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:36
@@ -12978,7 +12969,7 @@ msgstr "Watu waliochaguliwa"
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:43
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:38
 #: churchit/cit_foundations/report/churches/churches.py:21
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:28
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:28
 #: churchit/cit_ministries/doctype/cit_counseling_case/cit_counseling_case.json:50
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:120
 #: churchit/cit_ministries/doctype/cit_event_check_in/cit_event_check_in.json:67
@@ -13022,8 +13013,8 @@ msgstr "Watu waliochaguliwa"
 #: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:45
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:46
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:58
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:18
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:47
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:18
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:47
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:40
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:65
 #: churchit/cit_setup/sidebar/settings/settings.json:34
@@ -13037,11 +13028,11 @@ msgstr "Watu waliochaguliwa"
 msgid "Church"
 msgstr "Kanisa"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:150
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:150
 msgid "Church AI Settings apply to every church. You can turn AI off, turn the suggestions off and block more DocTypes. Only a System Manager or a Church Manager with no church restriction can turn AI or the suggestions on, remove a DocType from a list or change the reviewers."
 msgstr "Mipangilio ya AI ya kanisa inahusu kila kanisa. Unaweza kuzima AI, kuzima mapendekezo na kuzuia DocType zaidi. Ni Msimamizi wa mfumo au Msimamizi wa kanisa asiye na kizuizi cha kanisa tu anayeweza kuwasha AI au mapendekezo, kuondoa DocType kwenye orodha au kubadilisha wapitiaji."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:153
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:153
 msgid "Church AI Settings apply to every church. You can turn AI off. Only a System Manager or a Church Manager with no church restriction can turn it on."
 msgstr "Mipangilio ya AI ya kanisa inahusu kila kanisa. Unaweza kuzima AI. Ni Msimamizi wa mfumo au Msimamizi wa kanisa asiye na kizuizi cha kanisa tu anayeweza kuiwasha."
 
@@ -13182,12 +13173,11 @@ msgstr "Kichwa cha historia ya kanisa"
 
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_church_image (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:215
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:81
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:84
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:81
 msgid "Church Image"
 msgstr "Picha ya kanisa"
 
@@ -13207,14 +13197,13 @@ msgstr "Utangulizi wa kanisa"
 
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_church_roles (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:191
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:57
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:60
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:57
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_customizations/custom/about_us_settings.json:96
 #: churchit/templates/print_formats/bulletin.html:92
@@ -13230,9 +13219,9 @@ msgstr "Maisha ya kanisa"
 #. Title of an Onboarding Step
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:284
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:224
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:232
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:149
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:60
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:232
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:168
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.json:131
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:194
@@ -13324,8 +13313,8 @@ msgstr "Maisha ya kanisa"
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:230
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:62
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:63
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:287
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:116
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:287
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:116
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:229
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:154
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:182
@@ -13441,7 +13430,7 @@ msgstr "Watumiaji wa Church Office wanaandika Barua pepe za kanisa na vijarida. 
 #: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:137
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:256
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:81
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:121
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:121
 msgid "Church Pastoral Care"
 msgstr "Utunzaji wa kichungaji wa kanisa"
 
@@ -13462,9 +13451,9 @@ msgstr "Watumiaji wa Utunzaji wa kichungaji wa kanisa, Msimamizi wa kanisa na Ms
 
 #. Name of a role
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:302
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:250
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:159
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:72
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:250
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:253
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:319
 #: churchit/cit_people/doctype/cit_authorized_pickup/cit_authorized_pickup.json:106
@@ -13521,9 +13510,9 @@ msgstr "Majukumu ya kanisa"
 
 #. Name of a role
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:294
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:242
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:174
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:67
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:242
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:123
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:328
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:753
@@ -13581,7 +13570,7 @@ msgstr "Majukumu ya kanisa"
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:268
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:72
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:73
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:293
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:293
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:204
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:188
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:178
@@ -13636,13 +13625,12 @@ msgstr "Mtumiaji wa kanisa"
 
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_church_verse (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:209
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:75
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:78
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:75
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:277
 msgid "Church Verse"
 msgstr "Mstari wa kanisa"
@@ -13835,14 +13823,14 @@ msgstr "Churchit inaweka alama kwenye maandishi kama hayo kwa vipengele vyake vy
 msgid "Churchit places the pin only while <b>Look Up Addresses for the Map</b> is on in <b>People Settings</b>. It is on unless your church turns it off. When it is off, place the pin by hand."
 msgstr "Churchit huweka pini pale tu <b>Tafuta anwani kwenye ramani</b> imewashwa katika <b>Mipangilio ya watu</b>. Imewashwa isipokuwa kanisa lako likiizima. Ikiwa imezimwa, weka pini kwa mkono."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:82
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:82
 #, python-brace-format
 msgid "Churchit recommends keeping {0} in Only for Local or Zero Retention Models. Churchit's own AI features can now send these records to a model labelled No training."
 msgstr "Churchit inapendekeza kubakiza {0} katika Kwa modeli za ndani au zisizohifadhi data pekee. Sasa vipengele vya AI vya Churchit yenyewe vinaweza kutuma rekodi hizi kwa modeli yenye alama Haitumiki kufunza."
 
 #. Description of the 'Blocked from Flow Knowledge' (Table MultiSelect) field
-#. in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:193
+#. in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:193
 msgid "Churchit refuses a Flow knowledge source that reads one of these."
 msgstr "Churchit hukataa chanzo cha maarifa cha Flow kinachosoma mojawapo ya hizi."
 
@@ -13851,7 +13839,7 @@ msgstr "Churchit hukataa chanzo cha maarifa cha Flow kinachosoma mojawapo ya hiz
 msgid "Churchit refuses a booking that clashes with another booking of the same room, unless both bookings have Can Share Room ticked. It names the bookings in the way, with their purpose and time. It counts the bookings of other churches but does not name them."
 msgstr ""
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:261
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:261
 msgid "Churchit refuses a new knowledge source, or a change that makes one read, on a DocType in the Blocked from Flow Knowledge list below. A source that is already saved keeps its daily copy: the AI Access panel lists it."
 msgstr "Churchit hukataa chanzo kipya cha maarifa, au badiliko linalokifanya kisome, kwenye DocType iliyo katika orodha ya Imezuiwa kwenye maarifa ya Flow hapa chini. Chanzo ambacho tayari kimehifadhiwa huendelea na nakala yake ya kila siku: paneli ya Ufikiaji wa AI hukiorodhesha."
 
@@ -13916,7 +13904,7 @@ msgstr "Churchit inaanza na aina za shughuli kama Ibada ya Jumapili asubuhi, Kip
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit imezima ufikiaji wa AI (MCP) kwenye tovuti hii"
 
-#: churchit/patches/v2_0/finish_rename_to_cit.py:56
+#: churchit/patches/v2_0/finish_rename_to_cit.py:72
 #: churchit/patches/v2_0/rename_to_cit.py:135
 #: churchit/patches/v2_0/rename_to_cit.py:239
 msgid "Churchit update stopped"
@@ -13940,8 +13928,8 @@ msgid "Churchit's AI features leave this record out, because its church or the p
 msgstr "Vipengele vya AI vya Churchit vinaiacha nje rekodi hii, kwa sababu kanisa lake au mtu inayemhusu aliomba hivyo."
 
 #. Description of the 'Only for Local or Zero Retention Models' (Table
-#. MultiSelect) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:211
+#. MultiSelect) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:211
 msgid "Churchit's AI features send these only to Local or Zero retention models."
 msgstr "Vipengele vya AI vya Churchit hutuma hizi tu kwa modeli zenye alama Ya ndani au Haihifadhi data."
 
@@ -13949,7 +13937,7 @@ msgstr "Vipengele vya AI vya Churchit hutuma hizi tu kwa modeli zenye alama Ya n
 msgid "Churchit's AI writes study helpers for a sermon, never a sermon or a prayer."
 msgstr "AI ya Churchit inaandika visaidizi vya kujifunza mahubiri, kamwe si mahubiri wala maombi."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:189
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:189
 msgid "Churchit's own AI buttons and suggestions send the records that they name, and only to a model whose privacy label allows them: No training, Zero retention or Local, and for a DocType in Only for Local or Zero Retention Models, Zero retention or Local."
 msgstr "Vitufe na mapendekezo ya AI ya Churchit yenyewe hutuma rekodi vinavyozitaja, na tu kwa modeli ambayo alama yake ya faragha inaziruhusu: Haitumiki kufunza, Haihifadhi data au Ya ndani, na kwa DocType iliyo katika Kwa modeli za ndani au zisizohifadhi data pekee, Haihifadhi data au Ya ndani."
 
@@ -13968,9 +13956,29 @@ msgstr "Vipengele vya AI vya Churchit yenyewe. Vinatuma data kwa modeli tu kweny
 msgid "Churchit's own people spreadsheet, one row per person, for Data Import. Download its template from a new Data Import. It keeps no records: each row adds or updates a Person, their Family and their Address."
 msgstr "Lahajedwali la watu la Churchit yenyewe, safu mlalo moja kwa kila mtu, kwa ajili ya Uingizaji wa data (Data Import). Pakua kiolezo chake kutoka kwenye rekodi mpya ya Uingizaji wa data. Halihifadhi rekodi: kila safu mlalo huongeza au kusasisha Mtu, Familia yake na Anwani yake."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:55
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:55
 msgid "Churchit's sample tasks, with made-up data, run one after another on the models of the Writer and Private Work agents. A hosted model bills each task, and a local model can take an hour, so keep the dialog open until the result shows. Each task leaves a chat in your Flow chat list. Start the check?"
 msgstr "Kazi za mfano za Churchit, zenye data ya kubuni, huendeshwa moja baada ya nyingine kwenye modeli za mawakala wa Writer na Private Work. Modeli inayopangishwa hutoza kila kazi, na modeli ya ndani inaweza kuchukua saa moja, kwa hiyo acha kidirisha kikiwa wazi hadi matokeo yaonekane. Kila kazi huacha mazungumzo katika orodha yako ya mazungumzo ya Flow. Anza ukaguzi?"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_blocked_doctype/cit_ai_blocked_doctype.json:27
+msgid "Cit AI Blocked DocType"
+msgstr "DocType iliyozuiwa kwa AI"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:38
+msgid "Cit AI Reviewer"
+msgstr "Mpitiaji wa mapendekezo ya AI"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:270
+msgid "Cit AI Settings"
+msgstr "Mipangilio ya AI ya kanisa"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:104
+msgid "Cit AI Suggestion"
+msgstr "Pendekezo la AI la kanisa"
 
 #. Name of a DocType
 #: churchit/cit_people/doctype/cit_address_type/cit_address_type.json:20
@@ -14048,6 +14056,11 @@ msgid "Cit Bulletin Role"
 msgstr "Jukumu katika kijarida"
 
 #. Name of a DocType
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:151
+msgid "Cit Bulletin Sections"
+msgstr "Vifungu vya kijarida cha kanisa"
+
+#. Name of a DocType
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:205
 msgid "Cit Bulletin Settings"
 msgstr "Mipangilio ya kijarida"
@@ -14073,6 +14086,11 @@ msgid "Cit Case Type"
 msgstr "Aina ya kesi"
 
 #. Name of a DocType
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:84
+msgid "Cit Check In Printer"
+msgstr "Printa ya kuwasili ya kanisa"
+
+#. Name of a DocType
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:216
 msgid "Cit Check-In Settings"
 msgstr "Mipangilio ya kuwasili"
@@ -14089,51 +14107,6 @@ msgstr "Muundo wa kibandiko cha jina"
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:295
 msgid "Cit Church"
 msgstr "Kanisa"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_blocked_doctype/cit_church_ai_blocked_doctype.json:27
-msgid "Cit Church AI Blocked DocType"
-msgstr "DocType iliyozuiwa kwa AI"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:38
-msgid "Cit Church AI Reviewer"
-msgstr "Mpitiaji wa mapendekezo ya AI"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:270
-msgid "Cit Church AI Settings"
-msgstr "Mipangilio ya AI ya kanisa"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:104
-msgid "Cit Church AI Suggestion"
-msgstr "Pendekezo la AI la kanisa"
-
-#. Name of a DocType
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:151
-msgid "Cit Church Bulletin Sections"
-msgstr "Vifungu vya kijarida cha kanisa"
-
-#. Name of a DocType
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:84
-msgid "Cit Church Check In Printer"
-msgstr "Printa ya kuwasili ya kanisa"
-
-#. Name of a DocType
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:208
-msgid "Cit Church Email"
-msgstr "Barua pepe ya kanisa"
-
-#. Name of a DocType
-#: churchit/cit_communications/doctype/cit_church_email_person/cit_church_email_person.json:28
-msgid "Cit Church Email Person"
-msgstr "Mpokeaji wa barua pepe ya kanisa"
-
-#. Name of a DocType
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:54
-msgid "Cit Church Giving Wording"
-msgstr "Maneno ya utoaji ya kanisa"
 
 #. Name of a DocType
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:168
@@ -14211,9 +14184,19 @@ msgid "Cit Donation"
 msgstr "Mchango"
 
 #. Name of a DocType
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:208
+msgid "Cit Email"
+msgstr "Barua pepe ya kanisa"
+
+#. Name of a DocType
 #: churchit/cit_people/doctype/cit_email_address/cit_email_address.json:96
 msgid "Cit Email Address"
 msgstr "Anwani ya barua pepe"
+
+#. Name of a DocType
+#: churchit/cit_communications/doctype/cit_email_person/cit_email_person.json:28
+msgid "Cit Email Person"
+msgstr "Mpokeaji wa barua pepe ya kanisa"
 
 #. Name of a DocType
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:20
@@ -14400,6 +14383,11 @@ msgstr "Taarifa ya michango"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:80
 msgid "Cit Giving Statement Line"
 msgstr "Kipengee cha taarifa ya michango"
+
+#. Name of a DocType
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:54
+msgid "Cit Giving Wording"
+msgstr "Maneno ya utoaji ya kanisa"
 
 #. Name of a DocType
 #: churchit/cit_people/doctype/cit_group/cit_group.json:251
@@ -15278,8 +15266,8 @@ msgid "Connected apps"
 msgstr "Programu zilizounganishwa"
 
 #. Description of the 'Warning: Turning AI Off Does Not Sign Out Connected
-#. Apps' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:151
+#. Apps' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:151
 msgid "Connected apps keep their tokens, and API keys keep working."
 msgstr "Programu zilizounganishwa hubaki na tokeni zao, na funguo za API huendelea kufanya kazi."
 
@@ -15361,15 +15349,14 @@ msgstr "Maelezo ya mawasiliano"
 #. Label of the show_contact_information (Check) field in DocType 'Cit
 #. Bulletin'
 #. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_contact_information (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:179
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:45
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:48
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:45
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:63
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:135
 msgid "Contact Information"
@@ -15980,11 +15967,10 @@ msgstr "Siku za nyuma"
 msgid "Days Before the Visit"
 msgstr "Siku kabla ya ziara"
 
+#. Label of the celebration_days (Int) field in DocType 'Cit Bulletin Sections'
 #. Label of the celebration_days (Int) field in DocType 'Cit Bulletin Settings'
-#. Label of the celebration_days (Int) field in DocType 'Cit Church Bulletin
-#. Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:143
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:181
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:143
 msgid "Days From Event Date"
 msgstr "Siku kuanzia tarehe ya shughuli"
 
@@ -16540,13 +16526,12 @@ msgstr ""
 "\n"
 "Mtumiaji asiye na wasifu wa majukumu hawezi kufungua dawati. Msimamizi wa mfumo anaweza kuunda watumiaji."
 
-#. Label of the document_type (Link) field in DocType 'Cit Church AI Blocked
-#. DocType'
-#: churchit/cit_setup/doctype/cit_church_ai_blocked_doctype/cit_church_ai_blocked_doctype.json:16
+#. Label of the document_type (Link) field in DocType 'Cit AI Blocked DocType'
+#: churchit/cit_setup/doctype/cit_ai_blocked_doctype/cit_ai_blocked_doctype.json:16
 msgid "DocType"
 msgstr "DocType"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:140
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:140
 #, python-brace-format
 msgid "DocTypes added to the list: {0}."
 msgstr "DocType zilizoongezwa kwenye orodha: {0}."
@@ -16630,10 +16615,10 @@ msgstr "Pakua msimbo wa QR"
 msgid "Downloading"
 msgstr "Inapakuliwa"
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 #. Label of the draft (JSON) field in DocType 'Cit Connection Card Photo'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:91
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:105
 #: churchit/public/js/ai_people.js:93 churchit/public/js/ai_people.js:113
@@ -16965,9 +16950,9 @@ msgstr "Kwingineko"
 msgid "Em"
 msgstr "Em"
 
-#. Option for the 'Send As' (Select) field in DocType 'Cit Church Email'
 #. Option for the 'Channel' (Select) field in DocType 'Cit Communication
 #. Consent'
+#. Option for the 'Send As' (Select) field in DocType 'Cit Email'
 #. Label of the email (Data) field in DocType 'Cit Giving Import'
 #. Label of the email (Data) field in DocType 'Cit Giving Statement'
 #. Label of the email (Data) field in DocType 'Cit Online Donation'
@@ -16987,8 +16972,8 @@ msgstr "Em"
 #. Question'
 #. Label of a Sidebar Item
 #. Label of a field in the form Web Form
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:42
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:62
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:42
 #: churchit/cit_finances/doctype/cit_giving_import/cit_giving_import.json:81
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:104
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement_list.js:146
@@ -17690,17 +17675,14 @@ msgid "Every {0} years"
 msgstr "Kila baada ya miaka {0}"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
-#. Settings'
+#. Sections'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
-#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Church
-#. Bulletin Sections'
-#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Church
-#. Option for the 'Household Members' (Select) field in DocType 'Cit Church
-#. Email'
+#. Settings'
+#. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
 #. Option for the 'Checks Apply To' (Select) field in DocType 'Cit Group'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:130
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:163
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:130
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:157
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:157
 #: churchit/cit_people/doctype/cit_group/cit_group.json:179
 msgid "Everyone"
 msgstr "Kila mtu"
@@ -17731,13 +17713,13 @@ msgstr "Kila mtu amewasili. Hutahitaji msimbo tena leo."
 msgid "Everyone sees the records of their own church, and nothing of the others. Someone at a branch sees that branch's events, prayer requests and giving. The main church's records stay out of their way, and theirs stay out of the main church's."
 msgstr "Kila mtu anaona rekodi za kanisa lake mwenyewe, na hakuna chochote cha makanisa mengine. Mtu wa kanisa tawi anaona shughuli, mahitaji ya maombi na utoaji wa kanisa tawi hilo. Rekodi za kanisa mama hazimwingilii, na zake haziingilii kanisa mama."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:258
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:258
 msgid "Everyone who chats with an agent that has the knowledge base can read the copied text, whatever their own permissions. A chat and an AI app work with the person's own permissions, but a knowledge base does not. So set Roles on each agent that has a knowledge base. An agent with no Roles is open to every Flow User, and System Managers can use every agent. A sub-agent works for everyone who can use the agent that has it, so set Roles on that agent too."
 msgstr "Kila mtu anayezungumza na wakala mwenye hifadhi ya maarifa anaweza kusoma maandishi yaliyonakiliwa, bila kujali ruhusa zake mwenyewe. Mazungumzo na programu ya AI hufanya kazi kwa ruhusa za mtu mwenyewe, lakini hifadhi ya maarifa haifanyi hivyo. Kwa hiyo weka Roles kwenye kila wakala mwenye hifadhi ya maarifa. Wakala asiye na Roles yuko wazi kwa kila Flow User, na Wasimamizi wa mfumo wanaweza kutumia kila wakala. Wakala msaidizi hufanya kazi kwa kila mtu anayeweza kutumia wakala aliye naye, kwa hiyo weka Roles kwenye wakala huyo pia."
 
 #. Description of the 'Warning: Flow Knowledge Copies Records Without Checking
-#. Permissions' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:176
+#. Permissions' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:176
 msgid "Everyone who uses an agent can read what its knowledge copied."
 msgstr "Kila mtu anayetumia wakala anaweza kusoma kile ambacho maarifa yake yalinakili."
 
@@ -17968,7 +17950,7 @@ msgstr "F#m"
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:73
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:48
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:85
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:111
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:92
 msgid "Failed"
 msgstr "Imeshindwa"
@@ -18196,8 +18178,8 @@ msgstr "Hujazwa kutoka kwenye muda wa uhalali wa aina ya ukaguzi ikiachwa wazi."
 msgid "Filled on the primary row only, so a Notification goes to one address."
 msgstr "Hujazwa kwenye safu mlalo kuu pekee, ili Arifa iende kwa anwani moja."
 
-#. Description of the 'Template' (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:166
+#. Description of the 'Template' (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:166
 msgid "Fills in the Subject and Message. You can change them after. Only templates that use the person placeholders are listed. A System Manager adds templates."
 msgstr "Hujaza Mada na Ujumbe. Unaweza kuvibadilisha baadaye. Ni violezo vinavyotumia vishika nafasi vya mtu tu vinavyoorodheshwa. Msimamizi wa mfumo huongeza violezo."
 
@@ -18386,10 +18368,10 @@ msgstr "Wageni wa mara ya kwanza"
 msgid "Fixed Fee"
 msgstr "Ada isiyobadilika"
 
-#. Label of the suggested_flags (Small Text) field in DocType 'Cit Church AI
+#. Label of the suggested_flags (Small Text) field in DocType 'Cit AI
 #. Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:88
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:85
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:85
 msgid "Flags"
 msgstr "Alama"
 
@@ -18397,15 +18379,15 @@ msgstr "Alama"
 msgid "Flow"
 msgstr "Flow"
 
-#. Label of the knowledge_section (Section Break) field in DocType 'Cit Church
-#. AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:190
+#. Label of the knowledge_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:190
 msgid "Flow Knowledge"
 msgstr "Maarifa ya Flow"
 
-#. Label of the warning_knowledge_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_knowledge_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:184
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:184
 msgid "Flow Knowledge Copies Records Without Checking Permissions"
 msgstr "Maarifa ya Flow hunakili rekodi bila kukagua ruhusa"
 
@@ -18720,7 +18702,7 @@ msgstr "Mawakala wa AI wa Frappe wanakuja na toleo la baadaye la Frappe."
 msgid "Frappe's AI agents in the desk. A chat works with the person's own permissions. While AI is off, Flow refuses new chats, new messages except Administrator's, triggers and new knowledge sources. It still shows its chat button to Flow Users, and then says that no agent is enabled."
 msgstr "Mawakala wa AI wa Frappe kwenye dawati. Mazungumzo hufanya kazi kwa ruhusa za mtu mwenyewe. Wakati AI imezimwa, Flow inakataa mazungumzo mapya, jumbe mpya isipokuwa za Administrator, vianzishi na vyanzo vipya vya maarifa. Bado inaonyesha kitufe chake cha mazungumzo kwa Flow Users, kisha inasema kwamba hakuna wakala aliyewezeshwa."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:214
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:214
 msgid "Frappe's general assistant agent, frappe/Flow, can add, change and delete every record that the person can. To stop that, clear Enabled on it in the Flow Agent list right after you turn AI on. While AI is off, a System Manager cannot open an agent."
 msgstr "Wakala wa msaidizi wa jumla wa Frappe, frappe/Flow, anaweza kuongeza, kubadilisha na kufuta kila rekodi ambayo mtu anaweza. Ili kuzuia hilo, ondoa uteuzi wa Enabled kwake katika orodha ya Flow Agent mara tu baada ya kuwasha AI. Wakati AI imezimwa, Msimamizi wa mfumo hawezi kufungua wakala."
 
@@ -19444,8 +19426,8 @@ msgstr "Mwaka wa kuhitimu"
 msgid "Greetings in the name of our Lord Jesus Christ."
 msgstr "Salamu katika jina la Bwana wetu Yesu Kristo."
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#. Label of the group (Link) field in DocType 'Cit Church Email'
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#. Label of the group (Link) field in DocType 'Cit Email'
 #. Label of the group (Link) field in DocType 'Cit Event'
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Sign-Up Discount'
 #. Label of the group (Link) field in DocType 'Cit Ministry'
@@ -19455,8 +19437,8 @@ msgstr "Salamu katika jina la Bwana wetu Yesu Kristo."
 #. Label of the group (Link) field in DocType 'Cit Group Join Request'
 #. Label of the group (Link) field in DocType 'Cit Person Group'
 #. Label of the group (Link) field in DocType 'Cit Bible Memory Item'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:119
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:119
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:160
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:25
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:94
@@ -19566,7 +19548,7 @@ msgstr "Kikundi kinahitajika."
 msgid "Group not found."
 msgstr "Kikundi hakikupatikana."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:104
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:104
 #, python-brace-format
 msgid "Group {0} belongs to another church."
 msgstr "Kikundi {0} ni cha kanisa jingine."
@@ -19624,7 +19606,7 @@ msgstr "Mgeni"
 msgid "Guest: a visitor added at the station. Volunteer: someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
 msgstr "Mgeni: mgeni aliyeongezwa kwenye kituo. Mtu wa kujitolea: mtu anayehudumu kwenye Shughuli. Mtu wa kujitolea hapati msimbo wa kumchukua mtoto na haanzishi kadi ya ufuatiliaji."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:195
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:195
 msgid "Guests and members write prayer requests, connection cards, forms and emails. This text can hold instructions meant for the AI. Keep the AI app's setting that asks you before every change turned on, and read each change before you approve it."
 msgstr "Wageni na washirika huandika mahitaji ya maombi, kadi za mawasiliano, fomu na barua pepe. Maandishi haya yanaweza kuwa na maelekezo yaliyokusudiwa kwa AI. Acha mpangilio wa programu ya AI unaokuuliza kabla ya kila badiliko ukiwa umewashwa, na usome kila badiliko kabla ya kuliidhinisha."
 
@@ -19891,9 +19873,8 @@ msgstr "Anwani ya nyumbani"
 msgid "Home and mailing address"
 msgstr "Anwani ya nyumbani na ya posta"
 
-#. Label of the warning_data_html (HTML) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:110
+#. Label of the warning_data_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:110
 msgid "Hosted AI Sends What It Reads to Another Company"
 msgstr "AI inayopangishwa hutuma kile inachosoma kwa kampuni nyingine"
 
@@ -19924,11 +19905,11 @@ msgstr "Anwani za kaya"
 msgid "Household ID"
 msgstr "ID ya kaya"
 
-#. Label of the household_roles (Select) field in DocType 'Cit Church Email'
+#. Label of the household_roles (Select) field in DocType 'Cit Email'
 #. Label of the household_members (Table) field in DocType 'Cit Connection
 #. Card'
 #. Label of a field in the connection-card Web Form
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:156
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:156
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:144
 #: churchit/cit_people/web_form/connection_card/connection_card.json:95
 msgid "Household Members"
@@ -20037,8 +20018,8 @@ msgstr "Idadi ya siku baada ya tarehe ya shughuli ambamo shughuli hutafutwa ili 
 msgid "How many minutes before an Event starts the self check-in kiosk and pre check-in codes accept it. They stop when the Event ends."
 msgstr "Dakika ngapi kabla Shughuli haijaanza skrini ya kujihudumia na misimbo ya kuthibitisha kuwasili mapema zinaanza kukubali kuwasili. Zinaacha Shughuli inapoisha."
 
-#. Description of the 'Number Sent' (Int) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:92
+#. Description of the 'Number Sent' (Int) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:92
 msgid "How many people it was sent to."
 msgstr "Idadi ya watu waliotumiwa ujumbe huu."
 
@@ -20120,8 +20101,8 @@ msgstr "Tenzi"
 msgid "I Am"
 msgstr "Mimi ni"
 
-#. Label of the acknowledged (Check) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:69
+#. Label of the acknowledged (Check) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:69
 msgid "I Understand What an AI App Can See, Change and Send"
 msgstr "Ninaelewa kile ambacho programu ya AI inaweza kuona, kubadilisha na kutuma"
 
@@ -20548,15 +20529,15 @@ msgid "Include Branch Churches"
 msgstr "Jumuisha makanisa tawi"
 
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
+#. Bulletin Sections'
 #. Bulletin Settings'
-#. Church Bulletin Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:123
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:150
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:123
 msgid "Include Sensitive Missionaries"
 msgstr "Jumuisha wamisionari nyeti"
 
-#. Label of the include_household (Check) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:149
+#. Label of the include_household (Check) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:149
 msgid "Include Their Households"
 msgstr "Jumuisha kaya zao"
 
@@ -20981,11 +20962,10 @@ msgstr "Aina za vikundi, kama Kikundi kidogo, Darasa au Kikundi cha kusaidiana. 
 msgid "Label"
 msgstr "Jina la kuonyesha"
 
+#. Label of the label_height (Float) field in DocType 'Cit Check In Printer'
 #. Label of the label_height (Float) field in DocType 'Cit Check-In Settings'
-#. Label of the label_height (Float) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:70
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:92
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:70
 msgid "Label Height (in)"
 msgstr "Urefu wa kibandiko (in)"
 
@@ -20997,11 +20977,10 @@ msgstr "Alama imewekwa na"
 msgid "Label Set On"
 msgstr "Alama imewekwa tarehe"
 
+#. Label of the label_width (Float) field in DocType 'Cit Check In Printer'
 #. Label of the label_width (Float) field in DocType 'Cit Check-In Settings'
-#. Label of the label_width (Float) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:65
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:84
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:65
 msgid "Label Width (in)"
 msgstr "Upana wa kibandiko (in)"
 
@@ -21268,9 +21247,9 @@ msgstr "Acha wazi ili kuanza kwa yoyote. Chaguo la Kwenye orodha mahiri linahita
 msgid "Leave blank to use the budget covering today"
 msgstr "Acha wazi ili kutumia bajeti inayohusu siku ya leo"
 
-#. Description of the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:34
+#. Description of the 'Name Tag Printing' (Select) field in DocType 'Cit Check
+#. In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:34
 msgid "Leave blank to use the method set above."
 msgstr "Acha wazi ili kutumia njia iliyowekwa juu."
 
@@ -21280,8 +21259,8 @@ msgstr "Acha wazi ili kutumia njia iliyowekwa juu."
 msgid "Leave empty to repeat with no end."
 msgstr "Acha wazi ili kurudia bila mwisho."
 
-#. Description of the 'Send At' (Datetime) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:77
+#. Description of the 'Send At' (Datetime) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:77
 msgid "Leave empty to send it when you click Send, or pick a time to send it then."
 msgstr "Acha wazi ili utume unapobofya Tuma, au chagua wakati wa kuutuma."
 
@@ -21299,8 +21278,8 @@ msgstr "Acha wazi ili kutumia sarafu ya tovuti."
 msgid "Leave group"
 msgstr "Ondoka kwenye kikundi"
 
-#. Description of the 'Church' (Link) field in DocType 'Cit Church AI Reviewer'
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:14
+#. Description of the 'Church' (Link) field in DocType 'Cit AI Reviewer'
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:14
 msgid "Leave it empty on a site with one church."
 msgstr "Iache wazi kwenye tovuti yenye kanisa moja."
 
@@ -21361,12 +21340,12 @@ msgstr "Leja"
 msgid "Left"
 msgstr "Kushoto"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:177
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:177
 #, python-brace-format
 msgid "Left out because emails to them came back: {0}."
 msgstr "Wameachwa kwa sababu barua pepe zilizotumwa kwao zilirudi: {0}."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:143
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:143
 #, python-brace-format
 msgid "Left out because they did not agree to get {0} by text: {1}."
 msgstr "Wameachwa kwa sababu hawakukubali kupokea {0} kwa ujumbe mfupi: {1}."
@@ -21376,12 +21355,12 @@ msgstr "Wameachwa kwa sababu hawakukubali kupokea {0} kwa ujumbe mfupi: {1}."
 msgid "Left out because they do not allow email: {0}."
 msgstr "Wameachwa nje kwa sababu hawaruhusu barua pepe: {0}."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:164
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:164
 #, python-brace-format
 msgid "Left out because they do not allow {0} by email: {1}."
 msgstr "Wameachwa kwa sababu hawaruhusu {0} kwa barua pepe: {1}."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:171
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:171
 #, python-brace-format
 msgid "Left out because they stopped all emails from the church: {0}."
 msgstr "Wameachwa kwa sababu walisimamisha barua pepe zote kutoka kanisani: {0}."
@@ -22509,10 +22488,10 @@ msgid "Merging…"
 msgstr "Inaunganisha…"
 
 #. Label of the section_break_message (Section Break) field in DocType 'Cit
-#. Church Email'
-#. Label of the message (Text Editor) field in DocType 'Cit Church Email'
+#. Email'
+#. Label of the message (Text Editor) field in DocType 'Cit Email'
 #. Label of the message (Small Text) field in DocType 'Cit Group Join Request'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:162
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:162
 #: churchit/cit_communications/sending.py:292
 #: churchit/cit_people/doctype/cit_follow_up_action/cit_follow_up_action.py:57
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:91
@@ -22585,9 +22564,8 @@ msgstr "Darasa la chini"
 
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_ministries (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #. Title of an Onboarding Step
 #. Name of a report
 #. Title of a Sidebar
@@ -22596,8 +22574,8 @@ msgstr "Darasa la chini"
 #. Label of a number card in the Ministries Workspace
 #. Label of the enable_ministries (Check) field in DocType 'Cit Features'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:203
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:69
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:72
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:69
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_ministries/onboarding_step/ministry/ministry.json:20
 #: churchit/cit_ministries/report/ministries/ministries.json:20
@@ -22798,12 +22776,11 @@ msgstr "Hali za wamisionari"
 #. Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_missionary (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:147
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:87
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:94
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:87
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/templates/print_formats/bulletin.html:204
 #: churchit/www/bulletins.html:33
@@ -22867,9 +22844,9 @@ msgstr "Namba ya simu ya mkononi"
 msgid "Mode"
 msgstr "Mtindo"
 
-#. Label of the model_check_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:246
+#. Label of the model_check_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:246
 msgid "Model Check"
 msgstr "Ukaguzi wa modeli"
 
@@ -23113,12 +23090,12 @@ msgstr "Kiambishi tamati cha jina"
 msgid "Name Tag Format"
 msgstr "Muundo wa kibandiko cha jina"
 
+#. Label of the name_tag_printing (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Label of the name_tag_printing (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Label of the name_tag_printing (Select) field in DocType 'Cit Church Check
-#. In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:38
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:46
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:38
 msgid "Name Tag Printing"
 msgstr "Uchapishaji wa vibandiko vya majina"
 
@@ -23216,12 +23193,12 @@ msgstr "Salio hasi la mfuko"
 msgid "Net"
 msgstr "Salio halisi"
 
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "Network Printer"
 msgstr "Printa ya mtandao"
 
@@ -23490,9 +23467,9 @@ msgstr "Hakuna picha iliyotolewa"
 msgid "No Statements Made"
 msgstr "Hakuna taarifa zilizotengenezwa"
 
-#. Label of the warning_no_switch_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_no_switch_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:171
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:171
 msgid "No Switch Stops Every Use of AI"
 msgstr "Hakuna swichi inayozuia kila matumizi ya AI"
 
@@ -23594,7 +23571,7 @@ msgstr "Hakuna sehemu zinazoweza kuonyeshwa zilizopatikana kwa {0}."
 msgid "No email address for {0}"
 msgstr "Hakuna anwani ya barua pepe ya {0}"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:182
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:182
 #: churchit/public/js/people_actions.js:115
 #, python-brace-format
 msgid "No email address for {0}."
@@ -23685,11 +23662,11 @@ msgstr "Hakuna mtu aliyepatikana kwa kadi hii."
 msgid "No one found."
 msgstr "Hakuna mtu aliyepatikana."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:119
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:119
 msgid "No one gets this email. Check Send To and Purpose."
 msgstr "Hakuna atakayepokea barua pepe hii. Kagua Tuma kwa na Madhumuni."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:116
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:116
 msgid "No one gets this text. Check Send To and Purpose: texts go only to people who agreed to get them."
 msgstr "Hakuna atakayepokea ujumbe huu mfupi. Kagua Tuma kwa na Madhumuni: jumbe fupi huenda tu kwa watu waliokubali kuzipokea."
 
@@ -23766,7 +23743,7 @@ msgstr "Bado hakuna watu."
 msgid "No phone number on file"
 msgstr "Hakuna namba ya simu iliyohifadhiwa"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:149
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:149
 #, python-brace-format
 msgid "No phone number that gets texts for {0}."
 msgstr "Hakuna namba ya simu inayopokea jumbe fupi kwa {0}."
@@ -24237,8 +24214,8 @@ msgstr "Novemba"
 msgid "Now"
 msgstr "Sasa"
 
-#. Label of the recipients (Int) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:96
+#. Label of the recipients (Int) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:96
 msgid "Number Sent"
 msgstr "Idadi iliyotumwa"
 
@@ -24269,9 +24246,9 @@ msgstr "Imezimwa"
 msgid "Off by default. Emails each giver a receipt. Needs an outgoing Email Account."
 msgstr "Imezimwa kwa chaguo-msingi. Humtumia kila mtoaji risiti kwa barua pepe. Inahitaji Akaunti ya barua pepe ya kutuma."
 
-#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit Church
-#. AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:58
+#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:58
 msgid "Off: MCP stays closed. API keys and connected apps still reach the REST API."
 msgstr "Imezimwa: MCP hubaki imefungwa. Funguo za API na programu zilizounganishwa bado zinafikia REST API."
 
@@ -24425,7 +24402,7 @@ msgstr "Kwenye ukurasa wa Kuhudumu, <b>Onyesha ratiba</b> hufungua utaratibu wa 
 msgid "On the Support tab, record the <b>Support Amount</b>, the <b>Support Frequency</b>, the <b>Support Start Date</b> and the <b>Support End Date</b>. The end date cannot be before the start date. After the Support End Date, the bulletin no longer picks the missionary as the Missionary of the Week. The website still shows them until you set the status to Inactive."
 msgstr "Kwenye kichupo cha Udhamini, rekodi <b>Kiasi cha udhamini</b>, <b>Marudio ya udhamini</b>, <b>Tarehe ya kuanza udhamini</b> na <b>Tarehe ya kuisha udhamini</b>. Tarehe ya kuisha haiwezi kuwa kabla ya tarehe ya kuanza. Baada ya Tarehe ya kuisha udhamini, kijarida hakimchagui tena mmisionari kama Mmisionari wa wiki. Tovuti bado huwaonyesha hadi uweke hali kuwa Si amilifu."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:211
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:211
 msgid "On this site, turning AI on starts Flow, Frappe's AI agents, at once. People with the Flow User role, and System Managers, can chat with AI agents in the desk. A chat works with the person's own permissions and sends what it reads to the AI model that a System Manager added in Flow. Each Flow trigger that is on can start chats, and those chats approve their own changes."
 msgstr "Kwenye tovuti hii, kuwasha AI huanzisha Flow, mawakala wa AI wa Frappe, mara moja. Watu wenye jukumu la Flow User, na Wasimamizi wa mfumo, wanaweza kuzungumza na mawakala wa AI kwenye dawati. Mazungumzo hufanya kazi kwa ruhusa za mtu mwenyewe na hutuma kile yanachosoma kwa modeli ya AI ambayo Msimamizi wa mfumo aliongeza katika Flow. Kila kianzishi cha Flow kilichowashwa kinaweza kuanzisha mazungumzo, na mazungumzo hayo huidhinisha mabadiliko yake yenyewe."
 
@@ -24450,16 +24427,16 @@ msgid "One browser that allowed notifications from the member app. A member sees
 msgstr "Kivinjari kimoja kilichoruhusu arifa kutoka programu ya washirika. Mshirika huona vyake tu; kivinjari ambacho huduma ya arifa ibukizi haikitambui tena hufutwa."
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:5
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:5
 msgid "One church's bulletin sections, used instead of the settings above."
 msgstr "Vifungu vya kijarida vya kanisa moja, vinavyotumika badala ya mipangilio iliyo juu."
 
 #. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:5
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:5
 msgid "One church's name tag printer, standing in for the settings above."
 msgstr "Printa ya vibandiko vya majina ya kanisa moja, badala ya mipangilio iliyo juu."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:187
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:187
 #, python-brace-format
 msgid "One copy to a shared email address also reaches {0}."
 msgstr "Nakala moja kwa anwani ya barua pepe inayoshirikiwa inamfikia pia {0}."
@@ -24492,7 +24469,7 @@ msgid "One of the workflow's steps. Leave blank for every step."
 msgstr "Mojawapo ya hatua za mtiririko. Acha tupu kwa kila hatua."
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_church_email_person/cit_church_email_person.json:4
+#: churchit/cit_communications/doctype/cit_email_person/cit_email_person.json:4
 msgid "One person a Church Email is sent to, when it is sent to Chosen People."
 msgstr "Mtu mmoja anayetumiwa Barua pepe ya kanisa, inapotumwa kwa Watu waliochaguliwa."
 
@@ -24536,7 +24513,7 @@ msgstr "Safu mlalo moja kwa kila mchango. Acha Mtu wazi kwa fedha taslimu bila j
 msgid "One run of a follow-up workflow action on a card. A run is kept so that the action never runs twice for the same event."
 msgstr "Utekelezaji mmoja wa kitendo cha mtiririko wa ufuatiliaji kwenye kadi. Utekelezaji huhifadhiwa ili kitendo kisitekelezwe mara mbili kwa tukio lilelile."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:155
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:155
 #, python-brace-format
 msgid "One text to a shared phone number also reaches {0}."
 msgstr "Ujumbe mfupi mmoja kwa namba ya simu inayoshirikiwa unamfikia pia {0}."
@@ -24658,7 +24635,7 @@ msgstr "Msimamizi wa kanisa, Msimamizi wa mfumo au mtu mwenye jukumu la <b>Churc
 msgid "Only a Church Manager, a System Manager or a person with the Church AI User role can connect an AI app."
 msgstr "Ni Msimamizi wa kanisa, Msimamizi wa mfumo au mtu mwenye jukumu la Church AI User pekee anayeweza kuunganisha programu ya AI."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:203
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:203
 msgid "Only a Church Manager, a System Manager or a person with the Church AI User role can connect an AI app. A System Manager gives that role on the person's User record. Give it only to people you trust to send what they can read to an AI company."
 msgstr "Ni Msimamizi wa kanisa, Msimamizi wa mfumo au mtu mwenye jukumu la Church AI User tu anayeweza kuunganisha programu ya AI. Msimamizi wa mfumo hutoa jukumu hilo kwenye rekodi ya Mtumiaji ya mtu huyo. Wape jukumu hilo watu tu unaowaamini kutuma kwa kampuni ya AI kile wanachoweza kusoma."
 
@@ -24692,19 +24669,19 @@ msgstr "Msimamizi wa mfumo pekee ndiye anayeweza kuunda au kufuta data ya mfano.
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "Ni Msimamizi wa mfumo tu anayeweza kutengeneza au kufuta data ya mfano. Bofya <b>Futa data zote</b> kwenye ukurasa huo huo ili kuiondoa. Rekodi mpya inayofuata ya kila aina huanza tena kwa namba 1, kama PRSN-0001. Ondoa data ya mfano kabla kanisa lako halijaanza kutumia tovuti."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:98
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:98
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Ni Msimamizi wa mfumo au Msimamizi wa kanisa wa kila kanisa tu anayeweza kubadilisha mapendekezo kwenye maombi mapya au wapitiaji wake."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:53
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:53
 msgid "Only a System Manager or a Church Manager of every church can remove a DocType from Blocked from Flow Knowledge."
 msgstr "Ni Msimamizi wa mfumo au Msimamizi wa kanisa wa kila kanisa tu anayeweza kuondoa DocType kwenye Imezuiwa kwenye maarifa ya Flow."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:75
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:75
 msgid "Only a System Manager or a Church Manager of every church can remove a DocType from Only for Local or Zero Retention Models."
 msgstr "Ni Msimamizi wa mfumo au Msimamizi wa kanisa wa kila kanisa tu anayeweza kuondoa DocType kwenye Kwa modeli za ndani au zisizohifadhi data pekee."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:48
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:48
 msgid "Only a System Manager or a Church Manager of every church can turn AI on."
 msgstr "Ni Msimamizi wa mfumo au Msimamizi wa kanisa wa kila kanisa tu anayeweza kuwasha AI."
 
@@ -24773,8 +24750,8 @@ msgid "Only an approver of this room can remove its blocked time."
 msgstr "Ni mwidhinishaji wa chumba hiki tu anayeweza kuondoa muda wake uliozuiwa."
 
 #. Label of the private_model_doctypes (Table MultiSelect) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:214
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:214
 msgid "Only for Local or Zero Retention Models"
 msgstr "Kwa modeli za ndani au zisizohifadhi data pekee"
 
@@ -25015,7 +24992,7 @@ msgstr "Nakala rudufu zinazowezekana zilizo wazi"
 msgid "Open Progress"
 msgstr "Fungua maendeleo"
 
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.js:7
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.js:7
 msgid "Open Request"
 msgstr "Fungua ombi"
 
@@ -25208,12 +25185,11 @@ msgstr "Au sasisha mtandaoni:"
 
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_order_of_worship (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:185
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:51
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:54
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:51
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/templates/print_formats/bulletin.html:150
 #: churchit/www/bulletins.html:33
@@ -25269,12 +25245,11 @@ msgstr "Jina la mtu mwingine"
 msgid "Other Phone Number"
 msgstr "Namba nyingine ya simu"
 
-#. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Church
-#. Giving Wording'
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:45
+#. Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:93
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:45
 #: churchit/www/give.html:9
 msgid "Other Ways to Give"
 msgstr "Njia nyingine za kutoa"
@@ -25466,7 +25441,7 @@ msgstr "Wewe ni sehemu ya kanisa lakini bado huna akaunti? Omba {0}ofisi ya kani
 msgid "Passages you are memorizing"
 msgstr "Vifungu unavyokariri"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:111
 msgid "Passed"
 msgstr "Imefaulu"
 
@@ -25688,7 +25663,7 @@ msgstr "Majibu ya zamu yanayosubiriwa"
 msgid "Pennies"
 msgstr "Sarafu za senti 1"
 
-#. Label of the people (Table MultiSelect) field in DocType 'Cit Church Email'
+#. Label of the people (Table MultiSelect) field in DocType 'Cit Email'
 #. Group in Cit Event's connections
 #. Label of the people (Table) field in DocType 'Cit Ministry Team Position'
 #. Label of the people (Table) field in DocType 'Cit Missionary'
@@ -25699,7 +25674,7 @@ msgstr "Sarafu za senti 1"
 #. Name of a Workspace
 #. Label of the enable_people (Check) field in DocType 'Cit Features'
 #. Title of an Onboarding Step
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:136
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:136
 #: churchit/cit_foundations/report/churches/churches.py:25
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:676
 #: churchit/cit_ministries/doctype/cit_ministry_team_position/cit_ministry_team_position.json:95
@@ -25888,8 +25863,8 @@ msgstr "Majaribio bila kosa"
 msgid "Permanently Delete All Data?"
 msgstr "Ufute data zote kabisa?"
 
-#. Label of the person (Link) field in DocType 'Cit Church Email Person'
 #. Label of the person (Link) field in DocType 'Cit Communication Consent'
+#. Label of the person (Link) field in DocType 'Cit Email Person'
 #. Label of the person (Link) field in DocType 'Cit Donation'
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
@@ -25923,9 +25898,9 @@ msgstr "Ufute data zote kabisa?"
 #. Label of the person (Link) field in DocType 'Cit Visitation Log'
 #. Label of the person (Link) field in DocType 'Cit Prayer'
 #. Label of the person (Link) field in DocType 'Cit Form Response'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:252
-#: churchit/cit_communications/doctype/cit_church_email_person/cit_church_email_person.json:17
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:27
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:252
+#: churchit/cit_communications/doctype/cit_email_person/cit_email_person.json:17
 #: churchit/cit_finances/doctype/cit_donation/cit_donation.json:56
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:110
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:43
@@ -26312,14 +26287,13 @@ msgstr "Limebandikwa juu"
 msgid "Place"
 msgstr "Mahali"
 
-#. Description of the 'Text' (Small Text) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:194
+#. Description of the 'Text' (Small Text) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:194
 msgid "Placeholders such as {{ first_name }} are filled in for each person. Up to 160 characters is one text."
 msgstr "Vishika nafasi kama {{ first_name }} hujazwa kwa kila mtu. Hadi herufi 160 ni ujumbe mfupi mmoja."
 
-#. Description of the 'Message' (Text Editor) field in DocType 'Cit Church
-#. Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:184
+#. Description of the 'Message' (Text Editor) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:184
 msgid "Placeholders such as {{ first_name }} are filled in for each person: first_name, last_name, display_name and full_name."
 msgstr "Vishika nafasi kama {{ first_name }} hujazwa kwa kila mtu: first_name, last_name, display_name na full_name."
 
@@ -26571,9 +26545,8 @@ msgstr "Huenda kuna nakala rudufu. Kuhifadhi kadi kunaunganisha au kuongeza watu
 msgid "Possible risk of harm"
 msgstr "Huenda kuna hatari ya madhara"
 
-#. Description of the 'Flags' (Small Text) field in DocType 'Cit Church AI
-#. Suggestion'
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:82
+#. Description of the 'Flags' (Small Text) field in DocType 'Cit AI Suggestion'
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:82
 msgid "Possible risk of harm assigns this suggestion to Pastoral Care. AI can miss a risk, so read every request."
 msgstr "Alama ya Huenda kuna hatari ya madhara huwakabidhi watu wa Utunzaji wa kichungaji pendekezo hili. AI inaweza kukosa kuona hatari, kwa hiyo soma kila hitaji."
 
@@ -26668,14 +26641,13 @@ msgstr "Hitaji la maombi (bila jina)"
 #. Label of the prayer_requests (Table) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_prayer_requests (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:165
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:93
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:100
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:93
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:50
 #: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:19
@@ -26760,8 +26732,8 @@ msgid "Prayer requests, care requests, counseling cases and notes about people n
 msgstr "Mahitaji ya maombi, mahitaji ya utunzaji, kesi za ushauri nasaha na madokezo kuhusu watu hayaonekani hapa kamwe. Rekodi mpya au iliyobadilishwa jina huonekana ndani ya dakika 15. Kwa jina fupi au la kawaida, fungua orodha na uliandike katika kichujio cha jina."
 
 #. Description of the 'Warning: Text That Guests and Members Write Can Steer
-#. the AI' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:114
+#. the AI' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:114
 msgid "Prayer requests, connection cards and forms can hold instructions for the AI."
 msgstr "Mahitaji ya maombi, kadi za mawasiliano na fomu vinaweza kuwa na maelekezo kwa AI."
 
@@ -26866,8 +26838,8 @@ msgstr "Bonyeza <b>Shift+/</b> kwenye ukurasa wowote ili kuona njia zote za mkat
 msgid "Press Enter to turn the card."
 msgstr "Bonyeza Enter ili kugeuza kadi."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:30
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:244
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:30
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:244
 #: churchit/public/js/website_settings.js:158
 msgid "Preview"
 msgstr "Onyesho la kukagua"
@@ -27075,8 +27047,8 @@ msgid "Printed on the cover of the Church Directory."
 msgstr "Huchapishwa kwenye jalada la Saraka ya kanisa."
 
 #. Description of the 'Acknowledgment Text' (Small Text) field in DocType 'Cit
-#. Church Giving Wording'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:36
+#. Giving Wording'
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:36
 msgid "Printed on this church's giving statements."
 msgstr "Huchapishwa kwenye taarifa za michango za kanisa hili."
 
@@ -27085,35 +27057,31 @@ msgstr "Huchapishwa kwenye taarifa za michango za kanisa hili."
 msgid "Printed {0}"
 msgstr "Imechapishwa {0}"
 
+#. Label of the label_dpi (Select) field in DocType 'Cit Check In Printer'
 #. Label of the label_dpi (Select) field in DocType 'Cit Check-In Settings'
-#. Label of the label_dpi (Select) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:75
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:101
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:75
 msgid "Printer DPI"
 msgstr "DPI ya printa"
 
+#. Label of the printer_host (Data) field in DocType 'Cit Check In Printer'
 #. Label of the printer_host (Data) field in DocType 'Cit Check-In Settings'
-#. Label of the printer_host (Data) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:51
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:56
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:51
 msgid "Printer Host"
 msgstr "Mwenyeji wa printa"
 
+#. Label of the printer_name (Data) field in DocType 'Cit Check In Printer'
 #. Label of the printer_name (Data) field in DocType 'Cit Check-In Settings'
-#. Label of the printer_name (Data) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:46
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:72
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:46
 msgid "Printer Name"
 msgstr "Jina la printa"
 
+#. Label of the printer_port (Int) field in DocType 'Cit Check In Printer'
 #. Label of the printer_port (Int) field in DocType 'Cit Check-In Settings'
-#. Label of the printer_port (Int) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:56
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:65
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:56
 msgid "Printer Port"
 msgstr "Mlango (port) wa printa"
 
@@ -27185,8 +27153,8 @@ msgid "Private Key"
 msgstr "Ufunguo binafsi"
 
 #. Label of the private_records_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:208
+#. AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:208
 msgid "Private Records"
 msgstr "Rekodi za binafsi"
 
@@ -27322,14 +27290,14 @@ msgstr "Mahubiri yaliyowekwa hadharani"
 msgid "Published sermons of the series"
 msgstr "Mahubiri yaliyowekwa hadharani ya mfululizo huu"
 
-#. Label of the purpose (Link) field in DocType 'Cit Church Email'
 #. Label of the purpose (Link) field in DocType 'Cit Communication Consent'
 #. Label of the purpose (Data) field in DocType 'Cit Communication Purpose'
+#. Label of the purpose (Link) field in DocType 'Cit Email'
 #. Label of the purpose (Data) field in DocType 'Cit Room Booking'
 #. Label of the purpose (Link) field in DocType 'Cit Follow-up Action'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:50
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:71
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:18
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:50
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:378
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:92
 #: churchit/cit_operations/print_format/setup_sheet/setup_sheet.json:1
@@ -27380,12 +27348,12 @@ msgstr "Msimbo wa QR"
 msgid "QR code"
 msgstr "Msimbo wa QR"
 
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "QZ Tray"
 msgstr "QZ Tray"
 
@@ -27502,7 +27470,7 @@ msgstr "Soma sura katika tafsiri za kanisa"
 msgid "Read and comment"
 msgstr "Soma na utoe maoni"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:163
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:163
 msgid "Read each warning below before you turn AI on."
 msgstr "Soma kila onyo hapa chini kabla ya kuwasha AI."
 
@@ -27622,12 +27590,12 @@ msgid "Recipient Type"
 msgstr "Aina ya mpokeaji"
 
 #. Label of the section_break_recipients (Section Break) field in DocType 'Cit
-#. Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:102
+#. Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:102
 msgid "Recipients"
 msgstr "Wapokeaji"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:85
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:85
 msgid "Recommended DocType Removed"
 msgstr "DocType inayopendekezwa imeondolewa"
 
@@ -27855,7 +27823,7 @@ msgstr "Kataa kumwongeza mtu asiye na ukaguzi, badala ya kuonya tu."
 msgid "Refuse to assign someone without the checks, instead of only warning."
 msgstr "Kataa kumpangia mtu asiye na ukaguzi, badala ya kuonya tu."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:81
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:81
 msgid "Refused by Churchit's input checks, with no model"
 msgstr "Imekataliwa na ukaguzi wa maingizo wa Churchit, bila modeli"
 
@@ -28080,7 +28048,7 @@ msgstr "Imeondolewa kwa sababu mtu huyu amekuwa Si amilifu tangu {0}, miaka {1} 
 msgid "Removed {0} from the website menu."
 msgstr "{0} imeondolewa kwenye menyu ya tovuti."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:206
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:206
 msgid "Removing the role stops the person's AI app from using MCP at once. An app that is already connected keeps working with the REST API until you delete the person's tokens."
 msgstr "Kuondoa jukumu husimamisha mara moja programu ya AI ya mtu huyo isitumie MCP. Programu ambayo tayari imeunganishwa huendelea kufanya kazi na REST API hadi ufute tokeni za mtu huyo."
 
@@ -28205,13 +28173,13 @@ msgstr "Chapisha upya kibandiko cha jina"
 
 #. Label of the request (Small Text) field in DocType 'Cit Prayer Request'
 #. Label of a field in the prayer-request-anonymous Web Form
-#. Label of the reference_name (Dynamic Link) field in DocType 'Cit Church AI
+#. Label of the reference_name (Dynamic Link) field in DocType 'Cit AI
 #. Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:155
 #: churchit/cit_prayers/report/active_prayer_list/active_prayer_list.py:25
 #: churchit/cit_prayers/report/prayer_requests_recently_answered/prayer_requests_recently_answered.py:21
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:156
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:36
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:36
 #: churchit/public/js/ai_writing.js:84
 #: frontend/src/pages/care/PrayerRequestSheet.vue:68
 #: frontend/src/pages/serving/RoomRequestPage.vue:5
@@ -28233,9 +28201,8 @@ msgstr "Hitaji limetumwa"
 msgid "Request Statuses"
 msgstr "Hali za mahitaji"
 
-#. Label of the reference_doctype (Link) field in DocType 'Cit Church AI
-#. Suggestion'
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:27
+#. Label of the reference_doctype (Link) field in DocType 'Cit AI Suggestion'
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:27
 msgid "Request Type"
 msgstr "Aina ya ombi"
 
@@ -28460,18 +28427,17 @@ msgstr "Mgeni anayerudi"
 msgid "Reviewed"
 msgstr "Imepitiwa"
 
-#. Label of the user (Link) field in DocType 'Cit Church AI Reviewer'
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:26
+#. Label of the user (Link) field in DocType 'Cit AI Reviewer'
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:26
 msgid "Reviewer"
 msgstr "Mpitiaji"
 
-#. Label of the triage_reviewers (Table) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:239
+#. Label of the triage_reviewers (Table) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:239
 msgid "Reviewers"
 msgstr "Wapitiaji"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:230
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:230
 msgid "Revoke a connected app in the OAuth Bearer Token list"
 msgstr "Batilisha programu iliyounganishwa katika orodha ya OAuth Bearer Token"
 
@@ -28701,7 +28667,7 @@ msgstr "Safu mlalo {0}: chagua orodha mahiri, orodha ya watu iliyohifadhiwa ya R
 msgid "Row {0}: choose one of this event's selections."
 msgstr "Safu mlalo {0}: chagua mojawapo ya machaguo ya shughuli hii."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:134
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:134
 #, python-brace-format
 msgid "Row {0}: choose the church that {1} reviews."
 msgstr "Safu mlalo {0}: chagua kanisa ambalo {1} hulipitia."
@@ -28711,7 +28677,7 @@ msgstr "Safu mlalo {0}: chagua kanisa ambalo {1} hulipitia."
 msgid "Row {0}: choose the workflow whose cards start this one."
 msgstr "Safu mlalo {0}: chagua mtiririko ambao kadi zake zinaanzisha huu."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:136
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:136
 #, python-brace-format
 msgid "Row {0}: each church has one reviewer."
 msgstr "Safu mlalo {0}: kila kanisa lina mpitiaji mmoja."
@@ -28776,7 +28742,7 @@ msgstr "Safu mlalo {0}: {1} ni wa kanisa jingine, kwa hiyo kanisa hilo pekee ndi
 msgid "Row {0}: {1} belongs to another church, so you cannot name them as a spouse."
 msgstr ""
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:145
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:145
 #, python-brace-format
 msgid "Row {0}: {1} cannot read the {2} records of this church, so they cannot review them."
 msgstr "Safu mlalo {0}: {1} hawezi kusoma rekodi za {2} za kanisa hili, kwa hiyo hawezi kuzipitia."
@@ -28786,7 +28752,7 @@ msgstr "Safu mlalo {0}: {1} hawezi kusoma rekodi za {2} za kanisa hili, kwa hiyo
 msgid "Row {0}: {1} cannot see {2}'s records, so they cannot take this step."
 msgstr "Safu mlalo {0}: {1} hawezi kuona rekodi za {2}, kwa hiyo hawezi kuchukua hatua hii."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:151
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:151
 #, python-brace-format
 msgid "Row {0}: {1} cannot select a {2}, so their suggestions cannot name one."
 msgstr "Safu mlalo {0}: {1} hawezi kuchagua {2}, kwa hiyo mapendekezo yake hayawezi kuitaja."
@@ -28816,7 +28782,7 @@ msgstr "Safu mlalo {0}: {1} si hatua ya mtiririko huu."
 msgid "Row {0}: {1} is not a step of {2}."
 msgstr "Safu mlalo {0}: {1} si hatua ya {2}."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:138
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:138
 #, python-brace-format
 msgid "Row {0}: {1} is not an enabled desk user."
 msgstr "Safu mlalo {0}: {1} si mtumiaji wa dawati aliyewezeshwa."
@@ -28878,7 +28844,7 @@ msgstr "Data ya mfano imepakiwa."
 msgid "Sample data lets you explore Churchit with a pre-populated church: people and families, groups, follow-up, missionaries, giving and pledges, expenses, prayer requests, events with paid sign-ups, forms, songs, rooms and equipment, tasks, sermons with handouts, bulletins, a members-only web page, and related Bible study data."
 msgstr "Data ya mfano inakuwezesha kuchunguza Churchit ukiwa na kanisa lenye data tayari: watu na familia, vikundi, ufuatiliaji, wamisionari, utoaji na ahadi, gharama, mahitaji ya maombi, shughuli zenye usajili wa kulipia, fomu, nyimbo, vyumba na vifaa, kazi, mahubiri yenye karatasi za mahubiri, vijarida, ukurasa wa wavuti wa washirika pekee, na data zinazohusiana za kujifunza Biblia."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:64
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:64
 msgid "Sample tasks with made-up data. Nothing was stored."
 msgstr "Kazi za mfano zenye data ya kubuni. Hakuna kilichohifadhiwa."
 
@@ -28956,7 +28922,7 @@ msgstr "Hifadhi uingizaji ili kuona uoanishaji mpya katika onyesho la kukagua."
 msgid "Save the settings first, then print a test tag."
 msgstr "Hifadhi mipangilio kwanza, kisha chapisha kibandiko cha majaribio."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:133
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:133
 msgid "Save the settings first, then use the recommended list."
 msgstr "Hifadhi mipangilio kwanza, kisha utumie orodha inayopendekezwa."
 
@@ -29042,9 +29008,9 @@ msgstr "Safu mlalo ya ratiba {0}: huwezi kutumia wimbo huu."
 msgid "Schedule row {0}: {1} has no arrangement named {2}."
 msgstr "Safu mlalo ya ratiba {0}: {1} hauna toleo linaloitwa {2}."
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
 #. Option for the 'Status' (Select) field in DocType 'Cit Visitation Log'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 #: churchit/cit_people/doctype/cit_visitation_log/cit_visitation_log.json:90
 msgid "Scheduled"
 msgstr "Imeratibiwa"
@@ -29250,7 +29216,7 @@ msgstr "Kuwasili kwa kujihudumia kunafunguliwa (dakika kabla ya kuanza)"
 #. Button label of the connection-card Web Form
 #. Button label of the prayer-request-anonymous Web Form
 #. Button label of the form Web Form
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:39
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:39
 #: churchit/cit_people/web_form/connection_card/connection_card.json:10
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:10
 #: churchit/cit_setup/web_form/form/form.json:10 churchit/www/contact.html:54
@@ -29261,13 +29227,13 @@ msgstr "Kuwasili kwa kujihudumia kunafunguliwa (dakika kabla ya kuanza)"
 msgid "Send"
 msgstr "Tuma"
 
-#. Label of the channel (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:41
+#. Label of the channel (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:41
 msgid "Send As"
 msgstr "Tuma kama"
 
-#. Label of the send_after (Datetime) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:80
+#. Label of the send_after (Datetime) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:80
 msgid "Send At"
 msgstr "Tuma mnamo"
 
@@ -29293,11 +29259,11 @@ msgstr "Ufunguo wa utumaji"
 msgid "Send Requests Now"
 msgstr "Tuma maombi sasa"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:36
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:36
 msgid "Send Test Email"
 msgstr "Tuma barua pepe ya majaribio"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:35
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:35
 msgid "Send Test Text"
 msgstr "Tuma ujumbe mfupi wa majaribio"
 
@@ -29306,8 +29272,8 @@ msgstr "Tuma ujumbe mfupi wa majaribio"
 msgid "Send Text"
 msgstr "Tuma ujumbe mfupi"
 
-#. Label of the send_to (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:110
+#. Label of the send_to (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:110
 msgid "Send To"
 msgstr "Tuma kwa"
 
@@ -29338,22 +29304,22 @@ msgstr "Tuma taarifa za mtu mpya kama seti ya sehemu."
 msgid "Send the text of each new or changed church address, without a name, to the OpenStreetMap search service (Nominatim), so it shows on the Map of Addresses. Addresses linked to other records, such as ERPNext customers, suppliers or companies, are never sent. Turn this off to keep every address on this site. Addresses not on the map yet then stay off it."
 msgstr "Tuma maandishi ya kila anwani mpya au iliyobadilishwa ya kanisa, bila jina, kwa huduma ya utafutaji ya OpenStreetMap (Nominatim), ili ionekane kwenye Ramani ya anwani. Anwani zilizounganishwa na rekodi nyingine, kama wateja, wasambazaji au makampuni ya ERPNext, hazitumwi kamwe. Zima hii ili kuweka kila anwani kwenye tovuti hii. Hapo anwani ambazo bado hazipo kwenye ramani zinabaki nje yake."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:233
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:233
 #, python-brace-format
 msgid "Send this email to {0} at {1}?"
 msgstr "Tuma barua pepe hii kwa {0} mnamo {1}?"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:229
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:229
 #, python-brace-format
 msgid "Send this email to {0} now?"
 msgstr "Tuma barua pepe hii kwa {0} sasa?"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:232
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:232
 #, python-brace-format
 msgid "Send this text to {0} at {1}?"
 msgstr "Tuma ujumbe huu mfupi kwa {0} mnamo {1}?"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:228
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:228
 #, python-brace-format
 msgid "Send this text to {0} now?"
 msgstr "Tuma ujumbe huu mfupi kwa {0} sasa?"
@@ -29362,8 +29328,8 @@ msgstr "Tuma ujumbe huu mfupi kwa {0} sasa?"
 msgid "Send us a prayer request. We will pray."
 msgstr "Tutumie hitaji la maombi. Tutaomba."
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 msgid "Sending"
 msgstr "Inatumwa"
 
@@ -29383,13 +29349,13 @@ msgstr "Nyeti"
 msgid "Sensitive missionaries are left off the public missions map."
 msgstr "Wamisionari nyeti huachwa nje ya ramani ya umma ya misheni."
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 msgid "Sent"
 msgstr "Imetumwa"
 
-#. Label of the sent_on (Datetime) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:87
+#. Label of the sent_on (Datetime) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:87
 msgid "Sent On"
 msgstr "Ilitumwa mnamo"
 
@@ -29445,12 +29411,11 @@ msgstr "Tarehe ya mahubiri"
 
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_sermon_handout (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:250
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:111
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:118
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:111
 msgid "Sermon Handout Insert"
 msgstr "Nyongeza ya karatasi ya mahubiri"
 
@@ -29556,11 +29521,11 @@ msgstr "Vikao"
 msgid "Sessions (Confidential)"
 msgstr "Vikao (siri)"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:313
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:313
 msgid "Set In"
 msgstr "Imewekwa katika"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:143
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:143
 msgid "Set Send At, or choose Actions, Unschedule to keep this message as a draft."
 msgstr "Weka Tuma mnamo, au chagua Vitendo, Ondoa kwenye ratiba ili kuuweka ujumbe huu kama rasimu."
 
@@ -30090,8 +30055,8 @@ msgid "Showing events from {0} through {1}."
 msgstr "Inaonyesha shughuli kuanzia {0} hadi {1}."
 
 #. Description of the 'Thank You Message' (Small Text) field in DocType 'Cit
-#. Church Giving Wording'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:29
+#. Giving Wording'
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:29
 msgid "Shown after a gift on this church's Give page."
 msgstr "Huonyeshwa baada ya mchango kwenye ukurasa wa Toa mchango wa kanisa hili."
 
@@ -30381,11 +30346,11 @@ msgstr "Slaidi"
 msgid "Small Text"
 msgstr "Maandishi mafupi"
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#. Label of the smart_list (Link) field in DocType 'Cit Church Email'
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#. Label of the smart_list (Link) field in DocType 'Cit Email'
 #. Label of the smart_list (Link) field in DocType 'Cit Pathway Step'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:128
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:128
 #: churchit/cit_people/doctype/cit_pathway_step/cit_pathway_step.json:27
 msgid "Smart List"
 msgstr "Orodha mahiri"
@@ -30636,7 +30601,7 @@ msgstr "Wafanyakazi na watu wa kujitolea wanaofanya kazi kwenye dawati wanahitaj
 msgid "Staff open the app on the desk, and members on the member portal. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
 msgstr "Wafanyakazi hufungua programu kwenye dawati, na washirika kwenye lango la washirika. Gusa na ushikilie aikoni kwenye simu (au bofya kulia kwenye kompyuta) ili kwenda moja kwa moja kwenye ukurasa wa Kalenda, Hitaji la maombi, Toa mchango au Mahubiri."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:236
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:236
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "Wafanyakazi wanaonakili na kubandika data za kanisa kwenye zana ya AI. Ni sera ya kanisa lako tu inayozuia hili."
 
@@ -30715,7 +30680,7 @@ msgstr "Inaanza"
 msgid "Starts with every open request that is not private. Remove or add rows for this bulletin."
 msgstr "Huanza na kila hitaji lililo wazi ambalo si la binafsi. Ondoa au ongeza safu mlalo kwa ajili ya kijarida hiki."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:254
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:254
 msgid "Starts with the first person it goes to."
 msgstr "Huanza na mtu wa kwanza atakayeupokea."
 
@@ -30726,7 +30691,7 @@ msgstr "Huanza na mtu wa kwanza atakayeupokea."
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:221
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:60
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:84
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:312
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:312
 msgid "State"
 msgstr "Mkoa"
 
@@ -30749,8 +30714,8 @@ msgstr "Taarifa ziko tayari"
 msgid "Statements cannot be emailed until a System Manager sets up outgoing email. You can still print them from the list (select, then Actions > Print)."
 msgstr "Taarifa haziwezi kutumwa kwa barua pepe hadi Msimamizi wa mfumo aweke barua pepe ya kutuma. Bado unaweza kuzichapisha kutoka kwenye orodha (chagua, kisha Actions > Print)."
 
-#. Label of the status (Select) field in DocType 'Cit Church Email'
 #. Label of the status (Select) field in DocType 'Cit Communication Consent'
+#. Label of the status (Select) field in DocType 'Cit Email'
 #. Label of the status (Select) field in DocType 'Cit Alms Request'
 #. Label of the section_break_status (Section Break) field in DocType 'Cit
 #. Budget'
@@ -30790,8 +30755,8 @@ msgstr "Taarifa haziwezi kutumwa kwa barua pepe hadi Msimamizi wa mfumo aweke ba
 #. Label of a list column in the prayer-request-anonymous Web Form
 #. Label of the status (Select) field in DocType 'Cit Form Response'
 #. Label of the status (Select) field in DocType 'Cit Bible Translation'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:72
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:81
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:72
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:73
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.json:71
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:72
@@ -30964,9 +30929,9 @@ msgstr "Mwongozo: Mafunzo"
 msgid "Study with AI"
 msgstr "Jifunze kwa AI"
 
-#. Label of the subject (Data) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:302
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:178
+#. Label of the subject (Data) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:302
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:178
 #: churchit/cit_communications/sending.py:292
 #: churchit/cit_people/doctype/cit_follow_up_action/cit_follow_up_action.py:57
 #: frontend/src/pages/groups/MessageSheet.vue:26
@@ -31036,9 +31001,9 @@ msgstr "Pendekeza uoanishaji"
 msgid "Suggest Mapping works on churchit's imports only."
 msgstr "Pendekeza uoanishaji inafanya kazi kwenye uingizaji wa Churchit pekee."
 
-#. Label of the suggest_request_triage (Check) field in DocType 'Cit Church AI
+#. Label of the suggest_request_triage (Check) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:233
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:233
 msgid "Suggest Next Steps on New Requests"
 msgstr "Pendekeza hatua zinazofuata kwenye maombi mapya"
 
@@ -31064,31 +31029,28 @@ msgstr "Inayopendekezwa"
 msgid "Suggested Category"
 msgstr "Kategoria iliyopendekezwa"
 
-#. Label of the suggested_type (Data) field in DocType 'Cit Church AI
-#. Suggestion'
+#. Label of the suggested_type (Data) field in DocType 'Cit AI Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:82
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:58
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:58
 msgid "Suggested Type"
 msgstr "Aina inayopendekezwa"
 
-#. Label of the suggested_urgency (Data) field in DocType 'Cit Church AI
-#. Suggestion'
+#. Label of the suggested_urgency (Data) field in DocType 'Cit AI Suggestion'
 #: churchit/cit_people/doctype/cit_care_request/cit_care_request.js:37
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:73
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:73
 msgid "Suggested Urgency"
 msgstr "Uharaka uliopendekezwa"
 
-#. Label of the public_wording (Small Text) field in DocType 'Cit Church AI
+#. Label of the public_wording (Small Text) field in DocType 'Cit AI
 #. Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:91
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:93
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:93
 msgid "Suggested Wording"
 msgstr "Maneno yanayopendekezwa"
 
-#. Label of the suggested_urgent (Check) field in DocType 'Cit Church AI
-#. Suggestion'
+#. Label of the suggested_urgent (Check) field in DocType 'Cit AI Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:84
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:66
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:66
 msgid "Suggested as Urgent"
 msgstr "Imependekezwa kuwa ya dharura"
 
@@ -31105,9 +31067,9 @@ msgstr "Pendekezo. Likague kabla ya kulitumia."
 msgid "Suggestions are off at first. To turn them on, a Church Manager or a System Manager ticks <b>Suggest Next Steps on New Requests</b> in the Suggestions on New Requests part of AI Settings, and adds one row in <b>Reviewers</b> for each church."
 msgstr "Mapendekezo yamezimwa mwanzoni. Ili kuyawasha, Msimamizi wa kanisa au Msimamizi wa mfumo anateua <b>Pendekeza hatua zinazofuata kwenye maombi mapya</b> katika kifungu cha Mapendekezo kwenye maombi mapya cha Mipangilio ya AI, na kuongeza safu mlalo moja katika <b>Wapitiaji</b> kwa kila kanisa."
 
-#. Label of the triage_section (Section Break) field in DocType 'Cit Church AI
+#. Label of the triage_section (Section Break) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:226
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:226
 msgid "Suggestions on New Requests"
 msgstr "Mapendekezo kwenye maombi mapya"
 
@@ -31181,9 +31143,9 @@ msgstr "Badili hali ya mwangaza au giza"
 #. Name of a role
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:272
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:214
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:220
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:136
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:47
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:220
 #: churchit/cit_communications/doctype/cit_push_settings/cit_push_settings.json:63
 #: churchit/cit_communications/doctype/cit_push_subscription/cit_push_subscription.json:75
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:156
@@ -31276,8 +31238,8 @@ msgstr "Badili hali ya mwangaza au giza"
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:218
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:50
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:51
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:278
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:278
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:111
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:219
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:142
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:170
@@ -31451,8 +31413,8 @@ msgstr "Tueleze kwamba unapanga kuja kwenye shughuli."
 msgid "Tells AI apps where to sign in."
 msgstr "Inazionyesha programu za AI mahali pa kuingia."
 
-#. Label of the email_template (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:169
+#. Label of the email_template (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:169
 msgid "Template"
 msgstr "Kiolezo"
 
@@ -31480,18 +31442,18 @@ msgstr "Mwisho wa muhula"
 msgid "Term Start"
 msgstr "Mwanzo wa muhula"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:206
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:206
 #, python-brace-format
 msgid "Test sent to {0}"
 msgstr "Ujumbe wa majaribio umetumwa kwa {0}"
 
-#. Label of the text_message (Small Text) field in DocType 'Cit Church Email'
+#. Label of the text_message (Small Text) field in DocType 'Cit Email'
 #. Option for the 'Preferred Contact' (Select) field in DocType 'Cit Care
 #. Request'
 #. Option for the 'Contact' (Select) field in DocType 'Cit Person Note'
 #. Label of the text_section (Section Break) field in DocType 'Cit Bible
 #. Translation'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:197
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:197
 #: churchit/cit_communications/sending.py:292
 #: churchit/cit_people/doctype/cit_care_request/cit_care_request.json:126
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:77
@@ -31525,9 +31487,9 @@ msgstr "Faili la maandishi"
 msgid "Text Me Church News and Events"
 msgstr "Nitumie habari na shughuli za kanisa kwa ujumbe mfupi"
 
-#. Option for the 'Send As' (Select) field in DocType 'Cit Church Email'
+#. Option for the 'Send As' (Select) field in DocType 'Cit Email'
 #. Label of the message (Small Text) field in DocType 'Cit Follow-up Action'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:42
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:42
 #: churchit/cit_people/doctype/cit_follow_up_action/cit_follow_up_action.json:71
 #: churchit/cit_setup/ai.py:320
 msgid "Text Message"
@@ -31538,9 +31500,8 @@ msgstr "Ujumbe mfupi (SMS)"
 msgid "Text Source"
 msgstr "Chanzo cha maandishi"
 
-#. Label of the warning_text_html (HTML) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:122
+#. Label of the warning_text_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:122
 msgid "Text That Guests and Members Write Can Steer the AI"
 msgstr "Maandishi ambayo wageni na washirika huandika yanaweza kuiongoza AI"
 
@@ -31558,8 +31519,8 @@ msgstr "Ujumbe mfupi"
 msgid "Texts From Type"
 msgstr "Aina iliyoweka Ujumbe mfupi"
 
-#. Description of the 'Send As' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:36
+#. Description of the 'Send As' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:36
 msgid "Texts go through the SMS Settings, only to people who agreed to get texts."
 msgstr "Jumbe fupi hupitia Mipangilio ya SMS, na huenda tu kwa watu waliokubali kupokea jumbe fupi."
 
@@ -31575,12 +31536,11 @@ msgstr "Ujumbe mfupi: {0}"
 msgid "Thank You"
 msgstr "Asante"
 
-#. Label of the thank_you_message (Small Text) field in DocType 'Cit Church
-#. Giving Wording'
 #. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:33
+#. Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:87
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:33
 msgid "Thank You Message"
 msgstr "Ujumbe wa shukrani"
 
@@ -31634,8 +31594,8 @@ msgid "That card is hidden by the search or filters."
 msgstr "Kadi hiyo imefichwa na utafutaji au vichujio."
 
 #. Description of the 'Warning: Hosted AI Sends What It Reads to Another
-#. Company' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:102
+#. Company' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:102
 msgid "That company's terms apply. A local model keeps the data on your computer."
 msgstr "Masharti ya kampuni hiyo yanahusika. Modeli ya ndani huweka data kwenye kompyuta yako."
 
@@ -32502,7 +32462,7 @@ msgstr "Mstari wa hakimiliki wa wimbo, kama mchapishaji anavyoutoa."
 msgid "The cover shows the church's name, address, website, mission statement and Church Verse from the Church record. A branch with no website prints its parent church's website."
 msgstr "Jalada linaonyesha jina la kanisa, anwani, tovuti, tamko la dhamira na Mstari wa kanisa kutoka kwenye rekodi ya Kanisa. Kanisa tawi lisilo na tovuti huchapisha tovuti ya kanisa mama."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:249
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:249
 msgid "The daily copy of a Flow knowledge source that already reads church records or a blocked DocType. The AI Access panel lists each one. Delete it, or untick its Auto Sync."
 msgstr "Nakala ya kila siku ya chanzo cha maarifa cha Flow ambacho tayari kinasoma rekodi za kanisa au DocType iliyozuiwa. Paneli ya Ufikiaji wa AI huorodhesha kila kimoja. Kifute, au ondoa uteuzi wa Auto Sync yake."
 
@@ -32889,7 +32849,7 @@ msgstr "Kiungo hurekodi ndiyo mpya kwa kila madhumuni ya barua pepe ambayo mtu a
 msgid "The link works once, for 7 days. To send a new link, click Send Details Link again. The item shows only when you can change the person and they have a primary email. The person's timeline shows when you sent it. The site must have an outgoing email account."
 msgstr "Kiungo hufanya kazi mara moja, kwa siku 7. Ili kutuma kiungo kipya, bofya Tuma kiungo cha taarifa tena. Kipengee hiki huonekana tu unapoweza kumbadilisha mtu na ana barua pepe kuu. Historia ya mtu inaonyesha lini ulikituma. Tovuti lazima iwe na akaunti ya barua pepe ya kutuma."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:141
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:141
 msgid "The list already has every recommended DocType."
 msgstr "Orodha tayari ina kila DocType inayopendekezwa."
 
@@ -32907,7 +32867,7 @@ msgstr "Orodha inaonyesha hali ya kila kadi: <b>Mpya</b> hadi Churchit impate au
 msgid "The list shows each passage under <b>Learning</b> until its progress reaches 100%. Only Type can take a passage to 100%. Blur stops at 99%. At 100% the passage moves to <b>Memorized</b>. A mistake later takes it back to Learning, so keep practicing."
 msgstr "Orodha inaonyesha kila kifungu chini ya <b>Inakaririwa</b> hadi maendeleo yake yafikie 100%. Mtindo wa Aina pekee ndio unaweza kufikisha kifungu 100%. Fifisha inasimama kwenye 99%. Kikifika 100%, kifungu kinahamia <b>Imekaririwa</b>. Kosa la baadaye linakirudisha kwenye Inakaririwa, kwa hiyo endelea kufanya mazoezi."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:264
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:264
 msgid "The list starts with the recommended DocTypes: the Churchit and Frappe records that hold data about people, and Flow's own records of chats and knowledge. You can remove a DocType or add one. A source on a Churchit or recommended DocType that is not in the list saves, with a warning. A source on any other DocType saves with no warning, so add each DocType that holds data about people, such as those of other apps. The Use the Recommended List button adds back each recommended DocType that is missing, and keeps the ones you added. Press it again after each update of Churchit or Frappe."
 msgstr "Orodha huanza na DocType zinazopendekezwa: rekodi za Churchit na Frappe zinazoshika data kuhusu watu, na rekodi za Flow zenyewe za mazungumzo na maarifa. Unaweza kuondoa DocType au kuongeza moja. Chanzo kwenye DocType ya Churchit au inayopendekezwa ambayo haiko kwenye orodha huhifadhiwa, pamoja na onyo. Chanzo kwenye DocType nyingine yoyote huhifadhiwa bila onyo, kwa hiyo ongeza kila DocType inayoshika data kuhusu watu, kama zile za programu nyingine. Kitufe cha Tumia orodha inayopendekezwa huongeza tena kila DocType inayopendekezwa ambayo haipo, na huzibakiza zile ulizoongeza. Kibonyeze tena baada ya kila sasisho la Churchit au Frappe."
 
@@ -33528,7 +33488,7 @@ msgstr "Tafsiri ambayo mistari huchapishwa nayo kwenye vijarida na slaidi, na il
 msgid "The translation's id in the <a href=\"https://bible.helloao.org/api/available_translations.json\" target=\"_blank\">Free Use Bible API list</a>, such as BSB or eng_kjv."
 msgstr "id ya tafsiri katika <a href=\"https://bible.helloao.org/api/available_translations.json\" target=\"_blank\">orodha ya Free Use Bible API</a>, kama BSB au eng_kjv."
 
-#: churchit/patches/v2_0/finish_rename_to_cit.py:53
+#: churchit/patches/v2_0/finish_rename_to_cit.py:69
 #, python-brace-format
 msgid "The update did not add the field {0} to {1}. Restore the backup taken before the update and ask for help."
 msgstr ""
@@ -33742,7 +33702,7 @@ msgstr "Michango hii ya mtandaoni ilitozwa lakini bado ina hali ya Inasubiri: {0
 msgid "These people are not in this group: {0}"
 msgstr "Watu hawa hawako katika kikundi hiki: {0}"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:118
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:118
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.py:70
 #, python-brace-format
 msgid "These people belong to another church: {0}."
@@ -34046,29 +34006,29 @@ msgstr "Akaunti hii inafanya kazi katika {0}, si katika {1}."
 msgid "This memory item belongs to another member. Pick one from your own list."
 msgstr "Kipengee hiki cha kukariri ni cha mshirika mwingine. Chagua kimoja kutoka kwenye orodha yako mwenyewe."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:220
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:220
 msgid "This message has already been sent or scheduled."
 msgstr "Ujumbe huu tayari umetumwa au umeratibiwa."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:72
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:132
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:72
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:132
 msgid "This message has been sent, so it can no longer be changed."
 msgstr "Ujumbe huu umeshatumwa, kwa hiyo hauwezi kubadilishwa tena."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:440
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:440
 #, python-brace-format
 msgid "This message is a draft again, because sending stopped: {0}. Anyone who already got it does not get it again."
 msgstr "Ujumbe huu ni rasimu tena, kwa sababu utumaji ulisimama: {0}. Yeyote ambaye tayari ameupokea hatapokea tena."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:65
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:65
 msgid "This message is being sent. Reload the page to see when it is done."
 msgstr "Ujumbe huu unatumwa. Pakia ukurasa upya ili kuona utakapokamilika."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:137
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:137
 msgid "This message is scheduled to send. Ask a Church Manager to unschedule it before you change it."
 msgstr "Ujumbe huu umeratibiwa kutumwa. Mwombe Msimamizi wa kanisa auondoe kwenye ratiba kabla hujaubadilisha."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:51
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:51
 #, python-brace-format
 msgid "This message will be sent at {0}."
 msgstr "Ujumbe huu utatumwa mnamo {0}."
@@ -34284,11 +34244,11 @@ msgstr "Usajili huu umelipiwa, kwa hiyo ni Msimamizi wa kanisa tu anayeweza kuuf
 msgid "This site cannot send email yet. Ask the church office."
 msgstr "Tovuti hii bado haiwezi kutuma barua pepe. Uliza ofisi ya kanisa."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:379
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:379
 msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Email > Email Accounts)."
 msgstr "Tovuti hii bado haiwezi kutuma barua pepe. Mwombe Msimamizi wa mfumo aongeze Akaunti ya barua pepe ya kutuma (Settings > Email > Email Accounts)."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:374
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:374
 msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Module Settings > SMS Settings)."
 msgstr "Tovuti hii bado haiwezi kutuma jumbe fupi. Mwombe Msimamizi wa mfumo ajaze Mipangilio ya SMS (Settings > Module Settings > SMS Settings)."
 
@@ -34452,7 +34412,7 @@ msgstr "Teua wakati mwezi na siku tu ndivyo vinajulikana. Kisha mwaka ulio katik
 msgid "Tick when this vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only when this is ticked."
 msgstr "Teua ikiwa mpokeaji malipo huyu ni kampuni, duka au shirika, si mtu binafsi. AI ikiwa imewashwa, Pendekeza aina inatuma jina la mpokeaji malipo tu ikiwa hiki kimeteuliwa."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:117
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:117
 #, python-brace-format
 msgid "Tick {0} to turn AI on."
 msgstr "Teua {0} ili kuwasha AI."
@@ -34571,8 +34531,8 @@ msgstr "Mara ulizotumika"
 msgid "Title"
 msgstr "Kichwa"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:293
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:301
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:293
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:301
 #: frontend/src/pages/serving/BlockSheet.vue:27
 msgid "To"
 msgstr "Kwa"
@@ -35096,15 +35056,13 @@ msgstr "Washa AI kwanza katika Mipangilio ya AI ya kanisa."
 msgid "Turn on Multi-Church? When you save, every existing record gets the main church and every existing user is limited to it. You cannot turn it off again while branch churches exist."
 msgstr "Uwashe Makanisa mengi? Unapohifadhi, kila rekodi iliyopo hupata kanisa mama na kila mtumiaji aliyepo huwekewa kikomo kwake. Huwezi kuzima tena wakati makanisa tawi yapo."
 
-#. Label of the acknowledged_on (Datetime) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:85
+#. Label of the acknowledged_on (Datetime) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:85
 msgid "Turned On"
 msgstr "Iliwashwa mnamo"
 
-#. Label of the acknowledged_by (Link) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:78
+#. Label of the acknowledged_by (Link) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:78
 msgid "Turned On By"
 msgstr "Imewashwa na"
 
@@ -35113,31 +35071,31 @@ msgstr "Imewashwa na"
 msgid "Turning"
 msgstr "Anatimiza"
 
-#. Label of the warning_turning_off_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_turning_off_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:159
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:159
 msgid "Turning AI Off Does Not Sign Out Connected Apps"
 msgstr "Kuzima AI hakuziondoi programu zilizounganishwa"
 
-#. Label of the warning_flow_agents_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_flow_agents_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:147
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:147
 msgid "Turning AI On Starts Flow's Agents at Once"
 msgstr "Kuwasha AI huanzisha mawakala wa Flow mara moja"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:224
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:224
 msgid "Turning AI off also stops new Flow chats, Flow triggers and new knowledge sources, but not a reply that Flow is writing at that moment, and after that only Administrator can stop the reply. So to stop a reply that changes records, first clear Enabled on its agent in the Flow Agent list, because Flow checks it before the agent uses each tool. Then turn AI off. People can still read their earlier chats, and Administrator can still continue them."
 msgstr "Kuzima AI pia husimamisha mazungumzo mapya ya Flow, vianzishi vya Flow na vyanzo vipya vya maarifa, lakini si jibu ambalo Flow inaandika wakati huo, na baada ya hapo ni Administrator tu anayeweza kusimamisha jibu hilo. Kwa hiyo ili kusimamisha jibu linalobadilisha rekodi, kwanza ondoa uteuzi wa Enabled kwenye wakala wake katika orodha ya Flow Agent, kwa sababu Flow hukagua hilo kabla wakala hajatumia kila zana. Kisha zima AI. Watu bado wanaweza kusoma mazungumzo yao ya awali, na Administrator bado anaweza kuyaendeleza."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:124
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:124
 msgid "Turning AI off closed Frappe's MCP server in System Settings."
 msgstr "Kuzima AI kulifunga seva ya MCP ya Frappe katika Mipangilio ya mfumo."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:220
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:220
 msgid "Turning AI off closes MCP. It does not sign out the AI apps that are already connected: their tokens still work with the REST API until you revoke them. It does not stop API keys either."
 msgstr "Kuzima AI hufunga MCP. Hakuziondoi programu za AI ambazo tayari zimeunganishwa: tokeni zao bado zinafanya kazi na REST API hadi uzibatilishe. Pia hakusimamishi funguo za API."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:200
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:200
 msgid "Turning AI on does not open MCP by itself. After that, a System Manager can turn on Frappe's MCP server in System Settings, on the AI Agents tab. MCP is how an AI app, such as Claude or ChatGPT, connects to this site."
 msgstr "Kuwasha AI hakufungui MCP chenyewe. Baada ya hapo, Msimamizi wa mfumo anaweza kuwasha seva ya MCP ya Frappe katika Mipangilio ya mfumo, kwenye kichupo cha AI Agents. MCP ndiyo njia ambayo programu ya AI, kama Claude au ChatGPT, huunganishwa na tovuti hii."
 
@@ -35380,7 +35338,7 @@ msgstr "Kitabu kisichojulikana katika faili la maandishi: {0}"
 msgid "Unpaid"
 msgstr "Haijalipwa"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:59
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:59
 msgid "Unschedule"
 msgstr "Ondoa kwenye ratiba"
 
@@ -35460,21 +35418,19 @@ msgstr "Zinazokuja"
 
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_upcoming_events (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:197
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:63
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:66
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:63
 msgid "Upcoming Events"
 msgstr "Shughuli zinazokuja"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the upcoming_events_days (Int) field in DocType 'Cit Church
-#. Bulletin Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:117
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:142
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:117
 msgid "Upcoming Events (Days)"
 msgstr "Shughuli zinazokuja (siku)"
 
@@ -35581,8 +35537,8 @@ msgstr "Tumia"
 msgid "Use <b>Skills, Interests and Gifts</b> on the Records tab to record what the person can do, what they like to do and their spiritual gifts. Each Skill has a category: Skill, Interest or Spiritual Gift. Churchit starts with twelve spiritual gifts from Romans 12, 1 Corinthians 12, Ephesians 4 and 1 Peter 4. Church Managers and Church People Editors can add more."
 msgstr "Tumia <b>Ujuzi, hamu na karama</b> kwenye kichupo cha Rekodi kurekodi kile mtu anachoweza kufanya, kile anachopenda kufanya na karama zake za kiroho. Kila Ujuzi una kategoria: Ujuzi, Hamu au Karama ya kiroho. Churchit huanza na karama za kiroho kumi na mbili kutoka Warumi 12, 1 Wakorintho 12, Waefeso 4 na 1 Petro 4. Wasimamizi wa kanisa na Wahariri wa watu wa kanisa wanaweza kuongeza zaidi."
 
-#. Label of the enabled (Check) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:61
+#. Label of the enabled (Check) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:61
 msgid "Use AI in Churchit"
 msgstr "Tumia AI katika Churchit"
 
@@ -35653,11 +35609,10 @@ msgstr "Tumia jedwali la <b>Rekodi zinazohusiana</b> kwa rekodi nyingine kuhusu 
 msgid "Use the <b>Relationships</b> table to record a relative who lives in another household, for example a grandparent. Record the relationship on one person only: the other person sees it on their Connections tab. Use the Family's Members table for people in the same household: you cannot choose the person themselves or someone in the same family."
 msgstr "Tumia jedwali la <b>Mahusiano</b> kurekodi ndugu anayeishi katika kaya nyingine, kwa mfano babu au bibi. Rekodi uhusiano kwa mtu mmoja tu: mtu mwingine huuona kwenye kichupo chake cha Miunganisho. Tumia jedwali la Wanafamilia la Familia kwa watu walio katika kaya moja: huwezi kumchagua mtu mwenyewe wala mtu aliye katika familia hiyohiyo."
 
-#. Label of the use_recommended_list (Button) field in DocType 'Cit Church AI
+#. Label of the use_recommended_list (Button) field in DocType 'Cit AI
 #. Settings'
-#. Label of the use_recommended_private_list (Button) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:202
+#. Label of the use_recommended_private_list (Button) field in DocType 'Cit AI
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:202
 msgid "Use the Recommended List"
 msgstr "Tumia orodha inayopendekezwa"
 
@@ -35972,51 +35927,51 @@ msgstr "Usajili ulio kwenye orodha ya kusubiri"
 msgid "Warn"
 msgstr "Onya"
 
-#. Label of the warning_app_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:93
+#. Label of the warning_app_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:93
 msgid "Warning: An AI App Can See and Change What Its User Can"
 msgstr "Onyo: Programu ya AI inaweza kuona na kubadilisha kile ambacho mtumiaji wake anaweza"
 
 #. Label of the warning_turning_on_section (Section Break) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:129
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:129
 msgid "Warning: Choose Who Can Use AI Before You Turn It On"
 msgstr "Onyo: Chagua nani anaweza kutumia AI kabla ya kuiwasha"
 
 #. Label of the warning_knowledge_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:179
+#. AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:179
 msgid "Warning: Flow Knowledge Copies Records Without Checking Permissions"
 msgstr "Onyo: Maarifa ya Flow hunakili rekodi bila kukagua ruhusa"
 
-#. Label of the warning_data_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:105
+#. Label of the warning_data_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:105
 msgid "Warning: Hosted AI Sends What It Reads to Another Company"
 msgstr "Onyo: AI inayopangishwa hutuma kile inachosoma kwa kampuni nyingine"
 
 #. Label of the warning_no_switch_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:166
+#. AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:166
 msgid "Warning: No Switch Stops Every Use of AI"
 msgstr "Onyo: Hakuna swichi inayozuia kila matumizi ya AI"
 
-#. Label of the warning_text_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:117
+#. Label of the warning_text_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:117
 msgid "Warning: Text That Guests and Members Write Can Steer the AI"
 msgstr "Onyo: Maandishi ambayo wageni na washirika huandika yanaweza kuiongoza AI"
 
 #. Label of the warning_turning_off_section (Section Break) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:154
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:154
 msgid "Warning: Turning AI Off Does Not Sign Out Connected Apps"
 msgstr "Onyo: Kuzima AI hakuziondoi programu zilizounganishwa"
 
 #. Label of the warning_flow_agents_section (Section Break) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:142
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:142
 msgid "Warning: Turning AI On Starts Flow's Agents at Once"
 msgstr "Onyo: Kuwasha AI huanzisha mawakala wa Flow mara moja"
 
@@ -36094,7 +36049,7 @@ msgstr "Kurasa za wavuti kwa aina"
 msgid "Web Site"
 msgstr "Tovuti ya kanisa"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:242
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:242
 msgid "Webhooks and Server Scripts that send records to an AI service."
 msgstr "Webhooks na Server Scripts zinazotuma rekodi kwa huduma ya AI."
 
@@ -36270,7 +36225,7 @@ msgid "Well Done! You're well on your way to setting up your Church."
 msgstr "Hongera! Uko njiani kukamilisha usanidi wa kanisa lako."
 
 #. Description of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:5
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:5
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers read it. AI never changes the request; a person decides."
 msgstr "Kile ambacho AI ilipendekeza kwa hitaji jipya la maombi au hitaji jipya la utunzaji: aina yake, kiwango chake cha dharura, alama za tahadhari ilizozipata na, kwa hitaji la maombi, maneno kwa ajili ya kanisa zima. Ni watumiaji wa Utunzaji wa kichungaji wa kanisa, Wasimamizi wa kanisa na Wasimamizi wa mfumo tu wanaoisoma. AI haibadilishi kamwe hitaji; mtu ndiye anayeamua."
 
@@ -36340,8 +36295,8 @@ msgstr "Kile ambacho kanisa linahifadhi kukuhusu, na kile ambacho washirika weng
 msgid "What the guest said about themselves. A person added from the card is a Visitor whatever they picked."
 msgstr "Kile ambacho mgeni alisema kuhusu yeye mwenyewe. Mtu aliyeongezwa kutoka kwenye kadi ni Mgeni bila kujali alichochagua."
 
-#. Description of the 'Purpose' (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:47
+#. Description of the 'Purpose' (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:47
 msgid "What the message is about. Only people who allow this purpose get it."
 msgstr "Ujumbe unahusu nini. Ni watu wanaoruhusu madhumuni haya tu wanaoupokea."
 
@@ -36852,7 +36807,7 @@ msgid "Wherever Churchit asks for a Bible reference, type it the way you would w
 msgstr "Popote Churchit inapoomba rejea ya Biblia, iandike kama ungeiandika kawaida, k.m. John 3:16, rom 8:28-30 au Psalm 23. Tenganisha vifungu kadhaa kwa nukta-mkato: Romans 3:23; Ephesians 2:8-9. Unapoandika, dawati linapendekeza vifungu."
 
 #. Description of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:4
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:4
 msgid "Whether AI apps may connect to this site. Off by default: while it is off, Frappe's MCP server stays closed and churchit's own AI features do not run."
 msgstr "Kama programu za AI zinaruhusiwa kuunganishwa na tovuti hii. Imezimwa kwa chaguo-msingi: ikiwa imezimwa, seva ya MCP ya Frappe hubaki imefungwa na vipengele vya AI vya churchit yenyewe havifanyi kazi."
 
@@ -36928,8 +36883,8 @@ msgid "Who Is With You?"
 msgstr "Uko pamoja na nani?"
 
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
-#. (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:126
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:126
 msgid "Who can connect an AI app once MCP is open, and how to take that away."
 msgstr "Nani anaweza kuunganisha programu ya AI mara MCP inapofunguliwa, na jinsi ya kuondoa ruhusa hiyo."
 
@@ -37005,9 +36960,8 @@ msgstr "Kaya nzima"
 msgid "Whole household"
 msgstr "Kaya nzima"
 
-#. Description of the 'Reviewers' (Table) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:236
+#. Description of the 'Reviewers' (Table) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:236
 msgid "Whose AI runs suggest for each church's new requests."
 msgstr "Watu ambao AI hufanya kazi kwa niaba yao kutoa mapendekezo kwa maombi mapya ya kila kanisa."
 
@@ -37130,14 +37084,14 @@ msgstr "Makosa ya maneno"
 msgid "Wording Per Church"
 msgstr "Maneno kwa kila kanisa"
 
-#. Description of the 'Suggested Wording' (Small Text) field in DocType 'Cit
-#. Church AI Suggestion'
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:90
+#. Description of the 'Suggested Wording' (Small Text) field in DocType 'Cit AI
+#. Suggestion'
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:90
 msgid "Wording for the whole church that AI is asked to keep free of names, health and contact details. Check it. The request keeps its own text."
 msgstr "Maneno kwa ajili ya kanisa zima ambayo AI inaombwa kuyaweka bila majina, taarifa za afya na taarifa za mawasiliano. Yakague. Hitaji hubaki na maandishi yake."
 
 #. Description of a DocType
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:5
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:5
 msgid "Wording one church uses on its giving page and statements, instead of the site-wide text."
 msgstr "Maneno ambayo kanisa moja hutumia kwenye ukurasa wake wa utoaji na taarifa, badala ya maandishi ya tovuti nzima."
 
@@ -37250,11 +37204,11 @@ msgstr "Andika kitu kwanza."
 msgid "Write the Contact Address as mailto: and an email address, such as mailto:office@example.org."
 msgstr "Andika Anwani ya mawasiliano kama mailto: pamoja na anwani ya barua pepe, kama vile mailto:office@example.org."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:254
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:254
 msgid "Write the Subject and the Message before you send."
 msgstr "Andika Mada na Ujumbe kabla ya kutuma."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:250
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:250
 msgid "Write the Text before you send."
 msgstr "Andika Ujumbe mfupi kabla ya kutuma."
 
@@ -38026,12 +37980,12 @@ msgstr "Msimbo wa posta"
 msgid "ZPL Format"
 msgstr "Muundo wa ZPL"
 
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "Zebra Browser Print"
 msgstr "Zebra Browser Print"
 
@@ -38215,7 +38169,7 @@ msgid "nickname of first name"
 msgstr "jina la utani la jina la kwanza"
 
 #: churchit/ai/exposure.py:455
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:89
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:89
 msgid "no model"
 msgstr "hakuna modeli"
 
@@ -38318,7 +38272,7 @@ msgstr "alibatizwa siku ya {0} ya mwezi wa {1}, mwaka {2}, katika {3}."
 msgid "was received into membership at {0} on the {1} day of {2}, {3}."
 msgstr "alipokelewa kuwa mshirika wa {0} siku ya {1} ya mwezi wa {2}, mwaka {3}."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:110
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:110
 msgid "your church"
 msgstr "kanisa lako"
 
@@ -38677,7 +38631,7 @@ msgstr "Kadi {0}"
 msgid "{0} cards saved."
 msgstr "Kadi {0} zimehifadhiwa."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:295
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:295
 #, python-brace-format
 msgid "{0} characters."
 msgstr "Herufi {0}."
@@ -38722,7 +38676,7 @@ msgstr "{0} alifariki tarehe {1}, kabla ya tarehe ya rekodi hii ya {2}. Hakikish
 msgid "{0} does not carry contact tables"
 msgstr "{0} haina majedwali ya mawasiliano"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:269
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:269
 #, python-brace-format
 msgid "{0} does not get this message. Pick someone it goes to."
 msgstr "{0} hatapokea ujumbe huu. Chagua mtu atakayeupokea."
@@ -38987,7 +38941,7 @@ msgstr "{0} imeorodheshwa mara mbili. Tafadhali ondoa {1} iliyorudiwa."
 msgid "{0} is marked sensitive. Turn on Include Sensitive Missionaries in Bulletin Settings to feature them in a bulletin."
 msgstr "{0} amewekwa alama ya nyeti. Washa Jumuisha wamisionari nyeti katika Mipangilio ya kijarida ili aonyeshwe katika kijarida."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:109
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:109
 #, python-brace-format
 msgid "{0} is no longer an enabled desk user, so nobody reviews the new requests of {1}."
 msgstr "{0} si mtumiaji wa dawati aliyewezeshwa tena, kwa hiyo hakuna anayepitia maombi mapya ya {1}."
@@ -39229,7 +39183,7 @@ msgstr "Jumbe {0} zimetumwa."
 msgid "{0} min"
 msgstr "Dakika {0}"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:127
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:127
 #, python-brace-format
 msgid "{0} min {1} s"
 msgstr "dakika {0} sekunde {1}"
@@ -39284,7 +39238,7 @@ msgstr "{0} kati ya 100 kimejifunzwa, jaribio 1 bila kosa"
 msgid "{0} of 100 learned, {1} perfect runs"
 msgstr "Umekariri {0} kati ya 100, mara {1} bila kosa"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:83
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:83
 #, python-brace-format
 msgid "{0} of {1}"
 msgstr "{0} kati ya {1}"
@@ -39294,7 +39248,7 @@ msgstr "{0} kati ya {1}"
 msgid "{0} of {1} signed up so far"
 msgstr "Waliojisajili hadi sasa: {0} kati ya {1}"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:95
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:95
 #, python-brace-format
 msgid "{0} of {1} tasks passed in {2}."
 msgstr "Kazi {0} kati ya {1} zimefaulu ndani ya {2}."
@@ -39331,14 +39285,14 @@ msgid "{0} open"
 msgstr "{0} wazi"
 
 #: churchit/ai/exposure.py:136
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:123
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:123
 #: churchit/cit_people/page/rolodex/rolodex.js:1251
 #: churchit/public/js/ai_people.js:198 churchit/public/js/people_actions.js:329
 #, python-brace-format
 msgid "{0} people"
 msgstr "Watu {0}"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:290
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:290
 #, python-brace-format
 msgid "{0} people get this."
 msgstr "Watu {0} watapokea ujumbe huu."
@@ -39370,7 +39324,7 @@ msgstr "{0} amerekodi kwamba kikundi hakikukutana."
 msgid "{0} recorded the attendance: {1} present, {2} absent."
 msgstr "{0} amerekodi mahudhurio: {1} walikuwepo, {2} hawakuwepo."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:126
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:126
 #, python-brace-format
 msgid "{0} s"
 msgstr "sekunde {0}"
@@ -39564,7 +39518,7 @@ msgstr "{0}, chini ya darasa la chini kabisa la {1}."
 msgid "{0}, freely given"
 msgstr "{0}, imetolewa bure"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:88
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:88
 #, python-brace-format
 msgid "{0}, labelled {1}"
 msgstr "{0}, yenye alama {1}"

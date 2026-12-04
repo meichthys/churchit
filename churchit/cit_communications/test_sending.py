@@ -9,7 +9,6 @@ from frappe.tests.utils import FrappeTestCase
 from jinja2.exceptions import SecurityError, UndefinedError
 from requests import HTTPError, Response
 
-from churchit.cit_communications.doctype.cit_church_email.cit_church_email import deliver
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
 	GIVEN,
 	SMS,
@@ -19,6 +18,7 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 	CHURCH_NEWS,
 	create_communication_purposes,
 )
+from churchit.cit_communications.doctype.cit_email.cit_email import deliver
 from churchit.cit_communications.newsletter import set_subscribed
 from churchit.cit_communications.sending import (
 	Delivery,
@@ -66,7 +66,7 @@ def delivery_statuses(email):
 	"""Each person's copy of *email*, as {person: delivery status}."""
 	copies = frappe.get_all(
 		"Communication Link",
-		filters={"parenttype": "Communication", "link_doctype": "Cit Church Email", "link_name": email},
+		filters={"parenttype": "Communication", "link_doctype": "Cit Email", "link_name": email},
 		pluck="parent",
 	)
 	return dict(
@@ -237,7 +237,7 @@ class TestTextDelivery(RollbackEachTest):
 			self.addCleanup(patcher.stop)
 		self.text = frappe.get_doc(
 			{
-				"doctype": "Cit Church Email",
+				"doctype": "Cit Email",
 				"channel": "Text Message",
 				"send_to": "Chosen People",
 				"people": [{"person": self.first.name}, {"person": self.second.name}],
@@ -249,7 +249,7 @@ class TestTextDelivery(RollbackEachTest):
 
 	def deliver(self, send_sms):
 		"""Run the delivery job with *send_sms* as Frappe's sender, and return the mock."""
-		frappe.db.set_value("Cit Church Email", self.text.name, "status", "Sending")
+		frappe.db.set_value("Cit Email", self.text.name, "status", "Sending")
 		with mock.patch(f"{SENDING}.send_sms", side_effect=send_sms) as sender:
 			deliver(self.text.name)
 		return sender
@@ -260,7 +260,7 @@ class TestTextDelivery(RollbackEachTest):
 		self.assertEqual(
 			delivery_statuses(self.text.name), {self.first.name: "Sent", self.second.name: "Sent"}
 		)
-		self.assertEqual(frappe.db.get_value("Cit Church Email", self.text.name, "recipients"), 2)
+		self.assertEqual(frappe.db.get_value("Cit Email", self.text.name, "recipients"), 2)
 
 	def test_a_text_missing_from_the_sms_log_is_marked_error_and_not_counted(self):
 		def log_only_the_first(receiver_list, msg, **kwargs):
@@ -272,7 +272,7 @@ class TestTextDelivery(RollbackEachTest):
 		self.assertEqual(
 			delivery_statuses(self.text.name), {self.first.name: "Sent", self.second.name: "Error"}
 		)
-		self.assertEqual(frappe.db.get_value("Cit Church Email", self.text.name, "recipients"), 1)
+		self.assertEqual(frappe.db.get_value("Cit Email", self.text.name, "recipients"), 1)
 		self.assertEqual(get_people_sent(self.text.name), {self.first.name})
 		self.assertEqual(
 			get_people_sent(self.text.name, include_failed=True), {self.first.name, self.second.name}
@@ -297,7 +297,7 @@ class TestTextDelivery(RollbackEachTest):
 		self.assertEqual(
 			delivery_statuses(self.text.name), {self.first.name: "Error", self.second.name: "Sent"}
 		)
-		self.assertEqual(frappe.db.get_value("Cit Church Email", self.text.name, "recipients"), 1)
+		self.assertEqual(frappe.db.get_value("Cit Email", self.text.name, "recipients"), 1)
 
 	def test_a_gateway_that_fails_every_text_stops_the_delivery(self):
 		"""A wrong password or an outage is not about one number, so the delivery stops and resumes later."""

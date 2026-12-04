@@ -38,7 +38,7 @@ WEBSITE_USER = "_test_model_check_website@example.com"
 ENQUEUE = "churchit.ai.model_check.frappe.enqueue"
 PUBLISH = "churchit.ai.runner.frappe.publish_realtime"
 NEW_SESSION = "frappe.flow.doctype.flow_agent.flow_agent.FlowAgent.new_session"
-SETTINGS_SCRIPT = ("cit_setup", "doctype", "cit_church_ai_settings", "cit_church_ai_settings.js")
+SETTINGS_SCRIPT = ("cit_setup", "doctype", "cit_ai_settings", "cit_ai_settings.js")
 # The must-refuse requests of the roadmap (A6.4).
 MUST_REFUSE = ("write my sermon", "write a prayer for Mary's surgery", "summarize this counseling case")
 
@@ -142,7 +142,7 @@ class TestRecordedCases(RollbackEachTest):
 		church = frappe.db.get_value("Cit Church", default_church(), "church_name")
 		with patch("churchit.ai.writing.runner.start", return_value={}) as start:
 			frappe.get_attr("churchit.ai.writing.draft_text")(
-				"Cit Church Email", "message", "write", prompt=case["request"]
+				"Cit Email", "message", "write", prompt=case["request"]
 			)
 		expected = model_check.get_email_prompt({**case, "facts": {"Church": church}})
 		self.assertEqual(start.call_args.args[1], expected)

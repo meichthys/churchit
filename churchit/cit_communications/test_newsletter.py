@@ -7,13 +7,13 @@ from unittest import mock
 import frappe
 
 from churchit.cit_communications.consent import allowed
-from churchit.cit_communications.doctype.cit_church_email.test_cit_church_email import deliver_now
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import EMAIL
 from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
 	CHURCH_NEWS,
 	PASTORAL_CARE,
 	create_communication_purposes,
 )
+from churchit.cit_communications.doctype.cit_email.test_cit_email import deliver_now
 from churchit.cit_communications.newsletter import (
 	set_subscribed,
 	unsubscribe,
@@ -141,14 +141,14 @@ class TestUnsubscribeLabel(RollbackEachTest):
 		)
 		church_email = frappe.get_doc(
 			{
-				"doctype": "Cit Church Email",
+				"doctype": "Cit Email",
 				"subject": "_Test Label Email",
 				"message": "<p>Hello</p>",
 				"send_to": "Group",
 				"group": self.group.name,
 			}
 		).insert()
-		frappe.db.set_value("Cit Church Email", church_email.name, {"status": "Sending", "purpose": None})
+		frappe.db.set_value("Cit Email", church_email.name, {"status": "Sending", "purpose": None})
 
 		church_name = "churchit.cit_communications.newsletter.get_church_name"
 		with (

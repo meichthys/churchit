@@ -12,11 +12,11 @@ frappe.ui.form.on("Cit Group", {
 			email_members(frm, true),
 		).appendTo(grid.grid_buttons);
 
-		if (!frm.is_new() && frappe.model.can_create("Cit Church Email")) {
+		if (!frm.is_new() && frappe.model.can_create("Cit Email")) {
 			frm.add_custom_button(
 				__("Send Church Email"),
 				() =>
-					frappe.new_doc("Cit Church Email", {
+					frappe.new_doc("Cit Email", {
 						send_to: "Group",
 						group: frm.doc.name,
 						church: frm.doc.church,

@@ -26,8 +26,8 @@ FUNCTIONS = ast.FunctionDef | ast.AsyncFunctionDef
 READ_ONLY_METHODS = {
 	"CitBudget.add_all_expense_types": "adds lines to the browser's copy; the user saves the form",
 	"CitBudget.get_progress": "totals the expenses the budget tracks",
-	"CitChurchEmail.get_preview": "renders one copy of the message for the reader to look at",
-	"CitChurchEmail.get_recipient_count": "counts the people the message would go to",
+	"CitEmail.get_preview": "renders one copy of the message for the reader to look at",
+	"CitEmail.get_recipient_count": "counts the people the message would go to",
 	"CitMissionary.add_family": "adds rows to the browser's copy; the user saves the form",
 }
 

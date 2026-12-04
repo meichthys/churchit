@@ -26,7 +26,7 @@ def click_unsubscribe_link(method: str = "POST", **params) -> None:
 				create=True,
 			),
 		):
-			unsubscribe(doctype="Cit Church Email", name="x", **params)
+			unsubscribe(doctype="Cit Email", name="x", **params)
 	finally:
 		frappe.set_user("Administrator")
 

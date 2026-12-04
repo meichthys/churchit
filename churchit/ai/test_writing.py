@@ -78,7 +78,7 @@ class TestPurposes(WritingTestCase):
 		writing.extend_bootinfo(bootinfo)
 		fields = bootinfo.churchit["ai_writing"]
 
-		self.assertEqual(fields["Cit Church Email"]["message"]["actions"], writing.TEXT_ACTIONS)
+		self.assertEqual(fields["Cit Email"]["message"]["actions"], writing.TEXT_ACTIONS)
 		self.assertEqual(fields["Web Page"]["main_section"], {"actions": ("alt_text",), "public_only": True})
 
 
@@ -86,7 +86,7 @@ class TestDraftText(WritingTestCase):
 	def test_a_church_email_starts_a_writer_run_without_church_records(self):
 		frappe.set_user(MANAGER)
 		start = self.draft(
-			doctype="Cit Church Email", fieldname="message", action="write", prompt="Invite all to the picnic"
+			doctype="Cit Email", fieldname="message", action="write", prompt="Invite all to the picnic"
 		)
 
 		prompt = start.call_args.args[1]
@@ -102,7 +102,7 @@ class TestDraftText(WritingTestCase):
 		frappe.set_user(MANAGER)
 		text = '<p>Hello <b>{{ first_name }}</b>, see <a href="https://example.org">this</a>.</p><ul><li>One</li></ul>'
 		prompt = self.draft(
-			doctype="Cit Church Email", fieldname="message", action="shorten", text=text
+			doctype="Cit Email", fieldname="message", action="shorten", text=text
 		).call_args.args[1]
 
 		data = prompt.split('<data source="current text">')[1]
@@ -185,9 +185,9 @@ class TestDraftText(WritingTestCase):
 	def test_requests_it_cannot_draft_are_refused(self):
 		frappe.set_user(MANAGER)
 		self.refused(doctype="Cit Person", fieldname="first_name", action="write", prompt="x")
-		self.refused(doctype="Cit Church Email", fieldname="message", action="alt_text")
-		self.refused(doctype="Cit Church Email", fieldname="message", action="write")
-		self.refused(doctype="Cit Church Email", fieldname="message", action="shorten", text=" ")
+		self.refused(doctype="Cit Email", fieldname="message", action="alt_text")
+		self.refused(doctype="Cit Email", fieldname="message", action="write")
+		self.refused(doctype="Cit Email", fieldname="message", action="shorten", text=" ")
 
 	def test_a_reader_without_write_and_a_website_user_are_refused(self):
 		event = make_event("_Test Writing Read Only", church=self.church).name
@@ -200,14 +200,14 @@ class TestDraftText(WritingTestCase):
 			name=event,
 		)
 		frappe.set_user(WEBSITE_USER)
-		self.refused(frappe.PermissionError, doctype="Cit Church Email", fieldname="message", action="write")
+		self.refused(frappe.PermissionError, doctype="Cit Email", fieldname="message", action="write")
 
 	def test_nothing_runs_while_ai_is_off(self):
 		frappe.db.set_single_value(SETTINGS, "enabled", 0)
 		frappe.set_user(MANAGER)
 		self.refused(
 			frappe.PermissionError,
-			doctype="Cit Church Email",
+			doctype="Cit Email",
 			fieldname="message",
 			action="write",
 			prompt="x",

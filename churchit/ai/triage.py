@@ -45,7 +45,7 @@ from churchit.church_scope import church_filters, is_multi_church
 from churchit.cit_people.ai_actions import JSON_ONLY, to_paragraphs
 from churchit.cit_people.followup import CARD, WORKFLOW
 from churchit.cit_prayers.prayer_access import PRAYER_REQUEST, PRIVATE
-from churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion import (
+from churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion import (
 	SUGGESTION_DOCTYPE,
 	set_suggestion,
 )
@@ -465,7 +465,7 @@ def draft_email(card: str) -> dict:
 		"people": [{"person": record.person}],
 		**email,
 	}
-	return make_draft("Cit Church Email", values, source=_(SUGGESTION))
+	return make_draft("Cit Email", values, source=_(SUGGESTION))
 
 
 def get_suggested_email(card: Document) -> dict | None:

@@ -28,7 +28,7 @@ SCALAR_TYPES = (str, int, float, bool, type(None))
 # Fields whose save sends a message, found in each controller.
 SENDING_FIELDS = {
 	# ChurchEmail.send moves the status, and Send At moves a scheduled message.
-	"Cit Church Email": ("status", "send_after"),
+	"Cit Email": ("status", "send_after"),
 	# MinistryTeamAssignment.on_update emails the team coordinator when the status becomes Declined.
 	"Cit Ministry Team Assignment": ("status",),
 	# followup.start_cards opens cards on an active workflow, and its actions send email and texts.

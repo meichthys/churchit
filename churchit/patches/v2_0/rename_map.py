@@ -5,7 +5,8 @@
 
 The rename patch and scripts/rename_to_cit.py read these maps, so that both rename the same names.
 
-- DOCTYPES: each churchit doctype, old name to new name.
+- DOCTYPES: each churchit doctype, old name to new name. Nine doctypes that develop first named "Cit Church ..."
+  also map that name, after the released one, so that a site that migrated develop gets the new name.
 - MODULES: each churchit module, old name to new name. Its folder is the scrubbed name.
 - RECORDS: the other shipped records that change their name, by record doctype.
 - FIELDS: the fields that change their name, by the new name of their doctype.
@@ -35,18 +36,18 @@ DOCTYPES = {
 	"Check-In Settings": "Cit Check-In Settings",
 	"Check-In Tag Format": "Cit Check-In Tag Format",
 	"Church": "Cit Church",
-	"Church AI Blocked DocType": "Cit Church AI Blocked DocType",
-	"Church AI Reviewer": "Cit Church AI Reviewer",
-	"Church AI Settings": "Cit Church AI Settings",
-	"Church AI Suggestion": "Cit Church AI Suggestion",
+	"Church AI Blocked DocType": "Cit AI Blocked DocType",
+	"Church AI Reviewer": "Cit AI Reviewer",
+	"Church AI Settings": "Cit AI Settings",
+	"Church AI Suggestion": "Cit AI Suggestion",
 	"Church Asset": "Cit Asset",
 	"Church Budget": "Cit Budget",
-	"Church Bulletin Sections": "Cit Church Bulletin Sections",
-	"Church Check In Printer": "Cit Church Check In Printer",
-	"Church Email": "Cit Church Email",
-	"Church Email Person": "Cit Church Email Person",
+	"Church Bulletin Sections": "Cit Bulletin Sections",
+	"Church Check In Printer": "Cit Check In Printer",
+	"Church Email": "Cit Email",
+	"Church Email Person": "Cit Email Person",
 	"Church Features": "Cit Features",
-	"Church Giving Wording": "Cit Church Giving Wording",
+	"Church Giving Wording": "Cit Giving Wording",
 	"Church Location": "Cit Location",
 	"Church Skill": "Cit Skill",
 	"Church Task": "Cit Task",
@@ -190,6 +191,16 @@ DOCTYPES = {
 	"Visitation Log": "Cit Visitation Log",
 	"Website Page Switch": "Cit Website Page Switch",
 	"Weekly Metrics": "Cit Weekly Metrics",
+	# The names that develop gave these doctypes before "Church" was dropped from them.
+	"Cit Church AI Blocked DocType": "Cit AI Blocked DocType",
+	"Cit Church AI Reviewer": "Cit AI Reviewer",
+	"Cit Church AI Settings": "Cit AI Settings",
+	"Cit Church AI Suggestion": "Cit AI Suggestion",
+	"Cit Church Bulletin Sections": "Cit Bulletin Sections",
+	"Cit Church Check In Printer": "Cit Check In Printer",
+	"Cit Church Email": "Cit Email",
+	"Cit Church Email Person": "Cit Email Person",
+	"Cit Church Giving Wording": "Cit Giving Wording",
 }
 
 MODULES = {
@@ -248,7 +259,7 @@ FIELDS = {
 		"show_upcoming_functions": "show_upcoming_events",
 		"upcoming_functions_days": "upcoming_events_days",
 	},
-	"Cit Church Bulletin Sections": {
+	"Cit Bulletin Sections": {
 		"show_upcoming_functions": "show_upcoming_events",
 		"upcoming_functions_days": "upcoming_events_days",
 	},

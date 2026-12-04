@@ -342,7 +342,7 @@ MANUAL_SHOTS = [
 	ManualShot("study/bible-memory", "/desk/cit-bible-memory-item/BMEM-000001", FORM_TOP),
 	ManualShot("study/bible-reader", "/desk/bible", PAGE, height=640),
 	ManualShot("study/translations", "/desk/cit-bible-translation", LIST, height=480),
-	ManualShot("communications/church-emails", "/desk/cit-church-email/EML-0001", FORM_TOP),
+	ManualShot("communications/church-emails", "/desk/cit-email/EML-0001", FORM_TOP),
 	ManualShot("communications/bulletins", "/desk/cit-bulletin/BUL-0001", FORM_TOP),
 	ManualShot("communications/consent", "/desk/cit-communication-consent/CONS-00001", FORM_TOP),
 	ManualShot("operations/rooms", "/desk/cit-room/ROOM-0001", FORM_TOP),

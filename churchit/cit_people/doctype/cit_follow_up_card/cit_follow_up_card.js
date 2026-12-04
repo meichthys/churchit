@@ -60,7 +60,7 @@ function add_draft_email_button(frm) {
 	if (
 		!has_email ||
 		!frappe.boot.churchit?.ai?.on ||
-		!frappe.model.can_create("Cit Church Email")
+		!frappe.model.can_create("Cit Email")
 	)
 		return;
 	frm.add_custom_button(__("Draft the Email"), () =>

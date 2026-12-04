@@ -71,7 +71,7 @@ from churchit.cit_people.doctype.cit_person.cit_person import (
 from churchit.cit_people.followup import CARD, OPEN, close_quietly
 from churchit.cit_people.membership import INACTIVE, living_people_filter
 from churchit.cit_people.person_data_map import LinkedRecord, get_records_naming, linked_records
-from churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion import delete_suggestion
+from churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion import delete_suggestion
 from churchit.contacts import CONTACT_TABLES, stop_sharing_from
 from churchit.questions import clear_answers, get_answer_tables
 

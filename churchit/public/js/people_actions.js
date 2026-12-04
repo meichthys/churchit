@@ -47,7 +47,7 @@ frappe.provide("churchit.people_actions");
 			},
 			new_church_email: {
 				label: __("New Church Email"),
-				is_allowed: frappe.model.can_create("Cit Church Email"),
+				is_allowed: frappe.model.can_create("Cit Email"),
 				run: new_church_email,
 			},
 			email: {
@@ -269,7 +269,7 @@ frappe.provide("churchit.people_actions");
 	function new_church_email(people) {
 		frappe
 			.xcall(`${LIST_ACTIONS}.new_church_email`, { people })
-			.then((name) => frappe.set_route("Form", "Cit Church Email", name));
+			.then((name) => frappe.set_route("Form", "Cit Email", name));
 	}
 
 	function mark_inactive(people, done) {
