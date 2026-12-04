@@ -256,7 +256,7 @@ class TestReading(FrappeTestCase):
 		self.assertEqual(scripture.get_default_translation(root), self.free)
 
 	def seeded_translation(self, abbreviation):
-		"""A free translation inserted the way after_install seeds one: no text yet, no job queued."""
+		"""A free translation inserted the way the setup wizard adds one: no text yet, no job queued."""
 		doc = frappe.get_doc(
 			{
 				"doctype": "Cit Bible Translation",
