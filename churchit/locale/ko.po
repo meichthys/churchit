@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-03 11:43-0856\n"
-"PO-Revision-Date: 2026-12-01 00:37-1904\n"
+"POT-Creation-Date: 2026-12-04 00:31-0656\n"
+"PO-Revision-Date: 2026-12-01 00:37-2056\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: ko\n"
 "Language-Team: church@meichthys.com\n"
@@ -3173,13 +3173,13 @@ msgid "1 missionary not shown for their safety"
 msgstr "안전을 위해 선교사 1명을 표시하지 않음"
 
 #: churchit/ai/exposure.py:136
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:123
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:123
 #: churchit/cit_people/page/rolodex/rolodex.js:1251
 #: churchit/public/js/ai_people.js:198 churchit/public/js/people_actions.js:329
 msgid "1 person"
 msgstr "1명"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:289
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:289
 msgid "1 person gets this."
 msgstr "1명이 받습니다."
 
@@ -7419,7 +7419,7 @@ msgstr "돌봄 요청은 누군가에게 실제적인 도움이 필요하다는 
 msgid "A Church Email sends one message to many people at once, by email or by text message. Each person gets their own copy, so no one sees the other addresses or numbers. Churchit leaves out the people who asked not to get this kind of message."
 msgstr "교회 이메일은 하나의 메시지를 이메일이나 문자 메시지로 많은 사람에게 한 번에 보냅니다. 각 사람이 자신의 사본을 받으므로 아무도 다른 사람의 주소나 번호를 볼 수 없습니다. Churchit은 이런 종류의 메시지를 받지 않겠다고 한 사람을 제외합니다."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:44
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:44
 msgid "A Church Manager sends this message."
 msgstr "교회 관리자가 이 메시지를 보냅니다."
 
@@ -7470,7 +7470,7 @@ msgstr ""
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
 msgstr "가족은 하나의 가정입니다. 곧 부모와 자녀처럼 함께 사는 사람들입니다. 가족에는 가정의 주소, 사진, 각 사람의 가정 내 역할, 체크인 후 자녀를 데려갈 수 있는 사람이 들어 있습니다. 한 사람은 한 가정에만 속할 수 있습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:255
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:255
 msgid "A Flow knowledge source with the Source Type DocType copies records into a knowledge base: each record of its Reference DocType that matches its Filters, with the fields in its Content Fields. Flow does not check who may read each record. It sends the copied text to the embedding model that is set in Flow, and copies the changed records again at each sync, each day when Auto Sync is on."
 msgstr "Source Type이 DocType인 Flow 지식 소스는 기록을 지식 베이스로 복사합니다: Reference DocType의 기록 중 Filters에 맞는 각 기록을 Content Fields에 있는 필드와 함께 복사합니다. Flow는 각 기록을 누가 읽을 수 있는지 확인하지 않습니다. 복사한 글을 Flow에 설정된 임베딩 모델로 보내며, 동기화할 때마다(Auto Sync가 켜져 있으면 매일) 변경된 기록을 다시 복사합니다."
 
@@ -7848,7 +7848,7 @@ msgstr "관련된 목적을 가진 사람들의 모임입니다(예: 주일학�
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
 msgstr ""
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:160
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:160
 msgid "A connected AI app can see and change everything that its user can see and change. A hosted AI app sends everything it reads to the company that runs it."
 msgstr "연결된 AI 앱은 그 사용자가 보고 변경할 수 있는 모든 것을 보고 변경할 수 있습니다. 호스팅 AI 앱은 읽은 모든 내용을 그 앱을 운영하는 회사로 보냅니다."
 
@@ -7998,12 +7998,12 @@ msgid "A headcount cannot be negative."
 msgstr "인원수는 음수일 수 없습니다."
 
 #. Description of the 'I Understand What an AI App Can See, Change and Send'
-#. (Check) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:66
+#. (Check) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:66
 msgid "A hosted AI app sends what it reads to its company. Needed to turn AI on."
 msgstr "호스팅 AI 앱은 읽은 내용을 그 회사로 보냅니다. AI를 켜려면 체크해야 합니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:182
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:182
 msgid "A hosted AI app, such as Claude, ChatGPT or Gemini, sends everything it reads to the company that runs it. That company's terms then apply to your church's data."
 msgstr "Claude, ChatGPT, Gemini 같은 호스팅 AI 앱은 읽은 모든 내용을 그 앱을 운영하는 회사로 보냅니다. 그러면 교회의 데이터에 그 회사의 약관이 적용됩니다."
 
@@ -8101,7 +8101,7 @@ msgstr "자료의 링크입니다(예: 다른 사이트에 있는 녹음)."
 msgid "A list remembers the filters and the sort that you last used on it. The number next to <b>Filters</b> at the top of the list shows how many filters are on. Click the x next to it to clear them. A shortcut with a count, or a link from another page, also puts its filter on the list."
 msgstr "목록은 마지막으로 사용한 필터와 정렬을 기억합니다. 목록 위쪽의 <b>필터</b> 옆 숫자는 적용된 필터의 수를 보여 줍니다. 옆의 x를 클릭하면 필터가 지워집니다. 개수가 표시된 바로 가기나 다른 페이지의 링크도 목록에 필터를 적용합니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:185
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:185
 msgid "A local AI model on your own computer, for example in Ollama or LM Studio, keeps the data on that computer."
 msgstr "Ollama나 LM Studio 같은, 내 컴퓨터에서 실행하는 로컬 AI 모델은 데이터를 그 컴퓨터에 둡니다."
 
@@ -8174,7 +8174,7 @@ msgid "A message needs the saved record it is about."
 msgstr "메시지가 다루는 기록이 먼저 저장되어 있어야 합니다."
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:5
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:5
 msgid "A message the church sends to many people at once, by email or by text: everyone whose Status is Active, only the active members, the members of one Group, a smart list or people you choose. Each person gets their own copy, and only people who allow its Purpose get it. An email has a link to stop the church's emails, and files attached to it are sent with it."
 msgstr "교회가 여러 사람에게 한 번에 이메일이나 문자로 보내는 메시지입니다. 받는 대상은 상태가 활성인 모든 사람, 활성 등록 교인만, 한 그룹의 그룹원, 스마트 목록 또는 직접 선택한 교인입니다. 각 사람은 따로 한 통씩 받으며, 메시지의 목적을 허용한 사람만 받습니다. 이메일에는 교회 이메일 수신을 중단하는 링크가 있고, 첨부한 파일도 함께 발송됩니다."
 
@@ -8660,8 +8660,8 @@ msgstr "교인이 가질 수 있는 재능, 관심사 또는 영적 은사입니
 msgid "A slide in a Sermon: a document from the Church App, or a passage of Scripture"
 msgstr "설교의 슬라이드 하나로, 교회 앱의 문서나 성경 본문을 보여 줍니다"
 
-#. Description of the 'Smart List' (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:125
+#. Description of the 'Smart List' (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:125
 msgid "A smart list: a saved Report Builder list of people or a saved Attendance Count."
 msgstr "스마트 목록: 저장된 보고서 빌더 교인 목록 또는 저장된 출석 인원 보고서입니다."
 
@@ -8771,15 +8771,15 @@ msgstr "워크플로는 카드가 시작되거나, 단계에 도달하거나, �
 msgid "A {0} keeps its ID. To combine two records of one {0}, merge one into the other."
 msgstr "{0}은(는) ID가 바뀌지 않습니다. 한 {0}의 기록 두 개를 합치려면 하나를 다른 하나에 병합하십시오."
 
-#. Label of the exposure_html (HTML) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:311
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:261
+#. Label of the exposure_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:311
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:261
 msgid "AI Access"
 msgstr "AI 접근"
 
-#. Label of the exposure_section (Section Break) field in DocType 'Cit Church
-#. AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:256
+#. Label of the exposure_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:256
 msgid "AI Access on This Site"
 msgstr "이 사이트의 AI 접근"
 
@@ -8872,7 +8872,7 @@ msgstr "AI가 카드에서 표시를 찾지 못했습니다."
 msgid "AI found no name on this card. Check the photo, or read it again."
 msgstr "AI가 이 카드에서 이름을 찾지 못했습니다. 사진을 확인하거나 다시 읽으십시오."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:239
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:239
 msgid "AI in other apps on this site, such as Frappe Builder, Frappe Assistant Core and Raven."
 msgstr "Frappe Builder, Frappe Assistant Core, Raven 등 이 사이트의 다른 앱에 있는 AI."
 
@@ -8930,8 +8930,8 @@ msgid "AI suggests and never replies or assigns. Use a suggestion only after you
 msgstr "AI는 제안만 하며, 답장하거나 배정하지 않습니다. 제안은 확인한 후에만 사용하십시오."
 
 #. Description of the 'Suggest Next Steps on New Requests' (Check) field in
-#. DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:230
+#. DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:230
 msgid "AI suggests next steps on new requests for a reviewer. It never replies."
 msgstr "AI가 검토자를 위해 새 요청에 다음 단계를 제안합니다. AI는 요청에 절대 답하지 않습니다."
 
@@ -8956,8 +8956,8 @@ msgid "API keys"
 msgstr "API 키"
 
 #. Description of the 'Warning: No Switch Stops Every Use of AI' (Section
-#. Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:163
+#. Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:163
 msgid "API keys, copy and paste, other apps' AI and browser assistants."
 msgstr "API 키, 복사해 붙여 넣기, 다른 앱의 AI, 브라우저 도우미."
 
@@ -9033,10 +9033,10 @@ msgid "Accounting"
 msgstr "회계"
 
 #. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
-#. Church Giving Wording'
 #. Giving Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:39
+#. Giving Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:121
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:39
 msgid "Acknowledgment Text"
 msgstr "감사 문구"
 
@@ -9075,7 +9075,7 @@ msgid "Action items"
 msgstr "실행 항목"
 
 #. Label of the actions (Table) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:28
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:28
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.js:28
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.js:138
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:218
@@ -9133,16 +9133,14 @@ msgid "Active Member"
 msgstr "활성 등록 교인"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
-#. Settings'
+#. Sections'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
-#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Church
-#. Bulletin Sections'
-#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Church
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
+#. Settings'
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
 #. Label of the active_members (Int) field in DocType 'Cit Weekly Metrics'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:130
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:163
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:130
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:74
 msgid "Active Members"
 msgstr "활성 등록 교인"
@@ -9151,13 +9149,13 @@ msgstr "활성 등록 교인"
 msgid "Active Only"
 msgstr "활성만"
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
 msgid "Active People"
 msgstr "모든 활성 교인"
 
-#. Description of the 'Send To' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:106
+#. Description of the 'Send To' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:106
 msgid "Active People is everyone whose Status is Active. Active Members is only those whose Membership is Member. People who have died, and anyone who does not allow the Purpose, are always left out."
 msgstr "모든 활성 교인은 상태가 활성인 모든 사람입니다. 활성 등록 교인은 교인 등록이 '등록 교인'인 사람만입니다. 별세한 사람과 목적을 허용하지 않은 사람은 항상 제외됩니다."
 
@@ -9690,9 +9688,8 @@ msgstr "가정의 성인"
 msgid "Adult: a responsible adult of the household. Other Adult: lives here without authority over the children. Child: a dependent. Filled from the relationship and age when left blank."
 msgstr "성인: 가정의 책임 있는 성인입니다. 기타 성인: 이 가정에 살지만 자녀에 대한 권한은 없습니다. 자녀: 부양받는 사람입니다. 비워 두면 관계와 나이로 채워집니다."
 
-#. Option for the 'Household Members' (Select) field in DocType 'Cit Church
-#. Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:157
+#. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:157
 msgid "Adults"
 msgstr "성인"
 
@@ -9701,9 +9698,8 @@ msgstr "성인"
 msgid "Adults already collect, so only an Other Adult or someone outside the household can be added, once for each family. Deleting a family deletes its Authorized Pickups. Verify Pickup at the Check-In Station shows these people with their photos (see the <a href=\"/desk/manual%3A-ministries\">Ministries manual</a>). Only Church Manager and Church People Editor users of the family's church can open Authorized Pickups. Do not write custody details in the notes: use a Pickup Restriction."
 msgstr "성인은 이미 자녀를 데려갈 수 있으므로, 기타 성인이나 가정 밖의 사람만 가족마다 한 번씩 추가할 수 있습니다. 가족을 삭제하면 그 가족의 인계 허용자도 삭제됩니다. 체크인 스테이션의 인계 확인은 이 사람들을 사진과 함께 보여 줍니다(<a href=\"/desk/manual%3A-ministries\">사역 매뉴얼</a> 참조). 인계 허용자는 그 가족이 속한 교회의 교회 관리자 사용자와 교회 교인 편집자 사용자만 열 수 있습니다. 양육권 관련 내용은 메모에 적지 말고 인계 제한을 사용하십시오."
 
-#. Option for the 'Household Members' (Select) field in DocType 'Cit Church
-#. Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:157
+#. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:157
 msgid "Adults and Other Adults"
 msgstr "성인 및 기타 성인"
 
@@ -9794,11 +9790,11 @@ msgstr "선교 단체 이름"
 msgid "Agent Instructions"
 msgstr "에이전트 지침"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:300
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:300
 msgid "Agent Instructions already name the Churchit guide."
 msgstr "에이전트 지침에 이미 Churchit 안내서가 들어 있습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:299
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:299
 msgid "Agent Instructions now name the Churchit guide."
 msgstr "에이전트 지침에 이제 Churchit 안내서가 들어 있습니다."
 
@@ -9966,8 +9962,8 @@ msgid "Also block everyone in this person's family."
 msgstr "이 사람의 가족 모두도 함께 봉사 불가로 지정합니다."
 
 #. Description of the 'Include Their Households' (Check) field in DocType 'Cit
-#. Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:146
+#. Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:146
 msgid "Also send to the people in each recipient's Family. Each person gets one copy."
 msgstr "각 수신자의 가족에 속한 사람에게도 보냅니다. 각 사람은 한 통씩 받습니다."
 
@@ -10057,23 +10053,22 @@ msgstr "결제할 금액"
 msgid "Amount spent against this expense type within the budget period (computed)."
 msgstr "예산 기간 안에 이 지출 항목으로 지출된 금액(자동 계산)."
 
-#. Label of the warning_app_html (HTML) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:98
+#. Label of the warning_app_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:98
 msgid "An AI App Can See and Change What Its User Can"
 msgstr "AI 앱은 사용자의 권한만큼 보고 변경할 수 있습니다"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:177
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:177
 msgid "An AI app can change records as fast as it can read them, many records in the time a person changes one."
 msgstr "AI 앱은 기록을 읽는 속도만큼 빠르게 기록을 변경할 수 있어서, 사람이 기록 하나를 변경하는 동안 많은 기록을 변경할 수 있습니다."
 
 #. Description of the 'Warning: An AI App Can See and Change What Its User Can'
-#. (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:90
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:90
 msgid "An AI app works as the person who connected it."
 msgstr "AI 앱은 그 앱을 연결한 사람으로 작동합니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:174
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:174
 msgid "An AI app works as the person who connected it. It can see and change everything that person can see and change in the desk. If the person can read care notes, counseling, medical notes, giving or the details of children, the AI app can read them too."
 msgstr "AI 앱은 그 앱을 연결한 사람으로 작동합니다. 그 사람이 데스크에서 보고 변경할 수 있는 모든 것을 보고 변경할 수 있습니다. 그 사람이 돌봄 메모, 상담, 건강 메모, 헌금 또는 어린이의 세부 정보를 읽을 수 있다면 AI 앱도 읽을 수 있습니다."
 
@@ -10248,12 +10243,11 @@ msgstr "긴급 요청은 기도 목록과 주보에서 맨 먼저 나오고, 이
 
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_anniversaries (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:243
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:105
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:112
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:105
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_people/report/church_directory_report/church_directory.html:600
 #: churchit/templates/print_formats/bulletin.html:199
@@ -10262,11 +10256,10 @@ msgid "Anniversaries"
 msgstr "결혼기념일"
 
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the anniversary_scope (Select) field in DocType 'Cit Church
-#. Bulletin Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:136
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:169
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:136
 msgid "Anniversaries For"
 msgstr "결혼기념일 대상"
 
@@ -11255,10 +11248,10 @@ msgid "Bank Reconciliation Report"
 msgstr "은행 대조 보고서"
 
 #. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
-#. Church Giving Wording'
 #. Giving Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:42
+#. Giving Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:90
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:42
 msgid "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off."
 msgstr "계좌 이체, 자동 이체 또는 우편 발송 정보. 헌금하기 페이지는 온라인 헌금이 꺼져 있어도 이 텍스트를 양식 아래에 표시합니다."
 
@@ -11306,8 +11299,8 @@ msgstr "다음 한계를 분명히 알아 두십시오:"
 msgid "Beats per minute."
 msgstr "분당 박자 수입니다."
 
-#. Label of the intro_html (HTML) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:50
+#. Label of the intro_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:50
 msgid "Before You Turn AI On"
 msgstr "AI를 켜기 전에"
 
@@ -11482,12 +11475,11 @@ msgid "Birthday: {0}"
 msgstr "생일: {0}"
 
 #. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin'
+#. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin Sections'
 #. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin Settings'
-#. Label of the show_birthdays (Check) field in DocType 'Cit Church Bulletin
-#. Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:237
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:99
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:106
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:99
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_people/report/church_directory_report/church_directory.html:580
 #: churchit/templates/print_formats/bulletin.html:194
@@ -11496,11 +11488,10 @@ msgid "Birthdays"
 msgstr "생일"
 
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the birthday_scope (Select) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:129
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:162
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:129
 msgid "Birthdays For"
 msgstr "생일 대상"
 
@@ -11550,9 +11541,9 @@ msgid "Blocked"
 msgstr "차단됨"
 
 #. Label of the blocked_knowledge_doctypes (Table MultiSelect) field in DocType
-#. 'Cit Church AI Settings'
+#. 'Cit AI Settings'
 #: churchit/ai/flow_switch.py:236
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:196
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:196
 msgid "Blocked from Flow Knowledge"
 msgstr "Flow 지식에서 차단"
 
@@ -11695,17 +11686,17 @@ msgid "Browse all sermons"
 msgstr "모든 설교 보기"
 
 #. Label of the user_agent (Data) field in DocType 'Cit Push Subscription'
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
 #: churchit/cit_communications/doctype/cit_push_subscription/cit_push_subscription.json:50
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "Browser"
 msgstr "브라우저"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:245
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:245
 msgid "Browser extensions and browser assistants that read the desk page."
 msgstr "데스크 페이지를 읽는 브라우저 확장 프로그램과 브라우저 도우미."
 
@@ -11875,7 +11866,7 @@ msgstr "통화"
 msgid "Call this one"
 msgstr "이 번호로 연락받기"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:233
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:233
 msgid "Calls to the REST API with an API key. A key gives a script or an AI tool its owner's access, so a System Manager makes keys only for people they trust."
 msgstr "API 키로 REST API를 호출하는 경우. 키는 스크립트나 AI 도구에 그 소유자의 접근 권한을 주므로, 시스템 관리자는 신뢰하는 사람에게만 키를 만들어 줍니다."
 
@@ -12260,8 +12251,8 @@ msgid "Charts and recordings for rehearsal. The team of an event with this song 
 msgstr "연습용 악보와 녹음입니다. 이 찬양이 있는 행사의 팀은 사역팀 페이지에서 이 자료를 봅니다."
 
 #. Description of the 'Warning: Turning AI On Starts Flow's Agents at Once'
-#. (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:139
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:139
 msgid "Chats and triggers start at once, and frappe/Flow can change what you can."
 msgstr "채팅과 트리거가 즉시 시작되며, frappe/Flow는 사용자가 변경할 수 있는 것을 변경할 수 있습니다."
 
@@ -12379,9 +12370,9 @@ msgstr "먼저 그 사람의 교인 기록에서 <b>교회</b> 필드를 확인�
 msgid "Check the Date"
 msgstr "날짜 확인"
 
-#. Label of the check_models (Button) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:61
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:251
+#. Label of the check_models (Button) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:61
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:251
 msgid "Check the Models"
 msgstr "모델 점검"
 
@@ -12648,13 +12639,13 @@ msgstr "성인, 어린이처럼 각 참석자가 고를 선택 항목입니다. 
 msgid "Choose 0 or more times a month."
 msgstr "한 달 횟수는 0 이상으로 선택하십시오."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:111
 msgid "Choose Another Reviewer"
 msgstr "다른 검토자 선택"
 
-#. Label of the warning_turning_on_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_turning_on_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:134
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:134
 msgid "Choose Who Can Use AI Before You Turn It On"
 msgstr "AI를 켜기 전에 AI를 사용할 수 있는 사람을 정하십시오"
 
@@ -12762,7 +12753,7 @@ msgstr "배치 {0}에 사용할 장소를 선택하십시오."
 msgid "Choose a room or some equipment to book."
 msgstr "예약할 장소나 장비를 선택하십시오."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:75
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:75
 msgid "Choose a smart list: a saved Report Builder list of people or a saved Attendance Count."
 msgstr "스마트 목록을 선택하십시오: 저장된 보고서 빌더 교인 목록 또는 저장된 출석 인원 보고서입니다."
 
@@ -12881,31 +12872,31 @@ msgstr "코드 악보"
 msgid "ChordPro"
 msgstr "ChordPro"
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
 msgid "Chosen People"
 msgstr "선택한 교인"
 
 #. Label of the church (Link) field in DocType 'Cit Bulletin'
-#. Label of the church (Link) field in DocType 'Cit Church Bulletin Sections'
-#. Label of the church (Link) field in DocType 'Cit Church Email'
+#. Label of the church (Link) field in DocType 'Cit Bulletin Sections'
 #. Label of the church (Link) field in DocType 'Cit Communication Consent'
+#. Label of the church (Link) field in DocType 'Cit Email'
 #. Label of the church (Link) field in DocType 'Cit Alms Request'
 #. Label of the church (Link) field in DocType 'Cit Budget'
-#. Label of the church (Link) field in DocType 'Cit Church Giving Wording'
 #. Label of the church (Link) field in DocType 'Cit Collection'
 #. Label of the church (Link) field in DocType 'Cit Expense'
 #. Label of the church (Link) field in DocType 'Cit Fund'
 #. Label of the church (Link) field in DocType 'Cit Fund Transfer'
 #. Label of the church (Link) field in DocType 'Cit Giving Gateway'
 #. Label of the church (Link) field in DocType 'Cit Giving Statement'
+#. Label of the church (Link) field in DocType 'Cit Giving Wording'
 #. Label of the church (Link) field in DocType 'Cit GL Account Mapping'
 #. Label of the church (Link) field in DocType 'Cit Online Donation'
 #. Label of the church (Link) field in DocType 'Cit Pledge'
 #. Label of the church (Link) field in DocType 'Cit Pledge Campaign'
 #. Label of the church (Link) field in DocType 'Cit Vendor'
 #. Label of the church (Link) field in DocType 'Cit Belief'
-#. Label of the church (Link) field in DocType 'Cit Church Check In Printer'
+#. Label of the church (Link) field in DocType 'Cit Check In Printer'
 #. Label of the church (Link) field in DocType 'Cit Counseling Case'
 #. Label of the church (Link) field in DocType 'Cit Event'
 #. Label of the church (Link) field in DocType 'Cit Event Check-In'
@@ -12947,8 +12938,8 @@ msgstr "선택한 교인"
 #. Label of the church (Link) field in DocType 'Cit Prayer'
 #. Label of the church (Link) field in DocType 'Cit Prayer Request'
 #. Label of a field in the prayer-request-anonymous Web Form
-#. Label of the church (Link) field in DocType 'Cit Church AI Reviewer'
-#. Label of the church (Link) field in DocType 'Cit Church AI Suggestion'
+#. Label of the church (Link) field in DocType 'Cit AI Reviewer'
+#. Label of the church (Link) field in DocType 'Cit AI Suggestion'
 #. Label of the church (Link) field in DocType 'Cit Form Response'
 #. Label of the church (Link) field in DocType 'Cit Question Set'
 #. Label of a Sidebar Item
@@ -12959,18 +12950,18 @@ msgstr "선택한 교인"
 #. Label of the church (Link) field in DocType 'Cit Weekly Metrics'
 #: churchit/ai/writing.py:283 churchit/church_scope.py:256
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:60
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:37
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:59
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:37
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:48
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:59
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:122
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.json:37
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:23
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:45
 #: churchit/cit_finances/doctype/cit_expense/cit_expense.json:42
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:47
 #: churchit/cit_finances/doctype/cit_fund_transfer/cit_fund_transfer.json:52
 #: churchit/cit_finances/doctype/cit_giving_gateway/cit_giving_gateway.json:54
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:55
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:23
 #: churchit/cit_finances/doctype/cit_gl_account_mapping/cit_gl_account_mapping.json:55
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:62
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:36
@@ -12978,7 +12969,7 @@ msgstr "선택한 교인"
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:43
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:38
 #: churchit/cit_foundations/report/churches/churches.py:21
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:28
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:28
 #: churchit/cit_ministries/doctype/cit_counseling_case/cit_counseling_case.json:50
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:120
 #: churchit/cit_ministries/doctype/cit_event_check_in/cit_event_check_in.json:67
@@ -13022,8 +13013,8 @@ msgstr "선택한 교인"
 #: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:45
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:46
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:58
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:18
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:47
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:18
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:47
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:40
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:65
 #: churchit/cit_setup/sidebar/settings/settings.json:34
@@ -13037,11 +13028,11 @@ msgstr "선택한 교인"
 msgid "Church"
 msgstr "교회"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:150
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:150
 msgid "Church AI Settings apply to every church. You can turn AI off, turn the suggestions off and block more DocTypes. Only a System Manager or a Church Manager with no church restriction can turn AI or the suggestions on, remove a DocType from a list or change the reviewers."
 msgstr "교회 AI 설정은 모든 교회에 적용됩니다. AI를 끄고, 제안을 끄고, 문서 유형을 더 차단할 수 있습니다. AI나 제안을 켜고, 목록에서 문서 유형을 제거하고, 검토자를 변경하는 일은 시스템 관리자나 교회 제한이 없는 교회 관리자만 할 수 있습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:153
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:153
 msgid "Church AI Settings apply to every church. You can turn AI off. Only a System Manager or a Church Manager with no church restriction can turn it on."
 msgstr "교회 AI 설정은 모든 교회에 적용됩니다. AI를 끌 수 있습니다. AI를 켜는 일은 시스템 관리자나 교회 제한이 없는 교회 관리자만 할 수 있습니다."
 
@@ -13182,12 +13173,11 @@ msgstr "교회 연혁 제목"
 
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_church_image (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:215
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:81
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:84
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:81
 msgid "Church Image"
 msgstr "교회 이미지"
 
@@ -13207,14 +13197,13 @@ msgstr "교회 소개"
 
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_church_roles (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:191
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:57
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:60
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:57
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_customizations/custom/about_us_settings.json:96
 #: churchit/templates/print_formats/bulletin.html:92
@@ -13230,9 +13219,9 @@ msgstr "교회 생활"
 #. Title of an Onboarding Step
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:284
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:224
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:232
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:149
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:60
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:232
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:168
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.json:131
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:194
@@ -13324,8 +13313,8 @@ msgstr "교회 생활"
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:230
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:62
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:63
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:287
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:116
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:287
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:116
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:229
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:154
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:182
@@ -13441,7 +13430,7 @@ msgstr "교회 사무실 사용자는 교회 이메일과 주보를 작성합니
 #: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:137
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:256
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:81
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:121
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:121
 msgid "Church Pastoral Care"
 msgstr "교회 목양"
 
@@ -13462,9 +13451,9 @@ msgstr "교회 목양, 교회 관리자, 시스템 관리자 사용자는 요청
 
 #. Name of a role
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:302
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:250
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:159
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:72
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:250
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:253
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:319
 #: churchit/cit_people/doctype/cit_authorized_pickup/cit_authorized_pickup.json:106
@@ -13521,9 +13510,9 @@ msgstr "교회 직책"
 
 #. Name of a role
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:294
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:242
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:174
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:67
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:242
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:123
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:328
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:753
@@ -13581,7 +13570,7 @@ msgstr "교회 직책"
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:268
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:72
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:73
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:293
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:293
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:204
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:188
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:178
@@ -13636,13 +13625,12 @@ msgstr "교회 사용자"
 
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_church_verse (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:209
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:75
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:78
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:75
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:277
 msgid "Church Verse"
 msgstr "교회 대표 말씀"
@@ -13835,14 +13823,14 @@ msgstr "Churchit은 자체 AI 기능에서 이런 텍스트를 지시가 아닌 
 msgid "Churchit places the pin only while <b>Look Up Addresses for the Map</b> is on in <b>People Settings</b>. It is on unless your church turns it off. When it is off, place the pin by hand."
 msgstr "Churchit은 <b>교인 설정</b>에서 <b>지도용 주소 조회</b>가 켜져 있을 때만 핀을 놓습니다. 교회가 끄지 않는 한 켜져 있습니다. 꺼져 있으면 핀을 직접 놓으십시오."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:82
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:82
 #, python-brace-format
 msgid "Churchit recommends keeping {0} in Only for Local or Zero Retention Models. Churchit's own AI features can now send these records to a model labelled No training."
 msgstr "Churchit은 {0}을(를) '로컬 또는 보관 안 함 모델 전용'에 두기를 권장합니다. 이제 Churchit 자체 AI 기능이 이 기록을 학습 안 함 라벨이 붙은 모델로 보낼 수 있습니다."
 
 #. Description of the 'Blocked from Flow Knowledge' (Table MultiSelect) field
-#. in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:193
+#. in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:193
 msgid "Churchit refuses a Flow knowledge source that reads one of these."
 msgstr "Churchit은 이 문서 유형 중 하나를 읽는 Flow 지식 소스를 거부합니다."
 
@@ -13851,7 +13839,7 @@ msgstr "Churchit은 이 문서 유형 중 하나를 읽는 Flow 지식 소스를
 msgid "Churchit refuses a booking that clashes with another booking of the same room, unless both bookings have Can Share Room ticked. It names the bookings in the way, with their purpose and time. It counts the bookings of other churches but does not name them."
 msgstr ""
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:261
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:261
 msgid "Churchit refuses a new knowledge source, or a change that makes one read, on a DocType in the Blocked from Flow Knowledge list below. A source that is already saved keeps its daily copy: the AI Access panel lists it."
 msgstr "Churchit은 아래 'Flow 지식에서 차단' 목록에 있는 문서 유형에 대한 새 지식 소스나, 소스가 그 문서 유형을 읽게 만드는 변경을 거부합니다. 이미 저장된 소스는 매일 복사본을 계속 만듭니다: AI 접근 패널에 표시됩니다."
 
@@ -13916,7 +13904,7 @@ msgstr "Churchit에는 주일 오전 예배, 기도회, 성찬, 세례, 그룹 �
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit이 이 사이트의 AI 접근(MCP)을 껐습니다"
 
-#: churchit/patches/v2_0/finish_rename_to_cit.py:56
+#: churchit/patches/v2_0/finish_rename_to_cit.py:72
 #: churchit/patches/v2_0/rename_to_cit.py:135
 #: churchit/patches/v2_0/rename_to_cit.py:239
 msgid "Churchit update stopped"
@@ -13940,8 +13928,8 @@ msgid "Churchit's AI features leave this record out, because its church or the p
 msgstr "이 기록의 교회 또는 기록의 대상자가 요청했으므로 churchit의 AI 기능은 이 기록을 제외합니다."
 
 #. Description of the 'Only for Local or Zero Retention Models' (Table
-#. MultiSelect) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:211
+#. MultiSelect) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:211
 msgid "Churchit's AI features send these only to Local or Zero retention models."
 msgstr "Churchit의 AI 기능은 이 기록을 로컬 또는 보관 안 함 모델로만 보냅니다."
 
@@ -13949,7 +13937,7 @@ msgstr "Churchit의 AI 기능은 이 기록을 로컬 또는 보관 안 함 모�
 msgid "Churchit's AI writes study helpers for a sermon, never a sermon or a prayer."
 msgstr "Churchit의 AI는 설교를 위한 공부 도우미를 작성하며, 설교나 기도문은 절대 작성하지 않습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:189
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:189
 msgid "Churchit's own AI buttons and suggestions send the records that they name, and only to a model whose privacy label allows them: No training, Zero retention or Local, and for a DocType in Only for Local or Zero Retention Models, Zero retention or Local."
 msgstr "Churchit 자체 AI 버튼과 제안은 각각 지정한 기록만 보내며, 개인정보 라벨이 허용하는 모델로만 보냅니다. 허용되는 라벨은 학습 안 함, 보관 안 함 또는 로컬이며, '로컬 또는 보관 안 함 모델 전용'에 있는 문서 유형은 보관 안 함 또는 로컬입니다."
 
@@ -13968,9 +13956,29 @@ msgstr "Churchit 자체 AI 기능입니다. Flow가 있는 Frappe에서만 Write
 msgid "Churchit's own people spreadsheet, one row per person, for Data Import. Download its template from a new Data Import. It keeps no records: each row adds or updates a Person, their Family and their Address."
 msgstr "데이터 가져오기용 Churchit 교인 스프레드시트로, 한 행에 한 사람씩 입력합니다. 새 데이터 가져오기에서 템플릿을 다운로드하십시오. 기록을 따로 보관하지 않으며, 각 행은 교인, 가족, 주소를 추가하거나 업데이트합니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:55
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:55
 msgid "Churchit's sample tasks, with made-up data, run one after another on the models of the Writer and Private Work agents. A hosted model bills each task, and a local model can take an hour, so keep the dialog open until the result shows. Each task leaves a chat in your Flow chat list. Start the check?"
 msgstr "Churchit의 예시 작업이 가상의 데이터로 Writer 및 Private Work 에이전트의 모델에서 차례로 실행됩니다. 호스팅 모델은 작업마다 요금을 청구하고 로컬 모델은 한 시간이 걸릴 수 있으므로, 결과가 표시될 때까지 창을 열어 두십시오. 작업마다 Flow 채팅 목록에 채팅이 하나씩 남습니다. 점검을 시작하시겠습니까?"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_blocked_doctype/cit_ai_blocked_doctype.json:27
+msgid "Cit AI Blocked DocType"
+msgstr "교회 AI 차단 문서 유형"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:38
+msgid "Cit AI Reviewer"
+msgstr "교회 AI 검토자"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:270
+msgid "Cit AI Settings"
+msgstr "교회 AI 설정"
+
+#. Name of a DocType
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:104
+msgid "Cit AI Suggestion"
+msgstr "교회 AI 제안"
 
 #. Name of a DocType
 #: churchit/cit_people/doctype/cit_address_type/cit_address_type.json:20
@@ -14048,6 +14056,11 @@ msgid "Cit Bulletin Role"
 msgstr "주보 직책"
 
 #. Name of a DocType
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:151
+msgid "Cit Bulletin Sections"
+msgstr "교회 주보 구성"
+
+#. Name of a DocType
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:205
 msgid "Cit Bulletin Settings"
 msgstr "주보 설정"
@@ -14073,6 +14086,11 @@ msgid "Cit Case Type"
 msgstr "사례 유형"
 
 #. Name of a DocType
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:84
+msgid "Cit Check In Printer"
+msgstr "교회 체크인 프린터"
+
+#. Name of a DocType
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:216
 msgid "Cit Check-In Settings"
 msgstr "체크인 설정"
@@ -14089,51 +14107,6 @@ msgstr "체크인 이름표 형식"
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:295
 msgid "Cit Church"
 msgstr "교회"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_blocked_doctype/cit_church_ai_blocked_doctype.json:27
-msgid "Cit Church AI Blocked DocType"
-msgstr "교회 AI 차단 문서 유형"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:38
-msgid "Cit Church AI Reviewer"
-msgstr "교회 AI 검토자"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:270
-msgid "Cit Church AI Settings"
-msgstr "교회 AI 설정"
-
-#. Name of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:104
-msgid "Cit Church AI Suggestion"
-msgstr "교회 AI 제안"
-
-#. Name of a DocType
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:151
-msgid "Cit Church Bulletin Sections"
-msgstr "교회 주보 구성"
-
-#. Name of a DocType
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:84
-msgid "Cit Church Check In Printer"
-msgstr "교회 체크인 프린터"
-
-#. Name of a DocType
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:208
-msgid "Cit Church Email"
-msgstr "교회 이메일"
-
-#. Name of a DocType
-#: churchit/cit_communications/doctype/cit_church_email_person/cit_church_email_person.json:28
-msgid "Cit Church Email Person"
-msgstr "교회 이메일 수신자"
-
-#. Name of a DocType
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:54
-msgid "Cit Church Giving Wording"
-msgstr "교회 헌금 문구"
 
 #. Name of a DocType
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:168
@@ -14211,9 +14184,19 @@ msgid "Cit Donation"
 msgstr "헌금 기록"
 
 #. Name of a DocType
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:208
+msgid "Cit Email"
+msgstr "교회 이메일"
+
+#. Name of a DocType
 #: churchit/cit_people/doctype/cit_email_address/cit_email_address.json:96
 msgid "Cit Email Address"
 msgstr "이메일 주소"
+
+#. Name of a DocType
+#: churchit/cit_communications/doctype/cit_email_person/cit_email_person.json:28
+msgid "Cit Email Person"
+msgstr "교회 이메일 수신자"
 
 #. Name of a DocType
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:20
@@ -14400,6 +14383,11 @@ msgstr "헌금 내역서"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:80
 msgid "Cit Giving Statement Line"
 msgstr "헌금 내역서 항목"
+
+#. Name of a DocType
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:54
+msgid "Cit Giving Wording"
+msgstr "교회 헌금 문구"
 
 #. Name of a DocType
 #: churchit/cit_people/doctype/cit_group/cit_group.json:251
@@ -15278,8 +15266,8 @@ msgid "Connected apps"
 msgstr "연결된 앱"
 
 #. Description of the 'Warning: Turning AI Off Does Not Sign Out Connected
-#. Apps' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:151
+#. Apps' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:151
 msgid "Connected apps keep their tokens, and API keys keep working."
 msgstr "연결된 앱은 토큰을 유지하고, API 키도 계속 작동합니다."
 
@@ -15361,15 +15349,14 @@ msgstr "연락처 정보"
 #. Label of the show_contact_information (Check) field in DocType 'Cit
 #. Bulletin'
 #. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_contact_information (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:179
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:45
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:48
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:45
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:63
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:135
 msgid "Contact Information"
@@ -15980,11 +15967,10 @@ msgstr "조회 일수"
 msgid "Days Before the Visit"
 msgstr "심방 전 일수"
 
+#. Label of the celebration_days (Int) field in DocType 'Cit Bulletin Sections'
 #. Label of the celebration_days (Int) field in DocType 'Cit Bulletin Settings'
-#. Label of the celebration_days (Int) field in DocType 'Cit Church Bulletin
-#. Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:143
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:181
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:143
 msgid "Days From Event Date"
 msgstr "행사 날짜부터의 일수"
 
@@ -16540,13 +16526,12 @@ msgstr ""
 "\n"
 "역할 프로필이 없는 사용자는 데스크를 열 수 없습니다. 시스템 관리자가 사용자를 만들 수 있습니다."
 
-#. Label of the document_type (Link) field in DocType 'Cit Church AI Blocked
-#. DocType'
-#: churchit/cit_setup/doctype/cit_church_ai_blocked_doctype/cit_church_ai_blocked_doctype.json:16
+#. Label of the document_type (Link) field in DocType 'Cit AI Blocked DocType'
+#: churchit/cit_setup/doctype/cit_ai_blocked_doctype/cit_ai_blocked_doctype.json:16
 msgid "DocType"
 msgstr "문서 유형"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:140
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:140
 #, python-brace-format
 msgid "DocTypes added to the list: {0}."
 msgstr "목록에 추가된 문서 유형: {0}."
@@ -16630,10 +16615,10 @@ msgstr "QR 코드 다운로드"
 msgid "Downloading"
 msgstr "다운로드 중"
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 #. Label of the draft (JSON) field in DocType 'Cit Connection Card Photo'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:91
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:105
 #: churchit/public/js/ai_people.js:93 churchit/public/js/ai_people.js:113
@@ -16965,9 +16950,9 @@ msgstr "바로 가기"
 msgid "Em"
 msgstr "Em"
 
-#. Option for the 'Send As' (Select) field in DocType 'Cit Church Email'
 #. Option for the 'Channel' (Select) field in DocType 'Cit Communication
 #. Consent'
+#. Option for the 'Send As' (Select) field in DocType 'Cit Email'
 #. Label of the email (Data) field in DocType 'Cit Giving Import'
 #. Label of the email (Data) field in DocType 'Cit Giving Statement'
 #. Label of the email (Data) field in DocType 'Cit Online Donation'
@@ -16987,8 +16972,8 @@ msgstr "Em"
 #. Question'
 #. Label of a Sidebar Item
 #. Label of a field in the form Web Form
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:42
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:62
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:42
 #: churchit/cit_finances/doctype/cit_giving_import/cit_giving_import.json:81
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:104
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement_list.js:146
@@ -17690,17 +17675,14 @@ msgid "Every {0} years"
 msgstr "{0}년마다"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
-#. Settings'
+#. Sections'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
-#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Church
-#. Bulletin Sections'
-#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Church
-#. Option for the 'Household Members' (Select) field in DocType 'Cit Church
-#. Email'
+#. Settings'
+#. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
 #. Option for the 'Checks Apply To' (Select) field in DocType 'Cit Group'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:130
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:163
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:130
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:157
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:157
 #: churchit/cit_people/doctype/cit_group/cit_group.json:179
 msgid "Everyone"
 msgstr "모두"
@@ -17731,13 +17713,13 @@ msgstr "모두 체크인했습니다. 오늘은 이 코드가 다시 필요하�
 msgid "Everyone sees the records of their own church, and nothing of the others. Someone at a branch sees that branch's events, prayer requests and giving. The main church's records stay out of their way, and theirs stay out of the main church's."
 msgstr "모든 사람은 자기 교회의 기록을 보며, 다른 교회의 기록은 전혀 보지 않습니다. 지교회의 사람은 그 지교회의 행사, 기도 요청, 헌금을 봅니다. 본 교회의 기록은 그 사람에게 보이지 않고, 그 지교회의 기록도 본 교회에 보이지 않습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:258
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:258
 msgid "Everyone who chats with an agent that has the knowledge base can read the copied text, whatever their own permissions. A chat and an AI app work with the person's own permissions, but a knowledge base does not. So set Roles on each agent that has a knowledge base. An agent with no Roles is open to every Flow User, and System Managers can use every agent. A sub-agent works for everyone who can use the agent that has it, so set Roles on that agent too."
 msgstr "지식 베이스가 있는 에이전트와 채팅하는 모든 사람은 자신의 권한과 관계없이 복사된 글을 읽을 수 있습니다. 채팅과 AI 앱은 해당 사람 자신의 권한으로 작동하지만, 지식 베이스는 그렇지 않습니다. 따라서 지식 베이스가 있는 각 에이전트에 Roles를 설정하십시오. Roles가 없는 에이전트는 모든 Flow User에게 열려 있으며, 시스템 관리자는 모든 에이전트를 사용할 수 있습니다. 하위 에이전트는 그 하위 에이전트를 가진 에이전트를 사용할 수 있는 모든 사람을 위해 작동하므로, 그 에이전트에도 Roles를 설정하십시오."
 
 #. Description of the 'Warning: Flow Knowledge Copies Records Without Checking
-#. Permissions' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:176
+#. Permissions' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:176
 msgid "Everyone who uses an agent can read what its knowledge copied."
 msgstr "에이전트를 사용하는 모든 사람이 그 지식이 복사한 내용을 읽을 수 있습니다."
 
@@ -17968,7 +17950,7 @@ msgstr "F#m"
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:73
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:48
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:85
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:111
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:92
 msgid "Failed"
 msgstr "실패"
@@ -18196,8 +18178,8 @@ msgstr "비워 두면 조회 유형의 유효 기간으로 채워집니다."
 msgid "Filled on the primary row only, so a Notification goes to one address."
 msgstr "알림이 한 주소로만 가도록 기본 행에만 채워집니다."
 
-#. Description of the 'Template' (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:166
+#. Description of the 'Template' (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:166
 msgid "Fills in the Subject and Message. You can change them after. Only templates that use the person placeholders are listed. A System Manager adds templates."
 msgstr "제목과 메시지를 채웁니다. 나중에 바꿀 수 있습니다. 교인 자리 표시자를 사용하는 템플릿만 표시됩니다. 템플릿은 시스템 관리자가 추가합니다."
 
@@ -18386,10 +18368,10 @@ msgstr "첫 방문자"
 msgid "Fixed Fee"
 msgstr "고정 수수료"
 
-#. Label of the suggested_flags (Small Text) field in DocType 'Cit Church AI
+#. Label of the suggested_flags (Small Text) field in DocType 'Cit AI
 #. Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:88
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:85
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:85
 msgid "Flags"
 msgstr "주의 신호"
 
@@ -18397,15 +18379,15 @@ msgstr "주의 신호"
 msgid "Flow"
 msgstr "Flow"
 
-#. Label of the knowledge_section (Section Break) field in DocType 'Cit Church
-#. AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:190
+#. Label of the knowledge_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:190
 msgid "Flow Knowledge"
 msgstr "Flow 지식"
 
-#. Label of the warning_knowledge_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_knowledge_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:184
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:184
 msgid "Flow Knowledge Copies Records Without Checking Permissions"
 msgstr "Flow 지식은 권한을 확인하지 않고 기록을 복사합니다"
 
@@ -18720,7 +18702,7 @@ msgstr "Frappe의 AI 에이전트는 이후 버전의 Frappe에서 제공됩니�
 msgid "Frappe's AI agents in the desk. A chat works with the person's own permissions. While AI is off, Flow refuses new chats, new messages except Administrator's, triggers and new knowledge sources. It still shows its chat button to Flow Users, and then says that no agent is enabled."
 msgstr "데스크에서 쓰는 Frappe의 AI 에이전트입니다. 채팅은 해당 사람 자신의 권한으로 작동합니다. AI가 꺼져 있는 동안 Flow는 새 채팅, Administrator 외의 새 메시지, 트리거, 새 지식 소스를 거부합니다. 그래도 Flow User에게는 채팅 버튼을 계속 보여 주며, 누르면 사용 설정된 에이전트가 없다고 알립니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:214
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:214
 msgid "Frappe's general assistant agent, frappe/Flow, can add, change and delete every record that the person can. To stop that, clear Enabled on it in the Flow Agent list right after you turn AI on. While AI is off, a System Manager cannot open an agent."
 msgstr "Frappe의 일반 도우미 에이전트인 frappe/Flow는 해당 사람이 할 수 있는 모든 기록 추가, 변경, 삭제를 할 수 있습니다. 이를 막으려면 AI를 켠 직후 Flow 에이전트 목록에서 이 에이전트의 사용 체크를 해제하십시오. AI가 꺼져 있는 동안에는 시스템 관리자가 에이전트를 열 수 없습니다."
 
@@ -19444,8 +19426,8 @@ msgstr "졸업 연도"
 msgid "Greetings in the name of our Lord Jesus Christ."
 msgstr "우리 주 예수 그리스도의 이름으로 문안드립니다."
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#. Label of the group (Link) field in DocType 'Cit Church Email'
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#. Label of the group (Link) field in DocType 'Cit Email'
 #. Label of the group (Link) field in DocType 'Cit Event'
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Sign-Up Discount'
 #. Label of the group (Link) field in DocType 'Cit Ministry'
@@ -19455,8 +19437,8 @@ msgstr "우리 주 예수 그리스도의 이름으로 문안드립니다."
 #. Label of the group (Link) field in DocType 'Cit Group Join Request'
 #. Label of the group (Link) field in DocType 'Cit Person Group'
 #. Label of the group (Link) field in DocType 'Cit Bible Memory Item'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:119
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:119
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:160
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:25
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:94
@@ -19566,7 +19548,7 @@ msgstr "그룹은 필수입니다."
 msgid "Group not found."
 msgstr "그룹을 찾을 수 없습니다."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:104
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:104
 #, python-brace-format
 msgid "Group {0} belongs to another church."
 msgstr "그룹 {0}은(는) 다른 교회 소속입니다."
@@ -19624,7 +19606,7 @@ msgstr "게스트"
 msgid "Guest: a visitor added at the station. Volunteer: someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
 msgstr "게스트: 스테이션에서 추가한 방문자입니다. 봉사자: 행사에서 섬기는 사람입니다. 봉사자에게는 인계 코드가 발급되지 않고 후속 관리 카드도 만들어지지 않습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:195
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:195
 msgid "Guests and members write prayer requests, connection cards, forms and emails. This text can hold instructions meant for the AI. Keep the AI app's setting that asks you before every change turned on, and read each change before you approve it."
 msgstr "방문자와 교인은 기도 요청, 환영 카드, 양식, 이메일을 씁니다. 이 글에는 AI를 노린 지시가 들어 있을 수 있습니다. 변경할 때마다 먼저 묻는 AI 앱의 설정을 켜 두고, 각 변경을 승인하기 전에 읽으십시오."
 
@@ -19891,9 +19873,8 @@ msgstr "집 주소"
 msgid "Home and mailing address"
 msgstr "집 주소 및 우편 주소"
 
-#. Label of the warning_data_html (HTML) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:110
+#. Label of the warning_data_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:110
 msgid "Hosted AI Sends What It Reads to Another Company"
 msgstr "호스팅 AI는 읽은 내용을 다른 회사로 보냅니다"
 
@@ -19924,11 +19905,11 @@ msgstr "가정 주소"
 msgid "Household ID"
 msgstr "가정 ID"
 
-#. Label of the household_roles (Select) field in DocType 'Cit Church Email'
+#. Label of the household_roles (Select) field in DocType 'Cit Email'
 #. Label of the household_members (Table) field in DocType 'Cit Connection
 #. Card'
 #. Label of a field in the connection-card Web Form
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:156
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:156
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:144
 #: churchit/cit_people/web_form/connection_card/connection_card.json:95
 msgid "Household Members"
@@ -20037,8 +20018,8 @@ msgstr "행사 날짜 이후 며칠 안의 행사를 다가오는 행사로 표�
 msgid "How many minutes before an Event starts the self check-in kiosk and pre check-in codes accept it. They stop when the Event ends."
 msgstr "셀프 체크인 키오스크와 사전 체크인 코드가 행사 시작 몇 분 전부터 체크인을 받을지 정합니다. 행사가 끝나면 받지 않습니다."
 
-#. Description of the 'Number Sent' (Int) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:92
+#. Description of the 'Number Sent' (Int) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:92
 msgid "How many people it was sent to."
 msgstr "이 메시지가 발송된 사람 수입니다."
 
@@ -20120,8 +20101,8 @@ msgstr "찬송가"
 msgid "I Am"
 msgstr "저는"
 
-#. Label of the acknowledged (Check) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:69
+#. Label of the acknowledged (Check) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:69
 msgid "I Understand What an AI App Can See, Change and Send"
 msgstr "AI 앱이 보고, 변경하고, 보낼 수 있는 내용을 이해합니다"
 
@@ -20548,15 +20529,15 @@ msgid "Include Branch Churches"
 msgstr "지교회 포함"
 
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
+#. Bulletin Sections'
 #. Bulletin Settings'
-#. Church Bulletin Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:123
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:150
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:123
 msgid "Include Sensitive Missionaries"
 msgstr "보안 선교사 포함"
 
-#. Label of the include_household (Check) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:149
+#. Label of the include_household (Check) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:149
 msgid "Include Their Households"
 msgstr "수신자의 가정 포함"
 
@@ -20981,11 +20962,10 @@ msgstr "소그룹, 반, 자조 모임 같은 그룹의 종류입니다. 유형�
 msgid "Label"
 msgstr "라벨"
 
+#. Label of the label_height (Float) field in DocType 'Cit Check In Printer'
 #. Label of the label_height (Float) field in DocType 'Cit Check-In Settings'
-#. Label of the label_height (Float) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:70
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:92
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:70
 msgid "Label Height (in)"
 msgstr "라벨 높이(인치)"
 
@@ -20997,11 +20977,10 @@ msgstr "라벨 설정자"
 msgid "Label Set On"
 msgstr "라벨 설정일"
 
+#. Label of the label_width (Float) field in DocType 'Cit Check In Printer'
 #. Label of the label_width (Float) field in DocType 'Cit Check-In Settings'
-#. Label of the label_width (Float) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:65
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:84
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:65
 msgid "Label Width (in)"
 msgstr "라벨 너비(인치)"
 
@@ -21268,9 +21247,9 @@ msgstr "비워 두면 모든 대상에서 시작합니다. 스마트 목록에 �
 msgid "Leave blank to use the budget covering today"
 msgstr "비워 두면 오늘이 포함된 예산을 사용합니다"
 
-#. Description of the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:34
+#. Description of the 'Name Tag Printing' (Select) field in DocType 'Cit Check
+#. In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:34
 msgid "Leave blank to use the method set above."
 msgstr "위에서 설정한 방법을 사용하려면 비워 두십시오."
 
@@ -21280,8 +21259,8 @@ msgstr "위에서 설정한 방법을 사용하려면 비워 두십시오."
 msgid "Leave empty to repeat with no end."
 msgstr "끝없이 반복하려면 비워 두십시오."
 
-#. Description of the 'Send At' (Datetime) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:77
+#. Description of the 'Send At' (Datetime) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:77
 msgid "Leave empty to send it when you click Send, or pick a time to send it then."
 msgstr "보내기를 클릭할 때 발송하려면 비워 두고, 정한 시간에 발송하려면 시간을 선택하십시오."
 
@@ -21299,8 +21278,8 @@ msgstr "사이트 통화를 사용하려면 비워 두십시오."
 msgid "Leave group"
 msgstr "그룹 나가기"
 
-#. Description of the 'Church' (Link) field in DocType 'Cit Church AI Reviewer'
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:14
+#. Description of the 'Church' (Link) field in DocType 'Cit AI Reviewer'
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:14
 msgid "Leave it empty on a site with one church."
 msgstr "교회가 하나뿐인 사이트에서는 비워 두십시오."
 
@@ -21361,12 +21340,12 @@ msgstr "원장"
 msgid "Left"
 msgstr "왼쪽"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:177
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:177
 #, python-brace-format
 msgid "Left out because emails to them came back: {0}."
 msgstr "이메일이 반송되어 제외되었습니다: {0}."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:143
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:143
 #, python-brace-format
 msgid "Left out because they did not agree to get {0} by text: {1}."
 msgstr "{0} 관련 문자 수신에 동의하지 않아 제외되었습니다: {1}."
@@ -21376,12 +21355,12 @@ msgstr "{0} 관련 문자 수신에 동의하지 않아 제외되었습니다: {
 msgid "Left out because they do not allow email: {0}."
 msgstr "이메일 수신을 허용하지 않아 제외됨: {0}."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:164
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:164
 #, python-brace-format
 msgid "Left out because they do not allow {0} by email: {1}."
 msgstr "{0} 관련 이메일을 허용하지 않아 제외되었습니다: {1}."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:171
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:171
 #, python-brace-format
 msgid "Left out because they stopped all emails from the church: {0}."
 msgstr "교회의 모든 이메일 수신을 중단하여 제외되었습니다: {0}."
@@ -22509,10 +22488,10 @@ msgid "Merging…"
 msgstr "병합 중…"
 
 #. Label of the section_break_message (Section Break) field in DocType 'Cit
-#. Church Email'
-#. Label of the message (Text Editor) field in DocType 'Cit Church Email'
+#. Email'
+#. Label of the message (Text Editor) field in DocType 'Cit Email'
 #. Label of the message (Small Text) field in DocType 'Cit Group Join Request'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:162
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:162
 #: churchit/cit_communications/sending.py:292
 #: churchit/cit_people/doctype/cit_follow_up_action/cit_follow_up_action.py:57
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:91
@@ -22585,9 +22564,8 @@ msgstr "최소 학년"
 
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_ministries (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #. Title of an Onboarding Step
 #. Name of a report
 #. Title of a Sidebar
@@ -22596,8 +22574,8 @@ msgstr "최소 학년"
 #. Label of a number card in the Ministries Workspace
 #. Label of the enable_ministries (Check) field in DocType 'Cit Features'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:203
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:69
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:72
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:69
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_ministries/onboarding_step/ministry/ministry.json:20
 #: churchit/cit_ministries/report/ministries/ministries.json:20
@@ -22798,12 +22776,11 @@ msgstr "선교사 상태"
 #. Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
-#. Settings'
-#. Label of the show_missionary (Check) field in DocType 'Cit Church Bulletin
 #. Sections'
+#. Settings'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:147
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:87
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:94
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:87
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/templates/print_formats/bulletin.html:204
 #: churchit/www/bulletins.html:33
@@ -22867,9 +22844,9 @@ msgstr "휴대폰 번호"
 msgid "Mode"
 msgstr "모드"
 
-#. Label of the model_check_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:246
+#. Label of the model_check_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:246
 msgid "Model Check"
 msgstr "모델 점검"
 
@@ -23113,12 +23090,12 @@ msgstr "이름 접미사"
 msgid "Name Tag Format"
 msgstr "이름표 형식"
 
+#. Label of the name_tag_printing (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Label of the name_tag_printing (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Label of the name_tag_printing (Select) field in DocType 'Cit Church Check
-#. In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:38
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:46
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:38
 msgid "Name Tag Printing"
 msgstr "이름표 인쇄"
 
@@ -23216,12 +23193,12 @@ msgstr "기금 잔액 마이너스"
 msgid "Net"
 msgstr "순액"
 
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "Network Printer"
 msgstr "네트워크 프린터"
 
@@ -23490,9 +23467,9 @@ msgstr "사진 없음"
 msgid "No Statements Made"
 msgstr "생성된 내역서 없음"
 
-#. Label of the warning_no_switch_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_no_switch_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:171
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:171
 msgid "No Switch Stops Every Use of AI"
 msgstr "모든 AI 사용을 멈추는 스위치는 없습니다"
 
@@ -23594,7 +23571,7 @@ msgstr "{0}에 표시할 수 있는 필드가 없습니다."
 msgid "No email address for {0}"
 msgstr "{0}의 이메일 주소가 없습니다"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:182
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:182
 #: churchit/public/js/people_actions.js:115
 #, python-brace-format
 msgid "No email address for {0}."
@@ -23685,11 +23662,11 @@ msgstr "이 카드에 해당하는 사람이 없습니다."
 msgid "No one found."
 msgstr "찾은 사람이 없습니다."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:119
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:119
 msgid "No one gets this email. Check Send To and Purpose."
 msgstr "이 이메일을 받는 사람이 없습니다. 받는 대상과 목적을 확인하십시오."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:116
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:116
 msgid "No one gets this text. Check Send To and Purpose: texts go only to people who agreed to get them."
 msgstr "이 문자를 받는 사람이 없습니다. 받는 대상과 목적을 확인하십시오. 문자는 수신에 동의한 사람에게만 발송됩니다."
 
@@ -23766,7 +23743,7 @@ msgstr "아직 교인이 없습니다."
 msgid "No phone number on file"
 msgstr "등록된 전화번호 없음"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:149
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:149
 #, python-brace-format
 msgid "No phone number that gets texts for {0}."
 msgstr "{0}에게는 문자를 받을 수 있는 전화번호가 없습니다."
@@ -24237,8 +24214,8 @@ msgstr "11월"
 msgid "Now"
 msgstr "현재"
 
-#. Label of the recipients (Int) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:96
+#. Label of the recipients (Int) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:96
 msgid "Number Sent"
 msgstr "발송 인원"
 
@@ -24269,9 +24246,9 @@ msgstr "끔"
 msgid "Off by default. Emails each giver a receipt. Needs an outgoing Email Account."
 msgstr "처음에는 꺼져 있습니다. 각 헌금자에게 영수증을 이메일로 보냅니다. 발신 이메일 계정이 필요합니다."
 
-#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit Church
-#. AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:58
+#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:58
 msgid "Off: MCP stays closed. API keys and connected apps still reach the REST API."
 msgstr "꺼짐: MCP가 닫혀 있습니다. API 키와 연결된 앱은 여전히 REST API에 접근할 수 있습니다."
 
@@ -24425,7 +24402,7 @@ msgstr "봉사 페이지에서 <b>순서 보기</b>를 누르면 교인이 섬�
 msgid "On the Support tab, record the <b>Support Amount</b>, the <b>Support Frequency</b>, the <b>Support Start Date</b> and the <b>Support End Date</b>. The end date cannot be before the start date. After the Support End Date, the bulletin no longer picks the missionary as the Missionary of the Week. The website still shows them until you set the status to Inactive."
 msgstr "후원 탭에 <b>후원 금액</b>, <b>후원 주기</b>, <b>후원 시작일</b>, <b>후원 종료일</b>을 기록하십시오. 종료일은 시작일보다 앞설 수 없습니다. 후원 종료일이 지나면 주보는 더 이상 이 선교사를 이 주의 선교사로 고르지 않습니다. 웹사이트에는 상태를 비활성으로 바꿀 때까지 계속 표시됩니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:211
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:211
 msgid "On this site, turning AI on starts Flow, Frappe's AI agents, at once. People with the Flow User role, and System Managers, can chat with AI agents in the desk. A chat works with the person's own permissions and sends what it reads to the AI model that a System Manager added in Flow. Each Flow trigger that is on can start chats, and those chats approve their own changes."
 msgstr "이 사이트에서 AI를 켜면 Frappe의 AI 에이전트인 Flow가 즉시 시작됩니다. Flow User 역할이 있는 사람과 시스템 관리자는 데스크에서 AI 에이전트와 채팅할 수 있습니다. 채팅은 해당 사람 자신의 권한으로 작동하며, 읽은 내용을 시스템 관리자가 Flow에 추가한 AI 모델로 보냅니다. 켜져 있는 각 Flow 트리거는 채팅을 시작할 수 있으며, 그런 채팅은 자기 변경을 스스로 승인합니다."
 
@@ -24450,16 +24427,16 @@ msgid "One browser that allowed notifications from the member app. A member sees
 msgstr "교인 앱의 알림을 허용한 브라우저 하나입니다. 교인은 자신의 것만 볼 수 있으며, 푸시 서비스가 더 이상 인식하지 않는 브라우저는 삭제됩니다."
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:5
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:5
 msgid "One church's bulletin sections, used instead of the settings above."
 msgstr "위 설정 대신 사용하는 한 교회의 주보 섹션입니다."
 
 #. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:5
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:5
 msgid "One church's name tag printer, standing in for the settings above."
 msgstr "한 교회의 이름표 프린터로, 위의 설정 대신 사용합니다."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:187
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:187
 #, python-brace-format
 msgid "One copy to a shared email address also reaches {0}."
 msgstr "공유 이메일 주소로 보내는 한 통이 {0}에게도 전달됩니다."
@@ -24492,7 +24469,7 @@ msgid "One of the workflow's steps. Leave blank for every step."
 msgstr "워크플로의 단계 중 하나입니다. 모든 단계에 적용하려면 비워 두십시오."
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_church_email_person/cit_church_email_person.json:4
+#: churchit/cit_communications/doctype/cit_email_person/cit_email_person.json:4
 msgid "One person a Church Email is sent to, when it is sent to Chosen People."
 msgstr "교회 이메일을 선택한 교인에게 보낼 때 받는 한 사람입니다."
 
@@ -24536,7 +24513,7 @@ msgstr "헌금마다 행 하나. 익명 현금은 교인을 비워 두십시오.
 msgid "One run of a follow-up workflow action on a card. A run is kept so that the action never runs twice for the same event."
 msgstr "카드에서 후속 관리 워크플로 작업을 한 번 실행한 기록입니다. 같은 이벤트에서 작업이 두 번 실행되지 않도록 실행 기록을 보관합니다."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:155
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:155
 #, python-brace-format
 msgid "One text to a shared phone number also reaches {0}."
 msgstr "공유 전화번호로 보내는 문자 한 통이 {0}에게도 전달됩니다."
@@ -24658,7 +24635,7 @@ msgstr "교회 관리자, 시스템 관리자 또는 <b>교회 AI 사용자</b> 
 msgid "Only a Church Manager, a System Manager or a person with the Church AI User role can connect an AI app."
 msgstr "교회 관리자, 시스템 관리자 또는 교회 AI 사용자 역할이 있는 사람만 AI 앱을 연결할 수 있습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:203
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:203
 msgid "Only a Church Manager, a System Manager or a person with the Church AI User role can connect an AI app. A System Manager gives that role on the person's User record. Give it only to people you trust to send what they can read to an AI company."
 msgstr "교회 관리자, 시스템 관리자 또는 교회 AI 사용자 역할이 있는 사람만 AI 앱을 연결할 수 있습니다. 시스템 관리자가 해당 사람의 사용자 기록에서 그 역할을 부여합니다. 읽을 수 있는 내용을 AI 회사로 보내도 된다고 신뢰하는 사람에게만 부여하십시오."
 
@@ -24692,19 +24669,19 @@ msgstr "시스템 관리자만 샘플 데이터를 생성하거나 삭제할 수
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "샘플 데이터는 시스템 관리자만 만들거나 삭제할 수 있습니다. 삭제하려면 같은 페이지에서 <b>모든 데이터 삭제</b>를 클릭하십시오. 그러면 종류마다 다음 새 기록은 PRSN-0001처럼 다시 1번부터 시작합니다. 교회에서 사이트를 사용하기 시작하기 전에 샘플 데이터를 삭제하십시오."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:98
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:98
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "시스템 관리자나 모든 교회의 교회 관리자만 새 요청 제안이나 그 검토자를 변경할 수 있습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:53
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:53
 msgid "Only a System Manager or a Church Manager of every church can remove a DocType from Blocked from Flow Knowledge."
 msgstr "시스템 관리자나 모든 교회의 교회 관리자만 'Flow 지식에서 차단'에서 문서 유형을 제거할 수 있습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:75
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:75
 msgid "Only a System Manager or a Church Manager of every church can remove a DocType from Only for Local or Zero Retention Models."
 msgstr "시스템 관리자나 모든 교회의 교회 관리자만 '로컬 또는 보관 안 함 모델 전용'에서 문서 유형을 제거할 수 있습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:48
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:48
 msgid "Only a System Manager or a Church Manager of every church can turn AI on."
 msgstr "시스템 관리자나 모든 교회의 교회 관리자만 AI를 켤 수 있습니다."
 
@@ -24773,8 +24750,8 @@ msgid "Only an approver of this room can remove its blocked time."
 msgstr "이 장소의 승인자만 차단된 시간을 해제할 수 있습니다."
 
 #. Label of the private_model_doctypes (Table MultiSelect) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:214
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:214
 msgid "Only for Local or Zero Retention Models"
 msgstr "로컬 또는 보관 안 함 모델 전용"
 
@@ -25015,7 +24992,7 @@ msgstr "미처리 중복 의심"
 msgid "Open Progress"
 msgstr "진행 현황 열기"
 
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.js:7
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.js:7
 msgid "Open Request"
 msgstr "요청 열기"
 
@@ -25208,12 +25185,11 @@ msgstr "또는 온라인으로 업데이트:"
 
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_order_of_worship (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:185
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:51
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:54
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:51
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/templates/print_formats/bulletin.html:150
 #: churchit/www/bulletins.html:33
@@ -25269,12 +25245,11 @@ msgstr "다른 교인 이름"
 msgid "Other Phone Number"
 msgstr "기타 전화번호"
 
-#. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Church
-#. Giving Wording'
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:45
+#. Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:93
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:45
 #: churchit/www/give.html:9
 msgid "Other Ways to Give"
 msgstr "다른 헌금 방법"
@@ -25466,7 +25441,7 @@ msgstr "교회에 속해 있지만 아직 로그인 계정이 없으십니까? {
 msgid "Passages you are memorizing"
 msgstr "암송 중인 구절"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:111
 msgid "Passed"
 msgstr "통과"
 
@@ -25688,7 +25663,7 @@ msgstr "대기 중인 팀 응답"
 msgid "Pennies"
 msgstr "1센트 동전"
 
-#. Label of the people (Table MultiSelect) field in DocType 'Cit Church Email'
+#. Label of the people (Table MultiSelect) field in DocType 'Cit Email'
 #. Group in Cit Event's connections
 #. Label of the people (Table) field in DocType 'Cit Ministry Team Position'
 #. Label of the people (Table) field in DocType 'Cit Missionary'
@@ -25699,7 +25674,7 @@ msgstr "1센트 동전"
 #. Name of a Workspace
 #. Label of the enable_people (Check) field in DocType 'Cit Features'
 #. Title of an Onboarding Step
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:136
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:136
 #: churchit/cit_foundations/report/churches/churches.py:25
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:676
 #: churchit/cit_ministries/doctype/cit_ministry_team_position/cit_ministry_team_position.json:95
@@ -25888,8 +25863,8 @@ msgstr "완벽 연습 횟수"
 msgid "Permanently Delete All Data?"
 msgstr "모든 데이터를 영구 삭제하시겠습니까?"
 
-#. Label of the person (Link) field in DocType 'Cit Church Email Person'
 #. Label of the person (Link) field in DocType 'Cit Communication Consent'
+#. Label of the person (Link) field in DocType 'Cit Email Person'
 #. Label of the person (Link) field in DocType 'Cit Donation'
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
@@ -25923,9 +25898,9 @@ msgstr "모든 데이터를 영구 삭제하시겠습니까?"
 #. Label of the person (Link) field in DocType 'Cit Visitation Log'
 #. Label of the person (Link) field in DocType 'Cit Prayer'
 #. Label of the person (Link) field in DocType 'Cit Form Response'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:252
-#: churchit/cit_communications/doctype/cit_church_email_person/cit_church_email_person.json:17
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:27
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:252
+#: churchit/cit_communications/doctype/cit_email_person/cit_email_person.json:17
 #: churchit/cit_finances/doctype/cit_donation/cit_donation.json:56
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:110
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:43
@@ -26312,14 +26287,13 @@ msgstr "고정"
 msgid "Place"
 msgstr "행사 장소"
 
-#. Description of the 'Text' (Small Text) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:194
+#. Description of the 'Text' (Small Text) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:194
 msgid "Placeholders such as {{ first_name }} are filled in for each person. Up to 160 characters is one text."
 msgstr "{{ first_name }} 같은 자리 표시자는 사람마다 채워집니다. 160자까지가 문자 한 통입니다."
 
-#. Description of the 'Message' (Text Editor) field in DocType 'Cit Church
-#. Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:184
+#. Description of the 'Message' (Text Editor) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:184
 msgid "Placeholders such as {{ first_name }} are filled in for each person: first_name, last_name, display_name and full_name."
 msgstr "{{ first_name }} 같은 자리 표시자는 사람마다 채워집니다: first_name, last_name, display_name, full_name."
 
@@ -26571,9 +26545,8 @@ msgstr "중복 의심 항목입니다. 카드를 저장하면 다른 새 카드�
 msgid "Possible risk of harm"
 msgstr "위험 징후"
 
-#. Description of the 'Flags' (Small Text) field in DocType 'Cit Church AI
-#. Suggestion'
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:82
+#. Description of the 'Flags' (Small Text) field in DocType 'Cit AI Suggestion'
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:82
 msgid "Possible risk of harm assigns this suggestion to Pastoral Care. AI can miss a risk, so read every request."
 msgstr "위해 위험 가능성이 있으면 이 제안이 교회 목양 사용자에게 배정됩니다. AI는 위험을 놓칠 수 있으므로 모든 요청을 읽으십시오."
 
@@ -26668,14 +26641,13 @@ msgstr "기도 요청(익명)"
 #. Label of the prayer_requests (Table) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_prayer_requests (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:165
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:93
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:100
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:93
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:50
 #: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:19
@@ -26760,8 +26732,8 @@ msgid "Prayer requests, care requests, counseling cases and notes about people n
 msgstr "기도 요청, 돌봄 요청, 상담 사례, 교인에 관한 메모는 여기에 절대 표시되지 않습니다. 새 기록이나 이름을 바꾼 기록은 15분 안에 표시됩니다. 짧거나 흔한 이름은 목록을 열고 이름 필터에 입력하십시오."
 
 #. Description of the 'Warning: Text That Guests and Members Write Can Steer
-#. the AI' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:114
+#. the AI' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:114
 msgid "Prayer requests, connection cards and forms can hold instructions for the AI."
 msgstr "기도 요청, 환영 카드, 양식에 AI를 향한 지시가 들어 있을 수 있습니다."
 
@@ -26866,8 +26838,8 @@ msgstr "아무 페이지에서나 <b>Shift+/</b>를 누르면 그 페이지의 �
 msgid "Press Enter to turn the card."
 msgstr "Enter 키를 누르면 카드를 뒤집습니다."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:30
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:244
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:30
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:244
 #: churchit/public/js/website_settings.js:158
 msgid "Preview"
 msgstr "미리 보기"
@@ -27075,8 +27047,8 @@ msgid "Printed on the cover of the Church Directory."
 msgstr "교회 요람 표지에 인쇄됩니다."
 
 #. Description of the 'Acknowledgment Text' (Small Text) field in DocType 'Cit
-#. Church Giving Wording'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:36
+#. Giving Wording'
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:36
 msgid "Printed on this church's giving statements."
 msgstr "이 교회의 헌금 내역서에 인쇄됩니다."
 
@@ -27085,35 +27057,31 @@ msgstr "이 교회의 헌금 내역서에 인쇄됩니다."
 msgid "Printed {0}"
 msgstr "인쇄일: {0}"
 
+#. Label of the label_dpi (Select) field in DocType 'Cit Check In Printer'
 #. Label of the label_dpi (Select) field in DocType 'Cit Check-In Settings'
-#. Label of the label_dpi (Select) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:75
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:101
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:75
 msgid "Printer DPI"
 msgstr "프린터 DPI"
 
+#. Label of the printer_host (Data) field in DocType 'Cit Check In Printer'
 #. Label of the printer_host (Data) field in DocType 'Cit Check-In Settings'
-#. Label of the printer_host (Data) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:51
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:56
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:51
 msgid "Printer Host"
 msgstr "프린터 호스트"
 
+#. Label of the printer_name (Data) field in DocType 'Cit Check In Printer'
 #. Label of the printer_name (Data) field in DocType 'Cit Check-In Settings'
-#. Label of the printer_name (Data) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:46
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:72
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:46
 msgid "Printer Name"
 msgstr "프린터 이름"
 
+#. Label of the printer_port (Int) field in DocType 'Cit Check In Printer'
 #. Label of the printer_port (Int) field in DocType 'Cit Check-In Settings'
-#. Label of the printer_port (Int) field in DocType 'Cit Church Check In
-#. Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:56
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:65
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:56
 msgid "Printer Port"
 msgstr "프린터 포트"
 
@@ -27185,8 +27153,8 @@ msgid "Private Key"
 msgstr "개인 키"
 
 #. Label of the private_records_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:208
+#. AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:208
 msgid "Private Records"
 msgstr "비공개 기록"
 
@@ -27322,14 +27290,14 @@ msgstr "게시된 설교"
 msgid "Published sermons of the series"
 msgstr "시리즈의 게시된 설교"
 
-#. Label of the purpose (Link) field in DocType 'Cit Church Email'
 #. Label of the purpose (Link) field in DocType 'Cit Communication Consent'
 #. Label of the purpose (Data) field in DocType 'Cit Communication Purpose'
+#. Label of the purpose (Link) field in DocType 'Cit Email'
 #. Label of the purpose (Data) field in DocType 'Cit Room Booking'
 #. Label of the purpose (Link) field in DocType 'Cit Follow-up Action'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:50
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:71
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:18
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:50
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:378
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:92
 #: churchit/cit_operations/print_format/setup_sheet/setup_sheet.json:1
@@ -27380,12 +27348,12 @@ msgstr "QR 코드"
 msgid "QR code"
 msgstr "QR 코드"
 
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "QZ Tray"
 msgstr "QZ Tray"
 
@@ -27502,7 +27470,7 @@ msgstr "교회의 성경 번역본으로 한 장씩 읽기"
 msgid "Read and comment"
 msgstr "읽고 댓글 달기"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:163
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:163
 msgid "Read each warning below before you turn AI on."
 msgstr "AI를 켜기 전에 아래의 각 경고를 읽으십시오."
 
@@ -27622,12 +27590,12 @@ msgid "Recipient Type"
 msgstr "대상자 유형"
 
 #. Label of the section_break_recipients (Section Break) field in DocType 'Cit
-#. Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:102
+#. Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:102
 msgid "Recipients"
 msgstr "수신자"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:85
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:85
 msgid "Recommended DocType Removed"
 msgstr "권장 문서 유형 제거됨"
 
@@ -27855,7 +27823,7 @@ msgstr "경고만 하지 않고, 신원 조회가 없는 사람은 추가하지 
 msgid "Refuse to assign someone without the checks, instead of only warning."
 msgstr "경고만 하지 않고, 필요한 신원 조회가 없는 사람의 배정을 거부합니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:81
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:81
 msgid "Refused by Churchit's input checks, with no model"
 msgstr "모델 없이 Churchit 입력 검사에서 거부됨"
 
@@ -28080,7 +28048,7 @@ msgstr "교인이 {0}부터 {1}년 이상 비활성 상태여서 삭제되었습
 msgid "Removed {0} from the website menu."
 msgstr "웹사이트 메뉴에서 {0}을(를) 제거했습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:206
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:206
 msgid "Removing the role stops the person's AI app from using MCP at once. An app that is already connected keeps working with the REST API until you delete the person's tokens."
 msgstr "역할을 제거하면 해당 사람의 AI 앱은 즉시 MCP를 사용할 수 없게 됩니다. 이미 연결된 앱은 그 사람의 토큰을 삭제할 때까지 REST API로 계속 작동합니다."
 
@@ -28205,13 +28173,13 @@ msgstr "이름표 다시 인쇄"
 
 #. Label of the request (Small Text) field in DocType 'Cit Prayer Request'
 #. Label of a field in the prayer-request-anonymous Web Form
-#. Label of the reference_name (Dynamic Link) field in DocType 'Cit Church AI
+#. Label of the reference_name (Dynamic Link) field in DocType 'Cit AI
 #. Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:155
 #: churchit/cit_prayers/report/active_prayer_list/active_prayer_list.py:25
 #: churchit/cit_prayers/report/prayer_requests_recently_answered/prayer_requests_recently_answered.py:21
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:156
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:36
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:36
 #: churchit/public/js/ai_writing.js:84
 #: frontend/src/pages/care/PrayerRequestSheet.vue:68
 #: frontend/src/pages/serving/RoomRequestPage.vue:5
@@ -28233,9 +28201,8 @@ msgstr "요청을 보냈습니다"
 msgid "Request Statuses"
 msgstr "요청 상태"
 
-#. Label of the reference_doctype (Link) field in DocType 'Cit Church AI
-#. Suggestion'
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:27
+#. Label of the reference_doctype (Link) field in DocType 'Cit AI Suggestion'
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:27
 msgid "Request Type"
 msgstr "요청 유형"
 
@@ -28460,18 +28427,17 @@ msgstr "재방문자"
 msgid "Reviewed"
 msgstr "검토됨"
 
-#. Label of the user (Link) field in DocType 'Cit Church AI Reviewer'
-#: churchit/cit_setup/doctype/cit_church_ai_reviewer/cit_church_ai_reviewer.json:26
+#. Label of the user (Link) field in DocType 'Cit AI Reviewer'
+#: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:26
 msgid "Reviewer"
 msgstr "검토자"
 
-#. Label of the triage_reviewers (Table) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:239
+#. Label of the triage_reviewers (Table) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:239
 msgid "Reviewers"
 msgstr "검토자"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:230
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:230
 msgid "Revoke a connected app in the OAuth Bearer Token list"
 msgstr "OAuth Bearer Token 목록에서 연결된 앱 철회"
 
@@ -28701,7 +28667,7 @@ msgstr "{0}행: 스마트 목록(저장된 보고서 빌더 교인 목록 또는
 msgid "Row {0}: choose one of this event's selections."
 msgstr "{0}행: 이 행사의 선택 항목 중 하나를 고르십시오."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:134
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:134
 #, python-brace-format
 msgid "Row {0}: choose the church that {1} reviews."
 msgstr "{0}행: {1}이(가) 검토할 교회를 선택하십시오."
@@ -28711,7 +28677,7 @@ msgstr "{0}행: {1}이(가) 검토할 교회를 선택하십시오."
 msgid "Row {0}: choose the workflow whose cards start this one."
 msgstr "{0}행: 카드가 이 워크플로를 시작하게 할 워크플로를 선택하십시오."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:136
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:136
 #, python-brace-format
 msgid "Row {0}: each church has one reviewer."
 msgstr "{0}행: 교회마다 검토자는 한 명입니다."
@@ -28776,7 +28742,7 @@ msgstr "{0}행: {1}은(는) 다른 교회에 속해 있으므로, 그 교회만 
 msgid "Row {0}: {1} belongs to another church, so you cannot name them as a spouse."
 msgstr ""
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:145
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:145
 #, python-brace-format
 msgid "Row {0}: {1} cannot read the {2} records of this church, so they cannot review them."
 msgstr "{0}행: {1}은(는) 이 교회의 {2} 기록을 읽을 수 없으므로 검토할 수 없습니다."
@@ -28786,7 +28752,7 @@ msgstr "{0}행: {1}은(는) 이 교회의 {2} 기록을 읽을 수 없으므로 
 msgid "Row {0}: {1} cannot see {2}'s records, so they cannot take this step."
 msgstr "{0}행: {1}은(는) {2}의 기록을 볼 수 없으므로 이 단계를 맡을 수 없습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:151
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:151
 #, python-brace-format
 msgid "Row {0}: {1} cannot select a {2}, so their suggestions cannot name one."
 msgstr "{0}행: {1}은(는) {2}을(를) 선택할 수 없으므로, 제안에서도 지정할 수 없습니다."
@@ -28816,7 +28782,7 @@ msgstr "{0}행: {1}은(는) 이 워크플로의 단계가 아닙니다."
 msgid "Row {0}: {1} is not a step of {2}."
 msgstr "{0}행: {1}은(는) {2}의 단계가 아닙니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:138
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:138
 #, python-brace-format
 msgid "Row {0}: {1} is not an enabled desk user."
 msgstr "{0}행: {1}은(는) 사용 설정된 데스크 사용자가 아닙니다."
@@ -28878,7 +28844,7 @@ msgstr "샘플 데이터가 로드되어 있습니다."
 msgid "Sample data lets you explore Churchit with a pre-populated church: people and families, groups, follow-up, missionaries, giving and pledges, expenses, prayer requests, events with paid sign-ups, forms, songs, rooms and equipment, tasks, sermons with handouts, bulletins, a members-only web page, and related Bible study data."
 msgstr "샘플 데이터를 사용하면 데이터가 미리 채워진 교회로 Churchit을 살펴볼 수 있습니다: 교인과 가족, 그룹, 후속 관리, 선교사, 헌금과 작정 헌금, 지출, 기도 요청, 유료 신청이 있는 행사, 양식, 찬양, 장소와 장비, 업무, 설교 노트가 있는 설교, 주보, 교인 전용 웹 페이지, 관련 성경 공부 데이터."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:64
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:64
 msgid "Sample tasks with made-up data. Nothing was stored."
 msgstr "가상의 데이터로 실행한 예시 작업입니다. 아무것도 저장되지 않았습니다."
 
@@ -28956,7 +28922,7 @@ msgstr "가져오기를 저장하면 미리 보기에서 새 매핑을 볼 수 �
 msgid "Save the settings first, then print a test tag."
 msgstr "먼저 설정을 저장한 다음 테스트 이름표를 인쇄하십시오."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:133
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:133
 msgid "Save the settings first, then use the recommended list."
 msgstr "먼저 설정을 저장한 다음 권장 목록을 사용하십시오."
 
@@ -29042,9 +29008,9 @@ msgstr "순서 {0}행: 이 찬양은 사용할 수 없습니다."
 msgid "Schedule row {0}: {1} has no arrangement named {2}."
 msgstr "순서 {0}행: {1}에는 {2}(이)라는 편곡이 없습니다."
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
 #. Option for the 'Status' (Select) field in DocType 'Cit Visitation Log'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 #: churchit/cit_people/doctype/cit_visitation_log/cit_visitation_log.json:90
 msgid "Scheduled"
 msgstr "예약됨"
@@ -29250,7 +29216,7 @@ msgstr "셀프 체크인 시작 (시작 전 분)"
 #. Button label of the connection-card Web Form
 #. Button label of the prayer-request-anonymous Web Form
 #. Button label of the form Web Form
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:39
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:39
 #: churchit/cit_people/web_form/connection_card/connection_card.json:10
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:10
 #: churchit/cit_setup/web_form/form/form.json:10 churchit/www/contact.html:54
@@ -29261,13 +29227,13 @@ msgstr "셀프 체크인 시작 (시작 전 분)"
 msgid "Send"
 msgstr "보내기"
 
-#. Label of the channel (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:41
+#. Label of the channel (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:41
 msgid "Send As"
 msgstr "발송 방식"
 
-#. Label of the send_after (Datetime) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:80
+#. Label of the send_after (Datetime) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:80
 msgid "Send At"
 msgstr "발송 시간"
 
@@ -29293,11 +29259,11 @@ msgstr "발송 키"
 msgid "Send Requests Now"
 msgstr "지금 요청 보내기"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:36
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:36
 msgid "Send Test Email"
 msgstr "테스트 이메일 보내기"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:35
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:35
 msgid "Send Test Text"
 msgstr "테스트 문자 보내기"
 
@@ -29306,8 +29272,8 @@ msgstr "테스트 문자 보내기"
 msgid "Send Text"
 msgstr "문자 보내기"
 
-#. Label of the send_to (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:110
+#. Label of the send_to (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:110
 msgid "Send To"
 msgstr "받는 대상"
 
@@ -29338,22 +29304,22 @@ msgstr "새 교인의 세부 정보를 필드 집합으로 보내십시오."
 msgid "Send the text of each new or changed church address, without a name, to the OpenStreetMap search service (Nominatim), so it shows on the Map of Addresses. Addresses linked to other records, such as ERPNext customers, suppliers or companies, are never sent. Turn this off to keep every address on this site. Addresses not on the map yet then stay off it."
 msgstr "새로 추가되거나 변경된 교회 주소의 텍스트를 이름 없이 OpenStreetMap 검색 서비스(Nominatim)로 보내 주소 지도에 표시합니다. ERPNext 고객, 공급업체, 회사처럼 다른 기록에 연결된 주소는 보내지 않습니다. 모든 주소를 이 사이트 안에만 두려면 이 설정을 끄십시오. 그러면 아직 지도에 없는 주소는 계속 지도에 표시되지 않습니다."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:233
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:233
 #, python-brace-format
 msgid "Send this email to {0} at {1}?"
 msgstr "이 이메일을 {1}에 {0}에게 보내시겠습니까?"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:229
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:229
 #, python-brace-format
 msgid "Send this email to {0} now?"
 msgstr "이 이메일을 지금 {0}에게 보내시겠습니까?"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:232
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:232
 #, python-brace-format
 msgid "Send this text to {0} at {1}?"
 msgstr "이 문자를 {1}에 {0}에게 보내시겠습니까?"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:228
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:228
 #, python-brace-format
 msgid "Send this text to {0} now?"
 msgstr "이 문자를 지금 {0}에게 보내시겠습니까?"
@@ -29362,8 +29328,8 @@ msgstr "이 문자를 지금 {0}에게 보내시겠습니까?"
 msgid "Send us a prayer request. We will pray."
 msgstr "기도 요청을 보내 주십시오. 함께 기도하겠습니다."
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 msgid "Sending"
 msgstr "발송 중"
 
@@ -29383,13 +29349,13 @@ msgstr "보안"
 msgid "Sensitive missionaries are left off the public missions map."
 msgstr "보안 선교사는 공개 선교 지도에 표시되지 않습니다."
 
-#. Option for the 'Status' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:73
+#. Option for the 'Status' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:73
 msgid "Sent"
 msgstr "발송됨"
 
-#. Label of the sent_on (Datetime) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:87
+#. Label of the sent_on (Datetime) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:87
 msgid "Sent On"
 msgstr "발송 일시"
 
@@ -29445,12 +29411,11 @@ msgstr "설교 날짜"
 
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_sermon_handout (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:250
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:111
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:118
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:111
 msgid "Sermon Handout Insert"
 msgstr "설교 노트 속지"
 
@@ -29556,11 +29521,11 @@ msgstr "상담 회기"
 msgid "Sessions (Confidential)"
 msgstr "상담 회기 (비밀 보장)"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:313
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:313
 msgid "Set In"
 msgstr "설정 위치"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:143
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:143
 msgid "Set Send At, or choose Actions, Unschedule to keep this message as a draft."
 msgstr "발송 시간을 설정하거나, 이 메시지를 초안으로 두려면 작업 메뉴에서 예약 취소를 선택하십시오."
 
@@ -30090,8 +30055,8 @@ msgid "Showing events from {0} through {1}."
 msgstr "{0}부터 {1}까지의 행사를 표시합니다."
 
 #. Description of the 'Thank You Message' (Small Text) field in DocType 'Cit
-#. Church Giving Wording'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:29
+#. Giving Wording'
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:29
 msgid "Shown after a gift on this church's Give page."
 msgstr "이 교회의 헌금하기 페이지에서 헌금 후 표시됩니다."
 
@@ -30381,11 +30346,11 @@ msgstr "슬라이드"
 msgid "Small Text"
 msgstr "여러 줄 텍스트"
 
-#. Option for the 'Send To' (Select) field in DocType 'Cit Church Email'
-#. Label of the smart_list (Link) field in DocType 'Cit Church Email'
+#. Option for the 'Send To' (Select) field in DocType 'Cit Email'
+#. Label of the smart_list (Link) field in DocType 'Cit Email'
 #. Label of the smart_list (Link) field in DocType 'Cit Pathway Step'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:111
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:128
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:111
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:128
 #: churchit/cit_people/doctype/cit_pathway_step/cit_pathway_step.json:27
 msgid "Smart List"
 msgstr "스마트 목록"
@@ -30636,7 +30601,7 @@ msgstr "데스크에서 일하는 직원과 봉사자에게는 업무에 맞는 
 msgid "Staff open the app on the desk, and members on the member portal. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
 msgstr "직원은 데스크에서, 교인은 교인 포털에서 앱을 엽니다. 휴대폰에서 아이콘을 길게 누르면(컴퓨터에서는 마우스 오른쪽 버튼으로 클릭하면) 캘린더, 기도 요청, 헌금하기 또는 설교 페이지로 바로 이동합니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:236
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:236
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "교회 데이터를 AI 도구에 복사해 붙여 넣는 직원. 이는 교회의 정책으로만 막을 수 있습니다."
 
@@ -30715,7 +30680,7 @@ msgstr "시작"
 msgid "Starts with every open request that is not private. Remove or add rows for this bulletin."
 msgstr "처음에는 비공개가 아닌 진행 중인 기도 요청이 모두 들어 있습니다. 이 주보에 맞게 행을 삭제하거나 추가하십시오."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:254
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:254
 msgid "Starts with the first person it goes to."
 msgstr "처음에는 받는 사람 중 첫 번째 사람이 표시됩니다."
 
@@ -30726,7 +30691,7 @@ msgstr "처음에는 받는 사람 중 첫 번째 사람이 표시됩니다."
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:221
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:60
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:84
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:312
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:312
 msgid "State"
 msgstr "시/도"
 
@@ -30749,8 +30714,8 @@ msgstr "내역서 준비됨"
 msgid "Statements cannot be emailed until a System Manager sets up outgoing email. You can still print them from the list (select, then Actions > Print)."
 msgstr "시스템 관리자가 발신 이메일을 설정하기 전에는 내역서를 이메일로 보낼 수 없습니다. 목록에서 인쇄는 할 수 있습니다(선택한 다음 작업 > 인쇄)."
 
-#. Label of the status (Select) field in DocType 'Cit Church Email'
 #. Label of the status (Select) field in DocType 'Cit Communication Consent'
+#. Label of the status (Select) field in DocType 'Cit Email'
 #. Label of the status (Select) field in DocType 'Cit Alms Request'
 #. Label of the section_break_status (Section Break) field in DocType 'Cit
 #. Budget'
@@ -30790,8 +30755,8 @@ msgstr "시스템 관리자가 발신 이메일을 설정하기 전에는 내역
 #. Label of a list column in the prayer-request-anonymous Web Form
 #. Label of the status (Select) field in DocType 'Cit Form Response'
 #. Label of the status (Select) field in DocType 'Cit Bible Translation'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:72
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:81
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:72
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:73
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.json:71
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:72
@@ -30964,9 +30929,9 @@ msgstr "학습 매뉴얼"
 msgid "Study with AI"
 msgstr "AI로 공부"
 
-#. Label of the subject (Data) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:302
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:178
+#. Label of the subject (Data) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:302
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:178
 #: churchit/cit_communications/sending.py:292
 #: churchit/cit_people/doctype/cit_follow_up_action/cit_follow_up_action.py:57
 #: frontend/src/pages/groups/MessageSheet.vue:26
@@ -31036,9 +31001,9 @@ msgstr "매핑 제안"
 msgid "Suggest Mapping works on churchit's imports only."
 msgstr "매핑 제안은 Churchit의 가져오기에서만 사용할 수 있습니다."
 
-#. Label of the suggest_request_triage (Check) field in DocType 'Cit Church AI
+#. Label of the suggest_request_triage (Check) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:233
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:233
 msgid "Suggest Next Steps on New Requests"
 msgstr "새 요청에 다음 단계 제안"
 
@@ -31064,31 +31029,28 @@ msgstr "제안"
 msgid "Suggested Category"
 msgstr "제안된 분류"
 
-#. Label of the suggested_type (Data) field in DocType 'Cit Church AI
-#. Suggestion'
+#. Label of the suggested_type (Data) field in DocType 'Cit AI Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:82
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:58
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:58
 msgid "Suggested Type"
 msgstr "제안된 유형"
 
-#. Label of the suggested_urgency (Data) field in DocType 'Cit Church AI
-#. Suggestion'
+#. Label of the suggested_urgency (Data) field in DocType 'Cit AI Suggestion'
 #: churchit/cit_people/doctype/cit_care_request/cit_care_request.js:37
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:73
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:73
 msgid "Suggested Urgency"
 msgstr "제안된 긴급도"
 
-#. Label of the public_wording (Small Text) field in DocType 'Cit Church AI
+#. Label of the public_wording (Small Text) field in DocType 'Cit AI
 #. Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:91
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:93
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:93
 msgid "Suggested Wording"
 msgstr "제안된 문구"
 
-#. Label of the suggested_urgent (Check) field in DocType 'Cit Church AI
-#. Suggestion'
+#. Label of the suggested_urgent (Check) field in DocType 'Cit AI Suggestion'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:84
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:66
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:66
 msgid "Suggested as Urgent"
 msgstr "긴급으로 제안됨"
 
@@ -31105,9 +31067,9 @@ msgstr "제안입니다. 사용하기 전에 확인하십시오."
 msgid "Suggestions are off at first. To turn them on, a Church Manager or a System Manager ticks <b>Suggest Next Steps on New Requests</b> in the Suggestions on New Requests part of AI Settings, and adds one row in <b>Reviewers</b> for each church."
 msgstr "제안 기능은 처음에는 꺼져 있습니다. 켜려면 교회 관리자나 시스템 관리자가 AI 설정의 '새 요청 제안' 부분에서 <b>새 요청에 다음 단계 제안</b>을 선택하고, <b>검토자</b>에 교회마다 행을 하나씩 추가합니다."
 
-#. Label of the triage_section (Section Break) field in DocType 'Cit Church AI
+#. Label of the triage_section (Section Break) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:226
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:226
 msgid "Suggestions on New Requests"
 msgstr "새 요청 제안"
 
@@ -31181,9 +31143,9 @@ msgstr "밝은 모드 또는 어두운 모드로 전환"
 #. Name of a role
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:272
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:214
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:220
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:136
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:47
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:220
 #: churchit/cit_communications/doctype/cit_push_settings/cit_push_settings.json:63
 #: churchit/cit_communications/doctype/cit_push_subscription/cit_push_subscription.json:75
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:156
@@ -31276,8 +31238,8 @@ msgstr "밝은 모드 또는 어두운 모드로 전환"
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:218
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:50
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:51
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:278
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:111
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:278
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:111
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:219
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:142
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:170
@@ -31451,8 +31413,8 @@ msgstr "행사에 참석할 계획을 알려 주십시오."
 msgid "Tells AI apps where to sign in."
 msgstr "AI 앱에 로그인할 위치를 알려 줍니다."
 
-#. Label of the email_template (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:169
+#. Label of the email_template (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:169
 msgid "Template"
 msgstr "템플릿"
 
@@ -31480,18 +31442,18 @@ msgstr "임기 종료"
 msgid "Term Start"
 msgstr "임기 시작"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:206
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:206
 #, python-brace-format
 msgid "Test sent to {0}"
 msgstr "{0}(으)로 테스트를 보냈습니다"
 
-#. Label of the text_message (Small Text) field in DocType 'Cit Church Email'
+#. Label of the text_message (Small Text) field in DocType 'Cit Email'
 #. Option for the 'Preferred Contact' (Select) field in DocType 'Cit Care
 #. Request'
 #. Option for the 'Contact' (Select) field in DocType 'Cit Person Note'
 #. Label of the text_section (Section Break) field in DocType 'Cit Bible
 #. Translation'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:197
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:197
 #: churchit/cit_communications/sending.py:292
 #: churchit/cit_people/doctype/cit_care_request/cit_care_request.json:126
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:77
@@ -31525,9 +31487,9 @@ msgstr "본문 파일"
 msgid "Text Me Church News and Events"
 msgstr "교회 뉴스와 행사를 문자로 받기"
 
-#. Option for the 'Send As' (Select) field in DocType 'Cit Church Email'
+#. Option for the 'Send As' (Select) field in DocType 'Cit Email'
 #. Label of the message (Small Text) field in DocType 'Cit Follow-up Action'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:42
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:42
 #: churchit/cit_people/doctype/cit_follow_up_action/cit_follow_up_action.json:71
 #: churchit/cit_setup/ai.py:320
 msgid "Text Message"
@@ -31538,9 +31500,8 @@ msgstr "문자 메시지"
 msgid "Text Source"
 msgstr "본문 출처"
 
-#. Label of the warning_text_html (HTML) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:122
+#. Label of the warning_text_html (HTML) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:122
 msgid "Text That Guests and Members Write Can Steer the AI"
 msgstr "방문자와 교인이 쓴 글이 AI를 조종할 수 있습니다"
 
@@ -31558,8 +31519,8 @@ msgstr "문자 수신"
 msgid "Texts From Type"
 msgstr "문자 수신 설정 유형"
 
-#. Description of the 'Send As' (Select) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:36
+#. Description of the 'Send As' (Select) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:36
 msgid "Texts go through the SMS Settings, only to people who agreed to get texts."
 msgstr "문자는 SMS 설정을 통해 문자 수신에 동의한 사람에게만 발송됩니다."
 
@@ -31575,12 +31536,11 @@ msgstr "문자 수신: {0}"
 msgid "Thank You"
 msgstr "감사합니다"
 
-#. Label of the thank_you_message (Small Text) field in DocType 'Cit Church
-#. Giving Wording'
 #. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Settings'
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:33
+#. Wording'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:87
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:33
 msgid "Thank You Message"
 msgstr "감사 메시지"
 
@@ -31634,8 +31594,8 @@ msgid "That card is hidden by the search or filters."
 msgstr "검색이나 필터 때문에 그 카드가 숨겨져 있습니다."
 
 #. Description of the 'Warning: Hosted AI Sends What It Reads to Another
-#. Company' (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:102
+#. Company' (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:102
 msgid "That company's terms apply. A local model keeps the data on your computer."
 msgstr "그 회사의 약관이 적용됩니다. 로컬 모델은 데이터를 내 컴퓨터에 둡니다."
 
@@ -32502,7 +32462,7 @@ msgstr "출판사가 제공한 그대로의 찬양 저작권 문구입니다."
 msgid "The cover shows the church's name, address, website, mission statement and Church Verse from the Church record. A branch with no website prints its parent church's website."
 msgstr "표지에는 교회 기록에 있는 교회 이름, 주소, 웹사이트, 사명 선언문, 교회 대표 말씀이 표시됩니다. 웹사이트가 없는 지교회는 상위 교회의 웹사이트를 인쇄합니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:249
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:249
 msgid "The daily copy of a Flow knowledge source that already reads church records or a blocked DocType. The AI Access panel lists each one. Delete it, or untick its Auto Sync."
 msgstr "이미 교회 기록이나 차단된 문서 유형을 읽고 있는 Flow 지식 소스가 매일 만드는 복사본. AI 접근 패널에 각각 표시됩니다. 소스를 삭제하거나 Auto Sync의 체크를 해제하십시오."
 
@@ -32889,7 +32849,7 @@ msgstr "이 링크는 교인이 허용한 각 이메일 목적에 대해 새로�
 msgid "The link works once, for 7 days. To send a new link, click Send Details Link again. The item shows only when you can change the person and they have a primary email. The person's timeline shows when you sent it. The site must have an outgoing email account."
 msgstr "링크는 7일 동안 한 번만 사용할 수 있습니다. 새 링크를 보내려면 정보 확인 링크 보내기를 다시 클릭하십시오. 이 항목은 그 교인을 변경할 수 있고 교인에게 기본 이메일이 있을 때만 표시됩니다. 보낸 시점은 교인의 타임라인에 표시됩니다. 사이트에 발신 이메일 계정이 있어야 합니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:141
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:141
 msgid "The list already has every recommended DocType."
 msgstr "목록에 이미 모든 권장 문서 유형이 있습니다."
 
@@ -32907,7 +32867,7 @@ msgstr "목록에는 각 카드의 상태가 표시됩니다: Churchit이 교인
 msgid "The list shows each passage under <b>Learning</b> until its progress reaches 100%. Only Type can take a passage to 100%. Blur stops at 99%. At 100% the passage moves to <b>Memorized</b>. A mistake later takes it back to Learning, so keep practicing."
 msgstr "목록은 진행률이 100%가 될 때까지 각 구절을 <b>암송 중</b> 아래에 보여 줍니다. 입력 모드(유형)만 구절을 100%까지 올릴 수 있습니다. 흐리게 모드는 99%에서 멈춥니다. 100%가 되면 구절은 <b>암송 완료</b>로 옮겨집니다. 나중에 실수하면 다시 암송 중으로 돌아가므로 계속 연습하십시오."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:264
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:264
 msgid "The list starts with the recommended DocTypes: the Churchit and Frappe records that hold data about people, and Flow's own records of chats and knowledge. You can remove a DocType or add one. A source on a Churchit or recommended DocType that is not in the list saves, with a warning. A source on any other DocType saves with no warning, so add each DocType that holds data about people, such as those of other apps. The Use the Recommended List button adds back each recommended DocType that is missing, and keeps the ones you added. Press it again after each update of Churchit or Frappe."
 msgstr "목록은 권장 문서 유형으로 시작합니다: 사람에 관한 데이터를 담는 Churchit 및 Frappe 기록, 그리고 Flow 자체의 채팅 및 지식 기록입니다. 문서 유형을 제거하거나 추가할 수 있습니다. 목록에 없는 Churchit 문서 유형이나 권장 문서 유형에 대한 소스는 경고와 함께 저장됩니다. 그 밖의 문서 유형에 대한 소스는 경고 없이 저장되므로, 다른 앱의 문서 유형처럼 사람에 관한 데이터를 담는 문서 유형을 모두 추가하십시오. 권장 목록 사용 버튼은 빠진 권장 문서 유형을 다시 추가하고, 직접 추가한 문서 유형은 그대로 둡니다. Churchit이나 Frappe를 업데이트할 때마다 다시 누르십시오."
 
@@ -33528,7 +33488,7 @@ msgstr "주보와 슬라이드에 구절을 인쇄할 때 쓰는 번역본이며
 msgid "The translation's id in the <a href=\"https://bible.helloao.org/api/available_translations.json\" target=\"_blank\">Free Use Bible API list</a>, such as BSB or eng_kjv."
 msgstr "<a href=\"https://bible.helloao.org/api/available_translations.json\" target=\"_blank\">Free Use Bible API 목록</a>에 있는 번역본의 ID입니다(예: BSB 또는 eng_kjv)."
 
-#: churchit/patches/v2_0/finish_rename_to_cit.py:53
+#: churchit/patches/v2_0/finish_rename_to_cit.py:69
 #, python-brace-format
 msgid "The update did not add the field {0} to {1}. Restore the backup taken before the update and ask for help."
 msgstr ""
@@ -33742,7 +33702,7 @@ msgstr "다음 온라인 헌금은 결제되었지만 아직 대기 중입니다
 msgid "These people are not in this group: {0}"
 msgstr "다음 교인은 이 그룹에 속해 있지 않습니다: {0}"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:118
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:118
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.py:70
 #, python-brace-format
 msgid "These people belong to another church: {0}."
@@ -34046,29 +34006,29 @@ msgstr "이 로그인은 {1}이(가) 아니라 {0}에서 작동합니다."
 msgid "This memory item belongs to another member. Pick one from your own list."
 msgstr "이 암송 구절은 다른 교인의 것입니다. 본인 목록에서 고르십시오."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:220
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:220
 msgid "This message has already been sent or scheduled."
 msgstr "이 메시지는 이미 발송되었거나 예약되었습니다."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:72
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:132
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:72
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:132
 msgid "This message has been sent, so it can no longer be changed."
 msgstr "이 메시지는 발송되었으므로 더 이상 변경할 수 없습니다."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:440
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:440
 #, python-brace-format
 msgid "This message is a draft again, because sending stopped: {0}. Anyone who already got it does not get it again."
 msgstr "발송이 중단되어 이 메시지가 다시 초안이 되었습니다: {0}. 이미 받은 사람은 다시 받지 않습니다."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:65
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:65
 msgid "This message is being sent. Reload the page to see when it is done."
 msgstr "이 메시지를 발송하는 중입니다. 완료되었는지 보려면 페이지를 새로 고치십시오."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:137
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:137
 msgid "This message is scheduled to send. Ask a Church Manager to unschedule it before you change it."
 msgstr "이 메시지는 발송이 예약되어 있습니다. 변경하기 전에 교회 관리자에게 예약 취소를 요청하십시오."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:51
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:51
 #, python-brace-format
 msgid "This message will be sent at {0}."
 msgstr "이 메시지는 {0}에 발송됩니다."
@@ -34284,11 +34244,11 @@ msgstr "이 신청은 결제가 완료되었으므로 교회 관리자만 삭제
 msgid "This site cannot send email yet. Ask the church office."
 msgstr "이 사이트는 아직 이메일을 보낼 수 없습니다. 교회 사무실에 문의하십시오."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:379
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:379
 msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Email > Email Accounts)."
 msgstr "이 사이트는 아직 이메일을 보낼 수 없습니다. 시스템 관리자에게 발신 이메일 계정(설정 > 이메일 > 이메일 계정)을 추가해 달라고 요청하십시오."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:374
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:374
 msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Module Settings > SMS Settings)."
 msgstr "이 사이트는 아직 문자를 보낼 수 없습니다. 시스템 관리자에게 SMS 설정(설정 > 모듈 설정 > SMS 설정)을 입력해 달라고 요청하십시오."
 
@@ -34452,7 +34412,7 @@ msgstr "월과 일만 알 때 체크하십시오. 그러면 날짜의 연도는 
 msgid "Tick when this vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only when this is ticked."
 msgstr "이 거래처가 개인이 아니라 회사, 상점, 단체일 때 체크하십시오. AI가 켜져 있으면 유형 제안은 이 항목이 체크된 경우에만 거래처 이름을 보냅니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:117
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:117
 #, python-brace-format
 msgid "Tick {0} to turn AI on."
 msgstr "AI를 켜려면 {0}을(를) 체크하십시오."
@@ -34571,8 +34531,8 @@ msgstr "사용 횟수"
 msgid "Title"
 msgstr "제목"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:293
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:301
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:293
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:301
 #: frontend/src/pages/serving/BlockSheet.vue:27
 msgid "To"
 msgstr "받는 사람"
@@ -35096,15 +35056,13 @@ msgstr "먼저 교회 AI 설정에서 AI를 켜십시오."
 msgid "Turn on Multi-Church? When you save, every existing record gets the main church and every existing user is limited to it. You cannot turn it off again while branch churches exist."
 msgstr "다중 교회를 켜시겠습니까? 저장하면 기존의 모든 기록에 본교회가 지정되고 기존의 모든 사용자가 본교회로 제한됩니다. 지교회가 있는 동안에는 다시 끌 수 없습니다."
 
-#. Label of the acknowledged_on (Datetime) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:85
+#. Label of the acknowledged_on (Datetime) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:85
 msgid "Turned On"
 msgstr "켠 일시"
 
-#. Label of the acknowledged_by (Link) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:78
+#. Label of the acknowledged_by (Link) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:78
 msgid "Turned On By"
 msgstr "켠 사람"
 
@@ -35113,31 +35071,31 @@ msgstr "켠 사람"
 msgid "Turning"
 msgstr "맞는 나이"
 
-#. Label of the warning_turning_off_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_turning_off_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:159
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:159
 msgid "Turning AI Off Does Not Sign Out Connected Apps"
 msgstr "AI를 꺼도 연결된 앱은 로그아웃되지 않습니다"
 
-#. Label of the warning_flow_agents_html (HTML) field in DocType 'Cit Church AI
+#. Label of the warning_flow_agents_html (HTML) field in DocType 'Cit AI
 #. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:147
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:147
 msgid "Turning AI On Starts Flow's Agents at Once"
 msgstr "AI를 켜면 Flow의 에이전트가 즉시 시작됩니다"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:224
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:224
 msgid "Turning AI off also stops new Flow chats, Flow triggers and new knowledge sources, but not a reply that Flow is writing at that moment, and after that only Administrator can stop the reply. So to stop a reply that changes records, first clear Enabled on its agent in the Flow Agent list, because Flow checks it before the agent uses each tool. Then turn AI off. People can still read their earlier chats, and Administrator can still continue them."
 msgstr "AI를 끄면 새 Flow 채팅, Flow 트리거, 새 지식 소스도 멈추지만, 그 순간 Flow가 쓰고 있는 답변은 멈추지 않으며, 그 후에는 Administrator만 그 답변을 멈출 수 있습니다. 따라서 기록을 변경하는 답변을 멈추려면 먼저 Flow 에이전트 목록에서 해당 에이전트의 사용 체크를 해제하십시오. Flow는 에이전트가 도구를 쓸 때마다 이 설정을 확인합니다. 그다음 AI를 끄십시오. 사람들은 이전 채팅을 계속 읽을 수 있고, Administrator는 그 채팅을 계속 이어 갈 수 있습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:124
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:124
 msgid "Turning AI off closed Frappe's MCP server in System Settings."
 msgstr "AI를 끄면서 시스템 설정의 Frappe MCP 서버를 닫았습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:220
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:220
 msgid "Turning AI off closes MCP. It does not sign out the AI apps that are already connected: their tokens still work with the REST API until you revoke them. It does not stop API keys either."
 msgstr "AI를 끄면 MCP가 닫힙니다. 그러나 이미 연결된 AI 앱이 로그아웃되지는 않습니다: 철회할 때까지 그 토큰은 REST API에서 계속 작동합니다. API 키도 막지 않습니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:200
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:200
 msgid "Turning AI on does not open MCP by itself. After that, a System Manager can turn on Frappe's MCP server in System Settings, on the AI Agents tab. MCP is how an AI app, such as Claude or ChatGPT, connects to this site."
 msgstr "AI를 켠다고 해서 MCP가 저절로 열리지는 않습니다. 그 후 시스템 관리자가 시스템 설정의 AI 에이전트 탭에서 Frappe의 MCP 서버를 켤 수 있습니다. MCP는 Claude나 ChatGPT 같은 AI 앱이 이 사이트에 연결하는 방법입니다."
 
@@ -35380,7 +35338,7 @@ msgstr "텍스트 파일에 알 수 없는 책이 있습니다: {0}"
 msgid "Unpaid"
 msgstr "미결제"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:59
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:59
 msgid "Unschedule"
 msgstr "예약 취소"
 
@@ -35460,21 +35418,19 @@ msgstr "다가오는 일정"
 
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the show_upcoming_events (Check) field in DocType 'Cit Church
-#. Bulletin Sections'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:197
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:63
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:66
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:63
 msgid "Upcoming Events"
 msgstr "다가오는 행사"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
+#. Sections'
 #. Settings'
-#. Label of the upcoming_events_days (Int) field in DocType 'Cit Church
-#. Bulletin Sections'
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:117
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:142
-#: churchit/cit_communications/doctype/cit_church_bulletin_sections/cit_church_bulletin_sections.json:117
 msgid "Upcoming Events (Days)"
 msgstr "다가오는 행사(일)"
 
@@ -35581,8 +35537,8 @@ msgstr "사용"
 msgid "Use <b>Skills, Interests and Gifts</b> on the Records tab to record what the person can do, what they like to do and their spiritual gifts. Each Skill has a category: Skill, Interest or Spiritual Gift. Churchit starts with twelve spiritual gifts from Romans 12, 1 Corinthians 12, Ephesians 4 and 1 Peter 4. Church Managers and Church People Editors can add more."
 msgstr "기록 탭의 <b>재능, 관심사, 은사</b>를 사용하여 교인이 할 수 있는 일, 좋아하는 일, 영적 은사를 기록하십시오. 각 재능에는 분류가 있습니다: 재능, 관심사, 영적 은사. Churchit은 로마서 12장, 고린도전서 12장, 에베소서 4장, 베드로전서 4장의 영적 은사 열두 가지로 시작합니다. 교회 관리자와 교회 교인 편집자가 더 추가할 수 있습니다."
 
-#. Label of the enabled (Check) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:61
+#. Label of the enabled (Check) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:61
 msgid "Use AI in Churchit"
 msgstr "Churchit에서 AI 사용"
 
@@ -35653,11 +35609,10 @@ msgstr "선교사에 관한 다른 기록(예: 교인, <a href=\"/desk/manual%3A
 msgid "Use the <b>Relationships</b> table to record a relative who lives in another household, for example a grandparent. Record the relationship on one person only: the other person sees it on their Connections tab. Use the Family's Members table for people in the same household: you cannot choose the person themselves or someone in the same family."
 msgstr "다른 가정에 사는 친척(예: 조부모)을 기록하려면 <b>관계</b> 표를 사용하십시오. 관계는 한 교인에게만 기록하십시오. 상대방은 자신의 연결 탭에서 그 관계를 봅니다. 같은 가정의 사람은 가족의 구성원 표를 사용하십시오. 교인 본인이나 같은 가족에 있는 사람은 선택할 수 없습니다."
 
-#. Label of the use_recommended_list (Button) field in DocType 'Cit Church AI
+#. Label of the use_recommended_list (Button) field in DocType 'Cit AI
 #. Settings'
-#. Label of the use_recommended_private_list (Button) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:202
+#. Label of the use_recommended_private_list (Button) field in DocType 'Cit AI
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:202
 msgid "Use the Recommended List"
 msgstr "권장 목록 사용"
 
@@ -35972,51 +35927,51 @@ msgstr "대기자 명단 신청"
 msgid "Warn"
 msgstr "경고"
 
-#. Label of the warning_app_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:93
+#. Label of the warning_app_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:93
 msgid "Warning: An AI App Can See and Change What Its User Can"
 msgstr "경고: AI 앱은 사용자의 권한만큼 보고 변경할 수 있습니다"
 
 #. Label of the warning_turning_on_section (Section Break) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:129
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:129
 msgid "Warning: Choose Who Can Use AI Before You Turn It On"
 msgstr "경고: AI를 켜기 전에 AI를 사용할 수 있는 사람을 정하십시오"
 
 #. Label of the warning_knowledge_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:179
+#. AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:179
 msgid "Warning: Flow Knowledge Copies Records Without Checking Permissions"
 msgstr "경고: Flow 지식은 권한을 확인하지 않고 기록을 복사합니다"
 
-#. Label of the warning_data_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:105
+#. Label of the warning_data_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:105
 msgid "Warning: Hosted AI Sends What It Reads to Another Company"
 msgstr "경고: 호스팅 AI는 읽은 내용을 다른 회사로 보냅니다"
 
 #. Label of the warning_no_switch_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:166
+#. AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:166
 msgid "Warning: No Switch Stops Every Use of AI"
 msgstr "경고: 모든 AI 사용을 멈추는 스위치는 없습니다"
 
-#. Label of the warning_text_section (Section Break) field in DocType 'Cit
-#. Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:117
+#. Label of the warning_text_section (Section Break) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:117
 msgid "Warning: Text That Guests and Members Write Can Steer the AI"
 msgstr "경고: 방문자와 교인이 쓴 글이 AI를 조종할 수 있습니다"
 
 #. Label of the warning_turning_off_section (Section Break) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:154
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:154
 msgid "Warning: Turning AI Off Does Not Sign Out Connected Apps"
 msgstr "경고: AI를 꺼도 연결된 앱은 로그아웃되지 않습니다"
 
 #. Label of the warning_flow_agents_section (Section Break) field in DocType
-#. 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:142
+#. 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:142
 msgid "Warning: Turning AI On Starts Flow's Agents at Once"
 msgstr "경고: AI를 켜면 Flow의 에이전트가 즉시 시작됩니다"
 
@@ -36094,7 +36049,7 @@ msgstr "유형별 웹 페이지"
 msgid "Web Site"
 msgstr "웹사이트"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:242
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:242
 msgid "Webhooks and Server Scripts that send records to an AI service."
 msgstr "기록을 AI 서비스로 보내는 웹훅과 서버 스크립트."
 
@@ -36270,7 +36225,7 @@ msgid "Well Done! You're well on your way to setting up your Church."
 msgstr "잘하셨습니다! 교회 설정이 순조롭게 진행되고 있습니다."
 
 #. Description of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:5
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:5
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers read it. AI never changes the request; a person decides."
 msgstr "AI가 새 기도 요청이나 돌봄 요청에 대해 제안한 내용입니다: 유형, 긴급도, 발견한 표시, 그리고 기도 요청의 경우 온 교회를 위한 문구입니다. 교회 목양, 교회 관리자, 시스템 관리자만 읽을 수 있습니다. AI는 요청을 절대 변경하지 않으며, 사람이 결정합니다."
 
@@ -36340,8 +36295,8 @@ msgstr "교회가 보관하는 내 정보와 다른 교인에게 보이는 정�
 msgid "What the guest said about themselves. A person added from the card is a Visitor whatever they picked."
 msgstr "방문자가 자신에 대해 선택한 내용입니다. 카드에서 추가된 교인은 무엇을 선택했든 방문자가 됩니다."
 
-#. Description of the 'Purpose' (Link) field in DocType 'Cit Church Email'
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.json:47
+#. Description of the 'Purpose' (Link) field in DocType 'Cit Email'
+#: churchit/cit_communications/doctype/cit_email/cit_email.json:47
 msgid "What the message is about. Only people who allow this purpose get it."
 msgstr "메시지의 용도입니다. 이 목적을 허용한 사람만 받습니다."
 
@@ -36852,7 +36807,7 @@ msgid "Wherever Churchit asks for a Bible reference, type it the way you would w
 msgstr "Churchit이 성경 참조를 요구하는 곳에서는 John 3:16, rom 8:28-30, Psalm 23처럼 평소 쓰는 방식대로 입력하십시오. 여러 구절은 세미콜론으로 구분합니다: Romans 3:23; Ephesians 2:8-9. 입력하는 동안 데스크가 구절을 제안합니다."
 
 #. Description of a DocType
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:4
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:4
 msgid "Whether AI apps may connect to this site. Off by default: while it is off, Frappe's MCP server stays closed and churchit's own AI features do not run."
 msgstr "AI 앱이 이 사이트에 연결할 수 있는지 여부입니다. 기본값은 꺼짐입니다: 꺼져 있는 동안에는 Frappe의 MCP 서버가 닫혀 있고 Churchit 자체 AI 기능이 실행되지 않습니다."
 
@@ -36928,8 +36883,8 @@ msgid "Who Is With You?"
 msgstr "함께 오신 분"
 
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
-#. (Section Break) field in DocType 'Cit Church AI Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:126
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:126
 msgid "Who can connect an AI app once MCP is open, and how to take that away."
 msgstr "MCP가 열린 후 누가 AI 앱을 연결할 수 있는지, 그리고 그 권한을 없애는 방법입니다."
 
@@ -37005,9 +36960,8 @@ msgstr "가정 전체"
 msgid "Whole household"
 msgstr "가정 전체"
 
-#. Description of the 'Reviewers' (Table) field in DocType 'Cit Church AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.json:236
+#. Description of the 'Reviewers' (Table) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:236
 msgid "Whose AI runs suggest for each church's new requests."
 msgstr "각 교회의 새 요청에 대해 누구의 권한으로 AI가 제안을 실행하는지 정합니다."
 
@@ -37130,14 +37084,14 @@ msgstr "단어별 틀린 횟수"
 msgid "Wording Per Church"
 msgstr "교회별 문구"
 
-#. Description of the 'Suggested Wording' (Small Text) field in DocType 'Cit
-#. Church AI Suggestion'
-#: churchit/cit_setup/doctype/cit_church_ai_suggestion/cit_church_ai_suggestion.json:90
+#. Description of the 'Suggested Wording' (Small Text) field in DocType 'Cit AI
+#. Suggestion'
+#: churchit/cit_setup/doctype/cit_ai_suggestion/cit_ai_suggestion.json:90
 msgid "Wording for the whole church that AI is asked to keep free of names, health and contact details. Check it. The request keeps its own text."
 msgstr "AI에게 이름, 건강 정보, 연락처 정보를 빼도록 요청한 온 교회용 문구입니다. 확인하십시오. 요청은 원래 글을 그대로 유지합니다."
 
 #. Description of a DocType
-#: churchit/cit_finances/doctype/cit_church_giving_wording/cit_church_giving_wording.json:5
+#: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:5
 msgid "Wording one church uses on its giving page and statements, instead of the site-wide text."
 msgstr "한 교회가 사이트 전체 문구 대신 헌금 페이지와 헌금 내역서에 사용하는 문구."
 
@@ -37250,11 +37204,11 @@ msgstr "먼저 내용을 입력하십시오."
 msgid "Write the Contact Address as mailto: and an email address, such as mailto:office@example.org."
 msgstr "연락 주소는 mailto:와 이메일 주소로 입력하십시오. 예: mailto:office@example.org."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:254
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:254
 msgid "Write the Subject and the Message before you send."
 msgstr "보내기 전에 제목과 메시지를 작성하십시오."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:250
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:250
 msgid "Write the Text before you send."
 msgstr "보내기 전에 문자 내용을 작성하십시오."
 
@@ -38026,12 +37980,12 @@ msgstr "우편번호"
 msgid "ZPL Format"
 msgstr "ZPL 형식"
 
+#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check In
+#. Printer'
 #. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Check-In
 #. Settings'
-#. Option for the 'Name Tag Printing' (Select) field in DocType 'Cit Church
-#. Check In Printer'
+#: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:39
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:47
-#: churchit/cit_ministries/doctype/cit_church_check_in_printer/cit_church_check_in_printer.json:39
 msgid "Zebra Browser Print"
 msgstr "Zebra Browser Print"
 
@@ -38215,7 +38169,7 @@ msgid "nickname of first name"
 msgstr "이름의 별명"
 
 #: churchit/ai/exposure.py:455
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:89
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:89
 msgid "no model"
 msgstr "모델 없음"
 
@@ -38318,7 +38272,7 @@ msgstr "{2}년 {1} {0}에 {3}에서 세례를 받았음을 증명합니다."
 msgid "was received into membership at {0} on the {1} day of {2}, {3}."
 msgstr "{3}년 {2} {1}에 {0}의 등록 교인으로 받아들여졌음을 증명합니다."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:110
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:110
 msgid "your church"
 msgstr "우리 교회"
 
@@ -38677,7 +38631,7 @@ msgstr "카드 {0}장"
 msgid "{0} cards saved."
 msgstr "카드 {0}장을 저장했습니다."
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:295
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:295
 #, python-brace-format
 msgid "{0} characters."
 msgstr "{0}자."
@@ -38722,7 +38676,7 @@ msgstr "{0}은(는) 이 {2}의 날짜보다 이전인 {1}에 별세했습니다.
 msgid "{0} does not carry contact tables"
 msgstr "{0}에는 연락처 표가 없습니다"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.py:269
+#: churchit/cit_communications/doctype/cit_email/cit_email.py:269
 #, python-brace-format
 msgid "{0} does not get this message. Pick someone it goes to."
 msgstr "{0}은(는) 이 메시지를 받지 않습니다. 받는 사람 중에서 선택하십시오."
@@ -38987,7 +38941,7 @@ msgstr "{0}이(가) 두 번 입력되었습니다. 중복된 {1}을(를) 삭제�
 msgid "{0} is marked sensitive. Turn on Include Sensitive Missionaries in Bulletin Settings to feature them in a bulletin."
 msgstr "{0}은(는) 보안 선교사로 표시되어 있습니다. 주보에 소개하려면 주보 설정에서 '보안 선교사 포함'을 켜십시오."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.py:109
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:109
 #, python-brace-format
 msgid "{0} is no longer an enabled desk user, so nobody reviews the new requests of {1}."
 msgstr "{0}은(는) 더 이상 사용 설정된 데스크 사용자가 아니므로, {1}의 새 요청을 검토하는 사람이 없습니다."
@@ -39229,7 +39183,7 @@ msgstr "메시지 {0}건을 보냈습니다."
 msgid "{0} min"
 msgstr "{0}분"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:127
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:127
 #, python-brace-format
 msgid "{0} min {1} s"
 msgstr "{0}분 {1}초"
@@ -39284,7 +39238,7 @@ msgstr "{0}/100 익힘, 완벽 암송 1회"
 msgid "{0} of 100 learned, {1} perfect runs"
 msgstr "{0}/100 익힘, 완벽 암송 {1}회"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:83
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:83
 #, python-brace-format
 msgid "{0} of {1}"
 msgstr "{0}/{1}"
@@ -39294,7 +39248,7 @@ msgstr "{0}/{1}"
 msgid "{0} of {1} signed up so far"
 msgstr "지금까지 {1}개 중 {0}개 신청됨"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:95
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:95
 #, python-brace-format
 msgid "{0} of {1} tasks passed in {2}."
 msgstr "작업 {1}개 중 {0}개가 {2} 만에 통과했습니다."
@@ -39331,14 +39285,14 @@ msgid "{0} open"
 msgstr "빈자리 {0}"
 
 #: churchit/ai/exposure.py:136
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:123
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:123
 #: churchit/cit_people/page/rolodex/rolodex.js:1251
 #: churchit/public/js/ai_people.js:198 churchit/public/js/people_actions.js:329
 #, python-brace-format
 msgid "{0} people"
 msgstr "{0}명"
 
-#: churchit/cit_communications/doctype/cit_church_email/cit_church_email.js:290
+#: churchit/cit_communications/doctype/cit_email/cit_email.js:290
 #, python-brace-format
 msgid "{0} people get this."
 msgstr "{0}명이 받습니다."
@@ -39370,7 +39324,7 @@ msgstr "{0}이(가) 그룹이 모이지 않았다고 기록했습니다."
 msgid "{0} recorded the attendance: {1} present, {2} absent."
 msgstr "{0}이(가) 출석을 기록했습니다: 출석 {1}명, 결석 {2}명."
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:126
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:126
 #, python-brace-format
 msgid "{0} s"
 msgstr "{0}초"
@@ -39564,7 +39518,7 @@ msgstr "{0}, 최소 학년 {1}보다 낮습니다."
 msgid "{0}, freely given"
 msgstr "{0}, 거저 드림"
 
-#: churchit/cit_setup/doctype/cit_church_ai_settings/cit_church_ai_settings.js:88
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:88
 #, python-brace-format
 msgid "{0}, labelled {1}"
 msgstr "{0}, 라벨: {1}"

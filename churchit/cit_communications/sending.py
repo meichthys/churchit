@@ -567,7 +567,7 @@ def get_people_sent(
 	people: list[str] | None = None,
 	include_failed: bool = False,
 	*,
-	doctype: str = "Cit Church Email",
+	doctype: str = "Cit Email",
 	key: str = "",
 ) -> set[str]:
 	"""The people who got a copy of *email*, a *doctype* record, sent with *key*: a Communication linked to it.

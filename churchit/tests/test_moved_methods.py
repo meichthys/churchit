@@ -17,7 +17,8 @@ from churchit.patches.v2_0.rename_map import DOCTYPES, MODULES
 
 # The folder that each module and doctype had before the rename, and has now.
 RENAMED_FOLDERS = {frappe.scrub(old): frappe.scrub(new) for old, new in {**MODULES, **DOCTYPES}.items()}
-OLD_FOLDERS = {new: old for old, new in RENAMED_FOLDERS.items()}
+# The released folder of each new one, which comes before a develop folder in the map.
+OLD_FOLDERS = {new: old for old, new in reversed(RENAMED_FOLDERS.items())}
 
 REPO_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 # The scripts that a browser keeps across an upgrade: desk and website scripts, open website pages and the

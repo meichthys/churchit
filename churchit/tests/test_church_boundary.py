@@ -205,7 +205,7 @@ class TestChurchBoundary(FrappeTestCase):
 
 		frappe.set_user(self.manager_b)
 		email = frappe.get_doc(
-			{"doctype": "Cit Church Email", "subject": "_Test Boundary", "message": "Hi", "send_to": "Group"}
+			{"doctype": "Cit Email", "subject": "_Test Boundary", "message": "Hi", "send_to": "Group"}
 		)
 		email.group = group.name
 		with self.assertRaisesRegex(frappe.ValidationError, "belongs to another church"):

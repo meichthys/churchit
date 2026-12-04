@@ -13,7 +13,7 @@ from churchit.ai.test_runner import PRIVATE_WORK, WRITER, WRITER_MODEL, FlowRunn
 from churchit.cit_foundations.church_access import set_user_church
 from churchit.cit_people.followup import CARD
 from churchit.cit_people.privacy import anonymize_person
-from churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion import set_suggestion
+from churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion import set_suggestion
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_person, make_two_churches
 
 MANAGER = "_test_privacy_ai_manager@example.com"
@@ -80,7 +80,7 @@ class TestSuggestionComments(RollbackEachTest):
 		anonymize_as(self.manager, people[0])
 
 		suggestions = [
-			frappe.db.exists("Cit Church AI Suggestion", {"reference_name": request}) for request in requests
+			frappe.db.exists("Cit AI Suggestion", {"reference_name": request}) for request in requests
 		]
 		self.assertEqual([bool(name) for name in suggestions], [False, True])
 
@@ -102,7 +102,7 @@ class TestSuggestionComments(RollbackEachTest):
 		anonymize_as(self.manager, people[0])
 
 		suggestions = [
-			frappe.db.exists("Cit Church AI Suggestion", {"reference_name": request}) for request in requests
+			frappe.db.exists("Cit AI Suggestion", {"reference_name": request}) for request in requests
 		]
 		self.assertEqual([bool(name) for name in suggestions], [False, True])
 

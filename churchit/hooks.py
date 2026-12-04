@@ -496,13 +496,13 @@ doc_events = {
 	# With AI and suggestions on, a reviewer's AI run suggests next steps on a new request.
 	"Cit Prayer Request": {
 		"after_insert": "churchit.ai.triage.dispatch",
-		"on_update": "churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion.follow_request_church",
-		"on_trash": "churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion.delete_with_request",
+		"on_update": "churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion.follow_request_church",
+		"on_trash": "churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion.delete_with_request",
 	},
 	"Cit Care Request": {
 		"after_insert": "churchit.ai.triage.dispatch",
-		"on_update": "churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion.follow_request_church",
-		"on_trash": "churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion.delete_with_request",
+		"on_update": "churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion.follow_request_church",
+		"on_trash": "churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion.delete_with_request",
 	},
 	"Cit Follow-up Card": {
 		"after_insert": "churchit.ai.triage.dispatch",
@@ -651,7 +651,7 @@ scheduler_events = {
 	"weekly_long": ["churchit.cit_people.duplicates.scan"],
 	"cron": {
 		"*/5 * * * *": [
-			"churchit.cit_communications.doctype.cit_church_email.cit_church_email.send_scheduled",
+			"churchit.cit_communications.doctype.cit_email.cit_email.send_scheduled",
 			"churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.release_expired_holds",
 		],
 		# Monday morning: the weekly AI note to each user who asked for one.

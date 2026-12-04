@@ -498,7 +498,7 @@ class TestRecommendedKnowledgeDoctypes(FrappeTestCase):
 			"Cit Missionary",
 			"Cit Expense",  # a missionary's support names the missionary
 			"Cit People Import",
-			"Cit Church Email",  # its child table names the people
+			"Cit Email",  # its child table names the people
 			"Cit Group File",
 			"Cit Financial Transaction",  # names its giver through a Dynamic Link
 			"Contact Email",  # a child table of Contact, which Flow can read on its own

@@ -172,7 +172,7 @@ class TestAttendanceSmartLists(RollbackEachTest):
 	def test_a_saved_count_drives_an_email_a_pathway_step_and_a_trigger(self):
 		email = frappe.get_doc(
 			{
-				"doctype": "Cit Church Email",
+				"doctype": "Cit Email",
 				"subject": "_Test Three Times",
 				"message": "<p>Hello</p>",
 				"send_to": "Smart List",

@@ -2,6 +2,8 @@
 # Read docs to understand patches: https://frappeframework.com/docs/v14/user/en/database-migrations
 [pre_model_sync]
 churchit.patches.v2_0.rename_to_cit
+# Again, for a site that migrated develop before "Church" was dropped from nine "Cit Church ..." names.
+churchit.patches.v2_0.rename_to_cit #2026-12-04
 
 
 # Patches added in this section will be executed after doctypes are migrated

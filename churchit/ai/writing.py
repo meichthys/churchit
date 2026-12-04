@@ -58,7 +58,7 @@ class Purpose(NamedTuple):
 
 
 PURPOSES = {
-	"Cit Church Email": {
+	"Cit Email": {
 		"subject": Purpose("the subject line of an email from a church to its people", MESSAGE),
 		"message": Purpose("an email from a church to its people", MESSAGE),
 		"text_message": Purpose("a text message from a church, at most 160 characters", MESSAGE),

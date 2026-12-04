@@ -96,6 +96,19 @@ def slug(name: str) -> str:
 	return name.lower().replace(" ", "-")
 
 
+def reverse_names(names: dict[str, str]) -> dict[str, str]:
+	"""{new name or develop name: released name}, the names that the keep lists use.
+
+	A doctype that develop named twice has its released name first in the map, then its develop name.
+	"""
+	released = {}
+	for old, new in names.items():
+		released.setdefault(new, old)
+		if released[new] != old:
+			released[old] = released[new]
+	return released
+
+
 def alternation(names) -> str:
 	"""A regex that matches any of *names*, longest first, or nothing when there are none."""
 	return "|".join(re.escape(name) for name in sorted(names, key=len, reverse=True)) or "(?!)"
@@ -133,12 +146,14 @@ class Names:
 
 	def read_fields(self, fields_by_new_doctype: dict) -> None:
 		"""`fields`: old fieldname to new. `owners`: old fieldname to the doctypes, old and new, that have it."""
-		old_name = {new: old for old, new in self.doctypes.items()}
+		old_names = defaultdict(set)
+		for old, new in self.doctypes.items():
+			old_names[new].add(old)
 		self.fields, self.owners = {}, defaultdict(set)
 		for new_doctype, renames in fields_by_new_doctype.items():
 			for old, new in renames.items():
 				assert self.fields.setdefault(old, new) == new, f"{old} has two new names"
-				self.owners[old] |= {new_doctype, old_name[new_doctype]}
+				self.owners[old] |= {new_doctype, *old_names[new_doctype]}
 		self.compound = {old: new for old, new in self.fields.items() if "_" in old}
 
 	def fields_of(self, doctype: str | None) -> dict:
@@ -1027,8 +1042,11 @@ class PythonPlan(ast.NodeVisitor):
 	def visit_ClassDef(self, node) -> None:
 		parts = self.old_path.split("/")
 		is_controller = len(parts) == 5 and parts[2] == "doctype" and parts[4] == parts[3] + ".py"
-		if is_controller and class_name(self.names.folder_doctype.get(parts[3], "")) == node.name:
-			self.classes.add(node.name)
+		if is_controller:
+			# The released or the develop class name of the folder's doctype.
+			new_class = self.names.classes.get(class_name(self.names.folder_doctype.get(parts[3], "")))
+			if new_class and self.names.classes.get(node.name) == new_class:
+				self.classes.add(node.name)
 		self.types.attributes.append(self.types.class_attributes(node, self.module_scope))
 		self.generic_visit(node)
 		self.types.attributes.pop()
@@ -2337,8 +2355,8 @@ class Context:
 	def read_doctypes(self) -> None:
 		"""`doctype_fields` ({doctype: fieldnames}) and `child_tables` ({(doctype, table field): child
 		doctype}) from the doctype JSON, with the old names."""
-		reverse = {new: old for old, new in self.names.doctypes.items()}
-		old_fields = {new: old for old, new in self.names.fields.items()}
+		reverse = reverse_names(self.names.doctypes)
+		old_fields = reverse_names(self.names.fields)
 		self.doctype_fields, self.child_tables = defaultdict(set), {}
 		for path in glob.glob(os.path.join(self.root, "churchit", "*", "doctype", "*", "*.json")):
 			with open(path, encoding="utf-8") as file:
@@ -2357,10 +2375,10 @@ class Context:
 	def reverse_folders(self) -> dict[str, dict]:
 		"""{parent folder: {new folder: old folder}}: "" for the modules, "doctype" and each record folder."""
 		names = self.names
-		reverse = {"": {new: old for old, new in names.module_folders.items()}}
-		reverse["doctype"] = {new: old for old, new in names.folders.items()}
+		reverse = {"": reverse_names(names.module_folders)}
+		reverse["doctype"] = reverse_names(names.folders)
 		for folder, folders in names.record_folders_by_path.items():
-			reverse[folder] = {new: old for old, new in folders.items()}
+			reverse[folder] = reverse_names(folders)
 		return reverse
 
 	def old_path(self, path: str) -> str:
@@ -2408,7 +2426,7 @@ class Context:
 		return {method: next(iter(doctypes)) for method, doctypes in hooks.items() if len(doctypes) == 1}
 
 	def old_doctype(self, name: str | None) -> str | None:
-		reverse = {new: old for old, new in self.names.doctypes.items()}
+		reverse = reverse_names(self.names.doctypes)
 		return reverse.get(name, name) if name and name != "*" else None
 
 	def old_dotted(self, dotted_path: str) -> str:

@@ -78,20 +78,20 @@ class DraftTestCase(RollbackEachTest):
 class TestPropose(DraftTestCase):
 	def test_propose_returns_a_link_and_saves_nothing(self):
 		self.as_user(MANAGER)
-		emails = frappe.db.count("Cit Church Email")
+		emails = frappe.db.count("Cit Email")
 		writes = frappe.db.transaction_writes
 
-		result = propose("Cit Church Email", {"subject": "Welcome", "message": "<p>Glad you came.</p>"})
+		result = propose("Cit Email", {"subject": "Welcome", "message": "<p>Glad you came.</p>"})
 
 		self.assertEqual(frappe.db.transaction_writes, writes)
-		self.assertEqual(frappe.db.count("Cit Church Email"), emails)
-		self.assertTrue(result["url"].startswith(get_url_to_form("Cit Church Email", "new") + "?ai_draft="))
+		self.assertEqual(frappe.db.count("Cit Email"), emails)
+		self.assertTrue(result["url"].startswith(get_url_to_form("Cit Email", "new") + "?ai_draft="))
 		self.assertEqual(result["dropped"], [])
 		draft = get_draft(get_token(result["url"]))
 		self.assertEqual(
 			draft,
 			{
-				"doctype": "Cit Church Email",
+				"doctype": "Cit Email",
 				"name": None,
 				"values": {"subject": "Welcome", "message": "<p>Glad you came.</p>"},
 				"stale": False,
@@ -100,7 +100,7 @@ class TestPropose(DraftTestCase):
 
 	def test_values_may_come_as_json(self):
 		self.as_user(MANAGER)
-		result = propose("Cit Church Email", '{"subject": "Welcome"}')
+		result = propose("Cit Email", '{"subject": "Welcome"}')
 		self.assertEqual(get_draft(get_token(result["url"]))["values"], {"subject": "Welcome"})
 
 	def test_another_user_gets_draft_not_found(self):
@@ -163,15 +163,15 @@ class TestPropose(DraftTestCase):
 		"""ChurchEmail.send moves the status, and Send At moves a scheduled message."""
 		self.as_user(MANAGER)
 		result = propose(
-			"Cit Church Email",
+			"Cit Email",
 			{"subject": "Welcome", "message": "<p>Hi</p>", "status": "Sending", "send_after": "2020-01-01"},
 		)
 		self.assertEqual(sorted(result["dropped"]), ["send_after", "status"])
 
 		values = get_draft(get_token(result["url"]))["values"]
-		module = "churchit.cit_communications.doctype.cit_church_email.cit_church_email"
+		module = "churchit.cit_communications.doctype.cit_email.cit_email"
 		with mock.patch(f"{module}.enqueue_delivery") as delivery, mock.patch("frappe.sendmail") as sendmail:
-			email = frappe.get_doc({"doctype": "Cit Church Email", **values}).insert()
+			email = frappe.get_doc({"doctype": "Cit Email", **values}).insert()
 		self.assertEqual((email.status, email.send_after), ("Draft", None))
 		delivery.assert_not_called()
 		sendmail.assert_not_called()

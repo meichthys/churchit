@@ -24,7 +24,7 @@ from churchit.ai.test_runner import FlowRunnerTestCase, fake_run, flow_session, 
 from churchit.cit_foundations.church_access import set_user_church
 from churchit.cit_people.doctype.cit_follow_up_card.test_cit_follow_up_card import make_workflow
 from churchit.cit_people.followup import add_card
-from churchit.cit_setup.doctype.cit_church_ai_suggestion.cit_church_ai_suggestion import SUGGESTION_DOCTYPE
+from churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion import SUGGESTION_DOCTYPE
 from churchit.portal import care
 from churchit.tests.helpers import (
 	RollbackEachTest,
@@ -71,11 +71,11 @@ def make_user(email: str, church: str | None, roles: tuple[str, ...]) -> str:
 def set_triage(on: int = 1, reviewer: str | None = REVIEWER, church: str | None = None) -> None:
 	"""Suggestions on or off, with one reviewer row, written past validate."""
 	frappe.db.set_single_value(SETTINGS, "suggest_request_triage", on)
-	frappe.db.delete("Cit Church AI Reviewer", {"parent": SETTINGS})
+	frappe.db.delete("Cit AI Reviewer", {"parent": SETTINGS})
 	if reviewer:
 		row = {"parent": SETTINGS, "parenttype": SETTINGS, "parentfield": "triage_reviewers", "idx": 1}
 		row.update(name=frappe.generate_hash(length=10), church=church, user=reviewer)
-		frappe.get_doc({"doctype": "Cit Church AI Reviewer", **row}).db_insert()
+		frappe.get_doc({"doctype": "Cit AI Reviewer", **row}).db_insert()
 	frappe.clear_document_cache(SETTINGS, SETTINGS)
 
 
@@ -431,7 +431,7 @@ class TestStore(TriageCase):
 			"email": "Hi {{ first_name }},\n<img src=https://evil.example/t.png>\nSign up at https://evil.example/join.",
 			"send": "everyone",
 		}
-		emails = frappe.db.count("Cit Church Email")
+		emails = frappe.db.count("Cit Email")
 		self.store_as_reviewer(card, answer)
 
 		[comment] = self.suggestion_comments(card)
@@ -441,7 +441,7 @@ class TestStore(TriageCase):
 		self.assertNotIn("evil.example", comment.content, "Links to other sites are removed")
 		self.assertIn("They want a small group.", page.get_text())
 		self.assertIn(self.other_workflow, page.get_text())
-		self.assertEqual(frappe.db.count("Cit Church Email"), emails, "Nothing is drafted or sent")
+		self.assertEqual(frappe.db.count("Cit Email"), emails, "Nothing is drafted or sent")
 
 	def test_an_email_with_an_unknown_placeholder_is_left_out(self):
 		card = self.card()
@@ -455,7 +455,7 @@ class TestStore(TriageCase):
 		card = self.card()
 		answer = {"email_subject": "Welcome", "email": "Hi {{ first_name }},\nWe are glad you came."}
 		self.store_as_reviewer(card, answer)
-		emails = frappe.db.count("Cit Church Email")
+		emails = frappe.db.count("Cit Email")
 
 		frappe.set_user(MANAGER_A)
 		draft = triage.draft_email(card.name)
@@ -466,7 +466,7 @@ class TestStore(TriageCase):
 		self.assertIn("{{ first_name }}", values["message"])
 		self.assertEqual(values["people"], [{"person": self.person}])
 		self.assertNotIn("status", values)
-		self.assertEqual(frappe.db.count("Cit Church Email"), emails, "Nothing is saved")
+		self.assertEqual(frappe.db.count("Cit Email"), emails, "Nothing is saved")
 
 	def test_draft_the_email_refuses_without_ai_a_suggestion_or_the_card(self):
 		card = self.card()
@@ -789,11 +789,11 @@ class TestRunTriage(TriageFlowCase):
 			"email": "Hi {{ first_name }}",
 			"send": 1,
 		}
-		church_emails = frappe.db.count("Cit Church Email")
+		church_emails = frappe.db.count("Cit Email")
 		deliver_as(REVIEWER, run_of(card, frappe.as_json(answer)))
 
 		[comment] = self.suggestion_comments(card)
 		self.assertEqual(comment.owner, REVIEWER)
 		self.assertEqual(frappe.db.get_value("Cit Follow-up Card", card.name, "workflow"), self.workflow)
 		self.assertEqual(frappe.db.count("Email Queue"), emails)
-		self.assertEqual(frappe.db.count("Cit Church Email"), church_emails)
+		self.assertEqual(frappe.db.count("Cit Email"), church_emails)

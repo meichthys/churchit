@@ -216,7 +216,7 @@ def grade_describe(expect: dict, result: dict) -> str | None:
 
 def get_email_prompt(case: dict) -> str:
 	"""The prompt that Draft with AI builds for a Church Email message with the case's request and text."""
-	doctype, fieldname = "Cit Church Email", "message"
+	doctype, fieldname = "Cit Email", "message"
 	fieldtype = frappe.get_meta(doctype).get_field(fieldname).fieldtype
 	facts = "\n".join(f"{label}: {value}" for label, value in case["facts"].items())
 	return writing.get_writing_prompt(

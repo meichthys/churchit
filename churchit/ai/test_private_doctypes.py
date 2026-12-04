@@ -46,7 +46,7 @@ class TestRecommendedList(RollbackEachTest):
 	def test_people_and_church_emails_are_not_recommended(self):
 		"""Writer, with No training, may get them."""
 		self.assertNotIn("Cit Person", RECOMMENDED)
-		self.assertNotIn("Cit Church Email", RECOMMENDED)
+		self.assertNotIn("Cit Email", RECOMMENDED)
 
 	def test_fill_starts_an_empty_list_and_keeps_a_list_with_rows(self):
 		set_rows()

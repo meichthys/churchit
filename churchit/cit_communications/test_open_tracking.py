@@ -54,7 +54,7 @@ class TestOpenTracking(RollbackEachTest):
 	def send_copy(self) -> EmailQueue:
 		"""Send the reader one Church Email copy and return its Email Queue."""
 		email = frappe.get_doc(
-			{"doctype": "Cit Church Email", "subject": "_Test Open Tracking", "message": "<p>Hello</p>"}
+			{"doctype": "Cit Email", "subject": "_Test Open Tracking", "message": "<p>Hello</p>"}
 		).insert()
 		Delivery(email).deliver(
 			Recipient(self.reader.name, ADDRESS),

@@ -33,7 +33,7 @@ WINDOW = {"start": "2031-03-02", "end": "2031-03-08"}
 
 
 def set_ai(enabled: int) -> None:
-	frappe.db.set_single_value("Cit Church AI Settings", "enabled", enabled)
+	frappe.db.set_single_value("Cit AI Settings", "enabled", enabled)
 
 
 def as_user(user, function, *args, **kwargs):

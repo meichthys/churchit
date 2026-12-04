@@ -6,7 +6,8 @@
 The new code ships only the new names, so the sync would make empty tables beside the data, and the orphan
 sweep would then delete the old DocTypes. This runs first, while the database still has the old schema.
 
-1. Refuse a site that did not run every patch of the last release, because those patches are gone.
+1. Refuse a site with the old modules that did not run every patch of the last release, because those
+   patches are gone.
 2. Rename the DocTypes with rename_doc, then move what it leaves under the old name (renamed_doctypes).
 3. Merge each old Module Def into the new one that migrate made from modules.txt.
 4. Rename the shipped records whose names change, so the sync updates them instead of adding copies,
@@ -16,7 +17,8 @@ sweep would then delete the old DocTypes. This runs first, while the database st
 6. Refuse to go on if a churchit DocType would still lose its data to the orphan sweep.
 
 Each DocType rename commits (RENAME TABLE), so every step skips what is done and the patch can run again
-after a crash. A fresh install marks this patch done without running it.
+after a crash. A fresh install marks this patch done without running it. patches.txt runs it again for a site
+with the nine doctypes that develop named "Cit Church ..." (see rename_map).
 """
 
 from contextlib import contextmanager
@@ -88,9 +90,12 @@ def reset_link_caches():
 def refuse_a_site_behind_the_last_release():
 	"""Stop before any change unless the site ran every patch of the last release before the rename.
 
+	A site without the old modules was renamed before or installed after the rename, so it has none to run.
 	A patch that `migrate --skip-failing` only skipped counts as run, because the old code could only try
 	it again. The rename deletes it, so each one is printed and logged for a System Manager.
 	"""
+	if not any(frappe.db.exists("Module Def", old) for old in MODULES):
+		return
 	logs = frappe.get_all("Patch Log", filters={"patch": ("in", PATCHES)}, fields=["patch", "skipped"])
 	done = {log.patch for log in logs}
 	missing = [patch for patch in PATCHES if patch not in done]

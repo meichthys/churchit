@@ -69,10 +69,17 @@ class TestUpgradeCheck(RollbackEachTest):
 	def setUp(self):
 		super().setUp()
 		delete_rename_error_logs()
+		put_back_old_module("Church People")
 
 	def tearDown(self):
 		super().tearDown()
 		delete_rename_error_logs()
+
+	def test_a_site_without_the_old_modules_passes_without_the_released_patches(self):
+		frappe.db.delete("Module Def", {"name": "Church People"})
+		frappe.db.delete("Patch Log", {"patch": ("in", PATCHES)})
+
+		rename_to_cit.refuse_a_site_behind_the_last_release()
 
 	def test_a_site_that_missed_a_released_patch_is_refused(self):
 		add_patch_logs(PATCHES[:-1])
@@ -211,6 +218,7 @@ class TestViewRenamer(FrappeTestCase):
 			["ToDo", "reference_type", "=", "Church Task"],
 			["DocType", "name", "in", ["Person", "Family"]],
 			["Church Email", "send_to", "=", "Group"],
+			["ToDo", "reference_type", "=", "Cit Church Email"],
 		]
 
 		self.assertEqual(
@@ -218,7 +226,8 @@ class TestViewRenamer(FrappeTestCase):
 			[
 				["ToDo", "reference_type", "=", "Cit Task"],
 				["DocType", "name", "in", ["Cit Person", "Cit Family"]],
-				["Cit Church Email", "send_to", "=", "Group"],
+				["Cit Email", "send_to", "=", "Group"],
+				["ToDo", "reference_type", "=", "Cit Email"],
 			],
 		)
 		self.assertEqual(

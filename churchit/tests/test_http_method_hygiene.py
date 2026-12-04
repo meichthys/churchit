@@ -73,10 +73,10 @@ ALL_VERBS = {
 		"replaces Frappe's own method of that name (override_whitelisted_methods), which takes every "
 		"verb, so a caller of Frappe's method keeps working"
 	),
-	"churchit.cit_communications.doctype.cit_church_email.cit_church_email.CitChurchEmail.get_recipient_count": (
+	"churchit.cit_communications.doctype.cit_email.cit_email.CitEmail.get_recipient_count": (
 		"Document method that frm.call runs with POST and the form's unsaved copy; it only counts"
 	),
-	"churchit.cit_communications.doctype.cit_church_email.cit_church_email.CitChurchEmail.get_preview": (
+	"churchit.cit_communications.doctype.cit_email.cit_email.CitEmail.get_preview": (
 		"Document method that frm.call runs with POST and the form's unsaved copy; it only renders"
 	),
 	"churchit.cit_finances.doctype.cit_budget.cit_budget.CitBudget.get_progress": (

@@ -92,7 +92,7 @@ PUBLIC_AND_SETUP_DOCTYPES = (
 # Dynamic Link.
 SENSITIVE_DOCTYPES = (
 	"Cit Breeze Import",
-	"Cit Church Email",
+	"Cit Email",
 	"Cit Collection",
 	# Its rows hold notes about people and the photos of their returned cards.
 	"Cit Contact Verification",
@@ -349,7 +349,7 @@ def forget_missing_blocked_doctypes(app_name: str | None = None) -> None:
 	uninstall the app's doctypes, without checking links, and such a row fails every save of Church AI
 	Settings, turning AI off included."""
 	frappe.db.delete(
-		"Cit Church AI Blocked DocType",
+		"Cit AI Blocked DocType",
 		{"document_type": ("not in", frappe.get_all("DocType", pluck="name"))},
 	)
 	if app_name:
