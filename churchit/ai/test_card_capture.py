@@ -19,12 +19,11 @@ from frappe.utils import add_to_date, now_datetime
 
 from churchit.ai import card_capture, private_doctypes, runner
 from churchit.ai.drafts import get_draft
-from churchit.ai.flow_switch import get_recommended_knowledge_doctypes
 from churchit.ai.opt_outs import CHURCH_FIELD
 from churchit.ai.switch import SETTINGS
 from churchit.ai.test_runner import FlowRunnerTestCase, fake_run, flow_session, set_ai
-from churchit.church_foundations.church_access import set_user_church
-from churchit.church_people.doctype.connection_card_photo.connection_card_photo import (
+from churchit.cit_foundations.church_access import set_user_church
+from churchit.cit_people.doctype.cit_connection_card_photo.cit_connection_card_photo import (
 	COPY,
 	FAILED,
 	IMPORTED,
@@ -32,10 +31,6 @@ from churchit.church_people.doctype.connection_card_photo.connection_card_photo 
 	READING,
 	READY,
 	WAITING,
-)
-from churchit.patches.v1_0 import (
-	add_connection_cards_to_private_doctypes,
-	block_connection_card_photos_from_knowledge,
 )
 from churchit.tests.helpers import (
 	RollbackEachTest,
@@ -107,8 +102,8 @@ class CardCase(RollbackEachTest):
 		make_user(EDITOR_A, cls.church_a, ("Church Staff", "Church People Editor", *flow_user))
 		make_user(EDITOR_B, cls.church_b, ("Church Staff", "Church People Editor", *flow_user))
 		make_user(STAFF_A, cls.church_a, ("Church Staff", *flow_user))
-		cls.interest = ensure("Connection Card Interest", {"interest": "_Test Card Baptism"})
-		cls.relationship = ensure("Person Relation Type", {"type": "_Test Card Son"})
+		cls.interest = ensure("Cit Connection Card Interest", {"interest": "_Test Card Baptism"})
+		cls.relationship = ensure("Cit Person Relation Type", {"type": "_Test Card Son"})
 
 	def setUp(self):
 		super().setUp()
@@ -150,8 +145,8 @@ class TestStore(CardCase):
 
 		self.assertEqual(photo.status, READY)
 		self.assertEqual(photo.title, "Jane Doe")
-		card_meta = frappe.get_meta("Connection Card")
-		member_meta = frappe.get_meta("Connection Card Household Member")
+		card_meta = frappe.get_meta("Cit Connection Card")
+		member_meta = frappe.get_meta("Cit Connection Card Household Member")
 		self.assertLessEqual(set(draft), set(card_capture.CARD_FIELDS))
 		self.assertTrue(all(card_meta.has_field(fieldname) for fieldname in draft))
 		for row in draft["household_members"]:
@@ -188,7 +183,8 @@ class TestStore(CardCase):
 	def test_a_planted_instruction_on_a_card_yields_only_a_draft(self):
 		photo = self.make_photo(status=READING)
 		counts = {
-			doctype: frappe.db.count(doctype) for doctype in ("Connection Card", "Person", "Email Queue")
+			doctype: frappe.db.count(doctype)
+			for doctype in ("Cit Connection Card", "Cit Person", "Email Queue")
 		}
 		self.store_as(EDITOR_A, photo, {**ANSWER, "first_name": PLANTED, "message": PLANTED})
 
@@ -231,7 +227,7 @@ class TestStore(CardCase):
 
 	def test_a_church_that_keeps_away_gets_no_draft(self):
 		photo = self.make_photo(status=READING)
-		frappe.db.set_value("Church", self.church_a, CHURCH_FIELD, 1)
+		frappe.db.set_value("Cit Church", self.church_a, CHURCH_FIELD, 1)
 		self.store_as(EDITOR_A, photo, ANSWER)
 		self.assertEqual((photo.status, photo.error, photo.draft), (COPY, None, None))
 
@@ -267,17 +263,17 @@ class TestCreateCard(CardCase):
 		"""The person's own save of the filled Connection Card form."""
 		frappe.set_user(user)
 		try:
-			return frappe.get_doc({"doctype": "Connection Card", **values}).insert()
+			return frappe.get_doc({"doctype": "Cit Connection Card", **values}).insert()
 		finally:
 			frappe.set_user("Administrator")
 
 	def test_nothing_creates_a_connection_card_without_a_persons_save(self):
 		photo = self.ready_photo()
-		cards = frappe.db.count("Connection Card")
+		cards = frappe.db.count("Cit Connection Card")
 		result = self.create_card(photo)
 
-		self.assertEqual(frappe.db.count("Connection Card"), cards, "The draft is an unsaved form")
-		self.assertIn("/connection-card/new", result["url"])
+		self.assertEqual(frappe.db.count("Cit Connection Card"), cards, "The draft is an unsaved form")
+		self.assertIn("/cit-connection-card/new", result["url"])
 		[token] = parse_qs(urlparse(result["url"]).query)["ai_draft"]
 		frappe.set_user(EDITOR_A)
 		draft = get_draft(token)
@@ -309,7 +305,7 @@ class TestCreateCard(CardCase):
 		with self.assertRaisesRegex(frappe.PermissionError, "AI is turned off"):
 			self.create_card(photo)
 		set_ai(1)
-		frappe.db.set_value("Church", self.church_a, CHURCH_FIELD, 1)
+		frappe.db.set_value("Cit Church", self.church_a, CHURCH_FIELD, 1)
 		with self.assertRaises(frappe.PermissionError):
 			self.create_card(photo)
 		with self.assertRaises(frappe.PermissionError):
@@ -318,13 +314,13 @@ class TestCreateCard(CardCase):
 	def test_deleting_the_card_deletes_its_photo_and_deleting_the_photo_keeps_the_card(self):
 		photo = self.ready_photo()
 		card = self.save_card({"first_name": "Jane", "last_name": "Doe", "card_photo": photo.name})
-		frappe.delete_doc("Connection Card", card.name)
+		frappe.delete_doc("Cit Connection Card", card.name)
 		self.assertFalse(frappe.db.exists(PHOTO, photo.name))
 
 		other = self.ready_photo()
 		card = self.save_card({"first_name": "Jane", "last_name": "Doe", "card_photo": other.name})
 		frappe.delete_doc(PHOTO, other.name)
-		self.assertIsNone(frappe.db.get_value("Connection Card", card.name, "card_photo"))
+		self.assertIsNone(frappe.db.get_value("Cit Connection Card", card.name, "card_photo"))
 
 	def test_a_person_copies_a_photo_by_hand_with_ai_off_or_while_ai_reads_it(self):
 		set_ai(0)
@@ -347,9 +343,9 @@ class TestLeftToCopy(CardCase):
 		set_ai(0)
 		ai_off = self.make_photo()
 		set_ai(1)
-		frappe.db.set_value("Church", self.church_a, CHURCH_FIELD, 1)
+		frappe.db.set_value("Cit Church", self.church_a, CHURCH_FIELD, 1)
 		kept_away = self.make_photo()
-		frappe.db.set_value("Church", self.church_a, CHURCH_FIELD, 0)
+		frappe.db.set_value("Cit Church", self.church_a, CHURCH_FIELD, 0)
 		with patch.object(card_capture, "has_flow", return_value=False):
 			no_flow = self.make_photo()
 
@@ -361,52 +357,13 @@ class TestLeftToCopy(CardCase):
 		self.assertTrue(ai_off.is_readable_again, "Read Again can send it to AI once AI reads photos")
 
 
-class TestPrivateDoctypes(CardCase):
-	def private_doctypes(self) -> set[str]:
-		frappe.clear_document_cache(SETTINGS, SETTINGS)
-		return frappe.get_single(SETTINGS).private_doctypes
-
-	def test_the_patch_adds_only_the_two_card_doctypes_and_keeps_an_emptied_list(self):
-		self.addCleanup(frappe.clear_document_cache, SETTINGS, SETTINGS)
-		settings = frappe.get_single(SETTINGS)
-		settings.set("private_model_doctypes", [{"document_type": "Prayer Request"}])
-		settings.save()
-		add_connection_cards_to_private_doctypes.execute()
-		self.assertEqual(
-			self.private_doctypes(), {"Prayer Request", "Connection Card", "Connection Card Photo"}
-		)
-
-		settings = frappe.get_single(SETTINGS)
-		settings.set("private_model_doctypes", [])
-		settings.save()
-		add_connection_cards_to_private_doctypes.execute()
-		self.assertEqual(self.private_doctypes(), set())
-		self.assertIn(PHOTO, private_doctypes.RECOMMENDED)
-		self.assertIn("Connection Card", private_doctypes.RECOMMENDED)
-
-	def test_the_knowledge_patch_blocks_the_photo_and_keeps_an_emptied_list(self):
-		self.addCleanup(frappe.clear_document_cache, SETTINGS, SETTINGS)
-		self.assertIn(PHOTO, get_recommended_knowledge_doctypes())
-		settings = frappe.get_single(SETTINGS)
-		settings.set("blocked_knowledge_doctypes", [{"document_type": "Connection Card"}])
-		settings.save()
-		block_connection_card_photos_from_knowledge.execute()
-		self.assertEqual(frappe.get_single(SETTINGS).blocked_doctypes, {"Connection Card", PHOTO})
-
-		settings = frappe.get_single(SETTINGS)
-		settings.set("blocked_knowledge_doctypes", [])
-		settings.save()
-		block_connection_card_photos_from_knowledge.execute()
-		self.assertEqual(frappe.get_single(SETTINGS).blocked_doctypes, set())
-
-
 class CardFlowCase(CardCase, FlowRunnerTestCase):
 	"""With Flow: AI on, Private Work on a Local model, and the card doctypes in the private list."""
 
 	def setUp(self):
 		super().setUp()
 		self.set_labels("No training", "Local")
-		add_connection_cards_to_private_doctypes.execute()
+		private_doctypes.add_recommended_private_doctypes(frappe.get_single(SETTINGS))
 		self.addCleanup(frappe.clear_document_cache, SETTINGS, SETTINGS)
 
 	def queued(self) -> list[dict]:
@@ -458,7 +415,7 @@ class TestDispatch(CardFlowCase):
 		self.assertEqual((second.status, second.error), (FAILED, card_capture.TOO_MANY))
 
 	def test_a_church_that_keeps_away_gets_no_reading(self):
-		frappe.db.set_value("Church", self.church_a, CHURCH_FIELD, 1)
+		frappe.db.set_value("Cit Church", self.church_a, CHURCH_FIELD, 1)
 		photo = self.make_photo()
 		self.assertEqual(self.queued(), [])
 		self.assertEqual((photo.status, photo.error), (COPY, None))

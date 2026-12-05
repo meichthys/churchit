@@ -84,7 +84,7 @@ To remove the people and families that one import added, for example after an im
 2. Tick the box in the list header to select all, click **Actions**, then **Delete**, and confirm.
 3. Do the same in the [Families](family.md) list.
 
-Frappe does not delete a person that a later record names, such as someone who attended a function after the import, and it does not delete a family that still has a person. It lists what it did not delete.
+Frappe does not delete a person that a later record names, such as someone who attended an event after the import, and it does not delete a family that still has a person. It lists what it did not delete.
 
 More than 10 records are deleted in the background, with a message when it is done. The addresses of deleted families stay in the Address list, where a System Manager can delete them.
 

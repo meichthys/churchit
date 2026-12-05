@@ -31,7 +31,7 @@ defineProps<{ current: "upcoming" | "open" | "attended" }>();
 const router = useRouter();
 
 const tabs = computed(() => [
-	...(isPageHidden("function-sign-up")
+	...(isPageHidden("event-sign-up")
 		? []
 		: [
 				{ value: "upcoming", label: __("Upcoming") },
@@ -46,7 +46,7 @@ function open(tab: string | number) {
 	if (tab === "attended") router.push("/attendance");
 	else
 		router.push({
-			path: "/function-sign-up/list",
+			path: "/event-sign-up/list",
 			query: tab === "open" ? { tab: "open" } : {},
 		});
 }

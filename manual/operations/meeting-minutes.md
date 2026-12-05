@@ -7,12 +7,12 @@ Meeting Minutes keep the record of a board, elder or committee meeting: who was 
 
 <picture>
   <source srcset="../../churchit/public/manual/operations/meeting-minutes-dark.webp" media="(prefers-color-scheme: dark)">
-  <img src="../../churchit/public/manual/operations/meeting-minutes-light.webp" alt="Meeting Minutes: title, meeting date, function, status, recorded by and approved on">
+  <img src="../../churchit/public/manual/operations/meeting-minutes-light.webp" alt="Meeting Minutes: title, meeting date, event, status, recorded by and approved on">
 </picture>
 
 1. Open **Meeting Minutes** and click **Add Meeting Minutes**. You are filled in as **Recorded By** when your user has a Person record.
 
-2. Type a **Title**, such as Elders meeting, and fill in the **Meeting Date**. If the meeting was a [Function](../ministries/functions.md), choose it: the people who attended the Function are added to **Attendees**.
+2. Type a **Title**, such as Elders meeting, and fill in the **Meeting Date**. If the meeting was an [Event](../ministries/events.md), choose it: the people who attended the Event are added to **Attendees**.
 
 3. Write the minutes in **Minutes** on the Details tab, and list who was present on the **Attendees** tab. A person can be on only one row.
 
@@ -35,7 +35,7 @@ Churchit ships a **Meeting Minutes Published** notification that emails the minu
 When AI is turned on (see the [Foundations manual](../foundations/README.md)), a Church Manager can ask the AI for the tasks in saved minutes that have text. Click **Actions**, then **Find Action Items**.
 
 1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.
-2. Click **Open** beside a task. A new [Church Task](tasks.md) opens in a new tab, filled in and not saved.
+2. Click **Open** beside a task. A new [task](tasks.md) opens in a new tab, filled in and not saved.
 3. Check it, change what you want and save. Then assign it to a person (see [Tasks](tasks.md)).
 
 Only the tasks that you save exist. The AI never assigns a person and never saves a task. Minutes are private records, so this button needs an AI model that keeps no copy of your data (see the [Foundations manual](../foundations/README.md)). Do not share the AI chat that holds the minutes.

@@ -25,7 +25,7 @@ EXPAND_FILTER_DEFAULT = "church_filter_includes_branches"
 # The people directory. Every church reads it, the way one congregation spread
 # over several campuses expects, unless Church Features keeps it private. Either
 # way only a person's own church may change them.
-PEOPLE_DOCTYPES = ("Person", "Family")
+PEOPLE_DOCTYPES = ("Cit Person", "Cit Family")
 READ_PERMISSIONS = ("read", "select", "print", "email", "report", "export")
 
 # Doctypes a church may hand to every other church: reusable content, the supplier
@@ -46,20 +46,20 @@ READ_PERMISSIONS = ("read", "select", "print", "email", "report", "export")
 # Listing a doctype here only offers the checkbox. Nothing is shared until someone
 # ticks it on a record, and only the church in `shared_by_church` may untick it.
 SHAREABLE_DOCTYPES = (
-	"Belief",
-	"Church Asset",
-	"Fund",
-	"Function",
-	"Church Location",
-	"Meeting Minutes",
-	"Ministry",
-	"Question Set",
-	"Room",
-	"Sermon",
-	"Sermon Handout",
-	"Sermon Series",
-	"Song",
-	"Vendor",
+	"Cit Belief",
+	"Cit Asset",
+	"Cit Fund",
+	"Cit Event",
+	"Cit Location",
+	"Cit Meeting Minutes",
+	"Cit Ministry",
+	"Cit Question Set",
+	"Cit Room",
+	"Cit Sermon",
+	"Cit Sermon Handout",
+	"Cit Sermon Series",
+	"Cit Song",
+	"Cit Vendor",
 )
 
 
@@ -80,11 +80,11 @@ def is_feature_enabled(fieldname):
 	records (their own Patch Log among them) on the schema being upgraded.
 	"""
 	try:
-		meta = frappe.get_meta("Church Features")
+		meta = frappe.get_meta("Cit Features")
 	except frappe.DoesNotExistError:
 		frappe.clear_last_message()
 		return False
-	return meta.has_field(fieldname) and bool(cint(frappe.db.get_single_value("Church Features", fieldname)))
+	return meta.has_field(fieldname) and bool(cint(frappe.db.get_single_value("Cit Features", fieldname)))
 
 
 def get_transaction_cached(doctype: str, key: tuple, compute: Callable[[], Any]) -> Any:
@@ -104,10 +104,10 @@ def get_transaction_cached(doctype: str, key: tuple, compute: Callable[[], Any])
 def root_church():
 	"""Name of the church without a parent, or None before setup creates it."""
 	return get_transaction_cached(
-		"Church",
+		"Cit Church",
 		("root_church",),
 		lambda: frappe.db.get_value(
-			"Church", {"parent_church": ("is", "not set")}, "name", order_by="lft asc"
+			"Cit Church", {"parent_church": ("is", "not set")}, "name", order_by="lft asc"
 		),
 	)
 
@@ -118,7 +118,7 @@ def is_scoped(meta):
 	return bool(
 		field
 		and field.fieldtype == "Link"
-		and field.options == "Church"
+		and field.options == "Cit Church"
 		and not meta.istable
 		and not meta.issingle
 	)
@@ -128,7 +128,7 @@ def scoped_doctypes():
 	"""Churchit doctypes that carry a `church` Link. The doctype JSON is the registry."""
 	candidates = frappe.get_all(
 		"DocField",
-		filters={"fieldname": CHURCH_FIELD, "fieldtype": "Link", "options": "Church"},
+		filters={"fieldname": CHURCH_FIELD, "fieldtype": "Link", "options": "Cit Church"},
 		pluck="parent",
 	)
 	return sorted(
@@ -150,7 +150,7 @@ def allowed_churches(user=None):
 	user = user or frappe.session.user
 	if not is_multi_church() or user == "Administrator":
 		return None
-	permissions = frappe.permissions.get_user_permissions(user).get("Church")
+	permissions = frappe.permissions.get_user_permissions(user).get("Cit Church")
 	if not permissions:
 		return None
 	return sorted({permission.get("doc") for permission in permissions})
@@ -172,7 +172,7 @@ def requested_church():
 	"""
 	form_dict = getattr(frappe.local, "form_dict", None)
 	requested = form_dict.get(CHURCH_FIELD) if form_dict else None
-	return requested if requested and frappe.db.get_value("Church", requested, "publish") else None
+	return requested if requested and frappe.db.get_value("Cit Church", requested, "publish") else None
 
 
 def default_church(user=None):
@@ -182,7 +182,7 @@ def default_church(user=None):
 	they last opened. A visitor has none, so the branch whose public page took
 	the record is what settles where it lands, rather than the main church.
 	"""
-	return frappe.defaults.get_user_default("Church", user) or requested_church() or root_church()
+	return frappe.defaults.get_user_default("Cit Church", user) or requested_church() or root_church()
 
 
 def church_filter_includes_branches(user=None):
@@ -215,7 +215,7 @@ def church_filter(filters):
 		frappe.throw(_("You do not have access to church {0}").format(requested), frappe.PermissionError)
 	churches = [requested]
 	if church_filter_includes_branches():
-		churches += get_descendants_of("Church", requested)
+		churches += get_descendants_of("Cit Church", requested)
 	return [church for church in churches if allowed is None or church in allowed]
 
 
@@ -256,7 +256,7 @@ def get_church_columns(filters) -> list[dict]:
 			"label": _("Church"),
 			"fieldname": CHURCH_FIELD,
 			"fieldtype": "Link",
-			"options": "Church",
+			"options": "Cit Church",
 			"width": 140,
 		}
 	]
@@ -275,7 +275,7 @@ def selected_church_filters(**filters):
 	Website templates are edited by churches, so resolving the selection here
 	keeps a page one call away from being scoped correctly.
 	"""
-	from churchit.church_foundations.doctype.church.church import selected_church_name
+	from churchit.cit_foundations.doctype.cit_church.cit_church import selected_church_name
 
 	return church_filters(selected_church_name(), **filters)
 
@@ -286,14 +286,16 @@ def session_person():
 	if user == "Guest":
 		return None
 	return get_transaction_cached(
-		"Person", ("session_person", user), lambda: frappe.db.get_value("Person", {"user": user}, "name")
+		"Cit Person",
+		("session_person", user),
+		lambda: frappe.db.get_value("Cit Person", {"user": user}, "name"),
 	)
 
 
 def session_church():
 	"""The church of the logged-in user's Person, or None."""
 	person = session_person()
-	return frappe.db.get_value("Person", person, CHURCH_FIELD) if person else None
+	return frappe.db.get_value("Cit Person", person, CHURCH_FIELD) if person else None
 
 
 def document_church(doc):
@@ -363,7 +365,7 @@ def only_the_sharing_church_may(doc, message):
 
 	frappe.throw(
 		message.format(
-			frappe.db.get_value("Church", owner_church, "church_name") or owner_church,
+			frappe.db.get_value("Cit Church", owner_church, "church_name") or owner_church,
 			_(doc.doctype),
 		),
 		frappe.PermissionError,
@@ -452,7 +454,7 @@ def refuse_another_churches_record(doc, doctype, name, church=None):
 		).format(
 			_(doctype),
 			frappe.bold(readable_title(doctype, name)),
-			frappe.db.get_value("Church", church, "church_name") or church,
+			frappe.db.get_value("Cit Church", church, "church_name") or church,
 		),
 		frappe.PermissionError,
 	)
@@ -470,19 +472,19 @@ def refuse_another_churches_fund(doc: Document, fund: str | None) -> None:
 	"""Refuse *fund* unless it is shared or belongs to the church that takes *doc*'s payments.
 
 	That church is *doc*'s own, or the church that shared *doc*. `refuse_another_churches_record` reads a
-	shared record's empty church as the editor's default church, so it cannot judge a shared Function.
+	shared record's empty church as the editor's default church, so it cannot judge a shared Event.
 	"""
 	if not is_multi_church() or not fund:
 		return
-	owner = frappe.db.get_value("Fund", fund, CHURCH_FIELD)
+	owner = frappe.db.get_value("Cit Fund", fund, CHURCH_FIELD)
 	church = doc.get(CHURCH_FIELD) or doc.get(SHARED_BY_FIELD) or default_church()
 	if not owner or owner == church:
 		return
 
 	frappe.throw(
 		_("Fund {0} belongs to another church. Choose a fund of {1} or a shared one.").format(
-			frappe.bold(readable_title("Fund", fund)),
-			frappe.db.get_value("Church", church, "church_name") or church,
+			frappe.bold(readable_title("Cit Fund", fund)),
+			frappe.db.get_value("Cit Church", church, "church_name") or church,
 		),
 		frappe.PermissionError,
 	)
@@ -602,7 +604,7 @@ def ensure_church(doc, method=None):
 
 def extend_bootinfo(bootinfo):
 	"""Tell the desk whether multi-church is on and whether the user can include branches."""
-	from churchit.church_foundations.church_access import include_branches_state
+	from churchit.cit_foundations.church_access import include_branches_state
 
 	multi_church = is_multi_church()
 	allowed = allowed_churches()

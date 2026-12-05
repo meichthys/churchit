@@ -66,11 +66,11 @@ EXEMPT = {
 		"keeps private records away from hosted models, a protection that must work while AI is off; it "
 		"asks for System Manager or Church Manager first"
 	),
-	("churchit.church_people.ai.get_person_briefing", "post"): (
+	("churchit.cit_people.ai.get_person_briefing", "post"): (
 		"a read that writes only its Access Log row (AGENTS.md, Office reads); Frappe inserts it "
 		"deferred, so a GET and MCP's rollback keep it"
 	),
-	("churchit.church_people.ai.get_group_briefing", "post"): (
+	("churchit.cit_people.ai.get_group_briefing", "post"): (
 		"a read that writes only its Access Log row (AGENTS.md, Office reads); Frappe inserts it "
 		"deferred, so a GET and MCP's rollback keep it"
 	),
@@ -266,10 +266,10 @@ import frappe
 @frappe.whitelist(allow_guest=True)
 def draft_letter(person, prompt):
 	"""Reads only."""
-	rows = frappe.get_all("Person")
+	rows = frappe.get_all("Cit Person")
 	frappe.logger().info(prompt)
 	frappe.enqueue("churchit.ai.letters.write")
-	frappe.get_doc("Person", person).save(ignore_permissions=True)
+	frappe.get_doc("Cit Person", person).save(ignore_permissions=True)
 '''
 
 PLANTED_GOOD = '''
@@ -285,7 +285,7 @@ def draft_letter(person: str) -> None:
 	"""Queues a draft. Changes data."""
 	frappe.only_for(("Church Manager",))
 	require_ai()
-	frappe.get_doc("Person", person, check_permission="read")
+	frappe.get_doc("Cit Person", person, check_permission="read")
 	frappe.enqueue("churchit.ai.letters.write", person=person)
 '''
 

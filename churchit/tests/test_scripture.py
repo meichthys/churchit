@@ -203,9 +203,9 @@ class TestReading(FrappeTestCase):
 
 	def test_a_preview_of_a_church_the_reader_cannot_open_uses_their_own(self):
 		church = ensure_root_church()
-		original = frappe.db.get_value("Church", church, "default_bible_translation")
-		frappe.db.set_value("Church", church, "default_bible_translation", self.free)
-		self.addCleanup(frappe.db.set_value, "Church", church, "default_bible_translation", original)
+		original = frappe.db.get_value("Cit Church", church, "default_bible_translation")
+		frappe.db.set_value("Cit Church", church, "default_bible_translation", self.free)
+		self.addCleanup(frappe.db.set_value, "Cit Church", church, "default_bible_translation", original)
 
 		self.assertEqual(
 			scripture.get_reference_preview("jn 3:16", "_Test No Such Church").reference,
@@ -226,9 +226,9 @@ class TestReading(FrappeTestCase):
 		self.assertTrue(scripture.get_chapter("JHN", 3, self.imported))
 
 	def test_a_translation_without_its_text_cannot_be_read(self):
-		original = frappe.db.get_value("Bible Translation", self.free, "status")
-		frappe.db.set_value("Bible Translation", self.free, "status", "Downloading")
-		self.addCleanup(frappe.db.set_value, "Bible Translation", self.free, "status", original)
+		original = frappe.db.get_value("Cit Bible Translation", self.free, "status")
+		frappe.db.set_value("Cit Bible Translation", self.free, "status", "Downloading")
+		self.addCleanup(frappe.db.set_value, "Cit Bible Translation", self.free, "status", original)
 		self.assertFalse(scripture.is_readable(self.free))
 		self.assertFalse(scripture.is_readable(None))
 		with self.assertRaises(frappe.PermissionError):
@@ -237,7 +237,7 @@ class TestReading(FrappeTestCase):
 	def test_saving_a_translation_drops_its_cached_text(self):
 		scripture.get_books(self.free)
 		self.assertIsNotNone(frappe.cache.hget(f"bible_text:{self.free}", "books"))
-		frappe.get_doc("Bible Translation", self.free).save(ignore_permissions=True)
+		frappe.get_doc("Cit Bible Translation", self.free).save(ignore_permissions=True)
 		self.assertIsNone(frappe.cache.hget(f"bible_text:{self.free}", "books"))
 
 	def test_the_church_default_is_read_first_and_answers_for_no_translation(self):
@@ -250,16 +250,16 @@ class TestReading(FrappeTestCase):
 
 	def test_a_named_church_answers_with_its_own_default(self):
 		root = ensure_root_church()
-		original = frappe.db.get_value("Church", root, "default_bible_translation")
-		frappe.db.set_value("Church", root, "default_bible_translation", self.free)
-		self.addCleanup(frappe.db.set_value, "Church", root, "default_bible_translation", original)
+		original = frappe.db.get_value("Cit Church", root, "default_bible_translation")
+		frappe.db.set_value("Cit Church", root, "default_bible_translation", self.free)
+		self.addCleanup(frappe.db.set_value, "Cit Church", root, "default_bible_translation", original)
 		self.assertEqual(scripture.get_default_translation(root), self.free)
 
 	def seeded_translation(self, abbreviation):
-		"""A free translation inserted the way after_install seeds one: no text yet, no job queued."""
+		"""A free translation inserted the way the setup wizard adds one: no text yet, no job queued."""
 		doc = frappe.get_doc(
 			{
-				"doctype": "Bible Translation",
+				"doctype": "Cit Bible Translation",
 				"abbreviation": abbreviation,
 				"translation": f"{abbreviation} Test Version",
 				"source": scripture.FREE_USE_BIBLE_API,
@@ -268,7 +268,9 @@ class TestReading(FrappeTestCase):
 		)
 		doc.flags.skip_download = True
 		doc.insert(ignore_permissions=True)
-		self.addCleanup(frappe.delete_doc, "Bible Translation", doc.name, force=True, ignore_permissions=True)
+		self.addCleanup(
+			frappe.delete_doc, "Cit Bible Translation", doc.name, force=True, ignore_permissions=True
+		)
 		self.addCleanup(scripture.clear_cache, doc.name)
 		return doc
 
@@ -281,9 +283,9 @@ class TestReading(FrappeTestCase):
 		with patch.object(scripture, "download_free_use_bible", return_value=data) as download:
 			self.assertTrue(scripture.is_readable(doc.name))
 		download.assert_called_once_with("_TEST")
-		self.addCleanup(frappe.get_doc("Bible Translation", doc.name).remove_text_file)
+		self.addCleanup(frappe.get_doc("Cit Bible Translation", doc.name).remove_text_file)
 
-		self.assertEqual(frappe.db.get_value("Bible Translation", doc.name, "status"), "Ready")
+		self.assertEqual(frappe.db.get_value("Cit Bible Translation", doc.name, "status"), "Ready")
 		self.assertEqual(scripture.get_chapter("JHN", 3, doc.name), content)
 
 	def test_listing_translations_does_not_download_an_unread_one(self):
@@ -296,7 +298,7 @@ class TestReading(FrappeTestCase):
 	def test_a_translation_that_is_downloading_or_failed_is_not_offered(self):
 		doc = self.seeded_translation("_TLF")
 		for status in ("Downloading", "Failed"):
-			frappe.db.set_value("Bible Translation", doc.name, "status", status)
+			frappe.db.set_value("Cit Bible Translation", doc.name, "status", status)
 			names = [translation.name for translation in scripture.get_readable_translations()]
 			self.assertNotIn(doc.name, names, status)
 

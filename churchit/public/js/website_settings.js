@@ -40,7 +40,7 @@ function remember_removed_link(frm, cdt, cdn) {
 async function offer_to_unpublish(urls) {
 	for (const url of urls) {
 		const page = await frappe.xcall(
-			"churchit.church_website.api.get_published_web_page",
+			"churchit.cit_website.api.get_published_web_page",
 			{ url },
 			"GET",
 		);
@@ -115,7 +115,7 @@ async function show_theme_picker(frm) {
 	const $wrapper = frm.fields_dict.website_theme.$wrapper;
 	$wrapper.find(".ch-theme-picker").remove();
 	const themes = await frappe.xcall(
-		"churchit.church_website.theme_palette.get_website_theme_palettes",
+		"churchit.cit_website.theme_palette.get_website_theme_palettes",
 		{},
 		"GET",
 	);

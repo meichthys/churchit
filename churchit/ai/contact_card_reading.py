@@ -26,8 +26,8 @@ from churchit.ai import runner
 from churchit.ai.card_capture import get_email, get_line, get_phone
 from churchit.ai.opt_outs import refuse_kept_away
 from churchit.ai.switch import require_ai
-from churchit.church_people.ai_actions import HOUR, JSON_ONLY, RUNS_AN_HOUR
-from churchit.church_people.contact_cards import (
+from churchit.cit_people.ai_actions import HOUR, JSON_ONLY, RUNS_AN_HOUR
+from churchit.cit_people.contact_cards import (
 	NO,
 	VERIFICATION,
 	YES,
@@ -35,7 +35,7 @@ from churchit.church_people.contact_cards import (
 	get_details,
 	get_printed_rows,
 )
-from churchit.church_people.imports.record import ADDRESS_COLUMNS
+from churchit.cit_people.imports.record import ADDRESS_COLUMNS
 
 FEATURE = N_("Contact card reading")
 CHECK = "churchit.ai.contact_card_reading.check_card"
@@ -64,13 +64,13 @@ def read_card(verification: str, person: str, card_photo: str) -> dict:
 	frappe.only_for(SYSTEM_USER_ROLE, message=True)
 	record = frappe.get_doc(VERIFICATION, verification)
 	record.check_permission("write")
-	person_doc = frappe.get_doc("Person", person)
+	person_doc = frappe.get_doc("Cit Person", person)
 	person_doc.check_permission("write")
 	refuse_unreadable_card(record, person_doc)
 	file = get_photo_file(record, card_photo)
 	details = get_details(record, person_doc)
 	data = {"verification": record.name, "person": person_doc.name, "lines": get_card_lines(details)}
-	make_access_log(doctype="Person", document=person_doc.name, method=f"AI: {FEATURE}")
+	make_access_log(doctype="Cit Person", document=person_doc.name, method=f"AI: {FEATURE}")
 	prompt = "\n\n".join(
 		(INSTRUCTIONS.format(json_only=JSON_ONLY), runner.wrap_data(json.dumps(data, default=str), "card"))
 	)
@@ -78,7 +78,7 @@ def read_card(verification: str, person: str, card_photo: str) -> dict:
 		FEATURE,
 		prompt,
 		sends=get_sends(details),
-		reference_doctype="Person",
+		reference_doctype="Cit Person",
 		reference_name=person_doc.name,
 		check=CHECK,
 		attachments=[file],
@@ -92,13 +92,13 @@ def refuse_unreadable_card(record: Document, person: Document) -> None:
 	if record.show_emergency_contact:
 		frappe.throw(_("AI does not read a card that shows the emergency contact."))
 	refuse_kept_away(VERIFICATION, record.name)
-	refuse_kept_away("Person", person.name)
+	refuse_kept_away("Cit Person", person.name)
 
 
 def get_sends(details: dict) -> tuple[str, ...]:
 	"""The doctypes whose records the prompt holds: the photo's Contact Verification, the person and,
 	for an address line, the Address and the Person or Family that holds it."""
-	sends = {VERIFICATION, "Person"}
+	sends = {VERIFICATION, "Cit Person"}
 	if details.get("addresses"):
 		sends |= {"Address", details["address_holder"]}
 	return tuple(sorted(sends))
@@ -145,7 +145,7 @@ def check_card(answer) -> dict:
 		frappe.throw(_("The AI answer did not name the card."))
 	record = frappe.get_doc(VERIFICATION, names[0])
 	record.check_permission("write")
-	person_doc = frappe.get_doc("Person", names[1])
+	person_doc = frappe.get_doc("Cit Person", names[1])
 	person_doc.check_permission("write")
 	refuse_unreadable_card(record, person_doc)
 	lines = get_card_lines(get_details(record, person_doc))
@@ -202,7 +202,7 @@ def get_new_phones(rows) -> list[dict]:
 		if not phone:
 			continue
 		kind = PHONE_KINDS.get((get_line(row.get("kind")) or "").lower())
-		phone_type = kind if kind and frappe.db.exists("Phone Type", kind) else None
+		phone_type = kind if kind and frappe.db.exists("Cit Phone Type", kind) else None
 		phones.append(
 			{"phone_number": phone, "phone_type": phone_type, "is_primary": row.get("main") is True}
 		)

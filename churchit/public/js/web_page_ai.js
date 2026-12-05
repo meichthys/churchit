@@ -2,10 +2,10 @@
 // and is licensed under MIT No Attribution (MIT-0).
 
 // Translate with AI: a draft translation of a public Web Page, for a fluent person to check (A7.3).
-// The server (churchit.church_website.ai) refuses a page that guests cannot open and an answer that
+// The server (churchit.cit_website.ai) refuses a page that guests cannot open and an answer that
 // changes a template tag or adds a script or an outside link; the draft opens unsaved and unpublished.
 (function () {
-	const METHOD = "churchit.church_website.ai.translate_web_page";
+	const METHOD = "churchit.cit_website.ai.translate_web_page";
 	const escape = (text) => churchit.ai.escape(text);
 
 	function can_translate(frm) {

@@ -17,7 +17,7 @@
 		if (!_published) {
 			_published = frappe
 				.xcall(
-					"churchit.church_website.api.get_published_fields",
+					"churchit.cit_website.api.get_published_fields",
 					{},
 					"GET",
 				)

@@ -17,26 +17,26 @@ from churchit.ai.switch import SETTINGS
 # child, alms, member transfers, meeting minutes and connection cards with their photos (a family card
 # holds children's names). Never Person or Church Email.
 RECOMMENDED = (
-	"Alms Request",
-	"Authorized Pickup",
-	"Background Check",
-	"Care Assignment",
-	"Care Request",
-	"Collection",
-	"Connection Card",
-	"Connection Card Photo",
-	"Counseling Case",
-	"Giving Import",
-	"Giving Statement",
-	"Meeting Minutes",
-	"Member Transfer",
-	"Online Donation",
-	"Person Note",
-	"Pickup Restriction",
-	"Pledge",
-	"Prayer",
-	"Prayer Request",
-	"Visitation Log",
+	"Cit Alms Request",
+	"Cit Authorized Pickup",
+	"Cit Background Check",
+	"Cit Care Assignment",
+	"Cit Care Request",
+	"Cit Collection",
+	"Cit Connection Card",
+	"Cit Connection Card Photo",
+	"Cit Counseling Case",
+	"Cit Giving Import",
+	"Cit Giving Statement",
+	"Cit Meeting Minutes",
+	"Cit Member Transfer",
+	"Cit Online Donation",
+	"Cit Person Note",
+	"Cit Pickup Restriction",
+	"Cit Pledge",
+	"Cit Prayer",
+	"Cit Prayer Request",
+	"Cit Visitation Log",
 )
 
 
@@ -46,8 +46,8 @@ def get_private_doctypes() -> set[str]:
 
 
 def fill_private_doctypes() -> None:
-	"""after_install and a v1_0 patch: start an empty list with the recommended doctypes. A list with
-	rows stays as it is, so it is safe to run again."""
+	"""after_install: start an empty list with the recommended doctypes. A list with rows stays as it
+	is, so it is safe to run again."""
 	settings = frappe.get_single(SETTINGS)
 	if not settings.private_model_doctypes:
 		add_recommended_private_doctypes(settings)

@@ -7,7 +7,7 @@ A Budget says how much the church plans to spend on each expense type in a perio
 
 <picture>
   <source srcset="../../churchit/public/manual/finances/budgets-dark.webp" media="(prefers-color-scheme: dark)">
-  <img src="../../churchit/public/manual/finances/budgets-light.webp" alt="A Church Budget: its start and end dates and the total budgeted">
+  <img src="../../churchit/public/manual/finances/budgets-light.webp" alt="A Budget: its start and end dates and the total budgeted">
 </picture>
 
 1. Add a Budget with the start and end dates.

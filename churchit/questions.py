@@ -23,8 +23,8 @@ from frappe import _
 from frappe.model.document import Document
 from frappe.utils import cstr, getdate, validate_email_address, validate_phone_number
 
-QUESTION_SET = "Question Set"
-ANSWER_DOCTYPE = "Question Answer"
+QUESTION_SET = "Cit Question Set"
+ANSWER_DOCTYPE = "Cit Question Answer"
 YES, NO = "Yes", "No"
 # Question type -> (field type, field options) of the field that asks it.
 FIELDS = {

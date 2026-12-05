@@ -24,11 +24,11 @@ FUNCTIONS = ast.FunctionDef | ast.AsyncFunctionDef
 # objects other than `self` and documents loaded by a written-out doctype are not followed, so a
 # person confirms each one here.
 READ_ONLY_METHODS = {
-	"ChurchBudget.add_all_expense_types": "adds lines to the browser's copy; the user saves the form",
-	"ChurchBudget.get_progress": "totals the expenses the budget tracks",
-	"ChurchEmail.get_preview": "renders one copy of the message for the reader to look at",
-	"ChurchEmail.get_recipient_count": "counts the people the message would go to",
-	"Missionary.add_family": "adds rows to the browser's copy; the user saves the form",
+	"CitBudget.add_all_expense_types": "adds lines to the browser's copy; the user saves the form",
+	"CitBudget.get_progress": "totals the expenses the budget tracks",
+	"CitEmail.get_preview": "renders one copy of the message for the reader to look at",
+	"CitEmail.get_recipient_count": "counts the people the message would go to",
+	"CitMissionary.add_family": "adds rows to the browser's copy; the user saves the form",
 }
 
 UNCHECKED, CHECKED = "unchecked", "checked"
@@ -555,87 +555,87 @@ TRANSLATION = "scripture.is_readable is the read rule for a Bible Translation: F
 OWN_RECORD = "a portal member holds no right on it; it refuses a record that is not the session's own"
 CHART_SETTINGS = "it reads only the chart's timespan and interval; the data needs Person report permission"
 NAME_CHECK_EXEMPT = {
-	"churchit.church_communications.consent.renew_consent": SIGNED_LINK,
-	"churchit.church_communications.newsletter.unsubscribe": SIGNED_LINK,
-	"churchit.church_communications.doctype.bulletin.bulletin.download_pdf": (
+	"churchit.cit_communications.consent.renew_consent": SIGNED_LINK,
+	"churchit.cit_communications.newsletter.unsubscribe": SIGNED_LINK,
+	"churchit.cit_communications.doctype.cit_bulletin.cit_bulletin.download_pdf": (
 		"Frappe's download_pdf checks print permission on the bulletin before the date is read"
 	),
-	"churchit.church_communications.preferences.set_preference": (
+	"churchit.cit_communications.preferences.set_preference": (
 		"Communication Purpose is a global lookup; only its existence is read"
 	),
-	"churchit.church_ministries.member_attendance.change_own_attendance": (
-		"it loads only a function on the session member's own Attendance page"
+	"churchit.cit_ministries.member_attendance.change_own_attendance": (
+		"it loads only an event on the session member's own Attendance page"
 	),
-	"churchit.church_ministries.member_ministry_team.answer_own_assignment": OWN_RECORD,
-	"churchit.church_ministries.member_ministry_team.ask_for_replacement": OWN_RECORD,
-	"churchit.church_ministries.member_ministry_team.get_replacement_candidates": OWN_RECORD,
-	"churchit.church_ministries.member_ministry_team.remove_own_block": OWN_RECORD,
-	"churchit.church_ministries.member_ministry_team.set_own_frequency": (
+	"churchit.cit_ministries.member_ministry_team.answer_own_assignment": OWN_RECORD,
+	"churchit.cit_ministries.member_ministry_team.ask_for_replacement": OWN_RECORD,
+	"churchit.cit_ministries.member_ministry_team.get_replacement_candidates": OWN_RECORD,
+	"churchit.cit_ministries.member_ministry_team.remove_own_block": OWN_RECORD,
+	"churchit.cit_ministries.member_ministry_team.set_own_frequency": (
 		"a portal member holds no right on the position; it writes only the session person's own roster row"
 	),
-	"churchit.church_ministries.songs.media.get_team_song_file": (
+	"churchit.cit_ministries.songs.media.get_team_song_file": (
 		"a portal member holds no Song read; it sends a song file only through the session person's own "
-		"assignment that is not declined, at a recent function with the song on its schedule"
+		"assignment that is not declined, at a recent event with the song on its schedule"
 	),
-	"churchit.church_ministries.page.check_in.check_in.add_visitor": (
+	"churchit.cit_ministries.page.check_in.check_in.add_visitor": (
 		"Check-In reads every family; it refuses a family whose church the user cannot see (has_church_access)"
 	),
-	"churchit.church_ministries.pre_check_in.get_pre_check_in_code": (
-		"a member signs only an open self check-in Function of their church (get_functions on session_church), "
+	"churchit.cit_ministries.pre_check_in.get_pre_check_in_code": (
+		"a member signs only an open self check-in Event of their church (get_events on session_church), "
 		"for people they may write"
 	),
-	"churchit.church_people.dashboard_chart_source.life_events.life_events.get": CHART_SETTINGS,
-	"churchit.church_people.dashboard_chart_source.people_added.people_added.get": CHART_SETTINGS,
-	"churchit.church_people.group_api.join_group": (
+	"churchit.cit_people.dashboard_chart_source.life_events.life_events.get": CHART_SETTINGS,
+	"churchit.cit_people.dashboard_chart_source.people_added.people_added.get": CHART_SETTINGS,
+	"churchit.cit_people.group_api.join_group": (
 		"a member joins only a public portal group of their church (church_filters on session_church)"
 	),
-	"churchit.church_people.group_api.leave_group": (
+	"churchit.cit_people.group_api.leave_group": (
 		"a portal member holds no right on the Group; it removes only the session person's own rows and "
 		"refuses a group that they are not in"
 	),
-	"churchit.church_people.group_api.message_group": (
+	"churchit.cit_people.group_api.message_group": (
 		"a portal leader holds no right on the Group; require_leader refuses anyone who does not lead it"
 	),
-	"churchit.church_people.group_meetings.record_group_attendance": (
-		"it reads the Function only for its group; require_leader refuses anyone who does not lead that "
+	"churchit.cit_people.group_meetings.record_group_attendance": (
+		"it reads the Event only for its group; require_leader refuses anyone who does not lead that "
 		"group, and only that group's people are written"
 	),
-	"churchit.church_people.list_actions.mark_inactive": (
+	"churchit.cit_people.list_actions.mark_inactive": (
 		"Inactive Reason is a global lookup; each Person is checked for write"
 	),
-	"churchit.church_setup.doctype.form_response.form_response.pay": (
+	"churchit.cit_setup.doctype.cit_form_response.cit_form_response.pay": (
 		"the response name is a random hash that only its sender's page holds, and it gives only a checkout of "
 		"the set's own price"
 	),
-	"churchit.church_setup.doctype.form_response.form_response.get_form": (
+	"churchit.cit_setup.doctype.cit_form_response.cit_form_response.get_form": (
 		"a guest read; refuse_a_closed_form gives the questions only of a set published as a form, and "
 		"refuses a guest a members-only set"
 	),
-	"churchit.church_study.doctype.bible_memory_item.bible_memory_item.assign_memory": TRANSLATION,
-	"churchit.church_study.doctype.bible_memory_item.bible_memory_item.record_mistake": OWN_RECORD,
-	"churchit.church_study.doctype.bible_memory_item.bible_memory_item.complete_session": OWN_RECORD,
+	"churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.assign_memory": TRANSLATION,
+	"churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.record_mistake": OWN_RECORD,
+	"churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.complete_session": OWN_RECORD,
 	"churchit.ics.get_public_calendar": (
-		"a guest feed; it lists a ministry's Functions only when the Ministry is published"
+		"a guest feed; it lists a ministry's Events only when the Ministry is published"
 	),
 	"churchit.scripture.get_books": TRANSLATION,
 	"churchit.scripture.get_chapter": TRANSLATION,
 	"churchit.scripture.get_passage": TRANSLATION,
 	"churchit.scripture.get_reference_preview": TRANSLATION,
 	"churchit.www.calendar.get_event": (
-		"a guest read; it gives a Function only when it is published and its church is published or blank"
+		"a guest read; it gives an Event only when it is published and its church is published or blank"
 	),
 	"churchit.www.give.start_donation": "a guest may give to any fund with Allow Giving; the gift takes the fund's church",
 	"churchit.www.register.pay": SIGNED_LINK,
 	"churchit.www.register.get_questions": (
-		"a guest read; it gives the questions only of a published Function of the selected church with guest "
-		"sign-ups open now (get_open_functions)"
+		"a guest read; it gives the questions only of a published Event of the selected church with guest "
+		"sign-ups open now (get_open_events)"
 	),
 	"churchit.www.register.sign_up": (
-		"a guest registers only for a published Function of the selected church with guest sign-ups open now "
-		"(get_open_functions); the sign-up takes the function's church"
+		"a guest registers only for a published Event of the selected church with guest sign-ups open now "
+		"(get_open_events); the sign-up takes the event's church"
 	),
 	"churchit.www.register.get_event_calendar": (
-		"a guest feed; it gives the calendar only of a function /register offers (get_open_functions)"
+		"a guest feed; it gives the calendar only of an event /register offers (get_open_events)"
 	),
 }
 
@@ -801,12 +801,12 @@ class TestWhitelistedFunctionsCheckTheNamedRecord(FrappeTestCase):
 		source = (
 			"import frappe\n"
 			"@frappe.whitelist()\n"
-			"def unchecked(function):\n"
-			'	return frappe.get_doc("Function", function).title\n'
+			"def unchecked(event):\n"
+			'	return frappe.get_doc("Cit Event", event).title\n'
 			"@frappe.whitelist()\n"
-			"def checked(function):\n"
-			'	frappe.has_permission("Function", doc=function, throw=True)\n'
-			'	return frappe.db.get_value("Function", function, "title")\n'
+			"def checked(event):\n"
+			'	frappe.has_permission("Cit Event", doc=event, throw=True)\n'
+			'	return frappe.db.get_value("Cit Event", event, "title")\n'
 		)
 		with tempfile.NamedTemporaryFile("w", suffix=".py") as file:
 			file.write(source)
@@ -817,5 +817,5 @@ class TestWhitelistedFunctionsCheckTheNamedRecord(FrappeTestCase):
 		unchecked = names.use(Function(module, module.functions["unchecked"]))
 		checked = names.use(Function(module, module.functions["checked"]))
 
-		self.assertTrue(unchecked.is_unchecked("function"))
-		self.assertFalse(checked.is_unchecked("function"))
+		self.assertTrue(unchecked.is_unchecked("event"))
+		self.assertFalse(checked.is_unchecked("event"))

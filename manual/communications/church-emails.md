@@ -146,7 +146,7 @@ When AI is turned on (see the [Foundations manual](../foundations/README.md)), s
 - Church Email: Subject, Message and Text.
 - [Bulletin](bulletins.md): Welcome Message and Announcements.
 - Email Template: Subject and Response.
-- [Function](../ministries/functions.md), Group and [Sermon Series](../study/sermons.md): Description.
+- [Event](../ministries/events.md), Group and [Sermon Series](../study/sermons.md): Description.
 - [Follow-up Workflow](../people/follow-up.md): the Text Message of a row in Actions.
 - Web Page: Description in Meta Tags, and the alt text of pictures (see the [Website manual](../website/README.md)).
 
@@ -157,8 +157,8 @@ When AI is turned on (see the [Foundations manual](../foundations/README.md)), s
 
 Use changes only the form. Nothing is saved or sent until you save, and a Church Email goes out only when you click Send. A person can use Draft with AI 20 times an hour.
 
-The AI gets your request, the text in the field, the name of your church and a few facts about the record, such as the name, date and place of a Function. It never gets a person, a prayer request or a gift.
+The AI gets your request, the text in the field, the name of your church and a few facts about the record, such as the name, date and place of an Event. It never gets a person, a prayer request or a gift.
 
-For a saved Function that is not published, the AI model needs a Privacy Label of No training or better (see the [Foundations manual](../foundations/README.md)). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window says so: put it back before you save.
+For a saved Event that is not published, the AI model needs a Privacy Label of No training or better (see the [Foundations manual](../foundations/README.md)). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window says so: put it back before you save.
 
 The AI must not quote a Bible verse. It names a passage, and Churchit checks it: a sentence that names a passage that is not in the Bible is left out, and the window says so. Under **Bible passages**, the window shows the words from your church's default free translation. Check each passage in your Bible.

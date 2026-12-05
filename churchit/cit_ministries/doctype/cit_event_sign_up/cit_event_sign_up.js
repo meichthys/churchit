@@ -1,0 +1,200 @@
+// This source code is freely given for the sake of the gospel (Matthew 10:8)
+// and is licensed under MIT No Attribution (MIT-0).
+
+frappe.ui.form.on("Cit Event Sign-Up", {
+	refresh(frm) {
+		// It gives the seats away, so it waits in the ... menu.
+		if (
+			!frm.is_new() &&
+			frm.doc.status !== "Cancelled" &&
+			frm.perm[0].write
+		) {
+			frm.page.add_menu_item(__("Cancel Registration"), () =>
+				frappe.confirm(
+					__(
+						"Cancel this sign-up and give its seats to the waitlist?",
+					),
+					() =>
+						frm
+							.call("cancel_registration")
+							.then(() => frm.reload_doc()),
+				),
+			);
+		}
+
+		const approvers = [
+			"Church Manager",
+			"System Manager",
+			"Church People Editor",
+		];
+		const is_waiting =
+			frm.doc.status === "Pending" &&
+			!frm.doc.approved_by &&
+			!frm.doc.hold_expires_on;
+		if (!frm.is_new() && is_waiting && frappe.user.has_role(approvers)) {
+			frm.add_custom_button(
+				__("Approve"),
+				() => frm.call("approve").then(() => frm.reload_doc()),
+				__("Actions"),
+			);
+			frm.add_custom_button(
+				__("Decline"),
+				() =>
+					frappe.confirm(
+						__(
+							"Decline this sign-up and give its seats to the waitlist?",
+						),
+						() => frm.call("decline").then(() => frm.reload_doc()),
+					),
+				__("Actions"),
+			);
+		}
+
+		const recorders = ["Church Finance", "Church Manager"];
+		if (!frm.is_new() && frappe.user.has_role(recorders)) {
+			const is_due =
+				frm.doc.amount_due > frm.doc.amount_paid &&
+				frm.doc.status !== "Waitlisted" &&
+				!["Paid", "Refund Due", "Refunded"].includes(
+					frm.doc.payment_status,
+				);
+			if (is_due) {
+				frm.add_custom_button(
+					__("Record Offline Payment"),
+					() =>
+						frappe.confirm(
+							__(
+								"Record that the registrant paid the amount due?",
+							),
+							() =>
+								frm
+									.call("record_offline_payment")
+									.then(() => frm.reload_doc()),
+						),
+					__("Actions"),
+				);
+			}
+			if (["Paid", "Refund Due"].includes(frm.doc.payment_status)) {
+				frm.add_custom_button(
+					__("Record Refund"),
+					() =>
+						frappe.confirm(
+							__("Record that the payment was refunded?"),
+							() =>
+								frm
+									.call("record_refund")
+									.then(() => frm.reload_doc()),
+						),
+					__("Actions"),
+				);
+			}
+		}
+
+		// An Event shares this grid and shows the price there, so the quantity brought is added here.
+		const grid =
+			frm.fields_dict.table_iprj && frm.fields_dict.table_iprj.grid;
+		if (grid) {
+			grid.update_docfield_property("description", "hidden", 1);
+			grid.update_docfield_property("quantity_needed", "read_only", 1);
+			grid.update_docfield_property("my_quantity", "in_list_view", 1);
+			// The grid caches its visible columns, so it is reset to show the new one.
+			grid.reset_grid();
+		}
+
+		// Restrict the Item dropdown to items configured on the selected Event.
+		// The grid button below lets the user escape the filter.
+		if (frm._restrict_items === undefined) frm._restrict_items = true;
+
+		frm.set_query("item", "table_iprj", function (doc) {
+			if (!frm._restrict_items) return {};
+			return {
+				query: "churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.get_event_items",
+				filters: { event: doc.event },
+			};
+		});
+
+		if (grid) {
+			const unfilter_label = __("Show All Items");
+			const filter_label = __("Only This Event's Items");
+			const remove_grid_button = (label) => {
+				if (grid.custom_buttons && grid.custom_buttons[label]) {
+					grid.custom_buttons[label].remove();
+					delete grid.custom_buttons[label];
+				}
+			};
+			const render_grid_button = () => {
+				remove_grid_button(unfilter_label);
+				remove_grid_button(filter_label);
+				const btn = grid.add_custom_button(
+					frm._restrict_items ? unfilter_label : filter_label,
+					() => {
+						frm._restrict_items = !frm._restrict_items;
+						render_grid_button();
+					},
+				);
+				const add_row = grid.wrapper.find(".grid-add-row").first();
+				if (btn && add_row.length) btn.insertAfter(add_row);
+			};
+			render_grid_button();
+		}
+
+		// Populate quantity_signed_up (virtual) for any rows already present.
+		populate_row_totals(frm);
+	},
+
+	event(frm) {
+		// When the Event changes on an existing form, refresh totals for any rows.
+		populate_row_totals(frm);
+	},
+});
+
+frappe.ui.form.on("Cit Event Sign-Up Item", {
+	item(frm, cdt, cdn) {
+		const row = locals[cdt][cdn];
+		if (!row.item || !frm.doc.event) return;
+		frappe.call({
+			method: "churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.get_item_status",
+			type: "GET",
+			args: {
+				event: frm.doc.event,
+				item: row.item,
+			},
+			callback: function (r) {
+				if (!r.message) return;
+				frappe.model.set_value(
+					cdt,
+					cdn,
+					"quantity_needed",
+					r.message.quantity_needed,
+				);
+				frappe.model.set_value(
+					cdt,
+					cdn,
+					"quantity_signed_up",
+					r.message.quantity_signed_up,
+				);
+			},
+		});
+	},
+});
+
+function populate_row_totals(frm) {
+	if (!frm.doc.event || !(frm.doc.table_iprj || []).length) return;
+	frappe.call({
+		method: "churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.get_event_item_totals",
+		type: "GET",
+		args: {
+			event: frm.doc.event,
+		},
+		callback: function (r) {
+			if (!r.message) return;
+			(frm.doc.table_iprj || []).forEach((row) => {
+				const data = r.message[row.item];
+				if (!data) return;
+				row.quantity_needed = data.quantity_needed;
+				row.quantity_signed_up = data.quantity_signed_up;
+			});
+			frm.refresh_field("table_iprj");
+		},
+	});
+}

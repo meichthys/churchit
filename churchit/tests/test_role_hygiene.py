@@ -33,7 +33,7 @@ STAFF_PROFILES = (
 
 
 def app_doctypes():
-	return set(frappe.get_all("DocType", filters={"module": ("like", "Church%")}, pluck="name"))
+	return set(frappe.get_all("DocType", filters={"module": ("like", "Cit%")}, pluck="name"))
 
 
 def profile_roles(profile):
@@ -116,7 +116,7 @@ class TestRoleHygiene(FrappeTestCase):
 		"""The list checks each Link filter value, so a profile that reads the list but cannot pick the
 		value gets "Insufficient Permission" each time the list opens."""
 		links = list(list_filter_links())
-		self.assertIn(("Person", "membership_status", "Member Status"), links)
+		self.assertIn(("Cit Person", "membership_status", "Cit Member Status"), links)
 		unpickable = []
 		for profile in STAFF_PROFILES:
 			roles = profile_roles(profile)
@@ -160,9 +160,7 @@ def make_profile_user(profile):
 def shown_workspaces():
 	"""The churchit workspaces the current user is shown."""
 	shown = []
-	for name in frappe.get_all(
-		"Workspace", filters={"module": ("like", "Church%"), "public": 1}, pluck="name"
-	):
+	for name in frappe.get_all("Workspace", filters={"module": ("like", "Cit%"), "public": 1}, pluck="name"):
 		try:
 			if DeskWorkspace({"name": name, "title": name, "public": 1}, minimal=True).is_permitted():
 				shown.append(name)

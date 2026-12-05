@@ -5,7 +5,7 @@
 There are two kinds of report:
 
 - **Script.** Call `frappe.desk.query_report.run` with `report_name` and `filters`, an object of filter values. For example: `{"report_name": "Song Usage", "filters": {"from_date": "2026-01-01", "to_date": "2026-03-31"}}`. The answer holds `columns` and the `result` rows. To see the filters of a script report, call `frappe.desk.query_report.get_script` with `report_name`.
-- **Saved list.** A Report Builder report. Call `get_document` on Report with the report's name. Its `ref_doctype` is the record it lists, and its `json` holds the `filters`, the columns (`fields`) and the `order_by`. Then call `list_documents` on that doctype with those filters and fields. A smart list is a saved list on Person.
+- **Saved list.** A Report Builder report. Call `get_document` on Report with the report's name. Its `ref_doctype` is the record it lists, and its `json` holds the `filters`, the columns (`fields`) and the `order_by`. Then call `list_documents` on that doctype with those filters and fields. A smart list is a saved list on `Cit Person`.
 
 In Flow's Church Office, call `run_report` with `report_name` and `filters`. It runs script reports as the person. It gives the columns, the number of rows and up to `limit` rows (20 by default, 200 at most). It refuses a saved list: for one, call `read_records` on the report's `ref_doctype` with the filters from its `json`, or call `churchit__get_smart_list_people` for a smart list.
 
@@ -17,10 +17,10 @@ Do not run a report that this file does not name before you know what it shows. 
 
 Giving reports need Church Finance, Church Manager or System Manager. A Church Staff user gets a refusal.
 
-- "How did giving to the Building Fund compare with last year?" Run Income Statement twice, with `from_date` and `to_date` for this year so far and for the same days last year. Take the row of the fund in each answer. `income` is the giving. Say both periods, both totals and the difference. `list_documents` on Fund gives the exact fund name.
-- "Are we on budget?" Run Budget vs Actual. `churchit.church_finances.doctype.church_budget.church_budget.get_current_budget` gives the budget for today.
-- "How many people came on Sundays this quarter?" Run Church Attendance and add up the functions of the quarter. For the last seven days, call `churchit.dashboard.count_weekly_attendance`.
-- "Who has not come for a long time?" Call `churchit.church_people.ai.people_not_seen`. For another threshold, run Inactive Members with `threshold_days`.
+- "How did giving to the Building Fund compare with last year?" Run Income Statement twice, with `from_date` and `to_date` for this year so far and for the same days last year. Take the row of the fund in each answer. `income` is the giving. Say both periods, both totals and the difference. `list_documents` on `Cit Fund` gives the exact fund name.
+- "Are we on budget?" Run Budget vs Actual. `churchit.cit_finances.doctype.cit_budget.cit_budget.get_current_budget` gives the budget for today.
+- "How many people came on Sundays this quarter?" Run Church Attendance and add up the events of the quarter. For the last seven days, call `churchit.dashboard.count_weekly_attendance`.
+- "Who has not come for a long time?" Call `churchit.cit_people.ai.people_not_seen`. For another threshold, run Inactive Members with `threshold_days`.
 - "Which prayer requests are open?" Run Active Prayer Requests as a saved list, with `["visibility", "!=", "Private"]` added.
 - "Which sign-ups wait for a place?" Run Waitlisted Sign-Ups as a saved list.
 
@@ -43,13 +43,13 @@ Giving reports need Church Finance, Church Manager or System Manager. A Church S
 | Not in a Group | Saved list | none | People in no group. |
 | New Connection Cards | Saved list | none | Connection cards that wait to be processed. |
 | Open Follow-up Cards | Saved list | none | Follow-up cards that are open. |
-| Coming Up This Week | Saved list | none | The functions of the next days. |
-| Church Attendance | Script | `from_date`, `to_date`, `function`, `group` | One row for each person who came to each function (Confirmed, Assumed or Checked-In). Count the rows for a total. |
-| Function Attendance by Type | Script | `group` | One row for each function up to today that has counted attendance, with its Attendance Count (the Confirmed, Assumed and Checked-In rows together). The desk calls it Check-Ins by Function. |
-| Attendance Count | Script | `from_date` (needed), `to_date`, `min_times`, `function_type` | How many times each person came. |
-| Function Registrations | Script | `function`, `status` | The sign-ups of a function, one row for each attendee. |
+| Coming Up This Week | Saved list | none | The events of the next days. |
+| Church Attendance | Script | `from_date`, `to_date`, `event`, `group` | One row for each person who came to each event (Confirmed, Assumed or Checked-In). Count the rows for a total. |
+| Event Attendance by Type | Script | `group` | One row for each event up to today that has counted attendance, with its Attendance Count (the Confirmed, Assumed and Checked-In rows together). The desk calls it Check-Ins by Event. |
+| Attendance Count | Script | `from_date` (needed), `to_date`, `min_times`, `event_type` | How many times each person came. |
+| Event Registrations | Script | `event`, `status` | The sign-ups of an event, one row for each attendee. |
 | Waitlisted Sign-Ups | Saved list | none | Sign-ups that wait for a place. |
-| Ministry Team Schedule | Script | `from_date`, `to_date` (both needed unless you give `function`), `ministry`, `function`, `only_open` | Who serves where and when. |
+| Ministry Team Schedule | Script | `from_date`, `to_date` (both needed unless you give `event`), `ministry`, `event`, `only_open` | Who serves where and when. |
 | Pending Team Responses | Saved list | none | Serving requests with no answer yet. |
 | Song Usage | Script | `from_date`, `to_date` (both needed) | How often the church used each song. |
 | Fund Balances | Script | none | The money in each fund. |

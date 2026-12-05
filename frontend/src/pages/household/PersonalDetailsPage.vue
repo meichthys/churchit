@@ -114,7 +114,7 @@
 						/>
 						<FileUploader
 							file-types="image/*"
-							doctype="Person"
+							doctype="Cit Person"
 							:docname="data.name"
 							:validate-file="validatePhoto"
 							@success="

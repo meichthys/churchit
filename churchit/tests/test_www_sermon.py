@@ -9,10 +9,9 @@ from frappe.utils import set_request
 from frappe.website.serve import get_response
 from frappe.website.utils import clear_cache as clear_website_cache
 
-from churchit.church_study.doctype.sermon_handout.sermon_handout import make_handout
-from churchit.church_website.published_fields import PUBLIC, published_field_map
+from churchit.cit_study.doctype.cit_sermon_handout.cit_sermon_handout import make_handout
+from churchit.cit_website.published_fields import PUBLIC, published_field_map
 from churchit.patches.after_install import read_template
-from churchit.patches.v1_0 import build_sermon_library
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_root_church,
@@ -29,7 +28,7 @@ LAST_DATE = "2099-12-31"
 
 
 def make_sermon(title, **values):
-	return frappe.get_doc({"doctype": "Sermon", "title": title, "publish": 1, **values}).insert(
+	return frappe.get_doc({"doctype": "Cit Sermon", "title": title, "publish": 1, **values}).insert(
 		ignore_permissions=True
 	)
 
@@ -103,7 +102,7 @@ class TestSermonPage(RollbackEachTest):
 
 	def test_values_are_escaped(self):
 		sermon = make_sermon("_Test Escaped Sermon")
-		frappe.db.set_value("Sermon", sermon.name, "scripture", '<img src=x onerror="alert(1)">')
+		frappe.db.set_value("Cit Sermon", sermon.name, "scripture", '<img src=x onerror="alert(1)">')
 
 		html = serve_sermon(sermon.name).get_data(as_text=True)
 		self.assertNotIn("<img src=x", html)
@@ -111,27 +110,27 @@ class TestSermonPage(RollbackEachTest):
 
 	def test_the_series_shows_only_when_published(self):
 		series = frappe.get_doc(
-			{"doctype": "Sermon Series", "series_name": "_Test Page Series", "publish": 0}
+			{"doctype": "Cit Sermon Series", "series_name": "_Test Page Series", "publish": 0}
 		).insert(ignore_permissions=True)
 		sermon = make_sermon("_Test Series Page Sermon", series=series.name)
 		self.assertNotIn("_Test Page Series", serve_sermon(sermon.name).get_data(as_text=True))
 
-		frappe.db.set_value("Sermon Series", series.name, "publish", 1)
+		frappe.db.set_value("Cit Sermon Series", series.name, "publish", 1)
 		self.assertIn("_Test Page Series", serve_sermon(sermon.name).get_data(as_text=True))
 
 	def test_the_page_fields_carry_the_public_badge(self):
 		published = published_field_map()
 		for doctype, fieldname in (
-			("Sermon", "sermon_date"),
-			("Sermon", "scripture"),
-			("Sermon", "media_url"),
-			("Sermon", "notes"),
-			("Sermon Handout", "content"),
+			("Cit Sermon", "sermon_date"),
+			("Cit Sermon", "scripture"),
+			("Cit Sermon", "media_url"),
+			("Cit Sermon", "notes"),
+			("Cit Sermon Handout", "content"),
 		):
 			with self.subTest(field=f"{doctype}.{fieldname}"):
 				sources = published[doctype][fieldname]
 				self.assertIn(("sermon", PUBLIC), {(s["route"], s["access"]) for s in sources})
-		self.assertNotIn("notes", published.get("Sermon Presentation", {}))
+		self.assertNotIn("notes", published.get("Cit Sermon Presentation", {}))
 
 
 class TestListenerNotes(RollbackEachTest):
@@ -148,7 +147,7 @@ class TestListenerNotes(RollbackEachTest):
 
 	def test_each_blank_becomes_an_input_and_the_answers_stay_hidden(self):
 		handout = frappe.get_doc(
-			{"doctype": "Sermon Handout", "title": "_Test Listener Handout", "content": HANDOUT}
+			{"doctype": "Cit Sermon Handout", "title": "_Test Listener Handout", "content": HANDOUT}
 		).insert(ignore_permissions=True)
 		sermon = make_sermon("_Test Listener Sermon", handout=handout.name)
 
@@ -176,7 +175,7 @@ class TestListenerNotes(RollbackEachTest):
 
 	def test_rendering_the_notes_writes_nothing_and_posts_nothing(self):
 		handout = frappe.get_doc(
-			{"doctype": "Sermon Handout", "title": "_Test Quiet Handout", "content": HANDOUT}
+			{"doctype": "Cit Sermon Handout", "title": "_Test Quiet Handout", "content": HANDOUT}
 		).insert(ignore_permissions=True)
 		sermon = make_sermon("_Test Quiet Sermon", handout=handout.name)
 		writes = frappe.db.transaction_writes
@@ -200,8 +199,8 @@ class TestSermonPageChurches(RollbackEachTest):
 		super().setUpClass()
 		cls.root, cls.church, cls.other_church = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
-		frappe.db.set_value("Church", cls.church, "publish", 1)
-		frappe.db.set_value("Church", cls.other_church, "publish", 0)
+		frappe.db.set_value("Cit Church", cls.church, "publish", 1)
+		frappe.db.set_value("Cit Church", cls.other_church, "publish", 0)
 
 	def tearDown(self):
 		frappe.local.form_dict = frappe._dict()
@@ -217,7 +216,7 @@ class TestSermonPageChurches(RollbackEachTest):
 	def test_a_sermon_shows_only_a_handout_of_its_own_church_or_a_shared_one(self):
 		def handout(title, **values):
 			return frappe.get_doc(
-				{"doctype": "Sermon Handout", "title": title, "content": HANDOUT, **values}
+				{"doctype": "Cit Sermon Handout", "title": title, "content": HANDOUT, **values}
 			).insert(ignore_permissions=True)
 
 		theirs = handout("_Test Their Handout", church=self.other_church)
@@ -231,7 +230,7 @@ class TestSermonPageChurches(RollbackEachTest):
 	def test_a_shared_sermon_opens_from_any_church(self):
 		shared = make_sermon("_Test Shared Page Sermon", church=self.other_church, is_shared=1)
 
-		self.assertEqual(frappe.db.get_value("Sermon", shared.name, "church"), "")
+		self.assertEqual(frappe.db.get_value("Cit Sermon", shared.name, "church"), "")
 		self.assertEqual(serve_sermon(shared.name, church=self.church).status_code, 200)
 
 
@@ -333,7 +332,7 @@ class TestSermonRedirect(RollbackEachTest):
 
 		frappe.set_user(manager)
 		try:
-			new = rename(frappe.get_doc("Sermon", old), "_Test Manager Two")
+			new = rename(frappe.get_doc("Cit Sermon", old), "_Test Manager Two")
 		finally:
 			frappe.set_user("Administrator")
 
@@ -376,8 +375,8 @@ class TestSermonRedirect(RollbackEachTest):
 	def test_a_rename_in_a_church_that_is_not_published_shows_no_title(self):
 		self.addCleanup(frappe.clear_cache)
 		_root, church, other_church = make_two_churches()
-		frappe.db.set_value("Church", church, "publish", 1)
-		frappe.db.set_value("Church", other_church, "publish", 0)
+		frappe.db.set_value("Cit Church", church, "publish", 1)
+		frappe.db.set_value("Cit Church", other_church, "publish", 0)
 		hidden = make_sermon("_Test Closed Redirect One", church=other_church)
 		shown = make_sermon("_Test Open Redirect One", church=church)
 		hidden_old, shown_old = hidden.name, shown.name
@@ -462,7 +461,7 @@ class TestSermonsPage(RollbackEachTest):
 	def test_a_series_shows_its_public_image(self):
 		series = frappe.get_doc(
 			{
-				"doctype": "Sermon Series",
+				"doctype": "Cit Sermon Series",
 				"series_name": "_Test Image Series",
 				"publish": 1,
 				"image": "/files/_test_series.png",
@@ -472,13 +471,13 @@ class TestSermonsPage(RollbackEachTest):
 
 		html = self.serve_sermons()
 		self.assertIn('src="/files/_test_series.png"', html)
-		self.assertIn("Sermon Series", published_field_map())
-		self.assertIn("image", published_field_map()["Sermon Series"])
+		self.assertIn("Cit Sermon Series", published_field_map())
+		self.assertIn("image", published_field_map()["Cit Sermon Series"])
 
 	def test_a_series_hides_a_private_image(self):
 		series = frappe.get_doc(
 			{
-				"doctype": "Sermon Series",
+				"doctype": "Cit Sermon Series",
 				"series_name": "_Test Private Image Series",
 				"publish": 1,
 				"image": "/private/files/_test_series.png",
@@ -502,7 +501,7 @@ class TestSermonsPageChurches(RollbackEachTest):
 		cls.root, cls.church, cls.other_church = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
 		for church in (cls.church, cls.other_church):
-			frappe.db.set_value("Church", church, "publish", 1)
+			frappe.db.set_value("Cit Church", church, "publish", 1)
 
 	def setUp(self):
 		super().setUp()
@@ -521,54 +520,3 @@ class TestSermonsPageChurches(RollbackEachTest):
 		self.assertNotIn(theirs.title, html)
 		self.assertIn(f'<input type="hidden" name="church" value="{self.church}">', html)
 		self.assertIn(f'href="/podcast.xml?church={quote(self.church)}"', html)
-
-
-class TestSermonLibraryPatch(RollbackEachTest):
-	"""The patch rewrites only the sermons page this app shipped, and dates old sermons."""
-
-	def setUp(self):
-		super().setUp()
-		if not frappe.db.exists("Web Page", "sermons"):
-			self.skipTest("The site has no sermons Web Page.")
-
-	def set_page(self, html):
-		frappe.db.set_value("Web Page", "sermons", "main_section_html", html)
-
-	def page(self):
-		return frappe.db.get_value("Web Page", "sermons", "main_section_html")
-
-	def test_the_shipped_page_is_rewritten(self):
-		self.set_page(build_sermon_library.SHIPPED_SERMONS)
-
-		build_sermon_library.execute()
-		build_sermon_library.execute()
-
-		self.assertEqual(self.page(), read_template("sermons.html"))
-
-	def test_a_page_that_differs_only_by_whitespace_is_rewritten(self):
-		self.set_page(build_sermon_library.SHIPPED_SERMONS.replace("<div", "\n\n  <div", 1))
-
-		build_sermon_library.execute()
-
-		self.assertEqual(self.page(), read_template("sermons.html"))
-
-	def test_an_edited_page_is_left_alone(self):
-		edited = build_sermon_library.SHIPPED_SERMONS.replace("Please check back soon.", "Soon!")
-		self.set_page(edited)
-
-		build_sermon_library.execute()
-
-		self.assertEqual(self.page(), edited)
-
-	def test_old_sermons_take_the_date_of_their_first_presentation(self):
-		sermon = make_sermon(
-			"_Test Backfilled Sermon",
-			presentation_history=[{"date": "2031-03-01"}, {"date": "2030-01-05"}],
-		)
-		frappe.db.set_value("Sermon", sermon.name, "sermon_date", None, update_modified=False)
-		modified = frappe.db.get_value("Sermon", sermon.name, "modified")
-
-		build_sermon_library.execute()
-
-		self.assertEqual(str(frappe.db.get_value("Sermon", sermon.name, "sermon_date")), "2030-01-05")
-		self.assertEqual(frappe.db.get_value("Sermon", sermon.name, "modified"), modified)

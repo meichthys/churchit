@@ -11,7 +11,7 @@ A Question Set is a list of questions that your church asks people: on a sign-up
 </picture>
 
 :::note[Example]
-For the children's camp, you make a Question Set with Child's T-shirt size (a choice of S, M, L), Allergies (a paragraph) and "I agree to the camp rules" (a required tick). You choose it on the camp's Function. Each parent who registers answers the questions for each child, and the Function Registrations report shows every answer in one table.
+For the children's camp, you make a Question Set with Child's T-shirt size (a choice of S, M, L), Allergies (a paragraph) and "I agree to the camp rules" (a required tick). You choose it on the camp's Event. Each parent who registers answers the questions for each child, and the Event Registrations report shows every answer in one table.
 :::
 
 ## Make a question set

@@ -1,15 +1,15 @@
 <template>
 	<PageHead
 		:crumbs="[
-			{ label: __('Sign-Ups'), route: '/function-sign-up' },
+			{ label: __('Sign-Ups'), route: '/event-sign-up' },
 			{ label: __('Change sign-up') },
 		]"
-		:back="`/function-sign-up/${name}`"
+		:back="`/event-sign-up/${name}`"
 	/>
 	<PageBody>
 		<LoadState :resource="detail" v-slot="{ data }">
 			<Masthead
-				:title="data.function_name"
+				:title="data.event_name"
 				:label="boot.church?.title"
 				:dateline="data.date_long"
 			/>
@@ -19,7 +19,7 @@
 				:attending="data.attending"
 				:notes="data.notes"
 				:submit-label="__('Save changes')"
-				:cancel-route="`/function-sign-up/${name}`"
+				:cancel-route="`/event-sign-up/${name}`"
 				:busy="update.loading"
 				@submit="save"
 			/>
@@ -36,7 +36,7 @@
 					size="lg"
 					class="min-h-11"
 					:label="__('Back to the sign-up')"
-					:route="`/function-sign-up/${name}`"
+					:route="`/event-sign-up/${name}`"
 				/>
 			</EmptyState>
 		</LoadState>
@@ -86,6 +86,6 @@ async function save(value: {
 		.catch(() => null);
 	if (!result) return;
 	toast.success(__("Your changes are saved."));
-	router.replace(`/function-sign-up/${name.value}`);
+	router.replace(`/event-sign-up/${name.value}`);
 }
 </script>

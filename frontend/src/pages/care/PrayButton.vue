@@ -45,7 +45,7 @@ const emit = defineEmits<{ prayed: [] }>();
 const pray = useFrappeAction<
 	unknown,
 	{ prayer_request: string; content: string | null }
->("churchit.church_prayers.api.create_prayer");
+>("churchit.cit_prayers.api.create_prayer");
 
 async function prayNow() {
 	await pray

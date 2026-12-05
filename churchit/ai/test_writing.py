@@ -9,12 +9,12 @@ import frappe
 
 from churchit.ai import runner, writing
 from churchit.ai.switch import SETTINGS
-from churchit.church_foundations.church_access import set_user_church
+from churchit.cit_foundations.church_access import set_user_church
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
 	make_address,
-	make_function,
+	make_event,
 	make_translation,
 	make_two_churches,
 )
@@ -78,7 +78,7 @@ class TestPurposes(WritingTestCase):
 		writing.extend_bootinfo(bootinfo)
 		fields = bootinfo.churchit["ai_writing"]
 
-		self.assertEqual(fields["Church Email"]["message"]["actions"], writing.TEXT_ACTIONS)
+		self.assertEqual(fields["Cit Email"]["message"]["actions"], writing.TEXT_ACTIONS)
 		self.assertEqual(fields["Web Page"]["main_section"], {"actions": ("alt_text",), "public_only": True})
 
 
@@ -86,7 +86,7 @@ class TestDraftText(WritingTestCase):
 	def test_a_church_email_starts_a_writer_run_without_church_records(self):
 		frappe.set_user(MANAGER)
 		start = self.draft(
-			doctype="Church Email", fieldname="message", action="write", prompt="Invite all to the picnic"
+			doctype="Cit Email", fieldname="message", action="write", prompt="Invite all to the picnic"
 		)
 
 		prompt = start.call_args.args[1]
@@ -102,7 +102,7 @@ class TestDraftText(WritingTestCase):
 		frappe.set_user(MANAGER)
 		text = '<p>Hello <b>{{ first_name }}</b>, see <a href="https://example.org">this</a>.</p><ul><li>One</li></ul>'
 		prompt = self.draft(
-			doctype="Church Email", fieldname="message", action="shorten", text=text
+			doctype="Cit Email", fieldname="message", action="shorten", text=text
 		).call_args.args[1]
 
 		data = prompt.split('<data source="current text">')[1]
@@ -111,14 +111,14 @@ class TestDraftText(WritingTestCase):
 		self.assertIn("\n- One", data)
 		self.assertNotIn("The staff member asks", prompt)
 
-	def test_a_function_description_names_its_title_date_and_place(self):
+	def test_an_event_description_names_its_title_date_and_place(self):
 		address = make_address("_Test Writing Hall").name
-		function = make_function(
+		event = make_event(
 			"_Test Writing Supper", church=self.church, address=address, meeting_url="https://example.org/x"
 		).name
 		frappe.set_user(MANAGER)
 		prompt = self.draft(
-			doctype="Function", fieldname="description", action="write", name=function, prompt="Describe it"
+			doctype="Cit Event", fieldname="description", action="write", name=event, prompt="Describe it"
 		).call_args.args[1]
 
 		self.assertIn("_Test Writing Supper", prompt)
@@ -126,42 +126,46 @@ class TestDraftText(WritingTestCase):
 		self.assertIn("_Test Writing Hall, Springfield", prompt)
 		self.assertNotIn("example.org/x", prompt)
 
-	def test_an_unpublished_function_is_a_church_record_and_a_published_one_is_not(self):
-		"""A function that is not published, and its place, may be a meeting in a member's home."""
+	def test_an_unpublished_event_is_a_church_record_and_a_published_one_is_not(self):
+		"""An event that is not published, and its place, may be a meeting in a member's home."""
 		address = make_address("_Test Writing Home").name
-		function = make_function("_Test Writing Elders", church=self.church, address=address).name
+		event = make_event("_Test Writing Elders", church=self.church, address=address).name
 		frappe.set_user(MANAGER)
 		draft = {
-			"doctype": "Function",
+			"doctype": "Cit Event",
 			"fieldname": "description",
 			"action": "write",
 			"prompt": "Describe it",
 		}
 
-		start = self.draft(**draft, name=function)
-		self.assertEqual(start.call_args.kwargs["sends"], ("Function", "Address"))
-		frappe.db.set_value("Function", function, "publish", 1)
-		self.assertEqual(self.draft(**draft, name=function).call_args.kwargs["sends"], ())
+		start = self.draft(**draft, name=event)
+		self.assertEqual(start.call_args.kwargs["sends"], ("Cit Event", "Address"))
+		frappe.db.set_value("Cit Event", event, "publish", 1)
+		self.assertEqual(self.draft(**draft, name=event).call_args.kwargs["sends"], ())
 		self.assertEqual(self.draft(**draft).call_args.kwargs["sends"], (), "A new form holds typed text")
 
 	def test_a_new_record_takes_only_its_fact_fields_from_the_form(self):
 		frappe.set_user(MANAGER)
-		values = {"function_name": "_Test Harvest Dinner", "meeting_url": "https://example.org/secret"}
+		values = {"event_name": "_Test Harvest Dinner", "meeting_url": "https://example.org/secret"}
 		prompt = self.draft(
-			doctype="Function", fieldname="description", action="write", prompt="Describe it", values=values
+			doctype="Cit Event", fieldname="description", action="write", prompt="Describe it", values=values
 		).call_args.args[1]
 
 		self.assertIn("_Test Harvest Dinner", prompt)
 		self.assertNotIn("secret", prompt)
 
-	def test_bulletin_announcements_name_the_coming_published_functions(self):
-		make_function("_Test Writing Youth Night", church=self.church, start_date="2031-05-03", publish=1)
-		make_function("_Test Writing Board Meeting", church=self.church, start_date="2031-05-03")
-		make_function("_Test Writing Later Night", church=self.church, start_date="2031-07-01", publish=1)
+	def test_bulletin_announcements_name_the_coming_published_events(self):
+		make_event("_Test Writing Youth Night", church=self.church, start_date="2031-05-03", publish=1)
+		make_event("_Test Writing Board Meeting", church=self.church, start_date="2031-05-03")
+		make_event("_Test Writing Later Night", church=self.church, start_date="2031-07-01", publish=1)
 		frappe.set_user(MANAGER)
-		values = {"function_name": "_Test Sunday", "function_date": "2031-04-30"}
+		values = {"event_name": "_Test Sunday", "event_date": "2031-04-30"}
 		prompt = self.draft(
-			doctype="Bulletin", fieldname="announcements", action="write", prompt="Announce", values=values
+			doctype="Cit Bulletin",
+			fieldname="announcements",
+			action="write",
+			prompt="Announce",
+			values=values,
 		).call_args.args[1]
 
 		self.assertIn("_Test Writing Youth Night", prompt)
@@ -170,33 +174,43 @@ class TestDraftText(WritingTestCase):
 
 	def test_a_follow_up_text_is_checked_as_a_template_on_its_workflow(self):
 		frappe.set_user(MANAGER)
-		start = self.draft(doctype="Follow-up Action", fieldname="message", action="write", prompt="Welcome")
+		start = self.draft(
+			doctype="Cit Follow-up Action", fieldname="message", action="write", prompt="Welcome"
+		)
 
-		self.assertEqual(start.call_args.kwargs["reference_doctype"], "Follow-up Workflow")
+		self.assertEqual(start.call_args.kwargs["reference_doctype"], "Cit Follow-up Workflow")
 		self.assertEqual(start.call_args.kwargs["check"], "churchit.ai.writing.check_template")
 		self.assertIn("{{ step }}", start.call_args.args[1])
 
 	def test_requests_it_cannot_draft_are_refused(self):
 		frappe.set_user(MANAGER)
-		self.refused(doctype="Person", fieldname="first_name", action="write", prompt="x")
-		self.refused(doctype="Church Email", fieldname="message", action="alt_text")
-		self.refused(doctype="Church Email", fieldname="message", action="write")
-		self.refused(doctype="Church Email", fieldname="message", action="shorten", text=" ")
+		self.refused(doctype="Cit Person", fieldname="first_name", action="write", prompt="x")
+		self.refused(doctype="Cit Email", fieldname="message", action="alt_text")
+		self.refused(doctype="Cit Email", fieldname="message", action="write")
+		self.refused(doctype="Cit Email", fieldname="message", action="shorten", text=" ")
 
 	def test_a_reader_without_write_and_a_website_user_are_refused(self):
-		function = make_function("_Test Writing Read Only", church=self.church).name
+		event = make_event("_Test Writing Read Only", church=self.church).name
 		frappe.set_user(STAFF)
 		self.refused(
-			frappe.PermissionError, doctype="Function", fieldname="description", action="write", name=function
+			frappe.PermissionError,
+			doctype="Cit Event",
+			fieldname="description",
+			action="write",
+			name=event,
 		)
 		frappe.set_user(WEBSITE_USER)
-		self.refused(frappe.PermissionError, doctype="Church Email", fieldname="message", action="write")
+		self.refused(frappe.PermissionError, doctype="Cit Email", fieldname="message", action="write")
 
 	def test_nothing_runs_while_ai_is_off(self):
 		frappe.db.set_single_value(SETTINGS, "enabled", 0)
 		frappe.set_user(MANAGER)
 		self.refused(
-			frappe.PermissionError, doctype="Church Email", fieldname="message", action="write", prompt="x"
+			frappe.PermissionError,
+			doctype="Cit Email",
+			fieldname="message",
+			action="write",
+			prompt="x",
 		)
 
 
@@ -259,7 +273,7 @@ class TestChecks(WritingTestCase):
 		imported = make_translation(self, "_TWI", verse)
 		frappe.set_user(MANAGER)
 		for translation, expected in ((free, "For God so loved _Test Writing."), (imported, None)):
-			frappe.db.set_value("Church", self.church, "default_bible_translation", translation)
+			frappe.db.set_value("Cit Church", self.church, "default_bible_translation", translation)
 			passage = writing.check_text({"text": "See John 3:16."})["references"][0]
 			self.assertEqual(passage["text"], expected)
 			self.assertEqual(passage["translation"], expected and free)

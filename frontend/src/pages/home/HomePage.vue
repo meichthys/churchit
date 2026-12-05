@@ -134,7 +134,7 @@
 								variant="outline"
 								size="lg"
 								class="min-h-11"
-								route="/function-sign-up/list?tab=open"
+								route="/event-sign-up/list?tab=open"
 								:label="__('See what you can sign up for')"
 							/>
 						</EmptyState>
@@ -227,7 +227,7 @@ const { mark, isFresh } = useFreshInk();
 const calendar = computed(() =>
 	boot.site_links.find((link) => link.page === "calendar"),
 );
-const signUpsOpen = computed(() => !isPageHidden("function-sign-up"));
+const signUpsOpen = computed(() => !isPageHidden("event-sign-up"));
 const give = boot.site_links.find((link) => link.page === "give");
 const canSharePrayer =
 	!isPageHidden("prayer-request") &&

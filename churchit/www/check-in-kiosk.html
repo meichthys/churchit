@@ -79,7 +79,7 @@
 <script src="/assets/churchit/js/name_tags.js"></script>
 <script>
 frappe.ready(function () {
-	var METHOD = "churchit.church_ministries.kiosk.";
+	var METHOD = "churchit.cit_ministries.kiosk.";
 	// Back to the phone number after this long without a touch, so a household's names do not stay on screen.
 	var IDLE_MS = 60 * 1000;
 	var DONE_MS = 10 * 1000;
@@ -136,7 +136,7 @@ frappe.ready(function () {
 		call("find_household", { phone: phone.value })
 			.then(function (result) {
 				if (!result.households.length) {
-					kiosk.querySelector("[data-step='phone'] .kiosk-error").textContent = result.functions.length
+					kiosk.querySelector("[data-step='phone'] .kiosk-error").textContent = result.events.length
 						? __("We could not find that number. Ask at the welcome desk.")
 						: __("Check-in is not open now.");
 					return;
@@ -153,8 +153,8 @@ frappe.ready(function () {
 
 	function render_households() {
 		var titles = {};
-		found.functions.forEach(function (row) {
-			titles[row.name] = row.function_name;
+		found.events.forEach(function (row) {
+			titles[row.name] = row.event_name;
 		});
 		var list = kiosk.querySelector(".kiosk-households");
 		list.innerHTML = "";
@@ -206,7 +206,7 @@ frappe.ready(function () {
 			done.textContent = __("Checked in");
 			who.appendChild(done);
 		} else {
-			who.appendChild(function_choice(member, titles));
+			who.appendChild(event_choice(member, titles));
 		}
 		card.appendChild(who);
 		return card;
@@ -227,18 +227,18 @@ frappe.ready(function () {
 		return initials;
 	}
 
-	function function_choice(member, titles) {
-		if (member.functions.length === 1) {
+	function event_choice(member, titles) {
+		if (member.events.length === 1) {
 			var only = document.createElement("div");
-			only.className = "kiosk-detail kiosk-function";
-			only.dataset.function = member.functions[0];
-			only.textContent = titles[member.functions[0]];
+			only.className = "kiosk-detail kiosk-event";
+			only.dataset.event = member.events[0];
+			only.textContent = titles[member.events[0]];
 			return only;
 		}
 		var select = document.createElement("select");
-		select.className = "form-control kiosk-function";
+		select.className = "form-control kiosk-event";
 		select.setAttribute("aria-label", __("Where {0} checks in", [member.full_name]));
-		member.functions.forEach(function (name) {
+		member.events.forEach(function (name) {
 			select.add(new Option(titles[name], name));
 		});
 		return select;
@@ -248,8 +248,8 @@ frappe.ready(function () {
 		var choices = {};
 		kiosk.querySelectorAll(".kiosk-member").forEach(function (card) {
 			if (!card.querySelector("input[type='checkbox']").checked) return;
-			var choice = card.querySelector(".kiosk-function");
-			choices[card.dataset.person] = choice.dataset.function || choice.value;
+			var choice = card.querySelector(".kiosk-event");
+			choices[card.dataset.person] = choice.dataset.event || choice.value;
 		});
 		if (!Object.keys(choices).length) {
 			kiosk.querySelector("[data-step='people'] .kiosk-error").textContent = __("Choose at least one person.");

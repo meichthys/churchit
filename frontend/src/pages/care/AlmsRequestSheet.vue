@@ -96,13 +96,13 @@ const save = useAction<Saved, SaveParams>("care.save_alms_request");
 const errors = reactive({ recipient: "", description: "" });
 const form = reactive({
 	amount: "" as string | number,
-	recipient_type: "Person",
+	recipient_type: "Cit Person",
 	recipient: null as string | null,
 	description: "",
 });
 const recipientTypes = [
-	{ label: __("Person"), value: "Person" },
-	{ label: __("Family"), value: "Family" },
+	{ label: __("Person"), value: "Cit Person" },
+	{ label: __("Family"), value: "Cit Family" },
 ];
 const initialLabel = computed(() =>
 	props.request ? props.request.recipient_name : props.me.full_name,
@@ -113,7 +113,7 @@ function reset() {
 	Object.assign(errors, { recipient: "", description: "" });
 	Object.assign(form, {
 		amount: request?.amount || "",
-		recipient_type: request?.recipient_type || "Person",
+		recipient_type: request?.recipient_type || "Cit Person",
 		recipient: request ? request.recipient : props.me.name,
 		description: request?.description || "",
 	});

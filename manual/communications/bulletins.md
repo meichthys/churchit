@@ -3,18 +3,18 @@ title: Bulletins
 emoji: 📰
 sidebar_position: 2
 ---
-A Bulletin is the printed handout for one service or event (a [Function](../ministries/functions.md)): a Letter sheet printed on both sides and folded in half. The front cover has the church name, the function name and date, a cover image and the verse of the week. The inside and the back hold the sections that you switch on. Members can also read it in the member portal.
+A Bulletin is the printed handout for one service or event (an [Event](../ministries/events.md)): a Letter sheet printed on both sides and folded in half. The front cover has the church name, the event name and date, a cover image and the verse of the week. The inside and the back hold the sections that you switch on. Members can also read it in the member portal.
 
 <picture>
   <source srcset="../../churchit/public/manual/communications/bulletins-dark.webp" media="(prefers-color-scheme: dark)">
-  <img src="../../churchit/public/manual/communications/bulletins-light.webp" alt="A Bulletin: its function, date, cover image, verse of the week and Show in Portal">
+  <img src="../../churchit/public/manual/communications/bulletins-light.webp" alt="A Bulletin: its event, date, cover image, verse of the week and Show in Portal">
 </picture>
 
 Church Office users make and edit bulletins. Church Managers set the default sections in **Bulletin Settings**.
 
 ## Make a bulletin
 
-1. Open the Function and click **Actions**, then **New Bulletin**. Or open **Bulletins**, click **Add Bulletin** and pick the Function.
+1. Open the Event and click **Actions**, then **New Bulletin**. Or open **Bulletins**, click **Add Bulletin** and pick the Event.
 
 2. Check what Churchit filled in (see below).
 
@@ -32,21 +32,21 @@ A new bulletin starts with:
 
 - the open prayer requests that are shared with the Whole Church and approved for the list, urgent first (see the [Prayers manual](../prayers/README.md)). Remove the rows that you do not want printed. Other requests cannot be added.
 
-:::caution[Changing the Function]
-If you change the Function of a bulletin later, Churchit picks the Missionary of the Week and the prayer requests again, and your changes to those rows are lost.
+:::caution[Changing the Event]
+If you change the Event of a bulletin later, Churchit picks the Missionary of the Week and the prayer requests again, and your changes to those rows are lost.
 :::
 
 ## What the automatic sections print
 
-- **Order of Worship**: the function's schedule, with times and the titles of linked songs, sermons and other items. When no item has a time, the time column is left out. A Collection item prints as Offering.
+- **Order of Worship**: the event's schedule, with times and the titles of linked songs, sermons and other items. When no item has a time, the time column is left out. A Collection item prints as Offering.
 
-- **Church Leadership**: the people who hold the church roles chosen in Bulletin Settings, such as Pastor or Elder, on the function date.
+- **Church Leadership**: the people who hold the church roles chosen in Bulletin Settings, such as Pastor or Elder, on the event date.
 
-- **Upcoming Functions**: the functions in the days after the function date (Bulletin Settings sets how many days). It lists every function in those days, also functions that are not published, so check it before you print.
+- **Upcoming Events**: the events in the days after the event date (Bulletin Settings sets how many days). It lists every event in those days, also events that are not published, so check it before you print.
 
 - **Ministries**: the active ministries and their mission statements.
 
-- **Birthdays** and **Anniversaries**: from the function date, for the number of days in Bulletin Settings, for active members or everyone. Only names and days print, no ages or years. People with **Hide from Directory and Bulletin** ticked, and people who have died, are left out, and so is a couple's anniversary when either spouse is.
+- **Birthdays** and **Anniversaries**: from the event date, for the number of days in Bulletin Settings, for active members or everyone. Only names and days print, no ages or years. People with **Hide from Directory and Bulletin** ticked, and people who have died, are left out, and so is a couple's anniversary when either spouse is.
 
 - **Prayer Requests**: the title of each request and the name of the person it is for, never the request text.
 
@@ -75,7 +75,7 @@ Tick **Show in Portal** to share the bulletin with your members. Members who sig
 **Images.** Each image that you add to a bulletin's text is a public file, so anyone with its link can open it. The church image on the cover shows to members only when it is a public file. When staff print, it always shows. To make it public, open the File list, open the image, clear **Is Private** and save.
 
 :::note[Example]
-Each Thursday the secretary makes Sunday's bulletin from the Function, copies last week's welcome and edits it, adds the announcements and prints 150 copies. She ticks Show in Portal so members can read it at home, and Show Announcements on the Website so that visitors see the coming events.
+Each Thursday the secretary makes Sunday's bulletin from the Event, copies last week's welcome and edits it, adds the announcements and prints 150 copies. She ticks Show in Portal so members can read it at home, and Show Announcements on the Website so that visitors see the coming events.
 :::
 
 ## More than one church

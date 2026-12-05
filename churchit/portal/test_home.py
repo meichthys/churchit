@@ -6,14 +6,14 @@ from unittest.mock import patch
 import frappe
 from frappe.utils import add_days, today
 
-from churchit.church_people.test_household import link_user, make_household
+from churchit.cit_people.test_household import link_user, make_household
 from churchit.portal import home
 from churchit.portal.test_events import make_sign_up
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
 	ensure_user,
-	make_function,
+	make_event,
 	make_person,
 	make_two_churches,
 )
@@ -39,9 +39,7 @@ class TestMemberAppHome(RollbackEachTest):
 
 	def test_a_group_meeting_of_the_members_group_is_in_the_week(self):
 		group = make_group("_Test Home Group", self.father)
-		make_function(
-			"_Test Home Meeting", group=group, start_date=add_days(today(), 2), start_time="19:00:00"
-		)
+		make_event("_Test Home Meeting", group=group, start_date=add_days(today(), 2), start_time="19:00:00")
 
 		frappe.set_user(self.member)
 		days = home.get_home()["week"]
@@ -54,7 +52,7 @@ class TestMemberAppHome(RollbackEachTest):
 	def test_a_group_the_member_is_not_in_is_not_shown(self):
 		stranger = make_person("_Test Home", "Stranger").name
 		group = make_group("_Test Home Other Group", stranger)
-		make_function("_Test Home Other Meeting", group=group, start_date=add_days(today(), 1))
+		make_event("_Test Home Other Meeting", group=group, start_date=add_days(today(), 1))
 
 		frappe.set_user(self.member)
 		kinds = [entry["kind"] for day in home.get_home()["week"] for entry in day["entries"]]
@@ -63,7 +61,7 @@ class TestMemberAppHome(RollbackEachTest):
 
 	def test_a_group_kept_off_the_portal_is_not_announced(self):
 		group = make_group("_Test Home Hidden Group", self.father, show_in_portal=0)
-		make_function("_Test Home Hidden Meeting", group=group, start_date=add_days(today(), 1))
+		make_event("_Test Home Hidden Meeting", group=group, start_date=add_days(today(), 1))
 
 		frappe.set_user(self.member)
 		kinds = [entry["kind"] for day in home.get_home()["week"] for entry in day["entries"]]
@@ -72,7 +70,7 @@ class TestMemberAppHome(RollbackEachTest):
 
 	def test_a_meeting_after_the_week_goes_to_looking_ahead(self):
 		group = make_group("_Test Home Later Group", self.father)
-		make_function("_Test Home Later Meeting", group=group, start_date=add_days(today(), 20))
+		make_event("_Test Home Later Meeting", group=group, start_date=add_days(today(), 20))
 
 		frappe.set_user(self.member)
 		result = home.get_home()
@@ -101,11 +99,9 @@ class TestMemberAppHome(RollbackEachTest):
 		frappe.set_user(link_user(visitor.name, "portal-home-visitor@example.com"))
 		self.assertEqual(home.get_home()["members_only_pages"], [])
 
-	def test_a_sign_up_for_a_function_today_is_in_the_week(self):
-		function = make_function(
-			"_Test Home Tonight", allow_sign_ups=1, start_date=today(), start_time="19:00:00"
-		)
-		make_sign_up(function.name, self.father, owner=self.member)
+	def test_a_sign_up_for_an_event_today_is_in_the_week(self):
+		event = make_event("_Test Home Tonight", allow_sign_ups=1, start_date=today(), start_time="19:00:00")
+		make_sign_up(event.name, self.father, owner=self.member)
 
 		frappe.set_user(self.member)
 		days = home.get_home()["week"]
@@ -131,7 +127,7 @@ class TestMemberAppHome(RollbackEachTest):
 
 	def test_an_entry_of_a_switched_off_page_has_no_link_and_serving_is_left_out(self):
 		group = make_group("_Test Home Linked Group", self.father)
-		make_function("_Test Home Linked Meeting", group=group, start_date=add_days(today(), 1))
+		make_event("_Test Home Linked Meeting", group=group, start_date=add_days(today(), 1))
 		frappe.set_user(self.member)
 
 		with patch.object(home, "get_hidden_pages", return_value={"groups"}):
@@ -146,8 +142,8 @@ class TestMemberAppHome(RollbackEachTest):
 	def test_a_notice_that_is_a_json_string_is_still_sanitized(self):
 		bulletin = frappe._dict(
 			name="B",
-			function_name="Sunday",
-			function_date=today(),
+			event_name="Sunday",
+			event_date=today(),
 			announcements='"<img src=x onerror=alert(1)>"',
 		)
 		with patch.object(home.frappe, "get_all", return_value=[bulletin]):
@@ -168,7 +164,7 @@ class TestMemberAppHome(RollbackEachTest):
 		request = make_prayer_request("_Test Home Ours", self.branch_a)
 		make_prayer_request("_Test Home Theirs", self.branch_b)
 		make_prayer_request("_Test Home Private", self.branch_a, visibility="Private")
-		frappe.db.set_value("Church", self.branch_b, "publish", 1)
+		frappe.db.set_value("Cit Church", self.branch_b, "publish", 1)
 
 		frappe.set_user(member)
 		frappe.local.form_dict = frappe._dict(church=self.branch_b)
@@ -179,13 +175,13 @@ class TestMemberAppHome(RollbackEachTest):
 		self.assertEqual([row["name"] for row in result["prayer_requests"]], [request])
 
 
-def make_bulletin(date, publish=1, share_announcements=1, **function_values):
-	"""The name of a bulletin with announcements, for a new function on *date*."""
-	function = make_function(f"_Test Home Service {date}", start_date=date, **function_values)
+def make_bulletin(date, publish=1, share_announcements=1, **event_values):
+	"""The name of a bulletin with announcements, for a new event on *date*."""
+	event = make_event(f"_Test Home Service {date}", start_date=date, **event_values)
 	bulletin = frappe.get_doc(
 		{
-			"doctype": "Bulletin",
-			"function": function.name,
+			"doctype": "Cit Bulletin",
+			"event": event.name,
 			"publish": publish,
 			"share_announcements": share_announcements,
 			"announcements": "<p>_Test Home notice</p>",
@@ -198,9 +194,9 @@ def make_prayer_request(title, church, visibility="Whole Church"):
 	"""The name of an open prayer request of *church*, approved for the prayer list."""
 	request = frappe.get_doc(
 		{
-			"doctype": "Prayer Request",
+			"doctype": "Cit Prayer Request",
 			"title": title,
-			"type": ensure("Prayer Request Type", {"type": "_Test Home"}),
+			"type": ensure("Cit Prayer Request Type", {"type": "_Test Home"}),
 			"church": church,
 			"visibility": visibility,
 			"approved_for_list": 1,
@@ -212,7 +208,7 @@ def make_prayer_request(title, church, visibility="Whole Church"):
 def make_group(title, member, show_in_portal=1):
 	group = frappe.get_doc(
 		{
-			"doctype": "Group",
+			"doctype": "Cit Group",
 			"group_name": title,
 			"show_in_portal": show_in_portal,
 			"members": [{"person": member}],

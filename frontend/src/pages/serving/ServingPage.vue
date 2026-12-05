@@ -39,7 +39,7 @@
 								</p>
 								<Facts
 									:facts="[
-										row.function_name,
+										row.event_name,
 										row.date_label,
 										row.start_time
 											? formatTime(row.start_time)
@@ -94,7 +94,7 @@
 									:title="row.position"
 									:time="row.start_time"
 									:facts="[
-										row.function_name,
+										row.event_name,
 										row.replaced_by
 											? __('Your place went to {0}.', [
 													row.replaced_by,
@@ -284,7 +284,7 @@ const dateline = computed(() => {
 	if (waiting)
 		return __("{0} at {1} is waiting for your answer.", [
 			waiting.position,
-			waiting.function_name,
+			waiting.event_name,
 		]);
 	const next = assignments.find((row) => row.status === "Accepted");
 	if (next) return __("Next, {0} on {1}.", [next.position, next.date_label]);
@@ -306,7 +306,7 @@ function changed() {
 }
 
 const remove = useFrappeAction<void, { block: string }>(
-	"churchit.church_ministries.member_ministry_team.remove_own_block",
+	"churchit.cit_ministries.member_ministry_team.remove_own_block",
 );
 
 async function removeBlock(name: string) {

@@ -44,7 +44,7 @@ On the **Slides** tab, add a row for each slide that you want to show while you 
 
 - **A Scripture slide**: leave **Slide Type** empty and type the passage in **Scripture**, such as Psalm 23. Choose a translation, or leave it blank for your church's default.
 
-- **A record slide**: choose a Slide Type (Belief, Function, Ministry, Missionary, Person, Sermon Series or Song) and the record. Then choose which fields of the record the slide shows. Tick **Title** on the field to use as the slide title, and **Show Label** to print the field's name. Drag the fields to change their order.
+- **A record slide**: choose a Slide Type (Belief, Event, Ministry, Missionary, Person, Sermon Series or Song) and the record. Then choose which fields of the record the slide shows. Tick **Title** on the field to use as the slide title, and **Show Label** to print the field's name. Drag the fields to change their order.
 
 With no fields chosen, the slide shows the name of the record. A Song with no fields chosen shows each part of the song, then a slide with its copyright and CCLI numbers.
 

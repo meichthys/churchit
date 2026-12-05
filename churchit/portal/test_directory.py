@@ -6,8 +6,8 @@ what each one shares."""
 
 import frappe
 
-from churchit.church_people.derived import BIRTH
-from churchit.church_people.directory import get_vcard
+from churchit.cit_people.derived import BIRTH
+from churchit.cit_people.directory import get_vcard
 from churchit.portal.directory import get_directory
 from churchit.tests.helpers import (
 	RollbackEachTest,
@@ -41,7 +41,7 @@ class TestPortalDirectory(RollbackEachTest):
 	def setUpClass(cls):
 		super().setUpClass()
 		_root, church, other_church = make_two_churches()
-		frappe.db.set_single_value("People Settings", "member_directory", 1)
+		frappe.db.set_single_value("Cit People Settings", "member_directory", 1)
 		cls.member = ensure_user("_test_portal_dir_member@example.com", "Member")
 		make_person("_Test Dir", "Member", church=church, user=cls.member, share_email=0)
 		make_person("_Test Dir", "Neighbour", church=church, share_email=0)
@@ -88,14 +88,14 @@ class TestPortalDirectory(RollbackEachTest):
 			get_directory()
 
 	def test_the_directory_is_not_found_until_it_is_on(self):
-		frappe.db.set_single_value("People Settings", "member_directory", 0)
+		frappe.db.set_single_value("Cit People Settings", "member_directory", 0)
 		frappe.set_user(self.member)
 
 		with self.assertRaises(frappe.DoesNotExistError):
 			get_directory()
 
 	def test_a_page_switched_off_is_refused(self):
-		features = frappe.get_single("Church Features")
+		features = frappe.get_single("Cit Features")
 		features.get("website_pages", {"route": "directory"})[0].enabled = 0
 		features.save()
 		frappe.set_user(self.member)
@@ -111,14 +111,14 @@ class TestDirectoryEntries(RollbackEachTest):
 	@classmethod
 	def setUpClass(cls):
 		super().setUpClass()
-		ensure("Life Event Type", {"type": BIRTH})
+		ensure("Cit Life Event Type", {"type": BIRTH})
 		_root, church, other_church = make_two_churches()
-		frappe.db.set_single_value("People Settings", "member_directory", 1)
+		frappe.db.set_single_value("Cit People Settings", "member_directory", 1)
 		cls.church = church
 		cls.user = ensure_user("_test_directory_member@example.com", "Member")
 		make_sharer("_Test Directory", "Member", church=church, user=cls.user)
 
-		family = frappe.get_doc({"doctype": "Family", "family_name": "_Test Johnson - Robert"})
+		family = frappe.get_doc({"doctype": "Cit Family", "family_name": "_Test Johnson - Robert"})
 		family.insert(ignore_permissions=True)
 		mary = make_sharer(
 			"Mary",
@@ -160,11 +160,11 @@ class TestDirectoryEntries(RollbackEachTest):
 			life_events=born("1900-07-04", year_unknown=1),
 			share_birthday=1,
 		)
-		make_sharer("_Test Hidden", "Person", church=church, hide_from_directory=1, share_email=1)
-		late = make_sharer("_Test Late", "Person", church=church, share_email=1)
-		frappe.db.set_value("Person", late.name, "is_deceased", 1)
-		make_sharer("_Test Stranger", "Person", church=other_church, share_email=1)
-		make_sharer("_Test Guest", "Person", church=church, membership="Visitor", share_email=1)
+		make_sharer("_Test Hidden", "Cit Person", church=church, hide_from_directory=1, share_email=1)
+		late = make_sharer("_Test Late", "Cit Person", church=church, share_email=1)
+		frappe.db.set_value("Cit Person", late.name, "is_deceased", 1)
+		make_sharer("_Test Stranger", "Cit Person", church=other_church, share_email=1)
+		make_sharer("_Test Guest", "Cit Person", church=church, membership="Visitor", share_email=1)
 		make_sharer("_Test Moved", "Away", church=church, membership_status="Inactive", share_email=1)
 
 	def setUp(self):
@@ -212,12 +212,12 @@ class TestDirectoryEntries(RollbackEachTest):
 	def test_a_private_photo_gives_way_to_one_every_member_may_see(self):
 		self.assertEqual(self.entries()[JOHNSONS]["photo"], "/files/_test_directory_mary.png")
 
-		frappe.db.set_value("Person", self.mary, "photo", "/private/files/_test_directory_mary.png")
+		frappe.db.set_value("Cit Person", self.mary, "photo", "/private/files/_test_directory_mary.png")
 		self.assertIsNone(self.entries()[JOHNSONS]["photo"])
 
 	def test_a_visitor_a_contact_or_someone_inactive_sees_no_one(self):
 		"""Every Website User gets a Visitor Person on first sign-in, so signing up alone must not open the directory."""
-		ensure("Membership Type", {"type": "Contact"})
+		ensure("Cit Membership Type", {"type": "Contact"})
 		for key, values in (
 			("visitor", {"membership": "Visitor"}),
 			("contact", {"membership": "Contact"}),

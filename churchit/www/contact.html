@@ -1,6 +1,6 @@
 {#- Shadows frappe's contact page: the address column lists the church's own
     name and Address (filled in by contact.py), the form sends the message to
-    that church (church_website/contact.py), and the FontAwesome icons the
+    that church (cit_website/contact.py), and the FontAwesome icons the
     website bundle no longer ships are gone. -#}
 {% extends "templates/web.html" %}
 
@@ -102,7 +102,7 @@ frappe.ready(function () {
 		var button = $(this).prop("disabled", true);
 		frappe.call({
 			type: "POST",
-			method: "churchit.church_website.contact.send_message",
+			method: "churchit.cit_website.contact.send_message",
 			// the page's ?church= picks the church that gets the message
 			args: churchit.with_church({
 				subject: $('[name="subject"]').val(),

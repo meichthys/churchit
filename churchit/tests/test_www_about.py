@@ -25,8 +25,8 @@ def serve_about():
 def clear_church_story():
 	"""Blank the Church's own About, which the page now prefers over the Single."""
 	church = ensure_root_church()
-	frappe.db.set_value("Church", church, {"about": None, "mission_statement": None})
-	frappe.clear_document_cache("Church", church)
+	frappe.db.set_value("Cit Church", church, {"about": None, "mission_statement": None})
+	frappe.clear_document_cache("Cit Church", church)
 
 
 class TestAboutPage(FrappeTestCase):
@@ -64,7 +64,7 @@ class TestAboutFollowsTheChurch(FrappeTestCase):
 		cls.root = ensure_root_church()
 		set_multi_church(True)
 		cls.branch = make_branch("_Test About Branch", "TAB", publish=1)
-		frappe.db.set_value("Church", cls.root, "publish", 1)
+		frappe.db.set_value("Cit Church", cls.root, "publish", 1)
 		cls.addClassCleanup(frappe.clear_cache)
 
 	def setUp(self):
@@ -75,9 +75,9 @@ class TestAboutFollowsTheChurch(FrappeTestCase):
 		frappe.local.form_dict = frappe._dict()
 
 	def serve_for(self, church):
-		frappe.db.set_value("Church", church, "about", "<p>The branch story.</p>")
-		frappe.db.set_value("Church", church, "mission_statement", "To serve this town.")
-		frappe.clear_document_cache("Church", church)
+		frappe.db.set_value("Cit Church", church, "about", "<p>The branch story.</p>")
+		frappe.db.set_value("Cit Church", church, "mission_statement", "To serve this town.")
+		frappe.clear_document_cache("Cit Church", church)
 		set_request(method="GET", path="about", query_string=f"church={church}")
 		frappe.local.form_dict = frappe._dict(church=church)
 		return get_response("about").get_data(as_text=True)
@@ -89,9 +89,9 @@ class TestAboutFollowsTheChurch(FrappeTestCase):
 		self.assertNotIn("The main church story.", html)
 
 	def test_a_church_with_nothing_written_falls_back_to_the_shared_introduction(self):
-		frappe.db.set_value("Church", self.branch, "about", None)
-		frappe.db.set_value("Church", self.branch, "mission_statement", None)
-		frappe.clear_document_cache("Church", self.branch)
+		frappe.db.set_value("Cit Church", self.branch, "about", None)
+		frappe.db.set_value("Cit Church", self.branch, "mission_statement", None)
+		frappe.clear_document_cache("Cit Church", self.branch)
 		set_request(method="GET", path="about", query_string=f"church={self.branch}")
 		frappe.local.form_dict = frappe._dict(church=self.branch)
 

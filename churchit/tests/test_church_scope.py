@@ -3,13 +3,13 @@
 
 import frappe
 
-from churchit.church_foundations.church_access import set_user_church
 from churchit.church_scope import (
 	get_church_columns,
 	refuse_another_churches_parent,
 	root_church,
 	session_person,
 )
+from churchit.cit_foundations.church_access import set_user_church
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
@@ -34,18 +34,18 @@ class TestRefuseAnotherChurchesParent(RollbackEachTest):
 		set_user_church(cls.manager_b, cls.church_b)
 		cls.person_a = make_person("_Test Guard", "Person A", church=cls.church_a)
 		cls.person_b = make_person("_Test Guard", "Person B", church=cls.church_b)
-		cls.category = ensure("Note Category", {"category_name": "_Test Parent Guard Notes"})
+		cls.category = ensure("Cit Note Category", {"category_name": "_Test Parent Guard Notes"})
 		cls.addClassCleanup(frappe.clear_cache)
 
 	def note(self, person):
 		return frappe.get_doc(
-			{"doctype": "Person Note", "person": person, "category": self.category, "note": "_Test"}
+			{"doctype": "Cit Person Note", "person": person, "category": self.category, "note": "_Test"}
 		)
 
 	def saved_note(self, person):
 		"""A stored note as `save` sees it, with the stored version loaded."""
 		name = self.note(person).insert(ignore_permissions=True).name
-		doc = frappe.get_doc("Person Note", name)
+		doc = frappe.get_doc("Cit Person Note", name)
 		doc.load_doc_before_save()
 		return doc
 
@@ -100,7 +100,7 @@ class TestCachedReads(RollbackEachTest):
 		frappe.set_user(user)
 		self.assertEqual(session_person(), person.name)
 
-		frappe.db.set_value("Person", person.name, "user", None)
+		frappe.db.set_value("Cit Person", person.name, "user", None)
 		self.assertIsNone(session_person())
 
 	def test_the_root_church_is_read_once_until_a_church_changes(self):
@@ -109,7 +109,7 @@ class TestCachedReads(RollbackEachTest):
 		with self.assertQueryCount(0):
 			self.assertEqual(root_church(), root)
 
-		frappe.db.set_value("Church", root, "parent_church", "_Test Not A Church")
+		frappe.db.set_value("Cit Church", root, "parent_church", "_Test Not A Church")
 		self.assertNotEqual(root_church(), root)
 
 
@@ -135,7 +135,7 @@ class TestChurchColumn(RollbackEachTest):
 	def test_a_user_who_includes_the_branches_gets_the_column(self):
 		user = ensure_user("_test_church_column_all@example.com", "ColumnAll", ["Church Manager"])
 		set_user_church(user, self.root)
-		permission = frappe.get_doc("User Permission", {"user": user, "allow": "Church"})
+		permission = frappe.get_doc("User Permission", {"user": user, "allow": "Cit Church"})
 		permission.hide_descendants = 0
 		permission.save(ignore_permissions=True)
 		frappe.clear_cache(user=user)

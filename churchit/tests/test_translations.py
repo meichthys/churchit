@@ -18,7 +18,7 @@ from collections import Counter
 from babel.messages.pofile import read_po
 from frappe.tests.utils import FrappeTestCase
 
-from churchit.translations import extract_print_format, extract_vue
+from churchit.gettext_extractors import extract_print_format, extract_vue
 
 LOCALE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "locale"))
 KEPT = {

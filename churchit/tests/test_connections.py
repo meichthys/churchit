@@ -17,7 +17,7 @@ class TestConnectionCounts(FrappeTestCase):
 		cls.addClassCleanup(frappe.clear_cache)
 		cls.person = make_person("_Test Connections", "Counseled", church=cls.branch_b).name
 		frappe.get_doc(
-			{"doctype": "Counseling Case", "person": cls.person, "start_date": frappe.utils.today()}
+			{"doctype": "Cit Counseling Case", "person": cls.person, "start_date": frappe.utils.today()}
 		).insert(ignore_permissions=True)
 		cls.pastor_a = cls.make_user("pastor_a", cls.branch_a, ("Church Staff", "Church Pastoral Care"))
 		cls.pastor_b = cls.make_user("pastor_b", cls.branch_b, ("Church Staff", "Church Pastoral Care"))
@@ -36,15 +36,17 @@ class TestConnectionCounts(FrappeTestCase):
 
 	def counts_for(self, user):
 		frappe.set_user(user)
-		found = get_open_count("Person", self.person, ["Counseling Case"])["count"]["external_links_found"]
+		found = get_open_count("Cit Person", self.person, ["Cit Counseling Case"])["count"][
+			"external_links_found"
+		]
 		return {row["doctype"]: row["count"] for row in found}
 
 	def test_the_church_that_holds_the_records_counts_them(self):
-		self.assertEqual(self.counts_for(self.pastor_b), {"Counseling Case": 1})
+		self.assertEqual(self.counts_for(self.pastor_b), {"Cit Counseling Case": 1})
 
 	def test_another_churchs_records_are_not_counted(self):
 		"""Every church reads the shared directory, but a counseling case stays with the person's church."""
-		self.assertEqual(self.counts_for(self.pastor_a), {"Counseling Case": 0})
+		self.assertEqual(self.counts_for(self.pastor_a), {"Cit Counseling Case": 0})
 
 	def test_a_doctype_the_reader_cannot_read_is_not_counted(self):
 		"""Asked for by name, Frappe counted a person's counseling cases for anyone who could open the person."""

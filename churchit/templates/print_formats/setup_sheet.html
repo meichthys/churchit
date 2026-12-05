@@ -1,7 +1,7 @@
 {#- Setup Sheet for a Room Booking: what the people who set up the room need to know. Text is typed
     by requesters and staff, so it is escaped. -#}
-{%- set room_name = frappe.db.get_value("Room", doc.room, "room_name") if doc.room else "" -%}
-{%- set setup = frappe.db.get_value("Room Setup", {"parenttype": "Room", "parent": doc.room, "setup_name": doc.setup}, ["capacity", "description"], as_dict=True) if doc.room and doc.setup else None -%}
+{%- set room_name = frappe.db.get_value("Cit Room", doc.room, "room_name") if doc.room else "" -%}
+{%- set setup = frappe.db.get_value("Cit Room Setup", {"parenttype": "Cit Room", "parent": doc.room, "setup_name": doc.setup}, ["capacity", "description"], as_dict=True) if doc.room and doc.setup else None -%}
 <style>
   .setup-sheet { font-family: Arial, sans-serif; font-size: 11pt; color: #222; }
   .setup-sheet h1 { margin: 0 0 6px 0; font-size: 18pt; }
@@ -22,7 +22,7 @@
     <tr><th>{{ _("Purpose") }}</th><td>{{ doc.purpose|e }}</td></tr>
     {%- endif %}
     {%- if doc.requester %}
-    <tr><th>{{ _("Requester") }}</th><td>{{ (frappe.db.get_value("Person", doc.requester, "full_name") or "")|e }}</td></tr>
+    <tr><th>{{ _("Requester") }}</th><td>{{ (frappe.db.get_value("Cit Person", doc.requester, "full_name") or "")|e }}</td></tr>
     {%- endif %}
   </table>
 
@@ -48,7 +48,7 @@
   <h2>{{ _("Equipment") }}</h2>
   <table>
     {%- for row in doc.assets %}
-    <tr><td>{{ frappe.db.get_value("Church Asset", row.asset, "title")|e }}</td></tr>
+    <tr><td>{{ frappe.db.get_value("Cit Asset", row.asset, "title")|e }}</td></tr>
     {%- endfor %}
   </table>
   {%- endif %}

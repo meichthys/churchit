@@ -178,7 +178,7 @@ frappe.provide("churchit.ai");
 	// Care and Church Managers. describe(suggestion) returns {rows: [[label, text]], uses: [[label,
 	// action]], note}. Each value shows as text in a form section; a Use button fills the form unsaved.
 	churchit.ai.show_suggestion = function (frm, describe) {
-		const doctype = "Church AI Suggestion";
+		const doctype = "Cit AI Suggestion";
 		if (
 			frm.is_new() ||
 			!frappe.boot.churchit?.ai?.on ||

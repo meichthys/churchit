@@ -70,7 +70,7 @@ class Driver:
 		self.page.locator(selector).first.wait_for(state="visible")
 
 	def wait_url(self, pattern):
-		"""Wait for a glob such as `**/desk/person/PRSN-*`; a form's URL changes once it saves."""
+		"""Wait for a glob such as `**/desk/cit-person/PRSN-*`; a form's URL changes once it saves."""
 		self.page.wait_for_url(pattern)
 		print(f"at {self.page.url}")
 

@@ -304,7 +304,7 @@ const group = useRead<GroupDetail, { group: string }>("groups.get_group", {
 	refetch: true,
 });
 const leave = useFrappeAction<unknown, Record<string, unknown>>(
-	"churchit.church_people.group_api.leave_group",
+	"churchit.cit_people.group_api.leave_group",
 );
 const { mark, isFresh } = useFreshInk();
 

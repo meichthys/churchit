@@ -21,11 +21,11 @@ Open the form, click **...** at the top right and choose **Take the Tour**. The 
 
 **Where are Frappe's own tools?**
 
-Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The **Settings** sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). To hide a module that your church does not use, untick it in **Church Features**.
+Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The **Settings** sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). To hide a module that your church does not use, untick it in **Churchit Features**.
 
 **What is in the sample data, and how do I remove it?**
 
-The [Sample Data](../foundations/sample-data.md) page fills the app with a made-up church, so you can try each part before you enter your own records: people and families (with a child, his grandmother and a person who may not collect him), groups, follow-up cards, giving with a pledge campaign, a function with paid sign-ups and a discount code, songs, a room with an approver, a projector on loan, sermons with a fill-in-the-blanks handout, a bulletin and a members-only page.
+The [Sample Data](../foundations/sample-data.md) page fills the app with a made-up church, so you can try each part before you enter your own records: people and families (with a child, his grandmother and a person who may not collect him), groups, follow-up cards, giving with a pledge campaign, an event with paid sign-ups and a discount code, songs, a room with an approver, a projector on loan, sermons with a fill-in-the-blanks handout, a bulletin and a members-only page.
 
 Each sample login, such as mary.johnson@example.com, has its email address as its password.
 

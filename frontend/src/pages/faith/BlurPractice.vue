@@ -116,7 +116,7 @@ const completeSession = useFrappeAction<
 		correct_word_indices: number[];
 	}
 >(
-	"churchit.church_study.doctype.bible_memory_item.bible_memory_item.complete_session",
+	"churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.complete_session",
 );
 
 const hiddenCount = computed(

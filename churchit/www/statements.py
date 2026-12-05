@@ -16,7 +16,9 @@ def get_context(context):
 	if not requested:
 		raise frappe.PageDoesNotExistError
 
-	person = frappe.db.get_value("Person", {"user": frappe.session.user}, ["name", "family"], as_dict=True)
+	person = frappe.db.get_value(
+		"Cit Person", {"user": frappe.session.user}, ["name", "family"], as_dict=True
+	)
 	if not person:
 		raise frappe.PermissionError
 
@@ -28,7 +30,7 @@ def get_context(context):
 
 def open_own_statement(name, person):
 	"""Load one statement, but only if it belongs to this person or household."""
-	statement = frappe.get_doc("Giving Statement", name)
+	statement = frappe.get_doc("Cit Giving Statement", name)
 	if statement.person != person.name and not (person.family and statement.family == person.family):
 		raise frappe.PermissionError
 	return statement

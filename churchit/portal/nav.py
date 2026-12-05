@@ -10,8 +10,8 @@ The admin owns the menu rows (Desk > Portal Settings). A row for a page the app 
 from frappe import _, _lt
 from frappe.website.utils import get_portal_sidebar_items
 
-from churchit.church_website.pages import get_hidden_pages, is_link_off, is_page_off
-from churchit.church_website.portal_home import get_portal_home_sections
+from churchit.cit_website.pages import get_hidden_pages, is_link_off, is_page_off
+from churchit.cit_website.portal_home import get_portal_home_sections
 
 # The website pages outside the portal menu that the app links to.
 SITE_LINKS = (
@@ -29,7 +29,7 @@ APP_PAGES = frozenset(
 		"personal-details",
 		"preferences",
 		"directory",
-		"function-sign-up",
+		"event-sign-up",
 		"attendance",
 		"ministry-team",
 		"room-request",

@@ -81,7 +81,7 @@ import { __ } from "@/translate";
 import { baseLetter, tokenize } from "./tokenize";
 
 const MODULE =
-	"churchit.church_study.doctype.bible_memory_item.bible_memory_item";
+	"churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item";
 
 const props = defineProps<{
 	name: string;

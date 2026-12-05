@@ -11,13 +11,10 @@ import frappe
 
 from churchit.ai import contact_card_reading
 from churchit.ai.contact_card_reading import check_card, get_card_lines, read_card
-from churchit.ai.flow_switch import get_recommended_knowledge_doctypes
 from churchit.ai.opt_outs import CHURCH_FIELD
-from churchit.ai.switch import SETTINGS
 from churchit.ai.test_runner import FlowRunnerTestCase, flow_session, set_ai
-from churchit.church_foundations.church_access import set_user_church
-from churchit.church_people.contact_cards import VERIFICATION, get_details
-from churchit.patches.v1_0 import block_contact_verifications_from_knowledge
+from churchit.cit_foundations.church_access import set_user_church
+from churchit.cit_people.contact_cards import VERIFICATION, get_details
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_person, make_two_churches, pop_logs
 
 EDITOR_A = "_test_reading_editor_a@example.com"
@@ -123,7 +120,7 @@ class TestContactCardReading(ReadingCase):
 
 	def test_the_prompt_holds_only_the_printed_lines_and_never_the_emergency_contact(self):
 		self.person.db_set("emergency_contact_name", "_Test Reading Contact")
-		lines = get_card_lines(get_details(self.verification, frappe.get_doc("Person", self.person.name)))
+		lines = get_card_lines(get_details(self.verification, frappe.get_doc("Cit Person", self.person.name)))
 		self.assertEqual([line["item"] for line in lines], ["emails", "phones", "phones", "phones"])
 		self.assertNotIn("_Test Reading Contact", str(lines))
 
@@ -151,24 +148,9 @@ class TestContactCardReading(ReadingCase):
 	def test_another_churchs_card_and_a_church_that_keeps_away_are_refused(self):
 		with self.assertRaises(frappe.PermissionError):
 			self.read(EDITOR_B)
-		frappe.db.set_value("Church", self.church_a, CHURCH_FIELD, 1)
+		frappe.db.set_value("Cit Church", self.church_a, CHURCH_FIELD, 1)
 		with self.assertRaises(frappe.PermissionError):
 			self.read()
-
-	def test_the_knowledge_patch_blocks_the_verification_and_keeps_an_emptied_list(self):
-		self.addCleanup(frappe.clear_document_cache, SETTINGS, SETTINGS)
-		self.assertIn(VERIFICATION, get_recommended_knowledge_doctypes())
-		settings = frappe.get_single(SETTINGS)
-		settings.set("blocked_knowledge_doctypes", [{"document_type": "Connection Card"}])
-		settings.save()
-		block_contact_verifications_from_knowledge.execute()
-		self.assertEqual(frappe.get_single(SETTINGS).blocked_doctypes, {"Connection Card", VERIFICATION})
-
-		settings = frappe.get_single(SETTINGS)
-		settings.set("blocked_knowledge_doctypes", [])
-		settings.save()
-		block_contact_verifications_from_knowledge.execute()
-		self.assertEqual(frappe.get_single(SETTINGS).blocked_doctypes, set())
 
 
 class TestReadCardRun(ReadingCase, FlowRunnerTestCase):
@@ -190,7 +172,7 @@ class TestReadCardRun(ReadingCase, FlowRunnerTestCase):
 			new_session.return_value.chat.call_args.kwargs,
 			{
 				"attachments": [self.photo.name],
-				"reference_doctype": "Person",
+				"reference_doctype": "Cit Person",
 				"reference_name": self.person.name,
 				"on_complete": "churchit.ai.runner.complete",
 			},

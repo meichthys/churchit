@@ -1,0 +1,298 @@
+# This source code is freely given for the sake of the gospel (Matthew 10:8)
+# and is licensed under MIT No Attribution (MIT-0).
+
+"""What a group's leader works with: its meetings, the attendance they record, and the reminder to record it.
+
+The member app's leader page reads these through churchit.portal.groups (tested in portal/test_groups.py).
+"""
+
+from unittest import mock
+
+import frappe
+from frappe.handler import execute_cmd
+from frappe.utils import add_days, getdate
+
+from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
+	EMAIL,
+	GIVEN,
+	WITHDRAWN,
+	record,
+)
+from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
+	GROUP_MESSAGES,
+	create_communication_purposes,
+)
+from churchit.cit_people.group_meetings import (
+	get_group_meetings,
+	record_group_attendance,
+	send_attendance_reminders,
+)
+from churchit.patches.after_install import create_unsynced_records
+from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, make_event, make_person
+
+LEADER_ROLE = "_Test Page Leader"
+MEMBER_ROLE = "_Test Page Member"
+
+
+class GroupLeaderTestCase(RollbackEachTest):
+	"""A group with a leader, two living members and one who died, and a second group with its own leader."""
+
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		create_communication_purposes()
+		create_unsynced_records()
+		ensure("Cit Group Role", {"role": LEADER_ROLE}, {"role": LEADER_ROLE, "is_leader": 1})
+		ensure("Cit Group Role", {"role": MEMBER_ROLE}, {"role": MEMBER_ROLE, "is_leader": 0})
+		cls.leader_user = ensure_user("_test_page_leader@example.com", "_Test Page Leader")
+		cls.leader = make_person(
+			"Lee",
+			"_Test Page",
+			user=cls.leader_user,
+			emails=[{"email_address": "_test_page_leader@example.com"}],
+		)
+		cls.sharer = make_person(
+			"Sam",
+			"_Test Page",
+			share_email=1,
+			share_phone=1,
+			emails=[{"email_address": "_test_page_sharer@example.com"}],
+			phones=[{"phone_number": "555 010 0151"}],
+		)
+		cls.private = make_person(
+			"Pat",
+			"_Test Page",
+			share_email=0,
+			share_phone=0,
+			emails=[{"email_address": "_test_page_private@example.com"}],
+			phones=[{"phone_number": "555 010 0152"}],
+		)
+		cls.departed = make_person("Dan", "_Test Page")
+		frappe.db.set_value("Cit Person", cls.departed.name, "is_deceased", 1)
+		cls.outsider = make_person("Oz", "_Test Page")
+		cls.group = cls.make_group(
+			"_Test Page Group",
+			[
+				(cls.leader, LEADER_ROLE),
+				(cls.sharer, MEMBER_ROLE),
+				(cls.private, MEMBER_ROLE),
+				(cls.departed, MEMBER_ROLE),
+			],
+		)
+
+		cls.other_leader_user = ensure_user("_test_page_other_leader@example.com", "_Test Page Other")
+		cls.other_leader = make_person(
+			"Ola",
+			"_Test Page",
+			user=cls.other_leader_user,
+			emails=[{"email_address": "_test_page_other_leader@example.com"}],
+		)
+		cls.other_group = cls.make_group("_Test Page Other Group", [(cls.other_leader, LEADER_ROLE)])
+		record([cls.leader.name, cls.other_leader.name, cls.sharer.name], EMAIL, GIVEN, GROUP_MESSAGES)
+
+	@classmethod
+	def make_group(cls, name, members):
+		group = frappe.get_doc({"doctype": "Cit Group", "group_name": name})
+		for person, role in members:
+			group.append("members", {"person": person.name, "group_role": role})
+		return group.insert(ignore_permissions=True)
+
+	def setUp(self):
+		super().setUp()
+		frappe.local.form_dict = frappe._dict()
+		self.addCleanup(setattr, frappe.local, "form_dict", frappe._dict())
+
+	def meeting(self, days_from_today=-1, group=None, **values):
+		return make_event(
+			"_Test Page Meeting",
+			group=(group or self.group).name,
+			start_date=add_days(getdate(), days_from_today),
+			**values,
+		)
+
+
+class TestLeaderMeetings(GroupLeaderTestCase):
+	def test_the_meetings_are_those_of_the_last_eight_weeks(self):
+		recent = self.meeting(-1)
+		old = self.meeting(-60)
+		upcoming = self.meeting(3)
+		frappe.set_user(self.leader_user)
+
+		listed = [meeting.name for meeting in get_group_meetings(self.group.name)]
+
+		self.assertIn(recent.name, listed)
+		self.assertNotIn(old.name, listed)
+		self.assertNotIn(upcoming.name, listed)
+
+	def test_get_group_meetings_refuses_a_leader_of_another_group(self):
+		frappe.set_user(self.other_leader_user)
+		with self.assertRaises(frappe.PermissionError):
+			get_group_meetings(self.group.name)
+
+
+class TestRecordGroupAttendance(GroupLeaderTestCase):
+	def record(self, meeting, user=None, **kwargs):
+		frappe.set_user(user or self.leader_user)
+		try:
+			record_group_attendance(meeting.name, **kwargs)
+		finally:
+			frappe.set_user("Administrator")
+		return frappe.get_doc("Cit Event", meeting.name)
+
+	def statuses(self, meeting):
+		return {row.person: row.attendance_type for row in meeting.attendance}
+
+	def comments(self, meeting):
+		return frappe.get_all(
+			"Comment",
+			filters={"reference_doctype": "Cit Event", "reference_name": meeting.name},
+			pluck="content",
+		)
+
+	def test_present_and_absent_write_confirmed_and_absent_rows_that_count(self):
+		meeting = self.record(self.meeting(), present=[self.sharer.name], absent=[self.private.name])
+
+		self.assertEqual(self.statuses(meeting), {self.sharer.name: "Confirmed", self.private.name: "Absent"})
+		self.assertEqual(meeting.attendance_total, 1)
+		self.assertTrue(meeting.attendance_recorded_on)
+		self.assertFalse(meeting.did_not_meet)
+
+	def test_one_save_adds_one_comment_that_names_the_leader(self):
+		meeting = self.record(self.meeting(), present=[self.sharer.name, self.private.name])
+
+		[comment] = self.comments(meeting)
+		self.assertIn("Lee _Test Page", comment)
+
+	def test_a_check_in_stays_a_check_in(self):
+		meeting = self.meeting(attendance=[{"person": self.sharer.name, "attendance_type": "Checked-In"}])
+
+		meeting = self.record(meeting, present=[self.sharer.name])
+
+		self.assertEqual(self.statuses(meeting), {self.sharer.name: "Checked-In"})
+
+	def test_a_leader_of_another_group_is_refused(self):
+		meeting = self.meeting()
+
+		with self.assertRaises(frappe.PermissionError):
+			self.record(meeting, user=self.other_leader_user, present=[self.sharer.name])
+		self.assertEqual(self.statuses(frappe.get_doc("Cit Event", meeting.name)), {})
+
+	def test_a_meeting_of_no_group_is_refused(self):
+		meeting = make_event("_Test Page Not A Meeting", start_date=add_days(getdate(), -1))
+
+		with self.assertRaises(frappe.PermissionError):
+			self.record(meeting, present=[self.sharer.name])
+
+	def test_a_person_outside_the_group_is_refused(self):
+		meeting = self.meeting()
+
+		with self.assertRaises(frappe.ValidationError):
+			self.record(meeting, present=[self.outsider.name])
+		self.assertEqual(self.statuses(frappe.get_doc("Cit Event", meeting.name)), {})
+
+	def test_a_person_already_on_the_attendance_can_be_marked(self):
+		meeting = self.meeting(attendance=[{"person": self.outsider.name, "attendance_type": "Signed-Up"}])
+
+		meeting = self.record(meeting, present=[self.outsider.name])
+
+		self.assertEqual(self.statuses(meeting), {self.outsider.name: "Confirmed"})
+
+	def test_the_groups_schedule_takes_no_attendance(self):
+		"""Each occurrence copies its template's attendance, so the template keeps none."""
+		template = self.meeting(auto_repeat=1, repeat_frequency="Weekly")
+
+		with self.assertRaises(frappe.ValidationError):
+			self.record(template, present=[self.sharer.name])
+
+	def test_did_not_meet_writes_no_rows(self):
+		meeting = self.record(self.meeting(), present=[self.sharer.name], did_not_meet="1")
+
+		self.assertEqual(self.statuses(meeting), {})
+		self.assertEqual(meeting.did_not_meet, 1)
+		self.assertTrue(meeting.attendance_recorded_on)
+		self.assertEqual(len(self.comments(meeting)), 1)
+
+	def test_a_get_is_refused(self):
+		"""A GET carries no CSRF token, so another site could record attendance in a leader's browser."""
+		meeting = self.meeting()
+		frappe.set_user(self.leader_user)
+		frappe.local.request = frappe._dict(method="GET")
+		self.addCleanup(delattr, frappe.local, "request")
+		frappe.local.form_dict = frappe._dict(event=meeting.name, present=frappe.as_json([self.sharer.name]))
+
+		with self.assertRaises(frappe.PermissionError):
+			execute_cmd("churchit.cit_people.group_meetings.record_group_attendance")
+		self.assertEqual(self.statuses(frappe.get_doc("Cit Event", meeting.name)), {})
+
+
+class TestAttendanceReminders(GroupLeaderTestCase):
+	def setUp(self):
+		super().setUp()
+		self.sendmail = mock.patch("frappe.sendmail").start()
+		mock.patch("churchit.cit_people.group_meetings.can_send_email", return_value=True).start()
+		self.addCleanup(mock.patch.stopall)
+
+	def reminders(self, meeting):
+		"""The leaders reminded about *meeting*."""
+		names = frappe.get_all(
+			"Communication Link",
+			filters={"link_doctype": "Cit Event", "link_name": meeting.name, "parenttype": "Communication"},
+			pluck="parent",
+		)
+		return frappe.get_all(
+			"Communication",
+			filters={"name": ("in", names), "send_key": "attendance-reminder"},
+			pluck="reference_name",
+		)
+
+	def test_a_meeting_yesterday_reminds_each_leader_once(self):
+		meeting = self.meeting()
+
+		send_attendance_reminders()
+		send_attendance_reminders()
+
+		self.assertEqual(self.reminders(meeting), [self.leader.name])
+		[email] = [
+			call.kwargs
+			for call in self.sendmail.call_args_list
+			if call.kwargs["reference_name"] == meeting.name
+		]
+		self.assertEqual(email["recipients"], ["_test_page_leader@example.com"])
+		self.assertIn(f"/group-leader?group={self.group.name}", email["message"])
+
+	def test_a_meeting_of_a_group_with_no_leader_does_not_stop_the_other_reminders(self):
+		leaderless = self.make_group("_Test Page Leaderless Group", [(self.sharer, MEMBER_ROLE)])
+		skipped = self.meeting(group=leaderless)
+		meeting = self.meeting()
+
+		send_attendance_reminders()
+
+		self.assertEqual(self.reminders(skipped), [])
+		self.assertEqual(self.reminders(meeting), [self.leader.name])
+
+	def test_a_recorded_a_cancelled_or_an_older_meeting_reminds_no_one(self):
+		recorded = self.meeting()
+		frappe.db.set_value("Cit Event", recorded.name, "attendance_recorded_on", frappe.utils.now_datetime())
+		cancelled = self.meeting(did_not_meet=1)
+		older = self.meeting(-2)
+
+		send_attendance_reminders()
+
+		for meeting in (recorded, cancelled, older):
+			self.assertEqual(self.reminders(meeting), [], meeting.name)
+
+	def test_nothing_is_sent_while_the_site_has_no_outgoing_email_account(self):
+		meeting = self.meeting()
+
+		with mock.patch("churchit.cit_people.group_meetings.can_send_email", return_value=False):
+			send_attendance_reminders()
+
+		self.assertEqual(self.reminders(meeting), [])
+
+	def test_a_leader_who_withdrew_group_messages_gets_no_reminder(self):
+		record([self.leader.name], EMAIL, WITHDRAWN, GROUP_MESSAGES)
+		meeting = self.meeting()
+
+		send_attendance_reminders()
+
+		self.assertEqual(self.reminders(meeting), [])

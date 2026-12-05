@@ -13,8 +13,8 @@ export interface Assignment {
 	name: string;
 	status: string;
 	decline_reason: string | null;
-	function: string;
-	function_name: string;
+	event: string;
+	event_name: string;
 	position: string;
 	start_date: string;
 	end_date: string | null;

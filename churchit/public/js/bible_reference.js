@@ -129,7 +129,7 @@
 		const record = (control.frm && control.frm.doc) || {};
 		const row = control.doc || record;
 		const church =
-			record.doctype === "Church"
+			record.doctype === "Cit Church"
 				? !record.__islocal && record.name
 				: record.church;
 		return { church: church || null, translation: row.translation || null };

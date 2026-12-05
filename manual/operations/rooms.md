@@ -23,7 +23,7 @@ The fellowship hall holds 120 people. It can be set up as Banquet (tables for 64
 
 A new room is **Bookable**. Untick Bookable for a room that people may not book, such as the church office. Bookings of a room that is not bookable are refused.
 
-**Capacity** does more than inform. When a Function books the room, check-in can stop at the room's capacity (see the [Ministries manual](../ministries/README.md)). The **Book a Room** dialog on a Function shows the capacity of each room. Leave Capacity empty for no limit.
+**Capacity** does more than inform. When an Event books the room, check-in can stop at the room's capacity (see the [Ministries manual](../ministries/README.md)). The **Book a Room** dialog on an Event shows the capacity of each room. Leave Capacity empty for no limit.
 
 Each church gives its rooms their own names, so two churches can each have a room called Sanctuary. One church cannot have two rooms with the same name. The **Bookings** and **Work Orders** sections at the top of a room show its bookings and the work orders that name it. You cannot delete a room that a booking or a task names.
 
@@ -49,4 +49,4 @@ When someone chooses the room on a booking, the questions open in a dialog. Clic
 
 - If you change the Question Set of a room, its bookings keep their old answers until someone answers again with **Answer Questions**.
 
-- Members cannot book a room that has a required question in the member portal, and the Book a Room button on a Function does not offer a room with a Question Set. Book these rooms on the Room Booking form.
+- Members cannot book a room that has a required question in the member portal, and the Book a Room button on an Event does not offer a room with a Question Set. Book these rooms on the Room Booking form.

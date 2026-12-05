@@ -23,7 +23,7 @@ def create_how_we_use_ai_page() -> None:
 			"route": PAGE_NAME,
 			"published": 0,
 			"content_type": "HTML",
-			"module": "Church Website",
+			"module": "Cit Website",
 			"full_width": 0,
 			"show_title": 1,
 			"main_section_html": read_template("how_we_use_ai.html"),

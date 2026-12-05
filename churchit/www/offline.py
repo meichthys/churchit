@@ -3,7 +3,7 @@
 
 """/offline: what the service worker shows when a page cannot be reached."""
 
-from churchit.church_website.pwa import app_names
+from churchit.cit_website.pwa import app_names
 
 no_cache = 1
 

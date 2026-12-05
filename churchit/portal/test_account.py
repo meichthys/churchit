@@ -6,16 +6,16 @@ from frappe.client import set_value
 
 from churchit.ai.opt_outs import AI_OFF, AI_ON, MEMBER_AI_STATES
 from churchit.ai.switch import SETTINGS
-from churchit.church_foundations.church_access import set_user_church
-from churchit.church_people.derived import BIRTH
-from churchit.church_people.test_household import link_user, make_household, set_adult_age
-from churchit.church_website.pages import sync_page_switches
+from churchit.cit_foundations.church_access import set_user_church
+from churchit.cit_people.derived import BIRTH
+from churchit.cit_people.test_household import link_user, make_household, set_adult_age
+from churchit.cit_website.pages import sync_page_switches
 from churchit.portal import account
 from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, make_two_churches
 
 
 def switch_page(route, enabled):
-	features = frappe.get_single("Church Features")
+	features = frappe.get_single("Cit Features")
 	features.get("website_pages", {"route": route})[0].enabled = enabled
 	features.save()
 
@@ -31,8 +31,8 @@ class TestAccountApi(RollbackEachTest):
 		sync_page_switches()
 		set_adult_age(18)
 		cls.family, cls.father, cls.mother, cls.son, cls.grandmother = make_household("_Test Portal Account")
-		frappe.db.set_value("Family", cls.family, "church", cls.branch_a)
-		frappe.db.set_value("Person", {"family": cls.family}, "church", cls.branch_a)
+		frappe.db.set_value("Cit Family", cls.family, "church", cls.branch_a)
+		frappe.db.set_value("Cit Person", {"family": cls.family}, "church", cls.branch_a)
 		cls.father_user = link_user(cls.father, "_test_portal_account_father@example.com")
 		cls.mother_user = link_user(cls.mother, "_test_portal_account_mother@example.com")
 		cls.son_user = link_user(cls.son, "_test_portal_account_son@example.com")
@@ -41,8 +41,8 @@ class TestAccountApi(RollbackEachTest):
 
 		other = make_household("_Test Portal Account Other", "Jones")
 		cls.other_father = other[1]
-		frappe.db.set_value("Family", other[0], "church", cls.branch_b)
-		frappe.db.set_value("Person", {"family": other[0]}, "church", cls.branch_b)
+		frappe.db.set_value("Cit Family", other[0], "church", cls.branch_b)
+		frappe.db.set_value("Cit Person", {"family": other[0]}, "church", cls.branch_b)
 
 	def tearDown(self):
 		frappe.set_user("Administrator")
@@ -100,23 +100,23 @@ class TestAccountApi(RollbackEachTest):
 		result = self.save(self.father, values={"alergies": "Peanuts", "share_email": 1})
 
 		self.assertEqual(result["values"]["alergies"], "Peanuts")
-		self.assertEqual(frappe.db.get_value("Person", self.father, "alergies"), "Peanuts")
+		self.assertEqual(frappe.db.get_value("Cit Person", self.father, "alergies"), "Peanuts")
 
 	def test_an_adult_saves_their_childs_record(self):
 		frappe.set_user(self.father_user)
 		self.save(self.son, values={"alergies": "Milk"})
 
-		self.assertEqual(frappe.db.get_value("Person", self.son, "alergies"), "Milk")
+		self.assertEqual(frappe.db.get_value("Cit Person", self.son, "alergies"), "Milk")
 
 	def test_a_member_cannot_save_another_members_record(self):
 		frappe.set_user(self.father_user)
 		with self.assertRaises(frappe.PermissionError):
 			account.save_personal_details(
-				self.mother, str(frappe.db.get_value("Person", self.mother, "modified")), {}
+				self.mother, str(frappe.db.get_value("Cit Person", self.mother, "modified")), {}
 			)
 		with self.assertRaises(frappe.PermissionError):
 			account.save_personal_details(
-				self.other_father, str(frappe.db.get_value("Person", self.other_father, "modified")), {}
+				self.other_father, str(frappe.db.get_value("Cit Person", self.other_father, "modified")), {}
 			)
 
 	def test_a_field_outside_the_form_is_refused(self):
@@ -130,11 +130,11 @@ class TestAccountApi(RollbackEachTest):
 	def test_a_stale_save_is_refused(self):
 		frappe.set_user(self.father_user)
 		modified = account.get_personal_details()["modified"]
-		frappe.db.set_value("Person", self.father, "alergies", "Changed by staff")
+		frappe.db.set_value("Cit Person", self.father, "alergies", "Changed by staff")
 
 		with self.assertRaises(frappe.TimestampMismatchError):
 			account.save_personal_details(self.father, modified, {"alergies": "Mine"})
-		self.assertEqual(frappe.db.get_value("Person", self.father, "alergies"), "Changed by staff")
+		self.assertEqual(frappe.db.get_value("Cit Person", self.father, "alergies"), "Changed by staff")
 
 	def test_contact_rows_are_added_kept_and_removed(self):
 		frappe.set_user(self.father_user)
@@ -160,7 +160,7 @@ class TestAccountApi(RollbackEachTest):
 
 	def test_an_email_held_by_another_person_is_refused_until_shared(self):
 		frappe.set_user("Administrator")
-		held = frappe.get_doc("Person", self.mother)
+		held = frappe.get_doc("Cit Person", self.mother)
 		held.append("emails", {"email_address": "mother.held@example.com", "is_primary": 1})
 		held.save(ignore_permissions=True)
 
@@ -171,7 +171,7 @@ class TestAccountApi(RollbackEachTest):
 
 	def test_shared_from_names_only_a_person_the_member_may_read(self):
 		frappe.set_user("Administrator")
-		held = frappe.get_doc("Person", self.other_father)
+		held = frappe.get_doc("Cit Person", self.other_father)
 		held.append("emails", {"email_address": "other.held@example.com", "is_primary": 1})
 		held.save(ignore_permissions=True)
 
@@ -188,11 +188,11 @@ class TestAccountApi(RollbackEachTest):
 		result = account.get_personal_details(self.son)
 
 		self.assertEqual(
-			result["values"]["birthday"], str(frappe.db.get_value("Person", self.son, "birth_date"))
+			result["values"]["birthday"], str(frappe.db.get_value("Cit Person", self.son, "birth_date"))
 		)
 
 	def test_a_member_gives_their_birthday_and_directory_choices(self):
-		ensure("Life Event Type", {"type": BIRTH})
+		ensure("Cit Life Event Type", {"type": BIRTH})
 		frappe.set_user(self.father_user)
 
 		self.save(
@@ -207,7 +207,7 @@ class TestAccountApi(RollbackEachTest):
 		)
 
 		frappe.set_user("Administrator")
-		person = frappe.get_doc("Person", self.father)
+		person = frappe.get_doc("Cit Person", self.father)
 		self.assertEqual(
 			[(str(row.date), row.year_unknown) for row in person.life_events if row.event_type == BIRTH],
 			[("1985-03-14", 0)],
@@ -229,7 +229,7 @@ class TestAccountApi(RollbackEachTest):
 		frappe.set_user("Administrator")
 		self.assertEqual(
 			[
-				frappe.db.get_value("Person", person, "exclude_from_ai")
+				frappe.db.get_value("Cit Person", person, "exclude_from_ai")
 				for person in (self.father, self.mother, self.son)
 			],
 			[1, 0, 1],
@@ -242,21 +242,21 @@ class TestAccountApi(RollbackEachTest):
 		)
 		set_user_church(editor, self.branch_a)
 		for person in (self.father, self.mother, self.son):
-			frappe.db.set_value("Person", person, "exclude_from_ai", 1)
+			frappe.db.set_value("Cit Person", person, "exclude_from_ai", 1)
 
 		frappe.set_user(editor)
 		with self.assertRaisesRegex(frappe.PermissionError, "Only the person, a parent of a child"):
-			set_value("Person", self.father, "exclude_from_ai", 0)
+			set_value("Cit Person", self.father, "exclude_from_ai", 0)
 
 		frappe.set_user(self.father_user)
 		self.save(self.father, values={"exclude_from_ai": 0})
 		self.save(self.son, values={"exclude_from_ai": 0})
 
 		frappe.set_user("Administrator")
-		set_value("Person", self.mother, "exclude_from_ai", 0)
+		set_value("Cit Person", self.mother, "exclude_from_ai", 0)
 		self.assertEqual(
 			[
-				frappe.db.get_value("Person", person, "exclude_from_ai")
+				frappe.db.get_value("Cit Person", person, "exclude_from_ai")
 				for person in (self.father, self.mother, self.son)
 			],
 			[0, 0, 0],
@@ -270,7 +270,7 @@ class TestAccountApi(RollbackEachTest):
 				account.get_personal_details()["notes"]["ai_state"].startswith(MEMBER_AI_STATES[state])
 			)
 		for enabled in (1, 0):
-			frappe.db.set_single_value("People Settings", "member_directory", enabled)
+			frappe.db.set_single_value("Cit People Settings", "member_directory", enabled)
 			self.assertEqual(account.get_personal_details()["notes"]["directory_off"], not enabled)
 
 	def test_a_member_cannot_change_their_addresses_by_posting_them(self):

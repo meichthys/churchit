@@ -10,14 +10,14 @@
 		</h2>
 		<ul class="mt-3 space-y-1">
 			<li
-				v-for="function_ in checkIn.functions"
-				:key="function_.name"
+				v-for="event in checkIn.events"
+				:key="event.name"
 				class="text-lg text-ink-gray-8"
 			>
-				<span class="font-medium">{{ function_.title }}</span>
-				<template v-if="function_.time">
+				<span class="font-medium">{{ event.title }}</span>
+				<template v-if="event.time">
 					<span class="text-ink-gray-5"> &middot; </span
-					><TimeText :value="function_.time" />
+					><TimeText :value="event.time" />
 				</template>
 			</li>
 		</ul>

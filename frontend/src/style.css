@@ -12,7 +12,7 @@
   with frappe-ui's tokens on every frappe-ui upgrade.
 
   These values are the fallback. The website's Website Theme puts its palette on the page with stronger
-  selectors (churchit/church_website/palette.py, which derives its steps from this block: keep them in step).
+  selectors (churchit/cit_website/palette.py, which derives its steps from this block: keep them in step).
 */
 :root {
 	--surface-base: oklch(0.985 0.007 85);

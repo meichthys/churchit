@@ -71,7 +71,7 @@ const open = defineModel<boolean>("open", { default: false });
 
 const form = reactive({ channel: "Email", subject: "", message: "" });
 const send = useFrappeAction<number, Record<string, unknown>>(
-	"churchit.church_people.group_api.message_group",
+	"churchit.cit_people.group_api.message_group",
 );
 
 const channels = computed(() => [

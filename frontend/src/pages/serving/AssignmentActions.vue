@@ -42,7 +42,7 @@
 	<FormSheet
 		v-model:open="declining"
 		:title="__('Decline this request')"
-		:description="assignment.function_name"
+		:description="assignment.event_name"
 	>
 		<FormControl
 			size="lg"
@@ -112,7 +112,7 @@ import FormSheet from "@/components/FormSheet.vue";
 import { __ } from "@/translate";
 import type { Assignment } from "./types";
 
-const TEAM = "churchit.church_ministries.member_ministry_team";
+const TEAM = "churchit.cit_ministries.member_ministry_team";
 
 const props = defineProps<{ assignment: Assignment; request?: boolean }>();
 const emit = defineEmits<{ changed: [] }>();

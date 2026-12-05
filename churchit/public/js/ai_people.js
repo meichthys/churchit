@@ -1,21 +1,21 @@
 // This source code is freely given for the sake of the gospel (Matthew 10:8)
 // and is licensed under MIT No Attribution (MIT-0).
 
-// Churchit's AI actions on people and meetings (church_people/ai_actions.py, church_operations/ai.py):
+// Churchit's AI actions on people and meetings (cit_people/ai_actions.py, cit_operations/ai.py):
 // Brief Me on Person and Group, Draft Note With AI on Person, Describe People on the People list,
 // Find Action Items on Meeting Minutes and Suggest Mapping on a churchit Data Import. Each shows only
 // when the boot allows it (churchit.ai.can_run) and answers in churchit.ai.run_action's dialog.
 frappe.provide("churchit.ai");
 
 (function () {
-	const PEOPLE = "churchit.church_people.ai_actions";
+	const PEOPLE = "churchit.cit_people.ai_actions";
 	// churchit's data_import_providers in hooks.py (test_ai_actions checks the two agree).
 	const IMPORTS = [
-		"People Import",
-		"Planning Center Import",
-		"Rock RMS Import",
-		"Breeze Import",
-		"Giving Import",
+		"Cit People Import",
+		"Cit Planning Center Import",
+		"Cit Rock RMS Import",
+		"Cit Breeze Import",
+		"Cit Giving Import",
 	];
 	const escape = (text) => churchit.ai.escape(text);
 
@@ -92,13 +92,13 @@ frappe.provide("churchit.ai");
 					fieldname: "doctype",
 					label: __("Draft"),
 					options: [
-						{ value: "Person Note", label: __("Person Note") },
+						{ value: "Cit Person Note", label: __("Person Note") },
 						{
-							value: "Visitation Log",
+							value: "Cit Visitation Log",
 							label: __("Visitation Log"),
 						},
 					],
-					default: "Person Note",
+					default: "Cit Person Note",
 				},
 				{
 					fieldtype: "Small Text",
@@ -205,11 +205,13 @@ frappe.provide("churchit.ai");
 		const options = {};
 		for (const [doctype, fieldname, operator, value] of filters) {
 			const key =
-				doctype === "Person" ? fieldname : `${doctype}.${fieldname}`;
+				doctype === "Cit Person"
+					? fieldname
+					: `${doctype}.${fieldname}`;
 			(options[key] = options[key] || []).push([operator, value]);
 		}
 		frappe.route_options = options;
-		frappe.set_route("List", "Person");
+		frappe.set_route("List", "Cit Person");
 	}
 
 	// Find Action Items on Meeting Minutes
@@ -217,7 +219,7 @@ frappe.provide("churchit.ai");
 	function find_action_items(frm) {
 		churchit.ai.run_action({
 			title: __("Action Items: {0}", [frm.get_title()]),
-			method: "churchit.church_operations.ai.action_items",
+			method: "churchit.cit_operations.ai.action_items",
 			args: { minutes: frm.doc.name },
 			render: render_tasks,
 		});
@@ -308,7 +310,7 @@ frappe.provide("churchit.ai");
 			<p class="text-muted small">${escape(help)}</p>`;
 	}
 
-	frappe.ui.form.on("Person", {
+	frappe.ui.form.on("Cit Person", {
 		refresh(frm) {
 			if (frm.is_new() || !churchit.ai.can_run()) return;
 			frm.add_custom_button(__("Brief Me"), () => brief(frm), __("View"));
@@ -322,14 +324,14 @@ frappe.provide("churchit.ai");
 		},
 	});
 
-	frappe.ui.form.on("Group", {
+	frappe.ui.form.on("Cit Group", {
 		refresh(frm) {
 			if (frm.is_new() || !churchit.ai.can_run()) return;
 			frm.add_custom_button(__("Brief Me"), () => brief(frm), __("View"));
 		},
 	});
 
-	frappe.ui.form.on("Meeting Minutes", {
+	frappe.ui.form.on("Cit Meeting Minutes", {
 		refresh(frm) {
 			const can_find =
 				!frm.is_new() &&

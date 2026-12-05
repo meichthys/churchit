@@ -1,0 +1,114 @@
+{
+ "actions": [],
+ "autoname": "HAND-.####",
+ "creation": "2026-09-14 00:00:00",
+ "description": "A fill-in-the-blank outline of a sermon for listeners, printed as the sermon notes insert of a Bulletin. Wrap a word or phrase in square brackets, like [grace], to print it as a blank.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-study",
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "church",
+  "is_shared",
+  "shared_by_church",
+  "content"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:!doc.is_shared && !(frappe.boot.churchit && frappe.boot.churchit.single_church)",
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "in_standard_filter": 0,
+   "label": "Church",
+   "options": "Cit Church"
+  },
+  {
+   "default": "0",
+   "description": "Every church can see and use this record. Leave off to keep it to this church.",
+   "fieldname": "is_shared",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Shared with All Churches"
+  },
+  {
+   "description": "The church that shared this record. It returns here if sharing is switched off.",
+   "fieldname": "shared_by_church",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "ignore_user_permissions": 1,
+   "label": "Shared By",
+   "options": "Cit Church",
+   "read_only": 1
+  },
+  {
+   "description": "Wrap a word or phrase in square brackets, like [grace], to print a blank.",
+   "fieldname": "content",
+   "fieldtype": "Text Editor",
+   "label": "Content",
+   "max_height": "20rem"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Cit Sermon",
+   "link_fieldname": "handout"
+  }
+ ],
+ "modified": "2026-11-02 23:52:34.000000",
+ "modified_by": "Administrator",
+ "module": "Cit Study",
+ "name": "Cit Sermon Handout",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Staff",
+   "select": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "title",
+ "track_changes": 1
+}

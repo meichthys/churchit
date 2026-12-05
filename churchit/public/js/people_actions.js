@@ -6,11 +6,11 @@
 frappe.provide("churchit.people_actions");
 
 (function () {
-	const LIST_ACTIONS = "churchit.church_people.list_actions";
+	const LIST_ACTIONS = "churchit.cit_people.list_actions";
 	const ADD_TO_GROUP =
-		"churchit.church_people.doctype.group.group.add_people";
+		"churchit.cit_people.doctype.cit_group.cit_group.add_people";
 	const CHECK_IN =
-		"churchit.church_ministries.doctype.function_check_in.function_check_in.check_in_persons";
+		"churchit.cit_ministries.doctype.cit_event_check_in.cit_event_check_in.check_in_persons";
 
 	// The actions named by *keys* that the user may run, in that order, each as { key, label, run }.
 	// run(people, done) calls done after it changes people, so the page can show the change.
@@ -19,7 +19,7 @@ frappe.provide("churchit.people_actions");
 		keys,
 		{ open_email = open_composer } = {},
 	) {
-		const can_write_people = frappe.model.can_write("Person");
+		const can_write_people = frappe.model.can_write("Cit Person");
 		const actions = {
 			edit: {
 				label: __("Edit"),
@@ -28,12 +28,12 @@ frappe.provide("churchit.people_actions");
 			},
 			check_in: {
 				label: __("Check In"),
-				is_allowed: frappe.model.can_create("Function Check-In"),
+				is_allowed: frappe.model.can_create("Cit Event Check-In"),
 				run: check_in,
 			},
 			add_to_group: {
 				label: __("Add to Group"),
-				is_allowed: frappe.model.can_write("Group"),
+				is_allowed: frappe.model.can_write("Cit Group"),
 				run: add_to_group,
 			},
 			add_tags: {
@@ -47,7 +47,7 @@ frappe.provide("churchit.people_actions");
 			},
 			new_church_email: {
 				label: __("New Church Email"),
-				is_allowed: frappe.model.can_create("Church Email"),
+				is_allowed: frappe.model.can_create("Cit Email"),
 				run: new_church_email,
 			},
 			email: {
@@ -70,7 +70,7 @@ frappe.provide("churchit.people_actions");
 			},
 			verify_contact_info: {
 				label: __("Verify Contact Info"),
-				is_allowed: frappe.model.can_create("Contact Verification"),
+				is_allowed: frappe.model.can_create("Cit Contact Verification"),
 				run: new_contact_verification,
 			},
 			print_name_tags: {
@@ -84,7 +84,7 @@ frappe.provide("churchit.people_actions");
 			open_in_people_list: {
 				label: __("Open in People List"),
 				run: (people) =>
-					frappe.set_route("List", "Person", {
+					frappe.set_route("List", "Cit Person", {
 						name: ["in", people],
 					}),
 			},
@@ -153,15 +153,15 @@ frappe.provide("churchit.people_actions");
 	}
 
 	function bulk_operations() {
-		return new frappe.ui.BulkOperations({ doctype: "Person" });
+		return new frappe.ui.BulkOperations({ doctype: "Cit Person" });
 	}
 
 	// Frappe's bulk edit, with the fields its Kanban board offers that the user may change.
 	// Child table fields are left out: a value there would overwrite every row.
 	function edit(people, done) {
-		frappe.model.with_doctype("Person", () => {
+		frappe.model.with_doctype("Cit Person", () => {
 			const fields = {};
-			for (const df of frappe.meta.get_docfields("Person")) {
+			for (const df of frappe.meta.get_docfields("Cit Person")) {
 				const is_editable =
 					df.fieldname &&
 					frappe.model.is_value_type(df) &&
@@ -169,12 +169,12 @@ frappe.provide("churchit.people_actions");
 					!df.hidden &&
 					!df.read_only &&
 					!df.is_virtual &&
-					frappe.perm.has_perm("Person", df.permlevel, "write");
+					frappe.perm.has_perm("Cit Person", df.permlevel, "write");
 				if (is_editable)
 					fields[df.fieldname] = {
 						...df,
 						is_child_field: false,
-						translated_label: __(df.label, null, "Person"),
+						translated_label: __(df.label, null, "Cit Person"),
 					};
 			}
 			bulk_operations().edit(people, fields, done);
@@ -187,9 +187,9 @@ frappe.provide("churchit.people_actions");
 			fields: [
 				{
 					fieldtype: "Link",
-					fieldname: "function",
-					label: __("Function"),
-					options: "Function",
+					fieldname: "event",
+					label: __("Event"),
+					options: "Cit Event",
 					reqd: 1,
 				},
 			],
@@ -197,7 +197,7 @@ frappe.provide("churchit.people_actions");
 			primary_action: (values) => {
 				frappe
 					.xcall(CHECK_IN, {
-						function_name: values.function,
+						event_name: values.event,
 						persons: people,
 					})
 					.then(() => {
@@ -223,14 +223,14 @@ frappe.provide("churchit.people_actions");
 					fieldtype: "Link",
 					fieldname: "group",
 					label: __("Group"),
-					options: "Group",
+					options: "Cit Group",
 					reqd: 1,
 				},
 				{
 					fieldtype: "Link",
 					fieldname: "group_role",
 					label: __("Role"),
-					options: "Group Role",
+					options: "Cit Group Role",
 				},
 			],
 			primary_action_label: __("Add"),
@@ -240,7 +240,7 @@ frappe.provide("churchit.people_actions");
 					.then((result) => {
 						dialog.hide();
 						const title =
-							frappe.utils.get_link_title("Group", group) ||
+							frappe.utils.get_link_title("Cit Group", group) ||
 							group;
 						let message = __("Added {0} to {1}.", [
 							result.added,
@@ -260,7 +260,7 @@ frappe.provide("churchit.people_actions");
 			},
 		});
 		frappe.db
-			.get_value("Group Role", { role: "Member" }, "name")
+			.get_value("Cit Group Role", { role: "Member" }, "name")
 			.then((r) => dialog.set_value("group_role", r.message?.name));
 		dialog.show();
 	}
@@ -269,7 +269,7 @@ frappe.provide("churchit.people_actions");
 	function new_church_email(people) {
 		frappe
 			.xcall(`${LIST_ACTIONS}.new_church_email`, { people })
-			.then((name) => frappe.set_route("Form", "Church Email", name));
+			.then((name) => frappe.set_route("Form", "Cit Email", name));
 	}
 
 	function mark_inactive(people, done) {
@@ -280,7 +280,7 @@ frappe.provide("churchit.people_actions");
 					fieldtype: "Link",
 					fieldname: "reason",
 					label: __("Inactive Reason"),
-					options: "Inactive Reason",
+					options: "Cit Inactive Reason",
 					reqd: 1,
 					description: __(
 						"Status becomes Inactive and Inactive Since today. Anyone already Inactive keeps their reason.",
@@ -312,11 +312,11 @@ frappe.provide("churchit.people_actions");
 
 	// A new Contact Verification with a card for each person picked, opened unsaved for its title.
 	function new_contact_verification(people) {
-		frappe.model.with_doctype("Contact Verification", () => {
-			const doc = frappe.model.get_new_doc("Contact Verification");
+		frappe.model.with_doctype("Cit Contact Verification", () => {
+			const doc = frappe.model.get_new_doc("Cit Contact Verification");
 			for (const person of people)
 				frappe.model.add_child(doc, "people").person = person;
-			frappe.set_route("Form", "Contact Verification", doc.name);
+			frappe.set_route("Form", "Cit Contact Verification", doc.name);
 		});
 	}
 

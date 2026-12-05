@@ -23,8 +23,8 @@ import frappe
 from frappe import N_, _
 
 from churchit.ai.switch import is_ai_on
-from churchit.church_people.privacy import PERSONAL_DOCTYPES, RECORDS_ABOUT_THE_PERSON
 from churchit.church_scope import SHARED_BY_FIELD, allowed_churches, is_multi_church, is_scoped, root_church
+from churchit.cit_people.privacy import PERSONAL_DOCTYPES, RECORDS_ABOUT_THE_PERSON
 
 CHURCH_FIELD = "keep_away_from_ai"
 PERSON_FIELD = "exclude_from_ai"
@@ -79,14 +79,14 @@ def get_kept_away_records(records: Iterable[tuple[str, str]]) -> set[tuple[str, 
 def get_kept_away(doctype: str, names: Iterable[str]) -> set[str]:
 	"""Those of *names*, records of *doctype*, that churchit's own AI features leave out (is_kept_away).
 
-	A record is about a person through the field that churchit.church_people.privacy names for it, or
+	A record is about a person through the field that churchit.cit_people.privacy names for it, or
 	a Dynamic Link to a Person (a prayer request's recipient).
 	"""
 	names = set(filter(None, names))
 	if not names:
 		return set()
 	churches = get_kept_away_churches()
-	if doctype == "Church":
+	if doctype == "Cit Church":
 		return names & churches
 
 	meta = frappe.get_meta(doctype)
@@ -97,7 +97,7 @@ def get_kept_away(doctype: str, names: Iterable[str]) -> set[str]:
 
 	rows = frappe.db.get_values(doctype, {"name": ("in", list(names))}, ["name", *fields], as_dict=True)
 	people = {row.name: get_people(row, person_fields) for row in rows}
-	kept_people = get_kept_away("Person", {person for each in people.values() for person in each})
+	kept_people = get_kept_away("Cit Person", {person for each in people.values() for person in each})
 	only_church = None if is_multi_church() else root_church()
 	return {
 		row.name
@@ -110,9 +110,9 @@ def get_kept_away(doctype: str, names: Iterable[str]) -> set[str]:
 
 def get_kept_away_churches() -> set[str]:
 	"""The churches that keep their records away from churchit's own AI features."""
-	if not frappe.get_meta("Church").has_field(CHURCH_FIELD):  # migrate adds it
+	if not frappe.get_meta("Cit Church").has_field(CHURCH_FIELD):  # migrate adds it
 		return set()
-	return set(frappe.db.get_values("Church", {CHURCH_FIELD: 1}, "name", pluck=True))
+	return set(frappe.db.get_values("Cit Church", {CHURCH_FIELD: 1}, "name", pluck=True))
 
 
 def get_ai_state(church: str | None) -> str:
@@ -126,7 +126,7 @@ def get_ai_state(church: str | None) -> str:
 def get_staff_ai_state(church: str | None) -> str:
 	"""The sentence for the desk opt-outs (Person, Church) on whether AI is in use for *church*."""
 	state = get_ai_state(church)
-	name = frappe.db.get_value("Church", church, "church_name") if state == AI_KEPT_AWAY else None
+	name = frappe.db.get_value("Cit Church", church, "church_name") if state == AI_KEPT_AWAY else None
 	return _(STAFF_AI_STATES[state]).format(name)
 
 
@@ -142,7 +142,7 @@ def is_user_kept_away(user: str | None = None) -> bool:
 		return False
 	readable = allowed_churches(user)
 	if readable is None:
-		readable = frappe.db.get_values("Church", {}, "name", pluck=True)
+		readable = frappe.db.get_values("Cit Church", {}, "name", pluck=True)
 	return set(readable) <= churches
 
 
@@ -151,7 +151,7 @@ def get_deciding_fields(meta, person_fields: list[tuple[str, str | None]]) -> li
 	about and, on a Person, their own choice."""
 	fields = [field for field in ("church", SHARED_BY_FIELD) if is_scoped(meta) and meta.has_field(field)]
 	fields += [field for pair in person_fields for field in pair if field]
-	if meta.name == "Person" and meta.has_field(PERSON_FIELD):  # migrate adds it
+	if meta.name == "Cit Person" and meta.has_field(PERSON_FIELD):  # migrate adds it
 		fields.append(PERSON_FIELD)
 	return fields
 
@@ -159,7 +159,7 @@ def get_deciding_fields(meta, person_fields: list[tuple[str, str | None]]) -> li
 def get_person_fields(meta) -> list[tuple[str, str | None]]:
 	"""(field, type field) of each field naming the person a record of *meta* is about; the type field
 	is that of a Dynamic Link, which names a person only when it holds Person."""
-	if meta.name == "Person":
+	if meta.name == "Cit Person":
 		return []
 	about = (*PERSONAL_DOCTYPES, *RECORDS_ABOUT_THE_PERSON)
 	listed = [(field, None) for doctype, field in about if doctype == meta.name]
@@ -171,7 +171,7 @@ def get_people(row: dict, person_fields: list[tuple[str, str | None]]) -> set[st
 	return {
 		row[field]
 		for field, type_field in person_fields
-		if row.get(field) and (not type_field or row.get(type_field) == "Person")
+		if row.get(field) and (not type_field or row.get(type_field) == "Cit Person")
 	}
 
 

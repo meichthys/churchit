@@ -111,9 +111,9 @@ The recommended list is: Alms Request, Authorized Pickup, Background Check, Care
 
 This list decides which model each button needs:
 
-- **Any label**: buttons that send no church record, such as Describe People, Draft with AI on text that you typed or on a published function, Describe the Form, Describe the Process, Suggest Mapping, Translate with AI, Study with AI on a published sermon, and the Weekly AI Note.
+- **Any label**: buttons that send no church record, such as Describe People, Draft with AI on text that you typed or on a published event, Describe the Form, Describe the Process, Suggest Mapping, Translate with AI, Study with AI on a published sermon, and the Weekly AI Note.
 
-- **No training, Zero retention or Local**: buttons that send church records, such as Draft with AI on a function that is not published, Brief Me, Explain, Study with AI on an unpublished sermon or a transcript, Suggest Songs, Suggest Type, Explain Match, Suggest Fixes and Read Card with AI.
+- **No training, Zero retention or Local**: buttons that send church records, such as Draft with AI on an event that is not published, Brief Me, Explain, Study with AI on an unpublished sermon or a transcript, Suggest Songs, Suggest Type, Explain Match, Suggest Fixes and Read Card with AI.
 
 - **Zero retention or Local**: buttons that send a private record, such as Draft Note With AI, Find Action Items, connection card photos, the prayer and care suggestions, Explain on a giving report, and Brief Me when it holds a note, a visit, a care request or a gift.
 
@@ -125,7 +125,7 @@ A **Flow Trigger** starts an agent by itself, when a record changes or on a sche
 
 While AI is off, Churchit refuses to save a trigger that is on, and a trigger that is already on starts no chat but logs an error each time it fires. When you turn on AI, every trigger that is on can start chats at once, so check them first in the AI Access panel.
 
-While AI is on, Churchit warns you, but still saves the trigger, when it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Function Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI.
+While AI is on, Churchit warns you, but still saves the trigger, when it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI.
 
 It also warns when the trigger runs as Administrator, or has no **Run As** user and Administrator owns it. Give a trigger an agent that only reads, and set Run As to a user with only the roles that the trigger needs.
 

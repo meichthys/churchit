@@ -63,9 +63,9 @@ Some filters that are useful:
 
 ## Attendance count lists
 
-The **Attendance Count** report lists the people who attended at least a number of times since a date (1 time in the last 3 months at first). You can also set **Until** and a **Function Type**.
+The **Attendance Count** report lists the people who attended at least a number of times since a date (1 time in the last 3 months at first). You can also set **Until** and an **Event Type**.
 
-To use it as a smart list, open the menu at the top right, click **Save** and give it a name. The saved list counts again each time it is used. It counts only Confirmed, Assumed and Checked-In attendance at functions that have started, of the person's own church and shared functions.
+To use it as a smart list, open the menu at the top right, click **Save** and give it a name. The saved list counts again each time it is used. It counts only Confirmed, Assumed and Checked-In attendance at events that have started, of the person's own church and shared events.
 
 :::note[Example]
 To find the regulars who are not members yet, save an Attendance Count with Since three months ago and At Least 8 times. Use it as the Smart List of a Church Email that invites them to the next membership class.
@@ -81,7 +81,7 @@ Tick people in the Person list or a saved list, then open **Actions**:
 
 - **Add to Group**, **Add Tags**, **Assign To**, **Edit** and **Mark Inactive** (with the Inactive Reason) change them all at once.
 
-- **Check In** checks them in to a Function. **Print Name Tags** prints their tags. **Verify Contact Info** starts Contact Verification cards.
+- **Check In** checks them in to an Event. **Print Name Tags** prints their tags. **Verify Contact Info** starts Contact Verification cards.
 
 - **Open in Rolodex** shows only them in the Rolodex.
 

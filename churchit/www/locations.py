@@ -4,8 +4,8 @@
 import frappe
 from frappe import _
 
-from churchit.church_foundations.doctype.church.church import ADDRESS_FIELDS
 from churchit.church_scope import is_multi_church
+from churchit.cit_foundations.doctype.cit_church.cit_church import ADDRESS_FIELDS
 
 no_cache = 1
 sitemap = 1
@@ -22,7 +22,7 @@ def get_context(context):
 
 def get_published_churches():
 	churches = frappe.get_all(
-		"Church",
+		"Cit Church",
 		filters={"publish": 1},
 		fields=["name", "church_name", "founding_date", "mission_statement", "about", "image", "address"],
 		order_by="lft asc",

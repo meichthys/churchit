@@ -5,8 +5,8 @@ import frappe
 from frappe.utils.html_utils import sanitize_html
 
 from churchit.church_scope import is_multi_church
-from churchit.church_study.doctype.sermon_handout.sermon_handout import fillable_content
-from churchit.church_study.media import get_embed_url
+from churchit.cit_study.doctype.cit_sermon_handout.cit_sermon_handout import fillable_content
+from churchit.cit_study.media import get_embed_url
 
 no_cache = 1
 # Only /sermon/<name> shows a sermon; the bare route is a 404.
@@ -23,11 +23,13 @@ def get_context(context):
 	context.title = sermon.title
 	context.sermon = sermon
 	context.embed_url = get_embed_url(sermon.media_url)
-	context.preacher = sermon.prepared_by and frappe.db.get_value("Person", sermon.prepared_by, "full_name")
-	context.series = sermon.series and frappe.db.get_value(
-		"Sermon Series", {"name": sermon.series, "publish": 1}, ["series_name", "image"], as_dict=True
+	context.preacher = sermon.prepared_by and frappe.db.get_value(
+		"Cit Person", sermon.prepared_by, "full_name"
 	)
-	content = sermon.handout and frappe.db.get_value("Sermon Handout", sermon.handout, "content")
+	context.series = sermon.series and frappe.db.get_value(
+		"Cit Sermon Series", {"name": sermon.series, "publish": 1}, ["series_name", "image"], as_dict=True
+	)
+	content = sermon.handout and frappe.db.get_value("Cit Sermon Handout", sermon.handout, "content")
 	# The handout replaces the notes: Make Handout copies them, and their [bracketed] words are its answer key.
 	if content:
 		context.handout = fillable_content(sanitize_html(content, always_sanitize=True))
@@ -38,7 +40,7 @@ def get_context(context):
 def get_published_sermon(name: str | None) -> frappe._dict:
 	"""The published sermon *name*; a church that is not published hides its sermons."""
 	sermon = name and frappe.db.get_value(
-		"Sermon",
+		"Cit Sermon",
 		{"name": name, "publish": 1},
 		[
 			"name",
@@ -57,6 +59,10 @@ def get_published_sermon(name: str | None) -> frappe._dict:
 	)
 	if not sermon:
 		raise frappe.PageDoesNotExistError
-	if is_multi_church() and sermon.church and not frappe.db.get_value("Church", sermon.church, "publish"):
+	if (
+		is_multi_church()
+		and sermon.church
+		and not frappe.db.get_value("Cit Church", sermon.church, "publish")
+	):
 		raise frappe.PageDoesNotExistError
 	return sermon

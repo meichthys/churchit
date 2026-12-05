@@ -18,7 +18,7 @@ from frappe.core.doctype.role.role import get_info_based_on_role
 from frappe.core.doctype.system_settings.system_settings import clear_system_settings_cache
 from frappe.utils import escape_html, get_link_to_form, get_url_to_list, get_url_to_report
 
-SETTINGS = "Church AI Settings"
+SETTINGS = "Cit AI Settings"
 AI_APPS_REPORT = "Connected AI Apps"
 AI_ROLES = ("Church Manager", "System Manager", "Church AI User")
 MCP_PATH = "/api/v2/mcp"

@@ -1,16 +1,16 @@
 <template>
 	<PageHead
 		:crumbs="[
-			{ label: __('Sign-Ups'), route: '/function-sign-up' },
+			{ label: __('Sign-Ups'), route: '/event-sign-up' },
 			{ label: __('Sign up') },
 		]"
-		back="/function-sign-up/list?tab=open"
+		back="/event-sign-up/list?tab=open"
 	/>
 	<PageBody>
 		<LoadState :resource="open" v-slot="{ data }">
 			<template v-if="chosen(data.items)">
 				<Masthead
-					:title="chosen(data.items)!.function_name"
+					:title="chosen(data.items)!.event_name"
 					:label="boot.church?.title"
 					:dateline="chosen(data.items)!.date_long"
 				/>
@@ -23,14 +23,14 @@
 				<SignUpForm
 					:items="chosen(data.items)!.items || []"
 					:submit-label="__('Sign up')"
-					cancel-route="/function-sign-up/list?tab=open"
+					cancel-route="/event-sign-up/list?tab=open"
 					:busy="signUp.loading"
 					@submit="save(chosen(data.items)!, $event)"
 				/>
 			</template>
 			<template v-else-if="onRegister(data.items)">
 				<Masthead
-					:title="onRegister(data.items)!.function_name"
+					:title="onRegister(data.items)!.event_name"
 					:label="boot.church?.title"
 					:dateline="onRegister(data.items)!.date_long"
 				/>
@@ -39,7 +39,7 @@
 					:body="__('It asks you some questions first.')"
 				>
 					<a
-						:href="`/register?function=${encodeURIComponent(functionName)}`"
+						:href="`/register?event=${encodeURIComponent(eventName)}`"
 						class="inline-flex min-h-11 items-center text-xl-medium text-ink-gray-9 underline decoration-outline-gray-3 underline-offset-4"
 					>
 						{{ __("Open the sign-up page") }}
@@ -62,7 +62,7 @@
 						size="lg"
 						class="min-h-11"
 						:label="__('See what is open')"
-						route="/function-sign-up/list?tab=open"
+						route="/event-sign-up/list?tab=open"
 					/>
 				</EmptyState>
 			</template>
@@ -85,10 +85,10 @@ import PageHead from "@/components/PageHead.vue";
 import { __ } from "@/translate";
 
 import SignUpForm from "./SignUpForm.vue";
-import type { OpenFunction } from "./types";
+import type { OpenEvent } from "./types";
 
 interface SaveParams {
-	function: string;
+	event: string;
 	attending: boolean;
 	notes: string;
 	items: { item: string; my_quantity: number }[];
@@ -96,9 +96,9 @@ interface SaveParams {
 
 const route = useRoute();
 const router = useRouter();
-const functionName = computed(() => String(route.query.function || ""));
+const eventName = computed(() => String(route.query.event || ""));
 
-const open = useRead<{ items: OpenFunction[] }>("events.get_open_functions");
+const open = useRead<{ items: OpenEvent[] }>("events.get_open_events");
 const signUp = useAction<
 	{
 		name: string;
@@ -110,20 +110,19 @@ const signUp = useAction<
 	SaveParams
 >("events.sign_up");
 
-const chosen = (items: OpenFunction[]) =>
+const chosen = (items: OpenEvent[]) =>
 	items.find(
-		(row) => row.name === functionName.value && row.signs_up_in === "app",
+		(row) => row.name === eventName.value && row.signs_up_in === "app",
 	);
-const onRegister = (items: OpenFunction[]) =>
+const onRegister = (items: OpenEvent[]) =>
 	items.find(
-		(row) =>
-			row.name === functionName.value && row.signs_up_in === "register",
+		(row) => row.name === eventName.value && row.signs_up_in === "register",
 	);
 
-if (!functionName.value) router.replace("/function-sign-up/list?tab=open");
+if (!eventName.value) router.replace("/event-sign-up/list?tab=open");
 
 async function save(
-	row: OpenFunction,
+	row: OpenEvent,
 	value: {
 		attending: boolean;
 		notes: string;
@@ -131,22 +130,18 @@ async function save(
 	},
 ) {
 	const result = await signUp
-		.submit({ function: row.name, ...value })
+		.submit({ event: row.name, ...value })
 		.catch(() => null);
 	if (!result) return;
 	if (result.status === "Waitlisted")
-		toast.success(
-			__("You are on the waitlist for {0}.", [row.function_name]),
-		);
+		toast.success(__("You are on the waitlist for {0}.", [row.event_name]));
 	else if (result.status === "Pending" && result.waits_for === "payment")
-		toast.success(
-			__("Pay to keep your place at {0}.", [row.function_name]),
-		);
+		toast.success(__("Pay to keep your place at {0}.", [row.event_name]));
 	else if (result.status === "Pending")
 		toast.success(
-			__("Your sign-up for {0} waits for approval.", [row.function_name]),
+			__("Your sign-up for {0} waits for approval.", [row.event_name]),
 		);
-	else toast.success(__("You are signed up for {0}.", [row.function_name]));
-	router.replace(`/function-sign-up/${result.name}`);
+	else toast.success(__("You are signed up for {0}.", [row.event_name]));
+	router.replace(`/event-sign-up/${result.name}`);
 }
 </script>

@@ -16,7 +16,7 @@ function show_qr_code(frm) {
 			{
 				fieldname: "church",
 				fieldtype: "Link",
-				options: "Church",
+				options: "Cit Church",
 				label: __("Church"),
 				description: __(
 					"Guests who scan the code fill in the form for this church. Leave it empty for the main church.",

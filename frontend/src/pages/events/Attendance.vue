@@ -3,9 +3,9 @@
 		:crumbs="[
 			{
 				label: __('Sign-Ups'),
-				...(isPageHidden('function-sign-up')
+				...(isPageHidden('event-sign-up')
 					? {}
-					: { route: '/function-sign-up' }),
+					: { route: '/event-sign-up' }),
 			},
 			{ label: __('Attendance') },
 		]"
@@ -34,11 +34,11 @@
 					v-if="data.past.length"
 					class="divide-y divide-outline-gray-1 border-t border-outline-gray-1"
 				>
-					<li v-for="row in shown(data.past)" :key="row.function">
+					<li v-for="row in shown(data.past)" :key="row.event">
 						<AttendanceRow
 							:row="row"
 							:choices="data.choices"
-							:fresh="isFresh(row.function)"
+							:fresh="isFresh(row.event)"
 							@changed="attendance.reload()"
 						/>
 					</li>
@@ -68,16 +68,16 @@
 					v-if="data.upcoming.length"
 					class="divide-y divide-outline-gray-1 border-t border-outline-gray-1"
 				>
-					<li v-for="row in data.upcoming" :key="row.function">
+					<li v-for="row in data.upcoming" :key="row.event">
 						<IndexRow
-							:title="row.function_name"
+							:title="row.event_name"
 							:status="row.status"
 							:facts="row.start_date ? [] : [row.date_display]"
-							:fresh="isFresh(row.function)"
+							:fresh="isFresh(row.event)"
 							v-bind="
-								row.sign_up && !isPageHidden('function-sign-up')
+								row.sign_up && !isPageHidden('event-sign-up')
 									? {
-											route: `/function-sign-up/${row.sign_up}`,
+											route: `/event-sign-up/${row.sign_up}`,
 										}
 									: {}
 							"
@@ -98,11 +98,11 @@
 					"
 				>
 					<Button
-						v-if="!isPageHidden('function-sign-up')"
+						v-if="!isPageHidden('event-sign-up')"
 						size="lg"
 						class="min-h-11"
 						:label="__('See what is open')"
-						route="/function-sign-up/list?tab=open"
+						route="/event-sign-up/list?tab=open"
 					/>
 				</EmptyState>
 			</section>
@@ -142,10 +142,10 @@ const { isFresh } = useLiveList(
 	() => attendance.reload(),
 	(name) =>
 		Boolean(
-			attendance.data?.upcoming.some((row) => row.function === name) ||
+			attendance.data?.upcoming.some((row) => row.event === name) ||
 			attendance.data?.past
 				.slice(0, limit.value)
-				.some((row) => row.function === name),
+				.some((row) => row.event === name),
 		),
 	() => __("Your attendance changed."),
 );

@@ -14,9 +14,9 @@
 
 	<div class="addressed-to">
 		<div class="muted">{{ _("Contributions of") }}</div>
-		<div class="donor">{{ (salutation(doc.family) if doc.family else "") or frappe.db.get_value("Person", doc.person, "full_name") or doc.person }}</div>
-		{%- set donor = frappe.get_doc("Person", doc.person) if doc.person else None -%}
-		{%- set family_rows = (frappe.get_doc("Family", doc.family).addresses | rejectattr("is_returned_mail") | list) if doc.family else [] -%}
+		<div class="donor">{{ (salutation(doc.family) if doc.family else "") or frappe.db.get_value("Cit Person", doc.person, "full_name") or doc.person }}</div>
+		{%- set donor = frappe.get_doc("Cit Person", doc.person) if doc.person else None -%}
+		{%- set family_rows = (frappe.get_doc("Cit Family", doc.family).addresses | rejectattr("is_returned_mail") | list) if doc.family else [] -%}
 		{%- set person_rows = (donor.addresses | rejectattr("is_returned_mail") | list) if donor else [] -%}
 		{#- A household statement uses the household's address first, then the person's. -#}
 		{%- set candidates = (family_rows | selectattr("is_mailing_address") | list) + (family_rows | selectattr("is_primary") | list) + family_rows + (person_rows | selectattr("is_mailing_address") | list) + (person_rows | selectattr("is_primary") | list) + person_rows -%}
@@ -44,9 +44,9 @@
 			<tr>
 				<td>{{ frappe.format(line.date, {"fieldtype": "Date"}) }}</td>
 				{%- if doc.family -%}
-				<td>{{ frappe.db.get_value("Person", line.person, "full_name") or "" }}</td>
+				<td>{{ frappe.db.get_value("Cit Person", line.person, "full_name") or "" }}</td>
 				{%- endif -%}
-				<td>{{ frappe.db.get_value("Fund", line.fund, "fund") or line.fund or "" }}</td>
+				<td>{{ frappe.db.get_value("Cit Fund", line.fund, "fund") or line.fund or "" }}</td>
 				<td>{{ _(line.payment_type) if line.payment_type else "" }}{% if line.check_number %} #{{ line.check_number }}{% endif %}</td>
 				{%- if line.description and not line.amount %}
 				<td class="gift-description">{{ line.description | e }}</td>

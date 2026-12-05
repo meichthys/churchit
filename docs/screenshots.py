@@ -7,7 +7,7 @@
 Each Shot is one feature on that page, and build_docs.py renders the page from
 SHOTS. Each ManualShot is one picture in manual/, cropped to the part of the page
 that the text talks about. Run it against a site that holds only the sample data,
-from the app root:
+with Bible translations ticked in the setup wizard, from the app root:
 
     uvx --from playwright==1.63.0 playwright install chromium     # once
     uv run docs/screenshots.py                                    # every shot and picture
@@ -146,7 +146,7 @@ def select_two_wilsons(page):
 def present_sermon(page):
 	"""Open the sample sermon's presentation at its Psalm 23 slide."""
 	filters = json.dumps([["title", "=", "The Good Shepherd"]])
-	sermons = page.request.get("/api/resource/Sermon", params={"filters": filters}).json()["data"]
+	sermons = page.request.get("/api/resource/Cit%20Sermon", params={"filters": filters}).json()["data"]
 	page.goto(f"/sermon_presentation?name={sermons[0]['name']}")
 	page.keyboard.press("ArrowRight")
 
@@ -208,7 +208,7 @@ SHOTS = [
 		module="Ministries",
 		caption="Type part of a name or a phone number and the whole family comes up together. Tap the "
 		"people who have arrived, and a name tag prints for each of them.",
-		manual="ministries/function-check-ins",
+		manual="ministries/event-check-ins",
 		desktop=View("/desk/check-in", select_two_wilsons),
 		mobile=View("/desk/check-in", select_two_wilsons),
 	),
@@ -219,7 +219,7 @@ SHOTS = [
 		caption="A sermon is a list of slides: passages of Scripture, beliefs, songs, missionaries and people "
 		"to pray for. Click Present on the sermon and move through it with the arrow keys.",
 		manual="study/sermons",
-		desktop=View("/desk/sermon", present_sermon),
+		desktop=View("/desk/cit-sermon", present_sermon),
 	),
 	Shot(
 		slug="bible-memory",
@@ -273,15 +273,17 @@ PAGE = (".page-head", ".layout-main-section")
 DIALOG = ".modal.show .modal-dialog"
 
 MANUAL_SHOTS = [
-	ManualShot("people/person", "/desk/person/PRSN-0001", (".page-head", ".form-section:visible >> nth=0")),
+	ManualShot(
+		"people/person", "/desk/cit-person/PRSN-0001", (".page-head", ".form-section:visible >> nth=0")
+	),
 	ManualShot(
 		"people/family",
-		"/desk/family/FAM-0001",
+		"/desk/cit-family/FAM-0001",
 		(".page-head", ".form-section:visible >> nth=0", ".form-section:visible >> nth=1"),
 	),
 	ManualShot(
 		"people/group",
-		"/desk/group/GRP-0002",
+		"/desk/cit-group/GRP-0002",
 		(".form-section:visible >> nth=1",),
 	),
 	ManualShot(
@@ -291,13 +293,13 @@ MANUAL_SHOTS = [
 	),
 	ManualShot(
 		"people/care-requests",
-		"/desk/care-request/view/kanban/Care Requests",
+		"/desk/cit-care-request/view/kanban/Care Requests",
 		(".kanban-v2-container",),
 		height=430,
 	),
 	ManualShot(
 		"people/follow-up",
-		"/desk/follow-up-card/view/kanban/Newcomer Follow-up",
+		"/desk/cit-follow-up-card/view/kanban/Newcomer Follow-up",
 		(".kanban-v2-container",),
 		height=400,
 	),
@@ -310,50 +312,50 @@ MANUAL_SHOTS = [
 	),
 	ManualShot(
 		"people/connection-cards",
-		"/desk/connection-card/CONN-00001",
+		"/desk/cit-connection-card/CONN-00001",
 		(".page-head", ".form-section:visible >> nth=0"),
 	),
-	ManualShot("foundations/churches", "/desk/church/CHR-01", FORM_TOP),
-	ManualShot("foundations/beliefs", "/desk/belief/god", FORM_TOP),
+	ManualShot("foundations/churches", "/desk/cit-church/CHR-01", FORM_TOP),
+	ManualShot("foundations/beliefs", "/desk/cit-belief/god", FORM_TOP),
 	ManualShot("foundations/sample-data", "/desk/sample-data", PAGE, height=560),
-	ManualShot("foundations/weekly-metrics", "/desk/weekly-metrics/CHR-01-2026-11-01", FORM_TOP),
-	ManualShot("finances/collections", "/desk/collection/COLL-0001", FORM_TWO_SECTIONS),
-	ManualShot("finances/funds", "/desk/fund/FUND-0002", FORM_TOP),
-	ManualShot("finances/expenses", "/desk/expense/EXP-0001", FORM_TOP),
-	ManualShot("finances/budgets", "/desk/church-budget/BUDGET%202026-01-01%20to%202026-12-31", FORM_TOP),
-	ManualShot("finances/pledges", "/desk/pledge-campaign/PCMP-0001", FORM_TOP),
-	ManualShot("finances/vendors", "/desk/vendor", LIST, height=480),
-	ManualShot("finances/alms", "/desk/alms-request/ALMS-0001", FORM_TOP),
-	ManualShot("ministries/functions", "/desk/function/FUNC-0001", FORM_TOP),
-	ManualShot("ministries/function-check-ins", "/desk/check-in", (".check-in-station",), select_two_wilsons),
-	ManualShot("ministries/function-sign-ups", "/desk/function-sign-up/FSU-000001", FORM_TOP),
-	ManualShot("ministries/ministries", "/desk/ministry/MIN-002", FORM_TOP),
-	ManualShot("ministries/question-sets", "/desk/question-set/QSET-0001", FORM_TWO_SECTIONS),
-	ManualShot("ministries/songs", "/desk/song/SONG-0001", FORM_TOP),
-	ManualShot("ministries/counseling-cases", "/desk/counseling-case/CC-0001", FORM_TOP),
-	ManualShot("missions/missionaries", "/desk/missionary/MISS-001", FORM_TOP),
-	ManualShot("missions/missionary-agencies", "/desk/missionary-agency/MA-001", FORM_TOP),
-	ManualShot("prayers/prayer-request", "/desk/prayer-request/PREQ-0001", FORM_TOP),
-	ManualShot("prayers/prayers", "/desk/prayer/PRAY-0001", FORM_TOP),
-	ManualShot("study/sermons", "/desk/sermon/SRMN-0001", FORM_TOP),
-	ManualShot("study/sermon-handouts", "/desk/sermon-handout/HAND-0001", FORM_TOP),
-	ManualShot("study/bible-memory", "/desk/bible-memory-item/BMEM-000001", FORM_TOP),
+	ManualShot("foundations/weekly-metrics", "/desk/cit-weekly-metrics/CHR-01-2026-11-01", FORM_TOP),
+	ManualShot("finances/collections", "/desk/cit-collection/COLL-0001", FORM_TWO_SECTIONS),
+	ManualShot("finances/funds", "/desk/cit-fund/FUND-0002", FORM_TOP),
+	ManualShot("finances/expenses", "/desk/cit-expense/EXP-0001", FORM_TOP),
+	ManualShot("finances/budgets", "/desk/cit-budget/BUDGET%202026-01-01%20to%202026-12-31", FORM_TOP),
+	ManualShot("finances/pledges", "/desk/cit-pledge-campaign/PCMP-0001", FORM_TOP),
+	ManualShot("finances/vendors", "/desk/cit-vendor", LIST, height=480),
+	ManualShot("finances/alms", "/desk/cit-alms-request/ALMS-0001", FORM_TOP),
+	ManualShot("ministries/events", "/desk/cit-event/EVT-0001", FORM_TOP),
+	ManualShot("ministries/event-check-ins", "/desk/check-in", (".check-in-station",), select_two_wilsons),
+	ManualShot("ministries/event-sign-ups", "/desk/cit-event-sign-up/ESU-000001", FORM_TOP),
+	ManualShot("ministries/ministries", "/desk/cit-ministry/MIN-002", FORM_TOP),
+	ManualShot("ministries/question-sets", "/desk/cit-question-set/QSET-0001", FORM_TWO_SECTIONS),
+	ManualShot("ministries/songs", "/desk/cit-song/SONG-0001", FORM_TOP),
+	ManualShot("ministries/counseling-cases", "/desk/cit-counseling-case/CC-0001", FORM_TOP),
+	ManualShot("missions/missionaries", "/desk/cit-missionary/MISS-001", FORM_TOP),
+	ManualShot("missions/missionary-agencies", "/desk/cit-missionary-agency/MA-001", FORM_TOP),
+	ManualShot("prayers/prayer-request", "/desk/cit-prayer-request/PREQ-0001", FORM_TOP),
+	ManualShot("prayers/prayers", "/desk/cit-prayer/PRAY-0001", FORM_TOP),
+	ManualShot("study/sermons", "/desk/cit-sermon/SRMN-0001", FORM_TOP),
+	ManualShot("study/sermon-handouts", "/desk/cit-sermon-handout/HAND-0001", FORM_TOP),
+	ManualShot("study/bible-memory", "/desk/cit-bible-memory-item/BMEM-000001", FORM_TOP),
 	ManualShot("study/bible-reader", "/desk/bible", PAGE, height=640),
-	ManualShot("study/translations", "/desk/bible-translation", LIST, height=480),
-	ManualShot("communications/church-emails", "/desk/church-email/EML-0001", FORM_TOP),
-	ManualShot("communications/bulletins", "/desk/bulletin/BUL-0001", FORM_TOP),
-	ManualShot("communications/consent", "/desk/communication-consent/CONS-00001", FORM_TOP),
-	ManualShot("operations/rooms", "/desk/room/ROOM-0001", FORM_TOP),
-	ManualShot("operations/room-bookings", "/desk/room-booking/BK-0001", FORM_TOP),
-	ManualShot("operations/assets", "/desk/church-asset/ASSET-0001", FORM_TOP),
+	ManualShot("study/translations", "/desk/cit-bible-translation", LIST, height=480),
+	ManualShot("communications/church-emails", "/desk/cit-email/EML-0001", FORM_TOP),
+	ManualShot("communications/bulletins", "/desk/cit-bulletin/BUL-0001", FORM_TOP),
+	ManualShot("communications/consent", "/desk/cit-communication-consent/CONS-00001", FORM_TOP),
+	ManualShot("operations/rooms", "/desk/cit-room/ROOM-0001", FORM_TOP),
+	ManualShot("operations/room-bookings", "/desk/cit-room-booking/BK-0001", FORM_TOP),
+	ManualShot("operations/assets", "/desk/cit-asset/ASSET-0001", FORM_TOP),
 	ManualShot(
 		"operations/tasks",
-		"/desk/church-task/view/kanban/Church Tasks",
+		"/desk/cit-task/view/kanban/Church Tasks",
 		(".kanban-v2-container",),
 		height=430,
 	),
-	ManualShot("operations/meeting-minutes", "/desk/meeting-minutes/MM-0001", FORM_TOP),
-	ManualShot("operations/locations", "/desk/church-location/view/tree", PAGE, height=480),
+	ManualShot("operations/meeting-minutes", "/desk/cit-meeting-minutes/MM-0001", FORM_TOP),
+	ManualShot("operations/locations", "/desk/cit-location/view/tree", PAGE, height=480),
 	ManualShot("website/website", "/desk/web-page", LIST, height=480),
 	ManualShot("help/search", "/desk/people", (DIALOG,), search_room_bookings, frame=DIALOG),
 	ManualShot("help/keyboard-shortcuts", "/desk/people", (DIALOG,), open_shortcuts, frame=DIALOG),

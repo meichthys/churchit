@@ -1,6 +1,6 @@
 ---
 title: Finances
-workspace: churchit/church_finances/workspace/manual:_finances/manual:_finances.json
+workspace: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 desk_title: 🪙Finances Manual
 ---
 The Finances module keeps the records of the church's money. It records the gifts that come in, in the Sunday collection or online, and the money that goes out as expenses and help for people in need. It keeps a balance for each fund, gives each giver a yearly statement, and tracks pledges and budgets. Churchit is not full accounting software: when your church also uses one, export a journal to it (see [Export to your accounting system](export-to-your-accounting-system.md)).

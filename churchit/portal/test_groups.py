@@ -8,14 +8,14 @@ from unittest import mock
 import frappe
 from frappe.utils import add_days, today
 
-from churchit.church_people.group_api import decide_join_request, join_group, leave_group
-from churchit.church_people.group_meetings import record_group_attendance
+from churchit.cit_people.group_api import decide_join_request, join_group, leave_group
+from churchit.cit_people.group_meetings import record_group_attendance
 from churchit.portal.groups import add_group_file, get_group, get_group_files, get_leader_view, get_my_groups
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
 	ensure_user,
-	make_function,
+	make_event,
 	make_person,
 	make_two_churches,
 )
@@ -47,9 +47,9 @@ class TestPortalGroups(RollbackEachTest):
 		super().setUpClass()
 		_root, cls.church, cls.other_church = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
-		ensure("Group Role", {"role": LEADER_ROLE}, {"role": LEADER_ROLE, "is_leader": 1})
-		ensure("Group Role", {"role": MEMBER_ROLE}, {"role": MEMBER_ROLE, "is_leader": 0})
-		ensure("Group Role", {"role": "Member"})
+		ensure("Cit Group Role", {"role": LEADER_ROLE}, {"role": LEADER_ROLE, "is_leader": 1})
+		ensure("Cit Group Role", {"role": MEMBER_ROLE}, {"role": MEMBER_ROLE, "is_leader": 0})
+		ensure("Cit Group Role", {"role": "Member"})
 		cls.leader, cls.leader_user = cls.make_member("Leader", phone="555 010 0161")
 		cls.co_leader, cls.co_leader_user = cls.make_member("Coleader", phone="555 010 0162")
 		cls.member, cls.member_user = cls.make_member("Member", phone="555 010 0163")
@@ -74,7 +74,7 @@ class TestPortalGroups(RollbackEachTest):
 
 	def setUp(self):
 		super().setUp()
-		frappe.db.set_single_value("People Settings", "member_directory", 1)
+		frappe.db.set_single_value("Cit People Settings", "member_directory", 1)
 		self.group = self.make_group("_Test Portal Open", show_in_portal=1, public=1)
 		self.hidden_group = self.make_group("_Test Portal Hidden", show_in_portal=0, public=0)
 		self.foreign_group = self.make_group(
@@ -87,7 +87,7 @@ class TestPortalGroups(RollbackEachTest):
 	def make_group(self, name, church=None, members=None, **values):
 		group = frappe.get_doc(
 			{
-				"doctype": "Group",
+				"doctype": "Cit Group",
 				"group_name": name,
 				"church": church or self.church,
 				"show_in_portal": 1,
@@ -106,7 +106,7 @@ class TestPortalGroups(RollbackEachTest):
 			{"doctype": "File", "file_name": f"{title}.txt", "content": b"hello", "is_private": 1}
 		).insert()
 		return frappe.get_doc(
-			{"doctype": "Group File", "group": group, "title": title, "attached_file": file.file_url}
+			{"doctype": "Cit Group File", "group": group, "title": title, "attached_file": file.file_url}
 		).insert(ignore_permissions=True)
 
 	def upload(self, user, file_name="_test_portal_upload.txt"):
@@ -122,7 +122,7 @@ class TestPortalGroups(RollbackEachTest):
 		return {row["full_name"]: row for row in get_group(group or self.group)["members"]}
 
 	def make_meeting(self, group, days, **values):
-		return make_function(
+		return make_event(
 			f"_Test Portal Meeting {days}",
 			church=self.church,
 			group=group,
@@ -185,13 +185,13 @@ class TestPortalGroups(RollbackEachTest):
 
 	def test_a_switched_off_page_is_refused(self):
 		frappe.set_user(self.member_user)
-		with mock.patch("churchit.church_website.pages.get_switched_off_pages", return_value={"groups"}):
+		with mock.patch("churchit.cit_website.pages.get_switched_off_pages", return_value={"groups"}):
 			with self.assertRaises(frappe.PermissionError):
 				get_my_groups()
 			with self.assertRaises(frappe.PermissionError):
 				get_group(self.group)
 
-		with mock.patch("churchit.church_website.pages.get_switched_off_pages", return_value={"group-files"}):
+		with mock.patch("churchit.cit_website.pages.get_switched_off_pages", return_value={"group-files"}):
 			with self.assertRaises(frappe.PermissionError):
 				get_group_files()
 
@@ -218,7 +218,7 @@ class TestPortalGroups(RollbackEachTest):
 
 	def test_a_stored_link_that_is_not_a_private_file_is_not_returned(self):
 		self.make_file(self.group)
-		frappe.db.set_value("Group File", {"group": self.group}, "attached_file", "javascript:alert(1)")
+		frappe.db.set_value("Cit Group File", {"group": self.group}, "attached_file", "javascript:alert(1)")
 		frappe.set_user(self.member_user)
 
 		self.assertEqual(get_group(self.group)["files"], [])
@@ -281,7 +281,7 @@ class TestPortalGroups(RollbackEachTest):
 		self.assertEqual(roster[self.member]["group_role"], MEMBER_ROLE)
 		self.assertEqual(group["upcoming"]["has_schedule"], False)
 
-		frappe.db.set_value("Person", self.member, "share_email", 0)
+		frappe.db.set_value("Cit Person", self.member, "share_email", 0)
 		roster = {row["name"]: row for row in get_leader_view(self.group)["groups"][0]["roster"]}
 		self.assertIsNone(roster[self.member]["email"])
 
@@ -401,12 +401,12 @@ class TestPortalGroups(RollbackEachTest):
 
 	def test_the_group_page_shows_a_member_its_living_people_leaders_first(self):
 		departed = make_person("Dee", "_Test Portal Group", church=self.church).name
-		frappe.db.set_value("Person", departed, "is_deceased", 1)
-		group = frappe.get_doc("Group", self.group)
+		frappe.db.set_value("Cit Person", departed, "is_deceased", 1)
+		group = frappe.get_doc("Cit Group", self.group)
 		group.append("members", {"person": departed, "group_role": MEMBER_ROLE})
 		group.save(ignore_permissions=True)
-		frappe.db.set_value("Person", self.leader, "photo", "/files/_test_portal_leader.png")
-		frappe.db.set_value("Person", self.member, "photo", "/private/files/_test_portal_member.png")
+		frappe.db.set_value("Cit Person", self.leader, "photo", "/files/_test_portal_leader.png")
+		frappe.db.set_value("Cit Person", self.member, "photo", "/private/files/_test_portal_member.png")
 
 		people = self.people(self.member_user)
 
@@ -425,7 +425,7 @@ class TestPortalGroups(RollbackEachTest):
 		self.assertNotIn(departed, [row["name"] for row in roster])
 
 	def test_a_person_who_shares_nothing_shows_no_contact_on_the_group_page(self):
-		frappe.db.set_value("Person", self.co_leader, {"share_email": 0, "share_phone": 0})
+		frappe.db.set_value("Cit Person", self.co_leader, {"share_email": 0, "share_phone": 0})
 
 		people = self.people(self.member_user)
 
@@ -433,8 +433,8 @@ class TestPortalGroups(RollbackEachTest):
 		self.assertEqual(people[LEADER]["email"], "_test_portal_group_leader@example.com")
 
 	def test_a_person_hidden_from_the_directory_shows_no_contact_or_photo(self):
-		frappe.db.set_value("Person", self.co_leader, "hide_from_directory", 1)
-		frappe.db.set_value("Person", self.co_leader, "photo", "/files/_test_portal_hidden.png")
+		frappe.db.set_value("Cit Person", self.co_leader, "hide_from_directory", 1)
+		frappe.db.set_value("Cit Person", self.co_leader, "photo", "/files/_test_portal_hidden.png")
 
 		people = self.people(self.member_user)
 
@@ -443,8 +443,8 @@ class TestPortalGroups(RollbackEachTest):
 		self.assertIsNone(people[CO_LEADER]["photo"])
 
 	def test_a_person_the_directory_does_not_list_shows_no_contact(self):
-		ensure("Membership Type", {"type": "Visitor"})
-		frappe.db.set_value("Person", self.co_leader, "membership", "Visitor")
+		ensure("Cit Membership Type", {"type": "Visitor"})
+		frappe.db.set_value("Cit Person", self.co_leader, "membership", "Visitor")
 
 		people = self.people(self.member_user)
 
@@ -452,7 +452,7 @@ class TestPortalGroups(RollbackEachTest):
 		self.assertEqual(people[LEADER]["email"], "_test_portal_group_leader@example.com")
 
 	def test_no_contact_shows_while_the_member_directory_is_off(self):
-		frappe.db.set_single_value("People Settings", "member_directory", 0)
+		frappe.db.set_single_value("Cit People Settings", "member_directory", 0)
 
 		people = self.people(self.member_user)
 
@@ -460,8 +460,8 @@ class TestPortalGroups(RollbackEachTest):
 		self.assertEqual({(row["email"], row["phone"]) for row in people.values()}, {(None, None)})
 
 	def test_a_viewer_the_directory_is_not_for_sees_names_only(self):
-		ensure("Membership Type", {"type": "Visitor"})
-		frappe.db.set_value("Person", self.member, "membership", "Visitor")
+		ensure("Cit Membership Type", {"type": "Visitor"})
+		frappe.db.set_value("Cit Person", self.member, "membership", "Visitor")
 
 		people = self.people(self.member_user)
 
@@ -477,7 +477,7 @@ class TestPortalGroups(RollbackEachTest):
 		self.assertIn((self.member_user, "group-files"), hints(publish))
 		frappe.set_user("Administrator")
 		attached = frappe.get_doc("File", file.name)
-		self.assertEqual((attached.attached_to_doctype, attached.attached_to_name), ("Group File", name))
+		self.assertEqual((attached.attached_to_doctype, attached.attached_to_name), ("Cit Group File", name))
 		self.assertTrue(attached.is_private)
 		frappe.set_user(self.member_user)
 		self.assertTrue(attached.is_downloadable())
@@ -489,7 +489,7 @@ class TestPortalGroups(RollbackEachTest):
 				add_group_file(group, "_Test Portal Refused", file.file_url)
 
 		frappe.set_user("Administrator")
-		self.assertFalse(frappe.db.exists("Group File", {"title": "_Test Portal Refused"}))
+		self.assertFalse(frappe.db.exists("Cit Group File", {"title": "_Test Portal Refused"}))
 
 	def test_a_leader_cannot_share_a_file_they_cannot_open_or_a_public_one(self):
 		staff_file = self.upload("Administrator", "_test_portal_staff_only.txt")
@@ -506,6 +506,6 @@ class TestPortalGroups(RollbackEachTest):
 	def test_no_file_is_shared_while_group_files_is_switched_off(self):
 		file = self.upload(self.leader_user)
 
-		with mock.patch("churchit.church_website.pages.get_switched_off_pages", return_value={"group-files"}):
+		with mock.patch("churchit.cit_website.pages.get_switched_off_pages", return_value={"group-files"}):
 			with self.assertRaises(frappe.PermissionError):
 				add_group_file(self.group, "_Test Portal Off", file.file_url)

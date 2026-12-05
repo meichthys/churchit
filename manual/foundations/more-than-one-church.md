@@ -11,7 +11,7 @@ Grace Church has a main campus and a Downtown campus. The Downtown staff see Dow
 
 ## Turn it on
 
-1. Open **Church Features**, open the **Multi-Church** section, read the warning under it, and tick **Enable Multi-Church**.
+1. Open **Churchit Features**, open the **Multi-Church** section, read the warning under it, and tick **Enable Multi-Church**.
 2. Open [Churches](churches.md) and add each branch, with the main church as its **Parent Church**.
 
 When you save a new branch, a message tells you what the branch needs next. The main church becomes a group when you add its first branch. There is always exactly one main church, the one with no parent.
@@ -20,9 +20,9 @@ Turning Multi-Church on puts the main church on every existing record, and gives
 
 ## Each record belongs to a church
 
-With more than one church, each church-specific record, such as a Person, Family, Prayer Request, Function, Fund, Collection or Bulletin, gets a **Church** field. It shows near the top of the form, as a list filter and as a list column, which helps you tell apart records with the same name in two churches.
+With more than one church, each church-specific record, such as a Person, Family, Prayer Request, Event, Fund, Collection or Bulletin, gets a **Church** field. It shows near the top of the form, as a list filter and as a list column, which helps you tell apart records with the same name in two churches.
 
-- New records get the church of the person who saves them. A record that belongs to another record takes its church, such as a sign-up from its function, or a care request from its person. A family belongs to the church of its Primary Contact.
+- New records get the church of the person who saves them. A record that belongs to another record takes its church, such as a sign-up from its event, or a care request from its person. A family belongs to the church of its Primary Contact.
 
 - You can add such a record only for a record of your own church or a shared one. You cannot book another church's room, spend from its fund, or record a care request or a prayer for its people.
 
@@ -30,13 +30,13 @@ With more than one church, each church-specific record, such as a Person, Family
 
 ## Share a record with every church
 
-Some records can be shared with every church: songs, sermons, sermon series and handouts, beliefs, question sets, vendors, rooms, locations, assets, functions, meeting minutes, funds and ministries. Each has a **Shared with All Churches** box. Sharing is one record at a time: nothing is shared until someone ticks the box on that record. A new Belief starts shared, because most branches share the main church's statement of faith. A branch that differs unticks it and writes its own.
+Some records can be shared with every church: songs, sermons, sermon series and handouts, beliefs, question sets, vendors, rooms, locations, assets, events, meeting minutes, funds and ministries. Each has a **Shared with All Churches** box. Sharing is one record at a time: nothing is shared until someone ticks the box on that record. A new Belief starts shared, because most branches share the main church's statement of faith. A branch that differs unticks it and writes its own.
 
 - Tick it, and every church can see and use the record. The Church field disappears, and **Shared By** names the church that shared it. Filter a list by Shared By to separate what you shared from what was shared with you.
 
 - Only the church that shared a record can stop sharing it or delete it. Untick the box there, and the record goes back to that church, with anything attached to it, such as the bookings of a shared room. A branch that no longer wants something has to ask the church that shared it.
 
-- Anything attached to a shared record is shared too, such as a booking of a shared room or a sign-up for a shared function, so every church sees the same calendar and the same list of names.
+- Anything attached to a shared record is shared too, such as a booking of a shared room or a sign-up for a shared event, so every church sees the same calendar and the same list of names.
 
 - Gifts and expenses are never shared. Each keeps the church that gave or spent it, so every report shows a church only its own money. A shared fund shows its joint balance to every church that can see it.
 
@@ -46,9 +46,9 @@ A [Budget](../finances/budgets.md) tracks the spending of its own church. Tick *
 
 ## Settings that every church shares
 
-Some settings serve every church: **Church Features**, **People Settings**, and the defaults in **Giving Settings**, **Check-In Settings** and **Bulletin Settings**. Only someone who works across every church (a user of the main church, or a user with no church) can change them. Branch staff see these pages as read-only, except for the rows of their own church under Payment Gateways, Wording Per Church, Printers Per Church and Sections Per Church.
+Some settings serve every church: **Churchit Features**, **People Settings**, and the defaults in **Giving Settings**, **Check-In Settings** and **Bulletin Settings**. Only someone who works across every church (a user of the main church, or a user with no church) can change them. Branch staff see these pages as read-only, except for the rows of their own church under Payment Gateways, Wording Per Church, Printers Per Church and Sections Per Church.
 
-Lookups such as Member Status, Membership Type, Expense Type and Function Type are shared too. Only someone who works across every church can add or change one: a branch asks the main church.
+Lookups such as Member Status, Membership Type, Expense Type and Event Type are shared too. Only someone who works across every church can add or change one: a branch asks the main church.
 
 What each church shows on the website, such as its own About text and photo on the Locations page, is in the Website manual. With more than one church, tick **Publish** on each church that should appear on the website.
 
@@ -66,7 +66,7 @@ Everyone sees the records of their own church, and nothing of the others. Someon
 
 - Prayer, care, counseling, visits and giving stay with each church. While the directory is shared, finance and care staff of another church can see a person's Giving and Care figures in lists and reports, but not on the Person form, and Check-In, People Editor and Church Manager users of every church can read Medical Notes.
 
-To keep each church's people and families, and those details, inside each church, tick **Keep People and Families Private to Each Church** in **Church Features**. The Check-In Station still finds everyone at a function shared with all churches. Church Manager, Church Staff and Church People Editor users of every church can still read addresses.
+To keep each church's people and families, and those details, inside each church, tick **Keep People and Families Private to Each Church** in **Churchit Features**. The Check-In Station still finds everyone at an event shared with all churches. Church Manager, Church Staff and Church People Editor users of every church can still read addresses.
 
 ## Which church a person sees
 

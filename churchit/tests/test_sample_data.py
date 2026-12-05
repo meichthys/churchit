@@ -19,54 +19,60 @@ from frappe.permissions import add_user_permission
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils import add_days, background_jobs, get_first_day_of_week, getdate, today
 
-from churchit.church_finances.doctype.giving_statement.giving_statement import generate_statements
-from churchit.church_people import household
-from churchit.church_people.dashboard_chart_source.life_events import life_events
-from churchit.church_people.report.person_anniversaries_this_month import (
+from churchit.cit_finances.doctype.cit_giving_statement.cit_giving_statement import generate_statements
+from churchit.cit_people import household
+from churchit.cit_people.dashboard_chart_source.life_events import life_events
+from churchit.cit_people.report.person_anniversaries_this_month import (
 	person_anniversaries_this_month as anniversaries_this_month,
 )
-from churchit.church_people.report.person_positions_ending_this_month import (
+from churchit.cit_people.report.person_positions_ending_this_month import (
 	person_positions_ending_this_month as positions_ending_this_month,
 )
 from churchit.dashboard import count_people
 from churchit.setup import sample_data
-from churchit.tests.helpers import ensure_root_church, ensure_user, make_person
+from churchit.tests.helpers import (
+	RollbackEachTest,
+	ensure_root_church,
+	ensure_user,
+	make_person,
+	make_translation,
+)
 
 # One or two doctypes per module, enough to prove each section of the loader ran.
 SEEDED_DOCTYPES = (
-	"Person",
-	"Family",
-	"Missionary",
-	"Missionary Agency",
-	"Fund",
-	"Expense",
-	"Collection",
-	"Church Budget",
-	"Function",
-	"Group",
-	"Ministry",
-	"Prayer Request",
-	"Prayer",
-	"Bible Memory Item",
-	"Sermon",
-	"Belief",
-	"Church Location",
-	"Room",
-	"Church Asset",
-	"Church Task",
-	"Song",
-	"Meeting Minutes",
-	"Weekly Metrics",
-	"Pledge Campaign",
-	"Pledge",
-	"Question Set",
-	"Form Response",
-	"Function Sign-Up",
-	"Group Join Request",
-	"Pickup Restriction",
-	"Background Check",
-	"Sermon Handout",
-	"Bulletin",
+	"Cit Person",
+	"Cit Family",
+	"Cit Missionary",
+	"Cit Missionary Agency",
+	"Cit Fund",
+	"Cit Expense",
+	"Cit Collection",
+	"Cit Budget",
+	"Cit Event",
+	"Cit Group",
+	"Cit Ministry",
+	"Cit Prayer Request",
+	"Cit Prayer",
+	"Cit Bible Memory Item",
+	"Cit Sermon",
+	"Cit Belief",
+	"Cit Location",
+	"Cit Room",
+	"Cit Asset",
+	"Cit Task",
+	"Cit Song",
+	"Cit Meeting Minutes",
+	"Cit Weekly Metrics",
+	"Cit Pledge Campaign",
+	"Cit Pledge",
+	"Cit Question Set",
+	"Cit Form Response",
+	"Cit Event Sign-Up",
+	"Cit Group Join Request",
+	"Cit Pickup Restriction",
+	"Cit Background Check",
+	"Cit Sermon Handout",
+	"Cit Bulletin",
 )
 
 
@@ -76,7 +82,7 @@ def counts():
 
 def get_database_state() -> dict:
 	"""Every table's row count, the Series counters, the Singles values and the default Church."""
-	church = frappe.db.get_value("Church", ensure_root_church(), "*", as_dict=True)
+	church = frappe.db.get_value("Cit Church", ensure_root_church(), "*", as_dict=True)
 	return {
 		"rows": {
 			table: frappe.db.sql(f"select count(*) from `{table}`")[0][0]
@@ -155,6 +161,9 @@ class TestSampleDataLoader(FrappeTestCase):
 	@classmethod
 	def setUpClass(cls):
 		super().setUpClass()
+		# A new site has no translation until the setup wizard adds the ones the church picks.
+		translation = make_translation(cls, "_TSD", [("JHN", 3, 16, "For God so loved the world.")])
+		frappe.db.set_value("Cit Church", ensure_root_church(), "default_bible_translation", translation)
 		sample_data.create_sample_data()
 
 	def test_seeds_every_module(self):
@@ -164,9 +173,9 @@ class TestSampleDataLoader(FrappeTestCase):
 	def test_a_renamed_church_still_loads(self):
 		"""The church renames the starter church first thing; create and delete find the root church, not a name."""
 		root = ensure_root_church()
-		old_name = frappe.db.get_value("Church", root, "church_name")
-		frappe.db.set_value("Church", root, "church_name", "_Test Renamed Church")
-		self.addCleanup(frappe.db.set_value, "Church", root, "church_name", old_name)
+		old_name = frappe.db.get_value("Cit Church", root, "church_name")
+		frappe.db.set_value("Cit Church", root, "church_name", "_Test Renamed Church")
+		self.addCleanup(frappe.db.set_value, "Cit Church", root, "church_name", old_name)
 
 		self.assertEqual(sample_data.get_root_church(), root)
 		sample_data.create_sample_data()
@@ -205,7 +214,7 @@ class TestSampleDataLoader(FrappeTestCase):
 	def test_demo_logins_are_linked_to_their_person(self):
 		for email, person, _role_profile in sample_data._SAMPLE_USERS:
 			self.assertTrue(frappe.db.exists("User", email), f"{email} was not created")
-			linked = frappe.db.get_value("Person", {"user": email}, "full_name")
+			linked = frappe.db.get_value("Cit Person", {"user": email}, "full_name")
 			self.assertEqual(linked, person, f"{email} is linked to the wrong Person")
 
 	def test_demo_logins_cover_both_staff_and_a_plain_member(self):
@@ -220,9 +229,9 @@ class TestSampleDataLoader(FrappeTestCase):
 		self.assertEqual(set(types.values()), {"System User"})
 
 	def test_the_member_has_giving_to_show_on_a_statement(self):
-		person = frappe.db.get_value("Person", {"user": sample_data._CHURCH_MEMBER_EMAIL}, "name")
+		person = frappe.db.get_value("Cit Person", {"user": sample_data._CHURCH_MEMBER_EMAIL}, "name")
 		self.assertTrue(
-			frappe.db.exists("Donation", {"person": person, "parenttype": "Collection"}),
+			frappe.db.exists("Cit Donation", {"person": person, "parenttype": "Cit Collection"}),
 			"the demo member needs gifts, or their statement renders empty",
 		)
 
@@ -233,7 +242,7 @@ class TestSampleDataLoader(FrappeTestCase):
 			self.assertTrue(rows, f"{report.__name__} is empty after loading sample data")
 
 	def test_a_group_is_public_so_the_portal_has_something_to_join(self):
-		self.assertTrue(frappe.db.exists("Group", {"public": 1, "show_in_portal": 1}))
+		self.assertTrue(frappe.db.exists("Cit Group", {"public": 1, "show_in_portal": 1}))
 
 	def test_the_members_page_waits_for_the_church_to_publish_it(self):
 		sample_data._delete_members_page()
@@ -254,8 +263,8 @@ class TestSampleDataLoader(FrappeTestCase):
 			self.assertTrue(calculate_previous_result(doc, doc.filters_json), card)
 
 	def test_collections_are_submitted_so_funds_carry_a_balance(self):
-		self.assertTrue(frappe.db.exists("Collection", {"docstatus": 1}))
-		self.assertTrue(any(frappe.get_all("Fund", pluck="balance")))
+		self.assertTrue(frappe.db.exists("Cit Collection", {"docstatus": 1}))
+		self.assertTrue(any(frappe.get_all("Cit Fund", pluck="balance")))
 
 	def test_both_members_cards_count_the_same_people(self):
 		"""The Summary card counted every active person, Regular Attenders too."""
@@ -268,32 +277,34 @@ class TestSampleDataLoader(FrappeTestCase):
 
 	def test_the_demo_login_lands_in_a_lived_in_portal(self):
 		"""Every card on the member portal has something for the demo login to show."""
-		demo = frappe.db.get_value("Person", {"user": sample_data._DEMO_EMAIL}, "name")
+		demo = frappe.db.get_value("Cit Person", {"user": sample_data._DEMO_EMAIL}, "name")
 		self.assertTrue(demo, "the demo login must be linked to a Person")
 		checks = {
-			"group membership": ("Group Member", {"person": demo, "parenttype": "Group"}),
-			"past attendance": ("Function Attendance", {"person": demo, "parenttype": "Function"}),
-			"check-in": ("Function Check-In", {"person": demo}),
+			"group membership": ("Cit Group Member", {"person": demo, "parenttype": "Cit Group"}),
+			"past attendance": ("Cit Event Attendance", {"person": demo, "parenttype": "Cit Event"}),
+			"check-in": ("Cit Event Check-In", {"person": demo}),
 			"ministry team role": (
-				"Ministry Team Position Person",
-				{"person": demo, "parenttype": "Ministry Team Position"},
+				"Cit Ministry Team Position Person",
+				{"person": demo, "parenttype": "Cit Ministry Team Position"},
 			),
-			"prayer request": ("Prayer Request", {"owner": sample_data._DEMO_EMAIL}),
-			"Bible memory": ("Bible Memory Item", {"user": sample_data._DEMO_EMAIL}),
-			"pledge": ("Pledge", {"person": demo}),
-			"donation": ("Donation", {"person": demo, "parenttype": "Collection"}),
-			"giving statement": ("Giving Statement", {"person": demo}),
+			"prayer request": ("Cit Prayer Request", {"owner": sample_data._DEMO_EMAIL}),
+			"Bible memory": ("Cit Bible Memory Item", {"user": sample_data._DEMO_EMAIL}),
+			"pledge": ("Cit Pledge", {"person": demo}),
+			"donation": ("Cit Donation", {"person": demo, "parenttype": "Cit Collection"}),
+			"giving statement": ("Cit Giving Statement", {"person": demo}),
 		}
 		for label, (doctype, filters) in checks.items():
 			self.assertTrue(frappe.db.exists(doctype, filters), f"demo login has no {label}")
 
 	def test_the_demo_giving_statement_has_lines_from_its_collections(self):
-		demo = frappe.db.get_value("Person", {"user": sample_data._DEMO_EMAIL}, "name")
+		demo = frappe.db.get_value("Cit Person", {"user": sample_data._DEMO_EMAIL}, "name")
 		statement = frappe.db.get_value(
-			"Giving Statement", {"person": demo, "from_date": "2025-01-01", "to_date": "2025-12-31"}, "name"
+			"Cit Giving Statement",
+			{"person": demo, "from_date": "2025-01-01", "to_date": "2025-12-31"},
+			"name",
 		)
 		self.assertTrue(statement)
-		doc = frappe.get_doc("Giving Statement", statement)
+		doc = frappe.get_doc("Cit Giving Statement", statement)
 		self.assertTrue(doc.lines, "the 2025 statement has no donation lines")
 		self.assertEqual(doc.total_amount, sum(line.amount for line in doc.lines))
 
@@ -335,19 +346,19 @@ class TestSampleDataRoundTrip(FrappeTestCase):
 			for message in frappe.get_message_log()
 			if message.get("title") == "Negative Fund Balance"
 		]
-		cls.negative_funds = frappe.get_all("Fund", filters={"balance": ["<", 0]}, pluck="fund")
+		cls.negative_funds = frappe.get_all("Cit Fund", filters={"balance": ["<", 0]}, pluck="fund")
 		cls.jobs.run()
 		cls.queued_emails = frappe.db.count("Email Queue") - cls.before["rows"]["tabEmail Queue"]
-		cls.check_in_cards = frappe.db.count("Follow-up Card", {"source_type": "Function Check-In"})
+		cls.check_in_cards = frappe.db.count("Cit Follow-up Card", {"source_type": "Cit Event Check-In"})
 		sample_families = frappe.get_all(
-			"Family",
+			"Cit Family",
 			{"family_name": ["in", [name for name, _members in sample_data._FAMILIES]]},
 			pluck="name",
 		)
 		cls.spouse_roles = frappe.get_all(
-			"Family Members",
+			"Cit Family Members",
 			filters={
-				"parenttype": "Family",
+				"parenttype": "Cit Family",
 				"parent": ["in", sample_families],
 				"relationship_to_primary_contact": ["in", ["Husband", "Wife"]],
 			},
@@ -355,30 +366,32 @@ class TestSampleDataRoundTrip(FrappeTestCase):
 		)
 		cls.charts_with_data = cls.get_charts_with_data()
 		cls.this_week = frappe.get_all(
-			"Weekly Metrics",
+			"Cit Weekly Metrics",
 			{"week_start": get_first_day_of_week(today())},
 			["people_in_groups"],
 		)
-		cls.people_in_groups = frappe.db.count("Person", {"group_count": [">", 0]})
+		cls.people_in_groups = frappe.db.count("Cit Person", {"group_count": [">", 0]})
 		cls.johnson_salutation = household.salutation(
-			frappe.db.get_value("Family", {"family_name": "Johnson - Robert"})
+			frappe.db.get_value("Cit Family", {"family_name": "Johnson - Robert"})
 		)
 		cls.home_addresses = frappe.get_all(
 			"Address", {"address_title": ["in", list(sample_data._HOME_ADDRESSES)]}, pluck="name"
 		)
-		cls.linked_home_addresses = frappe.db.count("Postal Address", {"address": ["in", cls.home_addresses]})
+		cls.linked_home_addresses = frappe.db.count(
+			"Cit Postal Address", {"address": ["in", cls.home_addresses]}
+		)
 		generate_statements("2000-01-01", "2100-12-31")
-		cls.statements = frappe.db.count("Giving Statement")
-		cls.draft_expense = bool(frappe.db.exists("Expense", {"docstatus": 0}))
-		cls.submitted_expense = bool(frappe.db.exists("Expense", {"docstatus": 1}))
-		cls.function_type = cls.add_records_a_user_would_make()
+		cls.statements = frappe.db.count("Cit Giving Statement")
+		cls.draft_expense = bool(frappe.db.exists("Cit Expense", {"docstatus": 0}))
+		cls.submitted_expense = bool(frappe.db.exists("Cit Expense", {"docstatus": 1}))
+		cls.event_type = cls.add_records_a_user_would_make()
 		# The first wipe took every record of these, so assignments on them are the sample's.
 		cls.assignments = frappe.get_all(
 			"ToDo",
 			filters={
 				"reference_type": [
 					"in",
-					["Person", "Alms Request", "Prayer Request", "Church Task", "Function"],
+					["Cit Person", "Cit Alms Request", "Cit Prayer Request", "Cit Task", "Cit Event"],
 				]
 			},
 			pluck="name",
@@ -406,15 +419,17 @@ class TestSampleDataRoundTrip(FrappeTestCase):
 	@classmethod
 	def add_records_a_user_would_make(cls):
 		"""Records nothing seeds but that link to sample records, so the wipe has to take them too."""
-		person = frappe.get_all("Person", limit=1, pluck="name")[0]
-		fund = frappe.get_all("Fund", limit=1, pluck="name")[0]
-		function = frappe.get_all("Function", limit=1, pluck="name")[0]
-		check_type = frappe.get_all("Background Check Type", limit=1, pluck="name")[0]
-		frappe.get_doc({"doctype": "Bulletin", "function": function}).insert()
-		frappe.get_doc({"doctype": "Online Donation", "person": person, "fund": fund, "amount": 5}).insert()
+		person = frappe.get_all("Cit Person", limit=1, pluck="name")[0]
+		fund = frappe.get_all("Cit Fund", limit=1, pluck="name")[0]
+		event = frappe.get_all("Cit Event", limit=1, pluck="name")[0]
+		check_type = frappe.get_all("Cit Background Check Type", limit=1, pluck="name")[0]
+		frappe.get_doc({"doctype": "Cit Bulletin", "event": event}).insert()
+		frappe.get_doc(
+			{"doctype": "Cit Online Donation", "person": person, "fund": fund, "amount": 5}
+		).insert()
 		frappe.get_doc(
 			{
-				"doctype": "Background Check",
+				"doctype": "Cit Background Check",
 				"person": person,
 				"check_type": check_type,
 				"status": "Requested",
@@ -422,9 +437,9 @@ class TestSampleDataRoundTrip(FrappeTestCase):
 			}
 		).insert()
 
-		function_type = frappe.get_all("Function Type", limit=1, pluck="name")[0]
-		frappe.db.set_value("Function Type", function_type, "template_function", function)
-		return function_type
+		event_type = frappe.get_all("Cit Event Type", limit=1, pluck="name")[0]
+		frappe.db.set_value("Cit Event Type", event_type, "template_event", event)
+		return event_type
 
 	def test_both_spouses_of_a_sample_household_are_adults(self):
 		"""Setting the primary contact before the spouse link made each wife an Other Adult."""
@@ -471,7 +486,7 @@ class TestSampleDataRoundTrip(FrappeTestCase):
 		# Ministry is the one step with a filter: the General ministry predates the
 		# sample data and is meant to survive.
 		remaining = [
-			doctype for doctype in SEEDED_DOCTYPES if doctype != "Ministry" and frappe.db.count(doctype)
+			doctype for doctype in SEEDED_DOCTYPES if doctype != "Cit Ministry" and frappe.db.count(doctype)
 		]
 		self.assertEqual(remaining, [])
 		self.assertFalse(frappe.db.exists("User", sample_data._CHURCH_MANAGER_EMAIL))
@@ -483,19 +498,19 @@ class TestSampleDataRoundTrip(FrappeTestCase):
 
 	def test_delete_leaves_the_church_saveable(self):
 		"""The Church survives the wipe; a link left pointing into it would strand the record."""
-		frappe.get_doc("Church", ensure_root_church()).save(ignore_permissions=True)
+		frappe.get_doc("Cit Church", ensure_root_church()).save(ignore_permissions=True)
 
 	def test_delete_removes_statements_issued_from_sample_giving(self):
 		"""Statements are generated, not seeded, but link to sample people, families
 		and funds; leaving them behind strands those links as raw IDs."""
 		self.assertTrue(self.statements, "the sample giving issued no statements to wipe")
-		self.assertEqual(frappe.db.count("Giving Statement"), 0)
+		self.assertEqual(frappe.db.count("Cit Giving Statement"), 0)
 
 	def test_delete_removes_records_that_users_make_from_sample_data(self):
 		"""Not seeded, but they link to sample records and would otherwise dangle."""
-		for doctype in ("Bulletin", "Online Donation", "Background Check"):
+		for doctype in ("Cit Bulletin", "Cit Online Donation", "Cit Background Check"):
 			self.assertEqual(frappe.db.count(doctype), 0, doctype)
-		self.assertFalse(frappe.db.get_value("Function Type", self.function_type, "template_function"))
+		self.assertFalse(frappe.db.get_value("Cit Event Type", self.event_type, "template_event"))
 
 	def test_delete_removes_the_assignments(self):
 		self.assertTrue(self.assignments, "the sample data assigned nothing to wipe")
@@ -504,7 +519,7 @@ class TestSampleDataRoundTrip(FrappeTestCase):
 	def test_delete_removes_draft_and_submitted_expenses_alike(self):
 		self.assertTrue(self.draft_expense, "the sample data seeded no draft expense to wipe")
 		self.assertTrue(self.submitted_expense, "the sample data seeded no submitted expense to wipe")
-		self.assertEqual(frappe.db.count("Expense"), 0)
+		self.assertEqual(frappe.db.count("Cit Expense"), 0)
 
 
 # Tables that keep rows about a Person: (doctype, the field naming the doctype, the field naming the record).
@@ -532,7 +547,7 @@ class TestDeleteClearsOldHistory(FrappeTestCase):
 		sample_data.delete_sample_data()
 		cls.jobs.run()
 		cls.person_rows = {
-			doctype: frappe.db.count(doctype, {type_field: "Person"})
+			doctype: frappe.db.count(doctype, {type_field: "Cit Person"})
 			for doctype, type_field, _ in PERSON_HISTORY
 		}
 		cls.new_person = make_person("_Test New Person").name
@@ -544,14 +559,14 @@ class TestDeleteClearsOldHistory(FrappeTestCase):
 		# Frappe keeps no Version of a save in a test unless asked.
 		person.save(ignore_permissions=True, ignore_version=False)
 		person.add_comment("Comment", "Asked about the membership class.")
-		church_link = [{"link_doctype": "Church", "link_name": ensure_root_church()}]
+		church_link = [{"link_doctype": "Cit Church", "link_name": ensure_root_church()}]
 		kept, dropped = (
 			frappe.get_doc(
 				{
 					"doctype": "Communication",
 					"communication_medium": "Email",
 					"subject": subject,
-					"reference_doctype": "Person",
+					"reference_doctype": "Cit Person",
 					"reference_name": person.name,
 					"timeline_links": links,
 				}
@@ -562,9 +577,9 @@ class TestDeleteClearsOldHistory(FrappeTestCase):
 		)
 		# As on a site where Frappe's clean-up job for the delete never ran.
 		with patch("frappe.enqueue"):
-			frappe.delete_doc("Person", person.name, force=True, ignore_permissions=True)
+			frappe.delete_doc("Cit Person", person.name, force=True, ignore_permissions=True)
 		for doctype, type_field, name_field in PERSON_HISTORY:
-			assert frappe.db.exists(doctype, {type_field: "Person", name_field: person.name}), doctype
+			assert frappe.db.exists(doctype, {type_field: "Cit Person", name_field: person.name}), doctype
 		return person.name, kept, dropped
 
 	def test_the_next_person_takes_the_old_number(self):
@@ -577,14 +592,14 @@ class TestDeleteClearsOldHistory(FrappeTestCase):
 		self.assertFalse(frappe.db.exists("Communication", self.dropped))
 		self.assertIsNone(frappe.db.get_value("Communication", self.kept, "reference_name"))
 		links = frappe.get_all("Communication Link", {"parent": self.kept}, pluck="link_doctype")
-		self.assertEqual(links, ["Church"])
+		self.assertEqual(links, ["Cit Church"])
 
 
 class TestDeleteSampleUsers(FrappeTestCase):
 	def test_no_permission_log_row_of_a_sample_users_permission_is_left(self):
 		email = ensure_user("_test_sample_user@example.com", "_Test Sample", roles=())
 		# On a multi-church site the new login already holds the root church, and this adds nothing.
-		add_user_permission("Church", ensure_root_church(), email, ignore_permissions=True)
+		add_user_permission("Cit Church", ensure_root_church(), email, ignore_permissions=True)
 		permissions = frappe.get_all("User Permission", {"user": email}, pluck="name")
 		for permission in permissions:
 			self.assertTrue(frappe.db.exists("Permission Log", {"for_document": permission}))
@@ -617,6 +632,38 @@ class TestSampleDataStatus(FrappeTestCase):
 		frappe.set_user(ensure_user("_test_sample_member@example.com", "_Test Member"))
 		with self.assertRaises(frappe.PermissionError):
 			sample_data.get_status()
+
+
+class TestSampleBibleMemory(RollbackEachTest):
+	"""Sample Bible Memory is in the church's default translation, and a site with none gets none."""
+
+	def setUp(self):
+		super().setUp()
+		ensure_user(sample_data._DEMO_EMAIL, "Demo")
+		self.church = ensure_root_church()
+
+	def test_the_passages_are_in_the_default_translation(self):
+		translation = frappe.get_doc(
+			{
+				"doctype": "Cit Bible Translation",
+				"abbreviation": "_TSM",
+				"translation": "_Test",
+				"source": "User Import",
+			}
+		).insert(ignore_permissions=True)
+		frappe.db.set_value("Cit Church", self.church, "default_bible_translation", translation.name)
+		sample_data._create_bible_memory_items()
+		self.assertTrue(
+			frappe.db.exists(
+				"Cit Bible Memory Item", {"user": sample_data._DEMO_EMAIL, "translation": "_TSM"}
+			)
+		)
+
+	def test_a_site_with_no_translation_gets_none(self):
+		frappe.db.set_value("Cit Church", self.church, "default_bible_translation", None)
+		before = frappe.db.count("Cit Bible Memory Item")
+		sample_data._create_bible_memory_items()
+		self.assertEqual(frappe.db.count("Cit Bible Memory Item"), before)
 
 
 class TestThisWeekIn(FrappeTestCase):

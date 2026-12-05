@@ -13,4 +13,4 @@ After a user signs in, a card at the bottom of the page offers the app:
 - On an iPhone or iPad, the card tells the user to tap **Share**, then **Add to Home Screen**.
 - Some browsers, such as Firefox on a computer, cannot install apps, so they show no card.
 
-**Not now** hides the card on that device for 30 days. A user can install the app at any time: staff click **Install App** in the user menu, and members click **Install** on the Preferences page of the member portal. To stop the card from showing by itself, clear **Offer to Install the App** in the App section of **Church Features**.
+**Not now** hides the card on that device for 30 days. A user can install the app at any time: staff click **Install App** in the user menu, and members click **Install** on the Preferences page of the member portal. To stop the card from showing by itself, clear **Offer to Install the App** in the App section of **Churchit Features**.

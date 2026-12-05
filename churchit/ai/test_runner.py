@@ -18,7 +18,7 @@ from churchit.ai.exposure import get_ai_action_lines
 from churchit.ai.flow_models import LABEL_FIELD
 from churchit.ai.private_doctypes import fill_private_doctypes
 from churchit.ai.switch import SETTINGS, extend_bootinfo, has_flow
-from churchit.church_foundations.church_access import set_user_church
+from churchit.cit_foundations.church_access import set_user_church
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_two_churches
 
 STAFF = "_test_runner_staff@example.com"
@@ -257,22 +257,27 @@ class TestStart(FlowRunnerTestCase):
 
 	def test_a_may_train_model_is_refused_for_a_people_prompt(self):
 		self.set_labels("May train", "Local")
-		self.assertRaisesRegex(frappe.PermissionError, "labelled May train", self.start, sends=("Person",))
+		self.assertRaisesRegex(
+			frappe.PermissionError, "labelled May train", self.start, sends=("Cit Person",)
+		)
 		self.assertEqual(self.start()[1], WRITER, "A prompt with no church records runs on any label")
 
 		self.set_labels("No training", "Local")
-		self.assertEqual(self.start(sends=("Person",))[1], WRITER)
+		self.assertEqual(self.start(sends=("Cit Person",))[1], WRITER)
 
 	def test_a_private_doctype_goes_to_private_work_and_needs_zero_retention_or_local(self):
-		self.assertIn("Care Request", runner.get_private_doctypes())
+		self.assertIn("Cit Care Request", runner.get_private_doctypes())
 		self.set_labels("Local", "No training")
 		self.assertRaisesRegex(
-			frappe.PermissionError, "churchit/Private Work", self.start, sends=("Person", "Care Request")
+			frappe.PermissionError,
+			"churchit/Private Work",
+			self.start,
+			sends=("Cit Person", "Cit Care Request"),
 		)
 
 		for label in ("Zero retention", "Local"):
 			self.set_labels("May train", label)
-			self.assertEqual(self.start(sends=("Person", "Care Request"))[1], PRIVATE_WORK)
+			self.assertEqual(self.start(sends=("Cit Person", "Cit Care Request"))[1], PRIVATE_WORK)
 
 	def test_start_refuses_while_ai_is_off_and_for_a_website_user(self):
 		set_ai(0)

@@ -101,7 +101,7 @@ frappe.ready(function () {
 	frappe.call({
 		method: 'churchit.www.register.get_attendee_choices',
 		type: 'GET',
-		args: churchit.with_church({ function: {{ function.name | tojson }} }),
+		args: churchit.with_church({ event: {{ event.name | tojson }} }),
 		callback: function (r) {
 			const choices = r.message || {};
 			selections = choices.selections || [];

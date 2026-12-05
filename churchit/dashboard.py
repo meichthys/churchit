@@ -19,32 +19,32 @@ from frappe.utils import (
 	getdate,
 )
 
-from churchit.church_people import smart_lists
 from churchit.church_scope import church_query_filters, scoped
+from churchit.cit_people import smart_lists
 
 
 @frappe.whitelist(methods=["GET", "POST"])
 def count_weekly_attendance() -> dict:
-	"""Number card: the attendance totals of this week's Functions so far, in the reader's churches. Reads only.
+	"""Number card: the attendance totals of this week's Events so far, in the reader's churches. Reads only.
 
 	The week starts on the site's first day of the week, as the Weekly Metrics rows and the Attendance by Week
 	chart do, and `attendance_total` is the one counted rule.
 	"""
-	frappe.has_permission("Function", "report", throw=True)
+	frappe.has_permission("Cit Event", "report", throw=True)
 	today = getdate()
 	week_start = get_first_day_of_week(today)
 
-	Function = frappe.qb.DocType("Function")
+	Event = frappe.qb.DocType("Cit Event")
 	query = (
-		frappe.qb.from_(Function)
-		.select(Sum(Function.attendance_total))
-		.where(Function.start_date[week_start:today] & (Function.auto_repeat == 0))
+		frappe.qb.from_(Event)
+		.select(Sum(Event.attendance_total))
+		.where(Event.start_date[week_start:today] & (Event.auto_repeat == 0))
 	)
 
 	return {
-		"value": cint(scoped(query, Function, {}).run()[0][0]),
+		"value": cint(scoped(query, Event, {}).run()[0][0]),
 		"fieldtype": "Int",
-		"route": ["List", "Function"],
+		"route": ["List", "Cit Event"],
 		"route_options": {"start_date": ["between", [str(week_start), str(today)]], "auto_repeat": 0},
 	}
 
@@ -52,13 +52,13 @@ def count_weekly_attendance() -> dict:
 @frappe.whitelist(methods=["GET", "POST"])
 def count_people(filters: str | list | dict | None = None) -> dict:
 	"""Number card: people matching the card's filters in the reader's churches. Reads only."""
-	return count_in_readers_churches("Person", filters)
+	return count_in_readers_churches("Cit Person", filters)
 
 
 @frappe.whitelist(methods=["GET", "POST"])
 def count_families(filters: str | list | dict | None = None) -> dict:
 	"""Number card: families matching the card's filters in the reader's churches. Reads only."""
-	return count_in_readers_churches("Family", filters)
+	return count_in_readers_churches("Cit Family", filters)
 
 
 def count_people_in_list(report_name: str) -> dict:
@@ -77,8 +77,8 @@ def count_people_in_list(report_name: str) -> dict:
 			"route_options": {},
 		}
 
-	count = count_in_readers_churches("Person", frappe.parse_json(report.json).get("filters"))
-	count["route"] = ["List", "Person", "Report", report_name]
+	count = count_in_readers_churches("Cit Person", frappe.parse_json(report.json).get("filters"))
+	count["route"] = ["List", "Cit Person", "Report", report_name]
 	count["route_options"] = {field: list(condition) for field, condition in church_query_filters({}).items()}
 	return count
 

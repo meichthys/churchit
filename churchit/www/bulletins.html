@@ -1,6 +1,6 @@
 {% extends "templates/web.html" %}
 
-{% block title %}{{ doc.function_name | e }}{% endblock %}
+{% block title %}{{ doc.event_name | e }}{% endblock %}
 
 {% block head_include %}
 <style>
@@ -27,7 +27,7 @@
 {% block page_content %}
 <div class="digital-bulletin-links">
 	<a class="btn btn-default btn-sm" href="/bulletins">{{ _("All bulletins") }}</a>
-	<a class="btn btn-default btn-sm" href="/api/method/churchit.church_communications.doctype.bulletin.bulletin.download_pdf?name={{ doc.name | urlencode }}">{{ _("Download PDF") }}</a>
+	<a class="btn btn-default btn-sm" href="/api/method/churchit.cit_communications.doctype.cit_bulletin.cit_bulletin.download_pdf?name={{ doc.name | urlencode }}">{{ _("Download PDF") }}</a>
 </div>
 <div class="digital-bulletin">
 	{% include "churchit/templates/print_formats/bulletin.html" %}

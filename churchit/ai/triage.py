@@ -41,18 +41,18 @@ from churchit.ai.flow_models import is_flow_ready
 from churchit.ai.opt_outs import is_kept_away
 from churchit.ai.switch import SETTINGS, get_setting, has_flow, is_ai_on, require_ai
 from churchit.ai.writing import check_message, check_text
-from churchit.church_people.ai_actions import JSON_ONLY, to_paragraphs
-from churchit.church_people.followup import CARD, WORKFLOW
-from churchit.church_prayers.prayer_access import PRAYER_REQUEST, PRIVATE
 from churchit.church_scope import church_filters, is_multi_church
-from churchit.church_setup.doctype.church_ai_suggestion.church_ai_suggestion import (
+from churchit.cit_people.ai_actions import JSON_ONLY, to_paragraphs
+from churchit.cit_people.followup import CARD, WORKFLOW
+from churchit.cit_prayers.prayer_access import PRAYER_REQUEST, PRIVATE
+from churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion import (
 	SUGGESTION_DOCTYPE,
 	set_suggestion,
 )
 
-CARE_REQUEST = "Care Request"
-CONNECTION_CARD = "Connection Card"
-FORM_RESPONSE = "Form Response"
+CARE_REQUEST = "Cit Care Request"
+CONNECTION_CARD = "Cit Connection Card"
+FORM_RESPONSE = "Cit Form Response"
 CARD_SOURCES = (CONNECTION_CARD, FORM_RESPONSE)
 FEATURES = {
 	PRAYER_REQUEST: N_("Prayer request suggestions"),
@@ -62,8 +62,8 @@ FEATURES = {
 JOB = "churchit.ai.triage.run_triage"
 STORE = "churchit.ai.triage.store"
 PASTORAL_CARE = "Church Pastoral Care"
-PRAYER_TYPE = "Prayer Request Type"
-CARE_TYPE = "Care Request Type"
+PRAYER_TYPE = "Cit Prayer Request Type"
+CARE_TYPE = "Cit Care Request Type"
 # The doctypes whose names a suggestion may name; the reviewer must select them.
 CHOICE_DOCTYPES = (PRAYER_TYPE, CARE_TYPE, WORKFLOW)
 # The subject of the Comment that holds a follow-up card's suggestion; anonymizing a person deletes them.
@@ -268,7 +268,7 @@ def get_card_prompt(doc: Document) -> str:
 		limit=MAX_CHOICES,
 	)
 	instructions = CARD_INSTRUCTIONS.format(
-		source=doc.source_type.lower(),
+		source=doc.source_type.removeprefix("Cit ").lower(),
 		workflow=json.dumps(doc.workflow),
 		json_only=JSON_ONLY,
 		workflows="\n".join(f"- {json.dumps(row.name)}: {get_line(row.description)}" for row in workflows),
@@ -279,7 +279,7 @@ def get_card_prompt(doc: Document) -> str:
 		source.check_permission("read")
 		sent.update({field: source.get(field) for field in ("visit", "how_heard", "message")})
 		sent["interests"] = [row.interest for row in source.interests]
-	return f"{instructions}\n\n{wrap(sent, doc, doc.source_type.lower())}"
+	return f"{instructions}\n\n{wrap(sent, doc, doc.source_type.removeprefix('Cit ').lower())}"
 
 
 def wrap(sent: dict, doc: Document, what: str) -> str:
@@ -465,7 +465,7 @@ def draft_email(card: str) -> dict:
 		"people": [{"person": record.person}],
 		**email,
 	}
-	return make_draft("Church Email", values, source=_(SUGGESTION))
+	return make_draft("Cit Email", values, source=_(SUGGESTION))
 
 
 def get_suggested_email(card: Document) -> dict | None:

@@ -1,19 +1,19 @@
-{#- ZPL name tag for a Function Check-In, sized from `settings` (Check-In Settings). A volunteer's
+{#- ZPL name tag for an Event Check-In, sized from `settings` (Check-In Settings). A volunteer's
     tag prints their `position`. With `pickup_names` set it renders the family's pickup tag
     instead, with a QR code of the security code. ^ and ~ are ZPL control characters, so they are
     stripped from names, allergies and positions. -#}
-{%- set settings = settings or frappe.get_doc("Check-In Settings") -%}
+{%- set settings = settings or frappe.get_doc("Cit Check-In Settings") -%}
 {%- set dpi = (settings.label_dpi or 203)|int -%}
 {%- set width = ((settings.label_width or 4) * dpi)|int -%}
 {%- set height = ((settings.label_height or 2) * dpi)|int -%}
 {%- set pad = (width * 0.05)|int -%}
 {%- set inner = width - 2 * pad -%}
-{%- set person = frappe.db.get_value("Person", doc.person, ["first_name", "nickname", "last_name", "alergies"], as_dict=True) if doc.person else None -%}
-{%- set function = frappe.db.get_value("Function", doc.function, ["function_name", "start_date"], as_dict=True) if doc.function else None -%}
+{%- set person = frappe.db.get_value("Cit Person", doc.person, ["first_name", "nickname", "last_name", "alergies"], as_dict=True) if doc.person else None -%}
+{%- set event = frappe.db.get_value("Cit Event", doc.event, ["event_name", "start_date"], as_dict=True) if doc.event else None -%}
 {%- set first_name = (((person.nickname or person.first_name) if person else "") or "")|replace("^", "")|replace("~", "") -%}
 {%- set last_name = ((person.last_name if person else "") or "")|replace("^", "")|replace("~", "") -%}
 {%- set allergies = ((person.alergies if person and settings.print_allergies else "") or "")|replace("^", "")|replace("~", "") -%}
-{%- set footer = ([function.function_name if function else "", frappe.utils.formatdate(function.start_date) if function and function.start_date else ""]|select|join(" - "))|replace("^", "")|replace("~", "") -%}
+{%- set footer = ([event.event_name if event else "", frappe.utils.formatdate(event.start_date) if event and event.start_date else ""]|select|join(" - "))|replace("^", "")|replace("~", "") -%}
 {%- set position = (position or "")|replace("^", "")|replace("~", "") -%}
 {%- set code = doc.security_code or "" -%}
 {%- set qr_scale = [(height * 0.3 / 25)|int, 1]|max -%}

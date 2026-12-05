@@ -19,11 +19,11 @@ from frappe.client import get as client_get
 from frappe.desk.form.save import savedocs
 from frappe.handler import run_doc_method
 
-from churchit.church_finances.doctype.church_budget import church_budget
-from churchit.church_foundations.church_access import set_user_church
-from churchit.church_people.doctype.follow_up_card.test_follow_up_card import make_workflow
-from churchit.church_people.followup import CARD, add_card
-from churchit.church_people.test_household import link_user, make_household, set_adult_age
+from churchit.cit_finances.doctype.cit_budget import cit_budget as church_budget
+from churchit.cit_foundations.church_access import set_user_church
+from churchit.cit_people.doctype.cit_follow_up_card.test_cit_follow_up_card import make_workflow
+from churchit.cit_people.followup import CARD, add_card
+from churchit.cit_people.test_household import link_user, make_household, set_adult_age
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
@@ -33,9 +33,9 @@ from churchit.tests.helpers import (
 	make_two_churches,
 )
 
-PRAYER = "Prayer Request"
-PERSON = "Person"
-FAMILY = "Family"
+PRAYER = "Cit Prayer Request"
+PERSON = "Cit Person"
+FAMILY = "Cit Family"
 
 
 class RestTestCase(RollbackEachTest):
@@ -93,7 +93,7 @@ class TestPrayerRequestOverRest(RestTestCase):
 	def setUpClass(cls):
 		super().setUpClass()
 		force_single_church()
-		request_type = ensure("Prayer Request Type", {"type": "Health"})
+		request_type = ensure("Cit Prayer Request Type", {"type": "Health"})
 		cls.private, cls.team = (
 			frappe.get_doc(
 				{
@@ -227,9 +227,9 @@ class TestPortalMemberOverRest(RestTestCase):
 	def test_a_member_cannot_change_who_they_are_to_the_church(self):
 		changes = {
 			"user": ensure_user("_test_rest_someone@example.com", "Someone"),
-			"membership": ensure("Membership Type", {"type": "_Test REST Member"}),
-			"membership_status": ensure("Member Status", {"status": "_Test REST Status"}),
-			"inactive_reason": ensure("Inactive Reason", {"reason": "_Test REST Moved"}),
+			"membership": ensure("Cit Membership Type", {"type": "_Test REST Member"}),
+			"membership_status": ensure("Cit Member Status", {"status": "_Test REST Status"}),
+			"inactive_reason": ensure("Cit Inactive Reason", {"reason": "_Test REST Moved"}),
 			"family": self.other_family,
 			"is_deceased": 1,
 		}
@@ -294,7 +294,7 @@ class TestBudgetProgressOverRest(RestTestCase):
 		make_person("_Test REST", "Finance", church=cls.branch_a, user=cls.finance)
 		cls.budget = frappe.get_doc(
 			{
-				"doctype": "Church Budget",
+				"doctype": "Cit Budget",
 				"start_date": "2031-01-01",
 				"end_date": "2031-12-31",
 				"church": cls.branch_a,
@@ -337,7 +337,7 @@ class TestStoredChurch(RestTestCase):
 		return (
 			frappe.get_doc(
 				{
-					"doctype": "Church Location",
+					"doctype": "Cit Location",
 					"location_name": f"_Test Stored {church}",
 					"church": church,
 					**values,
@@ -349,10 +349,10 @@ class TestStoredChurch(RestTestCase):
 
 	def collection(self, church):
 		fund_name = f"_Test Stored Fund {church}"
-		fund = ensure("Fund", {"fund": fund_name}, {"fund": fund_name, "church": church})
-		payment_type = ensure("Payment Type", {"type": "_Test Stored Cash"})
+		fund = ensure("Cit Fund", {"fund": fund_name}, {"fund": fund_name, "church": church})
+		payment_type = ensure("Cit Payment Type", {"type": "_Test Stored Cash"})
 		collection = frappe.get_doc(
-			{"doctype": "Collection", "date": "2031-02-02", "expected_total": 5, "church": church}
+			{"doctype": "Cit Collection", "date": "2031-02-02", "expected_total": 5, "church": church}
 		)
 		collection.append("donations", {"amount": 5, "fund": fund, "payment_type": payment_type})
 		collection.insert(ignore_permissions=True)
@@ -362,24 +362,24 @@ class TestStoredChurch(RestTestCase):
 	def test_another_churchs_record_cannot_be_moved_by_naming_my_church(self):
 		name = self.location(self.branch_a)
 
-		self.assertFalse(self.saves(self.manager_b, "Church Location", name, {"church": self.branch_b}))
-		self.assertEqual(frappe.db.get_value("Church Location", name, "church"), self.branch_a)
+		self.assertFalse(self.saves(self.manager_b, "Cit Location", name, {"church": self.branch_b}))
+		self.assertEqual(frappe.db.get_value("Cit Location", name, "church"), self.branch_a)
 
 	def test_my_churchs_and_shared_records_still_save(self):
 		mine = self.location(self.branch_b)
 		shared = self.location(self.branch_a, is_shared=1)
 
 		self.assertTrue(
-			self.saves(self.manager_b, "Church Location", mine, {"location_name": "_Test Renamed B"})
+			self.saves(self.manager_b, "Cit Location", mine, {"location_name": "_Test Renamed B"})
 		)
 		self.assertTrue(
-			self.saves(self.manager_b, "Church Location", shared, {"location_name": "_Test Renamed Shared"})
+			self.saves(self.manager_b, "Cit Location", shared, {"location_name": "_Test Renamed Shared"})
 		)
 
 	def test_another_churchs_record_cannot_be_cancelled_through_a_copy(self):
 		"""The desk's Cancel sends the whole document, so Frappe checks cancel on the church in that copy."""
 		name = self.collection(self.branch_a)
-		copy = frappe.get_doc("Collection", name).as_dict()
+		copy = frappe.get_doc("Cit Collection", name).as_dict()
 		copy["church"] = self.branch_b
 		frappe.local.response = frappe._dict(docs=[])
 		frappe.set_user(self.manager_b)
@@ -389,4 +389,4 @@ class TestStoredChurch(RestTestCase):
 		finally:
 			frappe.set_user("Administrator")
 
-		self.assertEqual(frappe.db.get_value("Collection", name, "docstatus"), 1)
+		self.assertEqual(frappe.db.get_value("Cit Collection", name, "docstatus"), 1)

@@ -23,9 +23,9 @@ from frappe.utils import escape_html, strip_html
 from pythonbible.regular_expressions import SCRIPTURE_REFERENCE_REGULAR_EXPRESSION
 from pythonbible.roman_numeral_util import convert_all_roman_numerals_to_integers
 
-from churchit.church_foundations.doctype.church.church import get_church, inherited_value
+from churchit.cit_foundations.doctype.cit_church.cit_church import get_church, inherited_value
 
-TRANSLATION = "Bible Translation"
+TRANSLATION = "Cit Bible Translation"
 FREE_USE_BIBLE_API = "Free Use Bible API"
 FREE_USE_BIBLE_API_URL = "https://bible.helloao.org/api"
 CSV_COLUMNS = ("book", "chapter", "verse", "text")
@@ -47,12 +47,12 @@ JOINING_TEXT = re.compile(r"(?:\s|[,;.&-]|\band\b|\([^)]*\))*", re.IGNORECASE)
 
 # Fields holding Bible references: tidied on save, and given suggestions in the desk.
 REFERENCE_FIELDS = {
-	"Belief": ["bible_references"],
-	"Bible Memory Item": ["bible_reference"],
-	"Bulletin": ["verse"],
-	"Church": ["church_verse"],
-	"Sermon": ["scripture"],
-	"Sermon Slide": ["scripture"],
+	"Cit Belief": ["bible_references"],
+	"Cit Bible Memory Item": ["bible_reference"],
+	"Cit Bulletin": ["verse"],
+	"Cit Church": ["church_verse"],
+	"Cit Sermon": ["scripture"],
+	"Cit Sermon Slide": ["scripture"],
 }
 
 
@@ -358,7 +358,9 @@ def get_reference_preview(text: str, church: str | None = None, translation: str
 	references, problem = read_reference(text)
 	if problem:
 		return {"problem": strip_html(problem)}
-	if church and not (frappe.db.exists("Church", church) and frappe.has_permission("Church", doc=church)):
+	if church and not (
+		frappe.db.exists("Cit Church", church) and frappe.has_permission("Cit Church", doc=church)
+	):
 		church = None
 	return get_printable_passage(format_references(references), church, translation, PREVIEW_LENGTH)
 
@@ -399,8 +401,8 @@ def get_readable_translations() -> list[dict]:
 def is_readable(translation: str | None) -> bool:
 	"""Whether a translation has text the session user may read right now.
 
-	A Free Use Bible API translation seeded without its text downloads it the first time anyone
-	asks for it, so installing the app does not fetch every translation's text up front. A
+	A Free Use Bible API translation added without its text downloads it the first time anyone
+	asks for it, so setting up the site does not fetch every translation's text up front. A
 	church's own import may be under copyright, so only Free Use Bible API texts reach guests.
 	"""
 	if not translation:
@@ -417,8 +419,8 @@ def is_readable(translation: str | None) -> bool:
 def download_now(translation: str):
 	"""Download a Free Use Bible API translation immediately, rather than queuing a background job.
 
-	Used the moment someone actually reads a translation seeded without its text, so the one-time
-	download cost is paid by whoever opens it rather than by every site at install.
+	Used the moment someone actually reads a translation added without its text, so the one-time
+	download cost is paid by whoever opens it rather than by every site at setup.
 	"""
 	frappe.db.set_value(TRANSLATION, translation, "status", "Downloading", update_modified=False)
 	frappe.get_doc(TRANSLATION, translation).download_text()
@@ -480,13 +482,14 @@ def count_verses(books: dict) -> int:
 	)
 
 
-def download_free_use_bible(source_id: str) -> dict:
-	"""A whole translation from the Free Use Bible API, without its audio data.
+def get_free_use_api_url() -> str:
+	"""The Free Use Bible API's address, or a self-hosted copy's from site config `free_use_bible_api_url`."""
+	return (frappe.conf.get("free_use_bible_api_url") or FREE_USE_BIBLE_API_URL).rstrip("/")
 
-	Site config `free_use_bible_api_url` names a self-hosted copy of the API instead.
-	"""
-	api_url = (frappe.conf.get("free_use_bible_api_url") or FREE_USE_BIBLE_API_URL).rstrip("/")
-	response = requests.get(f"{api_url}/{source_id}/complete.simple.json", timeout=300)
+
+def download_free_use_bible(source_id: str) -> dict:
+	"""A whole translation from the Free Use Bible API, without its audio data."""
+	response = requests.get(f"{get_free_use_api_url()}/{source_id}/complete.simple.json", timeout=300)
 	response.raise_for_status()
 	data = response.json()
 	for book in data["books"]:

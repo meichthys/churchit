@@ -1,0 +1,44 @@
+{
+ "allow_roles": [
+  {
+   "role": "Administrator"
+  },
+  {
+   "role": "Church Manager"
+  }
+ ],
+ "creation": "2026-06-27 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "documentation_url": "https://github.com/meichthys/churchit",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-12-03 02:01:55.636506",
+ "modified_by": "Administrator",
+ "module": "Cit Ministries",
+ "name": "Ministries",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "step": "Ministry"
+  },
+  {
+   "step": "Church Event"
+  },
+  {
+   "step": "Song"
+  },
+  {
+   "step": "Event Sign-Up"
+  },
+  {
+   "step": "Check-In Settings"
+  },
+  {
+   "step": "Counseling Case"
+  }
+ ],
+ "subtitle": "Ministries, their events, sign-ups, check-in, and counseling.",
+ "success_message": "Your ministries and gatherings are ready to run.",
+ "title": "\ud83e\udd1d Organizing Ministries & Gatherings"
+}
