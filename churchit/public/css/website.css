@@ -1657,6 +1657,11 @@ a.ch-card .t-subhead::after {
 .sermon-tools form {
   gap: 0.5rem;
 }
+.sermon-podcast {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+}
 .sermon-index {
   max-width: 46rem;
   margin: 0;

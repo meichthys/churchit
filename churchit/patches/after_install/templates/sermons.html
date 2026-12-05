@@ -37,7 +37,7 @@
     <button class="btn btn-default" type="submit">Search</button>
     {% if q %}<a href="/sermons" class="small">Show all</a>{% endif %}
   </form>
-  {% if "podcast.xml" not in off_pages %}<a href="{{ get_feed_url(get_church().name) | e }}" class="small">Subscribe to the podcast</a>{% endif %}
+  {% if "podcast.xml" not in off_pages %}<a href="{{ get_feed_url(get_church().name) | e }}" class="small sermon-podcast"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.85 18.58a9 9 0 1 0-9.7 0"/><path d="M8 14a5 5 0 1 1 8 0"/><circle cx="12" cy="11" r="1"/><path d="M13 17a1 1 0 1 0-2 0l.5 4.5a.5.5 0 1 0 1 0Z"/></svg>Subscribe to the podcast</a>{% endif %}
 </div>
 
 {%- macro page_url(number) -%}
