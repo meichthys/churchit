@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-04 00:31-0656\n"
-"PO-Revision-Date: 2026-12-01 00:37-2056\n"
+"POT-Creation-Date: 2026-12-04 21:37-0656\n"
+"PO-Revision-Date: 2026-12-01 00:37-2104\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: pt_BR\n"
 "Language-Team: church@meichthys.com\n"
@@ -2139,6 +2139,11 @@ msgstr "- Cada pessoa importada tem a Origem Importação, e Importado de e ID i
 msgid "- Each night, Churchit writes this week and counts last week again, so a late check-in or a late collection still counts. Members, groups and serving are counted on the day the record is written."
 msgstr "- Toda noite, o Churchit grava esta semana e conta a semana passada de novo, para que um check-in atrasado ou uma coleta lançada com atraso ainda conte. Membros, grupos e o serviço nas equipes são contados no dia em que o registro é gravado."
 
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "- Each other translation downloads its text the first time someone opens it. The first opening can take a little longer."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- Each person can have only one sign-up for an event. A Cancelled sign-up does not count."
 msgstr "- Cada pessoa pode ter apenas uma inscrição em um encontro. Uma inscrição cancelada não conta."
@@ -2499,11 +2504,6 @@ msgstr "- Toque em uma letra na lateral para percorrer o alfabeto."
 msgid "- Text that only mentions a person, such as a note or meeting minutes about someone else, is not found."
 msgstr "- Um texto que só menciona uma pessoa, como uma nota ou uma ata de reunião sobre outra pessoa, não é encontrado."
 
-#. Paragraph text in the Manual: Study Workspace
-#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
-msgid "- The <b>BSB</b> (Berean Standard Bible) downloads its text when Churchit is installed."
-msgstr "- A <b>BSB</b> (Berean Standard Bible) baixa o texto quando o Churchit é instalado."
-
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- The <b>Birth</b> event fills in <b>Birth Date</b> and <b>Age</b>, so you do not type them. When you know only the month and day of a birthday, enter any year and tick <b>No Year</b>: the birthday still counts, but Birth Date and Age stay blank. The form then shows the date as the month and day only, such as March 14."
@@ -2611,6 +2611,11 @@ msgstr "- A saudação de aniversário vai para o e-mail principal de cada pesso
 msgid "- The code works only until the event ends, and only while check-in is open. A second scan checks in nobody new."
 msgstr "- O código funciona apenas até o fim do encontro, e apenas enquanto o check-in estiver aberto. Uma segunda leitura não faz check-in de ninguém novo."
 
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "- The default translation downloads its text during setup."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- The form also shows a line with the person's latest background check, and <b>Unsubscribed from Church Emails</b> when they stopped all Church Emails."
@@ -2634,11 +2639,6 @@ msgstr "- O membro que pediu vê a situação do seu pedido no portal do membro,
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- The new person gets the Membership <b>Visitor</b> and the Source <b>Check-In</b>, so the member directory does not list them. They are checked in as a Guest."
 msgstr "- A nova pessoa recebe a Membresia <b>Visitante</b> e a Origem <b>Check-in</b>, para que o diretório de membros não a mostre. Ela faz check-in como Convidado."
-
-#. Paragraph text in the Manual: Study Workspace
-#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
-msgid "- The other free translations (the KJV, WEB, ASV, BBE and Douay-Rheims) download their text the first time someone opens them. The first opening can take a little longer."
-msgstr "- As outras traduções gratuitas (a KJV, WEB, ASV, BBE e Douay-Rheims) baixam o texto na primeira vez que alguém as abre. A primeira abertura pode demorar um pouco mais."
 
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
@@ -2825,8 +2825,8 @@ msgstr "- Para usar outro servidor do OpenStreetMap, abra <b>Configurações de 
 
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
-msgid "- Translations that are not free, such as the NIV or the ESV, show the status <b>No Text</b> until your church imports its own licensed copy."
-msgstr "- As traduções que não são gratuitas, como a NIV ou a ESV, mostram a situação <b>Sem texto</b> até a sua igreja importar a própria cópia licenciada."
+msgid "- Translations that are not free, such as the NIV or the ESV, are not in the list. To use one, import your church's licensed copy (see below)."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Two funds of one church cannot have the same name."
@@ -3582,6 +3582,11 @@ msgstr "2. Anexe a carta em <b>Arquivo</b>, ou clique no ícone de lápis no fim
 msgid "2. Check what Churchit filled in (see below)."
 msgstr "2. Confira o que o Churchit preencheu (veja abaixo)."
 
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "2. Choose <b>Free Use Bible API</b> as the <b>Text Source</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Choose a <b>Repeat Frequency</b>: Daily, Weekly, Monthly or Yearly. In <b>Repeat Every</b>, type 1 for every time, or 2 for every second day, week, month or year."
 msgstr "2. Escolha uma <b>Frequência de repetição</b>: Diário, Semanal, Mensal ou Anual. Em <b>Repetir a cada</b>, digite 1 para repetir toda vez, ou 2 para repetir a cada dois dias, semanas, meses ou anos."
@@ -3697,11 +3702,6 @@ msgstr "2. Digite parte de um nome, um apelido, um sobrenome ou um número de te
 msgid "2. Type the 4 characters of the code on the adult's pickup tag and press Enter, or click <b>Scan</b> and hold the tag's QR code in front of the camera."
 msgstr "2. Digite os 4 caracteres do código na etiqueta de retirada do adulto e pressione Enter, ou clique em <b>Escanear</b> e segure o código QR da etiqueta em frente à câmera."
 
-#. Paragraph text in the Manual: Study Workspace
-#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
-msgid "2. Type the <b>Abbreviation</b>, such as WEB. This short name shows everywhere in the app."
-msgstr "2. Digite a <b>Abreviação</b>, como WEB. Esse nome curto aparece em todo o aplicativo."
-
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "2. Type the <b>Client ID</b> and <b>Client Secret</b> that the other system gives you. For Keycloak, type the realm's address in <b>Base URL</b>. For Custom, type a one-word <b>Provider Name</b>, such as authentik, the <b>Authorize URL</b>, <b>Access Token URL</b> and <b>API Endpoint</b>, and set <b>Redirect URL</b> to /api/method/frappe.integrations.oauth2_logins.custom/authentik."
@@ -3720,11 +3720,6 @@ msgstr "2. Digite o título, o número <b>CCLI</b> se você o souber e os <b>Aut
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "3. Attach a cover image, type the verse of the week, such as John 3:16, and write the welcome message and the announcements. Click <b>Copy from last week</b> to start from your last bulletin's welcome and announcements."
 msgstr "3. Anexe uma imagem de capa, digite o versículo da semana, como João 3:16, e escreva a mensagem de boas-vindas e os avisos. Clique em <b>Copiar da semana passada</b> para começar com as boas-vindas e os avisos do seu último boletim."
-
-#. Paragraph text in the Manual: Study Workspace
-#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
-msgid "3. Choose <b>Free Use Bible API</b> as the <b>Text Source</b>, and type the translation's id from the <a href=\"https://bible.helloao.org/api/available_translations.json\">Free Use Bible API list</a>, such as BSB or eng_kjv."
-msgstr "3. Escolha <b>Free Use Bible API</b> como <b>Origem do texto</b> e digite o id da tradução da <a href=\"https://bible.helloao.org/api/available_translations.json\">lista da Free Use Bible API</a>, como BSB ou eng_kjv."
 
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
@@ -3768,6 +3763,11 @@ msgstr "3. Se as pessoas vierem de outro sistema, digite o nome dele em <b>Impor
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "3. In <b>Allowed Roles</b>, add the roles that can use the app, for example Church Staff, Church Manager, Church Check-In and Church Follow-up for all staff. If you leave it empty, every desk login can use the app."
 msgstr "3. Em <b>Funções permitidas</b>, adicione as funções que podem usar o aplicativo, por exemplo Colaboradores da igreja, Gerente da igreja, Check-in da igreja e Acompanhamento da igreja para todos os colaboradores. Se você deixar em branco, todo login do Desk pode usar o aplicativo."
+
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "3. In <b>Free Use Bible API ID</b>, search by name, language or ID, and pick the translation. Churchit fills in the <b>Abbreviation</b>, the name and the language if they are empty. The abbreviation shows everywhere in the app, so you can change it to a short name that your church knows, such as WEB."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
@@ -7395,7 +7395,7 @@ msgstr "Um boletim é a folha impressa de um culto. Escolha o encontro dele e qu
 msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file: an imported text is only shown to signed-in users."
 msgstr "Um arquivo CSV com as colunas book, chapter, verse e text, um versículo por linha, ou um arquivo complete.simple.json da Free Use Bible API. Anexe-o como arquivo privado: um texto importado só é mostrado para usuários que entraram no sistema."
 
-#: churchit/scripture.py:518
+#: churchit/scripture.py:519
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "Um arquivo de texto CSV precisa das colunas book, chapter, verse e text."
 
@@ -8241,6 +8241,11 @@ msgstr ""
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
 msgid "A new room is <b>Bookable</b>. Untick Bookable for a room that people may not book, such as the church office. Bookings of a room that is not bookable are refused."
 msgstr "Uma sala nova é <b>Reservável</b>. Desmarque Reservável em uma sala que as pessoas não podem reservar, como a secretaria da igreja. As reservas de uma sala que não é reservável são recusadas."
+
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "A new site has no translations. The setup wizard asks which ones your church reads: search the list of the Free Use Bible API by name or language, tick each translation that you want, and choose one as your church's default. Churchit adds only the translations that you tick."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
@@ -9207,6 +9212,10 @@ msgstr "Adicionar e fazer check-in"
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.js:19
 msgid "Add All Expense Types"
 msgstr "Adicionar todos os tipos de despesa"
+
+#: churchit/cit_study/page/bible/bible.js:103
+msgid "Add Bible Translation"
+msgstr ""
 
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:315
 msgid "Add Card Photo"
@@ -10907,7 +10916,7 @@ msgstr "Anexe primeiro o arquivo a importar."
 msgid "Attach the text as a private file, so the website does not publish it."
 msgstr "Anexe o texto como arquivo privado, para que o site não o publique."
 
-#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:43
+#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:65
 msgid "Attach this translation's text to read it in the app."
 msgstr "Anexe o texto desta tradução para lê-lo no app."
 
@@ -11393,6 +11402,7 @@ msgstr "Referências bíblicas"
 #. Label of a Sidebar Item
 #: churchit/cit_study/onboarding_step/bible_translation/bible_translation.json:20
 #: churchit/cit_study/sidebar/study/study.json:160
+#: churchit/public/js/setup_wizard.js:12
 msgid "Bible Translations"
 msgstr "Traduções da Bíblia"
 
@@ -11640,7 +11650,7 @@ msgstr "Livreto"
 msgid "Both people have these details. Choose the one to keep."
 msgstr "As duas pessoas têm estes dados. Escolha o que deve ficar."
 
-#: churchit/patches/v2_0/rename_to_cit.py:132
+#: churchit/patches/v2_0/rename_to_cit.py:138
 #, python-brace-format
 msgid "Both {0} and {1} exist, so the update cannot tell which one holds the data. Restore the backup taken before the update and ask for help."
 msgstr ""
@@ -13743,11 +13753,6 @@ msgstr "O Churchit altera a pessoa, registra a resposta dela sobre mensagens de 
 msgid "Churchit checks each text after it sends it. If your text provider (for example, Twilio) refuses a text, Churchit marks that copy <b>Error</b> on the timelines. A copy that left is marked <b>Sent</b>, and <b>Number Sent</b> counts only those. Churchit does not send a refused text again."
 msgstr "O Churchit confere cada mensagem de texto depois de enviá-la. Se a sua operadora de mensagens de texto (por exemplo, a Twilio) recusar uma mensagem, o Churchit marca essa cópia como <b>Erro</b> nas linhas do tempo. Uma cópia que saiu é marcada como <b>Enviado</b>, e <b>Quantidade enviada</b> conta somente essas. O Churchit não envia de novo uma mensagem recusada."
 
-#. Paragraph text in the Manual: Study Workspace
-#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
-msgid "Churchit comes with common English translations:"
-msgstr "O Churchit vem com traduções comuns em inglês:"
-
 #: churchit/ai/model_check.py:111
 msgid "Churchit did not refuse this request."
 msgstr "O Churchit não recusou este pedido."
@@ -13786,7 +13791,7 @@ msgstr "O Churchit tem um guia para aplicativos de IA: como funciona o escopo po
 msgid "Churchit has no chat of its own. For chat between staff, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site. The Communications sidebar then has a <b>Staff Chat</b> link. Only a person with the <b>Raven User</b> role can use Raven. Members cannot: to message a group, a leader uses <b>Message the group</b> in the member portal."
 msgstr "O Churchit não tem um chat próprio. Para conversas entre os colaboradores, um Gerente do sistema pode instalar o <a href=\"https://github.com/frappe/raven\">Raven</a>, um app gratuito do Frappe, no mesmo site. A barra lateral de Comunicações passa então a ter um link <b>Chat dos colaboradores</b>. Somente uma pessoa com a função <b>Raven User</b> pode usar o Raven. Os membros não podem: para enviar uma mensagem a um grupo, um líder usa <b>Enviar mensagem ao grupo</b> no portal do membro."
 
-#: churchit/patches/v2_0/rename_to_cit.py:103
+#: churchit/patches/v2_0/rename_to_cit.py:109
 msgid "Churchit is too old to update"
 msgstr ""
 
@@ -13905,8 +13910,8 @@ msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "O Churchit desligou o acesso da IA (MCP) neste site"
 
 #: churchit/patches/v2_0/finish_rename_to_cit.py:72
-#: churchit/patches/v2_0/rename_to_cit.py:135
-#: churchit/patches/v2_0/rename_to_cit.py:239
+#: churchit/patches/v2_0/rename_to_cit.py:141
+#: churchit/patches/v2_0/rename_to_cit.py:245
 msgid "Churchit update stopped"
 msgstr ""
 
@@ -15526,6 +15531,10 @@ msgstr "Direitos autorais"
 msgid "Correct it here"
 msgstr "Corrija aqui"
 
+#: churchit/cit_study/bible_catalog.py:75
+msgid "Could not add the Bible translations ticked in the setup wizard"
+msgstr ""
+
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.py:78
 #, python-brace-format
 msgid "Could not download {0} from the Free Use Bible API"
@@ -15549,6 +15558,14 @@ msgstr "Não foi possível encontrar {0}: {1}"
 #, python-brace-format
 msgid "Could not link the portal login {0} to a Person"
 msgstr "Não foi possível vincular o login do portal {0} a uma Pessoa"
+
+#: churchit/cit_study/bible_catalog.py:41
+msgid "Could not load the Free Use Bible API's list of translations"
+msgstr ""
+
+#: churchit/cit_study/bible_catalog.py:44
+msgid "Could not load the list of free Bible translations. Add translations later in Bible Translation."
+msgstr ""
 
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.py:147
 #, python-brace-format
@@ -15686,7 +15703,7 @@ msgid "Create Recurring Event"
 msgstr "Criar encontro recorrente"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:29
-#: churchit/public/js/setup_wizard.js:16
+#: churchit/public/js/setup_wizard.js:42
 msgid "Create Sample Data"
 msgstr "Criar dados de exemplo"
 
@@ -16107,6 +16124,10 @@ msgstr "Tom padrão"
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:42
 msgid "Default Sections"
 msgstr "Seções padrão"
+
+#: churchit/public/js/setup_wizard.js:26
+msgid "Default Translation"
+msgstr ""
 
 #. Label of the column_break_defaults (Column Break) field in DocType 'Cit
 #. Group Type'
@@ -16589,7 +16610,7 @@ msgstr "Concluído"
 msgid "Donor Name"
 msgstr "Nome do doador"
 
-#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:16
+#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:38
 #: churchit/public/js/web_form_qr.js:30
 msgid "Download"
 msgstr "Baixar"
@@ -16598,7 +16619,7 @@ msgstr "Baixar"
 msgid "Download .ics"
 msgstr "Baixar .ics"
 
-#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:17
+#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:39
 msgid "Download Again"
 msgstr "Baixar de novo"
 
@@ -18183,7 +18204,7 @@ msgstr "Preenchido só na linha principal, para que uma Notificação vá para u
 msgid "Fills in the Subject and Message. You can change them after. Only templates that use the person placeholders are listed. A System Manager adds templates."
 msgstr "Preenche o Assunto e a Mensagem. Você pode alterá-los depois. Somente os modelos que usam os marcadores da pessoa aparecem na lista. Um Gerente do sistema adiciona modelos."
 
-#: churchit/public/js/setup_wizard.js:19
+#: churchit/public/js/setup_wizard.js:45
 msgid "Fills the site with a made-up church, so you can try every part. Demo logins use their email address as the password. Do not use sample data on a site that people can reach from the internet. To start fresh, open Settings > Sample Data and click Delete All Data. It removes the sample records, the demo logins and every record you added."
 msgstr "Preenche o site com uma igreja fictícia, para você experimentar cada parte. Os logins de demonstração usam o próprio endereço de e-mail como senha. Não use dados de exemplo em um site que as pessoas podem acessar pela internet. Para começar do zero, abra Configurações > Dados de exemplo e clique em Excluir todos os dados. Isso remove os registros de exemplo, os logins de demonstração e todos os registros que você adicionou."
 
@@ -18717,7 +18738,8 @@ msgstr "As ferramentas do próprio Frappe ficam no aplicativo Framework, que a T
 msgid "Free Use Bible API"
 msgstr "Free Use Bible API"
 
-#. Label of the source_id (Data) field in DocType 'Cit Bible Translation'
+#. Label of the source_id (Autocomplete) field in DocType 'Cit Bible
+#. Translation'
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:81
 msgid "Free Use Bible API ID"
 msgstr "ID na Free Use Bible API"
@@ -21528,7 +21550,7 @@ msgstr "Limitar login a {0}"
 msgid "Limited"
 msgstr "Limitado"
 
-#: churchit/scripture.py:525
+#: churchit/scripture.py:526
 #, python-brace-format
 msgid "Line {0} of the text file needs a chapter, verse and text."
 msgstr "A linha {0} do arquivo de texto precisa de capítulo, versículo e texto."
@@ -23428,9 +23450,13 @@ msgstr "Nenhum Adulto cadastrado na família de {0}."
 msgid "No Bible text yet"
 msgstr "Ainda não há texto bíblico"
 
-#: churchit/cit_study/page/bible/bible.js:72 churchit/www/bible.html:8
+#: churchit/www/bible.html:8
 msgid "No Bible translation is ready to read yet."
 msgstr "Nenhuma tradução da Bíblia está pronta para leitura ainda."
+
+#: churchit/cit_study/page/bible/bible.js:97
+msgid "No Bible translation is ready to read yet. A Church Manager adds translations in Bible Translation, and the text shows here."
+msgstr ""
 
 #: churchit/ai/exposure.py:103
 msgid "No Churchit guide"
@@ -26238,6 +26264,10 @@ msgstr "Escolha um dos grupos abaixo ou peça a um líder para adicionar você."
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "Escolha as cores do seu site e do portal do membro e salve. Cada tema tem uma página clara e uma escura. Pré-visualização abre a sua página inicial em um tema antes de você salvar."
 
+#: churchit/public/js/setup_wizard.js:20
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr ""
+
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:68
@@ -27448,7 +27478,7 @@ msgstr "Raven AI"
 msgid "Raw ZPL Print Format used for Zebra printing. Duplicate the standard <i>Zebra Name Tag</i> format to customize it."
 msgstr "Formato de impressão ZPL bruto usado na impressão Zebra. Duplique o formato padrão <i>Zebra Name Tag</i> para personalizá-lo."
 
-#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:8
+#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:30
 #: churchit/www/bible.html:28 frontend/src/pages/faith/Bulletins.vue:33
 msgid "Read"
 msgstr "Leitura"
@@ -28823,16 +28853,16 @@ msgstr "Mesmo período do ano passado"
 #: churchit/cit_customizations/page/sample_data/sample_data.js:7
 #: churchit/cit_setup/onboarding_step/sample_data/sample_data.json:19
 #: churchit/cit_setup/sidebar/settings/settings.json:146
-#: churchit/public/js/setup_wizard.js:11
+#: churchit/public/js/setup_wizard.js:37
 msgid "Sample Data"
 msgstr "Dados de exemplo"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:164
+#: churchit/setup/sample_data.py:165
 msgid "Sample data has been created."
 msgstr "Os dados de exemplo foram criados."
 
-#: churchit/setup/sample_data.py:176
+#: churchit/setup/sample_data.py:177
 msgid "Sample data has been removed."
 msgstr "Os dados de exemplo foram removidos."
 
@@ -29050,6 +29080,10 @@ msgstr "Escrituras"
 msgid "Search by name"
 msgstr "Pesquisar por nome"
 
+#: churchit/public/js/setup_wizard.js:19
+msgid "Search by name or language"
+msgstr ""
+
 #: churchit/cit_ministries/page/check_in/check_in.js:72
 msgid "Search by name or phone number"
 msgstr "Pesquisar por nome ou número de telefone"
@@ -29065,6 +29099,12 @@ msgstr "Busque por nome, família, telefone ou e-mail"
 #: churchit/cit_people/page/rolodex/rolodex.js:1067
 msgid "Search people"
 msgstr "Buscar pessoas"
+
+#. Description of the 'Free Use Bible API ID' (Autocomplete) field in DocType
+#. 'Cit Bible Translation'
+#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:78
+msgid "Search the Free Use Bible API list by name, language or ID."
+msgstr ""
 
 #. Option for the 'Repeat Week of Month' (Select) field in DocType 'Cit Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:423
@@ -31889,6 +31929,10 @@ msgstr "O relatório Memorização bíblica (na barra lateral) lista as passagen
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "A página Bíblia mostra a Bíblia um capítulo de cada vez. Escolha uma tradução, um livro e um capítulo no topo da página e clique em <b>Próximo</b> ou <b>Anterior</b> para virar a página. Cada capítulo tem o seu próprio endereço, então você pode salvá-lo nos favoritos ou enviar o link a um colega. A página Bíblia do Desk é para os colaboradores."
 
+#: churchit/public/js/setup_wizard.js:28
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
+msgstr ""
+
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:81
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -31993,6 +32037,11 @@ msgstr "O módulo Fundamentos guarda o que a sua igreja é e no que ela crê: o 
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "The Foundations sidebar lists <b>Churches</b>, <b>Beliefs</b> and the <b>Churches Report</b>. The workspace shows the number of churches and beliefs and a chart of the beliefs added each month. The <b>Settings</b> sidebar starts with <b>Church</b> (the church name, address and image) and, for a System Manager, <b>System Settings</b> (time zone, currency and date format). The dock at the left hides a module when your roles give you no page in it."
 msgstr "A barra lateral Fundamentos lista <b>Igrejas</b>, <b>Crenças</b> e o <b>Relatório de igrejas</b>. O espaço de trabalho mostra o número de igrejas e de crenças e um gráfico das crenças adicionadas a cada mês. A barra lateral <b>Configurações</b> começa com <b>Igreja</b> (nome, endereço e imagem da igreja) e, para um Gerente do sistema, <b>Configurações do sistema</b> (fuso horário, moeda e formato de data). O dock à esquerda esconde um módulo quando as suas funções não dão a você nenhuma página nele."
+
+#: churchit/cit_study/bible_catalog.py:88
+#, python-brace-format
+msgid "The Free Use Bible API has no translation {0}."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The Give link shows in the website menu and footer only while online giving is on."
@@ -32545,7 +32594,7 @@ msgstr "Os dígitos do número, para que a busca e o localizador de duplicados e
 msgid "The directory is for members"
 msgstr "O diretório é para membros"
 
-#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:30
+#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:52
 msgid "The download failed. Check the ID, then click Download Again."
 msgstr "O download falhou. Confira o ID e depois clique em Baixar de novo."
 
@@ -33270,8 +33319,8 @@ msgstr "O período tem {0} encontros. A grade mostra os primeiros {1}. Escolha u
 
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
-msgid "The reader opens in your church's <b>Default Bible Translation</b>, set on the Settings tab of the <a href=\"/desk/manual%3A-foundations\">Church</a> form. A branch church with no default of its own uses the default of its parent church. The bulletin and the sermon slides also use this translation unless you choose another one."
-msgstr "O leitor abre na <b>Tradução da Bíblia padrão</b> da sua igreja, definida na aba Configurações do formulário <a href=\"/desk/manual%3A-foundations\">Igreja</a>. Uma igreja filial sem um padrão próprio usa o padrão da sua igreja sede. O boletim e os slides do sermão também usam essa tradução, a menos que você escolha outra."
+msgid "The reader shows text only after your church adds a translation (see Translations). Until then, it shows a message. The reader opens in your church's <b>Default Bible Translation</b>, set on the Settings tab of the <a href=\"/desk/manual%3A-foundations\">Church</a> form. A branch church with no default of its own uses the default of its parent church. The bulletin and the sermon slides also use this translation unless you choose another one."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -33306,7 +33355,7 @@ msgstr "O encontro recorrente a partir do qual este foi criado."
 msgid "The reminders for overdue follow-up cards, overdue care requests and planned visits are turned on and off in <b>People Settings</b>, under Reminders. A System Manager can change their text in Notifications, but not turn them on or off there."
 msgstr "Os lembretes de fichas de acompanhamento atrasadas, pedidos de cuidado atrasados e visitas planejadas são ativados e desativados em <b>Configurações de pessoas</b>, em Lembretes. Um Gerente do sistema pode mudar o texto deles em Notificações, mas não pode ativá-los nem desativá-los lá."
 
-#: churchit/patches/v2_0/rename_to_cit.py:235
+#: churchit/patches/v2_0/rename_to_cit.py:241
 msgid "The rename to Cit did not finish. Restore the backup taken before the update."
 msgstr ""
 
@@ -33443,11 +33492,11 @@ msgstr "O sistema de onde este registro foi importado."
 msgid "The team sees the key A, the arrangement and the MP3 on the Serving page of the member portal, and the worship leader prints the chord chart in A from the desk. During the service, the song's slides show on the screen."
 msgstr "A equipe vê o tom A, o arranjo e o MP3 na página Servir do portal do membro, e o ministro de louvor imprime a cifra em A pelo Desk. Durante o culto, os slides da canção aparecem na tela."
 
-#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:37
+#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:59
 msgid "The text downloads the first time someone reads this translation. Click Download to get it now."
 msgstr "O texto é baixado na primeira vez que alguém lê esta tradução. Clique em Baixar para obtê-lo agora."
 
-#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:24
+#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.js:46
 msgid "The text is downloading. Reload in a minute to see it ready."
 msgstr "O texto está sendo baixado. Recarregue daqui a um minuto para vê-lo pronto."
 
@@ -33481,12 +33530,6 @@ msgstr "O total que uma coleta recebeu por um tipo de pagamento."
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:175
 msgid "The translation verses are printed in on bulletins and slides, and the one the Bible reader opens first. Branch churches without their own use this one."
 msgstr "A tradução em que os versículos são impressos nos boletins e nos slides, e a que o leitor da Bíblia abre primeiro. As igrejas filiais sem uma tradução própria usam esta."
-
-#. Description of the 'Free Use Bible API ID' (Data) field in DocType 'Cit
-#. Bible Translation'
-#: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:78
-msgid "The translation's id in the <a href=\"https://bible.helloao.org/api/available_translations.json\" target=\"_blank\">Free Use Bible API list</a>, such as BSB or eng_kjv."
-msgstr "O id da tradução na <a href=\"https://bible.helloao.org/api/available_translations.json\" target=\"_blank\">lista da Free Use Bible API</a>, como BSB ou eng_kjv."
 
 #: churchit/patches/v2_0/finish_rename_to_cit.py:69
 #, python-brace-format
@@ -33645,7 +33688,7 @@ msgstr "Já existe uma sala chamada {0}. Dê outro nome a esta sala."
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "Não há pegadinha. O Churchit é gratuito, a não ser pelo custo de hospedagem. O primeiro desenvolvedor dele ficou triste ao ver empresas lucrarem com a necessidade que as igrejas têm de se organizar. \"De graça recebestes, de graça dai\" (Mateus 10:8): a igreja pode se sustentar com as contribuições e a generosidade dos próprios membros."
 
-#: churchit/setup/sample_data.py:151
+#: churchit/setup/sample_data.py:152
 msgid "There is no church yet. Create the church record first."
 msgstr "Ainda não há nenhuma igreja. Crie primeiro o registro da igreja."
 
@@ -33662,7 +33705,7 @@ msgstr "Não há endereço de e-mail cadastrado para você, por isso você não 
 msgid "There is no guide on that topic. The topics are: {0}."
 msgstr "Não há guia sobre esse tópico. Os tópicos são: {0}."
 
-#: churchit/patches/v2_0/rename_to_cit.py:226
+#: churchit/patches/v2_0/rename_to_cit.py:232
 #, python-brace-format
 msgid "These DocTypes have no file in the app: {0}."
 msgstr ""
@@ -33677,7 +33720,7 @@ msgstr "Estas não são perguntas deste questionário: {0}"
 msgid "These dates overlap {0}. Budget reports show one budget at a time, so spending is split across them."
 msgstr "Estas datas se sobrepõem a {0}. Os relatórios de orçamento mostram um orçamento por vez, então os gastos ficam divididos entre eles."
 
-#: churchit/patches/v2_0/rename_to_cit.py:230
+#: churchit/patches/v2_0/rename_to_cit.py:236
 #, python-brace-format
 msgid "These modules keep their old names: {0}."
 msgstr ""
@@ -33729,7 +33772,7 @@ msgstr "Estas configurações valem para todas as igrejas. Somente alguém que t
 msgid "These songs have no arrangement with words in a ChordPro chart:"
 msgstr "Estas canções não têm um arranjo com letra em uma cifra ChordPro:"
 
-#: churchit/patches/v2_0/rename_to_cit.py:228
+#: churchit/patches/v2_0/rename_to_cit.py:234
 #, python-brace-format
 msgid "These tables keep their old names: {0}."
 msgstr ""
@@ -34991,6 +35034,10 @@ msgstr "Traduzir: {0}"
 msgid "Translation"
 msgstr "Tradução"
 
+#: churchit/public/js/setup_wizard.js:17
+msgid "Translations"
+msgstr ""
+
 #: churchit/cit_finances/print_format/expense_voucher/expense_voucher.json:41
 msgid "Treasurer"
 msgstr "Tesoureiro"
@@ -35324,7 +35371,7 @@ msgstr "Idade desconhecida"
 msgid "Unknown State"
 msgstr ""
 
-#: churchit/scripture.py:542
+#: churchit/scripture.py:543
 #, python-brace-format
 msgid "Unknown book in the text file: {0}"
 msgstr "Livro desconhecido no arquivo de texto: {0}"
@@ -35389,6 +35436,11 @@ msgstr "Desmarque para um fundo cujas contribuições não são dedutíveis de i
 msgid "Until"
 msgstr "Até"
 
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "Until a translation is ready, the Bible reader shows a message instead of the text."
+msgstr ""
+
 #: churchit/cit_ministries/page/check_in/check_in.js:1054
 #, python-brace-format
 msgid "Until {0}"
@@ -35434,9 +35486,9 @@ msgstr "Próximos encontros"
 msgid "Upcoming Events (Days)"
 msgstr "Próximos encontros (dias)"
 
-#: churchit/patches/v2_0/rename_to_cit.py:100
+#: churchit/patches/v2_0/rename_to_cit.py:105
 #, python-brace-format
-msgid "Update Churchit to the last release before the Cit rename, run migrate, then update again. This site did not run {0} of the patches of that release, for example {1}."
+msgid "Update Churchit to version {0} (commit {1}), the last release before the Cit rename, run migrate, then update again. This site did not run {2} of the patches of that release, for example {3}. The README section \"Updating to the Cit names\" gives the steps."
 msgstr ""
 
 #. Label of the show_online_link (Check) field in DocType 'Cit Contact
@@ -39497,6 +39549,11 @@ msgstr "{0}% aprendido"
 msgid "{0}% of the period elapsed"
 msgstr "{0}% do período decorrido"
 
+#: churchit/public/js/setup_wizard.js:97
+#, python-brace-format
+msgid "{0}, 1 book"
+msgstr ""
+
 #: frontend/src/pages/faith/Memorize.vue:408
 #, python-brace-format
 msgid "{0}, 1 perfect run"
@@ -39537,6 +39594,11 @@ msgstr "{0}, você vai servir neste encontro?"
 #, python-brace-format
 msgid "{0}, {1}"
 msgstr "{0}, {1}"
+
+#: churchit/public/js/setup_wizard.js:98
+#, python-brace-format
+msgid "{0}, {1} books"
+msgstr ""
 
 #: frontend/src/pages/faith/Memorize.vue:410
 #, python-brace-format

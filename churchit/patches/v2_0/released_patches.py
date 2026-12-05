@@ -4,7 +4,10 @@
 """The patches.txt entries of churchit before the rename to the "Cit " prefix, in their order.
 
 The rename removed these patches, so a site must have run every one of them before it takes the rename.
+LAST_RELEASE is that release on version-16, which the refusal and the README name.
 """
+
+LAST_RELEASE = {"version": "0.8.0", "commit": "8d998915"}
 
 PATCHES = (
 	"churchit.patches.v1_0.number_repeated_bible_translation_abbreviations",

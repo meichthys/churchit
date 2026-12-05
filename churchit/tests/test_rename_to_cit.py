@@ -21,7 +21,7 @@ from frappe.utils.password import get_decrypted_password, set_encrypted_password
 from churchit.cit_operations.doctype.cit_task.cit_task import DUE_NOTIFICATION, create_due_notification
 from churchit.cit_website.pages import sync_page_switches
 from churchit.patches.v2_0 import finish_rename_to_cit, rename_to_cit, renamed_doctypes, stored_names
-from churchit.patches.v2_0.released_patches import PATCHES
+from churchit.patches.v2_0.released_patches import LAST_RELEASE, PATCHES
 from churchit.patches.v2_0.rename_map import DOCTYPES, RECORDS
 from churchit.patches.v2_0.saved_views import ViewRenamer, rename_saved_views
 from churchit.patches.v2_0.starter_text import NOTIFICATION_TEXT, STARTER_TEXT
@@ -89,6 +89,7 @@ class TestUpgradeCheck(RollbackEachTest):
 			rename_to_cit.refuse_a_site_behind_the_last_release()
 
 		self.assertIn("last release before the Cit rename", str(refusal.exception))
+		self.assertIn(LAST_RELEASE["commit"], str(refusal.exception))
 		self.assertIn(PATCHES[-1], str(refusal.exception))
 
 	def test_a_site_on_the_last_release_passes(self):
