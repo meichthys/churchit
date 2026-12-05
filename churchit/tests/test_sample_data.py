@@ -29,6 +29,7 @@ from churchit.cit_people.report.person_positions_ending_this_month import (
 	person_positions_ending_this_month as positions_ending_this_month,
 )
 from churchit.dashboard import count_people
+from churchit.portal.home import get_home
 from churchit.setup import sample_data
 from churchit.tests.helpers import (
 	RollbackEachTest,
@@ -295,6 +296,16 @@ class TestSampleDataLoader(FrappeTestCase):
 		}
 		for label, (doctype, filters) in checks.items():
 			self.assertTrue(frappe.db.exists(doctype, filters), f"demo login has no {label}")
+
+	def test_the_portal_week_of_the_demo_login_and_the_member_is_not_empty(self):
+		"""The portal opens on the member's week, which says "A quiet week" when nothing is in it."""
+		for user in (sample_data._DEMO_EMAIL, sample_data._CHURCH_MEMBER_EMAIL):
+			frappe.set_user(user)
+			try:
+				week = get_home()["week"]
+			finally:
+				frappe.set_user("Administrator")
+			self.assertTrue(week, f"{user} has nothing this week")
 
 	def test_the_demo_giving_statement_has_lines_from_its_collections(self):
 		demo = frappe.db.get_value("Cit Person", {"user": sample_data._DEMO_EMAIL}, "name")

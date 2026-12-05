@@ -258,6 +258,7 @@ def _create_sample_data():
 	_create_background_checks(people)
 	groups = _create_groups(people, group_roles)
 	_create_group_join_request(people, groups)
+	_create_group_meetings(groups)
 
 	_create_ministries(groups)
 	_create_ministry_team_positions(people)
@@ -3003,6 +3004,26 @@ def _create_group_join_request(people, groups):
 		group=groups["Men's Bible Study"],
 		message="I have been reading Romans on my own and would like to study it with others.",
 	)
+
+
+def _create_group_meetings(groups):
+	"""A meeting in the next week for two groups, so the portal's week of James and the demo login is not empty."""
+	group_meeting = _resolve_link("Cit Event Type", "type", "Group Meeting")
+	meetings = (
+		("Worship Team Rehearsal", "Worship Team", 2, "19:00:00", "20:30:00"),
+		("Men's Bible Study", "Men's Bible Study", 5, "07:00:00", "08:00:00"),
+	)
+	for event_name, group, day_offset, start_time, end_time in meetings:
+		_insert_if_missing(
+			"Cit Event",
+			{"event_name": event_name, "start_date": _near_date(day_offset)},
+			event_name=event_name,
+			type=group_meeting,
+			group=groups[group],
+			start_date=_near_date(day_offset),
+			start_time=start_time,
+			end_time=end_time,
+		)
 
 
 # ---------------------------------------------------------------------------
