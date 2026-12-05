@@ -12,6 +12,7 @@ from churchit.cit_study.doctype.cit_sermon_handout.cit_sermon_handout import mak
 from churchit.cit_website.pages import is_link_off, sync_page_switches
 from churchit.patches import after_install
 from churchit.patches.after_install import read_template
+from churchit.patches.v2_0 import add_podcast_icon_to_sermons_page as podcast_icon
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_root_church,
@@ -407,6 +408,26 @@ class TestShippedPages(RollbackEachTest):
 		html = render("missions")
 		self.assertIn('<div class="card">', html)
 		self.assertNotIn("h-100", html)
+
+
+class TestPodcastIconPatch(RollbackEachTest):
+	def set_sermons_page(self, html):
+		frappe.db.set_value("Web Page", "sermons", "main_section_html", html)
+
+	def test_the_shipped_sermons_page_gets_the_podcast_icon(self):
+		template = read_template("sermons.html")
+		self.assertIn(podcast_icon.PODCAST_LINK, template)
+		self.set_sermons_page(template.replace(podcast_icon.PODCAST_LINK, podcast_icon.SHIPPED_LINK))
+
+		podcast_icon.execute()
+		self.assertEqual(frappe.db.get_value("Web Page", "sermons", "main_section_html"), template)
+
+	def test_a_church_that_changed_the_link_keeps_it(self):
+		edited = '<a href="/podcast.xml">Our podcast</a>'
+		self.set_sermons_page(edited)
+
+		podcast_icon.execute()
+		self.assertEqual(frappe.db.get_value("Web Page", "sermons", "main_section_html"), edited)
 
 
 class TestFooterLinks(RollbackEachTest):
