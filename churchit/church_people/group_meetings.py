@@ -6,7 +6,7 @@
 from urllib.parse import urlencode
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.utils import (
 	add_days,
 	cint,
@@ -34,7 +34,12 @@ from churchit.church_people.group_leaders import get_leaders, require_leader
 from churchit.church_people.membership import living_people_filter
 from churchit.portal.realtime import notify_person
 
-REPEAT_UNITS = {"Daily": "days", "Weekly": "weeks", "Monthly": "months", "Yearly": "years"}
+EVERY_INTERVAL = {
+	"Daily": N_("Every {0} days"),
+	"Weekly": N_("Every {0} weeks"),
+	"Monthly": N_("Every {0} months"),
+	"Yearly": N_("Every {0} years"),
+}
 # The leader page shows the meetings of this many weeks back.
 MEETING_WEEKS = 8
 REMINDER_KEY = "attendance-reminder"
@@ -84,7 +89,7 @@ def describe_schedule_time(schedule) -> str:
 	interval = cint(schedule.repeat_interval) or 1
 	text = _(schedule.repeat_frequency)
 	if interval > 1:
-		text = _("Every {0} {1}").format(interval, _(REPEAT_UNITS[schedule.repeat_frequency]))
+		text = _(EVERY_INTERVAL[schedule.repeat_frequency]).format(interval)
 	day = get_repeat_day(schedule)
 	if day:
 		text = _("{0} on {1}").format(text, day)

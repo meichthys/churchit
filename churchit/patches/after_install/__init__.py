@@ -50,6 +50,9 @@ from churchit.church_people.doctype.people_settings.people_settings import (
 	store_defaults,
 	sync_directory_menu_item,
 )
+from churchit.church_people.doctype.position_type.position_type import (
+	create_position_aged_out_notification,
+)
 from churchit.church_people.membership import MEMBER_STATUSES, MEMBERSHIP_TYPES
 from churchit.church_prayers.doctype.prayer_request.prayer_request import (
 	create_new_prayer_request_notifications,
@@ -90,6 +93,7 @@ def execute():
 	create_new_alms_request_notification()
 	create_alms_request_approved_notification()
 	create_new_care_request_notification()
+	create_position_aged_out_notification()
 	create_reminders()
 
 	# Simple lookup types (no inter-dependencies)
@@ -981,10 +985,14 @@ def _hide_default_workspaces():
 def _clean_gender_options():
 	"""Remove non-biblical genders from Frappe's default gender list.
 
-	Keeps only Male, Female, and Unknown.
+	Keeps only Male, Female, and Unverified. Unverified is the starting point
+	for a person whose gender has not yet been confirmed: Marital Status and
+	Spouse stay hidden on the form until a church sets Male or Female.
 	"""
+	if not frappe.db.exists("Gender", "Unverified"):
+		frappe.get_doc({"doctype": "Gender", "gender": "Unverified"}).insert(ignore_permissions=True)
 	for gender in frappe.db.get_all("Gender"):
-		if gender.name not in ("Male", "Female", "Unknown"):
+		if gender.name not in ("Male", "Female", "Unverified"):
 			frappe.delete_doc("Gender", gender.name, force=True)
 
 
@@ -1060,8 +1068,6 @@ def _create_default_life_event_types():
 		"Baptism",
 		"Membership",
 		"Wedding",
-		"Anniversary",
-		"Confirmation",
 		"Graduation",
 		"Dedication",
 		"Conversion",

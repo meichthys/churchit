@@ -25,7 +25,7 @@ from datetime import date
 from functools import cache
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.query_builder import Criterion
 from frappe.query_builder.functions import Coalesce
 from frappe.utils import cint, cstr, getdate
@@ -49,20 +49,20 @@ NOT_A_DUPLICATE = "Not a Duplicate"
 
 DEFAULT_THRESHOLD = 80
 WEIGHTS = {
-	"same email": 45,
-	"same phone": 30,
-	"same birth date": 30,
-	"same first name": 35,
-	"nickname of first name": 30,
-	"similar first name": 20,
-	"same first initial": 15,
-	"same last name": 20,
-	"matches previous last name": 15,
-	"shares part of last name": 15,
-	"different first name": -50,
-	"different birth date": -40,
-	"different gender": -40,
-	"different suffix": -40,
+	N_("same email"): 45,
+	N_("same phone"): 30,
+	N_("same birth date"): 30,
+	N_("same first name"): 35,
+	N_("nickname of first name"): 30,
+	N_("similar first name"): 20,
+	N_("same first initial"): 15,
+	N_("same last name"): 20,
+	N_("matches previous last name"): 15,
+	N_("shares part of last name"): 15,
+	N_("different first name"): -50,
+	N_("different birth date"): -40,
+	N_("different gender"): -40,
+	N_("different suffix"): -40,
 }
 # A common last name can bring back a whole congregation; score no more than this many people per call.
 MAX_CANDIDATES = 500

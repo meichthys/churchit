@@ -584,9 +584,6 @@ NAME_CHECK_EXEMPT = {
 		"a member signs only an open self check-in Function of their church (get_functions on session_church), "
 		"for people they may write"
 	),
-	"churchit.church_missions.doctype.missionary.missionary.get_country_coordinates": (
-		"Country is Frappe's global reference data"
-	),
 	"churchit.church_people.dashboard_chart_source.life_events.life_events.get": CHART_SETTINGS,
 	"churchit.church_people.dashboard_chart_source.people_added.people_added.get": CHART_SETTINGS,
 	"churchit.church_people.group_api.join_group": (

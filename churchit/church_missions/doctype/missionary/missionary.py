@@ -6,11 +6,11 @@ import json
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import add_days, add_months, add_years, getdate, today
+from frappe.utils import add_days, add_months, add_years, flt, getdate, today
 
 from churchit.church_foundations.doctype.church.church import selected_church_name
 from churchit.church_missions.doctype.missionary_status.missionary_status import INACTIVE
-from churchit.church_people.geocoding import get_coordinates, is_address_lookup_on
+from churchit.church_people.geocoding import PIN_DECIMALS
 from churchit.church_scope import church_filters
 from churchit.contacts import validate_contact_tables
 from churchit.unique_names import refuse_a_second_with_this_name
@@ -46,15 +46,25 @@ class Missionary(Document):
 			self, "title", _("There is already a missionary called {0}. Give this missionary another name.")
 		)
 		self.validate_support_dates()
+		self.sync_country_from_map_address()
 
 		if self.auto_create_expenses:
 			if not self.support_amount or self.support_amount <= 0:
 				frappe.throw(_("A positive Support Amount is required to auto-create expenses."))
 			if self.support_frequency not in FREQUENCY_STEP:
 				frappe.throw(
-					f"Support Frequency '{self.support_frequency}' is not supported for "
-					"auto-creating expenses."
+					_("Support Frequency '{0}' is not supported for auto-creating expenses.").format(
+						self.support_frequency
+					)
 				)
+
+	def sync_country_from_map_address(self):
+		"""Set the country from the picked Map Address so it still shows on the website and bulletin."""
+		if not self.location_address:
+			return
+		country = frappe.db.get_value("Address", self.location_address, "country")
+		if country:
+			self.country = country
 
 	def validate_support_dates(self):
 		"""Refuse a support end before its start, when this save sets either."""
@@ -137,20 +147,11 @@ def get_public_map_markers() -> dict:
 	return {"markers": _build_markers(missionaries), "hidden_count": hidden_count}
 
 
-@frappe.whitelist(methods=["GET"])
-def get_country_coordinates(country: str) -> tuple[float, float]:
-	"""(latitude, longitude) of *country* for an empty map pin, or (0, 0) with address lookups off. Reads only.
-
-	The form asks here rather than asking Nominatim itself, so the setting, the lock and the User-Agent hold.
-	"""
-	frappe.has_permission("Missionary", "write", throw=True)
-	if not is_address_lookup_on() or not frappe.db.exists("Country", country):
-		return 0, 0
-	return get_coordinates(country)
-
-
 def _build_markers(missionaries, include_name=False) -> list[dict]:
-	"""Marker dicts (title, photo, country, latitude, longitude) for missionaries with a Point geolocation."""
+	"""Marker dicts (title, photo, country, latitude, longitude) for missionaries with a Point geolocation.
+
+	The pin is rounded, because a Map Address can be a home address.
+	"""
 	markers = []
 	for missionary in missionaries:
 		coordinates = _get_point_coordinates(missionary.geolocation)
@@ -161,8 +162,8 @@ def _build_markers(missionaries, include_name=False) -> list[dict]:
 			"title": missionary.title,
 			"photo": missionary.photo,
 			"country": missionary.country,
-			"latitude": latitude,
-			"longitude": longitude,
+			"latitude": round(flt(latitude), PIN_DECIMALS),
+			"longitude": round(flt(longitude), PIN_DECIMALS),
 		}
 		if include_name:
 			marker["name"] = missionary.name

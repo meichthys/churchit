@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>{{ church.church_name }} Church Directory</title>
+<title>{{ _("{0} Church Directory").format(church.church_name) }}</title>
 <style>
 /* ── Page setup ─────────────────────────────────────────────── */
 @page {
@@ -489,7 +489,7 @@ body {
     </div>
     {% endif %}
 
-    <div class="cover-title">Church Directory</div>
+    <div class="cover-title">{{ _("Church Directory") }}</div>
     <div class="cover-date">{{ generated_date }}</div>
 
     {% if church_verse %}
@@ -528,7 +528,7 @@ body {
 
         {% if not entry.is_individual and show_address and (entry.address_line1 or entry.city) %}
         <table class="detail-rows family-details">
-            <tr><th>Address</th><td>{{ address(entry) }}</td></tr>
+            <tr><th>{{ _("Address") }}</th><td>{{ address(entry) }}</td></tr>
         </table>
         {% endif %}
 
@@ -551,19 +551,19 @@ body {
                 {% endif %}
                 <table class="detail-rows">
                     {% if show_membership and member.membership %}
-                    <tr><th>Membership</th><td><span class="status-badge">{{ member.membership }}</span></td></tr>
+                    <tr><th>{{ _("Membership") }}</th><td><span class="status-badge">{{ member.membership }}</span></td></tr>
                     {% endif %}
                     {% if show_phone and member.primary_phone %}
-                    <tr><th>Phone</th><td>{{ member.primary_phone }}</td></tr>
+                    <tr><th>{{ _("Phone") }}</th><td>{{ member.primary_phone }}</td></tr>
                     {% endif %}
                     {% if show_email and member.email %}
-                    <tr><th>Email</th><td>{{ member.email }}</td></tr>
+                    <tr><th>{{ _("Email") }}</th><td>{{ member.email }}</td></tr>
                     {% endif %}
                     {% if show_roles and member.positions %}
-                    <tr><th>Positions</th><td>{{ member.positions | join(', ') }}</td></tr>
+                    <tr><th>{{ _("Positions") }}</th><td>{{ member.positions | join(', ') }}</td></tr>
                     {% endif %}
                     {% if show_address and (entry.is_individual or member.has_own_address) and (member.address_line1 or member.city) %}
-                    <tr><th>Address</th><td>{{ address(member) }}</td></tr>
+                    <tr><th>{{ _("Address") }}</th><td>{{ address(member) }}</td></tr>
                     {% endif %}
                 </table>
             </div>
@@ -577,7 +577,7 @@ body {
 ═════════════════════════════════════════════════════════════ -->
 {% if show_birthdays and birthdays %}
 <div class="appendix-section">
-    <div class="appendix-heading">Birthdays</div>
+    <div class="appendix-heading">{{ _("Birthdays") }}</div>
     {% set ns2 = namespace(current_month='') %}
     {% for person in birthdays %}
         {% if person.month_name != ns2.current_month %}
@@ -597,7 +597,7 @@ body {
 ═════════════════════════════════════════════════════════════ -->
 {% if show_anniversaries and anniversaries %}
 <div class="appendix-section">
-    <div class="appendix-heading">Anniversaries</div>
+    <div class="appendix-heading">{{ _("Anniversaries") }}</div>
     {% set ns3 = namespace(current_month='') %}
     {% for couple in anniversaries %}
         {% if couple.month_name != ns3.current_month %}
@@ -617,7 +617,7 @@ body {
 ═════════════════════════════════════════════════════════════ -->
 {% if show_missionaries and missionaries %}
 <div class="appendix-section">
-    <div class="appendix-heading">Missionaries</div>
+    <div class="appendix-heading">{{ _("Missionaries") }}</div>
     {% for m in missionaries %}
     <div class="missionary-block">
         <div class="missionary-header">
@@ -629,16 +629,16 @@ body {
                 {% if m.people %}<div class="missionary-people">{{ m.people | join(", ") }}</div>{% endif %}
                 {% if m.agency %}<div class="missionary-meta">{{ m.agency }}</div>{% endif %}
                 {% if m.country and not m.sensitive %}<div class="missionary-meta">{{ m.country }}</div>{% endif %}
-                {% if m.sensitive %}<span class="sensitive-badge">Sensitive</span>{% endif %}
+                {% if m.sensitive %}<span class="sensitive-badge">{{ _("Sensitive") }}</span>{% endif %}
                 {% if m.mission_statement %}<div class="missionary-statement">{{ m.mission_statement }}</div>{% endif %}
             </div>
         </div>
         {% set missionary_email = m.email if show_email else '' %}
         {% if not m.sensitive and (missionary_email or m.website) %}
         <div class="missionary-contact">
-            {% if missionary_email %}Email: {{ missionary_email }}{% endif %}
+            {% if missionary_email %}{{ _("Email: {0}").format(missionary_email) }}{% endif %}
             {% if missionary_email and m.website %}<br>{% endif %}
-            {% if m.website %}Website: {{ m.website }}{% endif %}
+            {% if m.website %}{{ _("Website: {0}").format(m.website) }}{% endif %}
         </div>
         {% endif %}
     </div>
@@ -651,7 +651,7 @@ body {
 ═════════════════════════════════════════════════════════════ -->
 {% if groups %}
 <div class="appendix-section">
-    <div class="appendix-heading">Groups</div>
+    <div class="appendix-heading">{{ _("Groups") }}</div>
     {% for group in groups %}
     <div class="group-block">
         <div class="group-name">{{ group.group_name }}</div>
@@ -673,7 +673,7 @@ body {
 ═════════════════════════════════════════════════════════════ -->
 {% for page in range(padding_pages + include_notes_page) %}
 <div class="appendix-section">
-    <div class="appendix-heading">Notes</div>
+    <div class="appendix-heading">{{ _("Notes") }}</div>
     {% for line in range(24) %}<div class="note-line"></div>{% endfor %}
 </div>
 {% endfor %}

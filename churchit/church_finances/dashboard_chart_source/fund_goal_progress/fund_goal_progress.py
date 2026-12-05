@@ -1,4 +1,5 @@
 import frappe
+from frappe import _
 from pypika import Field, Order
 
 from churchit.church_scope import scoped
@@ -31,7 +32,7 @@ def get(
 	return {
 		"labels": [r["label"] for r in rows],
 		"datasets": [
-			{"name": "Balance", "values": [float(r["balance"] or 0) for r in rows]},
-			{"name": "Goal Amount", "values": [float(r["goal_amount"] or 0) for r in rows]},
+			{"name": _("Balance"), "values": [float(r["balance"] or 0) for r in rows]},
+			{"name": _("Goal Amount"), "values": [float(r["goal_amount"] or 0) for r in rows]},
 		],
 	}

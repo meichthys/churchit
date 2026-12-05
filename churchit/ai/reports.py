@@ -18,7 +18,7 @@ NO_EXPLAIN reports have no Explain item.
 import json
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.core.doctype.access_log.access_log import make_access_log
 from frappe.desk import query_report
 from frappe.permissions import SYSTEM_USER_ROLE
@@ -29,10 +29,10 @@ from churchit.ai import opt_outs, runner
 from churchit.ai.switch import require_ai
 from churchit.church_scope import CHURCH_FIELD, church_filter
 
-FEATURE = "Explain report"
+FEATURE = N_("Explain report")
 # What a report's script holds when it has the Church filter (test_reports_hygiene checks it).
 CHURCH_FILTER = "church.report_filters()"
-PICK_A_CHURCH = (
+PICK_A_CHURCH = N_(
 	"Some churches in this report keep their records away from churchit's AI features. In the Church "
 	"filter, pick a church that does not."
 )

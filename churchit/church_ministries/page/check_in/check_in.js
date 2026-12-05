@@ -475,7 +475,7 @@ class CheckInStation {
 		else if (this.selected.has(member.name)) classes.push("selected");
 		const detail = checked_in
 			? __("Checked in")
-			: [member.age && __("Age {0}", [member.age]), member.grade]
+			: [member.age && __("Age {0}", [member.age]), __(member.grade)]
 					.filter(Boolean)
 					.join(" · ");
 		const allergies = member.alergies

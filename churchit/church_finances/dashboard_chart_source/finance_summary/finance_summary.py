@@ -1,6 +1,7 @@
 from bisect import bisect_right
 
 import frappe
+from frappe import _
 from frappe.query_builder.functions import Sum
 from frappe.utils import add_days
 
@@ -27,7 +28,7 @@ def get(
 	timespan = timespan or "Last Year"
 
 	buckets = time_buckets(timespan, time_interval, from_date, to_date)
-	labels = [bucket_label(start, time_interval) for start, _ in buckets]
+	labels = [bucket_label(start, time_interval) for start, _end in buckets]
 
 	collections = get_bucket_totals("Collection", "total_amount", buckets)
 	expenses = get_bucket_totals("Expense", "amount", buckets)
@@ -35,8 +36,8 @@ def get(
 	return {
 		"labels": labels,
 		"datasets": [
-			{"name": "Collections", "values": collections},
-			{"name": "Expenses", "values": expenses},
+			{"name": _("Collections"), "values": collections},
+			{"name": _("Expenses"), "values": expenses},
 		],
 	}
 

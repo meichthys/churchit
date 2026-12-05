@@ -127,10 +127,25 @@
 {{ include_script("calendar.bundle.js") }}
 <script>
 (function () {
+	// Dates follow the page's language; English keeps the browser's own order (en-GB, en-AU).
+	var LANG = {{ boot.lang | tojson }};
+	if (!LANG || LANG === 'en') LANG = undefined;
 	var DATE_FORMAT = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
 	var TIME_FORMAT = { hour: 'numeric', minute: '2-digit' };
 	var DATE_RANGE = {{ _("{0} to {1}") | tojson }};
 	var ALL_DAY = {{ _("{0} (All day)") | tojson }};
+	var LABELS = {
+		when: {{ _("When:") | tojson }},
+		type: {{ _("Type:") | tojson }},
+		church: {{ _("Church:") | tojson }},
+		where: {{ _("Where:") | tojson }},
+		openMap: {{ _("Open map") | tojson }},
+		room: {{ _("Room:") | tojson }},
+		rooms: {{ _("Rooms:") | tojson }},
+		joinOnline: {{ _("Join online") | tojson }},
+		watchLive: {{ _("Watch live") | tojson }},
+		details: {{ _("Details:") | tojson }}
+	};
 
 	function escapeHtml(text) {
 		if (text == null) return '';
@@ -143,11 +158,11 @@
 	}
 
 	function formatDate(date) {
-		return date.toLocaleDateString(undefined, DATE_FORMAT);
+		return date.toLocaleDateString(LANG, DATE_FORMAT);
 	}
 
 	function formatTime(date) {
-		return date.toLocaleTimeString(undefined, TIME_FORMAT);
+		return date.toLocaleTimeString(LANG, TIME_FORMAT);
 	}
 
 	function range(from, to) {
@@ -202,32 +217,32 @@
 
 	function openModal(event, element) {
 		var details = event.extendedProps || {};
-		var html = ['<p><span class="label">When:</span> ' + escapeHtml(formatWhen(event)) + '</p>'];
+		var html = ['<p><span class="label">' + escapeHtml(LABELS.when) + '</span> ' + escapeHtml(formatWhen(event)) + '</p>'];
 		if (details.type) {
-			html.push('<p><span class="label">Type:</span> ' + escapeHtml(details.type) + '</p>');
+			html.push('<p><span class="label">' + escapeHtml(LABELS.type) + '</span> ' + escapeHtml(details.type) + '</p>');
 		}
 		if (details.church_name && isBranchesShown()) {
-			html.push('<p><span class="label">Church:</span> ' + escapeHtml(details.church_name) + '</p>');
+			html.push('<p><span class="label">' + escapeHtml(LABELS.church) + '</span> ' + escapeHtml(details.church_name) + '</p>');
 		}
 		if (details.address) {
-			var mapLink = details.map_url ? ' ' + link(details.map_url, 'Open map') : '';
-			html.push('<p><span class="label">Where:</span> ' + escapeHtml(details.address) + mapLink + '</p>');
+			var mapLink = details.map_url ? ' ' + link(details.map_url, LABELS.openMap) : '';
+			html.push('<p><span class="label">' + escapeHtml(LABELS.where) + '</span> ' + escapeHtml(details.address) + mapLink + '</p>');
 		}
 		if (details.coordinates) {
 			html.push('<div id="event-modal-map"></div>');
 		}
 		if (details.rooms && details.rooms.length) {
-			var label = details.rooms.length > 1 ? 'Rooms:' : 'Room:';
-			html.push('<p><span class="label">' + label + '</span> ' + escapeHtml(details.rooms.join(', ')) + '</p>');
+			var label = details.rooms.length > 1 ? LABELS.rooms : LABELS.room;
+			html.push('<p><span class="label">' + escapeHtml(label) + '</span> ' + escapeHtml(details.rooms.join(', ')) + '</p>');
 		}
 		if (details.meeting_url && /^https:\/\//i.test(details.meeting_url)) {
-			html.push('<p>' + link(details.meeting_url, 'Join online', 'btn btn-primary btn-sm') + '</p>');
+			html.push('<p>' + link(details.meeting_url, LABELS.joinOnline, 'btn btn-primary btn-sm') + '</p>');
 		}
 		if (details.live_url) {
-			html.push('<p>' + link(details.live_url, 'Watch live', 'btn btn-primary btn-sm') + '</p>');
+			html.push('<p>' + link(details.live_url, LABELS.watchLive, 'btn btn-primary btn-sm') + '</p>');
 		}
 		if (details.description) {
-			html.push('<p><span class="label">Details:</span><br>' + escapeHtml(details.description).replace(/\n/g, '<br>') + '</p>');
+			html.push('<p><span class="label">' + escapeHtml(LABELS.details) + '</span><br>' + escapeHtml(details.description).replace(/\n/g, '<br>') + '</p>');
 		}
 		removeMap();
 		document.getElementById('event-modal-body').innerHTML = html.join('');
@@ -287,6 +302,15 @@
 				left: 'prev,next today',
 				center: 'title',
 				right: 'dayGridMonth,timeGridWeek,timeGridDay,listMonth'
+			},
+			// The bundle has no FullCalendar locales: dates follow LANG through Intl, and the toolbar buttons are named here.
+			locale: LANG,
+			buttonText: {
+				today: {{ _("Today") | tojson }},
+				month: {{ _("Month") | tojson }},
+				week: {{ _("Week") | tojson }},
+				day: {{ _("Day") | tojson }},
+				list: {{ _("List") | tojson }}
 			},
 			height: 'auto',
 			navLinks: true,

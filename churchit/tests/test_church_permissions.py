@@ -1078,13 +1078,13 @@ class TestSettingsEveryChurchShares(RollbackEachTest):
 			)
 
 	def test_link_titles_sent_with_a_change_do_not_hide_it(self):
-		"""get_diff reads a link through the titles the caller sends, so a crafted title made a new fund look unchanged."""
-		fund = ensure("Fund", {"fund": "_Test Settings Fund"})
-		stored = frappe.db.get_single_value("Giving Settings", "default_fund") or ""
+		"""get_diff reads a link through the titles the caller sends, so a crafted title made a new currency look unchanged."""
+		currency = ensure("Currency", {"currency_name": "_Test Settings Currency"})
+		stored = frappe.db.get_single_value("Giving Settings", "currency") or ""
 
 		def change(doc):
-			doc.default_fund = fund
-			doc.set("__link_titles", {f"Fund::{fund}": stored})
+			doc.currency = currency
+			doc.set("__link_titles", {f"Currency::{currency}": stored})
 
 		with self.assertRaisesRegex(frappe.PermissionError, "apply to every church"):
 			self.save_as(self.branch_manager, "Giving Settings", change)

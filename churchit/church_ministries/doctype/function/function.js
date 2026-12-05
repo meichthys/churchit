@@ -550,7 +550,7 @@ function show_freely_given_hint(frm) {
 		return;
 	}
 	frm.set_intro(
-		`<i>${__("Freely you have received; freely give.")}</i> (Matthew 10:8) ` +
+		`<i>${__("Freely you have received; freely give.")}</i> (${__("Matthew 10:8")}) ` +
 			__(
 				"This function has a price. Consider offering it freely: {0} adds a discount that takes the whole price off, and the prices still show what it costs.",
 				[`<b>${label}</b>`],

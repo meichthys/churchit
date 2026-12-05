@@ -74,12 +74,14 @@ def get_data(filters):
 
 	for row in rows:
 		if row["repeat_frequency"] == "Weekly":
-			row["repeat_schedule"] = row.get("repeat_day_of_week") or ""
+			row["repeat_schedule"] = _(row.get("repeat_day_of_week") or "")
 		elif row["repeat_frequency"] == "Monthly" and row.get("repeat_monthly_by") == "Weekday":
-			row["repeat_schedule"] = f"{row.get('repeat_week_of_month')} {row.get('repeat_day_of_week')}"
+			row["repeat_schedule"] = _("{0} {1}", context="Week of the month, then weekday").format(
+				_(row.get("repeat_week_of_month") or ""), _(row.get("repeat_day_of_week") or "")
+			)
 		elif row["repeat_frequency"] == "Monthly":
 			day = row.get("repeat_month_day")
-			row["repeat_schedule"] = f"Day {day}" if day else ""
+			row["repeat_schedule"] = _("Day {0}").format(day) if day else ""
 		else:
 			row["repeat_schedule"] = ""
 	return rows

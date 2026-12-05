@@ -47,8 +47,8 @@ The **Tasks Board** shows the open tasks as cards, in a column for each status: 
 
 A work order is a task for a repair or a job on an asset or a room. Set **Type** to **Work Order**. The Work Order section then shows **Requested By** (the person who asked), **Asset** and **Room**. The asset, the room and the person must belong to the church of the task, or be shared with all churches.
 
-The Open Work Orders report (in the Reports folder) lists the work orders that are not Completed, the earliest due date first. The Work Orders section on an asset or a room shows how many work orders name it.
+The Open Church Work Orders report (in the Reports folder) lists the work orders that are not Completed, the earliest due date first. The Work Orders section on an asset or a room shows how many work orders name it.
 
 :::note[Example]
-An usher finds a leak over the choir loft. The office adds a task Fix the roof leak, with Type Work Order, Room Sanctuary, Requested By the usher and Priority High, and assigns it to the maintenance volunteer. It stays on Open Work Orders until it is Completed.
+An usher finds a leak over the choir loft. The office adds a task Fix the roof leak, with Type Work Order, Room Sanctuary, Requested By the usher and Priority High, and assigns it to the maintenance volunteer. It stays on Open Church Work Orders until it is Completed.
 :::

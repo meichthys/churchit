@@ -10,8 +10,8 @@
 		<div class="footer-login-help">
 			<p>{{ _("Sign in to sign up for events, share prayer requests, and stay connected with your church family.") }}</p>
 			{#- A member without a login gets one from the church office (Invite to Portal). -#}
-			{% set church_office = _("the church office") if "contact" in off_pages else '<a href="/contact">' ~ _("the church office") ~ '</a>' %}
-			<p>{{ _("Part of the church but no login yet? Ask {0} to invite you.").format(church_office) }}</p>
+			{% set has_contact = "contact" not in off_pages %}
+			<p>{{ _("Part of the church but no login yet? Ask {0}the church office{1} to invite you.").format('<a href="/contact">' if has_contact else "", "</a>" if has_contact else "") }}</p>
 			{% if "connection-card" not in off_pages %}
 			<p>{{ _("New here? {0}").format('<a href="/connection-card/new">' ~ _("Fill in a Connection Card") ~ '</a>') }}</p>
 			{% endif %}

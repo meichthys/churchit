@@ -142,9 +142,10 @@ def get_message(budget_name, progress):
 	]
 	window = progress.get("window")
 	if window:
+		comparison = progress["comparison"]
 		parts.append(
 			_("Compared with {0} ({1} to {2}), budgeted amounts prorated to that window").format(
-				_(progress["comparison"]), window[0], window[1]
+				_(comparison), window[0], window[1]
 			)
 		)
 	return " &middot; ".join(parts)

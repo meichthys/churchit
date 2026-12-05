@@ -1,4 +1,5 @@
 import frappe
+from frappe import _
 
 from churchit.church_scope import church_query_filters
 from churchit.dashboard import bucket_label, time_buckets
@@ -36,5 +37,5 @@ def get(
 	]
 	return {
 		"labels": [bucket_label(start, time_interval) for start, _ in buckets],
-		"datasets": [{"name": "People", "values": values}],
+		"datasets": [{"name": _("People"), "values": values}],
 	}

@@ -190,7 +190,7 @@ frappe.ready(function () {
 			callback: function (r) {
 				if (r.message.requested) {
 					markRequested(card, true);
-					frappe.show_alert({ message: "{{ _('Request sent') }}", indicator: "blue" });
+					frappe.show_alert({ message: {{ _("Request sent") | tojson }}, indicator: "blue" });
 					return;
 				}
 				if (r.message.already_member) {

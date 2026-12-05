@@ -2,8 +2,10 @@
 
 import calendar
 import importlib.util
+from datetime import date
 
 import frappe
+from babel.dates import format_skeleton
 from frappe import _
 from frappe.core.doctype.access_log.access_log import make_access_log
 from frappe.query_builder.functions import Coalesce
@@ -335,7 +337,7 @@ def get_directory_html(
 				all_entries.append(
 					{
 						"sort_name": family_name,
-						"display_name": family_name + " Family",
+						"display_name": _("{0} Family").format(family_name),
 						"is_individual": False,
 						"family_photo": family.family_photo,
 						**{field: family[field] for field in ADDRESS_FIELDS},
@@ -374,8 +376,8 @@ def get_directory_html(
 
 		raw_birthdays = scoped(listed(birthdays_query, Person, filters), Person, filters).run(as_dict=True)
 		for row in raw_birthdays:
-			row["month_name"] = calendar.month_name[row.birth_month]
-			row["month_day"] = f"{row.month_name} {row.birth_day}"
+			row["month_name"] = _(calendar.month_name[row.birth_month])
+			row["month_day"] = get_month_day(row.birth_month, row.birth_day)
 			birthdays.append(row)
 
 	# ── Anniversaries ────────────────────────────────────────────
@@ -422,8 +424,8 @@ def get_directory_html(
 			seen_persons.add(row.person_name)
 			if row.spouse_name:
 				seen_persons.add(row.spouse_name)
-			row["month_name"] = calendar.month_name[int(row.ann_month)]
-			row["month_day"] = f"{calendar.month_name[int(row.ann_month)]} {int(row.ann_day)}"
+			row["month_name"] = _(calendar.month_name[int(row.ann_month)])
+			row["month_day"] = get_month_day(int(row.ann_month), int(row.ann_day))
 			if not row.spouse_name:
 				row["display_name"] = row.person_full
 			elif row.person_last == row.spouse_last:
@@ -515,6 +517,14 @@ def get_directory_html(
 	return frappe.get_template(
 		"churchit/church_people/report/church_directory_report/church_directory.html"
 	).render(context)
+
+
+def get_month_day(month: int, day: int) -> str:
+	"""*month* and *day* in the reader's language and order, such as "January 5" or "5 de enero"."""
+	# 2000 is a leap year, so February 29 formats too.
+	return format_skeleton(
+		"MMMMd", date(2000, month, day), locale=(frappe.local.lang or "en").replace("-", "_")
+	)
 
 
 @frappe.whitelist(methods=["GET"])

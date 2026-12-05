@@ -14,7 +14,7 @@ stamps Contact Verified On.
 from urllib.parse import urlencode
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.model.document import Document
 from frappe.utils import cint, cstr, formatdate, get_datetime, get_url_to_form, getdate, now_datetime, today
 from frappe.utils.print_format_generator import get_qr_code
@@ -27,6 +27,7 @@ from churchit.church_communications.doctype.communication_consent.communication_
 	WITHDRAWN,
 	record,
 )
+from churchit.church_people.address_states import get_full_state
 from churchit.church_people.derived import BIRTH
 from churchit.church_people.details_link import get_details_url
 from churchit.church_people.imports.record import ADDRESS_COLUMNS, get_contact_type
@@ -65,7 +66,7 @@ SHOWN_BY = {
 MOST_ON_A_CARD = {"emails": 2, "phones": 3, "addresses": 2}
 # An address on the card is one already on file only when every line matches, so a corrected state counts.
 ADDRESS_KEY_COLUMNS = ("address_line1", "address_line2", "city", "state", "pincode", "country")
-STALE = "This person changed since the card was opened. Close the card and record it again."
+STALE = N_("This person changed since the card was opened. Close the card and record it again.")
 
 
 def get_shown(verification: Document) -> set[str]:
@@ -148,8 +149,9 @@ def get_address_rows(holder: Document) -> list[dict]:
 
 
 def get_address_key(address: dict) -> tuple:
-	"""*address*'s lines for comparing, with the site's country when it names none."""
+	"""*address*'s lines for comparing, with the site's country when it names none and its state in full."""
 	values = {**address, "country": address.get("country") or frappe.db.get_default("country")}
+	values["state"] = get_full_state(values["country"], cstr(values.get("state"))) or values.get("state")
 	return tuple(cstr(values.get(column)).strip().lower() for column in ADDRESS_KEY_COLUMNS)
 
 

@@ -16,7 +16,7 @@ from typing import NamedTuple
 
 import frappe
 from bs4 import BeautifulSoup
-from frappe import _
+from frappe import N_, _
 from frappe.core.utils import html_to_plain_text
 from frappe.model.document import Document
 from frappe.permissions import SYSTEM_USER_ROLE
@@ -32,7 +32,7 @@ from churchit.church_communications.sending import PLACEHOLDERS, check_placehold
 from churchit.church_people.doctype.follow_up_action.follow_up_action import CONTEXT
 from churchit.church_scope import church_filters, default_church, document_church
 
-FEATURE = "Draft with AI"
+FEATURE = N_("Draft with AI")
 TEXT, MESSAGE, TEMPLATE, ALT_TEXT = "text", "message", "template", "alt_text"
 WRITE, SHORTEN, TONE, TRANSLATE = "write", "shorten", "tone", "translate"
 TEXT_ACTIONS = (WRITE, SHORTEN, TONE, TRANSLATE)

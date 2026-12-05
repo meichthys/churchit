@@ -58,8 +58,8 @@
 	links.forEach(({ shell, sidebar, item, key }) => {
 		const is_shared = targets[key].size > 1;
 		const label = is_shared
-			? __("{0} ({1})", [item.label, sidebar.label])
-			: item.label;
+			? __("{0} ({1})", [__(item.label), __(sidebar.label)])
+			: __(item.label);
 		if (labels.has(label.toLowerCase())) return;
 
 		labels.add(label.toLowerCase());

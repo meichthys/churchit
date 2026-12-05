@@ -4,7 +4,7 @@
 from collections import defaultdict
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.email.doctype.email_account.email_account import EmailAccount
 from frappe.model.document import Document
 from frappe.utils import format_date, format_time, get_url, get_url_to_form, getdate, now_datetime, nowdate
@@ -30,11 +30,11 @@ REQUEST_TEMPLATE = "Ministry Team Request"
 REMINDER_TEMPLATE = "Ministry Team Reminder"
 DECLINE_TEMPLATE = "Ministry Team Decline"
 REPLACEMENT_TEMPLATE = "Ministry Team Replacement"
-REQUEST_TEXT = (
+REQUEST_TEXT = N_(
 	"{{ first_name }}, can you serve as {{ position }} at {{ function }} on {{ date }}? "
 	"Please answer here: {{ response_link }}"
 )
-REMINDER_TEXT = (
+REMINDER_TEXT = N_(
 	"{{ first_name }}, a reminder: you serve as {{ position }} at {{ function }} on {{ date }}"
 	"{% if time %} at {{ time }}{% endif %}. If you cannot come, answer here: {{ response_link }}"
 )
@@ -363,7 +363,7 @@ def send_requests(texts: TeamTexts) -> int:
 			send_team_email(REQUEST_TEMPLATE, email, context, assignments[0])
 			sent += 1
 		for assignment in assignments:
-			texted = texts.send_about(assignment, "request", REQUEST_TEXT)
+			texted = texts.send_about(assignment, "request", _(REQUEST_TEXT))
 			if is_emailing or texted:
 				assignment.db_set("requested_on", now_datetime(), update_modified=False)
 			if texted:
@@ -390,7 +390,7 @@ def send_reminders(texts: TeamTexts) -> int:
 		if email:
 			send_team_email(REMINDER_TEMPLATE, email, assignment.get_email_context(), assignment)
 			sent += 1
-		texted = texts.send_about(assignment, "reminder", REMINDER_TEXT)
+		texted = texts.send_about(assignment, "reminder", _(REMINDER_TEXT))
 		if is_emailing or texted:
 			assignment.db_set("reminded_on", now_datetime(), update_modified=False)
 		if texted:

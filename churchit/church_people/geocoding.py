@@ -27,6 +27,8 @@ SECONDS_BETWEEN_REQUESTS = 1
 REQUEST_TIMEOUT_SECONDS = 10
 # Addresses looked up by one job of `geocode_missing`.
 BATCH = 100
+# Two decimals put a public pin about a kilometre from the place, so a pin never marks a home.
+PIN_DECIMALS = 2
 
 
 def is_address_lookup_on() -> bool:

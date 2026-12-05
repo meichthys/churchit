@@ -4,7 +4,7 @@
     website bundle no longer ships are gone. -#}
 {% extends "templates/web.html" %}
 
-{% set title = heading or "Contact Us" %}
+{% set title = heading or _("Contact Us") %}
 {% block header %}<h1>{{ heading or _("Contact Us") }}</h1>{% endblock %}
 
 {% block page_content %}

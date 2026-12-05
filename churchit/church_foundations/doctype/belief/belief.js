@@ -6,7 +6,7 @@ frappe.ui.form.on("Belief", {
 		//Add an 'intro' indicating if a belief is published to the website
 		if (frm.doc.publish) {
 			frm.set_intro(
-				"🌐 This belief is published to the public website",
+				"🌐 " + __("This belief is published to the public website"),
 				"blue",
 			);
 		}

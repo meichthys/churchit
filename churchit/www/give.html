@@ -29,9 +29,9 @@
 
 	{% if not enabled %}
 	{{ other_ways() }}
-	{% set contact_office = _("contact the church office") %}
+	{% set has_contact = "contact" not in get_switched_off_pages() %}
 	<div class="alert alert-info{{ ' mt-4' if other_ways_to_give }}" role="alert">
-		{{ _("Online giving is not available. For questions about giving, {0}.").format(contact_office if "contact" in get_switched_off_pages() else '<a class="alert-link" href="/contact">' ~ contact_office ~ '</a>') }}
+		{{ _("Online giving is not available. For questions about giving, {0}contact the church office{1}.").format('<a class="alert-link" href="/contact">' if has_contact else "", "</a>" if has_contact else "") }}
 	</div>
 	{% else %}
 	<form id="give-form">
@@ -102,7 +102,7 @@ frappe.ready(function () {
 
 	const btn = document.getElementById('give-submit');
 	const errEl = document.getElementById('give-error');
-	const giveLabel = '{{ _("Give") }}';
+	const giveLabel = {{ _("Give") | tojson }};
 	const feeCover = {{ fee_cover | tojson }};
 	const feeGroup = document.getElementById('give-cover-fee-group');
 	const amountEl = document.getElementById('give-amount');
@@ -135,7 +135,7 @@ frappe.ready(function () {
 		e.preventDefault();
 		errEl.style.display = 'none';
 		btn.disabled = true;
-		btn.textContent = '{{ _("Redirecting to secure payment…") }}';
+		btn.textContent = {{ _("Redirecting to secure payment…") | tojson }};
 
 		frappe.call({
 			method: 'churchit.www.give.start_donation',
@@ -152,11 +152,11 @@ frappe.ready(function () {
 				if (r.message) {
 					window.location.href = r.message;
 				} else {
-					showError('{{ _("Could not start payment. Please try again.") }}');
+					showError({{ _("Could not start payment. Please try again.") | tojson }});
 				}
 			},
 			error: function () {
-				showError('{{ _("Something went wrong. Please try again.") }}');
+				showError({{ _("Something went wrong. Please try again.") | tojson }});
 			},
 		});
 	});

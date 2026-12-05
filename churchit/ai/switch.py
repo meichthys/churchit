@@ -276,7 +276,7 @@ def get_ai_app_message(user: str, client: str, app_name: str | None) -> str:
 		),
 		_("The {0} report lists every connection.").format(
 			f'<a href="{get_url_to_report(AI_APPS_REPORT, "Script Report", "OAuth Bearer Token")}">'
-			f"{AI_APPS_REPORT}</a>"
+			f"{_(AI_APPS_REPORT)}</a>"
 		),
 	]
 	return "".join(f"<p>{paragraph}</p>" for paragraph in paragraphs)

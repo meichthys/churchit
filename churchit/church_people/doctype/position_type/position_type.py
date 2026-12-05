@@ -5,8 +5,29 @@ import frappe
 from frappe import _
 from frappe.model.document import Document
 from frappe.query_builder.functions import Coalesce
+from frappe.utils import nowdate
 
 from churchit.church_scope import is_multi_church
+
+# Position Type fields that restrict who may hold the role.
+RESTRICTION_FIELDS = ("membership_requirement", "gender", "marital_status", "minimum_age", "maximum_age")
+
+AGED_OUT_NOTIFICATION = "Position Aged Out"
+# The scheduler sets doc.flags.aged_out_positions on each affected Person before it fires this method.
+# Frappe refuses Method and Value Change events on a child table, so the notification lives on Person.
+AGED_OUT_METHOD = "position_aged_out"
+AGED_OUT_SUBJECT = "Position ended: {{ doc.full_name }} aged out of a role"
+AGED_OUT_MESSAGE = """<p>The daily job ended a position today{% if church_name(doc) %} at {{ church_name(doc) | e }}{% endif %} because the holder grew past the Position Type's Maximum Age.</p>
+
+<ul>
+  <li><strong>Person:</strong> {{ doc.full_name | e }}</li>
+  {% for row in doc.flags.get("aged_out_positions") or [] %}
+  <li><strong>Position:</strong> {{ row.position | e }} (ended {{ frappe.utils.formatdate(row.end_date, "EEEE, MMMM d, yyyy") }})</li>
+  {% endfor %}
+</ul>
+
+<p><a href="{{ frappe.utils.get_url_to_form(doc.doctype, doc.name) }}">Open the person</a></p>
+"""
 
 
 class PositionType(Document):
@@ -54,22 +75,148 @@ def refuse_second_holders(person: Document) -> None:
 			)
 
 
+def refuse_unqualified(person: Document) -> None:
+	"""Person validate: refuse a position that this save gives *person* whose restrictions they do not meet.
+
+	Only the positions that this save starts are checked, so people who took a role before a restriction
+	existed can still be saved. A person with no birth date is not refused on age, because a church that
+	needs an age restriction records birth dates.
+	"""
+	started = _started_position_rows(person)
+	if not started:
+		return
+	types = {
+		row.name: row
+		for row in frappe.get_all(
+			"Position Type",
+			filters={"name": ("in", [row.position for row in started])},
+			fields=["name", *RESTRICTION_FIELDS],
+		)
+	}
+	for row in started:
+		if problem := _restriction_problem(person, types.get(row.position)):
+			frappe.throw(problem, title=_("Not Qualified"))
+
+
+def _restriction_problem(person: Document, position_type) -> str | None:
+	"""A sentence naming the restriction on *position_type* that *person* fails, or None."""
+	if not position_type:
+		return None
+	name = frappe.bold(position_type.name)
+	if position_type.membership_requirement and person.membership != position_type.membership_requirement:
+		return _("{0} is for people whose Membership is {1}.").format(
+			name, _(position_type.membership_requirement)
+		)
+	if position_type.gender and person.gender != position_type.gender:
+		return _("{0} is for people whose Gender is {1}.").format(name, _(position_type.gender))
+	if position_type.marital_status and person.marital_status != position_type.marital_status:
+		return _("{0} is for people whose Marital Status is {1}.").format(
+			name, _(position_type.marital_status)
+		)
+	if not person.birth_date:
+		return None
+	age = person.age
+	if position_type.minimum_age and age < position_type.minimum_age:
+		return _("{0} is for people at least {1} years old.").format(name, position_type.minimum_age)
+	if position_type.maximum_age and age > position_type.maximum_age:
+		return _("{0} is for people no older than {1} years.").format(name, position_type.maximum_age)
+	return None
+
+
 def get_started_single_person_roles(person: Document) -> list[str]:
-	"""The single-person roles of the open positions that this save of *person* starts: a new row, a row
-	whose position changed or whose end date was cleared, and every open row when the person changes church."""
-	before = person.get_doc_before_save()
-	earlier = {row.name: row for row in before.positions} if before else {}
-	has_moved = bool(before) and before.church != person.church
-	started = set()
-	for row in person.positions:
-		old = earlier.get(row.name)
-		if not row.end_date and (has_moved or not old or old.position != row.position or old.end_date):
-			started.add(row.position)
+	"""The single-person roles of the open positions that this save of *person* starts."""
+	started = {row.position for row in _started_position_rows(person)}
 	if not started:
 		return []
 	return frappe.get_all(
 		"Position Type", filters={"name": ("in", list(started)), "is_single_person_role": 1}, pluck="name"
 	)
+
+
+def _started_position_rows(person: Document) -> list:
+	"""The open position rows that this save of *person* starts: a new row, a row whose position changed
+	or whose end date was cleared, and every open row when the person changes church."""
+	before = person.get_doc_before_save()
+	earlier = {row.name: row for row in before.positions} if before else {}
+	has_moved = bool(before) and before.church != person.church
+	return [
+		row
+		for row in person.positions
+		if not row.end_date
+		and (
+			has_moved
+			or row.name not in earlier
+			or earlier[row.name].position != row.position
+			or earlier[row.name].end_date
+		)
+	]
+
+
+def end_aged_out_positions() -> None:
+	"""Daily scheduler: end each open position whose holder is older than the Position Type's Maximum Age.
+
+	The end date is today, so the person's record shows when they aged out, and the Church Managers of
+	each affected person's church get one email listing every position that ended for that person.
+	"""
+	# church-scope: scheduled daily job: ends positions regardless of church, notification is scoped per Person
+	types = frappe.get_all(
+		"Position Type",
+		filters={"maximum_age": (">", 0)},
+		fields=["name", "maximum_age"],
+	)
+	if not types:
+		return
+	position = frappe.qb.DocType("Position")
+	person = frappe.qb.DocType("Person")
+	today = nowdate()
+	aged_by_person: dict[str, list[dict]] = {}
+	for position_type in types:
+		rows = (
+			frappe.qb.from_(position)
+			.join(person)
+			.on(person.name == position.parent)
+			.select(position.name, position.parent)
+			.where(position.parenttype == "Person")
+			.where(position.position == position_type.name)
+			.where(position.end_date.isnull())
+			.where(person.age > position_type.maximum_age)
+			.run(as_dict=True)
+		)
+		for row in rows:
+			frappe.db.set_value("Position", row.name, "end_date", today)
+			aged_by_person.setdefault(row.parent, []).append(
+				{"position": position_type.name, "end_date": today}
+			)
+	for person_name, aged in aged_by_person.items():
+		doc = frappe.get_doc("Person", person_name)
+		doc.flags.aged_out_positions = aged
+		doc.run_notifications(AGED_OUT_METHOD)
+
+
+def create_position_aged_out_notification() -> None:
+	"""Insert the Notification that tells Church Managers a position ended because the holder aged out, once.
+
+	It is not standard, because production cannot enable a shipped one, and a church may change it.
+	"""
+	if frappe.db.exists("Notification", AGED_OUT_NOTIFICATION):
+		return
+	frappe.get_doc(
+		{
+			"doctype": "Notification",
+			"name": AGED_OUT_NOTIFICATION,
+			"subject": AGED_OUT_SUBJECT,
+			"document_type": "Person",
+			"event": "Method",
+			"method": AGED_OUT_METHOD,
+			"channel": "Email",
+			"enabled": 1,
+			"is_standard": 0,
+			"send_system_notification": 1,
+			"recipients": [{"receiver_by_role": "Church Manager"}],
+			"message_type": "HTML",
+			"message": AGED_OUT_MESSAGE,
+		}
+	).insert(ignore_permissions=True)
 
 
 def get_holder_in_church(position_type: str, person: str, church: str | None) -> str | None:

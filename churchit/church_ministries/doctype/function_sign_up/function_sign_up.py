@@ -1,7 +1,7 @@
 from collections import Counter, defaultdict
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.model.document import Document
 from frappe.query_builder.functions import Coalesce, Sum
 from frappe.utils import (
@@ -46,7 +46,7 @@ from churchit.church_scope import (
 	session_church,
 	session_person,
 )
-from churchit.contacts import get_primary_email
+from churchit.contacts import format_phone_number, get_primary_email
 from churchit.ics import make_calendar, make_event
 from churchit.portal.realtime import notify, notify_person
 from churchit.questions import get_questions, validate_answers
@@ -64,7 +64,7 @@ HOLD_HOURS = 24
 SIGN_UP_APPROVERS = {"Church Manager", "System Manager", "Church People Editor"}
 DATE_FORMAT = "EEEE, MMMM d, yyyy"
 REMINDER_TEMPLATE = "Sign-Up Reminder"
-REMINDER_TEXT = "Reminder: {{ function_name }} on {{ date }}{% if time %} at {{ time }}{% endif %}."
+REMINDER_TEXT = N_("Reminder: {{ function_name }} on {{ date }}{% if time %} at {{ time }}{% endif %}.")
 # One send key per channel, so a text still goes to a person the email reached.
 REMINDER_KEYS = {EMAIL: "reminder", SMS: "reminder-text"}
 CONFIRMATION_TEMPLATE = "Sign-Up Confirmation"
@@ -93,6 +93,7 @@ class FunctionSignUp(Document):
 	def validate(self):
 		self.refuse_changing_cancelled()
 		self.refuse_closed_function()
+		self.phone = format_phone_number(self.phone)
 		self.set_person()
 		self.restore_protected_fields()
 		self.set_attendees()
@@ -1231,7 +1232,7 @@ def send_reminder(sign_up: Document, channels: list[str], context: dict) -> None
 			key=REMINDER_KEYS[channel],
 			church=church,
 			template=REMINDER_TEMPLATE if channel == EMAIL else None,
-			text=REMINDER_TEXT if channel == SMS else "",
+			text=_(REMINDER_TEXT) if channel == SMS else "",
 			context={
 				**context,
 				"church_name": church_name(sign_up) or "",

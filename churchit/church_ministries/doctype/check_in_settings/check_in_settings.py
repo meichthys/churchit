@@ -66,8 +66,12 @@ class CheckInSettings(Document):
 		if print_format.doc_type != "Function Check-In":
 			frappe.throw(_("Print Format {0} must be for Function Check-In.").format(frappe.bold(name)))
 		if bool(print_format.raw_printing) != raw:
-			expected = _("a raw (ZPL) format") if raw else _("an HTML format")
-			frappe.throw(_("Print Format {0} must be {1}.").format(frappe.bold(name), expected))
+			message = (
+				_("Print Format {0} must be a raw (ZPL) format.")
+				if raw
+				else _("Print Format {0} must be an HTML format.")
+			)
+			frappe.throw(message.format(frappe.bold(name)))
 
 	@property
 	def is_zpl(self):

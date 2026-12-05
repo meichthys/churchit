@@ -194,11 +194,11 @@ def get_problems(
 ) -> list[str]:
 	"""Why *person* should not serve from *start* to *end*, as the texts an assignment warns with."""
 	problems = [
-		_("A Ministry Team Block from {0} to {1} covers this function{2}.").format(
-			format_date(block.covered_from),
-			format_date(block.covered_to),
-			f": {block.reason}" if block.reason else "",
-		)
+		(
+			_("A Ministry Team Block from {0} to {1} covers this function: {2}.")
+			if block.reason
+			else _("A Ministry Team Block from {0} to {1} covers this function.")
+		).format(format_date(block.covered_from), format_date(block.covered_to), block.reason)
 		for block in get_blocks_covering(person, start.date(), end.date())
 	]
 	person_name = frappe.db.get_value("Person", person, "full_name")

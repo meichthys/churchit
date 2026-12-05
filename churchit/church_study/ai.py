@@ -13,7 +13,7 @@ churchit.ai.writing, and handout blanks are only words to bracket, so make_hando
 from typing import NamedTuple
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.core.doctype.access_log.access_log import make_access_log
 from frappe.core.utils import html_to_plain_text
 from frappe.permissions import SYSTEM_USER_ROLE
@@ -23,7 +23,7 @@ from frappe.utils import cstr, strip_html_tags
 from churchit.ai import opt_outs, runner, writing
 from churchit.ai.switch import require_ai
 
-FEATURE = "Sermon study"
+FEATURE = N_("Sermon study")
 ACCESS_LOG_METHOD = "AI: Sermon study"
 QUESTIONS, SUMMARY, SERIES_DESCRIPTION = "questions", "summary", "series_description"
 HANDOUT_BLANKS, DEVOTIONAL, SOCIAL_POST = "handout_blanks", "devotional", "social_post"

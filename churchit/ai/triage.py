@@ -25,7 +25,7 @@ from urllib.parse import urlparse
 
 import frappe
 from bs4 import BeautifulSoup
-from frappe import _
+from frappe import N_, _
 from frappe.core.doctype.access_log.access_log import make_access_log
 from frappe.core.doctype.comment.comment import get_document_comments
 from frappe.desk.form import assign_to
@@ -55,9 +55,9 @@ CONNECTION_CARD = "Connection Card"
 FORM_RESPONSE = "Form Response"
 CARD_SOURCES = (CONNECTION_CARD, FORM_RESPONSE)
 FEATURES = {
-	PRAYER_REQUEST: "Prayer request suggestions",
-	CARE_REQUEST: "Care request suggestions",
-	CARD: "Follow-up suggestions",
+	PRAYER_REQUEST: N_("Prayer request suggestions"),
+	CARE_REQUEST: N_("Care request suggestions"),
+	CARD: N_("Follow-up suggestions"),
 }
 JOB = "churchit.ai.triage.run_triage"
 STORE = "churchit.ai.triage.store"
@@ -70,18 +70,18 @@ CHOICE_DOCTYPES = (PRAYER_TYPE, CARE_TYPE, WORKFLOW)
 SUGGESTION = "AI suggestion"
 # A prayer request's flags, by the code the model answers with.
 FLAGS = {
-	"risk": "Possible risk of harm",
-	"others": "Names someone else",
-	"health": "Health details",
-	"contact": "Contact details",
-	"spam": "Possible spam",
+	"risk": N_("Possible risk of harm"),
+	"others": N_("Names someone else"),
+	"health": N_("Health details"),
+	"contact": N_("Contact details"),
+	"spam": N_("Possible spam"),
 }
 RISK = "risk"
 UNCLEAR = "unclear"
-NEEDS_A_PERSON = "Needs a person"
+NEEDS_A_PERSON = N_("Needs a person")
 # The assignment of a flagged prayer request's suggestion; its notice and email give no reason.
-RISK_ASSIGNMENT = "Read this prayer request now."
-NO_EMAIL = "This card has no email that AI drafted."
+RISK_ASSIGNMENT = N_("Read this prayer request now.")
+NO_EMAIL = N_("This card has no email that AI drafted.")
 MAX_CHOICES = 100
 MAX_LINE = 300
 MAX_WORDING = 500

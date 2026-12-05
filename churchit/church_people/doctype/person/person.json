@@ -23,8 +23,8 @@
   "inactive_reason",
   "inactive_since",
   "column_break_household",
-  "gender",
   "family",
+  "gender",
   "marital_status",
   "spouse",
   "anniversary",
@@ -296,17 +296,21 @@
   },
   {
    "depends_on": "eval:[\"Married\", \"Widowed\"].includes(doc.marital_status)",
+   "description": "Set from the Wedding row in Life Events.",
    "fieldname": "anniversary",
    "fieldtype": "Date",
-   "label": "Anniversary"
+   "label": "Anniversary",
+   "read_only": 1
   },
   {
    "default": "0",
    "depends_on": "eval:doc.anniversary",
-   "description": "Tick when only the month and day are known. The year is then ignored.",
+   "description": "Set from the Wedding row in Life Events.",
    "fieldname": "anniversary_year_unknown",
    "fieldtype": "Check",
-   "label": "No Year"
+   "hidden": 1,
+   "label": "No Year",
+   "read_only": 1
   },
   {
    "depends_on": "eval:doc.anniversary && !doc.anniversary_year_unknown",
@@ -391,12 +395,14 @@
   },
   {
    "allow_in_quick_entry": 1,
-   "default": "Unknown",
+   "default": "Unverified",
+   "description": "Marital Status and Spouse stay hidden until the gender is Male or Female.",
    "fieldname": "gender",
    "fieldtype": "Select",
    "label": "Gender",
-   "options": "Female\nMale\nUnknown",
-   "print_hide": 1
+   "options": "Female\nMale\nUnverified",
+   "print_hide": 1,
+   "show_description_on_click": 1
   },
   {
    "fieldname": "section_break_eqre",
@@ -418,7 +424,8 @@
    "search_index": 1
   },
   {
-   "description": "A married or widowed person keeps a spouse and an anniversary.",
+   "depends_on": "eval:[\"Male\", \"Female\"].includes(doc.gender)",
+   "description": "Only Married and Widowed people have a Spouse and an Anniversary. Another status removes the spouse from both people. The Wedding life event stays.",
    "fieldname": "marital_status",
    "fieldtype": "Link",
    "label": "Marital Status",
@@ -1043,7 +1050,7 @@
    "link_fieldname": "person"
   }
  ],
- "modified": "2026-11-15 15:07:56.456045",
+ "modified": "2026-12-01 23:07:00.000000",
  "modified_by": "Administrator",
  "module": "Church People",
  "name": "Person",

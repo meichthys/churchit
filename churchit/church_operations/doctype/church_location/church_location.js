@@ -34,20 +34,10 @@ frappe.ui.form.on("Church Location", {
 					frappe.msgprint(__("Address could not be geocoded."));
 					return;
 				}
-				const geojson = JSON.stringify({
-					type: "FeatureCollection",
-					features: [
-						{
-							type: "Feature",
-							geometry: {
-								type: "Point",
-								coordinates: [longitude, latitude],
-							},
-							properties: {},
-						},
-					],
-				});
-				frm.set_value("geolocation", geojson);
+				frm.set_value(
+					"geolocation",
+					church.point_geojson(latitude, longitude),
+				);
 			});
 	},
 });

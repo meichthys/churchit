@@ -94,7 +94,7 @@ class TestCalendarPage(FrappeTestCase):
 		self.assertEqual(events[timed.name]["start"], f"{getdate()}T09:30:00")
 		self.assertEqual(events[timed.name]["end"], f"{getdate()}T10:30:00")
 		self.assertFalse(events[timed.name]["allDay"])
-		self.assertEqual(events[timed.name]["address"], "12 Chapel Rd, Springfield, IL, United States")
+		self.assertEqual(events[timed.name]["address"], "12 Chapel Rd, Springfield, Illinois, United States")
 		self.assertEqual(events[timed.name]["description"], "Bring a friend")
 
 		self.assertEqual(events[all_day.name]["start"], str(getdate()))
@@ -400,6 +400,22 @@ class TestCalendarSubscribeLinks(RollbackEachTest):
 
 		self.assertIn("openModal(info.event, info.el)", html)
 		self.assertIn("opener = element || document.activeElement", html)
+
+	def test_dates_follow_the_language_of_the_page(self):
+		"""English keeps the browser's date order; another language formats dates and the calendar in it."""
+		frappe.set_user("Guest")
+		set_request(method="GET", path="calendar", query_string=urlencode({"church": self.branch_a}))
+		self.addCleanup(setattr, frappe.local, "request", None)
+		self.addCleanup(setattr, frappe.local, "lang", frappe.local.lang)
+		frappe.local.form_dict = frappe._dict(church=self.branch_a)
+
+		for lang in ("en", "es"):
+			frappe.local.lang = lang
+			html = get_response("calendar").get_data(as_text=True)
+			self.assertIn(f'var LANG = "{lang}";', html)
+			self.assertIn("if (!LANG || LANG === 'en') LANG = undefined;", html)
+			self.assertIn("locale: LANG,", html)
+			self.assertIn("toLocaleDateString(LANG, DATE_FORMAT)", html)
 
 
 class TestCalendarMeetingLink(RollbackEachTest):

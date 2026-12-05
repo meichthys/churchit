@@ -71,7 +71,7 @@
           <span><strong>Alpha software.</strong> churchit is still in active development and is <strong>not yet ready for official/production use</strong>. Please install it for testing and evaluation only.</span>
         </div>
 
-        <p class="install-foot">Windows and macOS steps, a real domain with HTTPS, DNS and port forwarding, password resets, and uninstalling are all in the <a href="https://github.com/meichthys/churchit/blob/HEAD/deploy/README.md" target="_blank" rel="noopener">self-hosting guide →</a></p>
+        <p class="install-foot">Windows and macOS steps, a real domain with HTTPS, DNS and port forwarding, password resets, and uninstalling are all in the <a href="https://github.com/meichthys/churchit/blob/version-16/deploy/README.md" target="_blank" rel="noopener">self-hosting guide →</a></p>
       </div>
     </div>
   </section>
@@ -109,15 +109,15 @@
 <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/meichthys/churchit/version-16/deploy/setup.sh | bash</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p>The script installs Docker if it is missing, asks for your domain (press Enter to try it out locally at <code>http://churchit.localhost</code>), generates passwords, and starts everything. When it finishes it prints your site address and the <code>Administrator</code> password.</p>
 
 <p><strong>To update:</strong></p>
-<div class="cmd"><code>cd ~/churchit &amp;&amp; docker compose pull &amp;&amp; docker compose up -d</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p>For Windows/macOS steps, password resets, and uninstalling, see the <a href="https://github.com/meichthys/churchit/blob/HEAD/deploy/README.md">self-hosting guide</a>. To make the site reachable from the internet with your own domain, see <a href="#setting-up-a-public-domain">Setting up a public domain</a>.</p>
+<div class="cmd"><code>cd ~/churchit &amp;&amp; docker compose pull &amp;&amp; docker compose up -d</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p>For Windows/macOS steps, password resets, and uninstalling, see the <a href="https://github.com/meichthys/churchit/blob/version-16/deploy/README.md">self-hosting guide</a>. To make the site reachable from the internet with your own domain, see <a href="#setting-up-a-public-domain">Setting up a public domain</a>.</p>
 </div></article>
         <article class="glass path" id="path-existing-frappe-bench-pilot" role="tabpanel" aria-labelledby="tab-existing-frappe-bench-pilot" hidden><div class="path-head"><h3>Existing Frappe bench (Pilot)</h3><dl class="path-meta"><dt>Best for</dt><dd>Admins who already run Frappe, or want other Frappe apps alongside Churchit</dd><dt>Cost</dt><dd>Free</dd><dt>Effort</dt><dd>A few commands</dd></dl></div><div class="path-body"><p><a href="https://github.com/frappe/pilot">Pilot</a> is Frappe's official tool for running benches on your own Linux server. Use it if you already have a Pilot bench, or want Churchit next to other Frappe apps. Follow Pilot's README to install it and create a bench, then:</p>
 <div class="cmd"><code># Replace &quot;church&quot; with your bench name and church.example.org with your domain.
-pilot -b church get-app https://github.com/meichthys/churchit --install-dependencies
+pilot -b church get-app https://github.com/meichthys/churchit --branch version-16 --install-dependencies
 pilot -b church new-site church.example.org --apps churchit
 pilot -b church setup production</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p><strong>To update:</strong> <code>pilot -b church update</code>.</p>
 
-<p>On a plain <code>bench</code> (without Pilot), the equivalent is <code>bench get-app https://github.com/meichthys/churchit</code>, <code>bench --site &lt;your-site&gt; install-app churchit</code>, and <code>bench update</code> to upgrade.</p>
+<p>On a plain <code>bench</code> (without Pilot), the equivalent is <code>bench get-app https://github.com/meichthys/churchit --branch version-16</code>, <code>bench --site &lt;your-site&gt; install-app churchit</code>, and <code>bench update</code> to upgrade.</p>
 
 <p>The member portal at /portal is an app that the build makes (it needs Node and Yarn, as every Frappe app with a front end does). <code>get-app</code>, <code>update</code> and Frappe Cloud build it for you. If you pull Churchit by hand, run <code>bench build --app churchit</code> afterwards: until it runs, /portal and the old member page addresses, which open /portal, answer "Page not found".</p>
 
@@ -163,7 +163,7 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
 </tr>
 <tr>
   <td>Addresses</td>
-  <td>The Address form shows the fields ERPNext needs, such as Preferred Billing Address, Is Your Company Address and Tax Category. A site without ERPNext keeps the short form. Every Address link, on church and ERPNext forms, shows the first line of the address. To find an address, type part of the street, the city or the name it was saved under. The search no longer finds an address by its country or state. Only church addresses go to OpenStreetMap for the map. Addresses linked to customers, suppliers or companies stay on the site.</td>
+  <td>The Address form shows the fields ERPNext needs, such as Preferred Billing Address, Is Your Company Address and Tax Category. A site without ERPNext keeps the short form. Every Address link, on church and ERPNext forms, shows the first line of the address. To find an address, type part of the street, the city or the name it was saved under. The search no longer finds an address by its country or state. Only church addresses go to OpenStreetMap for the map. Addresses linked to customers, suppliers or companies stay on the site. On an address in the United States, Canada or Australia, State/Province must be a state of that country, and Churchit keeps its full name (IL becomes Illinois). The update to this version changed the states of existing addresses and Tax Rules in the same way, so a new Tax Rule must name a state by its full name.</td>
 </tr>
 <tr>
   <td>Portal</td>
@@ -280,7 +280,7 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
 <li><strong>Reverse proxy or port forwarding.</strong> With port forwarding, add an <code>A</code> record to your domain pointing to your public IP address, and forward TCP ports 80 and 443 from your router to the server. If your public IP changes, use a dynamic DNS service to keep the record current. If you already run a <a href="https://en.wikipedia.org/wiki/Reverse_proxy">reverse proxy</a> such as Nginx, Caddy, or Traefik, point your domain at the proxy and have the proxy forward traffic to Churchit. Pass the original <code>Host</code> header through, so Frappe can tell which site the request is for. Learn more about <a href="https://en.wikipedia.org/wiki/Port_forwarding">port forwarding</a>.</li>
 </ul>
 
-<p>For Docker with port forwarding, enter your domain when the setup script asks, and Churchit gets a free HTTPS certificate automatically once DNS and ports are right. The <a href="https://github.com/meichthys/churchit/blob/HEAD/deploy/README.md#making-churchit-reachable-from-the-internet">self-hosting guide</a> has the full steps. For Pilot, create the site with your domain as its name, as in the example above, and see Pilot's README for HTTPS.</p>
+<p>For Docker with port forwarding, enter your domain when the setup script asks, and Churchit gets a free HTTPS certificate automatically once DNS and ports are right. The <a href="https://github.com/meichthys/churchit/blob/version-16/deploy/README.md#making-churchit-reachable-from-the-internet">self-hosting guide</a> has the full steps. For Pilot, create the site with your domain as its name, as in the example above, and see Pilot's README for HTTPS.</p>
 
 <p>Putting a site on the internet has security risks. Use a strong <code>Administrator</code> password, keep the server up to date, and take regular backups.</p>
 
