@@ -59,8 +59,9 @@ DEVICES = {
 
 THEMES = ("light", "dark")
 
-# Frappe opens its Getting Started panel over every workspace for a new login.
-HIDE_ONBOARDING = ".onb-panel { display: none !important; }"
+# Frappe opens its Getting Started panel over every workspace for a new login, and Summary starts
+# with the church's setup steps.
+HIDE_ONBOARDING = ".onb-panel, .ce-block:has(.onboarding-widget-box) { display: none !important; }"
 
 # A manual picture leaves out the form's side panel, which the text does not talk about, and the
 # handle on the edge of the sidebar.
@@ -136,9 +137,10 @@ class ManualShot:
 		)
 
 
-def select_two_wilsons(page):
-	page.fill(".station-search", "Wilson")
-	members = page.locator(".station-results .member")
+def select_two_thompsons(page):
+	"""Choose Lisa and Noah. The sample data checks David in today, with the Wilsons and Johnsons."""
+	page.fill(".station-search", "Thompson")
+	members = page.locator(".station-results .member:not(.checked-in)")
 	members.first.click()
 	members.nth(1).click()
 
@@ -152,9 +154,14 @@ def present_sermon(page):
 
 
 def blur_psalm(page):
-	page.locator(".list-group-item").filter(has_text="Psalms 23").get_by_role("link", name="Blur").click()
+	"""Open the manager's Psalm 23 in Blur practice and hide some of its words."""
+	filters = json.dumps([["bible_reference", "like", "Psalm%23%"], ["user", "=", MANAGER]])
+	url = "/api/resource/Cit%20Bible%20Memory%20Item"
+	items = page.request.get(url, params={"filters": filters}).json()["data"]
+	page.goto(f"/portal/memorize/{items[0]['name']}?mode=blur")
+	hide_more = page.get_by_role("button", name="Hide more words")
 	for _ in range(3):
-		page.click("#blur-plus")
+		hide_more.dispatch_event("click")  # a real click scrolls the button, low on the page, into view
 
 
 def search_room_bookings(page):
@@ -176,20 +183,15 @@ def hide_directory_cover(page):
 	preview.add_style_tag(content=".cover { display: none !important; }")
 
 
-def scroll_to_families(page):
-	preview = page.locator("iframe[srcdoc]").element_handle().content_frame()
-	preview.wait_for_load_state()
-	preview.evaluate("window.scrollTo(0, 620)")
-
-
 SHOTS = [
 	Shot(
 		slug="desk",
-		title="The desk",
+		title="Summary",
 		module="Desk",
-		caption="The dock on the left holds every part of churchit: people, finances, ministries, missions "
-		"and the rest. Open one to see its sidebar and workspace, or search for anything from the bar.",
-		desktop=View("/desk/summary", height=600),
+		caption="The desk opens on Summary, with a button for each part of churchit and a list of what "
+		"needs attention: your assignments, care requests, urgent prayers and follow-ups. The dock on "
+		"the left stays on every page.",
+		desktop=View("/desk/summary", height=520),
 		mobile=View("/desk/summary"),
 	),
 	Shot(
@@ -209,8 +211,8 @@ SHOTS = [
 		caption="Type part of a name or a phone number and the whole family comes up together. Tap the "
 		"people who have arrived, and a name tag prints for each of them.",
 		manual="ministries/event-check-ins",
-		desktop=View("/desk/check-in", select_two_wilsons),
-		mobile=View("/desk/check-in", select_two_wilsons),
+		desktop=View("/desk/check-in", select_two_thompsons),
+		mobile=View("/desk/check-in", select_two_thompsons),
 	),
 	Shot(
 		slug="sermon",
@@ -228,7 +230,7 @@ SHOTS = [
 		caption="Members keep a list of passages to learn in the portal. Blur hides a few more words each "
 		"round, and Type checks the first letter of every word and records the progress.",
 		manual="study/bible-memory",
-		desktop=View("/memorize", blur_psalm),
+		desktop=View("/portal/memorize", blur_psalm),
 	),
 	Shot(
 		slug="directory",
@@ -238,7 +240,7 @@ SHOTS = [
 		"photos, positions, phone numbers and email addresses.",
 		manual="people/church-directory",
 		desktop=View(
-			"/desk/query-report/Church Directory Report?show_photos=1&show_roles=1", scroll_to_families
+			"/desk/query-report/Church Directory Report?show_photos=1&show_roles=1", hide_directory_cover
 		),
 	),
 	Shot(
@@ -327,7 +329,7 @@ MANUAL_SHOTS = [
 	ManualShot("finances/vendors", "/desk/cit-vendor", LIST, height=480),
 	ManualShot("finances/alms", "/desk/cit-alms-request/ALMS-0001", FORM_TOP),
 	ManualShot("ministries/events", "/desk/cit-event/EVT-0001", FORM_TOP),
-	ManualShot("ministries/event-check-ins", "/desk/check-in", (".check-in-station",), select_two_wilsons),
+	ManualShot("ministries/event-check-ins", "/desk/check-in", (".check-in-station",), select_two_thompsons),
 	ManualShot("ministries/event-sign-ups", "/desk/cit-event-sign-up/ESU-000001", FORM_TOP),
 	ManualShot("ministries/ministries", "/desk/cit-ministry/MIN-002", FORM_TOP),
 	ManualShot("ministries/question-sets", "/desk/cit-question-set/QSET-0001", FORM_TWO_SECTIONS),
