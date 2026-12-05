@@ -7,7 +7,7 @@ An Event Check-In records that a person arrived at an event. Check-ins keep chil
 
 <picture>
   <source srcset="../../churchit/public/manual/ministries/event-check-ins-dark.webp" media="(prefers-color-scheme: dark)">
-  <img src="../../churchit/public/manual/ministries/event-check-ins-light.webp" alt="The Check-In Station: a search for Wilson shows the family, with two people chosen and Check In (2)">
+  <img src="../../churchit/public/manual/ministries/event-check-ins-light.webp" alt="The Check-In Station: a search for Thompson shows the family, with one person already checked in, two people chosen and Check In (2)">
 </picture>
 
 There are four ways to check in:
