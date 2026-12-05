@@ -29,7 +29,7 @@ from frappe.model.rename_doc import rename_doc
 from frappe.model.sync import create_entity_file_map
 from frappe.utils.global_search import sync_global_search
 
-from churchit.patches.v2_0.released_patches import PATCHES
+from churchit.patches.v2_0.released_patches import LAST_RELEASE, PATCHES
 from churchit.patches.v2_0.rename_map import DOCTYPES, MODULES, RECORDS
 from churchit.patches.v2_0.renamed_doctypes import finish_renamed_doctype, rename_deleted_documents
 from churchit.patches.v2_0.saved_views import rename_saved_views
@@ -102,9 +102,10 @@ def refuse_a_site_behind_the_last_release():
 	if missing:
 		frappe.throw(
 			_(
-				"Update Churchit to the last release before the Cit rename, run migrate, then update again. "
-				"This site did not run {0} of the patches of that release, for example {1}."
-			).format(len(missing), missing[0]),
+				"Update Churchit to version {0} (commit {1}), the last release before the Cit rename, run "
+				"migrate, then update again. This site did not run {2} of the patches of that release, for "
+				'example {3}. The README section "Updating to the Cit names" gives the steps.'
+			).format(LAST_RELEASE["version"], LAST_RELEASE["commit"], len(missing), missing[0]),
 			title=_("Churchit is too old to update"),
 		)
 	ran = {log.patch for log in logs if not log.skipped}

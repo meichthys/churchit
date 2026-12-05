@@ -349,7 +349,15 @@ Every Churchit doctype and module now has an internal name that starts with "Cit
 
 To update:
 
-1. First update to the last release before this change, and migrate. If you skip this step, the migrate of this update stops with an error. Keep the backup you made.
+1. First update to version 0.8.0 at commit `8d998915`, the last release before this change, and migrate. Do this also when your site already shows 0.8.0, because earlier builds have the same number. Make a backup and keep it. If you skip this step, the migrate of this update stops with the error "Churchit is too old to update" before it changes your data. Then do this step and update again.
+
+   | Setup | Steps |
+   |---|---|
+   | Frappe Cloud | When you deploy the bench group, choose the Churchit release at commit `8d998915`, then update the site. Deploy the newest release in step 3. |
+   | Docker | In `~/churchit/.env`, set `TAG=sha-8d99891`. Run `docker compose pull && docker compose up -d`, and wait until `docker compose logs migrate` shows that migrate finished. In step 3, set `TAG=latest` again. |
+   | Pilot | `git -C <bench folder>/apps/churchit fetch origin`, `git -C <bench folder>/apps/churchit checkout 8d998915`, `pilot -b <bench> frappe build --app churchit`, then `pilot -b <bench> frappe --site <your-site> migrate`. In step 3, run `git -C <bench folder>/apps/churchit checkout version-16` and `git -C <bench folder>/apps/churchit pull` first. |
+   | Plain bench | From the bench folder: `git -C apps/churchit fetch origin`, `git -C apps/churchit checkout 8d998915`, `bench build --app churchit`, then `bench --site <your-site> migrate`. In step 3, run `git -C apps/churchit checkout version-16` first, then `bench update`. |
+
 2. Pause the scheduler and let the job queue empty. Restart the workers with the new code before you migrate. If a failed update leaves a site half renamed, restore the backup. Never run the old code on that site.
 3. Update and migrate. Migrate moves your data, the links to it, your settings, translations, and your saved reports, Save As copies and cards to the new names. It also updates the copies your church made of Churchit's Notifications where their text still matches, and the renamed fields where charts, calendar views and customizations name them. Each line it could not update is listed in Error Log under a title that starts with "Churchit rename:".
 4. Browsers keep Churchit's desk scripts for up to 12 hours. After the update, every desk user must hard-refresh (Ctrl+Shift+R) or clear the browser cache. Reload every open kiosk tab.
