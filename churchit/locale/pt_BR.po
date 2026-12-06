@@ -4163,6 +4163,11 @@ msgstr "<b>Ações</b> na bandeja funciona para todos os que foram salvos:"
 msgid "<b>Allow notifications on a device.</b> A member opens the <b>Preferences</b> page of the member portal and clicks <b>Allow notifications</b>, then allows them in the browser. They do this on each phone or computer. On an iPhone or iPad, the member must first add the site to the Home Screen and open it from there (iOS 16.4 or later)."
 msgstr "<b>Permitir notificações em um dispositivo.</b> O membro abre a página <b>Preferências</b> do portal do membro e clica em <b>Permitir notificações</b>, depois permite as notificações no navegador. Ele faz isso em cada celular ou computador. Em um iPhone ou iPad, o membro precisa primeiro adicionar o site à Tela de Início e abri-lo por ali (iOS 16.4 ou posterior)."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<b>Anniversaries This Week</b> (in the Dates folder) lists each family's primary contact whose wedding anniversary is this week, with the spouse and the years that they are married on that day. A couple is listed once, and not when one of them has died. <b>Years</b> is blank when <b>No Year</b> is ticked on the Wedding."
+msgstr "<b>Aniversários de casamento da semana</b> (na pasta Datas) lista o contato principal de cada família cujo aniversário de casamento é nesta semana, com o cônjuge e os anos de casados que completam nesse dia. Cada casal aparece uma vez, e não aparece quando um dos dois faleceu. <b>Anos</b> fica em branco quando <b>Sem ano</b> está marcado no casamento."
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "<b>Apps (checked November 7, 2026).</b> Apps and plans change often, so read the app's own help before you rely on this list. Ask each person to turn off the app's training setting in their own account: Churchit cannot see or change it."
@@ -9613,7 +9618,7 @@ msgid "Address Line 2"
 msgstr "Linha de endereço 2"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1299
+#: churchit/cit_people/sidebar/people/people.json:1314
 msgid "Address Types"
 msgstr "Tipos de endereço"
 
@@ -9642,7 +9647,7 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_person/cit_person.json:191
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:42
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:158
-#: churchit/cit_people/sidebar/people/people.json:924
+#: churchit/cit_people/sidebar/people/people.json:939
 #: frontend/src/pages/household/PersonalDetailsPage.vue:178
 msgid "Addresses"
 msgstr "Endereços"
@@ -10273,9 +10278,14 @@ msgid "Anniversaries For"
 msgstr "Aniversários de casamento entre"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:804
+#: churchit/cit_people/sidebar/people/people.json:819
 msgid "Anniversaries This Month"
 msgstr "Aniversários de casamento do mês"
+
+#. Label of a Sidebar Item
+#: churchit/cit_people/sidebar/people/people.json:804
+msgid "Anniversaries This Week"
+msgstr "Aniversários de casamento da semana"
 
 #. Label of the show_anniversary (Check) field in DocType 'Cit Contact
 #. Verification'
@@ -10292,6 +10302,7 @@ msgstr "Aniversários de casamento do mês"
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:107
 #: churchit/cit_people/page/rolodex/rolodex.js:454
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:28
+#: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:31
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:219
 #: frontend/src/pages/household/PersonalDetailsPage.vue:237
 msgid "Anniversary"
@@ -11198,7 +11209,7 @@ msgid "Background Check Expires"
 msgstr "Verificação de antecedentes expira em"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1224
+#: churchit/cit_people/sidebar/people/people.json:1239
 msgid "Background Check Types"
 msgstr "Tipos de verificação de antecedentes"
 
@@ -12011,7 +12022,7 @@ msgid "Card Closed"
 msgstr "Ficha fechada"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1254
+#: churchit/cit_people/sidebar/people/people.json:1269
 msgid "Card Interests"
 msgstr "Interesses do cartão"
 
@@ -12095,7 +12106,7 @@ msgid "Care Request"
 msgstr "Pedido de cuidado"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1209
+#: churchit/cit_people/sidebar/people/people.json:1224
 msgid "Care Request Types"
 msgstr "Tipos de pedido de cuidado"
 
@@ -15382,7 +15393,7 @@ msgid "Contact Us Settings"
 msgstr "Configurações de Fale Conosco"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:939
+#: churchit/cit_people/sidebar/people/people.json:954
 msgid "Contact Verifications"
 msgstr "Verificações de contato"
 
@@ -15820,14 +15831,14 @@ msgstr "Modo escuro"
 #. Label of a Sidebar Item
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
-#: churchit/cit_people/sidebar/people/people.json:880
+#: churchit/cit_people/sidebar/people/people.json:895
 #: churchit/cit_setup/doctype/cit_question_set_question/cit_question_set_question.json:34
 #: churchit/cit_setup/sidebar/settings/settings.json:522
 msgid "Data"
 msgstr "Dados"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:969
+#: churchit/cit_people/sidebar/people/people.json:984
 msgid "Data Due for Removal"
 msgstr "Dados a remover"
 
@@ -15843,7 +15854,7 @@ msgstr "Importação de dados"
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:625
-#: churchit/cit_people/sidebar/people/people.json:909
+#: churchit/cit_people/sidebar/people/people.json:924
 #: churchit/cit_setup/sidebar/settings/settings.json:114
 msgid "Data Imports"
 msgstr "Importações de dados"
@@ -17121,7 +17132,7 @@ msgid "Email Templates"
 msgstr "Modelos de e-mail"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1269
+#: churchit/cit_people/sidebar/people/people.json:1284
 msgid "Email Types"
 msgstr "Tipos de e-mail"
 
@@ -18495,7 +18506,7 @@ msgid "Follow-up"
 msgstr "Acompanhamento"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1014
+#: churchit/cit_people/sidebar/people/people.json:1029
 msgid "Follow-up Action Runs"
 msgstr "Execuções de ações de acompanhamento"
 
@@ -19521,7 +19532,7 @@ msgid "Group Name"
 msgstr "Nome do grupo"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1044
+#: churchit/cit_people/sidebar/people/people.json:1059
 msgid "Group Roles"
 msgstr "Funções no grupo"
 
@@ -19532,7 +19543,7 @@ msgid "Group Statements By"
 msgstr "Agrupar extratos por"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1059
+#: churchit/cit_people/sidebar/people/people.json:1074
 msgid "Group Statuses"
 msgstr "Situações de grupo"
 
@@ -19549,7 +19560,7 @@ msgid "Group Type"
 msgstr "Tipo de grupo"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1029
+#: churchit/cit_people/sidebar/people/people.json:1044
 msgid "Group Types"
 msgstr "Tipos de grupo"
 
@@ -20514,7 +20525,7 @@ msgid "Inactive Reason"
 msgstr "Motivo de inatividade"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1104
+#: churchit/cit_people/sidebar/people/people.json:1119
 msgid "Inactive Reasons"
 msgstr "Motivos de inatividade"
 
@@ -21471,13 +21482,13 @@ msgstr "Carta emitida"
 
 #. Label of a Sidebar Item
 #: churchit/cit_communications/sidebar/communications/communications.json:146
-#: churchit/cit_people/sidebar/people/people.json:835
+#: churchit/cit_people/sidebar/people/people.json:850
 msgid "Letters"
 msgstr "Cartas"
 
 #. Label of a Sidebar Item
 #: churchit/cit_missions/sidebar/missions/missions.json:98
-#: churchit/cit_people/sidebar/people/people.json:864
+#: churchit/cit_people/sidebar/people/people.json:879
 msgid "Letters Not Yet Read"
 msgstr "Cartas não lidas"
 
@@ -21513,7 +21524,7 @@ msgid "Life Event Added"
 msgstr "Marco da vida adicionado"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1164
+#: churchit/cit_people/sidebar/people/people.json:1179
 msgid "Life Event Types"
 msgstr "Tipos de marco da vida"
 
@@ -22002,7 +22013,7 @@ msgid "Marital Status and Spouse stay hidden until the gender is Male or Female.
 msgstr ""
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1134
+#: churchit/cit_people/sidebar/people/people.json:1149
 msgid "Marital Statuses"
 msgstr "Estados civis"
 
@@ -22237,7 +22248,7 @@ msgid "Member Status Becomes"
 msgstr "Situação do membro passa a ser"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1089
+#: churchit/cit_people/sidebar/people/people.json:1104
 msgid "Member Statuses"
 msgstr "Situações de membro"
 
@@ -22433,7 +22444,7 @@ msgid "Membership Type Becomes"
 msgstr "Tipo de membresia passa a ser"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1074
+#: churchit/cit_people/sidebar/people/people.json:1089
 msgid "Membership Types"
 msgstr "Tipos de membresia"
 
@@ -24032,7 +24043,7 @@ msgid "Note"
 msgstr "Nota"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1239
+#: churchit/cit_people/sidebar/people/people.json:1254
 msgid "Note Categories"
 msgstr "Categorias de nota"
 
@@ -25717,7 +25728,7 @@ msgstr "Moedas de 1 centavo"
 #: churchit/cit_people/report/pathway_progress/pathway_progress.py:61
 #: churchit/cit_people/report/people/people.json:20
 #: churchit/cit_people/sidebar/people/people.json:50
-#: churchit/cit_people/sidebar/people/people.json:1313
+#: churchit/cit_people/sidebar/people/people.json:1328
 #: churchit/cit_people/workspace/people/people.json:23
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:52
 #: churchit/cit_setup/onboarding_step/person/person.json:20
@@ -25730,7 +25741,7 @@ msgstr "Pessoas"
 #. Name of a report
 #. Label of a Sidebar Item
 #: churchit/cit_people/report/people_data_quality/people_data_quality.json:21
-#: churchit/cit_people/sidebar/people/people.json:954
+#: churchit/cit_people/sidebar/people/people.json:969
 msgid "People Data Quality"
 msgstr "Qualidade dos dados de pessoas"
 
@@ -25768,7 +25779,7 @@ msgid "People Serving"
 msgstr "Pessoas servindo"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:999
+#: churchit/cit_people/sidebar/people/people.json:1014
 #: churchit/cit_setup/sidebar/settings/settings.json:176
 msgid "People Settings"
 msgstr "Configurações de pessoas"
@@ -25986,6 +25997,7 @@ msgstr "Excluir todos os dados permanentemente?"
 #: churchit/cit_people/report/people_data_quality/people_data_quality.js:64
 #: churchit/cit_people/report/people_data_quality/people_data_quality.py:44
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:24
+#: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:27
 #: churchit/cit_people/report/person_birthdays_this_month/person_birthdays_this_month.py:24
 #: churchit/cit_people/report/person_birthdays_this_week/person_birthdays_this_week.py:23
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.py:21
@@ -26004,6 +26016,11 @@ msgstr "Pessoa"
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.json:21
 msgid "Person Anniversaries This Month"
 msgstr "Aniversários de casamento do mês"
+
+#. Name of a report
+#: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.json:21
+msgid "Person Anniversaries This Week"
+msgstr "Aniversários de casamento da semana"
 
 #. Name of a report
 #: churchit/cit_people/report/person_birthdays_this_month/person_birthdays_this_month.json:21
@@ -26040,7 +26057,7 @@ msgstr "ID da pessoa"
 #. Name of a report
 #: churchit/cit_communications/sidebar/communications/communications.json:175
 #: churchit/cit_people/report/person_letters/person_letters.json:65
-#: churchit/cit_people/sidebar/people/people.json:849
+#: churchit/cit_people/sidebar/people/people.json:864
 msgid "Person Letters"
 msgstr "Cartas de pessoas"
 
@@ -26198,7 +26215,7 @@ msgid "Phone Numbers"
 msgstr "Telefones"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1284
+#: churchit/cit_people/sidebar/people/people.json:1299
 msgid "Phone Types"
 msgstr "Tipos de telefone"
 
@@ -26535,7 +26552,7 @@ msgid "Position Type"
 msgstr "Tipo de cargo"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1149
+#: churchit/cit_people/sidebar/people/people.json:1164
 msgid "Position Types"
 msgstr "Tipos de cargo"
 
@@ -26554,7 +26571,7 @@ msgstr "Cargos"
 
 #. Label of a Sidebar Item
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.js:18
-#: churchit/cit_people/sidebar/people/people.json:819
+#: churchit/cit_people/sidebar/people/people.json:834
 msgid "Positions Ending"
 msgstr "Cargos que terminam"
 
@@ -26563,7 +26580,7 @@ msgid "Possible Duplicate"
 msgstr "Possível duplicado"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:894
+#: churchit/cit_people/sidebar/people/people.json:909
 msgid "Possible Duplicates"
 msgstr "Possíveis duplicados"
 
@@ -27920,7 +27937,7 @@ msgid "Related Documents"
 msgstr "Documentos relacionados"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1119
+#: churchit/cit_people/sidebar/people/people.json:1134
 msgid "Relation Types"
 msgstr "Tipos de relacionamento"
 
@@ -29727,7 +29744,7 @@ msgstr "As configurações que alteram o Desk foram salvas. Recarregar agora par
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:173
 #: churchit/cit_operations/print_format/setup_sheet/setup_sheet.json:1
 #: churchit/cit_operations/sidebar/operations/operations.json:190
-#: churchit/cit_people/sidebar/people/people.json:985
+#: churchit/cit_people/sidebar/people/people.json:1000
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:188
 #: churchit/cit_study/sidebar/study/study.json:146
 #: churchit/cit_summary/sidebar/summary/summary.json:265
@@ -30329,7 +30346,7 @@ msgid "Skill"
 msgstr "Habilidade"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1179
+#: churchit/cit_people/sidebar/people/people.json:1194
 msgid "Skills"
 msgstr "Habilidades"
 
@@ -30611,6 +30628,7 @@ msgstr "Dom espiritual"
 #: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:71
 #: churchit/cit_people/doctype/cit_person/cit_person.json:327
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:33
+#: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:36
 msgid "Spouse"
 msgstr "Cônjuge"
 
@@ -35848,7 +35866,7 @@ msgid "Visit Type"
 msgstr "Tipo de visita"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1194
+#: churchit/cit_people/sidebar/people/people.json:1209
 msgid "Visit Types"
 msgstr "Tipos de visita"
 
@@ -37312,6 +37330,7 @@ msgid "Yearly"
 msgstr "Anual"
 
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:29
+#: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:32
 msgid "Years"
 msgstr "Anos"
 

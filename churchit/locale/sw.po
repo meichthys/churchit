@@ -4163,6 +4163,11 @@ msgstr "<b>Vitendo</b> kwenye trei hufanya kazi kwa kila aliyehifadhiwa:"
 msgid "<b>Allow notifications on a device.</b> A member opens the <b>Preferences</b> page of the member portal and clicks <b>Allow notifications</b>, then allows them in the browser. They do this on each phone or computer. On an iPhone or iPad, the member must first add the site to the Home Screen and open it from there (iOS 16.4 or later)."
 msgstr "<b>Ruhusu arifa kwenye kifaa.</b> Mshirika hufungua ukurasa wa <b>Mapendeleo</b> wa lango la washirika na kubofya <b>Ruhusu arifa</b>, kisha anaziruhusu katika kivinjari. Hufanya hivi kwenye kila simu au kompyuta. Kwenye iPhone au iPad, mshirika lazima kwanza aongeze tovuti kwenye Skrini ya mwanzo na kuifungua kutoka hapo (iOS 16.4 au toleo jipya zaidi)."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<b>Anniversaries This Week</b> (in the Dates folder) lists each family's primary contact whose wedding anniversary is this week, with the spouse and the years that they are married on that day. A couple is listed once, and not when one of them has died. <b>Years</b> is blank when <b>No Year</b> is ticked on the Wedding."
+msgstr "<b>Kumbukumbu za ndoa za wiki hii</b> (katika folda ya Tarehe) huorodhesha mtu mkuu wa mawasiliano wa kila familia ambaye kumbukumbu ya ndoa yake ni wiki hii, pamoja na mwenzi wa ndoa na miaka ambayo wamekuwa katika ndoa siku hiyo. Wanandoa huorodheshwa mara moja, na hawaorodheshwi ikiwa mmoja wao amefariki. <b>Miaka</b> huwa tupu wakati <b>Bila mwaka</b> imechaguliwa kwenye harusi."
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "<b>Apps (checked November 7, 2026).</b> Apps and plans change often, so read the app's own help before you rely on this list. Ask each person to turn off the app's training setting in their own account: Churchit cannot see or change it."
@@ -9613,7 +9618,7 @@ msgid "Address Line 2"
 msgstr "Mstari wa 2 wa anwani"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1299
+#: churchit/cit_people/sidebar/people/people.json:1314
 msgid "Address Types"
 msgstr "Aina za anwani"
 
@@ -9642,7 +9647,7 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_person/cit_person.json:191
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:42
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:158
-#: churchit/cit_people/sidebar/people/people.json:924
+#: churchit/cit_people/sidebar/people/people.json:939
 #: frontend/src/pages/household/PersonalDetailsPage.vue:178
 msgid "Addresses"
 msgstr "Anwani"
@@ -10273,9 +10278,14 @@ msgid "Anniversaries For"
 msgstr "Kumbukumbu za ndoa za nani"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:804
+#: churchit/cit_people/sidebar/people/people.json:819
 msgid "Anniversaries This Month"
 msgstr "Kumbukumbu za ndoa za mwezi huu"
+
+#. Label of a Sidebar Item
+#: churchit/cit_people/sidebar/people/people.json:804
+msgid "Anniversaries This Week"
+msgstr "Kumbukumbu za ndoa za wiki hii"
 
 #. Label of the show_anniversary (Check) field in DocType 'Cit Contact
 #. Verification'
@@ -10292,6 +10302,7 @@ msgstr "Kumbukumbu za ndoa za mwezi huu"
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:107
 #: churchit/cit_people/page/rolodex/rolodex.js:454
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:28
+#: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:31
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:219
 #: frontend/src/pages/household/PersonalDetailsPage.vue:237
 msgid "Anniversary"
@@ -11198,7 +11209,7 @@ msgid "Background Check Expires"
 msgstr "Ukaguzi wa historia unaisha"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1224
+#: churchit/cit_people/sidebar/people/people.json:1239
 msgid "Background Check Types"
 msgstr "Aina za ukaguzi wa historia"
 
@@ -12011,7 +12022,7 @@ msgid "Card Closed"
 msgstr "Kadi imefungwa"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1254
+#: churchit/cit_people/sidebar/people/people.json:1269
 msgid "Card Interests"
 msgstr "Hamu za kadi"
 
@@ -12095,7 +12106,7 @@ msgid "Care Request"
 msgstr "Hitaji la utunzaji"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1209
+#: churchit/cit_people/sidebar/people/people.json:1224
 msgid "Care Request Types"
 msgstr "Aina za mahitaji ya utunzaji"
 
@@ -15382,7 +15393,7 @@ msgid "Contact Us Settings"
 msgstr "Mipangilio ya Wasiliana nasi"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:939
+#: churchit/cit_people/sidebar/people/people.json:954
 msgid "Contact Verifications"
 msgstr "Uhakiki wa taarifa za mawasiliano"
 
@@ -15820,14 +15831,14 @@ msgstr "Hali ya giza"
 #. Label of a Sidebar Item
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
-#: churchit/cit_people/sidebar/people/people.json:880
+#: churchit/cit_people/sidebar/people/people.json:895
 #: churchit/cit_setup/doctype/cit_question_set_question/cit_question_set_question.json:34
 #: churchit/cit_setup/sidebar/settings/settings.json:522
 msgid "Data"
 msgstr "Data"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:969
+#: churchit/cit_people/sidebar/people/people.json:984
 msgid "Data Due for Removal"
 msgstr "Data zinazopaswa kufutwa"
 
@@ -15843,7 +15854,7 @@ msgstr "Uingizaji wa data"
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:625
-#: churchit/cit_people/sidebar/people/people.json:909
+#: churchit/cit_people/sidebar/people/people.json:924
 #: churchit/cit_setup/sidebar/settings/settings.json:114
 msgid "Data Imports"
 msgstr "Uingizaji wa data"
@@ -17121,7 +17132,7 @@ msgid "Email Templates"
 msgstr "Violezo vya barua pepe"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1269
+#: churchit/cit_people/sidebar/people/people.json:1284
 msgid "Email Types"
 msgstr "Aina za barua pepe"
 
@@ -18495,7 +18506,7 @@ msgid "Follow-up"
 msgstr "Ufuatiliaji"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1014
+#: churchit/cit_people/sidebar/people/people.json:1029
 msgid "Follow-up Action Runs"
 msgstr "Utekelezaji wa vitendo vya ufuatiliaji"
 
@@ -19521,7 +19532,7 @@ msgid "Group Name"
 msgstr "Jina la kikundi"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1044
+#: churchit/cit_people/sidebar/people/people.json:1059
 msgid "Group Roles"
 msgstr "Majukumu katika vikundi"
 
@@ -19532,7 +19543,7 @@ msgid "Group Statements By"
 msgstr "Panga taarifa kwa"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1059
+#: churchit/cit_people/sidebar/people/people.json:1074
 msgid "Group Statuses"
 msgstr "Hali za vikundi"
 
@@ -19549,7 +19560,7 @@ msgid "Group Type"
 msgstr "Aina ya kikundi"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1029
+#: churchit/cit_people/sidebar/people/people.json:1044
 msgid "Group Types"
 msgstr "Aina za vikundi"
 
@@ -20514,7 +20525,7 @@ msgid "Inactive Reason"
 msgstr "Sababu ya kutokuwa amilifu"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1104
+#: churchit/cit_people/sidebar/people/people.json:1119
 msgid "Inactive Reasons"
 msgstr "Sababu za kutokuwa amilifu"
 
@@ -21471,13 +21482,13 @@ msgstr "Barua imetolewa"
 
 #. Label of a Sidebar Item
 #: churchit/cit_communications/sidebar/communications/communications.json:146
-#: churchit/cit_people/sidebar/people/people.json:835
+#: churchit/cit_people/sidebar/people/people.json:850
 msgid "Letters"
 msgstr "Barua"
 
 #. Label of a Sidebar Item
 #: churchit/cit_missions/sidebar/missions/missions.json:98
-#: churchit/cit_people/sidebar/people/people.json:864
+#: churchit/cit_people/sidebar/people/people.json:879
 msgid "Letters Not Yet Read"
 msgstr "Barua ambazo hazijasomwa"
 
@@ -21513,7 +21524,7 @@ msgid "Life Event Added"
 msgstr "Tukio la maisha limeongezwa"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1164
+#: churchit/cit_people/sidebar/people/people.json:1179
 msgid "Life Event Types"
 msgstr "Aina za matukio ya maisha"
 
@@ -22002,7 +22013,7 @@ msgid "Marital Status and Spouse stay hidden until the gender is Male or Female.
 msgstr ""
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1134
+#: churchit/cit_people/sidebar/people/people.json:1149
 msgid "Marital Statuses"
 msgstr "Hali za ndoa"
 
@@ -22237,7 +22248,7 @@ msgid "Member Status Becomes"
 msgstr "Hali ya mshirika inabadilika kuwa"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1089
+#: churchit/cit_people/sidebar/people/people.json:1104
 msgid "Member Statuses"
 msgstr "Hali za washirika"
 
@@ -22433,7 +22444,7 @@ msgid "Membership Type Becomes"
 msgstr "Aina ya uanachama inabadilika kuwa"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1074
+#: churchit/cit_people/sidebar/people/people.json:1089
 msgid "Membership Types"
 msgstr "Aina za uanachama"
 
@@ -24032,7 +24043,7 @@ msgid "Note"
 msgstr "Dokezo"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1239
+#: churchit/cit_people/sidebar/people/people.json:1254
 msgid "Note Categories"
 msgstr "Kategoria za madokezo"
 
@@ -25717,7 +25728,7 @@ msgstr "Sarafu za senti 1"
 #: churchit/cit_people/report/pathway_progress/pathway_progress.py:61
 #: churchit/cit_people/report/people/people.json:20
 #: churchit/cit_people/sidebar/people/people.json:50
-#: churchit/cit_people/sidebar/people/people.json:1313
+#: churchit/cit_people/sidebar/people/people.json:1328
 #: churchit/cit_people/workspace/people/people.json:23
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:52
 #: churchit/cit_setup/onboarding_step/person/person.json:20
@@ -25730,7 +25741,7 @@ msgstr "Watu"
 #. Name of a report
 #. Label of a Sidebar Item
 #: churchit/cit_people/report/people_data_quality/people_data_quality.json:21
-#: churchit/cit_people/sidebar/people/people.json:954
+#: churchit/cit_people/sidebar/people/people.json:969
 msgid "People Data Quality"
 msgstr "Ubora wa data za watu"
 
@@ -25768,7 +25779,7 @@ msgid "People Serving"
 msgstr "Watu wanaohudumu"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:999
+#: churchit/cit_people/sidebar/people/people.json:1014
 #: churchit/cit_setup/sidebar/settings/settings.json:176
 msgid "People Settings"
 msgstr "Mipangilio ya watu"
@@ -25986,6 +25997,7 @@ msgstr "Ufute data zote kabisa?"
 #: churchit/cit_people/report/people_data_quality/people_data_quality.js:64
 #: churchit/cit_people/report/people_data_quality/people_data_quality.py:44
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:24
+#: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:27
 #: churchit/cit_people/report/person_birthdays_this_month/person_birthdays_this_month.py:24
 #: churchit/cit_people/report/person_birthdays_this_week/person_birthdays_this_week.py:23
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.py:21
@@ -26004,6 +26016,11 @@ msgstr "Mtu"
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.json:21
 msgid "Person Anniversaries This Month"
 msgstr "Kumbukumbu za ndoa za mwezi huu"
+
+#. Name of a report
+#: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.json:21
+msgid "Person Anniversaries This Week"
+msgstr "Kumbukumbu za ndoa za wiki hii"
 
 #. Name of a report
 #: churchit/cit_people/report/person_birthdays_this_month/person_birthdays_this_month.json:21
@@ -26040,7 +26057,7 @@ msgstr "ID ya mtu"
 #. Name of a report
 #: churchit/cit_communications/sidebar/communications/communications.json:175
 #: churchit/cit_people/report/person_letters/person_letters.json:65
-#: churchit/cit_people/sidebar/people/people.json:849
+#: churchit/cit_people/sidebar/people/people.json:864
 msgid "Person Letters"
 msgstr "Barua za mtu"
 
@@ -26198,7 +26215,7 @@ msgid "Phone Numbers"
 msgstr "Namba za simu"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1284
+#: churchit/cit_people/sidebar/people/people.json:1299
 msgid "Phone Types"
 msgstr "Aina za simu"
 
@@ -26535,7 +26552,7 @@ msgid "Position Type"
 msgstr "Aina ya nafasi"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1149
+#: churchit/cit_people/sidebar/people/people.json:1164
 msgid "Position Types"
 msgstr "Aina za nafasi"
 
@@ -26554,7 +26571,7 @@ msgstr "Nafasi"
 
 #. Label of a Sidebar Item
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.js:18
-#: churchit/cit_people/sidebar/people/people.json:819
+#: churchit/cit_people/sidebar/people/people.json:834
 msgid "Positions Ending"
 msgstr "Nafasi zinazoisha"
 
@@ -26563,7 +26580,7 @@ msgid "Possible Duplicate"
 msgstr "Nakala rudufu inayowezekana"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:894
+#: churchit/cit_people/sidebar/people/people.json:909
 msgid "Possible Duplicates"
 msgstr "Nakala rudufu zinazowezekana"
 
@@ -27920,7 +27937,7 @@ msgid "Related Documents"
 msgstr "Rekodi zinazohusiana"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1119
+#: churchit/cit_people/sidebar/people/people.json:1134
 msgid "Relation Types"
 msgstr "Aina za uhusiano"
 
@@ -29727,7 +29744,7 @@ msgstr "Mipangilio inayobadilisha dawati imehifadhiwa. Pakia upya sasa ili kuitu
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:173
 #: churchit/cit_operations/print_format/setup_sheet/setup_sheet.json:1
 #: churchit/cit_operations/sidebar/operations/operations.json:190
-#: churchit/cit_people/sidebar/people/people.json:985
+#: churchit/cit_people/sidebar/people/people.json:1000
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:188
 #: churchit/cit_study/sidebar/study/study.json:146
 #: churchit/cit_summary/sidebar/summary/summary.json:265
@@ -30329,7 +30346,7 @@ msgid "Skill"
 msgstr "Ujuzi"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1179
+#: churchit/cit_people/sidebar/people/people.json:1194
 msgid "Skills"
 msgstr "Ujuzi"
 
@@ -30611,6 +30628,7 @@ msgstr "Karama ya kiroho"
 #: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:71
 #: churchit/cit_people/doctype/cit_person/cit_person.json:327
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:33
+#: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:36
 msgid "Spouse"
 msgstr "Mwenzi wa ndoa"
 
@@ -35848,7 +35866,7 @@ msgid "Visit Type"
 msgstr "Aina ya ziara"
 
 #. Label of a Sidebar Item
-#: churchit/cit_people/sidebar/people/people.json:1194
+#: churchit/cit_people/sidebar/people/people.json:1209
 msgid "Visit Types"
 msgstr "Aina za ziara"
 
@@ -37312,6 +37330,7 @@ msgid "Yearly"
 msgstr "Kila mwaka"
 
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:29
+#: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:32
 msgid "Years"
 msgstr "Miaka"
 

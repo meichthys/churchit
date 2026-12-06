@@ -64,6 +64,8 @@ Record birth, baptism, membership, marriage and death in the **Life Events** tab
 
 **Birthdays This Week** and **Birthdays This Month** (in the Dates folder) list each birthday on its date this year, with the age that the person turns. A February 29 birthday is listed on February 28 in other years. A week starts on the first day of the week in System Settings (Sunday on a new site).
 
+**Anniversaries This Week** (in the Dates folder) lists each family's primary contact whose wedding anniversary is this week, with the spouse and the years that they are married on that day. A couple is listed once, and not when one of them has died. **Years** is blank when **No Year** is ticked on the Wedding.
+
 ## Names
 
 - **Middle Name** sits between the first and last names, and **Nickname** under the last name.

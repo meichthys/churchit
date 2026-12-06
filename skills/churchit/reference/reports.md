@@ -31,6 +31,7 @@ Giving reports need Church Finance, Church Manager or System Manager. A Church S
 | People | Script | `person_name`, `family`, `role`, `is_member`, `is_baptized` | People with their family and membership. |
 | People Data Quality | Script | `problem` | Living people whose records need attention, one row for each problem ([people.md](people.md)). |
 | Person Birthdays This Week | Script | none | Whose birthday is this week. |
+| Person Anniversaries This Week | Script | none | Whose wedding anniversary is this week, one row for each household. |
 | Person Anniversaries This Month | Script | none | Whose wedding anniversary is this month. |
 | New Members Last 90 Days | Script | `days` | Who became a member lately. The desk calls it New Members. |
 | First-Time Visitors | Saved list | none | The first-time visitors. |
