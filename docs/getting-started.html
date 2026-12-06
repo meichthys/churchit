@@ -55,7 +55,7 @@
   <!-- Featured one-liner (pulled from deploy/README.md) -->
   <section id="install" style="padding-top:2.5rem">
     <div class="wrap">
-      <div class="glass install reveal">
+      <div class="card install reveal">
         <span class="tag">Recommended</span>
         <span class="eyebrow">🐳 Self-host with Docker</span>
         <h2>One command. That's the whole install.</h2>
@@ -85,13 +85,13 @@
         <p class="lead center" style="margin-inline:auto">It's the same churchit on every path. The only thing that changes is who looks after the server.</p>
       </div>
 
-      <div class="glass tabs reveal" role="tablist" aria-label="Deployment path">
+      <div class="tabs reveal" role="tablist" aria-label="Deployment path">
           <button role="tab" type="button" id="tab-frappe-cloud" aria-controls="path-frappe-cloud" aria-selected="true">Frappe Cloud</button>
           <button role="tab" type="button" id="tab-self-hosted-with-docker-recommended" aria-controls="path-self-hosted-with-docker-recommended" aria-selected="false">Self-hosted with Docker</button>
           <button role="tab" type="button" id="tab-existing-frappe-bench-pilot" aria-controls="path-existing-frappe-bench-pilot" aria-selected="false">Existing Frappe bench (Pilot)</button>
       </div>
       <div class="paths reveal">
-        <article class="glass path" id="path-frappe-cloud" role="tabpanel" aria-labelledby="tab-frappe-cloud"><div class="path-head"><h3>Frappe Cloud</h3><dl class="path-meta"><dt>Best for</dt><dd>Anyone who does not want to run a server</dd><dt>Cost</dt><dd>A few dollars/month</dd><dt>Effort</dt><dd>Click <strong>Install</strong></dd></dl></div><div class="path-body"><ol>
+        <article class="card path" id="path-frappe-cloud" role="tabpanel" aria-labelledby="tab-frappe-cloud"><div class="path-head"><h3>Frappe Cloud</h3><dl class="path-meta"><dt>Best for</dt><dd>Anyone who does not want to run a server</dd><dt>Cost</dt><dd>A few dollars/month</dd><dt>Effort</dt><dd>Click <strong>Install</strong></dd></dl></div><div class="path-body"><ol>
 <li>Create a free account at <a href="https://frappecloud.com/dashboard/signup">Frappe Cloud</a> and verify your email address.</li>
 <li>Click <strong>New Site</strong>. Choose the <strong>Version 16</strong> release group, a region, and a plan. The cheapest plan is fine for a typical church. Enter a site name (for example <code>mychurch</code>) and click <strong>Create Site</strong>.</li>
 <li>Wait for the site to finish creating.</li>
@@ -105,13 +105,13 @@
 
 <p>Frappe Cloud fees go to <a href="https://frappe.io/">Frappe</a>, not to the Churchit maintainers. Churchit itself is free.</p>
 </div></article>
-        <article class="glass path" id="path-self-hosted-with-docker-recommended" role="tabpanel" aria-labelledby="tab-self-hosted-with-docker-recommended" hidden><div class="path-head"><span class="tag">Recommended</span><h3>Self-hosted with Docker</h3><dl class="path-meta"><dt>Best for</dt><dd>Running Churchit on your own machine</dd><dt>Cost</dt><dd>Free</dd><dt>Effort</dt><dd>One command</dd></dl></div><div class="path-body"><p>Runs on any spare Linux machine, VPS, or mini-PC (4 GB+ RAM). Windows (via WSL) and macOS work too with Docker Desktop.</p>
+        <article class="card path" id="path-self-hosted-with-docker-recommended" role="tabpanel" aria-labelledby="tab-self-hosted-with-docker-recommended" hidden><div class="path-head"><span class="tag">Recommended</span><h3>Self-hosted with Docker</h3><dl class="path-meta"><dt>Best for</dt><dd>Running Churchit on your own machine</dd><dt>Cost</dt><dd>Free</dd><dt>Effort</dt><dd>One command</dd></dl></div><div class="path-body"><p>Runs on any spare Linux machine, VPS, or mini-PC (4 GB+ RAM). Windows (via WSL) and macOS work too with Docker Desktop.</p>
 <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/meichthys/churchit/version-16/deploy/setup.sh | bash</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p>The script installs Docker if it is missing, asks for your domain (press Enter to try it out locally at <code>http://churchit.localhost</code>), generates passwords, and starts everything. When it finishes it prints your site address and the <code>Administrator</code> password.</p>
 
 <p><strong>To update:</strong></p>
 <div class="cmd"><code>cd ~/churchit &amp;&amp; docker compose pull &amp;&amp; docker compose up -d</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p>For Windows/macOS steps, password resets, and uninstalling, see the <a href="https://github.com/meichthys/churchit/blob/version-16/deploy/README.md">self-hosting guide</a>. To make the site reachable from the internet with your own domain, see <a href="#setting-up-a-public-domain">Setting up a public domain</a>.</p>
 </div></article>
-        <article class="glass path" id="path-existing-frappe-bench-pilot" role="tabpanel" aria-labelledby="tab-existing-frappe-bench-pilot" hidden><div class="path-head"><h3>Existing Frappe bench (Pilot)</h3><dl class="path-meta"><dt>Best for</dt><dd>Admins who already run Frappe, or want other Frappe apps alongside Churchit</dd><dt>Cost</dt><dd>Free</dd><dt>Effort</dt><dd>A few commands</dd></dl></div><div class="path-body"><p><a href="https://github.com/frappe/pilot">Pilot</a> is Frappe's official tool for running benches on your own Linux server. Use it if you already have a Pilot bench, or want Churchit next to other Frappe apps. Follow Pilot's README to install it and create a bench, then:</p>
+        <article class="card path" id="path-existing-frappe-bench-pilot" role="tabpanel" aria-labelledby="tab-existing-frappe-bench-pilot" hidden><div class="path-head"><h3>Existing Frappe bench (Pilot)</h3><dl class="path-meta"><dt>Best for</dt><dd>Admins who already run Frappe, or want other Frappe apps alongside Churchit</dd><dt>Cost</dt><dd>Free</dd><dt>Effort</dt><dd>A few commands</dd></dl></div><div class="path-body"><p><a href="https://github.com/frappe/pilot">Pilot</a> is Frappe's official tool for running benches on your own Linux server. Use it if you already have a Pilot bench, or want Churchit next to other Frappe apps. Follow Pilot's README to install it and create a bench, then:</p>
 <div class="cmd"><code># Replace &quot;church&quot; with your bench name and church.example.org with your domain.
 pilot -b church get-app https://github.com/meichthys/churchit --branch version-16 --install-dependencies
 pilot -b church new-site church.example.org --apps churchit
@@ -200,7 +200,7 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
         <h2>Your first ten minutes</h2>
         <p class="lead center" style="margin-inline:auto">Whichever path you took, do these before inviting anyone else in.</p>
       </div>
-      <div class="glass first-steps reveal">
+      <div class="card first-steps reveal">
         <ol>
 <li>Change the <code>Administrator</code> password if you have not already (top-right avatar → <strong>My Settings</strong>). Keep this account for site administration only. Do not use it day to day.</li>
 <li>Create your own user: type <code>New User</code> in the search bar. Under <strong>Roles &amp; Permissions</strong>, give the user the <code>Church Manager</code> Role Profile and the <code>Church</code> Module Profile. This user can manage all aspects of the church.</li>
@@ -260,7 +260,7 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
         <h2>Set up a public domain</h2>
         <p class="lead center" style="margin-inline:auto">Do this once so people can reach your site at an address like www.yourchurch.org.</p>
       </div>
-      <div class="glass first-steps reveal">
+      <div class="card first-steps reveal">
         <p>A domain lets people open your site at an address like <code>www.mychurch.org</code>. The goal is the same on every deployment path:</p>
 
 <ol>
@@ -289,8 +289,8 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
   <!-- CTA -->
   <section>
     <div class="wrap">
-      <div class="glass cta-band reveal">
-        <span class="eyebrow" style="background:rgba(255,255,255,.2); color:#fff; border-color:rgba(255,255,255,.4)">🧪 Want to look around first?</span>
+      <div class="card cta-band reveal">
+        <span class="eyebrow">🧪 Want to look around first?</span>
         <h2>Try the demo before you install</h2>
         <p class="lead" style="margin-inline:auto">Poke around a fully loaded church. No sign-up, no sales call, no personal information.</p>
         <div class="cta-row" style="justify-content:center; margin-top:1.6rem">
