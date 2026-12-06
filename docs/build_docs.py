@@ -174,7 +174,7 @@ def render_path(readme, title, body, labels, cells):
 		f"<dt>{label}</dt><dd>{inline_markdown(cell)}</dd>" for label, cell in zip(labels, cells, strict=True)
 	)
 	return (
-		f'<article class="glass path" id="path-{slug}" role="tabpanel" aria-labelledby="tab-{slug}"{hidden}>'
+		f'<article class="card path" id="path-{slug}" role="tabpanel" aria-labelledby="tab-{slug}"{hidden}>'
 		f'<div class="path-head">{tag}<h3>{path_name(title)}</h3><dl class="path-meta">{meta}</dl></div>'
 		f'<div class="path-body">{readme.render(body)}</div></article>'
 	)
