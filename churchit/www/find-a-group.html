@@ -55,7 +55,7 @@
 				<p class="small mb-0">{{ group.when | e }}{% if group.when and group.city %}, {% endif %}{{ (group.city or "") | e }}</p>
 				{% endif %}
 			</div>
-			<div class="card-footer find-group-action">
+			<div class="card-footer find-group-action mt-auto">
 				{% if group.join_state == "full" %}
 				<span class="badge badge-secondary">{{ _("Full") }}</span>
 				{% elif group.join_state == "closed" %}

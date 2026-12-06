@@ -363,7 +363,9 @@ a.ch-row::after {
 /* ---- Cards: entries on the page, not boxes ------------------------------------
    The shipped Web Pages, and many a church's own, lay entries out as Bootstrap
    cards. Each becomes an entry under a hairline, like an item in a printed
-   programme; its image keeps a soft corner. */
+   programme; its image keeps a soft corner. Without a box there is nothing to
+   fill, so the body does not stretch to an equal height and the footer follows
+   it; a footer that belongs at the bottom says so with .mt-auto. */
 .page_content .card {
   background: transparent;
   border: 0;
@@ -398,6 +400,7 @@ a.ch-row::after {
   color: var(--ink-gray-9);
 }
 .page_content .card-body {
+  flex-grow: 0;
   padding: 0.5rem 0 1rem;
 }
 .page_content .card-footer,
