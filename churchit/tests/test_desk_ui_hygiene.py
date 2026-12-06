@@ -477,6 +477,20 @@ def has_person_link(data: dict, doctypes: dict[str, dict]) -> bool:
 	return False
 
 
+# frappe.meta.docfield_map["Cit Person"].anniversary, or .Person.anniversary for a one-word name.
+DOCFIELD_LOOKUP = re.compile(
+	r"docfield_map(?:\.(?P<bare>\w+)|\[\s*(?P<q>[\"'])(?P<quoted>[^\"']+)(?P=q)\s*\])\.(?P<field>\w+)"
+)
+
+
+def get_docfield_lookups() -> Iterator[tuple[str, str, str]]:
+	"""(script path, doctype, fieldname) for each docfield_map lookup in churchit's scripts."""
+	for path in sorted(glob.glob(os.path.join(APP_DIR, "**", "*.js"), recursive=True)):
+		with open(path) as file:
+			for match in DOCFIELD_LOOKUP.finditer(file.read()):
+				yield os.path.relpath(path, APP_DIR), match["bare"] or match["quoted"], match["field"]
+
+
 class TestDeskUiHygiene(FrappeTestCase):
 	def test_is_shared_is_never_a_list_column_or_filter(self):
 		"""Single-church sites would get an empty Shared column; multi-church adds the filter itself."""
@@ -873,3 +887,12 @@ class TestDeskUiHygiene(FrappeTestCase):
 		}
 		rule = "A tracked record about a person loses its Version rows when the person is anonymized"
 		assert_list_ratchet(self, found, PERSON_HISTORY_EXCEPTIONS, rule)
+
+	def test_scripts_read_docfields_that_exist(self):
+		"""A docfield_map lookup of a missing doctype or field throws in the form's setup and leaves it blank."""
+		missing = [
+			f"{path}: {doctype}.{fieldname}"
+			for path, doctype, fieldname in get_docfield_lookups()
+			if not frappe.db.exists("DocType", doctype) or not frappe.get_meta(doctype).has_field(fieldname)
+		]
+		self.assertEqual(missing, [])

@@ -30,7 +30,7 @@ frappe.ui.form.on("Cit Person", {
 			value && doc?.year_unknown
 				? get_month_and_day(value)
 				: frappe.form.formatters.Date(value);
-		const anniversary = frappe.meta.docfield_map.Person.anniversary;
+		const anniversary = frappe.meta.docfield_map["Cit Person"].anniversary;
 		anniversary.formatter = (value, df, options, doc) =>
 			value && doc?.anniversary_year_unknown
 				? get_month_and_day(value)
