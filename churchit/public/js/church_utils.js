@@ -315,15 +315,6 @@ church.point_geojson = function (latitude, longitude) {
 	frappe.form.formatters.Link = patched;
 })();
 
-// Frappe 16.50: ListView sets this.load_lib to a Promise, which hides MapView.load_lib(),
-// so every Map view fails (frappe/frappe#44810). Load Leaflet here until Frappe fixes it.
-frappe.views.MapView.prototype.setup_view = function () {
-	return Promise.all([
-		frappe.require("leaflet.bundle.js"),
-		frappe.require("leaflet.bundle.css"),
-	]).then(() => this.setup_map());
-};
-
 // A child table's filter row matches a Link cell by the record ID only, but the cell shows the title
 // (a person's name, not PRSN-0392). Match the title too. Grid is not global, so patch it from a table.
 (function patchGridFilterForLinkTitles() {

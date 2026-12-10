@@ -1139,9 +1139,8 @@ Anything keyed on it must behave when multi-church is off.
 `churchit/public/js/church_utils.js` wraps `frappe.views.BaseList.prototype.get_filters_for_args` so
 the "expand filters to branches" option reaches list views. It is guarded and falls back to exact
 matching if a Frappe upgrade moves that method; if list filters stop expanding after an upgrade,
-look there first. The same file wraps `frappe.form.formatters.Link` for report link titles, makes a
-child table's filter row match a Link cell by its title as well as its ID, and replaces
-`MapView.setup_view` (see the next section).
+look there first. The same file wraps `frappe.form.formatters.Link` for report link titles, and makes
+a child table's filter row match a Link cell by its title as well as its ID.
 
 `churchit/public/js/desk_search.js` wraps `frappe.search.utils.get_search_in_list`, so Find <text> in
 <DocType> filters on the title field of a doctype with Show Title in Link Fields instead of the hidden
@@ -1173,9 +1172,6 @@ does not know.
   the browser and ignores Web Form Request keys (frappe/payments#276), so hooks.py points `accept`
   back at Frappe's own; the last installed app wins. A test that calls Frappe's `accept` directly
   tests the real path only while that override holds.
-- **Frappe 16.50's Map view is broken.** `ListView` sets `this.load_lib` to a Promise, which hides
-  `MapView.load_lib()` (frappe/frappe#44810). `church_utils.js` replaces `MapView.setup_view`; remove
-  that once Frappe fixes it.
 - **Kanban v2 keeps only the new column from a card move**, and ignores its own realtime update for
   that card. A doctype whose save changes other card fields reloads the board in its
   `<doctype>_kanban.js` `onAfterCardMove`, as `cit_follow_up_card_kanban.js` does.
