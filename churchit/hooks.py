@@ -575,6 +575,7 @@ doc_events = {
 	"Cit Sermon Series": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
 	"Cit Bulletin": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
 	"Cit Ministry": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
+	"Cit Missionary": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
 	# A changed color of the website's theme reaches pages that Frappe keeps in its page cache.
 	"Color": {"on_update": "churchit.cit_website.palette.clear_pages_on_color_change"},
 }

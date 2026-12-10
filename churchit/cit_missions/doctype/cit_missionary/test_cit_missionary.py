@@ -1,17 +1,19 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-from unittest.mock import patch
+from unittest.mock import call, patch
 
 import frappe
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils import add_days, add_months, today
 
 from churchit.cit_missions.doctype.cit_missionary.cit_missionary import (
+	MAP_EVENT,
 	create_missionary_expenses,
 	get_map_markers,
 	get_public_map_markers,
 )
+from churchit.cit_website.live import EVENT
 from churchit.tests.helpers import ensure_user, make_address
 
 TEST_POINT_GEOJSON = (
@@ -285,3 +287,44 @@ class TestMissionaryRules(FrappeTestCase):
 	def test_a_support_end_before_its_start_is_refused(self):
 		doc = self.missionary(support_start_date="2026-06-01", support_end_date="2026-05-01")
 		self.assertRaises(frappe.ValidationError, doc.insert, ignore_permissions=True)
+
+
+class TestMissionaryMapHints(FrappeTestCase):
+	"""A save that can move a pin tells the desk's open Missionary Maps, and the public Missions map."""
+
+	def setUp(self):
+		self.publish = self.enterContext(patch("frappe.publish_realtime"))
+		self.doc = frappe.get_doc(
+			{"doctype": "Cit Missionary", "title": "_Test Map Hint Missionary", "publish": 1}
+		).insert(ignore_permissions=True)
+		self.addCleanup(frappe.delete_doc, "Cit Missionary", self.doc.name, ignore_missing=True, force=True)
+		self.publish.reset_mock()
+
+	def events(self, event):
+		return [sent for sent in self.publish.call_args_list if sent.args[:1] == (event,)]
+
+	def test_a_new_location_tells_the_desk_maps_after_the_commit(self):
+		self.doc.geolocation = TEST_POINT_GEOJSON
+		self.doc.save(ignore_permissions=True)
+
+		self.assertEqual(
+			self.events(MAP_EVENT),
+			[call(MAP_EVENT, {"doctype": "Cit Missionary"}, room="all", after_commit=True)],
+		)
+
+	def test_a_change_off_the_map_tells_the_desk_maps_nothing(self):
+		self.doc.notes = "Prays for the team on Tuesdays."
+		self.doc.save(ignore_permissions=True)
+
+		self.assertEqual(self.events(MAP_EVENT), [])
+
+	def test_deleting_a_missionary_tells_the_desk_maps(self):
+		self.doc.delete(ignore_permissions=True)
+
+		self.assertEqual(len(self.events(MAP_EVENT)), 1)
+
+	def test_a_published_missionary_hints_the_public_missions_page(self):
+		self.doc.geolocation = TEST_POINT_GEOJSON
+		self.doc.save(ignore_permissions=True)
+
+		self.assertEqual([sent.args[1] for sent in self.events(EVENT)], [{"doctype": "Cit Missionary"}])

@@ -6,6 +6,7 @@ import json
 import frappe
 from frappe import _
 from frappe.model.document import Document
+from frappe.realtime import get_site_room
 from frappe.utils import add_days, add_months, add_years, flt, getdate, today
 
 from churchit.church_scope import church_filters
@@ -37,6 +38,11 @@ SUPPORT_FIELDS = (
 
 # Safety cap so a misconfigured start date can never spin forever.
 MAX_EXPENSES_PER_RUN = 1000
+
+# The fields that move or change a pin on the desk's Missionary Map, or who may see it.
+MAP_FIELDS = ("geolocation", "title", "photo", "country", "church")
+# The realtime event that tells open Missionary Maps in the desk to read their pins again.
+MAP_EVENT = "churchit_missionary_map"
 
 
 class CitMissionary(Document):
@@ -82,6 +88,9 @@ class CitMissionary(Document):
 			frappe.throw(_("The Support End Date cannot be before the Support Start Date."))
 
 	def on_update(self):
+		if any(self.has_value_changed(field) for field in MAP_FIELDS):
+			redraw_desk_maps()
+
 		if not self.auto_create_expenses:
 			return
 
@@ -97,6 +106,9 @@ class CitMissionary(Document):
 		)
 		frappe.msgprint(_("Draft expenses are being made."), alert=True, indicator="green")
 
+	def on_trash(self):
+		redraw_desk_maps()
+
 	@frappe.whitelist(methods=["POST"])
 	def add_family(self, family: str) -> list[str]:
 		"""Add the members of *family* not listed in People yet to the form, and return them. Reads only.
@@ -111,6 +123,18 @@ class CitMissionary(Document):
 		for person in added:
 			self.append("people", {"person": person})
 		return added
+
+
+def redraw_desk_maps() -> None:
+	"""Tell the desk's open Missionary Maps to read their pins again, once the transaction commits.
+
+	The hint goes to Frappe's room of desk users and names no record: each map reads its pins again
+	through get_map_markers, with its user's permissions. The map cannot use Frappe's list_update,
+	because a Missionary list the user left takes the browser out of the doctype's room.
+	"""
+	if frappe.flags.in_import or frappe.flags.in_install or frappe.flags.in_migrate or frappe.flags.in_patch:
+		return
+	frappe.publish_realtime(MAP_EVENT, {"doctype": "Cit Missionary"}, room=get_site_room(), after_commit=True)
 
 
 @frappe.whitelist(methods=["GET"])

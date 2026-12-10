@@ -3,9 +3,8 @@
 
 """Frappe's bundle names that Churchit loads by name.
 
-`www/calendar.html`, `public/js/church_utils.js` (the Map view), the MissionaryMap block and
-`cit_website/context.py` (/missions) ask for these bundles by name. A Frappe upgrade that renames
-one breaks that page with no error on the server.
+`www/calendar.html`, the MissionaryMap block and `cit_website/context.py` (/missions) ask for these
+bundles by name. A Frappe upgrade that renames one breaks that page with no error on the server.
 """
 
 from frappe.tests.utils import FrappeTestCase
