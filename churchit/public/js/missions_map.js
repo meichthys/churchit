@@ -37,6 +37,7 @@
 	}
 
 	function showHiddenNotice(hiddenCount) {
+		mapEl.parentElement.querySelector(".missions-map-notice")?.remove();
 		if (!hiddenCount) return;
 		const label =
 			hiddenCount === 1
@@ -56,45 +57,57 @@
 	}).setView([20, 0], 2);
 	const { url, options } = frappe.utils.map_defaults.tiles.default_tile;
 	L.tileLayer(url, options).addTo(map);
+	const pins = L.layerGroup().addTo(map);
+	let placed = false;
 
-	frappe
-		.call({
-			method: "churchit.cit_missions.doctype.cit_missionary.cit_missionary.get_public_map_markers",
-			type: "GET",
-			args: churchit.with_church({}),
-		})
-		.then((r) => {
-			const { markers = [], hidden_count: hiddenCount = 0 } =
-				r.message || {};
-			showHiddenNotice(hiddenCount);
-			if (!markers.length) return;
+	function drawPins() {
+		frappe
+			.call({
+				method: "churchit.cit_missions.doctype.cit_missionary.cit_missionary.get_public_map_markers",
+				type: "GET",
+				args: churchit.with_church({}),
+			})
+			.then((r) => {
+				const { markers = [], hidden_count: hiddenCount = 0 } =
+					r.message || {};
+				pins.clearLayers();
+				showHiddenNotice(hiddenCount);
+				if (!markers.length) return;
 
-			const points = markers.map((marker) => {
-				L.marker([marker.latitude, marker.longitude], {
-					icon: markerIcon(marker.photo),
-					title: marker.title,
-					alt: marker.title,
-				})
-					.on("add", (event) => {
-						// a pin is a Tab stop that opens its popup, so it is a named button
-						const pin = event.target.getElement();
-						pin.setAttribute("role", "button");
-						pin.setAttribute("aria-label", marker.title);
+				const points = markers.map((marker) => {
+					L.marker([marker.latitude, marker.longitude], {
+						icon: markerIcon(marker.photo),
+						title: marker.title,
+						alt: marker.title,
 					})
-					.addTo(map)
-					.bindPopup(popupContent(marker));
-				return [marker.latitude, marker.longitude];
-			});
-
-			if (points.length > 1) {
-				// a pin stands 50px above its point, so the top needs the room
-				map.fitBounds(points, {
-					paddingTopLeft: [30, 60],
-					paddingBottomRight: [30, 30],
-					maxZoom: 6,
+						.on("add", (event) => {
+							// a pin is a Tab stop that opens its popup, so it is a named button
+							const pin = event.target.getElement();
+							pin.setAttribute("role", "button");
+							pin.setAttribute("aria-label", marker.title);
+						})
+						.addTo(pins)
+						.bindPopup(popupContent(marker));
+					return [marker.latitude, marker.longitude];
 				});
-			} else {
-				map.setView(points[0], 5);
-			}
-		});
+
+				// Frame the pins once: a later redraw keeps the view the visitor moved to.
+				if (placed) return;
+				placed = true;
+				if (points.length > 1) {
+					// a pin stands 50px above its point, so the top needs the room
+					map.fitBounds(points, {
+						paddingTopLeft: [30, 60],
+						paddingBottomRight: [30, 30],
+						maxZoom: 6,
+					});
+				} else {
+					map.setView(points[0], 5);
+				}
+			});
+	}
+
+	drawPins();
+	// frappe.realtime exists only once the page is ready.
+	frappe.ready(() => churchit.live.on(["Cit Missionary"], drawPins));
 })();

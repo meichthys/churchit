@@ -16,8 +16,8 @@ LIVE_SCRIPT = re.compile(r"churchit\.live\.on\(\[([^\]]+)\]")
 
 
 def doctypes_pages_listen_for() -> set[str]:
-	"""The doctypes named by the live regions and live scripts of the www pages, the shipped Web Pages
-	and the church's Web Template blocks."""
+	"""The doctypes named by the live regions and live scripts of the www pages, the shipped Web Pages,
+	the church's Web Template blocks and the website scripts that draw a page (the Missions map)."""
 	app = Path(frappe.get_app_path("churchit"))
 	folders = (
 		app / "www",
@@ -32,6 +32,9 @@ def doctypes_pages_listen_for() -> set[str]:
 				doctypes.update(doctype.strip() for doctype in listed.split(","))
 			for listed in LIVE_SCRIPT.findall(html):
 				doctypes.update(doctype.strip(" '\"") for doctype in listed.split(","))
+	for path in (app / "public" / "js").glob("*.js"):
+		for listed in LIVE_SCRIPT.findall(path.read_text()):
+			doctypes.update(doctype.strip(" '\"") for doctype in listed.split(","))
 	return doctypes
 
 

@@ -75,6 +75,8 @@ The **Field Location** section on the Details tab holds the **Country** and the 
 
 A missionary with no pin still has a card on the website, but no pin on the map. The website map and the Missionary Map on the workspace show each pin within about 1 km of its spot, so a pin never marks a home.
 
+When you save a new pin, the website map and the Missionary Map on the workspace move it within a few seconds, also for anyone who has them open. Nobody needs to reload the page.
+
 Churchit places the pin only while **Look Up Addresses for the Map** is on in **People Settings**. It is on unless your church turns it off. When it is off, place the pin by hand.
 
 ## Support and automatic expenses
