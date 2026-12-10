@@ -32,6 +32,7 @@
   "show_church_roles",
   "show_upcoming_events",
   "show_ministries",
+  "show_groups",
   "show_church_verse",
   "show_church_image",
   "column_break_sections",
@@ -204,6 +205,12 @@
   },
   {
    "default": "1",
+   "fieldname": "show_groups",
+   "fieldtype": "Check",
+   "label": "Groups"
+  },
+  {
+   "default": "1",
    "fieldname": "show_church_verse",
    "fieldtype": "Check",
    "label": "Church Verse"
@@ -254,7 +261,7 @@
  "index_web_pages_for_search": 1,
  "links": [],
  "make_attachments_public": 1,
- "modified": "2026-11-17 00:23:04.101173",
+ "modified": "2026-12-10 17:51:59.451663",
  "modified_by": "Administrator",
  "module": "Cit Communications",
  "name": "Cit Bulletin",

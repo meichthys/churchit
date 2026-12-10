@@ -64,6 +64,7 @@
 {%- set church_roles = doc.church_roles if doc.show_church_roles else [] -%}
 {%- set upcoming = doc.upcoming_events if doc.show_upcoming_events else [] -%}
 {%- set ministries = doc.ministries if doc.show_ministries else [] -%}
+{%- set groups = doc.groups if doc.show_groups else None -%}
 {%- set missionary = doc.featured_missionary if doc.show_missionary else None -%}
 {%- set prayer_requests = doc.prayer_requests if doc.show_prayer_requests else [] -%}
 {%- set birthdays = doc.birthdays if doc.show_birthdays else [] -%}
@@ -93,6 +94,18 @@
       {%- for role in church_roles %}
       <div class="role"><span class="entry-title">{{ role.role | e }}:</span> {{ role.people | join(", ") | e }}</div>
       {%- endfor %}
+      {%- endif %}
+
+      {%- if groups and groups.rows %}
+      {{ section(_("Groups")) }}
+      <table class="rows">
+        {%- for group in groups.rows %}
+        <tr><td>{{ group.name | e }}{% if group.when %} <span class="entry-detail">{{ group.when | e }}</span>{% endif %}</td></tr>
+        {%- endfor %}
+        {%- if groups.more %}
+        <tr><td class="entry-detail">{{ _("and {0} more").format(groups.more) }}</td></tr>
+        {%- endif %}
+      </table>
       {%- endif %}
 
       {%- if church_verse or doc.show_contact_information %}

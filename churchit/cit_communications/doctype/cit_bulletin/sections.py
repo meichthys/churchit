@@ -15,8 +15,13 @@ from churchit.cit_foundations.doctype.cit_church.cit_church import (
 )
 from churchit.cit_ministries.doctype.cit_event.cit_event import TIME_FORMAT, get_schedule_rows
 from churchit.cit_people import celebrations
+from churchit.cit_people.group_meetings import describe_schedule_time
 from churchit.scripture import get_printable_passage
 from churchit.utils import link_title
+
+# The most groups the back cover lists by name. The rest are counted on one line, so the list
+# stays above the contact details at the foot of the back cover.
+MOST_GROUPS = 8
 
 
 class BulletinSections:
@@ -98,6 +103,27 @@ class BulletinSections:
 			filters=church_filters(self.church, status="Active"),
 			fields=["ministry_name", "mission_statement"],
 			order_by="ministry_name asc",
+		)
+
+	@property
+	def groups(self):
+		"""The groups a visitor may join, as (name, when, more) for the back cover.
+
+		The same groups as the website's Find a Group page: active, Public and Show in Portal. A
+		bulletin goes to visitors, so it prints when each one meets and never where, since a group
+		can meet in a home. *more* counts the groups past MOST_GROUPS.
+		"""
+		groups = frappe.get_all(
+			"Cit Group",
+			filters=church_filters(self.church, public=1, show_in_portal=1, status="Active"),
+			fields=["name", "group_name"],
+			order_by="group_name asc",
+		)
+		shown = groups[:MOST_GROUPS]
+		meeting_times = get_meeting_times(self.church, [group.name for group in shown], self.event_date)
+		return frappe._dict(
+			rows=[frappe._dict(name=group.group_name, when=meeting_times.get(group.name)) for group in shown],
+			more=len(groups) - len(shown),
 		)
 
 	@property
@@ -193,3 +219,36 @@ def position_holders(position_type, on_date, church=None):
 	if church:
 		query = query.where(Person.church == church)
 	return query.run(pluck=True)
+
+
+def get_meeting_times(church, groups, on_date):
+	"""When each of *groups* meets, such as "Weekly on Tuesday at 7:00 PM", from its first schedule
+	that still runs on *on_date*."""
+	if not groups:
+		return {}
+	schedules = frappe.get_all(
+		"Cit Event",
+		filters=church_filters(church, auto_repeat=1, group=("in", groups)),
+		fields=[
+			"group",
+			"start_date",
+			"start_time",
+			"all_day",
+			"repeat_until",
+			"repeat_frequency",
+			"repeat_interval",
+			"repeat_day_of_week",
+			"repeat_monthly_by",
+			"repeat_week_of_month",
+			"repeat_month_day",
+		],
+		order_by="creation asc",
+	)
+	times = {}
+	for schedule in schedules:
+		if schedule.group in times or (
+			schedule.repeat_until and getdate(schedule.repeat_until) < getdate(on_date)
+		):
+			continue
+		times[schedule.group] = describe_schedule_time(schedule)
+	return times

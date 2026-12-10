@@ -23,6 +23,7 @@ SECTION_FIELDS = (
 	"show_church_roles",
 	"show_upcoming_events",
 	"show_ministries",
+	"show_groups",
 	"show_church_verse",
 	"show_church_image",
 	"show_missionary",

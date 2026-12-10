@@ -46,6 +46,8 @@ If you change the Event of a bulletin later, Churchit picks the Missionary of th
 
 - **Ministries**: the active ministries and their mission statements.
 
+- **Groups**: on the back cover, the active [Groups](../people/group.md) that a visitor may join (the same groups as the website's **Find a Group** page: ticked **Public** and **Show in Portal**), with when each one meets. It never prints where a group meets, because a group can meet in a home. It names up to 8 groups and counts the rest.
+
 - **Birthdays** and **Anniversaries**: from the event date, for the number of days in Bulletin Settings, for active members or everyone. Only names and days print, no ages or years. People with **Hide from Directory and Bulletin** ticked, and people who have died, are left out, and so is a couple's anniversary when either spouse is.
 
 - **Prayer Requests**: the title of each request and the name of the person it is for, never the request text.
