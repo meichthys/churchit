@@ -2,6 +2,8 @@
 # and is licensed under MIT No Attribution (MIT-0).
 
 import json
+import os
+import re
 
 import frappe
 from frappe.client import insert, set_value
@@ -61,6 +63,43 @@ class TestPrayerRequest(FrappeTestCase):
 		field = web_form.get("web_form_fields", {"fieldname": "visibility"})[0]
 		self.assertEqual(frappe.get_meta("Cit Prayer Request").get_field("visibility").default, "Private")
 		self.assertEqual(field.default or "Private", "Private")
+
+	def test_a_salvation_or_unspoken_request_needs_no_words(self):
+		frappe.set_user("Guest")
+		for request_type in ("Salvation", "Unspoken"):
+			with self.subTest(request_type=request_type):
+				guest = accept(
+					"prayer-request-anonymous",
+					json.dumps(
+						{
+							"title": f"_Test {request_type} Request",
+							"type": ensure("Cit Prayer Request Type", {"type": request_type}),
+							"visibility": "Private",
+						}
+					),
+				)
+				self.assertFalse(guest.request)
+
+	def test_every_form_asks_for_the_words_by_the_same_rule(self):
+		rule = frappe.get_meta("Cit Prayer Request").get_field("request").mandatory_depends_on
+		web_form = frappe.get_doc("Web Form", "prayer-request-anonymous")
+		field = web_form.get("web_form_fields", {"fieldname": "request"})[0]
+		self.assertEqual((field.reqd, field.mandatory_depends_on), (0, rule))
+
+		# The member app's prayer request sheet keeps its own copy of the types.
+		# frappe.get_app_path lowercases its parts, so the file name is joined on.
+		sheet = os.path.join(
+			frappe.get_app_path("churchit"),
+			"..",
+			"frontend",
+			"src",
+			"pages",
+			"care",
+			"PrayerRequestSheet.vue",
+		)
+		with open(sheet) as vue:
+			app_types = re.search(r"!\[([^\]]*)\]\.includes\(form\.type\)", vue.read()).group(1)
+		self.assertEqual(sorted(re.findall(r'"(\w+)"', app_types)), sorted(re.findall(r'"(\w+)"', rule)))
 
 	def test_a_guest_request_waits_for_approval(self):
 		ensure("Cit Prayer Request Status", {"status": "Answered"})
