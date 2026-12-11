@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 10:47+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: ko\n"
@@ -529,8 +529,8 @@ msgstr "- <b>연락처</b>: <b>이메일</b>, <b>전화번호</b>, <b>주소</b>
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>샘플 데이터 생성</b>는 가상의 교인, 가족, 기금 등의 기록을 교회에 추가하고, 이메일 주소를 비밀번호로 쓰는 데모 로그인도 추가합니다."
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -2684,8 +2684,8 @@ msgstr "- 남길 기록에 포털 로그인이 없으면 포털 로그인이 그
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- 대표 연락인과 그 배우자는 교인의 배우자 필드에 따라 남편과 아내로 표시됩니다. 관계가 없는 구성원의 배우자는 그 구성원을 기준으로 관계를 얻습니다. 예를 들어 아들의 아내는 며느리가 됩니다."
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
@@ -2958,8 +2958,8 @@ msgstr "- 주소를 추가하거나 바꾸면 Churchit은 이름은 절대 보�
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- 대표 연락인을 바꾸면 가족 이름이 바뀌고, 각 관계가 새 대표 연락인과의 관계로 바뀝니다. Churchit이 알아낼 수 없는 관계는 지워지며, 직접 설정해야 할 구성원의 이름이 메시지로 나옵니다."
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -6867,8 +6867,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">AI가 절대 하�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">모든 데이터 삭제</span><br>모든 데이터 삭제는 직접 추가한 기록도 삭제합니다. 교회가 사이트를 사용하기 시작하기 전에 샘플 데이터를 제거하십시오. 인터넷에서 접속할 수 있는 사이트에서는 샘플 데이터를 사용하지 마십시오. 각 데모 로그인의 비밀번호가 그 이메일 주소이기 때문입니다."
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -7844,7 +7844,7 @@ msgid "A clear photo of one card, taken from above. It stays a private file."
 msgstr "카드 한 장을 위에서 찍은 선명한 사진입니다. 비공개 파일로 유지됩니다."
 
 #. Description of the 'Background Check' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:814
+#: churchit/cit_people/doctype/cit_person/cit_person.json:821
 msgid "A cleared check past its expiry date shows as Expired."
 msgstr "통과한 신원 조회가 만료일이 지나면 만료됨으로 표시됩니다."
 
@@ -8120,7 +8120,7 @@ msgid "A local model can take several minutes."
 msgstr "로컬 모델은 몇 분 걸릴 수 있습니다."
 
 #. Description of the 'Previous Last Name' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:478
+#: churchit/cit_people/doctype/cit_person/cit_person.json:485
 msgid "A maiden name or other earlier last name. A search for the person finds it."
 msgstr "결혼 전 성이나 그 밖의 이전 성입니다. 교인을 검색할 때 이 성으로도 찾을 수 있습니다."
 
@@ -8716,7 +8716,7 @@ msgid "A text goes to each person's primary phone number, and only to people who
 msgstr "문자는 각 교인의 대표 전화번호로, 문자 수신에 동의한 교인에게만 갑니다(동의 참조). 대표 번호에 <b>문자 수신</b>이 체크되어 있지 않으면(예: 유선 전화) 그 교인은 문자를 받지 못합니다. 대신 문자를 받는 첫 번째 번호로 보내려면 교회의 설정 탭에서 <b>기본 번호로 문자를 받을 수 없으면 다른 번호로 문자 발송</b>에 체크하십시오. 문자를 보내려면 사용자가 시스템 관리자이거나 SMS 설정의 <b>허용된 역할</b>에 있는 역할을 가지고 있어야 합니다."
 
 #. Description of the 'Prefix' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:449
+#: churchit/cit_people/doctype/cit_person/cit_person.json:456
 msgid "A title such as Mr., Mrs., Dr. or Rev."
 msgstr "Mr., Mrs., Dr., Rev. 같은 호칭입니다."
 
@@ -8835,7 +8835,7 @@ msgstr "AI 설정은 이 앱들을 제어하지 않습니다. 사용 중인 각 
 #. Label of the ai_status (HTML) field in DocType 'Cit Church'
 #. Label of the ai_status (HTML) field in DocType 'Cit Person'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:211
-#: churchit/cit_people/doctype/cit_person/cit_person.json:381
+#: churchit/cit_people/doctype/cit_person/cit_person.json:388
 msgid "AI Status"
 msgstr "AI 상태"
 
@@ -8875,7 +8875,7 @@ msgstr "AI는 누구나 열 수 있는 게시된 페이지에 대해서만 대�
 msgid "AI explains only churchit's script reports."
 msgstr "AI는 churchit의 스크립트 보고서만 설명합니다."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "AI 기능"
 
@@ -9110,7 +9110,7 @@ msgstr "실행 항목"
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:100
 #: churchit/cit_people/doctype/cit_group/cit_group.js:26
 #: churchit/cit_people/doctype/cit_group/cit_group.js:41
-#: churchit/cit_people/doctype/cit_person/cit_person.js:133
+#: churchit/cit_people/doctype/cit_person/cit_person.js:134
 #: churchit/cit_people/page/rolodex/rolodex.js:1117
 #: churchit/cit_people/page/rolodex/rolodex.js:1119
 #: churchit/cit_study/doctype/cit_sermon/cit_sermon.js:232
@@ -9118,7 +9118,7 @@ msgstr "실행 항목"
 msgid "Actions"
 msgstr "작업"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:193
+#: churchit/cit_people/doctype/cit_person/cit_person.js:194
 #, python-brace-format
 msgid "Actions > Limit Login to {0} changes that."
 msgstr "작업 > {0}(으)로 로그인 제한에서 바꿀 수 있습니다."
@@ -9255,7 +9255,7 @@ msgstr "가족 추가"
 msgid "Add Person"
 msgstr "교인 추가"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:341
+#: churchit/cit_people/doctype/cit_person/cit_person.js:342
 msgid "Add Person Note"
 msgstr "교인 메모 추가"
 
@@ -9440,7 +9440,7 @@ msgstr "먼저 교회가 사용할 수 있는 기금이 지정된 지출 항목�
 msgid "Add an email address"
 msgstr "이메일 주소 추가"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:750
+#: churchit/cit_people/doctype/cit_person/cit_person.py:790
 msgid "Add an email address on the Details tab before inviting this person to the portal."
 msgstr "이 교인을 포털에 초대하기 전에 세부 정보 탭에 이메일 주소를 추가하십시오."
 
@@ -9663,7 +9663,7 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:214
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:136
 #: churchit/cit_people/doctype/cit_family/cit_family.json:53
-#: churchit/cit_people/doctype/cit_person/cit_person.json:191
+#: churchit/cit_people/doctype/cit_person/cit_person.json:192
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:42
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:158
 #: churchit/cit_people/sidebar/people/people.json:939
@@ -9701,7 +9701,7 @@ msgstr "지교회를 추가합니다. 그러면 각 사용자는 자기 교회�
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:39
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:84
-#: churchit/cit_people/doctype/cit_person/cit_person.json:644
+#: churchit/cit_people/doctype/cit_person/cit_person.json:651
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:61
 msgid "Adult"
 msgstr "성인"
@@ -9774,7 +9774,7 @@ msgid "After this date the request leaves the prayer lists. Leave blank to keep 
 msgstr "이 날짜가 지나면 요청이 기도 목록에서 빠집니다. 계속 두려면 비워 두십시오."
 
 #. Label of the age (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:162
+#: churchit/cit_people/doctype/cit_person/cit_person.json:163
 msgid "Age"
 msgstr "나이"
 
@@ -9893,14 +9893,10 @@ msgstr "모든 기도 요청"
 msgid "All sermons"
 msgstr "모든 설교"
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "모든 내역서"
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
-#: churchit/cit_people/doctype/cit_person/cit_person.json:214
+#: churchit/cit_people/doctype/cit_person/cit_person.json:215
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:122
 #: frontend/src/pages/household/PersonalDetailsPage.vue:100
 msgid "Allergies"
@@ -10057,8 +10053,7 @@ msgstr "수정 원본"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -10318,7 +10313,7 @@ msgstr "이번 주 결혼기념일"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:240
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:152
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:141
-#: churchit/cit_people/doctype/cit_person/cit_person.json:302
+#: churchit/cit_people/doctype/cit_person/cit_person.json:309
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:107
 #: churchit/cit_people/page/rolodex/rolodex.js:454
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:28
@@ -10621,7 +10616,7 @@ msgstr "다른 사람에게 요청"
 msgid "Ask a System Manager"
 msgstr "시스템 관리자에게 문의"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:97
+#: churchit/cit_people/doctype/cit_person/cit_person.py:98
 msgid "Ask a System Manager to set up outgoing email."
 msgstr "시스템 관리자에게 발신 이메일 설정을 요청하십시오."
 
@@ -10690,7 +10685,7 @@ msgstr "각 직책의 명단에 있는 사람들에게 빈자리를 채워 달�
 msgid "Ask someone else"
 msgstr "다른 사람에게 요청"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:212
+#: churchit/cit_people/doctype/cit_person/cit_person.js:213
 #, python-brace-format
 msgid "Ask someone who works across every church to limit it to {0}."
 msgstr "모든 교회에 걸쳐 일하는 사람에게 {0}(으)로 제한해 달라고 요청하십시오."
@@ -11227,13 +11222,13 @@ msgid "Background"
 msgstr "배경"
 
 #. Label of the background_check_status (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:817
+#: churchit/cit_people/doctype/cit_person/cit_person.json:824
 msgid "Background Check"
 msgstr "신원 조회"
 
 #. Label of the background_check_expires_on (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:825
+#: churchit/cit_people/doctype/cit_person/cit_person.json:832
 msgid "Background Check Expires"
 msgstr "신원 조회 만료일"
 
@@ -11242,12 +11237,12 @@ msgstr "신원 조회 만료일"
 msgid "Background Check Types"
 msgstr "신원 조회 유형"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:253
+#: churchit/cit_people/doctype/cit_person/cit_person.js:254
 #, python-brace-format
 msgid "Background Check: {0} ({1})"
 msgstr "신원 조회: {0} ({1})"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:269
+#: churchit/cit_people/doctype/cit_person/cit_person.js:270
 #, python-brace-format
 msgid "Background Check: {0} ({1}) until {2}"
 msgstr "신원 조회: {0} ({1}), {2}까지"
@@ -11475,24 +11470,24 @@ msgstr "성경 번역본, 설교 시리즈, 설교, 설교 노트."
 #: churchit/cit_ministries/page/check_in/check_in.js:1156
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:44
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:136
-#: churchit/cit_people/doctype/cit_person/cit_person.json:595
+#: churchit/cit_people/doctype/cit_person/cit_person.json:602
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:34
 msgid "Birth Date"
 msgstr "생년월일"
 
 #. Label of the birth_day (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:619
+#: churchit/cit_people/doctype/cit_person/cit_person.json:626
 msgid "Birth Day"
 msgstr "출생 일"
 
 #. Label of the birth_month (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:612
+#: churchit/cit_people/doctype/cit_person/cit_person.json:619
 msgid "Birth Month"
 msgstr "출생 월"
 
 #. Description of the 'Life Events' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:254
+#: churchit/cit_people/doctype/cit_person/cit_person.json:255
 msgid "Birth, baptism, marriage, death, salvation, etc."
 msgstr "출생, 세례, 결혼, 사망, 구원 등."
 
@@ -11512,7 +11507,7 @@ msgstr "생년월일"
 #: churchit/cit_people/contact_cards.py:255
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:224
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:142
-#: churchit/cit_people/doctype/cit_person/cit_person.json:605
+#: churchit/cit_people/doctype/cit_person/cit_person.json:612
 #: churchit/cit_people/page/rolodex/rolodex.js:453
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:23
 #: churchit/cit_people/report/people/people.py:45
@@ -11904,7 +11899,7 @@ msgid "CCLI Song # {0}, CCLI License # {1}"
 msgstr "CCLI 곡 번호 {0}, CCLI 라이선스 번호 {1}"
 
 #. Description of the 'Age' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:159
+#: churchit/cit_people/doctype/cit_person/cit_person.json:160
 msgid "Calculated from the Birth event in Life Events, up to the Death event when there is one."
 msgstr "생애 기록의 출생 기록부터 계산하며, 사망 기록이 있으면 그날까지 계산합니다."
 
@@ -11968,7 +11963,7 @@ msgstr "봉사할 수 있습니까?"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12113,7 +12108,7 @@ msgstr "이미 돌아온 카드가 있으므로 카드에 표시할 내용을 �
 
 #. Group in Cit Person's connections
 #. Label of a Sidebar Item
-#: churchit/cit_people/doctype/cit_person/cit_person.json:958
+#: churchit/cit_people/doctype/cit_person/cit_person.json:965
 #: churchit/cit_people/sidebar/people/people.json:130
 #: frontend/src/pages/care/AlmsRequestsPage.vue:3
 #: frontend/src/pages/care/CareRequestsPage.vue:2
@@ -12138,7 +12133,7 @@ msgid "Care Board"
 msgstr "돌봄 보드"
 
 #. Label of the care_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:791
+#: churchit/cit_people/doctype/cit_person/cit_person.json:798
 msgid "Care Figures"
 msgstr "돌봄 현황"
 
@@ -12511,7 +12506,7 @@ msgstr "정보를 확인하고 바뀐 내용을 수정하십시오. 이 링크�
 #. Title of an Onboarding Step
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_ministries/onboarding_step/check_in_settings/check_in_settings.json:20
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Check-In"
 msgstr "체크인"
 
@@ -12657,7 +12652,7 @@ msgstr "신원 조회 필요"
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:39
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:84
-#: churchit/cit_people/doctype/cit_person/cit_person.json:644
+#: churchit/cit_people/doctype/cit_person/cit_person.json:651
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:28
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:119
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:61
@@ -12788,12 +12783,12 @@ msgid "Choose a person"
 msgstr "교인 선택"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "5 MB 미만의 사진을 선택하십시오."
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "사진을 선택하십시오."
 
@@ -13064,7 +13059,7 @@ msgstr "선택한 교인"
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:56
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:47
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:31
-#: churchit/cit_people/doctype/cit_person/cit_person.json:153
+#: churchit/cit_people/doctype/cit_person/cit_person.json:154
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:46
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:39
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:39
@@ -13127,7 +13122,7 @@ msgstr "교회 캘린더"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:228
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:79
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:79
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1115
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1122
 #: churchit/cit_people/doctype/cit_skill/cit_skill.json:89
 msgid "Church Check-In"
 msgstr "교회 체크인"
@@ -13183,7 +13178,7 @@ msgstr "교회 기능은 모든 교회에 적용됩니다. 모든 교회에 걸�
 #. Label of the church_fields_tab (Tab Break) field in DocType 'Cit Family'
 #. Label of the church_fields_tab (Tab Break) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:93
-#: churchit/cit_people/doctype/cit_person/cit_person.json:832
+#: churchit/cit_people/doctype/cit_person/cit_person.json:839
 msgid "Church Fields"
 msgstr "교회 필드"
 
@@ -13206,7 +13201,7 @@ msgstr "교회 필드"
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:185
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:329
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:278
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1154
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1161
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:175
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:143
 msgid "Church Finance"
@@ -13363,7 +13358,7 @@ msgstr "교회 생활"
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:87
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:256
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:212
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1081
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1088
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:138
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:67
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:45
@@ -13494,7 +13489,7 @@ msgstr "교회 사무실 사용자는 교회 이메일과 주보를 작성합니
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:175
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:116
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:101
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1169
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1176
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:158
 #: churchit/cit_people/doctype/cit_visitation_log/cit_visitation_log.json:161
 #: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:137
@@ -13542,7 +13537,7 @@ msgstr "교회 목양, 교회 관리자, 시스템 관리자 사용자는 요청
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:152
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:111
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:95
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1106
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1113
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:148
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:134
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.json:154
@@ -13633,7 +13628,7 @@ msgstr "교회 직책"
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:106
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:107
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:218
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1097
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1104
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:167
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:77
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:60
@@ -13686,7 +13681,7 @@ msgstr "교회 업무"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:233
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:117
 #: churchit/cit_people/doctype/cit_life_event_type/cit_life_event_type.json:51
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1088
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1095
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:52
 #: churchit/cit_people/doctype/cit_visit_type/cit_visit_type.json:51
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:244
@@ -13730,7 +13725,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "섬기는 사람들 섹션에 이 순서대로 인쇄되는 교회 직책입니다. 현재 그 직책을 맡은 사람도 함께 인쇄됩니다."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "교회 직원은 여전히 교회 시스템에서 본인의 정보를 볼 수 있으며, AI 채팅이나 직원 개인의 AI 앱을 사용하는 직원은 각자의 권한이 허용하는 정보를 읽을 수 있습니다."
 
@@ -14017,7 +14012,7 @@ msgstr "Churchit 자체 AI 버튼과 제안은 각각 지정한 기록만 보내
 
 #. Description of the 'Keep Out of Churchit's AI Features' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:371
+#: churchit/cit_people/doctype/cit_person/cit_person.json:378
 msgid "Churchit's own AI features (Brief Me, Draft Note, Explain and suggestions on new requests) leave this person out. Members can set this themselves on their Personal Details page. Only the person, a parent of a child, or a System Manager can clear it. Staff still read the person's details in the desk, and staff who use Flow chats or their own AI app read what their rights allow."
 msgstr "Churchit 자체 AI 기능(브리핑 받기, 메모 초안, 해설, 새 요청에 대한 제안)에서 이 교인을 제외합니다. 교인은 인적 사항 페이지에서 직접 설정할 수 있습니다. 본인, 자녀의 부모 또는 시스템 관리자만 해제할 수 있습니다. 직원은 데스크에서 계속 이 교인의 정보를 읽을 수 있으며, Flow 채팅이나 자신의 AI 앱을 쓰는 직원은 자신의 권한이 허용하는 정보를 읽을 수 있습니다."
 
@@ -14667,7 +14662,7 @@ msgid "Cit People Settings"
 msgstr "교인 설정"
 
 #. Name of a DocType
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1056
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1063
 msgid "Cit Person"
 msgstr "교인"
 
@@ -14954,7 +14949,7 @@ msgstr "검색 및 필터 지우기"
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Cleared"
 msgstr "통과"
 
@@ -15358,7 +15353,7 @@ msgstr "연결된 앱은 토큰을 유지하고, API 키도 계속 작동합니�
 #. Title of the connection-card Web Form
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:59
 #: churchit/cit_people/doctype/cit_follow_up_trigger/cit_follow_up_trigger.json:21
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: churchit/cit_people/history.py:133
 #: churchit/cit_people/web_form/connection_card/connection_card.json:35
 #: churchit/cit_website/pages.py:49
@@ -15392,7 +15387,7 @@ msgstr "연결 상태"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:307
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:116
 #: churchit/cit_people/doctype/cit_group/cit_group.json:220
-#: churchit/cit_people/doctype/cit_person/cit_person.json:438
+#: churchit/cit_people/doctype/cit_person/cit_person.json:445
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:56
 msgid "Connections"
 msgstr "연결"
@@ -15406,7 +15401,7 @@ msgstr "연결"
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:113
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:114
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:292
-#: churchit/cit_people/doctype/cit_person/cit_person.json:174
+#: churchit/cit_people/doctype/cit_person/cit_person.json:175
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:76
 #: churchit/cit_website/pages.py:36 churchit/www/contact.html:59
 msgid "Contact"
@@ -15462,7 +15457,7 @@ msgid "Contact Verifications"
 msgstr "연락처 확인"
 
 #. Label of the contact_verified_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:518
+#: churchit/cit_people/doctype/cit_person/cit_person.json:525
 msgid "Contact Verified On"
 msgstr "연락처 확인일"
 
@@ -15529,7 +15524,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "헌금 증명서"
 
@@ -15542,7 +15536,6 @@ msgstr "헌금 내역"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "헌금자"
 
@@ -15979,7 +15972,6 @@ msgstr "데이터 가져오기"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "날짜"
 
@@ -16108,13 +16100,13 @@ msgid "Debit"
 msgstr "차변"
 
 #. Label of the is_deceased (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:670
+#: churchit/cit_people/doctype/cit_person/cit_person.json:677
 #: churchit/cit_people/search.py:108 churchit/cit_people/search.py:112
 msgid "Deceased"
 msgstr "별세"
 
 #. Label of the deceased_date (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:677
+#: churchit/cit_people/doctype/cit_person/cit_person.json:684
 msgid "Deceased Date"
 msgstr "별세일"
 
@@ -16430,7 +16422,7 @@ msgstr "설명:"
 #. Option for the 'How' (Select) field in DocType 'Cit Communication Consent'
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:106
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: frontend/src/navigation.ts:103
 msgid "Desk"
 msgstr "데스크"
@@ -16469,7 +16461,7 @@ msgstr "세부 내용"
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:114
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:106
 #: churchit/cit_people/doctype/cit_group/cit_group.json:206
-#: churchit/cit_people/doctype/cit_person/cit_person.json:837
+#: churchit/cit_people/doctype/cit_person/cit_person.json:844
 #: churchit/cit_prayers/report/active_prayer_list/active_prayer_list.py:30
 #: churchit/cit_prayers/report/prayer_requests_recently_answered/prayer_requests_recently_answered.py:34
 #: churchit/cit_prayers/report/prayer_requests_recently_created/prayer_requests_recently_created.py:38
@@ -16483,7 +16475,7 @@ msgstr "세부 정보"
 msgid "Details Saved"
 msgstr "정보 저장됨"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:330
+#: churchit/cit_people/doctype/cit_person/cit_person.js:331
 #, python-brace-format
 msgid "Details link sent to {0}"
 msgstr "{0}에게 정보 확인 링크를 보냈습니다"
@@ -16531,7 +16523,7 @@ msgid "Directory"
 msgstr "요람"
 
 #. Label of the directory_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:906
+#: churchit/cit_people/doctype/cit_person/cit_person.json:913
 msgid "Directory and Portal"
 msgstr "요람 및 포털"
 
@@ -16573,7 +16565,7 @@ msgid "Display Label"
 msgstr "표시 이름"
 
 #. Label of the display_name (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:488
+#: churchit/cit_people/doctype/cit_person/cit_person.json:495
 msgid "Display Name"
 msgstr "표시 이름"
 
@@ -17097,7 +17089,7 @@ msgstr "Em"
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:10
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:163
 #: churchit/cit_people/doctype/cit_family/cit_family_list.js:15
-#: churchit/cit_people/doctype/cit_person/cit_person.json:861
+#: churchit/cit_people/doctype/cit_person/cit_person.json:868
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:77
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:146
 #: churchit/cit_people/page/rolodex/rolodex.js:947
@@ -17125,7 +17117,7 @@ msgstr "Em"
 msgid "Email"
 msgstr "이메일"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:94
+#: churchit/cit_people/doctype/cit_person/cit_person.py:95
 msgid "Email Account"
 msgstr "이메일 계정"
 
@@ -17179,8 +17171,8 @@ msgstr "이메일 링크"
 msgid "Email Me Church News and Events"
 msgstr "교회 뉴스와 행사를 이메일로 받기"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:305
-#: churchit/cit_people/doctype/cit_person/cit_person.py:744
+#: churchit/cit_people/doctype/cit_person/cit_person.js:306
+#: churchit/cit_people/doctype/cit_person/cit_person.py:784
 msgid "Email Not Configured"
 msgstr "이메일이 구성되지 않음"
 
@@ -17284,7 +17276,7 @@ msgstr "이메일 발송 시각"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:162
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:124
 #: churchit/cit_people/doctype/cit_family/cit_family.json:65
-#: churchit/cit_people/doctype/cit_person/cit_person.json:179
+#: churchit/cit_people/doctype/cit_person/cit_person.json:180
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:40
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:151
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:149
@@ -17314,13 +17306,13 @@ msgstr "비상 연락처"
 
 #. Label of the emergency_contact_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_ministries/page/check_in/check_in.js:1187
-#: churchit/cit_people/doctype/cit_person/cit_person.json:578
+#: churchit/cit_people/doctype/cit_person/cit_person.json:585
 msgid "Emergency Contact Name"
 msgstr "비상 연락처 이름"
 
 #. Label of the emergency_contact_phone (Data) field in DocType 'Cit Person'
 #: churchit/cit_ministries/page/check_in/check_in.js:1193
-#: churchit/cit_people/doctype/cit_person/cit_person.json:586
+#: churchit/cit_people/doctype/cit_person/cit_person.json:593
 msgid "Emergency Contact Phone"
 msgstr "비상 연락처 전화번호"
 
@@ -17458,11 +17450,11 @@ msgstr "입력 합계"
 #. Label of the envelope_number (Data) field in DocType 'Cit People Import'
 #. Label of the envelope_number (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:166
-#: churchit/cit_people/doctype/cit_person/cit_person.json:561
+#: churchit/cit_people/doctype/cit_person/cit_person.json:568
 msgid "Envelope Number"
 msgstr "헌금 봉투 번호"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:562
+#: churchit/cit_people/doctype/cit_person/cit_person.py:602
 #, python-brace-format
 msgid "Envelope number {0} already belongs to {1}."
 msgstr "헌금 봉투 번호 {0}은(는) 이미 {1}의 번호입니다."
@@ -17649,7 +17641,7 @@ msgstr "행사 보고서"
 
 #. Description of the 'Times Attended (90 Days)' (Int) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:700
+#: churchit/cit_people/doctype/cit_person/cit_person.json:707
 msgid "Events attended as Confirmed, Assumed or Checked-In."
 msgstr "확인됨, 추정, 체크인 완료로 출석한 행사입니다."
 
@@ -17834,7 +17826,7 @@ msgstr "지식 베이스가 있는 에이전트와 채팅하는 모든 사람은
 msgid "Everyone who uses an agent can read what its knowledge copied."
 msgstr "에이전트를 사용하는 모든 사람이 그 지식이 복사한 내용을 읽을 수 있습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:472
+#: churchit/cit_people/doctype/cit_person/cit_person.js:473
 #, python-brace-format
 msgid "Everything that names {0} moves to this person, and {0} is deleted. This person keeps their own details, except the ones you choose below, and gets the ones they do not have from {0}. You cannot undo a merge."
 msgstr "{0}을(를) 가리키는 모든 기록이 이 교인으로 옮겨지고, {0}은(는) 삭제됩니다. 이 교인은 아래에서 선택한 항목을 제외하고 자신의 정보를 유지하며, 자신에게 없는 정보는 {0}에게서 가져옵니다. 병합은 되돌릴 수 없습니다."
@@ -17965,7 +17957,7 @@ msgstr "지출은 기금에서 빠져나가며, 사역, 거래처 또는 선교�
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Expired"
 msgstr "만료됨"
 
@@ -18094,7 +18086,7 @@ msgstr "가족"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.js:34
 #: churchit/cit_people/doctype/cit_authorized_pickup/cit_authorized_pickup.json:22
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:40
-#: churchit/cit_people/doctype/cit_person/cit_person.json:200
+#: churchit/cit_people/doctype/cit_person/cit_person.json:201
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:36
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:21
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:48
@@ -18177,7 +18169,7 @@ msgstr "수수료율"
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:113
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:60
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:100
@@ -18378,7 +18370,7 @@ msgid "First"
 msgstr "첫째 주"
 
 #. Label of the first_attended_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:689
+#: churchit/cit_people/doctype/cit_person/cit_person.json:696
 msgid "First Attended"
 msgstr "첫 출석일"
 
@@ -18393,7 +18385,7 @@ msgstr "첫 행사"
 
 #. Label of the first_gift_on (Date) field in DocType 'Cit Person'
 #: churchit/cit_finances/report/first_time_givers/first_time_givers.py:28
-#: churchit/cit_people/doctype/cit_person/cit_person.json:763
+#: churchit/cit_people/doctype/cit_person/cit_person.json:770
 msgid "First Gift"
 msgstr "첫 헌금일"
 
@@ -18419,7 +18411,7 @@ msgstr "첫 헌금 금액"
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:21
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:8
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:95
-#: churchit/cit_people/doctype/cit_person/cit_person.json:128
+#: churchit/cit_people/doctype/cit_person/cit_person.json:129
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:74
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:72
 #: churchit/cit_people/web_form/connection_card/connection_card.json:46
@@ -18591,7 +18583,7 @@ msgstr "후속 조치 필요"
 #. Connection Card'
 #. Group in Cit Person's connections
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:150
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1033
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1040
 msgid "Follow-up"
 msgstr "후속 관리"
 
@@ -18715,7 +18707,7 @@ msgstr "대상: {0}"
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #. Title of the form Web Form
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: churchit/cit_setup/web_form/form/form.json:33
 msgid "Form"
 msgstr "양식"
@@ -18937,7 +18929,7 @@ msgid "From Fund"
 msgstr "보내는 기금"
 
 #. Description of the 'Last Served' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:711
+#: churchit/cit_people/doctype/cit_person/cit_person.json:718
 msgid "From accepted ministry team assignments."
 msgstr "수락한 사역팀 배정에서 가져옵니다."
 
@@ -18947,13 +18939,13 @@ msgid "From the church"
 msgstr "교회에서 전하는 소식"
 
 #. Description of the 'Life Stage' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:639
+#: churchit/cit_people/doctype/cit_person/cit_person.json:646
 msgid "From the household role in the Family, or else from the age."
 msgstr "가족의 가정 내 역할에서 정하며, 역할이 없으면 나이로 정합니다."
 
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:725
+#: churchit/cit_people/doctype/cit_person/cit_person.json:732
 msgid "From the ministry team positions that list this person."
 msgstr "이 교인이 있는 사역팀 직책에서 가져옵니다."
 
@@ -18969,7 +18961,7 @@ msgstr "정원 마감"
 #. Label of the full_name (Data) field in DocType 'Cit Connection Card'
 #. Label of the full_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:52
-#: churchit/cit_people/doctype/cit_person/cit_person.json:142
+#: churchit/cit_people/doctype/cit_person/cit_person.json:143
 msgid "Full Name"
 msgstr "전체 이름"
 
@@ -19003,7 +18995,6 @@ msgstr "전체 이름"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "기금"
 
@@ -19129,7 +19120,7 @@ msgid "GL Journal"
 msgstr "GL 분개장"
 
 #. Description of the 'Lapsed Giver' (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:780
+#: churchit/cit_people/doctype/cit_person/cit_person.json:787
 msgid "Gave in the last 12 months, but not in the last 90 days."
 msgstr "최근 12개월 안에 헌금했지만 최근 90일 동안은 헌금하지 않았습니다."
 
@@ -19142,7 +19133,7 @@ msgstr "최근 12개월 안에 헌금했지만 최근 90일 동안은 헌금하�
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:73
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:129
-#: churchit/cit_people/doctype/cit_person/cit_person.json:402
+#: churchit/cit_people/doctype/cit_person/cit_person.json:409
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:112
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:59
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:35
@@ -19211,7 +19202,7 @@ msgstr "헌금 {0}은(는) 이미 가져왔습니다."
 
 #. Description of the 'Giving Figures' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:755
+#: churchit/cit_people/doctype/cit_person/cit_person.json:762
 msgid "Gifts on submitted collections at this person's church, paid online gifts included. Only finance users see this section."
 msgstr "이 교인이 속한 교회의 제출된 헌금 집계에 있는 헌금이며, 결제가 완료된 온라인 헌금도 포함합니다. 재정 사용자만 이 섹션을 볼 수 있습니다."
 
@@ -19309,7 +19300,6 @@ msgstr "동의함"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "헌금자"
 
@@ -19350,16 +19340,17 @@ msgstr "교회에 행사, 설교, 헌금 페이지가 있는 웹사이트를 만
 #: churchit/cit_finances/onboarding_step/giving_settings/giving_settings.json:20
 #: churchit/cit_finances/sidebar/finances/finances.json:146
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:711
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1003
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1010
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "헌금"
 
 #. Label of the giving_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:758
+#: churchit/cit_people/doctype/cit_person/cit_person.json:765
 msgid "Giving Figures"
 msgstr "헌금 현황"
 
@@ -19377,10 +19368,11 @@ msgstr "헌금 설정은 공개 /give 웹 페이지를 구동하며 게이트웨
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "헌금 내역서"
 
@@ -19478,7 +19470,7 @@ msgid "Grace Baptist Church"
 msgstr "은혜침례교회"
 
 #. Label of the grade (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:661
+#: churchit/cit_people/doctype/cit_person/cit_person.json:668
 msgid "Grade"
 msgstr "학년"
 
@@ -19561,7 +19553,7 @@ msgid "Grades move up on the first day of this month."
 msgstr "선택한 달의 1일에 학년이 올라갑니다."
 
 #. Label of the graduation_year (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:652
+#: churchit/cit_people/doctype/cit_person/cit_person.json:659
 msgid "Graduation Year"
 msgstr "졸업 연도"
 
@@ -19618,7 +19610,7 @@ msgid "Group Attendance"
 msgstr "그룹 출석"
 
 #. Label of the group_count (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:744
+#: churchit/cit_people/doctype/cit_person/cit_person.json:751
 msgid "Group Count"
 msgstr "그룹 수"
 
@@ -19707,7 +19699,7 @@ msgstr "그룹 {0}은(는) 다른 교회 소속입니다."
 #: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:76
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:79
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/cit_people/doctype/cit_person/cit_person.json:750
+#: churchit/cit_people/doctype/cit_person/cit_person.json:757
 #: churchit/cit_people/onboarding_step/group/group.json:20
 #: churchit/cit_people/page/rolodex/rolodex.js:448
 #: churchit/cit_people/report/church_directory_report/church_directory.html:654
@@ -19807,7 +19799,7 @@ msgid "Heading"
 msgstr "열 제목"
 
 #. Label of the health_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:872
+#: churchit/cit_people/doctype/cit_person/cit_person.json:879
 msgid "Health and Emergency"
 msgstr "건강 및 비상 연락"
 
@@ -19876,13 +19868,13 @@ msgid "Hide Non Active People"
 msgstr "비활성 교인 숨기기"
 
 #. Label of the hide_from_directory (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:336
+#: churchit/cit_people/doctype/cit_person/cit_person.json:343
 msgid "Hide from Directory and Bulletin"
 msgstr "요람 및 주보에서 숨기기"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "교인 요람에서 내 정보 숨기기"
 
@@ -20041,7 +20033,10 @@ msgstr "시간"
 
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the household_html (HTML) field in DocType 'Cit Person'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:110
+#: churchit/cit_people/doctype/cit_person/cit_person.js:548
+#: churchit/cit_people/doctype/cit_person/cit_person.json:286
 msgid "Household"
 msgstr "가정"
 
@@ -20102,7 +20097,6 @@ msgstr "가정을 선택하면 한 가족 구성원 모두의 헌금을 하나�
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "가정 단위 내역서"
 
@@ -20124,7 +20118,7 @@ msgid "How Did You Hear About Us?"
 msgstr "저희 교회를 어떻게 알게 되셨습니까?"
 
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:536
+#: churchit/cit_people/doctype/cit_person/cit_person.json:543
 msgid "How They Heard"
 msgstr "교회를 알게 된 경로"
 
@@ -20218,17 +20212,17 @@ msgid "How the Check-In Station prints name tags: which printer path to use, the
 msgstr "체크인 스테이션이 이름표를 인쇄하는 방법입니다: 사용할 프린터 경로, 라벨 크기, 이름표에 인계 코드와 교인의 알레르기를 넣을지 여부를 정합니다."
 
 #. Description of the 'How They Heard' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:533
+#: churchit/cit_people/doctype/cit_person/cit_person.json:540
 msgid "How the person heard of the church, from their first Connection Card."
 msgstr "처음 작성한 환영 카드에 적힌, 교회를 알게 된 경로입니다."
 
 #. Description of the 'Membership' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:220
+#: churchit/cit_people/doctype/cit_person/cit_person.json:221
 msgid "How this person is connected to the church. A new Membership life event sets Member."
 msgstr "이 교인이 교회와 어떻게 연결되어 있는지를 나타냅니다. 교인 등록 생애 기록을 새로 추가하면 등록 교인으로 설정됩니다."
 
 #. Description of the 'Source' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:523
+#: churchit/cit_people/doctype/cit_person/cit_person.json:530
 msgid "How this person was first added: in the desk, by a Data Import, at the Check-In Station or from a Connection Card. Blank for people added before Churchit recorded it."
 msgstr "이 교인이 처음 추가된 방법입니다: 데스크, 데이터 가져오기, 체크인 스테이션 또는 환영 카드. Churchit이 이 정보를 기록하기 전에 추가된 교인은 비어 있습니다."
 
@@ -20303,7 +20297,7 @@ msgstr "처음 왔습니다"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "II"
@@ -20315,7 +20309,7 @@ msgstr "II"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "III"
@@ -20333,7 +20327,7 @@ msgstr "Zebra 프린터의 IP 주소 또는 호스트 이름입니다(프린터�
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "IV"
@@ -20456,7 +20450,7 @@ msgstr "차액"
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:106
 #: churchit/cit_ministries/doctype/cit_song/cit_song_list.js:43
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Import"
 msgstr "가져오기"
 
@@ -20489,14 +20483,14 @@ msgstr "가져오기 완료"
 #: churchit/cit_finances/doctype/cit_giving_import/cit_giving_import.json:67
 #: churchit/cit_people/doctype/cit_family/cit_family.json:77
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:48
-#: churchit/cit_people/doctype/cit_person/cit_person.json:544
+#: churchit/cit_people/doctype/cit_person/cit_person.json:551
 msgid "Imported From"
 msgstr "가져온 시스템"
 
 #. Label of the legacy_id (Data) field in DocType 'Cit Family'
 #. Label of the legacy_id (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:85
-#: churchit/cit_people/doctype/cit_person/cit_person.json:552
+#: churchit/cit_people/doctype/cit_person/cit_person.json:559
 msgid "Imported ID"
 msgstr "가져온 ID"
 
@@ -20635,7 +20629,7 @@ msgstr "비활성 등록 교인"
 #. Label of the inactive_reason (Link) field in DocType 'Cit Planning Center
 #. Import'
 #. Label of the inactive_reason (Link) field in DocType 'Cit Rock RMS Import'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:249
+#: churchit/cit_people/doctype/cit_person/cit_person.json:250
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:144
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:133
 #: churchit/cit_people/report/personal_data_due_for_removal/personal_data_due_for_removal.py:40
@@ -20649,7 +20643,7 @@ msgid "Inactive Reasons"
 msgstr "비활성 사유"
 
 #. Label of the inactive_since (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:497
+#: churchit/cit_people/doctype/cit_person/cit_person.json:504
 #: churchit/cit_people/report/personal_data_due_for_removal/personal_data_due_for_removal.py:36
 msgid "Inactive Since"
 msgstr "비활성 시작일"
@@ -20788,7 +20782,7 @@ msgstr "잘못된 녹음"
 msgid "Invalid mode for completion"
 msgstr "완료에 사용할 수 없는 모드입니다"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:776
+#: churchit/cit_people/doctype/cit_person/cit_person.py:816
 msgid "Invitation Sent"
 msgstr "초대 발송됨"
 
@@ -20796,18 +20790,18 @@ msgstr "초대 발송됨"
 msgid "Invite them to the portal from their Person form, then assign again."
 msgstr "교인 양식에서 포털에 초대한 다음 다시 배정하십시오."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:145
+#: churchit/cit_people/doctype/cit_person/cit_person.js:146
 msgid "Invite to Portal"
 msgstr "포털에 초대"
 
 #. Group in Cit Person's connections
-#: churchit/cit_people/doctype/cit_person/cit_person.json:918
+#: churchit/cit_people/doctype/cit_person/cit_person.json:925
 msgid "Involvement"
 msgstr "참여"
 
 #. Label of the involvement_section (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:684
+#: churchit/cit_people/doctype/cit_person/cit_person.json:691
 msgid "Involvement Figures"
 msgstr "참여 현황"
 
@@ -20993,7 +20987,7 @@ msgstr "가입"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "Jr."
@@ -21016,7 +21010,7 @@ msgid "June"
 msgstr "6월"
 
 #. Label of the exclude_from_ai (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:374
+#: churchit/cit_people/doctype/cit_person/cit_person.json:381
 msgid "Keep Out of Churchit's AI Features"
 msgstr "Churchit AI 기능에서 제외"
 
@@ -21060,7 +21054,7 @@ msgstr "저장할 때마다 아래 단계에 맞춰 갱신됩니다."
 
 #. Description of the 'Involvement Figures' (Section Break) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:681
+#: churchit/cit_people/doctype/cit_person/cit_person.json:688
 msgid "Kept up to date from attendance, groups and ministry teams at this person's church. Filter lists on them."
 msgstr "이 교인이 속한 교회의 출석, 그룹, 사역팀 정보로 항상 최신 상태가 유지됩니다. 목록을 이 값으로 필터링할 수 있습니다."
 
@@ -21153,7 +21147,7 @@ msgid "Language"
 msgstr "언어"
 
 #. Label of the is_lapsed_giver (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:783
+#: churchit/cit_people/doctype/cit_person/cit_person.json:790
 msgid "Lapsed Giver"
 msgstr "헌금 중단자"
 
@@ -21175,7 +21169,7 @@ msgid "Last 12 Months"
 msgstr "최근 12개월"
 
 #. Label of the last_attended_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:695
+#: churchit/cit_people/doctype/cit_person/cit_person.json:702
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:43
 #: churchit/cit_people/report/assimilation_funnel/assimilation_funnel.py:59
 #: churchit/cit_people/report/attendance_count/attendance_count.py:42
@@ -21189,7 +21183,7 @@ msgstr "최근 일자"
 
 #. Label of the last_gift_on (Date) field in DocType 'Cit Person'
 #: churchit/cit_finances/report/ytd_giving_by_person/ytd_giving_by_person.py:32
-#: churchit/cit_people/doctype/cit_person/cit_person.json:774
+#: churchit/cit_people/doctype/cit_person/cit_person.json:781
 msgid "Last Gift"
 msgstr "마지막 헌금일"
 
@@ -21215,7 +21209,7 @@ msgstr "지난달"
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:29
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:9
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:107
-#: churchit/cit_people/doctype/cit_person/cit_person.json:135
+#: churchit/cit_people/doctype/cit_person/cit_person.json:136
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:90
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:88
 #: churchit/cit_people/web_form/connection_card/connection_card.json:52
@@ -21234,7 +21228,7 @@ msgid "Last Refreshed On"
 msgstr "마지막 갱신일"
 
 #. Label of the last_served_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:714
+#: churchit/cit_people/doctype/cit_person/cit_person.json:721
 msgid "Last Served"
 msgstr "최근 봉사일"
 
@@ -21246,7 +21240,7 @@ msgid "Last Used"
 msgstr "마지막 사용"
 
 #. Label of the last_visited_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:805
+#: churchit/cit_people/doctype/cit_person/cit_person.json:812
 msgid "Last Visited"
 msgstr "최근 심방일"
 
@@ -21435,13 +21429,13 @@ msgstr "그룹 나가기"
 msgid "Leave it empty on a site with one church."
 msgstr "교회가 하나뿐인 사이트에서는 비워 두십시오."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "교회 AI 기능에서 나를 제외"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "교인 요람, 인쇄된 교회 요람, 주보의 생일 및 결혼기념일에서 저를 제외합니다."
 
@@ -21456,7 +21450,7 @@ msgstr "이 그룹 나가기"
 
 #. Description of the 'Hide from Directory and Bulletin' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:333
+#: churchit/cit_people/doctype/cit_person/cit_person.json:340
 msgid "Leave this person out of the printed Church Directory, and out of the birthdays and anniversaries in the bulletin. Members can set this themselves on their Personal Details page."
 msgstr "이 교인을 인쇄된 교회 요람과 주보의 생일 및 결혼기념일에서 제외합니다. 교인은 인적 사항 페이지에서 직접 설정할 수 있습니다."
 
@@ -21628,7 +21622,7 @@ msgstr "편지 및 메모"
 #. Label of the letters (Table) field in DocType 'Cit Missionary'
 #. Label of the letters (Table) field in DocType 'Cit Person'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:161
-#: churchit/cit_people/doctype/cit_person/cit_person.json:414
+#: churchit/cit_people/doctype/cit_person/cit_person.json:421
 msgid "Letters to the Church"
 msgstr "교회에 보낸 편지"
 
@@ -21650,12 +21644,12 @@ msgstr "생애 기록 유형"
 #. Label of the life_events_section (Section Break) field in DocType 'Cit
 #. Person'
 #. Label of the life_events (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:257
+#: churchit/cit_people/doctype/cit_person/cit_person.json:258
 msgid "Life Events"
 msgstr "생애 기록"
 
 #. Label of the life_stage (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:643
+#: churchit/cit_people/doctype/cit_person/cit_person.json:650
 msgid "Life Stage"
 msgstr "생애 단계"
 
@@ -21669,8 +21663,8 @@ msgstr "밝은 모드"
 msgid "Likely Duplicates"
 msgstr "중복 의심"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:155
-#: churchit/cit_people/doctype/cit_person/cit_person.js:222
+#: churchit/cit_people/doctype/cit_person/cit_person.js:156
+#: churchit/cit_people/doctype/cit_person/cit_person.js:223
 #, python-brace-format
 msgid "Limit Login to {0}"
 msgstr "{0}(으)로 로그인 제한"
@@ -21829,7 +21823,7 @@ msgstr "심방 기록"
 msgid "Login"
 msgstr "로그인"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:218
+#: churchit/cit_people/doctype/cit_person/cit_person.js:219
 msgid "Login Works in Another Church"
 msgstr "다른 교회에서 작동하는 로그인"
 
@@ -21988,7 +21982,7 @@ msgstr "후원 주기마다 금액과 주기에 따라 초안 지출을 만들�
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:113
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:60
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:100
@@ -22118,7 +22112,7 @@ msgstr "3월"
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:84
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:146
-#: churchit/cit_people/doctype/cit_person/cit_person.json:431
+#: churchit/cit_people/doctype/cit_person/cit_person.json:438
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:125
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:65
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:115
@@ -22127,7 +22121,7 @@ msgid "Marital Status"
 msgstr "결혼 여부"
 
 #. Description of the 'Gender' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:399
+#: churchit/cit_people/doctype/cit_person/cit_person.json:406
 msgid "Marital Status and Spouse stay hidden until the gender is Male or Female."
 msgstr ""
 
@@ -22153,7 +22147,7 @@ msgstr "응답됨으로 표시"
 #. 'Cit Missionary Agency'
 #. Description of the 'Contact' (Section Break) field in DocType 'Cit Person'
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:60
-#: churchit/cit_people/doctype/cit_person/cit_person.json:171
+#: churchit/cit_people/doctype/cit_person/cit_person.json:172
 msgid "Mark one email and one phone as primary. Those are the ones the church uses. Also tick which address receives mail."
 msgstr "이메일 하나와 전화번호 하나를 기본으로 표시하십시오. 교회는 이 연락처를 사용합니다. 우편을 받을 주소도 체크하십시오."
 
@@ -22258,7 +22252,7 @@ msgstr "자료 {0}행: 이 찬양에는 {1}(이)라는 편곡이 없습니다."
 #. Center Import'
 #: churchit/cit_ministries/page/check_in/check_in.js:528
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:171
-#: churchit/cit_people/doctype/cit_person/cit_person.json:568
+#: churchit/cit_people/doctype/cit_person/cit_person.json:575
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:150
 msgid "Medical Notes"
 msgstr "건강 메모"
@@ -22458,7 +22452,7 @@ msgid "Members by Last Visit"
 msgstr "최근 출석일별 등록 교인"
 
 #. Description of the 'Allergies' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:211
+#: churchit/cit_people/doctype/cit_person/cit_person.json:212
 msgid "Members can change this on their Personal Details page. Check-In Settings can print it on name tags."
 msgstr "교인은 인적 사항 페이지에서 이 항목을 변경할 수 있습니다. 체크인 설정에서 이름표에 인쇄되게 할 수 있습니다."
 
@@ -22531,8 +22525,8 @@ msgstr "정보를 공개한 교인이 여기에 표시됩니다."
 #. Type'
 #. Label of a Sidebar Item
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:153
-#: churchit/cit_people/doctype/cit_person/cit_person.json:226
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1023
+#: churchit/cit_people/doctype/cit_person/cit_person.json:227
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1030
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:131
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:53
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:37
@@ -22548,7 +22542,7 @@ msgid "Membership"
 msgstr "교인 등록"
 
 #. Label of the membership_changed_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:504
+#: churchit/cit_people/doctype/cit_person/cit_person.json:511
 msgid "Membership Changed On"
 msgstr "교인 등록 변경일"
 
@@ -22603,14 +22597,14 @@ msgid "Memory Item"
 msgstr "암송 구절"
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:46
-#: churchit/cit_people/doctype/cit_person/cit_person.js:485
+#: churchit/cit_people/doctype/cit_person/cit_person.js:486
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:17
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:114
 msgid "Merge"
 msgstr "병합"
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:27
-#: churchit/cit_people/doctype/cit_person/cit_person.js:459
+#: churchit/cit_people/doctype/cit_person/cit_person.js:460
 msgid "Merge Into…"
 msgstr "다른 항목에 병합…"
 
@@ -22623,7 +22617,7 @@ msgstr "교인 병합"
 msgid "Merge {0} Into Another Family"
 msgstr "{0}을(를) 다른 가족에 병합"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:461
+#: churchit/cit_people/doctype/cit_person/cit_person.js:462
 #, python-brace-format
 msgid "Merge {0} Into Another Person"
 msgstr "{0}을(를) 다른 교인으로 병합"
@@ -22638,7 +22632,7 @@ msgid "Merging..."
 msgstr "병합 중..."
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:54
-#: churchit/cit_people/doctype/cit_person/cit_person.js:495
+#: churchit/cit_people/doctype/cit_person/cit_person.js:496
 msgid "Merging…"
 msgstr "병합 중…"
 
@@ -22676,7 +22670,6 @@ msgstr "메시지"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "결제 수단"
 
@@ -22688,7 +22681,7 @@ msgstr "결제 수단"
 #. Label of the middle_name (Data) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:63
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:101
-#: churchit/cit_people/doctype/cit_person/cit_person.json:458
+#: churchit/cit_people/doctype/cit_person/cit_person.json:465
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:85
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:83
 msgid "Middle Name"
@@ -22821,7 +22814,7 @@ msgstr "사역팀 일정표"
 #. Label of the ministry_teams (Table MultiSelect) field in DocType 'Cit
 #. Person'
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:326
-#: churchit/cit_people/doctype/cit_person/cit_person.json:728
+#: churchit/cit_people/doctype/cit_person/cit_person.json:735
 msgid "Ministry Teams"
 msgstr "사역팀"
 
@@ -23166,7 +23159,7 @@ msgstr "음악"
 msgid "My Assignments"
 msgstr "내 배정"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "내 정보"
@@ -23395,7 +23388,7 @@ msgstr "새 교회 이메일"
 msgid "New Connection Cards"
 msgstr "새 환영 카드"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:137
+#: churchit/cit_people/doctype/cit_person/cit_person.js:138
 msgid "New Family From Person"
 msgstr "교인으로 새 가족 만들기"
 
@@ -23474,8 +23467,8 @@ msgstr "새 주소: {0}"
 msgid "New email: {0}"
 msgstr "새 이메일: {0}"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:647
-#: churchit/cit_people/doctype/cit_person/cit_person.py:726
+#: churchit/cit_people/doctype/cit_person/cit_person.py:687
+#: churchit/cit_people/doctype/cit_person/cit_person.py:766
 #, python-brace-format
 msgid "New family created: {0}"
 msgstr "새 가족이 만들어졌습니다: {0}"
@@ -23511,12 +23504,12 @@ msgid "Next"
 msgstr "다음"
 
 #. Label of the next_anniversary (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:635
+#: churchit/cit_people/doctype/cit_person/cit_person.json:642
 msgid "Next Anniversary"
 msgstr "다음 결혼기념일"
 
 #. Label of the next_birthday (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:627
+#: churchit/cit_people/doctype/cit_person/cit_person.json:634
 msgid "Next Birthday"
 msgstr "다음 생일"
 
@@ -23574,7 +23567,7 @@ msgstr "5센트 동전"
 #. Label of the nickname (Data) field in DocType 'Cit Planning Center Import'
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:58
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:112
-#: churchit/cit_people/doctype/cit_person/cit_person.json:474
+#: churchit/cit_people/doctype/cit_person/cit_person.json:481
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:80
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:33
 msgid "Nickname"
@@ -23614,7 +23607,7 @@ msgstr "Churchit 안내서 없음"
 msgid "No Email"
 msgstr "이메일 없음"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:751
+#: churchit/cit_people/doctype/cit_person/cit_person.py:791
 msgid "No Email Address"
 msgstr "이메일 주소 없음"
 
@@ -23665,7 +23658,7 @@ msgstr "연락 수단 없음"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:230
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:246
 #: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:44
-#: churchit/cit_people/doctype/cit_person/cit_person.json:312
+#: churchit/cit_people/doctype/cit_person/cit_person.json:319
 msgid "No Year"
 msgstr "연도 없음"
 
@@ -23727,7 +23720,6 @@ msgstr "이 헌금에 대해 완료된 결제를 찾지 못했습니다."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "이 기간에 기록된 헌금이 없습니다."
 
@@ -24022,17 +24014,17 @@ msgstr "아직 없습니다"
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Not Cleared"
 msgstr "미통과"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:579
+#: churchit/cit_people/doctype/cit_person/cit_person.py:619
 msgid "Not Linked"
 msgstr "연결되지 않음"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:344
-#: churchit/cit_people/doctype/cit_person/cit_person.py:349
-#: churchit/cit_people/doctype/cit_person/cit_person.py:354
+#: churchit/cit_people/doctype/cit_person/cit_person.py:384
+#: churchit/cit_people/doctype/cit_person/cit_person.py:389
+#: churchit/cit_people/doctype/cit_person/cit_person.py:394
 #: churchit/cit_people/merge.py:162
 msgid "Not Merged"
 msgstr "병합되지 않음"
@@ -24122,6 +24114,10 @@ msgstr "아직 체크인 안 함"
 msgid "Not installed"
 msgstr "설치되지 않음"
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:539
+msgid "Not known from the Family"
+msgstr "가족 정보로는 알 수 없음"
+
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:612
 msgid "Not lately"
 msgstr "최근 사용 없음"
@@ -24166,7 +24162,7 @@ msgid "Not started"
 msgstr "시작 전"
 
 #. Description of the 'Open Care Requests' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:795
+#: churchit/cit_people/doctype/cit_person/cit_person.json:802
 msgid "Not yet Resolved or Closed."
 msgstr "아직 해결됨 또는 종결 상태가 아닌 요청입니다."
 
@@ -24775,12 +24771,12 @@ msgstr "교회 관리자와 시스템 관리자 사용자만 장비를 대여 �
 
 #. Description of the 'Medical Notes' (Small Text) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:565
+#: churchit/cit_people/doctype/cit_person/cit_person.json:572
 msgid "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members cannot see them on their Personal Details page."
 msgstr "교회 관리자, 교회 교인 편집자, 교회 체크인 사용자만 이 메모를 볼 수 있습니다. 교인은 인적 사항 페이지에서 이 메모를 볼 수 없습니다."
 
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:428
+#: churchit/cit_people/doctype/cit_person/cit_person.json:435
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Another status removes the spouse from both people. The Wedding life event stays."
 msgstr ""
 
@@ -24997,7 +24993,7 @@ msgstr "볼 수 있는 교회만."
 
 #. Description of the 'Show Birthday in the Member Directory' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:364
+#: churchit/cit_people/doctype/cit_person/cit_person.json:371
 msgid "Only the day and month are shown."
 msgstr "월과 일만 표시됩니다."
 
@@ -25014,7 +25010,7 @@ msgstr "그룹 구성원과 교회 직원만 열 수 있습니다."
 msgid "Only the person who writes a note in this category can read it."
 msgstr "이 분류의 메모는 작성한 사람만 읽을 수 있습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:445
+#: churchit/cit_people/doctype/cit_person/cit_person.py:485
 #, python-brace-format
 msgid "Only the person, a parent of a child, or a System Manager can clear {0}."
 msgstr "본인, 자녀의 부모 또는 시스템 관리자만 {0}을(를) 해제할 수 있습니다."
@@ -25107,7 +25103,7 @@ msgstr "카드 열기"
 #. Name of a report
 #. Label of a shortcut in the People Workspace
 #. Label of a shortcut in the Summary Workspace
-#: churchit/cit_people/doctype/cit_person/cit_person.json:798
+#: churchit/cit_people/doctype/cit_person/cit_person.json:805
 #: churchit/cit_people/report/open_care_requests/open_care_requests.json:21
 #: churchit/cit_people/workspace/people/people.json:80
 #: churchit/cit_summary/workspace/summary/summary.json:107
@@ -25207,7 +25203,7 @@ msgstr "교인을 열고 <b>인쇄</b>를 클릭하면 <b>세례 증서</b>, <b>
 
 #. Description of the 'Care Figures' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:788
+#: churchit/cit_people/doctype/cit_person/cit_person.json:795
 msgid "Open care requests, last visit and latest background check at this person's church. Pastoral care users only."
 msgstr "이 교인이 속한 교회의 미해결 돌봄 요청, 최근 심방, 최근 신원 조회입니다. 목양 사용자만 볼 수 있습니다."
 
@@ -25405,7 +25401,7 @@ msgstr "기타 이메일"
 
 #. Label of the other_names_section (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:446
+#: churchit/cit_people/doctype/cit_person/cit_person.json:453
 msgid "Other Names"
 msgstr "다른 이름"
 
@@ -25485,7 +25481,7 @@ msgstr "전출"
 msgid "Outcome"
 msgstr "결과"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:93
+#: churchit/cit_people/doctype/cit_person/cit_person.py:94
 #, python-brace-format
 msgid "Outgoing email is not configured. Set up a default {0} first."
 msgstr "발신 이메일이 구성되지 않았습니다. 먼저 기본 {0}을(를) 설정하십시오."
@@ -25808,7 +25804,7 @@ msgstr "Payments 앱 필요"
 #: churchit/cit_ministries/report/ministry_team_schedule/ministry_team_schedule.py:40
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:99
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Pending"
 msgstr "대기 중"
 
@@ -25964,7 +25960,7 @@ msgid "People in Groups"
 msgstr "그룹 참여 인원"
 
 #. Description of the 'Relationships' (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:282
+#: churchit/cit_people/doctype/cit_person/cit_person.json:289
 msgid "People in other households, such as grandparents. The other person sees it in their Connections."
 msgstr "조부모처럼 다른 가정에 있는 사람입니다. 상대방의 연결 탭에도 이 관계가 표시됩니다."
 
@@ -26259,7 +26255,7 @@ msgstr "교인 메모에는 전화 통화, 심방, 기억할 일처럼 직원이
 msgid "Person Positions Ending This Month"
 msgstr "이번 달 임기 종료 직책"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:467
+#: churchit/cit_people/doctype/cit_person/cit_person.js:468
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:103
 msgid "Person to Keep"
 msgstr "남길 교인"
@@ -26328,7 +26324,7 @@ msgstr "교인, 가족, 그룹, 선교사, 기도 요청, 행사, 질문 세트,
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:77
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:11
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:267
-#: churchit/cit_people/doctype/cit_person/cit_person.json:849
+#: churchit/cit_people/doctype/cit_person/cit_person.json:856
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:18
 #: churchit/cit_people/report/church_directory_report/church_directory.html:557
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:81
@@ -26358,7 +26354,7 @@ msgstr "전화번호"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:213
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:74
 #: churchit/cit_people/doctype/cit_family/cit_family.json:59
-#: churchit/cit_people/doctype/cit_person/cit_person.json:185
+#: churchit/cit_people/doctype/cit_person/cit_person.json:186
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:41
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:144
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:164
@@ -26390,7 +26386,7 @@ msgstr "전화번호"
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:78
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:118
 #: churchit/cit_people/doctype/cit_family/cit_family.json:129
-#: churchit/cit_people/doctype/cit_person/cit_person.json:208
+#: churchit/cit_people/doctype/cit_person/cit_person.json:209
 msgid "Photo"
 msgstr "사진"
 
@@ -26646,7 +26642,7 @@ msgid "Podcast"
 msgstr "팟캐스트"
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Portal"
 msgstr "포털"
 
@@ -26656,12 +26652,12 @@ msgid "Portal Settings"
 msgstr "포털 설정"
 
 #. Label of the user (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:422
+#: churchit/cit_people/doctype/cit_person/cit_person.json:429
 msgid "Portal User"
 msgstr "포털 사용자"
 
 #. Description of the 'Portal User' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:419
+#: churchit/cit_people/doctype/cit_person/cit_person.json:426
 msgid "Portal or staff login. Actions > Invite to Portal makes a portal login."
 msgstr "포털 또는 직원 로그인입니다. 작업 > 포털에 초대로 포털 로그인을 만듭니다."
 
@@ -26713,7 +26709,7 @@ msgid "Position assigned to {0}"
 msgstr "{0}에게 직책이 배정되었습니다"
 
 #. Label of the positions (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:268
+#: churchit/cit_people/doctype/cit_person/cit_person.json:269
 #: churchit/cit_people/page/rolodex/rolodex.js:446
 #: churchit/cit_people/report/church_directory_report/church_directory.html:563
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:123
@@ -26992,7 +26988,7 @@ msgstr "선호 연락 방법"
 #. Label of the prefix (Link) field in DocType 'Cit People Import'
 #. Label of the prefix (Link) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:89
-#: churchit/cit_people/doctype/cit_person/cit_person.json:452
+#: churchit/cit_people/doctype/cit_person/cit_person.json:459
 msgid "Prefix"
 msgstr "호칭"
 
@@ -27050,7 +27046,7 @@ msgstr "이전"
 #. Label of the previous_last_name (Data) field in DocType 'Cit People Import'
 #. Label of the previous_last_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:123
-#: churchit/cit_people/doctype/cit_person/cit_person.json:481
+#: churchit/cit_people/doctype/cit_person/cit_person.json:488
 msgid "Previous Last Name"
 msgstr "이전 성"
 
@@ -27088,6 +27084,7 @@ msgstr "기본"
 #. Label of the is_primary_contact (Check) field in DocType 'Cit People Import'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:121
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:77
+#: churchit/cit_people/doctype/cit_person/cit_person.js:541
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:55
 msgid "Primary Contact"
 msgstr "대표 연락인"
@@ -27104,7 +27101,8 @@ msgstr "대표 연락인"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "인쇄"
 
@@ -27925,7 +27923,7 @@ msgid "Recording"
 msgstr "녹음"
 
 #. Label of the records_tab (Tab Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:893
+#: churchit/cit_people/doctype/cit_person/cit_person.json:900
 msgid "Records"
 msgstr "기록"
 
@@ -28103,6 +28101,10 @@ msgstr "관계 유형"
 msgid "Relationship"
 msgstr "관계"
 
+#: churchit/cit_people/doctype/cit_family/cit_family.py:156
+msgid "Relationship Not Changed"
+msgstr "관계가 변경되지 않음"
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:29
@@ -28111,12 +28113,12 @@ msgstr "대표 연락인과의 관계"
 
 #. Label of the relationships (Table) field in DocType 'Cit Person'
 #. Group in Cit Person's connections
-#: churchit/cit_people/doctype/cit_person/cit_person.json:285
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1048
+#: churchit/cit_people/doctype/cit_person/cit_person.json:292
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1055
 msgid "Relationships"
 msgstr "관계"
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:169
+#: churchit/cit_people/doctype/cit_family/cit_family.py:219
 msgid "Relationships Changed"
 msgstr "관계 변경됨"
 
@@ -28185,7 +28187,7 @@ msgstr "삭제일"
 msgid "Remove"
 msgstr "제거"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:507
+#: churchit/cit_people/doctype/cit_person/cit_person.js:508
 msgid "Remove Personal Data"
 msgstr "개인 정보 삭제"
 
@@ -28214,7 +28216,7 @@ msgstr "필터 {0} 제거"
 msgid "Remove the personal data of people who have been Inactive for this many years, as Remove Personal Data does. Their giving and attendance still count. 0 never removes anything. People who have died are kept."
 msgstr "이 기간(년) 동안 비활성인 교인의 개인 정보를 개인 정보 삭제와 같은 방식으로 삭제합니다. 그 교인의 헌금과 출석은 계속 집계됩니다. 0이면 아무것도 삭제하지 않습니다. 별세한 교인은 유지됩니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:511
+#: churchit/cit_people/doctype/cit_person/cit_person.js:512
 #, python-brace-format
 msgid "Remove the personal data of {0}? The record stays, so their giving and attendance still count. Their first name, contact details, notes, photo, birth date, family, spouse and portal login go, and the last name stays. You cannot undo this."
 msgstr "{0}의 개인 정보를 삭제하시겠습니까? 기록은 남으므로 헌금과 출석은 계속 집계됩니다. 이름, 연락처 정보, 메모, 사진, 생년월일, 가족, 배우자, 포털 로그인은 삭제되고 성은 남습니다. 이 작업은 되돌릴 수 없습니다."
@@ -28430,7 +28432,7 @@ msgstr "요청 보냄"
 #: churchit/cit_people/doctype/cit_care_request/cit_care_request.json:97
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:72
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:99
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 #: churchit/www/find-a-group.html:144
 msgid "Requested"
 msgstr "요청됨"
@@ -28578,7 +28580,7 @@ msgstr "{0} 인계 제한 대상"
 msgid "Restrictions"
 msgstr ""
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:164
+#: churchit/cit_people/doctype/cit_person/cit_person.js:165
 msgid "Resubscribe to Church Emails"
 msgstr "교회 이메일 수신 재개"
 
@@ -28699,7 +28701,7 @@ msgstr "메모 열람 역할"
 
 #. Label of the section_break_osjz (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:291
+#: churchit/cit_people/doctype/cit_person/cit_person.json:298
 msgid "Roles and Gifts"
 msgstr "역할 및 은사"
 
@@ -28847,7 +28849,7 @@ msgstr "{0}행: 생년월일은 미래일 수 없습니다."
 msgid "Row {0}: a non-cash gift needs a description of what was given, and an amount of 0."
 msgstr "{0}행: 현물 헌금에는 무엇을 드렸는지 설명이 필요하며, 금액은 0이어야 합니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:519
+#: churchit/cit_people/doctype/cit_person/cit_person.py:559
 #, python-brace-format
 msgid "Row {0}: a person cannot have a relationship with themselves."
 msgstr "{0}행: 자기 자신과는 관계를 맺을 수 없습니다."
@@ -28918,7 +28920,7 @@ msgstr "{0}행: 고정 수수료는 0보다 작을 수 없습니다."
 msgid "Row {0}: the quantity cannot be below 0."
 msgstr "{0}행: 수량은 0보다 작을 수 없습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:549
+#: churchit/cit_people/doctype/cit_person/cit_person.py:589
 #, python-brace-format
 msgid "Row {0}: this relationship is already in the table."
 msgstr "{0}행: 이 관계는 이미 표에 있습니다."
@@ -28933,7 +28935,7 @@ msgstr "{0}행: 이 찬양에는 이미 {1}(이)라는 편곡이 있습니다."
 msgid "Row {0}: upload the card photo as a private file."
 msgstr "{0}행: 카드 사진을 비공개 파일로 업로드하십시오."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:215
+#: churchit/cit_people/doctype/cit_family/cit_family.py:265
 #, python-brace-format
 msgid "Row {0}: {1} belongs to another church, so only that church can add them to a family."
 msgstr "{0}행: {1}은(는) 다른 교회에 속해 있으므로, 그 교회만 이 사람을 가족에 추가할 수 있습니다."
@@ -29029,11 +29031,11 @@ msgid "Sample Data"
 msgstr "샘플 데이터"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "샘플 데이터가 생성되었습니다."
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "샘플 데이터가 삭제되었습니다."
 
@@ -29063,7 +29065,7 @@ msgstr "토요일"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -29452,7 +29454,7 @@ msgstr "발송 시간"
 msgid "Send Church Email"
 msgstr "교회 이메일 보내기"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:320
+#: churchit/cit_people/doctype/cit_person/cit_person.js:321
 msgid "Send Details Link"
 msgstr "정보 확인 링크 보내기"
 
@@ -29786,13 +29788,13 @@ msgid "Set for a household pledge. The gifts of everyone in the household then c
 msgstr "가정 단위 작정 헌금일 때 설정합니다. 그러면 가정 구성원 모두의 헌금이 계산됩니다."
 
 #. Description of the 'Birth Date' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:592
+#: churchit/cit_people/doctype/cit_person/cit_person.json:599
 msgid "Set from the Birth row in Life Events when its year is known."
 msgstr "생애 기록의 출생 행에 연도가 있으면 그 행에서 설정됩니다."
 
 #. Description of the 'Anniversary' (Date) field in DocType 'Cit Person'
 #. Description of the 'No Year' (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:299
+#: churchit/cit_people/doctype/cit_person/cit_person.json:306
 msgid "Set from the Wedding row in Life Events."
 msgstr ""
 
@@ -29819,7 +29821,7 @@ msgstr "순서가 그 날짜로 옮겨지도록 먼저 시작일을 설정하십
 msgid "Set the key of {0} before you choose another key."
 msgstr "다른 키를 선택하기 전에 {0}의 키를 설정하십시오."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:168
+#: churchit/cit_people/doctype/cit_family/cit_family.py:218
 #, python-brace-format
 msgid "Set the relationship by hand for: {0}."
 msgstr "다음 구성원의 관계를 직접 설정하십시오: {0}."
@@ -30135,7 +30137,7 @@ msgid "Show"
 msgstr "표시"
 
 #. Label of the share_address (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:359
+#: churchit/cit_people/doctype/cit_person/cit_person.json:366
 msgid "Show Address in the Member Directory"
 msgstr "교인 요람에 주소 표시"
 
@@ -30149,12 +30151,12 @@ msgid "Show Announcements on the Website"
 msgstr "웹사이트에 교회 소식 표시"
 
 #. Label of the share_birthday (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:367
+#: churchit/cit_people/doctype/cit_person/cit_person.json:374
 msgid "Show Birthday in the Member Directory"
 msgstr "교인 요람에 생일 표시"
 
 #. Label of the share_email (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:345
+#: churchit/cit_people/doctype/cit_person/cit_person.json:352
 msgid "Show Email in the Member Directory"
 msgstr "교인 요람에 이메일 표시"
 
@@ -30163,7 +30165,7 @@ msgid "Show Label"
 msgstr "레이블 표시"
 
 #. Label of the share_phone (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:352
+#: churchit/cit_people/doctype/cit_person/cit_person.json:359
 msgid "Show Phone in the Member Directory"
 msgstr "교인 요람에 전화번호 표시"
 
@@ -30173,13 +30175,13 @@ msgstr "공개 웹사이트 표시"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "주소 표시"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "생일 표시(월, 일)"
 
@@ -30189,7 +30191,7 @@ msgstr "이전 기록 보기"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "이메일 표시"
 
@@ -30227,7 +30229,7 @@ msgstr "우리 가정 패스 보기"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "전화번호 표시"
 
@@ -30389,7 +30391,7 @@ msgstr "이 행사는 신청을 받지 않습니다."
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_ministries/report/event_registrations/event_registrations.py:37
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Sign-Up"
 msgstr "신청"
 
@@ -30521,7 +30523,7 @@ msgid "Skills"
 msgstr "재능"
 
 #. Label of the skills (Table MultiSelect) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:274
+#: churchit/cit_people/doctype/cit_person/cit_person.json:275
 msgid "Skills, Interests and Gifts"
 msgstr "재능, 관심사, 은사"
 
@@ -30752,7 +30754,7 @@ msgstr "찬양은 예배 중에 화면에 띄울 수 있도록 가사를 슬라�
 #: churchit/cit_finances/report/fund_transactions/fund_transactions.py:33
 #: churchit/cit_finances/report/fund_transactions_by_date/fund_transactions_by_date.py:33
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:135
-#: churchit/cit_people/doctype/cit_person/cit_person.json:526
+#: churchit/cit_people/doctype/cit_person/cit_person.json:533
 msgid "Source"
 msgstr "출처"
 
@@ -30796,7 +30798,7 @@ msgstr "영적 은사"
 #. Label of the spouse (Link) field in DocType 'Cit Life Event'
 #. Label of the spouse (Link) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:71
-#: churchit/cit_people/doctype/cit_person/cit_person.json:327
+#: churchit/cit_people/doctype/cit_person/cit_person.json:334
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:33
 #: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:36
 msgid "Spouse"
@@ -30808,7 +30810,7 @@ msgstr "배우자"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "Sr."
@@ -31019,7 +31021,7 @@ msgstr "시스템 관리자가 발신 이메일을 설정하기 전에는 내역
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:19
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:98
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:160
-#: churchit/cit_people/doctype/cit_person/cit_person.json:239
+#: churchit/cit_people/doctype/cit_person/cit_person.json:240
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:137
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:38
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.json:83
@@ -31043,7 +31045,7 @@ msgid "Status"
 msgstr "상태"
 
 #. Label of the status_changed_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:511
+#: churchit/cit_people/doctype/cit_person/cit_person.json:518
 msgid "Status Changed On"
 msgstr "상태 변경일"
 
@@ -31212,7 +31214,7 @@ msgstr "예: 요한복음 3:16-18."
 #. Label of the suffix (Select) field in DocType 'Cit Person'
 #. Label of the suffix (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:117
-#: churchit/cit_people/doctype/cit_person/cit_person.json:463
+#: churchit/cit_people/doctype/cit_person/cit_person.json:470
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:93
 msgid "Suffix"
 msgstr "접미사"
@@ -31452,7 +31454,7 @@ msgstr "밝은 모드 또는 어두운 모드로 전환"
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:250
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:203
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1068
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1075
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:126
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:55
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:33
@@ -31567,7 +31569,6 @@ msgstr "납세자 번호"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "고유번호: {0}"
@@ -31589,7 +31590,7 @@ msgid "Team Blocks"
 msgstr "사역 불가일"
 
 #. Label of the team_calendar_key (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:388
+#: churchit/cit_people/doctype/cit_person/cit_person.json:395
 msgid "Team Calendar Key"
 msgstr "팀 캘린더 키"
 
@@ -31621,7 +31622,7 @@ msgstr "팀 메모"
 #. Label of the team_positions (Table MultiSelect) field in DocType 'Cit
 #. Person'
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:340
-#: churchit/cit_people/doctype/cit_person/cit_person.json:736
+#: churchit/cit_people/doctype/cit_person/cit_person.json:743
 msgid "Team Positions"
 msgstr "사역팀 직책"
 
@@ -32518,7 +32519,7 @@ msgid "The batch of a giving import that made this Collection."
 msgstr "이 헌금 집계를 만든 헌금 가져오기의 묶음."
 
 #. Description of the 'Birthday' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:600
+#: churchit/cit_people/doctype/cit_person/cit_person.json:607
 msgid "The birth date a member gives on the Personal Details page. Saving it records or changes the Birth life event."
 msgstr "교인이 인적 사항 페이지에서 입력하는 생년월일입니다. 저장하면 출생 생애 기록이 추가되거나 변경됩니다."
 
@@ -32687,7 +32688,7 @@ msgstr "이 기록을 공유한 교회입니다. 공유를 끄면 기록이 이 
 msgid "The church uses AI now."
 msgstr "교회는 현재 AI를 사용하고 있습니다."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "교회 시스템은 AI를 사용하여 직원을 도울 수 있습니다: 브리핑, 메모 초안, 보고서 설명, 새 요청에 대한 제안."
 
@@ -32740,7 +32741,7 @@ msgstr "날짜 {0}은(는) 오늘보다 1년 넘게 전입니다."
 
 #. Description of the 'Contact Verified On' (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:515
+#: churchit/cit_people/doctype/cit_person/cit_person.json:522
 msgid "The day a returned contact verification card was recorded."
 msgstr "회수된 연락처 확인 카드가 기록된 날입니다."
 
@@ -32750,7 +32751,7 @@ msgid "The day before a task is due, each person assigned to it gets an email an
 msgstr "업무 마감 전날, 업무에 배정된 각 사람은 이메일과 데스크 알림을 받습니다. 단, 업무가 완료됨 상태이면 받지 않습니다. 아무도 배정되지 않은 업무는 알림을 보내지 않습니다. 메시지나 일수를 바꾸려면 시스템 관리자가 <a href=\"/desk/manual%3A-communications\">Task Due</a>(교회 업무 마감) 알림을 엽니다."
 
 #. Description of the 'Inactive Since' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:494
+#: churchit/cit_people/doctype/cit_person/cit_person.json:501
 msgid "The day the Status changed to Inactive."
 msgstr "상태가 비활성으로 바뀐 날입니다."
 
@@ -33171,7 +33172,7 @@ msgstr "위의 메시지는 모든 교회에 적용됩니다. 별도 문구가 �
 
 #. Description of the 'Team Positions' (Table MultiSelect) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:733
+#: churchit/cit_people/doctype/cit_person/cit_person.json:740
 msgid "The ministry team positions that list this person."
 msgstr "이 교인이 있는 사역팀 직책입니다."
 
@@ -33256,17 +33257,17 @@ msgid "The name the volunteer sees. Type it when the person is not in the direct
 msgstr "봉사자에게 보이는 이름입니다. 교인 기록에 없는 사람이면 이름을 직접 입력하십시오."
 
 #. Description of the 'Nickname' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:471
+#: churchit/cit_people/doctype/cit_person/cit_person.json:478
 msgid "The name this person goes by, when it is not their first name. Display Name uses it, and a search for the person finds it."
 msgstr "이름이 아닌 다른 이름으로 불릴 때 그 이름입니다. 표시 이름에 사용되며, 교인을 검색할 때 이 이름으로도 찾을 수 있습니다."
 
 #. Description of the 'Display Name' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:485
+#: churchit/cit_people/doctype/cit_person/cit_person.json:492
 msgid "The name this person goes by: the nickname (or else the first name), the last name and the suffix."
 msgstr "이 교인을 부르는 이름입니다: 별명(없으면 이름), 성, 접미사."
 
 #. Description of the 'Next Birthday' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:623
+#: churchit/cit_people/doctype/cit_person/cit_person.json:630
 msgid "The next birthday, today included. Birthday Greeting sends on it."
 msgstr "오늘을 포함한 다음 생일입니다. 생일 축하 인사는 이 날에 발송됩니다."
 
@@ -33276,7 +33277,7 @@ msgid "The next meeting is on {0}. It appears here once it has happened."
 msgstr "다음 모임은 {0}입니다. 모임이 끝나면 여기에 표시됩니다."
 
 #. Description of the 'Next Anniversary' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:631
+#: churchit/cit_people/doctype/cit_person/cit_person.json:638
 msgid "The next wedding anniversary, today included. Anniversary Greeting sends on it."
 msgstr "오늘을 포함한 다음 결혼기념일입니다. 결혼기념일 축하 인사는 이 날에 발송됩니다."
 
@@ -33300,7 +33301,7 @@ msgid "The notes of a sermon that is not published, and every Transcript, are ch
 msgstr "게시되지 않은 설교의 메모와 모든 녹취록은 교회 기록입니다. 이를 AI에 보내려면 AI 모델이 데이터 사본을 보관하지 않아야 합니다(<a href=\"/desk/manual%3A-foundations\">기본 정보 매뉴얼</a> 참조). AI로 공부는 한 사람당 한 시간에 20번까지 사용할 수 있습니다."
 
 #. Description of the 'Envelope Number' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:558
+#: churchit/cit_people/doctype/cit_person/cit_person.json:565
 msgid "The number on this person's offering envelopes or bank references. Unique in the church. Typing it in a gift's Person field finds the person."
 msgstr "이 교인의 헌금 봉투나 은행 입금 참조에 쓰는 번호입니다. 교회 안에서 고유합니다. 헌금의 교인 필드에 이 번호를 입력하면 해당 교인을 찾습니다."
 
@@ -33597,7 +33598,7 @@ msgid "The screening service that ran the check."
 msgstr "조회를 실시한 조회 기관입니다."
 
 #. Description of the 'Team Calendar Key' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:384
+#: churchit/cit_people/doctype/cit_person/cit_person.json:391
 msgid "The secret part of this person's Ministry Team calendar link. Members make a new one on the Ministry Team page of the portal."
 msgstr "이 교인의 사역팀 캘린더 링크에 들어가는 비밀 부분입니다. 교인은 포털의 사역팀 페이지에서 새 키를 만듭니다."
 
@@ -33687,7 +33688,7 @@ msgstr "교인 정보를 가져온 시스템입니다. 비워 두면 스프레�
 #. Description of the 'Imported From' (Data) field in DocType 'Cit Family'
 #. Description of the 'Imported From' (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:541
+#: churchit/cit_people/doctype/cit_person/cit_person.json:548
 msgid "The system this record was imported from."
 msgstr "이 기록을 가져온 원래 시스템입니다."
 
@@ -33803,7 +33804,7 @@ msgid "The writers of the words and the music, for example John Newton."
 msgstr "가사와 곡을 쓴 사람입니다(예: John Newton)."
 
 #. Description of the 'Graduation Year' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:649
+#: churchit/cit_people/doctype/cit_person/cit_person.json:656
 msgid "The year the person finishes high school. Grade is worked out from it."
 msgstr "이 교인이 고등학교를 졸업하는 연도입니다. 학년은 이 연도로 계산합니다."
 
@@ -33812,7 +33813,7 @@ msgstr "이 교인이 고등학교를 졸업하는 연도입니다. 학년은 �
 msgid "The {0} Family"
 msgstr "{0} 가족"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:711
+#: churchit/cit_people/doctype/cit_person/cit_person.py:751
 #, python-brace-format
 msgid "The {0} family already exists. This person has been added to that family."
 msgstr "{0} 가족이 이미 있습니다. 이 교인을 그 가족에 추가했습니다."
@@ -33895,7 +33896,7 @@ msgstr "{0}(이)라는 장소가 이미 있습니다. 이 장소에 다른 이�
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "숨은 조건은 없습니다. Churchit은 호스팅 비용 외에는 무료입니다. 첫 개발자는 교회가 체계적으로 운영되어야 하는 필요를 이용해 기업들이 이익을 얻는 것을 보고 마음 아파했습니다. \"너희가 거저 받았으니 거저 주어라\"(마태복음 10:8): 교회는 자기 교인들의 헌금과 너그러운 나눔으로 스스로를 꾸려 갈 수 있습니다."
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "아직 교회가 없습니다. 먼저 교회 기록을 만드십시오."
 
@@ -34193,6 +34194,10 @@ msgstr "이 양식은 열려 있지 않습니다."
 msgid "This gift is also on row {0}."
 msgstr "이 헌금은 {0}행에도 있습니다."
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "이 헌금 내역서는 본인의 것이 아닙니다."
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "이 그룹에는 아직 리더가 없습니다."
@@ -34251,7 +34256,7 @@ msgstr "이 링크는 유효하지 않습니다. 교회 사무실에 새 링크�
 msgid "This list decides which model each button needs:"
 msgstr "이 목록은 각 버튼에 필요한 모델을 정합니다:"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:187
+#: churchit/cit_people/doctype/cit_person/cit_person.js:188
 #, python-brace-format
 msgid "This login works in {0}, not in {1}."
 msgstr "이 로그인은 {1}이(가) 아니라 {0}에서 작동합니다."
@@ -34382,7 +34387,7 @@ msgstr "이 사람은 체크아웃되었으므로 체크인을 되돌릴 수 없
 msgid "This person is also on row {0}."
 msgstr "이 교인은 {0}행에도 있습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:425
+#: churchit/cit_people/doctype/cit_person/cit_person.js:426
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
 msgstr "이 교인은 이미 교인 기록에 있을 수 있습니다: {0}"
@@ -34411,7 +34416,7 @@ msgstr "이 기록을 열어 둔 동안 기록이 변경되었습니다. 새로�
 #. Description of the 'Imported ID' (Data) field in DocType 'Cit Family'
 #. Description of the 'Imported ID' (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:82
-#: churchit/cit_people/doctype/cit_person/cit_person.json:549
+#: churchit/cit_people/doctype/cit_person/cit_person.json:556
 msgid "This record's ID in the system it was imported from, so a later import updates it instead of adding it again."
 msgstr "이 기록을 가져온 원래 시스템에서의 ID입니다. 나중에 다시 가져올 때 새로 추가하지 않고 이 기록을 업데이트합니다."
 
@@ -34431,10 +34436,6 @@ msgstr "이 보고서에는 수정할 수 있는 잘못된 이메일 주소나 �
 #: churchit/portal/serving.py:157
 msgid "This request is not yours."
 msgstr "이 요청은 본인의 요청이 아닙니다."
-
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "이 헌금 내역서는 본인의 것이 아닙니다."
 
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
@@ -34701,7 +34702,7 @@ msgid "Times Attended"
 msgstr "출석 횟수"
 
 #. Label of the times_attended_90d (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:703
+#: churchit/cit_people/doctype/cit_person/cit_person.json:710
 msgid "Times Attended (90 Days)"
 msgstr "출석 횟수(90일)"
 
@@ -34711,7 +34712,7 @@ msgid "Times Memorized"
 msgstr "암송 횟수"
 
 #. Label of the times_served_90d (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:721
+#: churchit/cit_people/doctype/cit_person/cit_person.json:728
 msgid "Times Served (90 Days)"
 msgstr "봉사 횟수(90일)"
 
@@ -35159,7 +35160,6 @@ msgstr "총 지출"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "헌금 합계"
 
@@ -35669,7 +35669,7 @@ msgstr "{0}까지"
 #. Option for the 'Gender' (Select) field in DocType 'Cit Person'
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:86
 msgid "Unverified"
 msgstr ""
@@ -36894,12 +36894,12 @@ msgstr "AI가 위해 위험 가능성을 발견하면, Churchit은 즉시 그 �
 
 #. Description of the 'Membership Changed On' (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:501
+#: churchit/cit_people/doctype/cit_person/cit_person.json:508
 msgid "When the Membership last changed, from the record's history."
 msgstr "교인 등록이 마지막으로 바뀐 날로, 기록의 변경 이력에서 가져옵니다."
 
 #. Description of the 'Status Changed On' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:508
+#: churchit/cit_people/doctype/cit_person/cit_person.json:515
 msgid "When the Status last changed, from the record's history."
 msgstr "상태가 마지막으로 바뀐 날로, 기록의 변경 이력에서 가져옵니다."
 
@@ -37116,7 +37116,7 @@ msgid "Whether the alms are for a person or a family."
 msgstr "구제 대상이 교인인지 가족인지 나타냅니다."
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:234
+#: churchit/cit_people/doctype/cit_person/cit_person.json:235
 msgid "Whether this person still takes part in the church. A Death life event sets Inactive."
 msgstr "이 교인이 아직 교회 생활에 참여하는지를 나타냅니다. 사망 생애 기록을 추가하면 비활성으로 설정됩니다."
 
@@ -37226,7 +37226,7 @@ msgstr "이 기록의 대상입니다(예: 부부와 자녀, 또는 단체의 �
 
 #. Description of the 'Emergency Contact Name' (Data) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:575
+#: churchit/cit_people/doctype/cit_person/cit_person.json:582
 msgid "Who to call in an emergency, for someone with no household adult in Churchit, such as a visiting child."
 msgstr "방문한 어린이처럼 Churchit에 같은 가정의 성인이 없는 사람을 위해, 비상시 연락할 사람입니다."
 
@@ -37274,7 +37274,7 @@ msgid "Why a person is no longer active. Deceased is set by a Death life event, 
 msgstr "교인이 더 이상 활성이 아닌 이유입니다. 별세는 사망 생애 기록이, 다른 교회로 이명은 확인된 교인 이명(전출)이 설정합니다. 이 두 가지는 삭제하거나 이름을 바꿀 수 없습니다."
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:246
+#: churchit/cit_people/doctype/cit_person/cit_person.json:247
 msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
 msgstr "이 교인이 더 이상 활성이 아닌 이유입니다. 사망 생애 기록은 이 값을 별세로, 확인된 교인 이명(전출)은 다른 교회로 이명으로 설정합니다. 비활성 사유 목록에 사유를 직접 추가할 수 있습니다."
 
@@ -37432,9 +37432,13 @@ msgid "Work Phone Number"
 msgstr "직장 전화번호"
 
 #. Description of the 'Grade' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:658
+#: churchit/cit_people/doctype/cit_person/cit_person.json:665
 msgid "Worked out each day from Graduation Year and the month the school year starts in People Settings."
 msgstr "졸업 연도와 교인 설정의 학년 시작 월로 매일 계산합니다."
+
+#: churchit/cit_people/doctype/cit_person/cit_person.js:550
+msgid "Worked out from the relationships on the Family. To change one, open the Family."
+msgstr "가족에 기록된 관계에서 계산됩니다. 변경하려면 가족을 여십시오."
 
 #. Label of the workflow (Link) field in DocType 'Cit Follow-up Action Run'
 #. Label of the workflow (Link) field in DocType 'Cit Follow-up Card'
@@ -37553,7 +37557,7 @@ msgid "Years"
 msgstr "주년"
 
 #. Label of the marriage_years (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:319
+#: churchit/cit_people/doctype/cit_person/cit_person.json:326
 msgid "Years Married"
 msgstr "결혼 햇수"
 
@@ -38070,7 +38074,7 @@ msgstr "소속 교회가 churchit의 AI 기능에서 교회 기록을 제외하�
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "복사한 알림은 Churchit이 업데이트되어도 문구가 그대로 유지됩니다. 새 문구를 받으려면 기본 제공 알림을 다시 복제하십시오. 헌금 집계의 각 헌금자에게 보내는 영수증은 헌금 설정에서 설정합니다(<a href=\"/desk/manual%3A-finances\">재정 매뉴얼</a> 참조)."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "정보가 저장되었습니다."
 
@@ -38641,7 +38645,7 @@ msgstr "주소 {0}개가 숨은 참조(BCC)에 들어가므로, 아무도 다른
 msgid "{0} already belongs to {1}."
 msgstr "{0}은(는) 이미 {1}에 속해 있습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:784
+#: churchit/cit_people/doctype/cit_person/cit_person.py:824
 #, python-brace-format
 msgid "{0} already had a portal login. It is now linked to this person."
 msgstr "{0}에게 이미 포털 로그인 계정이 있었습니다. 이제 이 교인과 연결되었습니다."
@@ -38666,7 +38670,7 @@ msgstr "{0}에 이미 {1}의 지출이 포함되어 있으므로 총 지출이 �
 msgid "{0} already serves at {1} at the same time."
 msgstr "{0}은(는) 같은 시간에 이미 {1}에서 섬기고 있습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:348
+#: churchit/cit_people/doctype/cit_person/cit_person.py:388
 #, python-brace-format
 msgid "{0} and {1} are married to each other, so they are two people."
 msgstr "{0}와(과) {1}은(는) 서로 부부이므로 서로 다른 두 사람입니다."
@@ -38676,12 +38680,12 @@ msgstr "{0}와(과) {1}은(는) 서로 부부이므로 서로 다른 두 사람�
 msgid "{0} and {1} belong to different churches, so they cannot be merged."
 msgstr "{0}와(과) {1}은(는) 서로 다른 교회에 속해 있으므로 병합할 수 없습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:343
+#: churchit/cit_people/doctype/cit_person/cit_person.py:383
 #, python-brace-format
 msgid "{0} and {1} each have a Portal User. Remove one of them before you merge."
 msgstr "{0}와(과) {1} 모두 포털 사용자가 있습니다. 병합하기 전에 둘 중 하나를 제거하십시오."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:353
+#: churchit/cit_people/doctype/cit_person/cit_person.py:393
 #, python-brace-format
 msgid "{0} and {1} have different spouses. Correct one of them before you merge."
 msgstr "{0}와(과) {1}의 배우자가 서로 다릅니다. 병합하기 전에 둘 중 하나를 수정하십시오."
@@ -38715,7 +38719,7 @@ msgstr "{1}의 {0} 봉사 요청이 응답을 기다리고 있습니다."
 msgid "{0} attendee(s) added from event."
 msgstr "행사에서 참석자 {0}명을 추가했습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:585
+#: churchit/cit_people/doctype/cit_person/cit_person.py:625
 #, python-brace-format
 msgid "{0} belongs to a church you cannot see, so only that church can link it to a person."
 msgstr "{0}은(는) 볼 수 없는 교회에 속해 있으므로, 그 교회만 이를 교인과 연결할 수 있습니다."
@@ -38730,7 +38734,7 @@ msgstr "{0}은(는) 다른 교회 소속이므로 그 교회만 이 그룹에 �
 msgid "{0} belongs to another church, so only that church can add notes about them."
 msgstr "{0}은(는) 다른 교회에 속해 있으므로, 그 교회만 이 교인에 대한 메모를 추가할 수 있습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:501
+#: churchit/cit_people/doctype/cit_person/cit_person.py:541
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add people to it."
 msgstr "{0}은(는) 다른 교회에 속해 있으므로, 그 교회만 교인을 추가할 수 있습니다."
@@ -38760,7 +38764,7 @@ msgstr "{0}은(는) 다른 교회에 속하므로 그 교회만 이 행사의 �
 msgid "{0} belongs to another church, so only that church can give them a caregiver."
 msgstr "{0}은(는) 다른 교회에 속해 있으므로, 그 교회만 돌봄 담당자를 지정할 수 있습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:483
+#: churchit/cit_people/doctype/cit_person/cit_person.py:523
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can link them as a spouse."
 msgstr "{0}은(는) 다른 교회에 속해 있으므로, 그 교회만 배우자로 연결할 수 있습니다."
@@ -38775,7 +38779,7 @@ msgstr "{0}은(는) 다른 교회에 속해 있으므로, 그 교회만 이 교�
 msgid "{0} belongs to another church, so only that church can make its bulletin."
 msgstr "{0}은(는) 다른 교회 소속이므로 그 교회만 이 주보를 만들 수 있습니다."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:194
+#: churchit/cit_people/doctype/cit_family/cit_family.py:244
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can make them the primary contact."
 msgstr "{0}은(는) 다른 교회에 속해 있으므로, 그 교회만 이 사람을 대표 연락인으로 지정할 수 있습니다."
@@ -38860,7 +38864,7 @@ msgstr "{0}은(는) 다른 교회에 속하므로 그 교회만 작정 헌금을
 msgid "{0} belongs to another church, so only that church can take requests to join it."
 msgstr "{0}은(는) 다른 교회 소속이므로 그 교회만 이 그룹의 가입 요청을 받을 수 있습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:536
+#: churchit/cit_people/doctype/cit_person/cit_person.py:576
 #, python-brace-format
 msgid "{0} belongs to another church, so you cannot record a relationship with them."
 msgstr "{0}은(는) 다른 교회에 속해 있으므로, 그 교인과의 관계를 기록할 수 없습니다."
@@ -38886,7 +38890,7 @@ msgstr "다른 교회의 예약 {0}건"
 msgid "{0} by {1}"
 msgstr "{1}(으)로 {0}"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:773
+#: churchit/cit_people/doctype/cit_person/cit_person.py:813
 #, python-brace-format
 msgid "{0} can now sign in to the portal. An invitation email was sent to {1}."
 msgstr "이제 {0}은(는) 포털에 로그인할 수 있습니다. 초대 이메일을 {1}(으)로 보냈습니다."
@@ -39161,7 +39165,7 @@ msgstr "{0}은(는) 이미 이 행사에서 이 직책에 배정되어 있습니
 msgid "{0} is already on {1}. If this is the same person, update that record instead. If they share it, set Shared From on this row to {1}."
 msgstr "{0}은(는) 이미 {1}에 있습니다. 같은 사람이라면 대신 그 기록을 업데이트하십시오. 함께 쓰는 것이라면 이 행의 공유 출처를 {1}(으)로 설정하십시오."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:578
+#: churchit/cit_people/doctype/cit_person/cit_person.py:618
 #, python-brace-format
 msgid "{0} is already the Portal User of another person."
 msgstr "{0}은(는) 이미 다른 교인의 포털 사용자입니다."
@@ -39216,12 +39220,12 @@ msgstr "{0}은(는) 정원이 찼습니다."
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0}은(는) 정원이 찼습니다. 정원을 늘리거나 요청을 거부하십시오."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:244
+#: churchit/cit_people/doctype/cit_family/cit_family.py:294
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."
 msgstr "{0}은(는) {1} 가정에 속해 있습니다. 먼저 그 가정에서 제외하거나, 이 사람의 교인 기록을 열어 가족을 바꾸십시오."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:527
+#: churchit/cit_people/doctype/cit_person/cit_person.py:567
 #, python-brace-format
 msgid "{0} is in the same household. Record the relationship in the Family's Members table."
 msgstr "{0}은(는) 같은 가정에 있습니다. 관계는 가족의 구성원 표에 기록하십시오."
@@ -39230,6 +39234,11 @@ msgstr "{0}은(는) 같은 가정에 있습니다. 관계는 가족의 구성원
 #, python-brace-format
 msgid "{0} is larger than {1} MB."
 msgstr "{0}이(가) {1}MB보다 큽니다."
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:147
+#, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr "{0}님은 인물 양식에서 배우자로 연결되어 있으므로 관계는 {1}(으)로 유지됩니다. 변경하려면 {0}님의 인물 양식에서 배우자를 지우십시오."
 
 #: churchit/contacts.py:420
 #, python-brace-format
@@ -39246,7 +39255,7 @@ msgstr "{0}은(는) 보안 선교사로 표시되어 있습니다. 주보에 소
 msgid "{0} is no longer an enabled desk user, so nobody reviews the new requests of {1}."
 msgstr "{0}은(는) 더 이상 사용 설정된 데스크 사용자가 아니므로, {1}의 새 요청을 검토하는 사람이 없습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:689
+#: churchit/cit_people/doctype/cit_person/cit_person.py:729
 #, python-brace-format
 msgid "{0} is no longer recorded as the spouse of {1}."
 msgstr "{0}은(는) 더 이상 {1}의 배우자로 기록되어 있지 않습니다."
@@ -39383,7 +39392,7 @@ msgstr "{0}은(는) 온 교회에 공유되지 않아 인쇄할 수 없습니다
 msgid "{0} is now in the group."
 msgstr "{0}이(가) 그룹에 들어왔습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:662
+#: churchit/cit_people/doctype/cit_person/cit_person.py:702
 #, python-brace-format
 msgid "{0} is now recorded as the spouse of {1}."
 msgstr "{0}이(가) 이제 {1}의 배우자로 기록되었습니다."
@@ -39413,7 +39422,12 @@ msgstr "{0}은(는) 자동으로 설정되므로 이름을 바꿀 수 없습니�
 msgid "{0} is shared by every church. Only someone who works across every church can add, change or delete one."
 msgstr "{0}은(는) 모든 교회가 공유합니다. 모든 교회에 걸쳐 일하는 사람만 추가, 변경, 삭제할 수 있습니다."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:160
+#: churchit/cit_people/doctype/cit_family/cit_family.py:141
+#, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr "{0}님은 주 연락처이므로 관계는 비워 둡니다. 다른 구성원의 관계는 모두 이 사람을 기준으로 합니다."
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:210
 #, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0}이(가) 새 대표 연락인입니다. 가족 이름이 {1}에서 {2}(으)로 바뀌었고, 각 구성원의 관계는 이제 {0}과(와)의 관계입니다."
@@ -39668,7 +39682,7 @@ msgstr "더 이상 어떤 헌금자에게도 필요하지 않은 내역서 {0}�
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format
@@ -39689,6 +39703,11 @@ msgstr "{0}에서 사용하는 {1}은(는) 사람마다 채울 수 없습니다.
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0}이(가) 가정에 추가되었습니다."
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:153
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr "{2}님의 인물 양식에 연결된 배우자만 남편 또는 아내이므로 {0}님의 {1} 관계가 지워졌습니다."
 
 #: churchit/cit_ministries/recurrence.py:150
 #, python-brace-format
@@ -39725,7 +39744,7 @@ msgstr "{0}은(는) 이제 {1}에서 보내는 이메일을 받지 않습니다.
 msgid "{0} will no longer receive {1} emails from {2}."
 msgstr "{0}은(는) 이제 {2}에서 보내는 {1} 이메일을 받지 않습니다."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:205
+#: churchit/cit_people/doctype/cit_person/cit_person.js:206
 #, python-brace-format
 msgid "{0} works in {1}, not in {2}. Linking it to this person does not change that."
 msgstr "{0}은(는) {2}이(가) 아니라 {1}에서 작동합니다. 이 교인에 연결해도 바뀌지 않습니다."

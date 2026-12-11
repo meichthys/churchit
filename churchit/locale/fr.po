@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 10:47+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: fr\n"
@@ -529,8 +529,8 @@ msgstr "- <b>Contact</b> : les tables <b>Courriels</b>, <b>Numéros de télépho
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>Créer des données d'exemple</b> ajoute à votre église des personnes, des familles, des fonds et d'autres fiches fictifs, ainsi que des comptes de démonstration dont le mot de passe est leur adresse électronique."
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -2684,8 +2684,8 @@ msgstr "- L'accès au portail passe à la fiche conservée quand elle n'en a pas
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- Le contact principal et son conjoint sont nommés Mari et Épouse d'après le champ Conjoint de la personne. Le conjoint d'un membre qui n'a pas de relation en reçoit une d'après le membre, par exemple Belle-fille pour l'épouse d'un fils."
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
@@ -2958,8 +2958,8 @@ msgstr "- Quand vous ajoutez ou changez une adresse, Churchit envoie le texte de
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- Quand vous changez le contact principal, la famille est renommée, et chaque relation devient la relation avec le nouveau contact principal. Une relation que Churchit ne peut pas déduire est effacée, et un message nomme les membres à régler à la main."
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -6867,8 +6867,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Ce que l'IA ne fai
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">Supprimer toutes les données</span><br>Supprimer toutes les données supprime aussi les fiches que vous avez ajoutées vous-même. Retirez les données d'exemple avant que l'église commence à utiliser le site. N'utilisez pas de données d'exemple sur un site que l'on peut atteindre depuis Internet, car chaque compte de démonstration a son adresse électronique comme mot de passe."
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -7844,7 +7844,7 @@ msgid "A clear photo of one card, taken from above. It stays a private file."
 msgstr "Une photo nette d'une seule carte, prise du dessus. Elle reste un fichier privé."
 
 #. Description of the 'Background Check' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:814
+#: churchit/cit_people/doctype/cit_person/cit_person.json:821
 msgid "A cleared check past its expiry date shows as Expired."
 msgstr "Une vérification favorable dont la date d'expiration est passée s'affiche comme Expiré."
 
@@ -8120,7 +8120,7 @@ msgid "A local model can take several minutes."
 msgstr "Un modèle local peut prendre plusieurs minutes."
 
 #. Description of the 'Previous Last Name' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:478
+#: churchit/cit_people/doctype/cit_person/cit_person.json:485
 msgid "A maiden name or other earlier last name. A search for the person finds it."
 msgstr "Un nom de jeune fille ou un autre ancien nom de famille. Une recherche de la personne le trouve."
 
@@ -8716,7 +8716,7 @@ msgid "A text goes to each person's primary phone number, and only to people who
 msgstr "Un SMS est envoyé au numéro de téléphone principal de chaque personne, et seulement aux personnes qui ont accepté les SMS (voir Consentement). Quand <b>SMS</b> n'est pas coché sur le numéro principal, par exemple pour une ligne fixe, la personne ne reçoit pas de SMS. Pour envoyer plutôt le SMS à son premier numéro qui reçoit les SMS, cochez <b>Envoyer les SMS à un autre numéro quand le principal ne peut pas en recevoir</b> dans l'onglet Paramètres de l'église. Pour envoyer des SMS, un utilisateur doit être gestionnaire système ou avoir un rôle dans les <b>Rôles autorisés</b> des Paramètres SMS."
 
 #. Description of the 'Prefix' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:449
+#: churchit/cit_people/doctype/cit_person/cit_person.json:456
 msgid "A title such as Mr., Mrs., Dr. or Rev."
 msgstr "Un titre comme M., Mme, Dr ou Pasteur."
 
@@ -8835,7 +8835,7 @@ msgstr "Les Paramètres IA ne contrôlent pas ces applications. Pour chacune de 
 #. Label of the ai_status (HTML) field in DocType 'Cit Church'
 #. Label of the ai_status (HTML) field in DocType 'Cit Person'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:211
-#: churchit/cit_people/doctype/cit_person/cit_person.json:381
+#: churchit/cit_people/doctype/cit_person/cit_person.json:388
 msgid "AI Status"
 msgstr "Statut IA"
 
@@ -8875,7 +8875,7 @@ msgstr "L'IA rédige les textes alternatifs et les descriptions uniquement pour 
 msgid "AI explains only churchit's script reports."
 msgstr "L'IA explique uniquement les rapports de script de Churchit."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "Fonctionnalités IA"
 
@@ -9110,7 +9110,7 @@ msgstr "Actions à mener"
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:100
 #: churchit/cit_people/doctype/cit_group/cit_group.js:26
 #: churchit/cit_people/doctype/cit_group/cit_group.js:41
-#: churchit/cit_people/doctype/cit_person/cit_person.js:133
+#: churchit/cit_people/doctype/cit_person/cit_person.js:134
 #: churchit/cit_people/page/rolodex/rolodex.js:1117
 #: churchit/cit_people/page/rolodex/rolodex.js:1119
 #: churchit/cit_study/doctype/cit_sermon/cit_sermon.js:232
@@ -9118,7 +9118,7 @@ msgstr "Actions à mener"
 msgid "Actions"
 msgstr "Actions"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:193
+#: churchit/cit_people/doctype/cit_person/cit_person.js:194
 #, python-brace-format
 msgid "Actions > Limit Login to {0} changes that."
 msgstr "Actions > Limiter la connexion à {0} permet de changer cela."
@@ -9255,7 +9255,7 @@ msgstr "Ajouter une famille"
 msgid "Add Person"
 msgstr "Ajouter une personne"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:341
+#: churchit/cit_people/doctype/cit_person/cit_person.js:342
 msgid "Add Person Note"
 msgstr "Ajouter une note sur la personne"
 
@@ -9440,7 +9440,7 @@ msgstr "Ajoutez d'abord un type de dépense avec un fonds que votre église peut
 msgid "Add an email address"
 msgstr "Ajouter une adresse électronique"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:750
+#: churchit/cit_people/doctype/cit_person/cit_person.py:790
 msgid "Add an email address on the Details tab before inviting this person to the portal."
 msgstr "Ajoutez une adresse électronique dans l'onglet Détails avant d'inviter cette personne sur le portail."
 
@@ -9663,7 +9663,7 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:214
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:136
 #: churchit/cit_people/doctype/cit_family/cit_family.json:53
-#: churchit/cit_people/doctype/cit_person/cit_person.json:191
+#: churchit/cit_people/doctype/cit_person/cit_person.json:192
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:42
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:158
 #: churchit/cit_people/sidebar/people/people.json:939
@@ -9701,7 +9701,7 @@ msgstr "Ajoute des églises annexes. Chaque utilisateur ne voit alors que les fi
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:39
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:84
-#: churchit/cit_people/doctype/cit_person/cit_person.json:644
+#: churchit/cit_people/doctype/cit_person/cit_person.json:651
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:61
 msgid "Adult"
 msgstr "Adulte"
@@ -9774,7 +9774,7 @@ msgid "After this date the request leaves the prayer lists. Leave blank to keep 
 msgstr "Après cette date, la demande quitte les listes de prière. Laissez vide pour la garder."
 
 #. Label of the age (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:162
+#: churchit/cit_people/doctype/cit_person/cit_person.json:163
 msgid "Age"
 msgstr "Âge"
 
@@ -9893,14 +9893,10 @@ msgstr "Toutes les demandes de prière"
 msgid "All sermons"
 msgstr "Toutes les prédications"
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "Tous les relevés"
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
-#: churchit/cit_people/doctype/cit_person/cit_person.json:214
+#: churchit/cit_people/doctype/cit_person/cit_person.json:215
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:122
 #: frontend/src/pages/household/PersonalDetailsPage.vue:100
 msgid "Allergies"
@@ -10057,8 +10053,7 @@ msgstr "Modifié à partir de"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -10318,7 +10313,7 @@ msgstr "Anniversaires de mariage de la semaine"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:240
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:152
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:141
-#: churchit/cit_people/doctype/cit_person/cit_person.json:302
+#: churchit/cit_people/doctype/cit_person/cit_person.json:309
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:107
 #: churchit/cit_people/page/rolodex/rolodex.js:454
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:28
@@ -10621,7 +10616,7 @@ msgstr "Demander à quelqu'un d'autre"
 msgid "Ask a System Manager"
 msgstr "Demander à un gestionnaire système"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:97
+#: churchit/cit_people/doctype/cit_person/cit_person.py:98
 msgid "Ask a System Manager to set up outgoing email."
 msgstr "Demandez à un gestionnaire système de configurer l'envoi des courriels."
 
@@ -10690,7 +10685,7 @@ msgstr "Demander aux personnes de la liste de chaque poste de pourvoir les place
 msgid "Ask someone else"
 msgstr "Demander à quelqu'un d'autre"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:212
+#: churchit/cit_people/doctype/cit_person/cit_person.js:213
 #, python-brace-format
 msgid "Ask someone who works across every church to limit it to {0}."
 msgstr "Demandez à une personne qui travaille dans toutes les églises de le limiter à {0}."
@@ -11227,13 +11222,13 @@ msgid "Background"
 msgstr "Arrière-plan"
 
 #. Label of the background_check_status (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:817
+#: churchit/cit_people/doctype/cit_person/cit_person.json:824
 msgid "Background Check"
 msgstr "Vérification des antécédents"
 
 #. Label of the background_check_expires_on (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:825
+#: churchit/cit_people/doctype/cit_person/cit_person.json:832
 msgid "Background Check Expires"
 msgstr "Expiration de la vérification des antécédents"
 
@@ -11242,12 +11237,12 @@ msgstr "Expiration de la vérification des antécédents"
 msgid "Background Check Types"
 msgstr "Types de vérification des antécédents"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:253
+#: churchit/cit_people/doctype/cit_person/cit_person.js:254
 #, python-brace-format
 msgid "Background Check: {0} ({1})"
 msgstr "Vérification des antécédents : {0} ({1})"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:269
+#: churchit/cit_people/doctype/cit_person/cit_person.js:270
 #, python-brace-format
 msgid "Background Check: {0} ({1}) until {2}"
 msgstr "Vérification des antécédents : {0} ({1}) jusqu'au {2}"
@@ -11475,24 +11470,24 @@ msgstr "Traductions de la Bible, séries de prédications, prédications et feui
 #: churchit/cit_ministries/page/check_in/check_in.js:1156
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:44
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:136
-#: churchit/cit_people/doctype/cit_person/cit_person.json:595
+#: churchit/cit_people/doctype/cit_person/cit_person.json:602
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:34
 msgid "Birth Date"
 msgstr "Date de naissance"
 
 #. Label of the birth_day (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:619
+#: churchit/cit_people/doctype/cit_person/cit_person.json:626
 msgid "Birth Day"
 msgstr "Jour de naissance"
 
 #. Label of the birth_month (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:612
+#: churchit/cit_people/doctype/cit_person/cit_person.json:619
 msgid "Birth Month"
 msgstr "Mois de naissance"
 
 #. Description of the 'Life Events' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:254
+#: churchit/cit_people/doctype/cit_person/cit_person.json:255
 msgid "Birth, baptism, marriage, death, salvation, etc."
 msgstr "Naissance, baptême, mariage, décès, conversion, etc."
 
@@ -11512,7 +11507,7 @@ msgstr "Date de naissance"
 #: churchit/cit_people/contact_cards.py:255
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:224
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:142
-#: churchit/cit_people/doctype/cit_person/cit_person.json:605
+#: churchit/cit_people/doctype/cit_person/cit_person.json:612
 #: churchit/cit_people/page/rolodex/rolodex.js:453
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:23
 #: churchit/cit_people/report/people/people.py:45
@@ -11904,7 +11899,7 @@ msgid "CCLI Song # {0}, CCLI License # {1}"
 msgstr "Chant CCLI n° {0}, licence CCLI n° {1}"
 
 #. Description of the 'Age' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:159
+#: churchit/cit_people/doctype/cit_person/cit_person.json:160
 msgid "Calculated from the Birth event in Life Events, up to the Death event when there is one."
 msgstr "Calculé à partir de l'événement Naissance dans Événements de vie, jusqu'à l'événement Décès s'il y en a un."
 
@@ -11968,7 +11963,7 @@ msgstr "Pouvez-vous servir ?"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12113,7 +12108,7 @@ msgstr "Des cartes sont déjà revenues, donc ce que les cartes affichent ne peu
 
 #. Group in Cit Person's connections
 #. Label of a Sidebar Item
-#: churchit/cit_people/doctype/cit_person/cit_person.json:958
+#: churchit/cit_people/doctype/cit_person/cit_person.json:965
 #: churchit/cit_people/sidebar/people/people.json:130
 #: frontend/src/pages/care/AlmsRequestsPage.vue:3
 #: frontend/src/pages/care/CareRequestsPage.vue:2
@@ -12138,7 +12133,7 @@ msgid "Care Board"
 msgstr "Tableau d'accompagnement"
 
 #. Label of the care_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:791
+#: churchit/cit_people/doctype/cit_person/cit_person.json:798
 msgid "Care Figures"
 msgstr "Chiffres de l'accompagnement"
 
@@ -12511,7 +12506,7 @@ msgstr "Vérifiez vos informations et modifiez ce qui n'est plus à jour. Ce lie
 #. Title of an Onboarding Step
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_ministries/onboarding_step/check_in_settings/check_in_settings.json:20
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Check-In"
 msgstr "Pointage"
 
@@ -12657,7 +12652,7 @@ msgstr "Vérifications nécessaires"
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:39
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:84
-#: churchit/cit_people/doctype/cit_person/cit_person.json:644
+#: churchit/cit_people/doctype/cit_person/cit_person.json:651
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:28
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:119
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:61
@@ -12788,12 +12783,12 @@ msgid "Choose a person"
 msgstr "Choisir une personne"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "Choisissez une image de moins de 5 Mo."
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "Choisissez une image."
 
@@ -13064,7 +13059,7 @@ msgstr "Personnes choisies"
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:56
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:47
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:31
-#: churchit/cit_people/doctype/cit_person/cit_person.json:153
+#: churchit/cit_people/doctype/cit_person/cit_person.json:154
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:46
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:39
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:39
@@ -13127,7 +13122,7 @@ msgstr "Calendrier de l'église"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:228
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:79
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:79
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1115
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1122
 #: churchit/cit_people/doctype/cit_skill/cit_skill.json:89
 msgid "Church Check-In"
 msgstr "Pointage de l'église"
@@ -13183,7 +13178,7 @@ msgstr "Les fonctionnalités de l'église s'appliquent à toutes les églises. S
 #. Label of the church_fields_tab (Tab Break) field in DocType 'Cit Family'
 #. Label of the church_fields_tab (Tab Break) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:93
-#: churchit/cit_people/doctype/cit_person/cit_person.json:832
+#: churchit/cit_people/doctype/cit_person/cit_person.json:839
 msgid "Church Fields"
 msgstr "Champs de l'église"
 
@@ -13206,7 +13201,7 @@ msgstr "Champs de l'église"
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:185
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:329
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:278
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1154
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1161
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:175
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:143
 msgid "Church Finance"
@@ -13363,7 +13358,7 @@ msgstr "Vie de l'église"
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:87
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:256
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:212
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1081
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1088
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:138
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:67
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:45
@@ -13494,7 +13489,7 @@ msgstr "Les utilisateurs du secrétariat de l'église rédigent les courriels de
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:175
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:116
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:101
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1169
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1176
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:158
 #: churchit/cit_people/doctype/cit_visitation_log/cit_visitation_log.json:161
 #: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:137
@@ -13542,7 +13537,7 @@ msgstr "Les utilisateurs Accompagnement pastoral de l'église, Gestionnaire de l
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:152
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:111
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:95
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1106
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1113
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:148
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:134
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.json:154
@@ -13633,7 +13628,7 @@ msgstr "Postes de l'église"
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:106
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:107
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:218
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1097
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1104
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:167
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:77
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:60
@@ -13686,7 +13681,7 @@ msgstr "Tâches de l'église"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:233
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:117
 #: churchit/cit_people/doctype/cit_life_event_type/cit_life_event_type.json:51
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1088
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1095
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:52
 #: churchit/cit_people/doctype/cit_visit_type/cit_visit_type.json:51
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:244
@@ -13730,7 +13725,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "Postes de l'église imprimés dans la section des responsables, dans cet ordre, avec les personnes qui les occupent actuellement."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "Le personnel de l'église continue de lire vos informations dans le système de l'église, et le personnel qui utilise une conversation IA ou sa propre application IA lit ce que ses droits lui permettent de lire."
 
@@ -14017,7 +14012,7 @@ msgstr "Les boutons et les suggestions IA propres à Churchit envoient les fiche
 
 #. Description of the 'Keep Out of Churchit's AI Features' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:371
+#: churchit/cit_people/doctype/cit_person/cit_person.json:378
 msgid "Churchit's own AI features (Brief Me, Draft Note, Explain and suggestions on new requests) leave this person out. Members can set this themselves on their Personal Details page. Only the person, a parent of a child, or a System Manager can clear it. Staff still read the person's details in the desk, and staff who use Flow chats or their own AI app read what their rights allow."
 msgstr "Les fonctionnalités IA propres à Churchit (Me résumer, Rédiger une note, Expliquer et les suggestions sur les nouvelles demandes) excluent cette personne. Les membres peuvent régler cela eux-mêmes sur leur page Informations personnelles. Seuls la personne, un parent de l'enfant ou un gestionnaire système peuvent décocher cette case. Le personnel lit toujours les informations de la personne dans le bureau, et le personnel qui utilise les discussions Flow ou sa propre application IA lit ce que ses droits lui permettent."
 
@@ -14667,7 +14662,7 @@ msgid "Cit People Settings"
 msgstr "Paramètres des personnes"
 
 #. Name of a DocType
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1056
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1063
 msgid "Cit Person"
 msgstr "Personne"
 
@@ -14954,7 +14949,7 @@ msgstr "Effacer la recherche et les filtres"
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Cleared"
 msgstr "Favorable"
 
@@ -15358,7 +15353,7 @@ msgstr "Les applications connectées gardent leurs jetons, et les clés API cont
 #. Title of the connection-card Web Form
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:59
 #: churchit/cit_people/doctype/cit_follow_up_trigger/cit_follow_up_trigger.json:21
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: churchit/cit_people/history.py:133
 #: churchit/cit_people/web_form/connection_card/connection_card.json:35
 #: churchit/cit_website/pages.py:49
@@ -15392,7 +15387,7 @@ msgstr "Statut de lien avec l'église"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:307
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:116
 #: churchit/cit_people/doctype/cit_group/cit_group.json:220
-#: churchit/cit_people/doctype/cit_person/cit_person.json:438
+#: churchit/cit_people/doctype/cit_person/cit_person.json:445
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:56
 msgid "Connections"
 msgstr "Connexions"
@@ -15406,7 +15401,7 @@ msgstr "Connexions"
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:113
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:114
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:292
-#: churchit/cit_people/doctype/cit_person/cit_person.json:174
+#: churchit/cit_people/doctype/cit_person/cit_person.json:175
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:76
 #: churchit/cit_website/pages.py:36 churchit/www/contact.html:59
 msgid "Contact"
@@ -15462,7 +15457,7 @@ msgid "Contact Verifications"
 msgstr "Vérifications des coordonnées"
 
 #. Label of the contact_verified_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:518
+#: churchit/cit_people/doctype/cit_person/cit_person.json:525
 msgid "Contact Verified On"
 msgstr "Coordonnées vérifiées le"
 
@@ -15529,7 +15524,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "Relevé des contributions"
 
@@ -15542,7 +15536,6 @@ msgstr "Contributions"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "Contributions de"
 
@@ -15979,7 +15972,6 @@ msgstr "Importations de données"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "Date"
 
@@ -16108,13 +16100,13 @@ msgid "Debit"
 msgstr "Débit"
 
 #. Label of the is_deceased (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:670
+#: churchit/cit_people/doctype/cit_person/cit_person.json:677
 #: churchit/cit_people/search.py:108 churchit/cit_people/search.py:112
 msgid "Deceased"
 msgstr "Décédé"
 
 #. Label of the deceased_date (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:677
+#: churchit/cit_people/doctype/cit_person/cit_person.json:684
 msgid "Deceased Date"
 msgstr "Date du décès"
 
@@ -16430,7 +16422,7 @@ msgstr "Description :"
 #. Option for the 'How' (Select) field in DocType 'Cit Communication Consent'
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:106
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: frontend/src/navigation.ts:103
 msgid "Desk"
 msgstr "Bureau"
@@ -16469,7 +16461,7 @@ msgstr "Détail"
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:114
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:106
 #: churchit/cit_people/doctype/cit_group/cit_group.json:206
-#: churchit/cit_people/doctype/cit_person/cit_person.json:837
+#: churchit/cit_people/doctype/cit_person/cit_person.json:844
 #: churchit/cit_prayers/report/active_prayer_list/active_prayer_list.py:30
 #: churchit/cit_prayers/report/prayer_requests_recently_answered/prayer_requests_recently_answered.py:34
 #: churchit/cit_prayers/report/prayer_requests_recently_created/prayer_requests_recently_created.py:38
@@ -16483,7 +16475,7 @@ msgstr "Détails"
 msgid "Details Saved"
 msgstr "Informations enregistrées"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:330
+#: churchit/cit_people/doctype/cit_person/cit_person.js:331
 #, python-brace-format
 msgid "Details link sent to {0}"
 msgstr "Lien de mise à jour des informations envoyé à {0}"
@@ -16531,7 +16523,7 @@ msgid "Directory"
 msgstr "Annuaire"
 
 #. Label of the directory_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:906
+#: churchit/cit_people/doctype/cit_person/cit_person.json:913
 msgid "Directory and Portal"
 msgstr "Annuaire et portail"
 
@@ -16573,7 +16565,7 @@ msgid "Display Label"
 msgstr "Libellé affiché"
 
 #. Label of the display_name (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:488
+#: churchit/cit_people/doctype/cit_person/cit_person.json:495
 msgid "Display Name"
 msgstr "Nom affiché"
 
@@ -17097,7 +17089,7 @@ msgstr "Em"
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:10
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:163
 #: churchit/cit_people/doctype/cit_family/cit_family_list.js:15
-#: churchit/cit_people/doctype/cit_person/cit_person.json:861
+#: churchit/cit_people/doctype/cit_person/cit_person.json:868
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:77
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:146
 #: churchit/cit_people/page/rolodex/rolodex.js:947
@@ -17125,7 +17117,7 @@ msgstr "Em"
 msgid "Email"
 msgstr "Courriel"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:94
+#: churchit/cit_people/doctype/cit_person/cit_person.py:95
 msgid "Email Account"
 msgstr "Compte Email"
 
@@ -17179,8 +17171,8 @@ msgstr "Lien dans un courriel"
 msgid "Email Me Church News and Events"
 msgstr "M'envoyer par courriel les nouvelles et activités de l'église"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:305
-#: churchit/cit_people/doctype/cit_person/cit_person.py:744
+#: churchit/cit_people/doctype/cit_person/cit_person.js:306
+#: churchit/cit_people/doctype/cit_person/cit_person.py:784
 msgid "Email Not Configured"
 msgstr "Courriel non configuré"
 
@@ -17284,7 +17276,7 @@ msgstr "Envoyé par courriel le"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:162
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:124
 #: churchit/cit_people/doctype/cit_family/cit_family.json:65
-#: churchit/cit_people/doctype/cit_person/cit_person.json:179
+#: churchit/cit_people/doctype/cit_person/cit_person.json:180
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:40
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:151
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:149
@@ -17314,13 +17306,13 @@ msgstr "Contact d'urgence"
 
 #. Label of the emergency_contact_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_ministries/page/check_in/check_in.js:1187
-#: churchit/cit_people/doctype/cit_person/cit_person.json:578
+#: churchit/cit_people/doctype/cit_person/cit_person.json:585
 msgid "Emergency Contact Name"
 msgstr "Nom du contact d'urgence"
 
 #. Label of the emergency_contact_phone (Data) field in DocType 'Cit Person'
 #: churchit/cit_ministries/page/check_in/check_in.js:1193
-#: churchit/cit_people/doctype/cit_person/cit_person.json:586
+#: churchit/cit_people/doctype/cit_person/cit_person.json:593
 msgid "Emergency Contact Phone"
 msgstr "Téléphone du contact d'urgence"
 
@@ -17458,11 +17450,11 @@ msgstr "Total saisi"
 #. Label of the envelope_number (Data) field in DocType 'Cit People Import'
 #. Label of the envelope_number (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:166
-#: churchit/cit_people/doctype/cit_person/cit_person.json:561
+#: churchit/cit_people/doctype/cit_person/cit_person.json:568
 msgid "Envelope Number"
 msgstr "Numéro d'enveloppe"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:562
+#: churchit/cit_people/doctype/cit_person/cit_person.py:602
 #, python-brace-format
 msgid "Envelope number {0} already belongs to {1}."
 msgstr "Le numéro d'enveloppe {0} appartient déjà à {1}."
@@ -17649,7 +17641,7 @@ msgstr "Rapport des rencontres"
 
 #. Description of the 'Times Attended (90 Days)' (Int) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:700
+#: churchit/cit_people/doctype/cit_person/cit_person.json:707
 msgid "Events attended as Confirmed, Assumed or Checked-In."
 msgstr "Rencontres avec une présence Confirmé, Supposé ou Pointé."
 
@@ -17834,7 +17826,7 @@ msgstr "Toute personne qui converse avec un agent doté de la base de connaissan
 msgid "Everyone who uses an agent can read what its knowledge copied."
 msgstr "Toute personne qui utilise un agent peut lire ce que ses connaissances ont copié."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:472
+#: churchit/cit_people/doctype/cit_person/cit_person.js:473
 #, python-brace-format
 msgid "Everything that names {0} moves to this person, and {0} is deleted. This person keeps their own details, except the ones you choose below, and gets the ones they do not have from {0}. You cannot undo a merge."
 msgstr "Tout ce qui mentionne {0} passe à cette personne, et la fiche de {0} est supprimée. Cette personne garde ses propres informations, sauf celles que vous choisissez ci-dessous, et reçoit de {0} celles qu'elle n'a pas. Vous ne pouvez pas annuler une fusion."
@@ -17965,7 +17957,7 @@ msgstr "Les dépenses puisent dans un fonds et peuvent être attribuées à un m
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Expired"
 msgstr "Expiré"
 
@@ -18094,7 +18086,7 @@ msgstr "Familles"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.js:34
 #: churchit/cit_people/doctype/cit_authorized_pickup/cit_authorized_pickup.json:22
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:40
-#: churchit/cit_people/doctype/cit_person/cit_person.json:200
+#: churchit/cit_people/doctype/cit_person/cit_person.json:201
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:36
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:21
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:48
@@ -18177,7 +18169,7 @@ msgstr "Pourcentage des frais"
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:113
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:60
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:100
@@ -18378,7 +18370,7 @@ msgid "First"
 msgstr "Première"
 
 #. Label of the first_attended_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:689
+#: churchit/cit_people/doctype/cit_person/cit_person.json:696
 msgid "First Attended"
 msgstr "Première présence"
 
@@ -18393,7 +18385,7 @@ msgstr "Première rencontre"
 
 #. Label of the first_gift_on (Date) field in DocType 'Cit Person'
 #: churchit/cit_finances/report/first_time_givers/first_time_givers.py:28
-#: churchit/cit_people/doctype/cit_person/cit_person.json:763
+#: churchit/cit_people/doctype/cit_person/cit_person.json:770
 msgid "First Gift"
 msgstr "Premier don"
 
@@ -18419,7 +18411,7 @@ msgstr "Montant du premier don"
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:21
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:8
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:95
-#: churchit/cit_people/doctype/cit_person/cit_person.json:128
+#: churchit/cit_people/doctype/cit_person/cit_person.json:129
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:74
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:72
 #: churchit/cit_people/web_form/connection_card/connection_card.json:46
@@ -18591,7 +18583,7 @@ msgstr "Suivi nécessaire"
 #. Connection Card'
 #. Group in Cit Person's connections
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:150
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1033
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1040
 msgid "Follow-up"
 msgstr "Suivi"
 
@@ -18715,7 +18707,7 @@ msgstr "Pour : {0}"
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #. Title of the form Web Form
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: churchit/cit_setup/web_form/form/form.json:33
 msgid "Form"
 msgstr "Formulaire"
@@ -18937,7 +18929,7 @@ msgid "From Fund"
 msgstr "Fonds d'origine"
 
 #. Description of the 'Last Served' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:711
+#: churchit/cit_people/doctype/cit_person/cit_person.json:718
 msgid "From accepted ministry team assignments."
 msgstr "D'après les affectations acceptées aux équipes de service."
 
@@ -18947,13 +18939,13 @@ msgid "From the church"
 msgstr "De la part de l'église"
 
 #. Description of the 'Life Stage' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:639
+#: churchit/cit_people/doctype/cit_person/cit_person.json:646
 msgid "From the household role in the Family, or else from the age."
 msgstr "D'après le rôle dans le foyer indiqué dans la famille, ou à défaut d'après l'âge."
 
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:725
+#: churchit/cit_people/doctype/cit_person/cit_person.json:732
 msgid "From the ministry team positions that list this person."
 msgstr "D'après les postes d'équipe de service où figure cette personne."
 
@@ -18969,7 +18961,7 @@ msgstr "Plein"
 #. Label of the full_name (Data) field in DocType 'Cit Connection Card'
 #. Label of the full_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:52
-#: churchit/cit_people/doctype/cit_person/cit_person.json:142
+#: churchit/cit_people/doctype/cit_person/cit_person.json:143
 msgid "Full Name"
 msgstr "Nom complet"
 
@@ -19003,7 +18995,6 @@ msgstr "Nom complet"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "Fonds"
 
@@ -19129,7 +19120,7 @@ msgid "GL Journal"
 msgstr "Journal GL"
 
 #. Description of the 'Lapsed Giver' (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:780
+#: churchit/cit_people/doctype/cit_person/cit_person.json:787
 msgid "Gave in the last 12 months, but not in the last 90 days."
 msgstr "A donné au cours des 12 derniers mois, mais pas au cours des 90 derniers jours."
 
@@ -19142,7 +19133,7 @@ msgstr "A donné au cours des 12 derniers mois, mais pas au cours des 90 dernier
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:73
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:129
-#: churchit/cit_people/doctype/cit_person/cit_person.json:402
+#: churchit/cit_people/doctype/cit_person/cit_person.json:409
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:112
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:59
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:35
@@ -19211,7 +19202,7 @@ msgstr "Le don {0} est déjà importé."
 
 #. Description of the 'Giving Figures' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:755
+#: churchit/cit_people/doctype/cit_person/cit_person.json:762
 msgid "Gifts on submitted collections at this person's church, paid online gifts included. Only finance users see this section."
 msgstr "Dons des collectes validées de l'église de cette personne, dons en ligne payés compris. Seuls les utilisateurs des finances voient cette section."
 
@@ -19309,7 +19300,6 @@ msgstr "Accordé"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "Donné par"
 
@@ -19350,16 +19340,17 @@ msgstr "Donne à votre église un site web avec ses événements, ses prédicati
 #: churchit/cit_finances/onboarding_step/giving_settings/giving_settings.json:20
 #: churchit/cit_finances/sidebar/finances/finances.json:146
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:711
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1003
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1010
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "Dons"
 
 #. Label of the giving_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:758
+#: churchit/cit_people/doctype/cit_person/cit_person.json:765
 msgid "Giving Figures"
 msgstr "Chiffres des dons"
 
@@ -19377,10 +19368,11 @@ msgstr "Les paramètres des dons font fonctionner la page web publique /give : i
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "Relevés de dons"
 
@@ -19478,7 +19470,7 @@ msgid "Grace Baptist Church"
 msgstr "Église baptiste de la Grâce"
 
 #. Label of the grade (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:661
+#: churchit/cit_people/doctype/cit_person/cit_person.json:668
 msgid "Grade"
 msgstr "Année scolaire"
 
@@ -19561,7 +19553,7 @@ msgid "Grades move up on the first day of this month."
 msgstr "Chacun passe à l'année scolaire suivante le premier jour de ce mois."
 
 #. Label of the graduation_year (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:652
+#: churchit/cit_people/doctype/cit_person/cit_person.json:659
 msgid "Graduation Year"
 msgstr "Année de fin d'études"
 
@@ -19618,7 +19610,7 @@ msgid "Group Attendance"
 msgstr "Présence aux groupes"
 
 #. Label of the group_count (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:744
+#: churchit/cit_people/doctype/cit_person/cit_person.json:751
 msgid "Group Count"
 msgstr "Nombre de groupes"
 
@@ -19707,7 +19699,7 @@ msgstr "Le groupe {0} appartient à une autre église."
 #: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:76
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:79
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/cit_people/doctype/cit_person/cit_person.json:750
+#: churchit/cit_people/doctype/cit_person/cit_person.json:757
 #: churchit/cit_people/onboarding_step/group/group.json:20
 #: churchit/cit_people/page/rolodex/rolodex.js:448
 #: churchit/cit_people/report/church_directory_report/church_directory.html:654
@@ -19807,7 +19799,7 @@ msgid "Heading"
 msgstr "Titre"
 
 #. Label of the health_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:872
+#: churchit/cit_people/doctype/cit_person/cit_person.json:879
 msgid "Health and Emergency"
 msgstr "Santé et urgence"
 
@@ -19876,13 +19868,13 @@ msgid "Hide Non Active People"
 msgstr "Masquer les personnes non actives"
 
 #. Label of the hide_from_directory (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:336
+#: churchit/cit_people/doctype/cit_person/cit_person.json:343
 msgid "Hide from Directory and Bulletin"
 msgstr "Masquer de l'annuaire et du bulletin"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "Me masquer dans l'annuaire des membres"
 
@@ -20041,7 +20033,10 @@ msgstr "Heures"
 
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the household_html (HTML) field in DocType 'Cit Person'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:110
+#: churchit/cit_people/doctype/cit_person/cit_person.js:548
+#: churchit/cit_people/doctype/cit_person/cit_person.json:286
 msgid "Household"
 msgstr "Foyer"
 
@@ -20102,7 +20097,6 @@ msgstr "Foyer regroupe les dons de toutes les personnes d'une famille sur un seu
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "Relevé du foyer"
 
@@ -20124,7 +20118,7 @@ msgid "How Did You Hear About Us?"
 msgstr "Comment nous avez-vous connus ?"
 
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:536
+#: churchit/cit_people/doctype/cit_person/cit_person.json:543
 msgid "How They Heard"
 msgstr "Comment elle a connu l'église"
 
@@ -20218,17 +20212,17 @@ msgid "How the Check-In Station prints name tags: which printer path to use, the
 msgstr "Comment le poste de pointage imprime les badges : le mode d'impression à utiliser, la taille de l'étiquette, et si les badges portent un code de récupération et les allergies de la personne."
 
 #. Description of the 'How They Heard' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:533
+#: churchit/cit_people/doctype/cit_person/cit_person.json:540
 msgid "How the person heard of the church, from their first Connection Card."
 msgstr "Comment la personne a connu l'église, d'après sa première carte de bienvenue."
 
 #. Description of the 'Membership' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:220
+#: churchit/cit_people/doctype/cit_person/cit_person.json:221
 msgid "How this person is connected to the church. A new Membership life event sets Member."
 msgstr "Le lien de cette personne avec l'église. Un nouvel événement de vie Appartenance la passe à Membre."
 
 #. Description of the 'Source' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:523
+#: churchit/cit_people/doctype/cit_person/cit_person.json:530
 msgid "How this person was first added: in the desk, by a Data Import, at the Check-In Station or from a Connection Card. Blank for people added before Churchit recorded it."
 msgstr "Comment cette personne a été ajoutée la première fois : dans le bureau, par une importation de données, au poste de pointage ou depuis une carte de bienvenue. Vide pour les personnes ajoutées avant que Churchit ne l'enregistre."
 
@@ -20303,7 +20297,7 @@ msgstr "Je suis nouveau"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "II"
@@ -20315,7 +20309,7 @@ msgstr "II"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "III"
@@ -20333,7 +20327,7 @@ msgstr "Adresse IP ou nom d'hôte de l'imprimante Zebra (voir l'étiquette de co
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "IV"
@@ -20456,7 +20450,7 @@ msgstr "Écart"
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:106
 #: churchit/cit_ministries/doctype/cit_song/cit_song_list.js:43
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Import"
 msgstr "Importer"
 
@@ -20489,14 +20483,14 @@ msgstr "Importé"
 #: churchit/cit_finances/doctype/cit_giving_import/cit_giving_import.json:67
 #: churchit/cit_people/doctype/cit_family/cit_family.json:77
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:48
-#: churchit/cit_people/doctype/cit_person/cit_person.json:544
+#: churchit/cit_people/doctype/cit_person/cit_person.json:551
 msgid "Imported From"
 msgstr "Importé depuis"
 
 #. Label of the legacy_id (Data) field in DocType 'Cit Family'
 #. Label of the legacy_id (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:85
-#: churchit/cit_people/doctype/cit_person/cit_person.json:552
+#: churchit/cit_people/doctype/cit_person/cit_person.json:559
 msgid "Imported ID"
 msgstr "ID importé"
 
@@ -20635,7 +20629,7 @@ msgstr "Membres inactifs"
 #. Label of the inactive_reason (Link) field in DocType 'Cit Planning Center
 #. Import'
 #. Label of the inactive_reason (Link) field in DocType 'Cit Rock RMS Import'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:249
+#: churchit/cit_people/doctype/cit_person/cit_person.json:250
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:144
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:133
 #: churchit/cit_people/report/personal_data_due_for_removal/personal_data_due_for_removal.py:40
@@ -20649,7 +20643,7 @@ msgid "Inactive Reasons"
 msgstr "Raisons d'inactivité"
 
 #. Label of the inactive_since (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:497
+#: churchit/cit_people/doctype/cit_person/cit_person.json:504
 #: churchit/cit_people/report/personal_data_due_for_removal/personal_data_due_for_removal.py:36
 msgid "Inactive Since"
 msgstr "Inactif depuis"
@@ -20788,7 +20782,7 @@ msgstr "Enregistrement non valide"
 msgid "Invalid mode for completion"
 msgstr "Mode non valide pour terminer la séance"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:776
+#: churchit/cit_people/doctype/cit_person/cit_person.py:816
 msgid "Invitation Sent"
 msgstr "Invitation envoyée"
 
@@ -20796,18 +20790,18 @@ msgstr "Invitation envoyée"
 msgid "Invite them to the portal from their Person form, then assign again."
 msgstr "Invitez ces personnes au portail depuis leur fiche Personne, puis attribuez de nouveau."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:145
+#: churchit/cit_people/doctype/cit_person/cit_person.js:146
 msgid "Invite to Portal"
 msgstr "Inviter sur le portail"
 
 #. Group in Cit Person's connections
-#: churchit/cit_people/doctype/cit_person/cit_person.json:918
+#: churchit/cit_people/doctype/cit_person/cit_person.json:925
 msgid "Involvement"
 msgstr "Engagement"
 
 #. Label of the involvement_section (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:684
+#: churchit/cit_people/doctype/cit_person/cit_person.json:691
 msgid "Involvement Figures"
 msgstr "Chiffres d'engagement"
 
@@ -20993,7 +20987,7 @@ msgstr "Adhésion"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "Jr."
@@ -21016,7 +21010,7 @@ msgid "June"
 msgstr "Juin"
 
 #. Label of the exclude_from_ai (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:374
+#: churchit/cit_people/doctype/cit_person/cit_person.json:381
 msgid "Keep Out of Churchit's AI Features"
 msgstr "Exclure des fonctionnalités IA de Churchit"
 
@@ -21060,7 +21054,7 @@ msgstr "Synchronisé avec les étapes ci-dessous à chaque enregistrement."
 
 #. Description of the 'Involvement Figures' (Section Break) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:681
+#: churchit/cit_people/doctype/cit_person/cit_person.json:688
 msgid "Kept up to date from attendance, groups and ministry teams at this person's church. Filter lists on them."
 msgstr "Tenus à jour à partir des présences, des groupes et des équipes de service de l'église de cette personne. Vous pouvez filtrer les listes sur ces champs."
 
@@ -21153,7 +21147,7 @@ msgid "Language"
 msgstr "Langue"
 
 #. Label of the is_lapsed_giver (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:783
+#: churchit/cit_people/doctype/cit_person/cit_person.json:790
 msgid "Lapsed Giver"
 msgstr "Donateur inactif"
 
@@ -21175,7 +21169,7 @@ msgid "Last 12 Months"
 msgstr "12 derniers mois"
 
 #. Label of the last_attended_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:695
+#: churchit/cit_people/doctype/cit_person/cit_person.json:702
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:43
 #: churchit/cit_people/report/assimilation_funnel/assimilation_funnel.py:59
 #: churchit/cit_people/report/attendance_count/attendance_count.py:42
@@ -21189,7 +21183,7 @@ msgstr "Dernière activité"
 
 #. Label of the last_gift_on (Date) field in DocType 'Cit Person'
 #: churchit/cit_finances/report/ytd_giving_by_person/ytd_giving_by_person.py:32
-#: churchit/cit_people/doctype/cit_person/cit_person.json:774
+#: churchit/cit_people/doctype/cit_person/cit_person.json:781
 msgid "Last Gift"
 msgstr "Dernier don"
 
@@ -21215,7 +21209,7 @@ msgstr "Mois dernier"
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:29
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:9
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:107
-#: churchit/cit_people/doctype/cit_person/cit_person.json:135
+#: churchit/cit_people/doctype/cit_person/cit_person.json:136
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:90
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:88
 #: churchit/cit_people/web_form/connection_card/connection_card.json:52
@@ -21234,7 +21228,7 @@ msgid "Last Refreshed On"
 msgstr "Dernière actualisation le"
 
 #. Label of the last_served_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:714
+#: churchit/cit_people/doctype/cit_person/cit_person.json:721
 msgid "Last Served"
 msgstr "Dernier service"
 
@@ -21246,7 +21240,7 @@ msgid "Last Used"
 msgstr "Dernière utilisation"
 
 #. Label of the last_visited_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:805
+#: churchit/cit_people/doctype/cit_person/cit_person.json:812
 msgid "Last Visited"
 msgstr "Dernière visite"
 
@@ -21435,13 +21429,13 @@ msgstr "Quitter le groupe"
 msgid "Leave it empty on a site with one church."
 msgstr "Laissez vide sur un site avec une seule église."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "Me tenir à l'écart des fonctionnalités IA de l'église"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "Ne pas me faire figurer dans l'annuaire des membres, dans l'annuaire imprimé de l'église, ni dans les anniversaires et anniversaires de mariage du bulletin."
 
@@ -21456,7 +21450,7 @@ msgstr "Quitter ce groupe"
 
 #. Description of the 'Hide from Directory and Bulletin' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:333
+#: churchit/cit_people/doctype/cit_person/cit_person.json:340
 msgid "Leave this person out of the printed Church Directory, and out of the birthdays and anniversaries in the bulletin. Members can set this themselves on their Personal Details page."
 msgstr "Exclut cette personne de l'annuaire de l'église imprimé, ainsi que des anniversaires et anniversaires de mariage du bulletin. Les membres peuvent régler cela eux-mêmes sur leur page Informations personnelles."
 
@@ -21628,7 +21622,7 @@ msgstr "Lettres et notes"
 #. Label of the letters (Table) field in DocType 'Cit Missionary'
 #. Label of the letters (Table) field in DocType 'Cit Person'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:161
-#: churchit/cit_people/doctype/cit_person/cit_person.json:414
+#: churchit/cit_people/doctype/cit_person/cit_person.json:421
 msgid "Letters to the Church"
 msgstr "Lettres à l'église"
 
@@ -21650,12 +21644,12 @@ msgstr "Types d'événement de vie"
 #. Label of the life_events_section (Section Break) field in DocType 'Cit
 #. Person'
 #. Label of the life_events (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:257
+#: churchit/cit_people/doctype/cit_person/cit_person.json:258
 msgid "Life Events"
 msgstr "Événements de vie"
 
 #. Label of the life_stage (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:643
+#: churchit/cit_people/doctype/cit_person/cit_person.json:650
 msgid "Life Stage"
 msgstr "Catégorie d'âge"
 
@@ -21669,8 +21663,8 @@ msgstr "Mode clair"
 msgid "Likely Duplicates"
 msgstr "Doublons probables"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:155
-#: churchit/cit_people/doctype/cit_person/cit_person.js:222
+#: churchit/cit_people/doctype/cit_person/cit_person.js:156
+#: churchit/cit_people/doctype/cit_person/cit_person.js:223
 #, python-brace-format
 msgid "Limit Login to {0}"
 msgstr "Limiter la connexion à {0}"
@@ -21829,7 +21823,7 @@ msgstr "Saisir une visite pastorale"
 msgid "Login"
 msgstr "Connexion"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:218
+#: churchit/cit_people/doctype/cit_person/cit_person.js:219
 msgid "Login Works in Another Church"
 msgstr "Le compte fonctionne dans une autre église"
 
@@ -21988,7 +21982,7 @@ msgstr "Crée une dépense en brouillon à chaque période de soutien, à partir
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:113
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:60
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:100
@@ -22118,7 +22112,7 @@ msgstr "Mars"
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:84
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:146
-#: churchit/cit_people/doctype/cit_person/cit_person.json:431
+#: churchit/cit_people/doctype/cit_person/cit_person.json:438
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:125
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:65
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:115
@@ -22127,7 +22121,7 @@ msgid "Marital Status"
 msgstr "Situation familiale"
 
 #. Description of the 'Gender' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:399
+#: churchit/cit_people/doctype/cit_person/cit_person.json:406
 msgid "Marital Status and Spouse stay hidden until the gender is Male or Female."
 msgstr ""
 
@@ -22153,7 +22147,7 @@ msgstr "Marquer comme exaucé"
 #. 'Cit Missionary Agency'
 #. Description of the 'Contact' (Section Break) field in DocType 'Cit Person'
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:60
-#: churchit/cit_people/doctype/cit_person/cit_person.json:171
+#: churchit/cit_people/doctype/cit_person/cit_person.json:172
 msgid "Mark one email and one phone as primary. Those are the ones the church uses. Also tick which address receives mail."
 msgstr "Marquez un courriel et un téléphone comme principaux. Ce sont ceux que l'église utilise. Cochez aussi l'adresse qui reçoit le courrier."
 
@@ -22258,7 +22252,7 @@ msgstr "Ligne de média {0} : ce chant n'a pas d'arrangement nommé {1}."
 #. Center Import'
 #: churchit/cit_ministries/page/check_in/check_in.js:528
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:171
-#: churchit/cit_people/doctype/cit_person/cit_person.json:568
+#: churchit/cit_people/doctype/cit_person/cit_person.json:575
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:150
 msgid "Medical Notes"
 msgstr "Notes médicales"
@@ -22458,7 +22452,7 @@ msgid "Members by Last Visit"
 msgstr "Membres par dernière visite"
 
 #. Description of the 'Allergies' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:211
+#: churchit/cit_people/doctype/cit_person/cit_person.json:212
 msgid "Members can change this on their Personal Details page. Check-In Settings can print it on name tags."
 msgstr "Les membres peuvent modifier ce champ sur leur page Informations personnelles. Les paramètres de pointage peuvent l'imprimer sur les badges."
 
@@ -22531,8 +22525,8 @@ msgstr "Les membres qui partagent leurs coordonnées apparaissent ici."
 #. Type'
 #. Label of a Sidebar Item
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:153
-#: churchit/cit_people/doctype/cit_person/cit_person.json:226
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1023
+#: churchit/cit_people/doctype/cit_person/cit_person.json:227
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1030
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:131
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:53
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:37
@@ -22548,7 +22542,7 @@ msgid "Membership"
 msgstr "Appartenance"
 
 #. Label of the membership_changed_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:504
+#: churchit/cit_people/doctype/cit_person/cit_person.json:511
 msgid "Membership Changed On"
 msgstr "Appartenance modifiée le"
 
@@ -22603,14 +22597,14 @@ msgid "Memory Item"
 msgstr "Passage à mémoriser"
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:46
-#: churchit/cit_people/doctype/cit_person/cit_person.js:485
+#: churchit/cit_people/doctype/cit_person/cit_person.js:486
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:17
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:114
 msgid "Merge"
 msgstr "Fusionner"
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:27
-#: churchit/cit_people/doctype/cit_person/cit_person.js:459
+#: churchit/cit_people/doctype/cit_person/cit_person.js:460
 msgid "Merge Into…"
 msgstr "Fusionner dans…"
 
@@ -22623,7 +22617,7 @@ msgstr "Fusionner les personnes"
 msgid "Merge {0} Into Another Family"
 msgstr "Fusionner {0} dans une autre famille"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:461
+#: churchit/cit_people/doctype/cit_person/cit_person.js:462
 #, python-brace-format
 msgid "Merge {0} Into Another Person"
 msgstr "Fusionner {0} dans une autre personne"
@@ -22638,7 +22632,7 @@ msgid "Merging..."
 msgstr "Fusion en cours..."
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:54
-#: churchit/cit_people/doctype/cit_person/cit_person.js:495
+#: churchit/cit_people/doctype/cit_person/cit_person.js:496
 msgid "Merging…"
 msgstr "Fusion en cours…"
 
@@ -22676,7 +22670,6 @@ msgstr "Messages"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "Méthode"
 
@@ -22688,7 +22681,7 @@ msgstr "Méthode"
 #. Label of the middle_name (Data) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:63
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:101
-#: churchit/cit_people/doctype/cit_person/cit_person.json:458
+#: churchit/cit_people/doctype/cit_person/cit_person.json:465
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:85
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:83
 msgid "Middle Name"
@@ -22821,7 +22814,7 @@ msgstr "Planning des équipes de service"
 #. Label of the ministry_teams (Table MultiSelect) field in DocType 'Cit
 #. Person'
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:326
-#: churchit/cit_people/doctype/cit_person/cit_person.json:728
+#: churchit/cit_people/doctype/cit_person/cit_person.json:735
 msgid "Ministry Teams"
 msgstr "Équipes de service"
 
@@ -23166,7 +23159,7 @@ msgstr "Musique"
 msgid "My Assignments"
 msgstr "Mes attributions"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "Mes informations"
@@ -23395,7 +23388,7 @@ msgstr "Nouveau courriel de l'église"
 msgid "New Connection Cards"
 msgstr "Nouvelles cartes de bienvenue"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:137
+#: churchit/cit_people/doctype/cit_person/cit_person.js:138
 msgid "New Family From Person"
 msgstr "Nouvelle famille à partir de la personne"
 
@@ -23474,8 +23467,8 @@ msgstr "Nouvelle adresse : {0}"
 msgid "New email: {0}"
 msgstr "Nouvelle adresse électronique : {0}"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:647
-#: churchit/cit_people/doctype/cit_person/cit_person.py:726
+#: churchit/cit_people/doctype/cit_person/cit_person.py:687
+#: churchit/cit_people/doctype/cit_person/cit_person.py:766
 #, python-brace-format
 msgid "New family created: {0}"
 msgstr "Nouvelle famille créée : {0}"
@@ -23511,12 +23504,12 @@ msgid "Next"
 msgstr "Suivant"
 
 #. Label of the next_anniversary (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:635
+#: churchit/cit_people/doctype/cit_person/cit_person.json:642
 msgid "Next Anniversary"
 msgstr "Prochain anniversaire de mariage"
 
 #. Label of the next_birthday (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:627
+#: churchit/cit_people/doctype/cit_person/cit_person.json:634
 msgid "Next Birthday"
 msgstr "Prochain anniversaire"
 
@@ -23574,7 +23567,7 @@ msgstr "Pièces de 5 cents"
 #. Label of the nickname (Data) field in DocType 'Cit Planning Center Import'
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:58
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:112
-#: churchit/cit_people/doctype/cit_person/cit_person.json:474
+#: churchit/cit_people/doctype/cit_person/cit_person.json:481
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:80
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:33
 msgid "Nickname"
@@ -23614,7 +23607,7 @@ msgstr "Aucun guide Churchit"
 msgid "No Email"
 msgstr "Sans courriel"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:751
+#: churchit/cit_people/doctype/cit_person/cit_person.py:791
 msgid "No Email Address"
 msgstr "Aucune adresse électronique"
 
@@ -23665,7 +23658,7 @@ msgstr "Aucun moyen de contact"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:230
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:246
 #: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:44
-#: churchit/cit_people/doctype/cit_person/cit_person.json:312
+#: churchit/cit_people/doctype/cit_person/cit_person.json:319
 msgid "No Year"
 msgstr "Sans année"
 
@@ -23727,7 +23720,6 @@ msgstr "Aucun paiement effectué n'a été trouvé pour ce don."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "Aucune contribution n'a été enregistrée pour cette période."
 
@@ -24022,17 +24014,17 @@ msgstr "Aucun pour l'instant"
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Not Cleared"
 msgstr "Défavorable"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:579
+#: churchit/cit_people/doctype/cit_person/cit_person.py:619
 msgid "Not Linked"
 msgstr "Non lié"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:344
-#: churchit/cit_people/doctype/cit_person/cit_person.py:349
-#: churchit/cit_people/doctype/cit_person/cit_person.py:354
+#: churchit/cit_people/doctype/cit_person/cit_person.py:384
+#: churchit/cit_people/doctype/cit_person/cit_person.py:389
+#: churchit/cit_people/doctype/cit_person/cit_person.py:394
 #: churchit/cit_people/merge.py:162
 msgid "Not Merged"
 msgstr "Non fusionné"
@@ -24122,6 +24114,10 @@ msgstr "Pas encore arrivé"
 msgid "Not installed"
 msgstr "Non installé"
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:539
+msgid "Not known from the Family"
+msgstr "Inconnu d'après la Famille"
+
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:612
 msgid "Not lately"
 msgstr "Pas récemment"
@@ -24166,7 +24162,7 @@ msgid "Not started"
 msgstr "Pas commencé"
 
 #. Description of the 'Open Care Requests' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:795
+#: churchit/cit_people/doctype/cit_person/cit_person.json:802
 msgid "Not yet Resolved or Closed."
 msgstr "Pas encore Résolu ni Fermé."
 
@@ -24775,12 +24771,12 @@ msgstr "Seuls les utilisateurs Gestionnaire de l'église et Gestionnaire systèm
 
 #. Description of the 'Medical Notes' (Small Text) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:565
+#: churchit/cit_people/doctype/cit_person/cit_person.json:572
 msgid "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members cannot see them on their Personal Details page."
 msgstr "Seuls les utilisateurs Gestionnaire de l'église, Éditeur des personnes de l'église et Pointage de l'église peuvent voir ces notes. Les membres ne les voient pas sur leur page Informations personnelles."
 
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:428
+#: churchit/cit_people/doctype/cit_person/cit_person.json:435
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Another status removes the spouse from both people. The Wedding life event stays."
 msgstr ""
 
@@ -24997,7 +24993,7 @@ msgstr "Seulement les églises que vous pouvez voir."
 
 #. Description of the 'Show Birthday in the Member Directory' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:364
+#: churchit/cit_people/doctype/cit_person/cit_person.json:371
 msgid "Only the day and month are shown."
 msgstr "Seuls le jour et le mois sont affichés."
 
@@ -25014,7 +25010,7 @@ msgstr "Seuls les membres du groupe et le personnel de l'église peuvent l'ouvri
 msgid "Only the person who writes a note in this category can read it."
 msgstr "Seule la personne qui écrit une note dans cette catégorie peut la lire."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:445
+#: churchit/cit_people/doctype/cit_person/cit_person.py:485
 #, python-brace-format
 msgid "Only the person, a parent of a child, or a System Manager can clear {0}."
 msgstr "Seuls la personne, un parent de l'enfant ou un gestionnaire système peuvent décocher {0}."
@@ -25107,7 +25103,7 @@ msgstr "Ouvrir la carte"
 #. Name of a report
 #. Label of a shortcut in the People Workspace
 #. Label of a shortcut in the Summary Workspace
-#: churchit/cit_people/doctype/cit_person/cit_person.json:798
+#: churchit/cit_people/doctype/cit_person/cit_person.json:805
 #: churchit/cit_people/report/open_care_requests/open_care_requests.json:21
 #: churchit/cit_people/workspace/people/people.json:80
 #: churchit/cit_summary/workspace/summary/summary.json:107
@@ -25207,7 +25203,7 @@ msgstr "Ouvrez une personne et cliquez sur <b>Imprimer</b> pour le <b>Certificat
 
 #. Description of the 'Care Figures' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:788
+#: churchit/cit_people/doctype/cit_person/cit_person.json:795
 msgid "Open care requests, last visit and latest background check at this person's church. Pastoral care users only."
 msgstr "Demandes d'accompagnement ouvertes, dernière visite et dernière vérification des antécédents dans l'église de cette personne. Réservé aux utilisateurs de l'accompagnement pastoral."
 
@@ -25405,7 +25401,7 @@ msgstr "Autre courriel"
 
 #. Label of the other_names_section (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:446
+#: churchit/cit_people/doctype/cit_person/cit_person.json:453
 msgid "Other Names"
 msgstr "Autres noms"
 
@@ -25485,7 +25481,7 @@ msgstr "Sortant"
 msgid "Outcome"
 msgstr "Résultat"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:93
+#: churchit/cit_people/doctype/cit_person/cit_person.py:94
 #, python-brace-format
 msgid "Outgoing email is not configured. Set up a default {0} first."
 msgstr "L'envoi de courriels n'est pas configuré. Configurez d'abord un {0} par défaut."
@@ -25808,7 +25804,7 @@ msgstr "Application Payments requise"
 #: churchit/cit_ministries/report/ministry_team_schedule/ministry_team_schedule.py:40
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:99
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Pending"
 msgstr "En attente"
 
@@ -25964,7 +25960,7 @@ msgid "People in Groups"
 msgstr "Personnes dans des groupes"
 
 #. Description of the 'Relationships' (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:282
+#: churchit/cit_people/doctype/cit_person/cit_person.json:289
 msgid "People in other households, such as grandparents. The other person sees it in their Connections."
 msgstr "Des personnes d'autres foyers, par exemple des grands-parents. L'autre personne voit la relation dans ses Connexions."
 
@@ -26259,7 +26255,7 @@ msgstr "Les notes sur la personne gardent ce que le personnel sait d'une personn
 msgid "Person Positions Ending This Month"
 msgstr "Postes se terminant ce mois-ci"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:467
+#: churchit/cit_people/doctype/cit_person/cit_person.js:468
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:103
 msgid "Person to Keep"
 msgstr "Personne à conserver"
@@ -26328,7 +26324,7 @@ msgstr "Personnes, familles, groupes, missionnaires, demandes de prière, rencon
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:77
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:11
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:267
-#: churchit/cit_people/doctype/cit_person/cit_person.json:849
+#: churchit/cit_people/doctype/cit_person/cit_person.json:856
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:18
 #: churchit/cit_people/report/church_directory_report/church_directory.html:557
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:81
@@ -26358,7 +26354,7 @@ msgstr "Numéro de téléphone"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:213
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:74
 #: churchit/cit_people/doctype/cit_family/cit_family.json:59
-#: churchit/cit_people/doctype/cit_person/cit_person.json:185
+#: churchit/cit_people/doctype/cit_person/cit_person.json:186
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:41
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:144
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:164
@@ -26390,7 +26386,7 @@ msgstr "Téléphones"
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:78
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:118
 #: churchit/cit_people/doctype/cit_family/cit_family.json:129
-#: churchit/cit_people/doctype/cit_person/cit_person.json:208
+#: churchit/cit_people/doctype/cit_person/cit_person.json:209
 msgid "Photo"
 msgstr "Photo"
 
@@ -26646,7 +26642,7 @@ msgid "Podcast"
 msgstr "Podcast"
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Portal"
 msgstr "Portail"
 
@@ -26656,12 +26652,12 @@ msgid "Portal Settings"
 msgstr "Paramètres du portail"
 
 #. Label of the user (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:422
+#: churchit/cit_people/doctype/cit_person/cit_person.json:429
 msgid "Portal User"
 msgstr "Utilisateur du portail"
 
 #. Description of the 'Portal User' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:419
+#: churchit/cit_people/doctype/cit_person/cit_person.json:426
 msgid "Portal or staff login. Actions > Invite to Portal makes a portal login."
 msgstr "Compte du portail ou du personnel. Actions > Inviter sur le portail crée un compte du portail."
 
@@ -26713,7 +26709,7 @@ msgid "Position assigned to {0}"
 msgstr "Poste attribué à {0}"
 
 #. Label of the positions (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:268
+#: churchit/cit_people/doctype/cit_person/cit_person.json:269
 #: churchit/cit_people/page/rolodex/rolodex.js:446
 #: churchit/cit_people/report/church_directory_report/church_directory.html:563
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:123
@@ -26992,7 +26988,7 @@ msgstr "Moyen de contact préféré"
 #. Label of the prefix (Link) field in DocType 'Cit People Import'
 #. Label of the prefix (Link) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:89
-#: churchit/cit_people/doctype/cit_person/cit_person.json:452
+#: churchit/cit_people/doctype/cit_person/cit_person.json:459
 msgid "Prefix"
 msgstr "Préfixe"
 
@@ -27050,7 +27046,7 @@ msgstr "Précédent"
 #. Label of the previous_last_name (Data) field in DocType 'Cit People Import'
 #. Label of the previous_last_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:123
-#: churchit/cit_people/doctype/cit_person/cit_person.json:481
+#: churchit/cit_people/doctype/cit_person/cit_person.json:488
 msgid "Previous Last Name"
 msgstr "Ancien nom de famille"
 
@@ -27088,6 +27084,7 @@ msgstr "Principal"
 #. Label of the is_primary_contact (Check) field in DocType 'Cit People Import'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:121
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:77
+#: churchit/cit_people/doctype/cit_person/cit_person.js:541
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:55
 msgid "Primary Contact"
 msgstr "Contact principal"
@@ -27104,7 +27101,8 @@ msgstr "Contact principal"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "Imprimer"
 
@@ -27925,7 +27923,7 @@ msgid "Recording"
 msgstr "Enregistrement"
 
 #. Label of the records_tab (Tab Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:893
+#: churchit/cit_people/doctype/cit_person/cit_person.json:900
 msgid "Records"
 msgstr "Fiches"
 
@@ -28103,6 +28101,10 @@ msgstr "Types de relation"
 msgid "Relationship"
 msgstr "Relation"
 
+#: churchit/cit_people/doctype/cit_family/cit_family.py:156
+msgid "Relationship Not Changed"
+msgstr "Lien inchangé"
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:29
@@ -28111,12 +28113,12 @@ msgstr "Relation avec le contact principal"
 
 #. Label of the relationships (Table) field in DocType 'Cit Person'
 #. Group in Cit Person's connections
-#: churchit/cit_people/doctype/cit_person/cit_person.json:285
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1048
+#: churchit/cit_people/doctype/cit_person/cit_person.json:292
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1055
 msgid "Relationships"
 msgstr "Relations"
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:169
+#: churchit/cit_people/doctype/cit_family/cit_family.py:219
 msgid "Relationships Changed"
 msgstr "Relations modifiées"
 
@@ -28185,7 +28187,7 @@ msgstr "Date de suppression"
 msgid "Remove"
 msgstr "Supprimer"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:507
+#: churchit/cit_people/doctype/cit_person/cit_person.js:508
 msgid "Remove Personal Data"
 msgstr "Supprimer les données personnelles"
 
@@ -28214,7 +28216,7 @@ msgstr "Retirer le filtre {0}"
 msgid "Remove the personal data of people who have been Inactive for this many years, as Remove Personal Data does. Their giving and attendance still count. 0 never removes anything. People who have died are kept."
 msgstr "Supprime les données personnelles des personnes qui ont le statut Inactif depuis ce nombre d'années, comme le fait Supprimer les données personnelles. Leurs dons et leurs présences comptent toujours. 0 ne supprime jamais rien. Les personnes décédées sont conservées."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:511
+#: churchit/cit_people/doctype/cit_person/cit_person.js:512
 #, python-brace-format
 msgid "Remove the personal data of {0}? The record stays, so their giving and attendance still count. Their first name, contact details, notes, photo, birth date, family, spouse and portal login go, and the last name stays. You cannot undo this."
 msgstr "Supprimer les données personnelles de {0} ? La fiche reste, donc ses dons et ses présences comptent toujours. Son prénom, ses coordonnées, ses notes, sa photo, sa date de naissance, sa famille, son conjoint et son compte du portail sont supprimés, et le nom de famille reste. Vous ne pouvez pas annuler cette action."
@@ -28430,7 +28432,7 @@ msgstr "Demande envoyée"
 #: churchit/cit_people/doctype/cit_care_request/cit_care_request.json:97
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:72
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:99
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 #: churchit/www/find-a-group.html:144
 msgid "Requested"
 msgstr "Demandé"
@@ -28578,7 +28580,7 @@ msgstr "Interdit de récupérer {0}"
 msgid "Restrictions"
 msgstr ""
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:164
+#: churchit/cit_people/doctype/cit_person/cit_person.js:165
 msgid "Resubscribe to Church Emails"
 msgstr "Réabonner aux courriels de l'église"
 
@@ -28699,7 +28701,7 @@ msgstr "Rôles qui lisent les notes"
 
 #. Label of the section_break_osjz (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:291
+#: churchit/cit_people/doctype/cit_person/cit_person.json:298
 msgid "Roles and Gifts"
 msgstr "Rôles et dons spirituels"
 
@@ -28847,7 +28849,7 @@ msgstr "Ligne {0} : une date de naissance ne peut pas être dans le futur."
 msgid "Row {0}: a non-cash gift needs a description of what was given, and an amount of 0."
 msgstr "Ligne {0} : un don en nature doit avoir une description de ce qui a été donné, et un montant de 0."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:519
+#: churchit/cit_people/doctype/cit_person/cit_person.py:559
 #, python-brace-format
 msgid "Row {0}: a person cannot have a relationship with themselves."
 msgstr "Ligne {0} : une personne ne peut pas avoir de relation avec elle-même."
@@ -28918,7 +28920,7 @@ msgstr "Ligne {0} : les frais fixes ne peuvent pas être inférieurs à 0."
 msgid "Row {0}: the quantity cannot be below 0."
 msgstr "Ligne {0} : la quantité ne peut pas être inférieure à 0."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:549
+#: churchit/cit_people/doctype/cit_person/cit_person.py:589
 #, python-brace-format
 msgid "Row {0}: this relationship is already in the table."
 msgstr "Ligne {0} : cette relation figure déjà dans le tableau."
@@ -28933,7 +28935,7 @@ msgstr "Ligne {0} : ce chant a déjà un arrangement nommé {1}."
 msgid "Row {0}: upload the card photo as a private file."
 msgstr "Ligne {0} : chargez la photo de la carte en tant que fichier privé."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:215
+#: churchit/cit_people/doctype/cit_family/cit_family.py:265
 #, python-brace-format
 msgid "Row {0}: {1} belongs to another church, so only that church can add them to a family."
 msgstr "Ligne {0} : {1} appartient à une autre église, donc seule cette église peut l'ajouter à une famille."
@@ -29029,11 +29031,11 @@ msgid "Sample Data"
 msgstr "Données d'exemple"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "Les données d'exemple ont été créées."
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "Les données d'exemple ont été supprimées."
 
@@ -29063,7 +29065,7 @@ msgstr "Samedi"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -29452,7 +29454,7 @@ msgstr "Envoyer le"
 msgid "Send Church Email"
 msgstr "Envoyer un courriel de l'église"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:320
+#: churchit/cit_people/doctype/cit_person/cit_person.js:321
 msgid "Send Details Link"
 msgstr "Envoyer le lien de mise à jour des informations"
 
@@ -29786,13 +29788,13 @@ msgid "Set for a household pledge. The gifts of everyone in the household then c
 msgstr "À renseigner pour une promesse de don du foyer. Les dons de toutes les personnes du foyer comptent alors."
 
 #. Description of the 'Birth Date' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:592
+#: churchit/cit_people/doctype/cit_person/cit_person.json:599
 msgid "Set from the Birth row in Life Events when its year is known."
 msgstr "Défini à partir de la ligne Naissance dans Événements de vie quand son année est connue."
 
 #. Description of the 'Anniversary' (Date) field in DocType 'Cit Person'
 #. Description of the 'No Year' (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:299
+#: churchit/cit_people/doctype/cit_person/cit_person.json:306
 msgid "Set from the Wedding row in Life Events."
 msgstr ""
 
@@ -29819,7 +29821,7 @@ msgstr "Indiquez d'abord la date de début, pour que le programme y soit déplac
 msgid "Set the key of {0} before you choose another key."
 msgstr "Définissez la tonalité de {0} avant de choisir une autre tonalité."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:168
+#: churchit/cit_people/doctype/cit_family/cit_family.py:218
 #, python-brace-format
 msgid "Set the relationship by hand for: {0}."
 msgstr "Définissez la relation à la main pour : {0}."
@@ -30135,7 +30137,7 @@ msgid "Show"
 msgstr "Afficher"
 
 #. Label of the share_address (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:359
+#: churchit/cit_people/doctype/cit_person/cit_person.json:366
 msgid "Show Address in the Member Directory"
 msgstr "Afficher l'adresse dans l'annuaire des membres"
 
@@ -30149,12 +30151,12 @@ msgid "Show Announcements on the Website"
 msgstr "Afficher les annonces sur le site Web"
 
 #. Label of the share_birthday (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:367
+#: churchit/cit_people/doctype/cit_person/cit_person.json:374
 msgid "Show Birthday in the Member Directory"
 msgstr "Afficher l'anniversaire dans l'annuaire des membres"
 
 #. Label of the share_email (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:345
+#: churchit/cit_people/doctype/cit_person/cit_person.json:352
 msgid "Show Email in the Member Directory"
 msgstr "Afficher le courriel dans l'annuaire des membres"
 
@@ -30163,7 +30165,7 @@ msgid "Show Label"
 msgstr "Afficher le libellé"
 
 #. Label of the share_phone (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:352
+#: churchit/cit_people/doctype/cit_person/cit_person.json:359
 msgid "Show Phone in the Member Directory"
 msgstr "Afficher le téléphone dans l'annuaire des membres"
 
@@ -30173,13 +30175,13 @@ msgstr "Afficher un site web public"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "Afficher l'adresse"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "Afficher l'anniversaire (jour et mois)"
 
@@ -30189,7 +30191,7 @@ msgstr "Afficher les précédentes"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "Afficher le courriel"
 
@@ -30227,7 +30229,7 @@ msgstr "Montrer notre laissez-passer"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "Afficher le téléphone"
 
@@ -30389,7 +30391,7 @@ msgstr "Les inscriptions ne sont pas activées pour cette rencontre."
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_ministries/report/event_registrations/event_registrations.py:37
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Sign-Up"
 msgstr "Inscription"
 
@@ -30521,7 +30523,7 @@ msgid "Skills"
 msgstr "Compétences"
 
 #. Label of the skills (Table MultiSelect) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:274
+#: churchit/cit_people/doctype/cit_person/cit_person.json:275
 msgid "Skills, Interests and Gifts"
 msgstr "Compétences, centres d'intérêt et dons spirituels"
 
@@ -30752,7 +30754,7 @@ msgstr "Les chants contiennent les paroles sous forme de diapositives à projete
 #: churchit/cit_finances/report/fund_transactions/fund_transactions.py:33
 #: churchit/cit_finances/report/fund_transactions_by_date/fund_transactions_by_date.py:33
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:135
-#: churchit/cit_people/doctype/cit_person/cit_person.json:526
+#: churchit/cit_people/doctype/cit_person/cit_person.json:533
 msgid "Source"
 msgstr "Source"
 
@@ -30796,7 +30798,7 @@ msgstr "Don spirituel"
 #. Label of the spouse (Link) field in DocType 'Cit Life Event'
 #. Label of the spouse (Link) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:71
-#: churchit/cit_people/doctype/cit_person/cit_person.json:327
+#: churchit/cit_people/doctype/cit_person/cit_person.json:334
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:33
 #: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:36
 msgid "Spouse"
@@ -30808,7 +30810,7 @@ msgstr "Conjoint"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "Sr."
@@ -31019,7 +31021,7 @@ msgstr "Les relevés ne peuvent pas être envoyés par courriel tant qu'un gesti
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:19
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:98
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:160
-#: churchit/cit_people/doctype/cit_person/cit_person.json:239
+#: churchit/cit_people/doctype/cit_person/cit_person.json:240
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:137
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:38
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.json:83
@@ -31043,7 +31045,7 @@ msgid "Status"
 msgstr "Statut"
 
 #. Label of the status_changed_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:511
+#: churchit/cit_people/doctype/cit_person/cit_person.json:518
 msgid "Status Changed On"
 msgstr "Statut modifié le"
 
@@ -31212,7 +31214,7 @@ msgstr "Par exemple Jean 3:16-18."
 #. Label of the suffix (Select) field in DocType 'Cit Person'
 #. Label of the suffix (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:117
-#: churchit/cit_people/doctype/cit_person/cit_person.json:463
+#: churchit/cit_people/doctype/cit_person/cit_person.json:470
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:93
 msgid "Suffix"
 msgstr "Suffixe"
@@ -31452,7 +31454,7 @@ msgstr "Passer en mode clair ou sombre"
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:250
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:203
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1068
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1075
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:126
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:55
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:33
@@ -31567,7 +31569,6 @@ msgstr "Numéro fiscal"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "Numéro fiscal : {0}"
@@ -31589,7 +31590,7 @@ msgid "Team Blocks"
 msgstr "Indisponibilités d'équipe"
 
 #. Label of the team_calendar_key (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:388
+#: churchit/cit_people/doctype/cit_person/cit_person.json:395
 msgid "Team Calendar Key"
 msgstr "Clé du calendrier d'équipe"
 
@@ -31621,7 +31622,7 @@ msgstr "Notes de l'équipe"
 #. Label of the team_positions (Table MultiSelect) field in DocType 'Cit
 #. Person'
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:340
-#: churchit/cit_people/doctype/cit_person/cit_person.json:736
+#: churchit/cit_people/doctype/cit_person/cit_person.json:743
 msgid "Team Positions"
 msgstr "Postes d'équipe"
 
@@ -32518,7 +32519,7 @@ msgid "The batch of a giving import that made this Collection."
 msgstr "Le lot d'une importation de dons qui a créé cette collecte."
 
 #. Description of the 'Birthday' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:600
+#: churchit/cit_people/doctype/cit_person/cit_person.json:607
 msgid "The birth date a member gives on the Personal Details page. Saving it records or changes the Birth life event."
 msgstr "La date de naissance qu'un membre indique sur la page Informations personnelles. L'enregistrer crée ou modifie l'événement de vie Naissance."
 
@@ -32687,7 +32688,7 @@ msgstr "L'église qui a partagé cette fiche. La fiche lui revient si le partage
 msgid "The church uses AI now."
 msgstr "L'église utilise actuellement l'IA."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "Le système de l'église peut utiliser l'IA pour aider le personnel : synthèses, brouillons de notes, explications de rapports et suggestions sur les nouvelles demandes."
 
@@ -32740,7 +32741,7 @@ msgstr "La date {0} tombe plus d'un an avant aujourd'hui."
 
 #. Description of the 'Contact Verified On' (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:515
+#: churchit/cit_people/doctype/cit_person/cit_person.json:522
 msgid "The day a returned contact verification card was recorded."
 msgstr "Le jour où une carte de vérification des coordonnées retournée a été saisie."
 
@@ -32750,7 +32751,7 @@ msgid "The day before a task is due, each person assigned to it gets an email an
 msgstr "La veille de l'échéance d'une tâche, chaque personne à qui elle est attribuée reçoit un courriel et une notification dans le bureau, sauf si la tâche est au statut Terminé. Une tâche qui n'est attribuée à personne n'envoie pas de rappel. Pour changer le message ou le nombre de jours, un gestionnaire système ouvre la notification <a href=\"/desk/manual%3A-communications\">Task Due</a>."
 
 #. Description of the 'Inactive Since' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:494
+#: churchit/cit_people/doctype/cit_person/cit_person.json:501
 msgid "The day the Status changed to Inactive."
 msgstr "Le jour où le statut est passé à Inactif."
 
@@ -33171,7 +33172,7 @@ msgstr "Les messages ci-dessus s'appliquent à toutes les églises. Ajoutez une 
 
 #. Description of the 'Team Positions' (Table MultiSelect) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:733
+#: churchit/cit_people/doctype/cit_person/cit_person.json:740
 msgid "The ministry team positions that list this person."
 msgstr "Les postes d'équipe de service où figure cette personne."
 
@@ -33256,17 +33257,17 @@ msgid "The name the volunteer sees. Type it when the person is not in the direct
 msgstr "Le nom que voit le bénévole. Saisissez-le quand la personne n'est pas dans l'annuaire."
 
 #. Description of the 'Nickname' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:471
+#: churchit/cit_people/doctype/cit_person/cit_person.json:478
 msgid "The name this person goes by, when it is not their first name. Display Name uses it, and a search for the person finds it."
 msgstr "Le nom d'usage de cette personne, quand ce n'est pas son prénom. Le nom affiché l'utilise, et une recherche de la personne le trouve."
 
 #. Description of the 'Display Name' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:485
+#: churchit/cit_people/doctype/cit_person/cit_person.json:492
 msgid "The name this person goes by: the nickname (or else the first name), the last name and the suffix."
 msgstr "Le nom d'usage de cette personne : le surnom (ou à défaut le prénom), le nom de famille et le suffixe."
 
 #. Description of the 'Next Birthday' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:623
+#: churchit/cit_people/doctype/cit_person/cit_person.json:630
 msgid "The next birthday, today included. Birthday Greeting sends on it."
 msgstr "Le prochain anniversaire, aujourd'hui compris. La notification Birthday Greeting part ce jour-là."
 
@@ -33276,7 +33277,7 @@ msgid "The next meeting is on {0}. It appears here once it has happened."
 msgstr "La prochaine rencontre a lieu le {0}. Elle apparaîtra ici une fois passée."
 
 #. Description of the 'Next Anniversary' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:631
+#: churchit/cit_people/doctype/cit_person/cit_person.json:638
 msgid "The next wedding anniversary, today included. Anniversary Greeting sends on it."
 msgstr "Le prochain anniversaire de mariage, aujourd'hui compris. La notification Anniversary Greeting part ce jour-là."
 
@@ -33300,7 +33301,7 @@ msgid "The notes of a sermon that is not published, and every Transcript, are ch
 msgstr "Les notes d'une prédication non publiée, et chaque transcription, sont des fiches de l'église. Pour les envoyer, le modèle d'IA ne doit conserver aucune copie de vos données (voir le <a href=\"/desk/manual%3A-foundations\">manuel Fondements</a>). Une personne peut utiliser Étudier avec l'IA 20 fois par heure."
 
 #. Description of the 'Envelope Number' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:558
+#: churchit/cit_people/doctype/cit_person/cit_person.json:565
 msgid "The number on this person's offering envelopes or bank references. Unique in the church. Typing it in a gift's Person field finds the person."
 msgstr "Le numéro des enveloppes d'offrande ou des références bancaires de cette personne. Unique dans l'église. Le saisir dans le champ Personne d'un don trouve la personne."
 
@@ -33597,7 +33598,7 @@ msgid "The screening service that ran the check."
 msgstr "Le service de contrôle qui a effectué la vérification."
 
 #. Description of the 'Team Calendar Key' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:384
+#: churchit/cit_people/doctype/cit_person/cit_person.json:391
 msgid "The secret part of this person's Ministry Team calendar link. Members make a new one on the Ministry Team page of the portal."
 msgstr "La partie secrète du lien vers le calendrier d'équipe de service de cette personne. Les membres en créent un nouveau sur la page Équipe de service du portail."
 
@@ -33687,7 +33688,7 @@ msgstr "Le système d'où viennent les personnes. Tableur si vide."
 #. Description of the 'Imported From' (Data) field in DocType 'Cit Family'
 #. Description of the 'Imported From' (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:541
+#: churchit/cit_people/doctype/cit_person/cit_person.json:548
 msgid "The system this record was imported from."
 msgstr "Le système depuis lequel cette fiche a été importée."
 
@@ -33803,7 +33804,7 @@ msgid "The writers of the words and the music, for example John Newton."
 msgstr "Les auteurs des paroles et de la musique, par exemple John Newton."
 
 #. Description of the 'Graduation Year' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:649
+#: churchit/cit_people/doctype/cit_person/cit_person.json:656
 msgid "The year the person finishes high school. Grade is worked out from it."
 msgstr "L'année où la personne termine le lycée. L'année scolaire en est déduite."
 
@@ -33812,7 +33813,7 @@ msgstr "L'année où la personne termine le lycée. L'année scolaire en est dé
 msgid "The {0} Family"
 msgstr "La famille {0}"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:711
+#: churchit/cit_people/doctype/cit_person/cit_person.py:751
 #, python-brace-format
 msgid "The {0} family already exists. This person has been added to that family."
 msgstr "La famille {0} existe déjà. Cette personne a été ajoutée à cette famille."
@@ -33895,7 +33896,7 @@ msgstr "Il existe déjà une salle appelée {0}. Donnez un autre nom à cette sa
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "Il n'y a pas de piège. Churchit est gratuit, en dehors du coût de son hébergement. Son premier développeur était attristé de voir des entreprises tirer profit du besoin d'organisation des églises. « Vous avez reçu gratuitement, donnez gratuitement » (Matthieu 10:8) : l'église peut subvenir à ses besoins grâce aux dons et à la générosité de ses propres membres."
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "Il n'y a pas encore d'église. Créez d'abord la fiche de l'église."
 
@@ -34193,6 +34194,10 @@ msgstr "Ce formulaire n'est pas ouvert."
 msgid "This gift is also on row {0}."
 msgstr "Ce don figure aussi à la ligne {0}."
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "Ce relevé de dons n'est pas le vôtre."
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "Ce groupe n'a pas encore de responsable."
@@ -34251,7 +34256,7 @@ msgstr "Ce lien n'est pas valide. Demandez-en un nouveau au secrétariat de l'é
 msgid "This list decides which model each button needs:"
 msgstr "Cette liste détermine le modèle dont chaque bouton a besoin :"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:187
+#: churchit/cit_people/doctype/cit_person/cit_person.js:188
 #, python-brace-format
 msgid "This login works in {0}, not in {1}."
 msgstr "Ce compte fonctionne dans {0}, pas dans {1}."
@@ -34382,7 +34387,7 @@ msgstr "Cette personne a été pointée en sortie, donc son pointage ne peut pas
 msgid "This person is also on row {0}."
 msgstr "Cette personne est aussi sur la ligne {0}."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:425
+#: churchit/cit_people/doctype/cit_person/cit_person.js:426
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
 msgstr "Cette personne figure peut-être déjà dans l'annuaire : {0}"
@@ -34411,7 +34416,7 @@ msgstr "Cette fiche a été modifiée pendant que vous l'aviez ouverte. Recharge
 #. Description of the 'Imported ID' (Data) field in DocType 'Cit Family'
 #. Description of the 'Imported ID' (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:82
-#: churchit/cit_people/doctype/cit_person/cit_person.json:549
+#: churchit/cit_people/doctype/cit_person/cit_person.json:556
 msgid "This record's ID in the system it was imported from, so a later import updates it instead of adding it again."
 msgstr "L'ID de cette fiche dans le système d'où elle a été importée, pour qu'une importation ultérieure la mette à jour au lieu de l'ajouter une seconde fois."
 
@@ -34431,10 +34436,6 @@ msgstr "Ce rapport n'affiche aucune adresse électronique ni aucun numéro de t�
 #: churchit/portal/serving.py:157
 msgid "This request is not yours."
 msgstr "Cette demande n'est pas la vôtre."
-
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "Ce relevé de dons n'est pas le vôtre."
 
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
@@ -34701,7 +34702,7 @@ msgid "Times Attended"
 msgstr "Nombre de présences"
 
 #. Label of the times_attended_90d (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:703
+#: churchit/cit_people/doctype/cit_person/cit_person.json:710
 msgid "Times Attended (90 Days)"
 msgstr "Présences (90 jours)"
 
@@ -34711,7 +34712,7 @@ msgid "Times Memorized"
 msgstr "Nombre de mémorisations"
 
 #. Label of the times_served_90d (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:721
+#: churchit/cit_people/doctype/cit_person/cit_person.json:728
 msgid "Times Served (90 Days)"
 msgstr "Services (90 jours)"
 
@@ -35159,7 +35160,6 @@ msgstr "Total des dépenses"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "Total des contributions"
 
@@ -35669,7 +35669,7 @@ msgstr "Jusqu'au {0}"
 #. Option for the 'Gender' (Select) field in DocType 'Cit Person'
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:86
 msgid "Unverified"
 msgstr ""
@@ -36894,12 +36894,12 @@ msgstr "Quand l'IA voit un risque possible de mise en danger, Churchit attribue 
 
 #. Description of the 'Membership Changed On' (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:501
+#: churchit/cit_people/doctype/cit_person/cit_person.json:508
 msgid "When the Membership last changed, from the record's history."
 msgstr "Date du dernier changement d'appartenance, d'après l'historique de la fiche."
 
 #. Description of the 'Status Changed On' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:508
+#: churchit/cit_people/doctype/cit_person/cit_person.json:515
 msgid "When the Status last changed, from the record's history."
 msgstr "Date du dernier changement de statut, d'après l'historique de la fiche."
 
@@ -37116,7 +37116,7 @@ msgid "Whether the alms are for a person or a family."
 msgstr "Indique si l'aide est pour une personne ou une famille."
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:234
+#: churchit/cit_people/doctype/cit_person/cit_person.json:235
 msgid "Whether this person still takes part in the church. A Death life event sets Inactive."
 msgstr "Indique si cette personne participe encore à la vie de l'église. Un événement de vie Décès la passe à Inactif."
 
@@ -37226,7 +37226,7 @@ msgstr "Les personnes concernées par cette fiche, comme un couple et ses enfant
 
 #. Description of the 'Emergency Contact Name' (Data) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:575
+#: churchit/cit_people/doctype/cit_person/cit_person.json:582
 msgid "Who to call in an emergency, for someone with no household adult in Churchit, such as a visiting child."
 msgstr "Qui appeler en cas d'urgence, pour une personne sans adulte du foyer dans Churchit, comme un enfant de passage."
 
@@ -37274,7 +37274,7 @@ msgid "Why a person is no longer active. Deceased is set by a Death life event, 
 msgstr "Pourquoi une personne n'est plus active. « Décédé » est défini par un événement de vie Décès, et « Transféré dans une autre église » par un transfert de membre sortant confirmé. Ces deux raisons ne peuvent être ni supprimées ni renommées."
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:246
+#: churchit/cit_people/doctype/cit_person/cit_person.json:247
 msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
 msgstr "Pourquoi cette personne n'est plus active. Un événement de vie Décès indique Décédé, et un transfert de membre sortant confirmé indique Transféré dans une autre église. Ajoutez vos propres raisons à la liste Raison d'inactivité."
 
@@ -37432,9 +37432,13 @@ msgid "Work Phone Number"
 msgstr "Numéro de téléphone professionnel"
 
 #. Description of the 'Grade' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:658
+#: churchit/cit_people/doctype/cit_person/cit_person.json:665
 msgid "Worked out each day from Graduation Year and the month the school year starts in People Settings."
 msgstr "Calculée chaque jour à partir de l'année de fin d'études et du mois de début de l'année scolaire fixé dans les paramètres des personnes."
+
+#: churchit/cit_people/doctype/cit_person/cit_person.js:550
+msgid "Worked out from the relationships on the Family. To change one, open the Family."
+msgstr "Déduit des liens de la Famille. Pour en changer un, ouvrez la Famille."
 
 #. Label of the workflow (Link) field in DocType 'Cit Follow-up Action Run'
 #. Label of the workflow (Link) field in DocType 'Cit Follow-up Card'
@@ -37553,7 +37557,7 @@ msgid "Years"
 msgstr "Années"
 
 #. Label of the marriage_years (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:319
+#: churchit/cit_people/doctype/cit_person/cit_person.json:326
 msgid "Years Married"
 msgstr "Années de mariage"
 
@@ -38070,7 +38074,7 @@ msgstr "Votre église tient ses fiches à l'écart des fonctionnalités IA de Ch
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "Votre copie garde son texte quand Churchit est mis à jour. Pour obtenir un texte plus récent, dupliquez de nouveau la notification fournie. Un reçu pour chaque donateur d'une collecte est un réglage des Paramètres des dons (voir le <a href=\"/desk/manual%3A-finances\">manuel Finances</a>)."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "Vos informations ont été enregistrées."
 
@@ -38641,7 +38645,7 @@ msgstr "Les {0} adresses sont mises en Cci, donc personne ne voit les autres."
 msgid "{0} already belongs to {1}."
 msgstr "{0} appartient déjà à {1}."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:784
+#: churchit/cit_people/doctype/cit_person/cit_person.py:824
 #, python-brace-format
 msgid "{0} already had a portal login. It is now linked to this person."
 msgstr "{0} avait déjà un identifiant pour le portail. Il est maintenant lié à cette personne."
@@ -38666,7 +38670,7 @@ msgstr "{0} inclut déjà les dépenses de {1}, donc le total dépensé les comp
 msgid "{0} already serves at {1} at the same time."
 msgstr "{0} sert déjà à {1} au même moment."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:348
+#: churchit/cit_people/doctype/cit_person/cit_person.py:388
 #, python-brace-format
 msgid "{0} and {1} are married to each other, so they are two people."
 msgstr "{0} et {1} sont mariés l'un à l'autre : ce sont donc deux personnes distinctes."
@@ -38676,12 +38680,12 @@ msgstr "{0} et {1} sont mariés l'un à l'autre : ce sont donc deux personnes di
 msgid "{0} and {1} belong to different churches, so they cannot be merged."
 msgstr "{0} et {1} appartiennent à des églises différentes, ils ne peuvent donc pas être fusionnés."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:343
+#: churchit/cit_people/doctype/cit_person/cit_person.py:383
 #, python-brace-format
 msgid "{0} and {1} each have a Portal User. Remove one of them before you merge."
 msgstr "{0} et {1} ont chacun un utilisateur du portail. Retirez-en un avant de fusionner."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:353
+#: churchit/cit_people/doctype/cit_person/cit_person.py:393
 #, python-brace-format
 msgid "{0} and {1} have different spouses. Correct one of them before you merge."
 msgstr "{0} et {1} ont des conjoints différents. Corrigez l'une des deux fiches avant de fusionner."
@@ -38715,7 +38719,7 @@ msgstr "Votre réponse est attendue pour {0} à {1}."
 msgid "{0} attendee(s) added from event."
 msgstr "{0} participant(s) ajouté(s) depuis la rencontre."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:585
+#: churchit/cit_people/doctype/cit_person/cit_person.py:625
 #, python-brace-format
 msgid "{0} belongs to a church you cannot see, so only that church can link it to a person."
 msgstr "{0} appartient à une église que vous ne pouvez pas voir, donc seule cette église peut le lier à une personne."
@@ -38730,7 +38734,7 @@ msgstr "{0} appartient à une autre église, donc seule cette église peut y ajo
 msgid "{0} belongs to another church, so only that church can add notes about them."
 msgstr "{0} appartient à une autre église, donc seule cette église peut ajouter des notes sur cette personne."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:501
+#: churchit/cit_people/doctype/cit_person/cit_person.py:541
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add people to it."
 msgstr "{0} appartient à une autre église : seule cette église peut y ajouter des personnes."
@@ -38760,7 +38764,7 @@ msgstr "{0} appartient à une autre église : seule cette église peut y pointer
 msgid "{0} belongs to another church, so only that church can give them a caregiver."
 msgstr "{0} appartient à une autre église, donc seule cette église peut lui donner un accompagnateur."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:483
+#: churchit/cit_people/doctype/cit_person/cit_person.py:523
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can link them as a spouse."
 msgstr "{0} appartient à une autre église : seule cette église peut l'associer comme conjoint."
@@ -38775,7 +38779,7 @@ msgstr "{0} appartient à une autre église, donc seule cette église peut consi
 msgid "{0} belongs to another church, so only that church can make its bulletin."
 msgstr "{0} appartient à une autre église : seule cette église peut faire son bulletin."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:194
+#: churchit/cit_people/doctype/cit_family/cit_family.py:244
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can make them the primary contact."
 msgstr "{0} appartient à une autre église, donc seule cette église peut en faire le contact principal."
@@ -38860,7 +38864,7 @@ msgstr "{0} appartient à une autre église, donc seule cette église peut y rec
 msgid "{0} belongs to another church, so only that church can take requests to join it."
 msgstr "{0} appartient à une autre église, donc seule cette église peut recevoir des demandes pour le rejoindre."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:536
+#: churchit/cit_people/doctype/cit_person/cit_person.py:576
 #, python-brace-format
 msgid "{0} belongs to another church, so you cannot record a relationship with them."
 msgstr "{0} appartient à une autre église : vous ne pouvez donc pas enregistrer de relation avec cette personne."
@@ -38886,7 +38890,7 @@ msgstr "{0} réservation(s) d'une autre église"
 msgid "{0} by {1}"
 msgstr "{0} par {1}"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:773
+#: churchit/cit_people/doctype/cit_person/cit_person.py:813
 #, python-brace-format
 msgid "{0} can now sign in to the portal. An invitation email was sent to {1}."
 msgstr "{0} peut maintenant se connecter au portail. Un courriel d'invitation a été envoyé à {1}."
@@ -39161,7 +39165,7 @@ msgstr "{0} est déjà affecté à ce poste pour cette rencontre."
 msgid "{0} is already on {1}. If this is the same person, update that record instead. If they share it, set Shared From on this row to {1}."
 msgstr "{0} figure déjà sur {1}. S'il s'agit de la même personne, mettez plutôt à jour cette fiche. Si ces personnes le partagent, indiquez {1} dans Partagé depuis sur cette ligne."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:578
+#: churchit/cit_people/doctype/cit_person/cit_person.py:618
 #, python-brace-format
 msgid "{0} is already the Portal User of another person."
 msgstr "{0} est déjà l'utilisateur du portail d'une autre personne."
@@ -39216,12 +39220,12 @@ msgstr "{0} est complet."
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} est complet. Augmentez sa capacité, ou refusez la demande."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:244
+#: churchit/cit_people/doctype/cit_family/cit_family.py:294
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."
 msgstr "{0} fait partie du foyer {1}. Retirez d'abord cette personne de ce foyer, ou ouvrez sa fiche Personne et modifiez Famille."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:527
+#: churchit/cit_people/doctype/cit_person/cit_person.py:567
 #, python-brace-format
 msgid "{0} is in the same household. Record the relationship in the Family's Members table."
 msgstr "{0} fait partie du même foyer. Enregistrez la relation dans le tableau Membres de la fiche Famille."
@@ -39230,6 +39234,11 @@ msgstr "{0} fait partie du même foyer. Enregistrez la relation dans le tableau 
 #, python-brace-format
 msgid "{0} is larger than {1} MB."
 msgstr "{0} dépasse {1} Mo."
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:147
+#, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr "{0} est lié comme conjoint sur la fiche Personne, donc son lien reste {1}. Pour le changer, effacez Conjoint sur la fiche Personne de {0}."
 
 #: churchit/contacts.py:420
 #, python-brace-format
@@ -39246,7 +39255,7 @@ msgstr "{0} est marqué comme sensible. Activez Inclure les missionnaires sensib
 msgid "{0} is no longer an enabled desk user, so nobody reviews the new requests of {1}."
 msgstr "{0} n'est plus un utilisateur du bureau activé : personne ne relit donc les nouvelles demandes de {1}."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:689
+#: churchit/cit_people/doctype/cit_person/cit_person.py:729
 #, python-brace-format
 msgid "{0} is no longer recorded as the spouse of {1}."
 msgstr "{0} n'est plus indiqué comme conjoint de {1}."
@@ -39383,7 +39392,7 @@ msgstr "{0} n'est pas partagé avec toute l'église et ne peut pas être imprim�
 msgid "{0} is now in the group."
 msgstr "{0} fait maintenant partie du groupe."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:662
+#: churchit/cit_people/doctype/cit_person/cit_person.py:702
 #, python-brace-format
 msgid "{0} is now recorded as the spouse of {1}."
 msgstr "{0} est maintenant indiqué comme conjoint de {1}."
@@ -39413,7 +39422,12 @@ msgstr "{0} est défini automatiquement, donc ne peut pas être renommé."
 msgid "{0} is shared by every church. Only someone who works across every church can add, change or delete one."
 msgstr "Les fiches {0} sont communes à toutes les églises. Seule une personne qui travaille pour toutes les églises peut en ajouter, en modifier ou en supprimer."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:160
+#: churchit/cit_people/doctype/cit_family/cit_family.py:141
+#, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr "{0} est le Contact principal, donc son lien reste vide : le lien de chaque autre membre est avec cette personne."
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:210
 #, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0} est le nouveau contact principal. La famille a été renommée de {1} en {2}, et la relation de chaque membre est désormais sa relation avec {0}."
@@ -39668,7 +39682,7 @@ msgstr "{0} relevés dont plus aucun donateur n'a besoin ont été supprimés."
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format
@@ -39689,6 +39703,11 @@ msgstr "{0} utilise {1}, qui ne peut pas être rempli pour chaque personne. Util
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0} a été ajouté à votre foyer."
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:153
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr "{1} a été retiré pour {0}, car seul le Conjoint lié sur la fiche Personne de {2} est le mari ou la femme."
 
 #: churchit/cit_ministries/recurrence.py:150
 #, python-brace-format
@@ -39725,7 +39744,7 @@ msgstr "{0} ne recevra plus de courriels de {1}."
 msgid "{0} will no longer receive {1} emails from {2}."
 msgstr "{0} ne recevra plus les courriels « {1} » de {2}."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:205
+#: churchit/cit_people/doctype/cit_person/cit_person.js:206
 #, python-brace-format
 msgid "{0} works in {1}, not in {2}. Linking it to this person does not change that."
 msgstr "{0} fonctionne dans {1}, pas dans {2}. Le lier à cette personne ne change rien à cela."

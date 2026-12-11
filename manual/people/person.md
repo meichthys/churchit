@@ -186,6 +186,10 @@ Use **Skills, Interests and Gifts** on the Records tab to record what the person
 You need people who can play the piano. Open the People list in Report view, add a filter on Skill (Person Skill) equals Piano, and save the report. You can then email the list or keep it as a smart list (see [Lists of People](lists-of-people.md)).
 :::
 
+## Relationships in the household
+
+Above the **Relationships** table, **Household** lists the other members of the person's [Family](family.md) and what each one is to this person, such as Father, Sister or Grandmother. Churchit works it out from each member's relationship to the family's primary contact. To change one, open the Family and change the relationship there. A relationship that Churchit cannot work out, such as between two grandchildren, shows as not known.
+
 ## Relationships to other households
 
 Use the **Relationships** table to record a relative who lives in another household, for example a grandparent. Record the relationship on one person only: the other person sees it on their Connections tab. Use the Family's Members table for people in the same household: you cannot choose the person themselves or someone in the same family.

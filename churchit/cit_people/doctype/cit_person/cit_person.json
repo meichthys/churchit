@@ -67,6 +67,7 @@
   "is_deceased",
   "deceased_date",
   "section_break_relationships",
+  "household_html",
   "relationships",
   "records_tab",
   "record_section",
@@ -277,6 +278,12 @@
   {
    "fieldname": "section_break_relationships",
    "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.family && !doc.__islocal",
+   "fieldname": "household_html",
+   "fieldtype": "HTML",
+   "label": "Household"
   },
   {
    "description": "People in other households, such as grandparents. The other person sees it in their Connections.",
@@ -1050,7 +1057,7 @@
    "link_fieldname": "person"
   }
  ],
- "modified": "2026-12-01 23:07:00.000000",
+ "modified": "2026-12-11 10:40:58.390264",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Person",
