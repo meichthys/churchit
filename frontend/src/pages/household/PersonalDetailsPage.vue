@@ -263,32 +263,53 @@
 							)
 						}}
 					</p>
-					<div class="space-y-1 border-t border-outline-gray-1 pt-4">
-						<FormControl
-							v-model="form.values.hide_from_directory"
-							type="checkbox"
-							:label="__('Hide me from the member directory')"
-							:description="
-								__(
-									'Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin.',
-								)
-							"
-							class="min-h-11"
-							:disabled="!data.can_edit"
-						/>
+					<ul
+						class="divide-y divide-outline-gray-1 border-t border-outline-gray-1"
+					>
+						<li class="py-2">
+							<Switch
+								padded
+								size="md"
+								:model-value="
+									Boolean(form.values.hide_from_directory)
+								"
+								:label="__('Hide me from the member directory')"
+								:description="
+									__(
+										'Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin.',
+									)
+								"
+								:disabled="!data.can_edit"
+								@update:model-value="
+									(on: boolean) =>
+										(form!.values.hide_from_directory = on)
+								"
+							/>
+						</li>
 						<template v-if="!form.values.hide_from_directory">
-							<FormControl
+							<li
 								v-for="share in shares"
 								v-show="has(share.field)"
 								:key="share.field"
-								v-model="form.values[share.field]"
-								type="checkbox"
-								:label="share.label"
-								class="min-h-11"
-								:disabled="!data.can_edit"
-							/>
+								class="py-2"
+							>
+								<Switch
+									padded
+									size="md"
+									class="min-h-11"
+									:model-value="
+										Boolean(form.values[share.field])
+									"
+									:label="share.label"
+									:disabled="!data.can_edit"
+									@update:model-value="
+										(on: boolean) =>
+											(form!.values[share.field] = on)
+									"
+								/>
+							</li>
 						</template>
-					</div>
+					</ul>
 				</section>
 
 				<section v-if="has('exclude_from_ai')" aria-labelledby="pd-ai">
@@ -303,10 +324,11 @@
 					<p class="mb-3 text-lg text-ink-gray-6 md:text-md">
 						{{ data.notes.ai_state }}
 					</p>
-					<div class="border-t border-outline-gray-1 pt-4">
-						<FormControl
-							v-model="form.values.exclude_from_ai"
-							type="checkbox"
+					<div class="border-t border-outline-gray-1 py-2">
+						<Switch
+							padded
+							size="md"
+							:model-value="Boolean(form.values.exclude_from_ai)"
 							:label="
 								__('Leave me out of the church\'s AI features')
 							"
@@ -315,8 +337,11 @@
 									'Church staff still read your details in the church\'s system, and staff who use an AI chat or their own AI app read what their rights allow.',
 								)
 							"
-							class="min-h-11"
 							:disabled="!data.can_edit"
+							@update:model-value="
+								(on: boolean) =>
+									(form!.values.exclude_from_ai = on)
+							"
 						/>
 					</div>
 				</section>
@@ -353,6 +378,7 @@ import {
 	FileUploader,
 	FormControl,
 	FrappeResponseError,
+	Switch,
 	toast,
 } from "frappe-ui";
 import { computed, reactive, ref, watch } from "vue";
