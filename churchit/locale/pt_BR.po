@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 15:34+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: pt_BR\n"
@@ -65,11 +65,6 @@ msgstr "% usado"
 #, python-brace-format
 msgid "% Used ({0})"
 msgstr "% usado ({0})"
-
-#. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_event_attendance/cit_event_attendance.json:5
-msgid "'Person's who attended an 'Event'"
-msgstr "'Pessoas' que participaram de um 'Encontro'"
 
 #: frontend/src/pages/household/HouseholdPage.vue:46
 msgid "(you)"
@@ -529,8 +524,8 @@ msgstr "- <b>Contato</b>: as tabelas <b>E-mails</b>, <b>Telefones</b> e <b>Ender
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>Criar dados de exemplo</b> adiciona pessoas, famílias, fundos e outros registros fictícios à sua igreja, e logins de demonstração que usam o endereço de e-mail como senha."
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -610,8 +605,8 @@ msgstr "- <b>Dock</b>: a barra estreita na extrema esquerda, com um ícone para 
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Docker</b>: the Churchit Docker setup can start it in its own container. It is off by default, and the default image (Frappe 16) has no Flow, so build an image on a Frappe version with Flow and set IMAGE and TAG in the .env file. Add COMPOSE_PROFILES=flow to the same file and run docker compose up -d."
-msgstr "- <b>Docker</b>: a configuração Docker do Churchit pode iniciá-lo em um contêiner próprio. Ele vem desligado, e a imagem padrão (Frappe 16) não tem o Flow, então crie uma imagem em uma versão do Frappe com o Flow e defina IMAGE e TAG no arquivo .env. Adicione COMPOSE_PROFILES=flow ao mesmo arquivo e execute docker compose up -d."
+msgid "- <b>Docker</b>: the Churchit Docker setup can start it in its own container. It is off by default, and the default image (Frappe 16) has no Flow, so build an image on a Frappe version with Flow and set <code>IMAGE</code> and <code>TAG</code> in the <code>.env</code> file. Add <code>COMPOSE_PROFILES=flow</code> to the same file and run <code>docker compose up -d</code>."
+msgstr "- <b>Docker</b>: a configuração Docker do Churchit pode iniciá-lo em um contêiner próprio. Ele vem desligado, e a imagem padrão (Frappe 16) não tem o Flow, então crie uma imagem em uma versão do Frappe com o Flow e defina <code>IMAGE</code> e <code>TAG</code> no arquivo <code>.env</code>. Adicione <code>COMPOSE_PROFILES=flow</code> ao mesmo arquivo e execute <code>docker compose up -d</code>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Donations by Person</b> and <b>Person Donations</b>: the gifts of each person, or of one person, in a date range."
@@ -3300,8 +3295,8 @@ msgstr "1. No painel do Stripe, abra <b>Pagamentos</b>, defina as datas e clique
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "1. In the chat app, make an incoming webhook and copy its address.<br>2. Find <b>Slack Webhook URL</b> with the search bar, add one with a <b>Name</b>, and paste the address in <b>Webhook URL</b>.<br>3. Open <a href=\"/desk/manual%3A-communications\">Notifications</a> and add one. Set <b>Channel</b> to Slack, choose the webhook in <b>Slack Channel</b>, and set <b>Document Type</b>, <b>Send Alert On</b> and <b>Message</b>.<br>4. With more than one church, type doc.church == \"CHURCH-ID\" in <b>Condition</b>."
-msgstr "1. No aplicativo de chat, crie um webhook de entrada e copie o endereço dele.<br>2. Encontre <b>Slack Webhook URL</b> com a barra de pesquisa, adicione um com um <b>Nome</b> e cole o endereço em <b>URL do Webhook</b>.<br>3. Abra <a href=\"/desk/manual%3A-communications\">Notificações</a> e adicione uma. Defina <b>Canal</b> como Slack, escolha o webhook em <b>Canal do Slack</b>, e defina <b>Tipo de Documento</b>, <b>Enviar alerta em</b> e <b>Mensagem</b>.<br>4. Com mais de uma igreja, digite doc.church == \"CHURCH-ID\" em <b>Condição</b>."
+msgid "1. In the chat app, make an incoming webhook and copy its address.<br>2. Find <b>Slack Webhook URL</b> with the search bar, add one with a <b>Name</b>, and paste the address in <b>Webhook URL</b>.<br>3. Open <a href=\"/desk/manual%3A-communications\">Notifications</a> and add one. Set <b>Channel</b> to Slack, choose the webhook in <b>Slack Channel</b>, and set <b>Document Type</b>, <b>Send Alert On</b> and <b>Message</b>.<br>4. With more than one church, type <code>doc.church == \"CHURCH-ID\"</code> in <b>Condition</b>."
+msgstr "1. No aplicativo de chat, crie um webhook de entrada e copie o endereço dele.<br>2. Encontre <b>Slack Webhook URL</b> com a barra de pesquisa, adicione um com um <b>Nome</b> e cole o endereço em <b>URL do Webhook</b>.<br>3. Abra <a href=\"/desk/manual%3A-communications\">Notificações</a> e adicione uma. Defina <b>Canal</b> como Slack, escolha o webhook em <b>Canal do Slack</b>, e defina <b>Tipo de Documento</b>, <b>Enviar alerta em</b> e <b>Mensagem</b>.<br>4. Com mais de uma igreja, digite <code>doc.church == \"CHURCH-ID\"</code> em <b>Condição</b>."
 
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
@@ -3999,8 +3994,8 @@ msgstr "4. Do seu próprio celular, envie uma mensagem de texto para o número e
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 #, python-brace-format
-msgid "4. Set <b>Request Structure</b> to JSON. In <b>JSON Request Body</b>, put only the fields that the other system needs, for example {\"first_name\": \"{{ doc.first_name }}\"}."
-msgstr "4. Defina <b>Estrutura da requisição</b> como JSON. Em <b>Corpo da solicitação JSON</b>, coloque somente os campos de que o outro sistema precisa, por exemplo {\"first_name\": \"{{ doc.first_name }}\"}."
+msgid "4. Set <b>Request Structure</b> to JSON. In <b>JSON Request Body</b>, put only the fields that the other system needs, for example <code>{\"first_name\": \"{{ doc.first_name }}\"}</code>."
+msgstr "4. Defina <b>Estrutura da requisição</b> como JSON. Em <b>Corpo da solicitação JSON</b>, coloque somente os campos de que o outro sistema precisa, por exemplo <code>{\"first_name\": \"{{ doc.first_name }}\"}</code>."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -4108,8 +4103,8 @@ msgstr "5. Informe as pessoas a quem os dados se referiam, e a sua diretoria. Di
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "5. With more than one church, type doc.church == \"CHURCH-ID\" in <b>Condition</b>, with the ID of the church. Then only that church's records go."
-msgstr "5. Com mais de uma igreja, digite doc.church == \"CHURCH-ID\" em <b>Condição</b>, com o ID da igreja. Assim, somente os registros dessa igreja são enviados."
+msgid "5. With more than one church, type <code>doc.church == \"CHURCH-ID\"</code> in <b>Condition</b>, with the ID of the church. Then only that church's records go."
+msgstr "5. Com mais de uma igreja, digite <code>doc.church == \"CHURCH-ID\"</code> em <b>Condição</b>, com o ID da igreja. Assim, somente os registros dessa igreja são enviados."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "6. Check the collection and click <b>Submit</b>. Churchit refuses to submit a collection that has an imbalance: find the missing or wrong gift first."
@@ -4207,8 +4202,8 @@ msgstr "<b>Trazer outras pessoas.</b> Na página de inscrição, um membro que e
 #. Description of the 'Name Tag Printing' (Select) field in DocType 'Cit
 #. Check-In Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:43
-msgid "<b>Browser</b>: opens the browser's print dialog (any printer with a driver).<br><b>Zebra Browser Print</b>: silent ZPL printing through Zebra's free Browser Print app installed on the station computer.<br><b>QZ Tray</b>: silent ZPL printing through the QZ Tray app installed on the station computer.<br><b>Network Printer</b>: the server sends ZPL straight to a Zebra printer on the church network."
-msgstr "<b>Navegador</b>: abre a janela de impressão do navegador (qualquer impressora com driver).<br><b>Zebra Browser Print</b>: impressão ZPL silenciosa pelo aplicativo gratuito Browser Print da Zebra, instalado no computador da estação.<br><b>QZ Tray</b>: impressão ZPL silenciosa pelo aplicativo QZ Tray, instalado no computador da estação.<br><b>Impressora de rede</b>: o servidor envia o ZPL direto para uma impressora Zebra na rede da igreja."
+msgid "<b>Browser</b>: opens the browser's print dialog, for any printer the computer can use.<br><b>Zebra Browser Print</b>: prints with no dialog through Zebra's free Browser Print app on the station computer.<br><b>QZ Tray</b>: prints with no dialog through the QZ Tray app on the station computer.<br><b>Network Printer</b>: the server sends each tag straight to a Zebra printer on the church network.<br>The last three need a label printer and a raw (ZPL) print format, the language Zebra label printers read."
+msgstr "<b>Navegador</b>: abre a janela de impressão do navegador, para qualquer impressora que o computador possa usar.<br><b>Zebra Browser Print</b>: imprime sem janela pelo aplicativo gratuito Browser Print da Zebra, no computador da estação.<br><b>QZ Tray</b>: imprime sem janela pelo aplicativo QZ Tray, no computador da estação.<br><b>Impressora de rede</b>: o servidor envia cada etiqueta direto para uma impressora Zebra na rede da igreja.<br>As três últimas precisam de uma impressora de etiquetas e de um formato de impressão bruto (ZPL), a linguagem que as impressoras de etiquetas Zebra leem."
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -6867,8 +6862,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">O que a IA nunca f
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">Excluir todos os dados</span><br>Excluir todos os dados também exclui os registros que você mesmo adicionou. Remova os dados de exemplo antes que a igreja comece a usar o site. Não use dados de exemplo em um site que as pessoas podem acessar pela internet, porque a senha de cada login de demonstração é o próprio endereço de e-mail dele."
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -7773,11 +7768,6 @@ msgid "A category for a phone number (Mobile, Home, Work, Other, etc.)"
 msgstr "Uma categoria para um número de telefone (Celular, Residencial, Comercial, Outro etc.)"
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_address_type/cit_address_type.json:6
-msgid "A category for an address (Home, Work, Other, etc.). Whether an address receives mail is tracked separately by the \"Is Mailing Address\" flag on the address row."
-msgstr "Uma categoria para um endereço (Residencial, Trabalho, Outro etc.). Se um endereço recebe correspondência é controlado à parte pelo indicador \"É endereço de correspondência\" na linha do endereço."
-
-#. Description of a DocType
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:6
 msgid "A category for an email address (Home, Work, Other, etc.)"
 msgstr "Uma categoria de endereço de e-mail (Casa, Trabalho, Outro etc.)"
@@ -7913,20 +7903,9 @@ msgstr "Uma etiqueta de nome diferente para check-ins de Convidado ou Voluntári
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. A sign-up gets only the largest discount that applies."
 msgstr "Um desconto nas inscrições de um encontro: um código, uma data de inscrição antecipada ou um tamanho de grupo. Uma inscrição recebe somente o maior desconto que se aplica."
 
-#. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_event_association/cit_event_association.json:4
-msgid "A dynamic link associating an Event with any church document (e.g. Ministry, Group, Fund)."
-msgstr "Um link dinâmico que vincula um encontro a qualquer documento da igreja (por exemplo, Ministério, Grupo, Fundo)."
-
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "A family types its whole phone number: part of a number finds nobody. A person who is already checked in shows grey and cannot be ticked again. The kiosk shows the people of that household who may check in now, with their photo and grade."
 msgstr "A família digita o número de telefone completo: parte de um número não encontra ninguém. Uma pessoa que já fez check-in aparece em cinza e não pode ser marcada de novo. O quiosque mostra as pessoas dessa família que podem fazer check-in agora, com foto e ano escolar."
-
-#. Description of the 'Recording' (Attach) field in DocType 'Cit Sermon
-#. Presentation'
-#: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:46
-msgid "A file containing the audio/video recording of the sermon"
-msgstr "Um arquivo com a gravação de áudio/vídeo do sermão"
 
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_song_media/cit_song_media.json:4
@@ -8050,6 +8029,11 @@ msgstr "Uma chave dá a um script ou a uma ferramenta de IA o acesso do dono del
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:274
 msgid "A key verse for the church, such as Joshua 24:15."
 msgstr "Um versículo-chave para a igreja, como Josué 24:15."
+
+#. Description of a DocType
+#: churchit/cit_people/doctype/cit_address_type/cit_address_type.json:6
+msgid "A kind of address, such as Home or Work. Whether mail goes to an address is set separately, with its Mailing box."
+msgstr "Um tipo de endereço, como Casa ou Trabalho. Se a correspondência vai para um endereço é definido à parte, na caixa Correspondência dele."
 
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_background_check_type/cit_background_check_type.json:5
@@ -8189,6 +8173,11 @@ msgid "A message the church sends to many people at once, by email or by text: e
 msgstr "Uma mensagem que a igreja envia para muitas pessoas de uma vez, por e-mail ou por mensagem de texto: todos cuja Situação é Ativo, somente os membros ativos, os membros de um Grupo, uma lista inteligente ou pessoas que você escolhe. Cada pessoa recebe a própria cópia, e somente as pessoas que permitem a Finalidade dela a recebem. Um e-mail tem um link para deixar de receber os e-mails da igreja, e os arquivos anexados a ele são enviados junto."
 
 #. Description of a DocType
+#: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:4
+msgid "A milestone in a person's life, such as their birth, salvation, baptism, wedding or death."
+msgstr "Um marco na vida de uma pessoa, como o nascimento, a salvação, o batismo, o casamento ou a morte."
+
+#. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:6
 msgid "A ministry of the church (e.g. Nursing Home Outreach, Youth Group, Nursery, Choir, Bible Study)."
 msgstr "Um ministério da igreja (por exemplo, evangelismo em casa de repouso, grupo de jovens, berçário, coral, estudo bíblico)."
@@ -8261,12 +8250,6 @@ msgstr ""
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "A new site starts with the public website off, because most churches already have a website, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who is not signed in sees only the login page. Members sign in and keep the member portal and the pages that are on, such as Calendar, Give and Bulletins."
 msgstr ""
-
-#. Description of the 'Turn Off the Public Website' (Check) field in DocType
-#. 'Cit Features'
-#: churchit/cit_setup/doctype/cit_features/cit_features.json:142
-msgid "A new site starts with this ticked, for a church that has its own website. Visitors who are not signed in then get only the login page. The pages about the church, and your own Web Pages that are not Members Only, go for members too. Members keep the member portal. Clear it to open the website."
-msgstr "Um novo site começa com esta opção marcada, para uma igreja que tem o próprio site. Os visitantes que não entraram recebem então só a página de login. As páginas sobre a igreja, e as suas próprias Páginas web que não são Somente membros, também saem do ar para os membros. Os membros mantêm o portal do membro. Desmarque para abrir o site."
 
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:5
@@ -8374,6 +8357,11 @@ msgid "A person must meet every restriction set. Leave a field blank for no rest
 msgstr ""
 
 #. Description of a DocType
+#: churchit/cit_ministries/doctype/cit_event_attendance/cit_event_attendance.json:5
+msgid "A person on an Event's attendance, and how they took part."
+msgstr "Uma pessoa na presença de um Encontro, e como ela participou."
+
+#. Description of a DocType
 #: churchit/cit_operations/doctype/cit_meeting_attendee/cit_meeting_attendee.json:4
 msgid "A person who attended a meeting."
 msgstr "Uma pessoa que participou de uma reunião."
@@ -8446,9 +8434,9 @@ msgid "A prayer request chosen for printing in a Bulletin."
 msgstr "Um pedido de oração escolhido para ser impresso em um Boletim."
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_slide/cit_slide.json:4
-msgid "A presentation slide to be displayed in the Church"
-msgstr "Um slide de apresentação para exibir na igreja"
+#: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:6
+msgid "A prayer that someone wrote or spoke, and what they prayed for."
+msgstr "Uma oração que alguém escreveu ou fez em voz alta, e pelo que orou."
 
 #. Description of a DocType
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:6
@@ -8489,9 +8477,14 @@ msgid "A reason the church contacts people, such as Church News or Pastoral Care
 msgstr "Um motivo pelo qual a igreja entra em contato com as pessoas, como Notícias da igreja ou Cuidado pastoral, para que uma pessoa possa concordar com um e não com outro."
 
 #. Description of a DocType
-#: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:6
-msgid "A recorded prayer, written or spoken"
-msgstr "Uma oração registrada, escrita ou falada"
+#: churchit/cit_operations/doctype/cit_task_item/cit_task_item.json:5
+msgid "A record that a Task is about, and whether that part is done."
+msgstr "Um registro de que uma Tarefa trata, e se essa parte está concluída."
+
+#. Description of a DocType
+#: churchit/cit_ministries/doctype/cit_event_association/cit_event_association.json:4
+msgid "A record that an Event is linked to, such as a Ministry or a Fund."
+msgstr "Um registro ao qual um Encontro está vinculado, como um Ministério ou um Fundo."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "A recurring event gives its limits to each occurrence. You cannot check in to the template of a recurring event: the station shows only its dates."
@@ -8503,19 +8496,14 @@ msgid "A reference that is not in the Bible is outlined in red with the reason, 
 msgstr "Uma referência que não está na Bíblia fica contornada em vermelho com o motivo, como \"Mark 16 tem 20 versículos\", e o registro não pode ser salvo até você corrigi-la. Passe o mouse sobre uma referência para ler o texto dela na tradução padrão da sua igreja. Um slide do sermão ou uma passagem de Memorização bíblica que indica a própria tradução mostra essa tradução."
 
 #. Description of a DocType
-#: churchit/cit_operations/doctype/cit_task_item/cit_task_item.json:5
-msgid "A reference to a document in the Church App that is part of a Church Task"
-msgstr "Uma referência a um documento do app da igreja que faz parte de uma Tarefa da igreja"
-
-#. Description of a DocType
 #: churchit/cit_people/doctype/cit_person_relationship/cit_person_relationship.json:4
 msgid "A relationship to a person in another household, such as a grandparent."
 msgstr "Um relacionamento com uma pessoa de outra família, como um avô ou uma avó."
 
 #. Description of a DocType
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:5
-msgid "A request for financial support for a person or family"
-msgstr "Um pedido de ajuda financeira para uma pessoa ou família"
+msgid "A request for financial help for a person or family."
+msgstr "Um pedido de ajuda financeira para uma pessoa ou família."
 
 #. Description of a DocType
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:6
@@ -8651,11 +8639,6 @@ msgid "A sign-up with no Person needs the registrant's name and email."
 msgstr "Uma inscrição sem Pessoa precisa do nome e do e-mail do inscrito."
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:4
-msgid "A significant life event for a Person (birth, baptism, marriage, death, salvation). Embedded as a child table on Person.life_events."
-msgstr "Um marco importante na vida de uma Pessoa (nascimento, batismo, casamento, falecimento, salvação). Fica como tabela filha em Person.life_events."
-
-#. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_counseling_session/cit_counseling_session.json:4
 msgid "A single counseling session within a Counseling Case."
 msgstr "Uma única sessão de aconselhamento dentro de um Caso de aconselhamento."
@@ -8669,11 +8652,6 @@ msgstr "Uma habilidade, um interesse ou um dom espiritual de uma pessoa."
 #: churchit/cit_people/doctype/cit_skill/cit_skill.json:5
 msgid "A skill, interest or spiritual gift that a person can have. The list is shared by every church."
 msgstr "Uma habilidade, interesse ou dom espiritual que uma pessoa pode ter. A lista é compartilhada por todas as igrejas."
-
-#. Description of a DocType
-#: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:5
-msgid "A slide in a Sermon: a document from the Church App, or a passage of Scripture"
-msgstr "Um slide de um sermão: um documento do aplicativo da igreja ou uma passagem das Escrituras"
 
 #. Description of the 'Smart List' (Link) field in DocType 'Cit Email'
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:125
@@ -8875,7 +8853,7 @@ msgstr "A IA faz rascunhos de texto alternativo e descrições somente para uma 
 msgid "AI explains only churchit's script reports."
 msgstr "A IA explica somente os relatórios de script do Churchit."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "Recursos de IA"
 
@@ -8973,8 +8951,8 @@ msgstr "Chaves da API"
 #. Description of the 'Warning: No Switch Stops Every Use of AI' (Section
 #. Break) field in DocType 'Cit AI Settings'
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:163
-msgid "API keys, copy and paste, other apps' AI and browser assistants."
-msgstr "Chaves da API, copiar e colar, a IA de outros aplicativos e os assistentes do navegador."
+msgid "API keys, copy and paste, other apps' AI and browser assistants still work."
+msgstr "As chaves de API, copiar e colar, a IA de outros aplicativos e os assistentes do navegador continuam funcionando."
 
 #. Option for the 'Key' (Select) field in DocType 'Cit Event Schedule'
 #. Option for the 'Default Key' (Select) field in DocType 'Cit Song'
@@ -9893,10 +9871,6 @@ msgstr "Todos os pedidos de oração"
 msgid "All sermons"
 msgstr "Todos os sermões"
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "Todos os extratos"
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
@@ -10057,8 +10031,7 @@ msgstr "Corrigido de"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -10166,6 +10139,11 @@ msgstr "Uma doação online cobrada pelo gateway tem o mesmo valor, a mesma data
 msgid "An address push services can write to, such as mailto:office@example.org."
 msgstr "Um endereço para o qual os serviços de push podem escrever, como mailto:office@example.org."
 
+#. Description of a DocType
+#: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:6
+msgid "An agency that sends missionaries and supports them on the field."
+msgstr "Uma agência que envia missionários e os apoia no campo."
+
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Event Sign-Up
 #. Discount'
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:40
@@ -10178,8 +10156,8 @@ msgstr "Uma resposta cita uma pessoa que não é participante desta inscrição.
 
 #. Description of a DocType
 #: churchit/cit_setup/doctype/cit_question_answer/cit_question_answer.json:4
-msgid "An answer to a question of a Question Set, kept on the record it was asked for"
-msgstr "Uma resposta a uma pergunta de um questionário, guardada no registro para o qual foi feita"
+msgid "An answer to one question of a Question Set, kept on the record that asked it."
+msgstr "Uma resposta a uma pergunta de um Questionário, guardada no registro que a fez."
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -10204,10 +10182,11 @@ msgstr "Um Patrimônio da igreja é algo que a igreja possui e quer controlar, c
 msgid "An assignment cannot change the assignment it replaces."
 msgstr "Uma designação não pode mudar a designação que ela substitui."
 
-#. Description of a DocType
-#: churchit/cit_finances/doctype/cit_budget_line/cit_budget_line.json:4
-msgid "An budgeted amount for a given expense type"
-msgstr "Um valor orçado para um tipo de despesa"
+#. Description of the 'Recording' (Attach) field in DocType 'Cit Sermon
+#. Presentation'
+#: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:46
+msgid "An audio or video recording of the sermon."
+msgstr "Uma gravação em áudio ou vídeo do sermão."
 
 #. Description of the Onboarding Step 'Events'
 #: churchit/cit_setup/onboarding_step/church_event/church_event.json:5
@@ -11968,7 +11947,7 @@ msgstr "Você pode servir?"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12312,12 +12291,6 @@ msgstr "Capítulos"
 msgid "Charts and recordings for rehearsal. The team of an event with this song sees them on the Ministry Team page."
 msgstr "Cifras e gravações para o ensaio. A equipe de um encontro com esta canção as vê na página Servir."
 
-#. Description of the 'Warning: Turning AI On Starts Flow's Agents at Once'
-#. (Section Break) field in DocType 'Cit AI Settings'
-#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:139
-msgid "Chats and triggers start at once, and frappe/Flow can change what you can."
-msgstr "Chats e gatilhos começam na hora, e o frappe/Flow pode alterar o que você pode."
-
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
 #: churchit/cit_finances/print_format/collection_count_sheet/collection_count_sheet.json:25
@@ -12416,8 +12389,8 @@ msgstr "Confira antes de usar. Nada foi enviado."
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "Check it with docker compose exec backend bench flow-server status. The self-hosting guide in the Churchit repository has more. A model on the same machine, such as Ollama, must listen on an address that the container can reach: localhost inside the container means the container itself."
-msgstr "Verifique com docker compose exec backend bench flow-server status. O guia de auto-hospedagem no repositório do Churchit tem mais detalhes. Um modelo na mesma máquina, como o Ollama, deve escutar em um endereço que o contêiner consiga alcançar: localhost dentro do contêiner significa o próprio contêiner."
+msgid "Check it with <code>docker compose exec backend bench flow-server status</code>. The self-hosting guide in the Churchit repository has more. A model on the same machine, such as Ollama, must listen on an address that the container can reach: localhost inside the container means the container itself."
+msgstr "Verifique com <code>docker compose exec backend bench flow-server status</code>. O guia de auto-hospedagem no repositório do Churchit tem mais detalhes. Um modelo na mesma máquina, como o Ollama, deve escutar em um endereço que o contêiner consiga alcançar: localhost dentro do contêiner significa o próprio contêiner."
 
 #: churchit/cit_ministries/page/check_in/check_in.js:752
 msgid "Check out"
@@ -12788,12 +12761,12 @@ msgid "Choose a person"
 msgstr "Escolha uma pessoa"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "Escolha uma imagem com menos de 5 MB."
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "Escolha uma imagem."
 
@@ -13730,7 +13703,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "Cargos da igreja impressos na seção de liderança, nesta ordem, com as pessoas que os ocupam atualmente."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "Os colaboradores da igreja continuam lendo os seus dados no sistema da igreja, e os colaboradores que usam um chat de IA ou o próprio aplicativo de IA leem o que as permissões deles permitem."
 
@@ -15514,11 +15487,6 @@ msgstr "Fale conosco"
 msgid "Content"
 msgstr "Conteúdo"
 
-#. Description of the 'Content' (Text Editor) field in DocType 'Cit Letter'
-#: churchit/cit_communications/doctype/cit_letter/cit_letter.json:75
-msgid "Content of letter (if not sent as a file)"
-msgstr "Conteúdo da carta (se não for enviada como arquivo)"
-
 #: churchit/public/js/login_portal_button.js:17
 msgid "Continue to Desk"
 msgstr ""
@@ -15529,7 +15497,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "Extrato de contribuições"
 
@@ -15542,7 +15509,6 @@ msgstr "Contribuições"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "Contribuições de"
 
@@ -15979,7 +15945,6 @@ msgstr "Importações de dados"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "Data"
 
@@ -18521,6 +18486,12 @@ msgstr "Flow Users e Gerentes do sistema. Um Gerente do sistema dá a função F
 msgid "Flow chats ask before changes"
 msgstr "Os chats do Flow perguntam antes de alterar"
 
+#. Description of the 'Warning: Turning AI On Starts Flow's Agents at Once'
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:139
+msgid "Flow chats start at once, and its assistant can change what each person can."
+msgstr "As conversas do Flow começam na hora, e o assistente dele pode alterar o que cada pessoa pode alterar."
+
 #: churchit/ai/flow_switch.py:243
 #, python-brace-format
 msgid "Flow copies the content fields of each {0} record that this source reads, and everyone who uses an agent with this knowledge can read them, whatever their own permissions. Flow also sends the text to the embedding model. Set Roles on each agent that has this knowledge, so that only the right people can use it. A sub-agent works for everyone who can use the agent that has it, so set Roles on that agent too."
@@ -19003,7 +18974,6 @@ msgstr "Nome completo"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "Fundo"
 
@@ -19309,7 +19279,6 @@ msgstr "Concedido"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "Contribuinte"
 
@@ -19354,6 +19323,7 @@ msgstr "Dá à sua igreja um site com seus eventos, sermões e uma página de of
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "Contribuições"
@@ -19377,10 +19347,11 @@ msgstr "As Configurações de contribuições controlam a página pública /give
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "Extratos de contribuições"
 
@@ -19882,7 +19853,7 @@ msgstr "Ocultar do diretório e do boletim"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "Não me mostrar no diretório de membros"
 
@@ -20102,7 +20073,6 @@ msgstr "A opção Família junta as contribuições de todos de uma família em 
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "Extrato da família"
 
@@ -20927,16 +20897,6 @@ msgstr "Tipo de item"
 msgid "Items that are needed for an 'Event'. People can sign up for these items via an 'Event Sign-Up'."
 msgstr "Itens de que um 'Encontro' precisa. As pessoas podem se inscrever para levar esses itens por meio de uma 'Inscrição no encontro'."
 
-#. Description of the 'Sign-Up Items' (Table) field in DocType 'Cit Event'
-#: churchit/cit_ministries/doctype/cit_event/cit_event.json:635
-msgid "Items that are needed for the event. People can sign up to bring items via 'Event Sign-Up'"
-msgstr "Itens de que o encontro precisa. As pessoas podem se inscrever para levar itens por meio da 'Inscrição no encontro'"
-
-#. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:5
-msgid "Items that make up an event schedule"
-msgstr "Itens que compõem a programação de um encontro"
-
 #. Description of a DocType
 #: churchit/cit_operations/doctype/cit_asset/cit_asset.json:7
 msgid "Items that the church owns, such as appliances and equipment."
@@ -21435,13 +21395,13 @@ msgstr "Sair do grupo"
 msgid "Leave it empty on a site with one church."
 msgstr "Deixe vazio em um site com uma só igreja."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "Deixe-me fora dos recursos de IA da igreja"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "Deixe-me fora do diretório de membros, do diretório impresso da igreja e dos aniversariantes e aniversários de casamento do boletim."
 
@@ -22676,7 +22636,6 @@ msgstr "Mensagens"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "Método"
 
@@ -22955,11 +22914,6 @@ msgstr "Situações de missionário"
 msgid "Missionary of the Week"
 msgstr "Missionário da semana"
 
-#. Description of a DocType
-#: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:6
-msgid "Missionary support entities that aid in the sending of missionaries"
-msgstr "Entidades de apoio missionário que ajudam a enviar missionários"
-
 #. Title of a Sidebar
 #. Name of a Workspace
 #. Label of the enable_missions (Check) field in DocType 'Cit Features'
@@ -23166,7 +23120,7 @@ msgstr "Música"
 msgid "My Assignments"
 msgstr "Minhas atribuições"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "Meus dados"
@@ -23727,7 +23681,6 @@ msgstr "Nenhum pagamento concluído foi encontrado para esta contribuição."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "Nenhuma contribuição foi registrada neste período."
 
@@ -24420,12 +24373,6 @@ msgstr "Desligado"
 msgid "Off by default. Emails each giver a receipt. Needs an outgoing Email Account."
 msgstr "Desativado por padrão. Envia a cada contribuinte um recibo por e-mail. Precisa de uma Conta de e-mail de saída."
 
-#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:58
-msgid "Off: MCP stays closed. API keys and connected apps still reach the REST API."
-msgstr "Desligado: o MCP fica fechado. Chaves da API e aplicativos conectados ainda acessam a API REST."
-
 #. Label of the offer_fee_cover (Check) field in DocType 'Cit Giving Gateway'
 #: churchit/cit_finances/doctype/cit_giving_gateway/cit_giving_gateway.json:62
 msgid "Offer Fee Cover"
@@ -24596,6 +24543,11 @@ msgid "One answer to a Question Set published as a form, from the website."
 msgstr "Uma resposta a um questionário publicado como formulário, vinda do site."
 
 #. Description of a DocType
+#: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:6
+msgid "One belief of the church, as it appears in its statement of faith."
+msgstr "Uma crença da igreja, como aparece em sua declaração de fé."
+
+#. Description of a DocType
 #: churchit/cit_communications/doctype/cit_push_subscription/cit_push_subscription.json:5
 msgid "One browser that allowed notifications from the member app. A member sees only their own; a browser that the push service no longer knows is deleted."
 msgstr "Um navegador que permitiu notificações do aplicativo do membro. Um membro vê somente os seus; um navegador que o serviço de push não reconhece mais é excluído."
@@ -24624,6 +24576,11 @@ msgstr "Um endereço de e-mail de uma Pessoa, Família ou Missionário."
 #: churchit/cit_finances/doctype/cit_donation/cit_donation.json:5
 msgid "One gift in a collection: who gave it, how much, to which fund and how it was paid."
 msgstr "Uma contribuição em uma coleta: quem deu, quanto, para qual fundo e como foi paga."
+
+#. Description of a DocType
+#: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:5
+msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
+msgstr "Um item da programação de um Encontro, como um cântico, uma leitura ou o sermão."
 
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
 #. Attendee'
@@ -24686,6 +24643,16 @@ msgstr "Uma linha por contribuição. Deixe Pessoa em branco para dinheiro anôn
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:5
 msgid "One run of a follow-up workflow action on a card. A run is kept so that the action never runs twice for the same event."
 msgstr "Uma execução de uma ação do fluxo de acompanhamento em uma ficha. A execução fica guardada para que a ação nunca rode duas vezes para o mesmo evento."
+
+#. Description of a DocType
+#: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:5
+msgid "One slide of a Sermon: a record from Churchit, or a passage of Scripture."
+msgstr "Um slide de um Sermão: um registro do Churchit ou uma passagem das Escrituras."
+
+#. Description of a DocType
+#: churchit/cit_communications/doctype/cit_slide/cit_slide.json:4
+msgid "One slide of a song's words, with an optional background picture."
+msgstr "Um slide com a letra de um cântico, com uma imagem de fundo opcional."
 
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:155
 #, python-brace-format
@@ -27104,7 +27071,8 @@ msgstr "Contato principal"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "Imprimir"
 
@@ -29029,11 +28997,11 @@ msgid "Sample Data"
 msgstr "Dados de exemplo"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "Os dados de exemplo foram criados."
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "Os dados de exemplo foram removidos."
 
@@ -29063,7 +29031,7 @@ msgstr "Sábado"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -29509,12 +29477,6 @@ msgstr "Enviar pedido"
 msgid "Send the new person's details as a set of fields."
 msgstr "Envie os dados da nova pessoa como um conjunto de campos."
 
-#. Description of the 'Look Up Addresses for the Map' (Check) field in DocType
-#. 'Cit People Settings'
-#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:108
-msgid "Send the text of each new or changed church address, without a name, to the OpenStreetMap search service (Nominatim), so it shows on the Map of Addresses. Addresses linked to other records, such as ERPNext customers, suppliers or companies, are never sent. Turn this off to keep every address on this site. Addresses not on the map yet then stay off it."
-msgstr "Envia o texto de cada endereço novo ou alterado da igreja, sem nome, ao serviço de busca do OpenStreetMap (Nominatim), para que ele apareça no Mapa de endereços. Endereços vinculados a outros registros, como clientes, fornecedores ou empresas do ERPNext, nunca são enviados. Desative isto para manter todos os endereços neste site. Os endereços que ainda não estão no mapa continuam fora dele."
-
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:233
 #, python-brace-format
 msgid "Send this email to {0} at {1}?"
@@ -29547,6 +29509,12 @@ msgstr "Enviando"
 #: churchit/cit_ministries/doctype/cit_ministry_team_assignment/cit_ministry_team_assignment_list.js:13
 msgid "Sending..."
 msgstr "Enviando..."
+
+#. Description of the 'Look Up Addresses for the Map' (Check) field in DocType
+#. 'Cit People Settings'
+#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:108
+msgid "Sends the text of each new or changed church address, without a name, to OpenStreetMap's search service (Nominatim), so that the address can show on the Map of Addresses. Addresses of other records, such as ERPNext customers, suppliers or companies, are never sent. Turn this off to keep every address on this site. An address that is not on the map yet then stays off it."
+msgstr "Envia o texto de cada endereço novo ou alterado da igreja, sem nome, ao serviço de busca do OpenStreetMap (Nominatim), para que o endereço possa aparecer no Mapa de endereços. Endereços de outros registros, como clientes, fornecedores ou empresas do ERPNext, nunca são enviados. Desative isto para manter todos os endereços neste site. Um endereço que ainda não está no mapa continua então fora dele."
 
 #. Label of the sensitive (Check) field in DocType 'Cit Missionary'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:270
@@ -29761,15 +29729,6 @@ msgstr "Configurar conta de e-mail"
 msgid "Set Up Meetings"
 msgstr "Configurar reuniões"
 
-#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Email
-#. Address'
-#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Phone
-#. Number'
-#: churchit/cit_people/doctype/cit_email_address/cit_email_address.json:69
-#: churchit/cit_people/doctype/cit_phone_number/cit_phone_number.json:87
-msgid "Set automatically to the doctype of the record this row is on."
-msgstr "Definido automaticamente como o DocType do registro em que esta linha está."
-
 #. Description of the 'Person' (Link) field in DocType 'Cit Online Donation'
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:81
 msgid "Set automatically when the giver is logged in. Blank for anonymous gifts."
@@ -29957,11 +29916,6 @@ msgstr "Compartilhar com a igreja"
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "Share With Church does not publish the letter anywhere. Letters are for the church office only, and no web page shows them. The box puts the letter on these to-do lists:"
 msgstr "Compartilhar com a igreja não publica a carta em lugar nenhum. As cartas são só para a secretaria da igreja, e nenhuma página web as mostra. A caixa coloca a carta nestas listas de pendências:"
-
-#. Paragraph text in the Manual: Communications Workspace
-#: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "Share With Church publishes nothing. No web page shows letters. The box only puts the letter on the <b>Letters To Be Shared</b> report (in the sidebar and on the workspace), which lists the letters with Share With Church ticked and no Shared Date. When you fill in the Shared Date, the letter leaves the report. Private letters are never on it. Missionary Letters and Person Letters (in the Letters folder) list all letters."
-msgstr "Compartilhar com a igreja não publica nada. Nenhuma página web mostra cartas. A caixa só coloca a carta no relatório <b>Cartas a compartilhar</b> (na barra lateral e no espaço de trabalho), que lista as cartas com Compartilhar com a igreja marcado e sem Data de compartilhamento. Quando você preenche a Data de compartilhamento, a carta sai do relatório. Cartas privadas nunca aparecem nele. Cartas de missionários e Cartas de pessoas (na pasta Cartas) listam todas as cartas."
 
 #: frontend/src/pages/care/PrayerRequestSheet.vue:5
 #: frontend/src/pages/home/HomePage.vue:15
@@ -30173,13 +30127,13 @@ msgstr "Mostrar um site público"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "Mostrar endereço"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "Mostrar aniversário (dia e mês)"
 
@@ -30189,7 +30143,7 @@ msgstr "Mostrar anteriores"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "Mostrar e-mail"
 
@@ -30227,7 +30181,7 @@ msgstr "Mostrar nosso passe"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "Mostrar telefone"
 
@@ -30606,8 +30560,8 @@ msgstr "Adiada até"
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "So Churchit blocks the records that hold data about people. <b>Blocked from Flow Knowledge</b>, in the Flow Knowledge part of AI Settings, lists the DocTypes that a knowledge source may not read: the Churchit records about people, such as Person, Family, Prayer Request, Counseling Case, Counseling Session and Donation, and Frappe's Access Log, Activity Log, Address, Comment, Communication, Contact, Data Import Log, Deleted Document, Email Group Member, Email Queue, Error Log, Event, File, Notification Log, ToDo, User and Version, with their child tables. On a site with Flow, it also holds Flow's own records of chats and knowledge: Flow Agent Memory, Flow Knowledge Chunk, Flow Run, Flow Session, Flow Session Attachment and Flow Session Message."
-msgstr "Por isso o Churchit bloqueia os registros que guardam dados sobre pessoas. <b>Bloqueado no conhecimento do Flow</b>, na parte Conhecimento do Flow das Configurações de IA, lista os DocTypes que uma fonte de conhecimento não pode ler: os registros do Churchit sobre pessoas, como Pessoa, Família, Pedido de oração, Caso de aconselhamento, Sessão de aconselhamento e Doação, e os do Frappe Registro de Acesso, Registro de Atividade, Endereço, Comentário, Comunicação, Contato, Registro de importação de dados, Documento excluído, Membro do grupo de e-mail, Fila de e-mail, Registro de erros, Evento, Arquivo, Registro de notificações, Lista de tarefas, Usuário e Versão, com suas tabelas filhas. Em um site com o Flow, ela também inclui os próprios registros de conversas e de conhecimento do Flow: Flow Agent Memory, Flow Knowledge Chunk, Flow Run, Flow Session, Flow Session Attachment e Flow Session Message."
+msgid "So Churchit blocks the records that hold data about people. <b>Blocked from Flow Knowledge</b>, in the Flow Knowledge part of AI Settings, lists the DocTypes that a knowledge source may not read."
+msgstr "Por isso o Churchit bloqueia os registros que guardam dados sobre pessoas. <b>Bloqueado no conhecimento do Flow</b>, na parte Conhecimento do Flow das Configurações de IA, lista os DocTypes que uma fonte de conhecimento não pode ler."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -30773,11 +30727,6 @@ msgstr "Os fundos de origem e de destino devem ser diferentes."
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:161
 msgid "Spam"
 msgstr "Spam"
-
-#. Description of a DocType
-#: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:6
-msgid "Specific beliefs of the church"
-msgstr "Crenças específicas da igreja"
 
 #. Group in Cit Fund's connections
 #. Group in Cit Ministry's connections
@@ -31567,7 +31516,6 @@ msgstr "Identificação fiscal"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "CNPJ: {0}"
@@ -32456,6 +32404,11 @@ msgstr "O endereço usado quando a igreja envia e-mail para este registro."
 msgid "The amount being requested."
 msgstr "O valor pedido."
 
+#. Description of a DocType
+#: churchit/cit_finances/doctype/cit_budget_line/cit_budget_line.json:4
+msgid "The amount budgeted for one expense type."
+msgstr "O valor orçado para um tipo de despesa."
+
 #: churchit/www/register.html:106
 #, python-brace-format
 msgid "The amount due is {0}, after a discount of {1}."
@@ -32687,7 +32640,7 @@ msgstr "A igreja que compartilhou este registro. Ele volta para ela se o compart
 msgid "The church uses AI now."
 msgstr "A igreja usa IA agora."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "O sistema da igreja pode usar IA para ajudar os colaboradores: resumos, rascunhos de notas, explicações de relatórios e sugestões sobre novos pedidos."
 
@@ -32918,6 +32871,11 @@ msgstr "O formulário mostra uma nota colorida no topo que diz se o missionário
 msgid "The fund reports are in the <b>Fund Activity</b> folder: Fund Balances, Fund Transactions, Transactions by Date, Fund Goals (the funds with a goal, with what is left to raise) and the <b>Fund Goals Dashboard</b>, which shows the balance of each fund and the progress toward each goal."
 msgstr "Os relatórios dos fundos ficam na pasta <b>Movimentação dos fundos</b>: Saldos dos fundos, Transações dos fundos, Transações por data, Metas dos fundos (os fundos com meta, com o que falta arrecadar) e o <b>Painel de metas dos fundos</b>, que mostra o saldo de cada fundo e o progresso em direção a cada meta."
 
+#. Description of the 'Fund' (Link) field in DocType 'Cit Expense Type'
+#: churchit/cit_finances/doctype/cit_expense_type/cit_expense_type.json:79
+msgid "The fund that expenses of this type are paid from."
+msgstr "O fundo do qual saem as despesas deste tipo."
+
 #. Description of the 'Fund' (Link) field in DocType 'Cit Question Set'
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:121
 msgid "The fund that form payments go to."
@@ -32932,11 +32890,6 @@ msgstr "O fundo que recebe as contribuições desta campanha."
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:591
 msgid "The fund that sign-up payments go to. An event with a price needs one."
 msgstr "O fundo para onde vão os pagamentos das inscrições. Um encontro com preço precisa de um."
-
-#. Description of the 'Fund' (Link) field in DocType 'Cit Expense Type'
-#: churchit/cit_finances/doctype/cit_expense_type/cit_expense_type.json:79
-msgid "The fund which this type of expense will reduce"
-msgstr "O fundo que este tipo de despesa vai reduzir"
 
 #. Description of the 'Payment' (Section Break) field in DocType 'Cit Online
 #. Donation'
@@ -33041,6 +32994,15 @@ msgstr "O tipo de resposta: uma linha de texto, um parágrafo, uma escolha de um
 msgid "The kind of prayer request: for example Praise, Health or Salvation."
 msgstr "O tipo de pedido de oração: por exemplo, Gratidão, Saúde ou Salvação."
 
+#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Email
+#. Address'
+#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Phone
+#. Number'
+#: churchit/cit_people/doctype/cit_email_address/cit_email_address.json:69
+#: churchit/cit_people/doctype/cit_phone_number/cit_phone_number.json:87
+msgid "The kind of record that Shared From names. Churchit fills it in."
+msgstr "O tipo de registro que Compartilhado de indica. O Churchit o preenche."
+
 #. Description of the 'Slide Type' (Link) field in DocType 'Cit Sermon Slide'
 #: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:24
 msgid "The kind of record the slide shows. Leave blank for a Scripture slide."
@@ -33086,6 +33048,11 @@ msgstr "O último dia em que o desconto vale."
 msgid "The last eight weeks"
 msgstr "As últimas oito semanas"
 
+#. Description of the 'Content' (Text Editor) field in DocType 'Cit Letter'
+#: churchit/cit_communications/doctype/cit_letter/cit_letter.json:75
+msgid "The letter's text, when it is not attached as a file."
+msgstr "O texto da carta, quando ela não é anexada como arquivo."
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "The link records a new yes for each email purpose that the person allows, and the next reminder comes two years later. If the person does nothing, Churchit does not ask again until they next change their choices. To ask after a different time, change <b>Days Before or After</b> on your copy. People who said no last, and people who have died, get no reminder."
@@ -33113,6 +33080,11 @@ msgstr "A lista mostra a situação de cada cartão: <b>Novo</b> até o Churchit
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
 msgid "The list shows each passage under <b>Learning</b> until its progress reaches 100%. Only Type can take a passage to 100%. Blur stops at 99%. At 100% the passage moves to <b>Memorized</b>. A mistake later takes it back to Learning, so keep practicing."
 msgstr "A lista mostra cada passagem em <b>Aprendendo</b> até o progresso dela chegar a 100%. Somente o modo Tipo pode levar uma passagem a 100%. O modo Desfoque para em 99%. Com 100%, a passagem passa para <b>Memorizado</b>. Um erro depois a leva de volta para Aprendendo, então continue praticando."
+
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "The list starts with the Churchit records about people, such as Person, Family, Prayer Request, Counseling Case, Counseling Session and Donation, and Frappe's Access Log, Activity Log, Address, Comment, Communication, Contact, Data Import Log, Deleted Document, Email Group Member, Email Queue, Error Log, Event, File, Notification Log, ToDo, User and Version, with their child tables. On a site with Flow, it also holds Flow's own records of chats and knowledge: Flow Agent Memory, Flow Knowledge Chunk, Flow Run, Flow Session, Flow Session Attachment and Flow Session Message."
+msgstr "A lista começa com os registros do Churchit sobre pessoas, como Pessoa, Família, Pedido de oração, Caso de aconselhamento, Sessão de aconselhamento e Doação, e os do Frappe Registro de Acesso, Registro de Atividade, Endereço, Comentário, Comunicação, Contato, Registro de importação de dados, Documento excluído, Membro do grupo de e-mail, Fila de e-mail, Registro de erros, Evento, Arquivo, Registro de notificações, Lista de tarefas, Usuário e Versão, com suas tabelas filhas. Em um site com o Flow, ela também inclui os próprios registros de conversas e de conhecimento do Flow: Flow Agent Memory, Flow Knowledge Chunk, Flow Run, Flow Session, Flow Session Attachment e Flow Session Message."
 
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:264
 msgid "The list starts with the recommended DocTypes: the Churchit and Frappe records that hold data about people, and Flow's own records of chats and knowledge. You can remove a DocType or add one. A source on a Churchit or recommended DocType that is not in the list saves, with a warning. A source on any other DocType saves with no warning, so add each DocType that holds data about people, such as those of other apps. The Use the Recommended List button adds back each recommended DocType that is missing, and keeps the ones you added. Press it again after each update of Churchit or Frappe."
@@ -33222,6 +33194,11 @@ msgstr "O número máximo de vezes por mês que esta pessoa serve aqui. 0 signif
 msgid "The name a guest typed. A sign-up with no Person needs it."
 msgstr "O nome que um convidado digitou. Uma inscrição sem Pessoa precisa dele."
 
+#. Description of the 'Position' (Data) field in DocType 'Cit Position Type'
+#: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:36
+msgid "The name of a position that a person can fill, such as Usher."
+msgstr "O nome de uma função que uma pessoa pode exercer, como Recepcionista."
+
 #. Description of the 'Arrangement' (Data) field in DocType 'Cit Event
 #. Schedule'
 #: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:92
@@ -33232,11 +33209,6 @@ msgstr "O nome de um dos arranjos da canção."
 #: churchit/cit_ministries/doctype/cit_song_media/cit_song_media.json:50
 msgid "The name of one of the song's arrangements. Leave empty for all of them."
 msgstr "O nome de um dos arranjos da canção. Deixe em branco para todos eles."
-
-#. Description of the 'Position' (Data) field in DocType 'Cit Position Type'
-#: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:36
-msgid "The name of the position (role) that a `Person` can fulfill."
-msgstr "O nome do cargo (função) que uma `Person` pode ocupar."
 
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_check_in_tag_format/cit_check_in_tag_format.json:4
@@ -33895,7 +33867,7 @@ msgstr "Já existe uma sala chamada {0}. Dê outro nome a esta sala."
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "Não há pegadinha. O Churchit é gratuito, a não ser pelo custo de hospedagem. O primeiro desenvolvedor dele ficou triste ao ver empresas lucrarem com a necessidade que as igrejas têm de se organizar. \"De graça recebestes, de graça dai\" (Mateus 10:8): a igreja pode se sustentar com as contribuições e a generosidade dos próprios membros."
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "Ainda não há nenhuma igreja. Crie primeiro o registro da igreja."
 
@@ -34193,6 +34165,10 @@ msgstr "Este formulário não está aberto."
 msgid "This gift is also on row {0}."
 msgstr "Esta contribuição também está na linha {0}."
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "Este extrato de contribuições não é seu."
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "Este grupo ainda não tem líder."
@@ -34432,10 +34408,6 @@ msgstr "Este relatório não mostra nenhum endereço de e-mail ou número de tel
 msgid "This request is not yours."
 msgstr "Este pedido não é seu."
 
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "Este extrato de contribuições não é seu."
-
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
 msgstr "Este pedido é privado. Não o compartilhe com a equipe de oração nem com a igreja."
@@ -34644,6 +34616,12 @@ msgstr "Marque quando os líderes do grupo, ou todos os membros, precisam de uma
 msgid "Tick this when the person needs a current, cleared Background Check to fill this position, for example to serve children. You are warned when you assign someone who has none."
 msgstr "Marque quando a pessoa precisar de uma Verificação de antecedentes atual e liberada para preencher este cargo, por exemplo para servir com crianças. Você recebe um aviso quando designa alguém que não tem nenhuma."
 
+#. Description of the 'Turn Off the Public Website' (Check) field in DocType
+#. 'Cit Features'
+#: churchit/cit_setup/doctype/cit_features/cit_features.json:142
+msgid "Tick this when your church already has a website. A new site starts with it ticked. Visitors who are not signed in then see only the login page. Members still sign in to the member portal, but the pages about the church, and your Web Pages that are not Members Only, are hidden from them too. Clear it to open the website."
+msgstr "Marque isto quando a sua igreja já tiver um site. Um novo site começa com esta opção marcada. Os visitantes que não entraram veem então só a página de login. Os membros continuam entrando no portal do membro, mas as páginas sobre a igreja, e as suas Páginas web que não são Somente membros, também ficam ocultas para eles. Desmarque para abrir o site."
+
 #. Description of the 'Contact People Only With Their Consent' (Check) field in
 #. DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:184
@@ -34679,6 +34657,11 @@ msgstr "Marque {0} para ligar a IA."
 #: churchit/cit_people/doctype/cit_phone_number/cit_phone_number.json:60
 msgid "Ticked when this number can get texts. Untick it for a landline. A new number takes this from its Phone Type."
 msgstr "Marcado quando este número pode receber mensagens de texto. Desmarque para um telefone fixo. Um número novo recebe este valor do seu Tipo de telefone."
+
+#. Paragraph text in the Manual: Communications Workspace
+#: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
+msgid "Ticking <b>Share With Church</b> does not publish a letter, and no web page shows letters. It only puts the letter on the <b>Letters To Be Shared</b> report (in the sidebar and on the workspace), the list of letters still waiting to be shared. When you have shared one, fill in its <b>Shared Date</b> and it leaves the report. Private letters are never on it. <b>Missionary Letters</b> and <b>Person Letters</b> (in the Letters folder) list every letter."
+msgstr "Marcar <b>Compartilhar com a igreja</b> não publica uma carta, e nenhuma página web mostra cartas. Isso só coloca a carta no relatório <b>Cartas a compartilhar</b> (na barra lateral e na área de trabalho), a lista das cartas que ainda esperam ser compartilhadas. Depois de compartilhar uma, preencha a <b>Data de compartilhamento</b> dela e ela sai do relatório. Cartas privadas nunca aparecem nele. <b>Cartas de missionários</b> e <b>Cartas de pessoas</b> (na pasta Cartas) listam todas as cartas."
 
 #. Description of the 'New Numbers Receive Texts' (Check) field in DocType 'Cit
 #. Phone Type'
@@ -35159,7 +35142,6 @@ msgstr "Total de despesas"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "Total de contribuições"
 
@@ -36531,8 +36513,8 @@ msgstr "O que uma pessoa ou uma família se compromete a dar para uma campanha d
 #. Description of the 'Room Capacity' (Select) field in DocType 'Cit Check-In
 #. Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:163
-msgid "What check-in does when the rooms booked for an Event are full. Capacity is the sum of the Capacity of each Room in the Event's approved Room Bookings. Off: no check. Warn: the station shows a warning. Block: check-in is refused."
-msgstr "O que o check-in faz quando as salas reservadas para um Encontro estão cheias. A capacidade é a soma da Capacidade de cada Sala nas Reservas de sala aprovadas do Encontro. Desligado: sem verificação. Avisar: a estação mostra um aviso. Bloquear: o check-in é recusado."
+msgid "What check-in does when the rooms booked for an Event are full. Off does not check, Warn shows the station a warning, and Block refuses the check-in. An Event holds as many people as the Capacity of the rooms in its approved Room Bookings, added together."
+msgstr "O que o check-in faz quando as salas reservadas para um Encontro estão cheias. Desligado não verifica, Avisar mostra um aviso na estação e Bloquear recusa o check-in. Um Encontro comporta tantas pessoas quanto a soma da Capacidade das salas nas suas Reservas de sala aprovadas."
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -36572,6 +36554,11 @@ msgstr "O que o voluntário vê"
 #: frontend/src/pages/household/PersonalDetailsPage.vue:14
 msgid "What the church keeps about you, and what other members see"
 msgstr "O que a igreja guarda sobre você e o que os outros membros veem"
+
+#. Description of the 'Sign-Up Items' (Table) field in DocType 'Cit Event'
+#: churchit/cit_ministries/doctype/cit_event/cit_event.json:635
+msgid "What the event needs people to bring. People sign up for an item on their Event Sign-Up."
+msgstr "O que o encontro precisa que as pessoas tragam. Cada pessoa se inscreve para um item na sua Inscrição no encontro."
 
 #. Description of the 'I Am' (Select) field in DocType 'Cit Connection Card'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:86
@@ -37139,6 +37126,12 @@ msgstr "Enquanto a IA está ativada e a frase está faltando, um Gerente do sist
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "While AI is on, Churchit warns you, but still saves the trigger, when it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Enquanto a IA está ativada, o Churchit avisa você, mas salva o gatilho mesmo assim, quando ele observa registros que convidados ou membros escrevem: Pedido de auxílio, Pedido de cuidado, Comentário, Comunicação, Cartão de conexão, Resposta de formulário, Inscrição no encontro, Arquivo do grupo, Pedido de entrada no grupo, Designação da equipe ministerial, Indisponibilidade na equipe ministerial, Doação online, Pessoa, Oração, Pedido de oração ou Reserva de sala. O texto desses registros pode conter instruções para a IA."
+
+#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:58
+msgid "While this is off, AI apps cannot connect and Churchit's AI features stay off."
+msgstr "Enquanto isto estiver desligado, os aplicativos de IA não podem se conectar e os recursos de IA do Churchit ficam desligados."
 
 #: frontend/src/pages/household/components/CheckInPass.vue:71
 msgid "Who"
@@ -38070,7 +38063,7 @@ msgstr "A sua igreja mantém os registros dela fora dos recursos de IA do Church
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "A sua cópia mantém o texto quando o Churchit é atualizado. Para obter um texto mais novo, duplique de novo a notificação que vem com o app. Um recibo para cada contribuinte de uma coleta é uma opção nas Configurações de contribuições (veja o <a href=\"/desk/manual%3A-finances\">Manual: Finanças</a>)."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "Seus dados foram salvos."
 
@@ -39668,7 +39661,7 @@ msgstr "{0} extratos de que nenhum contribuinte precisa mais foram excluídos."
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format

@@ -173,7 +173,9 @@ Churchit does not check a label: it is your statement, and the form shows who se
 
 A **Flow Knowledge Base** holds text that an agent can search. A **Flow Knowledge Source** with the Source Type DocType fills it with copies of records, and Flow does **not** check who may read each record: anyone who can use an agent with that knowledge can read the copied text. Flow also sends the text to its embedding model, and copies changed records again each day when **Auto Sync** is on.
 
-So Churchit blocks the records that hold data about people. **Blocked from Flow Knowledge**, in the Flow Knowledge part of AI Settings, lists the DocTypes that a knowledge source may not read: the Churchit records about people, such as Person, Family, Prayer Request, Counseling Case, Counseling Session and Donation, and Frappe's Access Log, Activity Log, Address, Comment, Communication, Contact, Data Import Log, Deleted Document, Email Group Member, Email Queue, Error Log, Event, File, Notification Log, ToDo, User and Version, with their child tables. On a site with Flow, it also holds Flow's own records of chats and knowledge: Flow Agent Memory, Flow Knowledge Chunk, Flow Run, Flow Session, Flow Session Attachment and Flow Session Message.
+So Churchit blocks the records that hold data about people. **Blocked from Flow Knowledge**, in the Flow Knowledge part of AI Settings, lists the DocTypes that a knowledge source may not read.
+
+The list starts with the Churchit records about people, such as Person, Family, Prayer Request, Counseling Case, Counseling Session and Donation, and Frappe's Access Log, Activity Log, Address, Comment, Communication, Contact, Data Import Log, Deleted Document, Email Group Member, Email Queue, Error Log, Event, File, Notification Log, ToDo, User and Version, with their child tables. On a site with Flow, it also holds Flow's own records of chats and knowledge: Flow Agent Memory, Flow Knowledge Chunk, Flow Run, Flow Session, Flow Session Attachment and Flow Session Message.
 
 Churchit refuses to save a source that reads a blocked DocType, also when another app tries to add one at an update.
 
@@ -195,9 +197,9 @@ Churchit adds them only while AI is on, on a site with Flow, and when **Embeddin
 
 Flow needs one more program, the **Flow server**, which sends Flow's messages to the AI model. It uses about 250 MB of memory when idle.
 
-- **Docker**: the Churchit Docker setup can start it in its own container. It is off by default, and the default image (Frappe 16) has no Flow, so build an image on a Frappe version with Flow and set IMAGE and TAG in the .env file. Add COMPOSE_PROFILES=flow to the same file and run docker compose up -d.
+- **Docker**: the Churchit Docker setup can start it in its own container. It is off by default, and the default image (Frappe 16) has no Flow, so build an image on a Frappe version with Flow and set `IMAGE` and `TAG` in the `.env` file. Add `COMPOSE_PROFILES=flow` to the same file and run `docker compose up -d`.
 
-Check it with docker compose exec backend bench flow-server status. The self-hosting guide in the Churchit repository has more. A model on the same machine, such as Ollama, must listen on an address that the container can reach: localhost inside the container means the container itself.
+Check it with `docker compose exec backend bench flow-server status`. The self-hosting guide in the Churchit repository has more. A model on the same machine, such as Ollama, must listen on an address that the container can reach: localhost inside the container means the container itself.
 
 - **Frappe Cloud**: we could not confirm on November 6, 2026 that Frappe Cloud runs the Flow server. Ask Frappe Cloud support before you plan to use Flow there.
 

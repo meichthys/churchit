@@ -55,7 +55,7 @@
   },
   {
    "default": "0",
-   "description": "Off: MCP stays closed. API keys and connected apps still reach the REST API.",
+   "description": "While this is off, AI apps cannot connect and Churchit's AI features stay off.",
    "fieldname": "enabled",
    "fieldtype": "Check",
    "label": "Use AI in Churchit"
@@ -136,7 +136,7 @@
   {
    "collapsible": 1,
    "depends_on": "eval:frappe.boot.churchit && frappe.boot.churchit.ai && frappe.boot.churchit.ai.flow",
-   "description": "Chats and triggers start at once, and frappe/Flow can change what you can.",
+   "description": "Flow chats start at once, and its assistant can change what each person can.",
    "fieldname": "warning_flow_agents_section",
    "fieldtype": "Section Break",
    "label": "Warning: Turning AI On Starts Flow's Agents at Once"
@@ -160,7 +160,7 @@
   },
   {
    "collapsible": 1,
-   "description": "API keys, copy and paste, other apps' AI and browser assistants.",
+   "description": "API keys, copy and paste, other apps' AI and browser assistants still work.",
    "fieldname": "warning_no_switch_section",
    "fieldtype": "Section Break",
    "label": "Warning: No Switch Stops Every Use of AI"
@@ -264,7 +264,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-11-09 22:50:59.000000",
+ "modified": "2026-12-11 15:28:05.546984",
  "modified_by": "Administrator",
  "module": "Cit Setup",
  "name": "Cit AI Settings",

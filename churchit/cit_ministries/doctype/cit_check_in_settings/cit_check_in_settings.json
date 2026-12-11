@@ -40,7 +40,7 @@
   },
   {
    "default": "Browser",
-   "description": "<b>Browser</b>: opens the browser's print dialog (any printer with a driver).<br><b>Zebra Browser Print</b>: silent ZPL printing through Zebra's free Browser Print app installed on the station computer.<br><b>QZ Tray</b>: silent ZPL printing through the QZ Tray app installed on the station computer.<br><b>Network Printer</b>: the server sends ZPL straight to a Zebra printer on the church network.",
+   "description": "<b>Browser</b>: opens the browser's print dialog, for any printer the computer can use.<br><b>Zebra Browser Print</b>: prints with no dialog through Zebra's free Browser Print app on the station computer.<br><b>QZ Tray</b>: prints with no dialog through the QZ Tray app on the station computer.<br><b>Network Printer</b>: the server sends each tag straight to a Zebra printer on the church network.<br>The last three need a label printer and a raw (ZPL) print format, the language Zebra label printers read.",
    "fieldname": "name_tag_printing",
    "fieldtype": "Select",
    "label": "Name Tag Printing",
@@ -160,7 +160,7 @@
   },
   {
    "default": "Warn",
-   "description": "What check-in does when the rooms booked for an Event are full. Capacity is the sum of the Capacity of each Room in the Event's approved Room Bookings. Off: no check. Warn: the station shows a warning. Block: check-in is refused.",
+   "description": "What check-in does when the rooms booked for an Event are full. Off does not check, Warn shows the station a warning, and Block refuses the check-in. An Event holds as many people as the Capacity of the rooms in its approved Room Bookings, added together.",
    "fieldname": "capacity_mode",
    "fieldtype": "Select",
    "label": "Room Capacity",
@@ -210,7 +210,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-11-17 00:27:33.405243",
+ "modified": "2026-12-11 15:28:05.546984",
  "modified_by": "Administrator",
  "module": "Cit Ministries",
  "name": "Cit Check-In Settings",

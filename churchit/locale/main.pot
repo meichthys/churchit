@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
-"PO-Revision-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 15:34+0000\n"
+"PO-Revision-Date: 2026-12-11 15:34+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language-Team: church@meichthys.com\n"
 "MIME-Version: 1.0\n"
@@ -62,11 +62,6 @@ msgstr ""
 #: churchit/cit_finances/report/budget_vs_actual/budget_vs_actual.py:130
 #, python-brace-format
 msgid "% Used ({0})"
-msgstr ""
-
-#. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_event_attendance/cit_event_attendance.json:5
-msgid "'Person's who attended an 'Event'"
 msgstr ""
 
 #: frontend/src/pages/household/HouseholdPage.vue:46
@@ -546,7 +541,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
 msgstr ""
 
 #. Paragraph text in the Help Workspace
@@ -631,7 +626,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Docker</b>: the Churchit Docker setup can start it in its own container. It is off by default, and the default image (Frappe 16) has no Flow, so build an image on a Frappe version with Flow and set IMAGE and TAG in the .env file. Add COMPOSE_PROFILES=flow to the same file and run docker compose up -d."
+msgid "- <b>Docker</b>: the Churchit Docker setup can start it in its own container. It is off by default, and the default image (Frappe 16) has no Flow, so build an image on a Frappe version with Flow and set <code>IMAGE</code> and <code>TAG</code> in the <code>.env</code> file. Add <code>COMPOSE_PROFILES=flow</code> to the same file and run <code>docker compose up -d</code>."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -3482,7 +3477,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "1. In the chat app, make an incoming webhook and copy its address.<br>2. Find <b>Slack Webhook URL</b> with the search bar, add one with a <b>Name</b>, and paste the address in <b>Webhook URL</b>.<br>3. Open <a href=\"/desk/manual%3A-communications\">Notifications</a> and add one. Set <b>Channel</b> to Slack, choose the webhook in <b>Slack Channel</b>, and set <b>Document Type</b>, <b>Send Alert On</b> and <b>Message</b>.<br>4. With more than one church, type doc.church == \"CHURCH-ID\" in <b>Condition</b>."
+msgid "1. In the chat app, make an incoming webhook and copy its address.<br>2. Find <b>Slack Webhook URL</b> with the search bar, add one with a <b>Name</b>, and paste the address in <b>Webhook URL</b>.<br>3. Open <a href=\"/desk/manual%3A-communications\">Notifications</a> and add one. Set <b>Channel</b> to Slack, choose the webhook in <b>Slack Channel</b>, and set <b>Document Type</b>, <b>Send Alert On</b> and <b>Message</b>.<br>4. With more than one church, type <code>doc.church == \"CHURCH-ID\"</code> in <b>Condition</b>."
 msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
@@ -4222,7 +4217,7 @@ msgstr ""
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 #, python-brace-format
-msgid "4. Set <b>Request Structure</b> to JSON. In <b>JSON Request Body</b>, put only the fields that the other system needs, for example {\"first_name\": \"{{ doc.first_name }}\"}."
+msgid "4. Set <b>Request Structure</b> to JSON. In <b>JSON Request Body</b>, put only the fields that the other system needs, for example <code>{\"first_name\": \"{{ doc.first_name }}\"}</code>."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -4338,7 +4333,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "5. With more than one church, type doc.church == \"CHURCH-ID\" in <b>Condition</b>, with the ID of the church. Then only that church's records go."
+msgid "5. With more than one church, type <code>doc.church == \"CHURCH-ID\"</code> in <b>Condition</b>, with the ID of the church. Then only that church's records go."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -4443,7 +4438,7 @@ msgstr ""
 #. Description of the 'Name Tag Printing' (Select) field in DocType 'Cit
 #. Check-In Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:43
-msgid "<b>Browser</b>: opens the browser's print dialog (any printer with a driver).<br><b>Zebra Browser Print</b>: silent ZPL printing through Zebra's free Browser Print app installed on the station computer.<br><b>QZ Tray</b>: silent ZPL printing through the QZ Tray app installed on the station computer.<br><b>Network Printer</b>: the server sends ZPL straight to a Zebra printer on the church network."
+msgid "<b>Browser</b>: opens the browser's print dialog, for any printer the computer can use.<br><b>Zebra Browser Print</b>: prints with no dialog through Zebra's free Browser Print app on the station computer.<br><b>QZ Tray</b>: prints with no dialog through the QZ Tray app on the station computer.<br><b>Network Printer</b>: the server sends each tag straight to a Zebra printer on the church network.<br>The last three need a label printer and a raw (ZPL) print format, the language Zebra label printers read."
 msgstr ""
 
 #. Paragraph text in the Help Workspace
@@ -7243,7 +7238,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
 msgstr ""
 
 #. Paragraph text in the Help Workspace
@@ -8181,11 +8176,6 @@ msgid "A category for a phone number (Mobile, Home, Work, Other, etc.)"
 msgstr ""
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_address_type/cit_address_type.json:6
-msgid "A category for an address (Home, Work, Other, etc.). Whether an address receives mail is tracked separately by the \"Is Mailing Address\" flag on the address row."
-msgstr ""
-
-#. Description of a DocType
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:6
 msgid "A category for an email address (Home, Work, Other, etc.)"
 msgstr ""
@@ -8321,20 +8311,9 @@ msgstr ""
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. A sign-up gets only the largest discount that applies."
 msgstr ""
 
-#. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_event_association/cit_event_association.json:4
-msgid "A dynamic link associating an Event with any church document (e.g. Ministry, Group, Fund)."
-msgstr ""
-
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "A family types its whole phone number: part of a number finds nobody. A person who is already checked in shows grey and cannot be ticked again. The kiosk shows the people of that household who may check in now, with their photo and grade."
-msgstr ""
-
-#. Description of the 'Recording' (Attach) field in DocType 'Cit Sermon
-#. Presentation'
-#: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:46
-msgid "A file containing the audio/video recording of the sermon"
 msgstr ""
 
 #. Description of a DocType
@@ -8462,6 +8441,11 @@ msgstr ""
 #. Description of the 'Church Verse' (Data) field in DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:274
 msgid "A key verse for the church, such as Joshua 24:15."
+msgstr ""
+
+#. Description of a DocType
+#: churchit/cit_people/doctype/cit_address_type/cit_address_type.json:6
+msgid "A kind of address, such as Home or Work. Whether mail goes to an address is set separately, with its Mailing box."
 msgstr ""
 
 #. Description of a DocType
@@ -8603,6 +8587,11 @@ msgid "A message the church sends to many people at once, by email or by text: e
 msgstr ""
 
 #. Description of a DocType
+#: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:4
+msgid "A milestone in a person's life, such as their birth, salvation, baptism, wedding or death."
+msgstr ""
+
+#. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:6
 msgid "A ministry of the church (e.g. Nursing Home Outreach, Youth Group, Nursery, Choir, Bible Study)."
 msgstr ""
@@ -8676,12 +8665,6 @@ msgstr ""
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "A new site starts with the public website off, because most churches already have a website, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who is not signed in sees only the login page. Members sign in and keep the member portal and the pages that are on, such as Calendar, Give and Bulletins."
-msgstr ""
-
-#. Description of the 'Turn Off the Public Website' (Check) field in DocType
-#. 'Cit Features'
-#: churchit/cit_setup/doctype/cit_features/cit_features.json:142
-msgid "A new site starts with this ticked, for a church that has its own website. Visitors who are not signed in then get only the login page. The pages about the church, and your own Web Pages that are not Members Only, go for members too. Members keep the member portal. Clear it to open the website."
 msgstr ""
 
 #. Description of a DocType
@@ -8791,6 +8774,11 @@ msgid "A person must meet every restriction set. Leave a field blank for no rest
 msgstr ""
 
 #. Description of a DocType
+#: churchit/cit_ministries/doctype/cit_event_attendance/cit_event_attendance.json:5
+msgid "A person on an Event's attendance, and how they took part."
+msgstr ""
+
+#. Description of a DocType
 #: churchit/cit_operations/doctype/cit_meeting_attendee/cit_meeting_attendee.json:4
 msgid "A person who attended a meeting."
 msgstr ""
@@ -8864,8 +8852,8 @@ msgid "A prayer request chosen for printing in a Bulletin."
 msgstr ""
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_slide/cit_slide.json:4
-msgid "A presentation slide to be displayed in the Church"
+#: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:6
+msgid "A prayer that someone wrote or spoke, and what they prayed for."
 msgstr ""
 
 #. Description of a DocType
@@ -8907,8 +8895,13 @@ msgid "A reason the church contacts people, such as Church News or Pastoral Care
 msgstr ""
 
 #. Description of a DocType
-#: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:6
-msgid "A recorded prayer, written or spoken"
+#: churchit/cit_operations/doctype/cit_task_item/cit_task_item.json:5
+msgid "A record that a Task is about, and whether that part is done."
+msgstr ""
+
+#. Description of a DocType
+#: churchit/cit_ministries/doctype/cit_event_association/cit_event_association.json:4
+msgid "A record that an Event is linked to, such as a Ministry or a Fund."
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -8922,18 +8915,13 @@ msgid "A reference that is not in the Bible is outlined in red with the reason, 
 msgstr ""
 
 #. Description of a DocType
-#: churchit/cit_operations/doctype/cit_task_item/cit_task_item.json:5
-msgid "A reference to a document in the Church App that is part of a Church Task"
-msgstr ""
-
-#. Description of a DocType
 #: churchit/cit_people/doctype/cit_person_relationship/cit_person_relationship.json:4
 msgid "A relationship to a person in another household, such as a grandparent."
 msgstr ""
 
 #. Description of a DocType
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:5
-msgid "A request for financial support for a person or family"
+msgid "A request for financial help for a person or family."
 msgstr ""
 
 #. Description of a DocType
@@ -9072,11 +9060,6 @@ msgid "A sign-up with no Person needs the registrant's name and email."
 msgstr ""
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:4
-msgid "A significant life event for a Person (birth, baptism, marriage, death, salvation). Embedded as a child table on Person.life_events."
-msgstr ""
-
-#. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_counseling_session/cit_counseling_session.json:4
 msgid "A single counseling session within a Counseling Case."
 msgstr ""
@@ -9089,11 +9072,6 @@ msgstr ""
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_skill/cit_skill.json:5
 msgid "A skill, interest or spiritual gift that a person can have. The list is shared by every church."
-msgstr ""
-
-#. Description of a DocType
-#: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:5
-msgid "A slide in a Sermon: a document from the Church App, or a passage of Scripture"
 msgstr ""
 
 #. Description of the 'Smart List' (Link) field in DocType 'Cit Email'
@@ -9297,7 +9275,7 @@ msgstr ""
 msgid "AI explains only churchit's script reports."
 msgstr ""
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr ""
 
@@ -9395,7 +9373,7 @@ msgstr ""
 #. Description of the 'Warning: No Switch Stops Every Use of AI' (Section
 #. Break) field in DocType 'Cit AI Settings'
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:163
-msgid "API keys, copy and paste, other apps' AI and browser assistants."
+msgid "API keys, copy and paste, other apps' AI and browser assistants still work."
 msgstr ""
 
 #. Option for the 'Key' (Select) field in DocType 'Cit Event Schedule'
@@ -10325,10 +10303,6 @@ msgstr ""
 msgid "All sermons"
 msgstr ""
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr ""
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
@@ -10490,8 +10464,7 @@ msgstr ""
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -10604,6 +10577,11 @@ msgstr ""
 msgid "An address push services can write to, such as mailto:office@example.org."
 msgstr ""
 
+#. Description of a DocType
+#: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:6
+msgid "An agency that sends missionaries and supports them on the field."
+msgstr ""
+
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Event Sign-Up
 #. Discount'
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:40
@@ -10616,7 +10594,7 @@ msgstr ""
 
 #. Description of a DocType
 #: churchit/cit_setup/doctype/cit_question_answer/cit_question_answer.json:4
-msgid "An answer to a question of a Question Set, kept on the record it was asked for"
+msgid "An answer to one question of a Question Set, kept on the record that asked it."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -10643,9 +10621,10 @@ msgstr ""
 msgid "An assignment cannot change the assignment it replaces."
 msgstr ""
 
-#. Description of a DocType
-#: churchit/cit_finances/doctype/cit_budget_line/cit_budget_line.json:4
-msgid "An budgeted amount for a given expense type"
+#. Description of the 'Recording' (Attach) field in DocType 'Cit Sermon
+#. Presentation'
+#: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:46
+msgid "An audio or video recording of the sermon."
 msgstr ""
 
 #. Description of the Onboarding Step 'Events'
@@ -12416,7 +12395,7 @@ msgstr ""
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12760,12 +12739,6 @@ msgstr ""
 msgid "Charts and recordings for rehearsal. The team of an event with this song sees them on the Ministry Team page."
 msgstr ""
 
-#. Description of the 'Warning: Turning AI On Starts Flow's Agents at Once'
-#. (Section Break) field in DocType 'Cit AI Settings'
-#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:139
-msgid "Chats and triggers start at once, and frappe/Flow can change what you can."
-msgstr ""
-
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
 #: churchit/cit_finances/print_format/collection_count_sheet/collection_count_sheet.json:25
@@ -12864,7 +12837,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "Check it with docker compose exec backend bench flow-server status. The self-hosting guide in the Churchit repository has more. A model on the same machine, such as Ollama, must listen on an address that the container can reach: localhost inside the container means the container itself."
+msgid "Check it with <code>docker compose exec backend bench flow-server status</code>. The self-hosting guide in the Churchit repository has more. A model on the same machine, such as Ollama, must listen on an address that the container can reach: localhost inside the container means the container itself."
 msgstr ""
 
 #: churchit/cit_ministries/page/check_in/check_in.js:752
@@ -13237,12 +13210,12 @@ msgid "Choose a person"
 msgstr ""
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr ""
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr ""
 
@@ -14185,7 +14158,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr ""
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr ""
 
@@ -15981,11 +15954,6 @@ msgstr ""
 msgid "Content"
 msgstr ""
 
-#. Description of the 'Content' (Text Editor) field in DocType 'Cit Letter'
-#: churchit/cit_communications/doctype/cit_letter/cit_letter.json:75
-msgid "Content of letter (if not sent as a file)"
-msgstr ""
-
 #: churchit/public/js/login_portal_button.js:17
 msgid "Continue to Desk"
 msgstr ""
@@ -15996,7 +15964,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr ""
 
@@ -16009,7 +15976,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr ""
 
@@ -16447,7 +16413,6 @@ msgstr ""
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr ""
 
@@ -19009,6 +18974,12 @@ msgstr ""
 msgid "Flow chats ask before changes"
 msgstr ""
 
+#. Description of the 'Warning: Turning AI On Starts Flow's Agents at Once'
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:139
+msgid "Flow chats start at once, and its assistant can change what each person can."
+msgstr ""
+
 #: churchit/ai/flow_switch.py:243
 #, python-brace-format
 msgid "Flow copies the content fields of each {0} record that this source reads, and everyone who uses an agent with this knowledge can read them, whatever their own permissions. Flow also sends the text to the embedding model. Set Roles on each agent that has this knowledge, so that only the right people can use it. A sub-agent works for everyone who can use the agent that has it, so set Roles on that agent too."
@@ -19492,7 +19463,6 @@ msgstr ""
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr ""
 
@@ -19799,7 +19769,6 @@ msgstr ""
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr ""
 
@@ -19844,6 +19813,7 @@ msgstr ""
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr ""
@@ -19867,10 +19837,11 @@ msgstr ""
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr ""
 
@@ -20381,7 +20352,7 @@ msgstr ""
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr ""
 
@@ -20601,7 +20572,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr ""
 
@@ -21427,16 +21397,6 @@ msgstr ""
 msgid "Items that are needed for an 'Event'. People can sign up for these items via an 'Event Sign-Up'."
 msgstr ""
 
-#. Description of the 'Sign-Up Items' (Table) field in DocType 'Cit Event'
-#: churchit/cit_ministries/doctype/cit_event/cit_event.json:635
-msgid "Items that are needed for the event. People can sign up to bring items via 'Event Sign-Up'"
-msgstr ""
-
-#. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:5
-msgid "Items that make up an event schedule"
-msgstr ""
-
 #. Description of a DocType
 #: churchit/cit_operations/doctype/cit_asset/cit_asset.json:7
 msgid "Items that the church owns, such as appliances and equipment."
@@ -21935,13 +21895,13 @@ msgstr ""
 msgid "Leave it empty on a site with one church."
 msgstr ""
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr ""
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr ""
 
@@ -23183,7 +23143,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr ""
 
@@ -23464,11 +23423,6 @@ msgstr ""
 msgid "Missionary of the Week"
 msgstr ""
 
-#. Description of a DocType
-#: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:6
-msgid "Missionary support entities that aid in the sending of missionaries"
-msgstr ""
-
 #. Title of a Sidebar
 #. Name of a Workspace
 #. Label of the enable_missions (Check) field in DocType 'Cit Features'
@@ -23676,7 +23630,7 @@ msgstr ""
 msgid "My Assignments"
 msgstr ""
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr ""
@@ -24238,7 +24192,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr ""
 
@@ -24935,12 +24888,6 @@ msgstr ""
 msgid "Off by default. Emails each giver a receipt. Needs an outgoing Email Account."
 msgstr ""
 
-#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:58
-msgid "Off: MCP stays closed. API keys and connected apps still reach the REST API."
-msgstr ""
-
 #. Label of the offer_fee_cover (Check) field in DocType 'Cit Giving Gateway'
 #: churchit/cit_finances/doctype/cit_giving_gateway/cit_giving_gateway.json:62
 msgid "Offer Fee Cover"
@@ -25117,6 +25064,11 @@ msgid "One answer to a Question Set published as a form, from the website."
 msgstr ""
 
 #. Description of a DocType
+#: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:6
+msgid "One belief of the church, as it appears in its statement of faith."
+msgstr ""
+
+#. Description of a DocType
 #: churchit/cit_communications/doctype/cit_push_subscription/cit_push_subscription.json:5
 msgid "One browser that allowed notifications from the member app. A member sees only their own; a browser that the push service no longer knows is deleted."
 msgstr ""
@@ -25144,6 +25096,11 @@ msgstr ""
 #. Description of a DocType
 #: churchit/cit_finances/doctype/cit_donation/cit_donation.json:5
 msgid "One gift in a collection: who gave it, how much, to which fund and how it was paid."
+msgstr ""
+
+#. Description of a DocType
+#: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:5
+msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr ""
 
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
@@ -25206,6 +25163,16 @@ msgstr ""
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:5
 msgid "One run of a follow-up workflow action on a card. A run is kept so that the action never runs twice for the same event."
+msgstr ""
+
+#. Description of a DocType
+#: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:5
+msgid "One slide of a Sermon: a record from Churchit, or a passage of Scripture."
+msgstr ""
+
+#. Description of a DocType
+#: churchit/cit_communications/doctype/cit_slide/cit_slide.json:4
+msgid "One slide of a song's words, with an optional background picture."
 msgstr ""
 
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:155
@@ -27638,7 +27605,8 @@ msgstr ""
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr ""
 
@@ -29568,11 +29536,11 @@ msgid "Sample Data"
 msgstr ""
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr ""
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr ""
 
@@ -29603,7 +29571,7 @@ msgstr ""
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -30049,12 +30017,6 @@ msgstr ""
 msgid "Send the new person's details as a set of fields."
 msgstr ""
 
-#. Description of the 'Look Up Addresses for the Map' (Check) field in DocType
-#. 'Cit People Settings'
-#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:108
-msgid "Send the text of each new or changed church address, without a name, to the OpenStreetMap search service (Nominatim), so it shows on the Map of Addresses. Addresses linked to other records, such as ERPNext customers, suppliers or companies, are never sent. Turn this off to keep every address on this site. Addresses not on the map yet then stay off it."
-msgstr ""
-
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:233
 #, python-brace-format
 msgid "Send this email to {0} at {1}?"
@@ -30086,6 +30048,12 @@ msgstr ""
 
 #: churchit/cit_ministries/doctype/cit_ministry_team_assignment/cit_ministry_team_assignment_list.js:13
 msgid "Sending..."
+msgstr ""
+
+#. Description of the 'Look Up Addresses for the Map' (Check) field in DocType
+#. 'Cit People Settings'
+#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:108
+msgid "Sends the text of each new or changed church address, without a name, to OpenStreetMap's search service (Nominatim), so that the address can show on the Map of Addresses. Addresses of other records, such as ERPNext customers, suppliers or companies, are never sent. Turn this off to keep every address on this site. An address that is not on the map yet then stays off it."
 msgstr ""
 
 #. Label of the sensitive (Check) field in DocType 'Cit Missionary'
@@ -30302,15 +30270,6 @@ msgstr ""
 msgid "Set Up Meetings"
 msgstr ""
 
-#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Email
-#. Address'
-#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Phone
-#. Number'
-#: churchit/cit_people/doctype/cit_email_address/cit_email_address.json:69
-#: churchit/cit_people/doctype/cit_phone_number/cit_phone_number.json:87
-msgid "Set automatically to the doctype of the record this row is on."
-msgstr ""
-
 #. Description of the 'Person' (Link) field in DocType 'Cit Online Donation'
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:81
 msgid "Set automatically when the giver is logged in. Blank for anonymous gifts."
@@ -30498,11 +30457,6 @@ msgstr ""
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "Share With Church does not publish the letter anywhere. Letters are for the church office only, and no web page shows them. The box puts the letter on these to-do lists:"
-msgstr ""
-
-#. Paragraph text in the Manual: Communications Workspace
-#: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "Share With Church publishes nothing. No web page shows letters. The box only puts the letter on the <b>Letters To Be Shared</b> report (in the sidebar and on the workspace), which lists the letters with Share With Church ticked and no Shared Date. When you fill in the Shared Date, the letter leaves the report. Private letters are never on it. Missionary Letters and Person Letters (in the Letters folder) list all letters."
 msgstr ""
 
 #: frontend/src/pages/care/PrayerRequestSheet.vue:5
@@ -30715,13 +30669,13 @@ msgstr ""
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr ""
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr ""
 
@@ -30731,7 +30685,7 @@ msgstr ""
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr ""
 
@@ -30769,7 +30723,7 @@ msgstr ""
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr ""
 
@@ -31148,7 +31102,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "So Churchit blocks the records that hold data about people. <b>Blocked from Flow Knowledge</b>, in the Flow Knowledge part of AI Settings, lists the DocTypes that a knowledge source may not read: the Churchit records about people, such as Person, Family, Prayer Request, Counseling Case, Counseling Session and Donation, and Frappe's Access Log, Activity Log, Address, Comment, Communication, Contact, Data Import Log, Deleted Document, Email Group Member, Email Queue, Error Log, Event, File, Notification Log, ToDo, User and Version, with their child tables. On a site with Flow, it also holds Flow's own records of chats and knowledge: Flow Agent Memory, Flow Knowledge Chunk, Flow Run, Flow Session, Flow Session Attachment and Flow Session Message."
+msgid "So Churchit blocks the records that hold data about people. <b>Blocked from Flow Knowledge</b>, in the Flow Knowledge part of AI Settings, lists the DocTypes that a knowledge source may not read."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -31316,11 +31270,6 @@ msgstr ""
 #. Option for the 'Status' (Select) field in DocType 'Cit Connection Card'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:161
 msgid "Spam"
-msgstr ""
-
-#. Description of a DocType
-#: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:6
-msgid "Specific beliefs of the church"
 msgstr ""
 
 #. Group in Cit Fund's connections
@@ -32111,7 +32060,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr ""
@@ -33013,6 +32961,11 @@ msgstr ""
 msgid "The amount being requested."
 msgstr ""
 
+#. Description of a DocType
+#: churchit/cit_finances/doctype/cit_budget_line/cit_budget_line.json:4
+msgid "The amount budgeted for one expense type."
+msgstr ""
+
 #: churchit/www/register.html:106
 #, python-brace-format
 msgid "The amount due is {0}, after a discount of {1}."
@@ -33246,7 +33199,7 @@ msgstr ""
 msgid "The church uses AI now."
 msgstr ""
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr ""
 
@@ -33484,6 +33437,11 @@ msgstr ""
 msgid "The fund reports are in the <b>Fund Activity</b> folder: Fund Balances, Fund Transactions, Transactions by Date, Fund Goals (the funds with a goal, with what is left to raise) and the <b>Fund Goals Dashboard</b>, which shows the balance of each fund and the progress toward each goal."
 msgstr ""
 
+#. Description of the 'Fund' (Link) field in DocType 'Cit Expense Type'
+#: churchit/cit_finances/doctype/cit_expense_type/cit_expense_type.json:79
+msgid "The fund that expenses of this type are paid from."
+msgstr ""
+
 #. Description of the 'Fund' (Link) field in DocType 'Cit Question Set'
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:121
 msgid "The fund that form payments go to."
@@ -33497,11 +33455,6 @@ msgstr ""
 #. Description of the 'Sign-Up Fund' (Link) field in DocType 'Cit Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:591
 msgid "The fund that sign-up payments go to. An event with a price needs one."
-msgstr ""
-
-#. Description of the 'Fund' (Link) field in DocType 'Cit Expense Type'
-#: churchit/cit_finances/doctype/cit_expense_type/cit_expense_type.json:79
-msgid "The fund which this type of expense will reduce"
 msgstr ""
 
 #. Description of the 'Payment' (Section Break) field in DocType 'Cit Online
@@ -33609,6 +33562,15 @@ msgstr ""
 msgid "The kind of prayer request: for example Praise, Health or Salvation."
 msgstr ""
 
+#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Email
+#. Address'
+#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Phone
+#. Number'
+#: churchit/cit_people/doctype/cit_email_address/cit_email_address.json:69
+#: churchit/cit_people/doctype/cit_phone_number/cit_phone_number.json:87
+msgid "The kind of record that Shared From names. Churchit fills it in."
+msgstr ""
+
 #. Description of the 'Slide Type' (Link) field in DocType 'Cit Sermon Slide'
 #: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:24
 msgid "The kind of record the slide shows. Leave blank for a Scripture slide."
@@ -33655,6 +33617,11 @@ msgstr ""
 msgid "The last eight weeks"
 msgstr ""
 
+#. Description of the 'Content' (Text Editor) field in DocType 'Cit Letter'
+#: churchit/cit_communications/doctype/cit_letter/cit_letter.json:75
+msgid "The letter's text, when it is not attached as a file."
+msgstr ""
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "The link records a new yes for each email purpose that the person allows, and the next reminder comes two years later. If the person does nothing, Churchit does not ask again until they next change their choices. To ask after a different time, change <b>Days Before or After</b> on your copy. People who said no last, and people who have died, get no reminder."
@@ -33682,6 +33649,11 @@ msgstr ""
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
 msgid "The list shows each passage under <b>Learning</b> until its progress reaches 100%. Only Type can take a passage to 100%. Blur stops at 99%. At 100% the passage moves to <b>Memorized</b>. A mistake later takes it back to Learning, so keep practicing."
+msgstr ""
+
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "The list starts with the Churchit records about people, such as Person, Family, Prayer Request, Counseling Case, Counseling Session and Donation, and Frappe's Access Log, Activity Log, Address, Comment, Communication, Contact, Data Import Log, Deleted Document, Email Group Member, Email Queue, Error Log, Event, File, Notification Log, ToDo, User and Version, with their child tables. On a site with Flow, it also holds Flow's own records of chats and knowledge: Flow Agent Memory, Flow Knowledge Chunk, Flow Run, Flow Session, Flow Session Attachment and Flow Session Message."
 msgstr ""
 
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:264
@@ -33792,6 +33764,11 @@ msgstr ""
 msgid "The name a guest typed. A sign-up with no Person needs it."
 msgstr ""
 
+#. Description of the 'Position' (Data) field in DocType 'Cit Position Type'
+#: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:36
+msgid "The name of a position that a person can fill, such as Usher."
+msgstr ""
+
 #. Description of the 'Arrangement' (Data) field in DocType 'Cit Event
 #. Schedule'
 #: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:92
@@ -33801,11 +33778,6 @@ msgstr ""
 #. Description of the 'Arrangement' (Data) field in DocType 'Cit Song Media'
 #: churchit/cit_ministries/doctype/cit_song_media/cit_song_media.json:50
 msgid "The name of one of the song's arrangements. Leave empty for all of them."
-msgstr ""
-
-#. Description of the 'Position' (Data) field in DocType 'Cit Position Type'
-#: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:36
-msgid "The name of the position (role) that a `Person` can fulfill."
 msgstr ""
 
 #. Description of a DocType
@@ -34469,7 +34441,7 @@ msgstr ""
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr ""
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr ""
 
@@ -34767,6 +34739,10 @@ msgstr ""
 msgid "This gift is also on row {0}."
 msgstr ""
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr ""
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr ""
@@ -35006,10 +34982,6 @@ msgstr ""
 msgid "This request is not yours."
 msgstr ""
 
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr ""
-
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
 msgstr ""
@@ -35221,6 +35193,12 @@ msgstr ""
 msgid "Tick this when the person needs a current, cleared Background Check to fill this position, for example to serve children. You are warned when you assign someone who has none."
 msgstr ""
 
+#. Description of the 'Turn Off the Public Website' (Check) field in DocType
+#. 'Cit Features'
+#: churchit/cit_setup/doctype/cit_features/cit_features.json:142
+msgid "Tick this when your church already has a website. A new site starts with it ticked. Visitors who are not signed in then see only the login page. Members still sign in to the member portal, but the pages about the church, and your Web Pages that are not Members Only, are hidden from them too. Clear it to open the website."
+msgstr ""
+
 #. Description of the 'Contact People Only With Their Consent' (Check) field in
 #. DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:184
@@ -35255,6 +35233,11 @@ msgstr ""
 #. Description of the 'Texts' (Check) field in DocType 'Cit Phone Number'
 #: churchit/cit_people/doctype/cit_phone_number/cit_phone_number.json:60
 msgid "Ticked when this number can get texts. Untick it for a landline. A new number takes this from its Phone Type."
+msgstr ""
+
+#. Paragraph text in the Manual: Communications Workspace
+#: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
+msgid "Ticking <b>Share With Church</b> does not publish a letter, and no web page shows letters. It only puts the letter on the <b>Letters To Be Shared</b> report (in the sidebar and on the workspace), the list of letters still waiting to be shared. When you have shared one, fill in its <b>Shared Date</b> and it leaves the report. Private letters are never on it. <b>Missionary Letters</b> and <b>Person Letters</b> (in the Letters folder) list every letter."
 msgstr ""
 
 #. Description of the 'New Numbers Receive Texts' (Check) field in DocType 'Cit
@@ -35735,7 +35718,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr ""
 
@@ -37117,7 +37099,7 @@ msgstr ""
 #. Description of the 'Room Capacity' (Select) field in DocType 'Cit Check-In
 #. Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:163
-msgid "What check-in does when the rooms booked for an Event are full. Capacity is the sum of the Capacity of each Room in the Event's approved Room Bookings. Off: no check. Warn: the station shows a warning. Block: check-in is refused."
+msgid "What check-in does when the rooms booked for an Event are full. Off does not check, Warn shows the station a warning, and Block refuses the check-in. An Event holds as many people as the Capacity of the rooms in its approved Room Bookings, added together."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -37157,6 +37139,11 @@ msgstr ""
 
 #: frontend/src/pages/household/PersonalDetailsPage.vue:14
 msgid "What the church keeps about you, and what other members see"
+msgstr ""
+
+#. Description of the 'Sign-Up Items' (Table) field in DocType 'Cit Event'
+#: churchit/cit_ministries/doctype/cit_event/cit_event.json:635
+msgid "What the event needs people to bring. People sign up for an item on their Event Sign-Up."
 msgstr ""
 
 #. Description of the 'I Am' (Select) field in DocType 'Cit Connection Card'
@@ -37735,6 +37722,12 @@ msgstr ""
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "While AI is on, Churchit warns you, but still saves the trigger, when it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
+msgstr ""
+
+#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:58
+msgid "While this is off, AI apps cannot connect and Churchit's AI features stay off."
 msgstr ""
 
 #: frontend/src/pages/household/components/CheckInPass.vue:71
@@ -38672,7 +38665,7 @@ msgstr ""
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr ""
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr ""
 
@@ -40270,7 +40263,7 @@ msgstr ""
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format

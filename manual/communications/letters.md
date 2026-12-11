@@ -13,7 +13,7 @@ Churches receive letters: prayer letters from missionaries, thank-you notes, let
 
 4. After the letter is read to the church, open the row and fill in the **Shared Date**.
 
-Share With Church publishes nothing. No web page shows letters. The box only puts the letter on the **Letters To Be Shared** report (in the sidebar and on the workspace), which lists the letters with Share With Church ticked and no Shared Date. When you fill in the Shared Date, the letter leaves the report. Private letters are never on it. Missionary Letters and Person Letters (in the Letters folder) list all letters.
+Ticking **Share With Church** does not publish a letter, and no web page shows letters. It only puts the letter on the **Letters To Be Shared** report (in the sidebar and on the workspace), the list of letters still waiting to be shared. When you have shared one, fill in its **Shared Date** and it leaves the report. Private letters are never on it. **Missionary Letters** and **Person Letters** (in the Letters folder) list every letter.
 
 :::note[Example]
 Missionary Mike sends a prayer letter by email. The secretary attaches it on his Missionary record and ticks Share With Church. On Saturday the pastor opens Letters To Be Shared, sees Mike's letter and reads it in the service. On Monday the secretary fills in the Shared Date, and the letter leaves the list.
