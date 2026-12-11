@@ -60,6 +60,7 @@ fixtures = [
 
 # The Churchit tile on the Apps screen, which opens on Summary. Only desk users get it, because Frappe
 # sends a member who signs in to their tile's route instead of the Church User home page, the portal.
+# The setup wizard's first screen shows the logo and setup_wizard_text while no other app sets one.
 add_to_apps_screen = [
 	{
 		"name": "churchit",
@@ -67,6 +68,7 @@ add_to_apps_screen = [
 		"title": app_title,
 		"route": "/desk/summary",
 		"has_permission": "frappe.permissions.is_system_user",
+		"setup_wizard_text": "Let's get your church set up. It only takes a few minutes.",
 	}
 ]
 
