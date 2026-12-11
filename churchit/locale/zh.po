@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 14:13-0656\n"
-"PO-Revision-Date: 2026-12-01 00:37-2256\n"
+"POT-Creation-Date: 2026-12-10 17:24+0000\n"
+"PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: zh\n"
 "Language-Team: church@meichthys.com\n"
@@ -8254,8 +8254,8 @@ msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
-msgid "A new site starts with the public website off, because most churches already have a website. To open it, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who is not signed in sees only the login page. Members sign in and keep the member portal and the pages that are on, such as Calendar, Give and Bulletins."
-msgstr "新站点开始时公开网站是关闭的，因为大多数教会已经有网站。要开启它，请在<b>教会功能</b>的“网站页面”栏目中取消勾选<b>关闭公开网站</b>并保存。勾选此复选框时，未登录的来访者只能看到登录页面。会友登录后仍可使用会友门户和已开启的页面，例如日历、奉献和周报。"
+msgid "A new site starts with the public website off, because most churches already have a website, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who is not signed in sees only the login page. Members sign in and keep the member portal and the pages that are on, such as Calendar, Give and Bulletins."
+msgstr ""
 
 #. Description of the 'Turn Off the Public Website' (Check) field in DocType
 #. 'Cit Features'
@@ -9468,6 +9468,10 @@ msgstr "添加日期"
 msgid "Add dates you cannot serve"
 msgstr "添加您不能服事的日期"
 
+#: churchit/public/js/setup_wizard.js:134
+msgid "Add each missionary or missionary family your church supports, or leave this empty. They stay off the website until you tick Publish on each one."
+msgstr "添加教会支持的每位宣教士或宣教士家庭，也可以留空。在每位宣教士上勾选发布之前，他们不会出现在网站上。"
+
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.js:82
 msgid "Add expense lines to see spending against this budget."
 msgstr "添加支出项目，即可查看此预算的支出情况。"
@@ -9802,6 +9806,7 @@ msgstr "差会、宣教士和定期支持。"
 
 #. Label of the agency (Link) field in DocType 'Cit Missionary'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:59
+#: churchit/public/js/setup_wizard.js:158
 msgid "Agency"
 msgstr "差会"
 
@@ -11441,7 +11446,7 @@ msgstr "经文出处"
 #. Label of a Sidebar Item
 #: churchit/cit_study/onboarding_step/bible_translation/bible_translation.json:20
 #: churchit/cit_study/sidebar/study/study.json:160
-#: churchit/public/js/setup_wizard.js:12
+#: churchit/public/js/setup_wizard.js:107
 msgid "Bible Translations"
 msgstr "圣经译本"
 
@@ -13143,6 +13148,10 @@ msgstr "教会通讯录报表"
 msgid "Church Donation"
 msgstr "教会奉献"
 
+#: churchit/public/js/setup_wizard.js:28
+msgid "Church Email"
+msgstr "教会电子邮件"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 #: churchit/cit_communications/onboarding_step/church_email/church_email.json:20
@@ -13424,6 +13433,10 @@ msgstr "教会管理员可以更改教会记录和信条。其他同工可以阅
 msgid "Church Managers, System Managers and the people with the Church AI User role. A System Manager gives that role on the person's User record."
 msgstr "教会管理员、系统管理员，以及具有教会AI用户角色的人员。系统管理员在该人员的用户记录上授予此角色。"
 
+#: churchit/public/js/setup_wizard.js:21
+msgid "Church Name"
+msgstr "教会名称"
+
 #: churchit/ai/exposure.py:416
 msgid "Church Office answers office questions with the person's own permissions and proposes each change as a draft that the person opens and saves. Writer and Private Work have no tools and serve churchit's own AI features. They need an enabled chat model: Flow adds them when one is saved and after each update. A System Manager can set Roles on each. A chat that a person shares shows what Church Office read with their permissions, so never share a chat that holds a briefing."
 msgstr "Church Office以该人员自己的权限回答办公室事务问题，并把每项更改作为草稿提出，由该人员打开并保存。Writer和Private Work没有工具，服务于Churchit自己的AI功能。它们需要一个已启用的聊天模型：保存聊天模型时以及每次更新后，Flow会添加它们。系统管理员可以为每个智能体设置角色。人员分享的聊天会显示Church Office以其权限读取的内容，因此切勿分享包含简报的聊天。"
@@ -13548,6 +13561,10 @@ msgstr "教会人员编辑和教会牧养关怀用户可以添加和修改任何
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "Church People Editor, Church Pastoral Care and Church Manager users can add a consent. The answer cannot be changed after you save it. If someone changes their mind, click <b>Record a Change of Mind</b> and save the new answer. The newest answer counts. When two answers have the same date and time, the one saved last counts. A yes for every purpose does not undo a no for one purpose: to start that purpose again, record a yes for that purpose."
 msgstr "教会人员编辑、教会牧养关怀和教会管理员用户可以添加同意。答复保存后不能更改。如果有人改变了主意，请点击<b>记录意愿变更</b>并保存新的答复。以最新的答复为准。如果两条答复的日期和时间相同，以最后保存的为准。对所有目的的同意不会撤销对某个目的的拒绝：要恢复该目的的联系，请为该目的记录一条同意。"
+
+#: churchit/public/js/setup_wizard.js:34
+msgid "Church Phone"
+msgstr "教会电话"
 
 #. Name of a role
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:275
@@ -15176,6 +15193,7 @@ msgstr "通讯目的"
 #: churchit/cit_communications/sidebar/communications/communications.json:264
 #: churchit/cit_communications/workspace/communications/communications.json:19
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:91
+#: churchit/public/js/setup_wizard.js:81
 msgid "Communications"
 msgstr "通讯"
 
@@ -15587,6 +15605,11 @@ msgstr "在此更正"
 msgid "Could not add the Bible translations ticked in the setup wizard"
 msgstr ""
 
+#: churchit/setup/setup_wizard.py:117
+#, python-brace-format
+msgid "Could not add the missionary {0} from the setup wizard"
+msgstr "无法从设置向导添加宣教士 {0}"
+
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.py:78
 #, python-brace-format
 msgid "Could not download {0} from the Free Use Bible API"
@@ -15700,6 +15723,7 @@ msgstr "点算人2（正楷填写姓名并签名）"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:71
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:192
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:233
+#: churchit/public/js/setup_wizard.js:165
 msgid "Country"
 msgstr "国家"
 
@@ -15755,7 +15779,7 @@ msgid "Create Recurring Event"
 msgstr "新建定期聚会"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:29
-#: churchit/public/js/setup_wizard.js:42
+#: churchit/public/js/setup_wizard.js:200
 msgid "Create Sample Data"
 msgstr "创建示例数据"
 
@@ -16177,7 +16201,7 @@ msgstr "默认调性"
 msgid "Default Sections"
 msgstr "默认栏目"
 
-#: churchit/public/js/setup_wizard.js:26
+#: churchit/public/js/setup_wizard.js:121
 msgid "Default Translation"
 msgstr ""
 
@@ -17090,6 +17114,7 @@ msgstr "Em"
 #: churchit/cit_setup/web_form/form/form.json:61
 #: churchit/cit_website/web_template/church_visit/church_visit.html:26
 #: churchit/public/js/people_actions.js:54
+#: churchit/public/js/setup_wizard.js:173
 #: frontend/src/pages/groups/MessageSheet.vue:78
 #: frontend/src/pages/household/PreferencesPage.vue:284
 msgid "Email"
@@ -18269,7 +18294,7 @@ msgstr "只在首选行上填写，这样通知只会发送到一个地址。"
 msgid "Fills in the Subject and Message. You can change them after. Only templates that use the person placeholders are listed. A System Manager adds templates."
 msgstr "填入主题和信息，之后仍可更改。只列出使用人员占位符的模板。模板由系统管理员添加。"
 
-#: churchit/public/js/setup_wizard.js:45
+#: churchit/public/js/setup_wizard.js:203
 msgid "Fills the site with a made-up church, so you can try every part. Demo logins use their email address as the password. Do not use sample data on a site that people can reach from the internet. To start fresh, open Settings > Sample Data and click Delete All Data. It removes the sample records, the demo logins and every record you added."
 msgstr "用一个虚构的教会填充站点，方便您试用每个部分。演示登录帐号使用自己的电子邮箱作为密码。不要在可以从互联网访问的站点上使用示例数据。要重新开始，请打开“设置 > 示例数据”，然后点击“删除所有数据”。这会删除示例记录、演示登录帐号以及您添加的每一条记录。"
 
@@ -18303,6 +18328,7 @@ msgstr ""
 #: churchit/cit_finances/sidebar/finances/finances.json:639
 #: churchit/cit_finances/workspace/finances/finances.json:31
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:116
+#: churchit/public/js/setup_wizard.js:99
 msgid "Finances"
 msgstr "财务"
 
@@ -18799,8 +18825,8 @@ msgstr "Frappe的通用助手智能体frappe/Flow可以添加、更改和删除�
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). To hide a module that your church does not use, untick it in <b>Churchit Features</b>."
-msgstr "Frappe自带的工具在Framework应用中，应用界面只向系统管理员显示该应用。<b>设置</b>侧边栏列出教会需要的设置，例如用户、电子邮箱帐号（在邮件文件夹中）和打印设置（在打印文件夹中）。要隐藏教会不使用的模块，请在<b>教会功能</b>中取消勾选它。"
+msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgstr ""
 
 #. Option for the 'Text Source' (Select) field in DocType 'Cit Bible
 #. Translation'
@@ -19303,6 +19329,10 @@ msgstr "奉献者"
 msgid "Givers aren't emailed a receipt. Turn on Email Receipts in {0}."
 msgstr "奉献者不会收到收据邮件。请在{0}中开启“邮件发送收据”。"
 
+#: churchit/public/js/setup_wizard.js:43
+msgid "Gives your church a website with its events, sermons and a giving page. Leave it off when your church already has a website."
+msgstr "为您的教会提供一个网站，包含活动、讲道和奉献页面。如果您的教会已有网站，请不要勾选。"
+
 #. Group in Cit Fund's connections
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
@@ -19437,6 +19467,10 @@ msgstr "发送给探访人和教会管理员，前提是探访处于已计划或
 #: churchit/public/js/pwa.js:135
 msgid "Got it"
 msgstr "知道了"
+
+#: churchit/public/js/setup_wizard.js:23
+msgid "Grace Baptist Church"
+msgstr "恩典浸信会"
 
 #. Label of the grade (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:661
@@ -22693,6 +22727,7 @@ msgstr "最低年级"
 #: churchit/cit_website/pages.py:51
 #: churchit/cit_website/web_template/church_ministries/church_ministries.html:6
 #: churchit/patches/after_install/templates/home.html:27
+#: churchit/public/js/setup_wizard.js:62
 #: churchit/templates/print_formats/bulletin.html:82
 #: churchit/www/bulletins.html:33
 msgid "Ministries"
@@ -22815,8 +22850,13 @@ msgstr "使命宣言"
 #: churchit/cit_missions/sidebar/missions/missions.json:50
 #: churchit/cit_people/report/church_directory_report/church_directory.html:620
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:179
+#: churchit/public/js/setup_wizard.js:140
 msgid "Missionaries"
 msgstr "宣教士"
+
+#: churchit/public/js/setup_wizard.js:132
+msgid "Missionaries You Support"
+msgstr "您支持的宣教士"
 
 #. Message shown when a Dashboard Chart has no data
 #: churchit/cit_missions/dashboard_chart/missionaries_by_status/missionaries_by_status.json:9
@@ -22913,6 +22953,7 @@ msgstr "协助差派宣教士的宣教支持机构"
 #: churchit/cit_missions/workspace/missions/missions.json:25
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:98
 #: churchit/cit_website/blocks.py:373 churchit/cit_website/pages.py:70
+#: churchit/public/js/setup_wizard.js:87
 msgid "Missions"
 msgstr "宣教"
 
@@ -23181,6 +23222,7 @@ msgstr "我的代祷事项"
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:120
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:130
 #: churchit/public/js/notification_list.js:20
+#: churchit/public/js/setup_wizard.js:150
 #: churchit/templates/includes/register/household.html:67
 #: churchit/www/register.html:35
 msgid "Name"
@@ -24867,6 +24909,10 @@ msgstr "只有此房间的审批人可以拒绝它的预订，或重新开启已
 msgid "Only an approver of this room can remove its blocked time."
 msgstr "只有此房间的审批人可以移除它的锁定时段。"
 
+#: churchit/public/js/setup_wizard.js:144
+msgid "Only applies while Missions is ticked on the Your Church step."
+msgstr "仅在“您的教会”步骤中勾选了宣教时适用。"
+
 #. Label of the private_model_doctypes (Table MultiSelect) field in DocType
 #. 'Cit AI Settings'
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:214
@@ -25275,6 +25321,7 @@ msgstr "打开报名页面"
 #: churchit/cit_operations/sidebar/operations/operations.json:218
 #: churchit/cit_operations/workspace/operations/operations.json:23
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:105
+#: churchit/public/js/setup_wizard.js:93
 msgid "Operations"
 msgstr "总务"
 
@@ -25557,6 +25604,10 @@ msgstr "上级任务"
 msgid "Part of the church but no login yet? Ask {0}the church office{1} to invite you."
 msgstr "已是教会的一员，但还没有登录帐号？请联系{0}教会办公室{1}邀请您。"
 
+#: churchit/public/js/setup_wizard.js:49
+msgid "Parts of Churchit You Will Use"
+msgstr "您将使用的 Churchit 部分"
+
 #: frontend/src/pages/faith/Memorize.vue:27
 msgid "Passages you are memorizing"
 msgstr "您正在背诵的经文段落"
@@ -25817,6 +25868,7 @@ msgstr "1美分硬币"
 #: churchit/cit_people/workspace/people/people.json:23
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:52
 #: churchit/cit_setup/onboarding_step/person/person.json:20
+#: churchit/public/js/setup_wizard.js:56
 #: frontend/src/pages/groups/GroupPage.vue:177
 #: frontend/src/pages/groups/LeaderGroup.vue:94
 #: frontend/src/pages/household/HouseholdPage.vue:24
@@ -26366,7 +26418,7 @@ msgstr "请从下面的小组中选择一个，或请带领人把您加入小组
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "选择网站和会友门户的颜色，然后保存。每个主题都有浅色和深色页面。“预览”会在保存前用某个主题打开您的主页。"
 
-#: churchit/public/js/setup_wizard.js:20
+#: churchit/public/js/setup_wizard.js:115
 msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
 msgstr ""
 
@@ -26888,6 +26940,7 @@ msgstr "仅限代祷团队"
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:231
 #: churchit/cit_prayers/workspace/prayers/prayers.json:19
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:73
+#: churchit/public/js/setup_wizard.js:68
 msgid "Prayers"
 msgstr "祷告"
 
@@ -28957,7 +29010,7 @@ msgstr "去年同期"
 #: churchit/cit_customizations/page/sample_data/sample_data.js:7
 #: churchit/cit_setup/onboarding_step/sample_data/sample_data.json:19
 #: churchit/cit_setup/sidebar/settings/settings.json:146
-#: churchit/public/js/setup_wizard.js:37
+#: churchit/public/js/setup_wizard.js:195
 msgid "Sample Data"
 msgstr "示例数据"
 
@@ -29184,7 +29237,7 @@ msgstr "经文"
 msgid "Search by name"
 msgstr "按姓名搜索"
 
-#: churchit/public/js/setup_wizard.js:19
+#: churchit/public/js/setup_wizard.js:114
 msgid "Search by name or language"
 msgstr ""
 
@@ -29484,6 +29537,7 @@ msgstr "发送中……"
 #. Label of the sensitive (Check) field in DocType 'Cit Missionary'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:270
 #: churchit/cit_people/report/church_directory_report/church_directory.html:632
+#: churchit/public/js/setup_wizard.js:181
 msgid "Sensitive"
 msgstr "敏感"
 
@@ -29630,6 +29684,10 @@ msgstr "在线讲道"
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:26
 msgid "Serves"
 msgstr "服事"
+
+#: churchit/public/js/setup_wizard.js:185
+msgid "Serves where it is unsafe to be named. Never shown on the website."
+msgstr "在被公开姓名会有危险的地方服侍。从不在网站上显示。"
 
 #. Label of the service_plan_tab (Tab Break) field in DocType 'Cit Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:653
@@ -30094,6 +30152,10 @@ msgstr "显示标签"
 #: churchit/cit_people/doctype/cit_person/cit_person.json:352
 msgid "Show Phone in the Member Directory"
 msgstr "在会友通讯录中显示电话"
+
+#: churchit/public/js/setup_wizard.js:40
+msgid "Show a Public Website"
+msgstr "显示公开网站"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
@@ -31069,6 +31131,7 @@ msgstr "街道、城市、省/州和邮编："
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:84
 #: churchit/cit_study/sidebar/study/study.json:174
 #: churchit/cit_study/workspace/study/study.json:19
+#: churchit/public/js/setup_wizard.js:74
 msgid "Study"
 msgstr "研读"
 
@@ -32046,7 +32109,7 @@ msgstr "“背经”报表（在侧边栏中）列出各段经文及其人员、
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "“圣经”页面每次显示一章。在页面顶部选择译本、书卷和章，然后点击<b>下一个</b>或<b>上一个</b>翻页。每一章都有自己的地址，所以您可以把它加入书签，或把链接发给同工。工作台中的“圣经”页面供同工使用。"
 
-#: churchit/public/js/setup_wizard.js:28
+#: churchit/public/js/setup_wizard.js:123
 msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
 msgstr ""
 
@@ -32072,8 +32135,8 @@ msgstr "教会通讯录是一本印刷（或PDF）的教会大家庭名册：每
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. A new site starts with one church called My Church: open it and fill in your own details first. To see what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
-msgstr "教会记录保存您教会的详细信息：名称和简称、地址、电话和邮箱、简介文字、使命宣言、经文、图片，以及默认圣经译本等设置。Churchit会在网站、周报、教会通讯录、奉献明细和邮件中使用它们。新站点一开始有一个名为My Church的教会：请先打开它，填写您自己的详细信息。要了解每个字段的含义，请在教会表单上点击<b>...</b>，然后点击<b>开始导览</b>。"
+msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Open the Church afterwards to fill in the rest. To see what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
+msgstr ""
 
 #. Description of the 'Collection' (Link) field in DocType 'Cit Online
 #. Donation'
@@ -32159,6 +32222,10 @@ msgstr "根基侧边栏列出<b>教会</b>、<b>信条</b>和<b>教会报表</b>
 #, python-brace-format
 msgid "The Free Use Bible API has no translation {0}."
 msgstr ""
+
+#: churchit/public/js/setup_wizard.js:152
+msgid "The Garcia Family"
+msgstr "加西亚一家"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The Give link shows in the website menu and footer only while online giving is on."
@@ -33557,6 +33624,11 @@ msgstr "上面的设置适用于每个教会。在这里添加一行，可以更
 msgid "The settings above apply to every church. Church Roles are shared, but each church prints its own people."
 msgstr "以上设置适用于所有教会。教会职称是共享的，但每个教会打印自己的人员。"
 
+#. Paragraph text in the Manual: Missions Workspace
+#: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
+msgid "The setup wizard of a new site has a <b>Missionaries You Support</b> step. Each row with a name there becomes an Active missionary with its agency, country and email. The website shows none of them until you tick <b>Publish</b> on each one. Tick <b>Sensitive</b> there for a missionary who serves where it is unsafe to be named."
+msgstr ""
+
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:75
 msgid "The song's number in CCLI SongSelect."
@@ -33683,6 +33755,10 @@ msgstr "网站和会友门户采用同一种外观，排版就像印刷的周报
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "The website menu is the <b>Top Bar Items</b> table in <b>Website Settings</b>, on the <b>Navbar</b> tab. Some pages are not in the menu at first, for example Announcements (/announcements) and Watch Live (/live). To add one:"
 msgstr "网站菜单是<b>网站设置</b>中<b>导航栏</b>标签页上的<b>顶栏条目</b>表。有些页面起初不在菜单中，例如公告（/announcements）和观看直播（/live）。若要添加一个："
+
+#: churchit/public/js/setup_wizard.js:15
+msgid "The website, letters and emails show these details. Change them later on the Church form."
+msgstr "网站、信件和电子邮件会显示这些信息。以后可在教会表单中修改。"
 
 #: frontend/src/pages/home/HomePage.vue:97
 msgid "The week"
@@ -35155,7 +35231,7 @@ msgstr "翻译：{0}"
 msgid "Translation"
 msgstr "译本"
 
-#: churchit/public/js/setup_wizard.js:17
+#: churchit/public/js/setup_wizard.js:112
 msgid "Translations"
 msgstr ""
 
@@ -35547,6 +35623,10 @@ msgstr "取消勾选<b>打印名牌</b>，即可签到而不打印。"
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:135
 msgid "Untick a page to take it off the website. Its menu, footer and portal links go too. Nothing is deleted."
 msgstr "取消勾选某个页面即可让它从网站下线。它的菜单、页脚和门户链接也会一并移除。不会删除任何内容。"
+
+#: churchit/public/js/setup_wizard.js:50
+msgid "Untick a part that your church will not use, and it leaves the menus. Turn it back on in Churchit Features."
+msgstr "取消勾选教会不会使用的部分，它就会从菜单中移除。可在教会功能中重新开启。"
 
 #. Description of the 'Tax Deductible' (Check) field in DocType 'Cit Fund'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:84
@@ -37857,6 +37937,10 @@ msgstr "您已离线"
 msgid "Youngest age, in years on the start date, that may check in. A person with no birth date does not pass a set limit."
 msgstr "可签到的最小年龄（按开始日期时的周岁计算）。设置了限制时，没有出生日期的人员无法通过。"
 
+#: churchit/public/js/setup_wizard.js:13
+msgid "Your Church"
+msgstr "您的教会"
+
 #: churchit/www/give.html:60 churchit/www/register.html:24
 msgid "Your Email"
 msgstr "您的邮箱"
@@ -39688,7 +39772,7 @@ msgstr "已学会{0}%"
 msgid "{0}% of the period elapsed"
 msgstr "期间已过{0}%"
 
-#: churchit/public/js/setup_wizard.js:97
+#: churchit/public/js/setup_wizard.js:255
 #, python-brace-format
 msgid "{0}, 1 book"
 msgstr ""
@@ -39734,7 +39818,7 @@ msgstr "{0}，您愿意在这次聚会中服事吗？"
 msgid "{0}, {1}"
 msgstr "{0}，{1}"
 
-#: churchit/public/js/setup_wizard.js:98
+#: churchit/public/js/setup_wizard.js:256
 #, python-brace-format
 msgid "{0}, {1} books"
 msgstr ""

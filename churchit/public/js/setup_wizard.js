@@ -1,5 +1,6 @@
-// Setup wizard slides for Church app. They ask which Bible translations the church reads, and
-// whether to populate the site with sample data so the user can explore the app right away.
+// Setup wizard slides for Church app. They name the church and pick the parts of Churchit it uses,
+// ask which Bible translations the church reads, and whether to populate the site with sample data
+// so the user can explore the app right away.
 
 frappe.setup.on("before_load", function () {
 	// Another app's wizard (ERPNext's, say) on a site already in use must not offer sample data,
@@ -7,6 +8,100 @@ frappe.setup.on("before_load", function () {
 	if (frappe.boot.setup_wizard_completed_apps?.includes("frappe")) {
 		return;
 	}
+	frappe.setup.add_slide({
+		name: "church_details",
+		title: __("Your Church"),
+		icon: "fa fa-home",
+		help: __(
+			"The website, letters and emails show these details. Change them later on the Church form.",
+		),
+		fields: [
+			{
+				fieldname: "church_name",
+				label: __("Church Name"),
+				fieldtype: "Data",
+				placeholder: __("Grace Baptist Church"),
+				reqd: 1,
+			},
+			{
+				fieldname: "church_email",
+				label: __("Church Email"),
+				fieldtype: "Data",
+				options: "Email",
+			},
+			{
+				fieldname: "church_phone",
+				label: __("Church Phone"),
+				fieldtype: "Data",
+				options: "Phone",
+			},
+			{
+				fieldname: "show_public_website",
+				label: __("Show a Public Website"),
+				fieldtype: "Check",
+				default: 0,
+				description: __(
+					"Gives your church a website with its events, sermons and a giving page. Leave it off when your church already has a website.",
+				),
+			},
+			{
+				fieldtype: "Section Break",
+				label: __("Parts of Churchit You Will Use"),
+				description: __(
+					"Untick a part that your church will not use, and it leaves the menus. Turn it back on in Churchit Features.",
+				),
+			},
+			{
+				fieldname: "enable_people",
+				label: __("People"),
+				fieldtype: "Check",
+				default: 1,
+			},
+			{
+				fieldname: "enable_ministries",
+				label: __("Ministries"),
+				fieldtype: "Check",
+				default: 1,
+			},
+			{
+				fieldname: "enable_prayers",
+				label: __("Prayers"),
+				fieldtype: "Check",
+				default: 1,
+			},
+			{
+				fieldname: "enable_study",
+				label: __("Study"),
+				fieldtype: "Check",
+				default: 1,
+			},
+			{ fieldtype: "Column Break" },
+			{
+				fieldname: "enable_communications",
+				label: __("Communications"),
+				fieldtype: "Check",
+				default: 1,
+			},
+			{
+				fieldname: "enable_missions",
+				label: __("Missions"),
+				fieldtype: "Check",
+				default: 1,
+			},
+			{
+				fieldname: "enable_operations",
+				label: __("Operations"),
+				fieldtype: "Check",
+				default: 1,
+			},
+			{
+				fieldname: "enable_finances",
+				label: __("Finances"),
+				fieldtype: "Check",
+				default: 1,
+			},
+		],
+	});
 	frappe.setup.add_slide({
 		name: "church_bible_translations",
 		title: __("Bible Translations"),
@@ -31,6 +126,69 @@ frappe.setup.on("before_load", function () {
 			},
 		],
 		onload: setup_bible_translation_picker,
+	});
+	frappe.setup.add_slide({
+		name: "church_missionaries",
+		title: __("Missionaries You Support"),
+		icon: "fa fa-globe",
+		help: __(
+			"Add each missionary or missionary family your church supports, or leave this empty. They stay off the website until you tick Publish on each one.",
+		),
+		fields: [
+			{
+				fieldname: "missionaries",
+				label: __("Missionaries"),
+				fieldtype: "Table",
+				cannot_add_rows: false,
+				data: [],
+				description: __(
+					"Only applies while Missions is ticked on the Your Church step.",
+				),
+				fields: [
+					{
+						fieldname: "missionary_name",
+						label: __("Name"),
+						fieldtype: "Data",
+						placeholder: __("The Garcia Family"),
+						in_list_view: 1,
+						columns: 3,
+					},
+					{
+						fieldname: "agency",
+						label: __("Agency"),
+						fieldtype: "Data",
+						in_list_view: 1,
+						columns: 2,
+					},
+					{
+						fieldname: "country",
+						label: __("Country"),
+						fieldtype: "Link",
+						options: "Country",
+						in_list_view: 1,
+						columns: 2,
+					},
+					{
+						fieldname: "email",
+						label: __("Email"),
+						fieldtype: "Data",
+						options: "Email",
+						in_list_view: 1,
+						columns: 2,
+					},
+					{
+						fieldname: "sensitive",
+						label: __("Sensitive"),
+						fieldtype: "Check",
+						in_list_view: 1,
+						columns: 1,
+						description: __(
+							"Serves where it is unsafe to be named. Never shown on the website.",
+						),
+					},
+				],
+			},
+		],
 	});
 	frappe.setup.add_slide({
 		name: "church_sample_data",

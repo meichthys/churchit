@@ -15,7 +15,7 @@ Open **Churchit Features** and open the **Website Pages** section. Each page tha
 
 ## No public website
 
-A new site starts with the public website off, because most churches already have a website. To open it, clear **Turn Off the Public Website** in the Website Pages section of **Churchit Features** and save. While the box is ticked, a visitor who is not signed in sees only the login page. Members sign in and keep the member portal and the pages that are on, such as Calendar, Give and Bulletins.
+A new site starts with the public website off, because most churches already have a website, unless you ticked **Show a Public Website** in the setup wizard. To open it later, clear **Turn Off the Public Website** in the Website Pages section of **Churchit Features** and save. While the box is ticked, a visitor who is not signed in sees only the login page. Members sign in and keep the member portal and the pages that are on, such as Calendar, Give and Bulletins.
 
 The pages about the church go for members too: Home, Beliefs, Sermons, Missions, Ministries, About Us, Contact Us, Locations, Watch Live, Find a Group, the Connection Card, the prayer request form for visitors, and your own Web Pages that are not Members Only.
 

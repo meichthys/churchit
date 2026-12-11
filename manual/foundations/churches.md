@@ -3,7 +3,7 @@ title: Churches
 emoji: ⛪
 sidebar_position: 1
 ---
-The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. A new site starts with one church called My Church: open it and fill in your own details first. To see what each field means, click **...**, then **Take the Tour**, on the Church form.
+The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Open the Church afterwards to fill in the rest. To see what each field means, click **...**, then **Take the Tour**, on the Church form.
 
 <picture>
   <source srcset="../../churchit/public/manual/foundations/churches-dark.webp" media="(prefers-color-scheme: dark)">
