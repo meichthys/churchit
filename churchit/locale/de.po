@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:24+0000\n"
+"POT-Creation-Date: 2026-12-10 17:58+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: de\n"
@@ -785,6 +785,11 @@ msgstr "- <b>Gruppe</b>: gilt, wenn eine Anmeldung mindestens so viele Teilnehme
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "- <b>Group</b>: the members of one Group, whatever their Status."
 msgstr "- <b>Gruppe</b>: die Mitglieder einer Gruppe, unabhängig von ihrem Status."
+
+#. Paragraph text in the Manual: Communications Workspace
+#: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
+msgid "- <b>Groups</b>: on the back cover, the active <a href=\"/desk/manual%3A-people\">Groups</a> that a visitor may join (the same groups as the website's <b>Find a Group</b> page: ticked <b>Public</b> and <b>Show in Portal</b>), with when each one meets. It never prints where a group meets, because a group can meet in a home. It names up to 8 groups and counts the rest."
+msgstr "- <b>Gruppen</b>: auf der Rückseite die aktiven <a href=\"/desk/manual%3A-people\">Gruppen</a>, denen ein Besucher beitreten kann (dieselben Gruppen wie auf der Seite <b>Find a Group</b> der Website: mit <b>Öffentlich</b> und <b>Im Portal anzeigen</b> angekreuzt), mit der Zeit, zu der sich jede trifft. Der Treffpunkt wird nie gedruckt, weil sich eine Gruppe in einem Haus treffen kann. Bis zu 8 Gruppen werden genannt, der Rest wird gezählt."
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
@@ -8575,7 +8580,7 @@ msgstr "Eine feste Teilnehmerliste: Jede neue Einzelveranstaltung übernimmt die
 
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:192
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:199
 msgid "A row replaces the whole set above for that church, so set every option in it."
 msgstr "Eine Zeile ersetzt für diese Gemeinde alle Einstellungen oben. Legen Sie darin daher jede Option fest."
 
@@ -9148,8 +9153,8 @@ msgstr "Aktives Mitglied"
 #. Settings'
 #. Option for the 'Send To' (Select) field in DocType 'Cit Email'
 #. Label of the active_members (Int) field in DocType 'Cit Weekly Metrics'
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:130
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:163
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:137
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:170
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:111
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:74
 msgid "Active Members"
@@ -9678,7 +9683,7 @@ msgstr "Fügt ein Lebensereignis Tod hinzu."
 
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:247
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:254
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "Fügt ein drittes Blatt mit dem Predigt-Arbeitsblatt zur Predigt im Veranstaltungsablauf hinzu. Es wird zweimal gedruckt, damit Sie es in zwei halbseitige Beilagen schneiden können."
 
@@ -10274,12 +10279,12 @@ msgstr "Ein dringendes Anliegen erscheint zuerst auf der Gebetsliste und im Geme
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Sections'
 #. Settings'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:243
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:105
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:112
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:250
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:112
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:119
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_people/report/church_directory_report/church_directory.html:600
-#: churchit/templates/print_formats/bulletin.html:199
+#: churchit/templates/print_formats/bulletin.html:212
 #: churchit/www/bulletins.html:33
 msgid "Anniversaries"
 msgstr "Hochzeitstage"
@@ -10287,8 +10292,8 @@ msgstr "Hochzeitstage"
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
 #. Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:136
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:169
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:143
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:176
 msgid "Anniversaries For"
 msgstr "Hochzeitstage für"
 
@@ -10333,11 +10338,11 @@ msgid "Anniversary List"
 msgstr "Liste der Hochzeitstage"
 
 #. Label of the announcements (Text Editor) field in DocType 'Cit Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:132
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:133
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_website/pages.py:69
 #: churchit/cit_website/web_template/church_announcements/church_announcements.html:7
-#: churchit/templates/print_formats/bulletin.html:180
+#: churchit/templates/print_formats/bulletin.html:193
 #: churchit/www/announcements.html:3 churchit/www/announcements.html:4
 #: churchit/www/announcements.py:19 churchit/www/bulletins.html:33
 msgid "Announcements"
@@ -11144,7 +11149,7 @@ msgstr "Automatisch erstellte Ausgaben werden dieser Ausgabenart und ihrem Fonds
 
 #. Label of the section_break_roles (Section Break) field in DocType 'Cit
 #. Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:123
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:130
 msgid "Automatic Sections"
 msgstr "Automatische Abschnitte"
 
@@ -11531,12 +11536,12 @@ msgstr "Geburtstag: {0}"
 #. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin Sections'
 #. Label of the show_birthdays (Check) field in DocType 'Cit Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:237
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:99
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:106
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:244
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:106
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:113
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_people/report/church_directory_report/church_directory.html:580
-#: churchit/templates/print_formats/bulletin.html:194
+#: churchit/templates/print_formats/bulletin.html:207
 #: churchit/www/bulletins.html:33
 msgid "Birthdays"
 msgstr "Geburtstage"
@@ -11544,8 +11549,8 @@ msgstr "Geburtstage"
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
 #. Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:129
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:162
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:136
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:169
 msgid "Birthdays For"
 msgstr "Geburtstage für"
 
@@ -11561,7 +11566,7 @@ msgstr "Geburtstage in dieser Woche"
 
 #. Label of the section_break_celebrations (Section Break) field in DocType
 #. 'Cit Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:156
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:163
 msgid "Birthdays and Anniversaries"
 msgstr "Geburtstage und Hochzeitstage"
 
@@ -11833,7 +11838,7 @@ msgstr "Gemeindeblatt-Einstellungen"
 msgid "Bulletin Settings decide what a bulletin contains before you write a word of one: which sections are on, which leadership positions are listed, how far ahead events reach, and who appears in the birthday and anniversary lists."
 msgstr "Die Gemeindeblatt-Einstellungen legen fest, was ein Gemeindeblatt enthält, bevor Sie ein Wort davon schreiben: welche Abschnitte eingeschaltet sind, welche Leitungspositionen aufgeführt werden, wie viele Tage im Voraus Veranstaltungen aufgeführt werden und wer in den Listen der Geburtstage und Hochzeitstage erscheint."
 
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:193
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:194
 #, python-brace-format
 msgid "Bulletin {0}.pdf"
 msgstr "Gemeindeblatt {0}.pdf"
@@ -13006,8 +13011,8 @@ msgstr "Ausgewählte Personen"
 #. Label of the church (Link) field in DocType 'Cit Sermon Series'
 #. Label of the church (Link) field in DocType 'Cit Weekly Metrics'
 #: churchit/ai/writing.py:283 churchit/church_scope.py:256
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:60
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:37
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:61
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:38
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:48
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:59
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:122
@@ -13236,9 +13241,9 @@ msgstr "Überschrift Geschichte der Gemeinde"
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Sections'
 #. Settings'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:215
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:81
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:84
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:222
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:88
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:91
 msgid "Church Image"
 msgstr "Gemeindebild"
 
@@ -13262,12 +13267,12 @@ msgstr "Vorstellung der Gemeinde"
 #. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:191
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:57
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:60
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:192
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:58
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:61
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_customizations/custom/about_us_settings.json:96
-#: churchit/templates/print_formats/bulletin.html:92
+#: churchit/templates/print_formats/bulletin.html:93
 #: churchit/www/bulletins.html:33
 msgid "Church Leadership"
 msgstr "Gemeindeleitung"
@@ -13278,8 +13283,8 @@ msgstr "Gemeindeleben"
 
 #. Name of a role
 #. Title of an Onboarding Step
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:284
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:224
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:291
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:231
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:149
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:60
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:232
@@ -13515,7 +13520,7 @@ msgid "Church Pastoral Care, Church Manager and System Manager users see the res
 msgstr "Benutzer mit den Rollen Gemeindeseelsorge, Gemeindeverwalter und System-Manager sehen das Ergebnis im Bereich <b>KI-Vorschlag</b> oben im Anliegen: eine vorgeschlagene Art, ob es dringend wirkt, Hinweise wie „Mögliche Gefährdung“ oder „Gesundheitsangaben“ und einen Wortlaut ohne Namen, Gesundheitsangaben und Kontaktdaten. Im Menü <b>KI-Vorschlag</b> füllen <b>Art übernehmen</b> und <b>Dringlichkeit übernehmen</b> das Formular aus, ohne es zu speichern, und <b>Wortlaut kopieren</b> kopiert den Wortlaut. Nichts ändert sich, bis Sie speichern."
 
 #. Name of a role
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:302
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:309
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:159
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:72
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:250
@@ -13573,12 +13578,12 @@ msgstr "Gemeinde-Gebetsteam"
 
 #. Label of the roles (Table MultiSelect) field in DocType 'Cit Bulletin
 #. Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:129
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:136
 msgid "Church Roles"
 msgstr "Gemeinderollen"
 
 #. Name of a role
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:294
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:301
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:174
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:67
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:242
@@ -13697,9 +13702,9 @@ msgstr "Gemeindebenutzer"
 #. Sections'
 #. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:209
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:75
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:78
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:216
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:82
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:85
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:277
 msgid "Church Verse"
 msgstr "Gemeindevers"
@@ -13721,7 +13726,7 @@ msgstr ""
 
 #. Description of the 'Church Roles' (Table MultiSelect) field in DocType 'Cit
 #. Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:126
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:133
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "Positionen der Gemeinde, die im Abschnitt Gemeindeleitung gedruckt werden, in dieser Reihenfolge und mit den Personen, die sie derzeit innehaben."
 
@@ -14110,7 +14115,7 @@ msgid "Cit Budget Line"
 msgstr "Budgetposten"
 
 #. Name of a DocType
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:260
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:267
 msgid "Cit Bulletin"
 msgstr "Gemeindeblatt"
 
@@ -14125,12 +14130,12 @@ msgid "Cit Bulletin Role"
 msgstr "Gemeindeblatt-Rolle"
 
 #. Name of a DocType
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:151
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:158
 msgid "Cit Bulletin Sections"
 msgstr "Abschnitte des Gemeindeblatts"
 
 #. Name of a DocType
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:205
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:212
 msgid "Cit Bulletin Settings"
 msgstr "Gemeindeblatt-Einstellungen"
 
@@ -15429,9 +15434,9 @@ msgstr "Kontaktdaten"
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
 #. Label of a field in the update-your-details Web Form
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:179
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:45
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:48
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:180
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:46
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:49
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:63
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:135
 msgid "Contact Information"
@@ -15738,7 +15743,7 @@ msgid "Court Order"
 msgstr "Gerichtsbeschluss"
 
 #. Label of the cover_image (Attach Image) field in DocType 'Cit Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:96
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:97
 msgid "Cover Image"
 msgstr "Titelbild"
 
@@ -15938,7 +15943,7 @@ msgstr "Datenimporte"
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
 #. Label of the date (Date) field in DocType 'Cit Sermon Presentation'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:77
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:78
 #: churchit/cit_communications/report/letters_to_be_shared/letters_to_be_shared.py:27
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:64
 #: churchit/cit_finances/doctype/cit_expense/cit_expense.json:126
@@ -16062,8 +16067,8 @@ msgstr "Tage vor dem Besuch"
 
 #. Label of the celebration_days (Int) field in DocType 'Cit Bulletin Sections'
 #. Label of the celebration_days (Int) field in DocType 'Cit Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:143
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:181
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:150
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:188
 msgid "Days From Event Date"
 msgstr "Tage ab Veranstaltungsdatum"
 
@@ -16085,7 +16090,7 @@ msgstr "Wie viele Tage die zugewiesene Person Zeit hat, sobald eine Karte diesen
 
 #. Description of the 'Days From Event Date' (Int) field in DocType 'Cit
 #. Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:178
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:185
 msgid "Days to look for birthdays and anniversaries, starting on the event date."
 msgstr "Anzahl der Tage ab dem Veranstaltungsdatum, in denen nach Geburtstagen und Hochzeitstagen gesucht wird."
 
@@ -16197,7 +16202,7 @@ msgstr "Standardtonart"
 
 #. Label of the section_break_sections (Section Break) field in DocType 'Cit
 #. Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:42
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:43
 msgid "Default Sections"
 msgstr "Standardabschnitte"
 
@@ -16213,7 +16218,7 @@ msgstr "Standardeinstellungen"
 
 #. Description of the 'Sections' (Section Break) field in DocType 'Cit
 #. Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:170
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:171
 msgid "Defaults come from Bulletin Settings. A section with nothing to print is left out even when switched on."
 msgstr "Die Standardwerte kommen aus den Gemeindeblatt-Einstellungen. Ein Abschnitt ohne druckbaren Inhalt entfällt, auch wenn er eingeschaltet ist."
 
@@ -17519,7 +17524,7 @@ msgstr "Gegründet {0}"
 #. Label of the event (Link) field in DocType 'Cit Meeting Minutes'
 #. Label of the event (Link) field in DocType 'Cit Room Booking'
 #. Label of the event (Select) field in DocType 'Cit Follow-up Action Run'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:49
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:50
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:54
 #: churchit/cit_finances/report/donations/donations.py:32
 #: churchit/cit_ministries/doctype/cit_event_check_in/cit_event_check_in.json:48
@@ -17575,7 +17580,7 @@ msgid "Event Count by Type"
 msgstr "Anzahl Veranstaltungen nach Art"
 
 #. Label of the event_name (Data) field in DocType 'Cit Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:69
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:70
 msgid "Event Name"
 msgstr "Veranstaltungsname"
 
@@ -17786,8 +17791,8 @@ msgstr "Alle {0} Jahre"
 #. Settings'
 #. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
 #. Option for the 'Checks Apply To' (Select) field in DocType 'Cit Group'
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:130
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:163
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:137
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:170
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:157
 #: churchit/cit_people/doctype/cit_group/cit_group.json:179
 msgid "Everyone"
@@ -19691,10 +19696,17 @@ msgstr "Gruppe nicht gefunden."
 msgid "Group {0} belongs to another church."
 msgstr "Die Gruppe {0} gehört zu einer anderen Gemeinde."
 
+#. Label of the show_groups (Check) field in DocType 'Cit Bulletin'
+#. Label of the show_groups (Check) field in DocType 'Cit Bulletin Sections'
+#. Label of the show_groups (Check) field in DocType 'Cit Bulletin Settings'
 #. Label of the groups (Table MultiSelect) field in DocType 'Cit Person'
 #. Title of an Onboarding Step
 #. Name of a report
 #. Label of a Sidebar Item
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:210
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:76
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:79
+#: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_people/doctype/cit_person/cit_person.json:750
 #: churchit/cit_people/onboarding_step/group/group.json:20
 #: churchit/cit_people/page/rolodex/rolodex.js:448
@@ -19704,7 +19716,9 @@ msgstr "Die Gruppe {0} gehört zu einer anderen Gemeinde."
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:211
 #: churchit/cit_people/report/groups/groups.json:20
 #: churchit/cit_people/sidebar/people/people.json:82
-#: churchit/cit_website/pages.py:45 frontend/src/navigation.ts:113
+#: churchit/cit_website/pages.py:45
+#: churchit/templates/print_formats/bulletin.html:100
+#: churchit/www/bulletins.html:33 frontend/src/navigation.ts:113
 #: frontend/src/pages/groups/GroupLeaderPage.vue:4
 #: frontend/src/pages/groups/GroupPage.vue:4
 #: frontend/src/pages/groups/GroupsPage.vue:2
@@ -20146,7 +20160,7 @@ msgstr "So funktioniert es:"
 
 #. Description of the 'Upcoming Events (Days)' (Int) field in DocType 'Cit
 #. Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:139
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:146
 msgid "How many days after the event date to look for events to list as upcoming."
 msgstr "Wie viele Tage nach dem Veranstaltungsdatum nach Veranstaltungen gesucht wird, die unter „Kommende Veranstaltungen“ aufgeführt werden."
 
@@ -20669,8 +20683,8 @@ msgstr "Zweiggemeinden einbeziehen"
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Sections'
 #. Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:123
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:150
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:130
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:157
 msgid "Include Sensitive Missionaries"
 msgstr "Sensible Missionare einbeziehen"
 
@@ -21541,7 +21555,7 @@ msgstr "Mitglieder können ihre eigene Anwesenheit auf der Portalseite Anwesenhe
 
 #. Description of the 'Include Sensitive Missionaries' (Check) field in DocType
 #. 'Cit Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:147
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:154
 msgid "Let missionaries marked as sensitive be featured as Missionary of the Week. Off by default because bulletins are handed out freely."
 msgstr "Erlaubt, dass als sensibel markierte Missionare als Missionar der Woche vorgestellt werden. Standardmäßig aus, weil Gemeindeblätter frei verteilt werden."
 
@@ -22471,7 +22485,7 @@ msgid "Members of the church, with the details each one shares"
 msgstr "Mitglieder der Gemeinde, mit den Angaben, die jedes Mitglied teilt"
 
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:107
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:108
 msgid "Members of this church can read it and download the PDF in the portal."
 msgstr "Mitglieder dieser Gemeinde können es im Portal lesen und das PDF herunterladen."
 
@@ -22714,9 +22728,9 @@ msgstr "Mindestklasse"
 #. Name of a Workspace
 #. Label of a number card in the Ministries Workspace
 #. Label of the enable_ministries (Check) field in DocType 'Cit Features'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:203
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:69
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:72
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:204
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:70
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:73
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_ministries/onboarding_step/ministry/ministry.json:20
 #: churchit/cit_ministries/report/ministries/ministries.json:20
@@ -22728,7 +22742,7 @@ msgstr "Mindestklasse"
 #: churchit/cit_website/web_template/church_ministries/church_ministries.html:6
 #: churchit/patches/after_install/templates/home.html:27
 #: churchit/public/js/setup_wizard.js:62
-#: churchit/templates/print_formats/bulletin.html:82
+#: churchit/templates/print_formats/bulletin.html:83
 #: churchit/www/bulletins.html:33
 msgid "Ministries"
 msgstr "Dienstbereiche"
@@ -22896,7 +22910,7 @@ msgstr "Missionare, Missionswerke und Unterstützungspläne."
 
 #. Label of the missionary (Link) field in DocType 'Cit Bulletin'
 #. Label of the missionary (Link) field in DocType 'Cit Expense'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:153
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:154
 #: churchit/cit_finances/doctype/cit_expense/cit_expense.json:150
 msgid "Missionary"
 msgstr "Missionar"
@@ -22932,11 +22946,11 @@ msgstr "Missionarsstatus"
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Sections'
 #. Settings'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:147
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:87
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:94
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:148
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:94
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:101
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/templates/print_formats/bulletin.html:204
+#: churchit/templates/print_formats/bulletin.html:217
 #: churchit/www/bulletins.html:33
 msgid "Missionary of the Week"
 msgstr "Missionar der Woche"
@@ -25307,7 +25321,7 @@ msgstr "{0} wird geöffnet. Beim ersten Mal kann das eine Minute dauern."
 
 #. Description of the 'Welcome Message' (Text Editor) field in DocType 'Cit
 #. Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:119
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:120
 msgid "Opens the inside of the bulletin."
 msgstr "Steht am Anfang der Innenseiten des Gemeindeblatts."
 
@@ -25354,11 +25368,11 @@ msgstr "Oder online aktualisieren:"
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
 #. Settings'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:185
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:51
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:54
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:186
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:52
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:55
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/templates/print_formats/bulletin.html:150
+#: churchit/templates/print_formats/bulletin.html:163
 #: churchit/www/bulletins.html:33
 msgid "Order of Worship"
 msgstr "Gottesdienstablauf"
@@ -26433,7 +26447,7 @@ msgid "Picked Up"
 msgstr "Abgeholt"
 
 #. Description of the 'Missionary' (Link) field in DocType 'Cit Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:150
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:151
 msgid "Picked automatically in turn from the missionaries currently supported. Change it here for this bulletin only."
 msgstr "Wird automatisch reihum aus den derzeit unterstützten Missionaren ausgewählt. Wenn Sie ihn hier ändern, gilt das nur für dieses Gemeindeblatt."
 
@@ -26829,13 +26843,13 @@ msgstr "Gebetsanliegen (anonym)"
 #. Settings'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:165
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:93
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:100
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:166
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:100
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:107
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:50
 #: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:19
-#: churchit/templates/print_formats/bulletin.html:169
+#: churchit/templates/print_formats/bulletin.html:182
 #: churchit/www/bulletins.html:33
 msgid "Prayer Requests"
 msgstr "Gebetsanliegen"
@@ -27210,7 +27224,7 @@ msgstr "Gedruckt"
 
 #. Description of the 'Cover Image' (Attach Image) field in DocType 'Cit
 #. Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:93
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:94
 msgid "Printed across the top of the front cover."
 msgstr "Wird oben über die ganze Breite des Titelblatts gedruckt."
 
@@ -27222,7 +27236,7 @@ msgstr "Wird unten auf jede Bescheinigung gedruckt. Gemeinden in den USA brauche
 
 #. Description of the 'Verse of the Week' (Data) field in DocType 'Cit
 #. Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:99
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:100
 msgid "Printed at the foot of the front cover, in the church's default translation."
 msgstr "Wird unten auf dem Titelblatt gedruckt, in der Standard-Bibelübersetzung der Gemeinde."
 
@@ -29270,7 +29284,7 @@ msgstr "Zweite"
 
 #. Label of the section_break_sections (Section Break) field in DocType 'Cit
 #. Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:173
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:174
 msgid "Sections"
 msgstr "Abschnitte"
 
@@ -29278,13 +29292,13 @@ msgstr "Abschnitte"
 #. Bulletin Settings'
 #. Label of the church_sections (Table) field in DocType 'Cit Bulletin
 #. Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:189
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:196
 msgid "Sections Per Church"
 msgstr "Abschnitte je Gemeinde"
 
 #. Description of the 'Default Sections' (Section Break) field in DocType 'Cit
 #. Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:39
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:40
 msgid "Sections switched on in each new Bulletin. Each Bulletin can still switch its own sections on or off."
 msgstr "Abschnitte, die in jedem neuen Gemeindeblatt eingeschaltet sind. In jedem Gemeindeblatt können Sie die Abschnitte trotzdem einzeln ein- oder ausschalten."
 
@@ -29611,9 +29625,9 @@ msgstr "Predigtdatum"
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Sections'
 #. Settings'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:250
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:111
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:118
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:257
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:118
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:125
 msgid "Sermon Handout Insert"
 msgstr "Predigt-Arbeitsblatt als Beilage"
 
@@ -29625,7 +29639,7 @@ msgid "Sermon Handouts"
 msgstr "Predigt-Arbeitsblätter"
 
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/templates/print_formats/bulletin.html:221
+#: churchit/templates/print_formats/bulletin.html:234
 #: churchit/www/bulletins.html:33 churchit/www/sermon.html:36
 msgid "Sermon Notes"
 msgstr "Predigtnotizen"
@@ -30130,7 +30144,7 @@ msgid "Show All Items"
 msgstr "Alle Posten anzeigen"
 
 #. Label of the share_announcements (Check) field in DocType 'Cit Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:141
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:142
 msgid "Show Announcements on the Website"
 msgstr "Ankündigungen auf der Website anzeigen"
 
@@ -30191,7 +30205,7 @@ msgstr "Im Verzeichnis anzeigen"
 #. Label of the publish (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_in_portal (Check) field in DocType 'Cit Group'
 #. Label of the show_in_portal (Check) field in DocType 'Cit Group Type'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:111
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:112
 #: churchit/cit_people/doctype/cit_group/cit_group.json:123
 #: churchit/cit_people/doctype/cit_group_type/cit_group_type.json:50
 msgid "Show in Portal"
@@ -30219,7 +30233,7 @@ msgstr "Telefon anzeigen"
 
 #. Description of the 'Show Announcements on the Website' (Check) field in
 #. DocType 'Cit Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:138
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:139
 msgid "Show the announcements, and nothing else from this bulletin, on the public Announcements page. Show in Portal must also be ticked."
 msgstr "Zeigt die Ankündigungen und sonst nichts aus diesem Gemeindeblatt auf der öffentlichen Seite „Ankündigungen“. „Im Portal anzeigen“ muss ebenfalls aktiviert sein."
 
@@ -30890,7 +30904,7 @@ msgid "Starts"
 msgstr "Beginnt"
 
 #. Description of the 'Prayer Requests' (Table) field in DocType 'Cit Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:162
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:163
 msgid "Starts with every open request that is not private. Remove or add rows for this bulletin."
 msgstr "Enthält zunächst alle offenen Gebetsanliegen, die nicht privat sind. Entfernen oder ergänzen Sie Zeilen für dieses Gemeindeblatt."
 
@@ -31356,8 +31370,8 @@ msgid "Switch light or dark mode"
 msgstr "Zwischen hellem und dunklem Modus wechseln"
 
 #. Name of a role
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:272
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:214
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:279
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:221
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:136
 #: churchit/cit_communications/doctype/cit_communication_purpose/cit_communication_purpose.json:47
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:220
@@ -32452,7 +32466,7 @@ msgstr "Der fällige Betrag ist {0}, nach Abzug eines Rabatts von {1}."
 msgid "The amount due is {0}."
 msgstr "Der fällige Betrag ist {0}."
 
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:81
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:82
 msgid "The announcements link to a private file, which visitors to the website cannot open. Remove it and add the image again, or untick Show Announcements on the Website."
 msgstr "Die Ankündigungen verlinken auf eine private Datei, die Besucher der Website nicht öffnen können. Entfernen Sie sie und fügen Sie das Bild erneut hinzu, oder deaktivieren Sie „Ankündigungen auf der Website anzeigen“."
 
@@ -33620,7 +33634,7 @@ msgstr "Die Einstellungen oben gelten für jede Gemeinde. Eine Zeile hier änder
 
 #. Description of the 'Sections Per Church' (Section Break) field in DocType
 #. 'Cit Bulletin Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:186
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:193
 msgid "The settings above apply to every church. Church Roles are shared, but each church prints its own people."
 msgstr "Die Einstellungen oben gelten für jede Gemeinde. Die Gemeinderollen gelten für alle Gemeinden, aber jede Gemeinde druckt ihre eigenen Personen."
 
@@ -34732,7 +34746,7 @@ msgstr "Anzahl der Verwendungen"
 #. Label of the title (Data) field in DocType 'Cit Question Set'
 #. Label of the title (Data) field in DocType 'Cit Sermon'
 #. Label of the title (Data) field in DocType 'Cit Sermon Handout'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:85
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:86
 #: churchit/cit_communications/doctype/cit_bulletin_prayer_request/cit_bulletin_prayer_request.json:28
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:30
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:36
@@ -35664,7 +35678,7 @@ msgstr "Bis zu {0} Personen"
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_people/doctype/cit_care_assignment/cit_care_assignment_list.js:14
 #: churchit/patches/after_install/templates/home.html:110
-#: churchit/templates/print_formats/bulletin.html:185
+#: churchit/templates/print_formats/bulletin.html:198
 #: churchit/www/bulletins.html:33 frontend/src/pages/events/SignUpTabs.vue:37
 msgid "Upcoming"
 msgstr "Demnächst"
@@ -35673,17 +35687,17 @@ msgstr "Demnächst"
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Sections'
 #. Settings'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:197
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:63
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:66
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:198
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:64
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:67
 msgid "Upcoming Events"
 msgstr "Kommende Veranstaltungen"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Sections'
 #. Settings'
-#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:117
-#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:142
+#: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:124
+#: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:149
 msgid "Upcoming Events (Days)"
 msgstr "Kommende Veranstaltungen (Tage)"
 
@@ -35985,7 +35999,7 @@ msgid "Verify Pickup"
 msgstr "Abholung prüfen"
 
 #. Label of the verse (Data) field in DocType 'Cit Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:102
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:103
 msgid "Verse of the Week"
 msgstr "Vers der Woche"
 
@@ -36464,19 +36478,19 @@ msgstr "Die Wochenkennzahlen halten die Zahlen jeder Woche fest, damit Sie sehen
 
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_website/web_template/church_welcome/church_welcome.html:7
-#: churchit/templates/print_formats/bulletin.html:145
+#: churchit/templates/print_formats/bulletin.html:158
 #: churchit/www/bulletins.html:33
 msgid "Welcome"
 msgstr "Willkommen"
 
 #. Label of the welcome (Text Editor) field in DocType 'Cit Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:122
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:123
 msgid "Welcome Message"
 msgstr "Begrüßungstext"
 
 #. Label of the section_break_text (Section Break) field in DocType 'Cit
 #. Bulletin'
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:116
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:117
 msgid "Welcome and Announcements"
 msgstr "Begrüßung und Ankündigungen"
 
@@ -38307,6 +38321,13 @@ msgstr "{0} Jahre"
 msgid "an AI app"
 msgstr "eine KI-App"
 
+#: churchit/cit_communications/print_format/bulletin/bulletin.json:1
+#: churchit/templates/print_formats/bulletin.html:106
+#: churchit/www/bulletins.html:33
+#, python-brace-format
+msgid "and {0} more"
+msgstr "und {0} weitere"
+
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.py:937
 msgid "another sign-up"
 msgstr "eine andere Anmeldung"
@@ -38371,7 +38392,7 @@ msgid "email address"
 msgstr "E-Mail-Adresse"
 
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/templates/print_formats/bulletin.html:172
+#: churchit/templates/print_formats/bulletin.html:185
 #: churchit/www/bulletins.html:33
 #, python-brace-format
 msgid "for {0}"
@@ -38745,7 +38766,7 @@ msgstr "{0} gehört zu einer anderen Gemeinde, daher kann nur diese Gemeinde die
 msgid "{0} belongs to another church, so only that church can log visits to them."
 msgstr "{0} gehört zu einer anderen Gemeinde. Daher kann nur diese Gemeinde Besuche bei dieser Person protokollieren."
 
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:39
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:40
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can make its bulletin."
 msgstr "{0} gehört zu einer anderen Gemeinde, daher kann nur diese Gemeinde das Gemeindeblatt dafür erstellen."
@@ -39211,7 +39232,7 @@ msgstr "{0} ist größer als {1} MB."
 msgid "{0} is listed twice. Please remove the duplicate {1}."
 msgstr "{0} ist zweimal aufgeführt. Bitte entfernen Sie die doppelte {1}."
 
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:53
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:54
 #, python-brace-format
 msgid "{0} is marked sensitive. Turn on Include Sensitive Missionaries in Bulletin Settings to feature them in a bulletin."
 msgstr "{0} ist als sensibel markiert. Schalten Sie „Sensible Missionare einbeziehen“ in den Gemeindeblatt-Einstellungen ein, um diesen Missionar in einem Gemeindeblatt vorzustellen."
@@ -39307,7 +39328,7 @@ msgstr "{0} ist keine Veranstaltungsvorlage."
 msgid "{0} is not an uploaded file."
 msgstr "{0} ist keine hochgeladene Datei."
 
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:71
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:72
 #, python-brace-format
 msgid "{0} is not approved for the prayer list and cannot be printed."
 msgstr "{0} ist nicht für die Gebetsliste genehmigt und kann nicht gedruckt werden."
@@ -39348,7 +39369,7 @@ msgstr "{0} ist keine Ihrer Gemeinden, daher können Sie ihre Bescheinigungen we
 msgid "{0} is not one of your churches."
 msgstr "{0} ist keine Ihrer Gemeinden."
 
-#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:65
+#: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.py:66
 #, python-brace-format
 msgid "{0} is not shared with the whole church and cannot be printed."
 msgstr "{0} ist nicht für die ganze Gemeinde freigegeben und kann nicht gedruckt werden."

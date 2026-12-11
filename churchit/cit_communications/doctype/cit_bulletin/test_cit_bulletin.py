@@ -9,6 +9,7 @@ from frappe.api.v1 import update_doc
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils import add_days
 
+from churchit.cit_communications.doctype.cit_bulletin import sections
 from churchit.cit_communications.doctype.cit_bulletin.cit_bulletin import (
 	SECTION_FIELDS,
 	download_pdf,
@@ -23,6 +24,7 @@ from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
 	ensure_user,
+	make_address,
 	make_event,
 	make_person,
 	make_translation,
@@ -365,6 +367,83 @@ class TestBulletin(FrappeTestCase):
 		self.make_bulletin(announcements=announcements)
 		with self.assertRaises(frappe.ValidationError):
 			self.make_bulletin(announcements=announcements, share_announcements=1)
+
+
+class TestBulletinGroups(RollbackEachTest):
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		cls.event = make_event("_Test Groups Service", start_date=EVENT_DATE)
+
+	def make_bulletin(self):
+		return frappe.get_doc({"doctype": "Cit Bulletin", "event": self.event.name}).insert(
+			ignore_permissions=True
+		)
+
+	def make_group(self, group_name, **values):
+		open_to_visitors = {"public": 1, "show_in_portal": 1, "status": "Active"}
+		return frappe.get_doc(
+			{"doctype": "Cit Group", "group_name": group_name, **open_to_visitors, **values}
+		).insert(ignore_permissions=True)
+
+	def make_schedule(self, group, **values):
+		rule = {"repeat_frequency": "Weekly", "repeat_day_of_week": "Tuesday", "start_time": "19:00:00"}
+		return make_event("_Test Group Schedule", group=group.name, auto_repeat=1, **{**rule, **values})
+
+	def get_rows(self, bulletin):
+		return {row.name: row.when for row in bulletin.groups.rows}
+
+	def test_groups_list_the_groups_open_to_visitors_with_when_they_meet(self):
+		study = self.make_group("_Test Bulletin Bible Study")
+		self.make_schedule(study, address=make_address("_Test Smith Home").name)
+		self.make_group("_Test Bulletin No Schedule")
+		self.make_group("_Test Bulletin Private Group", public=0)
+		self.make_group("_Test Bulletin Staff Group", show_in_portal=0)
+		self.make_group("_Test Bulletin Old Group", status="Inactive")
+
+		rows = self.get_rows(self.make_bulletin())
+
+		self.assertEqual(rows["_Test Bulletin Bible Study"], "Weekly on Tuesday at 7:00 PM")
+		self.assertIsNone(rows["_Test Bulletin No Schedule"])
+		for name in (
+			"_Test Bulletin Private Group",
+			"_Test Bulletin Staff Group",
+			"_Test Bulletin Old Group",
+		):
+			self.assertNotIn(name, rows)
+
+	def test_a_schedule_that_ended_before_the_bulletin_is_left_out(self):
+		group = self.make_group("_Test Bulletin Ended Group")
+		self.make_schedule(group, start_date=add_days(EVENT_DATE, -60), repeat_until=add_days(EVENT_DATE, -1))
+
+		self.assertIsNone(self.get_rows(self.make_bulletin())["_Test Bulletin Ended Group"])
+
+	def test_groups_past_the_most_are_counted_not_named(self):
+		with patch.object(sections, "MOST_GROUPS", 2):
+			before = self.make_bulletin().groups
+			self.make_group("_Test Bulletin Extra One")
+			self.make_group("_Test Bulletin Extra Two")
+			self.make_group("_Test Bulletin Extra Three")
+			groups = self.make_bulletin().groups
+
+		self.assertEqual(len(groups.rows), 2)
+		self.assertEqual(groups.more, before.more + len(before.rows) + 3 - 2)
+
+	def test_the_print_shows_when_a_group_meets_and_never_where(self):
+		group = self.make_group("_Test Bulletin Printed Group")
+		self.make_schedule(group, address=make_address("_Test Jones Home").name)
+		bulletin = self.make_bulletin()
+
+		html = frappe.get_print("Cit Bulletin", bulletin.name, "Bulletin")
+
+		self.assertIn("_Test Bulletin Printed Group", html)
+		self.assertIn("Weekly on Tuesday at 7:00 PM", html)
+		self.assertNotIn("_Test Jones Home", html)
+
+		bulletin.db_set("show_groups", 0)
+		self.assertNotIn(
+			"_Test Bulletin Printed Group", frappe.get_print("Cit Bulletin", bulletin.name, "Bulletin")
+		)
 
 
 class TestBulletinChurches(RollbackEachTest):
