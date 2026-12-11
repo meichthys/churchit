@@ -969,6 +969,19 @@ _SAMPLE_USERS = (
 )
 
 
+@frappe.whitelist(allow_guest=True, methods=["GET"])
+def get_demo_login() -> dict:
+	"""The demo login that the sample data made, for the login page to fill in. Reads only.
+
+	Empty unless the demo@demo.com login exists and is enabled, so a site shows it only while its
+	sample data is loaded: deleting the sample data deletes the login. The password is the one the
+	README and churchit.app publish, and each sample data run sets it again.
+	"""
+	if not frappe.db.get_value("User", _DEMO_EMAIL, "enabled"):
+		return {}
+	return {"email": _DEMO_EMAIL, "password": _DEMO_PASSWORD}
+
+
 def _create_sample_users(people):
 	"""Create the demo login accounts and link each to its Person."""
 	for email, person, role_profile in _SAMPLE_USERS:

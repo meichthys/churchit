@@ -212,6 +212,20 @@ class TestSampleDataLoader(FrappeTestCase):
 			sample_data._DEMO_EMAIL,
 		)
 
+	def test_the_login_page_gets_the_demo_login_while_it_is_enabled(self):
+		self.assertEqual(
+			sample_data.get_demo_login(),
+			{"email": sample_data._DEMO_EMAIL, "password": sample_data._DEMO_PASSWORD},
+		)
+
+	def test_the_login_page_gets_nothing_once_the_demo_login_is_disabled_or_gone(self):
+		frappe.db.set_value("User", sample_data._DEMO_EMAIL, "enabled", 0)
+		self.addCleanup(frappe.db.set_value, "User", sample_data._DEMO_EMAIL, "enabled", 1)
+		self.assertEqual(sample_data.get_demo_login(), {})
+
+		with patch.object(sample_data, "_DEMO_EMAIL", "_test-no-demo@example.com"):
+			self.assertEqual(sample_data.get_demo_login(), {})
+
 	def test_demo_logins_are_linked_to_their_person(self):
 		for email, person, _role_profile in sample_data._SAMPLE_USERS:
 			self.assertTrue(frappe.db.exists("User", email), f"{email} was not created")
