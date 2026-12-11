@@ -617,6 +617,10 @@ NAME_CHECK_EXEMPT = {
 	"churchit.ics.get_public_calendar": (
 		"a guest feed; it lists a ministry's Events only when the Ministry is published"
 	),
+	"churchit.portal.giving.get_statement": (
+		"a portal member holds no Giving Statement read; it opens only a name among the session person's "
+		"own and household statements (get_own_statements)"
+	),
 	"churchit.scripture.get_books": TRANSLATION,
 	"churchit.scripture.get_chapter": TRANSLATION,
 	"churchit.scripture.get_passage": TRANSLATION,

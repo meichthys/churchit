@@ -35,7 +35,7 @@
 										size="lg"
 										icon-left="lucide-printer"
 										:label="__('Open to print')"
-										@click="open(statement.name)"
+										:route="`/statements/${encodeURIComponent(statement.name)}`"
 									/>
 								</template>
 							</IndexRow>
@@ -84,10 +84,5 @@ function years(items: Statement[]) {
 		else groups.push({ year, items: [statement] });
 	}
 	return groups;
-}
-
-/** The printable statement is a website page, so it loads whole. */
-function open(name: string) {
-	window.location.href = `/statements?name=${encodeURIComponent(name)}`;
 }
 </script>

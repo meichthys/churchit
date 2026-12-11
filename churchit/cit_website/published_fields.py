@@ -87,7 +87,7 @@ GUEST_EVENT = re.compile(
 )
 # Imports worth following: this app's own code, and the framework page a www/ page delegates to.
 IMPORTED_NAMES = re.compile(r"^from\s+((?:churchit|frappe\.www)[\w.]*)\s+import\s+(\([^)]*\)|.+)$", re.M)
-INCLUDED_TEMPLATE = re.compile(r"""\{%-?\s*include\s+["'](churchit/[^"']+)["']""")
+INCLUDED_TEMPLATE = re.compile(r"""(?:\{%-?\s*include\s+|render_template\(\s*)["'](churchit/[^"']+)["']""")
 
 # Attribute reads on these never name a field of a record.
 NON_RECORD_BASES = ("context", "frappe", "self")

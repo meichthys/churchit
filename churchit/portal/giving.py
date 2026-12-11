@@ -138,6 +138,25 @@ def get_statements() -> dict:
 	}
 
 
+@frappe.whitelist(methods=["GET"])
+def get_statement(name: str) -> dict:
+	"""One of the member's own statements, drawn as the printed statement. Reads only."""
+	person = require_person()
+	require_page("statements")
+
+	own = frappe.db.get_value("Cit Person", person, ["name", "family"], as_dict=True)
+	if name not in {row.name for row in get_own_statements(own)}:
+		frappe.throw(_("This giving statement is not yours."), frappe.PermissionError)
+
+	statement = frappe.get_doc("Cit Giving Statement", name)
+	return {
+		"title": statement.title,
+		"html": frappe.render_template(
+			"churchit/templates/includes/giving_statement_body.html", {"doc": statement}
+		),
+	}
+
+
 def get_own_statements(person):
 	"""Statements addressed to *person*, plus their household's."""
 	or_filters = {"person": person.name}
