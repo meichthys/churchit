@@ -73,9 +73,11 @@ _DELETE_STEPS = [
 	(False, "Cit Song", {}),
 	(False, "Cit Prayer", {}),
 	(True, "Cit Fund Transfer", {}),
+	(False, "Cit Ministry Team Assignment", {}),
 	(False, "Cit Ministry Team Position", {}),
 	(False, "Cit Ministry", {"ministry_name": ["!=", "General"]}),
 	(False, "Cit Group Join Request", {}),
+	(False, "Cit Group File", {}),
 	(False, "Cit Group", {}),
 	(False, "Cit Belief", {}),
 	(False, "Cit Sermon", {}),
@@ -226,6 +228,7 @@ def _create_sample_data():
 	_set_sample_fund_goal(funds)
 	_create_budget(expense_types)
 	_create_pledges(people, funds)
+	_create_demo_pledge_gifts(people, funds)
 	_create_demo_giving_statement(people)
 	_create_form(people)
 
@@ -259,9 +262,11 @@ def _create_sample_data():
 	groups = _create_groups(people, group_roles)
 	_create_group_join_request(people, groups)
 	_create_group_meetings(groups)
+	_create_group_file(groups)
 
 	_create_ministries(groups)
 	_create_ministry_team_positions(people)
+	_create_demo_serving(people)
 
 	_create_fund_transfers(funds)
 
@@ -967,6 +972,19 @@ _SAMPLE_USERS = (
 	(_CHURCH_MEMBER_EMAIL, "James Wilson", "Church User"),
 	(_DEMO_EMAIL, "Demo User", "Church User"),
 )
+
+
+@frappe.whitelist(allow_guest=True, methods=["GET"])
+def get_demo_login() -> dict:
+	"""The demo login that the sample data made, for the login page to fill in. Reads only.
+
+	Empty unless the demo@demo.com login exists and is enabled, so a site shows it only while its
+	sample data is loaded: deleting the sample data deletes the login. The password is the one the
+	README and churchit.app publish, and each sample data run sets it again.
+	"""
+	if not frappe.db.get_value("User", _DEMO_EMAIL, "enabled"):
+		return {}
+	return {"email": _DEMO_EMAIL, "password": _DEMO_PASSWORD}
 
 
 def _create_sample_users(people):
@@ -1775,6 +1793,37 @@ def _create_pledges(people, funds):
 		)
 
 
+def _create_demo_pledge_gifts(people, funds):
+	"""Two recent gifts from Demo User to the New Roof fund, so the demo login's Pledges page shows progress."""
+	demo = people.get("Demo User")
+	if not demo:
+		return
+	check = _resolve_link("Cit Payment Type", "type", "Check")
+	for day_offset, check_number in ((-14, "1041"), (-7, "1042")):
+		date = _near_datetime(day_offset, "10:45:00")
+		if frappe.db.exists("Cit Collection", {"date": date}):
+			continue
+		doc = frappe.get_doc(
+			{
+				"doctype": "Cit Collection",
+				"date": date,
+				"notes": "New Roof gift.",
+				"expected_total": 25,
+				"donations": [
+					{
+						"amount": 25,
+						"payment_type": check,
+						"fund": funds["Building"],
+						"person": demo,
+						"check_number": check_number,
+					}
+				],
+			}
+		)
+		doc.insert(ignore_permissions=True)
+		doc.submit()
+
+
 def _create_form(people):
 	"""A form on the website, and Rachel's answers to it."""
 	question_set = _insert_if_missing(
@@ -1882,6 +1931,23 @@ def _create_prayer_requests(people):
 			"request": "Asking for wisdom and patience as I take on new responsibilities at work this month.",
 			"visibility": "Whole Church",
 			"owner": _DEMO_EMAIL,
+		},
+		# The community prayer list shows these to every member, the demo login included.
+		{
+			"title": "Mission Trip to Guatemala",
+			"status": _status["Requested"],
+			"type": _type["Salvation"],
+			"requestor": people["Robert Johnson"],
+			"request": "Our team leaves next month to help build a church in Guatemala. Pray for safe travel, good health and open hearts in the villages we visit.",
+			"visibility": "Whole Church",
+		},
+		{
+			"title": "A New Job for Rachel",
+			"status": _status["Being Prayed For"],
+			"type": _type["Unspoken"],
+			"requestor": people["Rachel Cooper"],
+			"request": "I have two interviews this week. Please pray that the Lord would open the right door and give me peace while I wait.",
+			"visibility": "Whole Church",
 		},
 	]
 	for req in requests:
@@ -2071,6 +2137,17 @@ def _create_care_requests(people):
 			"preferred_contact": "Phone",
 			"resolution_notes": "Met twice and connected with the grief support group. Doing better.",
 		},
+		{
+			# The demo portal login shows this request on its Care Requests page.
+			"person": people["Demo User"],
+			"submitted_on": _near_date(-3),
+			"category": "Meal Help",
+			"urgency": "Low",
+			"status": "Triaged",
+			"description": "Home from the hospital after a short stay. A meal or two this week would be a great help.",
+			"preferred_contact": "Text",
+			"owner": _DEMO_EMAIL,
+		},
 	]
 
 	for request in requests:
@@ -2078,9 +2155,14 @@ def _create_care_requests(people):
 			"Cit Care Request", {"person": request["person"], "submitted_on": request["submitted_on"]}
 		):
 			continue
+		owner = request.pop("owner", None)
 		# Quiet: the New Care Request notification would leave a Communication that the delete keeps.
 		with _as_quiet_import():
-			frappe.new_doc("Cit Care Request").update(request).insert(ignore_permissions=True)
+			doc = frappe.new_doc("Cit Care Request").update(request)
+			doc.insert(ignore_permissions=True)
+		if owner and frappe.db.exists("User", owner):
+			# The portal's Care Requests page filters by owner.
+			doc.db_set("owner", owner, update_modified=False)
 
 
 # ---------------------------------------------------------------------------
@@ -2227,6 +2309,16 @@ def _create_alms_requests(people):
 			"amount": 150,
 			"description": "Unexpected car repair needed to get to work. Requesting help with the repair bill.",
 		},
+		{
+			# The demo portal login shows this request on its Benevolence page.
+			"status": "Pending",
+			"recipient_type": "Cit Person",
+			"recipient": people["Demo User"],
+			"requestor": people["Demo User"],
+			"amount": 120,
+			"description": "My hours were cut this month and I am short on the water bill. Any help with it would be a blessing.",
+			"owner": _DEMO_EMAIL,
+		},
 	]
 	for req in requests:
 		existing = frappe.db.exists(
@@ -2238,8 +2330,13 @@ def _create_alms_requests(people):
 		)
 		if existing:
 			continue
+		owner = req.pop("owner", None)
 		with _as_quiet_import():
-			frappe.new_doc("Cit Alms Request").update(req).insert(ignore_permissions=True)
+			doc = frappe.new_doc("Cit Alms Request").update(req)
+			doc.insert(ignore_permissions=True)
+		if owner and frappe.db.exists("User", owner):
+			# The portal's Benevolence page filters by owner.
+			doc.db_set("owner", owner, update_modified=False)
 
 
 # ---------------------------------------------------------------------------
@@ -2447,6 +2544,15 @@ def _create_event_sign_ups(people, sign_up_items):
 			"attending": 1,
 			"items": [
 				{"item": sign_up_items["Desserts"], "quantity_needed": 1},
+			],
+		},
+		{
+			# The demo portal login shows this sign-up on its Sign-Ups page.
+			"event": picnic,
+			"person": people["Demo User"],
+			"attending": 1,
+			"items": [
+				{"item": sign_up_items["Paper Products"], "quantity_needed": 1},
 			],
 		},
 	]
@@ -3026,6 +3132,33 @@ def _create_group_meetings(groups):
 		)
 
 
+def _create_group_file(groups):
+	"""A reading plan for the Men's Bible Study, so the demo login's Group Files page is not empty.
+
+	Files of a group are private, so it is a small private text file. Deleting the Group File deletes it.
+	"""
+	group = groups["Men's Bible Study"]
+	if frappe.db.exists("Cit Group File", {"group": group, "title": "Romans Reading Plan"}):
+		return
+	plan = frappe.get_doc(
+		{
+			"doctype": "File",
+			"file_name": "romans-reading-plan.txt",
+			"is_private": 1,
+			"content": "Romans Reading Plan\n\nWeek 1: Romans 1 to 3\nWeek 2: Romans 4 to 6\nWeek 3: Romans 7 and 8\n"
+			"Week 4: Romans 9 to 11\nWeek 5: Romans 12 to 14\nWeek 6: Romans 15 and 16\n",
+		}
+	).insert(ignore_permissions=True)
+	frappe.get_doc(
+		{
+			"doctype": "Cit Group File",
+			"title": "Romans Reading Plan",
+			"group": group,
+			"attached_file": plan.file_url,
+		}
+	).insert(ignore_permissions=True)
+
+
 # ---------------------------------------------------------------------------
 # Ministries
 # ---------------------------------------------------------------------------
@@ -3073,6 +3206,32 @@ def _create_ministry_team_positions(people):
 		ministry=ministry,
 		description="Runs the sound board during Sunday services.",
 		people=[{"person": demo, "max_times_per_month": 2}],
+	)
+
+
+def _create_demo_serving(people):
+	"""Demo User is asked to run the sound desk at the Evening Service, so the Serving page has a request to answer.
+
+	The request counts as already asked and reminded, so the daily team job sends no email for it.
+	"""
+	demo = people.get("Demo User")
+	position = frappe.db.get_value("Cit Ministry Team Position", {"position_name": "Sound Desk"}, "name")
+	event = frappe.db.get_value("Cit Event", {"event_name": "Evening Service"}, "name")
+	if not demo or not position or not event:
+		return
+	name = _insert_if_missing(
+		"Cit Ministry Team Assignment",
+		{"event": event, "position": position, "person": demo},
+		event=event,
+		position=position,
+		person=demo,
+		status="Pending",
+	)
+	frappe.db.set_value(
+		"Cit Ministry Team Assignment",
+		name,
+		{"requested_on": _near_datetime(-1), "reminded_on": _near_datetime(-1)},
+		update_modified=False,
 	)
 
 
@@ -3810,13 +3969,28 @@ def _create_room_bookings(rooms, people):
 			"status": "Requested",
 			"event": an_event,
 		},
+		{
+			# The demo portal login shows this request on its Room Requests page.
+			# Mary approves this room, so the request waits for a sample login.
+			"room": rooms.get("Main Auditorium"),
+			"requester": people.get("Demo User"),
+			"purpose": "Practice for the youth music night",
+			"start_datetime": _near_datetime(9, "18:30:00"),
+			"end_datetime": _near_datetime(9, "19:30:00"),
+			"status": "Requested",
+			"owner": _DEMO_EMAIL,
+		},
 	]
 	for b in bookings:
 		if not b.get("room") or not b.get("requester"):
 			continue
 		if frappe.db.exists("Cit Room Booking", {"room": b["room"], "start_datetime": b["start_datetime"]}):
 			continue
-		frappe.get_doc({"doctype": "Cit Room Booking", **b}).insert(ignore_permissions=True)
+		owner = b.pop("owner", None)
+		doc = frappe.get_doc({"doctype": "Cit Room Booking", **b}).insert(ignore_permissions=True)
+		if owner and frappe.db.exists("User", owner):
+			# A member reads only the room requests they made.
+			doc.db_set("owner", owner, update_modified=False)
 
 
 # ---------------------------------------------------------------------------

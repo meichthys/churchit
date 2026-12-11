@@ -44,9 +44,41 @@
 		});
 	}
 
-	if (document.readyState === "loading") {
-		document.addEventListener("DOMContentLoaded", enhance);
-	} else {
+	// While the sample data is loaded, as on the public demo, fill in its demo login,
+	// so a visitor does not have to find the credentials in the README.
+	function fill_demo_login() {
+		const email = document.getElementById("login_email");
+		const password = document.getElementById("login_password");
+		if (!email || !password || email.value || password.value) return;
+		frappe
+			.call({
+				method: "churchit.setup.sample_data.get_demo_login",
+				type: "GET",
+			})
+			.then((r) => {
+				const login = r.message || {};
+				if (!login.email || email.value || password.value) return;
+				email.value = login.email;
+				password.value = login.password;
+				const note = document.createElement("p");
+				note.className = "text-base text-ink-gray-5 mb-0";
+				note.textContent = __(
+					"This is a demo site. The demo login is filled in for you.",
+				);
+				email
+					.closest("form")
+					.insertAdjacentElement("beforebegin", note);
+			});
+	}
+
+	function start() {
 		enhance();
+		fill_demo_login();
+	}
+
+	if (document.readyState === "loading") {
+		document.addEventListener("DOMContentLoaded", start);
+	} else {
+		start();
 	}
 })();

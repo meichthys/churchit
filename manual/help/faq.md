@@ -21,7 +21,7 @@ Open the form, click **...** at the top right and choose **Take the Tour**. The 
 
 **Where are Frappe's own tools?**
 
-Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The **Settings** sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). To hide a module that your church does not use, untick it in **Churchit Features**.
+Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The **Settings** sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in **Churchit Features**.
 
 **What is in the sample data, and how do I remove it?**
 

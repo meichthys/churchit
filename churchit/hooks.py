@@ -313,8 +313,9 @@ on_session_creation = [
 
 setup_wizard_requires = "/assets/churchit/js/setup_wizard.js"
 
-# The Bible translations come first, so the sample data reads the default one.
+# The church gets its name first, then the Bible translations, so the sample data reads the default one.
 setup_wizard_complete = [
+	"churchit.setup.setup_wizard.setup_wizard_complete",
 	"churchit.cit_study.bible_catalog.setup_wizard_complete",
 	"churchit.setup.sample_data.setup_wizard_complete",
 ]

@@ -21,6 +21,8 @@ The Smith family serves in Kenya with a mission agency, and your church gives th
 3. Pick the **Status**. A new missionary starts as Active.
 4. Fill in the tabs that you need (see below), then save.
 
+The setup wizard of a new site has a **Missionaries You Support** step. Each row with a name there becomes an Active missionary with its agency, country and email. The website shows none of them until you tick **Publish** on each one. Tick **Sensitive** there for a missionary who serves where it is unsafe to be named.
+
 The form has these tabs:
 
 - **Details**: the Status, the Agency, the photo, the **Mission Statement**, the Publish and Sensitive boxes, the **People** table, and the **Field Location** with the **Country** and the map pin. The Mission Statement is one or two sentences about their work. The bulletin and the Church Directory print it under the missionary's name.
