@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 11:22+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: sw\n"
@@ -529,8 +529,8 @@ msgstr "- <b>Taarifa za mawasiliano</b>: majedwali ya <b>Barua pepe</b>, <b>Namb
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>Unda data ya mfano</b> huongeza watu, familia, mifuko na rekodi nyingine za kubuni kwenye kanisa lako, na akaunti za majaribio zinazotumia anwani yao ya barua pepe kama nenosiri."
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -6867,8 +6867,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Kile ambacho AI ha
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">Futa data zote</span><br>Futa data zote pia hufuta rekodi ulizoongeza wewe mwenyewe. Ondoa data ya mfano kabla kanisa halijaanza kutumia tovuti. Usitumie data ya mfano kwenye tovuti ambayo watu wanaweza kuifikia kutoka mtandaoni, kwa sababu kila akaunti ya maonyesho ina anwani yake ya barua pepe kama nenosiri lake."
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -7753,7 +7753,7 @@ msgstr "Kanisa tawi linaloacha tupu <b>Jina rasmi</b>, <b>Namba ya utambulisho w
 
 #. Description of the 'Triggers' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:86
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:84
 msgid "A card starts by itself when one of these happens to a person. A person has one open card on a workflow at a time."
 msgstr "Kadi huanza yenyewe mojawapo ya haya inapomtokea mtu. Mtu ana kadi moja iliyo wazi kwenye mtiririko kwa wakati mmoja."
 
@@ -7944,12 +7944,12 @@ msgid "A fill-in-the-blank outline of a sermon for listeners, printed as the ser
 msgstr "Muhtasari wa mahubiri wenye nafasi za kujaza kwa ajili ya wasikilizaji, unaochapishwa kama karatasi ya madokezo ya mahubiri ndani ya Kijarida. Weka neno au kifungu cha maneno ndani ya mabano ya mraba, kama [neema], ili kichapishwe kama nafasi tupu."
 
 #. Description of the 'Handout' (Link) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:128
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:127
 msgid "A fill-in-the-blank outline printed as the sermon notes insert of a Bulletin. To start one from the notes, use Actions, Create Handout."
 msgstr "Muhtasari wenye nafasi za kujaza unaochapishwa kama karatasi ya madokezo ya mahubiri ndani ya Kijarida. Ili kuanza mmoja kutoka kwenye madokezo, tumia Vitendo, Unda karatasi ya mahubiri."
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:5
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:4
 msgid "A follow-up process: the steps a person moves through, and who handles each one. Cards can start on it by themselves."
 msgstr "Mchakato wa ufuatiliaji: hatua ambazo mtu hupitia, na nani anashughulikia kila moja. Kadi zinaweza kuanza ndani yake zenyewe."
 
@@ -8312,12 +8312,12 @@ msgid "A pastoral visitation record (hospital, home, phone, or care call)."
 msgstr "Rekodi ya ziara ya kichungaji (hospitali, nyumbani, simu, au simu ya utunzaji)."
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:5
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:4
 msgid "A path people take through the life of the church, such as from a first visit to serving. Each step is a smart list: a person has done the step when they are on its list. The Pathway Progress report shows where each person is."
 msgstr "Njia ambayo watu hupitia katika maisha ya kanisa, kama kutoka kuhudhuria kwa mara ya kwanza hadi kuhudumu. Kila hatua ni orodha mahiri: mtu amekamilisha hatua akiwa kwenye orodha yake. Ripoti ya Maendeleo kwenye njia za ukuaji inaonyesha kila mtu yuko wapi."
 
 #. Description of a DocType
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:6
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:5
 msgid "A payee (vendor) for Expense records."
 msgstr "Mpokeaji malipo kwa rekodi za Gharama."
 
@@ -8605,7 +8605,7 @@ msgid "A sermon belongs to its church. Tick <b>Shared with All Churches</b> to s
 msgstr "Mahubiri ni ya kanisa lake. Teua <b>Imeshirikiwa na makanisa yote</b> ili kuyaonyesha kwenye tovuti na kwenye podikasti ya kila kanisa. Ukurasa wa mahubiri ya kanisa ambalo halijawekwa hadharani unaonyesha \"Ukurasa haukupatikana\"."
 
 #. Description of a DocType
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:6
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:5
 msgid "A sermon series (e.g., 'Romans', 'Sermon on the Mount', 'Advent 2025')."
 msgstr "Mfululizo wa mahubiri (k.m. 'Warumi', 'Mahubiri ya Mlimani', 'Majilio 2025')."
 
@@ -8875,7 +8875,7 @@ msgstr "AI inaandaa maandishi mbadala (alt text) na maelezo tu kwa ukurasa uliow
 msgid "AI explains only churchit's script reports."
 msgstr "AI inaeleza tu ripoti za script za Churchit."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "Vipengele vya AI"
 
@@ -9081,7 +9081,7 @@ msgstr "Mambo ya kutekeleza: {0}"
 #. Group in Cit Follow-up Card's connections
 #. Group in Cit Follow-up Workflow's connections
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:164
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:128
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:126
 msgid "Action Runs"
 msgstr "Utekelezaji wa vitendo"
 
@@ -9107,7 +9107,7 @@ msgstr "Mambo ya kutekeleza"
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.js:91
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:194
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:220
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:100
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:98
 #: churchit/cit_people/doctype/cit_group/cit_group.js:26
 #: churchit/cit_people/doctype/cit_group/cit_group.js:41
 #: churchit/cit_people/doctype/cit_person/cit_person.js:133
@@ -9127,11 +9127,11 @@ msgstr "Vitendo > Weka kikomo cha kuingia kwa {0} kinabadilisha hilo."
 #. Option for the 'Status' (Select) field in DocType 'Cit Counseling Case'
 #. Option for the 'Status' (Select) field in DocType 'Cit Ministry'
 #. Label of the is_active (Check) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:99
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:97
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor_list.js:10
 #: churchit/cit_ministries/doctype/cit_counseling_case/cit_counseling_case.json:81
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:81
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:49
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:47
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction_list.js:16
 msgid "Active"
 msgstr "Amilifu"
@@ -9608,7 +9608,7 @@ msgstr "Watu {0} wameongezwa kwenye {1}."
 #. Label of the address (Link) field in DocType 'Cit Event'
 #. Label of the address (Link) field in DocType 'Cit Location'
 #. Label of the address (Link) field in DocType 'Cit Postal Address'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:118
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:116
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:119
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:270
 #: churchit/cit_operations/doctype/cit_location/cit_location.json:78
@@ -9893,10 +9893,6 @@ msgstr "Mahitaji yote ya maombi"
 msgid "All sermons"
 msgstr "Mahubiri yote"
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "Taarifa zote"
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
@@ -10057,8 +10053,7 @@ msgstr "Imerekebishwa kutoka"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -10232,7 +10227,7 @@ msgid "An https link to join online. Guests see it on the public calendar when t
 msgstr "Kiungo cha https cha kujiunga mtandaoni. Wageni wanakiona kwenye kalenda ya umma shughuli inapowekwa hadharani."
 
 #. Description of the 'Video Link' (Data) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:120
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:119
 msgid "An https link to the sermon video on Let's Church, YouTube or PeerTube. The sermon's web page plays it. Any other https link is shown as a link."
 msgstr "Kiungo cha https cha video ya mahubiri kwenye Let's Church, YouTube au PeerTube. Ukurasa wa wavuti wa mahubiri unaicheza. Kiungo kingine chochote cha https kinaonyeshwa kama kiungo."
 
@@ -11096,7 +11091,7 @@ msgstr "Kicheza sauti"
 #. Label of the audio_recording (Attach) field in DocType 'Cit Meeting Minutes'
 #. Label of the audio_recording (Attach) field in DocType 'Cit Sermon'
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:134
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:117
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:116
 msgid "Audio Recording"
 msgstr "Rekodi ya sauti"
 
@@ -11165,7 +11160,7 @@ msgstr "Unda upya kiotomatiki"
 
 #. Label of the automation_tab (Tab Break) field in DocType 'Cit Follow-up
 #. Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:111
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:109
 msgid "Automation"
 msgstr "Uendeshaji otomatiki"
 
@@ -11627,7 +11622,7 @@ msgid "Bm"
 msgstr "Bm"
 
 #. Label of the kanban_board (Link) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:65
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:63
 msgid "Board"
 msgstr "Ubao"
 
@@ -11968,7 +11963,7 @@ msgstr "Je, unaweza kuhudumu?"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12103,7 +12098,7 @@ msgstr "Usomaji wa kadi"
 #. Verification'
 #. Group in Cit Follow-up Workflow's connections
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:92
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:123
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:121
 msgid "Cards"
 msgstr "Kadi"
 
@@ -12499,7 +12494,7 @@ msgid "Check this to show this missionary on the public website."
 msgstr "Teua hii ili kumwonyesha mmisionari huyu kwenye tovuti ya umma."
 
 #. Description of the 'Publish' (Check) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:108
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:107
 msgid "Check this to show this sermon on the public website."
 msgstr "Teua hii ili kuonyesha mahubiri haya kwenye tovuti ya umma."
 
@@ -12788,12 +12783,12 @@ msgid "Choose a person"
 msgstr "Chagua mtu"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "Chagua picha iliyo chini ya MB 5."
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "Chagua picha."
 
@@ -13028,7 +13023,7 @@ msgstr "Watu waliochaguliwa"
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:62
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:36
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:33
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:43
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:41
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:38
 #: churchit/cit_foundations/report/churches/churches.py:21
 #: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:28
@@ -13058,12 +13053,12 @@ msgstr "Watu waliochaguliwa"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:111
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:50
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:71
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:40
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:38
 #: churchit/cit_people/doctype/cit_group/cit_group.json:107
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:49
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:56
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:47
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:31
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:29
 #: churchit/cit_people/doctype/cit_person/cit_person.json:153
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:46
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:39
@@ -13081,9 +13076,9 @@ msgstr "Watu waliochaguliwa"
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:65
 #: churchit/cit_setup/sidebar/settings/settings.json:34
 #: churchit/cit_setup/workspace/settings/settings.json:42
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:52
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:51
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:30
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:40
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:38
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:46
 #: churchit/cit_website/web_template/church_visit/church_visit.html:15
 #: churchit/public/js/church_utils.js:20 churchit/public/js/web_form_qr.js:20
@@ -13203,7 +13198,7 @@ msgstr "Sehemu za kanisa"
 #: churchit/cit_finances/doctype/cit_payment_type/cit_payment_type.json:90
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:129
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:123
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:185
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:183
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:329
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:278
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1154
@@ -13219,7 +13214,7 @@ msgstr "Watumiaji wa Fedha za kanisa (wasifu wa majukumu wa Church Treasurer) na
 #. Name of a role
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:261
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:232
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:186
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:184
 #: churchit/cit_people/doctype/cit_skill/cit_skill.json:94
 msgid "Church Follow-up"
 msgstr "Ufuatiliaji wa kanisa"
@@ -13303,7 +13298,7 @@ msgstr "Maisha ya kanisa"
 #: churchit/cit_finances/doctype/cit_payment_type/cit_payment_type.json:78
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:116
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:110
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:173
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:171
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:113
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:318
 #: churchit/cit_ministries/doctype/cit_case_type/cit_case_type.json:58
@@ -13346,7 +13341,7 @@ msgstr "Maisha ya kanisa"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:200
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:114
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:198
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:161
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:159
 #: churchit/cit_people/doctype/cit_group/cit_group.json:275
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:90
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:122
@@ -13360,7 +13355,7 @@ msgstr "Maisha ya kanisa"
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:141
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:65
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:99
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:87
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:85
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:256
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:212
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1081
@@ -13388,9 +13383,9 @@ msgstr "Maisha ya kanisa"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:168
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:163
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:103
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:223
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:222
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:93
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:146
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:144
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:136
 msgid "Church Manager"
 msgstr "Msimamizi wa kanisa"
@@ -13491,9 +13486,9 @@ msgstr "Watumiaji wa Church Office wanaandika Barua pepe za kanisa na vijarida. 
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:247
 #: churchit/cit_people/doctype/cit_connection_card_interest/cit_connection_card_interest.json:74
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:219
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:175
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:173
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:116
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:101
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:99
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1169
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:158
 #: churchit/cit_people/doctype/cit_visitation_log/cit_visitation_log.json:161
@@ -13534,14 +13529,14 @@ msgstr "Watumiaji wa Utunzaji wa kichungaji wa kanisa, Msimamizi wa kanisa na Ms
 #: churchit/cit_people/doctype/cit_family/cit_family.json:219
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:120
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:209
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:169
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:167
 #: churchit/cit_people/doctype/cit_group/cit_group.json:295
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:102
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:132
 #: churchit/cit_people/doctype/cit_inactive_reason/cit_inactive_reason.json:74
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:152
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:111
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:95
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:93
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1106
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:148
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:134
@@ -13618,7 +13613,7 @@ msgstr "Majukumu ya kanisa"
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:59
 #: churchit/cit_people/doctype/cit_family/cit_family.json:210
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:227
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:181
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:179
 #: churchit/cit_people/doctype/cit_group/cit_group.json:285
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:111
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:141
@@ -13631,7 +13626,7 @@ msgstr "Majukumu ya kanisa"
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:75
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:75
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:106
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:107
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:105
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:218
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1097
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:167
@@ -13649,9 +13644,9 @@ msgstr "Majukumu ya kanisa"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:188
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:178
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:122
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:232
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:231
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:103
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:161
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:159
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:149
 msgid "Church Staff"
 msgstr "Wafanyakazi wa kanisa"
@@ -13693,7 +13688,7 @@ msgstr "Kazi za kanisa"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:177
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:170
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:112
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:153
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:151
 msgid "Church User"
 msgstr "Mtumiaji wa kanisa"
 
@@ -13730,7 +13725,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "Nafasi za kanisa zinazochapishwa katika kifungu cha uongozi, kwa mpangilio huu, pamoja na watu walio nazo sasa."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "Wafanyakazi wa kanisa bado wanasoma taarifa zako katika mfumo wa kanisa, na wafanyakazi wanaotumia mazungumzo ya AI au programu yao ya AI wanasoma kile ambacho ruhusa zao zinawaruhusu."
 
@@ -14406,7 +14401,7 @@ msgid "Cit Follow-up Trigger"
 msgstr "Kianzishi cha ufuatiliaji"
 
 #. Name of a DocType
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:136
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:134
 msgid "Cit Follow-up Workflow"
 msgstr "Mtiririko wa ufuatiliaji"
 
@@ -14639,7 +14634,7 @@ msgid "Cit Online Donation"
 msgstr "Mchango wa mtandaoni"
 
 #. Name of a DocType
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:62
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:60
 msgid "Cit Pathway"
 msgstr "Njia ya ukuaji"
 
@@ -14837,7 +14832,7 @@ msgid "Cit Room Setup"
 msgstr "Mpangilio wa chumba"
 
 #. Name of a DocType
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:199
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:198
 msgid "Cit Sermon"
 msgstr "Mahubiri"
 
@@ -14852,7 +14847,7 @@ msgid "Cit Sermon Presentation"
 msgstr "Wasilisho la mahubiri"
 
 #. Name of a DocType
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:122
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:120
 msgid "Cit Sermon Series"
 msgstr "Mfululizo wa mahubiri"
 
@@ -14902,7 +14897,7 @@ msgid "Cit Task Item"
 msgstr "Kipengee cha kazi ya kanisa"
 
 #. Name of a DocType
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:149
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:147
 msgid "Cit Vendor"
 msgstr "Mpokeaji malipo"
 
@@ -15390,7 +15385,7 @@ msgstr "Hali ya uhusiano na kanisa"
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:196
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:195
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:307
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:116
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:114
 #: churchit/cit_people/doctype/cit_group/cit_group.json:220
 #: churchit/cit_people/doctype/cit_person/cit_person.json:438
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:56
@@ -15403,7 +15398,7 @@ msgstr "Miunganisho"
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Person'
 #. Label of the contact_method (Select) field in DocType 'Cit Person Note'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:113
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:111
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:114
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:292
 #: churchit/cit_people/doctype/cit_person/cit_person.json:174
@@ -15529,7 +15524,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "Taarifa rasmi ya michango"
 
@@ -15542,7 +15536,6 @@ msgstr "Michango"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "Michango ya"
 
@@ -15979,7 +15972,6 @@ msgstr "Uingizaji wa data"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "Tarehe"
 
@@ -16186,7 +16178,7 @@ msgid "Default Bible Translation"
 msgstr "Tafsiri ya Biblia chaguo-msingi"
 
 #. Label of the default_expense_type (Link) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:70
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:68
 msgid "Default Expense Type"
 msgstr "Aina ya gharama chaguo-msingi"
 
@@ -16397,7 +16389,7 @@ msgstr "Eleza unachohitaji kwa sentensi moja au mbili."
 #: churchit/cit_people/doctype/cit_connection_card_interest/cit_connection_card_interest.json:24
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:13
 #: churchit/cit_people/doctype/cit_follow_up_step/cit_follow_up_step.json:44
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:58
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:56
 #: churchit/cit_people/doctype/cit_group/cit_group.json:61
 #: churchit/cit_people/doctype/cit_group_role/cit_group_role.json:27
 #: churchit/cit_people/doctype/cit_group_status/cit_group_status.json:26
@@ -16408,7 +16400,7 @@ msgstr "Eleza unachohitaji kwa sentensi moja au mbili."
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:27
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:27
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:43
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:41
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:39
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:28
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:14
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:26
@@ -16418,7 +16410,7 @@ msgstr "Eleza unachohitaji kwa sentensi moja au mbili."
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:29
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:30
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:91
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:101
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:99
 #: churchit/templates/print_formats/setup_sheet.html:39
 msgid "Description"
 msgstr "Maelezo"
@@ -16467,14 +16459,14 @@ msgstr "Maelezo"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:279
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:144
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:114
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:106
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:104
 #: churchit/cit_people/doctype/cit_group/cit_group.json:206
 #: churchit/cit_people/doctype/cit_person/cit_person.json:837
 #: churchit/cit_prayers/report/active_prayer_list/active_prayer_list.py:30
 #: churchit/cit_prayers/report/prayer_requests_recently_answered/prayer_requests_recently_answered.py:34
 #: churchit/cit_prayers/report/prayer_requests_recently_created/prayer_requests_recently_created.py:38
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:33
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:171
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:170
 msgid "Details"
 msgstr "Maelezo zaidi"
 
@@ -16850,7 +16842,7 @@ msgstr "Kila rekodi ya Maombi inayotaja hitaji la maombi huongeza moja kwenye id
 
 #. Description of the 'Actions' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:97
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:95
 msgid "Each action runs once for each card and event. It is never retried."
 msgstr "Kila kitendo hutekelezwa mara moja kwa kila kadi na tukio. Hakirudiwi kamwe."
 
@@ -17086,7 +17078,7 @@ msgstr "Em"
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:104
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement_list.js:146
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:99
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:83
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:81
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:133
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:129
 #: churchit/cit_people/contact_cards.py:207
@@ -17376,7 +17368,7 @@ msgstr "Mwisho"
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.js:34
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.py:33
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:162
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:86
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:84
 msgid "End Date"
 msgstr "Tarehe ya kuisha"
 
@@ -17704,7 +17696,7 @@ msgstr "Kila wiki mbili"
 #. Sermon Handout'
 #. Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:52
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:48
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:46
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:43
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:126
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:57
@@ -17713,9 +17705,9 @@ msgstr "Kila wiki mbili"
 #: churchit/cit_operations/doctype/cit_location/cit_location.json:48
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:48
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:49
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:57
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:56
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:35
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:45
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:43
 msgid "Every church can see and use this record. Leave off to keep it to this church."
 msgstr "Kila kanisa linaweza kuona na kutumia rekodi hii. Iache bila kuteua ili ibaki kwa kanisa hili tu."
 
@@ -19003,7 +18995,6 @@ msgstr "Jina kamili"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "Mfuko"
 
@@ -19269,12 +19260,12 @@ msgstr "Lipe kila swali Jina lake la jibu: {0}."
 msgid "Give each setup its own name: {0}."
 msgstr "Ipe kila mpangilio jina lake: {0}."
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:54
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:63
 #, python-brace-format
 msgid "Give each step its own name. Used more than once: {0}."
 msgstr "Ipe kila hatua jina lake. Limetumika zaidi ya mara moja: {0}."
 
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:18
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:25
 #, python-brace-format
 msgid "Give each step its own name: {0}."
 msgstr "Ipe kila hatua jina lake: {0}."
@@ -19309,7 +19300,6 @@ msgstr "Imetolewa"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "Imetolewa na"
 
@@ -19354,6 +19344,7 @@ msgstr "Huipa kanisa lako tovuti yenye matukio yake, mahubiri na ukurasa wa kuto
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "Utoaji"
@@ -19377,10 +19368,11 @@ msgstr "Mipangilio ya utoaji inaendesha ukurasa wa umma wa /give, ikidhibiti mif
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "Taarifa za michango"
 
@@ -19778,7 +19770,7 @@ msgid "Handed Out On"
 msgstr "Tarehe ya kutolewa"
 
 #. Label of the handout (Link) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:131
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:130
 msgid "Handout"
 msgstr "Karatasi ya mahubiri"
 
@@ -19882,7 +19874,7 @@ msgstr "Ficha kwenye saraka na kijarida"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "Nifiche kwenye saraka ya washirika"
 
@@ -20102,7 +20094,6 @@ msgstr "Kaya huunganisha utoaji wa kila mtu katika Familia kwenye taarifa moja."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "Taarifa ya kaya"
 
@@ -20834,7 +20825,7 @@ msgid "Is Single-Person Role"
 msgstr "Ni nafasi ya mtu mmoja"
 
 #. Label of the is_business (Check) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:107
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:105
 msgid "Is a Business"
 msgstr "Ni biashara"
 
@@ -20858,7 +20849,7 @@ msgid "It asks you some questions first."
 msgstr "Inakuuliza maswali kadhaa kwanza."
 
 #. Description of the 'Transcript' (Long Text) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:154
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:153
 msgid "It is not published. When AI is on, the study helpers read it."
 msgstr "Haiwekwi hadharani. AI ikiwa imewashwa, visaidizi vya kujifunza vinaisoma."
 
@@ -21054,7 +21045,7 @@ msgid "Kept Away From AI"
 msgstr "Imewekwa mbali na AI"
 
 #. Description of the 'Board' (Link) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:61
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:59
 msgid "Kept in step with the steps below whenever you save."
 msgstr "Hulinganishwa na hatua zilizo hapa chini kila unapohifadhi."
 
@@ -21435,13 +21426,13 @@ msgstr "Ondoka kwenye kikundi"
 msgid "Leave it empty on a site with one church."
 msgstr "Iache wazi kwenye tovuti yenye kanisa moja."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "Usinijumuishe katika vipengele vya AI vya kanisa"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "Niache nje ya saraka ya washirika, saraka ya kanisa iliyochapishwa, na siku za kuzaliwa na kumbukumbu za ndoa katika kijarida."
 
@@ -21723,7 +21714,7 @@ msgid "List the <a href=\"/desk/manual%3A-people\">People</a> that the record is
 msgstr "Orodhesha <a href=\"/desk/manual%3A-people\">Watu</a> ambao rekodi inawahusu katika jedwali la <b>Watu</b> kwenye kichupo cha Maelezo zaidi. Kwa familia, hao ni wazazi na watoto. Kwa shirika, ni mtu wako wa mawasiliano huko. Ili kuongeza kaya nzima kwa mara moja, bofya <b>Ongeza familia</b> chini ya jedwali na uchague <a href=\"/desk/manual%3A-people\">Familia</a>. Kila mtu katika familia ambaye bado hayumo kwenye orodha huongezwa kwenye jedwali. Hifadhi fomu ili kuwatunza."
 
 #. Description of the 'Steps' (Section Break) field in DocType 'Cit Pathway'
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:44
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:42
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "Orodhesha hatua kwa mpangilio ambao watu kwa kawaida huzichukua. Mtu anaweza kukamilisha hatua ya baadaye kabla ya ya awali."
 
@@ -22676,7 +22667,6 @@ msgstr "Jumbe"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "Njia"
 
@@ -23119,7 +23109,7 @@ msgstr "Idadi ya juu ya mara kwa mwezi kama {0}"
 msgid "Move To"
 msgstr "Hamishia"
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:86
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:95
 #, python-brace-format
 msgid "Move the open cards off {0} before you remove it."
 msgstr "Hamisha kadi zilizo wazi kutoka {0} kabla ya kuiondoa."
@@ -23166,7 +23156,7 @@ msgstr "Muziki"
 msgid "My Assignments"
 msgstr "Kazi nilizokabidhiwa"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "Taarifa zangu"
@@ -23727,7 +23717,6 @@ msgstr "Hakuna malipo yaliyokamilika yaliyopatikana kwa mchango huu."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "Hakuna michango iliyorekodiwa katika kipindi hiki."
 
@@ -23973,7 +23962,7 @@ msgstr "Bado hakuna aliyepima jinsi AI inavyosoma vizuri kadi halisi zilizoandik
 msgid "Nobody has said who sees what this model is sent. Set its Privacy Label from the provider's terms."
 msgstr "Hakuna aliyesema nani anaona kile kinachotumwa kwa modeli hii. Weka Alama ya faragha yake kulingana na masharti ya mtoa huduma."
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:62
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:71
 #, python-brace-format
 msgid "Nobody is told when a card reaches the step {0}, because it has no Assign To."
 msgstr "Hakuna anayearifiwa kadi inapofika katika hatua {0}, kwa sababu haina Kabidhi kwa."
@@ -24241,7 +24230,7 @@ msgstr "Dokezo kwa {0}"
 #: churchit/cit_finances/doctype/cit_fund_transfer/cit_fund_transfer.json:79
 #: churchit/cit_finances/doctype/cit_giving_import/cit_giving_import.json:93
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:150
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:126
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:124
 #: churchit/cit_finances/report/collection_bank_reconciliation/collection_bank_reconciliation.py:41
 #: churchit/cit_finances/report/expenses/expenses.py:36
 #: churchit/cit_finances/report/fund_transactions/fund_transactions.py:21
@@ -24269,7 +24258,7 @@ msgstr "Dokezo kwa {0}"
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.py:34
 #: churchit/cit_people/report/position_roster/position_roster.py:37
 #: churchit/cit_people/report/visitation_followups_needed/visitation_followups_needed.py:42
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:150
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:149
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:42
 #: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:78
 #: frontend/src/pages/events/SignUpDetail.vue:105
@@ -25665,7 +25654,7 @@ msgid "Pathway"
 msgstr "Njia ya ukuaji"
 
 #. Label of the pathway_name (Data) field in DocType 'Cit Pathway'
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:21
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:20
 msgid "Pathway Name"
 msgstr "Jina la njia ya ukuaji"
 
@@ -26318,7 +26307,7 @@ msgstr "Watu, Familia, Vikundi, Wamisionari, Mahitaji ya maombi, Shughuli, Madod
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:62
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:92
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:90
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:126
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:136
 #: churchit/cit_ministries/page/check_in/check_in.js:1163
@@ -26997,7 +26986,7 @@ msgid "Prefix"
 msgstr "Cheo"
 
 #. Label of the prepared_by (Link) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:78
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:77
 msgid "Prepared By"
 msgstr "Yameandaliwa na"
 
@@ -27014,7 +27003,7 @@ msgstr "Onyesha slaidi"
 #. Label of the presentation_history (Table) field in DocType 'Cit Sermon'
 #. Label of the presentation_history_tab (Tab Break) field in DocType 'Cit
 #. Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:144
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:143
 msgid "Presentation History"
 msgstr "Historia ya mawasilisho"
 
@@ -27093,7 +27082,7 @@ msgid "Primary Contact"
 msgstr "Mtu mkuu wa mawasiliano"
 
 #. Label of the speaker (Link) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:67
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:65
 msgid "Primary Speaker"
 msgstr "Mhubiri mkuu"
 
@@ -27104,7 +27093,8 @@ msgstr "Mtu mkuu wa mawasiliano"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "Chapisha"
 
@@ -27457,7 +27447,7 @@ msgstr "Ufunguo wa umma"
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:235
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:157
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:263
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:112
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:111
 msgid "Publish"
 msgstr "Weka hadharani"
 
@@ -27467,7 +27457,7 @@ msgid "Publish as a Form"
 msgstr "Weka hadharani kama fomu"
 
 #. Label of the publish (Check) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:92
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:90
 msgid "Publish to Website"
 msgstr "Weka hadharani kwenye tovuti"
 
@@ -27919,7 +27909,7 @@ msgstr "Tarehe ya kurekodi haiwezi kuwa siku zijazo."
 #. Label of the audio_recording (Attach) field in DocType 'Cit Sermon
 #. Presentation'
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:128
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:176
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:175
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:50
 msgid "Recording"
 msgstr "Sauti iliyorekodiwa"
@@ -28858,7 +28848,7 @@ msgid "Row {0}: a workflow cannot start itself."
 msgstr "Safu mlalo {0}: mtiririko hauwezi kujianzisha wenyewe."
 
 #: churchit/cit_people/doctype/cit_follow_up_trigger/cit_follow_up_trigger.py:24
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:23
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:30
 #, python-brace-format
 msgid "Row {0}: choose a smart list, a saved Report Builder list of people or a saved Attendance Count."
 msgstr "Safu mlalo {0}: chagua orodha mahiri, orodha ya watu iliyohifadhiwa ya Report Builder au Idadi ya mahudhurio iliyohifadhiwa."
@@ -28948,7 +28938,7 @@ msgstr ""
 msgid "Row {0}: {1} cannot read the {2} records of this church, so they cannot review them."
 msgstr "Safu mlalo {0}: {1} hawezi kusoma rekodi za {2} za kanisa hili, kwa hiyo hawezi kuzipitia."
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:144
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:153
 #, python-brace-format
 msgid "Row {0}: {1} cannot see {2}'s records, so they cannot take this step."
 msgstr "Safu mlalo {0}: {1} hawezi kuona rekodi za {2}, kwa hiyo hawezi kuchukua hatua hii."
@@ -28958,7 +28948,7 @@ msgstr "Safu mlalo {0}: {1} hawezi kuona rekodi za {2}, kwa hiyo hawezi kuchukua
 msgid "Row {0}: {1} cannot select a {2}, so their suggestions cannot name one."
 msgstr "Safu mlalo {0}: {1} hawezi kuchagua {2}, kwa hiyo mapendekezo yake hayawezi kuitaja."
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:140
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:149
 #, python-brace-format
 msgid "Row {0}: {1} cannot sign in, so they cannot take this step."
 msgstr "Safu mlalo {0}: {1} hawezi kuingia, kwa hiyo hawezi kuchukua hatua hii."
@@ -29029,11 +29019,11 @@ msgid "Sample Data"
 msgstr "Data ya mfano"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "Data ya mfano imeundwa."
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "Data ya mfano imeondolewa."
 
@@ -29063,7 +29053,7 @@ msgstr "Jumamosi"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -29242,7 +29232,7 @@ msgstr "Alama"
 
 #. Label of the scripture (Data) field in DocType 'Cit Sermon'
 #. Label of the scripture (Data) field in DocType 'Cit Sermon Slide'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:103
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:102
 #: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:53
 msgid "Scripture"
 msgstr "Maandiko"
@@ -29577,7 +29567,7 @@ msgid "Sent a link to update their details to {0}."
 msgstr "Kiungo cha kusasisha taarifa kimetumwa kwa {0}."
 
 #. Description of the 'Scripture' (Data) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:99
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:98
 msgid "Separate several passages with a semicolon."
 msgstr "Tenganisha vifungu kadhaa kwa nukta mkato."
 
@@ -29589,7 +29579,7 @@ msgstr "Septemba"
 
 #. Label of the series (Link) field in DocType 'Cit Sermon'
 #: churchit/cit_study/ai.py:182
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:86
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:85
 msgid "Series"
 msgstr "Mfululizo"
 
@@ -29598,12 +29588,12 @@ msgid "Series Description"
 msgstr "Maelezo ya mfululizo"
 
 #. Label of the image (Attach Image) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:107
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:105
 msgid "Series Image"
 msgstr "Picha ya mfululizo"
 
 #. Label of the series_name (Data) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:30
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:29
 msgid "Series Name"
 msgstr "Jina la mfululizo"
 
@@ -29617,7 +29607,7 @@ msgid "Sermon"
 msgstr "Mahubiri"
 
 #. Label of the sermon_date (Date) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:94
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:93
 msgid "Sermon Date"
 msgstr "Tarehe ya mahubiri"
 
@@ -30009,7 +29999,7 @@ msgstr "Imeshirikishwa"
 #. Label of the shared_by_church (Link) field in DocType 'Cit Sermon Handout'
 #. Label of the shared_by_church (Link) field in DocType 'Cit Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:64
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:60
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:58
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:55
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:138
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:69
@@ -30020,9 +30010,9 @@ msgstr "Imeshirikishwa"
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:61
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:75
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:82
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:69
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:68
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:47
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:57
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:55
 msgid "Shared By"
 msgstr "Imeshirikiwa na"
 
@@ -30087,7 +30077,7 @@ msgstr "Inashirikiwa na kaya nzima. Simu au barua pepe ya mtu mmoja inawekwa kwe
 #. Label of the is_shared (Check) field in DocType 'Cit Sermon Handout'
 #. Label of the is_shared (Check) field in DocType 'Cit Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:56
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:52
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:50
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:47
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:130
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:61
@@ -30097,9 +30087,9 @@ msgstr "Inashirikiwa na kaya nzima. Simu au barua pepe ya mtu mmoja inawekwa kwe
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:52
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:53
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:74
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:61
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:60
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:39
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:49
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:47
 msgid "Shared with All Churches"
 msgstr "Imeshirikiwa na makanisa yote"
 
@@ -30173,13 +30163,13 @@ msgstr "Onyesha Tovuti ya Umma"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "Onyesha anwani"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "Onyesha siku ya kuzaliwa (siku na mwezi)"
 
@@ -30189,7 +30179,7 @@ msgstr "Onyesha za awali"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "Onyesha barua pepe"
 
@@ -30227,7 +30217,7 @@ msgstr "Onyesha pasi yetu"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "Onyesha simu"
 
@@ -30563,7 +30553,7 @@ msgstr "Slaidi {0} inahitaji rekodi ya kuonyesha au kifungu cha Maandiko."
 #. Label of the slides (Table) field in DocType 'Cit Sermon'
 #. Label of the slides_tab (Tab Break) field in DocType 'Cit Sermon'
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:169
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:138
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:137
 msgid "Slides"
 msgstr "Slaidi"
 
@@ -30869,7 +30859,7 @@ msgstr "Mwanzo"
 #: churchit/cit_people/doctype/cit_position/cit_position.json:28
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.js:28
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.py:32
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:75
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:73
 msgid "Start Date"
 msgstr "Tarehe ya kuanza"
 
@@ -30886,7 +30876,7 @@ msgstr "Saa ya kuanza"
 
 #. Label of the section_break_triggers (Section Break) field in DocType 'Cit
 #. Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:83
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:81
 msgid "Start a Card When"
 msgstr "Anzisha kadi wakati"
 
@@ -31093,8 +31083,8 @@ msgstr "Hatua imefikiwa"
 #. Label of the section_break_steps (Section Break) field in DocType 'Cit
 #. Pathway'
 #. Label of the steps (Table) field in DocType 'Cit Pathway'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:76
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:47
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:74
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:45
 msgid "Steps"
 msgstr "Hatua"
 
@@ -31392,7 +31382,7 @@ msgstr "Badili hali ya mwangaza au giza"
 #: churchit/cit_finances/doctype/cit_payment_type/cit_payment_type.json:66
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:104
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:98
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:161
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:159
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:101
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:307
 #: churchit/cit_ministries/doctype/cit_case_type/cit_case_type.json:46
@@ -31435,7 +31425,7 @@ msgstr "Badili hali ya mwangaza au giza"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:187
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:108
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:185
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:148
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:146
 #: churchit/cit_people/doctype/cit_group/cit_group.json:263
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:78
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:111
@@ -31449,7 +31439,7 @@ msgstr "Badili hali ya mwangaza au giza"
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:129
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:53
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:86
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:74
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:72
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:250
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:203
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1068
@@ -31475,9 +31465,9 @@ msgstr "Badili hali ya mwangaza au giza"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:156
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:150
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:91
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:211
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:210
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:81
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:134
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:132
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:128
 msgid "System Manager"
 msgstr "Msimamizi wa mfumo"
@@ -31567,7 +31557,6 @@ msgstr "Namba ya utambulisho wa kodi"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "Namba ya kodi: {0}"
@@ -32667,7 +32656,7 @@ msgstr "Kanisa lililoshiriki maswali haya. Yanarudi kwake kushiriki kukisimama."
 #. Description of the 'Shared By' (Link) field in DocType 'Cit Sermon Handout'
 #. Description of the 'Shared By' (Link) field in DocType 'Cit Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:59
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:55
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:53
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:50
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:133
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:64
@@ -32677,9 +32666,9 @@ msgstr "Kanisa lililoshiriki maswali haya. Yanarudi kwake kushiriki kukisimama."
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:55
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:56
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:70
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:64
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:63
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:42
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:52
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:50
 msgid "The church that shared this record. It returns here if sharing is switched off."
 msgstr "Kanisa lililoshiriki rekodi hii. Rekodi hurudi kwa kanisa hili ikiwa ushirikishaji umezimwa."
 
@@ -32687,7 +32676,7 @@ msgstr "Kanisa lililoshiriki rekodi hii. Rekodi hurudi kwa kanisa hili ikiwa ush
 msgid "The church uses AI now."
 msgstr "Kanisa linatumia AI sasa."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "Mfumo wa kanisa unaweza kutumia AI kuwasaidia wafanyakazi: muhtasari, rasimu za madokezo, maelezo ya ripoti na mapendekezo kwa mahitaji mapya."
 
@@ -32724,7 +32713,7 @@ msgid "The date the letter was shared to the church."
 msgstr "Tarehe ambayo barua ilishirikishwa kwa kanisa."
 
 #. Description of the 'Sermon Date' (Date) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:90
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:89
 msgid "The date the sermon was first preached. Left blank, it is set from the earliest date in Presentation History."
 msgstr "Tarehe ambayo mahubiri yalihubiriwa mara ya kwanza. Ikiachwa tupu, inawekwa kutoka tarehe ya mapema zaidi katika Historia ya mawasilisho."
 
@@ -33865,6 +33854,11 @@ msgstr "Hakuna viti vya kutosha vilivyo wazi kwa wahudhuriaji walioongezwa."
 msgid "There are three ways that AI can reach your church's data:"
 msgstr "Kuna njia tatu ambazo AI inaweza kufikia data za kanisa lako:"
 
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:37
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "Tayari kuna mtiririko wa ufuatiliaji unaoitwa {0}. Upe mtiririko huu jina lingine."
+
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.py:20
 #, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
@@ -33885,17 +33879,32 @@ msgstr "Tayari kuna huduma inayoitwa {0}. Ipe huduma hii jina jingine."
 msgid "There is already a missionary called {0}. Give this missionary another name."
 msgstr "Tayari kuna mmisionari anayeitwa {0}. Mpe mmisionari huyu jina lingine."
 
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:20
+#, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "Tayari kuna njia inayoitwa {0}. Ipe njia hii jina lingine."
+
 #: churchit/cit_operations/doctype/cit_room/cit_room.py:70
 #, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "Tayari kuna chumba kiitwacho {0}. Kipe chumba hiki jina jingine."
+
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.py:20
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "Tayari kuna mfululizo wa mahubiri unaoitwa {0}. Upe mfululizo huu jina lingine."
+
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.py:18
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "Tayari kuna muuzaji anayeitwa {0}. Mpe muuzaji huyu jina lingine."
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "Hakuna mtego. Churchit ni bure, isipokuwa gharama ya kuiweka kwenye seva. Msanidi wake wa kwanza alihuzunika kuona biashara zikipata faida kutokana na hitaji la makanisa la kujipanga. \"Mmepata bure, toeni bure\" (Mathayo 10:8): kanisa linaweza kujitegemeza kupitia michango na ukarimu wa washirika wake wenyewe."
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "Bado hakuna kanisa. Unda rekodi ya kanisa kwanza."
 
@@ -34193,6 +34202,10 @@ msgstr "Fomu hii haiko wazi."
 msgid "This gift is also on row {0}."
 msgstr "Mchango huu uko pia kwenye safu mlalo {0}."
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "Taarifa hii ya michango si yako."
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "Kikundi hiki bado hakina kiongozi."
@@ -34432,10 +34445,6 @@ msgstr "Ripoti hii haionyeshi anwani ya barua pepe au namba ya simu isiyo sahihi
 msgid "This request is not yours."
 msgstr "Ombi hili si lako."
 
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "Taarifa hii ya michango si yako."
-
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
 msgstr "Hitaji hili ni la binafsi. Usilishiriki na timu ya maombi wala kanisa."
@@ -34666,7 +34675,7 @@ msgid "Tick when only the month and day are known. The year in Date is then igno
 msgstr "Teua wakati mwezi na siku tu ndivyo vinajulikana. Kisha mwaka ulio katika Tarehe unapuuzwa."
 
 #. Description of the 'Is a Business' (Check) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:104
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:102
 msgid "Tick when this vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only when this is ticked."
 msgstr "Teua ikiwa mpokeaji malipo huyu ni kampuni, duka au shirika, si mtu binafsi. AI ikiwa imewashwa, Pendekeza aina inatuma jina la mpokeaji malipo tu ikiwa hiki kimeteuliwa."
 
@@ -35159,7 +35168,6 @@ msgstr "Jumla ya gharama"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "Jumla ya michango"
 
@@ -35191,7 +35199,7 @@ msgid "Transactions by Date"
 msgstr "Miamala kwa tarehe"
 
 #. Label of the transcript (Long Text) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:157
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:156
 msgid "Transcript"
 msgstr "Nakala ya maneno"
 
@@ -35268,7 +35276,7 @@ msgid "Trigger"
 msgstr "Kianzishi"
 
 #. Label of the triggers (Table) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:89
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:87
 msgid "Triggers"
 msgstr "Vianzishi"
 
@@ -35973,7 +35981,7 @@ msgid "Vendor"
 msgstr "Mpokeaji malipo"
 
 #. Label of the vendor_name (Data) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:33
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:32
 msgid "Vendor Name"
 msgstr "Jina la mpokeaji malipo"
 
@@ -36023,7 +36031,7 @@ msgid "Video"
 msgstr "Video"
 
 #. Label of the media_url (Data) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:123
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:122
 msgid "Video Link"
 msgstr "Kiungo cha video"
 
@@ -37445,7 +37453,7 @@ msgid "Workflow"
 msgstr "Mtiririko"
 
 #. Label of the workflow_name (Data) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:30
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:29
 msgid "Workflow Name"
 msgstr "Jina la mtiririko"
 
@@ -38070,7 +38078,7 @@ msgstr "Kanisa lako linaweka rekodi zake mbali na vipengele vya AI vya Churchit.
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "Nakala yako inabaki na maandishi yake Churchit inaposasishwa. Ili kupata maandishi mapya zaidi, rudufu arifa iliyokuja na Churchit tena. Risiti kwa kila mtoaji wa makusanyo ni mpangilio katika Mipangilio ya utoaji (tazama <a href=\"/desk/manual%3A-finances\">Mwongozo: Fedha</a>)."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "Taarifa zako zimehifadhiwa."
 
@@ -39668,7 +39676,7 @@ msgstr "Taarifa {0} ambazo hakuna mtoaji anayezihitaji tena zimefutwa."
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format

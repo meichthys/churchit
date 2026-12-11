@@ -1,6 +1,5 @@
 {
  "actions": [],
- "autoname": "field:pathway_name",
  "creation": "2026-10-21 14:00:00.000000",
  "description": "A path people take through the life of the church, such as from a first visit to serving. Each step is a smart list: a person has done the step when they are on its list. The Pathway Progress report shows where each person is.",
  "doctype": "DocType",
@@ -19,8 +18,7 @@
    "fieldname": "pathway_name",
    "fieldtype": "Data",
    "label": "Pathway Name",
-   "reqd": 1,
-   "unique": 1
+   "reqd": 1
   },
   {
    "depends_on": "eval:!(frappe.boot.churchit && frappe.boot.churchit.single_church)",
@@ -56,11 +54,11 @@
  ],
  "grid_page_length": 50,
  "links": [],
- "modified": "2026-11-15 02:36:18.637797",
+ "modified": "2026-12-11 11:17:08.727138",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Pathway",
- "naming_rule": "By fieldname",
+ "naming_rule": "By script",
  "owner": "Administrator",
  "permissions": [
   {
@@ -109,6 +107,7 @@
   }
  ],
  "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
  "sort_field": "pathway_name",
  "sort_order": "ASC",
  "states": [],

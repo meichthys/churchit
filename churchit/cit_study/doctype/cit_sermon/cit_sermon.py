@@ -13,7 +13,7 @@ from frappe.website.utils import clear_cache as clear_website_cache
 
 from churchit.church_scope import refuse_another_churches_record
 from churchit.scripture import format_reference
-from churchit.unique_names import refuse_a_second_with_this_name
+from churchit.unique_names import get_church_name, refuse_a_second_with_this_name
 from churchit.utils import validate_https_url
 from churchit.www.sermon import get_published_sermon
 
@@ -44,9 +44,11 @@ class CitSermon(Document):
 				frappe.throw(_("Slide {0} needs a record to show or a Scripture passage.").format(slide.idx))
 
 	def before_save(self):
-		if not self.is_new() and self.has_value_changed("title") and self.title != self.name:
-			rename_doc(self.doctype, self.name, self.title, merge=False)
-			self.name = self.title
+		if not self.is_new() and self.has_value_changed("title"):
+			name = get_church_name(self, self.title)
+			if name != self.name:
+				rename_doc(self.doctype, self.name, name, merge=False)
+				self.name = name
 
 	def after_rename(self, old: str, new: str, merge: bool = False):
 		"""Send the old /sermon link to the new one in one hop, while the public can open the sermon.

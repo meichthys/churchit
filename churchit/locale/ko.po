@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 11:22+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: ko\n"
@@ -529,8 +529,8 @@ msgstr "- <b>연락처</b>: <b>이메일</b>, <b>전화번호</b>, <b>주소</b>
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>샘플 데이터 생성</b>는 가상의 교인, 가족, 기금 등의 기록을 교회에 추가하고, 이메일 주소를 비밀번호로 쓰는 데모 로그인도 추가합니다."
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -6867,8 +6867,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">AI가 절대 하�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">모든 데이터 삭제</span><br>모든 데이터 삭제는 직접 추가한 기록도 삭제합니다. 교회가 사이트를 사용하기 시작하기 전에 샘플 데이터를 제거하십시오. 인터넷에서 접속할 수 있는 사이트에서는 샘플 데이터를 사용하지 마십시오. 각 데모 로그인의 비밀번호가 그 이메일 주소이기 때문입니다."
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -7753,7 +7753,7 @@ msgstr "<b>법적 명칭</b>, <b>납세자 번호</b>, <b>기본 성경 번역�
 
 #. Description of the 'Triggers' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:86
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:84
 msgid "A card starts by itself when one of these happens to a person. A person has one open card on a workflow at a time."
 msgstr "한 사람에게 이 중 하나가 일어나면 카드가 저절로 시작됩니다. 한 사람은 한 워크플로에서 한 번에 하나의 진행 중인 카드만 가집니다."
 
@@ -7944,12 +7944,12 @@ msgid "A fill-in-the-blank outline of a sermon for listeners, printed as the ser
 msgstr "듣는 사람을 위한 빈칸 채우기 형식의 설교 개요로, 주보의 설교 노트 속지로 인쇄됩니다. 단어나 구절을 [은혜]처럼 대괄호로 감싸면 빈칸으로 인쇄됩니다."
 
 #. Description of the 'Handout' (Link) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:128
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:127
 msgid "A fill-in-the-blank outline printed as the sermon notes insert of a Bulletin. To start one from the notes, use Actions, Create Handout."
 msgstr "주보의 설교 노트 속지로 인쇄되는 빈칸 채우기 개요입니다. 메모에서 새로 만들려면 작업, 설교 노트 생성을 사용하십시오."
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:5
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:4
 msgid "A follow-up process: the steps a person moves through, and who handles each one. Cards can start on it by themselves."
 msgstr "후속 관리 과정입니다: 한 사람이 거쳐 가는 단계와 각 단계를 맡는 사람을 정합니다. 카드는 이 워크플로에서 저절로 시작될 수 있습니다."
 
@@ -8312,12 +8312,12 @@ msgid "A pastoral visitation record (hospital, home, phone, or care call)."
 msgstr "심방 기록입니다(병원, 가정, 전화 또는 돌봄 전화)."
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:5
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:4
 msgid "A path people take through the life of the church, such as from a first visit to serving. Each step is a smart list: a person has done the step when they are on its list. The Pathway Progress report shows where each person is."
 msgstr "첫 방문부터 봉사까지처럼, 사람들이 교회 생활에서 거쳐 가는 경로입니다. 각 단계는 스마트 목록이며, 교인이 그 목록에 있으면 그 단계를 마친 것입니다. 성장 경로 진행 현황 보고서에서 각 교인이 어디에 있는지 볼 수 있습니다."
 
 #. Description of a DocType
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:6
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:5
 msgid "A payee (vendor) for Expense records."
 msgstr "지출 기록의 거래처(지급 대상)입니다."
 
@@ -8605,7 +8605,7 @@ msgid "A sermon belongs to its church. Tick <b>Shared with All Churches</b> to s
 msgstr "설교는 그 설교의 교회에 속합니다. 모든 교회의 웹사이트와 팟캐스트에 설교를 표시하려면 <b>모든 교회와 공유</b>에 체크하십시오. 게시되지 않은 교회의 설교 페이지에는 \"페이지를 찾을 수 없습니다\"가 표시됩니다."
 
 #. Description of a DocType
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:6
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:5
 msgid "A sermon series (e.g., 'Romans', 'Sermon on the Mount', 'Advent 2025')."
 msgstr "설교 시리즈입니다(예: '로마서', '산상수훈', '대림절 2025')."
 
@@ -8875,7 +8875,7 @@ msgstr "AI는 누구나 열 수 있는 게시된 페이지에 대해서만 대�
 msgid "AI explains only churchit's script reports."
 msgstr "AI는 churchit의 스크립트 보고서만 설명합니다."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "AI 기능"
 
@@ -9081,7 +9081,7 @@ msgstr "실행 항목: {0}"
 #. Group in Cit Follow-up Card's connections
 #. Group in Cit Follow-up Workflow's connections
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:164
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:128
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:126
 msgid "Action Runs"
 msgstr "작업 실행 기록"
 
@@ -9107,7 +9107,7 @@ msgstr "실행 항목"
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.js:91
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:194
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:220
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:100
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:98
 #: churchit/cit_people/doctype/cit_group/cit_group.js:26
 #: churchit/cit_people/doctype/cit_group/cit_group.js:41
 #: churchit/cit_people/doctype/cit_person/cit_person.js:133
@@ -9127,11 +9127,11 @@ msgstr "작업 > {0}(으)로 로그인 제한에서 바꿀 수 있습니다."
 #. Option for the 'Status' (Select) field in DocType 'Cit Counseling Case'
 #. Option for the 'Status' (Select) field in DocType 'Cit Ministry'
 #. Label of the is_active (Check) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:99
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:97
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor_list.js:10
 #: churchit/cit_ministries/doctype/cit_counseling_case/cit_counseling_case.json:81
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:81
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:49
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:47
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction_list.js:16
 msgid "Active"
 msgstr "활성"
@@ -9608,7 +9608,7 @@ msgstr "{0}명을 {1}에 추가했습니다."
 #. Label of the address (Link) field in DocType 'Cit Event'
 #. Label of the address (Link) field in DocType 'Cit Location'
 #. Label of the address (Link) field in DocType 'Cit Postal Address'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:118
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:116
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:119
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:270
 #: churchit/cit_operations/doctype/cit_location/cit_location.json:78
@@ -9893,10 +9893,6 @@ msgstr "모든 기도 요청"
 msgid "All sermons"
 msgstr "모든 설교"
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "모든 내역서"
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
@@ -10057,8 +10053,7 @@ msgstr "수정 원본"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -10232,7 +10227,7 @@ msgid "An https link to join online. Guests see it on the public calendar when t
 msgstr "온라인으로 참여하는 https 링크입니다. 행사가 게시되면 게스트도 공개 캘린더에서 볼 수 있습니다."
 
 #. Description of the 'Video Link' (Data) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:120
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:119
 msgid "An https link to the sermon video on Let's Church, YouTube or PeerTube. The sermon's web page plays it. Any other https link is shown as a link."
 msgstr "Let's Church, YouTube 또는 PeerTube에 있는 설교 동영상의 https 링크입니다. 설교 웹 페이지에서 재생됩니다. 그 밖의 https 링크는 링크로 표시됩니다."
 
@@ -11096,7 +11091,7 @@ msgstr "오디오 플레이어"
 #. Label of the audio_recording (Attach) field in DocType 'Cit Meeting Minutes'
 #. Label of the audio_recording (Attach) field in DocType 'Cit Sermon'
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:134
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:117
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:116
 msgid "Audio Recording"
 msgstr "녹음 파일"
 
@@ -11165,7 +11160,7 @@ msgstr "자동 반복 생성"
 
 #. Label of the automation_tab (Tab Break) field in DocType 'Cit Follow-up
 #. Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:111
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:109
 msgid "Automation"
 msgstr "자동화"
 
@@ -11627,7 +11622,7 @@ msgid "Bm"
 msgstr "Bm"
 
 #. Label of the kanban_board (Link) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:65
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:63
 msgid "Board"
 msgstr "보드"
 
@@ -11968,7 +11963,7 @@ msgstr "봉사할 수 있습니까?"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12103,7 +12098,7 @@ msgstr "카드 읽기"
 #. Verification'
 #. Group in Cit Follow-up Workflow's connections
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:92
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:123
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:121
 msgid "Cards"
 msgstr "카드"
 
@@ -12499,7 +12494,7 @@ msgid "Check this to show this missionary on the public website."
 msgstr "이 선교사를 공개 웹사이트에 표시하려면 체크하십시오."
 
 #. Description of the 'Publish' (Check) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:108
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:107
 msgid "Check this to show this sermon on the public website."
 msgstr "공개 웹사이트에 이 설교를 표시하려면 체크하십시오."
 
@@ -12788,12 +12783,12 @@ msgid "Choose a person"
 msgstr "교인 선택"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "5 MB 미만의 사진을 선택하십시오."
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "사진을 선택하십시오."
 
@@ -13028,7 +13023,7 @@ msgstr "선택한 교인"
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:62
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:36
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:33
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:43
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:41
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:38
 #: churchit/cit_foundations/report/churches/churches.py:21
 #: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:28
@@ -13058,12 +13053,12 @@ msgstr "선택한 교인"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:111
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:50
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:71
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:40
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:38
 #: churchit/cit_people/doctype/cit_group/cit_group.json:107
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:49
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:56
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:47
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:31
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:29
 #: churchit/cit_people/doctype/cit_person/cit_person.json:153
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:46
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:39
@@ -13081,9 +13076,9 @@ msgstr "선택한 교인"
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:65
 #: churchit/cit_setup/sidebar/settings/settings.json:34
 #: churchit/cit_setup/workspace/settings/settings.json:42
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:52
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:51
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:30
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:40
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:38
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:46
 #: churchit/cit_website/web_template/church_visit/church_visit.html:15
 #: churchit/public/js/church_utils.js:20 churchit/public/js/web_form_qr.js:20
@@ -13203,7 +13198,7 @@ msgstr "교회 필드"
 #: churchit/cit_finances/doctype/cit_payment_type/cit_payment_type.json:90
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:129
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:123
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:185
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:183
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:329
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:278
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1154
@@ -13219,7 +13214,7 @@ msgstr "교회 재정 사용자(교회 회계 역할 프로필)와 교회 관리
 #. Name of a role
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:261
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:232
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:186
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:184
 #: churchit/cit_people/doctype/cit_skill/cit_skill.json:94
 msgid "Church Follow-up"
 msgstr "교회 후속 관리"
@@ -13303,7 +13298,7 @@ msgstr "교회 생활"
 #: churchit/cit_finances/doctype/cit_payment_type/cit_payment_type.json:78
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:116
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:110
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:173
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:171
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:113
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:318
 #: churchit/cit_ministries/doctype/cit_case_type/cit_case_type.json:58
@@ -13346,7 +13341,7 @@ msgstr "교회 생활"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:200
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:114
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:198
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:161
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:159
 #: churchit/cit_people/doctype/cit_group/cit_group.json:275
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:90
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:122
@@ -13360,7 +13355,7 @@ msgstr "교회 생활"
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:141
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:65
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:99
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:87
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:85
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:256
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:212
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1081
@@ -13388,9 +13383,9 @@ msgstr "교회 생활"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:168
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:163
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:103
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:223
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:222
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:93
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:146
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:144
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:136
 msgid "Church Manager"
 msgstr "교회 관리자"
@@ -13491,9 +13486,9 @@ msgstr "교회 사무실 사용자는 교회 이메일과 주보를 작성합니
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:247
 #: churchit/cit_people/doctype/cit_connection_card_interest/cit_connection_card_interest.json:74
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:219
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:175
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:173
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:116
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:101
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:99
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1169
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:158
 #: churchit/cit_people/doctype/cit_visitation_log/cit_visitation_log.json:161
@@ -13534,14 +13529,14 @@ msgstr "교회 목양, 교회 관리자, 시스템 관리자 사용자는 요청
 #: churchit/cit_people/doctype/cit_family/cit_family.json:219
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:120
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:209
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:169
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:167
 #: churchit/cit_people/doctype/cit_group/cit_group.json:295
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:102
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:132
 #: churchit/cit_people/doctype/cit_inactive_reason/cit_inactive_reason.json:74
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:152
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:111
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:95
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:93
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1106
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:148
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:134
@@ -13618,7 +13613,7 @@ msgstr "교회 직책"
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:59
 #: churchit/cit_people/doctype/cit_family/cit_family.json:210
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:227
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:181
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:179
 #: churchit/cit_people/doctype/cit_group/cit_group.json:285
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:111
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:141
@@ -13631,7 +13626,7 @@ msgstr "교회 직책"
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:75
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:75
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:106
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:107
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:105
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:218
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1097
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:167
@@ -13649,9 +13644,9 @@ msgstr "교회 직책"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:188
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:178
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:122
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:232
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:231
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:103
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:161
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:159
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:149
 msgid "Church Staff"
 msgstr "교회 직원"
@@ -13693,7 +13688,7 @@ msgstr "교회 업무"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:177
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:170
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:112
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:153
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:151
 msgid "Church User"
 msgstr "교회 사용자"
 
@@ -13730,7 +13725,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "섬기는 사람들 섹션에 이 순서대로 인쇄되는 교회 직책입니다. 현재 그 직책을 맡은 사람도 함께 인쇄됩니다."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "교회 직원은 여전히 교회 시스템에서 본인의 정보를 볼 수 있으며, AI 채팅이나 직원 개인의 AI 앱을 사용하는 직원은 각자의 권한이 허용하는 정보를 읽을 수 있습니다."
 
@@ -14406,7 +14401,7 @@ msgid "Cit Follow-up Trigger"
 msgstr "후속 관리 시작 조건"
 
 #. Name of a DocType
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:136
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:134
 msgid "Cit Follow-up Workflow"
 msgstr "후속 관리 워크플로"
 
@@ -14639,7 +14634,7 @@ msgid "Cit Online Donation"
 msgstr "온라인 헌금"
 
 #. Name of a DocType
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:62
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:60
 msgid "Cit Pathway"
 msgstr "성장 경로"
 
@@ -14837,7 +14832,7 @@ msgid "Cit Room Setup"
 msgstr "장소 배치"
 
 #. Name of a DocType
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:199
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:198
 msgid "Cit Sermon"
 msgstr "설교"
 
@@ -14852,7 +14847,7 @@ msgid "Cit Sermon Presentation"
 msgstr "설교 프레젠테이션"
 
 #. Name of a DocType
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:122
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:120
 msgid "Cit Sermon Series"
 msgstr "설교 시리즈"
 
@@ -14902,7 +14897,7 @@ msgid "Cit Task Item"
 msgstr "교회 업무 항목"
 
 #. Name of a DocType
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:149
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:147
 msgid "Cit Vendor"
 msgstr "거래처"
 
@@ -15390,7 +15385,7 @@ msgstr "연결 상태"
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:196
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:195
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:307
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:116
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:114
 #: churchit/cit_people/doctype/cit_group/cit_group.json:220
 #: churchit/cit_people/doctype/cit_person/cit_person.json:438
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:56
@@ -15403,7 +15398,7 @@ msgstr "연결"
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Person'
 #. Label of the contact_method (Select) field in DocType 'Cit Person Note'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:113
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:111
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:114
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:292
 #: churchit/cit_people/doctype/cit_person/cit_person.json:174
@@ -15529,7 +15524,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "헌금 증명서"
 
@@ -15542,7 +15536,6 @@ msgstr "헌금 내역"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "헌금자"
 
@@ -15979,7 +15972,6 @@ msgstr "데이터 가져오기"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "날짜"
 
@@ -16186,7 +16178,7 @@ msgid "Default Bible Translation"
 msgstr "기본 성경 번역본"
 
 #. Label of the default_expense_type (Link) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:70
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:68
 msgid "Default Expense Type"
 msgstr "기본 지출 항목"
 
@@ -16397,7 +16389,7 @@ msgstr "필요한 내용을 한두 문장으로 설명하십시오."
 #: churchit/cit_people/doctype/cit_connection_card_interest/cit_connection_card_interest.json:24
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:13
 #: churchit/cit_people/doctype/cit_follow_up_step/cit_follow_up_step.json:44
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:58
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:56
 #: churchit/cit_people/doctype/cit_group/cit_group.json:61
 #: churchit/cit_people/doctype/cit_group_role/cit_group_role.json:27
 #: churchit/cit_people/doctype/cit_group_status/cit_group_status.json:26
@@ -16408,7 +16400,7 @@ msgstr "필요한 내용을 한두 문장으로 설명하십시오."
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:27
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:27
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:43
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:41
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:39
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:28
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:14
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:26
@@ -16418,7 +16410,7 @@ msgstr "필요한 내용을 한두 문장으로 설명하십시오."
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:29
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:30
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:91
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:101
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:99
 #: churchit/templates/print_formats/setup_sheet.html:39
 msgid "Description"
 msgstr "설명"
@@ -16467,14 +16459,14 @@ msgstr "세부 내용"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:279
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:144
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:114
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:106
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:104
 #: churchit/cit_people/doctype/cit_group/cit_group.json:206
 #: churchit/cit_people/doctype/cit_person/cit_person.json:837
 #: churchit/cit_prayers/report/active_prayer_list/active_prayer_list.py:30
 #: churchit/cit_prayers/report/prayer_requests_recently_answered/prayer_requests_recently_answered.py:34
 #: churchit/cit_prayers/report/prayer_requests_recently_created/prayer_requests_recently_created.py:38
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:33
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:171
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:170
 msgid "Details"
 msgstr "세부 정보"
 
@@ -16850,7 +16842,7 @@ msgstr "기도 요청을 지정한 기도는 그 요청의 기도 횟수에 1을
 
 #. Description of the 'Actions' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:97
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:95
 msgid "Each action runs once for each card and event. It is never retried."
 msgstr "각 작업은 카드와 이벤트마다 한 번 실행됩니다. 다시 시도하지 않습니다."
 
@@ -17086,7 +17078,7 @@ msgstr "Em"
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:104
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement_list.js:146
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:99
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:83
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:81
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:133
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:129
 #: churchit/cit_people/contact_cards.py:207
@@ -17376,7 +17368,7 @@ msgstr "종료"
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.js:34
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.py:33
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:162
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:86
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:84
 msgid "End Date"
 msgstr "종료일"
 
@@ -17704,7 +17696,7 @@ msgstr "격주"
 #. Sermon Handout'
 #. Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:52
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:48
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:46
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:43
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:126
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:57
@@ -17713,9 +17705,9 @@ msgstr "격주"
 #: churchit/cit_operations/doctype/cit_location/cit_location.json:48
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:48
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:49
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:57
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:56
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:35
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:45
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:43
 msgid "Every church can see and use this record. Leave off to keep it to this church."
 msgstr "모든 교회가 이 기록을 보고 사용할 수 있습니다. 이 교회에서만 사용하려면 체크하지 마십시오."
 
@@ -19003,7 +18995,6 @@ msgstr "전체 이름"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "기금"
 
@@ -19269,12 +19260,12 @@ msgstr "질문마다 다른 답변 이름을 지정하십시오: {0}."
 msgid "Give each setup its own name: {0}."
 msgstr "배치마다 서로 다른 이름을 지정하십시오: {0}."
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:54
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:63
 #, python-brace-format
 msgid "Give each step its own name. Used more than once: {0}."
 msgstr "단계마다 다른 이름을 지정하십시오. 두 번 이상 사용된 이름: {0}."
 
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:18
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:25
 #, python-brace-format
 msgid "Give each step its own name: {0}."
 msgstr "단계마다 다른 이름을 지정하십시오: {0}."
@@ -19309,7 +19300,6 @@ msgstr "동의함"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "헌금자"
 
@@ -19354,6 +19344,7 @@ msgstr "교회에 행사, 설교, 헌금 페이지가 있는 웹사이트를 만
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "헌금"
@@ -19377,10 +19368,11 @@ msgstr "헌금 설정은 공개 /give 웹 페이지를 구동하며 게이트웨
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "헌금 내역서"
 
@@ -19778,7 +19770,7 @@ msgid "Handed Out On"
 msgstr "배부일"
 
 #. Label of the handout (Link) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:131
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:130
 msgid "Handout"
 msgstr "설교 노트"
 
@@ -19882,7 +19874,7 @@ msgstr "요람 및 주보에서 숨기기"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "교인 요람에서 내 정보 숨기기"
 
@@ -20102,7 +20094,6 @@ msgstr "가정을 선택하면 한 가족 구성원 모두의 헌금을 하나�
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "가정 단위 내역서"
 
@@ -20834,7 +20825,7 @@ msgid "Is Single-Person Role"
 msgstr "1인 직책 여부"
 
 #. Label of the is_business (Check) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:107
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:105
 msgid "Is a Business"
 msgstr "사업체 여부"
 
@@ -20858,7 +20849,7 @@ msgid "It asks you some questions first."
 msgstr "먼저 몇 가지 질문에 답해야 합니다."
 
 #. Description of the 'Transcript' (Long Text) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:154
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:153
 msgid "It is not published. When AI is on, the study helpers read it."
 msgstr "게시되지 않습니다. AI가 켜져 있으면 공부 도우미가 이 내용을 읽습니다."
 
@@ -21054,7 +21045,7 @@ msgid "Kept Away From AI"
 msgstr "AI에서 제외됨"
 
 #. Description of the 'Board' (Link) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:61
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:59
 msgid "Kept in step with the steps below whenever you save."
 msgstr "저장할 때마다 아래 단계에 맞춰 갱신됩니다."
 
@@ -21435,13 +21426,13 @@ msgstr "그룹 나가기"
 msgid "Leave it empty on a site with one church."
 msgstr "교회가 하나뿐인 사이트에서는 비워 두십시오."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "교회 AI 기능에서 나를 제외"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "교인 요람, 인쇄된 교회 요람, 주보의 생일 및 결혼기념일에서 저를 제외합니다."
 
@@ -21723,7 +21714,7 @@ msgid "List the <a href=\"/desk/manual%3A-people\">People</a> that the record is
 msgstr "세부 정보 탭의 <b>교인</b> 표에 이 기록의 대상인 <a href=\"/desk/manual%3A-people\">교인</a>을 나열하십시오. 가족이라면 부모와 자녀이고, 단체라면 그 단체의 연락 담당자입니다. 한 가정을 한 번에 모두 추가하려면 표 아래의 <b>가족 추가</b>를 클릭하고 <a href=\"/desk/manual%3A-people\">가족</a>을 고르십시오. 아직 목록에 없는 가족 구성원이 모두 표에 추가됩니다. 저장해야 추가한 내용이 유지됩니다."
 
 #. Description of the 'Steps' (Section Break) field in DocType 'Cit Pathway'
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:44
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:42
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "사람들이 보통 거치는 순서대로 단계를 나열하십시오. 나중 단계를 앞 단계보다 먼저 마칠 수도 있습니다."
 
@@ -22676,7 +22667,6 @@ msgstr "메시지"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "결제 수단"
 
@@ -23119,7 +23109,7 @@ msgstr "{0}(으)로 섬기는 월 최대 횟수"
 msgid "Move To"
 msgstr "이동"
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:86
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:95
 #, python-brace-format
 msgid "Move the open cards off {0} before you remove it."
 msgstr "{0}을(를) 제거하기 전에 그 단계에 있는 진행 중인 카드를 다른 단계로 옮기십시오."
@@ -23166,7 +23156,7 @@ msgstr "음악"
 msgid "My Assignments"
 msgstr "내 배정"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "내 정보"
@@ -23727,7 +23717,6 @@ msgstr "이 헌금에 대해 완료된 결제를 찾지 못했습니다."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "이 기간에 기록된 헌금이 없습니다."
 
@@ -23973,7 +23962,7 @@ msgstr "AI가 실제 손글씨 카드를 얼마나 잘 읽는지는 아직 아�
 msgid "Nobody has said who sees what this model is sent. Set its Privacy Label from the provider's terms."
 msgstr "이 모델로 보내는 내용을 누가 보는지 아직 아무도 정하지 않았습니다. 제공업체 약관에 따라 개인정보 라벨을 설정하십시오."
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:62
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:71
 #, python-brace-format
 msgid "Nobody is told when a card reaches the step {0}, because it has no Assign To."
 msgstr "{0} 단계에 담당자가 없으므로 카드가 이 단계에 도달해도 아무에게도 알리지 않습니다."
@@ -24241,7 +24230,7 @@ msgstr "{0} 메모"
 #: churchit/cit_finances/doctype/cit_fund_transfer/cit_fund_transfer.json:79
 #: churchit/cit_finances/doctype/cit_giving_import/cit_giving_import.json:93
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:150
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:126
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:124
 #: churchit/cit_finances/report/collection_bank_reconciliation/collection_bank_reconciliation.py:41
 #: churchit/cit_finances/report/expenses/expenses.py:36
 #: churchit/cit_finances/report/fund_transactions/fund_transactions.py:21
@@ -24269,7 +24258,7 @@ msgstr "{0} 메모"
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.py:34
 #: churchit/cit_people/report/position_roster/position_roster.py:37
 #: churchit/cit_people/report/visitation_followups_needed/visitation_followups_needed.py:42
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:150
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:149
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:42
 #: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:78
 #: frontend/src/pages/events/SignUpDetail.vue:105
@@ -25665,7 +25654,7 @@ msgid "Pathway"
 msgstr "성장 경로"
 
 #. Label of the pathway_name (Data) field in DocType 'Cit Pathway'
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:21
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:20
 msgid "Pathway Name"
 msgstr "성장 경로 이름"
 
@@ -26318,7 +26307,7 @@ msgstr "교인, 가족, 그룹, 선교사, 기도 요청, 행사, 질문 세트,
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:62
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:92
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:90
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:126
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:136
 #: churchit/cit_ministries/page/check_in/check_in.js:1163
@@ -26997,7 +26986,7 @@ msgid "Prefix"
 msgstr "호칭"
 
 #. Label of the prepared_by (Link) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:78
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:77
 msgid "Prepared By"
 msgstr "작성자"
 
@@ -27014,7 +27003,7 @@ msgstr "프레젠테이션"
 #. Label of the presentation_history (Table) field in DocType 'Cit Sermon'
 #. Label of the presentation_history_tab (Tab Break) field in DocType 'Cit
 #. Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:144
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:143
 msgid "Presentation History"
 msgstr "설교 이력"
 
@@ -27093,7 +27082,7 @@ msgid "Primary Contact"
 msgstr "대표 연락인"
 
 #. Label of the speaker (Link) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:67
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:65
 msgid "Primary Speaker"
 msgstr "주 설교자"
 
@@ -27104,7 +27093,8 @@ msgstr "대표 연락인"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "인쇄"
 
@@ -27457,7 +27447,7 @@ msgstr "공개 키"
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:235
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:157
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:263
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:112
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:111
 msgid "Publish"
 msgstr "게시"
 
@@ -27467,7 +27457,7 @@ msgid "Publish as a Form"
 msgstr "양식으로 게시"
 
 #. Label of the publish (Check) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:92
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:90
 msgid "Publish to Website"
 msgstr "웹사이트에 게시"
 
@@ -27919,7 +27909,7 @@ msgstr "기록 일시는 미래일 수 없습니다."
 #. Label of the audio_recording (Attach) field in DocType 'Cit Sermon
 #. Presentation'
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:128
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:176
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:175
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:50
 msgid "Recording"
 msgstr "녹음"
@@ -28858,7 +28848,7 @@ msgid "Row {0}: a workflow cannot start itself."
 msgstr "{0}행: 워크플로는 자기 자신을 시작할 수 없습니다."
 
 #: churchit/cit_people/doctype/cit_follow_up_trigger/cit_follow_up_trigger.py:24
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:23
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:30
 #, python-brace-format
 msgid "Row {0}: choose a smart list, a saved Report Builder list of people or a saved Attendance Count."
 msgstr "{0}행: 스마트 목록(저장된 보고서 빌더 교인 목록 또는 저장된 출석 인원 보고서)을 선택하십시오."
@@ -28948,7 +28938,7 @@ msgstr ""
 msgid "Row {0}: {1} cannot read the {2} records of this church, so they cannot review them."
 msgstr "{0}행: {1}은(는) 이 교회의 {2} 기록을 읽을 수 없으므로 검토할 수 없습니다."
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:144
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:153
 #, python-brace-format
 msgid "Row {0}: {1} cannot see {2}'s records, so they cannot take this step."
 msgstr "{0}행: {1}은(는) {2}의 기록을 볼 수 없으므로 이 단계를 맡을 수 없습니다."
@@ -28958,7 +28948,7 @@ msgstr "{0}행: {1}은(는) {2}의 기록을 볼 수 없으므로 이 단계를 
 msgid "Row {0}: {1} cannot select a {2}, so their suggestions cannot name one."
 msgstr "{0}행: {1}은(는) {2}을(를) 선택할 수 없으므로, 제안에서도 지정할 수 없습니다."
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:140
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:149
 #, python-brace-format
 msgid "Row {0}: {1} cannot sign in, so they cannot take this step."
 msgstr "{0}행: {1}은(는) 로그인할 수 없으므로 이 단계를 맡을 수 없습니다."
@@ -29029,11 +29019,11 @@ msgid "Sample Data"
 msgstr "샘플 데이터"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "샘플 데이터가 생성되었습니다."
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "샘플 데이터가 삭제되었습니다."
 
@@ -29063,7 +29053,7 @@ msgstr "토요일"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -29242,7 +29232,7 @@ msgstr "점수"
 
 #. Label of the scripture (Data) field in DocType 'Cit Sermon'
 #. Label of the scripture (Data) field in DocType 'Cit Sermon Slide'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:103
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:102
 #: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:53
 msgid "Scripture"
 msgstr "성경 말씀"
@@ -29577,7 +29567,7 @@ msgid "Sent a link to update their details to {0}."
 msgstr "{0}에게 정보 업데이트 링크를 보냈습니다."
 
 #. Description of the 'Scripture' (Data) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:99
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:98
 msgid "Separate several passages with a semicolon."
 msgstr "본문이 여러 개이면 세미콜론(;)으로 구분하십시오."
 
@@ -29589,7 +29579,7 @@ msgstr "9월"
 
 #. Label of the series (Link) field in DocType 'Cit Sermon'
 #: churchit/cit_study/ai.py:182
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:86
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:85
 msgid "Series"
 msgstr "시리즈"
 
@@ -29598,12 +29588,12 @@ msgid "Series Description"
 msgstr "시리즈 설명"
 
 #. Label of the image (Attach Image) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:107
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:105
 msgid "Series Image"
 msgstr "시리즈 이미지"
 
 #. Label of the series_name (Data) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:30
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:29
 msgid "Series Name"
 msgstr "시리즈 이름"
 
@@ -29617,7 +29607,7 @@ msgid "Sermon"
 msgstr "설교"
 
 #. Label of the sermon_date (Date) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:94
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:93
 msgid "Sermon Date"
 msgstr "설교 날짜"
 
@@ -30009,7 +29999,7 @@ msgstr "공유"
 #. Label of the shared_by_church (Link) field in DocType 'Cit Sermon Handout'
 #. Label of the shared_by_church (Link) field in DocType 'Cit Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:64
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:60
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:58
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:55
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:138
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:69
@@ -30020,9 +30010,9 @@ msgstr "공유"
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:61
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:75
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:82
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:69
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:68
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:47
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:57
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:55
 msgid "Shared By"
 msgstr "공유 교회"
 
@@ -30087,7 +30077,7 @@ msgstr "가정 전체가 함께 사용합니다. 한 사람만의 전화번호�
 #. Label of the is_shared (Check) field in DocType 'Cit Sermon Handout'
 #. Label of the is_shared (Check) field in DocType 'Cit Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:56
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:52
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:50
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:47
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:130
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:61
@@ -30097,9 +30087,9 @@ msgstr "가정 전체가 함께 사용합니다. 한 사람만의 전화번호�
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:52
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:53
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:74
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:61
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:60
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:39
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:49
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:47
 msgid "Shared with All Churches"
 msgstr "모든 교회와 공유"
 
@@ -30173,13 +30163,13 @@ msgstr "공개 웹사이트 표시"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "주소 표시"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "생일 표시(월, 일)"
 
@@ -30189,7 +30179,7 @@ msgstr "이전 기록 보기"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "이메일 표시"
 
@@ -30227,7 +30217,7 @@ msgstr "우리 가정 패스 보기"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "전화번호 표시"
 
@@ -30563,7 +30553,7 @@ msgstr "슬라이드 {0}에는 보여 줄 기록이나 성경 본문이 필요�
 #. Label of the slides (Table) field in DocType 'Cit Sermon'
 #. Label of the slides_tab (Tab Break) field in DocType 'Cit Sermon'
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:169
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:138
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:137
 msgid "Slides"
 msgstr "슬라이드"
 
@@ -30869,7 +30859,7 @@ msgstr "시작"
 #: churchit/cit_people/doctype/cit_position/cit_position.json:28
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.js:28
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.py:32
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:75
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:73
 msgid "Start Date"
 msgstr "시작일"
 
@@ -30886,7 +30876,7 @@ msgstr "시작 시간"
 
 #. Label of the section_break_triggers (Section Break) field in DocType 'Cit
 #. Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:83
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:81
 msgid "Start a Card When"
 msgstr "카드 시작 조건"
 
@@ -31093,8 +31083,8 @@ msgstr "단계 도달"
 #. Label of the section_break_steps (Section Break) field in DocType 'Cit
 #. Pathway'
 #. Label of the steps (Table) field in DocType 'Cit Pathway'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:76
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:47
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:74
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:45
 msgid "Steps"
 msgstr "단계"
 
@@ -31392,7 +31382,7 @@ msgstr "밝은 모드 또는 어두운 모드로 전환"
 #: churchit/cit_finances/doctype/cit_payment_type/cit_payment_type.json:66
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:104
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:98
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:161
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:159
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:101
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:307
 #: churchit/cit_ministries/doctype/cit_case_type/cit_case_type.json:46
@@ -31435,7 +31425,7 @@ msgstr "밝은 모드 또는 어두운 모드로 전환"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:187
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:108
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:185
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:148
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:146
 #: churchit/cit_people/doctype/cit_group/cit_group.json:263
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:78
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:111
@@ -31449,7 +31439,7 @@ msgstr "밝은 모드 또는 어두운 모드로 전환"
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:129
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:53
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:86
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:74
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:72
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:250
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:203
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1068
@@ -31475,9 +31465,9 @@ msgstr "밝은 모드 또는 어두운 모드로 전환"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:156
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:150
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:91
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:211
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:210
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:81
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:134
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:132
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:128
 msgid "System Manager"
 msgstr "시스템 관리자"
@@ -31567,7 +31557,6 @@ msgstr "납세자 번호"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "고유번호: {0}"
@@ -32667,7 +32656,7 @@ msgstr "이 질문을 공유한 교회입니다. 공유를 중단하면 질문�
 #. Description of the 'Shared By' (Link) field in DocType 'Cit Sermon Handout'
 #. Description of the 'Shared By' (Link) field in DocType 'Cit Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:59
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:55
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:53
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:50
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:133
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:64
@@ -32677,9 +32666,9 @@ msgstr "이 질문을 공유한 교회입니다. 공유를 중단하면 질문�
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:55
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:56
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:70
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:64
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:63
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:42
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:52
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:50
 msgid "The church that shared this record. It returns here if sharing is switched off."
 msgstr "이 기록을 공유한 교회입니다. 공유를 끄면 기록이 이 교회로 돌아옵니다."
 
@@ -32687,7 +32676,7 @@ msgstr "이 기록을 공유한 교회입니다. 공유를 끄면 기록이 이 
 msgid "The church uses AI now."
 msgstr "교회는 현재 AI를 사용하고 있습니다."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "교회 시스템은 AI를 사용하여 직원을 도울 수 있습니다: 브리핑, 메모 초안, 보고서 설명, 새 요청에 대한 제안."
 
@@ -32724,7 +32713,7 @@ msgid "The date the letter was shared to the church."
 msgstr "교회에 편지를 공유한 날짜입니다."
 
 #. Description of the 'Sermon Date' (Date) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:90
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:89
 msgid "The date the sermon was first preached. Left blank, it is set from the earliest date in Presentation History."
 msgstr "설교를 처음 전한 날짜입니다. 비워 두면 설교 이력에서 가장 이른 날짜로 설정됩니다."
 
@@ -33865,6 +33854,11 @@ msgstr "추가한 참석자를 위한 빈자리가 부족합니다."
 msgid "There are three ways that AI can reach your church's data:"
 msgstr "AI가 교회 데이터에 접근하는 방법은 세 가지입니다:"
 
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:37
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "{0}(이)라는 후속 관리 흐름이 이미 있습니다. 이 흐름에 다른 이름을 지정하십시오."
+
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.py:20
 #, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
@@ -33885,17 +33879,32 @@ msgstr "{0}(이)라는 사역이 이미 있습니다. 이 사역에 다른 이�
 msgid "There is already a missionary called {0}. Give this missionary another name."
 msgstr "{0}(이)라는 선교사가 이미 있습니다. 이 선교사에게 다른 이름을 지정하십시오."
 
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:20
+#, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "{0}(이)라는 경로가 이미 있습니다. 이 경로에 다른 이름을 지정하십시오."
+
 #: churchit/cit_operations/doctype/cit_room/cit_room.py:70
 #, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "{0}(이)라는 장소가 이미 있습니다. 이 장소에 다른 이름을 지정하십시오."
+
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.py:20
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "{0}(이)라는 설교 시리즈가 이미 있습니다. 이 시리즈에 다른 이름을 지정하십시오."
+
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.py:18
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "{0}(이)라는 거래처가 이미 있습니다. 이 거래처에 다른 이름을 지정하십시오."
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "숨은 조건은 없습니다. Churchit은 호스팅 비용 외에는 무료입니다. 첫 개발자는 교회가 체계적으로 운영되어야 하는 필요를 이용해 기업들이 이익을 얻는 것을 보고 마음 아파했습니다. \"너희가 거저 받았으니 거저 주어라\"(마태복음 10:8): 교회는 자기 교인들의 헌금과 너그러운 나눔으로 스스로를 꾸려 갈 수 있습니다."
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "아직 교회가 없습니다. 먼저 교회 기록을 만드십시오."
 
@@ -34193,6 +34202,10 @@ msgstr "이 양식은 열려 있지 않습니다."
 msgid "This gift is also on row {0}."
 msgstr "이 헌금은 {0}행에도 있습니다."
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "이 헌금 내역서는 본인의 것이 아닙니다."
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "이 그룹에는 아직 리더가 없습니다."
@@ -34432,10 +34445,6 @@ msgstr "이 보고서에는 수정할 수 있는 잘못된 이메일 주소나 �
 msgid "This request is not yours."
 msgstr "이 요청은 본인의 요청이 아닙니다."
 
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "이 헌금 내역서는 본인의 것이 아닙니다."
-
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
 msgstr "이 요청은 비공개입니다. 기도팀이나 교회에 공유하지 마십시오."
@@ -34666,7 +34675,7 @@ msgid "Tick when only the month and day are known. The year in Date is then igno
 msgstr "월과 일만 알 때 체크하십시오. 그러면 날짜의 연도는 무시됩니다."
 
 #. Description of the 'Is a Business' (Check) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:104
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:102
 msgid "Tick when this vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only when this is ticked."
 msgstr "이 거래처가 개인이 아니라 회사, 상점, 단체일 때 체크하십시오. AI가 켜져 있으면 유형 제안은 이 항목이 체크된 경우에만 거래처 이름을 보냅니다."
 
@@ -35159,7 +35168,6 @@ msgstr "총 지출"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "헌금 합계"
 
@@ -35191,7 +35199,7 @@ msgid "Transactions by Date"
 msgstr "날짜별 거래 내역"
 
 #. Label of the transcript (Long Text) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:157
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:156
 msgid "Transcript"
 msgstr "녹취록"
 
@@ -35268,7 +35276,7 @@ msgid "Trigger"
 msgstr "시작 조건"
 
 #. Label of the triggers (Table) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:89
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:87
 msgid "Triggers"
 msgstr "시작 조건"
 
@@ -35973,7 +35981,7 @@ msgid "Vendor"
 msgstr "거래처"
 
 #. Label of the vendor_name (Data) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:33
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:32
 msgid "Vendor Name"
 msgstr "거래처 이름"
 
@@ -36023,7 +36031,7 @@ msgid "Video"
 msgstr "동영상"
 
 #. Label of the media_url (Data) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:123
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:122
 msgid "Video Link"
 msgstr "동영상 링크"
 
@@ -37445,7 +37453,7 @@ msgid "Workflow"
 msgstr "워크플로"
 
 #. Label of the workflow_name (Data) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:30
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:29
 msgid "Workflow Name"
 msgstr "워크플로 이름"
 
@@ -38070,7 +38078,7 @@ msgstr "소속 교회가 churchit의 AI 기능에서 교회 기록을 제외하�
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "복사한 알림은 Churchit이 업데이트되어도 문구가 그대로 유지됩니다. 새 문구를 받으려면 기본 제공 알림을 다시 복제하십시오. 헌금 집계의 각 헌금자에게 보내는 영수증은 헌금 설정에서 설정합니다(<a href=\"/desk/manual%3A-finances\">재정 매뉴얼</a> 참조)."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "정보가 저장되었습니다."
 
@@ -39668,7 +39676,7 @@ msgstr "더 이상 어떤 헌금자에게도 필요하지 않은 내역서 {0}�
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format

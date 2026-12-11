@@ -26,6 +26,8 @@ With more than one church, each church-specific record, such as a Person, Family
 
 - You can add such a record only for a record of your own church or a shared one. You cannot book another church's room, spend from its fund, or record a care request or a prayer for its people.
 
+- Two churches can each keep a Vendor, Sermon Series, Pathway, Follow-up Workflow or Sermon of the same name, such as an Easter series. Its ID ends with the church's **Abbreviation**, such as Easter - MC for the main church and Easter - BC for a branch, while its name shows as you typed it. One church still cannot have two of the same name.
+
 - Single-church sites never see the Church field.
 
 ## Share a record with every church
