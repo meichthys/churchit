@@ -243,10 +243,13 @@ class TestMemberAppGiving(RollbackEachTest):
 		self.assertEqual(frappe.db.get_value("Cit Pledge", desk_pledge, "amount"), 500)
 
 	def test_a_login_with_no_person_is_refused(self):
+		statement = self.make_statement(self.person).name
 		frappe.set_user(ensure_user("portal-giving-nobody@example.com", "Nobody"))
 		for call in (giving.get_pledges, giving.get_statements):
 			with self.assertRaises(frappe.PermissionError):
 				call()
+		with self.assertRaises(frappe.PermissionError):
+			giving.get_statement(statement)
 
 	def test_a_switched_off_page_is_refused(self):
 		self.as_staff(switch_page, "pledge", 0)
@@ -256,6 +259,8 @@ class TestMemberAppGiving(RollbackEachTest):
 				call()
 		with self.assertRaises(frappe.PermissionError):
 			giving.save_pledge(self.campaign_a, 10, "One Time")
+		with self.assertRaises(frappe.PermissionError):
+			giving.get_statement(self.make_statement(self.person).name)
 
 	def test_staff_saving_a_members_pledge_tells_that_members_open_app(self):
 		with patch("churchit.portal.realtime.frappe.publish_realtime") as publish:
@@ -285,3 +290,30 @@ class TestMemberAppGiving(RollbackEachTest):
 		household = self.make_statement(spouse, family=family.name).name
 
 		self.assertIn(household, [row["name"] for row in giving.get_statements()["items"]])
+
+	def test_a_member_opens_their_own_statement_as_printed(self):
+		mine = self.make_statement(self.person)
+
+		sheet = giving.get_statement(mine.name)
+
+		self.assertEqual(sheet["title"], mine.title)
+		self.assertIn('class="statement"', sheet["html"])
+		self.assertIn("Giver", sheet["html"])
+
+	def test_another_persons_statement_is_refused(self):
+		theirs = self.make_statement(self.other_person).name
+
+		with self.assertRaises(frappe.PermissionError):
+			giving.get_statement(theirs)
+
+	def test_a_household_statement_opens_for_every_member(self):
+		family = frappe.get_doc({"doctype": "Cit Family", "family_name": "_Test Portal Household"}).insert(
+			ignore_permissions=True
+		)
+		spouse = self.as_staff(
+			make_person, "_Test Portal", "Spouse", family=family.name, church=self.branch_a
+		).name
+		frappe.db.set_value("Cit Person", self.person, "family", family.name)
+		household = self.make_statement(spouse, family=family.name).name
+
+		self.assertIn('class="statement"', giving.get_statement(household)["html"])

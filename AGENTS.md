@@ -669,7 +669,8 @@ line break.
 Every field a page shows carries a badge on its desk form, worked out by scanning the pages
 themselves (`cit_website/published_fields.py`). Nothing is declared by hand: a new www page,
 published Web Page, Web Form or guest endpoint is picked up, and so are the helpers, jinja methods
-and included templates it calls. The scan finds a read by the doctype it names as a string, so pass
+and included templates it calls, and a template it renders with `frappe.render_template` and a literal
+`churchit/...` path (a path held in a variable is not followed). The scan finds a read by the doctype it names as a string, so pass
 doctypes to `frappe.get_all` and similar calls as literals. An Event's schedule row shows the
 title of whatever record it links to, so `schedule_item_entries` badges the title field of each
 doctype that a schedule row names, as members-only. The member app's My Details page reads the Person
@@ -2363,8 +2364,9 @@ the page writes each value with Jinja's `tojson`.
 The old member pages and member web forms are gone. Only their routes stay: they redirect (302, query string kept)
 to `/portal/<old route>`, and the list is in `hooks.py` `website_redirects`. The app's routes keep the
 old route names and legacy sub-paths (`/event-sign-up/<name>/edit`), so emails, bookmarks and the
-installed app's shortcuts keep working. `/bulletins?name=` and `/statements?name=` stay server pages,
-and `/bible`, `/register` and the guest and emailed-key pages are not redirected. Redirects run before
+installed app's shortcuts keep working. `/statements?name=X` opens `/portal/statements/X`, which shows the
+statement body that the Contribution Statement print format uses (`giving.get_statement`). `/bulletins?name=`
+stays a server page, and `/bible`, `/register` and the guest and emailed-key pages are not redirected. Redirects run before
 every page renderer, so `SwitchedOffPage` also reads `/portal/<page>` as `<page>`.
 
 The app reads and writes only through `churchit/portal/<area>.py` and a few existing whitelisted

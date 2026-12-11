@@ -168,10 +168,11 @@ class TestPublishedFields(FrappeTestCase):
 		self.assertEqual({source["access"] for source in sources}, {MEMBERS})
 
 	def test_fields_read_through_an_included_template(self):
-		# /statements includes the statement body, which calls the statement_header jinja method.
+		# The member app's giving module renders the statement body, which calls the statement_header
+		# jinja method.
 		published = published_field_map()
-		self.assertIn("statements", routes(published, "Cit Giving Statement", "total_amount"))
-		self.assertIn("statements", routes(published, "Cit Church", "tax_id"))
+		self.assertIn("portal/pledge", routes(published, "Cit Giving Statement", "total_amount"))
+		self.assertIn("portal/pledge", routes(published, "Cit Church", "tax_id"))
 
 	def test_fields_read_through_an_imported_helper(self):
 		# The app's account module reads each purpose and the church's name through
@@ -219,7 +220,6 @@ class TestPublishedFields(FrappeTestCase):
 
 	def test_a_page_that_sends_every_guest_to_login_is_members_only(self):
 		access = {source["route"]: source["access"] for source, _ in code_sources()}
-		self.assertEqual(access["statements"], MEMBERS)
 		self.assertEqual(access["bulletins"], MEMBERS)
 		self.assertEqual(access["member-portal"], MEMBERS)
 		self.assertEqual(access["calendar"], PUBLIC)

@@ -56,6 +56,8 @@ class TestMemberPortalPage(RollbackEachTest):
 			"/event-sign-up/new?event=EVT-1": "/portal/event-sign-up/new?event=EVT-1",
 			"/group-leader?group=GRP-1": "/portal/group-leader?group=GRP-1",
 			"/bulletins": "/portal/bulletins",
+			"/statements": "/portal/statements",
+			"/statements?name=STMT-1": "/portal/statements/STMT-1",
 		}
 		for path, target in expected.items():
 			route, _, query = path.partition("?")

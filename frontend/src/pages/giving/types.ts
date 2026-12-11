@@ -29,3 +29,9 @@ export interface Statement {
 	period_display: string;
 	total_display: string;
 }
+
+/** One statement, drawn by the server as the printed statement. */
+export interface StatementSheet {
+	title: string;
+	html: string;
+}

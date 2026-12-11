@@ -191,17 +191,27 @@ website_redirects = [
 			"pledge",
 		)
 	),
-	# The digital bulletin and the printable statement (?name=) stay pages of their own; the lists move
-	# into the app, with any other query string (?church=, a mail tool's utm_ tags).
-	*(
-		{
-			"source": rf"/{route}(\?(?!(?:.*&)?name=).*)?",
-			"target": f"/portal/{route}",
-			"redirect_http_status": 302,
-			"match_with_query_string": True,
-		}
-		for route in ("bulletins", "statements")
-	),
+	# The digital bulletin (?name=) stays a page of its own; the list moves into the app, with any other
+	# query string (?church=, a mail tool's utm_ tags).
+	{
+		"source": r"/bulletins(\?(?!(?:.*&)?name=).*)?",
+		"target": "/portal/bulletins",
+		"redirect_http_status": 302,
+		"match_with_query_string": True,
+	},
+	# A giving statement opens in the app: /statements?name=X at /portal/statements/X.
+	{
+		"source": r"/statements\?(?:.*&)?name=([^&]+).*",
+		"target": r"/portal/statements/\1",
+		"redirect_http_status": 302,
+		"match_with_query_string": True,
+	},
+	{
+		"source": r"/statements(\?.*)?",
+		"target": "/portal/statements",
+		"redirect_http_status": 302,
+		"match_with_query_string": True,
+	},
 ]
 
 # One page per published sermon. A sermon name can hold a slash. The member app (frontend/) draws
