@@ -35,7 +35,7 @@
  ],
  "login_required": 0,
  "max_attachment_size": 0,
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-10 18:30:26.770111",
  "modified_by": "Administrator",
  "module": "Cit Prayers",
  "name": "prayer-request-anonymous",
@@ -154,12 +154,12 @@
    "fieldtype": "Small Text",
    "hidden": 0,
    "label": "Request",
-   "mandatory_depends_on": "eval: doc.type!=\"Unspoken\"",
+   "mandatory_depends_on": "eval: doc.type!=\"Unspoken\" && doc.type!=\"Salvation\";",
    "max_length": 0,
    "max_value": 0,
    "precision": "",
    "read_only": 0,
-   "reqd": 1,
+   "reqd": 0,
    "show_in_filter": 0
   }
  ]
