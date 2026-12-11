@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 11:22+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: zh\n"
@@ -529,8 +529,8 @@ msgstr "- <b>联系人</b>：<b>电子邮件</b>、<b>电话号码</b>和<b>地�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>创建示例数据</b>会向您的教会添加虚构的人员、家庭、基金和其他记录，以及用各自邮箱地址作为密码的演示登录帐号。"
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -6867,8 +6867,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">AI永远不会做�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">删除所有数据</span><br>“删除所有数据”也会删除您自己添加的记录。请在教会开始使用站点之前移除示例数据。不要在可以从互联网访问的站点上使用示例数据，因为每个演示登录帐号都以其电子邮箱地址作为密码。"
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -7753,7 +7753,7 @@ msgstr "分堂如果把<b>法定名称</b>、<b>税号</b>、<b>默认圣经译�
 
 #. Description of the 'Triggers' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:86
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:84
 msgid "A card starts by itself when one of these happens to a person. A person has one open card on a workflow at a time."
 msgstr "当某人发生以下任一情况时，卡片会自动开启。同一时间，一个人在一个流程上只有一张未关闭的卡片。"
 
@@ -7944,12 +7944,12 @@ msgid "A fill-in-the-blank outline of a sermon for listeners, printed as the ser
 msgstr "供听众使用的讲道填空大纲，作为周报的讲道笔记插页打印。用方括号括住一个词或短语，例如[恩典]，即可将其打印为空白。"
 
 #. Description of the 'Handout' (Link) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:128
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:127
 msgid "A fill-in-the-blank outline printed as the sermon notes insert of a Bulletin. To start one from the notes, use Actions, Create Handout."
 msgstr "填空式提纲，作为周报的讲道讲义插页打印。要从备注开始编写一份讲义，请点击“操作”，再点击“创建讲义”。"
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:5
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:4
 msgid "A follow-up process: the steps a person moves through, and who handles each one. Cards can start on it by themselves."
 msgstr "跟进过程：一个人要经过的各个步骤，以及每一步由谁负责。卡片可以在此流程上自动开启。"
 
@@ -8312,12 +8312,12 @@ msgid "A pastoral visitation record (hospital, home, phone, or care call)."
 msgstr "牧养探访记录（医院、家中、电话或关怀电话）。"
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:5
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:4
 msgid "A path people take through the life of the church, such as from a first visit to serving. Each step is a smart list: a person has done the step when they are on its list. The Pathway Progress report shows where each person is."
 msgstr "人们在教会生活中所走的路径，例如从首次来访到参与服事。每个步骤都是一个智能名单：一个人在该名单上，就表示完成了这一步。“成长路径进度”报表显示每个人走到了哪一步。"
 
 #. Description of a DocType
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:6
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:5
 msgid "A payee (vendor) for Expense records."
 msgstr "支出记录的收款方。"
 
@@ -8605,7 +8605,7 @@ msgid "A sermon belongs to its church. Tick <b>Shared with All Churches</b> to s
 msgstr "讲道属于其所在的教会。勾选<b>与所有教会共享</b>，即可在每个教会的网站和播客中显示它。如果讲道所属的教会未发布，该讲道的页面会显示“找不到网页”。"
 
 #. Description of a DocType
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:6
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:5
 msgid "A sermon series (e.g., 'Romans', 'Sermon on the Mount', 'Advent 2025')."
 msgstr "讲道系列（例如“罗马书”、“登山宝训”、“2025年降临节”）。"
 
@@ -8875,7 +8875,7 @@ msgstr "AI只为所有人都能打开的已发布页面起草替代文字和描�
 msgid "AI explains only churchit's script reports."
 msgstr "AI只解读Churchit的脚本报表。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "AI功能"
 
@@ -9081,7 +9081,7 @@ msgstr "行动事项：{0}"
 #. Group in Cit Follow-up Card's connections
 #. Group in Cit Follow-up Workflow's connections
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:164
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:128
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:126
 msgid "Action Runs"
 msgstr "动作执行记录"
 
@@ -9107,7 +9107,7 @@ msgstr "行动事项"
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.js:91
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:194
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:220
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:100
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:98
 #: churchit/cit_people/doctype/cit_group/cit_group.js:26
 #: churchit/cit_people/doctype/cit_group/cit_group.js:41
 #: churchit/cit_people/doctype/cit_person/cit_person.js:133
@@ -9127,11 +9127,11 @@ msgstr "“操作 > 将登录限定于{0}”可以更改这一点。"
 #. Option for the 'Status' (Select) field in DocType 'Cit Counseling Case'
 #. Option for the 'Status' (Select) field in DocType 'Cit Ministry'
 #. Label of the is_active (Check) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:99
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:97
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor_list.js:10
 #: churchit/cit_ministries/doctype/cit_counseling_case/cit_counseling_case.json:81
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:81
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:49
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:47
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction_list.js:16
 msgid "Active"
 msgstr "活跃"
@@ -9608,7 +9608,7 @@ msgstr "已将{0}加入{1}。"
 #. Label of the address (Link) field in DocType 'Cit Event'
 #. Label of the address (Link) field in DocType 'Cit Location'
 #. Label of the address (Link) field in DocType 'Cit Postal Address'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:118
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:116
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:119
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:270
 #: churchit/cit_operations/doctype/cit_location/cit_location.json:78
@@ -9893,10 +9893,6 @@ msgstr "所有代祷事项"
 msgid "All sermons"
 msgstr "所有讲道"
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "所有奉献明细"
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
@@ -10057,8 +10053,7 @@ msgstr "修订自(上一版单据编号)"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -10232,7 +10227,7 @@ msgid "An https link to join online. Guests see it on the public calendar when t
 msgstr "用于在线参加的https链接。聚会发布后，访客可在公开日历上看到它。"
 
 #. Description of the 'Video Link' (Data) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:120
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:119
 msgid "An https link to the sermon video on Let's Church, YouTube or PeerTube. The sermon's web page plays it. Any other https link is shown as a link."
 msgstr "讲道视频在Let's Church、YouTube或PeerTube上的https链接。讲道网页会播放它。其他https链接会显示为链接。"
 
@@ -11096,7 +11091,7 @@ msgstr "音频播放器"
 #. Label of the audio_recording (Attach) field in DocType 'Cit Meeting Minutes'
 #. Label of the audio_recording (Attach) field in DocType 'Cit Sermon'
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:134
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:117
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:116
 msgid "Audio Recording"
 msgstr "音频录音"
 
@@ -11165,7 +11160,7 @@ msgstr "自动重新创建"
 
 #. Label of the automation_tab (Tab Break) field in DocType 'Cit Follow-up
 #. Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:111
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:109
 msgid "Automation"
 msgstr "自动化"
 
@@ -11627,7 +11622,7 @@ msgid "Bm"
 msgstr "Bm"
 
 #. Label of the kanban_board (Link) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:65
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:63
 msgid "Board"
 msgstr "看板"
 
@@ -11968,7 +11963,7 @@ msgstr "您能服事吗？"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12103,7 +12098,7 @@ msgstr "卡片识别"
 #. Verification'
 #. Group in Cit Follow-up Workflow's connections
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:92
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:123
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:121
 msgid "Cards"
 msgstr "卡片"
 
@@ -12499,7 +12494,7 @@ msgid "Check this to show this missionary on the public website."
 msgstr "勾选后，这位宣教士会显示在公开网站上。"
 
 #. Description of the 'Publish' (Check) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:108
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:107
 msgid "Check this to show this sermon on the public website."
 msgstr "勾选此项，在公开网站上显示这篇讲道。"
 
@@ -12788,12 +12783,12 @@ msgid "Choose a person"
 msgstr "选择人员"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "请选择一张小于5 MB的图片。"
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "请选择一张图片。"
 
@@ -13028,7 +13023,7 @@ msgstr "选定的人员"
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:62
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:36
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:33
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:43
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:41
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:38
 #: churchit/cit_foundations/report/churches/churches.py:21
 #: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:28
@@ -13058,12 +13053,12 @@ msgstr "选定的人员"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:111
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:50
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:71
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:40
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:38
 #: churchit/cit_people/doctype/cit_group/cit_group.json:107
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:49
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:56
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:47
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:31
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:29
 #: churchit/cit_people/doctype/cit_person/cit_person.json:153
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:46
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:39
@@ -13081,9 +13076,9 @@ msgstr "选定的人员"
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:65
 #: churchit/cit_setup/sidebar/settings/settings.json:34
 #: churchit/cit_setup/workspace/settings/settings.json:42
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:52
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:51
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:30
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:40
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:38
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:46
 #: churchit/cit_website/web_template/church_visit/church_visit.html:15
 #: churchit/public/js/church_utils.js:20 churchit/public/js/web_form_qr.js:20
@@ -13203,7 +13198,7 @@ msgstr "教会字段"
 #: churchit/cit_finances/doctype/cit_payment_type/cit_payment_type.json:90
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:129
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:123
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:185
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:183
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:329
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:278
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1154
@@ -13219,7 +13214,7 @@ msgstr "教会财务用户（教会司库角色配置）和教会管理员在这
 #. Name of a role
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:261
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:232
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:186
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:184
 #: churchit/cit_people/doctype/cit_skill/cit_skill.json:94
 msgid "Church Follow-up"
 msgstr "教会跟进"
@@ -13303,7 +13298,7 @@ msgstr "教会生活"
 #: churchit/cit_finances/doctype/cit_payment_type/cit_payment_type.json:78
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:116
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:110
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:173
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:171
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:113
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:318
 #: churchit/cit_ministries/doctype/cit_case_type/cit_case_type.json:58
@@ -13346,7 +13341,7 @@ msgstr "教会生活"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:200
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:114
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:198
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:161
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:159
 #: churchit/cit_people/doctype/cit_group/cit_group.json:275
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:90
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:122
@@ -13360,7 +13355,7 @@ msgstr "教会生活"
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:141
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:65
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:99
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:87
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:85
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:256
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:212
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1081
@@ -13388,9 +13383,9 @@ msgstr "教会生活"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:168
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:163
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:103
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:223
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:222
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:93
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:146
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:144
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:136
 msgid "Church Manager"
 msgstr "教会管理员"
@@ -13491,9 +13486,9 @@ msgstr "教会办公室用户撰写教会邮件和周报。只有教会管理员
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:247
 #: churchit/cit_people/doctype/cit_connection_card_interest/cit_connection_card_interest.json:74
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:219
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:175
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:173
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:116
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:101
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:99
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1169
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:158
 #: churchit/cit_people/doctype/cit_visitation_log/cit_visitation_log.json:161
@@ -13534,14 +13529,14 @@ msgstr "教会牧养关怀、教会管理员和系统管理员用户会在代祷
 #: churchit/cit_people/doctype/cit_family/cit_family.json:219
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:120
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:209
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:169
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:167
 #: churchit/cit_people/doctype/cit_group/cit_group.json:295
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:102
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:132
 #: churchit/cit_people/doctype/cit_inactive_reason/cit_inactive_reason.json:74
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:152
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:111
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:95
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:93
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1106
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:148
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:134
@@ -13618,7 +13613,7 @@ msgstr "教会职称"
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:59
 #: churchit/cit_people/doctype/cit_family/cit_family.json:210
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:227
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:181
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:179
 #: churchit/cit_people/doctype/cit_group/cit_group.json:285
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:111
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:141
@@ -13631,7 +13626,7 @@ msgstr "教会职称"
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:75
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:75
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:106
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:107
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:105
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:218
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1097
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:167
@@ -13649,9 +13644,9 @@ msgstr "教会职称"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:188
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:178
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:122
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:232
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:231
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:103
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:161
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:159
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:149
 msgid "Church Staff"
 msgstr "教会同工"
@@ -13693,7 +13688,7 @@ msgstr "教会任务"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:177
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:170
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:112
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:153
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:151
 msgid "Church User"
 msgstr "教会用户"
 
@@ -13730,7 +13725,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "按此顺序打印在领导层栏目中的教会岗位，以及目前担任这些岗位的人员。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "教会同工仍会在教会系统中查看您的信息，使用AI聊天或自己的AI应用的同工也可以读取其权限允许的内容。"
 
@@ -14406,7 +14401,7 @@ msgid "Cit Follow-up Trigger"
 msgstr "跟进触发条件"
 
 #. Name of a DocType
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:136
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:134
 msgid "Cit Follow-up Workflow"
 msgstr "跟进流程"
 
@@ -14639,7 +14634,7 @@ msgid "Cit Online Donation"
 msgstr "在线奉献记录"
 
 #. Name of a DocType
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:62
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:60
 msgid "Cit Pathway"
 msgstr "成长路径"
 
@@ -14837,7 +14832,7 @@ msgid "Cit Room Setup"
 msgstr "房间布置"
 
 #. Name of a DocType
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:199
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:198
 msgid "Cit Sermon"
 msgstr "讲道"
 
@@ -14852,7 +14847,7 @@ msgid "Cit Sermon Presentation"
 msgstr "讲道投影"
 
 #. Name of a DocType
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:122
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:120
 msgid "Cit Sermon Series"
 msgstr "讲道系列"
 
@@ -14902,7 +14897,7 @@ msgid "Cit Task Item"
 msgstr "教会任务项目"
 
 #. Name of a DocType
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:149
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:147
 msgid "Cit Vendor"
 msgstr "收款方"
 
@@ -15390,7 +15385,7 @@ msgstr "联络状态"
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:196
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:195
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:307
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:116
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:114
 #: churchit/cit_people/doctype/cit_group/cit_group.json:220
 #: churchit/cit_people/doctype/cit_person/cit_person.json:438
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:56
@@ -15403,7 +15398,7 @@ msgstr "关联"
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Person'
 #. Label of the contact_method (Select) field in DocType 'Cit Person Note'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:113
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:111
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:114
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:292
 #: churchit/cit_people/doctype/cit_person/cit_person.json:174
@@ -15529,7 +15524,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "奉献明细"
 
@@ -15542,7 +15536,6 @@ msgstr "奉献款"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "奉献者"
 
@@ -15979,7 +15972,6 @@ msgstr "数据导入"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "日期"
 
@@ -16186,7 +16178,7 @@ msgid "Default Bible Translation"
 msgstr "默认圣经译本"
 
 #. Label of the default_expense_type (Link) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:70
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:68
 msgid "Default Expense Type"
 msgstr "默认支出类型"
 
@@ -16397,7 +16389,7 @@ msgstr "请用一两句话描述您需要什么。"
 #: churchit/cit_people/doctype/cit_connection_card_interest/cit_connection_card_interest.json:24
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:13
 #: churchit/cit_people/doctype/cit_follow_up_step/cit_follow_up_step.json:44
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:58
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:56
 #: churchit/cit_people/doctype/cit_group/cit_group.json:61
 #: churchit/cit_people/doctype/cit_group_role/cit_group_role.json:27
 #: churchit/cit_people/doctype/cit_group_status/cit_group_status.json:26
@@ -16408,7 +16400,7 @@ msgstr "请用一两句话描述您需要什么。"
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:27
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:27
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:43
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:41
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:39
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:28
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:14
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:26
@@ -16418,7 +16410,7 @@ msgstr "请用一两句话描述您需要什么。"
 #: churchit/cit_prayers/doctype/cit_prayer_request_status/cit_prayer_request_status.json:29
 #: churchit/cit_prayers/doctype/cit_prayer_request_type/cit_prayer_request_type.json:30
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:91
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:101
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:99
 #: churchit/templates/print_formats/setup_sheet.html:39
 msgid "Description"
 msgstr "描述"
@@ -16467,14 +16459,14 @@ msgstr "详情"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:279
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:144
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:114
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:106
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:104
 #: churchit/cit_people/doctype/cit_group/cit_group.json:206
 #: churchit/cit_people/doctype/cit_person/cit_person.json:837
 #: churchit/cit_prayers/report/active_prayer_list/active_prayer_list.py:30
 #: churchit/cit_prayers/report/prayer_requests_recently_answered/prayer_requests_recently_answered.py:34
 #: churchit/cit_prayers/report/prayer_requests_recently_created/prayer_requests_recently_created.py:38
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:33
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:171
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:170
 msgid "Details"
 msgstr "详细信息"
 
@@ -16850,7 +16842,7 @@ msgstr "每条指明某个代祷事项的祷告都会让该代祷事项的代祷
 
 #. Description of the 'Actions' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:97
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:95
 msgid "Each action runs once for each card and event. It is never retried."
 msgstr "每个动作对每张卡片的每个事件只执行一次，从不重试。"
 
@@ -17086,7 +17078,7 @@ msgstr "Em"
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:104
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement_list.js:146
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:99
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:83
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:81
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:133
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:129
 #: churchit/cit_people/contact_cards.py:207
@@ -17376,7 +17368,7 @@ msgstr "结束"
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.js:34
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.py:33
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:162
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:86
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:84
 msgid "End Date"
 msgstr "结束日期"
 
@@ -17704,7 +17696,7 @@ msgstr "每两周"
 #. Sermon Handout'
 #. Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:52
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:48
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:46
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:43
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:126
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:57
@@ -17713,9 +17705,9 @@ msgstr "每两周"
 #: churchit/cit_operations/doctype/cit_location/cit_location.json:48
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:48
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:49
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:57
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:56
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:35
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:45
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:43
 msgid "Every church can see and use this record. Leave off to keep it to this church."
 msgstr "每个教会都可以查看和使用此记录。不勾选则仅限本教会。"
 
@@ -19003,7 +18995,6 @@ msgstr "全名"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "基金"
 
@@ -19269,12 +19260,12 @@ msgstr "每个问题都要有自己的答案名称：{0}。"
 msgid "Give each setup its own name: {0}."
 msgstr "请为每种布置方式取一个不同的名称：{0}。"
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:54
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:63
 #, python-brace-format
 msgid "Give each step its own name. Used more than once: {0}."
 msgstr "请为每个步骤起不同的名称。重复使用的名称：{0}。"
 
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:18
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:25
 #, python-brace-format
 msgid "Give each step its own name: {0}."
 msgstr "请为每个步骤起不同的名称：{0}。"
@@ -19309,7 +19300,6 @@ msgstr "已同意"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "奉献者"
 
@@ -19354,6 +19344,7 @@ msgstr "为您的教会提供一个网站，包含活动、讲道和奉献页面
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "奉献"
@@ -19377,10 +19368,11 @@ msgstr "奉献设置决定公开的/give网页所用的支付网关、基金和�
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "奉献明细"
 
@@ -19778,7 +19770,7 @@ msgid "Handed Out On"
 msgstr "发放日期"
 
 #. Label of the handout (Link) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:131
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:130
 msgid "Handout"
 msgstr "讲义"
 
@@ -19882,7 +19874,7 @@ msgstr "不在通讯录和周报中显示"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "在会友通讯录中隐藏我"
 
@@ -20102,7 +20094,6 @@ msgstr "选择“家庭”时，会把家庭中每个人的奉献合并到一份
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "家庭奉献明细"
 
@@ -20834,7 +20825,7 @@ msgid "Is Single-Person Role"
 msgstr "单人岗位"
 
 #. Label of the is_business (Check) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:107
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:105
 msgid "Is a Business"
 msgstr "是机构"
 
@@ -20858,7 +20849,7 @@ msgid "It asks you some questions first."
 msgstr "它会先问您一些问题。"
 
 #. Description of the 'Transcript' (Long Text) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:154
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:153
 msgid "It is not published. When AI is on, the study helpers read it."
 msgstr "不会公开发布。开启AI后，生成研读辅助材料时会读取它。"
 
@@ -21054,7 +21045,7 @@ msgid "Kept Away From AI"
 msgstr "已排除在AI之外"
 
 #. Description of the 'Board' (Link) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:61
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:59
 msgid "Kept in step with the steps below whenever you save."
 msgstr "每次保存时，都会与下方的步骤保持一致。"
 
@@ -21435,13 +21426,13 @@ msgstr "退出小组"
 msgid "Leave it empty on a site with one church."
 msgstr "只有一个教会的站点请留空。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "将我排除在教会的AI功能之外"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "不要把我列入会友通讯录、印刷版教会通讯录，以及周报中的生日和结婚纪念日。"
 
@@ -21723,7 +21714,7 @@ msgid "List the <a href=\"/desk/manual%3A-people\">People</a> that the record is
 msgstr "在详细信息标签页的<b>人员</b>表格中，列出这条记录涉及的<a href=\"/desk/manual%3A-people\">人员</a>。对于家庭，就是父母和孩子。对于机构，就是您在那里的联系人。要一次添加整个家庭，请点击表格下方的<b>添加家庭</b>，并选择该<a href=\"/desk/manual%3A-people\">家庭</a>。家庭中尚未列出的每个人都会被加入表格。请保存表单以保留他们。"
 
 #. Description of the 'Steps' (Section Break) field in DocType 'Cit Pathway'
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:44
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:42
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "按人们通常的顺序列出步骤。一个人可以先完成后面的步骤，再完成前面的步骤。"
 
@@ -22676,7 +22667,6 @@ msgstr "消息"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "方法"
 
@@ -23119,7 +23109,7 @@ msgstr "每月担任{0}的最多次数"
 msgid "Move To"
 msgstr "移到"
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:86
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:95
 #, python-brace-format
 msgid "Move the open cards off {0} before you remove it."
 msgstr "请先把未关闭的卡片从{0}移走，再删除它。"
@@ -23166,7 +23156,7 @@ msgstr "音乐"
 msgid "My Assignments"
 msgstr "分配给我的"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "我的资料"
@@ -23727,7 +23717,6 @@ msgstr "未找到此奉献款的已完成付款。"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "此期间没有奉献记录。"
 
@@ -23973,7 +23962,7 @@ msgstr "目前还没有人衡量过AI读取真实手写卡片的效果：请先�
 msgid "Nobody has said who sees what this model is sent. Set its Privacy Label from the provider's terms."
 msgstr "还没有人说明谁能看到发送给此模型的内容。请根据服务商的条款设置其隐私标记。"
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:62
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:71
 #, python-brace-format
 msgid "Nobody is told when a card reaches the step {0}, because it has no Assign To."
 msgstr "卡片到达步骤{0}时不会通知任何人，因为该步骤没有设置“分配给”。"
@@ -24241,7 +24230,7 @@ msgstr "{0}的备注"
 #: churchit/cit_finances/doctype/cit_fund_transfer/cit_fund_transfer.json:79
 #: churchit/cit_finances/doctype/cit_giving_import/cit_giving_import.json:93
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:150
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:126
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:124
 #: churchit/cit_finances/report/collection_bank_reconciliation/collection_bank_reconciliation.py:41
 #: churchit/cit_finances/report/expenses/expenses.py:36
 #: churchit/cit_finances/report/fund_transactions/fund_transactions.py:21
@@ -24269,7 +24258,7 @@ msgstr "{0}的备注"
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.py:34
 #: churchit/cit_people/report/position_roster/position_roster.py:37
 #: churchit/cit_people/report/visitation_followups_needed/visitation_followups_needed.py:42
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:150
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:149
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:42
 #: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:78
 #: frontend/src/pages/events/SignUpDetail.vue:105
@@ -25665,7 +25654,7 @@ msgid "Pathway"
 msgstr "成长路径"
 
 #. Label of the pathway_name (Data) field in DocType 'Cit Pathway'
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:21
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:20
 msgid "Pathway Name"
 msgstr "成长路径名称"
 
@@ -26318,7 +26307,7 @@ msgstr "人员、家庭、小组、宣教士、代祷事项、聚会、问题集
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:62
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:92
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:90
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:126
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:136
 #: churchit/cit_ministries/page/check_in/check_in.js:1163
@@ -26997,7 +26986,7 @@ msgid "Prefix"
 msgstr "前缀"
 
 #. Label of the prepared_by (Link) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:78
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:77
 msgid "Prepared By"
 msgstr "准备人"
 
@@ -27014,7 +27003,7 @@ msgstr "放映"
 #. Label of the presentation_history (Table) field in DocType 'Cit Sermon'
 #. Label of the presentation_history_tab (Tab Break) field in DocType 'Cit
 #. Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:144
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:143
 msgid "Presentation History"
 msgstr "宣讲记录"
 
@@ -27093,7 +27082,7 @@ msgid "Primary Contact"
 msgstr "主要联系人"
 
 #. Label of the speaker (Link) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:67
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:65
 msgid "Primary Speaker"
 msgstr "主讲员"
 
@@ -27104,7 +27093,8 @@ msgstr "主要联系人"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "打印"
 
@@ -27457,7 +27447,7 @@ msgstr "公钥"
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:235
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:157
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:263
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:112
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:111
 msgid "Publish"
 msgstr "发布"
 
@@ -27467,7 +27457,7 @@ msgid "Publish as a Form"
 msgstr "作为表单发布"
 
 #. Label of the publish (Check) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:92
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:90
 msgid "Publish to Website"
 msgstr "发布到网站"
 
@@ -27919,7 +27909,7 @@ msgstr "记录时间不能是将来的时间。"
 #. Label of the audio_recording (Attach) field in DocType 'Cit Sermon
 #. Presentation'
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:128
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:176
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:175
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:50
 msgid "Recording"
 msgstr "录音"
@@ -28858,7 +28848,7 @@ msgid "Row {0}: a workflow cannot start itself."
 msgstr "第{0}行：流程不能开启它自己。"
 
 #: churchit/cit_people/doctype/cit_follow_up_trigger/cit_follow_up_trigger.py:24
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:23
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:30
 #, python-brace-format
 msgid "Row {0}: choose a smart list, a saved Report Builder list of people or a saved Attendance Count."
 msgstr "第{0}行：请选择一个智能名单，即已保存的人员报表生成器列表，或已保存的出席人数报表。"
@@ -28948,7 +28938,7 @@ msgstr ""
 msgid "Row {0}: {1} cannot read the {2} records of this church, so they cannot review them."
 msgstr "第{0}行：{1}无法读取此教会的{2}记录，因此无法审核这些记录。"
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:144
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:153
 #, python-brace-format
 msgid "Row {0}: {1} cannot see {2}'s records, so they cannot take this step."
 msgstr "第{0}行：{1}无法查看{2}的记录，因此不能负责此步骤。"
@@ -28958,7 +28948,7 @@ msgstr "第{0}行：{1}无法查看{2}的记录，因此不能负责此步骤。
 msgid "Row {0}: {1} cannot select a {2}, so their suggestions cannot name one."
 msgstr "第{0}行：{1}无法选择{2}，因此其建议中不能指定此项。"
 
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:140
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:149
 #, python-brace-format
 msgid "Row {0}: {1} cannot sign in, so they cannot take this step."
 msgstr "第{0}行：{1}无法登录，因此不能负责此步骤。"
@@ -29029,11 +29019,11 @@ msgid "Sample Data"
 msgstr "示例数据"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "示例数据已创建。"
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "示例数据已删除。"
 
@@ -29063,7 +29053,7 @@ msgstr "星期六"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -29242,7 +29232,7 @@ msgstr "分数"
 
 #. Label of the scripture (Data) field in DocType 'Cit Sermon'
 #. Label of the scripture (Data) field in DocType 'Cit Sermon Slide'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:103
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:102
 #: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:53
 msgid "Scripture"
 msgstr "经文"
@@ -29577,7 +29567,7 @@ msgid "Sent a link to update their details to {0}."
 msgstr "已向{0}发送更新信息的链接。"
 
 #. Description of the 'Scripture' (Data) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:99
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:98
 msgid "Separate several passages with a semicolon."
 msgstr "多段经文请用分号分隔。"
 
@@ -29589,7 +29579,7 @@ msgstr "九月"
 
 #. Label of the series (Link) field in DocType 'Cit Sermon'
 #: churchit/cit_study/ai.py:182
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:86
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:85
 msgid "Series"
 msgstr "系列"
 
@@ -29598,12 +29588,12 @@ msgid "Series Description"
 msgstr "系列描述"
 
 #. Label of the image (Attach Image) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:107
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:105
 msgid "Series Image"
 msgstr "系列图片"
 
 #. Label of the series_name (Data) field in DocType 'Cit Sermon Series'
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:30
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:29
 msgid "Series Name"
 msgstr "系列名称"
 
@@ -29617,7 +29607,7 @@ msgid "Sermon"
 msgstr "讲道"
 
 #. Label of the sermon_date (Date) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:94
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:93
 msgid "Sermon Date"
 msgstr "讲道日期"
 
@@ -30009,7 +29999,7 @@ msgstr "已分享"
 #. Label of the shared_by_church (Link) field in DocType 'Cit Sermon Handout'
 #. Label of the shared_by_church (Link) field in DocType 'Cit Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:64
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:60
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:58
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:55
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:138
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:69
@@ -30020,9 +30010,9 @@ msgstr "已分享"
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:61
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:75
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:82
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:69
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:68
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:47
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:57
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:55
 msgid "Shared By"
 msgstr "共享方"
 
@@ -30087,7 +30077,7 @@ msgstr "由全家共用。只属于一个人的电话或电子邮箱应填写在
 #. Label of the is_shared (Check) field in DocType 'Cit Sermon Handout'
 #. Label of the is_shared (Check) field in DocType 'Cit Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:56
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:52
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:50
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:47
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:130
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:61
@@ -30097,9 +30087,9 @@ msgstr "由全家共用。只属于一个人的电话或电子邮箱应填写在
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:52
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:53
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:74
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:61
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:60
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:39
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:49
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:47
 msgid "Shared with All Churches"
 msgstr "与所有教会共享"
 
@@ -30173,13 +30163,13 @@ msgstr "显示公开网站"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "显示地址"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "显示生日（日和月）"
 
@@ -30189,7 +30179,7 @@ msgstr "显示更早的记录"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "显示邮箱"
 
@@ -30227,7 +30217,7 @@ msgstr "出示我们的通行证"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "显示电话"
 
@@ -30563,7 +30553,7 @@ msgstr "幻灯片{0}需要一条要显示的记录或一段经文。"
 #. Label of the slides (Table) field in DocType 'Cit Sermon'
 #. Label of the slides_tab (Tab Break) field in DocType 'Cit Sermon'
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:169
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:138
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:137
 msgid "Slides"
 msgstr "幻灯片"
 
@@ -30869,7 +30859,7 @@ msgstr "开始"
 #: churchit/cit_people/doctype/cit_position/cit_position.json:28
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.js:28
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.py:32
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:75
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:73
 msgid "Start Date"
 msgstr "开始日期"
 
@@ -30886,7 +30876,7 @@ msgstr "开始时间"
 
 #. Label of the section_break_triggers (Section Break) field in DocType 'Cit
 #. Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:83
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:81
 msgid "Start a Card When"
 msgstr "何时开启卡片"
 
@@ -31093,8 +31083,8 @@ msgstr "到达步骤"
 #. Label of the section_break_steps (Section Break) field in DocType 'Cit
 #. Pathway'
 #. Label of the steps (Table) field in DocType 'Cit Pathway'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:76
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:47
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:74
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:45
 msgid "Steps"
 msgstr "步骤列表"
 
@@ -31392,7 +31382,7 @@ msgstr "切换浅色或深色模式"
 #: churchit/cit_finances/doctype/cit_payment_type/cit_payment_type.json:66
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:104
 #: churchit/cit_finances/doctype/cit_pledge_campaign/cit_pledge_campaign.json:98
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:161
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:159
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:101
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:307
 #: churchit/cit_ministries/doctype/cit_case_type/cit_case_type.json:46
@@ -31435,7 +31425,7 @@ msgstr "切换浅色或深色模式"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:187
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:108
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:185
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:148
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:146
 #: churchit/cit_people/doctype/cit_group/cit_group.json:263
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:78
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:111
@@ -31449,7 +31439,7 @@ msgstr "切换浅色或深色模式"
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:129
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:53
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:86
-#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:74
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:72
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:250
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:203
 #: churchit/cit_people/doctype/cit_person/cit_person.json:1068
@@ -31475,9 +31465,9 @@ msgstr "切换浅色或深色模式"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:156
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:150
 #: churchit/cit_study/doctype/cit_memory_session/cit_memory_session.json:91
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:211
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:210
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:81
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:134
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:132
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:128
 msgid "System Manager"
 msgstr "系统管理员"
@@ -31567,7 +31557,6 @@ msgstr "税号"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "税号：{0}"
@@ -32667,7 +32656,7 @@ msgstr "共享这些问题的教会。停止共享后，问题会归还给该教
 #. Description of the 'Shared By' (Link) field in DocType 'Cit Sermon Handout'
 #. Description of the 'Shared By' (Link) field in DocType 'Cit Sermon Series'
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.json:59
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:55
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:53
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:50
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:133
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:64
@@ -32677,9 +32666,9 @@ msgstr "共享这些问题的教会。停止共享后，问题会归还给该教
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:55
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:56
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:70
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:64
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:63
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:42
-#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:52
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.json:50
 msgid "The church that shared this record. It returns here if sharing is switched off."
 msgstr "共享此记录的教会。如果关闭共享，此记录将归还给该教会。"
 
@@ -32687,7 +32676,7 @@ msgstr "共享此记录的教会。如果关闭共享，此记录将归还给该
 msgid "The church uses AI now."
 msgstr "教会目前使用AI。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "教会的系统可以使用AI协助同工：简报、备注草稿、报表说明，以及对新请求的建议。"
 
@@ -32724,7 +32713,7 @@ msgid "The date the letter was shared to the church."
 msgstr "信件在教会中分享的日期。"
 
 #. Description of the 'Sermon Date' (Date) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:90
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:89
 msgid "The date the sermon was first preached. Left blank, it is set from the earliest date in Presentation History."
 msgstr "首次讲这篇道的日期。留空时，按宣讲记录中最早的日期设置。"
 
@@ -33865,6 +33854,11 @@ msgstr "空余名额不足，无法容纳新增的参加者。"
 msgid "There are three ways that AI can reach your church's data:"
 msgstr "AI可以通过三种方式接触到教会的数据："
 
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:37
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "已有名为 {0} 的跟进流程。请为此流程另取一个名称。"
+
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.py:20
 #, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
@@ -33885,17 +33879,32 @@ msgstr "已有名为{0}的事工。请为此事工另取一个名称。"
 msgid "There is already a missionary called {0}. Give this missionary another name."
 msgstr "已有一位名为{0}的宣教士。请给这位宣教士另取一个名称。"
 
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:20
+#, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "已有名为 {0} 的成长路径。请为此路径另取一个名称。"
+
 #: churchit/cit_operations/doctype/cit_room/cit_room.py:70
 #, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "已经有名为{0}的房间。请给此房间另取一个名称。"
+
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.py:20
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "已有名为 {0} 的讲道系列。请为此系列另取一个名称。"
+
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.py:18
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "已有名为 {0} 的供应商。请为此供应商另取一个名称。"
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "没有附加条件。除了托管费用，Churchit是免费的。它的第一位开发者看到商家利用教会对组织管理的需要来牟利，心里很难过。“你们白白地得来，也要白白地舍去”（马太福音10:8）：教会可以靠自己会友的奉献和慷慨来供应自己。"
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "还没有教会。请先创建教会记录。"
 
@@ -34193,6 +34202,10 @@ msgstr "此表单未开放。"
 msgid "This gift is also on row {0}."
 msgstr "此奉献款也在第{0}行。"
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "这不是您的奉献明细。"
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "此小组还没有带领人。"
@@ -34432,10 +34445,6 @@ msgstr "此报表中没有您可以修正的无效电子邮箱或电话号码。
 msgid "This request is not yours."
 msgstr "这不是您的请求。"
 
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "这不是您的奉献明细。"
-
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
 msgstr "此代祷事项是私密的。请不要与代祷团队或教会分享。"
@@ -34666,7 +34675,7 @@ msgid "Tick when only the month and day are known. The year in Date is then igno
 msgstr "只知道月和日时请勾选。此时会忽略“日期”中的年份。"
 
 #. Description of the 'Is a Business' (Check) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:104
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:102
 msgid "Tick when this vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only when this is ticked."
 msgstr "当此收款方是公司、商店或机构而不是个人时勾选。开启AI时，只有勾选此项，“建议类型”才会发送收款方的名称。"
 
@@ -35159,7 +35168,6 @@ msgstr "总支出"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "奉献总额"
 
@@ -35191,7 +35199,7 @@ msgid "Transactions by Date"
 msgstr "按日期列出的流水"
 
 #. Label of the transcript (Long Text) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:157
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:156
 msgid "Transcript"
 msgstr "文字稿"
 
@@ -35268,7 +35276,7 @@ msgid "Trigger"
 msgstr "触发条件"
 
 #. Label of the triggers (Table) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:89
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:87
 msgid "Triggers"
 msgstr "触发条件"
 
@@ -35973,7 +35981,7 @@ msgid "Vendor"
 msgstr "收款方"
 
 #. Label of the vendor_name (Data) field in DocType 'Cit Vendor'
-#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:33
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:32
 msgid "Vendor Name"
 msgstr "收款方名称"
 
@@ -36023,7 +36031,7 @@ msgid "Video"
 msgstr "视频"
 
 #. Label of the media_url (Data) field in DocType 'Cit Sermon'
-#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:123
+#: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:122
 msgid "Video Link"
 msgstr "视频链接"
 
@@ -37445,7 +37453,7 @@ msgid "Workflow"
 msgstr "工作流"
 
 #. Label of the workflow_name (Data) field in DocType 'Cit Follow-up Workflow'
-#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:30
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:29
 msgid "Workflow Name"
 msgstr "工作流名称"
 
@@ -38070,7 +38078,7 @@ msgstr "您的教会已把其记录排除在Churchit的AI功能之外。"
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "Churchit更新时，您的副本会保留它的文字。如需获取更新的文字，请再次复制系统自带的通知。为奉献批次的每位奉献者发送收据，是奉献设置中的一项设置（见<a href=\"/desk/manual%3A-finances\">财务手册</a>）。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "您的资料已保存。"
 
@@ -39668,7 +39676,7 @@ msgstr "已删除{0}份不再需要的明细。"
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format

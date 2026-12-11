@@ -4003,36 +4003,44 @@ _NEWCOMERS_CLASS = "Newcomers Class"
 
 def _create_follow_up(people):
 	"""A newcomer workflow that starts on a first check-in or a connection card, with a card part way along."""
-	if not frappe.db.exists("Cit Follow-up Workflow", _NEWCOMER_WORKFLOW):
-		frappe.get_doc(
-			{
-				"doctype": "Cit Follow-up Workflow",
-				"workflow_name": _NEWCOMER_WORKFLOW,
-				"description": "Welcome someone new and help them find their place.",
-				"steps": [
-					{"step": "Welcome Call", "assign_to": _CHURCH_MANAGER_EMAIL, "due_in_days": 2},
-					{
-						"step": "Coffee Invitation",
-						"assign_to": "david.thompson@example.com",
-						"due_in_days": 7,
-					},
-					{"step": "Connect to a Group", "due_in_days": 14},
-				],
-				"triggers": [{"trigger": "First Check-In"}, {"trigger": "Connection Card"}],
-				"actions": [
-					{
-						"run_on": "Step Reached",
-						"step": "Connect to a Group",
-						"action": "Add to Group",
-						"group": frappe.db.get_value("Cit Group", {"group_name": _NEWCOMERS_CLASS}, "name"),
-					}
-				],
-			}
-		).insert(ignore_permissions=True)
+	# A multi-church site adds the church's abbreviation to the name, so find the workflow by its own name.
+	workflow = frappe.db.get_value("Cit Follow-up Workflow", {"workflow_name": _NEWCOMER_WORKFLOW})
+	if not workflow:
+		workflow = (
+			frappe.get_doc(
+				{
+					"doctype": "Cit Follow-up Workflow",
+					"workflow_name": _NEWCOMER_WORKFLOW,
+					"description": "Welcome someone new and help them find their place.",
+					"steps": [
+						{"step": "Welcome Call", "assign_to": _CHURCH_MANAGER_EMAIL, "due_in_days": 2},
+						{
+							"step": "Coffee Invitation",
+							"assign_to": "david.thompson@example.com",
+							"due_in_days": 7,
+						},
+						{"step": "Connect to a Group", "due_in_days": 14},
+					],
+					"triggers": [{"trigger": "First Check-In"}, {"trigger": "Connection Card"}],
+					"actions": [
+						{
+							"run_on": "Step Reached",
+							"step": "Connect to a Group",
+							"action": "Add to Group",
+							"group": frappe.db.get_value(
+								"Cit Group", {"group_name": _NEWCOMERS_CLASS}, "name"
+							),
+						}
+					],
+				}
+			)
+			.insert(ignore_permissions=True)
+			.name
+		)
 
 	card = frappe.get_doc(
 		"Cit Follow-up Card",
-		add_card(people["Samuel Brooks"], _NEWCOMER_WORKFLOW, reason="Has been coming for a month"),
+		add_card(people["Samuel Brooks"], workflow, reason="Has been coming for a month"),
 	)
 	if card.step == "Welcome Call":
 		card.step = "Coffee Invitation"

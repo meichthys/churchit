@@ -9,6 +9,7 @@ from frappe.model.document import Document
 
 from churchit.church_scope import default_church, has_church_access
 from churchit.cit_people.followup import CARD, CARD_TRIGGERS, ON_SMART_LIST, OPEN, STEP_REACHED
+from churchit.unique_names import get_church_name, refuse_a_second_with_this_name
 
 BOARD = "Kanban Board"
 
@@ -26,7 +27,15 @@ class CitFollowupWorkflow(Document):
 			row.set_value_type()
 		super()._validate_links()
 
+	def autoname(self):
+		self.name = get_church_name(self, self.workflow_name)
+
 	def validate(self):
+		refuse_a_second_with_this_name(
+			self,
+			"workflow_name",
+			_("There is already a follow-up workflow called {0}. Give this workflow another name."),
+		)
 		self.validate_steps()
 		self.refuse_removing_steps_with_open_cards()
 		for row in self.triggers:

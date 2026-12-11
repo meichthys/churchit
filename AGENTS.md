@@ -288,9 +288,17 @@ A Room is named `ROOM-.####`, so code that shows a room to a person reads `room_
 `CitRoom.refuse_a_second_room_with_this_name` keeps `room_name` unique among the rooms one church
 lists: its own and the shared ones. A shared room's name is compared with every room. A clash read
 of a room or of equipment crosses churches on purpose (see "Room bookings").
-`churchit/unique_names.refuse_a_second_with_this_name` gives Fund, Group, Sermon and Missionary the
+`churchit/unique_names.refuse_a_second_with_this_name` gives Fund, Group, Sermon, Missionary, Vendor, Sermon Series, Pathway and Follow-up Workflow the
 same rule with a message that names the field. It checks a new or changed name, church or sharing, so
 a stored duplicate still saves.
+
+A record's name is unique on the whole site, so a doctype named from a field that two churches may
+each use (Vendor, Sermon Series, Pathway, Follow-up Workflow, and a Sermon renamed to its title)
+takes its name from `unique_names.get_church_name`: on a multi-church site the value and the
+church's abbreviation, `Easter - BC`, as Budget does; a shared record takes `shared_by_church`'s.
+The field itself is not `unique`, because that index is site-wide; the per-church refusal above
+replaces it. The doctype shows the title in links, so the abbreviation stays out of sight. A record
+named before multi-church keeps its name. Find such a record by its field, never by a literal name.
 
 Two shapes that are neither, and how they are handled today:
 

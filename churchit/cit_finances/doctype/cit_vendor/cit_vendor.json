@@ -1,7 +1,6 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "field:vendor_name",
  "creation": "2026-05-29 00:00:00.000000",
  "description": "A payee (vendor) for Expense records.",
  "doctype": "DocType",
@@ -31,8 +30,7 @@
    "in_global_search": 1,
    "in_list_view": 1,
    "label": "Vendor Name",
-   "reqd": 1,
-   "unique": 1
+   "reqd": 1
   },
   {
    "depends_on": "eval:!doc.is_shared && !(frappe.boot.churchit && frappe.boot.churchit.single_church)",
@@ -143,11 +141,11 @@
    "link_fieldname": "vendor"
   }
  ],
- "modified": "2026-11-14 20:32:39.570403",
+ "modified": "2026-12-11 11:17:08.717352",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Vendor",
- "naming_rule": "By fieldname",
+ "naming_rule": "By script",
  "owner": "Administrator",
  "permissions": [
   {
