@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 10:47+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: zh\n"
@@ -529,8 +529,8 @@ msgstr "- <b>联系人</b>：<b>电子邮件</b>、<b>电话号码</b>和<b>地�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>创建示例数据</b>会向您的教会添加虚构的人员、家庭、基金和其他记录，以及用各自邮箱地址作为密码的演示登录帐号。"
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -2684,8 +2684,8 @@ msgstr "- 如果保留的记录没有门户登录，门户登录会转到保留�
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- 主要联系人及其配偶会根据人员的“配偶”字段标为“丈夫”和“妻子”。没有关系的会友配偶会根据该会友得到一个关系，例如儿子的妻子标为“儿媳”。"
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
@@ -2958,8 +2958,8 @@ msgstr "- 添加或更改地址时，Churchit会把地址文字（绝不包括�
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- 更改主要联系人时，家庭会被重新命名，每个关系都会改为相对于新主要联系人的关系。Churchit无法推算的关系会被清空，并有一条信息列出需要手动设置的成员。"
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -6867,8 +6867,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">AI永远不会做�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">删除所有数据</span><br>“删除所有数据”也会删除您自己添加的记录。请在教会开始使用站点之前移除示例数据。不要在可以从互联网访问的站点上使用示例数据，因为每个演示登录帐号都以其电子邮箱地址作为密码。"
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -7844,7 +7844,7 @@ msgid "A clear photo of one card, taken from above. It stays a private file."
 msgstr "一张卡片的清晰照片，从正上方拍摄。照片始终作为私密文件保存。"
 
 #. Description of the 'Background Check' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:814
+#: churchit/cit_people/doctype/cit_person/cit_person.json:821
 msgid "A cleared check past its expiry date shows as Expired."
 msgstr "已通过但超过到期日期的审查显示为“已过期”。"
 
@@ -8120,7 +8120,7 @@ msgid "A local model can take several minutes."
 msgstr "本地模型可能需要几分钟。"
 
 #. Description of the 'Previous Last Name' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:478
+#: churchit/cit_people/doctype/cit_person/cit_person.json:485
 msgid "A maiden name or other earlier last name. A search for the person finds it."
 msgstr "婚前姓氏或其他曾用姓氏。搜索此人时可以通过它找到。"
 
@@ -8716,7 +8716,7 @@ msgid "A text goes to each person's primary phone number, and only to people who
 msgstr "短信发送到每个人的首选电话号码，并且只发给同意接收短信的人（请参阅“同意”）。如果首选号码没有勾选<b>可收短信</b>，例如固定电话，该人员不会收到短信。要改为发送到其第一个可收短信的号码，请在教会的设置标签页中勾选<b>主要号码无法接收短信时发到其他号码</b>。要发送短信，用户必须是系统管理员，或拥有SMS设置中<b>允许的角色</b>里的某个角色。"
 
 #. Description of the 'Prefix' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:449
+#: churchit/cit_people/doctype/cit_person/cit_person.json:456
 msgid "A title such as Mr., Mrs., Dr. or Rev."
 msgstr "称谓，例如先生、太太、博士或牧师。"
 
@@ -8835,7 +8835,7 @@ msgstr "AI设置不控制这些应用。对于您拥有的每个应用："
 #. Label of the ai_status (HTML) field in DocType 'Cit Church'
 #. Label of the ai_status (HTML) field in DocType 'Cit Person'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:211
-#: churchit/cit_people/doctype/cit_person/cit_person.json:381
+#: churchit/cit_people/doctype/cit_person/cit_person.json:388
 msgid "AI Status"
 msgstr "AI状态"
 
@@ -8875,7 +8875,7 @@ msgstr "AI只为所有人都能打开的已发布页面起草替代文字和描�
 msgid "AI explains only churchit's script reports."
 msgstr "AI只解读Churchit的脚本报表。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "AI功能"
 
@@ -9110,7 +9110,7 @@ msgstr "行动事项"
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:100
 #: churchit/cit_people/doctype/cit_group/cit_group.js:26
 #: churchit/cit_people/doctype/cit_group/cit_group.js:41
-#: churchit/cit_people/doctype/cit_person/cit_person.js:133
+#: churchit/cit_people/doctype/cit_person/cit_person.js:134
 #: churchit/cit_people/page/rolodex/rolodex.js:1117
 #: churchit/cit_people/page/rolodex/rolodex.js:1119
 #: churchit/cit_study/doctype/cit_sermon/cit_sermon.js:232
@@ -9118,7 +9118,7 @@ msgstr "行动事项"
 msgid "Actions"
 msgstr "操作"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:193
+#: churchit/cit_people/doctype/cit_person/cit_person.js:194
 #, python-brace-format
 msgid "Actions > Limit Login to {0} changes that."
 msgstr "“操作 > 将登录限定于{0}”可以更改这一点。"
@@ -9255,7 +9255,7 @@ msgstr "添加家庭"
 msgid "Add Person"
 msgstr "添加人员"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:341
+#: churchit/cit_people/doctype/cit_person/cit_person.js:342
 msgid "Add Person Note"
 msgstr "添加人员备注"
 
@@ -9440,7 +9440,7 @@ msgstr "请先添加一个支出类型，其基金须是您教会可以使用的
 msgid "Add an email address"
 msgstr "添加电子邮箱"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:750
+#: churchit/cit_people/doctype/cit_person/cit_person.py:790
 msgid "Add an email address on the Details tab before inviting this person to the portal."
 msgstr "邀请此人员使用门户之前，请先在“详细信息”标签页添加电子邮箱。"
 
@@ -9663,7 +9663,7 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:214
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:136
 #: churchit/cit_people/doctype/cit_family/cit_family.json:53
-#: churchit/cit_people/doctype/cit_person/cit_person.json:191
+#: churchit/cit_people/doctype/cit_person/cit_person.json:192
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:42
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:158
 #: churchit/cit_people/sidebar/people/people.json:939
@@ -9701,7 +9701,7 @@ msgstr "添加分堂。之后每个用户只能看到自己教会的记录。"
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:39
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:84
-#: churchit/cit_people/doctype/cit_person/cit_person.json:644
+#: churchit/cit_people/doctype/cit_person/cit_person.json:651
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:61
 msgid "Adult"
 msgstr "成人"
@@ -9774,7 +9774,7 @@ msgid "After this date the request leaves the prayer lists. Leave blank to keep 
 msgstr "过了此日期，该代祷事项会离开代祷清单。留空则一直保留。"
 
 #. Label of the age (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:162
+#: churchit/cit_people/doctype/cit_person/cit_person.json:163
 msgid "Age"
 msgstr "年龄"
 
@@ -9893,14 +9893,10 @@ msgstr "所有代祷事项"
 msgid "All sermons"
 msgstr "所有讲道"
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "所有奉献明细"
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
-#: churchit/cit_people/doctype/cit_person/cit_person.json:214
+#: churchit/cit_people/doctype/cit_person/cit_person.json:215
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:122
 #: frontend/src/pages/household/PersonalDetailsPage.vue:100
 msgid "Allergies"
@@ -10057,8 +10053,7 @@ msgstr "修订自(上一版单据编号)"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -10318,7 +10313,7 @@ msgstr "本周结婚纪念日"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:240
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:152
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:141
-#: churchit/cit_people/doctype/cit_person/cit_person.json:302
+#: churchit/cit_people/doctype/cit_person/cit_person.json:309
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:107
 #: churchit/cit_people/page/rolodex/rolodex.js:454
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:28
@@ -10621,7 +10616,7 @@ msgstr "请他人代替"
 msgid "Ask a System Manager"
 msgstr "询问系统管理员"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:97
+#: churchit/cit_people/doctype/cit_person/cit_person.py:98
 msgid "Ask a System Manager to set up outgoing email."
 msgstr "请让系统管理员设置外发邮件。"
 
@@ -10690,7 +10685,7 @@ msgstr "要请各岗位名册中的人填补空缺吗？每日任务会向他们
 msgid "Ask someone else"
 msgstr "请其他人代替"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:212
+#: churchit/cit_people/doctype/cit_person/cit_person.js:213
 #, python-brace-format
 msgid "Ask someone who works across every church to limit it to {0}."
 msgstr "请让能在所有教会中工作的人将它限定于{0}。"
@@ -11227,13 +11222,13 @@ msgid "Background"
 msgstr "背景"
 
 #. Label of the background_check_status (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:817
+#: churchit/cit_people/doctype/cit_person/cit_person.json:824
 msgid "Background Check"
 msgstr "背景审查"
 
 #. Label of the background_check_expires_on (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:825
+#: churchit/cit_people/doctype/cit_person/cit_person.json:832
 msgid "Background Check Expires"
 msgstr "背景审查到期日"
 
@@ -11242,12 +11237,12 @@ msgstr "背景审查到期日"
 msgid "Background Check Types"
 msgstr "背景审查类型"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:253
+#: churchit/cit_people/doctype/cit_person/cit_person.js:254
 #, python-brace-format
 msgid "Background Check: {0} ({1})"
 msgstr "背景审查：{0}（{1}）"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:269
+#: churchit/cit_people/doctype/cit_person/cit_person.js:270
 #, python-brace-format
 msgid "Background Check: {0} ({1}) until {2}"
 msgstr "背景审查：{0}（{1}），有效期至{2}"
@@ -11475,24 +11470,24 @@ msgstr "圣经译本、讲道系列、讲道和讲义。"
 #: churchit/cit_ministries/page/check_in/check_in.js:1156
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:44
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:136
-#: churchit/cit_people/doctype/cit_person/cit_person.json:595
+#: churchit/cit_people/doctype/cit_person/cit_person.json:602
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:34
 msgid "Birth Date"
 msgstr "出生日期"
 
 #. Label of the birth_day (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:619
+#: churchit/cit_people/doctype/cit_person/cit_person.json:626
 msgid "Birth Day"
 msgstr "出生日"
 
 #. Label of the birth_month (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:612
+#: churchit/cit_people/doctype/cit_person/cit_person.json:619
 msgid "Birth Month"
 msgstr "出生月份"
 
 #. Description of the 'Life Events' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:254
+#: churchit/cit_people/doctype/cit_person/cit_person.json:255
 msgid "Birth, baptism, marriage, death, salvation, etc."
 msgstr "出生、受洗、结婚、去世、得救等。"
 
@@ -11512,7 +11507,7 @@ msgstr "出生日期"
 #: churchit/cit_people/contact_cards.py:255
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:224
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:142
-#: churchit/cit_people/doctype/cit_person/cit_person.json:605
+#: churchit/cit_people/doctype/cit_person/cit_person.json:612
 #: churchit/cit_people/page/rolodex/rolodex.js:453
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:23
 #: churchit/cit_people/report/people/people.py:45
@@ -11904,7 +11899,7 @@ msgid "CCLI Song # {0}, CCLI License # {1}"
 msgstr "CCLI诗歌编号{0}，CCLI许可证编号{1}"
 
 #. Description of the 'Age' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:159
+#: churchit/cit_people/doctype/cit_person/cit_person.json:160
 msgid "Calculated from the Birth event in Life Events, up to the Death event when there is one."
 msgstr "根据人生大事中的“出生”事件计算；如有“去世”事件，则计算到去世为止。"
 
@@ -11968,7 +11963,7 @@ msgstr "您能服事吗？"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12113,7 +12108,7 @@ msgstr "已经有卡片交回，所以卡片显示的内容不能再更改。请
 
 #. Group in Cit Person's connections
 #. Label of a Sidebar Item
-#: churchit/cit_people/doctype/cit_person/cit_person.json:958
+#: churchit/cit_people/doctype/cit_person/cit_person.json:965
 #: churchit/cit_people/sidebar/people/people.json:130
 #: frontend/src/pages/care/AlmsRequestsPage.vue:3
 #: frontend/src/pages/care/CareRequestsPage.vue:2
@@ -12138,7 +12133,7 @@ msgid "Care Board"
 msgstr "关怀看板"
 
 #. Label of the care_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:791
+#: churchit/cit_people/doctype/cit_person/cit_person.json:798
 msgid "Care Figures"
 msgstr "关怀数据"
 
@@ -12511,7 +12506,7 @@ msgstr "请核对您的资料，并更改任何已过时的内容。此链接只
 #. Title of an Onboarding Step
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_ministries/onboarding_step/check_in_settings/check_in_settings.json:20
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Check-In"
 msgstr "签到"
 
@@ -12657,7 +12652,7 @@ msgstr "需要审查"
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:39
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:84
-#: churchit/cit_people/doctype/cit_person/cit_person.json:644
+#: churchit/cit_people/doctype/cit_person/cit_person.json:651
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:28
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:119
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:61
@@ -12788,12 +12783,12 @@ msgid "Choose a person"
 msgstr "选择人员"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "请选择一张小于5 MB的图片。"
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "请选择一张图片。"
 
@@ -13064,7 +13059,7 @@ msgstr "选定的人员"
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:56
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:47
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:31
-#: churchit/cit_people/doctype/cit_person/cit_person.json:153
+#: churchit/cit_people/doctype/cit_person/cit_person.json:154
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:46
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:39
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:39
@@ -13127,7 +13122,7 @@ msgstr "教会日历"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:228
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:79
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:79
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1115
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1122
 #: churchit/cit_people/doctype/cit_skill/cit_skill.json:89
 msgid "Church Check-In"
 msgstr "教会签到"
@@ -13183,7 +13178,7 @@ msgstr "教会功能适用于每个教会。只有负责所有教会的人可以
 #. Label of the church_fields_tab (Tab Break) field in DocType 'Cit Family'
 #. Label of the church_fields_tab (Tab Break) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:93
-#: churchit/cit_people/doctype/cit_person/cit_person.json:832
+#: churchit/cit_people/doctype/cit_person/cit_person.json:839
 msgid "Church Fields"
 msgstr "教会字段"
 
@@ -13206,7 +13201,7 @@ msgstr "教会字段"
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:185
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:329
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:278
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1154
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1161
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:175
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:143
 msgid "Church Finance"
@@ -13363,7 +13358,7 @@ msgstr "教会生活"
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:87
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:256
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:212
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1081
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1088
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:138
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:67
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:45
@@ -13494,7 +13489,7 @@ msgstr "教会办公室用户撰写教会邮件和周报。只有教会管理员
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:175
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:116
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:101
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1169
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1176
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:158
 #: churchit/cit_people/doctype/cit_visitation_log/cit_visitation_log.json:161
 #: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:137
@@ -13542,7 +13537,7 @@ msgstr "教会牧养关怀、教会管理员和系统管理员用户会在代祷
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:152
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:111
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:95
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1106
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1113
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:148
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:134
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.json:154
@@ -13633,7 +13628,7 @@ msgstr "教会职称"
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:106
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:107
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:218
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1097
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1104
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:167
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:77
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:60
@@ -13686,7 +13681,7 @@ msgstr "教会任务"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:233
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:117
 #: churchit/cit_people/doctype/cit_life_event_type/cit_life_event_type.json:51
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1088
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1095
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:52
 #: churchit/cit_people/doctype/cit_visit_type/cit_visit_type.json:51
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:244
@@ -13730,7 +13725,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "按此顺序打印在领导层栏目中的教会岗位，以及目前担任这些岗位的人员。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "教会同工仍会在教会系统中查看您的信息，使用AI聊天或自己的AI应用的同工也可以读取其权限允许的内容。"
 
@@ -14017,7 +14012,7 @@ msgstr "Churchit自己的AI按钮和建议只发送它们指明的记录，并�
 
 #. Description of the 'Keep Out of Churchit's AI Features' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:371
+#: churchit/cit_people/doctype/cit_person/cit_person.json:378
 msgid "Churchit's own AI features (Brief Me, Draft Note, Explain and suggestions on new requests) leave this person out. Members can set this themselves on their Personal Details page. Only the person, a parent of a child, or a System Manager can clear it. Staff still read the person's details in the desk, and staff who use Flow chats or their own AI app read what their rights allow."
 msgstr "Churchit自己的AI功能（生成简报、起草备注、解读，以及对新请求的建议）会排除此人。会友可以在其个人资料页面上自行设置。只有本人、孩子的父母或系统管理员可以取消此项。同工仍可在工作台中查看此人的资料，使用Flow聊天或自己的AI应用的同工可以读取其权限允许的内容。"
 
@@ -14667,7 +14662,7 @@ msgid "Cit People Settings"
 msgstr "人员设置"
 
 #. Name of a DocType
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1056
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1063
 msgid "Cit Person"
 msgstr "人员"
 
@@ -14954,7 +14949,7 @@ msgstr "清除搜索和过滤条件"
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Cleared"
 msgstr "已通过"
 
@@ -15358,7 +15353,7 @@ msgstr "已连接的应用会保留其令牌，API密钥也会继续有效。"
 #. Title of the connection-card Web Form
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:59
 #: churchit/cit_people/doctype/cit_follow_up_trigger/cit_follow_up_trigger.json:21
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: churchit/cit_people/history.py:133
 #: churchit/cit_people/web_form/connection_card/connection_card.json:35
 #: churchit/cit_website/pages.py:49
@@ -15392,7 +15387,7 @@ msgstr "联络状态"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:307
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:116
 #: churchit/cit_people/doctype/cit_group/cit_group.json:220
-#: churchit/cit_people/doctype/cit_person/cit_person.json:438
+#: churchit/cit_people/doctype/cit_person/cit_person.json:445
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:56
 msgid "Connections"
 msgstr "关联"
@@ -15406,7 +15401,7 @@ msgstr "关联"
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:113
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:114
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:292
-#: churchit/cit_people/doctype/cit_person/cit_person.json:174
+#: churchit/cit_people/doctype/cit_person/cit_person.json:175
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:76
 #: churchit/cit_website/pages.py:36 churchit/www/contact.html:59
 msgid "Contact"
@@ -15462,7 +15457,7 @@ msgid "Contact Verifications"
 msgstr "联系信息核对"
 
 #. Label of the contact_verified_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:518
+#: churchit/cit_people/doctype/cit_person/cit_person.json:525
 msgid "Contact Verified On"
 msgstr "联系信息核对日期"
 
@@ -15529,7 +15524,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "奉献明细"
 
@@ -15542,7 +15536,6 @@ msgstr "奉献款"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "奉献者"
 
@@ -15979,7 +15972,6 @@ msgstr "数据导入"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "日期"
 
@@ -16108,13 +16100,13 @@ msgid "Debit"
 msgstr "借方"
 
 #. Label of the is_deceased (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:670
+#: churchit/cit_people/doctype/cit_person/cit_person.json:677
 #: churchit/cit_people/search.py:108 churchit/cit_people/search.py:112
 msgid "Deceased"
 msgstr "已故"
 
 #. Label of the deceased_date (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:677
+#: churchit/cit_people/doctype/cit_person/cit_person.json:684
 msgid "Deceased Date"
 msgstr "去世日期"
 
@@ -16430,7 +16422,7 @@ msgstr "描述："
 #. Option for the 'How' (Select) field in DocType 'Cit Communication Consent'
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:106
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: frontend/src/navigation.ts:103
 msgid "Desk"
 msgstr "工作台"
@@ -16469,7 +16461,7 @@ msgstr "详情"
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:114
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:106
 #: churchit/cit_people/doctype/cit_group/cit_group.json:206
-#: churchit/cit_people/doctype/cit_person/cit_person.json:837
+#: churchit/cit_people/doctype/cit_person/cit_person.json:844
 #: churchit/cit_prayers/report/active_prayer_list/active_prayer_list.py:30
 #: churchit/cit_prayers/report/prayer_requests_recently_answered/prayer_requests_recently_answered.py:34
 #: churchit/cit_prayers/report/prayer_requests_recently_created/prayer_requests_recently_created.py:38
@@ -16483,7 +16475,7 @@ msgstr "详细信息"
 msgid "Details Saved"
 msgstr "资料已保存"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:330
+#: churchit/cit_people/doctype/cit_person/cit_person.js:331
 #, python-brace-format
 msgid "Details link sent to {0}"
 msgstr "已将资料链接发送给{0}"
@@ -16531,7 +16523,7 @@ msgid "Directory"
 msgstr "通讯录"
 
 #. Label of the directory_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:906
+#: churchit/cit_people/doctype/cit_person/cit_person.json:913
 msgid "Directory and Portal"
 msgstr "通讯录和门户"
 
@@ -16573,7 +16565,7 @@ msgid "Display Label"
 msgstr "显示名称"
 
 #. Label of the display_name (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:488
+#: churchit/cit_people/doctype/cit_person/cit_person.json:495
 msgid "Display Name"
 msgstr "显示名称"
 
@@ -17097,7 +17089,7 @@ msgstr "Em"
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:10
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:163
 #: churchit/cit_people/doctype/cit_family/cit_family_list.js:15
-#: churchit/cit_people/doctype/cit_person/cit_person.json:861
+#: churchit/cit_people/doctype/cit_person/cit_person.json:868
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:77
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:146
 #: churchit/cit_people/page/rolodex/rolodex.js:947
@@ -17125,7 +17117,7 @@ msgstr "Em"
 msgid "Email"
 msgstr "邮件"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:94
+#: churchit/cit_people/doctype/cit_person/cit_person.py:95
 msgid "Email Account"
 msgstr "电子邮箱帐号"
 
@@ -17179,8 +17171,8 @@ msgstr "邮件链接"
 msgid "Email Me Church News and Events"
 msgstr "用邮件给我发送教会消息和活动"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:305
-#: churchit/cit_people/doctype/cit_person/cit_person.py:744
+#: churchit/cit_people/doctype/cit_person/cit_person.js:306
+#: churchit/cit_people/doctype/cit_person/cit_person.py:784
 msgid "Email Not Configured"
 msgstr "未配置邮件"
 
@@ -17284,7 +17276,7 @@ msgstr "邮件发送时间"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:162
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:124
 #: churchit/cit_people/doctype/cit_family/cit_family.json:65
-#: churchit/cit_people/doctype/cit_person/cit_person.json:179
+#: churchit/cit_people/doctype/cit_person/cit_person.json:180
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:40
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:151
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:149
@@ -17314,13 +17306,13 @@ msgstr "紧急联系人"
 
 #. Label of the emergency_contact_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_ministries/page/check_in/check_in.js:1187
-#: churchit/cit_people/doctype/cit_person/cit_person.json:578
+#: churchit/cit_people/doctype/cit_person/cit_person.json:585
 msgid "Emergency Contact Name"
 msgstr "紧急联系人姓名"
 
 #. Label of the emergency_contact_phone (Data) field in DocType 'Cit Person'
 #: churchit/cit_ministries/page/check_in/check_in.js:1193
-#: churchit/cit_people/doctype/cit_person/cit_person.json:586
+#: churchit/cit_people/doctype/cit_person/cit_person.json:593
 msgid "Emergency Contact Phone"
 msgstr "紧急联系人电话"
 
@@ -17458,11 +17450,11 @@ msgstr "录入总额"
 #. Label of the envelope_number (Data) field in DocType 'Cit People Import'
 #. Label of the envelope_number (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:166
-#: churchit/cit_people/doctype/cit_person/cit_person.json:561
+#: churchit/cit_people/doctype/cit_person/cit_person.json:568
 msgid "Envelope Number"
 msgstr "奉献袋编号"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:562
+#: churchit/cit_people/doctype/cit_person/cit_person.py:602
 #, python-brace-format
 msgid "Envelope number {0} already belongs to {1}."
 msgstr "奉献袋编号{0}已属于{1}。"
@@ -17649,7 +17641,7 @@ msgstr "聚会报表"
 
 #. Description of the 'Times Attended (90 Days)' (Int) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:700
+#: churchit/cit_people/doctype/cit_person/cit_person.json:707
 msgid "Events attended as Confirmed, Assumed or Checked-In."
 msgstr "出席状态为已确认、视为出席或已签到的聚会。"
 
@@ -17834,7 +17826,7 @@ msgstr "每个与具有该知识库的智能体聊天的人，无论自己的权
 msgid "Everyone who uses an agent can read what its knowledge copied."
 msgstr "每个使用智能体的人都可以阅读其知识所复制的内容。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:472
+#: churchit/cit_people/doctype/cit_person/cit_person.js:473
 #, python-brace-format
 msgid "Everything that names {0} moves to this person, and {0} is deleted. This person keeps their own details, except the ones you choose below, and gets the ones they do not have from {0}. You cannot undo a merge."
 msgstr "所有指向{0}的内容都会转到此人员，并删除{0}。此人员保留自己的资料（您在下方选择的项除外），并从{0}获取自己没有的资料。合并无法撤销。"
@@ -17965,7 +17957,7 @@ msgstr "支出从基金中扣除，可以归属到某个事工、收款方或宣
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Expired"
 msgstr "已过期"
 
@@ -18094,7 +18086,7 @@ msgstr "家庭"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.js:34
 #: churchit/cit_people/doctype/cit_authorized_pickup/cit_authorized_pickup.json:22
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:40
-#: churchit/cit_people/doctype/cit_person/cit_person.json:200
+#: churchit/cit_people/doctype/cit_person/cit_person.json:201
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:36
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:21
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:48
@@ -18177,7 +18169,7 @@ msgstr "手续费百分比"
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:113
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:60
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:100
@@ -18378,7 +18370,7 @@ msgid "First"
 msgstr "第一页"
 
 #. Label of the first_attended_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:689
+#: churchit/cit_people/doctype/cit_person/cit_person.json:696
 msgid "First Attended"
 msgstr "首次出席"
 
@@ -18393,7 +18385,7 @@ msgstr "首次聚会"
 
 #. Label of the first_gift_on (Date) field in DocType 'Cit Person'
 #: churchit/cit_finances/report/first_time_givers/first_time_givers.py:28
-#: churchit/cit_people/doctype/cit_person/cit_person.json:763
+#: churchit/cit_people/doctype/cit_person/cit_person.json:770
 msgid "First Gift"
 msgstr "首次奉献"
 
@@ -18419,7 +18411,7 @@ msgstr "首次奉献金额"
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:21
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:8
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:95
-#: churchit/cit_people/doctype/cit_person/cit_person.json:128
+#: churchit/cit_people/doctype/cit_person/cit_person.json:129
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:74
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:72
 #: churchit/cit_people/web_form/connection_card/connection_card.json:46
@@ -18591,7 +18583,7 @@ msgstr "需要跟进"
 #. Connection Card'
 #. Group in Cit Person's connections
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:150
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1033
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1040
 msgid "Follow-up"
 msgstr "跟进"
 
@@ -18715,7 +18707,7 @@ msgstr "代祷对象：{0}"
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #. Title of the form Web Form
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: churchit/cit_setup/web_form/form/form.json:33
 msgid "Form"
 msgstr "表单"
@@ -18937,7 +18929,7 @@ msgid "From Fund"
 msgstr "转出基金"
 
 #. Description of the 'Last Served' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:711
+#: churchit/cit_people/doctype/cit_person/cit_person.json:718
 msgid "From accepted ministry team assignments."
 msgstr "来自已接受的事工团队服事安排。"
 
@@ -18947,13 +18939,13 @@ msgid "From the church"
 msgstr "来自教会"
 
 #. Description of the 'Life Stage' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:639
+#: churchit/cit_people/doctype/cit_person/cit_person.json:646
 msgid "From the household role in the Family, or else from the age."
 msgstr "取自家庭中的家庭角色；没有家庭角色时根据年龄确定。"
 
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:725
+#: churchit/cit_people/doctype/cit_person/cit_person.json:732
 msgid "From the ministry team positions that list this person."
 msgstr "来自列有此人的事工团队岗位。"
 
@@ -18969,7 +18961,7 @@ msgstr "全"
 #. Label of the full_name (Data) field in DocType 'Cit Connection Card'
 #. Label of the full_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:52
-#: churchit/cit_people/doctype/cit_person/cit_person.json:142
+#: churchit/cit_people/doctype/cit_person/cit_person.json:143
 msgid "Full Name"
 msgstr "全名"
 
@@ -19003,7 +18995,6 @@ msgstr "全名"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "基金"
 
@@ -19129,7 +19120,7 @@ msgid "GL Journal"
 msgstr "GL日记账"
 
 #. Description of the 'Lapsed Giver' (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:780
+#: churchit/cit_people/doctype/cit_person/cit_person.json:787
 msgid "Gave in the last 12 months, but not in the last 90 days."
 msgstr "最近12个月内有奉献，但最近90天内没有。"
 
@@ -19142,7 +19133,7 @@ msgstr "最近12个月内有奉献，但最近90天内没有。"
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:73
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:129
-#: churchit/cit_people/doctype/cit_person/cit_person.json:402
+#: churchit/cit_people/doctype/cit_person/cit_person.json:409
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:112
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:59
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:35
@@ -19211,7 +19202,7 @@ msgstr "奉献款{0}已经导入。"
 
 #. Description of the 'Giving Figures' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:755
+#: churchit/cit_people/doctype/cit_person/cit_person.json:762
 msgid "Gifts on submitted collections at this person's church, paid online gifts included. Only finance users see this section."
 msgstr "此人所在教会已提交的奉献批次中的奉献款，包括已付款的在线奉献款。只有财务用户能看到此栏目。"
 
@@ -19309,7 +19300,6 @@ msgstr "已同意"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "奉献者"
 
@@ -19350,16 +19340,17 @@ msgstr "为您的教会提供一个网站，包含活动、讲道和奉献页面
 #: churchit/cit_finances/onboarding_step/giving_settings/giving_settings.json:20
 #: churchit/cit_finances/sidebar/finances/finances.json:146
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:711
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1003
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1010
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "奉献"
 
 #. Label of the giving_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:758
+#: churchit/cit_people/doctype/cit_person/cit_person.json:765
 msgid "Giving Figures"
 msgstr "奉献数据"
 
@@ -19377,10 +19368,11 @@ msgstr "奉献设置决定公开的/give网页所用的支付网关、基金和�
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "奉献明细"
 
@@ -19478,7 +19470,7 @@ msgid "Grace Baptist Church"
 msgstr "恩典浸信会"
 
 #. Label of the grade (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:661
+#: churchit/cit_people/doctype/cit_person/cit_person.json:668
 msgid "Grade"
 msgstr "年级"
 
@@ -19561,7 +19553,7 @@ msgid "Grades move up on the first day of this month."
 msgstr "每年在该月的第一天升年级。"
 
 #. Label of the graduation_year (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:652
+#: churchit/cit_people/doctype/cit_person/cit_person.json:659
 msgid "Graduation Year"
 msgstr "毕业年份"
 
@@ -19618,7 +19610,7 @@ msgid "Group Attendance"
 msgstr "小组出席"
 
 #. Label of the group_count (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:744
+#: churchit/cit_people/doctype/cit_person/cit_person.json:751
 msgid "Group Count"
 msgstr "小组数"
 
@@ -19707,7 +19699,7 @@ msgstr "小组{0}属于另一个教会。"
 #: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:76
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:79
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/cit_people/doctype/cit_person/cit_person.json:750
+#: churchit/cit_people/doctype/cit_person/cit_person.json:757
 #: churchit/cit_people/onboarding_step/group/group.json:20
 #: churchit/cit_people/page/rolodex/rolodex.js:448
 #: churchit/cit_people/report/church_directory_report/church_directory.html:654
@@ -19807,7 +19799,7 @@ msgid "Heading"
 msgstr "标题"
 
 #. Label of the health_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:872
+#: churchit/cit_people/doctype/cit_person/cit_person.json:879
 msgid "Health and Emergency"
 msgstr "健康和紧急情况"
 
@@ -19876,13 +19868,13 @@ msgid "Hide Non Active People"
 msgstr "隐藏不活跃人员"
 
 #. Label of the hide_from_directory (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:336
+#: churchit/cit_people/doctype/cit_person/cit_person.json:343
 msgid "Hide from Directory and Bulletin"
 msgstr "不在通讯录和周报中显示"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "在会友通讯录中隐藏我"
 
@@ -20041,7 +20033,10 @@ msgstr "小时"
 
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the household_html (HTML) field in DocType 'Cit Person'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:110
+#: churchit/cit_people/doctype/cit_person/cit_person.js:548
+#: churchit/cit_people/doctype/cit_person/cit_person.json:286
 msgid "Household"
 msgstr "家庭"
 
@@ -20102,7 +20097,6 @@ msgstr "选择“家庭”时，会把家庭中每个人的奉献合并到一份
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "家庭奉献明细"
 
@@ -20124,7 +20118,7 @@ msgid "How Did You Hear About Us?"
 msgstr "您是如何得知我们的？"
 
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:536
+#: churchit/cit_people/doctype/cit_person/cit_person.json:543
 msgid "How They Heard"
 msgstr "得知途径"
 
@@ -20218,17 +20212,17 @@ msgid "How the Check-In Station prints name tags: which printer path to use, the
 msgstr "签到站如何打印名牌：使用哪种打印方式、标签尺寸，以及名牌上是否带有接送码和此人的过敏信息。"
 
 #. Description of the 'How They Heard' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:533
+#: churchit/cit_people/doctype/cit_person/cit_person.json:540
 msgid "How the person heard of the church, from their first Connection Card."
 msgstr "此人是如何得知教会的，取自其第一张联络卡。"
 
 #. Description of the 'Membership' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:220
+#: churchit/cit_people/doctype/cit_person/cit_person.json:221
 msgid "How this person is connected to the church. A new Membership life event sets Member."
 msgstr "此人与教会的关系。新增一条“会籍”人生大事会将其设为“会友”。"
 
 #. Description of the 'Source' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:523
+#: churchit/cit_people/doctype/cit_person/cit_person.json:530
 msgid "How this person was first added: in the desk, by a Data Import, at the Check-In Station or from a Connection Card. Blank for people added before Churchit recorded it."
 msgstr "此人最初是如何添加的：在工作台中、通过数据导入、在签到站或来自联络卡。在Churchit开始记录此项之前添加的人员为空白。"
 
@@ -20303,7 +20297,7 @@ msgstr "我是第一次来"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "II"
@@ -20315,7 +20309,7 @@ msgstr "II"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "III"
@@ -20333,7 +20327,7 @@ msgstr "Zebra打印机的IP地址或主机名（见打印机的网络配置标�
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "IV"
@@ -20456,7 +20450,7 @@ msgstr "差额"
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:106
 #: churchit/cit_ministries/doctype/cit_song/cit_song_list.js:43
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Import"
 msgstr "导入"
 
@@ -20489,14 +20483,14 @@ msgstr "已导入"
 #: churchit/cit_finances/doctype/cit_giving_import/cit_giving_import.json:67
 #: churchit/cit_people/doctype/cit_family/cit_family.json:77
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:48
-#: churchit/cit_people/doctype/cit_person/cit_person.json:544
+#: churchit/cit_people/doctype/cit_person/cit_person.json:551
 msgid "Imported From"
 msgstr "导入来源"
 
 #. Label of the legacy_id (Data) field in DocType 'Cit Family'
 #. Label of the legacy_id (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:85
-#: churchit/cit_people/doctype/cit_person/cit_person.json:552
+#: churchit/cit_people/doctype/cit_person/cit_person.json:559
 msgid "Imported ID"
 msgstr "导入ID"
 
@@ -20635,7 +20629,7 @@ msgstr "不活跃会友"
 #. Label of the inactive_reason (Link) field in DocType 'Cit Planning Center
 #. Import'
 #. Label of the inactive_reason (Link) field in DocType 'Cit Rock RMS Import'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:249
+#: churchit/cit_people/doctype/cit_person/cit_person.json:250
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:144
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:133
 #: churchit/cit_people/report/personal_data_due_for_removal/personal_data_due_for_removal.py:40
@@ -20649,7 +20643,7 @@ msgid "Inactive Reasons"
 msgstr "不活跃原因"
 
 #. Label of the inactive_since (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:497
+#: churchit/cit_people/doctype/cit_person/cit_person.json:504
 #: churchit/cit_people/report/personal_data_due_for_removal/personal_data_due_for_removal.py:36
 msgid "Inactive Since"
 msgstr "不活跃起始日期"
@@ -20788,7 +20782,7 @@ msgstr "录音无效"
 msgid "Invalid mode for completion"
 msgstr "无效的完成模式"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:776
+#: churchit/cit_people/doctype/cit_person/cit_person.py:816
 msgid "Invitation Sent"
 msgstr "邀请已发送"
 
@@ -20796,18 +20790,18 @@ msgstr "邀请已发送"
 msgid "Invite them to the portal from their Person form, then assign again."
 msgstr "请在他们的人员表单中邀请他们加入门户，然后重新分配。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:145
+#: churchit/cit_people/doctype/cit_person/cit_person.js:146
 msgid "Invite to Portal"
 msgstr "邀请加入门户"
 
 #. Group in Cit Person's connections
-#: churchit/cit_people/doctype/cit_person/cit_person.json:918
+#: churchit/cit_people/doctype/cit_person/cit_person.json:925
 msgid "Involvement"
 msgstr "参与"
 
 #. Label of the involvement_section (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:684
+#: churchit/cit_people/doctype/cit_person/cit_person.json:691
 msgid "Involvement Figures"
 msgstr "参与数据"
 
@@ -20993,7 +20987,7 @@ msgstr "加入"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "Jr."
@@ -21016,7 +21010,7 @@ msgid "June"
 msgstr "六月"
 
 #. Label of the exclude_from_ai (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:374
+#: churchit/cit_people/doctype/cit_person/cit_person.json:381
 msgid "Keep Out of Churchit's AI Features"
 msgstr "排除在Churchit的AI功能之外"
 
@@ -21060,7 +21054,7 @@ msgstr "每次保存时，都会与下方的步骤保持一致。"
 
 #. Description of the 'Involvement Figures' (Section Break) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:681
+#: churchit/cit_people/doctype/cit_person/cit_person.json:688
 msgid "Kept up to date from attendance, groups and ministry teams at this person's church. Filter lists on them."
 msgstr "根据此人所在教会的出席、小组和事工团队自动更新。可以按这些数据过滤列表。"
 
@@ -21153,7 +21147,7 @@ msgid "Language"
 msgstr "语言"
 
 #. Label of the is_lapsed_giver (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:783
+#: churchit/cit_people/doctype/cit_person/cit_person.json:790
 msgid "Lapsed Giver"
 msgstr "中断奉献者"
 
@@ -21175,7 +21169,7 @@ msgid "Last 12 Months"
 msgstr "最近12个月"
 
 #. Label of the last_attended_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:695
+#: churchit/cit_people/doctype/cit_person/cit_person.json:702
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:43
 #: churchit/cit_people/report/assimilation_funnel/assimilation_funnel.py:59
 #: churchit/cit_people/report/attendance_count/attendance_count.py:42
@@ -21189,7 +21183,7 @@ msgstr "最近记录日期"
 
 #. Label of the last_gift_on (Date) field in DocType 'Cit Person'
 #: churchit/cit_finances/report/ytd_giving_by_person/ytd_giving_by_person.py:32
-#: churchit/cit_people/doctype/cit_person/cit_person.json:774
+#: churchit/cit_people/doctype/cit_person/cit_person.json:781
 msgid "Last Gift"
 msgstr "最近一次奉献"
 
@@ -21215,7 +21209,7 @@ msgstr "上个月"
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:29
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:9
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:107
-#: churchit/cit_people/doctype/cit_person/cit_person.json:135
+#: churchit/cit_people/doctype/cit_person/cit_person.json:136
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:90
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:88
 #: churchit/cit_people/web_form/connection_card/connection_card.json:52
@@ -21234,7 +21228,7 @@ msgid "Last Refreshed On"
 msgstr "最近刷新时间"
 
 #. Label of the last_served_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:714
+#: churchit/cit_people/doctype/cit_person/cit_person.json:721
 msgid "Last Served"
 msgstr "最近服事"
 
@@ -21246,7 +21240,7 @@ msgid "Last Used"
 msgstr "上次使用"
 
 #. Label of the last_visited_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:805
+#: churchit/cit_people/doctype/cit_person/cit_person.json:812
 msgid "Last Visited"
 msgstr "最近探访"
 
@@ -21435,13 +21429,13 @@ msgstr "退出小组"
 msgid "Leave it empty on a site with one church."
 msgstr "只有一个教会的站点请留空。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "将我排除在教会的AI功能之外"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "不要把我列入会友通讯录、印刷版教会通讯录，以及周报中的生日和结婚纪念日。"
 
@@ -21456,7 +21450,7 @@ msgstr "退出此小组"
 
 #. Description of the 'Hide from Directory and Bulletin' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:333
+#: churchit/cit_people/doctype/cit_person/cit_person.json:340
 msgid "Leave this person out of the printed Church Directory, and out of the birthdays and anniversaries in the bulletin. Members can set this themselves on their Personal Details page."
 msgstr "不在打印的教会通讯录中列出此人，也不在周报的生日和结婚纪念日中列出。会友可以在其个人资料页面上自行设置。"
 
@@ -21628,7 +21622,7 @@ msgstr "信件和备注"
 #. Label of the letters (Table) field in DocType 'Cit Missionary'
 #. Label of the letters (Table) field in DocType 'Cit Person'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:161
-#: churchit/cit_people/doctype/cit_person/cit_person.json:414
+#: churchit/cit_people/doctype/cit_person/cit_person.json:421
 msgid "Letters to the Church"
 msgstr "致教会的信件"
 
@@ -21650,12 +21644,12 @@ msgstr "人生大事类型"
 #. Label of the life_events_section (Section Break) field in DocType 'Cit
 #. Person'
 #. Label of the life_events (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:257
+#: churchit/cit_people/doctype/cit_person/cit_person.json:258
 msgid "Life Events"
 msgstr "人生大事"
 
 #. Label of the life_stage (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:643
+#: churchit/cit_people/doctype/cit_person/cit_person.json:650
 msgid "Life Stage"
 msgstr "人生阶段"
 
@@ -21669,8 +21663,8 @@ msgstr "浅色模式"
 msgid "Likely Duplicates"
 msgstr "可能重复"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:155
-#: churchit/cit_people/doctype/cit_person/cit_person.js:222
+#: churchit/cit_people/doctype/cit_person/cit_person.js:156
+#: churchit/cit_people/doctype/cit_person/cit_person.js:223
 #, python-brace-format
 msgid "Limit Login to {0}"
 msgstr "将登录限定于{0}"
@@ -21829,7 +21823,7 @@ msgstr "记录探访"
 msgid "Login"
 msgstr "登录"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:218
+#: churchit/cit_people/doctype/cit_person/cit_person.js:219
 msgid "Login Works in Another Church"
 msgstr "登录帐号适用于另一个教会"
 
@@ -21988,7 +21982,7 @@ msgstr "按金额和频率在每个支持周期生成一笔草稿支出，由同
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:113
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:60
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:100
@@ -22118,7 +22112,7 @@ msgstr "三月"
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:84
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:146
-#: churchit/cit_people/doctype/cit_person/cit_person.json:431
+#: churchit/cit_people/doctype/cit_person/cit_person.json:438
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:125
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:65
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:115
@@ -22127,7 +22121,7 @@ msgid "Marital Status"
 msgstr "婚姻状况"
 
 #. Description of the 'Gender' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:399
+#: churchit/cit_people/doctype/cit_person/cit_person.json:406
 msgid "Marital Status and Spouse stay hidden until the gender is Male or Female."
 msgstr ""
 
@@ -22153,7 +22147,7 @@ msgstr "标记为已蒙应允"
 #. 'Cit Missionary Agency'
 #. Description of the 'Contact' (Section Break) field in DocType 'Cit Person'
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:60
-#: churchit/cit_people/doctype/cit_person/cit_person.json:171
+#: churchit/cit_people/doctype/cit_person/cit_person.json:172
 msgid "Mark one email and one phone as primary. Those are the ones the church uses. Also tick which address receives mail."
 msgstr "把一个邮箱和一个电话标为首选，教会使用的就是它们。同时勾选接收邮寄信件的地址。"
 
@@ -22258,7 +22252,7 @@ msgstr "媒体第{0}行：此诗歌没有名为{1}的编配。"
 #. Center Import'
 #: churchit/cit_ministries/page/check_in/check_in.js:528
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:171
-#: churchit/cit_people/doctype/cit_person/cit_person.json:568
+#: churchit/cit_people/doctype/cit_person/cit_person.json:575
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:150
 msgid "Medical Notes"
 msgstr "医疗备注"
@@ -22458,7 +22452,7 @@ msgid "Members by Last Visit"
 msgstr "按最近到访排序的会友"
 
 #. Description of the 'Allergies' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:211
+#: churchit/cit_people/doctype/cit_person/cit_person.json:212
 msgid "Members can change this on their Personal Details page. Check-In Settings can print it on name tags."
 msgstr "会友可以在其个人资料页面上更改此项。签到设置可以把它打印在名牌上。"
 
@@ -22531,8 +22525,8 @@ msgstr "分享了详细信息的会友会显示在这里。"
 #. Type'
 #. Label of a Sidebar Item
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:153
-#: churchit/cit_people/doctype/cit_person/cit_person.json:226
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1023
+#: churchit/cit_people/doctype/cit_person/cit_person.json:227
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1030
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:131
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:53
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:37
@@ -22548,7 +22542,7 @@ msgid "Membership"
 msgstr "会籍"
 
 #. Label of the membership_changed_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:504
+#: churchit/cit_people/doctype/cit_person/cit_person.json:511
 msgid "Membership Changed On"
 msgstr "会籍更改日期"
 
@@ -22603,14 +22597,14 @@ msgid "Memory Item"
 msgstr "背经经文"
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:46
-#: churchit/cit_people/doctype/cit_person/cit_person.js:485
+#: churchit/cit_people/doctype/cit_person/cit_person.js:486
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:17
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:114
 msgid "Merge"
 msgstr "合并"
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:27
-#: churchit/cit_people/doctype/cit_person/cit_person.js:459
+#: churchit/cit_people/doctype/cit_person/cit_person.js:460
 msgid "Merge Into…"
 msgstr "合并到……"
 
@@ -22623,7 +22617,7 @@ msgstr "合并人员"
 msgid "Merge {0} Into Another Family"
 msgstr "把{0}合并到另一个家庭"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:461
+#: churchit/cit_people/doctype/cit_person/cit_person.js:462
 #, python-brace-format
 msgid "Merge {0} Into Another Person"
 msgstr "将{0}合并到另一个人员"
@@ -22638,7 +22632,7 @@ msgid "Merging..."
 msgstr "合并中……"
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:54
-#: churchit/cit_people/doctype/cit_person/cit_person.js:495
+#: churchit/cit_people/doctype/cit_person/cit_person.js:496
 msgid "Merging…"
 msgstr "合并中……"
 
@@ -22676,7 +22670,6 @@ msgstr "消息"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "方法"
 
@@ -22688,7 +22681,7 @@ msgstr "方法"
 #. Label of the middle_name (Data) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:63
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:101
-#: churchit/cit_people/doctype/cit_person/cit_person.json:458
+#: churchit/cit_people/doctype/cit_person/cit_person.json:465
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:85
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:83
 msgid "Middle Name"
@@ -22821,7 +22814,7 @@ msgstr "事工团队排班表"
 #. Label of the ministry_teams (Table MultiSelect) field in DocType 'Cit
 #. Person'
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:326
-#: churchit/cit_people/doctype/cit_person/cit_person.json:728
+#: churchit/cit_people/doctype/cit_person/cit_person.json:735
 msgid "Ministry Teams"
 msgstr "事工团队"
 
@@ -23166,7 +23159,7 @@ msgstr "音乐"
 msgid "My Assignments"
 msgstr "分配给我的"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "我的资料"
@@ -23395,7 +23388,7 @@ msgstr "新建教会邮件"
 msgid "New Connection Cards"
 msgstr "新联络卡"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:137
+#: churchit/cit_people/doctype/cit_person/cit_person.js:138
 msgid "New Family From Person"
 msgstr "根据此人新建家庭"
 
@@ -23474,8 +23467,8 @@ msgstr "新地址：{0}"
 msgid "New email: {0}"
 msgstr "新电子邮箱：{0}"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:647
-#: churchit/cit_people/doctype/cit_person/cit_person.py:726
+#: churchit/cit_people/doctype/cit_person/cit_person.py:687
+#: churchit/cit_people/doctype/cit_person/cit_person.py:766
 #, python-brace-format
 msgid "New family created: {0}"
 msgstr "已新建家庭：{0}"
@@ -23511,12 +23504,12 @@ msgid "Next"
 msgstr "下一个"
 
 #. Label of the next_anniversary (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:635
+#: churchit/cit_people/doctype/cit_person/cit_person.json:642
 msgid "Next Anniversary"
 msgstr "下一个结婚纪念日"
 
 #. Label of the next_birthday (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:627
+#: churchit/cit_people/doctype/cit_person/cit_person.json:634
 msgid "Next Birthday"
 msgstr "下一个生日"
 
@@ -23574,7 +23567,7 @@ msgstr "5美分硬币"
 #. Label of the nickname (Data) field in DocType 'Cit Planning Center Import'
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:58
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:112
-#: churchit/cit_people/doctype/cit_person/cit_person.json:474
+#: churchit/cit_people/doctype/cit_person/cit_person.json:481
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:80
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:33
 msgid "Nickname"
@@ -23614,7 +23607,7 @@ msgstr "没有Churchit指南"
 msgid "No Email"
 msgstr "无邮箱"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:751
+#: churchit/cit_people/doctype/cit_person/cit_person.py:791
 msgid "No Email Address"
 msgstr "无电子邮箱"
 
@@ -23665,7 +23658,7 @@ msgstr "无法联系"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:230
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:246
 #: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:44
-#: churchit/cit_people/doctype/cit_person/cit_person.json:312
+#: churchit/cit_people/doctype/cit_person/cit_person.json:319
 msgid "No Year"
 msgstr "年份不详"
 
@@ -23727,7 +23720,6 @@ msgstr "未找到此奉献款的已完成付款。"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "此期间没有奉献记录。"
 
@@ -24022,17 +24014,17 @@ msgstr "还没有"
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Not Cleared"
 msgstr "未通过"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:579
+#: churchit/cit_people/doctype/cit_person/cit_person.py:619
 msgid "Not Linked"
 msgstr "未关联"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:344
-#: churchit/cit_people/doctype/cit_person/cit_person.py:349
-#: churchit/cit_people/doctype/cit_person/cit_person.py:354
+#: churchit/cit_people/doctype/cit_person/cit_person.py:384
+#: churchit/cit_people/doctype/cit_person/cit_person.py:389
+#: churchit/cit_people/doctype/cit_person/cit_person.py:394
 #: churchit/cit_people/merge.py:162
 msgid "Not Merged"
 msgstr "未合并"
@@ -24122,6 +24114,10 @@ msgstr "尚未签到"
 msgid "Not installed"
 msgstr "未安装"
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:539
+msgid "Not known from the Family"
+msgstr "无法从家庭得知"
+
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:612
 msgid "Not lately"
 msgstr "近期未用"
@@ -24166,7 +24162,7 @@ msgid "Not started"
 msgstr "未开始"
 
 #. Description of the 'Open Care Requests' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:795
+#: churchit/cit_people/doctype/cit_person/cit_person.json:802
 msgid "Not yet Resolved or Closed."
 msgstr "尚未解决或关闭。"
 
@@ -24775,12 +24771,12 @@ msgstr "只有教会管理员和系统管理员用户可以借出或归还设备
 
 #. Description of the 'Medical Notes' (Small Text) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:565
+#: churchit/cit_people/doctype/cit_person/cit_person.json:572
 msgid "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members cannot see them on their Personal Details page."
 msgstr "只有教会管理员、教会人员编辑和教会签到用户可以看到这些备注。会友在其个人资料页面上看不到它们。"
 
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:428
+#: churchit/cit_people/doctype/cit_person/cit_person.json:435
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Another status removes the spouse from both people. The Wedding life event stays."
 msgstr ""
 
@@ -24997,7 +24993,7 @@ msgstr "仅限您可以查看的教会。"
 
 #. Description of the 'Show Birthday in the Member Directory' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:364
+#: churchit/cit_people/doctype/cit_person/cit_person.json:371
 msgid "Only the day and month are shown."
 msgstr "只显示月份和日期。"
 
@@ -25014,7 +25010,7 @@ msgstr "只有小组成员和教会同工可以打开它。"
 msgid "Only the person who writes a note in this category can read it."
 msgstr "只有写此类别备注的人可以查看该备注。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:445
+#: churchit/cit_people/doctype/cit_person/cit_person.py:485
 #, python-brace-format
 msgid "Only the person, a parent of a child, or a System Manager can clear {0}."
 msgstr "只有本人、孩子的父母或系统管理员可以取消{0}。"
@@ -25107,7 +25103,7 @@ msgstr "打开卡片"
 #. Name of a report
 #. Label of a shortcut in the People Workspace
 #. Label of a shortcut in the Summary Workspace
-#: churchit/cit_people/doctype/cit_person/cit_person.json:798
+#: churchit/cit_people/doctype/cit_person/cit_person.json:805
 #: churchit/cit_people/report/open_care_requests/open_care_requests.json:21
 #: churchit/cit_people/workspace/people/people.json:80
 #: churchit/cit_summary/workspace/summary/summary.json:107
@@ -25207,7 +25203,7 @@ msgstr "打开人员并点击<b>打印</b>，可打印<b>受洗证书</b>、<b>�
 
 #. Description of the 'Care Figures' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:788
+#: churchit/cit_people/doctype/cit_person/cit_person.json:795
 msgid "Open care requests, last visit and latest background check at this person's church. Pastoral care users only."
 msgstr "此人所在教会未关闭的关怀请求、最近一次探访和最新的背景审查。仅限牧养关怀用户查看。"
 
@@ -25405,7 +25401,7 @@ msgstr "其他电子邮箱"
 
 #. Label of the other_names_section (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:446
+#: churchit/cit_people/doctype/cit_person/cit_person.json:453
 msgid "Other Names"
 msgstr "其他名字"
 
@@ -25485,7 +25481,7 @@ msgstr "转出"
 msgid "Outcome"
 msgstr "结果"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:93
+#: churchit/cit_people/doctype/cit_person/cit_person.py:94
 #, python-brace-format
 msgid "Outgoing email is not configured. Set up a default {0} first."
 msgstr "未配置外发邮件。请先设置默认的{0}。"
@@ -25808,7 +25804,7 @@ msgstr "需要Payments应用"
 #: churchit/cit_ministries/report/ministry_team_schedule/ministry_team_schedule.py:40
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:99
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Pending"
 msgstr "待处理"
 
@@ -25964,7 +25960,7 @@ msgid "People in Groups"
 msgstr "参加小组人数"
 
 #. Description of the 'Relationships' (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:282
+#: churchit/cit_people/doctype/cit_person/cit_person.json:289
 msgid "People in other households, such as grandparents. The other person sees it in their Connections."
 msgstr "其他家庭中的人，例如祖父母。对方会在其“关联”中看到此关系。"
 
@@ -26259,7 +26255,7 @@ msgstr "人员备注记录同工对某人的了解：一次电话、一次探访
 msgid "Person Positions Ending This Month"
 msgstr "本月到期的人员岗位"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:467
+#: churchit/cit_people/doctype/cit_person/cit_person.js:468
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:103
 msgid "Person to Keep"
 msgstr "要保留的人员"
@@ -26328,7 +26324,7 @@ msgstr "人员、家庭、小组、宣教士、代祷事项、聚会、问题集
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:77
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:11
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:267
-#: churchit/cit_people/doctype/cit_person/cit_person.json:849
+#: churchit/cit_people/doctype/cit_person/cit_person.json:856
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:18
 #: churchit/cit_people/report/church_directory_report/church_directory.html:557
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:81
@@ -26358,7 +26354,7 @@ msgstr "电话号码"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:213
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:74
 #: churchit/cit_people/doctype/cit_family/cit_family.json:59
-#: churchit/cit_people/doctype/cit_person/cit_person.json:185
+#: churchit/cit_people/doctype/cit_person/cit_person.json:186
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:41
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:144
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:164
@@ -26390,7 +26386,7 @@ msgstr "电话"
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:78
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:118
 #: churchit/cit_people/doctype/cit_family/cit_family.json:129
-#: churchit/cit_people/doctype/cit_person/cit_person.json:208
+#: churchit/cit_people/doctype/cit_person/cit_person.json:209
 msgid "Photo"
 msgstr "照片"
 
@@ -26646,7 +26642,7 @@ msgid "Podcast"
 msgstr "播客"
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Portal"
 msgstr "门户"
 
@@ -26656,12 +26652,12 @@ msgid "Portal Settings"
 msgstr "门户网站设置"
 
 #. Label of the user (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:422
+#: churchit/cit_people/doctype/cit_person/cit_person.json:429
 msgid "Portal User"
 msgstr "门户用户"
 
 #. Description of the 'Portal User' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:419
+#: churchit/cit_people/doctype/cit_person/cit_person.json:426
 msgid "Portal or staff login. Actions > Invite to Portal makes a portal login."
 msgstr "门户或同工登录帐号。“操作 > 邀请加入门户”会创建门户登录帐号。"
 
@@ -26713,7 +26709,7 @@ msgid "Position assigned to {0}"
 msgstr "岗位已分配给{0}"
 
 #. Label of the positions (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:268
+#: churchit/cit_people/doctype/cit_person/cit_person.json:269
 #: churchit/cit_people/page/rolodex/rolodex.js:446
 #: churchit/cit_people/report/church_directory_report/church_directory.html:563
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:123
@@ -26992,7 +26988,7 @@ msgstr "首选联系方式"
 #. Label of the prefix (Link) field in DocType 'Cit People Import'
 #. Label of the prefix (Link) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:89
-#: churchit/cit_people/doctype/cit_person/cit_person.json:452
+#: churchit/cit_people/doctype/cit_person/cit_person.json:459
 msgid "Prefix"
 msgstr "前缀"
 
@@ -27050,7 +27046,7 @@ msgstr "上一个"
 #. Label of the previous_last_name (Data) field in DocType 'Cit People Import'
 #. Label of the previous_last_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:123
-#: churchit/cit_people/doctype/cit_person/cit_person.json:481
+#: churchit/cit_people/doctype/cit_person/cit_person.json:488
 msgid "Previous Last Name"
 msgstr "曾用姓氏"
 
@@ -27088,6 +27084,7 @@ msgstr "首选"
 #. Label of the is_primary_contact (Check) field in DocType 'Cit People Import'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:121
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:77
+#: churchit/cit_people/doctype/cit_person/cit_person.js:541
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:55
 msgid "Primary Contact"
 msgstr "主要联系人"
@@ -27104,7 +27101,8 @@ msgstr "主要联系人"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "打印"
 
@@ -27925,7 +27923,7 @@ msgid "Recording"
 msgstr "录音"
 
 #. Label of the records_tab (Tab Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:893
+#: churchit/cit_people/doctype/cit_person/cit_person.json:900
 msgid "Records"
 msgstr "记录"
 
@@ -28103,6 +28101,10 @@ msgstr "关系类型"
 msgid "Relationship"
 msgstr "关系"
 
+#: churchit/cit_people/doctype/cit_family/cit_family.py:156
+msgid "Relationship Not Changed"
+msgstr "关系未更改"
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:29
@@ -28111,12 +28113,12 @@ msgstr "与主要联系人的关系"
 
 #. Label of the relationships (Table) field in DocType 'Cit Person'
 #. Group in Cit Person's connections
-#: churchit/cit_people/doctype/cit_person/cit_person.json:285
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1048
+#: churchit/cit_people/doctype/cit_person/cit_person.json:292
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1055
 msgid "Relationships"
 msgstr "关系"
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:169
+#: churchit/cit_people/doctype/cit_family/cit_family.py:219
 msgid "Relationships Changed"
 msgstr "关系已更改"
 
@@ -28185,7 +28187,7 @@ msgstr "删除日期"
 msgid "Remove"
 msgstr "移除"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:507
+#: churchit/cit_people/doctype/cit_person/cit_person.js:508
 msgid "Remove Personal Data"
 msgstr "删除个人资料"
 
@@ -28214,7 +28216,7 @@ msgstr "移除过滤条件{0}"
 msgid "Remove the personal data of people who have been Inactive for this many years, as Remove Personal Data does. Their giving and attendance still count. 0 never removes anything. People who have died are kept."
 msgstr "删除已不活跃满此年数的人员的个人资料，效果与“删除个人资料”相同。他们的奉献和出席仍会计入。设为0则从不删除。已去世的人员会被保留。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:511
+#: churchit/cit_people/doctype/cit_person/cit_person.js:512
 #, python-brace-format
 msgid "Remove the personal data of {0}? The record stays, so their giving and attendance still count. Their first name, contact details, notes, photo, birth date, family, spouse and portal login go, and the last name stays. You cannot undo this."
 msgstr "删除{0}的个人资料吗？记录会保留，因此其奉献和出席仍会计入。其名、联系方式、备注、照片、出生日期、家庭、配偶和门户登录帐号将被删除，姓会保留。此操作无法撤销。"
@@ -28430,7 +28432,7 @@ msgstr "申请已发送"
 #: churchit/cit_people/doctype/cit_care_request/cit_care_request.json:97
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:72
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:99
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 #: churchit/www/find-a-group.html:144
 msgid "Requested"
 msgstr "已申请"
@@ -28578,7 +28580,7 @@ msgstr "禁止接走{0}"
 msgid "Restrictions"
 msgstr ""
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:164
+#: churchit/cit_people/doctype/cit_person/cit_person.js:165
 msgid "Resubscribe to Church Emails"
 msgstr "重新订阅教会邮件"
 
@@ -28699,7 +28701,7 @@ msgstr "可查看备注的角色"
 
 #. Label of the section_break_osjz (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:291
+#: churchit/cit_people/doctype/cit_person/cit_person.json:298
 msgid "Roles and Gifts"
 msgstr "角色和恩赐"
 
@@ -28847,7 +28849,7 @@ msgstr "第{0}行：出生日期不能是将来的日期。"
 msgid "Row {0}: a non-cash gift needs a description of what was given, and an amount of 0."
 msgstr "第{0}行：非现金奉献款需要描述所奉献的物品，且金额为0。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:519
+#: churchit/cit_people/doctype/cit_person/cit_person.py:559
 #, python-brace-format
 msgid "Row {0}: a person cannot have a relationship with themselves."
 msgstr "第{0}行：人员不能与自己有关系。"
@@ -28918,7 +28920,7 @@ msgstr "第{0}行：固定手续费不能小于0。"
 msgid "Row {0}: the quantity cannot be below 0."
 msgstr "第{0}行：数量不能小于0。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:549
+#: churchit/cit_people/doctype/cit_person/cit_person.py:589
 #, python-brace-format
 msgid "Row {0}: this relationship is already in the table."
 msgstr "第{0}行：此关系已在表中。"
@@ -28933,7 +28935,7 @@ msgstr "第{0}行：此诗歌已有名为{1}的编配。"
 msgid "Row {0}: upload the card photo as a private file."
 msgstr "第{0}行：请把卡片照片作为私密文件上传。"
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:215
+#: churchit/cit_people/doctype/cit_family/cit_family.py:265
 #, python-brace-format
 msgid "Row {0}: {1} belongs to another church, so only that church can add them to a family."
 msgstr "第{0}行：{1}属于另一个教会，所以只有那个教会可以把其添加到家庭中。"
@@ -29029,11 +29031,11 @@ msgid "Sample Data"
 msgstr "示例数据"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "示例数据已创建。"
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "示例数据已删除。"
 
@@ -29063,7 +29065,7 @@ msgstr "星期六"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -29452,7 +29454,7 @@ msgstr "定时发送时间"
 msgid "Send Church Email"
 msgstr "发送教会邮件"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:320
+#: churchit/cit_people/doctype/cit_person/cit_person.js:321
 msgid "Send Details Link"
 msgstr "发送资料链接"
 
@@ -29786,13 +29788,13 @@ msgid "Set for a household pledge. The gifts of everyone in the household then c
 msgstr "用于家庭认献。设置后，家庭中每个人的奉献款都会计入。"
 
 #. Description of the 'Birth Date' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:592
+#: churchit/cit_people/doctype/cit_person/cit_person.json:599
 msgid "Set from the Birth row in Life Events when its year is known."
 msgstr "当人生大事中“出生”行的年份已知时，由该行设置。"
 
 #. Description of the 'Anniversary' (Date) field in DocType 'Cit Person'
 #. Description of the 'No Year' (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:299
+#: churchit/cit_people/doctype/cit_person/cit_person.json:306
 msgid "Set from the Wedding row in Life Events."
 msgstr ""
 
@@ -29819,7 +29821,7 @@ msgstr "请先设置开始日期，这样聚会流程才会移到该日期。"
 msgid "Set the key of {0} before you choose another key."
 msgstr "请先设置{0}的调性，再选择其他调性。"
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:168
+#: churchit/cit_people/doctype/cit_family/cit_family.py:218
 #, python-brace-format
 msgid "Set the relationship by hand for: {0}."
 msgstr "请手动设置以下人员的关系：{0}。"
@@ -30135,7 +30137,7 @@ msgid "Show"
 msgstr "显示"
 
 #. Label of the share_address (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:359
+#: churchit/cit_people/doctype/cit_person/cit_person.json:366
 msgid "Show Address in the Member Directory"
 msgstr "在会友通讯录中显示地址"
 
@@ -30149,12 +30151,12 @@ msgid "Show Announcements on the Website"
 msgstr "在网站上显示公告"
 
 #. Label of the share_birthday (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:367
+#: churchit/cit_people/doctype/cit_person/cit_person.json:374
 msgid "Show Birthday in the Member Directory"
 msgstr "在会友通讯录中显示生日"
 
 #. Label of the share_email (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:345
+#: churchit/cit_people/doctype/cit_person/cit_person.json:352
 msgid "Show Email in the Member Directory"
 msgstr "在会友通讯录中显示邮箱"
 
@@ -30163,7 +30165,7 @@ msgid "Show Label"
 msgstr "显示标签"
 
 #. Label of the share_phone (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:352
+#: churchit/cit_people/doctype/cit_person/cit_person.json:359
 msgid "Show Phone in the Member Directory"
 msgstr "在会友通讯录中显示电话"
 
@@ -30173,13 +30175,13 @@ msgstr "显示公开网站"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "显示地址"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "显示生日（日和月）"
 
@@ -30189,7 +30191,7 @@ msgstr "显示更早的记录"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "显示邮箱"
 
@@ -30227,7 +30229,7 @@ msgstr "出示我们的通行证"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "显示电话"
 
@@ -30389,7 +30391,7 @@ msgstr "此聚会未启用报名。"
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_ministries/report/event_registrations/event_registrations.py:37
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Sign-Up"
 msgstr "报名"
 
@@ -30521,7 +30523,7 @@ msgid "Skills"
 msgstr "技能"
 
 #. Label of the skills (Table MultiSelect) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:274
+#: churchit/cit_people/doctype/cit_person/cit_person.json:275
 msgid "Skills, Interests and Gifts"
 msgstr "技能、兴趣和恩赐"
 
@@ -30752,7 +30754,7 @@ msgstr "诗歌把歌词保存为幻灯片，在聚会中投影。"
 #: churchit/cit_finances/report/fund_transactions/fund_transactions.py:33
 #: churchit/cit_finances/report/fund_transactions_by_date/fund_transactions_by_date.py:33
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:135
-#: churchit/cit_people/doctype/cit_person/cit_person.json:526
+#: churchit/cit_people/doctype/cit_person/cit_person.json:533
 msgid "Source"
 msgstr "来源"
 
@@ -30796,7 +30798,7 @@ msgstr "属灵恩赐"
 #. Label of the spouse (Link) field in DocType 'Cit Life Event'
 #. Label of the spouse (Link) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:71
-#: churchit/cit_people/doctype/cit_person/cit_person.json:327
+#: churchit/cit_people/doctype/cit_person/cit_person.json:334
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:33
 #: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:36
 msgid "Spouse"
@@ -30808,7 +30810,7 @@ msgstr "配偶"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "Sr."
@@ -31019,7 +31021,7 @@ msgstr "在系统管理员设置发件邮箱之前，无法用邮件发送明细
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:19
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:98
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:160
-#: churchit/cit_people/doctype/cit_person/cit_person.json:239
+#: churchit/cit_people/doctype/cit_person/cit_person.json:240
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:137
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:38
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.json:83
@@ -31043,7 +31045,7 @@ msgid "Status"
 msgstr "状态"
 
 #. Label of the status_changed_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:511
+#: churchit/cit_people/doctype/cit_person/cit_person.json:518
 msgid "Status Changed On"
 msgstr "状态更改日期"
 
@@ -31212,7 +31214,7 @@ msgstr "例如约翰福音3:16-18。"
 #. Label of the suffix (Select) field in DocType 'Cit Person'
 #. Label of the suffix (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:117
-#: churchit/cit_people/doctype/cit_person/cit_person.json:463
+#: churchit/cit_people/doctype/cit_person/cit_person.json:470
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:93
 msgid "Suffix"
 msgstr "后缀"
@@ -31452,7 +31454,7 @@ msgstr "切换浅色或深色模式"
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:250
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:203
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1068
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1075
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:126
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:55
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:33
@@ -31567,7 +31569,6 @@ msgstr "税号"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "税号：{0}"
@@ -31589,7 +31590,7 @@ msgid "Team Blocks"
 msgstr "团队不可服事日期"
 
 #. Label of the team_calendar_key (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:388
+#: churchit/cit_people/doctype/cit_person/cit_person.json:395
 msgid "Team Calendar Key"
 msgstr "团队日历密钥"
 
@@ -31621,7 +31622,7 @@ msgstr "团队备注"
 #. Label of the team_positions (Table MultiSelect) field in DocType 'Cit
 #. Person'
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:340
-#: churchit/cit_people/doctype/cit_person/cit_person.json:736
+#: churchit/cit_people/doctype/cit_person/cit_person.json:743
 msgid "Team Positions"
 msgstr "团队岗位"
 
@@ -32518,7 +32519,7 @@ msgid "The batch of a giving import that made this Collection."
 msgstr "生成此奉献批次的奉献导入批次。"
 
 #. Description of the 'Birthday' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:600
+#: churchit/cit_people/doctype/cit_person/cit_person.json:607
 msgid "The birth date a member gives on the Personal Details page. Saving it records or changes the Birth life event."
 msgstr "会友在个人资料页面上填写的出生日期。保存后会记录或更改“出生”人生大事。"
 
@@ -32687,7 +32688,7 @@ msgstr "共享此记录的教会。如果关闭共享，此记录将归还给该
 msgid "The church uses AI now."
 msgstr "教会目前使用AI。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "教会的系统可以使用AI协助同工：简报、备注草稿、报表说明，以及对新请求的建议。"
 
@@ -32740,7 +32741,7 @@ msgstr "日期{0}比今天早一年以上。"
 
 #. Description of the 'Contact Verified On' (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:515
+#: churchit/cit_people/doctype/cit_person/cit_person.json:522
 msgid "The day a returned contact verification card was recorded."
 msgstr "记录交回的联系信息核对卡的日期。"
 
@@ -32750,7 +32751,7 @@ msgid "The day before a task is due, each person assigned to it gets an email an
 msgstr "任务到期的前一天，分配给该任务的每个人都会收到一封邮件和一条工作台通知，除非任务已完成。没有分配给任何人的任务不会发送提醒。要更改信息内容或天数，系统管理员可打开<a href=\"/desk/manual%3A-communications\">教会任务到期</a>通知。"
 
 #. Description of the 'Inactive Since' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:494
+#: churchit/cit_people/doctype/cit_person/cit_person.json:501
 msgid "The day the Status changed to Inactive."
 msgstr "状态变为“不活跃”的日期。"
 
@@ -33171,7 +33172,7 @@ msgstr "以上信息适用于每个教会。如果某个教会需要自己的措
 
 #. Description of the 'Team Positions' (Table MultiSelect) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:733
+#: churchit/cit_people/doctype/cit_person/cit_person.json:740
 msgid "The ministry team positions that list this person."
 msgstr "列有此人的事工团队岗位。"
 
@@ -33256,17 +33257,17 @@ msgid "The name the volunteer sees. Type it when the person is not in the direct
 msgstr "义工看到的姓名。此人不在通讯录中时请输入姓名。"
 
 #. Description of the 'Nickname' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:471
+#: churchit/cit_people/doctype/cit_person/cit_person.json:478
 msgid "The name this person goes by, when it is not their first name. Display Name uses it, and a search for the person finds it."
 msgstr "此人常用的称呼（如果不是其名）。显示名称会使用它，搜索此人时也能通过它找到。"
 
 #. Description of the 'Display Name' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:485
+#: churchit/cit_people/doctype/cit_person/cit_person.json:492
 msgid "The name this person goes by: the nickname (or else the first name), the last name and the suffix."
 msgstr "此人常用的称呼：昵称（没有昵称时用名）、姓和后缀。"
 
 #. Description of the 'Next Birthday' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:623
+#: churchit/cit_people/doctype/cit_person/cit_person.json:630
 msgid "The next birthday, today included. Birthday Greeting sends on it."
 msgstr "下一个生日（包括今天）。“生日问候”在这一天发送。"
 
@@ -33276,7 +33277,7 @@ msgid "The next meeting is on {0}. It appears here once it has happened."
 msgstr "下次聚会在{0}。聚会结束后会显示在这里。"
 
 #. Description of the 'Next Anniversary' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:631
+#: churchit/cit_people/doctype/cit_person/cit_person.json:638
 msgid "The next wedding anniversary, today included. Anniversary Greeting sends on it."
 msgstr "下一个结婚纪念日（包括今天）。“结婚纪念日问候”在这一天发送。"
 
@@ -33300,7 +33301,7 @@ msgid "The notes of a sermon that is not published, and every Transcript, are ch
 msgstr "未发布讲道的备注以及所有文字稿都是教会记录。要发送这些内容，AI模型必须不保留您数据的任何副本（见<a href=\"/desk/manual%3A-foundations\">根基手册</a>）。每人每小时可以使用“用AI研读”20次。"
 
 #. Description of the 'Envelope Number' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:558
+#: churchit/cit_people/doctype/cit_person/cit_person.json:565
 msgid "The number on this person's offering envelopes or bank references. Unique in the church. Typing it in a gift's Person field finds the person."
 msgstr "此人奉献袋或银行转账附言上的编号。在教会内唯一。在奉献款的“人员”字段中输入它即可找到此人。"
 
@@ -33597,7 +33598,7 @@ msgid "The screening service that ran the check."
 msgstr "进行这项审查的审查服务商。"
 
 #. Description of the 'Team Calendar Key' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:384
+#: churchit/cit_people/doctype/cit_person/cit_person.json:391
 msgid "The secret part of this person's Ministry Team calendar link. Members make a new one on the Ministry Team page of the portal."
 msgstr "此人事工团队日历链接中的保密部分。会友可以在门户的事工团队页面生成新的密钥。"
 
@@ -33687,7 +33688,7 @@ msgstr "人员来源的系统。留空表示电子表格。"
 #. Description of the 'Imported From' (Data) field in DocType 'Cit Family'
 #. Description of the 'Imported From' (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:541
+#: churchit/cit_people/doctype/cit_person/cit_person.json:548
 msgid "The system this record was imported from."
 msgstr "导入这条记录的来源系统。"
 
@@ -33803,7 +33804,7 @@ msgid "The writers of the words and the music, for example John Newton."
 msgstr "词和曲的作者，例如John Newton。"
 
 #. Description of the 'Graduation Year' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:649
+#: churchit/cit_people/doctype/cit_person/cit_person.json:656
 msgid "The year the person finishes high school. Grade is worked out from it."
 msgstr "此人高中毕业的年份。年级根据它计算。"
 
@@ -33812,7 +33813,7 @@ msgstr "此人高中毕业的年份。年级根据它计算。"
 msgid "The {0} Family"
 msgstr "{0}家"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:711
+#: churchit/cit_people/doctype/cit_person/cit_person.py:751
 #, python-brace-format
 msgid "The {0} family already exists. This person has been added to that family."
 msgstr "{0}家庭已存在。此人员已加入该家庭。"
@@ -33895,7 +33896,7 @@ msgstr "已经有名为{0}的房间。请给此房间另取一个名称。"
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "没有附加条件。除了托管费用，Churchit是免费的。它的第一位开发者看到商家利用教会对组织管理的需要来牟利，心里很难过。“你们白白地得来，也要白白地舍去”（马太福音10:8）：教会可以靠自己会友的奉献和慷慨来供应自己。"
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "还没有教会。请先创建教会记录。"
 
@@ -34193,6 +34194,10 @@ msgstr "此表单未开放。"
 msgid "This gift is also on row {0}."
 msgstr "此奉献款也在第{0}行。"
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "这不是您的奉献明细。"
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "此小组还没有带领人。"
@@ -34251,7 +34256,7 @@ msgstr "此链接无效。请向教会办公室索取新链接。"
 msgid "This list decides which model each button needs:"
 msgstr "这个列表决定每个按钮需要哪种模型："
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:187
+#: churchit/cit_people/doctype/cit_person/cit_person.js:188
 #, python-brace-format
 msgid "This login works in {0}, not in {1}."
 msgstr "此登录帐号适用于{0}，不适用于{1}。"
@@ -34382,7 +34387,7 @@ msgstr "此人已签退，因此不能撤销其签到。"
 msgid "This person is also on row {0}."
 msgstr "此人员也在第{0}行。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:425
+#: churchit/cit_people/doctype/cit_person/cit_person.js:426
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
 msgstr "此人员可能已在通讯录中：{0}"
@@ -34411,7 +34416,7 @@ msgstr "您打开这条记录期间，它已被更改。请重新加载，然后
 #. Description of the 'Imported ID' (Data) field in DocType 'Cit Family'
 #. Description of the 'Imported ID' (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:82
-#: churchit/cit_people/doctype/cit_person/cit_person.json:549
+#: churchit/cit_people/doctype/cit_person/cit_person.json:556
 msgid "This record's ID in the system it was imported from, so a later import updates it instead of adding it again."
 msgstr "这条记录在其导入来源系统中的ID，这样以后再导入时会更新它，而不会再次添加。"
 
@@ -34431,10 +34436,6 @@ msgstr "此报表中没有您可以修正的无效电子邮箱或电话号码。
 #: churchit/portal/serving.py:157
 msgid "This request is not yours."
 msgstr "这不是您的请求。"
-
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "这不是您的奉献明细。"
 
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
@@ -34701,7 +34702,7 @@ msgid "Times Attended"
 msgstr "出席次数"
 
 #. Label of the times_attended_90d (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:703
+#: churchit/cit_people/doctype/cit_person/cit_person.json:710
 msgid "Times Attended (90 Days)"
 msgstr "出席次数（90天）"
 
@@ -34711,7 +34712,7 @@ msgid "Times Memorized"
 msgstr "背熟次数"
 
 #. Label of the times_served_90d (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:721
+#: churchit/cit_people/doctype/cit_person/cit_person.json:728
 msgid "Times Served (90 Days)"
 msgstr "服事次数（90天）"
 
@@ -35159,7 +35160,6 @@ msgstr "总支出"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "奉献总额"
 
@@ -35669,7 +35669,7 @@ msgstr "至{0}为止"
 #. Option for the 'Gender' (Select) field in DocType 'Cit Person'
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:86
 msgid "Unverified"
 msgstr ""
@@ -36894,12 +36894,12 @@ msgstr "当AI发现可能有伤害风险时，Churchit会立即把该建议分�
 
 #. Description of the 'Membership Changed On' (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:501
+#: churchit/cit_people/doctype/cit_person/cit_person.json:508
 msgid "When the Membership last changed, from the record's history."
 msgstr "会籍最近一次更改的时间，取自记录的历史。"
 
 #. Description of the 'Status Changed On' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:508
+#: churchit/cit_people/doctype/cit_person/cit_person.json:515
 msgid "When the Status last changed, from the record's history."
 msgstr "状态最近一次更改的时间，取自记录的历史。"
 
@@ -37116,7 +37116,7 @@ msgid "Whether the alms are for a person or a family."
 msgstr "救济的对象是人员还是家庭。"
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:234
+#: churchit/cit_people/doctype/cit_person/cit_person.json:235
 msgid "Whether this person still takes part in the church. A Death life event sets Inactive."
 msgstr "此人是否仍在参与教会生活。“去世”人生大事会将其设为“不活跃”。"
 
@@ -37226,7 +37226,7 @@ msgstr "这条记录涉及的人，例如一对夫妻及其孩子，或某个机
 
 #. Description of the 'Emergency Contact Name' (Data) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:575
+#: churchit/cit_people/doctype/cit_person/cit_person.json:582
 msgid "Who to call in an emergency, for someone with no household adult in Churchit, such as a visiting child."
 msgstr "紧急情况下联系谁，适用于在Churchit中没有家庭成人的人，例如来访的孩子。"
 
@@ -37274,7 +37274,7 @@ msgid "Why a person is no longer active. Deceased is set by a Death life event, 
 msgstr "人员不再活跃的原因。“已故”由“去世”人生大事设置，“已转到其他教会”由已确认的转出会籍转移设置。这两项不能删除或重命名。"
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:246
+#: churchit/cit_people/doctype/cit_person/cit_person.json:247
 msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
 msgstr "此人不再活跃的原因。“去世”人生大事会将其设为“已故”，已确认的会籍转出会将其设为“已转到其他教会”。请在“不活跃原因”列表中添加您自己的原因。"
 
@@ -37432,9 +37432,13 @@ msgid "Work Phone Number"
 msgstr "工作电话号码"
 
 #. Description of the 'Grade' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:658
+#: churchit/cit_people/doctype/cit_person/cit_person.json:665
 msgid "Worked out each day from Graduation Year and the month the school year starts in People Settings."
 msgstr "每天根据毕业年份和人员设置中的学年开始月份计算。"
+
+#: churchit/cit_people/doctype/cit_person/cit_person.js:550
+msgid "Worked out from the relationships on the Family. To change one, open the Family."
+msgstr "根据家庭中的关系得出。要更改，请打开家庭。"
 
 #. Label of the workflow (Link) field in DocType 'Cit Follow-up Action Run'
 #. Label of the workflow (Link) field in DocType 'Cit Follow-up Card'
@@ -37553,7 +37557,7 @@ msgid "Years"
 msgstr "年数"
 
 #. Label of the marriage_years (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:319
+#: churchit/cit_people/doctype/cit_person/cit_person.json:326
 msgid "Years Married"
 msgstr "结婚年数"
 
@@ -38070,7 +38074,7 @@ msgstr "您的教会已把其记录排除在Churchit的AI功能之外。"
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "Churchit更新时，您的副本会保留它的文字。如需获取更新的文字，请再次复制系统自带的通知。为奉献批次的每位奉献者发送收据，是奉献设置中的一项设置（见<a href=\"/desk/manual%3A-finances\">财务手册</a>）。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "您的资料已保存。"
 
@@ -38641,7 +38645,7 @@ msgstr "{0}个地址放在密送（BCC）中，因此收件人看不到其他人
 msgid "{0} already belongs to {1}."
 msgstr "{0}已属于{1}。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:784
+#: churchit/cit_people/doctype/cit_person/cit_person.py:824
 #, python-brace-format
 msgid "{0} already had a portal login. It is now linked to this person."
 msgstr "{0}已有门户登录帐号。现在它已关联到此人员。"
@@ -38666,7 +38670,7 @@ msgstr "{0}已包括{1}的支出，因此支出总额会把这些支出计算两
 msgid "{0} already serves at {1} at the same time."
 msgstr "{0}在同一时间已在{1}服事。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:348
+#: churchit/cit_people/doctype/cit_person/cit_person.py:388
 #, python-brace-format
 msgid "{0} and {1} are married to each other, so they are two people."
 msgstr "{0}和{1}互为配偶，所以他们是两个人。"
@@ -38676,12 +38680,12 @@ msgstr "{0}和{1}互为配偶，所以他们是两个人。"
 msgid "{0} and {1} belong to different churches, so they cannot be merged."
 msgstr "{0}和{1}属于不同的教会，因此不能合并。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:343
+#: churchit/cit_people/doctype/cit_person/cit_person.py:383
 #, python-brace-format
 msgid "{0} and {1} each have a Portal User. Remove one of them before you merge."
 msgstr "{0}和{1}都有门户用户。请先移除其中一个再合并。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:353
+#: churchit/cit_people/doctype/cit_person/cit_person.py:393
 #, python-brace-format
 msgid "{0} and {1} have different spouses. Correct one of them before you merge."
 msgstr "{0}和{1}的配偶不同。请先更正其中一个再合并。"
@@ -38715,7 +38719,7 @@ msgstr "{0}（{1}）正在等待您的回复。"
 msgid "{0} attendee(s) added from event."
 msgstr "已从聚会添加{0}位参加者。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:585
+#: churchit/cit_people/doctype/cit_person/cit_person.py:625
 #, python-brace-format
 msgid "{0} belongs to a church you cannot see, so only that church can link it to a person."
 msgstr "{0}属于您看不到的教会，因此只有该教会可以把它关联到人员。"
@@ -38730,7 +38734,7 @@ msgstr "{0}属于另一个教会，因此只有该教会可以向其添加文件
 msgid "{0} belongs to another church, so only that church can add notes about them."
 msgstr "{0}属于另一个教会，因此只有该教会可以添加关于此人的备注。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:501
+#: churchit/cit_people/doctype/cit_person/cit_person.py:541
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add people to it."
 msgstr "{0}属于另一个教会，因此只有该教会可以向其中添加人员。"
@@ -38760,7 +38764,7 @@ msgstr "{0}属于另一个教会，因此只有该教会可以为人员签到此
 msgid "{0} belongs to another church, so only that church can give them a caregiver."
 msgstr "{0}属于另一个教会，因此只有该教会可以为其指定关怀同工。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:483
+#: churchit/cit_people/doctype/cit_person/cit_person.py:523
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can link them as a spouse."
 msgstr "{0}属于另一个教会，因此只有该教会可以将其关联为配偶。"
@@ -38775,7 +38779,7 @@ msgstr "{0}属于另一个教会，因此只有该教会可以记录对此人的
 msgid "{0} belongs to another church, so only that church can make its bulletin."
 msgstr "{0}属于另一个教会，所以只有该教会可以制作它的周报。"
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:194
+#: churchit/cit_people/doctype/cit_family/cit_family.py:244
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can make them the primary contact."
 msgstr "{0}属于另一个教会，所以只有那个教会可以把其设为主要联系人。"
@@ -38860,7 +38864,7 @@ msgstr "{0}属于另一个教会，只有该教会可以接受对它的认献。
 msgid "{0} belongs to another church, so only that church can take requests to join it."
 msgstr "{0}属于另一个教会，因此只有该教会可以受理加入它的申请。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:536
+#: churchit/cit_people/doctype/cit_person/cit_person.py:576
 #, python-brace-format
 msgid "{0} belongs to another church, so you cannot record a relationship with them."
 msgstr "{0}属于另一个教会，因此您不能记录与其的关系。"
@@ -38886,7 +38890,7 @@ msgstr "另一个教会的{0}项预订"
 msgid "{0} by {1}"
 msgstr "通过{1}接收{0}"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:773
+#: churchit/cit_people/doctype/cit_person/cit_person.py:813
 #, python-brace-format
 msgid "{0} can now sign in to the portal. An invitation email was sent to {1}."
 msgstr "{0}现在可以登录门户了。邀请邮件已发送至{1}。"
@@ -39161,7 +39165,7 @@ msgstr "{0}已被安排在此聚会的这个岗位上。"
 msgid "{0} is already on {1}. If this is the same person, update that record instead. If they share it, set Shared From on this row to {1}."
 msgstr "{0}已被{1}使用。如果是同一个人，请改为更新那条记录。如果他们共用它，请把这一行的“共享自”设为{1}。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:578
+#: churchit/cit_people/doctype/cit_person/cit_person.py:618
 #, python-brace-format
 msgid "{0} is already the Portal User of another person."
 msgstr "{0}已经是另一个人员的门户用户。"
@@ -39216,12 +39220,12 @@ msgstr "{0}已满。"
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0}已满。请提高其人数上限，或拒绝此申请。"
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:244
+#: churchit/cit_people/doctype/cit_family/cit_family.py:294
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."
 msgstr "{0}在家庭{1}中。请先从那里移除，或打开其人员记录并更改家庭。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:527
+#: churchit/cit_people/doctype/cit_person/cit_person.py:567
 #, python-brace-format
 msgid "{0} is in the same household. Record the relationship in the Family's Members table."
 msgstr "{0}在同一个家庭中。请在家庭的“家庭成员”表中记录这一关系。"
@@ -39230,6 +39234,11 @@ msgstr "{0}在同一个家庭中。请在家庭的“家庭成员”表中记录
 #, python-brace-format
 msgid "{0} is larger than {1} MB."
 msgstr "{0}大于{1} MB。"
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:147
+#, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr "{0} 在人员表单上已关联为配偶，因此其关系保持为 {1}。要更改，请在 {0} 的人员表单上清除配偶。"
 
 #: churchit/contacts.py:420
 #, python-brace-format
@@ -39246,7 +39255,7 @@ msgstr "{0}已标记为敏感。要在周报中介绍他们，请在周报设置
 msgid "{0} is no longer an enabled desk user, so nobody reviews the new requests of {1}."
 msgstr "{0}不再是已启用的工作台用户，因此没有人审核{1}的新请求。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:689
+#: churchit/cit_people/doctype/cit_person/cit_person.py:729
 #, python-brace-format
 msgid "{0} is no longer recorded as the spouse of {1}."
 msgstr "{0}已不再记录为{1}的配偶。"
@@ -39383,7 +39392,7 @@ msgstr "{0}未与全教会共享，不能打印。"
 msgid "{0} is now in the group."
 msgstr "{0}已加入小组。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:662
+#: churchit/cit_people/doctype/cit_person/cit_person.py:702
 #, python-brace-format
 msgid "{0} is now recorded as the spouse of {1}."
 msgstr "{0}现已记录为{1}的配偶。"
@@ -39413,7 +39422,12 @@ msgstr "{0}是自动设置的，因此不能重命名。"
 msgid "{0} is shared by every church. Only someone who works across every church can add, change or delete one."
 msgstr "{0}由所有教会共享。只有负责所有教会的人员才能添加、更改或删除。"
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:160
+#: churchit/cit_people/doctype/cit_family/cit_family.py:141
+#, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr "{0} 是主要联系人，因此其关系保持为空：其他每位成员的关系都是相对于此人而言的。"
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:210
 #, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0}是新的主要联系人。家庭已从{1}改名为{2}，每个成员的关系现在都是相对于{0}的关系。"
@@ -39668,7 +39682,7 @@ msgstr "已删除{0}份不再需要的明细。"
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format
@@ -39689,6 +39703,11 @@ msgstr "{0}使用了{1}，它无法为每个人分别填入。请只使用这些
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0}已添加到您的家庭。"
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:153
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr "{0} 的 {1} 关系已被清除，因为只有在 {2} 的人员表单上关联的配偶才是丈夫或妻子。"
 
 #: churchit/cit_ministries/recurrence.py:150
 #, python-brace-format
@@ -39725,7 +39744,7 @@ msgstr "{0}将不再收到{1}的邮件。"
 msgid "{0} will no longer receive {1} emails from {2}."
 msgstr "{0}将不再收到{2}的{1}邮件。"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:205
+#: churchit/cit_people/doctype/cit_person/cit_person.js:206
 #, python-brace-format
 msgid "{0} works in {1}, not in {2}. Linking it to this person does not change that."
 msgstr "{0}适用于{1}，不适用于{2}。将它关联到此人员不会改变这一点。"

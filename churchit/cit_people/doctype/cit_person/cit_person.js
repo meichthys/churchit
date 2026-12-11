@@ -68,6 +68,7 @@ frappe.ui.form.on("Cit Person", {
 				: "",
 		);
 
+		show_household(frm);
 		show_login_church(frm);
 		frm.saved_user = frm.doc.user;
 		if (!frm.is_new()) {
@@ -520,4 +521,32 @@ function add_remove_personal_data_menu_item(frm) {
 					.then(() => frm.reload_doc()),
 		);
 	});
+}
+
+// What each household member is to this person, worked out on the server from the Family's roster.
+function show_household(frm) {
+	const field = frm.get_field("household_html");
+	const rows = frm.doc.__onload?.household_relationships || [];
+	if (!field || !rows.length) {
+		field?.$wrapper.html("");
+		return;
+	}
+	const escape = frappe.utils.escape_html;
+	const items = rows.map((row) => {
+		const link = `<a href="${frappe.utils.get_form_link("Cit Person", row.person)}">${escape(row.full_name)}</a>`;
+		const relationship = row.relationship
+			? escape(row.relationship)
+			: `<span class="text-muted">${__("Not known from the Family")}</span>`;
+		const contact = row.is_primary_contact
+			? ` <span class="text-muted small">(${__("Primary Contact")})</span>`
+			: "";
+		return `<li>${link}: ${relationship}${contact}</li>`;
+	});
+	const family = `<a href="${frappe.utils.get_form_link("Cit Family", frm.doc.family)}">${escape(frm.doc.__onload.family_name || frm.doc.family)}</a>`;
+	field.$wrapper.html(`
+		<div class="form-group">
+			<label class="control-label">${__("Household")}: ${family}</label>
+			<ul class="list-unstyled">${items.join("")}</ul>
+			<p class="help-box small text-muted">${__("Worked out from the relationships on the Family. To change one, open the Family.")}</p>
+		</div>`);
 }

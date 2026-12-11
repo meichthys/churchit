@@ -41,7 +41,7 @@ class TestFamily(FrappeTestCase):
 		head.marital_status = "Married"
 		head.save(ignore_permissions=True)
 
-		self.assertEqual(self._labels(family.name), {head.name: "Husband", wife.name: "Wife"})
+		self.assertEqual(self._labels(family.name), {head.name: None, wife.name: "Wife"})
 
 	def test_primary_contact_must_be_a_member(self):
 		outsider = self._make_person("Outsider")
@@ -103,7 +103,7 @@ class TestFamily(FrappeTestCase):
 			self._labels(family.name),
 			{
 				dad.name: "Husband",
-				mom.name: "Wife",
+				mom.name: None,
 				gran.name: "Mother-in-law",
 				bob.name: "Son",
 				bill.name: "Son",
@@ -111,6 +111,100 @@ class TestFamily(FrappeTestCase):
 		)
 		self.assertEqual(family.family_name, "Doe - Mom")
 		self.assertIn("Doe - Mom", str(frappe.local.message_log))
+
+	def _set_labels(self, family, labels):
+		for member in family.members:
+			if member.member in labels:
+				member.relationship_to_primary_contact = labels[member.member]
+
+	def test_a_linked_spouse_stays_husband_or_wife_and_the_save_says_why(self):
+		family, dad, mom, _gran, _bob, _bill = self._make_household("Spouse - Dad")
+		family.reload()
+		family.primary_contact = mom.name
+		family.save(ignore_permissions=True)
+
+		family.reload()
+		self._set_labels(family, {dad.name: "Brother"})
+		frappe.local.message_log = []
+		family.save(ignore_permissions=True)
+
+		self.assertEqual(self._labels(family.name)[dad.name], "Husband")
+		self.assertIn("Dad", str(frappe.local.message_log))
+		self.assertIn("clear Spouse on the Person form", str(frappe.local.message_log))
+
+	def test_husband_or_wife_on_someone_not_linked_is_cleared_and_the_save_says_why(self):
+		family, _dad, _mom, _gran, bob, _bill = self._make_household("Not Spouse - Dad")
+		family.reload()
+		self._set_labels(family, {bob.name: "Husband"})
+		frappe.local.message_log = []
+		family.save(ignore_permissions=True)
+
+		self.assertIsNone(self._labels(family.name)[bob.name])
+		self.assertIn("was cleared as Husband", str(frappe.local.message_log))
+
+	def test_the_primary_contact_keeps_no_relationship_to_themselves(self):
+		family, dad, _mom, _gran, _bob, _bill = self._make_household("Self - Dad")
+		family.reload()
+		self._set_labels(family, {dad.name: "Husband"})
+		frappe.local.message_log = []
+		family.save(ignore_permissions=True)
+
+		self.assertIsNone(self._labels(family.name)[dad.name])
+		self.assertIn(
+			"is the Primary Contact, so their relationship stays blank", str(frappe.local.message_log)
+		)
+
+	def test_a_brother_in_law_as_primary_contact_relates_the_couple_and_their_son(self):
+		family, dad, mom, _gran, bob, _bill = self._make_household("In-law - Dad")
+		sam = self._make_person("Sam", gender="Male", family=family.name)
+		family.reload()
+		self._set_labels(family, {sam.name: "Brother-in-law"})
+		family.save(ignore_permissions=True)
+
+		family.reload()
+		family.primary_contact = sam.name
+		family.save(ignore_permissions=True)
+
+		labels = self._labels(family.name)
+		self.assertEqual(
+			(labels[sam.name], labels[dad.name], labels[mom.name], labels[bob.name]),
+			(None, "Brother-in-law", "Sister", "Nephew"),
+		)
+
+		family.reload()
+		family.primary_contact = mom.name
+		family.save(ignore_permissions=True)
+		self.assertEqual(self._labels(family.name)[sam.name], "Brother")
+
+	def test_each_person_sees_the_household_from_their_own_side(self):
+		_family, dad, mom, gran, bob, bill = self._make_household("Sides - Dad")
+
+		def seen_by(person):
+			rows = frappe.get_doc("Cit Person", person.name).household_relationships
+			return {row["person"]: row["relationship"] for row in rows}
+
+		self.assertEqual(
+			seen_by(bob),
+			{dad.name: "Father", mom.name: "Mother", gran.name: "Grandmother", bill.name: "Brother"},
+		)
+		self.assertEqual(
+			seen_by(mom),
+			{dad.name: "Husband", gran.name: "Mother-in-law", bob.name: "Son", bill.name: "Son"},
+		)
+		self.assertEqual(
+			seen_by(dad), {mom.name: "Wife", gran.name: "Mother", bob.name: "Son", bill.name: "Son"}
+		)
+		self.assertEqual(seen_by(gran)[bob.name], "Grandson")
+
+	def test_a_relationship_that_stays_brings_no_message(self):
+		family, _dad, _mom, gran, _bob, _bill = self._make_household("Quiet - Dad")
+		family.reload()
+		self._set_labels(family, {gran.name: "Grandmother"})
+		frappe.local.message_log = []
+		family.save(ignore_permissions=True)
+
+		self.assertEqual(self._labels(family.name)[gran.name], "Grandmother")
+		self.assertNotIn("Relationship Not Changed", str(frappe.local.message_log))
 
 	def test_a_dash_inside_a_name_stays_when_the_family_is_renamed(self):
 		for family_name, renamed in (("Doe - Mary-Jane", "Doe - Mom"), ("Smith-Jones", "Smith-Jones - Mom")):
@@ -175,7 +269,7 @@ class TestFamily(FrappeTestCase):
 
 		self.assertNotEqual(bob.family, family.name)
 		self.assertEqual(frappe.db.get_value("Cit Family", bob.family, "primary_contact"), bob.name)
-		self.assertEqual(self._labels(bob.family), {bob.name: "Husband", jane.name: "Wife"})
+		self.assertEqual(self._labels(bob.family), {bob.name: None, jane.name: "Wife"})
 		self.assertNotIn(bob.name, self._labels(family.name))
 		self.assertNotIn(jane.name, self._labels(family.name))
 		self.assertEqual(frappe.db.get_value("Cit Person", jane.name, "family"), bob.family)

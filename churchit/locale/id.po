@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 10:47+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: id\n"
@@ -529,8 +529,8 @@ msgstr "- <b>Kontak</b>: tabel <b>Email</b>, <b>Nomor Telepon</b>, dan <b>Alamat
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>Buat Data Contoh</b> menambahkan jemaat, keluarga, dana dan data lain buatan ke gereja Anda, serta login demo yang memakai alamat emailnya sebagai kata sandi."
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -2684,8 +2684,8 @@ msgstr "- Login portal pindah ke data yang dipertahankan jika data itu belum mem
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- Kontak utama dan pasangannya diberi label Suami dan Istri dari bidang Pasangan pada data Jemaat. Pasangan seorang anggota yang belum memiliki hubungan mendapatkannya dari anggota itu, misalnya Menantu Perempuan untuk istri seorang putra."
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
@@ -2958,8 +2958,8 @@ msgstr "- Saat Anda menambahkan atau mengubah alamat, Churchit mengirim teks ala
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- Jika Anda mengubah Kontak Utama, keluarga itu diberi nama baru, dan setiap hubungan berubah menjadi hubungan dengan kontak utama yang baru. Hubungan yang tidak dapat ditentukan Churchit dikosongkan, dan sebuah pesan menyebutkan anggota yang perlu diatur sendiri."
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -6867,8 +6867,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Yang tidak pernah 
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">Hapus Semua Data</span><br>Hapus Semua Data juga menghapus data yang Anda tambahkan sendiri. Hapus data contoh sebelum gereja mulai memakai situs ini. Jangan pakai data contoh di situs yang dapat diakses orang dari internet, karena setiap login demo memakai alamat emailnya sebagai kata sandi."
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -7844,7 +7844,7 @@ msgid "A clear photo of one card, taken from above. It stays a private file."
 msgstr "Foto yang jelas dari satu kartu, diambil dari atas. Foto tetap menjadi berkas pribadi."
 
 #. Description of the 'Background Check' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:814
+#: churchit/cit_people/doctype/cit_person/cit_person.json:821
 msgid "A cleared check past its expiry date shows as Expired."
 msgstr "Pemeriksaan yang lolos tetapi sudah lewat tanggal kedaluwarsanya ditampilkan sebagai Kedaluwarsa."
 
@@ -8120,7 +8120,7 @@ msgid "A local model can take several minutes."
 msgstr "Model lokal dapat memerlukan beberapa menit."
 
 #. Description of the 'Previous Last Name' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:478
+#: churchit/cit_people/doctype/cit_person/cit_person.json:485
 msgid "A maiden name or other earlier last name. A search for the person finds it."
 msgstr "Nama gadis atau nama belakang lain sebelumnya. Pencarian orang ini juga menemukannya."
 
@@ -8716,7 +8716,7 @@ msgid "A text goes to each person's primary phone number, and only to people who
 msgstr "SMS dikirim ke nomor telepon utama setiap orang, dan hanya kepada orang yang menyetujui SMS (lihat Izin). Jika <b>SMS</b> tidak dicentang pada nomor utama, mis. pada telepon rumah, orang itu tidak menerima SMS. Untuk mengirim SMS ke nomor pertamanya yang dapat menerima SMS, centang <b>Kirim SMS ke Nomor Lain Jika Nomor Utama Tidak Dapat Menerima SMS</b> di tab Pengaturan pada data Gereja. Untuk mengirim SMS, pengguna harus Manajer Sistem atau memiliki peran yang ada di <b>Peran yang Diizinkan</b> pada Pengaturan SMS."
 
 #. Description of the 'Prefix' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:449
+#: churchit/cit_people/doctype/cit_person/cit_person.json:456
 msgid "A title such as Mr., Mrs., Dr. or Rev."
 msgstr "Gelar, mis. Bpk., Ibu, Dr. atau Pdt."
 
@@ -8835,7 +8835,7 @@ msgstr "Pengaturan AI tidak mengendalikan aplikasi ini. Untuk setiap aplikasi ya
 #. Label of the ai_status (HTML) field in DocType 'Cit Church'
 #. Label of the ai_status (HTML) field in DocType 'Cit Person'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:211
-#: churchit/cit_people/doctype/cit_person/cit_person.json:381
+#: churchit/cit_people/doctype/cit_person/cit_person.json:388
 msgid "AI Status"
 msgstr "Status AI"
 
@@ -8875,7 +8875,7 @@ msgstr "AI hanya membuat draf teks alternatif dan deskripsi untuk halaman yang s
 msgid "AI explains only churchit's script reports."
 msgstr "AI hanya menjelaskan laporan skrip Churchit."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "Fitur AI"
 
@@ -9110,7 +9110,7 @@ msgstr "Butir tindakan"
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:100
 #: churchit/cit_people/doctype/cit_group/cit_group.js:26
 #: churchit/cit_people/doctype/cit_group/cit_group.js:41
-#: churchit/cit_people/doctype/cit_person/cit_person.js:133
+#: churchit/cit_people/doctype/cit_person/cit_person.js:134
 #: churchit/cit_people/page/rolodex/rolodex.js:1117
 #: churchit/cit_people/page/rolodex/rolodex.js:1119
 #: churchit/cit_study/doctype/cit_sermon/cit_sermon.js:232
@@ -9118,7 +9118,7 @@ msgstr "Butir tindakan"
 msgid "Actions"
 msgstr "Tindakan"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:193
+#: churchit/cit_people/doctype/cit_person/cit_person.js:194
 #, python-brace-format
 msgid "Actions > Limit Login to {0} changes that."
 msgstr "Tindakan > Batasi Login ke {0} mengubahnya."
@@ -9255,7 +9255,7 @@ msgstr "Tambahkan Keluarga"
 msgid "Add Person"
 msgstr "Tambahkan Jemaat"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:341
+#: churchit/cit_people/doctype/cit_person/cit_person.js:342
 msgid "Add Person Note"
 msgstr "Tambahkan Catatan Jemaat"
 
@@ -9440,7 +9440,7 @@ msgstr "Tambahkan dulu Jenis Pengeluaran dengan dana yang boleh dipakai gereja A
 msgid "Add an email address"
 msgstr "Tambahkan alamat email"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:750
+#: churchit/cit_people/doctype/cit_person/cit_person.py:790
 msgid "Add an email address on the Details tab before inviting this person to the portal."
 msgstr "Tambahkan alamat email pada tab Detail sebelum mengundang orang ini ke portal."
 
@@ -9663,7 +9663,7 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:214
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:136
 #: churchit/cit_people/doctype/cit_family/cit_family.json:53
-#: churchit/cit_people/doctype/cit_person/cit_person.json:191
+#: churchit/cit_people/doctype/cit_person/cit_person.json:192
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:42
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:158
 #: churchit/cit_people/sidebar/people/people.json:939
@@ -9701,7 +9701,7 @@ msgstr "Menambahkan gereja cabang. Setiap pengguna lalu hanya melihat data gerej
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:39
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:84
-#: churchit/cit_people/doctype/cit_person/cit_person.json:644
+#: churchit/cit_people/doctype/cit_person/cit_person.json:651
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:61
 msgid "Adult"
 msgstr "Dewasa"
@@ -9774,7 +9774,7 @@ msgid "After this date the request leaves the prayer lists. Leave blank to keep 
 msgstr "Setelah tanggal ini permohonan keluar dari daftar doa. Kosongkan untuk tetap mempertahankannya."
 
 #. Label of the age (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:162
+#: churchit/cit_people/doctype/cit_person/cit_person.json:163
 msgid "Age"
 msgstr "Usia"
 
@@ -9893,14 +9893,10 @@ msgstr "Semua permohonan doa"
 msgid "All sermons"
 msgstr "Semua khotbah"
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "Semua rekap"
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
-#: churchit/cit_people/doctype/cit_person/cit_person.json:214
+#: churchit/cit_people/doctype/cit_person/cit_person.json:215
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:122
 #: frontend/src/pages/household/PersonalDetailsPage.vue:100
 msgid "Allergies"
@@ -10057,8 +10053,7 @@ msgstr "Diamendemen Dari"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -10318,7 +10313,7 @@ msgstr "Ulang Tahun Pernikahan Minggu Ini"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:240
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:152
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:141
-#: churchit/cit_people/doctype/cit_person/cit_person.json:302
+#: churchit/cit_people/doctype/cit_person/cit_person.json:309
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:107
 #: churchit/cit_people/page/rolodex/rolodex.js:454
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:28
@@ -10621,7 +10616,7 @@ msgstr "Minta Orang Lain"
 msgid "Ask a System Manager"
 msgstr "Tanyakan kepada Manajer Sistem"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:97
+#: churchit/cit_people/doctype/cit_person/cit_person.py:98
 msgid "Ask a System Manager to set up outgoing email."
 msgstr "Minta Manajer Sistem menyiapkan email keluar."
 
@@ -10690,7 +10685,7 @@ msgstr "Minta orang dari daftar setiap posisi untuk mengisi tempat yang kosong? 
 msgid "Ask someone else"
 msgstr "Minta orang lain"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:212
+#: churchit/cit_people/doctype/cit_person/cit_person.js:213
 #, python-brace-format
 msgid "Ask someone who works across every church to limit it to {0}."
 msgstr "Minta orang yang bekerja untuk semua gereja membatasinya ke {0}."
@@ -11227,13 +11222,13 @@ msgid "Background"
 msgstr "Latar Belakang"
 
 #. Label of the background_check_status (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:817
+#: churchit/cit_people/doctype/cit_person/cit_person.json:824
 msgid "Background Check"
 msgstr "Pemeriksaan Latar Belakang"
 
 #. Label of the background_check_expires_on (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:825
+#: churchit/cit_people/doctype/cit_person/cit_person.json:832
 msgid "Background Check Expires"
 msgstr "Pemeriksaan Latar Belakang Berakhir"
 
@@ -11242,12 +11237,12 @@ msgstr "Pemeriksaan Latar Belakang Berakhir"
 msgid "Background Check Types"
 msgstr "Jenis Pemeriksaan Latar Belakang"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:253
+#: churchit/cit_people/doctype/cit_person/cit_person.js:254
 #, python-brace-format
 msgid "Background Check: {0} ({1})"
 msgstr "Pemeriksaan Latar Belakang: {0} ({1})"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:269
+#: churchit/cit_people/doctype/cit_person/cit_person.js:270
 #, python-brace-format
 msgid "Background Check: {0} ({1}) until {2}"
 msgstr "Pemeriksaan Latar Belakang: {0} ({1}) sampai {2}"
@@ -11475,24 +11470,24 @@ msgstr "Terjemahan Alkitab, seri khotbah, khotbah, dan lembar catatan."
 #: churchit/cit_ministries/page/check_in/check_in.js:1156
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:44
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:136
-#: churchit/cit_people/doctype/cit_person/cit_person.json:595
+#: churchit/cit_people/doctype/cit_person/cit_person.json:602
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:34
 msgid "Birth Date"
 msgstr "Tanggal Lahir"
 
 #. Label of the birth_day (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:619
+#: churchit/cit_people/doctype/cit_person/cit_person.json:626
 msgid "Birth Day"
 msgstr "Tanggal Lahir (Hari)"
 
 #. Label of the birth_month (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:612
+#: churchit/cit_people/doctype/cit_person/cit_person.json:619
 msgid "Birth Month"
 msgstr "Bulan Lahir"
 
 #. Description of the 'Life Events' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:254
+#: churchit/cit_people/doctype/cit_person/cit_person.json:255
 msgid "Birth, baptism, marriage, death, salvation, etc."
 msgstr "Kelahiran, baptisan, pernikahan, kematian, pertobatan, dll."
 
@@ -11512,7 +11507,7 @@ msgstr "Tanggal Lahir"
 #: churchit/cit_people/contact_cards.py:255
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:224
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:142
-#: churchit/cit_people/doctype/cit_person/cit_person.json:605
+#: churchit/cit_people/doctype/cit_person/cit_person.json:612
 #: churchit/cit_people/page/rolodex/rolodex.js:453
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:23
 #: churchit/cit_people/report/people/people.py:45
@@ -11904,7 +11899,7 @@ msgid "CCLI Song # {0}, CCLI License # {1}"
 msgstr "Lagu CCLI # {0}, Lisensi CCLI # {1}"
 
 #. Description of the 'Age' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:159
+#: churchit/cit_people/doctype/cit_person/cit_person.json:160
 msgid "Calculated from the Birth event in Life Events, up to the Death event when there is one."
 msgstr "Dihitung dari peristiwa Kelahiran di Peristiwa Hidup, sampai peristiwa Meninggal Dunia jika ada."
 
@@ -11968,7 +11963,7 @@ msgstr "Apakah Anda bisa melayani?"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12113,7 +12108,7 @@ msgstr "Sudah ada kartu yang kembali, jadi isi kartu tidak dapat diubah. Buat Ve
 
 #. Group in Cit Person's connections
 #. Label of a Sidebar Item
-#: churchit/cit_people/doctype/cit_person/cit_person.json:958
+#: churchit/cit_people/doctype/cit_person/cit_person.json:965
 #: churchit/cit_people/sidebar/people/people.json:130
 #: frontend/src/pages/care/AlmsRequestsPage.vue:3
 #: frontend/src/pages/care/CareRequestsPage.vue:2
@@ -12138,7 +12133,7 @@ msgid "Care Board"
 msgstr "Papan Pendampingan"
 
 #. Label of the care_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:791
+#: churchit/cit_people/doctype/cit_person/cit_person.json:798
 msgid "Care Figures"
 msgstr "Angka Pendampingan"
 
@@ -12511,7 +12506,7 @@ msgstr "Periksa data Anda dan ubah apa pun yang sudah tidak sesuai. Tautan ini h
 #. Title of an Onboarding Step
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_ministries/onboarding_step/check_in_settings/check_in_settings.json:20
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Check-In"
 msgstr "Check-in"
 
@@ -12657,7 +12652,7 @@ msgstr "Pemeriksaan diperlukan"
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:39
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:84
-#: churchit/cit_people/doctype/cit_person/cit_person.json:644
+#: churchit/cit_people/doctype/cit_person/cit_person.json:651
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:28
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:119
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:61
@@ -12788,12 +12783,12 @@ msgid "Choose a person"
 msgstr "Pilih seseorang"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "Pilih gambar di bawah 5 MB."
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "Pilih gambar."
 
@@ -13064,7 +13059,7 @@ msgstr "Jemaat yang Dipilih"
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:56
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:47
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:31
-#: churchit/cit_people/doctype/cit_person/cit_person.json:153
+#: churchit/cit_people/doctype/cit_person/cit_person.json:154
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:46
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:39
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:39
@@ -13127,7 +13122,7 @@ msgstr "Kalender Gereja"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:228
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:79
 #: churchit/cit_people/doctype/cit_membership_type/cit_membership_type.json:79
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1115
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1122
 #: churchit/cit_people/doctype/cit_skill/cit_skill.json:89
 msgid "Church Check-In"
 msgstr "Check-in Gereja"
@@ -13183,7 +13178,7 @@ msgstr "Fitur Gereja berlaku untuk semua gereja. Hanya orang yang bekerja untuk 
 #. Label of the church_fields_tab (Tab Break) field in DocType 'Cit Family'
 #. Label of the church_fields_tab (Tab Break) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:93
-#: churchit/cit_people/doctype/cit_person/cit_person.json:832
+#: churchit/cit_people/doctype/cit_person/cit_person.json:839
 msgid "Church Fields"
 msgstr "Bidang Gereja"
 
@@ -13206,7 +13201,7 @@ msgstr "Bidang Gereja"
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:185
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:329
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:278
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1154
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1161
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:175
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:143
 msgid "Church Finance"
@@ -13363,7 +13358,7 @@ msgstr "Kehidupan Bergereja"
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:87
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:256
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:212
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1081
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1088
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:138
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:67
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:45
@@ -13494,7 +13489,7 @@ msgstr "Pengguna Church Office menulis Email Gereja dan warta jemaat. Hanya Peng
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:175
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:116
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:101
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1169
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1176
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:158
 #: churchit/cit_people/doctype/cit_visitation_log/cit_visitation_log.json:161
 #: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:137
@@ -13542,7 +13537,7 @@ msgstr "Pengguna Penggembalaan Gereja, Pengelola Gereja, dan Manajer Sistem meli
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:152
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:111
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:95
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1106
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1113
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:148
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:134
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.json:154
@@ -13633,7 +13628,7 @@ msgstr "Peran Gereja"
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:106
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:107
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:218
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1097
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1104
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:167
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:77
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:60
@@ -13686,7 +13681,7 @@ msgstr "Tugas Gereja"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:233
 #: churchit/cit_people/doctype/cit_group_file/cit_group_file.json:117
 #: churchit/cit_people/doctype/cit_life_event_type/cit_life_event_type.json:51
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1088
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1095
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:52
 #: churchit/cit_people/doctype/cit_visit_type/cit_visit_type.json:51
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:244
@@ -13730,7 +13725,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "Posisi gereja yang dicetak di bagian pimpinan, dengan urutan ini, beserta orang yang saat ini memegangnya."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "Staf gereja tetap membaca data Anda di sistem gereja, dan staf yang memakai obrolan AI atau aplikasi AI mereka sendiri membaca apa yang diizinkan oleh hak akses mereka."
 
@@ -14017,7 +14012,7 @@ msgstr "Tombol dan saran AI milik Churchit sendiri mengirim data yang disebutnya
 
 #. Description of the 'Keep Out of Churchit's AI Features' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:371
+#: churchit/cit_people/doctype/cit_person/cit_person.json:378
 msgid "Churchit's own AI features (Brief Me, Draft Note, Explain and suggestions on new requests) leave this person out. Members can set this themselves on their Personal Details page. Only the person, a parent of a child, or a System Manager can clear it. Staff still read the person's details in the desk, and staff who use Flow chats or their own AI app read what their rights allow."
 msgstr "Fitur AI milik Churchit sendiri (Ringkas untuk Saya, Buat Draf Catatan, Jelaskan dan saran untuk permohonan baru) tidak menyertakan orang ini. Anggota dapat mengaturnya sendiri di halaman Data Diri. Hanya orang itu sendiri, orang tua dari seorang anak, atau Manajer Sistem yang dapat menghapus centangnya. Staf tetap membaca detail orang itu di Desk, dan staf yang memakai obrolan Flow atau aplikasi AI mereka sendiri membaca apa yang diizinkan oleh hak akses mereka."
 
@@ -14667,7 +14662,7 @@ msgid "Cit People Settings"
 msgstr "Pengaturan Jemaat"
 
 #. Name of a DocType
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1056
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1063
 msgid "Cit Person"
 msgstr "Jemaat"
 
@@ -14954,7 +14949,7 @@ msgstr "Hapus pencarian dan filter"
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Cleared"
 msgstr "Lolos"
 
@@ -15358,7 +15353,7 @@ msgstr "Aplikasi yang terhubung tetap memegang tokennya, dan kunci API tetap bek
 #. Title of the connection-card Web Form
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:59
 #: churchit/cit_people/doctype/cit_follow_up_trigger/cit_follow_up_trigger.json:21
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: churchit/cit_people/history.py:133
 #: churchit/cit_people/web_form/connection_card/connection_card.json:35
 #: churchit/cit_website/pages.py:49
@@ -15392,7 +15387,7 @@ msgstr "Connection Status"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:307
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:116
 #: churchit/cit_people/doctype/cit_group/cit_group.json:220
-#: churchit/cit_people/doctype/cit_person/cit_person.json:438
+#: churchit/cit_people/doctype/cit_person/cit_person.json:445
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:56
 msgid "Connections"
 msgstr "Koneksi"
@@ -15406,7 +15401,7 @@ msgstr "Koneksi"
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:113
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:114
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:292
-#: churchit/cit_people/doctype/cit_person/cit_person.json:174
+#: churchit/cit_people/doctype/cit_person/cit_person.json:175
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:76
 #: churchit/cit_website/pages.py:36 churchit/www/contact.html:59
 msgid "Contact"
@@ -15462,7 +15457,7 @@ msgid "Contact Verifications"
 msgstr "Verifikasi Kontak"
 
 #. Label of the contact_verified_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:518
+#: churchit/cit_people/doctype/cit_person/cit_person.json:525
 msgid "Contact Verified On"
 msgstr "Kontak Diverifikasi Pada"
 
@@ -15529,7 +15524,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "Surat Keterangan Persembahan"
 
@@ -15542,7 +15536,6 @@ msgstr "Rincian Persembahan"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "Persembahan dari"
 
@@ -15979,7 +15972,6 @@ msgstr "Impor Data"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "Tanggal"
 
@@ -16108,13 +16100,13 @@ msgid "Debit"
 msgstr "Debit"
 
 #. Label of the is_deceased (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:670
+#: churchit/cit_people/doctype/cit_person/cit_person.json:677
 #: churchit/cit_people/search.py:108 churchit/cit_people/search.py:112
 msgid "Deceased"
 msgstr "Meninggal Dunia"
 
 #. Label of the deceased_date (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:677
+#: churchit/cit_people/doctype/cit_person/cit_person.json:684
 msgid "Deceased Date"
 msgstr "Tanggal Meninggal"
 
@@ -16430,7 +16422,7 @@ msgstr "Deskripsi:"
 #. Option for the 'How' (Select) field in DocType 'Cit Communication Consent'
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:106
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: frontend/src/navigation.ts:103
 msgid "Desk"
 msgstr "Desk"
@@ -16469,7 +16461,7 @@ msgstr "Detail"
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:114
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:106
 #: churchit/cit_people/doctype/cit_group/cit_group.json:206
-#: churchit/cit_people/doctype/cit_person/cit_person.json:837
+#: churchit/cit_people/doctype/cit_person/cit_person.json:844
 #: churchit/cit_prayers/report/active_prayer_list/active_prayer_list.py:30
 #: churchit/cit_prayers/report/prayer_requests_recently_answered/prayer_requests_recently_answered.py:34
 #: churchit/cit_prayers/report/prayer_requests_recently_created/prayer_requests_recently_created.py:38
@@ -16483,7 +16475,7 @@ msgstr "Detail"
 msgid "Details Saved"
 msgstr "Data Tersimpan"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:330
+#: churchit/cit_people/doctype/cit_person/cit_person.js:331
 #, python-brace-format
 msgid "Details link sent to {0}"
 msgstr "Tautan data diri dikirim ke {0}"
@@ -16531,7 +16523,7 @@ msgid "Directory"
 msgstr "Direktori"
 
 #. Label of the directory_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:906
+#: churchit/cit_people/doctype/cit_person/cit_person.json:913
 msgid "Directory and Portal"
 msgstr "Direktori dan Portal"
 
@@ -16573,7 +16565,7 @@ msgid "Display Label"
 msgstr "Label Tampilan"
 
 #. Label of the display_name (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:488
+#: churchit/cit_people/doctype/cit_person/cit_person.json:495
 msgid "Display Name"
 msgstr "Nama Tampilan"
 
@@ -17097,7 +17089,7 @@ msgstr "Em"
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:10
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:163
 #: churchit/cit_people/doctype/cit_family/cit_family_list.js:15
-#: churchit/cit_people/doctype/cit_person/cit_person.json:861
+#: churchit/cit_people/doctype/cit_person/cit_person.json:868
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:77
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:146
 #: churchit/cit_people/page/rolodex/rolodex.js:947
@@ -17125,7 +17117,7 @@ msgstr "Em"
 msgid "Email"
 msgstr "Email"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:94
+#: churchit/cit_people/doctype/cit_person/cit_person.py:95
 msgid "Email Account"
 msgstr "Akun Email"
 
@@ -17179,8 +17171,8 @@ msgstr "Tautan Email"
 msgid "Email Me Church News and Events"
 msgstr "Kirimi Saya Email tentang Berita dan Kegiatan Gereja"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:305
-#: churchit/cit_people/doctype/cit_person/cit_person.py:744
+#: churchit/cit_people/doctype/cit_person/cit_person.js:306
+#: churchit/cit_people/doctype/cit_person/cit_person.py:784
 msgid "Email Not Configured"
 msgstr "Email Belum Dikonfigurasi"
 
@@ -17284,7 +17276,7 @@ msgstr "Dikirim lewat Email Pada"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:162
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:124
 #: churchit/cit_people/doctype/cit_family/cit_family.json:65
-#: churchit/cit_people/doctype/cit_person/cit_person.json:179
+#: churchit/cit_people/doctype/cit_person/cit_person.json:180
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:40
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:151
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:149
@@ -17314,13 +17306,13 @@ msgstr "Kontak Darurat"
 
 #. Label of the emergency_contact_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_ministries/page/check_in/check_in.js:1187
-#: churchit/cit_people/doctype/cit_person/cit_person.json:578
+#: churchit/cit_people/doctype/cit_person/cit_person.json:585
 msgid "Emergency Contact Name"
 msgstr "Nama Kontak Darurat"
 
 #. Label of the emergency_contact_phone (Data) field in DocType 'Cit Person'
 #: churchit/cit_ministries/page/check_in/check_in.js:1193
-#: churchit/cit_people/doctype/cit_person/cit_person.json:586
+#: churchit/cit_people/doctype/cit_person/cit_person.json:593
 msgid "Emergency Contact Phone"
 msgstr "Telepon Kontak Darurat"
 
@@ -17458,11 +17450,11 @@ msgstr "Total yang Dimasukkan"
 #. Label of the envelope_number (Data) field in DocType 'Cit People Import'
 #. Label of the envelope_number (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:166
-#: churchit/cit_people/doctype/cit_person/cit_person.json:561
+#: churchit/cit_people/doctype/cit_person/cit_person.json:568
 msgid "Envelope Number"
 msgstr "Nomor Amplop"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:562
+#: churchit/cit_people/doctype/cit_person/cit_person.py:602
 #, python-brace-format
 msgid "Envelope number {0} already belongs to {1}."
 msgstr "Nomor amplop {0} sudah dipakai oleh {1}."
@@ -17649,7 +17641,7 @@ msgstr "Laporan Kegiatan"
 
 #. Description of the 'Times Attended (90 Days)' (Int) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:700
+#: churchit/cit_people/doctype/cit_person/cit_person.json:707
 msgid "Events attended as Confirmed, Assumed or Checked-In."
 msgstr "Kegiatan yang dihadiri dengan status Dikonfirmasi, Diasumsikan atau Sudah Check-in."
 
@@ -17834,7 +17826,7 @@ msgstr "Semua orang yang mengobrol dengan agen yang memiliki basis pengetahuan i
 msgid "Everyone who uses an agent can read what its knowledge copied."
 msgstr "Semua orang yang memakai agen bisa membaca apa yang disalin pengetahuannya."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:472
+#: churchit/cit_people/doctype/cit_person/cit_person.js:473
 #, python-brace-format
 msgid "Everything that names {0} moves to this person, and {0} is deleted. This person keeps their own details, except the ones you choose below, and gets the ones they do not have from {0}. You cannot undo a merge."
 msgstr "Semua yang menyebut {0} dipindahkan ke jemaat ini, dan {0} dihapus. Jemaat ini tetap memakai detailnya sendiri, kecuali yang Anda pilih di bawah, dan mendapat detail yang belum dimilikinya dari {0}. Penggabungan tidak dapat dibatalkan."
@@ -17965,7 +17957,7 @@ msgstr "Pengeluaran mengurangi suatu dana dan dapat dikaitkan dengan pelayanan, 
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Expired"
 msgstr "Kedaluwarsa"
 
@@ -18094,7 +18086,7 @@ msgstr "Keluarga"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.js:34
 #: churchit/cit_people/doctype/cit_authorized_pickup/cit_authorized_pickup.json:22
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:40
-#: churchit/cit_people/doctype/cit_person/cit_person.json:200
+#: churchit/cit_people/doctype/cit_person/cit_person.json:201
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:36
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:21
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:48
@@ -18177,7 +18169,7 @@ msgstr "Persentase Biaya"
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:113
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:60
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:100
@@ -18378,7 +18370,7 @@ msgid "First"
 msgstr "Pertama"
 
 #. Label of the first_attended_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:689
+#: churchit/cit_people/doctype/cit_person/cit_person.json:696
 msgid "First Attended"
 msgstr "Pertama Hadir"
 
@@ -18393,7 +18385,7 @@ msgstr "Kegiatan Pertama"
 
 #. Label of the first_gift_on (Date) field in DocType 'Cit Person'
 #: churchit/cit_finances/report/first_time_givers/first_time_givers.py:28
-#: churchit/cit_people/doctype/cit_person/cit_person.json:763
+#: churchit/cit_people/doctype/cit_person/cit_person.json:770
 msgid "First Gift"
 msgstr "Persembahan Pertama"
 
@@ -18419,7 +18411,7 @@ msgstr "Nominal Persembahan Pertama"
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:21
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:8
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:95
-#: churchit/cit_people/doctype/cit_person/cit_person.json:128
+#: churchit/cit_people/doctype/cit_person/cit_person.json:129
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:74
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:72
 #: churchit/cit_people/web_form/connection_card/connection_card.json:46
@@ -18591,7 +18583,7 @@ msgstr "Perlu Tindak Lanjut"
 #. Connection Card'
 #. Group in Cit Person's connections
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:150
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1033
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1040
 msgid "Follow-up"
 msgstr "Tindak Lanjut"
 
@@ -18715,7 +18707,7 @@ msgstr "Untuk: {0}"
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #. Title of the form Web Form
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 #: churchit/cit_setup/web_form/form/form.json:33
 msgid "Form"
 msgstr "Formulir"
@@ -18937,7 +18929,7 @@ msgid "From Fund"
 msgstr "Dari Dana"
 
 #. Description of the 'Last Served' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:711
+#: churchit/cit_people/doctype/cit_person/cit_person.json:718
 msgid "From accepted ministry team assignments."
 msgstr "Dari penugasan tim pelayanan yang diterima."
 
@@ -18947,13 +18939,13 @@ msgid "From the church"
 msgstr "Dari gereja"
 
 #. Description of the 'Life Stage' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:639
+#: churchit/cit_people/doctype/cit_person/cit_person.json:646
 msgid "From the household role in the Family, or else from the age."
 msgstr "Dari peran dalam rumah tangga di Keluarga, atau dari usia jika tidak ada."
 
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:725
+#: churchit/cit_people/doctype/cit_person/cit_person.json:732
 msgid "From the ministry team positions that list this person."
 msgstr "Dari posisi tim pelayanan yang mencantumkan orang ini."
 
@@ -18969,7 +18961,7 @@ msgstr "Penuh"
 #. Label of the full_name (Data) field in DocType 'Cit Connection Card'
 #. Label of the full_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:52
-#: churchit/cit_people/doctype/cit_person/cit_person.json:142
+#: churchit/cit_people/doctype/cit_person/cit_person.json:143
 msgid "Full Name"
 msgstr "Nama Lengkap"
 
@@ -19003,7 +18995,6 @@ msgstr "Nama Lengkap"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "Dana"
 
@@ -19129,7 +19120,7 @@ msgid "GL Journal"
 msgstr "Jurnal GL"
 
 #. Description of the 'Lapsed Giver' (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:780
+#: churchit/cit_people/doctype/cit_person/cit_person.json:787
 msgid "Gave in the last 12 months, but not in the last 90 days."
 msgstr "Memberi persembahan dalam 12 bulan terakhir, tetapi tidak dalam 90 hari terakhir."
 
@@ -19142,7 +19133,7 @@ msgstr "Memberi persembahan dalam 12 bulan terakhir, tetapi tidak dalam 90 hari 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:73
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:129
-#: churchit/cit_people/doctype/cit_person/cit_person.json:402
+#: churchit/cit_people/doctype/cit_person/cit_person.json:409
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:112
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:59
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:35
@@ -19211,7 +19202,7 @@ msgstr "Persembahan {0} sudah diimpor."
 
 #. Description of the 'Giving Figures' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:755
+#: churchit/cit_people/doctype/cit_person/cit_person.json:762
 msgid "Gifts on submitted collections at this person's church, paid online gifts included. Only finance users see this section."
 msgstr "Persembahan pada kolekte yang sudah dikirim di gereja orang ini, termasuk persembahan online yang sudah dibayar. Hanya pengguna keuangan yang melihat bagian ini."
 
@@ -19309,7 +19300,6 @@ msgstr "Diberikan"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "Diberikan Oleh"
 
@@ -19350,16 +19340,17 @@ msgstr "Memberi gereja Anda situs web dengan acara, khotbah, dan halaman persemb
 #: churchit/cit_finances/onboarding_step/giving_settings/giving_settings.json:20
 #: churchit/cit_finances/sidebar/finances/finances.json:146
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:711
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1003
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1010
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "Persembahan"
 
 #. Label of the giving_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:758
+#: churchit/cit_people/doctype/cit_person/cit_person.json:765
 msgid "Giving Figures"
 msgstr "Angka Persembahan"
 
@@ -19377,10 +19368,11 @@ msgstr "Pengaturan Persembahan menjalankan halaman web publik /give, dan mengatu
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "Rekap Persembahan"
 
@@ -19478,7 +19470,7 @@ msgid "Grace Baptist Church"
 msgstr "Gereja Baptis Kasih Karunia"
 
 #. Label of the grade (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:661
+#: churchit/cit_people/doctype/cit_person/cit_person.json:668
 msgid "Grade"
 msgstr "Kelas"
 
@@ -19561,7 +19553,7 @@ msgid "Grades move up on the first day of this month."
 msgstr "Kelas naik pada tanggal 1 bulan yang dipilih."
 
 #. Label of the graduation_year (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:652
+#: churchit/cit_people/doctype/cit_person/cit_person.json:659
 msgid "Graduation Year"
 msgstr "Tahun Lulus"
 
@@ -19618,7 +19610,7 @@ msgid "Group Attendance"
 msgstr "Kehadiran Kelompok"
 
 #. Label of the group_count (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:744
+#: churchit/cit_people/doctype/cit_person/cit_person.json:751
 msgid "Group Count"
 msgstr "Jumlah Kelompok"
 
@@ -19707,7 +19699,7 @@ msgstr "Kelompok {0} milik gereja lain."
 #: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:76
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:79
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/cit_people/doctype/cit_person/cit_person.json:750
+#: churchit/cit_people/doctype/cit_person/cit_person.json:757
 #: churchit/cit_people/onboarding_step/group/group.json:20
 #: churchit/cit_people/page/rolodex/rolodex.js:448
 #: churchit/cit_people/report/church_directory_report/church_directory.html:654
@@ -19807,7 +19799,7 @@ msgid "Heading"
 msgstr "Judul"
 
 #. Label of the health_section (Section Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:872
+#: churchit/cit_people/doctype/cit_person/cit_person.json:879
 msgid "Health and Emergency"
 msgstr "Kesehatan dan Keadaan Darurat"
 
@@ -19876,13 +19868,13 @@ msgid "Hide Non Active People"
 msgstr "Sembunyikan Jemaat yang Tidak Aktif"
 
 #. Label of the hide_from_directory (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:336
+#: churchit/cit_people/doctype/cit_person/cit_person.json:343
 msgid "Hide from Directory and Bulletin"
 msgstr "Sembunyikan dari Direktori dan Warta Jemaat"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "Sembunyikan saya dari direktori anggota"
 
@@ -20041,7 +20033,10 @@ msgstr "Jam"
 
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the household_html (HTML) field in DocType 'Cit Person'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:110
+#: churchit/cit_people/doctype/cit_person/cit_person.js:548
+#: churchit/cit_people/doctype/cit_person/cit_person.json:286
 msgid "Household"
 msgstr "Rumah Tangga"
 
@@ -20102,7 +20097,6 @@ msgstr "Rumah Tangga menggabungkan persembahan semua orang dalam satu Keluarga k
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "Rekap rumah tangga"
 
@@ -20124,7 +20118,7 @@ msgid "How Did You Hear About Us?"
 msgstr "Dari Mana Anda Mengetahui Gereja Kami?"
 
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:536
+#: churchit/cit_people/doctype/cit_person/cit_person.json:543
 msgid "How They Heard"
 msgstr "Mengenal Gereja dari"
 
@@ -20218,17 +20212,17 @@ msgid "How the Check-In Station prints name tags: which printer path to use, the
 msgstr "Cara Pos Check-in mencetak label nama: jalur printer yang dipakai, ukuran label, dan apakah label memuat kode penjemputan dan alergi orang itu."
 
 #. Description of the 'How They Heard' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:533
+#: churchit/cit_people/doctype/cit_person/cit_person.json:540
 msgid "How the person heard of the church, from their first Connection Card."
 msgstr "Bagaimana orang itu mengenal gereja, dari Kartu Perkenalan pertamanya."
 
 #. Description of the 'Membership' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:220
+#: churchit/cit_people/doctype/cit_person/cit_person.json:221
 msgid "How this person is connected to the church. A new Membership life event sets Member."
 msgstr "Bagaimana orang ini terhubung dengan gereja. Peristiwa hidup Keanggotaan yang baru mengubahnya menjadi Anggota."
 
 #. Description of the 'Source' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:523
+#: churchit/cit_people/doctype/cit_person/cit_person.json:530
 msgid "How this person was first added: in the desk, by a Data Import, at the Check-In Station or from a Connection Card. Blank for people added before Churchit recorded it."
 msgstr "Bagaimana orang ini pertama kali ditambahkan: di Desk, melalui Impor Data, di Pos Check-in atau dari Kartu Perkenalan. Kosong untuk orang yang ditambahkan sebelum Churchit mencatatnya."
 
@@ -20303,7 +20297,7 @@ msgstr "Saya baru"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "II"
@@ -20315,7 +20309,7 @@ msgstr "II"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "III"
@@ -20333,7 +20327,7 @@ msgstr "Alamat IP atau nama host printer Zebra (lihat label konfigurasi jaringan
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "IV"
@@ -20456,7 +20450,7 @@ msgstr "Selisih"
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:106
 #: churchit/cit_ministries/doctype/cit_song/cit_song_list.js:43
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Import"
 msgstr "Impor"
 
@@ -20489,14 +20483,14 @@ msgstr "Diimpor"
 #: churchit/cit_finances/doctype/cit_giving_import/cit_giving_import.json:67
 #: churchit/cit_people/doctype/cit_family/cit_family.json:77
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:48
-#: churchit/cit_people/doctype/cit_person/cit_person.json:544
+#: churchit/cit_people/doctype/cit_person/cit_person.json:551
 msgid "Imported From"
 msgstr "Diimpor dari"
 
 #. Label of the legacy_id (Data) field in DocType 'Cit Family'
 #. Label of the legacy_id (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:85
-#: churchit/cit_people/doctype/cit_person/cit_person.json:552
+#: churchit/cit_people/doctype/cit_person/cit_person.json:559
 msgid "Imported ID"
 msgstr "ID Impor"
 
@@ -20635,7 +20629,7 @@ msgstr "Anggota Tidak Aktif"
 #. Label of the inactive_reason (Link) field in DocType 'Cit Planning Center
 #. Import'
 #. Label of the inactive_reason (Link) field in DocType 'Cit Rock RMS Import'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:249
+#: churchit/cit_people/doctype/cit_person/cit_person.json:250
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:144
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:133
 #: churchit/cit_people/report/personal_data_due_for_removal/personal_data_due_for_removal.py:40
@@ -20649,7 +20643,7 @@ msgid "Inactive Reasons"
 msgstr "Alasan Tidak Aktif"
 
 #. Label of the inactive_since (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:497
+#: churchit/cit_people/doctype/cit_person/cit_person.json:504
 #: churchit/cit_people/report/personal_data_due_for_removal/personal_data_due_for_removal.py:36
 msgid "Inactive Since"
 msgstr "Tidak Aktif Sejak"
@@ -20788,7 +20782,7 @@ msgstr "Rekaman Tidak Valid"
 msgid "Invalid mode for completion"
 msgstr "Mode penyelesaian tidak valid"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:776
+#: churchit/cit_people/doctype/cit_person/cit_person.py:816
 msgid "Invitation Sent"
 msgstr "Undangan Terkirim"
 
@@ -20796,18 +20790,18 @@ msgstr "Undangan Terkirim"
 msgid "Invite them to the portal from their Person form, then assign again."
 msgstr "Undang mereka ke portal dari formulir Jemaat mereka, lalu tugaskan lagi."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:145
+#: churchit/cit_people/doctype/cit_person/cit_person.js:146
 msgid "Invite to Portal"
 msgstr "Undang ke Portal"
 
 #. Group in Cit Person's connections
-#: churchit/cit_people/doctype/cit_person/cit_person.json:918
+#: churchit/cit_people/doctype/cit_person/cit_person.json:925
 msgid "Involvement"
 msgstr "Keterlibatan"
 
 #. Label of the involvement_section (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:684
+#: churchit/cit_people/doctype/cit_person/cit_person.json:691
 msgid "Involvement Figures"
 msgstr "Angka Keterlibatan"
 
@@ -20993,7 +20987,7 @@ msgstr "Bergabung"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "Jr."
@@ -21016,7 +21010,7 @@ msgid "June"
 msgstr "Juni"
 
 #. Label of the exclude_from_ai (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:374
+#: churchit/cit_people/doctype/cit_person/cit_person.json:381
 msgid "Keep Out of Churchit's AI Features"
 msgstr "Jauhkan dari Fitur AI Churchit"
 
@@ -21060,7 +21054,7 @@ msgstr "Diselaraskan dengan langkah di bawah setiap kali Anda menyimpan."
 
 #. Description of the 'Involvement Figures' (Section Break) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:681
+#: churchit/cit_people/doctype/cit_person/cit_person.json:688
 msgid "Kept up to date from attendance, groups and ministry teams at this person's church. Filter lists on them."
 msgstr "Selalu diperbarui dari kehadiran, kelompok dan tim pelayanan di gereja orang ini. Filter daftar menurut angka-angka ini."
 
@@ -21153,7 +21147,7 @@ msgid "Language"
 msgstr "Bahasa"
 
 #. Label of the is_lapsed_giver (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:783
+#: churchit/cit_people/doctype/cit_person/cit_person.json:790
 msgid "Lapsed Giver"
 msgstr "Pemberi Persembahan yang Berhenti"
 
@@ -21175,7 +21169,7 @@ msgid "Last 12 Months"
 msgstr "12 Bulan Terakhir"
 
 #. Label of the last_attended_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:695
+#: churchit/cit_people/doctype/cit_person/cit_person.json:702
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:43
 #: churchit/cit_people/report/assimilation_funnel/assimilation_funnel.py:59
 #: churchit/cit_people/report/attendance_count/attendance_count.py:42
@@ -21189,7 +21183,7 @@ msgstr "Peristiwa Terakhir"
 
 #. Label of the last_gift_on (Date) field in DocType 'Cit Person'
 #: churchit/cit_finances/report/ytd_giving_by_person/ytd_giving_by_person.py:32
-#: churchit/cit_people/doctype/cit_person/cit_person.json:774
+#: churchit/cit_people/doctype/cit_person/cit_person.json:781
 msgid "Last Gift"
 msgstr "Persembahan Terakhir"
 
@@ -21215,7 +21209,7 @@ msgstr "Bulan Lalu"
 #: churchit/cit_people/doctype/cit_connection_card_household_member/cit_connection_card_household_member.json:29
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:9
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:107
-#: churchit/cit_people/doctype/cit_person/cit_person.json:135
+#: churchit/cit_people/doctype/cit_person/cit_person.json:136
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:90
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:88
 #: churchit/cit_people/web_form/connection_card/connection_card.json:52
@@ -21234,7 +21228,7 @@ msgid "Last Refreshed On"
 msgstr "Terakhir Diperbarui Pada"
 
 #. Label of the last_served_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:714
+#: churchit/cit_people/doctype/cit_person/cit_person.json:721
 msgid "Last Served"
 msgstr "Terakhir Melayani"
 
@@ -21246,7 +21240,7 @@ msgid "Last Used"
 msgstr "Terakhir Dipakai"
 
 #. Label of the last_visited_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:805
+#: churchit/cit_people/doctype/cit_person/cit_person.json:812
 msgid "Last Visited"
 msgstr "Terakhir Dikunjungi"
 
@@ -21435,13 +21429,13 @@ msgstr "Keluar dari kelompok"
 msgid "Leave it empty on a site with one church."
 msgstr "Biarkan kosong di situs yang hanya punya satu gereja."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "Jangan sertakan saya dalam fitur AI gereja"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "Jangan cantumkan saya di direktori anggota, direktori jemaat yang dicetak, serta daftar ulang tahun dan ulang tahun pernikahan di warta jemaat."
 
@@ -21456,7 +21450,7 @@ msgstr "Keluar dari kelompok ini"
 
 #. Description of the 'Hide from Directory and Bulletin' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:333
+#: churchit/cit_people/doctype/cit_person/cit_person.json:340
 msgid "Leave this person out of the printed Church Directory, and out of the birthdays and anniversaries in the bulletin. Members can set this themselves on their Personal Details page."
 msgstr "Jangan cantumkan orang ini di Direktori Jemaat cetak, dan di daftar ulang tahun dan ulang tahun pernikahan dalam warta jemaat. Anggota dapat mengaturnya sendiri di halaman Data Diri."
 
@@ -21628,7 +21622,7 @@ msgstr "Surat dan Catatan"
 #. Label of the letters (Table) field in DocType 'Cit Missionary'
 #. Label of the letters (Table) field in DocType 'Cit Person'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:161
-#: churchit/cit_people/doctype/cit_person/cit_person.json:414
+#: churchit/cit_people/doctype/cit_person/cit_person.json:421
 msgid "Letters to the Church"
 msgstr "Surat untuk Gereja"
 
@@ -21650,12 +21644,12 @@ msgstr "Jenis Peristiwa Hidup"
 #. Label of the life_events_section (Section Break) field in DocType 'Cit
 #. Person'
 #. Label of the life_events (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:257
+#: churchit/cit_people/doctype/cit_person/cit_person.json:258
 msgid "Life Events"
 msgstr "Peristiwa Hidup"
 
 #. Label of the life_stage (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:643
+#: churchit/cit_people/doctype/cit_person/cit_person.json:650
 msgid "Life Stage"
 msgstr "Tahap Hidup"
 
@@ -21669,8 +21663,8 @@ msgstr "Mode terang"
 msgid "Likely Duplicates"
 msgstr "Kemungkinan Duplikat"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:155
-#: churchit/cit_people/doctype/cit_person/cit_person.js:222
+#: churchit/cit_people/doctype/cit_person/cit_person.js:156
+#: churchit/cit_people/doctype/cit_person/cit_person.js:223
 #, python-brace-format
 msgid "Limit Login to {0}"
 msgstr "Batasi Login ke {0}"
@@ -21829,7 +21823,7 @@ msgstr "Catat Perkunjungan"
 msgid "Login"
 msgstr "Masuk"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:218
+#: churchit/cit_people/doctype/cit_person/cit_person.js:219
 msgid "Login Works in Another Church"
 msgstr "Login Berlaku di Gereja Lain"
 
@@ -21988,7 +21982,7 @@ msgstr "Membuat Pengeluaran draf setiap periode dukungan dari nominal dan frekue
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:113
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:60
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:100
@@ -22118,7 +22112,7 @@ msgstr "Maret"
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:84
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:146
-#: churchit/cit_people/doctype/cit_person/cit_person.json:431
+#: churchit/cit_people/doctype/cit_person/cit_person.json:438
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:125
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:65
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:115
@@ -22127,7 +22121,7 @@ msgid "Marital Status"
 msgstr "Status Pernikahan"
 
 #. Description of the 'Gender' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:399
+#: churchit/cit_people/doctype/cit_person/cit_person.json:406
 msgid "Marital Status and Spouse stay hidden until the gender is Male or Female."
 msgstr ""
 
@@ -22153,7 +22147,7 @@ msgstr "Tandai dijawab"
 #. 'Cit Missionary Agency'
 #. Description of the 'Contact' (Section Break) field in DocType 'Cit Person'
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:60
-#: churchit/cit_people/doctype/cit_person/cit_person.json:171
+#: churchit/cit_people/doctype/cit_person/cit_person.json:172
 msgid "Mark one email and one phone as primary. Those are the ones the church uses. Also tick which address receives mail."
 msgstr "Tandai satu email dan satu telepon sebagai utama. Itulah yang dipakai gereja. Centang juga alamat yang menerima surat pos."
 
@@ -22258,7 +22252,7 @@ msgstr "Baris media {0}: lagu ini tidak memiliki aransemen bernama {1}."
 #. Center Import'
 #: churchit/cit_ministries/page/check_in/check_in.js:528
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:171
-#: churchit/cit_people/doctype/cit_person/cit_person.json:568
+#: churchit/cit_people/doctype/cit_person/cit_person.json:575
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:150
 msgid "Medical Notes"
 msgstr "Catatan Medis"
@@ -22458,7 +22452,7 @@ msgid "Members by Last Visit"
 msgstr "Anggota menurut Kehadiran Terakhir"
 
 #. Description of the 'Allergies' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:211
+#: churchit/cit_people/doctype/cit_person/cit_person.json:212
 msgid "Members can change this on their Personal Details page. Check-In Settings can print it on name tags."
 msgstr "Anggota dapat mengubahnya di halaman Data Diri. Pengaturan Check-in dapat mencetaknya pada label nama."
 
@@ -22531,8 +22525,8 @@ msgstr "Anggota yang membagikan datanya tampil di sini."
 #. Type'
 #. Label of a Sidebar Item
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:153
-#: churchit/cit_people/doctype/cit_person/cit_person.json:226
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1023
+#: churchit/cit_people/doctype/cit_person/cit_person.json:227
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1030
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:131
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:53
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:37
@@ -22548,7 +22542,7 @@ msgid "Membership"
 msgstr "Keanggotaan"
 
 #. Label of the membership_changed_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:504
+#: churchit/cit_people/doctype/cit_person/cit_person.json:511
 msgid "Membership Changed On"
 msgstr "Keanggotaan Berubah Pada"
 
@@ -22603,14 +22597,14 @@ msgid "Memory Item"
 msgstr "Ayat Hafalan"
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:46
-#: churchit/cit_people/doctype/cit_person/cit_person.js:485
+#: churchit/cit_people/doctype/cit_person/cit_person.js:486
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:17
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:114
 msgid "Merge"
 msgstr "Gabungkan"
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:27
-#: churchit/cit_people/doctype/cit_person/cit_person.js:459
+#: churchit/cit_people/doctype/cit_person/cit_person.js:460
 msgid "Merge Into…"
 msgstr "Gabungkan ke…"
 
@@ -22623,7 +22617,7 @@ msgstr "Gabungkan Jemaat"
 msgid "Merge {0} Into Another Family"
 msgstr "Gabungkan {0} ke Keluarga Lain"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:461
+#: churchit/cit_people/doctype/cit_person/cit_person.js:462
 #, python-brace-format
 msgid "Merge {0} Into Another Person"
 msgstr "Gabungkan {0} ke Jemaat Lain"
@@ -22638,7 +22632,7 @@ msgid "Merging..."
 msgstr "Sedang menggabungkan..."
 
 #: churchit/cit_people/doctype/cit_family/cit_family.js:54
-#: churchit/cit_people/doctype/cit_person/cit_person.js:495
+#: churchit/cit_people/doctype/cit_person/cit_person.js:496
 msgid "Merging…"
 msgstr "Sedang menggabungkan…"
 
@@ -22676,7 +22670,6 @@ msgstr "Pesan"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "Metode"
 
@@ -22688,7 +22681,7 @@ msgstr "Metode"
 #. Label of the middle_name (Data) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:63
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:101
-#: churchit/cit_people/doctype/cit_person/cit_person.json:458
+#: churchit/cit_people/doctype/cit_person/cit_person.json:465
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:85
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:83
 msgid "Middle Name"
@@ -22821,7 +22814,7 @@ msgstr "Jadwal Tim Pelayanan"
 #. Label of the ministry_teams (Table MultiSelect) field in DocType 'Cit
 #. Person'
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:326
-#: churchit/cit_people/doctype/cit_person/cit_person.json:728
+#: churchit/cit_people/doctype/cit_person/cit_person.json:735
 msgid "Ministry Teams"
 msgstr "Tim Pelayanan"
 
@@ -23166,7 +23159,7 @@ msgstr "Musik"
 msgid "My Assignments"
 msgstr "Penugasan Saya"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "Data Saya"
@@ -23395,7 +23388,7 @@ msgstr "Email Gereja Baru"
 msgid "New Connection Cards"
 msgstr "Kartu Perkenalan Baru"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:137
+#: churchit/cit_people/doctype/cit_person/cit_person.js:138
 msgid "New Family From Person"
 msgstr "Keluarga Baru dari Jemaat"
 
@@ -23474,8 +23467,8 @@ msgstr "Alamat baru: {0}"
 msgid "New email: {0}"
 msgstr "Email baru: {0}"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:647
-#: churchit/cit_people/doctype/cit_person/cit_person.py:726
+#: churchit/cit_people/doctype/cit_person/cit_person.py:687
+#: churchit/cit_people/doctype/cit_person/cit_person.py:766
 #, python-brace-format
 msgid "New family created: {0}"
 msgstr "Keluarga baru dibuat: {0}"
@@ -23511,12 +23504,12 @@ msgid "Next"
 msgstr "Lanjut"
 
 #. Label of the next_anniversary (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:635
+#: churchit/cit_people/doctype/cit_person/cit_person.json:642
 msgid "Next Anniversary"
 msgstr "Ulang Tahun Pernikahan Berikutnya"
 
 #. Label of the next_birthday (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:627
+#: churchit/cit_people/doctype/cit_person/cit_person.json:634
 msgid "Next Birthday"
 msgstr "Ulang Tahun Berikutnya"
 
@@ -23574,7 +23567,7 @@ msgstr "Koin 5 sen"
 #. Label of the nickname (Data) field in DocType 'Cit Planning Center Import'
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:58
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:112
-#: churchit/cit_people/doctype/cit_person/cit_person.json:474
+#: churchit/cit_people/doctype/cit_person/cit_person.json:481
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:80
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:33
 msgid "Nickname"
@@ -23614,7 +23607,7 @@ msgstr "Tidak ada panduan Churchit"
 msgid "No Email"
 msgstr "Tanpa Email"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:751
+#: churchit/cit_people/doctype/cit_person/cit_person.py:791
 msgid "No Email Address"
 msgstr "Tidak Ada Alamat Email"
 
@@ -23665,7 +23658,7 @@ msgstr "Tidak Dapat Dihubungi"
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:230
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:246
 #: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:44
-#: churchit/cit_people/doctype/cit_person/cit_person.json:312
+#: churchit/cit_people/doctype/cit_person/cit_person.json:319
 msgid "No Year"
 msgstr "Tanpa Tahun"
 
@@ -23727,7 +23720,6 @@ msgstr "Tidak ditemukan pembayaran yang selesai untuk persembahan ini."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "Tidak ada persembahan yang tercatat untuk periode ini."
 
@@ -24022,17 +24014,17 @@ msgstr "Belum ada"
 #. Option for the 'Status' (Select) field in DocType 'Cit Background Check'
 #. Option for the 'Background Check' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Not Cleared"
 msgstr "Tidak Lolos"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:579
+#: churchit/cit_people/doctype/cit_person/cit_person.py:619
 msgid "Not Linked"
 msgstr "Belum Ditautkan"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:344
-#: churchit/cit_people/doctype/cit_person/cit_person.py:349
-#: churchit/cit_people/doctype/cit_person/cit_person.py:354
+#: churchit/cit_people/doctype/cit_person/cit_person.py:384
+#: churchit/cit_people/doctype/cit_person/cit_person.py:389
+#: churchit/cit_people/doctype/cit_person/cit_person.py:394
 #: churchit/cit_people/merge.py:162
 msgid "Not Merged"
 msgstr "Tidak Digabungkan"
@@ -24122,6 +24114,10 @@ msgstr "Belum masuk"
 msgid "Not installed"
 msgstr "Tidak Terpasang"
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:539
+msgid "Not known from the Family"
+msgstr "Tidak diketahui dari Keluarga"
+
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:612
 msgid "Not lately"
 msgstr "Belum dipakai akhir-akhir ini"
@@ -24166,7 +24162,7 @@ msgid "Not started"
 msgstr "Belum dimulai"
 
 #. Description of the 'Open Care Requests' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:795
+#: churchit/cit_people/doctype/cit_person/cit_person.json:802
 msgid "Not yet Resolved or Closed."
 msgstr "Belum Terselesaikan atau Ditutup."
 
@@ -24775,12 +24771,12 @@ msgstr "Hanya pengguna Pengelola Gereja dan Manajer Sistem yang dapat mencatat p
 
 #. Description of the 'Medical Notes' (Small Text) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:565
+#: churchit/cit_people/doctype/cit_person/cit_person.json:572
 msgid "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members cannot see them on their Personal Details page."
 msgstr "Hanya pengguna Pengelola Gereja, Penyunting Data Jemaat dan Check-in Gereja yang dapat melihat catatan ini. Anggota tidak dapat melihatnya di halaman Data Diri."
 
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:428
+#: churchit/cit_people/doctype/cit_person/cit_person.json:435
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Another status removes the spouse from both people. The Wedding life event stays."
 msgstr ""
 
@@ -24997,7 +24993,7 @@ msgstr "Hanya gereja yang boleh Anda lihat."
 
 #. Description of the 'Show Birthday in the Member Directory' (Check) field in
 #. DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:364
+#: churchit/cit_people/doctype/cit_person/cit_person.json:371
 msgid "Only the day and month are shown."
 msgstr "Hanya tanggal dan bulan yang ditampilkan."
 
@@ -25014,7 +25010,7 @@ msgstr "Hanya anggota kelompok dan staf gereja yang dapat membukanya."
 msgid "Only the person who writes a note in this category can read it."
 msgstr "Hanya orang yang menulis catatan dalam kategori ini yang dapat membacanya."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:445
+#: churchit/cit_people/doctype/cit_person/cit_person.py:485
 #, python-brace-format
 msgid "Only the person, a parent of a child, or a System Manager can clear {0}."
 msgstr "Hanya orang itu sendiri, orang tua dari seorang anak, atau Manajer Sistem yang dapat menghapus centang {0}."
@@ -25107,7 +25103,7 @@ msgstr "Buka Kartu"
 #. Name of a report
 #. Label of a shortcut in the People Workspace
 #. Label of a shortcut in the Summary Workspace
-#: churchit/cit_people/doctype/cit_person/cit_person.json:798
+#: churchit/cit_people/doctype/cit_person/cit_person.json:805
 #: churchit/cit_people/report/open_care_requests/open_care_requests.json:21
 #: churchit/cit_people/workspace/people/people.json:80
 #: churchit/cit_summary/workspace/summary/summary.json:107
@@ -25207,7 +25203,7 @@ msgstr "Buka seorang jemaat dan klik <b>Cetak</b> untuk <b>Baptism Certificate</
 
 #. Description of the 'Care Figures' (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:788
+#: churchit/cit_people/doctype/cit_person/cit_person.json:795
 msgid "Open care requests, last visit and latest background check at this person's church. Pastoral care users only."
 msgstr "Permohonan pendampingan yang terbuka, kunjungan terakhir dan pemeriksaan latar belakang terbaru di gereja orang ini. Hanya untuk pengguna penggembalaan."
 
@@ -25405,7 +25401,7 @@ msgstr "Other Email"
 
 #. Label of the other_names_section (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:446
+#: churchit/cit_people/doctype/cit_person/cit_person.json:453
 msgid "Other Names"
 msgstr "Nama Lain"
 
@@ -25485,7 +25481,7 @@ msgstr "Keluar"
 msgid "Outcome"
 msgstr "Hasil"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:93
+#: churchit/cit_people/doctype/cit_person/cit_person.py:94
 #, python-brace-format
 msgid "Outgoing email is not configured. Set up a default {0} first."
 msgstr "Email keluar belum dikonfigurasi. Siapkan dulu {0} bawaan."
@@ -25808,7 +25804,7 @@ msgstr "Aplikasi Payments Diperlukan"
 #: churchit/cit_ministries/report/ministry_team_schedule/ministry_team_schedule.py:40
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:74
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:99
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 msgid "Pending"
 msgstr "Tertunda"
 
@@ -25964,7 +25960,7 @@ msgid "People in Groups"
 msgstr "Jemaat dalam Kelompok"
 
 #. Description of the 'Relationships' (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:282
+#: churchit/cit_people/doctype/cit_person/cit_person.json:289
 msgid "People in other households, such as grandparents. The other person sees it in their Connections."
 msgstr "Orang di rumah tangga lain, mis. kakek atau nenek. Orang itu melihatnya di Koneksi miliknya."
 
@@ -26259,7 +26255,7 @@ msgstr "Catatan Jemaat menyimpan apa yang diketahui staf tentang seseorang: pang
 msgid "Person Positions Ending This Month"
 msgstr "Posisi Jemaat yang Berakhir Bulan Ini"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:467
+#: churchit/cit_people/doctype/cit_person/cit_person.js:468
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:103
 msgid "Person to Keep"
 msgstr "Jemaat yang Dipertahankan"
@@ -26328,7 +26324,7 @@ msgstr "Jemaat, Keluarga, Kelompok, Misionaris, Permohonan Doa, Kegiatan, Kuesio
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:77
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:11
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:267
-#: churchit/cit_people/doctype/cit_person/cit_person.json:849
+#: churchit/cit_people/doctype/cit_person/cit_person.json:856
 #: churchit/cit_people/print_format/member_profile_card/member_profile_card.json:18
 #: churchit/cit_people/report/church_directory_report/church_directory.html:557
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:81
@@ -26358,7 +26354,7 @@ msgstr "Nomor Telepon"
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:213
 #: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:74
 #: churchit/cit_people/doctype/cit_family/cit_family.json:59
-#: churchit/cit_people/doctype/cit_person/cit_person.json:185
+#: churchit/cit_people/doctype/cit_person/cit_person.json:186
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:41
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:144
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:164
@@ -26390,7 +26386,7 @@ msgstr "Telepon"
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.json:78
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:118
 #: churchit/cit_people/doctype/cit_family/cit_family.json:129
-#: churchit/cit_people/doctype/cit_person/cit_person.json:208
+#: churchit/cit_people/doctype/cit_person/cit_person.json:209
 msgid "Photo"
 msgstr "Foto"
 
@@ -26646,7 +26642,7 @@ msgid "Podcast"
 msgstr "Podcast"
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Portal"
 msgstr "Portal"
 
@@ -26656,12 +26652,12 @@ msgid "Portal Settings"
 msgstr "Pengaturan Portal"
 
 #. Label of the user (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:422
+#: churchit/cit_people/doctype/cit_person/cit_person.json:429
 msgid "Portal User"
 msgstr "Pengguna Portal"
 
 #. Description of the 'Portal User' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:419
+#: churchit/cit_people/doctype/cit_person/cit_person.json:426
 msgid "Portal or staff login. Actions > Invite to Portal makes a portal login."
 msgstr "Login portal atau staf. Tindakan > Undang ke Portal membuat login portal."
 
@@ -26713,7 +26709,7 @@ msgid "Position assigned to {0}"
 msgstr "Posisi ditugaskan kepada {0}"
 
 #. Label of the positions (Table) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:268
+#: churchit/cit_people/doctype/cit_person/cit_person.json:269
 #: churchit/cit_people/page/rolodex/rolodex.js:446
 #: churchit/cit_people/report/church_directory_report/church_directory.html:563
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:123
@@ -26992,7 +26988,7 @@ msgstr "Kontak yang Diutamakan"
 #. Label of the prefix (Link) field in DocType 'Cit People Import'
 #. Label of the prefix (Link) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:89
-#: churchit/cit_people/doctype/cit_person/cit_person.json:452
+#: churchit/cit_people/doctype/cit_person/cit_person.json:459
 msgid "Prefix"
 msgstr "Awalan"
 
@@ -27050,7 +27046,7 @@ msgstr "Sebelumnya"
 #. Label of the previous_last_name (Data) field in DocType 'Cit People Import'
 #. Label of the previous_last_name (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:123
-#: churchit/cit_people/doctype/cit_person/cit_person.json:481
+#: churchit/cit_people/doctype/cit_person/cit_person.json:488
 msgid "Previous Last Name"
 msgstr "Nama Belakang Sebelumnya"
 
@@ -27088,6 +27084,7 @@ msgstr "Utama"
 #. Label of the is_primary_contact (Check) field in DocType 'Cit People Import'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:121
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:77
+#: churchit/cit_people/doctype/cit_person/cit_person.js:541
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:55
 msgid "Primary Contact"
 msgstr "Kontak Utama"
@@ -27104,7 +27101,8 @@ msgstr "Kontak utama"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "Cetak"
 
@@ -27925,7 +27923,7 @@ msgid "Recording"
 msgstr "Rekaman"
 
 #. Label of the records_tab (Tab Break) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:893
+#: churchit/cit_people/doctype/cit_person/cit_person.json:900
 msgid "Records"
 msgstr "Data"
 
@@ -28103,6 +28101,10 @@ msgstr "Jenis Hubungan"
 msgid "Relationship"
 msgstr "Hubungan"
 
+#: churchit/cit_people/doctype/cit_family/cit_family.py:156
+msgid "Relationship Not Changed"
+msgstr "Hubungan Tidak Diubah"
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 #: churchit/cit_people/doctype/cit_family_members/cit_family_members.json:29
@@ -28111,12 +28113,12 @@ msgstr "Hubungan dengan Kontak Utama"
 
 #. Label of the relationships (Table) field in DocType 'Cit Person'
 #. Group in Cit Person's connections
-#: churchit/cit_people/doctype/cit_person/cit_person.json:285
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1048
+#: churchit/cit_people/doctype/cit_person/cit_person.json:292
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1055
 msgid "Relationships"
 msgstr "Hubungan"
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:169
+#: churchit/cit_people/doctype/cit_family/cit_family.py:219
 msgid "Relationships Changed"
 msgstr "Hubungan Berubah"
 
@@ -28185,7 +28187,7 @@ msgstr "Tanggal Penghapusan"
 msgid "Remove"
 msgstr "Hapus"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:507
+#: churchit/cit_people/doctype/cit_person/cit_person.js:508
 msgid "Remove Personal Data"
 msgstr "Hapus Data Pribadi"
 
@@ -28214,7 +28216,7 @@ msgstr "Hapus filter {0}"
 msgid "Remove the personal data of people who have been Inactive for this many years, as Remove Personal Data does. Their giving and attendance still count. 0 never removes anything. People who have died are kept."
 msgstr "Hapus data pribadi jemaat yang sudah Tidak Aktif selama sekian tahun, seperti yang dilakukan Hapus Data Pribadi. Persembahan dan kehadiran mereka tetap dihitung. 0 berarti tidak pernah menghapus apa pun. Orang yang sudah meninggal dunia tetap disimpan."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:511
+#: churchit/cit_people/doctype/cit_person/cit_person.js:512
 #, python-brace-format
 msgid "Remove the personal data of {0}? The record stays, so their giving and attendance still count. Their first name, contact details, notes, photo, birth date, family, spouse and portal login go, and the last name stays. You cannot undo this."
 msgstr "Hapus data pribadi {0}? Datanya tetap ada, sehingga persembahan dan kehadirannya tetap dihitung. Nama depan, detail kontak, catatan, foto, tanggal lahir, keluarga, pasangan dan login portalnya dihapus, sedangkan nama belakangnya tetap. Tindakan ini tidak dapat dibatalkan."
@@ -28430,7 +28432,7 @@ msgstr "Permohonan terkirim"
 #: churchit/cit_people/doctype/cit_care_request/cit_care_request.json:97
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.json:72
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:99
-#: churchit/cit_people/doctype/cit_person/cit_person.json:818
+#: churchit/cit_people/doctype/cit_person/cit_person.json:825
 #: churchit/www/find-a-group.html:144
 msgid "Requested"
 msgstr "Diajukan"
@@ -28578,7 +28580,7 @@ msgstr "Dilarang menjemput {0}"
 msgid "Restrictions"
 msgstr ""
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:164
+#: churchit/cit_people/doctype/cit_person/cit_person.js:165
 msgid "Resubscribe to Church Emails"
 msgstr "Berlangganan Lagi ke Email Gereja"
 
@@ -28699,7 +28701,7 @@ msgstr "Peran yang Membaca Catatan"
 
 #. Label of the section_break_osjz (Section Break) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:291
+#: churchit/cit_people/doctype/cit_person/cit_person.json:298
 msgid "Roles and Gifts"
 msgstr "Peran dan Karunia"
 
@@ -28847,7 +28849,7 @@ msgstr "Baris {0}: tanggal lahir tidak boleh di masa depan."
 msgid "Row {0}: a non-cash gift needs a description of what was given, and an amount of 0."
 msgstr "Baris {0}: persembahan non-tunai memerlukan deskripsi barang yang diberikan, dan nominal 0."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:519
+#: churchit/cit_people/doctype/cit_person/cit_person.py:559
 #, python-brace-format
 msgid "Row {0}: a person cannot have a relationship with themselves."
 msgstr "Baris {0}: seseorang tidak dapat memiliki hubungan dengan dirinya sendiri."
@@ -28918,7 +28920,7 @@ msgstr "Baris {0}: biaya tetap tidak boleh kurang dari 0."
 msgid "Row {0}: the quantity cannot be below 0."
 msgstr "Baris {0}: jumlahnya tidak boleh di bawah 0."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:549
+#: churchit/cit_people/doctype/cit_person/cit_person.py:589
 #, python-brace-format
 msgid "Row {0}: this relationship is already in the table."
 msgstr "Baris {0}: hubungan ini sudah ada di tabel."
@@ -28933,7 +28935,7 @@ msgstr "Baris {0}: lagu ini sudah memiliki aransemen bernama {1}."
 msgid "Row {0}: upload the card photo as a private file."
 msgstr "Baris {0}: unggah foto kartu sebagai berkas pribadi."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:215
+#: churchit/cit_people/doctype/cit_family/cit_family.py:265
 #, python-brace-format
 msgid "Row {0}: {1} belongs to another church, so only that church can add them to a family."
 msgstr "Baris {0}: {1} milik gereja lain, jadi hanya gereja itu yang dapat menambahkannya ke sebuah keluarga."
@@ -29029,11 +29031,11 @@ msgid "Sample Data"
 msgstr "Data Contoh"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "Data contoh berhasil dibuat."
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "Data contoh sudah dihapus."
 
@@ -29063,7 +29065,7 @@ msgstr "Sabtu"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -29452,7 +29454,7 @@ msgstr "Kirim Pada"
 msgid "Send Church Email"
 msgstr "Kirim Email Gereja"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:320
+#: churchit/cit_people/doctype/cit_person/cit_person.js:321
 msgid "Send Details Link"
 msgstr "Kirim Tautan Data Diri"
 
@@ -29786,13 +29788,13 @@ msgid "Set for a household pledge. The gifts of everyone in the household then c
 msgstr "Isi untuk janji iman rumah tangga. Persembahan semua orang dalam rumah tangga itu lalu ikut dihitung."
 
 #. Description of the 'Birth Date' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:592
+#: churchit/cit_people/doctype/cit_person/cit_person.json:599
 msgid "Set from the Birth row in Life Events when its year is known."
 msgstr "Diisi dari baris Kelahiran di Peristiwa Hidup jika tahunnya diketahui."
 
 #. Description of the 'Anniversary' (Date) field in DocType 'Cit Person'
 #. Description of the 'No Year' (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:299
+#: churchit/cit_people/doctype/cit_person/cit_person.json:306
 msgid "Set from the Wedding row in Life Events."
 msgstr ""
 
@@ -29819,7 +29821,7 @@ msgstr "Isi Tanggal Mulai terlebih dahulu, agar susunannya dipindahkan ke tangga
 msgid "Set the key of {0} before you choose another key."
 msgstr "Atur kunci {0} sebelum Anda memilih kunci lain."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:168
+#: churchit/cit_people/doctype/cit_family/cit_family.py:218
 #, python-brace-format
 msgid "Set the relationship by hand for: {0}."
 msgstr "Atur hubungan secara manual untuk: {0}."
@@ -30135,7 +30137,7 @@ msgid "Show"
 msgstr "Tampilkan"
 
 #. Label of the share_address (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:359
+#: churchit/cit_people/doctype/cit_person/cit_person.json:366
 msgid "Show Address in the Member Directory"
 msgstr "Tampilkan Alamat di Direktori Anggota"
 
@@ -30149,12 +30151,12 @@ msgid "Show Announcements on the Website"
 msgstr "Tampilkan Pengumuman di Situs Web"
 
 #. Label of the share_birthday (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:367
+#: churchit/cit_people/doctype/cit_person/cit_person.json:374
 msgid "Show Birthday in the Member Directory"
 msgstr "Tampilkan Ulang Tahun di Direktori Anggota"
 
 #. Label of the share_email (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:345
+#: churchit/cit_people/doctype/cit_person/cit_person.json:352
 msgid "Show Email in the Member Directory"
 msgstr "Tampilkan Email di Direktori Anggota"
 
@@ -30163,7 +30165,7 @@ msgid "Show Label"
 msgstr "Tampilkan Label"
 
 #. Label of the share_phone (Check) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:352
+#: churchit/cit_people/doctype/cit_person/cit_person.json:359
 msgid "Show Phone in the Member Directory"
 msgstr "Tampilkan Telepon di Direktori Anggota"
 
@@ -30173,13 +30175,13 @@ msgstr "Tampilkan Situs Web Publik"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "Tampilkan alamat"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "Tampilkan ulang tahun (tanggal dan bulan)"
 
@@ -30189,7 +30191,7 @@ msgstr "Tampilkan yang sebelumnya"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "Tampilkan email"
 
@@ -30227,7 +30229,7 @@ msgstr "Tampilkan kartu check-in kami"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "Tampilkan telepon"
 
@@ -30389,7 +30391,7 @@ msgstr "Pendaftaran tidak diaktifkan untuk kegiatan ini."
 
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_ministries/report/event_registrations/event_registrations.py:37
-#: churchit/cit_people/doctype/cit_person/cit_person.json:527
+#: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Sign-Up"
 msgstr "Pendaftaran"
 
@@ -30521,7 +30523,7 @@ msgid "Skills"
 msgstr "Keahlian"
 
 #. Label of the skills (Table MultiSelect) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:274
+#: churchit/cit_people/doctype/cit_person/cit_person.json:275
 msgid "Skills, Interests and Gifts"
 msgstr "Keahlian, Minat dan Karunia"
 
@@ -30752,7 +30754,7 @@ msgstr "Lagu menyimpan lirik sebagai slide untuk ditayangkan selama ibadah."
 #: churchit/cit_finances/report/fund_transactions/fund_transactions.py:33
 #: churchit/cit_finances/report/fund_transactions_by_date/fund_transactions_by_date.py:33
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:135
-#: churchit/cit_people/doctype/cit_person/cit_person.json:526
+#: churchit/cit_people/doctype/cit_person/cit_person.json:533
 msgid "Source"
 msgstr "Sumber"
 
@@ -30796,7 +30798,7 @@ msgstr "Karunia Rohani"
 #. Label of the spouse (Link) field in DocType 'Cit Life Event'
 #. Label of the spouse (Link) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:71
-#: churchit/cit_people/doctype/cit_person/cit_person.json:327
+#: churchit/cit_people/doctype/cit_person/cit_person.json:334
 #: churchit/cit_people/report/person_anniversaries_this_month/person_anniversaries_this_month.py:33
 #: churchit/cit_people/report/person_anniversaries_this_week/person_anniversaries_this_week.py:36
 msgid "Spouse"
@@ -30808,7 +30810,7 @@ msgstr "Pasangan"
 #. Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:118
-#: churchit/cit_people/doctype/cit_person/cit_person.json:464
+#: churchit/cit_people/doctype/cit_person/cit_person.json:471
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:96
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:94
 msgid "Sr."
@@ -31019,7 +31021,7 @@ msgstr "Rekap belum bisa dikirim lewat email sampai Manajer Sistem mengatur emai
 #: churchit/cit_people/doctype/cit_member_status/cit_member_status.json:19
 #: churchit/cit_people/doctype/cit_member_transfer/cit_member_transfer.json:98
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:160
-#: churchit/cit_people/doctype/cit_person/cit_person.json:239
+#: churchit/cit_people/doctype/cit_person/cit_person.json:240
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:137
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:38
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.json:83
@@ -31043,7 +31045,7 @@ msgid "Status"
 msgstr "Status"
 
 #. Label of the status_changed_on (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:511
+#: churchit/cit_people/doctype/cit_person/cit_person.json:518
 msgid "Status Changed On"
 msgstr "Status Berubah Pada"
 
@@ -31212,7 +31214,7 @@ msgstr "Mis. John 3:16-18."
 #. Label of the suffix (Select) field in DocType 'Cit Person'
 #. Label of the suffix (Select) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:117
-#: churchit/cit_people/doctype/cit_person/cit_person.json:463
+#: churchit/cit_people/doctype/cit_person/cit_person.json:470
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:93
 msgid "Suffix"
 msgstr "Akhiran"
@@ -31452,7 +31454,7 @@ msgstr "Ganti mode terang atau gelap"
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:74
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:250
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:203
-#: churchit/cit_people/doctype/cit_person/cit_person.json:1068
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1075
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:126
 #: churchit/cit_people/doctype/cit_person_relation_type/cit_person_relation_type.json:55
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:33
@@ -31567,7 +31569,6 @@ msgstr "NPWP"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "NPWP: {0}"
@@ -31589,7 +31590,7 @@ msgid "Team Blocks"
 msgstr "Tanggal Berhalangan Tim"
 
 #. Label of the team_calendar_key (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:388
+#: churchit/cit_people/doctype/cit_person/cit_person.json:395
 msgid "Team Calendar Key"
 msgstr "Kunci Kalender Tim"
 
@@ -31621,7 +31622,7 @@ msgstr "Catatan Tim"
 #. Label of the team_positions (Table MultiSelect) field in DocType 'Cit
 #. Person'
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:340
-#: churchit/cit_people/doctype/cit_person/cit_person.json:736
+#: churchit/cit_people/doctype/cit_person/cit_person.json:743
 msgid "Team Positions"
 msgstr "Posisi Tim"
 
@@ -32518,7 +32519,7 @@ msgid "The batch of a giving import that made this Collection."
 msgstr "Batch dari Impor Persembahan yang membuat Kolekte ini."
 
 #. Description of the 'Birthday' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:600
+#: churchit/cit_people/doctype/cit_person/cit_person.json:607
 msgid "The birth date a member gives on the Personal Details page. Saving it records or changes the Birth life event."
 msgstr "Tanggal lahir yang diberikan anggota di halaman Data Diri. Menyimpannya akan mencatat atau mengubah peristiwa hidup Kelahiran."
 
@@ -32687,7 +32688,7 @@ msgstr "Gereja yang membagikan data ini. Data kembali ke gereja ini jika berbagi
 msgid "The church uses AI now."
 msgstr "Gereja saat ini memakai AI."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "Sistem gereja dapat memakai AI untuk membantu staf: ringkasan, draf catatan, penjelasan laporan dan saran untuk permohonan baru."
 
@@ -32740,7 +32741,7 @@ msgstr "Tanggal {0} lebih dari satu tahun sebelum hari ini."
 
 #. Description of the 'Contact Verified On' (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:515
+#: churchit/cit_people/doctype/cit_person/cit_person.json:522
 msgid "The day a returned contact verification card was recorded."
 msgstr "Tanggal kartu verifikasi kontak yang dikembalikan dicatat."
 
@@ -32750,7 +32751,7 @@ msgid "The day before a task is due, each person assigned to it gets an email an
 msgstr "Sehari sebelum batas waktu suatu tugas, setiap orang yang ditugaskan mendapat email dan pemberitahuan di Desk, kecuali tugas itu sudah Selesai. Tugas yang tidak ditugaskan kepada siapa pun tidak mengirim pengingat. Untuk mengubah pesan atau jumlah harinya, Manajer Sistem membuka pemberitahuan <a href=\"/desk/manual%3A-communications\">Task Due</a>."
 
 #. Description of the 'Inactive Since' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:494
+#: churchit/cit_people/doctype/cit_person/cit_person.json:501
 msgid "The day the Status changed to Inactive."
 msgstr "Tanggal Status berubah menjadi Tidak Aktif."
 
@@ -33171,7 +33172,7 @@ msgstr "Pesan di atas berlaku untuk semua gereja. Tambahkan baris untuk gereja y
 
 #. Description of the 'Team Positions' (Table MultiSelect) field in DocType
 #. 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:733
+#: churchit/cit_people/doctype/cit_person/cit_person.json:740
 msgid "The ministry team positions that list this person."
 msgstr "Posisi tim pelayanan yang mencantumkan orang ini."
 
@@ -33256,17 +33257,17 @@ msgid "The name the volunteer sees. Type it when the person is not in the direct
 msgstr "Nama yang dilihat relawan. Ketik nama itu jika orangnya tidak ada di direktori."
 
 #. Description of the 'Nickname' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:471
+#: churchit/cit_people/doctype/cit_person/cit_person.json:478
 msgid "The name this person goes by, when it is not their first name. Display Name uses it, and a search for the person finds it."
 msgstr "Nama yang biasa dipakai orang ini, jika bukan nama depannya. Nama Tampilan memakainya, dan pencarian orang ini juga menemukannya."
 
 #. Description of the 'Display Name' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:485
+#: churchit/cit_people/doctype/cit_person/cit_person.json:492
 msgid "The name this person goes by: the nickname (or else the first name), the last name and the suffix."
 msgstr "Nama yang dipakai orang ini: nama panggilan (atau nama depan), nama belakang dan akhiran."
 
 #. Description of the 'Next Birthday' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:623
+#: churchit/cit_people/doctype/cit_person/cit_person.json:630
 msgid "The next birthday, today included. Birthday Greeting sends on it."
 msgstr "Ulang tahun berikutnya, termasuk hari ini. Birthday Greeting dikirim pada tanggal ini."
 
@@ -33276,7 +33277,7 @@ msgid "The next meeting is on {0}. It appears here once it has happened."
 msgstr "Pertemuan berikutnya pada {0}. Pertemuan itu muncul di sini setelah berlangsung."
 
 #. Description of the 'Next Anniversary' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:631
+#: churchit/cit_people/doctype/cit_person/cit_person.json:638
 msgid "The next wedding anniversary, today included. Anniversary Greeting sends on it."
 msgstr "Ulang tahun pernikahan berikutnya, termasuk hari ini. Anniversary Greeting dikirim pada tanggal ini."
 
@@ -33300,7 +33301,7 @@ msgid "The notes of a sermon that is not published, and every Transcript, are ch
 msgstr "Catatan khotbah yang belum diterbitkan, dan setiap Transkrip, adalah data gereja. Untuk mengirimnya, model AI tidak boleh menyimpan salinan data Anda (lihat <a href=\"/desk/manual%3A-foundations\">Panduan: Landasan</a>). Seseorang dapat memakai Pelajari dengan AI 20 kali per jam."
 
 #. Description of the 'Envelope Number' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:558
+#: churchit/cit_people/doctype/cit_person/cit_person.json:565
 msgid "The number on this person's offering envelopes or bank references. Unique in the church. Typing it in a gift's Person field finds the person."
 msgstr "Nomor pada amplop persembahan atau referensi bank orang ini. Unik dalam gereja. Mengetiknya di bidang Jemaat pada suatu persembahan akan menemukan orang itu."
 
@@ -33597,7 +33598,7 @@ msgid "The screening service that ran the check."
 msgstr "Layanan pemeriksaan yang menjalankan pemeriksaan ini."
 
 #. Description of the 'Team Calendar Key' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:384
+#: churchit/cit_people/doctype/cit_person/cit_person.json:391
 msgid "The secret part of this person's Ministry Team calendar link. Members make a new one on the Ministry Team page of the portal."
 msgstr "Bagian rahasia dari tautan kalender Tim Pelayanan milik orang ini. Anggota membuat yang baru di halaman Tim Pelayanan di portal."
 
@@ -33687,7 +33688,7 @@ msgstr "Sistem asal data jemaat. Spreadsheet jika kosong."
 #. Description of the 'Imported From' (Data) field in DocType 'Cit Family'
 #. Description of the 'Imported From' (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:74
-#: churchit/cit_people/doctype/cit_person/cit_person.json:541
+#: churchit/cit_people/doctype/cit_person/cit_person.json:548
 msgid "The system this record was imported from."
 msgstr "Sistem asal data ini diimpor."
 
@@ -33803,7 +33804,7 @@ msgid "The writers of the words and the music, for example John Newton."
 msgstr "Penulis lirik dan musik, misalnya John Newton."
 
 #. Description of the 'Graduation Year' (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:649
+#: churchit/cit_people/doctype/cit_person/cit_person.json:656
 msgid "The year the person finishes high school. Grade is worked out from it."
 msgstr "Tahun orang itu lulus SMA. Kelas dihitung dari tahun ini."
 
@@ -33812,7 +33813,7 @@ msgstr "Tahun orang itu lulus SMA. Kelas dihitung dari tahun ini."
 msgid "The {0} Family"
 msgstr "Keluarga {0}"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:711
+#: churchit/cit_people/doctype/cit_person/cit_person.py:751
 #, python-brace-format
 msgid "The {0} family already exists. This person has been added to that family."
 msgstr "Keluarga {0} sudah ada. Orang ini sudah ditambahkan ke keluarga itu."
@@ -33895,7 +33896,7 @@ msgstr "Sudah ada ruangan bernama {0}. Beri ruangan ini nama lain."
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "Tidak ada syaratnya. Churchit gratis, selain biaya hosting. Pengembang pertamanya sedih melihat perusahaan mencari untung dari kebutuhan gereja untuk teratur. \"Dengan cuma-cuma kamu sudah menerima, berikanlah pula dengan cuma-cuma\" (Matius 10:8): gereja bisa menopang dirinya sendiri melalui persembahan dan kemurahan hati anggotanya sendiri."
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "Belum ada gereja. Buat data gereja terlebih dahulu."
 
@@ -34193,6 +34194,10 @@ msgstr "Formulir ini tidak sedang dibuka."
 msgid "This gift is also on row {0}."
 msgstr "Persembahan ini juga ada di baris {0}."
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "Rekap persembahan ini bukan milik Anda."
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "Kelompok ini belum memiliki pemimpin."
@@ -34251,7 +34256,7 @@ msgstr "Tautan ini tidak valid. Minta tautan baru kepada kantor gereja."
 msgid "This list decides which model each button needs:"
 msgstr "Daftar ini menentukan model mana yang diperlukan setiap tombol:"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:187
+#: churchit/cit_people/doctype/cit_person/cit_person.js:188
 #, python-brace-format
 msgid "This login works in {0}, not in {1}."
 msgstr "Login ini berlaku di {0}, bukan di {1}."
@@ -34382,7 +34387,7 @@ msgstr "Orang ini sudah check-out, jadi check-in-nya tidak dapat dibatalkan."
 msgid "This person is also on row {0}."
 msgstr "Orang ini juga ada di baris {0}."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:425
+#: churchit/cit_people/doctype/cit_person/cit_person.js:426
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
 msgstr "Orang ini mungkin sudah ada di direktori: {0}"
@@ -34411,7 +34416,7 @@ msgstr "Data ini diubah saat Anda sedang membukanya. Muat ulang, lalu lakukan pe
 #. Description of the 'Imported ID' (Data) field in DocType 'Cit Family'
 #. Description of the 'Imported ID' (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:82
-#: churchit/cit_people/doctype/cit_person/cit_person.json:549
+#: churchit/cit_people/doctype/cit_person/cit_person.json:556
 msgid "This record's ID in the system it was imported from, so a later import updates it instead of adding it again."
 msgstr "ID data ini di sistem asal impornya, sehingga impor berikutnya memperbarui data ini dan tidak menambahkannya lagi."
 
@@ -34431,10 +34436,6 @@ msgstr "Laporan ini tidak menampilkan alamat email atau nomor telepon tidak vali
 #: churchit/portal/serving.py:157
 msgid "This request is not yours."
 msgstr "Permohonan ini bukan milik Anda."
-
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "Rekap persembahan ini bukan milik Anda."
 
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
@@ -34701,7 +34702,7 @@ msgid "Times Attended"
 msgstr "Berapa Kali Hadir"
 
 #. Label of the times_attended_90d (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:703
+#: churchit/cit_people/doctype/cit_person/cit_person.json:710
 msgid "Times Attended (90 Days)"
 msgstr "Jumlah Kehadiran (90 Hari)"
 
@@ -34711,7 +34712,7 @@ msgid "Times Memorized"
 msgstr "Jumlah Kali Hafal"
 
 #. Label of the times_served_90d (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:721
+#: churchit/cit_people/doctype/cit_person/cit_person.json:728
 msgid "Times Served (90 Days)"
 msgstr "Jumlah Melayani (90 Hari)"
 
@@ -35159,7 +35160,6 @@ msgstr "Total Pengeluaran"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "Total persembahan"
 
@@ -35669,7 +35669,7 @@ msgstr "Sampai {0}"
 #. Option for the 'Gender' (Select) field in DocType 'Cit Person'
 #. Option in a Select field in the update-your-details Web Form
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:130
-#: churchit/cit_people/doctype/cit_person/cit_person.json:403
+#: churchit/cit_people/doctype/cit_person/cit_person.json:410
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:86
 msgid "Unverified"
 msgstr ""
@@ -36894,12 +36894,12 @@ msgstr "Saat AI melihat kemungkinan risiko bahaya, Churchit langsung menugaskan 
 
 #. Description of the 'Membership Changed On' (Date) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:501
+#: churchit/cit_people/doctype/cit_person/cit_person.json:508
 msgid "When the Membership last changed, from the record's history."
 msgstr "Kapan Keanggotaan terakhir berubah, menurut riwayat data."
 
 #. Description of the 'Status Changed On' (Date) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:508
+#: churchit/cit_people/doctype/cit_person/cit_person.json:515
 msgid "When the Status last changed, from the record's history."
 msgstr "Kapan Status terakhir berubah, menurut riwayat data."
 
@@ -37116,7 +37116,7 @@ msgid "Whether the alms are for a person or a family."
 msgstr "Apakah bantuan diakonia ini untuk seseorang atau sebuah keluarga."
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:234
+#: churchit/cit_people/doctype/cit_person/cit_person.json:235
 msgid "Whether this person still takes part in the church. A Death life event sets Inactive."
 msgstr "Apakah orang ini masih ikut serta dalam gereja. Peristiwa hidup Meninggal Dunia mengubahnya menjadi Tidak Aktif."
 
@@ -37226,7 +37226,7 @@ msgstr "Tentang siapa data ini, misalnya pasangan suami istri dan anak-anaknya, 
 
 #. Description of the 'Emergency Contact Name' (Data) field in DocType 'Cit
 #. Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:575
+#: churchit/cit_people/doctype/cit_person/cit_person.json:582
 msgid "Who to call in an emergency, for someone with no household adult in Churchit, such as a visiting child."
 msgstr "Orang yang dihubungi dalam keadaan darurat, untuk orang yang tidak memiliki orang dewasa serumah di Churchit, mis. anak yang berkunjung."
 
@@ -37274,7 +37274,7 @@ msgid "Why a person is no longer active. Deceased is set by a Death life event, 
 msgstr "Alasan seseorang tidak lagi aktif. Deceased diisi oleh peristiwa hidup kematian, dan Transferred to another church oleh Atestasi keluar yang dikonfirmasi. Kedua alasan itu tidak dapat dihapus atau diganti namanya."
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:246
+#: churchit/cit_people/doctype/cit_person/cit_person.json:247
 msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
 msgstr "Mengapa orang ini tidak aktif lagi. Peristiwa hidup Meninggal Dunia mengisinya dengan Deceased, dan Atestasi keluar yang dikonfirmasi mengisinya dengan Transferred to another church. Tambahkan alasan Anda sendiri ke daftar Alasan Tidak Aktif."
 
@@ -37432,9 +37432,13 @@ msgid "Work Phone Number"
 msgstr "Work Phone Number"
 
 #. Description of the 'Grade' (Data) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:658
+#: churchit/cit_people/doctype/cit_person/cit_person.json:665
 msgid "Worked out each day from Graduation Year and the month the school year starts in People Settings."
 msgstr "Dihitung setiap hari dari Tahun Lulus dan bulan awal tahun ajaran di Pengaturan Jemaat."
+
+#: churchit/cit_people/doctype/cit_person/cit_person.js:550
+msgid "Worked out from the relationships on the Family. To change one, open the Family."
+msgstr "Diperoleh dari hubungan di Keluarga. Untuk mengubahnya, buka Keluarga."
 
 #. Label of the workflow (Link) field in DocType 'Cit Follow-up Action Run'
 #. Label of the workflow (Link) field in DocType 'Cit Follow-up Card'
@@ -37553,7 +37557,7 @@ msgid "Years"
 msgstr "Tahun"
 
 #. Label of the marriage_years (Int) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:319
+#: churchit/cit_people/doctype/cit_person/cit_person.json:326
 msgid "Years Married"
 msgstr "Lama Menikah (Tahun)"
 
@@ -38070,7 +38074,7 @@ msgstr "Gereja Anda menjauhkan datanya dari fitur AI Churchit."
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "Salinan Anda tetap memakai teksnya saat Churchit diperbarui. Untuk mendapatkan teks yang lebih baru, duplikat lagi pemberitahuan bawaan. Tanda terima untuk setiap pemberi persembahan dalam sebuah kolekte adalah pengaturan di Pengaturan Persembahan (lihat <a href=\"/desk/manual%3A-finances\">Panduan: Keuangan</a>)."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "Data Anda sudah disimpan."
 
@@ -38641,7 +38645,7 @@ msgstr "{0} alamat dimasukkan ke BCC, sehingga tidak ada yang melihat alamat ora
 msgid "{0} already belongs to {1}."
 msgstr "{0} sudah terdaftar di {1}."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:784
+#: churchit/cit_people/doctype/cit_person/cit_person.py:824
 #, python-brace-format
 msgid "{0} already had a portal login. It is now linked to this person."
 msgstr "{0} sudah punya akun portal. Akun itu sekarang ditautkan ke jemaat ini."
@@ -38666,7 +38670,7 @@ msgstr "{0} sudah mencakup pengeluaran {1}, jadi total pengeluaran menghitungnya
 msgid "{0} already serves at {1} at the same time."
 msgstr "{0} sudah melayani di {1} pada waktu yang sama."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:348
+#: churchit/cit_people/doctype/cit_person/cit_person.py:388
 #, python-brace-format
 msgid "{0} and {1} are married to each other, so they are two people."
 msgstr "{0} dan {1} menikah satu sama lain, jadi mereka adalah dua orang."
@@ -38676,12 +38680,12 @@ msgstr "{0} dan {1} menikah satu sama lain, jadi mereka adalah dua orang."
 msgid "{0} and {1} belong to different churches, so they cannot be merged."
 msgstr "{0} dan {1} milik gereja yang berbeda, jadi tidak dapat digabungkan."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:343
+#: churchit/cit_people/doctype/cit_person/cit_person.py:383
 #, python-brace-format
 msgid "{0} and {1} each have a Portal User. Remove one of them before you merge."
 msgstr "{0} dan {1} masing-masing memiliki Pengguna Portal. Hapus salah satunya sebelum Anda menggabungkan."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:353
+#: churchit/cit_people/doctype/cit_person/cit_person.py:393
 #, python-brace-format
 msgid "{0} and {1} have different spouses. Correct one of them before you merge."
 msgstr "{0} dan {1} memiliki pasangan yang berbeda. Perbaiki salah satunya sebelum Anda menggabungkan."
@@ -38715,7 +38719,7 @@ msgstr "{0} di {1} menunggu jawaban Anda."
 msgid "{0} attendee(s) added from event."
 msgstr "{0} peserta ditambahkan dari kegiatan."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:585
+#: churchit/cit_people/doctype/cit_person/cit_person.py:625
 #, python-brace-format
 msgid "{0} belongs to a church you cannot see, so only that church can link it to a person."
 msgstr "{0} milik gereja yang tidak dapat Anda lihat, jadi hanya gereja itu yang dapat menautkannya ke seorang jemaat."
@@ -38730,7 +38734,7 @@ msgstr "{0} milik gereja lain, jadi hanya gereja itu yang dapat menambahkan berk
 msgid "{0} belongs to another church, so only that church can add notes about them."
 msgstr "{0} milik gereja lain, jadi hanya gereja itu yang dapat menambahkan catatan tentangnya."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:501
+#: churchit/cit_people/doctype/cit_person/cit_person.py:541
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add people to it."
 msgstr "{0} milik gereja lain, jadi hanya gereja itu yang dapat menambahkan orang ke dalamnya."
@@ -38760,7 +38764,7 @@ msgstr "{0} milik gereja lain, jadi hanya gereja itu yang dapat melakukan check-
 msgid "{0} belongs to another church, so only that church can give them a caregiver."
 msgstr "{0} milik gereja lain, jadi hanya gereja itu yang dapat memberinya pendamping."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:483
+#: churchit/cit_people/doctype/cit_person/cit_person.py:523
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can link them as a spouse."
 msgstr "{0} milik gereja lain, jadi hanya gereja itu yang dapat menautkannya sebagai pasangan."
@@ -38775,7 +38779,7 @@ msgstr "{0} milik gereja lain, jadi hanya gereja itu yang dapat mencatat kunjung
 msgid "{0} belongs to another church, so only that church can make its bulletin."
 msgstr "{0} milik gereja lain, jadi hanya gereja itu yang bisa membuat warta jemaatnya."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:194
+#: churchit/cit_people/doctype/cit_family/cit_family.py:244
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can make them the primary contact."
 msgstr "{0} milik gereja lain, jadi hanya gereja itu yang dapat menjadikannya kontak utama."
@@ -38860,7 +38864,7 @@ msgstr "{0} milik gereja lain, jadi hanya gereja itu yang dapat menerima janji i
 msgid "{0} belongs to another church, so only that church can take requests to join it."
 msgstr "{0} milik gereja lain, jadi hanya gereja itu yang dapat menerima permohonan bergabung dengannya."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:536
+#: churchit/cit_people/doctype/cit_person/cit_person.py:576
 #, python-brace-format
 msgid "{0} belongs to another church, so you cannot record a relationship with them."
 msgstr "{0} milik gereja lain, jadi Anda tidak dapat mencatat hubungan dengannya."
@@ -38886,7 +38890,7 @@ msgstr "{0} pemesanan dari gereja lain"
 msgid "{0} by {1}"
 msgstr "{0} melalui {1}"
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:773
+#: churchit/cit_people/doctype/cit_person/cit_person.py:813
 #, python-brace-format
 msgid "{0} can now sign in to the portal. An invitation email was sent to {1}."
 msgstr "{0} sekarang dapat masuk ke portal. Email undangan sudah dikirim ke {1}."
@@ -39161,7 +39165,7 @@ msgstr "{0} sudah ditugaskan ke posisi ini di kegiatan ini."
 msgid "{0} is already on {1}. If this is the same person, update that record instead. If they share it, set Shared From on this row to {1}."
 msgstr "{0} sudah ada di {1}. Jika ini orang yang sama, perbarui data itu saja. Jika mereka memakainya bersama, isi Dibagikan Dari pada baris ini dengan {1}."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:578
+#: churchit/cit_people/doctype/cit_person/cit_person.py:618
 #, python-brace-format
 msgid "{0} is already the Portal User of another person."
 msgstr "{0} sudah menjadi Pengguna Portal untuk jemaat lain."
@@ -39216,12 +39220,12 @@ msgstr "{0} sudah penuh."
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} sudah penuh. Naikkan kapasitasnya, atau tolak permohonan ini."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:244
+#: churchit/cit_people/doctype/cit_family/cit_family.py:294
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."
 msgstr "{0} ada di rumah tangga {1}. Keluarkan dia dari sana lebih dulu, atau buka data Jemaat-nya dan ubah Keluarga."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:527
+#: churchit/cit_people/doctype/cit_person/cit_person.py:567
 #, python-brace-format
 msgid "{0} is in the same household. Record the relationship in the Family's Members table."
 msgstr "{0} ada di rumah tangga yang sama. Catat hubungan itu di tabel Anggota pada Keluarga."
@@ -39230,6 +39234,11 @@ msgstr "{0} ada di rumah tangga yang sama. Catat hubungan itu di tabel Anggota p
 #, python-brace-format
 msgid "{0} is larger than {1} MB."
 msgstr "{0} lebih besar dari {1} MB."
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:147
+#, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr "{0} ditautkan sebagai pasangan di formulir Orang, jadi hubungannya tetap {1}. Untuk mengubahnya, kosongkan Pasangan di formulir Orang milik {0}."
 
 #: churchit/contacts.py:420
 #, python-brace-format
@@ -39246,7 +39255,7 @@ msgstr "{0} ditandai sensitif. Aktifkan Sertakan Misionaris Sensitif di Pengatur
 msgid "{0} is no longer an enabled desk user, so nobody reviews the new requests of {1}."
 msgstr "{0} bukan lagi pengguna Desk yang aktif, jadi tidak ada yang meninjau permohonan baru {1}."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:689
+#: churchit/cit_people/doctype/cit_person/cit_person.py:729
 #, python-brace-format
 msgid "{0} is no longer recorded as the spouse of {1}."
 msgstr "{0} tidak lagi tercatat sebagai pasangan {1}."
@@ -39383,7 +39392,7 @@ msgstr "{0} tidak dibagikan ke seluruh jemaat dan tidak bisa dicetak."
 msgid "{0} is now in the group."
 msgstr "{0} sekarang ada di kelompok."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.py:662
+#: churchit/cit_people/doctype/cit_person/cit_person.py:702
 #, python-brace-format
 msgid "{0} is now recorded as the spouse of {1}."
 msgstr "{0} sekarang tercatat sebagai pasangan {1}."
@@ -39413,7 +39422,12 @@ msgstr "{0} diisi otomatis, jadi tidak dapat diganti namanya."
 msgid "{0} is shared by every church. Only someone who works across every church can add, change or delete one."
 msgstr "{0} dipakai bersama oleh semua gereja. Hanya orang yang bekerja untuk semua gereja yang dapat menambah, mengubah, atau menghapusnya."
 
-#: churchit/cit_people/doctype/cit_family/cit_family.py:160
+#: churchit/cit_people/doctype/cit_family/cit_family.py:141
+#, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr "{0} adalah Kontak Utama, jadi hubungannya tetap kosong: hubungan setiap anggota lain adalah dengan orang ini."
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:210
 #, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0} adalah Kontak Utama yang baru. Nama keluarga diubah dari {1} menjadi {2}, dan hubungan setiap anggota sekarang adalah hubungannya dengan {0}."
@@ -39668,7 +39682,7 @@ msgstr "{0} rekap yang tidak lagi diperlukan pemberi mana pun sudah dihapus."
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format
@@ -39689,6 +39703,11 @@ msgstr "{0} memakai {1}, yang tidak dapat diisi untuk setiap orang. Gunakan hany
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0} sudah ditambahkan ke rumah tangga Anda."
+
+#: churchit/cit_people/doctype/cit_family/cit_family.py:153
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr "{1} dihapus dari {0}, karena hanya Pasangan yang ditautkan di formulir Orang milik {2} yang menjadi suami atau istri."
 
 #: churchit/cit_ministries/recurrence.py:150
 #, python-brace-format
@@ -39725,7 +39744,7 @@ msgstr "{0} tidak akan lagi menerima email dari {1}."
 msgid "{0} will no longer receive {1} emails from {2}."
 msgstr "{0} tidak akan lagi menerima email {1} dari {2}."
 
-#: churchit/cit_people/doctype/cit_person/cit_person.js:205
+#: churchit/cit_people/doctype/cit_person/cit_person.js:206
 #, python-brace-format
 msgid "{0} works in {1}, not in {2}. Linking it to this person does not change that."
 msgstr "{0} berlaku di {1}, bukan di {2}. Menautkannya ke jemaat ini tidak mengubah hal itu."

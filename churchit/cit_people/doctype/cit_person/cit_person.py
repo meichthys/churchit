@@ -29,6 +29,7 @@ from churchit.cit_people.doctype.cit_position_type.cit_position_type import (
 	refuse_second_holders,
 	refuse_unqualified,
 )
+from churchit.cit_people.family_relations import get_relations_to
 from churchit.cit_people.imports.record import add_contacts
 from churchit.cit_people.member_access import (
 	is_portal_member,
@@ -108,11 +109,50 @@ class CitPerson(Document):
 		from churchit.ai.opt_outs import get_staff_ai_state
 
 		self.set_onload("is_primary_contact", self.is_primary_contact)
+		self.set_onload("household_relationships", self.household_relationships)
+		self.set_onload(
+			"family_name", self.family and frappe.db.get_value("Cit Family", self.family, "family_name")
+		)
 		self.set_onload("has_unsubscribed", newsletter.has_unsubscribed(self))
 		self.set_onload("ai_state", get_staff_ai_state(self.church))
 		self.set_onload("login_church_note", self.login_church_note)
 		self.set_onload("email_problem", get_email_problem())
 		self.set_onload("bounced_email", self.bounced_email)
+
+	@property
+	def household_relationships(self) -> list[dict]:
+		"""What each other member of this person's Family is to them, worked out from the Family's roster.
+
+		The roster holds each member's relationship to the primary contact only, so a reader who may read
+		the Family sees it from this person's side too. None where the roster cannot tell.
+		"""
+		if not self.family or self.is_new() or not frappe.has_permission("Cit Family", doc=self.family):
+			return []
+		family = frappe.get_doc("Cit Family", self.family)
+		labels = {row.member: row.relationship_to_primary_contact for row in family.members if row.member}
+		if self.name not in labels:
+			return []
+		people = {
+			row.name: row
+			for row in frappe.get_all(
+				"Cit Person",
+				# church-scope: the members of a Family the reader may read, by name
+				filters={"name": ["in", list(labels)]},
+				fields=["name", "full_name", "gender"],
+			)
+		}
+		genders = {name: person.gender for name, person in people.items()}
+		relations = get_relations_to(self.name, labels, genders, family.primary_contact)
+		return [
+			{
+				"person": member,
+				"full_name": people[member].full_name if member in people else member,
+				"relationship": _(relations[member]) if relations.get(member) else None,
+				"is_primary_contact": member == family.primary_contact,
+			}
+			for member in labels
+			if member != self.name
+		]
 
 	def on_update(self):
 		self.sync_church_permission()
