@@ -18,7 +18,7 @@ On Sunday Pastor Tom preaches on Psalm 23. On Monday the office adds a Sermon wi
 
 1. Open **Sermons** and click **Add Sermon**.
 
-2. Type the **Title**. Two sermons can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title.
+2. Type the **Title**. Two sermons in the same church can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title.
 
 3. Fill in the details:
 

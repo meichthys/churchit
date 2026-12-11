@@ -1785,6 +1785,10 @@ msgstr "- Nu introduceți rânduri în Registru manual: soldul urmează rânduri
 msgid "- Drag the pin to the exact spot on the map."
 msgstr "- Trageți pinul în locul exact de pe hartă."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- Each church picks its own names for records such as ministries, vendors and sermon series, so two churches can each have a sermon series called Easter. One church can't have two, and a shared one can't repeat a name that any church uses. An ID can end with the church's <b>Abbreviation</b>, such as Easter - BC, but the name shows as you typed it."
+msgstr "- Fiecare biserică alege singură numele înregistrărilor sale, cum ar fi lucrările, furnizorii și seriile de predici, așa că două biserici pot avea fiecare câte o serie de predici numită Paște. Aceeași biserică nu poate avea două, iar o serie partajată nu poate repeta un nume folosit de vreo biserică. Un ID se poate termina cu câmpul <b>Abreviere</b> al bisericii, de exemplu Paște - BC, dar numele apare așa cum l-ați scris."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, just as they got it. The Church Email lists its copies in its own timeline."
 msgstr "- Fiecare copie apare în cronologia formularului Persoană al persoanei, așa cum a primit-o. E-mailul bisericii își listează copiile în propria cronologie."
@@ -2880,8 +2884,8 @@ msgid "1. Open <b>Background Checks</b> and click <b>Add Background Check</b>.<b
 msgstr "1. Deschideți <b>Verificări de antecedente</b> și faceți clic pe <b>Adaugă verificare de antecedente</b>.<br>2. Alegeți persoana și Tipul de verificare de antecedente: Antecedente penale, Registrul infractorilor sexuali, Aviz privind abuzul asupra copiilor, Cazier rutier, Instruire privind siguranța copiilor sau un tip propriu.<br>3. Notați furnizorul și numărul lui de referință și atașați raportul dacă îl aveți.<br>4. Mutați <b>Starea</b> de la <b>Solicitat</b> la <b>În așteptare</b> și apoi la <b>Admis</b> sau <b>Neadmis</b>. Un rezultat necesită o dată la <b>Finalizat la</b>."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
-msgstr "1. Deschideți <b>Crezuri</b> și faceți clic pe <b>Adaugă crez</b>.<br>2. Tastați <b>Titlul</b> și <b>Declarația crezului</b>. Fiecare titlu trebuie să fie unic.<br>3. Tastați <b>Referințele biblice</b>, precum Romans 3:23; Ephesians 2:8-9. Ele apar sub declarație pe site-ul web.<br>4. Bifați <b>Publică</b> pentru a o afișa pe site-ul web și salvați."
+msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs in the same church can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
+msgstr "1. Deschideți <b>Crezuri</b> și faceți clic pe <b>Adaugă crez</b>.<br>2. Tastați <b>Titlul</b> și <b>Declarația crezului</b>. Fiecare titlu trebuie să fie unic în cadrul unei biserici.<br>3. Tastați <b>Referințele biblice</b>, precum Romans 3:23; Ephesians 2:8-9. Ele apar sub declarație pe site-ul web.<br>4. Bifați <b>Publică</b> pentru a o afișa pe site-ul web și salvați."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "1. Open <b>Bible Memory Items</b> and click <b>Assign a Passage</b>.<br>2. Type the passage and choose its translation. You can only choose a translation that you can read.<br>3. Pick a <a href=\"/desk/manual%3A-people\">Group</a>, a <b>User</b>, or both, and click <b>Assign</b>."
@@ -3210,8 +3214,8 @@ msgid "2. Type the <b>Client ID</b> and <b>Client Secret</b> the other system gi
 msgstr "2. Scrieți <b>Client ID</b> și <b>Client Secret</b> pe care vi le dă celălalt sistem. Pentru Keycloak, scrieți adresa realm-ului în <b>Base URL</b>. Pentru Custom, scrieți un <b>Provider Name</b> dintr-un singur cuvânt, de exemplu authentik, <b>Authorize URL</b>, <b>Access Token URL</b> și <b>API Endpoint</b>, și setați <b>Redirect URL</b> la /api/method/frappe.integrations.oauth2_logins.custom/authentik."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "2. Type the <b>Title</b>. Two sermons can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
-msgstr "2. Scrieți <b>Titlul</b>. Două predici nu pot avea același titlu. Pentru a predica din nou o predică, adăugați noua dată în Istoricul ei de prezentări sau adăugați anul ori seria la noul titlu."
+msgid "2. Type the <b>Title</b>. Two sermons in the same church can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
+msgstr "2. Scrieți <b>Titlul</b>. Două predici din aceeași biserică nu pot avea același titlu. Pentru a predica din nou o predică, adăugați noua dată în Istoricul ei de prezentări sau adăugați anul ori seria la noul titlu."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Type the title, the <b>CCLI</b> number if you know it, and the <b>Authors</b> (the writers of the words and the music)."
@@ -27371,6 +27375,14 @@ msgid "There are two other statuses. <b>Cancelled</b> frees the room, and anyone
 msgstr "Alte stări: <b>Anulat</b> eliberează sala și îl poate seta oricine are voie să modifice rezervarea. <b>Finalizat</b> marchează o rezervare care s-a încheiat. O rezervare Respinsă poate fi redeschisă doar de un aprobator."
 
 #, python-brace-format
+msgid "There is already a belief called {0}. Give this belief another name."
+msgstr "Există deja un crez numit {0}. Dați acestui crez alt nume."
+
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "Există deja un flux de urmărire numit {0}. Dați acestui flux alt nume."
+
+#, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
 msgstr "Există deja un fond numit {0}. Dați acestui fond alt nume."
 
@@ -27387,8 +27399,20 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "Există deja un misionar cu numele {0}. Dați acestui misionar un alt nume."
 
 #, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "Există deja un parcurs numit {0}. Dați acestui parcurs alt nume."
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "Există deja o sală numită {0}. Dați acestei săli un alt nume."
+
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "Există deja o serie de predici numită {0}. Dați acestei serii alt nume."
+
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "Există deja un furnizor numit {0}. Dați acestui furnizor alt nume."
 
 msgid "There is no church yet. Create the church record first."
 msgstr "Nu există încă nicio biserică. Creați mai întâi înregistrarea bisericii."

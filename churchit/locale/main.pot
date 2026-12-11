@@ -2226,6 +2226,11 @@ msgstr ""
 msgid "- Drag the pin to the exact spot on the map."
 msgstr ""
 
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "- Each church picks its own names for records such as ministries, vendors and sermon series, so two churches can each have a sermon series called Easter. One church can't have two, and a shared one can't repeat a name that any church uses. An ID can end with the church's <b>Abbreviation</b>, such as Easter - BC, but the name shows as you typed it."
+msgstr ""
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "- Each copy shows on the timeline of the person's Person form, just as they got it. The Church Email lists its copies in its own timeline."
@@ -3602,7 +3607,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
+msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs in the same church can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
 msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
@@ -4015,7 +4020,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
-msgid "2. Type the <b>Title</b>. Two sermons can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
+msgid "2. Type the <b>Title</b>. Two sermons in the same church can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -36992,6 +36997,16 @@ msgstr ""
 msgid "There are two other statuses. <b>Cancelled</b> frees the room, and anyone who may change the booking can set it. <b>Completed</b> marks a booking that's over. Only an approver can reopen a Denied booking."
 msgstr ""
 
+#: churchit/cit_foundations/doctype/cit_belief/cit_belief.py:19
+#, python-brace-format
+msgid "There is already a belief called {0}. Give this belief another name."
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.py:37
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr ""
+
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.py:20
 #, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
@@ -37012,9 +37027,24 @@ msgstr ""
 msgid "There is already a missionary called {0}. Give this missionary another name."
 msgstr ""
 
+#: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:20
+#, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr ""
+
 #: churchit/cit_operations/doctype/cit_room/cit_room.py:70
 #, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
+msgstr ""
+
+#: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.py:20
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr ""
+
+#: churchit/cit_finances/doctype/cit_vendor/cit_vendor.py:18
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
 msgstr ""
 
 #: churchit/setup/sample_data.py:187

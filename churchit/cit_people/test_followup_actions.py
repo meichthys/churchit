@@ -461,8 +461,11 @@ class TestFollowupActionChurches(RollbackEachTest):
 
 		run_actions(card, STEP_REACHED, "Class")
 
-		started = frappe.get_all(CARD, filters={"person": person, "workflow": waiting}, pluck="church")
-		self.assertEqual(started, [self.branch_a])
+		[started] = frappe.get_all(
+			CARD, filters={"person": person, "workflow": waiting}, fields=["church", "reason"]
+		)
+		self.assertEqual(started.church, self.branch_a)
+		self.assertEqual(started.reason, "Step Reached: _Test Followup Church First")
 
 	def test_a_church_reads_only_its_own_action_runs(self):
 		tag = {

@@ -1785,6 +1785,10 @@ msgstr "- Ne unosite ručno redove u Knjigu: stanje prati redove. Umesto toga ko
 msgid "- Drag the pin to the exact spot on the map."
 msgstr "- Prevucite oznaku na tačno mesto na mapi."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- Each church picks its own names for records such as ministries, vendors and sermon series, so two churches can each have a sermon series called Easter. One church can't have two, and a shared one can't repeat a name that any church uses. An ID can end with the church's <b>Abbreviation</b>, such as Easter - BC, but the name shows as you typed it."
+msgstr "- Svaka crkva sama bira nazive zapisa kao što su službe, dobavljači i serije propovedi, pa dve crkve mogu imati svaka svoju seriju propovedi pod nazivom Vaskrs. Jedna crkva ne može imati dve, a deljena serija ne može ponoviti naziv koji koristi bilo koja crkva. ID može da se završava poljem <b>Skraćenica</b> te crkve, na primer Vaskrs - BC, ali se naziv prikazuje onako kako ste ga upisali."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, just as they got it. The Church Email lists its copies in its own timeline."
 msgstr "- Svaka kopija se prikazuje na vremenskoj liniji obrasca Osoba te osobe, onako kako ju je dobila. Imejl crkve navodi svoje kopije na svojoj vremenskoj liniji."
@@ -2880,8 +2884,8 @@ msgid "1. Open <b>Background Checks</b> and click <b>Add Background Check</b>.<b
 msgstr "1. Otvorite <b>Bezbednosne provere</b> i kliknite <b>Dodaj bezbednosnu proveru</b>.<br>2. Izaberite osobu i vrstu bezbednosne provere: krivična evidencija, registar seksualnih prestupnika, potvrda o zaštiti dece, vozačka evidencija, obuka za bezbednost dece ili svoju.<br>3. Zabeležite davaoca usluge i njegov referentni broj i priložite izveštaj ako ga imate.<br>4. Premestite <b>Status</b> iz <b>Zatraženo</b> u <b>Na čekanju</b> pa u <b>Provera prošla</b> ili <b>Provera nije prošla</b>. Rezultat zahteva datum <b>Završeno dana</b>."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
-msgstr "1. Otvorite <b>Verovanja</b> i kliknite <b>Dodaj verovanje</b>.<br>2. Unesite <b>Naslov</b> i <b>Izjavu verovanja</b>. Svaki naslov mora biti jedinstven.<br>3. Unesite <b>Biblijske reference</b>, kao što su Romans 3:23; Ephesians 2:8-9. One se prikazuju ispod izjave na veb-sajtu.<br>4. Označite <b>Objavi</b> da se prikaže na veb-sajtu i sačuvajte."
+msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs in the same church can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
+msgstr "1. Otvorite <b>Verovanja</b> i kliknite <b>Dodaj verovanje</b>.<br>2. Unesite <b>Naslov</b> i <b>Izjavu verovanja</b>. Svaki naslov mora biti jedinstven unutar jedne crkve.<br>3. Unesite <b>Biblijske reference</b>, kao što su Romans 3:23; Ephesians 2:8-9. One se prikazuju ispod izjave na veb-sajtu.<br>4. Označite <b>Objavi</b> da se prikaže na veb-sajtu i sačuvajte."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "1. Open <b>Bible Memory Items</b> and click <b>Assign a Passage</b>.<br>2. Type the passage and choose its translation. You can only choose a translation that you can read.<br>3. Pick a <a href=\"/desk/manual%3A-people\">Group</a>, a <b>User</b>, or both, and click <b>Assign</b>."
@@ -3210,8 +3214,8 @@ msgid "2. Type the <b>Client ID</b> and <b>Client Secret</b> the other system gi
 msgstr "2. Upišite <b>ID klijenta</b> i <b>Tajnu klijenta</b> koje vam daje drugi sistem. Za Keycloak upišite adresu realm-a u <b>Osnovni URL</b>. Za Prilagođeno upišite <b>Naziv provajdera</b> od jedne reči, na primer authentik, <b>URL za autorizaciju</b>, <b>URL tokena za pristup</b> i <b>API krajnju tačku</b>, i podesite <b>URL za preusmeravanje</b> na /api/method/frappe.integrations.oauth2_logins.custom/authentik."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "2. Type the <b>Title</b>. Two sermons can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
-msgstr "2. Ukucajte <b>Naslov</b>. Dve propovedi ne mogu imati isti naslov. Da ponovo držite propoved, dodajte novi datum u njenu Istoriju prezentacija, ili dodajte godinu ili seriju u novi naslov."
+msgid "2. Type the <b>Title</b>. Two sermons in the same church can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
+msgstr "2. Ukucajte <b>Naslov</b>. Dve propovedi u istoj crkvi ne mogu imati isti naslov. Da ponovo držite propoved, dodajte novi datum u njenu Istoriju prezentacija, ili dodajte godinu ili seriju u novi naslov."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Type the title, the <b>CCLI</b> number if you know it, and the <b>Authors</b> (the writers of the words and the music)."
@@ -27371,6 +27375,14 @@ msgid "There are two other statuses. <b>Cancelled</b> frees the room, and anyone
 msgstr "Ostali statusi: <b>Otkazano</b> oslobađa prostoriju, a može ga postaviti svako ko sme da menja rezervaciju. <b>Završeno</b> označava rezervaciju koja je prošla. Rezervaciju sa statusom Nije odobreno može ponovo da otvori samo odobravalac."
 
 #, python-brace-format
+msgid "There is already a belief called {0}. Give this belief another name."
+msgstr "Već postoji verovanje pod nazivom {0}. Dajte ovom verovanju drugi naziv."
+
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "Već postoji tok praćenja pod nazivom {0}. Dajte ovom toku drugi naziv."
+
+#, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
 msgstr "Već postoji fond pod nazivom {0}. Dajte ovom fondu drugo ime."
 
@@ -27387,8 +27399,20 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "Već postoji misionar pod nazivom {0}. Dajte ovom misionaru drugi naziv."
 
 #, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "Već postoji put pod nazivom {0}. Dajte ovom putu drugi naziv."
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "Već postoji prostorija pod nazivom {0}. Dajte ovoj prostoriji drugi naziv."
+
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "Već postoji serija propovedi pod nazivom {0}. Dajte ovoj seriji drugi naziv."
+
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "Već postoji dobavljač pod nazivom {0}. Dajte ovom dobavljaču drugi naziv."
 
 msgid "There is no church yet. Create the church record first."
 msgstr "Još nema crkve. Prvo napravite zapis crkve."

@@ -288,9 +288,19 @@ A Room is named `ROOM-.####`, so code that shows a room to a person reads `room_
 `CitRoom.refuse_a_second_room_with_this_name` keeps `room_name` unique among the rooms one church
 lists: its own and the shared ones. A shared room's name is compared with every room. A clash read
 of a room or of equipment crosses churches on purpose (see "Room bookings").
-`churchit/unique_names.refuse_a_second_with_this_name` gives Fund, Group, Sermon and Missionary the
-same rule with a message that names the field. It checks a new or changed name, church or sharing, so
-a stored duplicate still saves.
+`churchit/unique_names.refuse_a_second_with_this_name` gives Fund, Group, Sermon, Sermon Series,
+Missionary, Ministry, Belief, Vendor, Pathway and Follow-up Workflow the same rule with a message that
+names the field. It checks a new or changed name, church or sharing, so a stored duplicate still saves.
+The name field of a doctype with a church is never `unique`: that index covers the whole site, so it
+refuses one church a name that another uses, and tells it so (`test_unique_names` checks this).
+
+A record's ID is unique on the whole site too. A doctype whose ID comes from its name (Vendor, Sermon
+Series, Pathway, Follow-up Workflow, Belief, and a Sermon once its title changes) takes it from
+`unique_names.get_record_name`: on a multi-church site the name and the abbreviation of the record's
+church, or of the church that shares it, such as `Easter - BC`. The doctype shows its title in links,
+so code that prints such a link reads the name field. A record named before multi-church keeps its ID,
+so find a record by its name field, never by a literal ID. A workflow's Kanban Board is named by the
+workflow's ID, because a board's name is unique on the whole site.
 
 Two shapes that are neither, and how they are handled today:
 
