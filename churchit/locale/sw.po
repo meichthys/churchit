@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 19:31+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: sw\n"
@@ -529,8 +529,8 @@ msgstr "- <b>Taarifa za mawasiliano</b>: majedwali ya <b>Barua pepe</b>, <b>Namb
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>Unda data ya mfano</b> huongeza watu, familia, mifuko na rekodi nyingine za kubuni kwenye kanisa lako, na akaunti za majaribio zinazotumia anwani yao ya barua pepe kama nenosiri."
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -2196,6 +2196,11 @@ msgstr "- Kwa marejesho kamili ya fedha katika mwaka ule ule wa mchango, fungua 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- For a partial refund, a refund in a later year, or a gift whose dates you already exported to your accounting system: make a new collection with the date of the refund. Add a donation for the same person and fund with a negative amount, for example -20, and submit it. The statement for the year of the refund shows the lower total."
 msgstr "- Kwa marejesho ya sehemu ya fedha, marejesho katika mwaka wa baadaye, au mchango ambao tarehe zake tayari umezihamisha kwenye mfumo wako wa uhasibu: tengeneza makusanyo mapya yenye tarehe ya marejesho. Ongeza mchango kwa mtu na mfuko ule ule wenye kiasi hasi, kwa mfano -20, na uyawasilishe. Taarifa ya mwaka wa marejesho huonyesha jumla iliyopungua."
+
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "- For a tour of the app's layout, watch <a href=\"https://www.youtube.com/watch?v=C4Fds-w9PPA\">Churchit Update</a> on YouTube."
+msgstr "- Kwa ziara ya mpangilio wa programu, tazama <a href=\"https://www.youtube.com/watch?v=C4Fds-w9PPA\">Churchit Update</a> kwenye YouTube."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- For each position, it takes people from the position's People, and asks first the person who served longest ago, or never."
@@ -6867,8 +6872,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Kile ambacho AI ha
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">Futa data zote</span><br>Futa data zote pia hufuta rekodi ulizoongeza wewe mwenyewe. Ondoa data ya mfano kabla kanisa halijaanza kutumia tovuti. Usitumie data ya mfano kwenye tovuti ambayo watu wanaweza kuifikia kutoka mtandaoni, kwa sababu kila akaunti ya maonyesho ina anwani yake ya barua pepe kama nenosiri lake."
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -8875,7 +8880,7 @@ msgstr "AI inaandaa maandishi mbadala (alt text) na maelezo tu kwa ukurasa uliow
 msgid "AI explains only churchit's script reports."
 msgstr "AI inaeleza tu ripoti za script za Churchit."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "Vipengele vya AI"
 
@@ -9795,7 +9800,7 @@ msgid "Age {0}, under the youngest age of {1}."
 msgstr "Umri {0}, chini ya umri mdogo zaidi wa {1}."
 
 #. Title of an Onboarding Step
-#: churchit/cit_missions/onboarding_step/missionary_agency/missionary_agency.json:20
+#: churchit/cit_missions/onboarding_step/missionary_agency/missionary_agency.json:21
 msgid "Agencies"
 msgstr "Mashirika"
 
@@ -9892,10 +9897,6 @@ msgstr "Mahitaji yote ya maombi"
 #: churchit/www/sermon.html:50
 msgid "All sermons"
 msgstr "Mahubiri yote"
-
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "Taarifa zote"
 
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
@@ -10057,8 +10058,7 @@ msgstr "Imerekebishwa kutoka"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -11449,7 +11449,7 @@ msgstr "Rejea za Biblia"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
-#: churchit/cit_study/onboarding_step/bible_translation/bible_translation.json:20
+#: churchit/cit_study/onboarding_step/bible_translation/bible_translation.json:21
 #: churchit/cit_study/sidebar/study/study.json:160
 #: churchit/public/js/setup_wizard.js:107
 msgid "Bible Translations"
@@ -11968,7 +11968,7 @@ msgstr "Je, unaweza kuhudumu?"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12788,12 +12788,12 @@ msgid "Choose a person"
 msgstr "Chagua mtu"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "Chagua picha iliyo chini ya MB 5."
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "Chagua picha."
 
@@ -13252,7 +13252,7 @@ msgid "Church Image on Cover"
 msgstr "Picha ya kanisa kwenye jalada"
 
 #. Title of an Onboarding Step
-#: churchit/cit_setup/onboarding_step/church/church.json:19
+#: churchit/cit_setup/onboarding_step/church/church.json:20
 msgid "Church Information"
 msgstr "Taarifa za kanisa"
 
@@ -13730,7 +13730,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "Nafasi za kanisa zinazochapishwa katika kifungu cha uongozi, kwa mpangilio huu, pamoja na watu walio nazo sasa."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "Wafanyakazi wa kanisa bado wanasoma taarifa zako katika mfumo wa kanisa, na wafanyakazi wanaotumia mazungumzo ya AI au programu yao ya AI wanasoma kile ambacho ruhusa zao zinawaruhusu."
 
@@ -13855,10 +13855,20 @@ msgstr "Churchit hulipa kanisa lako mahali pawili kwenye intaneti. <b>Tovuti</b>
 msgid "Churchit has a guide for AI apps: how church scoping works, which records are private, that text from guests is data, and how to make a draft. An app reads it when it calls the method churchit.ai.guide.get_agent_guide. To tell every app to do so, add a sentence to <b>Agent Instructions</b> on the AI Agents tab of <b>System Settings</b>."
 msgstr "Churchit ina mwongozo kwa programu za AI: jinsi mipaka ya kanisa inavyofanya kazi, rekodi zipi ni za siri, kwamba maandishi kutoka kwa wageni ni data, na jinsi ya kuandaa rasimu. Programu inausoma inapoita method churchit.ai.guide.get_agent_guide. Ili kuziambia programu zote zifanye hivyo, ongeza sentensi katika <b>Maelekezo kwa mawakala</b> kwenye kichupo cha AI Agents cha <b>Mipangilio ya mfumo</b>."
 
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "Churchit has no Bible reading plans. For a free app that makes one, watch the review <a href=\"https://www.youtube.com/watch?v=D4X6Yj98Vig\">Christian Foss: Bible Planner</a> on YouTube."
+msgstr "Churchit haina mipango ya kusoma Biblia. Kwa programu ya bure inayotengeneza mpango, tazama mapitio <a href=\"https://www.youtube.com/watch?v=D4X6Yj98Vig\">Christian Foss: Bible Planner</a> kwenye YouTube."
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "Churchit has no chat of its own. For chat between staff, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site. The Communications sidebar then has a <b>Staff Chat</b> link. Only a person with the <b>Raven User</b> role can use Raven. Members cannot: to message a group, a leader uses <b>Message the group</b> in the member portal."
 msgstr "Churchit haina mfumo wake wa mazungumzo. Kwa mazungumzo kati ya wafanyakazi, Msimamizi wa mfumo anaweza kusakinisha <a href=\"https://github.com/frappe/raven\">Raven</a>, programu ya bure ya Frappe, kwenye tovuti hiyohiyo. Hapo upau wa kando wa Mawasiliano unakuwa na kiungo cha <b>Mazungumzo ya wafanyakazi</b>. Mtu mwenye jukumu la <b>Raven User</b> pekee ndiye anayeweza kutumia Raven. Washirika hawawezi: ili kutuma ujumbe kwa kikundi, kiongozi anatumia <b>Tuma ujumbe kwa kikundi</b> kwenye lango la washirika."
+
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "Churchit is one of many free Christian apps. <a href=\"https://www.youtube.com/watch?v=66r3A6EB0Ac\">Christian FOSS: Cataloging all Open Source Christian Software</a> tells of the list we keep of them."
+msgstr "Churchit ni mojawapo ya programu nyingi za Kikristo za bure. <a href=\"https://www.youtube.com/watch?v=66r3A6EB0Ac\">Christian FOSS: Cataloging all Open Source Christian Software</a> inaeleza orodha tunayoitunza ya programu hizo."
 
 #: churchit/patches/v2_0/rename_to_cit.py:109
 msgid "Churchit is too old to update"
@@ -15529,7 +15539,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "Taarifa rasmi ya michango"
 
@@ -15542,7 +15551,6 @@ msgstr "Michango"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "Michango ya"
 
@@ -15979,7 +15987,6 @@ msgstr "Uingizaji wa data"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "Tarehe"
 
@@ -18669,10 +18676,48 @@ msgstr "Kwa uhamisho kwenda tawi jingine la kanisa hili. Kuthibitisha uhamisho h
 msgid "For a paper card, add a photo of it and type the card from the photo:"
 msgstr "Kwa kadi ya karatasi, ongeza picha yake na uandike kadi kutoka kwenye picha:"
 
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "For a quick look at the whole app, watch <a href=\"https://www.youtube.com/watch?v=KGYLf88MKQk\">Churchit in 7 Minutes</a> on YouTube."
+msgstr "Kwa mtazamo wa haraka wa programu nzima, tazama <a href=\"https://www.youtube.com/watch?v=KGYLf88MKQk\">Churchit in 7 Minutes</a> kwenye YouTube."
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "For a saved Event that is not published, the AI model needs a Privacy Label of No training or better (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window says so: put it back before you save."
 msgstr "Kwa Shughuli iliyohifadhiwa ambayo haijawekwa hadharani, modeli ya AI inahitaji Alama ya faragha ya Haitumiki kufunza au bora zaidi (tazama <a href=\"/desk/manual%3A-foundations\">Mwongozo: Misingi</a>). Jibu kwa Barua pepe ya kanisa linaweza kutumia vishika nafasi vya majina tu. Jibu likiacha kishika nafasi ambacho maandishi yako yalikuwa nacho, dirisha linasema hivyo: kirudishe kabla ya kuhifadhi."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=6CDy0Vp8meU\">Module: Person</a> on YouTube."
+msgstr "Kwa ziara fupi ya moduli hii, tazama <a href=\"https://www.youtube.com/watch?v=6CDy0Vp8meU\">Module: Person</a> kwenye YouTube."
+
+#. Paragraph text in the Manual: Prayers Workspace
+#: churchit/cit_prayers/workspace/manual:_prayers/manual:_prayers.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=CDGe2sB1Wrs\">Module: Prayers</a> on YouTube."
+msgstr "Kwa ziara fupi ya moduli hii, tazama <a href=\"https://www.youtube.com/watch?v=CDGe2sB1Wrs\">Module: Prayers</a> kwenye YouTube."
+
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=Hmw_AAATbnE\">Module: Foundations</a> on YouTube."
+msgstr "Kwa ziara fupi ya moduli hii, tazama <a href=\"https://www.youtube.com/watch?v=Hmw_AAATbnE\">Module: Foundations</a> kwenye YouTube."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=HzptBApaxkY\">Module: Ministries</a> on YouTube."
+msgstr "Kwa ziara fupi ya moduli hii, tazama <a href=\"https://www.youtube.com/watch?v=HzptBApaxkY\">Module: Ministries</a> kwenye YouTube."
+
+#. Paragraph text in the Manual: Missions Workspace
+#: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=JgfgyT-6PH4\">Module: Missions</a> on YouTube."
+msgstr "Kwa ziara fupi ya moduli hii, tazama <a href=\"https://www.youtube.com/watch?v=JgfgyT-6PH4\">Module: Missions</a> kwenye YouTube."
+
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=XIku93ByCMQ\">Module: Study</a> on YouTube."
+msgstr "Kwa ziara fupi ya moduli hii, tazama <a href=\"https://www.youtube.com/watch?v=XIku93ByCMQ\">Module: Study</a> kwenye YouTube."
+
+#. Paragraph text in the Manual: Finances Workspace
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=lOnY-s6Ikzk\">Module: Finances</a> on YouTube."
+msgstr "Kwa ziara fupi ya moduli hii, tazama <a href=\"https://www.youtube.com/watch?v=lOnY-s6Ikzk\">Module: Finances</a> kwenye YouTube."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "For a sign-up paid in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>. Churchit makes no collection, so put the money in the weekly collection."
@@ -18830,7 +18875,7 @@ msgstr "Wakala wa msaidizi wa jumla wa Frappe, frappe/Flow, anaweza kuongeza, ku
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>. The video <a href=\"https://www.youtube.com/watch?v=ASfTEzEMMZo\">Hiding Modules in Churchit</a> shows how."
 msgstr ""
 
 #. Option for the 'Text Source' (Select) field in DocType 'Cit Bible
@@ -19003,7 +19048,6 @@ msgstr "Jina kamili"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "Mfuko"
 
@@ -19083,7 +19127,7 @@ msgstr "Lengo la kuchangisha fedha"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
-#: churchit/cit_finances/onboarding_step/fund/fund.json:20
+#: churchit/cit_finances/onboarding_step/fund/fund.json:21
 #: churchit/cit_finances/sidebar/finances/finances.json:98
 msgid "Funds"
 msgstr "Mifuko"
@@ -19309,7 +19353,6 @@ msgstr "Imetolewa"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "Imetolewa na"
 
@@ -19354,6 +19397,7 @@ msgstr "Huipa kanisa lako tovuti yenye matukio yake, mahubiri na ukurasa wa kuto
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "Utoaji"
@@ -19377,10 +19421,11 @@ msgstr "Mipangilio ya utoaji inaendesha ukurasa wa umma wa /give, ikidhibiti mif
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "Taarifa za michango"
 
@@ -19882,7 +19927,7 @@ msgstr "Ficha kwenye saraka na kijarida"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "Nifiche kwenye saraka ya washirika"
 
@@ -20102,7 +20147,6 @@ msgstr "Kaya huunganisha utoaji wa kila mtu katika Familia kwenye taarifa moja."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "Taarifa ya kaya"
 
@@ -21435,13 +21479,13 @@ msgstr "Ondoka kwenye kikundi"
 msgid "Leave it empty on a site with one church."
 msgstr "Iache wazi kwenye tovuti yenye kanisa moja."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "Usinijumuishe katika vipengele vya AI vya kanisa"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "Niache nje ya saraka ya washirika, saraka ya kanisa iliyochapishwa, na siku za kuzaliwa na kumbukumbu za ndoa katika kijarida."
 
@@ -22676,7 +22720,6 @@ msgstr "Jumbe"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "Njia"
 
@@ -22732,7 +22775,7 @@ msgstr "Darasa la chini"
 #: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:70
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:73
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/cit_ministries/onboarding_step/ministry/ministry.json:20
+#: churchit/cit_ministries/onboarding_step/ministry/ministry.json:21
 #: churchit/cit_ministries/report/ministries/ministries.json:20
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:82
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:549
@@ -23166,7 +23209,7 @@ msgstr "Muziki"
 msgid "My Assignments"
 msgstr "Kazi nilizokabidhiwa"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "Taarifa zangu"
@@ -23727,7 +23770,6 @@ msgstr "Hakuna malipo yaliyokamilika yaliyopatikana kwa mchango huu."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "Hakuna michango iliyorekodiwa katika kipindi hiki."
 
@@ -25083,8 +25125,8 @@ msgstr "Wazi"
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
-msgid "Open <b>Churchit Features</b> and open the <b>Website Pages</b> section. Each page that Churchit puts on the website has a row. Clear <b>Enabled</b> on a row and save to take that page off the website. Visitors then get \"Page not found\", its form takes no new entries, and its links go from the menu, the footer, the member portal and the site map. Nothing is deleted. Tick Enabled again to bring the page back."
-msgstr "Fungua <b>Vipengele vya kanisa</b> na ufungue kifungu cha <b>Kurasa za tovuti</b>. Kila ukurasa ambao Churchit huweka kwenye tovuti una safu mlalo. Ondoa uteuzi wa <b>Imewezeshwa</b> kwenye safu mlalo na uhifadhi ili kuondoa ukurasa huo kwenye tovuti. Kisha wageni hupata \"Ukurasa haupatikani\", fomu yake haipokei maingizo mapya, na viungo vyake huondoka kwenye menyu, sehemu ya chini, lango la washirika na ramani ya tovuti. Hakuna kinachofutwa. Teua Imewezeshwa tena ili kurudisha ukurasa."
+msgid "Open <b>Churchit Features</b> and open the <b>Website Pages</b> section. Each page that Churchit puts on the website has a row. Clear <b>Enabled</b> on a row and save to take that page off the website. Visitors then get \"Page not found\", its form takes no new entries, and its links go from the menu, the footer, the member portal and the site map. Nothing is deleted. Tick Enabled again to bring the page back. The video <a href=\"https://www.youtube.com/watch?v=eYVa-C61IaY\">Removing or Adding Public Webpages in Churchit</a> shows how."
+msgstr "Fungua <b>Vipengele vya kanisa</b> na ufungue kifungu cha <b>Kurasa za tovuti</b>. Kila ukurasa ambao Churchit huweka kwenye tovuti una safu mlalo. Ondoa uteuzi wa <b>Imewezeshwa</b> kwenye safu mlalo na uhifadhi ili kuondoa ukurasa huo kwenye tovuti. Kisha wageni hupata \"Ukurasa haupatikani\", fomu yake haipokei maingizo mapya, na viungo vyake huondoka kwenye menyu, sehemu ya chini, lango la washirika na ramani ya tovuti. Hakuna kinachofutwa. Teua Imewezeshwa tena ili kurudisha ukurasa. Video <a href=\"https://www.youtube.com/watch?v=eYVa-C61IaY\">Removing or Adding Public Webpages in Churchit</a> inaonyesha jinsi ya kufanya hivyo."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Open <b>Question Sets</b> (in the Forms folder of the Settings sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
@@ -25881,7 +25923,7 @@ msgstr "Sarafu za senti 1"
 #: churchit/cit_people/sidebar/people/people.json:1328
 #: churchit/cit_people/workspace/people/people.json:23
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:52
-#: churchit/cit_setup/onboarding_step/person/person.json:20
+#: churchit/cit_setup/onboarding_step/person/person.json:21
 #: churchit/public/js/setup_wizard.js:56
 #: frontend/src/pages/groups/GroupPage.vue:177
 #: frontend/src/pages/groups/LeaderGroup.vue:94
@@ -26848,7 +26890,7 @@ msgstr "Hitaji la maombi (bila jina)"
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:107
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:50
-#: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:19
+#: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:20
 #: churchit/templates/print_formats/bulletin.html:182
 #: churchit/www/bulletins.html:33
 msgid "Prayer Requests"
@@ -27104,7 +27146,8 @@ msgstr "Mtu mkuu wa mawasiliano"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "Chapisha"
 
@@ -29029,11 +29072,11 @@ msgid "Sample Data"
 msgstr "Data ya mfano"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "Data ya mfano imeundwa."
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "Data ya mfano imeondolewa."
 
@@ -29063,7 +29106,7 @@ msgstr "Jumamosi"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -30173,13 +30216,13 @@ msgstr "Onyesha Tovuti ya Umma"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "Onyesha anwani"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "Onyesha siku ya kuzaliwa (siku na mwezi)"
 
@@ -30189,7 +30232,7 @@ msgstr "Onyesha za awali"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "Onyesha barua pepe"
 
@@ -30227,7 +30270,7 @@ msgstr "Onyesha pasi yetu"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "Onyesha simu"
 
@@ -31567,7 +31610,6 @@ msgstr "Namba ya utambulisho wa kodi"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "Namba ya kodi: {0}"
@@ -32687,7 +32729,7 @@ msgstr "Kanisa lililoshiriki rekodi hii. Rekodi hurudi kwa kanisa hili ikiwa ush
 msgid "The church uses AI now."
 msgstr "Kanisa linatumia AI sasa."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "Mfumo wa kanisa unaweza kutumia AI kuwasaidia wafanyakazi: muhtasari, rasimu za madokezo, maelezo ya ripoti na mapendekezo kwa mahitaji mapya."
 
@@ -33892,10 +33934,10 @@ msgstr "Tayari kuna chumba kiitwacho {0}. Kipe chumba hiki jina jingine."
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
-msgstr "Hakuna mtego. Churchit ni bure, isipokuwa gharama ya kuiweka kwenye seva. Msanidi wake wa kwanza alihuzunika kuona biashara zikipata faida kutokana na hitaji la makanisa la kujipanga. \"Mmepata bure, toeni bure\" (Mathayo 10:8): kanisa linaweza kujitegemeza kupitia michango na ukarimu wa washirika wake wenyewe."
+msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members. The video <a href=\"https://www.youtube.com/watch?v=9gQD0Vlp5pc\">Why Another Church Management App?</a> says more."
+msgstr "Hakuna mtego. Churchit ni bure, isipokuwa gharama ya kuiweka kwenye seva. Msanidi wake wa kwanza alihuzunika kuona biashara zikipata faida kutokana na hitaji la makanisa la kujipanga. \"Mmepata bure, toeni bure\" (Mathayo 10:8): kanisa linaweza kujitegemeza kupitia michango na ukarimu wa washirika wake wenyewe. Video <a href=\"https://www.youtube.com/watch?v=9gQD0Vlp5pc\">Why Another Church Management App?</a> inaeleza zaidi."
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "Bado hakuna kanisa. Unda rekodi ya kanisa kwanza."
 
@@ -34193,6 +34235,10 @@ msgstr "Fomu hii haiko wazi."
 msgid "This gift is also on row {0}."
 msgstr "Mchango huu uko pia kwenye safu mlalo {0}."
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "Taarifa hii ya michango si yako."
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "Kikundi hiki bado hakina kiongozi."
@@ -34431,10 +34477,6 @@ msgstr "Ripoti hii haionyeshi anwani ya barua pepe au namba ya simu isiyo sahihi
 #: churchit/portal/serving.py:157
 msgid "This request is not yours."
 msgstr "Ombi hili si lako."
-
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "Taarifa hii ya michango si yako."
 
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
@@ -35075,6 +35117,11 @@ msgstr "Ili kuonyesha nembo yako katika upau wa menyu, fungua kichupo cha <b>Nav
 msgid "To start fresh, click Delete All Data. It removes the sample records, the demo logins and every record you added."
 msgstr "Ili kuanza upya, bofya Futa data zote. Inaondoa rekodi za mfano, akaunti za majaribio na kila rekodi uliyoongeza."
 
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "To start, watch <a href=\"https://www.youtube.com/watch?v=CaWFSRaMyy8\">Setting up a Frappe development environment using Frappe Manager</a> on YouTube. <a href=\"https://www.youtube.com/watch?v=6BeXSwvApFA\">Development Stack</a> and <a href=\"https://www.youtube.com/watch?v=GrPRCNBQG2c\">Development Stack Cont.</a> explain the Frappe Framework that Churchit is built on."
+msgstr "Kuanza, tazama <a href=\"https://www.youtube.com/watch?v=CaWFSRaMyy8\">Setting up a Frappe development environment using Frappe Manager</a> kwenye YouTube. <a href=\"https://www.youtube.com/watch?v=6BeXSwvApFA\">Development Stack</a> na <a href=\"https://www.youtube.com/watch?v=GrPRCNBQG2c\">Development Stack Cont.</a> zinaeleza Frappe Framework ambayo Churchit imejengwa juu yake."
+
 #: churchit/cit_people/print_format/letter_of_transfer/letter_of_transfer.json:23
 msgid "To the Pastor and Congregation:"
 msgstr "Kwa Mchungaji na Waumini:"
@@ -35159,7 +35206,6 @@ msgstr "Jumla ya gharama"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "Jumla ya michango"
 
@@ -38070,7 +38116,7 @@ msgstr "Kanisa lako linaweka rekodi zake mbali na vipengele vya AI vya Churchit.
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "Nakala yako inabaki na maandishi yake Churchit inaposasishwa. Ili kupata maandishi mapya zaidi, rudufu arifa iliyokuja na Churchit tena. Risiti kwa kila mtoaji wa makusanyo ni mpangilio katika Mipangilio ya utoaji (tazama <a href=\"/desk/manual%3A-finances\">Mwongozo: Fedha</a>)."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "Taarifa zako zimehifadhiwa."
 
@@ -39668,7 +39714,7 @@ msgstr "Taarifa {0} ambazo hakuna mtoaji anayezihitaji tena zimefutwa."
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format

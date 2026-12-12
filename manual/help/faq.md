@@ -21,7 +21,7 @@ Open the form, click **...** at the top right and choose **Take the Tour**. The 
 
 **Where are Frappe's own tools?**
 
-Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The **Settings** sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in **Churchit Features**.
+Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The **Settings** sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in **Churchit Features**. The video [Hiding Modules in Churchit](https://www.youtube.com/watch?v=ASfTEzEMMZo) shows how.
 
 **What is in the sample data, and how do I remove it?**
 
@@ -41,4 +41,4 @@ Yes. Churchit comes in English, Spanish, Brazilian Portuguese, French, German, S
 
 **Why is Churchit free? Is there a catch?**
 
-There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. "Freely you have received; freely give" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members.
+There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. "Freely you have received; freely give" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members. The video [Why Another Church Management App?](https://www.youtube.com/watch?v=9gQD0Vlp5pc) says more.

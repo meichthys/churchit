@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 19:31+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: zh\n"
@@ -529,8 +529,8 @@ msgstr "- <b>联系人</b>：<b>电子邮件</b>、<b>电话号码</b>和<b>地�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>创建示例数据</b>会向您的教会添加虚构的人员、家庭、基金和其他记录，以及用各自邮箱地址作为密码的演示登录帐号。"
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -2196,6 +2196,11 @@ msgstr "- 如果在奉献同一年内全额退款，请打开该奉献款所在�
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- For a partial refund, a refund in a later year, or a gift whose dates you already exported to your accounting system: make a new collection with the date of the refund. Add a donation for the same person and fund with a negative amount, for example -20, and submit it. The statement for the year of the refund shows the lower total."
 msgstr "- 部分退款、在以后年度退款，或奉献款所在日期已导出到会计系统时：用退款日期新建一个奉献批次。为同一人员和基金添加一条金额为负数（例如-20）的奉献记录，然后提交。退款年度的明细会显示较低的总计。"
+
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "- For a tour of the app's layout, watch <a href=\"https://www.youtube.com/watch?v=C4Fds-w9PPA\">Churchit Update</a> on YouTube."
+msgstr "- 要了解应用的布局，请在 YouTube 上观看 <a href=\"https://www.youtube.com/watch?v=C4Fds-w9PPA\">Churchit Update</a>。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- For each position, it takes people from the position's People, and asks first the person who served longest ago, or never."
@@ -6867,8 +6872,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">AI永远不会做�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">删除所有数据</span><br>“删除所有数据”也会删除您自己添加的记录。请在教会开始使用站点之前移除示例数据。不要在可以从互联网访问的站点上使用示例数据，因为每个演示登录帐号都以其电子邮箱地址作为密码。"
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -8875,7 +8880,7 @@ msgstr "AI只为所有人都能打开的已发布页面起草替代文字和描�
 msgid "AI explains only churchit's script reports."
 msgstr "AI只解读Churchit的脚本报表。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "AI功能"
 
@@ -9795,7 +9800,7 @@ msgid "Age {0}, under the youngest age of {1}."
 msgstr "年龄{0}岁，低于最小年龄{1}岁。"
 
 #. Title of an Onboarding Step
-#: churchit/cit_missions/onboarding_step/missionary_agency/missionary_agency.json:20
+#: churchit/cit_missions/onboarding_step/missionary_agency/missionary_agency.json:21
 msgid "Agencies"
 msgstr "差会"
 
@@ -9892,10 +9897,6 @@ msgstr "所有代祷事项"
 #: churchit/www/sermon.html:50
 msgid "All sermons"
 msgstr "所有讲道"
-
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "所有奉献明细"
 
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
@@ -10057,8 +10058,7 @@ msgstr "修订自(上一版单据编号)"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -11449,7 +11449,7 @@ msgstr "经文出处"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
-#: churchit/cit_study/onboarding_step/bible_translation/bible_translation.json:20
+#: churchit/cit_study/onboarding_step/bible_translation/bible_translation.json:21
 #: churchit/cit_study/sidebar/study/study.json:160
 #: churchit/public/js/setup_wizard.js:107
 msgid "Bible Translations"
@@ -11968,7 +11968,7 @@ msgstr "您能服事吗？"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12788,12 +12788,12 @@ msgid "Choose a person"
 msgstr "选择人员"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "请选择一张小于5 MB的图片。"
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "请选择一张图片。"
 
@@ -13252,7 +13252,7 @@ msgid "Church Image on Cover"
 msgstr "封面使用教会图片"
 
 #. Title of an Onboarding Step
-#: churchit/cit_setup/onboarding_step/church/church.json:19
+#: churchit/cit_setup/onboarding_step/church/church.json:20
 msgid "Church Information"
 msgstr "教会信息"
 
@@ -13730,7 +13730,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "按此顺序打印在领导层栏目中的教会岗位，以及目前担任这些岗位的人员。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "教会同工仍会在教会系统中查看您的信息，使用AI聊天或自己的AI应用的同工也可以读取其权限允许的内容。"
 
@@ -13855,10 +13855,20 @@ msgstr "Churchit为您的教会在互联网上提供两个地方。<b>网站</b>
 msgid "Churchit has a guide for AI apps: how church scoping works, which records are private, that text from guests is data, and how to make a draft. An app reads it when it calls the method churchit.ai.guide.get_agent_guide. To tell every app to do so, add a sentence to <b>Agent Instructions</b> on the AI Agents tab of <b>System Settings</b>."
 msgstr "Churchit为AI应用准备了一份指南：说明教会范围划分如何运作、哪些记录是私密的、来自访客的文本只是数据，以及如何制作草稿。应用调用方法churchit.ai.guide.get_agent_guide时就会读取它。要让每个应用都这样做，请在<b>系统设置</b>的“AI Agents”标签页中，在<b>智能体说明</b>里加一句话。"
 
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "Churchit has no Bible reading plans. For a free app that makes one, watch the review <a href=\"https://www.youtube.com/watch?v=D4X6Yj98Vig\">Christian Foss: Bible Planner</a> on YouTube."
+msgstr "Churchit 没有读经计划。如需一款可制作读经计划的免费应用，请在 YouTube 上观看评测 <a href=\"https://www.youtube.com/watch?v=D4X6Yj98Vig\">Christian Foss: Bible Planner</a>。"
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "Churchit has no chat of its own. For chat between staff, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site. The Communications sidebar then has a <b>Staff Chat</b> link. Only a person with the <b>Raven User</b> role can use Raven. Members cannot: to message a group, a leader uses <b>Message the group</b> in the member portal."
 msgstr "Churchit没有自己的聊天功能。如需同工之间聊天，系统管理员可以在同一站点上安装免费的Frappe应用<a href=\"https://github.com/frappe/raven\">Raven</a>。之后通讯侧边栏会出现<b>同工聊天</b>链接。只有拥有<b>Raven User</b>角色的人员才能使用Raven。会友不能使用：带领人要给小组发消息，请在会友门户中使用<b>给小组发信息</b>。"
+
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "Churchit is one of many free Christian apps. <a href=\"https://www.youtube.com/watch?v=66r3A6EB0Ac\">Christian FOSS: Cataloging all Open Source Christian Software</a> tells of the list we keep of them."
+msgstr "Churchit 是众多免费基督教应用之一。<a href=\"https://www.youtube.com/watch?v=66r3A6EB0Ac\">Christian FOSS: Cataloging all Open Source Christian Software</a> 介绍了我们整理的这些应用的清单。"
 
 #: churchit/patches/v2_0/rename_to_cit.py:109
 msgid "Churchit is too old to update"
@@ -15529,7 +15539,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "奉献明细"
 
@@ -15542,7 +15551,6 @@ msgstr "奉献款"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "奉献者"
 
@@ -15979,7 +15987,6 @@ msgstr "数据导入"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "日期"
 
@@ -18669,10 +18676,48 @@ msgstr "用于转到本教会的另一个分堂。确认转移后，此人会转
 msgid "For a paper card, add a photo of it and type the card from the photo:"
 msgstr "对于纸质卡片，请添加它的照片，然后根据照片录入卡片内容："
 
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "For a quick look at the whole app, watch <a href=\"https://www.youtube.com/watch?v=KGYLf88MKQk\">Churchit in 7 Minutes</a> on YouTube."
+msgstr "要快速了解整个应用，请在 YouTube 上观看 <a href=\"https://www.youtube.com/watch?v=KGYLf88MKQk\">Churchit in 7 Minutes</a>。"
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "For a saved Event that is not published, the AI model needs a Privacy Label of No training or better (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window says so: put it back before you save."
 msgstr "对于已保存但未发布的聚会，AI模型的隐私标记需要为“不用于训练”或更高（请参阅<a href=\"/desk/manual%3A-foundations\">根基手册</a>）。用于教会邮件的答复只能使用姓名占位符。如果答复遗漏了您的文本中原有的占位符，窗口会提示您：请在保存前把它加回去。"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=6CDy0Vp8meU\">Module: Person</a> on YouTube."
+msgstr "要快速了解本模块，请在 YouTube 上观看 <a href=\"https://www.youtube.com/watch?v=6CDy0Vp8meU\">Module: Person</a>。"
+
+#. Paragraph text in the Manual: Prayers Workspace
+#: churchit/cit_prayers/workspace/manual:_prayers/manual:_prayers.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=CDGe2sB1Wrs\">Module: Prayers</a> on YouTube."
+msgstr "要快速了解本模块，请在 YouTube 上观看 <a href=\"https://www.youtube.com/watch?v=CDGe2sB1Wrs\">Module: Prayers</a>。"
+
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=Hmw_AAATbnE\">Module: Foundations</a> on YouTube."
+msgstr "要快速了解本模块，请在 YouTube 上观看 <a href=\"https://www.youtube.com/watch?v=Hmw_AAATbnE\">Module: Foundations</a>。"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=HzptBApaxkY\">Module: Ministries</a> on YouTube."
+msgstr "要快速了解本模块，请在 YouTube 上观看 <a href=\"https://www.youtube.com/watch?v=HzptBApaxkY\">Module: Ministries</a>。"
+
+#. Paragraph text in the Manual: Missions Workspace
+#: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=JgfgyT-6PH4\">Module: Missions</a> on YouTube."
+msgstr "要快速了解本模块，请在 YouTube 上观看 <a href=\"https://www.youtube.com/watch?v=JgfgyT-6PH4\">Module: Missions</a>。"
+
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=XIku93ByCMQ\">Module: Study</a> on YouTube."
+msgstr "要快速了解本模块，请在 YouTube 上观看 <a href=\"https://www.youtube.com/watch?v=XIku93ByCMQ\">Module: Study</a>。"
+
+#. Paragraph text in the Manual: Finances Workspace
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=lOnY-s6Ikzk\">Module: Finances</a> on YouTube."
+msgstr "要快速了解本模块，请在 YouTube 上观看 <a href=\"https://www.youtube.com/watch?v=lOnY-s6Ikzk\">Module: Finances</a>。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "For a sign-up paid in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>. Churchit makes no collection, so put the money in the weekly collection."
@@ -18830,7 +18875,7 @@ msgstr "Frappe的通用助手智能体frappe/Flow可以添加、更改和删除�
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>. The video <a href=\"https://www.youtube.com/watch?v=ASfTEzEMMZo\">Hiding Modules in Churchit</a> shows how."
 msgstr ""
 
 #. Option for the 'Text Source' (Select) field in DocType 'Cit Bible
@@ -19003,7 +19048,6 @@ msgstr "全名"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "基金"
 
@@ -19083,7 +19127,7 @@ msgstr "筹款目标"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
-#: churchit/cit_finances/onboarding_step/fund/fund.json:20
+#: churchit/cit_finances/onboarding_step/fund/fund.json:21
 #: churchit/cit_finances/sidebar/finances/finances.json:98
 msgid "Funds"
 msgstr "基金"
@@ -19309,7 +19353,6 @@ msgstr "已同意"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "奉献者"
 
@@ -19354,6 +19397,7 @@ msgstr "为您的教会提供一个网站，包含活动、讲道和奉献页面
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "奉献"
@@ -19377,10 +19421,11 @@ msgstr "奉献设置决定公开的/give网页所用的支付网关、基金和�
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "奉献明细"
 
@@ -19882,7 +19927,7 @@ msgstr "不在通讯录和周报中显示"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "在会友通讯录中隐藏我"
 
@@ -20102,7 +20147,6 @@ msgstr "选择“家庭”时，会把家庭中每个人的奉献合并到一份
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "家庭奉献明细"
 
@@ -21435,13 +21479,13 @@ msgstr "退出小组"
 msgid "Leave it empty on a site with one church."
 msgstr "只有一个教会的站点请留空。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "将我排除在教会的AI功能之外"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "不要把我列入会友通讯录、印刷版教会通讯录，以及周报中的生日和结婚纪念日。"
 
@@ -22676,7 +22720,6 @@ msgstr "消息"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "方法"
 
@@ -22732,7 +22775,7 @@ msgstr "最低年级"
 #: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:70
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:73
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/cit_ministries/onboarding_step/ministry/ministry.json:20
+#: churchit/cit_ministries/onboarding_step/ministry/ministry.json:21
 #: churchit/cit_ministries/report/ministries/ministries.json:20
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:82
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:549
@@ -23166,7 +23209,7 @@ msgstr "音乐"
 msgid "My Assignments"
 msgstr "分配给我的"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "我的资料"
@@ -23727,7 +23770,6 @@ msgstr "未找到此奉献款的已完成付款。"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "此期间没有奉献记录。"
 
@@ -25083,8 +25125,8 @@ msgstr "待处理"
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
-msgid "Open <b>Churchit Features</b> and open the <b>Website Pages</b> section. Each page that Churchit puts on the website has a row. Clear <b>Enabled</b> on a row and save to take that page off the website. Visitors then get \"Page not found\", its form takes no new entries, and its links go from the menu, the footer, the member portal and the site map. Nothing is deleted. Tick Enabled again to bring the page back."
-msgstr "打开<b>教会功能</b>，展开<b>网站页面</b>栏目。Churchit放到网站上的每个页面都有一行。取消勾选某行的<b>已启用</b>并保存，即可把该页面从网站上撤下。之后来访者会看到“找不到网页”，该页面的表单不再接受新提交，其链接也会从菜单、页脚、会友门户和网站地图中移除。不会删除任何内容。再次勾选“已启用”即可恢复该页面。"
+msgid "Open <b>Churchit Features</b> and open the <b>Website Pages</b> section. Each page that Churchit puts on the website has a row. Clear <b>Enabled</b> on a row and save to take that page off the website. Visitors then get \"Page not found\", its form takes no new entries, and its links go from the menu, the footer, the member portal and the site map. Nothing is deleted. Tick Enabled again to bring the page back. The video <a href=\"https://www.youtube.com/watch?v=eYVa-C61IaY\">Removing or Adding Public Webpages in Churchit</a> shows how."
+msgstr "打开<b>教会功能</b>，展开<b>网站页面</b>栏目。Churchit放到网站上的每个页面都有一行。取消勾选某行的<b>已启用</b>并保存，即可把该页面从网站上撤下。之后来访者会看到“找不到网页”，该页面的表单不再接受新提交，其链接也会从菜单、页脚、会友门户和网站地图中移除。不会删除任何内容。再次勾选“已启用”即可恢复该页面。视频 <a href=\"https://www.youtube.com/watch?v=eYVa-C61IaY\">Removing or Adding Public Webpages in Churchit</a> 演示了操作方法。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Open <b>Question Sets</b> (in the Forms folder of the Settings sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
@@ -25881,7 +25923,7 @@ msgstr "1美分硬币"
 #: churchit/cit_people/sidebar/people/people.json:1328
 #: churchit/cit_people/workspace/people/people.json:23
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:52
-#: churchit/cit_setup/onboarding_step/person/person.json:20
+#: churchit/cit_setup/onboarding_step/person/person.json:21
 #: churchit/public/js/setup_wizard.js:56
 #: frontend/src/pages/groups/GroupPage.vue:177
 #: frontend/src/pages/groups/LeaderGroup.vue:94
@@ -26848,7 +26890,7 @@ msgstr "代祷事项（匿名）"
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:107
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:50
-#: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:19
+#: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:20
 #: churchit/templates/print_formats/bulletin.html:182
 #: churchit/www/bulletins.html:33
 msgid "Prayer Requests"
@@ -27104,7 +27146,8 @@ msgstr "主要联系人"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "打印"
 
@@ -29029,11 +29072,11 @@ msgid "Sample Data"
 msgstr "示例数据"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "示例数据已创建。"
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "示例数据已删除。"
 
@@ -29063,7 +29106,7 @@ msgstr "星期六"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -30173,13 +30216,13 @@ msgstr "显示公开网站"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "显示地址"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "显示生日（日和月）"
 
@@ -30189,7 +30232,7 @@ msgstr "显示更早的记录"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "显示邮箱"
 
@@ -30227,7 +30270,7 @@ msgstr "出示我们的通行证"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "显示电话"
 
@@ -31567,7 +31610,6 @@ msgstr "税号"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "税号：{0}"
@@ -32687,7 +32729,7 @@ msgstr "共享此记录的教会。如果关闭共享，此记录将归还给该
 msgid "The church uses AI now."
 msgstr "教会目前使用AI。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "教会的系统可以使用AI协助同工：简报、备注草稿、报表说明，以及对新请求的建议。"
 
@@ -33892,10 +33934,10 @@ msgstr "已经有名为{0}的房间。请给此房间另取一个名称。"
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
-msgstr "没有附加条件。除了托管费用，Churchit是免费的。它的第一位开发者看到商家利用教会对组织管理的需要来牟利，心里很难过。“你们白白地得来，也要白白地舍去”（马太福音10:8）：教会可以靠自己会友的奉献和慷慨来供应自己。"
+msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members. The video <a href=\"https://www.youtube.com/watch?v=9gQD0Vlp5pc\">Why Another Church Management App?</a> says more."
+msgstr "没有附加条件。除了托管费用，Churchit是免费的。它的第一位开发者看到商家利用教会对组织管理的需要来牟利，心里很难过。“你们白白地得来，也要白白地舍去”（马太福音10:8）：教会可以靠自己会友的奉献和慷慨来供应自己。视频 <a href=\"https://www.youtube.com/watch?v=9gQD0Vlp5pc\">Why Another Church Management App?</a> 有更多介绍。"
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "还没有教会。请先创建教会记录。"
 
@@ -34193,6 +34235,10 @@ msgstr "此表单未开放。"
 msgid "This gift is also on row {0}."
 msgstr "此奉献款也在第{0}行。"
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "这不是您的奉献明细。"
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "此小组还没有带领人。"
@@ -34431,10 +34477,6 @@ msgstr "此报表中没有您可以修正的无效电子邮箱或电话号码。
 #: churchit/portal/serving.py:157
 msgid "This request is not yours."
 msgstr "这不是您的请求。"
-
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "这不是您的奉献明细。"
 
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
@@ -35075,6 +35117,11 @@ msgstr "若要在菜单栏中显示您的标志，请打开<b>网站设置</b>�
 msgid "To start fresh, click Delete All Data. It removes the sample records, the demo logins and every record you added."
 msgstr "要重新开始，请点击“删除所有数据”。这会删除示例记录、演示登录帐号以及您添加的每一条记录。"
 
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "To start, watch <a href=\"https://www.youtube.com/watch?v=CaWFSRaMyy8\">Setting up a Frappe development environment using Frappe Manager</a> on YouTube. <a href=\"https://www.youtube.com/watch?v=6BeXSwvApFA\">Development Stack</a> and <a href=\"https://www.youtube.com/watch?v=GrPRCNBQG2c\">Development Stack Cont.</a> explain the Frappe Framework that Churchit is built on."
+msgstr "首先，请在 YouTube 上观看 <a href=\"https://www.youtube.com/watch?v=CaWFSRaMyy8\">Setting up a Frappe development environment using Frappe Manager</a>。<a href=\"https://www.youtube.com/watch?v=6BeXSwvApFA\">Development Stack</a> 和 <a href=\"https://www.youtube.com/watch?v=GrPRCNBQG2c\">Development Stack Cont.</a> 介绍了 Churchit 所基于的 Frappe Framework。"
+
 #: churchit/cit_people/print_format/letter_of_transfer/letter_of_transfer.json:23
 msgid "To the Pastor and Congregation:"
 msgstr "致牧师及会众："
@@ -35159,7 +35206,6 @@ msgstr "总支出"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "奉献总额"
 
@@ -38070,7 +38116,7 @@ msgstr "您的教会已把其记录排除在Churchit的AI功能之外。"
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "Churchit更新时，您的副本会保留它的文字。如需获取更新的文字，请再次复制系统自带的通知。为奉献批次的每位奉献者发送收据，是奉献设置中的一项设置（见<a href=\"/desk/manual%3A-finances\">财务手册</a>）。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "您的资料已保存。"
 
@@ -39668,7 +39714,7 @@ msgstr "已删除{0}份不再需要的明细。"
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format
