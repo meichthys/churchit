@@ -10,3 +10,5 @@ sidebar_position: 2
 - If a Frappe page, such as Email Account, opens with a dock that you do not know, click the church icon at the top of that dock to go back to Churchit.
 
 - Click **...**, then **Take the Tour**, on a form to see its main fields one by one.
+
+- For a tour of the app's layout, watch [Churchit Update](https://www.youtube.com/watch?v=C4Fds-w9PPA) on YouTube.

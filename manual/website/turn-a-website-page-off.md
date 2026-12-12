@@ -3,7 +3,7 @@ title: Turn a Website Page Off
 emoji: 🔌
 sidebar_position: 8
 ---
-Open **Churchit Features** and open the **Website Pages** section. Each page that Churchit puts on the website has a row. Clear **Enabled** on a row and save to take that page off the website. Visitors then get "Page not found", its form takes no new entries, and its links go from the menu, the footer, the member portal and the site map. Nothing is deleted. Tick Enabled again to bring the page back.
+Open **Churchit Features** and open the **Website Pages** section. Each page that Churchit puts on the website has a row. Clear **Enabled** on a row and save to take that page off the website. Visitors then get "Page not found", its form takes no new entries, and its links go from the menu, the footer, the member portal and the site map. Nothing is deleted. Tick Enabled again to bring the page back. The video [Removing or Adding Public Webpages in Churchit](https://www.youtube.com/watch?v=eYVa-C61IaY) shows how.
 
 - When you turn off a module in Churchit Features, its website pages go too. For example, with Study off, the sermon pages, the podcast, the Bible and Bible Memory are off.
 

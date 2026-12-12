@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 19:31+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: ko\n"
@@ -529,8 +529,8 @@ msgstr "- <b>연락처</b>: <b>이메일</b>, <b>전화번호</b>, <b>주소</b>
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>샘플 데이터 생성</b>는 가상의 교인, 가족, 기금 등의 기록을 교회에 추가하고, 이메일 주소를 비밀번호로 쓰는 데모 로그인도 추가합니다."
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -2196,6 +2196,11 @@ msgstr "- 헌금한 해와 같은 해에 전액 환불하려면, 그 헌금의 �
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- For a partial refund, a refund in a later year, or a gift whose dates you already exported to your accounting system: make a new collection with the date of the refund. Add a donation for the same person and fund with a negative amount, for example -20, and submit it. The statement for the year of the refund shows the lower total."
 msgstr "- 일부 환불, 다음 해 이후의 환불, 또는 이미 회계 시스템으로 내보낸 날짜의 헌금은 환불 날짜로 새 헌금 집계를 만드십시오. 같은 교인과 기금으로 음수 금액(예: -20)의 헌금 기록을 추가하고 제출하십시오. 환불한 해의 내역서에 줄어든 합계가 표시됩니다."
+
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "- For a tour of the app's layout, watch <a href=\"https://www.youtube.com/watch?v=C4Fds-w9PPA\">Churchit Update</a> on YouTube."
+msgstr "- 앱의 화면 구성을 둘러보려면 YouTube에서 <a href=\"https://www.youtube.com/watch?v=C4Fds-w9PPA\">Churchit Update</a> 동영상을 보세요."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- For each position, it takes people from the position's People, and asks first the person who served longest ago, or never."
@@ -6867,8 +6872,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">AI가 절대 하�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">모든 데이터 삭제</span><br>모든 데이터 삭제는 직접 추가한 기록도 삭제합니다. 교회가 사이트를 사용하기 시작하기 전에 샘플 데이터를 제거하십시오. 인터넷에서 접속할 수 있는 사이트에서는 샘플 데이터를 사용하지 마십시오. 각 데모 로그인의 비밀번호가 그 이메일 주소이기 때문입니다."
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -8875,7 +8880,7 @@ msgstr "AI는 누구나 열 수 있는 게시된 페이지에 대해서만 대�
 msgid "AI explains only churchit's script reports."
 msgstr "AI는 churchit의 스크립트 보고서만 설명합니다."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "AI 기능"
 
@@ -9795,7 +9800,7 @@ msgid "Age {0}, under the youngest age of {1}."
 msgstr "나이 {0}세, 최소 나이 {1}세보다 어립니다."
 
 #. Title of an Onboarding Step
-#: churchit/cit_missions/onboarding_step/missionary_agency/missionary_agency.json:20
+#: churchit/cit_missions/onboarding_step/missionary_agency/missionary_agency.json:21
 msgid "Agencies"
 msgstr "선교 단체"
 
@@ -9892,10 +9897,6 @@ msgstr "모든 기도 요청"
 #: churchit/www/sermon.html:50
 msgid "All sermons"
 msgstr "모든 설교"
-
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "모든 내역서"
 
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
@@ -10057,8 +10058,7 @@ msgstr "수정 원본"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -11449,7 +11449,7 @@ msgstr "성경 구절"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
-#: churchit/cit_study/onboarding_step/bible_translation/bible_translation.json:20
+#: churchit/cit_study/onboarding_step/bible_translation/bible_translation.json:21
 #: churchit/cit_study/sidebar/study/study.json:160
 #: churchit/public/js/setup_wizard.js:107
 msgid "Bible Translations"
@@ -11968,7 +11968,7 @@ msgstr "봉사할 수 있습니까?"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12788,12 +12788,12 @@ msgid "Choose a person"
 msgstr "교인 선택"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "5 MB 미만의 사진을 선택하십시오."
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "사진을 선택하십시오."
 
@@ -13252,7 +13252,7 @@ msgid "Church Image on Cover"
 msgstr "표지의 교회 이미지"
 
 #. Title of an Onboarding Step
-#: churchit/cit_setup/onboarding_step/church/church.json:19
+#: churchit/cit_setup/onboarding_step/church/church.json:20
 msgid "Church Information"
 msgstr "교회 정보"
 
@@ -13730,7 +13730,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "섬기는 사람들 섹션에 이 순서대로 인쇄되는 교회 직책입니다. 현재 그 직책을 맡은 사람도 함께 인쇄됩니다."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "교회 직원은 여전히 교회 시스템에서 본인의 정보를 볼 수 있으며, AI 채팅이나 직원 개인의 AI 앱을 사용하는 직원은 각자의 권한이 허용하는 정보를 읽을 수 있습니다."
 
@@ -13855,10 +13855,20 @@ msgstr "Churchit은 교회에 인터넷상의 두 공간을 제공합니다. <b>
 msgid "Churchit has a guide for AI apps: how church scoping works, which records are private, that text from guests is data, and how to make a draft. An app reads it when it calls the method churchit.ai.guide.get_agent_guide. To tell every app to do so, add a sentence to <b>Agent Instructions</b> on the AI Agents tab of <b>System Settings</b>."
 msgstr "Churchit에는 AI 앱을 위한 안내서가 있습니다. 교회 범위 지정이 어떻게 작동하는지, 어떤 기록이 비공개인지, 게스트가 보낸 텍스트는 데이터일 뿐이라는 점, 초안을 만드는 방법을 설명합니다. 앱은 churchit.ai.guide.get_agent_guide 메서드를 호출할 때 이 안내서를 읽습니다. 모든 앱이 이렇게 하도록 하려면 <b>시스템 설정</b>의 AI 에이전트 탭에 있는 <b>에이전트 지침</b>에 문장을 하나 추가하십시오."
 
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "Churchit has no Bible reading plans. For a free app that makes one, watch the review <a href=\"https://www.youtube.com/watch?v=D4X6Yj98Vig\">Christian Foss: Bible Planner</a> on YouTube."
+msgstr "Churchit에는 성경 읽기 계획이 없습니다. 읽기 계획을 만드는 무료 앱은 YouTube의 리뷰 <a href=\"https://www.youtube.com/watch?v=D4X6Yj98Vig\">Christian Foss: Bible Planner</a>에서 볼 수 있습니다."
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "Churchit has no chat of its own. For chat between staff, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site. The Communications sidebar then has a <b>Staff Chat</b> link. Only a person with the <b>Raven User</b> role can use Raven. Members cannot: to message a group, a leader uses <b>Message the group</b> in the member portal."
 msgstr "Churchit에는 자체 채팅이 없습니다. 직원 간 채팅을 위해 시스템 관리자가 무료 Frappe 앱인 <a href=\"https://github.com/frappe/raven\">Raven</a>을 같은 사이트에 설치할 수 있습니다. 그러면 소통 사이드바에 <b>직원 채팅</b> 링크가 생깁니다. <b>Raven User</b> 역할이 있는 사람만 Raven을 사용할 수 있습니다. 교인은 사용할 수 없습니다. 그룹에 메시지를 보내려면 리더가 교인 포털에서 <b>그룹에 메시지 보내기</b>를 사용합니다."
+
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "Churchit is one of many free Christian apps. <a href=\"https://www.youtube.com/watch?v=66r3A6EB0Ac\">Christian FOSS: Cataloging all Open Source Christian Software</a> tells of the list we keep of them."
+msgstr "Churchit은 여러 무료 기독교 앱 중 하나입니다. <a href=\"https://www.youtube.com/watch?v=66r3A6EB0Ac\">Christian FOSS: Cataloging all Open Source Christian Software</a> 동영상에서 저희가 관리하는 그 목록을 소개합니다."
 
 #: churchit/patches/v2_0/rename_to_cit.py:109
 msgid "Churchit is too old to update"
@@ -15529,7 +15539,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "헌금 증명서"
 
@@ -15542,7 +15551,6 @@ msgstr "헌금 내역"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "헌금자"
 
@@ -15979,7 +15987,6 @@ msgstr "데이터 가져오기"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "날짜"
 
@@ -18669,10 +18676,48 @@ msgstr "이 교회의 다른 지교회로 옮길 때 사용합니다. 이명을 
 msgid "For a paper card, add a photo of it and type the card from the photo:"
 msgstr "종이 카드는 사진을 추가한 다음 사진을 보고 카드 내용을 입력하십시오:"
 
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "For a quick look at the whole app, watch <a href=\"https://www.youtube.com/watch?v=KGYLf88MKQk\">Churchit in 7 Minutes</a> on YouTube."
+msgstr "앱 전체를 빠르게 살펴보려면 YouTube에서 <a href=\"https://www.youtube.com/watch?v=KGYLf88MKQk\">Churchit in 7 Minutes</a> 동영상을 보세요."
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "For a saved Event that is not published, the AI model needs a Privacy Label of No training or better (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window says so: put it back before you save."
 msgstr "게시되지 않은 저장된 행사에는 AI 모델의 개인정보 라벨이 학습 안 함 이상이어야 합니다(<a href=\"/desk/manual%3A-foundations\">기본 정보 매뉴얼</a> 참조). 교회 이메일에 대한 답변에는 이름 자리 표시자만 쓸 수 있습니다. 원래 글에 있던 자리 표시자가 답변에서 빠지면 창에 그 내용이 표시됩니다. 저장하기 전에 다시 넣으십시오."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=6CDy0Vp8meU\">Module: Person</a> on YouTube."
+msgstr "모듈을 간단히 둘러보려면 YouTube에서 <a href=\"https://www.youtube.com/watch?v=6CDy0Vp8meU\">Module: Person</a> 동영상을 보세요."
+
+#. Paragraph text in the Manual: Prayers Workspace
+#: churchit/cit_prayers/workspace/manual:_prayers/manual:_prayers.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=CDGe2sB1Wrs\">Module: Prayers</a> on YouTube."
+msgstr "모듈을 간단히 둘러보려면 YouTube에서 <a href=\"https://www.youtube.com/watch?v=CDGe2sB1Wrs\">Module: Prayers</a> 동영상을 보세요."
+
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=Hmw_AAATbnE\">Module: Foundations</a> on YouTube."
+msgstr "모듈을 간단히 둘러보려면 YouTube에서 <a href=\"https://www.youtube.com/watch?v=Hmw_AAATbnE\">Module: Foundations</a> 동영상을 보세요."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=HzptBApaxkY\">Module: Ministries</a> on YouTube."
+msgstr "모듈을 간단히 둘러보려면 YouTube에서 <a href=\"https://www.youtube.com/watch?v=HzptBApaxkY\">Module: Ministries</a> 동영상을 보세요."
+
+#. Paragraph text in the Manual: Missions Workspace
+#: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=JgfgyT-6PH4\">Module: Missions</a> on YouTube."
+msgstr "모듈을 간단히 둘러보려면 YouTube에서 <a href=\"https://www.youtube.com/watch?v=JgfgyT-6PH4\">Module: Missions</a> 동영상을 보세요."
+
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=XIku93ByCMQ\">Module: Study</a> on YouTube."
+msgstr "모듈을 간단히 둘러보려면 YouTube에서 <a href=\"https://www.youtube.com/watch?v=XIku93ByCMQ\">Module: Study</a> 동영상을 보세요."
+
+#. Paragraph text in the Manual: Finances Workspace
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=lOnY-s6Ikzk\">Module: Finances</a> on YouTube."
+msgstr "모듈을 간단히 둘러보려면 YouTube에서 <a href=\"https://www.youtube.com/watch?v=lOnY-s6Ikzk\">Module: Finances</a> 동영상을 보세요."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "For a sign-up paid in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>. Churchit makes no collection, so put the money in the weekly collection."
@@ -18830,7 +18875,7 @@ msgstr "Frappe의 일반 도우미 에이전트인 frappe/Flow는 해당 사람�
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>. The video <a href=\"https://www.youtube.com/watch?v=ASfTEzEMMZo\">Hiding Modules in Churchit</a> shows how."
 msgstr ""
 
 #. Option for the 'Text Source' (Select) field in DocType 'Cit Bible
@@ -19003,7 +19048,6 @@ msgstr "전체 이름"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "기금"
 
@@ -19083,7 +19127,7 @@ msgstr "모금 목표"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
-#: churchit/cit_finances/onboarding_step/fund/fund.json:20
+#: churchit/cit_finances/onboarding_step/fund/fund.json:21
 #: churchit/cit_finances/sidebar/finances/finances.json:98
 msgid "Funds"
 msgstr "기금"
@@ -19309,7 +19353,6 @@ msgstr "동의함"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "헌금자"
 
@@ -19354,6 +19397,7 @@ msgstr "교회에 행사, 설교, 헌금 페이지가 있는 웹사이트를 만
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "헌금"
@@ -19377,10 +19421,11 @@ msgstr "헌금 설정은 공개 /give 웹 페이지를 구동하며 게이트웨
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "헌금 내역서"
 
@@ -19882,7 +19927,7 @@ msgstr "요람 및 주보에서 숨기기"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "교인 요람에서 내 정보 숨기기"
 
@@ -20102,7 +20147,6 @@ msgstr "가정을 선택하면 한 가족 구성원 모두의 헌금을 하나�
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "가정 단위 내역서"
 
@@ -21435,13 +21479,13 @@ msgstr "그룹 나가기"
 msgid "Leave it empty on a site with one church."
 msgstr "교회가 하나뿐인 사이트에서는 비워 두십시오."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "교회 AI 기능에서 나를 제외"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "교인 요람, 인쇄된 교회 요람, 주보의 생일 및 결혼기념일에서 저를 제외합니다."
 
@@ -22676,7 +22720,6 @@ msgstr "메시지"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "결제 수단"
 
@@ -22732,7 +22775,7 @@ msgstr "최소 학년"
 #: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:70
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:73
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/cit_ministries/onboarding_step/ministry/ministry.json:20
+#: churchit/cit_ministries/onboarding_step/ministry/ministry.json:21
 #: churchit/cit_ministries/report/ministries/ministries.json:20
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:82
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:549
@@ -23166,7 +23209,7 @@ msgstr "음악"
 msgid "My Assignments"
 msgstr "내 배정"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "내 정보"
@@ -23727,7 +23770,6 @@ msgstr "이 헌금에 대해 완료된 결제를 찾지 못했습니다."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "이 기간에 기록된 헌금이 없습니다."
 
@@ -25083,8 +25125,8 @@ msgstr "열림"
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
-msgid "Open <b>Churchit Features</b> and open the <b>Website Pages</b> section. Each page that Churchit puts on the website has a row. Clear <b>Enabled</b> on a row and save to take that page off the website. Visitors then get \"Page not found\", its form takes no new entries, and its links go from the menu, the footer, the member portal and the site map. Nothing is deleted. Tick Enabled again to bring the page back."
-msgstr "<b>교회 기능</b>을 열고 <b>웹사이트 페이지</b> 섹션을 여십시오. Churchit이 웹사이트에 올리는 각 페이지마다 행이 하나씩 있습니다. 페이지를 웹사이트에서 내리려면 해당 행의 <b>사용</b> 체크를 해제하고 저장하십시오. 그러면 방문자에게 \"페이지를 찾을 수 없습니다\"가 표시되고, 그 페이지의 양식은 새 입력을 받지 않으며, 메뉴, 바닥글, 교인 포털, 사이트맵에서 그 페이지의 링크가 사라집니다. 아무것도 삭제되지 않습니다. 페이지를 되살리려면 사용을 다시 체크하십시오."
+msgid "Open <b>Churchit Features</b> and open the <b>Website Pages</b> section. Each page that Churchit puts on the website has a row. Clear <b>Enabled</b> on a row and save to take that page off the website. Visitors then get \"Page not found\", its form takes no new entries, and its links go from the menu, the footer, the member portal and the site map. Nothing is deleted. Tick Enabled again to bring the page back. The video <a href=\"https://www.youtube.com/watch?v=eYVa-C61IaY\">Removing or Adding Public Webpages in Churchit</a> shows how."
+msgstr "<b>교회 기능</b>을 열고 <b>웹사이트 페이지</b> 섹션을 여십시오. Churchit이 웹사이트에 올리는 각 페이지마다 행이 하나씩 있습니다. 페이지를 웹사이트에서 내리려면 해당 행의 <b>사용</b> 체크를 해제하고 저장하십시오. 그러면 방문자에게 \"페이지를 찾을 수 없습니다\"가 표시되고, 그 페이지의 양식은 새 입력을 받지 않으며, 메뉴, 바닥글, 교인 포털, 사이트맵에서 그 페이지의 링크가 사라집니다. 아무것도 삭제되지 않습니다. 페이지를 되살리려면 사용을 다시 체크하십시오. <a href=\"https://www.youtube.com/watch?v=eYVa-C61IaY\">Removing or Adding Public Webpages in Churchit</a> 동영상에서 방법을 볼 수 있습니다."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Open <b>Question Sets</b> (in the Forms folder of the Settings sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
@@ -25881,7 +25923,7 @@ msgstr "1센트 동전"
 #: churchit/cit_people/sidebar/people/people.json:1328
 #: churchit/cit_people/workspace/people/people.json:23
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:52
-#: churchit/cit_setup/onboarding_step/person/person.json:20
+#: churchit/cit_setup/onboarding_step/person/person.json:21
 #: churchit/public/js/setup_wizard.js:56
 #: frontend/src/pages/groups/GroupPage.vue:177
 #: frontend/src/pages/groups/LeaderGroup.vue:94
@@ -26848,7 +26890,7 @@ msgstr "기도 요청(익명)"
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:107
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:50
-#: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:19
+#: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:20
 #: churchit/templates/print_formats/bulletin.html:182
 #: churchit/www/bulletins.html:33
 msgid "Prayer Requests"
@@ -27104,7 +27146,8 @@ msgstr "대표 연락인"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "인쇄"
 
@@ -29029,11 +29072,11 @@ msgid "Sample Data"
 msgstr "샘플 데이터"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "샘플 데이터가 생성되었습니다."
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "샘플 데이터가 삭제되었습니다."
 
@@ -29063,7 +29106,7 @@ msgstr "토요일"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -30173,13 +30216,13 @@ msgstr "공개 웹사이트 표시"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "주소 표시"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "생일 표시(월, 일)"
 
@@ -30189,7 +30232,7 @@ msgstr "이전 기록 보기"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "이메일 표시"
 
@@ -30227,7 +30270,7 @@ msgstr "우리 가정 패스 보기"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "전화번호 표시"
 
@@ -31567,7 +31610,6 @@ msgstr "납세자 번호"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "고유번호: {0}"
@@ -32687,7 +32729,7 @@ msgstr "이 기록을 공유한 교회입니다. 공유를 끄면 기록이 이 
 msgid "The church uses AI now."
 msgstr "교회는 현재 AI를 사용하고 있습니다."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "교회 시스템은 AI를 사용하여 직원을 도울 수 있습니다: 브리핑, 메모 초안, 보고서 설명, 새 요청에 대한 제안."
 
@@ -33892,10 +33934,10 @@ msgstr "{0}(이)라는 장소가 이미 있습니다. 이 장소에 다른 이�
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
-msgstr "숨은 조건은 없습니다. Churchit은 호스팅 비용 외에는 무료입니다. 첫 개발자는 교회가 체계적으로 운영되어야 하는 필요를 이용해 기업들이 이익을 얻는 것을 보고 마음 아파했습니다. \"너희가 거저 받았으니 거저 주어라\"(마태복음 10:8): 교회는 자기 교인들의 헌금과 너그러운 나눔으로 스스로를 꾸려 갈 수 있습니다."
+msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members. The video <a href=\"https://www.youtube.com/watch?v=9gQD0Vlp5pc\">Why Another Church Management App?</a> says more."
+msgstr "숨은 조건은 없습니다. Churchit은 호스팅 비용 외에는 무료입니다. 첫 개발자는 교회가 체계적으로 운영되어야 하는 필요를 이용해 기업들이 이익을 얻는 것을 보고 마음 아파했습니다. \"너희가 거저 받았으니 거저 주어라\"(마태복음 10:8): 교회는 자기 교인들의 헌금과 너그러운 나눔으로 스스로를 꾸려 갈 수 있습니다. <a href=\"https://www.youtube.com/watch?v=9gQD0Vlp5pc\">Why Another Church Management App?</a> 동영상에서 더 자세히 들을 수 있습니다."
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "아직 교회가 없습니다. 먼저 교회 기록을 만드십시오."
 
@@ -34193,6 +34235,10 @@ msgstr "이 양식은 열려 있지 않습니다."
 msgid "This gift is also on row {0}."
 msgstr "이 헌금은 {0}행에도 있습니다."
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "이 헌금 내역서는 본인의 것이 아닙니다."
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "이 그룹에는 아직 리더가 없습니다."
@@ -34431,10 +34477,6 @@ msgstr "이 보고서에는 수정할 수 있는 잘못된 이메일 주소나 �
 #: churchit/portal/serving.py:157
 msgid "This request is not yours."
 msgstr "이 요청은 본인의 요청이 아닙니다."
-
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "이 헌금 내역서는 본인의 것이 아닙니다."
 
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
@@ -35075,6 +35117,11 @@ msgstr "메뉴 바에 로고를 표시하려면 <b>웹사이트 설정</b>의 <b
 msgid "To start fresh, click Delete All Data. It removes the sample records, the demo logins and every record you added."
 msgstr "새로 시작하려면 모든 데이터 삭제를 클릭하십시오. 샘플 기록, 데모 로그인, 그리고 사용자가 추가한 모든 기록이 삭제됩니다."
 
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "To start, watch <a href=\"https://www.youtube.com/watch?v=CaWFSRaMyy8\">Setting up a Frappe development environment using Frappe Manager</a> on YouTube. <a href=\"https://www.youtube.com/watch?v=6BeXSwvApFA\">Development Stack</a> and <a href=\"https://www.youtube.com/watch?v=GrPRCNBQG2c\">Development Stack Cont.</a> explain the Frappe Framework that Churchit is built on."
+msgstr "시작하려면 YouTube에서 <a href=\"https://www.youtube.com/watch?v=CaWFSRaMyy8\">Setting up a Frappe development environment using Frappe Manager</a> 동영상을 보세요. <a href=\"https://www.youtube.com/watch?v=6BeXSwvApFA\">Development Stack</a> 및 <a href=\"https://www.youtube.com/watch?v=GrPRCNBQG2c\">Development Stack Cont.</a> 동영상은 Churchit의 기반인 Frappe Framework를 설명합니다."
+
 #: churchit/cit_people/print_format/letter_of_transfer/letter_of_transfer.json:23
 msgid "To the Pastor and Congregation:"
 msgstr "목사님과 회중 여러분께:"
@@ -35159,7 +35206,6 @@ msgstr "총 지출"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "헌금 합계"
 
@@ -38070,7 +38116,7 @@ msgstr "소속 교회가 churchit의 AI 기능에서 교회 기록을 제외하�
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "복사한 알림은 Churchit이 업데이트되어도 문구가 그대로 유지됩니다. 새 문구를 받으려면 기본 제공 알림을 다시 복제하십시오. 헌금 집계의 각 헌금자에게 보내는 영수증은 헌금 설정에서 설정합니다(<a href=\"/desk/manual%3A-finances\">재정 매뉴얼</a> 참조)."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "정보가 저장되었습니다."
 
@@ -39668,7 +39714,7 @@ msgstr "더 이상 어떤 헌금자에게도 필요하지 않은 내역서 {0}�
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format

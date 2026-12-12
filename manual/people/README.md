@@ -5,6 +5,8 @@ desk_title: 👥People Manual
 ---
 The People module is the heart of Churchit: it keeps every person and family your church knows, from the first-time visitor to the longtime member. Use it to keep contact details up to date, organize small groups, welcome and follow up visitors, care for people in need, and print the church directory.
 
+For a short tour of the module, watch [Module: Person](https://www.youtube.com/watch?v=6CDy0Vp8meU) on YouTube.
+
 Church Office users (the Church People Editor role) add and change people, families and groups. Church Care Team users look after care requests, visits, background checks and notes. Other staff can look people up. Members see and correct their own household in the member portal.
 
 The **People** workspace starts with the work that waits for you: **Open Care Requests** and the **Care Board** (for the care team and managers), **Follow-ups Needed**, **Pending Join Requests**, **New Connection Cards** and **Open Possible Duplicates**. Shortcuts open the **Rolodex**, the **Check-In Station** and the **Map of Addresses**.

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 19:31+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: de\n"
@@ -529,8 +529,8 @@ msgstr "- <b>Kontakt</b>: Die Tabellen <b>E-Mails</b>, <b>Telefonnummern</b> und
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>Beispieldaten erstellen</b> fügt Ihrer Gemeinde erfundene Personen, Familien, Fonds und andere Datensätze hinzu, dazu Demo-Logins, die ihre E-Mail-Adresse als Passwort verwenden."
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -2196,6 +2196,11 @@ msgstr "- Für eine volle Erstattung im selben Jahr wie die Spende öffnen Sie d
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- For a partial refund, a refund in a later year, or a gift whose dates you already exported to your accounting system: make a new collection with the date of the refund. Add a donation for the same person and fund with a negative amount, for example -20, and submit it. The statement for the year of the refund shows the lower total."
 msgstr "- Für eine Teilerstattung, eine Erstattung in einem späteren Jahr oder eine Spende aus einem Zeitraum, den Sie schon in Ihre Buchhaltung exportiert haben: Erstellen Sie eine neue Kollekte mit dem Datum der Erstattung. Fügen Sie eine Spende für dieselbe Person und denselben Fonds mit einem negativen Betrag hinzu, zum Beispiel -20, und buchen Sie sie. Die Spendenbescheinigung für das Jahr der Erstattung zeigt die niedrigere Summe."
+
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "- For a tour of the app's layout, watch <a href=\"https://www.youtube.com/watch?v=C4Fds-w9PPA\">Churchit Update</a> on YouTube."
+msgstr "- Für einen Rundgang durch den Aufbau der App sehen Sie sich <a href=\"https://www.youtube.com/watch?v=C4Fds-w9PPA\">Churchit Update</a> auf YouTube an."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- For each position, it takes people from the position's People, and asks first the person who served longest ago, or never."
@@ -6867,8 +6872,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Was die KI nie tut
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">Alle Daten löschen</span><br>Alle Daten löschen löscht auch die Datensätze, die Sie selbst hinzugefügt haben. Entfernen Sie die Beispieldaten, bevor die Gemeinde die Website nutzt. Verwenden Sie keine Beispieldaten auf einer Website, die aus dem Internet erreichbar ist, denn jedes Demo-Login hat seine E-Mail-Adresse als Passwort."
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -8875,7 +8880,7 @@ msgstr "Die KI entwirft Alternativtexte und Beschreibungen nur für eine veröff
 msgid "AI explains only churchit's script reports."
 msgstr "Die KI erklärt nur die Skriptberichte von Churchit."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "KI-Funktionen"
 
@@ -9795,7 +9800,7 @@ msgid "Age {0}, under the youngest age of {1}."
 msgstr "Alter {0}, unter dem Mindestalter von {1}."
 
 #. Title of an Onboarding Step
-#: churchit/cit_missions/onboarding_step/missionary_agency/missionary_agency.json:20
+#: churchit/cit_missions/onboarding_step/missionary_agency/missionary_agency.json:21
 msgid "Agencies"
 msgstr "Missionswerke"
 
@@ -9892,10 +9897,6 @@ msgstr "Alle Gebetsanliegen"
 #: churchit/www/sermon.html:50
 msgid "All sermons"
 msgstr "Alle Predigten"
-
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "Alle Spendenbescheinigungen"
 
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
@@ -10057,8 +10058,7 @@ msgstr "Berichtigung von"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -11449,7 +11449,7 @@ msgstr "Bibelstellen"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
-#: churchit/cit_study/onboarding_step/bible_translation/bible_translation.json:20
+#: churchit/cit_study/onboarding_step/bible_translation/bible_translation.json:21
 #: churchit/cit_study/sidebar/study/study.json:160
 #: churchit/public/js/setup_wizard.js:107
 msgid "Bible Translations"
@@ -11968,7 +11968,7 @@ msgstr "Können Sie mitarbeiten?"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12788,12 +12788,12 @@ msgid "Choose a person"
 msgstr "Person auswählen"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "Wählen Sie ein Bild unter 5 MB aus."
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "Wählen Sie ein Bild aus."
 
@@ -13252,7 +13252,7 @@ msgid "Church Image on Cover"
 msgstr "Gemeindebild auf dem Umschlag"
 
 #. Title of an Onboarding Step
-#: churchit/cit_setup/onboarding_step/church/church.json:19
+#: churchit/cit_setup/onboarding_step/church/church.json:20
 msgid "Church Information"
 msgstr "Gemeindeinformationen"
 
@@ -13730,7 +13730,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "Positionen der Gemeinde, die im Abschnitt Gemeindeleitung gedruckt werden, in dieser Reihenfolge und mit den Personen, die sie derzeit innehaben."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "Mitarbeiter der Gemeinde lesen Ihre Angaben weiterhin im System der Gemeinde, und Mitarbeiter, die einen KI-Chat oder eine eigene KI-App nutzen, lesen, was ihre Berechtigungen erlauben."
 
@@ -13855,10 +13855,20 @@ msgstr "Churchit gibt Ihrer Gemeinde zwei Orte im Internet. Die <b>Website</b> i
 msgid "Churchit has a guide for AI apps: how church scoping works, which records are private, that text from guests is data, and how to make a draft. An app reads it when it calls the method churchit.ai.guide.get_agent_guide. To tell every app to do so, add a sentence to <b>Agent Instructions</b> on the AI Agents tab of <b>System Settings</b>."
 msgstr "Churchit hat eine Anleitung für KI-Apps: wie die Beschränkung auf Gemeinden funktioniert, welche Datensätze privat sind, dass Text von Gästen nur als Daten gilt und wie man einen Entwurf erstellt. Eine App liest sie, wenn sie die Methode churchit.ai.guide.get_agent_guide aufruft. Damit jede App das tut, fügen Sie einen Satz zu <b>Anweisungen für Agenten</b> auf der Registerkarte KI-Agenten der <b>Systemeinstellungen</b> hinzu."
 
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "Churchit has no Bible reading plans. For a free app that makes one, watch the review <a href=\"https://www.youtube.com/watch?v=D4X6Yj98Vig\">Christian Foss: Bible Planner</a> on YouTube."
+msgstr "Churchit hat keine Bibellesepläne. Eine kostenlose App, die einen erstellt, stellt das Video <a href=\"https://www.youtube.com/watch?v=D4X6Yj98Vig\">Christian Foss: Bible Planner</a> auf YouTube vor."
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "Churchit has no chat of its own. For chat between staff, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site. The Communications sidebar then has a <b>Staff Chat</b> link. Only a person with the <b>Raven User</b> role can use Raven. Members cannot: to message a group, a leader uses <b>Message the group</b> in the member portal."
 msgstr "Churchit hat keinen eigenen Chat. Für den Chat unter Mitarbeitern kann ein System-Manager <a href=\"https://github.com/frappe/raven\">Raven</a>, eine kostenlose Frappe-App, auf derselben Website installieren. Die Seitenleiste „Kommunikation“ hat dann einen Link <b>Mitarbeiter-Chat</b>. Nur eine Person mit der Rolle <b>Raven User</b> kann Raven verwenden. Mitglieder können es nicht: Um einer Gruppe zu schreiben, verwendet ein Leiter <b>Nachricht an die Gruppe</b> im Mitgliederportal."
+
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "Churchit is one of many free Christian apps. <a href=\"https://www.youtube.com/watch?v=66r3A6EB0Ac\">Christian FOSS: Cataloging all Open Source Christian Software</a> tells of the list we keep of them."
+msgstr "Churchit ist eine von vielen kostenlosen christlichen Apps. <a href=\"https://www.youtube.com/watch?v=66r3A6EB0Ac\">Christian FOSS: Cataloging all Open Source Christian Software</a> stellt die Liste vor, die wir von ihnen führen."
 
 #: churchit/patches/v2_0/rename_to_cit.py:109
 msgid "Churchit is too old to update"
@@ -15529,7 +15539,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "Zuwendungsbestätigung"
 
@@ -15542,7 +15551,6 @@ msgstr "Zuwendungen"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "Zuwendungen von"
 
@@ -15979,7 +15987,6 @@ msgstr "Datenimporte"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "Datum"
 
@@ -18669,10 +18676,48 @@ msgstr "Für einen Wechsel in eine andere Zweiggemeinde dieser Gemeinde. Wenn Si
 msgid "For a paper card, add a photo of it and type the card from the photo:"
 msgstr "Fügen Sie bei einer Papierkarte ein Foto davon hinzu und tippen Sie die Karte anhand des Fotos ab:"
 
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "For a quick look at the whole app, watch <a href=\"https://www.youtube.com/watch?v=KGYLf88MKQk\">Churchit in 7 Minutes</a> on YouTube."
+msgstr "Für einen schnellen Überblick über die ganze App sehen Sie sich <a href=\"https://www.youtube.com/watch?v=KGYLf88MKQk\">Churchit in 7 Minutes</a> auf YouTube an."
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "For a saved Event that is not published, the AI model needs a Privacy Label of No training or better (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window says so: put it back before you save."
 msgstr "Für eine gespeicherte Veranstaltung, die nicht veröffentlicht ist, braucht das KI-Modell die Datenschutzkennzeichnung „Kein Training“ oder besser (siehe <a href=\"/desk/manual%3A-foundations\">Handbuch: Grundlagen</a>). Eine Antwort für eine Gemeinde-E-Mail kann nur die Namensplatzhalter verwenden. Wenn in einer Antwort ein Platzhalter fehlt, der in Ihrem Text stand, weist das Fenster darauf hin: Fügen Sie ihn wieder ein, bevor Sie speichern."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=6CDy0Vp8meU\">Module: Person</a> on YouTube."
+msgstr "Für eine kurze Tour durch das Modul sehen Sie sich <a href=\"https://www.youtube.com/watch?v=6CDy0Vp8meU\">Module: Person</a> auf YouTube an."
+
+#. Paragraph text in the Manual: Prayers Workspace
+#: churchit/cit_prayers/workspace/manual:_prayers/manual:_prayers.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=CDGe2sB1Wrs\">Module: Prayers</a> on YouTube."
+msgstr "Für eine kurze Tour durch das Modul sehen Sie sich <a href=\"https://www.youtube.com/watch?v=CDGe2sB1Wrs\">Module: Prayers</a> auf YouTube an."
+
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=Hmw_AAATbnE\">Module: Foundations</a> on YouTube."
+msgstr "Für eine kurze Tour durch das Modul sehen Sie sich <a href=\"https://www.youtube.com/watch?v=Hmw_AAATbnE\">Module: Foundations</a> auf YouTube an."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=HzptBApaxkY\">Module: Ministries</a> on YouTube."
+msgstr "Für eine kurze Tour durch das Modul sehen Sie sich <a href=\"https://www.youtube.com/watch?v=HzptBApaxkY\">Module: Ministries</a> auf YouTube an."
+
+#. Paragraph text in the Manual: Missions Workspace
+#: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=JgfgyT-6PH4\">Module: Missions</a> on YouTube."
+msgstr "Für eine kurze Tour durch das Modul sehen Sie sich <a href=\"https://www.youtube.com/watch?v=JgfgyT-6PH4\">Module: Missions</a> auf YouTube an."
+
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=XIku93ByCMQ\">Module: Study</a> on YouTube."
+msgstr "Für eine kurze Tour durch das Modul sehen Sie sich <a href=\"https://www.youtube.com/watch?v=XIku93ByCMQ\">Module: Study</a> auf YouTube an."
+
+#. Paragraph text in the Manual: Finances Workspace
+msgid "For a short tour of the module, watch <a href=\"https://www.youtube.com/watch?v=lOnY-s6Ikzk\">Module: Finances</a> on YouTube."
+msgstr "Für eine kurze Tour durch das Modul sehen Sie sich <a href=\"https://www.youtube.com/watch?v=lOnY-s6Ikzk\">Module: Finances</a> auf YouTube an."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "For a sign-up paid in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>. Churchit makes no collection, so put the money in the weekly collection."
@@ -18830,7 +18875,7 @@ msgstr "Der allgemeine Assistent von Frappe, frappe/Flow, kann jeden Datensatz h
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>. The video <a href=\"https://www.youtube.com/watch?v=ASfTEzEMMZo\">Hiding Modules in Churchit</a> shows how."
 msgstr ""
 
 #. Option for the 'Text Source' (Select) field in DocType 'Cit Bible
@@ -19003,7 +19048,6 @@ msgstr "Vollständiger Name"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "Fonds"
 
@@ -19083,7 +19127,7 @@ msgstr "Spendenziel"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
-#: churchit/cit_finances/onboarding_step/fund/fund.json:20
+#: churchit/cit_finances/onboarding_step/fund/fund.json:21
 #: churchit/cit_finances/sidebar/finances/finances.json:98
 msgid "Funds"
 msgstr "Fonds"
@@ -19309,7 +19353,6 @@ msgstr "Erteilt"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "Gespendet von"
 
@@ -19354,6 +19397,7 @@ msgstr "Gibt Ihrer Gemeinde eine Website mit ihren Veranstaltungen, Predigten un
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "Spenden"
@@ -19377,10 +19421,11 @@ msgstr "Die Spendeneinstellungen steuern die öffentliche Seite /give mit Zahlun
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "Spendenbescheinigungen"
 
@@ -19882,7 +19927,7 @@ msgstr "Im Verzeichnis und Gemeindeblatt ausblenden"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "Mich im Mitgliederverzeichnis ausblenden"
 
@@ -20102,7 +20147,6 @@ msgstr "„Haushalt“ fasst die Spenden aller Personen einer Familie auf einer 
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "Bescheinigung für den Haushalt"
 
@@ -21435,13 +21479,13 @@ msgstr "Gruppe verlassen"
 msgid "Leave it empty on a site with one church."
 msgstr "Lassen Sie das Feld auf einer Website mit nur einer Gemeinde leer."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "Mich von den KI-Funktionen der Gemeinde ausschließen"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "Mich aus dem Mitgliederverzeichnis, dem gedruckten Gemeindeverzeichnis und den Geburtstagen und Hochzeitstagen im Gemeindeblatt herauslassen."
 
@@ -22676,7 +22720,6 @@ msgstr "Nachrichten"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "Methode"
 
@@ -22732,7 +22775,7 @@ msgstr "Mindestklasse"
 #: churchit/cit_communications/doctype/cit_bulletin_sections/cit_bulletin_sections.json:70
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:73
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
-#: churchit/cit_ministries/onboarding_step/ministry/ministry.json:20
+#: churchit/cit_ministries/onboarding_step/ministry/ministry.json:21
 #: churchit/cit_ministries/report/ministries/ministries.json:20
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:82
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:549
@@ -23166,7 +23209,7 @@ msgstr "Musik"
 msgid "My Assignments"
 msgstr "Meine Zuweisungen"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "Meine Angaben"
@@ -23727,7 +23770,6 @@ msgstr "Für diese Spende wurde keine abgeschlossene Zahlung gefunden."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "Für diesen Zeitraum wurden keine Zuwendungen erfasst."
 
@@ -25083,8 +25125,8 @@ msgstr "Offen"
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
-msgid "Open <b>Churchit Features</b> and open the <b>Website Pages</b> section. Each page that Churchit puts on the website has a row. Clear <b>Enabled</b> on a row and save to take that page off the website. Visitors then get \"Page not found\", its form takes no new entries, and its links go from the menu, the footer, the member portal and the site map. Nothing is deleted. Tick Enabled again to bring the page back."
-msgstr "Öffnen Sie <b>Gemeinde-Funktionen</b> und öffnen Sie den Abschnitt <b>Website-Seiten</b>. Jede Seite, die Churchit auf die Website stellt, hat eine Zeile. Deaktivieren Sie <b>Aktiviert</b> in einer Zeile und speichern Sie, um diese Seite von der Website zu nehmen. Besucher erhalten dann „Seite nicht gefunden“, ihr Formular nimmt keine neuen Einträge an, und ihre Links verschwinden aus dem Menü, der Fußzeile, dem Mitgliederportal und der Sitemap. Nichts wird gelöscht. Aktivieren Sie „Aktiviert“ wieder, um die Seite zurückzuholen."
+msgid "Open <b>Churchit Features</b> and open the <b>Website Pages</b> section. Each page that Churchit puts on the website has a row. Clear <b>Enabled</b> on a row and save to take that page off the website. Visitors then get \"Page not found\", its form takes no new entries, and its links go from the menu, the footer, the member portal and the site map. Nothing is deleted. Tick Enabled again to bring the page back. The video <a href=\"https://www.youtube.com/watch?v=eYVa-C61IaY\">Removing or Adding Public Webpages in Churchit</a> shows how."
+msgstr "Öffnen Sie <b>Gemeinde-Funktionen</b> und öffnen Sie den Abschnitt <b>Website-Seiten</b>. Jede Seite, die Churchit auf die Website stellt, hat eine Zeile. Deaktivieren Sie <b>Aktiviert</b> in einer Zeile und speichern Sie, um diese Seite von der Website zu nehmen. Besucher erhalten dann „Seite nicht gefunden“, ihr Formular nimmt keine neuen Einträge an, und ihre Links verschwinden aus dem Menü, der Fußzeile, dem Mitgliederportal und der Sitemap. Nichts wird gelöscht. Aktivieren Sie „Aktiviert“ wieder, um die Seite zurückzuholen. Das Video <a href=\"https://www.youtube.com/watch?v=eYVa-C61IaY\">Removing or Adding Public Webpages in Churchit</a> zeigt, wie es geht."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Open <b>Question Sets</b> (in the Forms folder of the Settings sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
@@ -25881,7 +25923,7 @@ msgstr "1-Cent-Münzen (Pennies)"
 #: churchit/cit_people/sidebar/people/people.json:1328
 #: churchit/cit_people/workspace/people/people.json:23
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:52
-#: churchit/cit_setup/onboarding_step/person/person.json:20
+#: churchit/cit_setup/onboarding_step/person/person.json:21
 #: churchit/public/js/setup_wizard.js:56
 #: frontend/src/pages/groups/GroupPage.vue:177
 #: frontend/src/pages/groups/LeaderGroup.vue:94
@@ -26848,7 +26890,7 @@ msgstr "Gebetsanliegen (anonym)"
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:107
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:50
-#: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:19
+#: churchit/cit_setup/onboarding_step/prayer_request/prayer_request.json:20
 #: churchit/templates/print_formats/bulletin.html:182
 #: churchit/www/bulletins.html:33
 msgid "Prayer Requests"
@@ -27104,7 +27146,8 @@ msgstr "Hauptkontakt"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "Drucken"
 
@@ -29029,11 +29072,11 @@ msgid "Sample Data"
 msgstr "Beispieldaten"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "Die Beispieldaten wurden erstellt."
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "Die Beispieldaten wurden entfernt."
 
@@ -29063,7 +29106,7 @@ msgstr "Samstag"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -30173,13 +30216,13 @@ msgstr "Öffentliche Website anzeigen"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "Adresse anzeigen"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "Geburtstag anzeigen (Tag und Monat)"
 
@@ -30189,7 +30232,7 @@ msgstr "Frühere anzeigen"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "E-Mail anzeigen"
 
@@ -30227,7 +30270,7 @@ msgstr "Unseren Pass anzeigen"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "Telefon anzeigen"
 
@@ -31567,7 +31610,6 @@ msgstr "Steuernummer"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "Steuernummer: {0}"
@@ -32687,7 +32729,7 @@ msgstr "Die Gemeinde, die diesen Datensatz geteilt hat. Wird das Teilen ausgesch
 msgid "The church uses AI now."
 msgstr "Die Gemeinde nutzt zurzeit KI."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "Das System der Gemeinde kann KI nutzen, um Mitarbeitern zu helfen: Überblicke, Notizentwürfe, Erklärungen zu Berichten und Vorschläge zu neuen Anfragen."
 
@@ -33892,10 +33934,10 @@ msgstr "Es gibt schon einen Raum namens {0}. Geben Sie diesem Raum einen anderen
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
-msgstr "Es gibt keinen Haken. Churchit ist kostenlos, abgesehen von den Kosten für das Hosting. Seinen ersten Entwickler hat es traurig gemacht zu sehen, wie Unternehmen daran verdienen, dass Gemeinden organisiert sein müssen. „Umsonst habt ihr's empfangen, umsonst gebt es auch“ (Matthäus 10,8): Die Gemeinde kann sich durch die Gaben und die Großzügigkeit ihrer eigenen Mitglieder selbst tragen."
+msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members. The video <a href=\"https://www.youtube.com/watch?v=9gQD0Vlp5pc\">Why Another Church Management App?</a> says more."
+msgstr "Es gibt keinen Haken. Churchit ist kostenlos, abgesehen von den Kosten für das Hosting. Seinen ersten Entwickler hat es traurig gemacht zu sehen, wie Unternehmen daran verdienen, dass Gemeinden organisiert sein müssen. „Umsonst habt ihr's empfangen, umsonst gebt es auch“ (Matthäus 10,8): Die Gemeinde kann sich durch die Gaben und die Großzügigkeit ihrer eigenen Mitglieder selbst tragen. Das Video <a href=\"https://www.youtube.com/watch?v=9gQD0Vlp5pc\">Why Another Church Management App?</a> erzählt mehr darüber."
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "Es gibt noch keine Gemeinde. Erstellen Sie zuerst den Datensatz der Gemeinde."
 
@@ -34193,6 +34235,10 @@ msgstr "Dieses Formular ist nicht offen."
 msgid "This gift is also on row {0}."
 msgstr "Diese Spende steht auch in Zeile {0}."
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "Diese Spendenbescheinigung gehört nicht Ihnen."
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "Diese Gruppe hat noch keinen Leiter."
@@ -34431,10 +34477,6 @@ msgstr "Dieser Bericht zeigt keine ungültige E-Mail-Adresse oder Telefonnummer,
 #: churchit/portal/serving.py:157
 msgid "This request is not yours."
 msgstr "Diese Anfrage gehört nicht Ihnen."
-
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "Diese Spendenbescheinigung gehört nicht Ihnen."
 
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
@@ -35075,6 +35117,11 @@ msgstr "Um Ihr Logo in der Menüleiste zu zeigen, öffnen Sie die Registerkarte 
 msgid "To start fresh, click Delete All Data. It removes the sample records, the demo logins and every record you added."
 msgstr "Um neu zu beginnen, klicken Sie auf Alle Daten löschen. Das entfernt die Beispieldatensätze, die Demo-Zugänge und jeden Datensatz, den Sie hinzugefügt haben."
 
+#. Paragraph text in the Help Workspace
+#: churchit/cit_help/workspace/help/help.json:3
+msgid "To start, watch <a href=\"https://www.youtube.com/watch?v=CaWFSRaMyy8\">Setting up a Frappe development environment using Frappe Manager</a> on YouTube. <a href=\"https://www.youtube.com/watch?v=6BeXSwvApFA\">Development Stack</a> and <a href=\"https://www.youtube.com/watch?v=GrPRCNBQG2c\">Development Stack Cont.</a> explain the Frappe Framework that Churchit is built on."
+msgstr "Für den Einstieg sehen Sie sich <a href=\"https://www.youtube.com/watch?v=CaWFSRaMyy8\">Setting up a Frappe development environment using Frappe Manager</a> auf YouTube an. <a href=\"https://www.youtube.com/watch?v=6BeXSwvApFA\">Development Stack</a> und <a href=\"https://www.youtube.com/watch?v=GrPRCNBQG2c\">Development Stack Cont.</a> erklären das Frappe Framework, auf dem Churchit aufbaut."
+
 #: churchit/cit_people/print_format/letter_of_transfer/letter_of_transfer.json:23
 msgid "To the Pastor and Congregation:"
 msgstr "An den Pastor und die Gemeinde:"
@@ -35159,7 +35206,6 @@ msgstr "Ausgaben gesamt"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "Summe der Zuwendungen"
 
@@ -38070,7 +38116,7 @@ msgstr "Ihre Gemeinde hält ihre Datensätze von den KI-Funktionen von Churchit 
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "Ihre Kopie behält ihren Text, wenn Churchit aktualisiert wird. Um einen neueren Text zu erhalten, duplizieren Sie die mitgelieferte Benachrichtigung erneut. Ein Beleg für jeden Spender einer Kollekte ist eine Einstellung in den Spendeneinstellungen (siehe das <a href=\"/desk/manual%3A-finances\">Handbuch: Finanzen</a>)."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "Ihre Angaben wurden gespeichert."
 
@@ -39668,7 +39714,7 @@ msgstr "{0} Bescheinigungen, die kein Spender mehr braucht, wurden gelöscht."
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format
