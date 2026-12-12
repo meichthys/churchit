@@ -6,35 +6,20 @@ from frappe.tests.utils import FrappeTestCase
 from frappe.utils import set_request
 from frappe.website.serve import get_response
 
-from churchit.church_website.published_fields import MEMBERS, published_field_map
+from churchit.cit_website.published_fields import MEMBERS, published_field_map
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
-	make_function,
+	make_event,
 	make_person,
 	make_two_churches,
 )
-from churchit.www.bulletins import get_context, get_published_bulletins
+from churchit.www.bulletins import get_context
 
 ROUTE = "bulletins"
 
 
 class TestBulletinsPage(FrappeTestCase):
-	def make_bulletin(self, function_name, publish):
-		function = make_function(function_name)
-		return frappe.get_doc({"doctype": "Bulletin", "function": function.name, "publish": publish}).insert(
-			ignore_permissions=True
-		)
-
-	def test_lists_only_published_bulletins(self):
-		shared = self.make_bulletin("_Test Shared Service", publish=1)
-		private = self.make_bulletin("_Test Draft Service", publish=0)
-
-		names = [row.name for row in get_published_bulletins()]
-
-		self.assertIn(shared.name, names)
-		self.assertNotIn(private.name, names)
-
 	def test_guests_are_sent_to_log_in(self):
 		frappe.set_user("Guest")
 		try:
@@ -65,7 +50,7 @@ class TestBulletinsPageChurches(RollbackEachTest):
 		_root, cls.church_a, cls.church_b = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
 		for church in (cls.church_a, cls.church_b):
-			frappe.db.set_value("Church", church, "publish", 1)
+			frappe.db.set_value("Cit Church", church, "publish", 1)
 		cls.member = ensure_user("_test_bulletins_member_a@example.com", "Reader")
 		make_person("_Test Bulletins", "Reader", church=cls.church_a, user=cls.member)
 
@@ -73,10 +58,10 @@ class TestBulletinsPageChurches(RollbackEachTest):
 		frappe.local.form_dict = frappe._dict()
 		super().tearDown()
 
-	def make_bulletin(self, function_name, church, publish=1, **values):
-		function = make_function(function_name, church=church)
+	def make_bulletin(self, event_name, church, publish=1, **values):
+		event = make_event(event_name, church=church)
 		return frappe.get_doc(
-			{"doctype": "Bulletin", "function": function.name, "publish": publish, **values}
+			{"doctype": "Cit Bulletin", "event": event.name, "publish": publish, **values}
 		).insert(ignore_permissions=True)
 
 	def serve(self, **query):
@@ -85,16 +70,11 @@ class TestBulletinsPageChurches(RollbackEachTest):
 		frappe.local.form_dict = frappe._dict(query)
 		return get_response(ROUTE)
 
-	def test_the_list_holds_only_the_members_church_even_when_another_is_asked_for(self):
-		mine = self.make_bulletin("_Test Bulletins Mine", self.church_a)
-		theirs = self.make_bulletin("_Test Bulletins Theirs", self.church_b)
+	def test_a_page_without_a_bulletin_name_is_not_found(self):
+		frappe.set_user(self.member)
 
-		html = self.serve(church=self.church_b).get_data(as_text=True)
-
-		self.assertIn("_Test Bulletins Mine", html)
-		self.assertIn(f"/bulletins?name={mine.name}", html)
-		self.assertNotIn("_Test Bulletins Theirs", html)
-		self.assertNotIn(theirs.name, html)
+		with self.assertRaises(frappe.PageDoesNotExistError):
+			get_context(frappe._dict())
 
 	def test_a_digital_bulletin_shows_the_bulletin_and_its_pdf_link(self):
 		bulletin = self.make_bulletin(
@@ -133,7 +113,7 @@ class TestBulletinsPageChurches(RollbackEachTest):
 			self.assertNotIn("_Test Bulletins", response.get_data(as_text=True))
 
 	def test_the_digital_bulletin_is_members_only(self):
-		published = published_field_map()["Bulletin"]
+		published = published_field_map()["Cit Bulletin"]
 		for fieldname in ("welcome", "announcements", "cover_image"):
 			self.assertIn(
 				{"title": "Bulletins", "route": ROUTE, "access": MEMBERS}, published[fieldname], fieldname

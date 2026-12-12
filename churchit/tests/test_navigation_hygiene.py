@@ -34,7 +34,16 @@ OPEN_SECTIONS = {
 }
 
 # Today's breaks of each rule, with the phase of the UX roadmap that fixes them.
-LONG_LABELS = {}
+LONG_LABELS = {
+	("People", "People with Open Care Requests"): (
+		"D2 and Q1: a sidebar item takes the name of the report it opens, and the maintainer chose "
+		"the full report name over the 24-character rule"
+	),
+	("Summary", "People with Open Care Requests"): (
+		"D2 and Q1: a sidebar item takes the name of the report it opens, and the maintainer chose "
+		"the full report name over the 24-character rule"
+	),
+}
 
 # Sidebars whose sections are not yet closed folders.
 SIDEBARS_WITHOUT_FOLDERS = {}
@@ -109,6 +118,18 @@ class TestNavigationHygiene(FrappeTestCase):
 			)
 			if module != sidebar.module:
 				wrong.append((sidebar.name, first.link_type, first.link_to))
+		self.assertEqual(wrong, [])
+
+	def test_the_manual_is_right_under_home(self):
+		"""A module's manual is the second item of its sidebar, so users find it in one place everywhere."""
+		wrong = []
+		for sidebar in self.documents:
+			manual = frappe.db.get_value(
+				"Workspace", {"module": sidebar.module, "name": ["like", "Manual:%"]}, "name"
+			)
+			second = sidebar.items[1]
+			if manual and (second.link_type, second.link_to, second.label) != ("Workspace", manual, "Manual"):
+				wrong.append((sidebar.name, second.label))
 		self.assertEqual(wrong, [])
 
 	def test_every_icon_is_in_a_sprite_the_desk_loads(self):

@@ -14,13 +14,14 @@ import importlib
 import frappe
 from frappe.tests.utils import FrappeTestCase
 
-from churchit.church_foundations.doctype.church.church import selected_church_name
 from churchit.church_scope import is_multi_church, scoped
-from churchit.tests.helpers import ensure, ensure_root_church, force_single_church, make_function
+from churchit.cit_foundations.doctype.cit_church.cit_church import selected_church_name
+from churchit.portal.faith import get_published_bulletins
+from churchit.tests.helpers import ensure, ensure_root_church, force_single_church, make_event
 from churchit.tests.test_reports_execute import report_modules
 
 # Pages a signed-in staff user reaches. Guest-only redirects are covered per page.
-PUBLIC_PAGES = ("about", "attendance", "bulletins", "calendar", "contact", "give", "statements")
+PUBLIC_PAGES = ("about", "calendar", "contact", "give")
 
 
 class TestSingleChurch(FrappeTestCase):
@@ -38,16 +39,16 @@ class TestSingleChurch(FrappeTestCase):
 
 	def test_a_new_record_is_saved_without_a_church(self):
 		"""Nothing stamps a church while the switch is off, and nothing refuses the save."""
-		person = frappe.get_doc({"doctype": "Person", "first_name": "_Test Single Church"}).insert(
+		person = frappe.get_doc({"doctype": "Cit Person", "first_name": "_Test Single Church"}).insert(
 			ignore_permissions=True
 		)
 		self.assertFalse(person.church)
 
 	def test_a_report_asked_for_the_one_church_still_lists_records_saved_without_one(self):
-		person = frappe.get_doc({"doctype": "Person", "first_name": "_Test Single Church Scope"}).insert(
+		person = frappe.get_doc({"doctype": "Cit Person", "first_name": "_Test Single Church Scope"}).insert(
 			ignore_permissions=True
 		)
-		Person = frappe.qb.DocType("Person")
+		Person = frappe.qb.DocType("Cit Person")
 		query = frappe.qb.from_(Person).select(Person.name).where(Person.name == person.name)
 
 		self.assertEqual(scoped(query, Person, {"church": self.root}).run(pluck=True), [person.name])
@@ -84,12 +85,21 @@ class TestSingleChurch(FrappeTestCase):
 			module.get_context(frappe._dict())
 
 	def test_a_bulletin_prints_the_sites_own_church(self):
-		ensure("Function Type", {"type": "_Test Single Church Service"})
-		function = make_function("_Test Single Church Service")
-		bulletin = frappe.get_doc({"doctype": "Bulletin", "function": function.name}).insert(
+		ensure("Cit Event Type", {"type": "_Test Single Church Service"})
+		event = make_event("_Test Single Church Service")
+		bulletin = frappe.get_doc({"doctype": "Cit Bulletin", "event": event.name}).insert(
 			ignore_permissions=True
 		)
 
 		self.assertFalse(bulletin.church)
 		self.assertEqual(bulletin.church_doc.name, self.root)
 		self.assertEqual(bulletin.contact_information.name, bulletin.church_doc.church_name)
+
+	def test_the_member_app_lists_a_bulletin_saved_without_a_church(self):
+		ensure("Cit Event Type", {"type": "_Test Single Church Service"})
+		event = make_event("_Test Single Church Service")
+		bulletin = frappe.get_doc({"doctype": "Cit Bulletin", "event": event.name, "publish": 1}).insert(
+			ignore_permissions=True
+		)
+
+		self.assertIn(bulletin.name, [row.name for row in get_published_bulletins()])

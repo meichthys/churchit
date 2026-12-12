@@ -34,8 +34,7 @@ from churchit.ai.switch import (
 	refuse_mcp_to_other_users,
 	require_ai,
 )
-from churchit.church_people.doctype.person.test_person import ensure_outgoing_email_account
-from churchit.patches.v1_0 import church_ai_off_by_default
+from churchit.cit_people.doctype.cit_person.test_cit_person import ensure_outgoing_email_account
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_two_churches
 
 MANAGER = "_test_ai_system_manager@example.com"
@@ -383,35 +382,7 @@ class TestMCPOnlyForTheAIRoles(SwitchTestCase):
 		self.assertFalse(self.may_use_mcp(self.ai_user))
 
 
-class TestAIOffByDefaultPatch(SwitchTestCase):
-	def notices(self) -> list[str]:
-		return frappe.get_all(
-			"Notification Log",
-			filters={"for_user": MANAGER, "document_type": SETTINGS},
-			pluck="email_content",
-		)
-
-	def test_upgrade_closes_mcp_and_tells_each_system_manager_once(self):
-		ensure_user(MANAGER, "AI Manager", roles=("System Manager",))
-		set_ai(0)
-		set_mcp(1)
-
-		church_ai_off_by_default.execute()
-		self.assertEqual(get_mcp(), 0)
-		self.assertEqual(len(self.notices()), 1)
-		self.assertIn("/desk/oauth-settings", self.notices()[0])
-		self.assertIn("Church AI User", self.notices()[0])
-
-		church_ai_off_by_default.execute()
-		self.assertEqual(len(self.notices()), 1)
-
-	def test_upgrade_leaves_a_closed_mcp_and_says_nothing(self):
-		ensure_user(MANAGER, "AI Manager", roles=("System Manager",))
-		set_ai(0)
-		set_mcp(0)
-		church_ai_off_by_default.execute()
-		self.assertEqual(self.notices(), [])
-
+class TestMCPClosedMessage(SwitchTestCase):
 	def test_the_notice_names_the_other_business_apps(self):
 		if not {"erpnext", "payments"} <= set(frappe.get_all_apps()):
 			self.skipTest("The bench has no ERPNext or no Payments to read the hooks of.")
@@ -474,7 +445,7 @@ class TestAIAppNotice(SwitchTestCase):
 	def test_a_token_has_no_church_and_still_reaches_a_branch_system_manager(self):
 		_root, branch, _other = make_two_churches()
 		frappe.get_doc(
-			{"doctype": "User Permission", "user": self.manager, "allow": "Church", "for_value": branch}
+			{"doctype": "User Permission", "user": self.manager, "allow": "Cit Church", "for_value": branch}
 		).insert(ignore_permissions=True)
 		connect(self.client, self.user)
 		self.assertEqual(len(self.notices()), 1)

@@ -39,24 +39,24 @@ AI_OFF = "AI is turned off on this site."
 BLOCKED = "blocks {0} from Flow knowledge"
 # The roadmap's doctypes that must never reach AI.
 NEVER_TO_AI = (
-	"Alms Request",
-	"Authorized Pickup",
-	"Background Check",
-	"Care Request",
-	"Collection",
-	"Counseling Case",
-	"Counseling Session",
-	"Donation",
-	"Function Check-In",
-	"Giving Statement",
-	"Meeting Minutes",
-	"Member Transfer",
-	"Online Donation",
-	"Person Note",
-	"Pickup Restriction",
-	"Pledge",
-	"Prayer Request",
-	"Visitation Log",
+	"Cit Alms Request",
+	"Cit Authorized Pickup",
+	"Cit Background Check",
+	"Cit Care Request",
+	"Cit Collection",
+	"Cit Counseling Case",
+	"Cit Counseling Session",
+	"Cit Donation",
+	"Cit Event Check-In",
+	"Cit Giving Statement",
+	"Cit Meeting Minutes",
+	"Cit Member Transfer",
+	"Cit Online Donation",
+	"Cit Person Note",
+	"Cit Pickup Restriction",
+	"Cit Pledge",
+	"Cit Prayer Request",
+	"Cit Visitation Log",
 )
 CREATE_SESSION = "frappe.flow.api.create_session"
 OPEN_SESSION = "frappe.flow.api.session"
@@ -265,7 +265,9 @@ class TestFlowTriggersFollowTheSwitch(FlowTestCase):
 
 	def test_ai_on_warns_about_a_trigger_on_text_that_guests_write(self):
 		set_ai(1)
-		self.save_as_manager(make_trigger(self.agent, target_doctype="Prayer Request", run_as=self.flow_user))
+		self.save_as_manager(
+			make_trigger(self.agent, target_doctype="Cit Prayer Request", run_as=self.flow_user)
+		)
 		warnings = get_warnings()
 		self.assertEqual(len(warnings), 1)
 		self.assertIn("Prayer Request", warnings[0])
@@ -287,7 +289,7 @@ class TestFlowTriggersFollowTheSwitch(FlowTestCase):
 		disabled = make_trigger(
 			self.agent,
 			title="_Test Flow Switch Trigger Off",
-			target_doctype="Prayer Request",
+			target_doctype="Cit Prayer Request",
 			run_as="Administrator",
 			enabled=0,
 		)
@@ -330,7 +332,7 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 
 	def setUp(self):
 		super().setUp()
-		set_blocked("Contact", "Person", "Prayer Request")
+		set_blocked("Contact", "Cit Person", "Cit Prayer Request")
 
 	def test_ai_off_refuses_a_new_knowledge_source(self):
 		set_ai(0)
@@ -356,9 +358,9 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 	def test_ai_on_refuses_a_doctype_source_on_a_blocked_doctype(self):
 		set_ai(1)
 		for doctype, fields in (
-			("Person", "first_name"),
+			("Cit Person", "first_name"),
 			("Contact", "first_name"),
-			("Prayer Request", "title"),
+			("Cit Prayer Request", "title"),
 		):
 			source = self.make_doctype_source(doctype, fields)
 			self.assertRaisesRegex(
@@ -368,15 +370,17 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 	def test_ai_on_refuses_a_change_to_a_blocked_doctype(self):
 		set_ai(1)
 		source = self.save_as_manager(self.make_doctype_source("Web Page", "title"))
-		source.reference_doctype = "Person"
-		self.assertRaisesRegex(frappe.ValidationError, BLOCKED.format("Person"), self.save_as_manager, source)
+		source.reference_doctype = "Cit Person"
+		self.assertRaisesRegex(
+			frappe.ValidationError, BLOCKED.format("Cit Person"), self.save_as_manager, source
+		)
 
 	def test_a_church_doctype_that_is_not_blocked_saves_with_a_warning(self):
 		"""Removing Person from the list lets a source on it save, with a warning; while AI is off it is
 		still refused."""
-		set_blocked("Contact", "Prayer Request")
+		set_blocked("Contact", "Cit Prayer Request")
 		set_ai(1)
-		self.assertTrue(self.save_as_manager(self.make_doctype_source("Person", "first_name")).name)
+		self.assertTrue(self.save_as_manager(self.make_doctype_source("Cit Person", "first_name")).name)
 		warnings = get_warnings()
 		self.assertEqual(len(warnings), 1)
 		self.assertIn("each Person record", warnings[0])
@@ -385,7 +389,7 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 
 		set_ai(0)
 		frappe.clear_messages()
-		source = self.make_doctype_source("Person", "first_name")
+		source = self.make_doctype_source("Cit Person", "first_name")
 		self.assertRaisesRegex(frappe.ValidationError, AI_OFF, self.save_as_manager, source)
 		self.assertEqual(get_warnings(), [])
 
@@ -418,7 +422,7 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 		name = insert_without_controller(
 			"Flow Knowledge Source",
 			"_Test Older Person Source",
-			reference_doctype="Person",
+			reference_doctype="Cit Person",
 			content_fields="first_name",
 			**older,
 		)
@@ -428,7 +432,9 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 		self.save_as_manager(source)
 
 		source.auto_sync = 1
-		self.assertRaisesRegex(frappe.ValidationError, BLOCKED.format("Person"), self.save_as_manager, source)
+		self.assertRaisesRegex(
+			frappe.ValidationError, BLOCKED.format("Cit Person"), self.save_as_manager, source
+		)
 
 	def test_ai_on_accepts_a_text_source(self):
 		set_ai(1)
@@ -439,18 +445,18 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 		set_ai(0)
 		with patch.dict(frappe.flags, {"in_migrate": True}):
 			self.assertTrue(self.make_source().insert(ignore_permissions=True).name)
-			source = self.make_doctype_source("Person", "first_name")
+			source = self.make_doctype_source("Cit Person", "first_name")
 			self.assertRaisesRegex(
-				frappe.ValidationError, BLOCKED.format("Person"), source.insert, ignore_permissions=True
+				frappe.ValidationError, BLOCKED.format("Cit Person"), source.insert, ignore_permissions=True
 			)
 
 
 class TestChurchRecords(FrappeTestCase):
 	def test_church_doctypes_are_churchits_and_frappes_people_records(self):
 		people = (
-			"Person",
-			"Family Members",
-			"Counseling Case",
+			"Cit Person",
+			"Cit Family Members",
+			"Cit Counseling Case",
 			"Contact",
 			"Contact Email",
 			"Deleted Document",
@@ -482,19 +488,19 @@ class TestRecommendedKnowledgeDoctypes(FrappeTestCase):
 	def test_it_holds_every_doctype_about_people(self):
 		recommended = get_recommended_knowledge_doctypes()
 		about_people = (
-			"Person",
-			"Family",
-			"Family Members",  # a child table that links to Person
-			"Follow-up Action Run",  # links to Follow-up Card, which links to Person
-			"Email Address",  # a child table of Person
-			"Question Answer",  # a child table of Form Response
-			"Connection Card Household Member",
-			"Missionary",
-			"Expense",  # a missionary's support names the missionary
-			"People Import",
-			"Church Email",  # its child table names the people
-			"Group File",
-			"Financial Transaction",  # names its giver through a Dynamic Link
+			"Cit Person",
+			"Cit Family",
+			"Cit Family Members",  # a child table that links to Person
+			"Cit Follow-up Action Run",  # links to Follow-up Card, which links to Person
+			"Cit Email Address",  # a child table of Person
+			"Cit Question Answer",  # a child table of Form Response
+			"Cit Connection Card Household Member",
+			"Cit Missionary",
+			"Cit Expense",  # a missionary's support names the missionary
+			"Cit People Import",
+			"Cit Email",  # its child table names the people
+			"Cit Group File",
+			"Cit Financial Transaction",  # names its giver through a Dynamic Link
 			"Contact Email",  # a child table of Contact, which Flow can read on its own
 			"Contact Phone",
 			"Event Participants",
@@ -511,7 +517,14 @@ class TestRecommendedKnowledgeDoctypes(FrappeTestCase):
 
 	def test_it_leaves_out_public_content_and_setup(self):
 		recommended = get_recommended_knowledge_doctypes()
-		for doctype in (*PUBLIC_AND_SETUP_DOCTYPES, SETTINGS, "Function", "Group", "Song", "Web Page"):
+		for doctype in (
+			*PUBLIC_AND_SETUP_DOCTYPES,
+			SETTINGS,
+			"Cit Event",
+			"Cit Group",
+			"Cit Song",
+			"Web Page",
+		):
 			self.assertNotIn(doctype, recommended)
 
 	def test_it_finds_a_doctype_by_its_links(self):
@@ -522,14 +535,14 @@ class TestRecommendedKnowledgeDoctypes(FrappeTestCase):
 		def with_a_new_link(doctypes, fieldtypes):
 			options = get_field_options(doctypes, fieldtypes)
 			if fieldtypes == ("Link",):
-				options["Church Location"].add("Person")
+				options["Cit Location"].add("Cit Person")
 			return options
 
 		before = set(get_recommended_knowledge_doctypes())
 		with patch("churchit.ai.flow_switch.get_field_options", with_a_new_link):
 			after = set(get_recommended_knowledge_doctypes())
-		self.assertLessEqual({"Church Asset", "Church Location", "Room", "Room Setup"}, after - before)
-		self.assertNotIn("Room Approver", after)
+		self.assertLessEqual({"Cit Asset", "Cit Location", "Cit Room", "Cit Room Setup"}, after - before)
+		self.assertNotIn("Cit Room Approver", after)
 
 
 class TestBlockedKnowledgeDoctypes(RollbackEachTest):
@@ -555,7 +568,7 @@ class TestBlockedKnowledgeDoctypes(RollbackEachTest):
 		self.assertIn(method, frappe.get_hooks("after_migrate"))
 		self.assertIn(method, frappe.get_hooks("after_app_uninstall"))
 
-		set_blocked("Person")
+		set_blocked("Cit Person")
 		settings = frappe.get_single(SETTINGS)
 		settings.append("blocked_knowledge_doctypes", {"document_type": "_Test Deleted DocType"})
 		settings.flags.ignore_links = True
@@ -564,13 +577,13 @@ class TestBlockedKnowledgeDoctypes(RollbackEachTest):
 
 		forget_missing_blocked_doctypes()
 		frappe.get_single(SETTINGS).save()
-		self.assertEqual(get_blocked(), ["Person"])
+		self.assertEqual(get_blocked(), ["Cit Person"])
 
 	def test_the_button_adds_what_is_missing_and_keeps_every_row(self):
 		"""It works while AI is off, and keeps a doctype that an admin added."""
 		manager = ensure_user(CHURCH_MANAGER, "Flow Church Manager", roles=("Church Manager",))
 		set_ai(0)
-		set_blocked("Person", "Note")
+		set_blocked("Cit Person", "Note")
 		recommended = get_recommended_knowledge_doctypes()
 
 		frappe.set_user(manager)
@@ -630,18 +643,22 @@ class TestFlowExposureWithFlow(FlowTestCase):
 
 	def test_a_system_manager_sees_which_knowledge_sources_are_blocked_and_which_not(self):
 		"""Blocked: made before the block, with a blocked Note too. Not blocked: saved with the warning."""
-		set_blocked("Person", "Note")
+		set_blocked("Cit Person", "Note")
 		knowledge = insert_without_controller("Flow Knowledge Base", "_Test Flow Switch Old Knowledge")
 		older = {"knowledge_base": knowledge, "source_type": "DocType", "content_fields": "title"}
 		sources = {
 			doctype: insert_without_controller(
 				"Flow Knowledge Source", f"_Test {doctype} Source", reference_doctype=doctype, **older
 			)
-			for doctype in ("Person", "Note", "Prayer Request", "Web Page")
+			for doctype in ("Cit Person", "Note", "Cit Prayer Request", "Web Page")
 		}
 
 		lines = self.lines(self.manager)
-		for doctype, state in (("Person", "Blocked"), ("Note", "Blocked"), ("Prayer Request", "Not blocked")):
+		for doctype, state in (
+			("Cit Person", "Blocked"),
+			("Note", "Blocked"),
+			("Cit Prayer Request", "Not blocked"),
+		):
 			line = lines[f"Flow knowledge from church records: _Test {doctype} Source"]
 			self.assertEqual((line["state"], line["open"]), (state, True), doctype)
 			self.assertIn(f"It reads {doctype}", line["note"])
@@ -678,7 +695,7 @@ class TestFlowExposureWithFlow(FlowTestCase):
 		guests = make_trigger(
 			self.agent,
 			title="_Test Flow Switch Guest Trigger",
-			target_doctype="Prayer Request",
+			target_doctype="Cit Prayer Request",
 			run_as=self.flow_user,
 		).insert()
 		make_trigger(self.agent, title="_Test Flow Switch Plain Trigger", run_as=self.flow_user).insert()

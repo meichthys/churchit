@@ -2,11 +2,12 @@ import frappe
 from frappe import _
 from frappe.desk.doctype.number_card.number_card import get_result
 from frappe.desk.query_report import get_report_doc
-from frappe.query_builder.functions import Count
+from frappe.query_builder.functions import Count, Sum
 from frappe.utils import (
 	add_days,
 	add_months,
 	add_to_date,
+	cint,
 	formatdate,
 	get_first_day,
 	get_first_day_of_week,
@@ -18,49 +19,46 @@ from frappe.utils import (
 	getdate,
 )
 
-from churchit.church_ministries.attendance import COUNTED_TYPES
-from churchit.church_people import smart_lists
 from churchit.church_scope import church_query_filters, scoped
+from churchit.cit_people import smart_lists
 
 
 @frappe.whitelist(methods=["GET", "POST"])
 def count_weekly_attendance() -> dict:
-	"""Number card: attendance counted at Functions of the last seven days, in the reader's churches. Reads only."""
-	frappe.has_permission("Function", "report", throw=True)
-	today = frappe.utils.nowdate()
-	last_week = frappe.utils.add_days(today, -7)
+	"""Number card: the attendance totals of this week's Events so far, in the reader's churches. Reads only.
 
-	Attendance = frappe.qb.DocType("Function Attendance")
-	Function = frappe.qb.DocType("Function")
+	The week starts on the site's first day of the week, as the Weekly Metrics rows and the Attendance by Week
+	chart do, and `attendance_total` is the one counted rule.
+	"""
+	frappe.has_permission("Cit Event", "report", throw=True)
+	today = getdate()
+	week_start = get_first_day_of_week(today)
 
+	Event = frappe.qb.DocType("Cit Event")
 	query = (
-		frappe.qb.from_(Attendance)
-		.join(Function)
-		.on(Attendance.parent == Function.name)
-		.select(Count(Attendance.name))
-		.where((Function.start_date >= last_week) & (Function.start_date <= today))
-		.where(Attendance.attendance_type.isin(COUNTED_TYPES))
+		frappe.qb.from_(Event)
+		.select(Sum(Event.attendance_total))
+		.where(Event.start_date[week_start:today] & (Event.auto_repeat == 0))
 	)
-	count = scoped(query, Function, {}).run()[0][0]
 
 	return {
-		"value": count or 0,
+		"value": cint(scoped(query, Event, {}).run()[0][0]),
 		"fieldtype": "Int",
-		"route": ["List", "Function"],
-		"route_options": {"start_date": [">=", last_week]},
+		"route": ["List", "Cit Event"],
+		"route_options": {"start_date": ["between", [str(week_start), str(today)]], "auto_repeat": 0},
 	}
 
 
 @frappe.whitelist(methods=["GET", "POST"])
 def count_people(filters: str | list | dict | None = None) -> dict:
 	"""Number card: people matching the card's filters in the reader's churches. Reads only."""
-	return count_in_readers_churches("Person", filters)
+	return count_in_readers_churches("Cit Person", filters)
 
 
 @frappe.whitelist(methods=["GET", "POST"])
 def count_families(filters: str | list | dict | None = None) -> dict:
 	"""Number card: families matching the card's filters in the reader's churches. Reads only."""
-	return count_in_readers_churches("Family", filters)
+	return count_in_readers_churches("Cit Family", filters)
 
 
 def count_people_in_list(report_name: str) -> dict:
@@ -79,8 +77,8 @@ def count_people_in_list(report_name: str) -> dict:
 			"route_options": {},
 		}
 
-	count = count_in_readers_churches("Person", frappe.parse_json(report.json).get("filters"))
-	count["route"] = ["List", "Person", "Report", report_name]
+	count = count_in_readers_churches("Cit Person", frappe.parse_json(report.json).get("filters"))
+	count["route"] = ["List", "Cit Person", "Report", report_name]
 	count["route_options"] = {field: list(condition) for field, condition in church_query_filters({}).items()}
 	return count
 
@@ -118,7 +116,9 @@ def count_in_readers_churches(doctype, filters):
 	# A child table filter joins one row per match, so count each record once.
 	distinct_records = Count(frappe.qb.DocType(doctype).name).distinct()
 	return {
-		"value": frappe.qb.get_query(doctype, filters=rows, fields=[distinct_records]).run()[0][0],
+		"value": frappe.qb.get_query(
+			doctype, filters=rows, fields=[distinct_records], db_query_compat=True
+		).run()[0][0],
 		"fieldtype": "Int",
 		"route": ["List", doctype],
 		"route_options": {row[1]: [row[2], row[3]] for row in rows},
@@ -172,7 +172,7 @@ def bucket_label(start, time_interval):
 		return formatdate(start, "d MMM")
 	if time_interval == "Quarterly":
 		quarter = (start.month - 1) // 3 + 1
-		return f"Q{quarter} {start.year}"
+		return _("Q{0} {1}", context="Chart label: quarter and year").format(quarter, start.year)
 	if time_interval == "Yearly":
 		return str(start.year)
 	return formatdate(start, "MMM YYYY")

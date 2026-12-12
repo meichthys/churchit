@@ -38,7 +38,7 @@ from churchit.tests.test_doc_method_hygiene import (
 	passed_argument,
 )
 
-NOTE = "Person Note"
+NOTE = "Cit Person Note"
 
 # Doctypes that carry one of the two permission hooks on purpose, and why the other is not needed.
 ONE_SIDED_PERMISSION_HOOKS: dict[str, str] = {
@@ -50,18 +50,18 @@ ONE_SIDED_PERMISSION_HOOKS: dict[str, str] = {
 
 # Functions that read Person Note past its hooks, and why nobody sees a note through them.
 RAW_NOTE_READS = {
-	"church_people/privacy.py:forget_ai_chats": (
+	"cit_people/privacy.py:forget_ai_chats": (
 		"finds the AI chats about the notes of a person whose data is removed, to delete them, for a "
 		"manager who may change the person or the retention job; it returns nothing"
 	),
-	"church_people/privacy.py:forget_records_about": (
+	"cit_people/privacy.py:forget_records_about": (
 		"deletes every note about a person whose data is removed, for a manager who may change them "
 		"or the retention job; it returns nothing"
 	),
 	"setup/sample_data.py:_delete_docs": "deletes the demo data, for a System Manager",
 	"setup/sample_data.py:_delete_submittable_docs": "deletes the demo data, for a System Manager",
 	"setup/sample_data.py:_insert_if_missing": "makes the demo data once, for a System Manager",
-	"setup/sample_data.py:delete_sample_data": "counts the rows a delete empties, for a System Manager; it returns no note",
+	"setup/sample_data.py:_delete_sample_data": "counts the rows a delete empties, for a System Manager; it returns no note",
 }
 
 # Reads of Person Note that apply neither of its permission hooks.
@@ -245,7 +245,7 @@ class TestPersonNoteMeta(FrappeTestCase):
 	"""
 
 	def shipped(self) -> dict:
-		with open(os.path.join(APP_DIR, "church_people/doctype/person_note/person_note.json")) as file:
+		with open(os.path.join(APP_DIR, "cit_people/doctype/cit_person_note/cit_person_note.json")) as file:
 			return json.load(file)
 
 	def test_no_role_may_share_a_note(self):

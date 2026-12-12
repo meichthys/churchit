@@ -49,7 +49,7 @@ them with the Read tool. The first command that fails saves `failed.png`, prints
 | `login <user> [password]` | API login. Password defaults to `admin` for Administrator, else the email |
 | `nav <path>` | Go to the path, wait for network idle, hide Frappe's onboarding panel |
 | `wait <selector>` | Wait until the selector is visible |
-| `wait-url <glob>` | Wait for the URL, e.g. `**/desk/person/PRSN-*` after a save |
+| `wait-url <glob>` | Wait for the URL, e.g. `**/desk/cit-person/PRSN-*` after a save |
 | `click <selector>` / `fill <selector> <text>` / `press <key>` | Input (quote arguments that have spaces) |
 | `text <selector>` | Print the inner text |
 | `eval <js>` | Run the rest of the line as JS and print it as JSON. A promise is awaited |
@@ -69,14 +69,14 @@ Desk form: create a record, save it, check it, then delete it:
 ```bash
 uv run .claude/skills/run-churchit/driver.py <<'EOF'
 login Administrator
-nav /desk/person/new
+nav /desk/cit-person/new
 fill "[data-fieldname=first_name] input" Driver
 fill "[data-fieldname=last_name] input" Smoketest
 press Control+s
-wait-url **/desk/person/PRSN-*
+wait-url **/desk/cit-person/PRSN-*
 eval cur_frm.doc.name + " | " + cur_frm.doc.full_name + " | church=" + cur_frm.doc.church
 shot person-saved
-eval frappe.xcall("frappe.client.delete", {doctype: "Person", name: cur_frm.doc.name})
+eval frappe.xcall("frappe.client.delete", {doctype: "Cit Person", name: cur_frm.doc.name})
 errors
 EOF
 ```
@@ -86,7 +86,7 @@ Portal page as a member, on a phone, in dark mode:
 ```bash
 uv run .claude/skills/run-churchit/driver.py --device mobile --theme dark <<'EOF'
 login james.wilson@example.com
-nav /attendance
+nav /portal/attendance
 text main
 shot attendance-mobile-dark
 errors
@@ -96,7 +96,7 @@ EOF
 ## Direct invocation (Python, no browser)
 
 ```bash
-pilot -b dev frappe --site churchit.localhost execute frappe.client.get_count --kwargs '{"doctype": "Person"}'
+pilot -b dev frappe --site churchit.localhost execute frappe.client.get_count --kwargs '{"doctype": "Cit Person"}'
 printf 'from churchit.church_scope import is_people_directory_private\nprint(is_people_directory_private())\n' \
   | pilot -b dev frappe --site churchit.localhost console
 pilot -b dev frappe --site churchit.localhost migrate     # after doctype, fixture or patch changes (~11 s)
@@ -107,20 +107,20 @@ REST with a cookie jar. Use `-g` when the URL has `[`:
 ```bash
 jar=$(mktemp)
 curl -s -c "$jar" -X POST http://churchit.localhost:8000/api/method/login -d usr=Administrator -d pwd=admin
-curl -sg -b "$jar" 'http://churchit.localhost:8000/api/resource/Person?filters=[["last_name","=","Smoketest"]]'
+curl -sg -b "$jar" 'http://churchit.localhost:8000/api/resource/Cit%20Person?filters=[["last_name","=","Smoketest"]]'
 ```
 
 ## Test
 
 ```bash
-pilot -b dev frappe --site churchit.localhost run-tests --module churchit.tests.test_www_attendance
+pilot -b dev frappe --site churchit.localhost run-tests --module churchit.cit_ministries.test_member_attendance
 ```
 
-This runs 11 tests in about 3 s. The exit code is non-zero on failure. Run modules one at a time. A
+This runs 12 tests in about 3 s. The exit code is non-zero on failure. Run modules one at a time. A
 full `run-tests --app churchit` run commits to the dev site: it re-creates the sample data and leaves
 multi-church switched off.
 
-While you work, run the modules of the files you changed and the hygiene tests. All 15 hygiene
+While you work, run the modules of the files you changed and the hygiene tests. All 16 hygiene
 modules take about 90 s together:
 
 ```bash

@@ -17,8 +17,8 @@ import frappe
 from frappe.model import table_fields
 from frappe.tests.utils import FrappeTestCase
 
-from churchit.church_people.privacy import PERSONAL_DOCTYPES, RECORDS_ABOUT_THE_PERSON
-from churchit.church_setup.multi_church import revealed_fields
+from churchit.cit_people.privacy import PERSONAL_DOCTYPES, RECORDS_ABOUT_THE_PERSON
+from churchit.cit_setup.multi_church import revealed_fields
 
 APP_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
@@ -57,9 +57,9 @@ HELP_TEXT_TAGS = {"a", "b", "br", "code", "em", "i", "strong"}
 # The records patches/after_install seeds for each Link status doctype. A church may rename or
 # delete them, so the check reads this copy, not the site.
 STATE_LINKED_STATUSES = {
-	"Group Status": {"Active", "Inactive"},
-	"Missionary Status": {"Active", "Pending", "Inactive"},
-	"Prayer Request Status": {"Requested", "Being Prayed For", "Answered"},
+	"Cit Group Status": {"Active", "Inactive"},
+	"Cit Missionary Status": {"Active", "Pending", "Inactive"},
+	"Cit Prayer Request Status": {"Requested", "Being Prayed For", "Answered"},
 }
 
 
@@ -88,19 +88,24 @@ TEXT_LIST_TYPES = {
 }
 RICH_TEXT_TYPES = {"HTML Editor", "Markdown Editor", "Text Editor"}
 PREVIEW_EXCLUDED_TYPES = RICH_TEXT_TYPES | {"Check", "Dynamic Link", "Geolocation"}
-PRIVATE_PREVIEW_DOCTYPES = {"Background Check", "Care Request", "Counseling Case", "Person Note"}
+PRIVATE_PREVIEW_DOCTYPES = {
+	"Cit Background Check",
+	"Cit Care Request",
+	"Cit Counseling Case",
+	"Cit Person Note",
+}
 
 # Staff quote these numbers, so the list keeps the ID column and filter.
 ID_KEPT = {
-	"Bible Translation": "the ID is the abbreviation",
-	"Church Asset": "asset tags",
-	"Collection": "GL journal and bank reconciliation",
-	"Counseling Case": "a case has no name",
-	"Expense": "GL journal and bank reconciliation",
-	"Fund Transfer": "GL journal and bank reconciliation",
-	"Online Donation": "GL journal and bank reconciliation",
+	"Cit Bible Translation": "the ID is the abbreviation",
+	"Cit Asset": "asset tags",
+	"Cit Collection": "GL journal and bank reconciliation",
+	"Cit Counseling Case": "a case has no name",
+	"Cit Expense": "GL journal and bank reconciliation",
+	"Cit Fund Transfer": "GL journal and bank reconciliation",
+	"Cit Online Donation": "GL journal and bank reconciliation",
 }
-ID_FILTER_KEPT = {"Room Booking": "the printed setup sheet quotes the booking number"}
+ID_FILTER_KEPT = {"Cit Room Booking": "the printed setup sheet quotes the booking number"}
 
 QUOTED_ID = re.compile(r"\{\{\s*doc\.name\s*(?:\|[^}]*)?\}\}")
 INCLUDED_TEMPLATE = re.compile(r"\{%-?\s*include\s+[\"']([^\"']+)")
@@ -236,7 +241,7 @@ def assert_list_ratchet(test: FrappeTestCase, found: dict, exceptions: dict[str,
 COLUMN_BUDGET_EXCEPTIONS = {}
 
 TITLE_WIDTH_EXCEPTIONS = {
-	"Memory Session": "it has no title field, so its subject is the ID, which takes no width",
+	"Cit Memory Session": "it has no title field, so its subject is the ID, which takes no width",
 }
 
 TEXT_COLUMN_EXCEPTIONS = {}
@@ -252,7 +257,7 @@ ID_RULE_EXCEPTIONS = {}
 STATUS_COLOR_EXCEPTIONS = {}
 
 QUOTED_ID_EXCEPTIONS = {
-	"church_people/print_format/member_qr_card/member_qr_card.json": "The card prints the Person ID beside the QR code that the Check-In Station scans",
+	"cit_people/print_format/member_qr_card/member_qr_card.json": "The card prints the Person ID beside the QR code that the Check-In Station scans",
 }
 
 PREVIEW_FIELD_EXCEPTIONS = {}
@@ -264,7 +269,7 @@ SEARCH_FIELD_EXCEPTIONS = {}
 SEARCH_COUNT_EXCEPTIONS = {}
 
 SORT_EXCEPTIONS = {
-	"Follow-up Action Run": "a log of automation runs",
+	"Cit Follow-up Action Run": "a log of automation runs",
 }
 
 # R2: form checks (UX roadmap U1). Each exception maps a doctype, or "Doctype.field", to its fixing phase.
@@ -292,7 +297,7 @@ TEXT_HEIGHT_EXCEPTIONS = {}
 
 # Child doctype: an in_list_view field without `columns`, more than 5 grid columns, or a text column.
 GRID_EXCEPTIONS = {
-	"Slide": "The slide text is the only value that tells the rows apart, so it stays in the grid",
+	"Cit Slide": "The slide text is the only value that tells the rows apart, so it stays in the grid",
 }
 
 # Doctype.fieldname: a collapsible section without collapsible_depends_on.
@@ -301,42 +306,41 @@ COLLAPSIBLE_EXCEPTIONS = {}
 # Doctype.fieldname: collapsed sections of routine system values, which stay closed. Each has a
 # one-line description of what it holds.
 ROUTINE_COLLAPSED = {
-	"Bible Memory Item.internal_section": "Mistake counts per word that the Bible Memory page keeps",
-	"Bulletin.section_break_sections": "Print toggles that Bulletin Settings defaults, set once",
-	"Church AI Settings.warning_app_section": "A warning to read before AI is turned on; it holds no data",
-	"Church AI Settings.warning_data_section": "A warning to read before AI is turned on; it holds no data",
-	"Church AI Settings.warning_text_section": "A warning to read before AI is turned on; it holds no data",
-	"Church AI Settings.warning_turning_on_section": "A warning to read before AI is turned on; it holds no data",
-	"Church AI Settings.warning_flow_agents_section": "A warning to read before AI is turned on; it holds no data",
-	"Church AI Settings.warning_turning_off_section": "A warning to read before AI is turned on; it holds no data",
-	"Church AI Settings.warning_no_switch_section": "A warning to read before AI is turned on; it holds no data",
-	"Church AI Settings.warning_knowledge_section": "A warning to read before AI is turned on; it holds no data",
-	"Missionary.location_section": "The map pin, which choosing a country places",
+	"Cit Bible Memory Item.internal_section": "Mistake counts per word that the Bible Memory page keeps",
+	"Cit Bulletin.section_break_sections": "Print toggles that Bulletin Settings defaults, set once",
+	"Cit AI Settings.warning_app_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_data_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_text_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_turning_on_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_flow_agents_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_turning_off_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_no_switch_section": "A warning to read before AI is turned on; it holds no data",
+	"Cit AI Settings.warning_knowledge_section": "A warning to read before AI is turned on; it holds no data",
 }
 
 # Doctype: why its Version rows may stay after Remove Personal Data. A gap line is a leak to close in
-# church_people/privacy.py. test_privacy_history.is_gap reads a line that holds " gap:" as a gap.
+# cit_people/privacy.py. test_privacy_history.is_gap reads a line that holds " gap:" as a gap.
 PERSON_HISTORY_EXCEPTIONS = {
-	"Church Email": "Kept for its other recipients; anonymizing removes the person's name and email from its history",
-	"Church Task": "Kept for the task; anonymizing removes the person's name and email from its history",
-	"Collection": "Kept for its other donors; anonymizing removes the person's name and email from its history",
-	"Contact Verification": "Kept for its other people; anonymizing removes the person's name and email from its history",
-	"Family": "Kept for its other members; anonymizing removes the person's name, email and first name from its history and from its members' histories",
-	"Function": "Kept for its other attendees; anonymizing removes the person's name and email from its history",
-	"Group": "Kept for its other members; anonymizing removes the person's name and email from its history",
-	"Meeting Minutes": "Kept for the meeting; anonymizing removes the attendee's name and email from its history",
-	"Ministry": "Kept for the ministry; anonymizing removes the coordinator's name and email from its history",
-	"Ministry Team Position": "Kept for its other people; anonymizing removes the person's name and email from its history",
-	"Missionary": "Kept for the missionary; anonymizing removes the person's name and email from its history",
-	"Room Booking": "Kept for the booking; anonymizing removes the person's name and email from its history",
-	"Sermon": "Kept for the sermon; anonymizing removes the preacher's name and email from its history",
-	"Sermon Series": "Kept for the series; anonymizing removes the person's name and email from its history",
+	"Cit Email": "Kept for its other recipients; anonymizing removes the person's name and email from its history",
+	"Cit Task": "Kept for the task; anonymizing removes the person's name and email from its history",
+	"Cit Collection": "Kept for its other donors; anonymizing removes the person's name and email from its history",
+	"Cit Contact Verification": "Kept for its other people; anonymizing removes the person's name and email from its history",
+	"Cit Family": "Kept for its other members; anonymizing removes the person's name, email and first name from its history and from its members' histories",
+	"Cit Event": "Kept for its other attendees; anonymizing removes the person's name and email from its history",
+	"Cit Group": "Kept for its other members; anonymizing removes the person's name and email from its history",
+	"Cit Meeting Minutes": "Kept for the meeting; anonymizing removes the attendee's name and email from its history",
+	"Cit Ministry": "Kept for the ministry; anonymizing removes the coordinator's name and email from its history",
+	"Cit Ministry Team Position": "Kept for its other people; anonymizing removes the person's name and email from its history",
+	"Cit Missionary": "Kept for the missionary; anonymizing removes the person's name and email from its history",
+	"Cit Room Booking": "Kept for the booking; anonymizing removes the person's name and email from its history",
+	"Cit Sermon": "Kept for the sermon; anonymizing removes the preacher's name and email from its history",
+	"Cit Sermon Series": "Kept for the series; anonymizing removes the person's name and email from its history",
 }
 
 # Doctype: why a record keeps a viewed row for every open.
 TRACK_VIEWS_AUDITED = {
-	"Person": "Shows who opened a record that holds health and family details",
-	"Prayer Request": "Shows who read a private prayer request",
+	"Cit Person": "Shows who opened a record that holds health and family details",
+	"Cit Prayer Request": "Shows who read a private prayer request",
 }
 
 
@@ -465,12 +469,26 @@ def get_grid_doctypes() -> set[str]:
 def has_person_link(data: dict, doctypes: dict[str, dict]) -> bool:
 	"""Whether *data*, or a child table of it, has a Link field to Person."""
 	for field in data["fields"]:
-		if field["fieldtype"] == "Link" and field.get("options") == "Person":
+		if field["fieldtype"] == "Link" and field.get("options") == "Cit Person":
 			return True
 		child = doctypes.get(field.get("options")) if field["fieldtype"] in table_fields else None
 		if child and has_person_link(child, doctypes):
 			return True
 	return False
+
+
+# frappe.meta.docfield_map["Cit Person"].anniversary, or .Person.anniversary for a one-word name.
+DOCFIELD_LOOKUP = re.compile(
+	r"docfield_map(?:\.(?P<bare>\w+)|\[\s*(?P<q>[\"'])(?P<quoted>[^\"']+)(?P=q)\s*\])\.(?P<field>\w+)"
+)
+
+
+def get_docfield_lookups() -> Iterator[tuple[str, str, str]]:
+	"""(script path, doctype, fieldname) for each docfield_map lookup in churchit's scripts."""
+	for path in sorted(glob.glob(os.path.join(APP_DIR, "**", "*.js"), recursive=True)):
+		with open(path) as file:
+			for match in DOCFIELD_LOOKUP.finditer(file.read()):
+				yield os.path.relpath(path, APP_DIR), match["bare"] or match["quoted"], match["field"]
 
 
 class TestDeskUiHygiene(FrappeTestCase):
@@ -711,7 +729,7 @@ class TestDeskUiHygiene(FrappeTestCase):
 		found = {}
 		for _, data in doctype_files():
 			fields = get_search_fields(data)
-			limit = MAX_PERSON_SEARCH_FIELDS if data["name"] == "Person" else MAX_SEARCH_FIELDS
+			limit = MAX_PERSON_SEARCH_FIELDS if data["name"] == "Cit Person" else MAX_SEARCH_FIELDS
 			if len(fields) > limit:
 				found[data["name"]] = f"{len(fields)} search fields: {', '.join(fields)}"
 		rule = f"A doctype has {MAX_SEARCH_FIELDS} search fields at most, Person {MAX_PERSON_SEARCH_FIELDS}"
@@ -849,14 +867,16 @@ class TestDeskUiHygiene(FrappeTestCase):
 		"""Version rows hold the old values of a record, a person's name among them.
 
 		A doctype with track_changes that links to a Person loses its Version rows when the person is
-		anonymized (church_people/privacy.py), or sits in PERSON_HISTORY_EXCEPTIONS with the reason.
+		anonymized (cit_people/privacy.py), or sits in PERSON_HISTORY_EXCEPTIONS with the reason.
 
 		This reads only the PERSONAL_DOCTYPES and RECORDS_ABOUT_THE_PERSON tuples. A doctype whose history
 		anonymizing scrubs rather than deletes (privacy.scrub_history) keeps a line with that reason.
-		church_people/test_privacy_history.py proves the lines by behavior.
+		cit_people/test_privacy_history.py proves the lines by behavior.
 		"""
 		doctypes = {data["name"]: data for _path, data in doctype_files()}
-		forgotten = {"Person"} | {doctype for doctype, _field in PERSONAL_DOCTYPES + RECORDS_ABOUT_THE_PERSON}
+		forgotten = {"Cit Person"} | {
+			doctype for doctype, _field in PERSONAL_DOCTYPES + RECORDS_ABOUT_THE_PERSON
+		}
 		found = {
 			name: "Version rows may keep the person's name"
 			for name, data in doctypes.items()
@@ -867,3 +887,12 @@ class TestDeskUiHygiene(FrappeTestCase):
 		}
 		rule = "A tracked record about a person loses its Version rows when the person is anonymized"
 		assert_list_ratchet(self, found, PERSON_HISTORY_EXCEPTIONS, rule)
+
+	def test_scripts_read_docfields_that_exist(self):
+		"""A docfield_map lookup of a missing doctype or field throws in the form's setup and leaves it blank."""
+		missing = [
+			f"{path}: {doctype}.{fieldname}"
+			for path, doctype, fieldname in get_docfield_lookups()
+			if not frappe.db.exists("DocType", doctype) or not frappe.get_meta(doctype).has_field(fieldname)
+		]
+		self.assertEqual(missing, [])

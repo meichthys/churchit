@@ -15,7 +15,7 @@ import frappe
 from churchit.ai import reports, runner
 from churchit.ai.private_doctypes import RECOMMENDED
 from churchit.ai.switch import SETTINGS, extend_bootinfo
-from churchit.church_foundations.church_access import set_user_church
+from churchit.cit_foundations.church_access import set_user_church
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_person, make_two_churches, pop_logs
 
 STAFF_A = "_test_explain_staff_a@example.com"
@@ -93,13 +93,13 @@ class TestWhichReports(ExplainTestCase):
 		self.assertRaises(frappe.PermissionError, self.explain, STAFF_A, "Donations")
 
 		_answer, started = self.explain(FINANCE_A, "Donations")
-		self.assertIn("Collection", started["sends"], "Giving records go to Private Work")
+		self.assertIn("Cit Collection", started["sends"], "Giving records go to Private Work")
 
 	def test_a_fund_report_counts_as_giving_records(self):
 		"""Its doctype is Fund, but its rows total gifts."""
 		_answer, started = self.explain(FINANCE_A, "Fund Balances")
-		self.assertEqual(frappe.db.get_value("Report", "Fund Balances", "ref_doctype"), "Fund")
-		self.assertIn("Collection", started["sends"])
+		self.assertEqual(frappe.db.get_value("Report", "Fund Balances", "ref_doctype"), "Cit Fund")
+		self.assertIn("Cit Collection", started["sends"])
 
 	def test_ai_off_and_a_website_user_are_refused(self):
 		frappe.db.set_single_value(SETTINGS, "enabled", 0)
@@ -119,7 +119,9 @@ class TestWhatTheAIGets(ExplainTestCase):
 		self.assertNotIn(self.person_b, started["prompt"])
 		self.assertEqual(answer["token"], "t" * 32)
 		self.assertEqual(started["check"], reports.CHECK)
-		self.assertEqual(started["sends"], {"Person", "Membership Type", "Member Status"})
+		self.assertEqual(
+			started["sends"], {"Cit Person", "Cit Family", "Cit Membership Type", "Cit Member Status"}
+		)
 
 	def test_the_rows_are_data_after_the_instructions(self):
 		_answer, started = self.explain(STAFF_A, "People", {"person_name": "_Test Explain"})
@@ -140,8 +142,8 @@ class TestWhatTheAIGets(ExplainTestCase):
 	def test_a_report_on_a_private_doctype_sends_records_of_that_doctype(self):
 		"""The runner gives them to Private Work, because Visitation Log is recommended for the list."""
 		_answer, started = self.explain(CARE_A, "Visitation Followups Needed")
-		self.assertIn("Visitation Log", started["sends"])
-		self.assertIn("Visitation Log", RECOMMENDED)
+		self.assertIn("Cit Visitation Log", started["sends"])
+		self.assertIn("Cit Visitation Log", RECOMMENDED)
 
 	def test_at_most_200_rows_without_masked_and_health_fields(self):
 		columns = [
@@ -154,7 +156,7 @@ class TestWhatTheAIGets(ExplainTestCase):
 		]
 		rows.append(["Total", "", 31125])
 
-		table = reports.get_table("Person", columns, rows)
+		table = reports.get_table("Cit Person", columns, rows)
 
 		self.assertEqual(table["columns"], ["Name", "Attendance"])
 		self.assertEqual((len(table["rows"]), table["total_rows"]), (200, 251))
@@ -171,9 +173,9 @@ class TestWhatTheAIGets(ExplainTestCase):
 		rows = [{"full_name": "P1", "last_visited_on": "2026-11-01"}]
 
 		frappe.set_user(STAFF_A)
-		self.assertEqual(reports.get_table("Person", columns, rows)["columns"], ["Name"])
+		self.assertEqual(reports.get_table("Cit Person", columns, rows)["columns"], ["Name"])
 		frappe.set_user(CARE_A)
-		self.assertEqual(reports.get_table("Person", columns, rows)["columns"], ["Name", "Visited"])
+		self.assertEqual(reports.get_table("Cit Person", columns, rows)["columns"], ["Name", "Visited"])
 
 
 class TestAnswer(ExplainTestCase):

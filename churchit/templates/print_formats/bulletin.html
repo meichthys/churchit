@@ -62,8 +62,9 @@
 {%- set contact = doc.contact_information -%}
 {%- set order_of_worship = doc.order_of_worship if doc.show_order_of_worship else [] -%}
 {%- set church_roles = doc.church_roles if doc.show_church_roles else [] -%}
-{%- set upcoming = doc.upcoming_functions if doc.show_upcoming_functions else [] -%}
+{%- set upcoming = doc.upcoming_events if doc.show_upcoming_events else [] -%}
 {%- set ministries = doc.ministries if doc.show_ministries else [] -%}
+{%- set groups = doc.groups if doc.show_groups else None -%}
 {%- set missionary = doc.featured_missionary if doc.show_missionary else None -%}
 {%- set prayer_requests = doc.prayer_requests if doc.show_prayer_requests else [] -%}
 {%- set birthdays = doc.birthdays if doc.show_birthdays else [] -%}
@@ -93,6 +94,18 @@
       {%- for role in church_roles %}
       <div class="role"><span class="entry-title">{{ role.role | e }}:</span> {{ role.people | join(", ") | e }}</div>
       {%- endfor %}
+      {%- endif %}
+
+      {%- if groups and groups.rows %}
+      {{ section(_("Groups")) }}
+      <table class="rows">
+        {%- for group in groups.rows %}
+        <tr><td>{{ group.name | e }}{% if group.when %} <span class="entry-detail">{{ group.when | e }}</span>{% endif %}</td></tr>
+        {%- endfor %}
+        {%- if groups.more %}
+        <tr><td class="entry-detail">{{ _("and {0} more").format(groups.more) }}</td></tr>
+        {%- endif %}
+      </table>
       {%- endif %}
 
       {%- if church_verse or doc.show_contact_information %}
@@ -127,8 +140,8 @@
       {%- if doc.cover_image %}
       <div class="cover-image"><img src="{{ doc.cover_image | e }}"></div>
       {%- endif %}
-      <h1 class="cover-title">{{ doc.function_name | e }}</h1>
-      <div class="cover-date">{{ frappe.utils.formatdate(doc.function_date, "EEEE, MMMM d, yyyy") }}</div>
+      <h1 class="cover-title">{{ doc.event_name | e }}</h1>
+      <div class="cover-date">{{ frappe.utils.formatdate(doc.event_date, "EEEE, MMMM d, yyyy") }}</div>
       {%- if verse %}
       <div class="cover-verse">
         {%- if verse.text %}&ldquo;{{ verse.text | e }}&rdquo;{% endif %}
@@ -148,13 +161,16 @@
 
       {%- if order_of_worship %}
       {{ section(_("Order of Worship")) }}
+      {%- set has_times = order_of_worship | selectattr("time") | list | length > 0 -%}
       <table class="rows">
         {%- for item in order_of_worship %}
         {%- if item.is_header %}
-        <tr><th colspan="2">{{ item.title | e }}</th></tr>
+        <tr><th colspan="{{ 2 if has_times else 1 }}">{{ item.title | e }}</th></tr>
         {%- else %}
         <tr>
+          {%- if has_times %}
           <td class="when">{{ item.time or "" }}</td>
+          {%- endif %}
           <td>{{ item.title | e }}{% if item.detail %}<div class="entry-detail">{{ item.detail | e }}</div>{% endif %}</td>
         </tr>
         {%- endif %}
@@ -166,7 +182,7 @@
       {{ section(_("Prayer Requests")) }}
       <table class="rows">
         {%- for row in prayer_requests %}
-        <tr><td>{{ row.title | e }}{% if row.recipient_name %} <span class="entry-detail">{{ _("for") }} {{ row.recipient_name | e }}</span>{% endif %}</td></tr>
+        <tr><td>{{ row.title | e }}{% if row.recipient_name %} <span class="entry-detail">{{ _("for {0}").format(row.recipient_name | e) }}</span>{% endif %}</td></tr>
         {%- endfor %}
       </table>
       {%- endif %}
@@ -181,8 +197,8 @@
       {%- if upcoming %}
       {{ section(_("Upcoming")) }}
       <table class="rows">
-        {%- for function in upcoming %}
-        <tr><td class="when">{{ function.day }}</td><td>{{ function.name | e }}{% if function.time %} <span class="entry-detail">{{ function.time }}</span>{% endif %}</td></tr>
+        {%- for event in upcoming %}
+        <tr><td class="when">{{ event.day }}</td><td>{{ event.name | e }}{% if event.time %} <span class="entry-detail">{{ event.time }}</span>{% endif %}</td></tr>
         {%- endfor %}
       </table>
       {%- endif %}
@@ -219,7 +235,7 @@
       <h3>{{ entry.sermon.title | e }}</h3>
       <div class="meta">
         {%- if entry.preacher %}{{ entry.preacher | e }} &middot; {% endif -%}
-        {{ frappe.utils.formatdate(doc.function_date, "MMMM d, yyyy") }}
+        {{ frappe.utils.formatdate(doc.event_date, "EEEE, MMMM d, yyyy") }}
       </div>
       <div class="content">{{ entry.handout.rendered_content }}</div>
     </div>

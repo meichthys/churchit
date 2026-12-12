@@ -1,0 +1,47 @@
+{
+ "actions": [],
+ "creation": "2026-10-11 12:00:00.000000",
+ "description": "A person who can fill a Ministry Team Position.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-ministries",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "person",
+  "max_times_per_month"
+ ],
+ "fields": [
+  {
+   "columns": 6,
+   "fieldname": "person",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Person",
+   "options": "Cit Person",
+   "reqd": 1
+  },
+  {
+   "columns": 3,
+   "default": "0",
+   "description": "The most times a month this person serves here. 0 means no limit.",
+   "fieldname": "max_times_per_month",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Most Times a Month",
+   "non_negative": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-10-31 13:14:57.000000",
+ "modified_by": "Administrator",
+ "module": "Cit Ministries",
+ "name": "Cit Ministry Team Position Person",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

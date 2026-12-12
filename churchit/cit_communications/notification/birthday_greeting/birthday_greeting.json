@@ -1,0 +1,29 @@
+{
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.primary_email and doc.membership_status == \"Active\"",
+ "condition_type": "Python",
+ "creation": "2026-05-29 00:00:00.000000",
+ "date_changed": "next_birthday",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Cit Person",
+ "enabled": 0,
+ "event": "Days Before",
+ "is_standard": 1,
+ "message": "<p>Dear {{ doc.first_name }},</p>\n\n<p>Happy birthday from your church family! We are so thankful for you and pray that the Lord will bless you abundantly this year.</p>\n\n<p><em>\"This is the day that the Lord has made; let us rejoice and be glad in it.\"</em> (Psalm 118:24)</p>\n\n<p>With love,<br>{{ church_name(doc) or \"Your Church Family\" }}</p>",
+ "modified": "2026-12-03 02:01:55.636506",
+ "modified_by": "Administrator",
+ "module": "Cit Communications",
+ "name": "Birthday Greeting",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_document_field": "notification_address,emails"
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0,
+ "subject": "Happy Birthday, {{ doc.first_name }}!"
+}

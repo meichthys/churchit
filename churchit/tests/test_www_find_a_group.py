@@ -7,15 +7,14 @@ import frappe
 from frappe.utils import add_days, set_request, today
 from frappe.website.serve import get_response
 
-from churchit.church_website.context import update_website_context
-from churchit.church_website.published_fields import published_field_map
-from churchit.patches.v1_0 import add_find_a_group_to_navbar
+from churchit.cit_website.context import update_website_context
+from churchit.cit_website.published_fields import published_field_map
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
 	ensure_user,
 	make_address,
-	make_function,
+	make_event,
 	make_person,
 	make_two_churches,
 )
@@ -32,9 +31,9 @@ class TestFindAGroup(RollbackEachTest):
 		cls.root, cls.church, cls.other_church = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
 		for church in (cls.church, cls.other_church):
-			frappe.db.set_value("Church", church, "publish", 1)
-		ensure("Group Type", {"type": "_Test Finder Type"})
-		ensure("Group Role", {"role": "Member"})
+			frappe.db.set_value("Cit Church", church, "publish", 1)
+		ensure("Cit Group Type", {"type": "_Test Finder Type"})
+		ensure("Cit Group Role", {"role": "Member"})
 
 	def tearDown(self):
 		frappe.local.form_dict = frappe._dict()
@@ -43,7 +42,7 @@ class TestFindAGroup(RollbackEachTest):
 	def make_group(self, name, church=None, **values):
 		return frappe.get_doc(
 			{
-				"doctype": "Group",
+				"doctype": "Cit Group",
 				"group_name": name,
 				"church": church or self.church,
 				"public": 1,
@@ -55,7 +54,7 @@ class TestFindAGroup(RollbackEachTest):
 	def make_schedule(self, group, **values):
 		address = make_address("_Test Finder Home", address_line1="12 Hidden Lane", city="Shelbyville")
 		frappe.db.set_value("Address", address.name, {"latitude": 40.12345, "longitude": -88.98765})
-		return make_function(
+		return make_event(
 			"_Test Finder Meeting",
 			church=self.church,
 			group=group.name,
@@ -109,7 +108,18 @@ class TestFindAGroup(RollbackEachTest):
 		group = self.make_group("_Test Finder Guest Join")
 		target = quote(f"/find-a-group?group={group.name}&church={self.church}", safe="")
 
-		self.assertIn(f'href="/login?redirect-to={target}"', self.serve())
+		html = self.serve()
+		self.assertIn(f'href="/login?redirect-to={target}"', html)
+		self.assertIn("Sign in to join", html)
+
+	def test_a_guest_is_offered_the_connection_card(self):
+		self.make_group("_Test Finder Newcomer")
+		# The footer's I'm New link shows to everyone, so look for the page's own line.
+		self.assertIn("Fill in a Connection Card", self.serve())
+
+		user = ensure_user("_test_finder_regular@example.com", "_Test Finder Regular")
+		make_person("_Test Finder", "Regular", church=self.church, user=user)
+		self.assertNotIn("Fill in a Connection Card", self.serve(user))
 
 	def test_a_member_joins_on_the_page(self):
 		self.make_group("_Test Finder Member Join", requires_approval=1)
@@ -119,6 +129,15 @@ class TestFindAGroup(RollbackEachTest):
 		self.assertIn("find-group-join", html)
 		self.assertIn("Ask to Join", html)
 		self.assertNotIn("/login?redirect-to=", html)
+
+	def test_the_filter_count_is_announced_and_a_new_badge_keeps_focus(self):
+		self.make_group("_Test Finder Announced")
+
+		html = self.serve()
+
+		self.assertRegex(html, r'<p[^>]*id="find-group-count"[^>]*role="status"')
+		self.assertIn("groups shown", html)
+		self.assertIn('tabindex="-1"', html)
 
 	def test_full_and_closed_groups_say_so(self):
 		person = make_person("_Test Finder", "Member Two", church=self.church).name
@@ -151,23 +170,8 @@ class TestFindAGroup(RollbackEachTest):
 				if source["route"] == ROUTE
 			}
 
-		self.assertEqual(access("Group", "group_name"), {"public"})
-		self.assertEqual(access("Group", "description"), {"public"})
+		self.assertEqual(access("Cit Group", "group_name"), {"public"})
+		self.assertEqual(access("Cit Group", "description"), {"public"})
 		self.assertEqual(access("Address", "city"), {"public"})
 		self.assertEqual(access("Address", "address_line1"), set())
-		self.assertEqual(access("Group", "meets"), set())
-
-
-class TestFindAGroupNavbar(RollbackEachTest):
-	def test_the_patch_adds_the_item_after_ministries_once(self):
-		settings = frappe.get_doc("Website Settings")
-		settings.top_bar_items = []
-		for url in ("/home", "/ministries", "/calendar"):
-			settings.append("top_bar_items", {"label": url.strip("/").title(), "url": url, "right": 1})
-		settings.save(ignore_permissions=True)
-
-		add_find_a_group_to_navbar.execute()
-		add_find_a_group_to_navbar.execute()
-
-		urls = [row.url for row in frappe.get_doc("Website Settings").top_bar_items]
-		self.assertEqual(urls, ["/home", "/ministries", "/find-a-group", "/calendar"])
+		self.assertEqual(access("Cit Group", "meets"), set())

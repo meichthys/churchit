@@ -6,40 +6,74 @@
 {% block head_include %}
 {# FullCalendar 6 injects its own styles, so there is no stylesheet to pull in #}
 <style>
+	/* FullCalendar in the website's palette: ink events on the paper, today washed in the accent,
+	   frappe-ui's quiet buttons with the chosen view in ink. */
 	#church-calendar {
-		max-width: 1100px;
-		margin: 1.5rem auto;
-		--fc-border-color: var(--border-color);
-		--fc-page-bg-color: var(--bg-color);
-		--fc-neutral-bg-color: var(--subtle-fg);
-		--fc-today-bg-color: color-mix(in srgb, var(--primary-color) 10%, transparent);
-		--fc-list-event-hover-bg-color: var(--subtle-fg);
+		margin: 1.5rem 0;
+		--fc-border-color: var(--outline-gray-1);
+		--fc-page-bg-color: var(--surface-base);
+		--fc-neutral-bg-color: var(--surface-gray-1);
+		--fc-today-bg-color: var(--accent-wash);
+		--fc-list-event-hover-bg-color: var(--surface-gray-1);
+		--fc-event-bg-color: var(--surface-gray-10);
+		--fc-event-border-color: var(--surface-gray-10);
+		--fc-event-text-color: var(--ink-base);
+		--fc-button-text-color: var(--ink-gray-8);
+		--fc-button-bg-color: var(--surface-gray-2);
+		--fc-button-border-color: transparent;
+		--fc-button-hover-bg-color: var(--surface-gray-3);
+		--fc-button-hover-border-color: transparent;
+		--fc-button-active-bg-color: var(--surface-gray-10);
+		--fc-button-active-border-color: transparent;
+		--fc-now-indicator-color: var(--accent);
 	}
+	#church-calendar .fc-button { border-radius: var(--radius-4, 8px); box-shadow: none; text-transform: capitalize; }
+	#church-calendar .fc-button-active { color: var(--ink-base); }
+	/* a button group is one tray with a gap between its buttons, as frappe-ui's tab buttons */
+	#church-calendar .fc-button-group { gap: 2px; padding: 2px; border-radius: var(--radius-5, 10px); background: var(--surface-gray-2); }
+	#church-calendar .fc-button-group > .fc-button { margin: 0; border-radius: var(--radius-4, 8px); }
+	#church-calendar .fc-button-group > .fc-button:not(.fc-button-active, :hover) { background: transparent; }
+	/* in dark mode the accent wash turns the day muddy behind light text, so today keeps only its accent number */
+	[data-theme="dark"] #church-calendar { --fc-today-bg-color: var(--surface-gray-1); }
+	#church-calendar .fc-button:focus-visible { outline: 2px solid var(--outline-gray-4); outline-offset: 2px; box-shadow: none; }
+	#church-calendar .fc-toolbar-title {
+		font-family: var(--font-serif);
+		font-variation-settings: "opsz" 36;
+		font-weight: 500;
+		color: var(--ink-gray-9);
+	}
+	#church-calendar .fc-col-header-cell-cushion {
+		font-family: var(--font-serif);
+		font-variation-settings: "opsz" 10;
+		font-size: 0.8125rem;
+		font-weight: 600;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+		color: var(--ink-gray-7);
+	}
+	#church-calendar .fc-daygrid-day.fc-day-today .fc-daygrid-day-number { color: var(--accent); font-weight: 600; }
+	#church-calendar .fc-daygrid-dot-event .fc-daygrid-event-dot { border-color: var(--accent); }
+	#church-calendar .fc-list-event-dot { border-color: var(--accent); }
 	#church-calendar .fc-event { cursor: pointer; }
 	/* the view buttons wrap on a phone instead of widening the page */
 	#church-calendar .fc-header-toolbar { flex-wrap: wrap; gap: 8px; }
 	/* day numbers and event titles are links; follow the page text, not bootstrap's link colour */
 	#church-calendar .fc a { color: inherit; }
-	.event-modal-overlay {
-		position: fixed;
-		inset: 0;
-		background: rgba(0, 0, 0, 0.5);
-		z-index: 1050;
-		display: none;
-		align-items: flex-start;
-		justify-content: center;
-		padding-top: 5rem;
-	}
-	.event-modal-overlay.is-open { display: flex; }
-	.event-modal-dialog {
+	dialog.event-modal-dialog {
 		background: var(--card-bg);
 		color: var(--text-color);
+		border: 0;
 		border-radius: 0.5rem;
+		padding: 0;
+		margin: 5rem auto auto;
 		max-width: 500px;
 		width: calc(100% - 2rem);
+		/* a long event scrolls inside the popup; the page behind cannot scroll */
+		max-height: calc(100% - 6rem);
 		box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
-		overflow: hidden;
+		overflow: auto;
 	}
+	dialog.event-modal-dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
 	.event-modal-header {
 		display: flex;
 		align-items: center;
@@ -68,8 +102,7 @@
 
 {% block page_content %}
 <p class="text-muted">
-	Showing events from {{ frappe.utils.formatdate(window_start, "MMMM d, YYYY") }}
-	through {{ frappe.utils.formatdate(window_end, "MMMM d, YYYY") }}.
+	{{ _("Showing events from {0} through {1}.").format(frappe.utils.formatdate(window_start, "EEEE, MMMM d, yyyy"), frappe.utils.formatdate(window_end, "EEEE, MMMM d, yyyy")) }}
 </p>
 <div class="calendar-actions">
 	{% if has_branches %}
@@ -80,15 +113,13 @@
 </div>
 <div id="church-calendar"></div>
 
-<div class="event-modal-overlay" id="event-modal" role="dialog" aria-modal="true">
-	<div class="event-modal-dialog">
-		<div class="event-modal-header">
-			<h2 id="event-modal-title"></h2>
-			<button type="button" class="event-modal-close" aria-label="Close">&times;</button>
-		</div>
-		<div class="event-modal-body" id="event-modal-body"></div>
+<dialog class="event-modal-dialog" id="event-modal" aria-labelledby="event-modal-title">
+	<div class="event-modal-header">
+		<h2 id="event-modal-title"></h2>
+		<button type="button" class="event-modal-close" aria-label="{{ _("Close") }}">&times;</button>
 	</div>
-</div>
+	<div class="event-modal-body" id="event-modal-body"></div>
+</dialog>
 {% endblock %}
 
 {% block script %}
@@ -96,8 +127,25 @@
 {{ include_script("calendar.bundle.js") }}
 <script>
 (function () {
+	// Dates follow the page's language; English keeps the browser's own order (en-GB, en-AU).
+	var LANG = {{ boot.lang | tojson }};
+	if (!LANG || LANG === 'en') LANG = undefined;
 	var DATE_FORMAT = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
 	var TIME_FORMAT = { hour: 'numeric', minute: '2-digit' };
+	var DATE_RANGE = {{ _("{0} to {1}") | tojson }};
+	var ALL_DAY = {{ _("{0} (All day)") | tojson }};
+	var LABELS = {
+		when: {{ _("When:") | tojson }},
+		type: {{ _("Type:") | tojson }},
+		church: {{ _("Church:") | tojson }},
+		where: {{ _("Where:") | tojson }},
+		openMap: {{ _("Open map") | tojson }},
+		room: {{ _("Room:") | tojson }},
+		rooms: {{ _("Rooms:") | tojson }},
+		joinOnline: {{ _("Join online") | tojson }},
+		watchLive: {{ _("Watch live") | tojson }},
+		details: {{ _("Details:") | tojson }}
+	};
 
 	function escapeHtml(text) {
 		if (text == null) return '';
@@ -109,14 +157,33 @@
 			.replace(/'/g, '&#39;');
 	}
 
+	function formatDate(date) {
+		return date.toLocaleDateString(LANG, DATE_FORMAT);
+	}
+
+	function formatTime(date) {
+		return date.toLocaleTimeString(LANG, TIME_FORMAT);
+	}
+
+	function range(from, to) {
+		return DATE_RANGE.replace('{0}', from).replace('{1}', to);
+	}
+
+	// An event that runs over more than one day shows the dates of its first and last day.
 	function formatWhen(event) {
-		var when = event.start.toLocaleDateString(undefined, DATE_FORMAT);
-		if (event.allDay) return when + ' (All day)';
-		when += ' ' + event.start.toLocaleTimeString(undefined, TIME_FORMAT);
-		if (event.end) {
-			when += ' to ' + event.end.toLocaleTimeString(undefined, TIME_FORMAT);
+		var start = event.start;
+		var end = event.end;
+		var startText = formatDate(start);
+		if (event.allDay) {
+			// An all-day event ends on the day after its last day.
+			var last = end ? new Date(end) : null;
+			if (last) last.setDate(last.getDate() - 1);
+			return ALL_DAY.replace('{0}', last && last > start ? range(startText, formatDate(last)) : startText);
 		}
-		return when;
+		startText += ' ' + formatTime(start);
+		if (!end) return startText;
+		var isSameDay = end.toDateString() === start.toDateString();
+		return range(startText, (isSameDay ? '' : formatDate(end) + ' ') + formatTime(end));
 	}
 
 	function link(url, text, className) {
@@ -146,46 +213,58 @@
 		eventMap = null;
 	}
 
-	function openModal(event) {
+	var opener = null;
+
+	function openModal(event, element) {
 		var details = event.extendedProps || {};
-		var html = ['<p><span class="label">When:</span> ' + escapeHtml(formatWhen(event)) + '</p>'];
+		var html = ['<p><span class="label">' + escapeHtml(LABELS.when) + '</span> ' + escapeHtml(formatWhen(event)) + '</p>'];
 		if (details.type) {
-			html.push('<p><span class="label">Type:</span> ' + escapeHtml(details.type) + '</p>');
+			html.push('<p><span class="label">' + escapeHtml(LABELS.type) + '</span> ' + escapeHtml(details.type) + '</p>');
 		}
 		if (details.church_name && isBranchesShown()) {
-			html.push('<p><span class="label">Church:</span> ' + escapeHtml(details.church_name) + '</p>');
+			html.push('<p><span class="label">' + escapeHtml(LABELS.church) + '</span> ' + escapeHtml(details.church_name) + '</p>');
 		}
 		if (details.address) {
-			var mapLink = details.map_url ? ' ' + link(details.map_url, 'Open map') : '';
-			html.push('<p><span class="label">Where:</span> ' + escapeHtml(details.address) + mapLink + '</p>');
+			var mapLink = details.map_url ? ' ' + link(details.map_url, LABELS.openMap) : '';
+			html.push('<p><span class="label">' + escapeHtml(LABELS.where) + '</span> ' + escapeHtml(details.address) + mapLink + '</p>');
 		}
 		if (details.coordinates) {
 			html.push('<div id="event-modal-map"></div>');
 		}
 		if (details.rooms && details.rooms.length) {
-			var label = details.rooms.length > 1 ? 'Rooms:' : 'Room:';
-			html.push('<p><span class="label">' + label + '</span> ' + escapeHtml(details.rooms.join(', ')) + '</p>');
+			var label = details.rooms.length > 1 ? LABELS.rooms : LABELS.room;
+			html.push('<p><span class="label">' + escapeHtml(label) + '</span> ' + escapeHtml(details.rooms.join(', ')) + '</p>');
 		}
 		if (details.meeting_url && /^https:\/\//i.test(details.meeting_url)) {
-			html.push('<p>' + link(details.meeting_url, 'Join online', 'btn btn-primary btn-sm') + '</p>');
+			html.push('<p>' + link(details.meeting_url, LABELS.joinOnline, 'btn btn-primary btn-sm') + '</p>');
 		}
 		if (details.live_url) {
-			html.push('<p>' + link(details.live_url, 'Watch live', 'btn btn-primary btn-sm') + '</p>');
+			html.push('<p>' + link(details.live_url, LABELS.watchLive, 'btn btn-primary btn-sm') + '</p>');
 		}
 		if (details.description) {
-			html.push('<p><span class="label">Details:</span><br>' + escapeHtml(details.description).replace(/\n/g, '<br>') + '</p>');
+			html.push('<p><span class="label">' + escapeHtml(LABELS.details) + '</span><br>' + escapeHtml(details.description).replace(/\n/g, '<br>') + '</p>');
 		}
 		removeMap();
 		document.getElementById('event-modal-body').innerHTML = html.join('');
 		document.getElementById('event-modal-title').textContent = event.title;
-		document.getElementById('event-modal').classList.add('is-open');
+		opener = element || document.activeElement;
+		if (opener && opener.tabIndex < 0 && !opener.hasAttribute('tabindex')) opener.setAttribute('tabindex', '-1');
+		var modal = document.getElementById('event-modal');
+		if (!modal.open) modal.showModal();
 		// Leaflet measures its box, so the map is drawn once the modal shows.
 		if (details.coordinates) drawMap(details.coordinates);
 	}
 
 	function closeModal() {
+		var modal = document.getElementById('event-modal');
+		if (modal.open) modal.close();
+	}
+
+	// Escape closes the dialog on its own; both ways end here.
+	function onModalClosed() {
 		removeMap();
-		document.getElementById('event-modal').classList.remove('is-open');
+		if (opener && document.contains(opener)) opener.focus();
+		opener = null;
 	}
 
 	// A date alone is read as UTC midnight; with a time it is local, as FullCalendar reads it.
@@ -193,7 +272,7 @@
 		return new Date(value.length === 10 ? value + 'T00:00:00' : value);
 	}
 
-	// A ?event= link opens one Function, link-only ones too.
+	// A ?event= link opens one Event, link-only ones too.
 	function openLinkedEvent() {
 		var name = new URLSearchParams(window.location.search).get('event');
 		if (!name) return;
@@ -217,11 +296,21 @@
 	frappe.ready(function () {
 		var calendar = new frappe.FullCalendar(document.getElementById('church-calendar'), {
 			plugins: frappe.FullCalendar.Plugins,
-			initialView: 'dayGridMonth',
+			// Month cells are too narrow for event titles on a phone.
+			initialView: window.matchMedia('(max-width: 767px)').matches ? 'listMonth' : 'dayGridMonth',
 			headerToolbar: {
 				left: 'prev,next today',
 				center: 'title',
 				right: 'dayGridMonth,timeGridWeek,timeGridDay,listMonth'
+			},
+			// The bundle has no FullCalendar locales: dates follow LANG through Intl, and the toolbar buttons are named here.
+			locale: LANG,
+			buttonText: {
+				today: {{ _("Today") | tojson }},
+				month: {{ _("Month") | tojson }},
+				week: {{ _("Week") | tojson }},
+				day: {{ _("Day") | tojson }},
+				list: {{ _("List") | tojson }}
 			},
 			height: 'auto',
 			navLinks: true,
@@ -242,11 +331,15 @@
 			},
 			eventClick: function (info) {
 				info.jsEvent.preventDefault();
-				openModal(info.event);
+				openModal(info.event, info.el);
 			}
 		});
 		calendar.render();
 		openLinkedEvent();
+		// An Event published, changed or taken off the website shows without a reload.
+		churchit.live.on(['Cit Event'], function () {
+			calendar.refetchEvents();
+		});
 
 		var branchToggle = document.getElementById('calendar-include-branches');
 		if (branchToggle) {
@@ -259,9 +352,7 @@
 		document.getElementById('event-modal').addEventListener('click', function (e) {
 			if (e.target === this) closeModal();
 		});
-		document.addEventListener('keydown', function (e) {
-			if (e.key === 'Escape') closeModal();
-		});
+		document.getElementById('event-modal').addEventListener('close', onModalClosed);
 	});
 })();
 </script>

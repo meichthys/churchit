@@ -32,7 +32,7 @@
         <a href="index.html#features">Features</a>
         <a href="screenshots.html">Screenshots</a>
         <a href="pricing.html">(Un)Pricing</a>
-        <a href="documentation.html">Documentation</a>
+        <a href="https://docs.churchit.app/manual">Documentation</a>
         <a href="https://github.com/meichthys/churchit" target="_blank" rel="noopener">GitHub</a>
         <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle dark mode">
           <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -55,7 +55,7 @@
   <!-- Featured one-liner (pulled from deploy/README.md) -->
   <section id="install" style="padding-top:2.5rem">
     <div class="wrap">
-      <div class="glass install reveal">
+      <div class="card install reveal">
         <span class="tag">Recommended</span>
         <span class="eyebrow">🐳 Self-host with Docker</span>
         <h2>One command. That's the whole install.</h2>
@@ -71,7 +71,7 @@
           <span><strong>Alpha software.</strong> churchit is still in active development and is <strong>not yet ready for official/production use</strong>. Please install it for testing and evaluation only.</span>
         </div>
 
-        <p class="install-foot">Windows and macOS steps, a real domain with HTTPS, DNS and port forwarding, password resets, and uninstalling are all in the <a href="https://github.com/meichthys/churchit/blob/HEAD/deploy/README.md" target="_blank" rel="noopener">self-hosting guide →</a></p>
+        <p class="install-foot">Windows and macOS steps, a real domain with HTTPS, DNS and port forwarding, password resets, and uninstalling are all in the <a href="https://github.com/meichthys/churchit/blob/version-16/deploy/README.md" target="_blank" rel="noopener">self-hosting guide →</a></p>
       </div>
     </div>
   </section>
@@ -85,13 +85,13 @@
         <p class="lead center" style="margin-inline:auto">It's the same churchit on every path. The only thing that changes is who looks after the server.</p>
       </div>
 
-      <div class="glass tabs reveal" role="tablist" aria-label="Deployment path">
+      <div class="tabs reveal" role="tablist" aria-label="Deployment path">
           <button role="tab" type="button" id="tab-frappe-cloud" aria-controls="path-frappe-cloud" aria-selected="true">Frappe Cloud</button>
           <button role="tab" type="button" id="tab-self-hosted-with-docker-recommended" aria-controls="path-self-hosted-with-docker-recommended" aria-selected="false">Self-hosted with Docker</button>
           <button role="tab" type="button" id="tab-existing-frappe-bench-pilot" aria-controls="path-existing-frappe-bench-pilot" aria-selected="false">Existing Frappe bench (Pilot)</button>
       </div>
       <div class="paths reveal">
-        <article class="glass path" id="path-frappe-cloud" role="tabpanel" aria-labelledby="tab-frappe-cloud"><div class="path-head"><h3>Frappe Cloud</h3><dl class="path-meta"><dt>Best for</dt><dd>Anyone who does not want to run a server</dd><dt>Cost</dt><dd>A few dollars/month</dd><dt>Effort</dt><dd>Click <strong>Install</strong></dd></dl></div><div class="path-body"><ol>
+        <article class="card path" id="path-frappe-cloud" role="tabpanel" aria-labelledby="tab-frappe-cloud"><div class="path-head"><h3>Frappe Cloud</h3><dl class="path-meta"><dt>Best for</dt><dd>Anyone who does not want to run a server</dd><dt>Cost</dt><dd>A few dollars/month</dd><dt>Effort</dt><dd>Click <strong>Install</strong></dd></dl></div><div class="path-body"><ol>
 <li>Create a free account at <a href="https://frappecloud.com/dashboard/signup">Frappe Cloud</a> and verify your email address.</li>
 <li>Click <strong>New Site</strong>. Choose the <strong>Version 16</strong> release group, a region, and a plan. The cheapest plan is fine for a typical church. Enter a site name (for example <code>mychurch</code>) and click <strong>Create Site</strong>.</li>
 <li>Wait for the site to finish creating.</li>
@@ -105,27 +105,31 @@
 
 <p>Frappe Cloud fees go to <a href="https://frappe.io/">Frappe</a>, not to the Churchit maintainers. Churchit itself is free.</p>
 </div></article>
-        <article class="glass path" id="path-self-hosted-with-docker-recommended" role="tabpanel" aria-labelledby="tab-self-hosted-with-docker-recommended" hidden><div class="path-head"><span class="tag">Recommended</span><h3>Self-hosted with Docker</h3><dl class="path-meta"><dt>Best for</dt><dd>Running Churchit on your own machine</dd><dt>Cost</dt><dd>Free</dd><dt>Effort</dt><dd>One command</dd></dl></div><div class="path-body"><p>Runs on any spare Linux machine, VPS, or mini-PC (4 GB+ RAM). Windows (via WSL) and macOS work too with Docker Desktop.</p>
+        <article class="card path" id="path-self-hosted-with-docker-recommended" role="tabpanel" aria-labelledby="tab-self-hosted-with-docker-recommended" hidden><div class="path-head"><span class="tag">Recommended</span><h3>Self-hosted with Docker</h3><dl class="path-meta"><dt>Best for</dt><dd>Running Churchit on your own machine</dd><dt>Cost</dt><dd>Free</dd><dt>Effort</dt><dd>One command</dd></dl></div><div class="path-body"><p>Runs on any spare Linux machine, VPS, or mini-PC (4 GB+ RAM). Windows (via WSL) and macOS work too with Docker Desktop.</p>
 <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/meichthys/churchit/version-16/deploy/setup.sh | bash</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p>The script installs Docker if it is missing, asks for your domain (press Enter to try it out locally at <code>http://churchit.localhost</code>), generates passwords, and starts everything. When it finishes it prints your site address and the <code>Administrator</code> password.</p>
 
 <p><strong>To update:</strong></p>
-<div class="cmd"><code>cd ~/churchit &amp;&amp; docker compose pull &amp;&amp; docker compose up -d</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p>For Windows/macOS steps, password resets, and uninstalling, see the <a href="https://github.com/meichthys/churchit/blob/HEAD/deploy/README.md">self-hosting guide</a>. To make the site reachable from the internet with your own domain, see <a href="#setting-up-a-public-domain">Setting up a public domain</a>.</p>
+<div class="cmd"><code>cd ~/churchit &amp;&amp; docker compose pull &amp;&amp; docker compose up -d</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p>For Windows/macOS steps, password resets, and uninstalling, see the <a href="https://github.com/meichthys/churchit/blob/version-16/deploy/README.md">self-hosting guide</a>. To make the site reachable from the internet with your own domain, see <a href="#setting-up-a-public-domain">Setting up a public domain</a>.</p>
 </div></article>
-        <article class="glass path" id="path-existing-frappe-bench-pilot" role="tabpanel" aria-labelledby="tab-existing-frappe-bench-pilot" hidden><div class="path-head"><h3>Existing Frappe bench (Pilot)</h3><dl class="path-meta"><dt>Best for</dt><dd>Admins who already run Frappe, or want other Frappe apps alongside Churchit</dd><dt>Cost</dt><dd>Free</dd><dt>Effort</dt><dd>A few commands</dd></dl></div><div class="path-body"><p><a href="https://github.com/frappe/pilot">Pilot</a> is Frappe's official tool for running benches on your own Linux server. Use it if you already have a Pilot bench, or want Churchit next to other Frappe apps. Follow Pilot's README to install it and create a bench, then:</p>
+        <article class="card path" id="path-existing-frappe-bench-pilot" role="tabpanel" aria-labelledby="tab-existing-frappe-bench-pilot" hidden><div class="path-head"><h3>Existing Frappe bench (Pilot)</h3><dl class="path-meta"><dt>Best for</dt><dd>Admins who already run Frappe, or want other Frappe apps alongside Churchit</dd><dt>Cost</dt><dd>Free</dd><dt>Effort</dt><dd>A few commands</dd></dl></div><div class="path-body"><p><a href="https://github.com/frappe/pilot">Pilot</a> is Frappe's official tool for running benches on your own Linux server. Use it if you already have a Pilot bench, or want Churchit next to other Frappe apps. Follow Pilot's README to install it and create a bench, then:</p>
 <div class="cmd"><code># Replace &quot;church&quot; with your bench name and church.example.org with your domain.
-pilot -b church get-app https://github.com/meichthys/churchit --install-dependencies
+pilot -b church get-app https://github.com/meichthys/churchit --branch version-16 --install-dependencies
 pilot -b church new-site church.example.org --apps churchit
 pilot -b church setup production</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p><strong>To update:</strong> <code>pilot -b church update</code>.</p>
 
-<p>On a plain <code>bench</code> (without Pilot), the equivalent is <code>bench get-app https://github.com/meichthys/churchit</code>, <code>bench --site &lt;your-site&gt; install-app churchit</code>, and <code>bench update</code> to upgrade.</p>
+<p>On a plain <code>bench</code> (without Pilot), the equivalent is <code>bench get-app https://github.com/meichthys/churchit --branch version-16</code>, <code>bench --site &lt;your-site&gt; install-app churchit</code>, and <code>bench update</code> to upgrade.</p>
 
-<p>Churchit cannot share a site with an app that ships a doctype, report or other standard record of the same name. Today this includes Frappe Learning (Function) and Frappe Suite (Email Address, Slide). Installing Churchit on such a site, or installing such an app on a Churchit site, stops with an error that names the shared records.</p>
+<p>The member portal at /portal is an app that the build makes (it needs Node and Yarn, as every Frappe app with a front end does). <code>get-app</code>, <code>update</code> and Frappe Cloud build it for you. If you pull Churchit by hand, run <code>bench build --app churchit</code> afterwards: until it runs, /portal and the old member page addresses, which open /portal, answer "Page not found".</p>
+
+<p>Frappe makes PDFs with wkhtmltopdf. On a server without it, the bulletin PDF uses Frappe's Chrome engine instead, which downloads Chromium into the bench the first time. To use a Chromium that is already installed, set <code>chromium_path</code> in <code>common_site_config.json</code>.</p>
+
+<p>Churchit cannot share a site with an app that ships a doctype, report or other standard record of the same name. Installing Churchit on such a site, or installing such an app on a Churchit site, stops with an error that names the shared records.</p>
 
 <h4>Churchit and ERPNext on one site</h4>
 
 <p>Churchit and ERPNext can share a site. Install them in either order:</p>
 <div class="cmd"><code>pilot -b church get-app https://github.com/frappe/erpnext --branch version-16
-pilot -b church install-app church.example.org erpnext</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p>Update and migrate an existing Churchit site before you install ERPNext. Until you do, the install stops with an error.</p>
+pilot -b church install-app church.example.org erpnext</code><button class="btn cmd-copy" type="button" data-copy>Copy</button></div><p>Update and migrate an existing Churchit site before you install ERPNext. Until you do, the install stops with an error. Frappe HR needs ERPNext, so the notes in this section also apply to a site with Frappe HR.</p>
 
 <p>When both apps are on one site:</p>
 
@@ -143,7 +147,7 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
 </tr>
 <tr>
   <td>Website</td>
-  <td>Churchit owns the public website: home page, menu, theme, favicon and login logo. Installing Churchit on an ERPNext site replaces the website menu and footer and turns off sign-up.</td>
+  <td>Churchit owns the public website: home page, menu, theme, favicon and login logo. Installing Churchit on an ERPNext site replaces the website menu and footer and turns off sign-up. It also turns off the public website, so visitors who are not signed in get the login page in place of your Web Pages and Web Forms. To open it, see <a href="#first-steps-after-installing">First steps after installing</a>.</td>
 </tr>
 <tr>
   <td>Letterhead</td>
@@ -159,7 +163,7 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
 </tr>
 <tr>
   <td>Addresses</td>
-  <td>The Address form shows the fields ERPNext needs, such as Preferred Billing Address, Is Your Company Address and Tax Category. A site without ERPNext keeps the short form. Every Address link, on church and ERPNext forms, shows the first line of the address. To find an address, type part of the street, the city or the name it was saved under. The search no longer finds an address by its country or state. Only church addresses go to OpenStreetMap for the map. Addresses linked to customers, suppliers or companies stay on the site.</td>
+  <td>The Address form shows the fields ERPNext needs, such as Preferred Billing Address, Is Your Company Address and Tax Category. A site without ERPNext keeps the short form. Every Address link, on church and ERPNext forms, shows the first line of the address. To find an address, type part of the street, the city or the name it was saved under. The search no longer finds an address by its country or state. Only church addresses go to OpenStreetMap for the map. Addresses linked to customers, suppliers or companies stay on the site. On an address in the United States, Canada or Australia, State/Province must be a state of that country, and Churchit keeps its full name (IL becomes Illinois). The update to this version changed the states of existing addresses and Tax Rules in the same way, so a new Tax Rule must name a state by its full name.</td>
 </tr>
 <tr>
   <td>Portal</td>
@@ -180,8 +184,6 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
 </tbody>
 </table>
 
-<p>Churchit renamed three records so that ERPNext can use their names: <strong>Budget</strong> is now <strong>Church Budget</strong>, <strong>Location</strong> is now <strong>Church Location</strong>, and the <strong>Open Work Orders</strong> report is now <strong>Open Church Work Orders</strong>. Migrate moves the records, the links to them, your customizations and each user's list settings. Update anything else that uses the old names, such as Client Scripts, Server Scripts, saved reports, dashboard charts, bookmarks (<code>/app/budget</code>) and API calls (<code>/api/resource/Location</code>).</p>
-
 <p><strong>MCP after an update:</strong> Churchit closes Frappe's MCP server (<strong>System Settings &gt; AI Agents &gt; Enable MCP</strong>, which a Frappe 16 update turned on in October 2026) until a church turns on AI. MCP is one setting for the site, so ERPNext and the other apps on the site lose MCP too. To open it again, turn on AI in <strong>Settings &gt; Module Settings &gt; AI Settings</strong>, then tick <strong>Enable MCP</strong> in System Settings. Only a Church Manager, a System Manager or a person with the new <strong>Church AI User</strong> role can then connect an AI app; give that role on the User record to the other people who need it. Each System Manager gets one bell notice that says so.</p>
 
 <p>To make the site reachable from the internet with your own domain, see <a href="#setting-up-a-public-domain">Setting up a public domain</a>.</p>
@@ -198,7 +200,7 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
         <h2>Your first ten minutes</h2>
         <p class="lead center" style="margin-inline:auto">Whichever path you took, do these before inviting anyone else in.</p>
       </div>
-      <div class="glass first-steps reveal">
+      <div class="card first-steps reveal">
         <ol>
 <li>Change the <code>Administrator</code> password if you have not already (top-right avatar → <strong>My Settings</strong>). Keep this account for site administration only. Do not use it day to day.</li>
 <li>Create your own user: type <code>New User</code> in the search bar. Under <strong>Roles &amp; Permissions</strong>, give the user the <code>Church Manager</code> Role Profile and the <code>Church</code> Module Profile. This user can manage all aspects of the church.</li>
@@ -243,6 +245,7 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
 
 <p>Combine profiles when one person has several jobs. Open the <code>Role Permissions Manager</code> to see exactly what each role can do.</p></li>
 <li>Members do not need a desk login. Use <strong>Invite to Portal</strong> on their Person. It gives them the <code>Church User</code> role, which reaches the portal and their own records only.</li>
+<li>The public website starts off, because most churches already have a website. Visitors who are not signed in get only the login page, and members keep the member portal. To open the website, type <code>Churchit Features</code> in the search bar, clear <strong>Turn Off the Public Website</strong> in the <strong>Website Pages</strong> section and save.</li>
 </ol>
 
       </div>
@@ -257,7 +260,7 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
         <h2>Set up a public domain</h2>
         <p class="lead center" style="margin-inline:auto">Do this once so people can reach your site at an address like www.yourchurch.org.</p>
       </div>
-      <div class="glass first-steps reveal">
+      <div class="card first-steps reveal">
         <p>A domain lets people open your site at an address like <code>www.mychurch.org</code>. The goal is the same on every deployment path:</p>
 
 <ol>
@@ -275,7 +278,7 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
 <li><strong>Reverse proxy or port forwarding.</strong> With port forwarding, add an <code>A</code> record to your domain pointing to your public IP address, and forward TCP ports 80 and 443 from your router to the server. If your public IP changes, use a dynamic DNS service to keep the record current. If you already run a <a href="https://en.wikipedia.org/wiki/Reverse_proxy">reverse proxy</a> such as Nginx, Caddy, or Traefik, point your domain at the proxy and have the proxy forward traffic to Churchit. Pass the original <code>Host</code> header through, so Frappe can tell which site the request is for. Learn more about <a href="https://en.wikipedia.org/wiki/Port_forwarding">port forwarding</a>.</li>
 </ul>
 
-<p>For Docker with port forwarding, enter your domain when the setup script asks, and Churchit gets a free HTTPS certificate automatically once DNS and ports are right. The <a href="https://github.com/meichthys/churchit/blob/HEAD/deploy/README.md#making-churchit-reachable-from-the-internet">self-hosting guide</a> has the full steps. For Pilot, create the site with your domain as its name, as in the example above, and see Pilot's README for HTTPS.</p>
+<p>For Docker with port forwarding, enter your domain when the setup script asks, and Churchit gets a free HTTPS certificate automatically once DNS and ports are right. The <a href="https://github.com/meichthys/churchit/blob/version-16/deploy/README.md#making-churchit-reachable-from-the-internet">self-hosting guide</a> has the full steps. For Pilot, create the site with your domain as its name, as in the example above, and see Pilot's README for HTTPS.</p>
 
 <p>Putting a site on the internet has security risks. Use a strong <code>Administrator</code> password, keep the server up to date, and take regular backups.</p>
 
@@ -286,13 +289,13 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
   <!-- CTA -->
   <section>
     <div class="wrap">
-      <div class="glass cta-band reveal">
-        <span class="eyebrow" style="background:rgba(255,255,255,.2); color:#fff; border-color:rgba(255,255,255,.4)">🧪 Want to look around first?</span>
+      <div class="card cta-band reveal">
+        <span class="eyebrow">🧪 Want to look around first?</span>
         <h2>Try the demo before you install</h2>
         <p class="lead" style="margin-inline:auto">Poke around a fully loaded church. No sign-up, no sales call, no personal information.</p>
         <div class="cta-row" style="justify-content:center; margin-top:1.6rem">
           <a class="btn btn-primary btn-lg" href="https://demo.churchit.app/login" target="_blank" rel="noopener">Try the demo →</a>
-          <a class="btn btn-ghost btn-lg" href="documentation.html">Read the manual</a>
+          <a class="btn btn-ghost btn-lg" href="https://docs.churchit.app/manual">Read the manual</a>
         </div>
         <p style="margin:1rem 0 0; font-size:.9rem">👤 <strong>demo@demo.com</strong> &nbsp; 🔑 <strong>Matthew10:8b</strong></p>
       </div>
@@ -307,7 +310,7 @@ pilot -b church install-app church.example.org erpnext</code><button class="btn 
         <a href="screenshots.html">Screenshots</a>
         <a href="pricing.html">(Un)Pricing</a>
         <a href="getting-started.html">Getting started</a>
-        <a href="documentation.html">Documentation</a>
+        <a href="https://docs.churchit.app/manual">Documentation</a>
         <a href="https://frappeframework.com" target="_blank" rel="noopener">Built on Frappe</a>
       </nav>
     </div>

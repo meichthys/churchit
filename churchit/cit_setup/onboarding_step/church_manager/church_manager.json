@@ -1,0 +1,22 @@
+{
+ "action": "Create Entry",
+ "action_label": "Create Church Manager User",
+ "creation": "2026-03-04 23:17:59.350147",
+ "description": "Do not use the Administrator user for daily work. Keep it for setting up and for repairs. Make a separate user for each leader or staff member.\n\nThe tour asks for the email address and name, and then for a role profile. The role profile sets what the user may do:\n- Church Manager: everything, including settings. Best for church leaders.\n- Church Staff: reads people, groups and events, and changes only the records they add.\n- Church Office: day-to-day work with people, groups and events.\n- Church Treasurer: giving, expenses and funds.\n- Church Care Team: care, counseling and visits.\n- Church Check-In Volunteer: the check-in station only.\n- Church Follow-up Team: only the follow-up cards given to them.\n- Church User: for members. It gives no access to the desk.\n\nA user with no role profile cannot open the desk. A System Manager can create users.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "form_tour": "Church Manager",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-11-15 05:53:33.760981",
+ "modified_by": "Administrator",
+ "name": "Church Manager",
+ "owner": "Administrator",
+ "reference_document": "User",
+ "show_form_tour": 1,
+ "show_full_form": 1,
+ "title": "Church Manager",
+ "validate_action": 1
+}

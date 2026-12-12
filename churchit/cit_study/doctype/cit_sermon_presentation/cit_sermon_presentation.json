@@ -1,0 +1,66 @@
+{
+ "actions": [],
+ "creation": "2026-02-27 00:00:00",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-study",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "date",
+  "presented_by",
+  "location",
+  "notes",
+  "audio_recording"
+ ],
+ "fields": [
+  {
+   "columns": 3,
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "columns": 3,
+   "fieldname": "presented_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Presented By",
+   "options": "Cit Person"
+  },
+  {
+   "columns": 2,
+   "fieldname": "location",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Location"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "columns": 3,
+   "description": "A file containing the audio/video recording of the sermon",
+   "fieldname": "audio_recording",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Recording"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-10-31 13:49:34.000000",
+ "modified_by": "Administrator",
+ "module": "Cit Study",
+ "name": "Cit Sermon Presentation",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

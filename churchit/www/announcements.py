@@ -4,8 +4,8 @@
 import frappe
 from frappe import _
 
-from churchit.church_foundations.doctype.church.church import selected_church_name
 from churchit.church_scope import church_filters
+from churchit.cit_foundations.doctype.cit_church.cit_church import selected_church_name
 
 no_cache = 1
 sitemap = 1
@@ -18,12 +18,12 @@ def get_context(context):
 	context.no_cache = 1
 	context.title = _("Announcements")
 	context.bulletins = frappe.get_all(
-		"Bulletin",
+		"Cit Bulletin",
 		filters=church_filters(
 			selected_church_name(),
 			**{"publish": 1, "share_announcements": 1, "announcements": ("is", "set")},
 		),
-		fields=["name", "function_name", "function_date", "announcements"],
-		order_by="function_date desc",
+		fields=["name", "event_name", "event_date", "announcements"],
+		order_by="event_date desc",
 		limit=LIMIT,
 	)

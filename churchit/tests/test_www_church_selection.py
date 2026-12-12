@@ -7,21 +7,21 @@ import frappe
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils import add_days, getdate, set_request
 
-from churchit.church_foundations.doctype.church.church import selected_church_name
 from churchit.church_scope import church_filters, selected_church_filters
-from churchit.church_website.context import before_request, update_website_context
+from churchit.cit_foundations.doctype.cit_church.cit_church import selected_church_name
+from churchit.cit_website.context import before_request, update_website_context
+from churchit.portal.faith import get_published_bulletins
 from churchit.tests.helpers import (
 	ensure,
 	ensure_root_church,
 	ensure_user,
 	force_single_church,
 	make_branch,
-	make_function,
+	make_event,
 	make_person,
 	set_multi_church,
 )
 from churchit.www import locations
-from churchit.www.bulletins import get_published_bulletins
 from churchit.www.calendar import get_events
 
 
@@ -41,7 +41,7 @@ class TestWebsiteChurchSelection(FrappeTestCase):
 		set_multi_church(True)
 		cls.branch = make_branch("_Test Site Branch", "TSB", publish=1)
 		cls.hidden = make_branch("_Test Hidden Branch", "THB", publish=0)
-		frappe.db.set_value("Church", cls.root, "publish", 1)
+		frappe.db.set_value("Cit Church", cls.root, "publish", 1)
 		cls.addClassCleanup(frappe.clear_cache)
 
 	def setUp(self):
@@ -75,10 +75,8 @@ class TestWebsiteChurchSelection(FrappeTestCase):
 		self.assertEqual(selected_church_name(), self.root)
 
 	def test_the_calendar_follows_the_selected_church(self):
-		root_event = make_function("_Test Root Event", start_date=getdate(), publish=1, church=self.root)
-		branch_event = make_function(
-			"_Test Branch Event", start_date=getdate(), publish=1, church=self.branch
-		)
+		root_event = make_event("_Test Root Event", start_date=getdate(), publish=1, church=self.root)
+		branch_event = make_event("_Test Branch Event", start_date=getdate(), publish=1, church=self.branch)
 
 		select_church(self.branch)
 		events = {event["id"] for event in get_events(add_days(getdate(), -1), add_days(getdate(), 1))}
@@ -88,8 +86,8 @@ class TestWebsiteChurchSelection(FrappeTestCase):
 
 	def test_bulletins_follow_the_members_church_not_the_selected_one(self):
 		"""Bulletins are members-only, so the reader's own church decides, not ``?church=``."""
-		function = make_function("_Test Branch Service", church=self.branch)
-		bulletin = frappe.get_doc({"doctype": "Bulletin", "function": function.name, "publish": 1}).insert(
+		event = make_event("_Test Branch Service", church=self.branch)
+		bulletin = frappe.get_doc({"doctype": "Cit Bulletin", "event": event.name, "publish": 1}).insert(
 			ignore_permissions=True
 		)
 		self.assertEqual(bulletin.church, self.branch)
@@ -124,21 +122,22 @@ class TestWebsiteChurchSelection(FrappeTestCase):
 	def test_a_shared_record_appears_on_every_church_s_pages(self):
 		"""The public site scopes by the selected church, so sharing has to reach it too."""
 		sermon = frappe.get_doc(
-			{"doctype": "Sermon", "title": "_Test Shared Sermon", "publish": 1, "is_shared": 1}
+			{"doctype": "Cit Sermon", "title": "_Test Shared Sermon", "publish": 1, "is_shared": 1}
 		).insert(ignore_permissions=True)
 		self.assertEqual(sermon.church, "")
 
 		for church in (self.root, self.branch):
-			published = frappe.get_all("Sermon", filters=church_filters(church, publish=1), pluck="name")
+			published = frappe.get_all("Cit Sermon", filters=church_filters(church, publish=1), pluck="name")
 			self.assertIn(sermon.name, published, f"a shared sermon should show under {church}")
 
 	def test_an_unshared_record_stays_on_its_own_pages(self):
 		sermon = frappe.get_doc(
-			{"doctype": "Sermon", "title": "_Test Branch Sermon", "publish": 1, "church": self.branch}
+			{"doctype": "Cit Sermon", "title": "_Test Branch Sermon", "publish": 1, "church": self.branch}
 		).insert(ignore_permissions=True)
 
 		self.assertNotIn(
-			sermon.name, frappe.get_all("Sermon", filters=church_filters(self.root, publish=1), pluck="name")
+			sermon.name,
+			frappe.get_all("Cit Sermon", filters=church_filters(self.root, publish=1), pluck="name"),
 		)
 
 	def test_selected_church_filters_follow_the_selection(self):
@@ -157,9 +156,9 @@ class TestWebsiteChurchSelection(FrappeTestCase):
 		frappe.set_user("Guest")
 		return frappe.get_doc(
 			{
-				"doctype": "Prayer Request",
+				"doctype": "Cit Prayer Request",
 				"title": title,
-				"type": ensure("Prayer Request Type", {"type": "_Test Site Prayer"}),
+				"type": ensure("Cit Prayer Request Type", {"type": "_Test Site Prayer"}),
 				"request": "Please pray",
 				"church": church,
 			}
@@ -195,3 +194,9 @@ class TestWebsiteSingleChurch(FrappeTestCase):
 		context = frappe._dict({})
 		update_website_context(context)
 		self.assertIsNone(locations_menu(context))
+
+	def test_a_banner_image_shows_in_the_navbar_instead_of_the_church_name(self):
+		"""The navbar shows Banner Image only while brand_html is empty, so the church name must not fill it."""
+		context = frappe._dict({"banner_image": "/files/logo.png"})
+		update_website_context(context)
+		self.assertFalse(context.get("brand_html"))

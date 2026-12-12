@@ -18,7 +18,9 @@ and preview (`derived.sync_derived`).
 The type of a contact row ("Home", "Work", ...) is a link to a user-editable
 lookup doctype, so no code in this app may branch on a specific type name.
 Which row the church actually uses is carried by the ``is_primary`` flag. For
-addresses only, ``is_mailing_address`` says where paper mail goes.
+addresses only, ``is_mailing_address`` says where paper mail goes. For phones
+only, ``receives_texts`` says which numbers can get texts; a new row takes it
+from its Phone Type (:func:`set_receives_texts`).
 
 An email address or phone number identifies one person, so it may sit on one
 record of each doctype only. Anyone else using it, such as a spouse on a
@@ -29,8 +31,9 @@ shared email, carries it on a row whose ``shared_from`` names the record it belo
 import re
 
 import frappe
-from frappe import _
-from frappe.utils import get_link_to_form
+import phonenumbers
+from frappe import N_, _
+from frappe.utils import cint, get_link_to_form
 from pypika import Order
 
 # Parent fieldname -> child doctype
@@ -38,19 +41,19 @@ EMAIL_FIELD = "emails"
 PHONE_FIELD = "phones"
 ADDRESS_FIELD = "addresses"
 
-EMAIL_DOCTYPE = "Email Address"
-PHONE_DOCTYPE = "Phone Number"
-ADDRESS_DOCTYPE = "Postal Address"
+EMAIL_DOCTYPE = "Cit Email Address"
+PHONE_DOCTYPE = "Cit Phone Number"
+ADDRESS_DOCTYPE = "Cit Postal Address"
 
 # Doctypes that carry the contact tables. Used to bound the parenttype that can
 # reach the SQL builders below.
-CONTACT_PARENTS = ("Person", "Family", "Missionary", "Missionary Agency")
+CONTACT_PARENTS = ("Cit Person", "Cit Family", "Cit Missionary", "Cit Missionary Agency")
 
 # (parent fieldname, child doctype, value fieldname, label) for the three tables
 CONTACT_TABLES = (
-	(EMAIL_FIELD, EMAIL_DOCTYPE, "email_address", "email address"),
-	(PHONE_FIELD, PHONE_DOCTYPE, "phone_number", "phone number"),
-	(ADDRESS_FIELD, ADDRESS_DOCTYPE, "address", "address"),
+	(EMAIL_FIELD, EMAIL_DOCTYPE, "email_address", N_("email address")),
+	(PHONE_FIELD, PHONE_DOCTYPE, "phone_number", N_("phone number")),
+	(ADDRESS_FIELD, ADDRESS_DOCTYPE, "address", N_("address")),
 )
 
 # Tables whose values identify one person. A household shares its address, so it is not here.
@@ -64,6 +67,8 @@ UNIQUE_VALUE_FIELDS = {EMAIL_DOCTYPE: "email_address", PHONE_DOCTYPE: "phone_num
 DEFAULT_EMAIL_TYPES = ("Home", "Work", "Other")
 DEFAULT_PHONE_TYPES = ("Mobile", "Home", "Work", "Other")
 DEFAULT_ADDRESS_TYPES = ("Home", "Work", "Other")
+# Default phone types whose new numbers start unable to get texts
+NO_TEXT_PHONE_TYPES = ("Home",)
 
 # Types the field defaults point at. Kept in sync with the ``default`` on the
 # child doctypes, and used by the migration patch to classify existing data.
@@ -76,15 +81,19 @@ OTHER_ADDRESS_TYPE = "Other"
 def create_default_contact_types():
 	"""Seed the Email / Phone / Address Type lookups. Safe to re-run."""
 	for doctype, defaults in (
-		("Email Type", DEFAULT_EMAIL_TYPES),
-		("Phone Type", DEFAULT_PHONE_TYPES),
-		("Address Type", DEFAULT_ADDRESS_TYPES),
+		("Cit Email Type", DEFAULT_EMAIL_TYPES),
+		("Cit Phone Type", DEFAULT_PHONE_TYPES),
+		("Cit Address Type", DEFAULT_ADDRESS_TYPES),
 	):
 		if not frappe.db.exists("DocType", doctype):
 			continue
 		for type_name in defaults:
-			if not frappe.db.exists(doctype, type_name):
-				frappe.get_doc({"doctype": doctype, "type": type_name}).insert(ignore_permissions=True)
+			if frappe.db.exists(doctype, type_name):
+				continue
+			values = {"doctype": doctype, "type": type_name}
+			if doctype == "Cit Phone Type":
+				values["receives_texts"] = type_name not in NO_TEXT_PHONE_TYPES
+			frappe.get_doc(values).insert(ignore_permissions=True)
 
 
 # ---------------------------------------------------------------------------
@@ -161,6 +170,36 @@ def get_primary_phone(parenttype, parent):
 	return _lookup(PHONE_DOCTYPE, "phone_number", parenttype, parent)
 
 
+def get_text_numbers(parenttype: str, parents: list[str], use_other_numbers: bool = False) -> dict[str, str]:
+	"""Map ``{parent: number}`` of where each of *parents* gets texts.
+
+	That is the primary phone when it receives texts. When it does not, it is the first phone that
+	does if *use_other_numbers*, else nothing.
+	"""
+	parents = [parent for parent in parents or [] if parent]
+	if not parents:
+		return {}
+	rows = frappe.get_all(
+		PHONE_DOCTYPE,
+		filters={"parenttype": parenttype, "parent": ("in", parents)},
+		fields=["parent", "phone_number", "receives_texts"],
+		order_by="is_primary desc, idx asc",
+	)
+	phones = {}
+	for row in rows:
+		phones.setdefault(row.parent, []).append(row)
+
+	numbers = {}
+	for parent, rows in phones.items():
+		candidates = rows if use_other_numbers else rows[:1]
+		number = next(
+			(row.phone_number for row in candidates if row.receives_texts and row.phone_number), None
+		)
+		if number:
+			numbers[parent] = number
+	return numbers
+
+
 def get_primary_address(parenttype, parent):
 	"""Name of the primary Address of *parent*, or ``None``."""
 	return _lookup(ADDRESS_DOCTYPE, "address", parenttype, parent)
@@ -221,17 +260,17 @@ def _primary_subquery(child_doctype, value_field, parent, parenttype, flag="is_p
 	)
 
 
-def primary_email_query(parent, parenttype="Person"):
+def primary_email_query(parent, parenttype="Cit Person"):
 	"""Subquery for the primary email of the row *parent* is on."""
 	return _primary_subquery(EMAIL_DOCTYPE, "email_address", parent, parenttype)
 
 
-def primary_phone_query(parent, parenttype="Person"):
+def primary_phone_query(parent, parenttype="Cit Person"):
 	"""Subquery for the primary phone of the row *parent* is on."""
 	return _primary_subquery(PHONE_DOCTYPE, "phone_number", parent, parenttype)
 
 
-def primary_address_query(parent, parenttype="Person"):
+def primary_address_query(parent, parenttype="Cit Person"):
 	"""Subquery for the primary Address name of the row *parent* is on."""
 	return _primary_subquery(ADDRESS_DOCTYPE, "address", parent, parenttype)
 
@@ -246,7 +285,7 @@ def validate_contact_tables(doc):
 
 	Trims values, rejects duplicates within a record, makes sure each table
 	has exactly one primary row (and, for addresses, at most one mailing row),
-	keeps each phone number's digits, and unticks Bounced on an email
+	formats each phone number and keeps its digits, and unticks Bounced on an email
 	row whose address changed.
 	Flags are corrected rather than rejected so that data imports and the sample
 	data loader never fail on a missing checkbox.
@@ -276,7 +315,21 @@ def validate_contact_tables(doc):
 	sync_notification_addresses(emails)
 	clear_bounced_on_change(emails, before)
 	for row in doc.get(PHONE_FIELD) or []:
+		row.phone_number = format_phone_number(row.phone_number)
 		row.digits = phone_digits(row.phone_number)
+		set_receives_texts(row)
+
+
+def set_receives_texts(row) -> None:
+	"""Set Texts (`receives_texts`) on a phone row from its Phone Type when the row is new or its type changed.
+
+	`texts_from_type` names the type that set it last, so a tick the user changes afterward stays.
+	"""
+	if row.texts_from_type == row.phone_type:
+		return
+	if row.phone_type:
+		row.receives_texts = cint(frappe.db.get_value("Cit Phone Type", row.phone_type, "receives_texts"))
+	row.texts_from_type = row.phone_type
 
 
 def _flagged_before(before, fieldname, flag):
@@ -321,6 +374,31 @@ def phone_digits(value: str | None) -> str:
 	return re.sub(r"\D", "", value or "")
 
 
+def format_phone_number(value: str | None) -> str | None:
+	"""*value* in its country's standard format, such as (202) 555-0123, or as typed when it is not valid.
+
+	A number with no country code is in the site's country (System Settings). The digits never change: a number
+	typed with its country code keeps it, in the international format, so texts still reach it.
+	"""
+	if not value:
+		return value
+	country = frappe.db.get_default("country")
+	region = country and frappe.get_cached_value("Country", country, "code")
+	try:
+		number = phonenumbers.parse(value, region.upper() if region else None)
+	except phonenumbers.NumberParseException:
+		return value
+	if not phonenumbers.is_valid_number(number):
+		return value
+
+	digits = phone_digits(value)
+	for style in (phonenumbers.PhoneNumberFormat.NATIONAL, phonenumbers.PhoneNumberFormat.INTERNATIONAL):
+		formatted = phonenumbers.format_number(number, style)
+		if phone_digits(formatted) == digits:
+			return formatted
+	return value
+
+
 def contact_key(child_doctype, value):
 	"""Comparison key for a contact value: a phone number by its digits, anything else case-insensitively."""
 	if child_doctype == PHONE_DOCTYPE:
@@ -339,8 +417,10 @@ def _reject_duplicates(rows, child_doctype, value_field, label):
 		key = contact_key(child_doctype, value)
 		if key in seen:
 			frappe.throw(
-				_("{0} is listed twice. Please remove the duplicate {1}.").format(frappe.bold(value), label),
-				title=_("Duplicate {0}").format(label.title()),
+				_("{0} is listed twice. Please remove the duplicate {1}.").format(
+					frappe.bold(value), _(label)
+				),
+				title=_("Duplicate {0}").format(_(label.title())),
 			)
 		seen.add(key)
 
@@ -367,7 +447,7 @@ def _validate_values_held_elsewhere(doc, before, fieldname, child_doctype, value
 					"{0} is already on {1}. If this is the same person, update that record instead. "
 					"If they share it, set Shared From on this row to {1}."
 				).format(frappe.bold(value), _describe_holder(doc.doctype, holder)),
-				title=_("{0} Already in Use").format(label.title()),
+				title=_("{0} Already in Use").format(_(label.title())),
 			)
 
 
@@ -483,7 +563,7 @@ def _ensure_single_flag(rows, flag, flagged_before, default_to_first):
 	flagged at the last save, so ticking a box takes effect wherever the row sits
 	in the grid. Picking by position instead would silently revert anyone who
 	ticked a row above the current one. The desk grid hides that, because its JS
-	unticks siblings on the spot, but the portal web form and data imports do not.
+	unticks siblings on the spot, but the member app and data imports do not.
 
 	When there is no previous state to compare against, such as a new record or
 	an import, the last flagged row wins, which at least stays deterministic.

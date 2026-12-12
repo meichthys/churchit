@@ -17,31 +17,36 @@ from frappe.model.delete_doc import delete_dynamic_links
 from frappe.model.naming import NamingSeries
 from frappe.utils import add_days, get_last_day, getdate
 
-from churchit.church_communications.doctype.communication_consent.communication_consent import (
+from churchit.church_scope import root_church
+from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
 	EMAIL,
 	GIVEN,
 	WITHDRAWN,
 )
-from churchit.church_communications.doctype.communication_purpose.communication_purpose import CHURCH_NEWS
-from churchit.church_ministries.doctype.function_sign_up.function_sign_up import get_seat_limits
-from churchit.church_people import summaries
-from churchit.church_people.doctype.background_check_type.background_check_type import CHILD_SAFETY_TRAINING
-from churchit.church_people.doctype.marital_status.marital_status import MARRIED
-from churchit.church_people.doctype.note_category.note_category import GENERAL, PASTORAL_CARE
-from churchit.church_people.followup import add_card
-from churchit.church_people.membership import MEMBER, REGULAR_ATTENDER
-from churchit.church_summary import metrics
+from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
+	CHURCH_NEWS,
+)
+from churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up import get_seat_limits
+from churchit.cit_people import summaries
+from churchit.cit_people.doctype.cit_background_check_type.cit_background_check_type import (
+	CHILD_SAFETY_TRAINING,
+)
+from churchit.cit_people.doctype.cit_marital_status.cit_marital_status import MARRIED
+from churchit.cit_people.doctype.cit_note_category.cit_note_category import GENERAL, PASTORAL_CARE
+from churchit.cit_people.followup import add_card
+from churchit.cit_people.membership import MEMBER, REGULAR_ATTENDER
+from churchit.cit_summary import metrics
 from churchit.contacts import get_primary_email
-from churchit.patches.after_install import DEFAULT_CHURCH_NAME
 from churchit.query import this_week
+from churchit.scripture import get_default_translation
 
 _PATHWAY = "Next Steps"
 # (step, its smart list, the list's Person filters), in the order people usually take them.
 _PATHWAY_STEPS = [
-	("First Visit", "Has Attended", [["Person", "first_attended_on", "is", "set"]]),
-	("Joined a Group", "In a Group", [["Person", "group_count", ">=", 1]]),
-	("Baptized", "Baptized", [["Life Event", "event_type", "=", "Baptism"]]),
-	("Serving", "Serving", [["Person", "last_served_on", "is", "set"]]),
+	("First Visit", "Has Attended", [["Cit Person", "first_attended_on", "is", "set"]]),
+	("Joined a Group", "In a Group", [["Cit Person", "group_count", ">=", 1]]),
+	("Baptized", "Baptized", [["Cit Life Event", "event_type", "=", "Baptism"]]),
+	("Serving", "Serving", [["Cit Person", "last_served_on", "is", "set"]]),
 ]
 # Skills the sample people have, beside the starting spiritual gifts: (name, description).
 _SKILLS = [
@@ -49,76 +54,79 @@ _SKILLS = [
 	("Carpentry", "Builds and repairs things made of wood."),
 ]
 _SMART_LIST_FIELDS = [
-	["name", "Person"],
-	["full_name", "Person"],
-	["family", "Person"],
-	["membership", "Person"],
+	["name", "Cit Person"],
+	["full_name", "Cit Person"],
+	["family", "Cit Person"],
+	["membership", "Cit Person"],
 ]
 
 # Ordered deletion steps: (is_submittable, doctype, filters).
 _DELETE_STEPS = [
-	# Leaf docs that link to functions / people / rooms. Delete these first.
-	(False, "Bulletin", {}),
-	(False, "Meeting Minutes", {}),
-	(False, "Room Booking", {}),
-	(False, "Church Task", {}),
-	(False, "Church Asset", {}),
-	(False, "Room", {}),
-	(False, "Church Location", {}),
-	(False, "Song", {}),
-	(False, "Prayer", {}),
-	(True, "Fund Transfer", {}),
-	(False, "Ministry", {"ministry_name": ["!=", "General"]}),
-	(False, "Group Join Request", {}),
-	(False, "Group", {}),
-	(False, "Belief", {}),
-	(False, "Sermon", {}),
-	(False, "Sermon Handout", {}),
-	(False, "Sermon Series", {}),
-	(False, "Memory Session", {}),
-	(False, "Bible Memory Item", {}),
-	(False, "Function Sign-Up", {}),
-	(False, "Function Check-In", {}),
-	(False, "Function", {}),
-	(False, "Form Response", {}),
-	(False, "Question Set", {}),
-	(False, "Sign-Up Item", {}),
-	(False, "Visitation Log", {}),
-	(False, "Member Transfer", {}),
-	(False, "Counseling Case", {}),
-	(False, "Care Request", {}),
-	(False, "Care Assignment", {}),
-	(False, "Alms Request", {}),
-	(False, "Prayer Request", {}),
-	(True, "Expense", {}),
-	(False, "Vendor", {}),
-	(False, "Church Budget", {}),
-	(False, "Expense Type", {}),
-	(False, "Giving Statement", {}),
-	(False, "Online Donation", {}),
-	(False, "Weekly Metrics", {}),
-	(True, "Collection", {}),
-	(False, "Pledge", {}),
-	(False, "Pledge Campaign", {}),
-	(False, "Fund", {}),
-	(False, "Missionary", {}),
-	(False, "Missionary Agency", {}),
-	(False, "Background Check", {}),
-	(False, "Connection Card", {}),
-	(False, "Person Note", {}),
-	(False, "Communication Consent", {}),
-	(False, "Follow-up Card", {}),
-	(False, "Follow-up Workflow", {}),
+	# Leaf docs that link to events / people / rooms. Delete these first.
+	(False, "Cit Bulletin", {}),
+	(False, "Cit Meeting Minutes", {}),
+	(False, "Cit Room Booking", {}),
+	(False, "Cit Task", {}),
+	(False, "Cit Asset", {}),
+	(False, "Cit Room", {}),
+	(False, "Cit Location", {}),
+	(False, "Cit Song", {}),
+	(False, "Cit Prayer", {}),
+	(True, "Cit Fund Transfer", {}),
+	(False, "Cit Ministry Team Assignment", {}),
+	(False, "Cit Ministry Team Position", {}),
+	(False, "Cit Ministry", {"ministry_name": ["!=", "General"]}),
+	(False, "Cit Group Join Request", {}),
+	(False, "Cit Group File", {}),
+	(False, "Cit Group", {}),
+	(False, "Cit Belief", {}),
+	(False, "Cit Sermon", {}),
+	(False, "Cit Sermon Handout", {}),
+	(False, "Cit Sermon Series", {}),
+	(False, "Cit Memory Session", {}),
+	(False, "Cit Bible Memory Item", {}),
+	(False, "Cit Event Sign-Up", {}),
+	(False, "Cit Event Check-In", {}),
+	(False, "Cit Event", {}),
+	(False, "Cit Form Response", {}),
+	(False, "Cit Question Set", {}),
+	(False, "Cit Sign-Up Item", {}),
+	(False, "Cit Visitation Log", {}),
+	(False, "Cit Member Transfer", {}),
+	(False, "Cit Counseling Case", {}),
+	(False, "Cit Care Request", {}),
+	(False, "Cit Care Assignment", {}),
+	(True, "Cit Expense", {}),
+	(False, "Cit Alms Request", {}),
+	(False, "Cit Prayer Request", {}),
+	(False, "Cit Vendor", {}),
+	(False, "Cit Budget", {}),
+	(False, "Cit Expense Type", {}),
+	(False, "Cit Giving Statement", {}),
+	(False, "Cit Online Donation", {}),
+	(False, "Cit Weekly Metrics", {}),
+	(True, "Cit Collection", {}),
+	(False, "Cit Pledge", {}),
+	(False, "Cit Pledge Campaign", {}),
+	(False, "Cit Fund", {}),
+	(False, "Cit Missionary", {}),
+	(False, "Cit Missionary Agency", {}),
+	(False, "Cit Background Check", {}),
+	(False, "Cit Connection Card", {}),
+	(False, "Cit Person Note", {}),
+	(False, "Cit Communication Consent", {}),
+	(False, "Cit Follow-up Card", {}),
+	(False, "Cit Follow-up Workflow", {}),
 	# A pathway names its smart lists, so it goes before them.
-	(False, "Pathway", {}),
+	(False, "Cit Pathway", {}),
 	(False, "Report", {"name": ["in", [smart_list for _step, smart_list, _filters in _PATHWAY_STEPS]]}),
-	(False, "Pickup Restriction", {}),
-	(False, "Family", {}),
-	(False, "Person", {}),
+	(False, "Cit Pickup Restriction", {}),
+	(False, "Cit Family", {}),
+	(False, "Cit Person", {}),
 	# Skills are shared lookups, so only the sample's own go.
 	(
 		False,
-		"Skill",
+		"Cit Skill",
 		{"name": ["in", [name for name, _ in _SKILLS]], "description": ["in", [text for _, text in _SKILLS]]},
 	),
 ]
@@ -135,6 +143,16 @@ def setup_wizard_complete(args):
 	"""
 	if args and args.get("create_sample_data"):
 		create_sample_data()
+		# The wizard shows the response's messages, one for each fund change and spouse link.
+		frappe.clear_messages()
+
+
+def get_root_church() -> str:
+	"""The top church record, whatever name the church gave it."""
+	church = root_church()
+	if not church:
+		frappe.throw(_("There is no church yet. Create the church record first."))
+	return church
 
 
 @frappe.whitelist(methods=["POST"])
@@ -145,6 +163,7 @@ def create() -> None:
 	"""
 	frappe.only_for("System Manager")
 	create_sample_data()
+	frappe.clear_messages()
 	frappe.msgprint(_("Sample data has been created."), indicator="green", alert=True)
 
 
@@ -156,14 +175,31 @@ def delete() -> None:
 	"""
 	frappe.only_for("System Manager")
 	delete_sample_data()
+	frappe.clear_messages()
 	frappe.msgprint(_("Sample data has been removed."), indicator="green", alert=True)
+
+
+@frappe.whitelist(methods=["GET"])
+def get_status() -> dict:
+	"""Say whether the sample data is loaded and whether the user may change it. Reads only."""
+	frappe.only_for(["Church Manager", "System Manager"])
+	return {
+		"is_loaded": bool(frappe.db.exists("User", _CHURCH_MANAGER_EMAIL)),
+		"can_change": "System Manager" in frappe.get_roles(),
+	}
 
 
 def create_sample_data():
 	"""Create all sample data in dependency order."""
-	church = frappe.db.get_value("Church", {"church_name": DEFAULT_CHURCH_NAME}, "name")
-	if not church:
-		frappe.throw(f"Default church '{DEFAULT_CHURCH_NAME}' not found. Run after_install first.")
+	frappe.flags.in_sample_setup = True
+	try:
+		_create_sample_data()
+	finally:
+		frappe.flags.in_sample_setup = False
+
+
+def _create_sample_data():
+	get_root_church()
 
 	position_refs = _create_positions()
 	people = _create_people(position_refs)
@@ -187,10 +223,13 @@ def create_sample_data():
 	group_roles = _get_group_role_refs()
 
 	_create_collections(people, funds)
+	_create_demo_giving_history(people, funds)
 	_create_expenses(expense_types)
 	_set_sample_fund_goal(funds)
 	_create_budget(expense_types)
 	_create_pledges(people, funds)
+	_create_demo_pledge_gifts(people, funds)
+	_create_demo_giving_statement(people)
 	_create_form(people)
 
 	_create_prayer_requests(people)
@@ -202,10 +241,11 @@ def create_sample_data():
 	_create_alms_requests(people)
 
 	sign_up_items = _create_sign_up_items()
-	_create_functions(sign_up_items, funds)
-	_create_function_sign_ups(people, sign_up_items)
+	_create_events(sign_up_items, funds)
+	_create_event_sign_ups(people, sign_up_items)
 	_create_paid_sign_ups(people)
-	_create_function_check_ins(people)
+	_create_event_check_ins(people)
+	_create_past_sunday_attendance(people)
 	_create_meeting_minutes(people)
 	_create_bulletin()
 	_set_live_stream()
@@ -221,8 +261,12 @@ def create_sample_data():
 	_create_background_checks(people)
 	groups = _create_groups(people, group_roles)
 	_create_group_join_request(people, groups)
+	_create_group_meetings(groups)
+	_create_group_file(groups)
 
 	_create_ministries(groups)
+	_create_ministry_team_positions(people)
+	_create_demo_serving(people)
 
 	_create_fund_transfers(funds)
 
@@ -254,9 +298,15 @@ def create_sample_data():
 
 def delete_sample_data():
 	"""Execute all deletion steps"""
-	church = frappe.db.get_value("Church", {"church_name": DEFAULT_CHURCH_NAME}, "name")
-	if not church:
-		frappe.throw(f"Default church '{DEFAULT_CHURCH_NAME}' not found.")
+	frappe.flags.in_sample_setup = True
+	try:
+		_delete_sample_data()
+	finally:
+		frappe.flags.in_sample_setup = False
+
+
+def _delete_sample_data():
+	get_root_church()
 
 	# The doctypes this delete empties. Their history goes first: deleting a record unlinks the old
 	# Communications about its name, which would then be found by nothing.
@@ -270,7 +320,9 @@ def delete_sample_data():
 	_clear_history(emptied)
 
 	# A workflow deletes its board on the way out, but keeps a copy in Deleted Document.
-	_delete_docs("Kanban Board", {"name": ["in", frappe.get_all("Follow-up Workflow", pluck="kanban_board")]})
+	_delete_docs(
+		"Kanban Board", {"name": ["in", frappe.get_all("Cit Follow-up Workflow", pluck="kanban_board")]}
+	)
 	for submittable, doctype, filters in _DELETE_STEPS:
 		if submittable:
 			_delete_submittable_docs(doctype, filters)
@@ -281,8 +333,8 @@ def delete_sample_data():
 	_clear_live_stream()
 	# Address is shared with the church and other records, so only the sample homes go.
 	_delete_docs("Address", {"address_title": ["in", list(_HOME_ADDRESSES)]})
-	# Function Types survive; their template links point at deleted Functions.
-	frappe.db.set_value("Function Type", {"template_function": ["is", "set"]}, "template_function", None)
+	# Event Types survive; their template links point at deleted Events.
+	frappe.db.set_value("Cit Event Type", {"template_event": ["is", "set"]}, "template_event", None)
 
 	_delete_sample_users()
 	# Again, for what a cascade of the steps left, and only for doctypes that really are empty now.
@@ -298,13 +350,13 @@ def delete_sample_data():
 
 def _this_week_in(day_offset, year):
 	"""Return the date (as string) of the weekday *day_offset* days after today, inside
-	this Monday-to-Sunday week, moved to *year*.
+	this week (`query.this_week`), moved to *year*.
 
-	A day past Sunday wraps round to Monday, so a birthday or anniversary made this way
-	shows up in the "this week" cards and reports whenever sample data is created.
+	A day past the last day of the week wraps round to the first, so a birthday or anniversary made
+	this way shows up in the "this week" cards and reports whenever sample data is created.
 	*year* is a leap year, so a Feb 29 in this week exists in it."""
-	monday, _sunday = this_week()
-	target = add_days(monday, (getdate().weekday() + day_offset) % 7)
+	start, _end = this_week()
+	target = add_days(start, ((getdate() - start).days + day_offset) % 7)
 	return str(target.replace(year=year))
 
 
@@ -777,6 +829,21 @@ def _build_people():
 			[],
 			"Peanuts",
 		),
+		(
+			# Links to demo@demo.com, so the demo login lands in a working portal.
+			"Demo",
+			"User",
+			"Unverified",
+			1,
+			"2000-01-01",
+			1,
+			"1999-12-25",
+			"1985-01-15",
+			"+1 202-555-0999",
+			"demo@demo.com",
+			[],
+			None,
+		),
 	]
 
 
@@ -798,7 +865,7 @@ def _create_positions():
 	refs = {}
 	for pos in _POSITIONS:
 		name = _insert_if_missing(
-			"Position Type",
+			"Cit Position Type",
 			{"position": pos},
 			position=pos,
 		)
@@ -826,7 +893,7 @@ def _create_people(position_refs):
 	) in _build_people():
 		key = f"{first} {last}"
 		existing = frappe.db.get_value(
-			"Person",
+			"Cit Person",
 			{"first_name": first, "last_name": last},
 			"name",
 		)
@@ -859,7 +926,7 @@ def _create_people(position_refs):
 
 		doc = frappe.get_doc(
 			{
-				"doctype": "Person",
+				"doctype": "Cit Person",
 				"first_name": first,
 				"last_name": last,
 				"gender": gender,
@@ -884,13 +951,18 @@ def _create_people(position_refs):
 
 _CHURCH_MANAGER_EMAIL = "mary.johnson@example.com"
 _CHURCH_MEMBER_EMAIL = "james.wilson@example.com"
+_DEMO_EMAIL = "demo@demo.com"
+# Matthew 10:8b, the verse behind the project's "freely give" licence, is what
+# the README and the shields.io badge advertise as the demo login password.
+_DEMO_PASSWORD = "Matthew10:8b"
 
-# Demo logins: (email, person, role profile). Each password is set to the account's
-# own email address on every run, so the credentials are self-evident when
-# demonstrating the app and survive whatever else touched the account.
-# Mary manages everything; the next four each hold one staff role profile, so each
-# desk role can be tried as its own login. James is a rank-and-file member and lands
-# in the portal, which is the only way to see the member experience.
+# Demo logins: (email, person, role profile). Each password is set on every run,
+# so the credentials are self-evident when demonstrating the app and survive
+# whatever else touched the account. Mary manages everything; the next four
+# each hold one staff role profile, so each desk role can be tried as its own
+# login. James and Demo User each land in the portal, so the member experience
+# works for both the James Wilson login and the generic demo@demo.com login
+# that the README advertises.
 _SAMPLE_USERS = (
 	(_CHURCH_MANAGER_EMAIL, "Mary Johnson", "Church Manager"),
 	("sarah.wilson@example.com", "Sarah Wilson", "Church Office"),
@@ -898,7 +970,21 @@ _SAMPLE_USERS = (
 	("david.thompson@example.com", "David Thompson", "Church Care Team"),
 	("lisa.thompson@example.com", "Lisa Thompson", "Church Check-In Volunteer"),
 	(_CHURCH_MEMBER_EMAIL, "James Wilson", "Church User"),
+	(_DEMO_EMAIL, "Demo User", "Church User"),
 )
+
+
+@frappe.whitelist(allow_guest=True, methods=["GET"])
+def get_demo_login() -> dict:
+	"""The demo login that the sample data made, for the login page to fill in. Reads only.
+
+	Empty unless the demo@demo.com login exists and is enabled, so a site shows it only while its
+	sample data is loaded: deleting the sample data deletes the login. The password is the one the
+	README and churchit.app publish, and each sample data run sets it again.
+	"""
+	if not frappe.db.get_value("User", _DEMO_EMAIL, "enabled"):
+		return {}
+	return {"email": _DEMO_EMAIL, "password": _DEMO_PASSWORD}
 
 
 def _create_sample_users(people):
@@ -924,11 +1010,12 @@ def _create_sample_users(people):
 		# Asserted on every run, not just when the User is new: the accounts outlive
 		# a delete/recreate of the sample people, which would otherwise leave the
 		# login with no Person and no portal data behind it, and the password must
-		# always be the email address.
-		frappe.utils.password.update_password(email, email)
+		# always match the README. The demo login uses Matthew 10:8b, every other
+		# login uses its own email address, so the credentials are self-evident.
+		frappe.utils.password.update_password(email, _DEMO_PASSWORD if email == _DEMO_EMAIL else email)
 		person_name = people.get(person)
 		if person_name:
-			frappe.db.set_value("Person", person_name, "user", email)
+			frappe.db.set_value("Cit Person", person_name, "user", email)
 
 
 def _delete_sample_users():
@@ -936,6 +1023,10 @@ def _delete_sample_users():
 	emails = [email for email, _person, _role_profile in _SAMPLE_USERS]
 	# Deleting a User keeps its Notification Settings in Deleted Document and only unlinks its Contact.
 	_delete_docs("Notification Settings", {"name": ["in", emails]})
+	# Likewise each login's own dock layer, which hides the modules its roles cannot open.
+	_delete_docs("Dock", {"user": ["in", emails]})
+	# Frappe logs each User Permission change; deleting them here also removes those Permission Log rows.
+	_delete_docs("User Permission", {"user": ["in", emails]})
 	# Only the Contact Frappe made with the login: an older Contact with that address is not ours.
 	for email, created in frappe.get_all(
 		"User", {"name": ["in", emails]}, ["name", "creation"], as_list=True
@@ -975,14 +1066,14 @@ def _create_families():
 	"""Create sample families and return dict mapping family_name → name."""
 	refs = {}
 	for family_name, _members in _FAMILIES:
-		existing = frappe.db.get_value("Family", {"family_name": family_name}, "name")
+		existing = frappe.db.get_value("Cit Family", {"family_name": family_name}, "name")
 		if existing:
 			refs[family_name] = existing
 			continue
 
 		doc = frappe.get_doc(
 			{
-				"doctype": "Family",
+				"doctype": "Cit Family",
 				"family_name": family_name,
 				"addresses": _get_home_address_rows(family_name),
 			}
@@ -1032,7 +1123,7 @@ def _assign_families(people, families):
 			person_name = people.get(person_key)
 			if not person_name:
 				continue
-			person = frappe.get_doc("Person", person_name)
+			person = frappe.get_doc("Cit Person", person_name)
 			if person.family == family_doc_name:
 				continue
 			person.family = family_doc_name
@@ -1045,7 +1136,7 @@ def _set_primary_contacts(people, families):
 		family_doc_name = families.get(family_name)
 		if not family_doc_name:
 			continue
-		family = frappe.get_doc("Family", family_doc_name)
+		family = frappe.get_doc("Cit Family", family_doc_name)
 		if not family.primary_contact:
 			family.primary_contact = people.get(_PRIMARY_CONTACTS[family_name])
 			family.save(ignore_permissions=True)
@@ -1058,7 +1149,7 @@ def _assign_spouses(people):
 		wife_name = people.get(wife_key)
 		if not husband_name or not wife_name:
 			continue
-		husband = frappe.get_doc("Person", husband_name)
+		husband = frappe.get_doc("Cit Person", husband_name)
 		if husband.spouse:
 			continue
 		husband.marital_status = MARRIED
@@ -1079,7 +1170,7 @@ def _create_person_letters(people):
 	person_name = people.get("Martha Evans")
 	if not person_name:
 		return
-	person = frappe.get_doc("Person", person_name)
+	person = frappe.get_doc("Cit Person", person_name)
 	letter_date = _near_date(-5)
 	if any(row.date and str(row.date) == letter_date for row in (person.letters or [])):
 		return
@@ -1105,8 +1196,8 @@ def _create_person_letters(people):
 
 def _create_relationships(people):
 	"""Noah is David's son, so the Family makes him a Child, and his grandmother Martha lives on her own."""
-	noah = frappe.get_doc("Person", people["Noah Thompson"])
-	family = frappe.get_doc("Family", noah.family)
+	noah = frappe.get_doc("Cit Person", people["Noah Thompson"])
+	family = frappe.get_doc("Cit Family", noah.family)
 	row = next(row for row in family.members if row.member == noah.name)
 	if not row.relationship_to_primary_contact:
 		row.relationship_to_primary_contact = "Son"
@@ -1120,7 +1211,7 @@ def _create_relationships(people):
 def _create_pickup_restriction(people):
 	"""Someone outside the household who may not collect Noah from children's church."""
 	_insert_if_missing(
-		"Pickup Restriction",
+		"Cit Pickup Restriction",
 		{"child": people["Noah Thompson"]},
 		child=people["Noah Thompson"],
 		restricted_name="Kevin Marsh",
@@ -1134,7 +1225,7 @@ def _create_person_skills(people):
 	"""Skills and spiritual gifts on a few people, so a church can find who can help."""
 	for skill_name, description in _SKILLS:
 		_insert_if_missing(
-			"Skill", {"skill_name": skill_name}, skill_name=skill_name, description=description
+			"Cit Skill", {"skill_name": skill_name}, skill_name=skill_name, description=description
 		)
 	for person, skills in (
 		("James Wilson", ["Teaching", "Shepherding"]),
@@ -1142,10 +1233,10 @@ def _create_person_skills(people):
 		("David Thompson", ["Carpentry", "Serving"]),
 		("Mary Johnson", ["Hospitality", "Administration"]),
 	):
-		doc = frappe.get_doc("Person", people[person])
+		doc = frappe.get_doc("Cit Person", people[person])
 		if doc.skills:
 			continue
-		doc.set("skills", [{"skill": skill} for skill in skills if frappe.db.exists("Skill", skill)])
+		doc.set("skills", [{"skill": skill} for skill in skills if frappe.db.exists("Cit Skill", skill)])
 		doc.save(ignore_permissions=True)
 
 
@@ -1179,7 +1270,7 @@ def _create_missionary_agencies():
 	"""Create sample missionary agencies and return dict mapping name → name."""
 	refs = {}
 	for agency in _AGENCIES:
-		name = _insert_if_missing("Missionary Agency", {"agency_name": agency["agency_name"]}, **agency)
+		name = _insert_if_missing("Cit Missionary Agency", {"agency_name": agency["agency_name"]}, **agency)
 		refs[agency["agency_name"]] = name
 	return refs
 
@@ -1191,7 +1282,7 @@ def _create_missionary_agencies():
 
 def _create_missionaries(people, agencies):
 	"""Create sample missionaries."""
-	monthly = _resolve_link("Missionary Support Frequency", "frequency", "Monthly")
+	monthly = _resolve_link("Cit Missionary Support Frequency", "frequency", "Monthly")
 	missionaries = [
 		{
 			"title": "Michael & Anna Grant",
@@ -1261,8 +1352,8 @@ def _create_missionaries(people, agencies):
 		},
 	]
 	for m in missionaries:
-		name = _insert_if_missing("Missionary", {"title": m["title"]}, **m)
-		_backdate("Missionary", name, m["support_start_date"])
+		name = _insert_if_missing("Cit Missionary", {"title": m["title"]}, **m)
+		_backdate("Cit Missionary", name, m["support_start_date"])
 
 
 # ---------------------------------------------------------------------------
@@ -1281,13 +1372,13 @@ def _create_funds():
 	"""Create sample funds and return dict mapping fund name → doc name."""
 	refs = {}
 	for fund_name, description in _FUNDS:
-		existing = frappe.db.get_value("Fund", {"fund": fund_name}, "name")
+		existing = frappe.db.get_value("Cit Fund", {"fund": fund_name}, "name")
 		if existing:
 			refs[fund_name] = existing
 			continue
 		doc = frappe.get_doc(
 			{
-				"doctype": "Fund",
+				"doctype": "Cit Fund",
 				"fund": fund_name,
 				"description": description,
 				"allow_giving": 1,
@@ -1306,7 +1397,7 @@ def _set_sample_fund_goal(funds):
 		name = funds.get(fund_name)
 		if not name:
 			continue
-		fund = frappe.get_doc("Fund", name)
+		fund = frappe.get_doc("Cit Fund", name)
 		if (fund.balance or 0) > 0:
 			# goal = balance / 0.4 so progress lands near 40%, rounded to $100.
 			fund.goal_amount = round((fund.balance / 0.4) / 100) * 100
@@ -1339,7 +1430,7 @@ def _create_expense_types(funds):
 	refs = {}
 	for type_name, fund, is_group in roots:
 		name = _insert_if_missing(
-			"Expense Type",
+			"Cit Expense Type",
 			{"type": type_name},
 			type=type_name,
 			fund=fund,
@@ -1349,7 +1440,7 @@ def _create_expense_types(funds):
 
 	for type_name, fund, parent in children:
 		name = _insert_if_missing(
-			"Expense Type",
+			"Cit Expense Type",
 			{"type": type_name},
 			type=type_name,
 			fund=fund,
@@ -1368,9 +1459,40 @@ def _create_expense_types(funds):
 
 def _create_collections(people, funds):
 	"""Create sample collections with donations (saved as Draft)."""
-	check = _resolve_link("Payment Type", "type", "Check")
-	cash = _resolve_link("Payment Type", "type", "Cash")
+	check = _resolve_link("Cit Payment Type", "type", "Check")
+	cash = _resolve_link("Cit Payment Type", "type", "Cash")
 	collections = [
+		# Pays for the year's General fund expenses, so no expense or transfer takes the fund below zero.
+		# Dated last week: a collection from an older week queues a recount that outlives a delete.
+		{
+			"date": _near_datetime(-7, "11:30:00"),
+			"notes": "Stewardship Sunday offering for the year's operating costs.",
+			"expected_total": 3000,
+			"submit": True,
+			"donations": [
+				{
+					"amount": 1500,
+					"payment_type": check,
+					"fund": funds["General"],
+					"person": people["Robert Johnson"],
+					"check_number": "1995",
+				},
+				{
+					"amount": 1000,
+					"payment_type": check,
+					"fund": funds["General"],
+					"person": people["James Wilson"],
+					"check_number": "995",
+				},
+				{
+					"amount": 500,
+					"payment_type": check,
+					"fund": funds["General"],
+					"person": people["David Thompson"],
+					"check_number": "3995",
+				},
+			],
+		},
 		{
 			"date": _near_datetime(-7, "10:30:00"),
 			"notes": "Regular Sunday morning offering.",
@@ -1467,12 +1589,12 @@ def _create_collections(people, funds):
 	]
 
 	for coll in collections:
-		existing = frappe.db.exists("Collection", {"date": coll["date"]})
+		existing = frappe.db.exists("Cit Collection", {"date": coll["date"]})
 		if existing:
 			continue
 		doc = frappe.get_doc(
 			{
-				"doctype": "Collection",
+				"doctype": "Cit Collection",
 				"date": coll["date"],
 				"notes": coll["notes"],
 				"expected_total": coll["expected_total"],
@@ -1482,6 +1604,59 @@ def _create_collections(people, funds):
 		doc.insert(ignore_permissions=True)
 		if coll.get("submit"):
 			doc.submit()
+
+
+def _create_demo_giving_history(people, funds):
+	"""Submitted 2025 Collections giving Demo User a year of $25 gifts, so the demo login has a Giving Statement.
+
+	Four dates across 2025 keep each quarter represented without flooding the sample collection list.
+	"""
+	demo = people.get("Demo User")
+	if not demo:
+		return
+	check = _resolve_link("Cit Payment Type", "type", "Check")
+	for month, day in ((3, 9), (6, 8), (9, 14), (12, 14)):
+		date = f"2025-{month:02d}-{day:02d} 10:30:00"
+		if frappe.db.exists("Cit Collection", {"date": date}):
+			continue
+		doc = frappe.get_doc(
+			{
+				"doctype": "Cit Collection",
+				"date": date,
+				"notes": "Sunday offering.",
+				"expected_total": 25,
+				"donations": [
+					{
+						"amount": 25,
+						"payment_type": check,
+						"fund": funds["General"],
+						"person": demo,
+						"check_number": f"7{month:02d}{day:02d}",
+					}
+				],
+			}
+		)
+		doc.insert(ignore_permissions=True)
+		doc.submit()
+
+
+def _create_demo_giving_statement(people):
+	"""A 2025 Giving Statement for Demo User. The statement rebuilds its own lines from the submitted collections."""
+	demo = people.get("Demo User")
+	if not demo:
+		return
+	if frappe.db.exists(
+		"Cit Giving Statement", {"person": demo, "from_date": "2025-01-01", "to_date": "2025-12-31"}
+	):
+		return
+	frappe.get_doc(
+		{
+			"doctype": "Cit Giving Statement",
+			"person": demo,
+			"from_date": "2025-01-01",
+			"to_date": "2025-12-31",
+		}
+	).insert(ignore_permissions=True)
 
 
 # ---------------------------------------------------------------------------
@@ -1534,7 +1709,7 @@ def _create_expenses(expense_types):
 	]
 	for exp in expenses:
 		existing = frappe.db.exists(
-			"Expense",
+			"Cit Expense",
 			{
 				"type": exp["type"],
 				"date": exp["date"],
@@ -1543,7 +1718,7 @@ def _create_expenses(expense_types):
 		if existing:
 			continue
 		submit = exp.pop("submit", False)
-		doc = frappe.get_doc({"doctype": "Expense", **exp})
+		doc = frappe.get_doc({"doctype": "Cit Expense", **exp})
 		doc.insert(ignore_permissions=True)
 		if submit:
 			doc.submit()
@@ -1560,7 +1735,7 @@ def _create_budget(expense_types):
 	start_date = f"{year}-01-01"
 	end_date = f"{year}-12-31"
 
-	if frappe.db.exists("Church Budget", {"start_date": start_date, "end_date": end_date}):
+	if frappe.db.exists("Cit Budget", {"start_date": start_date, "end_date": end_date}):
 		return
 
 	lines = [
@@ -1574,7 +1749,7 @@ def _create_budget(expense_types):
 
 	doc = frappe.get_doc(
 		{
-			"doctype": "Church Budget",
+			"doctype": "Cit Budget",
 			"start_date": start_date,
 			"end_date": end_date,
 			"lines": lines,
@@ -1594,7 +1769,7 @@ _FORM = "Membership Class Interest"
 def _create_pledges(people, funds):
 	"""A campaign for the Building fund that the sample giving already counts toward."""
 	campaign = _insert_if_missing(
-		"Pledge Campaign",
+		"Cit Pledge Campaign",
 		{"title": _PLEDGE_CAMPAIGN},
 		title=_PLEDGE_CAMPAIGN,
 		fund=funds["Building"],
@@ -1606,9 +1781,10 @@ def _create_pledges(people, funds):
 		("Robert Johnson", 1200, "Yearly"),
 		("James Wilson", 500, "One Time"),
 		("David Thompson", 50, "Monthly"),
+		("Demo User", 25, "Weekly"),
 	):
 		_insert_if_missing(
-			"Pledge",
+			"Cit Pledge",
 			{"campaign": campaign, "person": people[person]},
 			campaign=campaign,
 			person=people[person],
@@ -1617,10 +1793,41 @@ def _create_pledges(people, funds):
 		)
 
 
+def _create_demo_pledge_gifts(people, funds):
+	"""Two recent gifts from Demo User to the New Roof fund, so the demo login's Pledges page shows progress."""
+	demo = people.get("Demo User")
+	if not demo:
+		return
+	check = _resolve_link("Cit Payment Type", "type", "Check")
+	for day_offset, check_number in ((-14, "1041"), (-7, "1042")):
+		date = _near_datetime(day_offset, "10:45:00")
+		if frappe.db.exists("Cit Collection", {"date": date}):
+			continue
+		doc = frappe.get_doc(
+			{
+				"doctype": "Cit Collection",
+				"date": date,
+				"notes": "New Roof gift.",
+				"expected_total": 25,
+				"donations": [
+					{
+						"amount": 25,
+						"payment_type": check,
+						"fund": funds["Building"],
+						"person": demo,
+						"check_number": check_number,
+					}
+				],
+			}
+		)
+		doc.insert(ignore_permissions=True)
+		doc.submit()
+
+
 def _create_form(people):
 	"""A form on the website, and Rachel's answers to it."""
 	question_set = _insert_if_missing(
-		"Question Set",
+		"Cit Question Set",
 		{"title": _FORM},
 		title=_FORM,
 		description="Tell us you would like to join the next membership class.",
@@ -1637,13 +1844,15 @@ def _create_form(people):
 			{"label": "Questions for the pastor", "fieldname": "questions", "question_type": "Small Text"},
 		],
 	)
-	rachel = frappe.db.get_value("Person", people["Rachel Cooper"], ["first_name", "last_name"], as_dict=True)
+	rachel = frappe.db.get_value(
+		"Cit Person", people["Rachel Cooper"], ["first_name", "last_name"], as_dict=True
+	)
 	_insert_if_missing(
-		"Form Response",
+		"Cit Form Response",
 		{"question_set": question_set, "person": people["Rachel Cooper"]},
 		question_set=question_set,
 		person=people["Rachel Cooper"],
-		email=get_primary_email("Person", people["Rachel Cooper"]),
+		email=get_primary_email("Cit Person", people["Rachel Cooper"]),
 		**rachel,
 		answers=[
 			{"question": "class_time", "answer": "Sunday after the service"},
@@ -1661,11 +1870,11 @@ def _create_form(people):
 def _create_prayer_requests(people):
 	"""Create sample prayer requests."""
 	_status = {
-		s: _resolve_link("Prayer Request Status", "status", s)
+		s: _resolve_link("Cit Prayer Request Status", "status", s)
 		for s in ("Being Prayed For", "Requested", "Answered")
 	}
 	_type = {
-		t: _resolve_link("Prayer Request Type", "type", t)
+		t: _resolve_link("Cit Prayer Request Type", "type", t)
 		for t in ("Health", "Salvation", "Praise", "Unspoken")
 	}
 	requests = [
@@ -1674,7 +1883,7 @@ def _create_prayer_requests(people):
 			"status": _status["Being Prayed For"],
 			"type": _type["Health"],
 			"requestor": people["Sarah Wilson"],
-			"recipient_type": "Person",
+			"recipient_type": "Cit Person",
 			"recipient": people["James Wilson"],
 			"request": "Please pray for Pastor Wilson as he recovers from knee surgery. He is doing well but needs continued healing. Pray for minimal pain, quick mobility recovery, and wisdom for his medical team.",
 			"urgent": 1,
@@ -1684,7 +1893,7 @@ def _create_prayer_requests(people):
 			"status": _status["Requested"],
 			"type": _type["Salvation"],
 			"requestor": people["Rachel Cooper"],
-			"recipient_type": "Person",
+			"recipient_type": "Cit Person",
 			"recipient": people["Samuel Brooks"],
 			"request": "Please pray for Samuel, a visitor who has been attending our services for the past month. Pray that he would come to know Jesus Christ as his Lord and Savior, and that the Holy Spirit would open his heart to the Gospel.",
 			"urgent": 1,
@@ -1708,15 +1917,42 @@ def _create_prayer_requests(people):
 			"status": _status["Requested"],
 			"type": _type["Health"],
 			"requestor": people["Lisa Thompson"],
-			"recipient_type": "Person",
+			"recipient_type": "Cit Person",
 			"recipient": people["Lisa Thompson"],
 			"request": "Requesting prayer for upcoming medical tests next week. The doctors want to rule out some concerns, so I'm trusting God for clear results and wisdom for my medical team. Thank you for standing with us in prayer.",
 			"end_date": _near_date(3),
 		},
+		{
+			# The demo portal login shows this request on its My Prayer Requests page.
+			"title": "Wisdom at Work",
+			"status": _status["Being Prayed For"],
+			"type": _type["Unspoken"],
+			"requestor": people["Demo User"],
+			"request": "Asking for wisdom and patience as I take on new responsibilities at work this month.",
+			"visibility": "Whole Church",
+			"owner": _DEMO_EMAIL,
+		},
+		# The community prayer list shows these to every member, the demo login included.
+		{
+			"title": "Mission Trip to Guatemala",
+			"status": _status["Requested"],
+			"type": _type["Salvation"],
+			"requestor": people["Robert Johnson"],
+			"request": "Our team leaves next month to help build a church in Guatemala. Pray for safe travel, good health and open hearts in the villages we visit.",
+			"visibility": "Whole Church",
+		},
+		{
+			"title": "A New Job for Rachel",
+			"status": _status["Being Prayed For"],
+			"type": _type["Unspoken"],
+			"requestor": people["Rachel Cooper"],
+			"request": "I have two interviews this week. Please pray that the Lord would open the right door and give me peace while I wait.",
+			"visibility": "Whole Church",
+		},
 	]
 	for req in requests:
 		existing = frappe.db.exists(
-			"Prayer Request",
+			"Cit Prayer Request",
 			{
 				"title": req["title"],
 				"status": req["status"],
@@ -1724,8 +1960,13 @@ def _create_prayer_requests(people):
 		)
 		if existing:
 			continue
+		owner = req.pop("owner", None)
 		with _as_quiet_import():
-			frappe.new_doc("Prayer Request").update(req).insert(ignore_permissions=True)
+			doc = frappe.new_doc("Cit Prayer Request").update(req)
+			doc.insert(ignore_permissions=True)
+		if owner and frappe.db.exists("User", owner):
+			# The portal's My Prayer Requests page filters by owner, not by requestor.
+			doc.db_set("owner", owner, update_modified=False)
 
 
 # ---------------------------------------------------------------------------
@@ -1735,9 +1976,9 @@ def _create_prayer_requests(people):
 
 def _create_visitations(people):
 	"""Create sample visitation log records for pastoral-care demo."""
-	if not frappe.db.exists("DocType", "Visitation Log"):
+	if not frappe.db.exists("DocType", "Cit Visitation Log"):
 		return
-	if not frappe.db.exists("DocType", "Visit Type"):
+	if not frappe.db.exists("DocType", "Cit Visit Type"):
 		return
 
 	visits = [
@@ -1795,7 +2036,7 @@ def _create_visitations(people):
 
 	for visit in visits:
 		existing = frappe.db.exists(
-			"Visitation Log",
+			"Cit Visitation Log",
 			{
 				"person": visit["person"],
 				"visit_date": visit["visit_date"],
@@ -1804,7 +2045,7 @@ def _create_visitations(people):
 		)
 		if existing:
 			continue
-		doc = frappe.get_doc({"doctype": "Visitation Log", **visit})
+		doc = frappe.get_doc({"doctype": "Cit Visitation Log", **visit})
 		doc.insert(ignore_permissions=True)
 
 
@@ -1815,7 +2056,7 @@ def _create_visitations(people):
 
 def _create_care_assignments(people):
 	"""Map a few members to their care-team deacon."""
-	if not frappe.db.exists("DocType", "Care Assignment"):
+	if not frappe.db.exists("DocType", "Cit Care Assignment"):
 		return
 
 	assignments = [
@@ -1842,10 +2083,10 @@ def _create_care_assignments(people):
 
 	for assignment in assignments:
 		if frappe.db.exists(
-			"Care Assignment", {"person": assignment["person"], "deacon": assignment["deacon"]}
+			"Cit Care Assignment", {"person": assignment["person"], "deacon": assignment["deacon"]}
 		):
 			continue
-		frappe.get_doc({"doctype": "Care Assignment", **assignment}).insert(ignore_permissions=True)
+		frappe.get_doc({"doctype": "Cit Care Assignment", **assignment}).insert(ignore_permissions=True)
 
 
 # ---------------------------------------------------------------------------
@@ -1855,7 +2096,7 @@ def _create_care_assignments(people):
 
 def _create_care_requests(people):
 	"""Create sample 'need help' care requests."""
-	if not frappe.db.exists("DocType", "Care Request"):
+	if not frappe.db.exists("DocType", "Cit Care Request"):
 		return
 
 	requests = [
@@ -1896,14 +2137,32 @@ def _create_care_requests(people):
 			"preferred_contact": "Phone",
 			"resolution_notes": "Met twice and connected with the grief support group. Doing better.",
 		},
+		{
+			# The demo portal login shows this request on its Care Requests page.
+			"person": people["Demo User"],
+			"submitted_on": _near_date(-3),
+			"category": "Meal Help",
+			"urgency": "Low",
+			"status": "Triaged",
+			"description": "Home from the hospital after a short stay. A meal or two this week would be a great help.",
+			"preferred_contact": "Text",
+			"owner": _DEMO_EMAIL,
+		},
 	]
 
 	for request in requests:
 		if frappe.db.exists(
-			"Care Request", {"person": request["person"], "submitted_on": request["submitted_on"]}
+			"Cit Care Request", {"person": request["person"], "submitted_on": request["submitted_on"]}
 		):
 			continue
-		frappe.get_doc({"doctype": "Care Request", **request}).insert(ignore_permissions=True)
+		owner = request.pop("owner", None)
+		# Quiet: the New Care Request notification would leave a Communication that the delete keeps.
+		with _as_quiet_import():
+			doc = frappe.new_doc("Cit Care Request").update(request)
+			doc.insert(ignore_permissions=True)
+		if owner and frappe.db.exists("User", owner):
+			# The portal's Care Requests page filters by owner.
+			doc.db_set("owner", owner, update_modified=False)
 
 
 # ---------------------------------------------------------------------------
@@ -1913,7 +2172,7 @@ def _create_care_requests(people):
 
 def _create_counseling_cases(people):
 	"""Create sample confidential counseling cases with sessions."""
-	if not frappe.db.exists("DocType", "Counseling Case"):
+	if not frappe.db.exists("DocType", "Cit Counseling Case"):
 		return
 
 	cases = [
@@ -1981,9 +2240,11 @@ def _create_counseling_cases(people):
 	]
 
 	for case in cases:
-		if frappe.db.exists("Counseling Case", {"person": case["person"], "start_date": case["start_date"]}):
+		if frappe.db.exists(
+			"Cit Counseling Case", {"person": case["person"], "start_date": case["start_date"]}
+		):
 			continue
-		frappe.get_doc({"doctype": "Counseling Case", **case}).insert(ignore_permissions=True)
+		frappe.get_doc({"doctype": "Cit Counseling Case", **case}).insert(ignore_permissions=True)
 
 
 # ---------------------------------------------------------------------------
@@ -2018,10 +2279,10 @@ def _create_member_transfers(people):
 		if not transfer["person"]:
 			continue
 		if frappe.db.exists(
-			"Member Transfer", {"person": transfer["person"], "direction": transfer["direction"]}
+			"Cit Member Transfer", {"person": transfer["person"], "direction": transfer["direction"]}
 		):
 			continue
-		frappe.get_doc({"doctype": "Member Transfer", **transfer}).insert(ignore_permissions=True)
+		frappe.get_doc({"doctype": "Cit Member Transfer", **transfer}).insert(ignore_permissions=True)
 
 
 # ---------------------------------------------------------------------------
@@ -2034,7 +2295,7 @@ def _create_alms_requests(people):
 	requests = [
 		{
 			"status": "Pending",
-			"recipient_type": "Person",
+			"recipient_type": "Cit Person",
 			"recipient": people["Samuel Brooks"],
 			"requestor": people["Martha Evans"],
 			"amount": 200,
@@ -2042,16 +2303,26 @@ def _create_alms_requests(people):
 		},
 		{
 			"status": "Approved",
-			"recipient_type": "Person",
+			"recipient_type": "Cit Person",
 			"recipient": people["Rachel Cooper"],
 			"requestor": people["Rachel Cooper"],
 			"amount": 150,
 			"description": "Unexpected car repair needed to get to work. Requesting help with the repair bill.",
 		},
+		{
+			# The demo portal login shows this request on its Benevolence page.
+			"status": "Pending",
+			"recipient_type": "Cit Person",
+			"recipient": people["Demo User"],
+			"requestor": people["Demo User"],
+			"amount": 120,
+			"description": "My hours were cut this month and I am short on the water bill. Any help with it would be a blessing.",
+			"owner": _DEMO_EMAIL,
+		},
 	]
 	for req in requests:
 		existing = frappe.db.exists(
-			"Alms Request",
+			"Cit Alms Request",
 			{
 				"recipient": req["recipient"],
 				"status": req["status"],
@@ -2059,22 +2330,27 @@ def _create_alms_requests(people):
 		)
 		if existing:
 			continue
+		owner = req.pop("owner", None)
 		with _as_quiet_import():
-			frappe.new_doc("Alms Request").update(req).insert(ignore_permissions=True)
+			doc = frappe.new_doc("Cit Alms Request").update(req)
+			doc.insert(ignore_permissions=True)
+		if owner and frappe.db.exists("User", owner):
+			# The portal's Benevolence page filters by owner.
+			doc.db_set("owner", owner, update_modified=False)
 
 
 # ---------------------------------------------------------------------------
-# Functions
+# Events
 # ---------------------------------------------------------------------------
 
 
 _FAMILY_CAMP = "Family Camp"
 
 
-def _create_functions(sign_up_items, funds):
-	"""Create sample church functions."""
+def _create_events(sign_up_items, funds):
+	"""Create sample church events."""
 	_ft = {
-		t: _resolve_link("Function Type", "type", t)
+		t: _resolve_link("Cit Event Type", "type", t)
 		for t in (
 			"Sunday Morning Service",
 			"Prayer Meeting",
@@ -2083,9 +2359,9 @@ def _create_functions(sign_up_items, funds):
 			"Group Meeting",
 		)
 	}
-	functions = [
+	events = [
 		{
-			"function_name": "Sunday Worship",
+			"event_name": "Sunday Worship",
 			"type": _ft["Sunday Morning Service"],
 			"start_date": _near_date(0),
 			"start_time": "10:00:00",
@@ -2096,7 +2372,7 @@ def _create_functions(sign_up_items, funds):
 			"streamed": 1,
 		},
 		{
-			"function_name": "Midweek Prayer",
+			"event_name": "Midweek Prayer",
 			"type": _ft["Prayer Meeting"],
 			"start_date": _near_date(3),
 			"start_time": "19:00:00",
@@ -2106,7 +2382,7 @@ def _create_functions(sign_up_items, funds):
 			"publish": 1,
 		},
 		{
-			"function_name": "Evening Service",
+			"event_name": "Evening Service",
 			"type": _ft["Sunday Evening Service"],
 			"start_date": _near_date(7),
 			"start_time": "18:00:00",
@@ -2116,7 +2392,7 @@ def _create_functions(sign_up_items, funds):
 			"publish": 1,
 		},
 		{
-			"function_name": "Church Picnic",
+			"event_name": "Church Picnic",
 			"type": _ft["Communion"],
 			"start_date": _near_date(14),
 			"all_day": 1,
@@ -2133,7 +2409,7 @@ def _create_functions(sign_up_items, funds):
 			],
 		},
 		{
-			"function_name": _FAMILY_CAMP,
+			"event_name": _FAMILY_CAMP,
 			"type": _ft["Group Meeting"],
 			"start_date": _near_date(21),
 			"end_date": _near_date(23),
@@ -2151,17 +2427,17 @@ def _create_functions(sign_up_items, funds):
 			"discounts": [{"kind": "Code", "code": "FAMILY10", "percent": 10}],
 		},
 	]
-	for fn in functions:
+	for fn in events:
 		existing = frappe.db.exists(
-			"Function",
+			"Cit Event",
 			{
-				"function_name": fn["function_name"],
+				"event_name": fn["event_name"],
 				"start_date": fn["start_date"],
 			},
 		)
 		if existing:
 			continue
-		doc = frappe.get_doc({"doctype": "Function", **fn})
+		doc = frappe.get_doc({"doctype": "Cit Event", **fn})
 		doc.insert(ignore_permissions=True)
 
 
@@ -2184,7 +2460,7 @@ def _create_sign_up_items():
 	refs = {}
 	for item_name, description in _SIGN_UP_ITEMS:
 		name = _insert_if_missing(
-			"Sign-Up Item",
+			"Cit Sign-Up Item",
 			{"item": item_name},
 			item=item_name,
 			description=description,
@@ -2194,19 +2470,19 @@ def _create_sign_up_items():
 
 
 # ---------------------------------------------------------------------------
-# Function Sign-Ups
+# Event Sign-Ups
 # ---------------------------------------------------------------------------
 
 
-def _create_function_sign_ups(people, sign_up_items):
-	"""Create sample function sign-ups for picnic and other events."""
-	picnic = frappe.db.get_value("Function", {"function_name": "Church Picnic"}, "name")
+def _create_event_sign_ups(people, sign_up_items):
+	"""Create sample event sign-ups for picnic and other events."""
+	picnic = frappe.db.get_value("Cit Event", {"event_name": "Church Picnic"}, "name")
 	if not picnic:
 		return
 
 	sign_ups = [
 		{
-			"function": picnic,
+			"event": picnic,
 			"person": people["James Wilson"],
 			"attending": 1,
 			"items": [
@@ -2214,7 +2490,7 @@ def _create_function_sign_ups(people, sign_up_items):
 			],
 		},
 		{
-			"function": picnic,
+			"event": picnic,
 			"person": people["Sarah Wilson"],
 			"attending": 1,
 			"items": [
@@ -2222,7 +2498,7 @@ def _create_function_sign_ups(people, sign_up_items):
 			],
 		},
 		{
-			"function": picnic,
+			"event": picnic,
 			"person": people["Robert Johnson"],
 			"attending": 1,
 			"items": [
@@ -2230,7 +2506,7 @@ def _create_function_sign_ups(people, sign_up_items):
 			],
 		},
 		{
-			"function": picnic,
+			"event": picnic,
 			"person": people["Mary Johnson"],
 			"attending": 1,
 			"items": [
@@ -2238,7 +2514,7 @@ def _create_function_sign_ups(people, sign_up_items):
 			],
 		},
 		{
-			"function": picnic,
+			"event": picnic,
 			"person": people["David Thompson"],
 			"attending": 1,
 			"items": [
@@ -2246,7 +2522,7 @@ def _create_function_sign_ups(people, sign_up_items):
 			],
 		},
 		{
-			"function": picnic,
+			"event": picnic,
 			"person": people["Lisa Thompson"],
 			"attending": 1,
 			"items": [
@@ -2254,7 +2530,7 @@ def _create_function_sign_ups(people, sign_up_items):
 			],
 		},
 		{
-			"function": picnic,
+			"event": picnic,
 			"person": people["Martha Evans"],
 			"attending": 1,
 			"items": [
@@ -2263,20 +2539,29 @@ def _create_function_sign_ups(people, sign_up_items):
 			],
 		},
 		{
-			"function": picnic,
+			"event": picnic,
 			"person": people["Rachel Cooper"],
 			"attending": 1,
 			"items": [
 				{"item": sign_up_items["Desserts"], "quantity_needed": 1},
 			],
 		},
+		{
+			# The demo portal login shows this sign-up on its Sign-Ups page.
+			"event": picnic,
+			"person": people["Demo User"],
+			"attending": 1,
+			"items": [
+				{"item": sign_up_items["Paper Products"], "quantity_needed": 1},
+			],
+		},
 	]
 
 	for signup in sign_ups:
 		existing = frappe.db.exists(
-			"Function Sign-Up",
+			"Cit Event Sign-Up",
 			{
-				"function": signup["function"],
+				"event": signup["event"],
 				"person": signup["person"],
 			},
 		)
@@ -2295,7 +2580,7 @@ def _create_function_sign_ups(people, sign_up_items):
 
 		doc = frappe.get_doc(
 			{
-				"doctype": "Function Sign-Up",
+				"doctype": "Cit Event Sign-Up",
 				"table_iprj": items_child,
 				**signup,
 			}
@@ -2305,18 +2590,18 @@ def _create_function_sign_ups(people, sign_up_items):
 
 def _create_paid_sign_ups(people):
 	"""Two households signed up for Family Camp and paid at the office, one with the family discount code."""
-	camp = frappe.db.get_value("Function", {"function_name": _FAMILY_CAMP}, "name")
+	camp = frappe.db.get_value("Cit Event", {"event_name": _FAMILY_CAMP}, "name")
 	sign_ups = [
 		("David Thompson", [("Lisa Thompson", "Adult"), ("Noah Thompson", "Child")], "FAMILY10"),
 		("James Wilson", [("Sarah Wilson", "Adult")], None),
 	]
 	for registrant, others, code in sign_ups:
-		if frappe.db.exists("Function Sign-Up", {"function": camp, "person": people[registrant]}):
+		if frappe.db.exists("Cit Event Sign-Up", {"event": camp, "person": people[registrant]}):
 			continue
 		doc = frappe.get_doc(
 			{
-				"doctype": "Function Sign-Up",
-				"function": camp,
+				"doctype": "Cit Event Sign-Up",
+				"event": camp,
 				"person": people[registrant],
 				"discount_code": code,
 				"attendees": [
@@ -2328,12 +2613,12 @@ def _create_paid_sign_ups(people):
 		doc.record_payment(doc.amount_to_pay, get_seat_limits(camp))
 
 
-def _create_function_check_ins(people):
-	"""Create sample check-in records against the Sunday Worship function."""
-	function = frappe.db.get_value("Function", {"function_name": "Sunday Worship"}, "name")
-	if not function:
+def _create_event_check_ins(people):
+	"""Create sample check-in records against the Sunday Worship event."""
+	event = frappe.db.get_value("Cit Event", {"event_name": "Sunday Worship"}, "name")
+	if not event:
 		return
-	function_doc = frappe.get_doc("Function", function)
+	event_doc = frappe.get_doc("Cit Event", event)
 	check_in_people = [
 		"James Wilson",
 		"Sarah Wilson",
@@ -2341,24 +2626,61 @@ def _create_function_check_ins(people):
 		"Mary Johnson",
 		"David Thompson",
 		"Martha Evans",
+		"Demo User",
 	]
 	for key in check_in_people:
 		person = people.get(key)
 		if not person:
 			continue
-		if frappe.db.exists("Function Check-In", {"function": function, "person": person}):
+		if frappe.db.exists("Cit Event Check-In", {"event": event, "person": person}):
 			continue
 		# These are long-time members, so the newcomer workflow must not follow them up.
 		with _as_quiet_import():
-			frappe.new_doc("Function Check-In").update(
+			frappe.new_doc("Cit Event Check-In").update(
 				{
-					"function": function,
-					"function_type": function_doc.type,
-					"start_date": function_doc.start_date,
-					"start_time": function_doc.start_time,
+					"event": event,
+					"event_type": event_doc.type,
+					"start_date": event_doc.start_date,
+					"start_time": event_doc.start_time,
 					"person": person,
 				}
 			).insert(ignore_permissions=True)
+
+
+def _create_past_sunday_attendance(people):
+	"""Two past Sunday Worship services, each with regulars and Demo User in the attendance table.
+
+	Gives the member portal's Attendance page real history to show for the demo login.
+	"""
+	event_type = _resolve_link("Cit Event Type", "type", "Sunday Morning Service")
+	if not event_type:
+		return
+	confirmed = frappe.db.get_value("Cit Event Attendance Type", {"type": "Confirmed"}, "name")
+	if not confirmed:
+		return
+	attenders = [
+		people.get(key)
+		for key in ("Demo User", "James Wilson", "Sarah Wilson", "Robert Johnson", "Mary Johnson")
+	]
+	attenders = [p for p in attenders if p]
+	for days_ago in (7, 14):
+		start_date = _near_date(-days_ago)
+		if frappe.db.exists("Cit Event", {"event_name": "Sunday Worship", "start_date": start_date}):
+			continue
+		doc = frappe.get_doc(
+			{
+				"doctype": "Cit Event",
+				"event_name": "Sunday Worship",
+				"type": event_type,
+				"start_date": start_date,
+				"start_time": "10:00:00",
+				"end_time": "11:30:00",
+				"description": "Sunday morning worship service with sermon, hymns, and fellowship.",
+				"allow_sign_ups": 0,
+				"attendance": [{"person": p, "attendance_type": confirmed} for p in attenders],
+			}
+		)
+		doc.insert(ignore_permissions=True)
 
 
 # ---------------------------------------------------------------------------
@@ -2367,18 +2689,16 @@ def _create_function_check_ins(people):
 
 
 def _create_bible_memory_items():
-	"""Create sample Bible Memory Items + Memory Sessions for the sample
-	Church Manager user (Mary Johnson). Skipped if the user is missing.
+	"""Create sample Bible Memory Items + Memory Sessions for the Church Manager and the demo login,
+	in the church's default translation. A site with no translation gets none.
 
 	References are written as they are stored, so a second run finds them."""
-	user = _CHURCH_MANAGER_EMAIL
-	if not frappe.db.exists("User", user):
+	translation = get_default_translation(root_church())
+	if not translation:
 		return
-
-	specs = [
+	manager_specs = [
 		{
 			"reference": "John 3:16",
-			"translation": "KJV",
 			"progress": 100,
 			"memorized": 1,
 			"memorized_on": _near_date(-14),
@@ -2392,7 +2712,6 @@ def _create_bible_memory_items():
 		},
 		{
 			"reference": "Psalms 23:1-6",
-			"translation": "KJV",
 			"progress": 60,
 			"memorized": 0,
 			"times_memorized": 0,
@@ -2405,34 +2724,49 @@ def _create_bible_memory_items():
 		},
 		{
 			"reference": "Romans 8:28",
-			"translation": "BSB",
 			"progress": 25,
 			"memorized": 0,
 			"times_memorized": 0,
-			"assigned_by": user,
+			"assigned_by": _CHURCH_MANAGER_EMAIL,
 			"sessions": [
 				{"mode": "Blur", "mistakes": 0, "progress_delta": 5, "day_offset": -4},
 			],
 		},
 		{
 			"reference": "Philippians 4:13",
-			"translation": "BSB",
 			"progress": 0,
 			"memorized": 0,
 			"times_memorized": 0,
 			"sessions": [],
 		},
 	]
+	demo_specs = [
+		{
+			"reference": "Matthew 10:8",
+			"progress": 40,
+			"memorized": 0,
+			"times_memorized": 0,
+			"sessions": [
+				{"mode": "Type", "mistakes": 2, "progress_delta": 20, "day_offset": -5},
+				{"mode": "Blur", "mistakes": 0, "progress_delta": 20, "day_offset": -2},
+			],
+		},
+	]
+	for user, specs in ((_CHURCH_MANAGER_EMAIL, manager_specs), (_DEMO_EMAIL, demo_specs)):
+		_insert_bible_memory_for(user, specs, translation)
 
+
+def _insert_bible_memory_for(user, specs, translation):
+	"""Insert the Bible Memory Items and Memory Sessions of *specs* under *user*. Skipped if the user is missing."""
+	if not frappe.db.exists("User", user):
+		return
 	for spec in specs:
-		passage = {"bible_reference": spec["reference"], "translation": spec["translation"]}
-		if not frappe.db.exists("Bible Translation", spec["translation"]):
-			continue
-		if frappe.db.exists("Bible Memory Item", {"user": user, **passage}):
+		passage = {"bible_reference": spec["reference"], "translation": translation}
+		if frappe.db.exists("Cit Bible Memory Item", {"user": user, **passage}):
 			continue
 		item = frappe.get_doc(
 			{
-				"doctype": "Bible Memory Item",
+				"doctype": "Cit Bible Memory Item",
 				"user": user,
 				**passage,
 				"progress": spec["progress"],
@@ -2446,7 +2780,7 @@ def _create_bible_memory_items():
 		for s in spec["sessions"]:
 			frappe.get_doc(
 				{
-					"doctype": "Memory Session",
+					"doctype": "Cit Memory Session",
 					"bible_memory_item": item.name,
 					"user": user,
 					"mode": s["mode"],
@@ -2463,14 +2797,15 @@ def _create_bible_memory_items():
 
 
 def _create_sermons(people, series_refs=None, handout=None):
-	"""Create sample sermons with Scripture slides, and slides showing people,
-	missionaries, and beliefs."""
+	"""Create sample sermons with Scripture slides in the church's default translation, and slides
+	showing people, missionaries, and beliefs."""
+	translation = get_default_translation(root_church())
 
 	def belief(title):
-		return frappe.db.get_value("Belief", {"title": title}, "name")
+		return frappe.db.get_value("Cit Belief", {"title": title}, "name")
 
 	def missionary(title):
-		return frappe.db.get_value("Missionary", {"title": title}, "name")
+		return frappe.db.get_value("Cit Missionary", {"title": title}, "name")
 
 	sermons = [
 		{
@@ -2493,21 +2828,21 @@ def _create_sermons(people, series_refs=None, handout=None):
 			"slides": [
 				{
 					"scripture": "Psalms 23:1-6",
-					"translation": "KJV",
+					"translation": translation,
 					"notes": "<p>Read the full Psalm slowly before beginning the exposition.</p>",
 				},
-				{"slide_type": "Belief", "slide": belief("God")},
+				{"slide_type": "Cit Belief", "slide": belief("God")},
 				{
-					"slide_type": "Person",
+					"slide_type": "Cit Person",
 					"slide": people.get("Sarah Wilson"),
 					"notes": "<p>Pause to pray for Sarah and others recovering this week.</p>",
 				},
 				{
-					"slide_type": "Missionary",
+					"slide_type": "Cit Missionary",
 					"slide": missionary("Michael & Anna Grant"),
 					"notes": "<p>Remind the congregation that the Shepherd cares for sheep across the world.</p>",
 				},
-				{"scripture": "John 3:16", "translation": "KJV"},
+				{"scripture": "John 3:16", "translation": translation},
 			],
 		},
 		{
@@ -2528,13 +2863,13 @@ def _create_sermons(people, series_refs=None, handout=None):
 			),
 			"slides": [
 				{"scripture": "Romans 8:28"},
-				{"slide_type": "Belief", "slide": belief("Salvation")},
+				{"slide_type": "Cit Belief", "slide": belief("Salvation")},
 				{
-					"slide_type": "Missionary",
+					"slide_type": "Cit Missionary",
 					"slide": missionary("Elizabeth Harper"),
 					"notes": "<p>Elizabeth's story is a living example of stepping out in faith.</p>",
 				},
-				{"slide_type": "Person", "slide": people.get("David Thompson")},
+				{"slide_type": "Cit Person", "slide": people.get("David Thompson")},
 				{"scripture": "Philippians 4:13"},
 			],
 		},
@@ -2555,18 +2890,18 @@ def _create_sermons(people, series_refs=None, handout=None):
 			),
 			"slides": [
 				{"scripture": "Jeremiah 29:11"},
-				{"slide_type": "Belief", "slide": belief("The Bible")},
+				{"slide_type": "Cit Belief", "slide": belief("The Bible")},
 				{
-					"slide_type": "Person",
+					"slide_type": "Cit Person",
 					"slide": people.get("Mary Johnson"),
 					"notes": "<p>Invite Mary to share her recent answered prayer.</p>",
 				},
 				{
-					"slide_type": "Missionary",
+					"slide_type": "Cit Missionary",
 					"slide": missionary("Thomas Reed"),
 					"notes": "<p>Sensitive: share only the prayer points, not the field.</p>",
 				},
-				{"scripture": "John 3:16", "translation": "KJV"},
+				{"scripture": "John 3:16", "translation": translation},
 			],
 		},
 	]
@@ -2579,11 +2914,11 @@ def _create_sermons(people, series_refs=None, handout=None):
 				s["series"] = series_name
 
 	for sermon in sermons:
-		existing = frappe.db.exists("Sermon", {"title": sermon["title"]})
+		existing = frappe.db.exists("Cit Sermon", {"title": sermon["title"]})
 		if existing:
 			continue
 		sermon["slides"] = [s for s in sermon.get("slides", []) if s.get("slide") or s.get("scripture")]
-		doc = frappe.get_doc({"doctype": "Sermon", **sermon})
+		doc = frappe.get_doc({"doctype": "Cit Sermon", **sermon})
 		doc.insert(ignore_permissions=True)
 
 
@@ -2658,9 +2993,9 @@ def _create_beliefs():
 	]
 
 	for belief in beliefs:
-		if frappe.db.exists("Belief", {"title": belief["title"]}):
+		if frappe.db.exists("Cit Belief", {"title": belief["title"]}):
 			continue
-		frappe.get_doc({"doctype": "Belief", **belief}).insert(ignore_permissions=True)
+		frappe.get_doc({"doctype": "Cit Belief", **belief}).insert(ignore_permissions=True)
 
 
 # ---------------------------------------------------------------------------
@@ -2670,7 +3005,9 @@ def _create_beliefs():
 
 def _get_group_role_refs():
 	"""Return dict mapping role → name for roles created by after_install."""
-	return {role: frappe.db.get_value("Group Role", {"role": role}, "name") for role in ("Leader", "Member")}
+	return {
+		role: frappe.db.get_value("Cit Group Role", {"role": role}, "name") for role in ("Leader", "Member")
+	}
 
 
 # ---------------------------------------------------------------------------
@@ -2701,6 +3038,7 @@ def _create_groups(people, group_roles):
 				{"person": people["Robert Johnson"], "group_role": group_roles["Leader"]},
 				{"person": people["David Thompson"], "group_role": group_roles["Member"]},
 				{"person": people["Michael Grant"], "group_role": group_roles["Member"]},
+				{"person": people["Demo User"], "group_role": group_roles["Member"]},
 			],
 		},
 		{
@@ -2737,14 +3075,14 @@ def _create_groups(people, group_roles):
 	refs = {}
 	for grp in groups:
 		existing = frappe.db.get_value(
-			"Group",
+			"Cit Group",
 			{"group_name": grp["group_name"]},
 			"name",
 		)
 		if existing:
 			refs[grp["group_name"]] = existing
 			continue
-		doc = frappe.get_doc({"doctype": "Group", **grp})
+		doc = frappe.get_doc({"doctype": "Cit Group", **grp})
 		doc.insert(ignore_permissions=True)
 		refs[grp["group_name"]] = doc.name
 	return refs
@@ -2753,7 +3091,7 @@ def _create_groups(people, group_roles):
 def _create_background_checks(people):
 	"""Lisa finished the child safety course, so she may lead Children's Church."""
 	_insert_if_missing(
-		"Background Check",
+		"Cit Background Check",
 		{"person": people["Lisa Thompson"], "check_type": CHILD_SAFETY_TRAINING},
 		person=people["Lisa Thompson"],
 		check_type=CHILD_SAFETY_TRAINING,
@@ -2766,12 +3104,59 @@ def _create_background_checks(people):
 def _create_group_join_request(people, groups):
 	"""Samuel asked to join the Men's Bible Study, which approves each new member."""
 	_insert_if_missing(
-		"Group Join Request",
+		"Cit Group Join Request",
 		{"person": people["Samuel Brooks"], "group": groups["Men's Bible Study"]},
 		person=people["Samuel Brooks"],
 		group=groups["Men's Bible Study"],
 		message="I have been reading Romans on my own and would like to study it with others.",
 	)
+
+
+def _create_group_meetings(groups):
+	"""A meeting in the next week for two groups, so the portal's week of James and the demo login is not empty."""
+	group_meeting = _resolve_link("Cit Event Type", "type", "Group Meeting")
+	meetings = (
+		("Worship Team Rehearsal", "Worship Team", 2, "19:00:00", "20:30:00"),
+		("Men's Bible Study", "Men's Bible Study", 5, "07:00:00", "08:00:00"),
+	)
+	for event_name, group, day_offset, start_time, end_time in meetings:
+		_insert_if_missing(
+			"Cit Event",
+			{"event_name": event_name, "start_date": _near_date(day_offset)},
+			event_name=event_name,
+			type=group_meeting,
+			group=groups[group],
+			start_date=_near_date(day_offset),
+			start_time=start_time,
+			end_time=end_time,
+		)
+
+
+def _create_group_file(groups):
+	"""A reading plan for the Men's Bible Study, so the demo login's Group Files page is not empty.
+
+	Files of a group are private, so it is a small private text file. Deleting the Group File deletes it.
+	"""
+	group = groups["Men's Bible Study"]
+	if frappe.db.exists("Cit Group File", {"group": group, "title": "Romans Reading Plan"}):
+		return
+	plan = frappe.get_doc(
+		{
+			"doctype": "File",
+			"file_name": "romans-reading-plan.txt",
+			"is_private": 1,
+			"content": "Romans Reading Plan\n\nWeek 1: Romans 1 to 3\nWeek 2: Romans 4 to 6\nWeek 3: Romans 7 and 8\n"
+			"Week 4: Romans 9 to 11\nWeek 5: Romans 12 to 14\nWeek 6: Romans 15 and 16\n",
+		}
+	).insert(ignore_permissions=True)
+	frappe.get_doc(
+		{
+			"doctype": "Cit Group File",
+			"title": "Romans Reading Plan",
+			"group": group,
+			"attached_file": plan.file_url,
+		}
+	).insert(ignore_permissions=True)
 
 
 # ---------------------------------------------------------------------------
@@ -2804,8 +3189,50 @@ def _create_ministries(groups):
 		},
 	]
 	for ministry in ministries:
-		name = _insert_if_missing("Ministry", {"ministry_name": ministry["ministry_name"]}, **ministry)
-		_backdate("Ministry", name, ministry["start_date"])
+		name = _insert_if_missing("Cit Ministry", {"ministry_name": ministry["ministry_name"]}, **ministry)
+		_backdate("Cit Ministry", name, ministry["start_date"])
+
+
+def _create_ministry_team_positions(people):
+	"""One Worship Ministry position with Demo User on it, so the Serving page shows a team role."""
+	ministry = frappe.db.get_value("Cit Ministry", {"ministry_name": "Worship Ministry"}, "name")
+	demo = people.get("Demo User")
+	if not ministry or not demo:
+		return
+	_insert_if_missing(
+		"Cit Ministry Team Position",
+		{"position_name": "Sound Desk", "ministry": ministry},
+		position_name="Sound Desk",
+		ministry=ministry,
+		description="Runs the sound board during Sunday services.",
+		people=[{"person": demo, "max_times_per_month": 2}],
+	)
+
+
+def _create_demo_serving(people):
+	"""Demo User is asked to run the sound desk at the Evening Service, so the Serving page has a request to answer.
+
+	The request counts as already asked and reminded, so the daily team job sends no email for it.
+	"""
+	demo = people.get("Demo User")
+	position = frappe.db.get_value("Cit Ministry Team Position", {"position_name": "Sound Desk"}, "name")
+	event = frappe.db.get_value("Cit Event", {"event_name": "Evening Service"}, "name")
+	if not demo or not position or not event:
+		return
+	name = _insert_if_missing(
+		"Cit Ministry Team Assignment",
+		{"event": event, "position": position, "person": demo},
+		event=event,
+		position=position,
+		person=demo,
+		status="Pending",
+	)
+	frappe.db.set_value(
+		"Cit Ministry Team Assignment",
+		name,
+		{"requested_on": _near_datetime(-1), "reminded_on": _near_datetime(-1)},
+		update_modified=False,
+	)
 
 
 # ---------------------------------------------------------------------------
@@ -2833,7 +3260,7 @@ def _create_fund_transfers(funds):
 	]
 	for xfer in transfers:
 		existing = frappe.db.exists(
-			"Fund Transfer",
+			"Cit Fund Transfer",
 			{
 				"from_fund": xfer["from_fund"],
 				"to_fund": xfer["to_fund"],
@@ -2842,7 +3269,7 @@ def _create_fund_transfers(funds):
 		)
 		if existing:
 			continue
-		doc = frappe.get_doc({"doctype": "Fund Transfer", **xfer})
+		doc = frappe.get_doc({"doctype": "Cit Fund Transfer", **xfer})
 		doc.insert(ignore_permissions=True)
 
 
@@ -2855,19 +3282,19 @@ def _create_prayers(people):
 	"""Create sample prayers with topics linking to existing Prayer Requests."""
 	# Look up Prayer Request names by their unique attributes
 	# type field stores hash names, so resolve first
-	_prt = {t: _resolve_link("Prayer Request Type", "type", t) for t in ("Health", "Salvation", "Praise")}
+	_prt = {t: _resolve_link("Cit Prayer Request Type", "type", t) for t in ("Health", "Salvation", "Praise")}
 	pr_wilson = frappe.db.get_value(
-		"Prayer Request",
+		"Cit Prayer Request",
 		{"requestor": people["Sarah Wilson"], "type": _prt["Health"]},
 		"name",
 	)
 	pr_samuel = frappe.db.get_value(
-		"Prayer Request",
+		"Cit Prayer Request",
 		{"requestor": people["Rachel Cooper"], "type": _prt["Salvation"]},
 		"name",
 	)
 	pr_praise = frappe.db.get_value(
-		"Prayer Request",
+		"Cit Prayer Request",
 		{"requestor": people["Mary Johnson"], "type": _prt["Praise"]},
 		"name",
 	)
@@ -2884,12 +3311,12 @@ def _create_prayers(people):
 			),
 			"topics": [
 				{
-					"topic_type": "Prayer Request",
+					"topic_type": "Cit Prayer Request",
 					"topic": pr_wilson,
 					"prayer": "Prayed for Pastor Wilson's recovery from knee surgery.",
 				},
 				{
-					"topic_type": "Prayer Request",
+					"topic_type": "Cit Prayer Request",
 					"topic": pr_samuel,
 					"prayer": "Prayed for Samuel Brooks' salvation.",
 				},
@@ -2906,7 +3333,7 @@ def _create_prayers(people):
 			),
 			"topics": [
 				{
-					"topic_type": "Prayer Request",
+					"topic_type": "Cit Prayer Request",
 					"topic": pr_praise,
 					"prayer": "Gave thanks for the answered prayer of a healthy grandson.",
 				},
@@ -2916,7 +3343,7 @@ def _create_prayers(people):
 
 	for pr in prayers:
 		existing = frappe.db.exists(
-			"Prayer",
+			"Cit Prayer",
 			{
 				"person": pr["person"],
 			},
@@ -2929,7 +3356,7 @@ def _create_prayers(people):
 
 		doc = frappe.get_doc(
 			{
-				"doctype": "Prayer",
+				"doctype": "Cit Prayer",
 				"topics": topics,
 				**pr,
 			}
@@ -3016,10 +3443,10 @@ def _create_songs():
 		},
 	]
 	for song in songs:
-		existing = frappe.db.exists("Song", {"title": song["title"]})
+		existing = frappe.db.exists("Cit Song", {"title": song["title"]})
 		if existing:
 			continue
-		doc = frappe.get_doc({"doctype": "Song", **song})
+		doc = frappe.get_doc({"doctype": "Cit Song", **song})
 		doc.insert(ignore_permissions=True)
 
 
@@ -3041,13 +3468,13 @@ def _create_locations():
 	"""Create sample locations in tree order. Returns dict mapping label → name."""
 	refs = {}
 	for label, parent_key, is_group in _LOCATIONS:
-		existing = frappe.db.get_value("Church Location", {"location_name": label}, "name")
+		existing = frappe.db.get_value("Cit Location", {"location_name": label}, "name")
 		if existing:
 			refs[label] = existing
 			continue
 		doc = frappe.get_doc(
 			{
-				"doctype": "Church Location",
+				"doctype": "Cit Location",
 				"location_name": label,
 				"is_group": 1 if is_group else 0,
 				"parent_location": refs.get(parent_key),
@@ -3093,24 +3520,24 @@ def _create_church_assets(locations):
 		},
 	]
 	for asset in assets:
-		existing = frappe.db.exists("Church Asset", {"title": asset["title"]})
+		existing = frappe.db.exists("Cit Asset", {"title": asset["title"]})
 		if existing:
 			continue
-		doc = frappe.get_doc({"doctype": "Church Asset", **asset})
+		doc = frappe.get_doc({"doctype": "Cit Asset", **asset})
 		doc.insert(ignore_permissions=True)
 
 
 def _create_equipment_loan(people):
 	"""The projector is out on loan: an approved booking of equipment only, already checked out."""
 	purpose = "Youth movie night at the Wilsons' home"
-	if frappe.db.exists("Room Booking", {"purpose": purpose}):
+	if frappe.db.exists("Cit Room Booking", {"purpose": purpose}):
 		return
 	frappe.get_doc(
 		{
-			"doctype": "Room Booking",
+			"doctype": "Cit Room Booking",
 			"requester": people["Sarah Wilson"],
 			"purpose": purpose,
-			"assets": [{"asset": frappe.db.get_value("Church Asset", {"title": "Epson Projector"}, "name")}],
+			"assets": [{"asset": frappe.db.get_value("Cit Asset", {"title": "Epson Projector"}, "name")}],
 			"start_datetime": _near_datetime(-1, "17:00:00"),
 			"end_datetime": _near_datetime(2, "12:00:00"),
 			"status": "Approved",
@@ -3129,14 +3556,14 @@ def _create_church_tasks(people):
 	# Parent task (is_group)
 	parent_title = "Prepare for Upcoming Service"
 	parent_name = frappe.db.get_value(
-		"Church Task",
+		"Cit Task",
 		{"title": parent_title},
 		"name",
 	)
 	if not parent_name:
 		parent_doc = frappe.get_doc(
 			{
-				"doctype": "Church Task",
+				"doctype": "Cit Task",
 				"title": parent_title,
 				"status": "In Progress",
 				"due_date": _near_datetime(7),
@@ -3164,7 +3591,7 @@ def _create_church_tasks(people):
 	]
 	for task in sub_tasks:
 		existing = frappe.db.exists(
-			"Church Task",
+			"Cit Task",
 			{
 				"title": task["title"],
 			},
@@ -3173,7 +3600,7 @@ def _create_church_tasks(people):
 			continue
 		doc = frappe.get_doc(
 			{
-				"doctype": "Church Task",
+				"doctype": "Cit Task",
 				"parent_task": parent_name,
 				**task,
 			}
@@ -3198,7 +3625,7 @@ def _create_church_tasks(people):
 			"title": "Replace worn tires on the van",
 			"task_type": "Work Order",
 			"status": "Open",
-			"asset": frappe.db.get_value("Church Asset", {"title": "15-Passenger Van"}, "name"),
+			"asset": frappe.db.get_value("Cit Asset", {"title": "15-Passenger Van"}, "name"),
 			"requester": people["David Thompson"],
 			"due_date": _near_datetime(10),
 			"notes": "<p>The front tires are below the safe tread depth. Replace them before the next youth trip.</p>",
@@ -3206,14 +3633,14 @@ def _create_church_tasks(people):
 	]
 	for task in standalone_tasks:
 		existing = frappe.db.exists(
-			"Church Task",
+			"Cit Task",
 			{
 				"title": task["title"],
 			},
 		)
 		if existing:
 			continue
-		doc = frappe.get_doc({"doctype": "Church Task", **task})
+		doc = frappe.get_doc({"doctype": "Cit Task", **task})
 		doc.insert(ignore_permissions=True)
 
 
@@ -3228,36 +3655,36 @@ def _create_assignments(people):
 	deletes its assignments."""
 	assignments = [
 		(
-			"Alms Request",
+			"Cit Alms Request",
 			{"recipient": people["Samuel Brooks"], "status": "Pending"},
 			"Review Samuel's request for help with his electric bill.",
 			"High",
 			1,
 		),
 		(
-			"Person",
+			"Cit Person",
 			{"name": people["Samuel Brooks"]},
 			"Invite Samuel to lunch after Sunday service.",
 			"Medium",
 			3,
 		),
 		(
-			"Prayer Request",
+			"Cit Prayer Request",
 			{"title": "Lisa Thompson's Medical Tests"},
 			"Call Lisa to ask how her medical tests went.",
 			"Medium",
 			4,
 		),
 		(
-			"Church Task",
+			"Cit Task",
 			{"title": "Set up candles and holders"},
 			"Set up candles before the service.",
 			"Low",
 			6,
 		),
 		(
-			"Function",
-			{"function_name": "Church Picnic"},
+			"Cit Event",
+			{"event_name": "Church Picnic"},
 			"Confirm the volunteers for the Church Picnic.",
 			"Medium",
 			7,
@@ -3307,12 +3734,12 @@ def _create_vendors(expense_types):
 		},
 	]
 	for v in vendors:
-		_insert_if_missing("Vendor", {"vendor_name": v["vendor_name"]}, **v)
+		_insert_if_missing("Cit Vendor", {"vendor_name": v["vendor_name"]}, **v)
 
 
 def _create_meeting_minutes(people):
 	"""Create a sample board meeting minutes record with attendees."""
-	if frappe.db.exists("Meeting Minutes", {"title": "Deacon Board Meeting"}):
+	if frappe.db.exists("Cit Meeting Minutes", {"title": "Deacon Board Meeting"}):
 		return
 	attendees = []
 	for key, role in (
@@ -3325,7 +3752,7 @@ def _create_meeting_minutes(people):
 			attendees.append({"person": people[key], "role": role})
 	frappe.get_doc(
 		{
-			"doctype": "Meeting Minutes",
+			"doctype": "Cit Meeting Minutes",
 			"title": "Deacon Board Meeting",
 			"meeting_date": _near_date(-5),
 			"status": "Approved",
@@ -3354,13 +3781,13 @@ _MEMBERS_PAGE = "members-corner"
 
 def _create_bulletin():
 	"""A published bulletin for Sunday Worship that shares its announcements on /announcements."""
-	function = frappe.db.get_value("Function", {"function_name": "Sunday Worship"}, "name")
-	if frappe.db.exists("Bulletin", {"function": function}):
+	event = frappe.db.get_value("Cit Event", {"event_name": "Sunday Worship"}, "name")
+	if frappe.db.exists("Cit Bulletin", {"event": event}):
 		return
 	frappe.get_doc(
 		{
-			"doctype": "Bulletin",
-			"function": function,
+			"doctype": "Cit Bulletin",
+			"event": event,
 			"publish": 1,
 			"share_announcements": 1,
 			"welcome": "<p>Welcome! If this is your first visit, please fill in a connection card.</p>",
@@ -3377,22 +3804,22 @@ def _create_bulletin():
 
 def _set_live_stream():
 	"""Give the church a live stream link when it has none, so the streamed Sunday Worship shows Watch Live."""
-	church = frappe.db.get_value("Church", {"church_name": DEFAULT_CHURCH_NAME}, "name")
-	if not frappe.db.get_value("Church", church, "live_stream_url"):
-		frappe.db.set_value("Church", church, "live_stream_url", _LIVE_STREAM_URL, update_modified=False)
-		frappe.clear_document_cache("Church", church)
+	church = get_root_church()
+	if not frappe.db.get_value("Cit Church", church, "live_stream_url"):
+		frappe.db.set_value("Cit Church", church, "live_stream_url", _LIVE_STREAM_URL, update_modified=False)
+		frappe.clear_document_cache("Cit Church", church)
 
 
 def _clear_live_stream():
 	"""Take the sample link off the church, and leave a link the church set itself."""
-	church = frappe.db.get_value("Church", {"church_name": DEFAULT_CHURCH_NAME}, "name")
-	if frappe.db.get_value("Church", church, "live_stream_url") == _LIVE_STREAM_URL:
-		frappe.db.set_value("Church", church, "live_stream_url", None, update_modified=False)
-		frappe.clear_document_cache("Church", church)
+	church = get_root_church()
+	if frappe.db.get_value("Cit Church", church, "live_stream_url") == _LIVE_STREAM_URL:
+		frappe.db.set_value("Cit Church", church, "live_stream_url", None, update_modified=False)
+		frappe.clear_document_cache("Cit Church", church)
 
 
 def _create_members_page():
-	"""A published Web Page that only signed-in members open. Publishing it adds it to the website menu."""
+	"""An unpublished Web Page that only signed-in members open. Publishing it adds it to the website menu."""
 	if frappe.db.exists("Web Page", {"route": _MEMBERS_PAGE}):
 		return
 	frappe.get_doc(
@@ -3400,10 +3827,17 @@ def _create_members_page():
 			"doctype": "Web Page",
 			"title": "Members' Corner",
 			"route": _MEMBERS_PAGE,
-			"published": 1,
+			"published": 0,
 			"members_only": 1,
+			# Frappe's defaults drop the page container and the title.
+			"full_width": 0,
+			"show_title": 1,
 			"content_type": "Rich Text",
-			"main_section": "<p>News for members: the annual business meeting is next month.</p>",
+			"main_section": (
+				"<p><em>A sample page that only signed-in members can open. Tick Published to put it on "
+				"the website and in the menu.</em></p>"
+				"<p>News for members: the annual business meeting is next month.</p>"
+			),
 		}
 	).insert(ignore_permissions=True)
 
@@ -3428,7 +3862,7 @@ def _create_sermon_handout():
 	"""A fill-in-the-blanks handout: each [bracketed phrase] prints as a blank. Returns its name."""
 	title = "The Good Shepherd"
 	return _insert_if_missing(
-		"Sermon Handout",
+		"Cit Sermon Handout",
 		{"title": title},
 		title=title,
 		content=(
@@ -3460,7 +3894,7 @@ def _create_sermon_series(people):
 		},
 	]
 	for s in series:
-		name = _insert_if_missing("Sermon Series", {"series_name": s["series_name"]}, **s)
+		name = _insert_if_missing("Cit Sermon Series", {"series_name": s["series_name"]}, **s)
 		refs[s["series_name"]] = name
 	return refs
 
@@ -3499,14 +3933,14 @@ def _create_rooms(locations):
 		},
 	]
 	for r in rooms:
-		name = _insert_if_missing("Room", {"room_name": r["room_name"]}, **r)
+		name = _insert_if_missing("Cit Room", {"room_name": r["room_name"]}, **r)
 		refs[r["room_name"]] = name
 	return refs
 
 
 def _create_room_bookings(rooms, people):
 	"""Create sample room bookings (each in a different room to avoid conflicts)."""
-	a_function = frappe.db.get_value("Function", {}, "name")
+	an_event = frappe.db.get_value("Cit Event", {}, "name")
 	bookings = [
 		{
 			"room": rooms.get("Conference Room"),
@@ -3533,15 +3967,30 @@ def _create_room_bookings(rooms, people):
 			"end_datetime": _near_datetime(10, "20:30:00"),
 			# Waits for Mary, the room's approver.
 			"status": "Requested",
-			"function": a_function,
+			"event": an_event,
+		},
+		{
+			# The demo portal login shows this request on its Room Requests page.
+			# Mary approves this room, so the request waits for a sample login.
+			"room": rooms.get("Main Auditorium"),
+			"requester": people.get("Demo User"),
+			"purpose": "Practice for the youth music night",
+			"start_datetime": _near_datetime(9, "18:30:00"),
+			"end_datetime": _near_datetime(9, "19:30:00"),
+			"status": "Requested",
+			"owner": _DEMO_EMAIL,
 		},
 	]
 	for b in bookings:
 		if not b.get("room") or not b.get("requester"):
 			continue
-		if frappe.db.exists("Room Booking", {"room": b["room"], "start_datetime": b["start_datetime"]}):
+		if frappe.db.exists("Cit Room Booking", {"room": b["room"], "start_datetime": b["start_datetime"]}):
 			continue
-		frappe.get_doc({"doctype": "Room Booking", **b}).insert(ignore_permissions=True)
+		owner = b.pop("owner", None)
+		doc = frappe.get_doc({"doctype": "Cit Room Booking", **b}).insert(ignore_permissions=True)
+		if owner and frappe.db.exists("User", owner):
+			# A member reads only the room requests they made.
+			doc.db_set("owner", owner, update_modified=False)
 
 
 # ---------------------------------------------------------------------------
@@ -3554,10 +4003,10 @@ _NEWCOMERS_CLASS = "Newcomers Class"
 
 def _create_follow_up(people):
 	"""A newcomer workflow that starts on a first check-in or a connection card, with a card part way along."""
-	if not frappe.db.exists("Follow-up Workflow", _NEWCOMER_WORKFLOW):
+	if not frappe.db.exists("Cit Follow-up Workflow", _NEWCOMER_WORKFLOW):
 		frappe.get_doc(
 			{
-				"doctype": "Follow-up Workflow",
+				"doctype": "Cit Follow-up Workflow",
 				"workflow_name": _NEWCOMER_WORKFLOW,
 				"description": "Welcome someone new and help them find their place.",
 				"steps": [
@@ -3575,14 +4024,14 @@ def _create_follow_up(people):
 						"run_on": "Step Reached",
 						"step": "Connect to a Group",
 						"action": "Add to Group",
-						"group": frappe.db.get_value("Group", {"group_name": _NEWCOMERS_CLASS}, "name"),
+						"group": frappe.db.get_value("Cit Group", {"group_name": _NEWCOMERS_CLASS}, "name"),
 					}
 				],
 			}
 		).insert(ignore_permissions=True)
 
 	card = frappe.get_doc(
-		"Follow-up Card",
+		"Cit Follow-up Card",
 		add_card(people["Samuel Brooks"], _NEWCOMER_WORKFLOW, reason="Has been coming for a month"),
 	)
 	if card.step == "Welcome Call":
@@ -3616,7 +4065,7 @@ _PERSON_NOTES = [
 def _create_person_notes(people):
 	for person, category, contact, alert, pinned, note in _PERSON_NOTES:
 		_insert_if_missing(
-			"Person Note",
+			"Cit Person Note",
 			{"person": people[person], "category": category},
 			person=people[person],
 			category=category,
@@ -3634,7 +4083,7 @@ def _create_consents(people):
 		("Michael Grant", CHURCH_NEWS, GIVEN, "Paper Form"),
 	):
 		_insert_if_missing(
-			"Communication Consent",
+			"Cit Communication Consent",
 			{"person": people[person], "channel": EMAIL},
 			person=people[person],
 			channel=EMAIL,
@@ -3649,7 +4098,9 @@ def _create_connection_cards(people):
 
 	Each card is processed here, since the job queued on insert runs only after a commit.
 	"""
-	samuel = frappe.db.get_value("Person", people["Samuel Brooks"], ["first_name", "last_name"], as_dict=True)
+	samuel = frappe.db.get_value(
+		"Cit Person", people["Samuel Brooks"], ["first_name", "last_name"], as_dict=True
+	)
 	cards = [
 		{
 			"first_name": "Grace",
@@ -3661,7 +4112,7 @@ def _create_connection_cards(people):
 		},
 		{
 			**samuel,
-			"email": get_primary_email("Person", people["Samuel Brooks"]),
+			"email": get_primary_email("Cit Person", people["Samuel Brooks"]),
 			"visit": "Returning Guest",
 			"message": "Could someone tell me about baptism?",
 			"interests": [{"interest": "Learn about baptism"}],
@@ -3674,14 +4125,14 @@ def _create_connection_cards(people):
 		},
 	]
 	for card in cards:
-		if frappe.db.exists("Connection Card", {"email": card["email"]}):
+		if frappe.db.exists("Cit Connection Card", {"email": card["email"]}):
 			continue
 		interests = [
 			row
 			for row in card.get("interests", [])
-			if frappe.db.exists("Connection Card Interest", row["interest"])
+			if frappe.db.exists("Cit Connection Card Interest", row["interest"])
 		]
-		doc = frappe.get_doc({"doctype": "Connection Card", **card, "interests": interests})
+		doc = frappe.get_doc({"doctype": "Cit Connection Card", **card, "interests": interests})
 		doc.insert(ignore_permissions=True)
 		doc.process()
 
@@ -3693,15 +4144,19 @@ def _create_pathway():
 			"Report",
 			{"name": smart_list},
 			report_name=smart_list,
-			ref_doctype="Person",
+			ref_doctype="Cit Person",
 			report_type="Report Builder",
 			is_standard="No",
 			json=json.dumps(
-				{"filters": filters, "fields": _SMART_LIST_FIELDS, "order_by": "`tabPerson`.`full_name` asc"}
+				{
+					"filters": filters,
+					"fields": _SMART_LIST_FIELDS,
+					"order_by": "`tabCit Person`.`full_name` asc",
+				}
 			),
 		)
 	_insert_if_missing(
-		"Pathway",
+		"Cit Pathway",
 		{"name": _PATHWAY},
 		pathway_name=_PATHWAY,
 		description="From a first visit to serving on a team.",

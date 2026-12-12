@@ -18,7 +18,7 @@ NO_EXPLAIN reports have no Explain item.
 import json
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.core.doctype.access_log.access_log import make_access_log
 from frappe.desk import query_report
 from frappe.permissions import SYSTEM_USER_ROLE
@@ -29,10 +29,10 @@ from churchit.ai import opt_outs, runner
 from churchit.ai.switch import require_ai
 from churchit.church_scope import CHURCH_FIELD, church_filter
 
-FEATURE = "Explain report"
+FEATURE = N_("Explain report")
 # What a report's script holds when it has the Church filter (test_reports_hygiene checks it).
 CHURCH_FILTER = "church.report_filters()"
-PICK_A_CHURCH = (
+PICK_A_CHURCH = N_(
 	"Some churches in this report keep their records away from churchit's AI features. In the Church "
 	"filter, pick a church that does not."
 )
@@ -52,7 +52,7 @@ NO_EXPLAIN = (
 )
 # A finance report's rows total the church's gifts, whatever its doctype, so they count as Collection
 # records.
-FINANCES = "Church Finances"
+FINANCES = "Cit Finances"
 MAX_ROWS = 200
 MAX_QUESTIONS = 3
 MAX_TEXT = 1000
@@ -102,7 +102,7 @@ def explain_report(report_name: str, filters: dict | str | None = None) -> dict:
 		if column.get("fieldtype") == "Link" and column.get("options")
 	}
 	if report.module == FINANCES:
-		sends.add("Collection")
+		sends.add("Cit Collection")
 	run = runner.start(FEATURE, get_prompt(report.name, filters, table), sends=sends, check=CHECK)
 	return {**run, **table}
 
@@ -131,7 +131,9 @@ def refuse_kept_away_filters(filters: dict) -> None:
 		frappe.throw(_(opt_outs.CHURCH_REFUSAL), frappe.PermissionError)
 	values = [item for value in filters.values() for item in (value if isinstance(value, list) else [value])]
 	names = [value for value in values if isinstance(value, str)]
-	if opt_outs.get_kept_away_records((doctype, name) for doctype in ("Church", "Person") for name in names):
+	if opt_outs.get_kept_away_records(
+		(doctype, name) for doctype in ("Cit Church", "Cit Person") for name in names
+	):
 		frappe.throw(
 			_("The filters name a church or a person that keeps away from churchit's AI features."),
 			frappe.PermissionError,
@@ -148,7 +150,7 @@ def refuse_kept_away_churches(report_name: str, filters: dict) -> None:
 	requested = filters.get(CHURCH_FIELD) if has_church_filter else None
 	churches = church_filter({CHURCH_FIELD: requested if isinstance(requested, str) else None})
 	if churches is None:
-		churches = frappe.db.get_values("Church", {}, "name", pluck=True)
+		churches = frappe.db.get_values("Cit Church", {}, "name", pluck=True)
 	if kept & set(churches):
 		frappe.throw(_(PICK_A_CHURCH), frappe.PermissionError, title=_("Kept Away From AI"))
 

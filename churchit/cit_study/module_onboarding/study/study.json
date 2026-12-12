@@ -1,0 +1,38 @@
+{
+ "allow_roles": [
+  {
+   "role": "Administrator"
+  },
+  {
+   "role": "Church Manager"
+  }
+ ],
+ "creation": "2026-06-27 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "documentation_url": "https://github.com/meichthys/churchit",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-12-03 02:01:55.636506",
+ "modified_by": "Administrator",
+ "module": "Cit Study",
+ "name": "Study",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "step": "Bible Translation"
+  },
+  {
+   "step": "Sermon Series"
+  },
+  {
+   "step": "Sermon"
+  },
+  {
+   "step": "Sermon Handout"
+  }
+ ],
+ "subtitle": "Bible translations, sermon series, sermons, and handouts.",
+ "success_message": "Your study and sermon library is ready to grow.",
+ "title": "\ud83d\udcd6 Sermons & Bible Study"
+}

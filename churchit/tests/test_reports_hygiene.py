@@ -30,8 +30,8 @@ from churchit.church_scope import scoped_doctypes
 REPORTS_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 QUERIED_DOCTYPE = re.compile(r'(?:DocType|get_all|get_list|db\.count)\(\s*"([^"]+)"')
 # Lists churches themselves through frappe.get_list, so it is scoped by user permissions.
-SCOPE_EXEMPT_REPORTS = {"church_foundations/report/churches/churches.py"}
-COUNTED_TYPES_OWNER = "church_ministries/attendance.py"
+SCOPE_EXEMPT_REPORTS = {"cit_foundations/report/churches/churches.py"}
+COUNTED_TYPES_OWNER = "cit_ministries/attendance.py"
 # Every role profile that holds these also holds Church Staff (AGENTS.md "Roles").
 ADD_ON_ROLES = {"Church Pastoral Care", "Church Finance", "Church People Editor"}
 
@@ -98,7 +98,7 @@ class TestReportsHygiene(FrappeTestCase):
 		)
 
 	def test_only_attendance_py_lists_the_counted_attendance_types(self):
-		"""Every reader of attendance takes COUNTED_TYPES from church_ministries/attendance.py."""
+		"""Every reader of attendance takes COUNTED_TYPES from cit_ministries/attendance.py."""
 		copies = []
 		for path in glob.glob(os.path.join(REPORTS_DIR, "**", "*.py"), recursive=True):
 			relative = os.path.relpath(path, REPORTS_DIR)
@@ -118,7 +118,7 @@ class TestReportsHygiene(FrappeTestCase):
 						copies.append(f"{relative}:{node.lineno}")
 		assert not copies, (
 			"These files list the counted attendance types themselves. Import COUNTED_TYPES from "
-			"churchit.church_ministries.attendance instead: " + ", ".join(sorted(copies))
+			"churchit.cit_ministries.attendance instead: " + ", ".join(sorted(copies))
 		)
 
 	def test_each_report_role_may_open_it(self):
@@ -151,4 +151,16 @@ class TestReportsHygiene(FrappeTestCase):
 			"These report roles cannot open the report. Give the role report permission on the "
 			"reference doctype, point the report at a parent doctype, or drop the role: "
 			+ ", ".join(sorted(closed))
+		)
+
+	def test_reports_use_the_sites_date(self):
+		"""CURDATE() reads the database clock, which can be a day off the site's time zone."""
+		found = []
+		for path in _walk_report_python_files():
+			with open(path) as fh:
+				if "CURDATE" in fh.read().upper():
+					found.append(os.path.relpath(path, REPORTS_DIR))
+		assert not found, (
+			"These reports read the database date. Pass frappe.utils.getdate() as a value instead: "
+			+ ", ".join(sorted(found))
 		)

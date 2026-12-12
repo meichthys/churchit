@@ -18,40 +18,52 @@ from churchit.ai.flow_switch import fill_blocked_knowledge_doctypes
 from churchit.ai.policy import create_how_we_use_ai_page
 from churchit.ai.private_doctypes import fill_private_doctypes
 from churchit.ai.switch import close_mcp_and_tell_system_managers
-from churchit.church_communications.doctype.communication_purpose.communication_purpose import (
+from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
 	create_communication_purposes,
 )
-from churchit.church_finances.doctype.alms_request.alms_request import create_new_alms_request_notification
-from churchit.church_finances.doctype.payment_type.payment_type import create_non_cash_payment_type
-from churchit.church_ministries.doctype.check_in_settings.check_in_settings import add_volunteer_tag_format
-from churchit.church_missions.doctype.missionary_status.missionary_status import (
+from churchit.cit_finances.doctype.cit_alms_request.cit_alms_request import (
+	create_alms_request_approved_notification,
+	create_new_alms_request_notification,
+)
+from churchit.cit_finances.doctype.cit_payment_type.cit_payment_type import create_non_cash_payment_type
+from churchit.cit_ministries.doctype.cit_check_in_settings.cit_check_in_settings import (
+	add_volunteer_tag_format,
+)
+from churchit.cit_missions.doctype.cit_missionary_status.cit_missionary_status import (
 	DEFAULT_STATUSES as DEFAULT_MISSIONARY_STATUSES,
 )
-from churchit.church_operations.doctype.church_task.church_task import create_due_notification
-from churchit.church_operations.doctype.room_booking.room_booking import create_decided_notification
-from churchit.church_people.doctype.background_check_type.background_check_type import (
+from churchit.cit_operations.doctype.cit_room_booking.cit_room_booking import create_decided_notification
+from churchit.cit_operations.doctype.cit_task.cit_task import create_due_notification
+from churchit.cit_people.doctype.cit_background_check_type.cit_background_check_type import (
 	create_background_check_types,
 )
-from churchit.church_people.doctype.connection_card_interest.connection_card_interest import (
+from churchit.cit_people.doctype.cit_care_request.cit_care_request import create_new_care_request_notification
+from churchit.cit_people.doctype.cit_connection_card_interest.cit_connection_card_interest import (
 	create_connection_card_interests,
 )
-from churchit.church_people.doctype.inactive_reason.inactive_reason import create_inactive_reasons
-from churchit.church_people.doctype.marital_status.marital_status import (
+from churchit.cit_people.doctype.cit_inactive_reason.cit_inactive_reason import create_inactive_reasons
+from churchit.cit_people.doctype.cit_marital_status.cit_marital_status import (
 	DEFAULT_STATUSES as DEFAULT_MARITAL_STATUSES,
 )
-from churchit.church_people.doctype.note_category.note_category import create_note_categories
-from churchit.church_people.doctype.people_settings.people_settings import (
+from churchit.cit_people.doctype.cit_note_category.cit_note_category import create_note_categories
+from churchit.cit_people.doctype.cit_people_settings.cit_people_settings import (
+	create_reminders,
 	store_defaults,
 	sync_directory_menu_item,
 )
-from churchit.church_people.doctype.skill.skill import create_spiritual_gifts
-from churchit.church_people.membership import MEMBER_STATUSES, MEMBERSHIP_TYPES
-from churchit.church_prayers.doctype.prayer_request.prayer_request import (
+from churchit.cit_people.doctype.cit_position_type.cit_position_type import (
+	create_position_aged_out_notification,
+)
+from churchit.cit_people.doctype.cit_skill.cit_skill import create_spiritual_gifts
+from churchit.cit_people.membership import MEMBER_STATUSES, MEMBERSHIP_TYPES
+from churchit.cit_prayers.doctype.cit_prayer_request.cit_prayer_request import (
 	create_new_prayer_request_notifications,
 )
-from churchit.church_summary.ai import create_note_type
-from churchit.church_summary.home import add_return_to_framework_dock, land_desk_users_on_summary
-from churchit.church_website.pages import sync_page_switches
+from churchit.cit_summary.ai import create_note_type
+from churchit.cit_summary.home import add_return_to_framework_dock, land_desk_users_on_summary
+from churchit.cit_website.blocks import set_home_blocks
+from churchit.cit_website.pages import sync_page_switches
+from churchit.cit_website.palette import COLOR_ROLES, PALETTES, THEME_COLOR_FIELDS
 
 # We define this here so we can import it from sample_data
 DEFAULT_CHURCH_NAME = "My Church"
@@ -63,6 +75,12 @@ CHURCH_LETTER_HEAD = "Church Letter Head"
 ERPNEXT_LETTER_HEADS = ("Company Letterhead", "Company Letterhead - Grey")
 # The desk roles that read people.
 ADDRESS_READERS = ("Church Manager", "Church Staff", "Church People Editor")
+# Links to the guest pages that no menu shows. The footer drops the link to a switched-off page.
+FOOTER_ITEMS = (
+	{"label": "I'm New", "url": "/connection-card/new"},
+	{"label": "Prayer Request", "url": "/prayer-request-anonymous/new"},
+	{"label": "Member Portal", "url": "/portal"},
+)
 
 
 def execute():
@@ -75,6 +93,10 @@ def execute():
 	create_due_notification()
 	create_new_prayer_request_notifications()
 	create_new_alms_request_notification()
+	create_alms_request_approved_notification()
+	create_new_care_request_notification()
+	create_position_aged_out_notification()
+	create_reminders()
 
 	# Simple lookup types (no inter-dependencies)
 	_create_contact_types()
@@ -83,8 +105,8 @@ def execute():
 	_create_marital_statuses()
 	create_inactive_reasons()
 	store_defaults()
-	_create_function_types()
-	_create_function_attendance_types()
+	_create_event_types()
+	_create_event_attendance_types()
 	_create_position_types()
 	_create_payment_types()
 	_create_person_relation_types()
@@ -97,10 +119,6 @@ def execute():
 	_create_group_statuses()
 	_create_default_ministry()
 	add_volunteer_tag_format()
-
-	# Bible translations, and the one the main church reads by default
-	_create_bible_translations()
-	set_default_bible_translation()
 
 	# Module access control
 	_create_module_profile()
@@ -121,6 +139,8 @@ def execute():
 	_setup_portal_settings()
 	# One switch per shipped page; migrate keeps them in step after this.
 	sync_page_switches()
+	# Most churches already have a website, so a new site starts with this one off (Church Features).
+	frappe.db.set_single_value("Cit Features", "disable_public_website", 1)
 	# The directory starts off, so its menu item does too.
 	sync_directory_menu_item()
 	setup_bulletin_settings()
@@ -210,8 +230,8 @@ ADDRESS_TEMPLATE = """{{ address_line1 }}<br>
 # neither), so JSON shipped beside their module never reaches a site. Frappe 17 syncs Letter Head
 # too, so its JSON carries Frappe 17's mandatory letter_head_for and standard.
 UNSYNCED_RECORD_FOLDERS = {
-	"Letter Head": "church_customizations/letter_head",
-	"Email Template": "church_communications/email_template",
+	"Letter Head": "cit_customizations/letter_head",
+	"Email Template": "cit_communications/email_template",
 }
 
 
@@ -268,20 +288,19 @@ def let_church_roles_read_addresses():
 def _create_default_church():
 	"""Create a default Church so the app has a church record at install time.
 
-	The user is expected to rename this church via the onboarding wizard.
-	If a church already exists (e.g. on a dev site being re-run), do nothing.
+	The church renames it and writes its own About and Legal Name: install leaves both empty, so the
+	website never shows text that the church did not write. If a church already exists (e.g. on a dev
+	site being re-run), do nothing.
 	"""
-	if frappe.db.exists("Church", {"parent_church": ("is", "not set")}):
+	if frappe.db.exists("Cit Church", {"parent_church": ("is", "not set")}):
 		return
 
 	frappe.get_doc(
 		{
-			"doctype": "Church",
+			"doctype": "Cit Church",
 			"church_name": DEFAULT_CHURCH_NAME,
 			"abbreviation": "MC",
-			"legal_name": "My Church",
 			"publish": 1,
-			"about": "<p>Welcome to My Church. We are a community of believers committed to worship, fellowship, and service. We are a congregation rooted in Scripture and passionate about sharing the grace of God with all people.</p><p>Founded in 1990, we have grown from a small gathering into a vibrant church family. Whether you are a lifelong believer or simply curious about faith, you are welcome here.</p>",
 		}
 	).insert(ignore_permissions=True)
 
@@ -293,21 +312,21 @@ def _create_default_church():
 
 def _create_member_statuses():
 	for status in MEMBER_STATUSES:
-		_insert_if_missing("Member Status", {"status": status}, status=status)
+		_insert_if_missing("Cit Member Status", {"status": status}, status=status)
 
 
 def _create_membership_types():
 	for membership_type in MEMBERSHIP_TYPES:
-		_insert_if_missing("Membership Type", {"type": membership_type}, type=membership_type)
+		_insert_if_missing("Cit Membership Type", {"type": membership_type}, type=membership_type)
 
 
 def _create_marital_statuses():
 	for status, description in DEFAULT_MARITAL_STATUSES.items():
-		_insert_if_missing("Marital Status", {"status": status}, status=status, description=description)
+		_insert_if_missing("Cit Marital Status", {"status": status}, status=status, description=description)
 
 
-def _create_function_types():
-	for function_type in (
+def _create_event_types():
+	for event_type in (
 		"Sunday Morning Service",
 		"Sunday Evening Service",
 		"Prayer Meeting",
@@ -316,21 +335,21 @@ def _create_function_types():
 		"Baptism",
 		"Group Meeting",
 	):
-		_insert_if_missing("Function Type", {"type": function_type}, type=function_type)
+		_insert_if_missing("Cit Event Type", {"type": event_type}, type=event_type)
 
 
-def _create_function_attendance_types():
+def _create_event_attendance_types():
 	types = {
-		"Unknown": "Attendance was not tracked for this function.",
-		"Absent": "The person was not present at this function.",
-		"Assumed": "The person was assumed to be present at this function (e.g. their family was present).",
-		"Confirmed": "The person's attendance was confirmed at this function.",
-		"Signed-Up": "The person (or someone on their behalf) signed up for this function.",
-		"Checked-In": "The person was checked in at this function.",
+		"Unknown": "Attendance was not tracked for this event.",
+		"Absent": "The person was not present at this event.",
+		"Assumed": "The person was assumed to be present at this event (e.g. their family was present).",
+		"Confirmed": "The person's attendance was confirmed at this event.",
+		"Signed-Up": "The person (or someone on their behalf) signed up for this event.",
+		"Checked-In": "The person was checked in at this event.",
 	}
 	for name, description in types.items():
 		_insert_if_missing(
-			"Function Attendance Type",
+			"Cit Event Attendance Type",
 			{"type": name},
 			type=name,
 			description=description,
@@ -339,12 +358,12 @@ def _create_function_attendance_types():
 
 def _create_position_types():
 	for position in ("Pastor", "Elder", "Deacon", "Secretary", "Treasurer"):
-		_insert_if_missing("Position Type", {"position": position}, position=position)
+		_insert_if_missing("Cit Position Type", {"position": position}, position=position)
 
 
 def _create_payment_types():
 	for payment_type in ("Cash", "Check", "Online"):
-		_insert_if_missing("Payment Type", {"type": payment_type}, type=payment_type)
+		_insert_if_missing("Cit Payment Type", {"type": payment_type}, type=payment_type)
 	create_non_cash_payment_type()
 
 
@@ -382,7 +401,7 @@ def _create_person_relation_types():
 		"Fiancé",
 		"Fiancée",
 	):
-		_insert_if_missing("Person Relation Type", {"type": relation}, type=relation)
+		_insert_if_missing("Cit Person Relation Type", {"type": relation}, type=relation)
 
 
 def _create_prayer_request_statuses():
@@ -393,7 +412,7 @@ def _create_prayer_request_statuses():
 	}
 	for name, description in statuses.items():
 		_insert_if_missing(
-			"Prayer Request Status",
+			"Cit Prayer Request Status",
 			{"status": name},
 			status=name,
 			description=description,
@@ -409,7 +428,7 @@ def _create_prayer_request_types():
 	}
 	for name, description in types.items():
 		_insert_if_missing(
-			"Prayer Request Type",
+			"Cit Prayer Request Type",
 			{"type": name},
 			type=name,
 			description=description,
@@ -418,7 +437,9 @@ def _create_prayer_request_types():
 
 def _create_missionary_statuses():
 	for status, description in DEFAULT_MISSIONARY_STATUSES.items():
-		_insert_if_missing("Missionary Status", {"status": status}, status=status, description=description)
+		_insert_if_missing(
+			"Cit Missionary Status", {"status": status}, status=status, description=description
+		)
 
 
 def _create_missionary_support_frequencies():
@@ -432,7 +453,7 @@ def _create_missionary_support_frequencies():
 	}
 	for name, description in frequencies.items():
 		_insert_if_missing(
-			"Missionary Support Frequency",
+			"Cit Missionary Support Frequency",
 			{"frequency": name},
 			frequency=name,
 			description=description,
@@ -441,7 +462,7 @@ def _create_missionary_support_frequencies():
 
 def _create_group_roles():
 	for role in ("Leader", "Member"):
-		_insert_if_missing("Group Role", {"role": role}, role=role, is_leader=int(role == "Leader"))
+		_insert_if_missing("Cit Group Role", {"role": role}, role=role, is_leader=int(role == "Leader"))
 
 
 GROUP_TYPES = {
@@ -472,110 +493,22 @@ GROUP_TYPES = {
 
 def create_group_types():
 	for group_type, defaults in GROUP_TYPES.items():
-		_insert_if_missing("Group Type", {"type": group_type}, type=group_type, **defaults)
+		_insert_if_missing("Cit Group Type", {"type": group_type}, type=group_type, **defaults)
 
 
 def _create_group_statuses():
 	for status in ("Active", "Inactive"):
-		_insert_if_missing("Group Status", {"status": status}, status=status)
+		_insert_if_missing("Cit Group Status", {"status": status}, status=status)
 
 
 def _create_default_ministry():
 	_insert_if_missing(
-		"Ministry",
+		"Cit Ministry",
 		{"ministry_name": "General"},
 		ministry_name="General",
 		status="Active",
-		mission_statement="The default ministry for general church functions.",
+		mission_statement="The default ministry for general church events.",
 	)
-
-
-# ---------------------------------------------------------------------------
-# Bible translations
-# ---------------------------------------------------------------------------
-
-# Translations the Free Use Bible API publishes free to use: abbreviation -> its id there.
-FREE_USE_TRANSLATIONS = {
-	"ASV": "eng_asv",
-	"BBE": "eng_bbe",
-	"BSB": "BSB",
-	"DRB": "eng_dra",
-	"KJV": "eng_kjv",
-	"WEB": "ENGWEBP",
-}
-DEFAULT_BIBLE_TRANSLATION = "BSB"
-
-
-def should_skip_download(abbreviation, source_id):
-	"""True for every free translation but the site's default, which waits to download its text
-	until a church first opens it (see churchit.scripture.is_readable)."""
-	return bool(source_id) and abbreviation != DEFAULT_BIBLE_TRANSLATION
-
-
-def _create_bible_translations():
-	"""Seed common English translations.
-
-	The default one (the BSB) downloads its text now. The other free ones download the first
-	time a church opens them (see churchit.scripture.is_readable), so installing the app does
-	not fetch every translation's text up front. The rest wait for a church to import a copy
-	it is licensed to use.
-	"""
-	translations = [
-		("King James Version", "KJV"),
-		("New International Version", "NIV"),
-		("English Standard Version", "ESV"),
-		("New Living Translation", "NLT"),
-		("Christian Standard Bible", "CSB"),
-		("New King James Version", "NKJV"),
-		("New American Standard Bible", "NASB"),
-		("New American Bible Revised Edition", "NABRE"),
-		("The Message", "MSG"),
-		("Amplified Bible", "AMP"),
-		("New Revised Standard Version", "NRSV"),
-		("American Standard Version", "ASV"),
-		("Douay-Rheims Bible", "DRB"),
-		("Revised Standard Version", "RSV"),
-		("Jerusalem Bible", "JB"),
-		("New Jerusalem Bible", "NJB"),
-		("Common English Bible", "CEB"),
-		("Good News Translation", "GNT"),
-		("Contemporary English Version", "CEV"),
-		("New English Translation", "NET"),
-		("New International Reader's Version", "NIrV"),
-		("Complete Jewish Bible", "CJB"),
-		("The Passion Translation", "TPT"),
-		("The Living Bible", "LIVING"),
-		("Modern English Version", "MEV"),
-		("New Century Version", "NCV"),
-		("The Voice", "VOICE"),
-		("World English Bible", "WEB"),
-		("Berean Standard Bible", "BSB"),
-		("Bible in Basic English", "BBE"),
-	]
-	for title, abbreviation in translations:
-		if frappe.db.exists("Bible Translation", abbreviation):
-			continue
-		doc = frappe.get_doc(
-			{
-				"doctype": "Bible Translation",
-				"abbreviation": abbreviation,
-				"translation": title,
-				"language": "English",
-				"source": "Free Use Bible API" if abbreviation in FREE_USE_TRANSLATIONS else "User Import",
-				"source_id": FREE_USE_TRANSLATIONS.get(abbreviation),
-			}
-		)
-		doc.flags.skip_download = should_skip_download(abbreviation, FREE_USE_TRANSLATIONS.get(abbreviation))
-		doc.insert(ignore_permissions=True)
-
-
-def set_default_bible_translation():
-	"""Give the main church a default translation, unless it has one."""
-	church = frappe.db.get_value("Church", {"parent_church": ("is", "not set")}, "name")
-	if not church or not frappe.db.exists("Bible Translation", DEFAULT_BIBLE_TRANSLATION):
-		return
-	if not frappe.db.get_value("Church", church, "default_bible_translation"):
-		frappe.db.set_value("Church", church, "default_bible_translation", DEFAULT_BIBLE_TRANSLATION)
 
 
 # ---------------------------------------------------------------------------
@@ -669,7 +602,9 @@ def _create_web_pages():
 	"""Create the default church website pages.
 
 	HTML content is stored in separate template files under templates/ so it
-	can be edited without touching this Python script.
+	can be edited without touching this Python script. The home page is built
+	from the church's Web Template blocks instead (cit_website/blocks.py); it
+	keeps the last HTML home page, which the Content Type HTML shows again.
 	"""
 	pages = [
 		{
@@ -706,7 +641,7 @@ def _create_web_pages():
 	for page in pages:
 		if frappe.db.exists("Web Page", page["name"]):
 			continue
-		frappe.get_doc(
+		doc = frappe.get_doc(
 			{
 				"doctype": "Web Page",
 				"name": page["name"],
@@ -715,14 +650,17 @@ def _create_web_pages():
 				"published": 1,
 				"dynamic_template": 1,
 				"content_type": "HTML",
-				"module": "Church Website",
+				"module": "Cit Website",
 				"full_width": 0,
 				"show_title": 1,
 				"text_align": "Center",
 				"css": ".page-header { text-align: center; }",
 				"main_section_html": read_template(page["template_file"]),
 			}
-		).insert(ignore_permissions=True)
+		)
+		if page["name"] == "home":
+			set_home_blocks(doc)
+		doc.insert(ignore_permissions=True)
 
 
 # ---------------------------------------------------------------------------
@@ -770,21 +708,45 @@ def _setup_contact_us_settings():
 
 
 def create_website_theme():
-	"""Create the Churchit Website Theme.
+	"""Create a Website Theme for each palette in cit_website/palette.py, Churchit first.
 
-	The look itself is churchit/public/scss/website.scss, which frappe compiles
-	into every Website Theme that does not ignore this app. A user-owned record,
-	not a standard one: frappe refuses to save a standard theme outside developer
-	mode, so it could not compile during install-app, and a church may want to
-	customise it anyway.
+	A theme's Background, Text and Primary Color are the palette's paper, ink and accent, each a Color
+	record named after the theme. User-owned records, not standard ones: frappe refuses to save a
+	standard theme outside developer mode, so it could not compile during install-app, and a church may
+	want to change one. A theme a church already has keeps its colors, except that the Churchit theme
+	of an older site, made with no colors at all, gets its palette.
 	"""
-	_insert_if_missing("Website Theme", WEBSITE_THEME, theme=WEBSITE_THEME, module="Church Website")
+	for theme, colors in PALETTES.items():
+		exists = frappe.db.exists("Website Theme", theme)
+		if exists and (
+			theme != WEBSITE_THEME
+			or any(frappe.db.get_value("Website Theme", theme, list(THEME_COLOR_FIELDS)))
+		):
+			continue
+		names = [
+			make_color(f"{theme} {role}", value) for role, value in zip(COLOR_ROLES, colors, strict=True)
+		]
+		links = dict(zip(THEME_COLOR_FIELDS, names, strict=True))
+		if exists:
+			doc = frappe.get_doc("Website Theme", theme)
+			doc.update(links)
+			doc.save(ignore_permissions=True)
+		else:
+			frappe.get_doc(
+				{"doctype": "Website Theme", "theme": theme, "module": "Cit Website", **links}
+			).insert(ignore_permissions=True)
+
+
+def make_color(name, value):
+	"""*name*, a Color made with *value* when it is missing."""
+	_insert_if_missing("Color", name, name=name, color=value)
+	return name
 
 
 def _setup_website_settings():
 	"""Configure default website settings for a church site.
 
-	Sets the app name, login visibility, home page, theme, and navigation bar.
+	Sets the app name, login visibility, home page, theme, navigation bar and footer links.
 	Only the fields listed here are written; any other Website Settings fields
 	that the user has configured are left untouched.
 	"""
@@ -792,6 +754,7 @@ def _setup_website_settings():
 	doc.app_name = "Church"
 	doc.disable_signup = 1
 	doc.hide_footer_signup = 1
+	doc.show_footer_on_login = 1
 	doc.hide_login = 0
 	doc.navbar_search = 0
 	doc.home_page = "home"
@@ -812,6 +775,8 @@ def _setup_website_settings():
 		doc.append("top_bar_items", item)
 	doc.footer_powered = " "
 	doc.footer_items = []
+	for item in FOOTER_ITEMS:
+		doc.append("footer_items", item)
 	doc.save(ignore_permissions=True)
 
 
@@ -862,26 +827,26 @@ def _setup_portal_settings():
 	prunes the row on the next migrate.
 	"""
 	items = [
-		("Function Sign-Ups", "function-sign-up", "Function Sign-Up", "Church User"),
-		("Attendance", "attendance", "Function Attendance", "Church User"),
-		("Ministry Team", "ministry-team", "Ministry Team Assignment", "Church User"),
-		("Bible", "bible", "Bible Translation", "Church User"),
-		("Bible Memory", "memorize", "Bible Memory Item", "Church User"),
-		("Prayer Requests", "prayer-request", "Prayer Request", "Church User"),
-		("Community Prayer Requests", "community-prayer-requests", "Prayer Request", "Church User"),
-		("Alms Requests", "alms-request", "Alms Request", "Church User"),
-		("Care Requests", "care-request", "Care Request", "Church User"),
-		("Groups", "groups", "Group", "Church User"),
-		("Lead a Group", "group-leader", "Group", "Church User"),
-		("Group Files", "group-files", "Group File", "Church User"),
-		("Giving Statements", "statements", "Giving Statement", "Church User"),
-		("Pledges", "pledge", "Pledge", "Church User"),
-		("Book a Room", "room-request", "Room Booking", "Church User"),
-		("Bulletins", "bulletins", "Bulletin", "Church User"),
-		("Personal Details", "personal-details", "Person", "Church User"),
-		("Communication Preferences", "preferences", "Communication Consent", "Church User"),
-		("My Household", "household", "Family", "Church User"),
-		("Member Directory", "directory", "Person", "Church User"),
+		("Event Sign-Ups", "event-sign-up", "Cit Event Sign-Up", "Church User"),
+		("Attendance", "attendance", "Cit Event Attendance", "Church User"),
+		("Ministry Team", "ministry-team", "Cit Ministry Team Assignment", "Church User"),
+		("Bible", "bible", "Cit Bible Translation", "Church User"),
+		("Bible Memory", "memorize", "Cit Bible Memory Item", "Church User"),
+		("Prayer Requests", "prayer-request", "Cit Prayer Request", "Church User"),
+		("Community Prayer Requests", "community-prayer-requests", "Cit Prayer Request", "Church User"),
+		("Alms Requests", "alms-request", "Cit Alms Request", "Church User"),
+		("Care Requests", "care-request", "Cit Care Request", "Church User"),
+		("Groups", "groups", "Cit Group", "Church User"),
+		("Lead a Group", "group-leader", "Cit Group", "Church User"),
+		("Group Files", "group-files", "Cit Group File", "Church User"),
+		("Giving Statements", "statements", "Cit Giving Statement", "Church User"),
+		("Pledges", "pledge", "Cit Pledge", "Church User"),
+		("Book a Room", "room-request", "Cit Room Booking", "Church User"),
+		("Bulletins", "bulletins", "Cit Bulletin", "Church User"),
+		("Personal Details", "personal-details", "Cit Person", "Church User"),
+		("Communication Preferences", "preferences", "Cit Communication Consent", "Church User"),
+		("My Household", "household", "Cit Family", "Church User"),
+		("Member Directory", "directory", "Cit Person", "Church User"),
 	]
 	doc = frappe.get_doc("Portal Settings")
 	# Left blank deliberately. Frappe consults this before Website Settings when a
@@ -899,11 +864,11 @@ def _setup_portal_settings():
 
 def setup_bulletin_settings():
 	"""Print the pastor, elders and deacons in bulletins until the church picks its own roles."""
-	settings = frappe.get_doc("Bulletin Settings")
+	settings = frappe.get_doc("Cit Bulletin Settings")
 	if settings.roles:
 		return
 	for position in ("Pastor", "Elder", "Deacon"):
-		if frappe.db.exists("Position Type", position):
+		if frappe.db.exists("Cit Position Type", position):
 			settings.append("roles", {"position_type": position})
 	settings.save(ignore_permissions=True)
 
@@ -932,10 +897,14 @@ def _hide_default_workspaces():
 def _clean_gender_options():
 	"""Remove non-biblical genders from Frappe's default gender list.
 
-	Keeps only Male, Female, and Unknown.
+	Keeps only Male, Female, and Unverified. Unverified is the starting point
+	for a person whose gender has not yet been confirmed: Marital Status and
+	Spouse stay hidden on the form until a church sets Male or Female.
 	"""
+	if not frappe.db.exists("Gender", "Unverified"):
+		frappe.get_doc({"doctype": "Gender", "gender": "Unverified"}).insert(ignore_permissions=True)
 	for gender in frappe.db.get_all("Gender"):
-		if gender.name not in ("Male", "Female", "Unknown"):
+		if gender.name not in ("Male", "Female", "Unverified"):
 			frappe.delete_doc("Gender", gender.name, force=True)
 
 
@@ -945,7 +914,7 @@ def _create_default_visit_types():
 	These were previously hardcoded as a Select on Visitation Log; promoted
 	to a Link doctype so churches can add their own types.
 	"""
-	if not frappe.db.exists("DocType", "Visit Type"):
+	if not frappe.db.exists("DocType", "Cit Visit Type"):
 		return
 	for visit_type in (
 		"First Time Guest",
@@ -957,7 +926,7 @@ def _create_default_visit_types():
 		"Evangelistic",
 		"Other",
 	):
-		_insert_if_missing("Visit Type", {"type": visit_type}, type=visit_type)
+		_insert_if_missing("Cit Visit Type", {"type": visit_type}, type=visit_type)
 
 
 def _create_default_case_types():
@@ -966,10 +935,10 @@ def _create_default_case_types():
 	Previously hardcoded as a Select on Counseling Case; promoted to a Link
 	doctype so churches can add their own.
 	"""
-	if not frappe.db.exists("DocType", "Case Type"):
+	if not frappe.db.exists("DocType", "Cit Case Type"):
 		return
 	for case_type in ("Marriage", "Premarital", "Grief", "Financial", "Spiritual", "Family", "Other"):
-		_insert_if_missing("Case Type", {"type": case_type}, type=case_type)
+		_insert_if_missing("Cit Case Type", {"type": case_type}, type=case_type)
 
 
 def _create_default_care_request_types():
@@ -978,7 +947,7 @@ def _create_default_care_request_types():
 	Previously hardcoded as a Select on Care Request; promoted to a Link
 	doctype so churches can add their own.
 	"""
-	if not frappe.db.exists("DocType", "Care Request Type"):
+	if not frappe.db.exists("DocType", "Cit Care Request Type"):
 		return
 	for care_type in (
 		"General Need",
@@ -990,7 +959,7 @@ def _create_default_care_request_types():
 		"Counseling",
 		"Other",
 	):
-		_insert_if_missing("Care Request Type", {"type": care_type}, type=care_type)
+		_insert_if_missing("Cit Care Request Type", {"type": care_type}, type=care_type)
 
 
 def _create_contact_types():
@@ -1003,7 +972,7 @@ def _create_contact_types():
 
 def _create_default_life_event_types():
 	"""Seed the standard Life Event Type lookup values."""
-	if not frappe.db.exists("DocType", "Life Event Type"):
+	if not frappe.db.exists("DocType", "Cit Life Event Type"):
 		return
 	for event_type in (
 		"Birth",
@@ -1011,13 +980,11 @@ def _create_default_life_event_types():
 		"Baptism",
 		"Membership",
 		"Wedding",
-		"Anniversary",
-		"Confirmation",
 		"Graduation",
 		"Dedication",
 		"Conversion",
 	):
-		_insert_if_missing("Life Event Type", {"type": event_type}, type=event_type)
+		_insert_if_missing("Cit Life Event Type", {"type": event_type}, type=event_type)
 
 
 def get_searched_doctypes() -> list[str]:

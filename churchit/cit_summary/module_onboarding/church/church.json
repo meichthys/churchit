@@ -1,0 +1,56 @@
+{
+ "allow_roles": [
+  {
+   "role": "Administrator"
+  },
+  {
+   "role": "Church Manager"
+  },
+  {
+   "role": "Church User"
+  }
+ ],
+ "creation": "2026-03-04 23:17:59.260025",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "documentation_url": "https://github.com/meichthys/churchit",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-12-03 02:01:55.636506",
+ "modified_by": "Administrator",
+ "module": "Cit Summary",
+ "name": "Church",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "step": "Sample Data"
+  },
+  {
+   "step": "Email Configuration"
+  },
+  {
+   "step": "Church Manager"
+  },
+  {
+   "step": "Church"
+  },
+  {
+   "step": "Person"
+  },
+  {
+   "step": "Family"
+  },
+  {
+   "step": "Church Event"
+  },
+  {
+   "step": "Prayer Request"
+  },
+  {
+   "step": "Church AI Settings"
+  }
+ ],
+ "subtitle": "People, Families, Events, Ministries, Collections, Funds, and more...",
+ "success_message": "Well Done! You're well on your way to setting up your Church.",
+ "title": "\u26ea Let's Set Up Your Church."
+}

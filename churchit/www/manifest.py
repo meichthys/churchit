@@ -5,7 +5,7 @@
 
 import json
 
-from churchit.church_website.pwa import get_manifest
+from churchit.cit_website.pwa import get_manifest
 
 base_template_path = "www/manifest.json"
 no_cache = 1

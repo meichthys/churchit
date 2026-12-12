@@ -8,7 +8,7 @@ The answer reaches the caller's browser through churchit.ai.runner and fills the
 nothing is saved or sent here. Each Bible reference in an answer must read with churchit.scripture:
 a listed one that does not read is dropped, and so is the sentence that names one. Verse text comes
 only from the church's own Free Use Bible API translation, never from the model. A message keeps
-only the placeholders that churchit.church_communications.sending allows.
+only the placeholders that churchit.cit_communications.sending allows.
 """
 
 import re
@@ -16,7 +16,7 @@ from typing import NamedTuple
 
 import frappe
 from bs4 import BeautifulSoup
-from frappe import _
+from frappe import N_, _
 from frappe.core.utils import html_to_plain_text
 from frappe.model.document import Document
 from frappe.permissions import SYSTEM_USER_ROLE
@@ -28,11 +28,11 @@ from pythonbible.regular_expressions import SCRIPTURE_REFERENCE_REGULAR_EXPRESSI
 from churchit import scripture
 from churchit.ai import opt_outs, runner
 from churchit.ai.switch import require_ai
-from churchit.church_communications.sending import PLACEHOLDERS, check_placeholders
-from churchit.church_people.doctype.follow_up_action.follow_up_action import CONTEXT
 from churchit.church_scope import church_filters, default_church, document_church
+from churchit.cit_communications.sending import PLACEHOLDERS, check_placeholders
+from churchit.cit_people.doctype.cit_follow_up_action.cit_follow_up_action import CONTEXT
 
-FEATURE = "Draft with AI"
+FEATURE = N_("Draft with AI")
 TEXT, MESSAGE, TEMPLATE, ALT_TEXT = "text", "message", "template", "alt_text"
 WRITE, SHORTEN, TONE, TRANSLATE = "write", "shorten", "tone", "translate"
 TEXT_ACTIONS = (WRITE, SHORTEN, TONE, TRANSLATE)
@@ -58,12 +58,12 @@ class Purpose(NamedTuple):
 
 
 PURPOSES = {
-	"Church Email": {
+	"Cit Email": {
 		"subject": Purpose("the subject line of an email from a church to its people", MESSAGE),
 		"message": Purpose("an email from a church to its people", MESSAGE),
 		"text_message": Purpose("a text message from a church, at most 160 characters", MESSAGE),
 	},
-	"Bulletin": {
+	"Cit Bulletin": {
 		"welcome": Purpose("the welcome message of a church's printed bulletin for a service"),
 		"announcements": Purpose("the announcements of a church's printed bulletin for the coming week"),
 	},
@@ -71,14 +71,14 @@ PURPOSES = {
 		"subject": Purpose("the subject line of a reusable church email", TEMPLATE),
 		"response": Purpose("a reusable church email", TEMPLATE),
 	},
-	"Sermon Series": {"description": Purpose("the public description of a sermon series")},
-	"Function": {"description": Purpose("the public description of a church event")},
-	"Group": {"description": Purpose("the description of a small group, for people looking for a group")},
-	"Follow-up Action": {
+	"Cit Sermon Series": {"description": Purpose("the public description of a sermon series")},
+	"Cit Event": {"description": Purpose("the public description of a church event")},
+	"Cit Group": {"description": Purpose("the description of a small group, for people looking for a group")},
+	"Cit Follow-up Action": {
 		"message": Purpose(
 			"a text message that a follow-up workflow sends to one person, at most 160 characters",
 			TEMPLATE,
-			form="Follow-up Workflow",
+			form="Cit Follow-up Workflow",
 		)
 	},
 	"Web Page": {
@@ -92,20 +92,20 @@ PURPOSES = {
 
 # The fields of the form's record that a prompt holds, besides the field's own text.
 FACT_FIELDS = {
-	"Bulletin": ("function_name", "function_date"),
-	"Function": ("function_name", "start_date", "start_time"),
-	"Group": ("group_name",),
-	"Sermon Series": ("series_name",),
-	"Follow-up Workflow": ("workflow_name",),
+	"Cit Bulletin": ("event_name", "event_date"),
+	"Cit Event": ("event_name", "start_date", "start_time"),
+	"Cit Group": ("group_name",),
+	"Cit Sermon Series": ("series_name",),
+	"Cit Follow-up Workflow": ("workflow_name",),
 	"Web Page": ("title", "main_section"),
 }
-# The fields read from linked records: the church's name, a function's place, the functions of the
+# The fields read from linked records: the church's name, an event's place, the events of the
 # bulletin's coming week, and the published sermons of a series.
 LINKED_FIELDS = {
-	"Church": ("church_name",),
+	"Cit Church": ("church_name",),
 	"Address": ("address_title", "city"),
-	"Function": ("function_name", "start_date", "start_time"),
-	"Sermon": ("title", "scripture"),
+	"Cit Event": ("event_name", "start_date", "start_time"),
+	"Cit Sermon": ("title", "scripture"),
 }
 
 INSTRUCTIONS = {
@@ -287,21 +287,21 @@ def get_facts(record: Document) -> str:
 		if value and fieldname not in masked:
 			is_rich = df.fieldtype == "Text Editor"
 			facts[_(df.label)] = html_to_plain_text(value) if is_rich else frappe.format(value, df.fieldtype)
-	if record.doctype == "Function" and record.get("address"):
+	if record.doctype == "Cit Event" and record.get("address"):
 		facts[_("Place")] = get_place(record.address)
-	if record.doctype == "Bulletin" and record.get("function_date"):
-		facts[_("Functions of the coming week")] = get_coming_functions(record)
-	if record.doctype == "Sermon Series" and not record.is_new():
+	if record.doctype == "Cit Bulletin" and record.get("event_date"):
+		facts[_("Events of the coming week")] = get_coming_events(record)
+	if record.doctype == "Cit Sermon Series" and not record.is_new():
 		facts[_("Published sermons")] = get_series_sermons(record.name)
 	return "\n".join(f"{label}: {value}" for label, value in facts.items() if value)[:FACTS_LENGTH]
 
 
 def get_sends(record: Document) -> tuple[str, ...]:
-	"""The doctypes of the church records that the facts hold: a saved Function that is not published,
+	"""The doctypes of the church records that the facts hold: a saved Event that is not published,
 	and its place. Every other fact is published, typed in the form, or a name the church sets up."""
-	if record.doctype != "Function" or record.is_new() or record.publish:
+	if record.doctype != "Cit Event" or record.is_new() or record.publish:
 		return ()
-	return ("Function", "Address") if record.get("address") else ("Function",)
+	return ("Cit Event", "Address") if record.get("address") else ("Cit Event",)
 
 
 def get_readable_list(doctype: str, **kwargs) -> list:
@@ -311,7 +311,7 @@ def get_readable_list(doctype: str, **kwargs) -> list:
 
 def get_church_name(record: Document) -> str | None:
 	church = document_church(record) or default_church()
-	names = church and get_readable_list("Church", filters={"name": church}, pluck="church_name")
+	names = church and get_readable_list("Cit Church", filters={"name": church}, pluck="church_name")
 	return names[0] if names else None
 
 
@@ -320,24 +320,24 @@ def get_place(address: str) -> str:
 	return ", ".join(filter(None, rows[0].values())) if rows else ""
 
 
-def get_coming_functions(bulletin: Document) -> str:
-	"""The published functions in the days after the bulletin's, as the bulletin's Upcoming Functions
+def get_coming_events(bulletin: Document) -> str:
+	"""The published events in the days after the bulletin's, as the bulletin's Upcoming Events
 	section counts them."""
-	start = add_days(bulletin.function_date, 1)
-	end = add_days(bulletin.function_date, bulletin.settings.upcoming_functions_days or 7)
+	start = add_days(bulletin.event_date, 1)
+	end = add_days(bulletin.event_date, bulletin.settings.upcoming_events_days or 7)
 	rows = get_readable_list(
-		"Function",
+		"Cit Event",
 		filters=church_filters(
 			document_church(bulletin) or default_church(), start_date=("between", [start, end]), publish=1
 		),
-		fields=list(LINKED_FIELDS["Function"]),
+		fields=list(LINKED_FIELDS["Cit Event"]),
 		order_by="start_date asc, start_time asc",
 		limit=30,
 	)
-	meta = frappe.get_meta("Function")
+	meta = frappe.get_meta("Cit Event")
 	return "; ".join(
 		" ".join(
-			cstr(frappe.format(row[field], meta.get_field(field))) for field in LINKED_FIELDS["Function"]
+			cstr(frappe.format(row[field], meta.get_field(field))) for field in LINKED_FIELDS["Cit Event"]
 		)
 		for row in rows
 	)
@@ -345,9 +345,9 @@ def get_coming_functions(bulletin: Document) -> str:
 
 def get_series_sermons(series: str) -> str:
 	rows = get_readable_list(
-		"Sermon",
+		"Cit Sermon",
 		filters={"series": series, "publish": 1},
-		fields=list(LINKED_FIELDS["Sermon"]),
+		fields=list(LINKED_FIELDS["Cit Sermon"]),
 		order_by="sermon_date asc",
 		limit=30,
 	)

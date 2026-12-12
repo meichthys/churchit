@@ -42,6 +42,34 @@
 		locals[cdt][cdn].shared_from_type = frm.doctype;
 	}
 
+	// A number starts with Texts ticked as its type says. texts_from_type tells the server the
+	// type was applied already, so it keeps a tick the user changes before the save.
+	async function get_receives_texts(phone_type) {
+		if (!phone_type) return 1;
+		const { message } = await frappe.db.get_value(
+			"Cit Phone Type",
+			phone_type,
+			"receives_texts",
+		);
+		return message.receives_texts;
+	}
+
+	async function add_phone(frm, cdt, cdn) {
+		const row = locals[cdt][cdn];
+		set_shared_from_type(frm, cdt, cdn);
+		row.receives_texts = await get_receives_texts(row.phone_type);
+		row.texts_from_type = row.phone_type;
+		frm.refresh_field(row.parentfield);
+	}
+
+	async function set_receives_texts(frm, cdt, cdn) {
+		const phone_type = locals[cdt][cdn].phone_type;
+		frappe.model.set_value(cdt, cdn, {
+			receives_texts: await get_receives_texts(phone_type),
+			texts_from_type: phone_type,
+		});
+	}
+
 	// Shared From offers only the other records that already hold the row's value.
 	const SHARED_TABLES = [
 		[
@@ -75,19 +103,24 @@
 			frm.fields_dict[fieldname].grid.update_docfield_property(
 				"shared_from",
 				"filter_description",
-				description
+				description,
 			);
 		}
 	}
 
-	for (const parent of ["Person", "Family", "Missionary", "Missionary Agency"]) {
+	for (const parent of [
+		"Cit Person",
+		"Cit Family",
+		"Cit Missionary",
+		"Cit Missionary Agency",
+	]) {
 		frappe.ui.form.on(parent, {
 			setup: set_shared_from_queries,
 			refresh: describe_shared_from_filter,
 		});
 	}
 
-	frappe.ui.form.on("Email Address", {
+	frappe.ui.form.on("Cit Email Address", {
 		emails_add: set_shared_from_type,
 		is_primary(frm, cdt, cdn) {
 			clear_flag_on_siblings(frm, cdt, cdn, "is_primary");
@@ -97,8 +130,9 @@
 		},
 	});
 
-	frappe.ui.form.on("Phone Number", {
-		phones_add: set_shared_from_type,
+	frappe.ui.form.on("Cit Phone Number", {
+		phones_add: add_phone,
+		phone_type: set_receives_texts,
 		is_primary(frm, cdt, cdn) {
 			clear_flag_on_siblings(frm, cdt, cdn, "is_primary");
 		},
@@ -107,7 +141,7 @@
 		},
 	});
 
-	frappe.ui.form.on("Postal Address", {
+	frappe.ui.form.on("Cit Postal Address", {
 		is_primary(frm, cdt, cdn) {
 			clear_flag_on_siblings(frm, cdt, cdn, "is_primary");
 		},

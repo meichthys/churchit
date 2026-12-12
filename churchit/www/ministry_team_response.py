@@ -2,8 +2,9 @@
 # and is licensed under MIT No Attribution (MIT-0).
 
 import frappe
+from frappe import _
 
-from churchit.church_ministries.member_ministry_team import (
+from churchit.cit_ministries.member_ministry_team import (
 	can_pass_on,
 	get_assignment_by_key,
 	get_pending_replacement,
@@ -17,7 +18,7 @@ def get_context(context):
 	assignment = get_assignment_by_key(frappe.form_dict.get("key"))
 
 	context.no_cache = 1
-	context.title = "Ministry Team Request"
+	context.title = _("Ministry Team Request")
 	context.key = assignment.response_key
 	context.request = assignment.get_email_context()
 	context.has_started = assignment.has_started

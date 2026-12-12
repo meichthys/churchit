@@ -1,0 +1,138 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:position",
+ "creation": "2025-08-26 22:57:29.102805",
+ "description": "The kinds of position that people can fill in the church.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-people",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "position",
+  "is_single_person_role",
+  "description",
+  "restrictions_section",
+  "membership_requirement",
+  "gender",
+  "marital_status",
+  "minimum_age",
+  "maximum_age"
+ ],
+ "fields": [
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "description": "Only one active person in each church can hold this position at a time.",
+   "fieldname": "is_single_person_role",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Single-Person Role"
+  },
+  {
+   "description": "The name of the position (role) that a `Person` can fulfill.",
+   "fieldname": "position",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Position",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "A person must meet every restriction set. Leave a field blank for no restriction.",
+   "fieldname": "restrictions_section",
+   "fieldtype": "Section Break",
+   "label": "Restrictions"
+  },
+  {
+   "fieldname": "membership_requirement",
+   "fieldtype": "Link",
+   "label": "Membership",
+   "options": "Cit Membership Type"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "\nFemale\nMale"
+  },
+  {
+   "fieldname": "marital_status",
+   "fieldtype": "Link",
+   "label": "Marital Status",
+   "options": "Cit Marital Status"
+  },
+  {
+   "fieldname": "minimum_age",
+   "fieldtype": "Int",
+   "label": "Minimum Age",
+   "non_negative": 1
+  },
+  {
+   "description": "The daily job ends a position for someone the day they grow past this age.",
+   "fieldname": "maximum_age",
+   "fieldtype": "Int",
+   "label": "Maximum Age",
+   "non_negative": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Cit Person",
+   "link_fieldname": "position",
+   "table_fieldname": "positions"
+  }
+ ],
+ "modified": "2026-11-30 09:28:36.995125",
+ "modified_by": "Administrator",
+ "module": "Cit People",
+ "name": "Cit Position Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Staff",
+   "select": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "position",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "position"
+}

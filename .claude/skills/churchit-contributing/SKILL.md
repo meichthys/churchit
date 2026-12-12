@@ -16,7 +16,7 @@ Churchit is a church management app on Frappe Framework v16. It installs into a 
 | [checklist.md](checklist.md) | The merge-ready checklist for each kind of change. The `churchit-reviewer` agent checks the same list. |
 | Module docstrings | How each area works. Read the docstring of a module before you change it. |
 
-AGENTS.md has about 2,400 lines, too many to read at once. Find a section with `grep -n '^##' AGENTS.md`, then read from its line to the next heading. When this skill and AGENTS.md disagree, follow AGENTS.md and tell the contributor, so that someone corrects the skill.
+AGENTS.md has about 3,000 lines, too many to read at once. Find a section with `grep -n '^##' AGENTS.md`, then read from its line to the next heading. When this skill and AGENTS.md disagree, follow AGENTS.md and tell the contributor, so that someone corrects the skill.
 
 ## Workflow
 
@@ -79,7 +79,7 @@ See "Commits" and "Pull requests" below. Do not push or open the pull request un
 ### Python
 
 - Ruff settings are in `pyproject.toml`: tabs, 110 columns, double quotes. Use ruff 0.8.1, the version that pre-commit pins (`uvx ruff@0.8.1`). Format only the files that you changed. A whole-repo format rewrites old files and hides your change in noise.
-- Put code where its area lives: the doctype controller for one record, a named module in its `churchit/church_<module>/` folder for an area (`household.py`, `derived.py`). Do not add `utils`, `helpers` or `common` modules.
+- Put code where its area lives: the doctype controller for one record, a named module in its `churchit/cit_<module>/` folder for an area (`household.py`, `derived.py`). Do not add `utils`, `helpers` or `common` modules.
 - Use the shared modules before you write a new helper: `churchit/church_scope.py` (church filters), `churchit/contacts.py` (email, phone and address tables), `churchit/utils.py` (`set_report_link_titles`), `churchit/query.py`, `churchit/dashboard.py` (people counts and chart helpers), `churchit/scripture.py` (Bible references) and `churchit/tests/helpers.py`.
 - A new Python or JavaScript file starts with the two-line "freely given" notice that its neighbors carry. The pre-commit hook puts it into the files that Frappe generates.
 - A module starts with a docstring that says what the module owns. A class docstring is one line that says what the record is.
@@ -96,7 +96,7 @@ See "Commits" and "Pull requests" below. Do not push or open the pull request un
 
 ### JavaScript
 
-- Pre-commit runs prettier and eslint. Add a global that churchit defines for the browser, such as `church`, to `.eslintrc`.
+- Pre-commit runs prettier and eslint. Add a global that churchit defines for the browser, such as `church`, to the `globals` list of `eslint.config.js`.
 - Wrap user-facing text in `__()`.
 - Call a read method with GET: `frappe.xcall(method, args, "GET")`.
 - Read church state from `frappe.boot.churchit`, not from a server call.
@@ -104,6 +104,7 @@ See "Commits" and "Pull requests" below. Do not push or open the pull request un
 
 ### Doctype and other shipped JSON
 
+- Name a new doctype "Cit " and its English label, such as `Cit Person`. Add the label to `churchit/translations/en.csv` and to each `churchit/locale/*.po` ([Adding a doctype](../../../AGENTS.md#adding-a-doctype)).
 - Change a doctype in the desk with developer mode on, so that Frappe writes the JSON. Do not reformat a JSON file by hand.
 - When you edit a Workspace, Report, Dashboard or other shipped JSON by hand, set `modified` to the current time. Migrate skips the file without it. Never set a future time.
 
@@ -123,7 +124,7 @@ From the bench root. Do the first two once:
 bench set-config -g developer_mode 1                    # the desk saves doctype changes as JSON
 bench --site <test-site> set-config allow_tests true
 bench --site <site> migrate                             # after a doctype, fixture, workspace or patch change
-bench --site <test-site> run-tests --module churchit.church_people.doctype.person.test_person   # while you work
+bench --site <test-site> run-tests --module churchit.cit_people.doctype.cit_person.test_cit_person   # while you work
 bench --site <test-site> run-tests --app churchit       # the full suite, once before the pull request
 ```
 
@@ -142,7 +143,7 @@ pre-commit run --files <changed files>
 
 ## Commits
 
-- Subject: `type(scope): Sentence case`, under about 72 characters. Types: `feat`, `fix`, `refactor`, `perf`, `test`, `docs`, `chore`. The scope is the module name without `church_` (`people`, `finances`, `ministries`, `missions`, `prayers`, `foundations`, `study`, `communications`, `operations`, `website`, `setup`, `summary`, `help`), or `ai`, `desk` or `manuals`.
+- Subject: `type(scope): Sentence case`, under about 72 characters. Types: `feat`, `fix`, `refactor`, `perf`, `test`, `docs`, `chore`. The scope is the module name without `cit_` (`people`, `finances`, `ministries`, `missions`, `prayers`, `foundations`, `study`, `communications`, `operations`, `website`, `setup`, `summary`, `help`), or `ai`, `desk` or `manuals`.
 - Body: the problem first, then the final state, in plain sentences. No file list and no step-by-step story.
 - Each commit passes ruff and the tests on its own.
 

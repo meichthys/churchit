@@ -11,18 +11,18 @@ from frappe.tests.utils import FrappeTestCase
 from frappe.utils import set_request
 from frappe.website.serve import get_response
 
-from churchit.church_finances.doctype.fund.fund import get_give_link
-from churchit.church_finances.doctype.giving_settings.test_giving_settings import (
+from churchit.cit_finances.doctype.cit_fund.cit_fund import get_give_link
+from churchit.cit_finances.doctype.cit_giving_settings.test_cit_giving_settings import (
 	make_gateway,
 	without_payments,
 )
-from churchit.church_finances.doctype.online_donation.test_online_donation import (
+from churchit.cit_finances.doctype.cit_online_donation.test_cit_online_donation import (
 	ensure_online_payment_type,
 	log_charge,
 )
-from churchit.church_foundations.church_access import set_user_church
-from churchit.church_website.published_fields import published_field_map
-from churchit.church_website.test_published_fields import routes
+from churchit.cit_foundations.church_access import set_user_church
+from churchit.cit_website.published_fields import published_field_map
+from churchit.cit_website.test_published_fields import routes
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
@@ -40,11 +40,15 @@ class TestGivePage(FrappeTestCase):
 		self.gateway = make_gateway("_Test Gateway")
 		self.other_gateway = make_gateway("_Test Other Gateway")
 		self.fund = frappe.get_doc(
-			{"doctype": "Fund", "fund": "_Test Giving Fund", "allow_giving": 1}
+			{
+				"doctype": "Cit Fund",
+				"fund": f"_Test Giving Fund {frappe.generate_hash(length=6)}",
+				"allow_giving": 1,
+			}
 		).insert(ignore_permissions=True)
-		self.closed_fund = frappe.get_doc({"doctype": "Fund", "fund": "_Test Closed Fund"}).insert(
-			ignore_permissions=True
-		)
+		self.closed_fund = frappe.get_doc(
+			{"doctype": "Cit Fund", "fund": f"_Test Closed Fund {frappe.generate_hash(length=6)}"}
+		).insert(ignore_permissions=True)
 		self._configure(enabled=1, allow_anonymous=1, gateways=[self.gateway, self.other_gateway])
 		frappe.local.form_dict = frappe._dict()
 
@@ -52,7 +56,7 @@ class TestGivePage(FrappeTestCase):
 		frappe.set_user("Administrator")
 
 	def _configure(self, gateways=(), **values):
-		settings = frappe.get_doc("Giving Settings")
+		settings = frappe.get_doc("Cit Giving Settings")
 		settings.update(values)
 		settings.gateways = []
 		for gateway in gateways:
@@ -73,6 +77,20 @@ class TestGivePage(FrappeTestCase):
 		self.assertNotIn(self.closed_fund.name, [f.name for f in context.funds])
 		self.assertEqual([g["name"] for g in context.gateways], [self.gateway, self.other_gateway])
 		self.assertEqual(context.default_gateway, self.gateway)
+
+	def test_the_page_uses_the_site_currency_when_giving_settings_has_none(self):
+		self._configure(gateways=[self.gateway], currency="")
+		get_default = frappe.db.get_default
+
+		with patch.object(
+			frappe.db,
+			"get_default",
+			lambda key, *args: "EUR" if key == "currency" else get_default(key, *args),
+		):
+			self.assertEqual(self._context().currency, "EUR")
+
+		self._configure(gateways=[self.gateway], currency="GBP")
+		self.assertEqual(self._context().currency, "GBP")
 
 	def test_context_prefills_donor_details_from_the_linked_person(self):
 		user = ensure_user("_test_giver@example.com", "_Test Giver")
@@ -166,7 +184,7 @@ class TestGivePage(FrappeTestCase):
 		controller.validate_transaction_currency.assert_called_once_with("USD")
 
 		kwargs = controller.get_payment_url.call_args.kwargs
-		gift = frappe.get_doc("Online Donation", kwargs["reference_docname"])
+		gift = frappe.get_doc("Cit Online Donation", kwargs["reference_docname"])
 		self.assertEqual(gift.status, "Pending")
 		self.assertEqual(gift.amount, 25.5)
 		self.assertEqual(gift.payment_gateway, self.other_gateway)
@@ -185,14 +203,14 @@ class TestGivePage(FrappeTestCase):
 		frappe.local.form_dict = frappe._dict(
 			amount=10, fund=self.fund.name, donor_name="Anon", email="anon@example.com"
 		)
-		gifts = frappe.db.count("Online Donation")
+		gifts = frappe.db.count("Cit Online Donation")
 
 		controller = MagicMock(spec=["get_payment_url"])
 		with patch("payments.utils.get_payment_gateway_controller", return_value=controller):
 			with self.assertRaises(frappe.PermissionError):
 				execute_cmd("churchit.www.give.start_donation")
 
-		self.assertEqual(frappe.db.count("Online Donation"), gifts)
+		self.assertEqual(frappe.db.count("Cit Online Donation"), gifts)
 
 	def give_with_fee_cover(self, offer_fee_cover):
 		"""Give 100 through a gateway charging 2.9% + 0.30, asking to cover the fee and naming a fee of 50."""
@@ -217,7 +235,7 @@ class TestGivePage(FrappeTestCase):
 		frappe.set_user("Administrator")
 
 		kwargs = controller.get_payment_url.call_args.kwargs
-		return kwargs["amount"], frappe.get_doc("Online Donation", kwargs["reference_docname"])
+		return kwargs["amount"], frappe.get_doc("Cit Online Donation", kwargs["reference_docname"])
 
 	def test_a_covered_fee_is_worked_out_on_the_server_and_given(self):
 		self._configure(gateways=[{"payment_gateway": self.gateway, "offer_fee_cover": 1}])
@@ -231,7 +249,7 @@ class TestGivePage(FrappeTestCase):
 		log_charge(gift)
 		gift.on_payment_authorized("Completed")
 		collection = frappe.get_doc(
-			"Collection", frappe.db.get_value("Online Donation", gift.name, "collection")
+			"Cit Collection", frappe.db.get_value("Cit Online Donation", gift.name, "collection")
 		)
 		self.assertEqual(collection.donations[0].amount, 103.30)
 
@@ -252,7 +270,7 @@ class TestGivePage(FrappeTestCase):
 			start_donation(10, self.fund.name)
 
 		gift = frappe.get_doc(
-			"Online Donation", controller.get_payment_url.call_args.kwargs["reference_docname"]
+			"Cit Online Donation", controller.get_payment_url.call_args.kwargs["reference_docname"]
 		)
 		self.assertEqual(gift.person, person)
 		self.assertEqual(gift.payment_gateway, self.gateway)
@@ -266,21 +284,21 @@ class TestGivingAtABranch(RollbackEachTest):
 		super().setUpClass()
 		cls.root, cls.branch_a, cls.branch_b = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
-		frappe.db.set_value("Church", cls.branch_b, "publish", 1)
+		frappe.db.set_value("Cit Church", cls.branch_b, "publish", 1)
 		cls.shared_gateway = make_gateway("_Test Shared Gateway")
 		cls.branch_gateway = make_gateway("_Test Branch B Gateway")
-		settings = frappe.get_doc("Giving Settings")
+		settings = frappe.get_doc("Cit Giving Settings")
 		settings.update({"enabled": 1, "allow_anonymous": 1, "gateways": []})
 		settings.append("gateways", {"payment_gateway": cls.shared_gateway})
 		settings.append("gateways", {"payment_gateway": cls.branch_gateway, "church": cls.branch_b})
 		settings.save(ignore_permissions=True)
 		cls.branch_fund = ensure(
-			"Fund",
+			"Cit Fund",
 			{"fund": "_Test Branch B Fund"},
 			{"fund": "_Test Branch B Fund", "allow_giving": 1, "church": cls.branch_b},
 		)
 		cls.shared_fund = ensure(
-			"Fund",
+			"Cit Fund",
 			{"fund": "_Test Shared Giving Fund"},
 			{"fund": "_Test Shared Giving Fund", "allow_giving": 1, "is_shared": 1},
 		)
@@ -292,7 +310,7 @@ class TestGivingAtABranch(RollbackEachTest):
 		with patch("payments.utils.get_payment_gateway_controller", return_value=controller):
 			start_donation(10, fund, donor_name="Anon", email="anon@example.com")
 		return frappe.get_doc(
-			"Online Donation", controller.get_payment_url.call_args.kwargs["reference_docname"]
+			"Cit Online Donation", controller.get_payment_url.call_args.kwargs["reference_docname"]
 		)
 
 	def test_a_gift_to_a_branch_fund_belongs_to_that_branch(self):
@@ -326,13 +344,12 @@ class TestGiveLinksAndOtherWays(RollbackEachTest):
 		cls.root, cls.branch_a, cls.branch_b = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
 		for church in (cls.branch_a, cls.branch_b):
-			frappe.db.set_value("Church", church, "publish", 1)
-		settings = frappe.get_doc("Giving Settings")
+			frappe.db.set_value("Cit Church", church, "publish", 1)
+		settings = frappe.get_doc("Cit Giving Settings")
 		settings.update(
 			{
 				"enabled": 1,
 				"allow_anonymous": 1,
-				"default_fund": None,
 				"other_ways_to_give": "<p>_Test the site's bank details</p>",
 				"gateways": [],
 				"church_wording": [],
@@ -345,7 +362,7 @@ class TestGiveLinksAndOtherWays(RollbackEachTest):
 		)
 		settings.save(ignore_permissions=True)
 		cls.fund_b = ensure(
-			"Fund",
+			"Cit Fund",
 			{"fund": "_Test Link Fund B"},
 			{"fund": "_Test Link Fund B", "allow_giving": 1, "church": cls.branch_b},
 		)
@@ -404,12 +421,23 @@ class TestGiveLinksAndOtherWays(RollbackEachTest):
 			get_give_link(self.fund_b)
 
 	def test_each_church_shows_its_own_other_ways_to_give_also_with_giving_off(self):
-		frappe.db.set_single_value("Giving Settings", "enabled", 0)
+		frappe.db.set_single_value("Cit Giving Settings", "enabled", 0)
 
 		branch_b = self.serve_for(self.branch_b)
 		self.assertIn("_Test Branch B bank details", branch_b)
 		self.assertNotIn("_Test the site's bank details", branch_b)
 		self.assertIn("_Test the site's bank details", self.serve_for(self.branch_a))
+
+	def test_with_giving_off_the_other_ways_come_first_and_the_note_links_the_office(self):
+		frappe.db.set_single_value("Cit Giving Settings", "enabled", 0)
+
+		page = self.serve_for(self.branch_b)
+
+		self.assertLess(
+			page.index("_Test Branch B bank details"), page.index("Online giving is not available.")
+		)
+		self.assertIn('class="alert-link" href="/contact"', page)
+		self.assertNotIn("check back later", page)
 
 	def test_a_signed_in_member_sees_their_envelope_number_and_a_guest_sees_none(self):
 		user = ensure_user("_test_envelope_giver@example.com", "_Test Envelope")
@@ -424,15 +452,15 @@ class TestGiveLinksAndOtherWays(RollbackEachTest):
 	def test_the_page_badges_the_fields_it_shows(self):
 		published = published_field_map()
 
-		self.assertIn("give", routes(published, "Giving Settings", "other_ways_to_give"))
-		self.assertIn("give", routes(published, "Person", "envelope_number"))
+		self.assertIn("give", routes(published, "Cit Giving Settings", "other_ways_to_give"))
+		self.assertIn("give", routes(published, "Cit Person", "envelope_number"))
 
 
 class TestGiveLinkInOneChurch(FrappeTestCase):
 	def test_a_single_church_link_names_no_church(self):
 		force_single_church()
 		fund = ensure(
-			"Fund",
+			"Cit Fund",
 			{"fund": "_Test Single Church Link Fund"},
 			{"fund": "_Test Single Church Link Fund", "allow_giving": 1, "church": ensure_root_church()},
 		)
@@ -444,7 +472,7 @@ class TestGivePageWithoutPayments(RollbackEachTest):
 	"""Without the payments app the page shows the unavailable notice, not a form that cannot take a gift."""
 
 	def test_the_page_offers_no_form_and_sends_no_guest_to_log_in(self):
-		frappe.db.set_single_value("Giving Settings", {"enabled": 1, "allow_anonymous": 0})
+		frappe.db.set_single_value("Cit Giving Settings", {"enabled": 1, "allow_anonymous": 0})
 		frappe.local.form_dict = frappe._dict()
 		frappe.set_user("Guest")
 		self.addCleanup(frappe.set_user, "Administrator")

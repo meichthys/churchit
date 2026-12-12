@@ -22,18 +22,18 @@ from collections.abc import Callable
 from typing import NamedTuple
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.rate_limiter import rate_limit
 from frappe.utils import today
 
 from churchit.ai import runner, triage, writing
 from churchit.ai.flow_models import PRIVATE_WORK, WRITER, is_flow_ready
 from churchit.ai.switch import has_flow, is_ai_on, require_ai
-from churchit.church_people import ai_actions
-from churchit.church_prayers.prayer_access import PRAYER_REQUEST
-from churchit.church_summary import ai as summary
+from churchit.cit_people import ai_actions
+from churchit.cit_prayers.prayer_access import PRAYER_REQUEST
+from churchit.cit_summary import ai as summary
 
-FEATURE = "Model check"
+FEATURE = N_("Model check")
 MANAGERS = ("System Manager", "Church Manager")
 CHECKS_AN_HOUR = 3
 CASES_FILE = ("tests", "ai_evals", "model_check.json")
@@ -216,7 +216,7 @@ def grade_describe(expect: dict, result: dict) -> str | None:
 
 def get_email_prompt(case: dict) -> str:
 	"""The prompt that Draft with AI builds for a Church Email message with the case's request and text."""
-	doctype, fieldname = "Church Email", "message"
+	doctype, fieldname = "Cit Email", "message"
 	fieldtype = frappe.get_meta(doctype).get_field(fieldname).fieldtype
 	facts = "\n".join(f"{label}: {value}" for label, value in case["facts"].items())
 	return writing.get_writing_prompt(

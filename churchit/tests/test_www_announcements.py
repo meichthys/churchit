@@ -5,11 +5,11 @@ import frappe
 from frappe.utils import add_days, set_request
 from frappe.website.serve import get_response
 
-from churchit.church_website.published_fields import PUBLIC, published_field_map
+from churchit.cit_website.published_fields import PUBLIC, published_field_map
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	force_single_church,
-	make_function,
+	make_event,
 	make_two_churches,
 )
 from churchit.www.announcements import get_context
@@ -28,16 +28,16 @@ class TestAnnouncementsPage(RollbackEachTest):
 		_root, cls.church_a, cls.church_b = make_two_churches()
 		cls.addClassCleanup(frappe.clear_cache)
 		for church in (cls.church_a, cls.church_b):
-			frappe.db.set_value("Church", church, "publish", 1)
+			frappe.db.set_value("Cit Church", church, "publish", 1)
 
 	def tearDown(self):
 		frappe.local.form_dict = frappe._dict()
 		super().tearDown()
 
 	def make_bulletin(self, title, church=None, start_date=FIRST_DATE, **values):
-		function = make_function(title, church=church or self.church_a, start_date=start_date)
+		event = make_event(title, church=church or self.church_a, start_date=start_date)
 		values = {"publish": 1, "share_announcements": 1, "announcements": f"<p>{title} news</p>", **values}
-		return frappe.get_doc({"doctype": "Bulletin", "function": function.name, **values}).insert(
+		return frappe.get_doc({"doctype": "Cit Bulletin", "event": event.name, **values}).insert(
 			ignore_permissions=True
 		)
 
@@ -56,6 +56,7 @@ class TestAnnouncementsPage(RollbackEachTest):
 		html = self.serve(self.church_a)
 
 		self.assertIn("_Test Shared A news", html)
+		self.assertIn("Sunday, June 1, 2031", html)
 		for absent in ("_Test Welcome Text", "_Test Shared B", "_Test Not Shared A", "_Test Unpublished A"):
 			self.assertNotIn(absent, html)
 
@@ -67,7 +68,7 @@ class TestAnnouncementsPage(RollbackEachTest):
 		context = frappe._dict()
 		get_context(context)
 
-		titles = [bulletin.function_name for bulletin in context.bulletins]
+		titles = [bulletin.event_name for bulletin in context.bulletins]
 		self.assertEqual(titles, [f"_Test Week {week}" for week in (5, 4, 3, 2, 1)])
 
 	def test_an_image_pasted_into_shared_announcements_is_public(self):
@@ -81,14 +82,14 @@ class TestAnnouncementsPage(RollbackEachTest):
 		self.assertEqual(
 			frappe.get_all(
 				"File",
-				filters={"attached_to_doctype": "Bulletin", "attached_to_name": bulletin.name},
+				filters={"attached_to_doctype": "Cit Bulletin", "attached_to_name": bulletin.name},
 				pluck="is_private",
 			),
 			[0],
 		)
 
 	def test_announcements_and_their_switch_carry_the_public_badge(self):
-		published = published_field_map()["Bulletin"]
+		published = published_field_map()["Cit Bulletin"]
 		source = {"title": "Announcements", "route": ROUTE, "access": PUBLIC}
 		for fieldname in ("announcements", "share_announcements"):
 			self.assertIn(source, published[fieldname], fieldname)
@@ -98,11 +99,11 @@ class TestAnnouncementsPage(RollbackEachTest):
 class TestAnnouncementsOnOneChurch(RollbackEachTest):
 	def test_a_single_church_site_lists_its_shared_announcements(self):
 		force_single_church()
-		function = make_function("_Test Single Church News", start_date=FIRST_DATE)
+		event = make_event("_Test Single Church News", start_date=FIRST_DATE)
 		bulletin = frappe.get_doc(
 			{
-				"doctype": "Bulletin",
-				"function": function.name,
+				"doctype": "Cit Bulletin",
+				"event": event.name,
 				"publish": 1,
 				"share_announcements": 1,
 				"announcements": "<p>News</p>",

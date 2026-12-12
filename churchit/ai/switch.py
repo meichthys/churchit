@@ -18,7 +18,7 @@ from frappe.core.doctype.role.role import get_info_based_on_role
 from frappe.core.doctype.system_settings.system_settings import clear_system_settings_cache
 from frappe.utils import escape_html, get_link_to_form, get_url_to_list, get_url_to_report
 
-SETTINGS = "Church AI Settings"
+SETTINGS = "Cit AI Settings"
 AI_APPS_REPORT = "Connected AI Apps"
 AI_ROLES = ("Church Manager", "System Manager", "Church AI User")
 MCP_PATH = "/api/v2/mcp"
@@ -276,7 +276,7 @@ def get_ai_app_message(user: str, client: str, app_name: str | None) -> str:
 		),
 		_("The {0} report lists every connection.").format(
 			f'<a href="{get_url_to_report(AI_APPS_REPORT, "Script Report", "OAuth Bearer Token")}">'
-			f"{AI_APPS_REPORT}</a>"
+			f"{_(AI_APPS_REPORT)}</a>"
 		),
 	]
 	return "".join(f"<p>{paragraph}</p>" for paragraph in paragraphs)
