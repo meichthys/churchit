@@ -392,8 +392,11 @@ Until the Payments app is installed, **Giving Settings** shows a notice, and Chu
    |---|---|---|
    | `Church Staff` | Staff who look things up | Their own prayer requests, sign-ups, care requests and room bookings. Reads people, events, groups and ministries. |
    | `Church Office` | Office administrators | People, families, groups and member transfers |
-   | `Church Care Team` | Pastors, deacons, care team | Care, counseling, visitation, background checks, prayer and alms requests |
+   | `Church Care Team` | Care team | Care, counseling, visitation, background checks, prayer and alms requests |
    | `Church Treasurer` | Treasurer, bookkeeper | Collections, expenses, funds, budgets and giving statements |
+   | `Church Pastor` | Pastors | What `Church Office` and `Church Care Team` change |
+   | `Church Elder` | Elders | What `Church Office` and `Church Care Team` change |
+   | `Church Deacon` | Deacons | What `Church Care Team` and `Church Treasurer` change |
    | `Church Check-In Volunteer` | Check-in desk | The Check-In Station only |
 
    Combine profiles when one person has several jobs. Open the `Role Permissions Manager` to see exactly what each role can do.

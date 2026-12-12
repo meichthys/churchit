@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 20:02+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: zh\n"
@@ -529,8 +529,8 @@ msgstr "- <b>联系人</b>：<b>电子邮件</b>、<b>电话号码</b>和<b>地�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>创建示例数据</b>会向您的教会添加虚构的人员、家庭、基金和其他记录，以及用各自邮箱地址作为密码的演示登录帐号。"
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -6867,8 +6867,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">AI永远不会做�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">删除所有数据</span><br>“删除所有数据”也会删除您自己添加的记录。请在教会开始使用站点之前移除示例数据。不要在可以从互联网访问的站点上使用示例数据，因为每个演示登录帐号都以其电子邮箱地址作为密码。"
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -7309,8 +7309,8 @@ msgstr "<table class=\"manual-table\"><tr><th>目的</th><th>用于</th></tr><tr
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>角色配置</th><th>所给权限</th></tr><tr><td><b>教会同工</b></td><td>查询人员、活动、小组和事工，阅读已发布的会议记录，并管理自己的代祷事项、报名和房间预订。</td></tr><tr><td><b>教会办公室</b></td><td>还可以添加和修改人员、家庭、小组和会籍转移（教会人员编辑角色）。</td></tr><tr><td><b>教会关怀团队</b></td><td>还负责关怀、辅导、探访、背景审查，以及代祷事项和救济申请（教会牧养关怀角色）。</td></tr><tr><td><b>教会司库</b></td><td>还负责奉献批次、支出、基金、预算和奉献明细（教会财务角色）。</td></tr><tr><td><b>教会签到义工</b></td><td>只使用<a href=\"/desk/manual%3A-ministries\">签到站</a>。</td></tr><tr><td><b>教会跟进团队</b></td><td>只处理跟进卡。</td></tr><tr><td><b>教会分堂管理员</b></td><td>可管理一个分堂中的一切，但不包括网站以及共享的报表和数据面板。</td></tr><tr><td><b>教会管理员</b></td><td>可管理一切，包括设置。</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Pastor</b></td><td>Has what Church Office and Church Care Team have.</td></tr><tr><td><b>Church Elder</b></td><td>The same as Church Pastor, for elders.</td></tr><tr><td><b>Church Deacon</b></td><td>Has what Church Care Team and Church Treasurer have.</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>角色配置</th><th>所给权限</th></tr><tr><td><b>教会同工</b></td><td>查询人员、活动、小组和事工，阅读已发布的会议记录，并管理自己的代祷事项、报名和房间预订。</td></tr><tr><td><b>教会办公室</b></td><td>还可以添加和修改人员、家庭、小组和会籍转移（教会人员编辑角色）。</td></tr><tr><td><b>教会关怀团队</b></td><td>还负责关怀、辅导、探访、背景审查，以及代祷事项和救济申请（教会牧养关怀角色）。</td></tr><tr><td><b>教会司库</b></td><td>还负责奉献批次、支出、基金、预算和奉献明细（教会财务角色）。</td></tr><tr><td><b>教会牧师</b></td><td>拥有教会办公室和教会关怀团队的全部权限。</td></tr><tr><td><b>教会长老</b></td><td>与教会牧师相同，供长老使用。</td></tr><tr><td><b>教会执事</b></td><td>拥有教会关怀团队和教会司库的全部权限。</td></tr><tr><td><b>教会签到义工</b></td><td>只使用<a href=\"/desk/manual%3A-ministries\">签到站</a>。</td></tr><tr><td><b>教会跟进团队</b></td><td>只处理跟进卡。</td></tr><tr><td><b>教会分堂管理员</b></td><td>可管理一个分堂中的一切，但不包括网站以及共享的报表和数据面板。</td></tr><tr><td><b>教会管理员</b></td><td>可管理一切，包括设置。</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up waits for approval or for payment, and holds its places meanwhile.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up waits for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -8875,7 +8875,7 @@ msgstr "AI只为所有人都能打开的已发布页面起草替代文字和描�
 msgid "AI explains only churchit's script reports."
 msgstr "AI只解读Churchit的脚本报表。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "AI功能"
 
@@ -9893,10 +9893,6 @@ msgstr "所有代祷事项"
 msgid "All sermons"
 msgstr "所有讲道"
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "所有奉献明细"
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
@@ -10057,8 +10053,7 @@ msgstr "修订自(上一版单据编号)"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -11968,7 +11963,7 @@ msgstr "您能服事吗？"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12788,12 +12783,12 @@ msgid "Choose a person"
 msgstr "选择人员"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "请选择一张小于5 MB的图片。"
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "请选择一张图片。"
 
@@ -13213,8 +13208,8 @@ msgid "Church Finance"
 msgstr "教会财务"
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "Church Finance users (the Church Treasurer role profile) and Church Managers work in this module. Only they submit and cancel collections and expenses. Only Church Managers and System Managers change Giving Settings. Other staff do not see gifts. Members give online on the Give page, and see their own pledges and giving statements in the member portal."
-msgstr "教会财务用户（教会司库角色配置）和教会管理员在这个模块中工作。只有他们可以提交和取消奉献批次及支出。只有教会管理员和系统管理员可以修改奉献设置。其他同工看不到奉献款。会友在奉献页面上在线奉献，并在会友门户中查看自己的认献和奉献明细。"
+msgid "Church Finance users (the Church Treasurer and Church Deacon role profiles) and Church Managers work in this module. Only they submit and cancel collections and expenses. Only Church Managers and System Managers change Giving Settings. Other staff do not see gifts. Members give online on the Give page, and see their own pledges and giving statements in the member portal."
+msgstr "教会财务用户（教会司库和教会执事角色配置）和教会管理员在这个模块中工作。只有他们可以提交和取消奉献批次及支出。只有教会管理员和系统管理员可以修改奉献设置。其他同工看不到奉献款。会友在奉献页面上在线奉献，并在会友门户中查看自己的认献和奉献明细。"
 
 #. Name of a role
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:261
@@ -13730,7 +13725,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "按此顺序打印在领导层栏目中的教会岗位，以及目前担任这些岗位的人员。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "教会同工仍会在教会系统中查看您的信息，使用AI聊天或自己的AI应用的同工也可以读取其权限允许的内容。"
 
@@ -15529,7 +15524,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "奉献明细"
 
@@ -15542,7 +15536,6 @@ msgstr "奉献款"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "奉献者"
 
@@ -15979,7 +15972,6 @@ msgstr "数据导入"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "日期"
 
@@ -19003,7 +18995,6 @@ msgstr "全名"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "基金"
 
@@ -19309,7 +19300,6 @@ msgstr "已同意"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "奉献者"
 
@@ -19354,6 +19344,7 @@ msgstr "为您的教会提供一个网站，包含活动、讲道和奉献页面
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "奉献"
@@ -19377,10 +19368,11 @@ msgstr "奉献设置决定公开的/give网页所用的支付网关、基金和�
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "奉献明细"
 
@@ -19882,7 +19874,7 @@ msgstr "不在通讯录和周报中显示"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "在会友通讯录中隐藏我"
 
@@ -20102,7 +20094,6 @@ msgstr "选择“家庭”时，会把家庭中每个人的奉献合并到一份
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "家庭奉献明细"
 
@@ -21435,13 +21426,13 @@ msgstr "退出小组"
 msgid "Leave it empty on a site with one church."
 msgstr "只有一个教会的站点请留空。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "将我排除在教会的AI功能之外"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "不要把我列入会友通讯录、印刷版教会通讯录，以及周报中的生日和结婚纪念日。"
 
@@ -22676,7 +22667,6 @@ msgstr "消息"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "方法"
 
@@ -23166,7 +23156,7 @@ msgstr "音乐"
 msgid "My Assignments"
 msgstr "分配给我的"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "我的资料"
@@ -23727,7 +23717,6 @@ msgstr "未找到此奉献款的已完成付款。"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "此期间没有奉献记录。"
 
@@ -27104,7 +27093,8 @@ msgstr "主要联系人"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "打印"
 
@@ -29029,11 +29019,11 @@ msgid "Sample Data"
 msgstr "示例数据"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "示例数据已创建。"
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "示例数据已删除。"
 
@@ -29063,7 +29053,7 @@ msgstr "星期六"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -30173,13 +30163,13 @@ msgstr "显示公开网站"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "显示地址"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "显示生日（日和月）"
 
@@ -30189,7 +30179,7 @@ msgstr "显示更早的记录"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "显示邮箱"
 
@@ -30227,7 +30217,7 @@ msgstr "出示我们的通行证"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "显示电话"
 
@@ -31567,7 +31557,6 @@ msgstr "税号"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "税号：{0}"
@@ -32687,7 +32676,7 @@ msgstr "共享此记录的教会。如果关闭共享，此记录将归还给该
 msgid "The church uses AI now."
 msgstr "教会目前使用AI。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "教会的系统可以使用AI协助同工：简报、备注草稿、报表说明，以及对新请求的建议。"
 
@@ -33895,7 +33884,7 @@ msgstr "已经有名为{0}的房间。请给此房间另取一个名称。"
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "没有附加条件。除了托管费用，Churchit是免费的。它的第一位开发者看到商家利用教会对组织管理的需要来牟利，心里很难过。“你们白白地得来，也要白白地舍去”（马太福音10:8）：教会可以靠自己会友的奉献和慷慨来供应自己。"
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "还没有教会。请先创建教会记录。"
 
@@ -34193,6 +34182,10 @@ msgstr "此表单未开放。"
 msgid "This gift is also on row {0}."
 msgstr "此奉献款也在第{0}行。"
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "这不是您的奉献明细。"
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "此小组还没有带领人。"
@@ -34431,10 +34424,6 @@ msgstr "此报表中没有您可以修正的无效电子邮箱或电话号码。
 #: churchit/portal/serving.py:157
 msgid "This request is not yours."
 msgstr "这不是您的请求。"
-
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "这不是您的奉献明细。"
 
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
@@ -35159,7 +35148,6 @@ msgstr "总支出"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "奉献总额"
 
@@ -38070,7 +38058,7 @@ msgstr "您的教会已把其记录排除在Churchit的AI功能之外。"
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "Churchit更新时，您的副本会保留它的文字。如需获取更新的文字，请再次复制系统自带的通知。为奉献批次的每位奉献者发送收据，是奉献设置中的一项设置（见<a href=\"/desk/manual%3A-finances\">财务手册</a>）。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "您的资料已保存。"
 
@@ -39668,7 +39656,7 @@ msgstr "已删除{0}份不再需要的明细。"
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format

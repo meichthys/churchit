@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-11 19:54:59.966152",
  "modified_by": "Administrator",
  "module": "Cit Setup",
  "name": "Church Manager",
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Choose what this user may do. Church Manager is for church leaders. For other staff, choose the profile for the job: Church Staff, Church Office, Church Treasurer, Church Care Team, Church Check-In Volunteer or Church Follow-up Team. Church User is for members and gives no access to the desk.",
+   "description": "Choose what this user may do. Church Manager is for church leaders. For other staff, choose the profile for the job: Church Staff, Church Office, Church Treasurer, Church Care Team, Church Pastor, Church Elder, Church Deacon, Church Check-In Volunteer or Church Follow-up Team. Church User is for members and gives no access to the desk.",
    "fieldname": "role_profiles",
    "fieldtype": "Table MultiSelect",
    "has_next_condition": 1,

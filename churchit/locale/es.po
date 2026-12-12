@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 20:02+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: es\n"
@@ -529,8 +529,8 @@ msgstr "- <b>Contacto</b>: las tablas <b>Correos electrónicos</b>, <b>Números 
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>Crear datos de ejemplo</b> agrega personas, familias, fondos y otros registros ficticios a su iglesia, y cuentas de demostración que usan su dirección de correo electrónico como contraseña."
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -6867,8 +6867,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Lo que la IA nunca
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">Eliminar todos los datos</span><br>Eliminar todos los datos también elimina los registros que usted mismo agregó. Quite los datos de ejemplo antes de que la iglesia empiece a usar el sitio. No use datos de ejemplo en un sitio al que se pueda llegar desde internet, porque cada cuenta de demostración tiene su dirección de correo electrónico como contraseña."
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -7309,8 +7309,8 @@ msgstr "<table class=\"manual-table\"><tr><th>Propósito</th><th>Se usa para</th
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Perfil de rol</th><th>Qué permite</th></tr><tr><td><b>Personal de la iglesia</b></td><td>Consulta personas, actividades, grupos y ministerios, lee las actas de reunión publicadas y lleva sus propias peticiones de oración, inscripciones y reservas de salón.</td></tr><tr><td><b>Oficina de la iglesia</b></td><td>Además agrega y cambia personas, familias, grupos y traslados de membresía (el rol Editor de personas de la iglesia).</td></tr><tr><td><b>Equipo de cuidado de la iglesia</b></td><td>Además se encarga del cuidado, la consejería, las visitas, las verificaciones de antecedentes y las peticiones de oración y solicitudes de ayuda económica (el rol Cuidado pastoral de la iglesia).</td></tr><tr><td><b>Tesorero de la iglesia</b></td><td>Además se encarga de las colectas, los gastos, los fondos, los presupuestos y las constancias de ofrendas (el rol Finanzas de la iglesia).</td></tr><tr><td><b>Voluntario de check-in de la iglesia</b></td><td>Usa solo la <a href=\"/desk/manual%3A-ministries\">Estación de check-in</a>.</td></tr><tr><td><b>Equipo de seguimiento de la iglesia</b></td><td>Trabaja solo en las tarjetas de seguimiento.</td></tr><tr><td><b>Administrador de iglesia filial</b></td><td>Todo en una iglesia filial, pero no el sitio web ni los reportes y tableros compartidos.</td></tr><tr><td><b>Administrador de la iglesia</b></td><td>Todo, incluida la configuración.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Pastor</b></td><td>Has what Church Office and Church Care Team have.</td></tr><tr><td><b>Church Elder</b></td><td>The same as Church Pastor, for elders.</td></tr><tr><td><b>Church Deacon</b></td><td>Has what Church Care Team and Church Treasurer have.</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Perfil de rol</th><th>Qué permite</th></tr><tr><td><b>Personal de la iglesia</b></td><td>Consulta personas, actividades, grupos y ministerios, lee las actas de reunión publicadas y lleva sus propias peticiones de oración, inscripciones y reservas de salón.</td></tr><tr><td><b>Oficina de la iglesia</b></td><td>Además agrega y cambia personas, familias, grupos y traslados de membresía (el rol Editor de personas de la iglesia).</td></tr><tr><td><b>Equipo de cuidado de la iglesia</b></td><td>Además se encarga del cuidado, la consejería, las visitas, las verificaciones de antecedentes y las peticiones de oración y solicitudes de ayuda económica (el rol Cuidado pastoral de la iglesia).</td></tr><tr><td><b>Tesorero de la iglesia</b></td><td>Además se encarga de las colectas, los gastos, los fondos, los presupuestos y las constancias de ofrendas (el rol Finanzas de la iglesia).</td></tr><tr><td><b>Pastor de la iglesia</b></td><td>Tiene lo que tienen Oficina de la iglesia y Equipo de cuidado de la iglesia.</td></tr><tr><td><b>Anciano de la iglesia</b></td><td>Lo mismo que Pastor de la iglesia, para los ancianos.</td></tr><tr><td><b>Diácono de la iglesia</b></td><td>Tiene lo que tienen Equipo de cuidado de la iglesia y Tesorero de la iglesia.</td></tr><tr><td><b>Voluntario de check-in de la iglesia</b></td><td>Usa solo la <a href=\"/desk/manual%3A-ministries\">Estación de check-in</a>.</td></tr><tr><td><b>Equipo de seguimiento de la iglesia</b></td><td>Trabaja solo en las tarjetas de seguimiento.</td></tr><tr><td><b>Administrador de iglesia filial</b></td><td>Todo en una iglesia filial, pero no el sitio web ni los reportes y tableros compartidos.</td></tr><tr><td><b>Administrador de la iglesia</b></td><td>Todo, incluida la configuración.</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up waits for approval or for payment, and holds its places meanwhile.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up waits for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -8875,7 +8875,7 @@ msgstr "La IA redacta textos alternativos y descripciones solo para una página 
 msgid "AI explains only churchit's script reports."
 msgstr "La IA solo explica los reportes de script de churchit."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "Características de IA"
 
@@ -9893,10 +9893,6 @@ msgstr "Todas las peticiones de oración"
 msgid "All sermons"
 msgstr "Todos los sermones"
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "Todas las constancias"
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
@@ -10057,8 +10053,7 @@ msgstr "Rectificado desde"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -11968,7 +11963,7 @@ msgstr "¿Puede servir?"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12788,12 +12783,12 @@ msgid "Choose a person"
 msgstr "Elija una persona"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "Elija una imagen de menos de 5 MB."
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "Elija una imagen."
 
@@ -13213,8 +13208,8 @@ msgid "Church Finance"
 msgstr "Finanzas de la iglesia"
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "Church Finance users (the Church Treasurer role profile) and Church Managers work in this module. Only they submit and cancel collections and expenses. Only Church Managers and System Managers change Giving Settings. Other staff do not see gifts. Members give online on the Give page, and see their own pledges and giving statements in the member portal."
-msgstr "Los usuarios con Finanzas de la iglesia (el perfil de rol Tesorero de la iglesia) y los Administradores de la iglesia trabajan en este módulo. Solo ellos validan y cancelan colectas y gastos. Solo los Administradores de la iglesia y los Administradores del sistema cambian la Configuración de ofrendas. El resto del personal no ve las ofrendas. Los miembros ofrendan en línea en la página Ofrendar, y ven sus propias promesas y constancias de ofrendas en el portal de miembros."
+msgid "Church Finance users (the Church Treasurer and Church Deacon role profiles) and Church Managers work in this module. Only they submit and cancel collections and expenses. Only Church Managers and System Managers change Giving Settings. Other staff do not see gifts. Members give online on the Give page, and see their own pledges and giving statements in the member portal."
+msgstr "Los usuarios con Finanzas de la iglesia (los perfiles de rol Tesorero de la iglesia y Diácono de la iglesia) y los Administradores de la iglesia trabajan en este módulo. Solo ellos validan y cancelan colectas y gastos. Solo los Administradores de la iglesia y los Administradores del sistema cambian la Configuración de ofrendas. El resto del personal no ve las ofrendas. Los miembros ofrendan en línea en la página Ofrendar, y ven sus propias promesas y constancias de ofrendas en el portal de miembros."
 
 #. Name of a role
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:261
@@ -13730,7 +13725,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "Cargos de la iglesia que se imprimen en la sección de liderazgo, en este orden, con las personas que los ocupan actualmente."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "El personal de la iglesia sigue leyendo sus datos en el sistema de la iglesia, y el personal que usa un chat de IA o su propia aplicación de IA lee lo que sus permisos le permiten."
 
@@ -15529,7 +15524,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "Constancia de contribuciones"
 
@@ -15542,7 +15536,6 @@ msgstr "Contribuciones"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "Contribuciones de"
 
@@ -15979,7 +15972,6 @@ msgstr "Importaciones de datos"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "Fecha"
 
@@ -19003,7 +18995,6 @@ msgstr "Nombre completo"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "Fondo"
 
@@ -19309,7 +19300,6 @@ msgstr "Otorgado"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "Ofrendado por"
 
@@ -19354,6 +19344,7 @@ msgstr "Da a su iglesia un sitio web con sus eventos, sermones y una página par
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "Ofrendas"
@@ -19377,10 +19368,11 @@ msgstr "La configuración de ofrendas controla la página web pública /give: la
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "Constancias de ofrendas"
 
@@ -19882,7 +19874,7 @@ msgstr "Ocultar del directorio y del boletín"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "Ocultarme del directorio de miembros"
 
@@ -20102,7 +20094,6 @@ msgstr "Hogar reúne las ofrendas de todos los miembros de una familia en una so
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "Constancia del hogar"
 
@@ -21435,13 +21426,13 @@ msgstr "Salir del grupo"
 msgid "Leave it empty on a site with one church."
 msgstr "Déjelo vacío en un sitio con una sola iglesia."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "Excluirme de las características de IA de la iglesia"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "No incluirme en el directorio de miembros, en el directorio impreso de la iglesia ni en los cumpleaños y aniversarios del boletín."
 
@@ -22676,7 +22667,6 @@ msgstr "Mensajes"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "Método"
 
@@ -23166,7 +23156,7 @@ msgstr "Música"
 msgid "My Assignments"
 msgstr "Mis asignaciones"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "Mis datos"
@@ -23727,7 +23717,6 @@ msgstr "No se encontró ningún pago completado para esta ofrenda."
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "No se registraron contribuciones en este período."
 
@@ -27104,7 +27093,8 @@ msgstr "Contacto principal"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "Imprimir"
 
@@ -29029,11 +29019,11 @@ msgid "Sample Data"
 msgstr "Datos de ejemplo"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "Se crearon los datos de ejemplo."
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "Se eliminaron los datos de ejemplo."
 
@@ -29063,7 +29053,7 @@ msgstr "Sábado"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -30173,13 +30163,13 @@ msgstr "Mostrar un sitio web público"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "Mostrar dirección"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "Mostrar cumpleaños (día y mes)"
 
@@ -30189,7 +30179,7 @@ msgstr "Mostrar anteriores"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "Mostrar correo electrónico"
 
@@ -30227,7 +30217,7 @@ msgstr "Mostrar nuestro pase"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "Mostrar teléfono"
 
@@ -31567,7 +31557,6 @@ msgstr "Identificación fiscal"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "Identificación fiscal: {0}"
@@ -32687,7 +32676,7 @@ msgstr "La iglesia que compartió este registro. El registro vuelve a ella si se
 msgid "The church uses AI now."
 msgstr "La iglesia usa IA ahora."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "El sistema de la iglesia puede usar IA para ayudar al personal: resúmenes informativos, borradores de notas, explicaciones de reportes y sugerencias sobre solicitudes nuevas."
 
@@ -33895,7 +33884,7 @@ msgstr "Ya existe un salón llamado {0}. Dele otro nombre a este salón."
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "No hay ninguna trampa. Churchit es gratis, aparte del costo de alojarlo. A su primer desarrollador le entristeció ver que hay empresas que se lucran con la necesidad que tienen las iglesias de organizarse. \"De gracia recibisteis, dad de gracia\" (Mateo 10:8): la iglesia puede sostenerse con las ofrendas y la generosidad de sus propios miembros."
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "Todavía no hay ninguna iglesia. Primero cree el registro de la iglesia."
 
@@ -34193,6 +34182,10 @@ msgstr "Este formulario no está abierto."
 msgid "This gift is also on row {0}."
 msgstr "Esta ofrenda también está en la fila {0}."
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "Esta constancia de ofrendas no es suya."
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "Este grupo aún no tiene líder."
@@ -34431,10 +34424,6 @@ msgstr "Este reporte no muestra ninguna dirección de correo electrónico ni nú
 #: churchit/portal/serving.py:157
 msgid "This request is not yours."
 msgstr "Esta solicitud no es suya."
-
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "Esta constancia de ofrendas no es suya."
 
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
@@ -35159,7 +35148,6 @@ msgstr "Total de gastos"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "Total de contribuciones"
 
@@ -38070,7 +38058,7 @@ msgstr "Su iglesia mantiene sus registros fuera de las características de IA de
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "Su copia conserva su texto cuando se actualiza Churchit. Para obtener un texto más nuevo, vuelva a duplicar la notificación incluida. El recibo para cada ofrendante de una colecta es una opción de Configuración de ofrendas (vea el <a href=\"/desk/manual%3A-finances\">manual de Finanzas</a>)."
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "Sus datos se guardaron."
 
@@ -39668,7 +39656,7 @@ msgstr "Se eliminaron {0} constancias que ya no necesita ningún ofrendante."
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format
