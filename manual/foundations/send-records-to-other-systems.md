@@ -17,9 +17,9 @@ Open **Webhooks** and add one:
 
 3. Tick **Enable Security** and type a **Webhook Secret**. Give the same secret to the other system, so that it can check that each request came from your site.
 
-4. Set **Request Structure** to JSON. In **JSON Request Body**, put only the fields that the other system needs, for example {"first_name": "{{ doc.first_name }}"}.
+4. Set **Request Structure** to JSON. In **JSON Request Body**, put only the fields that the other system needs, for example `{"first_name": "{{ doc.first_name }}"}`.
 
-5. With more than one church, type doc.church == "CHURCH-ID" in **Condition**, with the ID of the church. Then only that church's records go.
+5. With more than one church, type `doc.church == "CHURCH-ID"` in **Condition**, with the ID of the church. Then only that church's records go.
 
 A request that fails is kept in the Webhook Request Log.
 
@@ -30,4 +30,4 @@ Frappe sends alerts to Slack, and Mattermost accepts the same alerts:
 1. In the chat app, make an incoming webhook and copy its address.
 2. Find **Slack Webhook URL** with the search bar, add one with a **Name**, and paste the address in **Webhook URL**.
 3. Open [Notifications](../communications/notifications.md) and add one. Set **Channel** to Slack, choose the webhook in **Slack Channel**, and set **Document Type**, **Send Alert On** and **Message**.
-4. With more than one church, type doc.church == "CHURCH-ID" in **Condition**.
+4. With more than one church, type `doc.church == "CHURCH-ID"` in **Condition**.

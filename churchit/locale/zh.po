@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-10 17:58+0000\n"
+"POT-Creation-Date: 2026-12-11 15:34+0000\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: zh\n"
@@ -65,11 +65,6 @@ msgstr "已用%"
 #, python-brace-format
 msgid "% Used ({0})"
 msgstr "已用%（{0}）"
-
-#. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_event_attendance/cit_event_attendance.json:5
-msgid "'Person's who attended an 'Event'"
-msgstr "参加了聚会的人员"
 
 #: frontend/src/pages/household/HouseholdPage.vue:46
 msgid "(you)"
@@ -529,8 +524,8 @@ msgstr "- <b>联系人</b>：<b>电子邮件</b>、<b>电话号码</b>和<b>地�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password."
-msgstr "- <b>创建示例数据</b>会向您的教会添加虚构的人员、家庭、基金和其他记录，以及用各自邮箱地址作为密码的演示登录帐号。"
+msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -610,8 +605,8 @@ msgstr "- <b>程序坞</b>：最左侧的窄栏，每个模块有一个图标。
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Docker</b>: the Churchit Docker setup can start it in its own container. It is off by default, and the default image (Frappe 16) has no Flow, so build an image on a Frappe version with Flow and set IMAGE and TAG in the .env file. Add COMPOSE_PROFILES=flow to the same file and run docker compose up -d."
-msgstr "- <b>Docker</b>：Churchit的Docker配置可以在单独的容器中启动它。它默认关闭，而且默认镜像（Frappe 16）不含Flow，因此请基于带有Flow的Frappe版本构建镜像，并在.env文件中设置IMAGE和TAG。在同一文件中添加COMPOSE_PROFILES=flow，然后运行docker compose up -d。"
+msgid "- <b>Docker</b>: the Churchit Docker setup can start it in its own container. It is off by default, and the default image (Frappe 16) has no Flow, so build an image on a Frappe version with Flow and set <code>IMAGE</code> and <code>TAG</code> in the <code>.env</code> file. Add <code>COMPOSE_PROFILES=flow</code> to the same file and run <code>docker compose up -d</code>."
+msgstr "- <b>Docker</b>：Churchit的Docker配置可以在单独的容器中启动它。它默认关闭，而且默认镜像（Frappe 16）不含Flow，因此请基于带有Flow的Frappe版本构建镜像，并在<code>.env</code>文件中设置<code>IMAGE</code>和<code>TAG</code>。在同一文件中添加<code>COMPOSE_PROFILES=flow</code>，然后运行<code>docker compose up -d</code>。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Donations by Person</b> and <b>Person Donations</b>: the gifts of each person, or of one person, in a date range."
@@ -3300,8 +3295,8 @@ msgstr "1. 在Stripe控制台中，打开<b>Payments</b>（付款），设置日
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "1. In the chat app, make an incoming webhook and copy its address.<br>2. Find <b>Slack Webhook URL</b> with the search bar, add one with a <b>Name</b>, and paste the address in <b>Webhook URL</b>.<br>3. Open <a href=\"/desk/manual%3A-communications\">Notifications</a> and add one. Set <b>Channel</b> to Slack, choose the webhook in <b>Slack Channel</b>, and set <b>Document Type</b>, <b>Send Alert On</b> and <b>Message</b>.<br>4. With more than one church, type doc.church == \"CHURCH-ID\" in <b>Condition</b>."
-msgstr "1. 在聊天应用中创建一个传入网络钩子，并复制它的地址。<br>2. 用搜索栏找到<b>Slack Webhook URL</b>，添加一条并填写<b>名称</b>，然后把地址粘贴到<b>Webhook URL</b>中。<br>3. 打开<a href=\"/desk/manual%3A-communications\">通知</a>并添加一条。将<b>渠道</b>设为Slack，在<b>Slack频道</b>中选择该网络钩子，并设置<b>单据类型</b>、<b>通知发送时机</b>和<b>信息</b>。<br>4. 有多个教会时，在<b>条件</b>中输入doc.church == \"CHURCH-ID\"。"
+msgid "1. In the chat app, make an incoming webhook and copy its address.<br>2. Find <b>Slack Webhook URL</b> with the search bar, add one with a <b>Name</b>, and paste the address in <b>Webhook URL</b>.<br>3. Open <a href=\"/desk/manual%3A-communications\">Notifications</a> and add one. Set <b>Channel</b> to Slack, choose the webhook in <b>Slack Channel</b>, and set <b>Document Type</b>, <b>Send Alert On</b> and <b>Message</b>.<br>4. With more than one church, type <code>doc.church == \"CHURCH-ID\"</code> in <b>Condition</b>."
+msgstr "1. 在聊天应用中创建一个传入网络钩子，并复制它的地址。<br>2. 用搜索栏找到<b>Slack Webhook URL</b>，添加一条并填写<b>名称</b>，然后把地址粘贴到<b>Webhook URL</b>中。<br>3. 打开<a href=\"/desk/manual%3A-communications\">通知</a>并添加一条。将<b>渠道</b>设为Slack，在<b>Slack频道</b>中选择该网络钩子，并设置<b>单据类型</b>、<b>通知发送时机</b>和<b>信息</b>。<br>4. 有多个教会时，在<b>条件</b>中输入<code>doc.church == \"CHURCH-ID\"</code>。"
 
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
@@ -3999,8 +3994,8 @@ msgstr "4. 用您自己的手机向该号码发送一条短信，确认链接会
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 #, python-brace-format
-msgid "4. Set <b>Request Structure</b> to JSON. In <b>JSON Request Body</b>, put only the fields that the other system needs, for example {\"first_name\": \"{{ doc.first_name }}\"}."
-msgstr "4. 将<b>请求数据格式</b>设为JSON。在<b>JSON请求体</b>中，只放入对方系统需要的字段，例如{\"first_name\": \"{{ doc.first_name }}\"}。"
+msgid "4. Set <b>Request Structure</b> to JSON. In <b>JSON Request Body</b>, put only the fields that the other system needs, for example <code>{\"first_name\": \"{{ doc.first_name }}\"}</code>."
+msgstr "4. 将<b>请求数据格式</b>设为JSON。在<b>JSON请求体</b>中，只放入对方系统需要的字段，例如<code>{\"first_name\": \"{{ doc.first_name }}\"}</code>。"
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -4108,8 +4103,8 @@ msgstr "5. 告知数据所涉及的人员以及教会领导层。就您所知，
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "5. With more than one church, type doc.church == \"CHURCH-ID\" in <b>Condition</b>, with the ID of the church. Then only that church's records go."
-msgstr "5. 有多个教会时，在<b>条件</b>中输入doc.church == \"CHURCH-ID\"，并填入该教会的ID。这样只会发送该教会的记录。"
+msgid "5. With more than one church, type <code>doc.church == \"CHURCH-ID\"</code> in <b>Condition</b>, with the ID of the church. Then only that church's records go."
+msgstr "5. 有多个教会时，在<b>条件</b>中输入<code>doc.church == \"CHURCH-ID\"</code>，并填入该教会的ID。这样只会发送该教会的记录。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "6. Check the collection and click <b>Submit</b>. Churchit refuses to submit a collection that has an imbalance: find the missing or wrong gift first."
@@ -4207,8 +4202,8 @@ msgstr "<b>带其他人一起来。</b>在报名页面上，登录的会友可�
 #. Description of the 'Name Tag Printing' (Select) field in DocType 'Cit
 #. Check-In Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:43
-msgid "<b>Browser</b>: opens the browser's print dialog (any printer with a driver).<br><b>Zebra Browser Print</b>: silent ZPL printing through Zebra's free Browser Print app installed on the station computer.<br><b>QZ Tray</b>: silent ZPL printing through the QZ Tray app installed on the station computer.<br><b>Network Printer</b>: the server sends ZPL straight to a Zebra printer on the church network."
-msgstr "<b>浏览器</b>：打开浏览器的打印对话框（任何已安装驱动程序的打印机）。<br><b>Zebra Browser Print</b>：通过签到站电脑上安装的Zebra的免费Browser Print应用静默进行ZPL打印。<br><b>QZ Tray</b>：通过签到站电脑上安装的QZ Tray应用静默进行ZPL打印。<br><b>网络打印机</b>：服务器把ZPL直接发送到教会网络中的Zebra打印机。"
+msgid "<b>Browser</b>: opens the browser's print dialog, for any printer the computer can use.<br><b>Zebra Browser Print</b>: prints with no dialog through Zebra's free Browser Print app on the station computer.<br><b>QZ Tray</b>: prints with no dialog through the QZ Tray app on the station computer.<br><b>Network Printer</b>: the server sends each tag straight to a Zebra printer on the church network.<br>The last three need a label printer and a raw (ZPL) print format, the language Zebra label printers read."
+msgstr "<b>浏览器</b>：打开浏览器的打印对话框，可用于电脑能用的任何打印机。<br><b>Zebra Browser Print</b>：通过签到站电脑上Zebra的免费Browser Print应用，无对话框直接打印。<br><b>QZ Tray</b>：通过签到站电脑上的QZ Tray应用，无对话框直接打印。<br><b>网络打印机</b>：服务器把每张标签直接发送到教会网络中的Zebra打印机。<br>后三种需要标签打印机和原始（ZPL）打印格式，ZPL是Zebra标签打印机读取的语言。"
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -6867,8 +6862,8 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">AI永远不会做�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because each demo login has its email address as its password."
-msgstr "<span class=\"manual-callout manual-callout-danger\">删除所有数据</span><br>“删除所有数据”也会删除您自己添加的记录。请在教会开始使用站点之前移除示例数据。不要在可以从互联网访问的站点上使用示例数据，因为每个演示登录帐号都以其电子邮箱地址作为密码。"
+msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -7773,11 +7768,6 @@ msgid "A category for a phone number (Mobile, Home, Work, Other, etc.)"
 msgstr "电话号码的类别（手机、住宅、工作、其他等）"
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_address_type/cit_address_type.json:6
-msgid "A category for an address (Home, Work, Other, etc.). Whether an address receives mail is tracked separately by the \"Is Mailing Address\" flag on the address row."
-msgstr "地址的类别（住宅、工作、其他等）。地址是否接收邮件，由地址行上的“是否为邮寄地址”标记单独记录。"
-
-#. Description of a DocType
 #: churchit/cit_people/doctype/cit_email_type/cit_email_type.json:6
 msgid "A category for an email address (Home, Work, Other, etc.)"
 msgstr "电子邮箱的类别（家庭、工作、其他等）"
@@ -7913,20 +7903,9 @@ msgstr "为访客或义工签到使用不同的名牌。没有对应行的种类
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. A sign-up gets only the largest discount that applies."
 msgstr "聚会报名的折扣：优惠码、早鸟日期或团体人数。一个报名只享受适用的最大一项折扣。"
 
-#. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_event_association/cit_event_association.json:4
-msgid "A dynamic link associating an Event with any church document (e.g. Ministry, Group, Fund)."
-msgstr "将聚会与任何教会记录（例如事工、小组、基金）关联的动态链接。"
-
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "A family types its whole phone number: part of a number finds nobody. A person who is already checked in shows grey and cannot be ticked again. The kiosk shows the people of that household who may check in now, with their photo and grade."
 msgstr "家庭要输入完整的电话号码：只输入部分号码找不到任何人。已经签到的人显示为灰色，不能再次勾选。自助签到机会显示该家庭中现在可以签到的人员，以及他们的照片和年级。"
-
-#. Description of the 'Recording' (Attach) field in DocType 'Cit Sermon
-#. Presentation'
-#: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:46
-msgid "A file containing the audio/video recording of the sermon"
-msgstr "包含讲道录音或录像的文件"
 
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_song_media/cit_song_media.json:4
@@ -8050,6 +8029,11 @@ msgstr "密钥让脚本或AI工具通过REST获得其所有者的访问权限，
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:274
 msgid "A key verse for the church, such as Joshua 24:15."
 msgstr "教会的一节核心经文，例如约书亚记24:15。"
+
+#. Description of a DocType
+#: churchit/cit_people/doctype/cit_address_type/cit_address_type.json:6
+msgid "A kind of address, such as Home or Work. Whether mail goes to an address is set separately, with its Mailing box."
+msgstr "地址的种类，例如家庭或工作。是否向某个地址寄信另行设置，即该地址的邮寄复选框。"
 
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_background_check_type/cit_background_check_type.json:5
@@ -8189,6 +8173,11 @@ msgid "A message the church sends to many people at once, by email or by text: e
 msgstr "教会通过邮件或短信一次发给许多人的信息：发给所有状态为活跃的人、仅活跃会友、某个小组的成员、智能名单或您选定的人员。每人收到自己的一份，并且只有允许其目的的人才会收到。邮件中有停止接收教会邮件的链接，附加的文件会一并发送。"
 
 #. Description of a DocType
+#: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:4
+msgid "A milestone in a person's life, such as their birth, salvation, baptism, wedding or death."
+msgstr "一个人生命中的重要时刻，例如出生、得救、受洗、结婚或去世。"
+
+#. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:6
 msgid "A ministry of the church (e.g. Nursing Home Outreach, Youth Group, Nursery, Choir, Bible Study)."
 msgstr "教会的一项事工（例如养老院外展、青少年团契、育婴室、诗班、查经）。"
@@ -8261,12 +8250,6 @@ msgstr ""
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "A new site starts with the public website off, because most churches already have a website, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who is not signed in sees only the login page. Members sign in and keep the member portal and the pages that are on, such as Calendar, Give and Bulletins."
 msgstr ""
-
-#. Description of the 'Turn Off the Public Website' (Check) field in DocType
-#. 'Cit Features'
-#: churchit/cit_setup/doctype/cit_features/cit_features.json:142
-msgid "A new site starts with this ticked, for a church that has its own website. Visitors who are not signed in then get only the login page. The pages about the church, and your own Web Pages that are not Members Only, go for members too. Members keep the member portal. Clear it to open the website."
-msgstr "新站点默认勾选此项，适用于有自己网站的教会。此时未登录的来访者只能看到登录页面。关于教会的页面，以及您自己设置的非仅限会友的网站网页，也会对会友关闭。会友仍可使用会友门户。取消勾选即可开放网站。"
 
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:5
@@ -8374,6 +8357,11 @@ msgid "A person must meet every restriction set. Leave a field blank for no rest
 msgstr ""
 
 #. Description of a DocType
+#: churchit/cit_ministries/doctype/cit_event_attendance/cit_event_attendance.json:5
+msgid "A person on an Event's attendance, and how they took part."
+msgstr "聚会出席记录中的一个人，以及其参与方式。"
+
+#. Description of a DocType
 #: churchit/cit_operations/doctype/cit_meeting_attendee/cit_meeting_attendee.json:4
 msgid "A person who attended a meeting."
 msgstr "参加了会议的人。"
@@ -8446,9 +8434,9 @@ msgid "A prayer request chosen for printing in a Bulletin."
 msgstr "选中打印在周报中的代祷事项。"
 
 #. Description of a DocType
-#: churchit/cit_communications/doctype/cit_slide/cit_slide.json:4
-msgid "A presentation slide to be displayed in the Church"
-msgstr "在教会中显示的演示幻灯片"
+#: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:6
+msgid "A prayer that someone wrote or spoke, and what they prayed for."
+msgstr "某人写下或说出的祷告，以及为何事祷告。"
 
 #. Description of a DocType
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:6
@@ -8489,9 +8477,14 @@ msgid "A reason the church contacts people, such as Church News or Pastoral Care
 msgstr "教会联系人员的原因，如教会消息或牧养关怀，使一个人可以同意其中一种而不同意另一种。"
 
 #. Description of a DocType
-#: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:6
-msgid "A recorded prayer, written or spoken"
-msgstr "一次记录下来的祷告，书面或口头均可"
+#: churchit/cit_operations/doctype/cit_task_item/cit_task_item.json:5
+msgid "A record that a Task is about, and whether that part is done."
+msgstr "任务所涉及的记录，以及这一部分是否已完成。"
+
+#. Description of a DocType
+#: churchit/cit_ministries/doctype/cit_event_association/cit_event_association.json:4
+msgid "A record that an Event is linked to, such as a Ministry or a Fund."
+msgstr "聚会所关联的记录，例如事工或基金。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "A recurring event gives its limits to each occurrence. You cannot check in to the template of a recurring event: the station shows only its dates."
@@ -8503,19 +8496,14 @@ msgid "A reference that is not in the Bible is outlined in red with the reason, 
 msgstr "不在圣经中的经文出处会以红框标出，并说明原因，例如“马可福音16章有20节”，在您改正之前不能保存该记录。把鼠标指向经文出处，即可阅读教会默认译本中的经文。指定了自己译本的讲道幻灯片或背经经文段落会显示该译本。"
 
 #. Description of a DocType
-#: churchit/cit_operations/doctype/cit_task_item/cit_task_item.json:5
-msgid "A reference to a document in the Church App that is part of a Church Task"
-msgstr "教会应用中属于某个教会任务的记录引用"
-
-#. Description of a DocType
 #: churchit/cit_people/doctype/cit_person_relationship/cit_person_relationship.json:4
 msgid "A relationship to a person in another household, such as a grandparent."
 msgstr "与另一个家庭中某人的关系，例如祖父母。"
 
 #. Description of a DocType
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:5
-msgid "A request for financial support for a person or family"
-msgstr "为人员或家庭提出的经济帮助申请"
+msgid "A request for financial help for a person or family."
+msgstr "为个人或家庭申请经济帮助。"
 
 #. Description of a DocType
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:6
@@ -8651,11 +8639,6 @@ msgid "A sign-up with no Person needs the registrant's name and email."
 msgstr "没有关联人员的报名需要填写报名人的姓名和电子邮箱。"
 
 #. Description of a DocType
-#: churchit/cit_people/doctype/cit_life_event/cit_life_event.json:4
-msgid "A significant life event for a Person (birth, baptism, marriage, death, salvation). Embedded as a child table on Person.life_events."
-msgstr "人员的一项人生大事（出生、受洗、结婚、去世、得救）。以子表形式嵌入在Person.life_events中。"
-
-#. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_counseling_session/cit_counseling_session.json:4
 msgid "A single counseling session within a Counseling Case."
 msgstr "辅导个案中的一次辅导会谈。"
@@ -8669,11 +8652,6 @@ msgstr "人员的技能、兴趣或属灵恩赐。"
 #: churchit/cit_people/doctype/cit_skill/cit_skill.json:5
 msgid "A skill, interest or spiritual gift that a person can have. The list is shared by every church."
 msgstr "一个人可以有的技能、兴趣或属灵恩赐。所有教会共用这份列表。"
-
-#. Description of a DocType
-#: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:5
-msgid "A slide in a Sermon: a document from the Church App, or a passage of Scripture"
-msgstr "讲道中的一张幻灯片：来自教会应用的一条记录，或一段经文"
 
 #. Description of the 'Smart List' (Link) field in DocType 'Cit Email'
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:125
@@ -8875,7 +8853,7 @@ msgstr "AI只为所有人都能打开的已发布页面起草替代文字和描�
 msgid "AI explains only churchit's script reports."
 msgstr "AI只解读Churchit的脚本报表。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:295
+#: frontend/src/pages/household/PersonalDetailsPage.vue:316
 msgid "AI features"
 msgstr "AI功能"
 
@@ -8973,8 +8951,8 @@ msgstr "API密钥"
 #. Description of the 'Warning: No Switch Stops Every Use of AI' (Section
 #. Break) field in DocType 'Cit AI Settings'
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:163
-msgid "API keys, copy and paste, other apps' AI and browser assistants."
-msgstr "API密钥、复制粘贴、其他应用的AI以及浏览器助手。"
+msgid "API keys, copy and paste, other apps' AI and browser assistants still work."
+msgstr "API密钥、复制粘贴、其他应用的AI和浏览器助手仍然可以使用。"
 
 #. Option for the 'Key' (Select) field in DocType 'Cit Event Schedule'
 #. Option for the 'Default Key' (Select) field in DocType 'Cit Song'
@@ -9893,10 +9871,6 @@ msgstr "所有代祷事项"
 msgid "All sermons"
 msgstr "所有讲道"
 
-#: churchit/www/statements.html:36
-msgid "All statements"
-msgstr "所有奉献明细"
-
 #. Label of the alergies (Data) field in DocType 'Cit Person'
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_ministries/page/check_in/check_in.js:527
@@ -10057,8 +10031,7 @@ msgstr "修订自(上一版单据编号)"
 #: churchit/cit_finances/report/person_donations/person_donations.py:36
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:44
 #: churchit/templates/includes/giving_statement_body.html:39
-#: churchit/www/give.html:39 churchit/www/statements.html:40
-#: frontend/src/pages/care/AlmsRequestSheet.vue:15
+#: churchit/www/give.html:39 frontend/src/pages/care/AlmsRequestSheet.vue:15
 #: frontend/src/pages/giving/PledgeSheet.vue:40
 #: frontend/src/pages/giving/PledgeSheet.vue:41
 msgid "Amount"
@@ -10166,6 +10139,11 @@ msgstr "支付网关已扣款的一条在线奉献记录有相同的金额、日
 msgid "An address push services can write to, such as mailto:office@example.org."
 msgstr "推送服务可以联系的地址，例如mailto:office@example.org."
 
+#. Description of a DocType
+#: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:6
+msgid "An agency that sends missionaries and supports them on the field."
+msgstr "差派宣教士并在禾场上支持他们的机构。"
+
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Event Sign-Up
 #. Discount'
 #: churchit/cit_ministries/doctype/cit_event_sign_up_discount/cit_event_sign_up_discount.json:40
@@ -10178,8 +10156,8 @@ msgstr "有一个答案指向的人不在此报名的参加者中。"
 
 #. Description of a DocType
 #: churchit/cit_setup/doctype/cit_question_answer/cit_question_answer.json:4
-msgid "An answer to a question of a Question Set, kept on the record it was asked for"
-msgstr "对问题集中某个问题的回答，保存在提问所针对的记录上"
+msgid "An answer to one question of a Question Set, kept on the record that asked it."
+msgstr "对问题集中一个问题的回答，保存在提出该问题的记录上。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -10204,10 +10182,11 @@ msgstr "教会资产是教会拥有并想要追踪的物品，例如投影仪、
 msgid "An assignment cannot change the assignment it replaces."
 msgstr "服事安排不能更改它所接替的服事安排。"
 
-#. Description of a DocType
-#: churchit/cit_finances/doctype/cit_budget_line/cit_budget_line.json:4
-msgid "An budgeted amount for a given expense type"
-msgstr "某一支出类型的预算金额"
+#. Description of the 'Recording' (Attach) field in DocType 'Cit Sermon
+#. Presentation'
+#: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:46
+msgid "An audio or video recording of the sermon."
+msgstr "讲道的音频或视频录制。"
 
 #. Description of the Onboarding Step 'Events'
 #: churchit/cit_setup/onboarding_step/church_event/church_event.json:5
@@ -11968,7 +11947,7 @@ msgstr "您能服事吗？"
 #: frontend/src/pages/groups/AddFileSheet.vue:78
 #: frontend/src/pages/groups/AttendanceSheet.vue:57
 #: frontend/src/pages/groups/MessageSheet.vue:50
-#: frontend/src/pages/household/PersonalDetailsPage.vue:332
+#: frontend/src/pages/household/PersonalDetailsPage.vue:357
 #: frontend/src/pages/household/components/AddChildSheet.vue:63
 #: frontend/src/pages/serving/AssignmentActions.vue:67
 #: frontend/src/pages/serving/AssignmentActions.vue:99
@@ -12312,12 +12291,6 @@ msgstr "章"
 msgid "Charts and recordings for rehearsal. The team of an event with this song sees them on the Ministry Team page."
 msgstr "供排练用的谱和录音。在含此诗歌的聚会中服事的团队，可以在事工团队页面上看到它们。"
 
-#. Description of the 'Warning: Turning AI On Starts Flow's Agents at Once'
-#. (Section Break) field in DocType 'Cit AI Settings'
-#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:139
-msgid "Chats and triggers start at once, and frappe/Flow can change what you can."
-msgstr "聊天和触发器会立即启动，frappe/Flow可以更改您能更改的内容。"
-
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
 #: churchit/cit_finances/print_format/collection_count_sheet/collection_count_sheet.json:25
@@ -12416,8 +12389,8 @@ msgstr "使用前请先检查。没有发送任何内容。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "Check it with docker compose exec backend bench flow-server status. The self-hosting guide in the Churchit repository has more. A model on the same machine, such as Ollama, must listen on an address that the container can reach: localhost inside the container means the container itself."
-msgstr "检查方法：运行docker compose exec backend bench flow-server status。Churchit代码仓库中的自托管指南有更多信息。同一台机器上的模型（例如Ollama）必须在容器可以访问的地址上监听：容器内的localhost指的是容器本身。"
+msgid "Check it with <code>docker compose exec backend bench flow-server status</code>. The self-hosting guide in the Churchit repository has more. A model on the same machine, such as Ollama, must listen on an address that the container can reach: localhost inside the container means the container itself."
+msgstr "检查方法：运行<code>docker compose exec backend bench flow-server status</code>。Churchit代码仓库中的自托管指南有更多信息。同一台机器上的模型（例如Ollama）必须在容器可以访问的地址上监听：容器内的localhost指的是容器本身。"
 
 #: churchit/cit_ministries/page/check_in/check_in.js:752
 msgid "Check out"
@@ -12788,12 +12761,12 @@ msgid "Choose a person"
 msgstr "选择人员"
 
 #: frontend/src/pages/household/HouseholdPage.vue:281
-#: frontend/src/pages/household/PersonalDetailsPage.vue:458
+#: frontend/src/pages/household/PersonalDetailsPage.vue:484
 msgid "Choose a picture under 5 MB."
 msgstr "请选择一张小于5 MB的图片。"
 
 #: frontend/src/pages/household/HouseholdPage.vue:280
-#: frontend/src/pages/household/PersonalDetailsPage.vue:457
+#: frontend/src/pages/household/PersonalDetailsPage.vue:483
 msgid "Choose a picture."
 msgstr "请选择一张图片。"
 
@@ -13730,7 +13703,7 @@ msgstr ""
 msgid "Church positions printed in the leadership section, in this order, with the people who currently hold them."
 msgstr "按此顺序打印在领导层栏目中的教会岗位，以及目前担任这些岗位的人员。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:314
+#: frontend/src/pages/household/PersonalDetailsPage.vue:336
 msgid "Church staff still read your details in the church's system, and staff who use an AI chat or their own AI app read what their rights allow."
 msgstr "教会同工仍会在教会系统中查看您的信息，使用AI聊天或自己的AI应用的同工也可以读取其权限允许的内容。"
 
@@ -15514,11 +15487,6 @@ msgstr "联系我们"
 msgid "Content"
 msgstr "内容"
 
-#. Description of the 'Content' (Text Editor) field in DocType 'Cit Letter'
-#: churchit/cit_communications/doctype/cit_letter/cit_letter.json:75
-msgid "Content of letter (if not sent as a file)"
-msgstr "信件内容（未以文件发送时）"
-
 #: churchit/public/js/login_portal_button.js:17
 msgid "Continue to Desk"
 msgstr ""
@@ -15529,7 +15497,6 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:10
-#: churchit/www/statements.html:40
 msgid "Contribution Statement"
 msgstr "奉献明细"
 
@@ -15542,7 +15509,6 @@ msgstr "奉献款"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:16
-#: churchit/www/statements.html:40
 msgid "Contributions of"
 msgstr "奉献者"
 
@@ -15979,7 +15945,6 @@ msgstr "数据导入"
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:21
 #: churchit/templates/includes/giving_statement_body.html:35
 #: churchit/templates/print_formats/contact_verification_cards.html:99
-#: churchit/www/statements.html:40
 msgid "Date"
 msgstr "日期"
 
@@ -18521,6 +18486,12 @@ msgstr "Flow User和系统管理员。系统管理员在该人员的用户记录
 msgid "Flow chats ask before changes"
 msgstr "Flow聊天在更改前询问"
 
+#. Description of the 'Warning: Turning AI On Starts Flow's Agents at Once'
+#. (Section Break) field in DocType 'Cit AI Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:139
+msgid "Flow chats start at once, and its assistant can change what each person can."
+msgstr "Flow聊天会立即开始，其助手可以更改每个人有权更改的内容。"
+
 #: churchit/ai/flow_switch.py:243
 #, python-brace-format
 msgid "Flow copies the content fields of each {0} record that this source reads, and everyone who uses an agent with this knowledge can read them, whatever their own permissions. Flow also sends the text to the embedding model. Set Roles on each agent that has this knowledge, so that only the right people can use it. A sub-agent works for everyone who can use the agent that has it, so set Roles on that agent too."
@@ -19003,7 +18974,6 @@ msgstr "全名"
 #: churchit/cit_finances/report/person_donations/person_donations.py:27
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:125
 #: churchit/templates/includes/giving_statement_body.html:37
-#: churchit/www/statements.html:40
 msgid "Fund"
 msgstr "基金"
 
@@ -19309,7 +19279,6 @@ msgstr "已同意"
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:33
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:36
-#: churchit/www/statements.html:40
 msgid "Given By"
 msgstr "奉献者"
 
@@ -19354,6 +19323,7 @@ msgstr "为您的教会提供一个网站，包含活动、讲道和奉献页面
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics.json:94
 #: churchit/cit_website/portal_home.py:51
 #: frontend/src/pages/giving/PledgesPage.vue:2
+#: frontend/src/pages/giving/StatementPage.vue:4
 #: frontend/src/pages/giving/StatementsPage.vue:3
 msgid "Giving"
 msgstr "奉献"
@@ -19377,10 +19347,11 @@ msgstr "奉献设置决定公开的/give网页所用的支付网关、基金和�
 
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:160
-#: churchit/cit_website/pages.py:73 churchit/www/statements.html:3
-#: churchit/www/statements.py:27 frontend/src/pages/giving/StatementsPage.vue:3
+#: churchit/cit_website/pages.py:73
+#: frontend/src/pages/giving/StatementPage.vue:5
+#: frontend/src/pages/giving/StatementsPage.vue:3
 #: frontend/src/pages/giving/StatementsPage.vue:7
-#: frontend/src/pages/giving/routes.ts:7
+#: frontend/src/pages/giving/routes.ts:7 frontend/src/pages/giving/routes.ts:8
 msgid "Giving Statements"
 msgstr "奉献明细"
 
@@ -19882,7 +19853,7 @@ msgstr "不在通讯录和周报中显示"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:248
-#: frontend/src/pages/household/PersonalDetailsPage.vue:270
+#: frontend/src/pages/household/PersonalDetailsPage.vue:276
 msgid "Hide me from the member directory"
 msgstr "在会友通讯录中隐藏我"
 
@@ -20102,7 +20073,6 @@ msgstr "选择“家庭”时，会把家庭中每个人的奉献合并到一份
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:28
-#: churchit/www/statements.html:40
 msgid "Household statement"
 msgstr "家庭奉献明细"
 
@@ -20927,16 +20897,6 @@ msgstr "项目类型"
 msgid "Items that are needed for an 'Event'. People can sign up for these items via an 'Event Sign-Up'."
 msgstr "某个“聚会”所需的项目。人们可以通过“聚会报名”报名这些项目。"
 
-#. Description of the 'Sign-Up Items' (Table) field in DocType 'Cit Event'
-#: churchit/cit_ministries/doctype/cit_event/cit_event.json:635
-msgid "Items that are needed for the event. People can sign up to bring items via 'Event Sign-Up'"
-msgstr "聚会需要的物品。人们可以通过“聚会报名”报名带来物品"
-
-#. Description of a DocType
-#: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:5
-msgid "Items that make up an event schedule"
-msgstr "组成聚会流程的项目"
-
 #. Description of a DocType
 #: churchit/cit_operations/doctype/cit_asset/cit_asset.json:7
 msgid "Items that the church owns, such as appliances and equipment."
@@ -21435,13 +21395,13 @@ msgstr "退出小组"
 msgid "Leave it empty on a site with one church."
 msgstr "只有一个教会的站点请留空。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:311
+#: frontend/src/pages/household/PersonalDetailsPage.vue:333
 msgid "Leave me out of the church's AI features"
 msgstr "将我排除在教会的AI功能之外"
 
 #. Description of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
-#: frontend/src/pages/household/PersonalDetailsPage.vue:272
+#: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "不要把我列入会友通讯录、印刷版教会通讯录，以及周报中的生日和结婚纪念日。"
 
@@ -22676,7 +22636,6 @@ msgstr "消息"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:38
-#: churchit/www/statements.html:40
 msgid "Method"
 msgstr "方法"
 
@@ -22955,11 +22914,6 @@ msgstr "宣教士状态"
 msgid "Missionary of the Week"
 msgstr "本周宣教士"
 
-#. Description of a DocType
-#: churchit/cit_missions/doctype/cit_missionary_agency/cit_missionary_agency.json:6
-msgid "Missionary support entities that aid in the sending of missionaries"
-msgstr "协助差派宣教士的宣教支持机构"
-
 #. Title of a Sidebar
 #. Name of a Workspace
 #. Label of the enable_missions (Check) field in DocType 'Cit Features'
@@ -23166,7 +23120,7 @@ msgstr "音乐"
 msgid "My Assignments"
 msgstr "分配给我的"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:426
+#: frontend/src/pages/household/PersonalDetailsPage.vue:452
 #: frontend/src/pages/household/routes.ts:11
 msgid "My Details"
 msgstr "我的资料"
@@ -23727,7 +23681,6 @@ msgstr "未找到此奉献款的已完成付款。"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:67
-#: churchit/www/statements.html:40
 msgid "No contributions were recorded for this period."
 msgstr "此期间没有奉献记录。"
 
@@ -24420,12 +24373,6 @@ msgstr "关闭"
 msgid "Off by default. Emails each giver a receipt. Needs an outgoing Email Account."
 msgstr "默认关闭。用邮件给每位奉献者发送收据。需要一个发件电子邮箱帐号。"
 
-#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
-#. Settings'
-#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:58
-msgid "Off: MCP stays closed. API keys and connected apps still reach the REST API."
-msgstr "关闭：MCP保持关闭。API密钥和已连接的应用仍可访问REST API。"
-
 #. Label of the offer_fee_cover (Check) field in DocType 'Cit Giving Gateway'
 #: churchit/cit_finances/doctype/cit_giving_gateway/cit_giving_gateway.json:62
 msgid "Offer Fee Cover"
@@ -24596,6 +24543,11 @@ msgid "One answer to a Question Set published as a form, from the website."
 msgstr "问题集作为表单发布后，从网站收到的一份回答。"
 
 #. Description of a DocType
+#: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:6
+msgid "One belief of the church, as it appears in its statement of faith."
+msgstr "教会的一条信仰，与其信仰宣言中的表述一致。"
+
+#. Description of a DocType
 #: churchit/cit_communications/doctype/cit_push_subscription/cit_push_subscription.json:5
 msgid "One browser that allowed notifications from the member app. A member sees only their own; a browser that the push service no longer knows is deleted."
 msgstr "一个允许会友应用发送通知的浏览器。会友只能看到自己的记录；推送服务不再识别的浏览器会被删除。"
@@ -24624,6 +24576,11 @@ msgstr "人员、家庭或宣教士的一个电子邮箱。"
 #: churchit/cit_finances/doctype/cit_donation/cit_donation.json:5
 msgid "One gift in a collection: who gave it, how much, to which fund and how it was paid."
 msgstr "奉献批次中的一笔奉献款：由谁奉献、金额多少、给哪个基金以及付款方式。"
+
+#. Description of a DocType
+#: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:5
+msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
+msgstr "聚会流程中的一项，例如诗歌、读经或讲道。"
 
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
 #. Attendee'
@@ -24686,6 +24643,16 @@ msgstr "每笔奉献款一行。匿名现金请将“人员”留空。一张支
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:5
 msgid "One run of a follow-up workflow action on a card. A run is kept so that the action never runs twice for the same event."
 msgstr "跟进流程动作在一张卡片上的一次执行。保留执行记录，是为了让同一事件不会使该动作执行两次。"
+
+#. Description of a DocType
+#: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:5
+msgid "One slide of a Sermon: a record from Churchit, or a passage of Scripture."
+msgstr "讲道的一张幻灯片：Churchit中的一条记录，或一段经文。"
+
+#. Description of a DocType
+#: churchit/cit_communications/doctype/cit_slide/cit_slide.json:4
+msgid "One slide of a song's words, with an optional background picture."
+msgstr "一张歌词幻灯片，可以加背景图片。"
 
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:155
 #, python-brace-format
@@ -27104,7 +27071,8 @@ msgstr "主要联系人"
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.js:54
 #: churchit/cit_people/page/rolodex/rolodex.js:1089
 #: churchit/cit_people/page/rolodex/rolodex.js:1115 churchit/www/sermon.html:43
-#: churchit/www/statements.html:37
+#: frontend/src/pages/giving/StatementPage.vue:14
+#: frontend/src/pages/giving/StatementPage.vue:25
 msgid "Print"
 msgstr "打印"
 
@@ -29029,11 +28997,11 @@ msgid "Sample Data"
 msgstr "示例数据"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:165
+#: churchit/setup/sample_data.py:167
 msgid "Sample data has been created."
 msgstr "示例数据已创建。"
 
-#: churchit/setup/sample_data.py:177
+#: churchit/setup/sample_data.py:179
 msgid "Sample data has been removed."
 msgstr "示例数据已删除。"
 
@@ -29063,7 +29031,7 @@ msgstr "星期六"
 #: churchit/cit_people/page/rolodex/rolodex.js:1135
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:10
 #: frontend/src/pages/giving/PledgeSheet.vue:57
-#: frontend/src/pages/household/PersonalDetailsPage.vue:341
+#: frontend/src/pages/household/PersonalDetailsPage.vue:366
 #: frontend/src/pages/serving/FrequencyRow.vue:18
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Save"
@@ -29509,12 +29477,6 @@ msgstr "发送申请"
 msgid "Send the new person's details as a set of fields."
 msgstr "请以一组字段的形式发送新人员的详细信息。"
 
-#. Description of the 'Look Up Addresses for the Map' (Check) field in DocType
-#. 'Cit People Settings'
-#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:108
-msgid "Send the text of each new or changed church address, without a name, to the OpenStreetMap search service (Nominatim), so it shows on the Map of Addresses. Addresses linked to other records, such as ERPNext customers, suppliers or companies, are never sent. Turn this off to keep every address on this site. Addresses not on the map yet then stay off it."
-msgstr "将每个新增或更改的教会地址文本（不含姓名）发送给OpenStreetMap搜索服务（Nominatim），使其显示在地址地图上。关联到其他记录的地址（例如ERPNext的客户、供应商或公司）从不发送。关闭此项可让所有地址只保留在本站点。此后，尚未在地图上的地址将不会出现在地图上。"
-
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:233
 #, python-brace-format
 msgid "Send this email to {0} at {1}?"
@@ -29547,6 +29509,12 @@ msgstr "发送中"
 #: churchit/cit_ministries/doctype/cit_ministry_team_assignment/cit_ministry_team_assignment_list.js:13
 msgid "Sending..."
 msgstr "发送中……"
+
+#. Description of the 'Look Up Addresses for the Map' (Check) field in DocType
+#. 'Cit People Settings'
+#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:108
+msgid "Sends the text of each new or changed church address, without a name, to OpenStreetMap's search service (Nominatim), so that the address can show on the Map of Addresses. Addresses of other records, such as ERPNext customers, suppliers or companies, are never sent. Turn this off to keep every address on this site. An address that is not on the map yet then stays off it."
+msgstr "将每个新增或更改的教会地址文本（不含姓名）发送给OpenStreetMap搜索服务（Nominatim），使该地址能显示在地址地图上。其他记录的地址（例如ERPNext的客户、供应商或公司）从不发送。关闭此项可让所有地址只保留在本站点。此后，尚未在地图上的地址将不会出现在地图上。"
 
 #. Label of the sensitive (Check) field in DocType 'Cit Missionary'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:270
@@ -29761,15 +29729,6 @@ msgstr "设置电子邮箱帐号"
 msgid "Set Up Meetings"
 msgstr "安排聚会"
 
-#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Email
-#. Address'
-#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Phone
-#. Number'
-#: churchit/cit_people/doctype/cit_email_address/cit_email_address.json:69
-#: churchit/cit_people/doctype/cit_phone_number/cit_phone_number.json:87
-msgid "Set automatically to the doctype of the record this row is on."
-msgstr "自动设置为这一行所在记录的单据类型。"
-
 #. Description of the 'Person' (Link) field in DocType 'Cit Online Donation'
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.json:81
 msgid "Set automatically when the giver is logged in. Blank for anonymous gifts."
@@ -29957,11 +29916,6 @@ msgstr "与教会分享"
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "Share With Church does not publish the letter anywhere. Letters are for the church office only, and no web page shows them. The box puts the letter on these to-do lists:"
 msgstr "“与教会分享”不会在任何地方发布信件。信件只供教会办公室使用，没有任何网页会显示它们。这个勾选框会把信件放到以下待办列表中："
-
-#. Paragraph text in the Manual: Communications Workspace
-#: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "Share With Church publishes nothing. No web page shows letters. The box only puts the letter on the <b>Letters To Be Shared</b> report (in the sidebar and on the workspace), which lists the letters with Share With Church ticked and no Shared Date. When you fill in the Shared Date, the letter leaves the report. Private letters are never on it. Missionary Letters and Person Letters (in the Letters folder) list all letters."
-msgstr "“与教会分享”不会发布任何内容。没有网页显示信件。这个勾选框只是把信件放到<b>待分享的信件</b>报表中（在侧边栏和工作区中），该报表列出勾选了“与教会分享”且没有分享日期的信件。填写分享日期后，信件就离开该报表。私密信件永远不会出现在其中。宣教士信件和人员信件（在“信件”文件夹中）列出所有信件。"
 
 #: frontend/src/pages/care/PrayerRequestSheet.vue:5
 #: frontend/src/pages/home/HomePage.vue:15
@@ -30173,13 +30127,13 @@ msgstr "显示公开网站"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:288
-#: frontend/src/pages/household/PersonalDetailsPage.vue:435
+#: frontend/src/pages/household/PersonalDetailsPage.vue:461
 msgid "Show address"
 msgstr "显示地址"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:328
-#: frontend/src/pages/household/PersonalDetailsPage.vue:436
+#: frontend/src/pages/household/PersonalDetailsPage.vue:462
 msgid "Show birthday (day and month)"
 msgstr "显示生日（日和月）"
 
@@ -30189,7 +30143,7 @@ msgstr "显示更早的记录"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:274
-#: frontend/src/pages/household/PersonalDetailsPage.vue:433
+#: frontend/src/pages/household/PersonalDetailsPage.vue:459
 msgid "Show email"
 msgstr "显示邮箱"
 
@@ -30227,7 +30181,7 @@ msgstr "出示我们的通行证"
 
 #. Label of a field in the update-your-details Web Form
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:314
-#: frontend/src/pages/household/PersonalDetailsPage.vue:434
+#: frontend/src/pages/household/PersonalDetailsPage.vue:460
 msgid "Show phone"
 msgstr "显示电话"
 
@@ -30606,8 +30560,8 @@ msgstr "暂缓至"
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "So Churchit blocks the records that hold data about people. <b>Blocked from Flow Knowledge</b>, in the Flow Knowledge part of AI Settings, lists the DocTypes that a knowledge source may not read: the Churchit records about people, such as Person, Family, Prayer Request, Counseling Case, Counseling Session and Donation, and Frappe's Access Log, Activity Log, Address, Comment, Communication, Contact, Data Import Log, Deleted Document, Email Group Member, Email Queue, Error Log, Event, File, Notification Log, ToDo, User and Version, with their child tables. On a site with Flow, it also holds Flow's own records of chats and knowledge: Flow Agent Memory, Flow Knowledge Chunk, Flow Run, Flow Session, Flow Session Attachment and Flow Session Message."
-msgstr "因此Churchit会屏蔽包含人员数据的记录。AI设置中Flow知识部分的<b>从Flow知识中屏蔽</b>列出了知识来源不得读取的单据类型：Churchit中关于人员的记录，例如人员、家庭、代祷事项、辅导个案、辅导会谈和奉献记录，以及Frappe的访问记录、用户操作日志、地址、评论、沟通、联系人、数据导入日志、已删除单据、电子邮件组成员、电子邮件队列、错误日志、事件、文件、通知日志、待办、用户和版本，连同它们的子表。在装有Flow的站点上，它还包括Flow自己的聊天和知识记录：Flow Agent Memory、Flow Knowledge Chunk、Flow Run、Flow Session、Flow Session Attachment和Flow Session Message。"
+msgid "So Churchit blocks the records that hold data about people. <b>Blocked from Flow Knowledge</b>, in the Flow Knowledge part of AI Settings, lists the DocTypes that a knowledge source may not read."
+msgstr "因此Churchit会屏蔽包含人员数据的记录。AI设置中Flow知识部分的<b>从Flow知识中屏蔽</b>列出了知识来源不得读取的单据类型。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -30773,11 +30727,6 @@ msgstr "转出基金和转入基金必须不同。"
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:161
 msgid "Spam"
 msgstr "垃圾信息"
-
-#. Description of a DocType
-#: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:6
-msgid "Specific beliefs of the church"
-msgstr "教会的具体信条"
 
 #. Group in Cit Fund's connections
 #. Group in Cit Ministry's connections
@@ -31567,7 +31516,6 @@ msgstr "税号"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:7
-#: churchit/www/statements.html:40
 #, python-brace-format
 msgid "Tax ID: {0}"
 msgstr "税号：{0}"
@@ -32456,6 +32404,11 @@ msgstr "教会给这条记录发邮件时使用的地址。"
 msgid "The amount being requested."
 msgstr "申请的金额。"
 
+#. Description of a DocType
+#: churchit/cit_finances/doctype/cit_budget_line/cit_budget_line.json:4
+msgid "The amount budgeted for one expense type."
+msgstr "为一种支出类型编列的预算金额。"
+
 #: churchit/www/register.html:106
 #, python-brace-format
 msgid "The amount due is {0}, after a discount of {1}."
@@ -32687,7 +32640,7 @@ msgstr "共享此记录的教会。如果关闭共享，此记录将归还给该
 msgid "The church uses AI now."
 msgstr "教会目前使用AI。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:298
+#: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "教会的系统可以使用AI协助同工：简报、备注草稿、报表说明，以及对新请求的建议。"
 
@@ -32918,6 +32871,11 @@ msgstr "表单顶部显示一条彩色提示，说明该宣教士是否已发布
 msgid "The fund reports are in the <b>Fund Activity</b> folder: Fund Balances, Fund Transactions, Transactions by Date, Fund Goals (the funds with a goal, with what is left to raise) and the <b>Fund Goals Dashboard</b>, which shows the balance of each fund and the progress toward each goal."
 msgstr "基金报表在<b>基金动态</b>文件夹中：基金余额、基金流水、按日期列出的流水、基金目标（有目标的基金，以及尚需筹集的金额）和<b>基金目标数据面板</b>，后者显示每个基金的余额和每个目标的进度。"
 
+#. Description of the 'Fund' (Link) field in DocType 'Cit Expense Type'
+#: churchit/cit_finances/doctype/cit_expense_type/cit_expense_type.json:79
+msgid "The fund that expenses of this type are paid from."
+msgstr "支付此类支出的基金。"
+
 #. Description of the 'Fund' (Link) field in DocType 'Cit Question Set'
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:121
 msgid "The fund that form payments go to."
@@ -32932,11 +32890,6 @@ msgstr "接收此认献计划奉献款的基金。"
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:591
 msgid "The fund that sign-up payments go to. An event with a price needs one."
 msgstr "报名付款转入的基金。有价格的聚会需要设置此基金。"
-
-#. Description of the 'Fund' (Link) field in DocType 'Cit Expense Type'
-#: churchit/cit_finances/doctype/cit_expense_type/cit_expense_type.json:79
-msgid "The fund which this type of expense will reduce"
-msgstr "此类支出将减少的基金"
 
 #. Description of the 'Payment' (Section Break) field in DocType 'Cit Online
 #. Donation'
@@ -33041,6 +32994,15 @@ msgstr "答案的种类：一行文字、一段文字、从列表中选择一项
 msgid "The kind of prayer request: for example Praise, Health or Salvation."
 msgstr "代祷事项的种类：例如赞美、健康或得救。"
 
+#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Email
+#. Address'
+#. Description of the 'Shared From Type' (Link) field in DocType 'Cit Phone
+#. Number'
+#: churchit/cit_people/doctype/cit_email_address/cit_email_address.json:69
+#: churchit/cit_people/doctype/cit_phone_number/cit_phone_number.json:87
+msgid "The kind of record that Shared From names. Churchit fills it in."
+msgstr "共享自所指记录的类型。由Churchit填写。"
+
 #. Description of the 'Slide Type' (Link) field in DocType 'Cit Sermon Slide'
 #: churchit/cit_study/doctype/cit_sermon_slide/cit_sermon_slide.json:24
 msgid "The kind of record the slide shows. Leave blank for a Scripture slide."
@@ -33086,6 +33048,11 @@ msgstr "折扣适用的最后一天。"
 msgid "The last eight weeks"
 msgstr "最近八周"
 
+#. Description of the 'Content' (Text Editor) field in DocType 'Cit Letter'
+#: churchit/cit_communications/doctype/cit_letter/cit_letter.json:75
+msgid "The letter's text, when it is not attached as a file."
+msgstr "信件的正文，用于未以文件形式附加的信件。"
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "The link records a new yes for each email purpose that the person allows, and the next reminder comes two years later. If the person does nothing, Churchit does not ask again until they next change their choices. To ask after a different time, change <b>Days Before or After</b> on your copy. People who said no last, and people who have died, get no reminder."
@@ -33113,6 +33080,11 @@ msgstr "列表显示每张联络卡的状态：<b>新建</b>（直到Churchit找
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
 msgid "The list shows each passage under <b>Learning</b> until its progress reaches 100%. Only Type can take a passage to 100%. Blur stops at 99%. At 100% the passage moves to <b>Memorized</b>. A mistake later takes it back to Learning, so keep practicing."
 msgstr "列表在<b>背诵中</b>下显示每段经文，直到其进度达到100%。只有“类型”模式（逐字输入）能使经文达到100%。“模糊”模式最多到99%。达到100%时，经文会移到<b>已背熟</b>下。之后出错会让它回到“背诵中”，所以请继续练习。"
+
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "The list starts with the Churchit records about people, such as Person, Family, Prayer Request, Counseling Case, Counseling Session and Donation, and Frappe's Access Log, Activity Log, Address, Comment, Communication, Contact, Data Import Log, Deleted Document, Email Group Member, Email Queue, Error Log, Event, File, Notification Log, ToDo, User and Version, with their child tables. On a site with Flow, it also holds Flow's own records of chats and knowledge: Flow Agent Memory, Flow Knowledge Chunk, Flow Run, Flow Session, Flow Session Attachment and Flow Session Message."
+msgstr "该列表首先包括Churchit中关于人员的记录，例如人员、家庭、代祷事项、辅导个案、辅导会谈和奉献记录，以及Frappe的访问记录、用户操作日志、地址、评论、沟通、联系人、数据导入日志、已删除单据、电子邮件组成员、电子邮件队列、错误日志、事件、文件、通知日志、待办、用户和版本，连同它们的子表。在装有Flow的站点上，它还包括Flow自己的聊天和知识记录：Flow Agent Memory、Flow Knowledge Chunk、Flow Run、Flow Session、Flow Session Attachment和Flow Session Message。"
 
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:264
 msgid "The list starts with the recommended DocTypes: the Churchit and Frappe records that hold data about people, and Flow's own records of chats and knowledge. You can remove a DocType or add one. A source on a Churchit or recommended DocType that is not in the list saves, with a warning. A source on any other DocType saves with no warning, so add each DocType that holds data about people, such as those of other apps. The Use the Recommended List button adds back each recommended DocType that is missing, and keeps the ones you added. Press it again after each update of Churchit or Frappe."
@@ -33222,6 +33194,11 @@ msgstr "此人每月在此服事的最多次数。0表示不限。"
 msgid "The name a guest typed. A sign-up with no Person needs it."
 msgstr "访客输入的姓名。没有关联人员的报名需要填写此项。"
 
+#. Description of the 'Position' (Data) field in DocType 'Cit Position Type'
+#: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:36
+msgid "The name of a position that a person can fill, such as Usher."
+msgstr "一个人可以担任的职位名称，例如招待。"
+
 #. Description of the 'Arrangement' (Data) field in DocType 'Cit Event
 #. Schedule'
 #: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:92
@@ -33232,11 +33209,6 @@ msgstr "这首诗歌的某个编配的名称。"
 #: churchit/cit_ministries/doctype/cit_song_media/cit_song_media.json:50
 msgid "The name of one of the song's arrangements. Leave empty for all of them."
 msgstr "这首诗歌某个编配的名称。留空表示适用于所有编配。"
-
-#. Description of the 'Position' (Data) field in DocType 'Cit Position Type'
-#: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:36
-msgid "The name of the position (role) that a `Person` can fulfill."
-msgstr "`Person`可以担任的岗位（角色）名称。"
 
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_check_in_tag_format/cit_check_in_tag_format.json:4
@@ -33895,7 +33867,7 @@ msgstr "已经有名为{0}的房间。请给此房间另取一个名称。"
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "没有附加条件。除了托管费用，Churchit是免费的。它的第一位开发者看到商家利用教会对组织管理的需要来牟利，心里很难过。“你们白白地得来，也要白白地舍去”（马太福音10:8）：教会可以靠自己会友的奉献和慷慨来供应自己。"
 
-#: churchit/setup/sample_data.py:152
+#: churchit/setup/sample_data.py:154
 msgid "There is no church yet. Create the church record first."
 msgstr "还没有教会。请先创建教会记录。"
 
@@ -34193,6 +34165,10 @@ msgstr "此表单未开放。"
 msgid "This gift is also on row {0}."
 msgstr "此奉献款也在第{0}行。"
 
+#: churchit/portal/giving.py:149
+msgid "This giving statement is not yours."
+msgstr "这不是您的奉献明细。"
+
 #: frontend/src/pages/groups/GroupPage.vue:237
 msgid "This group has no leader yet."
 msgstr "此小组还没有带领人。"
@@ -34432,10 +34408,6 @@ msgstr "此报表中没有您可以修正的无效电子邮箱或电话号码。
 msgid "This request is not yours."
 msgstr "这不是您的请求。"
 
-#: churchit/portal/giving.py:149
-msgid "This giving statement is not yours."
-msgstr "这不是您的奉献明细。"
-
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.js:8
 msgid "This request is private. Do not share it with the prayer team or the church."
 msgstr "此代祷事项是私密的。请不要与代祷团队或教会分享。"
@@ -34644,6 +34616,12 @@ msgstr "当小组的带领人或全体成员需要一项有效且已通过的背
 msgid "Tick this when the person needs a current, cleared Background Check to fill this position, for example to serve children. You are warned when you assign someone who has none."
 msgstr "当此人需要一项有效且已通过的背景审查才能担任此岗位时（例如服事儿童），请勾选此项。当您安排没有背景审查的人时，会收到警告。"
 
+#. Description of the 'Turn Off the Public Website' (Check) field in DocType
+#. 'Cit Features'
+#: churchit/cit_setup/doctype/cit_features/cit_features.json:142
+msgid "Tick this when your church already has a website. A new site starts with it ticked. Visitors who are not signed in then see only the login page. Members still sign in to the member portal, but the pages about the church, and your Web Pages that are not Members Only, are hidden from them too. Clear it to open the website."
+msgstr "如果教会已经有自己的网站，请勾选此项。新站点默认勾选。此时未登录的来访者只能看到登录页面。会友仍可登录会友门户，但关于教会的页面，以及非仅限会友的网站网页，也会对会友隐藏。取消勾选即可开放网站。"
+
 #. Description of the 'Contact People Only With Their Consent' (Check) field in
 #. DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:184
@@ -34679,6 +34657,11 @@ msgstr "请勾选{0}以开启AI。"
 #: churchit/cit_people/doctype/cit_phone_number/cit_phone_number.json:60
 msgid "Ticked when this number can get texts. Untick it for a landline. A new number takes this from its Phone Type."
 msgstr "此号码可以接收短信时勾选。固定电话请取消勾选。新号码从其电话类型获取此设置。"
+
+#. Paragraph text in the Manual: Communications Workspace
+#: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
+msgid "Ticking <b>Share With Church</b> does not publish a letter, and no web page shows letters. It only puts the letter on the <b>Letters To Be Shared</b> report (in the sidebar and on the workspace), the list of letters still waiting to be shared. When you have shared one, fill in its <b>Shared Date</b> and it leaves the report. Private letters are never on it. <b>Missionary Letters</b> and <b>Person Letters</b> (in the Letters folder) list every letter."
+msgstr "勾选<b>与教会分享</b>并不会发布信件，也没有网页显示信件。它只会把信件放进<b>待分享的信件</b>报表（在侧边栏和工作区中），即仍在等待分享的信件列表。分享之后，填写其<b>分享日期</b>，信件就会离开报表。私人信件从不出现在报表中。<b>宣教士信件</b>和<b>人员信件</b>（在信件文件夹中）列出所有信件。"
 
 #. Description of the 'New Numbers Receive Texts' (Check) field in DocType 'Cit
 #. Phone Type'
@@ -35159,7 +35142,6 @@ msgstr "总支出"
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/templates/includes/giving_statement_body.html:61
-#: churchit/www/statements.html:40
 msgid "Total contributions"
 msgstr "奉献总额"
 
@@ -36531,8 +36513,8 @@ msgstr "一个人或一个家庭向认献计划承诺奉献的金额。认献进
 #. Description of the 'Room Capacity' (Select) field in DocType 'Cit Check-In
 #. Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:163
-msgid "What check-in does when the rooms booked for an Event are full. Capacity is the sum of the Capacity of each Room in the Event's approved Room Bookings. Off: no check. Warn: the station shows a warning. Block: check-in is refused."
-msgstr "聚会预订的房间已满时签到如何处理。人数上限是该聚会已批准的房间预订中每个房间的人数上限之和。关闭：不检查。警告：签到站显示警告。阻止：拒绝签到。"
+msgid "What check-in does when the rooms booked for an Event are full. Off does not check, Warn shows the station a warning, and Block refuses the check-in. An Event holds as many people as the Capacity of the rooms in its approved Room Bookings, added together."
+msgstr "聚会预订的房间已满时签到如何处理。关闭表示不检查，警告表示签到站显示警告，阻止表示拒绝签到。一个聚会可容纳的人数，是其已批准房间预订中各房间人数上限的总和。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -36572,6 +36554,11 @@ msgstr "义工看到的内容"
 #: frontend/src/pages/household/PersonalDetailsPage.vue:14
 msgid "What the church keeps about you, and what other members see"
 msgstr "教会保存的您的资料，以及其他会友能看到的内容"
+
+#. Description of the 'Sign-Up Items' (Table) field in DocType 'Cit Event'
+#: churchit/cit_ministries/doctype/cit_event/cit_event.json:635
+msgid "What the event needs people to bring. People sign up for an item on their Event Sign-Up."
+msgstr "聚会需要大家带来的物品。每个人在自己的聚会报名中认领物品。"
 
 #. Description of the 'I Am' (Select) field in DocType 'Cit Connection Card'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:86
@@ -37139,6 +37126,12 @@ msgstr "AI开启而缺少这句话时，系统管理员会在AI访问面板上�
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "While AI is on, Churchit warns you, but still saves the trigger, when it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "AI开启时，如果触发器监视由访客或会友填写的记录，Churchit会警告您，但仍会保存该触发器：救济申请、关怀请求、评论、沟通、联络卡、表单回复、聚会报名、小组文件、小组加入申请、事工团队服事安排、事工团队不可服事日期、在线奉献记录、人员、祷告、代祷事项或房间预订。它们的文本中可能含有给AI的指令。"
+
+#. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
+#. Settings'
+#: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:58
+msgid "While this is off, AI apps cannot connect and Churchit's AI features stay off."
+msgstr "关闭期间，AI应用无法连接，Churchit的AI功能也保持关闭。"
 
 #: frontend/src/pages/household/components/CheckInPass.vue:71
 msgid "Who"
@@ -38070,7 +38063,7 @@ msgstr "您的教会已把其记录排除在Churchit的AI功能之外。"
 msgid "Your copy keeps its text when Churchit is updated. To get a newer text, duplicate the shipped notification again. A receipt for each giver of a collection is a setting in Giving Settings (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "Churchit更新时，您的副本会保留它的文字。如需获取更新的文字，请再次复制系统自带的通知。为奉献批次的每位奉献者发送收据，是奉献设置中的一项设置（见<a href=\"/desk/manual%3A-finances\">财务手册</a>）。"
 
-#: frontend/src/pages/household/PersonalDetailsPage.vue:492
+#: frontend/src/pages/household/PersonalDetailsPage.vue:518
 msgid "Your details were saved."
 msgstr "您的资料已保存。"
 
@@ -39668,7 +39661,7 @@ msgstr "已删除{0}份不再需要的明细。"
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
 #: churchit/templates/includes/giving_statement_body.html:11
-#: churchit/www/calendar.html:135 churchit/www/statements.html:40
+#: churchit/www/calendar.html:135
 #: frontend/src/pages/serving/ServingPage.vue:297
 #: frontend/src/pages/serving/bookingTime.ts:9
 #, python-brace-format

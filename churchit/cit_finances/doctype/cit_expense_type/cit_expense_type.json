@@ -76,7 +76,7 @@
    "unique": 1
   },
   {
-   "description": "The fund which this type of expense will reduce",
+   "description": "The fund that expenses of this type are paid from.",
    "fieldname": "fund",
    "fieldtype": "Link",
    "in_filter": 1,
@@ -101,7 +101,7 @@
    "link_fieldname": "type"
   }
  ],
- "modified": "2026-11-15 05:48:14.961325",
+ "modified": "2026-12-11 15:28:05.546984",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Expense Type",

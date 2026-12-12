@@ -33,7 +33,7 @@
    "label": "Is Single-Person Role"
   },
   {
-   "description": "The name of the position (role) that a `Person` can fulfill.",
+   "description": "The name of a position that a person can fill, such as Usher.",
    "fieldname": "position",
    "fieldtype": "Data",
    "in_list_view": 1,
@@ -88,7 +88,7 @@
    "table_fieldname": "positions"
   }
  ],
- "modified": "2026-11-30 09:28:36.995125",
+ "modified": "2026-12-11 15:28:05.546984",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Position Type",
