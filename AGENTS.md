@@ -451,13 +451,17 @@ into Role Profiles in `fixtures/role_profile.json`:
 
 | Role | Owns |
 | --- | --- |
-| Church Staff | Reads people, events, groups, ministries and the lookup types. Changes only records it created, except Task: it edits any task but adds none. The Church Staff, Church Office, Church Care Team and Church Treasurer profiles hold it. |
+| Church Staff | Reads people, events, groups, ministries and the lookup types. Changes only records it created, except Task: it edits any task but adds none. The Church Staff, Church Office, Church Care Team, Church Treasurer, Church Pastor, Church Elder and Church Deacon profiles hold it. |
 | Church People Editor | Person, Family, Group, Member Transfer, Event Sign-Up (and approves sign-ups), Form Response and Inactive Reason. Adds and edits Person Notes and Follow-up Cards, adds, edits and deletes Connection Cards (it adds one from a Connection Card Photo), adds Connection Card Photos and reads them again with AI, and records Communication Consent. Marks a Possible Duplicate Not a Duplicate, but cannot merge, because a merge deletes a Person. |
 | Church Pastoral Care | Care, counseling, visitation, background checks, prayer, alms. Adds and edits Person Notes and Follow-up Cards, records Communication Consent, and reads the care figures on Person (permlevel 3). |
 | Church Finance | Collections, online donations, the payments and refunds of sign-ups and form responses, expenses, funds and transfers, budgets, statements, vendors, and their types. Edits Alms Requests and reads the giving figures on Person (permlevel 2). |
 | Church Check-In | The Check-In Station. Reads people, families and events. |
 | Church Follow-up | The Follow-up Cards assigned to it (`followup.has_card_permission`), and reads the cards it was assigned before. Reads connection cards and follow-up workflows. |
 | Church Manager | Everything, including settings |
+
+Church Pastor and Church Elder hold Church People Editor and Church Pastoral Care. Church Deacon holds
+Church Pastoral Care and Church Finance. A profile named for a church office only bundles these roles,
+so give a new right to a role, never to a profile.
 
 Church Prayer Team has no desk access and is in no profile. Give it on its own to a member or staff
 user who prays for the requests: it reads Prayer Team and Whole Church requests.

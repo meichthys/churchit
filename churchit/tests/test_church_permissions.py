@@ -1320,6 +1320,15 @@ class TestRoleProfiles(FrappeTestCase):
 		self.assertFalse(roles & FRAPPE_MANAGER_ROLES, roles)
 		self.assertLessEqual(FRAPPE_MANAGER_ROLES, self.profile_roles(MANAGER_PROFILE))
 
+	def test_the_profiles_named_for_church_offices_bundle_the_job_profiles(self):
+		for profile, jobs in (
+			("Church Pastor", ("Church Office", "Church Care Team")),
+			("Church Elder", ("Church Office", "Church Care Team")),
+			("Church Deacon", ("Church Care Team", "Church Treasurer")),
+		):
+			with self.subTest(profile):
+				self.assertEqual(set().union(*map(self.profile_roles, jobs)), self.profile_roles(profile))
+
 	def test_volunteer_profiles_get_no_email_inbox(self):
 		for profile in ("Church Check-In Volunteer", "Church Follow-up Team"):
 			with self.subTest(profile):
