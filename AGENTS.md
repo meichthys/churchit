@@ -1913,7 +1913,10 @@ and Frappe shows them to a user whose language is set. A string with no translat
   translates each doctype name (the msgid `Cit Person`), or that language shows the name with its
   prefix. `test_doctype_labels` checks the file and the `.po` files.
 - After a change adds or changes strings, run `bench generate-pot-file --app churchit` and
-  `bench update-po-files --app churchit`, and commit both. Translate the new entries when you can.
+  `bench update-po-files --app churchit`, then `sed -i '/^#:/d' churchit/locale/*.po`, and commit
+  them. The `.po` files keep no source locations (`main.pot` keeps them): 40 copies of them would
+  add 40 MB to each install and rewrite every file on each change. Translate the new entries when
+  you can.
 - `test_translations` checks that each translation keeps its source's placeholders, Jinja and HTML
   tags.
 
