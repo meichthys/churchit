@@ -1,16 +1,21 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-"""Who is in a household and what part they play in it, from the family's roster.
+"""Who is in a household and what part they play in it, from the family's roster, and the household's own
+emails, phones and addresses.
 
 A household role is Adult (a responsible adult of the household), Other Adult (lives there without
 authority over the children, such as a grandparent or a lodger) or Child (a dependent).
 """
 
 import frappe
+from frappe import _
+from frappe.model.document import Document
 
+from churchit.cit_foundations.doctype.cit_church.cit_church import ADDRESS_FIELDS, address_line
 from churchit.cit_people.family_relations import ROLE_OF_TYPE
 from churchit.cit_people.membership import living_people_filter
+from churchit.contacts import ADDRESS_FIELD, EMAIL_FIELD, PHONE_FIELD
 from churchit.portal.realtime import notify
 
 ADULT = "Adult"
@@ -149,6 +154,50 @@ def salutation(family: str) -> str:
 	return join_names(
 		[f"{person.nickname or person.first_name} {person.last_name or ''}".strip() for person in people]
 	)
+
+
+def get_contact_details(family: str) -> dict | None:
+	"""*family*'s emails, phones and addresses as one line each, or None when the reader may not read it."""
+	doc = frappe.get_doc("Cit Family", family)
+	if not doc.has_permission("read"):
+		return None
+
+	addresses = frappe.get_list(
+		"Address",
+		filters={"name": ("in", [row.address for row in doc.get(ADDRESS_FIELD)])},
+		fields=["name", *ADDRESS_FIELDS],
+		limit=0,
+	)
+	lines = {address.name: address_line(address) for address in addresses}
+	return {
+		"family": doc.name,
+		"family_name": doc.family_name,
+		EMAIL_FIELD: [
+			get_contact_line(row, row.email_address, row.email_type, "is_primary", "is_bounced")
+			for row in doc.get(EMAIL_FIELD)
+		],
+		PHONE_FIELD: [
+			get_contact_line(row, row.phone_number, row.phone_type, "is_primary", "receives_texts")
+			for row in doc.get(PHONE_FIELD)
+		],
+		ADDRESS_FIELD: [
+			get_contact_line(
+				row,
+				lines.get(row.address, row.address),
+				row.address_type,
+				"is_primary",
+				"is_mailing_address",
+				"is_returned_mail",
+			)
+			for row in doc.get(ADDRESS_FIELD)
+		],
+	}
+
+
+def get_contact_line(row: Document, value: str, contact_type: str | None, *checks: str) -> str:
+	"""*value*, its *contact_type* and the labels of *row*'s ticked *checks*, such as "12 Elm St · Home · Mailing"."""
+	labels = [_(row.meta.get_label(check)) for check in checks if row.get(check)]
+	return " · ".join(filter(None, [value, contact_type, *labels]))
 
 
 def join_names(names: list[str]) -> str:

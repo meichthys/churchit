@@ -4344,6 +4344,11 @@ msgstr "<b>访客和他们的人员记录。</b>访客的报名起初没有关�
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>现场人数</b>是房间里的人数，无论是否登记姓名（见签到站下的“现场人数”）。"
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr "<b>家庭资料。</b>每个表格下方，表单会显示此人所属家庭的电子邮件、电话和地址，并附有指向该家庭的链接。请在家庭中修改它们。没有自己地址的人使用家庭地址：通讯录、名片夹、邮寄标签、联系信息核对卡和 <b>Member Profile Card</b> 都会显示它。"
+
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -18922,6 +18927,11 @@ msgstr "来自教会"
 msgid "From the household role in the Family, or else from the age."
 msgstr "取自家庭中的家庭角色；没有家庭角色时根据年龄确定。"
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:200
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr "来自家庭 {0}："
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:725
@@ -20016,9 +20026,16 @@ msgstr "小时"
 msgid "Household"
 msgstr "家庭"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:213
+#: churchit/cit_people/doctype/cit_person/cit_person.json:210
 msgid "Household Addresses"
 msgstr "家庭地址"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:188
+msgid "Household Emails"
+msgstr "家庭电子邮件"
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -20051,6 +20068,11 @@ msgstr "家庭名称"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:48
 msgid "Household Phone and Email"
 msgstr "家庭电话和电子邮箱"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:199
+msgid "Household Phones"
+msgstr "家庭电话"
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -21875,6 +21897,11 @@ msgstr "信件（简讯、奉献明细、邮寄标签）寄到此地址。"
 #: churchit/cit_people/report/people_data_quality/people_data_quality.py:23
 msgid "Mail Returned"
 msgstr "信件被退回"
+
+#: churchit/cit_people/doctype/cit_person/cit_person.js:197
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr "邮件和通讯录使用家庭 {0} 的地址："
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 #: churchit/cit_people/doctype/cit_postal_address/cit_postal_address.json:57

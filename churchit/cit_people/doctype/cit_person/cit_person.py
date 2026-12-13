@@ -113,6 +113,7 @@ class CitPerson(Document):
 		self.set_onload("login_church_note", self.login_church_note)
 		self.set_onload("email_problem", get_email_problem())
 		self.set_onload("bounced_email", self.bounced_email)
+		self.set_onload("household_contacts", self.family and household.get_contact_details(self.family))
 
 	def on_update(self):
 		self.sync_church_permission()

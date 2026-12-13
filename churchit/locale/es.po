@@ -4344,6 +4344,11 @@ msgstr "<b>Los invitados y su Persona.</b> La inscripción de un invitado no tie
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>Conteo de personas</b> es el número de personas en el salón, con nombre o sin él (vea Conteo de personas en Estación de check-in)."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr "<b>Datos del hogar.</b> Debajo de cada tabla, el formulario muestra los correos electrónicos, teléfonos y direcciones de la Familia de la persona, con un enlace a ella. Cámbielos en la Familia. Una persona sin dirección propia usa la dirección del hogar: el directorio, el Tarjetero, las etiquetas postales, las tarjetas de verificación de datos de contacto y la <b>Member Profile Card</b> la muestran."
+
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -18922,6 +18927,11 @@ msgstr "De la iglesia"
 msgid "From the household role in the Family, or else from the age."
 msgstr "Según el rol en el hogar dentro de la Familia, o si no, según la edad."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:200
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr "Del hogar {0}:"
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:725
@@ -20016,9 +20026,16 @@ msgstr "Horas"
 msgid "Household"
 msgstr "Hogar"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:213
+#: churchit/cit_people/doctype/cit_person/cit_person.json:210
 msgid "Household Addresses"
 msgstr "Direcciones del hogar"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:188
+msgid "Household Emails"
+msgstr "Correos electrónicos del hogar"
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -20051,6 +20068,11 @@ msgstr "Nombre del hogar"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:48
 msgid "Household Phone and Email"
 msgstr "Teléfono y correo electrónico del hogar"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:199
+msgid "Household Phones"
+msgstr "Teléfonos del hogar"
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -21875,6 +21897,11 @@ msgstr "La correspondencia (boletines informativos, constancias de ofrendas, eti
 #: churchit/cit_people/report/people_data_quality/people_data_quality.py:23
 msgid "Mail Returned"
 msgstr "Correo postal devuelto"
+
+#: churchit/cit_people/doctype/cit_person/cit_person.js:197
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr "El correo postal y el directorio usan la dirección del hogar {0}:"
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 #: churchit/cit_people/doctype/cit_postal_address/cit_postal_address.json:57

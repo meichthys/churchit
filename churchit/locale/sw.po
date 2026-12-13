@@ -4344,6 +4344,11 @@ msgstr "<b>Wageni na Mtu wao.</b> Usajili wa mgeni hauna Mtu mwanzoni. Muda mfup
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>Idadi ya waliohudhuria</b> ni idadi ya watu walio chumbani, wawe wametajwa kwa majina au la (tazama Idadi ya waliohudhuria chini ya Kituo cha kuwasili)."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr "<b>Taarifa za kaya.</b> Chini ya kila jedwali, fomu inaonyesha barua pepe, simu na anwani za Familia ya mtu huyo, pamoja na kiungo kwenda kwake. Zibadilishe kwenye Familia. Mtu asiye na anwani yake mwenyewe hutumia anwani ya kaya: saraka, Kadi za watu, lebo za barua, kadi za uhakiki wa taarifa za mawasiliano na <b>Member Profile Card</b> huionyesha."
+
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -18922,6 +18927,11 @@ msgstr "Kutoka kanisani"
 msgid "From the household role in the Family, or else from the age."
 msgstr "Kutoka jukumu katika kaya ndani ya Familia, au sivyo kutoka umri."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:200
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr "Kutoka kaya {0}:"
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:725
@@ -20016,9 +20026,16 @@ msgstr "Saa"
 msgid "Household"
 msgstr "Kaya"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:213
+#: churchit/cit_people/doctype/cit_person/cit_person.json:210
 msgid "Household Addresses"
 msgstr "Anwani za kaya"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:188
+msgid "Household Emails"
+msgstr "Barua pepe za kaya"
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -20051,6 +20068,11 @@ msgstr "Jina la kaya"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:48
 msgid "Household Phone and Email"
 msgstr "Simu na barua pepe ya kaya"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:199
+msgid "Household Phones"
+msgstr "Simu za kaya"
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -21875,6 +21897,11 @@ msgstr "Barua (majarida, taarifa za michango, vibandiko vya anwani) zinatumwa ha
 #: churchit/cit_people/report/people_data_quality/people_data_quality.py:23
 msgid "Mail Returned"
 msgstr "Barua ya posta imerejeshwa"
+
+#: churchit/cit_people/doctype/cit_person/cit_person.js:197
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr "Barua na saraka hutumia anwani ya kaya {0}:"
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 #: churchit/cit_people/doctype/cit_postal_address/cit_postal_address.json:57

@@ -94,6 +94,8 @@ A person can have several emails, phone numbers and addresses, each in its own t
 
 - An email or phone number can be on one person only, so the same person is not entered twice. Churchit matches phone numbers however they are written: (202) 555-0147 and 202.555.0147 are the same.
 
+**Household details.** Under each table, the form shows the emails, phones and addresses of the person's [Family](family.md), with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the **Member Profile Card** show it.
+
 **Shared emails and phones.** When two people really use the same email or phone, such as a couple's shared email or a child using a parent's phone, enter it on both. Leave **Shared From** blank on the row of the owner, usually the person who uses it to sign in to the member portal. On everyone else's row, set Shared From to the owner. A family may use a member's email or phone without Shared From.
 
 :::note[Example]

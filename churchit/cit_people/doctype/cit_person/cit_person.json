@@ -51,8 +51,11 @@
   "emergency_contact_phone",
   "contact_information_section",
   "emails",
+  "household_emails",
   "phones",
+  "household_phones",
   "addresses",
+  "household_addresses",
   "life_events_section",
   "life_events",
   "life_facts_section",
@@ -180,16 +183,31 @@
    "options": "Cit Email Address"
   },
   {
+   "fieldname": "household_emails",
+   "fieldtype": "HTML",
+   "label": "Household Emails"
+  },
+  {
    "fieldname": "phones",
    "fieldtype": "Table",
    "label": "Phone Numbers",
    "options": "Cit Phone Number"
   },
   {
+   "fieldname": "household_phones",
+   "fieldtype": "HTML",
+   "label": "Household Phones"
+  },
+  {
    "fieldname": "addresses",
    "fieldtype": "Table",
    "label": "Addresses",
    "options": "Cit Postal Address"
+  },
+  {
+   "fieldname": "household_addresses",
+   "fieldtype": "HTML",
+   "label": "Household Addresses"
   },
   {
    "allow_in_quick_entry": 1,
@@ -1050,7 +1068,7 @@
    "link_fieldname": "person"
   }
  ],
- "modified": "2026-12-01 23:07:00.000000",
+ "modified": "2026-12-13 14:29:13.334108",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Person",

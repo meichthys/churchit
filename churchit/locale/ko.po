@@ -4344,6 +4344,11 @@ msgstr "<b>게스트와 교인 기록.</b> 게스트의 신청에는 처음에 �
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>인원수</b>는 이름이 기록되었든 아니든 그 장소에 있는 사람의 수입니다(체크인 스테이션의 인원수 참조)."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr "<b>가정 정보.</b> 각 표 아래에 양식이 그 사람의 가족의 이메일, 전화번호, 주소를 가족으로 가는 링크와 함께 보여 줍니다. 가족에서 바꾸십시오. 자기 주소가 없는 사람은 가정 주소를 사용합니다. 요람, 카드 주소록, 우편 라벨, 연락처 확인 카드, <b>Member Profile Card</b>가 그 주소를 보여 줍니다."
+
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -18922,6 +18927,11 @@ msgstr "교회에서 전하는 소식"
 msgid "From the household role in the Family, or else from the age."
 msgstr "가족의 가정 내 역할에서 정하며, 역할이 없으면 나이로 정합니다."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:200
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr "가정 {0}의 정보:"
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:725
@@ -20016,9 +20026,16 @@ msgstr "시간"
 msgid "Household"
 msgstr "가정"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:213
+#: churchit/cit_people/doctype/cit_person/cit_person.json:210
 msgid "Household Addresses"
 msgstr "가정 주소"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:188
+msgid "Household Emails"
+msgstr "가정 이메일"
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -20051,6 +20068,11 @@ msgstr "가정 이름"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:48
 msgid "Household Phone and Email"
 msgstr "가정 전화번호와 이메일"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:199
+msgid "Household Phones"
+msgstr "가정 전화번호"
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -21875,6 +21897,11 @@ msgstr "우편물(소식지, 헌금 내역서, 라벨)을 이 주소로 보냅�
 #: churchit/cit_people/report/people_data_quality/people_data_quality.py:23
 msgid "Mail Returned"
 msgstr "우편 반환됨"
+
+#: churchit/cit_people/doctype/cit_person/cit_person.js:197
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr "우편과 요람은 가정 {0}의 주소를 사용합니다:"
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 #: churchit/cit_people/doctype/cit_postal_address/cit_postal_address.json:57
