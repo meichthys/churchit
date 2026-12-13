@@ -20029,6 +20029,7 @@ msgstr "Foyer"
 #. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:213
 #: churchit/cit_people/doctype/cit_person/cit_person.json:210
+#: frontend/src/pages/household/PersonalDetailsPage.vue:472
 msgid "Household Addresses"
 msgstr "Adresses du foyer"
 
@@ -35543,6 +35544,11 @@ msgstr "Non équilibré"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "Sous <b>Actions</b>, sur une rencontre enregistrée, se trouvent <b>Poste de pointage</b>, <b>Réserver une salle</b>, <b>Nouveau bulletin</b>, <b>Envoyer un courriel à l'équipe</b> et <b>Pourvoir les besoins ouverts</b>. Sous <b>Voir</b> se trouvent les rapports <b>Planning de l'équipe</b>, <b>Éléments inscrits</b> et <b>Personnes inscrites</b>. Chacun n'apparaît qu'aux utilisateurs qui ont le droit de l'utiliser."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr "Sous <b>Adresses du foyer</b>, <b>Mes informations</b> affiche aussi les adresses de la Famille du membre. Un membre sans adresse à lui voit que l'église a déjà l'adresse de son foyer, et que le courrier y est envoyé."
 
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.py:125
 msgid "Under Budget"

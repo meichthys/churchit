@@ -20029,6 +20029,7 @@ msgstr "Kaya"
 #. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:213
 #: churchit/cit_people/doctype/cit_person/cit_person.json:210
+#: frontend/src/pages/household/PersonalDetailsPage.vue:472
 msgid "Household Addresses"
 msgstr "Anwani za kaya"
 
@@ -35543,6 +35544,11 @@ msgstr "Haijasawazishwa"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "Chini ya <b>Vitendo</b> kwenye shughuli iliyohifadhiwa kuna <b>Kituo cha kuwasili</b>, <b>Weka nafasi ya chumba</b>, <b>Kijarida kipya</b>, <b>Tuma barua pepe kwa timu</b> na <b>Jaza mahitaji yaliyo wazi</b>. Chini ya <b>Tazama</b> kuna ripoti za <b>Ratiba ya timu</b>, <b>Vipengee vilivyosajiliwa</b> na <b>Watu waliojisajili</b>. Kila kimoja kinaonekana tu kwa watumiaji wanaoruhusiwa kukitumia."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr "Chini ya <b>Anwani za kaya</b>, <b>Taarifa zangu</b> pia inaonyesha anwani za Familia ya mshirika. Mshirika asiye na anwani yake mwenyewe anaona kwamba kanisa tayari lina anwani ya kaya yake, na barua huenda huko."
 
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.py:125
 msgid "Under Budget"

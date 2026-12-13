@@ -20029,6 +20029,7 @@ msgstr "가정"
 #. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:213
 #: churchit/cit_people/doctype/cit_person/cit_person.json:210
+#: frontend/src/pages/household/PersonalDetailsPage.vue:472
 msgid "Household Addresses"
 msgstr "가정 주소"
 
@@ -35543,6 +35544,11 @@ msgstr "차액 있음"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "저장된 행사의 <b>작업</b> 아래에는 <b>체크인 스테이션</b>, <b>장소 예약</b>, <b>새 주보</b>, <b>팀에 이메일 보내기</b>, <b>빈자리 채우기</b>가 있습니다. <b>보기</b> 아래에는 <b>팀 일정표</b>, <b>신청 물품</b>, <b>신청자</b> 보고서가 있습니다. 각 항목은 사용할 수 있는 사용자에게만 표시됩니다."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr "<b>가정 주소</b> 아래에서 <b>내 정보</b>는 교인의 가족 주소도 보여 줍니다. 자기 주소가 없는 교인은 교회가 이미 가정 주소를 가지고 있고 우편이 그곳으로 간다는 것을 알 수 있습니다."
 
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.py:125
 msgid "Under Budget"

@@ -20029,6 +20029,7 @@ msgstr "家庭"
 #. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:213
 #: churchit/cit_people/doctype/cit_person/cit_person.json:210
+#: frontend/src/pages/household/PersonalDetailsPage.vue:472
 msgid "Household Addresses"
 msgstr "家庭地址"
 
@@ -35543,6 +35544,11 @@ msgstr "未平衡"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "已保存聚会的<b>操作</b>下有<b>签到站</b>、<b>预订房间</b>、<b>新建周报</b>、<b>给团队发邮件</b>和<b>填补空缺</b>。<b>查看</b>下有<b>团队排班表</b>、<b>已报名项目</b>和<b>已报名人员</b>报表。每一项只对有权使用它的用户显示。"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr "在<b>家庭地址</b>下，<b>我的资料</b>还会显示会友所属家庭的地址。没有自己地址的会友可以看到教会已经有其家庭地址，邮件会寄到那里。"
 
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.py:125
 msgid "Under Budget"
