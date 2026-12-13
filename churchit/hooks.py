@@ -264,6 +264,7 @@ jinja = {
 		"churchit.cit_foundations.doctype.cit_church.cit_church.church_name",
 		"churchit.cit_foundations.doctype.cit_church.cit_church.get_church",
 		"churchit.cit_foundations.doctype.cit_church.cit_church.get_letterhead_church",
+		"churchit.cit_people.contact_cards.get_address_holder",
 		"churchit.cit_people.household.salutation",
 		"churchit.church_scope.church_filters",
 		"churchit.church_scope.selected_church_filters",

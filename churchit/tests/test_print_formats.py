@@ -75,6 +75,15 @@ class TestPrintFormats(RollbackEachTest):
 		self.assertIn("Bobby", badge)
 		self.assertNotIn('class="badge"', badge)
 
+	def test_member_profile_card_shows_the_household_address_of_a_person_with_none(self):
+		address = make_address("_Test Card Home", address_line1="31 Cedar Court").name
+		family = frappe.get_doc(
+			{"doctype": "Cit Family", "family_name": "_Test Card - Home", "addresses": [{"address": address}]}
+		).insert(ignore_permissions=True)
+		person = make_person("Ann", "_Test Card", family=family.name)
+
+		self.assertIn("31 Cedar Court", frappe.get_print("Cit Person", person.name, "Member Profile Card"))
+
 	def test_count_sheet_splits_each_fund_by_payment_type(self):
 		fund = ensure("Cit Fund", {"fund": "_Test Count Fund"})
 		collection = frappe.get_doc({"doctype": "Cit Collection", "date": nowdate(), "expected_total": 100})

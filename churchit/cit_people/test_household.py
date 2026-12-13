@@ -11,13 +11,23 @@ from churchit.cit_people.household import (
 	OTHER_ADULT,
 	can_edit,
 	get_ages,
+	get_contact_details,
 	get_editable_children,
 	get_household_role,
 	members,
 	role_of,
 	salutation,
 )
-from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, make_person, make_primary_contact
+from churchit.tests.helpers import (
+	RollbackEachTest,
+	ensure,
+	ensure_user,
+	make_address,
+	make_person,
+	make_primary_contact,
+	make_two_churches,
+	set_private_people,
+)
 
 
 def set_adult_age(age):
@@ -236,3 +246,80 @@ class TestHousehold(RollbackEachTest):
 
 		self.assertEqual(salutation(family.name), "_Test Orphans - Kid")
 		self.assertEqual(salutation(None), "")
+
+
+class TestHouseholdContactDetails(RollbackEachTest):
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		cls.root, cls.branch_a, cls.branch_b = make_two_churches()
+		address = make_address(
+			"_Test Household Home", address_line1="9 Birch Rd", state="IL", pincode="62701"
+		)
+		email_type = ensure("Cit Email Type", {"type": "Home"})
+		address_type = ensure("Cit Address Type", {"type": "Home"})
+		landline = ensure(
+			"Cit Phone Type",
+			{"type": "_Test Household Landline"},
+			{"type": "_Test Household Landline", "receives_texts": 0},
+		)
+		cls.family = frappe.get_doc(
+			{
+				"doctype": "Cit Family",
+				"family_name": "_Test Household - Contacts",
+				"church": cls.branch_b,
+				"emails": [{"email_address": "_test_household_home@example.com", "email_type": email_type}],
+				"phones": [{"phone_number": "(202) 555-0170", "phone_type": landline}],
+				"addresses": [
+					{"address": address.name, "address_type": address_type, "is_mailing_address": 1}
+				],
+			}
+		).insert(ignore_permissions=True)
+		cls.person = make_person("_Test Household", "Contacts", church=cls.branch_b, family=cls.family.name)
+		cls.manager_a = ensure_user("_test_household_a@example.com", "HouseholdA", roles=("Church Manager",))
+		make_person("HouseholdA", "Manager", church=cls.branch_a, user=cls.manager_a)
+		cls.addClassCleanup(frappe.clear_cache)
+
+	def test_the_person_form_gets_the_households_own_emails_phones_and_addresses(self):
+		person = frappe.get_doc("Cit Person", self.person.name)
+		person.run_method("onload")
+		details = person.get_onload().household_contacts
+
+		self.assertEqual(
+			(details["family"], details["family_name"]), (self.family.name, "_Test Household - Contacts")
+		)
+		self.assertEqual(details["emails"], ["_test_household_home@example.com · Home · Primary"])
+		self.assertEqual(details["phones"], ["(202) 555-0170 · _Test Household Landline · Primary"])
+		self.assertEqual(
+			details["addresses"], ["9 Birch Rd, Springfield, Illinois 62701 · Home · Primary · Mailing"]
+		)
+
+	def test_a_shared_directory_shows_another_churchs_household(self):
+		set_private_people(False)
+		frappe.set_user(self.manager_a)
+
+		self.assertEqual(get_contact_details(self.family.name)["family"], self.family.name)
+
+	def test_a_reader_who_may_not_read_the_family_gets_nothing(self):
+		set_private_people(True)
+		self.addCleanup(set_private_people, False)
+		frappe.set_user(self.manager_a)
+
+		self.assertIsNone(get_contact_details(self.family.name))
+
+	def test_a_person_with_no_family_gets_no_household(self):
+		person = make_person("_Test Household", "Alone", church=self.branch_b)
+		person.run_method("onload")
+
+		self.assertFalse(person.get_onload().household_contacts)
+
+	def test_the_profile_card_leaves_out_a_household_the_reader_may_not_read(self):
+		person = make_person("_Test Household", "Elsewhere", church=self.branch_a, family=self.family.name)
+		set_private_people(True)
+		self.addCleanup(set_private_people, False)
+		frappe.set_user(self.manager_a)
+
+		card = frappe.get_print("Cit Person", person.name, "Member Profile Card")
+
+		self.assertIn("Elsewhere", card)
+		self.assertNotIn("9 Birch Rd", card)

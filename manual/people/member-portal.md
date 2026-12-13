@@ -37,6 +37,8 @@ On **My Details**, a member changes their name, gender, birthday, allergies, ema
 
 - **Leave me out of the church's AI features** keeps them away from Churchit's AI features. The part says whether the church uses AI now, so a member can choose before AI is turned on. A parent can tick it for a child. Only the person, a parent of a child, or a System Manager can clear it again.
 
+Under **Household Addresses**, **My Details** also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there.
+
 ## Send Details Link
 
 To let a person correct their details without a login, open the Person and click **Actions**, then **Send Details Link**. Churchit emails a link to an **Update Your Details** page, where the person can change their name, gender, birthday, allergies, emails, phones, marital status, anniversary and directory choices. They cannot change addresses.

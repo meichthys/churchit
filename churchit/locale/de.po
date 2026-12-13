@@ -4344,6 +4344,11 @@ msgstr "<b>Gäste und ihre Person.</b> Die Anmeldung eines Gastes hat zuerst kei
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>Besucherzahl</b> ist die Anzahl der Personen im Raum, mit oder ohne Namen (siehe Besucherzahl unter Check-in-Station)."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr "<b>Angaben des Haushalts.</b> Unter jeder Tabelle zeigt das Formular die E-Mails, Telefonnummern und Adressen der Familie der Person, mit einem Link zu ihr. Ändern Sie sie in der Familie. Eine Person ohne eigene Adresse verwendet die Adresse des Haushalts: Das Verzeichnis, die Kartei, Adressetiketten, Karten zur Kontaktdatenprüfung und die <b>Member Profile Card</b> zeigen sie."
+
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -18922,6 +18927,11 @@ msgstr "Aus der Gemeinde"
 msgid "From the household role in the Family, or else from the age."
 msgstr "Aus der Rolle im Haushalt in der Familie, sonst aus dem Alter."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:200
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr "Vom Haushalt {0}:"
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:725
@@ -20016,9 +20026,17 @@ msgstr "Stunden"
 msgid "Household"
 msgstr "Haushalt"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:213
+#: churchit/cit_people/doctype/cit_person/cit_person.json:210
+#: frontend/src/pages/household/PersonalDetailsPage.vue:472
 msgid "Household Addresses"
 msgstr "Adressen des Haushalts"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:188
+msgid "Household Emails"
+msgstr "E-Mails des Haushalts"
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -20051,6 +20069,11 @@ msgstr "Haushaltsname"
 #: churchit/cit_people/doctype/cit_family/cit_family.json:48
 msgid "Household Phone and Email"
 msgstr "Telefon und E-Mail des Haushalts"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:199
+msgid "Household Phones"
+msgstr "Telefonnummern des Haushalts"
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -21875,6 +21898,11 @@ msgstr "Post (Rundbriefe, Spendenbescheinigungen, Adressetiketten) wird hierher 
 #: churchit/cit_people/report/people_data_quality/people_data_quality.py:23
 msgid "Mail Returned"
 msgstr "Post zurückgekommen"
+
+#: churchit/cit_people/doctype/cit_person/cit_person.js:197
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr "Post und Verzeichnis verwenden die Adresse des Haushalts {0}:"
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 #: churchit/cit_people/doctype/cit_postal_address/cit_postal_address.json:57
@@ -35516,6 +35544,11 @@ msgstr "Nicht ausgeglichen"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "Unter <b>Aktionen</b> einer gespeicherten Veranstaltung finden Sie <b>Check-in-Station</b>, <b>Raum buchen</b>, <b>Neues Gemeindeblatt</b>, <b>E-Mail an das Team</b> und <b>Offenen Bedarf besetzen</b>. Unter <b>Anzeigen</b> finden Sie die Berichte <b>Dienstplan</b>, <b>Angemeldete Posten</b> und <b>Angemeldete Personen</b>. Jeder Eintrag erscheint nur bei den Benutzern, die ihn verwenden dürfen."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr "Unter <b>Adressen des Haushalts</b> zeigt <b>Meine Angaben</b> auch die Adressen der Familie des Mitglieds. Ein Mitglied ohne eigene Adresse sieht so, dass die Gemeinde die Adresse seines Haushalts schon hat und die Post dorthin geht."
 
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.py:125
 msgid "Under Budget"

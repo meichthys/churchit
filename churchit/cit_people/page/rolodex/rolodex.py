@@ -59,6 +59,7 @@ def get_directory() -> dict:
 		person.is_primary_contact = person.name in primary_contacts
 	add_contacts(people, "Cit Person")
 	add_contacts(families, "Cit Family")
+	add_household_addresses(people, families)
 	add_card_backs(people, groups)
 	churches = get_churches(people)
 	return {
@@ -141,6 +142,15 @@ def add_contacts(records, parenttype):
 		record.email = emails.get(record.name)
 		record.address = addresses.get(address_names.get(record.name))
 		record.map_url = map_url(record.address)
+
+
+def add_household_addresses(people, families):
+	"""Give each of *people* with no address of their own the address of their family, as mailing labels do."""
+	by_name = {family.name: family for family in families}
+	for person in people:
+		family = by_name.get(person.family)
+		if family and not person.address:
+			person.address, person.map_url = family.address, family.map_url
 
 
 def get_address_lines(names):

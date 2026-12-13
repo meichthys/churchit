@@ -11,7 +11,14 @@ from churchit.cit_people.derived import BIRTH
 from churchit.cit_people.test_household import link_user, make_household, set_adult_age
 from churchit.cit_website.pages import sync_page_switches
 from churchit.portal import account
-from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, make_two_churches
+from churchit.tests.helpers import (
+	RollbackEachTest,
+	ensure,
+	ensure_user,
+	make_address,
+	make_two_churches,
+	set_private_people,
+)
 
 
 def switch_page(route, enabled):
@@ -71,6 +78,35 @@ class TestAccountApi(RollbackEachTest):
 		self.assertIn("first_name", result["fields"])
 		self.assertNotIn("addresses", result["values"])
 		self.assertIn("genders", result["options"])
+
+	def test_a_member_sees_their_households_address_beside_their_own(self):
+		address = make_address(
+			"_Test Portal Account Home", address_line1="14 Oak Lane", state="IL", pincode="62701"
+		)
+		family = frappe.get_doc("Cit Family", self.family)
+		family.append("addresses", {"address": address.name})
+		family.save(ignore_permissions=True)
+		frappe.set_user(self.son_user)
+
+		result = account.get_personal_details()
+
+		self.assertEqual(result["addresses"], [])
+		self.assertEqual(
+			[row["text"] for row in result["household_addresses"]],
+			["14 Oak Lane, Springfield, Illinois 62701"],
+		)
+
+	def test_a_household_of_a_church_the_member_cannot_see_shows_no_addresses(self):
+		address = make_address("_Test Portal Account Away", address_line1="5 Elm Way")
+		family = frappe.get_doc("Cit Family", self.family)
+		family.append("addresses", {"address": address.name})
+		family.save(ignore_permissions=True)
+		frappe.db.set_value("Cit Family", self.family, "church", self.branch_b)
+		set_private_people(True)
+		self.addCleanup(set_private_people, False)
+		frappe.set_user(self.son_user)
+
+		self.assertEqual(account.get_personal_details()["household_addresses"], [])
 
 	def test_an_adult_reads_their_child_but_not_another_adult_or_another_church(self):
 		frappe.set_user(self.father_user)
