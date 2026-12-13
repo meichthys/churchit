@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-11 15:34+0000\n"
+"POT-Creation-Date: 2026-12-12 23:02-0704\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: pt_BR\n"
@@ -437,7 +437,7 @@ msgstr "- <b>Contato</b>: as tabelas <b>E-mails</b>, <b>Telefones</b> e <b>Ender
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
-msgstr ""
+msgstr "- <b>Criar dados de exemplo</b> adiciona pessoas, famílias, fundos e outros registros fictícios à sua igreja, e logins de demonstração que usam o e-mail como senha. O login de membro demo@demo.com tem a senha Matthew10:8b, e a página de login a preenche para qualquer pessoa que a abra, até você excluir os dados de exemplo."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Ctrl+S</b> saves the form.<br>- <b>Ctrl+K</b> opens Search.<br>- <b>Ctrl+G</b> opens Global Search.<br>- <b>Ctrl+Shift+R</b> reloads the page, if something did not load correctly."
@@ -449,7 +449,7 @@ msgstr "- <b>Data</b> e <b>Valor</b>: a data e o valor total que o contribuinte 
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Default Fund</b> marks the fund that Churchit picks first for a new donation row, a new expense type and the Give page. Only one fund can be the default for a church."
-msgstr ""
+msgstr "- <b>Fundo padrão</b> marca o fundo que o Churchit escolhe primeiro para uma nova linha de doação, um novo tipo de despesa e a página Contribuir. Só um fundo pode ser o padrão de uma igreja."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Delete All Data</b> removes the sample records and every record of those kinds that you added yourself."
@@ -469,7 +469,7 @@ msgstr "- <b>Aba Detalhes</b>: o <b>Nome da igreja</b>, a <b>Abreviação</b> (u
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- <b>Details</b>: the Status, the Agency, the photo, the <b>Mission Statement</b>, the Publish and Sensitive boxes, the <b>People</b> table, and the <b>Field Location</b> with the <b>Country</b> and the map pin. The Mission Statement is one or two sentences about their work. The bulletin and the Church Directory print it under the missionary's name."
-msgstr ""
+msgstr "- <b>Detalhes</b>: a Situação, a Agência, a foto, a <b>Declaração de missão</b>, as caixas Publicar e Sigiloso, a tabela <b>Pessoas</b> e o <b>Local no campo</b> com o <b>País</b> e o marcador no mapa. A Declaração de missão é uma ou duas frases sobre o trabalho dele. O boletim e o Diretório da igreja a imprimem sob o nome do missionário."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Details</b>: the name, membership and household at the top, then Other Names, Health and Emergency, Contact, Life Events and Relationships."
@@ -741,7 +741,7 @@ msgstr "- <b>Cartas à igreja</b> (aba Registros): cartas desta pessoa (veja <a 
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Life Event Added</b>: a life event is added, for example a Baptism. A Wedding that an import adds starts no card."
-msgstr ""
+msgstr "- <b>Marco da vida adicionado</b>: um marco da vida é adicionado, por exemplo um Batismo. Um Casamento que uma importação adiciona não inicia nenhuma ficha."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Limit the spend.</b> Set <b>Token Budget</b> on each Churchit agent: the most tokens that one run may spend (0 means no limit). Also set a monthly limit at the provider (see <a href=\"#choose-an-ai-provider-for-flow\">Choose an AI provider for Flow</a>)."
@@ -773,7 +773,7 @@ msgstr "- <b>Criar slides a partir do ChordPro</b>: clique em <b>Ações</b> e d
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Marital Status</b> is Single, Married, Widowed or Divorced. <b>Spouse</b> and <b>Anniversary</b> show only for Married and Widowed people. Anniversary comes from the Wedding life event of the current marriage: to change it, change the date on that Wedding row."
-msgstr ""
+msgstr "- <b>Estado civil</b> é Solteiro, Casado, Viúvo ou Divorciado. <b>Cônjuge</b> e <b>Aniversário de casamento</b> aparecem só para pessoas Casadas e Viúvas. O Aniversário de casamento vem do marco da vida Casamento do casamento atual: para alterá-lo, altere a data nessa linha de Casamento."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Medical Notes</b> is for health information that the church needs to know, such as a condition or a medicine. Only Church Manager, Church People Editor and Church Check-In users can see it, and only Church Managers and Church People Editors can change it. It is never printed, and members do not see it in the member portal. The Check-In Station shows it to check-in volunteers."
@@ -877,7 +877,7 @@ msgstr "- <b>Nova pessoa</b> abre um novo formulário de Pessoa. Isso funciona p
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- <b>New Prayer Request for the Prayer Team</b>, <b>Approved Prayer Request for the Prayer Team</b> and <b>New Private Prayer Request</b> (see the <a href=\"/desk/manual%3A-prayers\">Prayers manual</a>).<br>- <b>New Care Request</b>, <b>New Alms Request</b> and <b>Alms Request Approved</b> (see the People and Finances manuals).<br>- <b>Task Due</b> and <b>Room Booking Decided</b> (see the <a href=\"/desk/manual%3A-operations\">Operations manual</a>).<br>- <b>Position Aged Out</b>: emails the Church Managers when a position ends because its holder grew older than its Maximum Age (see <a href=\"/desk/manual%3A-people\">Roles in the church</a>)."
-msgstr ""
+msgstr "- <b>Novo pedido de oração para a equipe de oração</b>, <b>Pedido de oração aprovado para a equipe de oração</b> e <b>Novo pedido de oração privado</b> (veja o <a href=\"/desk/manual%3A-prayers\">manual de Orações</a>).<br>- <b>Novo pedido de cuidado</b>, <b>Novo pedido de auxílio</b> e <b>Pedido de auxílio aprovado</b> (veja os manuais de Pessoas e Finanças).<br>- <b>Tarefa vencida</b> e <b>Reserva de sala decidida</b> (veja o <a href=\"/desk/manual%3A-operations\">manual de Operações</a>).<br>- <b>Cargo encerrado por idade</b>: envia e-mail aos Gerentes da igreja quando um cargo termina porque quem o ocupa passou da sua Idade máxima (veja <a href=\"/desk/manual%3A-people\">Funções na igreja</a>)."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>No training, Zero retention or Local</b>: buttons that send church records, such as Draft with AI on an event that is not published, Brief Me, Explain, Study with AI on an unpublished sermon or a transcript, Suggest Songs, Suggest Type, Explain Match, Suggest Fixes and Read Card with AI."
@@ -974,7 +974,7 @@ msgstr "- <b>Pessoas que entraram no sistema mas não são membros</b>, por exem
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Phone Number</b>: when you save, Churchit writes each number the standard way for its country, so 2025550147 becomes (202) 555-0147. A number typed with its country code keeps it, such as +44 20 7946 0958. A number that is not a real phone number stays as you typed it."
-msgstr ""
+msgstr "- <b>Número de telefone</b>: ao salvar, o Churchit escreve cada número no formato padrão do seu país, então 2025550147 vira (202) 555-0147. Um número digitado com o código do país o mantém, como +44 20 7946 0958. Um número que não é um telefone real permanece como você digitou."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -1202,7 +1202,7 @@ msgstr "- <b>Adiar</b>: oculta uma ficha até uma data, 7 dias de início. Ela v
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state that the country does not have. Addresses in other countries take any text."
-msgstr ""
+msgstr "- <b>Estado/Província</b> em um endereço nos Estados Unidos, no Canadá ou na Austrália: escolha na lista ou digite o código. O Churchit guarda o nome completo, então IL vira Illinois, e recusa um estado que o país não tem. Endereços em outros países aceitam qualquer texto."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Status</b> is Active or Inactive. A bulletin with the Ministries section prints the mission statement of each active ministry."
@@ -1451,7 +1451,7 @@ msgstr "- Um marco <b>Falecimento</b> marca <b>Falecido</b>, preenche a <b>Data 
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you do not type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date: fill in its date there. Tick <b>No Year</b> on the Wedding row when you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
-msgstr ""
+msgstr "- Um marco <b>Casamento</b> preenche <b>Aniversário de casamento</b> e <b>Anos de casamento</b>, então você não os digita. Quando você define uma pessoa como Casada ou dá a ela um novo cônjuge, o Churchit adiciona um marco Casamento sem data: preencha a data ali. Marque <b>Sem ano</b> na linha Casamento quando você souber só o mês e o dia. Abra a linha para ver o <b>Cônjuge</b>, a pessoa com quem se casou, que o Churchit preenche quando o casal está vinculado."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A Builder page takes its address before Churchit's own pages. Before you choose an address, open it in a private window, and use it only when it shows \"Page not found\". Do not use an address listed under Website Pages in Churchit Features, also when that page is off."
@@ -1499,7 +1499,7 @@ msgstr "- Uma alteração no modelo só chega às ocorrências que o Churchit cr
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A date cannot be in the future, and a death or wedding cannot be before the birth. A person has one Birth and one Death event. The Birth, Death and Wedding types cannot be renamed or deleted, because Churchit fills in fields from them."
-msgstr ""
+msgstr "- Uma data não pode estar no futuro, e um falecimento ou casamento não pode ser anterior ao nascimento. Uma pessoa tem um marco Nascimento e um Falecimento. Os tipos Nascimento, Falecimento e Casamento não podem ser renomeados nem excluídos, porque o Churchit preenche campos a partir deles."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A draft link works only for the person it was made for, and only for one hour. Otherwise it shows \"Draft not found\": ask for a new draft. An AI app can make 30 drafts an hour for one person. A draft of a cancelled record is refused."
@@ -1579,7 +1579,7 @@ msgstr "- Uma linha pode vincular uma canção, um <a href=\"/desk/manual%3A-stu
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A row that cannot be imported stops the import, for example a row with no first name, an address with a country that Churchit does not know, or a state that its country does not have. A state can be a code or a full name: IL and Illinois both become Illinois. Correct the file, or click <b>Skip Row</b>. A value that Churchit does not know stops the import until you map it. A note, such as an invalid email that Churchit leaves out, does not stop it."
-msgstr ""
+msgstr "- Uma linha que não pode ser importada interrompe a importação, por exemplo uma linha sem nome, um endereço com um país que o Churchit não conhece ou um estado que o país não tem. Um estado pode ser um código ou um nome completo: IL e Illinois viram Illinois. Corrija o arquivo ou clique em <b>Ignorar linha</b>. Um valor que o Churchit não conhece interrompe a importação até você mapeá-lo. Uma observação, como um e-mail inválido que o Churchit deixa de fora, não a interrompe."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A signed-in member sees their own church first. The member portal always shows the member's own church."
@@ -1775,7 +1775,7 @@ msgstr "- Não digite linhas no Razão à mão: o saldo segue as linhas. Use uma
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Drag the pin to the exact spot on the map."
-msgstr ""
+msgstr "- Arraste o marcador até o ponto exato no mapa."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, as they got it. The Church Email lists its copies in its own timeline."
@@ -1795,7 +1795,7 @@ msgstr "- Toda noite, o Churchit grava esta semana e conta a semana passada de n
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- Each other translation downloads its text the first time someone opens it. The first opening can take a little longer."
-msgstr ""
+msgstr "- Cada uma das outras traduções baixa o seu texto na primeira vez que alguém a abre. A primeira abertura pode demorar um pouco mais."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- Each person can have only one sign-up for an event. A Cancelled sign-up does not count."
@@ -2031,7 +2031,7 @@ msgstr "- Pessoas com pedidos de cuidado em aberto, Membros ausentes recentement
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Pick a <b>Map Address</b>. Churchit places the pin on that address. When you save, it fills in the Country from the address for the website card and the bulletin. You cannot change the Country while a Map Address is set. The Map Address is kept apart from the Addresses on the Contact tab, because a missionary often gets mail where they do not serve. Pick a new Address for the serving town, or one of the mailing addresses when it is the same place."
-msgstr ""
+msgstr "- Escolha um <b>Endereço no mapa</b>. O Churchit coloca o marcador nesse endereço. Ao salvar, ele preenche o País a partir do endereço para o cartão do site e para o boletim. Você não pode alterar o País enquanto há um Endereço no mapa. O Endereço no mapa fica separado dos Endereços da aba Contato, porque um missionário muitas vezes recebe correspondência onde não serve. Escolha um novo Endereço para a cidade onde serve, ou um dos endereços de correspondência quando for o mesmo lugar."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Prayer, care, counseling, visits and giving stay with each church. While the directory is shared, finance and care staff of another church can see a person's Giving and Care figures in lists and reports, but not on the Person form, and Check-In, People Editor and Church Manager users of every church can read Medical Notes."
@@ -2039,7 +2039,7 @@ msgstr "- Oração, cuidado, aconselhamento, visitas e contribuições ficam com
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Press Tab to move to the next column. Tab in Payment Type adds a new row. A new row starts with the fund and the payment type of the row above it. The first row uses the fund that is marked as the <b>Default Fund</b>."
-msgstr ""
+msgstr "- Pressione Tab para ir à próxima coluna. Tab em Tipo de pagamento adiciona uma nova linha. Uma nova linha começa com o fundo e o tipo de pagamento da linha acima. A primeira linha usa o fundo marcado como <b>Fundo padrão</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Print and mail the statements that have no email address. If the site cannot send email yet, a System Manager must set up outgoing email: you can still print every statement from the list."
@@ -2071,7 +2071,7 @@ msgstr "- Preencha <b>Família</b> para que o compromisso de contribuição seja
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Set <b>Restrictions</b> on a position type (Membership, Gender, Marital Status, Minimum Age, Maximum Age) to limit who may hold it. A person who does not meet every restriction set is refused when the role is added. A person with no birth date on file is not refused on age. A position with a Maximum Age is ended for someone the day they grow older than it, and the Church Managers are emailed."
-msgstr ""
+msgstr "- Defina <b>Restrições</b> em um tipo de cargo (Membresia, Gênero, Estado civil, Idade mínima, Idade máxima) para limitar quem pode ocupá-lo. Uma pessoa que não atende a todas as restrições definidas é recusada quando a função é adicionada. Uma pessoa sem data de nascimento registrada não é recusada por idade. Um cargo com Idade máxima é encerrado para quem passa dessa idade no dia em que isso acontece, e os Gerentes da igreja recebem um e-mail."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Single-church sites never see the Church field."
@@ -2107,7 +2107,7 @@ msgstr "- Um texto que só menciona uma pessoa, como uma nota ou uma ata de reun
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The <b>Birth</b> event fills in <b>Birth Date</b> and <b>Age</b>, so you do not type them. When you know only the month and day of a birthday, enter any year and tick <b>No Year</b>: the birthday still counts, but Birth Date and Age stay blank. The form then shows the date as the month and day only, such as March 14."
-msgstr ""
+msgstr "- O marco <b>Nascimento</b> preenche <b>Data de nascimento</b> e <b>Idade</b>, então você não os digita. Quando você sabe só o mês e o dia de um aniversário, informe qualquer ano e marque <b>Sem ano</b>: o aniversário ainda conta, mas Data de nascimento e Idade ficam em branco. O formulário então mostra a data apenas como mês e dia, como 14 de março."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The <b>Bookings</b> section at the top of an asset shows the bookings and loans that hold it. <b>Work Orders</b> shows the repairs that name it."
@@ -2139,7 +2139,7 @@ msgstr "- A seção <b>Mapa</b> abre sozinha quando o local tem uma posição no
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The <b>Positions Ending</b> report (in the Dates folder) shows the positions that end in the next 60 days."
-msgstr ""
+msgstr "- O relatório <b>Cargos que terminam</b> (na pasta Datas) mostra os cargos que terminam nos próximos 60 dias."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The <b>Rooms and Assets</b> section at the top shows the rooms and assets in this location."
@@ -2159,7 +2159,7 @@ msgstr "- A seção <b>Site</b> contém <b>Publicar</b>, <b>Declaração de miss
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The Birth and Wedding life events are removed. Other life events keep their type and date, so the yearly counts stay right."
-msgstr ""
+msgstr "- Os marcos da vida Nascimento e Casamento são removidos. Os outros marcos da vida mantêm o tipo e a data, então as contagens anuais continuam corretas."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- The Default Expense Type fills in Type when you choose the vendor on an expense."
@@ -2203,7 +2203,7 @@ msgstr "- O código funciona apenas até o fim do encontro, e apenas enquanto o 
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- The default translation downloads its text during setup."
-msgstr ""
+msgstr "- A tradução padrão baixa o seu texto durante a configuração."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The form also shows a line with the person's latest background check, and <b>Unsubscribed from Church Emails</b> when they stopped all Church Emails."
@@ -2383,7 +2383,7 @@ msgstr "- Para usar outro servidor do OpenStreetMap, abra <b>Configurações de 
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- Translations that are not free, such as the NIV or the ESV, are not in the list. To use one, import your church's licensed copy (see below)."
-msgstr ""
+msgstr "- As traduções que não são gratuitas, como a NVI ou a ESV, não estão na lista. Para usar uma, importe a cópia licenciada da sua igreja (veja abaixo)."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Two funds of one church cannot have the same name."
@@ -2503,7 +2503,7 @@ msgstr "- Quando você muda o Contato principal, a família é renomeada, e cada
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you give a Married person a spouse, the spouse is linked back as Married and gets the same Wedding life event, with its date, location and officiant. The couple shares one family: if only one has a family, the other joins it. If neither has one, Churchit makes a family named after the person you save."
-msgstr ""
+msgstr "- Quando você dá um cônjuge a uma pessoa Casada, o cônjuge é vinculado de volta como Casado e recebe o mesmo marco da vida Casamento, com data, local e celebrante. O casal compartilha uma família: se só um tem família, o outro entra nela. Se nenhum tem, o Churchit cria uma família com o nome da pessoa que você salva."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- When you save a blocked time, each Requested or Conflict booking at that time is denied.<br>- An Approved booking at that time stops the block from saving. Cancel or move that booking first.<br>- Nobody can book a blocked time, also not with Request Anyway.<br>- Only an approver of the room (or a Church Manager when the room has no approvers) can change or remove a blocked time."
@@ -2515,11 +2515,11 @@ msgstr "- Quando você salva um deles com uma data mais de 30 dias depois de hoj
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you set a person to Divorced or Single, the marriage ends for both people: the spouse and the anniversary are removed from both. The Wedding events stay as history. A new marriage gets its own Wedding event."
-msgstr ""
+msgstr "- Quando você define uma pessoa como Divorciada ou Solteira, o casamento termina para as duas pessoas: o cônjuge e o aniversário de casamento são removidos das duas. Os marcos Casamento permanecem como histórico. Um novo casamento recebe o seu próprio marco Casamento."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you set a person to Widowed, the spouse and the anniversary stay. To record a new marriage later, set Married and choose the new spouse: Churchit refuses Married with the spouse who has died."
-msgstr ""
+msgstr "- Quando você define uma pessoa como Viúva, o cônjuge e o aniversário de casamento permanecem. Para registrar um novo casamento depois, defina Casado e escolha o novo cônjuge: o Churchit recusa Casado com o cônjuge que faleceu."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- When you submit or cancel a collection of an older week, Churchit counts the giving of that week again."
@@ -2817,7 +2817,7 @@ msgstr "1. Abra <b>Traduções da Bíblia</b> e clique em <b>Adicionar Traduçã
 
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Card Photos</b> (in the Visitors &amp; Follow-up folder) and click <b>Add</b>. You need the Church People Editor or Church Manager role.<br>2. Attach one clear photo of one card, taken from above, and save. The photo is a private file.<br>3. Click <b>Copy by Hand</b>. A new Connection Card opens with the photo at the top. Type what the card shows and save. The photo then shows Imported, and the follow-up starts as for any card."
-msgstr ""
+msgstr "1. Abra <b>Fotos de cartões</b> (na pasta Visitantes e acompanhamento) e clique em <b>Adicionar</b>. Você precisa da função Editor de pessoas da igreja ou Gerente da igreja.<br>2. Anexe uma foto nítida de um cartão, tirada de cima, e salve. A foto é um arquivo privado.<br>3. Clique em <b>Copiar à mão</b>. Um novo Cartão de conexão abre com a foto no topo. Digite o que o cartão mostra e salve. A foto passa a mostrar Importado, e o acompanhamento começa como em qualquer cartão."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Care Requests</b> and click <b>Add Care Request</b>.<br>2. Pick the <b>Person</b> that the request is for. <b>Caregiver</b> fills in from their Care Assignment (see below). You can change it.<br>3. Choose the <b>Type</b>, such as Meals or Hospital Visit, and the <b>Urgency</b>. You can add more Care Request Types.<br>4. Describe the need and save."
@@ -2981,7 +2981,7 @@ msgstr "1. Defina <b>DocType</b> como o registro a enviar, como Pessoa ou Cartã
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.<br>2. Click <b>Open</b> beside a task. A new task opens in a new tab, filled in and not saved.<br>3. Check it, change what you want and save. Then assign it to a person (see Tasks)."
-msgstr ""
+msgstr "1. A caixa de diálogo lista cada tarefa com o seu responsável como a ata o indica, uma data de vencimento e uma prioridade.<br>2. Clique em <b>Abrir</b> ao lado de uma tarefa. Uma nova tarefa abre em uma nova aba, preenchida e não salva.<br>3. Confira, altere o que quiser e salve. Depois atribua-a a uma pessoa (veja Tarefas)."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Tick <b>Allow Sign-Ups</b>. Signed-in members can then sign up.<br>2. To let guests sign up on the website too, tick <b>Allow Guest Sign-Ups</b>, and tick <b>Publish</b> on the Details tab.<br>3. Set the limits and prices that you need (see below), then save."
@@ -3019,7 +3019,7 @@ msgstr "2. Confira o que o Churchit preencheu (veja abaixo)."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "2. Choose <b>Free Use Bible API</b> as the <b>Text Source</b>."
-msgstr ""
+msgstr "2. Escolha <b>Free Use Bible API</b> como a <b>Origem do texto</b>."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Choose a <b>Repeat Frequency</b>: Daily, Weekly, Monthly or Yearly. In <b>Repeat Every</b>, type 1 for every time, or 2 for every second day, week, month or year."
@@ -3175,7 +3175,7 @@ msgstr "3. Em <b>Funções permitidas</b>, adicione as funções que podem usar 
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "3. In <b>Free Use Bible API ID</b>, search by name, language or ID, and pick the translation. Churchit fills in the <b>Abbreviation</b>, the name and the language if they are empty. The abbreviation shows everywhere in the app, so you can change it to a short name that your church knows, such as WEB."
-msgstr ""
+msgstr "3. Em <b>ID na Free Use Bible API</b>, pesquise por nome, idioma ou ID e escolha a tradução. O Churchit preenche a <b>Abreviação</b>, o nome e o idioma se estiverem vazios. A abreviação aparece em todo o aplicativo, então você pode alterá-la para um nome curto que a sua igreja conheça, como WEB."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "3. In <b>Label</b>, type the name to show in the menu, for example Watch Live."
@@ -4008,15 +4008,15 @@ msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/ma
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-check-ins-light.webp?v=44f64e3c\" alt=\"The Check-In Station: a search for Thompson shows the family, with one person already checked in, two people chosen and Check In (2)\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-check-ins-dark.webp?v=bbfeff4b\" alt=\"The Check-In Station: a search for Thompson shows the family, with one person already checked in, two people chosen and Check In (2)\">"
-msgstr ""
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-check-ins-light.webp?v=44f64e3c\" alt=\"A Estação de check-in: uma busca por Thompson mostra a família, com uma pessoa que já fez check-in, duas pessoas escolhidas e Fazer check-in (2)\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-check-ins-dark.webp?v=bbfeff4b\" alt=\"A Estação de check-in: uma busca por Thompson mostra a família, com uma pessoa que já fez check-in, duas pessoas escolhidas e Fazer check-in (2)\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=741e211a\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=da459221\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\">"
-msgstr ""
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=741e211a\" alt=\"Uma inscrição no encontro: o encontro, a pessoa, Participando, a situação e as notas\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=da459221\" alt=\"Uma inscrição no encontro: o encontro, a pessoa, Participando, a situação e as notas\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=92b92bed\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=a32eb862\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\">"
-msgstr ""
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=92b92bed\" alt=\"A aba Detalhes de um encontro: tipo, nome, data e hora, ministério, grupo e endereço\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=a32eb862\" alt=\"A aba Detalhes de um encontro: tipo, nome, data e hora, ministério, grupo e endereço\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/ministries-light.webp?v=25a7f418\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/ministries-dark.webp?v=505906fa\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\">"
@@ -5786,7 +5786,7 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">O que a IA nunca f
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
-msgstr ""
+msgstr "<span class=\"manual-callout manual-callout-danger\">Excluir todos os dados</span><br>Excluir todos os dados também exclui os registros que você mesmo adicionou. Remova os dados de exemplo antes de a igreja começar a usar o site. Não use dados de exemplo em um site que as pessoas possam acessar pela internet, porque qualquer pessoa pode entrar com um login de demonstração: a página de login até preenche um."
 
 #. Paragraph text in the Help Workspace
 msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data deletes every record of those kinds, also the records that you made yourself, with their history, comments and attachments."
@@ -6288,7 +6288,7 @@ msgstr "Um caso de aconselhamento é um registro confidencial sobre o aconselham
 
 #. Description of the Onboarding Step 'Counseling Cases'
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
-msgstr ""
+msgstr "Um Caso de aconselhamento é um arquivo confidencial: quem está sendo aconselhado, por quem e as notas de cada sessão. Só usuários com Cuidado pastoral da igreja, Gerente da igreja e Gerente do sistema podem abrir um, então os outros colaboradores, membros e voluntários não o veem, a menos que um gerente compartilhe o caso com eles."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
@@ -6429,7 +6429,7 @@ msgstr "Um relatório de pessoas do Rock RMS exportado para o Excel, para a Impo
 
 #. Description of the Onboarding Step 'Room Bookings'
 msgid "A Room Booking reserves a room or equipment for a set time. A booking that clashes with another is refused, unless both bookings have <b>Can Share Room</b> ticked. Tick <b>Request Anyway</b> to save a clashing booking as Conflict, so that an approver can choose. A room marked <b>Requires Approval</b> keeps its bookings Requested until one of its <b>Approvers</b> decides, or a Church Manager when the room names no approvers. A booking that an approver makes is approved at once."
-msgstr ""
+msgstr "Uma Reserva de sala reserva uma sala ou um equipamento por um tempo definido. Uma reserva que conflita com outra é recusada, a menos que as duas reservas tenham <b>Pode compartilhar a sala</b> marcado. Marque <b>Solicitar mesmo assim</b> para salvar uma reserva em conflito como Conflito, para que um aprovador possa escolher. Uma sala marcada com <b>Exige aprovação</b> mantém suas reservas como Solicitado até que um dos seus <b>Aprovadores</b> decida, ou um Gerente da igreja quando a sala não indica aprovadores. Uma reserva feita por um aprovador é aprovada na hora."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A Room Booking reserves a room, equipment or both for a time. Churchit makes sure that two bookings never hold the same room or the same equipment at the same time."
@@ -6597,7 +6597,7 @@ msgstr "Um conjunto de pessoas com uma finalidade em comum (por exemplo, classe 
 
 #. Description of a DocType
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
-msgstr ""
+msgstr "Um registro confidencial de aconselhamento com uma pessoa. Só usuários com Cuidado pastoral da igreja, Gerente da igreja e Gerente do sistema podem abri-lo."
 
 msgid "A connected AI app can see and change everything that its user can see and change. A hosted AI app sends everything it reads to the company that runs it."
 msgstr "Um aplicativo de IA conectado pode ver e alterar tudo o que o usuário dele pode ver e alterar. Um aplicativo de IA hospedado envia tudo o que lê para a empresa que o opera."
@@ -6881,7 +6881,7 @@ msgstr "Um ministério cujos cargos da equipe listam a pessoa."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "A missionary with no pin still has a card on the website, but no pin on the map. The website map and the Missionary Map on the workspace show each pin within about 1 km of its spot, so a pin never marks a home."
-msgstr ""
+msgstr "Um missionário sem marcador ainda tem um cartão no site, mas não tem marcador no mapa. O mapa do site e o Mapa de missionários no espaço de trabalho mostram cada marcador a cerca de 1 km do seu ponto, então um marcador nunca indica uma residência."
 
 msgid "A missionary's expense takes its type from the Missionary."
 msgstr "A despesa de um missionário recebe o tipo a partir do Missionário."
@@ -6909,7 +6909,7 @@ msgstr "Uma nova passagem está na sua lista."
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "A new request starts as <b>Requested</b>. The other statuses are <b>Being Prayed For</b> and <b>Answered</b>. Church Manager, Church Pastoral Care and System Manager users can set any status. The member who made a request can only mark it Answered, or set it back to Requested (see <a href=\"#the-prayer-list-in-the-member-portal\">The Prayer List in the member portal</a>). The prayer team and other staff can see the status but not change it."
-msgstr ""
+msgstr "Um novo pedido começa como <b>Solicitado</b>. As outras situações são <b>Sendo orado</b> e <b>Respondido</b>. Usuários com Gerente da igreja, Cuidado pastoral da igreja e Gerente do sistema podem definir qualquer situação. O membro que fez um pedido só pode marcá-lo como Respondido ou voltá-lo para Solicitado (veja <a href=\"#the-prayer-list-in-the-member-portal\">A lista de oração no portal do membro</a>). A equipe de oração e os outros colaboradores podem ver a situação, mas não alterá-la."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A new room is <b>Bookable</b>. Untick Bookable for a room that people may not book, such as the church office. Bookings of a room that is not bookable are refused."
@@ -6917,11 +6917,11 @@ msgstr "Uma sala nova é <b>Reservável</b>. Desmarque Reservável em uma sala q
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A new site has no translations. The setup wizard asks which ones your church reads: search the list of the Free Use Bible API by name or language, tick each translation that you want, and choose one as your church's default. Churchit adds only the translations that you tick."
-msgstr ""
+msgstr "Um novo site não tem traduções. O assistente de configuração pergunta quais a sua igreja lê: pesquise a lista da Free Use Bible API por nome ou idioma, marque cada tradução que você quer e escolha uma como a padrão da sua igreja. O Churchit adiciona só as traduções que você marcar."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "A new site starts with the public website off, because most churches already have a website, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who is not signed in sees only the login page. Members sign in and keep the member portal and the pages that are on, such as Calendar, Give and Bulletins."
-msgstr ""
+msgstr "Um novo site começa com o site público desligado, porque a maioria das igrejas já tem um site, a menos que você tenha marcado <b>Mostrar um site público</b> no assistente de configuração. Para abri-lo depois, desmarque <b>Desligar o site público</b> na seção Páginas do site de <b>Recursos da igreja</b> e salve. Enquanto a caixa está marcada, um visitante que não entrou vê apenas a página de login. Os membros entram e mantêm o portal do membro e as páginas que estão ativadas, como Calendário, Contribuir e Boletins."
 
 #. Description of a DocType
 msgid "A note about a person. Its category decides who can read it."
@@ -7006,7 +7006,7 @@ msgstr "Uma pessoa lidera um grupo quando a Função no grupo dela tem <b>Lidera
 #. Description of the 'Restrictions' (Section Break) field in DocType 'Cit
 #. Position Type'
 msgid "A person must meet every restriction set. Leave a field blank for no restriction."
-msgstr ""
+msgstr "Uma pessoa precisa atender a todas as restrições definidas. Deixe um campo em branco para não ter restrição."
 
 #. Description of a DocType
 msgid "A person on an Event's attendance, and how they took part."
@@ -7320,10 +7320,10 @@ msgid "A way a room can be set up, such as Banquet or Theatre, with the number o
 msgstr "Uma forma de dispor uma sala, como Banquete ou Auditório, com o número de pessoas que ela acomoda."
 
 msgid "A wedding date cannot be before the birth date."
-msgstr ""
+msgstr "A data de casamento não pode ser anterior à data de nascimento."
 
 msgid "A wedding date cannot be in the future."
-msgstr ""
+msgstr "A data de casamento não pode estar no futuro."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A work order is a task for a repair or a job on an asset or a room. Set <b>Type</b> to <b>Work Order</b>. The Work Order section then shows <b>Requested By</b> (the person who asked), <b>Asset</b> and <b>Room</b>. The asset, the room and the person must belong to the church of the task, or be shared with all churches."
@@ -7617,14 +7617,14 @@ msgstr "Pedidos de oração ativos"
 
 #. Name of a Dashboard Chart
 msgid "Active Prayer Requests by Type"
-msgstr ""
+msgstr "Pedidos de oração ativos por tipo"
 
 msgid "Active Tokens"
 msgstr "Tokens ativos"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Active prayer requests appear here by type."
-msgstr ""
+msgstr "Os pedidos de oração ativos aparecem aqui por tipo."
 
 #. Label of the actual (Currency) field in DocType 'Cit Budget Line'
 msgid "Actual"
@@ -7644,7 +7644,7 @@ msgid "Add All Expense Types"
 msgstr "Adicionar todos os tipos de despesa"
 
 msgid "Add Bible Translation"
-msgstr ""
+msgstr "Adicionar tradução da Bíblia"
 
 msgid "Add Card Photo"
 msgstr "Adicionar foto do cartão"
@@ -7946,7 +7946,7 @@ msgstr "Não foi possível localizar o endereço no mapa."
 
 #. Description of the 'Map Address' (Link) field in DocType 'Cit Missionary'
 msgid "Address to place the map pin on. Kept apart from the mailing Addresses."
-msgstr ""
+msgstr "Endereço onde colocar o marcador no mapa. Fica separado dos Endereços de correspondência."
 
 #. Label of the addresses (Table) field in DocType 'Cit Missionary'
 #. Label of the addresses (Table) field in DocType 'Cit Missionary Agency'
@@ -8613,7 +8613,7 @@ msgstr "Aprovado em não pode ser anterior à Data da reunião."
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Approved and completed room bookings appear here by week."
-msgstr ""
+msgstr "As reservas de sala aprovadas e concluídas aparecem aqui por semana."
 
 #. Label of the approved_for_list (Check) field in DocType 'Cit Prayer Request'
 msgid "Approved for List"
@@ -9226,7 +9226,7 @@ msgstr "Crenças adicionadas por mês"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Beliefs appear here by the month that you added them."
-msgstr ""
+msgstr "As crenças aparecem aqui pelo mês em que você as adicionou."
 
 #. Description of the Onboarding Step 'Beliefs'
 msgid "Beliefs capture your doctrinal statements and can be published to the public website."
@@ -9437,7 +9437,7 @@ msgstr "As duas pessoas têm estes dados. Escolha o que deve ficar."
 
 #, python-brace-format
 msgid "Both {0} and {1} exist, so the update cannot tell which one holds the data. Restore the backup taken before the update and ask for help."
-msgstr ""
+msgstr "{0} e {1} existem, então a atualização não consegue saber qual deles guarda os dados. Restaure o backup feito antes da atualização e peça ajuda."
 
 #. Label of the is_bounced (Check) field in DocType 'Cit Email Address'
 msgid "Bounced"
@@ -10635,7 +10635,7 @@ msgstr "E-mails e mensagens de texto da igreja, boletins, modelos de e-mail, con
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Church emails that were sent appear here by month."
-msgstr ""
+msgstr "Os e-mails da igreja que foram enviados aparecem aqui por mês."
 
 #. Description of the 'Church Roles' (Table MultiSelect) field in DocType 'Cit
 #. Bulletin Settings'
@@ -10745,7 +10745,7 @@ msgid "Churchit has no chat of its own. For chat between staff, a System Manager
 msgstr "O Churchit não tem um chat próprio. Para conversas entre os colaboradores, um Gerente do sistema pode instalar o <a href=\"https://github.com/frappe/raven\">Raven</a>, um app gratuito do Frappe, no mesmo site. A barra lateral de Comunicações passa então a ter um link <b>Chat dos colaboradores</b>. Somente uma pessoa com a função <b>Raven User</b> pode usar o Raven. Os membros não podem: para enviar uma mensagem a um grupo, um líder usa <b>Enviar mensagem ao grupo</b> no portal do membro."
 
 msgid "Churchit is too old to update"
-msgstr ""
+msgstr "O Churchit está muito antigo para atualizar"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit keeps a history of changes to care requests, care assignments, visits and member transfers, in Activity at the bottom of the form. With more than one church, the caregiver must be able to see the request's church."
@@ -10786,7 +10786,7 @@ msgstr "O Churchit recusa uma fonte de conhecimento do Flow que leia um destes."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Churchit refuses a booking that clashes with another booking of the same room, unless both bookings have Can Share Room ticked. It names the bookings in the way, with their purpose and time. It counts the bookings of other churches but does not name them."
-msgstr ""
+msgstr "O Churchit recusa uma reserva que conflita com outra reserva da mesma sala, a menos que as duas reservas tenham Pode compartilhar a sala marcado. Ele indica as reservas que estão no caminho, com a finalidade e o horário delas. Ele conta as reservas de outras igrejas, mas não as nomeia."
 
 msgid "Churchit refuses a new knowledge source, or a change that makes one read, on a DocType in the Blocked from Flow Knowledge list below. A source that is already saved keeps its daily copy: the AI Access panel lists it."
 msgstr "O Churchit recusa uma nova fonte de conhecimento, ou uma alteração que faça uma fonte ler, em um DocType da lista Bloqueado no conhecimento do Flow abaixo. Uma fonte que já está salva mantém a cópia diária: o painel Acesso da IA a lista."
@@ -10843,7 +10843,7 @@ msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "O Churchit desligou o acesso da IA (MCP) neste site"
 
 msgid "Churchit update stopped"
-msgstr ""
+msgstr "Atualização do Churchit interrompida"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left since you wrote it are counted correctly. It leaves out:"
@@ -11739,7 +11739,7 @@ msgstr "Coletas"
 
 #. Name of a Dashboard Chart
 msgid "Collections Sum"
-msgstr ""
+msgstr "Soma das coletas"
 
 #. Name of a report
 msgid "Collections This Month"
@@ -12016,10 +12016,10 @@ msgid "Content"
 msgstr "Conteúdo"
 
 msgid "Continue to Desk"
-msgstr ""
+msgstr "Continuar para o Desk"
 
 msgid "Continue to Member Portal"
-msgstr ""
+msgstr "Continuar para o Portal do membro"
 
 msgid "Contribution Statement"
 msgstr "Extrato de contribuições"
@@ -12078,7 +12078,7 @@ msgid "Correct it here"
 msgstr "Corrija aqui"
 
 msgid "Could not add the Bible translations ticked in the setup wizard"
-msgstr ""
+msgstr "Não foi possível adicionar as traduções da Bíblia marcadas no assistente de configuração"
 
 #, python-brace-format
 msgid "Could not add the missionary {0} from the setup wizard"
@@ -12104,10 +12104,10 @@ msgid "Could not link the portal login {0} to a Person"
 msgstr "Não foi possível vincular o login do portal {0} a uma Pessoa"
 
 msgid "Could not load the Free Use Bible API's list of translations"
-msgstr ""
+msgstr "Não foi possível carregar a lista de traduções da Free Use Bible API"
 
 msgid "Could not load the list of free Bible translations. Add translations later in Bible Translation."
-msgstr ""
+msgstr "Não foi possível carregar a lista de traduções gratuitas da Bíblia. Adicione traduções depois em Tradução da Bíblia."
 
 #, python-brace-format
 msgid "Could not reach printer {0}:{1} ({2})."
@@ -12510,7 +12510,7 @@ msgid "Default Sections"
 msgstr "Seções padrão"
 
 msgid "Default Translation"
-msgstr ""
+msgstr "Tradução padrão"
 
 #. Label of the column_break_defaults (Column Break) field in DocType 'Cit
 #. Group Type'
@@ -12983,7 +12983,7 @@ msgstr "Cada igreja dá às suas salas os seus próprios nomes, então duas igre
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Each day Churchit updates the rows of this week and last week. A Church Manager can fill the past year: open Weekly Metrics and click Fill the Last 52 Weeks."
-msgstr ""
+msgstr "Todo dia o Churchit atualiza as linhas desta semana e da semana passada. Um Gerente da igreja pode preencher o último ano: abra Métricas semanais e clique em Preencher as últimas 52 semanas."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each discount takes its Amount off, or its Percent when Amount is empty. A Valid Until date ends any discount after that day. When more than one discount applies, only the largest comes off. The amount due is never below 0."
@@ -13719,7 +13719,7 @@ msgstr "Despesas & orçamentos"
 
 #. Name of a Dashboard Chart
 msgid "Expenses Over Time"
-msgstr ""
+msgstr "Despesas ao longo do tempo"
 
 #. Label of a Sidebar Item
 msgid "Expenses Report"
@@ -13886,7 +13886,7 @@ msgstr "Campo"
 #. Label of the location_section (Section Break) field in DocType 'Cit
 #. Missionary'
 msgid "Field Location"
-msgstr ""
+msgstr "Local no campo"
 
 #. Paragraph text in the Help Workspace
 msgid "Fields that hold a Bible reference, such as the Church Verse, a bulletin's Verse of the Week, a belief's Bible References, a sermon slide or a Bible Memory passage, suggest books, chapters and verses as you type. Short names work, so jn finds John. Separate several passages with a semicolon, such as Romans 3:23; Ephesians 2:8-9."
@@ -13938,7 +13938,7 @@ msgstr "Preenchido a partir do endereço pelo serviço de mapas."
 
 #. Description of the 'Country' (Link) field in DocType 'Cit Missionary'
 msgid "Filled in from the Map Address when one is set."
-msgstr ""
+msgstr "Preenchido a partir do Endereço no mapa quando há um."
 
 #. Description of the 'Expires On' (Date) field in DocType 'Cit Background
 #. Check'
@@ -13972,7 +13972,7 @@ msgstr "Filtros: {0}."
 
 #. Name of a Dashboard Chart
 msgid "Finance Summary"
-msgstr ""
+msgstr "Resumo financeiro"
 
 #. Title of a Sidebar
 #. Name of a Workspace
@@ -14351,7 +14351,7 @@ msgstr "O agente assistente geral do Frappe, frappe/Flow, pode adicionar, altera
 
 #. Paragraph text in the Help Workspace
 msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
-msgstr ""
+msgstr "As ferramentas do próprio Frappe ficam no aplicativo Plataforma, que a tela Aplicativos mostra apenas aos Gerentes do sistema. A barra lateral <b>Configurações</b> lista as configurações de que uma igreja precisa, como Usuários, Contas de e-mail (na pasta E-mail) e Configurações de impressão (na pasta Impressão). O assistente de configuração pergunta quais partes do Churchit a sua igreja vai usar. Para ocultar um módulo depois, desmarque-o em <b>Recursos da igreja</b>."
 
 #. Option for the 'Text Source' (Select) field in DocType 'Cit Bible
 #. Translation'
@@ -14458,7 +14458,7 @@ msgstr "Saldos dos fundos"
 
 #. Name of a Dashboard Chart
 msgid "Fund Goal Progress"
-msgstr ""
+msgstr "Progresso das metas dos fundos"
 
 #. Name of a report
 #. Label of a Sidebar Item
@@ -16678,7 +16678,7 @@ msgstr "Mapa"
 
 #. Label of the location_address (Link) field in DocType 'Cit Missionary'
 msgid "Map Address"
-msgstr ""
+msgstr "Endereço no mapa"
 
 #. Label of the map_section (Section Break) field in DocType 'Cit People
 #. Settings'
@@ -16712,7 +16712,7 @@ msgstr "Estado civil"
 
 #. Description of the 'Gender' (Select) field in DocType 'Cit Person'
 msgid "Marital Status and Spouse stay hidden until the gender is Male or Female."
-msgstr ""
+msgstr "Estado civil e Cônjuge ficam ocultos até o gênero ser Masculino ou Feminino."
 
 #. Label of a Sidebar Item
 msgid "Marital Statuses"
@@ -17230,7 +17230,7 @@ msgstr "Missionários que você apoia"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Missionaries appear here by status."
-msgstr ""
+msgstr "Os missionários aparecem aqui por situação."
 
 #. Name of a Dashboard Chart
 #. Label of a chart in the Missions Workspace
@@ -17754,7 +17754,7 @@ msgid "No Bible translation is ready to read yet."
 msgstr "Nenhuma tradução da Bíblia está pronta para leitura ainda."
 
 msgid "No Bible translation is ready to read yet. A Church Manager adds translations in Bible Translation, and the text shows here."
-msgstr ""
+msgstr "Nenhuma tradução da Bíblia está pronta para leitura ainda. Um Gerente da igreja adiciona traduções em Tradução da Bíblia, e o texto aparece aqui."
 
 msgid "No Churchit guide"
 msgstr "Sem guia do Churchit"
@@ -18070,7 +18070,7 @@ msgid "Not Merged"
 msgstr "Não mesclado"
 
 msgid "Not Qualified"
-msgstr ""
+msgstr "Não qualificado"
 
 msgid "Not Renamed"
 msgstr "Não renomeado"
@@ -18375,7 +18375,7 @@ msgstr "Ligado"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "On <b>My Details</b>, a member changes their name, gender, birthday, allergies, emails, phone numbers (with the primary ones), marital status, anniversary and photo. The birthday goes into the Birth life event, so Birth Date and Age follow, and the anniversary into the Wedding life event. Members cannot change their addresses there: they tell the church office."
-msgstr ""
+msgstr "Em <b>Meus dados</b>, um membro altera o nome, o gênero, o aniversário, as alergias, os e-mails, os telefones (com os principais), o estado civil, o aniversário de casamento e a foto. O aniversário vai para o marco da vida Nascimento, então Data de nascimento e Idade o acompanham, e o aniversário de casamento para o marco da vida Casamento. Os membros não podem alterar seus endereços ali: eles avisam a secretaria da igreja."
 
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "On Smart List"
@@ -18631,7 +18631,7 @@ msgstr "Só usuários com as funções Gerente da igreja, Editor de pessoas da i
 
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Another status removes the spouse from both people. The Wedding life event stays."
-msgstr ""
+msgstr "Só pessoas Casadas e Viúvas têm Cônjuge e Aniversário de casamento. Outra situação remove o cônjuge das duas pessoas. O marco da vida Casamento permanece."
 
 msgid "Only Open Positions"
 msgstr "Somente cargos em aberto"
@@ -19775,7 +19775,7 @@ msgid "Pick the colors of your website and member portal, then save. Each theme 
 msgstr "Escolha as cores do seu site e do portal do membro e salve. Cada tema tem uma página clara e uma escura. Pré-visualização abre a sua página inicial em um tema antes de você salvar."
 
 msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr ""
+msgstr "Escolha as traduções gratuitas que a sua igreja lê, da Free Use Bible API. Cada uma baixa o seu texto na primeira vez que alguém a lê. Adicione mais, ou uma tradução para a qual a sua igreja tem licença, depois em Tradução da Bíblia."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21337,7 +21337,7 @@ msgstr "Proibido de buscar {0}"
 #. Label of the restrictions_section (Section Break) field in DocType 'Cit
 #. Position Type'
 msgid "Restrictions"
-msgstr ""
+msgstr "Restrições"
 
 msgid "Resubscribe to Church Emails"
 msgstr "Reinscrever nos E-mails da igreja"
@@ -21605,7 +21605,7 @@ msgstr "Linha {0}: {1} pertence a outra igreja, então só essa igreja pode adic
 
 #, python-brace-format
 msgid "Row {0}: {1} belongs to another church, so you cannot name them as a spouse."
-msgstr ""
+msgstr "Linha {0}: {1} pertence a outra igreja, então você não pode indicá-la como cônjuge."
 
 #, python-brace-format
 msgid "Row {0}: {1} cannot read the {2} records of this church, so they cannot review them."
@@ -21835,7 +21835,7 @@ msgid "Search by name"
 msgstr "Pesquisar por nome"
 
 msgid "Search by name or language"
-msgstr ""
+msgstr "Pesquisar por nome ou idioma"
 
 msgid "Search by name or phone number"
 msgstr "Pesquisar por nome ou número de telefone"
@@ -21852,7 +21852,7 @@ msgstr "Buscar pessoas"
 #. Description of the 'Free Use Bible API ID' (Autocomplete) field in DocType
 #. 'Cit Bible Translation'
 msgid "Search the Free Use Bible API list by name, language or ID."
-msgstr ""
+msgstr "Pesquise na lista da Free Use Bible API por nome, idioma ou ID."
 
 #. Option for the 'Repeat Week of Month' (Select) field in DocType 'Cit Event'
 msgid "Second"
@@ -22147,7 +22147,7 @@ msgstr "Sermões"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Sermons appear here by the month of their sermon date."
-msgstr ""
+msgstr "Os sermões aparecem aqui pelo mês da data do sermão."
 
 #. Name of a Dashboard Chart
 #. Label of a chart in the Study Workspace
@@ -22230,7 +22230,7 @@ msgstr "Definida pela linha Nascimento em Marcos da vida quando o ano é conheci
 #. Description of the 'Anniversary' (Date) field in DocType 'Cit Person'
 #. Description of the 'No Year' (Check) field in DocType 'Cit Person'
 msgid "Set from the Wedding row in Life Events."
-msgstr ""
+msgstr "Definido a partir da linha Casamento nos Marcos da vida."
 
 #. Description of the 'Due On' (Date) field in DocType 'Cit Care Request'
 msgid "Set from the urgency: Urgent 1 day, High 3 days, Medium 7 days and Low 14 days. You can change it."
@@ -23006,7 +23006,7 @@ msgstr "Começar de novo"
 
 #. Description of the 'Default Fund' (Check) field in DocType 'Cit Fund'
 msgid "Start new donations and expense types with this fund. Only one fund can be the default for this church."
-msgstr ""
+msgstr "Comece novas doações e novos tipos de despesa com este fundo. Só um fundo pode ser o padrão desta igreja."
 
 msgid "Starts"
 msgstr "Começa"
@@ -23371,7 +23371,7 @@ msgstr "Quadro de tarefas"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Tasks that are not completed appear here by priority."
-msgstr ""
+msgstr "As tarefas que não estão concluídas aparecem aqui por prioridade."
 
 #. Description of the Onboarding Step 'Tasks'
 msgid "Tasks track work to be done, optionally broken into sub-tasks and linked to the records they are about."
@@ -23644,7 +23644,7 @@ msgstr "A página <b>Diretório</b> do portal do membro lista as pessoas da igre
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "The <b>Field Location</b> section on the Details tab holds the <b>Country</b> and the pin on the missions map. It opens by itself when it holds a Map Address or a Country. Otherwise, click <b>Field Location</b> to open it. Two ways to place the pin:"
-msgstr ""
+msgstr "A seção <b>Local no campo</b> na aba Detalhes guarda o <b>País</b> e o marcador no mapa de missões. Ela abre sozinha quando tem um Endereço no mapa ou um País. Caso contrário, clique em <b>Local no campo</b> para abri-la. Duas maneiras de colocar o marcador:"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The <b>Finances</b> workspace starts with the work that waits for you, the oldest first: <b>Gifts with No Person</b> (paid online gifts that no person is linked to), <b>Donations Needing Review</b> (online gifts whose charge does not agree with the gift), <b>Pending Expenses</b> (expenses that are saved but not submitted) and <b>Pending Alms Requests</b> (requests that wait for a decision, or approved requests that wait for their expense)."
@@ -23652,7 +23652,7 @@ msgstr "O espaço de trabalho <b>Finanças</b> começa com o trabalho que aguard
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The <b>Income Statement</b>, in the Accounting folder, shows the income, the expenses and the net of each fund, from January 1 to today at first. The transaction reports name the record behind each row: a Collection, an Expense or a Fund Transfer."
-msgstr ""
+msgstr "A <b>Demonstração de resultados</b>, na pasta Contabilidade, mostra a receita, as despesas e o saldo de cada fundo, de 1º de janeiro até hoje, no início. Os relatórios de transações indicam o registro por trás de cada linha: uma Coleta, uma Despesa ou uma Transferência entre fundos."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Member QR Card</b> print format prints a wallet card, the size of a bank card, with the church name, the person's name, photo and a QR code. Open the person, click the print icon and choose Member QR Card. At the Check-In Station, the person shows the card to the camera with <b>Scan Card</b> to check in quickly."
@@ -23815,7 +23815,7 @@ msgid "The Bible page shows the Bible one chapter at a time. Choose a translatio
 msgstr "A página Bíblia mostra a Bíblia um capítulo de cada vez. Escolha uma tradução, um livro e um capítulo no topo da página e clique em <b>Próximo</b> ou <b>Anterior</b> para virar a página. Cada capítulo tem o seu próprio endereço, então você pode salvá-lo nos favoritos ou enviar o link a um colega. A página Bíblia do Desk é para os colaboradores."
 
 msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr ""
+msgstr "O leitor da Bíblia, os boletins e os slides do sermão usam esta tradução, a menos que você escolha outra. O texto dela baixa agora."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -23836,7 +23836,7 @@ msgstr "O Diretório da igreja é um livro impresso (ou em PDF) da sua igreja: c
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Open the Church afterwards to fill in the rest. To see what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
-msgstr ""
+msgstr "O registro da Igreja guarda os dados da sua igreja: nome e abreviação, endereço, telefone e e-mail, texto sobre a igreja, declaração de missão, versículo, imagem e configurações como a tradução da Bíblia padrão. O Churchit usa esses dados no site, no boletim, no Diretório da igreja, nos extratos de contribuições e nos e-mails. O assistente de configuração pede o nome, o e-mail e o telefone da igreja e cria a abreviação com as iniciais do nome. Depois, abra a Igreja para preencher o restante. Para ver o que cada campo significa, clique em <b>...</b> e em <b>Fazer o tour</b> no formulário da Igreja."
 
 #. Description of the 'Collection' (Link) field in DocType 'Cit Online
 #. Donation'
@@ -23903,7 +23903,7 @@ msgstr "A barra lateral Fundamentos lista <b>Igrejas</b>, <b>Crenças</b> e o <b
 
 #, python-brace-format
 msgid "The Free Use Bible API has no translation {0}."
-msgstr ""
+msgstr "A Free Use Bible API não tem a tradução {0}."
 
 msgid "The Garcia Family"
 msgstr "A família Garcia"
@@ -24286,7 +24286,7 @@ msgstr "A cópia diária de uma fonte de conhecimento do Flow que já lê regist
 
 #. Description of the 'Maximum Age' (Int) field in DocType 'Cit Position Type'
 msgid "The daily job ends a position for someone the day they grow past this age."
-msgstr ""
+msgstr "A rotina diária encerra um cargo de uma pessoa no dia em que ela passa desta idade."
 
 #. Description of the 'Shared Date' (Date) field in DocType 'Cit Letter'
 msgid "The date the letter was shared to the church."
@@ -24951,7 +24951,7 @@ msgstr "O período tem {0} encontros. A grade mostra os primeiros {1}. Escolha u
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The reader shows text only after your church adds a translation (see Translations). Until then, it shows a message. The reader opens in your church's <b>Default Bible Translation</b>, set on the Settings tab of the <a href=\"/desk/manual%3A-foundations\">Church</a> form. A branch church with no default of its own uses the default of its parent church. The bulletin and the sermon slides also use this translation unless you choose another one."
-msgstr ""
+msgstr "O leitor só mostra texto depois que a sua igreja adiciona uma tradução (veja Traduções). Até lá, ele mostra uma mensagem. O leitor abre na <b>Tradução da Bíblia padrão</b> da sua igreja, definida na aba Configurações do formulário da <a href=\"/desk/manual%3A-foundations\">Igreja</a>. Uma igreja filial sem padrão próprio usa o padrão da sua igreja sede. O boletim e os slides do sermão também usam essa tradução, a menos que você escolha outra."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The recommended list is: Alms Request, Authorized Pickup, Background Check, Care Assignment, Care Request, Collection, Connection Card, Connection Card Photo, Counseling Case, Giving Import, Giving Statement, Meeting Minutes, Member Transfer, Online Donation, Person Note, Pickup Restriction, Pledge, Prayer, Prayer Request and Visitation Log."
@@ -24981,7 +24981,7 @@ msgid "The reminders for overdue follow-up cards, overdue care requests and plan
 msgstr "Os lembretes de fichas de acompanhamento atrasadas, pedidos de cuidado atrasados e visitas planejadas são ativados e desativados em <b>Configurações de pessoas</b>, em Lembretes. Um Gerente do sistema pode mudar o texto deles em Notificações, mas não pode ativá-los nem desativá-los lá."
 
 msgid "The rename to Cit did not finish. Restore the backup taken before the update."
-msgstr ""
+msgstr "A renomeação para Cit não terminou. Restaure o backup feito antes da atualização."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The report lists each living person who has done at least one step, with a tick for each step done and the first step not done yet. With more than one church, a pathway counts only the people of its own church. To start a follow-up when a person reaches a step, add an <b>On Smart List</b> trigger with the step's list to a Follow-up Workflow (see Follow-up)."
@@ -25050,7 +25050,7 @@ msgstr "As configurações acima valem para todas as igrejas. As Funções da ig
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "The setup wizard of a new site has a <b>Missionaries You Support</b> step. Each row with a name there becomes an Active missionary with its agency, country and email. The website shows none of them until you tick <b>Publish</b> on each one. Tick <b>Sensitive</b> there for a missionary who serves where it is unsafe to be named."
-msgstr ""
+msgstr "O assistente de configuração de um novo site tem uma etapa <b>Missionários que você apoia</b>. Cada linha com um nome ali se torna um missionário Ativo com sua agência, país e e-mail. O site não mostra nenhum deles até você marcar <b>Publicar</b> em cada um. Marque <b>Sigiloso</b> ali para um missionário que serve onde é perigoso ser citado pelo nome."
 
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
@@ -25127,7 +25127,7 @@ msgstr "A tradução em que os versículos são impressos nos boletins e nos sli
 
 #, python-brace-format
 msgid "The update did not add the field {0} to {1}. Restore the backup taken before the update and ask for help."
-msgstr ""
+msgstr "A atualização não adicionou o campo {0} a {1}. Restaure o backup feito antes da atualização e peça ajuda."
 
 #. Description of the 'Approvers' (Table MultiSelect) field in DocType 'Cit
 #. Room'
@@ -25267,7 +25267,7 @@ msgstr "Não há guia sobre esse tópico. Os tópicos são: {0}."
 
 #, python-brace-format
 msgid "These DocTypes have no file in the app: {0}."
-msgstr ""
+msgstr "Estes DocTypes não têm arquivo no aplicativo: {0}."
 
 #, python-brace-format
 msgid "These are not questions of this Question Set: {0}"
@@ -25279,7 +25279,7 @@ msgstr "Estas datas se sobrepõem a {0}. Os relatórios de orçamento mostram um
 
 #, python-brace-format
 msgid "These modules keep their old names: {0}."
-msgstr ""
+msgstr "Estes módulos mantêm os nomes antigos: {0}."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "These notifications are on when Churchit is installed. A System Manager can change who gets them and what they say in Notifications (in the Settings sidebar):"
@@ -25319,7 +25319,7 @@ msgstr "Estas canções não têm um arranjo com letra em uma cifra ChordPro:"
 
 #, python-brace-format
 msgid "These tables keep their old names: {0}."
-msgstr ""
+msgstr "Estas tabelas mantêm os nomes antigos: {0}."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "These two fields say how the person is connected to the church:"
@@ -25491,7 +25491,7 @@ msgid "This group is not public. Ask the group leader to add you."
 msgstr "Este grupo não é público. Peça ao líder do grupo para adicionar você."
 
 msgid "This is a demo site. The demo login is filled in for you."
-msgstr ""
+msgstr "Este é um site de demonstração. O login de demonstração já está preenchido para você."
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "This is why the <b>Active Prayer Requests</b> card on the Summary can show a smaller number than the Active Prayer Requests list. The card counts only the open requests whose End Date has not passed. The list also shows open requests whose End Date has passed, so that you can find them and set their status."
@@ -26262,7 +26262,7 @@ msgid "Translation"
 msgstr "Tradução"
 
 msgid "Translations"
-msgstr ""
+msgstr "Traduções"
 
 msgid "Treasurer"
 msgstr "Tesoureiro"
@@ -26498,7 +26498,7 @@ msgid "Unknown Age"
 msgstr "Idade desconhecida"
 
 msgid "Unknown State"
-msgstr ""
+msgstr "Estado desconhecido"
 
 #, python-brace-format
 msgid "Unknown book in the text file: {0}"
@@ -26556,7 +26556,7 @@ msgstr "Até"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "Until a translation is ready, the Bible reader shows a message instead of the text."
-msgstr ""
+msgstr "Até que uma tradução esteja pronta, o leitor da Bíblia mostra uma mensagem no lugar do texto."
 
 #, python-brace-format
 msgid "Until {0}"
@@ -26566,7 +26566,7 @@ msgstr "Até {0}"
 #. Option for the 'Gender' (Select) field in DocType 'Cit Person'
 #. Option in a Select field in the update-your-details Web Form
 msgid "Unverified"
-msgstr ""
+msgstr "Não verificado"
 
 #, python-brace-format
 msgid "Up to {0} people"
@@ -26590,7 +26590,7 @@ msgstr "Próximos encontros (dias)"
 
 #, python-brace-format
 msgid "Update Churchit to version {0} (commit {1}), the last release before the Cit rename, run migrate, then update again. This site did not run {2} of the patches of that release, for example {3}. The README section \"Updating to the Cit names\" gives the steps."
-msgstr ""
+msgstr "Atualize o Churchit para a versão {0} (commit {1}), a última versão antes da renomeação para Cit, execute migrate e atualize de novo. Este site não executou {2} dos patches dessa versão, por exemplo {3}. A seção \"Updating to the Cit names\" do README dá os passos."
 
 #. Label of the show_online_link (Check) field in DocType 'Cit Contact
 #. Verification'
@@ -27046,7 +27046,7 @@ msgstr "Site da igreja"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Web pages appear here by content type."
-msgstr ""
+msgstr "As páginas web aparecem aqui por tipo de conteúdo."
 
 msgid "Webhooks and Server Scripts that send records to an AI service."
 msgstr "Webhooks e Scripts do servidor que enviam registros a um serviço de IA."
@@ -27153,7 +27153,7 @@ msgstr "Contribuições semanais"
 
 #. Name of a Dashboard Chart
 msgid "Weekly Giving (52 Weeks)"
-msgstr ""
+msgstr "Contribuições semanais (52 semanas)"
 
 #. Label of a Sidebar Item
 msgid "Weekly Metrics"
@@ -27407,7 +27407,7 @@ msgstr "Quando um líder salvou pela última vez a presença desta reunião."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "When a paid sign-up is cancelled or declined, or loses its place, its <b>Payment Status</b> is <b>Refund Due</b> and Church Finance gets an alert. Refund it at the payment processor and cancel its collection or add a negative donation, then click <b>Actions</b>, then <b>Record Refund</b> on the sign-up. For a paid form, refund it at the payment processor, then open the Form Response and click <b>Record Refund</b>."
-msgstr ""
+msgstr "Quando uma inscrição paga é cancelada ou recusada, ou perde a vaga, a sua <b>Situação do pagamento</b> passa a ser <b>Reembolso pendente</b> e as Finanças da igreja recebem um alerta. Reembolse no processador de pagamentos e cancele a coleta dela ou adicione uma doação negativa, depois clique em <b>Ações</b> e em <b>Registrar reembolso</b> na inscrição. Para um formulário pago, reembolse no processador de pagamentos, depois abra a Resposta de formulário e clique em <b>Registrar reembolso</b>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so that their giving and attendance still count in reports."
@@ -27591,7 +27591,7 @@ msgstr "Quando você salva uma nova filial, uma mensagem informa do que a filial
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "When you save a new pin, the website map and the Missionary Map on the workspace move it within a few seconds, also for anyone who has them open. Nobody needs to reload the page."
-msgstr ""
+msgstr "Quando você salva um novo marcador, o mapa do site e o Mapa de missionários no espaço de trabalho o movem em poucos segundos, também para quem os tem abertos. Ninguém precisa recarregar a página."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save, Churchit makes a board with a column for each step. Click <b>Open Board</b> to see it. You cannot remove a step while open cards are on it. Only Church Managers add and change workflows."
@@ -27642,7 +27642,7 @@ msgstr "Onde esses detalhes aparecem:"
 #. Description of the 'Field Location' (Section Break) field in DocType 'Cit
 #. Missionary'
 msgid "Where this missionary serves. Picking a Map Address places the pin on the missions map."
-msgstr ""
+msgstr "Onde este missionário serve. Escolher um Endereço no mapa coloca o marcador no mapa de missões."
 
 msgid "Where you are asked to serve"
 msgstr "Onde pedem que você sirva"
@@ -27667,7 +27667,7 @@ msgstr "Se aplicativos de IA podem se conectar a este site. Desligado por padrã
 
 #. Description of a DocType
 msgid "Whether a person is single, married, widowed or divorced, or a status the church adds. Only Married and Widowed people have a spouse and an anniversary."
-msgstr ""
+msgstr "Se uma pessoa é solteira, casada, viúva ou divorciada, ou uma situação que a igreja adiciona. Só pessoas Casadas e Viúvas têm cônjuge e aniversário de casamento."
 
 #. Description of a DocType
 msgid "Whether a person still takes part in the church: Active, Inactive, or a status the church adds."
@@ -27760,7 +27760,7 @@ msgstr "Quem vê o que é enviado a este modelo. Defina de acordo com os termos 
 
 #. Description of the 'Spouse' (Link) field in DocType 'Cit Life Event'
 msgid "Who the person married. Linking a spouse on the person fills it in."
-msgstr ""
+msgstr "Com quem a pessoa se casou. Vincular um cônjuge na pessoa preenche este campo."
 
 #. Description of the 'People' (Table) field in DocType 'Cit Missionary'
 msgid "Who this record is about, such as a couple and their children, or an organization's contact."
@@ -28045,8 +28045,8 @@ msgid "Yes, true or Child makes the person a Child of their household. Everyone 
 msgstr "\"Yes\", \"true\" ou \"Child\" torna a pessoa uma Criança da família. Todas as outras pessoas da família são Adultos."
 
 #. Paragraph text in the Help Workspace
-msgid "Yes. Churchit comes in English, Spanish, Brazilian Portuguese, French, German, Swahili, Indonesian, Korean and Simplified Chinese. A System Manager sets the language for the whole site in <b>System Settings</b>. A staff member can pick their own language in <b>Settings</b> in the user menu, and a System Manager can set a member's language on their user. A visitor to the public website sees the language of their browser. To offer Swahili, Indonesian or Korean, a System Manager first ticks <b>Enabled</b> on that language in the <b>Language</b> list. AI made the first translations, so a native speaker may find a word to improve. Tell us on <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
-msgstr "Sim. O Churchit está disponível em inglês, espanhol, português do Brasil, francês, alemão, suaíli, indonésio, coreano e chinês simplificado. Um Gerente do sistema define o idioma de todo o site em <b>Configurações do sistema</b>. Um colaborador pode escolher o próprio idioma em <b>Configurações</b>, no menu do usuário, e um Gerente do sistema pode definir o idioma de um membro no usuário dele. Um visitante do site público vê o idioma do navegador dele. Para oferecer suaíli, indonésio ou coreano, um Gerente do sistema primeiro marca <b>Ativado</b> nesse idioma, na lista <b>Idioma</b>. A IA fez as primeiras traduções, então um falante nativo pode encontrar alguma palavra a melhorar. Conte para nós no <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
+msgid "Yes. Churchit comes in English and in each language that Frappe translates, plus Swahili: Afrikaans, Arabic, Bosnian, Bulgarian, Burmese, Croatian, Czech, Danish, Dutch, Finnish, French, German, Hindi, Hungarian, Indonesian, Italian, Khmer, Korean, Mongolian, Norwegian Bokmål, Persian, Polish, Portuguese, Brazilian Portuguese, Romanian, Russian, Serbian (Cyrillic and Latin), Simplified Chinese, Slovenian, Spanish, Swahili, Swedish, Tamil, Thai, Traditional Chinese, Turkish, Ukrainian, Uzbek, Vietnamese. A System Manager sets the language for the whole site in <b>System Settings</b>. A staff member can pick their own language in <b>Settings</b> in the user menu, and a System Manager can set a member's language on their user. A visitor to the public website sees the language of their browser. Frappe turns some languages off by default. To offer one of them, a System Manager first ticks <b>Enabled</b> on that language in the <b>Language</b> list. AI made the first translations, so a native speaker may find a word to improve. Tell us on <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
+msgstr "Sim. O Churchit está disponível em inglês e em cada idioma que o Frappe traduz, além do suaíli: africâner, árabe, bósnio, búlgaro, birmanês, croata, tcheco, dinamarquês, holandês, finlandês, francês, alemão, hindi, húngaro, indonésio, italiano, khmer, coreano, mongol, norueguês bokmål, persa, polonês, português, português brasileiro, romeno, russo, sérvio (cirílico e latino), chinês simplificado, esloveno, espanhol, suaíli, sueco, tâmil, tailandês, chinês tradicional, turco, ucraniano, usbeque, vietnamita. Um Gerente do sistema define o idioma de todo o site em <b>Configurações do sistema</b>. Um colaborador pode escolher o próprio idioma em <b>Configurações</b> no menu do usuário, e um Gerente do sistema pode definir o idioma de um membro no usuário dele. Um visitante do site público vê o idioma do seu navegador. O Frappe desativa alguns idiomas por padrão. Para oferecer um deles, um Gerente do sistema primeiro marca <b>Ativado</b> nesse idioma na lista <b>Idioma</b>. A IA fez as primeiras traduções, então um falante nativo pode encontrar uma palavra a melhorar. Conte para nós no <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
 
 #. Paragraph text in the Help Workspace
 msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the Setup folder of each module. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
@@ -28550,7 +28550,7 @@ msgstr "O seu site tem um feed de podcast dos seus sermões em /podcast.xml. Apl
 
 #. Success message of the Module Onboarding 'Web Site'
 msgid "Your website is set up. It starts turned off: to open it to visitors, clear Turn Off the Public Website in Church Features. To see it, open Website Settings and click \"View Website\"."
-msgstr ""
+msgstr "Seu site está configurado. Ele começa desligado: para abri-lo aos visitantes, desmarque Desligar o site público em Recursos da igreja. Para vê-lo, abra Configurações do Website e clique em \"Visualizar website\"."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "Your website starts with these pages: Home, Beliefs, Sermons, Missions, Ministries, Find a Group, Calendar, About Us, Contact Us and Give. Most of them list your records. A record shows on the website only when you tick <b>Publish</b> on it:"
@@ -28631,7 +28631,7 @@ msgid "contains"
 msgstr "contém"
 
 msgid "country"
-msgstr ""
+msgstr "país"
 
 #, python-brace-format
 msgid "day {0}"
@@ -29135,11 +29135,11 @@ msgstr "{0} arquivos ignorados: já existe na lista uma canção com o mesmo nú
 
 #, python-brace-format
 msgid "{0} fills in fields of each person, so it cannot be deleted."
-msgstr ""
+msgstr "{0} preenche campos de cada pessoa, então não pode ser excluído."
 
 #, python-brace-format
 msgid "{0} fills in fields of each person, so it cannot be renamed."
-msgstr ""
+msgstr "{0} preenche campos de cada pessoa, então não pode ser renomeado."
 
 #, python-brace-format
 msgid "{0} fixes saved."
@@ -29171,7 +29171,7 @@ msgstr "{0} faleceu. Confirme se este registro de {1} está correto."
 
 #, python-brace-format
 msgid "{0} has died. To record a new marriage, choose the new spouse in Spouse."
-msgstr ""
+msgstr "{0} faleceu. Para registrar um novo casamento, escolha o novo cônjuge em Cônjuge."
 
 #, python-brace-format
 msgid "{0} has no Bible text on this site yet. Pick another translation."
@@ -29275,23 +29275,23 @@ msgstr "{0} não aceita novos membros."
 
 #, python-brace-format
 msgid "{0} is for people at least {1} years old."
-msgstr ""
+msgstr "{0} é para pessoas com pelo menos {1} anos."
 
 #, python-brace-format
 msgid "{0} is for people no older than {1} years."
-msgstr ""
+msgstr "{0} é para pessoas com no máximo {1} anos."
 
 #, python-brace-format
 msgid "{0} is for people whose Gender is {1}."
-msgstr ""
+msgstr "{0} é para pessoas cujo Gênero é {1}."
 
 #, python-brace-format
 msgid "{0} is for people whose Marital Status is {1}."
-msgstr ""
+msgstr "{0} é para pessoas cujo Estado civil é {1}."
 
 #, python-brace-format
 msgid "{0} is for people whose Membership is {1}."
-msgstr ""
+msgstr "{0} é para pessoas cuja Membresia é {1}."
 
 #, python-brace-format
 msgid "{0} is full."
@@ -29367,7 +29367,7 @@ msgstr "{0} não é uma lista inteligente: uma lista de pessoas salva no Constru
 
 #, python-brace-format
 msgid "{0} is not a state or province of {1}."
-msgstr ""
+msgstr "{0} não é um estado ou província de {1}."
 
 #, python-brace-format
 msgid "{0} is not a step of {1}."
@@ -29756,7 +29756,7 @@ msgstr "{0}% do período decorrido"
 
 #, python-brace-format
 msgid "{0}, 1 book"
-msgstr ""
+msgstr "{0}, 1 livro"
 
 #, python-brace-format
 msgid "{0}, 1 perfect run"
@@ -29792,7 +29792,7 @@ msgstr "{0}, {1}"
 
 #, python-brace-format
 msgid "{0}, {1} books"
-msgstr ""
+msgstr "{0}, {1} livros"
 
 #, python-brace-format
 msgid "{0}, {1} perfect runs"

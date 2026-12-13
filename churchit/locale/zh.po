@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-11 15:34+0000\n"
+"POT-Creation-Date: 2026-12-12 23:02-0704\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: zh\n"
@@ -437,7 +437,7 @@ msgstr "- <b>联系人</b>：<b>电子邮件</b>、<b>电话号码</b>和<b>地�
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
-msgstr ""
+msgstr "- <b>创建示例数据</b>会在您的教会中添加虚构的人员、家庭、基金和其他记录，以及以其邮箱地址为密码的演示登录账号。会友登录演示账号 demo@demo.com 的密码是 Matthew10:8b，登录页面会为打开它的任何人自动填入，直到您删除示例数据为止。"
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Ctrl+S</b> saves the form.<br>- <b>Ctrl+K</b> opens Search.<br>- <b>Ctrl+G</b> opens Global Search.<br>- <b>Ctrl+Shift+R</b> reloads the page, if something did not load correctly."
@@ -449,7 +449,7 @@ msgstr "- <b>日期</b>和<b>金额</b>：奉献者付款的日期和全部金�
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Default Fund</b> marks the fund that Churchit picks first for a new donation row, a new expense type and the Give page. Only one fund can be the default for a church."
-msgstr ""
+msgstr "- <b>默认基金</b>标记新奉献记录行、新支出类型和奉献页面首先选用的基金。每个教会只能有一个默认基金。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Delete All Data</b> removes the sample records and every record of those kinds that you added yourself."
@@ -469,7 +469,7 @@ msgstr "- <b>“详细信息”标签页</b>：<b>教会名称</b>、<b>简称</
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- <b>Details</b>: the Status, the Agency, the photo, the <b>Mission Statement</b>, the Publish and Sensitive boxes, the <b>People</b> table, and the <b>Field Location</b> with the <b>Country</b> and the map pin. The Mission Statement is one or two sentences about their work. The bulletin and the Church Directory print it under the missionary's name."
-msgstr ""
+msgstr "- <b>详情</b>：状态、差会、照片、<b>使命宣言</b>、发布和敏感勾选框、<b>人员</b>表，以及带有<b>国家</b>和地图图钉的<b>服事地点</b>。使命宣言是一两句话，介绍他们的工作。周报和教会通讯录会把它印在宣教士姓名下方。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Details</b>: the name, membership and household at the top, then Other Names, Health and Emergency, Contact, Life Events and Relationships."
@@ -741,7 +741,7 @@ msgstr "- <b>致教会的信件</b>（记录标签页）：此人写来的信件
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Life Event Added</b>: a life event is added, for example a Baptism. A Wedding that an import adds starts no card."
-msgstr ""
+msgstr "- <b>人生大事已添加</b>：添加了人生大事，例如受洗。通过导入添加的结婚不会启动卡片。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Limit the spend.</b> Set <b>Token Budget</b> on each Churchit agent: the most tokens that one run may spend (0 means no limit). Also set a monthly limit at the provider (see <a href=\"#choose-an-ai-provider-for-flow\">Choose an AI provider for Flow</a>)."
@@ -773,7 +773,7 @@ msgstr "- <b>从ChordPro生成幻灯片</b>：点击<b>操作</b>，再点击<b>
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Marital Status</b> is Single, Married, Widowed or Divorced. <b>Spouse</b> and <b>Anniversary</b> show only for Married and Widowed people. Anniversary comes from the Wedding life event of the current marriage: to change it, change the date on that Wedding row."
-msgstr ""
+msgstr "- <b>婚姻状况</b>有单身、已婚、丧偶或离异。<b>配偶</b>和<b>结婚纪念日</b>只对已婚和丧偶的人员显示。结婚纪念日来自当前婚姻的结婚人生大事：要更改它，请修改该结婚行上的日期。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Medical Notes</b> is for health information that the church needs to know, such as a condition or a medicine. Only Church Manager, Church People Editor and Church Check-In users can see it, and only Church Managers and Church People Editors can change it. It is never printed, and members do not see it in the member portal. The Check-In Station shows it to check-in volunteers."
@@ -877,7 +877,7 @@ msgstr "- <b>新建人员</b>会打开新的人员表单。这适用于任何一
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- <b>New Prayer Request for the Prayer Team</b>, <b>Approved Prayer Request for the Prayer Team</b> and <b>New Private Prayer Request</b> (see the <a href=\"/desk/manual%3A-prayers\">Prayers manual</a>).<br>- <b>New Care Request</b>, <b>New Alms Request</b> and <b>Alms Request Approved</b> (see the People and Finances manuals).<br>- <b>Task Due</b> and <b>Room Booking Decided</b> (see the <a href=\"/desk/manual%3A-operations\">Operations manual</a>).<br>- <b>Position Aged Out</b>: emails the Church Managers when a position ends because its holder grew older than its Maximum Age (see <a href=\"/desk/manual%3A-people\">Roles in the church</a>)."
-msgstr ""
+msgstr "- <b>代祷团队的新代祷事项</b>、<b>代祷团队的已批准代祷事项</b>和<b>新的私密代祷事项</b>（见<a href=\"/desk/manual%3A-prayers\">祷告手册</a>）。<br>- <b>新关怀请求</b>、<b>新救济申请</b>和<b>救济申请已批准</b>（见人员手册和财务手册）。<br>- <b>任务到期</b>和<b>房间预订已决定</b>（见<a href=\"/desk/manual%3A-operations\">总务手册</a>）。<br>- <b>岗位已超龄</b>：岗位持有人年龄超过岗位的最大年龄而使岗位结束时，向教会管理员发送邮件（见<a href=\"/desk/manual%3A-people\">教会中的角色</a>）。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>No training, Zero retention or Local</b>: buttons that send church records, such as Draft with AI on an event that is not published, Brief Me, Explain, Study with AI on an unpublished sermon or a transcript, Suggest Songs, Suggest Type, Explain Match, Suggest Fixes and Read Card with AI."
@@ -974,7 +974,7 @@ msgstr "- <b>已登录但不是会友的人</b>（例如有门户登录帐号的
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Phone Number</b>: when you save, Churchit writes each number the standard way for its country, so 2025550147 becomes (202) 555-0147. A number typed with its country code keeps it, such as +44 20 7946 0958. A number that is not a real phone number stays as you typed it."
-msgstr ""
+msgstr "- <b>电话号码</b>：保存时，Churchit 会按所属国家的标准格式写出每个号码，因此 2025550147 会变成 (202) 555-0147。带国家代码输入的号码会保留国家代码，例如 +44 20 7946 0958。不是真实电话号码的内容会保持您输入的样子。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -1202,7 +1202,7 @@ msgstr "- <b>暂缓</b>：把卡片隐藏到某个日期，默认7天。到时�
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state that the country does not have. Addresses in other countries take any text."
-msgstr ""
+msgstr "- 美国、加拿大或澳大利亚地址上的<b>州/省</b>：从列表中选择，或输入其代码。Churchit 会保存全名，因此 IL 会变成 Illinois，并拒绝该国没有的州。其他国家的地址可以填写任何文字。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Status</b> is Active or Inactive. A bulletin with the Ministries section prints the mission statement of each active ministry."
@@ -1451,7 +1451,7 @@ msgstr "- <b>去世</b>人生大事会勾选<b>已故</b>，填写<b>去世日�
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you do not type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date: fill in its date there. Tick <b>No Year</b> on the Wedding row when you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
-msgstr ""
+msgstr "- <b>结婚</b>事件会填写<b>结婚纪念日</b>和<b>结婚年数</b>，因此您不需要输入。把人员设为已婚或给其指定新配偶时，Churchit 会添加一个没有日期的结婚事件：请在那里填写日期。如果只知道月份和日期，请在结婚行上勾选<b>年份不详</b>。打开该行可看到<b>配偶</b>，即所嫁娶的人，夫妻关联后由 Churchit 自动填写。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A Builder page takes its address before Churchit's own pages. Before you choose an address, open it in a private window, and use it only when it shows \"Page not found\". Do not use an address listed under Website Pages in Churchit Features, also when that page is off."
@@ -1499,7 +1499,7 @@ msgstr "- 对模板的更改只影响Churchit在更改之后生成的聚会。�
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A date cannot be in the future, and a death or wedding cannot be before the birth. A person has one Birth and one Death event. The Birth, Death and Wedding types cannot be renamed or deleted, because Churchit fills in fields from them."
-msgstr ""
+msgstr "- 日期不能是将来的日期，去世或结婚不能早于出生。一个人只有一条出生事件和一条去世事件。出生、去世和结婚类型不能重命名或删除，因为 Churchit 会根据它们填写字段。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A draft link works only for the person it was made for, and only for one hour. Otherwise it shows \"Draft not found\": ask for a new draft. An AI app can make 30 drafts an hour for one person. A draft of a cancelled record is refused."
@@ -1579,7 +1579,7 @@ msgstr "- 一行可以链接诗歌、<a href=\"/desk/manual%3A-study\">讲道</a
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A row that cannot be imported stops the import, for example a row with no first name, an address with a country that Churchit does not know, or a state that its country does not have. A state can be a code or a full name: IL and Illinois both become Illinois. Correct the file, or click <b>Skip Row</b>. A value that Churchit does not know stops the import until you map it. A note, such as an invalid email that Churchit leaves out, does not stop it."
-msgstr ""
+msgstr "- 无法导入的行会中止导入，例如没有名字的行、带有 Churchit 不认识的国家的地址，或其国家没有的州。州可以是代码或全名：IL 和 Illinois 都会变成 Illinois。请更正文件，或点击<b>跳过行</b>。Churchit 不认识的值会中止导入，直到您对其进行映射。备注，例如 Churchit 略去的无效邮箱，不会中止导入。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A signed-in member sees their own church first. The member portal always shows the member's own church."
@@ -1775,7 +1775,7 @@ msgstr "- 不要在账簿中手动输入行：余额由这些行计算。请改�
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Drag the pin to the exact spot on the map."
-msgstr ""
+msgstr "- 把图钉拖到地图上的准确位置。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, as they got it. The Church Email lists its copies in its own timeline."
@@ -1795,7 +1795,7 @@ msgstr "- 每天晚上，Churchit会写入本周的数据，并重新统计上�
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- Each other translation downloads its text the first time someone opens it. The first opening can take a little longer."
-msgstr ""
+msgstr "- 其他每个译本会在有人第一次打开时下载其经文。第一次打开可能需要稍长一些时间。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- Each person can have only one sign-up for an event. A Cancelled sign-up does not count."
@@ -2031,7 +2031,7 @@ msgstr "- 有未关闭关怀请求的人员、近期未出席的会友、按最�
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Pick a <b>Map Address</b>. Churchit places the pin on that address. When you save, it fills in the Country from the address for the website card and the bulletin. You cannot change the Country while a Map Address is set. The Map Address is kept apart from the Addresses on the Contact tab, because a missionary often gets mail where they do not serve. Pick a new Address for the serving town, or one of the mailing addresses when it is the same place."
-msgstr ""
+msgstr "- 选择<b>地图地址</b>。Churchit 会把图钉标在该地址上。保存时，它会根据地址填写国家，供网站卡片和周报使用。设置了地图地址时，您不能更改国家。地图地址与联系标签页上的地址分开保存，因为宣教士常常在不服事的地方收信。请为服事的城镇选择一个新地址，或者在两处是同一地点时选择其中一个邮寄地址。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Prayer, care, counseling, visits and giving stay with each church. While the directory is shared, finance and care staff of another church can see a person's Giving and Care figures in lists and reports, but not on the Person form, and Check-In, People Editor and Church Manager users of every church can read Medical Notes."
@@ -2039,7 +2039,7 @@ msgstr "- 祷告、关怀、辅导、探访和奉献都只属于各自的教会�
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Press Tab to move to the next column. Tab in Payment Type adds a new row. A new row starts with the fund and the payment type of the row above it. The first row uses the fund that is marked as the <b>Default Fund</b>."
-msgstr ""
+msgstr "- 按 Tab 键移到下一列。在付款方式中按 Tab 键会添加新行。新行沿用上一行的基金和付款方式。第一行使用标记为<b>默认基金</b>的基金。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Print and mail the statements that have no email address. If the site cannot send email yet, a System Manager must set up outgoing email: you can still print every statement from the list."
@@ -2071,7 +2071,7 @@ msgstr "- 设置<b>家庭</b>可将其设为家庭认献：家庭中每个人的
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Set <b>Restrictions</b> on a position type (Membership, Gender, Marital Status, Minimum Age, Maximum Age) to limit who may hold it. A person who does not meet every restriction set is refused when the role is added. A person with no birth date on file is not refused on age. A position with a Maximum Age is ended for someone the day they grow older than it, and the Church Managers are emailed."
-msgstr ""
+msgstr "- 在岗位类型上设置<b>限制</b>（会籍、性别、婚姻状况、最小年龄、最大年龄），以限定谁可以担任。不符合所设每一项限制的人，在添加角色时会被拒绝。没有出生日期记录的人不会因年龄被拒绝。有最大年龄的岗位，会在某人超过该年龄的当天结束，并向教会管理员发送邮件。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Single-church sites never see the Church field."
@@ -2107,7 +2107,7 @@ msgstr "- 只是提到某个人员的文字（例如关于其他人的备注或�
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The <b>Birth</b> event fills in <b>Birth Date</b> and <b>Age</b>, so you do not type them. When you know only the month and day of a birthday, enter any year and tick <b>No Year</b>: the birthday still counts, but Birth Date and Age stay blank. The form then shows the date as the month and day only, such as March 14."
-msgstr ""
+msgstr "- <b>出生</b>事件会填写<b>出生日期</b>和<b>年龄</b>，因此您不需要输入。如果只知道生日的月份和日期，请输入任意年份并勾选<b>年份不详</b>：生日仍会计入，但出生日期和年龄保持空白。表单随后只把日期显示为月份和日期，例如3月14日。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The <b>Bookings</b> section at the top of an asset shows the bookings and loans that hold it. <b>Work Orders</b> shows the repairs that name it."
@@ -2139,7 +2139,7 @@ msgstr "- 当地点有地图位置时，<b>地图</b>栏目会自动打开。也
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The <b>Positions Ending</b> report (in the Dates folder) shows the positions that end in the next 60 days."
-msgstr ""
+msgstr "- 日期文件夹中的<b>岗位到期</b>报表显示未来60天内结束的岗位。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The <b>Rooms and Assets</b> section at the top shows the rooms and assets in this location."
@@ -2159,7 +2159,7 @@ msgstr "- <b>网站</b>栏目包含<b>发布</b>、<b>使命宣言</b>和<b>描�
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The Birth and Wedding life events are removed. Other life events keep their type and date, so the yearly counts stay right."
-msgstr ""
+msgstr "- 出生和结婚人生大事已移除。其他人生大事保留其类型和日期，因此年度统计保持准确。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- The Default Expense Type fills in Type when you choose the vendor on an expense."
@@ -2203,7 +2203,7 @@ msgstr "- 该代码只在聚会结束前、且签到开放期间有效。再次�
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- The default translation downloads its text during setup."
-msgstr ""
+msgstr "- 默认译本会在设置期间下载其经文。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The form also shows a line with the person's latest background check, and <b>Unsubscribed from Church Emails</b> when they stopped all Church Emails."
@@ -2383,7 +2383,7 @@ msgstr "- 如需使用其他OpenStreetMap服务器，请打开<b>地理位置设
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- Translations that are not free, such as the NIV or the ESV, are not in the list. To use one, import your church's licensed copy (see below)."
-msgstr ""
+msgstr "- 非免费的译本，例如 NIV 或 ESV，不在列表中。要使用这类译本，请导入您教会获得授权的版本（见下文）。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Two funds of one church cannot have the same name."
@@ -2503,7 +2503,7 @@ msgstr "- 更改主要联系人时，家庭会被重新命名，每个关系都�
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you give a Married person a spouse, the spouse is linked back as Married and gets the same Wedding life event, with its date, location and officiant. The couple shares one family: if only one has a family, the other joins it. If neither has one, Churchit makes a family named after the person you save."
-msgstr ""
+msgstr "- 给已婚人员指定配偶时，配偶会反向关联为已婚，并获得相同的结婚人生大事，包括其日期、地点和主礼人。夫妻共用一个家庭：如果只有一方有家庭，另一方会加入该家庭。如果双方都没有，Churchit 会创建一个以您所保存人员命名的家庭。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- When you save a blocked time, each Requested or Conflict booking at that time is denied.<br>- An Approved booking at that time stops the block from saving. Cancel or move that booking first.<br>- Nobody can book a blocked time, also not with Request Anyway.<br>- Only an approver of the room (or a Church Manager when the room has no approvers) can change or remove a blocked time."
@@ -2515,11 +2515,11 @@ msgstr "- 保存其中一项时，如果日期比今天晚30天以上，或比�
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you set a person to Divorced or Single, the marriage ends for both people: the spouse and the anniversary are removed from both. The Wedding events stay as history. A new marriage gets its own Wedding event."
-msgstr ""
+msgstr "- 把人员设为离异或单身时，婚姻对双方都结束：双方的配偶和结婚纪念日都会被移除。结婚事件作为历史记录保留。新的婚姻有自己的结婚事件。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you set a person to Widowed, the spouse and the anniversary stay. To record a new marriage later, set Married and choose the new spouse: Churchit refuses Married with the spouse who has died."
-msgstr ""
+msgstr "- 把人员设为丧偶时，配偶和结婚纪念日会保留。以后要记录新的婚姻，请设为已婚并选择新的配偶：Churchit 会拒绝把已去世的人作为配偶的已婚设置。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- When you submit or cancel a collection of an older week, Churchit counts the giving of that week again."
@@ -2817,7 +2817,7 @@ msgstr "1. 打开<b>圣经译本</b>，点击<b>添加圣经译本</b>。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Card Photos</b> (in the Visitors &amp; Follow-up folder) and click <b>Add</b>. You need the Church People Editor or Church Manager role.<br>2. Attach one clear photo of one card, taken from above, and save. The photo is a private file.<br>3. Click <b>Copy by Hand</b>. A new Connection Card opens with the photo at the top. Type what the card shows and save. The photo then shows Imported, and the follow-up starts as for any card."
-msgstr ""
+msgstr "1. 打开<b>卡片照片</b>（在来访者与跟进文件夹中）并点击<b>添加</b>。您需要教会人员编辑或教会管理员角色。<br>2. 附加一张从正上方拍摄的、清晰的单张卡片照片，然后保存。照片是私密文件。<br>3. 点击<b>手动录入</b>。会打开一张新的联络卡，照片在顶部。输入卡片上的内容并保存。照片随后显示为已导入，跟进像对待任何卡片一样开始。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Care Requests</b> and click <b>Add Care Request</b>.<br>2. Pick the <b>Person</b> that the request is for. <b>Caregiver</b> fills in from their Care Assignment (see below). You can change it.<br>3. Choose the <b>Type</b>, such as Meals or Hospital Visit, and the <b>Urgency</b>. You can add more Care Request Types.<br>4. Describe the need and save."
@@ -2981,7 +2981,7 @@ msgstr "1. 将<b>单据类型</b>设为要发送的记录，例如人员或联�
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.<br>2. Click <b>Open</b> beside a task. A new task opens in a new tab, filled in and not saved.<br>3. Check it, change what you want and save. Then assign it to a person (see Tasks)."
-msgstr ""
+msgstr "1. 对话框列出每项任务，包括会议记录中所写的负责人、到期日期和优先级。<br>2. 点击任务旁的<b>打开</b>。新任务会在新标签页中打开，内容已填好但尚未保存。<br>3. 检查任务，按需修改并保存。然后把它分配给一个人（见任务）。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Tick <b>Allow Sign-Ups</b>. Signed-in members can then sign up.<br>2. To let guests sign up on the website too, tick <b>Allow Guest Sign-Ups</b>, and tick <b>Publish</b> on the Details tab.<br>3. Set the limits and prices that you need (see below), then save."
@@ -3019,7 +3019,7 @@ msgstr "2. 检查Churchit填入的内容（见下文）。"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "2. Choose <b>Free Use Bible API</b> as the <b>Text Source</b>."
-msgstr ""
+msgstr "2. 选择 <b>Free Use Bible API</b> 作为<b>文本来源</b>。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Choose a <b>Repeat Frequency</b>: Daily, Weekly, Monthly or Yearly. In <b>Repeat Every</b>, type 1 for every time, or 2 for every second day, week, month or year."
@@ -3175,7 +3175,7 @@ msgstr "3. 在<b>允许的角色</b>中，添加可以使用该应用的角色�
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "3. In <b>Free Use Bible API ID</b>, search by name, language or ID, and pick the translation. Churchit fills in the <b>Abbreviation</b>, the name and the language if they are empty. The abbreviation shows everywhere in the app, so you can change it to a short name that your church knows, such as WEB."
-msgstr ""
+msgstr "3. 在 <b>Free Use Bible API ID</b> 中按名称、语言或 ID 搜索，并选择译本。如果<b>缩写</b>、名称和语言为空，Churchit 会填写它们。缩写会显示在应用的各处，因此您可以把它改成教会熟悉的简称，例如 WEB。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "3. In <b>Label</b>, type the name to show in the menu, for example Watch Live."
@@ -4008,15 +4008,15 @@ msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/ma
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-check-ins-light.webp?v=44f64e3c\" alt=\"The Check-In Station: a search for Thompson shows the family, with one person already checked in, two people chosen and Check In (2)\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-check-ins-dark.webp?v=bbfeff4b\" alt=\"The Check-In Station: a search for Thompson shows the family, with one person already checked in, two people chosen and Check In (2)\">"
-msgstr ""
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-check-ins-light.webp?v=44f64e3c\" alt=\"签到站：搜索 Thompson 显示该家庭，其中一人已签到，另有两人已选中，按钮为签到 (2)\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-check-ins-dark.webp?v=bbfeff4b\" alt=\"签到站：搜索 Thompson 显示该家庭，其中一人已签到，另有两人已选中，按钮为签到 (2)\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=741e211a\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=da459221\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\">"
-msgstr ""
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=741e211a\" alt=\"聚会报名：聚会、人员、出席、状态和备注\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=da459221\" alt=\"聚会报名：聚会、人员、出席、状态和备注\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=92b92bed\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=a32eb862\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\">"
-msgstr ""
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=92b92bed\" alt=\"聚会的详情标签页：类型、名称、日期和时间、事工、小组和地址\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=a32eb862\" alt=\"聚会的详情标签页：类型、名称、日期和时间、事工、小组和地址\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/ministries-light.webp?v=25a7f418\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/ministries-dark.webp?v=505906fa\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\">"
@@ -5786,7 +5786,7 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">AI永远不会做�
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
-msgstr ""
+msgstr "<span class=\"manual-callout manual-callout-danger\">删除所有数据</span><br>删除所有数据也会删除您自己添加的记录。请在教会开始使用本站点之前删除示例数据。不要在可以从互联网访问的站点上使用示例数据，因为任何人都可以用演示账号登录：登录页面甚至会自动填入一个。"
 
 #. Paragraph text in the Help Workspace
 msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data deletes every record of those kinds, also the records that you made yourself, with their history, comments and attachments."
@@ -6288,7 +6288,7 @@ msgstr "辅导个案是关于与某一个人进行牧养辅导的保密档案：
 
 #. Description of the Onboarding Step 'Counseling Cases'
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
-msgstr ""
+msgstr "辅导个案是保密档案：谁接受辅导、由谁辅导，以及每次会谈的备注。只有教会牧养关怀、教会管理员和系统管理员用户可以打开，因此其他同工、会友和义工看不到，除非管理员与他们共享该个案。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
@@ -6429,7 +6429,7 @@ msgstr "导出到Excel的Rock RMS人员报表，用于数据导入。请按Rock�
 
 #. Description of the Onboarding Step 'Room Bookings'
 msgid "A Room Booking reserves a room or equipment for a set time. A booking that clashes with another is refused, unless both bookings have <b>Can Share Room</b> ticked. Tick <b>Request Anyway</b> to save a clashing booking as Conflict, so that an approver can choose. A room marked <b>Requires Approval</b> keeps its bookings Requested until one of its <b>Approvers</b> decides, or a Church Manager when the room names no approvers. A booking that an approver makes is approved at once."
-msgstr ""
+msgstr "房间预订为一段固定时间保留房间或设备。与其他预订冲突的预订会被拒绝，除非两个预订都勾选了<b>可共用房间</b>。勾选<b>仍然申请</b>可把冲突的预订保存为冲突状态，由审批人决定。标记为<b>需要审批</b>的房间，其预订保持已申请状态，直到其<b>审批人</b>作出决定；房间没有指定审批人时，由教会管理员决定。审批人自己做的预订会立即获批。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A Room Booking reserves a room, equipment or both for a time. Churchit makes sure that two bookings never hold the same room or the same equipment at the same time."
@@ -6597,7 +6597,7 @@ msgstr "一群有共同目的的人（例如主日学班级、事工、小组、
 
 #. Description of a DocType
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
-msgstr ""
+msgstr "与一个人进行辅导的保密记录。只有教会牧养关怀、教会管理员和系统管理员用户可以打开。"
 
 msgid "A connected AI app can see and change everything that its user can see and change. A hosted AI app sends everything it reads to the company that runs it."
 msgstr "已连接的AI应用可以查看和更改其用户能查看和更改的所有内容。托管AI应用会把它读取的所有内容发送给运营它的公司。"
@@ -6881,7 +6881,7 @@ msgstr "团队岗位中列有此人员的事工。"
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "A missionary with no pin still has a card on the website, but no pin on the map. The website map and the Missionary Map on the workspace show each pin within about 1 km of its spot, so a pin never marks a home."
-msgstr ""
+msgstr "没有图钉的宣教士在网站上仍有卡片，但地图上没有图钉。网站地图和工作区上的宣教地图显示的每个图钉与实际位置相差约1公里以内，因此图钉不会标出住家。"
 
 msgid "A missionary's expense takes its type from the Missionary."
 msgstr "宣教士的支出从宣教士记录中获取支出类型。"
@@ -6909,7 +6909,7 @@ msgstr "新的经文段落已加入您的清单。"
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "A new request starts as <b>Requested</b>. The other statuses are <b>Being Prayed For</b> and <b>Answered</b>. Church Manager, Church Pastoral Care and System Manager users can set any status. The member who made a request can only mark it Answered, or set it back to Requested (see <a href=\"#the-prayer-list-in-the-member-portal\">The Prayer List in the member portal</a>). The prayer team and other staff can see the status but not change it."
-msgstr ""
+msgstr "新的代祷事项起始状态为<b>已申请</b>。其他状态是<b>代祷中</b>和<b>已蒙应允</b>。教会管理员、教会牧养关怀和系统管理员用户可以设置任何状态。提出代祷事项的会友只能把它标记为已蒙应允，或改回已申请（见<a href=\"#the-prayer-list-in-the-member-portal\">会友门户中的代祷清单</a>）。代祷团队和其他同工可以看到状态，但不能更改。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A new room is <b>Bookable</b>. Untick Bookable for a room that people may not book, such as the church office. Bookings of a room that is not bookable are refused."
@@ -6917,11 +6917,11 @@ msgstr "新房间默认为<b>可预订</b>。对于不允许预订的房间（�
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A new site has no translations. The setup wizard asks which ones your church reads: search the list of the Free Use Bible API by name or language, tick each translation that you want, and choose one as your church's default. Churchit adds only the translations that you tick."
-msgstr ""
+msgstr "新站点没有任何译本。设置向导会询问您的教会阅读哪些译本：按名称或语言搜索 Free Use Bible API 的列表，勾选您想要的每个译本，并选择一个作为教会的默认译本。Churchit 只会添加您勾选的译本。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "A new site starts with the public website off, because most churches already have a website, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who is not signed in sees only the login page. Members sign in and keep the member portal and the pages that are on, such as Calendar, Give and Bulletins."
-msgstr ""
+msgstr "新站点的公开网站默认关闭，因为大多数教会已经有网站，除非您在设置向导中勾选了<b>显示公开网站</b>。以后要开放，请在<b>教会功能</b>的网站页面部分取消勾选<b>关闭公开网站</b>并保存。勾选该框时，未登录的访客只能看到登录页面。会友登录后可以使用会友门户和已开启的页面，例如日历、奉献和周报。"
 
 #. Description of a DocType
 msgid "A note about a person. Its category decides who can read it."
@@ -7006,7 +7006,7 @@ msgstr "当某人的小组角色勾选了<b>带领小组</b>时，此人就是�
 #. Description of the 'Restrictions' (Section Break) field in DocType 'Cit
 #. Position Type'
 msgid "A person must meet every restriction set. Leave a field blank for no restriction."
-msgstr ""
+msgstr "一个人必须符合设置的每一项限制。留空表示没有限制。"
 
 #. Description of a DocType
 msgid "A person on an Event's attendance, and how they took part."
@@ -7320,10 +7320,10 @@ msgid "A way a room can be set up, such as Banquet or Theatre, with the number o
 msgstr "房间的一种布置方式，例如宴会式或剧院式，并注明可容纳的人数。"
 
 msgid "A wedding date cannot be before the birth date."
-msgstr ""
+msgstr "结婚日期不能早于出生日期。"
 
 msgid "A wedding date cannot be in the future."
-msgstr ""
+msgstr "结婚日期不能是将来的日期。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A work order is a task for a repair or a job on an asset or a room. Set <b>Type</b> to <b>Work Order</b>. The Work Order section then shows <b>Requested By</b> (the person who asked), <b>Asset</b> and <b>Room</b>. The asset, the room and the person must belong to the church of the task, or be shared with all churches."
@@ -7617,14 +7617,14 @@ msgstr "当前代祷事项"
 
 #. Name of a Dashboard Chart
 msgid "Active Prayer Requests by Type"
-msgstr ""
+msgstr "按类型统计的当前代祷事项"
 
 msgid "Active Tokens"
 msgstr "有效令牌"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Active prayer requests appear here by type."
-msgstr ""
+msgstr "当前代祷事项按类型显示在此处。"
 
 #. Label of the actual (Currency) field in DocType 'Cit Budget Line'
 msgid "Actual"
@@ -7644,7 +7644,7 @@ msgid "Add All Expense Types"
 msgstr "添加所有支出类型"
 
 msgid "Add Bible Translation"
-msgstr ""
+msgstr "添加圣经译本"
 
 msgid "Add Card Photo"
 msgstr "添加卡片照片"
@@ -7946,7 +7946,7 @@ msgstr "无法确定该地址的地图位置。"
 
 #. Description of the 'Map Address' (Link) field in DocType 'Cit Missionary'
 msgid "Address to place the map pin on. Kept apart from the mailing Addresses."
-msgstr ""
+msgstr "用于标注地图图钉的地址。与邮寄地址分开保存。"
 
 #. Label of the addresses (Table) field in DocType 'Cit Missionary'
 #. Label of the addresses (Table) field in DocType 'Cit Missionary Agency'
@@ -8613,7 +8613,7 @@ msgstr "批准日期不能早于会议日期。"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Approved and completed room bookings appear here by week."
-msgstr ""
+msgstr "已批准和已完成的房间预订按周显示在此处。"
 
 #. Label of the approved_for_list (Check) field in DocType 'Cit Prayer Request'
 msgid "Approved for List"
@@ -9226,7 +9226,7 @@ msgstr "按月新增的信条"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Beliefs appear here by the month that you added them."
-msgstr ""
+msgstr "信条按添加月份显示在此处。"
 
 #. Description of the Onboarding Step 'Beliefs'
 msgid "Beliefs capture your doctrinal statements and can be published to the public website."
@@ -9437,7 +9437,7 @@ msgstr "两个人都有这些信息。请选择要保留的一项。"
 
 #, python-brace-format
 msgid "Both {0} and {1} exist, so the update cannot tell which one holds the data. Restore the backup taken before the update and ask for help."
-msgstr ""
+msgstr "{0}和{1}都存在，因此更新无法判断哪一个保存着数据。请恢复更新前所做的备份并寻求帮助。"
 
 #. Label of the is_bounced (Check) field in DocType 'Cit Email Address'
 msgid "Bounced"
@@ -10635,7 +10635,7 @@ msgstr "教会邮件和短信、周报、电子邮件模板、通讯同意和信
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Church emails that were sent appear here by month."
-msgstr ""
+msgstr "已发送的教会邮件按月份显示在此处。"
 
 #. Description of the 'Church Roles' (Table MultiSelect) field in DocType 'Cit
 #. Bulletin Settings'
@@ -10745,7 +10745,7 @@ msgid "Churchit has no chat of its own. For chat between staff, a System Manager
 msgstr "Churchit没有自己的聊天功能。如需同工之间聊天，系统管理员可以在同一站点上安装免费的Frappe应用<a href=\"https://github.com/frappe/raven\">Raven</a>。之后通讯侧边栏会出现<b>同工聊天</b>链接。只有拥有<b>Raven User</b>角色的人员才能使用Raven。会友不能使用：带领人要给小组发消息，请在会友门户中使用<b>给小组发信息</b>。"
 
 msgid "Churchit is too old to update"
-msgstr ""
+msgstr "Churchit 版本过旧，无法更新"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit keeps a history of changes to care requests, care assignments, visits and member transfers, in Activity at the bottom of the form. With more than one church, the caregiver must be able to see the request's church."
@@ -10786,7 +10786,7 @@ msgstr "Churchit会拒绝读取其中任何一项的Flow知识来源。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Churchit refuses a booking that clashes with another booking of the same room, unless both bookings have Can Share Room ticked. It names the bookings in the way, with their purpose and time. It counts the bookings of other churches but does not name them."
-msgstr ""
+msgstr "Churchit 会拒绝与同一房间的另一个预订冲突的预订，除非两个预订都勾选了可共用房间。它会指出造成冲突的预订，并列出其用途和时间。它会计入其他教会的预订，但不会指出这些预订。"
 
 msgid "Churchit refuses a new knowledge source, or a change that makes one read, on a DocType in the Blocked from Flow Knowledge list below. A source that is already saved keeps its daily copy: the AI Access panel lists it."
 msgstr "对于下方“从Flow知识中屏蔽”列表中的单据类型，Churchit会拒绝读取它们的新知识来源，也会拒绝让现有来源改为读取它们的更改。已保存的来源会保留其每日副本：“AI访问”面板会列出它。"
@@ -10843,7 +10843,7 @@ msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit已关闭此站点的AI访问（MCP）"
 
 msgid "Churchit update stopped"
-msgstr ""
+msgstr "Churchit 更新已停止"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left since you wrote it are counted correctly. It leaves out:"
@@ -11739,7 +11739,7 @@ msgstr "奉献批次"
 
 #. Name of a Dashboard Chart
 msgid "Collections Sum"
-msgstr ""
+msgstr "奉献批次合计"
 
 #. Name of a report
 msgid "Collections This Month"
@@ -12016,10 +12016,10 @@ msgid "Content"
 msgstr "内容"
 
 msgid "Continue to Desk"
-msgstr ""
+msgstr "继续前往工作台"
 
 msgid "Continue to Member Portal"
-msgstr ""
+msgstr "继续前往会友门户"
 
 msgid "Contribution Statement"
 msgstr "奉献明细"
@@ -12078,7 +12078,7 @@ msgid "Correct it here"
 msgstr "在此更正"
 
 msgid "Could not add the Bible translations ticked in the setup wizard"
-msgstr ""
+msgstr "无法添加在设置向导中勾选的圣经译本"
 
 #, python-brace-format
 msgid "Could not add the missionary {0} from the setup wizard"
@@ -12104,10 +12104,10 @@ msgid "Could not link the portal login {0} to a Person"
 msgstr "无法将门户登录帐号{0}关联到人员"
 
 msgid "Could not load the Free Use Bible API's list of translations"
-msgstr ""
+msgstr "无法加载 Free Use Bible API 的译本列表"
 
 msgid "Could not load the list of free Bible translations. Add translations later in Bible Translation."
-msgstr ""
+msgstr "无法加载免费圣经译本列表。请稍后在圣经译本中添加译本。"
 
 #, python-brace-format
 msgid "Could not reach printer {0}:{1} ({2})."
@@ -12510,7 +12510,7 @@ msgid "Default Sections"
 msgstr "默认栏目"
 
 msgid "Default Translation"
-msgstr ""
+msgstr "默认译本"
 
 #. Label of the column_break_defaults (Column Break) field in DocType 'Cit
 #. Group Type'
@@ -12983,7 +12983,7 @@ msgstr "每个教会自行为其房间命名，所以两个教会可以各有一
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Each day Churchit updates the rows of this week and last week. A Church Manager can fill the past year: open Weekly Metrics and click Fill the Last 52 Weeks."
-msgstr ""
+msgstr "Churchit 每天更新本周和上周的行。教会管理员可以补全过去一年：打开每周统计并点击补全最近52周。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each discount takes its Amount off, or its Percent when Amount is empty. A Valid Until date ends any discount after that day. When more than one discount applies, only the largest comes off. The amount due is never below 0."
@@ -13719,7 +13719,7 @@ msgstr "支出与预算"
 
 #. Name of a Dashboard Chart
 msgid "Expenses Over Time"
-msgstr ""
+msgstr "支出趋势"
 
 #. Label of a Sidebar Item
 msgid "Expenses Report"
@@ -13886,7 +13886,7 @@ msgstr "字段"
 #. Label of the location_section (Section Break) field in DocType 'Cit
 #. Missionary'
 msgid "Field Location"
-msgstr ""
+msgstr "服事地点"
 
 #. Paragraph text in the Help Workspace
 msgid "Fields that hold a Bible reference, such as the Church Verse, a bulletin's Verse of the Week, a belief's Bible References, a sermon slide or a Bible Memory passage, suggest books, chapters and verses as you type. Short names work, so jn finds John. Separate several passages with a semicolon, such as Romans 3:23; Ephesians 2:8-9."
@@ -13938,7 +13938,7 @@ msgstr "由地图服务根据地址填写。"
 
 #. Description of the 'Country' (Link) field in DocType 'Cit Missionary'
 msgid "Filled in from the Map Address when one is set."
-msgstr ""
+msgstr "设置了地图地址时，会根据地图地址自动填写。"
 
 #. Description of the 'Expires On' (Date) field in DocType 'Cit Background
 #. Check'
@@ -13972,7 +13972,7 @@ msgstr "过滤条件：{0}。"
 
 #. Name of a Dashboard Chart
 msgid "Finance Summary"
-msgstr ""
+msgstr "财务概要"
 
 #. Title of a Sidebar
 #. Name of a Workspace
@@ -14351,7 +14351,7 @@ msgstr "Frappe的通用助手智能体frappe/Flow可以添加、更改和删除�
 
 #. Paragraph text in the Help Workspace
 msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
-msgstr ""
+msgstr "Frappe 自己的工具在 Framework 应用中，应用屏幕只向系统管理员显示该应用。<b>设置</b>侧边栏列出教会需要的设置，例如用户、电子邮件账户（在邮件文件夹中）和打印设置（在打印文件夹中）。设置向导会询问您的教会将使用 Churchit 的哪些部分。以后要隐藏某个模块，请在<b>Churchit功能</b>中取消勾选。"
 
 #. Option for the 'Text Source' (Select) field in DocType 'Cit Bible
 #. Translation'
@@ -14458,7 +14458,7 @@ msgstr "基金余额"
 
 #. Name of a Dashboard Chart
 msgid "Fund Goal Progress"
-msgstr ""
+msgstr "基金目标进度"
 
 #. Name of a report
 #. Label of a Sidebar Item
@@ -16678,7 +16678,7 @@ msgstr "地图"
 
 #. Label of the location_address (Link) field in DocType 'Cit Missionary'
 msgid "Map Address"
-msgstr ""
+msgstr "地图地址"
 
 #. Label of the map_section (Section Break) field in DocType 'Cit People
 #. Settings'
@@ -16712,7 +16712,7 @@ msgstr "婚姻状况"
 
 #. Description of the 'Gender' (Select) field in DocType 'Cit Person'
 msgid "Marital Status and Spouse stay hidden until the gender is Male or Female."
-msgstr ""
+msgstr "性别为男或女之前，婚姻状况和配偶保持隐藏。"
 
 #. Label of a Sidebar Item
 msgid "Marital Statuses"
@@ -17230,7 +17230,7 @@ msgstr "您支持的宣教士"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Missionaries appear here by status."
-msgstr ""
+msgstr "宣教士按状态显示在此处。"
 
 #. Name of a Dashboard Chart
 #. Label of a chart in the Missions Workspace
@@ -17754,7 +17754,7 @@ msgid "No Bible translation is ready to read yet."
 msgstr "目前还没有可以阅读的圣经译本。"
 
 msgid "No Bible translation is ready to read yet. A Church Manager adds translations in Bible Translation, and the text shows here."
-msgstr ""
+msgstr "目前还没有可阅读的圣经译本。教会管理员在圣经译本中添加译本后，经文会显示在此处。"
 
 msgid "No Churchit guide"
 msgstr "没有Churchit指南"
@@ -18070,7 +18070,7 @@ msgid "Not Merged"
 msgstr "未合并"
 
 msgid "Not Qualified"
-msgstr ""
+msgstr "不符合条件"
 
 msgid "Not Renamed"
 msgstr "未重命名"
@@ -18375,7 +18375,7 @@ msgstr "开启"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "On <b>My Details</b>, a member changes their name, gender, birthday, allergies, emails, phone numbers (with the primary ones), marital status, anniversary and photo. The birthday goes into the Birth life event, so Birth Date and Age follow, and the anniversary into the Wedding life event. Members cannot change their addresses there: they tell the church office."
-msgstr ""
+msgstr "在<b>我的资料</b>中，会友可以更改自己的姓名、性别、生日、过敏信息、邮箱、电话号码（含首选号码）、婚姻状况、结婚纪念日和照片。生日会写入出生人生大事，因此出生日期和年龄随之更新，结婚纪念日会写入结婚人生大事。会友不能在这里更改地址：请告知教会办公室。"
 
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "On Smart List"
@@ -18631,7 +18631,7 @@ msgstr "只有教会管理员、教会人员编辑和教会签到用户可以看
 
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Another status removes the spouse from both people. The Wedding life event stays."
-msgstr ""
+msgstr "只有已婚和丧偶的人员才有配偶和结婚纪念日。选择其他状态会从双方移除配偶。结婚人生大事会保留。"
 
 msgid "Only Open Positions"
 msgstr "仅空缺岗位"
@@ -19775,7 +19775,7 @@ msgid "Pick the colors of your website and member portal, then save. Each theme 
 msgstr "选择网站和会友门户的颜色，然后保存。每个主题都有浅色和深色页面。“预览”会在保存前用某个主题打开您的主页。"
 
 msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr ""
+msgstr "从 Free Use Bible API 中选择您的教会阅读的免费译本。每个译本会在有人第一次阅读时下载其经文。以后可以在圣经译本中添加更多译本，或您的教会获得授权的译本。"
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21337,7 +21337,7 @@ msgstr "禁止接走{0}"
 #. Label of the restrictions_section (Section Break) field in DocType 'Cit
 #. Position Type'
 msgid "Restrictions"
-msgstr ""
+msgstr "限制"
 
 msgid "Resubscribe to Church Emails"
 msgstr "重新订阅教会邮件"
@@ -21605,7 +21605,7 @@ msgstr "第{0}行：{1}属于另一个教会，所以只有那个教会可以把
 
 #, python-brace-format
 msgid "Row {0}: {1} belongs to another church, so you cannot name them as a spouse."
-msgstr ""
+msgstr "第{0}行：{1}属于另一个教会，因此您不能把其指定为配偶。"
 
 #, python-brace-format
 msgid "Row {0}: {1} cannot read the {2} records of this church, so they cannot review them."
@@ -21835,7 +21835,7 @@ msgid "Search by name"
 msgstr "按姓名搜索"
 
 msgid "Search by name or language"
-msgstr ""
+msgstr "按名称或语言搜索"
 
 msgid "Search by name or phone number"
 msgstr "按姓名或电话号码搜索"
@@ -21852,7 +21852,7 @@ msgstr "搜索人员"
 #. Description of the 'Free Use Bible API ID' (Autocomplete) field in DocType
 #. 'Cit Bible Translation'
 msgid "Search the Free Use Bible API list by name, language or ID."
-msgstr ""
+msgstr "按名称、语言或 ID 搜索 Free Use Bible API 列表。"
 
 #. Option for the 'Repeat Week of Month' (Select) field in DocType 'Cit Event'
 msgid "Second"
@@ -22147,7 +22147,7 @@ msgstr "讲道"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Sermons appear here by the month of their sermon date."
-msgstr ""
+msgstr "讲道按讲道日期的月份显示在此处。"
 
 #. Name of a Dashboard Chart
 #. Label of a chart in the Study Workspace
@@ -22230,7 +22230,7 @@ msgstr "当人生大事中“出生”行的年份已知时，由该行设置。
 #. Description of the 'Anniversary' (Date) field in DocType 'Cit Person'
 #. Description of the 'No Year' (Check) field in DocType 'Cit Person'
 msgid "Set from the Wedding row in Life Events."
-msgstr ""
+msgstr "根据人生大事中的结婚行设置。"
 
 #. Description of the 'Due On' (Date) field in DocType 'Cit Care Request'
 msgid "Set from the urgency: Urgent 1 day, High 3 days, Medium 7 days and Low 14 days. You can change it."
@@ -23006,7 +23006,7 @@ msgstr "重新开始"
 
 #. Description of the 'Default Fund' (Check) field in DocType 'Cit Fund'
 msgid "Start new donations and expense types with this fund. Only one fund can be the default for this church."
-msgstr ""
+msgstr "新的奉献记录和支出类型默认使用此基金。每个教会只能有一个默认基金。"
 
 msgid "Starts"
 msgstr "开始"
@@ -23371,7 +23371,7 @@ msgstr "任务看板"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Tasks that are not completed appear here by priority."
-msgstr ""
+msgstr "未完成的任务按优先级显示在此处。"
 
 #. Description of the Onboarding Step 'Tasks'
 msgid "Tasks track work to be done, optionally broken into sub-tasks and linked to the records they are about."
@@ -23644,7 +23644,7 @@ msgstr "会友门户的<b>通讯录</b>页面列出会友所在教会的人员�
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "The <b>Field Location</b> section on the Details tab holds the <b>Country</b> and the pin on the missions map. It opens by itself when it holds a Map Address or a Country. Otherwise, click <b>Field Location</b> to open it. Two ways to place the pin:"
-msgstr ""
+msgstr "详情标签页上的<b>服事地点</b>部分包含<b>国家</b>和宣教地图上的图钉。它含有地图地址或国家时会自动展开。否则，请点击<b>服事地点</b>展开。放置图钉有两种方式："
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The <b>Finances</b> workspace starts with the work that waits for you, the oldest first: <b>Gifts with No Person</b> (paid online gifts that no person is linked to), <b>Donations Needing Review</b> (online gifts whose charge does not agree with the gift), <b>Pending Expenses</b> (expenses that are saved but not submitted) and <b>Pending Alms Requests</b> (requests that wait for a decision, or approved requests that wait for their expense)."
@@ -23652,7 +23652,7 @@ msgstr "<b>财务</b>工作区以等待您处理的工作开头，最早的排�
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The <b>Income Statement</b>, in the Accounting folder, shows the income, the expenses and the net of each fund, from January 1 to today at first. The transaction reports name the record behind each row: a Collection, an Expense or a Fund Transfer."
-msgstr ""
+msgstr "位于会计文件夹中的<b>收支表</b>，起初显示各基金从1月1日到今天的收入、支出和净额。流水报表会注明每一行背后的记录：奉献批次、支出或基金转账。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Member QR Card</b> print format prints a wallet card, the size of a bank card, with the church name, the person's name, photo and a QR code. Open the person, click the print icon and choose Member QR Card. At the Check-In Station, the person shows the card to the camera with <b>Scan Card</b> to check in quickly."
@@ -23815,7 +23815,7 @@ msgid "The Bible page shows the Bible one chapter at a time. Choose a translatio
 msgstr "“圣经”页面每次显示一章。在页面顶部选择译本、书卷和章，然后点击<b>下一个</b>或<b>上一个</b>翻页。每一章都有自己的地址，所以您可以把它加入书签，或把链接发给同工。工作台中的“圣经”页面供同工使用。"
 
 msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr ""
+msgstr "除非您另选译本，圣经阅读器、周报和讲道幻灯片使用此译本。它的经文现在开始下载。"
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -23836,7 +23836,7 @@ msgstr "教会通讯录是一本印刷（或PDF）的教会大家庭名册：每
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Open the Church afterwards to fill in the rest. To see what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
-msgstr ""
+msgstr "教会记录保存您教会的详细信息：名称和缩写、地址、电话和邮箱、简介文字、使命宣言、经节、图片，以及默认圣经译本等设置。Churchit 会在网站、周报、教会通讯录、奉献明细和邮件中使用这些信息。设置向导会询问教会的名称、邮箱和电话，并用名称的首字母生成缩写。之后请打开教会记录，填写其余内容。要了解每个字段的含义，请在教会表单上点击<b>...</b>，再点击<b>开始导览</b>。"
 
 #. Description of the 'Collection' (Link) field in DocType 'Cit Online
 #. Donation'
@@ -23903,7 +23903,7 @@ msgstr "根基侧边栏列出<b>教会</b>、<b>信条</b>和<b>教会报表</b>
 
 #, python-brace-format
 msgid "The Free Use Bible API has no translation {0}."
-msgstr ""
+msgstr "Free Use Bible API 中没有译本{0}。"
 
 msgid "The Garcia Family"
 msgstr "加西亚一家"
@@ -24286,7 +24286,7 @@ msgstr "已经在读取教会记录或被屏蔽单据类型的Flow知识来源�
 
 #. Description of the 'Maximum Age' (Int) field in DocType 'Cit Position Type'
 msgid "The daily job ends a position for someone the day they grow past this age."
-msgstr ""
+msgstr "每日任务会在某人超过此年龄的当天结束其岗位。"
 
 #. Description of the 'Shared Date' (Date) field in DocType 'Cit Letter'
 msgid "The date the letter was shared to the church."
@@ -24951,7 +24951,7 @@ msgstr "此范围内有{0}个聚会。总览只显示前{1}个。请选择较短
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The reader shows text only after your church adds a translation (see Translations). Until then, it shows a message. The reader opens in your church's <b>Default Bible Translation</b>, set on the Settings tab of the <a href=\"/desk/manual%3A-foundations\">Church</a> form. A branch church with no default of its own uses the default of its parent church. The bulletin and the sermon slides also use this translation unless you choose another one."
-msgstr ""
+msgstr "只有在您的教会添加译本之后，阅读器才会显示经文（见译本）。在此之前，它显示一条消息。阅读器会用教会的<b>默认圣经译本</b>打开，该设置在<a href=\"/desk/manual%3A-foundations\">教会</a>表单的设置标签页上。没有自己默认译本的分堂使用母会的默认译本。除非您另选译本，周报和讲道幻灯片也使用此译本。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The recommended list is: Alms Request, Authorized Pickup, Background Check, Care Assignment, Care Request, Collection, Connection Card, Connection Card Photo, Counseling Case, Giving Import, Giving Statement, Meeting Minutes, Member Transfer, Online Donation, Person Note, Pickup Restriction, Pledge, Prayer, Prayer Request and Visitation Log."
@@ -24981,7 +24981,7 @@ msgid "The reminders for overdue follow-up cards, overdue care requests and plan
 msgstr "逾期跟进卡、逾期关怀请求和已计划探访的提醒，在<b>人员设置</b>的“提醒”下开启或关闭。系统管理员可以在“通知”中更改它们的文字，但不能在那里开启或关闭它们。"
 
 msgid "The rename to Cit did not finish. Restore the backup taken before the update."
-msgstr ""
+msgstr "重命名为 Cit 未完成。请恢复更新前所做的备份。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The report lists each living person who has done at least one step, with a tick for each step done and the first step not done yet. With more than one church, a pathway counts only the people of its own church. To start a follow-up when a person reaches a step, add an <b>On Smart List</b> trigger with the step's list to a Follow-up Workflow (see Follow-up)."
@@ -25050,7 +25050,7 @@ msgstr "以上设置适用于所有教会。教会职称是共享的，但每个
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "The setup wizard of a new site has a <b>Missionaries You Support</b> step. Each row with a name there becomes an Active missionary with its agency, country and email. The website shows none of them until you tick <b>Publish</b> on each one. Tick <b>Sensitive</b> there for a missionary who serves where it is unsafe to be named."
-msgstr ""
+msgstr "新站点的设置向导有<b>您支持的宣教士</b>步骤。该步骤中每个填了姓名的行都会成为一位活跃的宣教士，带有其差会、国家和邮箱。在您逐个勾选<b>发布</b>之前，网站不会显示其中任何一位。对于在不安全的地方服事而不宜公开姓名的宣教士，请勾选<b>敏感</b>。"
 
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
@@ -25127,7 +25127,7 @@ msgstr "周报和幻灯片上印刷经文所用的译本，也是圣经阅读器
 
 #, python-brace-format
 msgid "The update did not add the field {0} to {1}. Restore the backup taken before the update and ask for help."
-msgstr ""
+msgstr "更新没有把字段{0}添加到{1}。请恢复更新前所做的备份并寻求帮助。"
 
 #. Description of the 'Approvers' (Table MultiSelect) field in DocType 'Cit
 #. Room'
@@ -25267,7 +25267,7 @@ msgstr "没有关于该主题的指南。可用主题有：{0}。"
 
 #, python-brace-format
 msgid "These DocTypes have no file in the app: {0}."
-msgstr ""
+msgstr "这些单据类型在应用中没有文件：{0}。"
 
 #, python-brace-format
 msgid "These are not questions of this Question Set: {0}"
@@ -25279,7 +25279,7 @@ msgstr "这些日期与{0}重叠。预算报表一次只显示一个预算，因
 
 #, python-brace-format
 msgid "These modules keep their old names: {0}."
-msgstr ""
+msgstr "这些模块仍使用旧名称：{0}。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "These notifications are on when Churchit is installed. A System Manager can change who gets them and what they say in Notifications (in the Settings sidebar):"
@@ -25319,7 +25319,7 @@ msgstr "这些诗歌没有在ChordPro和弦谱中含歌词的编配："
 
 #, python-brace-format
 msgid "These tables keep their old names: {0}."
-msgstr ""
+msgstr "这些表仍使用旧名称：{0}。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "These two fields say how the person is connected to the church:"
@@ -25491,7 +25491,7 @@ msgid "This group is not public. Ask the group leader to add you."
 msgstr "此小组不公开。请联系小组带领人添加您。"
 
 msgid "This is a demo site. The demo login is filled in for you."
-msgstr ""
+msgstr "这是演示站点。演示登录账号已为您填好。"
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "This is why the <b>Active Prayer Requests</b> card on the Summary can show a smaller number than the Active Prayer Requests list. The card counts only the open requests whose End Date has not passed. The list also shows open requests whose End Date has passed, so that you can find them and set their status."
@@ -26262,7 +26262,7 @@ msgid "Translation"
 msgstr "译本"
 
 msgid "Translations"
-msgstr ""
+msgstr "译本"
 
 msgid "Treasurer"
 msgstr "司库"
@@ -26498,7 +26498,7 @@ msgid "Unknown Age"
 msgstr "年龄未知"
 
 msgid "Unknown State"
-msgstr ""
+msgstr "未知的州"
 
 #, python-brace-format
 msgid "Unknown book in the text file: {0}"
@@ -26556,7 +26556,7 @@ msgstr "结束日期"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "Until a translation is ready, the Bible reader shows a message instead of the text."
-msgstr ""
+msgstr "在译本就绪之前，圣经阅读器显示一条消息，而不是经文。"
 
 #, python-brace-format
 msgid "Until {0}"
@@ -26566,7 +26566,7 @@ msgstr "至{0}为止"
 #. Option for the 'Gender' (Select) field in DocType 'Cit Person'
 #. Option in a Select field in the update-your-details Web Form
 msgid "Unverified"
-msgstr ""
+msgstr "未验证"
 
 #, python-brace-format
 msgid "Up to {0} people"
@@ -26590,7 +26590,7 @@ msgstr "即将举行的聚会（天数）"
 
 #, python-brace-format
 msgid "Update Churchit to version {0} (commit {1}), the last release before the Cit rename, run migrate, then update again. This site did not run {2} of the patches of that release, for example {3}. The README section \"Updating to the Cit names\" gives the steps."
-msgstr ""
+msgstr "请把 Churchit 更新到版本{0}（提交{1}），即 Cit 重命名之前的最后一个发行版，运行 migrate，然后再次更新。此站点没有运行该发行版的{2}个补丁，例如{3}。README 的“Updating to the Cit names”一节给出了步骤。"
 
 #. Label of the show_online_link (Check) field in DocType 'Cit Contact
 #. Verification'
@@ -27046,7 +27046,7 @@ msgstr "教会网站"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Web pages appear here by content type."
-msgstr ""
+msgstr "网页按内容类型显示在此处。"
 
 msgid "Webhooks and Server Scripts that send records to an AI service."
 msgstr "把记录发送给AI服务的网络钩子和Python脚本。"
@@ -27153,7 +27153,7 @@ msgstr "每周奉献"
 
 #. Name of a Dashboard Chart
 msgid "Weekly Giving (52 Weeks)"
-msgstr ""
+msgstr "每周奉献（52周）"
 
 #. Label of a Sidebar Item
 msgid "Weekly Metrics"
@@ -27407,7 +27407,7 @@ msgstr "带领人最后一次保存这次聚会出席的时间。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "When a paid sign-up is cancelled or declined, or loses its place, its <b>Payment Status</b> is <b>Refund Due</b> and Church Finance gets an alert. Refund it at the payment processor and cancel its collection or add a negative donation, then click <b>Actions</b>, then <b>Record Refund</b> on the sign-up. For a paid form, refund it at the payment processor, then open the Form Response and click <b>Record Refund</b>."
-msgstr ""
+msgstr "已付款的报名被取消、被拒绝或失去名额时，其<b>付款状态</b>为<b>待退款</b>，教会财务会收到提醒。请在支付处理方退款，并取消其奉献批次或添加一笔负数奉献记录，然后在该报名上点击<b>操作</b>，再点击<b>记录退款</b>。对于已付款的表单，请在支付处理方退款，然后打开表单回复并点击<b>记录退款</b>。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so that their giving and attendance still count in reports."
@@ -27591,7 +27591,7 @@ msgstr "保存新分堂时，会有一条信息告诉您该分堂接下来需要
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "When you save a new pin, the website map and the Missionary Map on the workspace move it within a few seconds, also for anyone who has them open. Nobody needs to reload the page."
-msgstr ""
+msgstr "保存新图钉后，网站地图和工作区上的宣教地图会在几秒内移动它，打开着这些页面的人也一样。无需任何人重新加载页面。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save, Churchit makes a board with a column for each step. Click <b>Open Board</b> to see it. You cannot remove a step while open cards are on it. Only Church Managers add and change workflows."
@@ -27642,7 +27642,7 @@ msgstr "这些详细信息显示的位置："
 #. Description of the 'Field Location' (Section Break) field in DocType 'Cit
 #. Missionary'
 msgid "Where this missionary serves. Picking a Map Address places the pin on the missions map."
-msgstr ""
+msgstr "这位宣教士服事的地方。选择地图地址会把图钉标在宣教地图上。"
 
 msgid "Where you are asked to serve"
 msgstr "邀请您服事的岗位"
@@ -27667,7 +27667,7 @@ msgstr "AI应用是否可以连接到此站点。默认关闭：关闭期间，F
 
 #. Description of a DocType
 msgid "Whether a person is single, married, widowed or divorced, or a status the church adds. Only Married and Widowed people have a spouse and an anniversary."
-msgstr ""
+msgstr "此人是单身、已婚、丧偶还是离异，或教会添加的其他状态。只有已婚和丧偶的人员才有配偶和结婚纪念日。"
 
 #. Description of a DocType
 msgid "Whether a person still takes part in the church: Active, Inactive, or a status the church adds."
@@ -27760,7 +27760,7 @@ msgstr "谁能看到发送给此模型的内容。请根据服务商的条款设
 
 #. Description of the 'Spouse' (Link) field in DocType 'Cit Life Event'
 msgid "Who the person married. Linking a spouse on the person fills it in."
-msgstr ""
+msgstr "此人所嫁娶的对象。为此人关联配偶后会自动填写。"
 
 #. Description of the 'People' (Table) field in DocType 'Cit Missionary'
 msgid "Who this record is about, such as a couple and their children, or an organization's contact."
@@ -28045,8 +28045,8 @@ msgid "Yes, true or Child makes the person a Child of their household. Everyone 
 msgstr "填写Yes、true或Child时，此人员成为其家庭中的孩子。家庭中的其他人都是成人。"
 
 #. Paragraph text in the Help Workspace
-msgid "Yes. Churchit comes in English, Spanish, Brazilian Portuguese, French, German, Swahili, Indonesian, Korean and Simplified Chinese. A System Manager sets the language for the whole site in <b>System Settings</b>. A staff member can pick their own language in <b>Settings</b> in the user menu, and a System Manager can set a member's language on their user. A visitor to the public website sees the language of their browser. To offer Swahili, Indonesian or Korean, a System Manager first ticks <b>Enabled</b> on that language in the <b>Language</b> list. AI made the first translations, so a native speaker may find a word to improve. Tell us on <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
-msgstr "可以。Churchit 提供英语、西班牙语、巴西葡萄牙语、法语、德语、斯瓦希里语、印度尼西亚语、韩语和简体中文。系统管理员在<b>系统设置</b>中设置整个网站的语言。同工可以在用户菜单的<b>设置</b>中选择自己的语言，系统管理员也可以在会友的用户中设置其语言。公开网站的访客看到的是其浏览器的语言。若要提供斯瓦希里语、印度尼西亚语或韩语，系统管理员需先在<b>语言</b>列表中勾选该语言的<b>已启用</b>。最初的翻译由 AI 完成，母语使用者可能会发现可以改进的用词。请在 <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a> 上告诉我们。"
+msgid "Yes. Churchit comes in English and in each language that Frappe translates, plus Swahili: Afrikaans, Arabic, Bosnian, Bulgarian, Burmese, Croatian, Czech, Danish, Dutch, Finnish, French, German, Hindi, Hungarian, Indonesian, Italian, Khmer, Korean, Mongolian, Norwegian Bokmål, Persian, Polish, Portuguese, Brazilian Portuguese, Romanian, Russian, Serbian (Cyrillic and Latin), Simplified Chinese, Slovenian, Spanish, Swahili, Swedish, Tamil, Thai, Traditional Chinese, Turkish, Ukrainian, Uzbek, Vietnamese. A System Manager sets the language for the whole site in <b>System Settings</b>. A staff member can pick their own language in <b>Settings</b> in the user menu, and a System Manager can set a member's language on their user. A visitor to the public website sees the language of their browser. Frappe turns some languages off by default. To offer one of them, a System Manager first ticks <b>Enabled</b> on that language in the <b>Language</b> list. AI made the first translations, so a native speaker may find a word to improve. Tell us on <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
+msgstr "可以。Churchit 提供英语，以及 Frappe 翻译的每一种语言，另加斯瓦希里语：南非荷兰语、阿拉伯语、波斯尼亚语、保加利亚语、缅甸语、克罗地亚语、捷克语、丹麦语、荷兰语、芬兰语、法语、德语、印地语、匈牙利语、印度尼西亚语、意大利语、高棉语、韩语、蒙古语、书面挪威语、波斯语、波兰语、葡萄牙语、巴西葡萄牙语、罗马尼亚语、俄语、塞尔维亚语（西里尔字母和拉丁字母）、简体中文、斯洛文尼亚语、西班牙语、斯瓦希里语、瑞典语、泰米尔语、泰语、繁体中文、土耳其语、乌克兰语、乌兹别克语、越南语。系统管理员可以在<b>系统设置</b>中为整个站点设置语言。同工可以在用户菜单的<b>设置</b>中选择自己的语言，系统管理员可以在会友的用户上设置其语言。公开网站的访客会看到与其浏览器相同的语言。Frappe 默认关闭某些语言。要提供其中一种语言，系统管理员须先在<b>语言</b>列表中勾选该语言的<b>已启用</b>。最初的翻译由 AI 完成，因此母语使用者可能会发现可以改进的用词。请到 <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a> 告诉我们。"
 
 #. Paragraph text in the Help Workspace
 msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the Setup folder of each module. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
@@ -28550,7 +28550,7 @@ msgstr "您的网站在/podcast.xml提供讲道的播客订阅源。Apple Podcas
 
 #. Success message of the Module Onboarding 'Web Site'
 msgid "Your website is set up. It starts turned off: to open it to visitors, clear Turn Off the Public Website in Church Features. To see it, open Website Settings and click \"View Website\"."
-msgstr ""
+msgstr "您的网站已设置好。它起初是关闭的：要向访客开放，请在教会功能中取消勾选关闭公开网站。要查看它，请打开网站设置并点击“查看网站”。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "Your website starts with these pages: Home, Beliefs, Sermons, Missions, Ministries, Find a Group, Calendar, About Us, Contact Us and Give. Most of them list your records. A record shows on the website only when you tick <b>Publish</b> on it:"
@@ -28631,7 +28631,7 @@ msgid "contains"
 msgstr "包含"
 
 msgid "country"
-msgstr ""
+msgstr "国家"
 
 #, python-brace-format
 msgid "day {0}"
@@ -29135,11 +29135,11 @@ msgstr "已跳过{0}个文件：列表中已有相同CCLI编号或标题的诗�
 
 #, python-brace-format
 msgid "{0} fills in fields of each person, so it cannot be deleted."
-msgstr ""
+msgstr "{0}会填写每个人员的字段，因此不能删除。"
 
 #, python-brace-format
 msgid "{0} fills in fields of each person, so it cannot be renamed."
-msgstr ""
+msgstr "{0}会填写每个人员的字段，因此不能重命名。"
 
 #, python-brace-format
 msgid "{0} fixes saved."
@@ -29171,7 +29171,7 @@ msgstr "{0}已去世。请确认此{1}是否正确。"
 
 #, python-brace-format
 msgid "{0} has died. To record a new marriage, choose the new spouse in Spouse."
-msgstr ""
+msgstr "{0}已去世。要记录新的婚姻，请在配偶中选择新的配偶。"
 
 #, python-brace-format
 msgid "{0} has no Bible text on this site yet. Pick another translation."
@@ -29275,23 +29275,23 @@ msgstr "{0}不再接收新成员。"
 
 #, python-brace-format
 msgid "{0} is for people at least {1} years old."
-msgstr ""
+msgstr "{0}适用于年满{1}岁的人员。"
 
 #, python-brace-format
 msgid "{0} is for people no older than {1} years."
-msgstr ""
+msgstr "{0}适用于不超过{1}岁的人员。"
 
 #, python-brace-format
 msgid "{0} is for people whose Gender is {1}."
-msgstr ""
+msgstr "{0}适用于性别为{1}的人员。"
 
 #, python-brace-format
 msgid "{0} is for people whose Marital Status is {1}."
-msgstr ""
+msgstr "{0}适用于婚姻状况为{1}的人员。"
 
 #, python-brace-format
 msgid "{0} is for people whose Membership is {1}."
-msgstr ""
+msgstr "{0}适用于会籍为{1}的人员。"
 
 #, python-brace-format
 msgid "{0} is full."
@@ -29367,7 +29367,7 @@ msgstr "{0}不是智能名单：智能名单是已保存的人员报表生成器
 
 #, python-brace-format
 msgid "{0} is not a state or province of {1}."
-msgstr ""
+msgstr "{0}不是{1}的州或省。"
 
 #, python-brace-format
 msgid "{0} is not a step of {1}."
@@ -29756,7 +29756,7 @@ msgstr "期间已过{0}%"
 
 #, python-brace-format
 msgid "{0}, 1 book"
-msgstr ""
+msgstr "{0}，1卷"
 
 #, python-brace-format
 msgid "{0}, 1 perfect run"
@@ -29792,7 +29792,7 @@ msgstr "{0}，{1}"
 
 #, python-brace-format
 msgid "{0}, {1} books"
-msgstr ""
+msgstr "{0}，{1}卷"
 
 #, python-brace-format
 msgid "{0}, {1} perfect runs"

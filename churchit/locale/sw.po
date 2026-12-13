@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Churchit VERSION\n"
 "Report-Msgid-Bugs-To: church@meichthys.com\n"
-"POT-Creation-Date: 2026-12-11 15:34+0000\n"
+"POT-Creation-Date: 2026-12-12 23:02-0704\n"
 "PO-Revision-Date: 2026-12-01 00:37+0000\n"
 "Last-Translator: church@meichthys.com\n"
 "Language: sw\n"
@@ -437,7 +437,7 @@ msgstr "- <b>Taarifa za mawasiliano</b>: majedwali ya <b>Barua pepe</b>, <b>Namb
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Create Sample Data</b> adds made-up people, families, funds and other records to your church, and demo logins that use their email address as the password. The member login demo@demo.com has the password Matthew10:8b, and the login page fills it in for anyone who opens it, until you delete the sample data."
-msgstr ""
+msgstr "- <b>Unda data ya mfano</b> huongeza watu, familia, mifuko na rekodi nyingine za kubuni kwenye kanisa lako, pamoja na akaunti za majaribio zinazotumia anwani ya barua pepe kama nenosiri. Akaunti ya mshirika demo@demo.com ina nenosiri Matthew10:8b, na ukurasa wa kuingia huliandika kwa yeyote anayeufungua, hadi utakapofuta data ya mfano."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Ctrl+S</b> saves the form.<br>- <b>Ctrl+K</b> opens Search.<br>- <b>Ctrl+G</b> opens Global Search.<br>- <b>Ctrl+Shift+R</b> reloads the page, if something did not load correctly."
@@ -449,7 +449,7 @@ msgstr "- <b>Tarehe</b> na <b>Kiasi</b>: tarehe na kiasi kamili ambacho mtoaji a
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Default Fund</b> marks the fund that Churchit picks first for a new donation row, a new expense type and the Give page. Only one fund can be the default for a church."
-msgstr ""
+msgstr "- <b>Mfuko chaguo-msingi</b> huashiria mfuko ambao Churchit huuchagua kwanza kwa safu mpya ya mchango, aina mpya ya gharama na ukurasa wa Toa mchango. Mfuko mmoja tu unaweza kuwa chaguo-msingi kwa kanisa."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Delete All Data</b> removes the sample records and every record of those kinds that you added yourself."
@@ -469,7 +469,7 @@ msgstr "- <b>Kichupo cha Maelezo zaidi</b>: <b>Jina la kanisa</b>, <b>Kifupisho<
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- <b>Details</b>: the Status, the Agency, the photo, the <b>Mission Statement</b>, the Publish and Sensitive boxes, the <b>People</b> table, and the <b>Field Location</b> with the <b>Country</b> and the map pin. The Mission Statement is one or two sentences about their work. The bulletin and the Church Directory print it under the missionary's name."
-msgstr ""
+msgstr "- <b>Maelezo zaidi</b>: Hali, Shirika, picha, <b>Tamko la dhamira</b>, visanduku vya Weka hadharani na Nyeti, jedwali la <b>Watu</b>, na <b>Eneo la huduma</b> lenye <b>Nchi</b> na kipini cha ramani. Tamko la dhamira ni sentensi moja au mbili kuhusu kazi yao. Kijarida na Saraka ya kanisa huichapisha chini ya jina la mmisionari."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Details</b>: the name, membership and household at the top, then Other Names, Health and Emergency, Contact, Life Events and Relationships."
@@ -741,7 +741,7 @@ msgstr "- <b>Barua kwa kanisa</b> (kichupo cha Rekodi): barua kutoka kwa mtu huy
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Life Event Added</b>: a life event is added, for example a Baptism. A Wedding that an import adds starts no card."
-msgstr ""
+msgstr "- <b>Tukio la maisha limeongezwa</b>: tukio la maisha linaongezwa, k.m. Ubatizo. Harusi inayoongezwa na uingizaji haianzishi kadi."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Limit the spend.</b> Set <b>Token Budget</b> on each Churchit agent: the most tokens that one run may spend (0 means no limit). Also set a monthly limit at the provider (see <a href=\"#choose-an-ai-provider-for-flow\">Choose an AI provider for Flow</a>)."
@@ -773,7 +773,7 @@ msgstr "- <b>Tengeneza slaidi kutoka ChordPro</b>: bofya <b>Vitendo</b>, kisha <
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Marital Status</b> is Single, Married, Widowed or Divorced. <b>Spouse</b> and <b>Anniversary</b> show only for Married and Widowed people. Anniversary comes from the Wedding life event of the current marriage: to change it, change the date on that Wedding row."
-msgstr ""
+msgstr "- <b>Hali ya ndoa</b> ni Mseja, Katika ndoa, Mjane au Ametalikiana. <b>Mwenzi wa ndoa</b> na <b>Kumbukumbu ya ndoa</b> huonekana kwa watu walio Katika ndoa na Wajane pekee. Kumbukumbu ya ndoa hutoka kwenye tukio la maisha la Harusi la ndoa ya sasa: ili kuibadilisha, badilisha tarehe kwenye safu hiyo ya Harusi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Medical Notes</b> is for health information that the church needs to know, such as a condition or a medicine. Only Church Manager, Church People Editor and Church Check-In users can see it, and only Church Managers and Church People Editors can change it. It is never printed, and members do not see it in the member portal. The Check-In Station shows it to check-in volunteers."
@@ -877,7 +877,7 @@ msgstr "- <b>New Person</b> hufungua fomu mpya ya Mtu. Hii inafanya kazi kwa ain
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- <b>New Prayer Request for the Prayer Team</b>, <b>Approved Prayer Request for the Prayer Team</b> and <b>New Private Prayer Request</b> (see the <a href=\"/desk/manual%3A-prayers\">Prayers manual</a>).<br>- <b>New Care Request</b>, <b>New Alms Request</b> and <b>Alms Request Approved</b> (see the People and Finances manuals).<br>- <b>Task Due</b> and <b>Room Booking Decided</b> (see the <a href=\"/desk/manual%3A-operations\">Operations manual</a>).<br>- <b>Position Aged Out</b>: emails the Church Managers when a position ends because its holder grew older than its Maximum Age (see <a href=\"/desk/manual%3A-people\">Roles in the church</a>)."
-msgstr ""
+msgstr "- <b>New Prayer Request for the Prayer Team</b>, <b>Approved Prayer Request for the Prayer Team</b> na <b>New Private Prayer Request</b> (tazama <a href=\"/desk/manual%3A-prayers\">Mwongozo: Maombi</a>).<br>- <b>New Care Request</b>, <b>New Alms Request</b> na <b>Alms Request Approved</b> (tazama miongozo ya Watu na Fedha).<br>- <b>Task Due</b> na <b>Room Booking Decided</b> (tazama <a href=\"/desk/manual%3A-operations\">Mwongozo: Uendeshaji</a>).<br>- <b>Position Aged Out</b>: huwatumia Wasimamizi wa kanisa barua pepe nafasi inapoisha kwa sababu mwenye nafasi amepita Umri wa juu wake (tazama <a href=\"/desk/manual%3A-people\">Majukumu katika kanisa</a>)."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>No training, Zero retention or Local</b>: buttons that send church records, such as Draft with AI on an event that is not published, Brief Me, Explain, Study with AI on an unpublished sermon or a transcript, Suggest Songs, Suggest Type, Explain Match, Suggest Fixes and Read Card with AI."
@@ -974,7 +974,7 @@ msgstr "- <b>Watu walioingia lakini si washirika</b>, kwa mfano mgeni mwenye aka
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Phone Number</b>: when you save, Churchit writes each number the standard way for its country, so 2025550147 becomes (202) 555-0147. A number typed with its country code keeps it, such as +44 20 7946 0958. A number that is not a real phone number stays as you typed it."
-msgstr ""
+msgstr "- <b>Namba ya simu</b>: ukihifadhi, Churchit huandika kila namba kwa njia ya kawaida ya nchi yake, hivyo 2025550147 huwa (202) 555-0147. Namba iliyoandikwa na msimbo wa nchi yake huuhifadhi, kama +44 20 7946 0958. Namba ambayo si namba halisi ya simu hubaki kama ulivyoandika."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -1202,7 +1202,7 @@ msgstr "- <b>Ahirisha</b>: huficha kadi hadi tarehe fulani, siku 7 mwanzoni. Kad
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state that the country does not have. Addresses in other countries take any text."
-msgstr ""
+msgstr "- <b>Mkoa/Jimbo</b> kwenye anwani ya Marekani, Kanada au Australia: ichague kutoka kwenye orodha, au andika msimbo wake. Churchit huhifadhi jina kamili, hivyo IL huwa Illinois, na hukataa mkoa ambao nchi hiyo haina. Anwani za nchi nyingine hukubali maandishi yoyote."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Status</b> is Active or Inactive. A bulletin with the Ministries section prints the mission statement of each active ministry."
@@ -1451,7 +1451,7 @@ msgstr "- Tukio la <b>Kifo</b> huteua <b>Marehemu</b>, hujaza <b>Tarehe ya kufar
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you do not type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date: fill in its date there. Tick <b>No Year</b> on the Wedding row when you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
-msgstr ""
+msgstr "- Tukio la <b>Harusi</b> hujaza <b>Kumbukumbu ya ndoa</b> na <b>Miaka katika ndoa</b>, kwa hiyo huziandiki. Ukimweka mtu kuwa Katika ndoa au ukimpa mwenzi mpya wa ndoa, Churchit huongeza tukio la Harusi bila tarehe: jaza tarehe yake hapo. Teua <b>Bila mwaka</b> kwenye safu ya Harusi unapojua mwezi na siku pekee. Fungua safu ili kuona <b>Mwenzi wa ndoa</b>, mtu waliyeoana naye, ambaye Churchit hujaza wanandoa wanapounganishwa."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A Builder page takes its address before Churchit's own pages. Before you choose an address, open it in a private window, and use it only when it shows \"Page not found\". Do not use an address listed under Website Pages in Churchit Features, also when that page is off."
@@ -1499,7 +1499,7 @@ msgstr "- Badiliko la kiolezo hufikia tu mara za shughuli ambazo Churchit huzite
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A date cannot be in the future, and a death or wedding cannot be before the birth. A person has one Birth and one Death event. The Birth, Death and Wedding types cannot be renamed or deleted, because Churchit fills in fields from them."
-msgstr ""
+msgstr "- Tarehe haiwezi kuwa ya baadaye, na kifo au harusi haviwezi kuwa kabla ya kuzaliwa. Mtu ana tukio moja la Kuzaliwa na moja la Kifo. Aina za Kuzaliwa, Kifo na Harusi haziwezi kubadilishwa jina wala kufutwa, kwa sababu Churchit hujaza sehemu kutoka kwazo."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A draft link works only for the person it was made for, and only for one hour. Otherwise it shows \"Draft not found\": ask for a new draft. An AI app can make 30 drafts an hour for one person. A draft of a cancelled record is refused."
@@ -1579,7 +1579,7 @@ msgstr "- Safu mlalo inaweza kuunganisha Wimbo, <a href=\"/desk/manual%3A-study\
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A row that cannot be imported stops the import, for example a row with no first name, an address with a country that Churchit does not know, or a state that its country does not have. A state can be a code or a full name: IL and Illinois both become Illinois. Correct the file, or click <b>Skip Row</b>. A value that Churchit does not know stops the import until you map it. A note, such as an invalid email that Churchit leaves out, does not stop it."
-msgstr ""
+msgstr "- Safu isiyoweza kuingizwa husimamisha uingizaji, k.m. safu isiyo na jina la kwanza, anwani yenye nchi ambayo Churchit haiijui, au mkoa ambao nchi yake haina. Mkoa unaweza kuwa msimbo au jina kamili: IL na Illinois zote huwa Illinois. Sahihisha faili, au bofya <b>Ruka safu mlalo</b>. Thamani ambayo Churchit haiijui husimamisha uingizaji hadi uioanishe. Dokezo, kama barua pepe batili ambayo Churchit huiacha, halisimamishi."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A signed-in member sees their own church first. The member portal always shows the member's own church."
@@ -1775,7 +1775,7 @@ msgstr "- Usiandike safu mlalo katika Leja kwa mkono: salio hufuata safu mlalo. 
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Drag the pin to the exact spot on the map."
-msgstr ""
+msgstr "- Buruta kipini hadi mahali halisi kwenye ramani."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, as they got it. The Church Email lists its copies in its own timeline."
@@ -1795,7 +1795,7 @@ msgstr "- Kila usiku, Churchit inaandika wiki hii na kuhesabu wiki iliyopita ten
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- Each other translation downloads its text the first time someone opens it. The first opening can take a little longer."
-msgstr ""
+msgstr "- Kila tafsiri nyingine hupakua maandishi yake mtu anapoifungua kwa mara ya kwanza. Kuifungua mara ya kwanza kunaweza kuchukua muda kidogo zaidi."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- Each person can have only one sign-up for an event. A Cancelled sign-up does not count."
@@ -2031,7 +2031,7 @@ msgstr "- Watu wenye mahitaji ya utunzaji yaliyo wazi, Washirika wasioonekana hi
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Pick a <b>Map Address</b>. Churchit places the pin on that address. When you save, it fills in the Country from the address for the website card and the bulletin. You cannot change the Country while a Map Address is set. The Map Address is kept apart from the Addresses on the Contact tab, because a missionary often gets mail where they do not serve. Pick a new Address for the serving town, or one of the mailing addresses when it is the same place."
-msgstr ""
+msgstr "- Chagua <b>Anwani ya ramani</b>. Churchit huweka kipini kwenye anwani hiyo. Ukihifadhi, hujaza Nchi kutoka kwenye anwani kwa ajili ya kadi ya tovuti na kijarida. Huwezi kubadilisha Nchi wakati Anwani ya ramani imewekwa. Anwani ya ramani imetenganishwa na Anwani zilizo kwenye kichupo cha Taarifa za mawasiliano, kwa sababu mmisionari mara nyingi hupokea barua mahali asipohudumu. Chagua Anwani mpya kwa mji wa huduma, au mojawapo ya anwani za barua ikiwa ni mahali pamoja."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Prayer, care, counseling, visits and giving stay with each church. While the directory is shared, finance and care staff of another church can see a person's Giving and Care figures in lists and reports, but not on the Person form, and Check-In, People Editor and Church Manager users of every church can read Medical Notes."
@@ -2039,7 +2039,7 @@ msgstr "- Maombi, utunzaji, ushauri nasaha, ziara na utoaji vinabaki kwa kila ka
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Press Tab to move to the next column. Tab in Payment Type adds a new row. A new row starts with the fund and the payment type of the row above it. The first row uses the fund that is marked as the <b>Default Fund</b>."
-msgstr ""
+msgstr "- Bonyeza Tab ili kwenda kwenye safu wima inayofuata. Tab katika Aina ya malipo huongeza safu mpya. Safu mpya huanza na mfuko na aina ya malipo ya safu iliyo juu yake. Safu ya kwanza hutumia mfuko ulioashiriwa kuwa <b>Mfuko chaguo-msingi</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Print and mail the statements that have no email address. If the site cannot send email yet, a System Manager must set up outgoing email: you can still print every statement from the list."
@@ -2071,7 +2071,7 @@ msgstr "- Weka <b>Familia</b> ili kuifanya ahadi ya kaya: michango ya kila mtu k
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Set <b>Restrictions</b> on a position type (Membership, Gender, Marital Status, Minimum Age, Maximum Age) to limit who may hold it. A person who does not meet every restriction set is refused when the role is added. A person with no birth date on file is not refused on age. A position with a Maximum Age is ended for someone the day they grow older than it, and the Church Managers are emailed."
-msgstr ""
+msgstr "- Weka <b>Vikwazo</b> kwenye aina ya nafasi (Uanachama, Jinsia, Hali ya ndoa, Umri wa chini, Umri wa juu) ili kupunguza nani anaweza kuishikilia. Mtu asiyetimiza kila kikwazo kilichowekwa hukataliwa jukumu linapoongezwa. Mtu asiye na tarehe ya kuzaliwa haikataliwi kwa umri. Nafasi yenye Umri wa juu humalizwa kwa mtu siku anapopita umri huo, na Wasimamizi wa kanisa hutumiwa barua pepe."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Single-church sites never see the Church field."
@@ -2107,7 +2107,7 @@ msgstr "- Maandishi yanayomtaja mtu tu, k.m. dokezo au kumbukumbu za kikao kuhus
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The <b>Birth</b> event fills in <b>Birth Date</b> and <b>Age</b>, so you do not type them. When you know only the month and day of a birthday, enter any year and tick <b>No Year</b>: the birthday still counts, but Birth Date and Age stay blank. The form then shows the date as the month and day only, such as March 14."
-msgstr ""
+msgstr "- Tukio la <b>Kuzaliwa</b> hujaza <b>Tarehe ya kuzaliwa</b> na <b>Umri</b>, kwa hiyo huviandiki. Unapojua mwezi na siku pekee ya siku ya kuzaliwa, andika mwaka wowote na uteue <b>Bila mwaka</b>: siku ya kuzaliwa bado huhesabiwa, lakini Tarehe ya kuzaliwa na Umri hubaki wazi. Fomu kisha huonyesha tarehe kama mwezi na siku pekee, kama Machi 14."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The <b>Bookings</b> section at the top of an asset shows the bookings and loans that hold it. <b>Work Orders</b> shows the repairs that name it."
@@ -2139,7 +2139,7 @@ msgstr "- Kifungu cha <b>Ramani</b> hufunguka chenyewe mahali hapo panapokuwa na
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The <b>Positions Ending</b> report (in the Dates folder) shows the positions that end in the next 60 days."
-msgstr ""
+msgstr "- Ripoti ya <b>Nafasi zinazoisha</b> (kwenye folda ya Tarehe) huonyesha nafasi zinazoisha ndani ya siku 60 zijazo."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The <b>Rooms and Assets</b> section at the top shows the rooms and assets in this location."
@@ -2159,7 +2159,7 @@ msgstr "- Kifungu cha <b>Tovuti</b> kina <b>Weka hadharani</b>, <b>Tamko la dham
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The Birth and Wedding life events are removed. Other life events keep their type and date, so the yearly counts stay right."
-msgstr ""
+msgstr "- Matukio ya maisha ya Kuzaliwa na Harusi huondolewa. Matukio mengine ya maisha hubaki na aina na tarehe yake, ili hesabu za kila mwaka ziendelee kuwa sahihi."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- The Default Expense Type fills in Type when you choose the vendor on an expense."
@@ -2203,7 +2203,7 @@ msgstr "- Msimbo hufanya kazi tu hadi shughuli iishe, na tu wakati kuwasili kuko
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- The default translation downloads its text during setup."
-msgstr ""
+msgstr "- Tafsiri chaguo-msingi hupakua maandishi yake wakati wa usanidi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- The form also shows a line with the person's latest background check, and <b>Unsubscribed from Church Emails</b> when they stopped all Church Emails."
@@ -2383,7 +2383,7 @@ msgstr "- Ili kutumia seva nyingine ya OpenStreetMap, fungua <b>Mipangilio ya ma
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- Translations that are not free, such as the NIV or the ESV, are not in the list. To use one, import your church's licensed copy (see below)."
-msgstr ""
+msgstr "- Tafsiri ambazo si za bure, kama NIV au ESV, hazimo kwenye orodha. Ili kutumia moja, ingiza nakala ya kanisa lako yenye leseni (tazama hapa chini)."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Two funds of one church cannot have the same name."
@@ -2503,7 +2503,7 @@ msgstr "- Unapobadilisha Mtu mkuu wa mawasiliano, familia hupewa jina jipya, na 
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you give a Married person a spouse, the spouse is linked back as Married and gets the same Wedding life event, with its date, location and officiant. The couple shares one family: if only one has a family, the other joins it. If neither has one, Churchit makes a family named after the person you save."
-msgstr ""
+msgstr "- Unapompa mtu Aliye katika ndoa mwenzi wa ndoa, mwenzi huyo huunganishwa nyuma kama Aliye katika ndoa na hupata tukio lilelile la maisha la Harusi, lenye tarehe, mahali na mhudumu wake. Wanandoa hao hushiriki familia moja: ikiwa mmoja tu ana familia, mwingine hujiunga nayo. Ikiwa hakuna mwenye familia, Churchit hutengeneza familia yenye jina la mtu unayemhifadhi."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- When you save a blocked time, each Requested or Conflict booking at that time is denied.<br>- An Approved booking at that time stops the block from saving. Cancel or move that booking first.<br>- Nobody can book a blocked time, also not with Request Anyway.<br>- Only an approver of the room (or a Church Manager when the room has no approvers) can change or remove a blocked time."
@@ -2515,11 +2515,11 @@ msgstr "- Unapohifadhi mojawapo ya hivi kwa tarehe iliyo zaidi ya siku 30 baada 
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you set a person to Divorced or Single, the marriage ends for both people: the spouse and the anniversary are removed from both. The Wedding events stay as history. A new marriage gets its own Wedding event."
-msgstr ""
+msgstr "- Unapomweka mtu kuwa Ametalikiana au Mseja, ndoa humalizika kwa watu wote wawili: mwenzi wa ndoa na kumbukumbu ya ndoa huondolewa kwa wote wawili. Matukio ya Harusi hubaki kama historia. Ndoa mpya hupata tukio lake la Harusi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you set a person to Widowed, the spouse and the anniversary stay. To record a new marriage later, set Married and choose the new spouse: Churchit refuses Married with the spouse who has died."
-msgstr ""
+msgstr "- Unapomweka mtu kuwa Mjane, mwenzi wa ndoa na kumbukumbu ya ndoa hubaki. Ili kurekodi ndoa mpya baadaye, weka Katika ndoa na uchague mwenzi mpya: Churchit hukataa Katika ndoa na mwenzi aliyefariki."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- When you submit or cancel a collection of an older week, Churchit counts the giving of that week again."
@@ -2817,7 +2817,7 @@ msgstr "1. Fungua <b>Tafsiri za Biblia</b> na ubofye <b>Ongeza tafsiri ya Biblia
 
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Card Photos</b> (in the Visitors &amp; Follow-up folder) and click <b>Add</b>. You need the Church People Editor or Church Manager role.<br>2. Attach one clear photo of one card, taken from above, and save. The photo is a private file.<br>3. Click <b>Copy by Hand</b>. A new Connection Card opens with the photo at the top. Type what the card shows and save. The photo then shows Imported, and the follow-up starts as for any card."
-msgstr ""
+msgstr "1. Fungua <b>Picha za kadi</b> (kwenye folda ya Wageni na ufuatiliaji) na ubofye <b>Ongeza</b>. Unahitaji jukumu la Mhariri wa watu wa kanisa au Msimamizi wa kanisa.<br>2. Ambatisha picha moja iliyo wazi ya kadi moja, iliyopigwa kutoka juu, kisha uihifadhi. Picha ni faili la siri.<br>3. Bofya <b>Nakili kwa mkono</b>. Kadi mpya ya mawasiliano hufunguka ikiwa na picha juu. Andika kile ambacho kadi inaonyesha na uihifadhi. Picha kisha huonyesha Imeingizwa, na ufuatiliaji huanza kama kwa kadi yoyote."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Care Requests</b> and click <b>Add Care Request</b>.<br>2. Pick the <b>Person</b> that the request is for. <b>Caregiver</b> fills in from their Care Assignment (see below). You can change it.<br>3. Choose the <b>Type</b>, such as Meals or Hospital Visit, and the <b>Urgency</b>. You can add more Care Request Types.<br>4. Describe the need and save."
@@ -2981,7 +2981,7 @@ msgstr "1. Weka <b>DocType</b> kuwa rekodi ya kutuma, k.m. Mtu au Kadi ya mawasi
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.<br>2. Click <b>Open</b> beside a task. A new task opens in a new tab, filled in and not saved.<br>3. Check it, change what you want and save. Then assign it to a person (see Tasks)."
-msgstr ""
+msgstr "1. Dirisha huorodhesha kila kazi pamoja na mmiliki wake kama kumbukumbu zinavyomtaja, tarehe ya mwisho na kipaumbele.<br>2. Bofya <b>Fungua</b> kando ya kazi. Kazi mpya hufunguka kwenye kichupo kipya, ikiwa imejazwa na haijahifadhiwa.<br>3. Ikague, badilisha unachotaka kisha uihifadhi. Kisha ikabidhi kwa mtu (tazama Kazi)."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Tick <b>Allow Sign-Ups</b>. Signed-in members can then sign up.<br>2. To let guests sign up on the website too, tick <b>Allow Guest Sign-Ups</b>, and tick <b>Publish</b> on the Details tab.<br>3. Set the limits and prices that you need (see below), then save."
@@ -3019,7 +3019,7 @@ msgstr "2. Kagua kile ambacho Churchit imejaza (tazama hapa chini)."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "2. Choose <b>Free Use Bible API</b> as the <b>Text Source</b>."
-msgstr ""
+msgstr "2. Chagua <b>Free Use Bible API</b> kama <b>Chanzo cha maandishi</b>."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Choose a <b>Repeat Frequency</b>: Daily, Weekly, Monthly or Yearly. In <b>Repeat Every</b>, type 1 for every time, or 2 for every second day, week, month or year."
@@ -3175,7 +3175,7 @@ msgstr "3. Katika <b>Allowed Roles</b>, ongeza majukumu yanayoweza kutumia progr
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "3. In <b>Free Use Bible API ID</b>, search by name, language or ID, and pick the translation. Churchit fills in the <b>Abbreviation</b>, the name and the language if they are empty. The abbreviation shows everywhere in the app, so you can change it to a short name that your church knows, such as WEB."
-msgstr ""
+msgstr "3. Katika <b>Free Use Bible API ID</b>, tafuta kwa jina, lugha au ID, na uchague tafsiri. Churchit hujaza <b>Kifupisho</b>, jina na lugha ikiwa ni wazi. Kifupisho huonekana kila mahali kwenye programu, kwa hiyo unaweza kukibadilisha kuwa jina fupi ambalo kanisa lako linalijua, kama WEB."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "3. In <b>Label</b>, type the name to show in the menu, for example Watch Live."
@@ -4008,15 +4008,15 @@ msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/ma
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-check-ins-light.webp?v=44f64e3c\" alt=\"The Check-In Station: a search for Thompson shows the family, with one person already checked in, two people chosen and Check In (2)\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-check-ins-dark.webp?v=bbfeff4b\" alt=\"The Check-In Station: a search for Thompson shows the family, with one person already checked in, two people chosen and Check In (2)\">"
-msgstr ""
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-check-ins-light.webp?v=44f64e3c\" alt=\"Kituo cha kuwasili: utafutaji wa Thompson unaonyesha familia, na mtu mmoja ameshathibitisha kuwasili, watu wawili wamechaguliwa na Thibitisha kuwasili (2)\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-check-ins-dark.webp?v=bbfeff4b\" alt=\"Kituo cha kuwasili: utafutaji wa Thompson unaonyesha familia, na mtu mmoja ameshathibitisha kuwasili, watu wawili wamechaguliwa na Thibitisha kuwasili (2)\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=741e211a\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=da459221\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\">"
-msgstr ""
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=741e211a\" alt=\"Usajili wa shughuli: shughuli, mtu, Atahudhuria, hali na madokezo\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=da459221\" alt=\"Usajili wa shughuli: shughuli, mtu, Atahudhuria, hali na madokezo\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=92b92bed\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=a32eb862\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\">"
-msgstr ""
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=92b92bed\" alt=\"Kichupo cha Maelezo zaidi cha shughuli: aina, jina, tarehe na saa, huduma, kikundi na anwani\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=a32eb862\" alt=\"Kichupo cha Maelezo zaidi cha shughuli: aina, jina, tarehe na saa, huduma, kikundi na anwani\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/ministries-light.webp?v=25a7f418\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/ministries-dark.webp?v=505906fa\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\">"
@@ -5786,7 +5786,7 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Kile ambacho AI ha
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in."
-msgstr ""
+msgstr "<span class=\"manual-callout manual-callout-danger\">Futa data zote</span><br>Futa data zote pia hufuta rekodi ulizoziongeza mwenyewe. Ondoa data ya mfano kabla kanisa halijaanza kutumia tovuti. Usitumie data ya mfano kwenye tovuti ambayo watu wanaweza kuifikia kupitia intaneti, kwa sababu yeyote anaweza kuingia kwa akaunti ya majaribio: ukurasa wa kuingia hata huandika moja."
 
 #. Paragraph text in the Help Workspace
 msgid "<span class=\"manual-callout manual-callout-danger\">Delete All Data</span><br>Delete All Data deletes every record of those kinds, also the records that you made yourself, with their history, comments and attachments."
@@ -6288,7 +6288,7 @@ msgstr "Kesi ya ushauri nasaha ni faili la siri kuhusu ushauri nasaha wa kichung
 
 #. Description of the Onboarding Step 'Counseling Cases'
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
-msgstr ""
+msgstr "Kesi ya ushauri nasaha ni faili la siri: nani anashauriwa, na nani, na madokezo ya kila kikao. Ni watumiaji wa Utunzaji wa kichungaji wa kanisa, Msimamizi wa kanisa na Msimamizi wa mfumo pekee wanaoweza kuifungua, kwa hiyo wafanyakazi wengine, washirika na watu wa kujitolea hawaioni isipokuwa msimamizi aishiriki nao."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
@@ -6429,7 +6429,7 @@ msgstr "Ripoti ya watu ya Rock RMS iliyohamishwa kwenda Excel, kwa ajili ya Uing
 
 #. Description of the Onboarding Step 'Room Bookings'
 msgid "A Room Booking reserves a room or equipment for a set time. A booking that clashes with another is refused, unless both bookings have <b>Can Share Room</b> ticked. Tick <b>Request Anyway</b> to save a clashing booking as Conflict, so that an approver can choose. A room marked <b>Requires Approval</b> keeps its bookings Requested until one of its <b>Approvers</b> decides, or a Church Manager when the room names no approvers. A booking that an approver makes is approved at once."
-msgstr ""
+msgstr "Uwekaji nafasi wa chumba huhifadhi chumba au vifaa kwa muda uliowekwa. Uwekaji nafasi unaogongana na mwingine hukataliwa, isipokuwa uwekaji nafasi wote wawili una <b>Chumba kinaweza kushirikiwa</b> umeteuliwa. Teua <b>Omba hata hivyo</b> ili kuhifadhi uwekaji nafasi unaogongana kama Mgongano, ili mwidhinishaji achague. Chumba kilichowekwa alama ya <b>Inahitaji idhini</b> huweka uwekaji nafasi wake kuwa Imeombwa hadi mmoja wa <b>Waidhinishaji</b> wake aamue, au Msimamizi wa kanisa wakati chumba hakitaji waidhinishaji. Uwekaji nafasi anaoufanya mwidhinishaji huidhinishwa mara moja."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A Room Booking reserves a room, equipment or both for a time. Churchit makes sure that two bookings never hold the same room or the same equipment at the same time."
@@ -6597,7 +6597,7 @@ msgstr "Mkusanyiko wa watu wenye lengo linalohusiana (k.m. darasa la Shule ya Ju
 
 #. Description of a DocType
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
-msgstr ""
+msgstr "Rekodi ya siri ya ushauri nasaha na mtu mmoja. Ni watumiaji wa Utunzaji wa kichungaji wa kanisa, Msimamizi wa kanisa na Msimamizi wa mfumo pekee wanaoweza kuifungua."
 
 msgid "A connected AI app can see and change everything that its user can see and change. A hosted AI app sends everything it reads to the company that runs it."
 msgstr "Programu ya AI iliyounganishwa inaweza kuona na kubadilisha kila kitu ambacho mtumiaji wake anaweza kuona na kubadilisha. Programu ya AI inayopangishwa hutuma kila kitu inachosoma kwa kampuni inayoiendesha."
@@ -6881,7 +6881,7 @@ msgstr "Huduma ambayo nafasi za timu yake zinamworodhesha mtu huyo."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "A missionary with no pin still has a card on the website, but no pin on the map. The website map and the Missionary Map on the workspace show each pin within about 1 km of its spot, so a pin never marks a home."
-msgstr ""
+msgstr "Mmisionari asiye na kipini bado ana kadi kwenye tovuti, lakini hana kipini kwenye ramani. Ramani ya tovuti na Ramani ya wamisionari kwenye eneo la kazi huonyesha kila kipini ndani ya takriban kilomita 1 kutoka mahali pake, kwa hiyo kipini hakiashirii nyumba kamwe."
 
 msgid "A missionary's expense takes its type from the Missionary."
 msgstr "Gharama ya mmisionari huchukua aina yake kutoka kwa Mmisionari."
@@ -6909,7 +6909,7 @@ msgstr "Kifungu kipya kiko kwenye orodha yako."
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "A new request starts as <b>Requested</b>. The other statuses are <b>Being Prayed For</b> and <b>Answered</b>. Church Manager, Church Pastoral Care and System Manager users can set any status. The member who made a request can only mark it Answered, or set it back to Requested (see <a href=\"#the-prayer-list-in-the-member-portal\">The Prayer List in the member portal</a>). The prayer team and other staff can see the status but not change it."
-msgstr ""
+msgstr "Hitaji jipya huanza kama <b>Imeombwa</b>. Hali nyingine ni <b>Inaombewa</b> na <b>Imejibiwa</b>. Watumiaji wa Msimamizi wa kanisa, Utunzaji wa kichungaji wa kanisa na Msimamizi wa mfumo wanaweza kuweka hali yoyote. Mshirika aliyetoa hitaji anaweza tu kulitia alama Limejibiwa, au kulirudisha kuwa Imeombwa (tazama <a href=\"#the-prayer-list-in-the-member-portal\">Orodha ya maombi katika lango la washirika</a>). Timu ya maombi na wafanyakazi wengine wanaweza kuona hali lakini hawawezi kuibadilisha."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A new room is <b>Bookable</b>. Untick Bookable for a room that people may not book, such as the church office. Bookings of a room that is not bookable are refused."
@@ -6917,11 +6917,11 @@ msgstr "Chumba kipya huwa na <b>Inaweza kuwekwa nafasi</b> imeteuliwa. Ondoa ute
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A new site has no translations. The setup wizard asks which ones your church reads: search the list of the Free Use Bible API by name or language, tick each translation that you want, and choose one as your church's default. Churchit adds only the translations that you tick."
-msgstr ""
+msgstr "Tovuti mpya haina tafsiri. Mchawi wa usanidi huuliza ni zipi kanisa lako husoma: tafuta kwenye orodha ya Free Use Bible API kwa jina au lugha, teua kila tafsiri unayotaka, na uchague moja kuwa chaguo-msingi la kanisa lako. Churchit huongeza tafsiri ulizoziteua pekee."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "A new site starts with the public website off, because most churches already have a website, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who is not signed in sees only the login page. Members sign in and keep the member portal and the pages that are on, such as Calendar, Give and Bulletins."
-msgstr ""
+msgstr "Tovuti mpya huanza ikiwa na tovuti ya umma imezimwa, kwa sababu makanisa mengi tayari yana tovuti, isipokuwa uliteua <b>Onyesha Tovuti ya Umma</b> katika mchawi wa usanidi. Ili kuifungua baadaye, ondoa uteuzi wa <b>Zima tovuti ya umma</b> katika sehemu ya Kurasa za tovuti ya <b>Vipengele vya kanisa</b> na uhifadhi. Wakati kisanduku kimeteuliwa, mgeni ambaye hajaingia huona ukurasa wa kuingia pekee. Washirika huingia na hupata lango la washirika na kurasa zilizowashwa, kama Kalenda, Toa mchango na Vijarida."
 
 #. Description of a DocType
 msgid "A note about a person. Its category decides who can read it."
@@ -7006,7 +7006,7 @@ msgstr "Mtu anaongoza kikundi wakati Jukumu lake katika kikundi lina <b>Huongoza
 #. Description of the 'Restrictions' (Section Break) field in DocType 'Cit
 #. Position Type'
 msgid "A person must meet every restriction set. Leave a field blank for no restriction."
-msgstr ""
+msgstr "Mtu lazima atimize kila kikwazo kilichowekwa. Acha sehemu wazi kwa kutokuwa na kikwazo."
 
 #. Description of a DocType
 msgid "A person on an Event's attendance, and how they took part."
@@ -7320,10 +7320,10 @@ msgid "A way a room can be set up, such as Banquet or Theatre, with the number o
 msgstr "Njia ambayo chumba kinaweza kupangwa, kama Karamu au Ukumbi wa maonyesho, pamoja na idadi ya watu kinaowaketisha."
 
 msgid "A wedding date cannot be before the birth date."
-msgstr ""
+msgstr "Tarehe ya harusi haiwezi kuwa kabla ya tarehe ya kuzaliwa."
 
 msgid "A wedding date cannot be in the future."
-msgstr ""
+msgstr "Tarehe ya harusi haiwezi kuwa ya baadaye."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A work order is a task for a repair or a job on an asset or a room. Set <b>Type</b> to <b>Work Order</b>. The Work Order section then shows <b>Requested By</b> (the person who asked), <b>Asset</b> and <b>Room</b>. The asset, the room and the person must belong to the church of the task, or be shared with all churches."
@@ -7617,14 +7617,14 @@ msgstr "Mahitaji ya maombi amilifu"
 
 #. Name of a Dashboard Chart
 msgid "Active Prayer Requests by Type"
-msgstr ""
+msgstr "Mahitaji ya maombi amilifu kwa aina"
 
 msgid "Active Tokens"
 msgstr "Tokeni amilifu"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Active prayer requests appear here by type."
-msgstr ""
+msgstr "Mahitaji ya maombi amilifu huonekana hapa kwa aina."
 
 #. Label of the actual (Currency) field in DocType 'Cit Budget Line'
 msgid "Actual"
@@ -7644,7 +7644,7 @@ msgid "Add All Expense Types"
 msgstr "Ongeza aina zote za gharama"
 
 msgid "Add Bible Translation"
-msgstr ""
+msgstr "Ongeza tafsiri ya Biblia"
 
 msgid "Add Card Photo"
 msgstr "Ongeza picha ya kadi"
@@ -7946,7 +7946,7 @@ msgstr "Anwani haikuweza kupatikana kwenye ramani."
 
 #. Description of the 'Map Address' (Link) field in DocType 'Cit Missionary'
 msgid "Address to place the map pin on. Kept apart from the mailing Addresses."
-msgstr ""
+msgstr "Anwani ya kuweka kipini cha ramani. Imetenganishwa na Anwani za barua."
 
 #. Label of the addresses (Table) field in DocType 'Cit Missionary'
 #. Label of the addresses (Table) field in DocType 'Cit Missionary Agency'
@@ -8613,7 +8613,7 @@ msgstr "Iliidhinishwa tarehe haiwezi kuwa kabla ya Tarehe ya kikao."
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Approved and completed room bookings appear here by week."
-msgstr ""
+msgstr "Uwekaji nafasi wa vyumba ulioidhinishwa na uliokamilika huonekana hapa kwa wiki."
 
 #. Label of the approved_for_list (Check) field in DocType 'Cit Prayer Request'
 msgid "Approved for List"
@@ -9226,7 +9226,7 @@ msgstr "Imani zilizoongezwa kwa mwezi"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Beliefs appear here by the month that you added them."
-msgstr ""
+msgstr "Imani huonekana hapa kwa mwezi ulizoziongeza."
 
 #. Description of the Onboarding Step 'Beliefs'
 msgid "Beliefs capture your doctrinal statements and can be published to the public website."
@@ -9437,7 +9437,7 @@ msgstr "Watu wote wawili wana taarifa hizi. Chagua ile ya kubakiza."
 
 #, python-brace-format
 msgid "Both {0} and {1} exist, so the update cannot tell which one holds the data. Restore the backup taken before the update and ask for help."
-msgstr ""
+msgstr "Zote {0} na {1} zipo, kwa hiyo usasishaji hauwezi kujua ni ipi ina data. Rejesha nakala rudufu iliyochukuliwa kabla ya usasishaji na uombe msaada."
 
 #. Label of the is_bounced (Check) field in DocType 'Cit Email Address'
 msgid "Bounced"
@@ -10635,7 +10635,7 @@ msgstr "Barua pepe na jumbe fupi za kanisa, vijarida, violezo vya barua pepe, ri
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Church emails that were sent appear here by month."
-msgstr ""
+msgstr "Barua pepe za kanisa zilizotumwa huonekana hapa kwa mwezi."
 
 #. Description of the 'Church Roles' (Table MultiSelect) field in DocType 'Cit
 #. Bulletin Settings'
@@ -10745,7 +10745,7 @@ msgid "Churchit has no chat of its own. For chat between staff, a System Manager
 msgstr "Churchit haina mfumo wake wa mazungumzo. Kwa mazungumzo kati ya wafanyakazi, Msimamizi wa mfumo anaweza kusakinisha <a href=\"https://github.com/frappe/raven\">Raven</a>, programu ya bure ya Frappe, kwenye tovuti hiyohiyo. Hapo upau wa kando wa Mawasiliano unakuwa na kiungo cha <b>Mazungumzo ya wafanyakazi</b>. Mtu mwenye jukumu la <b>Raven User</b> pekee ndiye anayeweza kutumia Raven. Washirika hawawezi: ili kutuma ujumbe kwa kikundi, kiongozi anatumia <b>Tuma ujumbe kwa kikundi</b> kwenye lango la washirika."
 
 msgid "Churchit is too old to update"
-msgstr ""
+msgstr "Churchit ni ya zamani mno kusasishwa"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit keeps a history of changes to care requests, care assignments, visits and member transfers, in Activity at the bottom of the form. With more than one church, the caregiver must be able to see the request's church."
@@ -10786,7 +10786,7 @@ msgstr "Churchit hukataa chanzo cha maarifa cha Flow kinachosoma mojawapo ya hiz
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Churchit refuses a booking that clashes with another booking of the same room, unless both bookings have Can Share Room ticked. It names the bookings in the way, with their purpose and time. It counts the bookings of other churches but does not name them."
-msgstr ""
+msgstr "Churchit hukataa uwekaji nafasi unaogongana na uwekaji nafasi mwingine wa chumba kilekile, isipokuwa uwekaji nafasi wote wawili una Chumba kinaweza kushirikiwa umeteuliwa. Hutaja uwekaji nafasi ulio njiani, pamoja na madhumuni na muda wake. Huhesabu uwekaji nafasi wa makanisa mengine lakini haiyataji."
 
 msgid "Churchit refuses a new knowledge source, or a change that makes one read, on a DocType in the Blocked from Flow Knowledge list below. A source that is already saved keeps its daily copy: the AI Access panel lists it."
 msgstr "Churchit hukataa chanzo kipya cha maarifa, au badiliko linalokifanya kisome, kwenye DocType iliyo katika orodha ya Imezuiwa kwenye maarifa ya Flow hapa chini. Chanzo ambacho tayari kimehifadhiwa huendelea na nakala yake ya kila siku: paneli ya Ufikiaji wa AI hukiorodhesha."
@@ -10843,7 +10843,7 @@ msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit imezima ufikiaji wa AI (MCP) kwenye tovuti hii"
 
 msgid "Churchit update stopped"
-msgstr ""
+msgstr "Usasishaji wa Churchit umesimama"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left since you wrote it are counted correctly. It leaves out:"
@@ -11739,7 +11739,7 @@ msgstr "Makusanyo"
 
 #. Name of a Dashboard Chart
 msgid "Collections Sum"
-msgstr ""
+msgstr "Jumla ya makusanyo"
 
 #. Name of a report
 msgid "Collections This Month"
@@ -12016,10 +12016,10 @@ msgid "Content"
 msgstr "Maudhui"
 
 msgid "Continue to Desk"
-msgstr ""
+msgstr "Endelea kwenye Dawati"
 
 msgid "Continue to Member Portal"
-msgstr ""
+msgstr "Endelea kwenye Lango la washirika"
 
 msgid "Contribution Statement"
 msgstr "Taarifa rasmi ya michango"
@@ -12078,7 +12078,7 @@ msgid "Correct it here"
 msgstr "Rekebisha hapa"
 
 msgid "Could not add the Bible translations ticked in the setup wizard"
-msgstr ""
+msgstr "Imeshindwa kuongeza tafsiri za Biblia zilizoteuliwa katika mchawi wa usanidi"
 
 #, python-brace-format
 msgid "Could not add the missionary {0} from the setup wizard"
@@ -12104,10 +12104,10 @@ msgid "Could not link the portal login {0} to a Person"
 msgstr "Haikuweza kuunganisha akaunti ya lango {0} na Mtu"
 
 msgid "Could not load the Free Use Bible API's list of translations"
-msgstr ""
+msgstr "Imeshindwa kupakia orodha ya tafsiri ya Free Use Bible API"
 
 msgid "Could not load the list of free Bible translations. Add translations later in Bible Translation."
-msgstr ""
+msgstr "Imeshindwa kupakia orodha ya tafsiri za bure za Biblia. Ongeza tafsiri baadaye katika Tafsiri ya Biblia."
 
 #, python-brace-format
 msgid "Could not reach printer {0}:{1} ({2})."
@@ -12510,7 +12510,7 @@ msgid "Default Sections"
 msgstr "Vifungu chaguo-msingi"
 
 msgid "Default Translation"
-msgstr ""
+msgstr "Tafsiri chaguo-msingi"
 
 #. Label of the column_break_defaults (Column Break) field in DocType 'Cit
 #. Group Type'
@@ -12983,7 +12983,7 @@ msgstr "Kila kanisa huvipa vyumba vyake majina yake, kwa hiyo makanisa mawili ya
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Each day Churchit updates the rows of this week and last week. A Church Manager can fill the past year: open Weekly Metrics and click Fill the Last 52 Weeks."
-msgstr ""
+msgstr "Kila siku Churchit husasisha safu za wiki hii na wiki iliyopita. Msimamizi wa kanisa anaweza kujaza mwaka uliopita: fungua Takwimu za kila wiki na ubofye Jaza wiki 52 zilizopita."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each discount takes its Amount off, or its Percent when Amount is empty. A Valid Until date ends any discount after that day. When more than one discount applies, only the largest comes off. The amount due is never below 0."
@@ -13719,7 +13719,7 @@ msgstr "Gharama na bajeti"
 
 #. Name of a Dashboard Chart
 msgid "Expenses Over Time"
-msgstr ""
+msgstr "Gharama kwa muda"
 
 #. Label of a Sidebar Item
 msgid "Expenses Report"
@@ -13886,7 +13886,7 @@ msgstr "Sehemu"
 #. Label of the location_section (Section Break) field in DocType 'Cit
 #. Missionary'
 msgid "Field Location"
-msgstr ""
+msgstr "Eneo la huduma"
 
 #. Paragraph text in the Help Workspace
 msgid "Fields that hold a Bible reference, such as the Church Verse, a bulletin's Verse of the Week, a belief's Bible References, a sermon slide or a Bible Memory passage, suggest books, chapters and verses as you type. Short names work, so jn finds John. Separate several passages with a semicolon, such as Romans 3:23; Ephesians 2:8-9."
@@ -13938,7 +13938,7 @@ msgstr "Hujazwa kutoka kwenye anwani na huduma ya ramani."
 
 #. Description of the 'Country' (Link) field in DocType 'Cit Missionary'
 msgid "Filled in from the Map Address when one is set."
-msgstr ""
+msgstr "Hujazwa kutoka Anwani ya ramani inapowekwa."
 
 #. Description of the 'Expires On' (Date) field in DocType 'Cit Background
 #. Check'
@@ -13972,7 +13972,7 @@ msgstr "Vichujio: {0}."
 
 #. Name of a Dashboard Chart
 msgid "Finance Summary"
-msgstr ""
+msgstr "Muhtasari wa fedha"
 
 #. Title of a Sidebar
 #. Name of a Workspace
@@ -14351,7 +14351,7 @@ msgstr "Wakala wa msaidizi wa jumla wa Frappe, frappe/Flow, anaweza kuongeza, ku
 
 #. Paragraph text in the Help Workspace
 msgid "Frappe's own tools are in the Framework app, which the Apps screen shows to System Managers only. The <b>Settings</b> sidebar lists the settings that a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
-msgstr ""
+msgstr "Zana za Frappe zenyewe ziko kwenye programu ya Framework, ambayo skrini ya Programu huionyesha kwa Wasimamizi wa mfumo pekee. Upau wa kando wa <b>Mipangilio</b> huorodhesha mipangilio ambayo kanisa linahitaji, kama Watumiaji, Akaunti za barua pepe (kwenye folda ya Barua pepe) na Mipangilio ya uchapishaji (kwenye folda ya Uchapishaji). Mchawi wa usanidi huuliza ni sehemu zipi za Churchit kanisa lako litatumia. Ili kuficha moduli baadaye, ondoa uteuzi wake katika <b>Vipengele vya kanisa</b>."
 
 #. Option for the 'Text Source' (Select) field in DocType 'Cit Bible
 #. Translation'
@@ -14458,7 +14458,7 @@ msgstr "Salio la kila mfuko"
 
 #. Name of a Dashboard Chart
 msgid "Fund Goal Progress"
-msgstr ""
+msgstr "Maendeleo ya lengo la mfuko"
 
 #. Name of a report
 #. Label of a Sidebar Item
@@ -16678,7 +16678,7 @@ msgstr "Ramani"
 
 #. Label of the location_address (Link) field in DocType 'Cit Missionary'
 msgid "Map Address"
-msgstr ""
+msgstr "Anwani ya ramani"
 
 #. Label of the map_section (Section Break) field in DocType 'Cit People
 #. Settings'
@@ -16712,7 +16712,7 @@ msgstr "Hali ya ndoa"
 
 #. Description of the 'Gender' (Select) field in DocType 'Cit Person'
 msgid "Marital Status and Spouse stay hidden until the gender is Male or Female."
-msgstr ""
+msgstr "Hali ya ndoa na Mwenzi wa ndoa hubaki vimefichwa hadi jinsia iwe Mwanaume au Mwanamke."
 
 #. Label of a Sidebar Item
 msgid "Marital Statuses"
@@ -17230,7 +17230,7 @@ msgstr "Wamisionari Mnaowasaidia"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Missionaries appear here by status."
-msgstr ""
+msgstr "Wamisionari huonekana hapa kwa hali."
 
 #. Name of a Dashboard Chart
 #. Label of a chart in the Missions Workspace
@@ -17754,7 +17754,7 @@ msgid "No Bible translation is ready to read yet."
 msgstr "Bado hakuna tafsiri ya Biblia iliyo tayari kusomwa."
 
 msgid "No Bible translation is ready to read yet. A Church Manager adds translations in Bible Translation, and the text shows here."
-msgstr ""
+msgstr "Hakuna tafsiri ya Biblia iliyo tayari kusomwa bado. Msimamizi wa kanisa huongeza tafsiri katika Tafsiri ya Biblia, na maandishi huonekana hapa."
 
 msgid "No Churchit guide"
 msgstr "Hakuna maelekezo ya Churchit"
@@ -18070,7 +18070,7 @@ msgid "Not Merged"
 msgstr "Haijaunganishwa"
 
 msgid "Not Qualified"
-msgstr ""
+msgstr "Hana sifa"
 
 msgid "Not Renamed"
 msgstr "Jina halijabadilishwa"
@@ -18375,7 +18375,7 @@ msgstr "Imewashwa"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "On <b>My Details</b>, a member changes their name, gender, birthday, allergies, emails, phone numbers (with the primary ones), marital status, anniversary and photo. The birthday goes into the Birth life event, so Birth Date and Age follow, and the anniversary into the Wedding life event. Members cannot change their addresses there: they tell the church office."
-msgstr ""
+msgstr "Kwenye <b>Taarifa zangu</b>, mshirika hubadilisha jina lake, jinsia, siku ya kuzaliwa, mizio, barua pepe, namba za simu (pamoja na kuu), hali ya ndoa, kumbukumbu ya ndoa na picha. Siku ya kuzaliwa huingia kwenye tukio la maisha la Kuzaliwa, kwa hiyo Tarehe ya kuzaliwa na Umri hufuata, na kumbukumbu ya ndoa huingia kwenye tukio la maisha la Harusi. Washirika hawawezi kubadilisha anwani zao hapo: huiambia ofisi ya kanisa."
 
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "On Smart List"
@@ -18631,7 +18631,7 @@ msgstr "Ni watumiaji wa Msimamizi wa kanisa, Mhariri wa watu wa kanisa na Kuwasi
 
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Another status removes the spouse from both people. The Wedding life event stays."
-msgstr ""
+msgstr "Ni watu Walio katika ndoa na Wajane pekee wenye Mwenzi wa ndoa na Kumbukumbu ya ndoa. Hali nyingine huondoa mwenzi wa ndoa kwa watu wote wawili. Tukio la maisha la Harusi hubaki."
 
 msgid "Only Open Positions"
 msgstr "Nafasi zilizo wazi pekee"
@@ -19775,7 +19775,7 @@ msgid "Pick the colors of your website and member portal, then save. Each theme 
 msgstr "Chagua rangi za tovuti yako na lango la washirika, kisha hifadhi. Kila mandhari ina ukurasa mwangavu na ukurasa wa giza. Onyesho la kukagua hufungua ukurasa wako wa mwanzo katika mandhari kabla ya kuhifadhi."
 
 msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr ""
+msgstr "Chagua tafsiri za bure ambazo kanisa lako husoma, kutoka Free Use Bible API. Kila moja hupakua maandishi yake mtu anapoisoma kwa mara ya kwanza. Ongeza zaidi, au tafsiri ambayo kanisa lako lina leseni yake, baadaye katika Tafsiri ya Biblia."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21337,7 +21337,7 @@ msgstr "Amezuiwa kumchukua {0}"
 #. Label of the restrictions_section (Section Break) field in DocType 'Cit
 #. Position Type'
 msgid "Restrictions"
-msgstr ""
+msgstr "Vikwazo"
 
 msgid "Resubscribe to Church Emails"
 msgstr "Rejesha kwenye Barua pepe za kanisa"
@@ -21605,7 +21605,7 @@ msgstr "Safu mlalo {0}: {1} ni wa kanisa jingine, kwa hiyo kanisa hilo pekee ndi
 
 #, python-brace-format
 msgid "Row {0}: {1} belongs to another church, so you cannot name them as a spouse."
-msgstr ""
+msgstr "Safu {0}: {1} ni wa kanisa lingine, kwa hiyo huwezi kumtaja kama mwenzi wa ndoa."
 
 #, python-brace-format
 msgid "Row {0}: {1} cannot read the {2} records of this church, so they cannot review them."
@@ -21835,7 +21835,7 @@ msgid "Search by name"
 msgstr "Tafuta kwa jina"
 
 msgid "Search by name or language"
-msgstr ""
+msgstr "Tafuta kwa jina au lugha"
 
 msgid "Search by name or phone number"
 msgstr "Tafuta kwa jina au namba ya simu"
@@ -21852,7 +21852,7 @@ msgstr "Tafuta watu"
 #. Description of the 'Free Use Bible API ID' (Autocomplete) field in DocType
 #. 'Cit Bible Translation'
 msgid "Search the Free Use Bible API list by name, language or ID."
-msgstr ""
+msgstr "Tafuta kwenye orodha ya Free Use Bible API kwa jina, lugha au ID."
 
 #. Option for the 'Repeat Week of Month' (Select) field in DocType 'Cit Event'
 msgid "Second"
@@ -22147,7 +22147,7 @@ msgstr "Mahubiri"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Sermons appear here by the month of their sermon date."
-msgstr ""
+msgstr "Mahubiri huonekana hapa kwa mwezi wa tarehe ya mahubiri."
 
 #. Name of a Dashboard Chart
 #. Label of a chart in the Study Workspace
@@ -22230,7 +22230,7 @@ msgstr "Inawekwa kutoka safu mlalo ya Kuzaliwa katika Matukio ya maisha mwaka wa
 #. Description of the 'Anniversary' (Date) field in DocType 'Cit Person'
 #. Description of the 'No Year' (Check) field in DocType 'Cit Person'
 msgid "Set from the Wedding row in Life Events."
-msgstr ""
+msgstr "Huwekwa kutoka safu ya Harusi katika Matukio ya maisha."
 
 #. Description of the 'Due On' (Date) field in DocType 'Cit Care Request'
 msgid "Set from the urgency: Urgent 1 day, High 3 days, Medium 7 days and Low 14 days. You can change it."
@@ -23006,7 +23006,7 @@ msgstr "Anza upya"
 
 #. Description of the 'Default Fund' (Check) field in DocType 'Cit Fund'
 msgid "Start new donations and expense types with this fund. Only one fund can be the default for this church."
-msgstr ""
+msgstr "Anza michango mipya na aina mpya za gharama kwa mfuko huu. Mfuko mmoja tu unaweza kuwa chaguo-msingi kwa kanisa hili."
 
 msgid "Starts"
 msgstr "Inaanza"
@@ -23371,7 +23371,7 @@ msgstr "Ubao wa kazi"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Tasks that are not completed appear here by priority."
-msgstr ""
+msgstr "Kazi ambazo hazijakamilika huonekana hapa kwa kipaumbele."
 
 #. Description of the Onboarding Step 'Tasks'
 msgid "Tasks track work to be done, optionally broken into sub-tasks and linked to the records they are about."
@@ -23644,7 +23644,7 @@ msgstr "Ukurasa wa <b>Saraka</b> wa lango la washirika unaorodhesha watu wa kani
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "The <b>Field Location</b> section on the Details tab holds the <b>Country</b> and the pin on the missions map. It opens by itself when it holds a Map Address or a Country. Otherwise, click <b>Field Location</b> to open it. Two ways to place the pin:"
-msgstr ""
+msgstr "Kifungu cha <b>Eneo la huduma</b> kwenye kichupo cha Maelezo zaidi kina <b>Nchi</b> na kipini kwenye ramani ya misheni. Hufunguka chenyewe kikiwa na Anwani ya ramani au Nchi. Vinginevyo, bofya <b>Eneo la huduma</b> ili kukifungua. Njia mbili za kuweka kipini:"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The <b>Finances</b> workspace starts with the work that waits for you, the oldest first: <b>Gifts with No Person</b> (paid online gifts that no person is linked to), <b>Donations Needing Review</b> (online gifts whose charge does not agree with the gift), <b>Pending Expenses</b> (expenses that are saved but not submitted) and <b>Pending Alms Requests</b> (requests that wait for a decision, or approved requests that wait for their expense)."
@@ -23652,7 +23652,7 @@ msgstr "Eneo la kazi la <b>Fedha</b> linaanza na kazi zinazokusubiri, za zamani 
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The <b>Income Statement</b>, in the Accounting folder, shows the income, the expenses and the net of each fund, from January 1 to today at first. The transaction reports name the record behind each row: a Collection, an Expense or a Fund Transfer."
-msgstr ""
+msgstr "<b>Taarifa ya mapato na gharama</b>, katika folda ya Uhasibu, huonyesha mapato, gharama na salio la kila mfuko, kuanzia Januari 1 hadi leo mwanzoni. Ripoti za miamala hutaja rekodi iliyo nyuma ya kila safu: Makusanyo, Gharama au Uhamisho wa mfuko."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Member QR Card</b> print format prints a wallet card, the size of a bank card, with the church name, the person's name, photo and a QR code. Open the person, click the print icon and choose Member QR Card. At the Check-In Station, the person shows the card to the camera with <b>Scan Card</b> to check in quickly."
@@ -23815,7 +23815,7 @@ msgid "The Bible page shows the Bible one chapter at a time. Choose a translatio
 msgstr "Ukurasa wa Biblia unaonyesha Biblia sura moja kwa wakati. Chagua tafsiri, kitabu na sura juu ya ukurasa, na ubofye <b>Endelea</b> au <b>Iliyotangulia</b> ili kugeuza ukurasa. Kila sura ina anwani yake, kwa hiyo unaweza kuiwekea alamisho au kumtumia mwenzako kiungo. Ukurasa wa Biblia wa dawati ni kwa ajili ya wafanyakazi."
 
 msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr ""
+msgstr "Msomaji wa Biblia, vijarida na slaidi za mahubiri hutumia tafsiri hii isipokuwa uchague nyingine. Maandishi yake hupakuliwa sasa."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -23836,7 +23836,7 @@ msgstr "Saraka ya kanisa ni kitabu kilichochapishwa (au PDF) cha familia ya kani
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Open the Church afterwards to fill in the rest. To see what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
-msgstr ""
+msgstr "Rekodi ya Kanisa hushikilia taarifa za kanisa lako: jina lake na kifupisho, anwani, simu na barua pepe, maandishi ya utangulizi, tamko la dhamira, mstari, picha, na mipangilio kama Tafsiri ya Biblia chaguo-msingi. Churchit huzitumia kwenye tovuti, kijarida, Saraka ya kanisa, taarifa za michango na barua pepe. Mchawi wa usanidi huuliza jina, barua pepe na simu ya kanisa lako, na hutengeneza kifupisho kutoka herufi za kwanza za jina. Fungua Kanisa baadaye ili kujaza kilichobaki. Ili kuona kila sehemu inamaanisha nini, bofya <b>...</b>, kisha <b>Anza maelekezo ya hatua kwa hatua</b>, kwenye fomu ya Kanisa."
 
 #. Description of the 'Collection' (Link) field in DocType 'Cit Online
 #. Donation'
@@ -23903,7 +23903,7 @@ msgstr "Upau wa kando wa Misingi unaorodhesha <b>Makanisa</b>, <b>Imani</b> na <
 
 #, python-brace-format
 msgid "The Free Use Bible API has no translation {0}."
-msgstr ""
+msgstr "Free Use Bible API haina tafsiri {0}."
 
 msgid "The Garcia Family"
 msgstr "Familia ya Garcia"
@@ -24286,7 +24286,7 @@ msgstr "Nakala ya kila siku ya chanzo cha maarifa cha Flow ambacho tayari kinaso
 
 #. Description of the 'Maximum Age' (Int) field in DocType 'Cit Position Type'
 msgid "The daily job ends a position for someone the day they grow past this age."
-msgstr ""
+msgstr "Kazi ya kila siku humaliza nafasi ya mtu siku anapopita umri huu."
 
 #. Description of the 'Shared Date' (Date) field in DocType 'Cit Letter'
 msgid "The date the letter was shared to the church."
@@ -24951,7 +24951,7 @@ msgstr "Kipindi kina shughuli {0}. Jedwali linaonyesha {1} za kwanza. Chagua kip
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The reader shows text only after your church adds a translation (see Translations). Until then, it shows a message. The reader opens in your church's <b>Default Bible Translation</b>, set on the Settings tab of the <a href=\"/desk/manual%3A-foundations\">Church</a> form. A branch church with no default of its own uses the default of its parent church. The bulletin and the sermon slides also use this translation unless you choose another one."
-msgstr ""
+msgstr "Msomaji huonyesha maandishi tu baada ya kanisa lako kuongeza tafsiri (tazama Tafsiri). Hadi wakati huo, huonyesha ujumbe. Msomaji hufunguka katika <b>Tafsiri ya Biblia chaguo-msingi</b> ya kanisa lako, iliyowekwa kwenye kichupo cha Mipangilio cha fomu ya <a href=\"/desk/manual%3A-foundations\">Kanisa</a>. Kanisa tawi lisilo na chaguo-msingi lake hutumia chaguo-msingi la kanisa mama. Kijarida na slaidi za mahubiri pia hutumia tafsiri hii isipokuwa uchague nyingine."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The recommended list is: Alms Request, Authorized Pickup, Background Check, Care Assignment, Care Request, Collection, Connection Card, Connection Card Photo, Counseling Case, Giving Import, Giving Statement, Meeting Minutes, Member Transfer, Online Donation, Person Note, Pickup Restriction, Pledge, Prayer, Prayer Request and Visitation Log."
@@ -24981,7 +24981,7 @@ msgid "The reminders for overdue follow-up cards, overdue care requests and plan
 msgstr "Vikumbusho vya kadi za ufuatiliaji zilizopitwa na muda, mahitaji ya utunzaji yaliyopitwa na muda na ziara zilizopangwa huwashwa na kuzimwa katika <b>Mipangilio ya watu</b>, chini ya Vikumbusho. Msimamizi wa mfumo anaweza kubadilisha maandishi yake katika Arifa, lakini hawezi kuviwasha au kuvizima hapo."
 
 msgid "The rename to Cit did not finish. Restore the backup taken before the update."
-msgstr ""
+msgstr "Kubadilisha majina kuwa Cit hakukukamilika. Rejesha nakala rudufu iliyochukuliwa kabla ya usasishaji."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The report lists each living person who has done at least one step, with a tick for each step done and the first step not done yet. With more than one church, a pathway counts only the people of its own church. To start a follow-up when a person reaches a step, add an <b>On Smart List</b> trigger with the step's list to a Follow-up Workflow (see Follow-up)."
@@ -25050,7 +25050,7 @@ msgstr "Mipangilio iliyo juu inahusu kila kanisa. Majukumu ya kanisa yanashiriki
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "The setup wizard of a new site has a <b>Missionaries You Support</b> step. Each row with a name there becomes an Active missionary with its agency, country and email. The website shows none of them until you tick <b>Publish</b> on each one. Tick <b>Sensitive</b> there for a missionary who serves where it is unsafe to be named."
-msgstr ""
+msgstr "Mchawi wa usanidi wa tovuti mpya una hatua ya <b>Wamisionari Mnaowasaidia</b>. Kila safu yenye jina hapo huwa mmisionari Amilifu mwenye shirika, nchi na barua pepe yake. Tovuti haionyeshi hata mmoja hadi uteue <b>Weka hadharani</b> kwa kila mmoja. Teua <b>Nyeti</b> hapo kwa mmisionari anayehudumu mahali ambapo si salama kutajwa."
 
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
@@ -25127,7 +25127,7 @@ msgstr "Tafsiri ambayo mistari huchapishwa nayo kwenye vijarida na slaidi, na il
 
 #, python-brace-format
 msgid "The update did not add the field {0} to {1}. Restore the backup taken before the update and ask for help."
-msgstr ""
+msgstr "Usasishaji haukuongeza sehemu {0} kwenye {1}. Rejesha nakala rudufu iliyochukuliwa kabla ya usasishaji na uombe msaada."
 
 #. Description of the 'Approvers' (Table MultiSelect) field in DocType 'Cit
 #. Room'
@@ -25267,7 +25267,7 @@ msgstr "Hakuna maelekezo kuhusu mada hiyo. Mada ni: {0}."
 
 #, python-brace-format
 msgid "These DocTypes have no file in the app: {0}."
-msgstr ""
+msgstr "DocType hizi hazina faili kwenye programu: {0}."
 
 #, python-brace-format
 msgid "These are not questions of this Question Set: {0}"
@@ -25279,7 +25279,7 @@ msgstr "Tarehe hizi zinaingiliana na {0}. Ripoti za bajeti huonyesha bajeti moja
 
 #, python-brace-format
 msgid "These modules keep their old names: {0}."
-msgstr ""
+msgstr "Moduli hizi zinabaki na majina yake ya zamani: {0}."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "These notifications are on when Churchit is installed. A System Manager can change who gets them and what they say in Notifications (in the Settings sidebar):"
@@ -25319,7 +25319,7 @@ msgstr "Nyimbo hizi hazina toleo lenye maneno katika chati ya ChordPro:"
 
 #, python-brace-format
 msgid "These tables keep their old names: {0}."
-msgstr ""
+msgstr "Jedwali hizi zinabaki na majina yake ya zamani: {0}."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "These two fields say how the person is connected to the church:"
@@ -25491,7 +25491,7 @@ msgid "This group is not public. Ask the group leader to add you."
 msgstr "Kikundi hiki si cha umma. Mwombe kiongozi wa kikundi akuongeze."
 
 msgid "This is a demo site. The demo login is filled in for you."
-msgstr ""
+msgstr "Hii ni tovuti ya majaribio. Akaunti ya majaribio imejazwa kwa ajili yako."
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "This is why the <b>Active Prayer Requests</b> card on the Summary can show a smaller number than the Active Prayer Requests list. The card counts only the open requests whose End Date has not passed. The list also shows open requests whose End Date has passed, so that you can find them and set their status."
@@ -26262,7 +26262,7 @@ msgid "Translation"
 msgstr "Tafsiri"
 
 msgid "Translations"
-msgstr ""
+msgstr "Tafsiri"
 
 msgid "Treasurer"
 msgstr "Mweka hazina"
@@ -26498,7 +26498,7 @@ msgid "Unknown Age"
 msgstr "Umri haujulikani"
 
 msgid "Unknown State"
-msgstr ""
+msgstr "Mkoa usiojulikana"
 
 #, python-brace-format
 msgid "Unknown book in the text file: {0}"
@@ -26556,7 +26556,7 @@ msgstr "Hadi"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "Until a translation is ready, the Bible reader shows a message instead of the text."
-msgstr ""
+msgstr "Hadi tafsiri iwe tayari, msomaji wa Biblia huonyesha ujumbe badala ya maandishi."
 
 #, python-brace-format
 msgid "Until {0}"
@@ -26566,7 +26566,7 @@ msgstr "Hadi {0}"
 #. Option for the 'Gender' (Select) field in DocType 'Cit Person'
 #. Option in a Select field in the update-your-details Web Form
 msgid "Unverified"
-msgstr ""
+msgstr "Haijathibitishwa"
 
 #, python-brace-format
 msgid "Up to {0} people"
@@ -26590,7 +26590,7 @@ msgstr "Shughuli zinazokuja (siku)"
 
 #, python-brace-format
 msgid "Update Churchit to version {0} (commit {1}), the last release before the Cit rename, run migrate, then update again. This site did not run {2} of the patches of that release, for example {3}. The README section \"Updating to the Cit names\" gives the steps."
-msgstr ""
+msgstr "Sasisha Churchit hadi toleo {0} (commit {1}), toleo la mwisho kabla ya kubadilisha majina kuwa Cit, endesha migrate, kisha usasishe tena. Tovuti hii haikuendesha {2} ya patch za toleo hilo, k.m. {3}. Sehemu ya README \"Updating to the Cit names\" ina hatua."
 
 #. Label of the show_online_link (Check) field in DocType 'Cit Contact
 #. Verification'
@@ -27046,7 +27046,7 @@ msgstr "Tovuti ya kanisa"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Web pages appear here by content type."
-msgstr ""
+msgstr "Kurasa za wavuti huonekana hapa kwa aina ya maudhui."
 
 msgid "Webhooks and Server Scripts that send records to an AI service."
 msgstr "Webhooks na Server Scripts zinazotuma rekodi kwa huduma ya AI."
@@ -27153,7 +27153,7 @@ msgstr "Utoaji wa kila wiki"
 
 #. Name of a Dashboard Chart
 msgid "Weekly Giving (52 Weeks)"
-msgstr ""
+msgstr "Utoaji wa kila wiki (wiki 52)"
 
 #. Label of a Sidebar Item
 msgid "Weekly Metrics"
@@ -27407,7 +27407,7 @@ msgstr "Wakati ambapo kiongozi alihifadhi mara ya mwisho mahudhurio ya mkutano h
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "When a paid sign-up is cancelled or declined, or loses its place, its <b>Payment Status</b> is <b>Refund Due</b> and Church Finance gets an alert. Refund it at the payment processor and cancel its collection or add a negative donation, then click <b>Actions</b>, then <b>Record Refund</b> on the sign-up. For a paid form, refund it at the payment processor, then open the Form Response and click <b>Record Refund</b>."
-msgstr ""
+msgstr "Usajili wa kulipia ukighairiwa au kukataliwa, au ukipoteza nafasi yake, <b>Hali ya malipo</b> yake huwa <b>Inastahili kurejeshewa fedha</b> na Fedha za kanisa hupata arifa. Rejesha fedha kwa mchakato wa malipo na ughairi makusanyo yake au uongeze mchango hasi, kisha ubofye <b>Vitendo</b>, kisha <b>Rekodi marejesho ya fedha</b> kwenye usajili. Kwa fomu ya kulipia, rejesha fedha kwa mchakato wa malipo, kisha ufungue Jibu la fomu na ubofye <b>Rekodi marejesho ya fedha</b>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so that their giving and attendance still count in reports."
@@ -27591,7 +27591,7 @@ msgstr "Unapohifadhi kanisa tawi jipya, ujumbe unakueleza kanisa hilo tawi linah
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "When you save a new pin, the website map and the Missionary Map on the workspace move it within a few seconds, also for anyone who has them open. Nobody needs to reload the page."
-msgstr ""
+msgstr "Ukihifadhi kipini kipya, ramani ya tovuti na Ramani ya wamisionari kwenye eneo la kazi huhamisha ndani ya sekunde chache, hata kwa yeyote anayezifungua. Hakuna anayehitaji kupakia ukurasa upya."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save, Churchit makes a board with a column for each step. Click <b>Open Board</b> to see it. You cannot remove a step while open cards are on it. Only Church Managers add and change workflows."
@@ -27642,7 +27642,7 @@ msgstr "Mahali taarifa hizi zinapoonekana:"
 #. Description of the 'Field Location' (Section Break) field in DocType 'Cit
 #. Missionary'
 msgid "Where this missionary serves. Picking a Map Address places the pin on the missions map."
-msgstr ""
+msgstr "Mahali ambapo mmisionari huyu anahudumu. Kuchagua Anwani ya ramani huweka kipini kwenye ramani ya misheni."
 
 msgid "Where you are asked to serve"
 msgstr "Mahali unapoombwa kuhudumu"
@@ -27667,7 +27667,7 @@ msgstr "Kama programu za AI zinaruhusiwa kuunganishwa na tovuti hii. Imezimwa kw
 
 #. Description of a DocType
 msgid "Whether a person is single, married, widowed or divorced, or a status the church adds. Only Married and Widowed people have a spouse and an anniversary."
-msgstr ""
+msgstr "Kama mtu ni mseja, katika ndoa, mjane au ametalikiana, au hali ambayo kanisa linaongeza. Ni watu Walio katika ndoa na Wajane pekee wenye mwenzi wa ndoa na kumbukumbu ya ndoa."
 
 #. Description of a DocType
 msgid "Whether a person still takes part in the church: Active, Inactive, or a status the church adds."
@@ -27760,7 +27760,7 @@ msgstr "Nani anaona kile kinachotumwa kwa modeli hii. Iweke kulingana na mashart
 
 #. Description of the 'Spouse' (Link) field in DocType 'Cit Life Event'
 msgid "Who the person married. Linking a spouse on the person fills it in."
-msgstr ""
+msgstr "Aliyeoana naye mtu huyo. Kuunganisha mwenzi wa ndoa kwa mtu hujaza hapa."
 
 #. Description of the 'People' (Table) field in DocType 'Cit Missionary'
 msgid "Who this record is about, such as a couple and their children, or an organization's contact."
@@ -28045,8 +28045,8 @@ msgid "Yes, true or Child makes the person a Child of their household. Everyone 
 msgstr "Yes, true au Child inamfanya mtu kuwa Mtoto wa kaya yake. Kila mtu mwingine ndani yake ni Mtu mzima."
 
 #. Paragraph text in the Help Workspace
-msgid "Yes. Churchit comes in English, Spanish, Brazilian Portuguese, French, German, Swahili, Indonesian, Korean and Simplified Chinese. A System Manager sets the language for the whole site in <b>System Settings</b>. A staff member can pick their own language in <b>Settings</b> in the user menu, and a System Manager can set a member's language on their user. A visitor to the public website sees the language of their browser. To offer Swahili, Indonesian or Korean, a System Manager first ticks <b>Enabled</b> on that language in the <b>Language</b> list. AI made the first translations, so a native speaker may find a word to improve. Tell us on <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
-msgstr "Ndiyo. Churchit inapatikana kwa Kiingereza, Kihispania, Kireno cha Brazili, Kifaransa, Kijerumani, Kiswahili, Kiindonesia, Kikorea na Kichina Rahisi. Msimamizi wa mfumo huweka lugha ya tovuti nzima katika <b>Mipangilio ya mfumo</b>. Mfanyakazi anaweza kuchagua lugha yake mwenyewe katika <b>Mipangilio</b> kwenye menyu ya mtumiaji, na Msimamizi wa mfumo anaweza kuweka lugha ya mshirika kwenye rekodi yake ya mtumiaji. Mgeni anayetembelea tovuti ya umma huona lugha ya kivinjari chake. Ili kutoa Kiswahili, Kiindonesia au Kikorea, Msimamizi wa mfumo kwanza huteua <b>Imewezeshwa</b> kwenye lugha hiyo katika orodha ya <b>Lugha</b>. AI ilifanya tafsiri za kwanza, hivyo mzungumzaji asilia wa lugha anaweza kupata neno la kuboresha. Tuambie kwenye <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
+msgid "Yes. Churchit comes in English and in each language that Frappe translates, plus Swahili: Afrikaans, Arabic, Bosnian, Bulgarian, Burmese, Croatian, Czech, Danish, Dutch, Finnish, French, German, Hindi, Hungarian, Indonesian, Italian, Khmer, Korean, Mongolian, Norwegian Bokmål, Persian, Polish, Portuguese, Brazilian Portuguese, Romanian, Russian, Serbian (Cyrillic and Latin), Simplified Chinese, Slovenian, Spanish, Swahili, Swedish, Tamil, Thai, Traditional Chinese, Turkish, Ukrainian, Uzbek, Vietnamese. A System Manager sets the language for the whole site in <b>System Settings</b>. A staff member can pick their own language in <b>Settings</b> in the user menu, and a System Manager can set a member's language on their user. A visitor to the public website sees the language of their browser. Frappe turns some languages off by default. To offer one of them, a System Manager first ticks <b>Enabled</b> on that language in the <b>Language</b> list. AI made the first translations, so a native speaker may find a word to improve. Tell us on <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
+msgstr "Ndiyo. Churchit inapatikana kwa Kiingereza na kwa kila lugha ambayo Frappe inaitafsiri, pamoja na Kiswahili: Kiafrikana, Kiarabu, Kibosnia, Kibulgaria, Kiburma, Kikorasia, Kicheki, Kidenmaki, Kiholanzi, Kifini, Kifaransa, Kijerumani, Kihindi, Kihungaria, Kiindonesia, Kiitaliano, Kikhmer, Kikorea, Kimongolia, Kinorwe cha Bokmål, Kiajemi, Kipolandi, Kireno, Kireno cha Brazili, Kiromania, Kirusi, Kiserbia (Kisirili na Kilatini), Kichina Kilichorahisishwa, Kislovenia, Kihispania, Kiswahili, Kiswidi, Kitamil, Kithai, Kichina cha Jadi, Kituruki, Kiukreni, Kiuzbeki, Kivietinamu. Msimamizi wa mfumo huweka lugha ya tovuti nzima katika <b>Mipangilio ya mfumo</b>. Mfanyakazi anaweza kuchagua lugha yake mwenyewe katika <b>Mipangilio</b> kwenye menyu ya mtumiaji, na Msimamizi wa mfumo anaweza kuweka lugha ya mshirika kwenye mtumiaji wake. Mgeni wa tovuti ya umma huona lugha ya kivinjari chake. Frappe huzima baadhi ya lugha kwa chaguo-msingi. Ili kutoa mojawapo, Msimamizi wa mfumo kwanza huteua <b>Imewezeshwa</b> kwenye lugha hiyo katika orodha ya <b>Lugha</b>. AI ilitengeneza tafsiri za kwanza, kwa hiyo mzungumzaji wa asili anaweza kupata neno la kuboresha. Tuambie kwenye <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
 
 #. Paragraph text in the Help Workspace
 msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the Setup folder of each module. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
@@ -28550,7 +28550,7 @@ msgstr "Tovuti yako ina mlisho wa podikasti wa mahubiri yako kwenye /podcast.xml
 
 #. Success message of the Module Onboarding 'Web Site'
 msgid "Your website is set up. It starts turned off: to open it to visitors, clear Turn Off the Public Website in Church Features. To see it, open Website Settings and click \"View Website\"."
-msgstr ""
+msgstr "Tovuti yako imewekwa. Huanza ikiwa imezimwa: ili kuifungua kwa wageni, ondoa uteuzi wa Zima tovuti ya umma katika Vipengele vya kanisa. Ili kuiona, fungua Mipangilio ya tovuti na ubofye \"View Website\"."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "Your website starts with these pages: Home, Beliefs, Sermons, Missions, Ministries, Find a Group, Calendar, About Us, Contact Us and Give. Most of them list your records. A record shows on the website only when you tick <b>Publish</b> on it:"
@@ -28631,7 +28631,7 @@ msgid "contains"
 msgstr "ina"
 
 msgid "country"
-msgstr ""
+msgstr "nchi"
 
 #, python-brace-format
 msgid "day {0}"
@@ -29135,11 +29135,11 @@ msgstr "Faili {0} zimerukwa: wimbo wenye namba ya CCLI au kichwa sawa tayari ume
 
 #, python-brace-format
 msgid "{0} fills in fields of each person, so it cannot be deleted."
-msgstr ""
+msgstr "{0} hujaza sehemu za kila mtu, kwa hiyo haiwezi kufutwa."
 
 #, python-brace-format
 msgid "{0} fills in fields of each person, so it cannot be renamed."
-msgstr ""
+msgstr "{0} hujaza sehemu za kila mtu, kwa hiyo haiwezi kubadilishwa jina."
 
 #, python-brace-format
 msgid "{0} fixes saved."
@@ -29171,7 +29171,7 @@ msgstr "{0} amefariki. Hakikisha kwamba rekodi hii ya {1} ni sahihi."
 
 #, python-brace-format
 msgid "{0} has died. To record a new marriage, choose the new spouse in Spouse."
-msgstr ""
+msgstr "{0} amefariki. Ili kurekodi ndoa mpya, chagua mwenzi mpya katika Mwenzi wa ndoa."
 
 #, python-brace-format
 msgid "{0} has no Bible text on this site yet. Pick another translation."
@@ -29275,23 +29275,23 @@ msgstr "{0} hakipokei wanakikundi wapya."
 
 #, python-brace-format
 msgid "{0} is for people at least {1} years old."
-msgstr ""
+msgstr "{0} ni kwa watu wenye umri wa miaka {1} au zaidi."
 
 #, python-brace-format
 msgid "{0} is for people no older than {1} years."
-msgstr ""
+msgstr "{0} ni kwa watu wasiozidi umri wa miaka {1}."
 
 #, python-brace-format
 msgid "{0} is for people whose Gender is {1}."
-msgstr ""
+msgstr "{0} ni kwa watu ambao Jinsia yao ni {1}."
 
 #, python-brace-format
 msgid "{0} is for people whose Marital Status is {1}."
-msgstr ""
+msgstr "{0} ni kwa watu ambao Hali ya ndoa yao ni {1}."
 
 #, python-brace-format
 msgid "{0} is for people whose Membership is {1}."
-msgstr ""
+msgstr "{0} ni kwa watu ambao Uanachama wao ni {1}."
 
 #, python-brace-format
 msgid "{0} is full."
@@ -29367,7 +29367,7 @@ msgstr "{0} si orodha mahiri: orodha ya watu iliyohifadhiwa ya Report Builder au
 
 #, python-brace-format
 msgid "{0} is not a state or province of {1}."
-msgstr ""
+msgstr "{0} si mkoa wa {1}."
 
 #, python-brace-format
 msgid "{0} is not a step of {1}."
@@ -29756,7 +29756,7 @@ msgstr "{0}% ya kipindi imepita"
 
 #, python-brace-format
 msgid "{0}, 1 book"
-msgstr ""
+msgstr "{0}, kitabu 1"
 
 #, python-brace-format
 msgid "{0}, 1 perfect run"
@@ -29792,7 +29792,7 @@ msgstr "{0}, {1}"
 
 #, python-brace-format
 msgid "{0}, {1} books"
-msgstr ""
+msgstr "{0}, vitabu {1}"
 
 #, python-brace-format
 msgid "{0}, {1} perfect runs"
