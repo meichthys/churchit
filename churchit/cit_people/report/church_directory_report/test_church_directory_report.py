@@ -173,6 +173,15 @@ class TestChurchDirectoryReport(FrappeTestCase):
 		for street in ("_Test Family Street", "_Test Away Street", "_Test Single Street"):
 			self.assertNotIn(street, html)
 
+	def test_a_familys_address_prints_beside_its_photo(self):
+		family = make_family("_Test Directory Photo", "_Test Photo Street")
+		frappe.db.set_value("Cit Family", family.name, "photo", "/files/_test_directory_family.png")
+		make_person("_Test", "Directory Photo", family=family.name)
+
+		html = self.render(show_photos="1")
+
+		self.assertLess(html.index("_Test Photo Street"), html.index("/files/_test_directory_family.png"))
+
 	def test_hidden_people_are_left_out_everywhere(self):
 		family = make_family("_Test Hidden - Hal", "_Test Hidden Street")
 		born = [{"event_type": "Birth", "date": "1980-05-05"}]

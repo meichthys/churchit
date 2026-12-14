@@ -150,7 +150,13 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    gap: 12px;
     margin-bottom: 3px;
+}
+
+.family-heading {
+    flex: 1;
+    min-width: 0;
 }
 
 .family-name {
@@ -517,20 +523,19 @@ body {
 
     <div class="family-block">
         <div class="family-header">
-            <div>
+            <div class="family-heading">
                 <div class="family-name">{{ entry.display_name }}</div>
                 {% if show_church_label %}<div class="family-church-label">{{ entry.church_name }}</div>{% endif %}
+                {% if not entry.is_individual and show_address and (entry.address_line1 or entry.city) %}
+                <table class="detail-rows family-details">
+                    <tr><th>{{ _("Address") }}</th><td>{{ address(entry) }}</td></tr>
+                </table>
+                {% endif %}
             </div>
             {% if show_photos and entry.family_photo %}
             <img class="family-photo-img" src="{{ entry.family_photo }}" alt="{{ entry.display_name }}">
             {% endif %}
         </div>
-
-        {% if not entry.is_individual and show_address and (entry.address_line1 or entry.city) %}
-        <table class="detail-rows family-details">
-            <tr><th>{{ _("Address") }}</th><td>{{ address(entry) }}</td></tr>
-        </table>
-        {% endif %}
 
         {% for member in entry.members %}
         <div class="member">
