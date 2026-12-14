@@ -70,6 +70,7 @@ frappe.ui.form.on("Cit Person", {
 
 		show_login_church(frm);
 		show_household_contacts(frm);
+		show_relatives(frm);
 		frm.saved_user = frm.doc.user;
 		if (!frm.is_new()) {
 			add_actions(frm);
@@ -79,7 +80,10 @@ frappe.ui.form.on("Cit Person", {
 			add_remove_personal_data_menu_item(frm);
 		}
 	},
-	family: show_household_contacts,
+	family(frm) {
+		show_household_contacts(frm);
+		show_relatives(frm);
+	},
 	after_save(frm) {
 		// after_save runs before refresh, so saved_user is still the login before this save.
 		const login = frm.doc.__onload?.login_church_note;
@@ -203,6 +207,48 @@ function household_contacts_html(frm, household, fieldname, lines) {
 	return `<div class="text-muted small mb-3">
 		<p class="mb-1">${heading}</p>
 		<ul class="mb-0">${lines.map((line) => `<li>${e(line)}</li>`).join("")}</ul>
+	</div>`;
+}
+
+// Under Relationships, what each relative is to this person, worked out on the server
+// (household.get_relationships, Person.relationships_recorded_by_others): the household while Family still
+// names the household that the form loaded, and the people who record a relationship with this person.
+function show_relatives(frm) {
+	const household = frm.doc.__onload?.household_relationships;
+	const recorded = frm.doc.__onload?.relationships_recorded_by_others || [];
+	const blocks = [];
+	if (
+		household &&
+		household.family === frm.doc.family &&
+		household.members.length
+	) {
+		const link = `<a href="${frappe.utils.get_form_link("Cit Family", household.family)}">${frappe.utils.escape_html(
+			household.family_name || household.family,
+		)}</a>`;
+		blocks.push(
+			relatives_html(
+				__("In the household {0}:", [link]),
+				household.members,
+			),
+		);
+	}
+	if (recorded.length) {
+		blocks.push(relatives_html(__("Recorded on other people:"), recorded));
+	}
+	frm.get_field("relatives").$wrapper.html(blocks.join(""));
+}
+
+function relatives_html(heading, relatives) {
+	const e = frappe.utils.escape_html;
+	const lines = relatives.map(({ person, full_name, relationship }) => {
+		const link = `<a href="${frappe.utils.get_form_link("Cit Person", person)}">${e(
+			full_name || person,
+		)}</a>`;
+		return `<li>${relationship ? `${link}: ${e(relationship)}` : link}</li>`;
+	});
+	return `<div class="text-muted small mb-3">
+		<p class="mb-1">${heading}</p>
+		<ul class="mb-0">${lines.join("")}</ul>
 	</div>`;
 }
 

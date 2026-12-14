@@ -824,6 +824,11 @@ msgstr "- <b>Importar arquivos de canções</b>: na lista de canções, clique e
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>Importado de</b> e <b>ID da pessoa</b>: o nome do sistema e o ID do contribuinte da sua importação de pessoas. Deixe Importado de em branco quando você importou as pessoas de uma planilha."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr "- <b>Na família</b>: cada um dos outros membros da família, com o que são para esta pessoa, a partir dos relacionamentos da tabela Membros da Família.<br>- <b>Registrados em outras pessoas</b>: cada pessoa que registra um relacionamento com esta pessoa, visto ao contrário. Se Noah registra Martha como sua Avó, Martha vê Noah como seu Neto."
+
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
@@ -2138,6 +2143,11 @@ msgstr "- Cada família é uma entrada, com sua foto e nomes. O e-mail principal
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- Cada pessoa importada tem a Origem Importação, e Importado de e ID importado mostram de onde ela veio."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr "- O formulário de Pessoa de cada membro mostra o que os outros membros são para ele, como Pai para o filho do contato principal (veja Relacionamentos com outras famílias)."
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -20631,6 +20641,11 @@ msgstr "No Reino Unido, na União Europeia e em outros lugares, a lei diz que as
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "No Desk, um pequeno selo ao lado do rótulo de um campo mostra que o campo aparece fora do Desk. Um selo de link externo significa que qualquer pessoa pode vê-lo. Um selo de pessoas significa que só membros que entraram no sistema podem vê-lo. Aponte para o selo para ver quais páginas mostram o campo e clique nele para abrir uma delas. No celular, toque no selo. Uma página desativada não marca nenhum campo. Enquanto o site público está desativado, uma página que manda os visitantes para a página de login conta como somente membros, então o selo de link externo fica só onde qualquer pessoa ainda pode ver o campo, por exemplo no feed de podcast."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:226
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr "Na família {0}:"
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
@@ -27978,6 +27993,10 @@ msgstr "Registrado em"
 msgid "Recorded On cannot be in the future."
 msgstr "Registrado em não pode estar no futuro."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:233
+msgid "Recorded on other people:"
+msgstr "Registrados em outras pessoas:"
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -28184,6 +28203,11 @@ msgstr "Relacionamentos"
 #: churchit/cit_people/doctype/cit_family/cit_family.py:169
 msgid "Relationships Changed"
 msgstr "Relacionamentos alterados"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:310
+msgid "Relatives"
+msgstr "Parentes"
 
 #: churchit/cit_ministries/page/check_in/check_in.js:1019
 #: churchit/cit_ministries/page/check_in/check_in.js:1117
@@ -35666,6 +35690,11 @@ msgstr "Abaixo de cada caixa, uma linha informa se a IA está em uso agora, para
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr "Sob a tabela, o Churchit mostra os parentes que você não digita nesta pessoa:"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
 msgstr "Abaixo deles, cartões contam os membros, as famílias e os grupos, os visitantes de primeira vez, os novos membros dos últimos 30 dias e as pessoas que talvez tenham parado de vir. Os gráficos mostram os novos membros por mês e os batismos por ano."
 
@@ -37035,6 +37064,11 @@ msgstr "Quando o gateway cobrou um valor errado, ou cobrou um registro que já e
 #. Paragraph text in the Manual: Finances Workspace
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "Quando o gateway confirma um pagamento, o Churchit compara o que o gateway cobrou com a Doação online:"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr "Quando o gênero decide a palavra e a pessoa não tem gênero, as duas palavras aparecem, como Neto ou Neta. Quando o Churchit não consegue deduzir um relacionamento, por exemplo entre dois netos do contato principal, só o nome aparece. Para mudar um relacionamento, abra a família ou a pessoa que o registra."
 
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
@@ -39714,6 +39748,11 @@ msgstr "{0}, {1}"
 #, python-brace-format
 msgid "{0} open"
 msgstr "{0} em aberto"
+
+#: churchit/cit_people/family_relations.py:124
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr "{0} ou {1}"
 
 #: churchit/ai/exposure.py:136
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:123

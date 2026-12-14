@@ -14,6 +14,7 @@ from churchit.cit_people.household import (
 	get_contact_details,
 	get_editable_children,
 	get_household_role,
+	get_relationships,
 	members,
 	role_of,
 	salutation,
@@ -247,6 +248,37 @@ class TestHousehold(RollbackEachTest):
 		self.assertEqual(salutation(family.name), "_Test Orphans - Kid")
 		self.assertEqual(salutation(None), "")
 
+	def relationships_to(self, person):
+		return {
+			row["person"]: row["relationship"] for row in get_relationships(self.family, person)["members"]
+		}
+
+	def test_a_member_sees_what_each_other_member_is_to_them(self):
+		self.assertEqual(
+			self.relationships_to(self.son),
+			{self.father: "Father", self.mother: "Mother", self.grandmother: "Grandmother"},
+		)
+		self.assertEqual(
+			self.relationships_to(self.mother),
+			{self.father: "Husband", self.son: "Son", self.grandmother: "Mother-in-law"},
+		)
+
+	def test_the_primary_contact_sees_the_rosters_own_relationships(self):
+		self.assertEqual(
+			self.relationships_to(self.father),
+			{self.mother: "Wife", self.son: "Son", self.grandmother: "Mother"},
+		)
+
+	def test_an_unknown_gender_gives_both_types_and_an_unknown_relationship_none(self):
+		grandchild = make_person("Sam", "Smith", family=self.family)
+		lodger = make_person("Lee", "Lodger", gender="Male", family=self.family)
+		label(self.family, {grandchild.name: "Son"})
+
+		relationships = self.relationships_to(self.grandmother)
+
+		self.assertEqual(relationships[grandchild.name], "Grandson or Granddaughter")
+		self.assertIsNone(relationships[lodger.name])
+
 
 class TestHouseholdContactDetails(RollbackEachTest):
 	@classmethod
@@ -306,6 +338,7 @@ class TestHouseholdContactDetails(RollbackEachTest):
 		frappe.set_user(self.manager_a)
 
 		self.assertIsNone(get_contact_details(self.family.name))
+		self.assertIsNone(get_relationships(self.family.name, self.person.name))
 
 	def test_a_person_with_no_family_gets_no_household(self):
 		person = make_person("_Test Household", "Alone", church=self.branch_b)

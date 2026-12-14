@@ -41,6 +41,8 @@ flowchart TD
 
 - When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand.
 
+- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see [Relationships to other households](person.md#relationships-to-other-households)).
+
 - With more than one church, a family belongs to the church of its Primary Contact.
 
 ## Household roles

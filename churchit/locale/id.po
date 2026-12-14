@@ -824,6 +824,11 @@ msgstr "- <b>Impor Berkas Lagu</b>: di daftar Lagu, klik <b>Impor Berkas Lagu</b
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>Diimpor dari</b> dan <b>ID Jemaat</b>: nama sistem dan ID pemberi persembahan dari Impor Jemaat Anda. Kosongkan Diimpor dari jika Anda mengimpor jemaat dari spreadsheet."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr "- <b>Di rumah tangga</b>: setiap anggota keluarga lainnya, beserta hubungannya dengan orang ini, berdasarkan hubungan di tabel Anggota pada Keluarga.<br>- <b>Dicatat pada orang lain</b>: setiap orang yang mencatat hubungan dengan orang ini, dibalik arahnya. Jika Noah mencatat Martha sebagai Neneknya, Martha melihat Noah sebagai Cucunya."
+
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
@@ -2138,6 +2143,11 @@ msgstr "- Setiap keluarga adalah satu entri, dengan foto dan nama-namanya. Email
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- Setiap orang yang diimpor memiliki Sumber Impor, dan Diimpor dari serta ID Impor menunjukkan asal datanya."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr "- Formulir Jemaat setiap anggota menampilkan hubungan anggota lain dengannya, misalnya Ayah untuk anak laki-laki dari kontak utama (lihat Hubungan dengan rumah tangga lain)."
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -20631,6 +20641,11 @@ msgstr "Di Inggris, Uni Eropa dan tempat lain, hukum mewajibkan orang memberi pe
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "Di Desk, lencana kecil di samping label bidang menunjukkan bahwa bidang itu tampil di luar Desk. Lencana tautan keluar berarti siapa pun dapat melihatnya. Lencana orang berarti hanya anggota yang sudah masuk yang dapat melihatnya. Arahkan penunjuk ke lencana untuk melihat halaman mana yang menampilkan bidang itu, dan klik untuk membuka salah satunya. Di ponsel, ketuk lencananya. Halaman yang nonaktif tidak menandai bidang apa pun. Selama situs web publik nonaktif, halaman yang mengarahkan pengunjung ke halaman login dihitung sebagai khusus anggota, sehingga lencana tautan keluar hanya tetap ada di tempat siapa pun masih dapat melihat bidang itu, misalnya di feed podcast."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:226
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr "Di rumah tangga {0}:"
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
@@ -27978,6 +27993,10 @@ msgstr "Dicatat Pada"
 msgid "Recorded On cannot be in the future."
 msgstr "Dicatat Pada tidak boleh di masa depan."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:233
+msgid "Recorded on other people:"
+msgstr "Dicatat pada orang lain:"
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -28184,6 +28203,11 @@ msgstr "Hubungan"
 #: churchit/cit_people/doctype/cit_family/cit_family.py:169
 msgid "Relationships Changed"
 msgstr "Hubungan Berubah"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:310
+msgid "Relatives"
+msgstr "Kerabat"
 
 #: churchit/cit_ministries/page/check_in/check_in.js:1019
 #: churchit/cit_ministries/page/check_in/check_in.js:1117
@@ -35666,6 +35690,11 @@ msgstr "Di bawah setiap centang, satu baris menyatakan apakah AI sedang dipakai 
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr "Di bawah tabel, Churchit menampilkan kerabat yang tidak Anda ketik pada orang ini:"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
 msgstr "Di bawahnya, kartu angka menghitung anggota, keluarga dan kelompok, pengunjung baru, anggota baru dalam 30 hari terakhir dan orang yang mungkin sudah berhenti datang. Bagan menampilkan anggota baru per bulan dan baptisan per tahun."
 
@@ -37035,6 +37064,11 @@ msgstr "Jika gateway menagih nominal yang salah, atau menagih data yang sudah lu
 #. Paragraph text in the Manual: Finances Workspace
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "Jika gateway mengonfirmasi pembayaran, Churchit membandingkan nominal yang ditagih gateway dengan Persembahan Online:"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr "Jika jenis kelamin menentukan katanya dan orang itu belum memiliki jenis kelamin, kedua kata ditampilkan, mis. Cucu Laki-laki atau Cucu Perempuan. Jika Churchit tidak dapat menentukan hubungannya, misalnya antara dua cucu dari kontak utama, hanya nama yang ditampilkan. Untuk mengubah hubungan, buka keluarga atau orang yang mencatatnya."
 
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
@@ -39714,6 +39748,11 @@ msgstr "{0} pada {1}"
 #, python-brace-format
 msgid "{0} open"
 msgstr "{0} kosong"
+
+#: churchit/cit_people/family_relations.py:124
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr "{0} atau {1}"
 
 #: churchit/ai/exposure.py:136
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:123

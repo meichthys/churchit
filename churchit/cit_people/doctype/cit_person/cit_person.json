@@ -71,6 +71,7 @@
   "deceased_date",
   "section_break_relationships",
   "relationships",
+  "relatives",
   "records_tab",
   "record_section",
   "envelope_number",
@@ -302,6 +303,11 @@
    "fieldtype": "Table",
    "label": "Relationships",
    "options": "Cit Person Relationship"
+  },
+  {
+   "fieldname": "relatives",
+   "fieldtype": "HTML",
+   "label": "Relatives"
   },
   {
    "fieldname": "section_break_osjz",
@@ -1068,7 +1074,7 @@
    "link_fieldname": "person"
   }
  ],
- "modified": "2026-12-13 14:29:13.334108",
+ "modified": "2026-12-13 21:52:43.437037",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Person",

@@ -192,6 +192,13 @@ You need people who can play the piano. Open the People list in Report view, add
 
 Use the **Relationships** table to record a relative who lives in another household, for example a grandparent. Record the relationship on one person only: the other person sees it on their Connections tab. Use the Family's Members table for people in the same household: you cannot choose the person themselves or someone in the same family.
 
+Under the table, Churchit shows the relatives that you do not type on this person:
+
+- **In the household**: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.
+- **Recorded on other people**: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson.
+
+When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it.
+
 ## Church fields
 
 A System Manager can add the church's own fields to the Person and Family forms, for example a T-shirt size:

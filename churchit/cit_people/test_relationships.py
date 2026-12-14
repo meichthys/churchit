@@ -73,6 +73,23 @@ class TestRelationships(FrappeTestCase):
 		self.assertEqual({row["doctype"]: row["count"] for row in found}, {"Cit Person": 1})
 		self.assertFalse(frappe.get_doc("Cit Person", grandparent.name).relationships)
 
+	def test_the_other_person_sees_the_relationship_turned_round(self):
+		grandson = make_person("_Test Relationships", "Grandson", gender="Male", church=self.branch_a)
+		grandchild = make_person("_Test Relationships", "Grandchild", church=self.branch_a)
+		neighbour = make_person("_Test Relationships", "Neighbour", gender="Female", church=self.branch_a)
+		grandparent = make_person("_Test Relationships", "Recorded Grandparent", church=self.branch_a)
+		relate(grandson, self.grandfather, grandparent)
+		relate(grandchild, self.grandfather, grandparent)
+		relate(neighbour, ensure("Cit Person Relation Type", {"type": "_Test Neighbour"}), grandparent)
+		frappe.set_user(self.manager_a)
+
+		recorded = frappe.get_doc("Cit Person", grandparent.name).relationships_recorded_by_others
+
+		self.assertEqual(
+			{row["person"]: row["relationship"] for row in recorded},
+			{grandson.name: "Grandson", grandchild.name: "Grandson or Granddaughter", neighbour.name: None},
+		)
+
 	def test_a_relation_type_counts_the_people_who_record_it(self):
 		child = make_person("_Test Relationships", "Counted", church=self.branch_a)
 		grandparent = make_person("_Test Relationships", "Counted Grandparent", church=self.branch_a)
@@ -154,6 +171,7 @@ class TestRelationships(FrappeTestCase):
 
 		self.assertEqual({row["doctype"]: row["count"] for row in found}, {"Cit Person": 0})
 		self.assertFalse(frappe.get_list("Cit Person", filters={"person": grandparent.name}))
+		self.assertFalse(frappe.get_doc("Cit Person", grandparent.name).relationships_recorded_by_others)
 
 	def test_a_merge_keeps_the_rows_and_drops_one_naming_the_kept_person(self):
 		grandparent = make_person("_Test Relationships", "Grandparent")

@@ -2118,7 +2118,11 @@ sync fields.
 
 A relationship to someone in another household is one `Cit Person Relationship` row on the person who
 records it, never a mirror row: the other person sees it in Connections through the Person `links`
-entry on `person`. `CitPerson.validate_relationships` refuses the person themselves, a member of their
+entry on `person`. The Person form's Relatives field shows the reverse, worked out when the form loads
+and never stored: `CitPerson.relationships_recorded_by_others` turns each row round with
+`family_relations.INVERSE_ROLES` (a relation type it does not know shows the name only), and
+`household.get_relationships` rebases the roster onto the person with `get_rebased_roles`. Both read
+only what the reader may see. `CitPerson.validate_relationships` refuses the person themselves, a member of their
 own Family (the roster owns that) and, in a private directory, another church's person. After a
 merge `remove_repeated_relationships` drops the rows that name the kept person on their own record
 and repeats on others, and `remove_relationships_with` deletes every row that names a person when

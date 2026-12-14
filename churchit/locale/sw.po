@@ -824,6 +824,11 @@ msgstr "- <b>Ingiza faili za nyimbo</b>: katika orodha ya nyimbo, bofya <b>Ingiz
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>Imeingizwa kutoka</b> na <b>ID ya mtu</b>: jina la mfumo na ID ya mtoaji kutoka kwenye Uingizaji wa watu. Acha Imeingizwa kutoka wazi ulipoingiza watu kutoka kwenye lahajedwali."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr "- <b>Katika kaya</b>: kila mwanafamilia mwingine, pamoja na uhusiano wake na mtu huyu, kutoka kwenye mahusiano katika jedwali la Wanafamilia la Familia.<br>- <b>Yaliyorekodiwa kwa watu wengine</b>: kila mtu anayerekodi uhusiano na mtu huyu, ukigeuzwa. Noah akimrekodi Martha kuwa Bibi yake, Martha anamwona Noah kuwa Mjukuu wake."
+
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
@@ -2138,6 +2143,11 @@ msgstr "- Kila familia ni ingizo moja, pamoja na picha yake na majina. Barua pep
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- Kila mtu aliyeingizwa ana Chanzo Uingizaji, na Imeingizwa kutoka na ID iliyoingizwa huonyesha alikotoka."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr "- Fomu ya Mtu ya kila mshirika huonyesha wengine ni nini kwake, kama Baba kwa mwana wa mtu mkuu wa mawasiliano (tazama Mahusiano na kaya nyingine)."
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -20631,6 +20641,11 @@ msgstr "Nchini Uingereza, Umoja wa Ulaya na maeneo mengine, sheria inasema kwamb
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "Katika dawati, beji ndogo kando ya lebo ya sehemu inaonyesha kwamba sehemu hiyo inaonekana nje ya dawati. Beji ya kiungo cha kwenda nje inamaanisha yeyote anaweza kuiona. Beji ya watu inamaanisha washirika walioingia tu ndio wanaoweza kuiona. Elekeza kipanya kwenye beji ili kuona kurasa zipi zinaonyesha sehemu hiyo, na uibofye ili kufungua mojawapo. Kwenye simu, gusa beji. Ukurasa uliozimwa hauweki alama kwenye sehemu yoyote. Wakati tovuti ya umma imezimwa, ukurasa unaowapeleka wageni kwenye ukurasa wa kuingia huhesabiwa kuwa wa washirika pekee, kwa hiyo beji ya kiungo cha kwenda nje hubaki tu mahali ambapo yeyote bado anaweza kuona sehemu hiyo, kwa mfano katika mlisho wa podikasti."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:226
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr "Katika kaya {0}:"
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
@@ -27978,6 +27993,10 @@ msgstr "Tarehe ya kurekodi"
 msgid "Recorded On cannot be in the future."
 msgstr "Tarehe ya kurekodi haiwezi kuwa siku zijazo."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:233
+msgid "Recorded on other people:"
+msgstr "Yaliyorekodiwa kwa watu wengine:"
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -28184,6 +28203,11 @@ msgstr "Mahusiano"
 #: churchit/cit_people/doctype/cit_family/cit_family.py:169
 msgid "Relationships Changed"
 msgstr "Mahusiano yamebadilika"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:310
+msgid "Relatives"
+msgstr "Ndugu"
 
 #: churchit/cit_ministries/page/check_in/check_in.js:1019
 #: churchit/cit_ministries/page/check_in/check_in.js:1117
@@ -35666,6 +35690,11 @@ msgstr "Chini ya kila kisanduku, mstari unaonyesha kama AI inatumika sasa, ili w
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr "Chini ya jedwali, Churchit huonyesha ndugu ambao huandiki kwa mtu huyu:"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
 msgstr "Chini yake, kadi zinahesabu washirika, familia na vikundi, wageni wa mara ya kwanza, washirika wapya wa siku 30 zilizopita na watu ambao huenda wameacha kuja. Chati zinaonyesha washirika wapya kwa mwezi na ubatizo kwa mwaka."
 
@@ -37035,6 +37064,11 @@ msgstr "Mfumo wa malipo ukitoza kiasi kisicho sahihi, au ukitoza rekodi ambayo t
 #. Paragraph text in the Manual: Finances Workspace
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "Mfumo wa malipo unapothibitisha malipo, Churchit inalinganisha kile mfumo wa malipo ulichotoza na Mchango wa mtandaoni:"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr "Jinsia ikiamua neno na mtu hana jinsia, maneno yote mawili huonyeshwa, kama Mjukuu wa kiume au Mjukuu wa kike. Churchit isipoweza kubaini uhusiano, kwa mfano kati ya wajukuu wawili wa mtu mkuu wa mawasiliano, jina pekee huonyeshwa. Ili kubadilisha uhusiano, fungua familia au mtu anayeurekodi."
 
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
@@ -39714,6 +39748,11 @@ msgstr "{0}, {1}"
 #, python-brace-format
 msgid "{0} open"
 msgstr "{0} wazi"
+
+#: churchit/cit_people/family_relations.py:124
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr "{0} au {1}"
 
 #: churchit/ai/exposure.py:136
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:123

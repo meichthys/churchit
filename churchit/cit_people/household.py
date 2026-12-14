@@ -13,7 +13,7 @@ from frappe import _
 from frappe.model.document import Document
 
 from churchit.cit_foundations.doctype.cit_church.cit_church import ADDRESS_FIELDS, address_line
-from churchit.cit_people.family_relations import ROLE_OF_TYPE
+from churchit.cit_people.family_relations import ROLE_OF_TYPE, get_display_type, get_rebased_roles
 from churchit.cit_people.membership import living_people_filter
 from churchit.contacts import ADDRESS_FIELD, EMAIL_FIELD, PHONE_FIELD
 from churchit.portal.realtime import notify
@@ -154,6 +154,43 @@ def salutation(family: str) -> str:
 	return join_names(
 		[f"{person.nickname or person.first_name} {person.last_name or ''}".strip() for person in people]
 	)
+
+
+def get_relationships(family: str, person: str) -> dict | None:
+	"""What each other living member of *family* is to *person*, or None when the reader may not read the family.
+
+	The roster holds each member's relationship to the primary contact, so a relationship it cannot tell, such as
+	between two grandchildren, is None.
+	"""
+	doc = frappe.get_doc("Cit Family", family)
+	if not doc.has_permission("read"):
+		return None
+
+	labels = {row.member: row.relationship_to_primary_contact for row in doc.members}
+	contact = doc.primary_contact
+	roles = get_rebased_roles(labels, contact, person) if contact and contact != person else {}
+	others = [member for member in members(family) if member != person]
+	# church-scope: one family's own members, by name
+	people = {
+		row.name: row
+		for row in frappe.get_all(
+			"Cit Person", filters={"name": ("in", others)}, fields=["name", "full_name", "gender"]
+		)
+	}
+	return {
+		"family": doc.name,
+		"family_name": doc.family_name,
+		"members": [
+			{
+				"person": member,
+				"full_name": people[member].full_name,
+				"relationship": labels.get(member)
+				if person == contact
+				else get_display_type(roles.get(member), people[member].gender),
+			}
+			for member in others
+		],
+	}
 
 
 def get_contact_details(family: str) -> dict | None:

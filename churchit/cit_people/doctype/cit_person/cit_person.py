@@ -29,6 +29,7 @@ from churchit.cit_people.doctype.cit_position_type.cit_position_type import (
 	refuse_second_holders,
 	refuse_unqualified,
 )
+from churchit.cit_people.family_relations import INVERSE_ROLES, ROLE_OF_TYPE, get_display_type
 from churchit.cit_people.imports.record import add_contacts
 from churchit.cit_people.member_access import (
 	is_portal_member,
@@ -114,6 +115,10 @@ class CitPerson(Document):
 		self.set_onload("email_problem", get_email_problem())
 		self.set_onload("bounced_email", self.bounced_email)
 		self.set_onload("household_contacts", self.family and household.get_contact_details(self.family))
+		self.set_onload(
+			"household_relationships", self.family and household.get_relationships(self.family, self.name)
+		)
+		self.set_onload("relationships_recorded_by_others", self.relationships_recorded_by_others)
 
 	def on_update(self):
 		self.sync_church_permission()
@@ -190,6 +195,29 @@ class CitPerson(Document):
 			bool(self.family)
 			and frappe.db.get_value("Cit Family", self.family, "primary_contact") == self.name
 		)
+
+	@property
+	def relationships_recorded_by_others(self) -> list[dict]:
+		"""Each person the reader may see who records a relationship with this person, and what they are to them.
+
+		A relation type that churchit does not know has no reverse, so its relationship is None.
+		"""
+		rows = frappe.get_list(
+			"Cit Person",
+			filters=[["Cit Person Relationship", "person", "=", self.name]],
+			fields=["name", "full_name", "gender", "`tabCit Person Relationship`.relation_type"],
+			limit=0,
+		)
+		return [
+			{
+				"person": row.name,
+				"full_name": row.full_name,
+				"relationship": get_display_type(
+					INVERSE_ROLES.get(ROLE_OF_TYPE.get(row.relation_type)), row.gender
+				),
+			}
+			for row in rows
+		]
 
 	def sync_church_permission(self):
 		"""Keep the linked user's Church permission pointed at this person's church.

@@ -824,6 +824,11 @@ msgstr "- <b>찬양 파일 가져오기</b>: 찬양 목록에서 <b>찬양 파�
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>가져온 시스템</b>과 <b>교인 ID</b>: 교인 가져오기에서 사용한 시스템 이름과 헌금자의 ID입니다. 스프레드시트에서 교인을 가져왔다면 가져온 시스템은 비워 두십시오."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr "- <b>가정 내</b>: 가족 구성원 표에 있는 관계에 따라, 가족의 다른 각 구성원과 이 교인과의 관계.<br>- <b>다른 사람에게 기록된 관계</b>: 이 교인과의 관계를 기록한 각 사람을 반대로 뒤집어 표시합니다. Noah가 Martha를 할머니로 기록하면, Martha에게 Noah는 손자로 표시됩니다."
+
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
@@ -2138,6 +2143,11 @@ msgstr "- 각 가족은 사진과 이름이 있는 하나의 항목입니다. �
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- 가져온 각 교인의 출처는 가져오기이며, 가져온 시스템과 가져온 ID에 어디에서 왔는지 나옵니다."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr "- 각 구성원의 교인 양식에는 다른 구성원이 그 교인과 어떤 관계인지 표시됩니다(예: 대표 연락인의 아들에게는 아버지). 다른 가정과의 관계를 참조하십시오."
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -20631,6 +20641,11 @@ msgstr "영국, EU 등 일부 지역에서는 교회가 연락하기 전에 본�
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "데스크에서 필드 라벨 옆의 작은 배지는 그 필드가 데스크 밖에도 표시된다는 뜻입니다. 외부 링크 배지는 누구나 볼 수 있다는 뜻입니다. 사람 배지는 로그인한 교인만 볼 수 있다는 뜻입니다. 배지에 포인터를 올리면 그 필드를 표시하는 페이지가 보이고, 클릭하면 그중 하나가 열립니다. 휴대폰에서는 배지를 탭하십시오. 꺼진 페이지는 어떤 필드에도 배지를 붙이지 않습니다. 공개 웹사이트가 꺼져 있는 동안에는 방문자를 로그인 페이지로 보내는 페이지가 교인 전용으로 간주되므로, 외부 링크 배지는 팟캐스트 피드처럼 여전히 누구나 그 필드를 볼 수 있는 곳에만 남습니다."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:226
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr "가정 {0}에서:"
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
@@ -27978,6 +27993,10 @@ msgstr "기록 일시"
 msgid "Recorded On cannot be in the future."
 msgstr "기록 일시는 미래일 수 없습니다."
 
+#: churchit/cit_people/doctype/cit_person/cit_person.js:233
+msgid "Recorded on other people:"
+msgstr "다른 사람에게 기록된 관계:"
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -28184,6 +28203,11 @@ msgstr "관계"
 #: churchit/cit_people/doctype/cit_family/cit_family.py:169
 msgid "Relationships Changed"
 msgstr "관계 변경됨"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+#: churchit/cit_people/doctype/cit_person/cit_person.json:310
+msgid "Relatives"
+msgstr "친척"
 
 #: churchit/cit_ministries/page/check_in/check_in.js:1019
 #: churchit/cit_ministries/page/check_in/check_in.js:1117
@@ -35666,6 +35690,11 @@ msgstr "각 체크 항목 아래에는 지금 AI를 사용 중인지 알려 주�
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr "표에 입력하지 않은 이 교인의 친척이 표 아래에 Churchit에 의해 표시됩니다:"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
 msgstr "그 아래의 카드는 등록 교인, 가족, 그룹, 첫 방문자, 최근 30일의 신규 등록 교인, 출석을 멈췄을 수 있는 교인의 수를 보여 줍니다. 차트는 월별 신규 등록 교인과 연도별 세례를 보여 줍니다."
 
@@ -37035,6 +37064,11 @@ msgstr "게이트웨이가 잘못된 금액을 청구했거나 이미 결제된 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "게이트웨이가 결제를 확인하면 Churchit은 게이트웨이가 청구한 금액을 온라인 헌금과 비교합니다:"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr "성별에 따라 호칭이 정해지는데 그 교인에게 성별이 없으면 손자 또는 손녀처럼 두 호칭이 모두 표시됩니다. Churchit이 관계를 알아낼 수 없는 경우, 예를 들어 대표 연락인의 두 손주 사이에서는 이름만 표시됩니다. 관계를 바꾸려면 가족 또는 그 관계를 기록한 교인을 여십시오."
 
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
@@ -39714,6 +39748,11 @@ msgstr "{0} {1}"
 #, python-brace-format
 msgid "{0} open"
 msgstr "빈자리 {0}"
+
+#: churchit/cit_people/family_relations.py:124
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr "{0} 또는 {1}"
 
 #: churchit/ai/exposure.py:136
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:123

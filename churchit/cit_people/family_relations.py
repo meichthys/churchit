@@ -1,6 +1,8 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
+from frappe import _
+
 ROLE_TYPES = {
 	"spouse": ("Husband", "Wife"),
 	"child": ("Son", "Daughter"),
@@ -79,16 +81,24 @@ def get_rebased_labels(labels, genders, old_contact, new_contact):
 
 	A relationship that cannot be worked out is None, and so is the new contact's own.
 	"""
+	roles = get_rebased_roles(labels, old_contact, new_contact)
+	return {member: get_gendered_type(role, genders.get(member)) for member, role in roles.items()}
+
+
+def get_rebased_roles(labels: dict, old_contact: str, new_contact: str) -> dict:
+	"""{member: role to *new_contact*}, worked out from *labels*, their relationships to *old_contact*.
+
+	A role that cannot be worked out is None, and so is the new contact's own.
+	"""
 	new_role = ROLE_OF_TYPE.get(labels.get(new_contact))
 	rebased = {new_contact: None}
 	for member, label in labels.items():
 		if member == new_contact:
 			continue
 		if member == old_contact:
-			role = INVERSE_ROLES.get(new_role)
+			rebased[member] = INVERSE_ROLES.get(new_role)
 		else:
-			role = MEMBER_ROLE_FOR.get((new_role, ROLE_OF_TYPE.get(label)))
-		rebased[member] = get_gendered_type(role, genders.get(member))
+			rebased[member] = MEMBER_ROLE_FOR.get((new_role, ROLE_OF_TYPE.get(label)))
 	return rebased
 
 
@@ -105,3 +115,10 @@ def get_gendered_type(role, gender):
 	if male == female:
 		return male
 	return {"Male": male, "Female": female}.get(gender)
+
+
+def get_display_type(role: str | None, gender: str | None) -> str | None:
+	"""The relation type for *role* that fits *gender*, both types when the gender is not known, or None with no role."""
+	if not role:
+		return None
+	return get_gendered_type(role, gender) or _("{0} or {1}").format(*ROLE_TYPES[role])
