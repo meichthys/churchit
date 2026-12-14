@@ -94,14 +94,12 @@ def get_individual_data(filters):
 			Person.name.as_("person"),
 			Person.family,
 			Person.church,
-			primary_phone_query(Person).as_("primary_phone"),
-			primary_email_query(Person).as_("email"),
 		)
 		.orderby(Person.last_name)
 		.orderby(Person.first_name)
 	)
 
-	return scoped(with_home_address(listed(query, Person, filters), Person), Person, filters).run(
+	return scoped(with_home_contacts(listed(query, Person, filters), Person), Person, filters).run(
 		as_dict=True
 	)
 
@@ -239,6 +237,8 @@ def get_directory_html(
 			Family.name.as_("family_id"),
 			Family.family_name,
 			Family.photo.as_("family_photo"),
+			primary_phone_query(Family, "Cit Family").as_("primary_phone"),
+			primary_email_query(Family, "Cit Family").as_("email"),
 			*get_address_columns(Address),
 		)
 		.orderby(Family.family_name)
@@ -257,8 +257,6 @@ def get_directory_html(
 			Person.name.as_("person_name"),
 			Person.full_name,
 			Person.last_name,
-			primary_phone_query(Person).as_("primary_phone"),
-			primary_email_query(Person).as_("email"),
 			Person.membership,
 			FamilyMember.relationship_to_primary_contact.as_("relationship"),
 			Person.photo,
@@ -275,7 +273,7 @@ def get_directory_html(
 		members_query = without_missionaries(members_query, Person, filters)
 
 	all_members = scoped(
-		with_home_address(listed(members_query, Person, filters), Person), Person, filters
+		with_home_contacts(listed(members_query, Person, filters), Person), Person, filters
 	).run(as_dict=True)
 
 	# Fetch active positions if requested
@@ -323,8 +321,6 @@ def get_directory_html(
 			Person.name.as_("person_name"),
 			Person.full_name,
 			Person.last_name,
-			primary_phone_query(Person).as_("primary_phone"),
-			primary_email_query(Person).as_("email"),
 			Person.membership,
 			Person.photo,
 		)
@@ -336,7 +332,7 @@ def get_directory_html(
 		individuals_query = without_missionaries(individuals_query, Person, filters)
 
 	individuals_raw = scoped(
-		with_home_address(listed(individuals_query, Person, filters), Person), Person, filters
+		with_home_contacts(listed(individuals_query, Person, filters), Person), Person, filters
 	).run(as_dict=True)
 
 	for p in individuals_raw:
@@ -364,6 +360,8 @@ def get_directory_html(
 						"display_name": _("{0} Family").format(family_name),
 						"is_individual": False,
 						"family_photo": family.family_photo,
+						"primary_phone": family.primary_phone,
+						"email": family.email,
 						**{field: family[field] for field in ADDRESS_FIELDS},
 						"members": members,
 					}
@@ -604,8 +602,8 @@ def get_address_columns(Address):
 	return [Coalesce(getattr(Address, field), "").as_(field) for field in ADDRESS_FIELDS]
 
 
-def with_home_address(query, Person):
-	"""*query* with each person's primary address, else their family's."""
+def with_home_contacts(query, Person):
+	"""*query* with each person's primary address, phone and email, else their family's."""
 	Family = frappe.qb.DocType("Cit Family")
 	Address = frappe.qb.DocType("Address")
 	return (
@@ -616,7 +614,13 @@ def with_home_address(query, Person):
 			Address.name
 			== Coalesce(primary_address_query(Person), primary_address_query(Family, "Cit Family"))
 		)
-		.select(*get_address_columns(Address))
+		.select(
+			*get_address_columns(Address),
+			Coalesce(primary_phone_query(Person), primary_phone_query(Family, "Cit Family")).as_(
+				"primary_phone"
+			),
+			Coalesce(primary_email_query(Person), primary_email_query(Family, "Cit Family")).as_("email"),
+		)
 	)
 
 

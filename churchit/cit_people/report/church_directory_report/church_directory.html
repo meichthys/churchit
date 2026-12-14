@@ -526,10 +526,17 @@ body {
             <div class="family-heading">
                 <div class="family-name">{{ entry.display_name }}</div>
                 {% if show_church_label %}<div class="family-church-label">{{ entry.church_name }}</div>{% endif %}
-                {% if not entry.is_individual and show_address and (entry.address_line1 or entry.city) %}
+                {% if not entry.is_individual %}
+                {% set family_phone = entry.primary_phone if show_phone else '' %}
+                {% set family_email = entry.email if show_email else '' %}
+                {% set family_address = show_address and (entry.address_line1 or entry.city) %}
+                {% if family_phone or family_email or family_address %}
                 <table class="detail-rows family-details">
-                    <tr><th>{{ _("Address") }}</th><td>{{ address(entry) }}</td></tr>
+                    {% if family_phone %}<tr><th>{{ _("Phone") }}</th><td>{{ family_phone }}</td></tr>{% endif %}
+                    {% if family_email %}<tr><th>{{ _("Email") }}</th><td>{{ family_email }}</td></tr>{% endif %}
+                    {% if family_address %}<tr><th>{{ _("Address") }}</th><td>{{ address(entry) }}</td></tr>{% endif %}
                 </table>
+                {% endif %}
                 {% endif %}
             </div>
             {% if show_photos and entry.family_photo %}
@@ -558,10 +565,10 @@ body {
                     {% if show_membership and member.membership %}
                     <tr><th>{{ _("Membership") }}</th><td><span class="status-badge">{{ member.membership }}</span></td></tr>
                     {% endif %}
-                    {% if show_phone and member.primary_phone %}
+                    {% if show_phone and member.primary_phone and (entry.is_individual or member.primary_phone != entry.primary_phone) %}
                     <tr><th>{{ _("Phone") }}</th><td>{{ member.primary_phone }}</td></tr>
                     {% endif %}
-                    {% if show_email and member.email %}
+                    {% if show_email and member.email and (entry.is_individual or member.email != entry.email) %}
                     <tr><th>{{ _("Email") }}</th><td>{{ member.email }}</td></tr>
                     {% endif %}
                     {% if show_roles and member.positions %}

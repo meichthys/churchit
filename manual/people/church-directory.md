@@ -42,7 +42,7 @@ People with **Hide from Directory and Bulletin** ticked, and people who have die
 - **Family Relationships** (on at first): shows each person's relationship in the family, such as Wife or Son.
 
 **Contact Details** (all on at first)
-- **Phone Numbers** and **Emails**: each person's primary phone and email.
+- **Phone Numbers** and **Emails**: each family's primary phone and email, from the family's Household Phone and Email. A member whose own primary phone or email differs shows it under their name.
 - **Addresses**: each family's primary address. A member whose own primary address differs shows it under their name.
 
 **Extra Pages**

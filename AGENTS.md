@@ -2264,7 +2264,10 @@ people with them, a walk-in at the Check-In Station, a portal sign-in) set all f
 The member directory (`portal.directory.get_directory`) lists only active people whose Membership is
 not Visitor or Contact (`cit_people.directory.directory_filters`), and sends the list only to a
 viewer who passes the same rule (`is_directory_member`), hidden or not; anyone else gets the status
-`not_member`. It sends only public photos. The Member Directory portal menu row's `enabled` follows
+`not_member`. It sends only public photos. A shared email, phone or address is the person's own,
+else their family's (`directory.get_shared_details`). The printed Church Directory falls back the
+same way (`with_home_contacts`) and prints the family's own phone, email and address on the family,
+leaving a member's own only when it differs. The Member Directory portal menu row's `enabled` follows
 `member_directory` (`sync_directory_menu_item`); do not set it by hand.
 
 `accounts.link_portal_user` (on_session_creation) sets `CitPerson.user` with `db_set` and then calls

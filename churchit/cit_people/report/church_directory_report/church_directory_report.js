@@ -193,7 +193,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 1,
 			group: __("Contact Details"),
-			description: __("Shows each person's primary phone number."),
+			description: __(
+				"Shows each family's primary phone number. A person whose own phone number differs gets it under their name.",
+			),
 		},
 		{
 			fieldname: "show_email",
@@ -201,7 +203,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 1,
 			group: __("Contact Details"),
-			description: __("Shows each person's primary email address."),
+			description: __(
+				"Shows each family's primary email address. A person whose own email address differs gets it under their name.",
+			),
 		},
 		{
 			fieldname: "show_address",

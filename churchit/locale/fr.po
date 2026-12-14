@@ -1843,6 +1843,11 @@ msgstr "- Un passage garde son groupe quand le groupe est supprimé, mais n'affi
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
 msgstr "- Une personne peut copier et coller des données de l'église dans n'importe quel outil d'IA. Seule la politique de votre église l'en empêche."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- A person who shares their email, phone or address but has none of their own shows the family's instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
+msgstr "- Une personne qui partage son courriel, son téléphone ou son adresse mais n'en a pas à elle montre ceux de la famille, d'après le <b>Téléphone et courriel du foyer</b> et l'<b>Adresse du domicile</b> de la famille."
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "- A person with an API key, an OAuth token or a signed-in session can read and write through the REST API and Frappe's command line tool, whether AI is on or not. While AI is off, also untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>, so that no new app can register itself."
@@ -4249,8 +4254,8 @@ msgstr "<b>Églises dans l'UE ou au Royaume-Uni.</b> Les fiches de l'église peu
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each person's primary phone and email.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
-msgstr "<b>Coordonnées</b> (toutes activées au départ)<br>- <b>Numéros de téléphone</b> et <b>Courriels</b> : le téléphone et le courriel principaux de chaque personne.<br>- <b>Adresses</b> : l'adresse principale de chaque famille. Si l'adresse principale d'un membre est différente, elle s'affiche sous son nom."
+msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. A member whose own primary phone or email differs shows it under their name.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
+msgstr "<b>Coordonnées</b> (toutes activées au départ)<br>- <b>Numéros de téléphone</b> et <b>Courriels</b> : le téléphone et le courriel principaux de chaque famille, d'après le Téléphone et courriel du foyer de la famille. Si le téléphone ou le courriel principal d'un membre est différent, il s'affiche sous son nom.<br>- <b>Adresses</b> : l'adresse principale de chaque famille. Si l'adresse principale d'un membre est différente, elle s'affiche sous son nom."
 
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
@@ -9664,23 +9669,23 @@ msgstr "Adresses copiées"
 msgid "Adds a Death life event."
 msgstr "Ajoute un événement de vie Décès."
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:252
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:256
 msgid "Adds a lined page for handwritten notes."
 msgstr "Ajoute une page lignée pour des notes manuscrites."
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:222
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:226
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Ajoute une liste des anniversaires vers la fin, dans l'ordre du calendrier."
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:260
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:264
 msgid "Adds a list of the active groups, with each name and description."
 msgstr "Ajoute une liste des groupes actifs, avec chaque nom et chaque description."
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:232
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:236
 msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
 msgstr "Ajoute une liste des anniversaires de mariage vers la fin. Un couple partage une ligne, par exemple John & Mary Smith."
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:242
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:246
 msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
 msgstr "Ajoute une page des missionnaires actuels et de leurs personnes, qui sont alors exclues des pages des familles. Un missionnaire sensible n'affiche ni pays, ni courriel, ni site web."
 
@@ -9690,7 +9695,7 @@ msgstr "Ajoute une page des missionnaires actuels et de leurs personnes, qui son
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "Ajoute une troisième feuille avec le feuillet de la prédication prévue au programme de la rencontre, imprimé deux fois pour être coupé en deux encarts d'une demi-page."
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:321
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:325
 msgid "Adds an empty last page, so nothing prints on the back cover."
 msgstr "Ajoute une dernière page vide, pour que rien ne s'imprime sur la quatrième de couverture."
 
@@ -21288,7 +21293,7 @@ msgstr "Dernière prédication"
 msgid "Latitude"
 msgstr "Latitude"
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:310
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:314
 msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
 msgstr "Met les pages en forme de livret demi-format, deux par face d'une feuille au format Letter, dans l'ordre de pliage. Jusqu'à trois pages de notes sont ajoutées pour que le nombre de pages tombe juste."
 
@@ -21774,7 +21779,7 @@ msgstr "Affichage et expiration"
 msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
 msgstr "Liste chaque famille ensemble, avec le contact principal en premier. Décochez l'option pour lister toutes les personnes par nom."
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:271
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:275
 msgid "Lists the members under each group that has Show in Directory ticked."
 msgstr "Liste les membres sous chaque groupe dont Afficher dans l'annuaire est coché."
 
@@ -24430,7 +24435,7 @@ msgstr "Maintenant"
 msgid "Number Sent"
 msgstr "Nombre d'envois"
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:302
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:306
 msgid "Numbers every page except the cover."
 msgstr "Numérote chaque page sauf la couverture."
 
@@ -27365,7 +27370,7 @@ msgstr "Imprimantes par église"
 msgid "Printing"
 msgstr "Impression"
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:292
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:296
 msgid "Prints the church's image, such as its logo, at the bottom of the cover."
 msgstr "Imprime l'image de l'église, comme son logo, en bas de la couverture."
 
@@ -30385,25 +30390,25 @@ msgstr "Affiché à toute personne qui ouvre un lien reçu par courriel : {0}"
 msgid "Shows each family's photo and each person's photo, where they have one."
 msgstr "Affiche la photo de chaque famille et la photo de chaque personne, quand elle en a une."
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:212
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:216
 msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
 msgstr "Affiche l'adresse principale de chaque famille. Une personne dont l'adresse personnelle diffère l'a sous son nom."
 
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:282
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:206
+msgid "Shows each family's primary email address. A person whose own email address differs gets it under their name."
+msgstr "Affiche le courriel principal de chaque famille. Une personne dont le courriel personnel diffère l'a sous son nom."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:196
+msgid "Shows each family's primary phone number. A person whose own phone number differs gets it under their name."
+msgstr "Affiche le numéro de téléphone principal de chaque famille. Une personne dont le numéro de téléphone personnel diffère l'a sous son nom."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:286
 msgid "Shows each group member's role next to their name, such as Leader."
 msgstr "Affiche le rôle de chaque membre du groupe à côté de son nom, par exemple Responsable."
 
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:186
 msgid "Shows each person's place in their family, such as Wife or Son."
 msgstr "Affiche la place de chaque personne dans sa famille, par exemple Épouse ou Fils."
-
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:204
-msgid "Shows each person's primary email address."
-msgstr "Affiche le courriel principal de chaque personne."
-
-#: churchit/cit_people/report/church_directory_report/church_directory_report.js:196
-msgid "Shows each person's primary phone number."
-msgstr "Affiche le numéro de téléphone principal de chaque personne."
 
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:176
 msgid "Shows how each person is connected to the church, such as Member or Visitor."

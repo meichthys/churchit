@@ -59,6 +59,8 @@ The **Directory** page of the member portal lists the people of the member's chu
 
 - Each family is one entry, with its photo and names. The primary email, primary phone, mailing address and birthday (day and month only) show only when the person chose to share them.
 
+- A person who shares their email, phone or address but has none of their own shows the family's instead, from the Family's **Household Phone and Email** and **Home Address**.
+
 - **Save contact** adds an entry to the phone's contacts, with only what the entry shows.
 
 - Only public photos show. When you attach a photo in the desk, clear **Private** if members may see it.

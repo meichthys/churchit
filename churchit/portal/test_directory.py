@@ -23,6 +23,8 @@ ROBERT_EMAIL = "_test_directory_robert@example.com"
 MARY_EMAIL = "_test_directory_mary@example.com"
 ROBERT_PHONE = "555 010 0101"
 MARY_PHONE = "555 010 0102"
+HOME_PHONE = "555 010 0100"
+HOME_EMAIL = "_test_directory_home@example.com"
 JOHNSONS = "_Test Johnson, Robert & Mary"
 
 
@@ -198,6 +200,25 @@ class TestDirectoryEntries(RollbackEachTest):
 		self.assertIn(ROBERT_EMAIL, sent)
 		for kept in (MARY_EMAIL, ROBERT_PHONE, "_Test Hidden", "_Test Late", "_Test Stranger"):
 			self.assertNotIn(kept, sent)
+
+	def test_a_sharer_with_no_phone_or_email_of_their_own_shows_the_familys(self):
+		frappe.set_user("Administrator")
+		family = frappe.get_doc("Cit Family", frappe.db.get_value("Cit Person", self.mary, "family"))
+		family.append("phones", {"phone_number": HOME_PHONE})
+		family.append("emails", {"email_address": HOME_EMAIL})
+		family.save(ignore_permissions=True)
+		frappe.set_user(self.user)
+		self.assertEqual(self.entries()[JOHNSONS]["phones"], [MARY_PHONE])
+
+		frappe.set_user("Administrator")
+		mary = frappe.get_doc("Cit Person", self.mary)
+		mary.phones = []
+		mary.save(ignore_permissions=True)
+		frappe.set_user(self.user)
+		johnsons = self.entries()[JOHNSONS]
+
+		self.assertEqual(johnsons["phones"], [HOME_PHONE])
+		self.assertEqual(johnsons["emails"], [ROBERT_EMAIL], "Mary keeps her email to herself")
 
 	def test_someone_who_shares_nothing_shows_by_name_only(self):
 		member = self.entries()["Member, _Test Directory"]

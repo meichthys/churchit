@@ -173,6 +173,36 @@ class TestChurchDirectoryReport(FrappeTestCase):
 		for street in ("_Test Family Street", "_Test Away Street", "_Test Single Street"):
 			self.assertNotIn(street, html)
 
+	def test_people_print_their_own_phone_and_email_else_their_familys(self):
+		family = make_family("_Test Directory Landline", "_Test Landline Street")
+		family.append("phones", {"phone_number": "(202) 555-0140", "is_primary": 1})
+		family.append("emails", {"email_address": "_test.landline.home@example.com", "is_primary": 1})
+		family.save(ignore_permissions=True)
+		home = make_person("_Test", "Directory Home", family=family.name)
+		make_person(
+			"_Test",
+			"Directory Mobile",
+			family=family.name,
+			phones=[{"phone_number": "(202) 555-0141", "is_primary": 1}],
+		)
+
+		grouped = self.render()
+		self.assertEqual(grouped.count("(202) 555-0140"), 1, "the family's phone prints once, on the family")
+		self.assertEqual(grouped.count("_test.landline.home@example.com"), 1)
+		self.assertLess(grouped.index("(202) 555-0140"), grouped.index("_Test Directory Home"))
+		self.assertIn("<th>Phone</th><td>(202) 555-0141</td>", grouped)
+
+		flat = self.render(group_by_family="0")
+		self.assertEqual(flat.count("(202) 555-0140"), 1)
+		self.assertEqual(flat.count("_test.landline.home@example.com"), 2)
+		self.assertIn("<th>Phone</th><td>(202) 555-0141</td>", flat)
+		rows = {row["person"]: row for row in execute({"group_by_family": 0})[1]}
+		self.assertEqual(rows[home.name]["primary_phone"], "(202) 555-0140")
+
+		hidden = self.render(show_phone="0", show_email="0")
+		self.assertNotIn("(202) 555-0140", hidden)
+		self.assertNotIn("_test.landline.home@example.com", hidden)
+
 	def test_a_familys_address_prints_beside_its_photo(self):
 		family = make_family("_Test Directory Photo", "_Test Photo Street")
 		frappe.db.set_value("Cit Family", family.name, "photo", "/files/_test_directory_family.png")
