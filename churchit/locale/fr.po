@@ -1404,8 +1404,8 @@ msgstr "- <b>Afficher le courriel dans l'annuaire des membres</b>, et les mêmes
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- <b>Show in Directory</b>: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked."
-msgstr "- <b>Afficher dans l'annuaire</b> : liste les membres du groupe dans l'annuaire de l'église imprimé, quand ses options Liste des groupes et Membres des groupes sont cochées."
+msgid "- <b>Show in Directory</b>: lets the printed Church Directory name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private."
+msgstr "- <b>Afficher dans l'annuaire</b> : permet à l'annuaire de l'église imprimé de nommer les membres du groupe. Ils sont listés sous le groupe quand les options Liste des groupes et Membres des groupes sont cochées, et le groupe est nommé sous chaque membre quand son option Noms des groupes est cochée. Laissez la case décochée pour un groupe dont les membres doivent rester privés."
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -3349,8 +3349,8 @@ msgstr "1. Ouvrez <b>Demandes d'accompagnement</b> et cliquez sur <b>Ajouter une
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
-msgstr "1. Ouvrez <b>Annuaire de l'église</b> dans la barre latérale Personnes.<br>2. Choisissez les options (voir ci-dessous). L'aperçu se met à jour après chaque choix.<br>3. Cliquez sur <b>Imprimer l'annuaire</b> pour ouvrir l'annuaire en PDF, puis imprimez-le depuis là."
+msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
+msgstr "1. Ouvrez <b>Annuaire de l'église</b> dans la barre latérale Personnes.<br>2. Choisissez les options (voir ci-dessous). Placez le pointeur sur une option pour voir ce qu'elle fait. L'aperçu se met à jour après chaque choix.<br>3. Cliquez sur <b>Imprimer l'annuaire</b> pour ouvrir l'annuaire en PDF, puis imprimez-le depuis là."
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
@@ -4487,8 +4487,8 @@ msgstr "<b>Courriels et téléphones partagés.</b> Quand deux personnes utilise
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
-msgstr "<b>Afficher</b><br>- <b>Photos</b> : affiche les photos.<br>- <b>Postes</b> : affiche les postes que chaque personne occupe aujourd'hui dans l'église.<br>- <b>Appartenance</b> (activé au départ) : affiche le lien de chaque personne avec l'église, par exemple Membre ou Visiteur.<br>- <b>Liens familiaux</b> (activé au départ) : affiche la relation de chaque personne dans la famille, par exemple Épouse ou Fils."
+msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Group Names</b>: shows the groups each person belongs to, on a row under their name. Only active groups with <b>Show in Directory</b> ticked are named.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
+msgstr "<b>Afficher</b><br>- <b>Photos</b> : affiche les photos.<br>- <b>Postes</b> : affiche les postes que chaque personne occupe aujourd'hui dans l'église.<br>- <b>Noms des groupes</b> : affiche les groupes auxquels chaque personne appartient, sur une ligne sous son nom. Seuls les groupes actifs dont <b>Afficher dans l'annuaire</b> est coché sont nommés.<br>- <b>Appartenance</b> (activé au départ) : affiche le lien de chaque personne avec l'église, par exemple Membre ou Visiteur.<br>- <b>Liens familiaux</b> (activé au départ) : affiche la relation de chaque personne dans la famille, par exemple Épouse ou Fils."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -4823,8 +4823,8 @@ msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/ma
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"Les choix de l'annuaire de l'église, et l'aperçu avec la photo, l'appartenance, le téléphone, le courriel et l'adresse de chaque famille\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"Les choix de l'annuaire de l'église, et l'aperçu avec la photo, l'appartenance, le téléphone, le courriel et l'adresse de chaque famille\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=82c527b7\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=e368bfb1\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=82c527b7\" alt=\"Les choix de l'annuaire de l'église, et l'aperçu avec la photo, l'appartenance, le téléphone, le courriel et l'adresse de chaque famille\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=e368bfb1\" alt=\"Les choix de l'annuaire de l'église, et l'aperçu avec la photo, l'appartenance, le téléphone, le courriel et l'adresse de chaque famille\">"
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -9664,11 +9664,35 @@ msgstr "Adresses copiées"
 msgid "Adds a Death life event."
 msgstr "Ajoute un événement de vie Décès."
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:252
+msgid "Adds a lined page for handwritten notes."
+msgstr "Ajoute une page lignée pour des notes manuscrites."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:222
+msgid "Adds a list of birthdays near the end, in calendar order."
+msgstr "Ajoute une liste des anniversaires vers la fin, dans l'ordre du calendrier."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:260
+msgid "Adds a list of the active groups, with each name and description."
+msgstr "Ajoute une liste des groupes actifs, avec chaque nom et chaque description."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:232
+msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
+msgstr "Ajoute une liste des anniversaires de mariage vers la fin. Un couple partage une ligne, par exemple John & Mary Smith."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:242
+msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
+msgstr "Ajoute une page des missionnaires actuels et de leurs personnes, qui sont alors exclues des pages des familles. Un missionnaire sensible n'affiche ni pays, ni courriel, ni site web."
+
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:254
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "Ajoute une troisième feuille avec le feuillet de la prédication prévue au programme de la rencontre, imprimé deux fois pour être coupé en deux encarts d'une demi-page."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:321
+msgid "Adds an empty last page, so nothing prints on the back cover."
+msgstr "Ajoute une dernière page vide, pour que rien ne s'imprime sur la quatrième de couverture."
 
 #. Description of the 'Enable Multi-Church' (Check) field in DocType 'Cit
 #. Features'
@@ -19622,6 +19646,10 @@ msgstr "Membres des groupes"
 msgid "Group Name"
 msgstr "Nom du groupe"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:162
+msgid "Group Names"
+msgstr "Noms des groupes"
+
 #. Label of a Sidebar Item
 #: churchit/cit_people/sidebar/people/people.json:1059
 msgid "Group Roles"
@@ -21260,6 +21288,10 @@ msgstr "Dernière prédication"
 msgid "Latitude"
 msgstr "Latitude"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:310
+msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
+msgstr "Met les pages en forme de livret demi-format, deux par face d'une feuille au format Letter, dans l'ordre de pliage. Jusqu'à trois pages de notes sont ajoutées pour que le nombre de pages tombe juste."
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 #: churchit/cit_ministries/doctype/cit_song_media/cit_song_media.json:23
 msgid "Lead Sheet"
@@ -21454,6 +21486,14 @@ msgstr "Laissez décoché pour afficher l'adresse de la fiche Église. Cochez po
 msgid "Leave {0}?"
 msgstr "Quitter {0} ?"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:116
+msgid "Leaves out everyone who is not a member, such as visitors and contacts."
+msgstr "Exclut toutes les personnes qui ne sont pas membres, comme les visiteurs et les contacts."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:126
+msgid "Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries."
+msgstr "Exclut toutes les personnes dont le statut n'est pas Actif, avec leurs anniversaires et leurs anniversaires de mariage."
+
 #: frontend/src/pages/groups/GroupsPage.vue:43
 #, python-brace-format
 msgid "Led by {0}"
@@ -21547,6 +21587,15 @@ msgstr "Permet de présenter comme Missionnaire de la semaine les missionnaires 
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:523
 msgid "Let people who are not signed in sign up on the public Register page. Publish the event too."
 msgstr "Permettre aux personnes non connectées de s'inscrire sur la page publique « S'inscrire ». Publiez aussi la rencontre."
+
+#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
+#: churchit/cit_people/doctype/cit_group/cit_group.json:128
+msgid ""
+"Let the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
+"Leave it unticked for a group whose members should stay private."
+msgstr ""
+"Permet à l'annuaire de l'église de nommer les membres de ce groupe : sous le groupe quand les options Liste des groupes et Membres des groupes sont cochées, et sous chaque membre quand son option Noms des groupes est cochée.\n"
+"Laissez la case décochée pour un groupe dont les membres doivent rester privés."
 
 #. Description of the 'Offer Fee Cover' (Check) field in DocType 'Cit Giving
 #. Gateway'
@@ -21710,11 +21759,6 @@ msgstr "Listez les <a href=\"/desk/manual%3A-people\">personnes</a> concernées 
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "Indiquez les étapes dans l'ordre où les personnes les suivent habituellement. Une personne peut faire une étape ultérieure avant une étape antérieure."
 
-#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
-#: churchit/cit_people/doctype/cit_group/cit_group.json:128
-msgid "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked."
-msgstr "Afficher les membres de ce groupe dans l'annuaire de l'église. Cela ne fonctionne que si les options Liste des groupes et Membres des groupes de l'annuaire sont cochées."
-
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:92
 msgid "List this note first on the person's timeline."
@@ -21725,6 +21769,18 @@ msgstr "Afficher cette note en premier dans la chronologie de la personne."
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:188
 msgid "Listing and Expiry"
 msgstr "Affichage et expiration"
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:136
+msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
+msgstr "Liste chaque famille ensemble, avec le contact principal en premier. Décochez l'option pour lister toutes les personnes par nom."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:271
+msgid "Lists the members under each group that has Show in Directory ticked."
+msgstr "Liste les membres sous chaque groupe dont Afficher dans l'annuaire est coché."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:106
+msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr "Liste les personnes de cette église, avec son nom sur la couverture. Laissez vide pour inclure toutes les églises que vous pouvez voir."
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:151
@@ -24373,6 +24429,10 @@ msgstr "Maintenant"
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:96
 msgid "Number Sent"
 msgstr "Nombre d'envois"
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:302
+msgid "Numbers every page except the cover."
+msgstr "Numérote chaque page sauf la couverture."
 
 #: churchit/cit_ministries/doctype/cit_event/cit_event.py:293
 msgid "Occurrence deleted"
@@ -27304,6 +27364,10 @@ msgstr "Imprimantes par église"
 #: churchit/cit_setup/sidebar/settings/settings.json:357
 msgid "Printing"
 msgstr "Impression"
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:292
+msgid "Prints the church's image, such as its logo, at the bottom of the cover."
+msgstr "Imprime l'image de l'église, comme son logo, en bas de la couverture."
 
 #. Description of the 'Photo' (Check) field in DocType 'Cit Contact
 #. Verification'
@@ -30317,11 +30381,47 @@ msgstr "Affiché aux membres connectés : {0}"
 msgid "Shown to whoever opens an emailed link: {0}"
 msgstr "Affiché à toute personne qui ouvre un lien reçu par courriel : {0}"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:146
+msgid "Shows each family's photo and each person's photo, where they have one."
+msgstr "Affiche la photo de chaque famille et la photo de chaque personne, quand elle en a une."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:212
+msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
+msgstr "Affiche l'adresse principale de chaque famille. Une personne dont l'adresse personnelle diffère l'a sous son nom."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:282
+msgid "Shows each group member's role next to their name, such as Leader."
+msgstr "Affiche le rôle de chaque membre du groupe à côté de son nom, par exemple Responsable."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:186
+msgid "Shows each person's place in their family, such as Wife or Son."
+msgstr "Affiche la place de chaque personne dans sa famille, par exemple Épouse ou Fils."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:204
+msgid "Shows each person's primary email address."
+msgstr "Affiche le courriel principal de chaque personne."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:196
+msgid "Shows each person's primary phone number."
+msgstr "Affiche le numéro de téléphone principal de chaque personne."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:176
+msgid "Shows how each person is connected to the church, such as Member or Visitor."
+msgstr "Affiche le lien de chaque personne avec l'église, par exemple Membre ou Visiteur."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:156
+msgid "Shows the church positions each person holds today."
+msgstr "Affiche les postes que chaque personne occupe aujourd'hui dans l'église."
+
 #. Description of the 'Enable Online Giving' (Check) field in DocType 'Cit
 #. Giving Settings'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:41
 msgid "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts."
 msgstr "Affiche le formulaire de don sur la page /give. Nécessite l'application Payments et une passerelle de paiement. Si la case est décochée, la page affiche un avis « indisponible » et refuse les nouveaux dons."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:166
+msgid "Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named."
+msgstr "Affiche les groupes auxquels chaque personne appartient, sur une ligne sous son nom. Seuls les groupes actifs dont Afficher dans l'annuaire est coché sont nommés."
 
 #. Label of the section_break_comparison (Section Break) field in DocType 'Cit
 #. Possible Duplicate'

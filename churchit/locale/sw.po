@@ -1404,8 +1404,8 @@ msgstr "- <b>Onyesha barua pepe kwenye Saraka ya washirika</b>, na visanduku hiv
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- <b>Show in Directory</b>: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked."
-msgstr "- <b>Onyesha kwenye saraka</b>: huorodhesha wanakikundi wa kikundi katika Saraka ya kanisa iliyochapishwa, chaguo zake za Orodha ya vikundi na Wanakikundi zikiwa zimeteuliwa."
+msgid "- <b>Show in Directory</b>: lets the printed Church Directory name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private."
+msgstr "- <b>Onyesha kwenye saraka</b>: huruhusu Saraka ya kanisa iliyochapishwa kuwataja wanakikundi. Huorodheshwa chini ya kikundi chaguo zake za Orodha ya vikundi na Wanakikundi zikiwa zimeteuliwa, na kikundi hutajwa chini ya kila mwanakikundi chaguo lake la Majina ya vikundi likiwa limeteuliwa. Kiache bila kuteuliwa kwa kikundi ambacho wanakikundi wake wanapaswa kubaki siri."
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -3349,8 +3349,8 @@ msgstr "1. Fungua <b>Mahitaji ya utunzaji</b> na ubofye <b>Ongeza hitaji la utun
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
-msgstr "1. Fungua <b>Saraka ya kanisa</b> katika upau wa kando wa Watu.<br>2. Chagua machaguo (tazama hapa chini). Onyesho la kukagua husasishwa baada ya kila chaguo.<br>3. Bofya <b>Chapisha saraka</b> ili kufungua saraka kama PDF, na uichapishe kutoka hapo."
+msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
+msgstr "1. Fungua <b>Saraka ya kanisa</b> katika upau wa kando wa Watu.<br>2. Chagua machaguo (tazama hapa chini). Elekeza kielekezi kwenye chaguo ili kuona kinachofanya. Onyesho la kukagua husasishwa baada ya kila chaguo.<br>3. Bofya <b>Chapisha saraka</b> ili kufungua saraka kama PDF, na uichapishe kutoka hapo."
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
@@ -4487,8 +4487,8 @@ msgstr "<b>Barua pepe na simu zinazoshirikiwa.</b> Watu wawili wanapotumia kweli
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
-msgstr "<b>Onyesha</b><br>- <b>Picha</b>: inaonyesha picha.<br>- <b>Nafasi</b>: inaonyesha nafasi za kanisa ambazo kila mtu anazishikilia leo.<br>- <b>Uanachama</b> (imewashwa mwanzoni): inaonyesha jinsi kila mtu anavyohusiana na kanisa, kama Mshirika au Mgeni.<br>- <b>Uhusiano wa kifamilia</b> (imewashwa mwanzoni): inaonyesha uhusiano wa kila mtu katika familia, kama Mke au Mwana."
+msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Group Names</b>: shows the groups each person belongs to, on a row under their name. Only active groups with <b>Show in Directory</b> ticked are named.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
+msgstr "<b>Onyesha</b><br>- <b>Picha</b>: inaonyesha picha.<br>- <b>Nafasi</b>: inaonyesha nafasi za kanisa ambazo kila mtu anazishikilia leo.<br>- <b>Majina ya vikundi</b>: inaonyesha vikundi ambavyo kila mtu ni mwanakikundi, kwenye safu chini ya jina lake. Ni vikundi amilifu vyenye <b>Onyesha kwenye saraka</b> imeteuliwa tu vinavyotajwa.<br>- <b>Uanachama</b> (imewashwa mwanzoni): inaonyesha jinsi kila mtu anavyohusiana na kanisa, kama Mshirika au Mgeni.<br>- <b>Uhusiano wa kifamilia</b> (imewashwa mwanzoni): inaonyesha uhusiano wa kila mtu katika familia, kama Mke au Mwana."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -4823,8 +4823,8 @@ msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/ma
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"Machaguo ya Saraka ya kanisa, na onyesho la kukagua lenye picha ya kila familia, uanachama, simu, barua pepe na anwani\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"Machaguo ya Saraka ya kanisa, na onyesho la kukagua lenye picha ya kila familia, uanachama, simu, barua pepe na anwani\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=82c527b7\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=e368bfb1\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=82c527b7\" alt=\"Machaguo ya Saraka ya kanisa, na onyesho la kukagua lenye picha ya kila familia, uanachama, simu, barua pepe na anwani\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=e368bfb1\" alt=\"Machaguo ya Saraka ya kanisa, na onyesho la kukagua lenye picha ya kila familia, uanachama, simu, barua pepe na anwani\">"
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -9664,11 +9664,35 @@ msgstr "Anwani zimenakiliwa"
 msgid "Adds a Death life event."
 msgstr "Inaongeza tukio la maisha la Kifo."
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:252
+msgid "Adds a lined page for handwritten notes."
+msgstr "Huongeza ukurasa wenye mistari kwa madokezo ya mkono."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:222
+msgid "Adds a list of birthdays near the end, in calendar order."
+msgstr "Huongeza orodha ya siku za kuzaliwa karibu na mwisho, kwa mpangilio wa kalenda."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:260
+msgid "Adds a list of the active groups, with each name and description."
+msgstr "Huongeza orodha ya vikundi amilifu, pamoja na jina na maelezo ya kila kimoja."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:232
+msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
+msgstr "Huongeza orodha ya kumbukumbu za ndoa karibu na mwisho. Wanandoa hushiriki mstari mmoja, kama John & Mary Smith."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:242
+msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
+msgstr "Huongeza ukurasa wa wamisionari wa sasa na watu wao, ambao kisha huachwa nje ya kurasa za familia. Mmisionari nyeti haonyeshi nchi, barua pepe wala tovuti."
+
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:254
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "Huongeza karatasi ya tatu yenye karatasi ya mahubiri yaliyo kwenye ratiba ya shughuli, iliyochapishwa mara mbili ili ikatwe kuwa nyongeza mbili za nusu ukurasa."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:321
+msgid "Adds an empty last page, so nothing prints on the back cover."
+msgstr "Huongeza ukurasa wa mwisho tupu, ili kisichapishwe chochote kwenye jalada la nyuma."
 
 #. Description of the 'Enable Multi-Church' (Check) field in DocType 'Cit
 #. Features'
@@ -19622,6 +19646,10 @@ msgstr "Wanakikundi"
 msgid "Group Name"
 msgstr "Jina la kikundi"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:162
+msgid "Group Names"
+msgstr "Majina ya vikundi"
+
 #. Label of a Sidebar Item
 #: churchit/cit_people/sidebar/people/people.json:1059
 msgid "Group Roles"
@@ -21260,6 +21288,10 @@ msgstr "Mahubiri ya hivi karibuni"
 msgid "Latitude"
 msgstr "Latitudo"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:310
+msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
+msgstr "Hupanga kurasa kama kijitabu cha nusu ukubwa, kurasa mbili kila upande wa karatasi ya letter, kwa mpangilio wa kukunja. Hadi kurasa tatu za Madokezo huongezwa ili idadi ya kurasa ilingane."
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 #: churchit/cit_ministries/doctype/cit_song_media/cit_song_media.json:23
 msgid "Lead Sheet"
@@ -21454,6 +21486,14 @@ msgstr "Usiteue ili kuonyesha anwani iliyo kwenye rekodi ya Kanisa. Iteue ili ku
 msgid "Leave {0}?"
 msgstr "Uondoke kwenye {0}?"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:116
+msgid "Leaves out everyone who is not a member, such as visitors and contacts."
+msgstr "Huwaacha nje wote wasio washirika, kama wageni na watu wa mawasiliano."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:126
+msgid "Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries."
+msgstr "Huwaacha nje wote ambao Hali yao si Amilifu, pamoja na siku zao za kuzaliwa na kumbukumbu za ndoa."
+
 #: frontend/src/pages/groups/GroupsPage.vue:43
 #, python-brace-format
 msgid "Led by {0}"
@@ -21547,6 +21587,15 @@ msgstr "Ruhusu wamisionari waliowekwa alama ya nyeti waonyeshwe kama Mmisionari 
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:523
 msgid "Let people who are not signed in sign up on the public Register page. Publish the event too."
 msgstr "Ruhusu watu ambao hawajaingia kujisajili kwenye ukurasa wa umma wa Jisajili. Weka shughuli hadharani pia."
+
+#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
+#: churchit/cit_people/doctype/cit_group/cit_group.json:128
+msgid ""
+"Let the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
+"Leave it unticked for a group whose members should stay private."
+msgstr ""
+"Ruhusu Saraka ya kanisa iwataje wanakikundi wa kikundi hiki: chini ya kikundi chaguo zake za Orodha ya vikundi na Wanakikundi zikiwa zimeteuliwa, na chini ya kila mwanakikundi chaguo lake la Majina ya vikundi likiwa limeteuliwa.\n"
+"Kiache bila kuteuliwa kwa kikundi ambacho wanakikundi wake wanapaswa kubaki siri."
 
 #. Description of the 'Offer Fee Cover' (Check) field in DocType 'Cit Giving
 #. Gateway'
@@ -21710,11 +21759,6 @@ msgstr "Orodhesha <a href=\"/desk/manual%3A-people\">Watu</a> ambao rekodi inawa
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "Orodhesha hatua kwa mpangilio ambao watu kwa kawaida huzichukua. Mtu anaweza kukamilisha hatua ya baadaye kabla ya ya awali."
 
-#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
-#: churchit/cit_people/doctype/cit_group/cit_group.json:128
-msgid "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked."
-msgstr "Orodhesha wanakikundi wa kikundi hiki katika Saraka ya kanisa. Hii inafanya kazi tu wakati machaguo ya Orodha ya vikundi na Wanakikundi ya saraka yameteuliwa."
-
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:92
 msgid "List this note first on the person's timeline."
@@ -21725,6 +21769,18 @@ msgstr "Orodhesha dokezo hili kwanza kwenye historia ya mtu."
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:188
 msgid "Listing and Expiry"
 msgstr "Orodha na muda wa kuisha"
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:136
+msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
+msgstr "Huorodhesha kila familia pamoja, mtu mkuu wa mawasiliano akiwa wa kwanza. Ondoa uteuzi ili kuorodhesha kila mtu kwa jina."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:271
+msgid "Lists the members under each group that has Show in Directory ticked."
+msgstr "Huorodhesha wanakikundi chini ya kila kikundi chenye Onyesha kwenye saraka imeteuliwa."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:106
+msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr "Huorodhesha watu wa kanisa hili, pamoja na jina lake kwenye jalada. Liache tupu ili kujumuisha kila kanisa unaloweza kuliona."
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:151
@@ -24373,6 +24429,10 @@ msgstr "Sasa"
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:96
 msgid "Number Sent"
 msgstr "Idadi iliyotumwa"
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:302
+msgid "Numbers every page except the cover."
+msgstr "Huweka namba kwenye kila ukurasa isipokuwa jalada."
 
 #: churchit/cit_ministries/doctype/cit_event/cit_event.py:293
 msgid "Occurrence deleted"
@@ -27304,6 +27364,10 @@ msgstr "Printa kwa kila kanisa"
 #: churchit/cit_setup/sidebar/settings/settings.json:357
 msgid "Printing"
 msgstr "Uchapishaji"
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:292
+msgid "Prints the church's image, such as its logo, at the bottom of the cover."
+msgstr "Huchapisha picha ya kanisa, kama nembo yake, chini ya jalada."
 
 #. Description of the 'Photo' (Check) field in DocType 'Cit Contact
 #. Verification'
@@ -30317,11 +30381,47 @@ msgstr "Huonyeshwa kwa washirika walioingia: {0}"
 msgid "Shown to whoever opens an emailed link: {0}"
 msgstr "Huonyeshwa kwa yeyote anayefungua kiungo kilichotumwa kwa barua pepe: {0}"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:146
+msgid "Shows each family's photo and each person's photo, where they have one."
+msgstr "Huonyesha picha ya kila familia na picha ya kila mtu, anapokuwa nayo."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:212
+msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
+msgstr "Huonyesha anwani kuu ya kila familia. Mtu ambaye anwani yake ni tofauti huipata chini ya jina lake."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:282
+msgid "Shows each group member's role next to their name, such as Leader."
+msgstr "Huonyesha jukumu la kila mwanakikundi kando ya jina lake, kama Kiongozi."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:186
+msgid "Shows each person's place in their family, such as Wife or Son."
+msgstr "Huonyesha nafasi ya kila mtu katika familia yake, kama Mke au Mwana."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:204
+msgid "Shows each person's primary email address."
+msgstr "Huonyesha barua pepe kuu ya kila mtu."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:196
+msgid "Shows each person's primary phone number."
+msgstr "Huonyesha namba kuu ya simu ya kila mtu."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:176
+msgid "Shows how each person is connected to the church, such as Member or Visitor."
+msgstr "Huonyesha jinsi kila mtu anavyohusiana na kanisa, kama Mshirika au Mgeni."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:156
+msgid "Shows the church positions each person holds today."
+msgstr "Huonyesha nafasi za kanisa ambazo kila mtu anazishikilia leo."
+
 #. Description of the 'Enable Online Giving' (Check) field in DocType 'Cit
 #. Giving Settings'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:41
 msgid "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts."
 msgstr "Huonyesha fomu ya utoaji kwenye ukurasa wa /give. Inahitaji programu ya Payments na mfumo wa malipo. Isipoteuliwa, ukurasa huonyesha tangazo la \"haipatikani\" na kukataa michango mipya."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:166
+msgid "Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named."
+msgstr "Huonyesha vikundi ambavyo kila mtu ni mwanakikundi, kwenye safu chini ya jina lake. Ni vikundi amilifu vyenye Onyesha kwenye saraka imeteuliwa tu vinavyotajwa."
 
 #. Label of the section_break_comparison (Section Break) field in DocType 'Cit
 #. Possible Duplicate'

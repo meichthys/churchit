@@ -1404,8 +1404,8 @@ msgstr "- <b>교인 요람에 이메일 표시</b>와 전화번호, 주소, 생�
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- <b>Show in Directory</b>: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked."
-msgstr "- <b>요람에 표시</b>: 인쇄된 교회 요람에 그룹의 구성원을 싣습니다. 요람의 그룹 목록과 그룹원 옵션이 체크되어 있을 때만 해당됩니다."
+msgid "- <b>Show in Directory</b>: lets the printed Church Directory name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private."
+msgstr "- <b>요람에 표시</b>: 인쇄된 교회 요람에 그룹의 구성원 이름을 싣습니다. 그룹 목록과 그룹원 옵션이 체크되어 있으면 그룹 아래에 구성원이 나열되고, 그룹 이름 옵션이 체크되어 있으면 각 구성원 아래에 그룹 이름이 표시됩니다. 구성원을 비공개로 두어야 하는 그룹은 체크하지 마십시오."
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
@@ -3349,8 +3349,8 @@ msgstr "1. <b>돌봄 요청</b>을 열고 <b>돌봄 요청 추가</b>를 클릭�
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
-msgstr "1. 교인 사이드바에서 <b>교회 요람</b>을 여십시오.<br>2. 옵션을 선택하십시오(아래 참조). 선택할 때마다 미리 보기가 업데이트됩니다.<br>3. <b>요람 인쇄</b>를 클릭하면 요람이 PDF로 열립니다. 거기서 인쇄하십시오."
+msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
+msgstr "1. 교인 사이드바에서 <b>교회 요람</b>을 여십시오.<br>2. 옵션을 선택하십시오(아래 참조). 옵션에 포인터를 올려 두면 그 옵션이 하는 일을 볼 수 있습니다. 선택할 때마다 미리 보기가 업데이트됩니다.<br>3. <b>요람 인쇄</b>를 클릭하면 요람이 PDF로 열립니다. 거기서 인쇄하십시오."
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
@@ -4487,8 +4487,8 @@ msgstr "<b>공유 이메일과 전화번호.</b> 두 사람이 실제로 같은 
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
-msgstr "<b>표시</b><br>- <b>사진</b>: 사진을 표시합니다.<br>- <b>직책</b>: 각 교인이 현재 맡고 있는 교회 직책을 표시합니다.<br>- <b>교인 구분</b>(처음에 켜짐): 등록 교인, 방문자처럼 각 교인이 교회와 어떻게 연결되어 있는지 표시합니다.<br>- <b>가족 관계</b>(처음에 켜짐): 아내, 아들처럼 가족 안에서 각 교인의 관계를 표시합니다."
+msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Group Names</b>: shows the groups each person belongs to, on a row under their name. Only active groups with <b>Show in Directory</b> ticked are named.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
+msgstr "<b>표시</b><br>- <b>사진</b>: 사진을 표시합니다.<br>- <b>직책</b>: 각 교인이 현재 맡고 있는 교회 직책을 표시합니다.<br>- <b>그룹 이름</b>: 각 교인이 속한 그룹을 이름 아래 한 줄에 표시합니다. <b>요람에 표시</b>가 체크된 활성 그룹만 표시됩니다.<br>- <b>교인 구분</b>(처음에 켜짐): 등록 교인, 방문자처럼 각 교인이 교회와 어떻게 연결되어 있는지 표시합니다.<br>- <b>가족 관계</b>(처음에 켜짐): 아내, 아들처럼 가족 안에서 각 교인의 관계를 표시합니다."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -4823,8 +4823,8 @@ msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/ma
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=82c527b7\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=e368bfb1\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=82c527b7\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=e368bfb1\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\">"
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -9664,11 +9664,35 @@ msgstr "주소 복사됨"
 msgid "Adds a Death life event."
 msgstr "사망 생애 기록을 추가합니다."
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:252
+msgid "Adds a lined page for handwritten notes."
+msgstr "손으로 쓰는 메모를 위한 줄 쳐진 페이지를 추가합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:222
+msgid "Adds a list of birthdays near the end, in calendar order."
+msgstr "끝부분에 생일 목록을 달력 순서대로 추가합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:260
+msgid "Adds a list of the active groups, with each name and description."
+msgstr "활성 그룹의 목록을 각 그룹의 이름과 설명과 함께 추가합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:232
+msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
+msgstr "끝부분에 결혼기념일 목록을 추가합니다. 부부는 John & Mary Smith처럼 한 줄에 함께 나옵니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:242
+msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
+msgstr "현재 선교사와 그 대상 교인의 페이지를 추가하며, 이들은 가족 페이지에서 빠집니다. 보안 선교사는 국가, 이메일, 웹사이트가 표시되지 않습니다."
+
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:254
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "행사 순서에 있는 설교의 설교 노트를 세 번째 장으로 추가합니다. 두 번 인쇄되므로 잘라서 반 페이지 속지 두 장으로 쓸 수 있습니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:321
+msgid "Adds an empty last page, so nothing prints on the back cover."
+msgstr "마지막에 빈 페이지를 추가하여 뒤표지에 아무것도 인쇄되지 않게 합니다."
 
 #. Description of the 'Enable Multi-Church' (Check) field in DocType 'Cit
 #. Features'
@@ -19622,6 +19646,10 @@ msgstr "그룹원"
 msgid "Group Name"
 msgstr "그룹 이름"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:162
+msgid "Group Names"
+msgstr "그룹 이름"
+
 #. Label of a Sidebar Item
 #: churchit/cit_people/sidebar/people/people.json:1059
 msgid "Group Roles"
@@ -21260,6 +21288,10 @@ msgstr "최신 설교"
 msgid "Latitude"
 msgstr "위도"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:310
+msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
+msgstr "페이지를 반 크기 소책자로 배치합니다. 레터 용지 한 장의 각 면에 두 페이지가 접는 순서대로 들어갑니다. 페이지 수를 맞추기 위해 메모 페이지가 최대 세 장 추가됩니다."
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 #: churchit/cit_ministries/doctype/cit_song_media/cit_song_media.json:23
 msgid "Lead Sheet"
@@ -21454,6 +21486,14 @@ msgstr "교회 기록의 주소를 표시하려면 체크하지 마십시오. �
 msgid "Leave {0}?"
 msgstr "{0}에서 나가시겠습니까?"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:116
+msgid "Leaves out everyone who is not a member, such as visitors and contacts."
+msgstr "등록 교인이 아닌 모든 사람, 예를 들어 방문자와 연락처를 제외합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:126
+msgid "Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries."
+msgstr "상태가 활성이 아닌 모든 사람을 그들의 생일 및 결혼기념일과 함께 제외합니다."
+
 #: frontend/src/pages/groups/GroupsPage.vue:43
 #, python-brace-format
 msgid "Led by {0}"
@@ -21547,6 +21587,15 @@ msgstr "보안 선교사로 표시된 선교사도 이 주의 선교사로 소�
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:523
 msgid "Let people who are not signed in sign up on the public Register page. Publish the event too."
 msgstr "로그인하지 않은 사람도 공개 신청하기 페이지에서 신청할 수 있게 합니다. 행사도 게시하십시오."
+
+#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
+#: churchit/cit_people/doctype/cit_group/cit_group.json:128
+msgid ""
+"Let the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
+"Leave it unticked for a group whose members should stay private."
+msgstr ""
+"교회 요람에 이 그룹의 구성원 이름을 싣습니다. 그룹 목록과 그룹원 옵션이 체크되어 있으면 그룹 아래에, 그룹 이름 옵션이 체크되어 있으면 각 구성원 아래에 표시됩니다.\n"
+"구성원을 비공개로 두어야 하는 그룹은 체크하지 마십시오."
 
 #. Description of the 'Offer Fee Cover' (Check) field in DocType 'Cit Giving
 #. Gateway'
@@ -21710,11 +21759,6 @@ msgstr "세부 정보 탭의 <b>교인</b> 표에 이 기록의 대상인 <a hre
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "사람들이 보통 거치는 순서대로 단계를 나열하십시오. 나중 단계를 앞 단계보다 먼저 마칠 수도 있습니다."
 
-#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
-#: churchit/cit_people/doctype/cit_group/cit_group.json:128
-msgid "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked."
-msgstr "교회 요람에 이 그룹의 구성원을 표시합니다. 요람의 그룹 목록 및 그룹 구성원 옵션이 체크되어 있을 때만 적용됩니다."
-
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:92
 msgid "List this note first on the person's timeline."
@@ -21725,6 +21769,18 @@ msgstr "교인 타임라인에서 이 메모를 맨 먼저 표시합니다."
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:188
 msgid "Listing and Expiry"
 msgstr "목록 게시 및 만료"
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:136
+msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
+msgstr "각 가족을 함께 나열하며 대표 연락인이 먼저 나옵니다. 체크를 해제하면 모든 사람을 이름순으로 나열합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:271
+msgid "Lists the members under each group that has Show in Directory ticked."
+msgstr "요람에 표시가 체크된 각 그룹 아래에 구성원을 나열합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:106
+msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr "이 교회의 교인을 나열하며 표지에 교회 이름이 들어갑니다. 비워 두면 볼 수 있는 모든 교회를 포함합니다."
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:151
@@ -24373,6 +24429,10 @@ msgstr "현재"
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:96
 msgid "Number Sent"
 msgstr "발송 인원"
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:302
+msgid "Numbers every page except the cover."
+msgstr "표지를 제외한 모든 페이지에 번호를 매깁니다."
 
 #: churchit/cit_ministries/doctype/cit_event/cit_event.py:293
 msgid "Occurrence deleted"
@@ -27304,6 +27364,10 @@ msgstr "교회별 프린터"
 #: churchit/cit_setup/sidebar/settings/settings.json:357
 msgid "Printing"
 msgstr "인쇄"
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:292
+msgid "Prints the church's image, such as its logo, at the bottom of the cover."
+msgstr "표지 하단에 로고 같은 교회 이미지를 인쇄합니다."
 
 #. Description of the 'Photo' (Check) field in DocType 'Cit Contact
 #. Verification'
@@ -30317,11 +30381,47 @@ msgstr "로그인한 교인에게 표시됨: {0}"
 msgid "Shown to whoever opens an emailed link: {0}"
 msgstr "이메일로 받은 링크를 여는 누구에게나 표시됨: {0}"
 
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:146
+msgid "Shows each family's photo and each person's photo, where they have one."
+msgstr "각 가족의 사진과 각 교인의 사진이 있으면 표시합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:212
+msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
+msgstr "각 가족의 기본 주소를 표시합니다. 본인의 주소가 다른 사람은 이름 아래에 그 주소가 나옵니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:282
+msgid "Shows each group member's role next to their name, such as Leader."
+msgstr "각 그룹원의 역할(예: 리더)을 이름 옆에 표시합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:186
+msgid "Shows each person's place in their family, such as Wife or Son."
+msgstr "아내, 아들처럼 가족 안에서 각 교인의 위치를 표시합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:204
+msgid "Shows each person's primary email address."
+msgstr "각 교인의 기본 이메일 주소를 표시합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:196
+msgid "Shows each person's primary phone number."
+msgstr "각 교인의 기본 전화번호를 표시합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:176
+msgid "Shows how each person is connected to the church, such as Member or Visitor."
+msgstr "등록 교인, 방문자처럼 각 교인이 교회와 어떻게 연결되어 있는지 표시합니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:156
+msgid "Shows the church positions each person holds today."
+msgstr "각 교인이 현재 맡고 있는 교회 직책을 표시합니다."
+
 #. Description of the 'Enable Online Giving' (Check) field in DocType 'Cit
 #. Giving Settings'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:41
 msgid "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts."
 msgstr "/give 페이지에 헌금 양식을 표시합니다. Payments 앱과 결제 게이트웨이가 필요합니다. 체크를 해제하면 페이지에 \"사용할 수 없음\" 안내가 표시되고 새 헌금을 받지 않습니다."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:166
+msgid "Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named."
+msgstr "각 교인이 속한 그룹을 이름 아래 한 줄에 표시합니다. 요람에 표시가 체크된 활성 그룹만 표시됩니다."
 
 #. Label of the section_break_comparison (Section Break) field in DocType 'Cit
 #. Possible Duplicate'
