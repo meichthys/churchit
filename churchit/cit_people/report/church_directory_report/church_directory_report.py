@@ -170,6 +170,7 @@ def get_directory_html(
 	group_by_family: bool = 1,
 	show_photos: bool = 0,
 	show_roles: bool = 0,
+	show_group_names: bool = 0,
 	show_membership: bool = 1,
 	show_relationships: bool = 1,
 	show_phone: bool = 1,
@@ -198,6 +199,7 @@ def get_directory_html(
 	group_by_family = frappe.utils.cint(group_by_family)
 	show_photos = frappe.utils.cint(show_photos)
 	show_roles = frappe.utils.cint(show_roles)
+	show_group_names = frappe.utils.cint(show_group_names)
 	show_membership = frappe.utils.cint(show_membership)
 	show_relationships = frappe.utils.cint(show_relationships)
 	show_phone = frappe.utils.cint(show_phone)
@@ -305,8 +307,11 @@ def get_directory_html(
 		for row in active_positions:
 			roles_by_person.setdefault(row.person_name, []).append(row.position)
 
+	groups_by_person = get_group_names_by_person(filters) if show_group_names else {}
+
 	for m in all_members:
 		m["positions"] = roles_by_person.get(m.person_name, [])
+		m["group_names"] = groups_by_person.get(m.person_name, [])
 
 	members_by_family = {}
 	for m in all_members:
@@ -336,6 +341,7 @@ def get_directory_html(
 
 	for p in individuals_raw:
 		p["positions"] = roles_by_person.get(p.person_name, [])
+		p["group_names"] = groups_by_person.get(p.person_name, [])
 
 	all_people = list(all_members) + list(individuals_raw)
 
@@ -504,6 +510,7 @@ def get_directory_html(
 		"show_church_label": False,
 		"show_photos": show_photos,
 		"show_roles": show_roles,
+		"show_group_names": show_group_names,
 		"show_membership": show_membership,
 		"show_relationships": show_relationships,
 		"show_phone": show_phone,
@@ -729,6 +736,30 @@ def get_group_members(groups, filters):
 	for row in listed(query, Person, filters).run(as_dict=True):
 		members.setdefault(row.parent, []).append(row)
 	return members
+
+
+def get_group_names_by_person(filters):
+	"""{person: [group names]} by group name, of the groups that are not Inactive and have Show in Directory ticked."""
+	Group = frappe.qb.DocType("Cit Group")
+	GroupMember = frappe.qb.DocType("Cit Group Member")
+	query = (
+		frappe.qb.from_(GroupMember)
+		.join(Group)
+		.on(Group.name == GroupMember.parent)
+		.select(GroupMember.person, Group.group_name)
+		.where(
+			(GroupMember.parenttype == "Cit Group")
+			& (Group.show_in_directory == 1)
+			& (Coalesce(Group.status, "") != "Inactive")
+		)
+		.orderby(Group.group_name)
+	)
+	group_names = {}
+	for row in scoped(query, Group, filters).run(as_dict=True):
+		names = group_names.setdefault(row.person, [])
+		if row.group_name not in names:
+			names.append(row.group_name)
+	return group_names
 
 
 def header_church(filters):

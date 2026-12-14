@@ -380,6 +380,30 @@ class TestChurchDirectoryReport(FrappeTestCase):
 		self.assertNotIn(role, html)
 		self.assertIn(role, self.render(show_groups="1", show_group_members="1", show_group_roles="1"))
 
+	def test_group_names_are_printed_under_each_member_only_when_ticked(self):
+		ensure("Cit Group Status", {"status": "Inactive"})
+		singer = make_person("_Test Singer", "Groups")
+		make_group("_Test Directory Tenors", show_in_directory=1, members=[{"person": singer.name}])
+		make_group("_Test Directory Altos", show_in_directory=1, members=[{"person": singer.name}])
+		make_group("_Test Directory Recovery", members=[{"person": singer.name}])
+		make_group(
+			"_Test Directory Old Choir",
+			show_in_directory=1,
+			status="Inactive",
+			members=[{"person": singer.name}],
+		)
+
+		self.assertNotIn("_Test Directory Tenors", self.render())
+		for html in (
+			self.render(show_group_names="1"),
+			self.render(show_group_names="1", group_by_family="0"),
+		):
+			self.assertIn("<th>Groups</th><td>_Test Directory Altos, _Test Directory Tenors</td>", html)
+			self.assertNotIn(
+				"_Test Directory Recovery", html, "a group not shown in the directory stays private"
+			)
+			self.assertNotIn("_Test Directory Old Choir", html)
+
 	def test_group_members_are_listed_by_first_name(self):
 		people = [make_person(first, "Sorted") for first in ("_Test Zoe", "_Test Abe", "_Test Max")]
 		make_group(

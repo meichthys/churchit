@@ -126,6 +126,13 @@ frappe.query_reports["Church Directory Report"] = {
 			group: __("Show"),
 		},
 		{
+			fieldname: "show_group_names",
+			label: __("Group Names"),
+			fieldtype: "Check",
+			default: 0,
+			group: __("Show"),
+		},
+		{
 			fieldname: "show_membership",
 			label: __("Membership"),
 			fieldtype: "Check",

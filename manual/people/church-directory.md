@@ -37,6 +37,7 @@ People with **Hide from Directory and Bulletin** ticked, and people who have die
 **Show**
 - **Photos**: shows the photos.
 - **Positions**: shows each person's church positions that they hold today.
+- **Group Names**: shows the groups each person belongs to, on a row under their name. Only active groups with **Show in Directory** ticked are named.
 - **Membership** (on at first): shows how each person is connected, such as Member or Visitor.
 - **Family Relationships** (on at first): shows each person's relationship in the family, such as Wife or Son.
 

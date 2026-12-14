@@ -36,7 +36,7 @@ On the Joining tab:
 
 - **Public** and **Show in Portal**: members can join an active group that has both, on the Groups page of the member portal or the website's Find a Group page.
 
-- **Show in Directory**: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked.
+- **Show in Directory**: lets the printed [Church Directory](church-directory.md) name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private.
 
 - **Capacity**: the most members that members can add by joining. 0 means no limit. Staff can still add more in the desk. A leader cannot approve a join request while the group is full: raise Capacity or decline.
 

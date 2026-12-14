@@ -562,6 +562,9 @@ body {
                     {% if show_roles and member.positions %}
                     <tr><th>{{ _("Positions") }}</th><td>{{ member.positions | join(', ') }}</td></tr>
                     {% endif %}
+                    {% if show_group_names and member.group_names %}
+                    <tr><th>{{ _("Groups") }}</th><td>{{ member.group_names | join(', ') }}</td></tr>
+                    {% endif %}
                     {% if show_address and (entry.is_individual or member.has_own_address) and (member.address_line1 or member.city) %}
                     <tr><th>{{ _("Address") }}</th><td>{{ address(member) }}</td></tr>
                     {% endif %}
