@@ -17,7 +17,7 @@ Each fall, the church secretary prints a directory booklet for the members. She 
 ## Make the directory
 
 1. Open **Church Directory** in the People sidebar.
-2. Choose the options (see below). The preview updates after each choice.
+2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.
 3. Click **Print Directory** to open the directory as a PDF, and print it from there.
 
 For a booklet, print double-sided, flip on the short edge, keep the sheets in order and fold them in half.

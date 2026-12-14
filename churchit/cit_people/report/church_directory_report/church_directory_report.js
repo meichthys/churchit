@@ -21,6 +21,7 @@ frappe.query_reports["Church Directory Report"] = {
 	},
 
 	// Lays the check filters out in labelled columns, one per `group`.
+	// Their descriptions show on hover (_describe_options), so the help text under each one is hidden.
 	_group_options: function (report) {
 		const $options = $(`<div class="directory-options">
 			<style>
@@ -46,6 +47,17 @@ frappe.query_reports["Church Directory Report"] = {
 					.appendTo($options);
 			}
 			groups[group].append(filter.wrapper);
+		}
+	},
+
+	// Frappe gives every filter a hover tooltip that repeats its label. Show the description instead.
+	_describe_options: function (report) {
+		for (const filter of report.filters) {
+			if (!filter.df.description) continue;
+			$(filter.wrapper)
+				.tooltip("dispose")
+				.attr("title", filter.df.description)
+				.tooltip({ delay: { show: 600, hide: 100 }, trigger: "hover" });
 		}
 	},
 
@@ -89,13 +101,21 @@ frappe.query_reports["Church Directory Report"] = {
 	},
 
 	filters: [
-		...church.report_filters(),
+		...church.report_filters().map((filter) => ({
+			...filter,
+			description: __(
+				"Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see.",
+			),
+		})),
 		{
 			fieldname: "members_only",
 			label: __("Members Only"),
 			fieldtype: "Check",
 			default: 0,
 			group: __("People"),
+			description: __(
+				"Leaves out everyone who is not a member, such as visitors and contacts.",
+			),
 		},
 		{
 			fieldname: "hide_non_active",
@@ -103,6 +123,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("People"),
+			description: __(
+				"Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries.",
+			),
 		},
 		{
 			fieldname: "group_by_family",
@@ -110,6 +133,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 1,
 			group: __("People"),
+			description: __(
+				"Lists each family together, with the primary contact first. Untick it to list everyone by name instead.",
+			),
 		},
 		{
 			fieldname: "show_photos",
@@ -117,6 +143,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("Show"),
+			description: __(
+				"Shows each family's photo and each person's photo, where they have one.",
+			),
 		},
 		{
 			fieldname: "show_roles",
@@ -124,6 +153,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("Show"),
+			description: __(
+				"Shows the church positions each person holds today.",
+			),
 		},
 		{
 			fieldname: "show_group_names",
@@ -131,6 +163,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("Show"),
+			description: __(
+				"Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named.",
+			),
 		},
 		{
 			fieldname: "show_membership",
@@ -138,6 +173,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 1,
 			group: __("Show"),
+			description: __(
+				"Shows how each person is connected to the church, such as Member or Visitor.",
+			),
 		},
 		{
 			fieldname: "show_relationships",
@@ -145,6 +183,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 1,
 			group: __("Show"),
+			description: __(
+				"Shows each person's place in their family, such as Wife or Son.",
+			),
 		},
 		{
 			fieldname: "show_phone",
@@ -152,6 +193,7 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 1,
 			group: __("Contact Details"),
+			description: __("Shows each person's primary phone number."),
 		},
 		{
 			fieldname: "show_email",
@@ -159,6 +201,7 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 1,
 			group: __("Contact Details"),
+			description: __("Shows each person's primary email address."),
 		},
 		{
 			fieldname: "show_address",
@@ -166,6 +209,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 1,
 			group: __("Contact Details"),
+			description: __(
+				"Shows each family's primary address. A person whose own address differs gets it under their name.",
+			),
 		},
 		{
 			fieldname: "show_birthdays",
@@ -173,6 +219,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("Extra Pages"),
+			description: __(
+				"Adds a list of birthdays near the end, in calendar order.",
+			),
 		},
 		{
 			fieldname: "show_anniversaries",
@@ -180,6 +229,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("Extra Pages"),
+			description: __(
+				"Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith.",
+			),
 		},
 		{
 			fieldname: "show_missionaries",
@@ -187,6 +239,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("Extra Pages"),
+			description: __(
+				"Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website.",
+			),
 		},
 		{
 			fieldname: "include_notes_page",
@@ -194,6 +249,7 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("Extra Pages"),
+			description: __("Adds a lined page for handwritten notes."),
 		},
 		{
 			fieldname: "show_groups",
@@ -201,6 +257,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("Groups"),
+			description: __(
+				"Adds a list of the active groups, with each name and description.",
+			),
 		},
 		{
 			fieldname: "show_group_members",
@@ -209,6 +268,9 @@ frappe.query_reports["Church Directory Report"] = {
 			default: 0,
 			group: __("Groups"),
 			depends_on: "eval:doc.show_groups",
+			description: __(
+				"Lists the members under each group that has Show in Directory ticked.",
+			),
 		},
 		{
 			fieldname: "show_group_roles",
@@ -217,6 +279,9 @@ frappe.query_reports["Church Directory Report"] = {
 			default: 0,
 			group: __("Groups"),
 			depends_on: "eval:doc.show_groups && doc.show_group_members",
+			description: __(
+				"Shows each group member's role next to their name, such as Leader.",
+			),
 		},
 		{
 			fieldname: "show_church_image",
@@ -224,6 +289,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("Printing"),
+			description: __(
+				"Prints the church's image, such as its logo, at the bottom of the cover.",
+			),
 		},
 		{
 			fieldname: "show_page_numbers",
@@ -231,6 +299,7 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("Printing"),
+			description: __("Numbers every page except the cover."),
 		},
 		{
 			fieldname: "booklet_printing",
@@ -238,6 +307,9 @@ frappe.query_reports["Church Directory Report"] = {
 			fieldtype: "Check",
 			default: 0,
 			group: __("Printing"),
+			description: __(
+				"Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works.",
+			),
 		},
 		{
 			fieldname: "blank_back_cover",
@@ -246,6 +318,9 @@ frappe.query_reports["Church Directory Report"] = {
 			default: 0,
 			group: __("Printing"),
 			depends_on: "eval:!doc.booklet_printing",
+			description: __(
+				"Adds an empty last page, so nothing prints on the back cover.",
+			),
 		},
 	],
 
@@ -255,6 +330,9 @@ frappe.query_reports["Church Directory Report"] = {
 		report.page.set_title(report.page_title);
 		frappe.query_reports["Church Directory Report"]._report = report;
 		frappe.query_reports["Church Directory Report"]._group_options(report);
+		frappe.query_reports["Church Directory Report"]._describe_options(
+			report,
+		);
 
 		report.page.add_inner_button(__("Print Directory"), function () {
 			const args =
