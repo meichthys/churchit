@@ -73,6 +73,10 @@ MEMBER_ROLE_FOR = {
 	("child_in_law", "spouse"): "parent_in_law",
 	("child", "child_in_law"): "sibling_in_law",
 	("child_in_law", "child"): "sibling_in_law",
+	# A sibling-in-law who lives with the primary contact is taken as their spouse's sibling, the usual case.
+	("sibling_in_law", "spouse"): "sibling",
+	("spouse", "sibling_in_law"): "sibling",
+	("sibling_in_law", "child"): "nephew",
 }
 
 

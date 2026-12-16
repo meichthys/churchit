@@ -385,7 +385,7 @@ class TestSampleDataRoundTrip(FrappeTestCase):
 			filters={
 				"parenttype": "Cit Family",
 				"parent": ["in", sample_families],
-				"relationship_to_primary_contact": ["in", ["Husband", "Wife"]],
+				"member": ["in", frappe.get_all("Cit Person", {"spouse": ["is", "set"]}, pluck="name")],
 			},
 			pluck="household_role",
 		)

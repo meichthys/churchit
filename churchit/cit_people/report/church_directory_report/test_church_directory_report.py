@@ -280,7 +280,6 @@ class TestChurchDirectoryReport(FrappeTestCase):
 		)
 
 		html = self.render()
-		self.assertIn('<span class="member-relation">(Husband)</span>', html)
 		self.assertIn('<span class="member-relation">(Wife)</span>', html)
 		self.assertNotIn('class="member-relation"', self.render(show_relationships="0"))
 

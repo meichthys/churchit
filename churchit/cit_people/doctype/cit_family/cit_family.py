@@ -45,9 +45,11 @@ class CitFamily(Document):
 		# After the church check, so the refusal never names another church's household.
 		self.refuse_members_of_another_household()
 		previous = self.replaced_primary_contact
+		typed = self.get_typed_relationships()
 		if previous:
 			self.relabel_members(previous)
 		self.label_primary_contact_and_spouse()
+		self.warn_about_spouse_labels(typed)
 		self.label_spouses_of_members()
 		self.fill_household_roles()
 		if previous:
@@ -88,7 +90,7 @@ class CitFamily(Document):
 			member.relationship_to_primary_contact = label if label in relation_types else None
 
 	def label_primary_contact_and_spouse(self):
-		"""Label the primary contact and their linked spouse Husband or Wife.
+		"""Leave the primary contact's own relationship blank, and label their linked spouse Husband or Wife.
 
 		The spouse link owns those two labels, so any other member carrying one is cleared.
 		"""
@@ -98,12 +100,60 @@ class CitFamily(Document):
 		spouse = frappe.db.get_value("Cit Person", contact, "spouse")
 		genders = self.get_member_values("gender") if spouse else {}
 		for member in self.members:
-			if spouse and member.member in (contact, spouse):
+			if member.member == contact:
+				member.relationship_to_primary_contact = None
+			elif spouse and member.member == spouse:
 				member.relationship_to_primary_contact = get_gendered_type(
 					"spouse", genders.get(member.member)
 				)
 			elif member.relationship_to_primary_contact in ROLE_TYPES["spouse"]:
 				member.relationship_to_primary_contact = None
+
+	def get_typed_relationships(self) -> dict:
+		"""The relationships that this save sets, by member: a new row, or a row whose relationship changed."""
+		before = self.get_doc_before_save()
+		stored = {row.name: row.relationship_to_primary_contact for row in (before.members if before else [])}
+		return {
+			member.member: member.relationship_to_primary_contact
+			for member in self.members
+			if member.member
+			and member.relationship_to_primary_contact
+			and stored.get(member.name) != member.relationship_to_primary_contact
+		}
+
+	def warn_about_spouse_labels(self, typed: dict):
+		"""Say why a relationship someone typed did not stay, because the spouse link decides Husband and Wife."""
+		changed = [
+			member
+			for member in self.members
+			if member.member in typed and member.relationship_to_primary_contact != typed[member.member]
+		]
+		if not changed:
+			return
+		names = self.get_member_values("full_name")
+		contact = escape_html(names.get(self.primary_contact) or self.primary_contact)
+		lines = []
+		for member in changed:
+			name = escape_html(names.get(member.member) or member.member)
+			if member.member == self.primary_contact:
+				lines.append(
+					_(
+						"{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+					).format(frappe.bold(name))
+				)
+			elif member.relationship_to_primary_contact:
+				lines.append(
+					_(
+						"{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+					).format(frappe.bold(name), _(member.relationship_to_primary_contact))
+				)
+			else:
+				lines.append(
+					_(
+						"{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+					).format(frappe.bold(name), _(typed[member.member]), contact)
+				)
+		frappe.msgprint("<br><br>".join(lines), title=_("Relationship Not Changed"), indicator="orange")
 
 	def label_spouses_of_members(self):
 		"""Fill a blank relationship from the member's spouse, e.g. a Son's wife is a Daughter-in-law."""
