@@ -533,6 +533,15 @@ class TestChurchPermissions(FrappeTestCase):
 		self.assertIn("_Test Listed Group A", names)
 		self.assertNotIn("_Test Listed Group B", names)
 
+	def test_directory_lists_only_the_readers_position_holders(self):
+		usher = ensure("Cit Position Type", {"position": "_Test Scoped Usher"})
+		for first_name, church in (("_Test Ana", self.branch_a), ("_Test Ben", self.branch_b)):
+			make_person(first_name, "Usher", church=church, positions=[{"position": usher}])
+
+		frappe.set_user(self.manager_a)
+		holders = directory.get_position_holders({})[usher]
+		self.assertEqual(list(holders.values()), ["_Test Ana Usher"])
+
 	def test_a_requested_church_narrows_like_a_list_filter(self):
 		"""With branches included, a blank filter shows them all; a picked church shows only itself."""
 		frappe.set_user(self.parent_manager)

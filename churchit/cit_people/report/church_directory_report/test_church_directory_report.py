@@ -537,6 +537,38 @@ class TestChurchDirectoryReport(FrappeTestCase):
 		self.assertIn("<td>_Test Held Role</td>", html)
 		self.assertNotIn("_Test Ended Role", html)
 
+	def test_positions_are_listed_with_their_holders_only_when_ticked(self):
+		usher = ensure("Cit Position Type", {"position": "_Test Usher"})
+		elder = ensure("Cit Position Type", {"position": "_Test Elder"})
+		vacant = ensure("Cit Position Type", {"position": "_Test Vacant Role"})
+		ended = {"position": vacant, "start_date": "2020-01-01", "end_date": "2021-12-31"}
+		held_twice = [{"position": usher, "start_date": "2020-01-01"}, {"position": usher}]
+		make_person("_Test Zoe", "Serving", positions=held_twice)
+		make_person("_Test Abe", "Serving", positions=[{"position": usher}, {"position": elder}, ended])
+		make_person("_Test Shy", "Serving", hide_from_directory=1, positions=[{"position": usher}])
+
+		self.assertNotIn('<table class="position-list">', self.render(show_roles="1"))
+		html = self.render(show_positions="1")
+		self.assertNotIn("<th>Positions</th>", html, "the rows under each person have their own option")
+		section = html[html.index('<div class="appendix-heading">Positions</div>') :]
+		self.assertRegex(section, r"<th>_Test Elder</th>\s*<td><div>_Test Abe Serving</div></td>")
+		self.assertRegex(
+			section,
+			r"<th>_Test Usher</th>\s*<td><div>_Test Abe Serving</div><div>_Test Zoe Serving</div></td>",
+		)
+		self.assertLess(section.index("_Test Elder"), section.index("_Test Usher"))
+		self.assertNotIn("_Test Vacant Role", section)
+
+	def test_the_position_list_follows_the_people_options(self):
+		ensure("Cit Member Status", {"status": "Inactive"})
+		greeter = ensure("Cit Position Type", {"position": "_Test Greeter"})
+		make_person(
+			"_Test Lapsed", "Greeter", membership_status="Inactive", positions=[{"position": greeter}]
+		)
+
+		self.assertIn("<th>_Test Greeter</th>", self.render(show_positions="1"))
+		self.assertNotIn("_Test Greeter", self.render(show_positions="1", hide_non_active="1"))
+
 	def test_record_values_are_escaped(self):
 		self.set_church_value("church_name", 'Saint "Mary" </style><script>x()</script>')
 		make_person("_Test", "<b>Directory Escaped</b>", photo='/files/_test.png" onerror="alert(1)')

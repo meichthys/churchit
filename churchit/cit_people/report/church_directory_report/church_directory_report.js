@@ -248,6 +248,16 @@ frappe.query_reports["Church Directory Report"] = {
 			),
 		},
 		{
+			fieldname: "show_positions",
+			label: __("Position List"),
+			fieldtype: "Check",
+			default: 0,
+			group: __("Extra Pages"),
+			description: __(
+				"Adds a list of the church positions, with the people who hold each one today.",
+			),
+		},
+		{
 			fieldname: "include_notes_page",
 			label: __("Notes Page"),
 			fieldtype: "Check",

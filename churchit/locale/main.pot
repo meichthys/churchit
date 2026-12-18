@@ -1225,6 +1225,11 @@ msgstr ""
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- <b>Position List</b>: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed."
+msgstr ""
+
 #. Paragraph text in the Manual: Prayers Workspace
 #: churchit/cit_prayers/workspace/manual:_prayers/manual:_prayers.json:3
 msgid "- <b>Prayer For</b>: the person that the request is for. Leave it blank for a general request, such as peace in the church. To pray for another kind of record, such as a Missionary, a Family or a Group, change <b>Prayer For Type</b> first."
@@ -5105,7 +5110,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=82c527b7\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=e368bfb1\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -10121,6 +10126,10 @@ msgstr ""
 
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:264
 msgid "Adds a list of the active groups, with each name and description."
+msgstr ""
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:256
+msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr ""
 
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:236
@@ -27288,6 +27297,10 @@ msgstr ""
 #: churchit/cit_people/report/position_roster/position_roster.py:22
 #: churchit/www/ministry-team-response.html:11
 msgid "Position"
+msgstr ""
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:252
+msgid "Position List"
 msgstr ""
 
 #. Label of the position_name (Data) field in DocType 'Cit Ministry Team

@@ -51,6 +51,8 @@ People with **Hide from Directory and Bulletin** ticked, and people who have die
 
 - **Missionaries**: the missionaries that are not Inactive, with their people. A Sensitive missionary shows no country, email or website. The people of a listed missionary are not printed again on the family pages.
 
+- **Position List**: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed.
+
 - **Notes Page**: a lined page for handwritten notes.
 
 **Groups**

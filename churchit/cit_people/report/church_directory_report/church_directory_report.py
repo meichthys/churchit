@@ -178,6 +178,7 @@ def get_directory_html(
 	show_birthdays: bool = 0,
 	show_anniversaries: bool = 0,
 	show_missionaries: bool = 0,
+	show_positions: bool = 0,
 	show_groups: bool = 0,
 	show_group_members: bool = 0,
 	show_group_roles: bool = 0,
@@ -207,6 +208,7 @@ def get_directory_html(
 	show_birthdays = frappe.utils.cint(show_birthdays)
 	show_anniversaries = frappe.utils.cint(show_anniversaries)
 	show_missionaries = frappe.utils.cint(show_missionaries)
+	show_positions = frappe.utils.cint(show_positions)
 	show_groups = frappe.utils.cint(show_groups)
 	show_group_members = show_groups and frappe.utils.cint(show_group_members)
 	show_group_roles = show_group_members and frappe.utils.cint(show_group_roles)
@@ -276,39 +278,11 @@ def get_directory_html(
 		with_home_contacts(listed(members_query, Person, filters), Person), Person, filters
 	).run(as_dict=True)
 
-	# Fetch active positions if requested
-	roles_by_person = {}
-	if show_roles:
-		today = frappe_today()
-		Position = frappe.qb.DocType("Cit Position")
-		PositionType = frappe.qb.DocType("Cit Position Type")
-		active_positions = (
-			frappe.qb.from_(Position)
-			.join(Person)
-			.on(Person.name == Position.parent)
-			.left_join(PositionType)
-			.on(PositionType.name == Position.position)
-			.select(
-				Position.parent.as_("person_name"),
-				Coalesce(PositionType.position, Position.position).as_("position"),
-			)
-			.where(
-				(Position.parenttype == "Cit Person")
-				& Position.position.isnotnull()
-				& (Position.start_date.isnull() | (Position.start_date <= today))
-				& (Position.end_date.isnull() | (Position.end_date >= today))
-			)
-			.orderby(Position.parent)
-			.orderby(Position.start_date)
-			.run(as_dict=True)
-		)
-		for row in active_positions:
-			roles_by_person.setdefault(row.person_name, []).append(row.position)
-
+	positions_by_person = get_positions_by_person(filters) if show_roles else {}
 	groups_by_person = get_group_names_by_person(filters) if show_group_names else {}
 
 	for m in all_members:
-		m["positions"] = roles_by_person.get(m.person_name, [])
+		m["positions"] = positions_by_person.get(m.person_name, [])
 		m["group_names"] = groups_by_person.get(m.person_name, [])
 
 	members_by_family = {}
@@ -336,7 +310,7 @@ def get_directory_html(
 	).run(as_dict=True)
 
 	for p in individuals_raw:
-		p["positions"] = roles_by_person.get(p.person_name, [])
+		p["positions"] = positions_by_person.get(p.person_name, [])
 		p["group_names"] = groups_by_person.get(p.person_name, [])
 
 	all_people = list(all_members) + list(individuals_raw)
@@ -497,6 +471,7 @@ def get_directory_html(
 				if m.agency:
 					m["agency"] = agency_map.get(m.agency, m.agency)
 
+	positions = get_position_holders(filters) if show_positions else {}
 	groups = get_directory_groups(filters, show_group_members) if show_groups else []
 
 	generated_date = frappe.utils.formatdate(frappe.utils.nowdate(), "MMMM yyyy")
@@ -521,6 +496,7 @@ def get_directory_html(
 		"show_birthdays": show_birthdays,
 		"show_anniversaries": show_anniversaries,
 		"show_missionaries": show_missionaries,
+		"positions": positions,
 		"groups": groups,
 		"show_group_roles": show_group_roles,
 		"blank_back_cover": blank_back_cover,
@@ -699,6 +675,58 @@ def get_missionary_people(missionaries):
 	for row in rows:
 		people.setdefault(row.parent, []).append(row.full_name)
 	return people
+
+
+def get_positions_by_person(filters):
+	"""{person: [position names]} of the positions each listed person holds today, by start date."""
+	Position = frappe.qb.DocType("Cit Position")
+	positions = {}
+	for row in held_positions(filters).orderby(Position.start_date).run(as_dict=True):
+		positions.setdefault(row.person, []).append(row.position)
+	return positions
+
+
+def get_position_holders(filters):
+	"""{position name: {person: full name}} of the positions held today, by name, with the holders by first name."""
+	Person = frappe.qb.DocType("Cit Person")
+	Position = frappe.qb.DocType("Cit Position")
+	query = (
+		held_positions(filters)
+		.orderby(Position.position)
+		.orderby(Person.first_name)
+		.orderby(Person.last_name)
+	)
+	holders = {}
+	for row in query.run(as_dict=True):
+		holders.setdefault(row.position, {})[row.person] = row.full_name
+	return holders
+
+
+def held_positions(filters):
+	"""A query of the positions that the people the directory lists hold today."""
+	Person = frappe.qb.DocType("Cit Person")
+	Position = frappe.qb.DocType("Cit Position")
+	PositionType = frappe.qb.DocType("Cit Position Type")
+	today = frappe_today()
+	query = (
+		frappe.qb.from_(Position)
+		.join(Person)
+		.on(Person.name == Position.parent)
+		.left_join(PositionType)
+		.on(PositionType.name == Position.position)
+		.select(
+			Person.name.as_("person"),
+			Person.full_name,
+			Coalesce(PositionType.position, Position.position).as_("position"),
+		)
+		.where(
+			(Position.parenttype == "Cit Person")
+			& Position.position.isnotnull()
+			& (Position.start_date.isnull() | (Position.start_date <= today))
+			& (Position.end_date.isnull() | (Position.end_date >= today))
+		)
+	)
+	return scoped(listed(query, Person, filters), Person, filters)
 
 
 def get_directory_groups(filters, show_members=False):

@@ -1179,6 +1179,11 @@ msgstr ""
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "- <b>Promesses de don</b> et <b>Relevés de dons</b> : ce que le membre a promis de donner et ce qu'il a donné, et les relevés annuels à imprimer (voir le <a href=\"/desk/manual%3A-finances\">manuel Finances</a>)."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- <b>Position List</b>: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed."
+msgstr "- <b>Liste des postes</b> : les postes de l'église, par exemple Ancien ou Trésorier, avec les personnes qui occupent chacun d'eux aujourd'hui. Un poste que personne dans l'annuaire n'occupe n'apparaît pas."
+
 #. Paragraph text in the Manual: Prayers Workspace
 #: churchit/cit_prayers/workspace/manual:_prayers/manual:_prayers.json:3
 msgid "- <b>Prayer For</b>: the person that the request is for. Leave it blank for a general request, such as peace in the church. To pray for another kind of record, such as a Missionary, a Family or a Group, change <b>Prayer For Type</b> first."
@@ -4838,8 +4843,8 @@ msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/ma
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=82c527b7\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=e368bfb1\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=82c527b7\" alt=\"Les choix de l'annuaire de l'église, et l'aperçu avec la photo, l'appartenance, le téléphone, le courriel et l'adresse de chaque famille\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=e368bfb1\" alt=\"Les choix de l'annuaire de l'église, et l'aperçu avec la photo, l'appartenance, le téléphone, le courriel et l'adresse de chaque famille\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"Les choix de l'annuaire de l'église, et l'aperçu avec la photo, l'appartenance, le téléphone, le courriel et l'adresse de chaque famille\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"Les choix de l'annuaire de l'église, et l'aperçu avec la photo, l'appartenance, le téléphone, le courriel et l'adresse de chaque famille\">"
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -9690,6 +9695,10 @@ msgstr "Ajoute une liste des anniversaires vers la fin, dans l'ordre du calendri
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:264
 msgid "Adds a list of the active groups, with each name and description."
 msgstr "Ajoute une liste des groupes actifs, avec chaque nom et chaque description."
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:256
+msgid "Adds a list of the church positions, with the people who hold each one today."
+msgstr "Ajoute une liste des postes de l'église, avec les personnes qui occupent chacun d'eux aujourd'hui."
 
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:236
 msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
@@ -26758,6 +26767,10 @@ msgstr "Compte du portail ou du personnel. Actions > Inviter sur le portail cré
 #: churchit/www/ministry-team-response.html:11
 msgid "Position"
 msgstr "Poste"
+
+#: churchit/cit_people/report/church_directory_report/church_directory_report.js:252
+msgid "Position List"
+msgstr "Liste des postes"
 
 #. Label of the position_name (Data) field in DocType 'Cit Ministry Team
 #. Position'

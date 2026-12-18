@@ -258,7 +258,7 @@ body {
     white-space: nowrap;
 }
 
-/* ── Appendix sections (birthdays, anniversaries, missionaries, groups) */
+/* ── Appendix sections (birthdays, anniversaries, missionaries, positions, groups) */
 .appendix-section {
     break-before: page;
     page-break-before: always;
@@ -303,6 +303,33 @@ body {
 .calendar-date {
     color: #333;
     font-style: italic;
+}
+
+/* ── Positions ──────────────────────────────────────────────── */
+.position-list {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11pt;
+    line-height: 1.5;
+}
+
+.position-list tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-bottom: 1px solid #d0d8e8;
+}
+
+.position-list th,
+.position-list td {
+    text-align: left;
+    vertical-align: baseline;
+    padding: 6px 8px;
+}
+
+.position-list th {
+    width: 40%;
+    font-weight: bold;
+    color: #1f3c88;
 }
 
 /* ── Missionary and group cards ─────────────────────────────── */
@@ -658,6 +685,23 @@ body {
         {% endif %}
     </div>
     {% endfor %}
+</div>
+{% endif %}
+
+<!-- ════════════════════════════════════════════════════════════
+     POSITIONS
+═════════════════════════════════════════════════════════════ -->
+{% if positions %}
+<div class="appendix-section">
+    <div class="appendix-heading">{{ _("Positions") }}</div>
+    <table class="position-list">
+        {% for position, holders in positions.items() %}
+        <tr>
+            <th>{{ position }}</th>
+            <td>{% for full_name in holders.values() %}<div>{{ full_name }}</div>{% endfor %}</td>
+        </tr>
+        {% endfor %}
+    </table>
 </div>
 {% endif %}
 
