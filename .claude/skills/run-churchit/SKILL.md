@@ -34,7 +34,7 @@ has not tested it.
 
 ```bash
 uv run .claude/skills/run-churchit/driver.py <<'EOF'
-login mary.johnson@example.com
+login sarah.hebron@example.com
 nav /desk/rolodex?view=people
 shot rolodex
 errors
@@ -61,8 +61,8 @@ them with the Read tool. The first command that fails saves `failed.png`, prints
 
 Flags: `--device mobile` (390×844), `--theme dark` (portal only, see Gotchas), `--url <site>`, `--out <dir>`.
 
-**Logins** (sample data, password = email): `mary.johnson@example.com` (Church Manager, desk),
-`james.wilson@example.com` (Church User, portal only), `Administrator` / `admin`.
+**Logins** (sample data, password = email): `sarah.hebron@example.com` (Church Manager, desk),
+`aquila.pontus@example.com` (Church User, portal only), `Administrator` / `admin`.
 
 Desk form: create a record, save it, check it, then delete it:
 
@@ -85,7 +85,7 @@ Portal page as a member, on a phone, in dark mode:
 
 ```bash
 uv run .claude/skills/run-churchit/driver.py --device mobile --theme dark <<'EOF'
-login james.wilson@example.com
+login aquila.pontus@example.com
 nav /portal/attendance
 text main
 shot attendance-mobile-dark

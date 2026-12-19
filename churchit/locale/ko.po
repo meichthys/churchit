@@ -16999,8 +16999,8 @@ msgstr "장소마다 별도로 예약됩니다. 질문을 묻는 장소는 해�
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "mary.johnson@example.com 같은 각 샘플 로그인 계정은 이메일 주소가 곧 비밀번호입니다."
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr "sarah.hebron@example.com 같은 각 샘플 로그인 계정은 이메일 주소가 곧 비밀번호입니다."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -29136,11 +29136,11 @@ msgid "Sample Data"
 msgstr "샘플 데이터"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:167
+#: churchit/setup/sample_data.py:203
 msgid "Sample data has been created."
 msgstr "샘플 데이터가 생성되었습니다."
 
-#: churchit/setup/sample_data.py:179
+#: churchit/setup/sample_data.py:215
 msgid "Sample data has been removed."
 msgstr "샘플 데이터가 삭제되었습니다."
 
@@ -33738,6 +33738,11 @@ msgstr "장소 정원을 초과했습니다: 자리 {1}개에 {0}명입니다."
 msgid "The room of this booking asks no questions."
 msgstr "이 예약의 장소에는 질문이 없습니다."
 
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr "샘플 인물은 아브라함과 사라, 룻과 보아스처럼 성경에서 왔습니다. 교회가 아직 처음 이름인 My Church를 쓰고 있으면 샘플 데이터가 교회 이름을 Church at Antioch로 바꾸고, <b>모든 데이터 삭제</b>는 처음 이름을 되돌립니다."
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:78
 msgid "The screening service that ran the check."
@@ -34042,7 +34047,7 @@ msgstr "{0}(이)라는 장소가 이미 있습니다. 이 장소에 다른 이�
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "숨은 조건은 없습니다. Churchit은 호스팅 비용 외에는 무료입니다. 첫 개발자는 교회가 체계적으로 운영되어야 하는 필요를 이용해 기업들이 이익을 얻는 것을 보고 마음 아파했습니다. \"너희가 거저 받았으니 거저 주어라\"(마태복음 10:8): 교회는 자기 교인들의 헌금과 너그러운 나눔으로 스스로를 꾸려 갈 수 있습니다."
 
-#: churchit/setup/sample_data.py:154
+#: churchit/setup/sample_data.py:190
 msgid "There is no church yet. Create the church record first."
 msgstr "아직 교회가 없습니다. 먼저 교회 기록을 만드십시오."
 
@@ -34660,6 +34665,10 @@ msgstr "이 사이트는 아직 문자를 보낼 수 없습니다. 시스템 관
 #: churchit/cit_people/group_api.py:293
 msgid "This site cannot send texts."
 msgstr "이 사이트는 문자를 보낼 수 없습니다."
+
+#: churchit/setup/sample_data.py:3916
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr "이 사이트에는 아직 이전 샘플 데이터가 있습니다. 먼저 샘플 데이터 페이지에서 모든 데이터 삭제를 클릭한 다음 샘플 데이터를 다시 생성하십시오."
 
 #: churchit/www/sermon_presentation.py:165
 msgid "This slide is not public"
@@ -38216,13 +38225,13 @@ msgstr "자녀가 가정에 추가됩니다."
 #. Description of the Onboarding Step 'Church Information'
 #: churchit/cit_setup/onboarding_step/church/church.json:5
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"교회 세부 정보는 교회 웹사이트, 레터헤드, 보고서에 표시됩니다. 샘플 이름 'My Church'를 교회 이름으로 바꾸십시오. 로고, 주소, 짧은 소개를 추가하십시오.\n"
+"교회 세부 정보는 교회 웹사이트, 레터헤드, 보고서에 표시됩니다. 샘플 이름을 교회 이름으로 바꾸십시오. 로고, 주소, 짧은 소개를 추가하십시오.\n"
 "\n"
 "목록에서 교회를 클릭하여 여십시오. 각 필드의 의미를 보려면 페이지 위쪽의 점 세 개 메뉴를 열고 둘러보기 시작을 클릭하십시오.\n"
 "\n"

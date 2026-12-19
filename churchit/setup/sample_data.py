@@ -8,14 +8,17 @@ when the user opts in to sample data.
 All inserts are idempotent, so they are safe to run more than once on the same site.
 """
 
+import hashlib
 import json
 from contextlib import contextmanager
+from urllib.parse import quote
 
 import frappe
 from frappe import _
 from frappe.model.delete_doc import delete_dynamic_links
 from frappe.model.naming import NamingSeries
 from frappe.utils import add_days, get_last_day, getdate
+from frappe.website.utils import clear_website_cache
 
 from churchit.church_scope import root_church
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
@@ -34,9 +37,10 @@ from churchit.cit_people.doctype.cit_background_check_type.cit_background_check_
 from churchit.cit_people.doctype.cit_marital_status.cit_marital_status import MARRIED
 from churchit.cit_people.doctype.cit_note_category.cit_note_category import GENERAL, PASTORAL_CARE
 from churchit.cit_people.followup import add_card
-from churchit.cit_people.membership import MEMBER, REGULAR_ATTENDER
+from churchit.cit_people.membership import INACTIVE, MEMBER, REGULAR_ATTENDER
 from churchit.cit_summary import metrics
 from churchit.contacts import get_primary_email
+from churchit.patches.after_install import DEFAULT_CHURCH_ABBREVIATION, DEFAULT_CHURCH_NAME
 from churchit.query import this_week
 from churchit.scripture import get_default_translation
 
@@ -50,6 +54,34 @@ _PATHWAY_STEPS = [
 ]
 # Skills the sample people have, beside the starting spiritual gifts: (name, description).
 _SKILLS = [
+	("Harp", "Plays the harp well enough to lead the congregation in song (1 Samuel 16:23)."),
+	("Tentmaking", "Makes and mends tents, awnings and canvas covers (Acts 18:3)."),
+]
+# The sample data names the starter church after the church that sent out Barnabas and Saul (Acts 13:1 to 3).
+_STARTER_CHURCH = (DEFAULT_CHURCH_NAME, DEFAULT_CHURCH_ABBREVIATION)
+_SAMPLE_CHURCH = ("Church at Antioch", "ANTIOCH")
+# The Inactive Reason of the member under church discipline: (reason, description).
+_DISCIPLINE = ("Church Discipline", "Removed from membership after church discipline (Matthew 18:15 to 17).")
+_COMMONS_THUMBNAILS = "https://upload.wikimedia.org/wikipedia/commons/thumb"
+# Before its people came from the Bible, the sample data made these logins, addresses and skills. A site
+# that loaded that sample data deletes them with the rest, so no login with a known password stays behind.
+_EARLIER_LOGINS = (
+	"mary.johnson@example.com",
+	"sarah.wilson@example.com",
+	"robert.johnson@example.com",
+	"david.thompson@example.com",
+	"lisa.thompson@example.com",
+	"james.wilson@example.com",
+)
+_EARLIER_HOME_ADDRESSES = (
+	"Wilson - James",
+	"Johnson - Robert",
+	"Thompson - David",
+	"Martha Evans",
+	"Rachel Cooper",
+	"Samuel Brooks",
+)
+_EARLIER_SKILLS = [
 	("Piano", "Plays the piano well enough to accompany the congregation."),
 	("Carpentry", "Builds and repairs things made of wood."),
 ]
@@ -123,12 +155,16 @@ _DELETE_STEPS = [
 	(False, "Cit Pickup Restriction", {}),
 	(False, "Cit Family", {}),
 	(False, "Cit Person", {}),
-	# Skills are shared lookups, so only the sample's own go.
+	# Skills and inactive reasons are shared lookups, so only the sample's own go.
 	(
 		False,
 		"Cit Skill",
-		{"name": ["in", [name for name, _ in _SKILLS]], "description": ["in", [text for _, text in _SKILLS]]},
+		{
+			"name": ["in", [name for name, _ in _SKILLS + _EARLIER_SKILLS]],
+			"description": ["in", [text for _, text in _SKILLS + _EARLIER_SKILLS]],
+		},
 	),
+	(False, "Cit Inactive Reason", {"name": _DISCIPLINE[0], "description": _DISCIPLINE[1]}),
 ]
 
 # ---------------------------------------------------------------------------
@@ -184,7 +220,9 @@ def get_status() -> dict:
 	"""Say whether the sample data is loaded and whether the user may change it. Reads only."""
 	frappe.only_for(["Church Manager", "System Manager"])
 	return {
-		"is_loaded": bool(frappe.db.exists("User", _CHURCH_MANAGER_EMAIL)),
+		"is_loaded": bool(
+			frappe.db.exists("User", {"name": ["in", [_CHURCH_MANAGER_EMAIL, *_EARLIER_LOGINS]]})
+		),
 		"can_change": "System Manager" in frappe.get_roles(),
 	}
 
@@ -199,10 +237,12 @@ def create_sample_data():
 
 
 def _create_sample_data():
-	get_root_church()
+	_refuse_beside_the_earlier_sample_data()
+	_name_the_church()
 
 	position_refs = _create_positions()
 	people = _create_people(position_refs)
+	_place_under_discipline(people)
 	_create_sample_users(people)
 
 	families = _create_families()
@@ -329,10 +369,10 @@ def _delete_sample_data():
 		else:
 			_delete_docs(doctype, filters)
 
+	_restore_church_name()
 	_delete_members_page()
 	_clear_live_stream()
-	# Address is shared with the church and other records, so only the sample homes go.
-	_delete_docs("Address", {"address_title": ["in", list(_HOME_ADDRESSES)]})
+	_delete_sample_addresses()
 	# Event Types survive; their template links point at deleted Events.
 	frappe.db.set_value("Cit Event Type", {"template_event": ["is", "set"]}, "template_event", None)
 
@@ -630,11 +670,12 @@ def _delete_communications(emptied):
 # Each tuple: (first, last, gender, is_member, membership_date, is_baptized,
 #               baptism_date, birthday, phone, email, positions, allergies)
 #
+# The people are from the Bible, each with a place, nickname or title from the Bible as a last name.
 # Birthdays and position dates are computed dynamically so that reports like
 # "Birthdays This Week" always have data regardless of when sample data is
 # created.  The helper ``_this_week_in(offset, year)`` places the
-# birthday on a day of this week, in the given birth year.  Lisa, Martha and
-# Rachel joined and were baptized recently, so the New Members and Baptisms by
+# birthday on a day of this week, in the given birth year.  Ruth, Naomi and
+# Lydia joined and were baptized recently, so the New Members and Baptisms by
 # Year charts show more than one point.
 
 
@@ -642,8 +683,8 @@ def _build_people():
 	"""Return the _PEOPLE list with dynamic dates."""
 	return [
 		(
-			"James",
-			"Wilson",
+			"Aquila",
+			"Pontus",
 			"Male",
 			1,
 			"1990-03-12",
@@ -651,13 +692,13 @@ def _build_people():
 			"1988-07-04",
 			"1962-11-08",
 			"+1 202-555-0101",
-			"james.wilson@example.com",
+			"aquila.pontus@example.com",
 			[{"position": "Pastor", "start_date": "1995-01-01"}],
 			None,
 		),
 		(
-			"Sarah",
-			"Wilson",
+			"Priscilla",
+			"Pontus",
 			"Female",
 			1,
 			"1991-01-20",
@@ -665,13 +706,13 @@ def _build_people():
 			"1989-04-10",
 			_this_week_in(0, 1964),  # birthday today
 			"+1 202-555-0102",
-			"sarah.wilson@example.com",
+			"priscilla.pontus@example.com",
 			[],
 			None,
 		),
 		(
-			"Robert",
-			"Johnson",
+			"Abraham",
+			"Hebron",
 			"Male",
 			1,
 			"1998-09-05",
@@ -679,13 +720,13 @@ def _build_people():
 			"1997-12-25",
 			"1970-07-14",
 			"+1 202-555-0201",
-			"robert.johnson@example.com",
+			"abraham.hebron@example.com",
 			[{"position": "Elder", "start_date": "2005-01-01"}],
 			None,
 		),
 		(
-			"Mary",
-			"Johnson",
+			"Sarah",
+			"Hebron",
 			"Female",
 			1,
 			"1999-02-14",
@@ -693,13 +734,13 @@ def _build_people():
 			"1998-04-12",
 			"1972-09-30",
 			"+1 202-555-0202",
-			"mary.johnson@example.com",
+			"sarah.hebron@example.com",
 			[],
 			"Tree nuts",
 		),
 		(
-			"David",
-			"Thompson",
+			"Boaz",
+			"Bethlehem",
 			"Male",
 			1,
 			"2005-05-20",
@@ -707,7 +748,7 @@ def _build_people():
 			"2004-09-15",
 			_this_week_in(2, 1980),  # birthday this week
 			"+1 202-555-0301",
-			"david.thompson@example.com",
+			"boaz.bethlehem@example.com",
 			[
 				# Ends this month, so "Person Positions Ending This Month" always has a row.
 				{"position": "Deacon", "start_date": "2010-01-01", "end_date": str(get_last_day(getdate()))},
@@ -715,8 +756,8 @@ def _build_people():
 			None,
 		),
 		(
-			"Lisa",
-			"Thompson",
+			"Ruth",
+			"Bethlehem",
 			"Female",
 			1,
 			_near_date(-250),
@@ -724,21 +765,21 @@ def _build_people():
 			_near_date(-500),
 			"1982-12-03",
 			"+1 202-555-0302",
-			"lisa.thompson@example.com",
+			"ruth.bethlehem@example.com",
 			[],
 			None,
 		),
 		(
-			"Martha",
-			"Evans",
+			"Naomi",
+			"Bethlehem",
 			"Female",
 			1,
-			_near_date(-75),  # after her transfer letter from Grace Baptist Church
+			_near_date(-75),  # after her transfer letter from the Church at Jerusalem
 			1,
 			_near_date(-1100),
-			"1975-05-11",
+			"1956-05-11",
 			"+1 202-555-0401",
-			"martha.evans@example.com",
+			"naomi.bethlehem@example.com",
 			[
 				{"position": "Secretary", "start_date": _near_date(-60)},
 				{"position": "Treasurer", "start_date": _near_date(-30)},
@@ -747,7 +788,7 @@ def _build_people():
 		),
 		(
 			"Thomas",
-			"Reed",
+			"Didymus",
 			"Male",
 			1,
 			"2010-11-01",
@@ -755,13 +796,13 @@ def _build_people():
 			"2010-04-17",
 			"1988-08-19",
 			"+1 202-555-0501",
-			"thomas.reed@example.com",
+			"thomas.didymus@example.com",
 			[],
 			None,
 		),
 		(
-			"Rachel",
-			"Cooper",
+			"Lydia",
+			"Thyatira",
 			"Female",
 			1,
 			_near_date(-20),  # a new member, so the New Members chart and card have one
@@ -769,13 +810,13 @@ def _build_people():
 			_near_date(-60),
 			"1992-02-28",
 			"+1 202-555-0601",
-			"rachel.cooper@example.com",
+			"lydia.thyatira@example.com",
 			[],
 			"Shellfish",
 		),
 		(
-			"Michael",
-			"Grant",
+			"Barnabas",
+			"Cyprus",
 			"Male",
 			1,
 			"2002-03-10",
@@ -783,13 +824,13 @@ def _build_people():
 			"2001-07-20",
 			"1978-10-05",
 			"+1 202-555-0701",
-			"michael.grant@example.com",
+			"barnabas.cyprus@example.com",
 			[],
 			None,
 		),
 		(
-			"Elizabeth",
-			"Harper",
+			"Phoebe",
+			"Cenchreae",
 			"Female",
 			1,
 			"2008-08-18",
@@ -797,13 +838,13 @@ def _build_people():
 			"2007-12-25",
 			_this_week_in(3, 1984),  # birthday this week
 			"+1 202-555-0801",
-			"elizabeth.harper@example.com",
+			"phoebe.cenchreae@example.com",
 			[],
 			None,
 		),
 		(
-			"Samuel",
-			"Brooks",
+			"Onesimus",
+			"Colossae",
 			"Male",
 			0,
 			None,
@@ -811,13 +852,13 @@ def _build_people():
 			None,
 			"1995-06-30",
 			"+1 202-555-0901",
-			"samuel.brooks@example.com",
+			"onesimus.colossae@example.com",
 			[],
 			None,
 		),
 		(
-			"Noah",
-			"Thompson",
+			"Obed",
+			"Bethlehem",
 			"Male",
 			0,
 			None,
@@ -828,6 +869,21 @@ def _build_people():
 			None,
 			[],
 			"Peanuts",
+		),
+		(
+			# Believed and was baptized, then offered money for the gift of God (Acts 8:13 to 24).
+			"Simon",
+			"Magus",
+			"Male",
+			1,
+			_near_date(-400),
+			1,
+			_near_date(-420),
+			"1979-04-02",
+			"+1 202-555-1101",
+			"simon.magus@example.com",
+			[],
+			None,
 		),
 		(
 			# Links to demo@demo.com, so the demo login lands in a working portal.
@@ -845,6 +901,38 @@ def _build_people():
 			None,
 		),
 	]
+
+
+# Pictures on Wikimedia Commons that are in the public domain, by person. The rest have no photo.
+_PHOTOS = {
+	"Aquila Pontus": "Jan_van_de_Venne_-_Saint_Paul_with_Saints_Aquila_and_Priscilla_(crop).jpg",
+	"Priscilla Pontus": (
+		"Harold_Copping_-_Priscilla_illustration_from_Women_of_the_Bible_published_by_-_(MeisterDrucke-225035).jpg"
+	),
+	"Abraham Hebron": "Guercino_Abramo_ripudia_Agar_(cropped_2).jpg",
+	"Sarah Hebron": "Sara-filia_Aran.jpg",
+	"Boaz Bethlehem": "RembrandtBoasRuth.jpg",
+	"Ruth Bethlehem": "Hayez_A_woman_as_Ruth.jpg",
+	"Naomi Bethlehem": "Victors_Ruth_swearing_her_allegiance_to_Naomi.jpg",
+	"Obed Bethlehem": "Michelangelo,_lunetta,_Salmon_-_Boaz_-_Obed_02.jpg",
+	"Thomas Didymus": "Rubens_apostel_thomas.jpg",
+	"Lydia Thyatira": "Harold_Copping_-_Lydia_of_Thyatira_-_(MeisterDrucke-388978).jpg",
+	"Barnabas Cyprus": "Galería_Uffizi,_Florencia,_Italia,_2022_09_18,_DD_42_(1)_(cropped).jpg",
+	"Onesimus Colossae": "Onesimus_and_Philemon.jpg",
+	"Simon Magus": "Nucci,_Avanzino_-_Petrus'_Auseinandersetzung_mit_Simon_Magus_-_1620.jpg",
+}
+
+
+def _get_picture_url(file_name):
+	"""A 250px thumbnail of the Wikimedia Commons file *file_name*, or None.
+
+	Commons keeps a file under the first one and two hex digits of the MD5 of its name.
+	"""
+	if not file_name:
+		return None
+	digest = hashlib.md5(file_name.encode(), usedforsecurity=False).hexdigest()
+	quoted = quote(file_name)
+	return f"{_COMMONS_THUMBNAILS}/{digest[0]}/{digest[:2]}/{quoted}/250px-{quoted}"
 
 
 # ---------------------------------------------------------------------------
@@ -876,7 +964,6 @@ def _create_positions():
 def _create_people(position_refs):
 	"""Create sample people and return a dict mapping 'First Last' → name."""
 	refs = {}
-	gender_counts = {"Male": 0, "Female": 0}
 	for (
 		first,
 		last,
@@ -906,15 +993,6 @@ def _create_people(position_refs):
 			[{**p, "position": position_refs[p["position"]]} for p in positions] if positions else positions
 		)
 
-		# Pick a randomuser.me portrait. Step by 11 so each successive male
-		# (or female) picks a visually distinct face across the 0-99 range.
-		photo = None
-		if gender in ("Male", "Female"):
-			bucket = "men" if gender == "Male" else "women"
-			idx = (gender_counts[gender] * 11) % 100
-			photo = f"https://randomuser.me/api/portraits/{bucket}/{idx}.jpg"
-			gender_counts[gender] += 1
-
 		# Build the life_events child table from the legacy tuple shape.
 		life_events = []
 		if birthday:
@@ -930,7 +1008,7 @@ def _create_people(position_refs):
 				"first_name": first,
 				"last_name": last,
 				"gender": gender,
-				"photo": photo,
+				"photo": _get_picture_url(_PHOTOS.get(key)),
 				"membership": MEMBER if is_member else REGULAR_ATTENDER,
 				"alergies": allergies,
 				"positions": resolved_positions,
@@ -945,12 +1023,24 @@ def _create_people(position_refs):
 	return refs
 
 
+def _place_under_discipline(people):
+	"""Simon offered money for the gift of God and did not repent (Acts 8:18 to 24), so he is a member no more."""
+	reason, description = _DISCIPLINE
+	_insert_if_missing("Cit Inactive Reason", {"reason": reason}, reason=reason, description=description)
+	person = frappe.get_doc("Cit Person", people["Simon Magus"])
+	if person.membership_status == INACTIVE:
+		return
+	person.membership_status = INACTIVE
+	person.inactive_reason = reason
+	person.save(ignore_permissions=True)
+
+
 # ---------------------------------------------------------------------------
 # Church Manager user
 # ---------------------------------------------------------------------------
 
-_CHURCH_MANAGER_EMAIL = "mary.johnson@example.com"
-_CHURCH_MEMBER_EMAIL = "james.wilson@example.com"
+_CHURCH_MANAGER_EMAIL = "sarah.hebron@example.com"
+_CHURCH_MEMBER_EMAIL = "aquila.pontus@example.com"
 _DEMO_EMAIL = "demo@demo.com"
 # Matthew 10:8b, the verse behind the project's "freely give" licence, is what
 # the README and the shields.io badge advertise as the demo login password.
@@ -958,18 +1048,18 @@ _DEMO_PASSWORD = "Matthew10:8b"
 
 # Demo logins: (email, person, role profile). Each password is set on every run,
 # so the credentials are self-evident when demonstrating the app and survive
-# whatever else touched the account. Mary manages everything; the next four
+# whatever else touched the account. Sarah manages everything; the next four
 # each hold one staff role profile, so each desk role can be tried as its own
-# login. James and Demo User each land in the portal, so the member experience
-# works for both the James Wilson login and the generic demo@demo.com login
+# login. Aquila and Demo User each land in the portal, so the member experience
+# works for both the Aquila Pontus login and the generic demo@demo.com login
 # that the README advertises.
 _SAMPLE_USERS = (
-	(_CHURCH_MANAGER_EMAIL, "Mary Johnson", "Church Manager"),
-	("sarah.wilson@example.com", "Sarah Wilson", "Church Office"),
-	("robert.johnson@example.com", "Robert Johnson", "Church Treasurer"),
-	("david.thompson@example.com", "David Thompson", "Church Care Team"),
-	("lisa.thompson@example.com", "Lisa Thompson", "Church Check-In Volunteer"),
-	(_CHURCH_MEMBER_EMAIL, "James Wilson", "Church User"),
+	(_CHURCH_MANAGER_EMAIL, "Sarah Hebron", "Church Manager"),
+	("priscilla.pontus@example.com", "Priscilla Pontus", "Church Office"),
+	("abraham.hebron@example.com", "Abraham Hebron", "Church Treasurer"),
+	("boaz.bethlehem@example.com", "Boaz Bethlehem", "Church Care Team"),
+	("ruth.bethlehem@example.com", "Ruth Bethlehem", "Church Check-In Volunteer"),
+	(_CHURCH_MEMBER_EMAIL, "Aquila Pontus", "Church User"),
 	(_DEMO_EMAIL, "Demo User", "Church User"),
 )
 
@@ -1020,7 +1110,7 @@ def _create_sample_users(people):
 
 def _delete_sample_users():
 	"""Remove the demo login accounts, with the contact, settings and defaults Frappe made for each."""
-	emails = [email for email, _person, _role_profile in _SAMPLE_USERS]
+	emails = [*(email for email, _person, _role_profile in _SAMPLE_USERS), *_EARLIER_LOGINS]
 	# Deleting a User keeps its Notification Settings in Deleted Document and only unlinks its Contact.
 	_delete_docs("Notification Settings", {"name": ["in", emails]})
 	# Likewise each login's own dock layer, which hides the modules its roles cannot open.
@@ -1042,23 +1132,23 @@ def _delete_sample_users():
 # ---------------------------------------------------------------------------
 
 _FAMILIES = [
-	("Wilson - James", ["James Wilson", "Sarah Wilson"]),
-	("Johnson - Robert", ["Robert Johnson", "Mary Johnson"]),
-	("Thompson - David", ["David Thompson", "Lisa Thompson", "Noah Thompson"]),
+	("Pontus - Aquila", ["Aquila Pontus", "Priscilla Pontus"]),
+	("Hebron - Abraham", ["Abraham Hebron", "Sarah Hebron"]),
+	("Bethlehem - Boaz", ["Boaz Bethlehem", "Ruth Bethlehem", "Obed Bethlehem"]),
 ]
 
 # The primary contact is always the first member listed
 _PRIMARY_CONTACTS = {
-	"Wilson - James": "James Wilson",
-	"Johnson - Robert": "Robert Johnson",
-	"Thompson - David": "David Thompson",
+	"Pontus - Aquila": "Aquila Pontus",
+	"Hebron - Abraham": "Abraham Hebron",
+	"Bethlehem - Boaz": "Boaz Bethlehem",
 }
 
 _SPOUSES = [
-	("James Wilson", "Sarah Wilson", "1986-06-14"),
-	("Robert Johnson", "Mary Johnson", _this_week_in(4, 1996)),
+	("Aquila Pontus", "Priscilla Pontus", "1986-06-14"),
+	("Abraham Hebron", "Sarah Hebron", _this_week_in(4, 1996)),
 	# Today's date, so an anniversary always shows up this week and this month.
-	("David Thompson", "Lisa Thompson", _this_week_in(0, 2004)),
+	("Boaz Bethlehem", "Ruth Bethlehem", _this_week_in(0, 2004)),
 ]
 
 
@@ -1083,15 +1173,15 @@ def _create_families():
 	return refs
 
 
-# Home addresses in Springfield, IL, keyed by family name or by a person without a family.
-# The missionaries live abroad, so they have none.
+# Home addresses in Zion, Illinois, whose streets have Bible names, keyed by family name or by a person
+# without a family. The missionaries live abroad, and Simon has left, so they have none.
 _HOME_ADDRESSES = {
-	"Wilson - James": {"address_line1": "418 Maple Avenue", "pincode": "62704"},
-	"Johnson - Robert": {"address_line1": "1207 Oak Street", "pincode": "62702"},
-	"Thompson - David": {"address_line1": "56 Lincoln Park Drive", "pincode": "62703"},
-	"Martha Evans": {"address_line1": "230 Walnut Street", "address_line2": "Apt 4B", "pincode": "62701"},
-	"Rachel Cooper": {"address_line1": "89 Cedar Lane", "pincode": "62704"},
-	"Samuel Brooks": {"address_line1": "1510 South Grand Avenue", "pincode": "62703"},
+	"Pontus - Aquila": {"address_line1": "2418 Emmaus Avenue"},
+	"Hebron - Abraham": {"address_line1": "2807 Hebron Avenue"},
+	"Bethlehem - Boaz": {"address_line1": "1904 Shiloh Boulevard"},
+	"Naomi Bethlehem": {"address_line1": "2106 Galilee Avenue", "address_line2": "Apt 4B"},
+	"Lydia Thyatira": {"address_line1": "2715 Carmel Boulevard"},
+	"Onesimus Colossae": {"address_line1": "3010 Elisha Avenue"},
 }
 
 
@@ -1105,8 +1195,9 @@ def _get_home_address_rows(key):
 		{"address_title": key},
 		address_title=key,
 		address_type="Personal",
-		city="Springfield",
+		city="Zion",
 		state="IL",
+		pincode="60099",
 		country="United States",
 		**fields,
 	)
@@ -1167,7 +1258,7 @@ def _assign_spouses(people):
 
 def _create_person_letters(people):
 	"""Add a sample letter to a Person record (shared with church, not yet shared)."""
-	person_name = people.get("Martha Evans")
+	person_name = people.get("Naomi Bethlehem")
 	if not person_name:
 		return
 	person = frappe.get_doc("Cit Person", person_name)
@@ -1182,10 +1273,11 @@ def _create_person_letters(people):
 			"content": (
 				"<p>Dear pastor and church family,</p>"
 				"<p>Thank you so much for the meals and visits during my recent "
-				"recovery. Your kindness reminded me of the love of Christ at work "
-				"in our church family. I am feeling stronger each day and look "
-				"forward to being back in worship with you soon.</p>"
-				"<p>With gratitude,<br>Martha</p>"
+				"recovery. I came home feeling empty, and your kindness reminded me "
+				"that the Lord has not stopped showing His kindness to the living "
+				"(Ruth 2:20). I am feeling stronger each day and look forward to "
+				"being back in worship with you soon.</p>"
+				"<p>With gratitude,<br>Naomi</p>"
 			),
 		},
 	)
@@ -1195,27 +1287,28 @@ def _create_person_letters(people):
 
 
 def _create_relationships(people):
-	"""Noah is David's son, so the Family makes him a Child, and his grandmother Martha lives on her own."""
-	noah = frappe.get_doc("Cit Person", people["Noah Thompson"])
-	family = frappe.get_doc("Cit Family", noah.family)
-	row = next(row for row in family.members if row.member == noah.name)
+	"""Obed is Boaz's son, so the Family makes him a Child, and his grandmother Naomi lives on her own
+	(Ruth 4:16 to 17)."""
+	obed = frappe.get_doc("Cit Person", people["Obed Bethlehem"])
+	family = frappe.get_doc("Cit Family", obed.family)
+	row = next(row for row in family.members if row.member == obed.name)
 	if not row.relationship_to_primary_contact:
 		row.relationship_to_primary_contact = "Son"
 		family.save(ignore_permissions=True)
 
-	if not noah.relationships:
-		noah.append("relationships", {"relation_type": "Grandmother", "person": people["Martha Evans"]})
-		noah.save(ignore_permissions=True)
+	if not obed.relationships:
+		obed.append("relationships", {"relation_type": "Grandmother", "person": people["Naomi Bethlehem"]})
+		obed.save(ignore_permissions=True)
 
 
 def _create_pickup_restriction(people):
-	"""Someone outside the household who may not collect Noah from children's church."""
+	"""Someone outside the household who may not collect Obed from children's church (Matthew 2:16)."""
 	_insert_if_missing(
 		"Cit Pickup Restriction",
-		{"child": people["Noah Thompson"]},
-		child=people["Noah Thompson"],
-		restricted_name="Kevin Marsh",
-		description="May not collect Noah. Call Lisa or David at once if he asks for him.",
+		{"child": people["Obed Bethlehem"]},
+		child=people["Obed Bethlehem"],
+		restricted_name="Herod",
+		description="May not collect Obed. Call Ruth or Boaz at once if he asks for him.",
 		reason="A family court order. The office keeps a copy.",
 		valid_until=_near_date(180),
 	)
@@ -1228,10 +1321,10 @@ def _create_person_skills(people):
 			"Cit Skill", {"skill_name": skill_name}, skill_name=skill_name, description=description
 		)
 	for person, skills in (
-		("James Wilson", ["Teaching", "Shepherding"]),
-		("Rachel Cooper", ["Piano", "Encouragement"]),
-		("David Thompson", ["Carpentry", "Serving"]),
-		("Mary Johnson", ["Hospitality", "Administration"]),
+		("Aquila Pontus", ["Teaching", "Tentmaking"]),
+		("Lydia Thyatira", ["Harp", "Hospitality"]),
+		("Boaz Bethlehem", ["Giving", "Serving"]),
+		("Sarah Hebron", ["Hospitality", "Administration"]),
 	):
 		doc = frappe.get_doc("Cit Person", people[person])
 		if doc.skills:
@@ -1246,22 +1339,22 @@ def _create_person_skills(people):
 
 _AGENCIES = [
 	{
-		"agency_name": "Gospel Outreach International",
+		"agency_name": "Macedonian Call Missions",
 		"phones": [{"phone_number": "+1 202-555-8001", "phone_type": "Work", "is_primary": 1}],
 		"emails": [
-			{"email_address": "info@gospeloutreach.example.com", "email_type": "Work", "is_primary": 1}
+			{"email_address": "info@macedoniancall.example.com", "email_type": "Work", "is_primary": 1}
 		],
-		"website": "https://www.gospeloutreach.example.com",
-		"notes": "A missions agency focused on unreached people groups in South America and Africa.",
+		"website": "https://www.macedoniancall.example.com",
+		"notes": "A missions agency that answers the call to come over and help (Acts 16:9), around the Mediterranean.",
 	},
 	{
-		"agency_name": "Faithful Servants Mission Board",
+		"agency_name": "Harvest Field Mission Board",
 		"phones": [{"phone_number": "+1 202-555-8002", "phone_type": "Work", "is_primary": 1}],
 		"emails": [
-			{"email_address": "contact@faithfulservants.example.com", "email_type": "Work", "is_primary": 1}
+			{"email_address": "contact@harvestfield.example.com", "email_type": "Work", "is_primary": 1}
 		],
-		"website": "https://www.faithfulservants.example.com",
-		"notes": "An interdenominational mission board supporting church-planting efforts in Asia.",
+		"website": "https://www.harvestfield.example.com",
+		"notes": "An interdenominational mission board that sends workers into the harvest field of Asia (Matthew 9:38).",
 	},
 ]
 
@@ -1285,19 +1378,23 @@ def _create_missionaries(people, agencies):
 	monthly = _resolve_link("Cit Missionary Support Frequency", "frequency", "Monthly")
 	missionaries = [
 		{
-			"title": "Michael & Anna Grant",
-			"photo": "https://randomuser.me/api/portraits/men/52.jpg",
-			"person": people["Michael Grant"],
-			"agency": agencies["Gospel Outreach International"],
-			"country": "Brazil",
-			"geolocation": _point_geojson(-18.25, -43.60),
-			"mission_statement": "Planting churches and training local pastors in rural communities across Brazil.",
+			"title": "Barnabas & Paul",
+			"photo": _get_picture_url(
+				"Breenbergh,_Bartholomeus,_Saints_Paul_and_Barnabas_at_Lystra_(Sacrifice_at_Lystra),_1637.jpg"
+			),
+			"person": people["Barnabas Cyprus"],
+			"agency": agencies["Macedonian Call Missions"],
+			"country": "Cyprus",
+			"geolocation": _point_geojson(34.7754, 32.4245),
+			"mission_statement": "Preaching the word of God across Cyprus, from Salamis to Paphos (Acts 13:4 to 12).",
 			"publish": 1,
 			"sensitive": 0,
 			"support_amount": 200,
 			"support_frequency": monthly,
 			"support_start_date": "2010-01-01",
-			"emails": [{"email_address": "michael.grant@example.com", "email_type": "Home", "is_primary": 1}],
+			"emails": [
+				{"email_address": "barnabas.cyprus@example.com", "email_type": "Home", "is_primary": 1}
+			],
 			"letters": [
 				{
 					"date": _near_date(-21),
@@ -1305,50 +1402,50 @@ def _create_missionaries(people, agencies):
 					"shared_date": _near_date(-14),
 					"content": (
 						"<p>Dear brothers and sisters,</p>"
-						"<p>Greetings from Brazil! It is hard to believe another month has "
-						"passed. The Lord has been faithful in opening doors in the rural "
-						"villages we visited. We held our first Sunday gatherings in two "
-						"new communities, and three families have asked to study Scripture "
-						"with us each week.</p>"
-						"<p>Please continue to pray for the local pastors as they shepherd "
-						"these young believers, and for our family as Anna and the kids "
-						"adjust to the rainy season.</p>"
-						"<p>Grateful for your partnership,<br>Michael and Anna</p>"
+						"<p>Greetings from Paphos! It is hard to believe another month has "
+						"passed. The Lord has been faithful in opening a door of faith in the "
+						"towns we visited (Acts 14:27). We held our first Sunday gatherings in "
+						"two new towns, and even the proconsul has asked to hear the word of "
+						"God (Acts 13:7).</p>"
+						"<p>Please continue to pray for the new believers as they learn to "
+						"follow Jesus, and for us as we sail on to Perga.</p>"
+						"<p>Grateful for your partnership,<br>Barnabas and Paul</p>"
 					),
 				},
 			],
 		},
 		{
-			"title": "Elizabeth Harper",
-			"photo": "https://randomuser.me/api/portraits/women/52.jpg",
-			"person": people["Elizabeth Harper"],
-			"agency": agencies["Faithful Servants Mission Board"],
-			"country": "Japan",
-			"geolocation": _point_geojson(35.6762, 139.6503),
-			"mission_statement": "Teaching English and sharing the Gospel at local community centers in Tokyo.",
+			"title": "Phoebe Cenchreae",
+			"person": people["Phoebe Cenchreae"],
+			"agency": agencies["Macedonian Call Missions"],
+			"country": "Greece",
+			"geolocation": _point_geojson(37.8846, 22.9928),
+			"mission_statement": "Serving the church at Cenchreae near Corinth, a helper of many (Romans 16:1 to 2).",
 			"publish": 1,
 			"sensitive": 0,
 			"support_amount": 150,
 			"support_frequency": monthly,
 			"support_start_date": "2012-06-01",
 			"emails": [
-				{"email_address": "elizabeth.harper@example.com", "email_type": "Home", "is_primary": 1}
+				{"email_address": "phoebe.cenchreae@example.com", "email_type": "Home", "is_primary": 1}
 			],
 		},
 		{
-			"title": "Thomas Reed",
-			"photo": "https://randomuser.me/api/portraits/men/63.jpg",
-			"person": people["Thomas Reed"],
-			"agency": agencies["Gospel Outreach International"],
-			"country": "Kenya",
-			"geolocation": _point_geojson(3.1167, 35.60),
-			"mission_statement": "Providing clean water and biblical education to remote villages in Kenya.",
+			"title": "Thomas Didymus",
+			"photo": _get_picture_url("Thomas_the_Apostle_mosaic.jpg"),
+			"person": people["Thomas Didymus"],
+			"agency": agencies["Harvest Field Mission Board"],
+			"country": "India",
+			"geolocation": _point_geojson(10.1632, 76.6413),
+			"mission_statement": "Teaching new believers in South India to say of Jesus, My Lord and my God (John 20:28).",
 			"publish": 1,
 			"sensitive": 1,
 			"support_amount": 100,
 			"support_frequency": monthly,
 			"support_start_date": "2018-09-01",
-			"emails": [{"email_address": "thomas.reed@example.com", "email_type": "Home", "is_primary": 1}],
+			"emails": [
+				{"email_address": "thomas.didymus@example.com", "email_type": "Home", "is_primary": 1}
+			],
 		},
 	]
 	for m in missionaries:
@@ -1361,10 +1458,10 @@ def _create_missionaries(people, agencies):
 # ---------------------------------------------------------------------------
 
 _FUNDS = [
-	("General", "The primary operating fund for day-to-day church expenses."),
-	("Missions", "Funds designated for supporting missionaries and mission trips."),
-	("Building", "Savings for building maintenance, repairs, and future expansion."),
-	("Benevolence", "Funds set aside to help church members and community members in need."),
+	("General", "The primary operating fund for day-to-day church expenses (1 Corinthians 14:40)."),
+	("Missions", "Supporting the missionaries we send out, as Antioch sent Barnabas and Saul (Acts 13:3)."),
+	("Building", "Savings for building maintenance, repairs and future expansion (Nehemiah 2:18)."),
+	("Benevolence", "Help for church members and neighbors in need, as each one has need (Acts 2:45)."),
 ]
 
 
@@ -1474,21 +1571,21 @@ def _create_collections(people, funds):
 					"amount": 1500,
 					"payment_type": check,
 					"fund": funds["General"],
-					"person": people["Robert Johnson"],
+					"person": people["Abraham Hebron"],
 					"check_number": "1995",
 				},
 				{
 					"amount": 1000,
 					"payment_type": check,
 					"fund": funds["General"],
-					"person": people["James Wilson"],
+					"person": people["Aquila Pontus"],
 					"check_number": "995",
 				},
 				{
 					"amount": 500,
 					"payment_type": check,
 					"fund": funds["General"],
-					"person": people["David Thompson"],
+					"person": people["Boaz Bethlehem"],
 					"check_number": "3995",
 				},
 			],
@@ -1503,28 +1600,28 @@ def _create_collections(people, funds):
 					"amount": 100,
 					"payment_type": check,
 					"fund": funds["General"],
-					"person": people["James Wilson"],
+					"person": people["Aquila Pontus"],
 					"check_number": "1001",
 				},
 				{
 					"amount": 500,
 					"payment_type": check,
 					"fund": funds["Missions"],
-					"person": people["James Wilson"],
+					"person": people["Aquila Pontus"],
 					"check_number": "1001",
 				},
 				{
 					"amount": 375,
 					"payment_type": check,
 					"fund": funds["General"],
-					"person": people["Robert Johnson"],
+					"person": people["Abraham Hebron"],
 					"check_number": "2001",
 				},
 				{
 					"amount": 125,
 					"payment_type": check,
 					"fund": funds["Building"],
-					"person": people["Robert Johnson"],
+					"person": people["Abraham Hebron"],
 					"check_number": "2001",
 				},
 				{
@@ -1538,7 +1635,7 @@ def _create_collections(people, funds):
 					"amount": 30,
 					"payment_type": check,
 					"fund": funds["General"],
-					"person": people["Martha Evans"],
+					"person": people["Naomi Bethlehem"],
 					"check_number": "3001",
 				},
 			],
@@ -1553,14 +1650,14 @@ def _create_collections(people, funds):
 					"amount": 150,
 					"payment_type": check,
 					"fund": funds["General"],
-					"person": people["James Wilson"],
+					"person": people["Aquila Pontus"],
 					"check_number": "1002",
 				},
 				{
 					"amount": 100,
 					"payment_type": check,
 					"fund": funds["Missions"],
-					"person": people["David Thompson"],
+					"person": people["Boaz Bethlehem"],
 					"check_number": "4001",
 				},
 				{
@@ -1574,14 +1671,14 @@ def _create_collections(people, funds):
 					"amount": 50,
 					"payment_type": check,
 					"fund": funds["Benevolence"],
-					"person": people["Rachel Cooper"],
+					"person": people["Lydia Thyatira"],
 					"check_number": "5001",
 				},
 				{
 					"amount": 25,
 					"payment_type": cash,
 					"fund": funds["Missions"],
-					"person": people["Thomas Reed"],
+					"person": people["Thomas Didymus"],
 					"check_number": None,
 				},
 			],
@@ -1762,7 +1859,7 @@ def _create_budget(expense_types):
 # Pledges and forms
 # ---------------------------------------------------------------------------
 
-_PLEDGE_CAMPAIGN = "New Roof"
+_PLEDGE_CAMPAIGN = "Rise Up and Build"
 _FORM = "Membership Class Interest"
 
 
@@ -1778,9 +1875,9 @@ def _create_pledges(people, funds):
 		goal_amount=25000,
 	)
 	for person, amount, frequency in (
-		("Robert Johnson", 1200, "Yearly"),
-		("James Wilson", 500, "One Time"),
-		("David Thompson", 50, "Monthly"),
+		("Abraham Hebron", 1200, "Yearly"),
+		("Aquila Pontus", 500, "One Time"),
+		("Boaz Bethlehem", 50, "Monthly"),
 		("Demo User", 25, "Weekly"),
 	):
 		_insert_if_missing(
@@ -1794,7 +1891,8 @@ def _create_pledges(people, funds):
 
 
 def _create_demo_pledge_gifts(people, funds):
-	"""Two recent gifts from Demo User to the New Roof fund, so the demo login's Pledges page shows progress."""
+	"""Two recent gifts from Demo User to the Rise Up and Build campaign, so the demo login's Pledges page shows
+	progress."""
 	demo = people.get("Demo User")
 	if not demo:
 		return
@@ -1807,7 +1905,7 @@ def _create_demo_pledge_gifts(people, funds):
 			{
 				"doctype": "Cit Collection",
 				"date": date,
-				"notes": "New Roof gift.",
+				"notes": "Rise Up and Build gift.",
 				"expected_total": 25,
 				"donations": [
 					{
@@ -1825,7 +1923,7 @@ def _create_demo_pledge_gifts(people, funds):
 
 
 def _create_form(people):
-	"""A form on the website, and Rachel's answers to it."""
+	"""A form on the website, and Lydia's answers to it."""
 	question_set = _insert_if_missing(
 		"Cit Question Set",
 		{"title": _FORM},
@@ -1844,16 +1942,16 @@ def _create_form(people):
 			{"label": "Questions for the pastor", "fieldname": "questions", "question_type": "Small Text"},
 		],
 	)
-	rachel = frappe.db.get_value(
-		"Cit Person", people["Rachel Cooper"], ["first_name", "last_name"], as_dict=True
+	lydia = frappe.db.get_value(
+		"Cit Person", people["Lydia Thyatira"], ["first_name", "last_name"], as_dict=True
 	)
 	_insert_if_missing(
 		"Cit Form Response",
-		{"question_set": question_set, "person": people["Rachel Cooper"]},
+		{"question_set": question_set, "person": people["Lydia Thyatira"]},
 		question_set=question_set,
-		person=people["Rachel Cooper"],
-		email=get_primary_email("Cit Person", people["Rachel Cooper"]),
-		**rachel,
+		person=people["Lydia Thyatira"],
+		email=get_primary_email("Cit Person", people["Lydia Thyatira"]),
+		**lydia,
 		answers=[
 			{"question": "class_time", "answer": "Sunday after the service"},
 			{"question": "childcare", "answer": "0"},
@@ -1879,46 +1977,46 @@ def _create_prayer_requests(people):
 	}
 	requests = [
 		{
-			"title": "Pastor Wilson's Recovery",
+			"title": "Pastor Aquila's Recovery",
 			"status": _status["Being Prayed For"],
 			"type": _type["Health"],
-			"requestor": people["Sarah Wilson"],
+			"requestor": people["Priscilla Pontus"],
 			"recipient_type": "Cit Person",
-			"recipient": people["James Wilson"],
-			"request": "Please pray for Pastor Wilson as he recovers from knee surgery. He is doing well but needs continued healing. Pray for minimal pain, quick mobility recovery, and wisdom for his medical team.",
+			"recipient": people["Aquila Pontus"],
+			"request": "Please pray for Pastor Aquila as he recovers from knee surgery. He is doing well but needs continued healing. Pray for minimal pain, quick mobility recovery, and wisdom for his medical team.",
 			"urgent": 1,
 		},
 		{
-			"title": "Samuel Brooks' Salvation",
+			"title": "Onesimus' Salvation",
 			"status": _status["Requested"],
 			"type": _type["Salvation"],
-			"requestor": people["Rachel Cooper"],
+			"requestor": people["Lydia Thyatira"],
 			"recipient_type": "Cit Person",
-			"recipient": people["Samuel Brooks"],
-			"request": "Please pray for Samuel, a visitor who has been attending our services for the past month. Pray that he would come to know Jesus Christ as his Lord and Savior, and that the Holy Spirit would open his heart to the Gospel.",
+			"recipient": people["Onesimus Colossae"],
+			"request": "Please pray for Onesimus, a visitor who has been attending our services for the past month. Pray that he would come to know Jesus Christ as his Lord and Savior, and that the Lord would open his heart to the Gospel, as He opened mine (Acts 16:14).",
 			"urgent": 1,
 		},
 		{
 			"title": "Praise: Healthy Grandson",
 			"status": _status["Answered"],
 			"type": _type["Praise"],
-			"requestor": people["Mary Johnson"],
-			"request": "Praise the Lord! Our grandson was born healthy, 7 lbs 8 oz. Mom and baby are doing great. We are so grateful for God's faithfulness and protection through the pregnancy and delivery.",
+			"requestor": people["Sarah Hebron"],
+			"request": "Praise the Lord! Our grandson was born healthy, 7 lbs 8 oz. Mom and baby are doing great. God has made laughter for us (Genesis 21:6), and we are so grateful for His faithfulness and protection through the pregnancy and delivery.",
 		},
 		{
 			"title": "Unspoken Request",
 			"status": _status["Being Prayed For"],
 			"type": _type["Unspoken"],
-			"requestor": people["Martha Evans"],
+			"requestor": people["Naomi Bethlehem"],
 			"visibility": "Private",
 		},
 		{
-			"title": "Lisa Thompson's Medical Tests",
+			"title": "Ruth's Medical Tests",
 			"status": _status["Requested"],
 			"type": _type["Health"],
-			"requestor": people["Lisa Thompson"],
+			"requestor": people["Ruth Bethlehem"],
 			"recipient_type": "Cit Person",
-			"recipient": people["Lisa Thompson"],
+			"recipient": people["Ruth Bethlehem"],
 			"request": "Requesting prayer for upcoming medical tests next week. The doctors want to rule out some concerns, so I'm trusting God for clear results and wisdom for my medical team. Thank you for standing with us in prayer.",
 			"end_date": _near_date(3),
 		},
@@ -1928,25 +2026,25 @@ def _create_prayer_requests(people):
 			"status": _status["Being Prayed For"],
 			"type": _type["Unspoken"],
 			"requestor": people["Demo User"],
-			"request": "Asking for wisdom and patience as I take on new responsibilities at work this month.",
+			"request": "Asking for wisdom and patience as I take on new responsibilities at work this month (James 1:5).",
 			"visibility": "Whole Church",
 			"owner": _DEMO_EMAIL,
 		},
 		# The community prayer list shows these to every member, the demo login included.
 		{
-			"title": "Mission Trip to Guatemala",
+			"title": "Mission Trip to Cyprus",
 			"status": _status["Requested"],
 			"type": _type["Salvation"],
-			"requestor": people["Robert Johnson"],
-			"request": "Our team leaves next month to help build a church in Guatemala. Pray for safe travel, good health and open hearts in the villages we visit.",
+			"requestor": people["Abraham Hebron"],
+			"request": "Our team leaves next month to help Barnabas and Paul build a church in Cyprus. Pray for safe travel, good health and open hearts in the villages we visit.",
 			"visibility": "Whole Church",
 		},
 		{
-			"title": "A New Job for Rachel",
+			"title": "Lydia's New Shop",
 			"status": _status["Being Prayed For"],
 			"type": _type["Unspoken"],
-			"requestor": people["Rachel Cooper"],
-			"request": "I have two interviews this week. Please pray that the Lord would open the right door and give me peace while I wait.",
+			"requestor": people["Lydia Thyatira"],
+			"request": "I open my shop for purple cloth this week. Please pray that the Lord would establish the work of my hands (Psalm 90:17) and give me peace while I wait for customers.",
 			"visibility": "Whole Church",
 		},
 	]
@@ -1983,54 +2081,54 @@ def _create_visitations(people):
 
 	visits = [
 		{
-			"person": people["James Wilson"],
-			"visited_by": people["Robert Johnson"],
+			"person": people["Aquila Pontus"],
+			"visited_by": people["Abraham Hebron"],
 			"visit_date": _near_date(-3),
 			"visit_type": "Hospital",
 			"duration_minutes": 45,
 			"status": "Completed",
 			"follow_up_needed": 1,
-			"notes": "Visited Pastor Wilson at St. Luke's after knee surgery. Spirits good but managing pain. Prayed together. Family present and supportive. Surgeon expects 6 week recovery.",
+			"notes": "Visited Pastor Aquila at St. Luke's after knee surgery. Spirits good but managing pain. Prayed together. Family present and supportive. Surgeon expects 6 week recovery.",
 		},
 		{
-			"person": people["Mary Johnson"],
-			"visited_by": people["Sarah Wilson"],
+			"person": people["Sarah Hebron"],
+			"visited_by": people["Priscilla Pontus"],
 			"visit_date": _near_date(-7),
 			"visit_type": "Homebound",
 			"duration_minutes": 60,
 			"status": "Completed",
 			"follow_up_needed": 0,
-			"notes": "Stopped by to congratulate Mary on her grandson's birth. Shared cookies and coffee. Mary radiant with joy and wanting to share photos. No prayer concerns at this time.",
+			"notes": "Stopped by to congratulate Sarah on her grandson's birth. Shared cookies and coffee. Sarah radiant with joy and wanting to share photos. No prayer concerns at this time.",
 		},
 		{
-			"person": people["Lisa Thompson"],
-			"visited_by": people["Martha Evans"],
+			"person": people["Ruth Bethlehem"],
+			"visited_by": people["Naomi Bethlehem"],
 			"visit_date": _near_date(-1),
 			"visit_type": "Inactive Member",
 			"duration_minutes": 20,
 			"status": "Completed",
 			"follow_up_needed": 1,
-			"notes": "Called Lisa about upcoming medical tests next week. Anxious but trusting. Prayed with her over the phone. Will check in after results come back.",
+			"notes": "Called Ruth about upcoming medical tests next week. Anxious but trusting. Prayed with her over the phone. Will check in after results come back.",
 		},
 		{
-			"person": people["Samuel Brooks"],
-			"visited_by": people["Rachel Cooper"],
+			"person": people["Onesimus Colossae"],
+			"visited_by": people["Lydia Thyatira"],
 			"visit_date": _near_date(-10),
 			"visit_type": "First Time Guest",
 			"duration_minutes": 30,
 			"status": "Completed",
 			"follow_up_needed": 1,
-			"notes": "First-time follow-up call. Samuel has been attending for a month. Asked about his background, family, and questions about the church. Open to learning more. Invited him to coffee next week.",
+			"notes": "First-time follow-up call. Onesimus has been attending for a month. Asked about his background, family, and questions about the church. Open to learning more. Invited him to coffee next week.",
 		},
 		{
-			"person": people["Martha Evans"],
-			"visited_by": people["Sarah Wilson"],
+			"person": people["Naomi Bethlehem"],
+			"visited_by": people["Priscilla Pontus"],
 			"visit_date": _near_date(-14),
 			"visit_type": "Bereavement",
 			"duration_minutes": 90,
 			"status": "Completed",
 			"follow_up_needed": 1,
-			"notes": "Visit following Martha's sister's passing last week. Long conversation, much grief but anchored in hope. Brought casserole. Family gathering for memorial next month. Will continue to check in weekly for the next several weeks.",
+			"notes": "Visit following Naomi's sister's passing last week. Long conversation, much grief but anchored in hope. Brought casserole. Family gathering for memorial next month. Will continue to check in weekly for the next several weeks.",
 		},
 	]
 
@@ -2061,20 +2159,20 @@ def _create_care_assignments(people):
 
 	assignments = [
 		{
-			"person": people["Samuel Brooks"],
-			"deacon": people["Robert Johnson"],
+			"person": people["Onesimus Colossae"],
+			"deacon": people["Abraham Hebron"],
 			"start_date": _near_date(-180),
 			"notes": "New attendee, assigned for follow-up and integration.",
 		},
 		{
-			"person": people["Lisa Thompson"],
-			"deacon": people["Robert Johnson"],
+			"person": people["Ruth Bethlehem"],
+			"deacon": people["Abraham Hebron"],
 			"start_date": _near_date(-90),
 			"notes": "Ongoing health concerns; regular check-ins.",
 		},
 		{
-			"person": people["Michael Grant"],
-			"deacon": people["David Thompson"],
+			"person": people["Barnabas Cyprus"],
+			"deacon": people["Boaz Bethlehem"],
 			"start_date": _near_date(-365),
 			"end_date": _near_date(-30),
 			"notes": "Care season concluded. Doing well.",
@@ -2101,7 +2199,7 @@ def _create_care_requests(people):
 
 	requests = [
 		{
-			"person": people["Samuel Brooks"],
+			"person": people["Onesimus Colossae"],
 			"submitted_on": _near_date(-5),
 			"category": "Meal Help",
 			"urgency": "Medium",
@@ -2110,7 +2208,7 @@ def _create_care_requests(people):
 			"preferred_contact": "Phone",
 		},
 		{
-			"person": people["Lisa Thompson"],
+			"person": people["Ruth Bethlehem"],
 			"submitted_on": _near_date(-2),
 			"category": "Hospital",
 			"urgency": "High",
@@ -2119,16 +2217,16 @@ def _create_care_requests(people):
 			"preferred_contact": "In Person",
 		},
 		{
-			"person": people["Elizabeth Harper"],
+			"person": people["Phoebe Cenchreae"],
 			"submitted_on": _near_date(-1),
 			"category": "Financial",
 			"urgency": "Urgent",
 			"status": "Requested",
-			"description": "Behind on rent after a job loss. Requesting benevolence assistance.",
+			"description": "Behind on rent after her mission support fell short. Requesting benevolence assistance.",
 			"preferred_contact": "Email",
 		},
 		{
-			"person": people["Michael Grant"],
+			"person": people["Barnabas Cyprus"],
 			"submitted_on": _near_date(-20),
 			"category": "Grief",
 			"urgency": "Medium",
@@ -2177,8 +2275,8 @@ def _create_counseling_cases(people):
 
 	cases = [
 		{
-			"person": people["Robert Johnson"],
-			"counselor": people["James Wilson"],
+			"person": people["Abraham Hebron"],
+			"counselor": people["Aquila Pontus"],
 			"start_date": _near_date(-60),
 			"status": "Active",
 			"case_type": "Marriage",
@@ -2186,21 +2284,21 @@ def _create_counseling_cases(people):
 			"sessions": [
 				{
 					"session_date": _near_date(-60),
-					"counselor": people["James Wilson"],
+					"counselor": people["Aquila Pontus"],
 					"duration_minutes": 60,
 					"notes": "Intake session. Discussed goals and communication patterns.",
 				},
 				{
 					"session_date": _near_date(-30),
-					"counselor": people["James Wilson"],
+					"counselor": people["Aquila Pontus"],
 					"duration_minutes": 50,
 					"notes": "Reviewed homework; good progress on active listening.",
 				},
 			],
 		},
 		{
-			"person": people["Michael Grant"],
-			"counselor": people["Robert Johnson"],
+			"person": people["Barnabas Cyprus"],
+			"counselor": people["Abraham Hebron"],
 			"start_date": _near_date(-25),
 			"status": "Active",
 			"case_type": "Grief",
@@ -2208,15 +2306,15 @@ def _create_counseling_cases(people):
 			"sessions": [
 				{
 					"session_date": _near_date(-25),
-					"counselor": people["Robert Johnson"],
+					"counselor": people["Abraham Hebron"],
 					"duration_minutes": 45,
 					"notes": "First session. Created space to share and pray together.",
 				},
 			],
 		},
 		{
-			"person": people["Elizabeth Harper"],
-			"counselor": people["James Wilson"],
+			"person": people["Phoebe Cenchreae"],
+			"counselor": people["Aquila Pontus"],
 			"start_date": _near_date(-200),
 			"status": "Closed",
 			"case_type": "Financial",
@@ -2225,13 +2323,13 @@ def _create_counseling_cases(people):
 			"sessions": [
 				{
 					"session_date": _near_date(-200),
-					"counselor": people["James Wilson"],
+					"counselor": people["Aquila Pontus"],
 					"duration_minutes": 60,
 					"notes": "Built a household budget and a debt-reduction plan.",
 				},
 				{
 					"session_date": _near_date(-150),
-					"counselor": people["James Wilson"],
+					"counselor": people["Aquila Pontus"],
 					"duration_minutes": 40,
 					"notes": "Follow-up; on track. Closed case with encouragement.",
 				},
@@ -2254,22 +2352,22 @@ def _create_counseling_cases(people):
 
 def _create_member_transfers(people):
 	"""Create two sample member transfers: one in, one out."""
-	pastor = people.get("James Wilson")
+	pastor = people.get("Aquila Pontus")
 	transfers = [
 		{
-			"person": people.get("Martha Evans"),
+			"person": people.get("Naomi Bethlehem"),
 			"direction": "In",
 			"letter_date": _near_date(-120),
-			"other_church": "Grace Baptist Church",
+			"other_church": "Church at Jerusalem",
 			"approved_by": pastor,
 			"status": "Confirmed",
-			"notes": "Transferred in from Grace Baptist Church. Letter received and confirmed.",
+			"notes": "Transferred in from the Church at Jerusalem. Letter received and confirmed.",
 		},
 		{
-			"person": people.get("Thomas Reed"),
+			"person": people.get("Thomas Didymus"),
 			"direction": "Out",
 			"letter_date": _near_date(-45),
-			"other_church": "First Community Church",
+			"other_church": "Church at Ephesus",
 			"approved_by": pastor,
 			"status": "Letter Issued",
 			"notes": "Family relocating out of state. Letter of transfer issued.",
@@ -2296,18 +2394,18 @@ def _create_alms_requests(people):
 		{
 			"status": "Pending",
 			"recipient_type": "Cit Person",
-			"recipient": people["Samuel Brooks"],
-			"requestor": people["Martha Evans"],
+			"recipient": people["Onesimus Colossae"],
+			"requestor": people["Naomi Bethlehem"],
 			"amount": 200,
-			"description": "Samuel recently lost his job and is behind on his electric bill. Requesting assistance to help cover the cost.",
+			"description": "Onesimus recently lost his job and is behind on his electric bill. Requesting assistance to help cover the cost.",
 		},
 		{
 			"status": "Approved",
 			"recipient_type": "Cit Person",
-			"recipient": people["Rachel Cooper"],
-			"requestor": people["Rachel Cooper"],
+			"recipient": people["Lydia Thyatira"],
+			"requestor": people["Lydia Thyatira"],
 			"amount": 150,
-			"description": "Unexpected car repair needed to get to work. Requesting help with the repair bill.",
+			"description": "Unexpected repair to the van that takes my cloth to market. Requesting help with the repair bill.",
 		},
 		{
 			# The demo portal login shows this request on its Benevolence page.
@@ -2377,7 +2475,7 @@ def _create_events(sign_up_items, funds):
 			"start_date": _near_date(3),
 			"start_time": "19:00:00",
 			"end_time": "20:00:00",
-			"description": "Weekly prayer meeting, a time to bring our requests before the Lord together.",
+			"description": "Weekly prayer meeting, a time to bring our requests before the Lord together (Philippians 4:6).",
 			"allow_sign_ups": 0,
 			"publish": 1,
 		},
@@ -2396,7 +2494,7 @@ def _create_events(sign_up_items, funds):
 			"type": _ft["Communion"],
 			"start_date": _near_date(14),
 			"all_day": 1,
-			"description": "Annual church picnic at Riverside Park. Bring a dish to share!",
+			"description": "Annual church picnic at Shiloh Park. Bring a dish to share!",
 			"allow_sign_ups": 1,
 			"publish": 1,
 			"table_cxhh": [
@@ -2414,7 +2512,7 @@ def _create_events(sign_up_items, funds):
 			"start_date": _near_date(21),
 			"end_date": _near_date(23),
 			"all_day": 1,
-			"description": "A weekend at Lake Springfield Camp with Bible teaching, games and campfire worship.",
+			"description": "A weekend at Camp Galilee with Bible teaching, games and campfire worship.",
 			"allow_sign_ups": 1,
 			"publish": 1,
 			"capacity": 60,
@@ -2483,7 +2581,7 @@ def _create_event_sign_ups(people, sign_up_items):
 	sign_ups = [
 		{
 			"event": picnic,
-			"person": people["James Wilson"],
+			"person": people["Aquila Pontus"],
 			"attending": 1,
 			"items": [
 				{"item": sign_up_items["Drinks"], "quantity_needed": 2},
@@ -2491,7 +2589,7 @@ def _create_event_sign_ups(people, sign_up_items):
 		},
 		{
 			"event": picnic,
-			"person": people["Sarah Wilson"],
+			"person": people["Priscilla Pontus"],
 			"attending": 1,
 			"items": [
 				{"item": sign_up_items["Desserts"], "quantity_needed": 1},
@@ -2499,7 +2597,7 @@ def _create_event_sign_ups(people, sign_up_items):
 		},
 		{
 			"event": picnic,
-			"person": people["Robert Johnson"],
+			"person": people["Abraham Hebron"],
 			"attending": 1,
 			"items": [
 				{"item": sign_up_items["Snacks"], "quantity_needed": 1},
@@ -2507,7 +2605,7 @@ def _create_event_sign_ups(people, sign_up_items):
 		},
 		{
 			"event": picnic,
-			"person": people["Mary Johnson"],
+			"person": people["Sarah Hebron"],
 			"attending": 1,
 			"items": [
 				{"item": sign_up_items["Paper Products"], "quantity_needed": 1},
@@ -2515,7 +2613,7 @@ def _create_event_sign_ups(people, sign_up_items):
 		},
 		{
 			"event": picnic,
-			"person": people["David Thompson"],
+			"person": people["Boaz Bethlehem"],
 			"attending": 1,
 			"items": [
 				{"item": sign_up_items["Setup/Cleanup"], "quantity_needed": 1},
@@ -2523,7 +2621,7 @@ def _create_event_sign_ups(people, sign_up_items):
 		},
 		{
 			"event": picnic,
-			"person": people["Lisa Thompson"],
+			"person": people["Ruth Bethlehem"],
 			"attending": 1,
 			"items": [
 				{"item": sign_up_items["Serving"], "quantity_needed": 1},
@@ -2531,7 +2629,7 @@ def _create_event_sign_ups(people, sign_up_items):
 		},
 		{
 			"event": picnic,
-			"person": people["Martha Evans"],
+			"person": people["Naomi Bethlehem"],
 			"attending": 1,
 			"items": [
 				{"item": sign_up_items["Snacks"], "quantity_needed": 1},
@@ -2540,7 +2638,7 @@ def _create_event_sign_ups(people, sign_up_items):
 		},
 		{
 			"event": picnic,
-			"person": people["Rachel Cooper"],
+			"person": people["Lydia Thyatira"],
 			"attending": 1,
 			"items": [
 				{"item": sign_up_items["Desserts"], "quantity_needed": 1},
@@ -2592,8 +2690,8 @@ def _create_paid_sign_ups(people):
 	"""Two households signed up for Family Camp and paid at the office, one with the family discount code."""
 	camp = frappe.db.get_value("Cit Event", {"event_name": _FAMILY_CAMP}, "name")
 	sign_ups = [
-		("David Thompson", [("Lisa Thompson", "Adult"), ("Noah Thompson", "Child")], "FAMILY10"),
-		("James Wilson", [("Sarah Wilson", "Adult")], None),
+		("Boaz Bethlehem", [("Ruth Bethlehem", "Adult"), ("Obed Bethlehem", "Child")], "FAMILY10"),
+		("Aquila Pontus", [("Priscilla Pontus", "Adult")], None),
 	]
 	for registrant, others, code in sign_ups:
 		if frappe.db.exists("Cit Event Sign-Up", {"event": camp, "person": people[registrant]}):
@@ -2620,12 +2718,12 @@ def _create_event_check_ins(people):
 		return
 	event_doc = frappe.get_doc("Cit Event", event)
 	check_in_people = [
-		"James Wilson",
-		"Sarah Wilson",
-		"Robert Johnson",
-		"Mary Johnson",
-		"David Thompson",
-		"Martha Evans",
+		"Aquila Pontus",
+		"Priscilla Pontus",
+		"Abraham Hebron",
+		"Sarah Hebron",
+		"Boaz Bethlehem",
+		"Naomi Bethlehem",
 		"Demo User",
 	]
 	for key in check_in_people:
@@ -2660,7 +2758,7 @@ def _create_past_sunday_attendance(people):
 		return
 	attenders = [
 		people.get(key)
-		for key in ("Demo User", "James Wilson", "Sarah Wilson", "Robert Johnson", "Mary Johnson")
+		for key in ("Demo User", "Aquila Pontus", "Priscilla Pontus", "Abraham Hebron", "Sarah Hebron")
 	]
 	attenders = [p for p in attenders if p]
 	for days_ago in (7, 14):
@@ -2810,7 +2908,7 @@ def _create_sermons(people, series_refs=None, handout=None):
 	sermons = [
 		{
 			"title": "The Good Shepherd",
-			"prepared_by": people["James Wilson"],
+			"prepared_by": people["Aquila Pontus"],
 			"publish": 1,
 			"sermon_date": _near_date(-14),
 			"media_url": "https://lets.church/media/sample-the-good-shepherd",
@@ -2834,12 +2932,12 @@ def _create_sermons(people, series_refs=None, handout=None):
 				{"slide_type": "Cit Belief", "slide": belief("God")},
 				{
 					"slide_type": "Cit Person",
-					"slide": people.get("Sarah Wilson"),
-					"notes": "<p>Pause to pray for Sarah and others recovering this week.</p>",
+					"slide": people.get("Priscilla Pontus"),
+					"notes": "<p>Pause to pray for Priscilla and others recovering this week.</p>",
 				},
 				{
 					"slide_type": "Cit Missionary",
-					"slide": missionary("Michael & Anna Grant"),
+					"slide": missionary("Barnabas & Paul"),
 					"notes": "<p>Remind the congregation that the Shepherd cares for sheep across the world.</p>",
 				},
 				{"scripture": "John 3:16", "translation": translation},
@@ -2847,7 +2945,7 @@ def _create_sermons(people, series_refs=None, handout=None):
 		},
 		{
 			"title": "Walking by Faith",
-			"prepared_by": people["James Wilson"],
+			"prepared_by": people["Aquila Pontus"],
 			"publish": 1,
 			"sermon_date": _near_date(-7),
 			"media_url": "https://lets.church/media/sample-walking-by-faith",
@@ -2866,16 +2964,16 @@ def _create_sermons(people, series_refs=None, handout=None):
 				{"slide_type": "Cit Belief", "slide": belief("Salvation")},
 				{
 					"slide_type": "Cit Missionary",
-					"slide": missionary("Elizabeth Harper"),
-					"notes": "<p>Elizabeth's story is a living example of stepping out in faith.</p>",
+					"slide": missionary("Phoebe Cenchreae"),
+					"notes": "<p>Phoebe's story is a living example of stepping out in faith.</p>",
 				},
-				{"slide_type": "Cit Person", "slide": people.get("David Thompson")},
+				{"slide_type": "Cit Person", "slide": people.get("Boaz Bethlehem")},
 				{"scripture": "Philippians 4:13"},
 			],
 		},
 		{
 			"title": "The Power of Prayer",
-			"prepared_by": people["Robert Johnson"],
+			"prepared_by": people["Abraham Hebron"],
 			"publish": 1,
 			"sermon_date": _near_date(-21),
 			"notes": (
@@ -2893,12 +2991,12 @@ def _create_sermons(people, series_refs=None, handout=None):
 				{"slide_type": "Cit Belief", "slide": belief("The Bible")},
 				{
 					"slide_type": "Cit Person",
-					"slide": people.get("Mary Johnson"),
-					"notes": "<p>Invite Mary to share her recent answered prayer.</p>",
+					"slide": people.get("Sarah Hebron"),
+					"notes": "<p>Invite Sarah to share her recent answered prayer.</p>",
 				},
 				{
 					"slide_type": "Cit Missionary",
-					"slide": missionary("Thomas Reed"),
+					"slide": missionary("Thomas Didymus"),
 					"notes": "<p>Sensitive: share only the prayer points, not the field.</p>",
 				},
 				{"scripture": "John 3:16", "translation": translation},
@@ -3020,38 +3118,38 @@ def _create_groups(people, group_roles):
 	groups = [
 		{
 			"group_name": "Worship Team",
-			"description": "Musicians and singers who lead the congregation in worship each Sunday.",
+			"description": "Musicians and singers who lead the congregation in worship each Sunday (1 Chronicles 15:16).",
 			"members": [
-				{"person": people["James Wilson"], "group_role": group_roles["Leader"]},
-				{"person": people["Rachel Cooper"], "group_role": group_roles["Member"]},
-				{"person": people["Thomas Reed"], "group_role": group_roles["Member"]},
+				{"person": people["Aquila Pontus"], "group_role": group_roles["Leader"]},
+				{"person": people["Lydia Thyatira"], "group_role": group_roles["Member"]},
+				{"person": people["Thomas Didymus"], "group_role": group_roles["Member"]},
 			],
 		},
 		{
 			"group_name": "Men's Bible Study",
-			"description": "A weekly men's group studying through the book of Romans.",
+			"description": "A weekly men's group studying through the book of Romans, searching the Scriptures daily (Acts 17:11).",
 			"group_type": "Small Group",
 			"public": 1,
 			"show_in_portal": 1,
 			"requires_approval": 1,
 			"members": [
-				{"person": people["Robert Johnson"], "group_role": group_roles["Leader"]},
-				{"person": people["David Thompson"], "group_role": group_roles["Member"]},
-				{"person": people["Michael Grant"], "group_role": group_roles["Member"]},
+				{"person": people["Abraham Hebron"], "group_role": group_roles["Leader"]},
+				{"person": people["Boaz Bethlehem"], "group_role": group_roles["Member"]},
+				{"person": people["Barnabas Cyprus"], "group_role": group_roles["Member"]},
 				{"person": people["Demo User"], "group_role": group_roles["Member"]},
 			],
 		},
 		{
 			"group_name": "Building Committee",
-			"description": "Oversees building maintenance, repairs, and future expansion projects.",
+			"description": "Oversees building maintenance, repairs and future expansion projects (Nehemiah 2:18).",
 			"members": [
-				{"person": people["David Thompson"], "group_role": group_roles["Leader"]},
-				{"person": people["Martha Evans"], "group_role": group_roles["Member"]},
+				{"person": people["Boaz Bethlehem"], "group_role": group_roles["Leader"]},
+				{"person": people["Naomi Bethlehem"], "group_role": group_roles["Member"]},
 			],
 		},
 		{
 			"group_name": "Children's Church",
-			"description": "Bible lessons and songs for children during the Sunday sermon.",
+			"description": "Bible lessons and songs for children during the Sunday sermon (Mark 10:14).",
 			"group_type": "Class",
 			# Every leader needs a cleared Child Safety Training before they are added.
 			"needs_background_check": 1,
@@ -3059,17 +3157,17 @@ def _create_groups(people, group_roles):
 			"required_checks": [{"check_type": CHILD_SAFETY_TRAINING}],
 			"block_without_checks": 1,
 			"members": [
-				{"person": people["Lisa Thompson"], "group_role": group_roles["Leader"]},
-				{"person": people["Noah Thompson"], "group_role": group_roles["Member"]},
+				{"person": people["Ruth Bethlehem"], "group_role": group_roles["Leader"]},
+				{"person": people["Obed Bethlehem"], "group_role": group_roles["Member"]},
 			],
 		},
 		{
 			"group_name": _NEWCOMERS_CLASS,
-			"description": "A four-week class for new people about what the church believes and how to get involved.",
+			"description": "A four-week class for new people about what the church believes and how to get involved (Acts 18:26).",
 			"group_type": "Class",
 			"public": 1,
 			"show_in_portal": 1,
-			"members": [{"person": people["James Wilson"], "group_role": group_roles["Leader"]}],
+			"members": [{"person": people["Aquila Pontus"], "group_role": group_roles["Leader"]}],
 		},
 	]
 	refs = {}
@@ -3089,11 +3187,11 @@ def _create_groups(people, group_roles):
 
 
 def _create_background_checks(people):
-	"""Lisa finished the child safety course, so she may lead Children's Church."""
+	"""Ruth finished the child safety course, so she may lead Children's Church."""
 	_insert_if_missing(
 		"Cit Background Check",
-		{"person": people["Lisa Thompson"], "check_type": CHILD_SAFETY_TRAINING},
-		person=people["Lisa Thompson"],
+		{"person": people["Ruth Bethlehem"], "check_type": CHILD_SAFETY_TRAINING},
+		person=people["Ruth Bethlehem"],
 		check_type=CHILD_SAFETY_TRAINING,
 		status="Cleared",
 		requested_on=_near_date(-45),
@@ -3102,18 +3200,18 @@ def _create_background_checks(people):
 
 
 def _create_group_join_request(people, groups):
-	"""Samuel asked to join the Men's Bible Study, which approves each new member."""
+	"""Onesimus asked to join the Men's Bible Study, which approves each new member."""
 	_insert_if_missing(
 		"Cit Group Join Request",
-		{"person": people["Samuel Brooks"], "group": groups["Men's Bible Study"]},
-		person=people["Samuel Brooks"],
+		{"person": people["Onesimus Colossae"], "group": groups["Men's Bible Study"]},
+		person=people["Onesimus Colossae"],
 		group=groups["Men's Bible Study"],
 		message="I have been reading Romans on my own and would like to study it with others.",
 	)
 
 
 def _create_group_meetings(groups):
-	"""A meeting in the next week for two groups, so the portal's week of James and the demo login is not empty."""
+	"""A meeting in the next week for two groups, so the portal's week of Aquila and the demo login is not empty."""
 	group_meeting = _resolve_link("Cit Event Type", "type", "Group Meeting")
 	meetings = (
 		("Worship Team Rehearsal", "Worship Team", 2, "19:00:00", "20:30:00"),
@@ -3283,50 +3381,50 @@ def _create_prayers(people):
 	# Look up Prayer Request names by their unique attributes
 	# type field stores hash names, so resolve first
 	_prt = {t: _resolve_link("Cit Prayer Request Type", "type", t) for t in ("Health", "Salvation", "Praise")}
-	pr_wilson = frappe.db.get_value(
+	pr_aquila = frappe.db.get_value(
 		"Cit Prayer Request",
-		{"requestor": people["Sarah Wilson"], "type": _prt["Health"]},
+		{"requestor": people["Priscilla Pontus"], "type": _prt["Health"]},
 		"name",
 	)
-	pr_samuel = frappe.db.get_value(
+	pr_onesimus = frappe.db.get_value(
 		"Cit Prayer Request",
-		{"requestor": people["Rachel Cooper"], "type": _prt["Salvation"]},
+		{"requestor": people["Lydia Thyatira"], "type": _prt["Salvation"]},
 		"name",
 	)
 	pr_praise = frappe.db.get_value(
 		"Cit Prayer Request",
-		{"requestor": people["Mary Johnson"], "type": _prt["Praise"]},
+		{"requestor": people["Sarah Hebron"], "type": _prt["Praise"]},
 		"name",
 	)
 
 	prayers = [
 		{
-			"person": people["James Wilson"],
+			"person": people["Aquila Pontus"],
 			"content": (
 				"Heavenly Father, we come before You this Lord's Day morning with "
 				"grateful hearts. We lift up those among us who are hurting, those "
 				"facing illness, loss, and uncertainty. Grant them Your peace and "
-				"healing. We pray for Samuel, that You would draw him to Yourself. "
+				"healing. We pray for Onesimus, that You would draw him to Yourself. "
 				"In Jesus' name, Amen."
 			),
 			"topics": [
 				{
 					"topic_type": "Cit Prayer Request",
-					"topic": pr_wilson,
-					"prayer": "Prayed for Pastor Wilson's recovery from knee surgery.",
+					"topic": pr_aquila,
+					"prayer": "Prayed for Pastor Aquila's recovery from knee surgery.",
 				},
 				{
 					"topic_type": "Cit Prayer Request",
-					"topic": pr_samuel,
-					"prayer": "Prayed for Samuel Brooks' salvation.",
+					"topic": pr_onesimus,
+					"prayer": "Prayed for Onesimus' salvation.",
 				},
 			],
 		},
 		{
-			"person": people["Robert Johnson"],
+			"person": people["Abraham Hebron"],
 			"content": (
 				"Lord, we gather midweek to seek Your face. We thank You for "
-				"answered prayers, for the safe arrival of the Johnsons' grandson. "
+				"answered prayers, for the safe arrival of Abraham and Sarah's grandson. "
 				"We ask for Your guidance as our church considers the building "
 				"expansion project. Give wisdom to the committee and provide the "
 				"resources according to Your will. Amen."
@@ -3529,13 +3627,13 @@ def _create_church_assets(locations):
 
 def _create_equipment_loan(people):
 	"""The projector is out on loan: an approved booking of equipment only, already checked out."""
-	purpose = "Youth movie night at the Wilsons' home"
+	purpose = "Youth movie night at the Pontus home"
 	if frappe.db.exists("Cit Room Booking", {"purpose": purpose}):
 		return
 	frappe.get_doc(
 		{
 			"doctype": "Cit Room Booking",
-			"requester": people["Sarah Wilson"],
+			"requester": people["Priscilla Pontus"],
 			"purpose": purpose,
 			"assets": [{"asset": frappe.db.get_value("Cit Asset", {"title": "Epson Projector"}, "name")}],
 			"start_datetime": _near_datetime(-1, "17:00:00"),
@@ -3626,7 +3724,7 @@ def _create_church_tasks(people):
 			"task_type": "Work Order",
 			"status": "Open",
 			"asset": frappe.db.get_value("Cit Asset", {"title": "15-Passenger Van"}, "name"),
-			"requester": people["David Thompson"],
+			"requester": people["Boaz Bethlehem"],
 			"due_date": _near_datetime(10),
 			"notes": "<p>The front tires are below the safe tread depth. Replace them before the next youth trip.</p>",
 		},
@@ -3650,28 +3748,28 @@ def _create_church_tasks(people):
 
 
 def _create_assignments(people):
-	"""Assign sample records to Mary and to whoever loads the sample data, so the
+	"""Assign sample records to Sarah and to whoever loads the sample data, so the
 	Summary's "My Assignments" list has something in it. Deleting a record
 	deletes its assignments."""
 	assignments = [
 		(
 			"Cit Alms Request",
-			{"recipient": people["Samuel Brooks"], "status": "Pending"},
-			"Review Samuel's request for help with his electric bill.",
+			{"recipient": people["Onesimus Colossae"], "status": "Pending"},
+			"Review Onesimus' request for help with his electric bill.",
 			"High",
 			1,
 		),
 		(
 			"Cit Person",
-			{"name": people["Samuel Brooks"]},
-			"Invite Samuel to lunch after Sunday service.",
+			{"name": people["Onesimus Colossae"]},
+			"Invite Onesimus to lunch after Sunday service.",
 			"Medium",
 			3,
 		),
 		(
 			"Cit Prayer Request",
-			{"title": "Lisa Thompson's Medical Tests"},
-			"Call Lisa to ask how her medical tests went.",
+			{"title": "Ruth's Medical Tests"},
+			"Call Ruth to ask how her medical tests went.",
 			"Medium",
 			4,
 		),
@@ -3709,28 +3807,28 @@ def _create_vendors(expense_types):
 	"""Create sample vendors used for church expenses."""
 	vendors = [
 		{
-			"vendor_name": "City Power & Light",
+			"vendor_name": "Siloam Power & Water",
 			"is_business": 1,
 			"default_expense_type": expense_types.get("Utilities"),
-			"email": "billing@citypower.example.com",
+			"email": "billing@siloam.example.com",
 			"phone": "+1 202-555-1010",
-			"notes": "Monthly electricity and gas service.",
+			"notes": "Monthly electricity and water service (John 9:7).",
 		},
 		{
-			"vendor_name": "Grace Print & Mail",
+			"vendor_name": "Baruch Print & Mail",
 			"is_business": 1,
 			"default_expense_type": expense_types.get("Office Supplies"),
-			"email": "orders@graceprint.example.com",
+			"email": "orders@baruchprint.example.com",
 			"phone": "+1 202-555-1020",
-			"notes": "Bulletins, mailers, and office supplies.",
+			"notes": "Bulletins, mailers and office supplies, written as carefully as a scroll (Jeremiah 36:4).",
 		},
 		{
-			"vendor_name": "Faithful Facilities Co.",
+			"vendor_name": "Bezalel Building Services",
 			"is_business": 1,
 			"default_expense_type": expense_types.get("Maintenance"),
-			"email": "service@faithfulfacilities.example.com",
+			"email": "service@bezalel.example.com",
 			"phone": "+1 202-555-1030",
-			"notes": "HVAC and general building maintenance.",
+			"notes": "HVAC and general building maintenance, with skill in every craft (Exodus 31:3).",
 		},
 	]
 	for v in vendors:
@@ -3738,34 +3836,38 @@ def _create_vendors(expense_types):
 
 
 def _create_meeting_minutes(people):
-	"""Create a sample board meeting minutes record with attendees."""
-	if frappe.db.exists("Cit Meeting Minutes", {"title": "Deacon Board Meeting"}):
+	"""Create a sample church council minutes record with attendees."""
+	if frappe.db.exists("Cit Meeting Minutes", {"title": "Church Council Meeting"}):
 		return
 	attendees = []
 	for key, role in (
-		("James Wilson", "Pastor"),
-		("Robert Johnson", "Elder"),
-		("David Thompson", "Deacon"),
-		("Martha Evans", "Secretary"),
+		("Aquila Pontus", "Pastor"),
+		("Abraham Hebron", "Elder"),
+		("Boaz Bethlehem", "Deacon"),
+		("Naomi Bethlehem", "Secretary"),
 	):
 		if people.get(key):
 			attendees.append({"person": people[key], "role": role})
 	frappe.get_doc(
 		{
 			"doctype": "Cit Meeting Minutes",
-			"title": "Deacon Board Meeting",
+			"title": "Church Council Meeting",
 			"meeting_date": _near_date(-5),
 			"status": "Approved",
-			"recorded_by": people.get("Martha Evans"),
+			"recorded_by": people.get("Naomi Bethlehem"),
 			"approved_on": _near_date(-3),
 			"attendees": attendees,
 			"minutes": (
 				"<h3>Agenda</h3>"
 				"<ol><li>Opening prayer</li><li>Treasurer's report</li>"
-				"<li>Benevolence requests</li><li>Upcoming events</li></ol>"
+				"<li>Benevolence requests</li><li>Church discipline</li><li>Upcoming events</li></ol>"
 				"<h3>Decisions</h3>"
-				"<p>Approved the benevolence request for the Brooks family. "
+				"<p>Approved Lydia's benevolence request for her van repair. "
 				"Scheduled the annual church picnic for next month.</p>"
+				"<p>Simon Magus offered money for the gift of God and did not repent when the "
+				"elders went to him (Acts 8:18 to 23). Following Matthew 18:15 to 17, the church "
+				"removed him from membership. We keep praying for him and will welcome him back "
+				"when he repents.</p>"
 			),
 		}
 	).insert(ignore_permissions=True)
@@ -3790,16 +3892,78 @@ def _create_bulletin():
 			"event": event,
 			"publish": 1,
 			"share_announcements": 1,
-			"welcome": "<p>Welcome! If this is your first visit, please fill in a connection card.</p>",
+			"welcome": (
+				"<p>Welcome! Like the disciples at Antioch, we are glad to be called Christians (Acts 11:26). "
+				"If this is your first visit, please fill in a connection card.</p>"
+			),
 			"announcements": (
 				"<ul>"
 				"<li>Family Camp sign-ups close in two weeks. Use the code FAMILY10 for a family discount.</li>"
-				"<li>The New Roof campaign has started. Pledge cards are at the welcome desk.</li>"
+				"<li>The Rise Up and Build campaign for a new roof has started (Nehemiah 2:18). "
+				"Pledge cards are at the welcome desk.</li>"
 				"<li>The next membership class starts soon. Tell us on the Membership Class Interest form.</li>"
 				"</ul>"
 			),
 		}
 	).insert(ignore_permissions=True)
+
+
+def _refuse_beside_the_earlier_sample_data():
+	"""Refuse to load while the earlier sample data is here, because its loans and logins clash with these."""
+	if frappe.db.exists("User", {"name": ["in", _EARLIER_LOGINS]}):
+		frappe.throw(
+			_(
+				"This site still has the earlier sample data. Click Delete All Data on the Sample Data page "
+				"first, then create the sample data again."
+			)
+		)
+
+
+def _name_the_church():
+	"""Name the starter church after the church at Antioch, and keep a name that the church gave itself."""
+	church = get_root_church()
+	if _get_church_names(church) == _STARTER_CHURCH and not _is_taken(_SAMPLE_CHURCH):
+		_rename_church(church, _SAMPLE_CHURCH)
+
+
+def _restore_church_name():
+	"""Give the starter church its name back, unless the church renamed it since the sample data did."""
+	church = get_root_church()
+	if _get_church_names(church) == _SAMPLE_CHURCH and not _is_taken(_STARTER_CHURCH):
+		_rename_church(church, _STARTER_CHURCH)
+
+
+def _is_taken(names):
+	"""Whether a church already has the name or the abbreviation of *names*."""
+	church_name, abbreviation = names
+	return bool(
+		frappe.db.exists("Cit Church", {"church_name": church_name})
+		or frappe.db.exists("Cit Church", {"abbreviation": abbreviation})
+	)
+
+
+def _delete_sample_addresses():
+	"""Delete the sample homes. Address is shared with the church and other records, so only these go."""
+	_delete_docs("Address", {"address_title": ["in", [*_HOME_ADDRESSES, *_EARLIER_HOME_ADDRESSES]]})
+
+
+def _get_church_names(church):
+	"""(church name, abbreviation) of *church*."""
+	return tuple(frappe.db.get_value("Cit Church", church, ["church_name", "abbreviation"]))
+
+
+def _rename_church(church, names):
+	"""Give *church* the name and abbreviation *names*, without a save, so a delete can put the old ones back."""
+	church_name, abbreviation = names
+	frappe.db.set_value(
+		"Cit Church",
+		church,
+		{"church_name": church_name, "abbreviation": abbreviation},
+		update_modified=False,
+	)
+	frappe.clear_document_cache("Cit Church", church)
+	# Every cached page shows the church name in its navbar.
+	clear_website_cache()
 
 
 def _set_live_stream():
@@ -3882,7 +4046,7 @@ def _create_sermon_series(people):
 	series = [
 		{
 			"series_name": "Foundations of Faith",
-			"speaker": people.get("James Wilson"),
+			"speaker": people.get("Aquila Pontus"),
 			"start_date": _near_date(-30),
 			"end_date": _near_date(14),
 			"publish": 1,
@@ -3904,32 +4068,32 @@ def _create_rooms(locations):
 	refs = {}
 	rooms = [
 		{
-			"room_name": "Main Auditorium",
+			"room_name": "Solomon's Porch",
 			"location": locations.get("Sanctuary"),
 			"capacity": 300,
 			"is_bookable": 1,
 			"requires_approval": 1,
 			"approvers": [{"user": _CHURCH_MANAGER_EMAIL}],
-			"description": "The main worship space.",
+			"description": "The main worship space, named for where the first believers met (Acts 5:12).",
 		},
 		{
-			"room_name": "Fellowship Hall",
+			"room_name": "Upper Room",
 			"location": locations.get("Fellowship Hall"),
 			"capacity": 120,
 			"is_bookable": 1,
-			"description": "Multi-purpose hall for meals and gatherings.",
+			"description": "Multi-purpose hall for meals and gatherings (Mark 14:15).",
 			"setups": [
 				{"setup_name": "Banquet", "capacity": 100, "description": "Round tables of eight."},
 				{"setup_name": "Theatre", "capacity": 120, "description": "Rows of chairs facing the stage."},
 			],
 		},
 		{
-			"room_name": "Conference Room",
+			"room_name": "Hall of Tyrannus",
 			"location": locations.get("Fellowship Hall"),
 			"capacity": 20,
 			"is_bookable": 1,
 			"requires_approval": 1,
-			"description": "Meeting room for committees and small groups.",
+			"description": "Meeting room for committees and small groups (Acts 19:9).",
 		},
 	]
 	for r in rooms:
@@ -3943,16 +4107,16 @@ def _create_room_bookings(rooms, people):
 	an_event = frappe.db.get_value("Cit Event", {}, "name")
 	bookings = [
 		{
-			"room": rooms.get("Conference Room"),
-			"requester": people.get("Martha Evans"),
+			"room": rooms.get("Hall of Tyrannus"),
+			"requester": people.get("Naomi Bethlehem"),
 			"purpose": "Deacons' monthly meeting",
 			"start_datetime": _near_datetime(3, "18:00:00"),
 			"end_datetime": _near_datetime(3, "19:30:00"),
 			"status": "Approved",
 		},
 		{
-			"room": rooms.get("Fellowship Hall"),
-			"requester": people.get("Lisa Thompson"),
+			"room": rooms.get("Upper Room"),
+			"requester": people.get("Ruth Bethlehem"),
 			"purpose": "Women's ministry luncheon",
 			"setup": "Banquet",
 			"start_datetime": _near_datetime(6, "11:30:00"),
@@ -3960,19 +4124,19 @@ def _create_room_bookings(rooms, people):
 			"status": "Requested",
 		},
 		{
-			"room": rooms.get("Main Auditorium"),
-			"requester": people.get("James Wilson"),
+			"room": rooms.get("Solomon's Porch"),
+			"requester": people.get("Aquila Pontus"),
 			"purpose": "Special prayer service",
 			"start_datetime": _near_datetime(10, "19:00:00"),
 			"end_datetime": _near_datetime(10, "20:30:00"),
-			# Waits for Mary, the room's approver.
+			# Waits for Sarah, the room's approver.
 			"status": "Requested",
 			"event": an_event,
 		},
 		{
 			# The demo portal login shows this request on its Room Requests page.
-			# Mary approves this room, so the request waits for a sample login.
-			"room": rooms.get("Main Auditorium"),
+			# Sarah approves this room, so the request waits for a sample login.
+			"room": rooms.get("Solomon's Porch"),
 			"requester": people.get("Demo User"),
 			"purpose": "Practice for the youth music night",
 			"start_datetime": _near_datetime(9, "18:30:00"),
@@ -4013,7 +4177,7 @@ def _create_follow_up(people):
 					{"step": "Welcome Call", "assign_to": _CHURCH_MANAGER_EMAIL, "due_in_days": 2},
 					{
 						"step": "Coffee Invitation",
-						"assign_to": "david.thompson@example.com",
+						"assign_to": "boaz.bethlehem@example.com",
 						"due_in_days": 7,
 					},
 					{"step": "Connect to a Group", "due_in_days": 14},
@@ -4032,7 +4196,7 @@ def _create_follow_up(people):
 
 	card = frappe.get_doc(
 		"Cit Follow-up Card",
-		add_card(people["Samuel Brooks"], _NEWCOMER_WORKFLOW, reason="Has been coming for a month"),
+		add_card(people["Onesimus Colossae"], _NEWCOMER_WORKFLOW, reason="Has been coming for a month"),
 	)
 	if card.step == "Welcome Call":
 		card.step = "Coffee Invitation"
@@ -4042,7 +4206,7 @@ def _create_follow_up(people):
 _PERSON_NOTES = [
 	# (person, category, contact, alert, pinned, note)
 	(
-		"James Wilson",
+		"Aquila Pontus",
 		GENERAL,
 		"Call",
 		0,
@@ -4050,15 +4214,25 @@ _PERSON_NOTES = [
 		"Called to thank him for leading the men's breakfast. He would like to start a Tuesday study.",
 	),
 	(
-		"Martha Evans",
+		"Naomi Bethlehem",
 		PASTORAL_CARE,
 		"Visit",
 		0,
 		1,
 		"Visited after her sister's memorial. Still grieving; plans to join the grief support group.",
 	),
-	("Thomas Reed", GENERAL, None, 1, 0, "Hard of hearing. Face him when you speak."),
-	("Rachel Cooper", GENERAL, None, 0, 1, "Prefers a text message to a phone call."),
+	("Thomas Didymus", GENERAL, None, 1, 0, "Hard of hearing. Face him when you speak."),
+	("Lydia Thyatira", GENERAL, None, 0, 1, "Prefers a text message to a phone call."),
+	(
+		"Simon Magus",
+		PASTORAL_CARE,
+		"Visit",
+		0,
+		1,
+		"Offered the elders money for the power to give the Holy Spirit by laying on hands (Acts 8:18 to 19). "
+		"Told to repent, he asked us to pray for him instead (Acts 8:22 to 24). Removed from membership. "
+		"Keep praying for him, and welcome him back when he repents.",
+	),
 ]
 
 
@@ -4079,8 +4253,8 @@ def _create_person_notes(people):
 def _create_consents(people):
 	"""One person who asked for no email, and one who agreed to Church News on a paper card."""
 	for person, purpose, status, method in (
-		("Rachel Cooper", None, WITHDRAWN, "Verbal"),
-		("Michael Grant", CHURCH_NEWS, GIVEN, "Paper Form"),
+		("Lydia Thyatira", None, WITHDRAWN, "Verbal"),
+		("Barnabas Cyprus", CHURCH_NEWS, GIVEN, "Paper Form"),
 	):
 		_insert_if_missing(
 			"Cit Communication Consent",
@@ -4098,21 +4272,22 @@ def _create_connection_cards(people):
 
 	Each card is processed here, since the job queued on insert runs only after a commit.
 	"""
-	samuel = frappe.db.get_value(
-		"Cit Person", people["Samuel Brooks"], ["first_name", "last_name"], as_dict=True
+	onesimus = frappe.db.get_value(
+		"Cit Person", people["Onesimus Colossae"], ["first_name", "last_name"], as_dict=True
 	)
 	cards = [
 		{
-			"first_name": "Grace",
-			"last_name": "Miller",
-			"email": "grace.miller@example.com",
+			"first_name": "Cornelius",
+			"last_name": "Caesarea",
+			"email": "cornelius.caesarea@example.com",
 			"visit": "First-Time Guest",
 			"how_heard": "A friend invited me",
+			"message": "My whole household would like to hear more (Acts 10:33).",
 			"interests": [{"interest": "Join a group"}],
 		},
 		{
-			**samuel,
-			"email": get_primary_email("Cit Person", people["Samuel Brooks"]),
+			**onesimus,
+			"email": get_primary_email("Cit Person", people["Onesimus Colossae"]),
 			"visit": "Returning Guest",
 			"message": "Could someone tell me about baptism?",
 			"interests": [{"interest": "Learn about baptism"}],

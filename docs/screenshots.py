@@ -44,8 +44,8 @@ SCREEN_FILES = (".json", ".js", ".html", ".css")
 DEFAULT_URL = "http://churchit.localhost:8000"
 
 # Sample data logins. Each password is the account's own email address.
-MANAGER = "mary.johnson@example.com"
-MEMBER = "james.wilson@example.com"
+MANAGER = "sarah.hebron@example.com"
+MEMBER = "aquila.pontus@example.com"
 
 DEVICES = {
 	"desktop": {"viewport": {"width": 1280, "height": 800}, "device_scale_factor": 2},
@@ -137,9 +137,9 @@ class ManualShot:
 		)
 
 
-def select_two_thompsons(page):
-	"""Choose Lisa and Noah. The sample data checks David in today, with the Wilsons and Johnsons."""
-	page.fill(".station-search", "Thompson")
+def select_ruth_and_obed(page):
+	"""Choose Ruth and Obed. The sample data checks Boaz and Naomi in today, with the Pontus and Hebron families."""
+	page.fill(".station-search", "Bethlehem")
 	members = page.locator(".station-results .member:not(.checked-in)")
 	members.first.click()
 	members.nth(1).click()
@@ -211,8 +211,8 @@ SHOTS = [
 		caption="Type part of a name or a phone number and the whole family comes up together. Tap the "
 		"people who have arrived, and a name tag prints for each of them.",
 		manual="ministries/event-check-ins",
-		desktop=View("/desk/check-in", select_two_thompsons),
-		mobile=View("/desk/check-in", select_two_thompsons),
+		desktop=View("/desk/check-in", select_ruth_and_obed),
+		mobile=View("/desk/check-in", select_ruth_and_obed),
 	),
 	Shot(
 		slug="sermon",
@@ -329,7 +329,7 @@ MANUAL_SHOTS = [
 	ManualShot("finances/vendors", "/desk/cit-vendor", LIST, height=480),
 	ManualShot("finances/alms", "/desk/cit-alms-request/ALMS-0001", FORM_TOP),
 	ManualShot("ministries/events", "/desk/cit-event/EVT-0001", FORM_TOP),
-	ManualShot("ministries/event-check-ins", "/desk/check-in", (".check-in-station",), select_two_thompsons),
+	ManualShot("ministries/event-check-ins", "/desk/check-in", (".check-in-station",), select_ruth_and_obed),
 	ManualShot("ministries/event-sign-ups", "/desk/cit-event-sign-up/ESU-000001", FORM_TOP),
 	ManualShot("ministries/ministries", "/desk/cit-ministry/MIN-002", FORM_TOP),
 	ManualShot("ministries/question-sets", "/desk/cit-question-set/QSET-0001", FORM_TWO_SECTIONS),
