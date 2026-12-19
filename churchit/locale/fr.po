@@ -16999,8 +16999,8 @@ msgstr "Chaque salle a sa propre réservation. Pour une salle qui pose des quest
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "Chaque compte d'exemple, comme mary.johnson@example.com, a son adresse électronique comme mot de passe."
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr "Chaque compte d'exemple, comme sarah.hebron@example.com, a son adresse électronique comme mot de passe."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -29136,11 +29136,11 @@ msgid "Sample Data"
 msgstr "Données d'exemple"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:167
+#: churchit/setup/sample_data.py:203
 msgid "Sample data has been created."
 msgstr "Les données d'exemple ont été créées."
 
-#: churchit/setup/sample_data.py:179
+#: churchit/setup/sample_data.py:215
 msgid "Sample data has been removed."
 msgstr "Les données d'exemple ont été supprimées."
 
@@ -33738,6 +33738,11 @@ msgstr "La salle dépasse sa capacité : {0} personnes pour {1} places."
 msgid "The room of this booking asks no questions."
 msgstr "La salle de cette réservation ne pose aucune question."
 
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr "Les personnes d'exemple viennent de la Bible, comme Abraham et Sara ou Ruth et Boaz. Tant que votre église garde son nom de départ, My Church, les données d'exemple la nomment Church at Antioch, et <b>Supprimer toutes les données</b> lui rend son nom de départ."
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:78
 msgid "The screening service that ran the check."
@@ -34042,7 +34047,7 @@ msgstr "Il existe déjà une salle appelée {0}. Donnez un autre nom à cette sa
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "Il n'y a pas de piège. Churchit est gratuit, en dehors du coût de son hébergement. Son premier développeur était attristé de voir des entreprises tirer profit du besoin d'organisation des églises. « Vous avez reçu gratuitement, donnez gratuitement » (Matthieu 10:8) : l'église peut subvenir à ses besoins grâce aux dons et à la générosité de ses propres membres."
 
-#: churchit/setup/sample_data.py:154
+#: churchit/setup/sample_data.py:190
 msgid "There is no church yet. Create the church record first."
 msgstr "Il n'y a pas encore d'église. Créez d'abord la fiche de l'église."
 
@@ -34660,6 +34665,10 @@ msgstr "Ce site ne peut pas encore envoyer de SMS. Demandez à un gestionnaire s
 #: churchit/cit_people/group_api.py:293
 msgid "This site cannot send texts."
 msgstr "Ce site ne peut pas envoyer de SMS."
+
+#: churchit/setup/sample_data.py:3916
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr "Ce site contient encore les anciennes données d'exemple. Cliquez d'abord sur Supprimer toutes les données sur la page Données d'exemple, puis créez de nouveau les données d'exemple."
 
 #: churchit/www/sermon_presentation.py:165
 msgid "This slide is not public"
@@ -38216,13 +38225,13 @@ msgstr "Votre enfant rejoint votre foyer."
 #. Description of the Onboarding Step 'Church Information'
 #: churchit/cit_setup/onboarding_step/church/church.json:5
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"Les informations de votre église s'affichent sur le site web de l'église, sur les en-têtes et dans les rapports. Remplacez le nom d'exemple « My Church » par le nom de votre église. Ajoutez votre logo, votre adresse et une courte description.\n"
+"Les informations de votre église s'affichent sur le site web de l'église, sur les en-têtes et dans les rapports. Remplacez le nom d'exemple par le nom de votre église. Ajoutez votre logo, votre adresse et une courte description.\n"
 "\n"
 "Cliquez sur votre église dans la liste pour l'ouvrir. Pour voir ce que signifie chaque champ, ouvrez le menu avec les trois points en haut de la page et cliquez sur Faire la visite guidée.\n"
 "\n"

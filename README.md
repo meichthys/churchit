@@ -591,7 +591,7 @@ churchit.patches.v2_0.remove_old_attendance_type
 
 The [screenshots page](https://churchit.app/screenshots.html) and the manuals show real pictures of the app. `docs/screenshots.py` takes the pictures, and `docs/build_docs.py` builds the page from the same list of shots (`SHOTS`). The manual pictures are in `MANUAL_SHOTS`, each cropped to the part of a page that the manual talks about. Take new pictures when a page in them changes.
 
-1. Use a site that has only the sample data. The script logs in as two sample users: `mary.johnson@example.com` for the desk and `james.wilson@example.com` for the portal. Each password is the email address.
+1. Use a site that has only the sample data. The script logs in as two sample users: `sarah.hebron@example.com` for the desk and `aquila.pontus@example.com` for the portal. Each password is the email address.
 2. From this app directory, install the browser once, then take the pictures:
 
    ```bash

@@ -16999,8 +16999,8 @@ msgstr "每个房间单独预订。需要回答问题的房间，请在它自己
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "每个示例登录帐号（例如：mary.johnson@example.com）的密码就是它的电子邮箱地址。"
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr "每个示例登录帐号（例如：sarah.hebron@example.com）的密码就是它的电子邮箱地址。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -29136,11 +29136,11 @@ msgid "Sample Data"
 msgstr "示例数据"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:167
+#: churchit/setup/sample_data.py:203
 msgid "Sample data has been created."
 msgstr "示例数据已创建。"
 
-#: churchit/setup/sample_data.py:179
+#: churchit/setup/sample_data.py:215
 msgid "Sample data has been removed."
 msgstr "示例数据已删除。"
 
@@ -33738,6 +33738,11 @@ msgstr "房间超出人数上限：{1}个位置有{0}人。"
 msgid "The room of this booking asks no questions."
 msgstr "此预订的房间不需要回答问题。"
 
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr "示例人物来自圣经，例如亚伯拉罕和撒拉，或路得和波阿斯。如果您的教会仍使用初始名称 My Church，示例数据会将其命名为 Church at Antioch，<b>删除所有数据</b>会恢复初始名称。"
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:78
 msgid "The screening service that ran the check."
@@ -34042,7 +34047,7 @@ msgstr "已经有名为{0}的房间。请给此房间另取一个名称。"
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "没有附加条件。除了托管费用，Churchit是免费的。它的第一位开发者看到商家利用教会对组织管理的需要来牟利，心里很难过。“你们白白地得来，也要白白地舍去”（马太福音10:8）：教会可以靠自己会友的奉献和慷慨来供应自己。"
 
-#: churchit/setup/sample_data.py:154
+#: churchit/setup/sample_data.py:190
 msgid "There is no church yet. Create the church record first."
 msgstr "还没有教会。请先创建教会记录。"
 
@@ -34660,6 +34665,10 @@ msgstr "本站点还不能发送短信。请让系统管理员填写短信设置
 #: churchit/cit_people/group_api.py:293
 msgid "This site cannot send texts."
 msgstr "本站点无法发送短信。"
+
+#: churchit/setup/sample_data.py:3916
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr "此站点仍有旧的示例数据。请先在示例数据页面点击删除所有数据，然后再创建示例数据。"
 
 #: churchit/www/sermon_presentation.py:165
 msgid "This slide is not public"
@@ -38216,13 +38225,13 @@ msgstr "您的孩子会加入您的家庭。"
 #. Description of the Onboarding Step 'Church Information'
 #: churchit/cit_setup/onboarding_step/church/church.json:5
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"您的教会详细信息会显示在教会网站、打印表头和报表上。请把示例名称“My Church”改为您教会的名称，并添加标志、地址和简短的介绍。\n"
+"您的教会详细信息会显示在教会网站、打印表头和报表上。请把示例名称改为您教会的名称，并添加标志、地址和简短的介绍。\n"
 "\n"
 "在列表中点击您的教会即可打开。要了解每个字段的含义，请点击页面顶部的三个点打开菜单，然后点击“开始导览”。\n"
 "\n"

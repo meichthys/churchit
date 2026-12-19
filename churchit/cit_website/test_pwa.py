@@ -16,7 +16,12 @@ from churchit.cit_website import pwa
 from churchit.cit_website.context import update_website_context
 from churchit.cit_website.palette import get_theme_color
 from churchit.patches.after_install import DEFAULT_CHURCH_NAME
-from churchit.tests.helpers import RollbackEachTest, ensure_user, forget_website_settings
+from churchit.tests.helpers import (
+	RollbackEachTest,
+	ensure_user,
+	forget_website_settings,
+	use_the_starter_church_name,
+)
 
 PUBLIC = Path(frappe.get_app_path("churchit", "public"))
 
@@ -29,6 +34,7 @@ def serve(path):
 
 class TestManifest(FrappeTestCase):
 	def test_names_come_from_the_church(self):
+		use_the_starter_church_name()
 		manifest = pwa.get_manifest()
 		self.assertEqual(manifest["name"], DEFAULT_CHURCH_NAME)
 		self.assertEqual(manifest["short_name"], DEFAULT_CHURCH_NAME, "it fits on a home screen")
@@ -95,6 +101,7 @@ class TestHeadTags(FrappeTestCase):
 		self.assertEqual(pwa.get_app_theme_color(), get_theme_color())
 
 	def test_ios_gets_the_short_name(self):
+		use_the_starter_church_name()
 		self.assertIn(
 			f'<meta name="apple-mobile-web-app-title" content="{DEFAULT_CHURCH_NAME}">',
 			pwa.head_tags(pwa.STANDARD_THEME_COLOR),
@@ -115,6 +122,7 @@ class TestServiceWorker(FrappeTestCase):
 		self.assertIn('event.request.mode === "navigate" && !isApiCall', body)
 
 	def test_the_offline_page_it_precaches_stands_on_its_own(self):
+		use_the_starter_church_name()
 		response, body = serve("/offline")
 		self.assertEqual(response.status_code, 200)
 		self.assertIn("You're offline", body)
@@ -148,6 +156,7 @@ class TestInstallOffer(RollbackEachTest):
 		self.assertNotIn("theme-color", bootinfo.pwa_install_tags)
 
 	def test_names_the_app_for_the_install_card(self):
+		use_the_starter_church_name()
 		self.assertIn(f'<meta name="application-name" content="{DEFAULT_CHURCH_NAME}">', pwa.install_tags())
 
 

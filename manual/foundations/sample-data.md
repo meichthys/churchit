@@ -14,6 +14,8 @@ The Sample Data page fills the app with a made-up church, so you can try each pa
 
 - **Delete All Data** removes the sample records and every record of those kinds that you added yourself.
 
+The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and **Delete All Data** gives it its starting name back.
+
 :::danger[Delete All Data]
 Delete All Data also deletes the records that you added yourself. Remove the sample data before the church starts to use the site. Do not use sample data on a site that people can reach from the internet, because anyone can sign in with a demo login: the login page even fills one in.
 :::

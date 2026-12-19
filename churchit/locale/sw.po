@@ -16999,8 +16999,8 @@ msgstr "Kila chumba kinapata uwekaji nafasi wake. Chumba kinachouliza maswali ki
 
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "Kila akaunti ya mfano, kama mary.johnson@example.com, ina anwani yake ya barua pepe kama nenosiri."
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr "Kila akaunti ya mfano, kama sarah.hebron@example.com, ina anwani yake ya barua pepe kama nenosiri."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -29136,11 +29136,11 @@ msgid "Sample Data"
 msgstr "Data ya mfano"
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:79
-#: churchit/setup/sample_data.py:167
+#: churchit/setup/sample_data.py:203
 msgid "Sample data has been created."
 msgstr "Data ya mfano imeundwa."
 
-#: churchit/setup/sample_data.py:179
+#: churchit/setup/sample_data.py:215
 msgid "Sample data has been removed."
 msgstr "Data ya mfano imeondolewa."
 
@@ -33738,6 +33738,11 @@ msgstr "Chumba kimezidi idadi ya juu: watu {0} kwa nafasi {1}."
 msgid "The room of this booking asks no questions."
 msgstr "Chumba cha uwekaji nafasi huu hakiulizi maswali."
 
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr "Watu wa mfano wanatoka katika Biblia, kama Ibrahimu na Sara au Ruthu na Boazi. Wakati kanisa lako bado lina jina lake la mwanzo, My Church, data ya mfano inaliita Church at Antioch, na <b>Futa data zote</b> hulirudishia jina lake la mwanzo."
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:78
 msgid "The screening service that ran the check."
@@ -34042,7 +34047,7 @@ msgstr "Tayari kuna chumba kiitwacho {0}. Kipe chumba hiki jina jingine."
 msgid "There is no catch. Churchit is free, apart from the cost of hosting it. Its first developer was saddened to see businesses profit from churches' need to be organized. \"Freely you have received; freely give\" (Matthew 10:8): the church can support itself through the gifts and generosity of its own members."
 msgstr "Hakuna mtego. Churchit ni bure, isipokuwa gharama ya kuiweka kwenye seva. Msanidi wake wa kwanza alihuzunika kuona biashara zikipata faida kutokana na hitaji la makanisa la kujipanga. \"Mmepata bure, toeni bure\" (Mathayo 10:8): kanisa linaweza kujitegemeza kupitia michango na ukarimu wa washirika wake wenyewe."
 
-#: churchit/setup/sample_data.py:154
+#: churchit/setup/sample_data.py:190
 msgid "There is no church yet. Create the church record first."
 msgstr "Bado hakuna kanisa. Unda rekodi ya kanisa kwanza."
 
@@ -34660,6 +34665,10 @@ msgstr "Tovuti hii bado haiwezi kutuma jumbe fupi. Mwombe Msimamizi wa mfumo aja
 #: churchit/cit_people/group_api.py:293
 msgid "This site cannot send texts."
 msgstr "Tovuti hii haiwezi kutuma jumbe fupi."
+
+#: churchit/setup/sample_data.py:3916
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr "Tovuti hii bado ina data ya mfano ya awali. Kwanza bofya Futa data zote kwenye ukurasa wa Data ya mfano, kisha uunde data ya mfano tena."
 
 #: churchit/www/sermon_presentation.py:165
 msgid "This slide is not public"
@@ -38216,13 +38225,13 @@ msgstr "Mtoto wako anajiunga na kaya yako."
 #. Description of the Onboarding Step 'Church Information'
 #: churchit/cit_setup/onboarding_step/church/church.json:5
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"Taarifa za kanisa lako zinaonekana kwenye tovuti ya kanisa, kwenye vichwa vya barua na kwenye ripoti. Badilisha jina la mfano 'My Church' kuwa jina la kanisa lako. Ongeza nembo yako, anwani na maelezo mafupi.\n"
+"Taarifa za kanisa lako zinaonekana kwenye tovuti ya kanisa, kwenye vichwa vya barua na kwenye ripoti. Badilisha jina la mfano kuwa jina la kanisa lako. Ongeza nembo yako, anwani na maelezo mafupi.\n"
 "\n"
 "Bofya kanisa lako kwenye orodha ili kulifungua. Ili kuona kila sehemu ina maana gani, fungua menyu yenye nukta tatu juu ya ukurasa na ubofye Anza maelekezo ya hatua kwa hatua.\n"
 "\n"

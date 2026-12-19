@@ -67,6 +67,7 @@ from churchit.cit_website.palette import COLOR_ROLES, PALETTES, THEME_COLOR_FIEL
 
 # We define this here so we can import it from sample_data
 DEFAULT_CHURCH_NAME = "My Church"
+DEFAULT_CHURCH_ABBREVIATION = "MC"
 WEBSITE_THEME = "Churchit"
 CHURCH_LOGO = "/assets/churchit/media/church_logo.png"
 CHURCH_FAVICON = "/assets/churchit/icons/favicon.ico"
@@ -299,7 +300,7 @@ def _create_default_church():
 		{
 			"doctype": "Cit Church",
 			"church_name": DEFAULT_CHURCH_NAME,
-			"abbreviation": "MC",
+			"abbreviation": DEFAULT_CHURCH_ABBREVIATION,
 			"publish": 1,
 		}
 	).insert(ignore_permissions=True)

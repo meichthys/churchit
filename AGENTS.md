@@ -1777,7 +1777,7 @@ JSON file you edit by hand, and gets before and after screenshots:
 1. On the dev site (`churchit.localhost`, which has the sample data), clear the saved filters and
    sort of the lists you change. Run `clear_list_filters_and_sort` in a console and commit.
 2. Pick one sample record for each form, and use the same records for both sets of shots.
-3. Take the before shots as `mary.johnson@example.com` with the run-churchit driver
+3. Take the before shots as `sarah.hebron@example.com` with the run-churchit driver
    (`.claude/skills/run-churchit/driver.py`). Take each page at 1440x1000 (`viewport 1440 1000`
    before `nav`) and again with `--device mobile` (390x844). Name them `<page>-desktop` and
    `<page>-mobile`.
