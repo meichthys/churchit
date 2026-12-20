@@ -1,7 +1,7 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-from unittest.mock import patch
+from unittest.mock import call, patch
 
 import frappe
 from frappe.utils import add_days, add_to_date, add_years, convert_utc_to_system_timezone, get_datetime, today
@@ -109,7 +109,22 @@ class TestReceiveContact(PeopleProviderTestCase):
 		self.assertEqual(first, second)
 		self.assertEqual(frappe.db.count(CARD, {"reference": "_test-provider-twice"}), 1)
 		self.assertEqual(frappe.db.get_value(CARD, first["name"], "status"), "New")
-		self.enqueue_doc.assert_called_once()
+
+	def test_a_retry_queues_a_waiting_card_again_and_never_a_processed_one(self):
+		contact = make_contact("_test-provider-retry", last_name="Retry")
+		card = frappe.get_doc(CARD, provider.receive_contact(contact)["name"])
+
+		def processing_queued() -> int:
+			return self.enqueue_doc.call_args_list.count(
+				call(CARD, card.name, "process", enqueue_after_commit=True)
+			)
+
+		provider.receive_contact(contact)
+		self.assertEqual(processing_queued(), 2)
+
+		self.process(card)
+		provider.receive_contact(contact)
+		self.assertEqual(processing_queued(), 2)
 
 	def test_an_adult_may_come_as_a_check_value(self):
 		"""Frappe keeps a Check as 1, so the other app may hand over the value that it stores."""

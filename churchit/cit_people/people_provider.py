@@ -54,13 +54,19 @@ CONSENT_METHODS = {"On the page": WEB_FORM, "Told a member": VERBAL}
 
 
 def receive_contact(contact: dict) -> dict:
-	"""Make the Connection Card of a person who asked the church to contact them, or find it by its reference."""
+	"""Make the Connection Card of a person who asked the church to contact them, or find it by its reference.
+
+	A card found that is still New queues its processing again, so the other app's Retry reaches a card whose
+	job was lost or failed. Processing runs once, because it acts only on a New card.
+	"""
 	if not contact.get("reference"):
 		frappe.throw(_("The contact has no reference."))
-	name = frappe.db.get_value(CARD, {"reference": contact["reference"]})
-	if not name:
-		name = frappe.get_doc(get_card_values(contact)).insert(ignore_permissions=True).name
-	return {"doctype": CARD, "name": name}
+	card = frappe.db.get_value(CARD, {"reference": contact["reference"]}, ["name", "status"], as_dict=True)
+	if not card:
+		card = frappe.get_doc(get_card_values(contact)).insert(ignore_permissions=True)
+	elif card.status == NEW:
+		frappe.enqueue_doc(CARD, card.name, "process", enqueue_after_commit=True)
+	return {"doctype": CARD, "name": card.name}
 
 
 def get_card_values(contact: dict) -> dict:
