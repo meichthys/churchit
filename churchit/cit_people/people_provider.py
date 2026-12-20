@@ -1,0 +1,229 @@
+# This source code is freely given for the sake of the gospel (Matthew 10:8)
+# and is licensed under MIT No Attribution (MIT-0).
+
+"""The people provider that other IBTools apps on the site find through the `ibt_people_provider` hook.
+
+Another app hands Churchit a person who asked the church to contact them, and asks about its own
+members, without knowing Churchit's doctypes. Only server code calls these functions, so none is
+whitelisted. Their names and signatures are a contract: a change that breaks it takes a new INTERFACE.
+"""
+
+import frappe
+from frappe import N_, _
+from frappe.utils import convert_utc_to_system_timezone, get_datetime
+
+from churchit.church_scope import allowed_churches, root_church
+from churchit.cit_communications import push
+from churchit.cit_communications.consent import latest_statuses
+from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
+	EMAIL,
+	PHONE,
+	SMS,
+	UNSUBSCRIBE_LINK,
+	VERBAL,
+	WEB_FORM,
+	WITHDRAWN,
+	record,
+)
+from churchit.cit_foundations.doctype.cit_church.cit_church import church_contact_details
+from churchit.cit_people.derived import get_age
+from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import NEW, PROCESSED
+from churchit.cit_people.followup import CARD as FOLLOW_UP_CARD
+from churchit.cit_people.followup import OPEN, close_quietly
+
+TITLE = "Churchit"
+INTERFACE = 1
+
+CARD = "Cit Connection Card"
+WAITING = "waiting"
+DONE = "done"
+GONE = "gone"
+ADULT = "adult"
+MINOR = "minor"
+# The age the IBTools apps' safety rules name, whatever People Settings calls an adult.
+ADULT_AGE = 18
+# What the person asked for, by the code a contact gives in "wants", as the reply showed it.
+REPLY_KINDS = {
+	"trusted": N_("I trusted Christ"),
+	"question": N_("I have a question"),
+	"pray": N_("Please pray for me"),
+	"visit": N_("Please visit me"),
+}
+# The Communication Consent method of each way a contact says the person agreed.
+CONSENT_METHODS = {"On the page": WEB_FORM, "Told a member": VERBAL}
+
+
+def receive_contact(contact: dict) -> dict:
+	"""Make the Connection Card of a person who asked the church to contact them, or find it by its reference."""
+	if not contact.get("reference"):
+		frappe.throw(_("The contact has no reference."))
+	name = frappe.db.get_value(CARD, {"reference": contact["reference"]})
+	if not name:
+		name = frappe.get_doc(get_card_values(contact)).insert(ignore_permissions=True).name
+	return {"doctype": CARD, "name": name}
+
+
+def get_card_values(contact: dict) -> dict:
+	"""The Connection Card of *contact*. Its ticks say yes to Church News, so only church_news sets them."""
+	if contact.get("is_adult") is not True:
+		frappe.throw(_("Churchit takes a contact only from someone who is 18 or older."))
+	interests, other_kinds = get_reply_kinds(contact.get("wants") or [])
+	wants_news = bool(contact.get("church_news"))
+	return {
+		"doctype": CARD,
+		"reference": contact["reference"],
+		"first_name": contact.get("first_name"),
+		"last_name": contact.get("last_name"),
+		"email": contact.get("email"),
+		"phone": contact.get("phone"),
+		"church": contact.get("church"),
+		"how_heard": (contact.get("how_heard") or "")[:140] or None,
+		"interests": [{"interest": interest} for interest in interests],
+		"message": get_message(contact, other_kinds),
+		"email_consent": wants_news and bool(contact.get("email")),
+		"sms_consent": wants_news and bool(contact.get("phone")),
+		"consent_method": get_consent_method(contact.get("consent_method")),
+		"consented_at": get_site_time(contact.get("consented_at")),
+		"consent_wording": contact.get("consent_wording"),
+	}
+
+
+def get_reply_kinds(wants: list[str]) -> tuple[list[str], list[str]]:
+	"""The names of the reply kinds in *wants*: those that are a Connection Card Interest, and the others."""
+	unknown = [code for code in wants if code not in REPLY_KINDS]
+	if unknown:
+		frappe.throw(_("Churchit does not know the reply kind {0}.").format(", ".join(unknown)))
+	names = [_(REPLY_KINDS[code]) for code in dict.fromkeys(wants)]
+	interests = [name for name in names if frappe.db.exists("Cit Connection Card Interest", name)]
+	return interests, [name for name in names if name not in interests]
+
+
+def get_message(contact: dict, kinds: list[str]) -> str | None:
+	"""The person's message, then the reply kinds that are no interest and the address the person gave."""
+	lines = [
+		contact.get("message"),
+		kinds and _("Reply: {0}").format("; ".join(kinds)),
+		contact.get("address") and _("Address: {0}").format(contact["address"]),
+	]
+	return "\n".join(filter(None, lines)) or None
+
+
+def get_consent_method(method: str | None) -> str | None:
+	"""The Communication Consent method of *method*; blank stays blank, which processing reads as Web Form."""
+	if method and method not in CONSENT_METHODS:
+		frappe.throw(_("Churchit does not know the consent method {0}.").format(method))
+	return CONSENT_METHODS.get(method)
+
+
+def get_site_time(value: str | None):
+	"""*value*, an ISO date and time, as a Datetime field keeps it: site time, with no zone."""
+	moment = get_datetime(value) if value else None
+	if moment and moment.tzinfo:
+		return convert_utc_to_system_timezone(moment).replace(tzinfo=None)
+	return moment
+
+
+def get_contact_status(doctype: str, name: str) -> str:
+	"""The card's state: "waiting", then "done" once processed; "gone" when it or its person was removed."""
+	check_doctype(doctype)
+	card = frappe.db.get_value(CARD, name, ["status", "person"], as_dict=True)
+	if card and card.status == NEW:
+		return WAITING
+	if card and card.status == PROCESSED and card.person and frappe.db.exists("Cit Person", card.person):
+		return DONE
+	return GONE
+
+
+def withdraw_contact(doctype: str, name: str) -> None:
+	"""Withdraw the card's person on its channels and close its follow-up. Delete a card not processed yet."""
+	check_doctype(doctype)
+	card = frappe.db.get_value(
+		CARD, name, ["name", "status", "person", "email", "phone"], as_dict=True, for_update=True
+	)
+	if not card:
+		return
+	if card.status == NEW:
+		# No person yet: processing would add one, and the person asked for no contact.
+		frappe.delete_doc(CARD, name, ignore_permissions=True, delete_permanently=True)
+		return
+	if card.person and frappe.db.exists("Cit Person", card.person):
+		withdraw_consent(card)
+	close_follow_up(name)
+
+
+def withdraw_consent(card: frappe._dict) -> None:
+	"""Record Withdrawn for every purpose on each channel of the card that its person has not withdrawn yet."""
+	channels = ([EMAIL] if card.email else []) + ([SMS, PHONE] if card.phone else [])
+	notes = _("The person withdrew the reply that made Connection Card {0}.").format(card.name)
+	for channel in channels:
+		if latest_statuses([card.person], channel).get(card.person) != WITHDRAWN:
+			record([card.person], channel, WITHDRAWN, method=UNSUBSCRIBE_LINK, notes=notes)
+
+
+def close_follow_up(card: str) -> None:
+	"""Close, with no Card Closed actions, each open Follow-up Card that the Connection Card *card* started."""
+	# church-scope: the follow-up of one card, whichever church holds it
+	for name in frappe.get_all(
+		FOLLOW_UP_CARD, filters={"source_type": CARD, "source_name": card, "status": OPEN}, pluck="name"
+	):
+		close_quietly(name, _("Closed when the person withdrew their reply."))
+
+
+def check_doctype(doctype: str) -> None:
+	"""Refuse a record that receive_contact did not return: Churchit makes only Connection Cards."""
+	if doctype != CARD:
+		raise ValueError(f"The people provider knows only {CARD}, not {doctype}")
+
+
+def get_age_status(user: str) -> str | None:
+	"""The user's age from the birth date on their Person: "adult", "minor", or None when it is not known."""
+	person = frappe.db.get_value(
+		"Cit Person", {"user": user}, ["birth_date", "is_deceased", "deceased_date"], as_dict=True
+	)
+	age = get_age(person.birth_date, person.is_deceased, person.deceased_date) if person else None
+	if age is None:
+		return None
+	return ADULT if age >= ADULT_AGE else MINOR
+
+
+def get_member_church(user: str) -> str | None:
+	"""The church of the user's Person, else the user's own church, or None."""
+	return (
+		frappe.db.get_value("Cit Person", {"user": user}, "church")
+		or frappe.defaults.get_user_default("Cit Church", user)
+		or None
+	)
+
+
+def get_leader_churches(user: str) -> list[str] | None:
+	"""The churches the user may see, as Churchit's church scoping reads them; None for every church."""
+	return allowed_churches(user)
+
+
+def get_churches() -> list[dict]:
+	"""Every church, the main church first, as [{"name", "title"}]. Churchit has no inactive church."""
+	return [
+		{"name": church.name, "title": church.church_name}
+		for church in frappe.get_all("Cit Church", fields=["name", "church_name"], order_by="lft asc")
+	]
+
+
+def send_push(user: str, title: str, body: str, url: str) -> bool:
+	"""Queue a push notification to each browser of *user*; True when one was queued.
+
+	A browser that the user subscribed is the user's yes: no Communication Purpose covers another app's notices.
+	"""
+	return push.send_push(user, title, body, url) > 0
+
+
+def get_contact_line(church: str | None) -> str | None:
+	"""The name, phone and email of *church* if it is published, else of the main church; None with neither."""
+	if not (church and frappe.db.get_value("Cit Church", church, "publish")):
+		church = root_church()
+	if not church:
+		return None
+	doc = frappe.get_cached_doc("Cit Church", church)
+	details = church_contact_details(doc)
+	if not (details.phone or details.email):
+		return None
+	return " · ".join(filter(None, [doc.church_name, details.phone, details.email]))

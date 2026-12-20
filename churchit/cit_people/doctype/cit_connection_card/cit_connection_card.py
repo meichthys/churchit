@@ -4,11 +4,12 @@
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import getdate, now_datetime
+from frappe.utils import add_to_date, get_datetime, getdate, now_datetime
 
 from churchit.church_scope import is_multi_church
 from churchit.cit_communications.consent import latest_statuses
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
+	CLOCK_SKEW_MINUTES,
 	EMAIL,
 	GIVEN,
 	SMS,
@@ -50,6 +51,7 @@ class CitConnectionCard(Document):
 		self.keep_only_a_published_church()
 		if self.is_new():
 			self.refuse_future_birth_dates()
+			self.refuse_a_future_consent()
 			if self.card_photo:
 				frappe.get_doc(PHOTO, self.card_photo, for_update=True).check_can_import()
 
@@ -82,6 +84,13 @@ class CitConnectionCard(Document):
 			if row.birth_date and getdate(row.birth_date) > getdate():
 				frappe.throw(_("Row {0}: a birth date cannot be in the future.").format(row.idx))
 
+	def refuse_a_future_consent(self):
+		"""Refuse an Agreed On in the future, which the consent record that processing makes would refuse unseen."""
+		if self.consented_at and get_datetime(self.consented_at) > add_to_date(
+			now_datetime(), minutes=CLOCK_SKEW_MINUTES
+		):
+			frappe.throw(_("Agreed On cannot be in the future."))
+
 	def process(self):
 		"""Background job: link or add the card's person and start their follow-up, once.
 
@@ -103,12 +112,17 @@ class CitConnectionCard(Document):
 			start_cards(CONNECTION_CARD, person, self.church, value=interest, source=self, reason=reason)
 
 	def describe_request(self, interests: list[str]) -> str | None:
-		"""The card's reason: every interest ticked and the guest's message, or None for neither."""
+		"""The card's reason: every interest ticked, the guest's message and a missing last name, or None.
+
+		The matcher links nobody without a last name, so the first contact asks for it.
+		"""
 		parts = []
 		if interests:
 			parts.append(_("Interests: {0}").format(", ".join(interests)))
 		if self.message:
 			parts.append(_("Message: {0}").format(self.message))
+		if not self.last_name:
+			parts.append(_("The card has no last name. Ask for it."))
 		return "\n".join(parts) or None
 
 	def find_or_add_person(self) -> str:
@@ -129,7 +143,8 @@ class CitConnectionCard(Document):
 		"""Record Church News by email, or by text, for each box ticked beside an address or number.
 
 		Anyone can type a member's name and email, so a tick counts only for an address or number already
-		on the person's record, as a new Visitor's are, and never overrides a withdrawal on record.
+		on the person's record, as a new Visitor's are, and never overrides a withdrawal on record. The
+		card's consent fields, when set, give the record's How, Recorded On and Notes.
 		"""
 		for channel, is_ticked, contact, child_doctype, value_field in (
 			(EMAIL, self.email_consent, self.email, EMAIL_DOCTYPE, "email_address"),
@@ -141,7 +156,8 @@ class CitConnectionCard(Document):
 				and get_holders("Cit Person", child_doctype, value_field, contact, parent=person)
 				and latest_statuses([person], channel, CHURCH_NEWS).get(person) != WITHDRAWN
 			):
-				record([person], channel, GIVEN, CHURCH_NEWS, WEB_FORM)
+				method = self.consent_method or WEB_FORM
+				record([person], channel, GIVEN, CHURCH_NEWS, method, self.consented_at, self.consent_wording)
 
 	@property
 	def candidate(self) -> dict:

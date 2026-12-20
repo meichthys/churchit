@@ -5663,6 +5663,11 @@ msgstr "<span class=\"h3\">义工日历链接</span>"
 msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">人数上限与候补名单</span>"
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
+msgstr "<span class=\"h3\">来自 EvangelizeIT 的卡</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
 msgstr "<span class=\"h3\">个案备注</span>"
@@ -7771,6 +7776,11 @@ msgstr "通过此页面的预订最长为一天。如需更长时间，请联系
 msgid "A branch church that leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank uses its parent church's. Leave Legal Name and Tax ID blank on a branch when the main church is the registered charity that issues the receipts. The name, address and contact line on anything a branch prints are always its own."
 msgstr "分堂如果把<b>法定名称</b>、<b>税号</b>、<b>默认圣经译本</b>或<b>网站</b>留空，就会使用其母会的设置。当主教会是开具收据的注册慈善机构时，请在分堂上把法定名称和税号留空。分堂打印的任何内容上的名称、地址和联系信息行始终是分堂自己的。"
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "A card from EvangelizeIT can have no last name. Churchit then never links the card to someone in People: it adds a new Visitor, and the follow-up card asks you to get the last name."
+msgstr "来自 EvangelizeIT 的卡可以没有姓氏。此时 Churchit 绝不会把卡关联到人员中的任何人：它会添加一位新的来访者，跟进卡会请您询问姓氏。"
+
 #. Description of the 'Triggers' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:86
@@ -8524,6 +8534,11 @@ msgstr "不在圣经中的经文出处会以红框标出，并说明原因，例
 #: churchit/cit_people/doctype/cit_person_relationship/cit_person_relationship.json:4
 msgid "A relationship to a person in another household, such as a grandparent."
 msgstr "与另一个家庭中某人的关系，例如祖父母。"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. When a Connection Card Interest has the same name as one of them, the card gets that interest, so a workflow can start on it. The others and the friend's address are in the <b>Message</b>."
+msgstr "回复会说以下一项或多项：我已信靠基督；我有一个问题；请为我祷告；请来探访我。当某个联络卡兴趣与其中一项同名时，卡片会得到该兴趣，从而可以启动相应的流程。其他各项和朋友的地址在<b>信息</b>中。"
 
 #. Description of a DocType
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:5
@@ -9654,6 +9669,11 @@ msgstr "无法确定该地址的地图位置。"
 msgid "Address to place the map pin on. Kept apart from the mailing Addresses."
 msgstr ""
 
+#: churchit/cit_people/people_provider.py:106
+#, python-brace-format
+msgid "Address: {0}"
+msgstr "地址：{0}"
+
 #. Label of the addresses (Table) field in DocType 'Cit Missionary'
 #. Label of the addresses (Table) field in DocType 'Cit Missionary Agency'
 #. Label of the show_addresses (Check) field in DocType 'Cit Contact
@@ -9862,6 +9882,15 @@ msgstr "智能体说明已经指明Churchit指南。"
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:299
 msgid "Agent Instructions now name the Churchit guide."
 msgstr "智能体说明现在已指明Churchit指南。"
+
+#. Label of the consented_at (Datetime) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:221
+msgid "Agreed On"
+msgstr "同意时间"
+
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.py:92
+msgid "Agreed On cannot be in the future."
+msgstr "同意时间不能是将来的时间。"
 
 #. Label of the is_alert (Check) field in DocType 'Cit Person Note'
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:86
@@ -11605,6 +11634,12 @@ msgstr "生日和结婚纪念日"
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:237
 msgid "Blank Back Cover"
 msgstr "空白封底"
+
+#. Description of the 'Agreed On' (Datetime) field in DocType 'Cit Connection
+#. Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:218
+msgid "Blank is the time Churchit processes the card."
+msgstr "留空则为 Churchit 处理此卡的时间。"
 
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.py:40
 #, python-brace-format
@@ -13862,6 +13897,16 @@ msgstr "Churchit不会核查标记：它是您的声明，表单会显示是谁�
 msgid "Churchit does not know about a STOP reply, so it continues to send texts to that number, and each one shows Error. When a person asks to stop texts, record it: add a Communication Consent for the person with the channel SMS and the status Withdrawn."
 msgstr "Churchit不知道有人回复了STOP，所以会继续向该号码发送短信，每一条都显示“错误”。当有人要求停止接收短信时，请记录下来：为该人员添加一条通讯同意，渠道为SMS，状态为已撤回。"
 
+#: churchit/cit_people/people_provider.py:114
+#, python-brace-format
+msgid "Churchit does not know the consent method {0}."
+msgstr "Churchit 不认识同意方式 {0}。"
+
+#: churchit/cit_people/people_provider.py:95
+#, python-brace-format
+msgid "Churchit does not know the reply kind {0}."
+msgstr "Churchit 不认识回复类型 {0}。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit does not log these texts. STOP replies work as for all texts (see <a href=\"/desk/manual%3A-communications\">Text replies and STOP</a> in the Communications manual)."
 msgstr "Churchit不记录这些短信。STOP回复与所有短信的处理方式相同（见通讯手册中的<a href=\"/desk/manual%3A-communications\">短信回复和STOP</a>）。"
@@ -13999,6 +14044,10 @@ msgstr "Churchit可以在浏览器中全屏显示<a href=\"/desk/manual%3A-study
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit预置了一些聚会类型，例如主日上午崇拜、祷告会、圣餐、受洗和小组聚会。您可以在“设置”文件夹的<b>聚会类型</b>中添加更多。"
+
+#: churchit/cit_people/people_provider.py:69
+msgid "Churchit takes a contact only from someone who is 18 or older."
+msgstr "Churchit 只接收 18 岁及以上人士的联系信息。"
 
 #: churchit/ai/switch.py:171
 msgid "Churchit turned off AI access (MCP) on this site"
@@ -15066,6 +15115,10 @@ msgstr "已关闭"
 msgid "Closed On"
 msgstr "关闭日期"
 
+#: churchit/cit_people/people_provider.py:169
+msgid "Closed when the person withdrew their reply."
+msgstr "此人撤回回复后关闭。"
+
 #: churchit/cit_people/privacy.py:261
 msgid "Closed when the person's personal data was removed."
 msgstr "在删除该人员的个人资料时关闭。"
@@ -15422,6 +15475,12 @@ msgstr "联络状态"
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:56
 msgid "Connections"
 msgstr "关联"
+
+#. Label of the section_break_consent (Section Break) field in DocType 'Cit
+#. Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:207
+msgid "Consent"
+msgstr "同意"
 
 #. Label of the section_break_1 (Section Break) field in DocType 'Cit Vendor'
 #. Label of the contact_section (Section Break) field in DocType 'Cit Church'
@@ -17531,6 +17590,11 @@ msgstr "错误"
 #, python-brace-format
 msgid "Established {0}"
 msgstr "创立于{0}年"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "EvangelizeIT is an app for evangelism that can be on the same site as Churchit. When a leader connects it to Churchit, EvangelizeIT hands each friend's reply to your church as a Connection Card, by default after a member makes the first contact. <b>How They Heard</b> starts with \"EvangelizeIT:\" and names the page. <b>Reply ID</b> is the ID of the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT sends replies only from people who are 18 or older."
+msgstr "EvangelizeIT 是一个传福音的应用，可以与 Churchit 装在同一个网站上。领袖把它连接到 Churchit 后，EvangelizeIT 会把朋友的每条回复作为联络卡交给您的教会，默认在会友完成第一次联系之后。<b>得知途径</b>以 \"EvangelizeIT:\" 开头，并写出页面名称。<b>回复编号</b>是该回复在 EvangelizeIT 中的编号，因此一条回复绝不会生成两张卡。EvangelizeIT 只发送 18 岁及以上人士的回复。"
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -20168,6 +20232,11 @@ msgstr "方式"
 msgid "How Did You Hear About Us?"
 msgstr "您是如何得知我们的？"
 
+#. Label of the consent_method (Select) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:213
+msgid "How They Agreed"
+msgstr "同意方式"
+
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:543
 msgid "How They Heard"
@@ -20193,6 +20262,12 @@ msgstr "两个人员的相似程度，从0到100。"
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:43
 msgid "How alike two people must be, from 0 to 100, before Churchit warns that a new person may already exist or lists them as a possible duplicate."
 msgstr "两个人员相似到什么程度（0到100）时，Churchit会提醒新人员可能已经存在，或将其列为疑似重复。"
+
+#. Description of the 'Consent' (Section Break) field in DocType 'Cit
+#. Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:204
+msgid "How and when the person agreed to be contacted. Each value is set once."
+msgstr "此人如何以及何时同意被联系。每个值只能设置一次。"
 
 #: frontend/src/pages/care/CareRequestSheet.vue:31
 msgid "How can we help?"
@@ -20321,6 +20396,10 @@ msgstr "我会参加"
 msgid "I can't this time"
 msgstr "这次不行"
 
+#: churchit/cit_people/people_provider.py:48
+msgid "I have a question"
+msgstr "我有一个问题"
+
 #: frontend/src/pages/faith/Memorize.vue:32
 msgid "I have stored up your word in my heart."
 msgstr "我将你的话藏在心里。"
@@ -20329,6 +20408,10 @@ msgstr "我将你的话藏在心里。"
 #: frontend/src/pages/home/PrayerNotice.vue:29
 msgid "I prayed"
 msgstr "我已代祷"
+
+#: churchit/cit_people/people_provider.py:47
+msgid "I trusted Christ"
+msgstr "我已信靠基督"
 
 #: frontend/src/pages/events/AttendanceRow.vue:58
 msgid "I was not there"
@@ -24566,6 +24649,12 @@ msgstr "进入智能名单"
 msgid "On a computer, the menu is a column on the left. On a phone, five tabs sit at the bottom: <b>This week</b>, <b>Check-in</b> (or <b>Sign-Ups</b> when your church does not use self check-in), <b>Groups</b>, <b>Prayer</b> and <b>More</b>, which opens everything else."
 msgstr "在电脑上，菜单是左侧的一栏。在手机上，底部有五个标签：<b>本周</b>、<b>签到</b>（教会不使用自助签到时为<b>报名</b>）、<b>小组</b>、<b>祷告</b>和<b>更多</b>，“更多”会打开其他所有内容。"
 
+#. Description of the 'How They Agreed' (Select) field in DocType 'Cit
+#. Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:210
+msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
+msgstr "在网页上（网页表单）、在纸上，或告诉某人。留空则为网页表单。"
+
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
 msgid "On a room that does not require approval, a new booking is <b>Approved</b> at once. On a room with <b>Requires Approval</b> ticked, a new booking is <b>Requested</b> until an approver decides. A booking that an approver of the room makes is approved at once."
@@ -26656,6 +26745,10 @@ msgstr "请登录后奉献。"
 msgid "Please log in to pray."
 msgstr "请登录后再祷告。"
 
+#: churchit/cit_people/people_provider.py:49
+msgid "Please pray for me"
+msgstr "请为我祷告"
+
 #: churchit/www/give.py:133
 msgid "Please provide your name and email."
 msgstr "请提供您的姓名和邮箱。"
@@ -26680,6 +26773,10 @@ msgstr "请指定讲道名称"
 #, python-brace-format
 msgid "Please type <code>{0}</code> exactly to confirm."
 msgstr "请准确输入<code>{0}</code>以确认。"
+
+#: churchit/cit_people/people_provider.py:50
+msgid "Please visit me"
+msgstr "请来探访我"
 
 #: churchit/cit_website/pages.py:74
 #: frontend/src/pages/giving/PledgeSheet.vue:57
@@ -28455,6 +28552,16 @@ msgstr "由{0}接替"
 #: churchit/cit_ministries/doctype/cit_ministry_team_assignment/cit_ministry_team_assignment.json:97
 msgid "Replaces"
 msgstr "接替对象"
+
+#. Label of the reference (Data) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:239
+msgid "Reply ID"
+msgstr "回复编号"
+
+#: churchit/cit_people/people_provider.py:105
+#, python-brace-format
+msgid "Reply: {0}"
+msgstr "回复：{0}"
 
 #. Label of the report (Attach) field in DocType 'Cit Background Check'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:128
@@ -32013,6 +32120,11 @@ msgstr "<b>通讯</b>工作区有两个快捷方式：<b>定时邮件</b>（等�
 msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
 msgstr "<b>已连接的AI应用</b>报表（设置侧边栏，模块设置）列出每个具有有效连接的人员和应用：何时连接、其令牌最后一次刷新的时间，以及它持有多少个有效令牌。它从不显示令牌。要让某个应用退出登录，请使用通知中的链接，或打开<b>OAuth的承载令牌</b>，按人员和应用过滤，然后删除这些令牌，或把它们的状态设为“撤销”。人员也可以在自己的“第三方应用”页面上撤销应用。"
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The <b>Consent</b> section of the card shows how the friend agreed to be contacted. <b>How They Agreed</b> is Web Form when the friend agreed on the page, and Verbal when the friend told a member. <b>Agreed On</b> is when the friend agreed, and <b>Wording</b> is the consent text that the friend saw. When the friend asked for church news, Churchit records the yes to Church News with these values. Nobody can change them after the card is saved."
+msgstr "卡片的<b>同意</b>部分显示朋友如何同意被联系。朋友在网页上同意时，<b>同意方式</b>为网页表单；朋友告诉会友时，为口头。<b>同意时间</b>是朋友同意的时间，<b>措辞</b>是朋友看到的同意文字。朋友要求接收教会消息时，Churchit 会用这些值记录对教会消息的同意。卡片保存后，任何人都不能更改这些值。"
+
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. A message from the contact form goes to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that is empty."
@@ -32397,6 +32509,11 @@ msgstr "户主成为主要联系人。“孩子”对应“孩子”，“配偶
 msgid "The Household Primary Contact becomes the family's Primary Contact. A person with Child set is a Child, and the others are Adults."
 msgstr "家庭主要联系人成为该家庭的主要联系人。标记为孩子的人员为“孩子”，其他人为“成人”。"
 
+#. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:236
+msgid "The ID of the reply in another app, such as EvangelizeIT, that sent this card."
+msgstr "发送此卡的其他应用（例如 EvangelizeIT）中的回复编号。"
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -32659,6 +32776,10 @@ msgstr "<b>我想要</b>下面的勾选框来自联络卡兴趣列表，默认�
 msgid "The capacity of an event is the total <b>Capacity</b> of the rooms in its approved room bookings. With no approved booking, or rooms with no capacity, there is no limit. The people in the room are those who are checked in and not collected or checked out. Volunteers are not counted. Set <b>Room Capacity</b> in <b>Check-In Settings</b>:"
 msgstr "聚会的人数上限是其已批准房间预订中各房间<b>人数上限</b>的总和。没有已批准的预订，或房间没有设置人数上限时，就没有限制。房间里的人是指已签到、且尚未被接走或签退的人。义工不计算在内。在<b>签到设置</b>中设置<b>房间人数上限</b>："
 
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.py:125
+msgid "The card has no last name. Ask for it."
+msgstr "此卡没有姓氏。请询问姓氏。"
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 #: churchit/cit_finances/doctype/cit_giving_gateway/cit_giving_gateway.json:66
@@ -32826,6 +32947,16 @@ msgstr "此奉献款的奉献批次已取消，因此您不能更改它的人员
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The collection row has no person, so the payment is not on a giving statement. If the sign-up is not paid in 24 hours, Churchit cancels it and gives its places to the waitlist."
 msgstr "该奉献批次行没有关联人员，所以这笔付款不会出现在奉献明细上。如果报名在24小时内未付款，Churchit会取消它，并把它的名额让给候补名单。"
+
+#. Description of the 'Wording' (Small Text) field in DocType 'Cit Connection
+#. Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:229
+msgid "The consent text that the person agreed to, as the page or the card showed it."
+msgstr "此人所同意的同意文字，与网页或卡片上显示的一致。"
+
+#: churchit/cit_people/people_provider.py:59
+msgid "The contact has no reference."
+msgstr "该联系信息没有参考编号。"
 
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:94
@@ -33552,6 +33683,11 @@ msgstr "与这张联络卡匹配的人员，或为它添加的来访者。Church
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:39
 msgid "The person this statement is addressed to."
 msgstr "此明细的收件人。"
+
+#: churchit/cit_people/people_provider.py:157
+#, python-brace-format
+msgid "The person withdrew the reply that made Connection Card {0}."
+msgstr "此人撤回了生成联络卡 {0} 的回复。"
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:88
@@ -36947,6 +37083,11 @@ msgstr "人数已满时，新的报名状态为<b>候补中</b>，同行的一�
 msgid "When a church is picked in a list or report Church filter, also show the records of its branches. Remembered for you only."
 msgstr "在列表或报表的“教会”过滤条件中选择一个教会时，同时显示其分堂的记录。此设置只对您本人有效。"
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "When a friend withdraws their reply, Churchit records that the person withdrew consent to email, texts and phone calls, and closes the follow-up cards that the card started. A card that Churchit did not process yet is deleted."
+msgstr "朋友撤回回复时，Churchit 会记录此人撤回了对电子邮件、短信和电话的同意，并关闭该卡启动的跟进卡。Churchit 尚未处理的卡会被删除。"
+
 #. Description of the 'Attendance Recorded On' (Datetime) field in DocType 'Cit
 #. Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:177
@@ -37554,6 +37695,12 @@ msgstr "见证人"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:122
 msgid "Word Mistakes"
 msgstr "逐词错误"
+
+#. Label of the consent_wording (Small Text) field in DocType 'Cit Connection
+#. Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:232
+msgid "Wording"
+msgstr "措辞"
 
 #. Label of the church_wording (Table) field in DocType 'Cit Giving Settings'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:129

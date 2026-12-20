@@ -19,6 +19,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] Code that sets a marriage date writes the Wedding life event (or `anniversary`, which `weddings.record_typed_anniversary` moves onto it), and code that reads one reads `anniversary`, `next_anniversary` or `marriage_years`, never a Wedding row ([Adding a report, chart or number card](../../../AGENTS.md#adding-a-report-chart-or-number-card)).
 - [ ] A currency comes from `cit_giving_settings.get_currency()`, and a shipped number card or chart leaves `currency` empty ([Giving and the fund ledger](../../../AGENTS.md#giving-and-the-fund-ledger)).
 - [ ] Existing sites keep working after migrate: no renamed or removed field, setting, whitelisted method or route without a patch and an upgrade path.
+- [ ] Another IBTools app reaches Churchit only through an `ibt_*` hook, and Churchit never checks another app by its name. A change to `churchit/cit_people/people_provider.py` keeps its names and signatures, or raises `INTERFACE`, and `test_people_provider` passes ([Integrations](../../../AGENTS.md#integrations)).
 
 ## Reading data
 

@@ -20,6 +20,7 @@ WITHDRAWN = "Withdrawn"
 DESK = "Desk"
 WEB_FORM = "Web Form"
 PAPER_FORM = "Paper Form"
+VERBAL = "Verbal"
 MEMBER_PORTAL = "Member Portal"
 UNSUBSCRIBE_LINK = "Unsubscribe Link"
 EMAIL_LINK = "Email Link"
@@ -76,6 +77,7 @@ def record(
 	purpose: str | None = None,
 	method: str = DESK,
 	recorded_on=None,
+	notes: str | None = None,
 ) -> list[str]:
 	"""Add a consent for each of *people* and return their names."""
 	return [
@@ -88,6 +90,7 @@ def record(
 				"status": status,
 				"method": method,
 				"recorded_on": recorded_on or now_datetime(),
+				"notes": notes,
 			}
 		)
 		.insert(ignore_permissions=True)

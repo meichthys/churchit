@@ -1049,6 +1049,17 @@ to the user (not installed, or Raven's own permission check refuses). Do not add
 Document Notification to a Churchit doctype. Raven does not follow church scoping, so the manual
 gives Raven access by hand.
 
+Other IBTools apps on the site, such as EvangelizeIT, find Churchit only through `ibt_*` hooks in
+`hooks.py`, and Churchit never checks one of them by its app name. Churchit declares two:
+`ibt_people_provider` names `cit_people/people_provider.py`, through which another app hands over
+a person who asked the church to contact them (a Connection Card that keeps the app's `reference`)
+and asks about its members, and `ibt_palette_style` names `cit_website.palette.get_palette_style`.
+Only server code calls the provider, so nothing in it is whitelisted. Its names and signatures are
+a contract that another repository depends on: change one only with a new `INTERFACE`, and keep
+`cit_people/test_people_provider.py` passing. The member app finds the other apps a member may
+open on Frappe's Apps screen (`add_to_apps_screen`, through `portal.nav.get_other_apps`), never by
+name.
+
 ## The switch
 
 `Cit Features.enable_multi_church` is off by default and a single-church site must notice nothing.
@@ -2895,6 +2906,12 @@ lists for its Link column (`cit_connection_card.js`).
 Form) for the card's person, desk cards included. A tick counts only for an address or number
 already on the person's record (`contacts.get_holders`, phones on `digits`), and never overrides a
 withdrawal on record, because guest input cannot prove who ticked it.
+
+A card can also come from another app through `people_provider.receive_contact` (see
+"Integrations"). Its Consent section (`consent_method`, `consented_at`, `consent_wording`, each set
+once) gives the How, Recorded On and Notes of the Given that `record_consent` writes; blank is Web
+Form, at the time of processing. `last_name` is optional on the doctype but required on the web
+form. The matcher links no card without one, so the card's follow-up reason asks for it.
 
 A card can come from a Connection Card Photo (`card_photo`, set once, filled by `drafts.make_draft` or by
 Copy by Hand on the photo form). `validate` refuses a photo that the user cannot write or that has its

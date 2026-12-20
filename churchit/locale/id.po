@@ -5663,6 +5663,11 @@ msgstr "<span class=\"h3\">Tautan kalender untuk relawan</span>"
 msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">Kapasitas dan daftar tunggu</span>"
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
+msgstr "<span class=\"h3\">Kartu dari EvangelizeIT</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
 msgstr "<span class=\"h3\">Catatan kasus</span>"
@@ -7771,6 +7776,11 @@ msgstr "Pemesanan dari halaman ini paling lama satu hari. Hubungi kantor gereja 
 msgid "A branch church that leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank uses its parent church's. Leave Legal Name and Tax ID blank on a branch when the main church is the registered charity that issues the receipts. The name, address and contact line on anything a branch prints are always its own."
 msgstr "Gereja cabang yang mengosongkan <b>Nama Resmi</b>, <b>NPWP</b>, <b>Terjemahan Alkitab Bawaan</b>, atau <b>Situs Web</b> memakai milik gereja induknya. Kosongkan Nama Resmi dan NPWP pada gereja cabang jika gereja induk adalah badan hukum terdaftar yang menerbitkan tanda terima. Nama, alamat, dan baris kontak pada apa pun yang dicetak gereja cabang selalu miliknya sendiri."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "A card from EvangelizeIT can have no last name. Churchit then never links the card to someone in People: it adds a new Visitor, and the follow-up card asks you to get the last name."
+msgstr "Kartu dari EvangelizeIT dapat tidak memiliki nama belakang. Churchit lalu tidak pernah menautkan kartu ke seseorang di Jemaat: Churchit menambahkan Pengunjung baru, dan kartu tindak lanjut meminta Anda menanyakan nama belakangnya."
+
 #. Description of the 'Triggers' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:86
@@ -8524,6 +8534,11 @@ msgstr "Referensi yang tidak ada di Alkitab diberi garis merah beserta alasannya
 #: churchit/cit_people/doctype/cit_person_relationship/cit_person_relationship.json:4
 msgid "A relationship to a person in another household, such as a grandparent."
 msgstr "Hubungan dengan seseorang di rumah tangga lain, mis. kakek atau nenek."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. When a Connection Card Interest has the same name as one of them, the card gets that interest, so a workflow can start on it. The others and the friend's address are in the <b>Message</b>."
+msgstr "Sebuah balasan menyatakan satu atau lebih dari ini: Saya sudah percaya kepada Kristus; Saya punya pertanyaan; Mohon doakan saya; Mohon kunjungi saya. Jika sebuah Minat di Kartu Perkenalan bernama sama dengan salah satunya, kartu mendapat minat itu, sehingga sebuah alur dapat dimulai darinya. Yang lain dan alamat teman ada di <b>Pesan</b>."
 
 #. Description of a DocType
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:5
@@ -9654,6 +9669,11 @@ msgstr "Lokasi alamat tidak dapat ditemukan di peta."
 msgid "Address to place the map pin on. Kept apart from the mailing Addresses."
 msgstr ""
 
+#: churchit/cit_people/people_provider.py:106
+#, python-brace-format
+msgid "Address: {0}"
+msgstr "Alamat: {0}"
+
 #. Label of the addresses (Table) field in DocType 'Cit Missionary'
 #. Label of the addresses (Table) field in DocType 'Cit Missionary Agency'
 #. Label of the show_addresses (Check) field in DocType 'Cit Contact
@@ -9862,6 +9882,15 @@ msgstr "Instruksi Agen sudah menyebut panduan Churchit."
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:299
 msgid "Agent Instructions now name the Churchit guide."
 msgstr "Instruksi Agen sekarang menyebut panduan Churchit."
+
+#. Label of the consented_at (Datetime) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:221
+msgid "Agreed On"
+msgstr "Disetujui Pada"
+
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.py:92
+msgid "Agreed On cannot be in the future."
+msgstr "Tanggal persetujuan tidak boleh di masa depan."
 
 #. Label of the is_alert (Check) field in DocType 'Cit Person Note'
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:86
@@ -11605,6 +11634,12 @@ msgstr "Ulang Tahun dan Ulang Tahun Pernikahan"
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:237
 msgid "Blank Back Cover"
 msgstr "Sampul Belakang Kosong"
+
+#. Description of the 'Agreed On' (Datetime) field in DocType 'Cit Connection
+#. Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:218
+msgid "Blank is the time Churchit processes the card."
+msgstr "Jika kosong, waktunya adalah saat Churchit memproses kartu."
 
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.py:40
 #, python-brace-format
@@ -13862,6 +13897,16 @@ msgstr "Churchit tidak memeriksa label itu: label itu adalah pernyataan Anda, da
 msgid "Churchit does not know about a STOP reply, so it continues to send texts to that number, and each one shows Error. When a person asks to stop texts, record it: add a Communication Consent for the person with the channel SMS and the status Withdrawn."
 msgstr "Churchit tidak mengetahui balasan STOP, sehingga Churchit terus mengirim SMS ke nomor itu, dan setiap SMS menampilkan Kesalahan. Jika seseorang meminta SMS dihentikan, catat permintaannya: tambahkan Izin Komunikasi untuk orang itu dengan kanal SMS dan status Ditarik."
 
+#: churchit/cit_people/people_provider.py:114
+#, python-brace-format
+msgid "Churchit does not know the consent method {0}."
+msgstr "Churchit tidak mengenal cara persetujuan {0}."
+
+#: churchit/cit_people/people_provider.py:95
+#, python-brace-format
+msgid "Churchit does not know the reply kind {0}."
+msgstr "Churchit tidak mengenal jenis balasan {0}."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit does not log these texts. STOP replies work as for all texts (see <a href=\"/desk/manual%3A-communications\">Text replies and STOP</a> in the Communications manual)."
 msgstr "Churchit tidak mencatat SMS ini di log. Balasan STOP berlaku seperti untuk semua SMS (lihat <a href=\"/desk/manual%3A-communications\">Balasan SMS dan STOP</a> di Panduan: Komunikasi)."
@@ -13999,6 +14044,10 @@ msgstr "Churchit menampilkan slide sebuah <a href=\"/desk/manual%3A-study\">Khot
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit sudah menyediakan jenis kegiatan seperti Ibadah Minggu Pagi, Persekutuan Doa, Perjamuan Kudus, Baptisan, dan Pertemuan Kelompok. Anda dapat menambahkan yang lain di <b>Jenis Kegiatan</b> pada folder Pengaturan."
+
+#: churchit/cit_people/people_provider.py:69
+msgid "Churchit takes a contact only from someone who is 18 or older."
+msgstr "Churchit hanya menerima kontak dari orang yang berusia 18 tahun atau lebih."
 
 #: churchit/ai/switch.py:171
 msgid "Churchit turned off AI access (MCP) on this site"
@@ -15066,6 +15115,10 @@ msgstr "Ditutup"
 msgid "Closed On"
 msgstr "Ditutup Pada"
 
+#: churchit/cit_people/people_provider.py:169
+msgid "Closed when the person withdrew their reply."
+msgstr "Ditutup saat orang tersebut menarik balasannya."
+
 #: churchit/cit_people/privacy.py:261
 msgid "Closed when the person's personal data was removed."
 msgstr "Ditutup saat data pribadi orang itu dihapus."
@@ -15422,6 +15475,12 @@ msgstr "Connection Status"
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:56
 msgid "Connections"
 msgstr "Koneksi"
+
+#. Label of the section_break_consent (Section Break) field in DocType 'Cit
+#. Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:207
+msgid "Consent"
+msgstr "Persetujuan"
 
 #. Label of the section_break_1 (Section Break) field in DocType 'Cit Vendor'
 #. Label of the contact_section (Section Break) field in DocType 'Cit Church'
@@ -17531,6 +17590,11 @@ msgstr "Kesalahan"
 #, python-brace-format
 msgid "Established {0}"
 msgstr "Berdiri sejak {0}"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "EvangelizeIT is an app for evangelism that can be on the same site as Churchit. When a leader connects it to Churchit, EvangelizeIT hands each friend's reply to your church as a Connection Card, by default after a member makes the first contact. <b>How They Heard</b> starts with \"EvangelizeIT:\" and names the page. <b>Reply ID</b> is the ID of the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT sends replies only from people who are 18 or older."
+msgstr "EvangelizeIT adalah aplikasi penginjilan yang dapat berada di situs yang sama dengan Churchit. Saat seorang pemimpin menghubungkannya ke Churchit, EvangelizeIT menyerahkan setiap balasan seorang teman kepada gereja Anda sebagai Kartu Perkenalan, secara bawaan setelah seorang anggota melakukan kontak pertama. <b>Mengenal Gereja dari</b> diawali dengan \"EvangelizeIT:\" dan menyebut halamannya. <b>ID Balasan</b> adalah ID balasan di EvangelizeIT, sehingga satu balasan tidak pernah membuat dua kartu. EvangelizeIT hanya mengirim balasan dari orang yang berusia 18 tahun atau lebih."
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -20168,6 +20232,11 @@ msgstr "Cara"
 msgid "How Did You Hear About Us?"
 msgstr "Dari Mana Anda Mengetahui Gereja Kami?"
 
+#. Label of the consent_method (Select) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:213
+msgid "How They Agreed"
+msgstr "Cara Menyetujui"
+
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:543
 msgid "How They Heard"
@@ -20193,6 +20262,12 @@ msgstr "Seberapa mirip kedua orang itu, dari 0 sampai 100."
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:43
 msgid "How alike two people must be, from 0 to 100, before Churchit warns that a new person may already exist or lists them as a possible duplicate."
 msgstr "Tingkat kemiripan dua orang, dari 0 sampai 100, yang harus tercapai sebelum Churchit memperingatkan bahwa jemaat baru mungkin sudah ada atau mencantumkannya sebagai kemungkinan duplikat."
+
+#. Description of the 'Consent' (Section Break) field in DocType 'Cit
+#. Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:204
+msgid "How and when the person agreed to be contacted. Each value is set once."
+msgstr "Bagaimana dan kapan orang tersebut setuju untuk dihubungi. Setiap nilai hanya diisi sekali."
 
 #: frontend/src/pages/care/CareRequestSheet.vue:31
 msgid "How can we help?"
@@ -20321,6 +20396,10 @@ msgstr "Saya akan datang"
 msgid "I can't this time"
 msgstr "Kali ini saya tidak bisa"
 
+#: churchit/cit_people/people_provider.py:48
+msgid "I have a question"
+msgstr "Saya punya pertanyaan"
+
 #: frontend/src/pages/faith/Memorize.vue:32
 msgid "I have stored up your word in my heart."
 msgstr "Firman-Mu telah kusimpan di dalam hatiku."
@@ -20329,6 +20408,10 @@ msgstr "Firman-Mu telah kusimpan di dalam hatiku."
 #: frontend/src/pages/home/PrayerNotice.vue:29
 msgid "I prayed"
 msgstr "Saya sudah berdoa"
+
+#: churchit/cit_people/people_provider.py:47
+msgid "I trusted Christ"
+msgstr "Saya sudah percaya kepada Kristus"
 
 #: frontend/src/pages/events/AttendanceRow.vue:58
 msgid "I was not there"
@@ -24566,6 +24649,12 @@ msgstr "Masuk Daftar Pintar"
 msgid "On a computer, the menu is a column on the left. On a phone, five tabs sit at the bottom: <b>This week</b>, <b>Check-in</b> (or <b>Sign-Ups</b> when your church does not use self check-in), <b>Groups</b>, <b>Prayer</b> and <b>More</b>, which opens everything else."
 msgstr "Di komputer, menu berupa kolom di sebelah kiri. Di ponsel, lima tab ada di bagian bawah: <b>Minggu ini</b>, <b>Check-in</b> (atau <b>Pendaftaran</b> jika gereja Anda tidak memakai check-in mandiri), <b>Kelompok</b>, <b>Doa</b> dan <b>Lainnya</b>, yang membuka semua hal lain."
 
+#. Description of the 'How They Agreed' (Select) field in DocType 'Cit
+#. Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:210
+msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
+msgstr "Di halaman (Formulir Web), di kertas, atau dengan memberi tahu seseorang. Jika kosong, berarti Formulir Web."
+
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
 msgid "On a room that does not require approval, a new booking is <b>Approved</b> at once. On a room with <b>Requires Approval</b> ticked, a new booking is <b>Requested</b> until an approver decides. A booking that an approver of the room makes is approved at once."
@@ -26656,6 +26745,10 @@ msgstr "Silakan masuk untuk memberi persembahan."
 msgid "Please log in to pray."
 msgstr "Silakan masuk untuk berdoa."
 
+#: churchit/cit_people/people_provider.py:49
+msgid "Please pray for me"
+msgstr "Mohon doakan saya"
+
 #: churchit/www/give.py:133
 msgid "Please provide your name and email."
 msgstr "Silakan isi nama dan email Anda."
@@ -26680,6 +26773,10 @@ msgstr "Silakan sebutkan nama khotbah"
 #, python-brace-format
 msgid "Please type <code>{0}</code> exactly to confirm."
 msgstr "Silakan ketik <code>{0}</code> persis untuk mengonfirmasi."
+
+#: churchit/cit_people/people_provider.py:50
+msgid "Please visit me"
+msgstr "Mohon kunjungi saya"
 
 #: churchit/cit_website/pages.py:74
 #: frontend/src/pages/giving/PledgeSheet.vue:57
@@ -28455,6 +28552,16 @@ msgstr "Digantikan oleh {0}"
 #: churchit/cit_ministries/doctype/cit_ministry_team_assignment/cit_ministry_team_assignment.json:97
 msgid "Replaces"
 msgstr "Menggantikan"
+
+#. Label of the reference (Data) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:239
+msgid "Reply ID"
+msgstr "ID Balasan"
+
+#: churchit/cit_people/people_provider.py:105
+#, python-brace-format
+msgid "Reply: {0}"
+msgstr "Balasan: {0}"
 
 #. Label of the report (Attach) field in DocType 'Cit Background Check'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:128
@@ -32013,6 +32120,11 @@ msgstr "Ruang kerja <b>Komunikasi</b> memiliki dua pintasan: <b>Email Terjadwal<
 msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
 msgstr "Laporan <b>Aplikasi AI Terhubung</b> (bilah sisi Pengaturan, Pengaturan Modul) mencantumkan setiap orang dan aplikasi yang memiliki koneksi aktif: kapan terhubung, kapan tokennya terakhir diperbarui, dan berapa token aktif yang dimilikinya. Laporan ini tidak pernah menampilkan token. Untuk mengeluarkan suatu aplikasi, pakai tautan di pemberitahuan, atau buka <b>OAuth Bearer Token</b>, filter menurut orang dan aplikasinya, lalu hapus tokennya atau atur Statusnya ke Dicabut. Seseorang juga dapat mencabut akses aplikasi di halaman Aplikasi Pihak Ketiga miliknya."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The <b>Consent</b> section of the card shows how the friend agreed to be contacted. <b>How They Agreed</b> is Web Form when the friend agreed on the page, and Verbal when the friend told a member. <b>Agreed On</b> is when the friend agreed, and <b>Wording</b> is the consent text that the friend saw. When the friend asked for church news, Churchit records the yes to Church News with these values. Nobody can change them after the card is saved."
+msgstr "Bagian <b>Persetujuan</b> pada kartu menunjukkan bagaimana teman itu setuju untuk dihubungi. <b>Cara Menyetujui</b> adalah Formulir Web jika teman itu setuju di halaman, dan Lisan jika ia memberi tahu seorang anggota. <b>Disetujui Pada</b> adalah waktu teman itu setuju, dan <b>Teks</b> adalah teks persetujuan yang dilihatnya. Jika teman itu meminta berita gereja, Churchit mencatat persetujuan untuk Berita Gereja dengan nilai-nilai ini. Tidak ada yang dapat mengubahnya setelah kartu disimpan."
+
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. A message from the contact form goes to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that is empty."
@@ -32397,6 +32509,11 @@ msgstr "Head of Household menjadi Kontak Utama. Child menjadi Anak, dan Spouse a
 msgid "The Household Primary Contact becomes the family's Primary Contact. A person with Child set is a Child, and the others are Adults."
 msgstr "Household Primary Contact menjadi Kontak Utama keluarga. Orang yang diisi Child menjadi Anak, dan yang lain menjadi Dewasa."
 
+#. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:236
+msgid "The ID of the reply in another app, such as EvangelizeIT, that sent this card."
+msgstr "ID balasan di aplikasi lain, seperti EvangelizeIT, yang mengirim kartu ini."
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -32659,6 +32776,10 @@ msgstr "Kotak di bawah <b>Saya Ingin</b> berasal dari daftar Minat di Kartu Perk
 msgid "The capacity of an event is the total <b>Capacity</b> of the rooms in its approved room bookings. With no approved booking, or rooms with no capacity, there is no limit. The people in the room are those who are checked in and not collected or checked out. Volunteers are not counted. Set <b>Room Capacity</b> in <b>Check-In Settings</b>:"
 msgstr "Kapasitas sebuah kegiatan adalah total <b>Kapasitas</b> ruangan dalam pemesanan ruangan yang disetujui. Jika tidak ada pemesanan yang disetujui, atau ruangannya tidak punya kapasitas, tidak ada batas. Orang di dalam ruangan adalah mereka yang sudah check-in dan belum dijemput atau check-out. Relawan tidak dihitung. Atur <b>Kapasitas Ruangan</b> di <b>Pengaturan Check-in</b>:"
 
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.py:125
+msgid "The card has no last name. Ask for it."
+msgstr "Kartu ini tidak memiliki nama belakang. Tanyakan."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 #: churchit/cit_finances/doctype/cit_giving_gateway/cit_giving_gateway.json:66
@@ -32826,6 +32947,16 @@ msgstr "Kolekte persembahan ini sudah dibatalkan, jadi Anda tidak bisa mengubah 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The collection row has no person, so the payment is not on a giving statement. If the sign-up is not paid in 24 hours, Churchit cancels it and gives its places to the waitlist."
 msgstr "Baris kolekte tidak punya data jemaat, jadi pembayaran itu tidak masuk rekap persembahan. Jika pendaftaran belum dibayar dalam 24 jam, Churchit membatalkannya dan memberikan tempatnya kepada daftar tunggu."
+
+#. Description of the 'Wording' (Small Text) field in DocType 'Cit Connection
+#. Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:229
+msgid "The consent text that the person agreed to, as the page or the card showed it."
+msgstr "Teks persetujuan yang disetujui orang tersebut, seperti yang ditampilkan halaman atau kartu."
+
+#: churchit/cit_people/people_provider.py:59
+msgid "The contact has no reference."
+msgstr "Kontak tidak memiliki referensi."
 
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:94
@@ -33552,6 +33683,11 @@ msgstr "Jemaat yang dicocokkan dengan kartu ini, atau Pengunjung yang ditambahka
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement.json:39
 msgid "The person this statement is addressed to."
 msgstr "Orang yang dituju rekap ini."
+
+#: churchit/cit_people/people_provider.py:157
+#, python-brace-format
+msgid "The person withdrew the reply that made Connection Card {0}."
+msgstr "Orang tersebut menarik balasan yang membuat Kartu Perkenalan {0}."
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:88
@@ -36947,6 +37083,11 @@ msgstr "Jika kapasitas penuh, pendaftaran baru menjadi <b>Dalam Daftar Tunggu</b
 msgid "When a church is picked in a list or report Church filter, also show the records of its branches. Remembered for you only."
 msgstr "Jika sebuah gereja dipilih di filter Gereja pada daftar atau laporan, tampilkan juga data gereja cabangnya. Hanya diingat untuk Anda."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "When a friend withdraws their reply, Churchit records that the person withdrew consent to email, texts and phone calls, and closes the follow-up cards that the card started. A card that Churchit did not process yet is deleted."
+msgstr "Saat seorang teman menarik balasannya, Churchit mencatat bahwa orang itu menarik izin untuk email, SMS, dan panggilan telepon, lalu menutup kartu tindak lanjut yang dimulai oleh kartu itu. Kartu yang belum diproses Churchit akan dihapus."
+
 #. Description of the 'Attendance Recorded On' (Datetime) field in DocType 'Cit
 #. Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:177
@@ -37554,6 +37695,12 @@ msgstr "Saksi"
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:122
 msgid "Word Mistakes"
 msgstr "Kesalahan Kata"
+
+#. Label of the consent_wording (Small Text) field in DocType 'Cit Connection
+#. Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:232
+msgid "Wording"
+msgstr "Teks"
 
 #. Label of the church_wording (Table) field in DocType 'Cit Giving Settings'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:129
