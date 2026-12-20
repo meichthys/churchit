@@ -72,6 +72,9 @@ add_to_apps_screen = [
 	}
 ]
 
+# Other IBTools apps on the site, such as EvangelizeIT, find Churchit through these hooks, never by its name.
+ibt_palette_style = "churchit.cit_website.palette.get_palette_style"
+
 # Includes in <head>
 # ------------------
 
