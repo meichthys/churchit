@@ -64,9 +64,9 @@ Delete a photo that you do not use when you are done with it. Deleting a Connect
 
 ## Cards from EvangelizeIT
 
-EvangelizeIT is an app for evangelism that can be on the same site as Churchit. When a leader connects it to Churchit, EvangelizeIT hands each friend's reply to your church as a Connection Card, by default after a member makes the first contact. **How They Heard** starts with "EvangelizeIT:" and names the page. **Reply ID** is the ID of the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT sends replies only from people who are 18 or older.
+EvangelizeIT is an app for evangelism that can be on the same site as Churchit. When a leader connects it to Churchit, EvangelizeIT hands each friend's reply to your church as a Connection Card, by default after a member makes the first contact. **How Did You Hear About Us?** starts with "EvangelizeIT:" and names the page. **Reply ID** is the ID of the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT sends replies only from people who are 18 or older.
 
-A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. When a Connection Card Interest has the same name as one of them, the card gets that interest, so a workflow can start on it. The others and the friend's address are in the **Message**.
+A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. When a Connection Card Interest has the same name as one of them, the card gets that interest, so a workflow can start on it. **Anything Else?** has the others and the friend's address.
 
 The **Consent** section of the card shows how the friend agreed to be contacted. **How They Agreed** is Web Form when the friend agreed on the page, and Verbal when the friend told a member. **Agreed On** is when the friend agreed, and **Wording** is the consent text that the friend saw. When the friend asked for church news, Churchit records the yes to Church News with these values. Nobody can change them after the card is saved.
 

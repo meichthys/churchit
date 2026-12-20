@@ -8537,8 +8537,8 @@ msgstr "다른 가정에 속한 교인과의 관계입니다(예: 조부모)."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. When a Connection Card Interest has the same name as one of them, the card gets that interest, so a workflow can start on it. The others and the friend's address are in the <b>Message</b>."
-msgstr "응답에는 다음 중 하나 이상이 담깁니다: 그리스도를 믿기로 했습니다, 질문이 있습니다, 저를 위해 기도해 주세요, 저를 방문해 주세요. 환영 카드 관심사 중 하나가 이 중 하나와 이름이 같으면 카드에 그 관심사가 붙고, 워크플로가 그것으로 시작될 수 있습니다. 나머지와 친구의 주소는 <b>메시지</b>에 있습니다."
+msgid "A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. When a Connection Card Interest has the same name as one of them, the card gets that interest, so a workflow can start on it. <b>Anything Else?</b> has the others and the friend's address."
+msgstr "응답에는 다음 중 하나 이상이 담깁니다: 그리스도를 믿기로 했습니다, 질문이 있습니다, 저를 위해 기도해 주세요, 저를 방문해 주세요. 환영 카드 관심사 중 하나가 이 중 하나와 이름이 같으면 카드에 그 관심사가 붙고, 워크플로가 그것으로 시작될 수 있습니다. <b>그 밖에 하실 말씀이 있습니까?</b> 칸에는 나머지와 친구의 주소가 있습니다."
 
 #. Description of a DocType
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:5
@@ -17593,8 +17593,8 @@ msgstr "{0}년 설립"
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "EvangelizeIT is an app for evangelism that can be on the same site as Churchit. When a leader connects it to Churchit, EvangelizeIT hands each friend's reply to your church as a Connection Card, by default after a member makes the first contact. <b>How They Heard</b> starts with \"EvangelizeIT:\" and names the page. <b>Reply ID</b> is the ID of the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT sends replies only from people who are 18 or older."
-msgstr "EvangelizeIT는 Churchit과 같은 사이트에 둘 수 있는 전도 앱입니다. 리더가 EvangelizeIT를 Churchit에 연결하면, EvangelizeIT는 친구의 각 응답을 환영 카드로 교회에 넘깁니다. 기본적으로 교인이 첫 연락을 한 뒤에 넘깁니다. <b>교회를 알게 된 경로</b>는 \"EvangelizeIT:\"로 시작하고 페이지 이름을 적습니다. <b>응답 ID</b>는 EvangelizeIT에서의 응답 ID이므로, 한 응답으로 카드가 두 장 만들어지지 않습니다. EvangelizeIT는 18세 이상인 사람의 응답만 보냅니다."
+msgid "EvangelizeIT is an app for evangelism that can be on the same site as Churchit. When a leader connects it to Churchit, EvangelizeIT hands each friend's reply to your church as a Connection Card, by default after a member makes the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page. <b>Reply ID</b> is the ID of the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT sends replies only from people who are 18 or older."
+msgstr "EvangelizeIT는 Churchit과 같은 사이트에 둘 수 있는 전도 앱입니다. 리더가 EvangelizeIT를 Churchit에 연결하면, EvangelizeIT는 친구의 각 응답을 환영 카드로 교회에 넘깁니다. 기본적으로 교인이 첫 연락을 한 뒤에 넘깁니다. <b>저희 교회를 어떻게 알게 되셨습니까?</b> 칸은 \"EvangelizeIT:\"로 시작하고 페이지 이름을 적습니다. <b>응답 ID</b>는 EvangelizeIT에서의 응답 ID이므로, 한 응답으로 카드가 두 장 만들어지지 않습니다. EvangelizeIT는 18세 이상인 사람의 응답만 보냅니다."
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
