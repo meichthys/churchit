@@ -226,6 +226,15 @@ class TestReceiveContact(PeopleProviderTestCase):
 		)
 
 
+class TestHooks(PeopleProviderTestCase):
+	def test_the_hooks_name_the_provider_and_the_palette(self):
+		"""Other apps find Churchit only through these hooks, so a wrong path would cut them off with no error."""
+		hooks = frappe.get_hooks(app_name="churchit")
+
+		self.assertIs(frappe.get_module(hooks["ibt_people_provider"][-1]), provider)
+		self.assertIsInstance(frappe.get_attr(hooks["ibt_palette_style"][-1])(), str)
+
+
 class TestContactStatus(PeopleProviderTestCase):
 	def test_a_card_waits_then_is_done_then_gone_when_the_person_is_erased(self):
 		card = self.receive("_test-provider-status", last_name="Status")
