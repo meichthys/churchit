@@ -25,7 +25,11 @@ self.addEventListener("activate", (event) => {
 			.then((keys) =>
 				Promise.all(
 					keys
-						.filter((key) => key !== CACHE)
+						// Other apps on the site (EvangelizeIT at /evangelize) keep caches of their own.
+						.filter(
+							(key) =>
+								key.startsWith("churchit-") && key !== CACHE,
+						)
 						.map((key) => caches.delete(key)),
 				),
 			)
