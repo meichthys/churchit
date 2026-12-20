@@ -19,6 +19,13 @@ export interface SiteLink {
 	href: string;
 }
 
+/** Another app of the site that the member may open, from Frappe's Apps screen. */
+export interface OtherApp {
+	name: string;
+	title: string;
+	route: string;
+}
+
 export interface Boot {
 	site_name: string;
 	socketio_port: number | null;
@@ -43,6 +50,7 @@ export interface Boot {
 	website_home: string | null;
 	navigation: NavSection[];
 	site_links: SiteLink[];
+	other_apps: OtherApp[];
 	hidden_pages: string[];
 }
 

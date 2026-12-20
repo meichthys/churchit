@@ -8,6 +8,7 @@ The admin owns the menu rows (Desk > Portal Settings). A row for a page the app 
 """
 
 from frappe import _, _lt
+from frappe.apps import DESK_APP_PATTERN, get_apps
 from frappe.website.utils import get_portal_sidebar_items
 
 from churchit.cit_website.pages import get_hidden_pages, is_link_off, is_page_off
@@ -82,15 +83,31 @@ def get_site_links(hidden: set[str]) -> list[dict]:
 	]
 
 
+def get_other_apps() -> list[dict]:
+	"""The other apps of the site that the member may open, from Frappe's Apps screen: [{name, title, route}].
+
+	A desk app is left out, Churchit's own included: the menu's Desk link opens the desk for staff.
+	"""
+	return [
+		{"name": app["name"], "title": app["title"], "route": app["route"]}
+		for app in get_apps()
+		if app.get("route") and not DESK_APP_PATTERN.match(app["route"])
+	]
+
+
 def get_menu() -> dict:
-	"""The navigation, the website links and the hidden pages, for the app's boot.
+	"""The navigation, the website links, the other apps and the hidden pages, for the app's boot.
 
 	Only the app's own pages and its website links go to the browser: the hidden set also holds the
 	routes of the members-only Web Pages a visitor may not open, which the browser must not learn.
+	An app that a menu row already opens shows once, as that row.
 	"""
 	hidden = get_hidden_pages()
+	navigation = get_navigation(hidden)
+	linked = {link["href"] for section in navigation for link in section["links"]}
 	return {
-		"navigation": get_navigation(hidden),
+		"navigation": navigation,
 		"site_links": get_site_links(hidden),
+		"other_apps": [app for app in get_other_apps() if app["route"] not in linked],
 		"hidden_pages": sorted(page for page in hidden if page in APP_PAGES or page in SITE_PAGES),
 	}

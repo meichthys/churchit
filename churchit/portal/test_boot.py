@@ -156,6 +156,44 @@ class TestMemberPortalPage(RollbackEachTest):
 
 		self.assertNotIn("calendar", [link["page"] for link in get_menu()["site_links"]])
 
+	def test_the_menu_lists_the_other_apps_and_no_desk_app(self):
+		frappe.set_user(MEMBER)
+		apps = [
+			{"name": "churchit", "title": "Churchit", "route": "/desk/summary", "logo": None},
+			{"name": "example_app", "title": "Example App", "route": "/example", "logo": None},
+			{"name": "example_desk", "title": "Example Desk", "route": "/desk", "logo": None},
+		]
+
+		with patch("churchit.portal.nav.get_apps", return_value=apps):
+			other_apps = get_menu()["other_apps"]
+
+		self.assertEqual(other_apps, [{"name": "example_app", "title": "Example App", "route": "/example"}])
+
+	def test_an_app_that_a_menu_row_opens_shows_once(self):
+		frappe.set_user(MEMBER)
+		app = {"name": "example_app", "title": "Example App", "route": "/example", "logo": None}
+		row = {"title": "Example App", "route": "/example", "enabled": 1}
+
+		with (
+			patch("churchit.portal.nav.get_apps", return_value=[app]),
+			patch("churchit.portal.nav.get_portal_sidebar_items", return_value=[row]),
+		):
+			menu = get_menu()
+
+		self.assertEqual(menu["other_apps"], [])
+		self.assertIn(
+			"/example", [link["href"] for section in menu["navigation"] for link in section["links"]]
+		)
+
+	def test_a_site_with_no_other_app_lists_none(self):
+		"""Churchit's own tile is for desk users, and this site has no other app with a tile."""
+		frappe.set_user(MEMBER)
+		# The Apps screen list is cached for the request, which a test shares with the ones before it.
+		frappe.local.request_cache.clear()
+		self.addCleanup(frappe.local.request_cache.clear)
+
+		self.assertEqual(get_menu()["other_apps"], [])
+
 
 class TestPortalAccess(RollbackEachTest):
 	def tearDown(self):
