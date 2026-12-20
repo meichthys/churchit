@@ -10,7 +10,7 @@ whitelisted. Their names and signatures are a contract: a change that breaks it 
 
 import frappe
 from frappe import N_, _
-from frappe.utils import convert_utc_to_system_timezone, get_datetime
+from frappe.utils import cint, convert_utc_to_system_timezone, get_datetime
 
 from churchit.church_scope import allowed_churches, root_church
 from churchit.cit_communications import push
@@ -65,7 +65,7 @@ def receive_contact(contact: dict) -> dict:
 
 def get_card_values(contact: dict) -> dict:
 	"""The Connection Card of *contact*. Its ticks say yes to Church News, so only church_news sets them."""
-	if contact.get("is_adult") is not True:
+	if not cint(contact.get("is_adult")):
 		frappe.throw(_("Churchit takes a contact only from someone who is 18 or older."))
 	interests, other_kinds = get_reply_kinds(contact.get("wants") or [])
 	wants_news = bool(contact.get("church_news"))

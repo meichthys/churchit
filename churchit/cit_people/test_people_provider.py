@@ -111,6 +111,10 @@ class TestReceiveContact(PeopleProviderTestCase):
 		self.assertEqual(frappe.db.get_value(CARD, first["name"], "status"), "New")
 		self.enqueue_doc.assert_called_once()
 
+	def test_an_adult_may_come_as_a_check_value(self):
+		"""Frappe keeps a Check as 1, so the other app may hand over the value that it stores."""
+		self.assertEqual(self.receive("_test-provider-check", is_adult=1).reference, "_test-provider-check")
+
 	def test_the_card_carries_the_contact(self):
 		card = self.receive(
 			"_test-provider-fields",
@@ -151,6 +155,7 @@ class TestReceiveContact(PeopleProviderTestCase):
 	def test_a_contact_it_cannot_take_is_refused_with_a_reason(self):
 		refused = {
 			"_test-provider-minor": {"is_adult": False},
+			"_test-provider-no-age": {"is_adult": None},
 			"_test-provider-kind": {"wants": ["dance"]},
 			"_test-provider-method": {"consent_method": "Shouted"},
 			"_test-provider-future": {"consented_at": str(add_days(get_datetime(), 1))},
