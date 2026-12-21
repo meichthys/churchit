@@ -771,6 +771,32 @@ class TestConnect(ConnectedSitesTestCase):
 			NotAConnectToken,
 		)
 
+	def test_a_member_who_only_handles_church_discipline_can_connect(self):
+		user = ensure_user(
+			"_test_connected_discipline@example.com", "ConnectedDiscipline", roles=("Church Discipline",)
+		)
+		site = self.register()
+
+		answer = self.get_message(self.connect(site, self.sign_in(site.site, user)["access_token"]))
+
+		self.assertEqual(answer["status"], WAITING)
+		self.assertTrue(frappe.db.exists(MEMBER, {"connected_site": site.site, "user": user}))
+
+	def test_titles_and_contact_lines_fit_what_the_app_takes(self):
+		site = make_connected_site(churches=(self.root,))
+		frappe.db.set_value("Cit Church", self.root, "church_name", "<Grace> " + "x" * 100)
+
+		with patch.object(people_provider, "get_contact_line", return_value="<b> " + "y" * 200):
+			answer = self.get_message(self.call(site.name, "get_connection", method="GET"))
+		info = self.get_message(self.send(METHOD_PATH + "ibt_people.get_site_info", method="GET"))
+
+		title = "Grace " + "x" * 74
+		self.assertEqual((answer["title"], info["title"], self.register()["title"]), (title,) * 3)
+		self.assertEqual(
+			answer["churches"],
+			[{"church": self.root, "title": title, "contact_line": "b " + "y" * 138}],
+		)
+
 	def test_the_switch_off_refuses_connect(self):
 		site = self.register()
 		token = self.sign_in(site.site, self.member)["access_token"]
@@ -935,6 +961,14 @@ class TestReceiveContact(ConnectedSitesTestCase):
 			frappe.db.get_value(CARD, self.get_message(response)["name"], "email"),
 			"_test_connected_good@example.com",
 		)
+
+	def test_an_empty_email_phone_or_time_of_consent_counts_as_no_value(self):
+		response = self.receive(email="", phone="", consented_at="")
+
+		card = frappe.db.get_value(
+			CARD, self.get_message(response)["name"], ["email", "phone", "consented_at"], as_dict=True
+		)
+		self.assertEqual(card, {"email": None, "phone": None, "consented_at": None})
 
 	def test_a_church_outside_the_app_is_refused(self):
 		self.assertRefused(self.receive(church=self.branch_b), ChurchNotInConnection)

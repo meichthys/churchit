@@ -58,6 +58,7 @@ CONNECT_ROLES = (
 	"Church Finance",
 	"Church Check-In",
 	"Church Follow-up",
+	"Church Discipline",
 	"Church Prayer Team",
 	"Church Manager",
 	"System Manager",
@@ -72,6 +73,8 @@ MAX_BODY = 64 * 1024
 MAX_WAITING_PER_USER = 3
 MOST_RECORDS = 100
 NAME_LENGTH = 140
+# The most characters that another app takes of a title or a contact line that this site sends.
+TITLE_LENGTH, CONTACT_LINE_LENGTH = 80, 140
 # The seconds that the app's clock may differ from this site's, and the seconds Redis keeps a nonce.
 CLOCK_SKEW = 300
 NONCE_SECONDS = 600
@@ -91,6 +94,8 @@ TEST_REDIRECT = re.compile(
 )
 # The free texts of a contact, which lose their HTML tags as the card takes them.
 CONTACT_TEXTS = ("first_name", "last_name", "address", "message", "how_heard", "consent_wording")
+# The keys of a contact whose empty string counts as no value, so the card stays empty there.
+EMPTY_AS_NONE = ("email", "phone", "consented_at")
 
 
 class CallRefused:
@@ -268,11 +273,15 @@ def get_redirect(redirect_uri: str) -> re.Match:
 def get_title() -> str:
 	"""This church site as the app names it: the main church's name, else the site's app name."""
 	church = root_church()
-	return (
-		(church and frappe.db.get_value("Cit Church", church, "church_name"))
-		or frappe.db.get_single_value("Website Settings", "app_name")
-		or ""
+	title = (church and frappe.db.get_value("Cit Church", church, "church_name")) or (
+		frappe.db.get_single_value("Website Settings", "app_name") or ""
 	)
+	return clean_text(title, TITLE_LENGTH)
+
+
+def clean_text(text: str | None, most: int) -> str | None:
+	"""*text* as another app takes it: with no < or >, and at most *most* characters; None stays None."""
+	return text and re.sub("[<>]", "", text)[:most]
 
 
 @frappe.whitelist(methods=["POST"])
@@ -430,8 +439,8 @@ def get_connection_answer(site) -> dict:
 		"churches": [
 			{
 				"church": church,
-				"title": frappe.db.get_value("Cit Church", church, "church_name"),
-				"contact_line": people_provider.get_contact_line(church),
+				"title": clean_text(frappe.db.get_value("Cit Church", church, "church_name"), TITLE_LENGTH),
+				"contact_line": clean_text(people_provider.get_contact_line(church), CONTACT_LINE_LENGTH),
 			}
 			for church in churches
 		],
@@ -498,9 +507,11 @@ def check_contact(contact) -> dict:
 	if invalid:
 		refuse(ContactRefused, _("The field {0} is not valid.").format(invalid))
 
+	contact = {**dict.fromkeys(CONTACT_RULES), **contact}
+	contact.update({key: contact[key] or None for key in EMPTY_AS_NONE})
 	return {
 		key: strip_html_tags(value) if key in CONTACT_TEXTS and value else value
-		for key, value in {**dict.fromkeys(CONTACT_RULES), **contact}.items()
+		for key, value in contact.items()
 	}
 
 
