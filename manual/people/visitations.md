@@ -10,7 +10,7 @@ A Visitation Log records a visit to a person by someone from the church: a hospi
 3. Set the **Status**: **Planned**, **Scheduled** or **Completed**.
 4. After the visit, write what happened and tick **Follow-Up Needed** if someone should visit again.
 
-- When **Email Before a Planned Visit** is on under Reminders in **People Settings**, a Planned or Scheduled visit emails the visitor and the Church Managers before the visit. **Days Before the Visit** sets when (1 day at first).
+- When **Email Before a Planned Visit** is on under Reminders in **People Settings**, Churchit emails the visitor and the Church Managers before a Planned or Scheduled visit. **Days Before the Visit** sets how long before (1 day at first).
 
 - With Follow-Up Needed ticked, **Schedule Follow Up** on the form opens a new Scheduled visit for the same person, type and visitor.
 
@@ -18,8 +18,8 @@ A Visitation Log records a visit to a person by someone from the church: a hospi
 
 - A person's latest completed visit shows as **Last Visited** on their Person form. Print a list of visits with the **Visitation Schedule** print format.
 
-**Pastoral Care Watch List.** This report, in the Care folder, lists the people who may need a pastor now: people with a visit in the last 30 days that needs a follow-up and has nothing newer, and people with an open urgent prayer request. It shows their phone and email. Change **Window (Days)** to look further back.
+**Pastoral Care Watch List.** This report, in the Care folder, lists the people who may need a pastor now: people with a visit in the last 30 days that needs a follow-up and has nothing newer, and people with an open urgent prayer request. You also see their phone and email. Change **Window (Days)** to look further back.
 
 :::note[Example]
-The pastor visits Mr. Jones in hospital and ticks Follow-Up Needed. Mr. Jones appears on the Watch List. The pastor clicks Schedule Follow Up for next Tuesday, and Mr. Jones leaves the Follow-ups Needed list.
+The pastor visits Mr. Jones in hospital and ticks Follow-Up Needed, so Mr. Jones appears on the Watch List. When the pastor clicks Schedule Follow Up for next Tuesday, Mr. Jones leaves the Follow-ups Needed list.
 :::

@@ -18,6 +18,8 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] A message about a fund goes through `cit_fund.show_fund_change` or `cit_fund.warn_of_negative_balance`, and an amount in it through `cit_fund.format_amount`, never a written '$' or a raw float ([Giving and the fund ledger](../../../AGENTS.md#giving-and-the-fund-ledger)).
 - [ ] Code that sets a marriage date writes the Wedding life event (or `anniversary`, which `weddings.record_typed_anniversary` moves onto it), and code that reads one reads `anniversary`, `next_anniversary` or `marriage_years`, never a Wedding row ([Adding a report, chart or number card](../../../AGENTS.md#adding-a-report-chart-or-number-card)).
 - [ ] A currency comes from `cit_giving_settings.get_currency()`, and a shipped number card or chart leaves `currency` empty ([Giving and the fund ledger](../../../AGENTS.md#giving-and-the-fund-ledger)).
+- [ ] Discipline Cases stay with the Church Discipline role: no right, share, timeline card, search entry or report gives one to another role ([Church discipline](../../../AGENTS.md#church-discipline)).
+- [ ] Code that saves a Person with `ignore_permissions` takes no positions or login from a request, because the check that only a System Manager gives a position's role profile steps aside for it ([Church discipline](../../../AGENTS.md#church-discipline)).
 - [ ] Existing sites keep working after migrate: no renamed or removed field, setting, whitelisted method or route without a patch and an upgrade path.
 - [ ] Another IBTools app reaches Churchit only through an `ibt_*` hook, and Churchit never checks another app by its name. A change to `churchit/cit_people/people_provider.py` keeps its names and signatures, or raises `INTERFACE`, and `test_people_provider` passes ([Integrations](../../../AGENTS.md#integrations)).
 
@@ -53,6 +55,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] The name is one field when clashes are unlikely. Otherwise it combines fields with a `{#}` counter, and the doctype sets a Title Field with "Show Title in Link Fields".
 - [ ] A record whose ID is printed or sent sets `allow_rename` to 0. A name that must be unique in one church uses `churchit/unique_names.py` ([Forms](../../../AGENTS.md#forms), [Records a church can share](../../../AGENTS.md#records-a-church-can-share)).
 - [ ] A default list filter on a Link field gives every profile that reads the list read or select on the target (`test_role_hygiene`, [Roles](../../../AGENTS.md#roles)).
+- [ ] A new desk role profile without Church Staff puts its role in `member_access.NARROW_DESK_ROLES`, so a member who gets it keeps the member limits (`test_role_hygiene`, [Roles](../../../AGENTS.md#roles)).
 - [ ] The Documentation Link on the Settings tab opens the module manual, for example `/app/manual%3A-people`.
 - [ ] The doctype is on its module workspace and in its module sidebar under `churchit/<module>/sidebar/` (not for child tables).
 - [ ] A doctype that needs setting up has an onboarding step and a form tour, listed in the module onboarding ([Onboarding steps and form tours](../../../AGENTS.md#onboarding-steps-and-form-tours), `test_onboarding_hygiene`).

@@ -6,7 +6,7 @@
  "idx": 0,
  "include_name_field": 0,
  "is_standard": 1,
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Setup",
  "name": "Email Account Setup",
@@ -28,7 +28,7 @@
    "title": "Email Address"
   },
   {
-   "description": "A short label for this account, e.g. <em>Office</em>, <em>Pastor Inbox</em>, or <em>Giving</em>. This is how the account will appear in lists and selectors. It doesn't need to match the email address.",
+   "description": "A short label for this account, e.g. <em>Office</em>, <em>Pastor Inbox</em>, or <em>Giving</em>. It's what you'll see in lists and selectors, and it doesn't need to match the email address.",
    "field": "",
    "fieldname": "email_account_name",
    "fieldtype": "Data",
@@ -40,7 +40,7 @@
    "title": "Account Name"
   },
   {
-   "description": "Check this to pull messages from this mailbox into this site. Incoming emails appear in the <a href=\"/app/communication\">Communication</a> inbox and can be linked to records like Prayer Requests, People, and Letters. When you check it, <strong>Default Incoming</strong> appears. Tick that on the one account that gets mail addressed to no specific inbox.",
+   "description": "Check this to bring this mailbox's messages into this site. Incoming emails appear in the <a href=\"/app/communication\">Communication</a> inbox and can be linked to records like Prayer Requests, People, and Letters. When you check it, <strong>Default Incoming</strong> appears. Tick that on the one account that gets mail addressed to no specific inbox.",
    "field": "",
    "fieldname": "enable_incoming",
    "fieldtype": "Check",
@@ -52,7 +52,7 @@
    "title": "Enable Incoming"
   },
   {
-   "description": "Check this to send mail through this account. Notifications, replies, and the \"Send\" button on Communications will use this account's SMTP credentials. When you check it, <strong>Default Outgoing</strong> appears. Tick that on the one account whose address is the From address when no account is chosen.",
+   "description": "Check this to send mail through this account. Notifications, replies, and the \"Send\" button on Communications use this account's SMTP credentials. When you check it, <strong>Default Outgoing</strong> appears. Tick that on the one account whose address is the From address when no account is chosen.",
    "field": "",
    "fieldname": "enable_outgoing",
    "fieldtype": "Check",
@@ -64,7 +64,7 @@
    "title": "Enable Outgoing"
   },
   {
-   "description": "Select the <a href=\"/app/email-domain\">Email Domain</a> you set up earlier. The incoming/outgoing server and port settings will be inherited from it, so you don't have to enter them again.",
+   "description": "Select the <a href=\"/app/email-domain\">Email Domain</a> you set up earlier. The incoming/outgoing server and port settings come from it, so you don't have to enter them again.",
    "field": "",
    "fieldname": "domain",
    "fieldtype": "Link",
@@ -76,7 +76,7 @@
    "title": "Domain"
   },
   {
-   "description": "The password for this mailbox. If your provider uses two-factor authentication (Gmail, Microsoft 365, etc.), generate an <strong>app password</strong> in your provider's security settings and use that here instead of your regular password.",
+   "description": "The password for this mailbox. If your provider uses two-factor authentication (Gmail, Microsoft 365, etc.), create an <strong>app password</strong> in your provider's security settings and use it here instead of your regular password.",
    "field": "",
    "fieldname": "password",
    "fieldtype": "Password",

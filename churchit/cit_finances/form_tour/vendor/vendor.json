@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Vendor",
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Untick a vendor you have stopped using instead of deleting it: past Expenses keep their link and the reports stay correct.",
+   "description": "If you stop using a vendor, untick this rather than deleting it. Past Expenses keep their link and reports stay correct.",
    "fieldname": "is_active",
    "fieldtype": "Check",
    "has_next_condition": 0,

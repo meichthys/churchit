@@ -2,7 +2,7 @@
  "actions": [],
  "autoname": "field:workflow_name",
  "creation": "2026-10-17 21:00:00.000000",
- "description": "A follow-up process: the steps a person moves through, and who handles each one. Cards can start on it by themselves.",
+ "description": "A follow-up process: the steps a person moves through, and who handles each one. Cards can start on it automatically.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-people",
  "engine": "InnoDB",
@@ -83,7 +83,7 @@
    "label": "Start a Card When"
   },
   {
-   "description": "A card starts by itself when one of these happens to a person. A person has one open card on a workflow at a time.",
+   "description": "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time.",
    "fieldname": "triggers",
    "fieldtype": "Table",
    "label": "Triggers",
@@ -94,7 +94,7 @@
    "fieldtype": "Section Break"
   },
   {
-   "description": "Each action runs once for each card and event. It is never retried.",
+   "description": "Each action runs once for each card and event, and is never retried.",
    "fieldname": "actions",
    "fieldtype": "Table",
    "label": "Actions",
@@ -130,7 +130,7 @@
    "link_fieldname": "workflow"
   }
  ],
- "modified": "2026-11-15 02:36:18.637797",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Follow-up Workflow",

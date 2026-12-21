@@ -75,7 +75,7 @@
   },
   {
    "depends_on": "eval:frappe.boot.churchit && frappe.boot.churchit.multi_church",
-   "description": "For a move to another branch of this church. Confirming the transfer moves the person there. Leave blank for an outside church.",
+   "description": "For a move to another branch of this church. Confirming the transfer moves the person there. For an outside church, leave this blank.",
    "fieldname": "to_church",
    "fieldtype": "Link",
    "ignore_user_permissions": 1,
@@ -111,7 +111,7 @@
  ],
  "grid_page_length": 50,
  "links": [],
- "modified": "2026-11-15 15:16:22.546961",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Member Transfer",

@@ -3,7 +3,7 @@
  "allow_rename": 1,
  "autoname": "MTB-.####",
  "creation": "2026-10-11 12:00:00.000000",
- "description": "Dates a person cannot serve on a ministry team, such as a vacation. Assigning them to an Event on those dates shows a warning. People add their own from the portal.",
+ "description": "Dates a person can't serve on a ministry team, such as a vacation. If you assign them to an Event on those dates, you'll see a warning. People add their own from the portal.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-ministries",
  "engine": "InnoDB",
@@ -73,7 +73,7 @@
    "label": "Reason"
   },
   {
-   "description": "Repeat the dates from From Date to To Date. Monthly repeats the weekday and its week of the month, such as the first Sunday.",
+   "description": "Repeat the dates from From Date to To Date. Monthly repeats on the same weekday and week of the month, such as the first Sunday.",
    "fieldname": "repeat_frequency",
    "fieldtype": "Select",
    "in_list_view": 1,
@@ -105,7 +105,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-10-31 13:42:38.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Ministries",
  "name": "Cit Ministry Team Block",

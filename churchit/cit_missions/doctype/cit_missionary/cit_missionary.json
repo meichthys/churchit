@@ -181,7 +181,7 @@
   {
    "default": "0",
    "depends_on": "eval:doc.support_amount>0",
-   "description": "Makes a draft Expense each support period from the amount and frequency, for staff to review and submit. Turning it on also adds drafts for the periods since the support start date.",
+   "description": "Makes a draft Expense each support period from the amount and frequency, for staff to review and submit. When you turn it on, it also adds drafts for the periods since the support start date.",
    "fieldname": "auto_create_expenses",
    "fieldtype": "Check",
    "label": "Auto-create Expenses",
@@ -323,7 +323,7 @@
    "link_fieldname": "missionary"
   }
  ],
- "modified": "2026-12-02 23:58:03.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Missions",
  "name": "Cit Missionary",

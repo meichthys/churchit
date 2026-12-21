@@ -2,7 +2,7 @@
  "actions": [],
  "allow_import": 1,
  "creation": "2026-10-23 01:30:17.000000",
- "description": "A giving history, one row per gift, for Data Import. Download its template from a new Data Import, or map the columns of a payment processor's export. It keeps no records: each row adds a Donation to a draft Collection of its batch and date, and Finance submits the Collections.",
+ "description": "A giving history, one row per gift, for Data Import. Download its template from a new Data Import, or map the columns of a payment processor's export. It keeps no records of its own: each row adds a Donation to a draft Collection for its batch and date, and Finance submits the Collections.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-finances",
  "engine": "InnoDB",
@@ -21,7 +21,7 @@
  ],
  "fields": [
   {
-   "description": "The gift's ID in the system it comes from, such as a Stripe charge ID. A gift is imported once.",
+   "description": "The gift's ID in the system it comes from, such as a Stripe charge ID. Each gift is imported only once.",
    "fieldname": "gift_id",
    "fieldtype": "Data",
    "label": "Gift ID",
@@ -61,27 +61,27 @@
    "label": "Check Number"
   },
   {
-   "description": "The system the giver's Person ID comes from, as on the People import. Spreadsheet when blank.",
+   "description": "The system the giver's Person ID comes from, as on the People import. If blank, it's Spreadsheet.",
    "fieldname": "person_system",
    "fieldtype": "Data",
    "label": "Imported From",
    "show_description_on_click": 1
   },
   {
-   "description": "The giver's ID in that system. When no one was imported with it, the email finds the giver.",
+   "description": "The giver's ID in that system. If no one was imported with it, the email is used to find the giver.",
    "fieldname": "person_id",
    "fieldtype": "Data",
    "label": "Person ID",
    "show_description_on_click": 1
   },
   {
-   "description": "Finds the giver when the Person ID does not. Only one person may have it.",
+   "description": "Finds the giver when the Person ID doesn't. Only one person may have it.",
    "fieldname": "email",
    "fieldtype": "Data",
    "label": "Email"
   },
   {
-   "description": "Gifts with the same batch and date go in one Collection. The Data Import's name when blank.",
+   "description": "Gifts with the same batch and date go in one Collection. If blank, the Data Import's name is used.",
    "fieldname": "batch",
    "fieldtype": "Data",
    "label": "Batch",
@@ -96,7 +96,7 @@
  "in_create": 1,
  "is_virtual": 1,
  "links": [],
- "modified": "2026-10-31 13:13:13.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Giving Import",

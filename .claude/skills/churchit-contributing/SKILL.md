@@ -112,7 +112,7 @@ See "Commits" and "Pull requests" below. Do not push or open the pull request un
 
 This covers manuals, the README, docstrings, commit messages and pull requests.
 
-- Write Simplified Technical English: short sentences, active voice, common words, one name for one thing.
+- Write naturally, the way you would explain it to a colleague: plain words, sentences that flow, and no more detail than the reader needs. Lead with what changed and why it matters.
 - Never write an em dash or an en dash, in any file. `test_house_style` fails on one. Rewrite the sentence with a comma, a colon, a full stop or "to".
 - Write the manuals for a church volunteer, not for a developer ([Documentation obligations](../../../AGENTS.md#documentation-obligations)).
 
@@ -138,7 +138,7 @@ pre-commit run --files <changed files>
 - The full suite deletes and creates the sample data again on its site. Run it on a test site, not on a site with data that you need.
 - CI runs only the lint checks, not the tests. The maintainer relies on the test run that you report.
 - When a test also fails on a clean `develop`, do not fix it in your pull request. Name it in the pull request.
-- Check the change in the browser as a Church Manager on a site with the sample data: `mary.johnson@example.com`, with the email as the password. Do not check as Administrator, because church permissions do not apply to it. Then turn on multi-church in Church Features, add a branch church, and make sure that a branch user does not see the records of another church.
+- Check the change in the browser as a Church Manager on a site with the sample data: `sarah.hebron@example.com`, with the email as the password. Do not check as Administrator, because church permissions do not apply to it. Then turn on multi-church in Church Features, add a branch church, and make sure that a branch user does not see the records of another church.
 - Take the screenshots that [Before and after screenshots](../../../AGENTS.md#before-and-after-screenshots) asks for. `.claude/skills/run-churchit/driver.py --url <site URL>` can take them.
 
 ## Commits
@@ -171,7 +171,7 @@ Closes #<issue>
 <The contributor's reason, in their words.>
 
 ## What changed
-- <Behavior, settings, roles and permissions, patches, anything that a reviewer must know. No file names.>
+- <The three to five things a reviewer most needs to know. No file names.>
 
 ## Tests
 <The commands that you ran and their result. Name each failure that is also on develop.>

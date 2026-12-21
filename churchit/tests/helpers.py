@@ -192,6 +192,18 @@ def ensure_root_church():
 	)
 
 
+def use_the_starter_church_name():
+	"""Give the root church the name that a new site starts with, until the test transaction rolls back.
+
+	The sample data renames the starter church, so a test of where the name shows sets it first.
+	"""
+	from churchit.patches.after_install import DEFAULT_CHURCH_NAME
+
+	root = ensure_root_church()
+	frappe.db.set_value("Cit Church", root, "church_name", DEFAULT_CHURCH_NAME)
+	frappe.clear_document_cache("Cit Church", root)
+
+
 def set_multi_church(enabled):
 	"""Flip the Church Features switch through a real save so its hooks run.
 

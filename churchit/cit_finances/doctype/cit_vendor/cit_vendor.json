@@ -101,7 +101,7 @@
   {
    "allow_in_quick_entry": 1,
    "default": "0",
-   "description": "Tick when this vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only when this is ticked.",
+   "description": "Tick this if the vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only if this is ticked.",
    "fieldname": "is_business",
    "fieldtype": "Check",
    "label": "Is a Business",
@@ -143,7 +143,7 @@
    "link_fieldname": "vendor"
   }
  ],
- "modified": "2026-11-14 20:32:39.570403",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Vendor",

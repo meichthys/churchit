@@ -80,7 +80,7 @@
   {
    "allow_in_quick_entry": 1,
    "default": "Private",
-   "description": "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page.",
+   "description": "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins.",
    "fieldname": "visibility",
    "fieldtype": "Select",
    "in_list_view": 1,
@@ -156,14 +156,14 @@
    "mandatory_depends_on": "eval: doc.type!=\"Unspoken\" && doc.type!=\"Salvation\";"
   },
   {
-   "description": "After this date the request leaves the prayer lists. Leave blank to keep it.",
+   "description": "After this date the request leaves the prayer lists. Leave it blank to keep it.",
    "fieldname": "end_date",
    "fieldtype": "Datetime",
    "label": "End Date"
   },
   {
    "default": "1",
-   "description": "Show this request on the Community Prayer Requests page and in bulletins. A request from the anonymous website form starts unticked until staff approve it.",
+   "description": "Shows this request on the Community Prayer Requests page and in bulletins. A request from the anonymous website form starts unticked until staff approve it.",
    "fieldname": "approved_for_list",
    "fieldtype": "Check",
    "label": "Approved for List",
@@ -200,7 +200,7 @@
    "table_fieldname": "topics"
   }
  ],
- "modified": "2026-11-17 00:21:20.223373",
+ "modified": "2026-12-21 16:01:31.385037",
  "modified_by": "Administrator",
  "module": "Cit Prayers",
  "name": "Cit Prayer Request",

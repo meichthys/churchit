@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Website",
  "name": "Website Settings",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "The page a visitor sees first. Type its address without the first slash. The app sets it to 'home'. Change it only after you build a page of your own to replace it.",
+   "description": "The page a visitor sees first. Type its address without the first slash. The app sets it to 'home'. Only change it after you've built your own page to replace it.",
    "fieldname": "home_page",
    "fieldtype": "Data",
    "has_next_condition": 0,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "The small icon browsers show on a tab and in bookmarks. The icons used when a member installs the site to their phone are shipped with the app, not taken from here.",
+   "description": "The small icon browsers show on a tab and in bookmarks. When a member installs the site on their phone, the icons come with the app, not from here.",
    "fieldname": "favicon",
    "fieldtype": "Attach",
    "has_next_condition": 0,
@@ -89,7 +89,7 @@
    "ui_tour": 0
   },
   {
-   "description": "The website menu. It starts with the pages that the app ships: Home, Beliefs, Sermons, Missions, Ministries, Calendar, About, Contact and Give. After that it is yours: nothing changes it for you. If you remove a link, its page stays published, so the app asks if you want to unpublish the page when you save.",
+   "description": "The website menu. It starts with the pages that the app ships: Home, Beliefs, Sermons, Missions, Ministries, Calendar, About, Contact and Give. After that it's yours, and nothing changes it for you. If you remove a link, its page stays published, so when you save, the app asks if you want to unpublish it.",
    "fieldname": "top_bar_items",
    "fieldtype": "Table",
    "has_next_condition": 0,
@@ -107,7 +107,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Printed in the middle of the footer's top row, between the church name and its phone and address. Footer Items below adds the row of links beneath it.",
+   "description": "Printed in the middle of the footer's top row, between the church name and its phone and address. Footer Items below adds the row of links under it.",
    "fieldname": "copyright",
    "fieldtype": "Data",
    "has_next_condition": 0,

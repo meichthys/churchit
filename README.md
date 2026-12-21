@@ -60,6 +60,7 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 - Relationships to people in other households, such as grandparents, shown on both people's forms
 - Pathways: ordered steps, each a smart list, with a progress report; an Assimilation Funnel report
 - Care requests with a caregiver and due date, an email to the care team for each new request, a Care Board that shows them by status, and background checks a position or a group can require
+- Church discipline cases with dated Matthew 18 steps, open only to the pastor, elders and deacons, whose positions give them the Church Discipline role; a case closed as Removed from Membership makes the person an inactive Contact
 - Duplicate warnings, merging with a choice of the value to keep for each detail, and imports from Planning Center, Rock RMS, Breeze or a spreadsheet
 - Envelope numbers, unique in each church, that find the giver in a gift's Person field
 - Remove Personal Data on request or after a set number of inactive years
@@ -243,7 +244,7 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 - A church can keep its records away from Churchit's own AI features, and a member can leave themselves out on the Personal Details page, which says whether the church uses AI now (only the person, a parent of a child or a System Manager can clear it). This stops only Churchit's own AI features. Staff still read the records in the desk, and a Flow chat or an AI app that connects over MCP works with each user's own permissions, so keep MCP off while a church keeps away. Removing the personal data of a person also deletes the Flow chats of Churchit's AI actions and suggestions that refer to that person or to a record about them, and the AI suggestions on their requests. A chat that only lists the person, such as a report explanation or the briefing of a group or a relative, stays until Flow's retention in Log Settings removes it.
 - A System Manager sees what Churchit's own AI sent in the AI Sends report and the AI Sends This Month number card (no prompts or answers), sets Token Budget on each Churchit agent in Flow and a spend limit at the provider, and runs Check the Models in AI Settings to try sample tasks on the models before staff use them. The Church onboarding has a step, with a guided tour, that asks a new church to decide about AI.
 - Built-in documentation for each module
-- The desk, the member portal, the website's built-in pages and forms, and the manuals in Spanish, Brazilian Portuguese, French, German, Swahili, Indonesian, Korean and Simplified Chinese, for each person's chosen language. AI made the first translations, and corrections from native speakers are welcome.
+- The desk, the member portal, the website's built-in pages and forms, and the manuals in each language that Frappe translates, plus Swahili (40 languages), for each person's chosen language. AI made the first translations, and corrections from native speakers are welcome.
 - Guided setup/onboarding
 - A Take the Tour item on every form that has a guided tour
 
@@ -363,8 +364,6 @@ To update:
 3. Update and migrate. Migrate moves your data, the links to it, your settings, translations, and your saved reports, Save As copies and cards to the new names. It also updates the copies your church made of Churchit's Notifications where their text still matches, and the renamed fields where charts, calendar views and customizations name them. Each line it could not update is listed in Error Log under a title that starts with "Churchit rename:".
 4. Browsers keep Churchit's desk scripts for up to 12 hours. After the update, every desk user must hard-refresh (Ctrl+Shift+R) or clear the browser cache. Reload every open kiosk tab.
 5. Change your Client Scripts, Server Scripts and API calls to the new internal names, such as `frappe.get_all("Cit Person")` or `/api/resource/Cit%20Person`. Desk addresses change too: `/desk/person` is now `/desk/cit-person`. Also check the Notifications, Email Templates, Print Formats and Web Pages that your church wrote itself, and the Error Log entries from step 3. They must use the renamed fields: `function` is now `event`, `function_name` is now `event_name`, and so on. The API names follow the doctype in the same way: `function` becomes `event` in method parameters, response keys, report filters (`function_type` is now `event_type`) and template variables. The member page `/function-sign-up` is now `/event-sign-up`, and registration links use `?event=` (`/register?event=<ID>`). Old links and bookmarks stop working, so send the new links again. New events are numbered `EVT-` and new sign-ups `ESU-`. Existing records keep their numbers. The Notification "Church Task Due" is now "Task Due".
-
-For developers: `scripts/rename_to_cit.py` converts a branch that started before this change.
 
 ### Online payments (optional)
 
@@ -592,7 +591,7 @@ churchit.patches.v2_0.remove_old_attendance_type
 
 The [screenshots page](https://churchit.app/screenshots.html) and the manuals show real pictures of the app. `docs/screenshots.py` takes the pictures, and `docs/build_docs.py` builds the page from the same list of shots (`SHOTS`). The manual pictures are in `MANUAL_SHOTS`, each cropped to the part of a page that the manual talks about. Take new pictures when a page in them changes.
 
-1. Use a site that has only the sample data. The script logs in as two sample users: `mary.johnson@example.com` for the desk and `james.wilson@example.com` for the portal. Each password is the email address.
+1. Use a site that has only the sample data. The script logs in as two sample users: `sarah.hebron@example.com` for the desk, with the email address as the password, and `demo@demo.com` for the portal, with the password `Matthew10:8b`.
 2. From this app directory, install the browser once, then take the pictures:
 
    ```bash

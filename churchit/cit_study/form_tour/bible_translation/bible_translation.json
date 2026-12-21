@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Study",
  "name": "Bible Translation",
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Free Use Bible API downloads a free text for you: give its id from the linked list, such as BSB or eng_kjv. Choose User Import for a translation that is not free, such as the NIV.",
+   "description": "Free Use Bible API downloads a free text for you: enter its id from the linked list, such as BSB or eng_kjv. If a translation isn't free, such as the NIV, choose User Import.",
    "fieldname": "source",
    "fieldtype": "Select",
    "has_next_condition": 0,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "A User Import reads its text from here: a CSV file with the columns book, chapter, verse and text. A free translation fills this in by itself once its download finishes.",
+   "description": "A User Import reads its text from here: a CSV file with the columns book, chapter, verse and text. For a free translation, this fills in by itself after the download.",
    "fieldname": "text_file",
    "fieldtype": "Attach",
    "has_next_condition": 0,

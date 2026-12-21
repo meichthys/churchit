@@ -16,6 +16,6 @@ A Vendor is a company or person that the church pays, such as the electric compa
 
 - Tick **Is a Business** for a company, shop or organization (see [Suggest Type with AI](expenses.md#suggest-type-with-ai)).
 
-- Untick **Active** on a vendor that you no longer use. Do not delete it: its past expenses keep their link, and new expenses do not offer it.
+- When you stop using a vendor, untick **Active** instead of deleting it. Its past expenses keep their link, and new expenses won't offer it.
 
-- A vendor's expenses are in the Connections section of its form.
+- You'll find a vendor's expenses in the Connections section of its form.

@@ -31,7 +31,7 @@
   },
   {
    "default": "0",
-   "description": "Donated property, not money. Its gifts need a description and an amount of 0, and statements show the description.",
+   "description": "For donated property, not money. These gifts need a description and an amount of 0, and statements show the description.",
    "fieldname": "is_non_cash",
    "fieldtype": "Check",
    "in_list_view": 1,
@@ -48,7 +48,7 @@
    "table_fieldname": "donations"
   }
  ],
- "modified": "2026-11-15 05:48:14.961325",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Payment Type",

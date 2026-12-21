@@ -117,14 +117,14 @@
   },
   {
    "default": "1",
-   "description": "Desk tools for the website. Turn Off the Public Website takes it offline.",
+   "description": "Desk tools for the website. To take it offline, use Turn Off the Public Website.",
    "fieldname": "enable_website",
    "fieldtype": "Check",
    "label": "Web Site"
   },
   {
    "default": "1",
-   "description": "The Summary and Help pages. Settings always stays, so this page stays reachable.",
+   "description": "The Summary and Help pages. Settings always stays, so you can get back here.",
    "fieldname": "enable_setup",
    "fieldtype": "Check",
    "label": "Summary and Help"
@@ -139,7 +139,7 @@
   },
   {
    "default": "0",
-   "description": "Tick this when your church already has a website. A new site starts with it ticked. Visitors who are not signed in then see only the login page. Members still sign in to the member portal, but the pages about the church, and your Web Pages that are not Members Only, are hidden from them too. Clear it to open the website.",
+   "description": "Tick this if your church already has a website. A new site starts with it ticked. Visitors who aren't signed in then see only the login page. Members can still sign in to the member portal, but the pages about the church, and any of your Web Pages that aren't Members Only, are hidden from them too. Untick it to open the website.",
    "fieldname": "disable_public_website",
    "fieldtype": "Check",
    "label": "Turn Off the Public Website",
@@ -158,7 +158,7 @@
   },
   {
    "default": "1",
-   "description": "Offer signed-in users to install the site as an app on their phone or computer. Not now hides the offer on that device for 30 days. Install App in the desk user menu and on the Communication Preferences page stays either way.",
+   "description": "Offers signed-in users the chance to install the site as an app on their phone or computer. Not now hides the offer on that device for 30 days. Either way, Install App stays in the desk user menu and on the Communication Preferences page.",
    "fieldname": "offer_app_install",
    "fieldtype": "Check",
    "label": "Offer to Install the App",
@@ -167,14 +167,14 @@
   {
    "collapsible": 1,
    "collapsible_depends_on": "enable_multi_church",
-   "description": "Turning on Multi-Church changes every record and every user. You cannot undo it while branches exist.",
+   "description": "Turning on Multi-Church changes every record and every user. You can't undo it while branches exist.",
    "fieldname": "section_multi_church",
    "fieldtype": "Section Break",
    "label": "Multi-Church"
   },
   {
    "default": "0",
-   "description": "Adds branch churches. Each user then sees only the records of their own church.",
+   "description": "Adds branch churches. Each user then sees only their own church's records.",
    "fieldname": "enable_multi_church",
    "fieldtype": "Check",
    "label": "Enable Multi-Church"
@@ -204,7 +204,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-11 15:28:05.546984",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Setup",
  "name": "Cit Features",

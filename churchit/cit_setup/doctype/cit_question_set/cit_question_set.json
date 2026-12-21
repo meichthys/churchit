@@ -67,14 +67,14 @@
   },
   {
    "default": "0",
-   "description": "Every church can use these questions. Leave off to keep them to this church.",
+   "description": "Lets every church use these questions. Leave it off to keep them to this church.",
    "fieldname": "is_shared",
    "fieldtype": "Check",
    "hidden": 1,
    "label": "Shared with All Churches"
   },
   {
-   "description": "The church that shared these questions. They go back to it if sharing stops.",
+   "description": "The church that shared these questions. If sharing stops, they go back to it.",
    "fieldname": "shared_by_church",
    "fieldtype": "Link",
    "hidden": 1,
@@ -126,7 +126,7 @@
    "options": "Cit Fund"
   },
   {
-   "description": "Asked in this order. To ask different questions to different people, make a second Question Set.",
+   "description": "Asked in this order. To ask different people different questions, make a second Question Set.",
    "fieldname": "questions",
    "fieldtype": "Table",
    "label": "Questions",
@@ -152,7 +152,7 @@
    "link_fieldname": "question_set"
   }
  ],
- "modified": "2026-10-31 13:18:47.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Setup",
  "name": "Cit Question Set",

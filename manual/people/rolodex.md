@@ -3,7 +3,7 @@ title: Rolodex
 emoji: 📇
 sidebar_position: 7
 ---
-The Rolodex is the quickest way to look someone up and get in touch, on a computer or a phone. Every person is a card, sorted by last name. People who have died get no card. Church Staff, Church People Editor and Church Manager users can open it from the sidebar, the workspace, or the **Rolodex** button on the People and Families lists.
+The Rolodex is the quickest way to look someone up and get in touch, on a computer or a phone. Every person has a card, sorted by last name, except people who have died. Church Staff, Church People Editor and Church Manager users can open it from the sidebar, the workspace, or the **Rolodex** button on the People and Families lists.
 
 <picture>
   <source srcset="../../churchit/public/manual/people/rolodex-dark.webp" media="(prefers-color-scheme: dark)">
@@ -24,13 +24,13 @@ The Rolodex is the quickest way to look someone up and get in touch, on a comput
 
 ## Save cards and act on them
 
-Tap the bookmark on a card to save it, for example to build a list of everyone to call this week. Saved cards gather in a tray at the bottom of the page. Your saved cards stay with your login, so a list that you build on a computer is waiting on your phone.
+Tap the bookmark on a card to save it, for example to build a list of everyone to call this week. Saved cards gather in a tray at the bottom of the page. They stay with your login, so a list you build on a computer is waiting on your phone.
 
-From the tray, **Email** writes to everyone saved (in BCC), **Print** prints their cards, and **Clear** empties the tray. Email leaves out people who do not allow email, and tells you who has no address. **Save all**, **Email all** and **Print** above the cards work on everyone that your search and filters show.
+From the tray, **Email** writes to everyone saved (in BCC), **Print** prints their cards, and **Clear** empties the tray. Email leaves out people who don't allow email, and tells you who has no address. **Save all**, **Email all** and **Print** above the cards work on everyone your search and filters show.
 
 **Actions** in the tray works on everyone saved:
 
-- **Edit** gives one field the same value for everyone, such as Membership. A person whose value cannot be saved, such as an envelope number that someone else has, keeps the old value, and a message says why. With 20 people or more, the change runs in the background: reload the page after a moment. To make people Inactive, use **Mark Inactive**, which asks for the reason.
+- **Edit** gives one field the same value for everyone, such as Membership. If a value can't be saved for someone, such as an envelope number that another person has, they keep the old value and a message says why. With 20 people or more, the change runs in the background, so reload the page after a moment. To make people Inactive, use **Mark Inactive**, which asks for the reason.
 
 - **Check In** checks them in to an [Event](../ministries/events.md). **Add to Group** adds them to a group. **Add Tags** tags them. **Assign To** gives a staff member a to-do for each person.
 
