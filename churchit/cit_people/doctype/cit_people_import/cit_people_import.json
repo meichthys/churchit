@@ -48,7 +48,7 @@
    "label": "Imported From"
   },
   {
-   "description": "The person's ID in that system. If a later import has the same ID, it updates the person.",
+   "description": "The person's ID in the system this data comes from. If a later import has the same ID, it updates the person.",
    "fieldname": "legacy_id",
    "fieldtype": "Data",
    "in_import_template": 1,
@@ -237,7 +237,7 @@
  "in_create": 1,
  "is_virtual": 1,
  "links": [],
- "modified": "2026-12-21 15:52:13.878810",
+ "modified": "2026-12-21 16:01:31.385037",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit People Import",

@@ -14,7 +14,7 @@ A Background Check records a screening that someone has had, so leaders know who
 
 - The person's form shows their latest check. If it's cleared, it's on the Connections tab. If it's Requested, Pending, Not Cleared or Expired, it's at the top of the form, above the tabs.
 
-- A ministry team position or a group can require certain check types and block people who don't have them (see the [Ministries manual](../ministries/README.md) and Group above). Any current cleared check of the right type is accepted.
+- A ministry team position or a group can require certain check types and block people who don't have them (see the [Ministries manual](../ministries/README.md) and [Groups](group.md)). Any current cleared check of the right type is accepted.
 
 - The **Checks Expiring** list (in the Care folder) shows the cleared checks that will expire in the next 30 days. The shipped **Background Check Expiring** notification can email the care team 30 days before (see [Notifications](../communications/notifications.md) in the Communications manual).
 

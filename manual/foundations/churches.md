@@ -12,7 +12,7 @@ The Church record holds your church's details: its name and abbreviation, addres
 
 ## The Church form
 
-- **Details tab**: the **Church Name**, the **Abbreviation** (a short name, required and unique, used where the full name does not fit), the **Legal Name** (the registered name, for giving statements), the **Image** (a photo or logo), and the **Address**, **Phone** and **Email** in the Contact section. The **Live Stream Link** for the website's Watch Live page is there too (see the [Website manual](../website/README.md)).
+- **Details tab**: the **Church Name**, the **Abbreviation** (a short name, required and unique, used where the full name does not fit), the **Legal Name** (the registered name, for giving statements), the **Image** (a photo or logo), and the **Address**, **Phone**, **Email** and **Website** in the Contact section. The **Live Stream Link** for the website's Watch Live page is there too (see the [Website manual](../website/README.md)).
 
 - **About tab**: the **About** text for the website's About Us page, the **Mission Statement**, and the **Church Verse** (a Bible reference, such as John 3:16).
 

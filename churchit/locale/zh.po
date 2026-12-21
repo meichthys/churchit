@@ -254,8 +254,8 @@ msgstr "- <b>批次</b>：同一批次、同一日期的奉献款归入一个奉
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
-msgid "- <b>Beliefs</b>: the published <a href=\"/desk/manual%3A-foundations\">Beliefs</a>.<br>- <b>Sermons</b>: the published sermons, the newest first (see the <a href=\"/desk/manual%3A-study\">Study manual</a>).<br>- <b>Missions</b>: the published missionaries who aren't Inactive or Sensitive (see the <a href=\"/desk/manual%3A-missions\">Missions manual</a>).<br>- <b>Ministries</b>: the published ministries whose status is Active.<br>- <b>Calendar</b>: the published events (see Calendar below)."
-msgstr "- <b>信条</b>：已发布的<a href=\"/desk/manual%3A-foundations\">信条</a>。<br>- <b>讲道</b>：已发布的讲道，最新的在前（见<a href=\"/desk/manual%3A-study\">研读手册</a>）。<br>- <b>宣教</b>：已发布、状态不是“不活跃”且未标为“敏感”的宣教士（见<a href=\"/desk/manual%3A-missions\">宣教手册</a>）。<br>- <b>事工</b>：状态为“活跃”的已发布事工。<br>- <b>日历</b>：已发布的聚会（见下文“日历”）。"
+msgid "- <b>Beliefs</b>: the published <a href=\"/desk/manual%3A-foundations\">Beliefs</a>.<br>- <b>Sermons</b>: the published sermons, the newest first (see the <a href=\"/desk/manual%3A-study\">Study manual</a>).<br>- <b>Missions</b>: the published missionaries who aren't Inactive or Sensitive (see the <a href=\"/desk/manual%3A-missions\">Missions manual</a>).<br>- <b>Ministries</b>: the published ministries whose status is Active.<br>- <b>Calendar</b>: the published events (see Calendar)."
+msgstr "- <b>信条</b>：已发布的<a href=\"/desk/manual%3A-foundations\">信条</a>。<br>- <b>讲道</b>：已发布的讲道，最新的在前（见<a href=\"/desk/manual%3A-study\">研读手册</a>）。<br>- <b>宣教</b>：已发布、状态不是“不活跃”且未标为“敏感”的宣教士（见<a href=\"/desk/manual%3A-missions\">宣教手册</a>）。<br>- <b>事工</b>：状态为“活跃”的已发布事工。<br>- <b>日历</b>：已发布的聚会（见“日历”）。"
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
@@ -557,8 +557,8 @@ msgstr "- <b>描述人员</b>：在人员列表菜单中选择<b>描述人员</b
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Details tab</b>: the <b>Church Name</b>, the <b>Abbreviation</b> (a short name, required and unique, used where the full name does not fit), the <b>Legal Name</b> (the registered name, for giving statements), the <b>Image</b> (a photo or logo), and the <b>Address</b>, <b>Phone</b> and <b>Email</b> in the Contact section. The <b>Live Stream Link</b> for the website's Watch Live page is there too (see the <a href=\"/desk/manual%3A-website\">Website manual</a>)."
-msgstr "- <b>“详细信息”标签页</b>：<b>教会名称</b>、<b>简称</b>（简短名称，必填且唯一，用于全称放不下的地方）、<b>法定名称</b>（注册名称，用于奉献明细）、<b>图片</b>（照片或标志），以及联系栏目中的<b>地址</b>、<b>电话</b>和<b>邮件</b>。网站“观看直播”页面使用的<b>直播链接</b>也在这里（见<a href=\"/desk/manual%3A-website\">教会网站手册</a>）。"
+msgid "- <b>Details tab</b>: the <b>Church Name</b>, the <b>Abbreviation</b> (a short name, required and unique, used where the full name does not fit), the <b>Legal Name</b> (the registered name, for giving statements), the <b>Image</b> (a photo or logo), and the <b>Address</b>, <b>Phone</b>, <b>Email</b> and <b>Website</b> in the Contact section. The <b>Live Stream Link</b> for the website's Watch Live page is there too (see the <a href=\"/desk/manual%3A-website\">Website manual</a>)."
+msgstr "- <b>“详细信息”标签页</b>：<b>教会名称</b>、<b>简称</b>（简短名称，必填且唯一，用于全称放不下的地方）、<b>法定名称</b>（注册名称，用于奉献明细）、<b>图片</b>（照片或标志），以及联系栏目中的<b>地址</b>、<b>电话</b>、<b>邮件</b>和<b>网站</b>。网站“观看直播”页面使用的<b>直播链接</b>也在这里（见<a href=\"/desk/manual%3A-website\">教会网站手册</a>）。"
 
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
@@ -1225,8 +1225,8 @@ msgstr "- <b>准备人</b>：准备该讲道的<a href=\"/desk/manual%3A-people\
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- <b>Primary</b>: the first row is the primary one, and only one row in each table can be primary, so ticking a new primary row unticks the old one. Church Emails, the directory, the Rolodex, greetings and portal invitations use the primary email and phone."
-msgstr "- <b>首选</b>：第一行为首选行，每个表格中只能有一行为首选。教会邮件、通讯录、名片夹、问候和门户邀请都使用首选邮箱和电话。勾选新的首选行会取消勾选原来的那一行。"
+msgid "- <b>Primary</b>: the first row is the primary one until you tick another. Only one row in each table can be primary, so ticking a new primary row unticks the old one. Church Emails, the directory, the Rolodex, greetings and portal invitations use the primary email and phone."
+msgstr "- <b>首选</b>：在您勾选其他行之前，第一行为首选行。每个表格中只能有一行为首选。教会邮件、通讯录、名片夹、问候和门户邀请都使用首选邮箱和电话。勾选新的首选行会取消勾选原来的那一行。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from the Allergies field of the Person, under their name. Pickup tags never show allergies."
@@ -1246,8 +1246,8 @@ msgstr "- <b>打印</b>会打开奉献明细，带有家庭名称和邮寄地址
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Private records need a private AI model.</b> Records such as care requests, notes, visits and gifts go only to an AI model that keeps no copy of your data or that runs on your own computer."
-msgstr "- <b>私密记录需要私密的AI模型。</b>关怀请求、备注、探访和奉献款等记录，只会发送给不保留您数据副本的AI模型，或在您自己电脑上运行的模型。"
+msgid "- <b>Private records need a private AI model.</b> Churchit's own AI features send records such as care requests, notes, visits and gifts only to an AI model that keeps no copy of your data or that runs on your own computer. This limit doesn't cover Flow chats or AI apps that a person connects: those send whatever that person can read to the AI model they use."
+msgstr "- <b>私密记录需要私密的AI模型。</b>Churchit自身的AI功能只会把关怀请求、备注、探访和奉献款等记录发送给不保留您数据副本的AI模型，或在您自己电脑上运行的模型。这一限制不适用于Flow聊天或人员自行连接的AI应用：它们会把该人员能读取的任何内容发送给它们所使用的AI模型。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -1275,8 +1275,8 @@ msgstr "- <b>发布</b>会让聚会显示在公开的<a href=\"/desk/manual%3A-w
 
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
-msgid "- <b>Publish</b>: tick it to show the missionary on the Missions page of your website. The page shows a card for each published missionary who isn't Inactive, with the photo, the agency, the country and the website. It also shows a map with a pin for each of them."
-msgstr "- <b>发布</b>：勾选后，宣教士会显示在您网站的宣教页面上。该页面为每位已发布且非不活跃的宣教士显示一张卡片，带有照片、差会、国家和网站。页面还显示一张地图，为他们每人标一个图钉。"
+msgid "- <b>Publish</b>: tick it to show the missionary on the Missions page of your website. The page shows a card for each published missionary who isn't Inactive or Sensitive, with the photo, the agency, the country and the website. It also shows a map with a pin for each of them whose location is set."
+msgstr "- <b>发布</b>：勾选后，宣教士会显示在您网站的宣教页面上。该页面为每位已发布、且既非不活跃也未标为“敏感”的宣教士显示一张卡片，带有照片、差会、国家和网站。页面还显示一张地图，为其中已设置位置的每位宣教士标一个图钉。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>QZ Tray</b>: silent printing to any printer that the station computer can see. Install the free QZ Tray app and, if needed, type the <b>Printer Name</b>."
@@ -1823,17 +1823,12 @@ msgstr "- 从分堂的“联系我们”页面发送的信息会发到该分堂�
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- A ministry team position or a group can require certain check types and block people who don't have them (see the <a href=\"/desk/manual%3A-ministries\">Ministries manual</a> and Group above). Any current cleared check of the right type is accepted."
-msgstr "- 事工团队岗位或小组可以要求某些审查类型，并阻止没有这些审查的人（见<a href=\"/desk/manual%3A-ministries\">事工手册</a>和上文的“小组”）。任何类型正确、当前有效且已通过的审查都会被接受。"
+msgid "- A ministry team position or a group can require certain check types and block people who don't have them (see the <a href=\"/desk/manual%3A-ministries\">Ministries manual</a> and Groups). Any current cleared check of the right type is accepted."
+msgstr "- 事工团队岗位或小组可以要求某些审查类型，并阻止没有这些审查的人（见<a href=\"/desk/manual%3A-ministries\">事工手册</a>和“小组”）。任何类型正确、当前有效且已通过的审查都会被接受。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- A non-cash gift shows its description instead of an amount, and the total only counts money."
 msgstr "- 非现金奉献款显示其描述，而不显示金额；总计只计算钱款。"
-
-#. Paragraph text in the Manual: Study Workspace
-#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
-msgid "- A passage keeps its group when the group is deleted, but then shows no group. You can't set a passage's group by hand."
-msgstr "- 小组被删除后，经文仍保留其小组，但不再显示小组。您不能手动设置经文的小组。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -2207,6 +2202,11 @@ msgstr "- 如果在去世日期之后把已去世的人添加到聚会的出席�
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "- If a Frappe page, such as Email Account, opens with a dock you don't recognize, click the church icon at the top of that dock to go back to Churchit."
 msgstr "- 如果某个Frappe页面（例如电子邮箱帐号）打开时显示的是您不认识的程序坞，请点击该程序坞顶部的教会图标，回到Churchit。"
+
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
+msgstr "- 小组被删除后，其经文仍保留在各人的列表中，但不再显示小组。您不能手动设置经文的小组。"
 
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
@@ -3650,8 +3650,8 @@ msgid "2. Make the image public: in the upload window, clear <b>Private</b> befo
 msgstr "2. 将图片设为公开：在上传窗口中，先取消勾选<b>私密</b>，再点击<b>上传</b>。如果图片已经附上，请打开文件列表，按文件名打开该图片，取消勾选<b>私有？</b>并保存。如果图片是私密的，订阅源会显示Churchit图标。如果您的站点只允许系统管理员上传公开文件，请联系系统管理员。"
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "2. Map each fund to the account its money goes to, each payment type (Cash, Check, Card) to the account the money comes into, each expense type to its expense account, and your church to the account that pays its expenses."
-msgstr "2. 将每个基金对照到其款项转入的科目，每种付款方式（现金、支票、银行卡）对照到款项收入的科目，每个支出类型对照到其支出科目，并将您的教会对照到支付支出的科目。"
+msgid "2. Map each fund to the account its money goes to, each payment type (such as Cash, Check and Online) to the account the money comes into, each expense type to its expense account, and your church to the account that pays its expenses."
+msgstr "2. 将每个基金对照到其款项转入的科目，每种付款方式（例如现金、支票和线上）对照到款项收入的科目，每个支出类型对照到其支出科目，并将您的教会对照到支付支出的科目。"
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -4203,8 +4203,8 @@ msgid "<b>Assigning and sharing.</b> With more than one church, you can assign a
 msgstr "<b>分配和共享。</b>有多个教会时，您只能把记录分配（分配给）或共享给能看到该记录所属教会的人。"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<b>Attendance Total</b> counts only the rows whose type is <b>Confirmed</b>, <b>Assumed</b> or <b>Checked-In</b>. Signed-Up and Absent rows don't count, and neither does any type you add yourself under Attendance Types. An event counts its attendance only from its Start Date, so rows you add ahead of time, for example from a roster, count once the day comes. Each day, Churchit updates the totals of the events of the last week."
-msgstr "<b>出席总数</b>只计算类型为<b>已确认</b>、<b>视为出席</b>或<b>已签到</b>的行。已报名和缺席的行不计算，您自己在出席类型中添加的类型也不计算。聚会从其开始日期起才计算出席，所以您提前添加的行（例如来自名册的行）会在当天到来时才计入。Churchit每天会更新最近一周聚会的总数。"
+msgid "<b>Attendance Total</b> is the Headcount or the number of rows that count, whichever is larger. It counts only the rows whose type is <b>Confirmed</b>, <b>Assumed</b> or <b>Checked-In</b>. Signed-Up and Absent rows don't count, and neither does any type you add yourself under Attendance Types. An event counts its attendance only from its Start Date, so rows you add ahead of time, for example from a roster, count once the day comes. Each day, Churchit updates the totals of the events of the last week."
+msgstr "<b>出席总数</b>取“现场人数”和计入行数中较大的一个。只计算类型为<b>已确认</b>、<b>视为出席</b>或<b>已签到</b>的行。已报名和缺席的行不计算，您自己在出席类型中添加的类型也不计算。聚会从其开始日期起才计算出席，所以您提前添加的行（例如来自名册的行）会在当天到来时才计入。Churchit每天会更新最近一周聚会的总数。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<b>Attendance reminder.</b> The day after a group meeting with no attendance recorded, Churchit emails the group's leaders a link to record it in the member portal. If the site has no outgoing email account, nothing is sent."
@@ -4575,8 +4575,8 @@ msgstr "<b>它不涵盖的内容。</b>请把以下内容告诉教会里的人�
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<b>What the numbers count.</b> Attendance adds up the attendance of every event that starts in the week. An event shared with all churches counts once, for the church that shared it. Giving adds up every submitted collection of the week, with sign-up and form payments, and gives the same total as the Weekly Giving chart. Givers counts each person who gave money that week once."
-msgstr "<b>这些数字统计什么。</b>出席人数累加该周开始的每个聚会的出席人数。与所有教会共享的聚会只计一次，计入共享它的教会。奉献累加该周每个已提交的奉献批次（包括报名和表单付款），与“每周奉献”图表的总额相同。奉献者统计该周奉献过金钱的每个人，每人只计一次。"
+msgid "<b>What the numbers count.</b> Attendance adds up the attendance of every event that starts in the week. An event shared with all churches counts once, for the church that shared it. Giving adds up every submitted collection of the week, including those for online sign-up and form payments, and gives the same total as the Weekly Giving chart. Givers counts each person who gave money that week once."
+msgstr "<b>这些数字统计什么。</b>出席人数累加该周开始的每个聚会的出席人数。与所有教会共享的聚会只计一次，计入共享它的教会。奉献累加该周每个已提交的奉献批次（包括线上报名和表单付款的批次），与“每周奉献”图表的总额相同。奉献者统计该周奉献过金钱的每个人，每人只计一次。"
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
@@ -7046,8 +7046,8 @@ msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>Mary
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Missionary Mike sends a prayer letter by email. The secretary attaches it on his Missionary record and ticks Share With Church. On Saturday the pastor opens Letters To Be Shared, sees Mike's letter and reads it in the service. On Monday the secretary fills in the Shared Date, and the letter leaves the list."
-msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>宣教士Mike通过邮件发来一封代祷信。秘书把这封信附在他的宣教士记录上，并勾选“与教会分享”。周六，牧师打开待分享的信件，看到Mike的信，并在聚会中宣读。周一，秘书填写分享日期，这封信就不再出现在该列表中。"
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Missionary Mike sends a prayer letter by email. The secretary attaches it on his Missionary record and ticks Share With Church. On Saturday the pastor opens Letters To Be Shared and sees Mike's letter, then reads it in the service on Sunday. On Monday the secretary fills in the Shared Date, and the letter leaves the list."
+msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>宣教士Mike通过邮件发来一封代祷信。秘书把这封信附在他的宣教士记录上，并勾选“与教会分享”。周六，牧师打开待分享的信件，看到Mike的信，并在主日聚会中宣读。周一，秘书填写分享日期，这封信就不再出现在该列表中。"
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
@@ -7319,8 +7319,8 @@ msgstr "<span class=\"manual-callout manual-callout-tip\">从YouTube频道直播
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "<table class=\"manual-table\"><tr><th>Notification</th><th>What it does</th></tr><tr><td><b>Birthday Greeting</b></td><td>Emails an active person on their birthday.</td></tr><tr><td><b>Anniversary Greeting</b></td><td>Emails the primary contact of a married, active couple on their anniversary.</td></tr><tr><td><b>New Member Welcome</b></td><td>Emails a person when their Membership becomes Member and their Status is Active, with a link to the member portal.</td></tr><tr><td><b>Visitor Follow-Up</b></td><td>Emails the Church Managers when someone is added as a Visitor (or with no Membership).</td></tr><tr><td><b>Event Reminder 24h</b></td><td>Emails every user with the Church User role, which is every member with a portal login, the day before each published event that doesn't repeat. Turn it on only if you want all members to get these reminders.</td></tr><tr><td><b>Meeting Minutes Published</b></td><td>Emails the minutes to the Church Managers when they are published.</td></tr><tr><td><b>Position Term Ending</b></td><td>Emails the Church Managers 30 days before a position ends.</td></tr><tr><td><b>Background Check Expiring</b></td><td>Emails the Church Pastoral Care users 30 days before a background check expires.</td></tr><tr><td><b>Expense Pending Approval</b></td><td>Emails the Church Managers about a new expense.</td></tr><tr><td><b>Consent Renewal</b></td><td>See Consent above.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>通知</th><th>作用</th></tr><tr><td><b>生日问候</b></td><td>在活跃人员生日当天给其发送邮件。</td></tr><tr><td><b>结婚纪念日问候</b></td><td>在已婚且活跃的夫妻结婚纪念日当天，给他们的主要联系人发送邮件。</td></tr><tr><td><b>新会友欢迎</b></td><td>当人员的会籍变为会友且状态为活跃时，给其发送邮件，附带会友门户的链接。</td></tr><tr><td><b>来访者跟进</b></td><td>当有人被添加为来访者（或没有会籍）时，给教会管理员发送邮件。</td></tr><tr><td><b>聚会24小时提醒</b></td><td>在每个已发布且不重复的聚会前一天，给每个具有教会用户角色的用户发送邮件，也就是每个能登录门户的会友。只有当您希望所有会友都收到这些提醒时，才启用它。</td></tr><tr><td><b>会议记录已发布</b></td><td>会议记录发布时，把记录发送给教会管理员。</td></tr><tr><td><b>岗位任期即将结束</b></td><td>在岗位结束前30天给教会管理员发送邮件。</td></tr><tr><td><b>背景审查即将到期</b></td><td>在背景审查到期前30天给教会牧养关怀用户发送邮件。</td></tr><tr><td><b>支出待审批</b></td><td>有新支出时给教会管理员发送邮件。</td></tr><tr><td><b>同意续期</b></td><td>请参阅上文的“同意”。</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Notification</th><th>What it does</th></tr><tr><td><b>Birthday Greeting</b></td><td>Emails an active person on their birthday.</td></tr><tr><td><b>Anniversary Greeting</b></td><td>Emails the primary contact of a married, active couple on their anniversary.</td></tr><tr><td><b>New Member Welcome</b></td><td>Emails a person when their Membership becomes Member and their Status is Active, with a link to the member portal.</td></tr><tr><td><b>Visitor Follow-Up</b></td><td>Emails the Church Managers when someone is added as a Visitor (or with no Membership).</td></tr><tr><td><b>Event Reminder 24h</b></td><td>Emails every user with the Church User role, which is every member with a portal login, the day before each published event that doesn't repeat. Turn it on only if you want all members to get these reminders.</td></tr><tr><td><b>Meeting Minutes Published</b></td><td>Emails the minutes to the Church Managers when they are published.</td></tr><tr><td><b>Position Term Ending</b></td><td>Emails the Church Managers 30 days before a position ends.</td></tr><tr><td><b>Background Check Expiring</b></td><td>Emails the Church Pastoral Care users 30 days before a background check expires.</td></tr><tr><td><b>Expense Pending Approval</b></td><td>Emails the Church Managers about a new expense.</td></tr><tr><td><b>Consent Renewal</b></td><td>See Consent.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>通知</th><th>作用</th></tr><tr><td><b>生日问候</b></td><td>在活跃人员生日当天给其发送邮件。</td></tr><tr><td><b>结婚纪念日问候</b></td><td>在已婚且活跃的夫妻结婚纪念日当天，给他们的主要联系人发送邮件。</td></tr><tr><td><b>新会友欢迎</b></td><td>当人员的会籍变为会友且状态为活跃时，给其发送邮件，附带会友门户的链接。</td></tr><tr><td><b>来访者跟进</b></td><td>当有人被添加为来访者（或没有会籍）时，给教会管理员发送邮件。</td></tr><tr><td><b>聚会24小时提醒</b></td><td>在每个已发布且不重复的聚会前一天，给每个具有教会用户角色的用户发送邮件，也就是每个能登录门户的会友。只有当您希望所有会友都收到这些提醒时，才启用它。</td></tr><tr><td><b>会议记录已发布</b></td><td>会议记录发布时，把记录发送给教会管理员。</td></tr><tr><td><b>岗位任期即将结束</b></td><td>在岗位结束前30天给教会管理员发送邮件。</td></tr><tr><td><b>背景审查即将到期</b></td><td>在背景审查到期前30天给教会牧养关怀用户发送邮件。</td></tr><tr><td><b>支出待审批</b></td><td>有新支出时给教会管理员发送邮件。</td></tr><tr><td><b>同意续期</b></td><td>请参阅“同意”。</td></tr></table>"
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
@@ -7487,8 +7487,8 @@ msgid "A Contact Verification prints a card for each person with what the church
 msgstr "联系信息核对会为每个人打印一张卡片，上面有教会存档的资料：邮箱、电话、地址、生日等，并附有照片和QR码。本人在每一行勾选“正确”或“错误”，写下更正，补填空白之处，并在卡片上签名。每张Letter纸打印两张卡片。"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "A Counseling Case is a confidential file about pastoral counseling with one person: the person, the counselor, the case type, a summary, the status and a row for each meeting in the <b>Sessions</b> table. Only Church Pastoral Care and Church Manager users can open counseling cases."
-msgstr "辅导个案是关于与某一个人进行牧养辅导的保密档案：包括人员、辅导员、个案类型、摘要、状态，以及<b>会谈</b>表中每次会面的一行记录。只有教会牧养关怀和教会管理员用户可以打开辅导个案。"
+msgid "A Counseling Case is a confidential file about pastoral counseling with one person: the person, the counselor, the case type, a summary, the status and a row for each meeting in the <b>Sessions</b> table. Only Church Pastoral Care, Church Manager and System Manager users can open counseling cases, unless a Church Manager or System Manager shares a case with someone else."
+msgstr "辅导个案是关于与某一个人进行牧养辅导的保密档案：包括人员、辅导员、个案类型、摘要、状态，以及<b>会谈</b>表中每次会面的一行记录。只有教会牧养关怀、教会管理员和系统管理员用户可以打开辅导个案，除非教会管理员或系统管理员将某个个案分享给其他人。"
 
 #. Description of the Onboarding Step 'Counseling Cases'
 #: churchit/cit_ministries/onboarding_step/counseling_case/counseling_case.json:5
@@ -7657,7 +7657,7 @@ msgstr "导出到Excel的Rock RMS人员报表，用于数据导入。请按Rock�
 
 #. Description of the Onboarding Step 'Room Bookings'
 #: churchit/cit_operations/onboarding_step/room_booking/room_booking.json:5
-msgid "A Room Booking reserves a room or equipment for a set time. If it clashes with another booking, it's refused unless both have <b>Can Share Room</b> ticked. Tick <b>Request Anyway</b> to save a clashing booking as Conflict, so an approver can choose. If a room is marked <b>Requires Approval</b>, its bookings stay Requested until one of its <b>Approvers</b> decides, or a Church Manager if the room names no approvers. A booking that an approver makes is approved at once."
+msgid "A Room Booking reserves a room or equipment for a set time. If it clashes with another booking, it's refused unless both have <b>Can Share Room</b> ticked. Tick <b>Request Anyway</b> to save a clashing booking as Conflict, so an approver can choose. If a room is marked <b>Requires Approval</b>, its bookings stay Requested until one of its <b>Approvers</b> decides, or a Church Manager of the room's church if the room names no approvers. A booking that an approver makes is approved at once."
 msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
@@ -7829,8 +7829,8 @@ msgstr "印在周报领导层栏目中的教会岗位。"
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the <b>Consent Renewal</b> notification and turns the copy on (see Shipped notifications below). Two years after a person last said yes to email, the copy emails them a <b>Yes, keep in touch</b> link, which works without a login."
-msgstr "勾选了“仅在征得同意后联系人员”的教会，可以每两年询问人员是否仍希望收到教会的邮件。系统管理员复制<b>同意续期</b>通知并启用这份副本（请参阅下文的“内置通知”）。在人员最后一次同意接收邮件的两年后，这份副本会给他们发送一封带有<b>是的，保持联系</b>链接的邮件。该人员无需登录。"
+msgid "A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the <b>Consent Renewal</b> notification and turns the copy on (see Shipped notifications). Two years after a person last said yes to email, the copy emails them a <b>Yes, keep in touch</b> link, which works without a login."
+msgstr "勾选了“仅在征得同意后联系人员”的教会，可以每两年询问人员是否仍希望收到教会的邮件。系统管理员复制<b>同意续期</b>通知并启用这份副本（请参阅“内置通知”）。在人员最后一次同意接收邮件的两年后，这份副本会给他们发送一封带有<b>是的，保持联系</b>链接的邮件。该人员无需登录。"
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -7855,7 +7855,7 @@ msgstr "一群有共同目的的人（例如主日学班级、事工、小组、
 
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_counseling_case/cit_counseling_case.json:5
-msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
+msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it, unless a manager shares it with someone else."
 msgstr ""
 
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:160
@@ -7991,7 +7991,7 @@ msgstr "托管模型按每个任务计费，而本地模型可能需要很长时
 
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_family/cit_family.json:7
-msgid "A household of people ('Person's). The family is named after its Primary Contact, and each member's relationship is to that person."
+msgid "A household of people (Person records). The family is named after its Primary Contact, and each member's relationship is to that person."
 msgstr "由多个人员（“人员”记录）组成的家庭。家庭以其主要联系人命名，每个成员的关系都是相对于此人而言的。"
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -17655,8 +17655,8 @@ msgstr "所有会友，显示在代祷清单上。"
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
-msgid "Every page ends with a short footer. It shows the church name and founding year from the <a href=\"/desk/manual%3A-foundations\">Church</a> record, the phone number from <b>Contact Us Settings</b>, the church address (which opens in OpenStreetMap), and the copyright from the <b>Footer</b> tab of Website Settings."
-msgstr "每个页面底部都有一个简短的页脚。它显示<a href=\"/desk/manual%3A-foundations\">教会</a>记录中的教会名称和创立年份、<b>联系我们设置</b>中的电话号码、教会地址（会在OpenStreetMap中打开），以及网站设置<b>页脚</b>标签页中的版权信息。"
+msgid "Every page ends with a short footer. It shows the church name and founding year from the <a href=\"/desk/manual%3A-foundations\">Church</a> record, the church's phone number (or the one in <b>Contact Us Settings</b> if the church has none), the church address (which opens in OpenStreetMap), and the copyright from the <b>Footer</b> tab of Website Settings."
+msgstr "每个页面底部都有一个简短的页脚。它显示<a href=\"/desk/manual%3A-foundations\">教会</a>记录中的教会名称和创立年份、教会的电话号码（如果教会没有填写，则为<b>联系我们设置</b>中的号码）、教会地址（会在OpenStreetMap中打开），以及网站设置<b>页脚</b>标签页中的版权信息。"
 
 #: churchit/www/find-a-group.html:24
 msgid "Every type"
@@ -27485,14 +27485,14 @@ msgstr "私密记录"
 
 #. Description of a field in the prayer-request-anonymous Web Form
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:110
-msgid "Private: only the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page."
-msgstr "私密：仅牧养关怀团队。代祷团队：代祷团队也可以看到。全教会：每位会友都可以在会众代祷事项页面看到。"
+msgid "Private: only the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
+msgstr "私密：仅牧养关怀团队。代祷团队：代祷团队也可以看到。全教会：每位会友都可以在会众代祷事项页面和周报中看到。"
 
 #. Description of the 'Visibility' (Select) field in DocType 'Cit Prayer
 #. Request'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:83
-msgid "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page."
-msgstr "私密：仅您和牧养关怀团队。代祷团队：还包括代祷团队。全教会：所有会友，显示在“会众代祷事项”页面上。"
+msgid "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
+msgstr "私密：仅您和牧养关怀团队。代祷团队：还包括代祷团队。全教会：所有会友，显示在“会众代祷事项”页面上和周报中。"
 
 #: churchit/cit_people/report/people_data_quality/people_data_quality.js:9
 #: churchit/cit_people/report/people_data_quality/people_data_quality.js:64
@@ -29632,8 +29632,8 @@ msgstr "发送方式"
 
 #. Description of the Onboarding Step 'Church Emails'
 #: churchit/cit_communications/onboarding_step/church_email/church_email.json:5
-msgid "Send one email to everyone whose Status is Active, to the active members only, or to a Group. Each person gets their own copy with a link to unsubscribe. The list of who receives it is worked out when you send it."
-msgstr "向所有状态为“活跃”的人员、仅向活跃会友或向一个小组发送一封邮件。每个人都会收到自己的一份副本，其中附有退订链接；收件人在您发送时才确定。"
+msgid "Send one email or text to everyone whose Status is Active, to the active members only, to a Group, to a smart list or to people you choose. Each person gets their own copy, and an email has a link to unsubscribe. The list of who receives it is worked out when you send it."
+msgstr "向所有状态为“活跃”的人员、仅向活跃会友、向一个小组、向智能名单或向您选定的人员发送一封邮件或一条短信。每个人都会收到自己的一份副本，邮件中附有退订链接；收件人在您发送时才确定。"
 
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Send request"
@@ -33572,8 +33572,8 @@ msgstr "此人员在Breeze中的状态，例如Member（会友）或Visitor（�
 
 #. Description of the 'Person ID' (Data) field in DocType 'Cit People Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:51
-msgid "The person's ID in that system. If a later import has the same ID, it updates the person."
-msgstr "此人在该系统中的ID。以后再次导入相同ID时会更新此人。"
+msgid "The person's ID in the system this data comes from. If a later import has the same ID, it updates the person."
+msgstr "此人在这些数据来源系统中的ID。以后再次导入相同ID时会更新此人。"
 
 #. Description of the 'Family Id' (Data) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:46
@@ -35487,8 +35487,8 @@ msgstr "要开启多教会吗？保存时，每条现有记录都会归属主教
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:115
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here sets them again."
-msgstr "请在这里开启每项提醒并设置天数，而不是在通知中设置。在这里保存会重新设置这些提醒。"
+msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
+msgstr "请在这里开启每项提醒并设置天数，而不是在通知中设置。在这里保存会覆盖在通知中对这些提醒所做的任何更改。"
 
 #. Label of the acknowledged_on (Datetime) field in DocType 'Cit AI Settings'
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:85

@@ -48,7 +48,7 @@ If someone is missing from the User list, they don't have a portal login yet. On
 
 - You can only assign passages to people in your own churches.
 
-- A passage keeps its group when the group is deleted, but then shows no group. You can't set a passage's group by hand.
+- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand.
 
 - In the member portal, a member can choose a group at the top of Bible Memory to see only its passages.
 

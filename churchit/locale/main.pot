@@ -260,7 +260,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
-msgid "- <b>Beliefs</b>: the published <a href=\"/desk/manual%3A-foundations\">Beliefs</a>.<br>- <b>Sermons</b>: the published sermons, the newest first (see the <a href=\"/desk/manual%3A-study\">Study manual</a>).<br>- <b>Missions</b>: the published missionaries who aren't Inactive or Sensitive (see the <a href=\"/desk/manual%3A-missions\">Missions manual</a>).<br>- <b>Ministries</b>: the published ministries whose status is Active.<br>- <b>Calendar</b>: the published events (see Calendar below)."
+msgid "- <b>Beliefs</b>: the published <a href=\"/desk/manual%3A-foundations\">Beliefs</a>.<br>- <b>Sermons</b>: the published sermons, the newest first (see the <a href=\"/desk/manual%3A-study\">Study manual</a>).<br>- <b>Missions</b>: the published missionaries who aren't Inactive or Sensitive (see the <a href=\"/desk/manual%3A-missions\">Missions manual</a>).<br>- <b>Ministries</b>: the published ministries whose status is Active.<br>- <b>Calendar</b>: the published events (see Calendar)."
 msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
@@ -576,7 +576,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Details tab</b>: the <b>Church Name</b>, the <b>Abbreviation</b> (a short name, required and unique, used where the full name does not fit), the <b>Legal Name</b> (the registered name, for giving statements), the <b>Image</b> (a photo or logo), and the <b>Address</b>, <b>Phone</b> and <b>Email</b> in the Contact section. The <b>Live Stream Link</b> for the website's Watch Live page is there too (see the <a href=\"/desk/manual%3A-website\">Website manual</a>)."
+msgid "- <b>Details tab</b>: the <b>Church Name</b>, the <b>Abbreviation</b> (a short name, required and unique, used where the full name does not fit), the <b>Legal Name</b> (the registered name, for giving statements), the <b>Image</b> (a photo or logo), and the <b>Address</b>, <b>Phone</b>, <b>Email</b> and <b>Website</b> in the Contact section. The <b>Live Stream Link</b> for the website's Watch Live page is there too (see the <a href=\"/desk/manual%3A-website\">Website manual</a>)."
 msgstr ""
 
 #. Paragraph text in the Manual: Missions Workspace
@@ -1272,7 +1272,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- <b>Primary</b>: the first row is the primary one, and only one row in each table can be primary, so ticking a new primary row unticks the old one. Church Emails, the directory, the Rolodex, greetings and portal invitations use the primary email and phone."
+msgid "- <b>Primary</b>: the first row is the primary one until you tick another. Only one row in each table can be primary, so ticking a new primary row unticks the old one. Church Emails, the directory, the Rolodex, greetings and portal invitations use the primary email and phone."
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -1297,7 +1297,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Private records need a private AI model.</b> Records such as care requests, notes, visits and gifts go only to an AI model that keeps no copy of your data or that runs on your own computer."
+msgid "- <b>Private records need a private AI model.</b> Churchit's own AI features send records such as care requests, notes, visits and gifts only to an AI model that keeps no copy of your data or that runs on your own computer. This limit doesn't cover Flow chats or AI apps that a person connects: those send whatever that person can read to the AI model they use."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -1327,7 +1327,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
-msgid "- <b>Publish</b>: tick it to show the missionary on the Missions page of your website. The page shows a card for each published missionary who isn't Inactive, with the photo, the agency, the country and the website. It also shows a map with a pin for each of them."
+msgid "- <b>Publish</b>: tick it to show the missionary on the Missions page of your website. The page shows a card for each published missionary who isn't Inactive or Sensitive, with the photo, the agency, the country and the website. It also shows a map with a pin for each of them whose location is set."
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -1903,17 +1903,12 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- A ministry team position or a group can require certain check types and block people who don't have them (see the <a href=\"/desk/manual%3A-ministries\">Ministries manual</a> and Group above). Any current cleared check of the right type is accepted."
+msgid "- A ministry team position or a group can require certain check types and block people who don't have them (see the <a href=\"/desk/manual%3A-ministries\">Ministries manual</a> and Groups). Any current cleared check of the right type is accepted."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "- A non-cash gift shows its description instead of an amount, and the total only counts money."
-msgstr ""
-
-#. Paragraph text in the Manual: Study Workspace
-#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
-msgid "- A passage keeps its group when the group is deleted, but then shows no group. You can't set a passage's group by hand."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -2309,6 +2304,11 @@ msgstr ""
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "- If a Frappe page, such as Email Account, opens with a dock you don't recognize, click the church icon at the top of that dock to go back to Churchit."
+msgstr ""
+
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
@@ -3845,7 +3845,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
-msgid "2. Map each fund to the account its money goes to, each payment type (Cash, Check, Card) to the account the money comes into, each expense type to its expense account, and your church to the account that pays its expenses."
+msgid "2. Map each fund to the account its money goes to, each payment type (such as Cash, Check and Online) to the account the money comes into, each expense type to its expense account, and your church to the account that pays its expenses."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -4437,7 +4437,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
-msgid "<b>Attendance Total</b> counts only the rows whose type is <b>Confirmed</b>, <b>Assumed</b> or <b>Checked-In</b>. Signed-Up and Absent rows don't count, and neither does any type you add yourself under Attendance Types. An event counts its attendance only from its Start Date, so rows you add ahead of time, for example from a roster, count once the day comes. Each day, Churchit updates the totals of the events of the last week."
+msgid "<b>Attendance Total</b> is the Headcount or the number of rows that count, whichever is larger. It counts only the rows whose type is <b>Confirmed</b>, <b>Assumed</b> or <b>Checked-In</b>. Signed-Up and Absent rows don't count, and neither does any type you add yourself under Attendance Types. An event counts its attendance only from its Start Date, so rows you add ahead of time, for example from a roster, count once the day comes. Each day, Churchit updates the totals of the events of the last week."
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -4831,7 +4831,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<b>What the numbers count.</b> Attendance adds up the attendance of every event that starts in the week. An event shared with all churches counts once, for the church that shared it. Giving adds up every submitted collection of the week, with sign-up and form payments, and gives the same total as the Weekly Giving chart. Givers counts each person who gave money that week once."
+msgid "<b>What the numbers count.</b> Attendance adds up the attendance of every event that starts in the week. An event shared with all churches counts once, for the church that shared it. Giving adds up every submitted collection of the week, including those for online sign-up and form payments, and gives the same total as the Weekly Giving chart. Givers counts each person who gave money that week once."
 msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
@@ -7429,7 +7429,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Missionary Mike sends a prayer letter by email. The secretary attaches it on his Missionary record and ticks Share With Church. On Saturday the pastor opens Letters To Be Shared, sees Mike's letter and reads it in the service. On Monday the secretary fills in the Shared Date, and the letter leaves the list."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Missionary Mike sends a prayer letter by email. The secretary attaches it on his Missionary record and ticks Share With Church. On Saturday the pastor opens Letters To Be Shared and sees Mike's letter, then reads it in the service on Sunday. On Monday the secretary fills in the Shared Date, and the letter leaves the list."
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -7715,7 +7715,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "<table class=\"manual-table\"><tr><th>Notification</th><th>What it does</th></tr><tr><td><b>Birthday Greeting</b></td><td>Emails an active person on their birthday.</td></tr><tr><td><b>Anniversary Greeting</b></td><td>Emails the primary contact of a married, active couple on their anniversary.</td></tr><tr><td><b>New Member Welcome</b></td><td>Emails a person when their Membership becomes Member and their Status is Active, with a link to the member portal.</td></tr><tr><td><b>Visitor Follow-Up</b></td><td>Emails the Church Managers when someone is added as a Visitor (or with no Membership).</td></tr><tr><td><b>Event Reminder 24h</b></td><td>Emails every user with the Church User role, which is every member with a portal login, the day before each published event that doesn't repeat. Turn it on only if you want all members to get these reminders.</td></tr><tr><td><b>Meeting Minutes Published</b></td><td>Emails the minutes to the Church Managers when they are published.</td></tr><tr><td><b>Position Term Ending</b></td><td>Emails the Church Managers 30 days before a position ends.</td></tr><tr><td><b>Background Check Expiring</b></td><td>Emails the Church Pastoral Care users 30 days before a background check expires.</td></tr><tr><td><b>Expense Pending Approval</b></td><td>Emails the Church Managers about a new expense.</td></tr><tr><td><b>Consent Renewal</b></td><td>See Consent above.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Notification</th><th>What it does</th></tr><tr><td><b>Birthday Greeting</b></td><td>Emails an active person on their birthday.</td></tr><tr><td><b>Anniversary Greeting</b></td><td>Emails the primary contact of a married, active couple on their anniversary.</td></tr><tr><td><b>New Member Welcome</b></td><td>Emails a person when their Membership becomes Member and their Status is Active, with a link to the member portal.</td></tr><tr><td><b>Visitor Follow-Up</b></td><td>Emails the Church Managers when someone is added as a Visitor (or with no Membership).</td></tr><tr><td><b>Event Reminder 24h</b></td><td>Emails every user with the Church User role, which is every member with a portal login, the day before each published event that doesn't repeat. Turn it on only if you want all members to get these reminders.</td></tr><tr><td><b>Meeting Minutes Published</b></td><td>Emails the minutes to the Church Managers when they are published.</td></tr><tr><td><b>Position Term Ending</b></td><td>Emails the Church Managers 30 days before a position ends.</td></tr><tr><td><b>Background Check Expiring</b></td><td>Emails the Church Pastoral Care users 30 days before a background check expires.</td></tr><tr><td><b>Expense Pending Approval</b></td><td>Emails the Church Managers about a new expense.</td></tr><tr><td><b>Consent Renewal</b></td><td>See Consent.</td></tr></table>"
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -7887,7 +7887,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
-msgid "A Counseling Case is a confidential file about pastoral counseling with one person: the person, the counselor, the case type, a summary, the status and a row for each meeting in the <b>Sessions</b> table. Only Church Pastoral Care and Church Manager users can open counseling cases."
+msgid "A Counseling Case is a confidential file about pastoral counseling with one person: the person, the counselor, the case type, a summary, the status and a row for each meeting in the <b>Sessions</b> table. Only Church Pastoral Care, Church Manager and System Manager users can open counseling cases, unless a Church Manager or System Manager shares a case with someone else."
 msgstr ""
 
 #. Description of the Onboarding Step 'Counseling Cases'
@@ -8063,7 +8063,7 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Room Bookings'
 #: churchit/cit_operations/onboarding_step/room_booking/room_booking.json:5
-msgid "A Room Booking reserves a room or equipment for a set time. If it clashes with another booking, it's refused unless both have <b>Can Share Room</b> ticked. Tick <b>Request Anyway</b> to save a clashing booking as Conflict, so an approver can choose. If a room is marked <b>Requires Approval</b>, its bookings stay Requested until one of its <b>Approvers</b> decides, or a Church Manager if the room names no approvers. A booking that an approver makes is approved at once."
+msgid "A Room Booking reserves a room or equipment for a set time. If it clashes with another booking, it's refused unless both have <b>Can Share Room</b> ticked. Tick <b>Request Anyway</b> to save a clashing booking as Conflict, so an approver can choose. If a room is marked <b>Requires Approval</b>, its bookings stay Requested until one of its <b>Approvers</b> decides, or a Church Manager of the room's church if the room names no approvers. A booking that an approver makes is approved at once."
 msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
@@ -8237,7 +8237,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the <b>Consent Renewal</b> notification and turns the copy on (see Shipped notifications below). Two years after a person last said yes to email, the copy emails them a <b>Yes, keep in touch</b> link, which works without a login."
+msgid "A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the <b>Consent Renewal</b> notification and turns the copy on (see Shipped notifications). Two years after a person last said yes to email, the copy emails them a <b>Yes, keep in touch</b> link, which works without a login."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -8263,7 +8263,7 @@ msgstr ""
 
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_counseling_case/cit_counseling_case.json:5
-msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
+msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it, unless a manager shares it with someone else."
 msgstr ""
 
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:160
@@ -8400,7 +8400,7 @@ msgstr ""
 
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_family/cit_family.json:7
-msgid "A household of people ('Person's). The family is named after its Primary Contact, and each member's relationship is to that person."
+msgid "A household of people (Person records). The family is named after its Primary Contact, and each member's relationship is to that person."
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -18133,7 +18133,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
-msgid "Every page ends with a short footer. It shows the church name and founding year from the <a href=\"/desk/manual%3A-foundations\">Church</a> record, the phone number from <b>Contact Us Settings</b>, the church address (which opens in OpenStreetMap), and the copyright from the <b>Footer</b> tab of Website Settings."
+msgid "Every page ends with a short footer. It shows the church name and founding year from the <a href=\"/desk/manual%3A-foundations\">Church</a> record, the church's phone number (or the one in <b>Contact Us Settings</b> if the church has none), the church address (which opens in OpenStreetMap), and the copyright from the <b>Footer</b> tab of Website Settings."
 msgstr ""
 
 #: churchit/www/find-a-group.html:24
@@ -28027,13 +28027,13 @@ msgstr ""
 
 #. Description of a field in the prayer-request-anonymous Web Form
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:110
-msgid "Private: only the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page."
+msgid "Private: only the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
 msgstr ""
 
 #. Description of the 'Visibility' (Select) field in DocType 'Cit Prayer
 #. Request'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:83
-msgid "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page."
+msgid "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
 msgstr ""
 
 #: churchit/cit_people/report/people_data_quality/people_data_quality.js:9
@@ -30180,7 +30180,7 @@ msgstr ""
 
 #. Description of the Onboarding Step 'Church Emails'
 #: churchit/cit_communications/onboarding_step/church_email/church_email.json:5
-msgid "Send one email to everyone whose Status is Active, to the active members only, or to a Group. Each person gets their own copy with a link to unsubscribe. The list of who receives it is worked out when you send it."
+msgid "Send one email or text to everyone whose Status is Active, to the active members only, to a Group, to a smart list or to people you choose. Each person gets their own copy, and an email has a link to unsubscribe. The list of who receives it is worked out when you send it."
 msgstr ""
 
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
@@ -34146,7 +34146,7 @@ msgstr ""
 
 #. Description of the 'Person ID' (Data) field in DocType 'Cit People Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:51
-msgid "The person's ID in that system. If a later import has the same ID, it updates the person."
+msgid "The person's ID in the system this data comes from. If a later import has the same ID, it updates the person."
 msgstr ""
 
 #. Description of the 'Family Id' (Data) field in DocType 'Cit Rock RMS Import'
@@ -36079,7 +36079,7 @@ msgstr ""
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:115
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here sets them again."
+msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
 msgstr ""
 
 #. Label of the acknowledged_on (Datetime) field in DocType 'Cit AI Settings'

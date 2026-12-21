@@ -25,7 +25,7 @@ To show your logo in the menu bar in place of the church name, open the **Navbar
 
 ## Footer
 
-Every page ends with a short footer. It shows the church name and founding year from the [Church](../foundations/churches.md) record, the phone number from **Contact Us Settings**, the church address (which opens in OpenStreetMap), and the copyright from the **Footer** tab of Website Settings.
+Every page ends with a short footer. It shows the church name and founding year from the [Church](../foundations/churches.md) record, the church's phone number (or the one in **Contact Us Settings** if the church has none), the church address (which opens in OpenStreetMap), and the copyright from the **Footer** tab of Website Settings.
 
 The footer links are **I'm New** (the Connection Card), **Prayer Request** (the prayer request form for visitors) and **Member Portal**. You can change them in the **Footer Items** table on the Footer tab of Website Settings. When a page is off in Churchit Features, its link goes too. If you remove all the footer links on purpose, a Churchit update won't put them back.
 

@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-21 15:52:13.878810",
+ "modified": "2026-12-21 16:01:31.385037",
  "modified_by": "Administrator",
  "module": "Cit Ministries",
  "name": "Counseling Case",
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Only Church Pastoral Care, Church Manager and System Manager users can open a counseling case. Other staff and members can't read it. Name the counselor so the users who can open the case know who leads it.",
+   "description": "Only Church Pastoral Care, Church Manager and System Manager users can open a counseling case. Other staff and members can't read it unless a manager shares it with them. Name the counselor so the users who can open the case know who leads it.",
    "fieldname": "counselor",
    "fieldtype": "Link",
    "has_next_condition": 0,

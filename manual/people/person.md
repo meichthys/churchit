@@ -80,7 +80,7 @@ Record birth, baptism, membership, marriage and death in the **Life Events** tab
 
 A person can have several emails, phone numbers and addresses, each in its own table.
 
-- **Primary**: the first row is the primary one, and only one row in each table can be primary, so ticking a new primary row unticks the old one. Church Emails, the directory, the Rolodex, greetings and portal invitations use the primary email and phone.
+- **Primary**: the first row is the primary one until you tick another. Only one row in each table can be primary, so ticking a new primary row unticks the old one. Church Emails, the directory, the Rolodex, greetings and portal invitations use the primary email and phone.
 
 - **Texts** on a phone number: untick it if the number can't get texts, such as a landline. New numbers take this setting from their Phone Type: each one has **New Numbers Receive Texts**, which is ticked for every type except Home. If you change a number's type, Texts is set again from the new type.
 

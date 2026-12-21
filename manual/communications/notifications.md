@@ -29,7 +29,7 @@ Churchit also ships notifications that are off until a System Manager turns them
 | **Position Term Ending** | Emails the Church Managers 30 days before a position ends. |
 | **Background Check Expiring** | Emails the Church Pastoral Care users 30 days before a background check expires. |
 | **Expense Pending Approval** | Emails the Church Managers about a new expense. |
-| **Consent Renewal** | See [Consent](consent.md) above. |
+| **Consent Renewal** | See [Consent](consent.md). |
 
 You can't turn on a shipped notification itself. To use one, make a copy:
 

@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-21 15:52:13.878810",
+ "modified": "2026-12-21 16:01:31.385037",
  "modified_by": "Administrator",
  "module": "Cit Communications",
  "name": "Church Email",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "Who gets it. Active People is everyone whose Status is Active. Active Members is only those whose Membership is Member. Group sends it to the members of one Group. People who have died, and anyone who unsubscribed, are always left out.",
+   "description": "Who gets it. Active People is everyone whose Status is Active. Active Members is only those whose Membership is Member. Group sends it to the members of one Group, Smart List to the people on a saved list, and Chosen People to the people you pick. People who have died, and anyone who doesn't allow the Purpose, are always left out.",
    "fieldname": "send_to",
    "fieldtype": "Select",
    "has_next_condition": 0,

@@ -16,5 +16,5 @@ Churches receive letters: prayer letters from missionaries, thank-you notes, let
 Ticking **Share With Church** doesn't publish a letter, and no web page shows letters. It only puts the letter on the **Letters To Be Shared** report (in the sidebar and on the workspace), which lists the letters still waiting to be shared. Once you've shared one, fill in its **Shared Date** and it leaves the report. Private letters are never on it. **Missionary Letters** and **Person Letters** (in the Letters folder) list every letter.
 
 :::note[Example]
-Missionary Mike sends a prayer letter by email. The secretary attaches it on his Missionary record and ticks Share With Church. On Saturday the pastor opens Letters To Be Shared, sees Mike's letter and reads it in the service. On Monday the secretary fills in the Shared Date, and the letter leaves the list.
+Missionary Mike sends a prayer letter by email. The secretary attaches it on his Missionary record and ticks Share With Church. On Saturday the pastor opens Letters To Be Shared and sees Mike's letter, then reads it in the service on Sunday. On Monday the secretary fills in the Shared Date, and the letter leaves the list.
 :::

@@ -9,7 +9,7 @@ Your website starts with these pages: Home, Beliefs, Sermons, Missions, Ministri
 - **Sermons**: the published sermons, the newest first (see the [Study manual](../study/README.md)).
 - **Missions**: the published missionaries who aren't Inactive or Sensitive (see the [Missions manual](../missions/README.md)).
 - **Ministries**: the published ministries whose status is Active.
-- **Calendar**: the published events (see [Calendar](calendar.md) below).
+- **Calendar**: the published events (see [Calendar](calendar.md)).
 
 <picture>
   <source srcset="../../churchit/public/manual/website/website-dark.webp" media="(prefers-color-scheme: dark)">

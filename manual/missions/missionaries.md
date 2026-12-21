@@ -55,7 +55,7 @@ You can add more statuses under **Missionary Statuses**. Only the status called 
 
 Two boxes on the Details tab control what the public sees:
 
-- **Publish**: tick it to show the missionary on the Missions page of your website. The page shows a card for each published missionary who isn't Inactive, with the photo, the agency, the country and the website. It also shows a map with a pin for each of them.
+- **Publish**: tick it to show the missionary on the Missions page of your website. The page shows a card for each published missionary who isn't Inactive or Sensitive, with the photo, the agency, the country and the website. It also shows a map with a pin for each of them whose location is set.
 
 - **Sensitive**: tick it for a missionary who serves in a closed or dangerous country. A Sensitive missionary is never shown on the website, on the map or on sermon slides, even when Publish is ticked. The website map says how many missionaries it's leaving out for their safety, without names. The bulletin leaves them out unless **Include Sensitive Missionaries** is on in **Bulletin Settings**. The Church Directory hides their country, email and website.
 

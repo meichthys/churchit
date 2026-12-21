@@ -3,7 +3,7 @@ title: Counseling Cases
 emoji: 🗂️
 sidebar_position: 9
 ---
-A Counseling Case is a confidential file about pastoral counseling with one person: the person, the counselor, the case type, a summary, the status and a row for each meeting in the **Sessions** table. Only Church Pastoral Care and Church Manager users can open counseling cases.
+A Counseling Case is a confidential file about pastoral counseling with one person: the person, the counselor, the case type, a summary, the status and a row for each meeting in the **Sessions** table. Only Church Pastoral Care, Church Manager and System Manager users can open counseling cases, unless a Church Manager or System Manager shares a case with someone else.
 
 <picture>
   <source srcset="../../churchit/public/manual/ministries/counseling-cases-dark.webp" media="(prefers-color-scheme: dark)">

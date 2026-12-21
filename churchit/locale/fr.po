@@ -254,8 +254,8 @@ msgstr "- <b>Lot</b> : les dons d'un même lot et d'une même date vont dans une
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
-msgid "- <b>Beliefs</b>: the published <a href=\"/desk/manual%3A-foundations\">Beliefs</a>.<br>- <b>Sermons</b>: the published sermons, the newest first (see the <a href=\"/desk/manual%3A-study\">Study manual</a>).<br>- <b>Missions</b>: the published missionaries who aren't Inactive or Sensitive (see the <a href=\"/desk/manual%3A-missions\">Missions manual</a>).<br>- <b>Ministries</b>: the published ministries whose status is Active.<br>- <b>Calendar</b>: the published events (see Calendar below)."
-msgstr "- <b>Croyances</b> : les <a href=\"/desk/manual%3A-foundations\">croyances</a> publiées.<br>- <b>Prédications</b> : les prédications publiées, les plus récentes d'abord (voir le <a href=\"/desk/manual%3A-study\">manuel Étude</a>).<br>- <b>Missions</b> : les missionnaires publiés qui ne sont ni inactifs ni sensibles (voir le <a href=\"/desk/manual%3A-missions\">manuel Missions</a>).<br>- <b>Ministères</b> : les ministères publiés dont le statut est Actif.<br>- <b>Calendrier</b> : les rencontres publiées (voir Calendrier ci-dessous)."
+msgid "- <b>Beliefs</b>: the published <a href=\"/desk/manual%3A-foundations\">Beliefs</a>.<br>- <b>Sermons</b>: the published sermons, the newest first (see the <a href=\"/desk/manual%3A-study\">Study manual</a>).<br>- <b>Missions</b>: the published missionaries who aren't Inactive or Sensitive (see the <a href=\"/desk/manual%3A-missions\">Missions manual</a>).<br>- <b>Ministries</b>: the published ministries whose status is Active.<br>- <b>Calendar</b>: the published events (see Calendar)."
+msgstr "- <b>Croyances</b> : les <a href=\"/desk/manual%3A-foundations\">croyances</a> publiées.<br>- <b>Prédications</b> : les prédications publiées, les plus récentes d'abord (voir le <a href=\"/desk/manual%3A-study\">manuel Étude</a>).<br>- <b>Missions</b> : les missionnaires publiés qui ne sont ni inactifs ni sensibles (voir le <a href=\"/desk/manual%3A-missions\">manuel Missions</a>).<br>- <b>Ministères</b> : les ministères publiés dont le statut est Actif.<br>- <b>Calendrier</b> : les rencontres publiées (voir Calendrier)."
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
@@ -557,8 +557,8 @@ msgstr "- <b>Décrire les personnes</b> : dans le menu de la liste des personnes
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Details tab</b>: the <b>Church Name</b>, the <b>Abbreviation</b> (a short name, required and unique, used where the full name does not fit), the <b>Legal Name</b> (the registered name, for giving statements), the <b>Image</b> (a photo or logo), and the <b>Address</b>, <b>Phone</b> and <b>Email</b> in the Contact section. The <b>Live Stream Link</b> for the website's Watch Live page is there too (see the <a href=\"/desk/manual%3A-website\">Website manual</a>)."
-msgstr "- <b>Onglet Détails</b> : le <b>Nom de l'église</b>, l'<b>Abréviation</b> (un nom court, obligatoire et unique, utilisé là où le nom complet ne tient pas), le <b>Nom légal</b> (le nom officiel enregistré, pour les relevés de dons), l'<b>Image</b> (une photo ou un logo), et l'<b>Adresse</b>, le <b>Téléphone</b> et le <b>Courriel</b> dans la section Contact. Le <b>Lien de diffusion en direct</b> pour la page Regarder en direct du site web s'y trouve aussi (voir le <a href=\"/desk/manual%3A-website\">manuel du site Web</a>)."
+msgid "- <b>Details tab</b>: the <b>Church Name</b>, the <b>Abbreviation</b> (a short name, required and unique, used where the full name does not fit), the <b>Legal Name</b> (the registered name, for giving statements), the <b>Image</b> (a photo or logo), and the <b>Address</b>, <b>Phone</b>, <b>Email</b> and <b>Website</b> in the Contact section. The <b>Live Stream Link</b> for the website's Watch Live page is there too (see the <a href=\"/desk/manual%3A-website\">Website manual</a>)."
+msgstr "- <b>Onglet Détails</b> : le <b>Nom de l'église</b>, l'<b>Abréviation</b> (un nom court, obligatoire et unique, utilisé là où le nom complet ne tient pas), le <b>Nom légal</b> (le nom officiel enregistré, pour les relevés de dons), l'<b>Image</b> (une photo ou un logo), et l'<b>Adresse</b>, le <b>Téléphone</b>, le <b>Courriel</b> et le <b>Site Web</b> dans la section Contact. Le <b>Lien de diffusion en direct</b> pour la page Regarder en direct du site web s'y trouve aussi (voir le <a href=\"/desk/manual%3A-website\">manuel du site Web</a>)."
 
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
@@ -1225,8 +1225,8 @@ msgstr "- <b>Préparé par</b> : la <a href=\"/desk/manual%3A-people\">personne<
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- <b>Primary</b>: the first row is the primary one, and only one row in each table can be primary, so ticking a new primary row unticks the old one. Church Emails, the directory, the Rolodex, greetings and portal invitations use the primary email and phone."
-msgstr "- <b>Principal</b> : la première ligne est la ligne principale, et une seule ligne par table peut être principale. Les courriels de l'église, l'annuaire, le Répertoire, les salutations et les invitations au portail utilisent le courriel et le téléphone principaux. Cocher une nouvelle ligne principale décoche l'ancienne."
+msgid "- <b>Primary</b>: the first row is the primary one until you tick another. Only one row in each table can be primary, so ticking a new primary row unticks the old one. Church Emails, the directory, the Rolodex, greetings and portal invitations use the primary email and phone."
+msgstr "- <b>Principal</b> : la première ligne est la ligne principale jusqu'à ce que vous en cochiez une autre. Une seule ligne par table peut être principale. Les courriels de l'église, l'annuaire, le Répertoire, les salutations et les invitations au portail utilisent le courriel et le téléphone principaux. Cocher une nouvelle ligne principale décoche l'ancienne."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from the Allergies field of the Person, under their name. Pickup tags never show allergies."
@@ -1246,8 +1246,8 @@ msgstr "- <b>Imprimer</b> ouvre le relevé des contributions, avec le nom du foy
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "- <b>Private records need a private AI model.</b> Records such as care requests, notes, visits and gifts go only to an AI model that keeps no copy of your data or that runs on your own computer."
-msgstr "- <b>Les fiches privées nécessitent un modèle d'IA privé.</b> Les fiches comme les demandes d'accompagnement, les notes, les visites et les dons ne vont qu'à un modèle d'IA qui ne garde aucune copie de vos données, ou qui tourne sur votre propre ordinateur."
+msgid "- <b>Private records need a private AI model.</b> Churchit's own AI features send records such as care requests, notes, visits and gifts only to an AI model that keeps no copy of your data or that runs on your own computer. This limit doesn't cover Flow chats or AI apps that a person connects: those send whatever that person can read to the AI model they use."
+msgstr "- <b>Les fiches privées nécessitent un modèle d'IA privé.</b> Les fonctions d'IA propres à Churchit n'envoient les fiches comme les demandes d'accompagnement, les notes, les visites et les dons qu'à un modèle d'IA qui ne garde aucune copie de vos données, ou qui tourne sur votre propre ordinateur. Cette limite ne s'applique pas aux discussions Flow ni aux applications d'IA qu'une personne connecte : celles-ci envoient tout ce que cette personne peut lire au modèle d'IA qu'elles utilisent."
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -1275,8 +1275,8 @@ msgstr "- <b>Publier</b> affiche la rencontre sur la page publique <a href=\"/de
 
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
-msgid "- <b>Publish</b>: tick it to show the missionary on the Missions page of your website. The page shows a card for each published missionary who isn't Inactive, with the photo, the agency, the country and the website. It also shows a map with a pin for each of them."
-msgstr "- <b>Publier</b> : cochez cette case pour afficher le missionnaire sur la page Missions de votre site Web. La page affiche une vignette pour chaque missionnaire publié qui n'est pas inactif, avec la photo, l'organisation, le pays et le site Web. Elle affiche aussi une carte avec un repère pour chacun d'eux."
+msgid "- <b>Publish</b>: tick it to show the missionary on the Missions page of your website. The page shows a card for each published missionary who isn't Inactive or Sensitive, with the photo, the agency, the country and the website. It also shows a map with a pin for each of them whose location is set."
+msgstr "- <b>Publier</b> : cochez cette case pour afficher le missionnaire sur la page Missions de votre site Web. La page affiche une vignette pour chaque missionnaire publié qui n'est ni inactif ni Sensible, avec la photo, l'organisation, le pays et le site Web. Elle affiche aussi une carte avec un repère pour chacun d'eux dont l'emplacement est défini."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>QZ Tray</b>: silent printing to any printer that the station computer can see. Install the free QZ Tray app and, if needed, type the <b>Printer Name</b>."
@@ -1823,17 +1823,12 @@ msgstr "- Un message envoyé depuis la page Contact d'une église annexe va au c
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- A ministry team position or a group can require certain check types and block people who don't have them (see the <a href=\"/desk/manual%3A-ministries\">Ministries manual</a> and Group above). Any current cleared check of the right type is accepted."
-msgstr "- Un poste d'équipe de service ou un groupe peut exiger certains types de vérification et bloquer les personnes qui ne les ont pas (voir le <a href=\"/desk/manual%3A-ministries\">manuel Ministères</a> et Groupe ci-dessus). Ils acceptent toute vérification favorable et encore valide du bon type."
+msgid "- A ministry team position or a group can require certain check types and block people who don't have them (see the <a href=\"/desk/manual%3A-ministries\">Ministries manual</a> and Groups). Any current cleared check of the right type is accepted."
+msgstr "- Un poste d'équipe de service ou un groupe peut exiger certains types de vérification et bloquer les personnes qui ne les ont pas (voir le <a href=\"/desk/manual%3A-ministries\">manuel Ministères</a> et Groupes). Ils acceptent toute vérification favorable et encore valide du bon type."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- A non-cash gift shows its description instead of an amount, and the total only counts money."
 msgstr "- Un don en nature affiche sa description à la place d'un montant, et le total ne compte que l'argent."
-
-#. Paragraph text in the Manual: Study Workspace
-#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
-msgid "- A passage keeps its group when the group is deleted, but then shows no group. You can't set a passage's group by hand."
-msgstr "- Un passage garde son groupe quand le groupe est supprimé, mais n'affiche alors aucun groupe. Vous ne pouvez pas définir le groupe d'un passage à la main."
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -2207,6 +2202,11 @@ msgstr "- Quand vous ajoutez une personne décédée aux présences d'une rencon
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "- If a Frappe page, such as Email Account, opens with a dock you don't recognize, click the church icon at the top of that dock to go back to Churchit."
 msgstr "- Si une page Frappe, comme Compte Email, s'ouvre avec un dock que vous ne connaissez pas, cliquez sur l'icône de l'église en haut de ce dock pour revenir à Churchit."
+
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
+msgstr "- Si un groupe est supprimé, ses passages restent dans les listes des personnes, mais n'affichent plus de groupe. Vous ne pouvez pas définir le groupe d'un passage à la main."
 
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
@@ -3650,8 +3650,8 @@ msgid "2. Make the image public: in the upload window, clear <b>Private</b> befo
 msgstr "2. Rendez l'image publique : dans la fenêtre de chargement, décochez <b>Privé</b> avant de cliquer sur <b>Charger</b>. Si l'image est déjà jointe, ouvrez la liste des fichiers, ouvrez l'image par son nom de fichier, décochez <b>Est Privé</b> et enregistrez. Si l'image est privée, le flux affiche l'icône de Churchit. Si seuls les gestionnaires système peuvent charger des fichiers publics sur votre site, demandez à un gestionnaire système."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "2. Map each fund to the account its money goes to, each payment type (Cash, Check, Card) to the account the money comes into, each expense type to its expense account, and your church to the account that pays its expenses."
-msgstr "2. Associez chaque fonds au compte où va son argent, chaque type de paiement (espèces, chèque, carte) au compte où l'argent arrive, chaque type de dépense à son compte de charges, et votre église au compte qui paie les dépenses."
+msgid "2. Map each fund to the account its money goes to, each payment type (such as Cash, Check and Online) to the account the money comes into, each expense type to its expense account, and your church to the account that pays its expenses."
+msgstr "2. Associez chaque fonds au compte où va son argent, chaque type de paiement (comme espèces, chèque et en ligne) au compte où l'argent arrive, chaque type de dépense à son compte de charges, et votre église au compte qui paie les dépenses."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -4203,8 +4203,8 @@ msgid "<b>Assigning and sharing.</b> With more than one church, you can assign a
 msgstr "<b>Attribution et partage.</b> Avec plus d'une église, vous pouvez attribuer une fiche (Attribuer à) ou la partager seulement avec quelqu'un qui peut voir l'église de cette fiche."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<b>Attendance Total</b> counts only the rows whose type is <b>Confirmed</b>, <b>Assumed</b> or <b>Checked-In</b>. Signed-Up and Absent rows don't count, and neither does any type you add yourself under Attendance Types. An event counts its attendance only from its Start Date, so rows you add ahead of time, for example from a roster, count once the day comes. Each day, Churchit updates the totals of the events of the last week."
-msgstr "<b>Total de présence</b> compte uniquement les lignes dont le type est <b>Confirmé</b>, <b>Supposé</b> ou <b>Pointé</b>. Les lignes Inscrit et Absent ne comptent pas, pas plus qu'un type que vous ajoutez vous-même sous Types de présence. Une rencontre ne compte ses présences qu'à partir de sa date de début : les lignes que vous ajoutez à l'avance, par exemple depuis une liste, comptent donc une fois le jour venu. Chaque jour, Churchit met à jour les totaux des rencontres de la semaine passée."
+msgid "<b>Attendance Total</b> is the Headcount or the number of rows that count, whichever is larger. It counts only the rows whose type is <b>Confirmed</b>, <b>Assumed</b> or <b>Checked-In</b>. Signed-Up and Absent rows don't count, and neither does any type you add yourself under Attendance Types. An event counts its attendance only from its Start Date, so rows you add ahead of time, for example from a roster, count once the day comes. Each day, Churchit updates the totals of the events of the last week."
+msgstr "<b>Total de présence</b> est l'Effectif ou le nombre de lignes comptées, selon le plus élevé des deux. Il compte uniquement les lignes dont le type est <b>Confirmé</b>, <b>Supposé</b> ou <b>Pointé</b>. Les lignes Inscrit et Absent ne comptent pas, pas plus qu'un type que vous ajoutez vous-même sous Types de présence. Une rencontre ne compte ses présences qu'à partir de sa date de début : les lignes que vous ajoutez à l'avance, par exemple depuis une liste, comptent donc une fois le jour venu. Chaque jour, Churchit met à jour les totaux des rencontres de la semaine passée."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<b>Attendance reminder.</b> The day after a group meeting with no attendance recorded, Churchit emails the group's leaders a link to record it in the member portal. If the site has no outgoing email account, nothing is sent."
@@ -4575,8 +4575,8 @@ msgstr "<b>Ce que cela ne couvre pas.</b> Dites-le à votre église :"
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
-msgid "<b>What the numbers count.</b> Attendance adds up the attendance of every event that starts in the week. An event shared with all churches counts once, for the church that shared it. Giving adds up every submitted collection of the week, with sign-up and form payments, and gives the same total as the Weekly Giving chart. Givers counts each person who gave money that week once."
-msgstr "<b>Ce que comptent les chiffres.</b> La présence additionne la présence de chaque rencontre qui commence dans la semaine. Une rencontre partagée avec toutes les églises compte une seule fois, pour l'église qui l'a partagée. Les dons additionnent toutes les collectes soumises de la semaine, le même total que le graphique Dons hebdomadaires, avec les paiements des inscriptions et des formulaires. Donateurs compte une seule fois chaque personne qui a donné de l'argent dans la semaine."
+msgid "<b>What the numbers count.</b> Attendance adds up the attendance of every event that starts in the week. An event shared with all churches counts once, for the church that shared it. Giving adds up every submitted collection of the week, including those for online sign-up and form payments, and gives the same total as the Weekly Giving chart. Givers counts each person who gave money that week once."
+msgstr "<b>Ce que comptent les chiffres.</b> La présence additionne la présence de chaque rencontre qui commence dans la semaine. Une rencontre partagée avec toutes les églises compte une seule fois, pour l'église qui l'a partagée. Les dons additionnent toutes les collectes soumises de la semaine, y compris celles des paiements en ligne des inscriptions et des formulaires, et donnent le même total que le graphique Dons hebdomadaires. Donateurs compte une seule fois chaque personne qui a donné de l'argent dans la semaine."
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
@@ -7046,8 +7046,8 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Exemple</span><br>Mar
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Missionary Mike sends a prayer letter by email. The secretary attaches it on his Missionary record and ticks Share With Church. On Saturday the pastor opens Letters To Be Shared, sees Mike's letter and reads it in the service. On Monday the secretary fills in the Shared Date, and the letter leaves the list."
-msgstr "<span class=\"manual-callout manual-callout-note\">Exemple</span><br>Le missionnaire Michel envoie une lettre de prière par courriel. La secrétaire la joint à sa fiche de missionnaire et coche Partager avec l'église. Le samedi, le pasteur ouvre Lettres à partager, voit la lettre de Michel et la lit pendant le culte. Le lundi, la secrétaire renseigne la Date de partage, et la lettre sort de la liste."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Missionary Mike sends a prayer letter by email. The secretary attaches it on his Missionary record and ticks Share With Church. On Saturday the pastor opens Letters To Be Shared and sees Mike's letter, then reads it in the service on Sunday. On Monday the secretary fills in the Shared Date, and the letter leaves the list."
+msgstr "<span class=\"manual-callout manual-callout-note\">Exemple</span><br>Le missionnaire Michel envoie une lettre de prière par courriel. La secrétaire la joint à sa fiche de missionnaire et coche Partager avec l'église. Le samedi, le pasteur ouvre Lettres à partager, voit la lettre de Michel et la lit pendant le culte du dimanche. Le lundi, la secrétaire renseigne la Date de partage, et la lettre sort de la liste."
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
@@ -7319,8 +7319,8 @@ msgstr "<span class=\"manual-callout manual-callout-tip\">Diffuser depuis une ch
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "<table class=\"manual-table\"><tr><th>Notification</th><th>What it does</th></tr><tr><td><b>Birthday Greeting</b></td><td>Emails an active person on their birthday.</td></tr><tr><td><b>Anniversary Greeting</b></td><td>Emails the primary contact of a married, active couple on their anniversary.</td></tr><tr><td><b>New Member Welcome</b></td><td>Emails a person when their Membership becomes Member and their Status is Active, with a link to the member portal.</td></tr><tr><td><b>Visitor Follow-Up</b></td><td>Emails the Church Managers when someone is added as a Visitor (or with no Membership).</td></tr><tr><td><b>Event Reminder 24h</b></td><td>Emails every user with the Church User role, which is every member with a portal login, the day before each published event that doesn't repeat. Turn it on only if you want all members to get these reminders.</td></tr><tr><td><b>Meeting Minutes Published</b></td><td>Emails the minutes to the Church Managers when they are published.</td></tr><tr><td><b>Position Term Ending</b></td><td>Emails the Church Managers 30 days before a position ends.</td></tr><tr><td><b>Background Check Expiring</b></td><td>Emails the Church Pastoral Care users 30 days before a background check expires.</td></tr><tr><td><b>Expense Pending Approval</b></td><td>Emails the Church Managers about a new expense.</td></tr><tr><td><b>Consent Renewal</b></td><td>See Consent above.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Notification</th><th>Ce qu'elle fait</th></tr><tr><td><b>Birthday Greeting</b></td><td>Envoie un courriel à une personne active le jour de son anniversaire.</td></tr><tr><td><b>Anniversary Greeting</b></td><td>Envoie un courriel au contact principal d'un couple marié et actif le jour de son anniversaire de mariage.</td></tr><tr><td><b>New Member Welcome</b></td><td>Envoie un courriel à une personne quand son appartenance devient Membre et que son statut est Actif, avec un lien vers le portail des membres.</td></tr><tr><td><b>Visitor Follow-Up</b></td><td>Envoie un courriel aux gestionnaires de l'église quand quelqu'un est ajouté comme visiteur (ou sans appartenance).</td></tr><tr><td><b>Function Reminder 24h</b></td><td>Envoie un courriel à chaque utilisateur qui a le rôle Utilisateur de l'église, c'est-à-dire chaque membre qui a un compte sur le portail, la veille de chaque rencontre publiée qui ne se répète pas. Activez-la seulement si vous voulez que tous les membres reçoivent ces rappels.</td></tr><tr><td><b>Meeting Minutes Published</b></td><td>Envoie le procès-verbal par courriel aux gestionnaires de l'église quand il est publié.</td></tr><tr><td><b>Position Term Ending</b></td><td>Envoie un courriel aux gestionnaires de l'église 30 jours avant la fin d'un poste.</td></tr><tr><td><b>Background Check Expiring</b></td><td>Envoie un courriel aux utilisateurs Accompagnement pastoral de l'église 30 jours avant l'expiration d'une vérification des antécédents.</td></tr><tr><td><b>Expense Pending Approval</b></td><td>Envoie un courriel aux gestionnaires de l'église pour une nouvelle dépense.</td></tr><tr><td><b>Consent Renewal</b></td><td>Voir Consentement plus haut.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Notification</th><th>What it does</th></tr><tr><td><b>Birthday Greeting</b></td><td>Emails an active person on their birthday.</td></tr><tr><td><b>Anniversary Greeting</b></td><td>Emails the primary contact of a married, active couple on their anniversary.</td></tr><tr><td><b>New Member Welcome</b></td><td>Emails a person when their Membership becomes Member and their Status is Active, with a link to the member portal.</td></tr><tr><td><b>Visitor Follow-Up</b></td><td>Emails the Church Managers when someone is added as a Visitor (or with no Membership).</td></tr><tr><td><b>Event Reminder 24h</b></td><td>Emails every user with the Church User role, which is every member with a portal login, the day before each published event that doesn't repeat. Turn it on only if you want all members to get these reminders.</td></tr><tr><td><b>Meeting Minutes Published</b></td><td>Emails the minutes to the Church Managers when they are published.</td></tr><tr><td><b>Position Term Ending</b></td><td>Emails the Church Managers 30 days before a position ends.</td></tr><tr><td><b>Background Check Expiring</b></td><td>Emails the Church Pastoral Care users 30 days before a background check expires.</td></tr><tr><td><b>Expense Pending Approval</b></td><td>Emails the Church Managers about a new expense.</td></tr><tr><td><b>Consent Renewal</b></td><td>See Consent.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Notification</th><th>Ce qu'elle fait</th></tr><tr><td><b>Birthday Greeting</b></td><td>Envoie un courriel à une personne active le jour de son anniversaire.</td></tr><tr><td><b>Anniversary Greeting</b></td><td>Envoie un courriel au contact principal d'un couple marié et actif le jour de son anniversaire de mariage.</td></tr><tr><td><b>New Member Welcome</b></td><td>Envoie un courriel à une personne quand son appartenance devient Membre et que son statut est Actif, avec un lien vers le portail des membres.</td></tr><tr><td><b>Visitor Follow-Up</b></td><td>Envoie un courriel aux gestionnaires de l'église quand quelqu'un est ajouté comme visiteur (ou sans appartenance).</td></tr><tr><td><b>Function Reminder 24h</b></td><td>Envoie un courriel à chaque utilisateur qui a le rôle Utilisateur de l'église, c'est-à-dire chaque membre qui a un compte sur le portail, la veille de chaque rencontre publiée qui ne se répète pas. Activez-la seulement si vous voulez que tous les membres reçoivent ces rappels.</td></tr><tr><td><b>Meeting Minutes Published</b></td><td>Envoie le procès-verbal par courriel aux gestionnaires de l'église quand il est publié.</td></tr><tr><td><b>Position Term Ending</b></td><td>Envoie un courriel aux gestionnaires de l'église 30 jours avant la fin d'un poste.</td></tr><tr><td><b>Background Check Expiring</b></td><td>Envoie un courriel aux utilisateurs Accompagnement pastoral de l'église 30 jours avant l'expiration d'une vérification des antécédents.</td></tr><tr><td><b>Expense Pending Approval</b></td><td>Envoie un courriel aux gestionnaires de l'église pour une nouvelle dépense.</td></tr><tr><td><b>Consent Renewal</b></td><td>Voir Consentement.</td></tr></table>"
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
@@ -7487,8 +7487,8 @@ msgid "A Contact Verification prints a card for each person with what the church
 msgstr "Une vérification des coordonnées imprime une carte pour chaque personne avec ce que l'église a dans ses fichiers : courriels, téléphones, adresses, date d'anniversaire et plus, avec sa photo et un code QR. La personne coche Exact ou Inexact sur chaque ligne, écrit les corrections, complète ce qui est vide et signe la carte. Deux cartes s'impriment sur chaque page au format Letter."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "A Counseling Case is a confidential file about pastoral counseling with one person: the person, the counselor, the case type, a summary, the status and a row for each meeting in the <b>Sessions</b> table. Only Church Pastoral Care and Church Manager users can open counseling cases."
-msgstr "Un dossier de relation d'aide est un dossier confidentiel sur la relation d'aide pastorale avec une personne : la personne, le conseiller, le type de dossier, un résumé, le statut et une ligne pour chaque entretien dans le tableau <b>Entretiens</b>. Seuls les utilisateurs Accompagnement pastoral de l'église et Gestionnaire de l'église peuvent ouvrir les dossiers de relation d'aide."
+msgid "A Counseling Case is a confidential file about pastoral counseling with one person: the person, the counselor, the case type, a summary, the status and a row for each meeting in the <b>Sessions</b> table. Only Church Pastoral Care, Church Manager and System Manager users can open counseling cases, unless a Church Manager or System Manager shares a case with someone else."
+msgstr "Un dossier de relation d'aide est un dossier confidentiel sur la relation d'aide pastorale avec une personne : la personne, le conseiller, le type de dossier, un résumé, le statut et une ligne pour chaque entretien dans le tableau <b>Entretiens</b>. Seuls les utilisateurs Accompagnement pastoral de l'église, Gestionnaire de l'église et Gestionnaire système peuvent ouvrir les dossiers de relation d'aide, sauf si un Gestionnaire de l'église ou un Gestionnaire système partage un dossier avec quelqu'un d'autre."
 
 #. Description of the Onboarding Step 'Counseling Cases'
 #: churchit/cit_ministries/onboarding_step/counseling_case/counseling_case.json:5
@@ -7657,7 +7657,7 @@ msgstr "Un rapport de personnes Rock RMS exporté vers Excel, pour l'importation
 
 #. Description of the Onboarding Step 'Room Bookings'
 #: churchit/cit_operations/onboarding_step/room_booking/room_booking.json:5
-msgid "A Room Booking reserves a room or equipment for a set time. If it clashes with another booking, it's refused unless both have <b>Can Share Room</b> ticked. Tick <b>Request Anyway</b> to save a clashing booking as Conflict, so an approver can choose. If a room is marked <b>Requires Approval</b>, its bookings stay Requested until one of its <b>Approvers</b> decides, or a Church Manager if the room names no approvers. A booking that an approver makes is approved at once."
+msgid "A Room Booking reserves a room or equipment for a set time. If it clashes with another booking, it's refused unless both have <b>Can Share Room</b> ticked. Tick <b>Request Anyway</b> to save a clashing booking as Conflict, so an approver can choose. If a room is marked <b>Requires Approval</b>, its bookings stay Requested until one of its <b>Approvers</b> decides, or a Church Manager of the room's church if the room names no approvers. A booking that an approver makes is approved at once."
 msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
@@ -7829,8 +7829,8 @@ msgstr "Un poste de l'église imprimé dans la section des responsables des bull
 
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
-msgid "A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the <b>Consent Renewal</b> notification and turns the copy on (see Shipped notifications below). Two years after a person last said yes to email, the copy emails them a <b>Yes, keep in touch</b> link, which works without a login."
-msgstr "Une église qui coche Contacter les personnes seulement avec leur consentement peut demander aux personnes tous les deux ans si elles veulent toujours recevoir ses courriels. Un gestionnaire système duplique la notification <b>Consent Renewal</b> et active la copie (voir Notifications fournies plus bas). Deux ans après le dernier oui d'une personne pour le courriel, la copie lui envoie un courriel avec un lien <b>Oui, restons en contact</b>. La personne n'a pas besoin de compte."
+msgid "A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the <b>Consent Renewal</b> notification and turns the copy on (see Shipped notifications). Two years after a person last said yes to email, the copy emails them a <b>Yes, keep in touch</b> link, which works without a login."
+msgstr "Une église qui coche Contacter les personnes seulement avec leur consentement peut demander aux personnes tous les deux ans si elles veulent toujours recevoir ses courriels. Un gestionnaire système duplique la notification <b>Consent Renewal</b> et active la copie (voir Notifications fournies). Deux ans après le dernier oui d'une personne pour le courriel, la copie lui envoie un courriel avec un lien <b>Oui, restons en contact</b>. La personne n'a pas besoin de compte."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -7855,7 +7855,7 @@ msgstr "Un ensemble de personnes avec un but commun (par ex. classe d'école du 
 
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_counseling_case/cit_counseling_case.json:5
-msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
+msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it, unless a manager shares it with someone else."
 msgstr ""
 
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:160
@@ -7991,7 +7991,7 @@ msgstr "Un modèle hébergé facture chaque tâche, et un modèle local peut pre
 
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_family/cit_family.json:7
-msgid "A household of people ('Person's). The family is named after its Primary Contact, and each member's relationship is to that person."
+msgid "A household of people (Person records). The family is named after its Primary Contact, and each member's relationship is to that person."
 msgstr "Un foyer de personnes (fiches Personne). La famille porte le nom de son contact principal, et la relation de chaque membre est définie par rapport à cette personne."
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -17655,8 +17655,8 @@ msgstr "Tous les membres, sur la liste de prière."
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
-msgid "Every page ends with a short footer. It shows the church name and founding year from the <a href=\"/desk/manual%3A-foundations\">Church</a> record, the phone number from <b>Contact Us Settings</b>, the church address (which opens in OpenStreetMap), and the copyright from the <b>Footer</b> tab of Website Settings."
-msgstr "Chaque page se termine par un court pied de page. Il affiche le nom de l'église et l'année de fondation tirés de la fiche <a href=\"/desk/manual%3A-foundations\">Église</a>, le numéro de téléphone des <b>Paramètres Contactez-nous</b>, l'adresse de l'église (elle s'ouvre dans OpenStreetMap) et le copyright de l'onglet <b>Pied de page</b> des Paramètres du site web."
+msgid "Every page ends with a short footer. It shows the church name and founding year from the <a href=\"/desk/manual%3A-foundations\">Church</a> record, the church's phone number (or the one in <b>Contact Us Settings</b> if the church has none), the church address (which opens in OpenStreetMap), and the copyright from the <b>Footer</b> tab of Website Settings."
+msgstr "Chaque page se termine par un court pied de page. Il affiche le nom de l'église et l'année de fondation tirés de la fiche <a href=\"/desk/manual%3A-foundations\">Église</a>, le numéro de téléphone de l'église (ou celui des <b>Paramètres Contactez-nous</b> si l'église n'en a pas), l'adresse de l'église (elle s'ouvre dans OpenStreetMap) et le copyright de l'onglet <b>Pied de page</b> des Paramètres du site web."
 
 #: churchit/www/find-a-group.html:24
 msgid "Every type"
@@ -27485,14 +27485,14 @@ msgstr "Fiches privées"
 
 #. Description of a field in the prayer-request-anonymous Web Form
 #: churchit/cit_prayers/web_form/prayer_request_anonymous/prayer_request_anonymous.json:110
-msgid "Private: only the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page."
-msgstr "Privé : seulement l'équipe d'accompagnement pastoral. Équipe de prière : aussi l'équipe de prière. Toute l'église : chaque membre, sur la page Demandes de prière de la communauté."
+msgid "Private: only the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
+msgstr "Privé : seulement l'équipe d'accompagnement pastoral. Équipe de prière : aussi l'équipe de prière. Toute l'église : chaque membre, sur la page Demandes de prière de la communauté et dans les bulletins."
 
 #. Description of the 'Visibility' (Select) field in DocType 'Cit Prayer
 #. Request'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:83
-msgid "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page."
-msgstr "Privé : seulement vous et l'équipe d'accompagnement pastoral. Équipe de prière : aussi l'équipe de prière. Toute l'église : chaque membre, sur la page Demandes de prière de la communauté."
+msgid "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
+msgstr "Privé : seulement vous et l'équipe d'accompagnement pastoral. Équipe de prière : aussi l'équipe de prière. Toute l'église : chaque membre, sur la page Demandes de prière de la communauté et dans les bulletins."
 
 #: churchit/cit_people/report/people_data_quality/people_data_quality.js:9
 #: churchit/cit_people/report/people_data_quality/people_data_quality.js:64
@@ -29632,8 +29632,8 @@ msgstr "Envoyer par"
 
 #. Description of the Onboarding Step 'Church Emails'
 #: churchit/cit_communications/onboarding_step/church_email/church_email.json:5
-msgid "Send one email to everyone whose Status is Active, to the active members only, or to a Group. Each person gets their own copy with a link to unsubscribe. The list of who receives it is worked out when you send it."
-msgstr "Envoyez un courriel à toutes les personnes dont le statut est Actif, aux membres actifs seulement, ou à un groupe. Chaque personne reçoit sa propre copie avec un lien de désinscription, et les destinataires sont déterminés au moment de l'envoi."
+msgid "Send one email or text to everyone whose Status is Active, to the active members only, to a Group, to a smart list or to people you choose. Each person gets their own copy, and an email has a link to unsubscribe. The list of who receives it is worked out when you send it."
+msgstr "Envoyez un courriel ou un SMS à toutes les personnes dont le statut est Actif, aux membres actifs seulement, à un groupe, à une liste dynamique ou à des personnes que vous choisissez. Chaque personne reçoit sa propre copie, un courriel contient un lien de désinscription, et les destinataires sont déterminés au moment de l'envoi."
 
 #: frontend/src/pages/serving/RoomRequestForm.vue:56
 msgid "Send request"
@@ -33572,8 +33572,8 @@ msgstr "Le statut de la personne dans Breeze, comme Member ou Visitor. Associez 
 
 #. Description of the 'Person ID' (Data) field in DocType 'Cit People Import'
 #: churchit/cit_people/doctype/cit_people_import/cit_people_import.json:51
-msgid "The person's ID in that system. If a later import has the same ID, it updates the person."
-msgstr "L'ID de la personne dans ce système. Une importation ultérieure du même ID met à jour la personne."
+msgid "The person's ID in the system this data comes from. If a later import has the same ID, it updates the person."
+msgstr "L'ID de la personne dans le système d'où viennent ces données. Une importation ultérieure du même ID met à jour la personne."
 
 #. Description of the 'Family Id' (Data) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:46
@@ -35487,8 +35487,8 @@ msgstr "Activer le mode multi-églises ? À l'enregistrement, chaque fiche exist
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:115
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here sets them again."
-msgstr "Activez chaque rappel et réglez ses jours ici, pas dans Notifications. Enregistrer cette page les redéfinit."
+msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
+msgstr "Activez chaque rappel et réglez ses jours ici, pas dans Notifications. Enregistrer cette page remplace toute modification qui leur a été apportée dans Notifications."
 
 #. Label of the acknowledged_on (Datetime) field in DocType 'Cit AI Settings'
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:85

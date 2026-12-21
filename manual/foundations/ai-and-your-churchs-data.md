@@ -13,7 +13,7 @@ The most important points:
 
 - **AI only suggests.** Churchit's AI features never save a record and never send a message. They give you a draft or a suggestion, and a person reads it, changes it and saves it.
 
-- **Private records need a private AI model.** Records such as care requests, notes, visits and gifts go only to an AI model that keeps no copy of your data or that runs on your own computer.
+- **Private records need a private AI model.** Churchit's own AI features send records such as care requests, notes, visits and gifts only to an AI model that keeps no copy of your data or that runs on your own computer. This limit doesn't cover Flow chats or AI apps that a person connects: those send whatever that person can read to the AI model they use.
 
 - **Anyone can stay out.** A church or a person can ask Churchit's AI features to leave them out.
 

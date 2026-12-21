@@ -20,7 +20,7 @@ The elders want to know whether Easter brought lasting growth. They open Weekly 
 
 - You can't add or change a record by hand, but a Church Manager can delete one.
 
-**What the numbers count.** Attendance adds up the attendance of every event that starts in the week. An event shared with all churches counts once, for the church that shared it. Giving adds up every submitted collection of the week, with sign-up and form payments, and gives the same total as the Weekly Giving chart. Givers counts each person who gave money that week once.
+**What the numbers count.** Attendance adds up the attendance of every event that starts in the week. An event shared with all churches counts once, for the church that shared it. Giving adds up every submitted collection of the week, including those for online sign-up and form payments, and gives the same total as the Weekly Giving chart. Givers counts each person who gave money that week once.
 
 Only Church Finance, Church Manager and System Manager users see the giving numbers. The **Summary** workspace shows the Attendance by Week chart, the Giving by Week chart (for finance users and managers) and the **Weekly Attendance** card, which adds up the attendance of this week's events so far.
 

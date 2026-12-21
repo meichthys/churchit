@@ -65,7 +65,7 @@ Plan the order of a service in the **Schedule** table on the Service Plan tab. E
 
 Record who came on the **Attendance** tab. Add a row for each person with an attendance type, or click **Add Multiple** under the table to add many people at once, for example from a sign-in sheet. Check-ins and sign-ups add their own rows. A person can be on only one row.
 
-**Attendance Total** counts only the rows whose type is **Confirmed**, **Assumed** or **Checked-In**. Signed-Up and Absent rows don't count, and neither does any type you add yourself under Attendance Types. An event counts its attendance only from its Start Date, so rows you add ahead of time, for example from a roster, count once the day comes. Each day, Churchit updates the totals of the events of the last week.
+**Attendance Total** is the Headcount or the number of rows that count, whichever is larger. It counts only the rows whose type is **Confirmed**, **Assumed** or **Checked-In**. Signed-Up and Absent rows don't count, and neither does any type you add yourself under Attendance Types. An event counts its attendance only from its Start Date, so rows you add ahead of time, for example from a roster, count once the day comes. Each day, Churchit updates the totals of the events of the last week.
 
 **Headcount** is the number of people in the room, named or not (see [Headcount](event-check-ins.md#headcount) under Check-In Station).
 

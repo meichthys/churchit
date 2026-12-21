@@ -50,6 +50,6 @@ Automatic emails (Notifications) leave out an address only when nobody who uses 
 
 ## Ask people to renew their consent
 
-A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the **Consent Renewal** notification and turns the copy on (see [Shipped notifications](notifications.md#shipped-notifications) below). Two years after a person last said yes to email, the copy emails them a **Yes, keep in touch** link, which works without a login.
+A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the **Consent Renewal** notification and turns the copy on (see [Shipped notifications](notifications.md#shipped-notifications)). Two years after a person last said yes to email, the copy emails them a **Yes, keep in touch** link, which works without a login.
 
 The link records a new yes for each email purpose the person allows, and the next reminder comes two years later. If they do nothing, Churchit doesn't ask again until they next change their choices. To ask after a different time, change **Days Before or After** on your copy. People whose last answer was no, and people who have died, get no reminder.
