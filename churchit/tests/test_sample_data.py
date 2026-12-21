@@ -170,6 +170,10 @@ class TestSampleDataLoader(FrappeTestCase):
 		# A new site has no translation until the setup wizard adds the ones the church picks.
 		translation = make_translation(cls, "_TSD", [("JHN", 3, 16, "For God so loved the world.")])
 		frappe.db.set_value("Cit Church", ensure_root_church(), "default_bible_translation", translation)
+		# A test site may still hold the earlier sample data, which the load refuses.
+		cls.jobs = QueuedJobs.start(cls)
+		sample_data.delete_sample_data()
+		cls.jobs.run()
 		sample_data.create_sample_data()
 
 	def test_seeds_every_module(self):
@@ -755,10 +759,10 @@ class TestSampleDataStatus(FrappeTestCase):
 	def tearDown(self):
 		frappe.set_user("Administrator")
 
-	def test_it_says_whether_the_demo_manager_exists_and_who_may_change_the_data(self):
+	def test_it_says_whether_any_sample_data_is_loaded_and_who_may_change_it(self):
+		logins = [sample_data._CHURCH_MANAGER_EMAIL, *sample_data._EARLIER_LOGINS]
 		self.assertEqual(
-			sample_data.get_status()["is_loaded"],
-			bool(frappe.db.exists("User", sample_data._CHURCH_MANAGER_EMAIL)),
+			sample_data.get_status()["is_loaded"], bool(frappe.db.exists("User", {"name": ["in", logins]}))
 		)
 		self.assertTrue(sample_data.get_status()["can_change"])
 
