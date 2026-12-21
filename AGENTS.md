@@ -1902,8 +1902,8 @@ no year stays without a year.
 ## Translations
 
 Churchit ships gettext files in `churchit/locale/`: `main.pot` (every string) and one `<locale>.po`
-per language (`es`, `pt_BR`, `fr`, `de`, `sw`, `id`, `ko`, `zh`). `bench build` compiles them,
-and Frappe shows them to a user whose language is set. A string with no translation shows in English, except a DocType name: a language without a churchit `.po` entry shows the internal "Cit ..." name.
+per language: each language in `frappe/locale` except `eo` (Crowdin's in-context pseudo-language),
+plus `sw`. `bench build` compiles them, and Frappe shows them to a user whose language is set. A string with no translation shows in English, except a DocType name: a language without a churchit `.po` entry shows the internal "Cit ..." name.
 
 - Wrap a whole sentence in `_()` or `__()` with numbered placeholders:
   `_("{0} belongs to another church.").format(name)`. Never an f-string or joined fragments, which
@@ -1928,7 +1928,10 @@ and Frappe shows them to a user whose language is set. A string with no translat
   translates each doctype name (the msgid `Cit Person`), or that language shows the name with its
   prefix. `test_doctype_labels` checks the file and the `.po` files.
 - After a change adds or changes strings, run `bench generate-pot-file --app churchit` and
-  `bench update-po-files --app churchit`, and commit both. Translate the new entries when you can.
+  `bench update-po-files --app churchit`, then `sed -i '/^#:/d' churchit/locale/*.po`, and commit
+  them. The `.po` files keep no source locations (`main.pot` keeps them): 40 copies of them would
+  add 40 MB to each install and rewrite every file on each change. Translate the new entries when
+  you can.
 - `test_translations` checks that each translation keeps its source's placeholders, Jinja and HTML
   tags.
 
