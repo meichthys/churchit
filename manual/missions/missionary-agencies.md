@@ -10,6 +10,6 @@ A Missionary Agency is the organization that sends and cares for a missionary, s
   <img src="../../churchit/public/manual/missions/missionary-agencies-light.webp" alt="A Missionary Agency: its name, notes, website and logo">
 </picture>
 
-To add an agency, open **Missionary Agencies**, click **Add Missionary Agency** and type the **Agency Name**. Add its website, its contact details and notes. On a Missionary form, point at the agency to see its website and notes. The logo shows only on the agency's own form.
+To add an agency, open **Missionary Agencies**, click **Add Missionary Agency** and type the **Agency Name**. Add its website, its contact details and notes. On a Missionary form, point at the agency to see its website and notes. The logo only shows on the agency's own form.
 
-With more than one church, every church shares the list of agencies.
+If you have more than one church, they all share the same list of agencies.

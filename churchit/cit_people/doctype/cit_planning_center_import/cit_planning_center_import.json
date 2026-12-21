@@ -2,7 +2,7 @@
  "actions": [],
  "allow_import": 1,
  "creation": "2026-10-17 19:00:00.000000",
- "description": "A Planning Center People export, for Data Import. Its fields are the export's columns, so the file maps as it is. It keeps no records: each row adds or updates a Person, their Family and their Address.",
+ "description": "A Planning Center People export, for Data Import. Its fields are the export's columns, so the file maps as it is. No records are kept here: each row adds or updates a Person, their Family and their Address.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-people",
  "engine": "InnoDB",
@@ -210,7 +210,7 @@
    "label": "Home Address Zip Code"
   },
   {
-   "description": "A country code such as US, or a country name. The site's country when blank.",
+   "description": "A country code such as US, or a country name. If blank, the site's country.",
    "fieldname": "country",
    "fieldtype": "Data",
    "label": "Home Address Country Code"
@@ -219,7 +219,7 @@
  "in_create": 1,
  "is_virtual": 1,
  "links": [],
- "modified": "2026-10-31 13:13:40.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Planning Center Import",

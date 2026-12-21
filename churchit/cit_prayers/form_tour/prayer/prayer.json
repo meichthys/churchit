@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Prayers",
  "name": "Prayer",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "Each Prayer logs one person's prayer; link the Person praying.<br><br><b>Select the Person to continue.</b>",
+   "description": "Each Prayer logs one person's prayer. Link the Person praying.<br><br><b>Select the Person to continue.</b>",
    "fieldname": "person",
    "fieldtype": "Link",
    "has_next_condition": 1,

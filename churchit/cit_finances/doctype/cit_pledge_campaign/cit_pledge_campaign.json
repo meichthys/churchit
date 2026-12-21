@@ -3,7 +3,7 @@
  "allow_rename": 1,
  "autoname": "PCMP-.####",
  "creation": "2026-10-23 01:11:13",
- "description": "A giving campaign that people pledge to, such as a building campaign. Its gifts are the gifts to its fund between its start and end dates.",
+ "description": "A giving campaign that people pledge to, such as a building campaign. It counts the gifts made to its fund between its start and end dates.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-finances",
  "engine": "InnoDB",
@@ -80,7 +80,7 @@
    "link_fieldname": "campaign"
   }
  ],
- "modified": "2026-10-31 13:13:13.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Pledge Campaign",

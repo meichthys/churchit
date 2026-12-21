@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Operations",
  "name": "Room Booking",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "Say what the room is for, such as 'Youth group'. It is required.",
+   "description": "Say what the room is for, such as 'Youth group' (required).",
    "fieldname": "purpose",
    "fieldtype": "Data",
    "has_next_condition": 1,
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "A booking that clashes with another booking of the same room does not save, unless both bookings have Can Share Room ticked or you tick Request Anyway. When the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>",
+   "description": "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>",
    "fieldname": "room",
    "fieldtype": "Link",
    "has_next_condition": 1,
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Pick bookable equipment for this booking. You can leave Room empty to book equipment only. Equipment that another booking holds at the same time is refused.",
+   "description": "Pick bookable equipment for this booking. To book only equipment, leave Room empty. Equipment that another booking holds at the same time is refused.",
    "fieldname": "assets",
    "fieldtype": "Table MultiSelect",
    "has_next_condition": 0,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "End must be after Start. This pair is what the clash check compares, so a booking that starts exactly when another ends is fine.",
+   "description": "End must be after Start. The clash check compares these two times, so a booking that starts exactly when another ends is fine.",
    "fieldname": "start_datetime",
    "fieldtype": "Datetime",
    "has_next_condition": 0,
@@ -107,7 +107,7 @@
    "ui_tour": 0
   },
   {
-   "description": "On a room that needs no approval a new booking is saved as Approved outright, so <b>Requested</b> always means waiting on an approver of the room, who gets a ToDo. Only an approver can move it to Approved. <b>Blocked</b> keeps the room free and refuses every request at that time; only an approver can block a time. <b>Conflict</b> is a booking that clashes and waits for an approver to choose.",
+   "description": "If a room needs no approval, a new booking is saved as Approved outright, so <b>Requested</b> always means waiting on an approver of the room, who gets a ToDo. Only an approver can move it to Approved. <b>Blocked</b> keeps the room free and refuses every request at that time; only an approver can block a time. <b>Conflict</b> is a booking that clashes and waits for an approver to choose.",
    "fieldname": "status",
    "fieldtype": "Select",
    "has_next_condition": 0,
@@ -143,7 +143,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Tick this when other groups can use the room at the same time. Two bookings that both have this ticked do not clash.",
+   "description": "Tick this if other groups can use the room at the same time. Two bookings that both have this ticked don't clash.",
    "fieldname": "can_share_room",
    "fieldtype": "Check",
    "has_next_condition": 0,
@@ -161,7 +161,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Optional. Link the Event the room is for, so the event and the room it needs are not tracked in two unconnected places.",
+   "description": "Optional. Link the Event the room is for, so the event and its room aren't tracked in two unconnected places.",
    "fieldname": "event",
    "fieldtype": "Link",
    "has_next_condition": 0,
@@ -179,7 +179,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Choose how the room is set up for this booking. The list shows only the setups of the room. Add <b>Setup Notes</b> for the people who set it up, and print the <b>Setup Sheet</b> for them.",
+   "description": "Choose how the room is set up for this booking. The list shows only this room's setups. Add <b>Setup Notes</b> for the people who set it up, and print the <b>Setup Sheet</b> for them.",
    "fieldname": "setup",
    "fieldtype": "Autocomplete",
    "has_next_condition": 0,

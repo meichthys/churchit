@@ -3,7 +3,7 @@ title: Churches
 emoji: ⛪
 sidebar_position: 1
 ---
-The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Open the Church afterwards to fill in the rest. To see what each field means, click **...**, then **Take the Tour**, on the Church form.
+The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click **...**, then **Take the Tour**, on the Church form.
 
 <picture>
   <source srcset="../../churchit/public/manual/foundations/churches-dark.webp" media="(prefers-color-scheme: dark)">
@@ -20,7 +20,7 @@ The Church record holds your church's details: its name and abbreviation, addres
 
 Where these details show:
 
-- **Website**: the About Us page uses the About and the Mission Statement. The footer and the Contact Us page use the address, phone and email. A blank phone or email uses **Contact Us Settings**.
+- **Website**: the About Us page uses the About and the Mission Statement. The footer and the Contact Us page use the address, phone and email. If you leave the phone or email blank, the one in **Contact Us Settings** is used.
 
 - **Bulletin**: the image on the front cover and the verse, with its words in your Default Bible Translation, on the back cover, when those sections are on.
 
@@ -28,6 +28,6 @@ Where these details show:
 
 - **Giving statements**: the Legal Name, the Tax ID and the address.
 
-A branch church that leaves **Legal Name**, **Tax ID**, **Default Bible Translation** or **Website** blank uses its parent church's. Leave Legal Name and Tax ID blank on a branch when the main church is the registered charity that issues the receipts. The name, address and contact line on anything a branch prints are always its own.
+If a branch church leaves **Legal Name**, **Tax ID**, **Default Bible Translation** or **Website** blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own.
 
-Church Managers and System Managers change the Church record. Other staff read it.
+Church Managers and System Managers can change the Church record, and other staff can read it.

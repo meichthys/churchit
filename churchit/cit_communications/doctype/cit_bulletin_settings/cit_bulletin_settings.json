@@ -151,7 +151,7 @@
   },
   {
    "default": "0",
-   "description": "Let missionaries marked as sensitive be featured as Missionary of the Week. Off by default because bulletins are handed out freely.",
+   "description": "Let missionaries marked as sensitive be featured as Missionary of the Week. This is off by default because bulletins are handed out freely.",
    "fieldname": "include_sensitive_missionaries",
    "fieldtype": "Check",
    "label": "Include Sensitive Missionaries",
@@ -206,7 +206,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-10 17:51:59.451663",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Communications",
  "name": "Cit Bulletin Settings",

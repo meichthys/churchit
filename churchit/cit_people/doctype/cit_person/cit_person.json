@@ -172,7 +172,7 @@
    "fieldtype": "Section Break"
   },
   {
-   "description": "Mark one email and one phone as primary. Those are the ones the church uses. Also tick which address receives mail.",
+   "description": "Mark one email and one phone as primary. Those are the ones the church uses. Also tick which address gets mail.",
    "fieldname": "contact_information_section",
    "fieldtype": "Section Break",
    "label": "Contact"
@@ -227,7 +227,7 @@
    "label": "Photo"
   },
   {
-   "description": "Members can change this on their Personal Details page. Check-In Settings can print it on name tags.",
+   "description": "Members can change this on their Personal Details page. You can have it printed on name tags in Check-In Settings.",
    "fieldname": "alergies",
    "fieldtype": "Data",
    "label": "Allergies",
@@ -262,7 +262,7 @@
   },
   {
    "depends_on": "eval:doc.membership_status == \"Inactive\"",
-   "description": "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list.",
+   "description": "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. You can add your own reasons to the Inactive Reason list.",
    "fieldname": "inactive_reason",
    "fieldtype": "Link",
    "label": "Inactive Reason",
@@ -354,7 +354,7 @@
   },
   {
    "default": "0",
-   "description": "Leave this person out of the printed Church Directory, and out of the birthdays and anniversaries in the bulletin. Members can set this themselves on their Personal Details page.",
+   "description": "Leaves this person out of the printed Church Directory and out of the birthdays and anniversaries in the bulletin. Members can set this themselves on their Personal Details page.",
    "fieldname": "hide_from_directory",
    "fieldtype": "Check",
    "label": "Hide from Directory and Bulletin",
@@ -392,7 +392,7 @@
   },
   {
    "default": "0",
-   "description": "Churchit's own AI features (Brief Me, Draft Note, Explain and suggestions on new requests) leave this person out. Members can set this themselves on their Personal Details page. Only the person, a parent of a child, or a System Manager can clear it. Staff still read the person's details in the desk, and staff who use Flow chats or their own AI app read what their rights allow.",
+   "description": "Churchit's own AI features (Brief Me, Draft Note, Explain and suggestions on new requests) leave this person out. Members can set this themselves on their Personal Details page. Only the person, a parent of a child, or a System Manager can clear it. Staff can still read the person's details in the desk, and staff who use Flow chats or their own AI app can read whatever their rights allow.",
    "fieldname": "exclude_from_ai",
    "fieldtype": "Check",
    "label": "Keep Out of Churchit's AI Features",
@@ -405,7 +405,7 @@
    "label": "AI Status"
   },
   {
-   "description": "The secret part of this person's Ministry Team calendar link. Members make a new one on the Ministry Team page of the portal.",
+   "description": "The secret part of this person's Ministry Team calendar link. Members can make a new one on the Ministry Team page of the portal.",
    "fieldname": "team_calendar_key",
    "fieldtype": "Data",
    "hidden": 1,
@@ -449,7 +449,7 @@
   },
   {
    "depends_on": "eval:[\"Male\", \"Female\"].includes(doc.gender)",
-   "description": "Only Married and Widowed people have a Spouse and an Anniversary. Another status removes the spouse from both people. The Wedding life event stays.",
+   "description": "Only Married and Widowed people have a Spouse and an Anniversary. Choosing another status removes the spouse from both people, but the Wedding life event stays.",
    "fieldname": "marital_status",
    "fieldtype": "Link",
    "label": "Marital Status",
@@ -492,14 +492,14 @@
    "fieldtype": "Column Break"
   },
   {
-   "description": "The name this person goes by, when it is not their first name. Display Name uses it, and a search for the person finds it.",
+   "description": "The name this person goes by, if it isn't their first name. It's used in the Display Name, and you can search for the person by it.",
    "fieldname": "nickname",
    "fieldtype": "Data",
    "label": "Nickname",
    "show_description_on_click": 1
   },
   {
-   "description": "A maiden name or other earlier last name. A search for the person finds it.",
+   "description": "A maiden name or other earlier last name. You can search for the person by it.",
    "fieldname": "previous_last_name",
    "fieldtype": "Data",
    "label": "Previous Last Name",
@@ -579,14 +579,14 @@
    "show_description_on_click": 1
   },
   {
-   "description": "The number on this person's offering envelopes or bank references. Unique in the church. Typing it in a gift's Person field finds the person.",
+   "description": "The number on this person's offering envelopes or bank references. It's unique in the church, and typing it in a gift's Person field finds the person.",
    "fieldname": "envelope_number",
    "fieldtype": "Data",
    "label": "Envelope Number",
    "show_description_on_click": 1
   },
   {
-   "description": "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members cannot see them on their Personal Details page.",
+   "description": "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members can't see them on their Personal Details page.",
    "fieldname": "medical_notes",
    "fieldtype": "Small Text",
    "label": "Medical Notes",
@@ -670,7 +670,7 @@
   },
   {
    "depends_on": "eval:doc.life_stage !== \"Adult\" || doc.graduation_year",
-   "description": "The year the person finishes high school. Grade is worked out from it.",
+   "description": "The year the person finishes high school. Their Grade is worked out from it.",
    "fieldname": "graduation_year",
    "fieldtype": "Int",
    "label": "Graduation Year",
@@ -776,7 +776,7 @@
    "read_only": 1
   },
   {
-   "description": "Gifts on submitted collections at this person's church, paid online gifts included. Only finance users see this section.",
+   "description": "Gifts on submitted collections at this person's church, including gifts paid online. Only finance users see this.",
    "fieldname": "giving_section",
    "fieldtype": "Section Break",
    "label": "Giving Figures"
@@ -1074,7 +1074,7 @@
    "link_fieldname": "person"
   }
  ],
- "modified": "2026-12-13 21:52:43.437037",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Person",

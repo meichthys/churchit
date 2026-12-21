@@ -53,7 +53,7 @@
   },
   {
    "default": "0",
-   "description": "Members see the people of their church on the Member Directory page in the portal. A person shows with only what they chose to share, and people who hide from the directory are left out.",
+   "description": "Members see the people of their church on the Member Directory page in the portal. Each person shows with only what they chose to share, and anyone who hides from the directory is left out.",
    "fieldname": "member_directory",
    "fieldtype": "Check",
    "label": "Member Directory",
@@ -79,7 +79,7 @@
   },
   {
    "default": "1",
-   "description": "What a person added from now on shares until they change it. People already on file keep their own choice.",
+   "description": "What people added from now on share until they change it. People already on file keep their own choice.",
    "fieldname": "directory_share_birthday",
    "fieldtype": "Check",
    "label": "New People Show Their Birthday",
@@ -105,14 +105,14 @@
   },
   {
    "default": "1",
-   "description": "Sends the text of each new or changed church address, without a name, to OpenStreetMap's search service (Nominatim), so that the address can show on the Map of Addresses. Addresses of other records, such as ERPNext customers, suppliers or companies, are never sent. Turn this off to keep every address on this site. An address that is not on the map yet then stays off it.",
+   "description": "Sends the text of each new or changed church address, without a name, to OpenStreetMap's search service (Nominatim), so that the address can show on the Map of Addresses. Addresses of other records, such as ERPNext customers, suppliers or companies, are never sent. Turn this off to keep every address on this site; any address that isn't on the map yet will then stay off it.",
    "fieldname": "look_up_addresses",
    "fieldtype": "Check",
    "label": "Look Up Addresses for the Map",
    "show_description_on_click": 1
   },
   {
-   "description": "Turn each reminder on and set its days here, not in Notifications. Saving here sets them again.",
+   "description": "Turn on each reminder and set its days here, not in Notifications. Saving here sets them again.",
    "fieldname": "reminders_section",
    "fieldtype": "Section Break",
    "label": "Reminders"
@@ -178,7 +178,7 @@
   },
   {
    "default": "0",
-   "description": "Remove the personal data of people who have been Inactive for this many years, as Remove Personal Data does. Their giving and attendance still count. 0 never removes anything. People who have died are kept.",
+   "description": "Removes the personal data of people who have been Inactive for this many years, just as Remove Personal Data does. Their giving and attendance still count. With 0, nothing is ever removed. People who have died are kept.",
    "fieldname": "remove_inactive_after_years",
    "fieldtype": "Int",
    "label": "Remove Personal Data After (Years Inactive)",
@@ -189,7 +189,7 @@
  "grid_page_length": 50,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-11 15:28:05.546984",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit People Settings",

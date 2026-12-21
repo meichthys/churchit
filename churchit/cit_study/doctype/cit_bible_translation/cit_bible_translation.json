@@ -4,7 +4,7 @@
  "allow_rename": 1,
  "autoname": "field:abbreviation",
  "creation": "2025-09-17 23:06:44.746941",
- "description": "A translation of the Bible and its text. A free translation downloads its own text from the Free Use Bible API; any other needs its text imported from a copy the church is licensed to use.",
+ "description": "A translation of the Bible and its text. A free translation downloads its own text from the Free Use Bible API. For any other, you need to import the text from a copy the church is licensed to use.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-study",
  "engine": "InnoDB",
@@ -62,7 +62,7 @@
   },
   {
    "default": "Free Use Bible API",
-   "description": "Free Use Bible API downloads a free text for you. Choose User Import for a translation whose text is not free, such as the NIV, and attach a copy your church is licensed to use.",
+   "description": "Free Use Bible API downloads a free text for you. If a translation's text isn't free, such as the NIV, choose User Import and attach a copy your church is licensed to use.",
    "fieldname": "source",
    "fieldtype": "Select",
    "in_list_view": 1,
@@ -104,7 +104,7 @@
    "label": "Text"
   },
   {
-   "description": "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file: an imported text is only shown to signed-in users.",
+   "description": "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users.",
    "fieldname": "text_file",
    "fieldtype": "Attach",
    "label": "Text File",
@@ -132,7 +132,7 @@
  ],
  "grid_page_length": 50,
  "links": [],
- "modified": "2026-12-02 23:56:00.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Study",
  "name": "Cit Bible Translation",

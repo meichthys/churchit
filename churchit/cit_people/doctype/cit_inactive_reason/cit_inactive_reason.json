@@ -3,7 +3,7 @@
  "allow_rename": 1,
  "autoname": "field:reason",
  "creation": "2026-10-16 15:00:00.000000",
- "description": "Why a person is no longer active. Deceased is set by a Death life event, and Transferred to another church by a confirmed Member Transfer out. Those two cannot be deleted or renamed.",
+ "description": "Why a person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Those two can't be deleted or renamed.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-people",
  "engine": "InnoDB",
@@ -36,7 +36,7 @@
    "link_fieldname": "inactive_reason"
   }
  ],
- "modified": "2026-10-31 13:11:23.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Inactive Reason",

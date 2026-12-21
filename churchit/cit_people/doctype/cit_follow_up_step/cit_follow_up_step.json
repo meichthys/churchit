@@ -22,7 +22,7 @@
   },
   {
    "columns": 3,
-   "description": "Gets the card's to-do at this step. Must be able to see the workflow's church. Leave empty and nobody is told when a card reaches this step.",
+   "description": "Who gets the card's to-do at this step. They must be able to see the workflow's church. If you leave it empty, nobody is told when a card reaches this step.",
    "fieldname": "assign_to",
    "fieldtype": "Link",
    "in_list_view": 1,
@@ -47,7 +47,7 @@
  "index_web_pages_for_search": 0,
  "istable": 1,
  "links": [],
- "modified": "2026-11-15 12:43:10.339223",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Follow-up Step",

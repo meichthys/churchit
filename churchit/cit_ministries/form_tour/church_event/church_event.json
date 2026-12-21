@@ -17,7 +17,7 @@
   "save_on_complete": 1,
   "steps": [
     {
-      "description": "Type categorizes the gathering (Service, Class, Meeting…) and is used to filter the attendance and giving reports.<br><br><b>Select an Event Type to continue.</b>",
+      "description": "The type of gathering (Service, Class, Meeting…), which is used to filter the attendance and giving reports.<br><br><b>Select an Event Type to continue.</b>",
       "fieldname": "type",
       "fieldtype": "Link",
       "has_next_condition": 1,
@@ -35,7 +35,7 @@
       "ui_tour": 0
     },
     {
-      "description": "The name of this event, such as 'Sunday Worship'. It is required.",
+      "description": "The name of this event, such as 'Sunday Worship' (required).",
       "fieldname": "event_name",
       "fieldtype": "Data",
       "has_next_condition": 1,
@@ -71,7 +71,7 @@
       "ui_tour": 0
     },
     {
-      "description": "The time the event starts. It is required unless the event lasts all day.",
+      "description": "The time the event starts. It's required unless the event lasts all day.",
       "fieldname": "start_time",
       "fieldtype": "Time",
       "has_next_condition": 1,
@@ -89,7 +89,7 @@
       "ui_tour": 0
     },
     {
-      "description": "Tick Streamed when the service went out live, and Recorded when it was recorded. The Song Usage report counts these uses of each song, for your CCLI report.",
+      "description": "Tick Streamed if the service went out live, and Recorded if it was recorded. The Song Usage report counts these uses of each song for your CCLI report.",
       "fieldname": "streamed",
       "fieldtype": "Check",
       "has_next_condition": 0,
@@ -125,7 +125,7 @@
       "ui_tour": 0
     },
     {
-      "description": "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve. The bulletin never prints them.",
+      "description": "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin.",
       "fieldname": "schedule",
       "fieldtype": "Table",
       "has_next_condition": 0,
@@ -143,7 +143,7 @@
       "ui_tour": 0
     },
     {
-      "description": "The positions this event needs and how many people each needs. <i>Notes</i> is a note to the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places.",
+      "description": "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places.",
       "fieldname": "team_needs",
       "fieldtype": "Table",
       "has_next_condition": 0,

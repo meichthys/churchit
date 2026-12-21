@@ -74,7 +74,7 @@
    "fieldtype": "Column Break"
   },
   {
-   "description": "Confirmed holds seats. Pending holds them until the hold expires, a payment arrives or the sign-up is approved. Waitlisted waits for a free seat.",
+   "description": "Confirmed holds seats. Pending holds them until the hold expires, a payment arrives or the sign-up is approved. Waitlisted is waiting for a free seat.",
    "fieldname": "status",
    "fieldtype": "Select",
    "in_list_view": 1,
@@ -117,7 +117,7 @@
   },
   {
    "depends_on": "eval:!doc.person",
-   "description": "The name a guest typed. A sign-up with no Person needs it.",
+   "description": "The name a guest typed. It's needed when the sign-up has no Person.",
    "fieldname": "registrant_name",
    "fieldtype": "Data",
    "label": "Registrant Name"
@@ -156,7 +156,7 @@
    "label": "Attendees"
   },
   {
-   "description": "The people this sign-up brings. Each one takes a seat. The Person is added while Attending is ticked.",
+   "description": "The people this sign-up brings. Each takes a seat. The Person is added while Attending is ticked.",
    "fieldname": "attendees",
    "fieldtype": "Table",
    "label": "Attendees",
@@ -243,7 +243,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-11-15 15:14:52.333281",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Ministries",
  "name": "Cit Event Sign-Up",

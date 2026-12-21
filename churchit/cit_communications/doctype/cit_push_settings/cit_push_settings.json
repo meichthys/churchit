@@ -1,7 +1,7 @@
 {
  "actions": [],
  "creation": "2026-10-27 01:49:09.000000",
- "description": "Notifications the member app shows on a phone or computer, sent from this site with Web Push. No outside push service is needed.",
+ "description": "Notifications the member app shows on a phone or computer. This site sends them itself with Web Push, so no outside push service is needed.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-communications",
  "engine": "InnoDB",
@@ -48,7 +48,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-10-31 13:27:06.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Communications",
  "name": "Cit Push Settings",

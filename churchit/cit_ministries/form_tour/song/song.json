@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Ministries",
  "name": "Song",
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "The song's number in CCLI SongSelect. The Song Usage report lists it. Leave it blank for a public-domain or original song.",
+   "description": "The song's number in CCLI SongSelect, listed in the Song Usage report. Leave blank for a public-domain or original song.",
    "fieldname": "ccli",
    "fieldtype": "Data",
    "has_next_condition": 0,
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Add the authors and the copyright line as the publisher gives them. To add a theme, such as Advent, add a tag in the sidebar of the form. Filter the Song list by a tag to find the songs of a theme.",
+   "description": "Add the authors and the copyright line as the publisher gives them. For a theme, such as Advent, add a tag in the sidebar of the form. Then filter the Song list by that tag to find its songs.",
    "fieldname": "authors",
    "fieldtype": "Data",
    "has_next_condition": 0,
@@ -89,7 +89,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Tick this only when the words and the music are free of copyright. Visitors who are not signed in can see the slides of a public-domain song in a presentation, and no other song.",
+   "description": "Tick this only if the words and the music are free of copyright. Visitors who aren't signed in can see the slides of a public-domain song in a presentation, and no other song.",
    "fieldname": "public_domain",
    "fieldtype": "Check",
    "has_next_condition": 0,
@@ -107,7 +107,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Add one row for each way the team plays the song, with its key and its chart in ChordPro: put each chord in square brackets before the syllable, for example [G]Amazing [D/F#]grace. After you save, <i>Chord Chart</i> shows the chart in any key, and <i>Actions</i>, <i>Make Slides from ChordPro</i> makes the slides from it.",
+   "description": "Add one row for each way the team plays the song, with its key and its chart in ChordPro. Put each chord in square brackets before the syllable, for example [G]Amazing [D/F#]grace. After you save, <i>Chord Chart</i> shows the chart in any key, and <i>Actions</i>, <i>Make Slides from ChordPro</i> makes the slides from it.",
    "fieldname": "arrangements",
    "fieldtype": "Table",
    "has_next_condition": 0,
@@ -125,7 +125,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Attach chord charts, lead sheets and recordings, or add a link. The people who serve at an event with this song open them from their Ministry Team page. Nobody else can open the files.",
+   "description": "Attach chord charts, lead sheets and recordings, or add a link. People who serve at an event with this song open them from their Ministry Team page. Nobody else can open the files.",
    "fieldname": "media",
    "fieldtype": "Table",
    "has_next_condition": 0,
@@ -143,7 +143,7 @@
    "ui_tour": 0
   },
   {
-   "description": "The lyrics on screen, one slide for each part of the song. Click <i>Present</i> to show them on a screen. <i>Actions</i>, <i>Make Slides from ChordPro</i> makes them again from an arrangement.<br><br><b>Add at least one slide to continue.</b>",
+   "description": "The lyrics on screen, one slide for each part of the song. Click <i>Present</i> to show them on a screen. <i>Actions</i>, <i>Make Slides from ChordPro</i> remakes them from an arrangement.<br><br><b>Add at least one slide to continue.</b>",
    "fieldname": "slides",
    "fieldtype": "Table",
    "has_next_condition": 1,

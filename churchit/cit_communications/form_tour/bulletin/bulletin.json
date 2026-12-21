@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Communications",
  "name": "Bulletin",
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "This only controls the portal. An unpublished bulletin still prints and still produces a PDF; members just cannot download it themselves.",
+   "description": "This only controls the portal. You can still print an unpublished bulletin or make a PDF of it, but members can't download it themselves.",
    "fieldname": "publish",
    "fieldtype": "Check",
    "has_next_condition": 0,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Edit the list freely once it is filled. Adding a request marked private refuses to save: private requests are never printed.",
+   "description": "Once the list is filled, edit it freely. If you add a request marked private, it won't save, since those are never printed.",
    "fieldname": "prayer_requests",
    "fieldtype": "Table",
    "has_next_condition": 0,

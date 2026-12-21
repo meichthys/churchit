@@ -16,13 +16,13 @@ A couple asks the pastor for marriage counseling. The pastor opens a Counseling 
 
 - The status is **Intake**, **Active**, **Closed** or **Referred** (passed on to another counselor or service).
 - You can add more Case Types in the Setup folder.
-- With branch churches, only the person's own church can open a counseling case for them.
+- If you have branch churches, only the person's own church can open a counseling case for them.
 
 Counseling cases are kept more private than other records:
 
-- A case never shows on the timeline of the Person form. It shows only on their Connections tab, to the people who may open it.
+- A case never shows on the timeline of the Person form. It appears only on their Connections tab, and only to people who may open it.
 
-- Churchit keeps no history of changes to a case. When you change or delete a session note, the old text is gone.
+- Churchit keeps no history of changes to a case, so when you change or delete a session note, the old text is gone.
 
 - A case is never sent to an AI model.
 
