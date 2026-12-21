@@ -400,7 +400,9 @@ class TestAIAppNotice(SwitchTestCase):
 		ensure_outgoing_email_account()
 		self.manager = ensure_user(MANAGER, "AI Manager", roles=("System Manager",))
 		self.user = ensure_user("_test_ai_connector@example.com", "AI Connector")
-		self.client = make_client("_Test <b>AI</b> App")
+		self.client = make_client("_Test AI App")
+		# A client saved before churchit refused markup in an app name keeps it.
+		frappe.db.set_value("OAuth Client", self.client, "app_name", "_Test <b>AI</b> App")
 
 	def notices(self) -> list[dict]:
 		return frappe.get_all(
