@@ -20,9 +20,13 @@ import time
 
 import frappe
 from frappe import N_, _
+from frappe.core.doctype.role.role import get_info_based_on_role
 from frappe.rate_limiter import rate_limit
 from frappe.utils import (
+	add_to_date,
+	escape_html,
 	get_datetime,
+	get_link_to_form,
 	now_datetime,
 	strip_html_tags,
 	today,
@@ -31,6 +35,7 @@ from frappe.utils import (
 )
 from frappe.utils.password import get_decrypted_password
 
+from churchit.ai.switch import tell_system_managers
 from churchit.church_scope import root_church
 from churchit.cit_people import people_provider
 from churchit.cit_people.doctype.cit_connected_site.cit_connected_site import (
@@ -364,8 +369,10 @@ def can_connect(user: str) -> bool:
 def set_status(site, user: str, scopes: list[str]) -> None:
 	"""Approve the site when an approver allowed ibt.church; else let a new or app-stopped site wait.
 
-	The first sign-in names who asked and gives the site every church, which an approver can narrow.
+	The first sign-in names who asked and gives the site every church, which an approver can narrow. A new
+	status tells the approvers, so a second member of a waiting site asks nobody again.
 	"""
+	before = site.status
 	if CHURCH_SCOPE in scopes and can_loosen(user):
 		if site.status != APPROVED:
 			site.update({"status": APPROVED, "approved_by": user, "approved_on": now_datetime()})
@@ -379,6 +386,8 @@ def set_status(site, user: str, scopes: list[str]) -> None:
 		site.requested_by = user
 		site.set("churches", [{"church": church["name"]} for church in people_provider.get_churches()])
 	site.save(ignore_permissions=True)
+	if site.status != before:
+		tell_approvers_of_status(site, user)
 
 
 def link_member(site_name: str, user: str, member_key: str) -> None:
@@ -679,13 +688,17 @@ def unlink_member() -> dict:
 def disconnect() -> dict:
 	"""Stop the registration of the signed app, at the app's own wish. Changes data.
 
-	Stopped and Refused stay, because they are the church's own decision. Returns {"status"}.
+	Stopped and Refused stay, because they are the church's own decision. The approvers hear when an
+	approved app stops. Returns {"status"}.
 	"""
 	site, _body = get_signed_site()
 	site = frappe.get_doc(SITE, site.name, for_update=True)
 	if site.status in (REGISTERED, WAITING, APPROVED):
+		was_approved = site.status == APPROVED
 		site.status = STOPPED_BY_APP
 		site.save(ignore_permissions=True)
+		if was_approved:
+			tell_approvers_of_status(site)
 	return {"status": site.status}
 
 
@@ -857,3 +870,92 @@ def forget_user(user, method=None) -> None:
 	for name in frappe.get_all(MEMBER, filters={"user": user.name}, pluck="name"):
 		# A Deleted Document would keep the member key.
 		frappe.delete_doc(MEMBER, name, ignore_permissions=True, delete_permanently=True)
+
+
+def tell_approvers_of_status(site, user: str | None = None) -> None:
+	"""Tell the approvers that *user*'s sign-in approved the site or made it wait, or that the app stopped
+	itself. Only a site that waits for them also gets an email."""
+	app = escape_html(_("{0} at {1}").format(site.app_title, site.site_host))
+	link = get_link_to_form(SITE, site.name, escape_html(_("Connected Sites")))
+	if site.status == APPROVED:
+		subject = _("{0} connected {1} to your church site").format(escape_html(user), app)
+		message = _("{0} approved {1} when they signed in. You can stop it in {2}.").format(
+			escape_html(user), app, link
+		)
+	elif site.status == WAITING:
+		subject = _("{0} asks to connect to your church site").format(app)
+		message = _("{1} signed in on {0} and asked to connect it. Approve or refuse it in {2}.").format(
+			app, escape_html(user), link
+		)
+	else:
+		subject = _("{0} stopped its connection").format(app)
+		message = _("{0} will send no more replies. Withdrawals still come in.").format(app)
+	tell_approvers(subject, message, site.name, email=site.status == WAITING)
+
+
+def tell_approvers(subject: str, message: str, site: str, email: bool = False) -> None:
+	"""Leave each approver a bell notice about *site*, and with *email* an email too. *subject* and *message*
+	are HTML.
+
+	The email needs an outgoing email account. Without one it is logged, because the app's call must not
+	fail, and the app does not get Frappe's message about the account.
+	"""
+	approvers = get_approvers()
+	tell_system_managers(subject, message, SITE, site, users=approvers)
+	if not email:
+		return
+	try:
+		frappe.sendmail(
+			recipients=[
+				frappe.db.get_value("User", user, "email") for user in approvers if user != "Administrator"
+			],
+			subject=subject,
+			message=message,
+			reference_doctype=SITE,
+			reference_name=site,
+		)
+	except frappe.OutgoingEmailError as error:
+		frappe.clear_last_message()
+		frappe.log_error(_("Could not email the approvers of a connected site"), str(error))
+
+
+def get_approvers() -> list[str]:
+	"""Each enabled login that approves a connected site (can_loosen): each System Manager, and each Church
+	Manager who can see every church."""
+	users = {
+		user
+		for role in ("System Manager", "Church Manager")
+		for user in get_info_based_on_role(role, "name", ignore_permissions=True)
+	}
+	return sorted(user for user in users if can_loosen(user))
+
+
+def remove_unused_registrations() -> None:
+	"""Daily job: delete each registration that no member signed in to for a day, and end each sign-in that
+	no app finished within an hour.
+
+	connect revokes a sign-in's token at once, so an ibt. token that is still Active after an hour was never
+	used, whatever app it belongs to. Unused codes of the registrations go too. Frappe deletes revoked
+	tokens every hour.
+	"""
+	a_day_ago, an_hour_ago = add_to_date(now_datetime(), days=-1), add_to_date(now_datetime(), hours=-1)
+	# church-scope: the registrations that no member signed in to, which serve no church yet
+	for name in frappe.get_all(
+		SITE, filters={"status": REGISTERED, "creation": ("<", a_day_ago)}, pluck="name"
+	):
+		frappe.delete_doc(SITE, name, ignore_permissions=True, delete_permanently=True)
+
+	# church-scope: the sign-ins of any app, which belong to a login and not to a church
+	tokens = frappe.get_all(
+		"OAuth Bearer Token",
+		filters={"status": "Active", "scopes": ("like", f"%{SCOPE_PREFIX}%"), "creation": ("<", an_hour_ago)},
+		fields=["name", "scopes"],
+	)
+	if unused := [token.name for token in tokens if has_ibt_scope(token.scopes)]:
+		frappe.db.set_value("OAuth Bearer Token", {"name": ("in", unused)}, "status", "Revoked")
+
+	# church-scope: the sign-in apps of the connected sites, which belong to no church
+	if clients := frappe.get_all(SITE, pluck="name"):
+		frappe.db.delete(
+			"OAuth Authorization Code", {"client": ("in", clients), "creation": ("<", an_hour_ago)}
+		)

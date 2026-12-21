@@ -684,6 +684,7 @@ scheduler_events = {
 		"churchit.cit_people.group_meetings.send_attendance_reminders",
 		"churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.send_reminders",
 		"churchit.cit_summary.metrics.record_recent_weeks",
+		"churchit.cit_people.connected_sites.remove_unused_registrations",
 	],
 	"weekly_long": ["churchit.cit_people.duplicates.scan"],
 	"cron": {

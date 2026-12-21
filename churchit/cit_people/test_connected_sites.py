@@ -26,7 +26,8 @@ import frappe.app
 import redis
 from frappe.app import make_form_dict
 from frappe.integrations.utils import OAuth2DynamicClientMetadata, create_new_oauth_client
-from frappe.utils import cint
+from frappe.permissions import clear_user_permissions_for_doctype
+from frappe.utils import add_to_date, cint, now_datetime
 from frappe.utils.password import get_decrypted_password
 from werkzeug.datastructures import Headers
 from werkzeug.test import EnvironBuilder
@@ -62,6 +63,7 @@ from churchit.cit_people.connected_sites import (
 	get_redirect,
 	get_signature,
 	has_ibt_scope,
+	remove_unused_registrations,
 )
 from churchit.cit_people.doctype.cit_connected_site.cit_connected_site import (
 	APPROVED,
@@ -75,6 +77,7 @@ from churchit.cit_people.doctype.cit_connected_site.cit_connected_site import (
 from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site import (
 	TEST_KEY,
 	make_approver,
+	make_branch_manager,
 	make_connected_site,
 	make_member_link,
 )
@@ -1231,6 +1234,193 @@ class TestFrameHeaders(ConnectedSitesTestCase):
 		response = self.send(LOGGED_USER, method="GET", user=self.member)
 		self.assertNotIn("X-Frame-Options", response.headers)
 		self.assertNotIn("Content-Security-Policy", response.headers)
+
+
+class TestNotices(ConnectedSitesTestCase):
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		cls.manager = ensure_user(
+			"_test_connected_manager@example.com", "ConnectedManager", roles=("Church Manager",)
+		)
+		# With several churches a new login is held to the main church, and then approves nothing.
+		clear_user_permissions_for_doctype("Cit Church", cls.manager)
+		cls.branch_manager = make_branch_manager()
+
+	def notices(self, user: str, site: str) -> list[str]:
+		return frappe.get_all(
+			"Notification Log",
+			filters={"for_user": user, "document_type": SITE, "document_name": site},
+			pluck="subject",
+		)
+
+	def emailed(self, site: str) -> list[str]:
+		emails = frappe.get_all(
+			"Email Queue", filters={"reference_doctype": SITE, "reference_name": site}, pluck="name"
+		)
+		return frappe.get_all("Email Queue Recipient", filters={"parent": ("in", emails)}, pluck="recipient")
+
+	def ask(self, user: str, site: frappe._dict, scope: str = MEMBER_SCOPE) -> tuple[str, str, Response]:
+		"""*user* signs in and the app connects: (token, member key, answer)."""
+		token, member_key = self.sign_in(site.site, user, scope=scope)["access_token"], new_member_key()
+		response = self.connect(site, token, member_key=member_key)
+		self.get_message(response)
+		return token, member_key, response
+
+	def test_a_waiting_app_asks_each_approver_once_by_bell_and_email(self):
+		site = self.register()
+
+		self.ask(self.member, site)
+		self.ask(self.branch_manager, site)
+
+		subject = "EvangelizeIT at evangelize.example.org asks to connect to your church site"
+		recipients = self.emailed(site.site)
+		for approver in (self.approver, self.manager):
+			self.assertEqual(self.notices(approver, site.site), [subject], approver)
+			self.assertEqual(recipients.count(approver), 1, approver)
+		for other in (self.member, self.branch_manager):
+			self.assertEqual(self.notices(other, site.site), [], other)
+			self.assertNotIn(other, recipients)
+
+	def test_an_approver_who_connects_the_app_tells_the_approvers_by_bell_only(self):
+		site = self.register()
+
+		self.ask(self.approver, site, scope=f"{MEMBER_SCOPE} {CHURCH_SCOPE}")
+		self.ask(self.approver, site, scope=f"{MEMBER_SCOPE} {CHURCH_SCOPE}")
+
+		self.assertEqual(
+			self.notices(self.manager, site.site),
+			[f"{self.approver} connected EvangelizeIT at evangelize.example.org to your church site"],
+		)
+		self.assertEqual(self.emailed(site.site), [])
+
+	def test_an_app_that_stops_itself_tells_the_approvers_only_when_it_was_approved(self):
+		approved = make_connected_site()
+		waiting = make_connected_site(host="_test-waiting.example.com", status=WAITING)
+
+		for site in (approved, waiting):
+			self.get_message(self.call(site.name, "disconnect"))
+
+		self.assertEqual(
+			self.notices(self.manager, approved.name),
+			["EvangelizeIT at _test-app.example.com stopped its connection"],
+		)
+		self.assertEqual(self.notices(self.manager, waiting.name), [])
+		self.assertEqual(self.emailed(approved.name), [])
+
+	def test_without_an_email_account_the_app_still_connects(self):
+		site = self.register()
+
+		def refuse_to_send(**kwargs) -> None:
+			frappe.throw("Please set up an email account", frappe.OutgoingEmailError)
+
+		with patch("frappe.sendmail", side_effect=refuse_to_send):
+			token, member_key, response = self.ask(self.member, site)
+
+		self.assertEqual(len(self.notices(self.approver, site.site)), 1)
+		self.assertEqual(get_messages(response), [])
+		log = "".join(self.error_logs)
+		self.assertEqual(len(self.error_logs), 1)
+		for secret in (token, site.key, member_key):
+			self.assertNotIn(secret, log)
+		self.error_logs.clear()
+
+	def test_no_notice_or_email_holds_a_token_or_a_key(self):
+		site = self.register()
+
+		token, member_key, _response = self.ask(self.member, site)
+
+		notices = frappe.get_all(
+			"Notification Log",
+			filters={"document_type": SITE, "document_name": site.site},
+			fields=["subject", "email_content"],
+		)
+		emails = frappe.get_all(
+			"Email Queue", filters={"reference_doctype": SITE, "reference_name": site.site}, pluck="message"
+		)
+		self.assertTrue(notices and emails)
+		for secret in (token, site.key, member_key):
+			self.assertNotIn(secret, f"{notices} {emails}")
+
+	def test_the_ai_app_notice_skips_a_connected_site(self):
+		def ai_notices(client: str) -> int:
+			return frappe.db.count(
+				"Notification Log",
+				{"for_user": self.approver, "document_type": "OAuth Client", "document_name": client},
+			)
+
+		site, ai_client = self.register(), make_ai_client()
+
+		self.sign_in(site.site, self.member)
+		insert_token(ai_client, self.member)
+
+		self.assertEqual((ai_notices(site.site), ai_notices(ai_client)), (0, 1))
+
+
+class TestDailyCleanup(ConnectedSitesTestCase):
+	def age(self, doctype: str, name: str, **ago) -> None:
+		frappe.db.set_value(
+			doctype, name, "creation", add_to_date(now_datetime(), **ago), update_modified=False
+		)
+
+	def test_the_job_runs_daily(self):
+		self.assertIn(
+			"churchit.cit_people.connected_sites.remove_unused_registrations",
+			frappe.get_hooks("scheduler_events")["daily"],
+		)
+
+	def test_a_registration_that_no_member_signed_in_to_goes_after_a_day(self):
+		old, fresh = self.register(), self.register()
+		waiting = make_connected_site(status=WAITING)
+		token = self.sign_in(old.site, self.member)["access_token"]
+		code = self.get_code(old.site, self.member)
+		self.age(SITE, old.site, days=-2)
+		self.age(SITE, waiting.name, days=-2)
+		self.age(SITE, fresh.site, hours=-23)
+
+		remove_unused_registrations()
+
+		for doctype, name in ((SITE, old.site), ("OAuth Client", old.site), (TOKEN, token), (CODE, code)):
+			self.assertFalse(frappe.db.exists(doctype, name), doctype)
+		for name in (fresh.site, waiting.name):
+			self.assertTrue(frappe.db.exists(SITE, name))
+			self.assertTrue(frappe.db.exists("OAuth Client", name))
+
+	def test_a_sign_in_that_no_app_finished_within_an_hour_ends(self):
+		site = self.register()
+		unused = self.sign_in(site.site, self.member)["access_token"]
+		fresh = self.sign_in(site.site, self.member)["access_token"]
+		ai_client = make_ai_client()
+		# An ibt. scope in another app's token, as one stored before the rule that refuses it.
+		of_another_app, of_an_ai_app = (insert_token(ai_client, self.member) for _index in range(2))
+		frappe.db.set_value(TOKEN, of_another_app, "scopes", MEMBER_SCOPE)
+		for name in (unused, of_another_app, of_an_ai_app):
+			self.age(TOKEN, name, hours=-2)
+
+		old_code = self.get_code(site.site, self.member)
+		fresh_code = self.get_code(site.site, self.member)
+		code_of_an_ai_app = frappe.generate_hash()
+		frappe.get_doc(
+			{
+				"doctype": CODE,
+				"client": ai_client,
+				"user": self.member,
+				"authorization_code": code_of_an_ai_app,
+			}
+		).insert(ignore_permissions=True)
+		for name in (old_code, code_of_an_ai_app):
+			self.age(CODE, name, hours=-2)
+
+		remove_unused_registrations()
+
+		statuses = [
+			frappe.db.get_value(TOKEN, name, "status")
+			for name in (unused, of_another_app, fresh, of_an_ai_app)
+		]
+		self.assertEqual(statuses, ["Revoked", "Revoked", "Active", "Active"])
+		self.assertFalse(frappe.db.exists(CODE, old_code))
+		self.assertTrue(frappe.db.exists(CODE, fresh_code))
+		self.assertTrue(frappe.db.exists(CODE, code_of_an_ai_app))
 
 
 class TestSwitchPatch(RollbackEachTest):
