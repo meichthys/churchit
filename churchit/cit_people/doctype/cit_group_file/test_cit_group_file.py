@@ -4,7 +4,7 @@
 import frappe
 from frappe.tests.utils import FrappeTestCase
 
-from churchit.cit_people.member_access import make_group_files_private
+from churchit.cit_people.member_access import refuse_public_files_of_private_records
 from churchit.tests.helpers import (
 	assert_scoped,
 	ensure,
@@ -192,12 +192,12 @@ class TestGroupFile(FrappeTestCase):
 	def test_a_public_attachment_to_a_group_file_is_refused(self):
 		public = frappe.get_doc({"doctype": "File", "attached_to_doctype": "Cit Group File", "is_private": 0})
 		with self.assertRaisesRegex(frappe.ValidationError, "private"):
-			make_group_files_private(public)
+			refuse_public_files_of_private_records(public)
 
-		make_group_files_private(
+		refuse_public_files_of_private_records(
 			frappe.get_doc({"doctype": "File", "attached_to_doctype": "Cit Group File", "is_private": 1})
 		)
-		make_group_files_private(
+		refuse_public_files_of_private_records(
 			frappe.get_doc({"doctype": "File", "attached_to_doctype": "Cit Group", "is_private": 0})
 		)
 

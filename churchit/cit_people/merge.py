@@ -130,12 +130,13 @@ def get_display_value(doc: Document, fieldname: str) -> str:
 
 
 def drop_deleted_document(doctype: str, name: str) -> None:
-	"""after_rename of a merge: delete the copy of the removed record *name* that the merge leaves in Deleted Documents.
+	"""Delete the copy of the deleted record *name* that Frappe leaves in Deleted Documents, when the change commits.
 
-	The copy still holds the record's personal data, and restoring it would bring back a record nothing links to.
-	Frappe deletes the removed record after every hook has run, so the copy goes when the merge commits. Only a
-	copy made since this call goes: a merge undone before the commit leaves none, and older copies of a reused
-	name stay.
+	A merge calls it in after_rename: the copy of the removed record still holds personal data, and restoring it
+	would bring back a record nothing links to. A Discipline Case calls it in on_trash, because a System Manager
+	reads Deleted Documents. Frappe makes the copy after every hook has run, so it goes at the commit. Only a copy
+	made since this call goes: a change undone before the commit leaves none, and older copies of a reused name
+	stay.
 	"""
 	since = frappe.utils.now()
 	frappe.db.before_commit.add(

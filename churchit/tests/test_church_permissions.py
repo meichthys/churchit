@@ -708,6 +708,22 @@ class TestChurchPermissions(FrappeTestCase):
 		self.assertIn(event.name, frappe.get_list("Cit Event", pluck="name"))
 		self.assertIn(sign_up.name, frappe.get_list("Cit Event Sign-Up", pluck="name"))
 
+	def test_discipline_cases_stay_with_their_church(self):
+		"""Church Manager holds no right on a case, so the leader here holds only Church Discipline."""
+		elder_a = ensure_user("_test_elder_a@example.com", "ElderA", roles=("Church Discipline",))
+		make_person("ElderA", "Elder", church=self.branch_a, user=elder_a)
+		cases = {
+			church: frappe.new_doc(
+				"Cit Discipline Case",
+				person=make_person("_Test Discipline Scope", church, church=church).name,
+			)
+			.insert(ignore_permissions=True)
+			.name
+			for church in (self.branch_a, self.branch_b)
+		}
+
+		assert_scoped(self, "Cit Discipline Case", elder_a, cases[self.branch_a], cases[self.branch_b])
+
 	def test_ministry_team_records_stay_with_their_church(self):
 		"""Positions follow their ministry, assignments their event, and blocks their person."""
 		records = {}

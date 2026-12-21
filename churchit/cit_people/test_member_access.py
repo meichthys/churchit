@@ -9,7 +9,12 @@ from frappe.handler import execute_cmd
 from frappe.utils import add_days, add_years, getdate, nowdate
 
 from churchit.cit_people.matching import is_paired
-from churchit.cit_people.member_access import add_household_child, refuse_member_edits_beyond_photo
+from churchit.cit_people.member_access import (
+	NARROW_DESK_ROLES,
+	add_household_child,
+	is_portal_member,
+	refuse_member_edits_beyond_photo,
+)
 from churchit.cit_people.test_household import born, link_user, make_household, set_adult_age
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_person, make_two_churches
 
@@ -85,6 +90,47 @@ class TestPersonAccess(HouseholdAccessTestCase):
 
 		self.assertTrue(frappe.has_permission("Cit Person", "read", doc=self.mother))
 		self.assertIn(self.other_son, frappe.get_list("Cit Person", pluck="name"))
+
+
+class TestMemberWithANarrowDeskJob(HouseholdAccessTestCase):
+	"""A role for one desk job makes the member a System User. Church User's rights keep the member limits."""
+
+	def as_member_with(self, role):
+		frappe.get_doc("User", self.father_user).add_roles(role)
+		frappe.set_user(self.father_user)
+
+	def tearDown(self):
+		frappe.set_user("Administrator")
+		super().tearDown()
+
+	def test_the_member_still_changes_only_their_own_household(self):
+		for role in NARROW_DESK_ROLES:
+			with self.subTest(role):
+				self.as_member_with(role)
+				self.assertTrue(is_portal_member())
+				self.assertTrue(frappe.has_permission("Cit Person", "write", doc=self.son))
+				self.assertFalse(frappe.has_permission("Cit Person", "write", doc=self.other_father))
+				self.assertFalse(frappe.has_permission("Cit Family", "write", doc=self.other_family))
+				frappe.set_user("Administrator")
+
+	def test_each_job_keeps_the_reads_of_its_own_role(self):
+		"""Check-in and church discipline pick any person of the church; follow-up cards pick none."""
+		for role, reads_everyone in {
+			"Church Check-In": True,
+			"Church Discipline": True,
+			"Church Follow-up": False,
+		}.items():
+			with self.subTest(role):
+				self.as_member_with(role)
+				self.assertEqual(
+					self.other_son in frappe.get_list("Cit Person", pluck="name"), reads_everyone
+				)
+				frappe.set_user("Administrator")
+				frappe.get_doc("User", self.father_user).remove_roles(role)
+
+	def test_staff_are_not_portal_members(self):
+		self.assertFalse(is_portal_member(self.staff))
+		self.assertFalse(is_portal_member("Administrator"))
 
 
 class TestFamilyAccess(HouseholdAccessTestCase):

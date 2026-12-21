@@ -20,6 +20,8 @@ from frappe.desk.doctype.number_card.number_card import get_result
 from frappe.desk.query_report import run as run_report
 from frappe.tests.utils import FrappeTestCase
 
+from churchit.cit_people.member_access import NARROW_DESK_ROLES
+
 # Profiles made of the narrow desk roles. Church Manager holds everything and
 # Church User is the portal, where forms carry their own link options.
 STAFF_PROFILES = (
@@ -29,6 +31,7 @@ STAFF_PROFILES = (
 	"Church Treasurer",
 	"Church Check-In Volunteer",
 	"Church Follow-up Team",
+	"Church Discipline",
 )
 
 
@@ -111,6 +114,17 @@ class TestRoleHygiene(FrappeTestCase):
 					if target in ours and not can_pick(target, roles):
 						unpickable.append(f"{profile}: {doctype}.{fieldname} -> {target}")
 		self.assertEqual(unpickable, [], "Give the profile read or select on these targets")
+
+	def test_a_profile_without_church_staff_gives_only_narrow_desk_roles(self):
+		"""Such a profile gives a member one desk job, and they keep the member limits only while every desk
+		role they hold is in NARROW_DESK_ROLES. Add a new one there, or give the profile Church Staff."""
+		fixtures = Path(frappe.get_app_path("churchit", "fixtures", "role_profile.json"))
+		for profile in (row["name"] for row in json.loads(fixtures.read_text())):
+			desk_roles = {
+				role for role in profile_roles(profile) if frappe.db.get_value("Role", role, "desk_access")
+			}
+			if desk_roles and not desk_roles & {"Church Staff", "Church Manager"}:
+				self.assertLessEqual(desk_roles, NARROW_DESK_ROLES, profile)
 
 	def test_every_staff_profile_can_check_the_default_filters_of_the_lists_it_reads(self):
 		"""The list checks each Link filter value, so a profile that reads the list but cannot pick the

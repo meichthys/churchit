@@ -6,6 +6,7 @@ from collections import Counter
 import frappe
 from frappe import _
 from frappe.model.document import Document
+from frappe.permissions import is_system_user
 from frappe.utils import cint, cstr, escape_html, get_link_to_form, today
 
 from churchit.church_scope import has_church_access, is_multi_church, is_people_directory_private
@@ -31,10 +32,7 @@ from churchit.cit_people.doctype.cit_position_type.cit_position_type import (
 )
 from churchit.cit_people.family_relations import INVERSE_ROLES, ROLE_OF_TYPE, get_display_type
 from churchit.cit_people.imports.record import add_contacts
-from churchit.cit_people.member_access import (
-	is_portal_member,
-	refuse_member_edits_beyond_personal_details,
-)
+from churchit.cit_people.member_access import refuse_member_edits_beyond_personal_details
 from churchit.cit_people.membership import INACTIVE, MEMBER
 from churchit.cit_people.merge import (
 	adopt_contact_rows,
@@ -45,6 +43,12 @@ from churchit.cit_people.merge import (
 	remove_repeated_roster_rows,
 	take_import_id,
 	typed_fields,
+)
+from churchit.cit_people.position_profiles import (
+	refuse_giving_a_role_profile,
+	refuse_linking_a_holder,
+	sync_role_profiles,
+	take_role_profiles,
 )
 from churchit.contacts import (
 	DEFAULT_EMAIL_TYPE,
@@ -126,6 +130,7 @@ class CitPerson(Document):
 		self.sync_family_members()
 		events.emit_changes(self)
 		membership.record_changes(self)
+		sync_role_profiles(self)
 
 	def sync_family_members(self):
 		"""Put this person on their family's roster, bringing a newly linked or moving spouse along.
@@ -234,7 +239,7 @@ class CitPerson(Document):
 		if before and before.user == self.user and before.church == self.church:
 			return
 		is_new_link = not before or before.user != self.user
-		if is_new_link and not self.flags.ignore_permissions and not is_portal_member(self.user):
+		if is_new_link and not self.flags.ignore_permissions and is_system_user(self.user):
 			return
 		church_access.set_user_church(self.user, self.church)
 
@@ -361,6 +366,7 @@ class CitPerson(Document):
 		weddings.forget_spouse(self.name)
 		# Milestones name the person in a Data field, so the next person given this number would show them.
 		frappe.db.delete("Milestone", {"reference_type": self.doctype, "reference_name": self.name})
+		take_role_profiles(self)
 
 	def before_rename(self, old, new, merge=False):
 		"""A person's ID changes only by a merge into another person, and the merge must lose no login or marriage."""
@@ -382,6 +388,11 @@ class CitPerson(Document):
 				_("{0} and {1} have different spouses. Correct one of them before you merge.").format(*names),
 				title=_("Not Merged"),
 			)
+		# The kept person takes the login and the positions of both.
+		if self.user and not kept.user:
+			refuse_linking_a_holder(kept)
+		if kept.user and not self.user:
+			refuse_linking_a_holder(self)
 
 	def after_rename(self, old, new, merge=False):
 		"""Take over a merged person: blank fields, contact rows, life events, positions, letters, login and history.
@@ -453,6 +464,7 @@ class CitPerson(Document):
 		self.refuse_a_taken_envelope_number()
 		refuse_second_holders(self)
 		refuse_unqualified(self)
+		refuse_giving_a_role_profile(self)
 		self.validate_relationships()
 
 	def sync_anniversary_year(self):
@@ -779,6 +791,7 @@ class CitPerson(Document):
 				_("Add an email address on the Details tab before inviting this person to the portal."),
 				title=_("No Email Address"),
 			)
+		refuse_linking_a_holder(self)
 
 		# Check if user already exists with this email
 		user = frappe.db.exists("User", {"email": email})

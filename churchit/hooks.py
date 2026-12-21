@@ -306,6 +306,8 @@ after_migrate = [
 	"churchit.ai.manual_knowledge.queue_sync",
 	# The published-field scan is cached; a migrate can change web pages, web forms and doctypes.
 	"churchit.cit_website.published_fields.clear_published_field_cache",
+	# After the fixtures, so a role profile that a patch gave a Position Type exists for its holders.
+	"churchit.cit_people.position_profiles.sync_all_role_profiles",
 ]
 
 # `migrate --skip-failing` would go on after a failed rename, and the model sync would then make new,
@@ -331,6 +333,7 @@ setup_wizard_complete = [
 	"churchit.setup.setup_wizard.setup_wizard_complete",
 	"churchit.cit_study.bible_catalog.setup_wizard_complete",
 	"churchit.setup.sample_data.setup_wizard_complete",
+	"churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.setup_wizard_complete",
 ]
 
 # Uninstallation
@@ -405,14 +408,16 @@ has_permission = {
 	"Flow Session": "churchit.ai.flow_switch.has_session_permission",
 	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.has_minutes_permission",
 	"Number Card": "churchit.cit_summary.card_access.has_card_permission",
+	"Cit Discipline Case": "churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.has_case_permission",
 }
 
 # A portal member lists only their own Person, a Note Category limits who reads its
 # notes, the follow-up role lists only the cards assigned to it, and a portal member
 # lists only the files of their own groups and the pledges and sign-ups that name them
 # or that they made, and a user lists only their own push subscriptions. Church Staff list only
-# Published minutes, and a user who reads only their own prayer or care requests gets no card that
-# counts every request. Church scoping never uses this.
+# Published minutes, a user who reads only their own prayer or care requests gets no card that
+# counts every request, and a leader lists no discipline case about themselves. Church scoping never
+# uses this.
 permission_query_conditions = {
 	"Cit Person": "churchit.cit_people.member_access.person_query_conditions",
 	"Cit Family": "churchit.cit_people.member_access.family_query_conditions",
@@ -427,6 +432,7 @@ permission_query_conditions = {
 	"Flow Agent": "churchit.ai.flow_switch.agent_query_conditions",
 	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.minutes_query_conditions",
 	"Number Card": "churchit.cit_summary.card_access.card_query_conditions",
+	"Cit Discipline Case": "churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.case_query_conditions",
 }
 
 # A person's notes, visits, care requests, life events, transfers and connection cards show on their
@@ -480,6 +486,9 @@ doc_events = {
 		"validate": "churchit.cit_people.address_states.set_state",
 		"on_update": "churchit.cit_people.geocoding.queue_geocode",
 	},
+	"Comment": {
+		"validate": "churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.refuse_mentions_of_outsiders",
+	},
 	"Communication": {
 		"after_insert": "churchit.cit_communications.bounces.record_bounce",
 	},
@@ -490,7 +499,7 @@ doc_events = {
 		"after_insert": "churchit.cit_communications.consent.record_unsubscribe",
 	},
 	"File": {
-		"before_insert": "churchit.cit_people.member_access.make_group_files_private",
+		"before_insert": "churchit.cit_people.member_access.refuse_public_files_of_private_records",
 	},
 	"Cit Event Check-In": {
 		"after_insert": "churchit.cit_people.followup.on_check_in",
@@ -654,6 +663,7 @@ scheduler_events = {
 		"churchit.cit_people.doctype.cit_background_check.cit_background_check.expire_background_checks",
 		"churchit.cit_people.derived.refresh_daily",
 		"churchit.cit_people.doctype.cit_position_type.cit_position_type.end_aged_out_positions",
+		"churchit.cit_people.position_profiles.sync_all_role_profiles",
 		"churchit.cit_people.summaries.refresh_daily",
 		"churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_team_assignment.send_team_emails",
 		"churchit.cit_people.followup.wake_snoozed_cards",
