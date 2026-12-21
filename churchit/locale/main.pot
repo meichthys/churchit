@@ -3520,6 +3520,11 @@ msgstr ""
 msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "1. In the People sidebar, open the Setup folder, then <b>Connected Sites</b>, and open the site.<br>2. Check <b>App</b>, <b>App Address</b> and <b>Asked By</b>. If you don't know the app or its address, click <b>Refuse</b>.<br>3. In <b>Churches</b>, remove any church that shouldn't get people from this app. <b>Cards a Day</b> is the most cards the app can send in one day.<br>4. Click <b>Approve</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
@@ -4549,6 +4554,11 @@ msgstr ""
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "<b>Churches in the EU or the UK.</b> Church records can show religious belief, which the law gives extra protection. Sign the provider's DPA before you send personal data, and ask your data protection adviser whether you need a data protection impact assessment (DPIA) first."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<b>Connected Site Members</b> lists the members who linked their account to an app. To end one member's link, delete their row. When a member's login is turned off, or their Person is set to Inactive or marked as deceased, the app drops the link by itself, usually within a day."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -5619,6 +5629,11 @@ msgstr ""
 msgid "<span class=\"h2\">🔖Bible References</span>"
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h2\">🔗Connected Sites</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
@@ -5909,6 +5924,11 @@ msgstr ""
 #. Paragraph text in the Manual: Prayers Workspace
 #: churchit/cit_prayers/workspace/manual:_prayers/manual:_prayers.json:3
 msgid "<span class=\"h3\">Approve a request for the prayer list</span>"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h3\">Approve a site</span>"
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -6473,6 +6493,11 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h3\">Members who linked their account</span>"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "<span class=\"h3\">Membership and Status</span>"
 msgstr ""
 
@@ -6977,6 +7002,11 @@ msgstr ""
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "<span class=\"h3\">Status</span>"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h3\">Stop a site</span>"
 msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
@@ -7783,6 +7813,11 @@ msgstr ""
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your church used Planning Center. You export the people as a CSV file, make a Data Import with the type Planning Center Import, and upload the file. The preview asks you to map the Name Prefix \"Mr.\" to Mr. After the import, 350 people and 140 families are in Churchit, and Possible Duplicates lists 4 pairs to check."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with EvangelizeIT, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens EvangelizeIT and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "<span class=\"manual-callout manual-callout-tip\">Find a gift from its payment</span><br>To find a gift from its payment record, type the reference in the <b>Transaction Reference</b> filter of the Online Donations list."
@@ -7935,6 +7970,10 @@ msgstr ""
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "A Church Email sends one message to many people at once, by email or by text message. Each person gets their own copy, so no one sees the other addresses or numbers, and Churchit leaves out anyone who asked not to get this kind of message."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:126
+msgid "A Church Manager has not approved this app yet."
 msgstr ""
 
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:44
@@ -8370,6 +8409,16 @@ msgstr ""
 msgid "A connected AI app can see and change everything that its user can see and change. A hosted AI app sends everything it reads to the company that runs it."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "A connected site is an app on another website, such as EvangelizeIT, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.py:99
+#, python-brace-format
+msgid "A connected site that is {0} cannot change to {1}."
+msgstr ""
+
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.js:9
 msgid "A consent cannot be changed. If the person changes their mind, record it again."
 msgstr ""
@@ -8618,6 +8667,11 @@ msgstr ""
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "A member who allows notifications on a shared device takes that device over from the person before them. After that, the page shows a Push switch for each purpose, which stays off until the member turns it on."
+msgstr ""
+
+#. Description of a DocType
+#: churchit/cit_people/doctype/cit_connected_site_member/cit_connected_site_member.json:5
+msgid "A member who connected their account to an app on another website. Delete the row to end the link."
 msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
@@ -10643,6 +10697,15 @@ msgstr ""
 msgid "An answer to one question of a Question Set, kept on the record that asked it."
 msgstr ""
 
+#: churchit/cit_people/connected_sites.py:843
+msgid "An app name or a scope cannot hold < or >."
+msgstr ""
+
+#. Description of a DocType
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:5
+msgid "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "An app that a person connects works as that person."
@@ -10830,6 +10893,10 @@ msgstr ""
 msgid "Another address"
 msgstr ""
 
+#: churchit/cit_people/connected_sites.py:175
+msgid "Another app sent this reply."
+msgstr ""
+
 #. Description of the 'Can Share Room' (Check) field in DocType 'Cit Room
 #. Booking'
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:133
@@ -10936,6 +11003,11 @@ msgstr ""
 msgid "Any kind of church gathering, from regular services to one-off events."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Any member with a login can ask to connect an app, but only a System Manager, or a Church Manager who can see every church, can approve one. If one of them connects your church from the app, it's approved right away. If someone else does, the site waits, and the people who can approve it get a notice and an email."
+msgstr ""
+
 #. Description of the 'Public' (Check) field in DocType 'Cit Group'
 #: churchit/cit_people/doctype/cit_group/cit_group.json:112
 msgid "Anyone can join public groups."
@@ -10962,6 +11034,11 @@ msgstr ""
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:157
 #: churchit/cit_setup/report/connected_ai_apps/connected_ai_apps.py:26
 msgid "App"
+msgstr ""
+
+#. Label of the site_host (Data) field in DocType 'Cit Connected Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:36
+msgid "App Address"
 msgstr ""
 
 #: churchit/cit_setup/report/connected_ai_apps/connected_ai_apps.py:33
@@ -11000,6 +11077,11 @@ msgstr ""
 
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.js:53
 msgid "Approve this booking and deny the requests it clashes with?"
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.js:32
+#, python-brace-format
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
 msgstr ""
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
@@ -11051,6 +11133,12 @@ msgstr ""
 
 #: churchit/ai/exposure.py:76 churchit/ai/exposure.py:196
 msgid "Apps open to every desk user"
+msgstr ""
+
+#. Description of the 'Take Connections from Apps on Other Sites' (Check) field
+#. in DocType 'Cit People Settings'
+#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:123
+msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but withdrawals still come in."
 msgstr ""
 
 #: churchit/ai/switch.py:209
@@ -11218,6 +11306,11 @@ msgstr ""
 
 #: churchit/cit_website/portal_home.py:30
 msgid "Ask to use a room of the church."
+msgstr ""
+
+#. Label of the requested_by (Link) field in DocType 'Cit Connected Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:57
+msgid "Asked By"
 msgstr ""
 
 #. Description of the 'Questions' (Table) field in DocType 'Cit Question Set'
@@ -12606,6 +12699,11 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:92
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:123
 msgid "Cards"
+msgstr ""
+
+#. Label of the cards_per_day (Int) field in DocType 'Cit Connected Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:106
+msgid "Cards a Day"
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.py:81
@@ -14483,6 +14581,10 @@ msgstr ""
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr ""
 
+#: churchit/cit_people/connected_sites.py:515
+msgid "Churchit takes a contact only from a person who is 18 or older."
+msgstr ""
+
 #: churchit/cit_people/people_provider.py:69
 msgid "Churchit takes a contact only from someone who is 18 or older."
 msgstr ""
@@ -15536,6 +15638,11 @@ msgstr ""
 msgid "Click <b>Room Bookings</b> in the sidebar to open the calendar of bookings by month, week or day. Click a booking to open it. Denied and Cancelled bookings don't show on the calendar unless you remove the Status filter. To see the bookings as a list, click <b>Calendar View</b> at the top and choose <b>List View</b>. If you have a booking's number, such as BK-0012 on a setup sheet, type it in the <b>ID</b> box of the list to find it."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Click <b>Stop</b>, and the app can no longer send people or see anything about your members. If a friend withdraws their reply after that, Churchit still takes it back. Click <b>Start Again</b> to let the app back in."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "Click <b>View</b>, then <b>Budget vs Actual</b>, to compare the budget with the submitted expenses of each type. It also shows what you expected to spend by today, any draft expenses still waiting, and whether each type is over or under budget."
@@ -15888,6 +15995,26 @@ msgstr ""
 msgid "Connected On"
 msgstr ""
 
+#. Label of the connected_site (Link) field in DocType 'Cit Connected Site
+#. Member'
+#: churchit/cit_people/doctype/cit_connected_site_member/cit_connected_site_member.json:21
+msgid "Connected Site"
+msgstr ""
+
+#. Label of a Sidebar Item
+#: churchit/cit_people/sidebar/people/people.json:1059
+msgid "Connected Site Members"
+msgstr ""
+
+#. Label of the connected_sites_section (Section Break) field in DocType 'Cit
+#. People Settings'
+#. Label of a Sidebar Item
+#: churchit/cit_people/connected_sites.py:880
+#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:119
+#: churchit/cit_people/sidebar/people/people.json:1044
+msgid "Connected Sites"
+msgstr ""
+
 #: churchit/ai/exposure.py:217
 #, python-brace-format
 msgid "Connected app: {0}"
@@ -16174,6 +16301,10 @@ msgstr ""
 
 #: churchit/ai/switch.py:257
 msgid "Could not email System Managers that an AI app was connected"
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:920
+msgid "Could not email the approvers of a connected site"
 msgstr ""
 
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.py:501
@@ -19510,6 +19641,11 @@ msgstr ""
 msgid "From"
 msgstr ""
 
+#. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:250
+msgid "From Connected Site"
+msgstr ""
+
 #. Label of the from_date (Date) field in DocType 'Cit Giving Statement'
 #. Label of the from_date (Date) field in DocType 'Cit Ministry Team Block'
 #: churchit/cit_communications/report/letters_to_be_shared/letters_to_be_shared.js:3
@@ -21009,6 +21145,14 @@ msgstr ""
 msgid "IV"
 msgstr ""
 
+#: churchit/cit_people/connected_sites.py:74
+msgid "Ibt.Church"
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:74
+msgid "Ibt.Member"
+msgstr ""
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Rock RMS Import'
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:43
 msgid "Id"
@@ -21022,6 +21166,11 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "If Churchit can't tell, for example for a nephew under 18 or a member with no birth date, it leaves the role blank for you to set by hand. It never changes a role that someone set. If you link a spouse after the family has a Primary Contact, check the spouse's role. Churchit may have set Other Adult, in which case set Adult by hand. The role also sets the person's Life Stage."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -22555,6 +22704,12 @@ msgstr ""
 msgid "Link to Request"
 msgstr ""
 
+#. Label of the linked_on (Datetime) field in DocType 'Cit Connected Site
+#. Member'
+#: churchit/cit_people/doctype/cit_connected_site_member/cit_connected_site_member.json:39
+msgid "Linked On"
+msgstr ""
+
 #. Label of the section_break_kwag (Section Break) field in DocType 'Cit Task'
 #: churchit/cit_operations/doctype/cit_task/cit_task.json:183
 msgid "Linked Records"
@@ -23208,6 +23363,11 @@ msgstr ""
 msgid "Member Directory"
 msgstr ""
 
+#. Label of the member_key (Data) field in DocType 'Cit Connected Site Member'
+#: churchit/cit_people/doctype/cit_connected_site_member/cit_connected_site_member.json:46
+msgid "Member Key"
+msgstr ""
+
 #. Label of a standard navbar item
 #. Type: Route
 #. Option for the 'How' (Select) field in DocType 'Cit Communication Consent'
@@ -23316,6 +23476,11 @@ msgstr ""
 #: churchit/cit_people/report/members_by_last_visit/members_by_last_visit.json:21
 #: churchit/cit_people/sidebar/people/people.json:684
 msgid "Members by Last Visit"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -25283,6 +25448,11 @@ msgstr ""
 msgid "Numbers every page except the cover."
 msgstr ""
 
+#. Label of the oauth_client (Link) field in DocType 'Cit Connected Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:79
+msgid "OAuth Client"
+msgstr ""
+
 #: churchit/cit_ministries/doctype/cit_event/cit_event.py:293
 msgid "Occurrence deleted"
 msgstr ""
@@ -25706,6 +25876,10 @@ msgstr ""
 msgid "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members can't see them on their Personal Details page."
 msgstr ""
 
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.py:50
+msgid "Only Churches and Cards a Day of a connected site can change by hand."
+msgstr ""
+
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:435
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Choosing another status removes the spouse from both people, but the Wedding life event stays."
@@ -25806,12 +25980,20 @@ msgstr ""
 msgid "Only a System Manager or a Church Manager of every church can turn AI on."
 msgstr ""
 
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.py:24
+msgid "Only a System Manager, or a Church Manager who can see every church, can do this."
+msgstr ""
+
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:470
 msgid "Only a checked out booking that is not returned can be checked in."
 msgstr ""
 
 #: churchit/cit_ministries/page/check_in/check_in.py:333
 msgid "Only a child checked in today with this code can be released."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:170
+msgid "Only a connected site can use this scope."
 msgstr ""
 
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.py:55
@@ -28972,6 +29154,10 @@ msgstr ""
 msgid "Refunded"
 msgstr ""
 
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.js:37
+msgid "Refuse"
+msgstr ""
+
 #. Description of the 'Limited' (Check) field in DocType 'Cit Event Sign-Up
 #. Item'
 #: churchit/cit_ministries/doctype/cit_event_sign_up_item/cit_event_sign_up_item.json:69
@@ -28990,6 +29176,16 @@ msgstr ""
 msgid "Refuse to assign someone without the checks, instead of only warning."
 msgstr ""
 
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.js:41
+#, python-brace-format
+msgid "Refuse {0}? It cannot connect until you approve it."
+msgstr ""
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:46
+msgid "Refused"
+msgstr ""
+
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:81
 msgid "Refused by Churchit's input checks, with no model"
 msgstr ""
@@ -28999,6 +29195,11 @@ msgstr ""
 #: churchit/www/register.html:3 churchit/www/register.html:4
 #: churchit/www/register.html:52 churchit/www/register.py:50
 msgid "Register"
+msgstr ""
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:46
+msgid "Registered"
 msgstr ""
 
 #. Label of the registrant_name (Data) field in DocType 'Cit Event Sign-Up'
@@ -29334,6 +29535,12 @@ msgstr ""
 #. Label of the replaces (Link) field in DocType 'Cit Ministry Team Assignment'
 #: churchit/cit_ministries/doctype/cit_ministry_team_assignment/cit_ministry_team_assignment.json:97
 msgid "Replaces"
+msgstr ""
+
+#. Label of the replies_section (Section Break) field in DocType 'Cit Connected
+#. Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:88
+msgid "Replies"
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -31547,6 +31754,11 @@ msgstr ""
 msgid "Since a Frappe 16 update in October 2026, Frappe turns on AI access (MCP) for every site. Churchit turned it off on this site and keeps it off until you turn on AI in Church AI Settings."
 msgstr ""
 
+#. Label of the site_key (Password) field in DocType 'Cit Connected Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:113
+msgid "Site Key"
+msgstr ""
+
 #. Label of the skill (Link) field in DocType 'Cit Person Skill'
 #. Label of the skill_name (Data) field in DocType 'Cit Skill'
 #. Option for the 'Category' (Select) field in DocType 'Cit Skill'
@@ -31884,6 +32096,10 @@ msgstr ""
 msgid "Start"
 msgstr ""
 
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.js:54
+msgid "Start Again"
+msgstr ""
+
 #. Label of the start_date (Date) field in DocType 'Cit Budget'
 #. Label of the start_date (Date) field in DocType 'Cit Fund'
 #. Label of the start_date (Date) field in DocType 'Cit Pledge Campaign'
@@ -32146,6 +32362,10 @@ msgstr ""
 msgid "Still to give"
 msgstr ""
 
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.js:46
+msgid "Stop"
+msgstr ""
+
 #: churchit/cit_communications/newsletter.py:153
 #, python-brace-format
 msgid "Stop all emails from {0} to {1}?"
@@ -32158,6 +32378,21 @@ msgstr ""
 #: churchit/cit_communications/newsletter.py:151
 #, python-brace-format
 msgid "Stop {0} emails from {1} to {2}?"
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.js:51
+#, python-brace-format
+msgid "Stop {0}? It cannot send new replies or see member details. Withdrawals still come in."
+msgstr ""
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:46
+msgid "Stopped"
+msgstr ""
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:46
+msgid "Stopped by the app"
 msgstr ""
 
 #. Label of the streamed (Check) field in DocType 'Cit Event'
@@ -32535,6 +32770,12 @@ msgstr ""
 #. Label of the tag_formats (Table) field in DocType 'Cit Check-In Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:153
 msgid "Tag Formats by Kind"
+msgstr ""
+
+#. Label of the allow_connected_sites (Check) field in DocType 'Cit People
+#. Settings'
+#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:126
+msgid "Take Connections from Apps on Other Sites"
 msgstr ""
 
 #: frontend/src/pages/groups/LeaderGroup.vue:58
@@ -33546,8 +33787,19 @@ msgstr ""
 msgid "The answers could not be read."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The app can also end the connection itself. The site then shows <b>Stopped by the app</b>, and the people who can approve it get a notice."
+msgstr ""
+
 #: churchit/ai/exposure.py:220
 msgid "The app chose this name. Revoke it by deleting its tokens."
+msgstr ""
+
+#. Description of the 'From Connected Site' (Link) field in DocType 'Cit
+#. Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:246
+msgid "The app on another website that sent this card."
 msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
@@ -33597,6 +33849,10 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:158
+msgid "The call is not valid."
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.py:125
@@ -33670,6 +33926,10 @@ msgstr ""
 msgid "The church describes the gift but doesn't put a value on it, so a non-cash row can't have an amount. The giver's statement shows the description instead. Non-cash gifts don't change fund balances, collection totals or the giving reports. You can mark another Payment Type as non-cash on its form."
 msgstr ""
 
+#: churchit/cit_people/connected_sites.py:134
+msgid "The church did not approve this app."
+msgstr ""
+
 #: churchit/ai/opt_outs.py:46
 msgid "The church does not use AI now. Your choice applies if the church turns AI on."
 msgstr ""
@@ -33720,6 +33980,14 @@ msgstr ""
 msgid "The church shares a bulletin here after each service."
 msgstr ""
 
+#: churchit/cit_people/connected_sites.py:162
+msgid "The church site did not take this reply."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:130
+msgid "The church stopped this app."
+msgstr ""
+
 #. Description of the 'Shared By' (Link) field in DocType 'Cit Question Set'
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:77
 msgid "The church that shared these questions. If sharing stops, they go back to it."
@@ -33762,6 +34030,12 @@ msgstr ""
 
 #: frontend/src/pages/household/PersonalDetailsPage.vue:319
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
+msgstr ""
+
+#. Description of the 'Churches' (Table MultiSelect) field in DocType 'Cit
+#. Connected Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:91
+msgid "The churches that can get replies from this app."
 msgstr ""
 
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.py:44
@@ -33947,6 +34221,11 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "The field shows on the Church Fields tab, and you can filter lists on it. If a later update moves fields on the form, open Customize Form, choose Person or Family and click <b>Actions</b>, then <b>Reset Layout</b>. Your fields stay. Never use Reset All Customizations, because it deletes them."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:517
+#, python-brace-format
+msgid "The field {0} is not valid."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -34292,6 +34571,11 @@ msgstr ""
 
 #: churchit/ai/model_check.py:91
 msgid "The model check failed. Ask your administrator to read the Error Log."
+msgstr ""
+
+#. Description of the 'Cards a Day' (Int) field in DocType 'Cit Connected Site'
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:103
+msgid "The most Connection Cards that this app can make in one day."
 msgstr ""
 
 #. Description of the 'Capacity' (Int) field in DocType 'Cit Event Sign-Up
@@ -34695,6 +34979,10 @@ msgstr ""
 msgid "The request for {0} will be removed."
 msgstr ""
 
+#: churchit/cit_people/connected_sites.py:154
+msgid "The return address of the app is not valid."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "The reviewer must be an enabled staff user who may read that church's prayer requests, care requests and follow-up cards, such as a Church Pastoral Care user. A church with no reviewer gets no suggestions. A Church Manager who is limited to some churches cannot turn suggestions on or change the reviewers. Prayer and care suggestions need a private model (Zero retention or Local)."
@@ -34769,6 +35057,14 @@ msgstr ""
 #. 'Cit Bulletin Settings'
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:193
 msgid "The settings above apply to every church. Church Roles are shared, but each church prints its own people."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:146
+msgid "The signature of the call is not valid."
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.py:57
+msgid "The site key of a connected site cannot change."
 msgstr ""
 
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
@@ -35168,6 +35464,10 @@ msgstr ""
 msgid "Third"
 msgstr ""
 
+#: churchit/cit_people/connected_sites.py:138
+msgid "This account cannot connect an app."
+msgstr ""
+
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.py:164
 msgid "This alms request already has an expense."
 msgstr ""
@@ -35175,6 +35475,14 @@ msgstr ""
 #: churchit/ai/switch.py:271
 #, python-brace-format
 msgid "This app can now see and change what {0} can see and change. If you did not expect this, revoke it: {1}."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:166
+msgid "This app cannot send replies to this church."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:183
+msgid "This app sent the most replies for today."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -35266,6 +35574,18 @@ msgstr ""
 
 #: churchit/cit_foundations/doctype/cit_church/cit_church.js:27
 msgid "This church is published to the public website"
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:142
+msgid "This church site does not know this app site."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:150
+msgid "This church site does not know this app."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:118
+msgid "This church site does not take connections from apps now."
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:66
@@ -35623,6 +35943,10 @@ msgstr ""
 
 #: churchit/cit_study/doctype/cit_sermon/cit_sermon.js:202
 msgid "This sermon is published to the public website"
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:122
+msgid "This sign-in cannot connect an app."
 msgstr ""
 
 #: frontend/src/pages/events/SignUpEdit.vue:28
@@ -36092,6 +36416,11 @@ msgstr ""
 msgid "To check a number, compare it with the list that its link opens. If you want the note only in the bell, untick Weekly AI Note under Email me for these notification types in your Notification Settings. You won't get a note while AI is off, or when all your churches keep away from AI."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "To close Churchit to every app on another website, turn off <b>Take Connections from Apps on Other Sites</b> in <b>People Settings</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "To email a receipt to each giver when a collection is submitted, tick <b>Email Receipts</b> on the Messages tab of <b>Giving Settings</b>. Each giver with an email address then gets one email with their amount. This is off on a new site, and while it's off, a submitted collection shows a note that givers get no receipt."
@@ -36290,6 +36619,10 @@ msgstr ""
 
 #: churchit/www/calendar.html:309 frontend/src/components/DayBlock.vue:25
 msgid "Today"
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:179
+msgid "Too many apps wait for approval. Please try again later."
 msgstr ""
 
 #. Label of the topic (Dynamic Link) field in DocType 'Cit Prayer Topic'
@@ -39913,6 +40246,16 @@ msgstr ""
 msgid "{0} apply to every church. Only someone who works across every church can change them."
 msgstr ""
 
+#: churchit/cit_people/connected_sites.py:883
+#, python-brace-format
+msgid "{0} approved {1} when they signed in. You can stop it in {2}."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:887
+#, python-brace-format
+msgid "{0} asks to connect to your church site"
+msgstr ""
+
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item_list.js:73
 #, python-brace-format
 msgid "{0} assigned, {1} already had it."
@@ -40186,6 +40529,11 @@ msgstr ""
 #: churchit/ai/switch.py:264
 #, python-brace-format
 msgid "{0} connected an app, perhaps an AI app such as Claude or ChatGPT, to this site."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:882
+#, python-brace-format
+msgid "{0} connected {1} to your church site"
 msgstr ""
 
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement_list.js:71
@@ -40911,6 +41259,11 @@ msgstr ""
 msgid "{0} statements that no giver needs any more were deleted."
 msgstr ""
 
+#: churchit/cit_people/connected_sites.py:892
+#, python-brace-format
+msgid "{0} stopped its connection"
+msgstr ""
+
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:600
 #: churchit/portal/giving.py:133
@@ -40975,6 +41328,11 @@ msgstr ""
 #: churchit/cit_communications/newsletter.py:109
 #, python-brace-format
 msgid "{0} will no longer receive {1} emails from {2}."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:893
+#, python-brace-format
+msgid "{0} will send no more replies. Withdrawals still come in."
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_person/cit_person.js:206
@@ -41148,6 +41506,11 @@ msgstr ""
 #: churchit/cit_ministries/songs/song_files.py:146
 #, python-brace-format
 msgid "{0}: {1} is longer than {2} characters."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:888
+#, python-brace-format
+msgid "{1} signed in on {0} and asked to connect it. Approve or refuse it in {2}."
 msgstr ""
 
 #: churchit/cit_ministries/doctype/cit_ministry_team_assignment/cit_ministry_team_assignment.py:38

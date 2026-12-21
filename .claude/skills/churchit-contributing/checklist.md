@@ -22,6 +22,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] Code that saves a Person with `ignore_permissions` takes no positions or login from a request, because the check that only a System Manager gives a position's role profile steps aside for it ([Church discipline](../../../AGENTS.md#church-discipline)).
 - [ ] Existing sites keep working after migrate: no renamed or removed field, setting, whitelisted method or route without a patch and an upgrade path.
 - [ ] Another IBTools app reaches Churchit only through an `ibt_*` hook, and Churchit never checks another app by its name. A change to `churchit/cit_people/people_provider.py` keeps its names and signatures, or raises `INTERFACE`, and `test_people_provider` passes ([Integrations](../../../AGENTS.md#integrations)).
+- [ ] Only an approver (`can_loosen()`) changes a connected site, also through REST. Only a client that `register_site` made has an `ibt.` scope. A withdrawal, a status check, an unlink and a disconnect still work with the switch off ([Integrations](../../../AGENTS.md#integrations), `test_connected_sites`).
 
 ## Reading data
 
