@@ -1,0 +1,232 @@
+# This source code is freely given for the sake of the gospel (Matthew 10:8)
+# and is licensed under MIT No Attribution (MIT-0).
+
+"""A position's Role Profile follows the people who hold it, and only a System Manager gives it out."""
+
+from unittest.mock import patch
+
+import frappe
+from frappe.utils import add_days, today
+
+from churchit.cit_people.accounts import link_portal_user
+from churchit.cit_people.member_access import is_portal_member
+from churchit.cit_people.merge import merge_people
+from churchit.cit_people.position_profiles import STARTER_PROFILES, sync_all_role_profiles
+from churchit.patches.v2_0 import add_church_discipline
+from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, force_single_church, make_person
+
+PROFILE = "Church Discipline"
+LEADER = "_Test Profile Elder"
+USHER = "_Test Profile Usher"
+
+
+def make_login(email, role_profiles=()):
+	"""A login with roles by hand (a member who signed up), or with *role_profiles*."""
+	if not role_profiles:
+		return ensure_user(email, "Login")
+	user = frappe.get_doc(
+		{
+			"doctype": "User",
+			"email": email,
+			"first_name": "Login",
+			"role_profiles": [{"role_profile": profile} for profile in role_profiles],
+		}
+	)
+	user.flags.no_welcome_mail = True
+	return user.insert(ignore_permissions=True).name
+
+
+def profiles_of(user):
+	return {row.role_profile for row in frappe.get_doc("User", user).role_profiles}
+
+
+def position(position_type, start_date=None, end_date=None):
+	return {"position": position_type, "start_date": start_date, "end_date": end_date}
+
+
+class PositionProfilesTestCase(RollbackEachTest):
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		force_single_church()
+		ensure("Cit Position Type", {"position": LEADER}, {"position": LEADER, "role_profile": PROFILE})
+		ensure("Cit Position Type", {"position": USHER})
+		cls.office = ensure_user(
+			"_test_profile_office@example.com", "Office", roles=("Church Staff", "Church People Editor")
+		)
+
+	def end_positions(self, person, user=None):
+		doc = frappe.get_doc("Cit Person", person)
+		for row in doc.positions:
+			row.end_date = add_days(today(), -1)
+		if user:
+			frappe.set_user(user)
+		doc.save()
+		frappe.set_user("Administrator")
+
+
+class TestHoldersGetTheProfile(PositionProfilesTestCase):
+	def test_a_member_holds_the_role_while_the_position_is_open(self):
+		"""A member's roles are given by hand, so they get the profile's roles and keep their own."""
+		member = make_login("_test_profile_member@example.com")
+		person = make_person(
+			"_Test Profile", "Member", user=member, positions=[position(LEADER, add_days(today(), -30))]
+		).name
+
+		self.assertTrue({PROFILE, "Church User"} <= set(frappe.get_roles(member)))
+		self.assertEqual(frappe.db.get_value("User", member, "user_type"), "System User")
+		self.assertTrue(is_portal_member(member))
+
+		self.end_positions(person)
+		self.assertNotIn(PROFILE, frappe.get_roles(member))
+		self.assertEqual(frappe.db.get_value("User", member, "user_type"), "Website User")
+
+	def test_a_login_with_profiles_gets_the_profile_and_keeps_its_others(self):
+		staff = make_login("_test_profile_staff@example.com", ("Church Staff",))
+		person = make_person("_Test Profile", "Staff", user=staff, positions=[position(LEADER)]).name
+		self.assertEqual(profiles_of(staff), {"Church Staff", PROFILE})
+
+		self.end_positions(person)
+		self.assertEqual(profiles_of(staff), {"Church Staff"})
+
+	def test_the_last_profile_takes_its_roles_along(self):
+		"""Frappe keeps the roles of a user left with no profile."""
+		leader = make_login("_test_profile_leader@example.com", (PROFILE,))
+		person = make_person("_Test Profile", "Leader", user=leader, positions=[position(LEADER)]).name
+
+		self.end_positions(person)
+		self.assertEqual(profiles_of(leader), set())
+		self.assertNotIn(PROFILE, frappe.get_roles(leader))
+
+	def test_a_position_that_starts_later_gives_the_profile_on_its_day(self):
+		member = make_login("_test_profile_later@example.com")
+		tomorrow = add_days(today(), 1)
+		person = make_person("_Test Profile", "Later", user=member, positions=[position(LEADER, tomorrow)])
+		self.assertNotIn(PROFILE, frappe.get_roles(member))
+
+		frappe.db.set_value("Cit Position", person.positions[0].name, "start_date", today())
+		sync_all_role_profiles()
+		self.assertIn(PROFILE, frappe.get_roles(member))
+
+	def test_a_profile_that_no_position_gave_stays(self):
+		clerk = make_login("_test_profile_clerk@example.com", ("Church Staff", PROFILE))
+		make_person("_Test Profile", "Clerk", user=clerk, positions=[position(USHER)])
+
+		sync_all_role_profiles()
+		self.assertEqual(profiles_of(clerk), {"Church Staff", PROFILE})
+
+	def test_unlinking_or_deleting_the_person_takes_the_profile(self):
+		for way in ("unlink", "delete"):
+			with self.subTest(way):
+				member = make_login(f"_test_profile_{way}@example.com")
+				person = make_person("_Test Profile", way, user=member, positions=[position(LEADER)])
+				if way == "unlink":
+					person.user = None
+					person.save()
+				else:
+					person.delete()
+				self.assertNotIn(PROFILE, frappe.get_roles(member))
+
+	def test_a_change_to_the_position_types_profile_reaches_its_holders(self):
+		member = make_login("_test_profile_type@example.com")
+		make_person("_Test Profile", "Type", user=member, positions=[position(LEADER)])
+		position_type = frappe.get_doc("Cit Position Type", LEADER)
+
+		position_type.role_profile = None
+		position_type.save()
+		self.assertNotIn(PROFILE, frappe.get_roles(member))
+
+		position_type.role_profile = PROFILE
+		position_type.save()
+		self.assertIn(PROFILE, frappe.get_roles(member))
+
+
+class TestOnlyASystemManagerGivesTheProfile(PositionProfilesTestCase):
+	def test_the_office_cannot_give_the_position_to_a_person_with_a_login(self):
+		member = make_login("_test_profile_refused@example.com")
+		name = make_person("_Test Profile", "Refused", user=member).name
+
+		frappe.set_user(self.office)
+		for position_type in (LEADER, USHER):
+			person = frappe.get_doc("Cit Person", name)
+			person.append("positions", position(position_type))
+			if position_type == LEADER:
+				with self.assertRaisesRegex(frappe.PermissionError, "give the position"):
+					person.save()
+			else:
+				person.save()
+		self.assertNotIn(PROFILE, frappe.get_roles(member))
+
+	def test_the_office_records_the_position_for_a_person_without_a_login_but_cannot_link_one(self):
+		login = make_login("_test_profile_unlinked@example.com")
+		name = make_person("_Test Profile", "Unlinked").name
+
+		frappe.set_user(self.office)
+		person = frappe.get_doc("Cit Person", name)
+		person.append("positions", position(LEADER))
+		person.save()
+
+		person.user = login
+		with self.assertRaisesRegex(frappe.PermissionError, "link a login"):
+			person.save()
+
+	def test_the_office_can_end_the_position(self):
+		member = make_login("_test_profile_ended@example.com")
+		person = make_person("_Test Profile", "Ended", user=member, positions=[position(LEADER)]).name
+
+		self.end_positions(person, user=self.office)
+		self.assertNotIn(PROFILE, frappe.get_roles(member))
+
+	def test_the_office_cannot_invite_a_holder_to_the_portal(self):
+		email = "_test_profile_invited@example.com"
+		name = make_person(
+			"_Test Profile", "Invited", emails=[{"email_address": email}], positions=[position(LEADER)]
+		).name
+
+		frappe.set_user(self.office)
+		with (
+			patch("churchit.cit_people.doctype.cit_person.cit_person.get_email_problem", return_value=None),
+			self.assertRaisesRegex(frappe.PermissionError, "link a login"),
+		):
+			frappe.get_doc("Cit Person", name).invite_to_portal()
+		self.assertFalse(frappe.db.exists("User", email))
+
+	def test_a_church_manager_cannot_merge_a_holder_with_a_person_who_has_a_login(self):
+		manager = ensure_user("_test_profile_manager@example.com", "Manager", roles=("Church Manager",))
+		member = make_login("_test_profile_merged@example.com")
+		kept = make_person("_Test Profile", "Merged", user=member).name
+		removed = make_person("_Test Profile", "Merged", positions=[position(LEADER)]).name
+
+		frappe.set_user(manager)
+		with self.assertRaisesRegex(frappe.PermissionError, "link a login"):
+			merge_people(kept, removed)
+		frappe.set_user("Administrator")
+		self.assertNotIn(PROFILE, frappe.get_roles(member))
+
+	def test_a_sign_in_leaves_a_holder_for_a_system_manager_to_link(self):
+		member = make_login("_test_profile_signed_in@example.com")
+		person = make_person(
+			"_Test Profile", "Signed In", emails=[{"email_address": member}], positions=[position(LEADER)]
+		)
+
+		frappe.set_user(member)
+		link_portal_user()
+		frappe.set_user("Administrator")
+
+		self.assertFalse(frappe.db.get_value("Cit Person", person.name, "user"))
+		self.assertFalse(frappe.db.exists("Cit Person", {"user": member}))
+
+
+class TestStarterProfiles(RollbackEachTest):
+	def test_the_patch_gives_the_starter_positions_their_profile_and_keeps_a_chosen_one(self):
+		ensure("Cit Position Type", {"position": "Pastor"})
+		ensure("Cit Position Type", {"position": "Elder"})
+		frappe.db.set_value("Cit Position Type", "Pastor", "role_profile", None)
+		frappe.db.set_value("Cit Position Type", "Elder", "role_profile", "Church Staff")
+
+		add_church_discipline.execute()
+
+		self.assertEqual(
+			frappe.db.get_value("Cit Position Type", "Pastor", "role_profile"), STARTER_PROFILES["Pastor"]
+		)
+		self.assertEqual(frappe.db.get_value("Cit Position Type", "Elder", "role_profile"), "Church Staff")

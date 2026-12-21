@@ -22,6 +22,7 @@ from frappe.utils import add_days, background_jobs, get_first_day_of_week, getda
 from churchit.cit_finances.doctype.cit_giving_statement.cit_giving_statement import generate_statements
 from churchit.cit_people import household
 from churchit.cit_people.dashboard_chart_source.life_events import life_events
+from churchit.cit_people.member_access import is_portal_member
 from churchit.cit_people.membership import INACTIVE
 from churchit.cit_people.report.person_anniversaries_this_month import (
 	person_anniversaries_this_month as anniversaries_this_month,
@@ -335,16 +336,18 @@ class TestSampleDataLoader(FrappeTestCase):
 			linked = frappe.db.get_value("Cit Person", {"user": email}, "full_name")
 			self.assertEqual(linked, person, f"{email} is linked to the wrong Person")
 
-	def test_demo_logins_cover_both_staff_and_a_plain_member(self):
-		"""A member account is the only way to see the portal, since staff are
-		System Users and Frappe hides its /me Portal link from them."""
+	def test_demo_logins_cover_staff_a_leader_and_a_plain_member(self):
+		"""The plain member shows the portal as members see it, since staff are System Users and Frappe hides
+		its /me Portal link from them. The pastor's position gives him Discipline Cases in the desk."""
 		types = {
 			email: frappe.db.get_value("User", email, "user_type")
 			for email, _person, _profile in sample_data._SAMPLE_USERS
 		}
-		self.assertEqual(types.pop(sample_data._CHURCH_MEMBER_EMAIL), "Website User")
 		self.assertEqual(types.pop(sample_data._DEMO_EMAIL), "Website User")
 		self.assertEqual(set(types.values()), {"System User"})
+
+		self.assertIn("Church Discipline", frappe.get_roles(sample_data._CHURCH_MEMBER_EMAIL))
+		self.assertTrue(is_portal_member(sample_data._CHURCH_MEMBER_EMAIL))
 
 	def test_the_member_has_giving_to_show_on_a_statement(self):
 		person = frappe.db.get_value("Cit Person", {"user": sample_data._CHURCH_MEMBER_EMAIL}, "name")

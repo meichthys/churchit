@@ -114,9 +114,10 @@ class TestMemberWithANarrowDeskJob(HouseholdAccessTestCase):
 				frappe.set_user("Administrator")
 
 	def test_each_job_keeps_the_reads_of_its_own_role(self):
-		"""Check-in picks any person of the church; follow-up cards pick none."""
+		"""Check-in and church discipline pick any person of the church; follow-up cards pick none."""
 		for role, reads_everyone in {
 			"Church Check-In": True,
+			"Church Discipline": True,
 			"Church Follow-up": False,
 		}.items():
 			with self.subTest(role):

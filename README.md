@@ -60,6 +60,7 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 - Relationships to people in other households, such as grandparents, shown on both people's forms
 - Pathways: ordered steps, each a smart list, with a progress report; an Assimilation Funnel report
 - Care requests with a caregiver and due date, an email to the care team for each new request, a Care Board that shows them by status, and background checks a position or a group can require
+- Church discipline cases with dated Matthew 18 steps, open only to the pastor, elders and deacons, whose positions give them the Church Discipline role; a case closed as Removed from Membership makes the person an inactive Contact
 - Duplicate warnings, merging with a choice of the value to keep for each detail, and imports from Planning Center, Rock RMS, Breeze or a spreadsheet
 - Envelope numbers, unique in each church, that find the giver in a gift's Person field
 - Remove Personal Data on request or after a set number of inactive years
@@ -589,7 +590,7 @@ churchit.patches.v2_0.remove_old_attendance_type
 
 The [screenshots page](https://churchit.app/screenshots.html) and the manuals show real pictures of the app. `docs/screenshots.py` takes the pictures, and `docs/build_docs.py` builds the page from the same list of shots (`SHOTS`). The manual pictures are in `MANUAL_SHOTS`, each cropped to the part of a page that the manual talks about. Take new pictures when a page in them changes.
 
-1. Use a site that has only the sample data. The script logs in as two sample users: `sarah.hebron@example.com` for the desk and `aquila.pontus@example.com` for the portal. Each password is the email address.
+1. Use a site that has only the sample data. The script logs in as two sample users: `sarah.hebron@example.com` for the desk, with the email address as the password, and `demo@demo.com` for the portal, with the password `Matthew10:8b`.
 2. From this app directory, install the browser once, then take the pictures:
 
    ```bash

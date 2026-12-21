@@ -1873,6 +1873,11 @@ msgstr "- A última visita concluída de uma pessoa aparece como <b>Última visi
 msgid "- A person's notes show in the Activity list at the bottom of their form, on the day each note records. Tick <b>Pinned</b> to keep a note at the top."
 msgstr "- As notas de uma pessoa aparecem na lista de Atividade no fim do formulário, no dia que cada nota registra. Marque <b>Fixado</b> para manter uma nota no topo."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgstr "- Um tipo de cargo pode dar um <b>Perfil de função</b> ao login de cada pessoa que o ocupa, enquanto o cargo está aberto. Os tipos Pastor, Elder e Deacon dão Disciplina da igreja (veja Disciplina da igreja). Somente um Gerente do sistema pode definir o Perfil de função, ou dar um cargo assim a uma pessoa que tem login."
+
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "- A record with <b>Shared with All Churches</b> ticked, such as a sermon, appears on the pages of every church. The <a href=\"/desk/manual%3A-foundations\">Foundations manual</a> explains sharing."
@@ -2457,6 +2462,11 @@ msgstr "- Imprima e envie pelo correio os extratos que não têm endereço de e-
 msgid "- Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on event sign-ups are removed, also on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name."
 msgstr "- Registros sobre a pessoa perdem o histórico, os comentários e os anexos: verificações de antecedentes, pedidos de cuidado, casos de aconselhamento, extratos de contribuições, designações de serviço e outros. As Notas sobre a pessoa, Cartões de conexão, Respostas de formulário, pedidos de entrada no grupo e as Restrições de retirada que a protegem são excluídos. As fichas de acompanhamento em aberto dela são fechadas. As respostas e os dados digitados dela em inscrições em encontros são removidos, também em inscrições de convidados feitas com um dos endereços de e-mail dela. O Gênero dela passa a Desconhecido, e o nome da família perde o nome dela."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- Remove Personal Data keeps the case but deletes its comments and attachments."
+msgstr "- Remover dados pessoais mantém o caso, mas exclui seus comentários e anexos."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Reports for a date range include all of the last day, so a gift at 11:59 PM on the last day counts."
 msgstr "- Os relatórios de um período incluem o último dia inteiro, então uma contribuição às 23:59 do último dia conta."
@@ -2889,6 +2899,11 @@ msgstr "- Usar, Usar tipo, Usar urgência e Redigir o e-mail preenchem o formul�
 msgid "- When <b>Email Before a Planned Visit</b> is on under Reminders in <b>People Settings</b>, a Planned or Scheduled visit emails the visitor and the Church Managers before the visit. <b>Days Before the Visit</b> sets when (1 day at first)."
 msgstr "- Quando <b>Enviar e-mail antes de uma visita planejada</b> está ativado em Lembretes nas <b>Configurações de pessoas</b>, uma visita Planejada ou Agendada envia um e-mail ao visitador e aos Gerentes da igreja antes da visita. <b>Dias antes da visita</b> define quando (1 dia por padrão)."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- When AI is turned on (see <a href=\"/desk/manual%3A-foundations\">AI and your church's data</a>), Churchit's AI features send cases only to a local or zero retention model, and Flow knowledge does not read them."
+msgstr "- Quando a IA está ligada (veja <a href=\"/desk/manual%3A-foundations\">A IA e os dados da sua igreja</a>), os recursos de IA do Churchit enviam os casos somente a um modelo local ou de retenção zero, e o conhecimento do Flow não os lê."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- When a form asks for an Event, such as a Bulletin or a Collection, the list shows the events from today on first, then the past ones."
 msgstr "- Quando um formulário pede um encontro, como um boletim ou uma coleta, a lista mostra primeiro os encontros de hoje em diante e depois os passados."
@@ -3032,6 +3047,11 @@ msgstr "- Com Precisa de acompanhamento marcado, <b>Agendar acompanhamento</b> n
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- With more than one church, a family belongs to the church of its Primary Contact."
 msgstr "- Com mais de uma igreja, uma família pertence à igreja do seu Contato principal."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- With more than one church, leaders see only the cases of their own churches, and only the person's church can open a case for them."
+msgstr "- Com mais de uma igreja, os líderes veem somente os casos das suas próprias igrejas, e somente a igreja da pessoa pode abrir um caso para ela."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- With more than one church, the Calendar of a church with published branch churches offers <b>Include branch churches</b>."
@@ -3255,6 +3275,11 @@ msgstr "1. Adicione um usuário para o dispositivo do quiosque, com a função <
 msgid "1. Add a row and fill in the <b>Date Received</b>."
 msgstr "1. Adicione uma linha e preencha a <b>Data de recebimento</b>."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "1. Add a row to <b>Steps</b> for each meeting with the person: the <b>Date</b>, the <b>Stage</b> and <b>Who Was There</b>.<br>2. Open the row to write the <b>Notes</b>.<br>3. Save. The case shows the <b>Stage</b> of its latest step."
+msgstr "1. Adicione uma linha em <b>Etapas</b> para cada encontro com a pessoa: a <b>Data</b>, a <b>Fase</b> e <b>Quem estava presente</b>.<br>2. Abra a linha para escrever as <b>Notas</b>.<br>3. Salve. O caso mostra a <b>Fase</b> da sua última etapa."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Add an Alms Request with the <b>Recipient</b> (a person or a family), the <b>Amount</b> and the need. With more than one church, the <b>Requester</b> must be a person of your church."
 msgstr "1. Adicione um Pedido de auxílio com o <b>Destinatário</b> (uma pessoa ou uma família), o <b>Valor</b> e a necessidade. Com mais de uma igreja, o <b>Solicitante</b> deve ser uma pessoa da sua igreja."
@@ -3395,6 +3420,11 @@ msgstr "1. Abra <b>Verificações de contato</b> na pasta Dados, clique em <b>Ad
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "1. Open <b>Customize Form</b> and choose Person or Family.<br>2. Find the row <b>Church Fields</b> at the end of the fields table, and add the new field below it. Do not tick <b>Mandatory</b>: Churchit adds people from cards, imports and the member portal without church fields.<br>3. To show a Person field only to Church Managers, Church People Editors and check-in users, set its <b>Perm Level</b> to 1. Do not set a Perm Level on a Family field: nobody could see it.<br>4. Click <b>Update</b>."
 msgstr "1. Abra <b>Personalizar Formulário</b> e escolha Pessoa ou Família.<br>2. Encontre a linha <b>Campos da igreja</b> no fim da tabela de campos e adicione o novo campo abaixo dela. Não marque <b>Obrigatório</b>: o Churchit adiciona pessoas a partir de cartões, importações e do portal do membro sem os campos da igreja.<br>3. Para mostrar um campo de Pessoa apenas aos Gerentes da igreja, aos Editores de pessoas da igreja e aos usuários de check-in, defina o <b>Nível de permissão</b> dele como 1. Não defina um Nível de permissão em um campo de Família: ninguém conseguiria vê-lo.<br>4. Clique em <b>Atualizar</b>."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>Add Discipline Case</b>.<br>2. Pick the <b>Person</b>.<br>3. In <b>Summary</b>, write the concern in a few factual words.<br>4. Save."
+msgstr "1. Abra <b>Casos de disciplina</b> (na pasta Membresia) e clique em <b>Adicionar caso de disciplina</b>.<br>2. Escolha a <b>Pessoa</b>.<br>3. Em <b>Resumo</b>, escreva a preocupação em poucas palavras objetivas.<br>4. Salve."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it is not at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -3555,6 +3585,11 @@ msgstr "1. Salve uma lista inteligente para cada etapa, por exemplo uma lista de
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "1. Set <b>DocType</b> to the record to send, such as Person or Connection Card, and <b>Doc Event</b> to when it goes, such as after_insert for a new record."
 msgstr "1. Defina <b>DocType</b> como o registro a enviar, como Pessoa ou Cartão de conexão, e <b>Evento de documento</b> como o momento do envio, como after_insert para um novo registro."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "1. Set the <b>Status</b>: <b>Restored</b> when the person repents, <b>Removed from Membership</b> when the church removes them, or <b>Closed</b> when the case ends in another way.<br>2. Fill in the <b>End Date</b>.<br>3. Save."
+msgstr "1. Defina a <b>Situação</b>: <b>Restaurado</b> quando a pessoa se arrepende, <b>Removido da membresia</b> quando a igreja a remove, ou <b>Fechado</b> quando o caso termina de outra forma.<br>2. Preencha a <b>Data de término</b>.<br>3. Salve."
 
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
@@ -5296,6 +5331,11 @@ msgstr "<span class=\"h2\">🔖Referências bíblicas</span>"
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗Enviar registros para outros sistemas</span>"
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h2\">🕊️Church Discipline</span>"
+msgstr "<span class=\"h2\">🕊️Disciplina da igreja</span>"
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "<span class=\"h2\">🖥️Presentations</span>"
@@ -5706,6 +5746,11 @@ msgstr "<span class=\"h3\">Os agentes do Churchit no Flow</span>"
 msgid "<span class=\"h3\">Churchit's rules for AI apps</span>"
 msgstr "<span class=\"h3\">As regras do Churchit para aplicativos de IA</span>"
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h3\">Close a case</span>"
+msgstr "<span class=\"h3\">Fechar um caso</span>"
+
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "<span class=\"h3\">Colors and look</span>"
@@ -5877,6 +5922,11 @@ msgstr "<span class=\"h3\">Contribuições de convidados</span>"
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Give links and QR codes</span>"
 msgstr "<span class=\"h3\">Links de contribuição e códigos QR</span>"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h3\">Give the leaders access</span>"
+msgstr "<span class=\"h3\">Dar acesso aos líderes</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Giving reports</span>"
@@ -6146,6 +6196,11 @@ msgstr "<span class=\"h3\">Notas para os ouvintes</span>"
 msgid "<span class=\"h3\">On the website</span>"
 msgstr "<span class=\"h3\">No site</span>"
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h3\">Open a case</span>"
+msgstr "<span class=\"h3\">Abrir um caso</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Open an event for sign-ups</span>"
 msgstr "<span class=\"h3\">Abrir um encontro para inscrições</span>"
@@ -6321,6 +6376,11 @@ msgstr "<span class=\"h3\">Registrar um reembolso</span>"
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "<span class=\"h3\">Record an answer</span>"
 msgstr "<span class=\"h3\">Registrar uma resposta</span>"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h3\">Record each step</span>"
+msgstr "<span class=\"h3\">Registrar cada etapa</span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Rehearsal media</span>"
@@ -6872,6 +6932,11 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Excluir uma pessoa
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case keeps no change history, so a deleted note or case is gone for good. Cases do not show on the person's timeline or in search. An AI app that a leader connects can read the cases, as the leader can.<br>In a comment, @mention only other leaders: a mention sends the comment to that user, also by email. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Mantenha os casos privados</span><br>Escreva fatos, não boatos, e somente o que os líderes precisam. Um caso não guarda histórico de alterações, então uma nota ou um caso excluído se perde para sempre. Os casos não aparecem na linha do tempo da pessoa nem na busca. Um aplicativo de IA que um líder conecta pode ler os casos, como o líder pode.<br>Em um comentário, mencione com @ somente outros líderes: uma menção envia o comentário a esse usuário, também por e-mail. Os arquivos que você anexa a um caso devem ser privados."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You cannot undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Mesclar duas pessoas</span><br>Não é possível desfazer uma mesclagem. O registro removido é excluído para sempre."
 
@@ -6987,6 +7052,11 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Exemplo</span><br>Tod
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Each fall, the church secretary prints a directory booklet for the members. She ticks Members Only, Photos and Hide Non Active People, adds the Birthday List and the Notes Page, and ticks Booklet and Page Numbers. She prints the PDF double-sided, folds the sheets in half and staples them."
 msgstr "<span class=\"manual-callout manual-callout-note\">Exemplo</span><br>Todo outono, a secretária da igreja imprime um livreto do diretório para os membros. Ela marca Somente membros, Fotos e Ocultar pessoas não ativas, adiciona a Lista de aniversariantes e a Página de anotações, e marca Livreto e Números de página. Ela imprime o PDF frente e verso, dobra as folhas ao meio e as grampeia."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Elder Brown hears that Tom, a member, has left his family. He meets Tom alone and opens a case with a Private Conversation step. Tom does not listen, so a month later Elder Brown goes back with two other elders and adds a With Witnesses step. Tom repents, the elders add a Restoration step, and they set the Status to Restored."
+msgstr "<span class=\"manual-callout manual-callout-note\">Exemplo</span><br>O presbítero Silva fica sabendo que Tom, um membro, deixou a família. Ele conversa com Tom a sós e abre um caso com uma etapa de Conversa particular. Tom não ouve, então um mês depois o presbítero Silva volta com outros dois presbíteros e adiciona uma etapa Com testemunhas. Tom se arrepende, os presbíteros adicionam uma etapa de Restauração e definem a Situação como Restaurado."
 
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
@@ -7329,8 +7399,13 @@ msgstr "<table class=\"manual-table\"><tr><th>Finalidade</th><th>Usada para</th>
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Perfil de função</th><th>O que ele permite</th></tr><tr><td><b>Colaboradores da igreja</b></td><td>Consulta pessoas, encontros, grupos e ministérios, lê as atas de reunião publicadas e mantém os próprios pedidos de oração, inscrições e reservas de sala.</td></tr><tr><td><b>Secretaria da igreja</b></td><td>Também adiciona e altera pessoas, famílias, grupos e transferências de membros (a função Editor de pessoas da igreja).</td></tr><tr><td><b>Equipe de cuidado da igreja</b></td><td>Também trata de cuidado, aconselhamento, visitas, verificações de antecedentes e pedidos de oração e de auxílio (a função Cuidado pastoral da igreja).</td></tr><tr><td><b>Tesoureiro da igreja</b></td><td>Também trata de coletas, despesas, fundos, orçamentos e extratos de contribuições (a função Finanças da igreja).</td></tr><tr><td><b>Voluntário de check-in da igreja</b></td><td>Usa somente a <a href=\"/desk/manual%3A-ministries\">Estação de check-in</a>.</td></tr><tr><td><b>Equipe de acompanhamento da igreja</b></td><td>Trabalha somente com fichas de acompanhamento.</td></tr><tr><td><b>Gerente da igreja filial</b></td><td>Tudo em uma igreja filial, exceto o site e os relatórios e painéis compartilhados.</td></tr><tr><td><b>Gerente da igreja</b></td><td>Tudo, inclusive as configurações.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Discipline</b></td><td>Opens Discipline Cases only. The pastor, the elders and the deacons get it from their positions.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings, but not Discipline Cases.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Perfil de função</th><th>O que ele permite</th></tr><tr><td><b>Colaboradores da igreja</b></td><td>Consulta pessoas, encontros, grupos e ministérios, lê as atas de reunião publicadas e mantém os próprios pedidos de oração, inscrições e reservas de sala.</td></tr><tr><td><b>Secretaria da igreja</b></td><td>Também adiciona e altera pessoas, famílias, grupos e transferências de membros (a função Editor de pessoas da igreja).</td></tr><tr><td><b>Equipe de cuidado da igreja</b></td><td>Também trata de cuidado, aconselhamento, visitas, verificações de antecedentes e pedidos de oração e de auxílio (a função Cuidado pastoral da igreja).</td></tr><tr><td><b>Tesoureiro da igreja</b></td><td>Também trata de coletas, despesas, fundos, orçamentos e extratos de contribuições (a função Finanças da igreja).</td></tr><tr><td><b>Voluntário de check-in da igreja</b></td><td>Usa somente a <a href=\"/desk/manual%3A-ministries\">Estação de check-in</a>.</td></tr><tr><td><b>Equipe de acompanhamento da igreja</b></td><td>Trabalha somente com fichas de acompanhamento.</td></tr><tr><td><b>Disciplina da igreja</b></td><td>Abre somente os Casos de disciplina. O pastor, os presbíteros e os diáconos o recebem por meio dos seus cargos.</td></tr><tr><td><b>Gerente da igreja filial</b></td><td>Tudo em uma igreja filial, exceto o site e os relatórios e painéis compartilhados.</td></tr><tr><td><b>Gerente da igreja</b></td><td>Tudo, inclusive as configurações, mas não os Casos de disciplina.</td></tr></table>"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Fase</th><th>Significado</th></tr><tr><td><b>Conversa particular</b></td><td>Uma pessoa conversa com a outra a sós (Mateus 18:15).</td></tr><tr><td><b>Com testemunhas</b></td><td>Uma ou duas outras pessoas vão junto (Mateus 18:16).</td></tr><tr><td><b>Diante da igreja</b></td><td>Os líderes contam o assunto à igreja (Mateus 18:17).</td></tr><tr><td><b>Restauração</b></td><td>A pessoa se arrepende e a igreja a recebe de volta (2 Coríntios 2:6-8).</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up waits for approval or for payment, and holds its places meanwhile.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up waits for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -7494,6 +7569,11 @@ msgstr "Um caso de aconselhamento é um registro confidencial sobre o aconselham
 #: churchit/cit_ministries/onboarding_step/counseling_case/counseling_case.json:5
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
 msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "A Discipline Case is a confidential record of church discipline with one person, step by step as Jesus teaches in Matthew 18:15-17. Its aim is to restore the person (Galatians 6:1). Only the leaders that you give the Church Discipline role, such as the pastor, the elders and the deacons, can see or change cases. Church Manager, office and care team users cannot open them."
+msgstr "Um Caso de disciplina é um registro confidencial da disciplina da igreja com uma pessoa, etapa por etapa como Jesus ensina em Mateus 18:15-17. Seu objetivo é restaurar a pessoa (Gálatas 6:1). Somente os líderes a quem você der a função Disciplina da igreja, como o pastor, os presbíteros e os diáconos, podem ver ou alterar os casos. Usuários Gerente da igreja, da secretaria e da equipe de cuidado não podem abri-los."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -7867,6 +7947,11 @@ msgstr "Uma verificação liberada que passou da data de validade aparece como E
 #: churchit/cit_people/doctype/cit_group/cit_group.json:6
 msgid "A collection of people with a related purpose (e.g. Sunday School class, ministry, small group, committee, etc.)"
 msgstr "Um conjunto de pessoas com uma finalidade em comum (por exemplo, classe da Escola Bíblica Dominical, ministério, pequeno grupo, comissão etc.)"
+
+#. Description of a DocType
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:5
+msgid "A confidential record of church discipline with one person, step by step as in Matthew 18:15-17. Only users with the Church Discipline role can open it."
+msgstr "Um registro confidencial da disciplina da igreja com uma pessoa, etapa por etapa como em Mateus 18:15-17. Somente usuários com a função Disciplina da igreja podem abri-lo."
 
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_counseling_case/cit_counseling_case.json:5
@@ -11392,6 +11477,13 @@ msgstr "Antes de ligar a IA"
 msgid "Before staff use AI, a Church Manager or a System Manager can try the church's AI models with made-up data. On a site with Flow, click <b>Check the Models</b> in the Model Check part of AI Settings."
 msgstr "Antes que os colaboradores usem a IA, um Gerente da igreja ou um Gerente do sistema pode testar os modelos de IA da igreja com dados inventados. Em um site com o Flow, clique em <b>Verificar os modelos</b> na parte Verificação de modelos das Configurações de IA."
 
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:79
+#: churchit/cit_people/doctype/cit_discipline_step/cit_discipline_step.json:34
+msgid "Before the Church"
+msgstr "Diante da igreja"
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until then, the form says so at the top."
@@ -13175,6 +13267,12 @@ msgstr "Diretório da igreja"
 msgid "Church Directory Report"
 msgstr "Relatório do diretório da igreja"
 
+#. Name of a role
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:121
+#: churchit/cit_people/doctype/cit_person/cit_person.json:1202
+msgid "Church Discipline"
+msgstr "Disciplina da igreja"
+
 #: churchit/www/give.py:160
 msgid "Church Donation"
 msgstr "Doação à igreja"
@@ -14277,6 +14375,16 @@ msgstr "Caso de aconselhamento"
 #: churchit/cit_ministries/doctype/cit_counseling_session/cit_counseling_session.json:62
 msgid "Cit Counseling Session"
 msgstr "Sessão de aconselhamento"
+
+#. Name of a DocType
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:111
+msgid "Cit Discipline Case"
+msgstr "Caso de disciplina"
+
+#. Name of a DocType
+#: churchit/cit_people/doctype/cit_discipline_step/cit_discipline_step.json:66
+msgid "Cit Discipline Step"
+msgstr "Etapa de disciplina"
 
 #. Name of a DocType
 #: churchit/cit_finances/doctype/cit_donation/cit_donation.json:140
@@ -16553,6 +16661,11 @@ msgstr "Diretório"
 msgid "Directory and Portal"
 msgstr "Diretório e portal"
 
+#. Label of a Sidebar Item
+#: churchit/cit_people/sidebar/people/people.json:579
+msgid "Discipline Cases"
+msgstr "Casos de disciplina"
+
 #. Label of the discount (Currency) field in DocType 'Cit Event Sign-Up'
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:198
 msgid "Discount"
@@ -16621,13 +16734,14 @@ msgid ""
 "Do not use the Administrator user for daily work. Keep it for setting up and for repairs. Make a separate user for each leader or staff member.\n"
 "\n"
 "The tour asks for the email address and name, and then for a role profile. The role profile sets what the user may do:\n"
-"- Church Manager: everything, including settings. Best for church leaders.\n"
+"- Church Manager: everything, including settings, but not Discipline Cases. Best for church leaders.\n"
 "- Church Staff: reads people, groups and events, and changes only the records they add.\n"
 "- Church Office: day-to-day work with people, groups and events.\n"
 "- Church Treasurer: giving, expenses and funds.\n"
 "- Church Care Team: care, counseling and visits.\n"
 "- Church Check-In Volunteer: the check-in station only.\n"
 "- Church Follow-up Team: only the follow-up cards given to them.\n"
+"- Church Discipline: only Discipline Cases. The pastor, the elders and the deacons get it from their positions.\n"
 "- Church User: for members. It gives no access to the desk.\n"
 "\n"
 "A user with no role profile cannot open the desk. A System Manager can create users."
@@ -16635,13 +16749,14 @@ msgstr ""
 "Não use o usuário Administrador no trabalho do dia a dia. Guarde-o para a configuração e para reparos. Crie um usuário separado para cada líder ou colaborador.\n"
 "\n"
 "O tour pede o endereço de e-mail e o nome e, depois, um perfil de função. O perfil de função define o que o usuário pode fazer:\n"
-"- Gerente da igreja: tudo, inclusive as configurações. Melhor para os líderes da igreja.\n"
+"- Gerente da igreja: tudo, inclusive as configurações, mas não os Casos de disciplina. Melhor para os líderes da igreja.\n"
 "- Colaboradores da igreja: veem pessoas, grupos e encontros, e alteram só os registros que eles mesmos adicionam.\n"
 "- Secretaria da igreja: o trabalho do dia a dia com pessoas, grupos e encontros.\n"
 "- Tesoureiro da igreja: contribuições, despesas e fundos.\n"
 "- Equipe de cuidado da igreja: cuidado, aconselhamento e visitas.\n"
 "- Voluntário de check-in da igreja: só a estação de check-in.\n"
 "- Equipe de acompanhamento da igreja: só as fichas de acompanhamento atribuídas a eles.\n"
+"- Disciplina da igreja: só os Casos de disciplina. O pastor, os presbíteros e os diáconos o recebem por meio dos seus cargos.\n"
 "- Usuário da igreja: para membros. Não dá acesso ao Desk.\n"
 "\n"
 "Um usuário sem perfil de função não consegue abrir o Desk. Um Gerente do sistema pode criar usuários."
@@ -16922,6 +17037,12 @@ msgstr "Cada linha de gateway nas Configurações de contribuições tem uma <b>
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "Cada contribuição e despesa continua pertencendo à igreja que a recebeu ou gastou, então os relatórios mostram a cada igreja só o seu próprio dinheiro. Só a igreja que compartilhou um fundo pode deixar de compartilhá-lo, e só a igreja dona de um fundo pode movimentar o dinheiro dele com uma transferência."
 
+#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
+#. Type'
+#: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:37
+msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
+msgstr "Cada ocupante deste cargo que tem login recebe este perfil de função enquanto o cargo está aberto, e o perde quando o cargo termina. Somente um Gerente do sistema pode alterá-lo."
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows a preview and adds the people in the background."
@@ -16936,6 +17057,11 @@ msgstr "Cada endereço de internet pode enviar o formulário no máximo 10 vezes
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "Each label prints on its own 3.5 x 1.125 inch page, for a roll label printer such as a DYMO LabelWriter (30252 labels) or a Brother QL (DK-1201 labels). A label skips an address marked Returned and uses the family's address when the person has none. The country prints only when it is not your church's country."
 msgstr "Cada etiqueta é impressa na sua própria página de 3,5 x 1,125 polegadas, para uma impressora de etiquetas em rolo como uma DYMO LabelWriter (etiquetas 30252) ou uma Brother QL (etiquetas DK-1201). Uma etiqueta ignora um endereço marcado como Devolvido e usa o endereço da família quando a pessoa não tem um. O país só é impresso quando não é o país da sua igreja."
+
+#. Description of the 'Steps' (Table) field in DocType 'Cit Discipline Case'
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:98
+msgid "Each meeting with the person. The case takes its stage from the latest step."
+msgstr "Cada encontro com a pessoa. O caso toma sua fase da última etapa."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -18252,6 +18378,10 @@ msgstr "Arquivo adicionado."
 #: frontend/src/pages/groups/GroupPage.vue:102
 msgid "Files"
 msgstr "Arquivos"
+
+#: churchit/cit_people/member_access.py:32
+msgid "Files of a discipline case are private. Upload the file again with Private ticked."
+msgstr "Os arquivos de um caso de disciplina são privados. Envie o arquivo de novo com Privado marcado."
 
 #: churchit/cit_people/member_access.py:341
 msgid "Files of a group are private. Upload the file again with Private ticked."
@@ -24699,6 +24829,11 @@ msgstr "Uma contribuição em uma coleta: quem deu, quanto, para qual fundo e co
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "Um item da programação de um Encontro, como um cântico, uma leitura ou o sermão."
 
+#. Description of a DocType
+#: churchit/cit_people/doctype/cit_discipline_step/cit_discipline_step.json:5
+msgid "One meeting or step in a Discipline Case."
+msgstr "Um encontro ou uma etapa de um Caso de disciplina."
+
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
 #. Attendee'
 #: churchit/cit_ministries/doctype/cit_event_sign_up_attendee/cit_event_sign_up_attendee.json:32
@@ -24927,6 +25062,21 @@ msgstr "Somente um Gerente do sistema pode criar ou excluir dados de exemplo."
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "Somente um Gerente do sistema pode criar ou excluir os dados de exemplo. Clique em <b>Excluir todos os dados</b> na mesma página para removê-los. O próximo registro novo de cada tipo começa de novo no número 1, como PRSN-0001. Remova os dados de exemplo antes que a sua igreja comece a usar o site."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who have no login, and can end a position."
+msgstr "Somente um Gerente do sistema pode dar um destes cargos a uma pessoa que tem login, ou vincular um login a uma pessoa que ocupa um deles. A secretaria da igreja ainda pode registrar estes cargos para pessoas sem login, e pode encerrar um cargo."
+
+#: churchit/cit_people/position_profiles.py:102
+#, python-brace-format
+msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
+msgstr "Somente um Gerente do sistema pode dar o cargo {0} a uma pessoa que tem login, porque o cargo dá ao login o perfil de função {1}."
+
+#: churchit/cit_people/position_profiles.py:74
+#, python-brace-format
+msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
+msgstr "Somente um Gerente do sistema pode vincular um login a uma pessoa que ocupa o cargo {0}, porque o cargo dá ao login o perfil de função {1}."
+
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:98
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Somente um Gerente do sistema ou um Gerente da igreja com acesso a todas as igrejas pode alterar as sugestões em novos pedidos ou os revisores delas."
@@ -25016,6 +25166,11 @@ msgstr "Só vale enquanto Missões estiver marcado na etapa Sua igreja."
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:214
 msgid "Only for Local or Zero Retention Models"
 msgstr "Somente para modelos locais ou de retenção zero"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
+msgstr "Somente os líderes com a função Disciplina da igreja, como o pastor, os presbíteros e os diáconos, veem os Casos de disciplina."
 
 #: churchit/cit_foundations/doctype/cit_church/cit_church.py:54
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
@@ -27439,6 +27594,13 @@ msgstr "Rótulo de privacidade"
 msgid "Private"
 msgstr "Privado"
 
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:79
+#: churchit/cit_people/doctype/cit_discipline_step/cit_discipline_step.json:34
+msgid "Private Conversation"
+msgstr "Conversa particular"
+
 #. Label of the vapid_private_key (Password) field in DocType 'Cit Push
 #. Settings'
 #: churchit/cit_communications/doctype/cit_push_settings/cit_push_settings.json:44
@@ -28349,6 +28511,16 @@ msgstr "Remover {0}"
 msgid "Removed because the person has been Inactive since {0}, {1} years or more."
 msgstr "Removido porque a pessoa está Inativa desde {0}, há {1} anos ou mais."
 
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:69
+msgid "Removed from Membership"
+msgstr "Removido da membresia"
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Discipline Case'
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:63
+msgid "Removed from Membership makes the person an inactive Contact when you save."
+msgstr "Removido da membresia torna a pessoa um Contato inativo ao salvar."
+
 #: churchit/cit_website/menu.py:51
 #, python-brace-format
 msgid "Removed {0} from the website menu."
@@ -28661,6 +28833,18 @@ msgstr "Chave de resposta"
 msgid "Responses"
 msgstr "Respostas"
 
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:79
+#: churchit/cit_people/doctype/cit_discipline_step/cit_discipline_step.json:34
+msgid "Restoration"
+msgstr "Restauração"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:69
+msgid "Restored"
+msgstr "Restaurado"
+
 #. Label of the restricted_name (Data) field in DocType 'Cit Pickup
 #. Restriction'
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:80
@@ -28782,6 +28966,11 @@ msgstr "O Rock não tem responsável pela família, então o Churchit torna o pr
 #: churchit/public/js/people_actions.js:232
 msgid "Role"
 msgstr "Função"
+
+#. Label of the role_profile (Link) field in DocType 'Cit Position Type'
+#: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:40
+msgid "Role Profile"
+msgstr "Perfil de função"
 
 #. Label of a Sidebar Item
 #: churchit/cit_setup/sidebar/settings/settings.json:98
@@ -30957,6 +31146,13 @@ msgstr "Os colaboradores abrem o aplicativo no Desk, e os membros no portal do m
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "Colaboradores que copiam e colam dados da igreja em uma ferramenta de IA. Somente a política da sua igreja impede isso."
 
+#. Label of the stage (Select) field in DocType 'Cit Discipline Case'
+#. Label of the stage (Select) field in DocType 'Cit Discipline Step'
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:78
+#: churchit/cit_people/doctype/cit_discipline_step/cit_discipline_step.json:33
+msgid "Stage"
+msgstr "Fase"
+
 #. Label of the start (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:385
@@ -32827,6 +33023,12 @@ msgstr "A coleta desta contribuição está cancelada, então você não pode al
 msgid "The collection row has no person, so the payment is not on a giving statement. If the sign-up is not paid in 24 hours, Churchit cancels it and gives its places to the waitlist."
 msgstr "A linha da coleta não tem pessoa, por isso o pagamento não aparece em nenhum extrato de contribuições. Se a inscrição não for paga em 24 horas, o Churchit a cancela e passa as vagas dela para a lista de espera."
 
+#. Description of the 'Summary' (Small Text) field in DocType 'Cit Discipline
+#. Case'
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:92
+msgid "The concern, in a few factual words."
+msgstr "A preocupação, em poucas palavras objetivas."
+
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:94
 msgid "The copyright line of the song, as the publisher gives it."
@@ -33506,6 +33708,11 @@ msgstr "A passagem, com as palavras que você ainda não digitou ocultas"
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "As passagens em que esta crença se baseia. Separe-as com ponto e vírgula."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. A leader who is only a member gets the desk this way, and opens on the Discipline Case list."
+msgstr "O pastor, os presbíteros e os diáconos recebem o perfil de função Disciplina da igreja por meio dos seus cargos. Quando uma pessoa com login ocupa um cargo <b>Pastor</b>, <b>Elder</b> ou <b>Deacon</b> na tabela <b>Cargos</b> da sua Pessoa, o login dela recebe o perfil. Quando o cargo termina, o login perde o perfil. Um líder que é somente membro recebe o Desk desta forma e abre na lista de Casos de disciplina."
+
 #: frontend/src/pages/household/HouseholdPage.vue:257
 #: frontend/src/pages/household/HouseholdPage.vue:261
 msgid "The people in your household"
@@ -33799,6 +34006,11 @@ msgstr ""
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:75
 msgid "The song's number in CCLI SongSelect."
 msgstr "O número da canção no CCLI SongSelect."
+
+#. Description of the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:73
+msgid "The stage of the latest step."
+msgstr "A fase da última etapa."
 
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
@@ -34713,6 +34925,11 @@ msgstr "Isso vai excluir permanentemente <strong>TODOS</strong> os registros em:
 msgid "This {0} belongs to another church."
 msgstr "Este registro de {0} pertence a outra igreja."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Three Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event), <b>Transferred to another church</b> (when you confirm a member transfer out) and <b>Removed from membership</b> (when the leaders close a Discipline Case as Removed from Membership). Add your own on the Inactive Reason list."
+msgstr "Três Motivos de inatividade já vêm definidos e não podem ser excluídos nem renomeados: <b>Falecido</b> (quando você adiciona um marco da vida Falecimento), <b>Transferido para outra igreja</b> (quando você confirma uma transferência de membro de saída) e <b>Removido da membresia</b> (quando os líderes fecham um Caso de disciplina como Removido da membresia). Adicione os seus na lista Motivo de inatividade."
+
 #. Option for the 'Repeat Day of Week' (Select) field in DocType 'Cit Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:432
 msgid "Thursday"
@@ -35123,6 +35340,11 @@ msgstr "Para dar ao grupo um horário regular de reunião, clique em <b>Ações<
 msgid "To give the people who set up a room what they need, open the Room Booking, click <b>Print</b> and choose <b>Setup Sheet</b>. The sheet shows the room, the times, the purpose and the requester, the setup with its capacity and description, the setup notes, the equipment and the answers to the room's questions. Print it or click <b>Get PDF</b>."
 msgstr "Para dar às pessoas que preparam uma sala o que elas precisam, abra a Reserva de sala, clique em <b>Imprimir</b> e escolha <b>Folha de disposição</b>. A folha mostra a sala, os horários, a finalidade e o solicitante, a disposição com a capacidade e a descrição, as notas de disposição, os equipamentos e as respostas às perguntas da sala. Imprima-a ou clique em <b>Obter PDF</b>."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. To take it from a leader who holds one of these positions, end the position."
+msgstr "Para dar o perfil a outro cargo, como Bispo, um Gerente do sistema define o <b>Perfil de função</b> desse tipo de cargo como Disciplina da igreja. Para dá-lo a mais um líder, um Gerente do sistema adiciona <b>Disciplina da igreja</b> aos <b>Perfis de função</b> do <b>Usuário</b> do líder. Para tirá-lo de um líder que ocupa um destes cargos, encerre o cargo."
+
 #. Description of the Onboarding Step 'Email Configuration'
 #: churchit/cit_setup/onboarding_step/email_configuration/email_configuration.json:5
 msgid ""
@@ -35203,6 +35425,11 @@ msgstr "Para imprimir um pedido, abra-o, clique em <b>Imprimir</b> e escolha o f
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:67
 msgid "To print the booklet, print double-sided and flip on the short edge. Keep the sheets in order, then fold the stack in half with the cover on the outside."
 msgstr "Para imprimir o livreto, imprima frente e verso virando pela borda curta. Mantenha as folhas em ordem e depois dobre a pilha ao meio com a capa do lado de fora."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "To receive the person back into membership later, ask the church office to set their Status to Active and add a Membership life event on their Person."
+msgstr "Para receber a pessoa de volta à membresia mais tarde, peça à secretaria da igreja que defina sua Situação como Ativo e adicione um marco da vida Membresia na Pessoa dela."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -35542,11 +35769,6 @@ msgstr "Ligar multi-igreja altera todos os registros e todos os usuários. Você
 #: churchit/cit_setup/doctype/cit_website_page_switch/cit_website_page_switch.json:4
 msgid "Turns one shipped website page on or off."
 msgstr "Liga ou desliga uma página do site que vem com o app."
-
-#. Paragraph text in the Manual: People Workspace
-#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "Two Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event) and <b>Transferred to another church</b> (when you confirm a member transfer out). Add your own on the Inactive Reason list."
-msgstr "Dois Motivos de inatividade já vêm definidos e não podem ser excluídos nem renomeados: <b>Falecido</b> (quando você adiciona um marco da vida Falecimento) e <b>Transferido para outra igreja</b> (quando você confirma uma transferência de membro de saída). Adicione os seus na lista Motivo de inatividade."
 
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
@@ -37180,6 +37402,11 @@ msgstr "Ao contribuir dessa forma, use seu número do envelope {0} como referên
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people see this change on the Person, but not the case."
+msgstr "Quando você salva um caso como <b>Removido da membresia</b>, a Membresia da pessoa muda para Contato, a Situação para Inativo e o Motivo de inatividade para Removido da membresia, como em uma transferência de membro de saída. Os colaboradores que podem ver pessoas veem essa mudança na Pessoa, mas não o caso."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "When you save a family with a Primary Contact, Churchit fills in each blank role:<br>- The primary contact and their spouse are Adults.<br>- A son, daughter, stepchild or grandchild under the Adult Age is a Child.<br>- Any other member at or above the Adult Age is an Other Adult."
 msgstr "Quando você salva uma família com um Contato principal, o Churchit preenche cada função em branco:<br>- O contato principal e o cônjuge dele são Adultos.<br>- Um filho, uma filha, um enteado ou um neto abaixo da Idade adulta é Criança.<br>- Qualquer outro membro com a Idade adulta ou mais é Outro adulto."
 
@@ -37362,6 +37589,11 @@ msgstr "Quem pode usar"
 msgid "Who Is With You?"
 msgstr "Quem está com você?"
 
+#. Label of the present (Data) field in DocType 'Cit Discipline Step'
+#: churchit/cit_people/doctype/cit_discipline_step/cit_discipline_step.json:46
+msgid "Who Was There"
+msgstr "Quem estava presente"
+
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
 #. (Section Break) field in DocType 'Cit AI Settings'
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:126
@@ -37462,18 +37694,25 @@ msgstr "Por que um Gerente da igreja liberou a pessoa para alguém citado em uma
 
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_inactive_reason/cit_inactive_reason.json:6
-msgid "Why a person is no longer active. Deceased is set by a Death life event, and Transferred to another church by a confirmed Member Transfer out. Those two cannot be deleted or renamed."
-msgstr "Por que uma pessoa não está mais ativa. Falecido é definido por um marco da vida Falecimento, e Transferido para outra igreja por uma Transferência de membro de saída confirmada. Esses dois não podem ser excluídos nem renomeados."
+msgid "Why a person is no longer active. Deceased is set by a Death life event, Transferred to another church by a confirmed Member Transfer out, and Removed from membership by a Discipline Case. Those three cannot be deleted or renamed."
+msgstr "Por que uma pessoa não está mais ativa. Falecido é definido por um marco da vida Falecimento, Transferido para outra igreja por uma Transferência de membro de saída confirmada e Removido da membresia por um Caso de disciplina. Esses três não podem ser excluídos nem renomeados."
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-#: churchit/cit_people/doctype/cit_person/cit_person.json:247
-msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
-msgstr "Por que esta pessoa não está mais ativa. Um marco da vida Falecimento define Falecido, e uma Transferência de membro de saída confirmada define Transferido para outra igreja. Adicione seus próprios motivos à lista Motivo de inatividade."
+#: churchit/cit_people/doctype/cit_person/cit_person.json:265
+msgid "Why this person is no longer active. A Death life event sets Deceased, a confirmed Member Transfer out sets Transferred to another church, and a Discipline Case sets Removed from membership. Add your own reasons to the Inactive Reason list."
+msgstr "Por que esta pessoa não está mais ativa. Um marco da vida Falecimento define Falecido, uma Transferência de membro de saída confirmada define Transferido para outra igreja e um Caso de disciplina define Removido da membresia. Adicione seus próprios motivos à lista Motivo de inatividade."
 
 #: churchit/cit_finances/report/first_time_givers/first_time_givers.js:6
 #: churchit/cit_people/report/pastoral_care_watch_list/pastoral_care_watch_list.js:6
 msgid "Window (Days)"
 msgstr "Período (dias)"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:79
+#: churchit/cit_people/doctype/cit_discipline_step/cit_discipline_step.json:34
+msgid "With Witnesses"
+msgstr "Com testemunhas"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "With branch churches, only the person's own church can add a block for them."
@@ -38987,6 +39226,11 @@ msgstr "{0} pertence a outra igreja, então só essa igreja pode abrir uma ficha
 msgid "{0} belongs to another church, so only that church can open a counseling case for them."
 msgstr "{0} pertence a outra igreja, então somente essa igreja pode abrir um caso de aconselhamento para essa pessoa."
 
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.py:23
+#, python-brace-format
+msgid "{0} belongs to another church, so only that church can open a discipline case for them."
+msgstr "{0} pertence a outra igreja, então somente essa igreja pode abrir um caso de disciplina para ela."
+
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.py:58
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can open cards on it."
@@ -39724,6 +39968,11 @@ msgstr "{0} precisa de um número inteiro."
 #, python-brace-format
 msgid "{0} needs these checks, cleared and current on {1}: {2}. {3} is missing {4}."
 msgstr "{0} precisa destas verificações, liberadas e válidas em {1}: {2}. {3} não tem: {4}."
+
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.py:51
+#, python-brace-format
+msgid "{0} now belongs to another church, so only that church can remove them from membership."
+msgstr "{0} agora pertence a outra igreja, então somente essa igreja pode removê-la da membresia."
 
 #: frontend/src/pages/faith/Memorize.vue:421
 #, python-brace-format

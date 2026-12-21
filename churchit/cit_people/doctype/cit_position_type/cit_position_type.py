@@ -8,6 +8,7 @@ from frappe.query_builder.functions import Coalesce
 from frappe.utils import nowdate
 
 from churchit.church_scope import is_multi_church
+from churchit.cit_people.position_profiles import sync_holders
 
 # Position Type fields that restrict who may hold the role.
 RESTRICTION_FIELDS = ("membership_requirement", "gender", "marital_status", "minimum_age", "maximum_age")
@@ -31,7 +32,10 @@ AGED_OUT_MESSAGE = """<p>The daily job ended a position today{% if church_name(d
 
 
 class CitPositionType(Document):
-	pass
+	def on_update(self):
+		if self.has_value_changed("role_profile"):
+			before = self.get_doc_before_save()
+			sync_holders(self.name, before.role_profile if before else None)
 
 
 @frappe.whitelist(methods=["POST"])

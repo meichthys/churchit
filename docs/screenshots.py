@@ -43,9 +43,11 @@ MANUAL_PICTURES = os.path.join(APP_ROOT, "churchit", "public", "manual")
 SCREEN_FILES = (".json", ".js", ".html", ".css")
 DEFAULT_URL = "http://churchit.localhost:8000"
 
-# Sample data logins. Each password is the account's own email address.
+# Sample data logins. The manager's password is the email address. The member is the plain portal login
+# that the README publishes, because the sample pastor Aquila Pontus also has the desk.
 MANAGER = "sarah.hebron@example.com"
-MEMBER = "aquila.pontus@example.com"
+MEMBER = "demo@demo.com"
+PASSWORDS = {MANAGER: MANAGER, MEMBER: "Matthew10:8b"}
 
 DEVICES = {
 	"desktop": {"viewport": {"width": 1280, "height": 800}, "device_scale_factor": 2},
@@ -436,7 +438,7 @@ def save(png, path):
 
 
 def log_in(page, user):
-	response = page.request.post("/api/method/login", form={"usr": user, "pwd": user})
+	response = page.request.post("/api/method/login", form={"usr": user, "pwd": PASSWORDS[user]})
 	if not response.ok:
 		raise SystemExit(f"Could not log in as {user}. Is the sample data loaded? ({response.status})")
 

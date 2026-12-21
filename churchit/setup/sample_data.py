@@ -38,6 +38,7 @@ from churchit.cit_people.doctype.cit_marital_status.cit_marital_status import MA
 from churchit.cit_people.doctype.cit_note_category.cit_note_category import GENERAL, PASTORAL_CARE
 from churchit.cit_people.followup import add_card
 from churchit.cit_people.membership import INACTIVE, MEMBER, REGULAR_ATTENDER
+from churchit.cit_people.position_profiles import sync_all_role_profiles
 from churchit.cit_summary import metrics
 from churchit.contacts import get_primary_email
 from churchit.patches.after_install import DEFAULT_CHURCH_ABBREVIATION, DEFAULT_CHURCH_NAME
@@ -1050,9 +1051,10 @@ _DEMO_PASSWORD = "Matthew10:8b"
 # so the credentials are self-evident when demonstrating the app and survive
 # whatever else touched the account. Sarah manages everything; the next four
 # each hold one staff role profile, so each desk role can be tried as its own
-# login. Aquila and Demo User each land in the portal, so the member experience
-# works for both the Aquila Pontus login and the generic demo@demo.com login
-# that the README advertises.
+# login. Aquila is a member and the pastor: his Pastor position adds the Church
+# Discipline profile, so he opens Discipline Cases in the desk and keeps the
+# member portal. Demo User, the login that the README advertises, is the plain
+# member who lands in the portal.
 _SAMPLE_USERS = (
 	(_CHURCH_MANAGER_EMAIL, "Sarah Hebron", "Church Manager"),
 	("priscilla.pontus@example.com", "Priscilla Pontus", "Church Office"),
@@ -1106,6 +1108,9 @@ def _create_sample_users(people):
 		person_name = people.get(person)
 		if person_name:
 			frappe.db.set_value("Cit Person", person_name, "user", email)
+	# The links skip the Person save, so the logins of the pastor, the elder and the deacon get their
+	# Church Discipline profile here.
+	sync_all_role_profiles()
 
 
 def _delete_sample_users():

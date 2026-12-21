@@ -12,7 +12,7 @@ so a member reads those that name them as well (`has_own_record_permission`).
 from datetime import date
 
 import frappe
-from frappe import _
+from frappe import N_, _
 from frappe.model import table_fields
 from frappe.permissions import AUTOMATIC_ROLES
 from frappe.rate_limiter import rate_limit
@@ -26,6 +26,13 @@ from churchit.cit_people.matching import SHARES_NOTHING, find_matches, record_po
 from churchit.cit_people.membership import VISITOR
 
 PERSONAL_DETAILS = "personal-details"
+# The doctypes whose attachments must be private, with the message that refuses a public one.
+PRIVATE_ATTACHMENTS = {
+	"Cit Group File": N_("Files of a group are private. Upload the file again with Private ticked."),
+	"Cit Discipline Case": N_(
+		"Files of a discipline case are private. Upload the file again with Private ticked."
+	),
+}
 # The fields of a Person that a member changes on the My Details page, in page order.
 PERSONAL_DETAILS_EDITABLE = (
 	"first_name",
@@ -48,9 +55,9 @@ PERSONAL_DETAILS_EDITABLE = (
 # Shown to the member, never changed by them. The office keeps the addresses.
 PERSONAL_DETAILS_READ_ONLY = ("addresses",)
 MEMBER_ROLE = "Church User"
-# The roles that give a member one narrow desk job: check-in or follow-up cards. A member who holds only
-# these is still a portal member, and Church User's rights still carry the member limits.
-NARROW_DESK_ROLES = frozenset({"Church Check-In", "Church Follow-up"})
+# The roles that give a member one narrow desk job: check-in, follow-up cards or church discipline. A member
+# who holds only these is still a portal member, and Church User's rights still carry the member limits.
+NARROW_DESK_ROLES = frozenset({"Church Check-In", "Church Follow-up", "Church Discipline"})
 # What a member may name as the recipient of a prayer or alms request.
 RECIPIENT_DOCTYPES = ("Cit Person", "Cit Family", "Cit Group", "Cit Ministry", "Cit Missionary")
 
@@ -346,11 +353,12 @@ def group_file_query_conditions(user=None, doctype=None) -> str:
 	)
 
 
-def make_group_files_private(doc, method=None) -> None:
-	"""A file attached to a Group File is private.
+def refuse_public_files_of_private_records(doc, method=None) -> None:
+	"""A file attached to a Group File or a Discipline Case is private.
 
 	File's own before_insert has already written a public file to disk by now, so a public one is
 	refused rather than flagged private.
 	"""
-	if doc.attached_to_doctype == "Cit Group File" and not doc.is_private:
-		frappe.throw(_("Files of a group are private. Upload the file again with Private ticked."))
+	message = PRIVATE_ATTACHMENTS.get(doc.attached_to_doctype)
+	if message and not doc.is_private:
+		frappe.throw(_(message))

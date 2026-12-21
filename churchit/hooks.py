@@ -306,6 +306,8 @@ after_migrate = [
 	"churchit.ai.manual_knowledge.queue_sync",
 	# The published-field scan is cached; a migrate can change web pages, web forms and doctypes.
 	"churchit.cit_website.published_fields.clear_published_field_cache",
+	# After the fixtures, so a role profile that a patch gave a Position Type exists for its holders.
+	"churchit.cit_people.position_profiles.sync_all_role_profiles",
 ]
 
 # `migrate --skip-failing` would go on after a failed rename, and the model sync would then make new,
@@ -331,6 +333,7 @@ setup_wizard_complete = [
 	"churchit.setup.setup_wizard.setup_wizard_complete",
 	"churchit.cit_study.bible_catalog.setup_wizard_complete",
 	"churchit.setup.sample_data.setup_wizard_complete",
+	"churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.setup_wizard_complete",
 ]
 
 # Uninstallation
@@ -490,7 +493,7 @@ doc_events = {
 		"after_insert": "churchit.cit_communications.consent.record_unsubscribe",
 	},
 	"File": {
-		"before_insert": "churchit.cit_people.member_access.make_group_files_private",
+		"before_insert": "churchit.cit_people.member_access.refuse_public_files_of_private_records",
 	},
 	"Cit Event Check-In": {
 		"after_insert": "churchit.cit_people.followup.on_check_in",
@@ -654,6 +657,7 @@ scheduler_events = {
 		"churchit.cit_people.doctype.cit_background_check.cit_background_check.expire_background_checks",
 		"churchit.cit_people.derived.refresh_daily",
 		"churchit.cit_people.doctype.cit_position_type.cit_position_type.end_aged_out_positions",
+		"churchit.cit_people.position_profiles.sync_all_role_profiles",
 		"churchit.cit_people.summaries.refresh_daily",
 		"churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_team_assignment.send_team_emails",
 		"churchit.cit_people.followup.wake_snoozed_cards",

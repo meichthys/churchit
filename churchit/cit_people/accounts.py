@@ -23,6 +23,7 @@ from churchit.cit_people.matching import (
 	record_possible_duplicates,
 )
 from churchit.cit_people.membership import VISITOR, living_people_filter
+from churchit.cit_people.position_profiles import get_open_profile_positions
 from churchit.contacts import EMAIL_DOCTYPE, EMAIL_FIELD, get_other_holder
 
 # The Person source of the people added for a portal login.
@@ -36,8 +37,9 @@ def link_portal_user(login_manager=None):
 	"""on_session_creation: give a Website User who signs in with no Person one.
 
 	The one person of the user's churches who holds the address as their own primary
-	email and has no login is linked. With none, a Visitor is added and the people
-	who may be them are left for the office; an ERPNext customer or supplier gets none.
+	email and has no login is linked, unless a position of theirs gives a role profile.
+	With none, a Visitor is added and the people who may be them are left for the
+	office; an ERPNext customer or supplier gets none.
 	With several, nobody is linked and the office sorts them out. A linked user costs
 	one query on every later sign-in. A self check-in kiosk is a device, not a person,
 	so it gets none.
@@ -65,7 +67,9 @@ def find_or_add_person(user: str) -> None:
 	details = frappe.db.get_value("User", user, ["email", "first_name", "last_name"], as_dict=True)
 	holders = get_unlinked_holders(details.email)
 	if len(holders) == 1:
-		link_person(holders[0], user)
+		# A System Manager links a person whose position would give the login a role profile.
+		if not get_open_profile_positions(frappe.get_doc("Cit Person", holders[0])):
+			link_person(holders[0], user)
 	elif holders:
 		record_holders_as_duplicates(holders)
 	elif ERPNEXT_PARTY_ROLES.isdisjoint(frappe.get_roles(user)):
