@@ -138,7 +138,7 @@ pre-commit run --files <changed files>
 - The full suite deletes and creates the sample data again on its site. Run it on a test site, not on a site with data that you need.
 - CI runs only the lint checks, not the tests. The maintainer relies on the test run that you report.
 - When a test also fails on a clean `develop`, do not fix it in your pull request. Name it in the pull request.
-- Check the change in the browser as a Church Manager on a site with the sample data: `mary.johnson@example.com`, with the email as the password. Do not check as Administrator, because church permissions do not apply to it. Then turn on multi-church in Church Features, add a branch church, and make sure that a branch user does not see the records of another church.
+- Check the change in the browser as a Church Manager on a site with the sample data: `sarah.hebron@example.com`, with the email as the password. Do not check as Administrator, because church permissions do not apply to it. Then turn on multi-church in Church Features, add a branch church, and make sure that a branch user does not see the records of another church.
 - Take the screenshots that [Before and after screenshots](../../../AGENTS.md#before-and-after-screenshots) asks for. `.claude/skills/run-churchit/driver.py --url <site URL>` can take them.
 
 ## Commits

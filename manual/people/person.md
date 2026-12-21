@@ -42,7 +42,7 @@ These two fields say how the person is connected to the church:
 
 Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The **New Members (30 days)** card counts the active members whose first Membership life event is in the last 30 days.
 
-Two Inactive Reasons are set for you and can't be deleted or renamed: **Deceased** (when you add a Death life event) and **Transferred to another church** (when you confirm a member transfer out). You can add your own on the Inactive Reason list.
+Three Inactive Reasons are set for you and can't be deleted or renamed: **Deceased** (when you add a Death life event), **Transferred to another church** (when you confirm a member transfer out) and **Removed from membership** (when the leaders close a [Discipline Case](church-discipline.md) as Removed from Membership). You can add your own on the Inactive Reason list.
 
 **Source** shows how the person was first added: Desk, Import, Check-In, Connection Card, Portal, Sign-Up or Form. It never changes.
 
@@ -139,6 +139,8 @@ Add the person's roles, such as Elder or Sunday School Teacher, in the **Positio
 - Set **Restrictions** on a position type (Membership, Gender, Marital Status, Minimum Age, Maximum Age) to limit who may hold it. Churchit refuses to add the role to anyone who doesn't meet every restriction you set, though a person with no birth date on file isn't refused on age. If a position has a Maximum Age, it ends for someone the day they grow older than that, and the Church Managers are emailed.
 
 - A position's End Date can't be before its Start Date.
+
+- A position type can give a **Role Profile** to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see [Church Discipline](church-discipline.md#give-the-leaders-access)). Only a System Manager can set the Role Profile, or give such a position to a person who has a login.
 
 - The **Positions Ending** report (in the Dates folder) shows the positions that end in the next 60 days.
 

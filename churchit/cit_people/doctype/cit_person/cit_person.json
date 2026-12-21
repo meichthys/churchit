@@ -262,7 +262,7 @@
   },
   {
    "depends_on": "eval:doc.membership_status == \"Inactive\"",
-   "description": "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. You can add your own reasons to the Inactive Reason list.",
+   "description": "Why this person is no longer active. A Death life event sets Deceased, a confirmed Member Transfer out sets Transferred to another church, and a Discipline Case sets Removed from membership. You can add your own reasons to the Inactive Reason list.",
    "fieldname": "inactive_reason",
    "fieldtype": "Link",
    "label": "Inactive Reason",
@@ -1074,7 +1074,7 @@
    "link_fieldname": "person"
   }
  ],
- "modified": "2026-12-21 15:52:13.878810",
+ "modified": "2026-12-21 16:06:10.967740",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Person",
@@ -1196,6 +1196,11 @@
    "permlevel": 4,
    "read": 1,
    "role": "System Manager"
+  },
+  {
+   "read": 1,
+   "role": "Church Discipline",
+   "select": 1
   }
  ],
  "route": "church-personz",

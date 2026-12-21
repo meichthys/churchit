@@ -1,0 +1,208 @@
+# This source code is freely given for the sake of the gospel (Matthew 10:8)
+# and is licensed under MIT No Attribution (MIT-0).
+
+"""The role profiles that positions give: the Role Profile of a Position Type goes to the login of each
+person who holds the position today, and leaves the login when they hold no position that gives it.
+
+New sites give Pastor, Elder and Deacon the Church Discipline profile (`STARTER_PROFILES`). A Person save
+syncs its login (`sync_role_profiles`). The daily job and each migrate sync every holder, for positions
+that start or end by date (`sync_all_role_profiles`). A change to the Role Profile of a Position Type
+syncs its holders (`sync_holders`). A profile that no position of the person gives stays as it is, so a
+System Manager can still give one by hand.
+
+Only a System Manager changes a User's roles, so only a System Manager may start such a position for a
+person with a login (`refuse_giving_a_role_profile`), or give a login to a person who holds one: a link,
+an invitation or a merge (`refuse_linking_a_holder`). A sign-in does not link a Website User to such a
+person, because the office can change the person's email address first.
+"""
+
+import frappe
+from frappe import _
+from frappe.model.document import Document
+from frappe.query_builder.functions import Coalesce
+from frappe.utils import getdate, today
+
+SYSTEM_MANAGER = "System Manager"
+DISCIPLINE = "Church Discipline"
+# The Role Profile of each starter Position Type: the pastor, the elders and the deacons open Discipline Cases.
+STARTER_PROFILES = {"Pastor": DISCIPLINE, "Elder": DISCIPLINE, "Deacon": DISCIPLINE}
+
+
+def get_position_profiles(position_types: set[str]) -> dict[str, str]:
+	"""{position type: role profile} of the *position_types* that give a profile."""
+	if not position_types:
+		return {}
+	return dict(
+		frappe.get_all(
+			"Cit Position Type",
+			filters={"name": ("in", list(position_types)), "role_profile": ("is", "set")},
+			fields=["name", "role_profile"],
+			as_list=True,
+		)
+	)
+
+
+def is_held_today(row) -> bool:
+	"""True when the position *row* has started and has not ended."""
+	date = getdate(today())
+	return (not row.start_date or getdate(row.start_date) <= date) and not has_ended(row)
+
+
+def has_ended(row) -> bool:
+	"""True when the position *row* ends today or ended before, as an end date set today means."""
+	return bool(row.end_date) and getdate(row.end_date) <= getdate(today())
+
+
+def get_open_profile_positions(person: Document) -> dict[str, str]:
+	"""{position type: role profile} of *person*'s positions that give a profile and have not ended."""
+	profiles = get_position_profiles({row.position for row in person.positions})
+	return {
+		row.position: profiles[row.position]
+		for row in person.positions
+		if row.position in profiles and not has_ended(row)
+	}
+
+
+def refuse_linking_a_holder(person: Document) -> None:
+	"""Refuse a user who is not a System Manager a login for *person* while a position of theirs gives a role
+	profile: a link, an invitation or a merge with a person who has a login."""
+	if SYSTEM_MANAGER in frappe.get_roles():
+		return
+	for position, profile in get_open_profile_positions(person).items():
+		frappe.throw(
+			_(
+				"Only a System Manager can link a login to a person who holds the position {0}, because the "
+				"position gives the login the role profile {1}."
+			).format(frappe.bold(position), frappe.bold(profile)),
+			frappe.PermissionError,
+		)
+
+
+def refuse_giving_a_role_profile(person: Document) -> None:
+	"""Person validate: refuse a user who is not a System Manager a save that gives *person*'s login a role
+	profile: a login link while they hold such a position, or such a position that this save starts or opens
+	again while they have a login."""
+	if not person.user or person.flags.ignore_permissions:
+		return
+	before = person.get_doc_before_save()
+	if not before or before.user != person.user:
+		refuse_linking_a_holder(person)
+		return
+	if SYSTEM_MANAGER in frappe.get_roles():
+		return
+
+	earlier = {row.name: row for row in before.positions}
+	profiles = get_open_profile_positions(person)
+	for row in person.positions:
+		old = earlier.get(row.name)
+		was_open = old and old.position == row.position and not has_ended(old)
+		if row.position in profiles and not has_ended(row) and not was_open:
+			frappe.throw(
+				_(
+					"Only a System Manager can give the position {0} to a person who has a login, because the "
+					"position gives the login the role profile {1}."
+				).format(frappe.bold(row.position), frappe.bold(profiles[row.position])),
+				frappe.PermissionError,
+			)
+
+
+def sync_role_profiles(person: Document, also_take: str | None = None) -> None:
+	"""Person on_update: give the login the profiles of the positions held today, and take the profiles of
+	the other positions the person has or had, and *also_take*. A login that this save unlinks loses them all."""
+	before = person.get_doc_before_save()
+	rows = [*person.positions, *(before.positions if before else [])]
+	profiles = get_position_profiles({row.position for row in rows})
+	had = {profiles[row.position] for row in rows if row.position in profiles} | {also_take} - {None}
+	if not had:
+		return
+	if before and before.user and before.user != person.user:
+		set_role_profiles(before.user, give=set(), take=had)
+	if person.user:
+		give = {
+			profiles[row.position]
+			for row in person.positions
+			if row.position in profiles and is_held_today(row)
+		}
+		set_role_profiles(person.user, give=give, take=had - give)
+
+
+def take_role_profiles(person: Document) -> None:
+	"""Person on_trash: take from the login the profiles that the person's positions gave."""
+	if person.user:
+		profiles = get_position_profiles({row.position for row in person.positions})
+		set_role_profiles(person.user, give=set(), take=set(profiles.values()))
+
+
+def sync_holders(position_type: str, previous_profile: str | None) -> None:
+	"""Position Type on_update: after its Role Profile changed, sync each holder's login and take
+	*previous_profile* from those who hold no other position that gives it."""
+	people = frappe.get_all(
+		"Cit Position",
+		filters={"parenttype": "Cit Person", "position": position_type},
+		pluck="parent",
+		distinct=True,
+	)
+	for name in people:
+		sync_role_profiles(frappe.get_doc("Cit Person", name), also_take=previous_profile)
+
+
+def sync_all_role_profiles() -> None:
+	"""Daily and after each migrate: sync the login of each person who has a position that gives a profile,
+	for the positions that started or ended by date since the last sync."""
+	# church-scope: a scheduled job over every church; each login gets only its own person's positions
+	Position = frappe.qb.DocType("Cit Position")
+	Person = frappe.qb.DocType("Cit Person")
+	PositionType = frappe.qb.DocType("Cit Position Type")
+	people = (
+		frappe.qb.from_(Position)
+		.join(Person)
+		.on(Person.name == Position.parent)
+		.join(PositionType)
+		.on(PositionType.name == Position.position)
+		.select(Person.name)
+		.distinct()
+		.where(Position.parenttype == "Cit Person")
+		.where(Coalesce(Person.user, "") != "")
+		.where(Coalesce(PositionType.role_profile, "") != "")
+		.run(pluck=True)
+	)
+	for name in people:
+		sync_role_profiles(frappe.get_doc("Cit Person", name))
+
+
+def set_role_profiles(user: str, give: set[str], take: set[str]) -> None:
+	"""Give *user* each profile in *give* and take each in *take*, saving the User only when that changes it.
+
+	A user whose roles come from profiles gets the profile. A user whose roles were given by hand, such as a
+	member who signed up or the setup wizard's first user, gets the profile's roles instead, because Frappe
+	drops every role outside the profiles when a user gets a first profile. Frappe also keeps the roles of a
+	user left with no profile, so those of the taken profiles go by hand.
+	"""
+	if user in ("Administrator", "Guest") or not frappe.db.exists("User", user):
+		return
+	doc = frappe.get_doc("User", user)
+	held = {row.role_profile for row in doc.role_profiles}
+	roles = {row.role for row in doc.roles}
+	if held:
+		doc.role_profiles = [row for row in doc.role_profiles if row.role_profile not in take]
+		for profile in sorted(give - held):
+			doc.append("role_profiles", {"role_profile": profile})
+	else:
+		doc.append_roles(*get_profile_roles(give))
+	if not doc.role_profiles:
+		taken_roles = get_profile_roles(take) - get_profile_roles(give)
+		doc.roles = [row for row in doc.roles if row.role not in taken_roles]
+
+	if {row.role_profile for row in doc.role_profiles} != held or {row.role for row in doc.roles} != roles:
+		doc.save(ignore_permissions=True)
+
+
+def get_profile_roles(profiles: set[str]) -> set[str]:
+	"""The roles of the role *profiles*."""
+	if not profiles:
+		return set()
+	return set(
+		frappe.get_all(
+			"Has Role", filters={"parenttype": "Role Profile", "parent": ("in", list(profiles))}, pluck="role"
+		)
+	)

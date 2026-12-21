@@ -22,6 +22,7 @@ from churchit.tests.helpers import (
 	forget_website_settings,
 	make_branch,
 	set_multi_church,
+	use_the_starter_church_name,
 )
 
 
@@ -144,6 +145,7 @@ class TestFileRoutes(FrappeTestCase):
 
 class TestBrandHtml(FrappeTestCase):
 	def test_church_name_fills_the_navbar_brand(self):
+		use_the_starter_church_name()
 		context = frappe._dict({})
 		update_website_context(context)
 		self.assertEqual(context.brand_html, f"<span>{DEFAULT_CHURCH_NAME}</span>")
