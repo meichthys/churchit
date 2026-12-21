@@ -691,6 +691,10 @@ msgstr "- <b>찬양 파일 가져오기</b>: 찬양 목록에서 <b>찬양 파�
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>가져온 시스템</b>과 <b>교인 ID</b>: 교인 가져오기에서 사용한 시스템 이름과 헌금자의 ID입니다. 스프레드시트에서 교인을 가져왔다면 가져온 시스템은 비워 두십시오."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr "- <b>가정 내</b>: 가족 구성원 표에 있는 관계에 따라, 가족의 다른 각 구성원과 이 교인과의 관계.<br>- <b>다른 사람에게 기록된 관계</b>: 이 교인과의 관계를 기록한 각 사람을 반대로 뒤집어 표시합니다. Noah가 Martha를 할머니로 기록하면, Martha에게 Noah는 손자로 표시됩니다."
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
 msgstr "- <b>비활성</b>: 교회가 더 이상 이 선교사를 후원하지 않습니다. 기록은 이력을 위해 남지만, 교회 요람, 웹사이트의 선교 페이지와 지도, 주보의 이 주의 선교사에서는 빠집니다."
@@ -980,6 +984,10 @@ msgstr "- <b>전화번호</b>: 저장하면 Churchit이 각 번호를 그 국가
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "- <b>작정 헌금</b>과 <b>헌금 내역서</b>: 교인이 드리기로 약속한 금액과 이미 드린 금액, 그리고 인쇄할 연간 내역서입니다(<a href=\"/desk/manual%3A-finances\">재정 매뉴얼</a> 참조)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>Position List</b>: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed."
+msgstr "- <b>직책 목록</b>: 장로나 재정 담당자 같은 교회 직책과 현재 각 직책을 맡고 있는 사람들입니다. 요람에 있는 사람 중 아무도 맡지 않은 직책은 표시되지 않습니다."
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>Prayer For</b>: the person that the request is for. Leave it blank for a general request, such as peace in the church. To pray for another kind of record, such as a Missionary, a Family or a Group, change <b>Prayer For Type</b> first."
 msgstr "- <b>기도 대상</b>: 요청의 대상인 교인입니다. 교회의 평안처럼 일반적인 요청이면 비워 두십시오. 선교사, 가족, 그룹 같은 다른 종류의 기록을 위해 기도하려면 먼저 <b>기도 대상 유형</b>을 바꾸십시오."
@@ -1173,8 +1181,8 @@ msgid "- <b>Show Email in the Member Directory</b>, and the same boxes for Phone
 msgstr "- <b>교인 요람에 이메일 표시</b>와 전화번호, 주소, 생일에 대한 같은 체크박스는 다른 교인이 교인 포털의 요람에서 볼 수 있는 내용을 정합니다. 새 교인은 교인 설정의 선택(<b>새 교인의 이메일 표시</b> 등)으로 시작합니다. 이메일, 전화번호, 생일은 표시되고 주소는 숨겨집니다. 카드나 첫 포털 로그인으로 추가된 사람은 직접 선택할 때까지 아무것도 공유하지 않습니다. 교인은 교인 포털에서 이 선택을 직접 변경합니다."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- <b>Show in Directory</b>: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked."
-msgstr "- <b>요람에 표시</b>: 인쇄된 교회 요람에 그룹의 구성원을 싣습니다. 요람의 그룹 목록과 그룹원 옵션이 체크되어 있을 때만 해당됩니다."
+msgid "- <b>Show in Directory</b>: lets the printed Church Directory name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private."
+msgstr "- <b>요람에 표시</b>: 인쇄된 교회 요람에 그룹의 구성원 이름을 싣습니다. 그룹 목록과 그룹원 옵션이 체크되어 있으면 그룹 아래에 구성원이 나열되고, 그룹 이름 옵션이 체크되어 있으면 각 구성원 아래에 그룹 이름이 표시됩니다. 구성원을 비공개로 두어야 하는 그룹은 체크하지 마십시오."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the module that you are in. The pages you use every day are at the top, and the others are in folders."
@@ -1517,6 +1525,10 @@ msgstr "- 모든 이메일 수신을 거부한 헌금자는 내역서 이메일�
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- 큰 메시지는 시간이 걸릴 수 있습니다. 허용된 시간이 지나도 발송 중이면 약 15분 후에 자동으로 이어서 보냅니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A leader never sees a case about themselves."
+msgstr "- 지도자는 자신에 관한 사례를 절대 볼 수 없습니다."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- 교인은 본인과 자신이 편집할 수 있는 자녀만 고를 수 있습니다. 성인이 같은 가정의 다른 성인도 고를 수 있게 하려면 체크인 설정에서 <b>성인이 같은 가정의 다른 성인을 사전 체크인할 수 있음</b>을 체크하십시오."
@@ -1545,6 +1557,10 @@ msgstr "- 그룹이 삭제되어도 본문은 그룹 정보를 그대로 가지�
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
 msgstr "- 누구나 교회 데이터를 복사해 아무 AI 도구에나 붙여 넣을 수 있습니다. 이를 막는 것은 교회의 정책뿐입니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A person who shares their email, phone or address but has none of their own shows the family's instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
+msgstr "- 이메일, 전화번호 또는 주소를 공유하지만 본인 것이 없는 사람은 가족의 <b>가정 전화번호와 이메일</b> 및 <b>집 주소</b>에서 가져온 가족의 것을 대신 보여 줍니다."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person with an API key, an OAuth token or a signed-in session can read and write through the REST API and Frappe's command line tool, whether AI is on or not. While AI is off, also untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>, so that no new app can register itself."
 msgstr "- API 키, OAuth 토큰 또는 로그인한 세션이 있는 사람은 AI가 켜져 있든 꺼져 있든 REST API와 Frappe의 명령줄 도구로 읽고 쓸 수 있습니다. AI가 꺼져 있는 동안에는 <b>OAuth Settings</b>에서 <b>Enable Dynamic Client Registration</b>의 체크도 해제하여, 새 앱이 스스로 등록할 수 없게 하십시오."
@@ -1556,6 +1572,10 @@ msgstr "- 가장 최근에 완료된 심방이 교인 양식의 <b>최근 심방
 #. Paragraph text in the Manual: People Workspace
 msgid "- A person's notes show in the Activity list at the bottom of their form, on the day each note records. Tick <b>Pinned</b> to keep a note at the top."
 msgstr "- 교인의 메모는 양식 아래쪽의 활동 목록에 각 메모가 기록한 날짜로 나옵니다. 메모를 맨 위에 두려면 <b>고정됨</b>을 체크하십시오."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgstr "- 직책 유형은 그 직책을 맡은 각 사람의 로그인에 직책이 열려 있는 동안 <b>역할 프로필</b>을 줄 수 있습니다. Pastor, Elder, Deacon 유형은 교회 권징을 줍니다(교회 권징 참조). 시스템 관리자만 역할 프로필을 설정하거나, 로그인이 있는 사람에게 그런 직책을 줄 수 있습니다."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A record with <b>Shared with All Churches</b> ticked, such as a sermon, appears on the pages of every church. The <a href=\"/desk/manual%3A-foundations\">Foundations manual</a> explains sharing."
@@ -1738,6 +1758,10 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit은 템플릿을 저장하고 잠시 후 첫 회차들을 만듭니다. 그 후 매일 <b>미리 만들 주 수</b>(처음에는 8)만큼 다음 회차들을 미리 만들어, 캘린더에 일찍 표시되게 합니다."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr "- Churchit은 사례를 열 수 없는 사용자를 @멘션하는 댓글을 거부합니다. 그래도 시스템 관리자는 ToDo 목록에서 사례의 각 배정과 그 댓글을 볼 수 있습니다."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes the names except the last name, the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
 msgstr "- Churchit은 성을 제외한 이름, 이메일, 전화번호, 주소, 편지, 사진, 건강 메모, 비상 연락처, 알레르기, 결혼기념일, 재능, 교회 필드, 포털 로그인, 가져온 ID를 지웁니다. 그 사람은 요람에서 숨겨지고 포털 로그인은 사용 중지됩니다."
 
@@ -1788,6 +1812,10 @@ msgstr "- 각 가족은 사진과 이름이 있는 하나의 항목입니다. �
 #. Paragraph text in the Manual: People Workspace
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- 가져온 각 교인의 출처는 가져오기이며, 가져온 시스템과 가져온 ID에 어디에서 왔는지 나옵니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr "- 각 구성원의 교인 양식에는 다른 구성원이 그 교인과 어떤 관계인지 표시됩니다(예: 대표 연락인의 아들에게는 아버지). 다른 가정과의 관계를 참조하십시오."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Each night, Churchit writes this week and counts last week again, so a late check-in or a late collection still counts. Members, groups and serving are counted on the day the record is written."
@@ -2049,6 +2077,10 @@ msgstr "- 이메일 주소가 없는 내역서는 인쇄하여 우편으로 보�
 msgid "- Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on event sign-ups are removed, also on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name."
 msgstr "- 그 사람에 관한 기록(신원 조회, 돌봄 요청, 상담 사례, 헌금 내역서, 봉사 배정 등)은 이력, 댓글, 첨부 파일을 잃습니다. 그 사람의 교인 메모, 환영 카드, 양식 응답, 그룹 가입 요청, 그 사람을 보호하는 인계 제한은 삭제됩니다. 진행 중인 후속 관리 카드는 종결됩니다. 행사 신청에 남긴 답변과 입력한 정보는 지워지며, 그 사람의 이메일 주소 중 하나로 한 게스트 신청도 마찬가지입니다. 성별은 알 수 없음이 되고, 가족 이름에서 그 사람의 이름이 빠집니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- Remove Personal Data keeps the case but deletes its comments and attachments."
+msgstr "- 개인 정보 삭제는 사례는 남기고 그 사례의 댓글과 첨부 파일만 삭제합니다."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Reports for a date range include all of the last day, so a gift at 11:59 PM on the last day counts."
 msgstr "- 기간을 지정한 보고서는 마지막 날 전체를 포함하므로, 마지막 날 오후 11:59의 헌금도 계산됩니다."
@@ -2258,8 +2290,8 @@ msgid "- The portal login moves to the kept record when it has none. The kept pe
 msgstr "- 남길 기록에 포털 로그인이 없으면 포털 로그인이 그 기록으로 옮겨집니다. 남길 사람은 자기 가족에 그대로 있으며, 가족이 없으면 삭제되는 기록의 가족에 들어갑니다."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- 대표 연락인과 그 배우자는 교인의 배우자 필드에 따라 남편과 아내로 표시됩니다. 관계가 없는 구성원의 배우자는 그 구성원을 기준으로 관계를 얻습니다. 예를 들어 아들의 아내는 며느리가 됩니다."
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The public church calendar shows the rooms of an Event's approved bookings."
@@ -2421,6 +2453,10 @@ msgstr "- 사용, 유형 적용, 긴급도 사용, 이메일 초안 작성은 �
 msgid "- When <b>Email Before a Planned Visit</b> is on under Reminders in <b>People Settings</b>, a Planned or Scheduled visit emails the visitor and the Church Managers before the visit. <b>Days Before the Visit</b> sets when (1 day at first)."
 msgstr "- <b>교인 설정</b>의 미리 알림에서 <b>계획된 심방 전에 이메일 보내기</b>가 켜져 있으면, 상태가 계획됨 또는 예약됨인 심방마다 심방 전에 심방자와 교회 관리자에게 이메일이 발송됩니다. <b>심방 전 일수</b>로 시점을 정합니다(처음에는 1일)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- When AI is turned on (see <a href=\"/desk/manual%3A-foundations\">AI and your church's data</a>), Churchit's AI features send cases only to a local or zero retention model, and Flow knowledge does not read them."
+msgstr "- AI를 켜면(<a href=\"/desk/manual%3A-foundations\">AI와 교회 데이터</a> 참조), Churchit의 AI 기능은 사례를 로컬 모델이나 데이터 보관이 없는 모델에만 보내며, Flow 지식은 사례를 읽지 않습니다."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- When a form asks for an Event, such as a Bulletin or a Collection, the list shows the events from today on first, then the past ones."
 msgstr "- 주보나 헌금 집계처럼 행사를 입력하는 양식에서는, 목록에 오늘 이후의 행사가 먼저 나오고 그다음 지난 행사가 나옵니다."
@@ -2498,8 +2534,8 @@ msgid "- When you add or change an address, Churchit sends the address text, nev
 msgstr "- 주소를 추가하거나 바꾸면 Churchit은 이름은 절대 보내지 않고 주소 텍스트만 OpenStreetMap 검색 서비스로 보내며, 몇 초 안에 위치를 채웁니다. 서비스가 주소를 찾지 못하면 지도에 나오지 않습니다. 주소를 고치고 다시 저장하십시오."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- 대표 연락인을 바꾸면 가족 이름이 바뀌고, 각 관계가 새 대표 연락인과의 관계로 바뀝니다. Churchit이 알아낼 수 없는 관계는 지워지며, 직접 설정해야 할 구성원의 이름이 메시지로 나옵니다."
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you give a Married person a spouse, the spouse is linked back as Married and gets the same Wedding life event, with its date, location and officiant. The couple shares one family: if only one has a family, the other joins it. If neither has one, Churchit makes a family named after the person you save."
@@ -2548,6 +2584,10 @@ msgstr "- 후속 조치 필요가 체크되어 있으면, 양식의 <b>후속 �
 #. Paragraph text in the Manual: People Workspace
 msgid "- With more than one church, a family belongs to the church of its Primary Contact."
 msgstr "- 교회가 둘 이상이면 가족은 대표 연락인의 교회에 속합니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- With more than one church, leaders see only the cases of their own churches, and only the person's church can open a case for them."
+msgstr "- 교회가 둘 이상이면 지도자는 자기 교회의 사례만 보며, 그 사람이 속한 교회만 그 사람의 사례를 열 수 있습니다."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- With more than one church, the Calendar of a church with published branch churches offers <b>Include branch churches</b>."
@@ -2727,6 +2767,10 @@ msgstr "1. 키오스크 기기용 사용자를 추가하고 <b>교회 체크인 
 msgid "1. Add a row and fill in the <b>Date Received</b>."
 msgstr "1. 행을 추가하고 <b>받은 날짜</b>를 입력하십시오."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Add a row to <b>Steps</b> for each meeting with the person: the <b>Date</b>, the <b>Stage</b> and <b>Who Was There</b>.<br>2. Open the row to write the <b>Notes</b>.<br>3. Save. The case shows the <b>Stage</b> of its latest step."
+msgstr "1. 그 사람과 만날 때마다 <b>단계</b>에 행을 추가하고 <b>날짜</b>, <b>진행 단계</b>, <b>참석자</b>를 입력하십시오.<br>2. 행을 열어 <b>메모</b>를 쓰십시오.<br>3. 저장하십시오. 사례에는 가장 최근 단계의 <b>진행 단계</b>가 표시됩니다."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Add an Alms Request with the <b>Recipient</b> (a person or a family), the <b>Amount</b> and the need. With more than one church, the <b>Requester</b> must be a person of your church."
 msgstr "1. <b>대상자</b>(교인 또는 가족), <b>금액</b>, 필요한 내용을 넣어 구제 요청을 추가하십시오. 교회가 둘 이상이면 <b>요청자</b>는 우리 교회 교인이어야 합니다."
@@ -2824,8 +2868,8 @@ msgid "1. Open <b>Care Requests</b> and click <b>Add Care Request</b>.<br>2. Pic
 msgstr "1. <b>돌봄 요청</b>을 열고 <b>돌봄 요청 추가</b>를 클릭하십시오.<br>2. 요청 대상인 <b>교인</b>을 고르십시오. <b>돌봄 담당자</b>는 그 교인의 돌봄 배정에서 채워집니다(아래 참조). 변경할 수 있습니다.<br>3. 식사 지원이나 병원 심방 같은 <b>유형</b>과 <b>긴급도</b>를 선택하십시오. 돌봄 요청 유형은 더 추가할 수 있습니다.<br>4. 필요한 내용을 적고 저장하십시오."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
-msgstr "1. 교인 사이드바에서 <b>교회 요람</b>을 여십시오.<br>2. 옵션을 선택하십시오(아래 참조). 선택할 때마다 미리 보기가 업데이트됩니다.<br>3. <b>요람 인쇄</b>를 클릭하면 요람이 PDF로 열립니다. 거기서 인쇄하십시오."
+msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
+msgstr "1. 교인 사이드바에서 <b>교회 요람</b>을 여십시오.<br>2. 옵션을 선택하십시오(아래 참조). 옵션에 포인터를 올려 두면 그 옵션이 하는 일을 볼 수 있습니다. 선택할 때마다 미리 보기가 업데이트됩니다.<br>3. <b>요람 인쇄</b>를 클릭하면 요람이 PDF로 열립니다. 거기서 인쇄하십시오."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open <b>Church Emails</b> and click <b>Add Church Email</b>. You can also open a <a href=\"/desk/manual%3A-people\">Group</a> and click <b>Actions</b>, then <b>Send Church Email</b>, or tick people in the <a href=\"/desk/manual%3A-people\">Person</a> list and click <b>Actions</b>, then <b>New Church Email</b>."
@@ -2846,6 +2890,10 @@ msgstr "1. 데이터 폴더에서 <b>연락처 확인</b>을 열고 <b>연락처
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Customize Form</b> and choose Person or Family.<br>2. Find the row <b>Church Fields</b> at the end of the fields table, and add the new field below it. Do not tick <b>Mandatory</b>: Churchit adds people from cards, imports and the member portal without church fields.<br>3. To show a Person field only to Church Managers, Church People Editors and check-in users, set its <b>Perm Level</b> to 1. Do not set a Perm Level on a Family field: nobody could see it.<br>4. Click <b>Update</b>."
 msgstr "1. <b>양식 사용자 정의</b>를 열고 교인 또는 가족을 선택하십시오.<br>2. 필드 표의 끝에서 <b>교회 필드</b> 행을 찾아 그 아래에 새 필드를 추가하십시오. <b>필수</b>는 체크하지 마십시오: Churchit은 카드, 가져오기, 교인 포털에서 교회 필드 없이 교인을 추가합니다.<br>3. 교인 필드를 교회 관리자, 교회 교인 편집자, 체크인 사용자에게만 보이게 하려면 그 필드의 <b>권한 수준</b>을 1로 설정하십시오. 가족 필드에는 권한 수준을 설정하지 마십시오: 아무도 그 필드를 볼 수 없게 됩니다.<br>4. <b>업데이트</b>를 클릭하십시오."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>Add Discipline Case</b>.<br>2. Pick the <b>Person</b>.<br>3. In <b>Summary</b>, write the concern in a few factual words.<br>4. Save."
+msgstr "1. <b>권징 사례</b>(교인 등록 폴더에 있음)를 열고 <b>권징 사례 추가</b>를 클릭하십시오.<br>2. <b>교인</b>을 고르십시오.<br>3. <b>요약</b>에 우려하는 내용을 사실만 간단히 쓰십시오.<br>4. 저장하십시오."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it is not at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -2978,6 +3026,10 @@ msgstr "1. 단계마다 스마트 목록을 저장하십시오(예: 그룹 수�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Set <b>DocType</b> to the record to send, such as Person or Connection Card, and <b>Doc Event</b> to when it goes, such as after_insert for a new record."
 msgstr "1. <b>문서 유형</b>을 교인이나 환영 카드처럼 보낼 기록으로 설정하고, <b>Doc Event</b>를 보낼 시점으로 설정하십시오. 예를 들어 새 기록이면 after_insert입니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Set the <b>Status</b>: <b>Restored</b> when the person repents, <b>Removed from Membership</b> when the church removes them, or <b>Closed</b> when the case ends in another way.<br>2. Fill in the <b>End Date</b>.<br>3. Save."
+msgstr "1. <b>상태</b>를 정하십시오. 그 사람이 회개하면 <b>복원됨</b>, 교회가 제명하면 <b>교인 등록에서 제외</b>, 그 밖의 방법으로 사례가 끝나면 <b>종결</b>입니다.<br>2. <b>종료일</b>을 입력하십시오.<br>3. 저장하십시오."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.<br>2. Click <b>Open</b> beside a task. A new task opens in a new tab, filled in and not saved.<br>3. Check it, change what you want and save. Then assign it to a person (see Tasks)."
@@ -3587,8 +3639,8 @@ msgid "<b>Churches in the EU or the UK.</b> Church records can show religious be
 msgstr "<b>EU 또는 영국의 교회.</b> 교회 기록은 종교적 신념을 드러낼 수 있으며, 법은 이를 특별히 보호합니다. 개인 정보를 보내기 전에 제공업체의 DPA에 서명하고, 먼저 데이터 보호 영향 평가(DPIA)가 필요한지 데이터 보호 자문가에게 물어보십시오."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each person's primary phone and email.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
-msgstr "<b>연락처 정보</b>(처음에는 모두 켜짐)<br>- <b>전화번호</b>와 <b>이메일</b>: 각 사람의 기본 전화번호와 이메일.<br>- <b>주소</b>: 각 가족의 기본 주소. 자신의 기본 주소가 다른 구성원은 이름 아래에 그 주소가 표시됩니다."
+msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. A member whose own primary phone or email differs shows it under their name.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
+msgstr "<b>연락처 정보</b>(처음에는 모두 켜짐)<br>- <b>전화번호</b>와 <b>이메일</b>: 가족의 가정 전화번호와 이메일에서 가져온 각 가족의 기본 전화번호와 이메일. 자신의 기본 전화번호나 이메일이 다른 구성원은 이름 아래에 그것이 표시됩니다.<br>- <b>주소</b>: 각 가족의 기본 주소. 자신의 기본 주소가 다른 구성원은 이름 아래에 그 주소가 표시됩니다."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<b>Copy</b> puts an answer on the clipboard. The AI does not write a sermon or a prayer. Where Christian traditions differ, the questions show the main views fairly, and the AI adds no teaching that the sermon does not give. Verse text in an answer comes from your church's free default translation, never from the AI. Read each answer against your own teaching."
@@ -3669,6 +3721,10 @@ msgstr "<b>게스트와 교인 기록.</b> 게스트의 신청에는 처음에 �
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>인원수</b>는 이름이 기록되었든 아니든 그 장소에 있는 사람의 수입니다(체크인 스테이션의 인원수 참조)."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr "<b>가정 정보.</b> 각 표 아래에 양식이 그 사람의 가족의 이메일, 전화번호, 주소를 가족으로 가는 링크와 함께 보여 줍니다. 가족에서 바꾸십시오. 자기 주소가 없는 사람은 가정 주소를 사용합니다. 요람, 카드 주소록, 우편 라벨, 연락처 확인 카드, <b>Member Profile Card</b>가 그 주소를 보여 줍니다."
 
 #. Paragraph text in the Help Workspace
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -3783,8 +3839,8 @@ msgid "<b>Shared emails and phones.</b> When two people really use the same emai
 msgstr "<b>공유 이메일과 전화번호.</b> 두 사람이 실제로 같은 이메일이나 전화번호를 쓰는 경우(예: 부부가 함께 쓰는 이메일, 부모의 전화를 쓰는 자녀), 두 사람 모두에게 입력하십시오. 소유자의 행에서는 <b>공유 출처</b>를 비워 두십시오. 소유자는 보통 그 이메일이나 전화번호로 교인 포털에 로그인하는 사람입니다. 나머지 사람의 행에서는 공유 출처를 소유자로 설정하십시오. 가족 기록에는 공유 출처 없이 구성원의 이메일이나 전화번호를 쓸 수 있습니다."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
-msgstr "<b>표시</b><br>- <b>사진</b>: 사진을 표시합니다.<br>- <b>직책</b>: 각 교인이 현재 맡고 있는 교회 직책을 표시합니다.<br>- <b>교인 구분</b>(처음에 켜짐): 등록 교인, 방문자처럼 각 교인이 교회와 어떻게 연결되어 있는지 표시합니다.<br>- <b>가족 관계</b>(처음에 켜짐): 아내, 아들처럼 가족 안에서 각 교인의 관계를 표시합니다."
+msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Group Names</b>: shows the groups each person belongs to, on a row under their name. Only active groups with <b>Show in Directory</b> ticked are named.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
+msgstr "<b>표시</b><br>- <b>사진</b>: 사진을 표시합니다.<br>- <b>직책</b>: 각 교인이 현재 맡고 있는 교회 직책을 표시합니다.<br>- <b>그룹 이름</b>: 각 교인이 속한 그룹을 이름 아래 한 줄에 표시합니다. <b>요람에 표시</b>가 체크된 활성 그룹만 표시됩니다.<br>- <b>교인 구분</b>(처음에 켜짐): 등록 교인, 방문자처럼 각 교인이 교회와 어떻게 연결되어 있는지 표시합니다.<br>- <b>가족 관계</b>(처음에 켜짐): 아내, 아들처럼 가족 안에서 각 교인의 관계를 표시합니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<b>Sign in to Churchit with another account</b>, such as Google, Keycloak or Authentik:"
@@ -4067,8 +4123,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/care-requests-light.webp?v=2d359d39\" alt=\"요청됨, 분류됨, 진행 중에 요청이 하나씩 있는 돌봄 보드\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/care-requests-dark.webp?v=1522c355\" alt=\"요청됨, 분류됨, 진행 중에 요청이 하나씩 있는 돌봄 보드\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=8cca979d\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=9cbc77a1\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
@@ -4442,6 +4498,10 @@ msgstr "<span class=\"h2\">🔖성경 구절</span>"
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗다른 시스템으로 기록 보내기</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🕊️Church Discipline</span>"
+msgstr "<span class=\"h2\">🕊️교회 권징</span>"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h2\">🖥️Presentations</span>"
 msgstr "<span class=\"h2\">🖥️프레젠테이션</span>"
@@ -4787,6 +4847,10 @@ msgstr "<span class=\"h3\">Flow의 Churchit 에이전트</span>"
 msgid "<span class=\"h3\">Churchit's rules for AI apps</span>"
 msgstr "<span class=\"h3\">AI 앱에 대한 Churchit의 규칙</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Close a case</span>"
+msgstr "<span class=\"h3\">사례 종결하기</span>"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"h3\">Colors and look</span>"
 msgstr "<span class=\"h3\">색상과 모양</span>"
@@ -4934,6 +4998,10 @@ msgstr "<span class=\"h3\">게스트의 헌금</span>"
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Give links and QR codes</span>"
 msgstr "<span class=\"h3\">헌금 링크와 QR 코드</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Give the leaders access</span>"
+msgstr "<span class=\"h3\">지도자에게 접근 권한 주기</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Giving reports</span>"
@@ -5163,6 +5231,10 @@ msgstr "<span class=\"h3\">듣는 사람을 위한 노트</span>"
 msgid "<span class=\"h3\">On the website</span>"
 msgstr "<span class=\"h3\">웹사이트에서</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Open a case</span>"
+msgstr "<span class=\"h3\">사례 열기</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Open an event for sign-ups</span>"
 msgstr "<span class=\"h3\">행사 신청 열기</span>"
@@ -5315,6 +5387,10 @@ msgstr "<span class=\"h3\">환불 기록</span>"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h3\">Record an answer</span>"
 msgstr "<span class=\"h3\">답변 기록</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Record each step</span>"
+msgstr "<span class=\"h3\">단계마다 기록하기</span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Rehearsal media</span>"
@@ -5773,6 +5849,10 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">교인 삭제</span><br>교인 삭제는 다릅니다. 교인을 삭제하면 그 교인이 가족과 배우자에서 빠지고, 다른 사람이 그 교인과 맺은 관계가 삭제되며, 교인 등록 이력도 삭제되므로 교인 등록 변동 보고서에서도 빠집니다. 누군가 자기 정보를 지워 달라고 요청하면 개인 정보 삭제를 사용하고, 중복 기록에는 병합을 사용하십시오."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case keeps no change history, so a deleted note or case is gone for good. Cases do not show on the person's timeline or in search. An AI app that a leader connects can read the cases, as the leader can.<br>In a comment, @mention only other leaders: a mention sends the comment to that user, also by email. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">사례를 비공개로 지키십시오</span><br>소문이 아닌 사실만, 지도자에게 필요한 내용만 쓰십시오. 사례에는 변경 이력이 남지 않으므로 삭제한 메모나 사례는 영영 사라집니다. 사례는 그 사람의 타임라인이나 검색에 나타나지 않습니다. 지도자가 연결한 AI 앱은 지도자와 같이 사례를 읽을 수 있습니다.<br>댓글에서는 다른 지도자만 @로 언급하십시오. 언급하면 그 사용자에게 댓글이 전달되며, 이메일로도 보내집니다. 사례에 첨부하는 파일은 비공개여야 합니다."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You cannot undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">두 교인 병합</span><br>병합은 되돌릴 수 없습니다. 제거된 기록은 영구히 삭제됩니다."
 
@@ -5868,6 +5948,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">예시</span><br>매�
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Each fall, the church secretary prints a directory booklet for the members. She ticks Members Only, Photos and Hide Non Active People, adds the Birthday List and the Notes Page, and ticks Booklet and Page Numbers. She prints the PDF double-sided, folds the sheets in half and staples them."
 msgstr "<span class=\"manual-callout manual-callout-note\">예시</span><br>매년 가을, 교회 사무 간사는 등록 교인에게 줄 요람 소책자를 인쇄합니다. 교인 전용, 사진, 비활성 교인 숨기기에 체크하고, 생일 목록과 메모 페이지를 추가하고, 소책자와 쪽 번호에 체크합니다. PDF를 양면으로 인쇄하여 종이를 반으로 접고 스테이플러로 찍습니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Elder Brown hears that Tom, a member, has left his family. He meets Tom alone and opens a case with a Private Conversation step. Tom does not listen, so a month later Elder Brown goes back with two other elders and adds a With Witnesses step. Tom repents, the elders add a Restoration step, and they set the Status to Restored."
+msgstr "<span class=\"manual-callout manual-callout-note\">예시</span><br>브라운 장로는 교인 톰이 가정을 떠났다는 소식을 듣습니다. 장로는 톰을 혼자 만나고, 개인 대화 단계를 넣어 사례를 엽니다. 톰이 듣지 않자 한 달 뒤 브라운 장로는 다른 장로 두 명과 함께 다시 찾아가 증인 동반 단계를 추가합니다. 톰이 회개하자 장로들은 회복 단계를 추가하고 상태를 복원됨으로 정합니다."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>First Church already has a website made by a designer. It wants Churchit only for the member portal, online giving and the calendar. It ticks Turn Off the Public Website and puts links to /give and /calendar on its own website. Members who follow those links sign in once."
@@ -6155,8 +6239,12 @@ msgid "<table class=\"manual-table\"><tr><th>Purpose</th><th>Used for</th></tr><
 msgstr "<table class=\"manual-table\"><tr><th>목적</th><th>사용처</th></tr><tr><td><b>교회 뉴스</b></td><td>새 교회 이메일.</td></tr><tr><td><b>그룹 메시지</b></td><td>그룹에서 보낸 교회 이메일.</td></tr><tr><td><b>어린이 안전</b></td><td>체크인 스테이션에서 부모에게 보내는 호출.</td></tr><tr><td><b>행사 신청</b></td><td>행사 신청 안내 알림.</td></tr><tr><td><b>봉사</b></td><td>사역팀 요청과 안내 알림. 사역팀 문자는 봉사에 대한 문자 동의가 있는 교인만 받지만, 사역팀 이메일은 봉사를 요청받은 모든 사람에게 갑니다.</td></tr></table>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>역할 프로필</th><th>주는 권한</th></tr><tr><td><b>교회 직원</b></td><td>교인, 행사, 그룹, 사역을 조회하고, 게시된 회의록을 읽고, 자신의 기도 요청, 신청, 장소 예약을 관리합니다.</td></tr><tr><td><b>교회 사무실</b></td><td>교인, 가족, 그룹, 교인 이명도 추가하고 변경합니다(교회 교인 편집자 역할).</td></tr><tr><td><b>교회 돌봄팀</b></td><td>돌봄, 상담, 심방, 신원 조회, 기도 요청과 구제 요청도 처리합니다(교회 목양 역할).</td></tr><tr><td><b>교회 회계</b></td><td>헌금 집계, 지출, 기금, 예산, 헌금 내역서도 처리합니다(교회 재정 역할).</td></tr><tr><td><b>교회 체크인 봉사자</b></td><td><a href=\"/desk/manual%3A-ministries\">체크인 스테이션</a>만 사용합니다.</td></tr><tr><td><b>교회 후속 관리팀</b></td><td>후속 관리 카드만 다룹니다.</td></tr><tr><td><b>지교회 관리자</b></td><td>한 지교회의 모든 것을 다루지만, 웹사이트와 공유 보고서 및 대시보드는 제외됩니다.</td></tr><tr><td><b>교회 관리자</b></td><td>설정을 포함한 모든 것을 다룹니다.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Discipline</b></td><td>Opens Discipline Cases only. The pastor, the elders and the deacons get it from their positions.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings, but not Discipline Cases.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>역할 프로필</th><th>주는 권한</th></tr><tr><td><b>교회 직원</b></td><td>교인, 행사, 그룹, 사역을 조회하고, 게시된 회의록을 읽고, 자신의 기도 요청, 신청, 장소 예약을 관리합니다.</td></tr><tr><td><b>교회 사무실</b></td><td>교인, 가족, 그룹, 교인 이명도 추가하고 변경합니다(교회 교인 편집자 역할).</td></tr><tr><td><b>교회 돌봄팀</b></td><td>돌봄, 상담, 심방, 신원 조회, 기도 요청과 구제 요청도 처리합니다(교회 목양 역할).</td></tr><tr><td><b>교회 회계</b></td><td>헌금 집계, 지출, 기금, 예산, 헌금 내역서도 처리합니다(교회 재정 역할).</td></tr><tr><td><b>교회 체크인 봉사자</b></td><td><a href=\"/desk/manual%3A-ministries\">체크인 스테이션</a>만 사용합니다.</td></tr><tr><td><b>교회 후속 관리팀</b></td><td>후속 관리 카드만 다룹니다.</td></tr><tr><td><b>교회 권징</b></td><td>권징 사례만 엽니다. 목사, 장로, 집사는 자신의 직책을 통해 이 프로필을 받습니다.</td></tr><tr><td><b>지교회 관리자</b></td><td>한 지교회의 모든 것을 다루지만, 웹사이트와 공유 보고서 및 대시보드는 제외됩니다.</td></tr><tr><td><b>교회 관리자</b></td><td>설정을 포함한 모든 것을 다루지만, 권징 사례는 제외됩니다.</td></tr></table>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>진행 단계</th><th>뜻</th></tr><tr><td><b>개인 대화</b></td><td>한 사람이 상대와 단둘이 이야기합니다(마태복음 18:15).</td></tr><tr><td><b>증인 동반</b></td><td>한두 사람이 함께 갑니다(마태복음 18:16).</td></tr><tr><td><b>교회 앞에 알림</b></td><td>지도자들이 그 일을 교회에 알립니다(마태복음 18:17).</td></tr><tr><td><b>회복</b></td><td>그 사람이 회개하고 교회가 다시 받아들입니다(고린도후서 2:6-8).</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up waits for approval or for payment, and holds its places meanwhile.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up waits for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6289,6 +6377,10 @@ msgstr "상담 사례는 한 사람과의 목양 상담에 관한 비밀 보장 
 #. Description of the Onboarding Step 'Counseling Cases'
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
 msgstr "상담 사례는 상담을 받는 사람, 상담자, 각 회기의 메모를 담은 비공개 파일입니다. 교회 목양, 교회 관리자, 시스템 관리자 사용자만 열 수 있으므로, 관리자가 공유하지 않는 한 다른 직원, 교인, 봉사자에게는 보이지 않습니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A Discipline Case is a confidential record of church discipline with one person, step by step as Jesus teaches in Matthew 18:15-17. Its aim is to restore the person (Galatians 6:1). Only the leaders that you give the Church Discipline role, such as the pastor, the elders and the deacons, can see or change cases. Church Manager, office and care team users cannot open them."
+msgstr "권징 사례는 마태복음 18:15-17에서 예수님이 가르치신 대로, 한 사람에 대한 교회 권징을 단계별로 기록하는 비공개 기록입니다. 그 목적은 그 사람을 회복시키는 것입니다(갈라디아서 6:1). 목사, 장로, 집사처럼 교회 권징 역할을 받은 지도자만 사례를 보거나 바꿀 수 있습니다. 교회 관리자, 사무실, 돌봄팀 사용자는 사례를 열 수 없습니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
@@ -6594,6 +6686,10 @@ msgstr "통과한 신원 조회가 만료일이 지나면 만료됨으로 표시
 #. Description of a DocType
 msgid "A collection of people with a related purpose (e.g. Sunday School class, ministry, small group, committee, etc.)"
 msgstr "관련된 목적을 가진 사람들의 모임입니다(예: 주일학교 반, 사역, 소그룹, 위원회 등)."
+
+#. Description of a DocType
+msgid "A confidential record of church discipline with one person, step by step as in Matthew 18:15-17. Only users with the Church Discipline role can open it."
+msgstr "한 사람에 대한 교회 권징을 마태복음 18:15-17처럼 단계별로 기록하는 비공개 기록입니다. 교회 권징 역할이 있는 사용자만 열 수 있습니다."
 
 #. Description of a DocType
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
@@ -7533,6 +7629,7 @@ msgstr "회계"
 
 #. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Settings'
+#. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "감사 문구"
@@ -7587,6 +7684,10 @@ msgstr "활성 등록 교인"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Send To' (Select) field in DocType 'Cit Email'
@@ -7966,10 +8067,31 @@ msgstr "주소 복사됨"
 msgid "Adds a Death life event."
 msgstr "사망 생애 기록을 추가합니다."
 
+msgid "Adds a lined page for handwritten notes."
+msgstr "손으로 쓰는 메모를 위한 줄 쳐진 페이지를 추가합니다."
+
+msgid "Adds a list of birthdays near the end, in calendar order."
+msgstr "끝부분에 생일 목록을 달력 순서대로 추가합니다."
+
+msgid "Adds a list of the active groups, with each name and description."
+msgstr "활성 그룹의 목록을 각 그룹의 이름과 설명과 함께 추가합니다."
+
+msgid "Adds a list of the church positions, with the people who hold each one today."
+msgstr "교회 직책의 목록을 현재 각 직책을 맡고 있는 사람들과 함께 추가합니다."
+
+msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
+msgstr "끝부분에 결혼기념일 목록을 추가합니다. 부부는 John & Mary Smith처럼 한 줄에 함께 나옵니다."
+
+msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
+msgstr "현재 선교사와 그 대상 교인의 페이지를 추가하며, 이들은 가족 페이지에서 빠집니다. 보안 선교사는 국가, 이메일, 웹사이트가 표시되지 않습니다."
+
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "행사 순서에 있는 설교의 설교 노트를 세 번째 장으로 추가합니다. 두 번 인쇄되므로 잘라서 반 페이지 속지 두 장으로 쓸 수 있습니다."
+
+msgid "Adds an empty last page, so nothing prints on the back cover."
+msgstr "마지막에 빈 페이지를 추가하여 뒤표지에 아무것도 인쇄되지 않게 합니다."
 
 #. Description of the 'Enable Multi-Church' (Check) field in DocType 'Cit
 #. Features'
@@ -8423,12 +8545,14 @@ msgstr "긴급 요청은 기도 목록과 주보에서 맨 먼저 나오고, 이
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries"
 msgstr "결혼기념일"
 
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries For"
 msgstr "결혼기념일 대상"
@@ -8526,6 +8650,7 @@ msgstr "응답일 이후"
 #. Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Room Booking'
+#. Label of the section_break_answers (Section Break) field in DocType 'Cit
 #. Form Response'
 #. Label of the answers (Table) field in DocType 'Cit Form Response'
 #. Label of a field in the form Web Form
@@ -9161,6 +9286,7 @@ msgstr "은행 대조 보고서"
 
 #. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Settings'
+#. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Wording'
 msgid "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off."
 msgstr "계좌 이체, 자동 이체 또는 우편 발송 정보. 헌금하기 페이지는 온라인 헌금이 꺼져 있어도 이 텍스트를 양식 아래에 표시합니다."
@@ -9204,6 +9330,11 @@ msgstr "AI를 켜기 전에"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Before staff use AI, a Church Manager or a System Manager can try the church's AI models with made-up data. On a site with Flow, click <b>Check the Models</b> in the Model Check part of AI Settings."
 msgstr "직원이 AI를 사용하기 전에, 교회 관리자나 시스템 관리자는 가상의 데이터로 교회의 AI 모델을 시험해 볼 수 있습니다. Flow가 있는 사이트에서 AI 설정의 모델 점검 부분에 있는 <b>모델 확인</b>을 클릭하십시오."
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Before the Church"
+msgstr "교회 앞에 알림"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until then, the form says so at the top."
@@ -9326,6 +9457,7 @@ msgstr "생일"
 
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Birthdays For"
 msgstr "생일 대상"
@@ -10403,6 +10535,10 @@ msgstr "교회 요람"
 msgid "Church Directory Report"
 msgstr "교회 요람 보고서"
 
+#. Name of a role
+msgid "Church Discipline"
+msgstr "교회 권징"
+
 msgid "Church Donation"
 msgstr "교회 헌금"
 
@@ -10457,6 +10593,7 @@ msgstr "교회 연혁 제목"
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Church Image"
 msgstr "교회 이미지"
@@ -10475,6 +10612,7 @@ msgstr "교회 소개"
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
@@ -10620,6 +10758,7 @@ msgstr "교회 사용자"
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
 msgid "Church Verse"
@@ -11057,6 +11196,14 @@ msgstr "상담 사례"
 #. Name of a DocType
 msgid "Cit Counseling Session"
 msgstr "상담 회기"
+
+#. Name of a DocType
+msgid "Cit Discipline Case"
+msgstr "권징 사례"
+
+#. Name of a DocType
+msgid "Cit Discipline Step"
+msgstr "교회 권징 단계"
 
 #. Name of a DocType
 msgid "Cit Donation"
@@ -11957,6 +12104,7 @@ msgstr "연락처 정보"
 #. Bulletin'
 #. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
@@ -12597,6 +12745,7 @@ msgstr "필요한 내용을 한두 문장으로 설명하십시오."
 #. Label of the description (Small Text) field in DocType 'Cit Event Schedule'
 #. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Item'
+#. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Selection'
 #. Label of the description (Small Text) field in DocType 'Cit Event Type'
 #. Label of the description (Text Editor) field in DocType 'Cit Ministry'
@@ -12611,8 +12760,10 @@ msgstr "필요한 내용을 한두 문장으로 설명하십시오."
 #. Label of the description (Small Text) field in DocType 'Cit Room Setup'
 #. Label of the description (Small Text) field in DocType 'Cit Address Type'
 #. Label of the description (Small Text) field in DocType 'Cit Background Check
+#. Type'
 #. Label of the description (Text) field in DocType 'Cit Care Request'
 #. Label of the description (Small Text) field in DocType 'Cit Care Request
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Connection Card
 #. Interest'
 #. Label of the description (Small Text) field in DocType 'Cit Email Type'
@@ -12631,6 +12782,7 @@ msgstr "필요한 내용을 한두 문장으로 설명하십시오."
 #. Label of the description (Small Text) field in DocType 'Cit Note Category'
 #. Label of the description (Small Text) field in DocType 'Cit Pathway'
 #. Label of the description (Small Text) field in DocType 'Cit Person Relation
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Phone Type'
 #. Label of the description (Small Text) field in DocType 'Cit Position Type'
 #. Label of the description (Small Text) field in DocType 'Cit Skill'
@@ -12715,6 +12867,10 @@ msgstr "요람"
 msgid "Directory and Portal"
 msgstr "요람 및 포털"
 
+#. Label of a Sidebar Item
+msgid "Discipline Cases"
+msgstr "권징 사례"
+
 #. Label of the discount (Currency) field in DocType 'Cit Event Sign-Up'
 msgid "Discount"
 msgstr "할인"
@@ -12767,13 +12923,14 @@ msgid ""
 "Do not use the Administrator user for daily work. Keep it for setting up and for repairs. Make a separate user for each leader or staff member.\n"
 "\n"
 "The tour asks for the email address and name, and then for a role profile. The role profile sets what the user may do:\n"
-"- Church Manager: everything, including settings. Best for church leaders.\n"
+"- Church Manager: everything, including settings, but not Discipline Cases. Best for church leaders.\n"
 "- Church Staff: reads people, groups and events, and changes only the records they add.\n"
 "- Church Office: day-to-day work with people, groups and events.\n"
 "- Church Treasurer: giving, expenses and funds.\n"
 "- Church Care Team: care, counseling and visits.\n"
 "- Church Check-In Volunteer: the check-in station only.\n"
 "- Church Follow-up Team: only the follow-up cards given to them.\n"
+"- Church Discipline: only Discipline Cases. The pastor, the elders and the deacons get it from their positions.\n"
 "- Church User: for members. It gives no access to the desk.\n"
 "\n"
 "A user with no role profile cannot open the desk. A System Manager can create users."
@@ -12781,13 +12938,14 @@ msgstr ""
 "Administrator 사용자는 일상 업무에 사용하지 마십시오. 설정과 복구용으로만 두십시오. 리더나 직원마다 별도의 사용자를 만드십시오.\n"
 "\n"
 "둘러보기에서 이메일 주소와 이름을 묻고, 이어서 역할 프로필을 묻습니다. 역할 프로필은 사용자가 할 수 있는 일을 정합니다:\n"
-"- 교회 관리자: 설정을 포함한 모든 일. 교회 리더에게 가장 적합합니다.\n"
+"- 교회 관리자: 설정을 포함한 모든 일, 단 권징 사례는 제외. 교회 리더에게 가장 적합합니다.\n"
 "- 교회 직원: 교인, 그룹, 행사를 조회하고, 자신이 추가한 기록만 변경합니다.\n"
 "- 교회 사무실: 교인, 그룹, 행사에 관한 일상 업무.\n"
 "- 교회 회계: 헌금, 지출, 기금.\n"
 "- 교회 돌봄팀: 돌봄, 상담, 심방.\n"
 "- 교회 체크인 봉사자: 체크인 스테이션만.\n"
 "- 교회 후속 관리팀: 자신에게 배정된 후속 관리 카드만.\n"
+"- 교회 권징: 권징 사례만. 목사, 장로, 집사는 자신의 직책을 통해 이 프로필을 받습니다.\n"
 "- 교회 사용자: 교인용입니다. 데스크에 접근할 수 없습니다.\n"
 "\n"
 "역할 프로필이 없는 사용자는 데스크를 열 수 없습니다. 시스템 관리자가 사용자를 만들 수 있습니다."
@@ -13001,6 +13159,11 @@ msgstr "헌금 설정의 각 게이트웨이 행에는 <b>교회</b>가 있습�
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "각 헌금과 지출은 여전히 그 헌금을 받거나 그 돈을 지출한 교회에 속하므로, 보고서는 각 교회에 자기 교회의 돈만 보여 줍니다. 기금 공유를 중단할 수 있는 교회는 그 기금을 공유한 교회뿐이며, 이체로 기금의 돈을 옮길 수 있는 교회는 그 기금을 소유한 교회뿐입니다."
 
+#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
+#. Type'
+msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
+msgstr "로그인이 있는 이 직책의 각 담당자는 직책이 열려 있는 동안 이 역할 프로필을 받고, 직책이 끝나면 잃습니다. 시스템 관리자만 변경할 수 있습니다."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows a preview and adds the people in the background."
 msgstr "모든 가져오기는 교인 사이드바의 데이터 폴더에 있는 Frappe의 <b>데이터 가져오기</b> 도구를 거칩니다. 이 도구는 파일을 읽고 미리 보기를 보여 준 다음 백그라운드에서 교인을 추가합니다."
@@ -13012,6 +13175,10 @@ msgstr "인터넷 주소 하나당 1분에 최대 10번까지 양식을 보낼 �
 #. Paragraph text in the Manual: People Workspace
 msgid "Each label prints on its own 3.5 x 1.125 inch page, for a roll label printer such as a DYMO LabelWriter (30252 labels) or a Brother QL (DK-1201 labels). A label skips an address marked Returned and uses the family's address when the person has none. The country prints only when it is not your church's country."
 msgstr "각 라벨은 DYMO LabelWriter(30252 라벨)나 Brother QL(DK-1201 라벨) 같은 롤 라벨 프린터용으로 3.5 x 1.125인치 크기의 한 페이지에 인쇄됩니다. 회수됨으로 표시된 주소는 라벨에서 건너뛰며, 교인에게 주소가 없으면 가족의 주소를 사용합니다. 국가는 교회가 있는 국가가 아닐 때만 인쇄됩니다."
+
+#. Description of the 'Steps' (Table) field in DocType 'Cit Discipline Case'
+msgid "Each meeting with the person. The case takes its stage from the latest step."
+msgstr "그 사람과 만난 내용을 하나씩 기록합니다. 사례의 진행 단계는 가장 최근 단계에서 가져옵니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each member of a family has a <b>Household Role</b>:"
@@ -13064,8 +13231,8 @@ msgid "Each room gets its own booking. Book a room that asks questions on its ow
 msgstr "장소마다 별도로 예약됩니다. 질문을 묻는 장소는 해당 장소 예약 양식에서 예약하십시오."
 
 #. Paragraph text in the Help Workspace
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "mary.johnson@example.com 같은 각 샘플 로그인 계정은 이메일 주소가 곧 비밀번호입니다."
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr "sarah.hebron@example.com 같은 각 샘플 로그인 계정은 이메일 주소가 곧 비밀번호입니다."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -13536,17 +13703,29 @@ msgstr "격주"
 
 #. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Fund'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Vendor'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Belief'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Event'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Ministry'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Song'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Asset'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Location'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Meeting Minutes'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Room'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Handout'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Series'
 msgid "Every church can see and use this record. Leave off to keep it to this church."
 msgstr "모든 교회가 이 기록을 보고 사용할 수 있습니다. 이 교회에서만 사용하려면 체크하지 마십시오."
@@ -13605,6 +13784,10 @@ msgstr "{0}년마다"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
@@ -13905,6 +14088,9 @@ msgstr "파일이 추가되었습니다."
 #. Group in Cit Group's connections
 msgid "Files"
 msgstr "파일"
+
+msgid "Files of a discipline case are private. Upload the file again with Private ticked."
+msgstr "권징 사례의 파일은 비공개입니다. 비공개를 체크하고 파일을 다시 업로드하십시오."
 
 msgid "Files of a group are private. Upload the file again with Private ticked."
 msgstr "그룹의 파일은 비공개입니다. 비공개를 체크하고 파일을 다시 업로드하십시오."
@@ -14415,6 +14601,10 @@ msgstr "교회에서 전하는 소식"
 msgid "From the household role in the Family, or else from the age."
 msgstr "가족의 가정 내 역할에서 정하며, 역할이 없으면 나이로 정합니다."
 
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr "가정 {0}의 정보:"
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 msgid "From the ministry team positions that list this person."
@@ -14894,6 +15084,9 @@ msgstr "그룹원"
 msgid "Group Name"
 msgstr "그룹 이름"
 
+msgid "Group Names"
+msgstr "그룹 이름"
+
 #. Label of a Sidebar Item
 msgid "Group Roles"
 msgstr "그룹 역할"
@@ -15028,13 +15221,21 @@ msgstr "도움 받을 사람"
 #. Expense Type'
 #. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Church'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Check-In'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Assignment'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Block'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Location'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Task'
 msgid "Hidden Fields"
 msgstr "숨긴 필드"
@@ -15170,8 +15371,13 @@ msgstr "시간"
 msgid "Household"
 msgstr "가정"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 msgid "Household Addresses"
 msgstr "가정 주소"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+msgid "Household Emails"
+msgstr "가정 이메일"
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -15196,6 +15402,10 @@ msgstr "가정 이름"
 #. 'Cit Family'
 msgid "Household Phone and Email"
 msgstr "가정 전화번호와 이메일"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+msgid "Household Phones"
+msgstr "가정 전화번호"
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -15594,6 +15804,10 @@ msgstr "영국, EU 등 일부 지역에서는 교회가 연락하기 전에 본�
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "데스크에서 필드 라벨 옆의 작은 배지는 그 필드가 데스크 밖에도 표시된다는 뜻입니다. 외부 링크 배지는 누구나 볼 수 있다는 뜻입니다. 사람 배지는 로그인한 교인만 볼 수 있다는 뜻입니다. 배지에 포인터를 올리면 그 필드를 표시하는 페이지가 보이고, 클릭하면 그중 하나가 열립니다. 휴대폰에서는 배지를 탭하십시오. 꺼진 페이지는 어떤 필드에도 배지를 붙이지 않습니다. 공개 웹사이트가 꺼져 있는 동안에는 방문자를 로그인 페이지로 보내는 페이지가 교인 전용으로 간주되므로, 외부 링크 배지는 팟캐스트 피드처럼 여전히 누구나 그 필드를 볼 수 있는 곳에만 남습니다."
 
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr "가정 {0}에서:"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
 msgstr "교인 포털에서 자신의 그룹 하나를 연 교인은 그 그룹에 또 누가 있는지 보며, 사진이 공개된 사람은 사진도 함께 봅니다. 이메일이나 전화번호는 그 사람이 교인 요람에서 공유했을 때만, 그리고 교인 요람이 켜져 있는 동안에만 표시됩니다. 요람에서 숨기기를 선택한 사람은 그곳에 사진, 이메일, 전화번호가 표시되지 않습니다. 리더는 그룹 인도하기에서 사람들이 공유한 연락처 정보를 봅니다."
@@ -15649,6 +15863,7 @@ msgstr "지교회 포함"
 
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Sections'
+#. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Include Sensitive Missionaries"
 msgstr "보안 선교사 포함"
@@ -16071,6 +16286,9 @@ msgstr "최신 설교"
 msgid "Latitude"
 msgstr "위도"
 
+msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
+msgstr "페이지를 반 크기 소책자로 배치합니다. 레터 용지 한 장의 각 면에 두 페이지가 접는 순서대로 들어갑니다. 페이지 수를 맞추기 위해 메모 페이지가 최대 세 장 추가됩니다."
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Lead Sheet"
 msgstr "리드 시트"
@@ -16224,6 +16442,12 @@ msgstr "교회 기록의 주소를 표시하려면 체크하지 마십시오. �
 msgid "Leave {0}?"
 msgstr "{0}에서 나가시겠습니까?"
 
+msgid "Leaves out everyone who is not a member, such as visitors and contacts."
+msgstr "등록 교인이 아닌 모든 사람, 예를 들어 방문자와 연락처를 제외합니다."
+
+msgid "Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries."
+msgstr "상태가 활성이 아닌 모든 사람을 그들의 생일 및 결혼기념일과 함께 제외합니다."
+
 #, python-brace-format
 msgid "Led by {0}"
 msgstr "리더: {0}"
@@ -16297,6 +16521,14 @@ msgstr "보안 선교사로 표시된 선교사도 이 주의 선교사로 소�
 #. Event'
 msgid "Let people who are not signed in sign up on the public Register page. Publish the event too."
 msgstr "로그인하지 않은 사람도 공개 신청하기 페이지에서 신청할 수 있게 합니다. 행사도 게시하십시오."
+
+#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
+msgid ""
+"Let the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
+"Leave it unticked for a group whose members should stay private."
+msgstr ""
+"교회 요람에 이 그룹의 구성원 이름을 싣습니다. 그룹 목록과 그룹원 옵션이 체크되어 있으면 그룹 아래에, 그룹 이름 옵션이 체크되어 있으면 각 구성원 아래에 표시됩니다.\n"
+"구성원을 비공개로 두어야 하는 그룹은 체크하지 마십시오."
 
 #. Description of the 'Offer Fee Cover' (Check) field in DocType 'Cit Giving
 #. Gateway'
@@ -16423,10 +16655,6 @@ msgstr "세부 정보 탭의 <b>교인</b> 표에 이 기록의 대상인 <a hre
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "사람들이 보통 거치는 순서대로 단계를 나열하십시오. 나중 단계를 앞 단계보다 먼저 마칠 수도 있습니다."
 
-#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
-msgid "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked."
-msgstr "교회 요람에 이 그룹의 구성원을 표시합니다. 요람의 그룹 목록 및 그룹 구성원 옵션이 체크되어 있을 때만 적용됩니다."
-
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
 msgstr "교인 타임라인에서 이 메모를 맨 먼저 표시합니다."
@@ -16435,6 +16663,15 @@ msgstr "교인 타임라인에서 이 메모를 맨 먼저 표시합니다."
 #. Request'
 msgid "Listing and Expiry"
 msgstr "목록 게시 및 만료"
+
+msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
+msgstr "각 가족을 함께 나열하며 대표 연락인이 먼저 나옵니다. 체크를 해제하면 모든 사람을 이름순으로 나열합니다."
+
+msgid "Lists the members under each group that has Show in Directory ticked."
+msgstr "요람에 표시가 체크된 각 그룹 아래에 구성원을 나열합니다."
+
+msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr "이 교회의 교인을 나열하며 표지에 교회 이름이 들어갑니다. 비워 두면 볼 수 있는 모든 교회를 포함합니다."
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -16565,6 +16802,10 @@ msgstr "우편물(소식지, 헌금 내역서, 라벨)을 이 주소로 보냅�
 
 msgid "Mail Returned"
 msgstr "우편 반환됨"
+
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr "우편과 요람은 가정 {0}의 주소를 사용합니다:"
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 msgid "Mail sent to this address came back."
@@ -17134,6 +17375,7 @@ msgstr "최소 학년"
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Title of an Onboarding Step
 #. Name of a report
@@ -17284,6 +17526,7 @@ msgstr "선교사 상태"
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Missionary of the Week"
 msgstr "이 주의 선교사"
@@ -18186,12 +18429,14 @@ msgstr "{0} 메모"
 #. Label of the notes (Text) field in DocType 'Cit Budget'
 #. Label of the notes (Data) field in DocType 'Cit Budget Line'
 #. Label of the notes (Small Text) field in DocType 'Cit Collection'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Collection'
 #. Label of the notes (Data) field in DocType 'Cit Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Expense'
 #. Label of the notes (Small Text) field in DocType 'Cit Financial Transaction'
 #. Label of the notes (Small Text) field in DocType 'Cit Fund Transfer'
 #. Label of the notes (Data) field in DocType 'Cit Giving Import'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Online Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Online Donation'
 #. Label of the section_break_2 (Section Break) field in DocType 'Cit Vendor'
@@ -18306,6 +18551,9 @@ msgstr "현재"
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "발송 인원"
+
+msgid "Numbers every page except the cover."
+msgstr "표지를 제외한 모든 페이지에 번호를 매깁니다."
 
 msgid "Occurrence deleted"
 msgstr "회차가 삭제되었습니다"
@@ -18496,6 +18744,10 @@ msgstr "헌금 집계 안의 헌금 하나: 누가 얼마를 어느 기금에 �
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "행사 순서의 한 항목입니다. 예를 들어 찬양, 성경 봉독, 설교입니다."
 
+#. Description of a DocType
+msgid "One meeting or step in a Discipline Case."
+msgstr "권징 사례의 한 번의 만남 또는 단계입니다."
+
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
 #. Attendee'
 msgid "One of the event's Selections."
@@ -18678,6 +18930,22 @@ msgstr "시스템 관리자만 샘플 데이터를 생성하거나 삭제할 수
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "샘플 데이터는 시스템 관리자만 만들거나 삭제할 수 있습니다. 삭제하려면 같은 페이지에서 <b>모든 데이터 삭제</b>를 클릭하십시오. 그러면 종류마다 다음 새 기록은 PRSN-0001처럼 다시 1번부터 시작합니다. 교회에서 사이트를 사용하기 시작하기 전에 샘플 데이터를 삭제하십시오."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who have no login, and can end a position."
+msgstr "시스템 관리자만 로그인이 있는 사람에게 이 직책 중 하나를 주거나, 이 직책 중 하나를 맡은 사람에게 로그인을 연결할 수 있습니다. 교회 사무실은 로그인이 없는 사람의 이 직책을 계속 기록할 수 있고, 직책을 끝낼 수 있습니다."
+
+#, python-brace-format
+msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
+msgstr "시스템 관리자만 로그인이 있는 사람에게 {0} 직책을 줄 수 있습니다. 이 직책이 로그인에 {1} 역할 프로필을 주기 때문입니다."
+
+#, python-brace-format
+msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
+msgstr "시스템 관리자만 {0} 직책을 맡은 사람에게 로그인을 연결할 수 있습니다. 이 직책이 로그인에 {1} 역할 프로필을 주기 때문입니다."
+
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr "시스템 관리자만 직책을 {0}에 병합할 수 있습니다. {0}이(가) 그 직책을 맡은 사람에게 {1} 역할 프로필을 주기 때문입니다."
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "시스템 관리자나 모든 교회의 교회 관리자만 새 요청 제안이나 그 검토자를 변경할 수 있습니다."
 
@@ -18745,6 +19013,10 @@ msgstr "우리 교회 단계에서 선교가 선택된 경우에만 적용됩니
 #. 'Cit AI Settings'
 msgid "Only for Local or Zero Retention Models"
 msgstr "로컬 또는 보관 안 함 모델 전용"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
+msgstr "목사, 장로, 집사처럼 교회 권징 역할이 있는 지도자만 권징 사례를 봅니다."
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "교회 기록은 하나만 만들 수 있습니다. 지교회를 추가하려면 교회 기능에서 다중 교회를 사용하도록 설정하십시오."
@@ -18830,6 +19102,10 @@ msgstr "저장한 업무만 실제로 만들어집니다. AI는 사람을 배정
 #. Schedule'
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "이 메모는 사역팀 페이지에서 팀만 볼 수 있습니다. 주보에는 절대 인쇄되지 않습니다."
+
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr "이 사례를 열 수 있는 사용자만 댓글에서 언급할 수 있습니다. {0}을(를) 삭제하세요."
 
 msgid "Only you and the pastoral care team."
 msgstr "본인과 목양팀만."
@@ -19072,6 +19348,7 @@ msgstr "또는 온라인으로 업데이트:"
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Order of Worship"
 msgstr "예배 순서"
@@ -19117,6 +19394,7 @@ msgstr "기타 전화번호"
 
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "다른 헌금 방법"
@@ -19331,7 +19609,9 @@ msgstr "결제 방법"
 #. Giving Settings'
 #. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Online Donation'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Form Response'
 msgid "Payment"
 msgstr "결제"
@@ -19584,6 +19864,7 @@ msgstr "모든 데이터를 영구 삭제하시겠습니까?"
 #. Label of the person (Link) field in DocType 'Cit Care Request'
 #. Label of the person (Link) field in DocType 'Cit Connection Card'
 #. Label of the person (Link) field in DocType 'Cit Contact Verification
+#. Person'
 #. Label of the person (Link) field in DocType 'Cit Follow-up Card'
 #. Label of the person (Link) field in DocType 'Cit Group Join Request'
 #. Label of the person (Link) field in DocType 'Cit Group Member'
@@ -19955,6 +20236,9 @@ msgstr "포털 또는 직원 로그인입니다. 작업 > 포털에 초대로 �
 msgid "Position"
 msgstr "직책"
 
+msgid "Position List"
+msgstr "직책 목록"
+
 #. Label of the position_name (Data) field in DocType 'Cit Ministry Team
 #. Position'
 msgid "Position Name"
@@ -20067,6 +20351,7 @@ msgstr "기도 요청(익명)"
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
@@ -20410,6 +20695,9 @@ msgstr "교회별 프린터"
 msgid "Printing"
 msgstr "인쇄"
 
+msgid "Prints the church's image, such as its logo, at the bottom of the cover."
+msgstr "표지 하단에 로고 같은 교회 이미지를 인쇄합니다."
+
 #. Description of the 'Photo' (Check) field in DocType 'Cit Contact
 #. Verification'
 msgid "Prints the person's photo beside the QR code, when they have one."
@@ -20431,6 +20719,11 @@ msgstr "개인정보 라벨"
 #. Option in a Select field in the prayer-request-anonymous Web Form
 msgid "Private"
 msgstr "비공개"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Private Conversation"
+msgstr "개인 대화"
 
 #. Label of the vapid_private_key (Password) field in DocType 'Cit Push
 #. Settings'
@@ -20844,6 +21137,9 @@ msgstr "기록 일시"
 msgid "Recorded On cannot be in the future."
 msgstr "기록 일시는 미래일 수 없습니다."
 
+msgid "Recorded on other people:"
+msgstr "다른 사람에게 기록된 관계:"
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -20989,6 +21285,9 @@ msgstr "관계 유형"
 msgid "Relationship"
 msgstr "관계"
 
+msgid "Relationship Not Changed"
+msgstr "관계가 변경되지 않음"
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 msgid "Relationship to Primary Contact"
@@ -21001,6 +21300,10 @@ msgstr "관계"
 
 msgid "Relationships Changed"
 msgstr "관계 변경됨"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+msgid "Relatives"
+msgstr "친척"
 
 msgid "Release"
 msgstr "인계"
@@ -21092,6 +21395,14 @@ msgstr "{0} 제거"
 #, python-brace-format
 msgid "Removed because the person has been Inactive since {0}, {1} years or more."
 msgstr "교인이 {0}부터 {1}년 이상 비활성 상태여서 삭제되었습니다."
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership"
+msgstr "교인 등록에서 제외"
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership makes the person an inactive Contact when you save."
+msgstr "교인 등록에서 제외를 선택하고 저장하면 그 사람은 비활성 연락처가 됩니다."
 
 #, python-brace-format
 msgid "Removed {0} from the website menu."
@@ -21265,6 +21576,7 @@ msgstr "필수"
 
 #. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Group'
 msgid "Required Checks"
 msgstr "필수 신원 조회"
@@ -21319,6 +21631,15 @@ msgstr "응답 키"
 msgid "Responses"
 msgstr "응답"
 
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Restoration"
+msgstr "회복"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Restored"
+msgstr "복원됨"
+
 #. Label of the restricted_name (Data) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Restricted Name"
@@ -21327,6 +21648,7 @@ msgstr "제한 대상자 이름"
 #. Label of the restricted_section (Section Break) field in DocType 'Cit Pickup
 #. Restriction'
 #. Label of the restricted_person (Link) field in DocType 'Cit Pickup
+#. Restriction'
 msgid "Restricted Person"
 msgstr "제한 대상자"
 
@@ -21407,6 +21729,10 @@ msgstr "Rock에는 세대주가 없으므로 Churchit은 각 가족의 첫 번�
 #. Label of the role (Link) field in DocType 'Cit Note Category Role'
 msgid "Role"
 msgstr "역할"
+
+#. Label of the role_profile (Link) field in DocType 'Cit Position Type'
+msgid "Role Profile"
+msgstr "역할 프로필"
 
 #. Label of a Sidebar Item
 msgid "Role Profiles"
@@ -22113,6 +22439,7 @@ msgstr "설교 날짜"
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Sermon Handout Insert"
 msgstr "설교 노트 속지"
@@ -22608,10 +22935,37 @@ msgstr "로그인한 교인에게 표시됨: {0}"
 msgid "Shown to whoever opens an emailed link: {0}"
 msgstr "이메일로 받은 링크를 여는 누구에게나 표시됨: {0}"
 
+msgid "Shows each family's photo and each person's photo, where they have one."
+msgstr "각 가족의 사진과 각 교인의 사진이 있으면 표시합니다."
+
+msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
+msgstr "각 가족의 기본 주소를 표시합니다. 본인의 주소가 다른 사람은 이름 아래에 그 주소가 나옵니다."
+
+msgid "Shows each family's primary email address. A person whose own email address differs gets it under their name."
+msgstr "각 가족의 기본 이메일 주소를 표시합니다. 본인의 이메일 주소가 다른 사람은 이름 아래에 그 주소가 나옵니다."
+
+msgid "Shows each family's primary phone number. A person whose own phone number differs gets it under their name."
+msgstr "각 가족의 기본 전화번호를 표시합니다. 본인의 전화번호가 다른 사람은 이름 아래에 그 번호가 나옵니다."
+
+msgid "Shows each group member's role next to their name, such as Leader."
+msgstr "각 그룹원의 역할(예: 리더)을 이름 옆에 표시합니다."
+
+msgid "Shows each person's place in their family, such as Wife or Son."
+msgstr "아내, 아들처럼 가족 안에서 각 교인의 위치를 표시합니다."
+
+msgid "Shows how each person is connected to the church, such as Member or Visitor."
+msgstr "등록 교인, 방문자처럼 각 교인이 교회와 어떻게 연결되어 있는지 표시합니다."
+
+msgid "Shows the church positions each person holds today."
+msgstr "각 교인이 현재 맡고 있는 교회 직책을 표시합니다."
+
 #. Description of the 'Enable Online Giving' (Check) field in DocType 'Cit
 #. Giving Settings'
 msgid "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts."
 msgstr "/give 페이지에 헌금 양식을 표시합니다. Payments 앱과 결제 게이트웨이가 필요합니다. 체크를 해제하면 페이지에 \"사용할 수 없음\" 안내가 표시되고 새 헌금을 받지 않습니다."
+
+msgid "Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named."
+msgstr "각 교인이 속한 그룹을 이름 아래 한 줄에 표시합니다. 요람에 표시가 체크된 활성 그룹만 표시됩니다."
 
 #. Label of the section_break_comparison (Section Break) field in DocType 'Cit
 #. Possible Duplicate'
@@ -22969,6 +23323,11 @@ msgstr "직원은 데스크에서, 교인은 교인 포털에서 앱을 엽니�
 
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "교회 데이터를 AI 도구에 복사해 붙여 넣는 직원. 이는 교회의 정책으로만 막을 수 있습니다."
+
+#. Label of the stage (Select) field in DocType 'Cit Discipline Case'
+#. Label of the stage (Select) field in DocType 'Cit Discipline Step'
+msgid "Stage"
+msgstr "진행 단계"
 
 #. Label of the start (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -23538,6 +23897,7 @@ msgstr "감사합니다"
 
 #. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Wording'
 msgid "Thank You Message"
 msgstr "감사 메시지"
@@ -24273,6 +24633,11 @@ msgstr "이 헌금의 헌금 집계가 취소되었으므로 교인을 변경할
 msgid "The collection row has no person, so the payment is not on a giving statement. If the sign-up is not paid in 24 hours, Churchit cancels it and gives its places to the waitlist."
 msgstr "헌금 집계 행에 교인이 지정되지 않으므로 이 결제는 헌금 내역서에 나오지 않습니다. 신청 후 24시간 안에 결제하지 않으면 Churchit이 신청을 취소하고 그 자리를 대기자 명단에 넘깁니다."
 
+#. Description of the 'Summary' (Small Text) field in DocType 'Cit Discipline
+#. Case'
+msgid "The concern, in a few factual words."
+msgstr "우려하는 내용을 사실만 간단히 쓰십시오."
+
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
 msgstr "출판사가 제공한 그대로의 찬양 저작권 문구입니다."
@@ -24334,6 +24699,7 @@ msgstr "요청이 응답됨으로 바뀐 날입니다."
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group
 #. Type'
 #. Description of the 'Requires Approval' (Check) field in DocType 'Cit Group
+#. Type'
 msgid "The default for a new group of this type."
 msgstr "이 유형의 새 그룹에 적용되는 기본값입니다."
 
@@ -24822,6 +25188,10 @@ msgstr "아직 입력하지 않은 단어가 숨겨진 본문"
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "이 신앙 고백의 근거가 되는 성경 본문입니다. 세미콜론으로 구분하십시오."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. A leader who is only a member gets the desk this way, and opens on the Discipline Case list."
+msgstr "목사, 장로, 집사는 자신의 직책을 통해 교회 권징 역할 프로필을 받습니다. 로그인이 있는 사람이 교인 기록의 <b>직책</b> 표에서 <b>Pastor</b>, <b>Elder</b> 또는 <b>Deacon</b> 직책을 맡으면, 그 로그인이 프로필을 받습니다. 직책이 끝나면 로그인은 프로필을 잃습니다. 교인이기만 한 지도자는 이렇게 하면 데스크를 사용하게 되고, 권징 사례 목록이 먼저 열립니다."
+
 msgid "The people in your household"
 msgstr "가정 구성원"
 
@@ -24870,6 +25240,10 @@ msgstr "그 시스템에서의 교인 ID입니다. 같은 ID를 나중에 다시
 #. Description of the 'Family Id' (Data) field in DocType 'Cit Rock RMS Import'
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "교인의 기본 가족 ID입니다. 가족 ID가 같은 교인은 같은 가족이 됩니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr "역할 프로필을 주는 그 사람의 직책(예: Elder)은 같은 날 끝나므로, 교인 자격에서 제명된 지도자는 더 이상 사례를 열 수 없습니다."
 
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."
 msgstr "사진을 AI에 보낼 수 없습니다. 다시 읽거나 관리자에게 Flow 확인을 요청하십시오."
@@ -25010,6 +25384,10 @@ msgstr "장소 정원을 초과했습니다: 자리 {1}개에 {0}명입니다."
 msgid "The room of this booking asks no questions."
 msgstr "이 예약의 장소에는 질문이 없습니다."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr "샘플 인물은 아브라함과 사라, 룻과 보아스처럼 성경에서 왔습니다. 교회가 아직 처음 이름인 My Church를 쓰고 있으면 샘플 데이터가 교회 이름을 Church at Antioch로 바꾸고, <b>모든 데이터 삭제</b>는 처음 이름을 되돌립니다."
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 msgid "The screening service that ran the check."
 msgstr "조회를 실시한 조회 기관입니다."
@@ -25055,6 +25433,10 @@ msgstr "새 사이트의 설정 마법사에는 <b>후원하는 선교사</b> �
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "CCLI SongSelect의 찬양 번호입니다."
+
+#. Description of the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+msgid "The stage of the latest step."
+msgstr "가장 최근 단계의 진행 단계입니다."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The starter web page How We Use AI tells your church in plain words how you use AI: AI is off unless you turn it on, only named staff use it, staff use a local model or give an AI app only what a task needs, AI does not write sermons or prayers for the pastor, and no AI talks to members or guests."
@@ -25719,6 +26101,9 @@ msgstr "이 사이트는 아직 문자를 보낼 수 없습니다. 시스템 관
 msgid "This site cannot send texts."
 msgstr "이 사이트는 문자를 보낼 수 없습니다."
 
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr "이 사이트에는 아직 이전 샘플 데이터가 있습니다. 먼저 샘플 데이터 페이지에서 모든 데이터 삭제를 클릭한 다음 샘플 데이터를 다시 생성하십시오."
+
 msgid "This slide is not public"
 msgstr "이 슬라이드는 공개되지 않았습니다"
 
@@ -25749,6 +26134,10 @@ msgstr "다음 항목의 <strong>모든</strong> 기록이 영구 삭제됩니�
 #, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "이 {0}은(는) 다른 교회 소속입니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Three Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event), <b>Transferred to another church</b> (when you confirm a member transfer out) and <b>Removed from membership</b> (when the leaders close a Discipline Case as Removed from Membership). Add your own on the Inactive Reason list."
+msgstr "비활성 사유 세 가지는 미리 설정되어 있으며 삭제하거나 이름을 바꿀 수 없습니다: <b>별세</b>(사망 생애 기록을 추가할 때), <b>다른 교회로 이명</b>(교인 이명 전출을 확인할 때), <b>교인 등록에서 제외</b>(지도자가 권징 사례를 교인 등록에서 제외로 종결할 때). 비활성 사유 목록에서 사유를 직접 추가하십시오."
 
 #. Option for the 'Repeat Day of Week' (Select) field in DocType 'Cit Event'
 msgid "Thursday"
@@ -26038,6 +26427,10 @@ msgstr "그룹의 정기 모임 시간을 정하려면 <b>작업</b>, <b>모임 
 msgid "To give the people who set up a room what they need, open the Room Booking, click <b>Print</b> and choose <b>Setup Sheet</b>. The sheet shows the room, the times, the purpose and the requester, the setup with its capacity and description, the setup notes, the equipment and the answers to the room's questions. Print it or click <b>Get PDF</b>."
 msgstr "장소를 준비하는 사람들에게 필요한 정보를 주려면 장소 예약을 열고 <b>인쇄</b>를 클릭한 뒤 <b>Setup Sheet</b>(배치 안내서)를 선택하십시오. 이 안내서에는 장소, 시간, 목적, 요청자, 정원과 설명이 포함된 배치, 배치 메모, 장비, 장소 질문에 대한 답변이 나옵니다. 인쇄하거나 <b>PDF 받기</b>를 클릭하십시오."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. To take it from a leader who holds one of these positions, end the position."
+msgstr "다른 직책(예: 감독)에 이 프로필을 주려면 시스템 관리자가 그 직책 유형의 <b>역할 프로필</b>을 교회 권징으로 설정합니다. 지도자 한 명에게 더 주려면 시스템 관리자가 그 지도자의 <b>사용자</b>에서 <b>역할 프로필</b>에 <b>교회 권징</b>을 추가합니다. 이 직책 중 하나를 맡은 지도자에게서 프로필을 빼려면 그 직책을 끝내십시오."
+
 #. Description of the Onboarding Step 'Email Configuration'
 msgid ""
 "To invite church members as portal users, the system needs to be able to send them a welcome email with login instructions. This requires an outgoing email account to be configured.\n"
@@ -26108,6 +26501,10 @@ msgstr "요청 하나를 인쇄하려면 요청을 열고 <b>인쇄</b>를 클�
 
 msgid "To print the booklet, print double-sided and flip on the short edge. Keep the sheets in order, then fold the stack in half with the cover on the outside."
 msgstr "소책자로 인쇄하려면 양면 인쇄를 하고 짧은 쪽으로 넘기기를 선택하십시오. 종이 순서를 그대로 두고, 표지가 바깥쪽에 오도록 묶음을 반으로 접으십시오."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "To receive the person back into membership later, ask the church office to set their Status to Active and add a Membership life event on their Person."
+msgstr "나중에 그 사람을 교인으로 다시 받으려면 교회 사무실에 요청하여 상태를 활성으로 바꾸고 그 교인에게 교인 등록 생애 기록을 추가하게 하십시오."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "To remove the people and families that one import added, for example after an import with wrong columns, do it soon, before people add attendance or gifts to the new records. You need the right to delete people and families, which a Church Manager has."
@@ -26360,10 +26757,6 @@ msgstr "다중 교회를 켜면 모든 기록과 모든 사용자가 바뀝니�
 msgid "Turns one shipped website page on or off."
 msgstr "앱에 포함된 웹사이트 페이지 하나를 켜거나 끕니다."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "Two Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event) and <b>Transferred to another church</b> (when you confirm a member transfer out). Add your own on the Inactive Reason list."
-msgstr "비활성 사유 두 가지는 미리 설정되어 있으며 삭제하거나 이름을 바꿀 수 없습니다: <b>별세</b>(사망 생애 기록을 추가할 때)와 <b>다른 교회로 이명</b>(교인 이명 전출을 확인할 때). 비활성 사유 목록에서 사유를 직접 추가하십시오."
-
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "세부 정보 탭의 두 체크박스로 일반에 공개되는 내용을 정합니다:"
@@ -26460,12 +26853,20 @@ msgstr "차액 있음"
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "저장된 행사의 <b>작업</b> 아래에는 <b>체크인 스테이션</b>, <b>장소 예약</b>, <b>새 주보</b>, <b>팀에 이메일 보내기</b>, <b>빈자리 채우기</b>가 있습니다. <b>보기</b> 아래에는 <b>팀 일정표</b>, <b>신청 물품</b>, <b>신청자</b> 보고서가 있습니다. 각 항목은 사용할 수 있는 사용자에게만 표시됩니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr "<b>가정 주소</b> 아래에서 <b>내 정보</b>는 교인의 가족 주소도 보여 줍니다. 자기 주소가 없는 교인은 교회가 이미 가정 주소를 가지고 있고 우편이 그곳으로 간다는 것을 알 수 있습니다."
+
 msgid "Under Budget"
 msgstr "예산 이내"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Under each tick, a line says whether AI is in use now, so people can choose before anyone turns AI on."
 msgstr "각 체크 항목 아래에는 지금 AI를 사용 중인지 알려 주는 줄이 있으므로, 누군가 AI를 켜기 전에 사람들이 미리 선택할 수 있습니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr "표에 입력하지 않은 이 교인의 친척이 표 아래에 Churchit에 의해 표시됩니다:"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
@@ -26578,12 +26979,14 @@ msgstr "다가오는 일정"
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events"
 msgstr "다가오는 행사"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events (Days)"
 msgstr "다가오는 행사(일)"
@@ -26719,6 +27122,7 @@ msgstr "다른 가정에 사는 친척(예: 조부모)을 기록하려면 <b>관
 #. Label of the use_recommended_list (Button) field in DocType 'Cit AI
 #. Settings'
 #. Label of the use_recommended_private_list (Button) field in DocType 'Cit AI
+#. Settings'
 msgid "Use the Recommended List"
 msgstr "권장 목록 사용"
 
@@ -27515,6 +27919,10 @@ msgstr "게이트웨이가 잘못된 금액을 청구했거나 이미 결제된 
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "게이트웨이가 결제를 확인하면 Churchit은 게이트웨이가 청구한 금액을 온라인 헌금과 비교합니다:"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr "성별에 따라 호칭이 정해지는데 그 교인에게 성별이 없으면 손자 또는 손녀처럼 두 호칭이 모두 표시됩니다. Churchit이 관계를 알아낼 수 없는 경우, 예를 들어 대표 연락인의 두 손주 사이에서는 이름만 표시됩니다. 관계를 바꾸려면 가족 또는 그 관계를 기록한 교인을 여십시오."
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -27580,6 +27988,10 @@ msgstr "<b>전출</b> 이명을 확인하면 교인의 교인 구분이 연락�
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "이 방법으로 헌금하실 때는 헌금 봉투 번호 {0}을(를) 결제 참조로 사용하십시오."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people see this change on the Person, but not the case."
+msgstr "사례를 <b>교인 등록에서 제외</b>로 저장하면 교인 이명 전출과 같이 그 사람의 교인 등록은 연락처로, 상태는 비활성으로, 비활성 사유는 교인 등록에서 제외로 바뀝니다. 교인을 볼 수 있는 직원은 교인에게서 이 변경을 볼 수 있지만 사례는 볼 수 없습니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a family with a Primary Contact, Churchit fills in each blank role:<br>- The primary contact and their spouse are Adults.<br>- A son, daughter, stepchild or grandchild under the Adult Age is a Child.<br>- Any other member at or above the Adult Age is an Other Adult."
@@ -27726,6 +28138,10 @@ msgstr "사용 권한"
 msgid "Who Is With You?"
 msgstr "함께 오신 분"
 
+#. Label of the present (Data) field in DocType 'Cit Discipline Step'
+msgid "Who Was There"
+msgstr "참석자"
+
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
 #. (Section Break) field in DocType 'Cit AI Settings'
 msgid "Who can connect an AI app once MCP is open, and how to take that away."
@@ -27801,15 +28217,20 @@ msgid "Why a Church Manager released the person to someone a Pickup Restriction 
 msgstr "교회 관리자가 인계 제한에 이름이 있는 사람에게 이 사람을 인계한 이유입니다."
 
 #. Description of a DocType
-msgid "Why a person is no longer active. Deceased is set by a Death life event, and Transferred to another church by a confirmed Member Transfer out. Those two cannot be deleted or renamed."
-msgstr "교인이 더 이상 활성이 아닌 이유입니다. 별세는 사망 생애 기록이, 다른 교회로 이명은 확인된 교인 이명(전출)이 설정합니다. 이 두 가지는 삭제하거나 이름을 바꿀 수 없습니다."
+msgid "Why a person is no longer active. Deceased is set by a Death life event, Transferred to another church by a confirmed Member Transfer out, and Removed from membership by a Discipline Case. Those three cannot be deleted or renamed."
+msgstr "교인이 더 이상 활성이 아닌 이유입니다. 별세는 사망 생애 기록이, 다른 교회로 이명은 확인된 교인 이명(전출)이, 교인 등록에서 제외는 권징 사례가 설정합니다. 이 세 가지는 삭제하거나 이름을 바꿀 수 없습니다."
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
-msgstr "이 교인이 더 이상 활성이 아닌 이유입니다. 사망 생애 기록은 이 값을 별세로, 확인된 교인 이명(전출)은 다른 교회로 이명으로 설정합니다. 비활성 사유 목록에 사유를 직접 추가할 수 있습니다."
+msgid "Why this person is no longer active. A Death life event sets Deceased, a confirmed Member Transfer out sets Transferred to another church, and a Discipline Case sets Removed from membership. Add your own reasons to the Inactive Reason list."
+msgstr "이 교인이 더 이상 활성이 아닌 이유입니다. 사망 생애 기록은 이 값을 별세로, 확인된 교인 이명(전출)은 다른 교회로 이명으로, 권징 사례는 교인 등록에서 제외로 설정합니다. 비활성 사유 목록에 사유를 직접 추가할 수 있습니다."
 
 msgid "Window (Days)"
 msgstr "기간(일)"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "With Witnesses"
+msgstr "증인 동반"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "With branch churches, only the person's own church can add a block for them."
@@ -28385,13 +28806,13 @@ msgstr "자녀가 가정에 추가됩니다."
 
 #. Description of the Onboarding Step 'Church Information'
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"교회 세부 정보는 교회 웹사이트, 레터헤드, 보고서에 표시됩니다. 샘플 이름 'My Church'를 교회 이름으로 바꾸십시오. 로고, 주소, 짧은 소개를 추가하십시오.\n"
+"교회 세부 정보는 교회 웹사이트, 레터헤드, 보고서에 표시됩니다. 샘플 이름을 교회 이름으로 바꾸십시오. 로고, 주소, 짧은 소개를 추가하십시오.\n"
 "\n"
 "목록에서 교회를 클릭하여 여십시오. 각 필드의 의미를 보려면 페이지 위쪽의 점 세 개 메뉴를 열고 둘러보기 시작을 클릭하십시오.\n"
 "\n"
@@ -28970,6 +29391,10 @@ msgid "{0} belongs to another church, so only that church can open a counseling 
 msgstr "{0}은(는) 다른 교회 소속이므로, 그 교회만 이 사람의 상담 사례를 만들 수 있습니다."
 
 #, python-brace-format
+msgid "{0} belongs to another church, so only that church can open a discipline case for them."
+msgstr "{0}은(는) 다른 교회에 속해 있으므로 그 교회만 이 사람의 권징 사례를 열 수 있습니다."
+
+#, python-brace-format
 msgid "{0} belongs to another church, so only that church can open cards on it."
 msgstr "{0}은(는) 다른 교회 소속이므로 그 교회만 이 워크플로에서 카드를 시작할 수 있습니다."
 
@@ -29314,6 +29739,10 @@ msgid "{0} is larger than {1} MB."
 msgstr "{0}이(가) {1}MB보다 큽니다."
 
 #, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr "{0}님은 인물 양식에서 배우자로 연결되어 있으므로 관계는 {1}(으)로 유지됩니다. 변경하려면 {0}님의 인물 양식에서 배우자를 지우십시오."
+
+#, python-brace-format
 msgid "{0} is listed twice. Please remove the duplicate {1}."
 msgstr "{0}이(가) 두 번 입력되었습니다. 중복된 {1}을(를) 삭제하십시오."
 
@@ -29458,6 +29887,10 @@ msgid "{0} is shared by every church. Only someone who works across every church
 msgstr "{0}은(는) 모든 교회가 공유합니다. 모든 교회에 걸쳐 일하는 사람만 추가, 변경, 삭제할 수 있습니다."
 
 #, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr "{0}님은 주 연락처이므로 관계는 비워 둡니다. 다른 구성원의 관계는 모두 이 사람을 기준으로 합니다."
+
+#, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0}이(가) 새 대표 연락인입니다. 가족 이름이 {1}에서 {2}(으)로 바뀌었고, 각 구성원의 관계는 이제 {0}과(와)의 관계입니다."
 
@@ -29546,6 +29979,10 @@ msgid "{0} needs these checks, cleared and current on {1}: {2}. {3} is missing {
 msgstr "{0}에는 {1} 기준으로 통과되고 유효한 다음 조회가 필요합니다: {2}. {3}에게 {4}이(가) 없습니다."
 
 #, python-brace-format
+msgid "{0} now belongs to another church, so only that church can remove them from membership."
+msgstr "{0}은(는) 이제 다른 교회에 속해 있으므로 그 교회만 교인 등록에서 제외할 수 있습니다."
+
+#, python-brace-format
 msgid "{0} of 100 learned"
 msgstr "{0}/100 익힘"
 
@@ -29592,6 +30029,10 @@ msgstr "{0} {1}"
 #, python-brace-format
 msgid "{0} open"
 msgstr "빈자리 {0}"
+
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr "{0} 또는 {1}"
 
 #, python-brace-format
 msgid "{0} people"
@@ -29668,6 +30109,10 @@ msgstr "{0}에서 사용하는 {1}은(는) 사람마다 채울 수 없습니다.
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0}이(가) 가정에 추가되었습니다."
+
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr "{2}님의 인물 양식에 연결된 배우자만 남편 또는 아내이므로 {0}님의 {1} 관계가 지워졌습니다."
 
 #, python-brace-format
 msgid "{0} was not booked from {1} to {2}: the room is taken or cannot be booked."

@@ -27,7 +27,7 @@ Frappe's own tools are in the Framework app, which the Apps screen shows to Syst
 
 The [Sample Data](../foundations/sample-data.md) page fills the app with a made-up church, so you can try each part before you enter your own records: people and families (with a child, his grandmother and a person who may not collect him), groups, follow-up cards, giving with a pledge campaign, an event with paid sign-ups and a discount code, songs, a room with an approver, a projector on loan, sermons with a fill-in-the-blanks handout, a bulletin and a members-only page.
 
-Each sample login, such as mary.johnson@example.com, has its email address as its password.
+Each sample login, such as sarah.hebron@example.com, has its email address as its password.
 
 Only a System Manager can create or delete the sample data. Click **Delete All Data** on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site.
 

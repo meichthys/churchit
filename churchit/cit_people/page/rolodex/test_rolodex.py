@@ -96,6 +96,29 @@ class TestRolodexCards(FrappeTestCase):
 		family = next(family for family in get_directory()["families"] if family.name == self.family.name)
 		self.assertEqual(family.phone, "(202) 555-0190")
 
+	def test_a_person_with_no_address_of_their_own_shows_their_households(self):
+		home = make_address("_Test Rolodex Shared", address_line1="7 Pine St", state="IL", pincode="62701")
+		own = make_address("_Test Rolodex Own", address_line1="3 Dorm Hall", state="IL", pincode="62702")
+		family = frappe.get_doc(
+			{
+				"doctype": "Cit Family",
+				"family_name": "_Test Rolodex - Shared Home",
+				"addresses": [{"address": home.name}],
+			}
+		).insert(ignore_permissions=True)
+		member = make_person("_Test Rolodex", "Member", family=family.name)
+		student = make_person(
+			"_Test Rolodex", "Student", family=family.name, addresses=[{"address": own.name}]
+		)
+
+		directory = get_directory()
+
+		self.assertEqual(card_for(directory, member.name).address, "7 Pine St, Springfield, Illinois 62701")
+		self.assertIn("openstreetmap.org", card_for(directory, member.name).map_url)
+		self.assertEqual(
+			card_for(directory, student.name).address, "3 Dorm Hall, Springfield, Illinois 62702"
+		)
+
 	def test_filter_choices_list_groups_and_positions(self):
 		choices = get_directory()["choices"]
 		self.assertIn([self.group.name, "_Test Rolodex Choir"], choices["group"])

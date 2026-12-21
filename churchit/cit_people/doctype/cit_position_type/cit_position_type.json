@@ -11,6 +11,7 @@
  "field_order": [
   "position",
   "is_single_person_role",
+  "role_profile",
   "description",
   "restrictions_section",
   "membership_requirement",
@@ -31,6 +32,15 @@
    "fieldtype": "Check",
    "in_list_view": 1,
    "label": "Is Single-Person Role"
+  },
+  {
+   "description": "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it.",
+   "fieldname": "role_profile",
+   "fieldtype": "Link",
+   "label": "Role Profile",
+   "options": "Role Profile",
+   "permlevel": 1,
+   "show_description_on_click": 1
   },
   {
    "description": "The name of a position that a person can fill, such as Usher.",
@@ -88,7 +98,7 @@
    "table_fieldname": "positions"
   }
  ],
- "modified": "2026-12-11 15:28:05.546984",
+ "modified": "2026-12-20 23:35:27.000000",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Position Type",
@@ -127,6 +137,17 @@
    "report": 1,
    "role": "Church Staff",
    "select": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Church Manager"
   }
  ],
  "row_format": "Dynamic",

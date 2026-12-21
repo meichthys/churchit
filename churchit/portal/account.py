@@ -50,6 +50,7 @@ def get_personal_details(person: str | None = None) -> dict:
 	frappe.has_permission("Cit Person", "read", doc=person, throw=True)
 
 	doc = frappe.get_doc("Cit Person", person)
+	family = frappe.get_doc("Cit Family", doc.family) if doc.family else None
 	fields = get_form_fields()
 	plain = [name for name in fields if name not in CONTACT_COLUMNS and name != "addresses"]
 	return {
@@ -67,6 +68,9 @@ def get_personal_details(person: str | None = None) -> dict:
 		if "phones" in fields
 		else [],
 		"addresses": get_address_rows(doc) if "addresses" in fields else [],
+		"household_addresses": get_address_rows(family)
+		if family and family.has_permission("read") and "addresses" in fields
+		else [],
 		"options": get_options(),
 		"notes": {
 			"ai_state": get_member_ai_state(doc.church),
@@ -92,7 +96,7 @@ def get_contact_row(row, value_field: str) -> dict:
 
 
 def get_address_rows(doc) -> list[dict]:
-	"""The member's addresses as text. They are read only: members cannot read Address themselves."""
+	"""*doc*'s addresses as text, for a member's Person or Family. Members cannot read Address themselves."""
 	rows = []
 	for row in doc.get("addresses"):
 		address = frappe.db.get_value(

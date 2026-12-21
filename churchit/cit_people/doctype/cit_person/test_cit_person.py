@@ -381,7 +381,7 @@ class TestPerson(FrappeTestCase):
 			m.member: m.relationship_to_primary_contact
 			for m in frappe.get_doc("Cit Family", family.name).members
 		}
-		self.assertEqual(labels, {husband.name: "Husband", wife.name: "Wife"})
+		self.assertEqual(labels, {husband.name: None, wife.name: "Wife"})
 
 	def test_marrying_across_two_families_moves_no_one(self):
 		his = frappe.get_doc({"doctype": "Cit Family", "family_name": "His"}).insert(ignore_permissions=True)

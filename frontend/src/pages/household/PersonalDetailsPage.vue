@@ -173,27 +173,32 @@
 							:types="data.options.phone_types"
 						/>
 					</div>
-					<div v-if="data.addresses.length" class="mt-8">
-						<p class="t-label mb-2 text-ink-gray-7">
-							{{ __("Addresses") }}
-						</p>
-						<ul
-							class="divide-y divide-outline-gray-1 border-t border-outline-gray-1"
-						>
-							<li
-								v-for="address in data.addresses"
-								:key="address.name"
-								class="py-3 text-lg text-ink-gray-9"
-							>
-								{{ address.text }}
-								<span
-									v-if="address.address_type"
-									class="text-ink-gray-6"
+					<div v-if="addressLists.length" class="mt-8">
+						<div class="space-y-6">
+							<div v-for="list in addressLists" :key="list.label">
+								<p class="t-label mb-2 text-ink-gray-7">
+									{{ list.label }}
+								</p>
+								<ul
+									class="divide-y divide-outline-gray-1 border-t border-outline-gray-1"
 								>
-									· {{ __(address.address_type) }}</span
-								>
-							</li>
-						</ul>
+									<li
+										v-for="address in list.rows"
+										:key="address.name"
+										class="py-3 text-lg text-ink-gray-9"
+									>
+										{{ address.text }}
+										<span
+											v-if="address.address_type"
+											class="text-ink-gray-6"
+										>
+											·
+											{{ __(address.address_type) }}</span
+										>
+									</li>
+								</ul>
+							</div>
+						</div>
 						<p class="mt-2 text-lg text-ink-gray-6 md:text-md">
 							{{
 								__(
@@ -394,6 +399,12 @@ import SectionHead from "@/components/SectionHead.vue";
 import { __ } from "@/translate";
 import ContactRows, { type ContactRow } from "./components/ContactRows.vue";
 
+interface Address {
+	name: string;
+	text: string;
+	address_type: string | null;
+}
+
 interface Details {
 	name: string;
 	display_name: string;
@@ -404,7 +415,8 @@ interface Details {
 	values: Record<string, any>;
 	emails: ContactRow[];
 	phones: ContactRow[];
-	addresses: { name: string; text: string; address_type: string | null }[];
+	addresses: Address[];
+	household_addresses: Address[];
 	options: {
 		genders: string[];
 		email_types: string[];
@@ -451,6 +463,16 @@ const title = computed(() =>
 	!details.data || details.data.is_you
 		? __("My Details")
 		: details.data.display_name,
+);
+// The person's own addresses, then their household's, which mail and the directory use when they have none.
+const addressLists = computed(() =>
+	[
+		{ label: __("Addresses"), rows: details.data?.addresses ?? [] },
+		{
+			label: __("Household Addresses"),
+			rows: details.data?.household_addresses ?? [],
+		},
+	].filter((list) => list.rows.length),
 );
 const showsAnniversary = computed(() =>
 	["Married", "Widowed"].includes(form.value?.values.marital_status),

@@ -12,6 +12,7 @@ from churchit.church_scope import church_filters
 from churchit.cit_foundations.doctype.cit_church.cit_church import address_line
 from churchit.cit_people.household import join_names
 from churchit.cit_people.membership import ACTIVE, CONTACT, VISITOR, living_people_filter
+from churchit.contacts import EMAIL_DOCTYPE, PHONE_DOCTYPE, get_primary_values
 from churchit.ics import calendar_text, fold
 
 # A leap year, so that a birthday on 29 February has a date to format.
@@ -148,15 +149,23 @@ def get_title(people: list[frappe._dict]) -> str:
 
 
 def get_shared_details(people: list[frappe._dict]) -> dict[str, dict]:
-	"""{person: {"email", "phone", "address", "birthday"}} holding only what each of *people* ticked to share."""
+	"""{person: {"email", "phone", "address", "birthday"}} holding only what each of *people* ticked to share.
+
+	A shared email, phone or address is the person's own, else their family's.
+	"""
 	emails = get_primary_emails([person.name for person in people if person.share_email])
 	phones = get_primary_phones([person.name for person in people if person.share_phone])
 	addresses = get_mailing_addresses([person for person in people if person.share_address])
+	families = [person.family for person in people if person.family]
+	family_emails = get_primary_values(EMAIL_DOCTYPE, "email_address", "Cit Family", families)
+	family_phones = get_primary_values(PHONE_DOCTYPE, "phone_number", "Cit Family", families)
 	details = {}
 	for person in people:
+		email = emails.get(person.name) or family_emails.get(person.family)
+		phone = phones.get(person.name) or family_phones.get(person.family)
 		details[person.name] = {
-			"email": emails.get(person.name),
-			"phone": phones.get(person.name),
+			"email": email if person.share_email else None,
+			"phone": phone if person.share_phone else None,
 			"address": addresses.get(person.name),
 		}
 		if person.share_birthday and person.birth_month and person.birth_day:

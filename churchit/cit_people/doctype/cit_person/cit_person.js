@@ -69,6 +69,8 @@ frappe.ui.form.on("Cit Person", {
 		);
 
 		show_login_church(frm);
+		show_household_contacts(frm);
+		show_relatives(frm);
 		frm.saved_user = frm.doc.user;
 		if (!frm.is_new()) {
 			add_actions(frm);
@@ -77,6 +79,10 @@ frappe.ui.form.on("Cit Person", {
 			add_merge_menu_item(frm);
 			add_remove_personal_data_menu_item(frm);
 		}
+	},
+	family(frm) {
+		show_household_contacts(frm);
+		show_relatives(frm);
 	},
 	after_save(frm) {
 		// after_save runs before refresh, so saved_user is still the login before this save.
@@ -167,6 +173,83 @@ function add_actions(frm) {
 				.then(() => frm.reload_doc()),
 		);
 	}
+}
+
+// The family's own emails, phones and addresses (household.get_contact_details) under the person's
+// own, while Family still names the household that the form loaded.
+function show_household_contacts(frm) {
+	const household = frm.doc.__onload?.household_contacts;
+	for (const fieldname of ["emails", "phones", "addresses"]) {
+		const lines =
+			household && household.family === frm.doc.family
+				? household[fieldname]
+				: [];
+		frm.get_field(`household_${fieldname}`).$wrapper.html(
+			lines.length
+				? household_contacts_html(frm, household, fieldname, lines)
+				: "",
+		);
+	}
+}
+
+function household_contacts_html(frm, household, fieldname, lines) {
+	const e = frappe.utils.escape_html;
+	const link = `<a href="${frappe.utils.get_form_link("Cit Family", household.family)}">${e(
+		household.family_name || household.family,
+	)}</a>`;
+	// Readers of a person with no address of their own use the family's (contact_cards.get_address_holder).
+	const heading =
+		fieldname === "addresses" && !frm.doc.addresses?.length
+			? __("Mail and the directory use the household address of {0}:", [
+					link,
+				])
+			: __("From the household {0}:", [link]);
+	return `<div class="text-muted small mb-3">
+		<p class="mb-1">${heading}</p>
+		<ul class="mb-0">${lines.map((line) => `<li>${e(line)}</li>`).join("")}</ul>
+	</div>`;
+}
+
+// Under Relationships, what each relative is to this person, worked out on the server
+// (household.get_relationships, Person.relationships_recorded_by_others): the household while Family still
+// names the household that the form loaded, and the people who record a relationship with this person.
+function show_relatives(frm) {
+	const household = frm.doc.__onload?.household_relationships;
+	const recorded = frm.doc.__onload?.relationships_recorded_by_others || [];
+	const blocks = [];
+	if (
+		household &&
+		household.family === frm.doc.family &&
+		household.members.length
+	) {
+		const link = `<a href="${frappe.utils.get_form_link("Cit Family", household.family)}">${frappe.utils.escape_html(
+			household.family_name || household.family,
+		)}</a>`;
+		blocks.push(
+			relatives_html(
+				__("In the household {0}:", [link]),
+				household.members,
+			),
+		);
+	}
+	if (recorded.length) {
+		blocks.push(relatives_html(__("Recorded on other people:"), recorded));
+	}
+	frm.get_field("relatives").$wrapper.html(blocks.join(""));
+}
+
+function relatives_html(heading, relatives) {
+	const e = frappe.utils.escape_html;
+	const lines = relatives.map(({ person, full_name, relationship }) => {
+		const link = `<a href="${frappe.utils.get_form_link("Cit Person", person)}">${e(
+			full_name || person,
+		)}</a>`;
+		return `<li>${relationship ? `${link}: ${e(relationship)}` : link}</li>`;
+	});
+	return `<div class="text-muted small mb-3">
+		<p class="mb-1">${heading}</p>
+		<ul class="mb-0">${lines.join("")}</ul>
+	</div>`;
 }
 
 // A staff login keeps the churches it works in when it is linked (Person.login_church_note),

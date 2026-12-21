@@ -51,8 +51,11 @@
   "emergency_contact_phone",
   "contact_information_section",
   "emails",
+  "household_emails",
   "phones",
+  "household_phones",
   "addresses",
+  "household_addresses",
   "life_events_section",
   "life_events",
   "life_facts_section",
@@ -68,6 +71,7 @@
   "deceased_date",
   "section_break_relationships",
   "relationships",
+  "relatives",
   "records_tab",
   "record_section",
   "envelope_number",
@@ -180,16 +184,31 @@
    "options": "Cit Email Address"
   },
   {
+   "fieldname": "household_emails",
+   "fieldtype": "HTML",
+   "label": "Household Emails"
+  },
+  {
    "fieldname": "phones",
    "fieldtype": "Table",
    "label": "Phone Numbers",
    "options": "Cit Phone Number"
   },
   {
+   "fieldname": "household_phones",
+   "fieldtype": "HTML",
+   "label": "Household Phones"
+  },
+  {
    "fieldname": "addresses",
    "fieldtype": "Table",
    "label": "Addresses",
    "options": "Cit Postal Address"
+  },
+  {
+   "fieldname": "household_addresses",
+   "fieldtype": "HTML",
+   "label": "Household Addresses"
   },
   {
    "allow_in_quick_entry": 1,
@@ -243,7 +262,7 @@
   },
   {
    "depends_on": "eval:doc.membership_status == \"Inactive\"",
-   "description": "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list.",
+   "description": "Why this person is no longer active. A Death life event sets Deceased, a confirmed Member Transfer out sets Transferred to another church, and a Discipline Case sets Removed from membership. Add your own reasons to the Inactive Reason list.",
    "fieldname": "inactive_reason",
    "fieldtype": "Link",
    "label": "Inactive Reason",
@@ -284,6 +303,11 @@
    "fieldtype": "Table",
    "label": "Relationships",
    "options": "Cit Person Relationship"
+  },
+  {
+   "fieldname": "relatives",
+   "fieldtype": "HTML",
+   "label": "Relatives"
   },
   {
    "fieldname": "section_break_osjz",
@@ -1050,7 +1074,7 @@
    "link_fieldname": "person"
   }
  ],
- "modified": "2026-12-01 23:07:00.000000",
+ "modified": "2026-12-19 02:12:57.358269",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Person",
@@ -1172,6 +1196,11 @@
    "permlevel": 4,
    "read": 1,
    "role": "System Manager"
+  },
+  {
+   "read": 1,
+   "role": "Church Discipline",
+   "select": 1
   }
  ],
  "route": "church-personz",

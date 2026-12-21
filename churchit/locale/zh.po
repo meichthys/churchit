@@ -691,6 +691,10 @@ msgstr "- <b>导入诗歌文件</b>：在诗歌列表中，点击<b>导入诗歌
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>导入来源</b>和<b>人员ID</b>：系统名称，以及人员导入时奉献者的ID。如果人员是从电子表格导入的，请将“导入来源”留空。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr "- <b>家庭中</b>：家庭成员表里关系所记录的、该家庭的其他每位成员，以及他们与此人的关系。<br>- <b>记录在其他人身上</b>：每位记录了与此人关系的人，反向显示。如果Noah把Martha记为他的祖母，Martha看到的Noah就是她的孙子。"
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
 msgstr "- <b>不活跃</b>：教会不再支持这位宣教士。记录会保留作为历史，但不会出现在教会通讯录、网站的宣教页面及其地图，以及周报的本周宣教士中。"
@@ -980,6 +984,10 @@ msgstr "- <b>电话号码</b>：保存时，Churchit 会按所属国家的标准
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "- <b>认献</b>和<b>奉献明细</b>：会友承诺奉献的金额和已经奉献的金额，以及可打印的年度明细（见<a href=\"/desk/manual%3A-finances\">财务手册</a>）。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>Position List</b>: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed."
+msgstr "- <b>岗位列表</b>：教会岗位，例如长老或司库，以及目前担任每个岗位的人员。通讯录中无人担任的岗位不会列出。"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>Prayer For</b>: the person that the request is for. Leave it blank for a general request, such as peace in the church. To pray for another kind of record, such as a Missionary, a Family or a Group, change <b>Prayer For Type</b> first."
 msgstr "- <b>代祷对象</b>：要为之代祷的人员。一般性的代祷事项（例如为教会的平安）可以留空。要为其他类型的记录代祷（例如宣教士、家庭或小组），请先更改<b>代祷对象类型</b>。"
@@ -1173,8 +1181,8 @@ msgid "- <b>Show Email in the Member Directory</b>, and the same boxes for Phone
 msgstr "- <b>在会友通讯录中显示邮箱</b>，以及电话、地址和生日的同类勾选框，决定其他会友在会友门户的通讯录中能看到什么。新人员一开始采用人员设置中的选项（<b>新人员显示邮箱</b>等）：显示邮箱、电话和生日，隐藏地址。通过联络卡或首次门户登录添加的人员，在自己做出选择之前不分享任何信息。会友可以在会友门户中自己更改这些选项。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- <b>Show in Directory</b>: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked."
-msgstr "- <b>在通讯录中显示</b>：在打印的教会通讯录中列出该小组的成员，前提是通讯录勾选了“小组列表”和“小组成员”选项。"
+msgid "- <b>Show in Directory</b>: lets the printed Church Directory name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private."
+msgstr "- <b>在通讯录中显示</b>：让打印的教会通讯录列出该小组成员的姓名。勾选了“小组列表”和“小组成员”选项时，成员列在小组下面；勾选了“小组名称”选项时，小组名称列在每位成员下面。如果小组成员应保持私密，请不要勾选。"
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the module that you are in. The pages you use every day are at the top, and the others are in folders."
@@ -1517,6 +1525,10 @@ msgstr "- 已退订所有邮件的奉献者不会收到明细邮件。"
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- 内容较多的信息可能需要一段时间才能发完。如果超过允许的时间仍在发送，它会在大约15分钟后自动继续。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A leader never sees a case about themselves."
+msgstr "- 领袖永远看不到关于自己的个案。"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- 会友只能选择自己和自己可以编辑的孩子。要让成人也能选择同一家庭的其他成人，请在签到设置中勾选<b>成人可为同一家庭的其他成人预先签到</b>。"
@@ -1545,6 +1557,10 @@ msgstr "- 小组被删除后，经文仍保留其小组，但不再显示小组�
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
 msgstr "- 人员可以把教会数据复制并粘贴到任何AI工具中。只有教会的规定能阻止这一点。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A person who shares their email, phone or address but has none of their own shows the family's instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
+msgstr "- 如果某人选择分享邮箱、电话或地址，但本人没有，则改为显示家庭的，取自家庭的<b>家庭电话和电子邮箱</b>和<b>家庭住址</b>。"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person with an API key, an OAuth token or a signed-in session can read and write through the REST API and Frappe's command line tool, whether AI is on or not. While AI is off, also untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>, so that no new app can register itself."
 msgstr "- 拥有API密钥、OAuth令牌或已登录会话的人员，无论AI是否开启，都可以通过REST API和Frappe的命令行工具读取和写入数据。AI关闭时，还请在<b>OAuth设置</b>中取消勾选<b>启用动态客户端注册</b>，这样就没有新应用可以自行注册。"
@@ -1556,6 +1572,10 @@ msgstr "- 一个人最近一次已完成的探访会显示在其人员表单的<
 #. Paragraph text in the Manual: People Workspace
 msgid "- A person's notes show in the Activity list at the bottom of their form, on the day each note records. Tick <b>Pinned</b> to keep a note at the top."
 msgstr "- 一个人的备注显示在其表单底部的“活动”列表中，按每条备注记录的日期排列。勾选<b>已置顶</b>可让备注保持在顶部。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgstr "- 岗位类型可以在岗位有效期间，把一个<b>角色配置</b>授予担任该岗位的每个人的登录帐号。Pastor、Elder 和 Deacon 类型授予教会惩戒（见教会惩戒）。只有系统管理员可以设置角色配置，或把这类岗位授予有登录帐号的人。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A record with <b>Shared with All Churches</b> ticked, such as a sermon, appears on the pages of every church. The <a href=\"/desk/manual%3A-foundations\">Foundations manual</a> explains sharing."
@@ -1738,6 +1758,10 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- 保存模板片刻后，Churchit会创建最初的几次聚会。之后每天按<b>提前创建周数</b>（初始为8）提前创建后续的聚会，使它们早早显示在日历上。"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr "- Churchit 会拒绝 @提及无法打开该个案的用户的评论。不过，系统管理员仍能在 ToDo 列表中看到个案的每项分配及其备注。"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes the names except the last name, the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
 msgstr "- Churchit会删除除姓以外的名字、邮箱、电话、地址、信件、照片、医疗备注、紧急联系人、过敏信息、结婚纪念日、技能、教会字段、门户登录和导入ID。此人不再显示在通讯录中，门户登录也会被禁用。"
 
@@ -1788,6 +1812,10 @@ msgstr "- 每个家庭是一个条目，带有家庭照片和姓名。主要邮�
 #. Paragraph text in the Manual: People Workspace
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- 每个导入的人员的来源都是“导入”，“导入来源”和“导入ID”显示他们来自哪里。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr "- 每位成员的人员表单会显示其他成员与他们的关系，例如主要联系人的儿子会看到父亲（参见与其他家庭的关系）。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Each night, Churchit writes this week and counts last week again, so a late check-in or a late collection still counts. Members, groups and serving are counted on the day the record is written."
@@ -2049,6 +2077,10 @@ msgstr "- 没有电子邮箱的明细请打印后邮寄。如果网站还不能�
 msgid "- Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on event sign-ups are removed, also on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name."
 msgstr "- 关于此人的记录会删除其历史记录、评论和附件：背景审查、关怀请求、辅导个案、奉献明细、服事安排等。此人的人员备注、联络卡、表单回复、小组加入申请以及保护此人的接送限制都会被删除。此人未关闭的跟进卡会被关闭。此人在聚会报名中的答案和填写的资料会被删除，用其任一电子邮箱进行的访客报名也一样。此人的性别会变为“未知”，家庭名称中也会去掉此人的名。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- Remove Personal Data keeps the case but deletes its comments and attachments."
+msgstr "- “删除个人资料”会保留个案，但删除其评论和附件。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Reports for a date range include all of the last day, so a gift at 11:59 PM on the last day counts."
 msgstr "- 按日期范围的报表包括最后一天的全天，因此最后一天晚上11:59的奉献款也会计入。"
@@ -2258,8 +2290,8 @@ msgid "- The portal login moves to the kept record when it has none. The kept pe
 msgstr "- 如果保留的记录没有门户登录，门户登录会转到保留的记录。保留的人员留在自己的家庭中；如果此人没有家庭，则加入被删除记录的家庭。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- 主要联系人及其配偶会根据人员的“配偶”字段标为“丈夫”和“妻子”。没有关系的会友配偶会根据该会友得到一个关系，例如儿子的妻子标为“儿媳”。"
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The public church calendar shows the rooms of an Event's approved bookings."
@@ -2421,6 +2453,10 @@ msgstr "- “使用”、“采用类型”、“采用紧急程度”和“起�
 msgid "- When <b>Email Before a Planned Visit</b> is on under Reminders in <b>People Settings</b>, a Planned or Scheduled visit emails the visitor and the Church Managers before the visit. <b>Days Before the Visit</b> sets when (1 day at first)."
 msgstr "- 当<b>人员设置</b>的“提醒”下开启了<b>计划探访前发送邮件</b>时，状态为“已计划”或“已排定”的探访会在探访前给探访人和教会管理员发送邮件。<b>探访前天数</b>设定何时发送（默认1天）。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- When AI is turned on (see <a href=\"/desk/manual%3A-foundations\">AI and your church's data</a>), Churchit's AI features send cases only to a local or zero retention model, and Flow knowledge does not read them."
+msgstr "- 开启AI后（见<a href=\"/desk/manual%3A-foundations\">AI与教会的数据</a>），Churchit的AI功能只会把个案发送给本地模型或不保留数据的模型，Flow知识也不会读取个案。"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- When a form asks for an Event, such as a Bulletin or a Collection, the list shows the events from today on first, then the past ones."
 msgstr "- 当表单需要选择聚会时（例如周报或奉献批次），列表会先显示今天及以后的聚会，然后是过去的聚会。"
@@ -2498,8 +2534,8 @@ msgid "- When you add or change an address, Churchit sends the address text, nev
 msgstr "- 添加或更改地址时，Churchit会把地址文字（绝不包括姓名）发送给OpenStreetMap搜索服务，并在几秒钟内填写其位置。如果该服务找不到地址，它就不会出现在地图上：请修正地址后再次保存。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- 更改主要联系人时，家庭会被重新命名，每个关系都会改为相对于新主要联系人的关系。Churchit无法推算的关系会被清空，并有一条信息列出需要手动设置的成员。"
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you give a Married person a spouse, the spouse is linked back as Married and gets the same Wedding life event, with its date, location and officiant. The couple shares one family: if only one has a family, the other joins it. If neither has one, Churchit makes a family named after the person you save."
@@ -2548,6 +2584,10 @@ msgstr "- 勾选“需要跟进”后，表单上的<b>安排跟进</b>会为同
 #. Paragraph text in the Manual: People Workspace
 msgid "- With more than one church, a family belongs to the church of its Primary Contact."
 msgstr "- 有多个教会时，家庭属于其主要联系人所在的教会。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- With more than one church, leaders see only the cases of their own churches, and only the person's church can open a case for them."
+msgstr "- 有多个教会时，领袖只能看到自己教会的个案，而且只有此人所属的教会才能为其开立个案。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- With more than one church, the Calendar of a church with published branch churches offers <b>Include branch churches</b>."
@@ -2727,6 +2767,10 @@ msgstr "1. 为自助签到设备添加一个用户，角色设为<b>教会签到
 msgid "1. Add a row and fill in the <b>Date Received</b>."
 msgstr "1. 添加一行，并填写<b>收到日期</b>。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Add a row to <b>Steps</b> for each meeting with the person: the <b>Date</b>, the <b>Stage</b> and <b>Who Was There</b>.<br>2. Open the row to write the <b>Notes</b>.<br>3. Save. The case shows the <b>Stage</b> of its latest step."
+msgstr "1. 每次与此人见面，就在<b>步骤列表</b>中添加一行：填写<b>日期</b>、<b>阶段</b>和<b>在场人员</b>。<br>2. 打开该行，写下<b>备注</b>。<br>3. 保存。个案会显示最新一个步骤的<b>阶段</b>。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Add an Alms Request with the <b>Recipient</b> (a person or a family), the <b>Amount</b> and the need. With more than one church, the <b>Requester</b> must be a person of your church."
 msgstr "1. 添加一条救济申请，填写<b>受助人</b>（一个人员或一个家庭）、<b>金额</b>和所需的帮助。有多个教会时，<b>申请人</b>必须是您教会的人员。"
@@ -2824,8 +2868,8 @@ msgid "1. Open <b>Care Requests</b> and click <b>Add Care Request</b>.<br>2. Pic
 msgstr "1. 打开<b>关怀请求</b>，点击<b>添加关怀请求</b>。<br>2. 选择该请求所关怀的<b>人员</b>。<b>关怀同工</b>会根据此人的关怀分配自动填写（见下文）。您可以更改。<br>3. 选择<b>类型</b>（例如送餐或医院探访）和<b>紧急程度</b>。您可以添加更多关怀请求类型。<br>4. 描述需要，然后保存。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
-msgstr "1. 在人员侧边栏中打开<b>教会通讯录</b>。<br>2. 选择选项（见下文）。每次选择后预览都会更新。<br>3. 点击<b>打印通讯录</b>，以PDF格式打开通讯录，然后从那里打印。"
+msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
+msgstr "1. 在人员侧边栏中打开<b>教会通讯录</b>。<br>2. 选择选项（见下文）。将指针停在某个选项上可看到它的作用。每次选择后预览都会更新。<br>3. 点击<b>打印通讯录</b>，以PDF格式打开通讯录，然后从那里打印。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open <b>Church Emails</b> and click <b>Add Church Email</b>. You can also open a <a href=\"/desk/manual%3A-people\">Group</a> and click <b>Actions</b>, then <b>Send Church Email</b>, or tick people in the <a href=\"/desk/manual%3A-people\">Person</a> list and click <b>Actions</b>, then <b>New Church Email</b>."
@@ -2846,6 +2890,10 @@ msgstr "1. 在“数据”文件夹中打开<b>联系信息核对</b>，点击<b
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Customize Form</b> and choose Person or Family.<br>2. Find the row <b>Church Fields</b> at the end of the fields table, and add the new field below it. Do not tick <b>Mandatory</b>: Churchit adds people from cards, imports and the member portal without church fields.<br>3. To show a Person field only to Church Managers, Church People Editors and check-in users, set its <b>Perm Level</b> to 1. Do not set a Perm Level on a Family field: nobody could see it.<br>4. Click <b>Update</b>."
 msgstr "1. 打开<b>定制表单</b>，选择人员或家庭。<br>2. 在字段表的末尾找到<b>教会字段</b>这一行，在它下面添加新字段。不要勾选<b>必填字段</b>：Churchit会从卡片、导入和会友门户添加人员，这些人员没有教会字段的值。<br>3. 如果某个人员字段只应显示给教会管理员、教会人员编辑和签到用户，请将其<b>权限级别</b>设为1。不要为家庭字段设置权限级别：否则没有人能看到它。<br>4. 点击<b>更新</b>。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>Add Discipline Case</b>.<br>2. Pick the <b>Person</b>.<br>3. In <b>Summary</b>, write the concern in a few factual words.<br>4. Save."
+msgstr "1. 打开<b>惩戒个案</b>（在“会籍”文件夹中），点击<b>添加惩戒个案</b>。<br>2. 选择<b>人员</b>。<br>3. 在<b>概要</b>中用几句话如实写下所关切的事。<br>4. 保存。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it is not at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -2978,6 +3026,10 @@ msgstr "1. 为每个步骤保存一个智能名单，例如小组数为1或以�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Set <b>DocType</b> to the record to send, such as Person or Connection Card, and <b>Doc Event</b> to when it goes, such as after_insert for a new record."
 msgstr "1. 将<b>单据类型</b>设为要发送的记录，例如人员或联络卡，并将<b>单据事件</b>设为发送时机，例如新记录用after_insert。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Set the <b>Status</b>: <b>Restored</b> when the person repents, <b>Removed from Membership</b> when the church removes them, or <b>Closed</b> when the case ends in another way.<br>2. Fill in the <b>End Date</b>.<br>3. Save."
+msgstr "1. 设置<b>状态</b>：此人悔改时选<b>已恢复</b>，教会将其除名时选<b>已移出会籍</b>，个案以其他方式结束时选<b>已关闭</b>。<br>2. 填写<b>结束日期</b>。<br>3. 保存。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.<br>2. Click <b>Open</b> beside a task. A new task opens in a new tab, filled in and not saved.<br>3. Check it, change what you want and save. Then assign it to a person (see Tasks)."
@@ -3587,8 +3639,8 @@ msgid "<b>Churches in the EU or the UK.</b> Church records can show religious be
 msgstr "<b>欧盟或英国的教会。</b>教会记录可能显示宗教信仰，法律对此有特别的保护。在发送个人数据之前，请签署服务商的DPA，并询问您的数据保护顾问是否需要先进行数据保护影响评估（DPIA）。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each person's primary phone and email.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
-msgstr "<b>联系信息</b>（初始全部开启）<br>- <b>电话号码</b>和<b>电子邮件</b>：每个人的主要电话和邮箱。<br>- <b>地址</b>：每个家庭的主要地址。如果某位会友自己的主要地址不同，会显示在其姓名下方。"
+msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. A member whose own primary phone or email differs shows it under their name.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
+msgstr "<b>联系信息</b>（初始全部开启）<br>- <b>电话号码</b>和<b>电子邮件</b>：每个家庭的主要电话和邮箱，取自家庭的家庭电话和电子邮箱。如果某位会友自己的主要电话或邮箱不同，会显示在其姓名下方。<br>- <b>地址</b>：每个家庭的主要地址。如果某位会友自己的主要地址不同，会显示在其姓名下方。"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<b>Copy</b> puts an answer on the clipboard. The AI does not write a sermon or a prayer. Where Christian traditions differ, the questions show the main views fairly, and the AI adds no teaching that the sermon does not give. Verse text in an answer comes from your church's free default translation, never from the AI. Read each answer against your own teaching."
@@ -3669,6 +3721,10 @@ msgstr "<b>访客和他们的人员记录。</b>访客的报名起初没有关�
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>现场人数</b>是房间里的人数，无论是否登记姓名（见签到站下的“现场人数”）。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr "<b>家庭资料。</b>每个表格下方，表单会显示此人所属家庭的电子邮件、电话和地址，并附有指向该家庭的链接。请在家庭中修改它们。没有自己地址的人使用家庭地址：通讯录、名片夹、邮寄标签、联系信息核对卡和 <b>Member Profile Card</b> 都会显示它。"
 
 #. Paragraph text in the Help Workspace
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -3783,8 +3839,8 @@ msgid "<b>Shared emails and phones.</b> When two people really use the same emai
 msgstr "<b>共用的邮箱和电话。</b>当两个人确实使用同一个邮箱或电话时（例如夫妻共用的邮箱，或孩子使用父母的电话），请在两人的记录中都填写。在所有者那一行，<b>共享自</b>留空；所有者通常是用它登录会友门户的人。在其他每个人的那一行，把“共享自”设为所有者。家庭可以使用某位会友的邮箱或电话，而无需设置“共享自”。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
-msgstr "<b>显示</b><br>- <b>照片</b>：显示照片。<br>- <b>岗位</b>：显示每个人目前在教会担任的岗位。<br>- <b>会籍</b>（默认开启）：显示每个人与教会的关系，例如会友或来访者。<br>- <b>家庭关系</b>（默认开启）：显示每个人在家庭中的关系，例如妻子或儿子。"
+msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Group Names</b>: shows the groups each person belongs to, on a row under their name. Only active groups with <b>Show in Directory</b> ticked are named.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
+msgstr "<b>显示</b><br>- <b>照片</b>：显示照片。<br>- <b>岗位</b>：显示每个人目前在教会担任的岗位。<br>- <b>小组名称</b>：在每个人姓名下面的一行显示其所属的小组。只显示勾选了<b>在通讯录中显示</b>的活跃小组。<br>- <b>会籍</b>（默认开启）：显示每个人与教会的关系，例如会友或来访者。<br>- <b>家庭关系</b>（默认开启）：显示每个人在家庭中的关系，例如妻子或儿子。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<b>Sign in to Churchit with another account</b>, such as Google, Keycloak or Authentik:"
@@ -4067,8 +4123,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/care-requests-light.webp?v=2d359d39\" alt=\"关怀看板，“已申请”、“已初评”和“进行中”各有一个请求\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/care-requests-dark.webp?v=1522c355\" alt=\"关怀看板，“已申请”、“已初评”和“进行中”各有一个请求\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"教会通讯录的选项，以及包含每个家庭的照片、会籍、电话、邮箱和地址的预览\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"教会通讯录的选项，以及包含每个家庭的照片、会籍、电话、邮箱和地址的预览\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"教会通讯录的选项，以及包含每个家庭的照片、会籍、电话、邮箱和地址的预览\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"教会通讯录的选项，以及包含每个家庭的照片、会籍、电话、邮箱和地址的预览\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=8cca979d\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=9cbc77a1\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
@@ -4442,6 +4498,10 @@ msgstr "<span class=\"h2\">🔖经文出处</span>"
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗把记录发送到其他系统</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🕊️Church Discipline</span>"
+msgstr "<span class=\"h2\">🕊️教会惩戒</span>"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h2\">🖥️Presentations</span>"
 msgstr "<span class=\"h2\">🖥️投影放映</span>"
@@ -4787,6 +4847,10 @@ msgstr "<span class=\"h3\">Flow中的Churchit智能体</span>"
 msgid "<span class=\"h3\">Churchit's rules for AI apps</span>"
 msgstr "<span class=\"h3\">Churchit对AI应用的规则</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Close a case</span>"
+msgstr "<span class=\"h3\">关闭个案</span>"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"h3\">Colors and look</span>"
 msgstr "<span class=\"h3\">颜色和外观</span>"
@@ -4934,6 +4998,10 @@ msgstr "<span class=\"h3\">访客的奉献款</span>"
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Give links and QR codes</span>"
 msgstr "<span class=\"h3\">奉献链接和QR码</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Give the leaders access</span>"
+msgstr "<span class=\"h3\">给领袖开通权限</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Giving reports</span>"
@@ -5163,6 +5231,10 @@ msgstr "<span class=\"h3\">给听众的笔记</span>"
 msgid "<span class=\"h3\">On the website</span>"
 msgstr "<span class=\"h3\">在网站上</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Open a case</span>"
+msgstr "<span class=\"h3\">开立个案</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Open an event for sign-ups</span>"
 msgstr "<span class=\"h3\">开放聚会报名</span>"
@@ -5315,6 +5387,10 @@ msgstr "<span class=\"h3\">记录退款</span>"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h3\">Record an answer</span>"
 msgstr "<span class=\"h3\">记录答复</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Record each step</span>"
+msgstr "<span class=\"h3\">记录每个步骤</span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Rehearsal media</span>"
@@ -5773,6 +5849,10 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">删除人员</span><br>删除人员则不同：这会把该人员从其家庭中移除并解除配偶关系，移除其他人与其之间的关系，并删除其会籍历史，因此该人员不会再出现在会籍变动报表中。有人要求被遗忘时，请使用“删除个人资料”；遇到重复记录时，请使用“合并”。"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case keeps no change history, so a deleted note or case is gone for good. Cases do not show on the person's timeline or in search. An AI app that a leader connects can read the cases, as the leader can.<br>In a comment, @mention only other leaders: a mention sends the comment to that user, also by email. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">请为个案保密</span><br>只写事实，不写传言，只写领袖需要知道的内容。个案不保留更改记录，因此删除的备注或个案将永久消失。个案不会显示在此人的时间线中，也无法搜索到。领袖连接的AI应用可以像领袖一样读取个案。<br>在评论中只用@提及其他领袖：提及会把评论发送给该用户，也会通过电子邮件发送。附加到个案的文件必须设为私密。"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You cannot undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">合并两个人员</span><br>合并无法撤销。被移除的记录会被永久删除。"
 
@@ -5868,6 +5948,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>每�
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Each fall, the church secretary prints a directory booklet for the members. She ticks Members Only, Photos and Hide Non Active People, adds the Birthday List and the Notes Page, and ticks Booklet and Page Numbers. She prints the PDF double-sided, folds the sheets in half and staples them."
 msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>每年秋天，教会秘书都会为会友打印一本通讯录小册子。她勾选“仅限会友”、“照片”和“隐藏不活跃人员”，添加“生日列表”和“备注页”，并勾选“小册子”和“页码”。她把PDF双面打印出来，将纸张对折并装订。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Elder Brown hears that Tom, a member, has left his family. He meets Tom alone and opens a case with a Private Conversation step. Tom does not listen, so a month later Elder Brown goes back with two other elders and adds a With Witnesses step. Tom repents, the elders add a Restoration step, and they set the Status to Restored."
+msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>布朗长老听说会友汤姆离开了家庭。他单独与汤姆见面，并开立个案，添加一个“私下谈话”步骤。汤姆没有听从，一个月后布朗长老带着另外两位长老再次前往，并添加一个“带证人同往”步骤。汤姆悔改后，长老们添加一个“恢复”步骤，并把状态设为已恢复。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>First Church already has a website made by a designer. It wants Churchit only for the member portal, online giving and the calendar. It ticks Turn Off the Public Website and puts links to /give and /calendar on its own website. Members who follow those links sign in once."
@@ -6155,8 +6239,12 @@ msgid "<table class=\"manual-table\"><tr><th>Purpose</th><th>Used for</th></tr><
 msgstr "<table class=\"manual-table\"><tr><th>目的</th><th>用于</th></tr><tr><td><b>教会消息</b></td><td>新的教会邮件。</td></tr><tr><td><b>小组消息</b></td><td>从小组发送的教会邮件。</td></tr><tr><td><b>儿童安全</b></td><td>从签到站发给家长的呼叫。</td></tr><tr><td><b>活动报名</b></td><td>聚会报名的提醒。</td></tr><tr><td><b>服事</b></td><td>事工团队的服事邀请和提醒。只有当此人同意通过短信接收“服事”信息时，才会收到事工团队的短信；但事工团队的邮件会发给每个被邀请服事的人。</td></tr></table>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>角色配置</th><th>所给权限</th></tr><tr><td><b>教会同工</b></td><td>查询人员、活动、小组和事工，阅读已发布的会议记录，并管理自己的代祷事项、报名和房间预订。</td></tr><tr><td><b>教会办公室</b></td><td>还可以添加和修改人员、家庭、小组和会籍转移（教会人员编辑角色）。</td></tr><tr><td><b>教会关怀团队</b></td><td>还负责关怀、辅导、探访、背景审查，以及代祷事项和救济申请（教会牧养关怀角色）。</td></tr><tr><td><b>教会司库</b></td><td>还负责奉献批次、支出、基金、预算和奉献明细（教会财务角色）。</td></tr><tr><td><b>教会签到义工</b></td><td>只使用<a href=\"/desk/manual%3A-ministries\">签到站</a>。</td></tr><tr><td><b>教会跟进团队</b></td><td>只处理跟进卡。</td></tr><tr><td><b>教会分堂管理员</b></td><td>可管理一个分堂中的一切，但不包括网站以及共享的报表和数据面板。</td></tr><tr><td><b>教会管理员</b></td><td>可管理一切，包括设置。</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Discipline</b></td><td>Opens Discipline Cases only. The pastor, the elders and the deacons get it from their positions.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings, but not Discipline Cases.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>角色配置</th><th>所给权限</th></tr><tr><td><b>教会同工</b></td><td>查询人员、活动、小组和事工，阅读已发布的会议记录，并管理自己的代祷事项、报名和房间预订。</td></tr><tr><td><b>教会办公室</b></td><td>还可以添加和修改人员、家庭、小组和会籍转移（教会人员编辑角色）。</td></tr><tr><td><b>教会关怀团队</b></td><td>还负责关怀、辅导、探访、背景审查，以及代祷事项和救济申请（教会牧养关怀角色）。</td></tr><tr><td><b>教会司库</b></td><td>还负责奉献批次、支出、基金、预算和奉献明细（教会财务角色）。</td></tr><tr><td><b>教会签到义工</b></td><td>只使用<a href=\"/desk/manual%3A-ministries\">签到站</a>。</td></tr><tr><td><b>教会跟进团队</b></td><td>只处理跟进卡。</td></tr><tr><td><b>教会惩戒</b></td><td>只能打开惩戒个案。牧师、长老和执事通过其岗位获得此配置。</td></tr><tr><td><b>教会分堂管理员</b></td><td>可管理一个分堂中的一切，但不包括网站以及共享的报表和数据面板。</td></tr><tr><td><b>教会管理员</b></td><td>可管理一切，包括设置，但不包括惩戒个案。</td></tr></table>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>阶段</th><th>含义</th></tr><tr><td><b>私下谈话</b></td><td>一个人单独与对方谈话（马太福音18:15）。</td></tr><tr><td><b>带证人同往</b></td><td>再带一两个人同去（马太福音18:16）。</td></tr><tr><td><b>告诉教会</b></td><td>领袖把这件事告诉教会（马太福音18:17）。</td></tr><tr><td><b>恢复</b></td><td>此人悔改，教会重新接纳他（哥林多后书2:6-8）。</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up waits for approval or for payment, and holds its places meanwhile.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up waits for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6289,6 +6377,10 @@ msgstr "辅导个案是关于与某一个人进行牧养辅导的保密档案：
 #. Description of the Onboarding Step 'Counseling Cases'
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
 msgstr "辅导个案是保密档案：谁接受辅导、由谁辅导，以及每次会谈的备注。只有教会牧养关怀、教会管理员和系统管理员用户可以打开，因此其他同工、会友和义工看不到，除非管理员与他们共享该个案。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A Discipline Case is a confidential record of church discipline with one person, step by step as Jesus teaches in Matthew 18:15-17. Its aim is to restore the person (Galatians 6:1). Only the leaders that you give the Church Discipline role, such as the pastor, the elders and the deacons, can see or change cases. Church Manager, office and care team users cannot open them."
+msgstr "惩戒个案是关于某人的教会惩戒的保密记录，按照耶稣在马太福音18:15-17所教导的，一步一步记录。其目的是挽回此人（加拉太书6:1）。只有您授予“教会惩戒”角色的领袖，例如牧师、长老和执事，才能查看或更改个案。教会管理员、办公室和关怀团队的用户无法打开个案。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
@@ -6594,6 +6686,10 @@ msgstr "已通过但超过到期日期的审查显示为“已过期”。"
 #. Description of a DocType
 msgid "A collection of people with a related purpose (e.g. Sunday School class, ministry, small group, committee, etc.)"
 msgstr "一群有共同目的的人（例如主日学班级、事工、小组、委员会等）"
+
+#. Description of a DocType
+msgid "A confidential record of church discipline with one person, step by step as in Matthew 18:15-17. Only users with the Church Discipline role can open it."
+msgstr "关于某人的教会惩戒的保密记录，按马太福音18:15-17的步骤记录。只有具有“教会惩戒”角色的用户才能打开。"
 
 #. Description of a DocType
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
@@ -7533,6 +7629,7 @@ msgstr "会计"
 
 #. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Settings'
+#. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "致谢文字"
@@ -7587,6 +7684,10 @@ msgstr "活跃会友"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Send To' (Select) field in DocType 'Cit Email'
@@ -7966,10 +8067,31 @@ msgstr "地址已复制"
 msgid "Adds a Death life event."
 msgstr "添加一个“去世”人生大事。"
 
+msgid "Adds a lined page for handwritten notes."
+msgstr "添加一页带横线的页面，用于手写备注。"
+
+msgid "Adds a list of birthdays near the end, in calendar order."
+msgstr "在末尾添加一份生日列表，按日历顺序排列。"
+
+msgid "Adds a list of the active groups, with each name and description."
+msgstr "添加一份活跃小组列表，包含每个小组的名称和描述。"
+
+msgid "Adds a list of the church positions, with the people who hold each one today."
+msgstr "添加一份教会岗位列表，包含目前担任每个岗位的人员。"
+
+msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
+msgstr "在末尾添加一份结婚纪念日列表。夫妻共用一行，例如John & Mary Smith。"
+
+msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
+msgstr "添加一页当前宣教士及其人员，他们随后不再出现在家庭页面上。敏感宣教士不显示国家、邮件或网站。"
+
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "添加第三张纸，印上该聚会流程中那篇讲道的讲义，每张印两份，可裁成两张半页插页。"
+
+msgid "Adds an empty last page, so nothing prints on the back cover."
+msgstr "添加一个空白的最后一页，使封底上不会打印任何内容。"
 
 #. Description of the 'Enable Multi-Church' (Check) field in DocType 'Cit
 #. Features'
@@ -8423,12 +8545,14 @@ msgstr "紧急代祷事项在代祷清单和周报中排在最前面，其邮件
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries"
 msgstr "结婚纪念日"
 
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries For"
 msgstr "结婚纪念日范围"
@@ -8526,6 +8650,7 @@ msgstr "蒙应允起始日期"
 #. Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Room Booking'
+#. Label of the section_break_answers (Section Break) field in DocType 'Cit
 #. Form Response'
 #. Label of the answers (Table) field in DocType 'Cit Form Response'
 #. Label of a field in the form Web Form
@@ -9161,6 +9286,7 @@ msgstr "银行对账报表"
 
 #. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Settings'
+#. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Wording'
 msgid "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off."
 msgstr "银行转账、定期转账或邮寄的详细信息。奉献页面会在表单下方显示这段文字，在线奉献关闭时也会显示。"
@@ -9204,6 +9330,11 @@ msgstr "开启AI之前"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Before staff use AI, a Church Manager or a System Manager can try the church's AI models with made-up data. On a site with Flow, click <b>Check the Models</b> in the Model Check part of AI Settings."
 msgstr "在同工使用AI之前，教会管理员或系统管理员可以用虚构的数据试用教会的AI模型。在装有Flow的站点上，点击AI设置中“模型检查”部分的<b>检查模型</b>。"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Before the Church"
+msgstr "告诉教会"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until then, the form says so at the top."
@@ -9326,6 +9457,7 @@ msgstr "生日"
 
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Birthdays For"
 msgstr "生日范围"
@@ -10403,6 +10535,10 @@ msgstr "教会通讯录"
 msgid "Church Directory Report"
 msgstr "教会通讯录报表"
 
+#. Name of a role
+msgid "Church Discipline"
+msgstr "教会惩戒"
+
 msgid "Church Donation"
 msgstr "教会奉献"
 
@@ -10457,6 +10593,7 @@ msgstr "教会历史标题"
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Church Image"
 msgstr "教会图片"
@@ -10475,6 +10612,7 @@ msgstr "教会简介"
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
@@ -10620,6 +10758,7 @@ msgstr "教会用户"
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
 msgid "Church Verse"
@@ -11057,6 +11196,14 @@ msgstr "辅导个案"
 #. Name of a DocType
 msgid "Cit Counseling Session"
 msgstr "辅导会谈"
+
+#. Name of a DocType
+msgid "Cit Discipline Case"
+msgstr "惩戒个案"
+
+#. Name of a DocType
+msgid "Cit Discipline Step"
+msgstr "惩戒步骤"
 
 #. Name of a DocType
 msgid "Cit Donation"
@@ -11957,6 +12104,7 @@ msgstr "联系信息"
 #. Bulletin'
 #. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
@@ -12597,6 +12745,7 @@ msgstr "请用一两句话描述您需要什么。"
 #. Label of the description (Small Text) field in DocType 'Cit Event Schedule'
 #. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Item'
+#. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Selection'
 #. Label of the description (Small Text) field in DocType 'Cit Event Type'
 #. Label of the description (Text Editor) field in DocType 'Cit Ministry'
@@ -12611,8 +12760,10 @@ msgstr "请用一两句话描述您需要什么。"
 #. Label of the description (Small Text) field in DocType 'Cit Room Setup'
 #. Label of the description (Small Text) field in DocType 'Cit Address Type'
 #. Label of the description (Small Text) field in DocType 'Cit Background Check
+#. Type'
 #. Label of the description (Text) field in DocType 'Cit Care Request'
 #. Label of the description (Small Text) field in DocType 'Cit Care Request
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Connection Card
 #. Interest'
 #. Label of the description (Small Text) field in DocType 'Cit Email Type'
@@ -12631,6 +12782,7 @@ msgstr "请用一两句话描述您需要什么。"
 #. Label of the description (Small Text) field in DocType 'Cit Note Category'
 #. Label of the description (Small Text) field in DocType 'Cit Pathway'
 #. Label of the description (Small Text) field in DocType 'Cit Person Relation
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Phone Type'
 #. Label of the description (Small Text) field in DocType 'Cit Position Type'
 #. Label of the description (Small Text) field in DocType 'Cit Skill'
@@ -12715,6 +12867,10 @@ msgstr "通讯录"
 msgid "Directory and Portal"
 msgstr "通讯录和门户"
 
+#. Label of a Sidebar Item
+msgid "Discipline Cases"
+msgstr "惩戒个案"
+
 #. Label of the discount (Currency) field in DocType 'Cit Event Sign-Up'
 msgid "Discount"
 msgstr "折扣"
@@ -12767,13 +12923,14 @@ msgid ""
 "Do not use the Administrator user for daily work. Keep it for setting up and for repairs. Make a separate user for each leader or staff member.\n"
 "\n"
 "The tour asks for the email address and name, and then for a role profile. The role profile sets what the user may do:\n"
-"- Church Manager: everything, including settings. Best for church leaders.\n"
+"- Church Manager: everything, including settings, but not Discipline Cases. Best for church leaders.\n"
 "- Church Staff: reads people, groups and events, and changes only the records they add.\n"
 "- Church Office: day-to-day work with people, groups and events.\n"
 "- Church Treasurer: giving, expenses and funds.\n"
 "- Church Care Team: care, counseling and visits.\n"
 "- Church Check-In Volunteer: the check-in station only.\n"
 "- Church Follow-up Team: only the follow-up cards given to them.\n"
+"- Church Discipline: only Discipline Cases. The pastor, the elders and the deacons get it from their positions.\n"
 "- Church User: for members. It gives no access to the desk.\n"
 "\n"
 "A user with no role profile cannot open the desk. A System Manager can create users."
@@ -12781,13 +12938,14 @@ msgstr ""
 "不要用Administrator用户做日常工作，只把它留作设置和修复之用。请为每位带领人或同工单独创建一个用户。\n"
 "\n"
 "导览会先询问电子邮箱和姓名，然后询问角色配置。角色配置决定该用户可以做什么：\n"
-"- 教会管理员：所有操作，包括设置。最适合教会带领人。\n"
+"- 教会管理员：所有操作，包括设置，但不包括惩戒个案。最适合教会带领人。\n"
 "- 教会同工：可以查看人员、小组和活动，只能更改自己添加的记录。\n"
 "- 教会办公室：处理人员、小组和活动的日常工作。\n"
 "- 教会司库：奉献、支出和基金。\n"
 "- 教会关怀团队：关怀、辅导和探访。\n"
 "- 教会签到义工：只能使用签到站。\n"
 "- 教会跟进团队：只能处理分配给他们的跟进卡。\n"
+"- 教会惩戒：只能处理惩戒个案。牧师、长老和执事通过其岗位获得此配置。\n"
 "- 教会用户：供会友使用，不能进入工作台。\n"
 "\n"
 "没有角色配置的用户无法打开工作台。系统管理员可以创建用户。"
@@ -13001,6 +13159,11 @@ msgstr "奉献设置中的每个支付网关行都有一个<b>教会</b>字段�
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "每笔奉献款和支出仍属于收到或支出它的教会，所以报表只向每个教会显示它自己的资金。只有共享基金的教会可以停止共享，也只有拥有基金的教会可以通过转账转移其中的资金。"
 
+#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
+#. Type'
+msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
+msgstr "此岗位的每位担任者若有登录帐号，在岗位有效期间获得此角色配置，岗位结束时失去它。只有系统管理员可以更改它。"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows a preview and adds the people in the background."
 msgstr "每次导入都通过Frappe的<b>数据导入</b>工具进行，该工具位于人员侧边栏的数据文件夹中。它会读取文件、显示预览，并在后台添加人员。"
@@ -13012,6 +13175,10 @@ msgstr "每个网络地址每分钟最多只能提交该表单10次。在繁忙�
 #. Paragraph text in the Manual: People Workspace
 msgid "Each label prints on its own 3.5 x 1.125 inch page, for a roll label printer such as a DYMO LabelWriter (30252 labels) or a Brother QL (DK-1201 labels). A label skips an address marked Returned and uses the family's address when the person has none. The country prints only when it is not your church's country."
 msgstr "每张标签打印在单独的3.5 x 1.125英寸页面上，适用于DYMO LabelWriter（30252标签）或Brother QL（DK-1201标签）等卷式标签打印机。标签会跳过标记为“已交回”的地址；如果该人员没有地址，则使用其家庭的地址。只有当国家不是您教会所在的国家时，才会打印国家。"
+
+#. Description of the 'Steps' (Table) field in DocType 'Cit Discipline Case'
+msgid "Each meeting with the person. The case takes its stage from the latest step."
+msgstr "与此人的每一次见面。个案的阶段取自最新的步骤。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each member of a family has a <b>Household Role</b>:"
@@ -13064,8 +13231,8 @@ msgid "Each room gets its own booking. Book a room that asks questions on its ow
 msgstr "每个房间单独预订。需要回答问题的房间，请在它自己的房间预订表单上预订。"
 
 #. Paragraph text in the Help Workspace
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "每个示例登录帐号（例如：mary.johnson@example.com）的密码就是它的电子邮箱地址。"
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr "每个示例登录帐号（例如：sarah.hebron@example.com）的密码就是它的电子邮箱地址。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -13536,17 +13703,29 @@ msgstr "每两周"
 
 #. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Fund'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Vendor'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Belief'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Event'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Ministry'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Song'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Asset'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Location'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Meeting Minutes'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Room'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Handout'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Series'
 msgid "Every church can see and use this record. Leave off to keep it to this church."
 msgstr "每个教会都可以查看和使用此记录。不勾选则仅限本教会。"
@@ -13605,6 +13784,10 @@ msgstr "每{0}年"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
@@ -13905,6 +14088,9 @@ msgstr "文件已添加。"
 #. Group in Cit Group's connections
 msgid "Files"
 msgstr "文件"
+
+msgid "Files of a discipline case are private. Upload the file again with Private ticked."
+msgstr "惩戒个案的文件是私密的。请勾选“私密”后重新上传文件。"
 
 msgid "Files of a group are private. Upload the file again with Private ticked."
 msgstr "小组的文件是私密的。请勾选“私密”后重新上传文件。"
@@ -14415,6 +14601,10 @@ msgstr "来自教会"
 msgid "From the household role in the Family, or else from the age."
 msgstr "取自家庭中的家庭角色；没有家庭角色时根据年龄确定。"
 
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr "来自家庭 {0}："
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 msgid "From the ministry team positions that list this person."
@@ -14894,6 +15084,9 @@ msgstr "小组成员"
 msgid "Group Name"
 msgstr "小组名称"
 
+msgid "Group Names"
+msgstr "小组名称"
+
 #. Label of a Sidebar Item
 msgid "Group Roles"
 msgstr "小组角色"
@@ -15028,13 +15221,21 @@ msgstr "帮助对象"
 #. Expense Type'
 #. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Church'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Check-In'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Assignment'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Block'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Location'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Task'
 msgid "Hidden Fields"
 msgstr "隐藏字段"
@@ -15170,8 +15371,13 @@ msgstr "小时"
 msgid "Household"
 msgstr "家庭"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 msgid "Household Addresses"
 msgstr "家庭地址"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+msgid "Household Emails"
+msgstr "家庭电子邮件"
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -15196,6 +15402,10 @@ msgstr "家庭名称"
 #. 'Cit Family'
 msgid "Household Phone and Email"
 msgstr "家庭电话和电子邮箱"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+msgid "Household Phones"
+msgstr "家庭电话"
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -15594,6 +15804,10 @@ msgstr "在英国、欧盟和其他一些地方，法律规定教会必须先征
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "在工作台中，字段标签旁的小徽章表示该字段会显示在工作台之外。外部链接徽章表示任何人都能看到它。人形徽章表示只有已登录的会友能看到它。把鼠标指向徽章可查看哪些页面显示该字段，点击它可打开其中一个页面。在手机上，请轻点徽章。已关闭的页面不会标记任何字段。公开网站关闭期间，把来访者转到登录页面的页面算作仅限会友，因此外部链接徽章只保留在任何人仍能看到该字段的地方，例如播客订阅源。"
 
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr "在家庭 {0}："
+
 #. Paragraph text in the Manual: People Workspace
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
 msgstr "在会友门户中，会友打开自己的某个小组时，可以看到组里还有谁；如果某人的照片是公开的，还会显示其照片。只有当某人在会友通讯录中分享了电子邮箱或电话，并且会友通讯录处于开启状态时，才会显示其电子邮箱或电话。在通讯录中隐藏自己的人，在那里不显示照片、电子邮箱或电话。带领人可以在“带领小组”中看到成员分享的联系信息。"
@@ -15649,6 +15863,7 @@ msgstr "包括分堂"
 
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Sections'
+#. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Include Sensitive Missionaries"
 msgstr "包括敏感宣教士"
@@ -16071,6 +16286,9 @@ msgstr "最新讲道"
 msgid "Latitude"
 msgstr "纬度"
 
+msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
+msgstr "把页面排成半尺寸小册子，每张信纸每面两页，按折叠顺序排列。最多会添加三页备注页，使页数凑成整数。"
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Lead Sheet"
 msgstr "旋律和弦谱"
@@ -16224,6 +16442,12 @@ msgstr "不勾选则显示教会记录上的地址。勾选后可为此页面输
 msgid "Leave {0}?"
 msgstr "要退出{0}吗？"
 
+msgid "Leaves out everyone who is not a member, such as visitors and contacts."
+msgstr "排除所有不是会友的人，例如来访者和联系人。"
+
+msgid "Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries."
+msgstr "排除所有状态不是活跃的人，同时排除他们的生日和结婚纪念日。"
+
 #, python-brace-format
 msgid "Led by {0}"
 msgstr "带领人：{0}"
@@ -16297,6 +16521,14 @@ msgstr "允许标记为敏感的宣教士作为本周宣教士介绍。默认关
 #. Event'
 msgid "Let people who are not signed in sign up on the public Register page. Publish the event too."
 msgstr "允许未登录的人在公开的报名页面上报名。同时需要发布此聚会。"
+
+#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
+msgid ""
+"Let the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
+"Leave it unticked for a group whose members should stay private."
+msgstr ""
+"让教会通讯录列出此小组成员的姓名：勾选了“小组列表”和“小组成员”选项时，列在小组下面；勾选了“小组名称”选项时，列在每位成员下面。\n"
+"如果小组成员应保持私密，请不要勾选。"
 
 #. Description of the 'Offer Fee Cover' (Check) field in DocType 'Cit Giving
 #. Gateway'
@@ -16423,10 +16655,6 @@ msgstr "在详细信息标签页的<b>人员</b>表格中，列出这条记录�
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "按人们通常的顺序列出步骤。一个人可以先完成后面的步骤，再完成前面的步骤。"
 
-#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
-msgid "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked."
-msgstr "在教会通讯录中列出此小组的成员。只有勾选了通讯录的“小组列表”和“小组成员”选项时才有效。"
-
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
 msgstr "在人员时间线中把此备注排在最前。"
@@ -16435,6 +16663,15 @@ msgstr "在人员时间线中把此备注排在最前。"
 #. Request'
 msgid "Listing and Expiry"
 msgstr "列入与到期"
+
+msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
+msgstr "把每个家庭列在一起，主要联系人排在最前面。取消勾选则按姓名列出所有人。"
+
+msgid "Lists the members under each group that has Show in Directory ticked."
+msgstr "在每个勾选了在通讯录中显示的小组下面列出成员。"
+
+msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr "列出本教会的人员，封面上印有教会名称。留空则包括您能看到的所有教会。"
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -16565,6 +16802,10 @@ msgstr "信件（简讯、奉献明细、邮寄标签）寄到此地址。"
 
 msgid "Mail Returned"
 msgstr "信件被退回"
+
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr "邮件和通讯录使用家庭 {0} 的地址："
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 msgid "Mail sent to this address came back."
@@ -17134,6 +17375,7 @@ msgstr "最低年级"
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Title of an Onboarding Step
 #. Name of a report
@@ -17284,6 +17526,7 @@ msgstr "宣教士状态"
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Missionary of the Week"
 msgstr "本周宣教士"
@@ -18186,12 +18429,14 @@ msgstr "{0}的备注"
 #. Label of the notes (Text) field in DocType 'Cit Budget'
 #. Label of the notes (Data) field in DocType 'Cit Budget Line'
 #. Label of the notes (Small Text) field in DocType 'Cit Collection'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Collection'
 #. Label of the notes (Data) field in DocType 'Cit Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Expense'
 #. Label of the notes (Small Text) field in DocType 'Cit Financial Transaction'
 #. Label of the notes (Small Text) field in DocType 'Cit Fund Transfer'
 #. Label of the notes (Data) field in DocType 'Cit Giving Import'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Online Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Online Donation'
 #. Label of the section_break_2 (Section Break) field in DocType 'Cit Vendor'
@@ -18306,6 +18551,9 @@ msgstr "现在"
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "发送人数"
+
+msgid "Numbers every page except the cover."
+msgstr "除封面外，每一页都编页码。"
 
 msgid "Occurrence deleted"
 msgstr "已删除该场聚会"
@@ -18496,6 +18744,10 @@ msgstr "奉献批次中的一笔奉献款：由谁奉献、金额多少、给哪
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "聚会流程中的一项，例如诗歌、读经或讲道。"
 
+#. Description of a DocType
+msgid "One meeting or step in a Discipline Case."
+msgstr "惩戒个案中的一次见面或一个步骤。"
+
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
 #. Attendee'
 msgid "One of the event's Selections."
@@ -18678,6 +18930,22 @@ msgstr "只有系统管理员可以创建或删除示例数据。"
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "只有系统管理员可以创建或删除示例数据。在同一页面上点击<b>删除所有数据</b>即可删除。之后每一类记录的下一条新记录会重新从编号1开始，例如PRSN-0001。请在教会开始使用站点之前删除示例数据。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who have no login, and can end a position."
+msgstr "只有系统管理员可以把这些岗位之一授予有登录帐号的人，或把登录帐号关联到担任其中一个岗位的人。教会办公室仍可为没有登录帐号的人记录这些岗位，也可以结束岗位。"
+
+#, python-brace-format
+msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
+msgstr "只有系统管理员可以把岗位{0}授予有登录帐号的人，因为该岗位会把角色配置{1}授予该登录帐号。"
+
+#, python-brace-format
+msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
+msgstr "只有系统管理员可以把登录帐号关联到担任岗位{0}的人，因为该岗位会把角色配置{1}授予该登录帐号。"
+
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr "只有系统管理员可以把岗位合并到{0}，因为{0}会把角色配置{1}授予担任该岗位的人。"
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "只有系统管理员或管理所有教会的教会管理员可以更改新请求的建议或其审核人。"
 
@@ -18745,6 +19013,10 @@ msgstr "仅在“您的教会”步骤中勾选了宣教时适用。"
 #. 'Cit AI Settings'
 msgid "Only for Local or Zero Retention Models"
 msgstr "仅限本地或零留存模型"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
+msgstr "只有具有“教会惩戒”角色的领袖，例如牧师、长老和执事，才能看到惩戒个案。"
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "只允许有一个教会记录。请在教会功能中启用多教会，才能添加分堂。"
@@ -18830,6 +19102,10 @@ msgstr "只有您保存的任务才会存在。AI从不分配人员，也从不�
 #. Schedule'
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "只有团队能在事工团队页面上看到这些备注。周报从不打印它们。"
+
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr "只有能打开此个案的用户才能在其评论中被提及。请删除{0}。"
 
 msgid "Only you and the pastoral care team."
 msgstr "仅您和牧养关怀团队。"
@@ -19072,6 +19348,7 @@ msgstr "或在线更新："
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Order of Worship"
 msgstr "崇拜程序"
@@ -19117,6 +19394,7 @@ msgstr "其他电话号码"
 
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "其他奉献方式"
@@ -19331,7 +19609,9 @@ msgstr "付款方式"
 #. Giving Settings'
 #. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Online Donation'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Form Response'
 msgid "Payment"
 msgstr "付款"
@@ -19584,6 +19864,7 @@ msgstr "永久删除所有数据？"
 #. Label of the person (Link) field in DocType 'Cit Care Request'
 #. Label of the person (Link) field in DocType 'Cit Connection Card'
 #. Label of the person (Link) field in DocType 'Cit Contact Verification
+#. Person'
 #. Label of the person (Link) field in DocType 'Cit Follow-up Card'
 #. Label of the person (Link) field in DocType 'Cit Group Join Request'
 #. Label of the person (Link) field in DocType 'Cit Group Member'
@@ -19955,6 +20236,9 @@ msgstr "门户或同工登录帐号。“操作 > 邀请加入门户”会创建
 msgid "Position"
 msgstr "岗位"
 
+msgid "Position List"
+msgstr "岗位列表"
+
 #. Label of the position_name (Data) field in DocType 'Cit Ministry Team
 #. Position'
 msgid "Position Name"
@@ -20067,6 +20351,7 @@ msgstr "代祷事项（匿名）"
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
@@ -20410,6 +20695,9 @@ msgstr "各教会打印机"
 msgid "Printing"
 msgstr "打印"
 
+msgid "Prints the church's image, such as its logo, at the bottom of the cover."
+msgstr "在封面底部打印教会的图片，例如标志。"
+
 #. Description of the 'Photo' (Check) field in DocType 'Cit Contact
 #. Verification'
 msgid "Prints the person's photo beside the QR code, when they have one."
@@ -20431,6 +20719,11 @@ msgstr "隐私标记"
 #. Option in a Select field in the prayer-request-anonymous Web Form
 msgid "Private"
 msgstr "私密"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Private Conversation"
+msgstr "私下谈话"
 
 #. Label of the vapid_private_key (Password) field in DocType 'Cit Push
 #. Settings'
@@ -20844,6 +21137,9 @@ msgstr "记录时间"
 msgid "Recorded On cannot be in the future."
 msgstr "记录时间不能是将来的时间。"
 
+msgid "Recorded on other people:"
+msgstr "记录在其他人身上："
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -20989,6 +21285,9 @@ msgstr "关系类型"
 msgid "Relationship"
 msgstr "关系"
 
+msgid "Relationship Not Changed"
+msgstr "关系未更改"
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 msgid "Relationship to Primary Contact"
@@ -21001,6 +21300,10 @@ msgstr "关系"
 
 msgid "Relationships Changed"
 msgstr "关系已更改"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+msgid "Relatives"
+msgstr "亲属"
 
 msgid "Release"
 msgstr "交接"
@@ -21092,6 +21395,14 @@ msgstr "移除{0}"
 #, python-brace-format
 msgid "Removed because the person has been Inactive since {0}, {1} years or more."
 msgstr "已删除，因为该人员自{0}起已不活跃，达{1}年或以上。"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership"
+msgstr "已移出会籍"
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership makes the person an inactive Contact when you save."
+msgstr "选择“已移出会籍”并保存后，此人会成为不活跃的联系人。"
 
 #, python-brace-format
 msgid "Removed {0} from the website menu."
@@ -21265,6 +21576,7 @@ msgstr "必填"
 
 #. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Group'
 msgid "Required Checks"
 msgstr "所需审查"
@@ -21319,6 +21631,15 @@ msgstr "回复密钥"
 msgid "Responses"
 msgstr "回复"
 
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Restoration"
+msgstr "恢复"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Restored"
+msgstr "已恢复"
+
 #. Label of the restricted_name (Data) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Restricted Name"
@@ -21327,6 +21648,7 @@ msgstr "受限制人员姓名"
 #. Label of the restricted_section (Section Break) field in DocType 'Cit Pickup
 #. Restriction'
 #. Label of the restricted_person (Link) field in DocType 'Cit Pickup
+#. Restriction'
 msgid "Restricted Person"
 msgstr "受限制人员"
 
@@ -21407,6 +21729,10 @@ msgstr "Rock没有户主，所以Churchit把每个家庭的第一位成人设为
 #. Label of the role (Link) field in DocType 'Cit Note Category Role'
 msgid "Role"
 msgstr "角色"
+
+#. Label of the role_profile (Link) field in DocType 'Cit Position Type'
+msgid "Role Profile"
+msgstr "角色配置"
 
 #. Label of a Sidebar Item
 msgid "Role Profiles"
@@ -22113,6 +22439,7 @@ msgstr "讲道日期"
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Sermon Handout Insert"
 msgstr "讲道讲义插页"
@@ -22608,10 +22935,37 @@ msgstr "向已登录的会友显示：{0}"
 msgid "Shown to whoever opens an emailed link: {0}"
 msgstr "向任何打开邮件中链接的人显示：{0}"
 
+msgid "Shows each family's photo and each person's photo, where they have one."
+msgstr "显示每个家庭的照片和每个人的照片（有照片的话）。"
+
+msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
+msgstr "显示每个家庭的主要地址。本人地址不同的人，其地址会显示在姓名下面。"
+
+msgid "Shows each family's primary email address. A person whose own email address differs gets it under their name."
+msgstr "显示每个家庭的主要邮箱地址。本人邮箱不同的人，其邮箱会显示在姓名下面。"
+
+msgid "Shows each family's primary phone number. A person whose own phone number differs gets it under their name."
+msgstr "显示每个家庭的主要电话号码。本人电话不同的人，其电话会显示在姓名下面。"
+
+msgid "Shows each group member's role next to their name, such as Leader."
+msgstr "在每位小组成员的姓名旁显示其角色，例如带领人。"
+
+msgid "Shows each person's place in their family, such as Wife or Son."
+msgstr "显示每个人在家庭中的位置，例如妻子或儿子。"
+
+msgid "Shows how each person is connected to the church, such as Member or Visitor."
+msgstr "显示每个人与教会的关系，例如会友或来访者。"
+
+msgid "Shows the church positions each person holds today."
+msgstr "显示每个人目前担任的教会岗位。"
+
 #. Description of the 'Enable Online Giving' (Check) field in DocType 'Cit
 #. Giving Settings'
 msgid "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts."
 msgstr "在/give页面上显示奉献表单。需要Payments应用和支付网关。取消勾选时，页面会显示“不可用”提示，并拒绝新的奉献款。"
+
+msgid "Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named."
+msgstr "在每个人姓名下面的一行显示其所属的小组。只显示勾选了在通讯录中显示的活跃小组。"
 
 #. Label of the section_break_comparison (Section Break) field in DocType 'Cit
 #. Possible Duplicate'
@@ -22969,6 +23323,11 @@ msgstr "同工在工作台上打开该应用，会友在会友门户上打开。
 
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "同工把教会数据复制粘贴到AI工具中。只有您教会自己的规定能阻止这种情况。"
+
+#. Label of the stage (Select) field in DocType 'Cit Discipline Case'
+#. Label of the stage (Select) field in DocType 'Cit Discipline Step'
+msgid "Stage"
+msgstr "阶段"
 
 #. Label of the start (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -23538,6 +23897,7 @@ msgstr "谢谢"
 
 #. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Wording'
 msgid "Thank You Message"
 msgstr "感谢信息"
@@ -24273,6 +24633,11 @@ msgstr "此奉献款的奉献批次已取消，因此您不能更改它的人员
 msgid "The collection row has no person, so the payment is not on a giving statement. If the sign-up is not paid in 24 hours, Churchit cancels it and gives its places to the waitlist."
 msgstr "该奉献批次行没有关联人员，所以这笔付款不会出现在奉献明细上。如果报名在24小时内未付款，Churchit会取消它，并把它的名额让给候补名单。"
 
+#. Description of the 'Summary' (Small Text) field in DocType 'Cit Discipline
+#. Case'
+msgid "The concern, in a few factual words."
+msgstr "用几句话如实写下所关切的事。"
+
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
 msgstr "诗歌的版权信息，按出版方提供的原文填写。"
@@ -24334,6 +24699,7 @@ msgstr "代祷事项变为“已蒙应允”的日期。"
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group
 #. Type'
 #. Description of the 'Requires Approval' (Check) field in DocType 'Cit Group
+#. Type'
 msgid "The default for a new group of this type."
 msgstr "此类型新小组的默认值。"
 
@@ -24822,6 +25188,10 @@ msgstr "经文段落，您还没有输入的字词已隐藏"
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "此信条所依据的经文。用分号分隔。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. A leader who is only a member gets the desk this way, and opens on the Discipline Case list."
+msgstr "牧师、长老和执事通过其岗位获得教会惩戒角色配置。当有登录帐号的人在其人员记录的<b>岗位</b>表中担任<b>Pastor</b>、<b>Elder</b>或<b>Deacon</b>岗位时，其登录帐号获得该配置。岗位结束时，登录帐号失去该配置。只是会友的领袖也可以这样获得工作台权限，并且会直接打开惩戒个案列表。"
+
 msgid "The people in your household"
 msgstr "您家庭中的人员"
 
@@ -24870,6 +25240,10 @@ msgstr "此人在该系统中的ID。以后再次导入相同ID时会更新此�
 #. Description of the 'Family Id' (Data) field in DocType 'Cit Rock RMS Import'
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "此人员的Primary Family Id。Family Id相同的人员属于同一个家庭。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr "此人担任的会授予角色配置的岗位（例如 Elder）会在同一天结束，因此被除名的领袖不能再打开个案。"
 
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."
 msgstr "无法将照片发送给AI。请重新识别，或请您的管理员检查Flow。"
@@ -25010,6 +25384,10 @@ msgstr "房间超出人数上限：{1}个位置有{0}人。"
 msgid "The room of this booking asks no questions."
 msgstr "此预订的房间不需要回答问题。"
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr "示例人物来自圣经，例如亚伯拉罕和撒拉，或路得和波阿斯。如果您的教会仍使用初始名称 My Church，示例数据会将其命名为 Church at Antioch，<b>删除所有数据</b>会恢复初始名称。"
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 msgid "The screening service that ran the check."
 msgstr "进行这项审查的审查服务商。"
@@ -25055,6 +25433,10 @@ msgstr "新站点的设置向导有<b>您支持的宣教士</b>步骤。该步�
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "该诗歌在CCLI SongSelect中的编号。"
+
+#. Description of the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+msgid "The stage of the latest step."
+msgstr "最新步骤的阶段。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The starter web page How We Use AI tells your church in plain words how you use AI: AI is off unless you turn it on, only named staff use it, staff use a local model or give an AI app only what a task needs, AI does not write sermons or prayers for the pastor, and no AI talks to members or guests."
@@ -25719,6 +26101,9 @@ msgstr "本站点还不能发送短信。请让系统管理员填写短信设置
 msgid "This site cannot send texts."
 msgstr "本站点无法发送短信。"
 
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr "此站点仍有旧的示例数据。请先在示例数据页面点击删除所有数据，然后再创建示例数据。"
+
 msgid "This slide is not public"
 msgstr "此幻灯片未公开"
 
@@ -25749,6 +26134,10 @@ msgstr "这将永久删除以下各项中的<strong>所有</strong>记录："
 #, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "此{0}属于另一个教会。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Three Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event), <b>Transferred to another church</b> (when you confirm a member transfer out) and <b>Removed from membership</b> (when the leaders close a Discipline Case as Removed from Membership). Add your own on the Inactive Reason list."
+msgstr "有三个不活跃原因是系统预设的，不能删除或重命名：<b>已故</b>（添加“去世”人生大事时）、<b>已转到其他教会</b>（确认转出的会籍转移时）和<b>已移出会籍</b>（领袖把惩戒个案关闭为“已移出会籍”时）。请在不活跃原因列表中添加您自己的原因。"
 
 #. Option for the 'Repeat Day of Week' (Select) field in DocType 'Cit Event'
 msgid "Thursday"
@@ -26038,6 +26427,10 @@ msgstr "要为小组设置固定的聚会时间，请点击<b>操作</b>，然�
 msgid "To give the people who set up a room what they need, open the Room Booking, click <b>Print</b> and choose <b>Setup Sheet</b>. The sheet shows the room, the times, the purpose and the requester, the setup with its capacity and description, the setup notes, the equipment and the answers to the room's questions. Print it or click <b>Get PDF</b>."
 msgstr "要让布置房间的人知道需要准备什么，请打开房间预订，点击<b>打印</b>并选择<b>布置单</b>。布置单显示房间、时间、用途和申请人、布置方式及其人数上限和描述、布置备注、设备，以及房间问题的答案。可以打印，也可以点击<b>获取PDF</b>。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. To take it from a leader who holds one of these positions, end the position."
+msgstr "要把该配置授予另一个岗位（例如主教），系统管理员把该岗位类型的<b>角色配置</b>设为教会惩戒。要再授予一位领袖，系统管理员在该领袖的<b>用户</b>中把<b>教会惩戒</b>添加到<b>角色配置</b>。要从担任这些岗位之一的领袖那里收回它，请结束该岗位。"
+
 #. Description of the Onboarding Step 'Email Configuration'
 msgid ""
 "To invite church members as portal users, the system needs to be able to send them a welcome email with login instructions. This requires an outgoing email account to be configured.\n"
@@ -26108,6 +26501,10 @@ msgstr "要打印一条代祷事项，请打开它，点击<b>打印</b>，并�
 
 msgid "To print the booklet, print double-sided and flip on the short edge. Keep the sheets in order, then fold the stack in half with the cover on the outside."
 msgstr "要打印小册子，请双面打印并沿短边翻转。保持纸张顺序，然后把整叠纸对折，封面朝外。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "To receive the person back into membership later, ask the church office to set their Status to Active and add a Membership life event on their Person."
+msgstr "以后若要让此人重新回到会籍，请教会办公室把其状态设为“活跃”，并在其人员记录上添加一条“会籍”人生大事。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "To remove the people and families that one import added, for example after an import with wrong columns, do it soon, before people add attendance or gifts to the new records. You need the right to delete people and families, which a Church Manager has."
@@ -26360,10 +26757,6 @@ msgstr "开启多教会会更改每条记录和每个用户。只要还有分堂
 msgid "Turns one shipped website page on or off."
 msgstr "开启或关闭一个随应用提供的网站页面。"
 
-#. Paragraph text in the Manual: People Workspace
-msgid "Two Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event) and <b>Transferred to another church</b> (when you confirm a member transfer out). Add your own on the Inactive Reason list."
-msgstr "有两个不活跃原因是系统预设的，不能删除或重命名：<b>已故</b>（添加“去世”人生大事时）和<b>已转到其他教会</b>（确认转出的会籍转移时）。请在不活跃原因列表中添加您自己的原因。"
-
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "详细信息标签页上的两个勾选框决定公众能看到什么："
@@ -26460,12 +26853,20 @@ msgstr "未平衡"
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "已保存聚会的<b>操作</b>下有<b>签到站</b>、<b>预订房间</b>、<b>新建周报</b>、<b>给团队发邮件</b>和<b>填补空缺</b>。<b>查看</b>下有<b>团队排班表</b>、<b>已报名项目</b>和<b>已报名人员</b>报表。每一项只对有权使用它的用户显示。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr "在<b>家庭地址</b>下，<b>我的资料</b>还会显示会友所属家庭的地址。没有自己地址的会友可以看到教会已经有其家庭地址，邮件会寄到那里。"
+
 msgid "Under Budget"
 msgstr "低于预算"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Under each tick, a line says whether AI is in use now, so people can choose before anyone turns AI on."
 msgstr "每个勾选框下方有一行文字说明AI目前是否在使用中，这样大家可以在任何人开启AI之前作出选择。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr "在表格下面，Churchit会显示您没有在此人身上输入的亲属："
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
@@ -26578,12 +26979,14 @@ msgstr "即将到来"
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events"
 msgstr "即将举行的聚会"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events (Days)"
 msgstr "即将举行的聚会（天数）"
@@ -26719,6 +27122,7 @@ msgstr "使用<b>关系</b>表格记录住在另一个家庭中的亲属，例�
 #. Label of the use_recommended_list (Button) field in DocType 'Cit AI
 #. Settings'
 #. Label of the use_recommended_private_list (Button) field in DocType 'Cit AI
+#. Settings'
 msgid "Use the Recommended List"
 msgstr "使用推荐列表"
 
@@ -27515,6 +27919,10 @@ msgstr "当支付网关扣款金额有误，或对已付款的记录扣款时，
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "支付网关确认付款时，Churchit会将网关扣款的金额与在线奉献记录进行比较："
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr "称呼由性别决定而此人没有性别时，两个称呼都会显示，例如孙子或孙女。当Churchit无法确定关系时，例如主要联系人的两个孙辈之间，只显示姓名。要更改关系，请打开家庭或记录该关系的人员。"
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -27580,6 +27988,10 @@ msgstr "当您确认方向为<b>转出</b>的转移时，此人的会籍会变�
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "用这种方式奉献时，请使用您的奉献袋编号{0}作为付款备注。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people see this change on the Person, but not the case."
+msgstr "当您把个案保存为<b>已移出会籍</b>时，此人的会籍会变为联系人，状态变为不活跃，不活跃原因变为“已移出会籍”，与转出的会籍转移相同。能看到人员的同工可以在人员记录上看到这项变化，但看不到个案。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a family with a Primary Contact, Churchit fills in each blank role:<br>- The primary contact and their spouse are Adults.<br>- A son, daughter, stepchild or grandchild under the Adult Age is a Child.<br>- Any other member at or above the Adult Age is an Other Adult."
@@ -27726,6 +28138,10 @@ msgstr "可使用者"
 msgid "Who Is With You?"
 msgstr "和您同来的有谁？"
 
+#. Label of the present (Data) field in DocType 'Cit Discipline Step'
+msgid "Who Was There"
+msgstr "在场人员"
+
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
 #. (Section Break) field in DocType 'Cit AI Settings'
 msgid "Who can connect an AI app once MCP is open, and how to take that away."
@@ -27801,15 +28217,20 @@ msgid "Why a Church Manager released the person to someone a Pickup Restriction 
 msgstr "教会管理员将该人员交给接送限制中所列人员的原因。"
 
 #. Description of a DocType
-msgid "Why a person is no longer active. Deceased is set by a Death life event, and Transferred to another church by a confirmed Member Transfer out. Those two cannot be deleted or renamed."
-msgstr "人员不再活跃的原因。“已故”由“去世”人生大事设置，“已转到其他教会”由已确认的转出会籍转移设置。这两项不能删除或重命名。"
+msgid "Why a person is no longer active. Deceased is set by a Death life event, Transferred to another church by a confirmed Member Transfer out, and Removed from membership by a Discipline Case. Those three cannot be deleted or renamed."
+msgstr "人员不再活跃的原因。“已故”由“去世”人生大事设置，“已转到其他教会”由已确认的转出会籍转移设置，“已移出会籍”由惩戒个案设置。这三项不能删除或重命名。"
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
-msgstr "此人不再活跃的原因。“去世”人生大事会将其设为“已故”，已确认的会籍转出会将其设为“已转到其他教会”。请在“不活跃原因”列表中添加您自己的原因。"
+msgid "Why this person is no longer active. A Death life event sets Deceased, a confirmed Member Transfer out sets Transferred to another church, and a Discipline Case sets Removed from membership. Add your own reasons to the Inactive Reason list."
+msgstr "此人不再活跃的原因。“去世”人生大事会将其设为“已故”，已确认的会籍转出会将其设为“已转到其他教会”，惩戒个案会将其设为“已移出会籍”。请在“不活跃原因”列表中添加您自己的原因。"
 
 msgid "Window (Days)"
 msgstr "时间范围（天）"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "With Witnesses"
+msgstr "带证人同往"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "With branch churches, only the person's own church can add a block for them."
@@ -28385,13 +28806,13 @@ msgstr "您的孩子会加入您的家庭。"
 
 #. Description of the Onboarding Step 'Church Information'
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"您的教会详细信息会显示在教会网站、打印表头和报表上。请把示例名称“My Church”改为您教会的名称，并添加标志、地址和简短的介绍。\n"
+"您的教会详细信息会显示在教会网站、打印表头和报表上。请把示例名称改为您教会的名称，并添加标志、地址和简短的介绍。\n"
 "\n"
 "在列表中点击您的教会即可打开。要了解每个字段的含义，请点击页面顶部的三个点打开菜单，然后点击“开始导览”。\n"
 "\n"
@@ -28970,6 +29391,10 @@ msgid "{0} belongs to another church, so only that church can open a counseling 
 msgstr "{0}属于另一个教会，所以只有该教会可以为其建立辅导个案。"
 
 #, python-brace-format
+msgid "{0} belongs to another church, so only that church can open a discipline case for them."
+msgstr "{0}属于另一个教会，因此只有该教会才能为其开立惩戒个案。"
+
+#, python-brace-format
 msgid "{0} belongs to another church, so only that church can open cards on it."
 msgstr "{0}属于另一个教会，因此只有该教会可以在此流程上开启卡片。"
 
@@ -29314,6 +29739,10 @@ msgid "{0} is larger than {1} MB."
 msgstr "{0}大于{1} MB。"
 
 #, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr "{0} 在人员表单上已关联为配偶，因此其关系保持为 {1}。要更改，请在 {0} 的人员表单上清除配偶。"
+
+#, python-brace-format
 msgid "{0} is listed twice. Please remove the duplicate {1}."
 msgstr "{0}被列出了两次。请删除重复的{1}。"
 
@@ -29458,6 +29887,10 @@ msgid "{0} is shared by every church. Only someone who works across every church
 msgstr "{0}由所有教会共享。只有负责所有教会的人员才能添加、更改或删除。"
 
 #, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr "{0} 是主要联系人，因此其关系保持为空：其他每位成员的关系都是相对于此人而言的。"
+
+#, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0}是新的主要联系人。家庭已从{1}改名为{2}，每个成员的关系现在都是相对于{0}的关系。"
 
@@ -29546,6 +29979,10 @@ msgid "{0} needs these checks, cleared and current on {1}: {2}. {3} is missing {
 msgstr "{0}要求以下审查在{1}时已通过且有效：{2}。{3}缺少{4}。"
 
 #, python-brace-format
+msgid "{0} now belongs to another church, so only that church can remove them from membership."
+msgstr "{0}现在属于另一个教会，因此只有该教会才能将其移出会籍。"
+
+#, python-brace-format
 msgid "{0} of 100 learned"
 msgstr "已学会{0}/100"
 
@@ -29592,6 +30029,10 @@ msgstr "{0}{1}"
 #, python-brace-format
 msgid "{0} open"
 msgstr "空缺{0}个"
+
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr "{0}或{1}"
 
 #, python-brace-format
 msgid "{0} people"
@@ -29668,6 +30109,10 @@ msgstr "{0}使用了{1}，它无法为每个人分别填入。请只使用这些
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0}已添加到您的家庭。"
+
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr "{0} 的 {1} 关系已被清除，因为只有在 {2} 的人员表单上关联的配偶才是丈夫或妻子。"
 
 #, python-brace-format
 msgid "{0} was not booked from {1} to {2}: the room is taken or cannot be booked."

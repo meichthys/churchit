@@ -691,6 +691,10 @@ msgstr "- <b>İlahi Dosyalarını İçe Aktar</b>: İlahi listesinde <b>İlahi D
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>İçe Aktarıldığı Yer</b> ve <b>Birey Kimliği</b>: Birey içe aktarmanızdaki sistem adı ve sunu verenin kimliği. Bireyleri bir elektronik tablodan içe aktardıysanız İçe Aktarıldığı Yer alanını boş bırakın."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr ""
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
 msgstr "- <b>Pasif</b>: Kilise artık bu misyoneri desteklemiyor. Kayıt geçmişiniz için kalır, ancak Kilise Rehberi'nde, web sitesinin Misyon sayfasında ve haritasında ve bültenin Haftanın Misyoneri bölümünde yer almaz."
@@ -980,6 +984,10 @@ msgstr "- <b>Telefon Numarası</b>: kaydettiğinizde Churchit her numarayı ülk
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "- <b>Taahhütler</b> ve <b>Sunu Dökümleri</b>: üyenin vermeyi taahhüt ettiği ve verdiği sunular ile yazdırılacak yıllık dökümler (bkz. <a href=\"/desk/manual%3A-finances\">Finans kılavuzu</a>)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>Position List</b>: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed."
+msgstr ""
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>Prayer For</b>: the person that the request is for. Leave it blank for a general request, such as peace in the church. To pray for another kind of record, such as a Missionary, a Family or a Group, change <b>Prayer For Type</b> first."
 msgstr "- <b>Dua Edilen</b>: isteğin ilgili olduğu birey. Barış gibi genel bir istek için boş bırakın. Misyoner, Aile veya Grup gibi başka bir kayıt türü için dua etmek üzere önce <b>Dua Edilen Türü</b>'nü değiştirin."
@@ -1173,8 +1181,8 @@ msgid "- <b>Show Email in the Member Directory</b>, and the same boxes for Phone
 msgstr "- <b>E-postayı Üye Rehberinde Göster</b> ve Telefon, Adres ve Doğum Günü için aynı kutular, diğer üyelerin üye portalının rehberinde ne gördüğünü belirler. Yeni bireyler Birey Ayarları'ndaki seçimlerle başlar (<b>Yeni Bireyler E-postasını Gösterir</b> ve diğerleri): e-posta, telefon ve doğum günü gösterilir, adres gizlenir. Bir karttan veya ilk portal girişinden eklenen bireyler seçim yapana kadar hiçbir şey paylaşmaz. Üyeler bu seçimleri üye portalında kendileri değiştirir."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- <b>Show in Directory</b>: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked."
-msgstr "- <b>Rehberde Göster</b>: Grup Listesi ve Grup Üyeleri seçenekleri işaretliyse grubun üyelerini basılı Kilise Rehberinde listeler."
+msgid "- <b>Show in Directory</b>: lets the printed Church Directory name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the module that you are in. The pages you use every day are at the top, and the others are in folders."
@@ -1517,6 +1525,10 @@ msgstr "- Tüm e-postaların aboneliğinden çıkan sunu veren döküm e-postas�
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- Büyük bir mesaj biraz zaman alabilir. İzin verilen süreden sonra hâlâ gönderiliyorsa yaklaşık 15 dakika sonra kendiliğinden devam eder."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A leader never sees a case about themselves."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- Bir üye yalnızca kendisini ve düzenleme yetkisi olduğu çocukları seçebilir. Bir Yetişkin'in hanedeki diğer yetişkinleri de seçebilmesi için Check-in Ayarları'nda <b>Yetişkinler hanelerindeki diğer yetişkinler için ön check-in yapabilir</b> kutusunu işaretleyin."
@@ -1545,6 +1557,10 @@ msgstr "- Grup silinirse pasaj grubunu tutar ama artık grup göstermez. Bir pas
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
 msgstr "- Bir kişi kilise verilerini kopyalayıp herhangi bir yapay zekâ aracına yapıştırabilir. Bunu yalnızca kilisenizin politikası engeller."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A person who shares their email, phone or address but has none of their own shows the family's instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person with an API key, an OAuth token or a signed-in session can read and write through the REST API and Frappe's command line tool, whether AI is on or not. While AI is off, also untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>, so that no new app can register itself."
 msgstr "- API anahtarı, OAuth belirteci veya açık bir oturumu olan bir kişi, yapay zekâ açık da olsa kapalı da olsa REST API ve Frappe'nin komut satırı aracıyla okuyabilir ve yazabilir. Yapay zekâ kapalıyken ayrıca <b>OAuth Ayarları</b>'ndaki <b>Dinamik İstemci Kaydını Etkinleştir</b> işaretini kaldırın, böylece hiçbir yeni uygulama kendini kaydedemez."
@@ -1556,6 +1572,10 @@ msgstr "- Bir bireyin en son tamamlanan ziyareti Birey formunda <b>Son Ziyaret</
 #. Paragraph text in the Manual: People Workspace
 msgid "- A person's notes show in the Activity list at the bottom of their form, on the day each note records. Tick <b>Pinned</b> to keep a note at the top."
 msgstr "- Bir bireyin notları, formunun altındaki Aktivite listesinde, her notun kaydettiği günde görünür. Bir notu en üstte tutmak için <b>Sabitlendi</b> kutusunu işaretleyin."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A record with <b>Shared with All Churches</b> ticked, such as a sermon, appears on the pages of every church. The <a href=\"/desk/manual%3A-foundations\">Foundations manual</a> explains sharing."
@@ -1738,6 +1758,10 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit, şablonu kaydettikten kısa süre sonra ilk tekrarları oluşturur. Her gün <b>Kaç Hafta Önceden Oluştur</b> alanındaki hafta sayısı kadar sonraki tekrarları önceden oluşturur (başlangıçta 8), böylece takvimde erken görünürler."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes the names except the last name, the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
 msgstr "- Churchit soyadı dışındaki adları, e-postaları, telefonları, adresleri, mektupları, fotoğrafı, tıbbi notları, acil durum kişisini, alerjileri, yıl dönümünü, becerileri, kilise alanlarını, portal girişini ve İçe Aktarılan ID'yi kaldırır. Birey rehberden gizlenir ve portal girişi devre dışı bırakılır."
 
@@ -1788,6 +1812,10 @@ msgstr "- Her aile, fotoğrafı ve adlarıyla tek bir kayıttır. Birincil e-pos
 #. Paragraph text in the Manual: People Workspace
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- İçe aktarılan her bireyin Kaynağı İçe Aktarma'dır ve İçe Aktarıldığı Yer ile İçe Aktarılan ID nereden geldiğini gösterir."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Each night, Churchit writes this week and counts last week again, so a late check-in or a late collection still counts. Members, groups and serving are counted on the day the record is written."
@@ -2049,6 +2077,10 @@ msgstr "- E-posta adresi olmayan dökümleri yazdırıp postayla gönderin. Site
 msgid "- Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on event sign-ups are removed, also on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name."
 msgstr "- Birey hakkındaki kayıtlar geçmişini, yorumlarını ve eklerini kaybeder: geçmiş kontrolleri, bakım talepleri, danışmanlık dosyaları, sunu dökümleri, hizmet görevlendirmeleri ve diğerleri. Birey Notları, Tanışma Kartları, Form Yanıtları, gruba katılma talepleri ve onları koruyan Teslim Alma Kısıtlamaları silinir. Açık takip kartları kapatılır. Faaliyet başvurularındaki yanıtları ve yazdıkları bilgiler, e-posta adreslerinden biriyle yapılan misafir başvurularında da kaldırılır. Cinsiyeti Bilinmiyor olur ve aile adı onun adını kaybeder."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- Remove Personal Data keeps the case but deletes its comments and attachments."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Reports for a date range include all of the last day, so a gift at 11:59 PM on the last day counts."
 msgstr "- Bir tarih aralığına ait raporlar son günün tamamını içerir, bu yüzden son gün saat 23:59'daki bir sunu sayılır."
@@ -2258,8 +2290,8 @@ msgid "- The portal login moves to the kept record when it has none. The kept pe
 msgstr "- Korunan kaydın portal girişi yoksa portal girişi ona taşınır. Korunan birey kendi ailesinde kalır veya ailesi yoksa kaldırılan kaydın ailesine katılır."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- Birincil iletişim kişisi ve eşi, Bireyin Eş alanından Koca ve Karı olarak etiketlenir. İlişkisi olmayan bir üyenin eşi, üyeden bir ilişki alır, örneğin bir oğulun karısı için Gelin."
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The public church calendar shows the rooms of an Event's approved bookings."
@@ -2421,6 +2453,10 @@ msgstr "- Kullan, Türü Kullan, Aciliyeti Kullan ve E-postayı Taslakla, formu 
 msgid "- When <b>Email Before a Planned Visit</b> is on under Reminders in <b>People Settings</b>, a Planned or Scheduled visit emails the visitor and the Church Managers before the visit. <b>Days Before the Visit</b> sets when (1 day at first)."
 msgstr "- <b>Birey Ayarları</b>'ndaki Hatırlatıcılar altında <b>Planlı Ziyaretten Önce E-posta Gönder</b> açıkken, Planlı veya Zamanlandı durumundaki bir ziyaret, ziyaretten önce ziyaretçiye ve Kilise Yöneticilerine e-posta gönderir. <b>Ziyaretten Önceki Gün</b> ne zaman olacağını belirler (başlangıçta 1 gün)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- When AI is turned on (see <a href=\"/desk/manual%3A-foundations\">AI and your church's data</a>), Churchit's AI features send cases only to a local or zero retention model, and Flow knowledge does not read them."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- When a form asks for an Event, such as a Bulletin or a Collection, the list shows the events from today on first, then the past ones."
 msgstr "- Bir form, Bülten veya Tahsilat gibi bir Faaliyet istediğinde liste önce bugünden itibaren olan faaliyetleri, sonra geçmiş olanları gösterir."
@@ -2498,8 +2534,8 @@ msgid "- When you add or change an address, Churchit sends the address text, nev
 msgstr "- Bir adres eklediğinizde veya değiştirdiğinizde Churchit, adres metnini, asla bir ad göndermeden, OpenStreetMap arama hizmetine gönderir ve konumunu birkaç saniye içinde doldurur. Hizmet adresi bulamazsa adres haritada yer almaz: düzeltip yeniden kaydedin."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- Birincil İletişim Kişisini değiştirdiğinizde aile yeniden adlandırılır ve her ilişki yeni birincil iletişim kişisine göre değişir. Churchit'in belirleyemediği bir ilişki temizlenir ve bir mesaj elle belirlenecek üyelerin adlarını verir."
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you give a Married person a spouse, the spouse is linked back as Married and gets the same Wedding life event, with its date, location and officiant. The couple shares one family: if only one has a family, the other joins it. If neither has one, Churchit makes a family named after the person you save."
@@ -2548,6 +2584,10 @@ msgstr "- Takip Gerekiyor işaretliyken formdaki <b>Takip Ziyareti Planla</b>, a
 #. Paragraph text in the Manual: People Workspace
 msgid "- With more than one church, a family belongs to the church of its Primary Contact."
 msgstr "- Birden çok kilise varsa bir aile, Birincil İletişim Kişisinin kilisesine aittir."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- With more than one church, leaders see only the cases of their own churches, and only the person's church can open a case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- With more than one church, the Calendar of a church with published branch churches offers <b>Include branch churches</b>."
@@ -2727,6 +2767,10 @@ msgstr "1. Kiosk cihazı için <b>Kilise Check-in Kiosku</b> rolüyle ve başka 
 msgid "1. Add a row and fill in the <b>Date Received</b>."
 msgstr "1. Bir satır ekleyin ve <b>Alındığı Tarih</b> alanını doldurun."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Add a row to <b>Steps</b> for each meeting with the person: the <b>Date</b>, the <b>Stage</b> and <b>Who Was There</b>.<br>2. Open the row to write the <b>Notes</b>.<br>3. Save. The case shows the <b>Stage</b> of its latest step."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Add an Alms Request with the <b>Recipient</b> (a person or a family), the <b>Amount</b> and the need. With more than one church, the <b>Requester</b> must be a person of your church."
 msgstr "1. <b>Alıcı</b> (bir birey veya aile), <b>Tutar</b> ve ihtiyaçla bir Maddi Yardım Talebi ekleyin. Birden çok kilise varsa <b>Talep Eden</b> kilisenizin bir bireyi olmalıdır."
@@ -2824,8 +2868,8 @@ msgid "1. Open <b>Care Requests</b> and click <b>Add Care Request</b>.<br>2. Pic
 msgstr "1. <b>Bakım Talepleri</b>'ni açın ve <b>Bakım Talebi Ekle</b>'ye tıklayın.<br>2. Talebin ilgili olduğu <b>Birey</b>'i seçin. <b>Bakım Veren</b> alanı, bireyin Bakım Görevlendirmesinden dolar (aşağıya bakın). Değiştirebilirsiniz.<br>3. Yemek veya Hastane Ziyareti gibi <b>Türü</b> ve <b>Aciliyeti</b> seçin. Daha fazla Bakım Talebi Türü ekleyebilirsiniz.<br>4. İhtiyacı anlatın ve kaydedin."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
-msgstr "1. Birey kenar çubuğunda <b>Kilise Rehberi</b>'ni açın.<br>2. Seçenekleri belirleyin (aşağıya bakın). Önizleme her seçimden sonra güncellenir.<br>3. Rehberi PDF olarak açmak için <b>Rehberi Yazdır</b>'a tıklayın ve oradan yazdırın."
+msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open <b>Church Emails</b> and click <b>Add Church Email</b>. You can also open a <a href=\"/desk/manual%3A-people\">Group</a> and click <b>Actions</b>, then <b>Send Church Email</b>, or tick people in the <a href=\"/desk/manual%3A-people\">Person</a> list and click <b>Actions</b>, then <b>New Church Email</b>."
@@ -2846,6 +2890,10 @@ msgstr "1. Veri klasöründe <b>İletişim Bilgisi Doğrulamaları</b>'nı açı
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Customize Form</b> and choose Person or Family.<br>2. Find the row <b>Church Fields</b> at the end of the fields table, and add the new field below it. Do not tick <b>Mandatory</b>: Churchit adds people from cards, imports and the member portal without church fields.<br>3. To show a Person field only to Church Managers, Church People Editors and check-in users, set its <b>Perm Level</b> to 1. Do not set a Perm Level on a Family field: nobody could see it.<br>4. Click <b>Update</b>."
 msgstr "1. <b>Formu Özelleştir</b>'i açın ve Birey veya Aile'yi seçin.<br>2. Alan tablosunun sonundaki <b>Kilise Alanları</b> satırını bulun ve yeni alanı onun altına ekleyin. <b>Zorunlu</b> işaretini koymayın: Churchit bireyleri kartlardan, içe aktarmalardan ve üye portalından kilise alanları olmadan ekler.<br>3. Bir Birey alanını yalnızca Kilise Yöneticilerine, Kilise Birey Düzenleyicilerine ve check-in kullanıcılarına göstermek için <b>İzin Seviyesi</b>'ni 1 yapın. Bir Aile alanına İzin Seviyesi vermeyin: kimse göremez.<br>4. <b>Güncelle</b>'ye tıklayın."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>Add Discipline Case</b>.<br>2. Pick the <b>Person</b>.<br>3. In <b>Summary</b>, write the concern in a few factual words.<br>4. Save."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it is not at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -2978,6 +3026,10 @@ msgstr "1. Her adım için bir akıllı liste kaydedin, örneğin Grup sayısı 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Set <b>DocType</b> to the record to send, such as Person or Connection Card, and <b>Doc Event</b> to when it goes, such as after_insert for a new record."
 msgstr "1. <b>DocType</b> alanını göndermek istediğiniz kayda, örneğin Birey veya Tanışma Kartı olarak, <b>Doc Event</b> alanını ise gönderilme zamanına, örneğin yeni bir kayıt için after_insert olarak ayarlayın."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Set the <b>Status</b>: <b>Restored</b> when the person repents, <b>Removed from Membership</b> when the church removes them, or <b>Closed</b> when the case ends in another way.<br>2. Fill in the <b>End Date</b>.<br>3. Save."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.<br>2. Click <b>Open</b> beside a task. A new task opens in a new tab, filled in and not saved.<br>3. Check it, change what you want and save. Then assign it to a person (see Tasks)."
@@ -3587,8 +3639,8 @@ msgid "<b>Churches in the EU or the UK.</b> Church records can show religious be
 msgstr "<b>AB'deki veya Birleşik Krallık'taki kiliseler.</b> Kilise kayıtları, yasanın ekstra özenle koruduğu dinî inancı gösterebilir. Kişisel veri göndermeden önce sağlayıcının DPA'sını imzalayın ve önce bir veri koruma etki değerlendirmesine (DPIA) ihtiyacınız olup olmadığını veri koruma danışmanınıza sorun."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each person's primary phone and email.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
-msgstr "<b>İletişim Bilgileri</b> (hepsi başlangıçta açık)<br>- <b>Telefon Numaraları</b> ve <b>E-postalar</b>: her bireyin birincil telefonu ve e-postası.<br>- <b>Adresler</b>: her ailenin birincil adresi. Kendi birincil adresi farklı olan bir üye için adı altında gösterilir."
+msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. A member whose own primary phone or email differs shows it under their name.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
+msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<b>Copy</b> puts an answer on the clipboard. The AI does not write a sermon or a prayer. Where Christian traditions differ, the questions show the main views fairly, and the AI adds no teaching that the sermon does not give. Verse text in an answer comes from your church's free default translation, never from the AI. Read each answer against your own teaching."
@@ -3669,6 +3721,10 @@ msgstr "<b>Misafirler ve Bireyleri.</b> Bir misafirin başvurusunda başlangıç
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>Kişi Sayısı</b>, odadaki adlı veya adsız kişilerin sayısıdır (bkz. Check-in İstasyonu altındaki Kişi Sayısı)."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -3783,8 +3839,8 @@ msgid "<b>Shared emails and phones.</b> When two people really use the same emai
 msgstr "<b>Ortak e-postalar ve telefonlar.</b> İki birey gerçekten aynı e-postayı veya telefonu kullanıyorsa, örneğin bir çiftin ortak e-postası veya ebeveyninin telefonunu kullanan bir çocuk, ikisine de girin. Sahibinin satırında <b>Paylaşılan Kaynak</b>'ı boş bırakın, genellikle bunu üye portalında oturum açmak için kullanan bireydir. Diğer herkesin satırında Paylaşılan Kaynak'ı sahibine ayarlayın. Bir aile, Paylaşılan Kaynak olmadan bir üyenin e-postasını veya telefonunu kullanabilir."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
-msgstr "<b>Göster</b><br>- <b>Fotoğraflar</b>: fotoğrafları gösterir.<br>- <b>Pozisyonlar</b>: her bireyin bugün sahip olduğu kilise pozisyonlarını gösterir.<br>- <b>Üyelik</b> (başlangıçta açık): her bireyin nasıl bağlı olduğunu gösterir, örneğin Üye veya Ziyaretçi.<br>- <b>Aile İlişkileri</b> (başlangıçta açık): her bireyin ailedeki ilişkisini gösterir, örneğin Eş veya Oğul."
+msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Group Names</b>: shows the groups each person belongs to, on a row under their name. Only active groups with <b>Show in Directory</b> ticked are named.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<b>Sign in to Churchit with another account</b>, such as Google, Keycloak or Authentik:"
@@ -4067,8 +4123,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/care-requests-light.webp?v=2d359d39\" alt=\"Bakım Panosu: Talep Edildi, Önceliklendirildi ve Devam ediyor sütunlarının her birinde bir talep\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/care-requests-dark.webp?v=1522c355\" alt=\"Bakım Panosu: Talep Edildi, Önceliklendirildi ve Devam ediyor sütunlarının her birinde bir talep\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"Kilise Rehberinin seçenekleri ve her ailenin fotoğrafı, üyeliği, telefonu, e-postası ve adresiyle önizleme\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"Kilise Rehberinin seçenekleri ve her ailenin fotoğrafı, üyeliği, telefonu, e-postası ve adresiyle önizleme\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=8cca979d\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=9cbc77a1\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
@@ -4442,6 +4498,10 @@ msgstr "<span class=\"h2\">🔖Kutsal Kitap Referansları</span>"
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗Kayıtları başka sistemlere gönderin</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🕊️Church Discipline</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h2\">🖥️Presentations</span>"
 msgstr "<span class=\"h2\">🖥️Sunumlar</span>"
@@ -4787,6 +4847,10 @@ msgstr "<span class=\"h3\">Flow'daki Churchit aracıları</span>"
 msgid "<span class=\"h3\">Churchit's rules for AI apps</span>"
 msgstr "<span class=\"h3\">Churchit'in yapay zekâ uygulamaları için kuralları</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Close a case</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"h3\">Colors and look</span>"
 msgstr "<span class=\"h3\">Renkler ve görünüm</span>"
@@ -4934,6 +4998,10 @@ msgstr "<span class=\"h3\">Misafirlerin sunuları</span>"
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Give links and QR codes</span>"
 msgstr "<span class=\"h3\">Sunu bağlantıları ve QR kodları</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Give the leaders access</span>"
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Giving reports</span>"
@@ -5163,6 +5231,10 @@ msgstr "<span class=\"h3\">Dinleyiciler için notlar</span>"
 msgid "<span class=\"h3\">On the website</span>"
 msgstr "<span class=\"h3\">Web sitesinde</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Open a case</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Open an event for sign-ups</span>"
 msgstr "<span class=\"h3\">Faaliyeti başvuruya açma</span>"
@@ -5315,6 +5387,10 @@ msgstr "<span class=\"h3\">İade kaydetme</span>"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h3\">Record an answer</span>"
 msgstr "<span class=\"h3\">Yanıt kaydetme</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Record each step</span>"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Rehearsal media</span>"
@@ -5773,6 +5849,10 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Bir bireyi silme</span><br>Bir bireyi silmek farklıdır: bireyi ailesinden ve eşinden çıkarır, başkalarının onunla olan ilişkilerini kaldırır ve üyelik geçmişini siler, böylece Üyelik Değişiklikleri raporundan düşer. Biri unutulmak istediğinde Kişisel Verileri Sil, mükerrer kayıt için Birleştir seçeneğini kullanın."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case keeps no change history, so a deleted note or case is gone for good. Cases do not show on the person's timeline or in search. An AI app that a leader connects can read the cases, as the leader can.<br>In a comment, @mention only other leaders: a mention sends the comment to that user, also by email. Files that you attach to a case must be private."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You cannot undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">İki bireyi birleştirme</span><br>Bir birleştirme geri alınamaz. Kaldırılan kayıt kalıcı olarak silinir."
 
@@ -5868,6 +5948,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Örnek</span><br>Sekr
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Each fall, the church secretary prints a directory booklet for the members. She ticks Members Only, Photos and Hide Non Active People, adds the Birthday List and the Notes Page, and ticks Booklet and Page Numbers. She prints the PDF double-sided, folds the sheets in half and staples them."
 msgstr "<span class=\"manual-callout manual-callout-note\">Örnek</span><br>Kilise sekreteri her sonbahar üyeler için bir rehber kitapçığı basar. Yalnızca Üyeler, Fotoğraflar ve Aktif Olmayan Bireyleri Gizle kutularını işaretler, Doğum Günü Listesi ve Not Sayfasını ekler, Kitapçık ve Sayfa Numaraları kutularını işaretler. PDF'yi çift taraflı yazdırır, kâğıtları ortadan katlar ve zımbalar."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Elder Brown hears that Tom, a member, has left his family. He meets Tom alone and opens a case with a Private Conversation step. Tom does not listen, so a month later Elder Brown goes back with two other elders and adds a With Witnesses step. Tom repents, the elders add a Restoration step, and they set the Status to Restored."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>First Church already has a website made by a designer. It wants Churchit only for the member portal, online giving and the calendar. It ticks Turn Off the Public Website and puts links to /give and /calendar on its own website. Members who follow those links sign in once."
@@ -6155,8 +6239,12 @@ msgid "<table class=\"manual-table\"><tr><th>Purpose</th><th>Used for</th></tr><
 msgstr "<table class=\"manual-table\"><tr><th>Amaç</th><th>Kullanım yeri</th></tr><tr><td><b>Kilise Haberleri</b></td><td>Yeni bir Kilise E-postası.</td></tr><tr><td><b>Grup Mesajları</b></td><td>Bir Gruptan gönderilen Kilise E-postası.</td></tr><tr><td><b>Çocuk Güvenliği</b></td><td>Check-in İstasyonu'ndan ebeveynlere yapılan çağrı.</td></tr><tr><td><b>Faaliyet Başvuruları</b></td><td>Bir faaliyet başvurusunun hatırlatmaları.</td></tr><tr><td><b>Hizmet</b></td><td>Hizmet ekibi teklifleri ve hatırlatmaları. Bir birey hizmet ekibi kısa mesajını yalnızca Hizmet için kısa mesaj iznine sahipse alır, ama hizmet ekibi e-postaları hizmet etmesi istenen herkese gider.</td></tr></table>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Rol Profili</th><th>Ne Sağlar</th></tr><tr><td><b>Kilise Personeli</b></td><td>Bireylere, faaliyetlere, gruplara ve hizmet alanlarına bakar, yayınlanmış toplantı tutanaklarını okur ve kendi dua isteklerini, başvurularını ve oda rezervasyonlarını yönetir.</td></tr><tr><td><b>Kilise Ofisi</b></td><td>Ayrıca bireyleri, aileleri, grupları ve üyelik nakillerini ekler ve değiştirir (Kilise Birey Düzenleyicisi rolü).</td></tr><tr><td><b>Kilise Bakım Ekibi</b></td><td>Ayrıca bakımı, danışmanlığı, ziyaretleri, geçmiş kontrollerini ve dua ile maddi yardım taleplerini yürütür (Kilise Pastörel Bakımı rolü).</td></tr><tr><td><b>Kilise Veznedarı</b></td><td>Ayrıca tahsilatları, giderleri, fonları, bütçeleri ve sunu dökümlerini yürütür (Kilise Finansı rolü).</td></tr><tr><td><b>Kilise Check-in Gönüllüsü</b></td><td>Yalnızca <a href=\"/desk/manual%3A-ministries\">Check-in İstasyonu</a>'nu kullanır.</td></tr><tr><td><b>Kilise Takip Ekibi</b></td><td>Yalnızca takip kartları üzerinde çalışır.</td></tr><tr><td><b>Kilise Şube Yöneticisi</b></td><td>Bir şube kilisedeki her şeyi yönetir, ancak web sitesini ve ortak raporları ve gösterge panellerini yönetmez.</td></tr><tr><td><b>Kilise Yöneticisi</b></td><td>Ayarlar dahil her şeyi yönetir.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Discipline</b></td><td>Opens Discipline Cases only. The pastor, the elders and the deacons get it from their positions.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings, but not Discipline Cases.</td></tr></table>"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up waits for approval or for payment, and holds its places meanwhile.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up waits for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6289,6 +6377,10 @@ msgstr "Danışmanlık Dosyası, bir bireyle pastörel danışmanlık hakkında 
 #. Description of the Onboarding Step 'Counseling Cases'
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
 msgstr "Danışmanlık Dosyası gizli bir dosyadır: kime danışmanlık yapıldığı, kimin yaptığı ve her görüşmenin notları. Yalnızca Kilise Pastörel Bakımı, Kilise Yöneticisi ve Sistem Yöneticisi kullanıcıları bir dosyayı açabilir. Bu nedenle bir yönetici dosyayı paylaşmadıkça diğer personel, üyeler ve gönüllüler dosyayı göremez."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A Discipline Case is a confidential record of church discipline with one person, step by step as Jesus teaches in Matthew 18:15-17. Its aim is to restore the person (Galatians 6:1). Only the leaders that you give the Church Discipline role, such as the pastor, the elders and the deacons, can see or change cases. Church Manager, office and care team users cannot open them."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
@@ -6594,6 +6686,10 @@ msgstr "Sona erme tarihi geçmiş uygun bir kontrol Süresi Doldu olarak görün
 #. Description of a DocType
 msgid "A collection of people with a related purpose (e.g. Sunday School class, ministry, small group, committee, etc.)"
 msgstr "Ortak bir amacı olan kişiler topluluğu (örn. Pazar okulu sınıfı, hizmet alanı, küçük grup, komite vb.)"
+
+#. Description of a DocType
+msgid "A confidential record of church discipline with one person, step by step as in Matthew 18:15-17. Only users with the Church Discipline role can open it."
+msgstr ""
 
 #. Description of a DocType
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
@@ -7533,6 +7629,7 @@ msgstr "Muhasebe"
 
 #. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Settings'
+#. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "Teşekkür Metni"
@@ -7587,6 +7684,10 @@ msgstr "Aktif Üye"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Send To' (Select) field in DocType 'Cit Email'
@@ -7966,10 +8067,31 @@ msgstr "Adresler kopyalandı"
 msgid "Adds a Death life event."
 msgstr "Bir Vefat yaşam olayı ekler."
 
+msgid "Adds a lined page for handwritten notes."
+msgstr ""
+
+msgid "Adds a list of birthdays near the end, in calendar order."
+msgstr ""
+
+msgid "Adds a list of the active groups, with each name and description."
+msgstr ""
+
+msgid "Adds a list of the church positions, with the people who hold each one today."
+msgstr ""
+
+msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
+msgstr ""
+
+msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
+msgstr ""
+
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "Faaliyetin programındaki vaazın çalışma kâğıdıyla üçüncü bir sayfa ekler; iki yarım sayfalık ek olarak kesilmek üzere iki kez yazdırılır."
+
+msgid "Adds an empty last page, so nothing prints on the back cover."
+msgstr ""
 
 #. Description of the 'Enable Multi-Church' (Check) field in DocType 'Cit
 #. Features'
@@ -8423,12 +8545,14 @@ msgstr "Acil bir istek Dua Listesinde ve bültende ilk sırada görünür ve e-p
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries"
 msgstr "Yıl Dönümleri"
 
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries For"
 msgstr "Yıl Dönümleri Kimler İçin"
@@ -8526,6 +8650,7 @@ msgstr "Şu Tarihten Beri Yanıtlananlar"
 #. Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Room Booking'
+#. Label of the section_break_answers (Section Break) field in DocType 'Cit
 #. Form Response'
 #. Label of the answers (Table) field in DocType 'Cit Form Response'
 #. Label of a field in the form Web Form
@@ -9161,6 +9286,7 @@ msgstr "Banka Mutabakatı Raporu"
 
 #. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Settings'
+#. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Wording'
 msgid "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off."
 msgstr "Banka havalesi, düzenli ödeme talimatı veya posta bilgileri. Sunu sayfası, çevrimiçi sunular kapalıyken de bu metni formun altında gösterir."
@@ -9204,6 +9330,11 @@ msgstr "Yapay Zekâyı Açmadan Önce"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Before staff use AI, a Church Manager or a System Manager can try the church's AI models with made-up data. On a site with Flow, click <b>Check the Models</b> in the Model Check part of AI Settings."
 msgstr "Personel yapay zekâyı kullanmadan önce bir Kilise Yöneticisi veya Sistem Yöneticisi, kilisenin yapay zekâ modellerini uydurma verilerle deneyebilir. Flow bulunan bir sitede, Yapay Zekâ Ayarları'nın Model Kontrolü bölümünde <b>Modelleri Kontrol Edin</b>'e tıklayın."
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Before the Church"
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until then, the form says so at the top."
@@ -9326,6 +9457,7 @@ msgstr "Doğum Günleri"
 
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Birthdays For"
 msgstr "Doğum Günleri Kimler İçin"
@@ -10403,6 +10535,10 @@ msgstr "Kilise Rehberi"
 msgid "Church Directory Report"
 msgstr "Kilise Rehberi Raporu"
 
+#. Name of a role
+msgid "Church Discipline"
+msgstr ""
+
 msgid "Church Donation"
 msgstr "Kilise Bağışı"
 
@@ -10457,6 +10593,7 @@ msgstr "Kilise Tarihçesi Başlığı"
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Church Image"
 msgstr "Kilise Resmi"
@@ -10475,6 +10612,7 @@ msgstr "Kilise Tanıtımı"
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
@@ -10620,6 +10758,7 @@ msgstr "Kilise Kullanıcısı"
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
 msgid "Church Verse"
@@ -11057,6 +11196,14 @@ msgstr "Danışmanlık Dosyası"
 #. Name of a DocType
 msgid "Cit Counseling Session"
 msgstr "Danışmanlık Görüşmesi"
+
+#. Name of a DocType
+msgid "Cit Discipline Case"
+msgstr "Kilise Disiplini Dosyası"
+
+#. Name of a DocType
+msgid "Cit Discipline Step"
+msgstr "Kilise Disiplini Adımı"
 
 #. Name of a DocType
 msgid "Cit Donation"
@@ -11957,6 +12104,7 @@ msgstr "İletişim Bilgileri"
 #. Bulletin'
 #. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
@@ -12597,6 +12745,7 @@ msgstr "İhtiyacınızı bir iki cümleyle anlatın."
 #. Label of the description (Small Text) field in DocType 'Cit Event Schedule'
 #. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Item'
+#. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Selection'
 #. Label of the description (Small Text) field in DocType 'Cit Event Type'
 #. Label of the description (Text Editor) field in DocType 'Cit Ministry'
@@ -12611,8 +12760,10 @@ msgstr "İhtiyacınızı bir iki cümleyle anlatın."
 #. Label of the description (Small Text) field in DocType 'Cit Room Setup'
 #. Label of the description (Small Text) field in DocType 'Cit Address Type'
 #. Label of the description (Small Text) field in DocType 'Cit Background Check
+#. Type'
 #. Label of the description (Text) field in DocType 'Cit Care Request'
 #. Label of the description (Small Text) field in DocType 'Cit Care Request
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Connection Card
 #. Interest'
 #. Label of the description (Small Text) field in DocType 'Cit Email Type'
@@ -12631,6 +12782,7 @@ msgstr "İhtiyacınızı bir iki cümleyle anlatın."
 #. Label of the description (Small Text) field in DocType 'Cit Note Category'
 #. Label of the description (Small Text) field in DocType 'Cit Pathway'
 #. Label of the description (Small Text) field in DocType 'Cit Person Relation
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Phone Type'
 #. Label of the description (Small Text) field in DocType 'Cit Position Type'
 #. Label of the description (Small Text) field in DocType 'Cit Skill'
@@ -12715,6 +12867,10 @@ msgstr "Rehber"
 msgid "Directory and Portal"
 msgstr "Rehber ve Portal"
 
+#. Label of a Sidebar Item
+msgid "Discipline Cases"
+msgstr ""
+
 #. Label of the discount (Currency) field in DocType 'Cit Event Sign-Up'
 msgid "Discount"
 msgstr "İndirim"
@@ -12767,30 +12923,18 @@ msgid ""
 "Do not use the Administrator user for daily work. Keep it for setting up and for repairs. Make a separate user for each leader or staff member.\n"
 "\n"
 "The tour asks for the email address and name, and then for a role profile. The role profile sets what the user may do:\n"
-"- Church Manager: everything, including settings. Best for church leaders.\n"
+"- Church Manager: everything, including settings, but not Discipline Cases. Best for church leaders.\n"
 "- Church Staff: reads people, groups and events, and changes only the records they add.\n"
 "- Church Office: day-to-day work with people, groups and events.\n"
 "- Church Treasurer: giving, expenses and funds.\n"
 "- Church Care Team: care, counseling and visits.\n"
 "- Church Check-In Volunteer: the check-in station only.\n"
 "- Church Follow-up Team: only the follow-up cards given to them.\n"
+"- Church Discipline: only Discipline Cases. The pastor, the elders and the deacons get it from their positions.\n"
 "- Church User: for members. It gives no access to the desk.\n"
 "\n"
 "A user with no role profile cannot open the desk. A System Manager can create users."
 msgstr ""
-"Günlük işler için Administrator kullanıcısını kullanmayın. Onu kurulum ve onarım için saklayın. Her önder veya personel için ayrı bir kullanıcı oluşturun.\n"
-"\n"
-"Tur e-posta adresini ve adı, sonra bir rol profili ister. Rol profili kullanıcının neler yapabileceğini belirler:\n"
-"- Kilise Yöneticisi: ayarlar dahil her şey. Kilise önderleri için en iyisi.\n"
-"- Kilise Personeli: bireyleri, grupları ve faaliyetleri okur ve yalnızca kendi eklediği kayıtları değiştirir.\n"
-"- Kilise Ofisi: bireyler, gruplar ve faaliyetlerle günlük iş.\n"
-"- Kilise Veznedarı: sunular, giderler ve fonlar.\n"
-"- Kilise Bakım Ekibi: bakım, danışmanlık ve ziyaretler.\n"
-"- Kilise Check-in Gönüllüsü: yalnızca check-in istasyonu.\n"
-"- Kilise Takip Ekibi: yalnızca kendilerine verilen takip kartları.\n"
-"- Kilise Kullanıcısı: üyeler için. Masaüstüne erişim vermez.\n"
-"\n"
-"Rol profili olmayan bir kullanıcı masaüstünü açamaz. Kullanıcıları bir Sistem Yöneticisi oluşturabilir."
 
 #. Label of the document_type (Link) field in DocType 'Cit AI Blocked DocType'
 msgid "DocType"
@@ -13001,6 +13145,11 @@ msgstr "Sunu Ayarları'ndaki her ağ geçidi satırında bir <b>Kilise</b> vard�
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "Her sunu ve gider hâlâ sunu veren veya harcama yapan kiliseye aittir, bu yüzden raporlar her kiliseye yalnızca kendi parasını gösterir. Bir fonu yalnızca onu paylaşan kilise paylaşmayı bırakabilir ve bir fonun parasını yalnızca fonun sahibi olan kilise aktarımla taşıyabilir."
 
+#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
+#. Type'
+msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows a preview and adds the people in the background."
 msgstr "Her içe aktarma, Birey kenar çubuğunun Veri klasöründeki Frappe'nin <b>Veri İçe Aktarma</b> aracından geçer. Dosyayı okur, bir önizleme gösterir ve bireyleri arka planda ekler."
@@ -13012,6 +13161,10 @@ msgstr "Her internet adresi formu dakikada en fazla 10 kez gönderebilir. Yoğun
 #. Paragraph text in the Manual: People Workspace
 msgid "Each label prints on its own 3.5 x 1.125 inch page, for a roll label printer such as a DYMO LabelWriter (30252 labels) or a Brother QL (DK-1201 labels). A label skips an address marked Returned and uses the family's address when the person has none. The country prints only when it is not your church's country."
 msgstr "Her etiket, DYMO LabelWriter (30252 etiket) veya Brother QL (DK-1201 etiket) gibi bir makara etiket yazıcısı için kendi 3,5 x 1,125 inç sayfasına basılır. Bir etiket İade Edildi işaretli adresi atlar ve bireyin adresi yoksa ailenin adresini kullanır. Ülke yalnızca kilisenizin ülkesi değilse basılır."
+
+#. Description of the 'Steps' (Table) field in DocType 'Cit Discipline Case'
+msgid "Each meeting with the person. The case takes its stage from the latest step."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each member of a family has a <b>Household Role</b>:"
@@ -13064,8 +13217,8 @@ msgid "Each room gets its own booking. Book a room that asks questions on its ow
 msgstr "Her oda kendi rezervasyonunu alır. Kendi Oda Rezervasyonu formunda soru soran bir odayı ayırın."
 
 #. Paragraph text in the Help Workspace
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "Her örnek giriş, örneğin mary.johnson@example.com, parola olarak kendi e-posta adresini kullanır."
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -13536,17 +13689,29 @@ msgstr "İki Haftada Bir"
 
 #. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Fund'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Vendor'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Belief'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Event'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Ministry'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Song'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Asset'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Location'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Meeting Minutes'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Room'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Handout'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Series'
 msgid "Every church can see and use this record. Leave off to keep it to this church."
 msgstr "Her kilise bu kaydı görebilir ve kullanabilir. Yalnızca bu kilisede kalması için işareti kaldırın."
@@ -13605,6 +13770,10 @@ msgstr "{0} yılda bir"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
@@ -13905,6 +14074,9 @@ msgstr "Dosya eklendi."
 #. Group in Cit Group's connections
 msgid "Files"
 msgstr "Dosyalar"
+
+msgid "Files of a discipline case are private. Upload the file again with Private ticked."
+msgstr ""
 
 msgid "Files of a group are private. Upload the file again with Private ticked."
 msgstr "Bir grubun dosyaları özeldir. Dosyayı Özel işaretli olarak yeniden yükleyin."
@@ -14415,6 +14587,10 @@ msgstr "Kiliseden"
 msgid "From the household role in the Family, or else from the age."
 msgstr "Ailedeki hane rolünden, yoksa yaştan."
 
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr ""
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 msgid "From the ministry team positions that list this person."
@@ -14894,6 +15070,9 @@ msgstr "Grup Üyeleri"
 msgid "Group Name"
 msgstr "Grup Adı"
 
+msgid "Group Names"
+msgstr ""
+
 #. Label of a Sidebar Item
 msgid "Group Roles"
 msgstr "Grup Rolleri"
@@ -15028,13 +15207,21 @@ msgstr "Yardım alacak kişi"
 #. Expense Type'
 #. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Church'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Check-In'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Assignment'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Block'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Location'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Task'
 msgid "Hidden Fields"
 msgstr "Gizli Alanlar"
@@ -15170,8 +15357,13 @@ msgstr "Saat"
 msgid "Household"
 msgstr "Hane"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 msgid "Household Addresses"
 msgstr "Hane Adresleri"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+msgid "Household Emails"
+msgstr ""
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -15196,6 +15388,10 @@ msgstr "Hane Adı"
 #. 'Cit Family'
 msgid "Household Phone and Email"
 msgstr "Hane Telefonu ve E-postası"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+msgid "Household Phones"
+msgstr ""
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -15594,6 +15790,10 @@ msgstr "Birleşik Krallık'ta, AB'de ve başka yerlerde yasa, bir kilise bireyle
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "Masaüstünde bir alan etiketinin yanındaki küçük rozet, alanın masaüstünün dışında göründüğünü gösterir. Dışarı çıkan bağlantı rozeti, herkesin görebileceği anlamına gelir. Kişi rozeti, yalnızca oturum açmış üyelerin görebileceği anlamına gelir. Alanı hangi sayfaların gösterdiğini görmek için rozetin üzerine gelin ve birini açmak için tıklayın. Telefonda rozete dokunun. Kapalı bir sayfa hiçbir alanı işaretlemez. Herkese açık web sitesi kapalıyken ziyaretçileri oturum açma sayfasına gönderen bir sayfa yalnızca üyelere açık sayılır; bu yüzden dışarı çıkan bağlantı rozeti yalnızca herkesin alanı hâlâ görebildiği yerde, örneğin podcast akışında kalır."
 
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
 msgstr "Üye portalında bir üye gruplarından birini açtığında, grupta başka kimlerin olduğunu, herkese açıksa her bireyin fotoğrafıyla birlikte görür. Bir e-posta veya telefon yalnızca o birey üye rehberinde paylaşıyorsa ve yalnızca Üye Rehberi açıkken görünür. Kendini rehberden gizleyen bir birey orada fotoğraf, e-posta veya telefon göstermez. Önderler, bireylerin paylaştığı iletişim bilgilerini Grup Önderliği sayfasında görür."
@@ -15649,6 +15849,7 @@ msgstr "Şube Kiliseleri Dahil Et"
 
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Sections'
+#. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Include Sensitive Missionaries"
 msgstr "Hassas Misyonerleri Dahil Et"
@@ -16071,6 +16272,9 @@ msgstr "Son vaaz"
 msgid "Latitude"
 msgstr "Enlem"
 
+msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
+msgstr ""
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Lead Sheet"
 msgstr "Melodi Notası"
@@ -16224,6 +16428,12 @@ msgstr "Kilise kaydındaki adresi göstermek için işaretlemeyin. Bu sayfa içi
 msgid "Leave {0}?"
 msgstr "{0} grubundan ayrılınsın mı?"
 
+msgid "Leaves out everyone who is not a member, such as visitors and contacts."
+msgstr ""
+
+msgid "Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries."
+msgstr ""
+
 #, python-brace-format
 msgid "Led by {0}"
 msgstr "Önder: {0}"
@@ -16297,6 +16507,12 @@ msgstr "Hassas olarak işaretlenmiş misyonerlerin Haftanın Misyoneri olarak ö
 #. Event'
 msgid "Let people who are not signed in sign up on the public Register page. Publish the event too."
 msgstr "Giriş yapmamış kişilerin herkese açık Başvuru sayfasından başvurmasına izin verin. Faaliyeti de yayınlayın."
+
+#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
+msgid ""
+"Let the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
+"Leave it unticked for a group whose members should stay private."
+msgstr ""
 
 #. Description of the 'Offer Fee Cover' (Check) field in DocType 'Cit Giving
 #. Gateway'
@@ -16423,10 +16639,6 @@ msgstr "Kaydın anlattığı <a href=\"/desk/manual%3A-people\">Bireyler</a>'i A
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "Adımları insanların genellikle izlediği sırayla listeleyin. Bir kişi sonraki bir adımı önceki bir adımdan önce yapabilir."
 
-#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
-msgid "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked."
-msgstr "Bu grubun üyelerini Kilise Rehberi'nde listeleyin. Bu yalnızca rehberin Grup Listesi ve Grup Üyeleri seçenekleri işaretliyse çalışır."
-
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
 msgstr "Uyarı"
@@ -16435,6 +16647,15 @@ msgstr "Uyarı"
 #. Request'
 msgid "Listing and Expiry"
 msgstr "Listeleme ve Süre Sonu"
+
+msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
+msgstr ""
+
+msgid "Lists the members under each group that has Show in Directory ticked."
+msgstr ""
+
+msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr ""
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -16565,6 +16786,10 @@ msgstr "Posta (bültenler, sunu dökümleri, etiketler) buraya gönderilir."
 
 msgid "Mail Returned"
 msgstr "Posta Geri Döndü"
+
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr ""
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 msgid "Mail sent to this address came back."
@@ -17134,6 +17359,7 @@ msgstr "En Düşük Sınıf"
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Title of an Onboarding Step
 #. Name of a report
@@ -17284,6 +17510,7 @@ msgstr "Misyoner Durumları"
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Missionary of the Week"
 msgstr "Haftanın Misyoneri"
@@ -18186,12 +18413,14 @@ msgstr "{0} için not"
 #. Label of the notes (Text) field in DocType 'Cit Budget'
 #. Label of the notes (Data) field in DocType 'Cit Budget Line'
 #. Label of the notes (Small Text) field in DocType 'Cit Collection'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Collection'
 #. Label of the notes (Data) field in DocType 'Cit Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Expense'
 #. Label of the notes (Small Text) field in DocType 'Cit Financial Transaction'
 #. Label of the notes (Small Text) field in DocType 'Cit Fund Transfer'
 #. Label of the notes (Data) field in DocType 'Cit Giving Import'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Online Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Online Donation'
 #. Label of the section_break_2 (Section Break) field in DocType 'Cit Vendor'
@@ -18306,6 +18535,9 @@ msgstr "Şimdi"
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "Gönderilen Sayısı"
+
+msgid "Numbers every page except the cover."
+msgstr ""
 
 msgid "Occurrence deleted"
 msgstr "Tekrar silindi"
@@ -18496,6 +18728,10 @@ msgstr "Bir tahsilattaki tek sunu: kimin verdiği, ne kadar olduğu, hangi fona 
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "Bir Faaliyetin programındaki bir madde, örneğin bir ilahi, bir okuma veya vaaz."
 
+#. Description of a DocType
+msgid "One meeting or step in a Discipline Case."
+msgstr ""
+
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
 #. Attendee'
 msgid "One of the event's Selections."
@@ -18678,6 +18914,22 @@ msgstr "Örnek verileri yalnızca bir Sistem Yöneticisi oluşturabilir veya sil
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "Örnek veriyi yalnızca bir Sistem Yöneticisi oluşturabilir veya silebilir. Kaldırmak için aynı sayfada <b>Tüm Verileri Sil</b>'e tıklayın. Her türün bir sonraki yeni kaydı yeniden 1 numaradan başlar, örneğin PRSN-0001. Kiliseniz siteyi kullanmaya başlamadan önce örnek veriyi kaldırın."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who have no login, and can end a position."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr ""
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Yeni taleplerdeki önerileri veya inceleyicilerini yalnızca bir Sistem Yöneticisi ya da her kilisenin bir Kilise Yöneticisi değiştirebilir."
 
@@ -18745,6 +18997,10 @@ msgstr "Yalnızca Kiliseniz adımında Misyon işaretliyken geçerlidir."
 #. 'Cit AI Settings'
 msgid "Only for Local or Zero Retention Models"
 msgstr "Yalnızca Yerel veya Sıfır Saklama Modelleri için"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
+msgstr ""
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "Yalnızca bir Kilise kaydına izin verilir. Şube eklemek için Kilise Özellikleri'nde Birden Çok Kilise'yi etkinleştirin."
@@ -18830,6 +19086,10 @@ msgstr "Yalnızca kaydettiğiniz görevler vardır. Yapay zekâ hiçbir zaman bi
 #. Schedule'
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "Bu notları yalnızca ekip, Hizmet Ekibi sayfasında görür. Bülten bunları asla yazdırmaz."
+
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr ""
 
 msgid "Only you and the pastoral care team."
 msgstr "Yalnızca siz ve pastörel bakım ekibi."
@@ -19072,6 +19332,7 @@ msgstr "Veya çevrimiçi güncelleyin:"
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Order of Worship"
 msgstr "Tapınma Akışı"
@@ -19117,6 +19378,7 @@ msgstr "Diğer Telefon Numarası"
 
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "Sunu Vermenin Diğer Yolları"
@@ -19331,7 +19593,9 @@ msgstr "Ödeme yöntemi"
 #. Giving Settings'
 #. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Online Donation'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Form Response'
 msgid "Payment"
 msgstr "Ödeme"
@@ -19584,6 +19848,7 @@ msgstr "Tüm Veriler Kalıcı Olarak Silinsin mi?"
 #. Label of the person (Link) field in DocType 'Cit Care Request'
 #. Label of the person (Link) field in DocType 'Cit Connection Card'
 #. Label of the person (Link) field in DocType 'Cit Contact Verification
+#. Person'
 #. Label of the person (Link) field in DocType 'Cit Follow-up Card'
 #. Label of the person (Link) field in DocType 'Cit Group Join Request'
 #. Label of the person (Link) field in DocType 'Cit Group Member'
@@ -19955,6 +20220,9 @@ msgstr "Portal veya personel girişi. İşlemler > Portala Davet Et bir portal g
 msgid "Position"
 msgstr "Pozisyon"
 
+msgid "Position List"
+msgstr ""
+
 #. Label of the position_name (Data) field in DocType 'Cit Ministry Team
 #. Position'
 msgid "Position Name"
@@ -20067,6 +20335,7 @@ msgstr "Dua İsteği (Anonim)"
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
@@ -20410,6 +20679,9 @@ msgstr "Kilise Başına Yazıcılar"
 msgid "Printing"
 msgstr "Yazdırma"
 
+msgid "Prints the church's image, such as its logo, at the bottom of the cover."
+msgstr ""
+
 #. Description of the 'Photo' (Check) field in DocType 'Cit Contact
 #. Verification'
 msgid "Prints the person's photo beside the QR code, when they have one."
@@ -20431,6 +20703,11 @@ msgstr "Gizlilik Etiketi"
 #. Option in a Select field in the prayer-request-anonymous Web Form
 msgid "Private"
 msgstr "Özel"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Private Conversation"
+msgstr ""
 
 #. Label of the vapid_private_key (Password) field in DocType 'Cit Push
 #. Settings'
@@ -20844,6 +21121,9 @@ msgstr "Kaydedildiği Tarih"
 msgid "Recorded On cannot be in the future."
 msgstr "Kaydedildiği Tarih gelecekte olamaz."
 
+msgid "Recorded on other people:"
+msgstr ""
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -20989,6 +21269,9 @@ msgstr "İlişki Türleri"
 msgid "Relationship"
 msgstr "İlişki"
 
+msgid "Relationship Not Changed"
+msgstr ""
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 msgid "Relationship to Primary Contact"
@@ -21001,6 +21284,10 @@ msgstr "İlişkiler"
 
 msgid "Relationships Changed"
 msgstr "İlişkiler Değişti"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+msgid "Relatives"
+msgstr ""
 
 msgid "Release"
 msgstr "Teslim Et"
@@ -21092,6 +21379,14 @@ msgstr "Kaldır: {0}"
 #, python-brace-format
 msgid "Removed because the person has been Inactive since {0}, {1} years or more."
 msgstr "Birey {0} tarihinden beri Pasif olduğu için kaldırıldı, {1} yıl veya daha uzun."
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership"
+msgstr ""
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership makes the person an inactive Contact when you save."
+msgstr ""
 
 #, python-brace-format
 msgid "Removed {0} from the website menu."
@@ -21265,6 +21560,7 @@ msgstr "Zorunlu"
 
 #. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Group'
 msgid "Required Checks"
 msgstr "Gerekli Kontroller"
@@ -21319,6 +21615,15 @@ msgstr "Yanıt Anahtarı"
 msgid "Responses"
 msgstr "Yanıtlar"
 
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Restoration"
+msgstr ""
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Restored"
+msgstr ""
+
 #. Label of the restricted_name (Data) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Restricted Name"
@@ -21327,6 +21632,7 @@ msgstr "Kısıtlanan Kişinin Adı"
 #. Label of the restricted_section (Section Break) field in DocType 'Cit Pickup
 #. Restriction'
 #. Label of the restricted_person (Link) field in DocType 'Cit Pickup
+#. Restriction'
 msgid "Restricted Person"
 msgstr "Kısıtlanan Kişi"
 
@@ -21407,6 +21713,10 @@ msgstr "Rock'ta hane reisi yoktur, bu yüzden Churchit her ailenin ilk Yetişkin
 #. Label of the role (Link) field in DocType 'Cit Note Category Role'
 msgid "Role"
 msgstr "Rol"
+
+#. Label of the role_profile (Link) field in DocType 'Cit Position Type'
+msgid "Role Profile"
+msgstr ""
 
 #. Label of a Sidebar Item
 msgid "Role Profiles"
@@ -22113,6 +22423,7 @@ msgstr "Vaaz Tarihi"
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Sermon Handout Insert"
 msgstr "Vaaz Çalışma Kâğıdı Eki"
@@ -22608,10 +22919,37 @@ msgstr "Oturum açmış üyelere gösterilir: {0}"
 msgid "Shown to whoever opens an emailed link: {0}"
 msgstr "E-postayla gönderilen bağlantıyı açan herkese gösterilir: {0}"
 
+msgid "Shows each family's photo and each person's photo, where they have one."
+msgstr ""
+
+msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
+msgstr ""
+
+msgid "Shows each family's primary email address. A person whose own email address differs gets it under their name."
+msgstr ""
+
+msgid "Shows each family's primary phone number. A person whose own phone number differs gets it under their name."
+msgstr ""
+
+msgid "Shows each group member's role next to their name, such as Leader."
+msgstr ""
+
+msgid "Shows each person's place in their family, such as Wife or Son."
+msgstr ""
+
+msgid "Shows how each person is connected to the church, such as Member or Visitor."
+msgstr ""
+
+msgid "Shows the church positions each person holds today."
+msgstr ""
+
 #. Description of the 'Enable Online Giving' (Check) field in DocType 'Cit
 #. Giving Settings'
 msgid "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts."
 msgstr "Sunu formunu /give sayfasında gösterir. Payments uygulaması ve bir ödeme ağ geçidi gerekir. İşaret kaldırıldığında sayfa bir \"kullanılamıyor\" bildirimi gösterir ve yeni sunuları reddeder."
+
+msgid "Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named."
+msgstr ""
 
 #. Label of the section_break_comparison (Section Break) field in DocType 'Cit
 #. Possible Duplicate'
@@ -22969,6 +23307,11 @@ msgstr "Personel uygulamayı masaüstünde, üyeler üye portalında açar. Tele
 
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "Kilise verilerini bir yapay zekâ aracına kopyalayıp yapıştıran personel. Bunu yalnızca kilisenizin ilkesi durdurur."
+
+#. Label of the stage (Select) field in DocType 'Cit Discipline Case'
+#. Label of the stage (Select) field in DocType 'Cit Discipline Step'
+msgid "Stage"
+msgstr ""
 
 #. Label of the start (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -23538,6 +23881,7 @@ msgstr "Teşekkürler"
 
 #. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Wording'
 msgid "Thank You Message"
 msgstr "Teşekkür Mesajı"
@@ -24273,6 +24617,11 @@ msgstr "Bu sununun tahsilatı iptal edildi, bu yüzden bireyini değiştiremezsi
 msgid "The collection row has no person, so the payment is not on a giving statement. If the sign-up is not paid in 24 hours, Churchit cancels it and gives its places to the waitlist."
 msgstr "Tahsilat satırında birey yoktur, bu yüzden ödeme bir sunu dökümünde yer almaz. Başvuru 24 saat içinde ödenmezse Churchit onu iptal eder ve yerlerini bekleme listesine verir."
 
+#. Description of the 'Summary' (Small Text) field in DocType 'Cit Discipline
+#. Case'
+msgid "The concern, in a few factual words."
+msgstr ""
+
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
 msgstr "İlahinin telif hakkı satırı, yayıncının verdiği şekliyle."
@@ -24334,6 +24683,7 @@ msgstr "İsteğin Yanıtlandı olduğu gün."
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group
 #. Type'
 #. Description of the 'Requires Approval' (Check) field in DocType 'Cit Group
+#. Type'
 msgid "The default for a new group of this type."
 msgstr "Bu türdeki yeni bir grup için varsayılan."
 
@@ -24822,6 +25172,10 @@ msgstr "Henüz yazmadığınız kelimelerin gizlendiği pasaj"
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "Bu inancın dayandığı pasajlar. Noktalı virgülle ayırın."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. A leader who is only a member gets the desk this way, and opens on the Discipline Case list."
+msgstr ""
+
 msgid "The people in your household"
 msgstr "Hanenizdeki bireyler"
 
@@ -24870,6 +25224,10 @@ msgstr "Bireyin o sistemdeki ID'si. Aynı ID'nin sonraki bir içe aktarması bir
 #. Description of the 'Family Id' (Data) field in DocType 'Cit Rock RMS Import'
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "Bireyin Birincil Aile Id'si. Aynı Aile Id'sine sahip bireyler tek bir Aileyi paylaşır."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr ""
 
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."
 msgstr "Fotoğraf yapay zekâya gönderilemedi. Yeniden okuyun veya yöneticinizden Flow'u kontrol etmesini isteyin."
@@ -25010,6 +25368,10 @@ msgstr "Oda kapasitesi aşıldı: {1} yer için {0} kişi."
 msgid "The room of this booking asks no questions."
 msgstr "Bu rezervasyonun odası soru sormuyor."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr ""
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 msgid "The screening service that ran the check."
 msgstr "Kontrolü yapan tarama hizmeti."
@@ -25055,6 +25417,10 @@ msgstr "Yeni bir sitenin kurulum sihirbazında <b>Desteklediğiniz Misyonerler</
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "İlahinin CCLI SongSelect'teki numarası."
+
+#. Description of the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+msgid "The stage of the latest step."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The starter web page How We Use AI tells your church in plain words how you use AI: AI is off unless you turn it on, only named staff use it, staff use a local model or give an AI app only what a task needs, AI does not write sermons or prayers for the pastor, and no AI talks to members or guests."
@@ -25719,6 +26085,9 @@ msgstr "Bu site henüz kısa mesaj gönderemiyor. Bir Sistem Yöneticisinden SMS
 msgid "This site cannot send texts."
 msgstr "Bu site kısa mesaj gönderemiyor."
 
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr ""
+
 msgid "This slide is not public"
 msgstr "Bu slayt herkese açık değil"
 
@@ -25749,6 +26118,10 @@ msgstr "Bu işlem şu bölümlerdeki <strong>TÜM</strong> kayıtları kalıcı 
 #, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "Bu {0} kaydı başka bir kiliseye ait."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Three Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event), <b>Transferred to another church</b> (when you confirm a member transfer out) and <b>Removed from membership</b> (when the leaders close a Discipline Case as Removed from Membership). Add your own on the Inactive Reason list."
+msgstr ""
 
 #. Option for the 'Repeat Day of Week' (Select) field in DocType 'Cit Event'
 msgid "Thursday"
@@ -26038,6 +26411,10 @@ msgstr "Gruba düzenli bir toplantı saati vermek için <b>İşlemler</b>'e, son
 msgid "To give the people who set up a room what they need, open the Room Booking, click <b>Print</b> and choose <b>Setup Sheet</b>. The sheet shows the room, the times, the purpose and the requester, the setup with its capacity and description, the setup notes, the equipment and the answers to the room's questions. Print it or click <b>Get PDF</b>."
 msgstr "Bir odayı kuracak kişilere ihtiyaçları olanı vermek için Oda Rezervasyonu'nu açın, <b>Yazdır</b>'a tıklayın ve <b>Düzen Föyü</b>'nü seçin. Föy odayı, saatleri, amacı ve talep edeni, kapasitesi ve açıklamasıyla düzeni, düzen notlarını, ekipmanı ve odanın sorularına verilen yanıtları gösterir. Yazdırın veya <b>PDF Al</b>'a tıklayın."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. To take it from a leader who holds one of these positions, end the position."
+msgstr ""
+
 #. Description of the Onboarding Step 'Email Configuration'
 msgid ""
 "To invite church members as portal users, the system needs to be able to send them a welcome email with login instructions. This requires an outgoing email account to be configured.\n"
@@ -26108,6 +26485,10 @@ msgstr "Tek bir isteği yazdırmak için onu açın, <b>Yazdır</b>'a tıklayın
 
 msgid "To print the booklet, print double-sided and flip on the short edge. Keep the sheets in order, then fold the stack in half with the cover on the outside."
 msgstr "Kitapçığı yazdırmak için çift taraflı yazdırın ve kısa kenardan çevirin. Sayfaları sırayla tutun, sonra yığını kapak dışta kalacak şekilde ortadan katlayın."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "To receive the person back into membership later, ask the church office to set their Status to Active and add a Membership life event on their Person."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "To remove the people and families that one import added, for example after an import with wrong columns, do it soon, before people add attendance or gifts to the new records. You need the right to delete people and families, which a Church Manager has."
@@ -26360,10 +26741,6 @@ msgstr "Birden Çok Kilise'yi açmak her kaydı ve her kullanıcıyı değiştir
 msgid "Turns one shipped website page on or off."
 msgstr "Gönderilen bir web sayfasını açar veya kapatır."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "Two Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event) and <b>Transferred to another church</b> (when you confirm a member transfer out). Add your own on the Inactive Reason list."
-msgstr "İki Pasiflik Nedeni sizin için belirlenmiştir ve silinemez veya yeniden adlandırılamaz: <b>Vefat Etmiş</b> (bir Vefat yaşam olayı eklediğinizde) ve <b>Başka kiliseye nakledildi</b> (bir üyelik naklini onayladığınızda). Kendinizinkini Pasiflik Nedeni listesinde ekleyin."
-
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "Ayrıntılar sekmesindeki iki kutu halkın ne gördüğünü belirler:"
@@ -26460,12 +26837,20 @@ msgstr "Dengesiz"
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "Kaydedilmiş bir faaliyette <b>İşlemler</b> altında <b>Check-in İstasyonu</b>, <b>Oda Ayır</b>, <b>Yeni Bülten</b>, <b>Ekibe E-posta Gönder</b> ve <b>Açık İhtiyaçları Doldur</b> bulunur. <b>Görüntüle</b> altında <b>Ekip Programı</b>, <b>Başvurulan Öğeler</b> ve <b>Başvuran Bireyler</b> raporları bulunur. Her biri yalnızca kullanma yetkisi olan kullanıcılara görünür."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr ""
+
 msgid "Under Budget"
 msgstr "Bütçe Altında"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Under each tick, a line says whether AI is in use now, so people can choose before anyone turns AI on."
 msgstr "Her işaretin altında, yapay zekânın şu anda kullanımda olup olmadığını söyleyen bir satır vardır; böylece bireyler, kimse yapay zekâyı açmadan önce seçim yapabilir."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
@@ -26578,12 +26963,14 @@ msgstr "Yaklaşan"
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events"
 msgstr "Yaklaşan Faaliyetler"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events (Days)"
 msgstr "Yaklaşan Faaliyetler (Gün)"
@@ -26719,6 +27106,7 @@ msgstr "Başka bir hanede yaşayan bir akrabayı, örneğin bir büyükanne veya
 #. Label of the use_recommended_list (Button) field in DocType 'Cit AI
 #. Settings'
 #. Label of the use_recommended_private_list (Button) field in DocType 'Cit AI
+#. Settings'
 msgid "Use the Recommended List"
 msgstr "Önerilen Listeyi Kullan"
 
@@ -27515,6 +27903,10 @@ msgstr "Ağ geçidi yanlış bir tutar tahsil ettiğinde veya zaten ödenmiş bi
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "Ağ geçidi bir ödemeyi onayladığında Churchit ağ geçidinin tahsil ettiği tutarı Çevrimiçi Bağış ile karşılaştırır:"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr ""
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -27580,6 +27972,10 @@ msgstr "Bir <b>Giden</b> nakli onayladığınızda bireyin Üyeliği Kişi'ye, D
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "Bu yolla sunu verirken ödeme referansı olarak zarf numaranızı kullanın: {0}."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people see this change on the Person, but not the case."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a family with a Primary Contact, Churchit fills in each blank role:<br>- The primary contact and their spouse are Adults.<br>- A son, daughter, stepchild or grandchild under the Adult Age is a Child.<br>- Any other member at or above the Adult Age is an Other Adult."
@@ -27726,6 +28122,10 @@ msgstr "Kimler Kullanabilir"
 msgid "Who Is With You?"
 msgstr "Yanınızda Kim Var?"
 
+#. Label of the present (Data) field in DocType 'Cit Discipline Step'
+msgid "Who Was There"
+msgstr ""
+
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
 #. (Section Break) field in DocType 'Cit AI Settings'
 msgid "Who can connect an AI app once MCP is open, and how to take that away."
@@ -27801,15 +28201,20 @@ msgid "Why a Church Manager released the person to someone a Pickup Restriction 
 msgstr "Bir Kilise Yöneticisinin bireyi bir Teslim Alma Kısıtlamasının adını verdiği kişiye neden teslim ettiği."
 
 #. Description of a DocType
-msgid "Why a person is no longer active. Deceased is set by a Death life event, and Transferred to another church by a confirmed Member Transfer out. Those two cannot be deleted or renamed."
-msgstr "Bir kişinin neden artık aktif olmadığı. Vefat etmiş, bir Vefat yaşam olayıyla, başka bir kiliseye nakledilmiş ise onaylanmış bir giden Üyelik Nakli ile belirlenir. Bu ikisi silinemez veya yeniden adlandırılamaz."
+msgid "Why a person is no longer active. Deceased is set by a Death life event, Transferred to another church by a confirmed Member Transfer out, and Removed from membership by a Discipline Case. Those three cannot be deleted or renamed."
+msgstr ""
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
-msgstr "Bu bireyin neden artık aktif olmadığı. Bir Vefat yaşam olayı Vefat etmiş, onaylanmış bir giden Üyelik Nakli ise Başka kiliseye nakledildi olarak ayarlar. Pasiflik Nedeni listesine kendi nedenlerinizi ekleyin."
+msgid "Why this person is no longer active. A Death life event sets Deceased, a confirmed Member Transfer out sets Transferred to another church, and a Discipline Case sets Removed from membership. Add your own reasons to the Inactive Reason list."
+msgstr ""
 
 msgid "Window (Days)"
 msgstr "Pencere (Gün)"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "With Witnesses"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "With branch churches, only the person's own church can add a block for them."
@@ -28385,17 +28790,12 @@ msgstr "Çocuğunuz hanenize katılır."
 
 #. Description of the Onboarding Step 'Church Information'
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"Kilise bilgileriniz kilise web sitesinde, antetli kâğıtlarda ve raporlarda görünür. 'My Church' örnek adını kilisenizin adıyla değiştirin. Logonuzu, adresinizi ve kısa bir açıklamayı ekleyin.\n"
-"\n"
-"Açmak için listede kilisenize tıklayın. Her alanın ne anlama geldiğini görmek için sayfanın üstündeki üç noktalı menüyü açın ve Turu Başlat'a tıklayın.\n"
-"\n"
-"Kilise bilgilerini yalnızca bir Kilise Yöneticisi veya bir Sistem Yöneticisi değiştirebilir."
 
 msgid "Your church does not use self check-in right now."
 msgstr "Kiliseniz şu anda kendi kendine check-in kullanmıyor."
@@ -28970,6 +29370,10 @@ msgid "{0} belongs to another church, so only that church can open a counseling 
 msgstr "{0} başka bir kiliseye ait, bu yüzden onun için bir danışmanlık dosyasını yalnızca o kilise açabilir."
 
 #, python-brace-format
+msgid "{0} belongs to another church, so only that church can open a discipline case for them."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} belongs to another church, so only that church can open cards on it."
 msgstr "{0} başka bir kiliseye ait, bu yüzden bu süreçte kartı yalnızca o kilise açabilir."
 
@@ -29314,6 +29718,10 @@ msgid "{0} is larger than {1} MB."
 msgstr "{0} dosyası {1} MB'tan büyük."
 
 #, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} is listed twice. Please remove the duplicate {1}."
 msgstr "{0} iki kez listelenmiş. Lütfen yinelenen {1} kaydını kaldırın."
 
@@ -29458,6 +29866,10 @@ msgid "{0} is shared by every church. Only someone who works across every church
 msgstr "{0} her kilise tarafından paylaşılır. Yalnızca her kilisede çalışan biri bir tane ekleyebilir, değiştirebilir veya silebilir."
 
 #, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0} yeni Birincil İletişim Kişisi. Ailenin adı {1} iken {2} oldu ve her üyenin ilişkisi artık {0} ile olan ilişkisidir."
 
@@ -29546,6 +29958,10 @@ msgid "{0} needs these checks, cleared and current on {1}: {2}. {3} is missing {
 msgstr "{0} için şu kontroller gerekir, {1} tarihinde uygun ve güncel olmalı: {2}. {3} için eksik olan: {4}."
 
 #, python-brace-format
+msgid "{0} now belongs to another church, so only that church can remove them from membership."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} of 100 learned"
 msgstr "100 üzerinden {0} öğrenildi"
 
@@ -29592,6 +30008,10 @@ msgstr "{0}, {1}"
 #, python-brace-format
 msgid "{0} open"
 msgstr "{0} açık"
+
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr ""
 
 #, python-brace-format
 msgid "{0} people"
@@ -29668,6 +30088,10 @@ msgstr "{0} şunu kullanıyor ama bu her birey için doldurulamaz: {1}. Yalnızc
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0} hanenize eklendi."
+
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr ""
 
 #, python-brace-format
 msgid "{0} was not booked from {1} to {2}: the room is taken or cannot be booked."

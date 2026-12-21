@@ -60,6 +60,7 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 - Relationships to people in other households, such as grandparents, shown on both people's forms
 - Pathways: ordered steps, each a smart list, with a progress report; an Assimilation Funnel report
 - Care requests with a caregiver and due date, an email to the care team for each new request, a Care Board that shows them by status, and background checks a position or a group can require
+- Church discipline cases with dated Matthew 18 steps, open only to the pastor, elders and deacons, whose positions give them the Church Discipline role; a case closed as Removed from Membership makes the person an inactive Contact
 - Duplicate warnings, merging with a choice of the value to keep for each detail, and imports from Planning Center, Rock RMS, Breeze or a spreadsheet
 - Envelope numbers, unique in each church, that find the giver in a gift's Person field
 - Remove Personal Data on request or after a set number of inactive years
@@ -363,8 +364,6 @@ To update:
 4. Browsers keep Churchit's desk scripts for up to 12 hours. After the update, every desk user must hard-refresh (Ctrl+Shift+R) or clear the browser cache. Reload every open kiosk tab.
 5. Change your Client Scripts, Server Scripts and API calls to the new internal names, such as `frappe.get_all("Cit Person")` or `/api/resource/Cit%20Person`. Desk addresses change too: `/desk/person` is now `/desk/cit-person`. Also check the Notifications, Email Templates, Print Formats and Web Pages that your church wrote itself, and the Error Log entries from step 3. They must use the renamed fields: `function` is now `event`, `function_name` is now `event_name`, and so on. The API names follow the doctype in the same way: `function` becomes `event` in method parameters, response keys, report filters (`function_type` is now `event_type`) and template variables. The member page `/function-sign-up` is now `/event-sign-up`, and registration links use `?event=` (`/register?event=<ID>`). Old links and bookmarks stop working, so send the new links again. New events are numbered `EVT-` and new sign-ups `ESU-`. Existing records keep their numbers. The Notification "Church Task Due" is now "Task Due".
 
-For developers: `scripts/rename_to_cit.py` converts a branch that started before this change.
-
 ### Online payments (optional)
 
 Online giving on the Give page, sign-up payments and form payments need Frappe's [Payments](https://github.com/frappe/payments) app. Churchit does not install it, so online payments are off on a new site. Everything else works without it, and a church can still record payments by hand. To turn online payments on:
@@ -591,7 +590,7 @@ churchit.patches.v2_0.remove_old_attendance_type
 
 The [screenshots page](https://churchit.app/screenshots.html) and the manuals show real pictures of the app. `docs/screenshots.py` takes the pictures, and `docs/build_docs.py` builds the page from the same list of shots (`SHOTS`). The manual pictures are in `MANUAL_SHOTS`, each cropped to the part of a page that the manual talks about. Take new pictures when a page in them changes.
 
-1. Use a site that has only the sample data. The script logs in as two sample users: `mary.johnson@example.com` for the desk and `james.wilson@example.com` for the portal. Each password is the email address.
+1. Use a site that has only the sample data. The script logs in as two sample users: `sarah.hebron@example.com` for the desk, with the email address as the password, and `demo@demo.com` for the portal, with the password `Matthew10:8b`.
 2. From this app directory, install the browser once, then take the pictures:
 
    ```bash

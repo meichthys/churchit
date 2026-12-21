@@ -3,7 +3,7 @@
 
 """The old and new names of the rename to the "Cit " prefix (issue #301), in one place.
 
-The rename patch and scripts/rename_to_cit.py read these maps, so that both rename the same names.
+The rename patch reads these maps, so that it renames the same names.
 
 - DOCTYPES: each churchit doctype, old name to new name. Nine doctypes that develop first named "Cit Church ..."
   also map that name, after the released one, so that a site that migrated develop gets the new name.

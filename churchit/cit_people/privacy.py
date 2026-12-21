@@ -122,6 +122,7 @@ RECORDS_ABOUT_THE_PERSON = (
 	("Cit Care Request", "person"),
 	("Cit Communication Consent", "person"),
 	("Cit Counseling Case", "person"),
+	("Cit Discipline Case", "person"),
 	("Cit Follow-up Card", "person"),
 	("Cit Event Sign-Up", "person"),
 	("Cit Giving Statement", "person"),

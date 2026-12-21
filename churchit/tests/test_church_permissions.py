@@ -533,6 +533,15 @@ class TestChurchPermissions(FrappeTestCase):
 		self.assertIn("_Test Listed Group A", names)
 		self.assertNotIn("_Test Listed Group B", names)
 
+	def test_directory_lists_only_the_readers_position_holders(self):
+		usher = ensure("Cit Position Type", {"position": "_Test Scoped Usher"})
+		for first_name, church in (("_Test Ana", self.branch_a), ("_Test Ben", self.branch_b)):
+			make_person(first_name, "Usher", church=church, positions=[{"position": usher}])
+
+		frappe.set_user(self.manager_a)
+		holders = directory.get_position_holders({})[usher]
+		self.assertEqual(list(holders.values()), ["_Test Ana Usher"])
+
 	def test_a_requested_church_narrows_like_a_list_filter(self):
 		"""With branches included, a blank filter shows them all; a picked church shows only itself."""
 		frappe.set_user(self.parent_manager)
@@ -698,6 +707,22 @@ class TestChurchPermissions(FrappeTestCase):
 		frappe.set_user(self.manager_b)
 		self.assertIn(event.name, frappe.get_list("Cit Event", pluck="name"))
 		self.assertIn(sign_up.name, frappe.get_list("Cit Event Sign-Up", pluck="name"))
+
+	def test_discipline_cases_stay_with_their_church(self):
+		"""Church Manager holds no right on a case, so the leader here holds only Church Discipline."""
+		elder_a = ensure_user("_test_elder_a@example.com", "ElderA", roles=("Church Discipline",))
+		make_person("ElderA", "Elder", church=self.branch_a, user=elder_a)
+		cases = {
+			church: frappe.new_doc(
+				"Cit Discipline Case",
+				person=make_person("_Test Discipline Scope", church, church=church).name,
+			)
+			.insert(ignore_permissions=True)
+			.name
+			for church in (self.branch_a, self.branch_b)
+		}
+
+		assert_scoped(self, "Cit Discipline Case", elder_a, cases[self.branch_a], cases[self.branch_b])
 
 	def test_ministry_team_records_stay_with_their_church(self):
 		"""Positions follow their ministry, assignments their event, and blocks their person."""

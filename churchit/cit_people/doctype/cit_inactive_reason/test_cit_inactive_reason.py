@@ -5,8 +5,7 @@ import frappe
 from frappe.tests.utils import FrappeTestCase
 
 from churchit.cit_people.doctype.cit_inactive_reason.cit_inactive_reason import (
-	DECEASED,
-	TRANSFERRED,
+	SET_AUTOMATICALLY,
 	create_inactive_reasons,
 )
 from churchit.tests.helpers import ensure, make_person
@@ -19,13 +18,13 @@ class TestInactiveReason(FrappeTestCase):
 		create_inactive_reasons()
 
 	def test_the_reasons_the_app_sets_cannot_be_deleted(self):
-		for reason in (DECEASED, TRANSFERRED):
+		for reason in SET_AUTOMATICALLY:
 			with self.assertRaises(frappe.ValidationError, msg=reason):
 				frappe.delete_doc("Cit Inactive Reason", reason)
 			self.assertTrue(frappe.db.exists("Cit Inactive Reason", reason))
 
 	def test_the_reasons_the_app_sets_cannot_be_renamed(self):
-		for reason in (DECEASED, TRANSFERRED):
+		for reason in SET_AUTOMATICALLY:
 			with self.assertRaises(frappe.ValidationError, msg=reason):
 				frappe.rename_doc("Cit Inactive Reason", reason, f"_Test {reason}")
 			self.assertTrue(frappe.db.exists("Cit Inactive Reason", reason))
@@ -55,7 +54,7 @@ class TestCreateInactiveReasons(FrappeTestCase):
 
 		create_inactive_reasons()
 
-		for reason in (DECEASED, TRANSFERRED, "_Test Joined the Navy", "_Test Moved Abroad"):
+		for reason in (*SET_AUTOMATICALLY, "_Test Joined the Navy", "_Test Moved Abroad"):
 			self.assertTrue(frappe.db.exists("Cit Inactive Reason", reason), reason)
 		self.assertEqual(
 			frappe.db.get_value("Cit Person", padded.name, "inactive_reason"), "_Test Moved Abroad"

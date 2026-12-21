@@ -150,7 +150,13 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    gap: 12px;
     margin-bottom: 3px;
+}
+
+.family-heading {
+    flex: 1;
+    min-width: 0;
 }
 
 .family-name {
@@ -252,7 +258,7 @@ body {
     white-space: nowrap;
 }
 
-/* ── Appendix sections (birthdays, anniversaries, missionaries, groups) */
+/* ── Appendix sections (birthdays, anniversaries, missionaries, positions, groups) */
 .appendix-section {
     break-before: page;
     page-break-before: always;
@@ -297,6 +303,33 @@ body {
 .calendar-date {
     color: #333;
     font-style: italic;
+}
+
+/* ── Positions ──────────────────────────────────────────────── */
+.position-list {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11pt;
+    line-height: 1.5;
+}
+
+.position-list tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-bottom: 1px solid #d0d8e8;
+}
+
+.position-list th,
+.position-list td {
+    text-align: left;
+    vertical-align: baseline;
+    padding: 6px 8px;
+}
+
+.position-list th {
+    width: 40%;
+    font-weight: bold;
+    color: #1f3c88;
 }
 
 /* ── Missionary and group cards ─────────────────────────────── */
@@ -517,20 +550,26 @@ body {
 
     <div class="family-block">
         <div class="family-header">
-            <div>
+            <div class="family-heading">
                 <div class="family-name">{{ entry.display_name }}</div>
                 {% if show_church_label %}<div class="family-church-label">{{ entry.church_name }}</div>{% endif %}
+                {% if not entry.is_individual %}
+                {% set family_phone = entry.primary_phone if show_phone else '' %}
+                {% set family_email = entry.email if show_email else '' %}
+                {% set family_address = show_address and (entry.address_line1 or entry.city) %}
+                {% if family_phone or family_email or family_address %}
+                <table class="detail-rows family-details">
+                    {% if family_phone %}<tr><th>{{ _("Phone") }}</th><td>{{ family_phone }}</td></tr>{% endif %}
+                    {% if family_email %}<tr><th>{{ _("Email") }}</th><td>{{ family_email }}</td></tr>{% endif %}
+                    {% if family_address %}<tr><th>{{ _("Address") }}</th><td>{{ address(entry) }}</td></tr>{% endif %}
+                </table>
+                {% endif %}
+                {% endif %}
             </div>
             {% if show_photos and entry.family_photo %}
             <img class="family-photo-img" src="{{ entry.family_photo }}" alt="{{ entry.display_name }}">
             {% endif %}
         </div>
-
-        {% if not entry.is_individual and show_address and (entry.address_line1 or entry.city) %}
-        <table class="detail-rows family-details">
-            <tr><th>{{ _("Address") }}</th><td>{{ address(entry) }}</td></tr>
-        </table>
-        {% endif %}
 
         {% for member in entry.members %}
         <div class="member">
@@ -553,14 +592,17 @@ body {
                     {% if show_membership and member.membership %}
                     <tr><th>{{ _("Membership") }}</th><td><span class="status-badge">{{ member.membership }}</span></td></tr>
                     {% endif %}
-                    {% if show_phone and member.primary_phone %}
+                    {% if show_phone and member.primary_phone and (entry.is_individual or member.primary_phone != entry.primary_phone) %}
                     <tr><th>{{ _("Phone") }}</th><td>{{ member.primary_phone }}</td></tr>
                     {% endif %}
-                    {% if show_email and member.email %}
+                    {% if show_email and member.email and (entry.is_individual or member.email != entry.email) %}
                     <tr><th>{{ _("Email") }}</th><td>{{ member.email }}</td></tr>
                     {% endif %}
                     {% if show_roles and member.positions %}
                     <tr><th>{{ _("Positions") }}</th><td>{{ member.positions | join(', ') }}</td></tr>
+                    {% endif %}
+                    {% if show_group_names and member.group_names %}
+                    <tr><th>{{ _("Groups") }}</th><td>{{ member.group_names | join(', ') }}</td></tr>
                     {% endif %}
                     {% if show_address and (entry.is_individual or member.has_own_address) and (member.address_line1 or member.city) %}
                     <tr><th>{{ _("Address") }}</th><td>{{ address(member) }}</td></tr>
@@ -643,6 +685,23 @@ body {
         {% endif %}
     </div>
     {% endfor %}
+</div>
+{% endif %}
+
+<!-- ════════════════════════════════════════════════════════════
+     POSITIONS
+═════════════════════════════════════════════════════════════ -->
+{% if positions %}
+<div class="appendix-section">
+    <div class="appendix-heading">{{ _("Positions") }}</div>
+    <table class="position-list">
+        {% for position, holders in positions.items() %}
+        <tr>
+            <th>{{ position }}</th>
+            <td>{% for full_name in holders.values() %}<div>{{ full_name }}</div>{% endfor %}</td>
+        </tr>
+        {% endfor %}
+    </table>
 </div>
 {% endif %}
 

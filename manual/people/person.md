@@ -42,7 +42,7 @@ These two fields say how the person is connected to the church:
 
 Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The **New Members (30 days)** card counts the active members whose first Membership life event is in the last 30 days.
 
-Two Inactive Reasons are set for you and cannot be deleted or renamed: **Deceased** (when you add a Death life event) and **Transferred to another church** (when you confirm a member transfer out). Add your own on the Inactive Reason list.
+Three Inactive Reasons are set for you and cannot be deleted or renamed: **Deceased** (when you add a Death life event), **Transferred to another church** (when you confirm a member transfer out) and **Removed from membership** (when the leaders close a [Discipline Case](church-discipline.md) as Removed from Membership). Add your own on the Inactive Reason list.
 
 **Source** shows how the person was first added: Desk, Import, Check-In, Connection Card, Portal, Sign-Up or Form. It never changes.
 
@@ -94,6 +94,8 @@ A person can have several emails, phone numbers and addresses, each in its own t
 
 - An email or phone number can be on one person only, so the same person is not entered twice. Churchit matches phone numbers however they are written: (202) 555-0147 and 202.555.0147 are the same.
 
+**Household details.** Under each table, the form shows the emails, phones and addresses of the person's [Family](family.md), with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the **Member Profile Card** show it.
+
 **Shared emails and phones.** When two people really use the same email or phone, such as a couple's shared email or a child using a parent's phone, enter it on both. Leave **Shared From** blank on the row of the owner, usually the person who uses it to sign in to the member portal. On everyone else's row, set Shared From to the owner. A family may use a member's email or phone without Shared From.
 
 :::note[Example]
@@ -137,6 +139,8 @@ Add the person's roles, such as Elder or Sunday School Teacher, in the **Positio
 - Set **Restrictions** on a position type (Membership, Gender, Marital Status, Minimum Age, Maximum Age) to limit who may hold it. A person who does not meet every restriction set is refused when the role is added. A person with no birth date on file is not refused on age. A position with a Maximum Age is ended for someone the day they grow older than it, and the Church Managers are emailed.
 
 - The End Date of a position cannot be before its Start Date.
+
+- A position type can give a **Role Profile** to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see [Church Discipline](church-discipline.md#give-the-leaders-access)). Only a System Manager can set the Role Profile, or give such a position to a person who has a login.
 
 - The **Positions Ending** report (in the Dates folder) shows the positions that end in the next 60 days.
 
@@ -189,6 +193,13 @@ You need people who can play the piano. Open the People list in Report view, add
 ## Relationships to other households
 
 Use the **Relationships** table to record a relative who lives in another household, for example a grandparent. Record the relationship on one person only: the other person sees it on their Connections tab. Use the Family's Members table for people in the same household: you cannot choose the person themselves or someone in the same family.
+
+Under the table, Churchit shows the relatives that you do not type on this person:
+
+- **In the household**: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.
+- **Recorded on other people**: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson.
+
+When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it.
 
 ## Church fields
 

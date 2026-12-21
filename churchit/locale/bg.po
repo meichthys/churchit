@@ -691,6 +691,10 @@ msgstr "- <b>Импорт на файлове с песни</b>: в списък
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>Импортирано от</b> и <b>ID на лицето</b>: името на системата и ID на дарителя от импорта на хората. Оставете Импортирано от празно, когато сте импортирали хората от електронна таблица."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr ""
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
 msgstr "- <b>Неактивно</b>: църквата вече не подкрепя този мисионер. Записът остава за вашата история, но не влиза в църковния указател, в страницата Мисии на уебсайта и неговата карта, нито в Мисионер на седмицата в бюлетина."
@@ -980,6 +984,10 @@ msgstr "- <b>Телефонен номер</b>: при запазване Church
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "- <b>Обещания</b> и <b>Справки за дарения</b>: какво членът е обещал да даде и е дал, и годишните справки за печат (вж. <a href=\"/desk/manual%3A-finances\">Ръководство: Финанси</a>)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>Position List</b>: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed."
+msgstr ""
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>Prayer For</b>: the person that the request is for. Leave it blank for a general request, such as peace in the church. To pray for another kind of record, such as a Missionary, a Family or a Group, change <b>Prayer For Type</b> first."
 msgstr "- <b>За кого е молитвата</b>: лицето, за което е нуждата. Оставете празно за обща нужда, например мир в църквата. За да се молите за друг вид запис, например мисионер, семейство или група, първо променете <b>Вид на получателя на молитвата</b>."
@@ -1173,8 +1181,8 @@ msgid "- <b>Show Email in the Member Directory</b>, and the same boxes for Phone
 msgstr "- <b>Показване на имейла в указателя на членовете</b> и същите отметки за телефон, адрес и рожден ден определят какво виждат другите членове в указателя на портала за членове. Новите лица започват с избора от Настройки за хората (<b>Новите лица показват имейла си</b> и другите): имейл, телефон и рожден ден се показват, адресът е скрит. Лица, добавени от карта или от първи вход в портала, не споделят нищо, докато не изберат. Членовете сами променят тези избори в портала за членове."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- <b>Show in Directory</b>: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked."
-msgstr "- <b>Показване в указателя</b>: вписва членовете на групата в отпечатания църковен указател, когато са отметнати опциите „Списък на групите“ и „Членове на групата“."
+msgid "- <b>Show in Directory</b>: lets the printed Church Directory name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the module that you are in. The pages you use every day are at the top, and the others are in folders."
@@ -1517,6 +1525,10 @@ msgstr "- Дарител, който се е отписал от всички и
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- Голямо съобщение може да отнеме време. Ако още се изпраща след позволеното време, продължава само около 15 минути по-късно."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A leader never sees a case about themselves."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- Член може да избира само себе си и децата, които може да редактира. За да позволите на Възрастен да избира и другите възрастни от домакинството, отметнете <b>Възрастните могат да правят предварително чекиране на други възрастни от домакинството си</b> в Настройки за чекиране."
@@ -1545,6 +1557,10 @@ msgstr "- Пасажът запазва групата си, когато гру
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
 msgstr "- Лице може да копира и постави църковни данни във всеки инструмент с ИИ. Само политиката на вашата църква може да го спре."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A person who shares their email, phone or address but has none of their own shows the family's instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person with an API key, an OAuth token or a signed-in session can read and write through the REST API and Frappe's command line tool, whether AI is on or not. While AI is off, also untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>, so that no new app can register itself."
 msgstr "- Лице с API ключ, OAuth токен или влязла сесия може да чете и пише през REST API и инструмента за команден ред на Frappe, независимо дали ИИ е включен. Докато ИИ е изключен, премахнете отметката и на <b>Включване на динамичната регистрация на клиенти</b> в <b>Настройки на OAuth</b>, за да не може никое ново приложение да се регистрира само."
@@ -1556,6 +1572,10 @@ msgstr "- Последното завършено посещение на лиц
 #. Paragraph text in the Manual: People Workspace
 msgid "- A person's notes show in the Activity list at the bottom of their form, on the day each note records. Tick <b>Pinned</b> to keep a note at the top."
 msgstr "- Бележките на лицето се показват в списъка „Дейност“ в долната част на формуляра му, в деня, който записва всяка бележка. Отметнете <b>Закачено</b>, за да държите бележка най-горе."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A record with <b>Shared with All Churches</b> ticked, such as a sermon, appears on the pages of every church. The <a href=\"/desk/manual%3A-foundations\">Foundations manual</a> explains sharing."
@@ -1738,6 +1758,10 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit прави първите повторения малко след като запазите шаблона. Всеки ден прави следващите предварително, за броя седмици в <b>Създаване седмици напред</b> (първоначално 8), така че да се показват рано в календара."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes the names except the last name, the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
 msgstr "- Churchit премахва имената освен фамилията, имейлите, телефоните, адресите, писмата, снимката, медицинските бележки, спешния контакт, алергиите, годишнината, уменията, църковните полета, входа в портала и импортирания идентификатор. Лицето се скрива от указателя, а входът в портала се деактивира."
 
@@ -1788,6 +1812,10 @@ msgstr "- Всяко семейство е един запис, със своя�
 #. Paragraph text in the Manual: People Workspace
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- Всяко импортирано лице има източник „Импорт“, а „Импортирано от“ и „Импортиран идентификатор“ показват откъде идва."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Each night, Churchit writes this week and counts last week again, so a late check-in or a late collection still counts. Members, groups and serving are counted on the day the record is written."
@@ -2049,6 +2077,10 @@ msgstr "- Отпечатайте и изпратете по пощата спр�
 msgid "- Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on event sign-ups are removed, also on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name."
 msgstr "- Записите за лицето губят историята, коментарите и прикачените си файлове: проверки за благонадеждност, заявки за грижа, случаи на консултиране, справки за дарения, назначения за служене и други. Бележките за лицето, картите за връзка, отговорите на формуляри, заявките за присъединяване към група и ограниченията за взимане, които го защитават, се изтриват. Отворените му карти за проследяване се затварят. Отговорите му и въведените данни при записвания за мероприятия се премахват, също и при записвания на гости, направени с някой от имейл адресите му. Полът му става „Неизвестно“, а името на семейството губи собственото му име."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- Remove Personal Data keeps the case but deletes its comments and attachments."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Reports for a date range include all of the last day, so a gift at 11:59 PM on the last day counts."
 msgstr "- Отчетите за период от дати включват целия последен ден, така че дар в 23:59 ч. в последния ден се брои."
@@ -2258,8 +2290,8 @@ msgid "- The portal login moves to the kept record when it has none. The kept pe
 msgstr "- Входът в портала се премества към запазения запис, когато той няма такъв. Запазеното лице остава в собственото си семейство или се присъединява към семейството на премахнатия запис, когато няма семейство."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- Основният контакт и съпругът или съпругата му са означени като Съпруг и Съпруга според полето „Съпруг“ на лицето. Съпругът или съпругата на член без взаимоотношение получава такова от члена, например Снаха за жената на син."
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The public church calendar shows the rooms of an Event's approved bookings."
@@ -2421,6 +2453,10 @@ msgstr "- Използване, Използване на вид, Използв
 msgid "- When <b>Email Before a Planned Visit</b> is on under Reminders in <b>People Settings</b>, a Planned or Scheduled visit emails the visitor and the Church Managers before the visit. <b>Days Before the Visit</b> sets when (1 day at first)."
 msgstr "- Когато <b>Имейл преди планирано посещение</b> е включено под „Напомняния“ в <b>Настройки за хората</b>, планирано или насрочено посещение изпраща имейл на посетителя и на администраторите на църквата преди посещението. <b>Дни преди посещението</b> определя кога (първоначално 1 ден)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- When AI is turned on (see <a href=\"/desk/manual%3A-foundations\">AI and your church's data</a>), Churchit's AI features send cases only to a local or zero retention model, and Flow knowledge does not read them."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- When a form asks for an Event, such as a Bulletin or a Collection, the list shows the events from today on first, then the past ones."
 msgstr "- Когато формуляр иска Мероприятие, например Бюлетин или Колекта, списъкът показва първо мероприятията от днес нататък, после минали."
@@ -2498,8 +2534,8 @@ msgid "- When you add or change an address, Churchit sends the address text, nev
 msgstr "- Когато добавите или промените адрес, Churchit изпраща текста на адреса, никога име, до търсещата услуга на OpenStreetMap и попълва позицията му до няколко секунди. Ако услугата не намери адреса, той не е на картата: поправете го и запазете отново."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- Когато промените основния контакт, семейството се преименува и всяко взаимоотношение се променя към взаимоотношението с новия основен контакт. Взаимоотношение, което Churchit не може да определи, се изчиства, а съобщение назовава членовете, които да зададете на ръка."
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you give a Married person a spouse, the spouse is linked back as Married and gets the same Wedding life event, with its date, location and officiant. The couple shares one family: if only one has a family, the other joins it. If neither has one, Churchit makes a family named after the person you save."
@@ -2548,6 +2584,10 @@ msgstr "- При отметнато „Нужно проследяване“ <b
 #. Paragraph text in the Manual: People Workspace
 msgid "- With more than one church, a family belongs to the church of its Primary Contact."
 msgstr "- При повече от една църква семейството принадлежи към църквата на своя основен контакт."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- With more than one church, leaders see only the cases of their own churches, and only the person's church can open a case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- With more than one church, the Calendar of a church with published branch churches offers <b>Include branch churches</b>."
@@ -2727,6 +2767,10 @@ msgstr "1. Добавете Потребител за устройството �
 msgid "1. Add a row and fill in the <b>Date Received</b>."
 msgstr "1. Добавете ред и попълнете <b>Дата на получаване</b>."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Add a row to <b>Steps</b> for each meeting with the person: the <b>Date</b>, the <b>Stage</b> and <b>Who Was There</b>.<br>2. Open the row to write the <b>Notes</b>.<br>3. Save. The case shows the <b>Stage</b> of its latest step."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Add an Alms Request with the <b>Recipient</b> (a person or a family), the <b>Amount</b> and the need. With more than one church, the <b>Requester</b> must be a person of your church."
 msgstr "1. Добавете Заявка за финансова помощ с <b>Получател</b> (лице или семейство), <b>Сума</b> и нуждата. При повече от една църква <b>Заявителят</b> трябва да е лице от вашата църква."
@@ -2824,8 +2868,8 @@ msgid "1. Open <b>Care Requests</b> and click <b>Add Care Request</b>.<br>2. Pic
 msgstr "1. Отворете <b>Заявки за грижа</b> и щракнете върху <b>Добавяне на заявка за грижа</b>.<br>2. Изберете <b>Лице</b>, за което е заявката. <b>Грижещ се</b> се попълва от неговото възлагане на грижа (вижте по-долу). Можете да го промените.<br>3. Изберете <b>Вид</b>, например Хранене или Посещение в болница, и <b>Спешност</b>. Можете да добавите още видове заявки за грижа.<br>4. Опишете нуждата и запазете."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
-msgstr "1. Отворете <b>Църковен указател</b> в страничната лента „Хора“.<br>2. Изберете опциите (вижте по-долу). Прегледът се обновява след всеки избор.<br>3. Щракнете върху <b>Печат на указателя</b>, за да отворите указателя като PDF, и го отпечатайте оттам."
+msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open <b>Church Emails</b> and click <b>Add Church Email</b>. You can also open a <a href=\"/desk/manual%3A-people\">Group</a> and click <b>Actions</b>, then <b>Send Church Email</b>, or tick people in the <a href=\"/desk/manual%3A-people\">Person</a> list and click <b>Actions</b>, then <b>New Church Email</b>."
@@ -2846,6 +2890,10 @@ msgstr "1. Отворете <b>Проверки на данните за кон�
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Customize Form</b> and choose Person or Family.<br>2. Find the row <b>Church Fields</b> at the end of the fields table, and add the new field below it. Do not tick <b>Mandatory</b>: Churchit adds people from cards, imports and the member portal without church fields.<br>3. To show a Person field only to Church Managers, Church People Editors and check-in users, set its <b>Perm Level</b> to 1. Do not set a Perm Level on a Family field: nobody could see it.<br>4. Click <b>Update</b>."
 msgstr "1. Отворете <b>Персонализиране на формуляра</b> и изберете Лице или Семейство.<br>2. Намерете реда <b>Църковни полета</b> в края на таблицата с полета и добавете новото поле под него. Не отмятайте <b>Задължително</b>: Churchit добавя лица от карти, импорти и портала за членове без църковни полета.<br>3. За да показвате поле на лице само на администраторите на църквата, редакторите на хората в църквата и потребителите на чекиране, задайте <b>Ниво на права</b> 1. Не задавайте ниво на права на поле на Семейство: никой няма да го вижда.<br>4. Щракнете върху <b>Актуализиране</b>."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>Add Discipline Case</b>.<br>2. Pick the <b>Person</b>.<br>3. In <b>Summary</b>, write the concern in a few factual words.<br>4. Save."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it is not at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -2978,6 +3026,10 @@ msgstr "1. Запазете интелигентен списък за всяк�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Set <b>DocType</b> to the record to send, such as Person or Connection Card, and <b>Doc Event</b> to when it goes, such as after_insert for a new record."
 msgstr "1. Задайте <b>DocType</b> на записа за изпращане, например Лице или Карта за връзка, и <b>Doc Event</b> на момента на изпращане, например after_insert за нов запис."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Set the <b>Status</b>: <b>Restored</b> when the person repents, <b>Removed from Membership</b> when the church removes them, or <b>Closed</b> when the case ends in another way.<br>2. Fill in the <b>End Date</b>.<br>3. Save."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.<br>2. Click <b>Open</b> beside a task. A new task opens in a new tab, filled in and not saved.<br>3. Check it, change what you want and save. Then assign it to a person (see Tasks)."
@@ -3587,8 +3639,8 @@ msgid "<b>Churches in the EU or the UK.</b> Church records can show religious be
 msgstr "<b>Църкви в ЕС или Великобритания.</b> Църковните записи могат да показват религиозна принадлежност, която законът защитава с особена грижа. Подпишете DPA на доставчика, преди да изпратите лични данни, и попитайте вашия съветник по защита на данните дали първо ви е необходима оценка на въздействието върху защитата на данните (DPIA)."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each person's primary phone and email.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
-msgstr "<b>Данни за контакт</b> (първоначално всички включени)<br>- <b>Телефонни номера</b> и <b>Имейли</b>: основният телефон и имейл на всяко лице.<br>- <b>Адреси</b>: основният адрес на всяко семейство. Член, чийто собствен основен адрес е различен, го показва под името си."
+msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. A member whose own primary phone or email differs shows it under their name.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
+msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<b>Copy</b> puts an answer on the clipboard. The AI does not write a sermon or a prayer. Where Christian traditions differ, the questions show the main views fairly, and the AI adds no teaching that the sermon does not give. Verse text in an answer comes from your church's free default translation, never from the AI. Read each answer against your own teaching."
@@ -3669,6 +3721,10 @@ msgstr "<b>Гостите и тяхното Лице.</b> Записването
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>Брой присъстващи</b> е броят хора в залата, поименно известни или не (вижте Брой присъстващи под Станция за чекиране)."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -3783,8 +3839,8 @@ msgid "<b>Shared emails and phones.</b> When two people really use the same emai
 msgstr "<b>Споделени имейли и телефони.</b> Когато две лица наистина ползват един и същ имейл или телефон, например споделен имейл на двойка или дете, което ползва телефона на родител, въведете го и при двамата. Оставете <b>Споделено от</b> празно на реда на собственика, обикновено лицето, което го ползва за вход в портала за членове. На реда на всички останали задайте „Споделено от“ на собственика. Семейство може да ползва имейл или телефон на член без „Споделено от“."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
-msgstr "<b>Показване</b><br>- <b>Снимки</b>: показва снимките.<br>- <b>Длъжности</b>: показва църковните длъжности, които всяко лице заема днес.<br>- <b>Членство</b> (първоначално включено): показва как всяко лице е свързано, например Член или Посетител.<br>- <b>Семейни взаимоотношения</b> (първоначално включено): показва взаимоотношението на всяко лице в семейството, например Съпруга или Син."
+msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Group Names</b>: shows the groups each person belongs to, on a row under their name. Only active groups with <b>Show in Directory</b> ticked are named.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<b>Sign in to Churchit with another account</b>, such as Google, Keycloak or Authentik:"
@@ -4067,8 +4123,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/care-requests-light.webp?v=2d359d39\" alt=\"Таблото за грижа, с по една заявка в Заявено, Приоритизирано и В процес\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/care-requests-dark.webp?v=1522c355\" alt=\"Таблото за грижа, с по една заявка в Заявено, Приоритизирано и В процес\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"Изборите на църковния указател и прегледът със снимката, членството, телефона, имейла и адреса на всяко семейство\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"Изборите на църковния указател и прегледът със снимката, членството, телефона, имейла и адреса на всяко семейство\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=8cca979d\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=9cbc77a1\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
@@ -4442,6 +4498,10 @@ msgstr "<span class=\"h2\">🔖Библейски препратки</span>"
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗Изпращане на записи към други системи</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🕊️Church Discipline</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h2\">🖥️Presentations</span>"
 msgstr "<span class=\"h2\">🖥️Презентации</span>"
@@ -4787,6 +4847,10 @@ msgstr "<span class=\"h3\">Агентите на Churchit във Flow</span>"
 msgid "<span class=\"h3\">Churchit's rules for AI apps</span>"
 msgstr "<span class=\"h3\">Правилата на Churchit за приложения с ИИ</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Close a case</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"h3\">Colors and look</span>"
 msgstr "<span class=\"h3\">Цветове и вид</span>"
@@ -4934,6 +4998,10 @@ msgstr "<span class=\"h3\">Дарове от гости</span>"
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Give links and QR codes</span>"
 msgstr "<span class=\"h3\">Връзки и QR кодове за даряване</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Give the leaders access</span>"
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Giving reports</span>"
@@ -5163,6 +5231,10 @@ msgstr "<span class=\"h3\">Бележки за слушателите</span>"
 msgid "<span class=\"h3\">On the website</span>"
 msgstr "<span class=\"h3\">На уебсайта</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Open a case</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Open an event for sign-ups</span>"
 msgstr "<span class=\"h3\">Отваряне на мероприятие за записвания</span>"
@@ -5315,6 +5387,10 @@ msgstr "<span class=\"h3\">Записване на възстановяване<
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h3\">Record an answer</span>"
 msgstr "<span class=\"h3\">Записване на отговор</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Record each step</span>"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Rehearsal media</span>"
@@ -5773,6 +5849,10 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Изтриване на лице</span><br>Изтриването на лице е различно: то премахва лицето от семейството и от съпруга или съпругата му, премахва взаимоотношенията, които другите имат с него, и изтрива историята на членството му, така че то изчезва от отчета „Промени в членството“. Използвайте „Изтриване на личните данни“, когато някой поиска да бъде забравен, и „Обединяване“ за дубликат."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case keeps no change history, so a deleted note or case is gone for good. Cases do not show on the person's timeline or in search. An AI app that a leader connects can read the cases, as the leader can.<br>In a comment, @mention only other leaders: a mention sends the comment to that user, also by email. Files that you attach to a case must be private."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You cannot undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Обединяване на две лица</span><br>Обединяването не може да се отмени. Премахнатият запис се изтрива завинаги."
 
@@ -5868,6 +5948,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Пример</span><b
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Each fall, the church secretary prints a directory booklet for the members. She ticks Members Only, Photos and Hide Non Active People, adds the Birthday List and the Notes Page, and ticks Booklet and Page Numbers. She prints the PDF double-sided, folds the sheets in half and staples them."
 msgstr "<span class=\"manual-callout manual-callout-note\">Пример</span><br>Всяка есен църковната секретарка отпечатва брошура с указател за членовете. Тя отмята „Само членове“, „Снимки“ и „Скриване на неактивните хора“, добавя списъка с рождени дни и страницата за бележки и отмята „Брошура“ и „Номера на страниците“. Отпечатва PDF-а двустранно, сгъва листовете наполовина и ги зашива."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Elder Brown hears that Tom, a member, has left his family. He meets Tom alone and opens a case with a Private Conversation step. Tom does not listen, so a month later Elder Brown goes back with two other elders and adds a With Witnesses step. Tom repents, the elders add a Restoration step, and they set the Status to Restored."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>First Church already has a website made by a designer. It wants Churchit only for the member portal, online giving and the calendar. It ticks Turn Off the Public Website and puts links to /give and /calendar on its own website. Members who follow those links sign in once."
@@ -6155,8 +6239,12 @@ msgid "<table class=\"manual-table\"><tr><th>Purpose</th><th>Used for</th></tr><
 msgstr "<table class=\"manual-table\"><tr><th>Цел</th><th>Използва се за</th></tr><tr><td><b>Църковни новини</b></td><td>Нов Имейл на църквата.</td></tr><tr><td><b>Съобщения до групата</b></td><td>Имейл на църквата, изпратен от Група.</td></tr><tr><td><b>Защита на децата</b></td><td>Повикване към родителите от Станцията за чекиране.</td></tr><tr><td><b>Записвания за мероприятия</b></td><td>Напомняния за записване за мероприятие.</td></tr><tr><td><b>Служене</b></td><td>Заявки и напомняния към екипа на служение. Лице получава SMS от екипа на служение само със съгласие за SMS за Служене, но имейлите на екипа на служение отиват при всички, поканени да служат.</td></tr></table>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Профил на роля</th><th>Какво дава</th></tr><tr><td><b>Служители на църквата</b></td><td>Търси хора, мероприятия, групи и служения, чете публикуваните протоколи от събрания и води собствените си молитвени нужди, записвания и резервации на зали.</td></tr><tr><td><b>Църковна канцелария</b></td><td>Освен това добавя и променя хора, семейства, групи и прехвърляния на членство (ролята „Редактор на хората в църквата“).</td></tr><tr><td><b>Екип за грижа на църквата</b></td><td>Освен това се занимава с грижа, консултиране, посещения, проверки за благонадеждност и молитвени нужди и заявки за финансова помощ (ролята „Пастирска грижа на църквата“).</td></tr><tr><td><b>Касиер на църквата</b></td><td>Освен това се занимава с колекти, разходи, фондове, бюджети и справки за дарения (ролята „Финанси на църквата“).</td></tr><tr><td><b>Доброволец за чекиране в църквата</b></td><td>Използва само <a href=\"/desk/manual%3A-ministries\">станцията за чекиране</a>.</td></tr><tr><td><b>Екип за проследяване на църквата</b></td><td>Работи само с карти за проследяване.</td></tr><tr><td><b>Управител на дъщерна църква</b></td><td>Всичко в една дъщерна църква, но не и уебсайта и общите отчети и табла.</td></tr><tr><td><b>Администратор на църквата</b></td><td>Всичко, включително настройките.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Discipline</b></td><td>Opens Discipline Cases only. The pastor, the elders and the deacons get it from their positions.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings, but not Discipline Cases.</td></tr></table>"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up waits for approval or for payment, and holds its places meanwhile.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up waits for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6289,6 +6377,10 @@ msgstr "Случаят на консултиране е поверителен �
 #. Description of the Onboarding Step 'Counseling Cases'
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
 msgstr "Случаят на консултиране е поверителен файл: кой се консултира, при кого и бележките от всяка консултация. Само потребители с роля Пастирска грижа на църквата, Администратор на църквата и Системен администратор могат да го отворят, така че другите служители, членове и доброволци не го виждат, освен ако администратор не го сподели с тях."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A Discipline Case is a confidential record of church discipline with one person, step by step as Jesus teaches in Matthew 18:15-17. Its aim is to restore the person (Galatians 6:1). Only the leaders that you give the Church Discipline role, such as the pastor, the elders and the deacons, can see or change cases. Church Manager, office and care team users cannot open them."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
@@ -6594,6 +6686,10 @@ msgstr "Проверка без забележки след датата си н
 #. Description of a DocType
 msgid "A collection of people with a related purpose (e.g. Sunday School class, ministry, small group, committee, etc.)"
 msgstr "Съвкупност от хора със свързана цел (напр. клас от неделното училище, служение, малка група, комитет и др.)"
+
+#. Description of a DocType
+msgid "A confidential record of church discipline with one person, step by step as in Matthew 18:15-17. Only users with the Church Discipline role can open it."
+msgstr ""
 
 #. Description of a DocType
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
@@ -7533,6 +7629,7 @@ msgstr "Счетоводство"
 
 #. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Settings'
+#. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "Текст за потвърждение"
@@ -7587,6 +7684,10 @@ msgstr "Активен член"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Send To' (Select) field in DocType 'Cit Email'
@@ -7966,10 +8067,31 @@ msgstr "Адресите са копирани"
 msgid "Adds a Death life event."
 msgstr "Добавя житейско събитие Смърт."
 
+msgid "Adds a lined page for handwritten notes."
+msgstr ""
+
+msgid "Adds a list of birthdays near the end, in calendar order."
+msgstr ""
+
+msgid "Adds a list of the active groups, with each name and description."
+msgstr ""
+
+msgid "Adds a list of the church positions, with the people who hold each one today."
+msgstr ""
+
+msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
+msgstr ""
+
+msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
+msgstr ""
+
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "Добавя трети лист с конспекта на проповедта от програмата на мероприятието, отпечатан два пъти, за да се разреже на две вложки с размер на половин страница."
+
+msgid "Adds an empty last page, so nothing prints on the back cover."
+msgstr ""
 
 #. Description of the 'Enable Multi-Church' (Check) field in DocType 'Cit
 #. Features'
@@ -8423,12 +8545,14 @@ msgstr "Спешната нужда се показва първа в молит
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries"
 msgstr "Годишнини"
 
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries For"
 msgstr "Годишнини за"
@@ -8526,6 +8650,7 @@ msgstr "Отговорено от"
 #. Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Room Booking'
+#. Label of the section_break_answers (Section Break) field in DocType 'Cit
 #. Form Response'
 #. Label of the answers (Table) field in DocType 'Cit Form Response'
 #. Label of a field in the form Web Form
@@ -9161,6 +9286,7 @@ msgstr "Отчет за банкова сверка"
 
 #. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Settings'
+#. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Wording'
 msgid "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off."
 msgstr "Банков превод, постоянна поръчка или данни за изпращане по пощата. Страницата Даряване показва този текст под формуляра, също и когато онлайн даряването е изключено."
@@ -9204,6 +9330,11 @@ msgstr "Преди да включите ИИ"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Before staff use AI, a Church Manager or a System Manager can try the church's AI models with made-up data. On a site with Flow, click <b>Check the Models</b> in the Model Check part of AI Settings."
 msgstr "Преди служителите да използват ИИ, Администратор на църквата или Системен администратор може да изпробва моделите на ИИ на църквата с измислени данни. На сайт с Flow щракнете върху <b>Проверка на моделите</b> в частта Проверка на модела на Настройки на ИИ."
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Before the Church"
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until then, the form says so at the top."
@@ -9326,6 +9457,7 @@ msgstr "Рождени дни"
 
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Birthdays For"
 msgstr "Рождени дни за"
@@ -10403,6 +10535,10 @@ msgstr "Църковен указател"
 msgid "Church Directory Report"
 msgstr "Отчет за църковния указател"
 
+#. Name of a role
+msgid "Church Discipline"
+msgstr ""
+
 msgid "Church Donation"
 msgstr "Дарение за църквата"
 
@@ -10457,6 +10593,7 @@ msgstr "Заглавие за историята на църквата"
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Church Image"
 msgstr "Изображение на църквата"
@@ -10475,6 +10612,7 @@ msgstr "Представяне на църквата"
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
@@ -10620,6 +10758,7 @@ msgstr "Потребител на църквата"
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
 msgid "Church Verse"
@@ -11057,6 +11196,14 @@ msgstr "Случай на консултиране"
 #. Name of a DocType
 msgid "Cit Counseling Session"
 msgstr "Консултация"
+
+#. Name of a DocType
+msgid "Cit Discipline Case"
+msgstr "Случай на църковна дисциплина"
+
+#. Name of a DocType
+msgid "Cit Discipline Step"
+msgstr "Стъпка от църковната дисциплина"
 
 #. Name of a DocType
 msgid "Cit Donation"
@@ -11957,6 +12104,7 @@ msgstr "Данни за контакт"
 #. Bulletin'
 #. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
@@ -12597,6 +12745,7 @@ msgstr "Опишете в едно-две изречения какво ви т�
 #. Label of the description (Small Text) field in DocType 'Cit Event Schedule'
 #. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Item'
+#. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Selection'
 #. Label of the description (Small Text) field in DocType 'Cit Event Type'
 #. Label of the description (Text Editor) field in DocType 'Cit Ministry'
@@ -12611,8 +12760,10 @@ msgstr "Опишете в едно-две изречения какво ви т�
 #. Label of the description (Small Text) field in DocType 'Cit Room Setup'
 #. Label of the description (Small Text) field in DocType 'Cit Address Type'
 #. Label of the description (Small Text) field in DocType 'Cit Background Check
+#. Type'
 #. Label of the description (Text) field in DocType 'Cit Care Request'
 #. Label of the description (Small Text) field in DocType 'Cit Care Request
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Connection Card
 #. Interest'
 #. Label of the description (Small Text) field in DocType 'Cit Email Type'
@@ -12631,6 +12782,7 @@ msgstr "Опишете в едно-две изречения какво ви т�
 #. Label of the description (Small Text) field in DocType 'Cit Note Category'
 #. Label of the description (Small Text) field in DocType 'Cit Pathway'
 #. Label of the description (Small Text) field in DocType 'Cit Person Relation
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Phone Type'
 #. Label of the description (Small Text) field in DocType 'Cit Position Type'
 #. Label of the description (Small Text) field in DocType 'Cit Skill'
@@ -12715,6 +12867,10 @@ msgstr "Указател"
 msgid "Directory and Portal"
 msgstr "Указател и портал"
 
+#. Label of a Sidebar Item
+msgid "Discipline Cases"
+msgstr ""
+
 #. Label of the discount (Currency) field in DocType 'Cit Event Sign-Up'
 msgid "Discount"
 msgstr "Отстъпка"
@@ -12767,30 +12923,18 @@ msgid ""
 "Do not use the Administrator user for daily work. Keep it for setting up and for repairs. Make a separate user for each leader or staff member.\n"
 "\n"
 "The tour asks for the email address and name, and then for a role profile. The role profile sets what the user may do:\n"
-"- Church Manager: everything, including settings. Best for church leaders.\n"
+"- Church Manager: everything, including settings, but not Discipline Cases. Best for church leaders.\n"
 "- Church Staff: reads people, groups and events, and changes only the records they add.\n"
 "- Church Office: day-to-day work with people, groups and events.\n"
 "- Church Treasurer: giving, expenses and funds.\n"
 "- Church Care Team: care, counseling and visits.\n"
 "- Church Check-In Volunteer: the check-in station only.\n"
 "- Church Follow-up Team: only the follow-up cards given to them.\n"
+"- Church Discipline: only Discipline Cases. The pastor, the elders and the deacons get it from their positions.\n"
 "- Church User: for members. It gives no access to the desk.\n"
 "\n"
 "A user with no role profile cannot open the desk. A System Manager can create users."
 msgstr ""
-"Не използвайте потребителя Administrator за ежедневна работа. Пазете го за настройка и поправки. Направете отделен потребител за всеки лидер или служител.\n"
-"\n"
-"Обиколката пита за имейл адреса и името, после за профил на роля. Профилът на роля определя какво може да прави потребителят:\n"
-"- Администратор на църквата: всичко, включително настройките. Най-подходящ за църковните лидери.\n"
-"- Служители на църквата: чете хора, групи и мероприятия и променя само записите, които добавя.\n"
-"- Църковна канцелария: ежедневна работа с хора, групи и мероприятия.\n"
-"- Касиер на църквата: дарения, разходи и фондове.\n"
-"- Екип за грижа на църквата: грижа, консултиране и посещения.\n"
-"- Доброволец за чекиране в църквата: само станцията за чекиране.\n"
-"- Екип за проследяване на църквата: само картите за проследяване, дадени на него.\n"
-"- Потребител на църквата: за членове. Не дава достъп до бюрото.\n"
-"\n"
-"Потребител без профил на роля не може да отвори бюрото. Системен администратор може да създава потребители."
 
 #. Label of the document_type (Link) field in DocType 'Cit AI Blocked DocType'
 msgid "DocType"
@@ -13001,6 +13145,11 @@ msgstr "Всеки ред на портал в Настройки на даре�
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "Всеки дар и разход все още принадлежи на църквата, която е дарила или похарчила, така че отчетите показват на всяка църква само нейните пари. Само църквата, която е споделила фонд, може да спре да го споделя, и само църквата, която притежава фонд, може да премества парите му с прехвърляне."
 
+#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
+#. Type'
+msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows a preview and adds the people in the background."
 msgstr "Всеки импорт минава през инструмента <b>Импорт на данни</b> на Frappe, в папка „Данни“ на страничната лента „Хора“. Той чете файла, показва преглед и добавя лицата на заден план."
@@ -13012,6 +13161,10 @@ msgstr "Всеки интернет адрес може да изпраща фо
 #. Paragraph text in the Manual: People Workspace
 msgid "Each label prints on its own 3.5 x 1.125 inch page, for a roll label printer such as a DYMO LabelWriter (30252 labels) or a Brother QL (DK-1201 labels). A label skips an address marked Returned and uses the family's address when the person has none. The country prints only when it is not your church's country."
 msgstr "Всеки етикет се отпечатва на своя страница 3,5 x 1,125 инча за принтер за ролка етикети, например DYMO LabelWriter (етикети 30252) или Brother QL (етикети DK-1201). Етикетът пропуска адрес, отбелязан като върнат, и използва адреса на семейството, когато лицето няма такъв. Държавата се отпечатва само когато не е държавата на вашата църква."
+
+#. Description of the 'Steps' (Table) field in DocType 'Cit Discipline Case'
+msgid "Each meeting with the person. The case takes its stage from the latest step."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each member of a family has a <b>Household Role</b>:"
@@ -13064,8 +13217,8 @@ msgid "Each room gets its own booking. Book a room that asks questions on its ow
 msgstr "Всяка зала получава своя резервация. Резервирайте зала, която задава въпроси, във формуляра ѝ за Резервация на зала."
 
 #. Paragraph text in the Help Workspace
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "Всеки примерен вход, като mary.johnson@example.com, има своя имейл адрес като парола."
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -13536,17 +13689,29 @@ msgstr "През седмица"
 
 #. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Fund'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Vendor'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Belief'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Event'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Ministry'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Song'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Asset'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Location'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Meeting Minutes'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Room'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Handout'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Series'
 msgid "Every church can see and use this record. Leave off to keep it to this church."
 msgstr "Всяка църква може да вижда и използва този запис. Оставете изключено, за да остане само за тази църква."
@@ -13605,6 +13770,10 @@ msgstr "На всеки {0} години"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
@@ -13905,6 +14074,9 @@ msgstr "Файлът е добавен."
 #. Group in Cit Group's connections
 msgid "Files"
 msgstr "Файлове"
+
+msgid "Files of a discipline case are private. Upload the file again with Private ticked."
+msgstr ""
 
 msgid "Files of a group are private. Upload the file again with Private ticked."
 msgstr "Файловете на група са частни. Качете файла отново с отметка Частно."
@@ -14415,6 +14587,10 @@ msgstr "От църквата"
 msgid "From the household role in the Family, or else from the age."
 msgstr "От ролята в домакинството в Семейството, иначе от възрастта."
 
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr ""
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 msgid "From the ministry team positions that list this person."
@@ -14894,6 +15070,9 @@ msgstr "Членове на групата"
 msgid "Group Name"
 msgstr "Име на групата"
 
+msgid "Group Names"
+msgstr ""
+
 #. Label of a Sidebar Item
 msgid "Group Roles"
 msgstr "Роли в групите"
@@ -15028,13 +15207,21 @@ msgstr "Помощ за"
 #. Expense Type'
 #. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Church'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Check-In'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Assignment'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Block'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Location'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Task'
 msgid "Hidden Fields"
 msgstr "Скрити полета"
@@ -15170,8 +15357,13 @@ msgstr "Часове"
 msgid "Household"
 msgstr "Домакинство"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 msgid "Household Addresses"
 msgstr "Адреси на домакинството"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+msgid "Household Emails"
+msgstr ""
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -15196,6 +15388,10 @@ msgstr "Име на домакинството"
 #. 'Cit Family'
 msgid "Household Phone and Email"
 msgstr "Телефон и имейл на домакинството"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+msgid "Household Phones"
+msgstr ""
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -15594,6 +15790,10 @@ msgstr "Във Великобритания, ЕС и на други места 
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "В бюрото малка значка до етикета на поле показва, че полето се появява извън бюрото. Значка със стрелка навън означава, че всеки може да го вижда. Значка с хора означава, че само влезлите членове могат да го виждат. Посочете значката, за да видите кои страници показват полето, и щракнете върху нея, за да отворите една. На телефон докоснете значката. Изключена страница не отбелязва поле. Докато публичният уебсайт е изключен, страница, която праща посетителите на страницата за вход, се брои за само за членове, така че значката със стрелка навън остава само там, където всеки все още може да види полето, например в канала на подкаста."
 
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
 msgstr "В портала за членове член, който отвори една от своите групи, вижда кой друг е в нея, със снимката на всяко лице, ако е публична. Имейл или телефон се показва само когато лицето го споделя в указателя на членовете и само докато указателят на членовете е включен. Лице, което се скрива от указателя, не показва там снимка, имейл или телефон. Лидерите виждат данните за контакт, които хората споделят, в „Водене на група“."
@@ -15649,6 +15849,7 @@ msgstr "Включване на дъщерните църкви"
 
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Sections'
+#. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Include Sensitive Missionaries"
 msgstr "Включване на чувствителни мисионери"
@@ -16071,6 +16272,9 @@ msgstr "Последна проповед"
 msgid "Latitude"
 msgstr "Географска ширина"
 
+msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
+msgstr ""
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Lead Sheet"
 msgstr "Нотен лист с мелодия"
@@ -16224,6 +16428,12 @@ msgstr "Оставете неотметнато, за да се показва �
 msgid "Leave {0}?"
 msgstr "Да напуснете ли {0}?"
 
+msgid "Leaves out everyone who is not a member, such as visitors and contacts."
+msgstr ""
+
+msgid "Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries."
+msgstr ""
+
 #, python-brace-format
 msgid "Led by {0}"
 msgstr "Води се от {0}"
@@ -16297,6 +16507,12 @@ msgstr "Позволява мисионери, отбелязани като ч�
 #. Event'
 msgid "Let people who are not signed in sign up on the public Register page. Publish the event too."
 msgstr "Позволете на хора, които не са влезли, да се записват на публичната страница Записване. Публикувайте и мероприятието."
+
+#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
+msgid ""
+"Let the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
+"Leave it unticked for a group whose members should stay private."
+msgstr ""
 
 #. Description of the 'Offer Fee Cover' (Check) field in DocType 'Cit Giving
 #. Gateway'
@@ -16423,10 +16639,6 @@ msgstr "Изброявайте <a href=\"/desk/manual%3A-people\">лицата</
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "Изброявайте стъпките по реда, по който хората обикновено ги вървят. Лице може да извърши по-късна стъпка преди по-ранна."
 
-#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
-msgid "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked."
-msgstr "Показване на членовете на тази група в църковния указател. Работи само когато опциите Списък на групите и Членове на групите на указателя са отметнати."
-
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
 msgstr "Показване на тази бележка първа в хронологията на лицето."
@@ -16435,6 +16647,15 @@ msgstr "Показване на тази бележка първа в хроно
 #. Request'
 msgid "Listing and Expiry"
 msgstr "Списък и изтичане"
+
+msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
+msgstr ""
+
+msgid "Lists the members under each group that has Show in Directory ticked."
+msgstr ""
+
+msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr ""
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -16565,6 +16786,10 @@ msgstr "Тук се изпраща поща (бюлетини, справки з
 
 msgid "Mail Returned"
 msgstr "Върната поща"
+
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr ""
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 msgid "Mail sent to this address came back."
@@ -17134,6 +17359,7 @@ msgstr "Минимален клас"
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Title of an Onboarding Step
 #. Name of a report
@@ -17284,6 +17510,7 @@ msgstr "Статуси на мисионерите"
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Missionary of the Week"
 msgstr "Мисионер на седмицата"
@@ -18186,12 +18413,14 @@ msgstr "Бележка за {0}"
 #. Label of the notes (Text) field in DocType 'Cit Budget'
 #. Label of the notes (Data) field in DocType 'Cit Budget Line'
 #. Label of the notes (Small Text) field in DocType 'Cit Collection'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Collection'
 #. Label of the notes (Data) field in DocType 'Cit Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Expense'
 #. Label of the notes (Small Text) field in DocType 'Cit Financial Transaction'
 #. Label of the notes (Small Text) field in DocType 'Cit Fund Transfer'
 #. Label of the notes (Data) field in DocType 'Cit Giving Import'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Online Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Online Donation'
 #. Label of the section_break_2 (Section Break) field in DocType 'Cit Vendor'
@@ -18306,6 +18535,9 @@ msgstr "Сега"
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "Брой изпратени"
+
+msgid "Numbers every page except the cover."
+msgstr ""
 
 msgid "Occurrence deleted"
 msgstr "Повторението е изтрито"
@@ -18496,6 +18728,10 @@ msgstr "Един дар в колекта: кой го е дал, колко, н
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "Един елемент от програмата на мероприятие, например песен, четене или проповедта."
 
+#. Description of a DocType
+msgid "One meeting or step in a Discipline Case."
+msgstr ""
+
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
 #. Attendee'
 msgid "One of the event's Selections."
@@ -18678,6 +18914,22 @@ msgstr "Само Системен администратор може да съ�
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "Само Системен администратор може да създава или изтрива примерните данни. Щракнете върху <b>Изтриване на всички данни</b> на същата страница, за да ги премахнете. Следващият нов запис от всеки вид започва отново от номер 1, например PRSN-0001. Премахнете примерните данни, преди църквата ви да започне да използва сайта."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who have no login, and can end a position."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr ""
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Само системен администратор или администратор на всички църкви може да променя предложенията за нови нужди или техните проверяващи."
 
@@ -18745,6 +18997,10 @@ msgstr "Важи само докато Мисии е отметнато в ст�
 #. 'Cit AI Settings'
 msgid "Only for Local or Zero Retention Models"
 msgstr "Само за локални модели или модели с нулево съхранение"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
+msgstr ""
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "Разрешен е само един запис на Църква. Включете Няколко църкви в Възможности на църквата, за да добавите дъщерни църкви."
@@ -18830,6 +19086,10 @@ msgstr "Съществуват само задачите, които запаз�
 #. Schedule'
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "Само екипът вижда тези бележки, на страницата на Екипа на служение. Бюлетинът никога не ги отпечатва."
+
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr ""
 
 msgid "Only you and the pastoral care team."
 msgstr "Само вие и екипът по пастирска грижа."
@@ -19072,6 +19332,7 @@ msgstr "Или обновете онлайн:"
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Order of Worship"
 msgstr "Ред на богослужението"
@@ -19117,6 +19378,7 @@ msgstr "Друг телефонен номер"
 
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "Други начини за даряване"
@@ -19331,7 +19593,9 @@ msgstr "Плащане с"
 #. Giving Settings'
 #. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Online Donation'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Form Response'
 msgid "Payment"
 msgstr "Плащане"
@@ -19584,6 +19848,7 @@ msgstr "Да се изтрият ли окончателно всички дан
 #. Label of the person (Link) field in DocType 'Cit Care Request'
 #. Label of the person (Link) field in DocType 'Cit Connection Card'
 #. Label of the person (Link) field in DocType 'Cit Contact Verification
+#. Person'
 #. Label of the person (Link) field in DocType 'Cit Follow-up Card'
 #. Label of the person (Link) field in DocType 'Cit Group Join Request'
 #. Label of the person (Link) field in DocType 'Cit Group Member'
@@ -19955,6 +20220,9 @@ msgstr "Вход в портала или за служител. Действи�
 msgid "Position"
 msgstr "Длъжност"
 
+msgid "Position List"
+msgstr ""
+
 #. Label of the position_name (Data) field in DocType 'Cit Ministry Team
 #. Position'
 msgid "Position Name"
@@ -20067,6 +20335,7 @@ msgstr "Молитвена нужда (анонимна)"
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
@@ -20410,6 +20679,9 @@ msgstr "Принтери за всяка църква"
 msgid "Printing"
 msgstr "Печат"
 
+msgid "Prints the church's image, such as its logo, at the bottom of the cover."
+msgstr ""
+
 #. Description of the 'Photo' (Check) field in DocType 'Cit Contact
 #. Verification'
 msgid "Prints the person's photo beside the QR code, when they have one."
@@ -20431,6 +20703,11 @@ msgstr "Етикет за поверителност"
 #. Option in a Select field in the prayer-request-anonymous Web Form
 msgid "Private"
 msgstr "Частно"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Private Conversation"
+msgstr ""
 
 #. Label of the vapid_private_key (Password) field in DocType 'Cit Push
 #. Settings'
@@ -20844,6 +21121,9 @@ msgstr "Записано на"
 msgid "Recorded On cannot be in the future."
 msgstr "Записано на не може да е в бъдещето."
 
+msgid "Recorded on other people:"
+msgstr ""
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -20989,6 +21269,9 @@ msgstr "Видове взаимоотношения"
 msgid "Relationship"
 msgstr "Взаимоотношение"
 
+msgid "Relationship Not Changed"
+msgstr ""
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 msgid "Relationship to Primary Contact"
@@ -21001,6 +21284,10 @@ msgstr "Взаимоотношения"
 
 msgid "Relationships Changed"
 msgstr "Взаимоотношенията са променени"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+msgid "Relatives"
+msgstr ""
 
 msgid "Release"
 msgstr "Предаване"
@@ -21092,6 +21379,14 @@ msgstr "Премахване на {0}"
 #, python-brace-format
 msgid "Removed because the person has been Inactive since {0}, {1} years or more."
 msgstr "Премахнато, защото лицето е Неактивно от {0}, {1} години или повече."
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership"
+msgstr ""
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership makes the person an inactive Contact when you save."
+msgstr ""
 
 #, python-brace-format
 msgid "Removed {0} from the website menu."
@@ -21265,6 +21560,7 @@ msgstr "Задължително"
 
 #. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Group'
 msgid "Required Checks"
 msgstr "Задължителни проверки"
@@ -21319,6 +21615,15 @@ msgstr "Ключ за отговор"
 msgid "Responses"
 msgstr "Отговори"
 
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Restoration"
+msgstr ""
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Restored"
+msgstr ""
+
 #. Label of the restricted_name (Data) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Restricted Name"
@@ -21327,6 +21632,7 @@ msgstr "Име с ограничение"
 #. Label of the restricted_section (Section Break) field in DocType 'Cit Pickup
 #. Restriction'
 #. Label of the restricted_person (Link) field in DocType 'Cit Pickup
+#. Restriction'
 msgid "Restricted Person"
 msgstr "Лице с ограничение"
 
@@ -21407,6 +21713,10 @@ msgstr "Rock няма глава на домакинството, затова C
 #. Label of the role (Link) field in DocType 'Cit Note Category Role'
 msgid "Role"
 msgstr "Роля"
+
+#. Label of the role_profile (Link) field in DocType 'Cit Position Type'
+msgid "Role Profile"
+msgstr ""
 
 #. Label of a Sidebar Item
 msgid "Role Profiles"
@@ -22113,6 +22423,7 @@ msgstr "Дата на проповедта"
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Sermon Handout Insert"
 msgstr "Вложка с конспект на проповедта"
@@ -22608,10 +22919,37 @@ msgstr "Показва се на влезли членове: {0}"
 msgid "Shown to whoever opens an emailed link: {0}"
 msgstr "Показва се на всеки, който отвори връзка от имейл: {0}"
 
+msgid "Shows each family's photo and each person's photo, where they have one."
+msgstr ""
+
+msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
+msgstr ""
+
+msgid "Shows each family's primary email address. A person whose own email address differs gets it under their name."
+msgstr ""
+
+msgid "Shows each family's primary phone number. A person whose own phone number differs gets it under their name."
+msgstr ""
+
+msgid "Shows each group member's role next to their name, such as Leader."
+msgstr ""
+
+msgid "Shows each person's place in their family, such as Wife or Son."
+msgstr ""
+
+msgid "Shows how each person is connected to the church, such as Member or Visitor."
+msgstr ""
+
+msgid "Shows the church positions each person holds today."
+msgstr ""
+
 #. Description of the 'Enable Online Giving' (Check) field in DocType 'Cit
 #. Giving Settings'
 msgid "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts."
 msgstr "Показва формуляра за даряване на страницата /give. Изисква приложението Payments и платежен портал. Когато не е отметнато, страницата показва съобщение „недостъпно“ и отхвърля нови дарове."
+
+msgid "Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named."
+msgstr ""
 
 #. Label of the section_break_comparison (Section Break) field in DocType 'Cit
 #. Possible Duplicate'
@@ -22969,6 +23307,11 @@ msgstr "Служителите отварят приложението в бюр
 
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "Служители, които копират и поставят данни на църквата в инструмент с ИИ. Само политиката на вашата църква спира това."
+
+#. Label of the stage (Select) field in DocType 'Cit Discipline Case'
+#. Label of the stage (Select) field in DocType 'Cit Discipline Step'
+msgid "Stage"
+msgstr ""
 
 #. Label of the start (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -23538,6 +23881,7 @@ msgstr "Благодарим ви"
 
 #. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Wording'
 msgid "Thank You Message"
 msgstr "Съобщение за благодарност"
@@ -24273,6 +24617,11 @@ msgstr "Колектата на този дар е анулирана, зато�
 msgid "The collection row has no person, so the payment is not on a giving statement. If the sign-up is not paid in 24 hours, Churchit cancels it and gives its places to the waitlist."
 msgstr "Редът на колектата няма лице, така че плащането не е в справка за дарения. Ако записването не бъде платено в рамките на 24 часа, Churchit го анулира и дава местата му на списъка на чакащите."
 
+#. Description of the 'Summary' (Small Text) field in DocType 'Cit Discipline
+#. Case'
+msgid "The concern, in a few factual words."
+msgstr ""
+
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
 msgstr "Редът с авторските права на песента, както го дава издателят."
@@ -24334,6 +24683,7 @@ msgstr "Денят, в който нуждата стана „Отговоре�
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group
 #. Type'
 #. Description of the 'Requires Approval' (Check) field in DocType 'Cit Group
+#. Type'
 msgid "The default for a new group of this type."
 msgstr "Стойността по подразбиране за нова група от този вид."
 
@@ -24822,6 +25172,10 @@ msgstr "Пасажът, със скрити думите, които не сте
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "Пасажите, на които се основава това вярване. Разделяйте ги с точка и запетая."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. A leader who is only a member gets the desk this way, and opens on the Discipline Case list."
+msgstr ""
+
 msgid "The people in your household"
 msgstr "Хората във вашето домакинство"
 
@@ -24870,6 +25224,10 @@ msgstr "ID на лицето в тази система. По-късен имп�
 #. Description of the 'Family Id' (Data) field in DocType 'Cit Rock RMS Import'
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "ID на основното семейство на лицето. Хората със същия ID на семейство споделят Семейство."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr ""
 
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."
 msgstr "Снимката не можа да бъде изпратена към ИИ. Прочетете я отново или помолете администратора си да провери Flow."
@@ -25010,6 +25368,10 @@ msgstr "Залата е над капацитета си: {0} души за {1} 
 msgid "The room of this booking asks no questions."
 msgstr "Залата на тази резервация не задава въпроси."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr ""
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 msgid "The screening service that ran the check."
 msgstr "Услугата за проверки, която е извършила проверката."
@@ -25055,6 +25417,10 @@ msgstr "Съветникът за настройка на нов сайт има
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "Номерът на песента в CCLI SongSelect."
+
+#. Description of the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+msgid "The stage of the latest step."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The starter web page How We Use AI tells your church in plain words how you use AI: AI is off unless you turn it on, only named staff use it, staff use a local model or give an AI app only what a task needs, AI does not write sermons or prayers for the pastor, and no AI talks to members or guests."
@@ -25719,6 +26085,9 @@ msgstr "Този сайт още не може да изпраща SMS. Помо
 msgid "This site cannot send texts."
 msgstr "Този сайт не може да изпраща SMS."
 
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr ""
+
 msgid "This slide is not public"
 msgstr "Този слайд не е публичен"
 
@@ -25749,6 +26118,10 @@ msgstr "Това ще изтрие окончателно <strong>ВСИЧКИ</
 #, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "Този {0} принадлежи на друга църква."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Three Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event), <b>Transferred to another church</b> (when you confirm a member transfer out) and <b>Removed from membership</b> (when the leaders close a Discipline Case as Removed from Membership). Add your own on the Inactive Reason list."
+msgstr ""
 
 #. Option for the 'Repeat Day of Week' (Select) field in DocType 'Cit Event'
 msgid "Thursday"
@@ -26038,6 +26411,10 @@ msgstr "За да зададете на групата редовно време
 msgid "To give the people who set up a room what they need, open the Room Booking, click <b>Print</b> and choose <b>Setup Sheet</b>. The sheet shows the room, the times, the purpose and the requester, the setup with its capacity and description, the setup notes, the equipment and the answers to the room's questions. Print it or click <b>Get PDF</b>."
 msgstr "За да дадете на хората, които подреждат залата, това, от което имат нужда, отворете Резервация на зала, щракнете върху <b>Печат</b> и изберете <b>Лист за подредбата</b>. Листът показва залата, часовете, целта и заявителя, подредбата с капацитета и описанието ѝ, бележките за подредбата, оборудването и отговорите на въпросите на залата. Отпечатайте го или щракнете върху <b>Изтегляне на PDF</b>."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. To take it from a leader who holds one of these positions, end the position."
+msgstr ""
+
 #. Description of the Onboarding Step 'Email Configuration'
 msgid ""
 "To invite church members as portal users, the system needs to be able to send them a welcome email with login instructions. This requires an outgoing email account to be configured.\n"
@@ -26108,6 +26485,10 @@ msgstr "За да отпечатате една нужда, отворете я,
 
 msgid "To print the booklet, print double-sided and flip on the short edge. Keep the sheets in order, then fold the stack in half with the cover on the outside."
 msgstr "За да отпечатате брошурата, печатайте двустранно и обръщайте по късия ръб. Запазете листовете по ред, после сгънете купчината на две с корицата отвън."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "To receive the person back into membership later, ask the church office to set their Status to Active and add a Membership life event on their Person."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "To remove the people and families that one import added, for example after an import with wrong columns, do it soon, before people add attendance or gifts to the new records. You need the right to delete people and families, which a Church Manager has."
@@ -26360,10 +26741,6 @@ msgstr "Включването на няколко църкви променя �
 msgid "Turns one shipped website page on or off."
 msgstr "Включва или изключва една включена в приложението уеб страница."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "Two Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event) and <b>Transferred to another church</b> (when you confirm a member transfer out). Add your own on the Inactive Reason list."
-msgstr "Две причини за неактивност са зададени вместо вас и не могат да се изтриват или преименуват: <b>Починал</b> (когато добавите житейско събитие „Смърт“) и <b>Прехвърлен в друга църква</b> (когато потвърдите изходящо прехвърляне на членство). Добавете свои в списъка с причини за неактивност."
-
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "Две полета в раздела Подробности определят какво вижда публиката:"
@@ -26460,12 +26837,20 @@ msgstr "Небалансирано"
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "Под <b>Действия</b> на запазено мероприятие са <b>Станция за чекиране</b>, <b>Резервиране на зала</b>, <b>Нов бюлетин</b>, <b>Имейл до екипа</b> и <b>Попълване на свободните нужди</b>. Под <b>Преглед</b> са отчетите <b>График на екипа</b>, <b>Записани елементи</b> и <b>Записани хора</b>. Всеки се показва само на потребителите, които могат да го използват."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr ""
+
 msgid "Under Budget"
 msgstr "Под бюджета"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Under each tick, a line says whether AI is in use now, so people can choose before anyone turns AI on."
 msgstr "Под всяка отметка ред казва дали ИИ се използва сега, така че хората да могат да избират, преди някой да включи ИИ."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
@@ -26578,12 +26963,14 @@ msgstr "Предстоящо"
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events"
 msgstr "Предстоящи мероприятия"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events (Days)"
 msgstr "Предстоящи мероприятия (дни)"
@@ -26719,6 +27106,7 @@ msgstr "Използвайте таблицата <b>Взаимоотношен�
 #. Label of the use_recommended_list (Button) field in DocType 'Cit AI
 #. Settings'
 #. Label of the use_recommended_private_list (Button) field in DocType 'Cit AI
+#. Settings'
 msgid "Use the Recommended List"
 msgstr "Използване на препоръчания списък"
 
@@ -27515,6 +27903,10 @@ msgstr "Когато порталът е таксувал грешна сума 
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "Когато порталът потвърди плащане, Churchit сравнява това, което порталът е таксувал, с Онлайн дарението:"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr ""
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -27580,6 +27972,10 @@ msgstr "Когато потвърдите прехвърляне <b>Изходя
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "Когато давате по този начин, използвайте номера на плика си {0} като основание за плащане."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people see this change on the Person, but not the case."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a family with a Primary Contact, Churchit fills in each blank role:<br>- The primary contact and their spouse are Adults.<br>- A son, daughter, stepchild or grandchild under the Adult Age is a Child.<br>- Any other member at or above the Adult Age is an Other Adult."
@@ -27726,6 +28122,10 @@ msgstr "Кой може да я използва"
 msgid "Who Is With You?"
 msgstr "Кой е с вас?"
 
+#. Label of the present (Data) field in DocType 'Cit Discipline Step'
+msgid "Who Was There"
+msgstr ""
+
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
 #. (Section Break) field in DocType 'Cit AI Settings'
 msgid "Who can connect an AI app once MCP is open, and how to take that away."
@@ -27801,15 +28201,20 @@ msgid "Why a Church Manager released the person to someone a Pickup Restriction 
 msgstr "Защо Администратор на църквата е предал лицето на някой, когото назовава Ограничение за взимане."
 
 #. Description of a DocType
-msgid "Why a person is no longer active. Deceased is set by a Death life event, and Transferred to another church by a confirmed Member Transfer out. Those two cannot be deleted or renamed."
-msgstr "Защо лице вече не е активно. Починал се задава от житейско събитие Смърт, а Прехвърлен в друга църква от потвърдено Прехвърляне на членство навън. Тези две не могат да се изтриват или преименуват."
+msgid "Why a person is no longer active. Deceased is set by a Death life event, Transferred to another church by a confirmed Member Transfer out, and Removed from membership by a Discipline Case. Those three cannot be deleted or renamed."
+msgstr ""
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
-msgstr "Защо това лице вече не е активно. Житейско събитие Смърт задава Починал, а потвърдено Прехвърляне на членство навън задава Прехвърлен в друга църква. Добавете свои причини в списъка Причина за неактивност."
+msgid "Why this person is no longer active. A Death life event sets Deceased, a confirmed Member Transfer out sets Transferred to another church, and a Discipline Case sets Removed from membership. Add your own reasons to the Inactive Reason list."
+msgstr ""
 
 msgid "Window (Days)"
 msgstr "Прозорец (дни)"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "With Witnesses"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "With branch churches, only the person's own church can add a block for them."
@@ -28385,17 +28790,12 @@ msgstr "Детето ви се присъединява към домакинс�
 
 #. Description of the Onboarding Step 'Church Information'
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"Данните на вашата църква се показват в уебсайта на църквата, в бланките и в отчетите. Променете примерното име „Моята църква“ на името на вашата църква. Добавете логото, адреса и кратко описание.\n"
-"\n"
-"Щракнете върху църквата си в списъка, за да я отворите. За да видите какво означава всяко поле, отворете менюто с трите точки най-горе на страницата и щракнете върху „Започване на обиколката“.\n"
-"\n"
-"Само администратор на църквата или системен администратор може да променя данните на църквата."
 
 msgid "Your church does not use self check-in right now."
 msgstr "Църквата ви в момента не използва самостоятелно чекиране."
@@ -28970,6 +29370,10 @@ msgid "{0} belongs to another church, so only that church can open a counseling 
 msgstr "{0} принадлежи към друга църква, затова само тази църква може да отвори случай на консултиране за него."
 
 #, python-brace-format
+msgid "{0} belongs to another church, so only that church can open a discipline case for them."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} belongs to another church, so only that church can open cards on it."
 msgstr "{0} принадлежи към друга църква, така че само тя може да отваря карти върху него."
 
@@ -29314,6 +29718,10 @@ msgid "{0} is larger than {1} MB."
 msgstr "{0} е по-голям от {1} MB."
 
 #, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} is listed twice. Please remove the duplicate {1}."
 msgstr "{0} е изброен два пъти. Моля, премахнете дубликата {1}."
 
@@ -29458,6 +29866,10 @@ msgid "{0} is shared by every church. Only someone who works across every church
 msgstr "{0} е общо за всяка църква. Само лице, което работи с всички църкви, може да добавя, променя или изтрива такъв запис."
 
 #, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0} е новият Основен контакт. Семейството е преименувано от {1} на {2} и взаимоотношението на всеки член вече е към {0}."
 
@@ -29546,6 +29958,10 @@ msgid "{0} needs these checks, cleared and current on {1}: {2}. {3} is missing {
 msgstr "{0} изисква тези проверки, без забележки и текущи към {1}: {2}. На {3} липсва {4}."
 
 #, python-brace-format
+msgid "{0} now belongs to another church, so only that church can remove them from membership."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} of 100 learned"
 msgstr "{0} от 100 научено"
 
@@ -29592,6 +30008,10 @@ msgstr "{0}, {1}"
 #, python-brace-format
 msgid "{0} open"
 msgstr "Свободни: {0}"
+
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr ""
 
 #, python-brace-format
 msgid "{0} people"
@@ -29668,6 +30088,10 @@ msgstr "{0} използва {1}, което не може да се попъл�
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0} беше добавено към домакинството ви."
+
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr ""
 
 #, python-brace-format
 msgid "{0} was not booked from {1} to {2}: the room is taken or cannot be booked."

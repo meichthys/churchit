@@ -17,7 +17,7 @@ Each fall, the church secretary prints a directory booklet for the members. She 
 ## Make the directory
 
 1. Open **Church Directory** in the People sidebar.
-2. Choose the options (see below). The preview updates after each choice.
+2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.
 3. Click **Print Directory** to open the directory as a PDF, and print it from there.
 
 For a booklet, print double-sided, flip on the short edge, keep the sheets in order and fold them in half.
@@ -37,11 +37,12 @@ People with **Hide from Directory and Bulletin** ticked, and people who have die
 **Show**
 - **Photos**: shows the photos.
 - **Positions**: shows each person's church positions that they hold today.
+- **Group Names**: shows the groups each person belongs to, on a row under their name. Only active groups with **Show in Directory** ticked are named.
 - **Membership** (on at first): shows how each person is connected, such as Member or Visitor.
 - **Family Relationships** (on at first): shows each person's relationship in the family, such as Wife or Son.
 
 **Contact Details** (all on at first)
-- **Phone Numbers** and **Emails**: each person's primary phone and email.
+- **Phone Numbers** and **Emails**: each family's primary phone and email, from the family's Household Phone and Email. A member whose own primary phone or email differs shows it under their name.
 - **Addresses**: each family's primary address. A member whose own primary address differs shows it under their name.
 
 **Extra Pages**
@@ -49,6 +50,8 @@ People with **Hide from Directory and Bulletin** ticked, and people who have die
 - **Birthday List** and **Anniversary List**: lists near the end. A couple is listed by their own names, such as John & Mary Smith.
 
 - **Missionaries**: the missionaries that are not Inactive, with their people. A Sensitive missionary shows no country, email or website. The people of a listed missionary are not printed again on the family pages.
+
+- **Position List**: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed.
 
 - **Notes Page**: a lined page for handwritten notes.
 

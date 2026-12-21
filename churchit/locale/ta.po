@@ -691,6 +691,10 @@ msgstr "- <b>பாடல் கோப்புகளை இறக்கும�
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>இறக்குமதி செய்த இடம்</b> மற்றும் <b>நபர் ID</b>: உங்கள் நபர் இறக்குமதியிலிருந்து அமைப்பின் பெயரும் கொடுப்பவரின் ID-யும். நபர்களை விரிதாளிலிருந்து இறக்குமதி செய்திருந்தால் இறக்குமதி செய்த இடத்தைக் காலியாக விடவும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr ""
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
 msgstr "- <b>செயலற்றது</b>: சபை இனி இந்த மிஷனரியை ஆதரிக்கவில்லை. உங்கள் வரலாற்றுக்காகப் பதிவு இருக்கும், ஆனால் சபை அடைவு, இணையதளத்தின் மிஷனரி ஊழியப் பக்கம் மற்றும் அதன் வரைபடம், சபை மடலின் இந்த வாரத்தின் மிஷனரி ஆகியவற்றில் இடம்பெறாது."
@@ -980,6 +984,10 @@ msgstr "- <b>தொலைபேசி எண்</b>: நீங்கள் ச�
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "- <b>வாக்குறுதிகள்</b> மற்றும் <b>காணிக்கைச் சான்றிதழ்கள்</b>: உறுப்பினர் கொடுப்பதாக வாக்களித்தது, கொடுத்தது, மற்றும் அச்சிட வேண்டிய ஆண்டுச் சான்றிதழ்கள் (<a href=\"/desk/manual%3A-finances\">நிதி நிர்வாகக் கையேடு</a> பார்க்கவும்)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>Position List</b>: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed."
+msgstr ""
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>Prayer For</b>: the person that the request is for. Leave it blank for a general request, such as peace in the church. To pray for another kind of record, such as a Missionary, a Family or a Group, change <b>Prayer For Type</b> first."
 msgstr "- <b>யாருக்காக ஜெபிக்க</b>: விண்ணப்பம் யாருக்கானது என்ற நபர். சபையில் அமைதி போன்ற பொது விண்ணப்பத்துக்குக் காலியாக விடவும். மிஷனரி, குடும்பம் அல்லது குழு போன்ற வேறு வகைப் பதிவுக்காக ஜெபிக்க, முதலில் <b>ஜெபிக்கப்படுவதன் வகையை</b> மாற்றவும்."
@@ -1173,8 +1181,8 @@ msgid "- <b>Show Email in the Member Directory</b>, and the same boxes for Phone
 msgstr "- <b>உறுப்பினர் அடைவில் மின்னஞ்சலைக் காட்டு</b>, மேலும் தொலைபேசி, முகவரி, பிறந்தநாளுக்கான அதே பெட்டிகள், உறுப்பினர் போர்ட்டலின் அடைவில் மற்ற உறுப்பினர்கள் எதைப் பார்ப்பார்கள் என்பதை முடிவு செய்கின்றன. புதிய நபர்கள் நபர் அமைப்புகளில் உள்ள தேர்வுகளுடன் (<b>புதிய நபர்கள் தங்கள் மின்னஞ்சலைக் காட்டுவர்</b> மற்றும் மற்றவை) தொடங்குவார்கள்: மின்னஞ்சல், தொலைபேசி, பிறந்தநாள் காட்டப்படும், முகவரி மறைக்கப்படும். அட்டையிலிருந்து அல்லது முதல் போர்ட்டல் உள்நுழைவிலிருந்து சேர்க்கப்பட்ட நபர்கள் தேர்வு செய்யும் வரை எதையும் பகிர மாட்டார்கள். உறுப்பினர்கள் இந்தத் தேர்வுகளை உறுப்பினர் போர்ட்டலில் தாங்களே மாற்றலாம்."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- <b>Show in Directory</b>: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked."
-msgstr "- <b>அடைவில் காட்டு</b>: குழுப் பட்டியல், குழு உறுப்பினர்கள் தேர்வுகள் டிக் செய்யப்பட்டிருக்கும்போது, குழுவின் உறுப்பினர்களை அச்சிடப்பட்ட சபை அடைவில் பட்டியலிடும்."
+msgid "- <b>Show in Directory</b>: lets the printed Church Directory name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the module that you are in. The pages you use every day are at the top, and the others are in folders."
@@ -1517,6 +1525,10 @@ msgstr "- எல்லா மின்னஞ்சலிலிருந்து
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- பெரிய செய்தி சிறிது நேரம் எடுக்கலாம். அனுமதிக்கப்பட்ட நேரத்துக்குப் பிறகும் அது இன்னும் அனுப்பப்பட்டுக்கொண்டிருந்தால், சுமார் 15 நிமிடங்களுக்குப் பிறகு அது தானாகத் தொடரும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A leader never sees a case about themselves."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- ஒரு உறுப்பினர் தம்மையும் தாம் திருத்தக்கூடிய குழந்தைகளையும் மட்டுமே தேர்ந்தெடுக்க முடியும். வீட்டாரின் மற்ற பெரியவர்களையும் ஒரு பெரியவர் தேர்ந்தெடுக்க அனுமதிக்க, செக்-இன் அமைப்புகளில் <b>பெரியவர்கள் தம் வீட்டாரின் மற்ற பெரியவர்களுக்கும் முன் செக்-இன் செய்யலாம்</b> என்பதை டிக் செய்யவும்."
@@ -1545,6 +1557,10 @@ msgstr "- குழு நீக்கப்பட்டாலும் வே�
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
 msgstr "- ஒருவர் சபைத் தரவை எந்த AI கருவியிலும் நகலெடுத்து ஒட்டலாம். உங்கள் சபையின் கொள்கை மட்டுமே இதைத் தடுக்கும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A person who shares their email, phone or address but has none of their own shows the family's instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person with an API key, an OAuth token or a signed-in session can read and write through the REST API and Frappe's command line tool, whether AI is on or not. While AI is off, also untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>, so that no new app can register itself."
 msgstr "- API விசை, OAuth டோக்கன் அல்லது உள்நுழைந்த அமர்வு உள்ள ஒருவர், AI இயக்கத்தில் இருந்தாலும் இல்லாவிட்டாலும், REST API மற்றும் Frappe இன் கட்டளை வரிக் கருவி வழியாகப் படிக்கவும் எழுதவும் முடியும். AI முடக்கத்தில் இருக்கும்போது, புதிய செயலி தன்னைப் பதிவுசெய்ய முடியாதபடி, <b>OAuth Settings</b> இல் <b>Enable Dynamic Client Registration</b> என்பதையும் டிக் நீக்கவும்."
@@ -1556,6 +1572,10 @@ msgstr "- ஒரு நபரின் சமீபத்திய முடி�
 #. Paragraph text in the Manual: People Workspace
 msgid "- A person's notes show in the Activity list at the bottom of their form, on the day each note records. Tick <b>Pinned</b> to keep a note at the top."
 msgstr "- நபரின் குறிப்புகள் அவர்களுடைய படிவத்தின் அடியில் உள்ள செயல்பாட்டுப் பட்டியலில், ஒவ்வொரு குறிப்பும் பதிவுசெய்யும் நாளில் காட்டப்படும். ஒரு குறிப்பை மேலே வைத்திருக்க <b>பின் செய்யப்பட்டது</b> என்பதை டிக் செய்யவும்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A record with <b>Shared with All Churches</b> ticked, such as a sermon, appears on the pages of every church. The <a href=\"/desk/manual%3A-foundations\">Foundations manual</a> explains sharing."
@@ -1738,6 +1758,10 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- வார்ப்புருவைச் சேமித்த சில நொடிகளில் Churchit முதல் கூடுகைகளை உருவாக்கும். தினமும், <b>முன்கூட்டியே உருவாக்கும் வாரங்கள்</b> (தொடக்கத்தில் 8) என்பதில் உள்ள வாரங்களுக்கு அடுத்தவற்றை முன்கூட்டியே உருவாக்கும், எனவே அவை நாள்காட்டியில் முன்கூட்டியே தெரியும்."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes the names except the last name, the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
 msgstr "- Churchit குடும்பப் பெயரைத் தவிர்த்த பெயர்கள், மின்னஞ்சல்கள், தொலைபேசிகள், முகவரிகள், கடிதங்கள், புகைப்படம், மருத்துவக் குறிப்புகள், அவசரத் தொடர்பு, ஒவ்வாமைகள், ஆண்டு நிறைவு, திறமைகள், சபைப் புலங்கள், போர்ட்டல் உள்நுழைவு, இறக்குமதி செய்த ID ஆகியவற்றை நீக்கும். நபர் அடைவிலிருந்து மறைக்கப்படுவார், போர்ட்டல் உள்நுழைவு முடக்கப்படும்."
 
@@ -1788,6 +1812,10 @@ msgstr "- ஒவ்வொரு குடும்பமும் அதன் �
 #. Paragraph text in the Manual: People Workspace
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- இறக்குமதி செய்த ஒவ்வொரு நபருக்கும் மூலம் இறக்குமதி என்று இருக்கும், இறக்குமதி செய்த இடம் மற்றும் இறக்குமதி செய்த ID அவர்கள் எங்கிருந்து வந்தார்கள் என்பதைக் காட்டும்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Each night, Churchit writes this week and counts last week again, so a late check-in or a late collection still counts. Members, groups and serving are counted on the day the record is written."
@@ -2049,6 +2077,10 @@ msgstr "- மின்னஞ்சல் முகவரி இல்லாத �
 msgid "- Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on event sign-ups are removed, also on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name."
 msgstr "- நபரைப் பற்றிய பதிவுகள் தங்கள் வரலாறு, கருத்துகள், இணைப்புகளை இழக்கும்: பின்னணிச் சரிபார்ப்புகள், பராமரிப்புக் கோரிக்கைகள், ஆலோசனை வழக்குகள், காணிக்கைச் சான்றிதழ்கள், ஊழிய ஒதுக்கீடுகள் மற்றும் பிற. அவர்களுடைய நபர் குறிப்புகள், அறிமுக அட்டைகள், படிவப் பதில்கள், குழுவில் சேர்வதற்கான கோரிக்கைகள், அவர்களைப் பாதுகாக்கும் அழைத்துச் செல்லும் கட்டுப்பாடுகள் நீக்கப்படும். அவர்களுடைய திறந்த பின்தொடர்வு அட்டைகள் மூடப்படும். கூடுகைப் பெயர்ப்பதிவுகளில் அவர்களுடைய பதில்களும் தட்டச்சு செய்த விவரங்களும் நீக்கப்படும், அவர்களுடைய மின்னஞ்சல் முகவரிகளில் ஒன்றால் செய்யப்பட்ட விருந்தினர் பெயர்ப்பதிவுகளிலும் நீக்கப்படும். அவர்களுடைய பாலினம் தெரியவில்லை என மாறும், குடும்பப் பெயர் அவர்களுடைய முதல் பெயரை இழக்கும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- Remove Personal Data keeps the case but deletes its comments and attachments."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Reports for a date range include all of the last day, so a gift at 11:59 PM on the last day counts."
 msgstr "- ஒரு தேதி வரம்புக்கான அறிக்கைகள் கடைசி நாள் முழுவதையும் உள்ளடக்கும், எனவே கடைசி நாளில் இரவு 11:59 மணிக் காணிக்கை கணக்கில் வரும்."
@@ -2258,8 +2290,8 @@ msgid "- The portal login moves to the kept record when it has none. The kept pe
 msgstr "- வைக்கப்படும் பதிவுக்கு போர்ட்டல் உள்நுழைவு இல்லையென்றால், அது அதற்கு நகரும். வைக்கப்படும் நபர் தன் சொந்தக் குடும்பத்திலேயே இருப்பார், அல்லது குடும்பம் இல்லையென்றால் நீக்கப்படும் பதிவின் குடும்பத்தில் சேர்வார்."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- முதன்மைத் தொடர்பும் அவர்களுடைய வாழ்க்கைத் துணையும் நபரின் வாழ்க்கைத் துணை புலத்திலிருந்து கணவன், மனைவி என்று குறிக்கப்படுவார்கள். உறவு இல்லாத உறுப்பினரின் வாழ்க்கைத் துணைக்கு, மகனின் மனைவிக்கு மருமகள் போல, உறுப்பினரிடமிருந்து ஓர் உறவு கிடைக்கும்."
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The public church calendar shows the rooms of an Event's approved bookings."
@@ -2421,6 +2453,10 @@ msgstr "- பயன்படுத்து, வகையைப் பயன்�
 msgid "- When <b>Email Before a Planned Visit</b> is on under Reminders in <b>People Settings</b>, a Planned or Scheduled visit emails the visitor and the Church Managers before the visit. <b>Days Before the Visit</b> sets when (1 day at first)."
 msgstr "- <b>நபர் அமைப்புகளில்</b> நினைவூட்டல்களின் கீழ் <b>திட்டமிட்ட சந்திப்புக்கு முன் மின்னஞ்சல்</b> இயக்கத்தில் இருந்தால், திட்டமிடப்பட்ட அல்லது அட்டவணையிடப்பட்ட சந்திப்பு, சந்திப்புக்கு முன் பார்வையாளருக்கும் சபை மேலாளர்களுக்கும் மின்னஞ்சல் அனுப்பும். <b>சந்திப்புக்கு முந்தைய நாட்கள்</b> எப்போது என்பதை அமைக்கும் (தொடக்கத்தில் 1 நாள்)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- When AI is turned on (see <a href=\"/desk/manual%3A-foundations\">AI and your church's data</a>), Churchit's AI features send cases only to a local or zero retention model, and Flow knowledge does not read them."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- When a form asks for an Event, such as a Bulletin or a Collection, the list shows the events from today on first, then the past ones."
 msgstr "- சபை மடல் அல்லது காணிக்கைச் சேகரிப்பு போன்ற படிவம் ஒரு கூடுகையைக் கேட்கும்போது, பட்டியல் இன்றிலிருந்து தொடங்கும் கூடுகைகளை முதலில் காட்டும், பிறகு கடந்தவற்றைக் காட்டும்."
@@ -2498,8 +2534,8 @@ msgid "- When you add or change an address, Churchit sends the address text, nev
 msgstr "- நீங்கள் முகவரியைச் சேர்க்கும்போது அல்லது மாற்றும்போது, Churchit முகவரி உரையை, ஒருபோதும் பெயரை அல்ல, OpenStreetMap தேடல் சேவைக்கு அனுப்பி, சில விநாடிகளுக்குள் அதன் இடத்தை நிரப்பும். சேவையால் முகவரியைக் கண்டுபிடிக்க முடியவில்லை என்றால், அது வரைபடத்தில் இருக்காது: அதைத் திருத்தி மீண்டும் சேமிக்கவும்."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- நீங்கள் முதன்மைத் தொடர்பை மாற்றும்போது, குடும்பம் மறுபெயரிடப்படும், ஒவ்வொரு உறவும் புதிய முதன்மைத் தொடர்புடனான உறவாக மாறும். Churchit கண்டறிய முடியாத உறவு நீக்கப்படும், கையால் அமைக்க வேண்டிய உறுப்பினர்களின் பெயர்களை ஒரு செய்தி குறிப்பிடும்."
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you give a Married person a spouse, the spouse is linked back as Married and gets the same Wedding life event, with its date, location and officiant. The couple shares one family: if only one has a family, the other joins it. If neither has one, Churchit makes a family named after the person you save."
@@ -2548,6 +2584,10 @@ msgstr "- பின்தொடர்வு தேவை என்பது ட�
 #. Paragraph text in the Manual: People Workspace
 msgid "- With more than one church, a family belongs to the church of its Primary Contact."
 msgstr "- ஒன்றுக்கு மேற்பட்ட சபைகள் இருந்தால், குடும்பம் அதன் முதன்மைத் தொடர்பின் சபையைச் சேர்ந்தது."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- With more than one church, leaders see only the cases of their own churches, and only the person's church can open a case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- With more than one church, the Calendar of a church with published branch churches offers <b>Include branch churches</b>."
@@ -2727,6 +2767,10 @@ msgstr "1. கியோஸ்க் சாதனத்துக்காக, <b>
 msgid "1. Add a row and fill in the <b>Date Received</b>."
 msgstr "1. ஒரு வரிசையைச் சேர்த்து <b>பெற்ற தேதி</b>-ஐ நிரப்பவும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Add a row to <b>Steps</b> for each meeting with the person: the <b>Date</b>, the <b>Stage</b> and <b>Who Was There</b>.<br>2. Open the row to write the <b>Notes</b>.<br>3. Save. The case shows the <b>Stage</b> of its latest step."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Add an Alms Request with the <b>Recipient</b> (a person or a family), the <b>Amount</b> and the need. With more than one church, the <b>Requester</b> must be a person of your church."
 msgstr "1. <b>பெறுநர்</b> (ஒரு நபர் அல்லது குடும்பம்), <b>தொகை</b>, தேவை ஆகியவற்றுடன் ஒரு நிதியுதவிக் கோரிக்கையைச் சேர்க்கவும். ஒன்றுக்கு மேற்பட்ட சபைகள் இருந்தால், <b>கோரியவர்</b> உங்கள் சபையின் நபராக இருக்க வேண்டும்."
@@ -2824,8 +2868,8 @@ msgid "1. Open <b>Care Requests</b> and click <b>Add Care Request</b>.<br>2. Pic
 msgstr "1. <b>பராமரிப்புக் கோரிக்கைகளைத்</b> திறந்து <b>பராமரிப்புக் கோரிக்கையைச் சேர்</b> என்பதைக் கிளிக் செய்யவும்.<br>2. கோரிக்கை யாருக்காக என்ற <b>நபரைத்</b> தேர்ந்தெடுக்கவும். <b>பராமரிப்பாளர்</b> அவர்களுடைய பராமரிப்பு ஒதுக்கீட்டிலிருந்து நிரப்பப்படும் (கீழே பார்க்கவும்). நீங்கள் அதை மாற்றலாம்.<br>3. உணவு அல்லது மருத்துவமனைச் சந்திப்பு போன்ற <b>வகையையும்</b> <b>அவசரத்தையும்</b> தேர்ந்தெடுக்கவும். மேலும் பராமரிப்புக் கோரிக்கை வகைகளைச் சேர்க்கலாம்.<br>4. தேவையை விவரித்துச் சேமிக்கவும்."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
-msgstr "1. நபர்கள் பக்கப்பட்டியில் <b>சபை அடைவைத்</b> திறக்கவும்.<br>2. தேர்வுகளைத் தேர்ந்தெடுக்கவும் (கீழே பார்க்கவும்). ஒவ்வொரு தேர்வுக்குப் பிறகும் முன்னோட்டம் புதுப்பிக்கப்படும்.<br>3. அடைவை PDF ஆகத் திறக்க <b>அடைவை அச்சிடு</b> என்பதைக் கிளிக் செய்து, அங்கிருந்து அச்சிடவும்."
+msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open <b>Church Emails</b> and click <b>Add Church Email</b>. You can also open a <a href=\"/desk/manual%3A-people\">Group</a> and click <b>Actions</b>, then <b>Send Church Email</b>, or tick people in the <a href=\"/desk/manual%3A-people\">Person</a> list and click <b>Actions</b>, then <b>New Church Email</b>."
@@ -2846,6 +2890,10 @@ msgstr "1. தரவு கோப்புறையில் <b>தொடர்�
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Customize Form</b> and choose Person or Family.<br>2. Find the row <b>Church Fields</b> at the end of the fields table, and add the new field below it. Do not tick <b>Mandatory</b>: Churchit adds people from cards, imports and the member portal without church fields.<br>3. To show a Person field only to Church Managers, Church People Editors and check-in users, set its <b>Perm Level</b> to 1. Do not set a Perm Level on a Family field: nobody could see it.<br>4. Click <b>Update</b>."
 msgstr "1. <b>படிவத்தைத் தனிப்பயனாக்கு</b> என்பதைத் திறந்து நபர் அல்லது குடும்பத்தைத் தேர்ந்தெடுக்கவும்.<br>2. புலங்கள் அட்டவணையின் முடிவில் <b>சபைப் புலங்கள்</b> என்ற வரிசையைக் கண்டுபிடித்து, அதன் கீழே புதிய புலத்தைச் சேர்க்கவும். <b>கட்டாயம்</b> என்பதை டிக் செய்யாதீர்கள்: Churchit அட்டைகள், இறக்குமதிகள், உறுப்பினர் போர்ட்டல் வழியாகச் சபைப் புலங்கள் இல்லாமல் நபர்களைச் சேர்க்கிறது.<br>3. நபர் புலத்தைச் சபை மேலாளர்கள், சபை நபர் திருத்துநர்கள், செக்-இன் பயனர்களுக்கு மட்டும் காட்ட, அதன் <b>அனுமதி நிலையை</b> 1 என அமைக்கவும். குடும்பப் புலத்தில் அனுமதி நிலையை அமைக்காதீர்கள்: யாராலும் அதைப் பார்க்க முடியாது.<br>4. <b>புதுப்பி</b> என்பதைக் கிளிக் செய்யவும்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>Add Discipline Case</b>.<br>2. Pick the <b>Person</b>.<br>3. In <b>Summary</b>, write the concern in a few factual words.<br>4. Save."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it is not at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -2978,6 +3026,10 @@ msgstr "1. ஒவ்வொரு படிக்கும் ஒரு ஸ்ம
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Set <b>DocType</b> to the record to send, such as Person or Connection Card, and <b>Doc Event</b> to when it goes, such as after_insert for a new record."
 msgstr "1. <b>DocType</b> ஐ அனுப்ப வேண்டிய பதிவுக்கு, எடுத்துக்காட்டாக நபர் அல்லது அறிமுக அட்டைக்கு அமைக்கவும், <b>Doc Event</b> ஐ அது எப்போது செல்ல வேண்டும் என்பதற்கு, எடுத்துக்காட்டாக புதிய பதிவுக்கு after_insert என அமைக்கவும்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Set the <b>Status</b>: <b>Restored</b> when the person repents, <b>Removed from Membership</b> when the church removes them, or <b>Closed</b> when the case ends in another way.<br>2. Fill in the <b>End Date</b>.<br>3. Save."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.<br>2. Click <b>Open</b> beside a task. A new task opens in a new tab, filled in and not saved.<br>3. Check it, change what you want and save. Then assign it to a person (see Tasks)."
@@ -3587,8 +3639,8 @@ msgid "<b>Churches in the EU or the UK.</b> Church records can show religious be
 msgstr "<b>ஐரோப்பிய ஒன்றியம் அல்லது இங்கிலாந்திலுள்ள சபைகள்.</b> சபைப் பதிவுகள் மத நம்பிக்கையைக் காட்டலாம், அதைச் சட்டம் கூடுதல் கவனத்துடன் பாதுகாக்கிறது. தனிப்பட்ட தரவை அனுப்பும் முன் வழங்குநரின் DPA இல் கையொப்பமிடுங்கள், மேலும் முதலில் தரவுப் பாதுகாப்புத் தாக்க மதிப்பீடு (DPIA) தேவையா என்று உங்கள் தரவுப் பாதுகாப்பு ஆலோசகரிடம் கேளுங்கள்."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each person's primary phone and email.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
-msgstr "<b>தொடர்பு விவரங்கள்</b> (தொடக்கத்தில் அனைத்தும் இயக்கத்தில்)<br>- <b>தொலைபேசி எண்கள்</b> மற்றும் <b>மின்னஞ்சல்கள்</b>: ஒவ்வொரு நபரின் முதன்மைத் தொலைபேசியும் மின்னஞ்சலும்.<br>- <b>முகவரிகள்</b>: ஒவ்வொரு குடும்பத்தின் முதன்மை முகவரி. தன் சொந்த முதன்மை முகவரி வேறுபட்ட உறுப்பினருக்கு அது அவர் பெயருக்குக் கீழே காட்டப்படும்."
+msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. A member whose own primary phone or email differs shows it under their name.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
+msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<b>Copy</b> puts an answer on the clipboard. The AI does not write a sermon or a prayer. Where Christian traditions differ, the questions show the main views fairly, and the AI adds no teaching that the sermon does not give. Verse text in an answer comes from your church's free default translation, never from the AI. Read each answer against your own teaching."
@@ -3669,6 +3721,10 @@ msgstr "<b>விருந்தினர்களும் அவர்கள�
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>தலை எண்ணிக்கை</b> என்பது அறையில் உள்ளவர்களின் எண்ணிக்கை, பெயர் தெரிந்தாலும் தெரியாவிட்டாலும் (செக்-இன் நிலையத்தின் கீழ் தலை எண்ணிக்கையைப் பார்க்கவும்)."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -3783,8 +3839,8 @@ msgid "<b>Shared emails and phones.</b> When two people really use the same emai
 msgstr "<b>பகிரப்பட்ட மின்னஞ்சல்களும் தொலைபேசிகளும்.</b> இரண்டு நபர்கள் உண்மையில் ஒரே மின்னஞ்சல் அல்லது தொலைபேசியைப் பயன்படுத்தும்போது, எடுத்துக்காட்டாகத் தம்பதியின் பகிரப்பட்ட மின்னஞ்சல் அல்லது பெற்றோரின் தொலைபேசியைப் பயன்படுத்தும் குழந்தை, அதை இருவரிடமும் உள்ளிடவும். உரிமையாளரின் வரிசையில் <b>பகிரப்பட்ட மூலம்</b> என்பதைக் காலியாக விடவும், பொதுவாக உறுப்பினர் போர்ட்டலில் உள்நுழைய அதைப் பயன்படுத்துபவர் உரிமையாளர். மற்ற அனைவரின் வரிசையிலும், பகிரப்பட்ட மூலத்தை உரிமையாளருக்கு அமைக்கவும். ஒரு குடும்பம் பகிரப்பட்ட மூலம் இல்லாமல் ஓர் உறுப்பினரின் மின்னஞ்சல் அல்லது தொலைபேசியைப் பயன்படுத்தலாம்."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
-msgstr "<b>காட்டு</b><br>- <b>புகைப்படங்கள்</b>: புகைப்படங்களைக் காட்டும்.<br>- <b>பொறுப்புகள்</b>: ஒவ்வொரு நபரும் இன்று வகிக்கும் சபைப் பொறுப்புகளைக் காட்டும்.<br>- <b>உறுப்புரிமை</b> (தொடக்கத்தில் இயக்கத்தில்): உறுப்பினர் அல்லது பார்வையாளர் போல ஒவ்வொருவரும் எப்படி இணைந்திருக்கிறார்கள் என்பதைக் காட்டும்.<br>- <b>குடும்ப உறவுகள்</b> (தொடக்கத்தில் இயக்கத்தில்): மனைவி அல்லது மகன் போல குடும்பத்தில் ஒவ்வொருவரின் உறவைக் காட்டும்."
+msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Group Names</b>: shows the groups each person belongs to, on a row under their name. Only active groups with <b>Show in Directory</b> ticked are named.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<b>Sign in to Churchit with another account</b>, such as Google, Keycloak or Authentik:"
@@ -4067,8 +4123,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/care-requests-light.webp?v=2d359d39\" alt=\"பராமரிப்புப் பலகை, கோரப்பட்டது, முன்னுரிமைப்படுத்தப்பட்டது, நடைபெறுகிறது ஒவ்வொன்றிலும் ஒரு கோரிக்கையுடன்\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/care-requests-dark.webp?v=1522c355\" alt=\"பராமரிப்புப் பலகை, கோரப்பட்டது, முன்னுரிமைப்படுத்தப்பட்டது, நடைபெறுகிறது ஒவ்வொன்றிலும் ஒரு கோரிக்கையுடன்\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"சபை அடைவின் தேர்வுகளும், ஒவ்வொரு குடும்பத்தின் புகைப்படம், உறுப்புரிமை, தொலைபேசி, மின்னஞ்சல், முகவரியுடன் முன்னோட்டமும்\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"சபை அடைவின் தேர்வுகளும், ஒவ்வொரு குடும்பத்தின் புகைப்படம், உறுப்புரிமை, தொலைபேசி, மின்னஞ்சல், முகவரியுடன் முன்னோட்டமும்\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=8cca979d\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=9cbc77a1\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
@@ -4442,6 +4498,10 @@ msgstr "<span class=\"h2\">🔖வேதக் குறிப்புகள்
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗பதிவுகளை வேறு அமைப்புகளுக்கு அனுப்புதல்</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🕊️Church Discipline</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h2\">🖥️Presentations</span>"
 msgstr "<span class=\"h2\">🖥️விளக்கக்காட்சிகள்</span>"
@@ -4787,6 +4847,10 @@ msgstr "<span class=\"h3\">Flow இல் Churchit இன் முகவர்�
 msgid "<span class=\"h3\">Churchit's rules for AI apps</span>"
 msgstr "<span class=\"h3\">AI செயலிகளுக்கான Churchit இன் விதிகள்</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Close a case</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"h3\">Colors and look</span>"
 msgstr "<span class=\"h3\">நிறங்களும் தோற்றமும்</span>"
@@ -4934,6 +4998,10 @@ msgstr "<span class=\"h3\">விருந்தினர்களின் க�
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Give links and QR codes</span>"
 msgstr "<span class=\"h3\">காணிக்கை இணைப்புகளும் QR குறியீடுகளும்</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Give the leaders access</span>"
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Giving reports</span>"
@@ -5163,6 +5231,10 @@ msgstr "<span class=\"h3\">கேட்பவர்களுக்கான க�
 msgid "<span class=\"h3\">On the website</span>"
 msgstr "<span class=\"h3\">இணையதளத்தில்</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Open a case</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Open an event for sign-ups</span>"
 msgstr "<span class=\"h3\">கூடுகையைப் பெயர்ப்பதிவுகளுக்குத் திறத்தல்</span>"
@@ -5315,6 +5387,10 @@ msgstr "<span class=\"h3\">பணத்திருப்பத்தைப் �
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h3\">Record an answer</span>"
 msgstr "<span class=\"h3\">ஒரு பதிலைப் பதிவுசெய்தல்</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Record each step</span>"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Rehearsal media</span>"
@@ -5773,6 +5849,10 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">நபரை நீக்குதல்</span><br>நபரை நீக்குவது வேறானது: அது நபரை அவருடைய குடும்பத்திலிருந்தும் வாழ்க்கைத் துணையிடமிருந்தும் நீக்கி, மற்றவர்களுக்கு அவருடன் உள்ள உறவுகளை நீக்கி, அவருடைய உறுப்புரிமை வரலாற்றை நீக்கும், எனவே அவர் உறுப்புரிமை மாற்றங்கள் அறிக்கையிலிருந்து மறைவார். ஒருவர் மறக்கப்பட வேண்டும் எனக் கேட்டால் தனிப்பட்ட தரவை நீக்கு என்பதையும், நகலுக்கு ஒன்றிணை என்பதையும் பயன்படுத்தவும்."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case keeps no change history, so a deleted note or case is gone for good. Cases do not show on the person's timeline or in search. An AI app that a leader connects can read the cases, as the leader can.<br>In a comment, @mention only other leaders: a mention sends the comment to that user, also by email. Files that you attach to a case must be private."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You cannot undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">இரண்டு நபர்களை ஒன்றிணைத்தல்</span><br>ஒன்றிணைப்பைச் செயல்தவிர்க்க முடியாது. நீக்கப்படும் பதிவு நிரந்தரமாக நீக்கப்படும்."
 
@@ -5868,6 +5948,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">உதாரணம்
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Each fall, the church secretary prints a directory booklet for the members. She ticks Members Only, Photos and Hide Non Active People, adds the Birthday List and the Notes Page, and ticks Booklet and Page Numbers. She prints the PDF double-sided, folds the sheets in half and staples them."
 msgstr "<span class=\"manual-callout manual-callout-note\">எடுத்துக்காட்டு</span><br>ஒவ்வோர் இலையுதிர்காலத்திலும், சபைச் செயலாளர் உறுப்பினர்களுக்கான அடைவுச் சிறு புத்தகத்தை அச்சிடுகிறார். அவர் உறுப்பினர்கள் மட்டும், புகைப்படங்கள், செயலில் இல்லாத நபர்களை மறை ஆகியவற்றை டிக் செய்து, பிறந்தநாள் பட்டியலையும் குறிப்புப் பக்கத்தையும் சேர்த்து, சிறு புத்தகம், பக்க எண்கள் ஆகியவற்றை டிக் செய்கிறார். அவர் PDF-ஐ இருபுறமும் அச்சிட்டு, தாள்களை பாதியாக மடித்து, ஸ்டேப்ளர் அடிக்கிறார்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Elder Brown hears that Tom, a member, has left his family. He meets Tom alone and opens a case with a Private Conversation step. Tom does not listen, so a month later Elder Brown goes back with two other elders and adds a With Witnesses step. Tom repents, the elders add a Restoration step, and they set the Status to Restored."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>First Church already has a website made by a designer. It wants Churchit only for the member portal, online giving and the calendar. It ticks Turn Off the Public Website and puts links to /give and /calendar on its own website. Members who follow those links sign in once."
@@ -6155,8 +6239,12 @@ msgid "<table class=\"manual-table\"><tr><th>Purpose</th><th>Used for</th></tr><
 msgstr "<table class=\"manual-table\"><tr><th>நோக்கம்</th><th>எதற்குப் பயன்படுகிறது</th></tr><tr><td><b>சபைச் செய்திகள்</b></td><td>புதிய சபை மின்னஞ்சல்.</td></tr><tr><td><b>குழுச் செய்திகள்</b></td><td>ஒரு குழுவிலிருந்து அனுப்பப்படும் சபை மின்னஞ்சல்.</td></tr><tr><td><b>குழந்தைப் பாதுகாப்பு</b></td><td>செக்-இன் நிலையத்திலிருந்து பெற்றோருக்கு அழைப்பு.</td></tr><tr><td><b>கூடுகைப் பெயர்ப்பதிவுகள்</b></td><td>கூடுகைப் பெயர்ப்பதிவின் நினைவூட்டல்கள்.</td></tr><tr><td><b>ஊழியம்</b></td><td>ஊழிய அணிக் கோரிக்கைகளும் நினைவூட்டல்களும். ஊழியத்துக்கான குறுஞ்செய்திக்கு ஒப்புதல் உள்ள ஒருவர் மட்டுமே ஊழிய அணிக் குறுஞ்செய்தியைப் பெறுவார், ஆனால் ஊழிய அணி மின்னஞ்சல்கள் ஊழியம் செய்யக் கேட்கப்பட்ட அனைவருக்கும் போகும்.</td></tr></table>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>பங்குச் சுயவிவரம்</th><th>அது என்ன தருகிறது</th></tr><tr><td><b>சபைப் பணியாளர்கள்</b></td><td>நபர்கள், கூடுகைகள், குழுக்கள், ஊழியங்களைத் தேடலாம், வெளியிடப்பட்ட கூட்டக் குறிப்புகளைப் படிக்கலாம், தங்கள் சொந்த ஜெப விண்ணப்பங்கள், பெயர்ப்பதிவுகள், அறை முன்பதிவுகளை வைத்திருக்கலாம்.</td></tr><tr><td><b>சபை அலுவலகம்</b></td><td>மேலும் நபர்கள், குடும்பங்கள், குழுக்கள், உறுப்புரிமை மாற்றங்களைச் சேர்க்கலாம், மாற்றலாம் (சபை நபர் திருத்துநர் பங்கு).</td></tr><tr><td><b>சபைப் பராமரிப்பு அணி</b></td><td>மேலும் பராமரிப்பு, ஆலோசனை, சந்திப்புகள், பின்னணிச் சரிபார்ப்புகள், ஜெப விண்ணப்பங்கள், நிதியுதவிக் கோரிக்கைகளைக் கையாளலாம் (சபை மேய்ப்புப் பராமரிப்புப் பங்கு).</td></tr><tr><td><b>சபைப் பொருளாளர்</b></td><td>மேலும் காணிக்கைச் சேகரிப்புகள், செலவுகள், நிதிகள், வரவுசெலவுத் திட்டங்கள், காணிக்கைச் சான்றிதழ்களைக் கையாளலாம் (சபை நிதி நிர்வாகப் பங்கு).</td></tr><tr><td><b>சபை செக்-இன் தன்னார்வலர்</b></td><td><a href=\"/desk/manual%3A-ministries\">செக்-இன் நிலையத்தை</a> மட்டும் பயன்படுத்தலாம்.</td></tr><tr><td><b>சபைப் பின்தொடர்வு அணி</b></td><td>பின்தொடர்வு அட்டைகளில் மட்டும் பணியாற்றலாம்.</td></tr><tr><td><b>சபைக் கிளை மேலாளர்</b></td><td>ஒரு கிளைச் சபையில் அனைத்தும், ஆனால் இணையதளமும் பகிரப்பட்ட அறிக்கைகளும் டாஷ்போர்டுகளும் அல்ல.</td></tr><tr><td><b>சபை மேலாளர்</b></td><td>அமைப்புகள் உட்பட அனைத்தும்.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Discipline</b></td><td>Opens Discipline Cases only. The pastor, the elders and the deacons get it from their positions.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings, but not Discipline Cases.</td></tr></table>"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up waits for approval or for payment, and holds its places meanwhile.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up waits for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6289,6 +6377,10 @@ msgstr "ஆலோசனை வழக்கு என்பது ஒரு ந�
 #. Description of the Onboarding Step 'Counseling Cases'
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
 msgstr "ஆலோசனை வழக்கு என்பது ரகசியக் கோப்பு: யாருக்கு ஆலோசனை, யார் வழங்குகிறார், ஒவ்வோர் அமர்வின் குறிப்புகள். சபை மேய்ப்புப் பராமரிப்பு, சபை மேலாளர் மற்றும் System Manager பயனர்கள் மட்டுமே இதைத் திறக்க முடியும். எனவே மேலாளர் பகிராத வரை மற்ற பணியாளர்கள், உறுப்பினர்கள், தன்னார்வலர்கள் இதைப் பார்க்க மாட்டார்கள்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A Discipline Case is a confidential record of church discipline with one person, step by step as Jesus teaches in Matthew 18:15-17. Its aim is to restore the person (Galatians 6:1). Only the leaders that you give the Church Discipline role, such as the pastor, the elders and the deacons, can see or change cases. Church Manager, office and care team users cannot open them."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
@@ -6594,6 +6686,10 @@ msgstr "காலாவதி தேதியைக் கடந்த தகு
 #. Description of a DocType
 msgid "A collection of people with a related purpose (e.g. Sunday School class, ministry, small group, committee, etc.)"
 msgstr "தொடர்புடைய நோக்கமுள்ள நபர்களின் தொகுப்பு (எ.கா. ஞாயிறு பள்ளி வகுப்பு, ஊழியம், சிறு குழு, குழுக்கூட்டம் போன்றவை)"
+
+#. Description of a DocType
+msgid "A confidential record of church discipline with one person, step by step as in Matthew 18:15-17. Only users with the Church Discipline role can open it."
+msgstr ""
 
 #. Description of a DocType
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
@@ -7533,6 +7629,7 @@ msgstr "கணக்கியல்"
 
 #. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Settings'
+#. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "ஒப்புகை உரை"
@@ -7587,6 +7684,10 @@ msgstr "செயலில் உள்ள உறுப்பினர்"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Send To' (Select) field in DocType 'Cit Email'
@@ -7966,10 +8067,31 @@ msgstr "முகவரிகள் நகலெடுக்கப்பட்�
 msgid "Adds a Death life event."
 msgstr "மரண வாழ்க்கை நிகழ்வைச் சேர்க்கும்."
 
+msgid "Adds a lined page for handwritten notes."
+msgstr ""
+
+msgid "Adds a list of birthdays near the end, in calendar order."
+msgstr ""
+
+msgid "Adds a list of the active groups, with each name and description."
+msgstr ""
+
+msgid "Adds a list of the church positions, with the people who hold each one today."
+msgstr ""
+
+msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
+msgstr ""
+
+msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
+msgstr ""
+
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "கூடுகையின் நிகழ்ச்சி நிரலில் உள்ள பிரசங்கத்தின் குறிப்புத்தாளுடன் மூன்றாவது தாளைச் சேர்க்கும், இரண்டு அரைப்பக்கச் செருகல்களாக வெட்ட இரண்டு முறை அச்சிடப்படும்."
+
+msgid "Adds an empty last page, so nothing prints on the back cover."
+msgstr ""
 
 #. Description of the 'Enable Multi-Church' (Check) field in DocType 'Cit
 #. Features'
@@ -8423,12 +8545,14 @@ msgstr "அவசர விண்ணப்பம் ஜெபப் பட்ட
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries"
 msgstr "ஆண்டு நிறைவுகள்"
 
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries For"
 msgstr "ஆண்டு நிறைவுகள் யாருக்கு"
@@ -8526,6 +8650,7 @@ msgstr "இந்தத் தேதி முதல் பதில் கி�
 #. Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Room Booking'
+#. Label of the section_break_answers (Section Break) field in DocType 'Cit
 #. Form Response'
 #. Label of the answers (Table) field in DocType 'Cit Form Response'
 #. Label of a field in the form Web Form
@@ -9161,6 +9286,7 @@ msgstr "வங்கி ஒப்புநோக்கல் அறிக்க�
 
 #. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Settings'
+#. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Wording'
 msgid "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off."
 msgstr "வங்கிப் பரிமாற்றம், நிலையான கட்டளை அல்லது தபால் விவரங்கள். ஆன்லைன் காணிக்கை முடக்கப்பட்டிருந்தாலும், காணிக்கை பக்கம் இந்த உரையைப் படிவத்துக்குக் கீழே காட்டும்."
@@ -9204,6 +9330,11 @@ msgstr "AI-ஐ இயக்கும் முன்"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Before staff use AI, a Church Manager or a System Manager can try the church's AI models with made-up data. On a site with Flow, click <b>Check the Models</b> in the Model Check part of AI Settings."
 msgstr "பணியாளர்கள் AI-ஐப் பயன்படுத்தும் முன், ஒரு சபை மேலாளர் அல்லது கணினி மேலாளர் சபையின் AI மாதிரிகளைக் கற்பனைத் தரவுடன் சோதிக்கலாம். Flow உள்ள தளத்தில், AI அமைப்புகளின் Model Check பகுதியில் <b>மாதிரிகளைச் சரிபார்</b> என்பதைக் கிளிக் செய்யவும்."
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Before the Church"
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until then, the form says so at the top."
@@ -9326,6 +9457,7 @@ msgstr "பிறந்தநாட்கள்"
 
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Birthdays For"
 msgstr "பிறந்தநாட்கள் யாருக்கு"
@@ -10403,6 +10535,10 @@ msgstr "சபை அடைவு"
 msgid "Church Directory Report"
 msgstr "சபை அடைவு அறிக்கை"
 
+#. Name of a role
+msgid "Church Discipline"
+msgstr ""
+
 msgid "Church Donation"
 msgstr "சபை நன்கொடை"
 
@@ -10457,6 +10593,7 @@ msgstr "சபை வரலாற்றுத் தலைப்பு"
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Church Image"
 msgstr "சபைப் படம்"
@@ -10475,6 +10612,7 @@ msgstr "சபை அறிமுகம்"
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
@@ -10620,6 +10758,7 @@ msgstr "சபைப் பயனர்"
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
 msgid "Church Verse"
@@ -11057,6 +11196,14 @@ msgstr "ஆலோசனை வழக்கு"
 #. Name of a DocType
 msgid "Cit Counseling Session"
 msgstr "ஆலோசனை அமர்வு"
+
+#. Name of a DocType
+msgid "Cit Discipline Case"
+msgstr "சபை ஒழுங்கு வழக்கு"
+
+#. Name of a DocType
+msgid "Cit Discipline Step"
+msgstr "சபை ஒழுங்குப் படி"
 
 #. Name of a DocType
 msgid "Cit Donation"
@@ -11957,6 +12104,7 @@ msgstr "தொடர்பு விவரங்கள்"
 #. Bulletin'
 #. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
@@ -12597,6 +12745,7 @@ msgstr "உங்களுக்கு என்ன தேவை என்பத
 #. Label of the description (Small Text) field in DocType 'Cit Event Schedule'
 #. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Item'
+#. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Selection'
 #. Label of the description (Small Text) field in DocType 'Cit Event Type'
 #. Label of the description (Text Editor) field in DocType 'Cit Ministry'
@@ -12611,8 +12760,10 @@ msgstr "உங்களுக்கு என்ன தேவை என்பத
 #. Label of the description (Small Text) field in DocType 'Cit Room Setup'
 #. Label of the description (Small Text) field in DocType 'Cit Address Type'
 #. Label of the description (Small Text) field in DocType 'Cit Background Check
+#. Type'
 #. Label of the description (Text) field in DocType 'Cit Care Request'
 #. Label of the description (Small Text) field in DocType 'Cit Care Request
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Connection Card
 #. Interest'
 #. Label of the description (Small Text) field in DocType 'Cit Email Type'
@@ -12631,6 +12782,7 @@ msgstr "உங்களுக்கு என்ன தேவை என்பத
 #. Label of the description (Small Text) field in DocType 'Cit Note Category'
 #. Label of the description (Small Text) field in DocType 'Cit Pathway'
 #. Label of the description (Small Text) field in DocType 'Cit Person Relation
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Phone Type'
 #. Label of the description (Small Text) field in DocType 'Cit Position Type'
 #. Label of the description (Small Text) field in DocType 'Cit Skill'
@@ -12715,6 +12867,10 @@ msgstr "அடைவு"
 msgid "Directory and Portal"
 msgstr "அடைவும் போர்டலும்"
 
+#. Label of a Sidebar Item
+msgid "Discipline Cases"
+msgstr ""
+
 #. Label of the discount (Currency) field in DocType 'Cit Event Sign-Up'
 msgid "Discount"
 msgstr "தள்ளுபடி"
@@ -12767,30 +12923,18 @@ msgid ""
 "Do not use the Administrator user for daily work. Keep it for setting up and for repairs. Make a separate user for each leader or staff member.\n"
 "\n"
 "The tour asks for the email address and name, and then for a role profile. The role profile sets what the user may do:\n"
-"- Church Manager: everything, including settings. Best for church leaders.\n"
+"- Church Manager: everything, including settings, but not Discipline Cases. Best for church leaders.\n"
 "- Church Staff: reads people, groups and events, and changes only the records they add.\n"
 "- Church Office: day-to-day work with people, groups and events.\n"
 "- Church Treasurer: giving, expenses and funds.\n"
 "- Church Care Team: care, counseling and visits.\n"
 "- Church Check-In Volunteer: the check-in station only.\n"
 "- Church Follow-up Team: only the follow-up cards given to them.\n"
+"- Church Discipline: only Discipline Cases. The pastor, the elders and the deacons get it from their positions.\n"
 "- Church User: for members. It gives no access to the desk.\n"
 "\n"
 "A user with no role profile cannot open the desk. A System Manager can create users."
 msgstr ""
-"தினசரி வேலைக்கு Administrator பயனரைப் பயன்படுத்தாதீர்கள். அமைப்பதற்கும் பழுதுபார்ப்புக்கும் அதை வைத்திருங்கள். ஒவ்வொரு தலைவருக்கும் பணியாளருக்கும் தனிப் பயனரை உருவாக்கவும்.\n"
-"\n"
-"சுற்றுலா மின்னஞ்சல் முகவரியையும் பெயரையும், பிறகு ஒரு பங்குச் சுயவிவரத்தையும் கேட்கிறது. பங்குச் சுயவிவரம் பயனர் என்ன செய்யலாம் என்பதை அமைக்கிறது:\n"
-"- சபை மேலாளர்: அமைப்புகள் உட்பட அனைத்தும். சபைத் தலைவர்களுக்குச் சிறந்தது.\n"
-"- சபைப் பணியாளர்கள்: நபர்கள், குழுக்கள், கூடுகைகளைப் படிக்கலாம், தாங்கள் சேர்த்த பதிவுகளை மட்டும் மாற்றலாம்.\n"
-"- சபை அலுவலகம்: நபர்கள், குழுக்கள், கூடுகைகளுடன் அன்றாட வேலை.\n"
-"- சபைப் பொருளாளர்: காணிக்கை, செலவுகள், நிதிகள்.\n"
-"- சபைப் பராமரிப்பு அணி: பராமரிப்பு, ஆலோசனை, சந்திப்புகள்.\n"
-"- சபை செக்-இன் தன்னார்வலர்: செக்-இன் நிலையம் மட்டும்.\n"
-"- சபைப் பின்தொடர்வு அணி: தங்களுக்குக் கொடுக்கப்பட்ட பின்தொடர்வு அட்டைகள் மட்டும்.\n"
-"- சபைப் பயனர்: உறுப்பினர்களுக்கு. இது டெஸ்க்குக்கு அணுகல் தராது.\n"
-"\n"
-"பங்குச் சுயவிவரம் இல்லாத பயனரால் டெஸ்க்கைத் திறக்க முடியாது. கணினி மேலாளர் பயனர்களை உருவாக்கலாம்."
 
 #. Label of the document_type (Link) field in DocType 'Cit AI Blocked DocType'
 msgid "DocType"
@@ -13001,6 +13145,11 @@ msgstr "காணிக்கை அமைப்புகளில் ஒவ்�
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "ஒவ்வொரு காணிக்கையும் செலவும் அதைக் கொடுத்த அல்லது செலவிட்ட சபைக்கே சொந்தம், எனவே அறிக்கைகள் ஒவ்வொரு சபைக்கும் அதன் சொந்தப் பணத்தை மட்டுமே காட்டும். ஒரு நிதியைப் பகிர்ந்த சபை மட்டுமே அதைப் பகிர்வதை நிறுத்த முடியும், ஒரு நிதியைச் சொந்தமாகக் கொண்ட சபை மட்டுமே அதன் பணத்தை மாற்றத்தின் மூலம் நகர்த்த முடியும்."
 
+#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
+#. Type'
+msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows a preview and adds the people in the background."
 msgstr "ஒவ்வொரு இறக்குமதியும் நபர்கள் பக்கப்பட்டியின் தரவு கோப்புறையில் உள்ள Frappe-இன் <b>தரவு இறக்குமதி</b> கருவி வழியாகச் செல்கிறது. அது கோப்பைப் படித்து, முன்னோட்டத்தைக் காட்டி, நபர்களைப் பின்னணியில் சேர்க்கிறது."
@@ -13012,6 +13161,10 @@ msgstr "ஒவ்வோர் இணைய முகவரியும் ஒர
 #. Paragraph text in the Manual: People Workspace
 msgid "Each label prints on its own 3.5 x 1.125 inch page, for a roll label printer such as a DYMO LabelWriter (30252 labels) or a Brother QL (DK-1201 labels). A label skips an address marked Returned and uses the family's address when the person has none. The country prints only when it is not your church's country."
 msgstr "ஒவ்வொரு லேபிளும் DYMO LabelWriter (30252 லேபிள்கள்) அல்லது Brother QL (DK-1201 லேபிள்கள்) போன்ற ரோல் லேபிள் அச்சுப்பொறிக்கு, அதன் சொந்த 3.5 x 1.125 அங்குலப் பக்கத்தில் அச்சாகும். லேபிள் திரும்பி வந்தது எனக் குறிக்கப்பட்ட முகவரியைத் தவிர்க்கும், நபருக்கு முகவரி இல்லையென்றால் குடும்பத்தின் முகவரியைப் பயன்படுத்தும். நாடு உங்கள் சபையின் நாடாக இல்லாதபோது மட்டுமே அச்சாகும்."
+
+#. Description of the 'Steps' (Table) field in DocType 'Cit Discipline Case'
+msgid "Each meeting with the person. The case takes its stage from the latest step."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each member of a family has a <b>Household Role</b>:"
@@ -13064,8 +13217,8 @@ msgid "Each room gets its own booking. Book a room that asks questions on its ow
 msgstr "ஒவ்வொரு அறைக்கும் தனி முன்பதிவு உண்டு. தன் சொந்த அறை முன்பதிவுப் படிவத்தில் கேள்விகள் கேட்கும் அறையை முன்பதிவு செய்யுங்கள்."
 
 #. Paragraph text in the Help Workspace
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "mary.johnson@example.com போன்ற ஒவ்வொரு மாதிரி உள்நுழைவுக்கும், அதன் மின்னஞ்சல் முகவரியே கடவுச்சொல்."
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -13536,17 +13689,29 @@ msgstr "இரண்டு வாரங்களுக்கு ஒருமு�
 
 #. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Fund'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Vendor'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Belief'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Event'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Ministry'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Song'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Asset'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Location'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Meeting Minutes'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Room'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Handout'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Series'
 msgid "Every church can see and use this record. Leave off to keep it to this church."
 msgstr "ஒவ்வொரு சபையும் இந்தப் பதிவைப் பார்க்கலாம், பயன்படுத்தலாம். இந்தச் சபைக்கு மட்டும் வைக்க, டிக் செய்யாமல் விடவும்."
@@ -13605,6 +13770,10 @@ msgstr "{0} ஆண்டுகளுக்கு ஒருமுறை"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
@@ -13905,6 +14074,9 @@ msgstr "கோப்பு சேர்க்கப்பட்டது."
 #. Group in Cit Group's connections
 msgid "Files"
 msgstr "கோப்புகள்"
+
+msgid "Files of a discipline case are private. Upload the file again with Private ticked."
+msgstr ""
 
 msgid "Files of a group are private. Upload the file again with Private ticked."
 msgstr "குழுவின் கோப்புகள் தனிப்பட்டவை. தனிப்பட்டது டிக் செய்து கோப்பை மீண்டும் பதிவேற்றவும்."
@@ -14415,6 +14587,10 @@ msgstr "சபையிடமிருந்து"
 msgid "From the household role in the Family, or else from the age."
 msgstr "குடும்பத்தில் உள்ள வீட்டுப் பங்கிலிருந்து, இல்லையெனில் வயதிலிருந்து."
 
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr ""
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 msgid "From the ministry team positions that list this person."
@@ -14894,6 +15070,9 @@ msgstr "குழு உறுப்பினர்கள்"
 msgid "Group Name"
 msgstr "குழுவின் பெயர்"
 
+msgid "Group Names"
+msgstr ""
+
 #. Label of a Sidebar Item
 msgid "Group Roles"
 msgstr "குழுப் பங்குகள்"
@@ -15028,13 +15207,21 @@ msgstr "இவருக்கான உதவி"
 #. Expense Type'
 #. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Church'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Check-In'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Assignment'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Block'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Location'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Task'
 msgid "Hidden Fields"
 msgstr "மறைக்கப்பட்ட புலங்கள்"
@@ -15170,8 +15357,13 @@ msgstr "மணிநேரம்"
 msgid "Household"
 msgstr "வீட்டார்"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 msgid "Household Addresses"
 msgstr "வீட்டு முகவரிகள்"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+msgid "Household Emails"
+msgstr ""
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -15196,6 +15388,10 @@ msgstr "வீட்டார் பெயர்"
 #. 'Cit Family'
 msgid "Household Phone and Email"
 msgstr "வீட்டார் தொலைபேசி மற்றும் மின்னஞ்சல்"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+msgid "Household Phones"
+msgstr ""
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -15594,6 +15790,10 @@ msgstr "இங்கிலாந்து, ஐரோப்பிய ஒன்ற
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "டெஸ்க்கில், ஒரு புலத்தின் லேபிளுக்கு அருகிலுள்ள சிறு அடையாளக் குறி அந்தப் புலம் டெஸ்க்குக்கு வெளியே தோன்றுகிறது என்பதைக் காட்டும். வெளிச்செல்லும் இணைப்புக் குறி எவரும் அதைக் காணலாம் என்று பொருள். நபர்கள் குறி உள்நுழைந்த உறுப்பினர்கள் மட்டுமே காணலாம் என்று பொருள். எந்தப் பக்கங்கள் அந்தப் புலத்தைக் காட்டுகின்றன என்பதைக் காண அடையாளக் குறியின் மேல் சுட்டவும், ஒன்றைத் திறக்க அதைக் கிளிக் செய்யவும். கைபேசியில், அடையாளக் குறியைத் தட்டவும். அணைந்துள்ள பக்கம் எந்தப் புலத்தையும் குறிக்காது. பொது இணையதளம் அணைந்திருக்கும்போது, பார்வையாளர்களை உள்நுழைவுப் பக்கத்துக்கு அனுப்பும் பக்கம் உறுப்பினர்களுக்கு மட்டும் என்று கணக்கிடப்படும், எனவே பாட்காஸ்ட் ஃபீடு போல, எவரும் இன்னும் புலத்தைக் காணக்கூடிய இடத்தில் மட்டுமே வெளிச்செல்லும் இணைப்புக் குறி இருக்கும்."
 
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
 msgstr "உறுப்பினர் போர்ட்டலில், தன் குழுக்களில் ஒன்றைத் திறக்கும் உறுப்பினர், அதில் வேறு யார் இருக்கிறார்கள் என்பதை, ஒவ்வொருவரின் புகைப்படம் பொதுவானதாக இருந்தால் அதனுடன் பார்ப்பார். உறுப்பினர் அடைவில் அந்த நபர் பகிர்ந்தால் மட்டுமே, உறுப்பினர் அடைவு இயக்கத்தில் இருக்கும்போது மட்டுமே மின்னஞ்சல் அல்லது தொலைபேசி காட்டப்படும். அடைவிலிருந்து தன்னை மறைக்கும் நபருக்கு அங்கே புகைப்படம், மின்னஞ்சல், தொலைபேசி காட்டப்படாது. தலைவர்கள் மக்கள் பகிரும் தொடர்பு விவரங்களை ஒரு குழுவை வழிநடத்து பக்கத்தில் பார்ப்பார்கள்."
@@ -15649,6 +15849,7 @@ msgstr "கிளைச் சபைகளையும் சேர்"
 
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Sections'
+#. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Include Sensitive Missionaries"
 msgstr "உணர்திறன் உள்ள மிஷனரிகளைச் சேர்"
@@ -16071,6 +16272,9 @@ msgstr "சமீபத்திய பிரசங்கம்"
 msgid "Latitude"
 msgstr "அட்சரேகை"
 
+msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
+msgstr ""
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Lead Sheet"
 msgstr "மெட்டுத் தாள்"
@@ -16224,6 +16428,12 @@ msgstr "சபைப் பதிவில் உள்ள முகவரிய
 msgid "Leave {0}?"
 msgstr "{0}-இலிருந்து விலகவா?"
 
+msgid "Leaves out everyone who is not a member, such as visitors and contacts."
+msgstr ""
+
+msgid "Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries."
+msgstr ""
+
 #, python-brace-format
 msgid "Led by {0}"
 msgstr "தலைவர்: {0}"
@@ -16297,6 +16507,12 @@ msgstr "உணர்திறன் உள்ளவர்களாகக் க�
 #. Event'
 msgid "Let people who are not signed in sign up on the public Register page. Publish the event too."
 msgstr "உள்நுழையாதவர்கள் பொதுப் பதிவுப் பக்கத்தில் பெயர் பதிவுசெய்ய அனுமதிக்கவும். கூடுகையையும் வெளியிடவும்."
+
+#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
+msgid ""
+"Let the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
+"Leave it unticked for a group whose members should stay private."
+msgstr ""
 
 #. Description of the 'Offer Fee Cover' (Check) field in DocType 'Cit Giving
 #. Gateway'
@@ -16423,10 +16639,6 @@ msgstr "பதிவு யாரைப் பற்றியதோ அந்த
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "மக்கள் வழக்கமாகப் பின்பற்றும் வரிசையில் படிகளைப் பட்டியலிடவும். ஒருவர் முந்தைய படிக்கு முன் பிந்தைய படியைச் செய்யலாம்."
 
-#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
-msgid "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked."
-msgstr "இந்தக் குழுவின் உறுப்பினர்களைச் சபை அடைவில் பட்டியலிடவும். அடைவின் குழுப் பட்டியல் மற்றும் குழு உறுப்பினர்கள் விருப்பங்கள் டிக் செய்யப்பட்டிருந்தால் மட்டுமே இது செயல்படும்."
-
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
 msgstr "இந்தக் குறிப்பை நபரின் காலவரிசையில் முதலில் பட்டியலிடு."
@@ -16435,6 +16647,15 @@ msgstr "இந்தக் குறிப்பை நபரின் கால
 #. Request'
 msgid "Listing and Expiry"
 msgstr "பட்டியலிடுதலும் காலாவதியும்"
+
+msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
+msgstr ""
+
+msgid "Lists the members under each group that has Show in Directory ticked."
+msgstr ""
+
+msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr ""
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -16565,6 +16786,10 @@ msgstr "அஞ்சல் (செய்தி மடல்கள், காண�
 
 msgid "Mail Returned"
 msgstr "அஞ்சல் திரும்பி வந்தது"
+
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr ""
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 msgid "Mail sent to this address came back."
@@ -17134,6 +17359,7 @@ msgstr "குறைந்தபட்ச வகுப்பு"
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Title of an Onboarding Step
 #. Name of a report
@@ -17284,6 +17510,7 @@ msgstr "மிஷனரி நிலைகள்"
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Missionary of the Week"
 msgstr "இந்த வாரத்தின் மிஷனரி"
@@ -18186,12 +18413,14 @@ msgstr "{0}-க்கான குறிப்பு"
 #. Label of the notes (Text) field in DocType 'Cit Budget'
 #. Label of the notes (Data) field in DocType 'Cit Budget Line'
 #. Label of the notes (Small Text) field in DocType 'Cit Collection'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Collection'
 #. Label of the notes (Data) field in DocType 'Cit Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Expense'
 #. Label of the notes (Small Text) field in DocType 'Cit Financial Transaction'
 #. Label of the notes (Small Text) field in DocType 'Cit Fund Transfer'
 #. Label of the notes (Data) field in DocType 'Cit Giving Import'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Online Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Online Donation'
 #. Label of the section_break_2 (Section Break) field in DocType 'Cit Vendor'
@@ -18306,6 +18535,9 @@ msgstr "தற்போது"
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "அனுப்பியவர்களின் எண்ணிக்கை"
+
+msgid "Numbers every page except the cover."
+msgstr ""
 
 msgid "Occurrence deleted"
 msgstr "கூடுகை நீக்கப்பட்டது"
@@ -18496,6 +18728,10 @@ msgstr "ஒரு காணிக்கைச் சேகரிப்பில�
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "ஒரு கூடுகையின் அட்டவணையில் ஓர் உருப்படி, எடுத்துக்காட்டாக ஒரு பாடல், ஒரு வாசிப்பு அல்லது பிரசங்கம்."
 
+#. Description of a DocType
+msgid "One meeting or step in a Discipline Case."
+msgstr ""
+
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
 #. Attendee'
 msgid "One of the event's Selections."
@@ -18678,6 +18914,22 @@ msgstr "கணினி மேலாளர் மட்டுமே மாதி
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "ஒரு கணினி மேலாளர் மட்டுமே மாதிரித் தரவை உருவாக்கவோ நீக்கவோ முடியும். அதை நீக்க, அதே பக்கத்தில் <b>எல்லாத் தரவையும் நீக்கு</b> என்பதைக் கிளிக் செய்யவும். ஒவ்வொரு வகையின் அடுத்த புதிய பதிவும் மீண்டும் PRSN-0001 போன்ற எண் 1 இல் தொடங்கும். உங்கள் சபை தளத்தைப் பயன்படுத்தத் தொடங்கும் முன் மாதிரித் தரவை நீக்கவும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who have no login, and can end a position."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr ""
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "கணினி மேலாளர், அல்லது ஒவ்வொரு சபையின் சபை மேலாளர் மட்டுமே புதிய விண்ணப்பங்களில் பரிந்துரைகளையோ அவற்றின் மதிப்பாய்வாளர்களையோ மாற்ற முடியும்."
 
@@ -18745,6 +18997,10 @@ msgstr "உங்கள் சபை படியில் மிஷனரி �
 #. 'Cit AI Settings'
 msgid "Only for Local or Zero Retention Models"
 msgstr "உள்ளூர் அல்லது பூஜ்ஜியத் தக்கவைப்பு மாதிரிகளுக்கு மட்டும்"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
+msgstr ""
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "ஒரே ஒரு சபைப் பதிவு மட்டுமே அனுமதிக்கப்படும். கிளைகளைச் சேர்க்க, சபை வசதிகளில் பல சபைகளை இயக்கவும்."
@@ -18830,6 +19086,10 @@ msgstr "நீங்கள் சேமிக்கும் பணிகள் 
 #. Schedule'
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "குழு மட்டுமே இந்தக் குறிப்புகளை ஊழிய அணிப் பக்கத்தில் பார்க்கிறது. சபை மடல் அவற்றை ஒருபோதும் அச்சிடாது."
+
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr ""
 
 msgid "Only you and the pastoral care team."
 msgstr "நீங்களும் மேய்ப்புப் பராமரிப்புக் குழுவும் மட்டும்."
@@ -19072,6 +19332,7 @@ msgstr "அல்லது ஆன்லைனில் புதுப்பி�
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Order of Worship"
 msgstr "ஆராதனை ஒழுங்கு"
@@ -19117,6 +19378,7 @@ msgstr "வேறு தொலைபேசி எண்"
 
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "காணிக்கை செலுத்தும் பிற வழிகள்"
@@ -19331,7 +19593,9 @@ msgstr "செலுத்தும் முறை"
 #. Giving Settings'
 #. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Online Donation'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Form Response'
 msgid "Payment"
 msgstr "கட்டணம்"
@@ -19584,6 +19848,7 @@ msgstr "எல்லாத் தரவையும் நிரந்தரம�
 #. Label of the person (Link) field in DocType 'Cit Care Request'
 #. Label of the person (Link) field in DocType 'Cit Connection Card'
 #. Label of the person (Link) field in DocType 'Cit Contact Verification
+#. Person'
 #. Label of the person (Link) field in DocType 'Cit Follow-up Card'
 #. Label of the person (Link) field in DocType 'Cit Group Join Request'
 #. Label of the person (Link) field in DocType 'Cit Group Member'
@@ -19955,6 +20220,9 @@ msgstr "போர்டல் அல்லது பணியாளர் உள
 msgid "Position"
 msgstr "பொறுப்பு"
 
+msgid "Position List"
+msgstr ""
+
 #. Label of the position_name (Data) field in DocType 'Cit Ministry Team
 #. Position'
 msgid "Position Name"
@@ -20067,6 +20335,7 @@ msgstr "ஜெப விண்ணப்பம் (பெயரில்லா)"
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
@@ -20410,6 +20679,9 @@ msgstr "சபை வாரியான அச்சுப்பொறிகள�
 msgid "Printing"
 msgstr "அச்சிடுதல்"
 
+msgid "Prints the church's image, such as its logo, at the bottom of the cover."
+msgstr ""
+
 #. Description of the 'Photo' (Check) field in DocType 'Cit Contact
 #. Verification'
 msgid "Prints the person's photo beside the QR code, when they have one."
@@ -20431,6 +20703,11 @@ msgstr "தனியுரிமை முத்திரை"
 #. Option in a Select field in the prayer-request-anonymous Web Form
 msgid "Private"
 msgstr "தனிப்பட்டது"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Private Conversation"
+msgstr ""
 
 #. Label of the vapid_private_key (Password) field in DocType 'Cit Push
 #. Settings'
@@ -20844,6 +21121,9 @@ msgstr "பதிவுசெய்த நேரம்"
 msgid "Recorded On cannot be in the future."
 msgstr "பதிவுசெய்த நேரம் எதிர்காலத்தில் இருக்க முடியாது."
 
+msgid "Recorded on other people:"
+msgstr ""
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -20989,6 +21269,9 @@ msgstr "உறவு வகைகள்"
 msgid "Relationship"
 msgstr "உறவு"
 
+msgid "Relationship Not Changed"
+msgstr ""
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 msgid "Relationship to Primary Contact"
@@ -21001,6 +21284,10 @@ msgstr "உறவுகள்"
 
 msgid "Relationships Changed"
 msgstr "உறவுகள் மாற்றப்பட்டன"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+msgid "Relatives"
+msgstr ""
 
 msgid "Release"
 msgstr "ஒப்படை"
@@ -21092,6 +21379,14 @@ msgstr "{0}-ஐ நீக்கு"
 #, python-brace-format
 msgid "Removed because the person has been Inactive since {0}, {1} years or more."
 msgstr "நபர் {0} முதல் செயலற்றவராக இருப்பதால், {1} ஆண்டுகள் அல்லது அதற்கு மேல், நீக்கப்பட்டது."
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership"
+msgstr ""
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership makes the person an inactive Contact when you save."
+msgstr ""
 
 #, python-brace-format
 msgid "Removed {0} from the website menu."
@@ -21265,6 +21560,7 @@ msgstr "கட்டாயம்"
 
 #. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Group'
 msgid "Required Checks"
 msgstr "தேவையான சரிபார்ப்புகள்"
@@ -21319,6 +21615,15 @@ msgstr "பதில் விசை"
 msgid "Responses"
 msgstr "பதில்கள்"
 
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Restoration"
+msgstr ""
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Restored"
+msgstr ""
+
 #. Label of the restricted_name (Data) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Restricted Name"
@@ -21327,6 +21632,7 @@ msgstr "கட்டுப்படுத்தப்பட்டவர் ப�
 #. Label of the restricted_section (Section Break) field in DocType 'Cit Pickup
 #. Restriction'
 #. Label of the restricted_person (Link) field in DocType 'Cit Pickup
+#. Restriction'
 msgid "Restricted Person"
 msgstr "கட்டுப்படுத்தப்பட்ட நபர்"
 
@@ -21407,6 +21713,10 @@ msgstr "Rock-இல் வீட்டுத் தலைவர் இல்ல�
 #. Label of the role (Link) field in DocType 'Cit Note Category Role'
 msgid "Role"
 msgstr "பங்கு"
+
+#. Label of the role_profile (Link) field in DocType 'Cit Position Type'
+msgid "Role Profile"
+msgstr ""
 
 #. Label of a Sidebar Item
 msgid "Role Profiles"
@@ -22113,6 +22423,7 @@ msgstr "பிரசங்கத் தேதி"
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Sermon Handout Insert"
 msgstr "பிரசங்கக் குறிப்புத்தாள் செருகல்"
@@ -22608,10 +22919,37 @@ msgstr "உள்நுழைந்த உறுப்பினர்களு�
 msgid "Shown to whoever opens an emailed link: {0}"
 msgstr "மின்னஞ்சல் இணைப்பைத் திறக்கும் எவருக்கும் காட்டப்படுவது: {0}"
 
+msgid "Shows each family's photo and each person's photo, where they have one."
+msgstr ""
+
+msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
+msgstr ""
+
+msgid "Shows each family's primary email address. A person whose own email address differs gets it under their name."
+msgstr ""
+
+msgid "Shows each family's primary phone number. A person whose own phone number differs gets it under their name."
+msgstr ""
+
+msgid "Shows each group member's role next to their name, such as Leader."
+msgstr ""
+
+msgid "Shows each person's place in their family, such as Wife or Son."
+msgstr ""
+
+msgid "Shows how each person is connected to the church, such as Member or Visitor."
+msgstr ""
+
+msgid "Shows the church positions each person holds today."
+msgstr ""
+
 #. Description of the 'Enable Online Giving' (Check) field in DocType 'Cit
 #. Giving Settings'
 msgid "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts."
 msgstr "/give பக்கத்தில் காணிக்கைப் படிவத்தைக் காட்டும். Payments செயலியும் ஒரு கட்டண நுழைவாயிலும் தேவை. டிக் செய்யாதபோது, பக்கம் \"கிடைக்கவில்லை\" என்ற அறிவிப்பைக் காட்டி புதிய காணிக்கைகளை ஏற்காது."
+
+msgid "Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named."
+msgstr ""
 
 #. Label of the section_break_comparison (Section Break) field in DocType 'Cit
 #. Possible Duplicate'
@@ -22969,6 +23307,11 @@ msgstr "பணியாளர்கள் டெஸ்க்கிலும், 
 
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "சபைத் தரவை AI கருவியில் நகலெடுத்து ஒட்டும் பணியாளர்கள். உங்கள் சபையின் கொள்கை மட்டுமே இதைத் தடுக்கும்."
+
+#. Label of the stage (Select) field in DocType 'Cit Discipline Case'
+#. Label of the stage (Select) field in DocType 'Cit Discipline Step'
+msgid "Stage"
+msgstr ""
 
 #. Label of the start (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -23538,6 +23881,7 @@ msgstr "நன்றி"
 
 #. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Wording'
 msgid "Thank You Message"
 msgstr "நன்றிச் செய்தி"
@@ -24273,6 +24617,11 @@ msgstr "இந்தக் காணிக்கையின் காணிக�
 msgid "The collection row has no person, so the payment is not on a giving statement. If the sign-up is not paid in 24 hours, Churchit cancels it and gives its places to the waitlist."
 msgstr "காணிக்கைச் சேகரிப்பு வரிசையில் நபர் இல்லை, எனவே கட்டணம் காணிக்கைச் சான்றிதழில் இல்லை. பெயர்ப்பதிவு 24 மணி நேரத்தில் செலுத்தப்படாவிட்டால், Churchit அதை ரத்துசெய்து அதன் இடங்களைக் காத்திருப்புப் பட்டியலுக்குத் தரும்."
 
+#. Description of the 'Summary' (Small Text) field in DocType 'Cit Discipline
+#. Case'
+msgid "The concern, in a few factual words."
+msgstr ""
+
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
 msgstr "வெளியீட்டாளர் தருவதுபோல, பாடலின் பதிப்புரிமை வரி."
@@ -24334,6 +24683,7 @@ msgstr "விண்ணப்பம் பதில் கிடைத்தத�
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group
 #. Type'
 #. Description of the 'Requires Approval' (Check) field in DocType 'Cit Group
+#. Type'
 msgid "The default for a new group of this type."
 msgstr "இந்த வகையின் புதிய குழுவுக்கான இயல்புநிலை."
 
@@ -24822,6 +25172,10 @@ msgstr "வேதப்பகுதி, நீங்கள் தட்டச்
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "இந்த விசுவாசக் கோட்பாடு எந்த வேதப்பகுதிகளின் அடிப்படையில் அமைந்துள்ளது என்பது. அவற்றை அரைப்புள்ளியால் பிரிக்கவும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. A leader who is only a member gets the desk this way, and opens on the Discipline Case list."
+msgstr ""
+
 msgid "The people in your household"
 msgstr "உங்கள் வீட்டாரில் உள்ள நபர்கள்"
 
@@ -24870,6 +25224,10 @@ msgstr "அந்த அமைப்பில் நபரின் ID. அத�
 #. Description of the 'Family Id' (Data) field in DocType 'Cit Rock RMS Import'
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "நபரின் Primary Family Id. ஒரே Family Id உள்ள நபர்கள் ஒரு குடும்பத்தைப் பகிர்வார்கள்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr ""
 
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."
 msgstr "புகைப்படத்தை AI-க்கு அனுப்ப முடியவில்லை. மீண்டும் வாசிக்கவும், அல்லது Flow-வைச் சரிபார்க்க உங்கள் நிர்வாகியிடம் கேளுங்கள்."
@@ -25010,6 +25368,10 @@ msgstr "அறை கொள்ளளவைத் தாண்டிவிட்�
 msgid "The room of this booking asks no questions."
 msgstr "இந்த முன்பதிவின் அறை எந்தக் கேள்வியையும் கேட்பதில்லை."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr ""
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 msgid "The screening service that ran the check."
 msgstr "சரிபார்ப்பை நடத்திய சேவை."
@@ -25055,6 +25417,10 @@ msgstr "புதிய தளத்தின் அமைவு வழிகா
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "CCLI SongSelect இல் பாடலின் எண்."
+
+#. Description of the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+msgid "The stage of the latest step."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The starter web page How We Use AI tells your church in plain words how you use AI: AI is off unless you turn it on, only named staff use it, staff use a local model or give an AI app only what a task needs, AI does not write sermons or prayers for the pastor, and no AI talks to members or guests."
@@ -25719,6 +26085,9 @@ msgstr "இந்தத் தளத்தால் இன்னும் கு
 msgid "This site cannot send texts."
 msgstr "இந்தத் தளத்தால் குறுஞ்செய்திகளை அனுப்ப முடியாது."
 
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr ""
+
 msgid "This slide is not public"
 msgstr "இந்த ஸ்லைடு பொதுவானது அல்ல"
 
@@ -25749,6 +26118,10 @@ msgstr "இது பின்வருவனவற்றில் உள்ள 
 #, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "இந்த {0} வேறொரு சபைக்குச் சொந்தமானது."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Three Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event), <b>Transferred to another church</b> (when you confirm a member transfer out) and <b>Removed from membership</b> (when the leaders close a Discipline Case as Removed from Membership). Add your own on the Inactive Reason list."
+msgstr ""
 
 #. Option for the 'Repeat Day of Week' (Select) field in DocType 'Cit Event'
 msgid "Thursday"
@@ -26038,6 +26411,10 @@ msgstr "குழுவுக்கு வழக்கமான கூட்ட 
 msgid "To give the people who set up a room what they need, open the Room Booking, click <b>Print</b> and choose <b>Setup Sheet</b>. The sheet shows the room, the times, the purpose and the requester, the setup with its capacity and description, the setup notes, the equipment and the answers to the room's questions. Print it or click <b>Get PDF</b>."
 msgstr "அறையை அமைப்பவர்களுக்குத் தேவையானதைக் கொடுக்க, அறை முன்பதிவைத் திறந்து <b>அச்சிடு</b> என்பதைக் கிளிக் செய்து <b>அமைவுத் தாள்</b> என்பதைத் தேர்ந்தெடுக்கவும். தாள் அறை, நேரங்கள், நோக்கம் மற்றும் கோரியவர், கொள்ளளவு மற்றும் விளக்கத்துடன் அமைவு, அமைவுக் குறிப்புகள், உபகரணங்கள் மற்றும் அறையின் கேள்விகளுக்கான பதில்களைக் காட்டும். அதை அச்சிடவும் அல்லது <b>PDF பெறு</b> என்பதைக் கிளிக் செய்யவும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. To take it from a leader who holds one of these positions, end the position."
+msgstr ""
+
 #. Description of the Onboarding Step 'Email Configuration'
 msgid ""
 "To invite church members as portal users, the system needs to be able to send them a welcome email with login instructions. This requires an outgoing email account to be configured.\n"
@@ -26108,6 +26485,10 @@ msgstr "ஒரு விண்ணப்பத்தை அச்சிட, அ�
 
 msgid "To print the booklet, print double-sided and flip on the short edge. Keep the sheets in order, then fold the stack in half with the cover on the outside."
 msgstr "சிறு புத்தகத்தை அச்சிட, இருபுறமும் அச்சிட்டு குறுகிய விளிம்பில் புரட்டவும். தாள்களை வரிசையாக வைத்து, அட்டை வெளியே இருக்கும்படி அடுக்கை இரண்டாக மடிக்கவும்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "To receive the person back into membership later, ask the church office to set their Status to Active and add a Membership life event on their Person."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "To remove the people and families that one import added, for example after an import with wrong columns, do it soon, before people add attendance or gifts to the new records. You need the right to delete people and families, which a Church Manager has."
@@ -26360,10 +26741,6 @@ msgstr "பல சபைகளை இயக்குவது ஒவ்வொர
 msgid "Turns one shipped website page on or off."
 msgstr "அனுப்பப்பட்ட ஒரு இணையதளப் பக்கத்தை இயக்குகிறது அல்லது முடக்குகிறது."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "Two Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event) and <b>Transferred to another church</b> (when you confirm a member transfer out). Add your own on the Inactive Reason list."
-msgstr "இரண்டு செயலற்ற நிலைக்கான காரணங்கள் உங்களுக்காக அமைக்கப்பட்டுள்ளன, அவற்றை நீக்கவோ மறுபெயரிடவோ முடியாது: <b>காலமானவர்</b> (நீங்கள் மரண வாழ்க்கை நிகழ்வைச் சேர்க்கும்போது) மற்றும் <b>வேறொரு சபைக்கு மாற்றப்பட்டார்</b> (நீங்கள் வெளிச்செல்லும் உறுப்புரிமை மாற்றத்தை உறுதிசெய்யும்போது). செயலற்ற நிலைக்கான காரணப் பட்டியலில் உங்களுடையவற்றைச் சேர்க்கவும்."
-
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "விவரங்கள் தாவலில் உள்ள இரண்டு பெட்டிகள் பொதுமக்கள் என்ன காண்கிறார்கள் என்பதைக் கட்டுப்படுத்துகின்றன:"
@@ -26460,12 +26837,20 @@ msgstr "சமநிலையற்றது"
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "சேமித்த கூடுகையின் <b>செயல்கள்</b> கீழ் <b>செக்-இன் நிலையம்</b>, <b>அறையை முன்பதிவு செய்</b>, <b>புதிய சபை மடல்</b>, <b>அணிக்கு மின்னஞ்சல் அனுப்பு</b>, <b>காலித் தேவைகளை நிரப்பு</b> உள்ளன. <b>பார்</b> கீழ் <b>அணிக் கால அட்டவணை</b>, <b>பெயர்ப்பதிவுசெய்த உருப்படிகள்</b>, <b>பெயர்ப்பதிவுசெய்த நபர்கள்</b> அறிக்கைகள் உள்ளன. ஒவ்வொன்றும் அதைப் பயன்படுத்தக்கூடிய பயனர்களுக்கு மட்டுமே காட்டப்படும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr ""
+
 msgid "Under Budget"
 msgstr "வரவுசெலவுத் திட்டத்துக்குக் கீழ்"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Under each tick, a line says whether AI is in use now, so people can choose before anyone turns AI on."
 msgstr "ஒவ்வொரு டிக்கின் கீழும், AI இப்போது பயன்பாட்டில் உள்ளதா என்பதை ஒரு வரி சொல்கிறது, எனவே யாரும் AI-ஐ இயக்கும் முன்பே மக்கள் தேர்ந்தெடுக்கலாம்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
@@ -26578,12 +26963,14 @@ msgstr "வரவிருப்பவை"
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events"
 msgstr "வரவிருக்கும் கூடுகைகள்"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events (Days)"
 msgstr "வரவிருக்கும் கூடுகைகள் (நாட்கள்)"
@@ -26719,6 +27106,7 @@ msgstr "வேறொரு வீட்டாரில் வசிக்கு�
 #. Label of the use_recommended_list (Button) field in DocType 'Cit AI
 #. Settings'
 #. Label of the use_recommended_private_list (Button) field in DocType 'Cit AI
+#. Settings'
 msgid "Use the Recommended List"
 msgstr "பரிந்துரைக்கப்பட்ட பட்டியலைப் பயன்படுத்து"
 
@@ -27515,6 +27903,10 @@ msgstr "நுழைவாயில் தவறான தொகையை வச
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "நுழைவாயில் ஒரு கட்டணத்தை உறுதிசெய்யும்போது, நுழைவாயில் வசூலித்ததை Churchit ஆன்லைன் நன்கொடையுடன் ஒப்பிடும்:"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr ""
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -27580,6 +27972,10 @@ msgstr "நீங்கள் <b>வெளிச்செல்லல்</b> ம
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "இந்த வழியில் காணிக்கை செலுத்தும்போது, உங்கள் உறை எண் {0}-ஐ பணம் செலுத்தும் குறிப்பாகப் பயன்படுத்துங்கள்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people see this change on the Person, but not the case."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a family with a Primary Contact, Churchit fills in each blank role:<br>- The primary contact and their spouse are Adults.<br>- A son, daughter, stepchild or grandchild under the Adult Age is a Child.<br>- Any other member at or above the Adult Age is an Other Adult."
@@ -27726,6 +28122,10 @@ msgstr "யார் பயன்படுத்தலாம்"
 msgid "Who Is With You?"
 msgstr "உங்களுடன் இருப்பவர்கள் யார்?"
 
+#. Label of the present (Data) field in DocType 'Cit Discipline Step'
+msgid "Who Was There"
+msgstr ""
+
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
 #. (Section Break) field in DocType 'Cit AI Settings'
 msgid "Who can connect an AI app once MCP is open, and how to take that away."
@@ -27801,15 +28201,20 @@ msgid "Why a Church Manager released the person to someone a Pickup Restriction 
 msgstr "அழைத்துச் செல்லும் கட்டுப்பாடு குறிப்பிடும் ஒருவரிடம் நபரை ஒரு சபை மேலாளர் ஏன் ஒப்படைத்தார் என்பது."
 
 #. Description of a DocType
-msgid "Why a person is no longer active. Deceased is set by a Death life event, and Transferred to another church by a confirmed Member Transfer out. Those two cannot be deleted or renamed."
-msgstr "ஒரு நபர் ஏன் இனி செயலில் இல்லை. காலமானவர் என்பது மரண வாழ்க்கை நிகழ்வாலும், வேறொரு சபைக்கு மாற்றப்பட்டது என்பது உறுதிசெய்யப்பட்ட வெளிச்செல்லும் உறுப்பினர் மாற்றத்தாலும் அமைக்கப்படுகிறது. அந்த இரண்டையும் நீக்கவோ பெயர் மாற்றவோ முடியாது."
+msgid "Why a person is no longer active. Deceased is set by a Death life event, Transferred to another church by a confirmed Member Transfer out, and Removed from membership by a Discipline Case. Those three cannot be deleted or renamed."
+msgstr ""
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
-msgstr "இந்த நபர் ஏன் இனி செயலில் இல்லை. மரண வாழ்க்கை நிகழ்வு காலமானவர் என்பதையும், உறுதிசெய்யப்பட்ட வெளிச்செல்லும் உறுப்பினர் மாற்றம் வேறொரு சபைக்கு மாற்றப்பட்டது என்பதையும் அமைக்கும். செயலற்ற நிலைக்கான காரணம் பட்டியலில் உங்கள் சொந்தக் காரணங்களைச் சேர்க்கவும்."
+msgid "Why this person is no longer active. A Death life event sets Deceased, a confirmed Member Transfer out sets Transferred to another church, and a Discipline Case sets Removed from membership. Add your own reasons to the Inactive Reason list."
+msgstr ""
 
 msgid "Window (Days)"
 msgstr "கால அளவு (நாட்கள்)"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "With Witnesses"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "With branch churches, only the person's own church can add a block for them."
@@ -28385,17 +28790,12 @@ msgstr "உங்கள் குழந்தை உங்கள் வீட்
 
 #. Description of the Onboarding Step 'Church Information'
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"உங்கள் சபை விவரங்கள் சபை இணையதளத்திலும், கடிதத் தலைப்புகளிலும், அறிக்கைகளிலும் காட்டப்படும். 'My Church' என்ற மாதிரிப் பெயரை உங்கள் சபையின் பெயராக மாற்றவும். உங்கள் சின்னம், முகவரி, ஒரு சிறு விளக்கத்தைச் சேர்க்கவும்.\n"
-"\n"
-"அதைத் திறக்கப் பட்டியலில் உங்கள் சபையைக் கிளிக் செய்யவும். ஒவ்வொரு புலமும் என்ன பொருள் தருகிறது என்பதைக் காண, பக்கத்தின் மேலே மூன்று புள்ளிகள் உள்ள மெனுவைத் திறந்து சுற்றுலாவைத் தொடங்கு என்பதைக் கிளிக் செய்யவும்.\n"
-"\n"
-"சபை மேலாளர் அல்லது கணினி மேலாளர் மட்டுமே சபை விவரங்களை மாற்ற முடியும்."
 
 msgid "Your church does not use self check-in right now."
 msgstr "உங்கள் சபை இப்போது சுய செக்-இன் பயன்படுத்துவதில்லை."
@@ -28970,6 +29370,10 @@ msgid "{0} belongs to another church, so only that church can open a counseling 
 msgstr "{0} வேறொரு சபையைச் சேர்ந்தவர், எனவே அவருக்கான ஆலோசனை வழக்கை அந்தச் சபை மட்டுமே திறக்க முடியும்."
 
 #, python-brace-format
+msgid "{0} belongs to another church, so only that church can open a discipline case for them."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} belongs to another church, so only that church can open cards on it."
 msgstr "{0} வேறொரு சபையைச் சேர்ந்தது, எனவே அதில் அட்டைகளைத் திறக்கும் உரிமை அந்தச் சபைக்கு மட்டுமே உண்டு."
 
@@ -29314,6 +29718,10 @@ msgid "{0} is larger than {1} MB."
 msgstr "{0}, {1} MB-ஐ விடப் பெரியது."
 
 #, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} is listed twice. Please remove the duplicate {1}."
 msgstr "{0} இரண்டு முறை பட்டியலிடப்பட்டுள்ளது. நகலான {1}-ஐ நீக்கவும்."
 
@@ -29458,6 +29866,10 @@ msgid "{0} is shared by every church. Only someone who works across every church
 msgstr "{0} ஒவ்வொரு சபையாலும் பகிரப்படுகிறது. எல்லாச் சபைகளிலும் பணிபுரிபவர் மட்டுமே ஒன்றைச் சேர்க்கவோ மாற்றவோ நீக்கவோ முடியும்."
 
 #, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0} புதிய முதன்மைத் தொடர்பு ஆவார். குடும்பத்தின் பெயர் {1}-இலிருந்து {2} என மாற்றப்பட்டது, ஒவ்வோர் உறுப்பினரின் உறவும் இப்போது {0}-உடன் அவர்களின் உறவாகும்."
 
@@ -29546,6 +29958,10 @@ msgid "{0} needs these checks, cleared and current on {1}: {2}. {3} is missing {
 msgstr "{0}-க்கு இந்தச் சரிபார்ப்புகள் தகுதி பெற்றதாகவும் {1} அன்று தற்போதையதாகவும் தேவை: {2}. {3}-க்கு {4} இல்லை."
 
 #, python-brace-format
+msgid "{0} now belongs to another church, so only that church can remove them from membership."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} of 100 learned"
 msgstr "100-இல் {0} கற்றது"
 
@@ -29592,6 +30008,10 @@ msgstr "{0}, {1} அன்று"
 #, python-brace-format
 msgid "{0} open"
 msgstr "{0} திறந்துள்ளன"
+
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr ""
 
 #, python-brace-format
 msgid "{0} people"
@@ -29668,6 +30088,10 @@ msgstr "{0} {1}-ஐப் பயன்படுத்துகிறது, அ�
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0} உங்கள் வீட்டாரில் சேர்க்கப்பட்டார்."
+
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr ""
 
 #, python-brace-format
 msgid "{0} was not booked from {1} to {2}: the room is taken or cannot be booked."

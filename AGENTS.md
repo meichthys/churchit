@@ -447,7 +447,9 @@ Birthday Greeting and Anniversary Greeting do. Code that writes a spouse's anniv
 ## Roles
 
 Church User is the **portal member** role, with no desk access. Staff hold desk roles, bundled
-into Role Profiles in `fixtures/role_profile.json`:
+into Role Profiles in `fixtures/role_profile.json`. A member who also holds one narrow desk role
+(`member_access.NARROW_DESK_ROLES`: Church Check-In, Church Follow-up or Church Discipline) is still a
+portal member (see the member paragraphs below):
 
 | Role | Owns |
 | --- | --- |
@@ -457,7 +459,8 @@ into Role Profiles in `fixtures/role_profile.json`:
 | Church Finance | Collections, online donations, the payments and refunds of sign-ups and form responses, expenses, funds and transfers, budgets, statements, vendors, and their types. Edits Alms Requests and reads the giving figures on Person (permlevel 2). |
 | Church Check-In | The Check-In Station. Reads people, families and events. |
 | Church Follow-up | The Follow-up Cards assigned to it (`followup.has_card_permission`), and reads the cards it was assigned before. Reads connection cards and follow-up workflows. |
-| Church Manager | Everything, including settings |
+| Church Discipline | Discipline Cases, as the only role with rights on them, and reads people to pick the person (see "Church discipline"). It comes in its own Church Discipline profile, because Frappe rebuilds the roles of a user who has a profile from their profiles on each save, so a role added by hand drops off. The Pastor, Elder and Deacon positions give the profile to their holders. Its home page is the Discipline Case list. |
+| Church Manager | Everything, including settings, except Discipline Cases |
 
 Church Prayer Team has no desk access and is in no profile. Give it on its own to a member or staff
 user who prays for the requests: it reads Prayer Team and Whole Church requests.
@@ -476,12 +479,13 @@ names, photos and grades of one whole phone number's household, and the Events i
 to. `accounts.link_portal_user` adds no Person for a kiosk login.
 
 A new doctype gives its rights to Church Manager and to the role that owns its area, and read to
-Church Staff if staff look it up. Church Check-In and Church Follow-up do not hold Church Staff, so
-give them read on what their forms link to. `tests/test_role_hygiene.py` fails when a profile can
-fill in a form but cannot pick what one of its Link fields points at. It also fails when a profile
-reads a list whose default `filters` in `<doctype>_list.js` name a Link field whose target the
-profile cannot pick: the list checks the filter value and shows "Insufficient Permission" each time
-it opens. Reports and workspaces carry the same roles.
+Church Staff if staff look it up. Discipline Case is the one exception (see "Church discipline").
+Church Check-In and Church Follow-up do not hold Church Staff, so give them read on what their forms
+link to. `tests/test_role_hygiene.py` fails when a profile can fill in a form but cannot pick what
+one of its Link fields points at. It also fails when a profile reads a list whose default `filters`
+in `<doctype>_list.js` name a Link field whose target the profile cannot pick: the list checks the
+filter value and shows "Insufficient Permission" each time it opens. Reports and workspaces carry
+the same roles.
 
 A portal member reaches their own records through `if_owner` DocPerms, and their own Person
 through `cit_people/member_access.py`. That module also limits their Person edits to the
@@ -489,6 +493,17 @@ fields a member changes on My Details (`PERSONAL_DETAILS_EDITABLE`), and a praye
 to their own church. A member form
 must not link to Person (see the web form bullet in "Frappe behaviours worth knowing");
 `tests/test_portal_members.py` checks this.
+
+`is_portal_member` is a Website User, or a user whose desk roles are all in `NARROW_DESK_ROLES`,
+because a role profile makes a member a System User: the member validations
+(`refuse_member_edits_beyond_personal_details` and the others) still hold for them. The Person and
+Family validations step aside for an `ignore_permissions` save, the app's own, such as a visitor that
+a check-in volunteer adds, so never save either that way with values a member sent. The Person, Family
+and Group File permission hooks instead ask `is_member_only(doctype, user, ptype)`, true when only
+Church User gives the user that right, so a narrow role keeps what its own DocPerm gives (Check-In and
+Discipline read every Person). A question about the login itself, such as whose churches a link moves,
+asks `frappe.permissions.is_system_user`. A new desk profile without Church Staff adds its role to
+`NARROW_DESK_ROLES`; `test_role_hygiene` fails on one that does not.
 
 Staff also record Pledges and Event Sign-Ups for a member, so Church User also reads both
 without `if_owner`. `member_access.has_own_record_permission` and
@@ -1777,7 +1792,7 @@ JSON file you edit by hand, and gets before and after screenshots:
 1. On the dev site (`churchit.localhost`, which has the sample data), clear the saved filters and
    sort of the lists you change. Run `clear_list_filters_and_sort` in a console and commit.
 2. Pick one sample record for each form, and use the same records for both sets of shots.
-3. Take the before shots as `mary.johnson@example.com` with the run-churchit driver
+3. Take the before shots as `sarah.hebron@example.com` with the run-churchit driver
    (`.claude/skills/run-churchit/driver.py`). Take each page at 1440x1000 (`viewport 1440 1000`
    before `nav`) and again with `--device mobile` (390x844). Name them `<page>-desktop` and
    `<page>-mobile`.
@@ -2121,7 +2136,11 @@ sync fields.
 
 A relationship to someone in another household is one `Cit Person Relationship` row on the person who
 records it, never a mirror row: the other person sees it in Connections through the Person `links`
-entry on `person`. `CitPerson.validate_relationships` refuses the person themselves, a member of their
+entry on `person`. The Person form's Relatives field shows the reverse, worked out when the form loads
+and never stored: `CitPerson.relationships_recorded_by_others` turns each row round with
+`family_relations.INVERSE_ROLES` (a relation type it does not know shows the name only), and
+`household.get_relationships` rebases the roster onto the person with `get_rebased_roles`. Both read
+only what the reader may see. `CitPerson.validate_relationships` refuses the person themselves, a member of their
 own Family (the roster owns that) and, in a private directory, another church's person. After a
 merge `remove_repeated_relationships` drops the rows that name the kept person on their own record
 and repeats on others, and `remove_relationships_with` deletes every row that names a person when
@@ -2249,8 +2268,8 @@ An Adult adds a child on My Household through `member_access.add_household_child
 member adds a Person. It takes a first and last name, a birthday under People Settings' adult age
 and a gender, and nothing else. The child joins the Adult's Family and church as a Visitor with
 source Portal who shares nothing, `mark_as_child` makes the roster row Child and Son or Daughter,
-and the matcher opens Possible Duplicates. The insert sets `flags.from_household_page`, which
-`refuse_member_edits_beyond_personal_details` lets through. Do not set that flag anywhere else.
+and the matcher opens Possible Duplicates. The insert ignores permissions, which
+`refuse_member_edits_beyond_personal_details` lets through, as it does every save of the app's own.
 
 `CitPerson.birthday` is virtual: a value set on a save rewrites the first Birth life event
 (`sync_birthday`, before `sync_derived`). Read birthdays from `birth_month`, `birth_day` and
@@ -2267,12 +2286,15 @@ people with them, a walk-in at the Check-In Station, a portal sign-in) set all f
 The member directory (`portal.directory.get_directory`) lists only active people whose Membership is
 not Visitor or Contact (`cit_people.directory.directory_filters`), and sends the list only to a
 viewer who passes the same rule (`is_directory_member`), hidden or not; anyone else gets the status
-`not_member`. It sends only public photos. The Member Directory portal menu row's `enabled` follows
+`not_member`. It sends only public photos. A shared email, phone or address is the person's own,
+else their family's (`directory.get_shared_details`). The printed Church Directory falls back the
+same way (`with_home_contacts`) and prints the family's own phone, email and address on the family,
+leaving a member's own only when it differs. The Member Directory portal menu row's `enabled` follows
 `member_directory` (`sync_directory_menu_item`); do not set it by hand.
 
 `accounts.link_portal_user` (on_session_creation) sets `CitPerson.user` with `db_set` and then calls
-`sync_church_permission`, because the member guard refuses a member's change to Portal User. A
-Person it adds carries `flags.from_portal_login`, which `refuse_member_edits_beyond_personal_details`
+`sync_church_permission`, because the member guard refuses a member's change to Portal User. It
+inserts the Person it adds with `ignore_permissions`, which `refuse_member_edits_beyond_personal_details`
 lets through. Only an own primary email counts; a row with Shared From does not. A failure is logged
 and never stops the sign-in.
 
@@ -2334,9 +2356,9 @@ of their own groups (`member_access.has_group_file_permission`, `group_file_quer
 only a leader of the group adds one (`portal.groups.add_group_file` asks `require_leader`, and
 `CitGroupFile.validate` refuses a portal member who does not lead it, also under the app's
 `ignore_permissions`). Its file must be private and one the user can open. File's `before_insert` has
-written the content before a `doc_events` hook runs, so `make_group_files_private` refuses a public
-file instead of flipping the flag, and `CitGroupFile.validate` refuses a public URL, or a private file
-the user cannot open, that a save names. The Attach field is `attached_file`.
+written the content before a `doc_events` hook runs, so `refuse_public_files_of_private_records`
+refuses a public file instead of flipping the flag, and `CitGroupFile.validate` refuses a public URL,
+or a private file the user cannot open, that a save names. The Attach field is `attached_file`.
 
 Room requests (`portal.serving`, Book a Room in the portal menu) are members-only. The app saves a
 request under `in_web_form` (`portal.serving.member_rules`). `CitRoomBooking.set_portal_requester` sets
@@ -2821,6 +2843,54 @@ so praying does not move a request up the lists that sort by `modified`. `CitPra
 reads the count back with a lock, so a stale form cannot undo it. A desk save that adds a topic
 needs read on that request, because child tables skip User Permissions. Moderation uses only
 `approved_for_list` (permlevel 1), which Church Staff cannot set, also from the list Edit action.
+
+## Church discipline
+
+A Discipline Case (`cit_people/doctype/cit_discipline_case`) has one DocPerm, Church Discipline's,
+with no share, email or export right, and it keeps no Version rows. Church Manager and System Manager
+have no right on it, but a System Manager can give themselves the role and reads every ToDo, so an
+assignment shows them the case name and its comment. No leader opens or lists a case about
+themselves (`has_case_permission`, `case_query_conditions`). Keep it off the Person timeline
+(`history.py`) and out of `global_search_doctypes`, and add no report, card or chart over it for
+another role: each would show a case to people that the church did not choose. It is in `privacy.RECORDS_ABOUT_THE_PERSON`
+and in both AI lists (`private_doctypes.RECOMMENDED` and, through its Person link, the recommended
+Flow knowledge blocks); the `add_church_discipline` patch adds it to the lists of existing sites.
+
+Four other places would hand a case on, so each is closed. Frappe's setup wizard gives its first
+user every role, so the case module's `setup_wizard_complete` takes Church Discipline away again (a
+role profile gives it back on the save). A delete leaves a copy in Deleted Documents, which a System
+Manager reads and restores, so `on_trash` calls `merge.drop_deleted_document`. An attachment must be
+private (`member_access.PRIVATE_ATTACHMENTS`), because a public file opens for anyone with its URL.
+Frappe emails an @mention with no permission check, so `refuse_mentions_of_outsiders` (Comment
+validate) refuses a comment on a case that mentions a user who cannot open it.
+
+`stage` is the stage of the latest step (`CitDisciplineCase.set_stage`), so change it only through
+the steps. A save that changes `status` to Removed from Membership makes the person an inactive
+Contact with the Inactive Reason Removed from membership (`remove_person_from_membership`), as a
+confirmed Member Transfer out does. A leader may hold no write on Person, so it saves the Person
+with `ignore_permissions`, after it refuses a person whose church the leader cannot see. The same
+save ends the person's open positions that give a role profile, so a removed leader loses the role at
+once: a position whose end date is today has ended (`has_ended`).
+
+The role comes from positions (`cit_people/position_profiles.py`). A Position Type's `role_profile`
+(permlevel 1, written only by System Manager) goes to the login of each person who holds the position
+today, and leaves it when no position of theirs gives it. New sites and the `add_church_discipline`
+patch give Pastor, Elder and Deacon the Church Discipline profile (`STARTER_PROFILES`). A Person save
+syncs its login, the daily job and `after_migrate` sync every holder (`sync_all_role_profiles`), and a
+change to a type's profile syncs its holders. A profile that no position of the person gives, open or
+ended, stays as a System Manager set it. A user whose roles were given by hand (a member, the setup
+wizard's first user) gets the profile's roles, not the profile, because Frappe drops every role outside
+the profiles when a user gets a first profile, and keeps the roles of a user left with none.
+
+Only a System Manager changes a User's roles, so only a System Manager gives a login such a position.
+`refuse_giving_a_role_profile` (Person validate) refuses a save that starts one for a person with a
+login. `refuse_linking_a_holder` refuses a login for a holder: a link, Invite to Portal and a merge with
+a person who has a login. A sign-in does not link a Website User to a holder (`accounts.find_or_add_person`),
+because the office can change the person's email address first. A merge of Position Types moves the
+holders in SQL, past these checks, so `CitPositionType.before_rename` lets only a System Manager merge
+into a type that gives a profile. The validate check steps aside for
+`ignore_permissions` saves, so code that saves a Person that way must not take positions or a login from
+a request.
 
 ## Follow-up cards
 

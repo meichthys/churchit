@@ -173,6 +173,45 @@ class TestChurchDirectoryReport(FrappeTestCase):
 		for street in ("_Test Family Street", "_Test Away Street", "_Test Single Street"):
 			self.assertNotIn(street, html)
 
+	def test_people_print_their_own_phone_and_email_else_their_familys(self):
+		family = make_family("_Test Directory Landline", "_Test Landline Street")
+		family.append("phones", {"phone_number": "(202) 555-0140", "is_primary": 1})
+		family.append("emails", {"email_address": "_test.landline.home@example.com", "is_primary": 1})
+		family.save(ignore_permissions=True)
+		home = make_person("_Test", "Directory Home", family=family.name)
+		make_person(
+			"_Test",
+			"Directory Mobile",
+			family=family.name,
+			phones=[{"phone_number": "(202) 555-0141", "is_primary": 1}],
+		)
+
+		grouped = self.render()
+		self.assertEqual(grouped.count("(202) 555-0140"), 1, "the family's phone prints once, on the family")
+		self.assertEqual(grouped.count("_test.landline.home@example.com"), 1)
+		self.assertLess(grouped.index("(202) 555-0140"), grouped.index("_Test Directory Home"))
+		self.assertIn("<th>Phone</th><td>(202) 555-0141</td>", grouped)
+
+		flat = self.render(group_by_family="0")
+		self.assertEqual(flat.count("(202) 555-0140"), 1)
+		self.assertEqual(flat.count("_test.landline.home@example.com"), 2)
+		self.assertIn("<th>Phone</th><td>(202) 555-0141</td>", flat)
+		rows = {row["person"]: row for row in execute({"group_by_family": 0})[1]}
+		self.assertEqual(rows[home.name]["primary_phone"], "(202) 555-0140")
+
+		hidden = self.render(show_phone="0", show_email="0")
+		self.assertNotIn("(202) 555-0140", hidden)
+		self.assertNotIn("_test.landline.home@example.com", hidden)
+
+	def test_a_familys_address_prints_beside_its_photo(self):
+		family = make_family("_Test Directory Photo", "_Test Photo Street")
+		frappe.db.set_value("Cit Family", family.name, "photo", "/files/_test_directory_family.png")
+		make_person("_Test", "Directory Photo", family=family.name)
+
+		html = self.render(show_photos="1")
+
+		self.assertLess(html.index("_Test Photo Street"), html.index("/files/_test_directory_family.png"))
+
 	def test_hidden_people_are_left_out_everywhere(self):
 		family = make_family("_Test Hidden - Hal", "_Test Hidden Street")
 		born = [{"event_type": "Birth", "date": "1980-05-05"}]
@@ -241,7 +280,6 @@ class TestChurchDirectoryReport(FrappeTestCase):
 		)
 
 		html = self.render()
-		self.assertIn('<span class="member-relation">(Husband)</span>', html)
 		self.assertIn('<span class="member-relation">(Wife)</span>', html)
 		self.assertNotIn('class="member-relation"', self.render(show_relationships="0"))
 
@@ -380,6 +418,30 @@ class TestChurchDirectoryReport(FrappeTestCase):
 		self.assertNotIn(role, html)
 		self.assertIn(role, self.render(show_groups="1", show_group_members="1", show_group_roles="1"))
 
+	def test_group_names_are_printed_under_each_member_only_when_ticked(self):
+		ensure("Cit Group Status", {"status": "Inactive"})
+		singer = make_person("_Test Singer", "Groups")
+		make_group("_Test Directory Tenors", show_in_directory=1, members=[{"person": singer.name}])
+		make_group("_Test Directory Altos", show_in_directory=1, members=[{"person": singer.name}])
+		make_group("_Test Directory Recovery", members=[{"person": singer.name}])
+		make_group(
+			"_Test Directory Old Choir",
+			show_in_directory=1,
+			status="Inactive",
+			members=[{"person": singer.name}],
+		)
+
+		self.assertNotIn("_Test Directory Tenors", self.render())
+		for html in (
+			self.render(show_group_names="1"),
+			self.render(show_group_names="1", group_by_family="0"),
+		):
+			self.assertIn("<th>Groups</th><td>_Test Directory Altos, _Test Directory Tenors</td>", html)
+			self.assertNotIn(
+				"_Test Directory Recovery", html, "a group not shown in the directory stays private"
+			)
+			self.assertNotIn("_Test Directory Old Choir", html)
+
 	def test_group_members_are_listed_by_first_name(self):
 		people = [make_person(first, "Sorted") for first in ("_Test Zoe", "_Test Abe", "_Test Max")]
 		make_group(
@@ -474,6 +536,38 @@ class TestChurchDirectoryReport(FrappeTestCase):
 
 		self.assertIn("<td>_Test Held Role</td>", html)
 		self.assertNotIn("_Test Ended Role", html)
+
+	def test_positions_are_listed_with_their_holders_only_when_ticked(self):
+		usher = ensure("Cit Position Type", {"position": "_Test Usher"})
+		elder = ensure("Cit Position Type", {"position": "_Test Elder"})
+		vacant = ensure("Cit Position Type", {"position": "_Test Vacant Role"})
+		ended = {"position": vacant, "start_date": "2020-01-01", "end_date": "2021-12-31"}
+		held_twice = [{"position": usher, "start_date": "2020-01-01"}, {"position": usher}]
+		make_person("_Test Zoe", "Serving", positions=held_twice)
+		make_person("_Test Abe", "Serving", positions=[{"position": usher}, {"position": elder}, ended])
+		make_person("_Test Shy", "Serving", hide_from_directory=1, positions=[{"position": usher}])
+
+		self.assertNotIn('<table class="position-list">', self.render(show_roles="1"))
+		html = self.render(show_positions="1")
+		self.assertNotIn("<th>Positions</th>", html, "the rows under each person have their own option")
+		section = html[html.index('<div class="appendix-heading">Positions</div>') :]
+		self.assertRegex(section, r"<th>_Test Elder</th>\s*<td><div>_Test Abe Serving</div></td>")
+		self.assertRegex(
+			section,
+			r"<th>_Test Usher</th>\s*<td><div>_Test Abe Serving</div><div>_Test Zoe Serving</div></td>",
+		)
+		self.assertLess(section.index("_Test Elder"), section.index("_Test Usher"))
+		self.assertNotIn("_Test Vacant Role", section)
+
+	def test_the_position_list_follows_the_people_options(self):
+		ensure("Cit Member Status", {"status": "Inactive"})
+		greeter = ensure("Cit Position Type", {"position": "_Test Greeter"})
+		make_person(
+			"_Test Lapsed", "Greeter", membership_status="Inactive", positions=[{"position": greeter}]
+		)
+
+		self.assertIn("<th>_Test Greeter</th>", self.render(show_positions="1"))
+		self.assertNotIn("_Test Greeter", self.render(show_positions="1", hide_non_active="1"))
 
 	def test_record_values_are_escaped(self):
 		self.set_church_value("church_name", 'Saint "Mary" </style><script>x()</script>')

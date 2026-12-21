@@ -35,6 +35,27 @@
 		};
 	}
 
+	// Frappe translates a recent list's name with its bold tags, which no translation matches,
+	// so the search bar offers "Cit Family List". Its value holds the translated name.
+	if (search.get_recent_pages) {
+		const get_recent_pages = search.get_recent_pages.bind(search);
+		const VIEWS = ["List", "Tree", "Workspaces", "query-report"];
+		search.get_recent_pages = function (keywords) {
+			const items = get_recent_pages(keywords) || [];
+			items.forEach((item) => {
+				const route = item.route || [];
+				if (!VIEWS.includes(route[0]) || !route[1]) return;
+
+				const name = __(route[1]);
+				const bold = route[1].bold();
+				if (name !== route[1] && item.label.startsWith(bold)) {
+					item.label = name.bold() + item.label.slice(bold.length);
+				}
+			});
+			return items;
+		};
+	}
+
 	// A churchit sidebar label that differs from its target is a name the search bar does not know.
 	const links = [];
 	const targets = {};

@@ -5,7 +5,7 @@
 """Drive a churchit site in headless Chromium with commands read from stdin.
 
 	uv run .claude/skills/run-churchit/driver.py <<'EOF'
-	login mary.johnson@example.com
+	login sarah.hebron@example.com
 	nav /desk/rolodex?view=people
 	shot rolodex
 	errors

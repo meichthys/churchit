@@ -7,10 +7,11 @@ import frappe
 from frappe import _
 from frappe.model.document import Document
 
-# Set by a Death life event and by a confirmed Member Transfer out.
+# Set by a Death life event, a confirmed Member Transfer out and a Discipline Case that removes the person.
 DECEASED = "Deceased"
 TRANSFERRED = "Transferred to another church"
-SET_AUTOMATICALLY = (DECEASED, TRANSFERRED)
+REMOVED = "Removed from membership"
+SET_AUTOMATICALLY = (DECEASED, TRANSFERRED, REMOVED)
 
 
 class CitInactiveReason(Document):

@@ -56,6 +56,7 @@ from churchit.cit_people.doctype.cit_position_type.cit_position_type import (
 )
 from churchit.cit_people.doctype.cit_skill.cit_skill import create_spiritual_gifts
 from churchit.cit_people.membership import MEMBER_STATUSES, MEMBERSHIP_TYPES
+from churchit.cit_people.position_profiles import STARTER_PROFILES
 from churchit.cit_prayers.doctype.cit_prayer_request.cit_prayer_request import (
 	create_new_prayer_request_notifications,
 )
@@ -67,6 +68,7 @@ from churchit.cit_website.palette import COLOR_ROLES, PALETTES, THEME_COLOR_FIEL
 
 # We define this here so we can import it from sample_data
 DEFAULT_CHURCH_NAME = "My Church"
+DEFAULT_CHURCH_ABBREVIATION = "MC"
 WEBSITE_THEME = "Churchit"
 CHURCH_LOGO = "/assets/churchit/media/church_logo.png"
 CHURCH_FAVICON = "/assets/churchit/icons/favicon.ico"
@@ -299,7 +301,7 @@ def _create_default_church():
 		{
 			"doctype": "Cit Church",
 			"church_name": DEFAULT_CHURCH_NAME,
-			"abbreviation": "MC",
+			"abbreviation": DEFAULT_CHURCH_ABBREVIATION,
 			"publish": 1,
 		}
 	).insert(ignore_permissions=True)
@@ -357,8 +359,19 @@ def _create_event_attendance_types():
 
 
 def _create_position_types():
+	"""The common positions. The pastor, the elders and the deacons open Discipline Cases (`STARTER_PROFILES`)."""
 	for position in ("Pastor", "Elder", "Deacon", "Secretary", "Treasurer"):
-		_insert_if_missing("Cit Position Type", {"position": position}, position=position)
+		if frappe.db.exists("Cit Position Type", position):
+			continue
+		doc = frappe.get_doc(
+			{
+				"doctype": "Cit Position Type",
+				"position": position,
+				"role_profile": STARTER_PROFILES.get(position),
+			}
+		)
+		doc.flags.ignore_links = True  # install imports the role profiles after this hook
+		doc.insert(ignore_permissions=True)
 
 
 def _create_payment_types():

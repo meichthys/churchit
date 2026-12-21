@@ -46,6 +46,8 @@ NEVER_TO_AI = (
 	"Cit Collection",
 	"Cit Counseling Case",
 	"Cit Counseling Session",
+	"Cit Discipline Case",
+	"Cit Discipline Step",
 	"Cit Donation",
 	"Cit Event Check-In",
 	"Cit Giving Statement",

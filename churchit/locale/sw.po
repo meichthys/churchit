@@ -691,6 +691,10 @@ msgstr "- <b>Ingiza faili za nyimbo</b>: katika orodha ya nyimbo, bofya <b>Ingiz
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>Imeingizwa kutoka</b> na <b>ID ya mtu</b>: jina la mfumo na ID ya mtoaji kutoka kwenye Uingizaji wa watu. Acha Imeingizwa kutoka wazi ulipoingiza watu kutoka kwenye lahajedwali."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr "- <b>Katika kaya</b>: kila mwanafamilia mwingine, pamoja na uhusiano wake na mtu huyu, kutoka kwenye mahusiano katika jedwali la Wanafamilia la Familia.<br>- <b>Yaliyorekodiwa kwa watu wengine</b>: kila mtu anayerekodi uhusiano na mtu huyu, ukigeuzwa. Noah akimrekodi Martha kuwa Bibi yake, Martha anamwona Noah kuwa Mjukuu wake."
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
 msgstr "- <b>Si amilifu</b>: kanisa halimdhamini tena mmisionari huyu. Rekodi hubaki kwa ajili ya historia yako, lakini huachwa nje ya Saraka ya kanisa, ukurasa wa Misheni wa tovuti na ramani yake, na Mmisionari wa wiki wa kijarida."
@@ -980,6 +984,10 @@ msgstr "- <b>Namba ya simu</b>: ukihifadhi, Churchit huandika kila namba kwa nji
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "- <b>Ahadi</b> na <b>Taarifa za michango</b>: kile mshirika aliahidi kutoa na alichokwisha kutoa, na taarifa za kila mwaka za kuchapisha (tazama <a href=\"/desk/manual%3A-finances\">Mwongozo: Fedha</a>)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>Position List</b>: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed."
+msgstr "- <b>Orodha ya nafasi</b>: nafasi za kanisa, kama Mzee wa kanisa au Mweka hazina, pamoja na watu wanaoshikilia kila moja leo. Nafasi ambayo hakuna mtu aliye kwenye saraka anayeishikilia haiorodheshwi."
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>Prayer For</b>: the person that the request is for. Leave it blank for a general request, such as peace in the church. To pray for another kind of record, such as a Missionary, a Family or a Group, change <b>Prayer For Type</b> first."
 msgstr "- <b>Anayeombewa</b>: mtu ambaye hitaji ni kwa ajili yake. Iache tupu kwa hitaji la jumla, kama vile amani kanisani. Ili kuombea aina nyingine ya rekodi, kama vile Mmisionari, Familia au Kikundi, badilisha <b>Aina ya anayeombewa</b> kwanza."
@@ -1173,8 +1181,8 @@ msgid "- <b>Show Email in the Member Directory</b>, and the same boxes for Phone
 msgstr "- <b>Onyesha barua pepe kwenye Saraka ya washirika</b>, na visanduku hivyo hivyo vya Simu, Anwani na Siku ya kuzaliwa, huamua kile ambacho washirika wengine wanaona katika saraka ya lango la washirika. Watu wapya huanza na machaguo yaliyo katika Mipangilio ya watu (<b>Watu wapya waonyeshe barua pepe yao</b> na mengine): barua pepe, simu na siku ya kuzaliwa huonyeshwa, anwani hufichwa. Watu walioongezwa kutoka kwenye kadi au kwa kuingia kwa mara ya kwanza kwenye lango hawashiriki chochote hadi watakapochagua. Washirika hubadilisha machaguo haya wenyewe katika lango la washirika."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- <b>Show in Directory</b>: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked."
-msgstr "- <b>Onyesha kwenye saraka</b>: huorodhesha wanakikundi wa kikundi katika Saraka ya kanisa iliyochapishwa, chaguo zake za Orodha ya vikundi na Wanakikundi zikiwa zimeteuliwa."
+msgid "- <b>Show in Directory</b>: lets the printed Church Directory name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private."
+msgstr "- <b>Onyesha kwenye saraka</b>: huruhusu Saraka ya kanisa iliyochapishwa kuwataja wanakikundi. Huorodheshwa chini ya kikundi chaguo zake za Orodha ya vikundi na Wanakikundi zikiwa zimeteuliwa, na kikundi hutajwa chini ya kila mwanakikundi chaguo lake la Majina ya vikundi likiwa limeteuliwa. Kiache bila kuteuliwa kwa kikundi ambacho wanakikundi wake wanapaswa kubaki siri."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the module that you are in. The pages you use every day are at the top, and the others are in folders."
@@ -1517,6 +1525,10 @@ msgstr "- Mtoaji aliyejiondoa kwenye barua pepe zote hapati barua pepe ya taarif
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- Ujumbe mkubwa unaweza kuchukua muda. Ikiwa bado unatumwa baada ya muda unaoruhusiwa, huendelea wenyewe baada ya takriban dakika 15."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A leader never sees a case about themselves."
+msgstr "- Kiongozi kamwe haoni kesi inayomhusu yeye mwenyewe."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- Mshirika anaweza kujichagua yeye mwenyewe tu na watoto anaoruhusiwa kuwahariri. Ili kumruhusu Mtu mzima pia kuwachagua watu wazima wengine wa kaya, teua <b>Watu wazima wanaweza kuthibitisha kuwasili mapema kwa watu wazima wengine wa kaya yao</b> katika Mipangilio ya kuwasili."
@@ -1545,6 +1557,10 @@ msgstr "- Kifungu kinabaki na kikundi chake kikundi kinapofutwa, lakini hakionye
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
 msgstr "- Mtu anaweza kunakili na kubandika data za kanisa kwenye zana yoyote ya AI. Sera ya kanisa lako pekee ndiyo inazuia hili."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A person who shares their email, phone or address but has none of their own shows the family's instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
+msgstr "- Mtu anayeshiriki barua pepe, simu au anwani yake lakini hana yake mwenyewe huonyesha ya familia badala yake, kutoka <b>Simu na barua pepe ya kaya</b> na <b>Anwani ya nyumbani</b> ya familia."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person with an API key, an OAuth token or a signed-in session can read and write through the REST API and Frappe's command line tool, whether AI is on or not. While AI is off, also untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>, so that no new app can register itself."
 msgstr "- Mtu mwenye ufunguo wa API, tokeni ya OAuth au kipindi cha kuingia anaweza kusoma na kuandika kupitia REST API na zana ya mstari wa amri ya Frappe, AI ikiwa imewashwa au la. Wakati AI imezimwa, pia ondoa uteuzi wa <b>Enable Dynamic Client Registration</b> katika <b>OAuth Settings</b>, ili programu mpya isiweze kujisajili yenyewe."
@@ -1556,6 +1572,10 @@ msgstr "- Ziara ya mwisho iliyokamilika ya mtu huonekana kama <b>Alitembelewa ma
 #. Paragraph text in the Manual: People Workspace
 msgid "- A person's notes show in the Activity list at the bottom of their form, on the day each note records. Tick <b>Pinned</b> to keep a note at the top."
 msgstr "- Madokezo ya mtu huonekana katika orodha ya Historia ya rekodi chini ya fomu yake, katika siku ambayo kila dokezo linarekodi. Teua <b>Limebandikwa juu</b> ili kuweka dokezo juu."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgstr "- Aina ya nafasi inaweza kutoa <b>Wasifu wa majukumu</b> kwa akaunti ya kila mtu anayeishika, wakati nafasi iko wazi. Aina za Pastor, Elder na Deacon hutoa Church Discipline (tazama Nidhamu ya kanisa). Msimamizi wa mfumo pekee ndiye anayeweza kuweka Wasifu wa majukumu, au kumpa mtu mwenye akaunti nafasi ya aina hiyo."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A record with <b>Shared with All Churches</b> ticked, such as a sermon, appears on the pages of every church. The <a href=\"/desk/manual%3A-foundations\">Foundations manual</a> explains sharing."
@@ -1738,6 +1758,10 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit hutengeneza mara za kwanza za shughuli muda mfupi baada ya kuhifadhi kiolezo. Kila siku, hutengeneza zinazofuata mapema, kwa idadi ya wiki iliyo katika <b>Unda wiki ngapi mbele</b> (8 mwanzoni), ili zionekane kwenye kalenda mapema."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr "- Churchit hukataa maoni yanayomtaja kwa @ mtumiaji asiyeweza kufungua kesi hiyo. Hata hivyo Msimamizi wa mfumo bado huona kila kazi iliyokabidhiwa ya kesi katika orodha ya ToDo, pamoja na maoni yake."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes the names except the last name, the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
 msgstr "- Churchit huondoa majina isipokuwa jina la ukoo, barua pepe, simu, anwani, barua, picha, madokezo ya kitabibu, mtu wa kuwasiliana naye wakati wa dharura, mizio, kumbukumbu ya ndoa, ujuzi, sehemu za kanisa, akaunti ya lango na ID iliyoingizwa. Mtu huyo hufichwa kwenye saraka, na akaunti yake ya lango huzimwa."
 
@@ -1788,6 +1812,10 @@ msgstr "- Kila familia ni ingizo moja, pamoja na picha yake na majina. Barua pep
 #. Paragraph text in the Manual: People Workspace
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- Kila mtu aliyeingizwa ana Chanzo Uingizaji, na Imeingizwa kutoka na ID iliyoingizwa huonyesha alikotoka."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr "- Fomu ya Mtu ya kila mshirika huonyesha wengine ni nini kwake, kama Baba kwa mwana wa mtu mkuu wa mawasiliano (tazama Mahusiano na kaya nyingine)."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Each night, Churchit writes this week and counts last week again, so a late check-in or a late collection still counts. Members, groups and serving are counted on the day the record is written."
@@ -2049,6 +2077,10 @@ msgstr "- Chapisha na utume kwa posta taarifa zisizo na anwani ya barua pepe. Ik
 msgid "- Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on event sign-ups are removed, also on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name."
 msgstr "- Rekodi zinazomhusu mtu huyo hupoteza historia, maoni na viambatisho vyake: ukaguzi wa historia, mahitaji ya utunzaji, kesi za ushauri nasaha, taarifa za michango, zamu za kuhudumu na nyinginezo. Madokezo ya mtu yanayomhusu, Kadi zake za mawasiliano, Majibu yake ya fomu, maombi ya kujiunga na vikundi na Mazuio ya kumchukua mtoto yanayomlinda hufutwa. Kadi zake za ufuatiliaji zilizo wazi hufungwa. Majibu yake na taarifa alizoandika kwenye usajili wa shughuli huondolewa, pia kwenye usajili wa wageni uliofanywa kwa mojawapo ya anwani zake za barua pepe. Jinsia yake inakuwa Haijulikani, na jina la familia hupoteza jina lake la kwanza."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- Remove Personal Data keeps the case but deletes its comments and attachments."
+msgstr "- Ondoa data binafsi huacha kesi, lakini hufuta maoni na viambatisho vyake."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Reports for a date range include all of the last day, so a gift at 11:59 PM on the last day counts."
 msgstr "- Ripoti za kipindi cha tarehe hujumuisha siku nzima ya mwisho, kwa hiyo mchango wa saa 23:59 siku ya mwisho huhesabiwa."
@@ -2258,8 +2290,8 @@ msgid "- The portal login moves to the kept record when it has none. The kept pe
 msgstr "- Akaunti ya lango huhamia kwenye rekodi inayobaki ikiwa haina akaunti. Mtu anayebaki hubaki katika familia yake mwenyewe, au hujiunga na familia ya rekodi inayoondolewa ikiwa hana familia."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- Mtu mkuu wa mawasiliano na mwenzi wake wa ndoa huitwa Mume na Mke kutoka sehemu ya Mwenzi wa ndoa ya rekodi ya Mtu. Mwenzi wa ndoa wa mwanafamilia asiye na uhusiano hupata uhusiano kutoka kwa mwanafamilia huyo, kama vile Mkwe kwa mke wa mwana."
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The public church calendar shows the rooms of an Event's approved bookings."
@@ -2421,6 +2453,10 @@ msgstr "- Tumia, Tumia aina, Tumia uharaka na Andaa rasimu ya barua pepe vinajaz
 msgid "- When <b>Email Before a Planned Visit</b> is on under Reminders in <b>People Settings</b>, a Planned or Scheduled visit emails the visitor and the Church Managers before the visit. <b>Days Before the Visit</b> sets when (1 day at first)."
 msgstr "- <b>Tuma barua pepe kabla ya ziara iliyopangwa</b> ikiwa imewashwa chini ya Vikumbusho katika <b>Mipangilio ya watu</b>, ziara yenye hali Imepangwa au Imeratibiwa hutuma barua pepe kwa anayefanya ziara na kwa Wasimamizi wa kanisa kabla ya ziara. <b>Siku kabla ya ziara</b> huweka ni lini (siku 1 mwanzoni)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- When AI is turned on (see <a href=\"/desk/manual%3A-foundations\">AI and your church's data</a>), Churchit's AI features send cases only to a local or zero retention model, and Flow knowledge does not read them."
+msgstr "- AI inapowashwa (tazama <a href=\"/desk/manual%3A-foundations\">AI na data ya kanisa lako</a>), vipengele vya AI vya Churchit hutuma kesi kwa modeli ya ndani au isiyohifadhi data pekee, na maarifa ya Flow hayazisomi."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- When a form asks for an Event, such as a Bulletin or a Collection, the list shows the events from today on first, then the past ones."
 msgstr "- Fomu inapoomba Shughuli, kama Kijarida au Makusanyo, orodha huonyesha kwanza shughuli kuanzia leo na kuendelea, kisha zilizopita."
@@ -2498,8 +2534,8 @@ msgid "- When you add or change an address, Churchit sends the address text, nev
 msgstr "- Unapoongeza au kubadilisha anwani, Churchit hutuma maandishi ya anwani, kamwe si jina, kwa huduma ya utafutaji ya OpenStreetMap, na hujaza mahali ilipo ndani ya sekunde chache. Ikiwa huduma hiyo haiwezi kuipata anwani, haiko kwenye ramani: isahihishe na uhifadhi tena."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- Unapobadilisha Mtu mkuu wa mawasiliano, familia hupewa jina jipya, na kila uhusiano hubadilika kuwa uhusiano na mtu mkuu wa mawasiliano mpya. Uhusiano ambao Churchit haiwezi kuutambua hufutwa, na ujumbe hutaja wanafamilia wa kuwekewa uhusiano kwa mkono."
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you give a Married person a spouse, the spouse is linked back as Married and gets the same Wedding life event, with its date, location and officiant. The couple shares one family: if only one has a family, the other joins it. If neither has one, Churchit makes a family named after the person you save."
@@ -2548,6 +2584,10 @@ msgstr "- Inahitaji ufuatiliaji ikiwa imeteuliwa, <b>Ratibu ufuatiliaji</b> kwen
 #. Paragraph text in the Manual: People Workspace
 msgid "- With more than one church, a family belongs to the church of its Primary Contact."
 msgstr "- Kukiwa na kanisa zaidi ya moja, familia ni ya kanisa la Mtu wake mkuu wa mawasiliano."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- With more than one church, leaders see only the cases of their own churches, and only the person's church can open a case for them."
+msgstr "- Ikiwa kuna kanisa zaidi ya moja, viongozi huona kesi za makanisa yao wenyewe pekee, na ni kanisa la mtu huyo pekee linaloweza kufungua kesi kwa ajili yake."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- With more than one church, the Calendar of a church with published branch churches offers <b>Include branch churches</b>."
@@ -2727,6 +2767,10 @@ msgstr "1. Ongeza Mtumiaji kwa ajili ya kifaa cha skrini ya kujihudumia, mwenye 
 msgid "1. Add a row and fill in the <b>Date Received</b>."
 msgstr "1. Ongeza safu mlalo na ujaze <b>Tarehe ya kupokelewa</b>."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Add a row to <b>Steps</b> for each meeting with the person: the <b>Date</b>, the <b>Stage</b> and <b>Who Was There</b>.<br>2. Open the row to write the <b>Notes</b>.<br>3. Save. The case shows the <b>Stage</b> of its latest step."
+msgstr "1. Ongeza safu kwenye <b>Hatua</b> kwa kila mkutano na mtu huyo: <b>Tarehe</b>, <b>Awamu</b> na <b>Waliokuwepo</b>.<br>2. Fungua safu hiyo kuandika <b>Madokezo</b>.<br>3. Hifadhi. Kesi inaonyesha <b>Awamu</b> ya hatua yake ya mwisho."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Add an Alms Request with the <b>Recipient</b> (a person or a family), the <b>Amount</b> and the need. With more than one church, the <b>Requester</b> must be a person of your church."
 msgstr "1. Ongeza Ombi la msaada wa kifedha lenye <b>Mpokeaji</b> (mtu au familia), <b>Kiasi</b> na hitaji lenyewe. Ikiwa kuna kanisa zaidi ya moja, <b>Mwombaji</b> lazima awe mtu wa kanisa lako."
@@ -2824,8 +2868,8 @@ msgid "1. Open <b>Care Requests</b> and click <b>Add Care Request</b>.<br>2. Pic
 msgstr "1. Fungua <b>Mahitaji ya utunzaji</b> na ubofye <b>Ongeza hitaji la utunzaji</b>.<br>2. Chagua <b>Mtu</b> ambaye hitaji ni kwa ajili yake. <b>Mtunzaji</b> hujazwa kutoka kwenye Mgawo wake wa mtunzaji (tazama hapa chini). Unaweza kumbadilisha.<br>3. Chagua <b>Aina</b>, kama Chakula au Ziara ya hospitalini, na <b>Uharaka</b>. Unaweza kuongeza Aina zaidi za hitaji la utunzaji.<br>4. Eleza hitaji na uhifadhi."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
-msgstr "1. Fungua <b>Saraka ya kanisa</b> katika upau wa kando wa Watu.<br>2. Chagua machaguo (tazama hapa chini). Onyesho la kukagua husasishwa baada ya kila chaguo.<br>3. Bofya <b>Chapisha saraka</b> ili kufungua saraka kama PDF, na uichapishe kutoka hapo."
+msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
+msgstr "1. Fungua <b>Saraka ya kanisa</b> katika upau wa kando wa Watu.<br>2. Chagua machaguo (tazama hapa chini). Elekeza kielekezi kwenye chaguo ili kuona kinachofanya. Onyesho la kukagua husasishwa baada ya kila chaguo.<br>3. Bofya <b>Chapisha saraka</b> ili kufungua saraka kama PDF, na uichapishe kutoka hapo."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open <b>Church Emails</b> and click <b>Add Church Email</b>. You can also open a <a href=\"/desk/manual%3A-people\">Group</a> and click <b>Actions</b>, then <b>Send Church Email</b>, or tick people in the <a href=\"/desk/manual%3A-people\">Person</a> list and click <b>Actions</b>, then <b>New Church Email</b>."
@@ -2846,6 +2890,10 @@ msgstr "1. Fungua <b>Uhakiki wa taarifa za mawasiliano</b> katika folda ya Data,
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Customize Form</b> and choose Person or Family.<br>2. Find the row <b>Church Fields</b> at the end of the fields table, and add the new field below it. Do not tick <b>Mandatory</b>: Churchit adds people from cards, imports and the member portal without church fields.<br>3. To show a Person field only to Church Managers, Church People Editors and check-in users, set its <b>Perm Level</b> to 1. Do not set a Perm Level on a Family field: nobody could see it.<br>4. Click <b>Update</b>."
 msgstr "1. Fungua <b>Customize Form</b> na uchague Person au Family.<br>2. Tafuta safu mlalo ya <b>Sehemu za kanisa</b> mwishoni mwa jedwali la sehemu, na uongeze sehemu mpya chini yake. Usiteue <b>Mandatory</b>: Churchit huongeza watu kutoka kwenye kadi, uingizaji na lango la washirika bila sehemu za kanisa.<br>3. Ili kuonyesha sehemu ya Mtu kwa Wasimamizi wa kanisa, Wahariri wa watu wa kanisa na watumiaji wa kuwasili tu, weka <b>Perm Level</b> yake kuwa 1. Usiweke Perm Level kwenye sehemu ya Familia: hakuna mtu ambaye angeweza kuiona.<br>4. Bofya <b>Update</b>."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>Add Discipline Case</b>.<br>2. Pick the <b>Person</b>.<br>3. In <b>Summary</b>, write the concern in a few factual words.<br>4. Save."
+msgstr "1. Fungua <b>Kesi za nidhamu</b> (katika folda ya Uanachama) na ubofye <b>Ongeza kesi ya nidhamu</b>.<br>2. Chagua <b>Mtu</b>.<br>3. Katika <b>Muhtasari</b>, andika jambo linalohusika kwa maneno machache ya ukweli.<br>4. Hifadhi."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it is not at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -2978,6 +3026,10 @@ msgstr "1. Hifadhi orodha mahiri kwa kila hatua, kwa mfano orodha ya watu ambao 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Set <b>DocType</b> to the record to send, such as Person or Connection Card, and <b>Doc Event</b> to when it goes, such as after_insert for a new record."
 msgstr "1. Weka <b>DocType</b> kuwa rekodi ya kutuma, k.m. Mtu au Kadi ya mawasiliano, na <b>Doc Event</b> kuwa wakati inapotumwa, k.m. after_insert kwa rekodi mpya."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Set the <b>Status</b>: <b>Restored</b> when the person repents, <b>Removed from Membership</b> when the church removes them, or <b>Closed</b> when the case ends in another way.<br>2. Fill in the <b>End Date</b>.<br>3. Save."
+msgstr "1. Weka <b>Hali</b>: <b>Amerejeshwa</b> mtu anapotubu, <b>Ameondolewa kwenye uanachama</b> kanisa linapomwondoa, au <b>Imefungwa</b> kesi inapoisha kwa njia nyingine.<br>2. Jaza <b>Tarehe ya kuisha</b>.<br>3. Hifadhi."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.<br>2. Click <b>Open</b> beside a task. A new task opens in a new tab, filled in and not saved.<br>3. Check it, change what you want and save. Then assign it to a person (see Tasks)."
@@ -3587,8 +3639,8 @@ msgid "<b>Churches in the EU or the UK.</b> Church records can show religious be
 msgstr "<b>Makanisa yaliyo katika Umoja wa Ulaya (EU) au Uingereza.</b> Rekodi za kanisa zinaweza kuonyesha imani ya kidini, ambayo sheria inailinda kwa uangalifu wa ziada. Saini DPA ya mtoa huduma kabla ya kutuma data binafsi, na umuulize mshauri wako wa ulinzi wa data kama unahitaji kwanza tathmini ya athari za ulinzi wa data (DPIA)."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each person's primary phone and email.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
-msgstr "<b>Maelezo ya mawasiliano</b> (zote zimewashwa mwanzoni)<br>- <b>Namba za simu</b> na <b>Barua pepe</b>: simu kuu na barua pepe kuu ya kila mtu.<br>- <b>Anwani</b>: anwani kuu ya kila familia. Mwanafamilia ambaye anwani yake kuu ni tofauti huionyesha chini ya jina lake."
+msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. A member whose own primary phone or email differs shows it under their name.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
+msgstr "<b>Maelezo ya mawasiliano</b> (zote zimewashwa mwanzoni)<br>- <b>Namba za simu</b> na <b>Barua pepe</b>: simu kuu na barua pepe kuu ya kila familia, kutoka Simu na barua pepe ya kaya ya familia. Mwanafamilia ambaye simu yake kuu au barua pepe yake kuu ni tofauti huionyesha chini ya jina lake.<br>- <b>Anwani</b>: anwani kuu ya kila familia. Mwanafamilia ambaye anwani yake kuu ni tofauti huionyesha chini ya jina lake."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<b>Copy</b> puts an answer on the clipboard. The AI does not write a sermon or a prayer. Where Christian traditions differ, the questions show the main views fairly, and the AI adds no teaching that the sermon does not give. Verse text in an answer comes from your church's free default translation, never from the AI. Read each answer against your own teaching."
@@ -3669,6 +3721,10 @@ msgstr "<b>Wageni na Mtu wao.</b> Usajili wa mgeni hauna Mtu mwanzoni. Muda mfup
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>Idadi ya waliohudhuria</b> ni idadi ya watu walio chumbani, wawe wametajwa kwa majina au la (tazama Idadi ya waliohudhuria chini ya Kituo cha kuwasili)."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr "<b>Taarifa za kaya.</b> Chini ya kila jedwali, fomu inaonyesha barua pepe, simu na anwani za Familia ya mtu huyo, pamoja na kiungo kwenda kwake. Zibadilishe kwenye Familia. Mtu asiye na anwani yake mwenyewe hutumia anwani ya kaya: saraka, Kadi za watu, lebo za barua, kadi za uhakiki wa taarifa za mawasiliano na <b>Member Profile Card</b> huionyesha."
 
 #. Paragraph text in the Help Workspace
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -3783,8 +3839,8 @@ msgid "<b>Shared emails and phones.</b> When two people really use the same emai
 msgstr "<b>Barua pepe na simu zinazoshirikiwa.</b> Watu wawili wanapotumia kweli barua pepe au simu moja, kama barua pepe ya pamoja ya wanandoa au mtoto anayetumia simu ya mzazi, iweke kwa wote wawili. Acha <b>Imeshirikiwa kutoka</b> tupu kwenye safu mlalo ya mmiliki, kwa kawaida mtu anayeitumia kuingia kwenye lango la washirika. Kwenye safu mlalo ya kila mtu mwingine, weka Imeshirikiwa kutoka kuwa mmiliki. Familia inaweza kutumia barua pepe au simu ya mshirika bila Imeshirikiwa kutoka."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
-msgstr "<b>Onyesha</b><br>- <b>Picha</b>: inaonyesha picha.<br>- <b>Nafasi</b>: inaonyesha nafasi za kanisa ambazo kila mtu anazishikilia leo.<br>- <b>Uanachama</b> (imewashwa mwanzoni): inaonyesha jinsi kila mtu anavyohusiana na kanisa, kama Mshirika au Mgeni.<br>- <b>Uhusiano wa kifamilia</b> (imewashwa mwanzoni): inaonyesha uhusiano wa kila mtu katika familia, kama Mke au Mwana."
+msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Group Names</b>: shows the groups each person belongs to, on a row under their name. Only active groups with <b>Show in Directory</b> ticked are named.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
+msgstr "<b>Onyesha</b><br>- <b>Picha</b>: inaonyesha picha.<br>- <b>Nafasi</b>: inaonyesha nafasi za kanisa ambazo kila mtu anazishikilia leo.<br>- <b>Majina ya vikundi</b>: inaonyesha vikundi ambavyo kila mtu ni mwanakikundi, kwenye safu chini ya jina lake. Ni vikundi amilifu vyenye <b>Onyesha kwenye saraka</b> imeteuliwa tu vinavyotajwa.<br>- <b>Uanachama</b> (imewashwa mwanzoni): inaonyesha jinsi kila mtu anavyohusiana na kanisa, kama Mshirika au Mgeni.<br>- <b>Uhusiano wa kifamilia</b> (imewashwa mwanzoni): inaonyesha uhusiano wa kila mtu katika familia, kama Mke au Mwana."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<b>Sign in to Churchit with another account</b>, such as Google, Keycloak or Authentik:"
@@ -4067,8 +4123,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/care-requests-light.webp?v=2d359d39\" alt=\"Ubao wa utunzaji, wenye hitaji moja katika kila hali ya Imeombwa, Imechambuliwa na Inaendelea\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/care-requests-dark.webp?v=1522c355\" alt=\"Ubao wa utunzaji, wenye hitaji moja katika kila hali ya Imeombwa, Imechambuliwa na Inaendelea\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"Machaguo ya Saraka ya kanisa, na onyesho la kukagua lenye picha ya kila familia, uanachama, simu, barua pepe na anwani\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"Machaguo ya Saraka ya kanisa, na onyesho la kukagua lenye picha ya kila familia, uanachama, simu, barua pepe na anwani\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"Machaguo ya Saraka ya kanisa, na onyesho la kukagua lenye picha ya kila familia, uanachama, simu, barua pepe na anwani\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"Machaguo ya Saraka ya kanisa, na onyesho la kukagua lenye picha ya kila familia, uanachama, simu, barua pepe na anwani\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=8cca979d\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=9cbc77a1\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
@@ -4442,6 +4498,10 @@ msgstr "<span class=\"h2\">🔖Marejeo ya Biblia</span>"
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗Tuma rekodi kwenda mifumo mingine</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🕊️Church Discipline</span>"
+msgstr "<span class=\"h2\">🕊️Nidhamu ya kanisa</span>"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h2\">🖥️Presentations</span>"
 msgstr "<span class=\"h2\">🖥️Mawasilisho</span>"
@@ -4787,6 +4847,10 @@ msgstr "<span class=\"h3\">Mawakala wa Churchit katika Flow</span>"
 msgid "<span class=\"h3\">Churchit's rules for AI apps</span>"
 msgstr "<span class=\"h3\">Kanuni za Churchit kwa programu za AI</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Close a case</span>"
+msgstr "<span class=\"h3\">Kufunga kesi</span>"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"h3\">Colors and look</span>"
 msgstr "<span class=\"h3\">Rangi na mwonekano</span>"
@@ -4934,6 +4998,10 @@ msgstr "<span class=\"h3\">Michango kutoka kwa wageni</span>"
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Give links and QR codes</span>"
 msgstr "<span class=\"h3\">Viungo vya kutoa mchango na misimbo ya QR</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Give the leaders access</span>"
+msgstr "<span class=\"h3\">Kuwapa viongozi ufikiaji</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Giving reports</span>"
@@ -5163,6 +5231,10 @@ msgstr "<span class=\"h3\">Madokezo kwa wasikilizaji</span>"
 msgid "<span class=\"h3\">On the website</span>"
 msgstr "<span class=\"h3\">Kwenye tovuti</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Open a case</span>"
+msgstr "<span class=\"h3\">Kufungua kesi</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Open an event for sign-ups</span>"
 msgstr "<span class=\"h3\">Fungua shughuli kwa usajili</span>"
@@ -5315,6 +5387,10 @@ msgstr "<span class=\"h3\">Rekodi marejesho ya fedha</span>"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h3\">Record an answer</span>"
 msgstr "<span class=\"h3\">Rekodi jibu</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Record each step</span>"
+msgstr "<span class=\"h3\">Kurekodi kila hatua</span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Rehearsal media</span>"
@@ -5773,6 +5849,10 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Kufuta mtu</span><br>Kufuta mtu ni tofauti: kunamwondoa mtu kwenye familia yake na kwa mwenzi wake wa ndoa, kunaondoa mahusiano ambayo wengine wanayo naye, na kunafuta historia yake ya uanachama, hivyo anatoka kwenye ripoti ya Mabadiliko ya uanachama. Tumia Ondoa data binafsi mtu anapoomba asahauliwe, na Unganisha kwa nakala rudufu."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case keeps no change history, so a deleted note or case is gone for good. Cases do not show on the person's timeline or in search. An AI app that a leader connects can read the cases, as the leader can.<br>In a comment, @mention only other leaders: a mention sends the comment to that user, also by email. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Weka kesi kuwa siri</span><br>Andika ukweli, si uvumi, na yale tu ambayo viongozi wanahitaji. Kesi haihifadhi historia ya mabadiliko, kwa hiyo dokezo au kesi iliyofutwa imepotea milele. Kesi hazionekani kwenye ratiba ya matukio ya mtu wala kwenye utafutaji. Programu ya AI ambayo kiongozi anaiunganisha inaweza kusoma kesi, kama kiongozi mwenyewe.<br>Katika maoni, mtaje kwa @ kiongozi mwingine tu: kumtaja mtu kunamtumia mtumiaji huyo maoni, pia kwa barua pepe. Faili unazoambatisha kwenye kesi lazima ziwe binafsi."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You cannot undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Kuunganisha watu wawili</span><br>Huwezi kutendua kuunganisha. Rekodi iliyoondolewa inafutwa kabisa."
 
@@ -5868,6 +5948,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Mfano</span><br>Kila 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Each fall, the church secretary prints a directory booklet for the members. She ticks Members Only, Photos and Hide Non Active People, adds the Birthday List and the Notes Page, and ticks Booklet and Page Numbers. She prints the PDF double-sided, folds the sheets in half and staples them."
 msgstr "<span class=\"manual-callout manual-callout-note\">Mfano</span><br>Kila mwaka wakati wa vuli, katibu wa kanisa anachapisha kijitabu cha saraka kwa ajili ya washirika. Anateua Washirika pekee, Picha na Ficha watu wasio amilifu, anaongeza Orodha ya siku za kuzaliwa na Ukurasa wa madokezo, na kuteua Kijitabu na Namba za kurasa. Anachapisha PDF pande zote mbili, anakunja karatasi nusu na kuzibana kwa stepla."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Elder Brown hears that Tom, a member, has left his family. He meets Tom alone and opens a case with a Private Conversation step. Tom does not listen, so a month later Elder Brown goes back with two other elders and adds a With Witnesses step. Tom repents, the elders add a Restoration step, and they set the Status to Restored."
+msgstr "<span class=\"manual-callout manual-callout-note\">Mfano</span><br>Mzee Brown anasikia kwamba Tom, mshirika, ameiacha familia yake. Anakutana na Tom peke yake na kufungua kesi yenye hatua ya Mazungumzo ya faragha. Tom hasikii, kwa hiyo mwezi mmoja baadaye Mzee Brown anarudi akiwa na wazee wengine wawili na kuongeza hatua ya Pamoja na mashahidi. Tom anatubu, wazee wanaongeza hatua ya Urejesho, na wanaweka Hali kuwa Amerejeshwa."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>First Church already has a website made by a designer. It wants Churchit only for the member portal, online giving and the calendar. It ticks Turn Off the Public Website and puts links to /give and /calendar on its own website. Members who follow those links sign in once."
@@ -6155,8 +6239,12 @@ msgid "<table class=\"manual-table\"><tr><th>Purpose</th><th>Used for</th></tr><
 msgstr "<table class=\"manual-table\"><tr><th>Madhumuni</th><th>Yanatumika kwa</th></tr><tr><td><b>Church News</b></td><td>Barua pepe mpya ya kanisa.</td></tr><tr><td><b>Group Messages</b></td><td>Barua pepe ya kanisa inayotumwa kutoka kwenye Kikundi.</td></tr><tr><td><b>Child Safety</b></td><td>Kumwita mzazi kutoka Kituo cha kuwasili.</td></tr><tr><td><b>Event Registrations</b></td><td>Vikumbusho vya usajili wa shughuli.</td></tr><tr><td><b>Kuhudumu</b></td><td>Maombi na vikumbusho vya timu za huduma. Mtu anapata ujumbe mfupi wa timu ya huduma tu akiwa na ridhaa ya ujumbe mfupi kwa Kuhudumu, lakini barua pepe za timu za huduma zinaenda kwa kila aliyeombwa kuhudumu.</td></tr></table>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Wasifu wa majukumu</th><th>Unachotoa</th></tr><tr><td><b>Wafanyakazi wa kanisa</b></td><td>Wanatafuta watu, shughuli, vikundi na huduma, wanasoma kumbukumbu za vikao zilizowekwa hadharani, na wanatunza mahitaji yao ya maombi, usajili na uwekaji nafasi wa vyumba.</td></tr><tr><td><b>Church Office</b></td><td>Pia wanaongeza na kubadilisha watu, familia, vikundi na uhamisho wa washirika (jukumu la Mhariri wa watu wa kanisa).</td></tr><tr><td><b>Church Care Team</b></td><td>Pia wanashughulikia utunzaji, ushauri nasaha, ziara, ukaguzi wa historia, na mahitaji ya maombi na maombi ya msaada wa kifedha (jukumu la Utunzaji wa kichungaji wa kanisa).</td></tr><tr><td><b>Church Treasurer</b></td><td>Pia wanashughulikia makusanyo, gharama, mifuko, bajeti na taarifa za michango (jukumu la Fedha za kanisa).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Wanatumia <a href=\"/desk/manual%3A-ministries\">Kituo cha kuwasili</a> pekee.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Wanafanya kazi kwenye kadi za ufuatiliaji pekee.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Kila kitu katika kanisa tawi moja, lakini si tovuti wala ripoti na dashibodi zinazoshirikiwa.</td></tr><tr><td><b>Msimamizi wa kanisa</b></td><td>Kila kitu, pamoja na mipangilio.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Discipline</b></td><td>Opens Discipline Cases only. The pastor, the elders and the deacons get it from their positions.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings, but not Discipline Cases.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Wasifu wa majukumu</th><th>Unachotoa</th></tr><tr><td><b>Wafanyakazi wa kanisa</b></td><td>Wanatafuta watu, shughuli, vikundi na huduma, wanasoma kumbukumbu za vikao zilizowekwa hadharani, na wanatunza mahitaji yao ya maombi, usajili na uwekaji nafasi wa vyumba.</td></tr><tr><td><b>Church Office</b></td><td>Pia wanaongeza na kubadilisha watu, familia, vikundi na uhamisho wa washirika (jukumu la Mhariri wa watu wa kanisa).</td></tr><tr><td><b>Church Care Team</b></td><td>Pia wanashughulikia utunzaji, ushauri nasaha, ziara, ukaguzi wa historia, na mahitaji ya maombi na maombi ya msaada wa kifedha (jukumu la Utunzaji wa kichungaji wa kanisa).</td></tr><tr><td><b>Church Treasurer</b></td><td>Pia wanashughulikia makusanyo, gharama, mifuko, bajeti na taarifa za michango (jukumu la Fedha za kanisa).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Wanatumia <a href=\"/desk/manual%3A-ministries\">Kituo cha kuwasili</a> pekee.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Wanafanya kazi kwenye kadi za ufuatiliaji pekee.</td></tr><tr><td><b>Church Discipline</b></td><td>Wanafungua Kesi za nidhamu pekee. Mchungaji, wazee wa kanisa na mashemasi huupata kupitia nafasi zao.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Kila kitu katika kanisa tawi moja, lakini si tovuti wala ripoti na dashibodi zinazoshirikiwa.</td></tr><tr><td><b>Msimamizi wa kanisa</b></td><td>Kila kitu, pamoja na mipangilio, lakini si Kesi za nidhamu.</td></tr></table>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Awamu</th><th>Maana</th></tr><tr><td><b>Mazungumzo ya faragha</b></td><td>Mtu mmoja anazungumza na yule mwingine peke yao (Mathayo 18:15).</td></tr><tr><td><b>Pamoja na mashahidi</b></td><td>Mmoja au wawili wengine wanaenda pamoja (Mathayo 18:16).</td></tr><tr><td><b>Mbele ya kanisa</b></td><td>Viongozi wanalieleza kanisa jambo hilo (Mathayo 18:17).</td></tr><tr><td><b>Urejesho</b></td><td>Mtu anatubu na kanisa linampokea tena (2 Wakorintho 2:6-8).</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up waits for approval or for payment, and holds its places meanwhile.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up waits for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6289,6 +6377,10 @@ msgstr "Kesi ya ushauri nasaha ni faili la siri kuhusu ushauri nasaha wa kichung
 #. Description of the Onboarding Step 'Counseling Cases'
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
 msgstr "Kesi ya ushauri nasaha ni faili la siri: nani anashauriwa, na nani, na madokezo ya kila kikao. Ni watumiaji wa Utunzaji wa kichungaji wa kanisa, Msimamizi wa kanisa na Msimamizi wa mfumo pekee wanaoweza kuifungua, kwa hiyo wafanyakazi wengine, washirika na watu wa kujitolea hawaioni isipokuwa msimamizi aishiriki nao."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A Discipline Case is a confidential record of church discipline with one person, step by step as Jesus teaches in Matthew 18:15-17. Its aim is to restore the person (Galatians 6:1). Only the leaders that you give the Church Discipline role, such as the pastor, the elders and the deacons, can see or change cases. Church Manager, office and care team users cannot open them."
+msgstr "Kesi ya nidhamu ni rekodi ya siri ya nidhamu ya kanisa na mtu mmoja, hatua kwa hatua kama Yesu anavyofundisha katika Mathayo 18:15-17. Lengo lake ni kumrejesha mtu huyo (Wagalatia 6:1). Ni viongozi tu unaowapa jukumu la Nidhamu ya kanisa, kama mchungaji, wazee wa kanisa na mashemasi, wanaoweza kuona au kubadilisha kesi. Watumiaji wa Msimamizi wa kanisa, ofisi na timu ya utunzaji hawawezi kuzifungua."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
@@ -6594,6 +6686,10 @@ msgstr "Ukaguzi wenye hali ya Imepita ambao tarehe yake ya kuisha imepita unaone
 #. Description of a DocType
 msgid "A collection of people with a related purpose (e.g. Sunday School class, ministry, small group, committee, etc.)"
 msgstr "Mkusanyiko wa watu wenye lengo linalohusiana (k.m. darasa la Shule ya Jumapili, huduma, kikundi kidogo, kamati, n.k.)"
+
+#. Description of a DocType
+msgid "A confidential record of church discipline with one person, step by step as in Matthew 18:15-17. Only users with the Church Discipline role can open it."
+msgstr "Rekodi ya siri ya nidhamu ya kanisa na mtu mmoja, hatua kwa hatua kama katika Mathayo 18:15-17. Ni watumiaji wenye jukumu la Nidhamu ya kanisa pekee wanaoweza kuifungua."
 
 #. Description of a DocType
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
@@ -7533,6 +7629,7 @@ msgstr "Uhasibu"
 
 #. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Settings'
+#. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "Maandishi ya shukrani"
@@ -7587,6 +7684,10 @@ msgstr "Mshirika amilifu"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Send To' (Select) field in DocType 'Cit Email'
@@ -7966,10 +8067,31 @@ msgstr "Anwani zimenakiliwa"
 msgid "Adds a Death life event."
 msgstr "Inaongeza tukio la maisha la Kifo."
 
+msgid "Adds a lined page for handwritten notes."
+msgstr "Huongeza ukurasa wenye mistari kwa madokezo ya mkono."
+
+msgid "Adds a list of birthdays near the end, in calendar order."
+msgstr "Huongeza orodha ya siku za kuzaliwa karibu na mwisho, kwa mpangilio wa kalenda."
+
+msgid "Adds a list of the active groups, with each name and description."
+msgstr "Huongeza orodha ya vikundi amilifu, pamoja na jina na maelezo ya kila kimoja."
+
+msgid "Adds a list of the church positions, with the people who hold each one today."
+msgstr "Huongeza orodha ya nafasi za kanisa, pamoja na watu wanaoshikilia kila moja leo."
+
+msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
+msgstr "Huongeza orodha ya kumbukumbu za ndoa karibu na mwisho. Wanandoa hushiriki mstari mmoja, kama John & Mary Smith."
+
+msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
+msgstr "Huongeza ukurasa wa wamisionari wa sasa na watu wao, ambao kisha huachwa nje ya kurasa za familia. Mmisionari nyeti haonyeshi nchi, barua pepe wala tovuti."
+
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "Huongeza karatasi ya tatu yenye karatasi ya mahubiri yaliyo kwenye ratiba ya shughuli, iliyochapishwa mara mbili ili ikatwe kuwa nyongeza mbili za nusu ukurasa."
+
+msgid "Adds an empty last page, so nothing prints on the back cover."
+msgstr "Huongeza ukurasa wa mwisho tupu, ili kisichapishwe chochote kwenye jalada la nyuma."
 
 #. Description of the 'Enable Multi-Church' (Check) field in DocType 'Cit
 #. Features'
@@ -8423,12 +8545,14 @@ msgstr "Hitaji la dharura huonekana kwanza kwenye Orodha ya maombi na katika kij
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries"
 msgstr "Kumbukumbu za ndoa"
 
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries For"
 msgstr "Kumbukumbu za ndoa za nani"
@@ -8526,6 +8650,7 @@ msgstr "Yaliyojibiwa tangu"
 #. Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Room Booking'
+#. Label of the section_break_answers (Section Break) field in DocType 'Cit
 #. Form Response'
 #. Label of the answers (Table) field in DocType 'Cit Form Response'
 #. Label of a field in the form Web Form
@@ -9161,6 +9286,7 @@ msgstr "Ripoti ya ulinganisho wa benki"
 
 #. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Settings'
+#. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Wording'
 msgid "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off."
 msgstr "Maelezo ya uhamisho wa benki, agizo la kudumu au posta. Ukurasa wa Toa mchango huonyesha maandishi haya chini ya fomu, hata wakati utoaji mtandaoni umezimwa."
@@ -9204,6 +9330,11 @@ msgstr "Kabla ya kuwasha AI"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Before staff use AI, a Church Manager or a System Manager can try the church's AI models with made-up data. On a site with Flow, click <b>Check the Models</b> in the Model Check part of AI Settings."
 msgstr "Kabla wafanyakazi hawajatumia AI, Msimamizi wa kanisa au Msimamizi wa mfumo anaweza kujaribu modeli za AI za kanisa kwa data ya kubuni. Kwenye tovuti yenye Flow, bofya <b>Kagua modeli</b> katika sehemu ya Ukaguzi wa modeli ya Mipangilio ya AI."
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Before the Church"
+msgstr "Mbele ya kanisa"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until then, the form says so at the top."
@@ -9326,6 +9457,7 @@ msgstr "Siku za kuzaliwa"
 
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Birthdays For"
 msgstr "Siku za kuzaliwa za nani"
@@ -10403,6 +10535,10 @@ msgstr "Saraka ya kanisa"
 msgid "Church Directory Report"
 msgstr "Ripoti ya saraka ya kanisa"
 
+#. Name of a role
+msgid "Church Discipline"
+msgstr "Nidhamu ya kanisa"
+
 msgid "Church Donation"
 msgstr "Mchango kwa kanisa"
 
@@ -10457,6 +10593,7 @@ msgstr "Kichwa cha historia ya kanisa"
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Church Image"
 msgstr "Picha ya kanisa"
@@ -10475,6 +10612,7 @@ msgstr "Utangulizi wa kanisa"
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
@@ -10620,6 +10758,7 @@ msgstr "Mtumiaji wa kanisa"
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
 msgid "Church Verse"
@@ -11057,6 +11196,14 @@ msgstr "Kesi ya ushauri nasaha"
 #. Name of a DocType
 msgid "Cit Counseling Session"
 msgstr "Kikao cha ushauri nasaha"
+
+#. Name of a DocType
+msgid "Cit Discipline Case"
+msgstr "Kesi ya nidhamu"
+
+#. Name of a DocType
+msgid "Cit Discipline Step"
+msgstr "Hatua ya nidhamu"
 
 #. Name of a DocType
 msgid "Cit Donation"
@@ -11957,6 +12104,7 @@ msgstr "Maelezo ya mawasiliano"
 #. Bulletin'
 #. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
@@ -12597,6 +12745,7 @@ msgstr "Eleza unachohitaji kwa sentensi moja au mbili."
 #. Label of the description (Small Text) field in DocType 'Cit Event Schedule'
 #. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Item'
+#. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Selection'
 #. Label of the description (Small Text) field in DocType 'Cit Event Type'
 #. Label of the description (Text Editor) field in DocType 'Cit Ministry'
@@ -12611,8 +12760,10 @@ msgstr "Eleza unachohitaji kwa sentensi moja au mbili."
 #. Label of the description (Small Text) field in DocType 'Cit Room Setup'
 #. Label of the description (Small Text) field in DocType 'Cit Address Type'
 #. Label of the description (Small Text) field in DocType 'Cit Background Check
+#. Type'
 #. Label of the description (Text) field in DocType 'Cit Care Request'
 #. Label of the description (Small Text) field in DocType 'Cit Care Request
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Connection Card
 #. Interest'
 #. Label of the description (Small Text) field in DocType 'Cit Email Type'
@@ -12631,6 +12782,7 @@ msgstr "Eleza unachohitaji kwa sentensi moja au mbili."
 #. Label of the description (Small Text) field in DocType 'Cit Note Category'
 #. Label of the description (Small Text) field in DocType 'Cit Pathway'
 #. Label of the description (Small Text) field in DocType 'Cit Person Relation
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Phone Type'
 #. Label of the description (Small Text) field in DocType 'Cit Position Type'
 #. Label of the description (Small Text) field in DocType 'Cit Skill'
@@ -12715,6 +12867,10 @@ msgstr "Saraka"
 msgid "Directory and Portal"
 msgstr "Saraka na lango"
 
+#. Label of a Sidebar Item
+msgid "Discipline Cases"
+msgstr "Kesi za nidhamu"
+
 #. Label of the discount (Currency) field in DocType 'Cit Event Sign-Up'
 msgid "Discount"
 msgstr "Punguzo"
@@ -12767,13 +12923,14 @@ msgid ""
 "Do not use the Administrator user for daily work. Keep it for setting up and for repairs. Make a separate user for each leader or staff member.\n"
 "\n"
 "The tour asks for the email address and name, and then for a role profile. The role profile sets what the user may do:\n"
-"- Church Manager: everything, including settings. Best for church leaders.\n"
+"- Church Manager: everything, including settings, but not Discipline Cases. Best for church leaders.\n"
 "- Church Staff: reads people, groups and events, and changes only the records they add.\n"
 "- Church Office: day-to-day work with people, groups and events.\n"
 "- Church Treasurer: giving, expenses and funds.\n"
 "- Church Care Team: care, counseling and visits.\n"
 "- Church Check-In Volunteer: the check-in station only.\n"
 "- Church Follow-up Team: only the follow-up cards given to them.\n"
+"- Church Discipline: only Discipline Cases. The pastor, the elders and the deacons get it from their positions.\n"
 "- Church User: for members. It gives no access to the desk.\n"
 "\n"
 "A user with no role profile cannot open the desk. A System Manager can create users."
@@ -12781,13 +12938,14 @@ msgstr ""
 "Usitumie mtumiaji wa Administrator kwa kazi za kila siku. Mtumie kwa usanidi na marekebisho tu. Unda mtumiaji tofauti kwa kila kiongozi au mfanyakazi.\n"
 "\n"
 "Maelekezo ya hatua kwa hatua yanauliza anwani ya barua pepe na jina, kisha wasifu wa majukumu. Wasifu wa majukumu unaweka kile mtumiaji anachoruhusiwa kufanya:\n"
-"- Church Manager: kila kitu, pamoja na mipangilio. Bora kwa viongozi wa kanisa.\n"
+"- Church Manager: kila kitu, pamoja na mipangilio, lakini si Kesi za nidhamu. Bora kwa viongozi wa kanisa.\n"
 "- Church Staff: anasoma watu, vikundi na shughuli, na anabadilisha tu rekodi anazoongeza.\n"
 "- Church Office: kazi za kila siku kuhusu watu, vikundi na shughuli.\n"
 "- Church Treasurer: utoaji, gharama na mifuko.\n"
 "- Church Care Team: utunzaji, ushauri nasaha na ziara.\n"
 "- Church Check-In Volunteer: kituo cha kuwasili tu.\n"
 "- Church Follow-up Team: kadi za ufuatiliaji alizopewa tu.\n"
+"- Church Discipline: Kesi za nidhamu tu. Mchungaji, wazee wa kanisa na mashemasi huupata kupitia nafasi zao.\n"
 "- Church User: kwa washirika. Haitoi ufikiaji wowote wa dawati.\n"
 "\n"
 "Mtumiaji asiye na wasifu wa majukumu hawezi kufungua dawati. Msimamizi wa mfumo anaweza kuunda watumiaji."
@@ -13001,6 +13159,11 @@ msgstr "Kila safu mlalo ya mfumo wa malipo katika Mipangilio ya utoaji ina <b>Ka
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "Kila mchango na kila gharama bado ni vya kanisa lililotoa au kutumia fedha hizo, hivyo ripoti zinaonyesha kila kanisa fedha zake pekee. Ni kanisa lililoshirikisha mfuko pekee linaloweza kuacha kuushirikisha, na ni kanisa linalomiliki mfuko pekee linaloweza kuhamisha fedha zake kwa uhamisho."
 
+#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
+#. Type'
+msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
+msgstr "Kila mshika nafasi hii aliye na akaunti hupata wasifu huu wa majukumu wakati nafasi iko wazi, na huupoteza nafasi inapoisha. Msimamizi wa mfumo pekee ndiye anayeweza kuubadilisha."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows a preview and adds the people in the background."
 msgstr "Kila uingizaji unapitia zana ya <b>Uingizaji wa data</b> ya Frappe, kwenye folda ya Data ya upau wa kando wa Watu. Inasoma faili, inaonyesha onyesho la kukagua na kuongeza watu nyuma ya pazia."
@@ -13012,6 +13175,10 @@ msgstr "Kila anwani ya mtandao inaweza kutuma fomu si zaidi ya mara 10 kwa dakik
 #. Paragraph text in the Manual: People Workspace
 msgid "Each label prints on its own 3.5 x 1.125 inch page, for a roll label printer such as a DYMO LabelWriter (30252 labels) or a Brother QL (DK-1201 labels). A label skips an address marked Returned and uses the family's address when the person has none. The country prints only when it is not your church's country."
 msgstr "Kila kibandiko kinachapishwa kwenye ukurasa wake wa inchi 3.5 x 1.125, kwa printa ya vibandiko vya mzunguko kama DYMO LabelWriter (vibandiko vya aina 30252) au Brother QL (vibandiko vya aina DK-1201). Kibandiko kinaruka anwani iliyowekwa alama Imerudi, na kinatumia anwani ya familia mtu asipokuwa na anwani. Nchi inachapishwa tu ikiwa si nchi ya kanisa lako."
+
+#. Description of the 'Steps' (Table) field in DocType 'Cit Discipline Case'
+msgid "Each meeting with the person. The case takes its stage from the latest step."
+msgstr "Kila mkutano na mtu huyo. Kesi huchukua awamu yake kutoka hatua ya mwisho."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each member of a family has a <b>Household Role</b>:"
@@ -13064,8 +13231,8 @@ msgid "Each room gets its own booking. Book a room that asks questions on its ow
 msgstr "Kila chumba kinapata uwekaji nafasi wake. Chumba kinachouliza maswali kiwekee nafasi kwenye fomu yake ya Uwekaji nafasi wa chumba."
 
 #. Paragraph text in the Help Workspace
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "Kila akaunti ya mfano, kama mary.johnson@example.com, ina anwani yake ya barua pepe kama nenosiri."
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr "Kila akaunti ya mfano, kama sarah.hebron@example.com, ina anwani yake ya barua pepe kama nenosiri."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -13536,17 +13703,29 @@ msgstr "Kila wiki mbili"
 
 #. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Fund'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Vendor'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Belief'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Event'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Ministry'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Song'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Asset'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Location'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Meeting Minutes'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Room'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Handout'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Series'
 msgid "Every church can see and use this record. Leave off to keep it to this church."
 msgstr "Kila kanisa linaweza kuona na kutumia rekodi hii. Iache bila kuteua ili ibaki kwa kanisa hili tu."
@@ -13605,6 +13784,10 @@ msgstr "Kila baada ya miaka {0}"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
@@ -13905,6 +14088,9 @@ msgstr "Faili limeongezwa."
 #. Group in Cit Group's connections
 msgid "Files"
 msgstr "Faili"
+
+msgid "Files of a discipline case are private. Upload the file again with Private ticked."
+msgstr "Faili za kesi ya nidhamu ni za siri. Pakia faili tena ukiwa umeteua Binafsi."
 
 msgid "Files of a group are private. Upload the file again with Private ticked."
 msgstr "Faili za kikundi ni za siri. Pakia faili tena ukiwa umeteua Binafsi."
@@ -14415,6 +14601,10 @@ msgstr "Kutoka kanisani"
 msgid "From the household role in the Family, or else from the age."
 msgstr "Kutoka jukumu katika kaya ndani ya Familia, au sivyo kutoka umri."
 
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr "Kutoka kaya {0}:"
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 msgid "From the ministry team positions that list this person."
@@ -14894,6 +15084,9 @@ msgstr "Wanakikundi"
 msgid "Group Name"
 msgstr "Jina la kikundi"
 
+msgid "Group Names"
+msgstr "Majina ya vikundi"
+
 #. Label of a Sidebar Item
 msgid "Group Roles"
 msgstr "Majukumu katika vikundi"
@@ -15028,13 +15221,21 @@ msgstr "Msaada kwa ajili ya"
 #. Expense Type'
 #. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Church'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Check-In'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Assignment'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Block'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Location'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Task'
 msgid "Hidden Fields"
 msgstr "Sehemu zilizofichwa"
@@ -15170,8 +15371,13 @@ msgstr "Saa"
 msgid "Household"
 msgstr "Kaya"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 msgid "Household Addresses"
 msgstr "Anwani za kaya"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+msgid "Household Emails"
+msgstr "Barua pepe za kaya"
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -15196,6 +15402,10 @@ msgstr "Jina la kaya"
 #. 'Cit Family'
 msgid "Household Phone and Email"
 msgstr "Simu na barua pepe ya kaya"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+msgid "Household Phones"
+msgstr "Simu za kaya"
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -15594,6 +15804,10 @@ msgstr "Nchini Uingereza, Umoja wa Ulaya na maeneo mengine, sheria inasema kwamb
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "Katika dawati, beji ndogo kando ya lebo ya sehemu inaonyesha kwamba sehemu hiyo inaonekana nje ya dawati. Beji ya kiungo cha kwenda nje inamaanisha yeyote anaweza kuiona. Beji ya watu inamaanisha washirika walioingia tu ndio wanaoweza kuiona. Elekeza kipanya kwenye beji ili kuona kurasa zipi zinaonyesha sehemu hiyo, na uibofye ili kufungua mojawapo. Kwenye simu, gusa beji. Ukurasa uliozimwa hauweki alama kwenye sehemu yoyote. Wakati tovuti ya umma imezimwa, ukurasa unaowapeleka wageni kwenye ukurasa wa kuingia huhesabiwa kuwa wa washirika pekee, kwa hiyo beji ya kiungo cha kwenda nje hubaki tu mahali ambapo yeyote bado anaweza kuona sehemu hiyo, kwa mfano katika mlisho wa podikasti."
 
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr "Katika kaya {0}:"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
 msgstr "Kwenye lango la washirika, mshirika anayefungua mojawapo ya vikundi vyake anaona wengine walio ndani yake, pamoja na picha ya kila mtu ikiwa ni ya umma. Barua pepe au simu inaonekana tu pale mtu huyo anaishiriki kwenye saraka ya washirika, na tu wakati Saraka ya washirika imewashwa. Mtu anayejificha kwenye saraka haonyeshi picha, barua pepe wala simu hapo. Viongozi wanaona taarifa za mawasiliano ambazo watu wanashiriki kwenye Ongoza kikundi."
@@ -15649,6 +15863,7 @@ msgstr "Jumuisha makanisa tawi"
 
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Sections'
+#. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Include Sensitive Missionaries"
 msgstr "Jumuisha wamisionari nyeti"
@@ -16071,6 +16286,9 @@ msgstr "Mahubiri ya hivi karibuni"
 msgid "Latitude"
 msgstr "Latitudo"
 
+msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
+msgstr "Hupanga kurasa kama kijitabu cha nusu ukubwa, kurasa mbili kila upande wa karatasi ya letter, kwa mpangilio wa kukunja. Hadi kurasa tatu za Madokezo huongezwa ili idadi ya kurasa ilingane."
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Lead Sheet"
 msgstr "Karatasi ya noti na kodi"
@@ -16224,6 +16442,12 @@ msgstr "Usiteue ili kuonyesha anwani iliyo kwenye rekodi ya Kanisa. Iteue ili ku
 msgid "Leave {0}?"
 msgstr "Uondoke kwenye {0}?"
 
+msgid "Leaves out everyone who is not a member, such as visitors and contacts."
+msgstr "Huwaacha nje wote wasio washirika, kama wageni na watu wa mawasiliano."
+
+msgid "Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries."
+msgstr "Huwaacha nje wote ambao Hali yao si Amilifu, pamoja na siku zao za kuzaliwa na kumbukumbu za ndoa."
+
 #, python-brace-format
 msgid "Led by {0}"
 msgstr "Kinaongozwa na {0}"
@@ -16297,6 +16521,14 @@ msgstr "Ruhusu wamisionari waliowekwa alama ya nyeti waonyeshwe kama Mmisionari 
 #. Event'
 msgid "Let people who are not signed in sign up on the public Register page. Publish the event too."
 msgstr "Ruhusu watu ambao hawajaingia kujisajili kwenye ukurasa wa umma wa Jisajili. Weka shughuli hadharani pia."
+
+#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
+msgid ""
+"Let the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
+"Leave it unticked for a group whose members should stay private."
+msgstr ""
+"Ruhusu Saraka ya kanisa iwataje wanakikundi wa kikundi hiki: chini ya kikundi chaguo zake za Orodha ya vikundi na Wanakikundi zikiwa zimeteuliwa, na chini ya kila mwanakikundi chaguo lake la Majina ya vikundi likiwa limeteuliwa.\n"
+"Kiache bila kuteuliwa kwa kikundi ambacho wanakikundi wake wanapaswa kubaki siri."
 
 #. Description of the 'Offer Fee Cover' (Check) field in DocType 'Cit Giving
 #. Gateway'
@@ -16423,10 +16655,6 @@ msgstr "Orodhesha <a href=\"/desk/manual%3A-people\">Watu</a> ambao rekodi inawa
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "Orodhesha hatua kwa mpangilio ambao watu kwa kawaida huzichukua. Mtu anaweza kukamilisha hatua ya baadaye kabla ya ya awali."
 
-#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
-msgid "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked."
-msgstr "Orodhesha wanakikundi wa kikundi hiki katika Saraka ya kanisa. Hii inafanya kazi tu wakati machaguo ya Orodha ya vikundi na Wanakikundi ya saraka yameteuliwa."
-
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
 msgstr "Orodhesha dokezo hili kwanza kwenye historia ya mtu."
@@ -16435,6 +16663,15 @@ msgstr "Orodhesha dokezo hili kwanza kwenye historia ya mtu."
 #. Request'
 msgid "Listing and Expiry"
 msgstr "Orodha na muda wa kuisha"
+
+msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
+msgstr "Huorodhesha kila familia pamoja, mtu mkuu wa mawasiliano akiwa wa kwanza. Ondoa uteuzi ili kuorodhesha kila mtu kwa jina."
+
+msgid "Lists the members under each group that has Show in Directory ticked."
+msgstr "Huorodhesha wanakikundi chini ya kila kikundi chenye Onyesha kwenye saraka imeteuliwa."
+
+msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr "Huorodhesha watu wa kanisa hili, pamoja na jina lake kwenye jalada. Liache tupu ili kujumuisha kila kanisa unaloweza kuliona."
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -16565,6 +16802,10 @@ msgstr "Barua (majarida, taarifa za michango, vibandiko vya anwani) zinatumwa ha
 
 msgid "Mail Returned"
 msgstr "Barua ya posta imerejeshwa"
+
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr "Barua na saraka hutumia anwani ya kaya {0}:"
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 msgid "Mail sent to this address came back."
@@ -17134,6 +17375,7 @@ msgstr "Darasa la chini"
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Title of an Onboarding Step
 #. Name of a report
@@ -17284,6 +17526,7 @@ msgstr "Hali za wamisionari"
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Missionary of the Week"
 msgstr "Mmisionari wa wiki"
@@ -18186,12 +18429,14 @@ msgstr "Dokezo kwa {0}"
 #. Label of the notes (Text) field in DocType 'Cit Budget'
 #. Label of the notes (Data) field in DocType 'Cit Budget Line'
 #. Label of the notes (Small Text) field in DocType 'Cit Collection'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Collection'
 #. Label of the notes (Data) field in DocType 'Cit Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Expense'
 #. Label of the notes (Small Text) field in DocType 'Cit Financial Transaction'
 #. Label of the notes (Small Text) field in DocType 'Cit Fund Transfer'
 #. Label of the notes (Data) field in DocType 'Cit Giving Import'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Online Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Online Donation'
 #. Label of the section_break_2 (Section Break) field in DocType 'Cit Vendor'
@@ -18306,6 +18551,9 @@ msgstr "Sasa"
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "Idadi iliyotumwa"
+
+msgid "Numbers every page except the cover."
+msgstr "Huweka namba kwenye kila ukurasa isipokuwa jalada."
 
 msgid "Occurrence deleted"
 msgstr "Mara ya shughuli imefutwa"
@@ -18496,6 +18744,10 @@ msgstr "Mchango mmoja katika makusanyo: nani aliutoa, kiasi gani, kwa mfuko upi 
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "Kipengele kimoja cha ratiba ya Shughuli, kama wimbo, somo au mahubiri."
 
+#. Description of a DocType
+msgid "One meeting or step in a Discipline Case."
+msgstr "Mkutano mmoja au hatua moja katika Kesi ya nidhamu."
+
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
 #. Attendee'
 msgid "One of the event's Selections."
@@ -18678,6 +18930,22 @@ msgstr "Msimamizi wa mfumo pekee ndiye anayeweza kuunda au kufuta data ya mfano.
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "Ni Msimamizi wa mfumo tu anayeweza kutengeneza au kufuta data ya mfano. Bofya <b>Futa data zote</b> kwenye ukurasa huo huo ili kuiondoa. Rekodi mpya inayofuata ya kila aina huanza tena kwa namba 1, kama PRSN-0001. Ondoa data ya mfano kabla kanisa lako halijaanza kutumia tovuti."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who have no login, and can end a position."
+msgstr "Msimamizi wa mfumo pekee ndiye anayeweza kumpa mtu mwenye akaunti mojawapo ya nafasi hizi, au kuunganisha akaunti na mtu anayeshika mojawapo. Ofisi ya kanisa bado inaweza kurekodi nafasi hizi kwa watu wasio na akaunti, na inaweza kumaliza nafasi."
+
+#, python-brace-format
+msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
+msgstr "Msimamizi wa mfumo pekee ndiye anayeweza kumpa mtu mwenye akaunti nafasi ya {0}, kwa sababu nafasi hiyo huipa akaunti wasifu wa majukumu {1}."
+
+#, python-brace-format
+msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
+msgstr "Msimamizi wa mfumo pekee ndiye anayeweza kuunganisha akaunti na mtu anayeshika nafasi ya {0}, kwa sababu nafasi hiyo huipa akaunti wasifu wa majukumu {1}."
+
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr "Msimamizi wa mfumo pekee ndiye anayeweza kuunganisha nafasi na {0}, kwa sababu {0} huwapa wanaoishika wasifu wa majukumu {1}."
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Ni Msimamizi wa mfumo au Msimamizi wa kanisa wa kila kanisa tu anayeweza kubadilisha mapendekezo kwenye maombi mapya au wapitiaji wake."
 
@@ -18745,6 +19013,10 @@ msgstr "Inatumika tu wakati Misheni imewekwa alama kwenye hatua ya Kanisa Lako."
 #. 'Cit AI Settings'
 msgid "Only for Local or Zero Retention Models"
 msgstr "Kwa modeli za ndani au zisizohifadhi data pekee"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
+msgstr "Ni viongozi wenye jukumu la Nidhamu ya kanisa pekee, kama mchungaji, wazee wa kanisa na mashemasi, wanaoona Kesi za nidhamu."
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "Rekodi moja tu ya Kanisa inaruhusiwa. Wezesha Makanisa mengi katika Vipengele vya kanisa ili kuongeza makanisa tawi."
@@ -18830,6 +19102,10 @@ msgstr "Ni kazi unazohifadhi pekee ndizo zinazokuwepo. AI haimkabidhi mtu kamwe 
 #. Schedule'
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "Ni timu pekee inayoona madokezo haya, kwenye ukurasa wa Timu ya huduma. Kijarida hakiyachapishi kamwe."
+
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr "Ni watumiaji wanaoweza kufungua kesi hii pekee wanaoweza kutajwa katika maoni yake. Ondoa {0}."
 
 msgid "Only you and the pastoral care team."
 msgstr "Wewe tu na timu ya utunzaji wa kichungaji."
@@ -19072,6 +19348,7 @@ msgstr "Au sasisha mtandaoni:"
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Order of Worship"
 msgstr "Utaratibu wa ibada"
@@ -19117,6 +19394,7 @@ msgstr "Namba nyingine ya simu"
 
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "Njia nyingine za kutoa"
@@ -19331,7 +19609,9 @@ msgstr "Lipa kwa"
 #. Giving Settings'
 #. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Online Donation'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Form Response'
 msgid "Payment"
 msgstr "Malipo"
@@ -19584,6 +19864,7 @@ msgstr "Ufute data zote kabisa?"
 #. Label of the person (Link) field in DocType 'Cit Care Request'
 #. Label of the person (Link) field in DocType 'Cit Connection Card'
 #. Label of the person (Link) field in DocType 'Cit Contact Verification
+#. Person'
 #. Label of the person (Link) field in DocType 'Cit Follow-up Card'
 #. Label of the person (Link) field in DocType 'Cit Group Join Request'
 #. Label of the person (Link) field in DocType 'Cit Group Member'
@@ -19955,6 +20236,9 @@ msgstr "Akaunti ya lango au ya mfanyakazi. Vitendo > Alika kwenye lango inaunda 
 msgid "Position"
 msgstr "Nafasi"
 
+msgid "Position List"
+msgstr "Orodha ya nafasi"
+
 #. Label of the position_name (Data) field in DocType 'Cit Ministry Team
 #. Position'
 msgid "Position Name"
@@ -20067,6 +20351,7 @@ msgstr "Hitaji la maombi (bila jina)"
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
@@ -20410,6 +20695,9 @@ msgstr "Printa kwa kila kanisa"
 msgid "Printing"
 msgstr "Uchapishaji"
 
+msgid "Prints the church's image, such as its logo, at the bottom of the cover."
+msgstr "Huchapisha picha ya kanisa, kama nembo yake, chini ya jalada."
+
 #. Description of the 'Photo' (Check) field in DocType 'Cit Contact
 #. Verification'
 msgid "Prints the person's photo beside the QR code, when they have one."
@@ -20431,6 +20719,11 @@ msgstr "Alama ya faragha"
 #. Option in a Select field in the prayer-request-anonymous Web Form
 msgid "Private"
 msgstr "Binafsi"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Private Conversation"
+msgstr "Mazungumzo ya faragha"
 
 #. Label of the vapid_private_key (Password) field in DocType 'Cit Push
 #. Settings'
@@ -20844,6 +21137,9 @@ msgstr "Tarehe ya kurekodi"
 msgid "Recorded On cannot be in the future."
 msgstr "Tarehe ya kurekodi haiwezi kuwa siku zijazo."
 
+msgid "Recorded on other people:"
+msgstr "Yaliyorekodiwa kwa watu wengine:"
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -20989,6 +21285,9 @@ msgstr "Aina za uhusiano"
 msgid "Relationship"
 msgstr "Uhusiano"
 
+msgid "Relationship Not Changed"
+msgstr "Uhusiano haukubadilishwa"
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 msgid "Relationship to Primary Contact"
@@ -21001,6 +21300,10 @@ msgstr "Mahusiano"
 
 msgid "Relationships Changed"
 msgstr "Mahusiano yamebadilika"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+msgid "Relatives"
+msgstr "Ndugu"
 
 msgid "Release"
 msgstr "Mkabidhi mtoto"
@@ -21092,6 +21395,14 @@ msgstr "Ondoa {0}"
 #, python-brace-format
 msgid "Removed because the person has been Inactive since {0}, {1} years or more."
 msgstr "Imeondolewa kwa sababu mtu huyu amekuwa Si amilifu tangu {0}, miaka {1} au zaidi."
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership"
+msgstr "Ameondolewa kwenye uanachama"
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership makes the person an inactive Contact when you save."
+msgstr "Ameondolewa kwenye uanachama humfanya mtu kuwa Taarifa za mawasiliano zisizo amilifu unapohifadhi."
 
 #, python-brace-format
 msgid "Removed {0} from the website menu."
@@ -21265,6 +21576,7 @@ msgstr "Inahitajika"
 
 #. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Group'
 msgid "Required Checks"
 msgstr "Ukaguzi unaohitajika"
@@ -21319,6 +21631,15 @@ msgstr "Ufunguo wa jibu"
 msgid "Responses"
 msgstr "Majibu"
 
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Restoration"
+msgstr "Urejesho"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Restored"
+msgstr "Amerejeshwa"
+
 #. Label of the restricted_name (Data) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Restricted Name"
@@ -21327,6 +21648,7 @@ msgstr "Jina la mtu aliyezuiwa"
 #. Label of the restricted_section (Section Break) field in DocType 'Cit Pickup
 #. Restriction'
 #. Label of the restricted_person (Link) field in DocType 'Cit Pickup
+#. Restriction'
 msgid "Restricted Person"
 msgstr "Mtu aliyezuiwa"
 
@@ -21407,6 +21729,10 @@ msgstr "Rock haina mkuu wa kaya, kwa hiyo Churchit inamfanya Mtu mzima wa kwanza
 #. Label of the role (Link) field in DocType 'Cit Note Category Role'
 msgid "Role"
 msgstr "Jukumu"
+
+#. Label of the role_profile (Link) field in DocType 'Cit Position Type'
+msgid "Role Profile"
+msgstr "Wasifu wa majukumu"
 
 #. Label of a Sidebar Item
 msgid "Role Profiles"
@@ -22113,6 +22439,7 @@ msgstr "Tarehe ya mahubiri"
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Sermon Handout Insert"
 msgstr "Nyongeza ya karatasi ya mahubiri"
@@ -22608,10 +22935,37 @@ msgstr "Huonyeshwa kwa washirika walioingia: {0}"
 msgid "Shown to whoever opens an emailed link: {0}"
 msgstr "Huonyeshwa kwa yeyote anayefungua kiungo kilichotumwa kwa barua pepe: {0}"
 
+msgid "Shows each family's photo and each person's photo, where they have one."
+msgstr "Huonyesha picha ya kila familia na picha ya kila mtu, anapokuwa nayo."
+
+msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
+msgstr "Huonyesha anwani kuu ya kila familia. Mtu ambaye anwani yake ni tofauti huipata chini ya jina lake."
+
+msgid "Shows each family's primary email address. A person whose own email address differs gets it under their name."
+msgstr "Huonyesha barua pepe kuu ya kila familia. Mtu ambaye barua pepe yake ni tofauti huipata chini ya jina lake."
+
+msgid "Shows each family's primary phone number. A person whose own phone number differs gets it under their name."
+msgstr "Huonyesha namba kuu ya simu ya kila familia. Mtu ambaye namba yake ya simu ni tofauti huipata chini ya jina lake."
+
+msgid "Shows each group member's role next to their name, such as Leader."
+msgstr "Huonyesha jukumu la kila mwanakikundi kando ya jina lake, kama Kiongozi."
+
+msgid "Shows each person's place in their family, such as Wife or Son."
+msgstr "Huonyesha nafasi ya kila mtu katika familia yake, kama Mke au Mwana."
+
+msgid "Shows how each person is connected to the church, such as Member or Visitor."
+msgstr "Huonyesha jinsi kila mtu anavyohusiana na kanisa, kama Mshirika au Mgeni."
+
+msgid "Shows the church positions each person holds today."
+msgstr "Huonyesha nafasi za kanisa ambazo kila mtu anazishikilia leo."
+
 #. Description of the 'Enable Online Giving' (Check) field in DocType 'Cit
 #. Giving Settings'
 msgid "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts."
 msgstr "Huonyesha fomu ya utoaji kwenye ukurasa wa /give. Inahitaji programu ya Payments na mfumo wa malipo. Isipoteuliwa, ukurasa huonyesha tangazo la \"haipatikani\" na kukataa michango mipya."
+
+msgid "Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named."
+msgstr "Huonyesha vikundi ambavyo kila mtu ni mwanakikundi, kwenye safu chini ya jina lake. Ni vikundi amilifu vyenye Onyesha kwenye saraka imeteuliwa tu vinavyotajwa."
 
 #. Label of the section_break_comparison (Section Break) field in DocType 'Cit
 #. Possible Duplicate'
@@ -22969,6 +23323,11 @@ msgstr "Wafanyakazi hufungua programu kwenye dawati, na washirika kwenye lango l
 
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "Wafanyakazi wanaonakili na kubandika data za kanisa kwenye zana ya AI. Ni sera ya kanisa lako tu inayozuia hili."
+
+#. Label of the stage (Select) field in DocType 'Cit Discipline Case'
+#. Label of the stage (Select) field in DocType 'Cit Discipline Step'
+msgid "Stage"
+msgstr "Awamu"
 
 #. Label of the start (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -23538,6 +23897,7 @@ msgstr "Asante"
 
 #. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Wording'
 msgid "Thank You Message"
 msgstr "Ujumbe wa shukrani"
@@ -24273,6 +24633,11 @@ msgstr "Makusanyo ya mchango huu yameghairiwa, kwa hiyo huwezi kubadilisha mtu w
 msgid "The collection row has no person, so the payment is not on a giving statement. If the sign-up is not paid in 24 hours, Churchit cancels it and gives its places to the waitlist."
 msgstr "Safu mlalo ya makusanyo haina mtu, kwa hiyo malipo hayako kwenye taarifa ya michango. Usajili usipolipwa ndani ya saa 24, Churchit inaughairi na kutoa nafasi zake kwa orodha ya kusubiri."
 
+#. Description of the 'Summary' (Small Text) field in DocType 'Cit Discipline
+#. Case'
+msgid "The concern, in a few factual words."
+msgstr "Jambo linalohusika, kwa maneno machache ya ukweli."
+
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
 msgstr "Mstari wa hakimiliki wa wimbo, kama mchapishaji anavyoutoa."
@@ -24334,6 +24699,7 @@ msgstr "Siku ambayo hali ya hitaji ilibadilika kuwa Imejibiwa."
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group
 #. Type'
 #. Description of the 'Requires Approval' (Check) field in DocType 'Cit Group
+#. Type'
 msgid "The default for a new group of this type."
 msgstr "Chaguo-msingi kwa kikundi kipya cha aina hii."
 
@@ -24822,6 +25188,10 @@ msgstr "Kifungu, huku maneno ambayo hujayaandika yakiwa yamefichwa"
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "Vifungu vya Maandiko ambavyo imani hii inasimama juu yake. Vitenganishe kwa nukta mkato."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. A leader who is only a member gets the desk this way, and opens on the Discipline Case list."
+msgstr "Mchungaji, wazee wa kanisa na mashemasi hupata wasifu wa majukumu wa Church Discipline kupitia nafasi zao. Mtu mwenye akaunti anaposhika nafasi ya <b>Pastor</b>, <b>Elder</b> au <b>Deacon</b> katika jedwali la <b>Nafasi</b> la rekodi yake ya Mtu, akaunti yake hupata wasifu huo. Nafasi inapoisha, akaunti hupoteza wasifu huo. Kiongozi ambaye ni mshirika tu hupata dawati kwa njia hii, na hufungua kwenye orodha ya Kesi za nidhamu."
+
 msgid "The people in your household"
 msgstr "Watu wa kaya yako"
 
@@ -24870,6 +25240,10 @@ msgstr "ID ya mtu katika mfumo huo. Uingizaji wa baadaye wa ID hiyohiyo humsasis
 #. Description of the 'Family Id' (Data) field in DocType 'Cit Rock RMS Import'
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "ID ya familia kuu ya mtu. Watu wenye ID ya familia moja wanashiriki Familia."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr "Nafasi za mtu huyo zinazotoa wasifu wa majukumu, kama Elder, zinaisha siku hiyo hiyo, kwa hiyo kiongozi aliyeondolewa uanachama hafungui tena kesi."
 
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."
 msgstr "Picha haikuweza kutumwa kwa AI. Isome tena, au mwombe msimamizi wako wa mfumo akague Flow."
@@ -25010,6 +25384,10 @@ msgstr "Chumba kimezidi idadi ya juu: watu {0} kwa nafasi {1}."
 msgid "The room of this booking asks no questions."
 msgstr "Chumba cha uwekaji nafasi huu hakiulizi maswali."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr "Watu wa mfano wanatoka katika Biblia, kama Ibrahimu na Sara au Ruthu na Boazi. Wakati kanisa lako bado lina jina lake la mwanzo, My Church, data ya mfano inaliita Church at Antioch, na <b>Futa data zote</b> hulirudishia jina lake la mwanzo."
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 msgid "The screening service that ran the check."
 msgstr "Huduma ya ukaguzi iliyofanya ukaguzi huo."
@@ -25055,6 +25433,10 @@ msgstr "Mchawi wa usanidi wa tovuti mpya una hatua ya <b>Wamisionari Mnaowasaidi
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "Namba ya wimbo katika CCLI SongSelect."
+
+#. Description of the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+msgid "The stage of the latest step."
+msgstr "Awamu ya hatua ya mwisho."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The starter web page How We Use AI tells your church in plain words how you use AI: AI is off unless you turn it on, only named staff use it, staff use a local model or give an AI app only what a task needs, AI does not write sermons or prayers for the pastor, and no AI talks to members or guests."
@@ -25719,6 +26101,9 @@ msgstr "Tovuti hii bado haiwezi kutuma jumbe fupi. Mwombe Msimamizi wa mfumo aja
 msgid "This site cannot send texts."
 msgstr "Tovuti hii haiwezi kutuma jumbe fupi."
 
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr "Tovuti hii bado ina data ya mfano ya awali. Kwanza bofya Futa data zote kwenye ukurasa wa Data ya mfano, kisha uunde data ya mfano tena."
+
 msgid "This slide is not public"
 msgstr "Slaidi hii si ya umma"
 
@@ -25749,6 +26134,10 @@ msgstr "Hii itafuta kabisa rekodi <strong>ZOTE</strong> katika:"
 #, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "Rekodi hii ya {0} ni ya kanisa jingine."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Three Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event), <b>Transferred to another church</b> (when you confirm a member transfer out) and <b>Removed from membership</b> (when the leaders close a Discipline Case as Removed from Membership). Add your own on the Inactive Reason list."
+msgstr "Sababu tatu za kutokuwa amilifu huwekwa kwa ajili yako na haziwezi kufutwa wala kubadilishwa jina: <b>Deceased</b> (unapoongeza tukio la maisha la Kifo), <b>Transferred to another church</b> (unapothibitisha uhamisho wa mshirika wa kwenda nje) na <b>Removed from membership</b> (viongozi wanapofunga Kesi ya nidhamu kama Ameondolewa kwenye uanachama). Ongeza zako mwenyewe kwenye orodha ya Sababu ya kutokuwa amilifu."
 
 #. Option for the 'Repeat Day of Week' (Select) field in DocType 'Cit Event'
 msgid "Thursday"
@@ -26038,6 +26427,10 @@ msgstr "Ili kukipa kikundi muda wa kawaida wa kukutana, bofya <b>Vitendo</b>, ki
 msgid "To give the people who set up a room what they need, open the Room Booking, click <b>Print</b> and choose <b>Setup Sheet</b>. The sheet shows the room, the times, the purpose and the requester, the setup with its capacity and description, the setup notes, the equipment and the answers to the room's questions. Print it or click <b>Get PDF</b>."
 msgstr "Ili kuwapa wanaoandaa chumba wanachohitaji, fungua Uwekaji nafasi wa chumba, bofya <b>Chapisha</b> na uchague <b>Karatasi ya mpangilio</b>. Karatasi hiyo inaonyesha chumba, nyakati, madhumuni na mwombaji, mpangilio wa chumba pamoja na idadi yake ya juu na maelezo yake, madokezo ya maandalizi, vifaa na majibu ya maswali ya chumba. Ichapishe au bofya <b>Pata PDF</b>."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. To take it from a leader who holds one of these positions, end the position."
+msgstr "Ili kutoa wasifu huo kwa nafasi nyingine, kama vile Askofu, Msimamizi wa mfumo huweka <b>Wasifu wa majukumu</b> wa aina hiyo ya nafasi kuwa Church Discipline. Ili kumpa kiongozi mmoja zaidi, Msimamizi wa mfumo huongeza <b>Church Discipline</b> kwenye <b>Wasifu wa majukumu</b> wa <b>Mtumiaji</b> wa kiongozi huyo. Ili kumwondolea kiongozi anayeshika mojawapo ya nafasi hizi, maliza nafasi hiyo."
+
 #. Description of the Onboarding Step 'Email Configuration'
 msgid ""
 "To invite church members as portal users, the system needs to be able to send them a welcome email with login instructions. This requires an outgoing email account to be configured.\n"
@@ -26108,6 +26501,10 @@ msgstr "Ili kuchapisha hitaji moja, lifungue, bofya <b>Chapisha</b> na uchague m
 
 msgid "To print the booklet, print double-sided and flip on the short edge. Keep the sheets in order, then fold the stack in half with the cover on the outside."
 msgstr "Ili kuchapisha kijitabu, chapisha pande zote mbili na ugeuze kwenye ukingo mfupi. Panga karatasi kwa mfuatano, kisha kunja rundo katikati jalada likiwa nje."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "To receive the person back into membership later, ask the church office to set their Status to Active and add a Membership life event on their Person."
+msgstr "Ili kumpokea mtu tena kwenye uanachama baadaye, iombe ofisi ya kanisa iweke Hali yake kuwa Amilifu na iongeze tukio la maisha la Uanachama kwa Mtu wake."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "To remove the people and families that one import added, for example after an import with wrong columns, do it soon, before people add attendance or gifts to the new records. You need the right to delete people and families, which a Church Manager has."
@@ -26360,10 +26757,6 @@ msgstr "Kuwasha Makanisa mengi hubadilisha kila rekodi na kila mtumiaji. Huwezi 
 msgid "Turns one shipped website page on or off."
 msgstr "Inawasha au kuzima ukurasa mmoja wa tovuti unaokuja na Churchit."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "Two Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event) and <b>Transferred to another church</b> (when you confirm a member transfer out). Add your own on the Inactive Reason list."
-msgstr "Sababu mbili za kutokuwa amilifu huwekwa kwa ajili yako na haziwezi kufutwa wala kubadilishwa jina: <b>Deceased</b> (unapoongeza tukio la maisha la Kifo) na <b>Transferred to another church</b> (unapothibitisha uhamisho wa mshirika wa kwenda nje). Ongeza zako mwenyewe kwenye orodha ya Sababu ya kutokuwa amilifu."
-
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "Visanduku viwili kwenye kichupo cha Maelezo zaidi vinadhibiti kile umma unachoona:"
@@ -26460,12 +26853,20 @@ msgstr "Haijasawazishwa"
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "Chini ya <b>Vitendo</b> kwenye shughuli iliyohifadhiwa kuna <b>Kituo cha kuwasili</b>, <b>Weka nafasi ya chumba</b>, <b>Kijarida kipya</b>, <b>Tuma barua pepe kwa timu</b> na <b>Jaza mahitaji yaliyo wazi</b>. Chini ya <b>Tazama</b> kuna ripoti za <b>Ratiba ya timu</b>, <b>Vipengee vilivyosajiliwa</b> na <b>Watu waliojisajili</b>. Kila kimoja kinaonekana tu kwa watumiaji wanaoruhusiwa kukitumia."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr "Chini ya <b>Anwani za kaya</b>, <b>Taarifa zangu</b> pia inaonyesha anwani za Familia ya mshirika. Mshirika asiye na anwani yake mwenyewe anaona kwamba kanisa tayari lina anwani ya kaya yake, na barua huenda huko."
+
 msgid "Under Budget"
 msgstr "Chini ya bajeti"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Under each tick, a line says whether AI is in use now, so people can choose before anyone turns AI on."
 msgstr "Chini ya kila kisanduku, mstari unaonyesha kama AI inatumika sasa, ili watu waweze kuchagua kabla mtu yeyote hajawasha AI."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr "Chini ya jedwali, Churchit huonyesha ndugu ambao huandiki kwa mtu huyu:"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
@@ -26578,12 +26979,14 @@ msgstr "Zinazokuja"
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events"
 msgstr "Shughuli zinazokuja"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events (Days)"
 msgstr "Shughuli zinazokuja (siku)"
@@ -26719,6 +27122,7 @@ msgstr "Tumia jedwali la <b>Mahusiano</b> kurekodi ndugu anayeishi katika kaya n
 #. Label of the use_recommended_list (Button) field in DocType 'Cit AI
 #. Settings'
 #. Label of the use_recommended_private_list (Button) field in DocType 'Cit AI
+#. Settings'
 msgid "Use the Recommended List"
 msgstr "Tumia orodha inayopendekezwa"
 
@@ -27515,6 +27919,10 @@ msgstr "Mfumo wa malipo ukitoza kiasi kisicho sahihi, au ukitoza rekodi ambayo t
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "Mfumo wa malipo unapothibitisha malipo, Churchit inalinganisha kile mfumo wa malipo ulichotoza na Mchango wa mtandaoni:"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr "Jinsia ikiamua neno na mtu hana jinsia, maneno yote mawili huonyeshwa, kama Mjukuu wa kiume au Mjukuu wa kike. Churchit isipoweza kubaini uhusiano, kwa mfano kati ya wajukuu wawili wa mtu mkuu wa mawasiliano, jina pekee huonyeshwa. Ili kubadilisha uhusiano, fungua familia au mtu anayeurekodi."
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -27580,6 +27988,10 @@ msgstr "Unapothibitisha uhamisho wa <b>Nje</b>, Uanachama wa mtu hubadilika kuwa
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "Unapotoa kwa njia hii, tumia namba yako ya bahasha {0} kama kumbukumbu ya malipo."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people see this change on the Person, but not the case."
+msgstr "Unapohifadhi kesi kama <b>Ameondolewa kwenye uanachama</b>, Uanachama wa mtu huyo hubadilika kuwa Taarifa za mawasiliano, Hali yake kuwa Si amilifu, na Sababu yake ya kutokuwa amilifu kuwa \"Removed from membership\", kama katika uhamisho wa mshirika wa kwenda nje. Wafanyakazi wanaoweza kuona watu wanaona mabadiliko haya kwa Mtu huyo, lakini hawaoni kesi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a family with a Primary Contact, Churchit fills in each blank role:<br>- The primary contact and their spouse are Adults.<br>- A son, daughter, stepchild or grandchild under the Adult Age is a Child.<br>- Any other member at or above the Adult Age is an Other Adult."
@@ -27726,6 +28138,10 @@ msgstr "Nani anaweza kuitumia"
 msgid "Who Is With You?"
 msgstr "Uko pamoja na nani?"
 
+#. Label of the present (Data) field in DocType 'Cit Discipline Step'
+msgid "Who Was There"
+msgstr "Waliokuwepo"
+
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
 #. (Section Break) field in DocType 'Cit AI Settings'
 msgid "Who can connect an AI app once MCP is open, and how to take that away."
@@ -27801,15 +28217,20 @@ msgid "Why a Church Manager released the person to someone a Pickup Restriction 
 msgstr "Kwa nini Msimamizi wa kanisa alimkabidhi mtu kwa mtu ambaye Zuio la kumchukua mtoto linamtaja."
 
 #. Description of a DocType
-msgid "Why a person is no longer active. Deceased is set by a Death life event, and Transferred to another church by a confirmed Member Transfer out. Those two cannot be deleted or renamed."
-msgstr "Kwa nini mtu si amilifu tena. \"Deceased\" huwekwa na tukio la maisha la Kifo, na \"Transferred to another church\" huwekwa na Uhamisho wa mshirika wa kwenda nje uliothibitishwa. Sababu hizo mbili haziwezi kufutwa wala kubadilishwa jina."
+msgid "Why a person is no longer active. Deceased is set by a Death life event, Transferred to another church by a confirmed Member Transfer out, and Removed from membership by a Discipline Case. Those three cannot be deleted or renamed."
+msgstr "Kwa nini mtu si amilifu tena. \"Deceased\" huwekwa na tukio la maisha la Kifo, \"Transferred to another church\" huwekwa na Uhamisho wa mshirika wa kwenda nje uliothibitishwa, na \"Removed from membership\" huwekwa na Kesi ya nidhamu. Sababu hizo tatu haziwezi kufutwa wala kubadilishwa jina."
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
-msgstr "Kwa nini mtu huyu si amilifu tena. Tukio la maisha la Kifo linaweka \"Deceased\", na Uhamisho wa mshirika wa kwenda nje uliothibitishwa unaweka \"Transferred to another church\". Ongeza sababu zako mwenyewe kwenye orodha ya Sababu ya kutokuwa amilifu."
+msgid "Why this person is no longer active. A Death life event sets Deceased, a confirmed Member Transfer out sets Transferred to another church, and a Discipline Case sets Removed from membership. Add your own reasons to the Inactive Reason list."
+msgstr "Kwa nini mtu huyu si amilifu tena. Tukio la maisha la Kifo linaweka \"Deceased\", Uhamisho wa mshirika wa kwenda nje uliothibitishwa unaweka \"Transferred to another church\", na Kesi ya nidhamu inaweka \"Removed from membership\". Ongeza sababu zako mwenyewe kwenye orodha ya Sababu ya kutokuwa amilifu."
 
 msgid "Window (Days)"
 msgstr "Kipindi (siku)"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "With Witnesses"
+msgstr "Pamoja na mashahidi"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "With branch churches, only the person's own church can add a block for them."
@@ -28385,13 +28806,13 @@ msgstr "Mtoto wako anajiunga na kaya yako."
 
 #. Description of the Onboarding Step 'Church Information'
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"Taarifa za kanisa lako zinaonekana kwenye tovuti ya kanisa, kwenye vichwa vya barua na kwenye ripoti. Badilisha jina la mfano 'My Church' kuwa jina la kanisa lako. Ongeza nembo yako, anwani na maelezo mafupi.\n"
+"Taarifa za kanisa lako zinaonekana kwenye tovuti ya kanisa, kwenye vichwa vya barua na kwenye ripoti. Badilisha jina la mfano kuwa jina la kanisa lako. Ongeza nembo yako, anwani na maelezo mafupi.\n"
 "\n"
 "Bofya kanisa lako kwenye orodha ili kulifungua. Ili kuona kila sehemu ina maana gani, fungua menyu yenye nukta tatu juu ya ukurasa na ubofye Anza maelekezo ya hatua kwa hatua.\n"
 "\n"
@@ -28970,6 +29391,10 @@ msgid "{0} belongs to another church, so only that church can open a counseling 
 msgstr "{0} ni wa kanisa lingine, kwa hiyo ni kanisa hilo pekee linaloweza kufungua kesi ya ushauri nasaha kwa ajili yake."
 
 #, python-brace-format
+msgid "{0} belongs to another church, so only that church can open a discipline case for them."
+msgstr "{0} ni wa kanisa jingine, kwa hiyo ni kanisa hilo pekee linaloweza kufungua kesi ya nidhamu kwa ajili yake."
+
+#, python-brace-format
 msgid "{0} belongs to another church, so only that church can open cards on it."
 msgstr "{0} ni ya kanisa jingine, kwa hiyo ni kanisa hilo tu linaloweza kufungua kadi ndani yake."
 
@@ -29314,6 +29739,10 @@ msgid "{0} is larger than {1} MB."
 msgstr "{0} ni kubwa kuliko MB {1}."
 
 #, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr "{0} ameunganishwa kama mwenzi kwenye fomu ya Mtu, kwa hiyo uhusiano wake unabaki {1}. Ili kuubadilisha, futa Mwenzi kwenye fomu ya Mtu ya {0}."
+
+#, python-brace-format
 msgid "{0} is listed twice. Please remove the duplicate {1}."
 msgstr "{0} imeorodheshwa mara mbili. Tafadhali ondoa {1} iliyorudiwa."
 
@@ -29458,6 +29887,10 @@ msgid "{0} is shared by every church. Only someone who works across every church
 msgstr "{0} hushirikiwa na kila kanisa. Ni mtu anayefanya kazi katika makanisa yote pekee anayeweza kuongeza, kubadilisha au kufuta rekodi yake."
 
 #, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr "{0} ni Mwasiliani Mkuu, kwa hiyo uhusiano wake unabaki wazi: uhusiano wa kila mwanachama mwingine ni kwake."
+
+#, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0} ndiye Mtu mkuu wa mawasiliano mpya. Jina la familia limebadilishwa kutoka {1} kuwa {2}, na uhusiano wa kila mwanafamilia sasa ni uhusiano wake na {0}."
 
@@ -29546,6 +29979,10 @@ msgid "{0} needs these checks, cleared and current on {1}: {2}. {3} is missing {
 msgstr "Kwa {0} unahitajika ukaguzi huu, uliopita na ulio halali tarehe {1}: {2}. {3} hana {4}."
 
 #, python-brace-format
+msgid "{0} now belongs to another church, so only that church can remove them from membership."
+msgstr "{0} sasa ni wa kanisa jingine, kwa hiyo ni kanisa hilo pekee linaloweza kumwondoa kwenye uanachama."
+
+#, python-brace-format
 msgid "{0} of 100 learned"
 msgstr "{0} kati ya 100 kimejifunzwa"
 
@@ -29592,6 +30029,10 @@ msgstr "{0}, {1}"
 #, python-brace-format
 msgid "{0} open"
 msgstr "{0} wazi"
+
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr "{0} au {1}"
 
 #, python-brace-format
 msgid "{0} people"
@@ -29668,6 +30109,10 @@ msgstr "{0} inatumia {1}, ambayo haiwezi kujazwa kwa kila mtu. Tumia vishika naf
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0} ameongezwa kwenye kaya yako."
+
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr "{1} imeondolewa kwa {0}, kwa sababu ni Mwenzi aliyeunganishwa kwenye fomu ya Mtu ya {2} pekee aliye mume au mke."
 
 #, python-brace-format
 msgid "{0} was not booked from {1} to {2}: the room is taken or cannot be booked."

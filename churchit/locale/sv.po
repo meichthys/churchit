@@ -691,6 +691,10 @@ msgstr "- <b>Importera sångfiler</b>: klicka på <b>Importera sångfiler</b> i 
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>Importerad från</b> och <b>Person-ID</b>: systemets namn och givarens ID från din personimport. Lämna Importerad från tomt när du importerade personerna från ett kalkylblad."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr ""
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
 msgstr "- <b>Inaktiv</b>: församlingen stöder inte längre den här missionären. Posten finns kvar för din historik, men utelämnas från församlingskatalogen, sidan Mission på webbplatsen och dess karta, och från Veckans missionär i församlingsbladet."
@@ -980,6 +984,10 @@ msgstr "- <b>Telefonnummer</b>: när du sparar skriver Churchit varje nummer på
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "- <b>Gåvolöften</b> och <b>Gåvobesked</b>: vad medlemmen har lovat att ge och har gett, och årsbeskeden att skriva ut (se <a href=\"/desk/manual%3A-finances\">handboken Ekonomi</a>)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>Position List</b>: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed."
+msgstr ""
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>Prayer For</b>: the person that the request is for. Leave it blank for a general request, such as peace in the church. To pray for another kind of record, such as a Missionary, a Family or a Group, change <b>Prayer For Type</b> first."
 msgstr "- <b>Bön för</b>: den person som förbönsämnet gäller. Lämna tomt för ett allmänt förbönsämne, till exempel frid i församlingen. För att be för en annan sorts post, till exempel en missionär, en familj eller en grupp, ändrar du först <b>Typ av bön för</b>."
@@ -1173,8 +1181,8 @@ msgid "- <b>Show Email in the Member Directory</b>, and the same boxes for Phone
 msgstr "- <b>Visa e-post i medlemskatalogen</b>, och samma rutor för telefon, adress och födelsedag, avgör vad andra medlemmar ser i medlemsportalens katalog. Nya personer börjar med valen i Personinställningar (<b>Nya personer visar sin e-post</b> och de andra): e-post, telefon och födelsedag visas, adress är dold. Personer som läggs till från ett kort eller vid en första inloggning i portalen delar ingenting förrän de väljer. Medlemmar ändrar de här valen själva i medlemsportalen."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- <b>Show in Directory</b>: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked."
-msgstr "- <b>Visa i katalogen</b>: listar gruppens medlemmar i den tryckta församlingskatalogen, när alternativen Grupplista och Gruppmedlemmar är ikryssade."
+msgid "- <b>Show in Directory</b>: lets the printed Church Directory name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the module that you are in. The pages you use every day are at the top, and the others are in folders."
@@ -1517,6 +1525,10 @@ msgstr "- En givare som har avregistrerat sig från all e-post får inget gåvob
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- Ett stort meddelande kan ta en stund. Om det fortfarande skickas efter den tillåtna tiden fortsätter det av sig självt ungefär 15 minuter senare."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A leader never sees a case about themselves."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- En medlem kan bara välja sig själv och de barn som medlemmen får redigera. Om du vill att en Vuxen också ska kunna välja de andra vuxna i hushållet kryssar du i <b>Vuxna får förhandsinchecka andra vuxna i sitt hushåll</b> i Incheckningsinställningar."
@@ -1545,6 +1557,10 @@ msgstr "- Ett avsnitt behåller sin grupp när gruppen tas bort, men visar då i
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
 msgstr "- En person kan kopiera och klistra in församlingsdata i vilket AI-verktyg som helst. Bara din församlings policy stoppar detta."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A person who shares their email, phone or address but has none of their own shows the family's instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person with an API key, an OAuth token or a signed-in session can read and write through the REST API and Frappe's command line tool, whether AI is on or not. While AI is off, also untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>, so that no new app can register itself."
 msgstr "- En person med en API-nyckel, en OAuth-token eller en inloggad session kan läsa och skriva via REST API och Frappes kommandoradsverktyg, oavsett om AI är på eller inte. Medan AI är avstängt, kryssa också ur <b>Aktivera dynamisk klientregistrering</b> i <b>OAuth-inställningar</b>, så att ingen ny app kan registrera sig själv."
@@ -1556,6 +1572,10 @@ msgstr "- En persons senaste genomförda besök visas som <b>Senast besökt</b> 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A person's notes show in the Activity list at the bottom of their form, on the day each note records. Tick <b>Pinned</b> to keep a note at the top."
 msgstr "- En persons anteckningar visas i aktivitetslistan längst ned i formuläret, på den dag som varje anteckning anger. Kryssa i <b>Fäst</b> för att behålla en anteckning överst."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A record with <b>Shared with All Churches</b> ticked, such as a sermon, appears on the pages of every church. The <a href=\"/desk/manual%3A-foundations\">Foundations manual</a> explains sharing."
@@ -1738,6 +1758,10 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit skapar de första tillfällena en stund efter att du har sparat mallen. Varje dag skapar det de nästa i förväg, för antalet veckor i <b>Skapa veckor i förväg</b> (8 från början), så att de syns i kalendern tidigt."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes the names except the last name, the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
 msgstr "- Churchit tar bort namnen utom efternamnet, e-postadresserna, telefonnumren, adresserna, breven, fotot, de medicinska anteckningarna, nödkontakten, allergierna, bröllopsdagen, färdigheterna, församlingsfälten, portalinloggningen och det importerade ID:t. Personen döljs i katalogen, och portalinloggningen inaktiveras."
 
@@ -1788,6 +1812,10 @@ msgstr "- Varje familj är en post, med sitt foto och sina namn. Den primära e-
 #. Paragraph text in the Manual: People Workspace
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- Varje importerad person har källan Import, och Importerad från och Importerat ID visar var personen kom ifrån."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Each night, Churchit writes this week and counts last week again, so a late check-in or a late collection still counts. Members, groups and serving are counted on the day the record is written."
@@ -2049,6 +2077,10 @@ msgstr "- Skriv ut och posta gåvobeskeden som saknar e-postadress. Om webbplats
 msgid "- Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on event sign-ups are removed, also on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name."
 msgstr "- Poster om personen förlorar sin historik, sina kommentarer och bilagor: bakgrundskontroller, omsorgsförfrågningar, samtalsärenden, gåvobesked, tjänstgöringar och andra. Personens personanteckningar, kontaktkort, formulärsvar, förfrågningar om att gå med i grupp och de hämtningsförbud som skyddar personen tas bort. Personens öppna uppföljningskort stängs. Personens svar och inskrivna uppgifter vid anmälningar till samlingar tas bort, även vid gästanmälningar som gjorts med någon av personens e-postadresser. Personens kön blir Okänd, och familjenamnet förlorar personens förnamn."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- Remove Personal Data keeps the case but deletes its comments and attachments."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Reports for a date range include all of the last day, so a gift at 11:59 PM on the last day counts."
 msgstr "- Rapporter för en period omfattar hela den sista dagen, så en gåva kl. 23.59 den sista dagen räknas."
@@ -2258,8 +2290,8 @@ msgid "- The portal login moves to the kept record when it has none. The kept pe
 msgstr "- Portalinloggningen flyttas till den bevarade posten när den inte har någon. Den bevarade personen stannar i sin egen familj, eller går med i den borttagna postens familj när den inte har någon."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- Huvudkontakten och dennes make eller maka kallas Man och Hustru utifrån fältet Make eller maka hos personen. En medlems make eller maka utan relation får en från medlemmen, till exempel Svärdotter för en sons hustru."
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The public church calendar shows the rooms of an Event's approved bookings."
@@ -2421,6 +2453,10 @@ msgstr "- Använd, Använd typ, Använd brådskegrad och Skriv e-postmeddelandet
 msgid "- When <b>Email Before a Planned Visit</b> is on under Reminders in <b>People Settings</b>, a Planned or Scheduled visit emails the visitor and the Church Managers before the visit. <b>Days Before the Visit</b> sets when (1 day at first)."
 msgstr "- När <b>E-post före ett planerat besök</b> är på under Påminnelser i <b>Personinställningar</b> skickar ett planerat besök e-post till den som ska besökas och till församlingsadministratörerna före besöket. <b>Dagar före besöket</b> anger när (1 dag från början)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- When AI is turned on (see <a href=\"/desk/manual%3A-foundations\">AI and your church's data</a>), Churchit's AI features send cases only to a local or zero retention model, and Flow knowledge does not read them."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- When a form asks for an Event, such as a Bulletin or a Collection, the list shows the events from today on first, then the past ones."
 msgstr "- När ett formulär frågar efter en Samling, till exempel ett Församlingsblad eller en Kollekt, visar listan samlingarna från i dag och framåt först, sedan de som har varit."
@@ -2498,8 +2534,8 @@ msgid "- When you add or change an address, Churchit sends the address text, nev
 msgstr "- När du lägger till eller ändrar en adress skickar Churchit adresstexten, aldrig ett namn, till söktjänsten för OpenStreetMap och fyller i adressens position inom några sekunder. Om tjänsten inte hittar adressen kommer den inte med på kartan: rätta den och spara igen."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- När du ändrar huvudkontakten byter familjen namn, och varje relation ändras till relationen till den nya huvudkontakten. En relation som Churchit inte kan avgöra töms, och ett meddelande nämner de medlemmar som du ska ange för hand."
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you give a Married person a spouse, the spouse is linked back as Married and gets the same Wedding life event, with its date, location and officiant. The couple shares one family: if only one has a family, the other joins it. If neither has one, Churchit makes a family named after the person you save."
@@ -2548,6 +2584,10 @@ msgstr "- Med Uppföljning behövs ikryssat öppnar <b>Planera uppföljning</b> 
 #. Paragraph text in the Manual: People Workspace
 msgid "- With more than one church, a family belongs to the church of its Primary Contact."
 msgstr "- Med flera församlingar tillhör en familj församlingen för sin huvudkontakt."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- With more than one church, leaders see only the cases of their own churches, and only the person's church can open a case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- With more than one church, the Calendar of a church with published branch churches offers <b>Include branch churches</b>."
@@ -2727,6 +2767,10 @@ msgstr "1. Lägg till en Användare för incheckningsterminalen, med rollen <b>F
 msgid "1. Add a row and fill in the <b>Date Received</b>."
 msgstr "1. Lägg till en rad och fyll i <b>Mottagningsdatum</b>."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Add a row to <b>Steps</b> for each meeting with the person: the <b>Date</b>, the <b>Stage</b> and <b>Who Was There</b>.<br>2. Open the row to write the <b>Notes</b>.<br>3. Save. The case shows the <b>Stage</b> of its latest step."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Add an Alms Request with the <b>Recipient</b> (a person or a family), the <b>Amount</b> and the need. With more than one church, the <b>Requester</b> must be a person of your church."
 msgstr "1. Lägg till en Ansökan om ekonomisk hjälp med <b>Mottagare</b> (en person eller en familj), <b>Belopp</b> och behovet. Med flera församlingar måste <b>Sökande</b> vara en person i din församling."
@@ -2824,8 +2868,8 @@ msgid "1. Open <b>Care Requests</b> and click <b>Add Care Request</b>.<br>2. Pic
 msgstr "1. Öppna <b>Omsorgsförfrågningar</b> och klicka på <b>Lägg till omsorgsförfrågan</b>.<br>2. Välj den <b>Person</b> som förfrågan gäller. <b>Omsorgsgivare</b> fylls i från personens omsorgstilldelning (se nedan). Du kan ändra den.<br>3. Välj <b>Typ</b>, till exempel Måltider eller Sjukhusbesök, och <b>Brådska</b>. Du kan lägga till fler typer av omsorgsförfrågan.<br>4. Beskriv behovet och spara."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
-msgstr "1. Öppna <b>Församlingskatalog</b> i sidofältet Personer.<br>2. Välj alternativen (se nedan). Förhandsvisningen uppdateras efter varje val.<br>3. Klicka på <b>Skriv ut katalog</b> för att öppna katalogen som PDF och skriv ut den därifrån."
+msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open <b>Church Emails</b> and click <b>Add Church Email</b>. You can also open a <a href=\"/desk/manual%3A-people\">Group</a> and click <b>Actions</b>, then <b>Send Church Email</b>, or tick people in the <a href=\"/desk/manual%3A-people\">Person</a> list and click <b>Actions</b>, then <b>New Church Email</b>."
@@ -2846,6 +2890,10 @@ msgstr "1. Öppna <b>Kontroller av kontaktuppgifter</b> i mappen Data, klicka p�
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Customize Form</b> and choose Person or Family.<br>2. Find the row <b>Church Fields</b> at the end of the fields table, and add the new field below it. Do not tick <b>Mandatory</b>: Churchit adds people from cards, imports and the member portal without church fields.<br>3. To show a Person field only to Church Managers, Church People Editors and check-in users, set its <b>Perm Level</b> to 1. Do not set a Perm Level on a Family field: nobody could see it.<br>4. Click <b>Update</b>."
 msgstr "1. Öppna <b>Anpassa formulär</b> och välj Person eller Familj.<br>2. Hitta raden <b>Församlingsfält</b> i slutet av fälttabellen och lägg till det nya fältet under den. Kryssa inte i <b>Obligatoriskt</b>: Churchit lägger till personer från kort, importer och medlemsportalen utan församlingsfält.<br>3. För att visa ett personfält bara för församlingsadministratörer, personredigerare och incheckningsanvändare sätter du dess <b>Behörighetsnivå</b> till 1. Sätt ingen behörighetsnivå på ett familjefält: ingen skulle kunna se det.<br>4. Klicka på <b>Uppdatera</b>."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>Add Discipline Case</b>.<br>2. Pick the <b>Person</b>.<br>3. In <b>Summary</b>, write the concern in a few factual words.<br>4. Save."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it is not at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -2978,6 +3026,10 @@ msgstr "1. Spara en smart lista för varje steg, till exempel en lista över per
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Set <b>DocType</b> to the record to send, such as Person or Connection Card, and <b>Doc Event</b> to when it goes, such as after_insert for a new record."
 msgstr "1. Ange <b>DocType</b> till posten som ska skickas, till exempel Person eller Kontaktkort, och <b>Dokumenthändelse</b> till när den skickas, till exempel after_insert för en ny post."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Set the <b>Status</b>: <b>Restored</b> when the person repents, <b>Removed from Membership</b> when the church removes them, or <b>Closed</b> when the case ends in another way.<br>2. Fill in the <b>End Date</b>.<br>3. Save."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.<br>2. Click <b>Open</b> beside a task. A new task opens in a new tab, filled in and not saved.<br>3. Check it, change what you want and save. Then assign it to a person (see Tasks)."
@@ -3587,8 +3639,8 @@ msgid "<b>Churches in the EU or the UK.</b> Church records can show religious be
 msgstr "<b>Församlingar i EU eller Storbritannien.</b> Församlingsposter kan visa religiös övertygelse, som lagen skyddar med extra omsorg. Underteckna leverantörens personuppgiftsbiträdesavtal (DPA) innan du skickar personuppgifter, och fråga ditt dataskyddsombud om du först behöver göra en konsekvensbedömning avseende dataskydd (DPIA)."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each person's primary phone and email.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
-msgstr "<b>Kontaktuppgifter</b> (alla på från början)<br>- <b>Telefonnummer</b> och <b>E-post</b>: varje persons primära telefon och e-postadress.<br>- <b>Adresser</b>: varje familjs primära adress. En medlem vars egen primära adress skiljer sig visar den under sitt namn."
+msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. A member whose own primary phone or email differs shows it under their name.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
+msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<b>Copy</b> puts an answer on the clipboard. The AI does not write a sermon or a prayer. Where Christian traditions differ, the questions show the main views fairly, and the AI adds no teaching that the sermon does not give. Verse text in an answer comes from your church's free default translation, never from the AI. Read each answer against your own teaching."
@@ -3669,6 +3721,10 @@ msgstr "<b>Gäster och deras Person.</b> En gästs anmälan har ingen Person fr�
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>Antal närvarande</b> är antalet personer i lokalen, med eller utan namn (se Antal närvarande under Incheckningsstation)."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -3783,8 +3839,8 @@ msgid "<b>Shared emails and phones.</b> When two people really use the same emai
 msgstr "<b>Delade e-postadresser och telefonnummer.</b> När två personer verkligen använder samma e-postadress eller telefon, till exempel ett pars gemensamma e-postadress eller ett barn som använder en förälders telefon, anger du den hos båda. Lämna <b>Delad från</b> tomt på ägarens rad, oftast den som använder den för att logga in i medlemsportalen. På alla andras rader sätter du Delad från till ägaren. En familj kan använda en medlems e-postadress eller telefon utan Delad från."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
-msgstr "<b>Visa</b><br>- <b>Foton</b>: visar fotona.<br>- <b>Uppdrag</b>: visar de uppdrag i församlingen som varje person har i dag.<br>- <b>Medlemskap</b> (på från början): visar hur varje person är ansluten, till exempel Medlem eller Besökare.<br>- <b>Familjerelationer</b> (på från början): visar varje persons relation i familjen, till exempel Hustru eller Son."
+msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Group Names</b>: shows the groups each person belongs to, on a row under their name. Only active groups with <b>Show in Directory</b> ticked are named.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<b>Sign in to Churchit with another account</b>, such as Google, Keycloak or Authentik:"
@@ -4067,8 +4123,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/care-requests-light.webp?v=2d359d39\" alt=\"Omsorgstavlan, med en förfrågan i vardera Begärd, Prioriterad och Pågående\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/care-requests-dark.webp?v=1522c355\" alt=\"Omsorgstavlan, med en förfrågan i vardera Begärd, Prioriterad och Pågående\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"Valen för församlingskatalogen och förhandsvisningen med varje familjs foto, medlemskap, telefon, e-postadress och adress\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"Valen för församlingskatalogen och förhandsvisningen med varje familjs foto, medlemskap, telefon, e-postadress och adress\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=8cca979d\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=9cbc77a1\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
@@ -4442,6 +4498,10 @@ msgstr "<span class=\"h2\">🔖Bibelhänvisningar</span>"
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗Skicka poster till andra system</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🕊️Church Discipline</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h2\">🖥️Presentations</span>"
 msgstr "<span class=\"h2\">🖥️Presentationer</span>"
@@ -4787,6 +4847,10 @@ msgstr "<span class=\"h3\">Churchits agenter i Flow</span>"
 msgid "<span class=\"h3\">Churchit's rules for AI apps</span>"
 msgstr "<span class=\"h3\">Churchits regler för AI-appar</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Close a case</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"h3\">Colors and look</span>"
 msgstr "<span class=\"h3\">Färger och utseende</span>"
@@ -4934,6 +4998,10 @@ msgstr "<span class=\"h3\">Gåvor från gäster</span>"
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Give links and QR codes</span>"
 msgstr "<span class=\"h3\">Länkar och QR-koder för att ge</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Give the leaders access</span>"
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Giving reports</span>"
@@ -5163,6 +5231,10 @@ msgstr "<span class=\"h3\">Anteckningar för lyssnare</span>"
 msgid "<span class=\"h3\">On the website</span>"
 msgstr "<span class=\"h3\">På webbplatsen</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Open a case</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Open an event for sign-ups</span>"
 msgstr "<span class=\"h3\">Öppna en samling för anmälningar</span>"
@@ -5315,6 +5387,10 @@ msgstr "<span class=\"h3\">Registrera en återbetalning</span>"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h3\">Record an answer</span>"
 msgstr "<span class=\"h3\">Registrera ett svar</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Record each step</span>"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Rehearsal media</span>"
@@ -5773,6 +5849,10 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Ta bort en person</span><br>Att ta bort en person är något annat: det tar bort personen från familjen och make eller maka, tar bort de relationer som andra har med personen och raderar personens medlemskapshistorik, så personen försvinner ur rapporten Medlemskapsändringar. Använd Ta bort personuppgifter när någon ber om att bli glömd, och Slå samman för en dubblett."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case keeps no change history, so a deleted note or case is gone for good. Cases do not show on the person's timeline or in search. An AI app that a leader connects can read the cases, as the leader can.<br>In a comment, @mention only other leaders: a mention sends the comment to that user, also by email. Files that you attach to a case must be private."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You cannot undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Slå samman två personer</span><br>Du kan inte ångra en sammanslagning. Den borttagna posten raderas för alltid."
 
@@ -5868,6 +5948,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Exempel</span><br>Var
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Each fall, the church secretary prints a directory booklet for the members. She ticks Members Only, Photos and Hide Non Active People, adds the Birthday List and the Notes Page, and ticks Booklet and Page Numbers. She prints the PDF double-sided, folds the sheets in half and staples them."
 msgstr "<span class=\"manual-callout manual-callout-note\">Exempel</span><br>Varje höst skriver församlingens sekreterare ut ett katalogshäfte för medlemmarna. Hon kryssar i Endast medlemmar, Foton och Dölj personer som inte är aktiva, lägger till Födelsedagslista och Anteckningssida och kryssar i Häfte och Sidnummer. Hon skriver ut PDF-filen dubbelsidigt, viker arken på mitten och häftar dem."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Elder Brown hears that Tom, a member, has left his family. He meets Tom alone and opens a case with a Private Conversation step. Tom does not listen, so a month later Elder Brown goes back with two other elders and adds a With Witnesses step. Tom repents, the elders add a Restoration step, and they set the Status to Restored."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>First Church already has a website made by a designer. It wants Churchit only for the member portal, online giving and the calendar. It ticks Turn Off the Public Website and puts links to /give and /calendar on its own website. Members who follow those links sign in once."
@@ -6155,8 +6239,12 @@ msgid "<table class=\"manual-table\"><tr><th>Purpose</th><th>Used for</th></tr><
 msgstr "<table class=\"manual-table\"><tr><th>Syfte</th><th>Används för</th></tr><tr><td><b>Församlingsnyheter</b></td><td>Ett nytt Församlingsutskick.</td></tr><tr><td><b>Gruppmeddelanden</b></td><td>Ett Församlingsutskick som skickas från en Grupp.</td></tr><tr><td><b>Trygghet för barn</b></td><td>Ett larm till föräldrar från Incheckningsstationen.</td></tr><tr><td><b>Anmälningar till samlingar</b></td><td>Påminnelser om en anmälan till en samling.</td></tr><tr><td><b>Tjänstgöring</b></td><td>Förfrågningar och påminnelser till tjänsteteam. En person får ett SMS från ett tjänsteteam bara med samtycke till SMS för Tjänstgöring, men e-postmeddelandena från tjänsteteamen går till alla som tillfrågas om att tjänstgöra.</td></tr></table>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Rollprofil</th><th>Vad den ger</th></tr><tr><td><b>Församlingspersonal</b></td><td>Slår upp personer, samlingar, grupper och verksamheter, läser publicerade mötesprotokoll och sköter sina egna förbönsämnen, anmälningar och lokalbokningar.</td></tr><tr><td><b>Församlingsexpedition</b></td><td>Lägger också till och ändrar personer, familjer, grupper och medlemsflyttningar (rollen Församlingens personredigerare).</td></tr><tr><td><b>Församlingens omsorgsteam</b></td><td>Hanterar också omsorg, samtalsstöd, besök, bakgrundskontroller samt förbönsämnen och ansökningar om ekonomisk hjälp (rollen Församlingens själavård).</td></tr><tr><td><b>Församlingens kassör</b></td><td>Hanterar också kollekter, utgifter, fonder, budgetar och gåvobesked (rollen Församlingens ekonomi).</td></tr><tr><td><b>Incheckningsvolontär</b></td><td>Använder bara <a href=\"/desk/manual%3A-ministries\">Incheckningsstationen</a>.</td></tr><tr><td><b>Församlingens uppföljningsteam</b></td><td>Arbetar bara med uppföljningskort.</td></tr><tr><td><b>Ansvarig för filialförsamling</b></td><td>Allt i en filialförsamling, men inte webbplatsen och de gemensamma rapporterna och översikterna.</td></tr><tr><td><b>Församlingsadministratör</b></td><td>Allt, inklusive inställningar.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Discipline</b></td><td>Opens Discipline Cases only. The pastor, the elders and the deacons get it from their positions.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings, but not Discipline Cases.</td></tr></table>"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up waits for approval or for payment, and holds its places meanwhile.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up waits for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6289,6 +6377,10 @@ msgstr "Ett Samtalsärende är en konfidentiell akt om själavårdande samtal me
 #. Description of the Onboarding Step 'Counseling Cases'
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
 msgstr "Ett samtalsärende är en konfidentiell akt: vem som får samtalsstöd, av vem och anteckningarna från varje samtalstillfälle. Bara användare med rollen Församlingens själavård, Församlingsadministratör och Systemansvarig kan öppna ett ärende, så annan personal, medlemmar och volontärer ser det inte om inte en administratör delar ärendet med dem."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A Discipline Case is a confidential record of church discipline with one person, step by step as Jesus teaches in Matthew 18:15-17. Its aim is to restore the person (Galatians 6:1). Only the leaders that you give the Church Discipline role, such as the pastor, the elders and the deacons, can see or change cases. Church Manager, office and care team users cannot open them."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
@@ -6594,6 +6686,10 @@ msgstr "En kontroll utan anmärkning som har passerat sitt utgångsdatum visas s
 #. Description of a DocType
 msgid "A collection of people with a related purpose (e.g. Sunday School class, ministry, small group, committee, etc.)"
 msgstr "En samling personer med ett gemensamt syfte (t.ex. söndagsskoleklass, verksamhet, smågrupp, kommitté osv.)"
+
+#. Description of a DocType
+msgid "A confidential record of church discipline with one person, step by step as in Matthew 18:15-17. Only users with the Church Discipline role can open it."
+msgstr ""
 
 #. Description of a DocType
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
@@ -7533,6 +7629,7 @@ msgstr "Bokföring"
 
 #. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Settings'
+#. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "Bekräftelsetext"
@@ -7587,6 +7684,10 @@ msgstr "Aktiv medlem"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Send To' (Select) field in DocType 'Cit Email'
@@ -7966,10 +8067,31 @@ msgstr "Adresser kopierade"
 msgid "Adds a Death life event."
 msgstr "Lägger till en livshändelse Dödsfall."
 
+msgid "Adds a lined page for handwritten notes."
+msgstr ""
+
+msgid "Adds a list of birthdays near the end, in calendar order."
+msgstr ""
+
+msgid "Adds a list of the active groups, with each name and description."
+msgstr ""
+
+msgid "Adds a list of the church positions, with the people who hold each one today."
+msgstr ""
+
+msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
+msgstr ""
+
+msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
+msgstr ""
+
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "Lägger till ett tredje ark med predikobladet för predikan i samlingens program, utskrivet två gånger för att klippas till två bilagor på halv sida."
+
+msgid "Adds an empty last page, so nothing prints on the back cover."
+msgstr ""
 
 #. Description of the 'Enable Multi-Church' (Check) field in DocType 'Cit
 #. Features'
@@ -8423,12 +8545,14 @@ msgstr "Ett brådskande förbönsämne visas först på Förbönslistan och i f�
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries"
 msgstr "Bröllopsdagar"
 
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries For"
 msgstr "Bröllopsdagar för"
@@ -8526,6 +8650,7 @@ msgstr "Besvarade sedan"
 #. Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Room Booking'
+#. Label of the section_break_answers (Section Break) field in DocType 'Cit
 #. Form Response'
 #. Label of the answers (Table) field in DocType 'Cit Form Response'
 #. Label of a field in the form Web Form
@@ -9161,6 +9286,7 @@ msgstr "Rapport om bankavstämning"
 
 #. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Settings'
+#. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Wording'
 msgid "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off."
 msgstr "Uppgifter om banköverföring, stående order eller post. Sidan Ge visar den här texten under formuläret, även när givande online är avstängt."
@@ -9204,6 +9330,11 @@ msgstr "Innan du slår på AI"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Before staff use AI, a Church Manager or a System Manager can try the church's AI models with made-up data. On a site with Flow, click <b>Check the Models</b> in the Model Check part of AI Settings."
 msgstr "Innan personalen använder AI kan en församlingsadministratör eller en systemansvarig prova församlingens AI-modeller med påhittade data. På en webbplats med Flow, klicka på <b>Kontrollera modellerna</b> i delen Modellkontroll i AI-inställningar."
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Before the Church"
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until then, the form says so at the top."
@@ -9326,6 +9457,7 @@ msgstr "Födelsedagar"
 
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Birthdays For"
 msgstr "Födelsedagar för"
@@ -10403,6 +10535,10 @@ msgstr "Församlingskatalog"
 msgid "Church Directory Report"
 msgstr "Församlingskatalog"
 
+#. Name of a role
+msgid "Church Discipline"
+msgstr ""
+
 msgid "Church Donation"
 msgstr "Församlingsdonation"
 
@@ -10457,6 +10593,7 @@ msgstr "Rubrik för församlingens historia"
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Church Image"
 msgstr "Församlingens bild"
@@ -10475,6 +10612,7 @@ msgstr "Introduktion till församlingen"
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
@@ -10620,6 +10758,7 @@ msgstr "Församlingsanvändare"
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
 msgid "Church Verse"
@@ -11057,6 +11196,14 @@ msgstr "Samtalsärende"
 #. Name of a DocType
 msgid "Cit Counseling Session"
 msgstr "Samtalstillfälle"
+
+#. Name of a DocType
+msgid "Cit Discipline Case"
+msgstr "Församlingstuktsärende"
+
+#. Name of a DocType
+msgid "Cit Discipline Step"
+msgstr "Församlingstuktssteg"
 
 #. Name of a DocType
 msgid "Cit Donation"
@@ -11957,6 +12104,7 @@ msgstr "Kontaktuppgifter"
 #. Bulletin'
 #. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
@@ -12597,6 +12745,7 @@ msgstr "Beskriv vad du behöver med en eller två meningar."
 #. Label of the description (Small Text) field in DocType 'Cit Event Schedule'
 #. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Item'
+#. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Selection'
 #. Label of the description (Small Text) field in DocType 'Cit Event Type'
 #. Label of the description (Text Editor) field in DocType 'Cit Ministry'
@@ -12611,8 +12760,10 @@ msgstr "Beskriv vad du behöver med en eller två meningar."
 #. Label of the description (Small Text) field in DocType 'Cit Room Setup'
 #. Label of the description (Small Text) field in DocType 'Cit Address Type'
 #. Label of the description (Small Text) field in DocType 'Cit Background Check
+#. Type'
 #. Label of the description (Text) field in DocType 'Cit Care Request'
 #. Label of the description (Small Text) field in DocType 'Cit Care Request
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Connection Card
 #. Interest'
 #. Label of the description (Small Text) field in DocType 'Cit Email Type'
@@ -12631,6 +12782,7 @@ msgstr "Beskriv vad du behöver med en eller två meningar."
 #. Label of the description (Small Text) field in DocType 'Cit Note Category'
 #. Label of the description (Small Text) field in DocType 'Cit Pathway'
 #. Label of the description (Small Text) field in DocType 'Cit Person Relation
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Phone Type'
 #. Label of the description (Small Text) field in DocType 'Cit Position Type'
 #. Label of the description (Small Text) field in DocType 'Cit Skill'
@@ -12715,6 +12867,10 @@ msgstr "Katalog"
 msgid "Directory and Portal"
 msgstr "Katalog och portal"
 
+#. Label of a Sidebar Item
+msgid "Discipline Cases"
+msgstr ""
+
 #. Label of the discount (Currency) field in DocType 'Cit Event Sign-Up'
 msgid "Discount"
 msgstr "Rabatt"
@@ -12767,30 +12923,18 @@ msgid ""
 "Do not use the Administrator user for daily work. Keep it for setting up and for repairs. Make a separate user for each leader or staff member.\n"
 "\n"
 "The tour asks for the email address and name, and then for a role profile. The role profile sets what the user may do:\n"
-"- Church Manager: everything, including settings. Best for church leaders.\n"
+"- Church Manager: everything, including settings, but not Discipline Cases. Best for church leaders.\n"
 "- Church Staff: reads people, groups and events, and changes only the records they add.\n"
 "- Church Office: day-to-day work with people, groups and events.\n"
 "- Church Treasurer: giving, expenses and funds.\n"
 "- Church Care Team: care, counseling and visits.\n"
 "- Church Check-In Volunteer: the check-in station only.\n"
 "- Church Follow-up Team: only the follow-up cards given to them.\n"
+"- Church Discipline: only Discipline Cases. The pastor, the elders and the deacons get it from their positions.\n"
 "- Church User: for members. It gives no access to the desk.\n"
 "\n"
 "A user with no role profile cannot open the desk. A System Manager can create users."
 msgstr ""
-"Använd inte användaren Administrator för det dagliga arbetet. Spara den för konfiguration och reparationer. Skapa en separat användare för varje ledare eller varje person i personalen.\n"
-"\n"
-"Rundturen frågar efter e-postadress och namn, och sedan efter en rollprofil. Rollprofilen avgör vad användaren får göra:\n"
-"- Församlingsadministratör: allt, inklusive inställningar. Bäst för församlingens ledare.\n"
-"- Församlingspersonal: läser personer, grupper och samlingar, och ändrar bara de poster som personen lägger till.\n"
-"- Församlingsexpedition: det dagliga arbetet med personer, grupper och samlingar.\n"
-"- Församlingens kassör: givande, utgifter och fonder.\n"
-"- Församlingens omsorgsteam: omsorg, samtalsstöd och besök.\n"
-"- Incheckningsvolontär: bara incheckningsstationen.\n"
-"- Församlingens uppföljningsteam: bara de uppföljningskort som tilldelats dem.\n"
-"- Församlingsanvändare: för medlemmar. Den ger ingen åtkomst till skrivbordet.\n"
-"\n"
-"En användare utan rollprofil kan inte öppna skrivbordet. En systemansvarig kan skapa användare."
 
 #. Label of the document_type (Link) field in DocType 'Cit AI Blocked DocType'
 msgid "DocType"
@@ -13001,6 +13145,11 @@ msgstr "Varje rad för betalningstjänst i Inställningar för givande har en <b
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "Varje gåva och utgift tillhör fortfarande församlingen som gav eller spenderade, så rapporterna visar varje församling bara dess egna pengar. Bara församlingen som delade en fond kan sluta dela den, och bara församlingen som äger en fond kan flytta dess pengar med en överföring."
 
+#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
+#. Type'
+msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows a preview and adds the people in the background."
 msgstr "Varje import går genom Frappes verktyg <b>Dataimport</b>, i mappen Data i sidofältet Personer. Det läser filen, visar en förhandsgranskning och lägger till personerna i bakgrunden."
@@ -13012,6 +13161,10 @@ msgstr "Varje internetadress kan skicka formuläret högst 10 gånger i minuten.
 #. Paragraph text in the Manual: People Workspace
 msgid "Each label prints on its own 3.5 x 1.125 inch page, for a roll label printer such as a DYMO LabelWriter (30252 labels) or a Brother QL (DK-1201 labels). A label skips an address marked Returned and uses the family's address when the person has none. The country prints only when it is not your church's country."
 msgstr "Varje etikett skrivs ut på sin egen sida på 3,5 x 1,125 tum, för en rullskrivare för etiketter som en DYMO LabelWriter (etiketter 30252) eller en Brother QL (etiketter DK-1201). En etikett hoppar över en adress som är markerad Retur och använder familjens adress när personen inte har någon. Landet skrivs bara ut när det inte är din församlings land."
+
+#. Description of the 'Steps' (Table) field in DocType 'Cit Discipline Case'
+msgid "Each meeting with the person. The case takes its stage from the latest step."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each member of a family has a <b>Household Role</b>:"
@@ -13064,8 +13217,8 @@ msgid "Each room gets its own booking. Book a room that asks questions on its ow
 msgstr "Varje lokal får en egen bokning. Boka en lokal som ställer frågor i sitt eget formulär för lokalbokning."
 
 #. Paragraph text in the Help Workspace
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "Varje exempelinloggning, till exempel mary.johnson@example.com, har sin e-postadress som lösenord."
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -13536,17 +13689,29 @@ msgstr "Varannan vecka"
 
 #. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Fund'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Vendor'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Belief'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Event'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Ministry'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Song'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Asset'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Location'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Meeting Minutes'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Room'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Handout'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Series'
 msgid "Every church can see and use this record. Leave off to keep it to this church."
 msgstr "Alla församlingar kan se och använda den här posten. Lämna avstängt för att behålla den för den här församlingen."
@@ -13605,6 +13770,10 @@ msgstr "Med {0} års mellanrum"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
@@ -13905,6 +14074,9 @@ msgstr "Filen lades till."
 #. Group in Cit Group's connections
 msgid "Files"
 msgstr "Filer"
+
+msgid "Files of a discipline case are private. Upload the file again with Private ticked."
+msgstr ""
 
 msgid "Files of a group are private. Upload the file again with Private ticked."
 msgstr "Gruppens filer är privata. Ladda upp filen igen med Privat ikryssat."
@@ -14415,6 +14587,10 @@ msgstr "Från församlingen"
 msgid "From the household role in the Family, or else from the age."
 msgstr "Från rollen i hushållet i familjen, annars från åldern."
 
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr ""
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 msgid "From the ministry team positions that list this person."
@@ -14894,6 +15070,9 @@ msgstr "Gruppmedlemmar"
 msgid "Group Name"
 msgstr "Gruppens namn"
 
+msgid "Group Names"
+msgstr ""
+
 #. Label of a Sidebar Item
 msgid "Group Roles"
 msgstr "Grupproller"
@@ -15028,13 +15207,21 @@ msgstr "Hjälp till"
 #. Expense Type'
 #. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Church'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Check-In'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Assignment'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Block'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Location'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Task'
 msgid "Hidden Fields"
 msgstr "Dolda fält"
@@ -15170,8 +15357,13 @@ msgstr "Timmar"
 msgid "Household"
 msgstr "Hushåll"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 msgid "Household Addresses"
 msgstr "Hushållets adresser"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+msgid "Household Emails"
+msgstr ""
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -15196,6 +15388,10 @@ msgstr "Hushållets namn"
 #. 'Cit Family'
 msgid "Household Phone and Email"
 msgstr "Hushållets telefon och e-post"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+msgid "Household Phones"
+msgstr ""
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -15594,6 +15790,10 @@ msgstr "I Storbritannien, EU och andra platser säger lagen att människor måst
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "På skrivbordet visar ett litet märke bredvid en fältetikett att fältet visas utanför skrivbordet. Ett märke med en utgående länk betyder att vem som helst kan se det. Ett märke med personer betyder att bara inloggade medlemmar kan se det. Peka på märket för att se vilka sidor som visar fältet och klicka på det för att öppna en. På en telefon trycker du på märket. En sida som är avstängd markerar inget fält. Medan den offentliga webbplatsen är avstängd räknas en sida som skickar besökare till inloggningssidan som bara för medlemmar, så märket med utgående länk finns kvar bara där vem som helst fortfarande kan se fältet, till exempel i poddflödet."
 
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
 msgstr "I medlemsportalen ser en medlem som öppnar en av sina grupper vilka andra som är med, med varje persons foto om det är offentligt. En e-postadress eller ett telefonnummer visas bara när personen delar det i medlemskatalogen, och bara medan medlemskatalogen är på. En person som döljer sig från katalogen visar inget foto, ingen e-postadress och inget telefonnummer där. Ledare ser de kontaktuppgifter som personer delar på Led en grupp."
@@ -15649,6 +15849,7 @@ msgstr "Ta med filialförsamlingar"
 
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Sections'
+#. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Include Sensitive Missionaries"
 msgstr "Ta med känsliga missionärer"
@@ -16071,6 +16272,9 @@ msgstr "Senaste predikan"
 msgid "Latitude"
 msgstr "Latitud"
 
+msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
+msgstr ""
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Lead Sheet"
 msgstr "Melodistämma med ackord"
@@ -16224,6 +16428,12 @@ msgstr "Lämna rutan tom för att visa adressen i posten Församling. Kryssa i d
 msgid "Leave {0}?"
 msgstr "Lämna {0}?"
 
+msgid "Leaves out everyone who is not a member, such as visitors and contacts."
+msgstr ""
+
+msgid "Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries."
+msgstr ""
+
 #, python-brace-format
 msgid "Led by {0}"
 msgstr "Leds av {0}"
@@ -16297,6 +16507,12 @@ msgstr "Låt missionärer som är markerade som känsliga lyftas fram som Veckan
 #. Event'
 msgid "Let people who are not signed in sign up on the public Register page. Publish the event too."
 msgstr "Låt personer som inte är inloggade anmäla sig på den offentliga sidan Anmäl dig. Publicera också samlingen."
+
+#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
+msgid ""
+"Let the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
+"Leave it unticked for a group whose members should stay private."
+msgstr ""
 
 #. Description of the 'Offer Fee Cover' (Check) field in DocType 'Cit Giving
 #. Gateway'
@@ -16423,10 +16639,6 @@ msgstr "Lista de <a href=\"/desk/manual%3A-people\">personer</a> som posten gäl
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "Lista stegen i den ordning personer vanligtvis tar dem. En person kan göra ett senare steg före ett tidigare."
 
-#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
-msgid "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked."
-msgstr "Lista den här gruppens medlemmar i församlingskatalogen. Det fungerar bara när katalogens alternativ Grupplista och Gruppmedlemmar är ikryssade."
-
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
 msgstr "Lista den här anteckningen först i personens tidslinje."
@@ -16435,6 +16647,15 @@ msgstr "Lista den här anteckningen först i personens tidslinje."
 #. Request'
 msgid "Listing and Expiry"
 msgstr "Listning och giltighetstid"
+
+msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
+msgstr ""
+
+msgid "Lists the members under each group that has Show in Directory ticked."
+msgstr ""
+
+msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr ""
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -16565,6 +16786,10 @@ msgstr "Post (nyhetsbrev, gåvobesked, etiketter) skickas hit."
 
 msgid "Mail Returned"
 msgstr "Post kom i retur"
+
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr ""
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 msgid "Mail sent to this address came back."
@@ -17134,6 +17359,7 @@ msgstr "Lägsta årskurs"
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Title of an Onboarding Step
 #. Name of a report
@@ -17284,6 +17510,7 @@ msgstr "Missionärsstatusar"
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Missionary of the Week"
 msgstr "Veckans missionär"
@@ -18186,12 +18413,14 @@ msgstr "Anteckning för {0}"
 #. Label of the notes (Text) field in DocType 'Cit Budget'
 #. Label of the notes (Data) field in DocType 'Cit Budget Line'
 #. Label of the notes (Small Text) field in DocType 'Cit Collection'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Collection'
 #. Label of the notes (Data) field in DocType 'Cit Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Expense'
 #. Label of the notes (Small Text) field in DocType 'Cit Financial Transaction'
 #. Label of the notes (Small Text) field in DocType 'Cit Fund Transfer'
 #. Label of the notes (Data) field in DocType 'Cit Giving Import'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Online Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Online Donation'
 #. Label of the section_break_2 (Section Break) field in DocType 'Cit Vendor'
@@ -18306,6 +18535,9 @@ msgstr "Nu"
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "Antal skickade"
+
+msgid "Numbers every page except the cover."
+msgstr ""
 
 msgid "Occurrence deleted"
 msgstr "Förekomst borttagen"
@@ -18496,6 +18728,10 @@ msgstr "En gåva i en kollekt: vem som gav den, hur mycket, till vilken fond och
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "En punkt i en Samlings program, till exempel en sång, en läsning eller predikan."
 
+#. Description of a DocType
+msgid "One meeting or step in a Discipline Case."
+msgstr ""
+
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
 #. Attendee'
 msgid "One of the event's Selections."
@@ -18678,6 +18914,22 @@ msgstr "Bara en systemansvarig kan skapa eller ta bort exempeldata."
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "Bara en systemansvarig kan skapa eller ta bort exempeldata. Klicka på <b>Ta bort alla data</b> på samma sida för att ta bort den. Nästa nya post av varje slag börjar på nummer 1 igen, till exempel PRSN-0001. Ta bort exempeldata innan din församling börjar använda webbplatsen."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who have no login, and can end a position."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr ""
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Bara en systemansvarig eller en församlingsadministratör för alla församlingar kan ändra förslagen på nya förfrågningar eller deras granskare."
 
@@ -18745,6 +18997,10 @@ msgstr "Gäller bara medan Mission är ikryssat i steget Din församling."
 #. 'Cit AI Settings'
 msgid "Only for Local or Zero Retention Models"
 msgstr "Endast för lokala modeller eller modeller utan lagring"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
+msgstr ""
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "Bara en församlingspost är tillåten. Aktivera Flera församlingar i Församlingens funktioner för att lägga till filialer."
@@ -18830,6 +19086,10 @@ msgstr "Bara de uppgifter som du sparar finns. AI:n tilldelar aldrig en person o
 #. Schedule'
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "Bara teamet ser de här anteckningarna, på sidan för tjänsteteamet. Församlingsbladet skriver aldrig ut dem."
+
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr ""
 
 msgid "Only you and the pastoral care team."
 msgstr "Bara du och själavårdsteamet."
@@ -19072,6 +19332,7 @@ msgstr "Eller uppdatera online:"
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Order of Worship"
 msgstr "Gudstjänstordning"
@@ -19117,6 +19378,7 @@ msgstr "Annat telefonnummer"
 
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "Andra sätt att ge"
@@ -19331,7 +19593,9 @@ msgstr "Betala med"
 #. Giving Settings'
 #. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Online Donation'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Form Response'
 msgid "Payment"
 msgstr "Betalning"
@@ -19584,6 +19848,7 @@ msgstr "Ta bort alla data permanent?"
 #. Label of the person (Link) field in DocType 'Cit Care Request'
 #. Label of the person (Link) field in DocType 'Cit Connection Card'
 #. Label of the person (Link) field in DocType 'Cit Contact Verification
+#. Person'
 #. Label of the person (Link) field in DocType 'Cit Follow-up Card'
 #. Label of the person (Link) field in DocType 'Cit Group Join Request'
 #. Label of the person (Link) field in DocType 'Cit Group Member'
@@ -19955,6 +20220,9 @@ msgstr "Portal- eller personalinloggning. Åtgärder > Bjud in till portalen ska
 msgid "Position"
 msgstr "Uppdrag"
 
+msgid "Position List"
+msgstr ""
+
 #. Label of the position_name (Data) field in DocType 'Cit Ministry Team
 #. Position'
 msgid "Position Name"
@@ -20067,6 +20335,7 @@ msgstr "Förbönsämne (anonymt)"
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
@@ -20410,6 +20679,9 @@ msgstr "Skrivare per församling"
 msgid "Printing"
 msgstr "Utskrift"
 
+msgid "Prints the church's image, such as its logo, at the bottom of the cover."
+msgstr ""
+
 #. Description of the 'Photo' (Check) field in DocType 'Cit Contact
 #. Verification'
 msgid "Prints the person's photo beside the QR code, when they have one."
@@ -20431,6 +20703,11 @@ msgstr "Integritetsetikett"
 #. Option in a Select field in the prayer-request-anonymous Web Form
 msgid "Private"
 msgstr "Privat"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Private Conversation"
+msgstr ""
 
 #. Label of the vapid_private_key (Password) field in DocType 'Cit Push
 #. Settings'
@@ -20844,6 +21121,9 @@ msgstr "Registrerad den"
 msgid "Recorded On cannot be in the future."
 msgstr "Registrerad den får inte ligga i framtiden."
 
+msgid "Recorded on other people:"
+msgstr ""
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -20989,6 +21269,9 @@ msgstr "Relationstyper"
 msgid "Relationship"
 msgstr "Relation"
 
+msgid "Relationship Not Changed"
+msgstr ""
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 msgid "Relationship to Primary Contact"
@@ -21001,6 +21284,10 @@ msgstr "Relationer"
 
 msgid "Relationships Changed"
 msgstr "Relationer ändrade"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+msgid "Relatives"
+msgstr ""
 
 msgid "Release"
 msgstr "Lämna ut"
@@ -21092,6 +21379,14 @@ msgstr "Ta bort {0}"
 #, python-brace-format
 msgid "Removed because the person has been Inactive since {0}, {1} years or more."
 msgstr "Borttagna eftersom personen har varit inaktiv sedan {0}, {1} år eller mer."
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership"
+msgstr ""
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership makes the person an inactive Contact when you save."
+msgstr ""
 
 #, python-brace-format
 msgid "Removed {0} from the website menu."
@@ -21265,6 +21560,7 @@ msgstr "Obligatorisk"
 
 #. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Group'
 msgid "Required Checks"
 msgstr "Krävda kontroller"
@@ -21319,6 +21615,15 @@ msgstr "Svarsnyckel"
 msgid "Responses"
 msgstr "Svar"
 
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Restoration"
+msgstr ""
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Restored"
+msgstr ""
+
 #. Label of the restricted_name (Data) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Restricted Name"
@@ -21327,6 +21632,7 @@ msgstr "Namn på person med förbud"
 #. Label of the restricted_section (Section Break) field in DocType 'Cit Pickup
 #. Restriction'
 #. Label of the restricted_person (Link) field in DocType 'Cit Pickup
+#. Restriction'
 msgid "Restricted Person"
 msgstr "Person med förbud"
 
@@ -21407,6 +21713,10 @@ msgstr "Rock har ingen huvudperson i hushållet, så Churchit gör den första V
 #. Label of the role (Link) field in DocType 'Cit Note Category Role'
 msgid "Role"
 msgstr "Roll"
+
+#. Label of the role_profile (Link) field in DocType 'Cit Position Type'
+msgid "Role Profile"
+msgstr ""
 
 #. Label of a Sidebar Item
 msgid "Role Profiles"
@@ -22113,6 +22423,7 @@ msgstr "Predikodatum"
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Sermon Handout Insert"
 msgstr "Bilaga med predikoblad"
@@ -22608,10 +22919,37 @@ msgstr "Visas för inloggade medlemmar: {0}"
 msgid "Shown to whoever opens an emailed link: {0}"
 msgstr "Visas för den som öppnar en länk i ett e-postmeddelande: {0}"
 
+msgid "Shows each family's photo and each person's photo, where they have one."
+msgstr ""
+
+msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
+msgstr ""
+
+msgid "Shows each family's primary email address. A person whose own email address differs gets it under their name."
+msgstr ""
+
+msgid "Shows each family's primary phone number. A person whose own phone number differs gets it under their name."
+msgstr ""
+
+msgid "Shows each group member's role next to their name, such as Leader."
+msgstr ""
+
+msgid "Shows each person's place in their family, such as Wife or Son."
+msgstr ""
+
+msgid "Shows how each person is connected to the church, such as Member or Visitor."
+msgstr ""
+
+msgid "Shows the church positions each person holds today."
+msgstr ""
+
 #. Description of the 'Enable Online Giving' (Check) field in DocType 'Cit
 #. Giving Settings'
 msgid "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts."
 msgstr "Visar formuläret för givande på sidan /give. Behöver appen Payments och en betalningstjänst. När rutan inte är ikryssad visar sidan ett meddelande om att den är otillgänglig och avvisar nya gåvor."
+
+msgid "Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named."
+msgstr ""
 
 #. Label of the section_break_comparison (Section Break) field in DocType 'Cit
 #. Possible Duplicate'
@@ -22969,6 +23307,11 @@ msgstr "Personal öppnar appen på skrivbordet och medlemmar i medlemsportalen. 
 
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "Personal som kopierar och klistrar in församlingsdata i ett AI-verktyg. Bara din församlings policy stoppar det här."
+
+#. Label of the stage (Select) field in DocType 'Cit Discipline Case'
+#. Label of the stage (Select) field in DocType 'Cit Discipline Step'
+msgid "Stage"
+msgstr ""
 
 #. Label of the start (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -23538,6 +23881,7 @@ msgstr "Tack"
 
 #. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Wording'
 msgid "Thank You Message"
 msgstr "Tackmeddelande"
@@ -24273,6 +24617,11 @@ msgstr "Den här gåvans kollekt är annullerad, så du kan inte ändra dess per
 msgid "The collection row has no person, so the payment is not on a giving statement. If the sign-up is not paid in 24 hours, Churchit cancels it and gives its places to the waitlist."
 msgstr "Kollektraden har ingen person, så betalningen finns inte på ett gåvobesked. Om anmälan inte betalas inom 24 timmar annullerar Churchit den och ger dess platser till väntelistan."
 
+#. Description of the 'Summary' (Small Text) field in DocType 'Cit Discipline
+#. Case'
+msgid "The concern, in a few factual words."
+msgstr ""
+
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
 msgstr "Sångens upphovsrättsrad, så som förlaget anger den."
@@ -24334,6 +24683,7 @@ msgstr "Dagen då förbönsämnet blev Besvarad."
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group
 #. Type'
 #. Description of the 'Requires Approval' (Check) field in DocType 'Cit Group
+#. Type'
 msgid "The default for a new group of this type."
 msgstr "Standardvärdet för en ny grupp av den här typen."
 
@@ -24822,6 +25172,10 @@ msgstr "Avsnittet, med de ord du inte har skrivit dolda"
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "Bibelavsnitten som den här trospunkten vilar på. Separera dem med semikolon."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. A leader who is only a member gets the desk this way, and opens on the Discipline Case list."
+msgstr ""
+
 msgid "The people in your household"
 msgstr "Personerna i ditt hushåll"
 
@@ -24870,6 +25224,10 @@ msgstr "Personens ID i det systemet. En senare import med samma ID uppdaterar pe
 #. Description of the 'Family Id' (Data) field in DocType 'Cit Rock RMS Import'
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "Personens primära familje-ID. Personer med samma familje-ID delar en familj."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr ""
 
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."
 msgstr "Fotot kunde inte skickas till AI. Läs det igen, eller be din administratör kontrollera Flow."
@@ -25010,6 +25368,10 @@ msgstr "Lokalen har för många: {0} personer för {1} platser."
 msgid "The room of this booking asks no questions."
 msgstr "Lokalen i den här bokningen ställer inga frågor."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr ""
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 msgid "The screening service that ran the check."
 msgstr "Granskningstjänsten som gjorde kontrollen."
@@ -25055,6 +25417,10 @@ msgstr "Installationsguiden på en ny webbplats har ett steg <b>Missionärer du 
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "Sångens nummer i CCLI SongSelect."
+
+#. Description of the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+msgid "The stage of the latest step."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The starter web page How We Use AI tells your church in plain words how you use AI: AI is off unless you turn it on, only named staff use it, staff use a local model or give an AI app only what a task needs, AI does not write sermons or prayers for the pastor, and no AI talks to members or guests."
@@ -25719,6 +26085,9 @@ msgstr "Den här webbplatsen kan inte skicka SMS än. Be en Systemansvarig fylla
 msgid "This site cannot send texts."
 msgstr "Den här webbplatsen kan inte skicka SMS."
 
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr ""
+
 msgid "This slide is not public"
 msgstr "Den här bilden är inte offentlig"
 
@@ -25749,6 +26118,10 @@ msgstr "Det här tar permanent bort <strong>ALLA</strong> poster i:"
 #, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "Den här posten ({0}) tillhör en annan församling."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Three Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event), <b>Transferred to another church</b> (when you confirm a member transfer out) and <b>Removed from membership</b> (when the leaders close a Discipline Case as Removed from Membership). Add your own on the Inactive Reason list."
+msgstr ""
 
 #. Option for the 'Repeat Day of Week' (Select) field in DocType 'Cit Event'
 msgid "Thursday"
@@ -26038,6 +26411,10 @@ msgstr "För att ge gruppen en regelbunden mötestid klickar du på <b>Åtgärde
 msgid "To give the people who set up a room what they need, open the Room Booking, click <b>Print</b> and choose <b>Setup Sheet</b>. The sheet shows the room, the times, the purpose and the requester, the setup with its capacity and description, the setup notes, the equipment and the answers to the room's questions. Print it or click <b>Get PDF</b>."
 msgstr "För att ge dem som möblerar en lokal det de behöver öppnar du lokalbokningen, klickar på <b>Skriv ut</b> och väljer <b>Möbleringsblad</b>. Bladet visar lokalen, tiderna, syftet och den sökande, möbleringen med sin kapacitet och beskrivning, anteckningarna om möblering, utrustningen och svaren på lokalens frågor. Skriv ut det eller klicka på <b>Hämta PDF</b>."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. To take it from a leader who holds one of these positions, end the position."
+msgstr ""
+
 #. Description of the Onboarding Step 'Email Configuration'
 msgid ""
 "To invite church members as portal users, the system needs to be able to send them a welcome email with login instructions. This requires an outgoing email account to be configured.\n"
@@ -26108,6 +26485,10 @@ msgstr "För att skriva ut ett förbönsämne öppnar du det, klickar på <b>Skr
 
 msgid "To print the booklet, print double-sided and flip on the short edge. Keep the sheets in order, then fold the stack in half with the cover on the outside."
 msgstr "För att skriva ut häftet skriver du ut dubbelsidigt och vänder på kortsidan. Behåll arken i ordning och vik sedan högen på mitten med omslaget utåt."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "To receive the person back into membership later, ask the church office to set their Status to Active and add a Membership life event on their Person."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "To remove the people and families that one import added, for example after an import with wrong columns, do it soon, before people add attendance or gifts to the new records. You need the right to delete people and families, which a Church Manager has."
@@ -26360,10 +26741,6 @@ msgstr "Att slå på Flera församlingar ändrar varje post och varje användare
 msgid "Turns one shipped website page on or off."
 msgstr "Slår på eller av en medföljande webbsida."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "Two Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event) and <b>Transferred to another church</b> (when you confirm a member transfer out). Add your own on the Inactive Reason list."
-msgstr "Två orsaker till inaktivitet är förinställda och kan inte tas bort eller döpas om: <b>Avliden</b> (när du lägger till en livshändelse av typen Dödsfall) och <b>Flyttat till en annan församling</b> (när du bekräftar en medlemsflyttning ut). Lägg till egna i listan Orsak till inaktivitet."
-
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "Två rutor på fliken Detaljer styr vad allmänheten ser:"
@@ -26460,12 +26837,20 @@ msgstr "Obalanserad"
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "Under <b>Åtgärder</b> på en sparad samling finns <b>Incheckningsstation</b>, <b>Boka en lokal</b>, <b>Nytt församlingsblad</b>, <b>Skicka e-post till teamet</b> och <b>Fyll lediga behov</b>. Under <b>Visa</b> finns rapporterna <b>Tjänstgöringsschema</b>, <b>Anmälda artiklar</b> och <b>Anmälda personer</b>. Var och en visas bara för de användare som får använda den."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr ""
+
 msgid "Under Budget"
 msgstr "Under budget"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Under each tick, a line says whether AI is in use now, so people can choose before anyone turns AI on."
 msgstr "Under varje kryss säger en rad om AI används nu, så att personer kan välja innan någon slår på AI."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
@@ -26578,12 +26963,14 @@ msgstr "Kommande"
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events"
 msgstr "Kommande samlingar"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events (Days)"
 msgstr "Kommande samlingar (dagar)"
@@ -26719,6 +27106,7 @@ msgstr "Använd tabellen <b>Relationer</b> för att registrera en släkting som 
 #. Label of the use_recommended_list (Button) field in DocType 'Cit AI
 #. Settings'
 #. Label of the use_recommended_private_list (Button) field in DocType 'Cit AI
+#. Settings'
 msgid "Use the Recommended List"
 msgstr "Använd den rekommenderade listan"
 
@@ -27515,6 +27903,10 @@ msgstr "När betalningstjänsten debiterade ett fel belopp, eller debiterade en 
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "När betalningstjänsten bekräftar en betalning jämför Churchit vad betalningstjänsten debiterade med Onlinedonationen:"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr ""
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -27580,6 +27972,10 @@ msgstr "När du bekräftar en flyttning <b>Ut</b> ändras personens medlemskap t
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "När du ger på det här sättet använder du ditt kuvertnummer {0} som betalningsreferens."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people see this change on the Person, but not the case."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a family with a Primary Contact, Churchit fills in each blank role:<br>- The primary contact and their spouse are Adults.<br>- A son, daughter, stepchild or grandchild under the Adult Age is a Child.<br>- Any other member at or above the Adult Age is an Other Adult."
@@ -27726,6 +28122,10 @@ msgstr "Vem kan använda den"
 msgid "Who Is With You?"
 msgstr "Vem är med dig?"
 
+#. Label of the present (Data) field in DocType 'Cit Discipline Step'
+msgid "Who Was There"
+msgstr ""
+
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
 #. (Section Break) field in DocType 'Cit AI Settings'
 msgid "Who can connect an AI app once MCP is open, and how to take that away."
@@ -27801,15 +28201,20 @@ msgid "Why a Church Manager released the person to someone a Pickup Restriction 
 msgstr "Varför en församlingsadministratör lämnade ut personen till någon som ett hämtningsförbud nämner."
 
 #. Description of a DocType
-msgid "Why a person is no longer active. Deceased is set by a Death life event, and Transferred to another church by a confirmed Member Transfer out. Those two cannot be deleted or renamed."
-msgstr "Varför en person inte längre är aktiv. Avliden sätts av en livshändelse Dödsfall, och Flyttad till en annan församling av en bekräftad medlemsflyttning ut. De två kan inte tas bort eller byta namn."
+msgid "Why a person is no longer active. Deceased is set by a Death life event, Transferred to another church by a confirmed Member Transfer out, and Removed from membership by a Discipline Case. Those three cannot be deleted or renamed."
+msgstr ""
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
-msgstr "Varför den här personen inte längre är aktiv. En livshändelse Dödsfall sätter Avliden, och en bekräftad medlemsflyttning ut sätter Flyttad till en annan församling. Lägg till egna orsaker i listan Orsak till inaktivitet."
+msgid "Why this person is no longer active. A Death life event sets Deceased, a confirmed Member Transfer out sets Transferred to another church, and a Discipline Case sets Removed from membership. Add your own reasons to the Inactive Reason list."
+msgstr ""
 
 msgid "Window (Days)"
 msgstr "Period (dagar)"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "With Witnesses"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "With branch churches, only the person's own church can add a block for them."
@@ -28385,17 +28790,12 @@ msgstr "Ditt barn går med i ditt hushåll."
 
 #. Description of the Onboarding Step 'Church Information'
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"Din församlings uppgifter visas på församlingens webbplats, på brevpapper och i rapporter. Ändra exempelnamnet ”My Church” till din församlings namn. Lägg till din logotyp, adress och en kort beskrivning.\n"
-"\n"
-"Klicka på din församling i listan för att öppna den. För att se vad varje fält betyder öppnar du menyn med de tre punkterna överst på sidan och klickar på Ta rundturen.\n"
-"\n"
-"Bara en församlingsadministratör eller en systemansvarig kan ändra församlingens uppgifter."
 
 msgid "Your church does not use self check-in right now."
 msgstr "Din församling använder inte självincheckning just nu."
@@ -28970,6 +29370,10 @@ msgid "{0} belongs to another church, so only that church can open a counseling 
 msgstr "{0} tillhör en annan församling, så bara den församlingen kan öppna ett samtalsärende för personen."
 
 #, python-brace-format
+msgid "{0} belongs to another church, so only that church can open a discipline case for them."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} belongs to another church, so only that church can open cards on it."
 msgstr "{0} tillhör en annan församling, så bara den församlingen kan öppna kort på den."
 
@@ -29314,6 +29718,10 @@ msgid "{0} is larger than {1} MB."
 msgstr "{0} är större än {1} MB."
 
 #, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} is listed twice. Please remove the duplicate {1}."
 msgstr "{0} finns två gånger. Ta bort den dubbla {1}."
 
@@ -29458,6 +29866,10 @@ msgid "{0} is shared by every church. Only someone who works across every church
 msgstr "{0} delas av alla församlingar. Bara den som arbetar över alla församlingar kan lägga till, ändra eller ta bort en."
 
 #, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0} är den nya huvudkontakten. Familjen bytte namn från {1} till {2}, och varje medlems relation är nu deras relation till {0}."
 
@@ -29546,6 +29958,10 @@ msgid "{0} needs these checks, cleared and current on {1}: {2}. {3} is missing {
 msgstr "{0} behöver de här kontrollerna, utan anmärkning och aktuella den {1}: {2}. {3} saknar {4}."
 
 #, python-brace-format
+msgid "{0} now belongs to another church, so only that church can remove them from membership."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} of 100 learned"
 msgstr "{0} av 100 inlärt"
 
@@ -29592,6 +30008,10 @@ msgstr "{0} på {1}"
 #, python-brace-format
 msgid "{0} open"
 msgstr "{0} lediga"
+
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr ""
 
 #, python-brace-format
 msgid "{0} people"
@@ -29668,6 +30088,10 @@ msgstr "{0} använder {1}, som inte kan fyllas i för varje person. Använd bara
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0} lades till i ditt hushåll."
+
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr ""
 
 #, python-brace-format
 msgid "{0} was not booked from {1} to {2}: the room is taken or cannot be booked."

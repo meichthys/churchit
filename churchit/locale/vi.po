@@ -691,6 +691,10 @@ msgstr "- <b>Nhập tập tin bài hát</b>: trong danh sách Bài hát, nhấn 
 msgid "- <b>Imported From</b> and <b>Person ID</b>: the system name and the giver's ID from your People import. Leave Imported From blank when you imported the people from a spreadsheet."
 msgstr "- <b>Nhập từ</b> và <b>ID người</b>: tên hệ thống và ID của người dâng từ lần nhập dữ liệu người của bạn. Hãy để trống Nhập từ khi bạn nhập dữ liệu người từ bảng tính."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>In the household</b>: each other member of the family, with what they are to this person, from the relationships in the Family's Members table.<br>- <b>Recorded on other people</b>: each person who records a relationship with this person, turned round. If Noah records Martha as his Grandmother, Martha sees Noah as her Grandson."
+msgstr ""
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- <b>Inactive</b>: the church no longer supports this missionary. The record stays for your history, but it is left out of the Church Directory, the Missions page of the website and its map, and the bulletin's Missionary of the Week."
 msgstr "- <b>Không hoạt động</b>: Hội Thánh không còn hỗ trợ giáo sĩ này. Bản ghi vẫn được giữ để lưu lịch sử, nhưng không có trong Danh bạ Hội Thánh, trang Truyền giáo của website và bản đồ của trang, cũng như Giáo sĩ của tuần trong bản tin."
@@ -980,6 +984,10 @@ msgstr "- <b>Số điện thoại</b>: khi bạn lưu, Churchit viết mỗi s�
 msgid "- <b>Pledges</b> and <b>Giving Statements</b>: what the member promised to give and has given, and the yearly statements to print (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
 msgstr "- <b>Cam kết dâng</b> và <b>Bảng kê dâng hiến</b>: những gì thành viên đã hứa dâng và đã dâng, cùng các bảng kê hàng năm để in (xem <a href=\"/desk/manual%3A-finances\">hướng dẫn Tài chính</a>)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- <b>Position List</b>: the church positions, such as Elder or Treasurer, with the people who hold each one today. A position that nobody in the directory holds is not listed."
+msgstr ""
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>Prayer For</b>: the person that the request is for. Leave it blank for a general request, such as peace in the church. To pray for another kind of record, such as a Missionary, a Family or a Group, change <b>Prayer For Type</b> first."
 msgstr "- <b>Cầu nguyện cho</b>: người mà nan đề dành cho. Để trống cho một nan đề chung, như bình an trong Hội Thánh. Để cầu nguyện cho một loại bản ghi khác, như Giáo sĩ, Gia đình hoặc Nhóm, hãy đổi <b>Loại đối tượng cầu nguyện</b> trước."
@@ -1173,8 +1181,8 @@ msgid "- <b>Show Email in the Member Directory</b>, and the same boxes for Phone
 msgstr "- <b>Hiện email trong danh bạ thành viên</b>, và các ô tương tự cho Điện thoại, Địa chỉ và Sinh nhật, quyết định những gì thành viên khác thấy trong danh bạ của cổng thông tin thành viên. Người mới bắt đầu với các lựa chọn trong Cài đặt người (<b>Người mới hiện email của họ</b> và các mục khác): hiện email, điện thoại và sinh nhật, ẩn địa chỉ. Người được thêm từ một thẻ hoặc từ lần đăng nhập cổng thông tin đầu tiên không chia sẻ gì cho đến khi họ chọn. Thành viên tự đổi các lựa chọn này trong cổng thông tin thành viên."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- <b>Show in Directory</b>: lists the group's members in the printed Church Directory, when its Group List and Group Members options are ticked."
-msgstr "- <b>Hiện trong danh bạ</b>: liệt kê các thành viên của nhóm trong danh bạ Hội Thánh bản in, khi các tùy chọn Danh sách nhóm và Thành viên nhóm được đánh dấu."
+msgid "- <b>Show in Directory</b>: lets the printed Church Directory name the group's members. They are listed under the group when its Group List and Group Members options are ticked, and the group is named under each member when its Group Names option is ticked. Leave it unticked for a group whose members should stay private."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the module that you are in. The pages you use every day are at the top, and the others are in folders."
@@ -1517,6 +1525,10 @@ msgstr "- Người dâng đã hủy đăng ký nhận mọi email sẽ không nh
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- Một tin nhắn lớn có thể mất một lúc. Nếu vẫn đang gửi sau thời gian cho phép, nó tự tiếp tục khoảng 15 phút sau."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A leader never sees a case about themselves."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- Thành viên chỉ có thể chọn chính mình và những trẻ họ được phép chỉnh sửa. Để cho phép một Người lớn cũng chọn các người lớn khác trong hộ gia đình, hãy đánh dấu <b>Người lớn có thể check-in trước cho người lớn khác trong hộ gia đình</b> trong Cài đặt check-in."
@@ -1545,6 +1557,10 @@ msgstr "- Phân đoạn vẫn giữ nhóm khi nhóm bị xóa, nhưng khi đó k
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
 msgstr "- Một người có thể sao chép và dán dữ liệu Hội Thánh vào bất kỳ công cụ AI nào. Chỉ quy định của Hội Thánh bạn mới ngăn được điều này."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- A person who shares their email, phone or address but has none of their own shows the family's instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person with an API key, an OAuth token or a signed-in session can read and write through the REST API and Frappe's command line tool, whether AI is on or not. While AI is off, also untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>, so that no new app can register itself."
 msgstr "- Người có khóa API, token OAuth hoặc phiên đã đăng nhập có thể đọc và ghi qua REST API và công cụ dòng lệnh của Frappe, dù AI bật hay không. Khi AI tắt, cũng hãy bỏ đánh dấu <b>Bật đăng ký máy khách động</b> trong <b>Cài đặt OAuth</b>, để không ứng dụng mới nào tự đăng ký được."
@@ -1556,6 +1572,10 @@ msgstr "- Chuyến thăm đã hoàn thành gần nhất của một người hi�
 #. Paragraph text in the Manual: People Workspace
 msgid "- A person's notes show in the Activity list at the bottom of their form, on the day each note records. Tick <b>Pinned</b> to keep a note at the top."
 msgstr "- Ghi chú về một người hiện trong danh sách Hoạt động ở cuối biểu mẫu, vào ngày mà mỗi ghi chú ghi lại. Đánh dấu <b>Đã ghim</b> để giữ một ghi chú ở trên cùng."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A record with <b>Shared with All Churches</b> ticked, such as a sermon, appears on the pages of every church. The <a href=\"/desk/manual%3A-foundations\">Foundations manual</a> explains sharing."
@@ -1738,6 +1758,10 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit tạo các lần lặp đầu tiên ngay sau khi bạn lưu bản mẫu. Mỗi ngày, Churchit tạo trước các lần tiếp theo, theo số tuần trong <b>Số tuần tạo trước</b> (lúc đầu là 8), để chúng sớm hiển thị trên lịch."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes the names except the last name, the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
 msgstr "- Churchit xóa các tên trừ họ, email, điện thoại, địa chỉ, thư, ảnh, ghi chú y tế, liên hệ khẩn cấp, dị ứng, ngày kỷ niệm, kỹ năng, các trường Hội Thánh, tài khoản đăng nhập cổng thông tin và ID đã nhập. Người đó bị ẩn khỏi danh bạ, và tài khoản đăng nhập cổng thông tin bị vô hiệu."
 
@@ -1788,6 +1812,10 @@ msgstr "- Mỗi gia đình là một mục, với ảnh và tên. Email chính, 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Each imported person has the Source Import, and Imported From and Imported ID show where they came from."
 msgstr "- Mỗi người được nhập có Nguồn là Nhập dữ liệu, và Nhập từ cùng ID đã nhập cho biết họ đến từ đâu."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Each member's Person form shows what the other members are to them, such as Father for the son of the primary contact (see Relationships to other households)."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Each night, Churchit writes this week and counts last week again, so a late check-in or a late collection still counts. Members, groups and serving are counted on the day the record is written."
@@ -2049,6 +2077,10 @@ msgstr "- In và gửi qua bưu điện các bảng kê không có địa chỉ 
 msgid "- Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on event sign-ups are removed, also on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name."
 msgstr "- Các bản ghi về người đó mất lịch sử, bình luận và tập tin đính kèm: kiểm tra lý lịch, yêu cầu chăm sóc, hồ sơ tư vấn, bảng kê dâng hiến, phân công phục vụ và những bản ghi khác. Ghi chú về người, Thẻ kết nối, Câu trả lời biểu mẫu, yêu cầu tham gia nhóm và các Hạn chế đón bảo vệ họ bị xóa. Các thẻ theo dõi đang mở của họ bị đóng. Câu trả lời và thông tin đã gõ của họ trên các đăng ký tham gia buổi nhóm bị xóa, kể cả trên đăng ký của khách làm bằng một trong các địa chỉ email của họ. Giới tính của họ thành Không rõ, và tên gia đình mất tên của họ."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- Remove Personal Data keeps the case but deletes its comments and attachments."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Reports for a date range include all of the last day, so a gift at 11:59 PM on the last day counts."
 msgstr "- Các báo cáo theo khoảng ngày bao gồm cả ngày cuối, nên một của dâng lúc 11:59 tối của ngày cuối vẫn được tính."
@@ -2258,8 +2290,8 @@ msgid "- The portal login moves to the kept record when it has none. The kept pe
 msgstr "- Tài khoản đăng nhập cổng thông tin chuyển sang bản ghi được giữ khi bản ghi đó chưa có. Người được giữ vẫn ở trong gia đình của mình, hoặc vào gia đình của bản ghi bị loại bỏ khi chưa có gia đình."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- The primary contact and their spouse are labelled Husband and Wife from the Spouse field of the Person. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
-msgstr "- Người liên hệ chính và vợ hoặc chồng của họ được ghi là Chồng và Vợ từ trường Vợ hoặc chồng của Người. Vợ hoặc chồng của một thành viên chưa có quan hệ sẽ nhận một quan hệ từ thành viên đó, như Con dâu cho vợ của một người con trai."
+msgid "- The primary contact has no relationship, because every other member's relationship is to them. Their spouse is labelled Husband or Wife from the Spouse field of the Person. You cannot give the spouse another relationship, and nobody else can be Husband or Wife: the save puts the label back and says why. To change it, clear <b>Spouse</b> on the Person form. A member's spouse with no relationship gets one from the member, such as Daughter-in-law for a son's wife."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- The public church calendar shows the rooms of an Event's approved bookings."
@@ -2421,6 +2453,10 @@ msgstr "- Dùng, Dùng loại, Dùng mức khẩn cấp và Soạn email điền
 msgid "- When <b>Email Before a Planned Visit</b> is on under Reminders in <b>People Settings</b>, a Planned or Scheduled visit emails the visitor and the Church Managers before the visit. <b>Days Before the Visit</b> sets when (1 day at first)."
 msgstr "- Khi <b>Gửi email trước chuyến thăm đã lên kế hoạch</b> được bật trong phần Nhắc nhở của <b>Cài đặt người</b>, một chuyến thăm Đã lên kế hoạch hoặc Đã lên lịch sẽ gửi email cho người được thăm và Quản lý Hội Thánh trước chuyến thăm. <b>Số ngày trước chuyến thăm</b> đặt thời điểm gửi (ban đầu là 1 ngày)."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- When AI is turned on (see <a href=\"/desk/manual%3A-foundations\">AI and your church's data</a>), Churchit's AI features send cases only to a local or zero retention model, and Flow knowledge does not read them."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- When a form asks for an Event, such as a Bulletin or a Collection, the list shows the events from today on first, then the past ones."
 msgstr "- Khi một biểu mẫu hỏi về một Buổi nhóm, như Bản tin hoặc Đợt thu dâng hiến, danh sách hiển thị các buổi nhóm từ hôm nay trở đi trước, rồi đến các buổi đã qua."
@@ -2498,8 +2534,8 @@ msgid "- When you add or change an address, Churchit sends the address text, nev
 msgstr "- Khi bạn thêm hoặc đổi một địa chỉ, Churchit gửi nội dung địa chỉ, không bao giờ gửi tên, đến dịch vụ tìm kiếm OpenStreetMap, và điền vị trí trong vài giây. Nếu dịch vụ không tìm ra địa chỉ, địa chỉ đó không lên bản đồ: hãy sửa và lưu lại."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
-msgstr "- Khi bạn đổi Người liên hệ chính, gia đình được đổi tên, và mỗi quan hệ chuyển thành quan hệ với người liên hệ chính mới. Một quan hệ mà Churchit không xác định được sẽ bị xóa, và một thông báo nêu tên các thành viên cần đặt bằng tay."
+msgid "- When you change the Primary Contact, the family is renamed, and each relationship changes to the relationship to the new primary contact. A Brother-in-law or Sister-in-law who becomes the primary contact is taken as the brother or sister of the old primary contact's spouse, so check those labels. A relationship that Churchit cannot work out is cleared, and a message names the members to set by hand."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- When you give a Married person a spouse, the spouse is linked back as Married and gets the same Wedding life event, with its date, location and officiant. The couple shares one family: if only one has a family, the other joins it. If neither has one, Churchit makes a family named after the person you save."
@@ -2548,6 +2584,10 @@ msgstr "- Khi đã đánh dấu Cần theo dõi, <b>Lên lịch theo dõi</b> tr
 #. Paragraph text in the Manual: People Workspace
 msgid "- With more than one church, a family belongs to the church of its Primary Contact."
 msgstr "- Khi có nhiều Hội Thánh, một gia đình thuộc về Hội Thánh của Người liên hệ chính."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- With more than one church, leaders see only the cases of their own churches, and only the person's church can open a case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- With more than one church, the Calendar of a church with published branch churches offers <b>Include branch churches</b>."
@@ -2727,6 +2767,10 @@ msgstr "1. Thêm một Người dùng cho thiết bị kiosk, với vai trò <b>
 msgid "1. Add a row and fill in the <b>Date Received</b>."
 msgstr "1. Thêm một hàng và điền <b>Ngày nhận</b>."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Add a row to <b>Steps</b> for each meeting with the person: the <b>Date</b>, the <b>Stage</b> and <b>Who Was There</b>.<br>2. Open the row to write the <b>Notes</b>.<br>3. Save. The case shows the <b>Stage</b> of its latest step."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Add an Alms Request with the <b>Recipient</b> (a person or a family), the <b>Amount</b> and the need. With more than one church, the <b>Requester</b> must be a person of your church."
 msgstr "1. Thêm một Yêu cầu trợ giúp tài chính với <b>Người nhận</b> (một người hoặc một gia đình), <b>Số tiền</b> và nhu cầu. Khi có nhiều Hội Thánh, <b>Người yêu cầu</b> phải là một người của Hội Thánh bạn."
@@ -2824,8 +2868,8 @@ msgid "1. Open <b>Care Requests</b> and click <b>Add Care Request</b>.<br>2. Pic
 msgstr "1. Mở <b>Yêu cầu chăm sóc</b> và nhấn <b>Thêm yêu cầu chăm sóc</b>.<br>2. Chọn <b>Người</b> mà yêu cầu dành cho. <b>Người chăm sóc</b> được điền từ Phân công chăm sóc của họ (xem bên dưới). Bạn có thể đổi.<br>3. Chọn <b>Loại</b>, như Bữa ăn hoặc Thăm bệnh viện, và <b>Mức khẩn cấp</b>. Bạn có thể thêm các Loại yêu cầu chăm sóc khác.<br>4. Mô tả nhu cầu và lưu."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
-msgstr "1. Mở <b>Danh bạ Hội Thánh</b> trong thanh bên Người.<br>2. Chọn các tùy chọn (xem bên dưới). Bản xem trước cập nhật sau mỗi lựa chọn.<br>3. Nhấn <b>In danh bạ</b> để mở danh bạ dưới dạng PDF, rồi in từ đó."
+msgid "1. Open <b>Church Directory</b> in the People sidebar.<br>2. Choose the options (see below). Rest the pointer on an option to see what it does. The preview updates after each choice.<br>3. Click <b>Print Directory</b> to open the directory as a PDF, and print it from there."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open <b>Church Emails</b> and click <b>Add Church Email</b>. You can also open a <a href=\"/desk/manual%3A-people\">Group</a> and click <b>Actions</b>, then <b>Send Church Email</b>, or tick people in the <a href=\"/desk/manual%3A-people\">Person</a> list and click <b>Actions</b>, then <b>New Church Email</b>."
@@ -2846,6 +2890,10 @@ msgstr "1. Mở <b>Xác minh thông tin liên hệ</b> trong thư mục Dữ li�
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Open <b>Customize Form</b> and choose Person or Family.<br>2. Find the row <b>Church Fields</b> at the end of the fields table, and add the new field below it. Do not tick <b>Mandatory</b>: Churchit adds people from cards, imports and the member portal without church fields.<br>3. To show a Person field only to Church Managers, Church People Editors and check-in users, set its <b>Perm Level</b> to 1. Do not set a Perm Level on a Family field: nobody could see it.<br>4. Click <b>Update</b>."
 msgstr "1. Mở <b>Tùy chỉnh biểu mẫu</b> và chọn Người hoặc Gia đình.<br>2. Tìm hàng <b>Các trường Hội Thánh</b> ở cuối bảng trường, và thêm trường mới bên dưới. Đừng đánh dấu <b>Bắt buộc</b>: Churchit thêm người từ thẻ, từ việc nhập dữ liệu và từ cổng thông tin thành viên mà không có các trường Hội Thánh.<br>3. Để chỉ hiện một trường Người cho Quản lý Hội Thánh, Biên tập dữ liệu người Hội Thánh và người dùng check-in, hãy đặt <b>Cấp quyền</b> của trường là 1. Đừng đặt Cấp quyền cho trường Gia đình: sẽ không ai thấy được.<br>4. Nhấn <b>Cập nhật</b>."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>Add Discipline Case</b>.<br>2. Pick the <b>Person</b>.<br>3. In <b>Summary</b>, write the concern in a few factual words.<br>4. Save."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it is not at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -2978,6 +3026,10 @@ msgstr "1. Lưu một danh sách thông minh cho mỗi bước, ví dụ danh s�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Set <b>DocType</b> to the record to send, such as Person or Connection Card, and <b>Doc Event</b> to when it goes, such as after_insert for a new record."
 msgstr "1. Đặt <b>DocType</b> là bản ghi cần gửi, như Người hoặc Thẻ kết nối, và <b>Sự kiện tài liệu</b> là thời điểm gửi, như after_insert cho một bản ghi mới."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "1. Set the <b>Status</b>: <b>Restored</b> when the person repents, <b>Removed from Membership</b> when the church removes them, or <b>Closed</b> when the case ends in another way.<br>2. Fill in the <b>End Date</b>.<br>3. Save."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "1. The dialog lists each task with its owner as the minutes name them, a due date and a priority.<br>2. Click <b>Open</b> beside a task. A new task opens in a new tab, filled in and not saved.<br>3. Check it, change what you want and save. Then assign it to a person (see Tasks)."
@@ -3587,8 +3639,8 @@ msgid "<b>Churches in the EU or the UK.</b> Church records can show religious be
 msgstr "<b>Các Hội Thánh ở Liên minh Châu Âu hoặc Anh.</b> Các bản ghi Hội Thánh có thể cho thấy tín ngưỡng, điều mà luật bảo vệ đặc biệt cẩn thận. Hãy ký DPA của nhà cung cấp trước khi gửi dữ liệu cá nhân, và hỏi cố vấn bảo vệ dữ liệu của bạn xem trước tiên có cần đánh giá tác động bảo vệ dữ liệu (DPIA) hay không."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each person's primary phone and email.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
-msgstr "<b>Thông tin liên hệ</b> (ban đầu đều bật)<br>- <b>Số điện thoại</b> và <b>Email</b>: điện thoại và email chính của mỗi người.<br>- <b>Địa chỉ</b>: địa chỉ chính của mỗi gia đình. Một thành viên có địa chỉ chính riêng khác thì hiện địa chỉ đó dưới tên mình."
+msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. A member whose own primary phone or email differs shows it under their name.<br>- <b>Addresses</b>: each family's primary address. A member whose own primary address differs shows it under their name."
+msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<b>Copy</b> puts an answer on the clipboard. The AI does not write a sermon or a prayer. Where Christian traditions differ, the questions show the main views fairly, and the AI adds no teaching that the sermon does not give. Verse text in an answer comes from your church's free default translation, never from the AI. Read each answer against your own teaching."
@@ -3669,6 +3721,10 @@ msgstr "<b>Khách và Người của họ.</b> Đăng ký tham gia của khách 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<b>Headcount</b> is the number of people in the room, named or not (see Headcount under Check-In Station)."
 msgstr "<b>Số người đếm được</b> là số người trong phòng, có tên hoặc không (xem Số người đếm được trong Trạm check-in)."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<b>Household details.</b> Under each table, the form shows the emails, phones and addresses of the person's Family, with a link to it. Change them on the Family. A person with no address of their own uses the household address: the directory, the Rolodex, mailing labels, contact verification cards and the <b>Member Profile Card</b> show it."
+msgstr ""
 
 #. Paragraph text in the Help Workspace
 msgid "<b>How do I see a guided tour of a form?</b>"
@@ -3783,8 +3839,8 @@ msgid "<b>Shared emails and phones.</b> When two people really use the same emai
 msgstr "<b>Email và điện thoại dùng chung.</b> Khi hai người thật sự dùng chung một email hoặc điện thoại, như email chung của một cặp vợ chồng hoặc một đứa trẻ dùng điện thoại của cha mẹ, hãy nhập vào cả hai người. Để trống <b>Chia sẻ từ</b> trên hàng của chủ sở hữu, thường là người dùng nó để đăng nhập cổng thông tin thành viên. Trên hàng của những người khác, đặt Chia sẻ từ là chủ sở hữu. Một gia đình có thể dùng email hoặc điện thoại của một thành viên mà không cần Chia sẻ từ."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
-msgstr "<b>Hiển thị</b><br>- <b>Ảnh</b>: hiện các ảnh.<br>- <b>Chức vụ</b>: hiện các chức vụ trong Hội Thánh mà mỗi người đang giữ hôm nay.<br>- <b>Tư cách thành viên</b> (ban đầu bật): hiện mỗi người gắn bó thế nào, như Thành viên hoặc Khách thăm.<br>- <b>Quan hệ gia đình</b> (ban đầu bật): hiện quan hệ của mỗi người trong gia đình, như Vợ hoặc Con trai."
+msgid "<b>Show</b><br>- <b>Photos</b>: shows the photos.<br>- <b>Positions</b>: shows each person's church positions that they hold today.<br>- <b>Group Names</b>: shows the groups each person belongs to, on a row under their name. Only active groups with <b>Show in Directory</b> ticked are named.<br>- <b>Membership</b> (on at first): shows how each person is connected, such as Member or Visitor.<br>- <b>Family Relationships</b> (on at first): shows each person's relationship in the family, such as Wife or Son."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<b>Sign in to Churchit with another account</b>, such as Google, Keycloak or Authentik:"
@@ -4067,8 +4123,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/care-requests-light.webp?v=2d359d39\" alt=\"Bảng Chăm sóc, với mỗi yêu cầu ở một cột Đã yêu cầu, Đã phân loại và Đang tiến hành\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/care-requests-dark.webp?v=1522c355\" alt=\"Bảng Chăm sóc, với mỗi yêu cầu ở một cột Đã yêu cầu, Đã phân loại và Đang tiến hành\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=db08075b\" alt=\"Các lựa chọn của Danh bạ Hội Thánh, và bản xem trước với ảnh, tư cách thành viên, điện thoại, email và địa chỉ của mỗi gia đình\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=6a90018b\" alt=\"Các lựa chọn của Danh bạ Hội Thánh, và bản xem trước với ảnh, tư cách thành viên, điện thoại, email và địa chỉ của mỗi gia đình\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=b7678fc3\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=40371596\" alt=\"The choices of the Church Directory, and the preview with each family's photo, membership, phone, email and address\">"
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=8cca979d\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=9cbc77a1\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
@@ -4442,6 +4498,10 @@ msgstr "<span class=\"h2\">🔖Tham chiếu Kinh Thánh</span>"
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗Gửi bản ghi đến các hệ thống khác</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🕊️Church Discipline</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h2\">🖥️Presentations</span>"
 msgstr "<span class=\"h2\">🖥️Trình chiếu</span>"
@@ -4787,6 +4847,10 @@ msgstr "<span class=\"h3\">Các tác nhân của Churchit trong Flow</span>"
 msgid "<span class=\"h3\">Churchit's rules for AI apps</span>"
 msgstr "<span class=\"h3\">Quy tắc của Churchit cho ứng dụng AI</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Close a case</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"h3\">Colors and look</span>"
 msgstr "<span class=\"h3\">Màu sắc và giao diện</span>"
@@ -4934,6 +4998,10 @@ msgstr "<span class=\"h3\">Của dâng từ khách</span>"
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Give links and QR codes</span>"
 msgstr "<span class=\"h3\">Liên kết và mã QR dâng hiến</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Give the leaders access</span>"
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Giving reports</span>"
@@ -5163,6 +5231,10 @@ msgstr "<span class=\"h3\">Ghi chú cho người nghe</span>"
 msgid "<span class=\"h3\">On the website</span>"
 msgstr "<span class=\"h3\">Trên website</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Open a case</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Open an event for sign-ups</span>"
 msgstr "<span class=\"h3\">Mở buổi nhóm cho đăng ký tham gia</span>"
@@ -5315,6 +5387,10 @@ msgstr "<span class=\"h3\">Ghi nhận hoàn tiền</span>"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"h3\">Record an answer</span>"
 msgstr "<span class=\"h3\">Ghi nhận một câu trả lời</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Record each step</span>"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Rehearsal media</span>"
@@ -5773,6 +5849,10 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Xóa một người</span><br>Xóa một người thì khác: việc này gỡ người đó khỏi gia đình và vợ hoặc chồng, gỡ các quan hệ mà người khác có với họ, và xóa lịch sử tư cách thành viên của họ, nên họ biến mất khỏi báo cáo Thay đổi tư cách thành viên. Hãy dùng Xóa dữ liệu cá nhân khi ai đó xin được quên đi, và Hợp nhất cho một bản ghi trùng lặp."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case keeps no change history, so a deleted note or case is gone for good. Cases do not show on the person's timeline or in search. An AI app that a leader connects can read the cases, as the leader can.<br>In a comment, @mention only other leaders: a mention sends the comment to that user, also by email. Files that you attach to a case must be private."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You cannot undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Hợp nhất hai người</span><br>Bạn không thể hoàn tác một lần hợp nhất. Bản ghi bị loại bỏ bị xóa vĩnh viễn."
 
@@ -5868,6 +5948,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Ví dụ</span><br>M�
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Each fall, the church secretary prints a directory booklet for the members. She ticks Members Only, Photos and Hide Non Active People, adds the Birthday List and the Notes Page, and ticks Booklet and Page Numbers. She prints the PDF double-sided, folds the sheets in half and staples them."
 msgstr "<span class=\"manual-callout manual-callout-note\">Ví dụ</span><br>Mỗi mùa thu, thư ký Hội Thánh in một tập danh bạ cho các thành viên. Chị đánh dấu Chỉ thành viên, Ảnh và Ẩn người không hoạt động, thêm Danh sách sinh nhật và Trang ghi chú, và đánh dấu Tập sách nhỏ và Số trang. Chị in PDF hai mặt, gấp các tờ làm đôi và đóng ghim."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Elder Brown hears that Tom, a member, has left his family. He meets Tom alone and opens a case with a Private Conversation step. Tom does not listen, so a month later Elder Brown goes back with two other elders and adds a With Witnesses step. Tom repents, the elders add a Restoration step, and they set the Status to Restored."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>First Church already has a website made by a designer. It wants Churchit only for the member portal, online giving and the calendar. It ticks Turn Off the Public Website and puts links to /give and /calendar on its own website. Members who follow those links sign in once."
@@ -6155,8 +6239,12 @@ msgid "<table class=\"manual-table\"><tr><th>Purpose</th><th>Used for</th></tr><
 msgstr "<table class=\"manual-table\"><tr><th>Mục đích</th><th>Dùng cho</th></tr><tr><td><b>Tin tức Hội Thánh</b></td><td>Một Email Hội Thánh mới.</td></tr><tr><td><b>Tin nhắn nhóm</b></td><td>Một Email Hội Thánh gửi từ một Nhóm.</td></tr><tr><td><b>An toàn trẻ em</b></td><td>Một tin nhắn gọi cha mẹ từ Trạm check-in.</td></tr><tr><td><b>Đăng ký buổi nhóm</b></td><td>Lời nhắc về một đăng ký tham gia buổi nhóm.</td></tr><tr><td><b>Phục vụ</b></td><td>Yêu cầu và lời nhắc của đội phục vụ. Một người chỉ nhận tin nhắn của đội phục vụ khi có sự đồng ý nhận tin nhắn cho Phục vụ, nhưng các email của đội phục vụ được gửi đến mọi người được mời phục vụ.</td></tr></table>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Hồ sơ vai trò</th><th>Quyền được cấp</th></tr><tr><td><b>Nhân viên Hội Thánh</b></td><td>Tra cứu người, buổi nhóm, nhóm và mục vụ, đọc biên bản họp đã xuất bản, và quản lý nan đề cầu nguyện, đăng ký tham gia và đặt phòng của chính mình.</td></tr><tr><td><b>Văn phòng Hội Thánh</b></td><td>Cũng thêm và thay đổi người, gia đình, nhóm và chuyển sinh hoạt (vai trò Biên tập dữ liệu người Hội Thánh).</td></tr><tr><td><b>Đội chăm sóc Hội Thánh</b></td><td>Cũng xử lý chăm sóc, tư vấn, thăm viếng, kiểm tra lý lịch, và các yêu cầu cầu nguyện và trợ giúp tài chính (vai trò Chăm sóc mục vụ Hội Thánh).</td></tr><tr><td><b>Thủ quỹ Hội Thánh</b></td><td>Cũng xử lý các đợt thu dâng hiến, chi phí, quỹ, ngân sách và bảng kê dâng hiến (vai trò Tài chính Hội Thánh).</td></tr><tr><td><b>Tình nguyện viên check-in Hội Thánh</b></td><td>Chỉ dùng <a href=\"/desk/manual%3A-ministries\">Trạm check-in</a>.</td></tr><tr><td><b>Đội theo dõi Hội Thánh</b></td><td>Chỉ làm việc trên các thẻ theo dõi.</td></tr><tr><td><b>Quản lý chi nhánh Hội Thánh</b></td><td>Mọi thứ trong một Hội Thánh chi nhánh, nhưng không gồm website và các báo cáo cùng trang tổng quan dùng chung.</td></tr><tr><td><b>Quản lý Hội Thánh</b></td><td>Mọi thứ, kể cả cài đặt.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>Role Profile</th><th>What it gives</th></tr><tr><td><b>Church Staff</b></td><td>Looks up people, events, groups and ministries, reads published meeting minutes, and keeps their own prayer requests, sign-ups and room bookings.</td></tr><tr><td><b>Church Office</b></td><td>Also adds and changes people, families, groups and member transfers (the Church People Editor role).</td></tr><tr><td><b>Church Care Team</b></td><td>Also handles care, counseling, visits, background checks, and prayer and alms requests (the Church Pastoral Care role).</td></tr><tr><td><b>Church Treasurer</b></td><td>Also handles collections, expenses, funds, budgets and giving statements (the Church Finance role).</td></tr><tr><td><b>Church Check-In Volunteer</b></td><td>Uses the <a href=\"/desk/manual%3A-ministries\">Check-In Station</a> only.</td></tr><tr><td><b>Church Follow-up Team</b></td><td>Works on follow-up cards only.</td></tr><tr><td><b>Church Discipline</b></td><td>Opens Discipline Cases only. The pastor, the elders and the deacons get it from their positions.</td></tr><tr><td><b>Church Branch Manager</b></td><td>Everything in one branch church, but not the website and the shared reports and dashboards.</td></tr><tr><td><b>Church Manager</b></td><td>Everything, including settings, but not Discipline Cases.</td></tr></table>"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up waits for approval or for payment, and holds its places meanwhile.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up waits for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6289,6 +6377,10 @@ msgstr "Hồ sơ tư vấn là một hồ sơ bảo mật về việc tư vấn 
 #. Description of the Onboarding Step 'Counseling Cases'
 msgid "A Counseling Case is a confidential file: who is being counseled, by whom, and the notes from each session. Only Church Pastoral Care, Church Manager and System Manager users can open one, so other staff, members and volunteers do not see it unless a manager shares the case with them."
 msgstr "Hồ sơ tư vấn là một hồ sơ bảo mật: ai được tư vấn, bởi ai, và ghi chú của từng buổi. Chỉ người dùng Chăm sóc mục vụ Hội Thánh, Quản lý Hội Thánh và Người quản lý hệ thống mới mở được, nên nhân viên khác, thành viên và tình nguyện viên không thấy hồ sơ trừ khi người quản lý chia sẻ cho họ."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A Discipline Case is a confidential record of church discipline with one person, step by step as Jesus teaches in Matthew 18:15-17. Its aim is to restore the person (Galatians 6:1). Only the leaders that you give the Church Discipline role, such as the pastor, the elders and the deacons, can see or change cases. Church Manager, office and care team users cannot open them."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Family is one household: the people who live together, such as parents and their children. The family holds the household's address, its photo, the role of each person in it, and who may collect its children after check-in. A person can be in one household only."
@@ -6594,6 +6686,10 @@ msgstr "Lần kiểm tra Đạt đã quá ngày hết hạn sẽ hiển thị l�
 #. Description of a DocType
 msgid "A collection of people with a related purpose (e.g. Sunday School class, ministry, small group, committee, etc.)"
 msgstr "Một tập hợp những người có chung mục đích (ví dụ lớp Trường Chúa Nhật, mục vụ, nhóm nhỏ, ủy ban, v.v.)"
+
+#. Description of a DocType
+msgid "A confidential record of church discipline with one person, step by step as in Matthew 18:15-17. Only users with the Church Discipline role can open it."
+msgstr ""
 
 #. Description of a DocType
 msgid "A confidential record of counseling with one person. Only Church Pastoral Care, Church Manager and System Manager users can open it."
@@ -7533,6 +7629,7 @@ msgstr "Kế toán"
 
 #. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Settings'
+#. Label of the statement_acknowledgment (Small Text) field in DocType 'Cit
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "Lời xác nhận"
@@ -7587,6 +7684,10 @@ msgstr "Thành viên đang hoạt động"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Send To' (Select) field in DocType 'Cit Email'
@@ -7966,10 +8067,31 @@ msgstr "Đã sao chép địa chỉ"
 msgid "Adds a Death life event."
 msgstr "Thêm một dấu mốc cuộc đời Mất."
 
+msgid "Adds a lined page for handwritten notes."
+msgstr ""
+
+msgid "Adds a list of birthdays near the end, in calendar order."
+msgstr ""
+
+msgid "Adds a list of the active groups, with each name and description."
+msgstr ""
+
+msgid "Adds a list of the church positions, with the people who hold each one today."
+msgstr ""
+
+msgid "Adds a list of wedding anniversaries near the end. A couple shares one line, such as John & Mary Smith."
+msgstr ""
+
+msgid "Adds a page of the current missionaries and their people, who are then left off the family pages. A Sensitive missionary shows no country, email or website."
+msgstr ""
+
 #. Description of the 'Sermon Handout Insert' (Check) field in DocType 'Cit
 #. Bulletin'
 msgid "Adds a third sheet with the handout of the sermon on the event's schedule, printed twice to cut into two half-page inserts."
 msgstr "Thêm tờ thứ ba có dàn bài giảng của bài giảng trong chương trình của buổi nhóm, in hai lần để cắt thành hai tờ chèn nửa trang."
+
+msgid "Adds an empty last page, so nothing prints on the back cover."
+msgstr ""
 
 #. Description of the 'Enable Multi-Church' (Check) field in DocType 'Cit
 #. Features'
@@ -8423,12 +8545,14 @@ msgstr "Một nan đề khẩn cấp hiện đầu tiên trên Danh sách cầu 
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_anniversaries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries"
 msgstr "Ngày kỷ niệm"
 
 #. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the anniversary_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Anniversaries For"
 msgstr "Ngày kỷ niệm của"
@@ -8526,6 +8650,7 @@ msgstr "Được nhậm lời từ"
 #. Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Event Sign-Up'
 #. Label of the answers (Table) field in DocType 'Cit Room Booking'
+#. Label of the section_break_answers (Section Break) field in DocType 'Cit
 #. Form Response'
 #. Label of the answers (Table) field in DocType 'Cit Form Response'
 #. Label of a field in the form Web Form
@@ -9161,6 +9286,7 @@ msgstr "Báo cáo đối chiếu ngân hàng"
 
 #. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Settings'
+#. Description of the 'Other Ways to Give' (Text Editor) field in DocType 'Cit
 #. Giving Wording'
 msgid "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off."
 msgstr "Chi tiết chuyển khoản ngân hàng, lệnh thanh toán định kỳ hoặc gửi qua bưu điện. Trang Dâng hiến hiển thị nội dung này bên dưới biểu mẫu, kể cả khi dâng hiến trực tuyến đang tắt."
@@ -9204,6 +9330,11 @@ msgstr "Trước khi bạn bật AI"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Before staff use AI, a Church Manager or a System Manager can try the church's AI models with made-up data. On a site with Flow, click <b>Check the Models</b> in the Model Check part of AI Settings."
 msgstr "Trước khi nhân viên dùng AI, Quản lý Hội Thánh hoặc Người quản lý hệ thống có thể thử các mô hình AI của Hội Thánh với dữ liệu giả. Trên website có Flow, nhấn <b>Kiểm tra các mô hình</b> trong phần Kiểm tra mô hình của Cài đặt AI."
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Before the Church"
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until then, the form says so at the top."
@@ -9326,6 +9457,7 @@ msgstr "Sinh nhật"
 
 #. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the birthday_scope (Select) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Birthdays For"
 msgstr "Sinh nhật của"
@@ -10403,6 +10535,10 @@ msgstr "Danh bạ Hội Thánh"
 msgid "Church Directory Report"
 msgstr "Báo cáo danh bạ Hội Thánh"
 
+#. Name of a role
+msgid "Church Discipline"
+msgstr ""
+
 msgid "Church Donation"
 msgstr "Khoản dâng Hội Thánh"
 
@@ -10457,6 +10593,7 @@ msgstr "Tiêu đề lịch sử Hội Thánh"
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_image (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Church Image"
 msgstr "Hình ảnh Hội Thánh"
@@ -10475,6 +10612,7 @@ msgstr "Giới thiệu Hội Thánh"
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_roles (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the 'sb1' field in DocType 'About Us Settings'
 #. Label of the 'team_members' field in DocType 'About Us Settings'
@@ -10620,6 +10758,7 @@ msgstr "Người dùng Hội Thánh"
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_church_verse (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the church_verse (Data) field in DocType 'Cit Church'
 msgid "Church Verse"
@@ -11057,6 +11196,14 @@ msgstr "Hồ sơ tư vấn"
 #. Name of a DocType
 msgid "Cit Counseling Session"
 msgstr "Buổi tư vấn"
+
+#. Name of a DocType
+msgid "Cit Discipline Case"
+msgstr "Hồ sơ kỷ luật Hội Thánh"
+
+#. Name of a DocType
+msgid "Cit Discipline Step"
+msgstr "Bước kỷ luật Hội Thánh"
 
 #. Name of a DocType
 msgid "Cit Donation"
@@ -11957,6 +12104,7 @@ msgstr "Thông tin liên hệ"
 #. Bulletin'
 #. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_contact_information (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of the contact_information_section (Section Break) field in DocType
 #. 'Cit Missionary Agency'
@@ -12597,6 +12745,7 @@ msgstr "Hãy mô tả điều bạn cần trong một hoặc hai câu."
 #. Label of the description (Small Text) field in DocType 'Cit Event Schedule'
 #. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Item'
+#. Label of the description (Small Text) field in DocType 'Cit Event Sign-Up
 #. Selection'
 #. Label of the description (Small Text) field in DocType 'Cit Event Type'
 #. Label of the description (Text Editor) field in DocType 'Cit Ministry'
@@ -12611,8 +12760,10 @@ msgstr "Hãy mô tả điều bạn cần trong một hoặc hai câu."
 #. Label of the description (Small Text) field in DocType 'Cit Room Setup'
 #. Label of the description (Small Text) field in DocType 'Cit Address Type'
 #. Label of the description (Small Text) field in DocType 'Cit Background Check
+#. Type'
 #. Label of the description (Text) field in DocType 'Cit Care Request'
 #. Label of the description (Small Text) field in DocType 'Cit Care Request
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Connection Card
 #. Interest'
 #. Label of the description (Small Text) field in DocType 'Cit Email Type'
@@ -12631,6 +12782,7 @@ msgstr "Hãy mô tả điều bạn cần trong một hoặc hai câu."
 #. Label of the description (Small Text) field in DocType 'Cit Note Category'
 #. Label of the description (Small Text) field in DocType 'Cit Pathway'
 #. Label of the description (Small Text) field in DocType 'Cit Person Relation
+#. Type'
 #. Label of the description (Small Text) field in DocType 'Cit Phone Type'
 #. Label of the description (Small Text) field in DocType 'Cit Position Type'
 #. Label of the description (Small Text) field in DocType 'Cit Skill'
@@ -12715,6 +12867,10 @@ msgstr "Danh bạ"
 msgid "Directory and Portal"
 msgstr "Danh bạ và cổng thông tin"
 
+#. Label of a Sidebar Item
+msgid "Discipline Cases"
+msgstr ""
+
 #. Label of the discount (Currency) field in DocType 'Cit Event Sign-Up'
 msgid "Discount"
 msgstr "Giảm giá"
@@ -12767,30 +12923,18 @@ msgid ""
 "Do not use the Administrator user for daily work. Keep it for setting up and for repairs. Make a separate user for each leader or staff member.\n"
 "\n"
 "The tour asks for the email address and name, and then for a role profile. The role profile sets what the user may do:\n"
-"- Church Manager: everything, including settings. Best for church leaders.\n"
+"- Church Manager: everything, including settings, but not Discipline Cases. Best for church leaders.\n"
 "- Church Staff: reads people, groups and events, and changes only the records they add.\n"
 "- Church Office: day-to-day work with people, groups and events.\n"
 "- Church Treasurer: giving, expenses and funds.\n"
 "- Church Care Team: care, counseling and visits.\n"
 "- Church Check-In Volunteer: the check-in station only.\n"
 "- Church Follow-up Team: only the follow-up cards given to them.\n"
+"- Church Discipline: only Discipline Cases. The pastor, the elders and the deacons get it from their positions.\n"
 "- Church User: for members. It gives no access to the desk.\n"
 "\n"
 "A user with no role profile cannot open the desk. A System Manager can create users."
 msgstr ""
-"Đừng dùng người dùng Administrator cho công việc hằng ngày. Hãy giữ cho việc thiết lập và sửa chữa. Hãy tạo một người dùng riêng cho mỗi người lãnh đạo hoặc nhân viên.\n"
-"\n"
-"Hướng dẫn nhanh hỏi địa chỉ email và tên, rồi hỏi một hồ sơ vai trò. Hồ sơ vai trò quy định người dùng được làm gì:\n"
-"- Quản lý Hội Thánh: mọi thứ, kể cả cài đặt. Phù hợp nhất cho những người lãnh đạo Hội Thánh.\n"
-"- Nhân viên Hội Thánh: đọc người, nhóm và buổi nhóm, và chỉ đổi các bản ghi do mình thêm.\n"
-"- Văn phòng Hội Thánh: công việc hằng ngày với người, nhóm và buổi nhóm.\n"
-"- Thủ quỹ Hội Thánh: dâng hiến, chi phí và quỹ.\n"
-"- Đội chăm sóc Hội Thánh: chăm sóc, tư vấn và thăm viếng.\n"
-"- Tình nguyện viên check-in Hội Thánh: chỉ trạm check-in.\n"
-"- Đội theo dõi Hội Thánh: chỉ các thẻ theo dõi được giao cho họ.\n"
-"- Người dùng Hội Thánh: dành cho thành viên. Vai trò này không cho truy cập bàn làm việc.\n"
-"\n"
-"Một người dùng không có hồ sơ vai trò không mở được bàn làm việc. Người quản lý hệ thống có thể tạo người dùng."
 
 #. Label of the document_type (Link) field in DocType 'Cit AI Blocked DocType'
 msgid "DocType"
@@ -13001,6 +13145,11 @@ msgstr "Mỗi hàng cổng thanh toán trong Cài đặt dâng hiến có một 
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "Mỗi của dâng và chi phí vẫn thuộc về Hội Thánh đã dâng hoặc đã chi, nên các báo cáo chỉ cho mỗi Hội Thánh thấy tiền của chính mình. Chỉ Hội Thánh đã chia sẻ một quỹ mới có thể ngừng chia sẻ, và chỉ Hội Thánh sở hữu một quỹ mới có thể chuyển tiền của quỹ bằng một lần chuyển quỹ."
 
+#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
+#. Type'
+msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows a preview and adds the people in the background."
 msgstr "Mỗi lần nhập dữ liệu đều đi qua công cụ <b>Nhập dữ liệu</b> của Frappe, trong thư mục Dữ liệu của thanh bên Người. Công cụ đọc tập tin, hiện bản xem trước và thêm người trong nền."
@@ -13012,6 +13161,10 @@ msgstr "Mỗi địa chỉ internet chỉ có thể gửi biểu mẫu tối đa
 #. Paragraph text in the Manual: People Workspace
 msgid "Each label prints on its own 3.5 x 1.125 inch page, for a roll label printer such as a DYMO LabelWriter (30252 labels) or a Brother QL (DK-1201 labels). A label skips an address marked Returned and uses the family's address when the person has none. The country prints only when it is not your church's country."
 msgstr "Mỗi nhãn được in trên một trang riêng cỡ 3,5 x 1,125 inch, dành cho máy in nhãn cuộn như DYMO LabelWriter (nhãn 30252) hoặc Brother QL (nhãn DK-1201). Một nhãn bỏ qua địa chỉ được đánh dấu Bị trả lại và dùng địa chỉ của gia đình khi người đó không có. Quốc gia chỉ được in khi không phải quốc gia của Hội Thánh bạn."
+
+#. Description of the 'Steps' (Table) field in DocType 'Cit Discipline Case'
+msgid "Each meeting with the person. The case takes its stage from the latest step."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each member of a family has a <b>Household Role</b>:"
@@ -13064,8 +13217,8 @@ msgid "Each room gets its own booking. Book a room that asks questions on its ow
 msgstr "Mỗi phòng có một lượt đặt riêng. Hãy đặt một phòng có đặt câu hỏi trên biểu mẫu Đặt phòng riêng của nó."
 
 #. Paragraph text in the Help Workspace
-msgid "Each sample login, such as mary.johnson@example.com, has its email address as its password."
-msgstr "Mỗi tài khoản đăng nhập mẫu, như mary.johnson@example.com, dùng địa chỉ email của nó làm mật khẩu."
+msgid "Each sample login, such as sarah.hebron@example.com, has its email address as its password."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each sign-up has a status that only Churchit sets:"
@@ -13536,17 +13689,29 @@ msgstr "Hai tuần một lần"
 
 #. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Fund'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Vendor'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Belief'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Event'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Ministry'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Song'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Asset'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Location'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Meeting Minutes'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Room'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Handout'
+#. Description of the 'Shared with All Churches' (Check) field in DocType 'Cit
 #. Sermon Series'
 msgid "Every church can see and use this record. Leave off to keep it to this church."
 msgstr "Mọi Hội Thánh đều thấy và dùng được bản ghi này. Bỏ đánh dấu để chỉ giữ cho Hội Thánh này."
@@ -13605,6 +13770,10 @@ msgstr "{0} năm một lần"
 
 #. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
 #. Sections'
+#. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
+#. Sections'
+#. Option for the 'Birthdays For' (Select) field in DocType 'Cit Bulletin
+#. Settings'
 #. Option for the 'Anniversaries For' (Select) field in DocType 'Cit Bulletin
 #. Settings'
 #. Option for the 'Household Members' (Select) field in DocType 'Cit Email'
@@ -13905,6 +14074,9 @@ msgstr "Đã thêm tệp."
 #. Group in Cit Group's connections
 msgid "Files"
 msgstr "Tập tin"
+
+msgid "Files of a discipline case are private. Upload the file again with Private ticked."
+msgstr ""
 
 msgid "Files of a group are private. Upload the file again with Private ticked."
 msgstr "Tập tin của nhóm là riêng tư. Hãy tải tập tin lên lại với Riêng tư được đánh dấu."
@@ -14415,6 +14587,10 @@ msgstr "Từ Hội Thánh"
 msgid "From the household role in the Family, or else from the age."
 msgstr "Từ vai trò trong hộ gia đình ở Gia đình, hoặc nếu không thì từ tuổi."
 
+#, python-brace-format
+msgid "From the household {0}:"
+msgstr ""
+
 #. Description of the 'Ministry Teams' (Table MultiSelect) field in DocType
 #. 'Cit Person'
 msgid "From the ministry team positions that list this person."
@@ -14894,6 +15070,9 @@ msgstr "Thành viên nhóm"
 msgid "Group Name"
 msgstr "Tên nhóm"
 
+msgid "Group Names"
+msgstr ""
+
 #. Label of a Sidebar Item
 msgid "Group Roles"
 msgstr "Vai trò trong nhóm"
@@ -15028,13 +15207,21 @@ msgstr "Giúp đỡ cho"
 #. Expense Type'
 #. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Church'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Check-In'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Assignment'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Block'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Location'
+#. Label of the hidden_fields_section (Section Break) field in DocType 'Cit
 #. Task'
 msgid "Hidden Fields"
 msgstr "Trường ẩn"
@@ -15170,8 +15357,13 @@ msgstr "Số giờ"
 msgid "Household"
 msgstr "Hộ gia đình"
 
+#. Label of the household_addresses (HTML) field in DocType 'Cit Person'
 msgid "Household Addresses"
 msgstr "Địa chỉ hộ gia đình"
+
+#. Label of the household_emails (HTML) field in DocType 'Cit Person'
+msgid "Household Emails"
+msgstr ""
 
 #. Label of the household_id (Data) field in DocType 'Cit People Import'
 #. Label of the household_id (Data) field in DocType 'Cit Planning Center
@@ -15196,6 +15388,10 @@ msgstr "Tên hộ gia đình"
 #. 'Cit Family'
 msgid "Household Phone and Email"
 msgstr "Điện thoại và email hộ gia đình"
+
+#. Label of the household_phones (HTML) field in DocType 'Cit Person'
+msgid "Household Phones"
+msgstr ""
 
 #. Label of the is_primary_contact (Check) field in DocType 'Cit Planning
 #. Center Import'
@@ -15594,6 +15790,10 @@ msgstr "Ở Anh, Liên minh Châu Âu và một số nơi khác, luật quy đ�
 msgid "In the desk, a small badge beside a field label shows that the field appears outside the desk. An outgoing-link badge means anyone can see it. A people badge means only signed-in members can see it. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed."
 msgstr "Trên bàn làm việc, một huy hiệu nhỏ cạnh nhãn của trường cho biết trường đó xuất hiện bên ngoài bàn làm việc. Huy hiệu liên kết ra ngoài nghĩa là ai cũng thấy được. Huy hiệu hình người nghĩa là chỉ thành viên đã đăng nhập thấy được. Trỏ vào huy hiệu để xem các trang nào hiện trường đó, và nhấn vào nó để mở một trang. Trên điện thoại, hãy chạm vào huy hiệu. Một trang đang tắt không đánh dấu trường nào. Khi website công khai đang tắt, một trang đưa khách đến trang đăng nhập được tính là chỉ dành cho thành viên, nên huy hiệu liên kết ra ngoài chỉ còn ở nơi ai cũng vẫn thấy trường, ví dụ trong nguồn cấp podcast."
 
+#, python-brace-format
+msgid "In the household {0}:"
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 msgid "In the member portal, a member who opens one of their groups sees who else is in it, with each person's photo if it is public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. A person who hides from the directory shows no photo, email or phone there. Leaders see the contact details that people share on Lead a Group."
 msgstr "Trong cổng thông tin thành viên, một thành viên mở một trong các nhóm của mình sẽ thấy ai khác đang ở trong nhóm, kèm ảnh của từng người nếu ảnh công khai. Email hoặc điện thoại chỉ hiện khi người đó chia sẻ trong danh bạ thành viên, và chỉ khi Danh bạ thành viên đang bật. Người ẩn khỏi danh bạ thì không hiện ảnh, email hay điện thoại ở đó. Người lãnh đạo thấy thông tin liên hệ mà mọi người chia sẻ trên Lãnh đạo nhóm."
@@ -15649,6 +15849,7 @@ msgstr "Bao gồm Hội Thánh chi nhánh"
 
 #. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Sections'
+#. Label of the include_sensitive_missionaries (Check) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Include Sensitive Missionaries"
 msgstr "Bao gồm giáo sĩ nhạy cảm"
@@ -16071,6 +16272,9 @@ msgstr "Bài giảng mới nhất"
 msgid "Latitude"
 msgstr "Vĩ độ"
 
+msgid "Lays the pages out as a half-size booklet, two on each side of a letter sheet, in folding order. Up to three Notes pages are added so the page count works."
+msgstr ""
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Lead Sheet"
 msgstr "Bản nhạc giai điệu"
@@ -16224,6 +16428,12 @@ msgstr "Để trống để hiện địa chỉ trong bản ghi Hội Thánh. Đ
 msgid "Leave {0}?"
 msgstr "Rời {0}?"
 
+msgid "Leaves out everyone who is not a member, such as visitors and contacts."
+msgstr ""
+
+msgid "Leaves out everyone whose Status is not Active, along with their birthdays and anniversaries."
+msgstr ""
+
 #, python-brace-format
 msgid "Led by {0}"
 msgstr "Do {0} dẫn dắt"
@@ -16297,6 +16507,12 @@ msgstr "Cho phép các giáo sĩ được đánh dấu nhạy cảm được gi�
 #. Event'
 msgid "Let people who are not signed in sign up on the public Register page. Publish the event too."
 msgstr "Cho phép những người chưa đăng nhập đăng ký tham gia trên trang Đăng ký công khai. Hãy xuất bản cả buổi nhóm."
+
+#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
+msgid ""
+"Let the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
+"Leave it unticked for a group whose members should stay private."
+msgstr ""
 
 #. Description of the 'Offer Fee Cover' (Check) field in DocType 'Cit Giving
 #. Gateway'
@@ -16423,10 +16639,6 @@ msgstr "Liệt kê các <a href=\"/desk/manual%3A-people\">Người</a> mà bả
 msgid "List the steps in the order people usually take them. A person can do a later step before an earlier one."
 msgstr "Liệt kê các bước theo thứ tự mọi người thường đi. Một người có thể làm bước sau trước bước trước."
 
-#. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
-msgid "List this group's members in the Church Directory. This works only when the directory's Group List and Group Members options are ticked."
-msgstr "Liệt kê các thành viên của nhóm này trong Danh bạ Hội Thánh. Chỉ hoạt động khi các tùy chọn Danh sách nhóm và Thành viên nhóm của danh bạ được đánh dấu."
-
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
 msgstr "Liệt kê ghi chú này đầu tiên trên dòng thời gian của người đó."
@@ -16435,6 +16647,15 @@ msgstr "Liệt kê ghi chú này đầu tiên trên dòng thời gian của ngư
 #. Request'
 msgid "Listing and Expiry"
 msgstr "Danh sách và hết hạn"
+
+msgid "Lists each family together, with the primary contact first. Untick it to list everyone by name instead."
+msgstr ""
+
+msgid "Lists the members under each group that has Show in Directory ticked."
+msgstr ""
+
+msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr ""
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -16565,6 +16786,10 @@ msgstr "Thư (bản tin, bảng kê dâng hiến, nhãn) được gửi đến �
 
 msgid "Mail Returned"
 msgstr "Thư bị trả lại"
+
+#, python-brace-format
+msgid "Mail and the directory use the household address of {0}:"
+msgstr ""
 
 #. Description of the 'Returned' (Check) field in DocType 'Cit Postal Address'
 msgid "Mail sent to this address came back."
@@ -17134,6 +17359,7 @@ msgstr "Lớp tối thiểu"
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Title of an Onboarding Step
 #. Name of a report
@@ -17284,6 +17510,7 @@ msgstr "Trạng thái giáo sĩ"
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_missionary (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Missionary of the Week"
 msgstr "Giáo sĩ của tuần"
@@ -18186,12 +18413,14 @@ msgstr "Ghi chú cho {0}"
 #. Label of the notes (Text) field in DocType 'Cit Budget'
 #. Label of the notes (Data) field in DocType 'Cit Budget Line'
 #. Label of the notes (Small Text) field in DocType 'Cit Collection'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Collection'
 #. Label of the notes (Data) field in DocType 'Cit Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Expense'
 #. Label of the notes (Small Text) field in DocType 'Cit Financial Transaction'
 #. Label of the notes (Small Text) field in DocType 'Cit Fund Transfer'
 #. Label of the notes (Data) field in DocType 'Cit Giving Import'
+#. Label of the section_break_notes (Section Break) field in DocType 'Cit
 #. Online Donation'
 #. Label of the notes (Small Text) field in DocType 'Cit Online Donation'
 #. Label of the section_break_2 (Section Break) field in DocType 'Cit Vendor'
@@ -18306,6 +18535,9 @@ msgstr "Hiện tại"
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "Số đã gửi"
+
+msgid "Numbers every page except the cover."
+msgstr ""
 
 msgid "Occurrence deleted"
 msgstr "Đã xóa lần diễn ra"
@@ -18496,6 +18728,10 @@ msgstr "Một khoản dâng trong một đợt thu: ai dâng, bao nhiêu, cho qu
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "Một mục trong chương trình của một Buổi nhóm, chẳng hạn một bài hát, một phần đọc Kinh Thánh hoặc bài giảng."
 
+#. Description of a DocType
+msgid "One meeting or step in a Discipline Case."
+msgstr ""
+
 #. Description of the 'Selection' (Data) field in DocType 'Cit Event Sign-Up
 #. Attendee'
 msgid "One of the event's Selections."
@@ -18678,6 +18914,22 @@ msgstr "Chỉ Người quản lý hệ thống mới có thể tạo hoặc xóa
 msgid "Only a System Manager can create or delete the sample data. Click <b>Delete All Data</b> on the same page to remove it. The next new record of each kind starts at number 1 again, such as PRSN-0001. Remove the sample data before your church starts to use the site."
 msgstr "Chỉ Người quản lý hệ thống mới tạo hoặc xóa được dữ liệu mẫu. Nhấn <b>Xóa toàn bộ dữ liệu</b> trên cùng trang để xóa. Bản ghi mới tiếp theo của mỗi loại sẽ bắt đầu lại từ số 1, như PRSN-0001. Hãy xóa dữ liệu mẫu trước khi Hội Thánh bạn bắt đầu dùng website."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who have no login, and can end a position."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
+msgstr ""
+
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr ""
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Chỉ Người quản lý hệ thống hoặc Quản lý Hội Thánh của mọi Hội Thánh mới có thể đổi các gợi ý trên yêu cầu mới hoặc người duyệt của chúng."
 
@@ -18745,6 +18997,10 @@ msgstr "Chỉ áp dụng khi Truyền giáo được đánh dấu ở bước H�
 #. 'Cit AI Settings'
 msgid "Only for Local or Zero Retention Models"
 msgstr "Chỉ dành cho mô hình cục bộ hoặc không lưu giữ"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
+msgstr ""
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "Chỉ được phép có một bản ghi Hội Thánh. Hãy bật Nhiều Hội Thánh trong Tính năng Hội Thánh để thêm chi nhánh."
@@ -18830,6 +19086,10 @@ msgstr "Chỉ những nhiệm vụ bạn lưu mới tồn tại. AI không bao g
 #. Schedule'
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "Chỉ đội thấy các ghi chú này, trên trang Đội phục vụ. Bản tin không bao giờ in chúng."
+
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr ""
 
 msgid "Only you and the pastoral care team."
 msgstr "Chỉ bạn và đội chăm sóc mục vụ."
@@ -19072,6 +19332,7 @@ msgstr "Hoặc cập nhật trực tuyến:"
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Order of Worship"
 msgstr "Chương trình thờ phượng"
@@ -19117,6 +19378,7 @@ msgstr "Số điện thoại khác"
 
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "Các cách dâng khác"
@@ -19331,7 +19593,9 @@ msgstr "Thanh toán bằng"
 #. Giving Settings'
 #. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Online Donation'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Event Sign-Up'
+#. Label of the section_break_payment (Section Break) field in DocType 'Cit
 #. Form Response'
 msgid "Payment"
 msgstr "Thanh toán"
@@ -19584,6 +19848,7 @@ msgstr "Xóa vĩnh viễn toàn bộ dữ liệu?"
 #. Label of the person (Link) field in DocType 'Cit Care Request'
 #. Label of the person (Link) field in DocType 'Cit Connection Card'
 #. Label of the person (Link) field in DocType 'Cit Contact Verification
+#. Person'
 #. Label of the person (Link) field in DocType 'Cit Follow-up Card'
 #. Label of the person (Link) field in DocType 'Cit Group Join Request'
 #. Label of the person (Link) field in DocType 'Cit Group Member'
@@ -19955,6 +20220,9 @@ msgstr "Tài khoản cổng thông tin hoặc nhân viên. Chức năng > Mời 
 msgid "Position"
 msgstr "Chức vụ"
 
+msgid "Position List"
+msgstr ""
+
 #. Label of the position_name (Data) field in DocType 'Cit Ministry Team
 #. Position'
 msgid "Position Name"
@@ -20067,6 +20335,7 @@ msgstr "Nan đề cầu nguyện (ẩn danh)"
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
 #. Settings'
 #. Label of a Sidebar Item
 #. Title of an Onboarding Step
@@ -20410,6 +20679,9 @@ msgstr "Máy in theo Hội Thánh"
 msgid "Printing"
 msgstr "In ấn"
 
+msgid "Prints the church's image, such as its logo, at the bottom of the cover."
+msgstr ""
+
 #. Description of the 'Photo' (Check) field in DocType 'Cit Contact
 #. Verification'
 msgid "Prints the person's photo beside the QR code, when they have one."
@@ -20431,6 +20703,11 @@ msgstr "Nhãn quyền riêng tư"
 #. Option in a Select field in the prayer-request-anonymous Web Form
 msgid "Private"
 msgstr "Riêng tư"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Private Conversation"
+msgstr ""
 
 #. Label of the vapid_private_key (Password) field in DocType 'Cit Push
 #. Settings'
@@ -20844,6 +21121,9 @@ msgstr "Ghi nhận lúc"
 msgid "Recorded On cannot be in the future."
 msgstr "Ghi nhận lúc không được nằm trong tương lai."
 
+msgid "Recorded on other people:"
+msgstr ""
+
 #. Label of the section_break_3 (Section Break) field in DocType 'Cit Meeting
 #. Minutes'
 #. Label of the recording_section (Section Break) field in DocType 'Cit Sermon'
@@ -20989,6 +21269,9 @@ msgstr "Loại quan hệ"
 msgid "Relationship"
 msgstr "Quan hệ"
 
+msgid "Relationship Not Changed"
+msgstr ""
+
 #. Label of the relationship_to_primary_contact (Link) field in DocType 'Cit
 #. Family Members'
 msgid "Relationship to Primary Contact"
@@ -21001,6 +21284,10 @@ msgstr "Quan hệ"
 
 msgid "Relationships Changed"
 msgstr "Quan hệ đã thay đổi"
+
+#. Label of the relatives (HTML) field in DocType 'Cit Person'
+msgid "Relatives"
+msgstr ""
 
 msgid "Release"
 msgstr "Giao trẻ"
@@ -21092,6 +21379,14 @@ msgstr "Xóa {0}"
 #, python-brace-format
 msgid "Removed because the person has been Inactive since {0}, {1} years or more."
 msgstr "Bị xóa vì người đó đã Không hoạt động từ {0}, từ {1} năm trở lên."
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership"
+msgstr ""
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Removed from Membership makes the person an inactive Contact when you save."
+msgstr ""
 
 #, python-brace-format
 msgid "Removed {0} from the website menu."
@@ -21265,6 +21560,7 @@ msgstr "Bắt buộc"
 
 #. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Ministry Team Position'
+#. Label of the required_checks (Table MultiSelect) field in DocType 'Cit
 #. Group'
 msgid "Required Checks"
 msgstr "Các kiểm tra bắt buộc"
@@ -21319,6 +21615,15 @@ msgstr "Khóa phản hồi"
 msgid "Responses"
 msgstr "Câu trả lời"
 
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "Restoration"
+msgstr ""
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Discipline Case'
+msgid "Restored"
+msgstr ""
+
 #. Label of the restricted_name (Data) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Restricted Name"
@@ -21327,6 +21632,7 @@ msgstr "Tên người bị hạn chế"
 #. Label of the restricted_section (Section Break) field in DocType 'Cit Pickup
 #. Restriction'
 #. Label of the restricted_person (Link) field in DocType 'Cit Pickup
+#. Restriction'
 msgid "Restricted Person"
 msgstr "Người bị hạn chế"
 
@@ -21407,6 +21713,10 @@ msgstr "Rock không có chủ hộ, nên Churchit đặt Người lớn đầu t
 #. Label of the role (Link) field in DocType 'Cit Note Category Role'
 msgid "Role"
 msgstr "Vai trò"
+
+#. Label of the role_profile (Link) field in DocType 'Cit Position Type'
+msgid "Role Profile"
+msgstr ""
 
 #. Label of a Sidebar Item
 msgid "Role Profiles"
@@ -22113,6 +22423,7 @@ msgstr "Ngày giảng"
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Sermon Handout Insert"
 msgstr "Tờ chèn dàn bài giảng"
@@ -22608,10 +22919,37 @@ msgstr "Hiện cho thành viên đã đăng nhập: {0}"
 msgid "Shown to whoever opens an emailed link: {0}"
 msgstr "Hiện cho bất kỳ ai mở liên kết trong email: {0}"
 
+msgid "Shows each family's photo and each person's photo, where they have one."
+msgstr ""
+
+msgid "Shows each family's primary address. A person whose own address differs gets it under their name."
+msgstr ""
+
+msgid "Shows each family's primary email address. A person whose own email address differs gets it under their name."
+msgstr ""
+
+msgid "Shows each family's primary phone number. A person whose own phone number differs gets it under their name."
+msgstr ""
+
+msgid "Shows each group member's role next to their name, such as Leader."
+msgstr ""
+
+msgid "Shows each person's place in their family, such as Wife or Son."
+msgstr ""
+
+msgid "Shows how each person is connected to the church, such as Member or Visitor."
+msgstr ""
+
+msgid "Shows the church positions each person holds today."
+msgstr ""
+
 #. Description of the 'Enable Online Giving' (Check) field in DocType 'Cit
 #. Giving Settings'
 msgid "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts."
 msgstr "Hiển thị biểu mẫu dâng hiến trên trang /give. Cần ứng dụng Payments và một cổng thanh toán. Khi bỏ đánh dấu, trang hiện thông báo “không khả dụng” và từ chối các khoản dâng mới."
+
+msgid "Shows the groups each person belongs to, on a row under their name. Only active groups with Show in Directory ticked are named."
+msgstr ""
 
 #. Label of the section_break_comparison (Section Break) field in DocType 'Cit
 #. Possible Duplicate'
@@ -22969,6 +23307,11 @@ msgstr "Nhân viên mở ứng dụng trên bàn làm việc, và thành viên m
 
 msgid "Staff who copy and paste church data into an AI tool. Only your church's policy stops this."
 msgstr "Nhân viên sao chép và dán dữ liệu Hội Thánh vào một công cụ AI. Chỉ quy định của Hội Thánh bạn ngăn được điều này."
+
+#. Label of the stage (Select) field in DocType 'Cit Discipline Case'
+#. Label of the stage (Select) field in DocType 'Cit Discipline Step'
+msgid "Stage"
+msgstr ""
 
 #. Label of the start (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -23538,6 +23881,7 @@ msgstr "Cảm ơn bạn"
 
 #. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Settings'
+#. Label of the thank_you_message (Small Text) field in DocType 'Cit Giving
 #. Wording'
 msgid "Thank You Message"
 msgstr "Lời cảm ơn"
@@ -24273,6 +24617,11 @@ msgstr "Đợt thu dâng hiến của khoản dâng này đã bị hủy, nên b
 msgid "The collection row has no person, so the payment is not on a giving statement. If the sign-up is not paid in 24 hours, Churchit cancels it and gives its places to the waitlist."
 msgstr "Hàng đợt thu dâng hiến không có người, nên khoản thanh toán không có trong bảng kê dâng hiến. Nếu đăng ký tham gia không được thanh toán trong 24 giờ, Churchit hủy nó và trao các chỗ cho danh sách chờ."
 
+#. Description of the 'Summary' (Small Text) field in DocType 'Cit Discipline
+#. Case'
+msgid "The concern, in a few factual words."
+msgstr ""
+
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
 msgstr "Dòng bản quyền của bài hát, như nhà xuất bản cung cấp."
@@ -24334,6 +24683,7 @@ msgstr "Ngày nan đề chuyển sang Đã được nhậm lời."
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group
 #. Type'
 #. Description of the 'Requires Approval' (Check) field in DocType 'Cit Group
+#. Type'
 msgid "The default for a new group of this type."
 msgstr "Giá trị mặc định cho nhóm mới thuộc loại này."
 
@@ -24822,6 +25172,10 @@ msgstr "Phân đoạn, với các từ bạn chưa gõ được ẩn đi"
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "Các phân đoạn mà niềm tin này dựa vào. Phân tách bằng dấu chấm phẩy."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. A leader who is only a member gets the desk this way, and opens on the Discipline Case list."
+msgstr ""
+
 msgid "The people in your household"
 msgstr "Những người trong hộ gia đình của bạn"
 
@@ -24870,6 +25224,10 @@ msgstr "ID của người đó trong hệ thống ấy. Lần nhập sau với c
 #. Description of the 'Family Id' (Data) field in DocType 'Cit Rock RMS Import'
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "ID gia đình chính của người đó. Những người có cùng ID gia đình dùng chung một Gia đình."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr ""
 
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."
 msgstr "Không thể gửi ảnh đến AI. Hãy đọc lại, hoặc nhờ quản trị viên của bạn kiểm tra Flow."
@@ -25010,6 +25368,10 @@ msgstr "Phòng vượt sức chứa: {0} người cho {1} chỗ."
 msgid "The room of this booking asks no questions."
 msgstr "Phòng của lần đặt này không có câu hỏi nào."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and <b>Delete All Data</b> gives it its starting name back."
+msgstr ""
+
 #. Description of the 'Provider' (Data) field in DocType 'Cit Background Check'
 msgid "The screening service that ran the check."
 msgstr "Dịch vụ sàng lọc đã thực hiện việc kiểm tra."
@@ -25055,6 +25417,10 @@ msgstr "Trình hướng dẫn cấu hình của một website mới có bước 
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "Số của bài hát trong CCLI SongSelect."
+
+#. Description of the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+msgid "The stage of the latest step."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The starter web page How We Use AI tells your church in plain words how you use AI: AI is off unless you turn it on, only named staff use it, staff use a local model or give an AI app only what a task needs, AI does not write sermons or prayers for the pastor, and no AI talks to members or guests."
@@ -25719,6 +26085,9 @@ msgstr "Website này chưa gửi được tin nhắn. Hãy nhờ một Người 
 msgid "This site cannot send texts."
 msgstr "Website này không thể gửi tin nhắn SMS."
 
+msgid "This site still has the earlier sample data. Click Delete All Data on the Sample Data page first, then create the sample data again."
+msgstr ""
+
 msgid "This slide is not public"
 msgstr "Trang chiếu này không công khai"
 
@@ -25749,6 +26118,10 @@ msgstr "Thao tác này sẽ xóa vĩnh viễn <strong>TẤT CẢ</strong> bản 
 #, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "{0} này thuộc về Hội Thánh khác."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Three Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event), <b>Transferred to another church</b> (when you confirm a member transfer out) and <b>Removed from membership</b> (when the leaders close a Discipline Case as Removed from Membership). Add your own on the Inactive Reason list."
+msgstr ""
 
 #. Option for the 'Repeat Day of Week' (Select) field in DocType 'Cit Event'
 msgid "Thursday"
@@ -26038,6 +26411,10 @@ msgstr "Để đặt cho nhóm một giờ họp đều đặn, nhấn <b>Chức
 msgid "To give the people who set up a room what they need, open the Room Booking, click <b>Print</b> and choose <b>Setup Sheet</b>. The sheet shows the room, the times, the purpose and the requester, the setup with its capacity and description, the setup notes, the equipment and the answers to the room's questions. Print it or click <b>Get PDF</b>."
 msgstr "Để cung cấp cho những người sắp xếp phòng những gì họ cần, mở Đặt phòng, nhấn <b>In</b> và chọn <b>Phiếu bố trí</b>. Phiếu hiển thị phòng, giờ, mục đích và người yêu cầu, cách bố trí kèm sức chứa và mô tả, ghi chú bố trí, thiết bị và các câu trả lời cho câu hỏi của phòng. Hãy in phiếu hoặc nhấn <b>Tải PDF</b>."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. To take it from a leader who holds one of these positions, end the position."
+msgstr ""
+
 #. Description of the Onboarding Step 'Email Configuration'
 msgid ""
 "To invite church members as portal users, the system needs to be able to send them a welcome email with login instructions. This requires an outgoing email account to be configured.\n"
@@ -26108,6 +26485,10 @@ msgstr "Để in một nan đề, hãy mở nó, nhấn <b>In</b> và chọn đ�
 
 msgid "To print the booklet, print double-sided and flip on the short edge. Keep the sheets in order, then fold the stack in half with the cover on the outside."
 msgstr "Để in tập sách nhỏ, hãy in hai mặt và lật theo cạnh ngắn. Giữ các tờ theo thứ tự, rồi gấp chồng giấy làm đôi với bìa ở bên ngoài."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "To receive the person back into membership later, ask the church office to set their Status to Active and add a Membership life event on their Person."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "To remove the people and families that one import added, for example after an import with wrong columns, do it soon, before people add attendance or gifts to the new records. You need the right to delete people and families, which a Church Manager has."
@@ -26360,10 +26741,6 @@ msgstr "Bật Nhiều Hội Thánh thay đổi mọi bản ghi và mọi ngườ
 msgid "Turns one shipped website page on or off."
 msgstr "Bật hoặc tắt một trang website được cung cấp sẵn."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "Two Inactive Reasons are set for you and cannot be deleted or renamed: <b>Deceased</b> (when you add a Death life event) and <b>Transferred to another church</b> (when you confirm a member transfer out). Add your own on the Inactive Reason list."
-msgstr "Hai Lý do ngưng hoạt động được đặt sẵn cho bạn và không thể xóa hay đổi tên: <b>Đã qua đời</b> (khi bạn thêm một dấu mốc cuộc đời Qua đời) và <b>Đã chuyển sang Hội Thánh khác</b> (khi bạn xác nhận việc chuyển sinh hoạt đi). Hãy thêm lý do của riêng bạn trong danh sách Lý do ngưng hoạt động."
-
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "Hai ô trên tab Chi tiết điều khiển những gì công chúng nhìn thấy:"
@@ -26460,12 +26837,20 @@ msgstr "Chưa cân bằng"
 msgid "Under <b>Actions</b> on a saved event are <b>Check-In Station</b>, <b>Book a Room</b>, <b>New Bulletin</b>, <b>Email the Team</b> and <b>Fill Open Needs</b>. Under <b>View</b> are the <b>Team Schedule</b>, <b>Signed-Up Items</b> and <b>Signed-Up People</b> reports. Each one shows only to the users who may use it."
 msgstr "Dưới <b>Chức năng</b> trên một buổi nhóm đã lưu có <b>Trạm check-in</b>, <b>Đặt phòng</b>, <b>Bản tin mới</b>, <b>Gửi email cho đội</b> và <b>Điền các vị trí còn trống</b>. Dưới <b>Xem</b> có các báo cáo <b>Lịch đội</b>, <b>Mục đã đăng ký</b> và <b>Người đã đăng ký</b>. Mỗi mục chỉ hiển thị cho những người dùng được phép dùng."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Under <b>Household Addresses</b>, <b>My Details</b> also shows the addresses of the member's Family. A member with no address of their own sees that the church already has their household's address, and mail goes there."
+msgstr ""
+
 msgid "Under Budget"
 msgstr "Dưới ngân sách"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Under each tick, a line says whether AI is in use now, so people can choose before anyone turns AI on."
 msgstr "Dưới mỗi ô đánh dấu, một dòng cho biết AI hiện có đang được dùng không, để mọi người chọn trước khi có ai bật AI."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Under the table, Churchit shows the relatives that you do not type on this person:"
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Under them, cards count the members, families and groups, the first-time visitors, the new members of the last 30 days and the people who may have stopped coming. The charts show new members by month and baptisms by year."
@@ -26578,12 +26963,14 @@ msgstr "Sắp diễn ra"
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the show_upcoming_events (Check) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events"
 msgstr "Buổi nhóm sắp diễn ra"
 
 #. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Sections'
+#. Label of the upcoming_events_days (Int) field in DocType 'Cit Bulletin
 #. Settings'
 msgid "Upcoming Events (Days)"
 msgstr "Buổi nhóm sắp diễn ra (ngày)"
@@ -26719,6 +27106,7 @@ msgstr "Dùng bảng <b>Quan hệ</b> để ghi lại một người thân sốn
 #. Label of the use_recommended_list (Button) field in DocType 'Cit AI
 #. Settings'
 #. Label of the use_recommended_private_list (Button) field in DocType 'Cit AI
+#. Settings'
 msgid "Use the Recommended List"
 msgstr "Dùng danh sách được khuyến nghị"
 
@@ -27515,6 +27903,10 @@ msgstr "Khi cổng thanh toán tính sai số tiền, hoặc tính tiền một 
 msgid "When the gateway confirms a payment, Churchit compares what the gateway charged with the Online Donation:"
 msgstr "Khi cổng thanh toán xác nhận một khoản thanh toán, Churchit so sánh số tiền cổng đã tính với Khoản dâng trực tuyến:"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When the gender decides the word and the person has no gender, both words show, such as Grandson or Granddaughter. When Churchit cannot work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
+msgstr ""
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -27580,6 +27972,10 @@ msgstr "Khi bạn xác nhận một lần chuyển <b>Chuyển đi</b>, Tư các
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "Khi dâng theo cách này, hãy dùng số bao thư {0} của bạn làm mã tham chiếu thanh toán."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people see this change on the Person, but not the case."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a family with a Primary Contact, Churchit fills in each blank role:<br>- The primary contact and their spouse are Adults.<br>- A son, daughter, stepchild or grandchild under the Adult Age is a Child.<br>- Any other member at or above the Adult Age is an Other Adult."
@@ -27726,6 +28122,10 @@ msgstr "Ai được dùng"
 msgid "Who Is With You?"
 msgstr "Ai đi cùng bạn?"
 
+#. Label of the present (Data) field in DocType 'Cit Discipline Step'
+msgid "Who Was There"
+msgstr ""
+
 #. Description of the 'Warning: Choose Who Can Use AI Before You Turn It On'
 #. (Section Break) field in DocType 'Cit AI Settings'
 msgid "Who can connect an AI app once MCP is open, and how to take that away."
@@ -27801,15 +28201,20 @@ msgid "Why a Church Manager released the person to someone a Pickup Restriction 
 msgstr "Lý do một Quản lý Hội Thánh giao người đó cho một người mà Hạn chế đón nêu tên."
 
 #. Description of a DocType
-msgid "Why a person is no longer active. Deceased is set by a Death life event, and Transferred to another church by a confirmed Member Transfer out. Those two cannot be deleted or renamed."
-msgstr "Lý do một người không còn hoạt động. Đã qua đời được đặt bởi dấu mốc cuộc đời Mất, và Đã chuyển sang Hội Thánh khác bởi một Chuyển sinh hoạt đi đã xác nhận. Hai lý do này không thể xóa hoặc đổi tên."
+msgid "Why a person is no longer active. Deceased is set by a Death life event, Transferred to another church by a confirmed Member Transfer out, and Removed from membership by a Discipline Case. Those three cannot be deleted or renamed."
+msgstr ""
 
 #. Description of the 'Inactive Reason' (Link) field in DocType 'Cit Person'
-msgid "Why this person is no longer active. A Death life event sets Deceased, and a confirmed Member Transfer out sets Transferred to another church. Add your own reasons to the Inactive Reason list."
-msgstr "Lý do người này không còn hoạt động. Một dấu mốc cuộc đời Mất đặt Đã qua đời, và một Chuyển sinh hoạt đi đã xác nhận đặt Đã chuyển sang Hội Thánh khác. Hãy thêm lý do của riêng bạn vào danh sách Lý do ngưng hoạt động."
+msgid "Why this person is no longer active. A Death life event sets Deceased, a confirmed Member Transfer out sets Transferred to another church, and a Discipline Case sets Removed from membership. Add your own reasons to the Inactive Reason list."
+msgstr ""
 
 msgid "Window (Days)"
 msgstr "Khoảng thời gian (ngày)"
+
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Case'
+#. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
+msgid "With Witnesses"
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "With branch churches, only the person's own church can add a block for them."
@@ -28385,17 +28790,12 @@ msgstr "Con của bạn tham gia hộ gia đình của bạn."
 
 #. Description of the Onboarding Step 'Church Information'
 msgid ""
-"Your church details show on the church website, on letterheads and in reports. Change the sample name 'My Church' to the name of your church. Add your logo, address and a short description.\n"
+"Your church details show on the church website, on letterheads and in reports. Change the sample name to the name of your church. Add your logo, address and a short description.\n"
 "\n"
 "Click your church in the list to open it. To see what each field means, open the menu with the three dots at the top of the page and click Take the Tour.\n"
 "\n"
 "Only a Church Manager or a System Manager can change the church details."
 msgstr ""
-"Thông tin Hội Thánh của bạn hiện trên website Hội Thánh, trên tiêu đề thư và trong các báo cáo. Hãy đổi tên mẫu “My Church” thành tên Hội Thánh của bạn. Thêm logo, địa chỉ và một mô tả ngắn.\n"
-"\n"
-"Nhấn Hội Thánh của bạn trong danh sách để mở. Để biết mỗi trường có nghĩa gì, hãy mở menu ba chấm ở đầu trang và nhấn Xem hướng dẫn nhanh.\n"
-"\n"
-"Chỉ Quản lý Hội Thánh hoặc Người quản lý hệ thống mới đổi được thông tin Hội Thánh."
 
 msgid "Your church does not use self check-in right now."
 msgstr "Hội Thánh bạn hiện không dùng tự check-in."
@@ -28970,6 +29370,10 @@ msgid "{0} belongs to another church, so only that church can open a counseling 
 msgstr "{0} thuộc một Hội Thánh khác, nên chỉ Hội Thánh đó mới có thể mở hồ sơ tư vấn cho họ."
 
 #, python-brace-format
+msgid "{0} belongs to another church, so only that church can open a discipline case for them."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} belongs to another church, so only that church can open cards on it."
 msgstr "{0} thuộc một Hội Thánh khác, nên chỉ Hội Thánh đó mới mở được thẻ trên đó."
 
@@ -29314,6 +29718,10 @@ msgid "{0} is larger than {1} MB."
 msgstr "{0} lớn hơn {1} MB."
 
 #, python-brace-format
+msgid "{0} is linked as a spouse on the Person form, so their relationship stays {1}. To change it, clear Spouse on the Person form of {0}."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} is listed twice. Please remove the duplicate {1}."
 msgstr "{0} bị liệt kê hai lần. Vui lòng xóa {1} trùng lặp."
 
@@ -29458,6 +29866,10 @@ msgid "{0} is shared by every church. Only someone who works across every church
 msgstr "{0} được chia sẻ cho mọi Hội Thánh. Chỉ người làm việc trên mọi Hội Thánh mới có thể thêm, sửa hoặc xóa."
 
 #, python-brace-format
+msgid "{0} is the Primary Contact, so their relationship stays blank: each other member's relationship is to them."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} is the new Primary Contact. The family was renamed from {1} to {2}, and each member's relationship is now their relationship to {0}."
 msgstr "{0} là Người liên hệ chính mới. Gia đình được đổi tên từ {1} thành {2}, và quan hệ của mỗi thành viên nay là quan hệ với {0}."
 
@@ -29546,6 +29958,10 @@ msgid "{0} needs these checks, cleared and current on {1}: {2}. {3} is missing {
 msgstr "{0} cần các lần kiểm tra này, ở trạng thái Đạt và còn hiệu lực vào {1}: {2}. {3} còn thiếu {4}."
 
 #, python-brace-format
+msgid "{0} now belongs to another church, so only that church can remove them from membership."
+msgstr ""
+
+#, python-brace-format
 msgid "{0} of 100 learned"
 msgstr "Đã thuộc {0} trên 100"
 
@@ -29592,6 +30008,10 @@ msgstr "{0} vào {1}"
 #, python-brace-format
 msgid "{0} open"
 msgstr "Còn {0} chỗ"
+
+#, python-brace-format
+msgid "{0} or {1}"
+msgstr ""
 
 #, python-brace-format
 msgid "{0} people"
@@ -29668,6 +30088,10 @@ msgstr "{0} dùng {1}, không thể điền cho từng người. Chỉ dùng cá
 #, python-brace-format
 msgid "{0} was added to your household."
 msgstr "{0} đã được thêm vào hộ gia đình của bạn."
+
+#, python-brace-format
+msgid "{0} was cleared as {1}, because only the Spouse linked on the Person form of {2} is the husband or wife."
+msgstr ""
 
 #, python-brace-format
 msgid "{0} was not booked from {1} to {2}: the room is taken or cannot be booked."
