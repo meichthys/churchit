@@ -404,6 +404,7 @@ has_permission = {
 	"Cit Bible Memory Item": "churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.has_own_item_permission",
 	"Cit Event Sign-Up": "churchit.cit_people.member_access.has_own_record_permission",
 	"Cit Push Subscription": "churchit.cit_communications.push.has_subscription_permission",
+	"Cit Connected Site Member": "churchit.cit_people.connected_sites.has_member_permission",
 	# While AI is off no Flow chat starts or continues (churchit.ai.flow_switch). Never run without Flow.
 	"Flow Agent": "churchit.ai.flow_switch.has_agent_permission",
 	"Flow Session": "churchit.ai.flow_switch.has_session_permission",
@@ -416,7 +417,8 @@ has_permission = {
 # lists only the files of their own groups and the pledges and sign-ups that name them
 # or that they made, and a user lists only their own push subscriptions. Church Staff list only
 # Published minutes, and a user who reads only their own prayer or care requests gets no card that
-# counts every request. Church scoping never uses this.
+# counts every request. Only an approver lists the members linked to connected sites. Church scoping
+# never uses this.
 permission_query_conditions = {
 	"Cit Person": "churchit.cit_people.member_access.person_query_conditions",
 	"Cit Family": "churchit.cit_people.member_access.family_query_conditions",
@@ -428,6 +430,7 @@ permission_query_conditions = {
 	"Cit Bible Memory Item": "churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.own_items_query_conditions",
 	"Cit Event Sign-Up": "churchit.cit_people.member_access.own_records_query_conditions",
 	"Cit Push Subscription": "churchit.cit_communications.push.subscription_query_conditions",
+	"Cit Connected Site Member": "churchit.cit_people.connected_sites.member_query_conditions",
 	"Flow Agent": "churchit.ai.flow_switch.agent_query_conditions",
 	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.minutes_query_conditions",
 	"Number Card": "churchit.cit_summary.card_access.card_query_conditions",
@@ -459,7 +462,8 @@ churchit_people_events = {
 # which shares it) with a user outside that church, a bounce report that reaches
 # the inbox marks the address it names, MCP stays closed while AI is off, a new AI app
 # signs in only people with an AI role, System Managers hear when a person first
-# connects an AI app, and open website pages hear when a record they show changes.
+# connects an AI app, a deleted user's links to connected sites go with them, and open
+# website pages hear when a record they show changes.
 # Frappe reads every public name in this module as a hook, so the shared path is private.
 _live_website_hook = "churchit.cit_website.live.notify_change"
 doc_events = {
@@ -571,7 +575,10 @@ doc_events = {
 			"churchit.cit_communications.push.delete_user_subscriptions",
 			"churchit.cit_setup.doctype.cit_features.user_dock.sync_user_on_roles_change",
 		],
-		"on_trash": "churchit.cit_communications.push.delete_user_subscriptions",
+		"on_trash": [
+			"churchit.cit_communications.push.delete_user_subscriptions",
+			"churchit.cit_people.connected_sites.forget_user",
+		],
 	},
 	"Web Page": {
 		"on_update": [

@@ -154,12 +154,12 @@ def check_reviewer(row, is_repeated: bool) -> None:
 			)
 
 
-def can_loosen() -> bool:
-	"""True for a System Manager or a Church Manager with no Church restriction: only they turn AI on
-	or loosen its lists. A Church Manager restricted to some churches would decide for churches they
-	cannot see."""
-	roles = frappe.get_roles()
-	return "System Manager" in roles or ("Church Manager" in roles and allowed_churches() is None)
+def can_loosen(user: str | None = None) -> bool:
+	"""True when *user* (by default the session user) is a System Manager or a Church Manager with no
+	Church restriction: only they turn AI on, loosen its lists or approve a connected site. A Church
+	Manager restricted to some churches would decide for churches they cannot see."""
+	roles = frappe.get_roles(user)
+	return "System Manager" in roles or ("Church Manager" in roles and allowed_churches(user) is None)
 
 
 def refuse_for_some_churches(message: str) -> None:

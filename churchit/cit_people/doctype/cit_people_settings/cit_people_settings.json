@@ -18,6 +18,8 @@
   "school_year_start_month",
   "map_section",
   "look_up_addresses",
+  "connected_sites_section",
+  "allow_connected_sites",
   "reminders_section",
   "remind_overdue_follow_up_cards",
   "follow_up_card_reminder_days",
@@ -112,6 +114,19 @@
    "show_description_on_click": 1
   },
   {
+   "fieldname": "connected_sites_section",
+   "fieldtype": "Section Break",
+   "label": "Connected Sites"
+  },
+  {
+   "default": "1",
+   "description": "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but withdrawals still come in.",
+   "fieldname": "allow_connected_sites",
+   "fieldtype": "Check",
+   "label": "Take Connections from Apps on Other Sites",
+   "show_description_on_click": 1
+  },
+  {
    "description": "Turn each reminder on and set its days here, not in Notifications. Saving here sets them again.",
    "fieldname": "reminders_section",
    "fieldtype": "Section Break",
@@ -189,7 +204,7 @@
  "grid_page_length": 50,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-11 15:28:05.546984",
+ "modified": "2026-12-20 23:22:24.000000",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit People Settings",

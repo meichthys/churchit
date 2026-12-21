@@ -1,0 +1,35 @@
+{
+ "actions": [],
+ "creation": "2026-12-20 23:27:53.000000",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-people",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "church"
+ ],
+ "fields": [
+  {
+   "columns": 4,
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Church",
+   "options": "Cit Church",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-20 23:27:53.000000",
+ "modified_by": "Administrator",
+ "module": "Cit People",
+ "name": "Cit Connected Site Church",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -36,7 +36,8 @@
   "column_break_processing",
   "processed_on",
   "card_photo",
-  "reference"
+  "reference",
+  "connected_site"
  ],
  "fields": [
   {
@@ -240,11 +241,21 @@
    "no_copy": 1,
    "read_only": 1,
    "unique": 1
+  },
+  {
+   "description": "The app on another website that sent this card.",
+   "fieldname": "connected_site",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "From Connected Site",
+   "no_copy": 1,
+   "options": "Cit Connected Site",
+   "read_only": 1
   }
  ],
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-12-20 00:03:14.000000",
+ "modified": "2026-12-20 23:31:24.000000",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Connection Card",

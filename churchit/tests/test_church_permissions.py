@@ -34,6 +34,13 @@ from churchit.cit_ministries.doctype.cit_ministry_team_assignment import (
 from churchit.cit_ministries.page.check_in import check_in as check_in_station
 from churchit.cit_ministries.recurrence import create_scheduled_events
 from churchit.cit_missions.doctype.cit_missionary.cit_missionary import create_missionary_expenses
+from churchit.cit_people.doctype.cit_connected_site.cit_connected_site import (
+	MEMBER as CONNECTED_SITE_MEMBER,
+)
+from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site import (
+	make_connected_site,
+	make_member_link,
+)
 from churchit.cit_people.group_api import joinable_public_groups
 from churchit.cit_people.report.church_directory_report import church_directory_report as directory
 from churchit.cit_prayers.doctype.cit_prayer_request import cit_prayer_request as prayer_request
@@ -1314,6 +1321,36 @@ class TestGlobalLookups(RollbackEachTest):
 			GLOBAL_LOOKUPS | {"Cit Note Category"},
 			GLOBAL_DOCTYPES["the shared vocabulary every church picks from"],
 		)
+
+
+class TestConnectedSiteMembers(RollbackEachTest):
+	"""Each link to a connected site names a login of any church, so only an approver reads the links."""
+
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		ensure_root_church()
+		set_multi_church(True)
+		branch = make_branch("_Test Connected Scope Branch", "TCSB")
+		cls.branch_manager = TestChurchPermissions.bind_manager(
+			"_test_connected_scope_branch@example.com", "ConnectedScope", branch
+		)
+		cls.approver = ensure_user(
+			"_test_connected_scope_approver@example.com", "ConnectedApprover", roles=("System Manager",)
+		)
+		cls.addClassCleanup(frappe.clear_cache)
+
+	def test_a_manager_of_one_church_reads_no_link_and_an_approver_reads_every_link(self):
+		site = make_connected_site().name
+		links = [make_member_link(site, user) for user in (self.branch_manager, self.approver)]
+
+		frappe.set_user(self.branch_manager)
+		self.assertEqual(frappe.get_list(CONNECTED_SITE_MEMBER, pluck="name"), [])
+		self.assertFalse(frappe.has_permission(CONNECTED_SITE_MEMBER, "read", doc=links[0]))
+
+		frappe.set_user(self.approver)
+		self.assertLessEqual(set(links), set(frappe.get_list(CONNECTED_SITE_MEMBER, pluck="name")))
+		self.assertTrue(frappe.has_permission(CONNECTED_SITE_MEMBER, "read", doc=links[0]))
 
 
 class TestRoleProfiles(FrappeTestCase):
