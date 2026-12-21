@@ -447,7 +447,9 @@ Birthday Greeting and Anniversary Greeting do. Code that writes a spouse's anniv
 ## Roles
 
 Church User is the **portal member** role, with no desk access. Staff hold desk roles, bundled
-into Role Profiles in `fixtures/role_profile.json`:
+into Role Profiles in `fixtures/role_profile.json`. A member who also holds one narrow desk role
+(`member_access.NARROW_DESK_ROLES`: Church Check-In or Church Follow-up) is still a portal member (see
+the member paragraphs below):
 
 | Role | Owns |
 | --- | --- |
@@ -489,6 +491,17 @@ fields a member changes on My Details (`PERSONAL_DETAILS_EDITABLE`), and a praye
 to their own church. A member form
 must not link to Person (see the web form bullet in "Frappe behaviours worth knowing");
 `tests/test_portal_members.py` checks this.
+
+`is_portal_member` is a Website User, or a user whose desk roles are all in `NARROW_DESK_ROLES`,
+because a role profile makes a member a System User: the member validations
+(`refuse_member_edits_beyond_personal_details` and the others) still hold for them. The Person and
+Family validations step aside for an `ignore_permissions` save, the app's own, such as a visitor that
+a check-in volunteer adds, so never save either that way with values a member sent. The Person, Family
+and Group File permission hooks instead ask `is_member_only(doctype, user, ptype)`, true when only
+Church User gives the user that right, so a narrow role keeps what its own DocPerm gives (Check-In
+reads every Person). A question about the login itself, such as whose churches a link moves, asks
+`frappe.permissions.is_system_user`. A new desk profile without Church Staff adds its role to
+`NARROW_DESK_ROLES`; `test_role_hygiene` fails on one that does not.
 
 Staff also record Pledges and Event Sign-Ups for a member, so Church User also reads both
 without `if_owner`. `member_access.has_own_record_permission` and
@@ -2250,8 +2263,8 @@ An Adult adds a child on My Household through `member_access.add_household_child
 member adds a Person. It takes a first and last name, a birthday under People Settings' adult age
 and a gender, and nothing else. The child joins the Adult's Family and church as a Visitor with
 source Portal who shares nothing, `mark_as_child` makes the roster row Child and Son or Daughter,
-and the matcher opens Possible Duplicates. The insert sets `flags.from_household_page`, which
-`refuse_member_edits_beyond_personal_details` lets through. Do not set that flag anywhere else.
+and the matcher opens Possible Duplicates. The insert ignores permissions, which
+`refuse_member_edits_beyond_personal_details` lets through, as it does every save of the app's own.
 
 `CitPerson.birthday` is virtual: a value set on a save rewrites the first Birth life event
 (`sync_birthday`, before `sync_derived`). Read birthdays from `birth_month`, `birth_day` and
@@ -2275,8 +2288,8 @@ leaving a member's own only when it differs. The Member Directory portal menu ro
 `member_directory` (`sync_directory_menu_item`); do not set it by hand.
 
 `accounts.link_portal_user` (on_session_creation) sets `CitPerson.user` with `db_set` and then calls
-`sync_church_permission`, because the member guard refuses a member's change to Portal User. A
-Person it adds carries `flags.from_portal_login`, which `refuse_member_edits_beyond_personal_details`
+`sync_church_permission`, because the member guard refuses a member's change to Portal User. It
+inserts the Person it adds with `ignore_permissions`, which `refuse_member_edits_beyond_personal_details`
 lets through. Only an own primary email counts; a row with Shared From does not. A failure is logged
 and never stops the sign-in.
 

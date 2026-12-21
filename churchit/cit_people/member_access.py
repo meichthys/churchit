@@ -14,6 +14,7 @@ from datetime import date
 import frappe
 from frappe import _
 from frappe.model import table_fields
+from frappe.permissions import AUTOMATIC_ROLES
 from frappe.rate_limiter import rate_limit
 from frappe.utils import getdate
 
@@ -47,20 +48,32 @@ PERSONAL_DETAILS_EDITABLE = (
 # Shown to the member, never changed by them. The office keeps the addresses.
 PERSONAL_DETAILS_READ_ONLY = ("addresses",)
 MEMBER_ROLE = "Church User"
+# The roles that give a member one narrow desk job: check-in or follow-up cards. A member who holds only
+# these is still a portal member, and Church User's rights still carry the member limits.
+NARROW_DESK_ROLES = frozenset({"Church Check-In", "Church Follow-up"})
 # What a member may name as the recipient of a prayer or alms request.
 RECIPIENT_DOCTYPES = ("Cit Person", "Cit Family", "Cit Group", "Cit Ministry", "Cit Missionary")
 
 
-def is_portal_member(user=None):
-	"""True for a signed-in Website User."""
+def is_portal_member(user=None) -> bool:
+	"""True for a signed-in member: a Website User, or a user whose desk roles are all NARROW_DESK_ROLES."""
 	user = user or frappe.session.user
-	return user != "Guest" and frappe.get_cached_value("User", user, "user_type") == "Website User"
+	if user == "Guest":
+		return False
+	if frappe.get_cached_value("User", user, "user_type") == "Website User":
+		return True
+	desk_roles = {
+		role
+		for role in frappe.get_roles(user)
+		if role not in AUTOMATIC_ROLES and frappe.get_cached_value("Role", role, "desk_access")
+	}
+	return desk_roles <= NARROW_DESK_ROLES
 
 
 def person_query_conditions(user=None, doctype=None):
 	"""permission_query_conditions for Person: a member lists their own record and the Children they may edit."""
 	user = user or frappe.session.user
-	if not is_portal_member(user):
+	if not is_member_only("Cit Person", user):
 		return ""
 	own = f"`tabCit Person`.`user` = {frappe.db.escape(user)}"
 	children = ", ".join(frappe.db.escape(child) for child in get_editable_children(user))
@@ -74,7 +87,7 @@ def refuse_other_people_to_members(doc, ptype=None, user=None):
 	falsy return as a refusal, so everyone else gets True.
 	"""
 	user = user or frappe.session.user
-	if not is_portal_member(user) or doc.get("user") == user:
+	if not is_member_only("Cit Person", user, ptype or "read") or doc.get("user") == user:
 		return True
 	return ptype in ("read", "write") and can_edit(user, doc.name)
 
@@ -84,11 +97,10 @@ def refuse_member_edits_beyond_personal_details(person):
 
 	The page sets nothing else, so anything more came straight through the API:
 	a membership status, a family or a spouse set by the member. Nor may a member add
-	a person that way.
+	a person that way. A save that ignores permissions is the app's own, such as the Person a
+	member's sign-in adds, a child an Adult adds, or a visitor a check-in volunteer adds.
 	"""
-	# A Person a member's own sign-in adds (accounts.link_portal_user), or a child an Adult adds
-	# (add_household_child), is not the member's edit.
-	if not is_portal_member() or person.flags.from_portal_login or person.flags.from_household_page:
+	if not is_portal_member() or person.flags.ignore_permissions:
 		return
 	if person.is_new():
 		frappe.throw(_("Ask the church office to add a person."), frappe.PermissionError)
@@ -130,7 +142,7 @@ def add_household_child(first_name: str, last_name: str, birthday: str, gender: 
 	The member app's My Household page calls it. The child is a Visitor of the household's church who shares nothing in the directory. The people
 	they may be are left to staff as possible duplicates. Returns the new Person.
 	"""
-	from churchit.cit_people.accounts import PORTAL  # accounts imports this module
+	from churchit.cit_people.accounts import PORTAL  # accounts imports this module, through its own imports
 
 	adult = session_person()
 	if not adult or role_of(adult) != ADULT:
@@ -158,7 +170,6 @@ def add_household_child(first_name: str, last_name: str, birthday: str, gender: 
 			**SHARES_NOTHING,
 		}
 	)
-	child.flags.from_household_page = True
 	child.insert(ignore_permissions=True)
 	mark_as_child(family, child)
 
@@ -230,7 +241,7 @@ def refuse_other_families_to_members(doc, ptype=None, user=None) -> bool:
 	What an Adult may change is the photo alone (`refuse_member_edits_beyond_photo`).
 	"""
 	user = user or frappe.session.user
-	if not is_portal_member(user):
+	if not is_member_only("Cit Family", user, ptype or "read"):
 		return True
 	own = frappe.db.get_value("Cit Person", {"user": user}, ["name", "family"], as_dict=True)
 	if not own or not own.family or own.family != doc.name:
@@ -243,7 +254,7 @@ def refuse_other_families_to_members(doc, ptype=None, user=None) -> bool:
 def family_query_conditions(user=None, doctype=None) -> str:
 	"""permission_query_conditions for Family: a member lists only their own household."""
 	user = user or frappe.session.user
-	if not is_portal_member(user):
+	if not is_member_only("Cit Family", user):
 		return ""
 	family = frappe.db.get_value("Cit Person", {"user": user}, "family")
 	return f"`tabCit Family`.`name` = {frappe.db.escape(family)}" if family else "1 = 0"
@@ -291,14 +302,18 @@ def own_records_query_conditions(user=None, doctype=None) -> str:
 	return f"({' or '.join(conditions)})"
 
 
-def is_member_only(doctype: str, user: str) -> bool:
-	"""True when *user* reads *doctype* only through Church User, as a portal member does."""
-	readers = {
+def is_member_only(doctype: str, user: str, ptype: str = "read") -> bool:
+	"""True when *user* has *ptype* on *doctype* only through Church User, as a portal member does.
+
+	The member limits then apply to that right, also for a member with a narrow desk job, whose own role
+	may give other rights on the doctype (Church Check-In reads every Person, but writes none).
+	"""
+	holders = {
 		perm.role
 		for perm in frappe.get_meta(doctype).permissions
-		if perm.read and not perm.if_owner and not perm.permlevel and perm.role != MEMBER_ROLE
+		if perm.get(ptype) and not perm.if_owner and not perm.permlevel and perm.role != MEMBER_ROLE
 	}
-	return not readers & set(frappe.get_roles(user))
+	return not holders & set(frappe.get_roles(user))
 
 
 def has_group_file_permission(doc, ptype=None, user=None) -> bool:
@@ -307,7 +322,7 @@ def has_group_file_permission(doc, ptype=None, user=None) -> bool:
 	Adding one also needs a leader (`GroupFile.validate`).
 	"""
 	user = user or frappe.session.user
-	if not is_portal_member(user):
+	if not is_member_only("Cit Group File", user, ptype or "read"):
 		return True
 	person = frappe.db.get_value("Cit Person", {"user": user}, "name")
 	return bool(person) and bool(
@@ -320,7 +335,7 @@ def has_group_file_permission(doc, ptype=None, user=None) -> bool:
 def group_file_query_conditions(user=None, doctype=None) -> str:
 	"""For a portal member, only the Group Files of their groups."""
 	user = user or frappe.session.user
-	if not is_portal_member(user):
+	if not is_member_only("Cit Group File", user):
 		return ""
 	person = frappe.db.get_value("Cit Person", {"user": user}, "name")
 	if not person:

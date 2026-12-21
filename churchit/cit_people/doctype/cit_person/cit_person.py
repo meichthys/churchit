@@ -6,6 +6,7 @@ from collections import Counter
 import frappe
 from frappe import _
 from frappe.model.document import Document
+from frappe.permissions import is_system_user
 from frappe.utils import cint, cstr, escape_html, get_link_to_form, today
 
 from churchit.church_scope import has_church_access, is_multi_church, is_people_directory_private
@@ -31,10 +32,7 @@ from churchit.cit_people.doctype.cit_position_type.cit_position_type import (
 )
 from churchit.cit_people.family_relations import INVERSE_ROLES, ROLE_OF_TYPE, get_display_type
 from churchit.cit_people.imports.record import add_contacts
-from churchit.cit_people.member_access import (
-	is_portal_member,
-	refuse_member_edits_beyond_personal_details,
-)
+from churchit.cit_people.member_access import refuse_member_edits_beyond_personal_details
 from churchit.cit_people.membership import INACTIVE, MEMBER
 from churchit.cit_people.merge import (
 	adopt_contact_rows,
@@ -234,7 +232,7 @@ class CitPerson(Document):
 		if before and before.user == self.user and before.church == self.church:
 			return
 		is_new_link = not before or before.user != self.user
-		if is_new_link and not self.flags.ignore_permissions and not is_portal_member(self.user):
+		if is_new_link and not self.flags.ignore_permissions and is_system_user(self.user):
 			return
 		church_access.set_user_church(self.user, self.church)
 

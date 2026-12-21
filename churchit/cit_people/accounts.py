@@ -9,6 +9,7 @@ sends a new account a link to set its password; there is no other proof to wait 
 
 import frappe
 from frappe import _
+from frappe.permissions import is_system_user
 from frappe.query_builder.functions import Coalesce
 
 from churchit.church_scope import scoped, session_person
@@ -21,7 +22,6 @@ from churchit.cit_people.matching import (
 	get_people,
 	record_possible_duplicates,
 )
-from churchit.cit_people.member_access import is_portal_member
 from churchit.cit_people.membership import VISITOR, living_people_filter
 from churchit.contacts import EMAIL_DOCTYPE, EMAIL_FIELD, get_other_holder
 
@@ -43,7 +43,8 @@ def link_portal_user(login_manager=None):
 	so it gets none.
 	"""
 	user = frappe.session.user
-	if not is_portal_member(user) or session_person() or KIOSK_ROLE in frappe.get_roles(user):
+	# A desk login, even a volunteer's, may be a shared check-in station.
+	if user == "Guest" or is_system_user(user) or session_person() or KIOSK_ROLE in frappe.get_roles(user):
 		return
 
 	# A failed link must not stop the sign-in; the next sign-in tries again.
@@ -130,7 +131,6 @@ def add_person(user: str, details: frappe._dict) -> str:
 			"shared_from": get_other_holder(person, EMAIL_DOCTYPE, "email_address", details.email),
 		},
 	)
-	person.flags.from_portal_login = True
 	person.insert(ignore_permissions=True)
 
 	candidate = {"first_name": details.first_name, "last_name": details.last_name, "emails": [details.email]}

@@ -52,6 +52,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] The name is one field when clashes are unlikely. Otherwise it combines fields with a `{#}` counter, and the doctype sets a Title Field with "Show Title in Link Fields".
 - [ ] A record whose ID is printed or sent sets `allow_rename` to 0. A name that must be unique in one church uses `churchit/unique_names.py` ([Forms](../../../AGENTS.md#forms), [Records a church can share](../../../AGENTS.md#records-a-church-can-share)).
 - [ ] A default list filter on a Link field gives every profile that reads the list read or select on the target (`test_role_hygiene`, [Roles](../../../AGENTS.md#roles)).
+- [ ] A new desk role profile without Church Staff puts its role in `member_access.NARROW_DESK_ROLES`, so a member who gets it keeps the member limits (`test_role_hygiene`, [Roles](../../../AGENTS.md#roles)).
 - [ ] The Documentation Link on the Settings tab opens the module manual, for example `/app/manual%3A-people`.
 - [ ] The doctype is on its module workspace and in its module sidebar under `churchit/<module>/sidebar/` (not for child tables).
 - [ ] A doctype that needs setting up has an onboarding step and a form tour, listed in the module onboarding ([Onboarding steps and form tours](../../../AGENTS.md#onboarding-steps-and-form-tours), `test_onboarding_hygiene`).
