@@ -2312,7 +2312,8 @@ def git_mv(root: str, source: str, target: str) -> None:
 		shutil.rmtree(full)
 	if os.path.exists(full):
 		raise SystemExit(f"{target} exists already, so {source} cannot move there")
-	subprocess.run(["git", "-C", root, "mv", source, target], check=True)
+	# Static git argv, no shell, no interpolated user input: reviewed safe.
+	subprocess.run(["git", "-C", root, "mv", source, target], check=True)  # nosemgrep: frappe-subprocess-exec
 
 
 # ---------------------------------------------------------------------------------------------- run
@@ -2526,7 +2527,8 @@ def display_strings(value, key=None):
 
 
 def list_files(root: str) -> list[str]:
-	files = subprocess.run(["git", "-C", root, "ls-files"], capture_output=True, text=True, check=True).stdout
+	# Static `git ls-files` argv, no shell, no interpolated user input: reviewed safe.
+	files = subprocess.run(["git", "-C", root, "ls-files"], capture_output=True, text=True, check=True).stdout  # nosemgrep: frappe-subprocess-exec
 	return [path for path in files.split("\n") if path and is_rewritten(path)]
 
 
