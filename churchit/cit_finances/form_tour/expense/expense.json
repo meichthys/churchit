@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Expense",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "A short name for this expense, such as 'Roof repair'. It is required.",
+   "description": "A short name for this expense, such as 'Roof repair' (required).",
    "fieldname": "title",
    "fieldtype": "Data",
    "has_next_condition": 1,
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "On submit this comes out of the fund of the Expense Type, lowering its balance.<br><br><b>Enter the Amount to continue.</b>",
+   "description": "On submit, this comes out of the Expense Type's fund and lowers its balance.<br><br><b>Enter the Amount to continue.</b>",
    "fieldname": "amount",
    "fieldtype": "Currency",
    "has_next_condition": 1,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Expense Type controls how spend is grouped in reporting and budgets, so pick the closest category to make spend roll up correctly.<br><br><b>Select an Expense Type to continue.</b>",
+   "description": "Expense Type controls how spending is grouped in reports and budgets, so pick the closest category to make it add up correctly.<br><br><b>Select an Expense Type to continue.</b>",
    "fieldname": "type",
    "fieldtype": "Link",
    "has_next_condition": 1,

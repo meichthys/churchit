@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Collection",
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Enter the counted total here. The form compares it to the sum of donation rows and flags any Imbalance so counts are reconciled before submit.<br><br><b>Enter the Expected Total to continue.</b>",
+   "description": "Enter the counted total here. The form compares it to the sum of donation rows and flags any Imbalance, so you can reconcile before submit.<br><br><b>Enter the Expected Total to continue.</b>",
    "fieldname": "expected_total",
    "fieldtype": "Currency",
    "has_next_condition": 1,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Add a row per gift with its Fund and Payment Type; leave Person blank for anonymous gifts. Fund Totals and Payment Type Totals tally automatically.<br><br><b>Add at least one donation row to continue.</b>",
+   "description": "Add a row per gift with its Fund and Payment Type. Leave Person blank for anonymous gifts. Fund Totals and Payment Type Totals add up on their own.<br><br><b>Add at least one donation row to continue.</b>",
    "fieldname": "donations",
    "fieldtype": "Table",
    "has_next_condition": 1,

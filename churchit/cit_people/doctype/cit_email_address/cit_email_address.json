@@ -48,7 +48,7 @@
   {
    "columns": 1,
    "default": "0",
-   "description": "Email sent to this address came back. Churchit ticks it when a bounce reaches the church's inbox, and clears it when the address changes. Church Emails skip this address.",
+   "description": "Email sent to this address came back. Churchit ticks this when a bounce reaches the church's inbox and clears it when the address changes. Church Emails skip this address.",
    "fieldname": "is_bounced",
    "fieldtype": "Check",
    "in_list_view": 1,
@@ -57,7 +57,7 @@
   },
   {
    "columns": 2,
-   "description": "The record this address belongs to, when someone else on file uses it too, such as a couple sharing one email. Leave blank on the owner's own row. Only records that already have this address are offered.",
+   "description": "The record this address belongs to, when someone else on file uses it too, such as a couple sharing one email. Leave it blank on the owner's own row. You can only choose records that already have this address.",
    "fieldname": "shared_from",
    "fieldtype": "Dynamic Link",
    "in_list_view": 1,
@@ -66,7 +66,7 @@
    "show_description_on_click": 1
   },
   {
-   "description": "The kind of record that Shared From names. Churchit fills it in.",
+   "description": "The kind of record named in Shared From. Churchit fills it in.",
    "fieldname": "shared_from_type",
    "fieldtype": "Link",
    "hidden": 1,
@@ -90,7 +90,7 @@
  "grid_page_length": 50,
  "istable": 1,
  "links": [],
- "modified": "2026-12-11 15:28:05.546984",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Email Address",

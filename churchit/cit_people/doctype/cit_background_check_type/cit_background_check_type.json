@@ -23,7 +23,7 @@
   },
   {
    "default": "3",
-   "description": "Sets the expiry date of a completed check. 0 means it never expires.",
+   "description": "Sets when a completed check expires. 0 means it never does.",
    "fieldname": "valid_for_years",
    "fieldtype": "Int",
    "in_list_view": 1,
@@ -38,7 +38,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-10-31 13:20:48.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Background Check Type",

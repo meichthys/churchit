@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Fund",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "The name of the fund, such as 'General' or 'Building'. It is required.",
+   "description": "The name of the fund, such as 'General' or 'Building' (required).",
    "fieldname": "fund",
    "fieldtype": "Data",
    "has_next_condition": 1,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Optional. Set a target and the Goal Progress bar fills as the Balance grows. This is useful for building or missions campaigns.",
+   "description": "Optional. Set a target and the Goal Progress bar fills as the Balance grows. It's useful for building or missions campaigns.",
    "fieldname": "goal_amount",
    "fieldtype": "Currency",
    "has_next_condition": 0,
@@ -106,7 +106,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Balance is computed from these transactions. They are written automatically by Collections and Expenses, so you rarely touch this by hand.",
+   "description": "Balance is computed from these transactions. Collections and Expenses write them automatically, so you'll rarely touch this by hand.",
    "fieldname": "transactions",
    "fieldtype": "Table",
    "has_next_condition": 0,

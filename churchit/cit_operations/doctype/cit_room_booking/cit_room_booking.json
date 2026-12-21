@@ -112,7 +112,7 @@
   },
   {
    "default": "Requested",
-   "description": "Blocked keeps the room free: it refuses every request at that time. Conflict waits for an approver to choose between bookings at the same time.",
+   "description": "Blocked keeps the room free by refusing every request at that time. Conflict waits for an approver to choose between bookings at the same time.",
    "fieldname": "status",
    "fieldtype": "Select",
    "in_list_view": 1,
@@ -217,7 +217,7 @@
  ],
  "grid_page_length": 50,
  "links": [],
- "modified": "2026-11-15 02:36:44.707885",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Operations",
  "name": "Cit Room Booking",

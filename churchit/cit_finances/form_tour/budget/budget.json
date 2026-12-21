@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Budget",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "A budget covers one date range and is named after it. Overlapping budgets are allowed but warn on save, because the budget reports show one budget at a time and spending would be split between them.<br><br><b>Set a Start Date to continue.</b>",
+   "description": "A budget covers one date range and is named after it. Overlapping budgets are allowed but warn on save: the budget reports show one budget at a time, so spending would be split between them.<br><br><b>Set a Start Date to continue.</b>",
    "fieldname": "start_date",
    "fieldtype": "Date",
    "has_next_condition": 1,
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "The last day this budget covers. It is required. The budget starts on the start date.",
+   "description": "The last day this budget covers (required). The budget starts on the start date.",
    "fieldname": "end_date",
    "fieldtype": "Date",
    "has_next_condition": 1,
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Summed from the expense lines below as you type them. Once the budget is saved, a Status section under it shows the actual spend, the percent used and what is left.",
+   "description": "Added up from the expense lines below as you type. Once you save the budget, a Status section under it shows the actual spend, the percent used and what's left.",
    "fieldname": "budgeted_amount",
    "fieldtype": "Currency",
    "has_next_condition": 0,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "One line per Expense Type, with what you plan to spend. <b>Add All Expense Types</b> in the grid menu starts you from the full list. Actuals are matched to a line by Expense Type, so a type you leave out is not tracked, and a parent type already includes its children, so budgeting both counts that spending twice.<br><br><b>Add at least one line to continue.</b>",
+   "description": "One line per Expense Type, with what you plan to spend. <b>Add All Expense Types</b> in the grid menu starts you from the full list. Actuals are matched to a line by Expense Type, so a type you leave out isn't tracked. A parent type already includes its children, so budgeting both counts that spending twice.<br><br><b>Add at least one line to continue.</b>",
    "fieldname": "lines",
    "fieldtype": "Table",
    "has_next_condition": 1,

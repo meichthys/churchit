@@ -4,7 +4,7 @@
  "allow_rename": 1,
  "autoname": "FAM-.####",
  "creation": "2025-08-22 00:15:20.425153",
- "description": "A household of people ('Person's). The family is named after its Primary Contact, and each member's relationship is to that person.",
+ "description": "A household of people (Person records). The family is named after its Primary Contact, and each member's relationship is to that person.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-people",
  "engine": "InnoDB",
@@ -169,7 +169,7 @@
    "link_fieldname": "family"
   }
  ],
- "modified": "2026-11-15 02:36:18.637797",
+ "modified": "2026-12-21 16:01:31.385037",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Family",

@@ -83,7 +83,7 @@
   },
   {
    "default": "First-Time Guest",
-   "description": "What the guest said about themselves. A person added from the card is a Visitor whatever they picked.",
+   "description": "What the guest said about themselves. Whatever they picked, a person added from the card is a Visitor.",
    "fieldname": "visit",
    "fieldtype": "Select",
    "in_list_view": 1,
@@ -127,7 +127,7 @@
    "label": "Text Me Church News and Events"
   },
   {
-   "description": "Hidden from people on the web form. Only robots fill it in.",
+   "description": "Hidden from people on the web form, so only robots fill it in.",
    "fieldname": "website",
    "fieldtype": "Data",
    "hidden": 1,
@@ -151,7 +151,7 @@
   },
   {
    "default": "New",
-   "description": "New until Churchit finds or adds the person. Spam when the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed.",
+   "description": "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed.",
    "fieldname": "status",
    "fieldtype": "Select",
    "in_list_view": 1,
@@ -196,7 +196,7 @@
  ],
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-11-15 15:08:10.023147",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Connection Card",

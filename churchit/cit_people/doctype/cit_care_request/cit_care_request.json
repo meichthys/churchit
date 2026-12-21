@@ -82,7 +82,7 @@
    "in_standard_filter": 1
   },
   {
-   "description": "Set from the urgency: Urgent 1 day, High 3 days, Medium 7 days and Low 14 days. You can change it.",
+   "description": "Set from the urgency: 1 day for Urgent, 3 days for High, 7 days for Medium and 14 days for Low. You can change it.",
    "fieldname": "due_on",
    "fieldtype": "Date",
    "in_list_view": 1,
@@ -99,7 +99,7 @@
    "in_list_view": 1
   },
   {
-   "description": "The person caring for this request. Filled in from the person's Care Assignment. When the caregiver has a desk login, the request goes on their To Do list.",
+   "description": "The person caring for this request, filled in from the person's Care Assignment. If the caregiver has a desk login, the request goes on their To Do list.",
    "fieldname": "caregiver",
    "fieldtype": "Link",
    "in_list_view": 1,
@@ -141,7 +141,7 @@
  ],
  "grid_page_length": 50,
  "links": [],
- "modified": "2026-11-15 05:49:38.794501",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Care Request",

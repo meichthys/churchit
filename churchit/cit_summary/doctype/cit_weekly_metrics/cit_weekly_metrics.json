@@ -67,7 +67,7 @@
    "read_only": 1
   },
   {
-   "description": "A count on the day the row was written. Rows made by a backfill leave it 0.",
+   "description": "The count on the day the row was written. Rows made by a backfill leave it 0.",
    "fieldname": "active_members",
    "fieldtype": "Int",
    "in_list_view": 1,
@@ -112,7 +112,7 @@
  ],
  "in_create": 1,
  "links": [],
- "modified": "2026-11-14 18:01:02.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Summary",
  "name": "Cit Weekly Metrics",

@@ -31,14 +31,14 @@
  "fields": [
   {
    "default": "0",
-   "description": "Off by default. Emails each giver a receipt. Needs an outgoing Email Account.",
+   "description": "Emails each giver a receipt. Off by default. Needs an outgoing Email Account.",
    "fieldname": "email_receipts",
    "fieldtype": "Check",
    "label": "Email Receipts"
   },
   {
    "default": "0",
-   "description": "Shows the giving form on the /give page. Needs the Payments app and a payment gateway. When unchecked, the page shows an \"unavailable\" notice and rejects new gifts.",
+   "description": "Shows the giving form on the /give page. It needs the Payments app and a payment gateway. When this is unchecked, the page shows an \"unavailable\" notice and rejects new gifts.",
    "fieldname": "enabled",
    "fieldtype": "Check",
    "label": "Enable Online Giving",
@@ -87,7 +87,7 @@
    "label": "Thank You Message"
   },
   {
-   "description": "Bank transfer, standing order or mailing details. The Give page shows this text below the form, also when online giving is off.",
+   "description": "Bank transfer, standing order or mailing details. The Give page shows this text below the form, even when online giving is off.",
    "fieldname": "other_ways_to_give",
    "fieldtype": "Text Editor",
    "label": "Other Ways to Give",
@@ -152,7 +152,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-01 14:23:30.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Giving Settings",

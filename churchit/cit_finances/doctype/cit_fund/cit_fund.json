@@ -81,7 +81,7 @@
   },
   {
    "default": "1",
-   "description": "Untick for a fund whose gifts are not tax deductible, for example a pass-through collection. Its gifts are left off giving statements.",
+   "description": "Untick this if gifts to the fund aren't tax deductible, for example a pass-through collection. They're then left off giving statements.",
    "fieldname": "is_tax_deductible",
    "fieldtype": "Check",
    "in_list_view": 1,
@@ -206,7 +206,7 @@
    "link_fieldname": "fund"
   }
  ],
- "modified": "2026-12-01 14:23:30.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Fund",

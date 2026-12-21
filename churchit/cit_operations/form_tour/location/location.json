@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Operations",
  "name": "Location",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "The name of the place, such as 'Main Building' or 'Fellowship Hall'. It is required.",
+   "description": "The name of the place, such as 'Main Building' or 'Fellowship Hall' (required).",
    "fieldname": "location_name",
    "fieldtype": "Data",
    "has_next_condition": 1,
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Tick Is Group to make this a container (e.g. a campus or building) other Locations nest under. Leave off for an actual place.",
+   "description": "Tick Is Group to make this a container (e.g. a campus or building) that holds other Locations. Leave off for an actual place.",
    "fieldname": "is_group",
    "fieldtype": "Check",
    "has_next_condition": 0,

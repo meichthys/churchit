@@ -7,14 +7,14 @@ Members and staff sign in with a login (a user). A member's login opens the memb
 
 ## Invite a member to the member portal
 
-1. Make sure that the person has a primary email address.
+1. Make sure the person has a primary email address.
 2. Open the person and click **Actions**, then **Invite to Portal**.
 
-Churchit makes a login with the Church User role, links it to the person, and emails them an invitation. If a login with that email already exists, Churchit links it instead, unless another person already has that login or it belongs to a church you cannot see. The button shows only to users who can change the person, and only while the person has an email and no login. It needs an outgoing email account.
+Churchit makes a login with the Church User role, links it to the person, and emails them an invitation. If a login with that email already exists, Churchit links it instead, unless another person already has that login or it belongs to a church you can't see. You see the button only if you can change the person, and only while they have an email and no login. It needs an outgoing email account.
 
 Churchit also links a login to a person by itself at the first sign-in, when one person has the same primary email and no login (see [Portal accounts](member-portal.md#portal-accounts) under Member Portal).
 
-A visitor who is not signed in sees on the portal: "Part of the church but no login yet? Ask the church office to invite you."
+Visitors who aren't signed in see this on the portal: "Part of the church but no login yet? Ask the church office to invite you."
 
 ## Staff logins
 
@@ -32,28 +32,28 @@ Staff and volunteers who work in the desk need a user with a **Role Profile** th
 | **Church Branch Manager** | Everything in one branch church, but not the website and the shared reports and dashboards. |
 | **Church Manager** | Everything, including settings, but not Discipline Cases. |
 
-To give someone several jobs, add more than one Role Profile to their user. After they sign in, each person opens the page for their work: a check-in volunteer opens the Check-In Station, a follow-up volunteer opens Follow-up Cards, and other staff open Summary. Linking a staff login to a Person does not change which churches the staff member sees (see the [Foundations manual](../foundations/README.md)).
+To give someone several jobs, add more than one Role Profile to their user. When people sign in, they land on the page for their work: check-in volunteers on the Check-In Station, follow-up volunteers on Follow-up Cards, and other staff on Summary. Linking a staff login to a Person doesn't change which churches the staff member sees (see the [Foundations manual](../foundations/README.md)).
 
 ## Two-factor authentication
 
-Two-factor authentication asks for a code as well as the password at login, so a stolen password alone does not open the church's records. We recommend it for every staff login, because staff can see personal and medical details.
+Two-factor authentication asks for a code as well as the password at login, so a stolen password isn't enough to open the church's records. We recommend it for every staff login, because staff can see personal and medical details.
 
 1. Open **System Settings** and go to the **Login** tab.
 2. Under Two Factor Authentication, tick **Enable Two Factor Auth**.
 3. Choose the method: **OTP App** (a code from an app such as Google Authenticator), **SMS** (set up SMS Settings first) or **Email**.
 4. Save. Each user sets it up the next time they log in.
 
-This asks everyone for a code, members too. To ask only staff, open the All role and untick **Two Factor Authentication**, then tick it on the Church Staff, Church Manager, Church Check-In and Church Follow-up roles.
+This asks everyone for a code, including members. To ask only staff, open the All role and untick **Two Factor Authentication**, then tick it on the Church Staff, Church Manager, Church Check-In and Church Follow-up roles.
 
 ## Single sign-on
 
-With single sign-on, people use one account for Churchit and other apps. A System Manager sets it up.
+With single sign-on, people use one account for both Churchit and other apps. A System Manager sets it up.
 
 **Sign in to Churchit with another account**, such as Google, Keycloak or Authentik:
 
 1. Open **Social Login Key** and choose the **Social Login Provider**: Google, Keycloak, or Custom for Authentik and other OpenID Connect providers.
 
-2. Type the **Client ID** and **Client Secret** that the other system gives you. For Keycloak, type the realm's address in **Base URL**. For Custom, type a one-word **Provider Name**, such as authentik, the **Authorize URL**, **Access Token URL** and **API Endpoint**, and set **Redirect URL** to /api/method/frappe.integrations.oauth2_logins.custom/authentik.
+2. Type the **Client ID** and **Client Secret** the other system gives you. For Keycloak, type the realm's address in **Base URL**. For Custom, type a one-word **Provider Name**, such as authentik, the **Authorize URL**, **Access Token URL** and **API Endpoint**, and set **Redirect URL** to /api/method/frappe.integrations.oauth2_logins.custom/authentik.
 
 3. Set **Sign ups** to Deny, so only people who already have a login can sign in. Churchit finds the login by the email address.
 

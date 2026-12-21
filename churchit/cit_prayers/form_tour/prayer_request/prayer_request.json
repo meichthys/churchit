@@ -17,7 +17,7 @@
   "save_on_complete": 1,
   "steps": [
     {
-      "description": "A short title that tells others what to pray for. It is required.",
+      "description": "A short title that tells others what to pray for. It's required.",
       "fieldname": "title",
       "fieldtype": "Data",
       "has_next_condition": 1,
@@ -53,7 +53,7 @@
       "ui_tour": 0
     },
     {
-      "description": "Status help track the number of answered/active requests; active requests show to those allowed to pray.<br><br><b>Set the Status to continue.</b>",
+      "description": "Status helps track the number of answered/active requests. Active ones show to those allowed to pray.<br><br><b>Set the Status to continue.</b>",
       "fieldname": "status",
       "fieldtype": "Link",
       "has_next_condition": 1,
@@ -125,7 +125,7 @@
       "ui_tour": 0
     },
     {
-      "description": "Write what to pray for. It is required, except for the Unspoken and Salvation types.",
+      "description": "Write what to pray for. It's required, except for the Unspoken and Salvation types.",
       "fieldname": "request",
       "fieldtype": "Small Text",
       "has_next_condition": 1,

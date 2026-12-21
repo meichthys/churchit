@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Operations",
  "name": "Room",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "The name of the room, such as 'Fellowship Hall'. It is required.",
+   "description": "The name of the room, such as 'Fellowship Hall' (required).",
    "fieldname": "room_name",
    "fieldtype": "Data",
    "has_next_condition": 1,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Enable to allow Room Bookings against it. A booking of a room that is not bookable is refused.",
+   "description": "Tick this to allow Room Bookings for the room. If a room isn't bookable, bookings are refused.",
    "fieldname": "is_bookable",
    "fieldtype": "Check",
    "has_next_condition": 0,
@@ -89,7 +89,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Tick this when an approver must approve each booking. Then add users to <b>Approvers</b>: each needs the Church Staff or Church Manager role. Leave Approvers empty to let the Church Managers of the church approve. Approvers get a ToDo for each request, and only an approver can block a time.",
+   "description": "Tick this if an approver must approve each booking. Then add users to <b>Approvers</b>. Each needs the Church Staff or Church Manager role. Leave Approvers empty to let the Church Managers of the church approve. Approvers get a ToDo for each request, and only an approver can block a time.",
    "fieldname": "requires_approval",
    "fieldtype": "Check",
    "has_next_condition": 0,
@@ -107,7 +107,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Choose a Question Set to ask each booking of this room some questions, such as the number of guests. The booking form opens the questions when someone chooses the room.",
+   "description": "Choose a Question Set to ask some questions with each booking of this room, such as the number of guests. The booking form opens them when someone chooses the room.",
    "fieldname": "question_set",
    "fieldtype": "Link",
    "has_next_condition": 0,
@@ -125,7 +125,7 @@
    "ui_tour": 0
   },
   {
-   "description": "List the ways this room can be set up, such as Banquet or Theatre. Give each setup its own name. A booking can then choose one of them.",
+   "description": "List the ways this room can be set up, such as Banquet or Theatre, each with its own name. A booking can then choose one of them.",
    "fieldname": "setups",
    "fieldtype": "Table",
    "has_next_condition": 0,

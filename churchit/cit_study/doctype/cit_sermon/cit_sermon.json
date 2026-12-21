@@ -87,7 +87,7 @@
    "options": "Cit Sermon Series"
   },
   {
-   "description": "The date the sermon was first preached. Left blank, it is set from the earliest date in Presentation History.",
+   "description": "The date the sermon was first preached. If you leave it blank, it's set from the earliest date in Presentation History.",
    "fieldname": "sermon_date",
    "fieldtype": "Date",
    "in_list_view": 1,
@@ -117,7 +117,7 @@
    "label": "Audio Recording"
   },
   {
-   "description": "An https link to the sermon video on Let's Church, YouTube or PeerTube. The sermon's web page plays it. Any other https link is shown as a link.",
+   "description": "An https link to the sermon video. If it's on Let's Church, YouTube or PeerTube, it plays on the sermon's web page. Any other https link is shown as a link.",
    "fieldname": "media_url",
    "fieldtype": "Data",
    "label": "Video Link",
@@ -151,7 +151,7 @@
    "max_height": "20rem"
   },
   {
-   "description": "It is not published. When AI is on, the study helpers read it.",
+   "description": "This isn't published. When AI is on, the study helpers read it.",
    "fieldname": "transcript",
    "fieldtype": "Long Text",
    "label": "Transcript",
@@ -193,7 +193,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-11-15 02:36:44.707885",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Study",
  "name": "Cit Sermon",

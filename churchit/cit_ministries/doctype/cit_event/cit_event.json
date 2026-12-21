@@ -3,7 +3,7 @@
  "allow_rename": 0,
  "autoname": "EVT-.####",
  "creation": "2025-08-31 23:40:34.324092",
- "description": "Any kind of church gathering. This includes regular services as well as one-off events.",
+ "description": "Any kind of church gathering, from regular services to one-off events.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-ministries",
  "engine": "InnoDB",
@@ -141,7 +141,7 @@
   },
   {
    "allow_in_quick_entry": 1,
-   "description": "Optionally link this event to a Ministry. Required if this event should appear in a Ministry's Recurring Events list.",
+   "description": "Optionally link this event to a Ministry. This is required if the event should appear in a Ministry's Recurring Events list.",
    "fieldname": "associated_ministry",
    "fieldtype": "Link",
    "in_list_view": 1,
@@ -153,7 +153,7 @@
    "show_description_on_click": 1
   },
   {
-   "description": "The Group this event is a meeting of. Its leaders record the attendance.",
+   "description": "The Group that is meeting at this event. Its leaders record the attendance.",
    "fieldname": "group",
    "fieldtype": "Link",
    "in_standard_filter": 1,
@@ -165,7 +165,7 @@
   {
    "default": "0",
    "depends_on": "group",
-   "description": "The group did not meet this time. It records no attendance and gets no reminder.",
+   "description": "Tick this if the group didn't meet this time. No attendance is recorded and no reminder is sent.",
    "fieldname": "did_not_meet",
    "fieldtype": "Check",
    "label": "Did Not Meet",
@@ -238,7 +238,7 @@
   {
    "default": "0",
    "depends_on": "publish",
-   "description": "Leave this event off the calendar, the feed and the home page. People with its link can still open it. Event names are a counter, so someone could guess the link: do not use this to hide private events.",
+   "description": "Leave this event off the calendar, the feed and the home page. People with its link can still open it. Event names are a counter, so someone could guess the link. Don't use this to hide private events.",
    "fieldname": "is_link_only",
    "fieldtype": "Check",
    "label": "Link Only",
@@ -280,7 +280,7 @@
   },
   {
    "default": "0",
-   "description": "The service is streamed live. The website calendar shows a Watch live link during it, and Song Usage counts its songs for CCLI.",
+   "description": "The service is streamed live. The website calendar shows a Watch live link while it's on, and Song Usage counts its songs for CCLI.",
    "fieldname": "streamed",
    "fieldtype": "Check",
    "label": "Streamed",
@@ -340,7 +340,7 @@
    "label": "Who Can Check In"
   },
   {
-   "description": "Youngest age, in years on the start date, that may check in. A person with no birth date does not pass a set limit.",
+   "description": "The youngest age, in years on the start date, that may check in. If a limit is set, a person with no birth date doesn't pass it.",
    "fieldname": "min_age",
    "fieldtype": "Int",
    "label": "Minimum Age",
@@ -358,7 +358,7 @@
    "fieldtype": "Column Break"
   },
   {
-   "description": "Lowest school grade on the start date that may check in. A person with no graduation year does not pass a set limit.",
+   "description": "The lowest school grade on the start date that may check in. If a limit is set, a person with no graduation year doesn't pass it.",
    "fieldname": "min_grade",
    "fieldtype": "Select",
    "label": "Minimum Grade",
@@ -380,7 +380,7 @@
   },
   {
    "default": "0",
-   "description": "When checked, this event is a rule that creates events, not an event itself. Saving it creates its first occurrence on the first date the rule gives from the Start Date. The next ones are created ahead of time, up to Create Weeks Ahead. The people in its Attendance table are a roster that each occurrence copies. They do not count as attendance, and no one can check in to the rule itself.",
+   "description": "When this is checked, the event is a rule that creates events, not an event itself. Saving it creates its first occurrence, on the first date the rule gives from the Start Date. The next ones are created ahead of time, up to Create Weeks Ahead. The people in its Attendance table are a roster that each occurrence copies, so they don't count as attendance, and no one can check in to the rule itself.",
    "fieldname": "auto_repeat",
    "fieldtype": "Check",
    "label": "Automatically Recreate",
@@ -397,7 +397,7 @@
   {
    "default": "1",
    "depends_on": "eval:doc.auto_repeat",
-   "description": "1 repeats every day, week, month or year. 2 repeats every second one, and so on.",
+   "description": "1 repeats every day, week, month or year, 2 repeats every second one, and so on.",
    "fieldname": "repeat_interval",
    "fieldtype": "Int",
    "label": "Repeat Every",
@@ -433,7 +433,7 @@
   },
   {
    "depends_on": "eval:doc.auto_repeat && doc.repeat_frequency == 'Monthly' && doc.repeat_monthly_by != 'Weekday'",
-   "description": "Day of the month (1 to 31) the occurrences fall on. If the month has fewer days, the last day of the month is used.",
+   "description": "Day of the month (1 to 31) the occurrences fall on. If the month is shorter than that, its last day is used.",
    "fieldname": "repeat_month_day",
    "fieldtype": "Int",
    "label": "Repeat Day of Month",
@@ -474,7 +474,7 @@
    "label": "Associations"
   },
   {
-   "description": "Associate this event with other church documents (e.g. Ministry, Group, Sermon, etc).",
+   "description": "Link this event to other church documents (e.g. Ministry, Group, Sermon, etc).",
    "fieldname": "associations",
    "fieldtype": "Table",
    "label": "Associations",
@@ -520,7 +520,7 @@
   {
    "default": "0",
    "depends_on": "allow_sign_ups",
-   "description": "Let people who are not signed in sign up on the public Register page. Publish the event too.",
+   "description": "Let people who aren't signed in sign up on the public Register page. You need to publish the event too.",
    "fieldname": "allow_guest_sign_ups",
    "fieldtype": "Check",
    "label": "Allow Guest Sign-Ups",
@@ -557,7 +557,7 @@
   {
    "default": "0",
    "depends_on": "allow_sign_ups",
-   "description": "The most attendees, from every sign-up. When it is full, new sign-ups wait on the waitlist. 0 means no limit.",
+   "description": "The most attendees, counting every sign-up. Once it's full, new sign-ups go on the waitlist. 0 means no limit.",
    "fieldname": "capacity",
    "fieldtype": "Int",
    "label": "Capacity",
@@ -588,7 +588,7 @@
    "options": "Cit Event Sign-Up Selection"
   },
   {
-   "description": "The fund that sign-up payments go to. An event with a price needs one.",
+   "description": "The fund that sign-up payments go to. If the event has a price, it needs one.",
    "fieldname": "sign_up_fund",
    "fieldtype": "Link",
    "label": "Sign-Up Fund",
@@ -713,7 +713,7 @@
    "link_fieldname": "event"
   }
  ],
- "modified": "2026-12-11 15:28:05.546984",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Ministries",
  "name": "Cit Event",
