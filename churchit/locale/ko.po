@@ -1820,6 +1820,11 @@ msgstr "- 모든 이메일 수신을 거부한 헌금자는 내역서 이메일�
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- 큰 메시지는 시간이 걸릴 수 있습니다. 허용된 시간이 지나도 발송 중이면 약 15분 후에 자동으로 이어서 보냅니다."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- A leader never sees a case about themselves."
+msgstr "- 지도자는 자신에 관한 사례를 절대 볼 수 없습니다."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- 교인은 본인과 자신이 편집할 수 있는 자녀만 고를 수 있습니다. 성인이 같은 가정의 다른 성인도 고를 수 있게 하려면 체크인 설정에서 <b>성인이 같은 가정의 다른 성인을 사전 체크인할 수 있음</b>을 체크하십시오."
@@ -2089,6 +2094,11 @@ msgstr "- 후원 정보 변경을 저장하면 Churchit이 백그라운드에서
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- Churchit makes the first occurrences a moment after you save the template. Each day, it makes the next ones ahead of time, for the number of weeks in <b>Create Weeks Ahead</b> (8 at first), so they show on the calendar early."
 msgstr "- Churchit은 템플릿을 저장하고 잠시 후 첫 회차들을 만듭니다. 그 후 매일 <b>미리 만들 주 수</b>(처음에는 8)만큼 다음 회차들을 미리 만들어, 캘린더에 일찍 표시되게 합니다."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr "- Churchit은 사례를 열 수 없는 사용자를 @멘션하는 댓글을 거부합니다. 그래도 시스템 관리자는 ToDo 목록에서 사례의 각 배정과 그 댓글을 볼 수 있습니다."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -25077,6 +25087,11 @@ msgstr "시스템 관리자만 로그인이 있는 사람에게 {0} 직책을 �
 msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
 msgstr "시스템 관리자만 {0} 직책을 맡은 사람에게 로그인을 연결할 수 있습니다. 이 직책이 로그인에 {1} 역할 프로필을 주기 때문입니다."
 
+#: churchit/cit_people/doctype/cit_position_type/cit_position_type.py:48
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr "시스템 관리자만 직책을 {0}에 병합할 수 있습니다. {0}이(가) 그 직책을 맡은 사람에게 {1} 역할 프로필을 주기 때문입니다."
+
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:98
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "시스템 관리자나 모든 교회의 교회 관리자만 새 요청 제안이나 그 검토자를 변경할 수 있습니다."
@@ -25280,6 +25295,11 @@ msgstr "저장한 업무만 실제로 만들어집니다. AI는 사람을 배정
 #: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:56
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "이 메모는 사역팀 페이지에서 팀만 볼 수 있습니다. 주보에는 절대 인쇄되지 않습니다."
+
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.py:114
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr "이 사례를 열 수 있는 사용자만 댓글에서 언급할 수 있습니다. {0}을(를) 삭제하세요."
 
 #: churchit/portal/care.py:103
 msgid "Only you and the pastoral care team."
@@ -33774,6 +33794,11 @@ msgstr "그 시스템에서의 교인 ID입니다. 같은 ID를 나중에 다시
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:46
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "교인의 기본 가족 ID입니다. 가족 ID가 같은 교인은 같은 가족이 됩니다."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr "역할 프로필을 주는 그 사람의 직책(예: Elder)은 같은 날 끝나므로, 교인 자격에서 제명된 지도자는 더 이상 사례를 열 수 없습니다."
 
 #: churchit/ai/card_capture.py:75
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."

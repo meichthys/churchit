@@ -2,7 +2,7 @@
 # and is licensed under MIT No Attribution (MIT-0).
 
 import frappe
-from frappe.utils import CallbackManager
+from frappe.utils import CallbackManager, getdate, today
 
 from churchit.ai.switch import SETTINGS
 from churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case import (
@@ -29,6 +29,10 @@ SAVE_WITH_HISTORY = {"ignore_permissions": True, "ignore_version": False}
 
 def open_case(person, **values):
 	return frappe.new_doc(CASE, person=person, **values).insert(ignore_permissions=True)
+
+
+def mention(user):
+	return f'<p><span class="mention" data-id="{user}" data-value="{user}" data-denotation-char="@">@{user}</span></p>'
 
 
 class TestDisciplineCaseAccess(RollbackEachTest):
@@ -58,6 +62,28 @@ class TestDisciplineCaseAccess(RollbackEachTest):
 		self.assertIn(self.case, frappe.get_list(CASE, pluck="name"))
 		self.assertTrue(frappe.has_permission(CASE, "create"))
 		self.assertFalse(frappe.has_permission(CASE, "share", doc=self.case), "a share hands the case on")
+
+	def test_a_leader_neither_opens_nor_lists_a_case_about_themselves(self):
+		"""The notes of the other leaders stay with them when an elder is under discipline."""
+		elder = ensure_user("_test_discipline_subject@example.com", "Subject", roles=(LEADER_ROLE,))
+		own = open_case(make_person("_Test Discipline", "Subject", user=elder).name).name
+
+		frappe.set_user(elder)
+		self.assertFalse(frappe.has_permission(CASE, "read", doc=own))
+		cases = frappe.get_list(CASE, pluck="name")
+		self.assertNotIn(own, cases)
+		self.assertIn(self.case, cases)
+
+	def test_a_comment_mentions_only_users_who_open_the_case(self):
+		"""Frappe emails a mention with no permission check."""
+		manager = ensure_user("_test_discipline_mentioned@example.com", "Mentioned", ("Church Manager",))
+		other_leader = ensure_user("_test_discipline_witness@example.com", "Witness", roles=(LEADER_ROLE,))
+		case = frappe.get_doc(CASE, self.case)
+
+		frappe.set_user(self.leader)
+		with self.assertRaisesRegex(frappe.PermissionError, "can be mentioned"):
+			case.add_comment("Comment", mention(manager))
+		case.add_comment("Comment", mention(other_leader))
 
 	def test_a_case_keeps_no_history(self):
 		"""Every System Manager reads Version rows, so none keeps a copy of a case."""
@@ -185,6 +211,32 @@ class TestRemovalFromMembership(RollbackEachTest):
 		)
 		milestone = {"reference_type": "Cit Person", "reference_name": person, "value": INACTIVE}
 		self.assertTrue(frappe.db.exists("Milestone", milestone))
+
+	def test_removal_ends_the_positions_that_give_the_role(self):
+		"""A removed elder opens no more cases. Positions that give no role profile stay."""
+		elder_type = ensure(
+			"Cit Position Type",
+			{"position": "_Test Discipline Elder"},
+			{"position": "_Test Discipline Elder", "role_profile": LEADER_ROLE},
+		)
+		usher_type = ensure("Cit Position Type", {"position": "_Test Discipline Usher"})
+		elder = ensure_user("_test_discipline_removed_elder@example.com", "Removed Elder")
+		person = make_person(
+			"_Test Discipline",
+			"Removed Elder",
+			membership=MEMBER,
+			user=elder,
+			positions=[{"position": elder_type}, {"position": usher_type}],
+		).name
+		self.assertIn(LEADER_ROLE, frappe.get_roles(elder))
+
+		self.remove(open_case(person).name)
+
+		ends = frappe.get_all(
+			"Cit Position", filters={"parent": person}, fields=["position", "end_date"], as_list=True
+		)
+		self.assertEqual(dict(ends), {elder_type: getdate(today()), usher_type: None})
+		self.assertNotIn(LEADER_ROLE, frappe.get_roles(elder))
 
 	def test_only_the_change_to_removed_touches_the_person(self):
 		"""A later save of the case leaves alone a person whom the church has received back."""

@@ -1820,6 +1820,11 @@ msgstr "- 已退订所有邮件的奉献者不会收到明细邮件。"
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- 内容较多的信息可能需要一段时间才能发完。如果超过允许的时间仍在发送，它会在大约15分钟后自动继续。"
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- A leader never sees a case about themselves."
+msgstr "- 领袖永远看不到关于自己的个案。"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- 会友只能选择自己和自己可以编辑的孩子。要让成人也能选择同一家庭的其他成人，请在签到设置中勾选<b>成人可为同一家庭的其他成人预先签到</b>。"
@@ -2089,6 +2094,11 @@ msgstr "- 当您保存对支持信息的更改时，Churchit会在后台生成�
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- Churchit makes the first occurrences a moment after you save the template. Each day, it makes the next ones ahead of time, for the number of weeks in <b>Create Weeks Ahead</b> (8 at first), so they show on the calendar early."
 msgstr "- 保存模板片刻后，Churchit会创建最初的几次聚会。之后每天按<b>提前创建周数</b>（初始为8）提前创建后续的聚会，使它们早早显示在日历上。"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr "- Churchit 会拒绝 @提及无法打开该个案的用户的评论。不过，系统管理员仍能在 ToDo 列表中看到个案的每项分配及其备注。"
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -25077,6 +25087,11 @@ msgstr "只有系统管理员可以把岗位{0}授予有登录帐号的人，因
 msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
 msgstr "只有系统管理员可以把登录帐号关联到担任岗位{0}的人，因为该岗位会把角色配置{1}授予该登录帐号。"
 
+#: churchit/cit_people/doctype/cit_position_type/cit_position_type.py:48
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr "只有系统管理员可以把岗位合并到{0}，因为{0}会把角色配置{1}授予担任该岗位的人。"
+
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:98
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "只有系统管理员或管理所有教会的教会管理员可以更改新请求的建议或其审核人。"
@@ -25280,6 +25295,11 @@ msgstr "只有您保存的任务才会存在。AI从不分配人员，也从不�
 #: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:56
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "只有团队能在事工团队页面上看到这些备注。周报从不打印它们。"
+
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.py:114
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr "只有能打开此个案的用户才能在其评论中被提及。请删除{0}。"
 
 #: churchit/portal/care.py:103
 msgid "Only you and the pastoral care team."
@@ -33774,6 +33794,11 @@ msgstr "此人在该系统中的ID。以后再次导入相同ID时会更新此�
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:46
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "此人员的Primary Family Id。Family Id相同的人员属于同一个家庭。"
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr "此人担任的会授予角色配置的岗位（例如 Elder）会在同一天结束，因此被除名的领袖不能再打开个案。"
 
 #: churchit/ai/card_capture.py:75
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."

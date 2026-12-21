@@ -8,7 +8,7 @@ from frappe.query_builder.functions import Coalesce
 from frappe.utils import nowdate
 
 from churchit.church_scope import is_multi_church
-from churchit.cit_people.position_profiles import sync_holders
+from churchit.cit_people.position_profiles import SYSTEM_MANAGER, sync_holders
 
 # Position Type fields that restrict who may hold the role.
 RESTRICTION_FIELDS = ("membership_requirement", "gender", "marital_status", "minimum_age", "maximum_age")
@@ -36,6 +36,21 @@ class CitPositionType(Document):
 		if self.has_value_changed("role_profile"):
 			before = self.get_doc_before_save()
 			sync_holders(self.name, before.role_profile if before else None)
+
+	def before_rename(self, old: str, new: str, merge: bool = False):
+		"""Refuse a user who is not a System Manager a merge into a type that gives a role profile.
+
+		The merge moves the holders in SQL, past the Person checks that leave the profile to a System Manager.
+		"""
+		profile = merge and frappe.db.get_value("Cit Position Type", new, "role_profile")
+		if profile and SYSTEM_MANAGER not in frappe.get_roles():
+			frappe.throw(
+				_(
+					"Only a System Manager can merge a position into {0}, because {0} gives its holders the role "
+					"profile {1}."
+				).format(frappe.bold(new), frappe.bold(profile)),
+				frappe.PermissionError,
+			)
 
 
 @frappe.whitelist(methods=["POST"])

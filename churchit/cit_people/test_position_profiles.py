@@ -18,6 +18,7 @@ from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, force_
 PROFILE = "Church Discipline"
 LEADER = "_Test Profile Elder"
 USHER = "_Test Profile Usher"
+GREETER = "_Test Profile Greeter"
 
 
 def make_login(email, role_profiles=()):
@@ -58,7 +59,7 @@ class PositionProfilesTestCase(RollbackEachTest):
 	def end_positions(self, person, user=None):
 		doc = frappe.get_doc("Cit Person", person)
 		for row in doc.positions:
-			row.end_date = add_days(today(), -1)
+			row.end_date = today()
 		if user:
 			frappe.set_user(user)
 		doc.save()
@@ -202,6 +203,18 @@ class TestOnlyASystemManagerGivesTheProfile(PositionProfilesTestCase):
 			merge_people(kept, removed)
 		frappe.set_user("Administrator")
 		self.assertNotIn(PROFILE, frappe.get_roles(member))
+
+	def test_only_a_system_manager_merges_a_position_type_into_one_that_gives_a_profile(self):
+		"""The merge moves the holders in SQL, past the checks on the Person."""
+		ensure("Cit Position Type", {"position": GREETER})
+		manager = ensure_user("_test_profile_manager@example.com", "Manager", roles=("Church Manager",))
+
+		frappe.set_user(manager)
+		with self.assertRaisesRegex(frappe.PermissionError, "merge a position"):
+			frappe.rename_doc("Cit Position Type", GREETER, LEADER, merge=True)
+		frappe.set_user("Administrator")
+
+		self.assertTrue(frappe.db.exists("Cit Position Type", GREETER))
 
 	def test_a_sign_in_leaves_a_holder_for_a_system_manager_to_link(self):
 		member = make_login("_test_profile_signed_in@example.com")

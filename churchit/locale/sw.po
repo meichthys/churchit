@@ -1820,6 +1820,11 @@ msgstr "- Mtoaji aliyejiondoa kwenye barua pepe zote hapati barua pepe ya taarif
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- Ujumbe mkubwa unaweza kuchukua muda. Ikiwa bado unatumwa baada ya muda unaoruhusiwa, huendelea wenyewe baada ya takriban dakika 15."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- A leader never sees a case about themselves."
+msgstr "- Kiongozi kamwe haoni kesi inayomhusu yeye mwenyewe."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- Mshirika anaweza kujichagua yeye mwenyewe tu na watoto anaoruhusiwa kuwahariri. Ili kumruhusu Mtu mzima pia kuwachagua watu wazima wengine wa kaya, teua <b>Watu wazima wanaweza kuthibitisha kuwasili mapema kwa watu wazima wengine wa kaya yao</b> katika Mipangilio ya kuwasili."
@@ -2089,6 +2094,11 @@ msgstr "- Churchit huunda rasimu chinichini unapohifadhi badiliko kwenye taarifa
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- Churchit makes the first occurrences a moment after you save the template. Each day, it makes the next ones ahead of time, for the number of weeks in <b>Create Weeks Ahead</b> (8 at first), so they show on the calendar early."
 msgstr "- Churchit hutengeneza mara za kwanza za shughuli muda mfupi baada ya kuhifadhi kiolezo. Kila siku, hutengeneza zinazofuata mapema, kwa idadi ya wiki iliyo katika <b>Unda wiki ngapi mbele</b> (8 mwanzoni), ili zionekane kwenye kalenda mapema."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr "- Churchit hukataa maoni yanayomtaja kwa @ mtumiaji asiyeweza kufungua kesi hiyo. Hata hivyo Msimamizi wa mfumo bado huona kila kazi iliyokabidhiwa ya kesi katika orodha ya ToDo, pamoja na maoni yake."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -25077,6 +25087,11 @@ msgstr "Msimamizi wa mfumo pekee ndiye anayeweza kumpa mtu mwenye akaunti nafasi
 msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
 msgstr "Msimamizi wa mfumo pekee ndiye anayeweza kuunganisha akaunti na mtu anayeshika nafasi ya {0}, kwa sababu nafasi hiyo huipa akaunti wasifu wa majukumu {1}."
 
+#: churchit/cit_people/doctype/cit_position_type/cit_position_type.py:48
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr "Msimamizi wa mfumo pekee ndiye anayeweza kuunganisha nafasi na {0}, kwa sababu {0} huwapa wanaoishika wasifu wa majukumu {1}."
+
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:98
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Ni Msimamizi wa mfumo au Msimamizi wa kanisa wa kila kanisa tu anayeweza kubadilisha mapendekezo kwenye maombi mapya au wapitiaji wake."
@@ -25280,6 +25295,11 @@ msgstr "Ni kazi unazohifadhi pekee ndizo zinazokuwepo. AI haimkabidhi mtu kamwe 
 #: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:56
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "Ni timu pekee inayoona madokezo haya, kwenye ukurasa wa Timu ya huduma. Kijarida hakiyachapishi kamwe."
+
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.py:114
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr "Ni watumiaji wanaoweza kufungua kesi hii pekee wanaoweza kutajwa katika maoni yake. Ondoa {0}."
 
 #: churchit/portal/care.py:103
 msgid "Only you and the pastoral care team."
@@ -33774,6 +33794,11 @@ msgstr "ID ya mtu katika mfumo huo. Uingizaji wa baadaye wa ID hiyohiyo humsasis
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:46
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "ID ya familia kuu ya mtu. Watu wenye ID ya familia moja wanashiriki Familia."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr "Nafasi za mtu huyo zinazotoa wasifu wa majukumu, kama Elder, zinaisha siku hiyo hiyo, kwa hiyo kiongozi aliyeondolewa uanachama hafungui tena kesi."
 
 #: churchit/ai/card_capture.py:75
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."

@@ -22,9 +22,8 @@ from frappe.model.document import Document
 from frappe.query_builder.functions import Coalesce
 from frappe.utils import getdate, today
 
-from churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case import ROLE as DISCIPLINE
-
 SYSTEM_MANAGER = "System Manager"
+DISCIPLINE = "Church Discipline"
 # The Role Profile of each starter Position Type: the pastor, the elders and the deacons open Discipline Cases.
 STARTER_PROFILES = {"Pastor": DISCIPLINE, "Elder": DISCIPLINE, "Deacon": DISCIPLINE}
 
@@ -50,7 +49,8 @@ def is_held_today(row) -> bool:
 
 
 def has_ended(row) -> bool:
-	return bool(row.end_date) and getdate(row.end_date) < getdate(today())
+	"""True when the position *row* ends today or ended before, as an end date set today means."""
+	return bool(row.end_date) and getdate(row.end_date) <= getdate(today())
 
 
 def get_open_profile_positions(person: Document) -> dict[str, str]:

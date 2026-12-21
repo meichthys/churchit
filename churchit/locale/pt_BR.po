@@ -1820,6 +1820,11 @@ msgstr "- Um contribuinte que cancelou a inscrição de todos os e-mails não re
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- Uma mensagem grande pode demorar. Se ainda estiver sendo enviada depois do tempo permitido, ela continua sozinha cerca de 15 minutos depois."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- A leader never sees a case about themselves."
+msgstr "- Um líder nunca vê um caso sobre si mesmo."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- Um membro pode escolher somente a si mesmo e as crianças que ele pode editar. Para permitir que um Adulto também escolha os outros adultos da família, marque <b>Adultos podem fazer pré-check-in de outros adultos da família</b> nas Configurações de check-in."
@@ -2089,6 +2094,11 @@ msgstr "- O Churchit cria os rascunhos em segundo plano quando você salva uma a
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- Churchit makes the first occurrences a moment after you save the template. Each day, it makes the next ones ahead of time, for the number of weeks in <b>Create Weeks Ahead</b> (8 at first), so they show on the calendar early."
 msgstr "- O Churchit cria as primeiras ocorrências logo depois que você salva o modelo. A cada dia, ele cria as próximas com antecedência, pelo número de semanas em <b>Semanas criadas com antecedência</b> (inicialmente 8), para que elas apareçam cedo no calendário."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr "- O Churchit recusa um comentário que @menciona um usuário que não pode abrir o caso. Mesmo assim, um Gerente do sistema vê cada atribuição de um caso na lista ToDo, com o comentário dela."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -25077,6 +25087,11 @@ msgstr "Somente um Gerente do sistema pode dar o cargo {0} a uma pessoa que tem 
 msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
 msgstr "Somente um Gerente do sistema pode vincular um login a uma pessoa que ocupa o cargo {0}, porque o cargo dá ao login o perfil de função {1}."
 
+#: churchit/cit_people/doctype/cit_position_type/cit_position_type.py:48
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr "Somente um Gerente do sistema pode mesclar um cargo em {0}, porque {0} dá a quem o ocupa o perfil de função {1}."
+
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:98
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Somente um Gerente do sistema ou um Gerente da igreja com acesso a todas as igrejas pode alterar as sugestões em novos pedidos ou os revisores delas."
@@ -25280,6 +25295,11 @@ msgstr "Só existem as tarefas que você salva. A IA nunca atribui uma pessoa e 
 #: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:56
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "Somente a equipe vê estas notas, na página Servir. O boletim nunca as imprime."
+
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.py:114
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr "Somente usuários que podem abrir este caso podem ser mencionados nos comentários dele. Remova {0}."
 
 #: churchit/portal/care.py:103
 msgid "Only you and the pastoral care team."
@@ -33774,6 +33794,11 @@ msgstr "O ID da pessoa nesse sistema. Uma importação posterior do mesmo ID atu
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:46
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "O ID da família principal da pessoa (Primary Family Id). Pessoas com o mesmo ID da família ficam na mesma Família."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr "Os cargos da pessoa que dão um perfil de função, como Elder, terminam no mesmo dia, então um líder removido da membresia não abre mais casos."
 
 #: churchit/ai/card_capture.py:75
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."

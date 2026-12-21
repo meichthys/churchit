@@ -2843,25 +2843,31 @@ needs read on that request, because child tables skip User Permissions. Moderati
 
 ## Church discipline
 
-A Discipline Case (`cit_people/doctype/cit_discipline_case`) is a record that Church Manager and
-System Manager cannot read. Its only DocPerm is Church Discipline's, with no share, email or
-export right, and it keeps no Version rows. Keep it off the Person timeline (`history.py`) and out
-of `global_search_doctypes`, and add no report, card or chart over it for another role: each would
-show a case to people that the church did not choose. It is in `privacy.RECORDS_ABOUT_THE_PERSON`
+A Discipline Case (`cit_people/doctype/cit_discipline_case`) has one DocPerm, Church Discipline's,
+with no share, email or export right, and it keeps no Version rows. Church Manager and System Manager
+have no right on it, but a System Manager can give themselves the role and reads every ToDo, so an
+assignment shows them the case name and its comment. No leader opens or lists a case about
+themselves (`has_case_permission`, `case_query_conditions`). Keep it off the Person timeline
+(`history.py`) and out of `global_search_doctypes`, and add no report, card or chart over it for
+another role: each would show a case to people that the church did not choose. It is in `privacy.RECORDS_ABOUT_THE_PERSON`
 and in both AI lists (`private_doctypes.RECOMMENDED` and, through its Person link, the recommended
 Flow knowledge blocks); the `add_church_discipline` patch adds it to the lists of existing sites.
 
-Three other places would hand a case on, so each is closed. Frappe's setup wizard gives its first
+Four other places would hand a case on, so each is closed. Frappe's setup wizard gives its first
 user every role, so the case module's `setup_wizard_complete` takes Church Discipline away again (a
 role profile gives it back on the save). A delete leaves a copy in Deleted Documents, which a System
 Manager reads and restores, so `on_trash` calls `merge.drop_deleted_document`. An attachment must be
 private (`member_access.PRIVATE_ATTACHMENTS`), because a public file opens for anyone with its URL.
+Frappe emails an @mention with no permission check, so `refuse_mentions_of_outsiders` (Comment
+validate) refuses a comment on a case that mentions a user who cannot open it.
 
 `stage` is the stage of the latest step (`CitDisciplineCase.set_stage`), so change it only through
 the steps. A save that changes `status` to Removed from Membership makes the person an inactive
 Contact with the Inactive Reason Removed from membership (`remove_person_from_membership`), as a
 confirmed Member Transfer out does. A leader may hold no write on Person, so it saves the Person
-with `ignore_permissions`, after it refuses a person whose church the leader cannot see.
+with `ignore_permissions`, after it refuses a person whose church the leader cannot see. The same
+save ends the person's open positions that give a role profile, so a removed leader loses the role at
+once: a position whose end date is today has ended (`has_ended`).
 
 The role comes from positions (`cit_people/position_profiles.py`). A Position Type's `role_profile`
 (permlevel 1, written only by System Manager) goes to the login of each person who holds the position
@@ -2877,7 +2883,9 @@ Only a System Manager changes a User's roles, so only a System Manager gives a l
 `refuse_giving_a_role_profile` (Person validate) refuses a save that starts one for a person with a
 login. `refuse_linking_a_holder` refuses a login for a holder: a link, Invite to Portal and a merge with
 a person who has a login. A sign-in does not link a Website User to a holder (`accounts.find_or_add_person`),
-because the office can change the person's email address first. The validate check steps aside for
+because the office can change the person's email address first. A merge of Position Types moves the
+holders in SQL, past these checks, so `CitPositionType.before_rename` lets only a System Manager merge
+into a type that gives a profile. The validate check steps aside for
 `ignore_permissions` saves, so code that saves a Person that way must not take positions or a login from
 a request.
 

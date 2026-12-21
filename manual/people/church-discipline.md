@@ -45,6 +45,8 @@ To give the profile to another position, such as Bishop, a System Manager sets t
 
 When you save a case as **Removed from Membership**, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a [member transfer](member-transfers.md) out. Staff who can see people see this change on the [Person](person.md), but not the case.
 
+The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases.
+
 To receive the person back into membership later, ask the church office to set their Status to Active and add a Membership life event on their [Person](person.md).
 
 :::caution[Keep cases private]
@@ -55,8 +57,12 @@ In a comment, @mention only other leaders: a mention sends the comment to that u
 
 **Good to know**
 
+- A leader never sees a case about themselves.
+
 - With more than one church, leaders see only the cases of their own churches, and only the person's church can open a case for them.
 
 - When AI is turned on (see [AI and your church's data](../foundations/ai-and-your-churchs-data.md)), Churchit's AI features send cases only to a local or zero retention model, and Flow knowledge does not read them.
 
 - Remove Personal Data keeps the case but deletes its comments and attachments.
+
+- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment.

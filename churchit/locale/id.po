@@ -1820,6 +1820,11 @@ msgstr "- Pemberi persembahan yang berhenti berlangganan semua email tidak mener
 msgid "- A large message can take a while. If it is still sending after the time allowed, it continues by itself about 15 minutes later."
 msgstr "- Pesan yang besar dapat memakan waktu. Jika pengirimannya belum selesai setelah batas waktu yang diizinkan, pengiriman dilanjutkan dengan sendirinya sekitar 15 menit kemudian."
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- A leader never sees a case about themselves."
+msgstr "- Seorang pemimpin tidak pernah melihat kasus tentang dirinya sendiri."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
 msgstr "- Anggota hanya dapat memilih dirinya sendiri dan anak-anak yang boleh ia sunting. Agar Dewasa juga dapat memilih orang dewasa lain di rumah tangganya, centang <b>Orang dewasa boleh melakukan check-in awal untuk orang dewasa lain dalam rumah tangganya</b> di Pengaturan Check-in."
@@ -2089,6 +2094,11 @@ msgstr "- Churchit membuat draf di latar belakang saat Anda menyimpan perubahan 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- Churchit makes the first occurrences a moment after you save the template. Each day, it makes the next ones ahead of time, for the number of weeks in <b>Create Weeks Ahead</b> (8 at first), so they show on the calendar early."
 msgstr "- Churchit membuat kegiatan pertama dalam rangkaian sesaat setelah Anda menyimpan templatnya. Setiap hari, Churchit membuat kegiatan berikutnya lebih awal, sebanyak jumlah minggu di <b>Buat Berapa Minggu ke Depan</b> (awalnya 8), sehingga kegiatan itu tampil lebih awal di kalender."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- Churchit refuses a comment that @mentions a user who cannot open the case. A System Manager still sees each assignment of a case in the ToDo list, with its comment."
+msgstr "- Churchit menolak komentar yang @menyebut pengguna yang tidak dapat membuka kasus itu. Manajer Sistem tetap melihat setiap penugasan kasus di daftar ToDo, beserta komentarnya."
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
@@ -25077,6 +25087,11 @@ msgstr "Hanya Manajer Sistem yang dapat memberikan posisi {0} kepada orang yang 
 msgid "Only a System Manager can link a login to a person who holds the position {0}, because the position gives the login the role profile {1}."
 msgstr "Hanya Manajer Sistem yang dapat menautkan login ke orang yang memegang posisi {0}, karena posisi itu memberikan profil peran {1} kepada login tersebut."
 
+#: churchit/cit_people/doctype/cit_position_type/cit_position_type.py:48
+#, python-brace-format
+msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr "Hanya Manajer Sistem yang dapat menggabungkan posisi ke dalam {0}, karena {0} memberikan profil peran {1} kepada para pemegangnya."
+
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:98
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Hanya Manajer Sistem atau Pengelola Gereja untuk semua gereja yang bisa mengubah saran pada permohonan baru atau peninjaunya."
@@ -25280,6 +25295,11 @@ msgstr "Hanya tugas yang Anda simpan yang benar-benar ada. AI tidak pernah menug
 #: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:56
 msgid "Only the team sees these notes, on the Ministry Team page. The bulletin never prints them."
 msgstr "Hanya tim yang melihat catatan ini, di halaman Tim Pelayanan. Warta jemaat tidak pernah mencetaknya."
+
+#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.py:114
+#, python-brace-format
+msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgstr "Hanya pengguna yang dapat membuka kasus ini yang dapat disebut dalam komentarnya. Hapus {0}."
 
 #: churchit/portal/care.py:103
 msgid "Only you and the pastoral care team."
@@ -33774,6 +33794,11 @@ msgstr "ID orang tersebut di sistem itu. Impor berikutnya dengan ID yang sama me
 #: churchit/cit_people/doctype/cit_rock_rms_import/cit_rock_rms_import.json:46
 msgid "The person's Primary Family Id. People with the same Family Id share a Family."
 msgstr "Primary Family Id orang itu. Orang dengan Family Id yang sama berada dalam satu Keluarga."
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The person's positions that give a role profile, such as Elder, end on the same day, so a removed leader no longer opens cases."
+msgstr "Posisi orang itu yang memberikan profil peran, seperti Elder, berakhir pada hari yang sama, sehingga pemimpin yang dikeluarkan dari keanggotaan tidak lagi membuka kasus."
 
 #: churchit/ai/card_capture.py:75
 msgid "The photo could not be sent to the AI. Read it again, or ask your administrator to check Flow."

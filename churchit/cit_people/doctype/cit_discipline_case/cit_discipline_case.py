@@ -3,14 +3,17 @@
 
 import frappe
 from frappe import _
+from frappe.desk.notifications import extract_mentions
 from frappe.model.document import Document
-from frappe.utils import getdate
+from frappe.utils import get_fullname, getdate, today
 
 from churchit.church_scope import has_church_access, refuse_another_churches_parent
 from churchit.cit_people.doctype.cit_inactive_reason.cit_inactive_reason import REMOVED
 from churchit.cit_people.membership import CONTACT, INACTIVE
 from churchit.cit_people.merge import drop_deleted_document
+from churchit.cit_people.position_profiles import get_open_profile_positions, has_ended
 
+DOCTYPE = "Cit Discipline Case"
 ROLE = "Church Discipline"
 REMOVED_FROM_MEMBERSHIP = "Removed from Membership"
 
@@ -46,7 +49,8 @@ class CitDisciplineCase(Document):
 		self.stage = latest.stage if latest else None
 
 	def remove_person_from_membership(self):
-		"""Make the person an inactive Contact, as a confirmed Member Transfer out does.
+		"""Make the person an inactive Contact, as a confirmed Member Transfer out does, and end their positions
+		that give a role profile, so a removed leader opens no more cases.
 
 		The leaders may not change people, so the Person save skips its rights. It still refuses a
 		person who has moved to a church the leader cannot see since the case was opened.
@@ -62,7 +66,57 @@ class CitDisciplineCase(Document):
 		person.membership = CONTACT
 		person.membership_status = INACTIVE
 		person.inactive_reason = REMOVED
+		profiles = get_open_profile_positions(person)
+		for row in person.positions:
+			if row.position in profiles and not has_ended(row):
+				row.end_date = today()
 		person.save(ignore_permissions=True)
+
+
+def get_own_people(user: str) -> list[str]:
+	"""The People whose login is *user*."""
+	# church-scope: only the reader's own records, found by their login, to leave out of their cases
+	return frappe.get_all("Cit Person", filters={"user": user}, pluck="name")
+
+
+def has_case_permission(doc, ptype=None, user=None) -> bool:
+	"""has_permission hook: no leader opens a case about themselves.
+
+	Frappe reads any falsy return as a refusal, so every other case gives True.
+	"""
+	return not doc.person or doc.person not in get_own_people(user or frappe.session.user)
+
+
+def case_query_conditions(user=None, doctype=None) -> str:
+	"""permission_query_conditions hook: no leader lists a case about themselves."""
+	people = get_own_people(user or frappe.session.user)
+	if not people:
+		return ""
+	return (
+		f"`tabCit Discipline Case`.`person` not in ({', '.join(frappe.db.escape(name) for name in people)})"
+	)
+
+
+def refuse_mentions_of_outsiders(comment: Document, method: str | None = None) -> None:
+	"""Comment validate: refuse a comment on a case that @mentions a user who cannot open the case.
+
+	Frappe emails a mention with no permission check.
+	"""
+	if comment.reference_doctype != DOCTYPE or comment.comment_type != "Comment" or not comment.content:
+		return
+	case = frappe.get_doc(DOCTYPE, comment.reference_name)
+	outsiders = [
+		user
+		for user in extract_mentions(comment.content)
+		if not frappe.has_permission(DOCTYPE, "read", case, user=user)
+	]
+	if outsiders:
+		frappe.throw(
+			_("Only users who can open this case can be mentioned in its comments. Remove {0}.").format(
+				", ".join(frappe.bold(get_fullname(user)) for user in outsiders)
+			),
+			frappe.PermissionError,
+		)
 
 
 def setup_wizard_complete(args: dict | None) -> None:
