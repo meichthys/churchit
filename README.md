@@ -363,8 +363,6 @@ To update:
 4. Browsers keep Churchit's desk scripts for up to 12 hours. After the update, every desk user must hard-refresh (Ctrl+Shift+R) or clear the browser cache. Reload every open kiosk tab.
 5. Change your Client Scripts, Server Scripts and API calls to the new internal names, such as `frappe.get_all("Cit Person")` or `/api/resource/Cit%20Person`. Desk addresses change too: `/desk/person` is now `/desk/cit-person`. Also check the Notifications, Email Templates, Print Formats and Web Pages that your church wrote itself, and the Error Log entries from step 3. They must use the renamed fields: `function` is now `event`, `function_name` is now `event_name`, and so on. The API names follow the doctype in the same way: `function` becomes `event` in method parameters, response keys, report filters (`function_type` is now `event_type`) and template variables. The member page `/function-sign-up` is now `/event-sign-up`, and registration links use `?event=` (`/register?event=<ID>`). Old links and bookmarks stop working, so send the new links again. New events are numbered `EVT-` and new sign-ups `ESU-`. Existing records keep their numbers. The Notification "Church Task Due" is now "Task Due".
 
-For developers: `scripts/rename_to_cit.py` converts a branch that started before this change.
-
 ### Online payments (optional)
 
 Online giving on the Give page, sign-up payments and form payments need Frappe's [Payments](https://github.com/frappe/payments) app. Churchit does not install it, so online payments are off on a new site. Everything else works without it, and a church can still record payments by hand. To turn online payments on:
