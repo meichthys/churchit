@@ -72,4 +72,4 @@ The **Consent** section of the card shows how the friend agreed to be contacted.
 
 A card from EvangelizeIT can have no last name. Churchit then never links the card to someone in People: it adds a new Visitor, and the follow-up card asks you to get the last name.
 
-When a friend withdraws their reply, Churchit records that the person withdrew consent to email, texts and phone calls, and closes the follow-up cards that the card started. A card that Churchit did not process yet is deleted.
+When a friend withdraws their reply, Churchit withdraws only the consent that the card gave: the yes to Church News by email, by text, or both. The other consents of the person stay. Churchit also closes the follow-up cards that the card started. A card that Churchit did not process yet is deleted.

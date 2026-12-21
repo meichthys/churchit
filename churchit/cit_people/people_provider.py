@@ -16,14 +16,14 @@ from churchit.church_scope import allowed_churches, root_church
 from churchit.cit_communications import push
 from churchit.cit_communications.consent import latest_statuses
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
-	EMAIL,
-	PHONE,
-	SMS,
 	UNSUBSCRIBE_LINK,
 	VERBAL,
 	WEB_FORM,
 	WITHDRAWN,
 	record,
+)
+from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
+	CHURCH_NEWS,
 )
 from churchit.cit_foundations.doctype.cit_church.cit_church import church_contact_details
 from churchit.cit_people.derived import get_age
@@ -141,7 +141,7 @@ def get_contact_status(doctype: str, name: str) -> str:
 
 
 def withdraw_contact(doctype: str, name: str) -> None:
-	"""Withdraw the card's person on its channels and close its follow-up. Delete a card not processed yet."""
+	"""Withdraw what the card gave and close its follow-up. Delete a card not processed yet."""
 	check_doctype(doctype)
 	card = frappe.db.get_value(
 		CARD, name, ["name", "status", "person", "email", "phone"], as_dict=True, for_update=True
@@ -158,12 +158,11 @@ def withdraw_contact(doctype: str, name: str) -> None:
 
 
 def withdraw_consent(card: frappe._dict) -> None:
-	"""Record Withdrawn for every purpose on each channel of the card that its person has not withdrawn yet."""
-	channels = ([EMAIL] if card.email else []) + ([SMS, PHONE] if card.phone else [])
+	"""Withdraw the yes to Church News that the card gave, on each of its channels. Other consents stay."""
 	notes = _("The person withdrew the reply that made Connection Card {0}.").format(card.name)
-	for channel in channels:
-		if latest_statuses([card.person], channel).get(card.person) != WITHDRAWN:
-			record([card.person], channel, WITHDRAWN, method=UNSUBSCRIBE_LINK, notes=notes)
+	for channel in frappe.get_doc(CARD, card.name).get_consent_channels(card.person):
+		if latest_statuses([card.person], channel, CHURCH_NEWS).get(card.person) != WITHDRAWN:
+			record([card.person], channel, WITHDRAWN, CHURCH_NEWS, UNSUBSCRIBE_LINK, notes=notes)
 
 
 def close_follow_up(card: str) -> None:

@@ -37085,8 +37085,8 @@ msgstr "Wenn im Filter „Gemeinde“ einer Liste oder eines Berichts eine Gemei
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "When a friend withdraws their reply, Churchit records that the person withdrew consent to email, texts and phone calls, and closes the follow-up cards that the card started. A card that Churchit did not process yet is deleted."
-msgstr "Wenn ein Freund seine Antwort zurückzieht, erfasst Churchit, dass die Person ihre Einwilligung für E-Mails, SMS und Anrufe widerrufen hat, und schließt die Nachverfolgungskarten, die die Karte gestartet hat. Eine Karte, die Churchit noch nicht verarbeitet hat, wird gelöscht."
+msgid "When a friend withdraws their reply, Churchit withdraws only the consent that the card gave: the yes to Church News by email, by text, or both. The other consents of the person stay. Churchit also closes the follow-up cards that the card started. A card that Churchit did not process yet is deleted."
+msgstr "Wenn ein Freund seine Antwort zurückzieht, widerruft Churchit nur die Einwilligung, die die Karte gegeben hat: das Ja zu Gemeindenachrichten per E-Mail, per SMS oder beides. Die anderen Einwilligungen der Person bleiben. Churchit schließt auch die Nachverfolgungskarten, die die Karte gestartet hat. Eine Karte, die Churchit noch nicht verarbeitet hat, wird gelöscht."
 
 #. Description of the 'Attendance Recorded On' (Datetime) field in DocType 'Cit
 #. Event'

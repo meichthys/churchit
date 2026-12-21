@@ -37085,8 +37085,8 @@ msgstr "在列表或报表的“教会”过滤条件中选择一个教会时，
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "When a friend withdraws their reply, Churchit records that the person withdrew consent to email, texts and phone calls, and closes the follow-up cards that the card started. A card that Churchit did not process yet is deleted."
-msgstr "朋友撤回回复时，Churchit 会记录此人撤回了对电子邮件、短信和电话的同意，并关闭该卡启动的跟进卡。Churchit 尚未处理的卡会被删除。"
+msgid "When a friend withdraws their reply, Churchit withdraws only the consent that the card gave: the yes to Church News by email, by text, or both. The other consents of the person stay. Churchit also closes the follow-up cards that the card started. A card that Churchit did not process yet is deleted."
+msgstr "朋友撤回回复时，Churchit 只撤回该卡给出的同意，即通过电子邮件、短信或两者接收“教会消息”的同意。此人的其他同意保持不变。Churchit 还会关闭该卡启动的跟进卡。Churchit 尚未处理的卡会被删除。"
 
 #. Description of the 'Attendance Recorded On' (Datetime) field in DocType 'Cit
 #. Event'

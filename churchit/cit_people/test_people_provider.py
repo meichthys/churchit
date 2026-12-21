@@ -14,9 +14,11 @@ from churchit.cit_communications.doctype.cit_communication_consent.cit_communica
 	SMS,
 	VERBAL,
 	WITHDRAWN,
+	record,
 )
 from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
 	CHURCH_NEWS,
+	PASTORAL_CARE,
 	create_communication_purposes,
 )
 from churchit.cit_people import people_provider as provider
@@ -266,7 +268,7 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		cls.workflow = make_workflow("_Test Provider Welcome", [{"trigger": CONNECTION_CARD}])
 		cls.other_workflow = make_workflow("_Test Provider By Hand", [])
 
-	def test_withdrawing_stops_each_channel_and_closes_the_cards_follow_up_once(self):
+	def test_withdrawing_stops_only_the_church_news_that_the_card_gave_and_closes_its_follow_up_once(self):
 		card = self.process(
 			self.receive(
 				"_test-provider-withdraw",
@@ -276,6 +278,7 @@ class TestWithdrawContact(PeopleProviderTestCase):
 				church_news=True,
 			)
 		)
+		record([card.person], EMAIL, GIVEN, PASTORAL_CARE)
 		follow_up = frappe.db.get_value(FOLLOW_UP_CARD, {"source_name": card.name, "workflow": self.workflow})
 		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, follow_up, "status"), OPEN)
 
@@ -285,9 +288,31 @@ class TestWithdrawContact(PeopleProviderTestCase):
 
 		self.assertEqual(frappe.db.count("Cit Communication Consent", {"person": card.person}), rows)
 		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, follow_up, "status"), CLOSED)
-		self.assertFalse(allowed(card.person, EMAIL, CHURCH_NEWS))
-		for channel in (EMAIL, SMS, PHONE):
-			self.assertEqual(latest_statuses([card.person], channel), {card.person: WITHDRAWN}, channel)
+		for channel in (EMAIL, SMS):
+			self.assertEqual(
+				latest_statuses([card.person], channel, CHURCH_NEWS), {card.person: WITHDRAWN}, channel
+			)
+		self.assertTrue(allowed(card.person, EMAIL, PASTORAL_CARE))
+		self.assertFalse(
+			frappe.db.exists("Cit Communication Consent", {"person": card.person, "channel": PHONE})
+		)
+		self.assertFalse(
+			frappe.db.exists(
+				"Cit Communication Consent", {"person": card.person, "purpose": ("is", "not set")}
+			)
+		)
+
+	def test_withdrawing_a_card_without_church_news_keeps_the_church_news_given_before(self):
+		card = self.process(
+			self.receive(
+				"_test-provider-no-news", last_name="NoNews", email="_test_provider_no_news@example.com"
+			)
+		)
+		record([card.person], EMAIL, GIVEN, CHURCH_NEWS)
+
+		provider.withdraw_contact(CARD, card.name)
+
+		self.assertTrue(allowed(card.person, EMAIL, CHURCH_NEWS))
 
 	def test_withdrawing_leaves_follow_up_that_the_card_did_not_start(self):
 		card = self.process(self.receive("_test-provider-other", last_name="Other"))

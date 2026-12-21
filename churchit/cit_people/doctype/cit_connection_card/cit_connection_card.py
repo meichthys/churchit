@@ -140,24 +140,32 @@ class CitConnectionCard(Document):
 		return person
 
 	def record_consent(self, person: str):
-		"""Record Church News by email, or by text, for each box ticked beside an address or number.
+		"""Record Church News by email, or by text, on each channel that the card gives it on.
 
-		Anyone can type a member's name and email, so a tick counts only for an address or number already
-		on the person's record, as a new Visitor's are, and never overrides a withdrawal on record. The
-		card's consent fields, when set, give the record's How, Recorded On and Notes.
+		A tick never overrides a withdrawal on record. The card's consent fields, when set, give the
+		record's How, Recorded On and Notes.
 		"""
-		for channel, is_ticked, contact, child_doctype, value_field in (
-			(EMAIL, self.email_consent, self.email, EMAIL_DOCTYPE, "email_address"),
-			(SMS, self.sms_consent, self.phone, PHONE_DOCTYPE, "phone_number"),
-		):
-			if (
-				is_ticked
-				and contact
-				and get_holders("Cit Person", child_doctype, value_field, contact, parent=person)
-				and latest_statuses([person], channel, CHURCH_NEWS).get(person) != WITHDRAWN
-			):
+		for channel in self.get_consent_channels(person):
+			if latest_statuses([person], channel, CHURCH_NEWS).get(person) != WITHDRAWN:
 				method = self.consent_method or WEB_FORM
 				record([person], channel, GIVEN, CHURCH_NEWS, method, self.consented_at, self.consent_wording)
+
+	def get_consent_channels(self, person: str) -> list[str]:
+		"""The channels on which the card gives the yes to Church News: a box ticked beside an address or number.
+
+		Anyone can type a member's name and email, so a tick counts only for an address or number already
+		on the person's record, as a new Visitor's are.
+		"""
+		return [
+			channel
+			for channel, is_ticked, contact, child_doctype, value_field in (
+				(EMAIL, self.email_consent, self.email, EMAIL_DOCTYPE, "email_address"),
+				(SMS, self.sms_consent, self.phone, PHONE_DOCTYPE, "phone_number"),
+			)
+			if is_ticked
+			and contact
+			and get_holders("Cit Person", child_doctype, value_field, contact, parent=person)
+		]
 
 	@property
 	def candidate(self) -> dict:

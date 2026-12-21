@@ -37085,8 +37085,8 @@ msgstr "목록이나 보고서의 교회 필터에서 교회를 선택하면 그
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "When a friend withdraws their reply, Churchit records that the person withdrew consent to email, texts and phone calls, and closes the follow-up cards that the card started. A card that Churchit did not process yet is deleted."
-msgstr "친구가 응답을 철회하면 Churchit은 그 사람이 이메일, 문자, 전화 연락에 대한 동의를 철회했다고 기록하고, 그 카드가 시작한 후속 관리 카드를 닫습니다. Churchit이 아직 처리하지 않은 카드는 삭제됩니다."
+msgid "When a friend withdraws their reply, Churchit withdraws only the consent that the card gave: the yes to Church News by email, by text, or both. The other consents of the person stay. Churchit also closes the follow-up cards that the card started. A card that Churchit did not process yet is deleted."
+msgstr "친구가 응답을 철회하면 Churchit은 그 카드가 준 동의만 철회합니다. 즉 이메일이나 문자, 또는 둘 다로 받는 교회 뉴스에 대한 동의입니다. 그 사람의 다른 동의는 그대로 남습니다. Churchit은 그 카드가 시작한 후속 관리 카드도 닫습니다. Churchit이 아직 처리하지 않은 카드는 삭제됩니다."
 
 #. Description of the 'Attendance Recorded On' (Datetime) field in DocType 'Cit
 #. Event'
