@@ -22,8 +22,10 @@ from frappe.utils import add_days, background_jobs, get_first_day_of_week, getda
 from churchit.cit_finances.doctype.cit_giving_statement.cit_giving_statement import generate_statements
 from churchit.cit_people import household
 from churchit.cit_people.dashboard_chart_source.life_events import life_events
+from churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case import REMOVED_FROM_MEMBERSHIP
+from churchit.cit_people.doctype.cit_inactive_reason.cit_inactive_reason import REMOVED
 from churchit.cit_people.member_access import is_portal_member
-from churchit.cit_people.membership import INACTIVE
+from churchit.cit_people.membership import CONTACT, INACTIVE
 from churchit.cit_people.report.person_anniversaries_this_month import (
 	person_anniversaries_this_month as anniversaries_this_month,
 )
@@ -226,14 +228,21 @@ class TestSampleDataLoader(FrappeTestCase):
 		)
 		return root
 
-	def test_one_member_is_under_church_discipline(self):
+	def test_one_member_was_removed_from_membership_by_a_discipline_case(self):
+		"""The pastor opens Simon's case, and the Church Manager does not."""
 		simon = frappe.db.get_value(
 			"Cit Person",
 			{"first_name": "Simon", "last_name": "Magus"},
-			["membership_status", "inactive_reason"],
+			["name", "membership", "membership_status", "inactive_reason"],
 			as_dict=True,
 		)
-		self.assertEqual((simon.membership_status, simon.inactive_reason), (INACTIVE, "Church Discipline"))
+		self.assertEqual(
+			(simon.membership, simon.membership_status, simon.inactive_reason), (CONTACT, INACTIVE, REMOVED)
+		)
+		case = frappe.get_doc("Cit Discipline Case", {"person": simon.name})
+		self.assertEqual((case.status, case.stage), (REMOVED_FROM_MEMBERSHIP, "Before the Church"))
+		self.assertTrue(case.has_permission("read", user=sample_data._CHURCH_MEMBER_EMAIL))
+		self.assertFalse(case.has_permission("read", user=sample_data._CHURCH_MANAGER_EMAIL))
 
 	def test_delete_takes_what_the_earlier_sample_data_made(self):
 		"""The earlier sample data made logins whose password is their email, homes and skills."""
