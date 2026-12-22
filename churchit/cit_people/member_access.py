@@ -21,7 +21,14 @@ from frappe.utils import getdate
 from churchit.church_scope import church_filters, is_scoped, session_church, session_person
 from churchit.cit_people.derived import years_since
 from churchit.cit_people.family_relations import get_gendered_type
-from churchit.cit_people.household import ADULT, CHILD, can_edit, get_editable_children, role_of
+from churchit.cit_people.household import (
+	ADULT,
+	CHILD,
+	can_add_child,
+	can_edit,
+	get_editable_children,
+	role_of,
+)
 from churchit.cit_people.matching import SHARES_NOTHING, find_matches, record_possible_duplicates
 from churchit.cit_people.membership import VISITOR
 
@@ -90,8 +97,8 @@ def person_query_conditions(user=None, doctype=None):
 def refuse_other_people_to_members(doc, ptype=None, user=None):
 	"""has_permission hook for Person: a member reaches their own Person and the Children they may edit.
 
-	They read and write those Children (`household.can_edit`) and nothing more. Frappe reads any
-	falsy return as a refusal, so everyone else gets True.
+	They read and write those Children (`household.can_edit`) and nothing more, so a Pickup Restriction that
+	names them takes away both. Frappe reads any falsy return as a refusal, so everyone else gets True.
 	"""
 	user = user or frappe.session.user
 	if not is_member_only("Cit Person", user, ptype or "read") or doc.get("user") == user:
@@ -154,6 +161,8 @@ def add_household_child(first_name: str, last_name: str, birthday: str, gender: 
 	adult = session_person()
 	if not adult or role_of(adult) != ADULT:
 		frappe.throw(_("Only an adult of a household adds a child to it."), frappe.PermissionError)
+	if not can_add_child(adult):
+		frappe.throw(_("Ask the church office to add a person."), frappe.PermissionError)
 	if not (first_name or "").strip() or not birthday:
 		frappe.throw(_("Enter the child's first name and birthday."))
 	# Store the date that was checked: the database reads some forms, such as 05-01-10, as another date.

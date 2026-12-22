@@ -65,7 +65,7 @@
    "label": "Restricted Person"
   },
   {
-   "description": "Pick them if they're in the directory, and Verify Pickup will refuse them.",
+   "description": "Pick them if they're in the directory. Churchit can't block a typed name.",
    "fieldname": "restricted_person",
    "fieldtype": "Link",
    "label": "Restricted Person",
@@ -106,7 +106,7 @@
   }
  ],
  "links": [],
- "modified": "2026-12-21 15:52:13.878810",
+ "modified": "2026-12-22 01:13:36.882241",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Pickup Restriction",

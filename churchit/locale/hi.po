@@ -1645,6 +1645,10 @@ msgstr "- वयस्क <b>बच्चा जोड़ें</b> पर क�
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- वयस्क परिवार पर नई फ़ोटो लगाने के लिए <b>फ़ोटो बदलें</b> पर क्लिक कर सकता है। फ़ोटो सार्वजनिक है, इसलिए अन्य सदस्य उसे निर्देशिका में देखते हैं।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- किसी बच्चे के सक्रिय पिकअप प्रतिबंध में नामित वयस्क न उस बच्चे को संपादित कर सकता है और न कोई और बच्चा जोड़ सकता है।"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- जो ऐप स्वयं को पंजीकृत करता है, उसे ये तीन भूमिकाएँ उसकी अनुमत भूमिकाओं के रूप में मिलती हैं। जो ऐप आप OAuth क्लाइंट में हाथ से जोड़ते हैं, वह आपकी दी भूमिकाएँ रखता है। पुराने ऐप हर डेस्क उपयोगकर्ता को साइन इन करने दे सकते हैं: एआई एक्सेस पैनल उन्हें सूचीबद्ध करता है। यदि कोई एआई ऐप है, तो उसकी अनुमत भूमिकाएँ चर्च प्रबंधक, सिस्टम प्रबंधक और चर्च एआई उपयोगकर्ता सेट करें।"
@@ -20901,8 +20905,8 @@ msgstr "Free Use Bible API से वे मुफ़्त अनुवाद �
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "जब वे निर्देशिका में हों तो उन्हें चुनें। तब पिकअप सत्यापित करें उन्हें मना करता है।"
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "अगर वे निर्देशिका में हैं तो उन्हें चुनें। Churchit टाइप किए गए नाम को नहीं रोक सकता।"
 
 msgid "Picked Up"
 msgstr "ले लिया गया"
@@ -26095,6 +26099,10 @@ msgstr "स्क्रीन पर दिखने वाले बोल, ग
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "स्क्रीन पर गीत के बोल। ChordPro से स्लाइड बनाएँ उन्हें किसी संयोजन के बोलों से बदल देता है।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "सदस्य पोर्टल प्रतिबंध को तभी मानता है जब आप <b>प्रतिबंधित व्यक्ति</b> चुनते हैं, नाम टाइप करने पर नहीं। स्टाफ़ या चेक-इन भूमिका होने पर वह व्यक्ति फिर भी बच्चे का रिकॉर्ड खोल सकता है, इसलिए उसकी भूमिकाएँ भी जाँचें।"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
 msgstr "सदस्य पोर्टल <code>/portal</code> पर एक ऐप है जिसे सदस्य और स्टाफ़ अपने लॉग इन से फ़ोन या कंप्यूटर पर खोलते हैं। वह व्यक्ति को केवल वही दिखाता है जो उसका है या जो चर्च उसके साथ साझा करता है। जिस स्टाफ़ का व्यक्ति रिकॉर्ड है, वह उसे डेस्क साइड बार के ऊपर के मेनू से खोलता है: <b>सदस्य पोर्टल</b> चुनें। किसे लॉग इन मिलता है, और कैसे, यह लोग मार्गदर्शिका में है।"
@@ -29499,6 +29507,10 @@ msgstr "जब एआई चालू हो और ट्रिगर उन �
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "जब यह बंद हो, तो संवेदनशील चिह्नित मिशनरी वाला बुलेटिन सहेजा नहीं जाता, बजाय इसके कि अनुभाग चुपचाप हटा दिया जाए।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "जब तक प्रतिबंध सक्रिय है, प्रतिबंधित व्यक्ति सदस्य पोर्टल में बच्चे की जानकारी न खोल सकता है और न बदल सकता है, न बच्चे के लिए चेक-इन पास बना सकता है, और न उस घराने में कोई बच्चा जोड़ सकता है। अगर वह उसी परिवार में है, तो उसे <b>मेरा घराना</b> पर बच्चे का नाम और आयु फिर भी दिखती है।"
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'

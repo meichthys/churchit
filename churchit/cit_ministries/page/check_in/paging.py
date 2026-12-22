@@ -24,8 +24,8 @@ from churchit.cit_ministries.doctype.cit_check_in_settings.cit_check_in_settings
 from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_team_assignment import (
 	can_send_email,
 )
-from churchit.cit_ministries.page.check_in.check_in import get_restrictions
 from churchit.cit_people import household
+from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
 
 PAGE_KEY = "churchit_page_parents:{}"
 PAGE_INTERVAL_SECONDS = 120

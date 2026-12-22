@@ -1645,6 +1645,10 @@ msgstr "- Mtu mzima anaweza kubofya <b>Ongeza mtoto</b> (mwenye umri chini ya Um
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- Mtu mzima anaweza kubofya <b>Badilisha picha</b> ili kuweka picha mpya ya familia. Picha ni ya umma, hivyo washirika wengine huiona kwenye saraka."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- Mtu mzima aliyetajwa katika Zuio la kumchukua mtoto lililo amilifu kwa mtoto fulani hawezi kumhariri mtoto huyo wala kuongeza mtoto mwingine."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Programu inayojisajili yenyewe inapata majukumu haya matatu kama Allowed Roles zake. Programu unayoiongeza kwa mkono katika OAuth Client inabaki na majukumu unayoipa. Programu za zamani zinaweza kumruhusu kila mtumiaji wa dawati kuingia: paneli ya Ufikiaji wa AI inaziorodhesha. Ikiwa mojawapo ni programu ya AI, weka Allowed Roles zake ziwe Msimamizi wa kanisa, Msimamizi wa mfumo na Church AI User."
@@ -20901,8 +20905,8 @@ msgstr "Chagua tafsiri za bure ambazo kanisa lako husoma, kutoka Free Use Bible 
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "Mchague ikiwa yuko kwenye saraka. Hapo Hakiki mchukuaji itamkataa."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "Mchague mtu huyo ikiwa yumo kwenye saraka. Churchit haiwezi kuzuia jina lililoandikwa kwa mkono."
 
 msgid "Picked Up"
 msgstr "Amechukuliwa"
@@ -26095,6 +26099,10 @@ msgstr "Maneno ya wimbo kwenye skrini, slaidi moja kwa kila sehemu ya wimbo. Bof
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Maneno ya wimbo kwenye skrini. Tengeneza slaidi kutoka ChordPro huyabadilisha kwa maneno ya toleo."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Lango la washirika hufuata zuio pale tu unapomchagua <b>Mtu aliyezuiwa</b>, si unapoandika jina. Jukumu la mfanyakazi au la kuwasili bado linamruhusu kufungua rekodi ya mtoto, kwa hiyo kagua majukumu yake pia."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
 msgstr "Lango la washirika ni programu iliyo kwenye <code>/portal</code> ambayo washirika na wafanyakazi huifungua kwa akaunti yao ya kuingia, kwenye simu au kompyuta. Humwonyesha mtu kile tu kilicho chake au kile ambacho kanisa linashiriki naye. Wafanyakazi walio na rekodi ya Mtu huifungua kutoka kwenye menyu iliyo juu ya upau wa kando wa dawati: chagua <b>Lango la washirika</b>. Nani anapata akaunti ya kuingia, na kwa namna gani, kumo katika Mwongozo: Watu."
@@ -29499,6 +29507,10 @@ msgstr "AI ikiwa imewashwa, Churchit hukuonya, lakini bado huhifadhi kianzishi, 
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Ikiwa imezimwa, kijarida kinachomwonyesha mmisionari aliyewekwa kuwa nyeti kinakataa kuhifadhiwa, badala ya kuiacha sehemu hiyo kimya kimya."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "Wakati zuio liko amilifu, mtu aliyezuiwa hawezi kufungua wala kubadilisha taarifa za mtoto katika lango la washirika, kumtengenezea mtoto pasi ya kuwasili, wala kuongeza mtoto kwenye kaya hiyo. Ikiwa yumo katika familia hiyo hiyo, bado anaona jina na umri wa mtoto kwenye <b>Kaya yangu</b>."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'

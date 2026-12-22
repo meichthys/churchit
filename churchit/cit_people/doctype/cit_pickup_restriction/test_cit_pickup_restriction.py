@@ -5,12 +5,12 @@ import frappe
 from frappe.api.v1 import document_list, read_doc
 
 from churchit.cit_foundations.church_access import set_user_church
-from churchit.cit_ministries.page.check_in.test_pickup_release import make_restriction
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	assert_scoped,
 	ensure_user,
 	make_person,
+	make_restriction,
 	make_two_churches,
 )
 

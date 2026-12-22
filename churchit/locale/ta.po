@@ -1645,6 +1645,10 @@ msgstr "- பெரியவர் <b>குழந்தையைச் சே�
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- பெரியவர் குடும்பத்துக்குப் புதிய புகைப்படத்தை வைக்க <b>புகைப்படத்தை மாற்று</b> என்பதைக் கிளிக் செய்யலாம். புகைப்படம் பொதுவானது, எனவே மற்ற உறுப்பினர்கள் அடைவில் அதைப் பார்ப்பார்கள்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- ஒரு குழந்தைக்கான செயலில் உள்ள அழைத்துச் செல்லும் கட்டுப்பாட்டில் பெயர் குறிப்பிடப்பட்ட பெரியவரால் அந்தக் குழந்தையைத் திருத்தவோ மற்றொரு குழந்தையைச் சேர்க்கவோ முடியாது."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- தன்னைப் பதிவுசெய்யும் செயலி இந்த மூன்று பங்குகளை அதன் அனுமதிக்கப்பட்ட பங்குகளாகப் பெறுகிறது. OAuth கிளையன்ட் இல் நீங்கள் கைமுறையாகச் சேர்க்கும் செயலி, நீங்கள் கொடுக்கும் பங்குகளை வைத்திருக்கும். பழைய செயலிகள் ஒவ்வொரு டெஸ்க் பயனரையும் உள்நுழைய அனுமதிக்கலாம்: AI அணுகல் பலகம் அவற்றைப் பட்டியலிடுகிறது. ஒன்று AI செயலியாக இருந்தால், அதன் அனுமதிக்கப்பட்ட பங்குகளை சபை மேலாளர், கணினி மேலாளர் மற்றும் சபை AI பயனர் என அமைக்கவும்."
@@ -20901,8 +20905,8 @@ msgstr "Free Use Bible API-இலிருந்து உங்கள் சப
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "அடைவில் இருந்தால் அவர்களைத் தேர்ந்தெடுக்கவும். அழைத்துச் செல்வதைச் சரிபார் பிறகு அவர்களை மறுக்கும்."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "அவர் அடைவில் இருந்தால் அவரைத் தேர்ந்தெடுக்கவும். தட்டச்சு செய்த பெயரை Churchit-ஆல் தடுக்க முடியாது."
 
 msgid "Picked Up"
 msgstr "அழைத்துச் செல்லப்பட்டது"
@@ -26095,6 +26099,10 @@ msgstr "திரையில் தோன்றும் பாடல் வர
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "திரையில் பாடல் வரிகள். ChordPro இலிருந்து ஸ்லைடுகளை உருவாக்கு என்பது அவற்றை ஓர் இசையமைப்பின் வரிகளால் மாற்றுகிறது."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "<b>கட்டுப்படுத்தப்பட்ட நபர்</b> என்பதில் ஒருவரைத் தேர்ந்தெடுத்தால் மட்டுமே உறுப்பினர் போர்டல் கட்டுப்பாட்டைப் பின்பற்றும், பெயரைத் தட்டச்சு செய்தால் அல்ல. அந்த நபருக்குப் பணியாளர் அல்லது செக்-இன் பங்கு இருந்தால், அவரால் இன்னும் குழந்தையின் பதிவைத் திறக்க முடியும், எனவே அவருடைய பங்குகளையும் சரிபார்க்கவும்."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
 msgstr "உறுப்பினர் போர்டல் என்பது <code>/portal</code> என்ற முகவரியில் உள்ள ஒரு செயலி; உறுப்பினர்களும் பணியாளர்களும் கைபேசி அல்லது கணினியில் தங்கள் உள்நுழைவுடன் அதைத் திறக்கிறார்கள். அது ஒருவருக்குச் சொந்தமானதை அல்லது சபை அவருடன் பகிர்வதை மட்டுமே காட்டும். நபர் பதிவு உள்ள பணியாளர்கள் டெஸ்க் பக்கப்பட்டியின் மேலே உள்ள மெனுவிலிருந்து அதைத் திறக்கிறார்கள்: <b>உறுப்பினர் போர்டல்</b> என்பதைத் தேர்ந்தெடுக்கவும். யாருக்கு உள்நுழைவு கிடைக்கும், எப்படி என்பது நபர்கள் கையேட்டில் உள்ளது."
@@ -29499,6 +29507,10 @@ msgstr "AI இயக்கத்தில் இருக்கும்போ�
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "இது முடக்கப்பட்டிருக்கும்போது, உணர்திறன் மிக்கவர் எனக் குறிக்கப்பட்ட மிஷனரியைக் கொண்ட சபை மடல், அந்தப் பகுதியை அமைதியாக நீக்காமல், சேமிக்க மறுக்கும்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "கட்டுப்பாடு செயலில் இருக்கும்போது, கட்டுப்படுத்தப்பட்ட நபரால் உறுப்பினர் போர்டலில் குழந்தையின் விவரங்களைத் திறக்கவோ மாற்றவோ, குழந்தைக்கு செக்-இன் நுழைவுச்சீட்டை உருவாக்கவோ, அந்த வீட்டாரில் ஒரு குழந்தையைச் சேர்க்கவோ முடியாது. அவர் அதே குடும்பத்தில் இருந்தால், <b>என் வீட்டார்</b> என்பதில் குழந்தையின் பெயரையும் வயதையும் அவரால் தொடர்ந்து பார்க்க முடியும்."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'

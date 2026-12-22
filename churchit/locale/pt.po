@@ -1645,6 +1645,10 @@ msgstr "- Um Adulto pode clicar em <b>Adicionar uma criança</b> (mais nova do q
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- Um Adulto pode clicar em <b>Alterar fotografia</b> para colocar uma nova fotografia na família. A fotografia é pública, por isso os outros membros veem-na no diretório."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- Um Adulto indicado numa Restrição de recolha ativa para uma criança não pode editar essa criança nem adicionar outra."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Uma aplicação que se regista sozinha recebe estas três funções como Funções permitidas. Uma aplicação que adiciona manualmente em Cliente OAuth mantém as funções que lhe der. As aplicações mais antigas podem deixar todos os utilizadores do Desk iniciar sessão: o painel Acesso à IA lista-as. Se uma for uma aplicação de IA, defina as suas Funções permitidas como Gestor da igreja, Gestor do sistema e Utilizador de IA da igreja."
@@ -20901,8 +20905,8 @@ msgstr "Escolha as traduções gratuitas que a sua igreja lê, da Free Use Bible
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "Escolha-a quando estiver no diretório. Verificar recolha recusa-a então."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "Escolha-a se estiver no diretório. O Churchit não consegue bloquear um nome escrito manualmente."
 
 msgid "Picked Up"
 msgstr "Recolhido"
@@ -26095,6 +26099,10 @@ msgstr "A letra no ecrã, um diapositivo para cada parte do cântico. Clique em 
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "A letra no ecrã. Criar diapositivos a partir de ChordPro substitui-a pela letra de um arranjo."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "O portal do membro só aplica uma restrição quando se escolhe a <b>Pessoa com restrição</b>, não quando se escreve um nome. Uma função de colaborador ou de check-in continua a permitir que essa pessoa abra o registo da criança, por isso verifique também as funções dela."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
 msgstr "O portal do membro é uma aplicação em <code>/portal</code> que os membros e os colaboradores abrem com o seu acesso, num telemóvel ou num computador. Mostra a uma pessoa apenas o que lhe pertence ou o que a igreja partilha com ela. Os colaboradores que têm um registo de Pessoa abrem-no a partir do menu no topo da barra lateral do Desk: escolha <b>Portal do membro</b>. Quem recebe um acesso, e como, está no manual de Pessoas."
@@ -29499,6 +29507,10 @@ msgstr "Enquanto a IA está ligada, o Churchit avisa-o, mas guarda o acionador n
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Enquanto estiver desativado, um boletim que destaque um missionário marcado como sensível recusa ser guardado, em vez de retirar a secção sem avisar."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "Enquanto a restrição estiver ativa, a pessoa com restrição não pode abrir nem alterar os dados da criança no portal do membro, criar um passe de check-in para a criança, nem adicionar uma criança a esse agregado familiar. Se pertencer à mesma família, continua a ver o nome e a idade da criança em <b>O meu agregado familiar</b>."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
