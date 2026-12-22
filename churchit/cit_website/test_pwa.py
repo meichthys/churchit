@@ -121,7 +121,8 @@ class TestManifestPageCache(RollbackEachTest):
 class TestHeadTags(FrappeTestCase):
 	def test_the_tags_are_put_in_the_head_ahead_of_the_theme_script(self):
 		context = frappe._dict({})
-		update_website_context(context)
+		with patch.object(frappe.local, "path", "about", create=True):
+			update_website_context(context)
 		self.assertTrue(context.head_html.startswith(f'<link rel="manifest" href="{pwa.MANIFEST_URL}">'))
 		self.assertLess(context.head_html.index("apple-touch-icon"), context.head_html.index("<script>"))
 
