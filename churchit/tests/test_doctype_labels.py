@@ -12,6 +12,8 @@ from babel.messages.pofile import read_po
 from frappe import _
 from frappe.tests.utils import FrappeTestCase
 
+from churchit.cit_people.connected_sites import SCOPE_TITLES
+
 APP_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 PREFIX = "Cit "
 
@@ -65,7 +67,8 @@ class TestDoctypeLabels(FrappeTestCase):
 				self.assertEqual(self.keys.count(name), 1, f"{name} needs exactly one row in en.csv")
 
 	def test_en_csv_has_only_churchit_names(self):
-		own = set(read_doctype_names()) | set(read_module_names())
+		# The scope titles are msgids no other app uses, and only en.csv can give them English text.
+		own = set(read_doctype_names()) | set(read_module_names()) | set(SCOPE_TITLES)
 
 		self.assertEqual(sorted(set(self.keys) - own), [], "Unprefixed or unknown rows relabel other apps")
 

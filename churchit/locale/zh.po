@@ -2827,6 +2827,10 @@ msgstr "1. 在Rock中，打开<b>Tools</b>，然后打开<b>Reports</b>，为Per
 msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
 msgstr "1. 在奉献明细列表中，点击<b>邮件发送明细</b>。<br>2. 输入相同的开始日期和结束日期，然后点击<b>邮件</b>。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. In the People sidebar, open the Setup folder, then <b>Connected Sites</b>, and open the site.<br>2. Check <b>App</b>, <b>App Address</b> and <b>Asked By</b>. If you don't know the app or its address, click <b>Refuse</b>.<br>3. In <b>Churches</b>, remove any church that shouldn't get people from this app. <b>Cards a Day</b> is the most cards the app can send in one day.<br>4. Click <b>Approve</b>."
+msgstr "1. 在“人员”侧边栏中打开“设置”文件夹，然后打开<b>已连接网站</b>，再打开该网站。<br>2. 查看<b>应用</b>、<b>应用地址</b>和<b>申请人</b>。如果不认识该应用或其地址，请点击<b>拒绝</b>。<br>3. 在<b>教会</b>中，移除不应从此应用接收人员的教会。<b>每日卡片数</b>是应用一天最多可发送的卡片数量。<br>4. 点击<b>批准</b>。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
 msgstr "1. 在侧边栏的设置文件夹中，点击<b>数据导入</b>，然后点击<b>添加数据导入</b>。将<b>单据类型</b>设为<b>奉献导入</b>，并保留<b>插入新记录</b>。"
@@ -3651,6 +3655,10 @@ msgid "<b>Churches in the EU or the UK.</b> Church records can show religious be
 msgstr "<b>欧盟或英国的教会。</b>教会记录可能显示宗教信仰，法律对此有特别的保护。在发送个人数据之前，请签署服务商的DPA，并询问您的数据保护顾问是否需要先进行数据保护影响评估（DPIA）。"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<b>Connected Site Members</b> lists the members who linked their account to an app. To end one member's link, delete their row. When a member's login is turned off, or their Person is set to Inactive or marked as deceased, the app drops the link by itself, usually within a day."
+msgstr "<b>已连接网站成员</b>列出已把账号关联到应用的会友。要结束某位会友的关联，请删除其所在行。当会友的登录账号被停用，或其人员记录被设为不活跃或标记为已去世时，应用会自行解除关联，通常在一天内完成。"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. If a member's own primary phone or email is different, it's shown under their name.<br>- <b>Addresses</b>: each family's primary address. If a member's own primary address is different, it's shown under their name."
 msgstr "<b>联系信息</b>（初始全部开启）<br>- <b>电话号码</b>和<b>电子邮件</b>：每个家庭的主要电话和邮箱，取自家庭的家庭电话和电子邮箱。如果某位会友自己的主要电话或邮箱不同，会显示在其姓名下方。<br>- <b>地址</b>：每个家庭的主要地址。如果某位会友自己的主要地址不同，会显示在其姓名下方。"
 
@@ -4139,8 +4147,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=eb9ebb66\" alt=\"教会通讯录的选项，以及包含每个家庭的照片、会籍、电话、邮箱和地址的预览\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=b64cd1a6\" alt=\"教会通讯录的选项，以及包含每个家庭的照片、会籍、电话、邮箱和地址的预览\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=a18ed940\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=5c9e520e\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=a18ed940\" alt=\"一张已处理的联络卡：访客的姓名、邮箱和电话，以及由它创建的人员\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=5c9e520e\" alt=\"一张已处理的联络卡：访客的姓名、邮箱和电话，以及由它创建的人员\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"一张已处理的联络卡：访客的姓名、邮箱和电话，以及由它创建的人员\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"一张已处理的联络卡：访客的姓名、邮箱和电话，以及由它创建的人员\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=8e7aa638\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=d1992e1e\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
@@ -4506,6 +4514,10 @@ msgstr "<span class=\"h2\">🔔通知</span>"
 msgid "<span class=\"h2\">🔖Bible References</span>"
 msgstr "<span class=\"h2\">🔖经文出处</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🔗Connected Sites</span>"
+msgstr "<span class=\"h2\">🔗已连接网站</span>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗把记录发送到其他系统</span>"
@@ -4739,6 +4751,10 @@ msgstr "<span class=\"h3\">审批</span>"
 msgid "<span class=\"h3\">Approve a request for the prayer list</span>"
 msgstr "<span class=\"h3\">批准代祷事项列入代祷清单</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Approve a site</span>"
+msgstr "<span class=\"h3\">批准网站</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Arrangements and chord charts</span>"
 msgstr "<span class=\"h3\">编配与和弦谱</span>"
@@ -4822,6 +4838,10 @@ msgstr "<span class=\"h3\">义工日历链接</span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">人数上限与候补名单</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
+msgstr "<span class=\"h3\">来自 EvangelizeIT 的卡</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
@@ -5182,6 +5202,10 @@ msgstr "<span class=\"h3\">会友QR卡</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Member directory</span>"
 msgstr "<span class=\"h3\">会友通讯录</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Members who linked their account</span>"
+msgstr "<span class=\"h3\">关联了账号的会友</span>"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Membership and Status</span>"
@@ -5587,6 +5611,10 @@ msgstr "<span class=\"h3\">状态和谁可以查看会议记录</span>"
 msgid "<span class=\"h3\">Status</span>"
 msgstr "<span class=\"h3\">状态</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Stop a site</span>"
+msgstr "<span class=\"h3\">停止网站</span>"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Study with AI</span>"
 msgstr "<span class=\"h3\">用AI研读</span>"
@@ -5851,6 +5879,10 @@ msgstr "<span class=\"h4\"><b>网站</b></span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
 msgstr "<span class=\"manual-callout manual-callout-caution\">签退或接走之后</span><br>人员签退或被接走后，只保留重新打印按钮，这次签到无法撤销或删除。撤销或删除签到会从聚会的出席中移除“已签到”行。它还会关闭由该签到开启的跟进卡。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">An app that asks for All</span><br>A real connection never asks for <b>All</b>. If the Allow screen says <b>All</b>, click <b>Deny</b>."
+msgstr "<span class=\"manual-callout manual-callout-caution\">要求“全部”的应用</span><br>真正的连接绝不会要求<b>全部</b>。如果“允许”页面显示<b>全部</b>，请点击<b>拒绝</b>。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -6230,6 +6262,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>您�
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your church used Planning Center. You export the people as a CSV file, make a Data Import with the type Planning Center Import, and upload the file. The preview asks you to map the Name Prefix \"Mr.\" to Mr. After the import, 350 people and 140 families are in Churchit, and Possible Duplicates lists 4 pairs to check."
 msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>您的教会以前使用Planning Center。您把人员导出为CSV文件，新建一条类型为Planning Center导入的数据导入，并上传该文件。预览会要求您把称谓前缀“Mr.”对应到Mr.。导入后，Churchit中有350个人员和140个家庭，疑似重复列出了4对需要核对的记录。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with EvangelizeIT, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens EvangelizeIT and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
+msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>您的会友用 EvangelizeIT 传福音，它运行在 <code>evangelize.example.org</code>。教会管理员 Ruth 打开 EvangelizeIT，连接您的教会网站。Churchit 询问是否允许，她点击<b>允许</b>，该网站即获批准。当会友的朋友要求探访时，会友先做第一次联系，之后朋友的卡片会出现在<b>联络卡</b>中。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-tip\">Find a gift from its payment</span><br>To find a gift from its payment record, type the reference in the <b>Transaction Reference</b> filter of the Online Donations list."
 msgstr "<span class=\"manual-callout manual-callout-tip\">从付款查找奉献款</span><br>要根据付款记录查找奉献款，请在在线奉献记录列表的<b>交易参考号</b>过滤条件中输入该参考号。"
@@ -6355,6 +6391,9 @@ msgstr "关怀请求记录某人需要实际的帮助：手术后送餐、到医
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A Church Email sends one message to many people at once, by email or by text message. Each person gets their own copy, so no one sees the other addresses or numbers, and Churchit leaves out anyone who asked not to get this kind of message."
 msgstr "教会邮件把一条信息同时发送给许多人，可以通过邮件或短信发送。每个人收到自己的一份，所以没有人看到其他人的地址或号码。Churchit会排除要求不接收这类信息的人。"
+
+msgid "A Church Manager has not approved this app yet."
+msgstr "教会管理员尚未批准此应用。"
 
 msgid "A Church Manager sends this message."
 msgstr "此信息需由教会管理员发送。"
@@ -6714,6 +6753,14 @@ msgstr "与一个人进行辅导的保密记录。只有教会牧养关怀、教
 msgid "A connected AI app can see and change everything that its user can see and change. A hosted AI app sends everything it reads to the company that runs it."
 msgstr "已连接的AI应用可以查看和更改其用户能查看和更改的所有内容。托管AI应用会把它读取的所有内容发送给运营它的公司。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "A connected site is an app on another website, such as EvangelizeIT, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
+msgstr "已连接网站是另一个网站上的应用（例如 EvangelizeIT），并且您的教会已允许它接入。一旦您批准它，该应用就可以把要求教会联系他们的人发给您的教会，每一位都会以联络卡的形式到达。"
+
+#, python-brace-format
+msgid "A connected site that is {0} cannot change to {1}."
+msgstr "状态为{0}的已连接网站不能改为{1}。"
+
 msgid "A consent cannot be changed. If the person changes their mind, record it again."
 msgstr "同意记录不能更改。如果此人改变了主意，请再记录一次。"
 
@@ -6934,6 +6981,10 @@ msgstr "转入或转出本教会的会籍转移（转会推荐信）。"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A member who allows notifications on a shared device takes that device over from the person before them. After that, the page shows a Push switch for each purpose, which stays off until the member turns it on."
 msgstr "会友在共用设备上允许通知时，会从之前使用该设备的人那里接管这台设备。之后，该页面会为每个目的显示一个推送开关，在会友开启之前保持关闭。"
+
+#. Description of a DocType
+msgid "A member who connected their account to an app on another website. Delete the row to end the link."
+msgstr "一位把账号连接到另一个网站上应用的会友。删除该行即可结束关联。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "A members-only page is a page of the website that only your church's members can read. Use it for news and papers that are for the church family rather than the public: the agenda of a members' meeting, the annual report or budget, church policies, a newsletter, or how to get into the building."
@@ -7198,6 +7249,10 @@ msgstr "定期聚会会把它的限制传给每一次聚会。您不能为定期
 #. Description of a DocType
 msgid "A relationship to a person in another household, such as a grandparent."
 msgstr "与另一个家庭中某人的关系，例如祖父母。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. If you have a Connection Card Interest with the same name, the card gets that interest, so a workflow can start on it. The ones without a match, and the friend's address, go in <b>Anything Else?</b>."
+msgstr "回复会说以下一项或多项：我已信靠基督；我有一个问题；请为我祷告；请来探访我。当某个联络卡兴趣与其中一项同名时，卡片会得到该兴趣，从而可以启动相应的流程。<b>还有其他想说的吗？</b>一栏中有其他各项和朋友的地址。"
 
 #. Description of a DocType
 msgid "A request for financial help for a person or family."
@@ -8126,6 +8181,10 @@ msgstr "无法确定该地址的地图位置。"
 msgid "Address to place the map pin on. Kept apart from the mailing Addresses."
 msgstr "用于标注地图图钉的地址。与邮寄地址分开保存。"
 
+#, python-brace-format
+msgid "Address: {0}"
+msgstr "地址：{0}"
+
 #. Label of the addresses (Table) field in DocType 'Cit Missionary'
 #. Label of the addresses (Table) field in DocType 'Cit Missionary Agency'
 #. Label of the show_addresses (Check) field in DocType 'Cit Contact
@@ -8286,6 +8345,13 @@ msgstr "智能体说明已经指明Churchit指南。"
 
 msgid "Agent Instructions now name the Churchit guide."
 msgstr "智能体说明现在已指明Churchit指南。"
+
+#. Label of the consented_at (Datetime) field in DocType 'Cit Connection Card'
+msgid "Agreed On"
+msgstr "同意时间"
+
+msgid "Agreed On cannot be in the future."
+msgstr "同意时间不能是将来的时间。"
 
 #. Label of the is_alert (Check) field in DocType 'Cit Person Note'
 msgid "Alert"
@@ -8544,6 +8610,13 @@ msgstr "有一个答案指向的人不在此报名的参加者中。"
 msgid "An answer to one question of a Question Set, kept on the record that asked it."
 msgstr "对问题集中一个问题的回答，保存在提出该问题的记录上。"
 
+msgid "An app name or a scope cannot hold < or >."
+msgstr "应用名称或授权范围不能包含 < 或 >。"
+
+#. Description of a DocType
+msgid "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgstr "另一个网站上的应用，会友把自己的教会账号连接到它。批准后，它会把要求联系的人的回复发给本教会。由系统管理员，或能查看所有教会的教会管理员批准。"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
 msgstr "人员连接的应用以该人员的身份工作。"
@@ -8677,6 +8750,9 @@ msgstr "匿名"
 msgid "Another address"
 msgstr "另一个地址"
 
+msgid "Another app sent this reply."
+msgstr "这条回复是由另一个应用发送的。"
+
 #. Description of the 'Can Share Room' (Check) field in DocType 'Cit Room
 #. Booking'
 msgid "Another booking that can also share the room may use it at the same time."
@@ -8755,6 +8831,10 @@ msgstr "任何工作台用户（包括义工）都可以登录此应用。如果
 msgid "Any kind of church gathering, from regular services to one-off events."
 msgstr "任何类型的教会聚会，包括常规崇拜聚会和一次性聚会。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Any member with a login can ask to connect an app, but only a System Manager, or a Church Manager who can see every church, can approve one. If one of them connects your church from the app, it's approved right away. If someone else does, the site waits, and the people who can approve it get a notice and an email."
+msgstr "任何拥有登录账号的会友都可以申请连接应用，但只有系统管理员，或能查看所有教会的教会管理员可以批准。如果其中一人从应用中连接您的教会，会立即获得批准。如果是其他人连接，网站会等待批准，可以批准的人会收到通知和电子邮件。"
+
 #. Description of the 'Public' (Check) field in DocType 'Cit Group'
 msgid "Anyone can join public groups."
 msgstr "任何人都可以加入公开小组。"
@@ -8774,6 +8854,10 @@ msgstr "组织者需要知道的任何事项，例如过敏或会晚到。"
 #. Label of the section_app (Section Break) field in DocType 'Cit Features'
 msgid "App"
 msgstr "应用"
+
+#. Label of the site_host (Data) field in DocType 'Cit Connected Site'
+msgid "App Address"
+msgstr "应用地址"
 
 msgid "App Name, As the App Gave It"
 msgstr "应用名称（由应用提供）"
@@ -8805,6 +8889,10 @@ msgstr "批准"
 
 msgid "Approve this booking and deny the requests it clashes with?"
 msgstr "批准此预订，并拒绝与它冲突的申请吗？"
+
+#, python-brace-format
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
+msgstr "批准{0}吗？之后它可以向列表中的教会发送回复，每天最多{1}条。它还可以查看已连接的会友是否年满 18 岁、该会友所属的教会，以及该会友可以查看哪些教会的回复。"
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
@@ -8842,6 +8930,11 @@ msgstr "应用"
 
 msgid "Apps open to every desk user"
 msgstr "对所有工作台用户开放的应用"
+
+#. Description of the 'Take Connections from Apps on Other Sites' (Check) field
+#. in DocType 'Cit People Settings'
+msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
+msgstr "另一个网站上的应用（例如 EvangelizeIT）可以申请连接。由系统管理员，或能查看所有教会的教会管理员逐一批准。关闭此项后，应用无法连接或发送回复，但当朋友撤回回复时，Churchit 仍会撤回。"
 
 #, python-brace-format
 msgid "Apps that registered before this update may be open to every desk user. Check the AI Access panel in {0} before you open MCP."
@@ -8963,6 +9056,10 @@ msgstr "申请加入"
 
 msgid "Ask to use a room of the church."
 msgstr "申请使用教会的房间。"
+
+#. Label of the requested_by (Link) field in DocType 'Cit Connected Site'
+msgid "Asked By"
+msgstr "申请人"
 
 #. Description of the 'Questions' (Table) field in DocType 'Cit Question Set'
 msgid "Asked in this order. To ask different people different questions, make a second Question Set."
@@ -9623,6 +9720,11 @@ msgstr "生日和结婚纪念日"
 msgid "Blank Back Cover"
 msgstr "空白封底"
 
+#. Description of the 'Agreed On' (Datetime) field in DocType 'Cit Connection
+#. Card'
+msgid "Blank is the time Churchit processes the card."
+msgstr "留空则为 Churchit 处理此卡的时间。"
+
 #, python-brace-format
 msgid "Blank {0}"
 msgstr "填空{0}"
@@ -10004,6 +10106,10 @@ msgstr "卡片识别"
 #. Group in Cit Follow-up Workflow's connections
 msgid "Cards"
 msgstr "卡片"
+
+#. Label of the cards_per_day (Int) field in DocType 'Cit Connected Site'
+msgid "Cards a Day"
+msgstr "每日卡片数"
 
 msgid "Cards have come back already, so what the cards show cannot change. Make a new Contact Verification instead."
 msgstr "已经有卡片交回，所以卡片显示的内容不能再更改。请改为新建一条联系信息核对。"
@@ -11104,6 +11210,14 @@ msgstr "Churchit自带这些列表。请从人员侧边栏的文件夹中打开�
 msgid "Churchit did not refuse this request."
 msgstr "Churchit没有拒绝此请求。"
 
+#, python-brace-format
+msgid "Churchit does not know the consent method {0}."
+msgstr "Churchit 不认识同意方式 {0}。"
+
+#, python-brace-format
+msgid "Churchit does not know the reply kind {0}."
+msgstr "Churchit 不认识回复类型 {0}。"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit不会核查标记：它是您的声明，表单会显示是谁在什么时候设置的。请在工作台的Flow Model表单上设置它（从AI访问面板打开每个模型）。也要设置嵌入模型的标记，因为它会收到每个知识来源的文本。"
@@ -11242,6 +11356,9 @@ msgstr "Churchit可以在浏览器中全屏显示<a href=\"/desk/manual%3A-study
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit预置了一些聚会类型，例如主日上午崇拜、祷告会、圣餐、受洗和小组聚会。您可以在“设置”文件夹的<b>聚会类型</b>中添加更多。"
+
+msgid "Churchit takes a contact only from someone who is 18 or older."
+msgstr "Churchit 只接收 18 岁及以上人士的联系信息。"
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit已关闭此站点的AI访问（MCP）"
@@ -11429,6 +11546,18 @@ msgstr "通讯同意"
 #. Name of a DocType
 msgid "Cit Communication Purpose"
 msgstr "通讯目的"
+
+#. Name of a DocType
+msgid "Cit Connected Site"
+msgstr "已连接网站"
+
+#. Name of a DocType
+msgid "Cit Connected Site Church"
+msgstr "已连接网站的教会"
+
+#. Name of a DocType
+msgid "Cit Connected Site Member"
+msgstr "已连接网站的会友"
 
 #. Name of a DocType
 msgid "Cit Connection Card"
@@ -12059,6 +12188,10 @@ msgstr "点击<b>打印周报</b>。周报会在新标签页中打开，并显�
 msgid "Click <b>Room Bookings</b> in the sidebar to open the calendar of bookings by month, week or day. Click a booking to open it. Denied and Cancelled bookings don't show on the calendar unless you remove the Status filter. To see the bookings as a list, click <b>Calendar View</b> at the top and choose <b>List View</b>. If you have a booking's number, such as BK-0012 on a setup sheet, type it in the <b>ID</b> box of the list to find it."
 msgstr "点击侧边栏中的<b>房间预订</b>，即可按月、周或日打开预订日历。点击某个预订即可打开它。日历不显示已拒绝和已取消的预订：要查看它们，请移除状态过滤条件。要以列表查看预订，请点击顶部的<b>日历视图</b>，然后选择<b>列表视图</b>。要按编号查找预订（例如布置单上的BK-0012），请在列表的<b>ID</b>框中输入编号。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Click <b>Stop</b>, and the app can no longer send people or see anything about your members. If a friend withdraws their reply after that, Churchit still takes it back. Click <b>Start Again</b> to let the app back in."
+msgstr "点击<b>停止</b>，该应用就无法再发送人员，也无法查看您会友的任何信息。如果之后有朋友撤回回复，Churchit 仍会撤回。点击<b>重新启用</b>可让应用重新接入。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Click <b>View</b>, then <b>Budget vs Actual</b>, to compare the budget with the submitted expenses of each type. It also shows what you expected to spend by today, any draft expenses still waiting, and whether each type is over or under budget."
 msgstr "点击<b>查看</b>，然后点击<b>预算与实际对比</b>，可按类型比较预算和已提交的支出。它还显示到今天为止预计的支出、待处理的草稿支出，以及每种类型是超出还是低于预算。"
@@ -12097,6 +12230,9 @@ msgstr "关闭日期"
 
 msgid "Closed when the check-in was undone."
 msgstr "在撤销签到时关闭。"
+
+msgid "Closed when the person withdrew their reply."
+msgstr "此人撤回回复后关闭。"
 
 msgid "Closed when the person's personal data was removed."
 msgstr "在删除该人员的个人资料时关闭。"
@@ -12314,6 +12450,21 @@ msgstr "已连接的AI应用"
 msgid "Connected On"
 msgstr "连接时间"
 
+#. Label of the connected_site (Link) field in DocType 'Cit Connected Site
+#. Member'
+msgid "Connected Site"
+msgstr "已连接网站"
+
+#. Label of a Sidebar Item
+msgid "Connected Site Members"
+msgstr "已连接网站成员"
+
+#. Label of the connected_sites_section (Section Break) field in DocType 'Cit
+#. People Settings'
+#. Label of a Sidebar Item
+msgid "Connected Sites"
+msgstr "已连接网站"
+
 #, python-brace-format
 msgid "Connected app: {0}"
 msgstr "已连接的应用：{0}"
@@ -12354,6 +12505,11 @@ msgstr "联络状态"
 #. Label of the connections_tab (Tab Break) field in DocType 'Cit Question Set'
 msgid "Connections"
 msgstr "关联"
+
+#. Label of the section_break_consent (Section Break) field in DocType 'Cit
+#. Connection Card'
+msgid "Consent"
+msgstr "同意"
 
 #. Label of the section_break_1 (Section Break) field in DocType 'Cit Vendor'
 #. Label of the contact_section (Section Break) field in DocType 'Cit Church'
@@ -12522,6 +12678,9 @@ msgstr "无法从Free Use Bible API下载{0}"
 
 msgid "Could not email System Managers that an AI app was connected"
 msgstr "无法通过邮件通知系统管理员已有AI应用连接"
+
+msgid "Could not email the approvers of a connected site"
+msgstr "无法向已连接网站的审批人发送邮件"
 
 #, python-brace-format
 msgid "Could not email the registrant of {0}"
@@ -13955,6 +14114,10 @@ msgstr "错误"
 msgid "Established {0}"
 msgstr "创立于{0}年"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older."
+msgstr "EvangelizeIT 是一个配套应用，帮助会友向朋友传福音。连接到 Churchit 后，它会把每位希望有人联系的朋友作为联络卡交给您的教会，默认在认识这位朋友的会友完成第一次联系之后。<b>您是如何得知我们的？</b>一栏以 \"EvangelizeIT:\" 开头，并写出朋友回复时所在的页面。<b>回复编号</b>把联络卡与 EvangelizeIT 中的回复对应起来，因此一条回复绝不会生成两张卡。EvangelizeIT 只发送 18 岁及以上的人。"
+
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
 #. Label of the event_section (Section Break) field in DocType 'Cit Event
@@ -14985,6 +15148,13 @@ msgstr "朋友"
 msgid "From"
 msgstr "从"
 
+#. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
+msgid "From Connected Site"
+msgstr "来自已连接网站"
+
+msgid "From Connected Site cannot be changed."
+msgstr "“来自已连接网站”无法更改。"
+
 #. Label of the from_date (Date) field in DocType 'Cit Giving Statement'
 #. Label of the from_date (Date) field in DocType 'Cit Ministry Team Block'
 msgid "From Date"
@@ -15885,6 +16055,10 @@ msgstr "您是如何得知我们的？"
 msgid "How Tags Print"
 msgstr "标签打印方式"
 
+#. Label of the consent_method (Select) field in DocType 'Cit Connection Card'
+msgid "How They Agreed"
+msgstr "同意方式"
+
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
 msgid "How They Heard"
 msgstr "得知途径"
@@ -15905,6 +16079,11 @@ msgstr "两个人员的相似程度，从0到100。"
 #. People Settings'
 msgid "How alike two people must be, from 0 to 100, before Churchit warns that a new person may already exist or lists them as a possible duplicate."
 msgstr "两个人员相似到什么程度（0到100）时，Churchit会提醒新人员可能已经存在，或将其列为疑似重复。"
+
+#. Description of the 'Consent' (Section Break) field in DocType 'Cit
+#. Connection Card'
+msgid "How and when the person agreed to be contacted. Each value is set once."
+msgstr "此人如何以及何时同意被联系。每个值只能设置一次。"
 
 msgid "How can we help?"
 msgstr "我们可以如何帮助您？"
@@ -15999,11 +16178,17 @@ msgstr "我会参加"
 msgid "I can't this time"
 msgstr "这次不行"
 
+msgid "I have a question"
+msgstr "我有一个问题"
+
 msgid "I have stored up your word in my heart."
 msgstr "我将你的话藏在心里。"
 
 msgid "I prayed"
 msgstr "我已代祷"
+
+msgid "I trusted Christ"
+msgstr "我已信靠基督"
 
 msgid "I was not there"
 msgstr "我没有出席"
@@ -16043,6 +16228,12 @@ msgstr "Zebra打印机的IP地址或主机名（见打印机的网络配置标�
 msgid "IV"
 msgstr "IV"
 
+msgid "Ibt.Church"
+msgstr "把要求联系的人的回复发给本教会。如果您管理本教会网站，这也会批准该应用。"
+
+msgid "Ibt.Member"
+msgstr "查看您是否年满 18 岁、您所属的教会，以及您可以查看哪些教会的回复。您账号中的其他内容一概不看。"
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Rock RMS Import'
 msgid "Id"
 msgstr "Id"
@@ -16055,6 +16246,10 @@ msgstr "如果您的门户菜单中没有<b>预订房间</b>，请打开<b>门�
 msgid "If Churchit can't tell, for example for a nephew under 18 or a member with no birth date, it leaves the role blank for you to set by hand. It never changes a role that someone set. If you link a spouse after the family has a Primary Contact, check the spouse's role. Churchit may have set Other Adult, in which case set Adult by hand. The role also sets the person's Life Stage."
 msgstr "如果Churchit无法判断，例如18岁以下的侄子或外甥，或者没有出生日期的成员，它会把角色留空：请手动设置。Churchit从不更改有人设置过的角色。如果您在家庭已有主要联系人之后才关联配偶，请检查配偶的角色：Churchit可能已将其设为“其他成人”，请手动改为“成人”。角色还会设置该人员的人生阶段。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
+msgstr "当 EvangelizeIT 位于另一个网站时，<b>来自已连接网站</b>会显示是哪个网站发送了该卡。请参阅“已连接网站”。"
+
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "如果某个预订与同一房间的另一预订冲突，除非两者都勾选了“可共用房间”，或您勾选了“仍然申请”，否则无法保存。如果房间设有问题，会在对话框中打开，回答保存在<b>答案</b>中。<br><br><b>请选择房间以继续。</b>"
@@ -16062,6 +16257,10 @@ msgstr "如果某个预订与同一房间的另一预订冲突，除非两者都
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "分堂如果把<b>法定名称</b>、<b>税号</b>、<b>默认圣经译本</b>或<b>网站</b>留空，就会使用其母会的设置。当主教会是开具收据的注册慈善机构时，请在分堂上把法定名称和税号留空。分堂打印的任何内容上的名称、地址和联系信息行始终是分堂自己的。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet."
+msgstr "朋友撤回回复时，Churchit 只撤回该卡给出的同意，即通过电子邮件、短信或两者接收“教会消息”的同意。此人的其他同意保持不变。Churchit 还会关闭该卡启动的跟进卡。Churchit 尚未处理的卡会被删除。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -16267,6 +16466,10 @@ msgstr "如果您的教会自己复制了Donation Acknowledgment通知，请在�
 #. Description of a step in the Form Tour 'Email Account Setup'
 msgid "If your provider is in the list, pick it here (e.g. <b>GMail</b> for Gmail and Google Workspace) and the server settings on the <b>Outgoing</b> tab fill in for you. For any other provider, leave this empty and type the server settings on the <b>Outgoing</b> tab. If a System Manager has set up an Email Domain for your address, leave this empty and pick it under <b>Domain</b> instead."
 msgstr "如果列表中有您的服务商，请在此选择（例如 Gmail 和 Google Workspace 选 <b>GMail</b>），<b>Outgoing</b> 标签页上的服务器设置会自动填好。其他服务商请将此项留空，并在 <b>Outgoing</b> 标签页手动输入服务器设置。如果系统管理员已为您的地址设置了收/发邮件服务器信息，请将此项留空，改在<b>行业</b>中选择。"
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "If your site has another app that the member can open, the menu shows it under <b>Elsewhere</b>. If a row in the Portal Settings menu already opens that app, it shows only once, as that row."
+msgstr "当您的网站上有会友可以打开的其他应用时，菜单会在<b>其他位置</b>下显示它。当门户网站设置菜单中的某一行打开该应用时，菜单只以该行显示该应用一次。"
 
 #. Label of the image (Attach Image) field in DocType 'Cit Church'
 #. Label of the image (Attach Image) field in DocType 'Cit Asset'
@@ -17318,6 +17521,11 @@ msgstr "关联聚会"
 msgid "Linked Event"
 msgstr "关联聚会"
 
+#. Label of the linked_on (Datetime) field in DocType 'Cit Connected Site
+#. Member'
+msgid "Linked On"
+msgstr "关联时间"
+
 #. Label of the section_break_kwag (Section Break) field in DocType 'Cit Task'
 msgid "Linked Records"
 msgstr "关联记录"
@@ -17834,6 +18042,10 @@ msgstr "会友人口统计"
 msgid "Member Directory"
 msgstr "会友通讯录"
 
+#. Label of the member_key (Data) field in DocType 'Cit Connected Site Member'
+msgid "Member Key"
+msgstr "会友密钥"
+
 #. Label of a standard navbar item
 #. Type: Route
 #. Option for the 'How' (Select) field in DocType 'Cit Communication Consent'
@@ -17912,6 +18124,10 @@ msgstr "会友在会友门户的<b>预订房间</b>页面申请房间（地址�
 #. Label of a Sidebar Item
 msgid "Members by Last Visit"
 msgstr "按最近到访排序的会友"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
+msgstr "会友也可以把自己的账号关联到该应用。这样应用就能知道他们所属的教会、他们是否年满 18 岁，以及他们可以阅读哪些教会的卡片。它还可以查看自己发送的卡片是否已处理。它看不到您人员的其他任何信息。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Members can ask for help on the <b>Benevolence Requests</b> page of the member portal. They click <b>Ask for help</b>, choose who the help is for, and type the amount and the need. The page lists their requests with the status of each. They can change or delete a request only while it's Pending, and they can add a comment that the care team sees."
@@ -19328,6 +19544,10 @@ msgstr "发送人数"
 msgid "Numbers every page except the cover."
 msgstr "除封面外，每一页都编页码。"
 
+#. Label of the oauth_client (Link) field in DocType 'Cit Connected Site'
+msgid "OAuth Client"
+msgstr "OAuth客户端"
+
 msgid "Occurrence deleted"
 msgstr "已删除该场聚会"
 
@@ -19404,6 +19624,11 @@ msgstr "在电脑上，菜单是左侧的一栏。在手机上，底部有五个
 #. Paragraph text in the Manual: Missions Workspace
 msgid "On a new site, the setup wizard has a <b>Missionaries You Support</b> step. Each row with a name there becomes an Active missionary with its agency, country and email. The website won't show any of them until you tick <b>Publish</b> on each one. In that step, tick <b>Sensitive</b> for a missionary who serves where it's unsafe to be named."
 msgstr "新站点的设置向导有<b>您支持的宣教士</b>步骤。该步骤中每个填了姓名的行都会成为一位活跃的宣教士，带有其差会、国家和邮箱。在您逐个勾选<b>发布</b>之前，网站不会显示其中任何一位。对于在不安全的地方服事而不宜公开姓名的宣教士，请勾选<b>敏感</b>。"
+
+#. Description of the 'How They Agreed' (Select) field in DocType 'Cit
+#. Connection Card'
+msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
+msgstr "在网页上（网页表单）、在纸上，或告诉某人。留空则为网页表单。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -19693,6 +19918,9 @@ msgstr "只有教会管理员、教会人员编辑和教会签到用户可以看
 msgid "Only Church Pastoral Care, Church Manager and System Manager users can open a counseling case. Other staff and members can't read it unless a manager shares it with them. Name the counselor so the users who can open the case know who leads it."
 msgstr "只有教会牧养关怀、教会管理员和系统管理员用户可以建立辅导个案。其他同工和会友无法查看，除非管理员分享给他们。请填写辅导员，让能打开个案的用户知道由谁负责。"
 
+msgid "Only Churches and Cards a Day of a connected site can change by hand."
+msgstr "已连接网站只有“教会”和“每日卡片数”可以手动更改。"
+
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Choosing another status removes the spouse from both people, but the Wedding life event stays."
 msgstr "只有已婚和丧偶的人员才有配偶和结婚纪念日。选择其他状态会从双方移除配偶。结婚人生大事会保留。"
@@ -19770,11 +19998,17 @@ msgstr "只有系统管理员或管理所有教会的教会管理员可以从“
 msgid "Only a System Manager or a Church Manager of every church can turn AI on."
 msgstr "只有系统管理员或管理所有教会的教会管理员可以开启AI。"
 
+msgid "Only a System Manager, or a Church Manager who can see every church, can do this."
+msgstr "只有系统管理员，或能查看所有教会的教会管理员可以执行此操作。"
+
 msgid "Only a checked out booking that is not returned can be checked in."
 msgstr "只有已借出且尚未归还的预订可以签到归还。"
 
 msgid "Only a child checked in today with this code can be released."
 msgstr "只有今天用此代码签到的孩子才能交接。"
+
+msgid "Only a connected site can use this scope."
+msgstr "只有已连接网站可以使用此授权范围。"
 
 msgid "Only a group assignment sets the group."
 msgstr "只有分配给小组时才能设置小组。"
@@ -21008,6 +21242,9 @@ msgstr "请登录后奉献。"
 msgid "Please log in to pray."
 msgstr "请登录后再祷告。"
 
+msgid "Please pray for me"
+msgstr "请为我祷告"
+
 msgid "Please provide your name and email."
 msgstr "请提供您的姓名和邮箱。"
 
@@ -21026,6 +21263,9 @@ msgstr "请指定讲道名称"
 #, python-brace-format
 msgid "Please type <code>{0}</code> exactly to confirm."
 msgstr "请准确输入<code>{0}</code>以确认。"
+
+msgid "Please visit me"
+msgstr "请来探访我"
 
 msgid "Pledge"
 msgstr "认献"
@@ -22108,6 +22348,9 @@ msgstr "请在支付服务商处为这笔付款退款，然后点击<b>操作</b
 msgid "Refunded"
 msgstr "已退款"
 
+msgid "Refuse"
+msgstr "拒绝"
+
 #. Description of the 'Limited' (Check) field in DocType 'Cit Event Sign-Up
 #. Item'
 msgid "Refuse a sign-up that brings more than the quantity still needed."
@@ -22123,11 +22366,23 @@ msgstr "拒绝添加缺少审查的人员，而不只是显示警告。"
 msgid "Refuse to assign someone without the checks, instead of only warning."
 msgstr "拒绝安排缺少审查的人员，而不只是警告。"
 
+#, python-brace-format
+msgid "Refuse {0}? It cannot connect until you approve it."
+msgstr "拒绝{0}吗？在您批准之前，它无法连接。"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Refused"
+msgstr "已拒绝"
+
 msgid "Refused by Churchit's input checks, with no model"
 msgstr "被Churchit的输入检查拒绝，未使用模型"
 
 msgid "Register"
 msgstr "报名"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Registered"
+msgstr "已注册"
 
 #. Label of the registrant_name (Data) field in DocType 'Cit Event Sign-Up'
 msgid "Registrant Name"
@@ -22384,9 +22639,22 @@ msgstr "由{0}接替"
 msgid "Replaces"
 msgstr "接替对象"
 
+#. Label of the replies_section (Section Break) field in DocType 'Cit Connected
+#. Site'
+msgid "Replies"
+msgstr "回复"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Replies to texts go to your text provider, not to Churchit, so use a provider that handles STOP replies itself. Twilio does this for numbers in the US and Canada. To change its keywords and reply, put the number in a Twilio Messaging Service, turn on Advanced Opt-Out and send your texts with that Messaging Service."
 msgstr "Churchit不接收短信回复：回复由您的短信服务商接收。请使用能自行处理STOP回复的服务商。Twilio对美国和加拿大的号码会这样处理。要更改其关键词和自动回复，请把号码放入Twilio Messaging Service，开启Advanced Opt-Out，并通过该Messaging Service发送短信。"
+
+#. Label of the reference (Data) field in DocType 'Cit Connection Card'
+msgid "Reply ID"
+msgstr "回复编号"
+
+#, python-brace-format
+msgid "Reply: {0}"
+msgstr "回复：{0}"
 
 #. Label of the report (Attach) field in DocType 'Cit Background Check'
 msgid "Report"
@@ -24050,6 +24318,10 @@ msgstr "开始日期"
 msgid "Since a Frappe 16 update in October 2026, Frappe turns on AI access (MCP) for every site. Churchit turned it off on this site and keeps it off until you turn on AI in Church AI Settings."
 msgstr "自2026年10月的一次Frappe 16更新起，Frappe会为每个站点开启AI访问（MCP）。Churchit已在此站点关闭它，并会保持关闭，直到您在教会AI设置中开启AI。"
 
+#. Label of the site_key (Password) field in DocType 'Cit Connected Site'
+msgid "Site Key"
+msgstr "网站密钥"
+
 #. Label of the skill (Link) field in DocType 'Cit Person Skill'
 #. Label of the skill_name (Data) field in DocType 'Cit Skill'
 #. Option for the 'Category' (Select) field in DocType 'Cit Skill'
@@ -24147,6 +24419,10 @@ msgstr "部分聚会仅向已登录的会友开放。"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Some mail apps, such as Apple Mail, load every email when it arrives, so a copy can show Read even though nobody opened it. If you don't want this tracking, untick Track Email Status. If you keep it, mention it in the church's privacy notice."
 msgstr "有些邮件应用（例如Apple Mail）会在每封邮件到达时就加载它，因此即使没有人打开，副本也可能显示“已读”。要停止这种跟踪，请取消勾选“跟踪电子邮件状态”。如果保留它，请在教会的隐私声明中说明。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Some of these cards have no last name. Churchit never links a card like that to someone in People. It adds a new Visitor instead, and the follow-up card asks you to get the last name."
+msgstr "来自 EvangelizeIT 的卡可以没有姓氏。此时 Churchit 绝不会把卡关联到人员中的任何人：它会添加一位新的来访者，跟进卡会请您询问姓氏。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Some organizations have more than one congregation: a main church with branch or satellite churches, or several campuses. Churchit can keep them all in one site. Each church then has its own people, events, giving and settings, and each church's staff see only their own church's records, unless something is shared. People and families are the exception: by default every church can look them up (see One people directory)."
@@ -24299,6 +24575,9 @@ msgstr "阶段"
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
 msgid "Start"
 msgstr "开始"
+
+msgid "Start Again"
+msgstr "重新启用"
 
 #. Label of the start_date (Date) field in DocType 'Cit Budget'
 #. Label of the start_date (Date) field in DocType 'Cit Fund'
@@ -24461,6 +24740,9 @@ msgstr "已完成步骤"
 msgid "Still to give"
 msgstr "尚待奉献"
 
+msgid "Stop"
+msgstr "停止"
+
 #, python-brace-format
 msgid "Stop all emails from {0} to {1}?"
 msgstr "停止{0}向{1}发送所有邮件吗？"
@@ -24471,6 +24753,18 @@ msgstr "停用此链接并生成新链接"
 #, python-brace-format
 msgid "Stop {0} emails from {1} to {2}?"
 msgstr "停止{1}向{2}发送{0}邮件吗？"
+
+#, python-brace-format
+msgid "Stop {0}? It cannot send new replies or see member details. Churchit still takes back a reply that a friend withdraws."
+msgstr "停止{0}吗？它将无法发送新回复，也无法查看会友详细信息。当朋友撤回回复时，Churchit 仍会撤回。"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Stopped"
+msgstr "已停止"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Stopped by the app"
+msgstr "已被应用停止"
 
 #. Label of the streamed (Check) field in DocType 'Cit Event'
 msgid "Streamed"
@@ -24685,6 +24979,11 @@ msgstr "按种类的名牌格式"
 #. Description of a step in the Form Tour 'Prayer'
 msgid "Tag the prayer with topics to group and report on what the congregation is praying about."
 msgstr "为代祷事项添加主题标签，便于分组并了解会众正在为何事祷告。"
+
+#. Label of the allow_connected_sites (Check) field in DocType 'Cit People
+#. Settings'
+msgid "Take Connections from Apps on Other Sites"
+msgstr "接受其他网站应用的连接"
 
 msgid "Take attendance"
 msgstr "点名"
@@ -24991,6 +25290,10 @@ msgstr "<b>通讯</b>工作区有两个快捷方式：<b>定时邮件</b>（等�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
 msgstr "<b>已连接的AI应用</b>报表（设置侧边栏，模块设置）列出每个具有有效连接的人员和应用：何时连接、其令牌最后一次刷新的时间，以及它持有多少个有效令牌。它从不显示令牌。要让某个应用退出登录，请使用通知中的链接，或打开<b>OAuth的承载令牌</b>，按人员和应用过滤，然后删除这些令牌，或把它们的状态设为“撤销”。人员也可以在自己的“第三方应用”页面上撤销应用。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The <b>Consent</b> section shows how the friend agreed to be contacted. <b>How They Agreed</b> is Web Form if they agreed on the page, or Verbal if they told a member. <b>Agreed On</b> is when they agreed, and <b>Wording</b> is the text they saw. If they also asked for church news, Churchit records their yes to Church News with the same details. Nobody can change these after the card is saved."
+msgstr "卡片的<b>同意</b>部分显示朋友如何同意被联系。朋友在网页上同意时，<b>同意方式</b>为网页表单；朋友告诉会友时，为口头。<b>同意时间</b>是朋友同意的时间，<b>措辞</b>是朋友看到的同意文字。朋友要求接收教会消息时，Churchit 会用这些值记录对教会消息的同意。卡片保存后，任何人都不能更改这些值。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. Messages from the contact form go to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that's empty."
@@ -25322,6 +25625,10 @@ msgstr "户主成为主要联系人。“孩子”对应“孩子”，“配偶
 msgid "The Household Primary Contact becomes the family's Primary Contact. Anyone with Child set becomes a Child, and everyone else an Adult."
 msgstr "家庭主要联系人成为该家庭的主要联系人。标记为孩子的人员为“孩子”，其他人为“成人”。"
 
+#. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
+msgid "The ID of the reply in another app, such as EvangelizeIT, that sent this card."
+msgstr "发送此卡的其他应用（例如 EvangelizeIT）中的回复编号。"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "人员工作区上的“可能不活跃的人员”和“首次来访者”卡片统计您教会中在这些列表上的人数。"
@@ -25528,12 +25835,21 @@ msgstr "回答中省略了{0}。"
 msgid "The answers could not be read."
 msgstr "无法读取答案。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The app can also end the connection itself. The site then shows <b>Stopped by the app</b>, and the people who can approve it get a notice."
+msgstr "应用也可以自行结束连接。此时网站会显示<b>已被应用停止</b>，可以批准它的人会收到通知。"
+
 msgid "The app chose this name. Revoke it by deleting its tokens."
 msgstr "此名称由应用自己选定。删除它的令牌即可撤销它。"
 
 #. Description of a step in the Form Tour 'Website Settings'
 msgid "The app installs a theme named <b>Churchit</b> and selects it here. Switching to Standard drops the church styling, so change it only if you have built your own theme."
 msgstr "应用会安装名为 <b>Churchit</b> 的主题并在此选中。切换到“标准”会去掉教会样式，因此只有在您自己制作了主题时才更改。"
+
+#. Description of the 'From Connected Site' (Link) field in DocType 'Cit
+#. Connection Card'
+msgid "The app on another website that sent this card."
+msgstr "发送此卡的另一个网站上的应用。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
@@ -25572,6 +25888,12 @@ msgstr "会友在个人资料页面上填写的出生日期。保存后会记录
 #. Paragraph text in the Manual: People Workspace
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "<b>我想要</b>下面的勾选框来自联络卡兴趣列表，默认有：加入小组、在团队中服事、了解得救、了解受洗、了解会籍和与牧师交谈。您可以重命名、删除或添加自己的选项。要在访客勾选某一项时启动跟进流程，请在该流程中添加带有此兴趣的“联络卡”触发条件。"
+
+msgid "The call is not valid."
+msgstr "该调用无效。"
+
+msgid "The card has no last name. Ask for it."
+msgstr "此卡没有姓氏。请询问姓氏。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
@@ -25631,6 +25953,9 @@ msgstr "受限制人员不得接走的孩子。"
 msgid "The church describes the gift but doesn't put a value on it, so a non-cash row can't have an amount. The giver's statement shows the description instead. Non-cash gifts don't change fund balances, collection totals or the giving reports. You can mark another Payment Type as non-cash on its form."
 msgstr "教会只描述这笔奉献款，不为其估价，所以非现金行不能有金额。奉献者的明细显示描述而不是金额。非现金奉献款不会改变基金余额、奉献批次合计或奉献报表。您可以在其他付款方式的表单上将其标为非现金。"
 
+msgid "The church did not approve this app."
+msgstr "教会未批准此应用。"
+
 msgid "The church does not use AI now. Your choice applies if the church turns AI on."
 msgstr "教会目前不使用AI。如果教会开启AI，您的选择将生效。"
 
@@ -25669,6 +25994,12 @@ msgstr "教会记录、信条及其经文出处。"
 msgid "The church shares a bulletin here after each service."
 msgstr "每次崇拜聚会后，教会会在这里分享周报。"
 
+msgid "The church site did not take this reply."
+msgstr "教会网站未接收这条回复。"
+
+msgid "The church stopped this app."
+msgstr "教会已停止此应用。"
+
 #. Description of the 'Shared By' (Link) field in DocType 'Cit Question Set'
 msgid "The church that shared these questions. If sharing stops, they go back to it."
 msgstr "共享这些问题的教会。停止共享后，问题会归还给该教会。"
@@ -25696,6 +26027,11 @@ msgstr "教会目前使用AI。"
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "教会的系统可以使用AI协助同工：简报、备注草稿、报表说明，以及对新请求的建议。"
 
+#. Description of the 'Churches' (Table MultiSelect) field in DocType 'Cit
+#. Connected Site'
+msgid "The churches that can get replies from this app."
+msgstr "可以从此应用接收回复的教会。"
+
 #. Description of a step in the Form Tour 'Check-In Settings'
 msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
 msgstr "一次一起签到的所有人共用同一个安全码，因此兄弟姐妹会出现在同一张接领标签上，而不是每人一张。"
@@ -25711,6 +26047,14 @@ msgstr "该奉献批次行没有关联人员，所以这笔付款不会出现在
 #. Case'
 msgid "The concern, in a few factual words."
 msgstr "用几句话如实写下所关切的事。"
+
+#. Description of the 'Wording' (Small Text) field in DocType 'Cit Connection
+#. Card'
+msgid "The consent text that the person agreed to, as the page or the card showed it."
+msgstr "此人所同意的同意文字，与网页或卡片上显示的一致。"
+
+msgid "The contact has no reference."
+msgstr "该联系信息没有参考编号。"
 
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
@@ -25863,6 +26207,10 @@ msgstr "该字段为空。请先写一些文字，或选择“撰写”。"
 #. Paragraph text in the Manual: People Workspace
 msgid "The field shows on the Church Fields tab, and you can filter lists on it. If a later update moves fields on the form, open Customize Form, choose Person or Family and click <b>Actions</b>, then <b>Reset Layout</b>. Your fields stay. Never use Reset All Customizations, because it deletes them."
 msgstr "该字段显示在“教会字段”标签页上，您可以按它过滤列表。如果以后的更新移动了表单上的字段，请打开定制表单，选择人员或家庭，点击<b>操作</b>，然后点击<b>重置</b>。您的字段会保留。切勿使用“恢复标准设置”，它会删除这些字段。"
+
+#, python-brace-format
+msgid "The field {0} is not valid."
+msgstr "字段{0}无效。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The figures update soon after a record is saved, and again every night. They count records from the person's own church and shared records."
@@ -26167,6 +26515,10 @@ msgstr "模型检查失败"
 msgid "The model check failed. Ask your administrator to read the Error Log."
 msgstr "模型检查失败。请让您的管理员查看错误日志。"
 
+#. Description of the 'Cards a Day' (Int) field in DocType 'Cit Connected Site'
+msgid "The most Connection Cards that this app can make in one day."
+msgstr "此应用一天最多可创建的联络卡数量。"
+
 #. Description of the 'Capacity' (Int) field in DocType 'Cit Event Sign-Up
 #. Selection'
 msgid "The most attendees who can choose this. 0 means no limit."
@@ -26420,6 +26772,10 @@ msgstr "与这张联络卡匹配的人员，或为它添加的来访者。Church
 msgid "The person this statement is addressed to."
 msgstr "此明细的收件人。"
 
+#, python-brace-format
+msgid "The person withdrew the reply that made Connection Card {0}."
+msgstr "此人撤回了生成联络卡 {0} 的回复。"
+
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
 msgstr "此人员在Breeze中的状态，例如Member（会友）或Visitor（来访者）。请把Churchit不认识的每种状态映射到一种会籍。"
@@ -26565,6 +26921,9 @@ msgstr "该报表列出至少完成了一个步骤的每位在世人员，每个
 msgid "The request for {0} will be removed."
 msgstr "为{0}提交的申请将被删除。"
 
+msgid "The return address of the app is not valid."
+msgstr "应用的返回地址无效。"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The reviewer must be an enabled staff user who may read that church's prayer requests, care requests and follow-up cards, such as a Church Pastoral Care user. A church with no reviewer gets no suggestions. A Church Manager who is limited to some churches cannot turn suggestions on or change the reviewers. Prayer and care suggestions need a private model (Zero retention or Local)."
 msgstr "审核人必须是已启用的同工用户，并且可以读取该教会的代祷事项、关怀请求和跟进卡，例如教会牧养关怀用户。没有审核人的教会不会收到建议。只能管理部分教会的教会管理员不能开启建议，也不能更改审核人。代祷和关怀建议需要私密模型（零留存或本地）。"
@@ -26625,6 +26984,12 @@ msgstr "上面的设置适用于每个教会。在这里添加一行，可以更
 #. 'Cit Bulletin Settings'
 msgid "The settings above apply to every church. Church Roles are shared, but each church prints its own people."
 msgstr "以上设置适用于所有教会。教会职称是共享的，但每个教会打印自己的人员。"
+
+msgid "The signature of the call is not valid."
+msgstr "该调用的签名无效。"
+
+msgid "The site key of a connected site cannot change."
+msgstr "已连接网站的网站密钥无法更改。"
 
 #. Description of a step in the Form Tour 'Website Settings'
 msgid "The small icon browsers show on a tab and in bookmarks. When a member installs the site on their phone, the icons come with the app, not from here."
@@ -26982,12 +27347,21 @@ msgstr "需要完成的事情（类似清单或待办列表）"
 msgid "Third"
 msgstr "第三"
 
+msgid "This account cannot connect an app."
+msgstr "此账号不能连接应用。"
+
 msgid "This alms request already has an expense."
 msgstr "此救济申请已有支出。"
 
 #, python-brace-format
 msgid "This app can now see and change what {0} can see and change. If you did not expect this, revoke it: {1}."
 msgstr "此应用现在可以查看和更改{0}能查看和更改的内容。如果这不在您的预料之中，请撤销它：{1}。"
+
+msgid "This app cannot send replies to this church."
+msgstr "此应用不能向该教会发送回复。"
+
+msgid "This app has reached its limit of replies for today."
+msgstr "此应用今天的回复数量已达上限。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "This asks everyone for a code, including members. To ask only staff, open the All role and untick <b>Two Factor Authentication</b>, then tick it on the Church Staff, Church Manager, Church Check-In and Church Follow-up roles."
@@ -27056,6 +27430,15 @@ msgstr "这个孩子的父母在不到2分钟前已被呼叫。"
 
 msgid "This church is published to the public website"
 msgstr "此教会已发布到公开网站"
+
+msgid "This church site does not know this app."
+msgstr "本教会网站不认识此应用。"
+
+msgid "This church site does not know this connected app."
+msgstr "本教会网站不认识此已连接应用。"
+
+msgid "This church site does not take connections from apps now."
+msgstr "本教会网站目前不接受应用的连接。"
 
 msgid "This code is not from a contact verification card."
 msgstr "这个代码不是来自联系信息核对卡。"
@@ -27328,6 +27711,9 @@ msgstr "此讲道不可用。"
 
 msgid "This sermon is published to the public website"
 msgstr "这篇讲道已发布到公开网站"
+
+msgid "This sign-in cannot connect an app."
+msgstr "此登录方式不能连接应用。"
 
 msgid "This sign-up cannot be changed here"
 msgstr "此报名不能在这里更改"
@@ -27741,6 +28127,10 @@ msgstr "要更改地址，请告诉教会办公室。"
 msgid "To check a number, compare it with the list that its link opens. If you want the note only in the bell, untick Weekly AI Note under Email me for these notification types in your Notification Settings. You won't get a note while AI is off, or when all your churches keep away from AI."
 msgstr "请把每个数字与其链接打开的列表进行核对。如果只想在通知铃铛中收到简报，请在您的通知设置中，在“Email me for these notification types”下取消勾选“每周AI简报”。AI关闭时，或您的所有教会都不让AI处理时，您不会收到简报。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To close Churchit to every app on another website, turn off <b>Take Connections from Apps on Other Sites</b> in <b>People Settings</b>."
+msgstr "要让 Churchit 对其他网站上的所有应用关闭，请在<b>人员设置</b>中关闭<b>接受其他网站应用的连接</b>。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "To email a receipt to each giver when a collection is submitted, tick <b>Email Receipts</b> on the Messages tab of <b>Giving Settings</b>. Each giver with an email address then gets one email with their amount. This is off on a new site, and while it's off, a submitted collection shows a note that givers get no receipt."
 msgstr "若要在提交奉献批次时给每位奉献者发送收据邮件，请在<b>奉献设置</b>的消息标签页上勾选<b>邮件发送收据</b>。每位有邮箱地址的奉献者会收到一封邮件，其中有其奉献金额。新网站上此项默认关闭，此时已提交的奉献批次会显示一条提示，说明奉献者不会收到收据。"
@@ -27903,6 +28293,9 @@ msgstr "要把它用作智能名单，请打开右上角的菜单，点击<b>保
 
 msgid "Today"
 msgstr "今天"
+
+msgid "Too many apps wait for approval. Please try again later."
+msgstr "等待批准的应用过多。请稍后再试。"
 
 #. Label of the topic (Dynamic Link) field in DocType 'Cit Prayer Topic'
 msgid "Topic"
@@ -29729,6 +30122,11 @@ msgstr "见证人"
 msgid "Word Mistakes"
 msgstr "逐词错误"
 
+#. Label of the consent_wording (Small Text) field in DocType 'Cit Connection
+#. Card'
+msgid "Wording"
+msgstr "措辞"
+
 #. Label of the church_wording (Table) field in DocType 'Cit Giving Settings'
 msgid "Wording Per Church"
 msgstr "各教会措辞"
@@ -30791,6 +31189,14 @@ msgid "{0} apply to every church. Only someone who works across every church can
 msgstr "{0}适用于所有教会。只有负责所有教会的人员才能更改。"
 
 #, python-brace-format
+msgid "{0} approved {1} when they signed in. You can stop it in {2}."
+msgstr "{0}在登录时批准了{1}。您可以在{2}中停止它。"
+
+#, python-brace-format
+msgid "{0} asks to connect to your church site"
+msgstr "{0}申请连接到您的教会网站"
+
+#, python-brace-format
 msgid "{0} assigned, {1} already had it."
 msgstr "已分配{0}人，{1}人已有该经文。"
 
@@ -31005,6 +31411,10 @@ msgstr "{0}将一个应用连接到了您的教会站点"
 #, python-brace-format
 msgid "{0} connected an app, perhaps an AI app such as Claude or ChatGPT, to this site."
 msgstr "{0}将一个应用（可能是Claude或ChatGPT等AI应用）连接到了此站点。"
+
+#, python-brace-format
+msgid "{0} connected {1} to your church site"
+msgstr "{0}已将{1}连接到您的教会网站"
 
 #, python-brace-format
 msgid "{0} created, {1} rebuilt."
@@ -31575,6 +31985,10 @@ msgid "{0} statements that no giver needs any more were deleted."
 msgstr "已删除{0}份不再需要的明细。"
 
 #, python-brace-format
+msgid "{0} stopped its connection"
+msgstr "{0}停止了连接"
+
+#, python-brace-format
 msgid "{0} to {1}"
 msgstr "{0}到{1}"
 
@@ -31621,6 +32035,10 @@ msgstr "{0}将不再收到{1}的邮件。"
 #, python-brace-format
 msgid "{0} will no longer receive {1} emails from {2}."
 msgstr "{0}将不再收到{2}的{1}邮件。"
+
+#, python-brace-format
+msgid "{0} will send no more replies. Churchit still takes back a reply that a friend withdraws."
+msgstr "{0}将不再发送回复。当朋友撤回回复时，Churchit 仍会撤回。"
 
 #, python-brace-format
 msgid "{0} works in {1}, not in {2}. Linking it to this person does not change that."
@@ -31758,6 +32176,10 @@ msgstr "{0}：{1}（{2}）"
 #, python-brace-format
 msgid "{0}: {1} is longer than {2} characters."
 msgstr "{0}：{1}超过{2}个字符。"
+
+#, python-brace-format
+msgid "{1} signed in on {0} and asked to connect it. Approve or refuse it in {2}."
+msgstr "{1}在{0}上登录并申请连接它。请在{2}中批准或拒绝。"
 
 #, python-brace-format, python-format
 msgid "{{ first_name }}, a reminder: you serve as {{ position }} at {{ event }} on {{ date }}{% if time %} at {{ time }}{% endif %}. If you cannot come, answer here: {{ response_link }}"

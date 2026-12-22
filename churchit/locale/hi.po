@@ -2827,6 +2827,10 @@ msgstr "1. Rock में <b>Tools</b> खोलें, फिर <b>Reports</b>
 msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
 msgstr "1. दान विवरण-पत्र की सूची में <b>विवरण-पत्र ईमेल करें</b> पर क्लिक करें।<br>2. वही आरंभ तारीख और अंतिम तारीख डालें, और <b>ईमेल</b> पर क्लिक करें।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. In the People sidebar, open the Setup folder, then <b>Connected Sites</b>, and open the site.<br>2. Check <b>App</b>, <b>App Address</b> and <b>Asked By</b>. If you don't know the app or its address, click <b>Refuse</b>.<br>3. In <b>Churches</b>, remove any church that shouldn't get people from this app. <b>Cards a Day</b> is the most cards the app can send in one day.<br>4. Click <b>Approve</b>."
+msgstr "1. लोग साइडबार में, सेटअप फ़ोल्डर खोलें, फिर <b>जुड़ी हुई साइटें</b>, और साइट खोलें।<br>2. <b>ऐप</b>, <b>ऐप का पता</b> और <b>अनुरोधकर्ता</b> जाँचें। अगर आप ऐप या उसके पते को नहीं पहचानते, तो <b>अस्वीकार करें</b> पर क्लिक करें।<br>3. <b>चर्च</b> में, ऐसा हर चर्च हटा दें जिसे इस ऐप से लोग नहीं मिलने चाहिए। <b>प्रतिदिन कार्ड</b> वह अधिकतम संख्या है जितने कार्ड ऐप एक दिन में भेज सकता है।<br>4. <b>अनुमोदित करें</b> पर क्लिक करें।"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
 msgstr "1. साइड बार के सेटअप फ़ोल्डर में <b>डेटा आयात</b> पर क्लिक करें, फिर <b>डेटा आयात जोड़ें</b> पर। <b>दस्तावेज़ प्रकार</b> को <b>दान आयात</b> पर सेट करें और <b>नए रिकॉर्ड डालें</b> रहने दें।"
@@ -3651,6 +3655,10 @@ msgid "<b>Churches in the EU or the UK.</b> Church records can show religious be
 msgstr "<b>यूरोपीय संघ या यूके के चर्च।</b> चर्च के रिकॉर्ड धार्मिक विश्वास दिखा सकते हैं, जिसे कानून अतिरिक्त सावधानी से सुरक्षित करता है। व्यक्तिगत डेटा भेजने से पहले प्रदाता के DPA पर हस्ताक्षर करें, और अपने डेटा संरक्षण सलाहकार से पूछें कि क्या पहले आपको डेटा संरक्षण प्रभाव आकलन (DPIA) चाहिए।"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<b>Connected Site Members</b> lists the members who linked their account to an app. To end one member's link, delete their row. When a member's login is turned off, or their Person is set to Inactive or marked as deceased, the app drops the link by itself, usually within a day."
+msgstr "<b>जुड़ी साइट के सदस्य</b> उन सदस्यों की सूची है जिन्होंने अपना खाता किसी ऐप से जोड़ा है। किसी एक सदस्य का जोड़ खत्म करने के लिए उसकी पंक्ति हटाएँ। जब किसी सदस्य का लॉगिन बंद कर दिया जाता है, या उनके व्यक्ति रिकॉर्ड को निष्क्रिय या दिवंगत चिह्नित किया जाता है, तो ऐप खुद जोड़ हटा देता है, आम तौर पर एक दिन के अंदर।"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. If a member's own primary phone or email is different, it's shown under their name.<br>- <b>Addresses</b>: each family's primary address. If a member's own primary address is different, it's shown under their name."
 msgstr "<b>संपर्क विवरण</b> (शुरू में सब चालू)<br>- <b>फ़ोन नंबर</b> और <b>ईमेल</b>: हर परिवार का मुख्य फ़ोन और ईमेल, परिवार के घराने का फ़ोन और ईमेल से। अगर किसी सदस्य का अपना मुख्य फ़ोन या ईमेल अलग है, तो वह उनके नाम के नीचे दिखता है।<br>- <b>पते</b>: हर परिवार का मुख्य पता। अगर किसी सदस्य का अपना मुख्य पता अलग है, तो वह उनके नाम के नीचे दिखता है।"
 
@@ -4139,8 +4147,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=eb9ebb66\" alt=\"चर्च निर्देशिका के विकल्प, और पूर्वावलोकन जिसमें हर परिवार की फ़ोटो, सदस्यता, फ़ोन, ईमेल और पता है\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=b64cd1a6\" alt=\"चर्च निर्देशिका के विकल्प, और पूर्वावलोकन जिसमें हर परिवार की फ़ोटो, सदस्यता, फ़ोन, ईमेल और पता है\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=a18ed940\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=5c9e520e\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=a18ed940\" alt=\"प्रक्रिया किया गया परिचय कार्ड: अतिथि का नाम, ईमेल और फ़ोन, और उससे बना व्यक्ति\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=5c9e520e\" alt=\"प्रक्रिया किया गया परिचय कार्ड: अतिथि का नाम, ईमेल और फ़ोन, और उससे बना व्यक्ति\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"प्रक्रिया किया गया परिचय कार्ड: अतिथि का नाम, ईमेल और फ़ोन, और उससे बना व्यक्ति\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"प्रक्रिया किया गया परिचय कार्ड: अतिथि का नाम, ईमेल और फ़ोन, और उससे बना व्यक्ति\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=8e7aa638\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=d1992e1e\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
@@ -4506,6 +4514,10 @@ msgstr "<span class=\"h2\">🔔सूचनाएँ</span>"
 msgid "<span class=\"h2\">🔖Bible References</span>"
 msgstr "<span class=\"h2\">🔖बाइबल संदर्भ</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🔗Connected Sites</span>"
+msgstr "<span class=\"h2\">🔗जुड़ी हुई साइटें</span>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗रिकॉर्ड दूसरे सिस्टम को भेजें</span>"
@@ -4739,6 +4751,10 @@ msgstr "<span class=\"h3\">अनुमोदन</span>"
 msgid "<span class=\"h3\">Approve a request for the prayer list</span>"
 msgstr "<span class=\"h3\">प्रार्थना सूची के लिए निवेदन अनुमोदित करें</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Approve a site</span>"
+msgstr "<span class=\"h3\">साइट को अनुमोदित करना</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Arrangements and chord charts</span>"
 msgstr "<span class=\"h3\">संयोजन और कॉर्ड चार्ट</span>"
@@ -4822,6 +4838,10 @@ msgstr "<span class=\"h3\">स्वयंसेवकों के लिए �
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">क्षमता और प्रतीक्षा सूची</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
+msgstr "<span class=\"h3\">EvangelizeIT से आए कार्ड</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
@@ -5182,6 +5202,10 @@ msgstr "<span class=\"h3\">सदस्य QR कार्ड</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Member directory</span>"
 msgstr "<span class=\"h3\">सदस्य निर्देशिका</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Members who linked their account</span>"
+msgstr "<span class=\"h3\">जिन सदस्यों ने अपना खाता जोड़ा</span>"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Membership and Status</span>"
@@ -5587,6 +5611,10 @@ msgstr "<span class=\"h3\">स्थिति और कार्यवृत्
 msgid "<span class=\"h3\">Status</span>"
 msgstr "<span class=\"h3\">स्थिति</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Stop a site</span>"
+msgstr "<span class=\"h3\">साइट रोकना</span>"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Study with AI</span>"
 msgstr "<span class=\"h3\">एआई के साथ अध्ययन</span>"
@@ -5851,6 +5879,10 @@ msgstr "<span class=\"h4\"><b>वेबसाइट</b></span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
 msgstr "<span class=\"manual-callout manual-callout-caution\">चेक-आउट या पिकअप के बाद</span><br>जब किसी व्यक्ति को चेक-आउट किया जाता है या ले लिया जाता है, तो केवल फिर से छापने का बटन रहता है, और चेक-इन को पूर्ववत या हटाया नहीं जा सकता। चेक-इन को पूर्ववत करने या हटाने से कार्यक्रम की उपस्थिति से चेक-इन किया हुआ पंक्ति हट जाती है। इससे वे फ़ॉलो-अप कार्ड भी बंद हो जाते हैं जो उस चेक-इन से शुरू हुए थे।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">An app that asks for All</span><br>A real connection never asks for <b>All</b>. If the Allow screen says <b>All</b>, click <b>Deny</b>."
+msgstr "<span class=\"manual-callout manual-callout-caution\">सभी माँगने वाला ऐप</span><br>असली कनेक्शन कभी <b>सभी</b> नहीं माँगता। अगर अनुमति वाली स्क्रीन पर <b>सभी</b> लिखा हो, तो <b>नामंज़ूर करें</b> पर क्लिक करें।"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -6230,6 +6262,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">उदाहरण</s
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your church used Planning Center. You export the people as a CSV file, make a Data Import with the type Planning Center Import, and upload the file. The preview asks you to map the Name Prefix \"Mr.\" to Mr. After the import, 350 people and 140 families are in Churchit, and Possible Duplicates lists 4 pairs to check."
 msgstr "<span class=\"manual-callout manual-callout-note\">उदाहरण</span><br>आपका चर्च Planning Center का उपयोग करता था। आप लोगों को CSV फ़ाइल के रूप में निर्यात करते हैं, प्रकार Planning Center आयात के साथ डेटा आयात बनाते हैं, और फ़ाइल अपलोड करते हैं। पूर्वावलोकन आपसे नाम उपसर्ग \"Mr.\" को श्री से जोड़ने को कहता है। आयात के बाद, Churchit में 350 लोग और 140 परिवार हैं, और संभावित डुप्लिकेट जाँचने के लिए 4 जोड़ियाँ सूचीबद्ध करता है।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with EvangelizeIT, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens EvangelizeIT and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
+msgstr "<span class=\"manual-callout manual-callout-note\">उदाहरण</span><br>आपके सदस्य EvangelizeIT से सुसमाचार बाँटते हैं, जो <code>evangelize.example.org</code> पर चलता है। रूत, जो चर्च प्रबंधक हैं, EvangelizeIT खोलती हैं और आपके चर्च की वेबसाइट जोड़ती हैं। Churchit पूछता है कि क्या अनुमति दी जाए, वे <b>अनुमति दें</b> पर क्लिक करती हैं, और साइट अनुमोदित हो जाती है। जब किसी सदस्य का मित्र मुलाक़ात माँगता है, तो पहले सदस्य संपर्क करता है, और फिर मित्र का कार्ड <b>परिचय कार्ड</b> में दिखाई देता है।"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-tip\">Find a gift from its payment</span><br>To find a gift from its payment record, type the reference in the <b>Transaction Reference</b> filter of the Online Donations list."
 msgstr "<span class=\"manual-callout manual-callout-tip\">भुगतान से दान ढूँढें</span><br>किसी दान को उसके भुगतान रिकॉर्ड से ढूँढने के लिए ऑनलाइन दान सूची के <b>लेन-देन संदर्भ</b> फ़िल्टर में संदर्भ लिखें।"
@@ -6355,6 +6391,9 @@ msgstr "देखभाल अनुरोध दर्ज करता है �
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A Church Email sends one message to many people at once, by email or by text message. Each person gets their own copy, so no one sees the other addresses or numbers, and Churchit leaves out anyone who asked not to get this kind of message."
 msgstr "चर्च ईमेल एक साथ कई लोगों को एक संदेश भेजता है, ईमेल या टेक्स्ट संदेश से। हर व्यक्ति को अपनी प्रति मिलती है, इसलिए कोई दूसरे पते या नंबर नहीं देखता। Churchit उन लोगों को छोड़ देता है जिन्होंने इस तरह का संदेश न पाने को कहा है।"
+
+msgid "A Church Manager has not approved this app yet."
+msgstr "किसी चर्च प्रबंधक ने अभी तक इस ऐप को अनुमोदित नहीं किया है।"
 
 msgid "A Church Manager sends this message."
 msgstr "चर्च प्रबंधक यह संदेश भेजता है।"
@@ -6714,6 +6753,14 @@ msgstr "एक व्यक्ति के साथ परामर्श क�
 msgid "A connected AI app can see and change everything that its user can see and change. A hosted AI app sends everything it reads to the company that runs it."
 msgstr "जुड़ा हुआ एआई ऐप वह सब देख और बदल सकता है जो उसका उपयोगकर्ता देख और बदल सकता है। होस्ट किया गया एआई ऐप जो कुछ पढ़ता है वह सब उस कंपनी को भेजता है जो उसे चलाती है।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "A connected site is an app on another website, such as EvangelizeIT, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
+msgstr "जुड़ी हुई साइट किसी दूसरी वेबसाइट पर चलने वाला ऐप है, जैसे EvangelizeIT, जिसे आपके चर्च ने आने दिया है। आपके अनुमोदन के बाद ऐप आपके चर्च को वे लोग भेज सकता है जिन्होंने आपसे सुनना चाहा, और हर एक परिचय कार्ड के रूप में पहुँचता है।"
+
+#, python-brace-format
+msgid "A connected site that is {0} cannot change to {1}."
+msgstr "जो जुड़ी हुई साइट {0} है, वह {1} में नहीं बदल सकती।"
+
 msgid "A consent cannot be changed. If the person changes their mind, record it again."
 msgstr "सहमति बदली नहीं जा सकती। यदि व्यक्ति अपना मन बदलता है, तो उसे फिर से दर्ज करें।"
 
@@ -6934,6 +6981,10 @@ msgstr "इस चर्च में या इस चर्च से सद�
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A member who allows notifications on a shared device takes that device over from the person before them. After that, the page shows a Push switch for each purpose, which stays off until the member turns it on."
 msgstr "जो सदस्य साझा डिवाइस पर सूचनाओं की अनुमति देता है वह डिवाइस अपने से पहले वाले व्यक्ति से ले लेता है। उसके बाद पृष्ठ हर उद्देश्य के लिए पुश सूचना स्विच दिखाता है, जो तब तक बंद रहता है जब तक सदस्य उसे चालू न करे।"
+
+#. Description of a DocType
+msgid "A member who connected their account to an app on another website. Delete the row to end the link."
+msgstr "वह सदस्य जिसने अपना खाता किसी दूसरी वेबसाइट के ऐप से जोड़ा है। जोड़ खत्म करने के लिए पंक्ति हटाएँ।"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "A members-only page is a page of the website that only your church's members can read. Use it for news and papers that are for the church family rather than the public: the agenda of a members' meeting, the annual report or budget, church policies, a newsletter, or how to get into the building."
@@ -7198,6 +7249,10 @@ msgstr "आवर्ती कार्यक्रम अपनी सीमा
 #. Description of a DocType
 msgid "A relationship to a person in another household, such as a grandparent."
 msgstr "दूसरे घराने के किसी व्यक्ति से रिश्ता, जैसे दादा या दादी।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. If you have a Connection Card Interest with the same name, the card gets that interest, so a workflow can start on it. The ones without a match, and the friend's address, go in <b>Anything Else?</b>."
+msgstr "जवाब में इनमें से एक या अधिक बातें होती हैं: मैंने मसीह पर विश्वास किया, मेरा एक सवाल है, कृपया मेरे लिए प्रार्थना करें, कृपया मुझसे मिलने आएँ। अगर आपके पास उसी नाम की परिचय कार्ड रुचि है, तो कार्ड को वह रुचि मिलती है, ताकि उस पर कोई प्रक्रिया शुरू हो सके। जिनका कोई मेल नहीं होता, वे और मित्र का पता <b>और कुछ?</b> में जाते हैं।"
 
 #. Description of a DocType
 msgid "A request for financial help for a person or family."
@@ -8126,6 +8181,10 @@ msgstr "पते का भौगोलिक स्थान नहीं म�
 msgid "Address to place the map pin on. Kept apart from the mailing Addresses."
 msgstr "वह पता जहाँ नक्शे पर पिन लगाना है। यह डाक के पतों से अलग रखा जाता है।"
 
+#, python-brace-format
+msgid "Address: {0}"
+msgstr "पता: {0}"
+
 #. Label of the addresses (Table) field in DocType 'Cit Missionary'
 #. Label of the addresses (Table) field in DocType 'Cit Missionary Agency'
 #. Label of the show_addresses (Check) field in DocType 'Cit Contact
@@ -8286,6 +8345,13 @@ msgstr "एजेंट निर्देश पहले से Churchit म�
 
 msgid "Agent Instructions now name the Churchit guide."
 msgstr "एजेंट निर्देश अब Churchit मार्गदर्शिका का नाम लेते हैं।"
+
+#. Label of the consented_at (Datetime) field in DocType 'Cit Connection Card'
+msgid "Agreed On"
+msgstr "सहमति की तारीख"
+
+msgid "Agreed On cannot be in the future."
+msgstr "सहमति की तारीख भविष्य में नहीं हो सकती।"
 
 #. Label of the is_alert (Check) field in DocType 'Cit Person Note'
 msgid "Alert"
@@ -8544,6 +8610,13 @@ msgstr "किसी उत्तर में ऐसे किसी का न
 msgid "An answer to one question of a Question Set, kept on the record that asked it."
 msgstr "प्रश्नावली के एक प्रश्न का उत्तर, जो उस रिकॉर्ड पर रखा जाता है जिसने वह पूछा।"
 
+msgid "An app name or a scope cannot hold < or >."
+msgstr "ऐप के नाम या स्कोप में < या > नहीं हो सकता।"
+
+#. Description of a DocType
+msgid "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgstr "दूसरी वेबसाइट पर चलने वाला ऐप जिससे सदस्य अपना चर्च खाता जोड़ते हैं। अनुमोदन के बाद यह संपर्क चाहने वाले लोगों के जवाब इस चर्च को भेजता है। इसे सिस्टम प्रबंधक, या सभी चर्च देख सकने वाला चर्च प्रबंधक, अनुमोदित करता है।"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
 msgstr "जो ऐप कोई व्यक्ति जोड़ता है, वह उसी व्यक्ति के रूप में काम करता है।"
@@ -8677,6 +8750,9 @@ msgstr "गुमनाम"
 msgid "Another address"
 msgstr "दूसरा पता"
 
+msgid "Another app sent this reply."
+msgstr "यह जवाब किसी दूसरे ऐप ने भेजा है।"
+
 #. Description of the 'Can Share Room' (Check) field in DocType 'Cit Room
 #. Booking'
 msgid "Another booking that can also share the room may use it at the same time."
@@ -8755,6 +8831,10 @@ msgstr "कोई भी डेस्क उपयोगकर्ता, स्�
 msgid "Any kind of church gathering, from regular services to one-off events."
 msgstr "किसी भी प्रकार की चर्च सभा। इसमें नियमित आराधना सभाएँ और एक बार के कार्यक्रम दोनों शामिल हैं।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Any member with a login can ask to connect an app, but only a System Manager, or a Church Manager who can see every church, can approve one. If one of them connects your church from the app, it's approved right away. If someone else does, the site waits, and the people who can approve it get a notice and an email."
+msgstr "लॉगिन वाला कोई भी सदस्य ऐप जोड़ने का अनुरोध कर सकता है, लेकिन उसे केवल सिस्टम प्रबंधक, या सभी चर्च देख सकने वाला चर्च प्रबंधक, ही अनुमोदित कर सकता है। अगर इनमें से कोई ऐप से आपका चर्च जोड़ता है, तो वह तुरंत अनुमोदित हो जाता है। अगर कोई और जोड़ता है, तो साइट प्रतीक्षा करती है, और जो लोग उसे अनुमोदित कर सकते हैं उन्हें सूचना और ईमेल मिलता है।"
+
 #. Description of the 'Public' (Check) field in DocType 'Cit Group'
 msgid "Anyone can join public groups."
 msgstr "सार्वजनिक समूहों में कोई भी शामिल हो सकता है।"
@@ -8774,6 +8854,10 @@ msgstr "ऐसी कोई बात जो आयोजकों को पत
 #. Label of the section_app (Section Break) field in DocType 'Cit Features'
 msgid "App"
 msgstr "ऐप"
+
+#. Label of the site_host (Data) field in DocType 'Cit Connected Site'
+msgid "App Address"
+msgstr "ऐप का पता"
 
 msgid "App Name, As the App Gave It"
 msgstr "ऐप का नाम, जैसा ऐप ने दिया"
@@ -8805,6 +8889,10 @@ msgstr "अनुमोदित करें"
 
 msgid "Approve this booking and deny the requests it clashes with?"
 msgstr "इस बुकिंग को अनुमोदित करें और जिन अनुरोधों से यह टकराती है उन्हें नामंज़ूर करें?"
+
+#, python-brace-format
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
+msgstr "{0} को अनुमोदित करें? इसके बाद वह सूची के चर्चों को हर दिन {1} तक जवाब भेज सकता है। वह यह भी देख सकता है कि जुड़ा हुआ सदस्य 18 साल या उससे बड़ा है या नहीं, सदस्य का चर्च, और वे चर्च जिनके जवाब सदस्य देख सकता है।"
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
@@ -8842,6 +8930,11 @@ msgstr "ऐप"
 
 msgid "Apps open to every desk user"
 msgstr "हर डेस्क उपयोगकर्ता के लिए खुले ऐप्स"
+
+#. Description of the 'Take Connections from Apps on Other Sites' (Check) field
+#. in DocType 'Cit People Settings'
+msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
+msgstr "दूसरी वेबसाइट पर चलने वाले EvangelizeIT जैसे ऐप जुड़ने का अनुरोध कर सकते हैं। हर एक को सिस्टम प्रबंधक, या सभी चर्च देख सकने वाला चर्च प्रबंधक, अनुमोदित करता है। यह बंद होने पर ऐप न जुड़ सकते हैं और न जवाब भेज सकते हैं, लेकिन कोई मित्र जवाब वापस ले तो Churchit उसे फिर भी वापस लेता है।"
 
 #, python-brace-format
 msgid "Apps that registered before this update may be open to every desk user. Check the AI Access panel in {0} before you open MCP."
@@ -8963,6 +9056,10 @@ msgstr "शामिल होने का अनुरोध करें"
 
 msgid "Ask to use a room of the church."
 msgstr "चर्च का कोई कमरा उपयोग करने का अनुरोध करें।"
+
+#. Label of the requested_by (Link) field in DocType 'Cit Connected Site'
+msgid "Asked By"
+msgstr "अनुरोधकर्ता"
 
 #. Description of the 'Questions' (Table) field in DocType 'Cit Question Set'
 msgid "Asked in this order. To ask different people different questions, make a second Question Set."
@@ -9623,6 +9720,11 @@ msgstr "जन्मदिन और वर्षगाँठें"
 msgid "Blank Back Cover"
 msgstr "खाली पिछला कवर"
 
+#. Description of the 'Agreed On' (Datetime) field in DocType 'Cit Connection
+#. Card'
+msgid "Blank is the time Churchit processes the card."
+msgstr "खाली हो तो वह समय है जब Churchit कार्ड को प्रोसेस करता है।"
+
 #, python-brace-format
 msgid "Blank {0}"
 msgstr "रिक्त स्थान {0}"
@@ -10004,6 +10106,10 @@ msgstr "कार्ड पढ़ना"
 #. Group in Cit Follow-up Workflow's connections
 msgid "Cards"
 msgstr "कार्ड"
+
+#. Label of the cards_per_day (Int) field in DocType 'Cit Connected Site'
+msgid "Cards a Day"
+msgstr "प्रतिदिन कार्ड"
 
 msgid "Cards have come back already, so what the cards show cannot change. Make a new Contact Verification instead."
 msgstr "कार्ड लौटकर आ चुके हैं, इसलिए कार्ड पर जो दिखता है वह बदल नहीं सकता। इसके बजाय नया संपर्क जानकारी सत्यापन बनाएँ।"
@@ -11104,6 +11210,14 @@ msgstr "Churchit ये सूचियाँ साथ भेजता है�
 msgid "Churchit did not refuse this request."
 msgstr "Churchit ने इस अनुरोध से मना नहीं किया।"
 
+#, python-brace-format
+msgid "Churchit does not know the consent method {0}."
+msgstr "Churchit सहमति का तरीका {0} नहीं जानता।"
+
+#, python-brace-format
+msgid "Churchit does not know the reply kind {0}."
+msgstr "Churchit जवाब का प्रकार {0} नहीं जानता।"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit लेबल की जाँच नहीं करता: यह आपका कथन है, और फॉर्म दिखाता है कि इसे किसने और कब सेट किया। इसे डेस्क में Flow मॉडल फॉर्म पर सेट करें (एआई एक्सेस पैनल से हर मॉडल खोलें)। एम्बेडिंग मॉडल का लेबल भी सेट करें, क्योंकि वह हर ज्ञान स्रोत का पाठ पाता है।"
@@ -11242,6 +11356,9 @@ msgstr "Churchit किसी <a href=\"/desk/manual%3A-study\">उपदेश<
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit रविवार सुबह की आराधना सभा, प्रार्थना सभा, प्रभु भोज, बपतिस्मा और समूह बैठक जैसे कार्यक्रम के प्रकारों से शुरू होता है। आप सेटअप फ़ोल्डर में <b>कार्यक्रम के प्रकार</b> के नीचे और जोड़ सकते हैं।"
+
+msgid "Churchit takes a contact only from someone who is 18 or older."
+msgstr "Churchit केवल 18 साल या उससे बड़े व्यक्ति से संपर्क लेता है।"
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit ने इस साइट पर एआई एक्सेस (MCP) बंद कर दिया"
@@ -11429,6 +11546,18 @@ msgstr "संचार सहमति"
 #. Name of a DocType
 msgid "Cit Communication Purpose"
 msgstr "संचार उद्देश्य"
+
+#. Name of a DocType
+msgid "Cit Connected Site"
+msgstr "जुड़ी हुई साइट"
+
+#. Name of a DocType
+msgid "Cit Connected Site Church"
+msgstr "जुड़ी साइट का चर्च"
+
+#. Name of a DocType
+msgid "Cit Connected Site Member"
+msgstr "जुड़ी साइट का सदस्य"
 
 #. Name of a DocType
 msgid "Cit Connection Card"
@@ -12059,6 +12188,10 @@ msgstr "<b>बुलेटिन छापें</b> पर क्लिक क�
 msgid "Click <b>Room Bookings</b> in the sidebar to open the calendar of bookings by month, week or day. Click a booking to open it. Denied and Cancelled bookings don't show on the calendar unless you remove the Status filter. To see the bookings as a list, click <b>Calendar View</b> at the top and choose <b>List View</b>. If you have a booking's number, such as BK-0012 on a setup sheet, type it in the <b>ID</b> box of the list to find it."
 msgstr "महीने, सप्ताह या दिन के अनुसार बुकिंग का कैलेंडर खोलने के लिए साइड बार में <b>कमरा बुकिंग</b> पर क्लिक करें। किसी बुकिंग को खोलने के लिए उस पर क्लिक करें। कैलेंडर नामंज़ूर और रद्द की गई बुकिंग नहीं दिखाता: उन्हें देखने के लिए स्थिति का फ़िल्टर हटाएँ। बुकिंग को सूची के रूप में देखने के लिए ऊपर <b>कैलेंडर दृश्य</b> पर क्लिक करें और <b>सूची दृश्य</b> चुनें। किसी बुकिंग को उसके नंबर से खोजने के लिए, जैसे सेटअप शीट पर BK-0012, उसे सूची के <b>ID</b> बॉक्स में लिखें।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Click <b>Stop</b>, and the app can no longer send people or see anything about your members. If a friend withdraws their reply after that, Churchit still takes it back. Click <b>Start Again</b> to let the app back in."
+msgstr "<b>रोकें</b> पर क्लिक करें, फिर ऐप न लोगों को भेज सकता है और न आपके सदस्यों के बारे में कुछ देख सकता है। अगर उसके बाद कोई मित्र अपना जवाब वापस लेता है, तो Churchit उसे फिर भी वापस लेता है। ऐप को दोबारा आने देने के लिए <b>फिर से शुरू करें</b> पर क्लिक करें।"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Click <b>View</b>, then <b>Budget vs Actual</b>, to compare the budget with the submitted expenses of each type. It also shows what you expected to spend by today, any draft expenses still waiting, and whether each type is over or under budget."
 msgstr "बजट की तुलना हर प्रकार के जमा किए गए व्यय से करने के लिए <b>देखें</b>, फिर <b>बजट बनाम वास्तविक</b> पर क्लिक करें। यह भी दिखाता है कि आज तक आप कितना खर्च करने की उम्मीद करते थे, प्रतीक्षा में पड़े मसौदा व्यय, और क्या हर प्रकार बजट से ऊपर है या नीचे।"
@@ -12097,6 +12230,9 @@ msgstr "बंद करने की तारीख"
 
 msgid "Closed when the check-in was undone."
 msgstr "चेक-इन पूर्ववत करने पर बंद किया गया।"
+
+msgid "Closed when the person withdrew their reply."
+msgstr "व्यक्ति के अपना जवाब वापस लेने पर बंद किया गया।"
 
 msgid "Closed when the person's personal data was removed."
 msgstr "व्यक्ति का व्यक्तिगत डेटा हटाने पर बंद किया गया।"
@@ -12314,6 +12450,21 @@ msgstr "जुड़े हुए एआई ऐप"
 msgid "Connected On"
 msgstr "जुड़ने की तारीख"
 
+#. Label of the connected_site (Link) field in DocType 'Cit Connected Site
+#. Member'
+msgid "Connected Site"
+msgstr "जुड़ी हुई साइट"
+
+#. Label of a Sidebar Item
+msgid "Connected Site Members"
+msgstr "जुड़ी साइट के सदस्य"
+
+#. Label of the connected_sites_section (Section Break) field in DocType 'Cit
+#. People Settings'
+#. Label of a Sidebar Item
+msgid "Connected Sites"
+msgstr "जुड़ी हुई साइटें"
+
 #, python-brace-format
 msgid "Connected app: {0}"
 msgstr "जुड़ा हुआ ऐप: {0}"
@@ -12354,6 +12505,11 @@ msgstr "जुड़ाव की स्थिति"
 #. Label of the connections_tab (Tab Break) field in DocType 'Cit Question Set'
 msgid "Connections"
 msgstr "कनेक्शन"
+
+#. Label of the section_break_consent (Section Break) field in DocType 'Cit
+#. Connection Card'
+msgid "Consent"
+msgstr "सहमति"
 
 #. Label of the section_break_1 (Section Break) field in DocType 'Cit Vendor'
 #. Label of the contact_section (Section Break) field in DocType 'Cit Church'
@@ -12522,6 +12678,9 @@ msgstr "{0} को Free Use Bible API से डाउनलोड नहीं 
 
 msgid "Could not email System Managers that an AI app was connected"
 msgstr "सिस्टम प्रबंधकों को ईमेल नहीं किया जा सका कि एआई ऐप जोड़ा गया"
+
+msgid "Could not email the approvers of a connected site"
+msgstr "जुड़ी हुई साइट के अनुमोदकों को ईमेल नहीं भेजा जा सका"
 
 #, python-brace-format
 msgid "Could not email the registrant of {0}"
@@ -13955,6 +14114,10 @@ msgstr "त्रुटि"
 msgid "Established {0}"
 msgstr "स्थापना {0}"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older."
+msgstr "EvangelizeIT एक सहयोगी ऐप है जो सदस्यों को अपने मित्रों के साथ सुसमाचार बाँटने में मदद करता है। जब यह Churchit से जुड़ा होता है, तो संपर्क चाहने वाले हर मित्र को परिचय कार्ड के रूप में आपके चर्च को सौंपता है, डिफ़ॉल्ट रूप से तब जब उसे जानने वाले सदस्य ने पहला संपर्क कर लिया हो। <b>आपने हमारे बारे में कैसे सुना?</b> \"EvangelizeIT:\" से शुरू होता है और उस पृष्ठ का नाम बताता है जहाँ मित्र ने जवाब दिया। <b>जवाब ID</b> कार्ड को EvangelizeIT के जवाब से जोड़ता है, ताकि एक जवाब से कभी दो कार्ड न बनें। EvangelizeIT केवल 18 साल या उससे बड़े लोगों को भेजता है।"
+
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
 #. Label of the event_section (Section Break) field in DocType 'Cit Event
@@ -14985,6 +15148,13 @@ msgstr "मित्र"
 msgid "From"
 msgstr "से"
 
+#. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
+msgid "From Connected Site"
+msgstr "जुड़ी हुई साइट से"
+
+msgid "From Connected Site cannot be changed."
+msgstr "\"जुड़ी हुई साइट से\" बदला नहीं जा सकता।"
+
 #. Label of the from_date (Date) field in DocType 'Cit Giving Statement'
 #. Label of the from_date (Date) field in DocType 'Cit Ministry Team Block'
 msgid "From Date"
@@ -15885,6 +16055,10 @@ msgstr "आपने हमारे बारे में कैसे सु�
 msgid "How Tags Print"
 msgstr "टैग कैसे छपते हैं"
 
+#. Label of the consent_method (Select) field in DocType 'Cit Connection Card'
+msgid "How They Agreed"
+msgstr "उन्होंने सहमति कैसे दी"
+
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
 msgid "How They Heard"
 msgstr "उन्होंने कैसे सुना"
@@ -15905,6 +16079,11 @@ msgstr "दोनों लोग कितने मिलते-जुलत�
 #. People Settings'
 msgid "How alike two people must be, from 0 to 100, before Churchit warns that a new person may already exist or lists them as a possible duplicate."
 msgstr "Churchit यह चेतावनी देने से पहले कि नया व्यक्ति पहले से मौजूद हो सकता है, या उसे संभावित डुप्लिकेट के रूप में सूचीबद्ध करने से पहले, दो लोग 0 से 100 के बीच कितने मिलते-जुलते हों।"
+
+#. Description of the 'Consent' (Section Break) field in DocType 'Cit
+#. Connection Card'
+msgid "How and when the person agreed to be contacted. Each value is set once."
+msgstr "व्यक्ति ने संपर्क किए जाने की सहमति कैसे और कब दी। हर मान एक ही बार तय होता है।"
 
 msgid "How can we help?"
 msgstr "हम कैसे मदद कर सकते हैं?"
@@ -15999,11 +16178,17 @@ msgstr "मैं आ रहा हूँ"
 msgid "I can't this time"
 msgstr "इस बार नहीं कर सकता"
 
+msgid "I have a question"
+msgstr "मेरा एक सवाल है"
+
 msgid "I have stored up your word in my heart."
 msgstr "मैं ने तेरे वचन को अपने हृदय में रख छोड़ा है, कि तेरे विरुद्ध पाप न करूँ।"
 
 msgid "I prayed"
 msgstr "मैंने प्रार्थना की"
+
+msgid "I trusted Christ"
+msgstr "मैंने मसीह पर विश्वास किया"
 
 msgid "I was not there"
 msgstr "मैं वहाँ नहीं था"
@@ -16043,6 +16228,12 @@ msgstr "Zebra प्रिंटर का IP पता या होस्ट�
 msgid "IV"
 msgstr "IV"
 
+msgid "Ibt.Church"
+msgstr "इस चर्च को संपर्क चाहने वाले लोगों के जवाब भेजे। अगर आप इस चर्च साइट का प्रबंधन करते हैं, तो इससे ऐप भी अनुमोदित हो जाता है।"
+
+msgid "Ibt.Member"
+msgstr "यह देखे कि आप 18 साल या उससे बड़े हैं या नहीं, आपका चर्च, और वे चर्च जिनके जवाब आप देख सकते हैं। आपके खाते से और कुछ नहीं।"
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Rock RMS Import'
 msgid "Id"
 msgstr "ID"
@@ -16055,6 +16246,10 @@ msgstr "अगर आपके पोर्टल मेनू में <b>क�
 msgid "If Churchit can't tell, for example for a nephew under 18 or a member with no birth date, it leaves the role blank for you to set by hand. It never changes a role that someone set. If you link a spouse after the family has a Primary Contact, check the spouse's role. Churchit may have set Other Adult, in which case set Adult by hand. The role also sets the person's Life Stage."
 msgstr "यदि Churchit तय नहीं कर पाता, जैसे 18 से छोटे भतीजे या बिना जन्म तारीख के सदस्य के लिए, तो वह भूमिका खाली छोड़ देता है: उसे हाथ से तय करें। किसी के तय की हुई भूमिका को Churchit कभी नहीं बदलता। यदि आप परिवार का मुख्य संपर्क होने के बाद जीवनसाथी जोड़ते हैं, तो जीवनसाथी की भूमिका जाँचें: Churchit ने अन्य वयस्क तय किया हो सकता है, इसलिए वयस्क हाथ से तय करें। भूमिका व्यक्ति का जीवन चरण भी तय करती है।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
+msgstr "अगर EvangelizeIT किसी दूसरी वेबसाइट पर है, तो <b>जुड़ी हुई साइट से</b> बताता है कि कार्ड किस साइट ने भेजा। जुड़ी हुई साइटें देखें।"
+
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "अगर कोई बुकिंग उसी कमरे की दूसरी बुकिंग से टकराती है, तो वह तब तक सहेजी नहीं जाएगी जब तक दोनों पर कमरा साझा कर सकते हैं पर टिक न हो, या आप फिर भी अनुरोध करें पर टिक न करें। अगर कमरा प्रश्न पूछता है, तो वे एक डायलॉग में खुलते हैं, और जवाब <b>उत्तर</b> में रखे जाते हैं।<br><br><b>आगे बढ़ने के लिए एक कमरा चुनें।</b>"
@@ -16062,6 +16257,10 @@ msgstr "अगर कोई बुकिंग उसी कमरे की द
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "जिस शाखा चर्च में <b>कानूनी नाम</b>, <b>कर ID</b>, <b>डिफ़ॉल्ट बाइबल अनुवाद</b> या <b>वेबसाइट</b> खाली है, वह अपने मूल चर्च का उपयोग करती है। जब मुख्य चर्च पंजीकृत संस्था है जो रसीदें जारी करती है, तब शाखा पर कानूनी नाम और कर ID खाली छोड़ें। शाखा जो कुछ छापती है उस पर नाम, पता और संपर्क पंक्ति हमेशा उसी की अपनी होती है।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet."
+msgstr "अगर कोई मित्र अपना जवाब वापस लेता है, तो Churchit केवल वही वापस लेता है जो कार्ड ने दिया था: ईमेल से, टेक्स्ट से, या दोनों से चर्च समाचार के लिए हाँ। व्यक्ति की बाकी सहमतियाँ जैसी हैं वैसी रहती हैं। Churchit वे फ़ॉलो-अप कार्ड भी बंद करता है जो इस कार्ड ने शुरू किए थे, और कार्ड अभी प्रोसेस न हुआ हो तो उसे हटा देता है।"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -16267,6 +16466,10 @@ msgstr "यदि आपके चर्च ने दान की प्रा
 #. Description of a step in the Form Tour 'Email Account Setup'
 msgid "If your provider is in the list, pick it here (e.g. <b>GMail</b> for Gmail and Google Workspace) and the server settings on the <b>Outgoing</b> tab fill in for you. For any other provider, leave this empty and type the server settings on the <b>Outgoing</b> tab. If a System Manager has set up an Email Domain for your address, leave this empty and pick it under <b>Domain</b> instead."
 msgstr "अगर आपका प्रदाता सूची में है, तो उसे यहाँ चुनें (जैसे Gmail और Google Workspace के लिए <b>GMail</b>), तो <b>Outgoing</b> टैब की सर्वर सेटिंग्स अपने आप भर जाती हैं। किसी और प्रदाता के लिए इसे खाली छोड़ें और सर्वर सेटिंग्स <b>Outgoing</b> टैब पर टाइप करें। अगर किसी सिस्टम प्रबंधक ने आपके पते के लिए ईमेल डोमेन सेट किया है, तो इसे खाली छोड़ें और उसे <b>Domain</b> में चुनें।"
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "If your site has another app that the member can open, the menu shows it under <b>Elsewhere</b>. If a row in the Portal Settings menu already opens that app, it shows only once, as that row."
+msgstr "अगर आपकी साइट पर कोई और ऐप है जिसे सदस्य खोल सकता है, तो मेनू उसे <b>अन्यत्र</b> के नीचे दिखाता है। अगर पोर्टल सेटिंग्स मेनू की कोई पंक्ति पहले से उस ऐप को खोलती है, तो वह केवल एक बार, उसी पंक्ति के रूप में दिखता है।"
 
 #. Label of the image (Attach Image) field in DocType 'Cit Church'
 #. Label of the image (Attach Image) field in DocType 'Cit Asset'
@@ -17318,6 +17521,11 @@ msgstr "किसी सभा से जोड़ें"
 msgid "Linked Event"
 msgstr "जुड़ा हुआ कार्यक्रम"
 
+#. Label of the linked_on (Datetime) field in DocType 'Cit Connected Site
+#. Member'
+msgid "Linked On"
+msgstr "जोड़ने की तारीख"
+
 #. Label of the section_break_kwag (Section Break) field in DocType 'Cit Task'
 msgid "Linked Records"
 msgstr "जुड़े रिकॉर्ड"
@@ -17834,6 +18042,10 @@ msgstr "सदस्य जनसांख्यिकी"
 msgid "Member Directory"
 msgstr "सदस्य निर्देशिका"
 
+#. Label of the member_key (Data) field in DocType 'Cit Connected Site Member'
+msgid "Member Key"
+msgstr "सदस्य कुंजी"
+
 #. Label of a standard navbar item
 #. Type: Route
 #. Option for the 'How' (Select) field in DocType 'Cit Communication Consent'
@@ -17912,6 +18124,10 @@ msgstr "सदस्य सदस्य पोर्टल के <b>कमर�
 #. Label of a Sidebar Item
 msgid "Members by Last Visit"
 msgstr "अंतिम मुलाकात के अनुसार सदस्य"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
+msgstr "सदस्य अपना खाता भी ऐप से जोड़ सकते हैं। तब ऐप को उनका चर्च, वे 18 साल या उससे बड़े हैं या नहीं, और वे किन चर्चों के कार्ड पढ़ सकते हैं, यह पता होता है। वह यह भी जाँच सकता है कि उसके भेजे कार्डों पर काम हुआ या नहीं। वह आपके लोगों के बारे में और कुछ नहीं देखता।"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Members can ask for help on the <b>Benevolence Requests</b> page of the member portal. They click <b>Ask for help</b>, choose who the help is for, and type the amount and the need. The page lists their requests with the status of each. They can change or delete a request only while it's Pending, and they can add a comment that the care team sees."
@@ -19328,6 +19544,10 @@ msgstr "भेजे गए की संख्या"
 msgid "Numbers every page except the cover."
 msgstr "कवर को छोड़कर हर पृष्ठ पर संख्या डालता है।"
 
+#. Label of the oauth_client (Link) field in DocType 'Cit Connected Site'
+msgid "OAuth Client"
+msgstr "OAuth क्लाइंट"
+
 msgid "Occurrence deleted"
 msgstr "आवृत्ति हटा दी गई"
 
@@ -19404,6 +19624,11 @@ msgstr "कंप्यूटर पर मेनू बाईं ओर एक 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "On a new site, the setup wizard has a <b>Missionaries You Support</b> step. Each row with a name there becomes an Active missionary with its agency, country and email. The website won't show any of them until you tick <b>Publish</b> on each one. In that step, tick <b>Sensitive</b> for a missionary who serves where it's unsafe to be named."
 msgstr "नई साइट के सेटअप विज़ार्ड में <b>आपके सहायता किए जाने वाले मिशनरी</b> का एक चरण है। वहाँ नाम वाली हर पंक्ति एक सक्रिय मिशनरी बन जाती है, उसकी संस्था, देश और ईमेल के साथ। जब तक आप हर एक पर <b>प्रकाशित करें</b> पर टिक नहीं करते, वेबसाइट उनमें से किसी को नहीं दिखाती। जो मिशनरी ऐसी जगह सेवा करता है जहाँ उसका नाम लेना सुरक्षित नहीं है, उसके लिए वहीं <b>संवेदनशील</b> पर टिक करें।"
+
+#. Description of the 'How They Agreed' (Select) field in DocType 'Cit
+#. Connection Card'
+msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
+msgstr "किसी पृष्ठ पर (वेब फॉर्म), कागज़ पर, या किसी को बताकर। खाली हो तो वेब फॉर्म है।"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -19693,6 +19918,9 @@ msgstr "इन नोट्स को केवल चर्च प्रबं�
 msgid "Only Church Pastoral Care, Church Manager and System Manager users can open a counseling case. Other staff and members can't read it unless a manager shares it with them. Name the counselor so the users who can open the case know who leads it."
 msgstr "केवल चर्च पास्टरीय देखभाल, चर्च प्रबंधक और सिस्टम प्रबंधक उपयोगकर्ता ही परामर्श मामला खोल सकते हैं। दूसरे स्टाफ़ और सदस्य इसे तब तक नहीं पढ़ सकते, जब तक कोई प्रबंधक इसे उनके साथ साझा न करे। परामर्शदाता का नाम लिखें, ताकि मामला खोल सकने वाले उपयोगकर्ता जानें कि इसे कौन संभाल रहा है।"
 
+msgid "Only Churches and Cards a Day of a connected site can change by hand."
+msgstr "जुड़ी हुई साइट में केवल \"चर्च\" और \"प्रतिदिन कार्ड\" हाथ से बदले जा सकते हैं।"
+
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Choosing another status removes the spouse from both people, but the Wedding life event stays."
 msgstr "केवल विवाहित और विधवा लोगों का जीवनसाथी और वर्षगाँठ होती है। दूसरी स्थिति दोनों लोगों से जीवनसाथी हटा देती है। विवाह जीवन घटना रहती है।"
@@ -19770,11 +19998,17 @@ msgstr "केवल System Manager या हर चर्च का चर्�
 msgid "Only a System Manager or a Church Manager of every church can turn AI on."
 msgstr "केवल System Manager या हर चर्च का चर्च प्रबंधक एआई चालू कर सकता है।"
 
+msgid "Only a System Manager, or a Church Manager who can see every church, can do this."
+msgstr "यह केवल सिस्टम प्रबंधक, या सभी चर्च देख सकने वाला चर्च प्रबंधक, ही कर सकता है।"
+
 msgid "Only a checked out booking that is not returned can be checked in."
 msgstr "केवल चेक-आउट हो चुकी और वापस न की गई बुकिंग का चेक-इन हो सकता है।"
 
 msgid "Only a child checked in today with this code can be released."
 msgstr "केवल वही बच्चा सौंपा जा सकता है जिसका आज इस कोड से चेक-इन हुआ है।"
+
+msgid "Only a connected site can use this scope."
+msgstr "इस स्कोप का उपयोग केवल जुड़ी हुई साइट कर सकती है।"
 
 msgid "Only a group assignment sets the group."
 msgstr "समूह केवल समूह को सौंपने से सेट होता है।"
@@ -21008,6 +21242,9 @@ msgstr "दान देने के लिए कृपया लॉग इन
 msgid "Please log in to pray."
 msgstr "प्रार्थना करने के लिए कृपया लॉग इन करें।"
 
+msgid "Please pray for me"
+msgstr "कृपया मेरे लिए प्रार्थना करें"
+
 msgid "Please provide your name and email."
 msgstr "कृपया अपना नाम और ईमेल दें।"
 
@@ -21026,6 +21263,9 @@ msgstr "कृपया उपदेश का नाम बताएँ"
 #, python-brace-format
 msgid "Please type <code>{0}</code> exactly to confirm."
 msgstr "पुष्टि के लिए कृपया ठीक <code>{0}</code> लिखें।"
+
+msgid "Please visit me"
+msgstr "कृपया मुझसे मिलने आएँ"
 
 msgid "Pledge"
 msgstr "संकल्प"
@@ -22108,6 +22348,9 @@ msgstr "भुगतान प्रोसेसर पर भुगतान �
 msgid "Refunded"
 msgstr "धनवापसी की गई"
 
+msgid "Refuse"
+msgstr "अस्वीकार करें"
+
 #. Description of the 'Limited' (Check) field in DocType 'Cit Event Sign-Up
 #. Item'
 msgid "Refuse a sign-up that brings more than the quantity still needed."
@@ -22123,11 +22366,23 @@ msgstr "जाँच के बिना किसी को जोड़ने 
 msgid "Refuse to assign someone without the checks, instead of only warning."
 msgstr "केवल चेतावनी देने के बजाय, बिना जाँचों वाले को नियुक्त करने से मना करें।"
 
+#, python-brace-format
+msgid "Refuse {0}? It cannot connect until you approve it."
+msgstr "{0} को अस्वीकार करें? जब तक आप इसे अनुमोदित नहीं करते, यह जुड़ नहीं सकता।"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Refused"
+msgstr "अस्वीकार की गई"
+
 msgid "Refused by Churchit's input checks, with no model"
 msgstr "Churchit की इनपुट जाँचों ने अस्वीकार किया, बिना किसी मॉडल के"
 
 msgid "Register"
 msgstr "पंजीकरण करें"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Registered"
+msgstr "पंजीकृत"
 
 #. Label of the registrant_name (Data) field in DocType 'Cit Event Sign-Up'
 msgid "Registrant Name"
@@ -22384,9 +22639,22 @@ msgstr "{0} द्वारा बदला गया"
 msgid "Replaces"
 msgstr "जिसकी जगह लेता है"
 
+#. Label of the replies_section (Section Break) field in DocType 'Cit Connected
+#. Site'
+msgid "Replies"
+msgstr "जवाब"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Replies to texts go to your text provider, not to Churchit, so use a provider that handles STOP replies itself. Twilio does this for numbers in the US and Canada. To change its keywords and reply, put the number in a Twilio Messaging Service, turn on Advanced Opt-Out and send your texts with that Messaging Service."
 msgstr "Churchit टेक्स्ट संदेशों के उत्तर प्राप्त नहीं करता: आपका टेक्स्ट संदेश प्रदाता उन्हें पाता है। ऐसा प्रदाता उपयोग करें जो STOP के उत्तर खुद संभालता है। Twilio US और Canada के नंबरों के लिए ऐसा करता है। उसके कीवर्ड और उत्तर बदलने के लिए नंबर को Twilio Messaging Service में रखें, Advanced Opt-Out चालू करें और अपने टेक्स्ट संदेश उसी Messaging Service से भेजें।"
+
+#. Label of the reference (Data) field in DocType 'Cit Connection Card'
+msgid "Reply ID"
+msgstr "जवाब ID"
+
+#, python-brace-format
+msgid "Reply: {0}"
+msgstr "जवाब: {0}"
 
 #. Label of the report (Attach) field in DocType 'Cit Background Check'
 msgid "Report"
@@ -24050,6 +24318,10 @@ msgstr "से"
 msgid "Since a Frappe 16 update in October 2026, Frappe turns on AI access (MCP) for every site. Churchit turned it off on this site and keeps it off until you turn on AI in Church AI Settings."
 msgstr "अक्टूबर 2026 के Frappe 16 अपडेट के बाद से Frappe हर साइट के लिए एआई एक्सेस (MCP) चालू करता है। Churchit ने इसे इस साइट पर बंद कर दिया और जब तक आप चर्च एआई सेटिंग्स में एआई चालू नहीं करते, इसे बंद रखता है।"
 
+#. Label of the site_key (Password) field in DocType 'Cit Connected Site'
+msgid "Site Key"
+msgstr "साइट कुंजी"
+
 #. Label of the skill (Link) field in DocType 'Cit Person Skill'
 #. Label of the skill_name (Data) field in DocType 'Cit Skill'
 #. Option for the 'Category' (Select) field in DocType 'Cit Skill'
@@ -24147,6 +24419,10 @@ msgstr "कुछ कार्यक्रम केवल उन सदस्�
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Some mail apps, such as Apple Mail, load every email when it arrives, so a copy can show Read even though nobody opened it. If you don't want this tracking, untick Track Email Status. If you keep it, mention it in the church's privacy notice."
 msgstr "कुछ मेल ऐप, जैसे Apple Mail, हर ईमेल को आते ही लोड कर लेते हैं, इसलिए जब किसी ने उसे नहीं खोला तब भी प्रति पर पढ़ा गया दिख सकता है। इस ट्रैकिंग को रोकने के लिए ईमेल स्थिति ट्रैक करें का टिक हटाएँ। यदि आप इसे रखते हैं, तो चर्च की गोपनीयता सूचना में इसका उल्लेख करें।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Some of these cards have no last name. Churchit never links a card like that to someone in People. It adds a new Visitor instead, and the follow-up card asks you to get the last name."
+msgstr "इनमें से कुछ कार्डों में उपनाम नहीं होता। Churchit ऐसे कार्ड को लोग में किसी से कभी नहीं जोड़ता। इसके बदले वह एक नया आगंतुक जोड़ता है, और फ़ॉलो-अप कार्ड आपसे उपनाम पता करने को कहता है।"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Some organizations have more than one congregation: a main church with branch or satellite churches, or several campuses. Churchit can keep them all in one site. Each church then has its own people, events, giving and settings, and each church's staff see only their own church's records, unless something is shared. People and families are the exception: by default every church can look them up (see One people directory)."
@@ -24299,6 +24575,9 @@ msgstr "पड़ाव"
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
 msgid "Start"
 msgstr "शुरू"
+
+msgid "Start Again"
+msgstr "फिर से शुरू करें"
 
 #. Label of the start_date (Date) field in DocType 'Cit Budget'
 #. Label of the start_date (Date) field in DocType 'Cit Fund'
@@ -24461,6 +24740,9 @@ msgstr "पूरे किए गए चरण"
 msgid "Still to give"
 msgstr "अभी देना बाकी"
 
+msgid "Stop"
+msgstr "रोकें"
+
 #, python-brace-format
 msgid "Stop all emails from {0} to {1}?"
 msgstr "{0} से {1} को सभी ईमेल बंद करें?"
@@ -24471,6 +24753,18 @@ msgstr "इस लिंक को बंद करें और नया ब�
 #, python-brace-format
 msgid "Stop {0} emails from {1} to {2}?"
 msgstr "{1} से {2} को {0} ईमेल बंद करें?"
+
+#, python-brace-format
+msgid "Stop {0}? It cannot send new replies or see member details. Churchit still takes back a reply that a friend withdraws."
+msgstr "{0} को रोकें? यह न नए जवाब भेज सकेगा और न सदस्यों का विवरण देख सकेगा। कोई मित्र जवाब वापस ले तो Churchit उसे फिर भी वापस लेता है।"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Stopped"
+msgstr "रोकी गई"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Stopped by the app"
+msgstr "ऐप द्वारा रोकी गई"
 
 #. Label of the streamed (Check) field in DocType 'Cit Event'
 msgid "Streamed"
@@ -24685,6 +24979,11 @@ msgstr "प्रकार के अनुसार टैग फ़ॉर्�
 #. Description of a step in the Form Tour 'Prayer'
 msgid "Tag the prayer with topics to group and report on what the congregation is praying about."
 msgstr "प्रार्थना पर विषयों के टैग लगाएँ, ताकि मंडली किन बातों के लिए प्रार्थना कर रही है, उसे समूहित करके रिपोर्ट किया जा सके।"
+
+#. Label of the allow_connected_sites (Check) field in DocType 'Cit People
+#. Settings'
+msgid "Take Connections from Apps on Other Sites"
+msgstr "दूसरी साइटों के ऐप से कनेक्शन स्वीकार करें"
 
 msgid "Take attendance"
 msgstr "उपस्थिति लें"
@@ -24991,6 +25290,10 @@ msgstr "<b>संचार</b> कार्यक्षेत्र में �
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
 msgstr "<b>जुड़े हुए एआई ऐप</b> रिपोर्ट (सेटिंग्स साइड बार, मॉड्यूल सेटिंग्स) हर उस व्यक्ति और ऐप को सूचीबद्ध करती है जिसका सक्रिय कनेक्शन है: कब जुड़ा, टोकन आख़िरी बार कब रीफ़्रेश हुआ, और कितने सक्रिय टोकन हैं। यह कभी टोकन नहीं दिखाती। ऐप को साइन आउट करने के लिए सूचना का लिंक उपयोग करें, या <b>OAuth Bearer Token</b> खोलें, व्यक्ति और ऐप से फ़िल्टर करें, और टोकन हटाएँ या उनकी स्थिति रद्द पर सेट करें। कोई व्यक्ति अपने तृतीय-पक्ष ऐप पृष्ठ पर भी ऐप रद्द कर सकता है।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The <b>Consent</b> section shows how the friend agreed to be contacted. <b>How They Agreed</b> is Web Form if they agreed on the page, or Verbal if they told a member. <b>Agreed On</b> is when they agreed, and <b>Wording</b> is the text they saw. If they also asked for church news, Churchit records their yes to Church News with the same details. Nobody can change these after the card is saved."
+msgstr "<b>सहमति</b> खंड बताता है कि मित्र ने संपर्क किए जाने की सहमति कैसे दी। <b>उन्होंने सहमति कैसे दी</b> में वेब फॉर्म होता है अगर उन्होंने पृष्ठ पर सहमति दी, या मौखिक अगर उन्होंने किसी सदस्य को बताया। <b>सहमति की तारीख</b> वह समय है जब उन्होंने सहमति दी, और <b>शब्द</b> वह पाठ है जो उन्होंने देखा। अगर उन्होंने चर्च समाचार भी माँगा, तो Churchit उसी विवरण के साथ चर्च समाचार के लिए उनकी हाँ दर्ज करता है। कार्ड सहेजे जाने के बाद इन्हें कोई नहीं बदल सकता।"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. Messages from the contact form go to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that's empty."
@@ -25322,6 +25625,10 @@ msgstr "घराने का मुखिया मुख्य संपर�
 msgid "The Household Primary Contact becomes the family's Primary Contact. Anyone with Child set becomes a Child, and everyone else an Adult."
 msgstr "घराने का मुख्य संपर्क परिवार का मुख्य संपर्क बन जाता है। जिस व्यक्ति पर बच्चा तय है वह बच्चा है, और बाकी वयस्क हैं।"
 
+#. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
+msgid "The ID of the reply in another app, such as EvangelizeIT, that sent this card."
+msgstr "किसी दूसरे ऐप, जैसे EvangelizeIT, में उस जवाब की ID जिसने यह कार्ड भेजा।"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "लोग कार्यक्षेत्र के निष्क्रियता के संभावित सदस्य और पहली बार आए आगंतुक कार्ड आपके चर्च में इन सूचियों के लोगों को गिनते हैं।"
@@ -25528,12 +25835,21 @@ msgstr "उत्तर में {0} छूटा है।"
 msgid "The answers could not be read."
 msgstr "उत्तर पढ़े नहीं जा सके।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The app can also end the connection itself. The site then shows <b>Stopped by the app</b>, and the people who can approve it get a notice."
+msgstr "ऐप खुद भी कनेक्शन खत्म कर सकता है। तब साइट <b>ऐप द्वारा रोकी गई</b> दिखाती है, और जो लोग उसे अनुमोदित कर सकते हैं उन्हें सूचना मिलती है।"
+
 msgid "The app chose this name. Revoke it by deleting its tokens."
 msgstr "ऐप ने यह नाम चुना। इसके टोकन हटाकर इसे रद्द करें।"
 
 #. Description of a step in the Form Tour 'Website Settings'
 msgid "The app installs a theme named <b>Churchit</b> and selects it here. Switching to Standard drops the church styling, so change it only if you have built your own theme."
 msgstr "ऐप <b>Churchit</b> नाम की थीम इंस्टॉल करता है और यहाँ चुनता है। Standard पर जाने से चर्च की शैली हट जाती है, इसलिए इसे तभी बदलें जब आपने अपनी थीम बनाई हो।"
+
+#. Description of the 'From Connected Site' (Link) field in DocType 'Cit
+#. Connection Card'
+msgid "The app on another website that sent this card."
+msgstr "दूसरी वेबसाइट का वह ऐप जिसने यह कार्ड भेजा।"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
@@ -25572,6 +25888,12 @@ msgstr "वह जन्म तिथि जो सदस्य व्यक्�
 #. Paragraph text in the Manual: People Workspace
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "<b>मुझे यह करना पसंद होगा</b> के अंतर्गत के बॉक्स परिचय कार्ड रुचि सूची से आते हैं: शुरू में समूह से जुड़ें, टीम में सेवा करें, उद्धार के बारे में जानें, बपतिस्मा के बारे में जानें, सदस्यता के बारे में जानें और पास्टर से बात करें। आप उनका नाम बदल सकते हैं, उन्हें हटा सकते हैं या अपने जोड़ सकते हैं। जब अतिथि कोई टिक करे तब प्रक्रिया शुरू करने के लिए, प्रक्रिया में उस रुचि के साथ परिचय कार्ड ट्रिगर जोड़ें।"
+
+msgid "The call is not valid."
+msgstr "कॉल मान्य नहीं है।"
+
+msgid "The card has no last name. Ask for it."
+msgstr "कार्ड में उपनाम नहीं है। उसे पूछें।"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
@@ -25631,6 +25953,9 @@ msgstr "वह बच्चा जिसे प्रतिबंधित व�
 msgid "The church describes the gift but doesn't put a value on it, so a non-cash row can't have an amount. The giver's statement shows the description instead. Non-cash gifts don't change fund balances, collection totals or the giving reports. You can mark another Payment Type as non-cash on its form."
 msgstr "चर्च दान का वर्णन करता है और उसका मूल्य नहीं लगाता, इसलिए गैर-नकद पंक्ति में राशि नहीं हो सकती। दाता का विवरण-पत्र राशि की जगह विवरण दिखाता है। गैर-नकद दान निधियों की शेष राशि, भेंट संग्रह के कुल या दान रिपोर्टों को नहीं बदलते। आप किसी दूसरे भुगतान के तरीके को उसके फॉर्म पर गैर-नकद चिह्नित कर सकते हैं।"
 
+msgid "The church did not approve this app."
+msgstr "चर्च ने इस ऐप को अनुमोदित नहीं किया।"
+
 msgid "The church does not use AI now. Your choice applies if the church turns AI on."
 msgstr "चर्च अभी एआई का उपयोग नहीं करता। आपका चुनाव तब लागू होता है जब चर्च एआई चालू करे।"
 
@@ -25669,6 +25994,12 @@ msgstr "चर्च रिकॉर्ड, विश्वास वक्त�
 msgid "The church shares a bulletin here after each service."
 msgstr "चर्च हर आराधना सभा के बाद यहाँ बुलेटिन साझा करता है।"
 
+msgid "The church site did not take this reply."
+msgstr "चर्च साइट ने यह जवाब नहीं लिया।"
+
+msgid "The church stopped this app."
+msgstr "चर्च ने इस ऐप को रोक दिया है।"
+
 #. Description of the 'Shared By' (Link) field in DocType 'Cit Question Set'
 msgid "The church that shared these questions. If sharing stops, they go back to it."
 msgstr "वह चर्च जिसने ये प्रश्न साझा किए। साझा करना रुकने पर ये उसी के पास लौट जाते हैं।"
@@ -25696,6 +26027,11 @@ msgstr "चर्च अभी एआई का उपयोग करता ह
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "चर्च की प्रणाली स्टाफ़ की मदद के लिए एआई का उपयोग कर सकती है: संक्षिप्त जानकारी, नोट के मसौदे, रिपोर्ट की व्याख्या और नए अनुरोधों पर सुझाव।"
 
+#. Description of the 'Churches' (Table MultiSelect) field in DocType 'Cit
+#. Connected Site'
+msgid "The churches that can get replies from this app."
+msgstr "वे चर्च जिन्हें इस ऐप से जवाब मिल सकते हैं।"
+
 #. Description of a step in the Form Tour 'Check-In Settings'
 msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
 msgstr "एक साथ एक बार में चेक-इन हुए सभी लोगों का कोड साझा होता है, इसी तरह भाई-बहन अलग-अलग के बजाय एक ही पिकअप टैग पर आते हैं।"
@@ -25711,6 +26047,14 @@ msgstr "भेंट संग्रह पंक्ति में कोई �
 #. Case'
 msgid "The concern, in a few factual words."
 msgstr "चिंता की बात, तथ्यों के साथ थोड़े शब्दों में।"
+
+#. Description of the 'Wording' (Small Text) field in DocType 'Cit Connection
+#. Card'
+msgid "The consent text that the person agreed to, as the page or the card showed it."
+msgstr "सहमति का वह पाठ जिससे व्यक्ति सहमत हुआ, जैसा पृष्ठ या कार्ड ने दिखाया।"
+
+msgid "The contact has no reference."
+msgstr "संपर्क में कोई संदर्भ नहीं है।"
 
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
@@ -25863,6 +26207,10 @@ msgstr "फ़ील्ड खाली है। पहले कुछ टे�
 #. Paragraph text in the Manual: People Workspace
 msgid "The field shows on the Church Fields tab, and you can filter lists on it. If a later update moves fields on the form, open Customize Form, choose Person or Family and click <b>Actions</b>, then <b>Reset Layout</b>. Your fields stay. Never use Reset All Customizations, because it deletes them."
 msgstr "फ़ील्ड चर्च फ़ील्ड टैब पर दिखता है, और आप उस पर सूचियाँ फ़िल्टर कर सकते हैं। जब कोई बाद का अपडेट फॉर्म पर फ़ील्ड खिसकाए, तो फॉर्म अनुकूलित करें खोलें, व्यक्ति या परिवार चुनें और <b>कार्रवाइयाँ</b> और फिर <b>लेआउट रीसेट करें</b> पर क्लिक करें। आपके फ़ील्ड बने रहते हैं। कभी भी सारे अनुकूलन रीसेट करें का उपयोग न करें, जो उन्हें हटा देता है।"
+
+#, python-brace-format
+msgid "The field {0} is not valid."
+msgstr "फ़ील्ड {0} मान्य नहीं है।"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The figures update soon after a record is saved, and again every night. They count records from the person's own church and shared records."
@@ -26167,6 +26515,10 @@ msgstr "मॉडल जाँच असफल रही"
 msgid "The model check failed. Ask your administrator to read the Error Log."
 msgstr "मॉडल जाँच असफल रही। अपने प्रशासक से त्रुटि लॉग पढ़ने को कहें।"
 
+#. Description of the 'Cards a Day' (Int) field in DocType 'Cit Connected Site'
+msgid "The most Connection Cards that this app can make in one day."
+msgstr "यह ऐप एक दिन में अधिकतम कितने परिचय कार्ड बना सकता है।"
+
 #. Description of the 'Capacity' (Int) field in DocType 'Cit Event Sign-Up
 #. Selection'
 msgid "The most attendees who can choose this. 0 means no limit."
@@ -26420,6 +26772,10 @@ msgstr "वह व्यक्ति जिससे यह कार्ड म�
 msgid "The person this statement is addressed to."
 msgstr "वह व्यक्ति जिसे यह विवरण-पत्र संबोधित है।"
 
+#, python-brace-format
+msgid "The person withdrew the reply that made Connection Card {0}."
+msgstr "व्यक्ति ने वह जवाब वापस ले लिया जिससे परिचय कार्ड {0} बना था।"
+
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
 msgstr "व्यक्ति की Breeze स्थिति, जैसे सदस्य या आगंतुक। जिस स्थिति को Churchit नहीं जानता, उसे सदस्यता से मैप करें।"
@@ -26565,6 +26921,9 @@ msgstr "रिपोर्ट हर उस जीवित व्यक्त�
 msgid "The request for {0} will be removed."
 msgstr "{0} के लिए अनुरोध हटा दिया जाएगा।"
 
+msgid "The return address of the app is not valid."
+msgstr "ऐप का वापसी पता मान्य नहीं है।"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The reviewer must be an enabled staff user who may read that church's prayer requests, care requests and follow-up cards, such as a Church Pastoral Care user. A church with no reviewer gets no suggestions. A Church Manager who is limited to some churches cannot turn suggestions on or change the reviewers. Prayer and care suggestions need a private model (Zero retention or Local)."
 msgstr "समीक्षक सक्षम स्टाफ़ उपयोगकर्ता होना चाहिए जो उस चर्च के प्रार्थना निवेदन, देखभाल अनुरोध और फ़ॉलो-अप कार्ड पढ़ सकता हो, जैसे चर्च पास्टरीय देखभाल उपयोगकर्ता। जिस चर्च का कोई समीक्षक नहीं है, उसे कोई सुझाव नहीं मिलता। कुछ चर्चों तक सीमित चर्च प्रबंधक सुझाव चालू नहीं कर सकता या समीक्षक नहीं बदल सकता। प्रार्थना और देखभाल के सुझावों के लिए निजी मॉडल (शून्य प्रतिधारण या स्थानीय) चाहिए।"
@@ -26625,6 +26984,12 @@ msgstr "ऊपर की सेटिंग्स हर चर्च पर ल
 #. 'Cit Bulletin Settings'
 msgid "The settings above apply to every church. Church Roles are shared, but each church prints its own people."
 msgstr "ऊपर की सेटिंग्स हर चर्च पर लागू होती हैं। चर्च के पद साझा हैं, लेकिन हर चर्च अपने लोगों को छापता है।"
+
+msgid "The signature of the call is not valid."
+msgstr "कॉल का हस्ताक्षर मान्य नहीं है।"
+
+msgid "The site key of a connected site cannot change."
+msgstr "जुड़ी हुई साइट की साइट कुंजी बदली नहीं जा सकती।"
 
 #. Description of a step in the Form Tour 'Website Settings'
 msgid "The small icon browsers show on a tab and in bookmarks. When a member installs the site on their phone, the icons come with the app, not from here."
@@ -26982,12 +27347,21 @@ msgstr "जो काम पूरे करने हैं (जैसे च�
 msgid "Third"
 msgstr "तीसरा"
 
+msgid "This account cannot connect an app."
+msgstr "यह खाता ऐप नहीं जोड़ सकता।"
+
 msgid "This alms request already has an expense."
 msgstr "इस आर्थिक सहायता अनुरोध का व्यय पहले से है।"
 
 #, python-brace-format
 msgid "This app can now see and change what {0} can see and change. If you did not expect this, revoke it: {1}."
 msgstr "यह ऐप अब वह सब देख और बदल सकता है जो {0} देख और बदल सकता है। यदि आपको यह अपेक्षित नहीं था, तो इसे रद्द करें: {1}।"
+
+msgid "This app cannot send replies to this church."
+msgstr "यह ऐप इस चर्च को जवाब नहीं भेज सकता।"
+
+msgid "This app has reached its limit of replies for today."
+msgstr "यह ऐप आज के लिए जवाबों की सीमा तक पहुँच गया है।"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "This asks everyone for a code, including members. To ask only staff, open the All role and untick <b>Two Factor Authentication</b>, then tick it on the Church Staff, Church Manager, Church Check-In and Church Follow-up roles."
@@ -27056,6 +27430,15 @@ msgstr "इस बच्चे के माता-पिता को 2 मि�
 
 msgid "This church is published to the public website"
 msgstr "यह चर्च सार्वजनिक वेबसाइट पर प्रकाशित है"
+
+msgid "This church site does not know this app."
+msgstr "यह चर्च साइट इस ऐप को नहीं जानती।"
+
+msgid "This church site does not know this connected app."
+msgstr "यह चर्च साइट इस जुड़े हुए ऐप को नहीं जानती।"
+
+msgid "This church site does not take connections from apps now."
+msgstr "यह चर्च साइट अभी ऐप से कनेक्शन स्वीकार नहीं करती।"
 
 msgid "This code is not from a contact verification card."
 msgstr "यह कोड संपर्क जानकारी सत्यापन कार्ड का नहीं है।"
@@ -27328,6 +27711,9 @@ msgstr "यह उपदेश उपलब्ध नहीं है।"
 
 msgid "This sermon is published to the public website"
 msgstr "यह उपदेश सार्वजनिक वेबसाइट पर प्रकाशित है"
+
+msgid "This sign-in cannot connect an app."
+msgstr "इस साइन-इन से ऐप नहीं जोड़ा जा सकता।"
 
 msgid "This sign-up cannot be changed here"
 msgstr "यह पंजीकरण यहाँ बदला नहीं जा सकता"
@@ -27741,6 +28127,10 @@ msgstr "अपना पता बदलने के लिए चर्च क
 msgid "To check a number, compare it with the list that its link opens. If you want the note only in the bell, untick Weekly AI Note under Email me for these notification types in your Notification Settings. You won't get a note while AI is off, or when all your churches keep away from AI."
 msgstr "किसी संख्या को उस सूची से मिलाएँ जो उसका लिंक खोलता है। नोट केवल घंटी में पाने के लिए अपनी सूचना सेटिंग्स में इन सूचना प्रकारों के लिए मुझे ईमेल करें के अंतर्गत साप्ताहिक एआई नोट का टिक हटाएँ। एआई बंद रहने पर, या जब आपके सभी चर्च एआई से दूर रहते हैं, आपको कोई नोट नहीं मिलता।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To close Churchit to every app on another website, turn off <b>Take Connections from Apps on Other Sites</b> in <b>People Settings</b>."
+msgstr "दूसरी वेबसाइट के हर ऐप के लिए Churchit बंद करने के लिए, <b>लोग सेटिंग्स</b> में <b>दूसरी साइटों के ऐप से कनेक्शन स्वीकार करें</b> बंद करें।"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "To email a receipt to each giver when a collection is submitted, tick <b>Email Receipts</b> on the Messages tab of <b>Giving Settings</b>. Each giver with an email address then gets one email with their amount. This is off on a new site, and while it's off, a submitted collection shows a note that givers get no receipt."
 msgstr "भेंट संग्रह जमा होने पर हर दाता को रसीद ईमेल करने के लिए <b>दान सेटिंग्स</b> के संदेश टैब पर <b>रसीदें ईमेल करें</b> पर टिक करें। ईमेल पते वाले हर दाता को उसकी राशि के साथ एक ईमेल मिलता है। नई साइट पर यह बंद होता है, और तब जमा किया गया भेंट संग्रह एक नोट दिखाता है कि दाताओं को रसीद नहीं मिलती।"
@@ -27903,6 +28293,9 @@ msgstr "इसे स्मार्ट सूची के रूप में 
 
 msgid "Today"
 msgstr "आज"
+
+msgid "Too many apps wait for approval. Please try again later."
+msgstr "बहुत सारे ऐप अनुमोदन की प्रतीक्षा में हैं। कृपया बाद में फिर कोशिश करें।"
 
 #. Label of the topic (Dynamic Link) field in DocType 'Cit Prayer Topic'
 msgid "Topic"
@@ -29729,6 +30122,11 @@ msgstr "साक्षी"
 msgid "Word Mistakes"
 msgstr "शब्द की गलतियाँ"
 
+#. Label of the consent_wording (Small Text) field in DocType 'Cit Connection
+#. Card'
+msgid "Wording"
+msgstr "शब्द"
+
 #. Label of the church_wording (Table) field in DocType 'Cit Giving Settings'
 msgid "Wording Per Church"
 msgstr "हर चर्च की शब्दावली"
@@ -30791,6 +31189,14 @@ msgid "{0} apply to every church. Only someone who works across every church can
 msgstr "{0} हर चर्च पर लागू होते हैं। इन्हें केवल वही बदल सकता है जो हर चर्च में काम करता है।"
 
 #, python-brace-format
+msgid "{0} approved {1} when they signed in. You can stop it in {2}."
+msgstr "{0} ने साइन इन करते समय {1} को अनुमोदित किया। आप इसे {2} में रोक सकते हैं।"
+
+#, python-brace-format
+msgid "{0} asks to connect to your church site"
+msgstr "{0} आपकी चर्च साइट से जुड़ने का अनुरोध करता है"
+
+#, python-brace-format
 msgid "{0} assigned, {1} already had it."
 msgstr "{0} को सौंपा गया, {1} के पास पहले से था।"
 
@@ -31005,6 +31411,10 @@ msgstr "{0} ने आपकी चर्च साइट से एक ऐप �
 #, python-brace-format
 msgid "{0} connected an app, perhaps an AI app such as Claude or ChatGPT, to this site."
 msgstr "{0} ने इस साइट से एक ऐप जोड़ा, शायद Claude या ChatGPT जैसा एआई ऐप।"
+
+#, python-brace-format
+msgid "{0} connected {1} to your church site"
+msgstr "{0} ने {1} को आपकी चर्च साइट से जोड़ा"
 
 #, python-brace-format
 msgid "{0} created, {1} rebuilt."
@@ -31575,6 +31985,10 @@ msgid "{0} statements that no giver needs any more were deleted."
 msgstr "{0} विवरण-पत्र, जिनकी अब किसी दाता को ज़रूरत नहीं है, हटा दिए गए।"
 
 #, python-brace-format
+msgid "{0} stopped its connection"
+msgstr "{0} ने अपना कनेक्शन रोक दिया"
+
+#, python-brace-format
 msgid "{0} to {1}"
 msgstr "{0} से {1} तक"
 
@@ -31621,6 +32035,10 @@ msgstr "{0} को अब {1} से ईमेल नहीं मिलें�
 #, python-brace-format
 msgid "{0} will no longer receive {1} emails from {2}."
 msgstr "{0} को अब {2} से {1} ईमेल नहीं मिलेंगे।"
+
+#, python-brace-format
+msgid "{0} will send no more replies. Churchit still takes back a reply that a friend withdraws."
+msgstr "{0} अब और जवाब नहीं भेजेगा। कोई मित्र जवाब वापस ले तो Churchit उसे फिर भी वापस लेता है।"
 
 #, python-brace-format
 msgid "{0} works in {1}, not in {2}. Linking it to this person does not change that."
@@ -31758,6 +32176,10 @@ msgstr "{0}: {1} ({2})"
 #, python-brace-format
 msgid "{0}: {1} is longer than {2} characters."
 msgstr "{0}: {1} {2} अक्षरों से लंबा है।"
+
+#, python-brace-format
+msgid "{1} signed in on {0} and asked to connect it. Approve or refuse it in {2}."
+msgstr "{1} ने {0} पर साइन इन किया और उसे जोड़ने का अनुरोध किया। इसे {2} में अनुमोदित या अस्वीकार करें।"
 
 #, python-brace-format, python-format
 msgid "{{ first_name }}, a reminder: you serve as {{ position }} at {{ event }} on {{ date }}{% if time %} at {{ time }}{% endif %}. If you cannot come, answer here: {{ response_link }}"

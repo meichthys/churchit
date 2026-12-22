@@ -13,6 +13,8 @@ On a computer, the menu is a column on the left. On a phone, there are five tabs
 
 The menu comes from the **Menu** table in **Portal Settings** (in the Setup folder of the Web Site sidebar), so change that table to add, remove or rename a page. The **Role** on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu.
 
+If your site has another app that the member can open, the menu shows it under **Elsewhere**. If a row in the Portal Settings menu already opens that app, it shows only once, as that row.
+
 ## What members can do
 
 - **This week**: the first page. It shows what the member signed up for, when they serve and when their groups meet. When check-in is open, a button to check in is the first thing on the page. A request to serve shows the buttons **Yes, I can** and **I can't this time**. Beside the week are the bulletin's notices, the newest prayer requests with an **I prayed** button, the latest bulletin and the members-only pages that the member can open.

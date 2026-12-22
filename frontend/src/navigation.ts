@@ -51,6 +51,7 @@ const ICONS: Record<string, string> = {
 	calendar: "lucide-calendar",
 	sermons: "lucide-audio-lines",
 	website: "lucide-globe",
+	app: "lucide-app-window",
 	desk: "lucide-layout-dashboard",
 };
 
@@ -100,6 +101,12 @@ export const elsewhere: MenuItem[] = [
 	...(boot.website_home
 		? [{ key: "website", label: __("Church website"), icon: iconFor("website"), href: boot.website_home }]
 		: []),
+	...boot.other_apps.map((app) => ({
+		key: "app:" + app.route,
+		label: app.title,
+		icon: iconFor("app"),
+		href: app.route,
+	})),
 	...(boot.user.is_staff ? [{ key: "desk", label: __("Desk"), icon: iconFor("desk"), href: "/desk" }] : []),
 ];
 

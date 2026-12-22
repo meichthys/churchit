@@ -158,8 +158,10 @@ def get_setting(doctype: str, fieldname: str) -> bool | None:
 	return bool(frappe.db.get_single_value(doctype, fieldname))
 
 
-def tell_system_managers(subject: str, message: str, document_type: str, document_name: str) -> None:
-	"""Leave each System Manager a bell notice. *subject* and *message* are HTML."""
+def tell_system_managers(
+	subject: str, message: str, document_type: str, document_name: str, users: list[str] | None = None
+) -> None:
+	"""Leave each System Manager, or each of *users*, a bell notice. *subject* and *message* are HTML."""
 	notice = {
 		"doctype": "Notification Log",
 		"type": "Alert",
@@ -168,7 +170,9 @@ def tell_system_managers(subject: str, message: str, document_type: str, documen
 		"document_type": document_type,
 		"document_name": document_name,
 	}
-	for user in set(get_info_based_on_role("System Manager", "name", ignore_permissions=True)):
+	if users is None:
+		users = get_info_based_on_role("System Manager", "name", ignore_permissions=True)
+	for user in set(users):
 		frappe.get_doc({**notice, "for_user": user}).insert(ignore_permissions=True)
 
 
@@ -239,10 +243,13 @@ def tell_system_managers_of_new_ai_app(doc, method=None) -> None:
 
 	Frappe stores a new token at every hourly refresh, so only the first token of a person and app
 	counts; after a revoke or a delete, a new sign-in counts again. Any OAuth app counts, because
-	churchit cannot tell an AI app from another. The notice names the app's OAuth Client and never
-	the token, which is the token's name. The bell notice always comes; the email needs an outgoing
-	email account, and without one it is logged, because the person's sign-in must not fail.
+	churchit cannot tell an AI app from another. A connected site's app is the exception, because
+	connected_sites tells its approvers itself. The notice names the app's OAuth Client and never the
+	token, which is the token's name. The bell notice always comes; the email needs an outgoing email
+	account, and without one it is logged, because the person's sign-in must not fail.
 	"""
+	if frappe.db.exists("Cit Connected Site", doc.client):
+		return
 	others = {"user": doc.user, "client": doc.client, "status": "Active", "name": ("!=", doc.name)}
 	if frappe.db.exists("OAuth Bearer Token", others):
 		return
@@ -260,8 +267,9 @@ def tell_system_managers_of_new_ai_app(doc, method=None) -> None:
 			reference_doctype="OAuth Client",
 			reference_name=doc.client,
 		)
-	except frappe.OutgoingEmailError:
-		frappe.log_error(_("Could not email System Managers that an AI app was connected"))
+	except frappe.OutgoingEmailError as error:
+		# With a message, Frappe writes no traceback, whose locals in developer_mode name the token.
+		frappe.log_error(_("Could not email System Managers that an AI app was connected"), str(error))
 
 
 def get_ai_app_message(user: str, client: str, app_name: str | None) -> str:

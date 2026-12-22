@@ -8,8 +8,9 @@ from pathlib import Path
 from unittest.mock import patch
 
 import frappe
+from frappe.tests.test_api import make_request
 from frappe.tests.utils import FrappeTestCase
-from frappe.utils import set_request
+from frappe.utils import get_test_client, set_request
 from frappe.website.serve import get_response
 from frappe.website.utils import WEBSITE_PAGE_CACHE_PREFIX, delete_page_cache
 
@@ -120,7 +121,8 @@ class TestManifestPageCache(RollbackEachTest):
 class TestHeadTags(FrappeTestCase):
 	def test_the_tags_are_put_in_the_head_ahead_of_the_theme_script(self):
 		context = frappe._dict({})
-		update_website_context(context)
+		with patch.object(frappe.local, "path", "about", create=True):
+			update_website_context(context)
 		self.assertTrue(context.head_html.startswith(f'<link rel="manifest" href="{pwa.MANIFEST_URL}">'))
 		self.assertLess(context.head_html.index("apple-touch-icon"), context.head_html.index("<script>"))
 
@@ -154,6 +156,17 @@ class TestServiceWorker(FrappeTestCase):
 		self.assertEqual(response.status_code, 200)
 		self.assertEqual(response.mimetype, "text/javascript")
 		self.assertIn('addEventListener("fetch"', body)
+
+	def test_the_answer_holds_no_cookies(self):
+		"""WebKit asks for a newer worker without cookies. A guest's cookies in the answer would sign the
+		member out."""
+		client = get_test_client(use_cookies=False)
+		# As on a live site, where a second guest gets the page that Frappe built for the first.
+		with patch("frappe.website.utils.can_cache", side_effect=lambda no_cache=False: not no_cache):
+			for _guest in range(2):
+				response = make_request(client.get, ("/sw.js",), {})
+				self.assertEqual(response.status_code, 200)
+				self.assertNotIn("Set-Cookie", response.headers)
 
 	def test_leaves_api_calls_to_the_browser(self):
 		"""Firefox cuts off a navigation its worker waits on for over a minute, such as a large PDF."""

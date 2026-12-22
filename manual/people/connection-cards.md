@@ -61,3 +61,17 @@ When AI is turned on (see the [Foundations manual](../foundations/README.md)) an
 AI never ticks Email Me or Text Me, and never adds a person by itself. If AI can't read a photo, the status is **Failed**, and you can click **Actions**, then **Read Again**. Cards hold children's names, so AI reads a photo only with a model that keeps no copy of your data. When AI is off, a new photo is **Ready to Copy**.
 
 When you're done, delete any photo you didn't use. Deleting a Connection Card deletes its photo too.
+
+## Cards from EvangelizeIT
+
+EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. **How Did You Hear About Us?** starts with "EvangelizeIT:" and names the page the friend answered on. **Reply ID** ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older.
+
+A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. If you have a Connection Card Interest with the same name, the card gets that interest, so a workflow can start on it. The ones without a match, and the friend's address, go in **Anything Else?**.
+
+The **Consent** section shows how the friend agreed to be contacted. **How They Agreed** is Web Form if they agreed on the page, or Verbal if they told a member. **Agreed On** is when they agreed, and **Wording** is the text they saw. If they also asked for church news, Churchit records their yes to Church News with the same details. Nobody can change these after the card is saved.
+
+Some of these cards have no last name. Churchit never links a card like that to someone in People. It adds a new Visitor instead, and the follow-up card asks you to get the last name.
+
+If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet.
+
+If EvangelizeIT is on another website, **From Connected Site** shows which one sent the card. See [Connected Sites](connected-sites.md).

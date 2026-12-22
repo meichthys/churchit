@@ -4,11 +4,12 @@
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import getdate, now_datetime
+from frappe.utils import add_to_date, get_datetime, getdate, now_datetime
 
 from churchit.church_scope import is_multi_church
 from churchit.cit_communications.consent import latest_statuses
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
+	CLOCK_SKEW_MINUTES,
 	EMAIL,
 	GIVEN,
 	SMS,
@@ -48,8 +49,10 @@ class CitConnectionCard(Document):
 		self.full_name = get_display_name(self.first_name, self.last_name)
 		self.phone = format_phone_number(self.phone)
 		self.keep_only_a_published_church()
+		self.refuse_changing_connected_site()
 		if self.is_new():
 			self.refuse_future_birth_dates()
+			self.refuse_a_future_consent()
 			if self.card_photo:
 				frappe.get_doc(PHOTO, self.card_photo, for_update=True).check_can_import()
 
@@ -73,6 +76,11 @@ class CitConnectionCard(Document):
 		if not is_multi_church() or not frappe.db.get_value("Cit Church", self.church, "publish"):
 			self.church = None
 
+	def refuse_changing_connected_site(self):
+		"""The site named here can withdraw the card, so only `connected_sites` sets it, in the database."""
+		if (self.connected_site or None) != (self.get_value_before_save("connected_site") or None):
+			frappe.throw(_("From Connected Site cannot be changed."), frappe.PermissionError)
+
 	def refuse_future_birth_dates(self):
 		"""Refuse a household birth date in the future when the card is sent.
 
@@ -81,6 +89,13 @@ class CitConnectionCard(Document):
 		for row in self.household_members:
 			if row.birth_date and getdate(row.birth_date) > getdate():
 				frappe.throw(_("Row {0}: a birth date cannot be in the future.").format(row.idx))
+
+	def refuse_a_future_consent(self):
+		"""Refuse an Agreed On in the future, which the consent record that processing makes would refuse unseen."""
+		if self.consented_at and get_datetime(self.consented_at) > add_to_date(
+			now_datetime(), minutes=CLOCK_SKEW_MINUTES
+		):
+			frappe.throw(_("Agreed On cannot be in the future."))
 
 	def process(self):
 		"""Background job: link or add the card's person and start their follow-up, once.
@@ -103,12 +118,17 @@ class CitConnectionCard(Document):
 			start_cards(CONNECTION_CARD, person, self.church, value=interest, source=self, reason=reason)
 
 	def describe_request(self, interests: list[str]) -> str | None:
-		"""The card's reason: every interest ticked and the guest's message, or None for neither."""
+		"""The card's reason: every interest ticked, the guest's message and a missing last name, or None.
+
+		The matcher links nobody without a last name, so the first contact asks for it.
+		"""
 		parts = []
 		if interests:
 			parts.append(_("Interests: {0}").format(", ".join(interests)))
 		if self.message:
 			parts.append(_("Message: {0}").format(self.message))
+		if not self.last_name:
+			parts.append(_("The card has no last name. Ask for it."))
 		return "\n".join(parts) or None
 
 	def find_or_add_person(self) -> str:
@@ -126,22 +146,32 @@ class CitConnectionCard(Document):
 		return person
 
 	def record_consent(self, person: str):
-		"""Record Church News by email, or by text, for each box ticked beside an address or number.
+		"""Record Church News by email, or by text, on each channel that the card gives it on.
+
+		A tick never overrides a withdrawal on record. The card's consent fields, when set, give the
+		record's How, Recorded On and Notes.
+		"""
+		for channel in self.get_consent_channels(person):
+			if latest_statuses([person], channel, CHURCH_NEWS).get(person) != WITHDRAWN:
+				method = self.consent_method or WEB_FORM
+				record([person], channel, GIVEN, CHURCH_NEWS, method, self.consented_at, self.consent_wording)
+
+	def get_consent_channels(self, person: str) -> list[str]:
+		"""The channels on which the card gives the yes to Church News: a box ticked beside an address or number.
 
 		Anyone can type a member's name and email, so a tick counts only for an address or number already
-		on the person's record, as a new Visitor's are, and never overrides a withdrawal on record.
+		on the person's record, as a new Visitor's are.
 		"""
-		for channel, is_ticked, contact, child_doctype, value_field in (
-			(EMAIL, self.email_consent, self.email, EMAIL_DOCTYPE, "email_address"),
-			(SMS, self.sms_consent, self.phone, PHONE_DOCTYPE, "phone_number"),
-		):
-			if (
-				is_ticked
-				and contact
-				and get_holders("Cit Person", child_doctype, value_field, contact, parent=person)
-				and latest_statuses([person], channel, CHURCH_NEWS).get(person) != WITHDRAWN
-			):
-				record([person], channel, GIVEN, CHURCH_NEWS, WEB_FORM)
+		return [
+			channel
+			for channel, is_ticked, contact, child_doctype, value_field in (
+				(EMAIL, self.email_consent, self.email, EMAIL_DOCTYPE, "email_address"),
+				(SMS, self.sms_consent, self.phone, PHONE_DOCTYPE, "phone_number"),
+			)
+			if is_ticked
+			and contact
+			and get_holders("Cit Person", child_doctype, value_field, contact, parent=person)
+		]
 
 	@property
 	def candidate(self) -> dict:

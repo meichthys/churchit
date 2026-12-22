@@ -2827,6 +2827,10 @@ msgstr "1. Rock에서 <b>Tools</b>를 연 다음 <b>Reports</b>를 열고, Perso
 msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
 msgstr "1. 헌금 내역서 목록에서 <b>내역서 이메일 발송</b>를 클릭하십시오.<br>2. 같은 시작일과 종료일을 입력하고 <b>이메일</b>을 클릭하십시오."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. In the People sidebar, open the Setup folder, then <b>Connected Sites</b>, and open the site.<br>2. Check <b>App</b>, <b>App Address</b> and <b>Asked By</b>. If you don't know the app or its address, click <b>Refuse</b>.<br>3. In <b>Churches</b>, remove any church that shouldn't get people from this app. <b>Cards a Day</b> is the most cards the app can send in one day.<br>4. Click <b>Approve</b>."
+msgstr "1. 교인 사이드바에서 구성 폴더를 연 다음 <b>연결된 사이트</b>를 열고 해당 사이트를 여십시오.<br>2. <b>앱</b>, <b>앱 주소</b>, <b>요청자</b>를 확인하십시오. 앱이나 주소를 모르면 <b>거절</b>을 클릭하십시오.<br>3. <b>교회 목록</b>에서 이 앱으로부터 사람을 받지 않아야 하는 교회를 모두 삭제하십시오. <b>하루 카드 수</b>는 앱이 하루에 보낼 수 있는 최대 카드 수입니다.<br>4. <b>승인</b>을 클릭하십시오."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
 msgstr "1. 사이드바의 구성 폴더에서 <b>데이터 가져오기</b>를 클릭한 다음 <b>데이터 가져오기 추가</b>를 클릭하십시오. <b>문서 유형</b>을 <b>헌금 가져오기</b>로 설정하고 <b>새 기록 삽입</b>은 그대로 두십시오."
@@ -3651,6 +3655,10 @@ msgid "<b>Churches in the EU or the UK.</b> Church records can show religious be
 msgstr "<b>EU 또는 영국의 교회.</b> 교회 기록은 종교적 신념을 드러낼 수 있으며, 법은 이를 특별히 보호합니다. 개인 정보를 보내기 전에 제공업체의 DPA에 서명하고, 먼저 데이터 보호 영향 평가(DPIA)가 필요한지 데이터 보호 자문가에게 물어보십시오."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<b>Connected Site Members</b> lists the members who linked their account to an app. To end one member's link, delete their row. When a member's login is turned off, or their Person is set to Inactive or marked as deceased, the app drops the link by itself, usually within a day."
+msgstr "<b>연결된 사이트 회원</b>에는 앱에 계정을 연결한 교인이 표시됩니다. 한 교인의 연결을 끝내려면 해당 행을 삭제하십시오. 교인의 로그인이 사용 중지되거나 교인 기록이 비활성으로 설정되거나 사망으로 표시되면, 앱이 보통 하루 안에 스스로 연결을 해제합니다."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. If a member's own primary phone or email is different, it's shown under their name.<br>- <b>Addresses</b>: each family's primary address. If a member's own primary address is different, it's shown under their name."
 msgstr "<b>연락처 정보</b>(처음에는 모두 켜짐)<br>- <b>전화번호</b>와 <b>이메일</b>: 가족의 가정 전화번호와 이메일에서 가져온 각 가족의 기본 전화번호와 이메일. 자신의 기본 전화번호나 이메일이 다른 구성원은 이름 아래에 그것이 표시됩니다.<br>- <b>주소</b>: 각 가족의 기본 주소. 자신의 기본 주소가 다른 구성원은 이름 아래에 그 주소가 표시됩니다."
 
@@ -4139,8 +4147,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=eb9ebb66\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=b64cd1a6\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=a18ed940\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=5c9e520e\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=a18ed940\" alt=\"처리된 환영 카드: 방문자의 이름, 이메일, 전화번호와 이 카드로 만들어진 교인\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=5c9e520e\" alt=\"처리된 환영 카드: 방문자의 이름, 이메일, 전화번호와 이 카드로 만들어진 교인\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"처리된 환영 카드: 방문자의 이름, 이메일, 전화번호와 이 카드로 만들어진 교인\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"처리된 환영 카드: 방문자의 이름, 이메일, 전화번호와 이 카드로 만들어진 교인\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=8e7aa638\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=d1992e1e\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
@@ -4506,6 +4514,10 @@ msgstr "<span class=\"h2\">🔔알림</span>"
 msgid "<span class=\"h2\">🔖Bible References</span>"
 msgstr "<span class=\"h2\">🔖성경 구절</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🔗Connected Sites</span>"
+msgstr "<span class=\"h2\">🔗연결된 사이트</span>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗다른 시스템으로 기록 보내기</span>"
@@ -4739,6 +4751,10 @@ msgstr "<span class=\"h3\">승인</span>"
 msgid "<span class=\"h3\">Approve a request for the prayer list</span>"
 msgstr "<span class=\"h3\">기도 목록에 올릴 요청 승인</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Approve a site</span>"
+msgstr "<span class=\"h3\">사이트 승인</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Arrangements and chord charts</span>"
 msgstr "<span class=\"h3\">편곡과 코드 악보</span>"
@@ -4822,6 +4838,10 @@ msgstr "<span class=\"h3\">봉사자용 캘린더 링크</span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">정원과 대기자 명단</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
+msgstr "<span class=\"h3\">EvangelizeIT에서 온 카드</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
@@ -5182,6 +5202,10 @@ msgstr "<span class=\"h3\">교인 QR 카드</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Member directory</span>"
 msgstr "<span class=\"h3\">교인 요람</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Members who linked their account</span>"
+msgstr "<span class=\"h3\">계정을 연결한 교인</span>"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Membership and Status</span>"
@@ -5587,6 +5611,10 @@ msgstr "<span class=\"h3\">상태와 회의록 열람 권한</span>"
 msgid "<span class=\"h3\">Status</span>"
 msgstr "<span class=\"h3\">상태</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Stop a site</span>"
+msgstr "<span class=\"h3\">사이트 중지</span>"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Study with AI</span>"
 msgstr "<span class=\"h3\">AI로 공부</span>"
@@ -5851,6 +5879,10 @@ msgstr "<span class=\"h4\"><b>웹사이트</b></span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
 msgstr "<span class=\"manual-callout manual-callout-caution\">체크아웃 또는 인계 후</span><br>교인이 체크아웃되거나 인계된 후에는 다시 인쇄 버튼만 남고, 체크인을 되돌리거나 삭제할 수 없습니다. 체크인을 되돌리거나 삭제하면 행사 출석에서 체크인 완료 행이 제거됩니다. 그 체크인으로 시작된 후속 관리 카드도 종결됩니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">An app that asks for All</span><br>A real connection never asks for <b>All</b>. If the Allow screen says <b>All</b>, click <b>Deny</b>."
+msgstr "<span class=\"manual-callout manual-callout-caution\">전체를 요청하는 앱</span><br>실제 연결은 <b>전체</b>를 요청하지 않습니다. 허용 화면에 <b>전체</b>라고 표시되면 <b>거부</b>를 클릭하십시오."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -6230,6 +6262,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">예시</span><br>교�
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your church used Planning Center. You export the people as a CSV file, make a Data Import with the type Planning Center Import, and upload the file. The preview asks you to map the Name Prefix \"Mr.\" to Mr. After the import, 350 people and 140 families are in Churchit, and Possible Duplicates lists 4 pairs to check."
 msgstr "<span class=\"manual-callout manual-callout-note\">예시</span><br>교회에서 Planning Center를 사용했습니다. 교인을 CSV 파일로 내보내고, 유형이 Planning Center 가져오기인 데이터 가져오기를 만든 다음 파일을 업로드합니다. 미리 보기에서 호칭 \"Mr.\"를 Mr.에 연결하라고 요청합니다. 가져오기가 끝나면 Churchit에 교인 350명과 가족 140가구가 들어 있고, 중복 의심에는 확인할 4쌍이 나열됩니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with EvangelizeIT, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens EvangelizeIT and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
+msgstr "<span class=\"manual-callout manual-callout-note\">예시</span><br>교인들이 <code>evangelize.example.org</code>에서 운영되는 EvangelizeIT로 복음을 전합니다. 교회 관리자인 Ruth가 EvangelizeIT를 열어 교회 웹사이트를 연결합니다. Churchit이 허용할지 묻고, Ruth가 <b>Allow</b>를 클릭하면 사이트가 승인됩니다. 교인의 친구가 방문을 요청하면 교인이 먼저 연락하고, 그 후 친구의 카드가 <b>환영 카드</b>에 나타납니다."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-tip\">Find a gift from its payment</span><br>To find a gift from its payment record, type the reference in the <b>Transaction Reference</b> filter of the Online Donations list."
 msgstr "<span class=\"manual-callout manual-callout-tip\">결제 기록으로 헌금 찾기</span><br>결제 기록에서 헌금을 찾으려면, 온라인 헌금 목록의 <b>거래 참조 번호</b> 필터에 참조 번호를 입력하십시오."
@@ -6355,6 +6391,9 @@ msgstr "돌봄 요청은 누군가에게 실제적인 도움이 필요하다는 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A Church Email sends one message to many people at once, by email or by text message. Each person gets their own copy, so no one sees the other addresses or numbers, and Churchit leaves out anyone who asked not to get this kind of message."
 msgstr "교회 이메일은 하나의 메시지를 이메일이나 문자 메시지로 많은 사람에게 한 번에 보냅니다. 각 사람이 자신의 사본을 받으므로 아무도 다른 사람의 주소나 번호를 볼 수 없습니다. Churchit은 이런 종류의 메시지를 받지 않겠다고 한 사람을 제외합니다."
+
+msgid "A Church Manager has not approved this app yet."
+msgstr "교회 관리자가 아직 이 앱을 승인하지 않았습니다."
 
 msgid "A Church Manager sends this message."
 msgstr "교회 관리자가 이 메시지를 보냅니다."
@@ -6714,6 +6753,14 @@ msgstr "한 사람과의 상담에 대한 비공개 기록입니다. 교회 목�
 msgid "A connected AI app can see and change everything that its user can see and change. A hosted AI app sends everything it reads to the company that runs it."
 msgstr "연결된 AI 앱은 그 사용자가 보고 변경할 수 있는 모든 것을 보고 변경할 수 있습니다. 호스팅 AI 앱은 읽은 모든 내용을 그 앱을 운영하는 회사로 보냅니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "A connected site is an app on another website, such as EvangelizeIT, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
+msgstr "연결된 사이트는 교회가 받아들인 다른 웹사이트의 앱(예: EvangelizeIT)입니다. 승인하면 앱이 교회의 연락을 받고 싶다고 요청한 사람들을 교회에 보낼 수 있으며, 한 사람 한 사람이 환영 카드로 도착합니다."
+
+#, python-brace-format
+msgid "A connected site that is {0} cannot change to {1}."
+msgstr "{0} 상태인 연결된 사이트는 {1}(으)로 변경할 수 없습니다."
+
 msgid "A consent cannot be changed. If the person changes their mind, record it again."
 msgstr "동의 기록은 변경할 수 없습니다. 본인의 의사가 바뀌면 다시 기록하십시오."
 
@@ -6934,6 +6981,10 @@ msgstr "이 교회로 들어오거나 이 교회에서 나가는 교인 이명�
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A member who allows notifications on a shared device takes that device over from the person before them. After that, the page shows a Push switch for each purpose, which stays off until the member turns it on."
 msgstr "공용 기기에서 알림을 허용한 교인은 그 기기를 이전 사용자에게서 넘겨받습니다. 그다음부터 이 페이지에는 목적마다 푸시 알림 스위치가 표시되며, 교인이 켜기 전까지는 꺼져 있습니다."
+
+#. Description of a DocType
+msgid "A member who connected their account to an app on another website. Delete the row to end the link."
+msgstr "다른 웹사이트의 앱에 계정을 연결한 교인입니다. 연결을 끝내려면 행을 삭제하십시오."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "A members-only page is a page of the website that only your church's members can read. Use it for news and papers that are for the church family rather than the public: the agenda of a members' meeting, the annual report or budget, church policies, a newsletter, or how to get into the building."
@@ -7198,6 +7249,10 @@ msgstr "반복 행사는 각 회차에 제한 조건을 물려줍니다. 반복 
 #. Description of a DocType
 msgid "A relationship to a person in another household, such as a grandparent."
 msgstr "다른 가정에 속한 교인과의 관계입니다(예: 조부모)."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. If you have a Connection Card Interest with the same name, the card gets that interest, so a workflow can start on it. The ones without a match, and the friend's address, go in <b>Anything Else?</b>."
+msgstr "응답에는 다음 중 하나 이상이 담깁니다: 그리스도를 믿기로 했습니다, 질문이 있습니다, 저를 위해 기도해 주세요, 저를 방문해 주세요. 환영 카드 관심사 중 하나가 이 중 하나와 이름이 같으면 카드에 그 관심사가 붙고, 워크플로가 그것으로 시작될 수 있습니다. <b>그 밖에 하실 말씀이 있습니까?</b> 칸에는 나머지와 친구의 주소가 있습니다."
 
 #. Description of a DocType
 msgid "A request for financial help for a person or family."
@@ -8126,6 +8181,10 @@ msgstr "주소의 위치 좌표를 찾을 수 없습니다."
 msgid "Address to place the map pin on. Kept apart from the mailing Addresses."
 msgstr "지도에 핀을 놓을 주소입니다. 우편 주소와는 별도로 보관됩니다."
 
+#, python-brace-format
+msgid "Address: {0}"
+msgstr "주소: {0}"
+
 #. Label of the addresses (Table) field in DocType 'Cit Missionary'
 #. Label of the addresses (Table) field in DocType 'Cit Missionary Agency'
 #. Label of the show_addresses (Check) field in DocType 'Cit Contact
@@ -8286,6 +8345,13 @@ msgstr "에이전트 지침에 이미 Churchit 안내서가 들어 있습니다.
 
 msgid "Agent Instructions now name the Churchit guide."
 msgstr "에이전트 지침에 이제 Churchit 안내서가 들어 있습니다."
+
+#. Label of the consented_at (Datetime) field in DocType 'Cit Connection Card'
+msgid "Agreed On"
+msgstr "동의 일시"
+
+msgid "Agreed On cannot be in the future."
+msgstr "동의 일시는 미래일 수 없습니다."
 
 #. Label of the is_alert (Check) field in DocType 'Cit Person Note'
 msgid "Alert"
@@ -8544,6 +8610,13 @@ msgstr "어떤 답변이 이 신청의 참석자가 아닌 사람을 지정하�
 msgid "An answer to one question of a Question Set, kept on the record that asked it."
 msgstr "질문 세트의 질문 하나에 대한 답변이며, 그 질문을 한 기록에 보관됩니다."
 
+msgid "An app name or a scope cannot hold < or >."
+msgstr "앱 이름이나 범위에는 < 또는 >를 넣을 수 없습니다."
+
+#. Description of a DocType
+msgid "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgstr "교인이 교회 계정을 연결하는 다른 웹사이트의 앱입니다. 승인 후에는 연락을 요청한 사람들의 응답을 이 교회에 보냅니다. 시스템 관리자 또는 모든 교회를 볼 수 있는 교회 관리자가 승인합니다."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
 msgstr "사람이 연결한 앱은 그 사람으로서 작동합니다."
@@ -8677,6 +8750,9 @@ msgstr "익명"
 msgid "Another address"
 msgstr "다른 주소"
 
+msgid "Another app sent this reply."
+msgstr "이 응답은 다른 앱이 보냈습니다."
+
 #. Description of the 'Can Share Room' (Check) field in DocType 'Cit Room
 #. Booking'
 msgid "Another booking that can also share the room may use it at the same time."
@@ -8755,6 +8831,10 @@ msgstr "봉사자를 포함한 모든 데스크 사용자가 이 앱에 로그�
 msgid "Any kind of church gathering, from regular services to one-off events."
 msgstr "모든 종류의 교회 모임입니다. 정기 예배와 일회성 행사를 모두 포함합니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Any member with a login can ask to connect an app, but only a System Manager, or a Church Manager who can see every church, can approve one. If one of them connects your church from the app, it's approved right away. If someone else does, the site waits, and the people who can approve it get a notice and an email."
+msgstr "로그인 계정이 있는 교인은 누구나 앱 연결을 요청할 수 있지만, 승인은 시스템 관리자 또는 모든 교회를 볼 수 있는 교회 관리자만 할 수 있습니다. 이들 중 한 사람이 앱에서 교회를 연결하면 바로 승인됩니다. 다른 사람이 연결하면 사이트가 대기하고, 승인할 수 있는 사람들이 알림과 이메일을 받습니다."
+
 #. Description of the 'Public' (Check) field in DocType 'Cit Group'
 msgid "Anyone can join public groups."
 msgstr "공개 그룹에는 누구나 가입할 수 있습니다."
@@ -8774,6 +8854,10 @@ msgstr "알레르기, 늦은 도착 등 주최 측이 알아야 할 내용."
 #. Label of the section_app (Section Break) field in DocType 'Cit Features'
 msgid "App"
 msgstr "앱"
+
+#. Label of the site_host (Data) field in DocType 'Cit Connected Site'
+msgid "App Address"
+msgstr "앱 주소"
 
 msgid "App Name, As the App Gave It"
 msgstr "앱 이름(앱이 제공한 그대로)"
@@ -8805,6 +8889,10 @@ msgstr "승인"
 
 msgid "Approve this booking and deny the requests it clashes with?"
 msgstr "이 예약을 승인하고 겹치는 요청을 거부하시겠습니까?"
+
+#, python-brace-format
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
+msgstr "{0}을(를) 승인하시겠습니까? 승인하면 이 앱은 목록의 교회에 하루 최대 {1}건의 응답을 보낼 수 있습니다. 또한 연결한 교인이 18세 이상인지, 그 교인의 교회, 그 교인이 응답을 볼 수 있는 교회를 확인할 수 있습니다."
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
@@ -8842,6 +8930,11 @@ msgstr "앱"
 
 msgid "Apps open to every desk user"
 msgstr "모든 데스크 사용자에게 열린 앱"
+
+#. Description of the 'Take Connections from Apps on Other Sites' (Check) field
+#. in DocType 'Cit People Settings'
+msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
+msgstr "다른 웹사이트의 EvangelizeIT 같은 앱이 연결을 요청할 수 있습니다. 시스템 관리자 또는 모든 교회를 볼 수 있는 교회 관리자가 하나씩 승인합니다. 이 항목이 꺼져 있으면 앱은 연결하거나 응답을 보낼 수 없지만, 친구가 응답을 철회하면 Churchit은 여전히 철회합니다."
 
 #, python-brace-format
 msgid "Apps that registered before this update may be open to every desk user. Check the AI Access panel in {0} before you open MCP."
@@ -8963,6 +9056,10 @@ msgstr "가입 요청하기"
 
 msgid "Ask to use a room of the church."
 msgstr "교회 장소 사용을 요청하십시오."
+
+#. Label of the requested_by (Link) field in DocType 'Cit Connected Site'
+msgid "Asked By"
+msgstr "요청자"
 
 #. Description of the 'Questions' (Table) field in DocType 'Cit Question Set'
 msgid "Asked in this order. To ask different people different questions, make a second Question Set."
@@ -9623,6 +9720,11 @@ msgstr "생일 및 결혼기념일"
 msgid "Blank Back Cover"
 msgstr "빈 뒤표지"
 
+#. Description of the 'Agreed On' (Datetime) field in DocType 'Cit Connection
+#. Card'
+msgid "Blank is the time Churchit processes the card."
+msgstr "비워 두면 Churchit이 카드를 처리한 시각입니다."
+
 #, python-brace-format
 msgid "Blank {0}"
 msgstr "빈칸 {0}"
@@ -10004,6 +10106,10 @@ msgstr "카드 읽기"
 #. Group in Cit Follow-up Workflow's connections
 msgid "Cards"
 msgstr "카드"
+
+#. Label of the cards_per_day (Int) field in DocType 'Cit Connected Site'
+msgid "Cards a Day"
+msgstr "하루 카드 수"
 
 msgid "Cards have come back already, so what the cards show cannot change. Make a new Contact Verification instead."
 msgstr "이미 돌아온 카드가 있으므로 카드에 표시할 내용을 바꿀 수 없습니다. 대신 새 연락처 확인을 만드십시오."
@@ -11104,6 +11210,14 @@ msgstr "Churchit에는 다음 목록이 기본으로 들어 있습니다. 교인
 msgid "Churchit did not refuse this request."
 msgstr "Churchit이 이 요청을 거부하지 않았습니다."
 
+#, python-brace-format
+msgid "Churchit does not know the consent method {0}."
+msgstr "Churchit은 동의 방법 {0}을(를) 알지 못합니다."
+
+#, python-brace-format
+msgid "Churchit does not know the reply kind {0}."
+msgstr "Churchit은 응답 종류 {0}을(를) 알지 못합니다."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit은 라벨을 확인하지 않습니다. 라벨은 교회가 직접 밝히는 내용이며, 양식에는 누가 언제 설정했는지 표시됩니다. 데스크의 Flow Model 양식에서 설정하십시오(AI 접근 패널에서 각 모델을 여십시오). 임베딩 모델은 각 지식 소스의 텍스트를 받으므로, 임베딩 모델의 라벨도 설정하십시오."
@@ -11242,6 +11356,9 @@ msgstr "Churchit은 <a href=\"/desk/manual%3A-study\">설교</a>의 슬라이드
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit에는 주일 오전 예배, 기도회, 성찬, 세례, 그룹 모임 같은 행사 유형이 처음부터 들어 있습니다. 구성 폴더의 <b>행사 유형</b>에서 더 추가할 수 있습니다."
+
+msgid "Churchit takes a contact only from someone who is 18 or older."
+msgstr "Churchit은 18세 이상인 사람의 연락처만 받습니다."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit이 이 사이트의 AI 접근(MCP)을 껐습니다"
@@ -11429,6 +11546,18 @@ msgstr "연락 수신 동의"
 #. Name of a DocType
 msgid "Cit Communication Purpose"
 msgstr "연락 목적"
+
+#. Name of a DocType
+msgid "Cit Connected Site"
+msgstr "연결된 사이트"
+
+#. Name of a DocType
+msgid "Cit Connected Site Church"
+msgstr "연결된 사이트 교회"
+
+#. Name of a DocType
+msgid "Cit Connected Site Member"
+msgstr "연결된 사이트 교인"
 
 #. Name of a DocType
 msgid "Cit Connection Card"
@@ -12059,6 +12188,10 @@ msgstr "<b>주보 인쇄</b>를 클릭하십시오. 주보가 새 탭에서 브�
 msgid "Click <b>Room Bookings</b> in the sidebar to open the calendar of bookings by month, week or day. Click a booking to open it. Denied and Cancelled bookings don't show on the calendar unless you remove the Status filter. To see the bookings as a list, click <b>Calendar View</b> at the top and choose <b>List View</b>. If you have a booking's number, such as BK-0012 on a setup sheet, type it in the <b>ID</b> box of the list to find it."
 msgstr "사이드바에서 <b>장소 예약</b>을 클릭하면 월, 주, 일 단위의 예약 캘린더가 열립니다. 예약을 클릭하면 그 예약이 열립니다. 캘린더에는 거부됨과 취소됨 예약이 표시되지 않습니다. 이 예약을 보려면 상태 필터를 제거하십시오. 예약을 목록으로 보려면 맨 위의 <b>캘린더 보기</b>를 클릭하고 <b>목록 보기</b>를 선택하십시오. 장소 배치표에 있는 BK-0012 같은 번호로 예약을 찾으려면 목록의 <b>ID</b> 상자에 그 번호를 입력하십시오."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Click <b>Stop</b>, and the app can no longer send people or see anything about your members. If a friend withdraws their reply after that, Churchit still takes it back. Click <b>Start Again</b> to let the app back in."
+msgstr "<b>중지</b>를 클릭하면 앱은 더 이상 사람을 보내거나 교인에 관한 어떤 것도 볼 수 없습니다. 그 후 친구가 응답을 철회해도 Churchit은 여전히 철회합니다. 앱을 다시 받아들이려면 <b>다시 시작</b>을 클릭하십시오."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Click <b>View</b>, then <b>Budget vs Actual</b>, to compare the budget with the submitted expenses of each type. It also shows what you expected to spend by today, any draft expenses still waiting, and whether each type is over or under budget."
 msgstr "<b>보기</b>를 클릭한 다음 <b>예산 대비 실적</b>을 클릭하면 지출 항목별로 예산과 제출된 지출을 비교할 수 있습니다. 오늘까지 지출할 것으로 예상한 금액, 아직 처리되지 않은 초안 지출, 그리고 각 항목이 예산을 초과했는지 미달했는지도 보여 줍니다."
@@ -12097,6 +12230,9 @@ msgstr "종결일"
 
 msgid "Closed when the check-in was undone."
 msgstr "체크인을 되돌려 종결되었습니다."
+
+msgid "Closed when the person withdrew their reply."
+msgstr "당사자가 응답을 철회하여 종료되었습니다."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "교인의 개인 정보가 삭제되어 종결되었습니다."
@@ -12314,6 +12450,21 @@ msgstr "연결된 AI 앱"
 msgid "Connected On"
 msgstr "연결일"
 
+#. Label of the connected_site (Link) field in DocType 'Cit Connected Site
+#. Member'
+msgid "Connected Site"
+msgstr "연결된 사이트"
+
+#. Label of a Sidebar Item
+msgid "Connected Site Members"
+msgstr "연결된 사이트 회원"
+
+#. Label of the connected_sites_section (Section Break) field in DocType 'Cit
+#. People Settings'
+#. Label of a Sidebar Item
+msgid "Connected Sites"
+msgstr "연결된 사이트"
+
 #, python-brace-format
 msgid "Connected app: {0}"
 msgstr "연결된 앱: {0}"
@@ -12354,6 +12505,11 @@ msgstr "연결 상태"
 #. Label of the connections_tab (Tab Break) field in DocType 'Cit Question Set'
 msgid "Connections"
 msgstr "연결"
+
+#. Label of the section_break_consent (Section Break) field in DocType 'Cit
+#. Connection Card'
+msgid "Consent"
+msgstr "동의"
 
 #. Label of the section_break_1 (Section Break) field in DocType 'Cit Vendor'
 #. Label of the contact_section (Section Break) field in DocType 'Cit Church'
@@ -12522,6 +12678,9 @@ msgstr "Free Use Bible API에서 {0}을(를) 다운로드할 수 없습니다"
 
 msgid "Could not email System Managers that an AI app was connected"
 msgstr "AI 앱이 연결되었다는 이메일을 시스템 관리자에게 보내지 못했습니다"
+
+msgid "Could not email the approvers of a connected site"
+msgstr "연결된 사이트의 승인자에게 이메일을 보낼 수 없습니다"
 
 #, python-brace-format
 msgid "Could not email the registrant of {0}"
@@ -13955,6 +14114,10 @@ msgstr "오류"
 msgid "Established {0}"
 msgstr "{0}년 설립"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older."
+msgstr "EvangelizeIT는 교인이 친구에게 복음을 전하도록 돕는 동반 앱입니다. Churchit에 연결되어 있으면, 연락을 원하는 친구를 한 사람씩 환영 카드로 교회에 넘깁니다. 기본적으로 그 친구를 아는 교인이 첫 연락을 한 뒤에 넘깁니다. <b>저희 교회를 어떻게 알게 되셨습니까?</b> 칸은 \"EvangelizeIT:\"로 시작하고 친구가 응답한 페이지 이름을 적습니다. <b>응답 ID</b>는 카드를 EvangelizeIT의 응답과 이어 주므로, 한 응답으로 카드가 두 장 만들어지지 않습니다. EvangelizeIT는 18세 이상인 사람만 보냅니다."
+
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
 #. Label of the event_section (Section Break) field in DocType 'Cit Event
@@ -14985,6 +15148,13 @@ msgstr "성도"
 msgid "From"
 msgstr "보낸 사람"
 
+#. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
+msgid "From Connected Site"
+msgstr "보낸 연결된 사이트"
+
+msgid "From Connected Site cannot be changed."
+msgstr "보낸 연결된 사이트는 변경할 수 없습니다."
+
 #. Label of the from_date (Date) field in DocType 'Cit Giving Statement'
 #. Label of the from_date (Date) field in DocType 'Cit Ministry Team Block'
 msgid "From Date"
@@ -15885,6 +16055,10 @@ msgstr "저희 교회를 어떻게 알게 되셨습니까?"
 msgid "How Tags Print"
 msgstr "이름표 인쇄 방식"
 
+#. Label of the consent_method (Select) field in DocType 'Cit Connection Card'
+msgid "How They Agreed"
+msgstr "동의 방법"
+
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
 msgid "How They Heard"
 msgstr "교회를 알게 된 경로"
@@ -15905,6 +16079,11 @@ msgstr "두 교인이 얼마나 비슷한지 0에서 100까지로 나타냅니�
 #. People Settings'
 msgid "How alike two people must be, from 0 to 100, before Churchit warns that a new person may already exist or lists them as a possible duplicate."
 msgstr "Churchit이 새 교인이 이미 있을 수 있다고 경고하거나 중복 의심으로 표시하려면 두 사람이 얼마나 비슷해야 하는지를 0부터 100 사이의 값으로 정합니다."
+
+#. Description of the 'Consent' (Section Break) field in DocType 'Cit
+#. Connection Card'
+msgid "How and when the person agreed to be contacted. Each value is set once."
+msgstr "연락을 받는 데 동의한 방법과 시각입니다. 각 값은 한 번만 설정됩니다."
 
 msgid "How can we help?"
 msgstr "어떻게 도와 드릴까요?"
@@ -15999,11 +16178,17 @@ msgstr "참석합니다"
 msgid "I can't this time"
 msgstr "이번에는 어렵습니다"
 
+msgid "I have a question"
+msgstr "질문이 있습니다"
+
 msgid "I have stored up your word in my heart."
 msgstr "주의 말씀을 내 마음에 두었나이다."
 
 msgid "I prayed"
 msgstr "기도했습니다"
+
+msgid "I trusted Christ"
+msgstr "그리스도를 믿기로 했습니다"
 
 msgid "I was not there"
 msgstr "참석하지 않았습니다"
@@ -16043,6 +16228,12 @@ msgstr "Zebra 프린터의 IP 주소 또는 호스트 이름입니다(프린터�
 msgid "IV"
 msgstr "IV"
 
+msgid "Ibt.Church"
+msgstr "연락을 요청한 사람들의 응답을 이 교회에 보냅니다. 이 교회 사이트의 관리자라면 이것으로 앱도 승인됩니다."
+
+msgid "Ibt.Member"
+msgstr "18세 이상인지, 속한 교회, 응답을 볼 수 있는 교회를 확인합니다. 계정의 다른 정보는 보지 않습니다."
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Rock RMS Import'
 msgid "Id"
 msgstr "ID"
@@ -16055,6 +16246,10 @@ msgstr "포털 메뉴에 <b>장소 예약</b>이 없으면 <b>포털 설정</b>�
 msgid "If Churchit can't tell, for example for a nephew under 18 or a member with no birth date, it leaves the role blank for you to set by hand. It never changes a role that someone set. If you link a spouse after the family has a Primary Contact, check the spouse's role. Churchit may have set Other Adult, in which case set Adult by hand. The role also sets the person's Life Stage."
 msgstr "18세 미만의 조카나 생년월일이 없는 구성원처럼 Churchit이 판단할 수 없으면 역할을 비워 두므로 직접 설정하십시오. Churchit은 누군가 설정한 역할을 절대 바꾸지 않습니다. 가족에 대표 연락인이 정해진 후에 배우자를 연결하면 배우자의 역할을 확인하십시오. Churchit이 기타 성인으로 설정했을 수 있으므로 직접 성인으로 설정하십시오. 역할은 교인의 생애 단계도 정합니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
+msgstr "EvangelizeIT가 다른 웹사이트에 있으면 <b>보낸 연결된 사이트</b>에 어느 사이트가 카드를 보냈는지 표시됩니다. 연결된 사이트를 참조하십시오."
+
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "같은 장소의 다른 예약과 겹치면, 둘 다 장소 함께 사용 가능이 체크되어 있거나 그래도 요청을 체크하지 않는 한 저장되지 않습니다. 장소에서 질문을 하는 경우 대화 상자에 질문이 열리고 답은 <b>답변</b>에 보관됩니다.<br><br><b>계속하려면 장소를 선택하십시오.</b>"
@@ -16062,6 +16257,10 @@ msgstr "같은 장소의 다른 예약과 겹치면, 둘 다 장소 함께 사�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "<b>법적 명칭</b>, <b>납세자 번호</b>, <b>기본 성경 번역본</b> 또는 <b>웹사이트</b>를 비워 둔 지교회는 상위 교회의 값을 사용합니다. 본교회가 영수증을 발행하는 등록된 비영리 단체라면 지교회의 법적 명칭과 납세자 번호를 비워 두십시오. 지교회가 인쇄하는 모든 것의 이름, 주소, 연락처 줄은 항상 그 지교회의 것입니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet."
+msgstr "친구가 응답을 철회하면 Churchit은 그 카드가 준 동의만 철회합니다. 즉 이메일이나 문자, 또는 둘 다로 받는 교회 뉴스에 대한 동의입니다. 그 사람의 다른 동의는 그대로 남습니다. Churchit은 그 카드가 시작한 후속 관리 카드도 닫습니다. Churchit이 아직 처리하지 않은 카드는 삭제됩니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -16267,6 +16466,10 @@ msgstr "교회에서 Donation Acknowledgment 알림의 자체 사본을 만들�
 #. Description of a step in the Form Tour 'Email Account Setup'
 msgid "If your provider is in the list, pick it here (e.g. <b>GMail</b> for Gmail and Google Workspace) and the server settings on the <b>Outgoing</b> tab fill in for you. For any other provider, leave this empty and type the server settings on the <b>Outgoing</b> tab. If a System Manager has set up an Email Domain for your address, leave this empty and pick it under <b>Domain</b> instead."
 msgstr "제공업체가 목록에 있으면 여기에서 선택하십시오(예: Gmail과 Google Workspace는 <b>GMail</b>). 그러면 <b>Outgoing</b> 탭의 서버 설정이 자동으로 채워집니다. 그 밖의 제공업체는 비워 두고 <b>Outgoing</b> 탭에 서버 설정을 입력하십시오. 시스템 관리자가 해당 주소의 Email Domain을 설정했다면, 비워 두고 <b>Domain</b>에서 선택하십시오."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "If your site has another app that the member can open, the menu shows it under <b>Elsewhere</b>. If a row in the Portal Settings menu already opens that app, it shows only once, as that row."
+msgstr "사이트에 교인이 열 수 있는 다른 앱이 있으면 메뉴가 그 앱을 <b>바로 가기</b> 아래에 보여 줍니다. 포털 설정 메뉴의 한 줄이 그 앱을 열면, 메뉴는 그 앱을 그 줄로 한 번만 보여 줍니다."
 
 #. Label of the image (Attach Image) field in DocType 'Cit Church'
 #. Label of the image (Attach Image) field in DocType 'Cit Asset'
@@ -17318,6 +17521,11 @@ msgstr "모임에 연결"
 msgid "Linked Event"
 msgstr "연결된 행사"
 
+#. Label of the linked_on (Datetime) field in DocType 'Cit Connected Site
+#. Member'
+msgid "Linked On"
+msgstr "연결 일시"
+
 #. Label of the section_break_kwag (Section Break) field in DocType 'Cit Task'
 msgid "Linked Records"
 msgstr "연결된 기록"
@@ -17834,6 +18042,10 @@ msgstr "교인 인구 통계"
 msgid "Member Directory"
 msgstr "교인 요람"
 
+#. Label of the member_key (Data) field in DocType 'Cit Connected Site Member'
+msgid "Member Key"
+msgstr "회원 키"
+
 #. Label of a standard navbar item
 #. Type: Route
 #. Option for the 'How' (Select) field in DocType 'Cit Communication Consent'
@@ -17912,6 +18124,10 @@ msgstr "교인은 교인 포털의 <b>장소 예약</b> 페이지(/portal/room-r
 #. Label of a Sidebar Item
 msgid "Members by Last Visit"
 msgstr "최근 출석일별 등록 교인"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
+msgstr "교인은 자신의 계정을 앱에 연결할 수도 있습니다. 그러면 앱은 그 교인의 교회, 18세 이상인지, 어느 교회의 카드를 읽을 수 있는지를 알게 됩니다. 또한 앱이 보낸 카드가 처리되었는지 확인할 수 있습니다. 그 밖의 교인 정보는 전혀 보지 않습니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Members can ask for help on the <b>Benevolence Requests</b> page of the member portal. They click <b>Ask for help</b>, choose who the help is for, and type the amount and the need. The page lists their requests with the status of each. They can change or delete a request only while it's Pending, and they can add a comment that the care team sees."
@@ -19328,6 +19544,10 @@ msgstr "발송 인원"
 msgid "Numbers every page except the cover."
 msgstr "표지를 제외한 모든 페이지에 번호를 매깁니다."
 
+#. Label of the oauth_client (Link) field in DocType 'Cit Connected Site'
+msgid "OAuth Client"
+msgstr "OAuth 클라이언트"
+
 msgid "Occurrence deleted"
 msgstr "회차가 삭제되었습니다"
 
@@ -19404,6 +19624,11 @@ msgstr "컴퓨터에서는 메뉴가 왼쪽에 세로로 표시됩니다. 휴대
 #. Paragraph text in the Manual: Missions Workspace
 msgid "On a new site, the setup wizard has a <b>Missionaries You Support</b> step. Each row with a name there becomes an Active missionary with its agency, country and email. The website won't show any of them until you tick <b>Publish</b> on each one. In that step, tick <b>Sensitive</b> for a missionary who serves where it's unsafe to be named."
 msgstr "새 사이트의 설정 마법사에는 <b>후원하는 선교사</b> 단계가 있습니다. 거기서 이름이 있는 각 행은 선교 단체, 국가, 이메일이 있는 활성 선교사가 됩니다. 각 선교사에서 <b>게시</b>를 선택하기 전까지 웹사이트에는 아무도 표시되지 않습니다. 이름을 밝히면 위험한 곳에서 사역하는 선교사에게는 거기서 <b>보안</b>을 선택하십시오."
+
+#. Description of the 'How They Agreed' (Select) field in DocType 'Cit
+#. Connection Card'
+msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
+msgstr "페이지(웹 양식)에서, 종이로, 또는 누군가에게 말로 동의합니다. 비워 두면 웹 양식입니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -19693,6 +19918,9 @@ msgstr "교회 관리자, 교회 교인 편집자, 교회 체크인 사용자만
 msgid "Only Church Pastoral Care, Church Manager and System Manager users can open a counseling case. Other staff and members can't read it unless a manager shares it with them. Name the counselor so the users who can open the case know who leads it."
 msgstr "교회 목양, 교회 관리자, 시스템 관리자 사용자만 상담 사례를 열 수 있습니다. 다른 직원과 교인은 관리자가 공유하지 않는 한 읽을 수 없습니다. 사례를 열 수 있는 사용자가 누가 맡는지 알 수 있도록 상담자를 지정하십시오."
 
+msgid "Only Churches and Cards a Day of a connected site can change by hand."
+msgstr "연결된 사이트에서 직접 변경할 수 있는 것은 교회 목록과 하루 카드 수뿐입니다."
+
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Choosing another status removes the spouse from both people, but the Wedding life event stays."
 msgstr "기혼과 사별 교인만 배우자와 결혼기념일이 있습니다. 다른 상태로 바꾸면 두 사람 모두에게서 배우자가 제거됩니다. 결혼식 생애 기록은 그대로 남습니다."
@@ -19770,11 +19998,17 @@ msgstr "시스템 관리자나 모든 교회의 교회 관리자만 '로컬 또�
 msgid "Only a System Manager or a Church Manager of every church can turn AI on."
 msgstr "시스템 관리자나 모든 교회의 교회 관리자만 AI를 켤 수 있습니다."
 
+msgid "Only a System Manager, or a Church Manager who can see every church, can do this."
+msgstr "시스템 관리자 또는 모든 교회를 볼 수 있는 교회 관리자만 할 수 있습니다."
+
 msgid "Only a checked out booking that is not returned can be checked in."
 msgstr "체크아웃되었고 아직 반납되지 않은 예약만 체크인할 수 있습니다."
 
 msgid "Only a child checked in today with this code can be released."
 msgstr "오늘 이 코드로 체크인한 어린이만 인계할 수 있습니다."
+
+msgid "Only a connected site can use this scope."
+msgstr "이 범위는 연결된 사이트만 사용할 수 있습니다."
 
 msgid "Only a group assignment sets the group."
 msgstr "그룹은 그룹 배정으로만 설정할 수 있습니다."
@@ -21008,6 +21242,9 @@ msgstr "헌금하려면 로그인하십시오."
 msgid "Please log in to pray."
 msgstr "기도하려면 로그인하십시오."
 
+msgid "Please pray for me"
+msgstr "저를 위해 기도해 주세요"
+
 msgid "Please provide your name and email."
 msgstr "이름과 이메일을 입력하십시오."
 
@@ -21026,6 +21263,9 @@ msgstr "설교 이름을 지정하십시오"
 #, python-brace-format
 msgid "Please type <code>{0}</code> exactly to confirm."
 msgstr "확인하려면 <code>{0}</code>을(를) 정확히 입력하십시오."
+
+msgid "Please visit me"
+msgstr "저를 방문해 주세요"
 
 msgid "Pledge"
 msgstr "작정 헌금"
@@ -22108,6 +22348,9 @@ msgstr "결제 대행사에서 결제를 환불한 다음 <b>작업</b>을 클�
 msgid "Refunded"
 msgstr "환불됨"
 
+msgid "Refuse"
+msgstr "거절"
+
 #. Description of the 'Limited' (Check) field in DocType 'Cit Event Sign-Up
 #. Item'
 msgid "Refuse a sign-up that brings more than the quantity still needed."
@@ -22123,11 +22366,23 @@ msgstr "경고만 하지 않고, 신원 조회가 없는 사람은 추가하지 
 msgid "Refuse to assign someone without the checks, instead of only warning."
 msgstr "경고만 하지 않고, 필요한 신원 조회가 없는 사람의 배정을 거부합니다."
 
+#, python-brace-format
+msgid "Refuse {0}? It cannot connect until you approve it."
+msgstr "{0}을(를) 거절하시겠습니까? 승인하기 전까지는 연결할 수 없습니다."
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Refused"
+msgstr "거절됨"
+
 msgid "Refused by Churchit's input checks, with no model"
 msgstr "모델 없이 Churchit 입력 검사에서 거부됨"
 
 msgid "Register"
 msgstr "신청하기"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Registered"
+msgstr "등록됨"
 
 #. Label of the registrant_name (Data) field in DocType 'Cit Event Sign-Up'
 msgid "Registrant Name"
@@ -22384,9 +22639,22 @@ msgstr "{0}(으)로 대체됨"
 msgid "Replaces"
 msgstr "대체 대상"
 
+#. Label of the replies_section (Section Break) field in DocType 'Cit Connected
+#. Site'
+msgid "Replies"
+msgstr "응답"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Replies to texts go to your text provider, not to Churchit, so use a provider that handles STOP replies itself. Twilio does this for numbers in the US and Canada. To change its keywords and reply, put the number in a Twilio Messaging Service, turn on Advanced Opt-Out and send your texts with that Messaging Service."
 msgstr "Churchit은 문자 답장을 받지 않습니다. 답장은 문자 서비스 제공업체가 받습니다. STOP 답장을 직접 처리하는 제공업체를 사용하십시오. Twilio는 미국과 캐나다 번호에 대해 이를 처리합니다. 키워드와 자동 답장을 바꾸려면 번호를 Twilio Messaging Service에 넣고, Advanced Opt-Out을 켜고, 그 Messaging Service로 문자를 보내십시오."
+
+#. Label of the reference (Data) field in DocType 'Cit Connection Card'
+msgid "Reply ID"
+msgstr "응답 ID"
+
+#, python-brace-format
+msgid "Reply: {0}"
+msgstr "응답: {0}"
 
 #. Label of the report (Attach) field in DocType 'Cit Background Check'
 msgid "Report"
@@ -24050,6 +24318,10 @@ msgstr "시작일"
 msgid "Since a Frappe 16 update in October 2026, Frappe turns on AI access (MCP) for every site. Churchit turned it off on this site and keeps it off until you turn on AI in Church AI Settings."
 msgstr "2026년 10월 Frappe 16 업데이트 이후 Frappe는 모든 사이트에서 AI 접근(MCP)을 켭니다. Churchit은 이 사이트에서 이를 껐으며, 교회 AI 설정에서 AI를 켤 때까지 계속 꺼 둡니다."
 
+#. Label of the site_key (Password) field in DocType 'Cit Connected Site'
+msgid "Site Key"
+msgstr "사이트 키"
+
 #. Label of the skill (Link) field in DocType 'Cit Person Skill'
 #. Label of the skill_name (Data) field in DocType 'Cit Skill'
 #. Option for the 'Category' (Select) field in DocType 'Cit Skill'
@@ -24147,6 +24419,10 @@ msgstr "일부 행사는 로그인한 교인만 신청할 수 있습니다."
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Some mail apps, such as Apple Mail, load every email when it arrives, so a copy can show Read even though nobody opened it. If you don't want this tracking, untick Track Email Status. If you keep it, mention it in the church's privacy notice."
 msgstr "Apple Mail 같은 일부 메일 앱은 이메일이 도착하면 바로 모든 이메일을 불러오므로, 아무도 열지 않은 사본도 읽음으로 표시될 수 있습니다. 이 추적을 중지하려면 이메일 상태 추적의 선택을 해제하십시오. 계속 사용한다면 교회의 개인정보 처리방침에 이 내용을 밝히십시오."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Some of these cards have no last name. Churchit never links a card like that to someone in People. It adds a new Visitor instead, and the follow-up card asks you to get the last name."
+msgstr "EvangelizeIT에서 온 카드에는 성이 없을 수 있습니다. 그러면 Churchit은 카드를 교인 목록의 누구와도 연결하지 않습니다. 새 방문자를 추가하고, 후속 관리 카드가 성을 알아보라고 요청합니다."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Some organizations have more than one congregation: a main church with branch or satellite churches, or several campuses. Churchit can keep them all in one site. Each church then has its own people, events, giving and settings, and each church's staff see only their own church's records, unless something is shared. People and families are the exception: by default every church can look them up (see One people directory)."
@@ -24299,6 +24575,9 @@ msgstr "진행 단계"
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
 msgid "Start"
 msgstr "시작"
+
+msgid "Start Again"
+msgstr "다시 시작"
 
 #. Label of the start_date (Date) field in DocType 'Cit Budget'
 #. Label of the start_date (Date) field in DocType 'Cit Fund'
@@ -24461,6 +24740,9 @@ msgstr "완료한 단계"
 msgid "Still to give"
 msgstr "남은 금액"
 
+msgid "Stop"
+msgstr "중지"
+
 #, python-brace-format
 msgid "Stop all emails from {0} to {1}?"
 msgstr "{0}에서 {1}(으)로 보내는 모든 이메일을 중지하시겠습니까?"
@@ -24471,6 +24753,18 @@ msgstr "이 링크를 중지하고 새 링크 만들기"
 #, python-brace-format
 msgid "Stop {0} emails from {1} to {2}?"
 msgstr "{1}에서 {2}(으)로 보내는 {0} 이메일을 중지하시겠습니까?"
+
+#, python-brace-format
+msgid "Stop {0}? It cannot send new replies or see member details. Churchit still takes back a reply that a friend withdraws."
+msgstr "{0}을(를) 중지하시겠습니까? 새 응답을 보내거나 교인 정보를 볼 수 없게 됩니다. 친구가 응답을 철회하면 Churchit은 여전히 철회합니다."
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Stopped"
+msgstr "중지됨"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Stopped by the app"
+msgstr "앱에서 중지함"
 
 #. Label of the streamed (Check) field in DocType 'Cit Event'
 msgid "Streamed"
@@ -24685,6 +24979,11 @@ msgstr "유형별 이름표 형식"
 #. Description of a step in the Form Tour 'Prayer'
 msgid "Tag the prayer with topics to group and report on what the congregation is praying about."
 msgstr "기도 제목에 주제 태그를 달아, 성도들이 무엇을 위해 기도하는지 묶어서 보고할 수 있게 하십시오."
+
+#. Label of the allow_connected_sites (Check) field in DocType 'Cit People
+#. Settings'
+msgid "Take Connections from Apps on Other Sites"
+msgstr "다른 사이트의 앱 연결 받기"
 
 msgid "Take attendance"
 msgstr "출석 체크"
@@ -24991,6 +25290,10 @@ msgstr "<b>소통</b> 워크스페이스에는 바로 가기가 두 개 있습�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
 msgstr "<b>연결된 AI 앱</b> 보고서(설정 사이드바, 모듈 설정)는 연결이 활성 상태인 각 사람과 앱을 나열합니다: 연결한 시점, 토큰을 마지막으로 갱신한 시점, 보유한 활성 토큰 수. 토큰 자체는 절대 표시하지 않습니다. 앱을 로그아웃시키려면 알림에 있는 링크를 사용하거나, <b>OAuth Bearer Token</b>을 열어 사람과 앱으로 필터링한 다음 토큰을 삭제하거나 상태를 Revoked로 설정하십시오. 사람은 자신의 Third Party Apps 페이지에서 직접 앱 연결을 해지할 수도 있습니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The <b>Consent</b> section shows how the friend agreed to be contacted. <b>How They Agreed</b> is Web Form if they agreed on the page, or Verbal if they told a member. <b>Agreed On</b> is when they agreed, and <b>Wording</b> is the text they saw. If they also asked for church news, Churchit records their yes to Church News with the same details. Nobody can change these after the card is saved."
+msgstr "카드의 <b>동의</b> 섹션은 친구가 연락받는 데 어떻게 동의했는지 보여 줍니다. 친구가 페이지에서 동의했으면 <b>동의 방법</b>은 웹 양식이고, 교인에게 말했으면 구두입니다. <b>동의 일시</b>는 친구가 동의한 때이고, <b>문구</b>는 친구가 본 동의 문구입니다. 친구가 교회 소식을 원했으면 Churchit은 이 값들로 교회 뉴스에 대한 동의를 기록합니다. 카드를 저장한 뒤에는 아무도 이 값들을 바꿀 수 없습니다."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. Messages from the contact form go to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that's empty."
@@ -25322,6 +25625,10 @@ msgstr "세대주는 대표 연락인이 됩니다. 자녀는 자녀가 되고, 
 msgid "The Household Primary Contact becomes the family's Primary Contact. Anyone with Child set becomes a Child, and everyone else an Adult."
 msgstr "가정 대표 연락인은 가족의 대표 연락인이 됩니다. 자녀로 설정된 사람은 자녀가 되고, 나머지는 성인이 됩니다."
 
+#. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
+msgid "The ID of the reply in another app, such as EvangelizeIT, that sent this card."
+msgstr "이 카드를 보낸 다른 앱(예: EvangelizeIT)의 응답 ID입니다."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "교인 워크스페이스의 비활성 전환 후보 카드와 첫 방문자 카드는 교회에서 이 목록에 있는 사람 수를 셉니다."
@@ -25528,12 +25835,21 @@ msgstr "답변에 {0}이(가) 빠져 있습니다."
 msgid "The answers could not be read."
 msgstr "답변을 읽을 수 없습니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The app can also end the connection itself. The site then shows <b>Stopped by the app</b>, and the people who can approve it get a notice."
+msgstr "앱이 직접 연결을 끝낼 수도 있습니다. 그러면 사이트에 <b>앱에서 중지함</b>이 표시되고, 승인할 수 있는 사람들이 알림을 받습니다."
+
 msgid "The app chose this name. Revoke it by deleting its tokens."
 msgstr "앱이 직접 정한 이름입니다. 앱의 토큰을 삭제하여 접근 권한을 취소하십시오."
 
 #. Description of a step in the Form Tour 'Website Settings'
 msgid "The app installs a theme named <b>Churchit</b> and selects it here. Switching to Standard drops the church styling, so change it only if you have built your own theme."
 msgstr "앱은 <b>Churchit</b>이라는 테마를 설치하고 여기에서 선택합니다. Standard로 바꾸면 교회 스타일이 사라지므로, 직접 테마를 만든 경우에만 바꾸십시오."
+
+#. Description of the 'From Connected Site' (Link) field in DocType 'Cit
+#. Connection Card'
+msgid "The app on another website that sent this card."
+msgstr "이 카드를 보낸 다른 웹사이트의 앱입니다."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
@@ -25572,6 +25888,12 @@ msgstr "교인이 인적 사항 페이지에서 입력하는 생년월일입니�
 #. Paragraph text in the Manual: People Workspace
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "<b>원하는 것</b> 아래의 체크박스는 환영 카드 관심사 목록에서 가져옵니다. 처음에는 그룹 참여, 팀에서 봉사, 구원에 대해 알아보기, 세례에 대해 알아보기, 교인 등록에 대해 알아보기, 목사님과 대화하기가 있습니다. 이름을 바꾸거나 삭제하거나 직접 추가할 수 있습니다. 방문자가 이 중 하나를 체크할 때 워크플로를 시작하려면, 그 관심사를 지정한 환영 카드 시작 조건을 워크플로에 추가하십시오."
+
+msgid "The call is not valid."
+msgstr "호출이 올바르지 않습니다."
+
+msgid "The card has no last name. Ask for it."
+msgstr "카드에 성이 없습니다. 성을 물어보세요."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
@@ -25631,6 +25953,9 @@ msgstr "제한 대상자가 데려갈 수 없는 어린이입니다."
 msgid "The church describes the gift but doesn't put a value on it, so a non-cash row can't have an amount. The giver's statement shows the description instead. Non-cash gifts don't change fund balances, collection totals or the giving reports. You can mark another Payment Type as non-cash on its form."
 msgstr "교회는 헌금 물품을 설명할 뿐 가치를 매기지 않으므로, 현물 행에는 금액을 넣을 수 없습니다. 헌금자의 내역서에는 금액 대신 설명이 표시됩니다. 현물 헌금은 기금 잔액, 헌금 집계 합계, 헌금 보고서에 영향을 주지 않습니다. 다른 결제 수단도 해당 양식에서 현물로 표시할 수 있습니다."
 
+msgid "The church did not approve this app."
+msgstr "교회가 이 앱을 승인하지 않았습니다."
+
 msgid "The church does not use AI now. Your choice applies if the church turns AI on."
 msgstr "교회는 현재 AI를 사용하지 않습니다. 교회가 AI를 켜면 이 선택이 적용됩니다."
 
@@ -25669,6 +25994,12 @@ msgstr "교회 기록, 신앙 고백과 그 성경 구절."
 msgid "The church shares a bulletin here after each service."
 msgstr "교회는 예배가 끝날 때마다 여기에 주보를 공유합니다."
 
+msgid "The church site did not take this reply."
+msgstr "교회 사이트가 이 응답을 받지 않았습니다."
+
+msgid "The church stopped this app."
+msgstr "교회가 이 앱을 중지했습니다."
+
 #. Description of the 'Shared By' (Link) field in DocType 'Cit Question Set'
 msgid "The church that shared these questions. If sharing stops, they go back to it."
 msgstr "이 질문을 공유한 교회입니다. 공유를 중단하면 질문은 이 교회로 돌아갑니다."
@@ -25696,6 +26027,11 @@ msgstr "교회는 현재 AI를 사용하고 있습니다."
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "교회 시스템은 AI를 사용하여 직원을 도울 수 있습니다: 브리핑, 메모 초안, 보고서 설명, 새 요청에 대한 제안."
 
+#. Description of the 'Churches' (Table MultiSelect) field in DocType 'Cit
+#. Connected Site'
+msgid "The churches that can get replies from this app."
+msgstr "이 앱의 응답을 받을 수 있는 교회입니다."
+
 #. Description of a step in the Form Tour 'Check-In Settings'
 msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
 msgstr "한 번에 함께 체크인한 모든 사람이 같은 코드를 공유하므로, 형제자매는 각자가 아니라 하나의 인계 태그를 받게 됩니다."
@@ -25711,6 +26047,14 @@ msgstr "헌금 집계 행에 교인이 지정되지 않으므로 이 결제는 �
 #. Case'
 msgid "The concern, in a few factual words."
 msgstr "우려하는 내용을 사실만 간단히 쓰십시오."
+
+#. Description of the 'Wording' (Small Text) field in DocType 'Cit Connection
+#. Card'
+msgid "The consent text that the person agreed to, as the page or the card showed it."
+msgstr "페이지나 카드에 표시된 그대로의, 당사자가 동의한 동의 문구입니다."
+
+msgid "The contact has no reference."
+msgstr "연락처에 참조 ID가 없습니다."
 
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
@@ -25863,6 +26207,10 @@ msgstr "필드가 비어 있습니다. 먼저 텍스트를 입력하거나 작�
 #. Paragraph text in the Manual: People Workspace
 msgid "The field shows on the Church Fields tab, and you can filter lists on it. If a later update moves fields on the form, open Customize Form, choose Person or Family and click <b>Actions</b>, then <b>Reset Layout</b>. Your fields stay. Never use Reset All Customizations, because it deletes them."
 msgstr "이 필드는 교회 필드 탭에 표시되며, 목록을 이 필드로 필터링할 수 있습니다. 이후 업데이트로 양식의 필드 위치가 바뀌면, 양식 사용자 정의(Customize Form)를 열고 교인 또는 가족을 선택한 다음 <b>작업</b>, <b>레이아웃 초기화</b>를 차례로 클릭하십시오. 직접 추가한 필드는 그대로 남습니다. 모든 사용자 정의 초기화(Reset All Customizations)는 그 필드를 삭제하므로 절대 사용하지 마십시오."
+
+#, python-brace-format
+msgid "The field {0} is not valid."
+msgstr "{0} 필드가 올바르지 않습니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The figures update soon after a record is saved, and again every night. They count records from the person's own church and shared records."
@@ -26167,6 +26515,10 @@ msgstr "모델 점검 실패"
 msgid "The model check failed. Ask your administrator to read the Error Log."
 msgstr "모델 점검에 실패했습니다. 관리자에게 Error Log를 확인해 달라고 요청하십시오."
 
+#. Description of the 'Cards a Day' (Int) field in DocType 'Cit Connected Site'
+msgid "The most Connection Cards that this app can make in one day."
+msgstr "이 앱이 하루에 만들 수 있는 최대 환영 카드 수입니다."
+
 #. Description of the 'Capacity' (Int) field in DocType 'Cit Event Sign-Up
 #. Selection'
 msgid "The most attendees who can choose this. 0 means no limit."
@@ -26420,6 +26772,10 @@ msgstr "이 카드와 일치한 교인 또는 이 카드로 추가된 방문자�
 msgid "The person this statement is addressed to."
 msgstr "이 내역서를 받는 교인입니다."
 
+#, python-brace-format
+msgid "The person withdrew the reply that made Connection Card {0}."
+msgstr "당사자가 환영 카드 {0}을(를) 만든 응답을 철회했습니다."
+
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
 msgstr "Member(등록 교인), Visitor(방문자) 같은 교인의 Breeze 상태입니다. Churchit이 모르는 상태는 각각 교인 구분에 매핑하십시오."
@@ -26565,6 +26921,9 @@ msgstr "이 보고서는 단계를 하나 이상 마친 살아 있는 교인을 
 msgid "The request for {0} will be removed."
 msgstr "{0}을(를) 위한 요청이 삭제됩니다."
 
+msgid "The return address of the app is not valid."
+msgstr "앱의 반환 주소가 올바르지 않습니다."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The reviewer must be an enabled staff user who may read that church's prayer requests, care requests and follow-up cards, such as a Church Pastoral Care user. A church with no reviewer gets no suggestions. A Church Manager who is limited to some churches cannot turn suggestions on or change the reviewers. Prayer and care suggestions need a private model (Zero retention or Local)."
 msgstr "검토자는 사용 설정된 직원 사용자여야 하며, 그 교회의 기도 요청, 돌봄 요청, 후속 관리 카드를 읽을 수 있어야 합니다(예: 교회 목양 사용자). 검토자가 없는 교회는 제안을 받지 않습니다. 일부 교회로 제한된 교회 관리자는 제안을 켜거나 검토자를 변경할 수 없습니다. 기도 및 돌봄 제안에는 비공개 모델(보관 안 함 또는 로컬)이 필요합니다."
@@ -26625,6 +26984,12 @@ msgstr "위의 설정은 모든 교회에 적용됩니다. 여기에 행을 추�
 #. 'Cit Bulletin Settings'
 msgid "The settings above apply to every church. Church Roles are shared, but each church prints its own people."
 msgstr "위 설정은 모든 교회에 적용됩니다. 교회 직책은 공유되지만, 각 교회는 자기 교회 사람을 인쇄합니다."
+
+msgid "The signature of the call is not valid."
+msgstr "호출의 서명이 올바르지 않습니다."
+
+msgid "The site key of a connected site cannot change."
+msgstr "연결된 사이트의 사이트 키는 변경할 수 없습니다."
 
 #. Description of a step in the Form Tour 'Website Settings'
 msgid "The small icon browsers show on a tab and in bookmarks. When a member installs the site on their phone, the icons come with the app, not from here."
@@ -26982,12 +27347,21 @@ msgstr "해야 할 일(체크리스트나 할 일 목록과 같음)"
 msgid "Third"
 msgstr "셋째 주"
 
+msgid "This account cannot connect an app."
+msgstr "이 계정은 앱을 연결할 수 없습니다."
+
 msgid "This alms request already has an expense."
 msgstr "이 구제 요청에는 이미 지출이 있습니다."
 
 #, python-brace-format
 msgid "This app can now see and change what {0} can see and change. If you did not expect this, revoke it: {1}."
 msgstr "이제 이 앱은 {0}이(가) 보고 변경할 수 있는 것을 보고 변경할 수 있습니다. 예상하지 못한 일이라면 접근 권한을 취소하십시오: {1}."
+
+msgid "This app cannot send replies to this church."
+msgstr "이 앱은 이 교회에 응답을 보낼 수 없습니다."
+
+msgid "This app has reached its limit of replies for today."
+msgstr "이 앱은 오늘의 응답 한도에 도달했습니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "This asks everyone for a code, including members. To ask only staff, open the All role and untick <b>Two Factor Authentication</b>, then tick it on the Church Staff, Church Manager, Church Check-In and Church Follow-up roles."
@@ -27056,6 +27430,15 @@ msgstr "이 어린이의 부모는 2분 이내에 이미 호출되었습니다."
 
 msgid "This church is published to the public website"
 msgstr "이 교회는 공개 웹사이트에 게시되어 있습니다"
+
+msgid "This church site does not know this app."
+msgstr "이 교회 사이트는 이 앱을 알지 못합니다."
+
+msgid "This church site does not know this connected app."
+msgstr "이 교회 사이트는 이 연결된 앱을 알지 못합니다."
+
+msgid "This church site does not take connections from apps now."
+msgstr "이 교회 사이트는 현재 앱 연결을 받지 않습니다."
 
 msgid "This code is not from a contact verification card."
 msgstr "이 코드는 연락처 확인 카드의 코드가 아닙니다."
@@ -27328,6 +27711,9 @@ msgstr "이 설교는 볼 수 없습니다."
 
 msgid "This sermon is published to the public website"
 msgstr "이 설교는 공개 웹사이트에 게시되어 있습니다"
+
+msgid "This sign-in cannot connect an app."
+msgstr "이 로그인으로는 앱을 연결할 수 없습니다."
 
 msgid "This sign-up cannot be changed here"
 msgstr "이 신청은 여기에서 변경할 수 없습니다"
@@ -27741,6 +28127,10 @@ msgstr "주소를 변경하려면 교회 사무실에 알려 주십시오."
 msgid "To check a number, compare it with the list that its link opens. If you want the note only in the bell, untick Weekly AI Note under Email me for these notification types in your Notification Settings. You won't get a note while AI is off, or when all your churches keep away from AI."
 msgstr "숫자를 그 링크가 여는 목록과 대조해 확인하십시오. 메모를 알림 벨에서만 받으려면 알림 설정의 이메일로 받을 알림 유형에서 주간 AI 메모의 체크를 해제하십시오. AI가 꺼져 있거나 모든 교회가 AI에서 제외되어 있으면 메모를 받지 않습니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To close Churchit to every app on another website, turn off <b>Take Connections from Apps on Other Sites</b> in <b>People Settings</b>."
+msgstr "다른 웹사이트의 모든 앱에 대해 Churchit을 닫으려면 <b>교인 설정</b>에서 <b>다른 사이트의 앱 연결 받기</b>를 끄십시오."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "To email a receipt to each giver when a collection is submitted, tick <b>Email Receipts</b> on the Messages tab of <b>Giving Settings</b>. Each giver with an email address then gets one email with their amount. This is off on a new site, and while it's off, a submitted collection shows a note that givers get no receipt."
 msgstr "헌금 집계가 제출될 때 각 헌금자에게 영수증을 이메일로 보내려면 <b>헌금 설정</b>의 메시지 탭에서 <b>영수증 이메일 발송</b>을 체크하십시오. 이메일 주소가 있는 각 헌금자는 자신의 금액이 담긴 이메일을 한 통 받습니다. 새 사이트에서는 꺼져 있으며, 이때 제출된 헌금 집계에는 헌금자가 영수증을 받지 않는다는 안내가 표시됩니다."
@@ -27903,6 +28293,9 @@ msgstr "이 보고서를 스마트 목록으로 사용하려면 오른쪽 위의
 
 msgid "Today"
 msgstr "오늘"
+
+msgid "Too many apps wait for approval. Please try again later."
+msgstr "승인을 기다리는 앱이 너무 많습니다. 나중에 다시 시도하십시오."
 
 #. Label of the topic (Dynamic Link) field in DocType 'Cit Prayer Topic'
 msgid "Topic"
@@ -29729,6 +30122,11 @@ msgstr "증인"
 msgid "Word Mistakes"
 msgstr "단어별 틀린 횟수"
 
+#. Label of the consent_wording (Small Text) field in DocType 'Cit Connection
+#. Card'
+msgid "Wording"
+msgstr "문구"
+
 #. Label of the church_wording (Table) field in DocType 'Cit Giving Settings'
 msgid "Wording Per Church"
 msgstr "교회별 문구"
@@ -30791,6 +31189,14 @@ msgid "{0} apply to every church. Only someone who works across every church can
 msgstr "{0}은(는) 모든 교회에 적용됩니다. 모든 교회에 걸쳐 일하는 사람만 변경할 수 있습니다."
 
 #, python-brace-format
+msgid "{0} approved {1} when they signed in. You can stop it in {2}."
+msgstr "{0}이(가) 로그인하면서 {1}을(를) 승인했습니다. {2}에서 중지할 수 있습니다."
+
+#, python-brace-format
+msgid "{0} asks to connect to your church site"
+msgstr "{0}이(가) 교회 사이트 연결을 요청합니다"
+
+#, python-brace-format
 msgid "{0} assigned, {1} already had it."
 msgstr "{0}명 배정, {1}명은 이미 배정되어 있었습니다."
 
@@ -31005,6 +31411,10 @@ msgstr "{0}이(가) 교회 사이트에 앱을 연결했습니다"
 #, python-brace-format
 msgid "{0} connected an app, perhaps an AI app such as Claude or ChatGPT, to this site."
 msgstr "{0}이(가) 이 사이트에 앱(Claude나 ChatGPT 같은 AI 앱일 수 있음)을 연결했습니다."
+
+#, python-brace-format
+msgid "{0} connected {1} to your church site"
+msgstr "{0}이(가) {1}을(를) 교회 사이트에 연결했습니다"
 
 #, python-brace-format
 msgid "{0} created, {1} rebuilt."
@@ -31575,6 +31985,10 @@ msgid "{0} statements that no giver needs any more were deleted."
 msgstr "더 이상 어떤 헌금자에게도 필요하지 않은 내역서 {0}건을 삭제했습니다."
 
 #, python-brace-format
+msgid "{0} stopped its connection"
+msgstr "{0}이(가) 연결을 중지했습니다"
+
+#, python-brace-format
 msgid "{0} to {1}"
 msgstr "{0} ~ {1}"
 
@@ -31621,6 +32035,10 @@ msgstr "{0}은(는) 이제 {1}에서 보내는 이메일을 받지 않습니다.
 #, python-brace-format
 msgid "{0} will no longer receive {1} emails from {2}."
 msgstr "{0}은(는) 이제 {2}에서 보내는 {1} 이메일을 받지 않습니다."
+
+#, python-brace-format
+msgid "{0} will send no more replies. Churchit still takes back a reply that a friend withdraws."
+msgstr "{0}은(는) 더 이상 응답을 보내지 않습니다. 친구가 응답을 철회하면 Churchit은 여전히 철회합니다."
 
 #, python-brace-format
 msgid "{0} works in {1}, not in {2}. Linking it to this person does not change that."
@@ -31758,6 +32176,10 @@ msgstr "{0}: {1} ({2})"
 #, python-brace-format
 msgid "{0}: {1} is longer than {2} characters."
 msgstr "{0}: {1}이(가) {2}자보다 깁니다."
+
+#, python-brace-format
+msgid "{1} signed in on {0} and asked to connect it. Approve or refuse it in {2}."
+msgstr "{1}이(가) {0}에 로그인하여 연결을 요청했습니다. {2}에서 승인하거나 거절하십시오."
 
 #, python-brace-format, python-format
 msgid "{{ first_name }}, a reminder: you serve as {{ position }} at {{ event }} on {{ date }}{% if time %} at {{ time }}{% endif %}. If you cannot come, answer here: {{ response_link }}"

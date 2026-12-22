@@ -1,0 +1,432 @@
+# This source code is freely given for the sake of the gospel (Matthew 10:8)
+# and is licensed under MIT No Attribution (MIT-0).
+
+from unittest.mock import call, patch
+
+import frappe
+from frappe.utils import add_days, add_to_date, add_years, convert_utc_to_system_timezone, get_datetime, today
+
+from churchit.cit_communications.consent import allowed, latest_statuses
+from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
+	EMAIL,
+	GIVEN,
+	PHONE,
+	SMS,
+	VERBAL,
+	WITHDRAWN,
+	record,
+)
+from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
+	CHURCH_NEWS,
+	PASTORAL_CARE,
+	create_communication_purposes,
+)
+from churchit.cit_foundations.church_access import set_user_church
+from churchit.cit_people import people_provider as provider
+from churchit.cit_people.derived import BIRTH
+from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import CONNECTION_CARD
+from churchit.cit_people.followup import CLOSED, OPEN, add_card
+from churchit.cit_people.privacy import anonymize
+from churchit.tests.helpers import (
+	RollbackEachTest,
+	ensure,
+	ensure_root_church,
+	ensure_user,
+	force_single_church,
+	make_person,
+	make_two_churches,
+)
+
+CARD = "Cit Connection Card"
+FOLLOW_UP_CARD = "Cit Follow-up Card"
+
+
+def make_contact(reference: str, **values) -> dict:
+	"""A contact as another app hands it over: a friend who agreed on the page, with no church news."""
+	return {
+		"reference": reference,
+		"source_app": "EvangelizeIT",
+		"first_name": "_Test Friend",
+		"last_name": None,
+		"email": None,
+		"phone": None,
+		"address": None,
+		"message": None,
+		"wants": ["pray"],
+		"how_heard": "EvangelizeIT: The Romans Road",
+		"church": None,
+		"language": "en",
+		"church_news": False,
+		"consent_method": "On the page",
+		"consent_wording": "_Test consent text, version 1",
+		"consented_at": str(add_days(get_datetime(), -1)),
+		"is_adult": True,
+		**values,
+	}
+
+
+def make_workflow(name: str, triggers: list[dict]) -> str:
+	workflow = frappe.get_doc(
+		{
+			"doctype": "Cit Follow-up Workflow",
+			"workflow_name": name,
+			"steps": [{"step": "Call"}],
+			"triggers": triggers,
+		}
+	)
+	return workflow.insert(ignore_permissions=True).name
+
+
+class PeopleProviderTestCase(RollbackEachTest):
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		ensure_root_church()
+		create_communication_purposes()
+
+	def setUp(self):
+		super().setUp()
+		# A card queues its processing after the commit a test never makes; tests process it themselves.
+		enqueue = patch("frappe.enqueue_doc")
+		self.enqueue_doc = enqueue.start()
+		self.addCleanup(enqueue.stop)
+		frappe.db.set_single_value("Cit People Settings", "match_threshold", 80)
+
+	def receive(self, reference: str, **values) -> frappe.model.document.Document:
+		result = provider.receive_contact(make_contact(reference, **values))
+		self.assertEqual(result["doctype"], CARD)
+		return frappe.get_doc(CARD, result["name"])
+
+	def process(self, card) -> frappe.model.document.Document:
+		card.process()
+		return frappe.get_doc(CARD, card.name)
+
+
+class TestReceiveContact(PeopleProviderTestCase):
+	def test_a_contact_makes_one_card_and_a_second_call_finds_it(self):
+		contact = make_contact("_test-provider-twice", email="_test_provider_twice@example.com")
+
+		first = provider.receive_contact(contact)
+		second = provider.receive_contact(contact)
+
+		self.assertEqual(first, second)
+		self.assertEqual(frappe.db.count(CARD, {"reference": "_test-provider-twice"}), 1)
+		self.assertEqual(frappe.db.get_value(CARD, first["name"], "status"), "New")
+
+	def test_a_retry_queues_a_waiting_card_again_and_never_a_processed_one(self):
+		contact = make_contact("_test-provider-retry", last_name="Retry")
+		card = frappe.get_doc(CARD, provider.receive_contact(contact)["name"])
+
+		def processing_queued() -> int:
+			return self.enqueue_doc.call_args_list.count(
+				call(CARD, card.name, "process", enqueue_after_commit=True)
+			)
+
+		provider.receive_contact(contact)
+		self.assertEqual(processing_queued(), 2)
+
+		self.process(card)
+		provider.receive_contact(contact)
+		self.assertEqual(processing_queued(), 2)
+
+	def test_an_adult_may_come_as_a_check_value(self):
+		"""Frappe keeps a Check as 1, so the other app may hand over the value that it stores."""
+		self.assertEqual(self.receive("_test-provider-check", is_adult=1).reference, "_test-provider-check")
+
+	def test_the_card_carries_the_contact(self):
+		card = self.receive(
+			"_test-provider-fields",
+			last_name="Rivers",
+			email="_test_provider_fields@example.com",
+			message="_Test Please call after six.",
+		)
+
+		self.assertEqual(card.first_name, "_Test Friend")
+		self.assertEqual(card.last_name, "Rivers")
+		self.assertEqual(card.email, "_test_provider_fields@example.com")
+		self.assertEqual(card.how_heard, "EvangelizeIT: The Romans Road")
+		self.assertTrue(card.message.startswith("_Test Please call after six."))
+		self.assertEqual(card.consent_method, "Web Form")
+		self.assertEqual(card.consent_wording, "_Test consent text, version 1")
+
+	def test_a_reply_kind_named_like_an_interest_becomes_that_interest(self):
+		ensure("Cit Connection Card Interest", {"interest": "Please pray for me"})
+
+		card = self.receive(
+			"_test-provider-kinds", wants=["pray", "question"], address="_Test 12 Example Road"
+		)
+
+		self.assertEqual([row.interest for row in card.interests], ["Please pray for me"])
+		self.assertIn("I have a question", card.message)
+		self.assertNotIn("Please pray for me", card.message)
+		self.assertIn("_Test 12 Example Road", card.message)
+
+	def test_church_news_ticks_the_box_beside_each_contact_given(self):
+		news = self.receive("_test-provider-news", church_news=True, email="_test_provider_news@example.com")
+		no_news = self.receive(
+			"_test-provider-no-news", email="_test_provider_no_news@example.com", phone="+1 555 010 4491"
+		)
+
+		self.assertEqual((news.email_consent, news.sms_consent), (1, 0))
+		self.assertEqual((no_news.email_consent, no_news.sms_consent), (0, 0))
+
+	def test_a_contact_it_cannot_take_is_refused_with_a_reason(self):
+		refused = {
+			"_test-provider-minor": {"is_adult": False},
+			"_test-provider-no-age": {"is_adult": None},
+			"_test-provider-kind": {"wants": ["dance"]},
+			"_test-provider-method": {"consent_method": "Shouted"},
+			"_test-provider-future": {"consented_at": str(add_days(get_datetime(), 1))},
+		}
+		for reference, values in refused.items():
+			with self.assertRaises(frappe.ValidationError, msg=reference):
+				provider.receive_contact(make_contact(reference, **values))
+		with self.assertRaises(frappe.ValidationError):
+			provider.receive_contact(make_contact(None))
+
+		self.assertFalse(frappe.db.exists(CARD, {"reference": ("in", list(refused))}))
+
+	def test_a_time_with_a_zone_is_kept_in_the_sites_time(self):
+		card = self.receive("_test-provider-zone", consented_at="2026-12-01T10:00:00+00:00")
+
+		expected = convert_utc_to_system_timezone(get_datetime("2026-12-01 10:00:00")).replace(tzinfo=None)
+		self.assertEqual(get_datetime(card.consented_at), expected)
+
+	def test_a_long_how_heard_is_cut_to_fit(self):
+		card = self.receive("_test-provider-long", how_heard="EvangelizeIT: " + "x" * 200)
+		self.assertEqual(len(card.how_heard), 140)
+
+	def test_a_processed_card_records_church_news_as_the_person_agreed(self):
+		agreed_on = add_to_date(get_datetime(), hours=-3).replace(microsecond=0)
+		card = self.process(
+			self.receive(
+				"_test-provider-told",
+				last_name="Told",
+				email="_test_provider_told@example.com",
+				church_news=True,
+				consent_method="Told a member",
+				consented_at=str(agreed_on),
+			)
+		)
+
+		rows = frappe.get_all(
+			"Cit Communication Consent",
+			filters={"person": card.person},
+			fields=["channel", "purpose", "status", "method", "recorded_on", "notes"],
+		)
+		self.assertEqual(
+			rows,
+			[
+				{
+					"channel": EMAIL,
+					"purpose": CHURCH_NEWS,
+					"status": GIVEN,
+					"method": VERBAL,
+					"recorded_on": agreed_on,
+					"notes": "_Test consent text, version 1",
+				}
+			],
+		)
+
+
+class TestHooks(PeopleProviderTestCase):
+	def test_the_hooks_name_the_provider_and_the_palette(self):
+		"""Other apps find Churchit only through these hooks, so a wrong path would cut them off with no error."""
+		hooks = frappe.get_hooks(app_name="churchit")
+
+		self.assertIs(frappe.get_module(hooks["ibt_people_provider"][-1]), provider)
+		self.assertIsInstance(frappe.get_attr(hooks["ibt_palette_style"][-1])(), str)
+
+
+class TestContactStatus(PeopleProviderTestCase):
+	def test_a_card_waits_then_is_done_then_gone_when_the_person_is_erased(self):
+		card = self.receive("_test-provider-status", last_name="Status")
+		self.assertEqual(provider.get_contact_status(CARD, card.name), "waiting")
+
+		card = self.process(card)
+		self.assertEqual(provider.get_contact_status(CARD, card.name), "done")
+
+		anonymize(card.person)
+		self.assertEqual(provider.get_contact_status(CARD, card.name), "gone")
+
+	def test_a_deleted_card_is_gone(self):
+		card = self.receive("_test-provider-deleted")
+		frappe.delete_doc(CARD, card.name, ignore_permissions=True)
+
+		self.assertEqual(provider.get_contact_status(CARD, card.name), "gone")
+
+	def test_another_doctype_is_refused(self):
+		with self.assertRaises(ValueError):
+			provider.get_contact_status("Cit Person", "anything")
+		with self.assertRaises(ValueError):
+			provider.withdraw_contact("Cit Person", "anything")
+
+
+class TestWithdrawContact(PeopleProviderTestCase):
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		cls.workflow = make_workflow("_Test Provider Welcome", [{"trigger": CONNECTION_CARD}])
+		cls.other_workflow = make_workflow("_Test Provider By Hand", [])
+
+	def test_withdrawing_stops_only_the_church_news_that_the_card_gave_and_closes_its_follow_up_once(self):
+		card = self.process(
+			self.receive(
+				"_test-provider-withdraw",
+				last_name="Withdraw",
+				email="_test_provider_withdraw@example.com",
+				phone="+1 555 010 4492",
+				church_news=True,
+			)
+		)
+		record([card.person], EMAIL, GIVEN, PASTORAL_CARE)
+		follow_up = frappe.db.get_value(FOLLOW_UP_CARD, {"source_name": card.name, "workflow": self.workflow})
+		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, follow_up, "status"), OPEN)
+
+		provider.withdraw_contact(CARD, card.name)
+		rows = frappe.db.count("Cit Communication Consent", {"person": card.person})
+		provider.withdraw_contact(CARD, card.name)
+
+		self.assertEqual(frappe.db.count("Cit Communication Consent", {"person": card.person}), rows)
+		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, follow_up, "status"), CLOSED)
+		for channel in (EMAIL, SMS):
+			self.assertEqual(
+				latest_statuses([card.person], channel, CHURCH_NEWS), {card.person: WITHDRAWN}, channel
+			)
+		self.assertTrue(allowed(card.person, EMAIL, PASTORAL_CARE))
+		self.assertFalse(
+			frappe.db.exists("Cit Communication Consent", {"person": card.person, "channel": PHONE})
+		)
+		self.assertFalse(
+			frappe.db.exists(
+				"Cit Communication Consent", {"person": card.person, "purpose": ("is", "not set")}
+			)
+		)
+
+	def test_withdrawing_a_card_without_church_news_keeps_the_church_news_given_before(self):
+		card = self.process(
+			self.receive(
+				"_test-provider-no-news", last_name="NoNews", email="_test_provider_no_news@example.com"
+			)
+		)
+		record([card.person], EMAIL, GIVEN, CHURCH_NEWS)
+
+		provider.withdraw_contact(CARD, card.name)
+
+		self.assertTrue(allowed(card.person, EMAIL, CHURCH_NEWS))
+
+	def test_withdrawing_leaves_follow_up_that_the_card_did_not_start(self):
+		card = self.process(self.receive("_test-provider-other", last_name="Other"))
+		by_hand = add_card(card.person, self.other_workflow, reason="_Test started by hand")
+
+		provider.withdraw_contact(CARD, card.name)
+
+		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, by_hand, "status"), OPEN)
+
+	def test_withdrawing_a_card_not_processed_yet_deletes_it(self):
+		card = self.receive("_test-provider-early", email="_test_provider_early@example.com")
+
+		provider.withdraw_contact(CARD, card.name)
+		provider.withdraw_contact(CARD, card.name)
+
+		self.assertFalse(frappe.db.exists(CARD, card.name))
+		self.assertEqual(provider.get_contact_status(CARD, card.name), "gone")
+
+
+class TestMemberLookups(PeopleProviderTestCase):
+	def make_member(self, user: str, birth_date=None) -> str:
+		ensure_user(user, "_Test Provider")
+		life_events = [{"event_type": BIRTH, "date": birth_date}] if birth_date else []
+		return make_person("_Test Provider", "Member", user=user, life_events=life_events).name
+
+	def test_the_age_is_adult_from_the_18th_birthday(self):
+		self.make_member("_test_provider_adult@example.com", add_years(today(), -18))
+		self.make_member("_test_provider_minor@example.com", add_days(add_years(today(), -18), 1))
+
+		self.assertEqual(provider.get_age_status("_test_provider_adult@example.com"), "adult")
+		self.assertEqual(provider.get_age_status("_test_provider_minor@example.com"), "minor")
+
+	def test_the_age_is_unknown_without_a_birth_date_or_a_person(self):
+		self.make_member("_test_provider_no_birth@example.com")
+		ensure_user("_test_provider_no_person@example.com", "_Test Provider")
+
+		self.assertIsNone(provider.get_age_status("_test_provider_no_birth@example.com"))
+		self.assertIsNone(provider.get_age_status("_test_provider_no_person@example.com"))
+
+	def test_send_push_says_whether_a_browser_took_it(self):
+		with patch("churchit.cit_communications.push.send_push", side_effect=[2, 0]) as send:
+			self.assertTrue(
+				provider.send_push("_test@example.com", "3 friends", "Pray today.", "/evangelize")
+			)
+			self.assertFalse(
+				provider.send_push("_test@example.com", "3 friends", "Pray today.", "/evangelize")
+			)
+
+		send.assert_called_with("_test@example.com", "3 friends", "Pray today.", "/evangelize")
+
+
+class TestChurchLookups(PeopleProviderTestCase):
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		cls.root, cls.branch_a, cls.branch_b = make_two_churches()
+		cls.addClassCleanup(frappe.clear_cache)
+		cls.leader = ensure_user("_test_provider_leader_a@example.com", "LeaderA", roles=("Church Manager",))
+		make_person("_Test Provider", "Leader A", church=cls.branch_a, user=cls.leader)
+
+	def test_every_church_is_listed_with_its_title_the_main_church_first(self):
+		churches = provider.get_churches()
+
+		self.assertEqual(churches[0]["name"], self.root)
+		names = [church["name"] for church in churches]
+		self.assertTrue({self.root, self.branch_a, self.branch_b} <= set(names))
+		title = frappe.db.get_value("Cit Church", self.branch_a, "church_name")
+		self.assertIn({"name": self.branch_a, "title": title}, churches)
+
+	def test_a_leader_sees_their_own_church_and_a_member_has_one(self):
+		self.assertEqual(provider.get_leader_churches(self.leader), [self.branch_a])
+		self.assertIsNone(provider.get_leader_churches("Administrator"))
+		self.assertEqual(provider.get_member_church(self.leader), self.branch_a)
+		self.assertIsNone(provider.get_member_church("_test_provider_nobody@example.com"))
+
+	def test_a_login_without_a_person_belongs_to_its_own_church(self):
+		login = ensure_user("_test_provider_login@example.com", "Login")
+		set_user_church(login, self.branch_b)
+		self.addCleanup(frappe.set_user, "Administrator")
+
+		for asked_by in ("Administrator", "Guest", self.leader):
+			frappe.set_user(asked_by)
+			self.assertEqual(provider.get_member_church(login), self.branch_b)
+			self.assertIsNone(provider.get_member_church("Administrator"))
+
+	def test_one_church_means_every_church(self):
+		force_single_church()
+		self.assertIsNone(provider.get_leader_churches(self.leader))
+
+	def test_the_contact_line_is_the_published_churchs_else_the_main_churchs(self):
+		emails = {}
+		for index, (church, publish) in enumerate(((self.root, 0), (self.branch_a, 1), (self.branch_b, 0))):
+			emails[church] = f"_test_provider_church_{index}@example.com"
+			values = {"publish": publish, "phone": "+1 555 010 4493", "email": emails[church]}
+			frappe.db.set_value("Cit Church", church, values)
+			frappe.clear_document_cache("Cit Church", church)
+			self.addCleanup(frappe.clear_document_cache, "Cit Church", church)
+
+		for church, expected in (
+			(self.branch_a, self.branch_a),
+			(self.branch_b, self.root),
+			(None, self.root),
+		):
+			name = frappe.db.get_value("Cit Church", expected, "church_name")
+			self.assertEqual(
+				provider.get_contact_line(church), f"{name} · +1 555 010 4493 · {emails[expected]}"
+			)
+
+	def test_no_contact_line_without_a_phone_or_email(self):
+		frappe.db.set_value("Cit Church", self.root, {"phone": None, "email": None})
+		frappe.db.set_single_value("Contact Us Settings", {"phone": None, "email_id": None})
+		for doctype, name in (("Cit Church", self.root), ("Contact Us Settings", "Contact Us Settings")):
+			frappe.clear_document_cache(doctype, name)
+			self.addCleanup(frappe.clear_document_cache, doctype, name)
+
+		self.assertIsNone(provider.get_contact_line(None))

@@ -69,9 +69,11 @@ GLOBAL_DOCTYPES = {
 	},
 	"belongs to one person rather than one church": {
 		"Cit Bible Memory Item",
+		"Cit Connected Site Member",
 		"Cit Memory Session",
 		"Cit Push Subscription",
 	},
+	"a link to an app on another site, approved for every church by an approver": {"Cit Connected Site"},
 	"the church tree itself": {"Cit Church"},
 	"virtual import targets that store nothing; the records they make take the importer's church": {
 		"Cit Breeze Import",

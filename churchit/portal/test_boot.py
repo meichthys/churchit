@@ -4,6 +4,7 @@
 from unittest.mock import patch
 
 import frappe
+from frappe.apps import get_apps
 from frappe.utils import set_request
 from frappe.website.path_resolver import resolve_path
 from frappe.website.serve import get_response
@@ -12,7 +13,7 @@ from churchit.church_scope import root_church
 from churchit.cit_website.pages import sync_page_switches
 from churchit.portal import access, realtime
 from churchit.portal.boot import get_boot
-from churchit.portal.nav import APP_PAGES, get_menu
+from churchit.portal.nav import APP_PAGES, get_menu, get_other_apps
 from churchit.tests.helpers import RollbackEachTest, ensure_root_church, ensure_user, make_person
 from churchit.www import member_portal
 
@@ -155,6 +156,54 @@ class TestMemberPortalPage(RollbackEachTest):
 		frappe.set_user(MEMBER)
 
 		self.assertNotIn("calendar", [link["page"] for link in get_menu()["site_links"]])
+
+	def test_the_menu_lists_the_other_apps_and_no_desk_app(self):
+		frappe.set_user(MEMBER)
+		apps = [
+			{"name": "churchit", "title": "Churchit", "route": "/desk/summary", "logo": None},
+			{"name": "example_app", "title": "Example App", "route": "/example", "logo": None},
+			{"name": "example_desk", "title": "Example Desk", "route": "/desk", "logo": None},
+		]
+
+		with patch("churchit.portal.nav.get_apps", return_value=apps):
+			other_apps = get_menu()["other_apps"]
+
+		self.assertEqual(other_apps, [{"name": "example_app", "title": "Example App", "route": "/example"}])
+
+	def test_an_app_that_a_menu_row_opens_shows_once(self):
+		frappe.set_user(MEMBER)
+		app = {"name": "example_app", "title": "Example App", "route": "/example", "logo": None}
+		row = {"title": "Example App", "route": "/example", "enabled": 1}
+
+		with (
+			patch("churchit.portal.nav.get_apps", return_value=[app]),
+			patch("churchit.portal.nav.get_portal_sidebar_items", return_value=[row]),
+		):
+			menu = get_menu()
+
+		self.assertEqual(menu["other_apps"], [])
+		self.assertIn(
+			"/example", [link["href"] for section in menu["navigation"] for link in section["links"]]
+		)
+
+	def test_a_site_with_no_other_app_lists_none(self):
+		"""Churchit's own tile opens the desk: staff get it on the Apps screen, and a member does not get it."""
+		get_hooks = frappe.get_hooks
+
+		def only_churchit_has_a_tile(hook=None, *args, app_name=None, **kwargs):
+			"""Whatever other apps the test site has, none of them has a tile."""
+			if hook == "add_to_apps_screen" and app_name != "churchit":
+				return []
+			return get_hooks(hook, *args, app_name=app_name, **kwargs)
+
+		self.addCleanup(frappe.local.request_cache.clear)
+		with patch.object(frappe, "get_hooks", only_churchit_has_a_tile):
+			for user, tiles in (("Administrator", ["churchit"]), (MEMBER, [])):
+				frappe.set_user(user)
+				# The Apps screen list is cached for the request, which a test shares with the ones before it.
+				frappe.local.request_cache.clear()
+				self.assertEqual([app["name"] for app in get_apps()], tiles, user)
+				self.assertEqual(get_other_apps(), [], user)
 
 
 class TestPortalAccess(RollbackEachTest):

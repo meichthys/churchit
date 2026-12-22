@@ -34,6 +34,8 @@ class RollbackEachTest(FrappeTestCase):
 		open_public_website()
 
 	def setUp(self):
+		# Frappe keeps the account it sends from for the request, also one that an earlier test rolled back.
+		frappe.local.outgoing_email_account = {}
 		frappe.db.savepoint("rollback_each_test")
 		self.class_after_rollback = frappe.db.after_rollback
 		frappe.db.after_rollback = CallbackManager()

@@ -24,13 +24,20 @@
   "email_consent",
   "sms_consent",
   "website",
+  "section_break_consent",
+  "consent_method",
+  "consented_at",
+  "column_break_consent",
+  "consent_wording",
   "section_break_household",
   "household_members",
   "section_break_processing",
   "status",
   "column_break_processing",
   "processed_on",
-  "card_photo"
+  "card_photo",
+  "reference",
+  "connected_site"
  ],
  "fields": [
   {
@@ -42,8 +49,7 @@
   {
    "fieldname": "last_name",
    "fieldtype": "Data",
-   "label": "Last Name",
-   "reqd": 1
+   "label": "Last Name"
   },
   {
    "fieldname": "full_name",
@@ -193,11 +199,64 @@
    "no_copy": 1,
    "options": "Cit Connection Card Photo",
    "set_only_once": 1
+  },
+  {
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:doc.consent_method || doc.consented_at || doc.consent_wording",
+   "description": "How and when the person agreed to be contacted. Each value is set once.",
+   "fieldname": "section_break_consent",
+   "fieldtype": "Section Break",
+   "label": "Consent"
+  },
+  {
+   "description": "On a page (Web Form), on paper, or by telling someone. Blank is Web Form.",
+   "fieldname": "consent_method",
+   "fieldtype": "Select",
+   "label": "How They Agreed",
+   "options": "\nWeb Form\nPaper Form\nVerbal",
+   "set_only_once": 1
+  },
+  {
+   "description": "Blank is the time Churchit processes the card.",
+   "fieldname": "consented_at",
+   "fieldtype": "Datetime",
+   "label": "Agreed On",
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "column_break_consent",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "The consent text that the person agreed to, as the page or the card showed it.",
+   "fieldname": "consent_wording",
+   "fieldtype": "Small Text",
+   "label": "Wording",
+   "set_only_once": 1
+  },
+  {
+   "description": "The ID of the reply in another app, such as EvangelizeIT, that sent this card.",
+   "fieldname": "reference",
+   "fieldtype": "Data",
+   "label": "Reply ID",
+   "no_copy": 1,
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "description": "The app on another website that sent this card.",
+   "fieldname": "connected_site",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "From Connected Site",
+   "no_copy": 1,
+   "options": "Cit Connected Site",
+   "read_only": 1
   }
  ],
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-12-22 00:56:44.667210",
+ "modified": "2026-12-22 08:00:00.000000",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Connection Card",

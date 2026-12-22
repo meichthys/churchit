@@ -1,0 +1,175 @@
+{
+ "actions": [],
+ "autoname": "field:oauth_client",
+ "creation": "2026-12-20 23:27:53.000000",
+ "description": "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-people",
+ "engine": "InnoDB",
+ "field_order": [
+  "app_title",
+  "site_host",
+  "status",
+  "column_break_approval",
+  "requested_by",
+  "approved_by",
+  "approved_on",
+  "oauth_client",
+  "replies_section",
+  "churches",
+  "column_break_replies",
+  "cards_per_day",
+  "site_key"
+ ],
+ "fields": [
+  {
+   "fieldname": "app_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "App",
+   "read_only": 1
+  },
+  {
+   "fieldname": "site_host",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "App Address",
+   "read_only": 1
+  },
+  {
+   "default": "Registered",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "no_copy": 1,
+   "options": "Registered\nWaiting\nApproved\nStopped\nStopped by the app\nRefused",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_approval",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "requested_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Asked By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "Approved By",
+   "no_copy": 1,
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_on",
+   "fieldtype": "Datetime",
+   "label": "Approved On",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "oauth_client",
+   "fieldtype": "Link",
+   "label": "OAuth Client",
+   "options": "OAuth Client",
+   "read_only": 1,
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "replies_section",
+   "fieldtype": "Section Break",
+   "label": "Replies"
+  },
+  {
+   "description": "The churches that can get replies from this app.",
+   "fieldname": "churches",
+   "fieldtype": "Table MultiSelect",
+   "label": "Churches",
+   "options": "Cit Connected Site Church"
+  },
+  {
+   "fieldname": "column_break_replies",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "100",
+   "description": "The most Connection Cards that this app can make in one day.",
+   "fieldname": "cards_per_day",
+   "fieldtype": "Int",
+   "label": "Cards a Day",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "site_key",
+   "fieldtype": "Password",
+   "hidden": 1,
+   "label": "Site Key",
+   "no_copy": 1,
+   "read_only": 1
+  }
+ ],
+ "in_create": 1,
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-20 23:27:53.000000",
+ "modified_by": "Administrator",
+ "module": "Cit People",
+ "name": "Cit Connected Site",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "delete": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "delete": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Manager",
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [
+  {
+   "color": "Gray",
+   "title": "Registered"
+  },
+  {
+   "color": "Orange",
+   "title": "Waiting"
+  },
+  {
+   "color": "Green",
+   "title": "Approved"
+  },
+  {
+   "color": "Gray",
+   "title": "Stopped"
+  },
+  {
+   "color": "Gray",
+   "title": "Stopped by the app"
+  },
+  {
+   "color": "Red",
+   "title": "Refused"
+  }
+ ],
+ "title_field": "site_host",
+ "track_changes": 1
+}
