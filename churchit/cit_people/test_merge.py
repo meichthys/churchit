@@ -8,7 +8,7 @@ from frappe.handler import execute_cmd
 from frappe.model.meta import Meta
 from frappe.model.rename_doc import update_document_title
 from frappe.tests.classes.context_managers import patch_hooks
-from frappe.utils import CallbackManager
+from frappe.utils import CallbackManager, add_days, nowdate
 
 from churchit.cit_people.doctype.cit_follow_up_card.test_cit_follow_up_card import make_workflow
 from churchit.cit_people.followup import CARD, CLOSED, OPEN, add_card
@@ -21,6 +21,7 @@ from churchit.tests.helpers import (
 	make_event,
 	make_person,
 	make_primary_contact,
+	make_restriction,
 	make_two_churches,
 	set_private_people,
 )
@@ -260,6 +261,30 @@ class TestMergePeople(RollbackEachTest):
 		merge_people(kept.name, removed.name)
 
 		self.assertEqual(frappe.db.get_value("Cit Person", kept.name, "user"), user)
+
+	def test_a_restricted_child_takes_no_login_from_a_merge(self):
+		child = make_person("_Test Restricted", "Child")
+		other = make_person(
+			"_Test Visitor", "Login", user=ensure_user("_test_merge_visitor@example.com", "V")
+		)
+		restriction = make_restriction(child.name, None, restricted_name="_Test Stranger")
+
+		for keep, remove in ((child, other), (other, child)):
+			with self.assertRaisesRegex(frappe.ValidationError, "active Pickup Restriction"):
+				merge_people(keep.name, remove.name)
+			self.assertTrue(frappe.db.exists("Cit Person", remove.name))
+
+		restriction.db_set("valid_until", add_days(nowdate(), -1))
+		merge_people(child.name, other.name)
+		self.assertEqual(frappe.db.get_value("Cit Person", child.name, "user"), other.user)
+
+	def test_a_restricted_child_keeps_their_own_login_in_a_merge(self):
+		child = make_person("_Test Restricted", "Own", user=ensure_user("_test_merge_own@example.com", "Own"))
+		other = make_person("_Test Repeated", "Own")
+		make_restriction(child.name, None, restricted_name="_Test Stranger")
+
+		merge_people(child.name, other.name)
+		self.assertEqual(frappe.db.get_value("Cit Person", child.name, "user"), child.user)
 
 	def test_the_calendar_key_moves_without_a_version(self):
 		kept = make_person("_Test Kept", "Calendar")

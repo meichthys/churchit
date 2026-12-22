@@ -2360,6 +2360,12 @@ other Person and hold only churches the user can see (`CitPerson.refuse_linking_
 app's own links save with `ignore_permissions` and skip that check, so never link a login a user
 sent with `ignore_permissions`.
 
+A child with an active Pickup Restriction gets no new login, because the address on the child may be
+the restricted person's: `invite_to_portal` refuses, `accounts.find_or_add_person` gives a login with
+that address a Visitor of its own, and `CitPerson.before_rename` refuses a merge that would give the
+child someone else's login. A member can't call `invite_to_portal` at all, for the same reason as
+`send_details_link`.
+
 A guest key web form (Update Your Details) may not have a Link field, or a table with Link columns,
 unless Guest can read the linked doctype: Frappe refuses to save or render it otherwise.
 `details_link.close_details_request` (Web Form Request `validate`) keeps a details link to its one

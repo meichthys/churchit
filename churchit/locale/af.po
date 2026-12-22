@@ -1506,6 +1506,10 @@ msgid "- A case never shows on the timeline of the Person form. It appears only 
 msgstr "- 'n Saak wys nooit op die tydlyn van die Persoon-vorm nie. Dit wys net op hul oortjie Verbindings, aan die mense wat dit mag oopmaak."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A child with an active Pickup Restriction gets no login either way. Someone who signs in with the child's email gets a Visitor of their own, and you can't merge a Visitor who has a <b>Portal User</b> into the child until the restriction ends."
+msgstr "- 'n Kind met 'n aktiewe Afhaalbeperking kry op geen van die twee maniere 'n aanmelding nie. Iemand wat met die kind se e-pos aanmeld, kry 'n eie Besoeker, en u kan nie 'n Besoeker met 'n <b>Portaalgebruiker</b> met die kind saamvoeg voordat die beperking eindig nie."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A date can't be in the future, and a death or wedding can't be before the birth. A person can have only one Birth and one Death event. The Birth, Death and Wedding types can't be renamed or deleted, because Churchit fills in fields from them."
 msgstr "- 'n Datum kan nie in die toekoms wees nie, en 'n afsterwe of troue kan nie voor die geboorte wees nie. 'n Persoon het een Geboorte- en een Afsterwe-gebeurtenis. Die Geboorte-, Afsterwe- en Troue-tipes kan nie hernoem of verwyder word nie, omdat Churchit velde daaruit invul."
 
@@ -25945,6 +25949,10 @@ msgstr "Die ondersoeke wat die groep nodig het, soos Opleiding in kindersekurite
 msgid "The checks this position needs, such as Criminal Background and Child Safety Training. Each one must be cleared and current on the day of the event. Leave this blank to accept any cleared check."
 msgstr "Die kontroles wat hierdie posisie nodig het, soos Kriminele agtergrond en Kinderveiligheidsopleiding. Elkeen moet op die dag van die byeenkoms goedgekeur en huidig wees. Los leeg om enige goedgekeurde kontrole te aanvaar."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The child gets no new login either: you can't invite the child to the portal, and a login with the same email isn't linked to the child at sign-in. A login the child already has keeps working, so clear <b>Portal User</b> on the child if the restricted person could use it."
+msgstr "Die kind kry ook geen nuwe aanmelding nie: u kan nie die kind na die portaal nooi nie, en 'n aanmelding met dieselfde e-pos word nie by aanmelding aan die kind gekoppel nie. 'n Aanmelding wat die kind reeds het, bly werk, so maak <b>Portaalgebruiker</b> by die kind leeg as die beperkte persoon dit kan gebruik."
+
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "Die kind wat die beperkte persoon nie mag afhaal nie."
@@ -30453,6 +30461,9 @@ msgstr "Om die mense en gesinne te verwyder wat een invoer bygevoeg het, byvoorb
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "'n Lidmaat kan nie dieselfde skrifgedeelte in dieselfde vertaling twee keer byvoeg nie. <b>Verwyder</b> haal 'n skrifgedeelte en sy vordering van die lys af, ook 'n skrifgedeelte wat 'n bestuurder toegewys het."
 
+msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
+msgstr "U kan nie 'n kind met 'n aktiewe Afhaalbeperking na die portaal nooi nie, want die beperkte persoon kan dalk die uitnodiging lees."
+
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "U kan nie die besonderhedeskakel van 'n kind met 'n aktiewe Afhaalbeperking stuur nie, want die beperkte persoon kan dit dalk oopmaak. Verander eerder die besonderhede op hierdie vorm."
 
@@ -30912,6 +30923,9 @@ msgstr "'n KI-toepassing"
 #, python-brace-format
 msgid "and {0} more"
 msgstr "en nog {0}"
+
+msgid "another person"
+msgstr "iemand anders"
 
 msgid "another sign-up"
 msgstr "'n ander inskrywing"
@@ -31479,6 +31493,9 @@ msgstr "{0} groepe gewys"
 #, python-brace-format
 msgid "{0} has already started."
 msgstr "{0} het reeds begin."
+
+msgid "{0} has an active Pickup Restriction, and the restricted person might use the login of {1}. Clear Portal User on {1} before you merge."
+msgstr "{0} het 'n aktiewe Afhaalbeperking, en die beperkte persoon kan dalk die aanmelding van {1} gebruik. Maak Portaalgebruiker by {1} leeg voordat u saamvoeg."
 
 #, python-brace-format
 msgid "{0} has died. Make sure that this {1} is correct."

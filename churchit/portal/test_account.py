@@ -219,6 +219,24 @@ class TestAccountApi(RollbackEachTest):
 		with self.assertRaises(frappe.PermissionError):
 			self.save(self.father, emails=rows)
 
+	def test_an_address_shared_from_someone_the_member_may_not_read_names_nobody(self):
+		for holder, expected in ((self.son, None), (self.other_father, "another person")):
+			frappe.set_user("Administrator")
+			address = f"{frappe.scrub(holder)}.shares@example.com"
+			for person, shared_from in ((holder, None), (self.father, holder)):
+				doc = frappe.get_doc("Cit Person", person)
+				doc.append("emails", {"email_address": address, "shared_from": shared_from})
+				if shared_from:
+					doc.emails[-1].shared_from_type = doc.doctype
+				doc.save(ignore_permissions=True)
+
+			frappe.set_user(self.father_user)
+			rows = {row["email_address"]: row for row in account.get_personal_details()["emails"]}
+			self.assertEqual(
+				rows[address]["shared_from_title"],
+				expected or frappe.db.get_value("Cit Person", holder, "display_name"),
+			)
+
 	def test_the_birthday_reads_from_the_stored_date(self):
 		frappe.set_user(self.father_user)
 		result = account.get_personal_details(self.son)

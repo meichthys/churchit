@@ -26,13 +26,17 @@ from churchit.cit_people.derived import (
 from churchit.cit_people.doctype.cit_authorized_pickup.cit_authorized_pickup import set_pickups_church
 from churchit.cit_people.doctype.cit_inactive_reason.cit_inactive_reason import DECEASED
 from churchit.cit_people.doctype.cit_marital_status.cit_marital_status import MARRIED, WIDOWED, WITH_SPOUSE
+from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
 from churchit.cit_people.doctype.cit_position_type.cit_position_type import (
 	refuse_second_holders,
 	refuse_unqualified,
 )
 from churchit.cit_people.family_relations import INVERSE_ROLES, ROLE_OF_TYPE, get_display_type
 from churchit.cit_people.imports.record import add_contacts
-from churchit.cit_people.member_access import refuse_member_edits_beyond_personal_details
+from churchit.cit_people.member_access import (
+	is_member_only,
+	refuse_member_edits_beyond_personal_details,
+)
 from churchit.cit_people.membership import INACTIVE, MEMBER
 from churchit.cit_people.merge import (
 	adopt_contact_rows,
@@ -388,11 +392,13 @@ class CitPerson(Document):
 				_("{0} and {1} have different spouses. Correct one of them before you merge.").format(*names),
 				title=_("Not Merged"),
 			)
-		# The kept person takes the login and the positions of both.
+		# The kept person takes the login, the positions and the Pickup Restrictions of both.
 		if self.user and not kept.user:
 			refuse_linking_a_holder(kept)
+			refuse_giving_a_login_to_a_restricted_child(kept, self)
 		if kept.user and not self.user:
 			refuse_linking_a_holder(self)
+			refuse_giving_a_login_to_a_restricted_child(self, kept)
 
 	def after_rename(self, old, new, merge=False):
 		"""Take over a merged person: blank fields, contact rows, life events, positions, letters, login and history.
@@ -781,6 +787,15 @@ class CitPerson(Document):
 		"""Give this person a portal login with a welcome email, or link the login their email has. Sends messages."""
 		self.reload()  # the saved record, not the copy the browser sent
 		self.check_permission("write")
+		# An Adult writes their Children too, and the refusal below would tell them about a restriction.
+		if is_member_only("Cit Person", frappe.session.user, "write"):
+			frappe.throw(_("Not permitted"), frappe.PermissionError)
+		if get_restrictions([self.name]):
+			frappe.throw(
+				_(
+					"You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
+				)
+			)
 		if problem := get_email_problem():
 			frappe.throw(problem, title=_("Email Not Configured"))
 
@@ -827,6 +842,17 @@ class CitPerson(Document):
 					get_link_to_form("User", user)
 				)
 			)
+
+
+def refuse_giving_a_login_to_a_restricted_child(child: Document, holder: Document) -> None:
+	"""Refuse a merge of *child*, who has an active Pickup Restriction, with *holder* of a login."""
+	if get_restrictions([child.name]):
+		frappe.throw(
+			_(
+				"{0} has an active Pickup Restriction, and the restricted person might use the login of {1}. Clear Portal User on {1} before you merge."
+			).format(frappe.bold(child.full_name), frappe.bold(holder.full_name)),
+			title=_("Not Merged"),
+		)
 
 
 def remove_repeated_relationships(person: str) -> None:

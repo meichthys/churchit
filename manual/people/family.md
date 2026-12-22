@@ -94,6 +94,8 @@ The member portal follows a restriction only when you pick the **Restricted Pers
 
 While any restriction on a child is active, even one with a typed name, Churchit sends no [details link](member-portal.md#send-details-link) for the child, and links sent earlier stop working.
 
+The child gets no new login either: you can't invite the child to the portal, and a login with the same email isn't linked to the child at sign-in. A login the child already has keeps working, so clear **Portal User** on the child if the restricted person could use it.
+
 :::note[Example]
 A court order says that a child's father may not collect her. The office adds a Pickup Restriction with the father as Restricted Person and "Call Pastor Tom at once" in What the Volunteer Sees. If the father comes with the pickup tag, the station shows the warning in red and doesn't let the volunteer release the child.
 :::

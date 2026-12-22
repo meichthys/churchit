@@ -1506,6 +1506,10 @@ msgid "- A case never shows on the timeline of the Person form. It appears only 
 msgstr "- ஒரு வழக்கு நபர் படிவத்தின் காலவரிசையில் ஒருபோதும் காட்டப்படாது. அது அவர்களின் இணைப்புகள் தாவலில், அதைத் திறக்க அனுமதி உள்ளவர்களுக்கு மட்டுமே காட்டப்படும்."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A child with an active Pickup Restriction gets no login either way. Someone who signs in with the child's email gets a Visitor of their own, and you can't merge a Visitor who has a <b>Portal User</b> into the child until the restriction ends."
+msgstr "- அழைத்துச் செல்லும் கட்டுப்பாடு செயலில் உள்ள குழந்தைக்கு இந்த இரண்டு வழிகளிலும் உள்நுழைவு கிடைக்காது. குழந்தையின் மின்னஞ்சலுடன் உள்நுழைபவருக்கு அவருக்கென ஒரு பார்வையாளர் பதிவு கிடைக்கும், மேலும் கட்டுப்பாடு முடியும் வரை <b>போர்டல் பயனர்</b> உள்ள பார்வையாளரைக் குழந்தையுடன் நீங்கள் ஒன்றிணைக்க முடியாது."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A date can't be in the future, and a death or wedding can't be before the birth. A person can have only one Birth and one Death event. The Birth, Death and Wedding types can't be renamed or deleted, because Churchit fills in fields from them."
 msgstr "- தேதி எதிர்காலத்தில் இருக்க முடியாது, மரணம் அல்லது திருமணம் பிறப்புக்கு முன் இருக்க முடியாது. ஒரு நபருக்கு ஒரு பிறப்பு நிகழ்வும் ஒரு மரண நிகழ்வும் மட்டுமே இருக்கும். பிறப்பு, மரணம், திருமண வகைகளை மறுபெயரிடவோ நீக்கவோ முடியாது, ஏனெனில் Churchit அவற்றிலிருந்து புலங்களை நிரப்புகிறது."
 
@@ -25945,6 +25949,10 @@ msgstr "குழுவுக்குத் தேவையான சரிப�
 msgid "The checks this position needs, such as Criminal Background and Child Safety Training. Each one must be cleared and current on the day of the event. Leave this blank to accept any cleared check."
 msgstr "குற்றப் பின்னணி மற்றும் குழந்தைப் பாதுகாப்புப் பயிற்சி போன்ற, இந்தப் பொறுப்புக்குத் தேவையான சரிபார்ப்புகள். ஒவ்வொன்றும் கூடுகை நாளில் தகுதி பெற்றதாகவும் நடப்பில் இருப்பதாகவும் இருக்க வேண்டும். தகுதி பெற்ற எந்தச் சரிபார்ப்பையும் ஏற்க வெறுமையாக விடவும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The child gets no new login either: you can't invite the child to the portal, and a login with the same email isn't linked to the child at sign-in. A login the child already has keeps working, so clear <b>Portal User</b> on the child if the restricted person could use it."
+msgstr "குழந்தைக்குப் புதிய உள்நுழைவும் கிடைக்காது: குழந்தையை நீங்கள் போர்டலுக்கு அழைக்க முடியாது, அதே மின்னஞ்சல் கொண்ட உள்நுழைவும் உள்நுழையும்போது குழந்தையுடன் இணைக்கப்படாது. குழந்தைக்கு ஏற்கெனவே உள்ள உள்நுழைவு தொடர்ந்து செயல்படும், எனவே கட்டுப்படுத்தப்பட்ட நபர் அதைப் பயன்படுத்தக்கூடும் என்றால், குழந்தையின் பதிவில் <b>போர்டல் பயனர்</b> புலத்தைக் காலியாக்கவும்."
+
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "கட்டுப்படுத்தப்பட்ட நபர் அழைத்துச் செல்லக் கூடாத குழந்தை."
@@ -30453,6 +30461,9 @@ msgstr "ஓர் இறக்குமதி சேர்த்த நபர்
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "ஒரு உறுப்பினர் ஒரே மொழிபெயர்ப்பில் ஒரே வேதப்பகுதியை இரண்டு முறை சேர்க்க முடியாது. <b>நீக்கு</b> என்பது ஒரு வேதப்பகுதியையும் அதன் முன்னேற்றத்தையும் பட்டியலிலிருந்து எடுத்துவிடும், மேலாளர் ஒதுக்கிய வேதப்பகுதியையும் சேர்த்து."
 
+msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
+msgstr "அழைத்துச் செல்லும் கட்டுப்பாடு செயலில் உள்ள குழந்தையை நீங்கள் போர்டலுக்கு அழைக்க முடியாது, ஏனெனில் கட்டுப்படுத்தப்பட்ட நபர் அந்த அழைப்பைப் படிக்கக்கூடும்."
+
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "அழைத்துச் செல்லும் கட்டுப்பாடு செயலில் உள்ள குழந்தைக்கான விவரங்கள் இணைப்பை நீங்கள் அனுப்ப முடியாது, ஏனெனில் கட்டுப்படுத்தப்பட்ட நபர் அந்த இணைப்பைத் திறக்கக்கூடும். அதற்குப் பதிலாக, இந்தப் படிவத்திலேயே விவரங்களை மாற்றவும்."
 
@@ -30912,6 +30923,9 @@ msgstr "ஒரு AI செயலி"
 #, python-brace-format
 msgid "and {0} more"
 msgstr "மேலும் {0}"
+
+msgid "another person"
+msgstr "வேறொரு நபர்"
 
 msgid "another sign-up"
 msgstr "மற்றொரு பெயர்ப்பதிவு"
@@ -31479,6 +31493,9 @@ msgstr "{0} குழுக்கள் காட்டப்படுகின�
 #, python-brace-format
 msgid "{0} has already started."
 msgstr "{0} ஏற்கனவே தொடங்கிவிட்டது."
+
+msgid "{0} has an active Pickup Restriction, and the restricted person might use the login of {1}. Clear Portal User on {1} before you merge."
+msgstr "{0}-க்கு அழைத்துச் செல்லும் கட்டுப்பாடு செயலில் உள்ளது, கட்டுப்படுத்தப்பட்ட நபர் {1}-இன் உள்நுழைவைப் பயன்படுத்தக்கூடும். ஒன்றிணைக்கும் முன் {1}-இன் பதிவில் போர்டல் பயனர் புலத்தைக் காலியாக்கவும்."
 
 #, python-brace-format
 msgid "{0} has died. Make sure that this {1} is correct."
