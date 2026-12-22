@@ -49,6 +49,7 @@ class CitConnectionCard(Document):
 		self.full_name = get_display_name(self.first_name, self.last_name)
 		self.phone = format_phone_number(self.phone)
 		self.keep_only_a_published_church()
+		self.refuse_changing_connected_site()
 		if self.is_new():
 			self.refuse_future_birth_dates()
 			self.refuse_a_future_consent()
@@ -74,6 +75,11 @@ class CitConnectionCard(Document):
 			return
 		if not is_multi_church() or not frappe.db.get_value("Cit Church", self.church, "publish"):
 			self.church = None
+
+	def refuse_changing_connected_site(self):
+		"""The site named here can withdraw the card, so only `connected_sites` sets it, in the database."""
+		if (self.connected_site or None) != (self.get_value_before_save("connected_site") or None):
+			frappe.throw(_("From Connected Site cannot be changed."), frappe.PermissionError)
 
 	def refuse_future_birth_dates(self):
 		"""Refuse a household birth date in the future when the card is sent.

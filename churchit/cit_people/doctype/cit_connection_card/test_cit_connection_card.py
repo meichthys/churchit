@@ -20,6 +20,7 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 	CHURCH_NEWS,
 	create_communication_purposes,
 )
+from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site import make_connected_site
 from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import (
 	CONNECTION_CARD,
 	NEW,
@@ -487,6 +488,20 @@ class TestConnectionCardConsent(ConnectionCardTestCase):
 	def test_an_agreed_on_in_the_future_is_refused(self):
 		with self.assertRaises(frappe.ValidationError):
 			self.make_card(last_name="Future", consented_at=add_days(now_datetime(), 1))
+
+	def test_no_one_changes_the_connected_site_of_a_card(self):
+		"""That site can withdraw the card, so only the call that brings the card names it."""
+		card, site = self.make_card(), make_connected_site().name
+
+		card.connected_site = site
+		self.assertRaises(frappe.PermissionError, card.save)
+		self.assertRaises(frappe.PermissionError, self.make_card, connected_site=site)
+
+		frappe.db.set_value("Cit Connection Card", card.name, "connected_site", site)
+		card.reload()
+		card.save()
+		card.connected_site = None
+		self.assertRaises(frappe.PermissionError, card.save)
 
 	def test_two_cards_never_share_a_reference(self):
 		self.make_card(last_name="First", reference="_test-card-reference")

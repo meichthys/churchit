@@ -2,6 +2,7 @@
 # and is licensed under MIT No Attribution (MIT-0).
 
 import frappe
+from frappe.utils import CallbackManager
 
 from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site import (
 	MEMBER,
@@ -28,6 +29,20 @@ class TestConnectedSiteMember(ConnectedSiteTestCase):
 		frappe.delete_doc(MEMBER, member)
 
 		self.assertFalse(frappe.db.exists(MEMBER, member))
+
+	def test_a_link_ended_by_hand_leaves_no_copy_with_the_member_key(self):
+		member = make_member_link(make_connected_site().name, self.approver)
+		frappe.set_user(self.approver)
+		pending, frappe.db.before_commit = frappe.db.before_commit, CallbackManager()
+		try:
+			frappe.delete_doc(MEMBER, member)
+			frappe.db.before_commit.run()
+		finally:
+			frappe.db.before_commit = pending
+
+		self.assertFalse(
+			frappe.db.exists("Deleted Document", {"deleted_doctype": MEMBER, "deleted_name": member})
+		)
 
 	def test_every_church_manager_of_a_single_church_site_reads_the_links(self):
 		member = make_member_link(make_connected_site().name, self.approver)

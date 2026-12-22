@@ -4,6 +4,8 @@
 import json
 
 import frappe
+from frappe.client import save
+from frappe.desk.form.save import discard
 from frappe.utils import now_datetime
 from frappe.utils.password import get_decrypted_password
 
@@ -23,6 +25,7 @@ from churchit.tests.helpers import (
 )
 
 SITE = "Cit Connected Site"
+ROW = "Cit Connected Site Church"
 TEST_KEY = "test-site-key-not-secret-0123456789abcdefgh"
 APPROVER = "_test_connected_approver@example.com"
 BRANCH_MANAGER = "_test_connected_branch@example.com"
@@ -53,6 +56,7 @@ def make_connected_site(host: str = "_test-app.example.com", status: str = APPRO
 			"site_host": host,
 			"status": status,
 			"site_key": TEST_KEY,
+			"approved_on": now_datetime() if status in (APPROVED, STOPPED) else None,
 			"churches": [{"church": church} for church in churches],
 		}
 	).insert(ignore_permissions=True)
@@ -173,6 +177,45 @@ class TestRestWrites(ConnectedSiteTestCase):
 			with self.subTest(field):
 				self.assertRaises(frappe.PermissionError, self.put_as, self.branch_manager, site.name, values)
 		self.assertEqual(frappe.db.get_value(SITE, site.name, "cards_per_day"), 100)
+
+	def test_a_manager_of_the_sites_churches_changes_no_church_row_by_itself(self):
+		"""Frappe saves and deletes one row of a child table without the parent's checks."""
+		frappe.set_user(self.branch_manager)
+		branch = frappe.get_list("Cit Church", pluck="name", limit=1)[0]
+		frappe.set_user("Administrator")
+		site = make_connected_site(churches=[branch])
+		row = site.churches[0].name
+
+		frappe.set_user(self.branch_manager)
+		self.assertRaises(frappe.PermissionError, save, frappe.get_doc(ROW, row).as_dict())
+		self.assertRaises(frappe.PermissionError, frappe.delete_doc, ROW, row)
+		added = {
+			"doctype": ROW,
+			"parent": site.name,
+			"parenttype": SITE,
+			"parentfield": "churches",
+			"church": branch,
+		}
+		self.assertRaises(frappe.PermissionError, frappe.get_doc(added).insert)
+		frappe.set_user("Administrator")
+		self.assertEqual([row.church for row in frappe.get_doc(SITE, site.name).churches], [branch])
+
+	def test_nobody_discards_or_renames_a_site(self):
+		"""Frappe offers both over REST for every record: a discarded site could never be stopped, and the
+		app signs with the name."""
+		site = make_connected_site()
+
+		for user in (self.approver, self.branch_manager, "Administrator"):
+			with self.subTest(user):
+				frappe.set_user(user)
+				self.assertRaises(frappe.PermissionError, discard, SITE, site.name)
+				self.assertRaises(
+					frappe.PermissionError,
+					frappe.get_doc(SITE, site.name).rename,
+					"_test-renamed",
+					force=True,
+				)
+		self.assertEqual(frappe.db.get_value(SITE, site.name, "docstatus"), 0)
 
 	def test_an_approver_changes_only_churches_and_cards_a_day(self):
 		site = make_connected_site(churches=[ensure_root_church()])

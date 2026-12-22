@@ -24,6 +24,12 @@ def get_not_allowed_message() -> str:
 	return _("Only a System Manager, or a Church Manager who can see every church, can do this.")
 
 
+def refuse_change_by_hand() -> None:
+	frappe.throw(
+		_("Only Churches and Cards a Day of a connected site can change by hand."), frappe.PermissionError
+	)
+
+
 class CitConnectedSite(Document):
 	"""An app on another website that members connect their church account to (connected_sites.py).
 
@@ -46,15 +52,20 @@ class CitConnectedSite(Document):
 			if field.fieldtype not in no_value_fields and field.fieldname not in EDITABLE_FIELDS
 		]
 		if any(self.has_value_changed(fieldname) for fieldname in fixed):
-			frappe.throw(
-				_("Only Churches and Cards a Day of a connected site can change by hand."),
-				frappe.PermissionError,
-			)
+			refuse_change_by_hand()
 
 	def refuse_changing_site_key(self) -> None:
 		"""An empty value would remove the key that the app signs with, and a new value would replace it."""
 		if not self.is_new() and not (self.site_key and self.is_dummy_password(self.site_key)):
 			frappe.throw(_("The site key of a connected site cannot change."), frappe.PermissionError)
+
+	def before_discard(self):
+		"""Frappe discards any draft over REST, and a discarded site could never be stopped."""
+		refuse_change_by_hand()
+
+	def before_rename(self, old: str, new: str, merge: bool = False):
+		"""Frappe's rename method takes force over REST, and the app signs its calls with this name."""
+		refuse_change_by_hand()
 
 	def on_trash(self):
 		if not self.flags.ignore_permissions:
@@ -82,7 +93,7 @@ class CitConnectedSite(Document):
 
 	@frappe.whitelist(methods=["POST"])
 	def stop(self) -> None:
-		"""Stop new replies and member facts from the app. Withdrawals still come in. Changes data."""
+		"""Stop new replies and member facts from the app, which can still withdraw a reply. Changes data."""
 		self.change_status(STOPPED, (APPROVED,))
 
 	@frappe.whitelist(methods=["POST"])
