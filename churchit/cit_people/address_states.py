@@ -13,12 +13,99 @@ import unicodedata
 from functools import cache
 
 import frappe
-import pycountry
 from frappe import _
 from frappe.model.document import Document
 
 # ISO 3166-1 codes of the countries whose ISO 3166-2 names are the ones their addresses use.
 STATE_COUNTRIES = ("US", "CA", "AU")
+
+# ISO 3166-2 subdivisions of STATE_COUNTRIES, by code without the country prefix.
+STATES = {
+	"US": {
+		"AK": "Alaska",
+		"RI": "Rhode Island",
+		"MD": "Maryland",
+		"AL": "Alabama",
+		"SC": "South Carolina",
+		"ME": "Maine",
+		"AR": "Arkansas",
+		"SD": "South Dakota",
+		"MI": "Michigan",
+		"AS": "American Samoa",
+		"TN": "Tennessee",
+		"MN": "Minnesota",
+		"AZ": "Arizona",
+		"TX": "Texas",
+		"MO": "Missouri",
+		"CA": "California",
+		"UM": "United States Minor Outlying Islands",
+		"MP": "Northern Mariana Islands",
+		"CO": "Colorado",
+		"UT": "Utah",
+		"MS": "Mississippi",
+		"CT": "Connecticut",
+		"VA": "Virginia",
+		"MT": "Montana",
+		"DC": "District of Columbia",
+		"VI": "Virgin Islands, U.S.",
+		"NC": "North Carolina",
+		"DE": "Delaware",
+		"VT": "Vermont",
+		"ND": "North Dakota",
+		"FL": "Florida",
+		"WA": "Washington",
+		"NE": "Nebraska",
+		"GA": "Georgia",
+		"WI": "Wisconsin",
+		"NH": "New Hampshire",
+		"GU": "Guam",
+		"WV": "West Virginia",
+		"NJ": "New Jersey",
+		"HI": "Hawaii",
+		"WY": "Wyoming",
+		"NM": "New Mexico",
+		"IA": "Iowa",
+		"NV": "Nevada",
+		"ID": "Idaho",
+		"NY": "New York",
+		"IL": "Illinois",
+		"OH": "Ohio",
+		"IN": "Indiana",
+		"OK": "Oklahoma",
+		"KS": "Kansas",
+		"OR": "Oregon",
+		"KY": "Kentucky",
+		"PA": "Pennsylvania",
+		"LA": "Louisiana",
+		"PR": "Puerto Rico",
+		"MA": "Massachusetts",
+	},
+	"CA": {
+		"PE": "Prince Edward Island",
+		"NL": "Newfoundland and Labrador",
+		"QC": "Quebec",
+		"NS": "Nova Scotia",
+		"AB": "Alberta",
+		"SK": "Saskatchewan",
+		"NT": "Northwest Territories",
+		"BC": "British Columbia",
+		"YT": "Yukon",
+		"NU": "Nunavut",
+		"MB": "Manitoba",
+		"ON": "Ontario",
+		"NB": "New Brunswick",
+	},
+	"AU": {
+		"QLD": "Queensland",
+		"SA": "South Australia",
+		"TAS": "Tasmania",
+		"ACT": "Australian Capital Territory",
+		"VIC": "Victoria",
+		"NSW": "New South Wales",
+		"WA": "Western Australia",
+		"NT": "Northern Territory",
+	},
+}
 
 # Postal states that ISO 3166-2 leaves out: US military mail.
 MORE_STATES = {
@@ -44,11 +131,7 @@ def get_listed_code(country: str | None) -> str | None:
 @cache
 def get_states_of_code(country_code: str) -> dict[str, str]:
 	"""The full name of each state of the ISO country *country_code*, keyed by its folded name and code."""
-	states = {
-		state.code.removeprefix(f"{country_code}-"): state.name
-		for state in pycountry.subdivisions.get(country_code=country_code)
-	}
-	states.update(MORE_STATES.get(country_code, {}))
+	states = {**STATES[country_code], **MORE_STATES.get(country_code, {})}
 	return {fold(key): name for code, name in states.items() for key in (code, name)}
 
 

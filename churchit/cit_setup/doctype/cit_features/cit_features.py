@@ -146,10 +146,11 @@ class CitFeatures(Document):
 		reveal = previously_hidden - should_hide
 
 		managed = (previously_hidden & should_hide) | self.sync_site_dock(should_hide, reveal)
+		by_roles = {}
 		for user in frappe.get_all(
 			"Dock", filters={"app": "churchit", "standard": 0, "user": ("!=", "")}, pluck="user"
 		):
-			sync_user_dock(user, should_hide, reveal)
+			sync_user_dock(user, should_hide, reveal, by_roles)
 
 		return sorted(managed)
 

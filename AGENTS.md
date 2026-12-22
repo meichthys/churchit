@@ -618,7 +618,10 @@ mode and while a members-only Web Page exists, because the menu then differs per
 `/api/` requests, which read no page cache. It also skips the file routes in `pages.FILE_ROUTES`
 (sw.js, manifest.json and the like), which are the same for every visitor or set `no_cache`
 themselves; `update_website_context` and `MembersOnlyPage` skip them too. Do not remove that without
-replacing it.
+replacing it. `/manifest.json` uses the page cache unless multi-church is on (it then names the
+visitor's church); `pwa.clear_manifest` (Church `on_update`) and the theme and color saves clear it.
+Desk requests return early from `before_request` and `update_website_context`, because desk.html
+renders none of the website context.
 
 Some portal surfaces read past document permissions by design and apply the member's church by
 hand: the community prayer request list (`get_community_filters`), the Join a public group picker
@@ -1273,7 +1276,8 @@ does not know.
 - **Email open tracking is added at send time.** Email Queue `message` holds only
   `<!--email_open_check-->`; `SendMailContext.build_message` puts in the image when the Email Account
   has Track Email Status and the queue has a `communication`. A test builds the message the same way
-  (`cit_communications/test_open_tracking.py`).
+  (`cit_communications/test_open_tracking.py`). A copy that keeps a Communication is queued with
+  `redact_message_after_send`, so the queue drops its body once sent; the Communication keeps it.
 - **The desk draws field help as HTML.** A placeholder in angle brackets, such as `<name>`, is an
   unknown tag and vanishes. Write it in capitals, such as CHANNEL_ID, and put an example in the
   field's `placeholder`. A description uses only the inline tags in `HELP_TEXT_TAGS`
@@ -1941,7 +1945,9 @@ plus `sw`. `bench build` compiles them, and Frappe shows them to a user whose la
 `cit_people/events.py` emits the people events from `CitPerson.on_update`; its docstring lists them
 and shows how an app subscribes. Install, patches and migrate emit nothing; data import does, except
 for a Wedding life event, so an imported marriage starts no follow-up card. A
-`frappe.db.set_value` skips `on_update`, so it emits nothing.
+`frappe.db.set_value` skips `on_update`, so it emits nothing. One job after the commit runs the
+handlers of all the events of a transaction, in order. Each handler commits on its own, and a handler
+that fails is rolled back and logged without stopping the others.
 
 Membership history is Milestone rows written by `membership.record_changes` for
 `membership.TRACKED_FIELDS`, read by `membership.changed_between` and the Membership Changes report.
@@ -2053,7 +2059,7 @@ calls Nominatim from the browser. People Settings `look_up_addresses` turns all 
 after the patches, so a patch that needs one syncs its customization file first.
 
 An Address shows its street. The Address Property Setters in
-`cit_customizations/custom/address.json` set `title_field` to `address_line1`,
+`fixtures/property_setter.json` set `title_field` to `address_line1`,
 `show_title_field_in_link` and `search_fields` "address_line1, city" (`test_address_customization`).
 They apply to ERPNext's addresses on a shared site too, and every migrate puts them back over a
 site's own Customize Form choice. Address keeps List as its default view, because ERPNext uses the
@@ -2064,7 +2070,8 @@ only churchit's doctypes, so it does not check Address.
 
 `cit_people/address_states.py` owns Address `state`. The Property Setter makes it an Autocomplete
 that keeps any text (ERPNext shares Address). For a country in `STATE_COUNTRIES` (US, CA, AU),
-`public/js/address.js` suggests its ISO 3166-2 states from pycountry, and the Address `validate` hook
+`public/js/address.js` suggests its ISO 3166-2 states from the static map in `address_states.py` (a
+test compares it with pycountry, so the process does not load pycountry's subdivisions), and the Address `validate` hook
 stores a changed state, typed as a code or a name, by its full name and refuses one the country lacks.
 Compare a state through `get_full_state`, never as raw text: ERPNext's Tax Rule matches it exactly.
 
@@ -2076,7 +2083,10 @@ Personal Data Due for Removal report scopes the same query.
 `cit_people/matching.find_matches` is the one matcher, and its weights are in `WEIGHTS`. It reads
 every church unless it is given one, so anything that shows a match to a user must first filter it
 through `frappe.get_list`, as `get_possible_matches` does. Match or search phones on Phone Number
-`digits` (filled by `contacts.validate_contact_tables`), never on `phone_number`.
+`digits` (filled by `contacts.validate_contact_tables`), never on `phone_number`. The weekly scan
+picks candidates in memory with `duplicates.CandidateIndex`, which mirrors
+`Profile.get_narrowing_condition`. Change both together; `test_duplicates.TestScanParity` keeps them
+equal.
 
 A merge is Frappe's own rename with merge (see `merge.py`). Frappe repoints every Link and Dynamic
 Link but not a Data field that stores a Person ID (`Milestone.reference_name`), so
@@ -2633,13 +2643,28 @@ go through `refuse_another_churches_record` when the link or the task's church c
 ## Bible translations
 
 The app ships no Bible Translation. The setup wizard's Bible slide (`public/js/setup_wizard.js`)
-lists the Free Use Bible API's translations from `cit_study/bible_catalog.get_catalog`, and the
-`setup_wizard_complete` hook adds only the ones ticked: the default downloads at once, each other one
+lists the Free Use Bible API's translations from `cit_study/bible_catalog.get_catalog`, with the
+`LISTED_FIRST` ones (the KJV, then the BSB) on top. No translation is marked as recommended. The KJV
+is ticked when setup is in English. The `setup_wizard_complete` hook adds only the ones ticked: the
+default downloads at once, each other one
 the first time someone reads it (`scripture.is_readable`). Its hook runs before the sample data's,
 which reads the church's default translation, so sample data on a site with no translation has no
 Bible Memory. `get_catalog` calls the API in the request, not on the long queue, because the
 picker needs the list now: it needs create on Bible Translation and keeps the list in Redis for a
-day. Do not add translations in `after_install`.
+day. Do not add translations in `after_install`. The app does ship one *text* (below): a site that
+picks the KJV gets a Bible Translation that reads the app's copy.
+
+## Bible text
+
+A Free Use Bible API text that the app ships (`cit_study/bible_texts/<source_id>.json.gz`, now
+the KJV, without its footnotes) is read from the app, so a site stores no copy (`scripture.get_shipped_texts`). Download
+Again fetches the API copy into a site file (`download_text(from_api=True)`). Text is cached in
+Redis for `TEXT_CACHE_SECONDS`. Only a shipped text is cached once for the bench (`shared=True`),
+under the hash of the app's own file (`scripture.get_cache_key`). Never name a shared key from a
+value that a site's data can set, such as a File `content_hash`: one site could then fill the cache
+that every site on the bench reads. A translation with its own text file uses the site key
+`bible_text:<name>`. To ship another free text, add its gzipped JSON to that folder and
+run `use_shipped_text` from a versioned patch.
 
 ## Bible memory
 

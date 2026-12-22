@@ -2,8 +2,9 @@
 # and is licensed under MIT No Attribution (MIT-0).
 
 import frappe
+import pycountry
 
-from churchit.cit_people.address_states import get_state_names
+from churchit.cit_people.address_states import STATE_COUNTRIES, STATES, get_state_names
 from churchit.tests.helpers import RollbackEachTest, make_address
 
 
@@ -26,6 +27,16 @@ class TestAddressStates(RollbackEachTest):
 				address = make_address(f"_Test State {typed}", state=typed, country=country)
 
 				self.assertEqual(address.state, stored)
+
+	def test_static_states_match_iso_3166_2(self):
+		for code in STATE_COUNTRIES:
+			with self.subTest(code=code):
+				iso = {
+					state.code.removeprefix(f"{code}-"): state.name
+					for state in pycountry.subdivisions.get(country_code=code)
+				}
+
+				self.assertEqual(STATES[code], iso)
 
 	def test_a_state_that_the_country_does_not_have_is_refused(self):
 		with self.assertRaisesRegex(

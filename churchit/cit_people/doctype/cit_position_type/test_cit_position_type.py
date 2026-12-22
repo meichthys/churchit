@@ -228,6 +228,7 @@ class TestPositionRestrictions(RollbackEachTest):
 		)
 
 	def test_end_aged_out_positions_emails_the_church_manager(self):
+		ensure_user("_test_aged_out_manager@example.com", "_Test Manager", roles=("Church Manager",))
 		create_position_aged_out_notification()
 		position_type = make_position_type("_Test Youth Group Leader", maximum_age=25)
 		over_age = make_person("_Test Aged Out", "Role", life_events=[birth(30)])

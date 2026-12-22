@@ -125,7 +125,7 @@
   },
   {
    "default": "0",
-   "description": "Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\nLeave it unticked if the group's members should stay private.",
+   "description": "Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\nLeave it unticked if the group should stay private.",
    "fieldname": "show_in_directory",
    "fieldtype": "Check",
    "label": "Show in Directory",
@@ -245,7 +245,7 @@
    "link_fieldname": "group"
   }
  ],
- "modified": "2026-12-21 15:52:13.878810",
+ "modified": "2026-12-21 22:26:07.879665",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Group",

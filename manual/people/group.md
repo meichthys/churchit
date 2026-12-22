@@ -44,6 +44,8 @@ On the Joining tab:
 
 - **Requires Approval**: a member who clicks **Join** sends a Group Join Request, and each leader gets an email. A leader clicks **Approve** or **Decline** on Lead a Group, or staff open the request. Approval adds the person as a Member. They get an email with the answer.
 
+The Church Directory leaves out any group that doesn't have **Show in Directory** ticked.
+
 Members can leave a group with **Leave this group** in the member portal. The only leader of a group can't leave until you name another leader.
 
 When a member opens one of their groups in the member portal, they see who else is in it, with each person's photo if it's public. An email or phone shows only when that person shares it in the member directory, and only while the Member Directory is on. For a person who hides from the directory, no photo, email or phone shows there. Leaders see the contact details that people share on Lead a Group.

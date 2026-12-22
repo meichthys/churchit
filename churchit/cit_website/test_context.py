@@ -143,6 +143,13 @@ class TestFileRoutes(FrappeTestCase):
 		self.assertIn("head_html", context)
 
 
+class TestDesk(FrappeTestCase):
+	def test_the_desk_gets_none_of_the_website_context(self):
+		context = frappe._dict(path="desk", post_login=menu(), show_sidebar=1)
+		update_website_context(context)
+		self.assertEqual(context, frappe._dict(path="desk", post_login=menu(), show_sidebar=1))
+
+
 class TestBrandHtml(FrappeTestCase):
 	def test_church_name_fills_the_navbar_brand(self):
 		use_the_starter_church_name()

@@ -9,6 +9,7 @@ import frappe
 from frappe import _
 from frappe.utils import escape_html
 from frappe.website.page_renderers.base_renderer import BaseRenderer
+from frappe.website.utils import delete_page_cache
 
 from churchit.church_scope import is_feature_enabled
 from churchit.cit_foundations.doctype.cit_church.cit_church import get_church
@@ -16,6 +17,7 @@ from churchit.cit_website.pages import SHIPPED_PAGES, get_switched_off_pages
 from churchit.cit_website.palette import get_theme_color
 
 MANIFEST_URL = "/manifest.json"
+MANIFEST_PATH = MANIFEST_URL.strip("/")
 START_URL = "/app-start"
 # The start_url before /app-start, which a manifest without an id names its app by. Keeping it
 # keeps the apps members already installed as the same app.
@@ -125,6 +127,15 @@ def install_tags():
 def extend_bootinfo(bootinfo):
 	"""Give the desk the install tags, which public/js/pwa.js adds to its head."""
 	bootinfo.pwa_install_tags = install_tags()
+
+
+def clear_manifest(doc, method: str | None = None) -> None:
+	"""Church on_update: drop the cached /manifest.json, which names the app after the church.
+
+	Again after the commit, so a request that read the old church meanwhile does not keep its copy.
+	"""
+	delete_page_cache(MANIFEST_PATH)
+	frappe.db.after_commit.add(lambda: delete_page_cache(MANIFEST_PATH))
 
 
 def app_names():

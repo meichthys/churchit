@@ -5849,8 +5849,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>Tovuti</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Baada ya kuondoka au kumchukua mtoto</span><br>Baada ya mtu kuthibitishwa kuondoka au kuchukuliwa, kinabaki kitufe cha kuchapisha upya tu, na kuwasili hakuwezi kutenduliwa wala kufutwa. Kutendua au kufuta kuwasili kunaondoa safu mlalo ya Amewasili kwenye mahudhurio ya shughuli."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Baada ya kuondoka au kumchukua mtoto</span><br>Baada ya mtu kuthibitishwa kuondoka au kuchukuliwa, kinabaki kitufe cha kuchapisha upya tu, na kuwasili hakuwezi kutenduliwa wala kufutwa. Kutendua au kufuta kuwasili kunaondoa safu mlalo ya Amewasili kwenye mahudhurio ya shughuli. Pia kunafunga kadi za ufuatiliaji ambazo kuwasili huko kulianzisha."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -8150,8 +8150,8 @@ msgstr "Huongeza ukurasa wenye mistari kwa madokezo ya mkono."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Huongeza orodha ya siku za kuzaliwa karibu na mwisho, kwa mpangilio wa kalenda."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Huongeza orodha ya vikundi amilifu, pamoja na jina na maelezo ya kila kimoja."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Huongeza orodha ya vikundi amilifu vyenye Onyesha kwenye saraka imeteuliwa, pamoja na jina na maelezo ya kila kimoja."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Huongeza orodha ya nafasi za kanisa, pamoja na watu wanaoshikilia kila moja leo."
@@ -12094,6 +12094,9 @@ msgstr "Imefungwa"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "Ilifungwa tarehe"
+
+msgid "Closed when the check-in was undone."
+msgstr "Imefungwa kuwasili kulipotenduliwa."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "Imefungwa data binafsi za mtu zilipoondolewa."
@@ -17185,11 +17188,11 @@ msgstr "Waruhusu washirika wasahihishe mahudhurio yao wenyewe kwenye ukurasa wa 
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Ruhusu Saraka ya kanisa iwataje wanakikundi wa kikundi hiki: chini ya kikundi chaguo zake za Orodha ya vikundi na Wanakikundi zikiwa zimeteuliwa, na chini ya kila mwanakikundi chaguo lake la Majina ya vikundi likiwa limeteuliwa.\n"
-"Kiache bila kuteuliwa kwa kikundi ambacho wanakikundi wake wanapaswa kubaki siri."
+"Huruhusu Saraka ya kanisa ionyeshe kikundi hiki na iwataje wanakikundi wake, chaguo za vikundi za saraka zikiwa zimeteuliwa.\n"
+"Kiache bila kuteuliwa ikiwa kikundi kinapaswa kubaki siri."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25177,8 +25180,8 @@ msgstr "Ripoti ya Kukariri Biblia (kwenye upau wa kando) inaorodhesha vifungu pa
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "Ukurasa wa Biblia unaonyesha Biblia sura moja kwa wakati. Chagua tafsiri, kitabu na sura juu ya ukurasa, na ubofye <b>Endelea</b> au <b>Iliyotangulia</b> ili kugeuza ukurasa. Kila sura ina anwani yake, kwa hiyo unaweza kuiwekea alamisho au kumtumia mwenzako kiungo. Ukurasa wa Biblia wa dawati ni kwa ajili ya wafanyakazi."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "Msomaji wa Biblia, vijarida na slaidi za mahubiri hutumia tafsiri hii isipokuwa uchague nyingine. Maandishi yake hupakuliwa sasa."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "Msomaji wa Biblia, vijarida na slaidi za mahubiri hutumia tafsiri hii isipokuwa uchague nyingine."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25200,6 +25203,10 @@ msgstr "Kituo cha kuwasili hakionyeshi kamwe kifungu hiki."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "Saraka ya kanisa ni kitabu kilichochapishwa (au PDF) cha familia ya kanisa lako: kila kaya pamoja na picha yake, majina, namba za simu, barua pepe na anwani, na kurasa za ziada kama siku za kuzaliwa, vikundi na wamisionari. Wafanyakazi wa kanisa na Wasimamizi wa kanisa ndio wanaoiunda."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "Saraka ya kanisa huacha nje kikundi chochote ambacho <b>Onyesha kwenye saraka</b> haijateuliwa."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
@@ -25318,6 +25325,14 @@ msgstr "Mtu mkuu wa mawasiliano wa kaya anakuwa Mtu mkuu wa mawasiliano wa famil
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Kadi za Huenda si amilifu na Wageni wa mara ya kwanza kwenye eneo la kazi la Watu zinahesabu watu walio kwenye orodha hizi katika kanisa lako."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV) na Berean Standard Bible (BSB) ziko juu ya orodha, na KJV tayari imewekewa tiki ukisanidi Churchit kwa Kiingereza."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) iko tayari mara moja. Maandishi yake huja pamoja na Churchit, kwa hiyo tovuti yako haihifadhi nakala. Ukibofya <b>Pakua tena</b> kwenye tafsiri hiyo, Churchit hupata maandishi mapya zaidi na kuhifadhi nakala hiyo kwenye tovuti yako."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -26073,8 +26088,8 @@ msgid "The list already has every recommended DocType."
 msgstr "Orodha tayari ina kila DocType inayopendekezwa."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates every 10 seconds, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
-msgstr "Orodha iliyo upande wa kulia inaonyesha kila mtu aliyewasili kwenye shughuli, wa karibuni zaidi kwanza, pamoja na picha yake. Inasasishwa kila sekunde 10, kwa hiyo unaona pia waliowasili kupitia vituo vingine. Andika sehemu ya jina au msimbo wa usalama katika <b>Chuja kwa jina au msimbo</b> ili kumpata mtu. Vitufe kwenye kila safu mlalo:"
+msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates by itself, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
+msgstr "Orodha iliyo upande wa kulia inaonyesha kila mtu aliyewasili kwenye shughuli, wa karibuni zaidi kwanza, pamoja na picha yake. Inajisasisha yenyewe, kwa hiyo unaona pia waliowasili kupitia vituo vingine. Andika sehemu ya jina au msimbo wa usalama katika <b>Chuja kwa jina au msimbo</b> ili kumpata mtu. Vitufe kwenye kila safu mlalo:"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The list shows each card's status: <b>New</b> until Churchit finds or adds the person, <b>Processed</b>, or <b>Spam</b>. On a processed card, <b>Person</b> opens the person it was linked to or added, and Connections shows the follow-up cards it started. Church Manager and Church People Editor users can also enter a paper card in the desk, and Churchit handles it the same way."
@@ -28042,8 +28057,8 @@ msgstr "Uwashe Makanisa mengi? Unapohifadhi, kila rekodi iliyopo hupata kanisa m
 
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
-msgstr "Washa kila kikumbusho na uweke siku zake hapa, si katika Arifa. Kuhifadhi hapa kunabadilisha mabadiliko yoyote yaliyofanywa kwao katika Arifa."
+msgid "Turn on each reminder and set its days here, not in Notifications."
+msgstr "Washa kila kikumbusho na uweke siku zake hapa, si katika Arifa."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."

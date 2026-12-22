@@ -5,6 +5,7 @@ import frappe
 
 from churchit.church_scope import (
 	get_church_columns,
+	is_multi_church,
 	refuse_another_churches_parent,
 	root_church,
 	session_person,
@@ -18,6 +19,7 @@ from churchit.tests.helpers import (
 	force_single_church,
 	make_person,
 	make_two_churches,
+	set_multi_church,
 )
 
 MESSAGE = "{0} belongs to another church, so only that church can add notes about them."
@@ -111,6 +113,18 @@ class TestCachedReads(RollbackEachTest):
 
 		frappe.db.set_value("Cit Church", root, "parent_church", "_Test Not A Church")
 		self.assertNotEqual(root_church(), root)
+
+	def test_a_church_features_switch_is_read_from_the_cached_document_and_a_save_applies_at_once(self):
+		force_single_church()
+		self.assertFalse(is_multi_church())
+		frappe.db.value_cache.clear()  # as at the start of the next request
+		with self.assertQueryCount(0):
+			self.assertFalse(is_multi_church())
+
+		set_multi_church(True)
+		self.assertTrue(is_multi_church())
+		frappe.db.set_single_value("Cit Features", "enable_multi_church", 0)
+		self.assertFalse(is_multi_church())
 
 
 class TestChurchColumn(RollbackEachTest):

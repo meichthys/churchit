@@ -12,7 +12,6 @@ import json
 from urllib.parse import urlsplit
 
 import frappe
-import pywebpush
 import requests
 from frappe import _
 from frappe.rate_limiter import rate_limit
@@ -143,6 +142,8 @@ def get_payload(title: str, body: str, url: str | None) -> str:
 
 def deliver(subscription: str, payload: str) -> None:
 	"""Background job: send *payload* to one browser, and delete the subscription its push service forgot."""
+	import pywebpush
+
 	row = frappe.db.get_value(SUBSCRIPTION, subscription, ["endpoint", "p256dh", "auth"], as_dict=True)
 	if not row:
 		return

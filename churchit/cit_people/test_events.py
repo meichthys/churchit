@@ -18,6 +18,10 @@ def record(person, **data):
 	received.append((person, data))
 
 
+def fail(person, **data):
+	raise frappe.ValidationError("_Test handler failure")
+
+
 class TestEmitChanges(FrappeTestCase):
 	@classmethod
 	def setUpClass(cls):
@@ -66,6 +70,32 @@ class TestEmitChanges(FrappeTestCase):
 					person.name,
 					{"event_type": "Birth", "date": getdate("1990-05-01")},
 				),
+			],
+		)
+
+	def test_a_new_person_queues_one_job_for_all_their_events(self):
+		person = frappe.get_doc(
+			{
+				"doctype": "Cit Person",
+				"first_name": "_Test One Job",
+				"membership": "Visitor",
+				"life_events": [{"event_type": "Birth", "date": "1990-05-01"}],
+			}
+		)
+		frappe.flags.pop("people_event_calls", None)
+
+		with patch("frappe.enqueue") as enqueue:
+			person.insert(ignore_permissions=True)
+			events.enqueue_queued()
+
+		(job,) = [queued for queued in enqueue.call_args_list if queued.args == (events.run_handlers,)]
+		handled = [(handler.rsplit(".", 1)[-1], data) for handler, _person, data in job.kwargs["calls"]]
+		self.assertEqual(
+			handled,
+			[
+				("on_membership_changed", {"field": "membership", "old": None, "new": "Visitor"}),
+				("on_membership_changed", {"field": "membership_status", "old": None, "new": "Active"}),
+				("on_life_event_added", {"event_type": "Birth", "date": getdate("1990-05-01")}),
 			],
 		)
 
@@ -177,48 +207,89 @@ class TestEmitChanges(FrappeTestCase):
 
 
 class TestEmit(FrappeTestCase):
-	def emit(self, hooks, *args, **data):
-		"""The calls `frappe.enqueue` gets when *hooks* are registered and an event is emitted."""
+	def queued(self, hooks, *emitted):
+		"""The calls `frappe.enqueue` gets after the commit when *hooks* are registered and *emitted* events happen."""
+		frappe.flags.pop("people_event_calls", None)
 		with patch("frappe.get_hooks", return_value=hooks) as get_hooks, patch("frappe.enqueue") as enqueue:
-			events.emit(*args, **data)
+			for event, person, data in emitted:
+				events.emit(event, person, **data)
+			self.assertFalse(enqueue.called, "nothing is queued before the commit")
+			events.enqueue_queued()
 		if enqueue.called:
 			get_hooks.assert_called_with(events.HOOK, {})
 		return enqueue.call_args_list
 
-	def test_each_handler_of_the_event_runs_after_the_commit(self):
+	def test_the_events_of_a_transaction_run_in_one_job_after_the_commit(self):
 		hooks = {"membership_changed": ["one.handler", "two.handler"], "person_deceased": ["three.handler"]}
+		joined = {"field": "membership", "old": None, "new": "Member"}
 
-		queued = self.emit(
-			hooks, "membership_changed", "PRSN-0001", field="membership", old=None, new="Member"
+		queued = self.queued(
+			hooks,
+			("membership_changed", "PRSN-0001", joined),
+			("person_deceased", "PRSN-0002", {"date": None}),
 		)
 
-		data = {"field": "membership", "old": None, "new": "Member"}
 		self.assertEqual(
 			queued,
 			[
 				call(
-					events.run_handler,
-					enqueue_after_commit=True,
-					handler=handler,
-					person="PRSN-0001",
-					data=data,
+					events.run_handlers,
+					calls=[
+						("one.handler", "PRSN-0001", joined),
+						("two.handler", "PRSN-0001", joined),
+						("three.handler", "PRSN-0002", {"date": None}),
+					],
 				)
-				for handler in ("one.handler", "two.handler")
 			],
 		)
 
 	def test_an_event_nobody_handles_queues_nothing(self):
-		self.assertEqual(self.emit({}, "person_deceased", "PRSN-0001", date=None), [])
+		self.assertEqual(self.queued({}, ("person_deceased", "PRSN-0001", {"date": None})), [])
+
+	def test_a_rolled_back_transaction_queues_nothing(self):
+		hooks = {"person_deceased": ["one.handler"]}
+		frappe.flags.pop("people_event_calls", None)
+		with patch("frappe.get_hooks", return_value=hooks), patch("frappe.enqueue") as enqueue:
+			events.emit("person_deceased", "PRSN-0001", date=None)
+			frappe.db.after_rollback.run()
+			events.enqueue_queued()
+
+		self.assertFalse(enqueue.called)
 
 	def test_install_patches_and_migrate_emit_nothing(self):
 		hooks = {"person_deceased": ["one.handler"]}
 		for flag in ("in_install", "in_patch", "in_migrate"):
 			with self.subTest(flag=flag), patch.dict(frappe.local.flags, {flag: True}):
-				self.assertEqual(self.emit(hooks, "person_deceased", "PRSN-0001", date=None), [])
+				self.assertEqual(self.queued(hooks, ("person_deceased", "PRSN-0001", {"date": None})), [])
 
-	def test_the_job_calls_the_handler_with_the_person_and_data(self):
+	def test_the_job_calls_each_handler_with_the_person_and_data(self):
 		received.clear()
 
-		events.run_handler(f"{__name__}.record", "PRSN-0001", {"event": "kept apart", "date": None})
+		with patch.object(frappe.db, "commit"):
+			events.run_handlers(
+				[
+					(f"{__name__}.record", "PRSN-0001", {"event": "kept apart", "date": None}),
+					(f"{__name__}.record", "PRSN-0002", {"date": None}),
+				]
+			)
 
-		self.assertEqual(received, [("PRSN-0001", {"event": "kept apart", "date": None})])
+		self.assertEqual(
+			received, [("PRSN-0001", {"event": "kept apart", "date": None}), ("PRSN-0002", {"date": None})]
+		)
+
+	def test_a_failing_handler_is_rolled_back_and_logged_and_stops_no_other(self):
+		received.clear()
+
+		with (
+			patch.object(frappe.db, "commit") as commit,
+			patch.object(frappe.db, "rollback") as rollback,
+			patch("frappe.log_error") as log_error,
+		):
+			events.run_handlers(
+				[(f"{__name__}.fail", "PRSN-0001", {}), (f"{__name__}.record", "PRSN-0002", {"date": None})]
+			)
+
+		self.assertEqual(received, [("PRSN-0002", {"date": None})])
+		rollback.assert_called_once_with()
+		self.assertIn(f"{__name__}.fail", log_error.call_args.args[0])
+		self.assertEqual(commit.call_count, 2)

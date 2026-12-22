@@ -5849,8 +5849,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>Site web</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">După check-out sau preluare</span><br>După ce o persoană a făcut check-out sau a fost preluată, rămâne doar butonul de reimprimare, iar check-in-ul nu mai poate fi anulat sau șters. Anularea sau ștergerea unui check-in elimină rândul Check-in efectuat din prezența întâlnirii."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">După check-out sau preluare</span><br>După ce o persoană a făcut check-out sau a fost preluată, rămâne doar butonul de reimprimare, iar check-in-ul nu mai poate fi anulat sau șters. Anularea sau ștergerea unui check-in elimină rândul Check-in efectuat din prezența întâlnirii. Se închid și fișele de urmărire pe care le-a pornit check-in-ul."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -8150,8 +8150,8 @@ msgstr "Adaugă o pagină liniată pentru note scrise de mână."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Adaugă spre final o listă a zilelor de naștere, în ordine calendaristică."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Adaugă o listă a grupurilor active, cu numele și descrierea fiecăruia."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Adaugă o listă a grupurilor active care au Arată în agendă bifat, cu numele și descrierea fiecăruia."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Adaugă o listă a funcțiilor din biserică, cu persoanele care dețin astăzi fiecare funcție."
@@ -12094,6 +12094,9 @@ msgstr "Închis"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "Închis la"
+
+msgid "Closed when the check-in was undone."
+msgstr "Închisă când check-in-ul a fost anulat."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "Închis când au fost eliminate datele personale ale persoanei."
@@ -17185,11 +17188,11 @@ msgstr "Lăsați membrii să-și corecteze singuri prezența pe pagina Prezenț�
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Permite ca Agenda bisericii să numească membrii acestui grup: sub grup când opțiunile Listă de grupuri și Membrii grupului ale agendei sunt bifate și sub fiecare membru când opțiunea Numele grupurilor este bifată.\n"
-"Lăsați nebifat dacă membrii grupului trebuie să rămână privați."
+"Permite ca Agenda bisericii să arate acest grup și să îi numească membrii când opțiunile agendei pentru grupuri sunt bifate.\n"
+"Lăsați nebifat dacă grupul trebuie să rămână privat."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25177,8 +25180,8 @@ msgstr "Raportul Memorare biblică (în bara laterală) enumeră pasajele cu per
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "Pagina Biblie arată Biblia câte un capitol odată. Alegeți o traducere, o carte și un capitol în partea de sus a paginii și faceți clic pe <b>Următorul</b> sau <b>Anterior</b> pentru a întoarce pagina. Fiecare capitol are propria adresă, deci îl puteți salva ca marcaj sau puteți trimite linkul unui coleg. Pagina Biblie din birou este pentru personal."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "Cititorul Bibliei, buletinele și diapozitivele predicilor folosesc această traducere, dacă nu alegeți alta. Textul ei se descarcă acum."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "Cititorul Bibliei, buletinele și diapozitivele predicilor folosesc această traducere, dacă nu alegeți alta."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25200,6 +25203,10 @@ msgstr "Stația de check-in nu arată niciodată această secțiune."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "Agenda bisericii este o carte tipărită (sau PDF) a familiei bisericii dumneavoastră: fiecare gospodărie cu fotografia, numele, numerele de telefon, e-mailurile și adresa ei, plus pagini suplimentare, de exemplu zile de naștere, grupuri și misionari. Personalul bisericii și Administratorii bisericii o creează."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "Agenda bisericii omite orice grup care nu are <b>Arată în agendă</b> bifat."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
@@ -25318,6 +25325,14 @@ msgstr "Contactul principal al gospodăriei devine Contactul principal al famili
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Cardurile Candidați pentru inactivitate și Vizitatori pentru prima dată din spațiul de lucru Persoane numără persoanele de pe aceste liste din biserica dumneavoastră."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV) și Berean Standard Bible (BSB) sunt la începutul listei, iar KJV este deja bifată dacă configurați Churchit în engleză."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) este gata imediat. Textul ei vine odată cu Churchit, așa că site-ul dvs. nu păstrează o copie. Dacă faceți clic pe <b>Descarcă din nou</b> la ea, Churchit preia cel mai nou text și păstrează acea copie pe site-ul dvs."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -26073,8 +26088,8 @@ msgid "The list already has every recommended DocType."
 msgstr "Lista are deja fiecare DocType recomandat."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates every 10 seconds, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
-msgstr "Lista din dreapta arată pe toți cei care au făcut check-in la întâlnire, cei mai noi primii, cu fotografia lor. Se actualizează la fiecare 10 secunde, așa că vedeți și check-in-urile altor stații. Introduceți o parte dintr-un nume sau un cod de securitate în <b>Filtrează după nume sau cod</b> pentru a găsi o persoană. Butoanele de pe fiecare rând:"
+msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates by itself, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
+msgstr "Lista din dreapta arată pe toți cei care au făcut check-in la întâlnire, cei mai noi primii, cu fotografia lor. Se actualizează singură, așa că vedeți și check-in-urile altor stații. Introduceți o parte dintr-un nume sau un cod de securitate în <b>Filtrează după nume sau cod</b> pentru a găsi o persoană. Butoanele de pe fiecare rând:"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The list shows each card's status: <b>New</b> until Churchit finds or adds the person, <b>Processed</b>, or <b>Spam</b>. On a processed card, <b>Person</b> opens the person it was linked to or added, and Connections shows the follow-up cards it started. Church Manager and Church People Editor users can also enter a paper card in the desk, and Churchit handles it the same way."
@@ -28042,8 +28057,8 @@ msgstr "Activați mai multe biserici? La salvare, fiecare înregistrare existent
 
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
-msgstr "Activați fiecare memento și setați zilele lui aici, nu în Notificări. Salvarea aici înlocuiește orice modificare adusă acestora în Notificări."
+msgid "Turn on each reminder and set its days here, not in Notifications."
+msgstr "Activați fiecare memento și setați zilele lui aici, nu în Notificări."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."

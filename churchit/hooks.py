@@ -27,16 +27,25 @@ fixtures = [
 	},
 	{
 		"dt": "Property Setter",
-		"filters": [
+		# Address setters have no module and ERPNext adds its own, so they are named.
+		"or_filters": [
+			["doc_type", "in", ["About Us Settings", "Contact Us Settings", "Website Settings"]],
 			[
-				"doc_type",
+				"name",
 				"in",
 				[
-					"About Us Settings",
-					"Contact Us Settings",
-					"Website Settings",
+					"Address-address_type-default",
+					"Address-disabled-depends_on",
+					"Address-disabled-description",
+					"Address-main-field_order",
+					"Address-main-search_fields",
+					"Address-main-show_title_field_in_link",
+					"Address-main-title_field",
+					"Address-state-fieldtype",
+					"Web Page-full_width-default",
+					"Web Page-show_title-default",
 				],
-			]
+			],
 		],
 	},
 	{"dt": "Role", "filters": [["Name", "like", "Church%"]]},
@@ -295,6 +304,7 @@ after_install = "churchit.patches.after_install.execute"
 # Workspaces ship as standard records, so migrate re-imports them and resets the
 # visibility Church Features set. Re-apply it, and add newly shipped dock entries.
 after_migrate = [
+	"churchit.cit_finances.razorpay_capture.stop_idle_capture_job",
 	"churchit.cit_setup.doctype.cit_features.cit_features.apply_on_migrate",
 	"churchit.cit_summary.home.add_return_to_framework_dock",
 	# A Frappe patch can turn MCP on directly; keep it closed while AI is off.
@@ -504,6 +514,7 @@ doc_events = {
 	},
 	"Cit Event Check-In": {
 		"after_insert": "churchit.cit_people.followup.on_check_in",
+		"on_trash": "churchit.cit_people.followup.on_check_in_removed",
 	},
 	"Cit Event Sign-Up": {
 		"on_update": "churchit.cit_people.followup.on_sign_up",
@@ -516,6 +527,10 @@ doc_events = {
 	},
 	"Cit Person": {
 		"on_trash": "churchit.cit_people.duplicates.drop_pairs",
+	},
+	# The payments app's capture job runs only while Razorpay has a key.
+	"Razorpay Settings": {
+		"on_update": "churchit.cit_finances.razorpay_capture.sync_capture_job",
 	},
 	# With AI and suggestions on, a reviewer's AI run suggests next steps on a new request.
 	"Cit Prayer Request": {
@@ -602,6 +617,8 @@ doc_events = {
 	"Cit Missionary": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
 	# A changed color of the website's theme reaches pages that Frappe keeps in its page cache.
 	"Color": {"on_update": "churchit.cit_website.palette.clear_pages_on_color_change"},
+	# The cached /manifest.json names the app after the church.
+	"Cit Church": {"on_update": "churchit.cit_website.pwa.clear_manifest"},
 }
 
 # Desk: whether multi-church is on and whether the user may include branches, and the tags
@@ -676,10 +693,8 @@ scheduler_events = {
 	],
 	"weekly_long": ["churchit.cit_people.duplicates.scan"],
 	"cron": {
-		"*/5 * * * *": [
-			"churchit.cit_communications.doctype.cit_email.cit_email.send_scheduled",
-			"churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.release_expired_holds",
-		],
+		# Scheduled and stalled Church Emails, and expired sign-up holds.
+		"*/5 * * * *": ["churchit.cit_communications.schedule.run_due_jobs"],
 		# Monday morning: the weekly AI note to each user who asked for one.
 		"0 6 * * 1": ["churchit.cit_summary.ai.queue_weekly_notes"],
 	},

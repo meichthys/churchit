@@ -74,7 +74,7 @@ def is_people_directory_private():
 
 
 def is_feature_enabled(fieldname):
-	"""True when a Church Features checkbox is ticked.
+	"""True when a Church Features checkbox is ticked, read from Frappe's cached document, which a save clears.
 
 	Off until migrate has synced the field: pre-model-sync patches still save
 	records (their own Patch Log among them) on the schema being upgraded.
@@ -84,7 +84,7 @@ def is_feature_enabled(fieldname):
 	except frappe.DoesNotExistError:
 		frappe.clear_last_message()
 		return False
-	return meta.has_field(fieldname) and bool(cint(frappe.db.get_single_value("Cit Features", fieldname)))
+	return meta.has_field(fieldname) and bool(cint(frappe.get_single_value("Cit Features", fieldname)))
 
 
 def get_transaction_cached(doctype: str, key: tuple, compute: Callable[[], Any]) -> Any:

@@ -9,7 +9,7 @@ from unittest.mock import patch
 import frappe
 from frappe.email.doctype.notification.notification import evaluate_alert
 from frappe.tests.utils import FrappeTestCase
-from frappe.utils import add_days, add_years, getdate, nowdate
+from frappe.utils import add_days, add_to_date, add_years, getdate, nowdate
 
 from churchit.cit_people.derived import (
 	ADULT,
@@ -22,6 +22,7 @@ from churchit.cit_people.derived import (
 	life_stage_for,
 	refresh_daily,
 )
+from churchit.cit_people.household import role_of
 from churchit.cit_people.membership import living_people_filter
 from churchit.tests.helpers import RollbackEachTest, ensure, make_person, make_primary_contact
 
@@ -245,6 +246,39 @@ class TestRefreshDaily(FrappeTestCase):
 		refresh_daily()
 
 		self.assertEqual(self.stored(person, "age", "life_stage"), {"age": 18, "life_stage": ADULT})
+
+	def test_a_member_listed_twice_gets_the_role_that_role_of_reads(self):
+		family = frappe.get_doc({"doctype": "Cit Family", "family_name": "_Test Listed Twice"}).insert()
+		person = make_person(
+			"_Test Listed Twice", family=family.name, life_events=[row("Birth", add_years(nowdate(), -30))]
+		)
+		first = frappe.db.get_value(
+			"Cit Family Members",
+			{"parent": family.name, "member": person.name},
+			["name", "creation"],
+			as_dict=True,
+		)
+		frappe.db.set_value("Cit Family Members", first.name, "household_role", CHILD, update_modified=False)
+		second = frappe.get_doc(
+			{
+				"doctype": "Cit Family Members",
+				"parenttype": "Cit Family",
+				"parentfield": "members",
+				"parent": family.name,
+				"idx": 9,
+				"member": person.name,
+				"household_role": ADULT,
+				"creation": add_to_date(first.creation, seconds=1),
+			}
+		)
+		second.set_new_name()
+		second.db_insert()
+		frappe.db.set_value("Cit Person", person.name, "life_stage", CHILD, update_modified=False)
+
+		refresh_daily()
+
+		self.assertEqual(role_of(person.name), ADULT)
+		self.assertEqual(self.stored(person, "life_stage").life_stage, ADULT)
 
 	def test_a_birth_year_nobody_knows_keeps_no_age(self):
 		person = make_person("_Test Ageless", life_events=[row("Birth", "1990-07-04", year_unknown=1)])

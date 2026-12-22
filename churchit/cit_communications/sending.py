@@ -191,6 +191,8 @@ class Sender:
 			unsubscribe_message=get_unsubscribe_label(self.church, self.purpose),
 			send_priority=0,
 			now=now,
+			# The Communication keeps the copy; a team email without one keeps its body in the queue.
+			redact_message_after_send=bool(communication),
 		)
 		if not queued:
 			frappe.throw(_("The email to {0} could not be queued. The Error Log says why.").format(address))

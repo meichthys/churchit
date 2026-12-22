@@ -36,7 +36,8 @@
    "fieldtype": "Dynamic Link",
    "label": "Recipient",
    "options": "recipient_type",
-   "reqd": 1
+   "reqd": 1,
+   "search_index": 1
   },
   {
    "fieldname": "column_break_ixvv",
@@ -138,7 +139,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-11 15:28:05.546984",
+ "modified": "2026-12-22 00:56:44.667210",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Alms Request",

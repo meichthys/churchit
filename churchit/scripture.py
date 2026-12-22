@@ -4,24 +4,26 @@
 """Bible references, and the text of each Bible Translation.
 
 A reference is plain text such as "Psalms 23; Romans 8:28-30", read with pythonbible, so no record
-stands for a verse or a passage. A translation keeps its whole text in one private attached file,
-which is parsed once and cached in Redis a chapter at a time.
+stands for a verse or a passage. pythonbible loads on the first reference read, not with the app. A
+translation keeps its whole text in one private attached file, or reads the copy of a Free Use Bible
+API text that the app ships. The text is parsed once and cached in Redis a chapter at a time.
 """
 
 import csv
+import functools
+import gzip
 import io
 import json
+import os
 import re
 import unicodedata
 from itertools import chain, islice
 
 import frappe
-import pythonbible
 import requests
 from frappe import _
+from frappe.core.doctype.file.utils import get_content_hash
 from frappe.utils import escape_html, strip_html
-from pythonbible.regular_expressions import SCRIPTURE_REFERENCE_REGULAR_EXPRESSION
-from pythonbible.roman_numeral_util import convert_all_roman_numerals_to_integers
 
 from churchit.cit_foundations.doctype.cit_church.cit_church import get_church, inherited_value
 
@@ -29,6 +31,8 @@ TRANSLATION = "Cit Bible Translation"
 FREE_USE_BIBLE_API = "Free Use Bible API"
 FREE_USE_BIBLE_API_URL = "https://bible.helloao.org/api"
 CSV_COLUMNS = ("book", "chapter", "verse", "text")
+# A cached text is read again from its file after this long, so an idle site frees the memory.
+TEXT_CACHE_SECONDS = 12 * 60 * 60
 
 # USFM book ids in pythonbible's Book order, so Book(1) is GEN and Book(66) is REV.
 USFM_BOOKS = (
@@ -37,7 +41,6 @@ USFM_BOOKS = (
 	"HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI "
 	"2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV"
 ).split()
-BIBLE_BOOKS = list(pythonbible.Book)[: len(USFM_BOOKS)]
 # Characters of verse text shown when a reference field is hovered.
 PREVIEW_LENGTH = 600
 
@@ -74,6 +77,8 @@ def read_reference(text: str) -> tuple[list, str | None]:
 	alone (Mark 16 has 20 verses). Here every part of the text has to be read, and every chapter
 	and verse typed has to land in a passage.
 	"""
+	from pythonbible.regular_expressions import SCRIPTURE_REFERENCE_REGULAR_EXPRESSION
+
 	cleaned = clean_reference_text(text or "")
 	matches = list(re.finditer(SCRIPTURE_REFERENCE_REGULAR_EXPRESSION, cleaned))
 	if not matches:
@@ -100,6 +105,8 @@ def read_reference(text: str) -> tuple[list, str | None]:
 
 def clean_reference_text(text: str) -> str:
 	"""Roman numerals as digits and every kind of dash as a hyphen, the way pythonbible reads them."""
+	from pythonbible.roman_numeral_util import convert_all_roman_numerals_to_integers
+
 	text = convert_all_roman_numerals_to_integers(text)
 	return "".join("-" if unicodedata.category(char) == "Pd" else char for char in text)
 
@@ -114,6 +121,8 @@ def get_unread_text(text: str, matches: list) -> str | None:
 
 def read_passage(passage: str) -> list:
 	"""What pythonbible reads in one matched reference, or nothing when it dropped any number typed."""
+	import pythonbible
+
 	try:
 		references = pythonbible.normalize_reference(passage)
 	except (pythonbible.InvalidBookError, pythonbible.InvalidChapterError, pythonbible.InvalidVerseError):
@@ -143,6 +152,8 @@ def describe_missing_passage(passage: str) -> str:
 
 def get_book_size_hint(passage: str) -> str | None:
 	"""How many chapters, or how many verses in the chapter, the passage's book has, if it asks for more."""
+	import pythonbible
+
 	book, rest = split_book(passage)
 	if not book:
 		return None
@@ -168,11 +179,19 @@ def describe_chapter_count(book, chapters: int) -> str:
 
 def split_book(passage: str) -> tuple:
 	"""The book a passage starts with, and the text after its name."""
-	for book in BIBLE_BOOKS:
+	for book in get_bible_books():
 		found = re.match(rf"\s*(?:{book.regular_expression})\b\.?", passage, re.IGNORECASE)
 		if found:
 			return book, passage[found.end() :]
 	return None, passage
+
+
+@functools.cache
+def get_bible_books() -> list:
+	"""pythonbible's books of the 66-book Bible, in USFM_BOOKS order."""
+	import pythonbible
+
+	return list(pythonbible.Book)[: len(USFM_BOOKS)]
 
 
 def bold_text(text: str) -> str:
@@ -208,6 +227,8 @@ def check_reference(text: str) -> dict:
 @frappe.whitelist(methods=["GET", "POST"])
 def get_reference_outline() -> list[dict]:
 	"""Each book's title, the names a reader may type for it, and its verse count per chapter. Reads only."""
+	import pythonbible
+
 	return [
 		{
 			"title": book.title,
@@ -217,7 +238,7 @@ def get_reference_outline() -> list[dict]:
 				for chapter in range(1, pythonbible.get_number_of_chapters(book) + 1)
 			],
 		}
-		for book in BIBLE_BOOKS
+		for book in get_bible_books()
 	]
 
 
@@ -239,6 +260,8 @@ def _format_one_reference(reference) -> str:
 	comes back "Psalms 23:1-6". Whichever of book, chapter or verse the user left out is left out
 	here too; only a verse that was actually typed is shown.
 	"""
+	import pythonbible
+
 	if reference.start_chapter is None:
 		return _format_books(reference)
 	if reference.start_verse is None:
@@ -265,11 +288,15 @@ def _format_chapters(reference) -> str:
 
 def _chapter_label(book, chapter: int) -> str:
 	"""A book's chapter, or just the book when it only has the one (Jude 1 is just Jude)."""
+	import pythonbible
+
 	return book.title if pythonbible.get_number_of_chapters(book) == 1 else f"{book.title} {chapter}"
 
 
 def get_verses_by_chapter(reference: str) -> dict[tuple[str, int], list[int]]:
 	"""The verse numbers a reference covers, keyed by (USFM book id, chapter), in reading order."""
+	import pythonbible
+
 	chapters = {}
 	for verse_id in pythonbible.convert_references_to_verse_ids(parse_reference(reference)):
 		book, chapter, verse = pythonbible.get_book_chapter_verse(verse_id)
@@ -434,30 +461,81 @@ def get_text(translation: str | None, key: str):
 		frappe.throw(_("Choose a Default Bible Translation on the Church form."))
 	if not is_readable(translation):
 		frappe.throw(_("The text of {0} is not available.").format(translation), frappe.PermissionError)
-	cache_key = f"bible_text:{translation}"
-	if frappe.cache.hget(cache_key, "books") is None:
-		load_into_cache(translation, cache_key)
-	return frappe.cache.hget(cache_key, key)
+	cache_key, shipped = get_cache_key(translation)
+	shared = bool(shipped)
+	value = frappe.cache.hget(cache_key, key, shared=shared)
+	if value is None and frappe.cache.hget(cache_key, "books", shared=shared) is None:
+		load_into_cache(translation, cache_key, shipped)
+		value = frappe.cache.hget(cache_key, key, shared=shared)
+	return value
 
 
-def load_into_cache(translation: str, cache_key: str):
-	"""Cache every chapter, then the book list, whose presence marks the text as loaded."""
-	books = load_text(frappe.db.get_value(TRANSLATION, translation, "text_file"))
+def get_cache_key(translation: str) -> tuple[str, str | None]:
+	"""Where a translation's text is cached, and the source id of the shipped text it reads, if any.
+
+	Only a text the app ships is shared by every site on the bench, under the hash of the app's own
+	file, so no site can put text of its own under a shared name. Any translation with a text file
+	of its own (a download or an import) stays in its site's cache.
+	"""
+	source, source_id, text_file = frappe.get_cached_value(
+		TRANSLATION, translation, ["source", "source_id", "text_file"]
+	)
+	if source == FREE_USE_BIBLE_API and not text_file and source_id in get_shipped_texts():
+		return f"bible_text:{get_shipped_text_hash(source_id)}", source_id
+	return f"bible_text:{translation}", None
+
+
+def load_into_cache(translation: str, cache_key: str, shipped: str | None):
+	"""Cache every chapter, then the book list, whose presence marks the text as loaded.
+
+	A shared key is filled only from the app's file of *shipped*, never from the site's records.
+	"""
+	shared = bool(shipped)
+	if shipped:
+		books = from_free_use_json(read_shipped_text(shipped))
+	else:
+		books = load_text(frappe.db.get_value(TRANSLATION, translation, "text_file"))
 	for book_id, book in books.items():
 		for number, content in book["chapters"].items():
-			frappe.cache.hset(cache_key, f"{book_id}.{number}", content)
+			frappe.cache.hset(cache_key, f"{book_id}.{number}", content, shared=shared)
 	listing = [
 		{"id": book_id, "name": book["name"], "chapters": len(book["chapters"])}
 		for book_id, book in books.items()
 	]
-	frappe.cache.hset(cache_key, "books", listing)
+	frappe.cache.hset(cache_key, "books", listing, shared=shared)
+	frappe.cache.expire_key(cache_key, TEXT_CACHE_SECONDS, shared=shared)
 
 
 def clear_cache(translation: str):
+	"""Drop a translation's text from its site's cache. A shared text is the app's file, never stale."""
 	frappe.cache.delete_key(f"bible_text:{translation}")
 
 
 # Text files --------------------------------------------------------------------------------------
+
+
+@functools.cache
+def get_shipped_texts() -> dict[str, str]:
+	"""The Free Use Bible API texts the app ships, gzipped: {source id: path}."""
+	folder = frappe.get_app_path("churchit", "cit_study", "bible_texts")
+	return {
+		name.removesuffix(".json.gz"): os.path.join(folder, name)
+		for name in os.listdir(folder)
+		if name.endswith(".json.gz")
+	}
+
+
+def read_shipped_text(source_id: str) -> dict:
+	"""A shipped text as the Free Use Bible API publishes it, without the audio links and the footnotes."""
+	with gzip.open(get_shipped_texts()[source_id], "rt", encoding="utf-8") as file:
+		return json.load(file)
+
+
+@functools.lru_cache(maxsize=16)
+def get_shipped_text_hash(source_id: str) -> str:
+	"""The content hash of the app's own file of a shipped text, which names its shared cache."""
+	with open(get_shipped_texts()[source_id], "rb") as file:
+		return get_content_hash(file.read())
 
 
 def load_text(file_url: str | None) -> dict:
@@ -500,11 +578,19 @@ def download_free_use_bible(source_id: str) -> dict:
 
 
 def from_free_use_json(data: dict) -> dict:
+	"""A Free Use Bible API text as {book id: {"name": …, "chapters": {number: [items]}}}.
+
+	The KJV starts each new paragraph with a printer's mark (¶), which its line breaks already show.
+	"""
 	return {
 		book["id"]: {
 			"name": book.get("commonName") or book.get("name") or book["id"],
 			"chapters": {
-				chapter["chapter"]["number"]: chapter["chapter"]["content"] for chapter in book["chapters"]
+				chapter["chapter"]["number"]: [
+					{**item, "text": item["text"].lstrip("¶ ")} if item["type"] == "verse" else item
+					for item in chapter["chapter"]["content"]
+				]
+				for chapter in book["chapters"]
 			},
 		}
 		for book in data["books"]
@@ -513,6 +599,8 @@ def from_free_use_json(data: dict) -> dict:
 
 def _from_csv(content: str) -> dict:
 	"""Rows of book, chapter, verse and text, where the book is a USFM id (JHN) or a name (John)."""
+	import pythonbible
+
 	reader = csv.DictReader(io.StringIO(content))
 	reader.fieldnames = [name.strip().lower() for name in reader.fieldnames or ()]
 	if set(CSV_COLUMNS) - set(reader.fieldnames):
@@ -535,6 +623,8 @@ def _from_csv(content: str) -> dict:
 
 def _book_number(name: str) -> int:
 	"""1 for Genesis through 66 for Revelation, from a USFM id or any name pythonbible knows."""
+	import pythonbible
+
 	name = name.strip()
 	if name.upper() in USFM_BOOKS:
 		return USFM_BOOKS.index(name.upper()) + 1
