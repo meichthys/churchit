@@ -903,23 +903,26 @@ def _build_people():
 	]
 
 
+_THOMAS_PICTURE = "Nicolaes_Maes_-_Apostle_Thomas_-_WGA13829.jpg"
 # Pictures on Wikimedia Commons that are in the public domain, by person. The rest have no photo.
+# They are plain Bible scenes and portraits: no icons, halos or altarpieces, which many churches do not use.
 _PHOTOS = {
-	"Aquila Pontus": "Jan_van_de_Venne_-_Saint_Paul_with_Saints_Aquila_and_Priscilla_(crop).jpg",
+	"Aquila Pontus": "Aquila_en_zijn_vrouw_Priscillia,_St.Paulus_te_Corinthe_bij_de_tentmaker.jpg",
 	"Priscilla Pontus": (
-		"Harold_Copping_-_Priscilla_illustration_from_Women_of_the_Bible_published_by_-_(MeisterDrucke-225035).jpg"
+		"Harold_Copping_-_Priscilla_illustration_from_Women_of_the_Bible_published_by_-_"
+		"(MeisterDrucke-225035)_(cropped).jpg"
 	),
 	"Abraham Hebron": "Guercino_Abramo_ripudia_Agar_(cropped_2).jpg",
 	"Sarah Hebron": "Sara-filia_Aran.jpg",
 	"Boaz Bethlehem": "RembrandtBoasRuth.jpg",
 	"Ruth Bethlehem": "Hayez_A_woman_as_Ruth.jpg",
 	"Naomi Bethlehem": "Victors_Ruth_swearing_her_allegiance_to_Naomi.jpg",
-	"Obed Bethlehem": "Michelangelo,_lunetta,_Salmon_-_Boaz_-_Obed_02.jpg",
-	"Thomas Didymus": "Rubens_apostel_thomas.jpg",
+	"Obed Bethlehem": "Ruth_Naomi_Obed.jpg",
+	"Thomas Didymus": _THOMAS_PICTURE,
 	"Lydia Thyatira": "Harold_Copping_-_Lydia_of_Thyatira_-_(MeisterDrucke-388978).jpg",
-	"Barnabas Cyprus": "Galería_Uffizi,_Florencia,_Italia,_2022_09_18,_DD_42_(1)_(cropped).jpg",
-	"Onesimus Colossae": "Onesimus_and_Philemon.jpg",
-	"Simon Magus": "Nucci,_Avanzino_-_Petrus'_Auseinandersetzung_mit_Simon_Magus_-_1620.jpg",
+	"Barnabas Cyprus": (
+		"Paulus_en_Barnabas_te_Lystra_door_het_volk_als_goden_vereerd_Rijksmuseum_SK-A-1586.jpeg"
+	),
 }
 
 
@@ -1432,7 +1435,7 @@ def _create_missionaries(people, agencies):
 		},
 		{
 			"title": "Thomas Didymus",
-			"photo": _get_picture_url("Thomas_the_Apostle_mosaic.jpg"),
+			"photo": _get_picture_url(_THOMAS_PICTURE),
 			"person": people["Thomas Didymus"],
 			"agency": agencies["Harvest Field Mission Board"],
 			"country": "India",
