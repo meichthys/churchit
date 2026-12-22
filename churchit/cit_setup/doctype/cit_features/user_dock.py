@@ -21,12 +21,25 @@ APP = "churchit"
 DEFAULT_KEY = "churchit_empty_dock_entries"
 
 
-def get_empty_sidebars(user: str) -> set[str]:
-	"""Return the sidebars of the Churchit dock that the user cannot open anything in."""
+def get_empty_sidebars(user: str, by_roles: dict | None = None) -> set[str]:
+	"""Return the sidebars of the Churchit dock that the user cannot open anything in.
+
+	Every check depends on the roles only, so *by_roles* shares one answer between users of one role set.
+	"""
 	roles = set(frappe.get_roles(user))
 	if "Workspace Manager" in roles:
 		return set()
 
+	if by_roles is None:
+		return find_empty_sidebars(user, roles)
+
+	key = frozenset(roles)
+	if key not in by_roles:
+		by_roles[key] = find_empty_sidebars(user, roles)
+	return set(by_roles[key])
+
+
+def find_empty_sidebars(user: str, roles: set[str]) -> set[str]:
 	churchit_modules = frappe.get_all("Module Def", filters={"app_name": APP}, pluck="name")
 	empty = set()
 	for entry in get_app_dock(APP):
@@ -90,7 +103,12 @@ def get_hidden_by_us(user: str) -> set[str]:
 	return set(json.loads(frappe.defaults.get_user_default(DEFAULT_KEY, user) or "[]"))
 
 
-def sync_user_dock(user: str, hide: set[str] | None = None, reveal: set[str] | None = None) -> None:
+def sync_user_dock(
+	user: str,
+	hide: set[str] | None = None,
+	reveal: set[str] | None = None,
+	by_roles: dict | None = None,
+) -> None:
 	"""Lay the module switches (`hide`, `reveal`) and the user's empty entries over the user's layer.
 
 	Without a layer, one is made only when something must be hidden. A layer is the whole rail, so
@@ -99,7 +117,7 @@ def sync_user_dock(user: str, hide: set[str] | None = None, reveal: set[str] | N
 	if hide is None:
 		hide = get_disabled_sidebars()
 
-	empty = get_empty_sidebars(user)
+	empty = get_empty_sidebars(user, by_roles)
 	previous = get_hidden_by_us(user)
 	reveal = ((reveal or set()) | previous) - empty - hide
 
@@ -109,7 +127,8 @@ def sync_user_dock(user: str, hide: set[str] | None = None, reveal: set[str] | N
 
 	dock = frappe.get_doc("Dock", name) if name else new_user_dock(user)
 	set_dock_flags(dock, hide | empty, reveal, save=dock.is_new())
-	frappe.defaults.set_user_default(DEFAULT_KEY, json.dumps(sorted(empty)), user)
+	if empty != previous:
+		frappe.defaults.set_user_default(DEFAULT_KEY, json.dumps(sorted(empty)), user)
 
 
 def new_user_dock(user: str):
@@ -140,8 +159,26 @@ def sync_user_on_roles_change(user, method=None) -> None:
 	"""on_update on User: re-check the dock entries after a role or role profile change."""
 	if frappe.flags.in_migrate and not frappe.db.exists("DocType", "Cit Features"):
 		return  # another app's patch saved a User before the rename made Cit Features
-	if user.user_type == "System User" and user.name not in ("Administrator", "Guest"):
+	if user.user_type != "System User" or user.name in ("Administrator", "Guest"):
+		return
+
+	if has_dock_relevant_change(user):
 		sync_user_dock(user.name)
+
+
+def has_dock_relevant_change(user) -> bool:
+	"""Return whether the user is new, or its roles, role profiles or desk access changed."""
+	before = user.get_doc_before_save()
+	if before is None or before.user_type != user.user_type:
+		return True
+
+	return role_set(before) != role_set(user) or role_set(before, "role_profiles") != role_set(
+		user, "role_profiles"
+	)
+
+
+def role_set(user, table: str = "roles") -> set[str]:
+	return {row.get("role") or row.get("role_profile") for row in user.get(table) or []}
 
 
 def sync_every_user() -> None:

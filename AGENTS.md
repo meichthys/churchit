@@ -2076,7 +2076,10 @@ Personal Data Due for Removal report scopes the same query.
 `cit_people/matching.find_matches` is the one matcher, and its weights are in `WEIGHTS`. It reads
 every church unless it is given one, so anything that shows a match to a user must first filter it
 through `frappe.get_list`, as `get_possible_matches` does. Match or search phones on Phone Number
-`digits` (filled by `contacts.validate_contact_tables`), never on `phone_number`.
+`digits` (filled by `contacts.validate_contact_tables`), never on `phone_number`. The weekly scan
+picks candidates in memory with `duplicates.CandidateIndex`, which mirrors
+`Profile.get_narrowing_condition`. Change both together; `test_duplicates.TestScanParity` keeps them
+equal.
 
 A merge is Frappe's own rename with merge (see `merge.py`). Frappe repoints every Link and Dynamic
 Link but not a Data field that stores a Person ID (`Milestone.reference_name`), so

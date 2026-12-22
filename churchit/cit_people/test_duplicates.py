@@ -7,9 +7,18 @@ import frappe
 from frappe.tests.classes.context_managers import patch_hooks
 
 from churchit.cit_people import duplicates
-from churchit.cit_people.matching import NOT_A_DUPLICATE, OPEN, get_pairs
+from churchit.cit_people.matching import (
+	NOT_A_DUPLICATE,
+	OPEN,
+	find_matches,
+	get_best_matches,
+	get_match_threshold,
+	get_pairs,
+	get_people,
+)
 from churchit.cit_people.test_matching import make_matchable
-from churchit.tests.helpers import RollbackEachTest
+from churchit.contacts import EMAIL_DOCTYPE, EMAIL_FIELD, PHONE_DOCTYPE, PHONE_FIELD, phone_digits
+from churchit.tests.helpers import RollbackEachTest, ensure, make_person
 
 
 @contextmanager
@@ -79,3 +88,94 @@ class TestDuplicateScan(RollbackEachTest):
 				"Deleted Document", {"deleted_doctype": "Cit Possible Duplicate", "deleted_name": pair.name}
 			)
 		)
+
+
+def add_own_contact(person, doctype, value):
+	"""Give *person* an email or phone row of their own that another person also holds, as older data can."""
+	parentfield, value_field = (
+		(EMAIL_FIELD, "email_address") if doctype == EMAIL_DOCTYPE else (PHONE_FIELD, "phone_number")
+	)
+	row = frappe.get_doc(
+		{
+			"doctype": doctype,
+			"parenttype": "Cit Person",
+			"parentfield": parentfield,
+			"parent": person,
+			"idx": 9,
+			value_field: value,
+		}
+	)
+	if doctype == PHONE_DOCTYPE:
+		row.digits = phone_digits(value)
+	row.set_new_name()
+	row.db_insert()
+
+
+def make_varied_people():
+	"""People who differ in case, accents, punctuation, suffixes, maiden names, nicknames and contact sharing."""
+	ensure("Cit Life Event Type", {"type": "Death"})
+	make_matchable("Robert", "_Testscan", emails=["robert.scan@example.com"], birth_date="1970-01-01")
+	add_own_contact(make_matchable("Bob", "_TESTSCAN"), EMAIL_DOCTYPE, "Robert.Scan@Example.COM")
+	make_matchable("José", "García-_Testscan", phones=["+1 (217) 555-0142"])
+	add_own_contact(make_matchable("Jose", "GARCIA"), PHONE_DOCTYPE, "217.555.0142")
+	make_matchable("Mary-Kate", "O'Brien", phones=["+1 (217) 555-0143"])
+	add_own_contact(make_matchable("Mary Kate", "OBrien"), PHONE_DOCTYPE, "555-0143")
+	make_matchable("Ann", "_Testnewname", previous_last_name="_Testscan")
+	make_matchable("John", "_Testscan Jr.", birth_date="1990-03-03")
+	make_matchable("John", "_Testscan", birth_date="1991-03-03")
+	make_matchable("William", "_Testother", birth_date="1955-05-05")
+	make_matchable("Bill", "_Testelse", birth_date="1955-05-05")
+	make_matchable("Elizabeth", "_Testfirst", nickname="Liz", birth_date="1980-02-02")
+	make_matchable("Liz", "_Testsecond", birth_date="1980-02-02")
+	walter = make_person(
+		"Walter",
+		"_Testscan",
+		emails=[{"email_address": "walter.scan@example.com"}],
+		life_events=[{"event_type": "Death", "date": "2024-01-01"}],
+	)
+	add_own_contact(make_matchable("Walt", "_Testwalter"), EMAIL_DOCTYPE, "walter.scan@example.com")
+	sarah = make_matchable("Sarah", "_Testshare", emails=["shared.scan@example.com"])
+	make_person(
+		"Sam",
+		"_Testshared",
+		emails=[
+			{
+				"email_address": "shared.scan@example.com",
+				"shared_from": sarah,
+				"shared_from_type": "Cit Person",
+			}
+		],
+	)
+	family = frappe.get_doc({"doctype": "Cit Family", "family_name": "_Test Parity Family"}).insert()
+	make_matchable("Naomi", "_Testscan", birth_date="1961-02-03", family=family.name)
+	make_matchable("Naomi", "_Testscan", birth_date="1961-02-03", family=family.name)
+	return walter.name
+
+
+class TestScanParity(RollbackEachTest):
+	def test_the_scan_finds_the_candidates_and_matches_that_find_matches_reads_from_the_database(self):
+		deceased = make_varied_people()
+		frappe.db.set_single_value("Cit People Settings", "match_threshold", 40)
+		people = get_people(None)
+		index = duplicates.CandidateIndex(people)
+		threshold = get_match_threshold()
+
+		matched = 0
+		for position, person in enumerate(people):
+			with self.subTest(person=f"{person.first_name} {person.last_name}"):
+				profile = index.profiles[position]
+				condition = profile.get_narrowing_condition()
+				in_database = (
+					{row.name for row in get_people(None, condition, exclude=person.name)}
+					if condition
+					else set()
+				)
+				candidates = index.get_candidates(position)
+				self.assertEqual(set(candidates), in_database)
+
+				matches = get_best_matches(profile, candidates, threshold)
+				self.assertEqual(matches, find_matches(person, exclude=person.name))
+				matched += len(matches)
+
+		self.assertNotIn(deceased, [person.name for person in people])
+		self.assertGreaterEqual(matched, 10)

@@ -1,9 +1,12 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
+from unittest.mock import patch
+
 import frappe
 from frappe.desk.doctype.dock.dock import drop_dock_caches
 
+from churchit.cit_setup.doctype.cit_features import user_dock
 from churchit.cit_setup.doctype.cit_features.test_cit_features import dock_flags
 from churchit.cit_setup.doctype.cit_features.user_dock import (
 	get_empty_sidebars,
@@ -71,6 +74,28 @@ class TestUserDock(RollbackEachTest):
 
 		self.assertEqual(dock_flags(user)["Communications"], 0)
 		self.assertEqual(dock_flags(user)["Summary"], 0)
+
+	def test_the_dock_syncs_only_when_the_roles_change(self):
+		user = self.make_user("follow_up")
+		doc = frappe.get_doc("User", user)
+
+		with patch.object(user_dock, "sync_user_dock") as sync:
+			doc.save(ignore_permissions=True)
+			self.assertFalse(sync.called)
+
+			doc.append("roles", {"role": "Church Staff"})
+			doc.save(ignore_permissions=True)
+			sync.assert_called_once_with(user)
+
+	def test_users_with_the_same_roles_share_one_check(self):
+		first, second = (
+			self.make_user("follow_up"),
+			ensure_user("_test_dock_follow_up2@example.com", "follow_up2", roles=NARROW_ROLES["follow_up"]),
+		)
+		by_roles = {}
+
+		self.assertEqual(get_empty_sidebars(first, by_roles), get_empty_sidebars(second, by_roles))
+		self.assertEqual(len(by_roles), 1)
 
 	def test_an_entry_the_user_hid_by_hand_stays_hidden(self):
 		user = self.make_user("follow_up")
