@@ -7,7 +7,7 @@ Each missionary, family or ministry that your church supports gets one Missionar
 
 <picture>
   <source srcset="../../churchit/public/manual/missions/missionaries-dark.webp" media="(prefers-color-scheme: dark)">
-  <img src="../../churchit/public/manual/missions/missionaries-light.webp" alt="The Details tab of a Missionary: title, status, agency, country, mission statement and Publish">
+  <img src="../../churchit/public/manual/missions/missionaries-light.webp" alt="The Details tab of a Missionary: title, status, agency, mission statement and Publish">
 </picture>
 
 :::note[Example]
