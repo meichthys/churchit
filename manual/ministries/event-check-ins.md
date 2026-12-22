@@ -56,7 +56,7 @@ Click **New Visitor**, or **Add them as a new visitor** when a search finds no o
 
 ## The Checked In list
 
-The list on the right shows everyone checked in to the event, newest first, with their photo. It updates every 10 seconds, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in **Filter by name or code**. Each row has these buttons:
+The list on the right shows everyone checked in to the event, newest first, with their photo. It updates by itself, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in **Filter by name or code**. Each row has these buttons:
 
 - **Reprint** the name tag.
 

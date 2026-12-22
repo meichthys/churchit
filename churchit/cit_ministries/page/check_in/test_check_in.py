@@ -115,6 +115,20 @@ class TestCheckInStation(FrappeTestCase):
 		roster = get_check_ins(self.event.name)
 		self.assertEqual(sorted(row.full_name for row in roster), ["Zed Zebrastripe", "Zoe Zebrastripe"])
 
+	def test_a_check_in_and_an_undo_tell_other_stations_by_list_update(self):
+		"""The station refreshes its roster on this event, so a check-in and a delete must both send it."""
+
+		def count_list_updates(publish):
+			return sum(1 for call in publish.call_args_list if call.args[0] == "list_update")
+
+		with patch("frappe.publish_realtime") as publish, patch.object(frappe.db, "commit"):
+			result = check_in(self.event.name, [self.loner.name], print_tags=0)
+			after_check_in = count_list_updates(publish)
+			undo_check_in(result["check_ins"][0])
+
+			self.assertGreaterEqual(after_check_in, 1)
+			self.assertGreater(count_list_updates(publish), after_check_in)
+
 	def test_check_ins_are_committed_before_the_printer_is_reached(self):
 		"""An unreachable network printer must not hold the check-in locks, nor lose the check-ins."""
 		steps = []
