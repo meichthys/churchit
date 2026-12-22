@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- <b>Vafot</b> voqeasi <b>Vafot etgan</b> ni belgilaydi, <b>Vafot sanasi</b> ni toʻldiradi, Holatni Faol emas ga oʻzgartiradi va Faolsizlik sababi belgilanmagan boʻlsa, sababni Vafot etgan ga oʻzgartiradi. Shaxsning turmush oʻrtogʻi Beva boʻladi. Vafot etgan odamlar tugʻilgan kunlar va toʻy yilliklari roʻyxatlari va kartalaridan, axborotnomadan, Jamoat maʼlumotnomasidan, Rolodexdan, Kelish qaydi nuqtasidan va Jamoat xabarnomalaridan chiqariladi."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- <b>Oʻtmagan</b> natijasi shaxsning oʻsha kuni yoki undan oldin tugallangan, xuddi shu turdagi oʻtgan tekshiruvlarini, muddati tugamagan boʻlsa ham, bekor qiladi. Shaxs tekshiruvdan yana oʻtgan boʻlishi uchun <b>Tugallangan sana</b> si keyinroq boʻlgan yangi tekshiruvni qayd eting."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- <b>Toʻy</b> voqeasi <b>Toʻy yilligi</b> va <b>Turmushdagi yillar</b> ni toʻldiradi, shuning uchun ularni yozmaysiz. Shaxsni Turmush qurgan deb belgilasangiz yoki unga yangi turmush oʻrtogʻi bersangiz, Churchit sanasiz Toʻy voqeasini qoʻshadi: sanasini shu yerda toʻldiring. Faqat oy va kunni bilsangiz, Toʻy qatorida <b>Yilsiz</b> ni belgilang. <b>Turmush oʻrtogʻi</b> ni, yaʼni u turmush qurgan shaxsni koʻrish uchun qatorni oching, juftlik bogʻlanganda Churchit uni oʻzi toʻldiradi."
 
@@ -1641,6 +1645,10 @@ msgstr "- Katta yoshli <b>Bola qoʻshish</b> (Katta yosh chegarasidan kichik) tu
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- Katta yoshli oilaga yangi surat qoʻyish uchun <b>Suratni oʻzgartirish</b> tugmasini bosishi mumkin. Surat ommaviy, shuning uchun boshqa aʼzolar uni maʼlumotnomada koʻradi."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- Bola uchun faol Olib ketish cheklovida ismi koʻrsatilgan Katta yoshli oʻsha bolani tahrirlay olmaydi va boshqa bola qoʻsha olmaydi."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Oʻzini roʻyxatdan oʻtkazadigan ilova bu uch rolni oʻzining Ruxsat etilgan rollari sifatida oladi. OAuth Client da qoʻlda qoʻshgan ilovangiz oʻzingiz bergan rollarni saqlaydi. Eskiroq ilovalar har bir ish stoli foydalanuvchisiga kirishga ruxsat berishi mumkin: SI kirish paneli ularni roʻyxatlaydi. Biri SI ilovasi boʻlsa, uning Ruxsat etilgan rollarini Jamoat menejeri, Tizim menejeri va Jamoat SI foydalanuvchisi deb belgilang."
@@ -1700,6 +1708,10 @@ msgstr "- Churchit har bir yangi shaxsni allaqachon mavjud odamlar bilan solisht
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit keyingi davrni missioner uchun yaratgan eng yangi xarajatdan hisoblaydi. Eng yangi qoralamani oʻchirsangiz, uni ertasi kuni yana yaratadi. Bitta toʻlovni oʻtkazib yuborish uchun uning qoralamasini yubormasdan qoldiring."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit shaxsni u allaqachon aʼzo boʻlgan jamoalar, guruhlar va tadbirlardan chiqarmaydi, shuning uchun buni oʻzingiz bajaring."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -21130,8 +21142,8 @@ msgstr "Free Use Bible API dan jamoatingiz oʻqiydigan bepul tarjimalarni tanlan
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "Maʼlumotnomada boʻlsa, uni tanlang. Shunda Olib ketishni tekshirish uni rad etadi."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "Agar bu shaxs maʼlumotnomada boʻlsa, uni tanlang. Churchit qoʻlda yozilgan ismni toʻsa olmaydi."
 
 msgid "Picked Up"
 msgstr "Olib ketilgan"
@@ -25883,6 +25895,10 @@ msgstr "Chaqiruv yaroqsiz."
 msgid "The card has no last name. Ask for it."
 msgstr "Kartada familiya yoʻq. Uni soʻrang."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Faol Olib ketish cheklovi bor bolaning kartasiga <b>Yoki onlayn yangilang</b> QR kodi chop etilmaydi va avval chop etgan kodingiz ishlamay qoladi."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -26449,6 +26465,10 @@ msgstr "Ekrandagi qoʻshiq matni, har bir qismi uchun bitta slayd. Ularni ekrand
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Ekrandagi qoʻshiq matni. «ChordPro dan slaydlar yaratish» ularni aranjirovka matni bilan almashtiradi."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Aʼzolar portali cheklovga faqat <b>Cheklangan shaxs</b> ni tanlaganingizda amal qiladi, ism yozganingizda emas. Xodim roli yoki kelish qaydi roli bu shaxsga bolaning yozuvini ochishga baribir imkon beradi, shuning uchun uning rollarini ham tekshiring."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -29896,9 +29916,17 @@ msgstr "SI yoqilgan va gap yetishmayotgan paytda Tizim menejeri SI kirish paneli
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "SI yoqilgan paytda mehmonlar yoki aʼzolar yozadigan yozuvlarni kuzatadigan ishga tushiruvchi uchun Churchit sizni ogohlantiradi, lekin baribir saqlaydi: Moddiy yordam soʻrovi, Gʻamxoʻrlik soʻrovi, Izoh, Aloqa, Tanishuv kartasi, Shakl javobi, Yigʻilishga roʻyxatdan oʻtish, Guruh fayli, Guruhga qoʻshilish soʻrovi, Xizmat jamoasiga tayinlash, Xizmat jamoasida band kunlar, Onlayn xayriya, Shaxs, Duo, Duo soʻrovi yoki Xonani band qilish. Ularning matni SI uchun koʻrsatmalarni oʻz ichiga olishi mumkin."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Bolaga oid biror cheklov faol ekan, hatto unda shaxs tanlanmay, faqat ismi yozilgan boʻlsa ham, Churchit bu bola uchun maʼlumotlar havolasini yubormaydi va avval yuborilgan havolalar ishlamay qoladi."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Bu oʻchiq boʻlsa, nozik deb belgilangan missioner koʻrsatilgan axborotnoma boʻlimni sezdirmay tashlab yuborish oʻrniga saqlanmaydi."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "Cheklov faol ekan, cheklangan shaxs aʼzolar portalida bolaning maʼlumotlarini ocha yoki oʻzgartira olmaydi, bola uchun kelish qaydi ruxsatnomasini tayyorlay olmaydi va oʻsha xonadonga bola qoʻsha olmaydi. Agar u shu oiladan boʻlsa, <b>Mening xonadonim</b> boʻlimida bolaning ismi va yoshini baribir koʻradi."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
@@ -30424,6 +30452,13 @@ msgstr "Bitta import qoʻshgan odamlar va oilalarni olib tashlash uchun, masalan
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Aʼzo bir xil parchani bir xil tarjimada ikki marta qoʻsha olmaydi. <b>Olib tashlash</b> parchani va uning rivojlanishini roʻyxatdan olib tashlaydi, menejer tayinlagan parchani ham."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Faol Olib ketish cheklovi bor bola uchun maʼlumotlar havolasini yubora olmaysiz, chunki cheklangan shaxs havolani ochishi mumkin. Buning oʻrniga maʼlumotlarni shu shaklda oʻzgartiring."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Faol Olib ketish cheklovi bor bola uchun maʼlumotlar havolasini yubora olmaysiz va avval yuborgan havolangiz ishlamay qoladi. Havolaga ega boʻlgan har kim uni ocha oladi va u cheklangan shaxs boʻlishi mumkin. Buning oʻrniga bolaning maʼlumotlarini ish stolida oʻzgartiring."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

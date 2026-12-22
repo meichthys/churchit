@@ -13,6 +13,7 @@ from frappe import _
 from frappe.model.document import Document
 
 from churchit.cit_foundations.doctype.cit_church.cit_church import ADDRESS_FIELDS, address_line
+from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
 from churchit.cit_people.family_relations import ROLE_OF_TYPE, get_display_type, get_rebased_roles
 from churchit.cit_people.membership import living_people_filter
 from churchit.contacts import ADDRESS_FIELD, EMAIL_FIELD, PHONE_FIELD
@@ -107,7 +108,8 @@ def get_editable_children(user: str) -> list[str]:
 	"""The living Children of the family *user*'s Person is an Adult of; none when they are not an Adult.
 
 	A Child stays one on the roster until someone changes the role, so a Child known to be at or over People
-	Settings' adult age is left out. A Child of unknown age stays in.
+	Settings' adult age is left out. A Child of unknown age stays in. A Child with an active Pickup Restriction
+	that names the *user*'s Person is left out too.
 	"""
 	own = user and frappe.db.get_value("Cit Person", {"user": user}, ["name", "family"], as_dict=True)
 	if not own or not own.family or role_of(own.name) != ADULT:
@@ -115,7 +117,28 @@ def get_editable_children(user: str) -> list[str]:
 	children = members(own.family, [CHILD])
 	ages = get_ages(children)
 	adult_age = frappe.db.get_single_value("Cit People Settings", "adult_age")
-	return [child for child in children if child not in ages or ages[child] < adult_age]
+	restricted = get_restricted_children(own.name, children)
+	return [
+		child
+		for child in children
+		if child not in restricted and (child not in ages or ages[child] < adult_age)
+	]
+
+
+def get_restricted_children(person: str, children: list[str]) -> set[str]:
+	"""Those of *children* whose active Pickup Restriction names *person*."""
+	return {row.child for row in get_restrictions(children) if row.restricted_person == person}
+
+
+def can_add_child(person: str) -> bool:
+	"""True when *person* is an Adult of their household and no active Pickup Restriction there names them.
+
+	Otherwise they could add the restricted child again, as a person that no restriction protects.
+	"""
+	if role_of(person) != ADULT:
+		return False
+	family = frappe.db.get_value("Cit Person", person, "family")
+	return not get_restricted_children(person, members(family))
 
 
 def get_other_adults(user: str) -> list[str]:

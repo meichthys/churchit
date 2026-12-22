@@ -7,7 +7,14 @@ from churchit.cit_ministries.page.check_in.check_in import get_pickup_families, 
 from churchit.cit_ministries.page.check_in.test_check_in import check_in_with_code
 from churchit.cit_people.doctype.cit_family.test_pickup_scope import make_pickup
 from churchit.cit_people.test_household import make_household, set_adult_age
-from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, make_event, make_person
+from churchit.tests.helpers import (
+	RollbackEachTest,
+	ensure,
+	ensure_user,
+	make_event,
+	make_person,
+	make_restriction,
+)
 
 
 class TestPickupRelease(RollbackEachTest):
@@ -145,15 +152,3 @@ class TestPickupRelease(RollbackEachTest):
 			),
 			(self.father, manager, "_Test Mother called", manager),
 		)
-
-
-def make_restriction(child, restricted_person, **values):
-	return frappe.get_doc(
-		{
-			"doctype": "Cit Pickup Restriction",
-			"child": child,
-			"restricted_person": restricted_person,
-			"description": "_Test Ask the office",
-			**values,
-		}
-	).insert(ignore_permissions=True)

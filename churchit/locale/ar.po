@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- حدث <b>الوفاة</b> يحدد <b>متوفى</b>، ويملأ <b>تاريخ الوفاة</b>، ويجعل الحالة غير نشط، وإن لم يكن سبب عدم النشاط محددًا يجعله متوفى. يصبح شريك حياة الشخص أرملًا. يُستبعد المتوفون من قوائم وبطاقات أعياد الميلاد والذكريات السنوية، ومن النشرة ودليل الكنيسة وفهرس البطاقات ومحطة تسجيل الوصول ورسائل الكنيسة."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- نتيجة <b>غير مُجاز</b> تلغي فحوص الشخص المُجازة من النوع نفسه التي اكتملت في ذلك اليوم أو قبله، حتى لو لم تنتهِ صلاحيتها. ولإجازة الشخص من جديد، سجّل فحصًا جديدًا يكون <b>تاريخ الإكمال</b> فيه لاحقًا."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- حدث <b>الزفاف</b> يملأ <b>الذكرى السنوية</b> و<b>سنوات الزواج</b>، فلا تكتبهما. عندما تجعل شخصًا متزوجًا أو تعطيه شريك حياة جديدًا، يضيف Churchit حدث زفاف بلا تاريخ: املأ تاريخه هناك. حدّد <b>بلا سنة</b> في صف الزفاف عندما تعرف الشهر واليوم فقط. افتح الصف لترى <b>شريك الحياة</b>، أي الشخص الذي تزوجه، ويملأه Churchit عندما يُربط الزوجان."
 
@@ -1641,6 +1645,10 @@ msgstr "- يستطيع البالغ النقر على <b>إضافة طفل</b> (
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- يستطيع البالغ النقر على <b>تغيير الصورة</b> لوضع صورة جديدة للعائلة. الصورة عامة، لذلك يراها الأعضاء الآخرون في الدليل."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- لا يستطيع البالغ المذكور في قيد استلام نشط لطفل تحرير بيانات ذلك الطفل ولا إضافة طفل آخر."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- التطبيق الذي يسجل نفسه يحصل على هذه الصلاحيات الثلاث كصلاحياته المسموحة. والتطبيق الذي تضيفه يدويًا في عميل OAuth يحتفظ بالصلاحيات التي تعطيها له. قد تسمح التطبيقات الأقدم لكل مستخدم مكتب بتسجيل الدخول: تعرضها لوحة وصول الذكاء الاصطناعي. وإذا كان أحدها تطبيق ذكاء اصطناعي، فاضبط صلاحياته المسموحة على مدير الكنيسة ومدير النظام ومستخدم الذكاء الاصطناعي في الكنيسة."
@@ -1700,6 +1708,10 @@ msgstr "- يقارن Churchit كل شخص جديد بالأشخاص الموجو
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- يحسب Churchit الفترة التالية من أحدث مصروف أنشأه للمرسَل. إذا حذفت أحدث مسودة، ينشئها من جديد في اليوم التالي. لتخطي دفعة واحدة، اترك مسودتها بلا اعتماد."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- لا يزيل Churchit الشخص من الفرق والمجموعات والفعاليات التي هو فيها بالفعل، لذا قم بذلك بنفسك."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -21130,8 +21142,8 @@ msgstr "اختر الترجمات المجانية التي تقرأها كني�
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "اخترْه عندما يكون في الدليل. يرفضه التحقق من الاستلام عندئذ."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "اختر الشخص إذا كان موجودًا في الدليل. لا يستطيع Churchit منع اسم مكتوب يدويًا."
 
 msgid "Picked Up"
 msgstr "تم الاستلام"
@@ -25883,6 +25895,10 @@ msgstr "الاستدعاء غير صالح."
 msgid "The card has no last name. Ask for it."
 msgstr "البطاقة لا تحمل اسم العائلة. اطلبه."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "بطاقة الطفل الذي لديه قيد استلام نشط لا يُطبع عليها رمز QR بعنوان <b>أو حدّث عبر الإنترنت</b>، والرمز الذي سبق أن طبعته يتوقف عن العمل."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -26449,6 +26465,10 @@ msgstr "الكلمات على الشاشة، شريحة لكل جزء من ال�
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "الكلمات على الشاشة. إنشاء شرائح من ChordPro يستبدلها بكلمات أحد التوزيعات."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "لا تطبّق بوابة الأعضاء القيد إلا عندما تختار <b>الشخص المقيَّد</b>، لا عندما تكتب اسمًا. وتظل صلاحية الطاقم أو صلاحية تسجيل الوصول تتيح له فتح سجل الطفل، لذا تحقق من صلاحياته أيضًا."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -29896,9 +29916,17 @@ msgstr "عندما يكون الذكاء الاصطناعي مفعّلًا وا�
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "عندما يكون الذكاء الاصطناعي مفعّلًا، تحذرك Churchit، لكنها تحفظ المُشغِّل، عندما يراقب سجلات يكتبها الضيوف أو الأعضاء: طلب مساعدة مالية، أو طلب رعاية، أو تعليق، أو الاتصالات، أو بطاقة تواصل، أو رد على نموذج، أو التسجيل في الفعالية، أو ملف المجموعة، أو طلب انضمام إلى مجموعة، أو تكليف فريق الخدمة، أو فترة عدم توفر في فريق الخدمة، أو تبرع عبر الإنترنت، أو شخص، أو صلاة، أو طلب صلاة، أو حجز قاعة. قد يحتوي نصها على تعليمات للذكاء الاصطناعي."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "ما دام هناك أي قيد نشط للطفل، حتى لو كُتب فيه اسم الشخص بدلًا من اختياره، لا يرسل Churchit أي رابط بيانات للطفل، وتتوقف الروابط المرسلة سابقًا عن العمل."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "ما دام هذا الخيار متوقفًا، فإن النشرة التي تعرض مرسَلًا معلَّمًا بأنه حساس ترفض الحفظ، بدلًا من إسقاط القسم دون تنبيه."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "ما دام القيد نشطًا، لا يستطيع الشخص المقيَّد فتح بيانات الطفل أو تغييرها في بوابة الأعضاء، ولا إنشاء بطاقة تسجيل وصول للطفل، ولا إضافة طفل إلى تلك الأسرة. وإذا كان من العائلة نفسها، فسيظل يرى اسم الطفل وعمره في <b>أسرتي</b>."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
@@ -30424,6 +30452,13 @@ msgstr "لإزالة الأشخاص والعائلات التي أضافها ا�
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "لا يستطيع العضو إضافة النص الكتابي نفسه بالترجمة نفسها مرتين. <b>حذف</b> يزيل النص وتقدمه من القائمة، حتى النص الذي أسنده مدير."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "لا يمكنك إرسال رابط بيانات لطفل لديه قيد استلام نشط، لأن الشخص المقيَّد قد يفتح الرابط. غيّر البيانات في هذا النموذج بدلًا من ذلك."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "لا يمكنك إرسال رابط بيانات لطفل لديه قيد استلام نشط، وأي رابط أرسلته سابقًا يتوقف عن العمل. يستطيع أي شخص لديه الرابط أن يفتحه، وقد يكون ذلك الشخص هو الشخص المقيَّد. غيّر بيانات الطفل في المكتب بدلًا من ذلك."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

@@ -20,6 +20,7 @@ from churchit.tests.helpers import (
 	make_address,
 	make_event,
 	make_person,
+	make_restriction,
 	make_two_churches,
 )
 
@@ -169,6 +170,21 @@ class TestHouseholdApi(RollbackEachTest):
 
 		self.assertFalse(frappe.has_permission("Cit Person", "write", doc=self.son))
 		self.assertEqual({row["name"] for row in rows if row["can_edit"]}, {self.father})
+
+	def test_an_adult_a_pickup_restriction_names_sees_the_child_but_may_not_edit_or_check_them_in(self):
+		make_restriction(self.son, self.father)
+		frappe.set_user(self.father_user)
+		by_name = {row["name"]: row for row in household.get_household()["members"]}
+
+		self.assertFalse(by_name[self.son]["can_edit"])
+		self.assertIsNone(household.get_household()["add_child"])
+		self.assertEqual({row["name"] for row in household.get_pre_check_in()["people"]}, {self.father})
+		with self.assertRaises(frappe.PermissionError):
+			household.get_check_in_code(self.event, frappe.as_json([self.son]))
+
+		frappe.set_user(self.mother_user)
+		by_name = {row["name"]: row for row in household.get_household()["members"]}
+		self.assertTrue(by_name[self.son]["can_edit"])
 
 	def test_a_member_without_the_member_role_may_edit_no_one(self):
 		user = ensure_user("_test_portal_household_no_role@example.com", "Jane", roles=())

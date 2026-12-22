@@ -2310,9 +2310,9 @@ Church Staff holds those, but not the Benevolence category.
 
 A portal member reaches their own Person, and an Adult also reads and writes the living Children of
 their household who are under People Settings' adult age or of unknown age
-(`household.get_editable_children`), through the Person `has_permission` hook and
-`person_query_conditions`. To ask "may this member edit X", call
-`frappe.has_permission("Cit Person", "write", doc=X)`; do not compare `CitPerson.user`. A member reads and
+(`household.get_editable_children`), except a Child whose active Pickup Restriction names the Adult,
+through the Person `has_permission` hook and `person_query_conditions`. To ask "may this member edit X",
+call `frappe.has_permission("Cit Person", "write", doc=X)`; do not compare `CitPerson.user`. A member reads and
 lists only their own Family, only its Adults write it, and `refuse_member_edits_beyond_photo` (first
 in `CitFamily.validate`) limits them to the photo. It steps aside for `ignore_permissions` saves, which
 is how a Person keeps the roster, so never save a Family with `ignore_permissions` on values a member
@@ -2321,9 +2321,11 @@ sent. The member app's Check-in offers pre check-in to the people the member may
 
 An Adult adds a child on My Household through `member_access.add_household_child`, the one way a
 member adds a Person. It takes a first and last name, a birthday under People Settings' adult age
-and a gender, and nothing else. The child joins the Adult's Family and church as a Visitor with
-source Portal who shares nothing, `mark_as_child` makes the roster row Child and Son or Daughter,
-and the matcher opens Possible Duplicates. The insert ignores permissions, which
+and a gender, and nothing else. An Adult whom an active Pickup Restriction on someone of the household
+names cannot (`household.can_add_child`), because the copy of a child would have no restriction. The
+child joins the Adult's Family and church as a Visitor with source Portal who shares nothing,
+`mark_as_child` makes the roster row Child and Son or Daughter, and the matcher opens Possible
+Duplicates. The insert ignores permissions, which
 `refuse_member_edits_beyond_personal_details` lets through, as it does every save of the app's own.
 
 `CitPerson.birthday` is virtual: a value set on a save rewrites the first Birth life event
@@ -2362,6 +2364,10 @@ A guest key web form (Update Your Details) may not have a Link field, or a table
 unless Guest can read the linked doctype: Frappe refuses to save or render it otherwise.
 `details_link.close_details_request` (Web Form Request `validate`) keeps a details link to its one
 Person and one use; Frappe alone lets a key add records and reopen its record until it expires.
+`details_link.ClosedToRestrictedChildren` (extend_doctype_class on Web Form Request) refuses every read and
+save with a key that opens a child with an active Pickup Restriction, as if the link had expired.
+`send_details_link` and `contact_cards.get_online_link` give out no link for that child. A member can't call
+`send_details_link` at all: an Adult writes their Children, and the refusal names the restriction.
 Never put a request key in a Communication or Comment: anyone who reads the Person could use it.
 
 A member reads the Pledges and Event Sign-Ups that name their Person or that they made
@@ -2795,7 +2801,8 @@ the Ministry Team Replacement Email Template. Keep the names and arguments of `a
 ## Care and child safety
 
 `cit_background_check.is_cleared(person, on_date, check_types)` is the one rule for "cleared to serve":
-code that decides who may serve calls it. `CitPerson.background_check_status` and the Person form's
+code that decides who may serve calls it. A Not Cleared result cancels the cleared checks of its type
+completed on or before its day. `CitPerson.background_check_status` and the Person form's
 indicator show only the latest check, so do not filter on them to find who may serve. A Care
 Request's caregiver gets the request through `assign_to`, which shares it only when the session user
 has the share right. So `CitCareRequest.assign` shares it first, with `ignore_share_permission`.
@@ -2850,14 +2857,14 @@ church follows the family's church (`set_pickups_church`, called from `CitFamily
 `CitPerson.sync_family_church`). A Pickup Restriction names someone who may not collect a child, a
 household Adult included. Only Church Manager and Church People Editor read it, because its reason
 and court order are private. The station reads both only in `check_in.get_pickup_family`
-(restrictions through `get_restrictions`), with `get_all`, and never sends a restriction's reason or
-file. `release` refuses a restricted collector unless a Church Manager gives an `override_reason`,
-stored with `overridden_by` on the Event Check-In. Never put custody details on Authorized
-Pickup. `check_in.release_children` reads the families again before it stores who collected a child
-(`collected_by`, `collected_at`, `released_by`). `collected_at` is the one checkout state:
-`checkout.check_out` sets it for a row with no security code. The controller refuses a delete of a
-row that has it, a change to `CHECKOUT_FIELDS` from anything but `check_out` and `release`
-(`flags.checkout`), and a new row that sets one of them unless `add_check_ins` inserts it
+(restrictions through `cit_pickup_restriction.get_restrictions`, the one read of those that apply
+today), with `get_all`, and never sends a restriction's reason or file. `release` refuses a restricted
+collector unless a Church Manager gives an `override_reason`, stored with `overridden_by` on the Event
+Check-In. Never put custody details on Authorized Pickup. `check_in.release_children` reads the
+families again before it stores who collected a child (`collected_by`, `collected_at`, `released_by`).
+`collected_at` is the one checkout state: `checkout.check_out` sets it for a row with no security code. The
+controller refuses a delete of a row that has it, a change to `CHECKOUT_FIELDS` from anything but `check_out`
+and `release` (`flags.checkout`), and a new row that sets one of them unless `add_check_ins` inserts it
 (`ignore_permissions`), because Frappe does not enforce `read_only` on insert.
 
 The station finds people only through `group_by_family(matched, get_people_scope(event))`, Scan

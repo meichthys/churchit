@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- <b>사망</b> 기록은 <b>별세</b>를 체크하고, <b>별세일</b>을 채우고, 상태를 비활성으로 바꾸며, 비활성 사유가 없으면 사유를 별세로 설정합니다. 그 사람의 배우자는 결혼 여부가 사별로 바뀝니다. 별세한 사람은 생일 및 결혼기념일 목록과 카드, 주보, 교회 요람, 카드 주소록, 체크인 스테이션, 교회 이메일에서 제외됩니다."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- <b>미통과</b> 결과가 나오면 그 사람의 같은 유형의 통과 조회 중 그날이나 그 이전에 완료된 것은 만료되지 않았더라도 모두 취소됩니다. 그 사람을 다시 통과 처리하려면 <b>완료일</b>이 더 늦은 새 조회를 기록하십시오."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- <b>결혼식</b> 기록은 <b>결혼기념일</b>과 <b>결혼 햇수</b>를 채우므로 직접 입력하지 않습니다. 교인을 기혼으로 설정하거나 새 배우자를 지정하면 Churchit이 날짜 없는 결혼식 기록을 추가합니다. 그곳에서 날짜를 채우십시오. 월과 일만 알면 결혼식 행에서 <b>연도 없음</b>을 선택하십시오. 행을 열면 결혼한 상대인 <b>배우자</b>를 볼 수 있으며, 부부가 연결되면 Churchit이 이를 채웁니다."
 
@@ -1641,6 +1645,10 @@ msgstr "- 성인은 <b>자녀 추가</b>를 클릭하여(성인 기준 나이보
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- 성인은 <b>사진 변경</b>을 클릭하여 가족에 새 사진을 올릴 수 있습니다. 사진은 공개되므로 다른 교인이 요람에서 볼 수 있습니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- 어떤 자녀에 대한 활성 인계 제한에 이름이 지정된 성인은 그 자녀의 정보를 편집하거나 다른 자녀를 추가할 수 없습니다."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- 스스로 등록하는 앱은 이 세 역할을 Allowed Roles로 받습니다. OAuth Client에서 직접 추가한 앱은 부여한 역할을 그대로 유지합니다. 오래된 앱은 모든 데스크 사용자의 로그인을 허용할 수 있으며, AI 접근 패널에 이런 앱이 표시됩니다. 그중 AI 앱이 있으면 Allowed Roles를 교회 관리자, 시스템 관리자, 교회 AI 사용자로 설정하십시오."
@@ -1700,6 +1708,10 @@ msgstr "- Churchit은 새로 들어온 사람을 이미 있는 사람과 비교�
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit은 선교사를 위해 만든 가장 최근 지출을 기준으로 다음 주기를 계산합니다. 가장 최근 초안을 삭제하면 다음 날 그 초안을 다시 만듭니다. 한 번의 지급을 건너뛰려면 그 초안을 제출하지 않은 채로 두십시오."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit은 그 사람이 이미 속해 있는 팀, 그룹, 행사에서 그 사람을 빼지 않으므로 직접 빼야 합니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -21130,8 +21142,8 @@ msgstr "Free Use Bible API에서 교회가 읽는 무료 번역본을 고르십�
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "교인 기록에 있는 사람이면 선택하십시오. 그러면 인계 확인이 이 사람에게 인계를 거부합니다."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "교인 기록에 있는 사람이면 선택하십시오. Churchit은 직접 입력한 이름은 차단할 수 없습니다."
 
 msgid "Picked Up"
 msgstr "인계 완료"
@@ -25883,6 +25895,10 @@ msgstr "호출이 올바르지 않습니다."
 msgid "The card has no last name. Ask for it."
 msgstr "카드에 성이 없습니다. 성을 물어보세요."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "활성 상태인 인계 제한이 있는 자녀의 카드에는 <b>또는 온라인으로 업데이트</b> QR 코드가 인쇄되지 않으며, 이미 인쇄한 코드도 더 이상 작동하지 않습니다."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -26449,6 +26465,10 @@ msgstr "화면에 띄우는 가사이며, 곡의 각 부분마다 슬라이드 �
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "화면에 표시되는 가사입니다. ChordPro로 슬라이드 만들기를 하면 편곡의 가사로 바뀝니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "교인 포털은 <b>제한 대상자</b>를 선택한 경우에만 제한을 적용하며, 이름만 입력한 경우에는 적용하지 않습니다. 직원 역할이나 체크인 역할이 있으면 그 사람이 여전히 자녀의 기록을 열 수 있으므로, 그 사람의 역할도 확인하십시오."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -29896,9 +29916,17 @@ msgstr "AI가 켜져 있고 이 문장이 없으면, 시스템 관리자는 AI �
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "AI가 켜져 있는 동안, 트리거가 게스트나 교인이 작성하는 기록을 감시하면 Churchit은 경고하지만 트리거는 저장합니다. 이런 기록은 구제 요청, 돌봄 요청, 댓글, 커뮤니케이션, 환영 카드, 양식 응답, 행사 신청, 그룹 파일, 그룹 가입 요청, 사역팀 배정, 사역 불가일, 온라인 헌금, 교인, 기도, 기도 요청, 장소 예약입니다. 이런 기록의 텍스트에는 AI를 향한 지시가 들어 있을 수 있습니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "자녀에 대한 제한이 하나라도 활성 상태인 동안에는, 이름만 입력한 제한이라도 Churchit이 그 자녀의 정보 확인 링크를 보내지 않으며, 이전에 보낸 링크도 더 이상 작동하지 않습니다."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "이 설정이 꺼져 있으면, 보안으로 표시된 선교사를 싣는 주보는 섹션을 조용히 빼지 않고 저장을 거부합니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "제한이 활성 상태인 동안 제한 대상자는 교인 포털에서 자녀의 정보를 열거나 변경할 수 없고, 자녀의 체크인 패스를 만들 수 없으며, 그 가정에 자녀를 추가할 수 없습니다. 제한 대상자가 같은 가족이면 <b>우리 가정</b>에서 자녀의 이름과 나이는 계속 볼 수 있습니다."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
@@ -30424,6 +30452,13 @@ msgstr "한 번의 가져오기로 추가된 교인과 가족을 삭제하려면
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "교인은 같은 번역본의 같은 본문을 두 번 추가할 수 없습니다. <b>제거</b>를 누르면 본문과 진행률이 목록에서 빠지며, 관리자가 배정한 본문도 마찬가지입니다."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "활성 상태인 인계 제한이 있는 자녀의 정보 확인 링크는 보낼 수 없습니다. 제한 대상자가 링크를 열 수 있기 때문입니다. 대신 이 양식에서 정보를 변경하십시오."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "활성 상태인 인계 제한이 있는 자녀의 정보 확인 링크는 보낼 수 없으며, 이전에 보낸 링크도 더 이상 작동하지 않습니다. 링크가 있는 사람은 누구나 링크를 열 수 있고, 그 사람이 제한 대상자일 수도 있습니다. 대신 데스크에서 자녀의 정보를 변경하십시오."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

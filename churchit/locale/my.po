@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- <b>ကွယ်လွန်ခြင်း</b> ဖြစ်စဉ်က <b>ကွယ်လွန်သူ</b> ကို အမှန်ခြစ်၊ <b>ကွယ်လွန်သည့်ရက်</b> ကို ဖြည့်၊ အခြေအနေကို မလှုပ်ရှား သို့ ပြောင်းပြီး မလှုပ်ရှားရသည့် အကြောင်းရင်း မသတ်မှတ်ထားလျှင် အကြောင်းရင်းကို ကွယ်လွန်သူ ဟု သတ်မှတ်သည်။ ပုဂ္ဂိုလ်၏ အိမ်ထောင်ဖက်သည် မုဆိုးမ/မုဆိုးဖို ဖြစ်လာသည်။ ကွယ်လွန်သူများကို မွေးနေ့နှင့် နှစ်ပတ်လည်နေ့ စာရင်းများနှင့် ကတ်များ၊ သတင်းလွှာ၊ အသင်းတော် လမ်းညွှန်၊ Rolodex၊ ချက်အင် စခန်းနှင့် အသင်းတော် အီးမေးလ်များမှ ချန်လှပ်ထားသည်။"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- <b>စစ်ဆေးမှု မအောင်ပါ</b> ဟူသော ရလဒ်သည် ထိုပုဂ္ဂိုလ်၏ အမျိုးအစားတူ အောင်ပြီးသား စစ်ဆေးမှုများအနက် ထိုနေ့ သို့မဟုတ် ထိုနေ့မတိုင်မီက ပြီးဆုံးခဲ့သည်များကို သက်တမ်းမကုန်သေးလျှင်ပင် ပယ်ဖျက်သည်။ ထိုပုဂ္ဂိုလ်ကို ပြန်လည် အောင်စေရန် <b>ပြီးဆုံးသည့် ရက်</b> ပိုနောက်ကျသော စစ်ဆေးမှုအသစ်ကို မှတ်တမ်းတင်ပါ။"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- <b>မင်္ဂလာဆောင်</b> ဖြစ်စဉ်က <b>နှစ်ပတ်လည်နေ့</b> နှင့် <b>အိမ်ထောင်သက်</b> ကို ဖြည့်ပေးသောကြောင့် သင် ရိုက်ရန် မလိုပါ။ ပုဂ္ဂိုလ်ကို အိမ်ထောင်ကျ ဟု သတ်မှတ်သည့်အခါ သို့မဟုတ် အိမ်ထောင်ဖက်သစ် ပေးသည့်အခါ Churchit က ရက်စွဲမပါသော မင်္ဂလာဆောင် ဖြစ်စဉ်တစ်ခု ထည့်ပေးသည်၊ ထိုနေရာတွင် ရက်စွဲကို ဖြည့်ပါ။ လနှင့် ရက်ကိုသာ သိလျှင် မင်္ဂလာဆောင် အတန်းပေါ်တွင် <b>နှစ်မပါ</b> ကို အမှန်ခြစ်ပါ။ အတန်းကို ဖွင့်၍ <b>အိမ်ထောင်ဖက်</b> ကို ကြည့်ပါ၊ ၎င်းမှာ ထိမ်းမြားသူ ဖြစ်ပြီး ဇနီးမောင်နှံကို ချိတ်ဆက်သောအခါ Churchit က ဖြည့်ပေးသည်။"
 
@@ -1641,6 +1645,10 @@ msgstr "- လူကြီးသည် <b>ကလေးထည့်ရန်</b> (
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- လူကြီးသည် မိသားစုအတွက် ဓာတ်ပုံအသစ်ထည့်ရန် <b>ဓာတ်ပုံ ပြောင်းရန်</b> ကို နှိပ်နိုင်သည်။ ဓာတ်ပုံသည် အများသူငှာ ဖြစ်သောကြောင့် အခြားအသင်းဝင်များ လမ်းညွှန်တွင် မြင်ရသည်။"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- ကလေးတစ်ဦးအတွက် တက်ကြွနေသော ကြိုယူခွင့် ကန့်သတ်ချက်တွင် အမည်ပါသော လူကြီးသည် ထိုကလေးကို မပြင်ဆင်နိုင်သလို အခြား ကလေးကိုလည်း မထည့်နိုင်ပါ။"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- ကိုယ်တိုင်မှတ်ပုံတင်သော အက်ပ်သည် ဤအခန်းကဏ္ဍ သုံးခုကို ၎င်း၏ ခွင့်ပြုထားသော အခန်းကဏ္ဍများအဖြစ် ရပါသည်။ OAuth Client တွင် သင်လက်ဖြင့် ထည့်သော အက်ပ်သည် သင်ပေးသော အခန်းကဏ္ဍများကို ထိန်းထားပါသည်။ အက်ပ်ဟောင်းများတွင် ဒက်စ် အသုံးပြုသူတိုင်း ဝင်ရောက်ခွင့် ရနိုင်ပါသည်၊ AI ဝင်ရောက်ခွင့် အကန့်က ၎င်းတို့ကို စာရင်းပြပါသည်။ တစ်ခုသည် AI အက်ပ်ဖြစ်လျှင် ၎င်း၏ ခွင့်ပြုထားသော အခန်းကဏ္ဍများကို Church Manager၊ System Manager နှင့် Church AI User သို့ သတ်မှတ်ပါ။"
@@ -1700,6 +1708,10 @@ msgstr "- Churchit က လူအသစ်တိုင်းကို ရှိ�
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit သည် သာသနာပြုအတွက် ၎င်းပြုလုပ်ခဲ့သော အသစ်ဆုံး အသုံးစရိတ်မှ နောက်ကာလကို တွက်ပါသည်။ အသစ်ဆုံး မူကြမ်းကို ဖျက်လျှင် နောက်တစ်နေ့တွင် ထိုမူကြမ်းကို ပြန်ပြုလုပ်ပေးပါသည်။ ငွေပေးချေမှုတစ်ခုကို ကျော်လိုလျှင် ၎င်း၏ မူကြမ်းကို မတင်သွင်းဘဲ ထားပါ။"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit သည် ထိုပုဂ္ဂိုလ် ပါဝင်ပြီးသား အဖွဲ့များ၊ အုပ်စုများနှင့် စုဝေးပွဲများမှ ၎င်းကို မဖယ်ရှားပေးသဖြင့် သင်ကိုယ်တိုင် ဖယ်ရှားပါ။"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -21130,8 +21142,8 @@ msgstr "Free Use Bible API မှ သင့်အသင်းတော် ဖတ
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "လမ်းညွှန်တွင် ရှိလျှင် ရွေးပါ။ ထို့နောက် ကြိုယူမှု အတည်ပြုရန်က ၎င်းကို ငြင်းပယ်ပါသည်။"
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "ထိုပုဂ္ဂိုလ် လမ်းညွှန်တွင် ရှိပါက ၎င်းကို ရွေးပါ။ ရိုက်ထည့်ထားသော အမည်ကို Churchit က မတားဆီးနိုင်ပါ။"
 
 msgid "Picked Up"
 msgstr "ခေါ်ယူပြီး"
@@ -25883,6 +25895,10 @@ msgstr "ခေါ်ဆိုမှုသည် မမှန်ကန်ပါ�
 msgid "The card has no last name. Ask for it."
 msgstr "ကတ်တွင် မျိုးရိုးအမည် မပါပါ။ ၎င်းကို မေးယူပါ။"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "တက်ကြွနေသော ကြိုယူခွင့် ကန့်သတ်ချက်ရှိသည့် ကလေး၏ ကတ်တွင် <b>သို့မဟုတ် အွန်လိုင်းတွင် အပ်ဒိတ်လုပ်ပါ</b> QR ကုဒ်ကို ပရင့်မထုတ်ပါ၊ ထို့ပြင် သင် ပရင့်ထုတ်ပြီးသား ကုဒ်သည် အလုပ်မလုပ်တော့ပါ။"
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -26449,6 +26465,10 @@ msgstr "စခရင်ပေါ်ရှိ သီချင်းစာသာ�
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "မျက်နှာပြင်ပေါ်ရှိ သီချင်းစာသား။ ChordPro မှ ဆလိုက်များ ပြုလုပ်ရန်သည် ၎င်းတို့ကို တီးလုံးစီစဉ်မှု၏ သီချင်းစာသားဖြင့် အစားထိုးပါသည်။"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "အသင်းဝင် ပေါ်တယ်သည် <b>ကန့်သတ်ခံရသူ</b> ကို ရွေးထားမှသာ ကန့်သတ်ချက်ကို လိုက်နာပြီး အမည် ရိုက်ထည့်ရုံဖြင့် မလိုက်နာပါ။ ကန့်သတ်ခံရသူတွင် ဝန်ထမ်း သို့မဟုတ် ချက်အင် အခန်းကဏ္ဍ ရှိပါက ကလေး၏ မှတ်တမ်းကို ဖွင့်နိုင်သေးသဖြင့် ထိုသူ၏ အခန်းကဏ္ဍများကိုပါ စစ်ဆေးပါ။"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -29896,9 +29916,17 @@ msgstr "AI ဖွင့်ထားပြီး ဝါကျ မရှိလျ�
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "AI ဖွင့်ထားစဉ် ဧည့်သည်များ သို့မဟုတ် အသင်းဝင်များ ရေးသော မှတ်တမ်းများကို trigger က စောင့်ကြည့်လျှင် Churchit က သတိပေးသော်လည်း trigger ကို ဆက်သိမ်းပါသည်: ထောက်ပံ့ကူညီမှု တောင်းခံချက်၊ စောင့်ရှောက်မှု တောင်းခံချက်၊ Comment၊ Communication၊ မိတ်ဆက်ကတ်၊ Form Response၊ စုဝေးပွဲ စာရင်းသွင်းမှု၊ အုပ်စု ဖိုင်၊ အုပ်စု ပါဝင်ခွင့် တောင်းဆိုချက်၊ အမှုတော်အဖွဲ့ တာဝန်ပေးမှု၊ အမှုတော်အဖွဲ့ ပိတ်ဆို့မှု၊ အွန်လိုင်း လှူဒါန်းမှု၊ ပုဂ္ဂိုလ်၊ ဆုတောင်းခြင်း၊ ဆုတောင်းချက် သို့မဟုတ် အခန်း ကြိုတင်ယူမှု။ ၎င်းတို့၏ စာသားတွင် AI အတွက် ညွှန်ကြားချက်များ ပါနိုင်ပါသည်။"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "ကလေးအတွက် ကန့်သတ်ချက် တစ်ခုခု တက်ကြွနေစဉ်၊ ပုဂ္ဂိုလ်ကို မရွေးဘဲ အမည်ကိုသာ ရိုက်ထည့်ထားသော ကန့်သတ်ချက် ဖြစ်နေလျှင်ပင်၊ Churchit သည် ထိုကလေးအတွက် အသေးစိတ် လင့်ခ် မပို့ပါ၊ ယခင်က ပို့ထားသော လင့်ခ်များလည်း အလုပ်မလုပ်တော့ပါ။"
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "ဤအရာ ပိတ်ထားစဉ် အထိခိုက်လွယ်သော ဟု မှတ်ထားသည့် သာသနာပြုကို ဖော်ပြသော သတင်းလွှာသည် အပိုင်းကို တိတ်တဆိတ် ဖြုတ်မည့်အစား သိမ်းရန် ငြင်းဆိုပါသည်။"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "ကန့်သတ်ချက် တက်ကြွနေစဉ် ကန့်သတ်ခံရသူသည် အသင်းဝင် ပေါ်တယ်တွင် ကလေး၏ အချက်အလက်များကို ဖွင့်ခြင်း သို့မဟုတ် ပြောင်းခြင်း၊ ကလေးအတွက် ချက်အင် ပါ့စ် ပြုလုပ်ခြင်း၊ ထိုအိမ်ထောင်စုသို့ ကလေး ထည့်ခြင်းတို့ကို မလုပ်နိုင်ပါ။ ၎င်းသည် ကလေးနှင့် မိသားစုတူပါက <b>ကျွန်ုပ်၏ အိမ်ထောင်စု</b> တွင် ကလေး၏ အမည်နှင့် အသက်ကို မြင်နေရဆဲ ဖြစ်သည်။"
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
@@ -30424,6 +30452,13 @@ msgstr "သွင်းယူမှုတစ်ခုက ထည့်ခဲ့�
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "အသင်းဝင်တစ်ဦးသည် တူညီသော ဘာသာပြန်ကျမ်းတွင် တူညီသော ကျမ်းပိုဒ်ကို နှစ်ကြိမ် မထည့်နိုင်ပါ။ <b>ဖယ်ရှားရန်</b> က မန်နေဂျာ တာဝန်ပေးထားသော ကျမ်းပိုဒ်အပါအဝင် ကျမ်းပိုဒ်နှင့် ၎င်း၏ တိုးတက်မှုကို စာရင်းမှ ဖယ်ရှားသည်။"
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "တက်ကြွနေသော ကြိုယူခွင့် ကန့်သတ်ချက်ရှိသည့် ကလေးအတွက် အသေးစိတ် လင့်ခ် ပို့၍မရပါ။ ကန့်သတ်ခံရသူက လင့်ခ်ကို ဖွင့်နိုင်သောကြောင့် ဖြစ်သည်။ ယင်းအစား ဤပုံစံတွင် အချက်အလက်များကို ပြောင်းပါ။"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "တက်ကြွနေသော ကြိုယူခွင့် ကန့်သတ်ချက်ရှိသည့် ကလေးအတွက် အသေးစိတ် လင့်ခ် ပို့၍မရပါ၊ ထို့ပြင် သင် ယခင်က ပို့ထားသော လင့်ခ်သည် အလုပ်မလုပ်တော့ပါ။ လင့်ခ်ရှိသူ မည်သူမဆို ဖွင့်နိုင်ပြီး ထိုသူသည် ကန့်သတ်ခံရသူ ဖြစ်နိုင်ပါသည်။ ယင်းအစား ကလေး၏ အချက်အလက်များကို ဒက်စ်တွင် ပြောင်းပါ။"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

@@ -51,18 +51,25 @@ def expire_background_checks():
 
 
 def get_current_check_types(person: str, on_date) -> set[str]:
-	"""The types of *person*'s cleared checks that have not expired by *on_date*."""
+	"""The types of *person*'s cleared checks that have not expired by *on_date*.
+
+	A Not Cleared result cancels the cleared checks of its type that were completed on or before its day.
+	"""
 	# church-scope: answers about the one person being placed, wherever their church is
 	checks = frappe.get_all(
 		"Cit Background Check",
-		filters={"person": person, "status": "Cleared"},
-		fields=["check_type", "expires_on"],
+		filters={"person": person, "status": ("in", ("Cleared", "Not Cleared"))},
+		fields=["check_type", "status", "expires_on"],
+		# Two results of one day: Not Cleared sorts last, so it wins.
+		order_by="completed_on asc, status asc",
 	)
-	return {
-		check.check_type
-		for check in checks
-		if not check.expires_on or getdate(check.expires_on) >= getdate(on_date)
-	}
+	current = set()
+	for check in checks:
+		if check.status == "Not Cleared":
+			current.discard(check.check_type)
+		elif not check.expires_on or getdate(check.expires_on) >= getdate(on_date):
+			current.add(check.check_type)
+	return current
 
 
 def is_cleared(person: str, on_date, check_types: list[str] | None = None) -> bool:

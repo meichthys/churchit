@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- <b>मृत्यु</b> घटना <b>मृतक</b> पर टिक करती है, <b>मृत्यु की तारीख</b> भरती है, स्थिति को निष्क्रिय करती है और, यदि निष्क्रियता का कोई कारण तय नहीं है, तो कारण को मृत्यु पर तय करती है। व्यक्ति का जीवनसाथी विधवा/विधुर हो जाता है। जिन लोगों का देहांत हो चुका है वे जन्मदिन और वर्षगाँठ की सूचियों और कार्डों, बुलेटिन, चर्च निर्देशिका, रोलोडेक्स, चेक-इन स्टेशन और चर्च ईमेल से बाहर रहते हैं।"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- <b>अनुत्तीर्ण</b> परिणाम उस व्यक्ति की उसी प्रकार की उन उत्तीर्ण जाँचों को रद्द कर देता है जो उस दिन या उससे पहले की हैं, चाहे वे अभी समाप्त न हुई हों। उस व्यक्ति को फिर से उत्तीर्ण करने के लिए बाद की <b>पूरा होने की तारीख</b> वाली नई जाँच दर्ज करें।"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- <b>विवाह</b> घटना <b>वर्षगाँठ</b> और <b>विवाह के वर्ष</b> भरती है, इसलिए आपको उन्हें लिखना नहीं पड़ता। जब आप किसी व्यक्ति को विवाहित करते हैं या उसे नया जीवनसाथी देते हैं, तो Churchit बिना तारीख की विवाह घटना जोड़ता है: उसकी तारीख वहीं भरें। जब आपको केवल महीना और दिन पता हो, तो विवाह पंक्ति पर <b>कोई वर्ष नहीं</b> पर टिक करें। पंक्ति खोलकर <b>जीवनसाथी</b> देखें, यानी जिस व्यक्ति से उन्होंने विवाह किया, जिसे Churchit तब भरता है जब जोड़ा जुड़ा होता है।"
 
@@ -1641,6 +1645,10 @@ msgstr "- वयस्क <b>बच्चा जोड़ें</b> पर क�
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- वयस्क परिवार पर नई फ़ोटो लगाने के लिए <b>फ़ोटो बदलें</b> पर क्लिक कर सकता है। फ़ोटो सार्वजनिक है, इसलिए अन्य सदस्य उसे निर्देशिका में देखते हैं।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- किसी बच्चे के सक्रिय पिकअप प्रतिबंध में नामित वयस्क न उस बच्चे को संपादित कर सकता है और न कोई और बच्चा जोड़ सकता है।"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- जो ऐप स्वयं को पंजीकृत करता है, उसे ये तीन भूमिकाएँ उसकी अनुमत भूमिकाओं के रूप में मिलती हैं। जो ऐप आप OAuth क्लाइंट में हाथ से जोड़ते हैं, वह आपकी दी भूमिकाएँ रखता है। पुराने ऐप हर डेस्क उपयोगकर्ता को साइन इन करने दे सकते हैं: एआई एक्सेस पैनल उन्हें सूचीबद्ध करता है। यदि कोई एआई ऐप है, तो उसकी अनुमत भूमिकाएँ चर्च प्रबंधक, सिस्टम प्रबंधक और चर्च एआई उपयोगकर्ता सेट करें।"
@@ -1700,6 +1708,10 @@ msgstr "- Churchit हर नए व्यक्ति की तुलना �
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit अगली अवधि की गिनती उस सबसे नए व्यय से करता है जो उसने मिशनरी के लिए बनाया। अगर आप सबसे नया मसौदा हटा दें, तो वह अगले दिन वही मसौदा फिर बना देता है। किसी एक भुगतान को छोड़ने के लिए उसके मसौदे को जमा किए बिना छोड़ दें।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit उस व्यक्ति को उन टीमों, समूहों और कार्यक्रमों से नहीं हटाता जिनमें वह पहले से है, इसलिए यह काम आप खुद करें।"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -21130,8 +21142,8 @@ msgstr "Free Use Bible API से वे मुफ़्त अनुवाद �
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "जब वे निर्देशिका में हों तो उन्हें चुनें। तब पिकअप सत्यापित करें उन्हें मना करता है।"
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "अगर वे निर्देशिका में हैं तो उन्हें चुनें। Churchit टाइप किए गए नाम को नहीं रोक सकता।"
 
 msgid "Picked Up"
 msgstr "ले लिया गया"
@@ -25883,6 +25895,10 @@ msgstr "कॉल मान्य नहीं है।"
 msgid "The card has no last name. Ask for it."
 msgstr "कार्ड में उपनाम नहीं है। उसे पूछें।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "जिस बच्चे के लिए पिकअप प्रतिबंध सक्रिय हो, उसके कार्ड पर <b>या ऑनलाइन अपडेट करें</b> QR कोड नहीं छपता, और आपका पहले छापा हुआ कोड काम करना बंद कर देता है।"
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -26449,6 +26465,10 @@ msgstr "स्क्रीन पर दिखने वाले बोल, ग
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "स्क्रीन पर गीत के बोल। ChordPro से स्लाइड बनाएँ उन्हें किसी संयोजन के बोलों से बदल देता है।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "सदस्य पोर्टल प्रतिबंध को तभी मानता है जब आप <b>प्रतिबंधित व्यक्ति</b> चुनते हैं, नाम टाइप करने पर नहीं। स्टाफ़ या चेक-इन भूमिका होने पर वह व्यक्ति फिर भी बच्चे का रिकॉर्ड खोल सकता है, इसलिए उसकी भूमिकाएँ भी जाँचें।"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -29896,9 +29916,17 @@ msgstr "जब एआई चालू हो और वाक्य गायब
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "जब एआई चालू हो और ट्रिगर उन रिकॉर्ड पर नज़र रखता हो जो अतिथि या सदस्य लिखते हैं, तो Churchit चेतावनी देता है, लेकिन ट्रिगर फिर भी सहेजता है: आर्थिक सहायता अनुरोध, देखभाल अनुरोध, टिप्पणी, संचार, परिचय कार्ड, फॉर्म उत्तर, कार्यक्रम पंजीकरण, समूह फ़ाइल, समूह में शामिल होने का अनुरोध, सेवकाई टीम कार्यभार, सेवकाई टीम अनुपलब्ध तिथियाँ, ऑनलाइन दान, व्यक्ति, प्रार्थना, प्रार्थना निवेदन या कमरा बुकिंग। उनके पाठ में एआई के लिए निर्देश हो सकते हैं।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "जब तक बच्चे के लिए कोई भी प्रतिबंध सक्रिय है, चाहे उसमें व्यक्ति चुनने के बजाय केवल नाम टाइप किया गया हो, Churchit उस बच्चे के लिए विवरण का कोई लिंक नहीं भेजता, और पहले भेजे गए लिंक काम करना बंद कर देते हैं।"
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "जब यह बंद हो, तो संवेदनशील चिह्नित मिशनरी वाला बुलेटिन सहेजा नहीं जाता, बजाय इसके कि अनुभाग चुपचाप हटा दिया जाए।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "जब तक प्रतिबंध सक्रिय है, प्रतिबंधित व्यक्ति सदस्य पोर्टल में बच्चे की जानकारी न खोल सकता है और न बदल सकता है, न बच्चे के लिए चेक-इन पास बना सकता है, और न उस घराने में कोई बच्चा जोड़ सकता है। अगर वह उसी परिवार में है, तो उसे <b>मेरा घराना</b> पर बच्चे का नाम और आयु फिर भी दिखती है।"
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
@@ -30424,6 +30452,13 @@ msgstr "एक आयात से जोड़े गए लोगों और
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "सदस्य एक ही अनुवाद में एक ही अंश दो बार नहीं जोड़ सकता। <b>हटाएँ</b> किसी अंश को और उसकी प्रगति को सूची से हटा देता है, प्रबंधक द्वारा सौंपे गए अंश को भी।"
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "जिस बच्चे के लिए पिकअप प्रतिबंध सक्रिय हो, उसके लिए आप विवरण का लिंक नहीं भेज सकते, क्योंकि प्रतिबंधित व्यक्ति उस लिंक को खोल सकता है। इसके बजाय इसी फॉर्म पर विवरण बदलें।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "जिस बच्चे के लिए पिकअप प्रतिबंध सक्रिय हो, उसके लिए आप विवरण का लिंक नहीं भेज सकते, और आपका पहले भेजा हुआ लिंक काम करना बंद कर देता है। जिसके पास भी लिंक हो, वह उसे खोल सकता है, और वह प्रतिबंधित व्यक्ति हो सकता है। इसके बजाय बच्चे का विवरण डेस्क में बदलें।"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

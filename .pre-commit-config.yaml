@@ -92,8 +92,3 @@ repos:
                 churchit/templates/includes/.*|
                 churchit/public/js/lib/.*
             )$
-
-ci:
-    autoupdate_schedule: weekly
-    skip: []
-    submodules: false

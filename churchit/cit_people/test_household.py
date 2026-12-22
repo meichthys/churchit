@@ -3,7 +3,7 @@
 
 import frappe
 from frappe.tests.utils import FrappeTestCase
-from frappe.utils import add_years, nowdate
+from frappe.utils import add_days, add_years, nowdate
 
 from churchit.cit_people.household import (
 	ADULT,
@@ -26,6 +26,7 @@ from churchit.tests.helpers import (
 	make_address,
 	make_person,
 	make_primary_contact,
+	make_restriction,
 	make_two_churches,
 	set_private_people,
 )
@@ -212,6 +213,20 @@ class TestHousehold(RollbackEachTest):
 		self.assertEqual(get_editable_children(father), [ageless])
 		self.assertFalse(can_edit(father, self.son))
 		self.assertTrue(can_edit(father, ageless))
+
+	def test_a_pickup_restriction_takes_the_child_from_the_adult_it_names(self):
+		daughter = make_person("Amy", "Smith", family=self.family, life_events=[born(7)]).name
+		label(self.family, {daughter: "Daughter"})
+		father = link_user(self.father, "_test_household_father@example.com")
+		mother = link_user(self.mother, "_test_household_mother@example.com")
+		restriction = make_restriction(self.son, self.father, valid_until=nowdate())
+
+		self.assertEqual(get_editable_children(father), [daughter])
+		self.assertFalse(can_edit(father, self.son))
+		self.assertEqual(get_editable_children(mother), [self.son, daughter])
+
+		restriction.db_set("valid_until", add_days(nowdate(), -1))
+		self.assertEqual(get_editable_children(father), [self.son, daughter], "the restriction has ended")
 
 	def test_no_one_else_has_editable_children(self):
 		grandmother = link_user(self.grandmother, "_test_household_gran@example.com")

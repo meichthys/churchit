@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- <b>Kuolema</b>-tapahtuma valitsee <b>Kuollut</b>, täyttää <b>Kuolinpäivä</b>, asettaa Tilaksi Passiivinen ja, jos Passiivisuuden syytä ei ole asetettu, syyksi Kuollut. Henkilön puolisosta tulee Leski. Kuolleet henkilöt jätetään pois syntymäpäivä- ja vuosipäivälistoilta ja -korteilta, seurakuntatiedotteesta, yhteystietoluettelosta, Rolodexista, Saapumiskirjauspisteestä ja seurakunnan sähköposteista."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Tulos <b>Ei läpäisty</b> kumoaa henkilön samantyyppiset läpäistyt tarkistukset, jotka on suoritettu samana päivänä tai aiemmin, vaikka ne eivät olisi vanhentuneet. Jos haluat hyväksyä henkilön uudelleen, kirjaa uusi tarkistus, jonka <b>Suorituspäivä</b> on myöhempi."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- <b>Häät</b>-tapahtuma täyttää kentät <b>Vuosipäivä</b> ja <b>Avioliittovuodet</b>, joten niitä ei tarvitse kirjoittaa. Kun asetat henkilön tilaan Naimisissa tai annat hänelle uuden puolison, Churchit lisää Häät-tapahtuman ilman päiväystä: täytä sen päiväys siellä. Valitse <b>Ei vuotta</b> Häät-rivillä, kun tiedät vain kuukauden ja päivän. Avaa rivi nähdäksesi <b>Puoliso</b>, henkilön, jonka kanssa hän meni naimisiin, jonka Churchit täyttää, kun pari yhdistetään."
 
@@ -1641,6 +1645,10 @@ msgstr "- Aikuinen voi napsauttaa <b>Lisää lapsi</b> (Aikuisen ikärajaa nuore
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- Aikuinen voi napsauttaa <b>Vaihda kuva</b> asettaakseen perheelle uuden kuvan. Kuva on julkinen, joten muut jäsenet näkevät sen luettelossa."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- Aikuinen, joka on nimetty lasta koskevassa aktiivisessa Hakukiellossa, ei voi muokata kyseistä lasta eikä lisätä toista lasta."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Sovellus, joka rekisteröityy itse, saa nämä kolme roolia Sallituiksi rooleikseen. Sovellus, jonka lisäät käsin OAuth-asiakkaaseen, säilyttää antamasi roolit. Vanhemmat sovellukset voivat antaa jokaisen työpöydän käyttäjän kirjautua sisään: Tekoälyn käyttöoikeudet -paneeli listaa ne. Jos yksi on tekoälysovellus, aseta sen Sallituiksi rooleiksi Seurakunnan ylläpitäjä, Järjestelmän ylläpitäjä ja Seurakunnan tekoälyn käyttäjä."
@@ -1700,6 +1708,10 @@ msgstr "- Churchit vertaa jokaista uutta henkilöä jo olemassa oleviin henkilö
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit laskee seuraavan jakson uusimmasta kulusta, jonka se on luonut lähetystyöntekijälle. Jos poistat uusimman luonnoksen, Churchit luo sen uudelleen seuraavana päivänä. Jos haluat ohittaa yhden maksun, jätä sen luonnos vahvistamatta."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit ei poista henkilöä niistä tiimeistä, ryhmistä ja tilaisuuksista, joissa hän jo on, joten tee se itse."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -21130,8 +21142,8 @@ msgstr "Valitse Free Use Bible API:sta ilmaiset käännökset, joita seurakuntas
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "Valitse hänet, kun hän on luettelossa. Tarkista haku hylkää hänet silloin."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "Valitse henkilö, jos hän on henkilöluettelossa. Churchit ei voi estää kirjoitettua nimeä."
 
 msgid "Picked Up"
 msgstr "Haettu"
@@ -25883,6 +25895,10 @@ msgstr "Kutsu ei ole kelvollinen."
 msgid "The card has no last name. Ask for it."
 msgstr "Kortissa ei ole sukunimeä. Kysy se."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Kun lasta koskeva Hakukielto on aktiivinen, lapsen korttiin ei tulosteta <b>Tai päivitä verkossa</b> -QR-koodia, ja jo tulostamasi koodi lakkaa toimimasta."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -26449,6 +26465,10 @@ msgstr "Sanat näytöllä, yksi dia jokaista laulun osaa kohti. Napsauta <i>Esit
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Sanat ruudulla. Tee diat ChordProsta korvaa ne sovituksen sanoilla."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Jäsenportaali noudattaa rajoitusta vain, kun valitset henkilön kenttään <b>Rajoitettu henkilö</b>, ei silloin, kun kirjoitat nimen. Henkilökunnan tai saapumiskirjauksen rooli antaa hänen silti avata lapsen tietueen, joten tarkista myös hänen roolinsa."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -29896,9 +29916,17 @@ msgstr "Kun tekoäly on käytössä ja lause puuttuu, Järjestelmän ylläpitäj
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Kun tekoäly on käytössä, Churchit varoittaa sinua mutta tallentaa käynnistimen silti, kun se seuraa tietueita, joita vieraat tai jäsenet kirjoittavat: Avustuspyyntö, Huolenpitopyyntö, Comment, Communication, Yhteydenottokortti, Lomakevastaus, Tilaisuuden ilmoittautuminen, Ryhmän tiedosto, Ryhmään liittymispyyntö, Palveluvuoro, Palveluesto, Verkkolahjoitus, Henkilö, Rukous, Rukouspyyntö tai Huonevaraus. Niiden teksti voi sisältää ohjeita tekoälylle."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Kun mikä tahansa lasta koskeva Hakukielto on aktiivinen, myös sellainen, johon on vain kirjoitettu nimi, Churchit ei lähetä lapsen tietolinkkiä, ja aiemmin lähetetyt linkit lakkaavat toimimasta."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Kun tämä on pois käytöstä, tiedote, jossa esitellään arkaluonteiseksi merkitty lähetystyöntekijä, ei tallennu. Osiota ei siis jätetä pois huomaamatta."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "Kun rajoitus on aktiivinen, rajoitettu henkilö ei voi avata eikä muuttaa lapsen tietoja jäsenportaalissa, tehdä lapselle saapumiskirjauskorttia eikä lisätä lasta kyseiseen kotitalouteen. Jos hän kuuluu samaan perheeseen, hän näkee silti lapsen nimen ja iän kohdassa <b>Oma kotitalous</b>."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
@@ -30424,6 +30452,13 @@ msgstr "Jos haluat poistaa henkilöt ja perheet, jotka yksi tuonti lisäsi, esim
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Jäsen ei voi lisätä samaa raamatunkohtaa samalla käännöksellä kahdesti. <b>Poista</b> poistaa kohdan ja sen edistymisen listalta, myös kohdan, jonka ylläpitäjä on osoittanut."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Kun lasta koskeva Hakukielto on aktiivinen, et voi lähettää lapsen tietolinkkiä, koska rajoitettu henkilö saattaisi avata sen. Muuta tiedot sen sijaan tällä lomakkeella."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Kun lasta koskeva Hakukielto on aktiivinen, et voi lähettää lapsen tietolinkkiä, ja aiemmin lähettämäsi linkki lakkaa toimimasta. Kuka tahansa, jolla on linkki, voi avata sen, myös rajoitettu henkilö. Muuta lapsen tiedot sen sijaan työpöydällä."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

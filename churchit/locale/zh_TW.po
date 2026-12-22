@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- <b>過世</b>事件會勾選<b>已過世</b>、填入<b>過世日期</b>、將狀態設為不活躍，若未設定不活躍原因，則將原因設為已過世。此人的配偶會變為喪偶。已過世的人不會出現在生日和結婚紀念日的名單與卡片、週報、教會通訊錄、名片簿、報到站和教會郵件中。"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- <b>未通過</b>的結果會取消此人在當天或之前完成的同類型已通過查核，即使尚未到期也一樣。若要讓此人重新通過，請登錄一筆<b>完成日期</b>較晚的新查核。"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- <b>婚禮</b>事件會填入<b>結婚紀念日</b>和<b>結婚年數</b>，所以您不必自己輸入。當您將某人設為已婚或指定新配偶時，Churchit 會新增一個沒有日期的婚禮事件：請在該處填入日期。若只知道月和日，請在婚禮列勾選<b>無年份</b>。開啟該列可以看到<b>配偶</b>，也就是他們結婚的對象，兩人連結後 Churchit 會自動填入。"
 
@@ -1641,6 +1645,10 @@ msgstr "- 成人可以點選<b>新增孩子</b>（年齡小於成人年齡），
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- 成人可以點選<b>更換照片</b>，為家庭放上新照片。照片是公開的，所以其他會友可以在通訊錄中看到。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- 在某個孩子的活躍接送限制中被指名的成人，不能編輯該孩子，也不能新增其他孩子。"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- 自行註冊的應用程式會取得這三個角色作為其允許的角色。您在 OAuth Client 中手動新增的應用程式，會保留您給它的角色。較舊的應用程式可能讓每位 Desk 使用者登入：「AI 存取」面板會列出它們。如果其中有 AI 應用程式，請把其允許的角色設為教會管理員、系統管理員和教會 AI 使用者。"
@@ -1700,6 +1708,10 @@ msgstr "- Churchit 會將每位新人員與已有的人員比對，並新增疑�
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit 會從為這位宣教士建立的最新一筆支出開始，計算下一個週期。如果您刪除最新的草稿，隔天會再次建立該草稿。若要略過某一次付款，請不要送出該草稿。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit 不會將此人從已加入的團隊、小組和聚會中移除，因此請您自行移除。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -21132,8 +21144,8 @@ msgstr "從 Free Use Bible API 選擇您教會閱讀的免費譯本。每個譯�
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "如果他們在通訊錄中，請選擇他們。驗證接送接著會拒絕他們。"
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "如果此人在通訊錄中，請直接選取。Churchit 無法阻擋手動輸入的姓名。"
 
 msgid "Picked Up"
 msgstr "已接走"
@@ -25885,6 +25897,10 @@ msgstr "此呼叫無效。"
 msgid "The card has no last name. Ask for it."
 msgstr "此卡片沒有姓氏。請詢問姓氏。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "如果孩子有活躍的接送限制，其卡片上不會列印<b>或線上更新</b>的 QR 碼，您已經印出的 QR 碼也會失效。"
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -26451,6 +26467,10 @@ msgstr "螢幕上的歌詞，詩歌的每個段落一張投影片。按<i>簡報
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "螢幕上的歌詞。「從 ChordPro 製作投影片」會用編曲的歌詞取代它們。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "只有當您選取<b>受限制的人</b>時，會友入口網站才會執行限制，僅輸入姓名則不會。受限制的人如果具有同工角色或報到角色，仍可開啟孩子的記錄，因此也要檢查此人的角色。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -29898,9 +29918,17 @@ msgstr "AI 開啟但缺少該句子時，系統管理員會在「AI 存取」面
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "AI 開啟時，當觸發條件監看訪客或會友撰寫的記錄時，Churchit 會警告您，但仍會儲存該觸發條件：救助申請、關懷需求、留言、通訊、聯絡卡、表單回覆、聚會報名、小組檔案、小組加入申請、事工團隊服事安排、事工團隊不可服事日期、線上奉獻記錄、人員、禱告、代禱事項或場地預約。它們的文字可能含有針對 AI 的指示。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "只要某個孩子有任何一項限制處於活躍狀態，即使是僅輸入姓名的限制，Churchit 就不會傳送該孩子的詳細資料連結，先前傳送的連結也會失效。"
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "關閉時，刊登敏感宣教士的週報會拒絕儲存，而不是默默地把該區塊拿掉。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "限制處於活躍狀態期間，受限制的人不能在會友入口網站開啟或變更該孩子的資料，不能為該孩子產生報到通行證，也不能在該家庭中新增孩子。如果此人屬於同一個家庭，仍可在<b>我的家庭</b>看到孩子的姓名和年齡。"
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
@@ -30426,6 +30454,13 @@ msgstr "若要移除某次匯入所新增的人員和家庭，例如匯入的欄
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "會友不能用同一個譯本重複新增同一段經文。<b>移除</b>會把經文及其進度從清單中移除，管理員指派的經文也一樣。"
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "孩子有活躍的接送限制時，您不能傳送該孩子的詳細資料連結，因為受限制的人可能會開啟該連結。請改為在此表單上變更資料。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "孩子有活躍的接送限制時，您不能傳送該孩子的詳細資料連結，您先前傳送的連結也會失效。任何持有連結的人都可以開啟它，而此人可能就是受限制的人。請改為在 Desk 中變更孩子的資料。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

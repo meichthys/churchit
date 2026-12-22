@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- Un acontecimiento de <b>Fallecimiento</b> marca <b>Fallecido</b>, llena la <b>Fecha de fallecimiento</b>, pone el Estado en Inactivo y, si no hay un Motivo de inactividad, pone el motivo Fallecido. El cónyuge de la persona pasa a Viudo. Las personas fallecidas no aparecen en las listas y tarjetas de cumpleaños y aniversarios, el boletín, el directorio de la iglesia, el Tarjetero, la Estación de check-in ni los Correos de la iglesia."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Un resultado <b>No apto</b> anula las verificaciones con resultado Apto del mismo tipo que la persona tenga de ese día o de días anteriores, aunque no hayan vencido. Para que la persona vuelva a ser apta, registre una nueva verificación con una fecha posterior en <b>Completado el</b>."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- Un acontecimiento <b>Boda</b> completa <b>Aniversario</b> y <b>Años de casados</b>, así que no necesita escribirlos. Cuando define a una persona como Casada o le da un nuevo cónyuge, Churchit agrega un acontecimiento Boda sin fecha: complete allí su fecha. Marque <b>Sin año</b> en la fila Boda cuando solo conozca el mes y el día. Abra la fila para ver <b>Cónyuge</b>, la persona con quien se casó, que Churchit completa cuando la pareja está vinculada."
 
@@ -1641,6 +1645,10 @@ msgstr "- Un Adulto puede hacer clic en <b>Agregar un niño</b> (menor de la Eda
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- Un Adulto puede hacer clic en <b>Cambiar foto</b> para poner una foto nueva en la familia. La foto es pública, así que los demás miembros la ven en el directorio."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- Un Adulto nombrado en una Restricción de recogida activa para un niño no puede editar a ese niño ni agregar otro."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Una aplicación que se registra por sí misma recibe estos tres roles como sus Roles permitidos. Una aplicación que usted agrega a mano en Cliente OAuth conserva los roles que usted le asigna. Las aplicaciones más antiguas pueden permitir que cualquier usuario del escritorio inicie sesión: el panel Acceso de IA las muestra. Si una es una aplicación de IA, establezca sus Roles permitidos en Administrador de la iglesia, Administrador del sistema y Usuario de IA de la iglesia."
@@ -1700,6 +1708,10 @@ msgstr "- Churchit compara cada persona nueva con las personas que ya están y a
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit calcula el período siguiente a partir del gasto más reciente que creó para el misionero. Si elimina el borrador más reciente, lo vuelve a crear al día siguiente. Para omitir un pago, deje su borrador sin validar."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit no retira a la persona de los equipos, los grupos y las actividades en los que ya está, así que hágalo usted mismo."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -21130,8 +21142,8 @@ msgstr "Elija las versiones gratuitas que lee su iglesia, de Free Use Bible API.
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "Elíjala cuando esté en el directorio. Así Verificar recogida la rechaza."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "Elíjala si está en el directorio. Churchit no puede bloquear un nombre escrito manualmente."
 
 msgid "Picked Up"
 msgstr "Recogido"
@@ -25883,6 +25895,10 @@ msgstr "La llamada no es válida."
 msgid "The card has no last name. Ask for it."
 msgstr "La tarjeta no tiene apellido. Pídalo."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "En la tarjeta de un niño con una Restricción de recogida activa no se imprime el código QR <b>O actualice en línea</b>, y un código que ya haya impreso deja de funcionar."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -26449,6 +26465,10 @@ msgstr "La letra en pantalla, una diapositiva por cada parte de la canción. Hag
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "La letra en pantalla. Crear diapositivas desde ChordPro la reemplaza con la letra de un arreglo."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "El portal de miembros solo aplica una restricción cuando usted elige la <b>Persona restringida</b>, no cuando escribe un nombre. Un rol del personal o de check-in sigue permitiendo que esa persona abra el registro del niño, así que revise también los roles que tiene."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -29896,9 +29916,17 @@ msgstr "Mientras la IA está activada y falta la frase, un Administrador del sis
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Mientras la IA está activada, Churchit le advierte, pero igual guarda el disparador, cuando este vigila registros que escriben invitados o miembros: Solicitud de ayuda económica, Solicitud de cuidado, Comentario, Comunicaciones, Tarjeta de conexión, Respuesta de formulario, Inscripción a actividad, Archivo del grupo, Solicitud para unirse al grupo, Asignación de equipo de ministerio, Bloqueo de fechas del equipo de ministerio, Donación en línea, Persona, Oración, Petición de oración o Reserva de salón. Su texto puede contener instrucciones para la IA."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Mientras esté activa cualquier restricción sobre un niño, incluso una en la que solo se escribió un nombre, Churchit no envía ningún enlace para actualizar los datos del niño, y los enlaces enviados antes dejan de funcionar."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Mientras está desactivado, un boletín que destaca a un misionero marcado como sensible no se deja guardar, en lugar de quitar la sección sin avisar."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "Mientras la restricción está activa, la persona restringida no puede abrir ni cambiar los datos del niño en el portal de miembros, crear un pase de check-in para el niño ni agregar un niño a ese hogar. Si está en la misma familia, sigue viendo el nombre y la edad del niño en <b>Mi hogar</b>."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
@@ -30424,6 +30452,13 @@ msgstr "Para quitar las personas y familias que agregó una importación, por ej
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Un miembro no puede agregar dos veces el mismo pasaje en la misma versión. <b>Quitar</b> saca un pasaje y su avance de la lista, incluso un pasaje que asignó un administrador."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "No puede enviar un enlace para actualizar los datos de un niño con una Restricción de recogida activa, porque la persona restringida podría abrir el enlace. En su lugar, cambie los datos en este formulario."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "No puede enviar un enlace para actualizar los datos de un niño con una Restricción de recogida activa, y un enlace que haya enviado antes deja de funcionar. Cualquiera que tenga el enlace puede abrirlo, y podría ser la persona restringida. En su lugar, cambie los datos del niño en el escritorio."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

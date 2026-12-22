@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- En <b>Død</b>-hendelse krysser av for <b>Død</b>, fyller ut <b>Dødsdato</b>, setter Status til Inaktiv og, hvis ingen årsak til inaktivitet er satt, setter årsaken til Død. Ektefellen til personen blir enke/enkemann. Personer som er døde, utelates fra bursdags- og bryllupsdagslistene og kortene, menighetsbladet, menighetskatalogen, Rolodex, innsjekkingsstasjonen og menighetens e-poster."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Resultatet <b>Ikke bestått</b> opphever personens beståtte sjekker av samme type fra den dagen eller tidligere, selv om de ikke er utløpt. For å godkjenne personen igjen må du registrere en ny sjekk med en senere dato i <b>Fullført den</b>."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- En <b>Bryllup</b>-hendelse fyller ut <b>Bryllupsdag</b> og <b>Antall år gift</b>, så du slipper å skrive dem. Når du setter en person til Gift eller gir dem en ny ektefelle, legger Churchit til en Bryllup-hendelse uten dato: fyll ut datoen der. Kryss av for <b>Uten år</b> på Bryllup-raden når du bare kjenner måneden og dagen. Åpne raden for å se <b>Ektefelle</b>, personen de giftet seg med, som Churchit fyller ut når paret er koblet sammen."
 
@@ -1641,6 +1645,10 @@ msgstr "- En voksen kan klikke på <b>Legg til et barn</b> (yngre enn voksenalde
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- En voksen kan klikke på <b>Bytt bilde</b> for å sette et nytt bilde på familien. Bildet er offentlig, så andre medlemmer ser det i katalogen."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- En voksen som er nevnt i et aktivt henteforbud for et barn, kan ikke redigere det barnet eller legge til et barn til."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- En app som registrerer seg selv, får disse tre rollene som Tillatte roller. En app du legger til for hånd i OAuth-klient, beholder rollene du gir den. Eldre apper kan la alle skrivebordsbrukere logge inn: panelet KI-tilgang viser dem. Hvis en av dem er en KI-app, sett Tillatte roller til Menighetsadministrator, Systemansvarlig og Menighetens KI-bruker."
@@ -1700,6 +1708,10 @@ msgstr "- Churchit sammenligner hver nye person med personene som allerede finne
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit regner ut neste periode fra den nyeste utgiften den har laget for misjonæren. Hvis du sletter det nyeste utkastet, lager den det utkastet på nytt dagen etter. For å hoppe over én betaling lar du utkastet stå uregistrert."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit fjerner ikke personen fra teamene, gruppene og arrangementene vedkommende allerede er med i, så det må du gjøre selv."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -21130,8 +21142,8 @@ msgstr "Velg de gratis oversettelsene som menigheten din leser, fra Free Use Bib
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "Velg dem når de står i katalogen. Bekreft henting avviser dem da."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "Velg personen hvis vedkommende er i katalogen. Churchit kan ikke blokkere et navn som er skrevet inn."
 
 msgid "Picked Up"
 msgstr "Hentet"
@@ -25883,6 +25895,10 @@ msgstr "Kallet er ikke gyldig."
 msgid "The card has no last name. Ask for it."
 msgstr "Kortet har ikke noe etternavn. Spør etter det."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Når et henteforbud for et barn er aktivt, skrives kortet til barnet ut uten QR-koden <b>Eller oppdater på nett</b>, og en kode du allerede har skrevet ut, slutter å virke."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -26449,6 +26465,10 @@ msgstr "Teksten på skjermen, ett lysbilde for hver del av sangen. Klikk <i>Pres
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Teksten på skjermen. Lag lysbilder fra ChordPro erstatter dem med teksten fra en sangversjon."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Medlemsportalen følger et forbud bare når du velger <b>Person med forbud</b>, ikke når du skriver inn et navn. En rolle for ansatte eller innsjekking lar fortsatt personen åpne barnets oppføring, så sjekk også rollene til vedkommende."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -29896,9 +29916,17 @@ msgstr "Mens KI er på og setningen mangler, ser en systemansvarlig <b>Legg til 
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Mens KI er på, advarer Churchit deg, men lagrer fortsatt utløseren, når den overvåker oppføringer som gjester eller medlemmer skriver: Søknad om hjelp, Omsorgsforespørsel, Kommentar, Kommunikasjon, Kontaktkort, Skjemasvar, Arrangementspåmelding, Gruppefil, Forespørsel om å bli med i gruppe, Tildeling til tjenesteteam, Fravær fra tjenesteteam, Nettdonasjon, Person, Bønn, Bønneønske eller Lokalebooking. Teksten deres kan inneholde instruksjoner til KI-en."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Så lenge et henteforbud for et barn er aktivt, også et der du har skrevet inn et navn, sender Churchit ingen lenke til opplysninger for barnet, og lenker som er sendt tidligere, slutter å virke."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Når dette er slått av, nekter et menighetsblad som omtaler en misjonær merket sensitiv, å bli lagret, i stedet for å droppe seksjonen i det stille."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "Så lenge forbudet er aktivt, kan personen med forbud ikke åpne eller endre barnets opplysninger i medlemsportalen, lage et adgangskort til innsjekking for barnet eller legge til et barn i den husstanden. Hvis personen er i samme familie, kan vedkommende fortsatt se barnets navn og alder under <b>Min husstand</b>."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
@@ -30424,6 +30452,13 @@ msgstr "For å fjerne personene og familiene som én import la til, for eksempel
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Et medlem kan ikke legge til det samme skriftstedet i den samme oversettelsen to ganger. <b>Fjern</b> tar et skriftsted og framdriften for det av listen, også et skriftsted som en administrator har tildelt."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Så lenge et henteforbud for et barn er aktivt, kan du ikke sende en lenke til opplysninger for barnet, fordi personen med forbud vil kunne åpne den. Endre heller opplysningene i dette skjemaet."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Når et henteforbud for et barn er aktivt, kan du ikke sende en slik lenke, og en lenke du har sendt tidligere, slutter å virke. Alle som har lenken, kan åpne den, og det kan være personen med forbud. Endre heller barnets opplysninger på skrivebordet."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

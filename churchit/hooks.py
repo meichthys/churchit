@@ -254,6 +254,7 @@ extend_doctype_class = {
 	"Web Form": ["churchit.cit_website.pages.SwitchedOffWebForm"],
 	"Notification": ["churchit.cit_communications.outgoing_email.EmailOnlyWithAnAccount"],
 	"Email Template": ["churchit.cit_communications.sending.ChurchNameInEmailTemplates"],
+	"Web Form Request": ["churchit.cit_people.details_link.ClosedToRestrictedChildren"],
 }
 
 # website user home page (by Role)

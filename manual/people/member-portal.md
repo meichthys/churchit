@@ -21,6 +21,8 @@ Members see their household on the **My Household** page of the member portal: t
 
 - Members click **Edit** beside their own name to change their details. An Adult can also edit each Child under the Adult Age.
 
+- An Adult named in an active [Pickup Restriction](family.md#pickup-restrictions) for a child can't edit that child or add another one.
+
 - An Adult can click **Change photo** to put a new photo on the family. The photo is public, so other members see it in the directory.
 
 - An Adult can click **Add a child** (younger than the Adult Age), and type the first name, last name, birthday and gender. The child joins the household as a Visitor with the Source Portal, the role Child and the relationship Son or Daughter. If the child may already be in Churchit, a Possible Duplicate opens for staff to check.
@@ -44,6 +46,8 @@ Under **Household Addresses**, **My Details** also shows the addresses of the me
 To let a person correct their details without a login, open the Person and click **Actions**, then **Send Details Link**. Churchit emails a link to an **Update Your Details** page, where the person can change their name, gender, birthday, allergies, emails, phones, marital status, anniversary and directory choices. They can't change addresses.
 
 The link works once, for 7 days. To send a new one, click Send Details Link again. You see this action only if you can change the person and they have a primary email, and the site must have an outgoing email account. The person's timeline shows when you sent it.
+
+You can't send one for a child with an active [Pickup Restriction](family.md#pickup-restrictions), and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead.
 
 :::note[Example]
 Before printing the new directory, the office sends a details link to every family without a login. Each family checks its phone numbers and birthdays and clicks Save, so the office doesn't have to retype anything.

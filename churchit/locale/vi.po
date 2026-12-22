@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- Một dấu mốc <b>Qua đời</b> đánh dấu <b>Đã qua đời</b>, điền <b>Ngày qua đời</b>, đặt Trạng thái thành Không hoạt động và, nếu chưa có Lý do ngưng hoạt động, đặt lý do thành Đã qua đời. Vợ hoặc chồng của người đó thành Góa. Người đã qua đời không có trong danh sách và thẻ sinh nhật và ngày kỷ niệm, bản tin, danh bạ Hội Thánh, Rolodex, Trạm check-in và Email Hội Thánh."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Một kết quả <b>Không đạt</b> sẽ hủy các kết quả kiểm tra Đạt cùng loại của người đó từ ngày đó trở về trước, kể cả khi chúng chưa hết hạn. Để người đó đạt trở lại, hãy ghi một lần kiểm tra mới với ngày <b>Hoàn thành vào</b> muộn hơn."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- Một dấu mốc <b>Hôn lễ</b> điền <b>Ngày kỷ niệm</b> và <b>Số năm kết hôn</b>, nên bạn không cần gõ. Khi bạn đặt một người là Đã kết hôn hoặc cho họ một vợ hoặc chồng mới, Churchit thêm một dấu mốc Hôn lễ không có ngày: hãy điền ngày vào đó. Đánh dấu <b>Không có năm</b> trên hàng Hôn lễ khi bạn chỉ biết tháng và ngày. Mở hàng để xem <b>Vợ hoặc chồng</b>, người họ đã kết hôn, mục mà Churchit điền khi hai người được liên kết."
 
@@ -1641,6 +1645,10 @@ msgstr "- Một Người lớn có thể nhấn <b>Thêm trẻ em</b> (nhỏ hơ
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- Một Người lớn có thể nhấn <b>Đổi ảnh</b> để đặt ảnh mới cho gia đình. Ảnh là công khai, nên các thành viên khác thấy trong danh bạ."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- Một Người lớn được nêu tên trong một Hạn chế đón đang hoạt động đối với một trẻ thì không thể chỉnh sửa thông tin của trẻ đó hoặc thêm trẻ khác."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Một ứng dụng tự đăng ký nhận ba vai trò này làm Vai trò được phép của nó. Một ứng dụng bạn thêm thủ công trong Máy khách OAuth giữ các vai trò bạn cấp. Các ứng dụng cũ hơn có thể cho mọi người dùng bàn làm việc đăng nhập: bảng Truy cập AI liệt kê chúng. Nếu một ứng dụng là ứng dụng AI, hãy đặt Vai trò được phép của nó là Quản lý Hội Thánh, Người quản lý hệ thống và Người dùng AI Hội Thánh."
@@ -1700,6 +1708,10 @@ msgstr "- Churchit so sánh mỗi người mới với những người đã có
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit tính kỳ tiếp theo từ chi phí mới nhất mà nó đã tạo cho giáo sĩ. Nếu bạn xóa bản nháp mới nhất, nó sẽ tạo lại bản nháp đó vào ngày hôm sau. Để bỏ qua một lần thanh toán, hãy để bản nháp của nó chưa gửi."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit không đưa người đó ra khỏi các đội, nhóm và buổi nhóm mà họ đang tham gia, vì vậy bạn hãy tự làm việc đó."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -21130,8 +21142,8 @@ msgstr "Hãy chọn các bản dịch miễn phí mà Hội Thánh bạn đọc,
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "Hãy chọn họ khi họ có trong danh bạ. Xác minh đón khi đó sẽ từ chối họ."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "Hãy chọn người đó nếu họ có trong danh bạ. Churchit không thể chặn một tên được gõ vào."
 
 msgid "Picked Up"
 msgstr "Đã được đón"
@@ -25883,6 +25895,10 @@ msgstr "Lệnh gọi không hợp lệ."
 msgid "The card has no last name. Ask for it."
 msgstr "Thẻ không có họ. Hãy hỏi người đó."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Thẻ của một trẻ có Hạn chế đón đang hoạt động không in mã QR <b>Hoặc cập nhật trực tuyến</b>, và mã bạn đã in trước đó sẽ ngừng hoạt động."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -26449,6 +26465,10 @@ msgstr "Lời bài hát trên màn hình, mỗi phần của bài là một tran
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Lời bài hát trên màn hình. Tạo trang chiếu từ ChordPro thay chúng bằng lời bài hát của một bản phối."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Cổng thông tin thành viên chỉ áp dụng hạn chế khi bạn chọn <b>Người bị hạn chế</b>, không áp dụng khi bạn gõ tên. Vai trò nhân viên hoặc check-in vẫn cho phép họ mở bản ghi của trẻ, vì vậy hãy kiểm tra cả vai trò của họ."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -29896,9 +29916,17 @@ msgstr "Khi AI bật mà thiếu câu này, Người quản lý hệ thống th�
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Khi AI bật, Churchit cảnh báo bạn, nhưng vẫn lưu điều kiện kích hoạt, khi nó theo dõi các bản ghi do khách hoặc thành viên viết: Yêu cầu trợ giúp tài chính, Yêu cầu chăm sóc, Bình luận, Giao tiếp, Thẻ kết nối, Câu trả lời biểu mẫu, Đăng ký tham gia buổi nhóm, Tập tin nhóm, Yêu cầu tham gia nhóm, Phân công đội phục vụ, Ngày không thể phục vụ, Khoản dâng trực tuyến, Người, Cầu nguyện, Nan đề cầu nguyện hoặc Đặt phòng. Văn bản của chúng có thể chứa chỉ thị cho AI."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Trong khi một trẻ có bất kỳ hạn chế nào đang hoạt động, kể cả hạn chế chỉ được gõ tên, Churchit không gửi liên kết thông tin nào của trẻ đó, và các liên kết đã gửi trước đó sẽ ngừng hoạt động."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Khi mục này đang tắt, bản tin giới thiệu một giáo sĩ được đánh dấu nhạy cảm sẽ không lưu được, thay vì âm thầm bỏ mục đó."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "Trong khi hạn chế đang hoạt động, người bị hạn chế không thể mở hoặc thay đổi thông tin của trẻ trong cổng thông tin thành viên, tạo thẻ check-in cho trẻ, hay thêm trẻ vào hộ gia đình đó. Nếu họ ở cùng gia đình, họ vẫn thấy tên và tuổi của trẻ trong <b>Hộ gia đình của tôi</b>."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
@@ -30424,6 +30452,13 @@ msgstr "Để xóa những người và gia đình mà một lần nhập dữ l
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Một thành viên không thể thêm cùng một phân đoạn trong cùng một bản dịch hai lần. <b>Xóa</b> gỡ một phân đoạn và tiến độ của nó khỏi danh sách, kể cả phân đoạn do người quản lý giao."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Bạn không thể gửi liên kết thông tin của một trẻ có Hạn chế đón đang hoạt động, vì người bị hạn chế có thể mở liên kết đó. Thay vào đó, hãy đổi thông tin ngay trên biểu mẫu này."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Bạn không thể gửi liên kết thông tin của một trẻ có Hạn chế đón đang hoạt động, và liên kết bạn đã gửi trước đó sẽ ngừng hoạt động. Bất kỳ ai có liên kết đều có thể mở liên kết, và người đó có thể chính là người bị hạn chế. Thay vào đó, hãy đổi thông tin của trẻ trong bàn làm việc."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"
