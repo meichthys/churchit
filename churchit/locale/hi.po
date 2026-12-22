@@ -25558,6 +25558,10 @@ msgstr "वह जन्म तिथि जो सदस्य व्यक्�
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "<b>मुझे यह करना पसंद होगा</b> के अंतर्गत के बॉक्स परिचय कार्ड रुचि सूची से आते हैं: शुरू में समूह से जुड़ें, टीम में सेवा करें, उद्धार के बारे में जानें, बपतिस्मा के बारे में जानें, सदस्यता के बारे में जानें और पास्टर से बात करें। आप उनका नाम बदल सकते हैं, उन्हें हटा सकते हैं या अपने जोड़ सकते हैं। जब अतिथि कोई टिक करे तब प्रक्रिया शुरू करने के लिए, प्रक्रिया में उस रुचि के साथ परिचय कार्ड ट्रिगर जोड़ें।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "जिस बच्चे के लिए पिकअप प्रतिबंध सक्रिय हो, उसके कार्ड पर <b>या ऑनलाइन अपडेट करें</b> QR कोड नहीं छपता, और आपका पहले छापा हुआ कोड काम करना बंद कर देता है।"
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29504,6 +29508,10 @@ msgstr "जब एआई चालू हो और वाक्य गायब
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "जब एआई चालू हो और ट्रिगर उन रिकॉर्ड पर नज़र रखता हो जो अतिथि या सदस्य लिखते हैं, तो Churchit चेतावनी देता है, लेकिन ट्रिगर फिर भी सहेजता है: आर्थिक सहायता अनुरोध, देखभाल अनुरोध, टिप्पणी, संचार, परिचय कार्ड, फॉर्म उत्तर, कार्यक्रम पंजीकरण, समूह फ़ाइल, समूह में शामिल होने का अनुरोध, सेवकाई टीम कार्यभार, सेवकाई टीम अनुपलब्ध तिथियाँ, ऑनलाइन दान, व्यक्ति, प्रार्थना, प्रार्थना निवेदन या कमरा बुकिंग। उनके पाठ में एआई के लिए निर्देश हो सकते हैं।"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "जब तक बच्चे के लिए कोई भी प्रतिबंध सक्रिय है, चाहे उसमें व्यक्ति चुनने के बजाय केवल नाम टाइप किया गया हो, Churchit उस बच्चे के लिए विवरण का कोई लिंक नहीं भेजता, और पहले भेजे गए लिंक काम करना बंद कर देते हैं।"
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "जब यह बंद हो, तो संवेदनशील चिह्नित मिशनरी वाला बुलेटिन सहेजा नहीं जाता, बजाय इसके कि अनुभाग चुपचाप हटा दिया जाए।"
@@ -30031,6 +30039,13 @@ msgstr "एक आयात से जोड़े गए लोगों और
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "सदस्य एक ही अनुवाद में एक ही अंश दो बार नहीं जोड़ सकता। <b>हटाएँ</b> किसी अंश को और उसकी प्रगति को सूची से हटा देता है, प्रबंधक द्वारा सौंपे गए अंश को भी।"
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "जिस बच्चे के लिए पिकअप प्रतिबंध सक्रिय हो, उसके लिए आप विवरण का लिंक नहीं भेज सकते, क्योंकि प्रतिबंधित व्यक्ति उस लिंक को खोल सकता है। इसके बजाय इसी फॉर्म पर विवरण बदलें।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "जिस बच्चे के लिए पिकअप प्रतिबंध सक्रिय हो, उसके लिए आप विवरण का लिंक नहीं भेज सकते, और आपका पहले भेजा हुआ लिंक काम करना बंद कर देता है। जिसके पास भी लिंक हो, वह उसे खोल सकता है, और वह प्रतिबंधित व्यक्ति हो सकता है। इसके बजाय बच्चे का विवरण डेस्क में बदलें।"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

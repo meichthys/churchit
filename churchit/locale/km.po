@@ -25558,6 +25558,10 @@ msgstr "ថ្ងៃកំណើតដែលសមាជិកផ្ដល់ន
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "ប្រអប់ក្រោម <b>ខ្ញុំចង់</b> មកពីបញ្ជីចំណាប់អារម្មណ៍កាតស្គាល់គ្នា៖ ចូលក្រុម បម្រើក្នុងក្រុមការងារ រៀនអំពីសេចក្ដីសង្គ្រោះ រៀនអំពីពិធីជ្រមុជទឹក រៀនអំពីសមាជិកភាព និងនិយាយជាមួយគ្រូគង្វាលពីដំបូង។ អ្នកអាចប្ដូរឈ្មោះ លុប ឬបន្ថែមផ្ទាល់ខ្លួន។ ដើម្បីចាប់ផ្ដើមលំហូរការងារនៅពេលភ្ញៀវធីកមួយ សូមបន្ថែមកត្តាចាប់ផ្ដើមកាតស្គាល់គ្នាជាមួយចំណាប់អារម្មណ៍នោះទៅលំហូរការងារ។"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "កាតរបស់កុមារដែលមានការហាមឃាត់ការមកទទួលកុមារកំពុងសកម្ម មិនបោះពុម្ពកូដ QR <b>ឬធ្វើបច្ចុប្បន្នភាពតាមអនឡាញ</b> ទេ ហើយកូដដែលអ្នកបានបោះពុម្ពរួចហើយនឹងឈប់ដំណើរការ។"
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29504,6 +29508,10 @@ msgstr "ខណៈពេល AI បើក ហើយខ្វះប្រយោគ�
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "ខណៈពេល AI បើក Churchit ព្រមានអ្នក ប៉ុន្តែនៅតែរក្សាទុកកត្តាចាប់ផ្ដើម នៅពេលវាមើលកំណត់ត្រាដែលភ្ញៀវ ឬសមាជិកសរសេរ៖ សំណើសុំជំនួយហិរញ្ញវត្ថុ សំណើសុំការថែទាំ មតិយោបល់ ការទំនាក់ទំនង កាតស្គាល់គ្នា ចម្លើយទម្រង់ ការចុះឈ្មោះចូលរួមការជួបជុំ ឯកសារក្រុម សំណើចូលក្រុម ការចាត់តាំងក្រុមព័ន្ធកិច្ច ការបិទកាលបរិច្ឆេទក្រុមព័ន្ធកិច្ច ការបរិច្ចាគតាមអនឡាញ បុគ្គល ការអធិស្ឋាន សំណើអធិស្ឋាន ឬការកក់បន្ទប់។ អត្ថបទរបស់ពួកគេអាចមានការណែនាំសម្រាប់ AI។"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "ខណៈពេលដែលការហាមឃាត់ណាមួយសម្រាប់កុមារកំពុងសកម្ម ទោះបីជាការហាមឃាត់នោះមានតែឈ្មោះដែលបានវាយបញ្ចូលក៏ដោយ Churchit មិនផ្ញើតំណព័ត៌មានលម្អិតសម្រាប់កុមារនោះទេ ហើយតំណដែលបានផ្ញើពីមុននឹងឈប់ដំណើរការ។"
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "នៅពេលវាបិទ ព្រឹត្តិប័ត្រដែលបង្ហាញបេសកជនដែលបានសម្គាល់ថារសើប នឹងបដិសេធមិនរក្សាទុក ជាជាងដកផ្នែកនោះចេញដោយស្ងាត់ៗ។"
@@ -30031,6 +30039,13 @@ msgstr "ដើម្បីលុបបុគ្គល និងគ្រួស�
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "សមាជិកមិនអាចបន្ថែមបទគម្ពីរដូចគ្នាក្នុងការបកប្រែដូចគ្នាពីរដងបានទេ។ <b>ដកចេញ</b> ដកបទគម្ពីរ និងវឌ្ឍនភាពរបស់វាចេញពីបញ្ជី រួមទាំងបទគម្ពីរដែលអ្នកគ្រប់គ្រងបានចាត់តាំង។"
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "អ្នកមិនអាចផ្ញើតំណព័ត៌មានលម្អិតសម្រាប់កុមារដែលមានការហាមឃាត់ការមកទទួលកុមារកំពុងសកម្មបានទេ ព្រោះបុគ្គលដែលត្រូវបានហាមឃាត់អាចនឹងបើកតំណនោះ។ ជំនួសមកវិញ សូមប្ដូរព័ត៌មានលម្អិតនៅលើទម្រង់នេះ។"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "អ្នកមិនអាចផ្ញើតំណព័ត៌មានលម្អិតសម្រាប់កុមារដែលមានការហាមឃាត់ការមកទទួលកុមារកំពុងសកម្មបានទេ ហើយតំណដែលអ្នកបានផ្ញើពីមុននឹងឈប់ដំណើរការ។ នរណាក៏ដោយដែលមានតំណអាចបើកវាបាន ហើយមនុស្សនោះអាចជាបុគ្គលដែលត្រូវបានហាមឃាត់។ ជំនួសមកវិញ សូមប្ដូរព័ត៌មានលម្អិតរបស់កុមារនៅក្នុងការិយាល័យ។"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

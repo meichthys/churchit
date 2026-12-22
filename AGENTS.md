@@ -2310,6 +2310,10 @@ A guest key web form (Update Your Details) may not have a Link field, or a table
 unless Guest can read the linked doctype: Frappe refuses to save or render it otherwise.
 `details_link.close_details_request` (Web Form Request `validate`) keeps a details link to its one
 Person and one use; Frappe alone lets a key add records and reopen its record until it expires.
+`details_link.ClosedToRestrictedChildren` (extend_doctype_class on Web Form Request) refuses every read and
+save with a key that opens a child with an active Pickup Restriction, as if the link had expired.
+`send_details_link` and `contact_cards.get_online_link` give out no link for that child. A member can't call
+`send_details_link` at all: an Adult writes their Children, and the refusal names the restriction.
 Never put a request key in a Communication or Comment: anyone who reads the Person could use it.
 
 A member reads the Pledges and Event Sign-Ups that name their Person or that they made

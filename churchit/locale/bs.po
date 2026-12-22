@@ -25558,6 +25558,10 @@ msgstr "Datum rođenja koji član navede na stranici Lični podaci. Spremanje bi
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Okviri pod <b>Želio bih</b> dolaze s liste Interesovanja s kartice za upoznavanje: isprva Pridružiti se grupi, Služiti u timu, Saznati više o spasenju, Saznati više o krštenju, Saznati više o članstvu i Razgovarati s pastorom. Možete ih preimenovati, obrisati ili dodati vlastite. Da pokrenete tok kada gost označi jedan, dodajte toku okidač Kartica za upoznavanje s tim interesovanjem."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Na kartici djeteta s aktivnom zabranom preuzimanja ne ispisuje se QR kod <b>Ili ažurirajte online</b>, a kod koji ste već ispisali prestaje raditi."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29504,6 +29508,10 @@ msgstr "Dok je AI uključen a rečenica nedostaje, Upravitelj sistema vidi <b>Do
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Dok je AI uključen, Churchit Vas upozorava, ali ipak sprema okidač, kada prati zapise koje pišu gosti ili članovi: Zahtjev za novčanu pomoć, Zahtjev za brigu, Komentar, Konverzacija, Kartica za upoznavanje, Odgovor na obrazac, Prijava za okupljanje, Datoteka grupe, Zahtjev za pridruživanje grupi, Zaduženje u timu službe, Nedostupnost u timu službe, Online donacija, Osoba, Molitva, Molitvena potreba ili Rezervacija prostorije. Njihov tekst može sadržavati upute za AI."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Dok je aktivna bilo koja zabrana preuzimanja djeteta, čak i ona u kojoj je ime samo upisano, Churchit ne šalje link za podatke o tom djetetu, a ranije poslani linkovi prestaju raditi."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Dok je ovo isključeno, bilten s misionarom označenim kao osjetljiv neće se spremiti, umjesto da odjeljak tiho izostavi."
@@ -30031,6 +30039,13 @@ msgstr "Da uklonite osobe i porodice koje je dodao jedan uvoz, na primjer nakon 
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Član ne može dvaput dodati isti odlomak u istom prijevodu. <b>Ukloni</b> skida odlomak i njegov napredak s liste, i odlomak koji je dodijelio upravitelj."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Ne možete poslati link za podatke o djetetu s aktivnom zabranom preuzimanja, jer bi ga mogla otvoriti osoba pod zabranom. Umjesto toga promijenite podatke na ovom obrascu."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Ne možete poslati link za dijete s aktivnom zabranom preuzimanja, a link koji ste ranije poslali prestaje raditi. Svako ko ima link može ga otvoriti, a to bi mogla biti osoba pod zabranom. Umjesto toga promijenite podatke o djetetu na radnoj površini."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

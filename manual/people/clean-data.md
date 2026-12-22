@@ -63,4 +63,6 @@ Churchit changes the person, records their answer about text messages as a conse
 
 To give people more time, change Handed Out On, save, and reprint the cards that didn't come back. Untick Update Online Code to end the links that weren't used. Anyone who finds a lost card can use its link, so give each card to the person it's for.
 
+The card of a child with an active [Pickup Restriction](family.md#pickup-restrictions) prints no **Or update online** QR code, and one you already printed stops working.
+
 When AI is turned on, **Read Card with AI** in the Returned Card window fills in the window from a photo of the card. Check each value against the card before you save. A card that shows the emergency contact is never read with AI.

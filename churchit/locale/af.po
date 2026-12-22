@@ -25558,6 +25558,10 @@ msgstr "Die geboortedatum wat 'n lidmaat op die bladsy Persoonlike besonderhede 
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Die blokkies onder <b>Ek wil graag</b> kom van die Belangstelling op kontakkaart-lys: Sluit by 'n groep aan, Dien in 'n span, Leer oor bekering, Leer oor doop, Leer oor lidmaatskap en Praat met 'n pastoor eers. U kan dit hernoem, uitvee of u eie byvoeg. Om 'n proses te begin wanneer 'n gas een merk, voeg 'n Kontakkaart-sneller met daardie belangstelling by die proses."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Die kaart van 'n kind met 'n aktiewe Afhaalbeperking druk geen <b>Of werk aanlyn by</b>-QR-kode nie, en 'n kode wat u reeds gedruk het, werk nie meer nie."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29504,6 +29508,10 @@ msgstr "Terwyl KI aan is en die sin ontbreek, sien 'n Stelselbestuurder <b>Voeg 
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Terwyl KI aan is, waarsku Churchit u, maar stoor steeds die sneller, wanneer dit rekords dophou wat gaste of lidmate skryf: Hulpversoek, Sorgversoek, Kommentaar, Kommunikasie, Kontakkaart, Vormantwoord, Byeenkomsinskrywing, Groeplêer, Aansluitversoek vir groep, Bedieningspantoewysing, Onbeskikbare datums, Aanlynskenking, Persoon, Gebed, Gebedsversoek of Lokaalbespreking. Hul teks kan instruksies vir die KI hou."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Terwyl enige Afhaalbeperking vir 'n kind aktief is, selfs een met 'n ingetikte naam, stuur Churchit nie die kind se besonderhedeskakel nie, en skakels wat vroeër gestuur is, werk nie meer nie."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Terwyl dit af is, weier 'n bulletin met 'n sendeling wat as sensitief gemerk is om te stoor, eerder as om die afdeling stilweg te laat val."
@@ -30031,6 +30039,13 @@ msgstr "Om die mense en gesinne te verwyder wat een invoer bygevoeg het, byvoorb
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "'n Lidmaat kan nie dieselfde skrifgedeelte in dieselfde vertaling twee keer byvoeg nie. <b>Verwyder</b> haal 'n skrifgedeelte en sy vordering van die lys af, ook 'n skrifgedeelte wat 'n bestuurder toegewys het."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "U kan nie die besonderhedeskakel van 'n kind met 'n aktiewe Afhaalbeperking stuur nie, want die beperkte persoon kan dit dalk oopmaak. Verander eerder die besonderhede op hierdie vorm."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "U kan nie die besonderhedeskakel van 'n kind met 'n aktiewe Afhaalbeperking stuur nie, en 'n skakel wat u vroeër gestuur het, werk nie meer nie. Enigiemand wat die skakel het, kan dit oopmaak, en dit kan die beperkte persoon wees. Verander eerder die kind se besonderhede in die lessenaar."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

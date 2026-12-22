@@ -25558,6 +25558,10 @@ msgstr "Tarehe ya kuzaliwa ambayo mshirika anaitoa kwenye ukurasa wa Taarifa bin
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Visanduku vilivyo chini ya <b>Ningependa</b> vinatoka kwenye orodha ya Hamu ya kadi ya mawasiliano: Kujiunga na kikundi, Kuhudumu katika timu, Kujifunza kuhusu wokovu, Kujifunza kuhusu ubatizo, Kujifunza kuhusu uanachama na Kuzungumza na mchungaji mwanzoni. Unaweza kubadilisha majina, kufuta au kuongeza zako mwenyewe. Ili kuanzisha mtiririko mgeni anapoteua mojawapo, ongeza kianzishi cha Kadi ya mawasiliano chenye hamu hiyo kwenye mtiririko."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Kadi ya mtoto mwenye Zuio la kumchukua mtoto lililo amilifu haichapishi msimbo wa QR wa <b>Au sasisha mtandaoni</b>, na msimbo ambao tayari umeuchapisha unaacha kufanya kazi."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29504,6 +29508,10 @@ msgstr "AI ikiwa imewashwa na sentensi haipo, Msimamizi wa mfumo huona <b>Ongeza
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "AI ikiwa imewashwa, Churchit hukuonya, lakini bado huhifadhi kianzishi, kinapoangalia rekodi ambazo wageni au washirika huandika: Ombi la msaada wa kifedha, Hitaji la utunzaji, Maoni, Mawasiliano, Kadi ya mawasiliano, Jibu la fomu, Usajili wa shughuli, Faili la kikundi, Ombi la kujiunga na kikundi, Zamu ya timu ya huduma, Tarehe za kutopatikana, Mchango wa mtandaoni, Mtu, Maombi, Hitaji la maombi au Uwekaji nafasi wa chumba. Maandishi ya rekodi hizo yanaweza kuwa na maelekezo kwa AI."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Wakati zuio lolote linalomhusu mtoto liko amilifu, hata lile ambalo uliandika jina badala ya kumchagua mtu, Churchit haitumi kiungo cha taarifa kwa ajili ya mtoto huyo, na viungo vilivyotumwa awali vinaacha kufanya kazi."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Ikiwa imezimwa, kijarida kinachomwonyesha mmisionari aliyewekwa kuwa nyeti kinakataa kuhifadhiwa, badala ya kuiacha sehemu hiyo kimya kimya."
@@ -30031,6 +30039,13 @@ msgstr "Ili kuondoa watu na familia ambao uingizaji mmoja uliwaongeza, kwa mfano
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Mshirika hawezi kuongeza kifungu kilekile katika tafsiri ileile mara mbili. <b>Ondoa</b> inaondoa kifungu na maendeleo yake kwenye orodha, hata kifungu alichokabidhiwa na msimamizi."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Huwezi kutuma kiungo cha taarifa kwa ajili ya mtoto mwenye Zuio la kumchukua mtoto lililo amilifu, kwa sababu mtu aliyezuiwa anaweza kukifungua. Badala yake, badilisha taarifa kwenye fomu hii."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Huwezi kutuma kiungo cha taarifa kwa ajili ya mtoto mwenye Zuio la kumchukua mtoto lililo amilifu, na kiungo ulichotuma awali kinaacha kufanya kazi. Yeyote aliye na kiungo anaweza kukifungua, na huyo anaweza kuwa mtu aliyezuiwa. Badala yake, badilisha taarifa za mtoto kwenye dawati."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

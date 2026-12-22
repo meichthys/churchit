@@ -25558,6 +25558,10 @@ msgstr "교인이 인적 사항 페이지에서 입력하는 생년월일입니�
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "<b>원하는 것</b> 아래의 체크박스는 환영 카드 관심사 목록에서 가져옵니다. 처음에는 그룹 참여, 팀에서 봉사, 구원에 대해 알아보기, 세례에 대해 알아보기, 교인 등록에 대해 알아보기, 목사님과 대화하기가 있습니다. 이름을 바꾸거나 삭제하거나 직접 추가할 수 있습니다. 방문자가 이 중 하나를 체크할 때 워크플로를 시작하려면, 그 관심사를 지정한 환영 카드 시작 조건을 워크플로에 추가하십시오."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "활성 상태인 인계 제한이 있는 자녀의 카드에는 <b>또는 온라인으로 업데이트</b> QR 코드가 인쇄되지 않으며, 이미 인쇄한 코드도 더 이상 작동하지 않습니다."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29504,6 +29508,10 @@ msgstr "AI가 켜져 있고 이 문장이 없으면, 시스템 관리자는 AI �
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "AI가 켜져 있는 동안, 트리거가 게스트나 교인이 작성하는 기록을 감시하면 Churchit은 경고하지만 트리거는 저장합니다. 이런 기록은 구제 요청, 돌봄 요청, 댓글, 커뮤니케이션, 환영 카드, 양식 응답, 행사 신청, 그룹 파일, 그룹 가입 요청, 사역팀 배정, 사역 불가일, 온라인 헌금, 교인, 기도, 기도 요청, 장소 예약입니다. 이런 기록의 텍스트에는 AI를 향한 지시가 들어 있을 수 있습니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "자녀에 대한 제한이 하나라도 활성 상태인 동안에는, 이름만 입력한 제한이라도 Churchit이 그 자녀의 정보 확인 링크를 보내지 않으며, 이전에 보낸 링크도 더 이상 작동하지 않습니다."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "이 설정이 꺼져 있으면, 보안으로 표시된 선교사를 싣는 주보는 섹션을 조용히 빼지 않고 저장을 거부합니다."
@@ -30031,6 +30039,13 @@ msgstr "한 번의 가져오기로 추가된 교인과 가족을 삭제하려면
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "교인은 같은 번역본의 같은 본문을 두 번 추가할 수 없습니다. <b>제거</b>를 누르면 본문과 진행률이 목록에서 빠지며, 관리자가 배정한 본문도 마찬가지입니다."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "활성 상태인 인계 제한이 있는 자녀의 정보 확인 링크는 보낼 수 없습니다. 제한 대상자가 링크를 열 수 있기 때문입니다. 대신 이 양식에서 정보를 변경하십시오."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "활성 상태인 인계 제한이 있는 자녀의 정보 확인 링크는 보낼 수 없으며, 이전에 보낸 링크도 더 이상 작동하지 않습니다. 링크가 있는 사람은 누구나 링크를 열 수 있고, 그 사람이 제한 대상자일 수도 있습니다. 대신 데스크에서 자녀의 정보를 변경하십시오."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

@@ -25560,6 +25560,10 @@ msgstr "會友在個人資料頁面提供的出生日期。儲存時會記錄或
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "<b>我想要</b>下的方塊來自聯絡卡興趣清單：一開始有加入小組、在團隊服事、了解救恩、了解受洗、了解會籍，以及與牧師談談。您可以重新命名、刪除或新增自己的項目。若要在訪客勾選某一項時開始流程，請在流程上新增帶有該興趣的聯絡卡觸發條件。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "如果孩子有活躍的接送限制，其卡片上不會列印<b>或線上更新</b>的 QR 碼，您已經印出的 QR 碼也會失效。"
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29506,6 +29510,10 @@ msgstr "AI 開啟但缺少該句子時，系統管理員會在「AI 存取」面
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "AI 開啟時，當觸發條件監看訪客或會友撰寫的記錄時，Churchit 會警告您，但仍會儲存該觸發條件：救助申請、關懷需求、留言、通訊、聯絡卡、表單回覆、聚會報名、小組檔案、小組加入申請、事工團隊服事安排、事工團隊不可服事日期、線上奉獻記錄、人員、禱告、代禱事項或場地預約。它們的文字可能含有針對 AI 的指示。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "只要某個孩子有任何一項限制處於活躍狀態，即使是僅輸入姓名的限制，Churchit 就不會傳送該孩子的詳細資料連結，先前傳送的連結也會失效。"
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "關閉時，刊登敏感宣教士的週報會拒絕儲存，而不是默默地把該區塊拿掉。"
@@ -30033,6 +30041,13 @@ msgstr "若要移除某次匯入所新增的人員和家庭，例如匯入的欄
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "會友不能用同一個譯本重複新增同一段經文。<b>移除</b>會把經文及其進度從清單中移除，管理員指派的經文也一樣。"
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "孩子有活躍的接送限制時，您不能傳送該孩子的詳細資料連結，因為受限制的人可能會開啟該連結。請改為在此表單上變更資料。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "孩子有活躍的接送限制時，您不能傳送該孩子的詳細資料連結，您先前傳送的連結也會失效。任何持有連結的人都可以開啟它，而此人可能就是受限制的人。請改為在 Desk 中變更孩子的資料。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

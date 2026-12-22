@@ -25558,6 +25558,10 @@ msgstr "Tanggal lahir yang diberikan anggota di halaman Data Diri. Menyimpannya 
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Kotak di bawah <b>Saya Ingin</b> berasal dari daftar Minat di Kartu Perkenalan: sejak awal berisi Bergabung dengan kelompok, Melayani dalam tim, Belajar tentang keselamatan, Belajar tentang baptisan, Belajar tentang keanggotaan dan Berbicara dengan pendeta. Anda dapat mengganti nama, menghapus atau menambahkan minat Anda sendiri. Untuk memulai alur saat seorang tamu mencentang salah satunya, tambahkan pemicu Kartu Perkenalan dengan minat itu ke alur tersebut."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Kartu anak dengan Larangan Penjemputan yang aktif tidak mencetak kode QR <b>Atau perbarui secara online</b>, dan kode yang sudah Anda cetak tidak berfungsi lagi."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29504,6 +29508,10 @@ msgstr "Selama AI aktif dan kalimat itu belum ada, Manajer Sistem melihat <b>Tam
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Selama AI aktif, Churchit memperingatkan Anda, tetapi tetap menyimpan pemicu, jika pemicu itu memantau data yang ditulis tamu atau anggota: Permohonan Diakonia, Permohonan Pendampingan, Komentar, Komunikasi, Kartu Perkenalan, Jawaban Formulir, Pendaftaran Kegiatan, Berkas Kelompok, Permohonan Bergabung ke Kelompok, Penugasan Tim Pelayanan, Tanggal Berhalangan Tim Pelayanan, Persembahan Online, Jemaat, Doa, Permohonan Doa atau Pemesanan Ruangan. Teksnya bisa berisi instruksi untuk AI."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Selama ada larangan apa pun yang aktif untuk seorang anak, termasuk larangan yang namanya hanya diketik, Churchit tidak mengirim tautan data diri untuk anak itu, dan tautan yang dikirim sebelumnya tidak berfungsi lagi."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Selama ini nonaktif, warta jemaat yang menampilkan misionaris bertanda sensitif menolak disimpan, bukan menghilangkan bagian itu secara diam-diam."
@@ -30031,6 +30039,13 @@ msgstr "Untuk menghapus jemaat dan keluarga yang ditambahkan oleh satu impor, mi
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Anggota tidak dapat menambahkan nas yang sama dalam terjemahan yang sama dua kali. <b>Hapus</b> mengeluarkan nas beserta kemajuannya dari daftar, termasuk nas yang ditugaskan oleh pengelola."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Anda tidak dapat mengirim tautan data diri untuk anak dengan Larangan Penjemputan yang aktif, karena orang yang dilarang mungkin membukanya. Sebagai gantinya, ubah datanya di formulir ini."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Anda tidak dapat mengirim tautan data diri untuk anak dengan Larangan Penjemputan yang aktif, dan tautan yang sudah Anda kirim sebelumnya tidak berfungsi lagi. Siapa pun yang memiliki tautan itu dapat membukanya, dan bisa saja itu orang yang dilarang. Sebagai gantinya, ubah data anak itu di Desk."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"
