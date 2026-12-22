@@ -2103,7 +2103,7 @@ msgstr "- 교인과 출석은 절대 공유되지 않습니다. 단, 아래의 '
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- People on the Welcome team: <b>Ministry Teams (Person Ministry Team) Ministry</b> equals Welcome.<br>- People who became members in 2025: Membership equals Member, and <b>Membership Changed On</b> between January 1 and December 31, 2025.<br>- People baptized in 2025: <b>Life Event (Life Event) Event Type</b> equals Baptism, and <b>Life Event Date</b> in 2025.<br>- People with a skill: <b>Skill (Person Skill)</b> equals the skill."
-msgstr "- 환영팀에 속한 사람: <b>사역팀 (교인 사역팀) 사역</b>이 환영팀과 같음.<br>- 2025년에 등록 교인이 된 사람: 교인 등록이 등록 교인과 같고, <b>교인 등록 변경일</b>이 2025년 1월 1일과 12월 31일 사이.<br>- 2025년에 세례를 받은 사람: <b>생애 기록 (생애 기록) 생애 기록 유형</b>이 세례와 같고, <b>생애 기록 날짜</b>가 2025년.<br>- 어떤 재능이 있는 사람: <b>재능 (교인 재능)</b>이 그 재능과 같음."
+msgstr "- 환영팀에 속한 사람: <b>사역팀 (교인 사역팀) 사역</b>이 환영팀과 같음.<br>- 2025년에 등록 교인이 된 사람: 교인 등록이 등록 교인과 같고, <b>교인 등록 변경일</b>이 2025년 1월 1일과 12월 31일 사이.<br>- 2025년에 세례를 받은 사람: <b>생애 기록 (생애 기록) 행사 유형</b>이 세례와 같고, <b>생애 기록 날짜</b>가 2025년.<br>- 어떤 재능이 있는 사람: <b>재능 (교인 재능)</b>이 그 재능과 같음."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- People who have died don't get a greeting. Hide from Directory and Bulletin doesn't stop the greetings."
@@ -6292,6 +6292,10 @@ msgstr "신원 조회는 어떤 사람이 받은 조회 결과를 기록하여, 
 msgid "A Belief is one statement of what your church believes, such as \"Salvation by grace through faith\", with the Bible passages it rests on. Published beliefs make up the <b>Beliefs</b> page of your website."
 msgstr "신앙 고백은 \"믿음으로 말미암아 은혜로 얻는 구원\"처럼 교회가 믿는 바를 밝힌 하나의 진술과 그 근거가 되는 성경 구절로 이루어집니다. 게시된 신앙 고백이 웹사이트의 <b>신앙 고백</b> 페이지를 이룹니다."
 
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "A Bible Reference printed on the cover. The church's own key verse is separate, and prints inside when Church Verse is switched on below."
+msgstr "표지에 인쇄되는 성경 구절입니다. 교회 대표 말씀은 별개이며, 아래에서 교회 대표 말씀을 켜면 안쪽에 인쇄됩니다."
+
 #. Description of the Onboarding Step 'Bible Translations'
 msgid "A Bible Translation holds the text that references are read in: the Bible reader, bulletin verses, sermon slides and Bible Memory all use it. A free translation such as the BSB or KJV downloads its own text. For any other, such as the NIV, you need to import the text from a copy your church is licensed to use."
 msgstr "성경 번역본에는 성경 구절을 읽을 때 쓰는 본문이 들어 있습니다. 성경 읽기 화면, 주보 구절, 설교 슬라이드, 성경 암송이 모두 이 본문을 사용합니다. BSB나 KJV 같은 무료 번역본은 본문을 자동으로 내려받습니다. NIV 같은 그 밖의 번역본은 교회가 사용 허가를 받은 사본에서 본문을 가져와야 합니다."
@@ -6555,6 +6559,10 @@ msgstr "시스템 관리자는 교인 양식과 가족 양식에 교회 자체 �
 msgid "A Tithely ChMS (Breeze) people export, for Data Import. Its fields are the export's columns, so the file maps as it is. No records are kept here: each row adds or updates a Person, their Family and their Address."
 msgstr "데이터 가져오기용 Tithely ChMS(Breeze) 교인 내보내기 파일입니다. 필드가 내보내기 파일의 열과 같으므로 파일을 그대로 매핑할 수 있습니다. 기록을 보관하지 않으며, 각 행은 교인과 그 가족 및 주소를 추가하거나 업데이트합니다."
 
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "A User Import reads its text from here: a CSV file with the columns book, chapter, verse and text. For a free translation, this fills in by itself after the download."
+msgstr "직접 가져오기는 여기에서 본문을 읽습니다. book, chapter, verse, text 열이 있는 CSV 파일입니다. 무료 번역본은 내려받은 후 자동으로 채워집니다."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "A Vendor is a company or person that the church pays, such as the electric company or a plumber."
 msgstr "거래처는 전기 회사나 배관공처럼 교회가 돈을 지급하는 회사나 사람입니다."
@@ -6600,6 +6608,14 @@ msgstr "예약할 수 있는 방이나 시설(본당, 교실, 친교실)입니�
 
 msgid "A booking from this page can last up to one day. Ask the church office for a longer one."
 msgstr "이 페이지에서 하는 예약은 최대 하루까지 가능합니다. 더 긴 예약은 교회 사무실에 문의하십시오."
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "A budget covers one date range and is named after it. Overlapping budgets are allowed but warn on save: the budget reports show one budget at a time, so spending would be split between them.<br><br><b>Set a Start Date to continue.</b>"
+msgstr "예산은 하나의 날짜 범위를 다루며 그 범위로 이름이 정해집니다. 예산이 겹치는 것은 허용되지만 저장할 때 경고합니다. 예산 보고서는 한 번에 하나의 예산만 보여 주므로 지출이 나뉘어 보이기 때문입니다.<br><br><b>계속하려면 시작일을 설정하십시오.</b>"
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "A bulletin belongs to one Event, and picking it does most of the work: the section switches come from Bulletin Settings, the Order of Worship is the event's own schedule, this week's missionary is chosen, and the open prayer requests are pulled in.<br><br><b>Pick an Event to continue.</b>"
+msgstr "주보는 하나의 행사에 속하며, 행사를 고르면 작업 대부분이 끝납니다. 섹션 설정은 주보 설정에서 가져오고, 예배 순서는 행사의 순서이며, 이번 주 선교사가 선택되고, 진행 중인 기도 요청이 들어옵니다.<br><br><b>계속하려면 행사를 선택하십시오.</b>"
 
 #. Description of the 'Triggers' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
@@ -6706,6 +6722,10 @@ msgstr "사망일은 생년월일보다 이전일 수 없습니다."
 msgid "A death date cannot be in the future."
 msgstr "사망일은 미래일 수 없습니다."
 
+#. Description of a step in the Form Tour 'Church'
+msgid "A description of the church, shown in the About section of the public home page and on the About Us page. Write your own text here."
+msgstr "교회 소개 글이며, 공개 홈 페이지의 소개 섹션과 교회 소개 페이지에 표시됩니다. 여기에 직접 작성하십시오."
+
 msgid "A details link changes only the person it was sent to."
 msgstr "정보 확인 링크는 링크를 받은 사람의 정보만 변경합니다."
 
@@ -6736,6 +6756,18 @@ msgstr "듣는 사람을 위한 빈칸 채우기 형식의 설교 개요로, 주
 #. Description of the 'Handout' (Link) field in DocType 'Cit Sermon'
 msgid "A fill-in-the-blank outline printed as the sermon notes insert of a Bulletin. To start one from the notes, use Actions, Create Handout."
 msgstr "주보의 설교 노트 속지로 인쇄되는 빈칸 채우기 개요입니다. 메모에서 새로 만들려면 작업, 설교 노트 생성을 사용하십시오."
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "A first name is required. A job name such as 'Office' or 'Pastor' is fine."
+msgstr "이름은 필수입니다. '사무실'이나 '목사' 같은 직무명도 괜찮습니다."
+
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"A first name is the only required (*) field.\n"
+"Let's give this person one."
+msgstr ""
+"필수(*) 항목은 이름 하나뿐입니다.\n"
+"이 사람의 이름을 입력해 봅시다."
 
 #. Description of a DocType
 msgid "A follow-up process: the steps a person moves through, and who handles each one. Cards can start on it automatically."
@@ -6857,6 +6889,10 @@ msgstr "각 체크 항목 아래에는 지금 AI를 사용 중인지 알려 주�
 msgid "A link to the media, such as a recording on another site."
 msgstr "자료의 링크입니다(예: 다른 사이트에 있는 녹음)."
 
+#. Description of a step in the Form Tour 'Vendor'
+msgid "A linked Address record rather than free text, so the same address can be reused and corrected in one place."
+msgstr "자유 입력 텍스트가 아니라 연결된 주소 기록이므로, 같은 주소를 다시 사용하고 한곳에서 수정할 수 있습니다."
+
 #. Paragraph text in the Help Workspace
 msgid "A list remembers the filters and the sort you last used on it. The number next to <b>Filters</b> at the top of the list shows how many filters are on. Click the x next to it to clear them. If you open a list from a shortcut with a count, or from a link on another page, that puts its filter on the list too."
 msgstr "목록은 마지막으로 사용한 필터와 정렬을 기억합니다. 목록 위쪽의 <b>필터</b> 옆 숫자는 적용된 필터의 수를 보여 줍니다. 옆의 x를 클릭하면 필터가 지워집니다. 개수가 표시된 바로 가기나 다른 페이지의 링크도 목록에 필터를 적용합니다."
@@ -6866,6 +6902,10 @@ msgstr "Ollama나 LM Studio 같은, 내 컴퓨터에서 실행하는 로컬 AI �
 
 msgid "A local model can take several minutes."
 msgstr "로컬 모델은 몇 분 걸릴 수 있습니다."
+
+#. Description of a step in the Form Tour 'Church'
+msgid "A logo or photo of your church. It shows in the bulletin, the directory and on the website."
+msgstr "교회의 로고나 사진입니다. 주보, 요람, 웹사이트에 표시됩니다."
 
 #. Description of the 'Previous Last Name' (Data) field in DocType 'Cit Person'
 msgid "A maiden name or other earlier last name. You can search for the person by it."
@@ -7226,14 +7266,58 @@ msgstr "교회가 가진 연락처 정보를 교인에게 확인해 달라고 �
 msgid "A shared fund names no church, so the gift keeps the church it was given to."
 msgstr "공유 기금에는 교회가 지정되어 있지 않으므로, 헌금은 헌금을 받은 교회에 속합니다."
 
+#. Description of a step in the Form Tour 'Church'
+msgid "A short abbreviation for the church name (e.g. \"GCC\" for Grace Community Church). It's used in reports and other places where space is limited."
+msgstr "교회 이름의 짧은 약칭입니다(예: Grace Community Church는 \"GCC\"). 보고서처럼 공간이 좁은 곳에 사용됩니다."
+
 #. Description of the 'About' (Text Editor) field in DocType 'Cit Church'
 msgid "A short description of the church, shown on the About Us web page."
 msgstr "교회에 대한 짧은 소개입니다. 웹사이트의 교회 소개 페이지에 표시됩니다."
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "A short heading for this belief, such as 'The Bible' (required)."
+msgstr "'성경'처럼 이 신앙 고백의 짧은 제목입니다(필수)."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "A short label for this account, e.g. <em>Office</em>, <em>Pastor Inbox</em>, or <em>Giving</em>. It's what you'll see in lists and selectors, and it doesn't need to match the email address."
+msgstr "<em>사무실</em>, <em>목사 받은편지함</em>, <em>헌금</em>처럼 이 계정의 짧은 라벨입니다. 목록과 선택 상자에 표시되며, 이메일 주소와 일치할 필요는 없습니다."
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "A short name for the meeting, such as 'Elder Board, March' (required)."
+msgstr "'장로회, 3월'처럼 회의의 짧은 이름입니다(필수)."
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "A short name for the task. It is required."
+msgstr "업무의 짧은 이름입니다. 필수 항목입니다."
+
+#. Description of a step in the Form Tour 'Expense'
+msgid "A short name for this expense, such as 'Roof repair' (required)."
+msgstr "'지붕 수리'처럼 이 지출의 짧은 이름입니다(필수)."
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "A short name for this item, such as 'Sound mixer' (required)."
+msgstr "'음향 믹서'처럼 이 물품의 짧은 이름입니다(필수)."
 
 #. Description of the 'Abbreviation' (Data) field in DocType 'Cit Bible
 #. Translation'
 msgid "A short name such as BSB or ESV. It names the translation throughout the app."
 msgstr "BSB나 ESV 같은 짧은 이름입니다. 앱 전체에서 이 번역본을 가리키는 이름으로 쓰입니다."
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "A short name such as ESV. The app names the translation by it everywhere.<br><br><b>Enter the Abbreviation to continue.</b>"
+msgstr "ESV 같은 짧은 이름입니다. 앱 곳곳에서 이 이름으로 번역본을 가리킵니다.<br><br><b>계속하려면 약칭을 입력하십시오.</b>"
+
+#. Description of a step in the Form Tour 'Church'
+msgid ""
+"A short statement of the church's purpose or calling.\n"
+"It appears under the welcome on the public home page."
+msgstr ""
+"교회의 목적이나 부르심을 짧게 적은 글입니다.\n"
+"공개 홈 페이지의 환영 문구 아래에 표시됩니다."
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "A short title that tells others what to pray for. It's required."
+msgstr "다른 사람에게 무엇을 기도할지 알려 주는 짧은 제목입니다. 필수 항목입니다."
 
 #. Description of a DocType
 msgid "A sign-up record indicating a person's intent to attend a church event."
@@ -7433,6 +7517,10 @@ msgstr "이 사이트에서는 AI가 꺼져 있습니다. 이 선택은 누군�
 msgid "AI is off until a Church Manager or a System Manager turns it on, and your church can leave it off. Read what an AI app can see, change and send before you decide."
 msgstr "교회 관리자나 시스템 관리자가 켤 때까지 AI는 꺼져 있으며, 교회는 AI를 계속 꺼 둘 수 있습니다. 결정하기 전에 AI 앱이 무엇을 보고, 변경하고, 보낼 수 있는지 읽어 보십시오."
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "AI is off until a Church Manager or a System Manager turns it on, and your church can leave it off. This summary and the warnings below say what an AI app can see, change and send."
+msgstr "AI는 교회 관리자나 시스템 관리자가 켜기 전까지 꺼져 있으며, 교회는 계속 꺼 둘 수 있습니다. 이 요약과 아래 경고는 AI 앱이 무엇을 보고, 바꾸고, 보낼 수 있는지 알려 줍니다."
+
 msgid "AI is reading the photo. A local model can take several minutes."
 msgstr "AI가 사진을 읽고 있습니다. 로컬 모델은 몇 분이 걸릴 수 있습니다."
 
@@ -7534,6 +7622,10 @@ msgstr "수락됨"
 msgid "Account"
 msgstr "계정"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Account Name"
+msgstr "계정 이름"
+
 #. Label of a Sidebar Item
 msgid "Accounting"
 msgstr "회계"
@@ -7544,6 +7636,10 @@ msgstr "회계"
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "감사 문구"
+
+#. Title of a step in the Form Tour 'Church Asset'
+msgid "Acquired"
+msgstr "취득일"
 
 #. Label of the acquisition_date (Date) field in DocType 'Cit Asset'
 msgid "Acquisition Date"
@@ -7602,6 +7698,10 @@ msgstr "활성 등록 교인"
 msgid "Active Members"
 msgstr "활성 등록 교인"
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Active Members keeps visitors and former members out of the birthday and anniversary lists. <b>Days From Event Date</b> beside it sets how long a window each covers."
+msgstr "활성 등록 교인은 방문자와 이전 교인을 생일 및 기념일 목록에서 제외합니다. 옆의 <b>행사 날짜부터의 일수</b>는 각 목록이 다루는 기간을 정합니다."
+
 msgid "Active Only"
 msgstr "활성만"
 
@@ -7612,6 +7712,10 @@ msgstr "모든 활성 교인"
 #. Description of the 'Send To' (Select) field in DocType 'Cit Email'
 msgid "Active People is everyone whose Status is Active, while Active Members is only those whose Membership is Member. People who have died, and anyone who doesn't allow the Purpose, are always left out."
 msgstr "모든 활성 교인은 상태가 활성인 모든 사람입니다. 활성 등록 교인은 교인 등록이 '등록 교인'인 사람만입니다. 별세한 사람과 목적을 허용하지 않은 사람은 항상 제외됩니다."
+
+#. Title of a step in the Form Tour 'Fund'
+msgid "Active Period"
+msgstr "운영 기간"
 
 #. Name of a report
 #. Label of a Sidebar Item
@@ -7629,6 +7733,14 @@ msgstr "유형별 활성 기도 요청"
 
 msgid "Active Tokens"
 msgstr "활성 토큰"
+
+#. Description of a step in the Form Tour 'Person'
+msgid "Active is for everyone who still takes part in the church. When someone leaves, set it to Inactive and give the reason. A Death life event sets it for you."
+msgstr "활성은 여전히 교회 활동에 참여하는 모든 사람입니다. 누군가 떠나면 비활성으로 바꾸고 사유를 적으십시오. 사망 생애 기록을 추가하면 자동으로 설정됩니다."
+
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Active or Inactive"
+msgstr "활성 또는 비활성"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Active prayer requests appear here by type."
@@ -7754,6 +7866,16 @@ msgstr "파일 추가"
 msgid "Add a file and the members of the group can open it."
 msgstr "파일을 추가하면 그룹 구성원이 열어 볼 수 있습니다."
 
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Add a last name.\n"
+"You'll need it if you want to create a family from this person.\n"
+"After you save, the full name shows as the title of the form."
+msgstr ""
+"성을 추가하십시오.\n"
+"이 사람으로 가족을 만들려면 필요합니다.\n"
+"저장하면 전체 이름이 양식 제목으로 표시됩니다."
+
 msgid "Add a mobile number to your user, or a phone to your Person, to get a test text."
 msgstr "테스트 문자를 받으려면 사용자에 휴대폰 번호를, 또는 교인 기록에 전화번호를 추가하십시오."
 
@@ -7784,6 +7906,10 @@ msgstr "가능하면 사진을 추가하십시오. 웹사이트의 선교사 카
 #. Check-In Settings'
 msgid "Add a row for a church whose station prints somewhere else. Fields left blank in a row use the settings above."
 msgstr "스테이션이 다른 곳으로 인쇄하는 교회에 행을 추가하십시오. 행에서 비워 둔 필드는 위의 설정을 사용합니다."
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Add a row per gift with its Fund and Payment Type. Leave Person blank for anonymous gifts. Fund Totals and Payment Type Totals add up on their own.<br><br><b>Add at least one donation row to continue.</b>"
+msgstr "헌금마다 한 행씩 추가하고 기금과 결제 수단을 선택하십시오. 익명 헌금은 교인을 비워 두십시오. 기금별 합계와 결제 수단별 합계는 자동으로 계산됩니다.<br><br><b>계속하려면 헌금 행을 하나 이상 추가하십시오.</b>"
 
 #. Label of an action in the Onboarding Step 'Agencies'
 msgid "Add an Agency"
@@ -7828,6 +7954,10 @@ msgstr "날짜 추가"
 msgid "Add dates you cannot serve"
 msgstr "섬길 수 없는 날짜 추가"
 
+#. Description of a step in the Form Tour 'Family'
+msgid "Add each Person and their relationship to the Primary Contact. A Person belongs to one family; adding them here links the relationship both ways.<br><br><b>Add at least one family member to continue.</b>"
+msgstr "각 교인과 대표 연락인과의 관계를 추가하십시오. 한 사람은 한 가족에만 속하며, 여기에 추가하면 양방향으로 관계가 연결됩니다.<br><br><b>계속하려면 가족 구성원을 한 명 이상 추가하십시오.</b>"
+
 msgid "Add each missionary or missionary family your church supports, or leave this empty. They stay off the website until you tick Publish on each one."
 msgstr "교회가 후원하는 선교사나 선교사 가정을 하나씩 추가하거나 비워 두세요. 각 선교사에서 게시를 선택하기 전까지는 웹사이트에 나타나지 않습니다."
 
@@ -7843,9 +7973,21 @@ msgstr "먼저 설교에 메모를 추가하십시오: 설교 노트의 빈칸�
 msgid "Add one Tag Formats by Kind row for each kind."
 msgstr "유형마다 유형별 이름표 형식 행을 하나씩 추가하십시오."
 
+#. Description of a step in the Form Tour 'Song'
+msgid "Add one row for each way the team plays the song, with its key and its chart in ChordPro. Put each chord in square brackets before the syllable, for example [G]Amazing [D/F#]grace. After you save, <i>Chord Chart</i> shows the chart in any key, and <i>Actions</i>, <i>Make Slides from ChordPro</i> makes the slides from it."
+msgstr "팀이 찬양을 연주하는 방식마다 키와 ChordPro 악보를 담은 행을 하나씩 추가하십시오. 코드는 음절 앞에 대괄호로 넣습니다. 예: [G]Amazing [D/F#]grace. 저장한 후 <i>코드 악보</i>는 원하는 키로 악보를 보여 주고, <i>작업</i>의 <i>ChordPro로 슬라이드 만들기</i>는 악보에서 슬라이드를 만듭니다."
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Add one row per gateway you accept. With more than one, donors choose at checkout. Mark exactly one row as Default. Without the Payments app this table stays empty."
+msgstr "사용하는 결제 게이트웨이마다 한 행씩 추가하십시오. 둘 이상이면 헌금자가 결제할 때 선택합니다. 정확히 한 행만 기본값으로 표시하십시오. Payments 앱이 없으면 이 표는 비어 있습니다."
+
 #, python-brace-format
 msgid "Add only a child under {0}. To add someone older, contact the church office."
 msgstr "{0}세 미만의 자녀만 추가할 수 있습니다. 그보다 나이가 많은 사람을 추가하려면 교회 사무실에 연락하십시오."
+
+#. Description of a step in the Form Tour 'Group'
+msgid "Add people and their Group Role. Roles determine communication and permissions for the group.<br><br><b>Add at least one member to continue.</b>"
+msgstr "교인과 그룹 내 역할을 추가하십시오. 역할은 그룹의 소통과 권한을 정합니다.<br><br><b>계속하려면 구성원을 한 명 이상 추가하십시오.</b>"
 
 msgid "Add puts the ticked songs on the schedule. Save the event to keep them."
 msgstr "추가를 누르면 체크한 찬양이 순서에 들어갑니다. 유지하려면 행사를 저장하십시오."
@@ -7857,6 +7999,14 @@ msgstr "신청 탭의 <b>할인</b>에 행을 추가하십시오:"
 msgid "Add the Churchit Sentence"
 msgstr "Churchit 문장 추가"
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "Add the agency's addresses and mark the one that receives mail, so support letters and statements are addressed correctly."
+msgstr "단체의 주소를 추가하고 우편을 받는 주소를 표시하여, 후원 서신과 명세서가 올바른 주소로 가게 하십시오."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Add the authors and the copyright line as the publisher gives them. For a theme, such as Advent, add a tag in the sidebar of the form. Then filter the Song list by that tag to find its songs."
+msgstr "출판사가 제공한 대로 작사·작곡자와 저작권 문구를 추가하십시오. 대림절 같은 주제는 양식 사이드바에서 태그를 추가하십시오. 그런 다음 찬양 목록을 그 태그로 걸러 해당 곡을 찾으십시오."
+
 msgid "Add the file"
 msgstr "파일 추가하기"
 
@@ -7867,6 +8017,14 @@ msgstr "교회의 교인을 추가하십시오. 교인 기록에는 역할, 출�
 #. Paragraph text in the Manual: People Workspace
 msgid "Add the person's roles, such as Elder or Sunday School Teacher, in the <b>Positions</b> table on the Records tab, with a start and end date. You can add more position types."
 msgstr "장로나 주일학교 교사 같은 그 사람의 직책을 기록 탭의 <b>직책</b> 표에 시작일과 종료일과 함께 추가하십시오. 직책 유형은 더 추가할 수 있습니다."
+
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Add the positions this person has held or holds now.\n"
+"Go ahead and give this person a 'Secretary' position starting today. Click the Add Row button below."
+msgstr ""
+"이 사람이 맡았거나 지금 맡고 있는 직책을 추가하십시오.\n"
+"오늘부터 시작하는 'Secretary'(서기) 직책을 주어 보십시오. 아래의 Add Row 버튼을 클릭하십시오."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Add the ways that a room can be set up, such as Banquet or Theatre, in the <b>Setups</b> table. Give each setup a name the room doesn't use yet, and add the capacity, a description and a photo if you like. You can then choose one of these setups on a booking (see Room Bookings). If you remove a setup from a room, bookings that already use it keep it."
@@ -7912,6 +8070,10 @@ msgstr "추가일"
 
 msgid "Added to your list."
 msgstr "목록에 추가되었습니다."
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "Added up from the expense lines below as you type. Once you save the budget, a Status section under it shows the actual spend, the percent used and what's left."
+msgstr "아래 지출 행을 입력하는 대로 합산됩니다. 예산을 저장하면 아래에 상태 섹션이 나타나 실제 지출액, 사용 비율, 남은 금액을 보여 줍니다."
 
 #, python-brace-format
 msgid "Added {0}"
@@ -8055,6 +8217,14 @@ msgstr "이 날짜 이후에는 포털에서 아무도 가입하거나 가입을
 #. Request'
 msgid "After this date the request leaves the prayer lists. Leave it blank to keep it."
 msgstr "이 날짜가 지나면 요청이 기도 목록에서 빠집니다. 계속 두려면 비워 두십시오."
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "After you save the ministry, click here to make an Event that repeats, such as a weekly practice. The list above fills in by itself."
+msgstr "사역을 저장한 후 여기를 클릭하면 주간 연습처럼 반복되는 행사를 만들 수 있습니다. 위의 목록은 자동으로 채워집니다."
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "After you save, come back to this tab to set a password for the user."
+msgstr "저장한 후 이 탭으로 돌아와 사용자의 비밀번호를 설정하십시오."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "After you sign in, a card at the bottom of the page offers the app:"
@@ -8614,6 +8784,10 @@ msgstr "완료된 성경 암송 연습의 기록으로, 추가만 할 수 있습
 msgid "Apply Filters"
 msgstr "필터 적용"
 
+#. Title of a step in the Form Tour 'Room'
+msgid "Approval"
+msgstr "승인"
+
 msgid "Approve"
 msgstr "승인"
 
@@ -8678,6 +8852,10 @@ msgstr "편곡 이름"
 #. Label of the arrangements (Table) field in DocType 'Cit Song'
 msgid "Arrangements"
 msgstr "편곡"
+
+#. Title of a step in the Form Tour 'Song'
+msgid "Arrangements and ChordPro"
+msgstr "편곡과 ChordPro"
 
 msgid "Ask"
 msgstr "요청"
@@ -8867,6 +9045,10 @@ msgstr "배정한 사람: {0} (그룹: {1})"
 msgid "Assignment for {0} {1}"
 msgstr "{0} {1} 배정"
 
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Assignments go by date: the caregiver on duty is the one whose assignment covers today."
+msgstr "배정은 날짜를 기준으로 합니다. 오늘을 포함하는 배정의 담당자가 현재 담당자입니다."
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Assimilation Funnel"
@@ -8903,6 +9085,14 @@ msgstr "연결 문서"
 msgid "At Least (Times)"
 msgstr "최소 횟수"
 
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Attach a photo for easy identification during inventory checks."
+msgstr "재고 점검 때 쉽게 알아볼 수 있도록 사진을 첨부하십시오."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Attach chord charts, lead sheets and recordings, or add a link. People who serve at an event with this song open them from their Ministry Team page. Nobody else can open the files."
+msgstr "코드 악보, 리드 시트, 녹음 파일을 첨부하거나 링크를 추가하십시오. 이 찬양이 있는 행사에서 섬기는 사람은 사역팀 페이지에서 엽니다. 그 밖의 사람은 파일을 열 수 없습니다."
+
 #. Description of the 'Court Order' (Attach) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Attach it as a private file."
@@ -8920,6 +9110,14 @@ msgstr "직원만 열 수 있도록 법원 명령을 비공개 파일로 첨부�
 
 msgid "Attach the file to import first."
 msgstr "먼저 가져올 파일을 첨부하십시오."
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Attach the recording to make the sermon playable when published on the public website."
+msgstr "녹음 파일을 첨부하면 공개 웹사이트에 게시할 때 설교를 재생할 수 있습니다."
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Attach the result here instead of leaving it in somebody's inbox. Anyone who can read the record can open the attachment, so keep this doctype's permissions tight."
+msgstr "결과를 누군가의 받은편지함에 두지 말고 여기에 첨부하십시오. 기록을 읽을 수 있는 사람은 누구나 첨부 파일을 열 수 있으므로, 이 doctype의 권한을 엄격하게 관리하십시오."
 
 msgid "Attach the text as a private file, so the website does not publish it."
 msgstr "웹사이트에 공개되지 않도록 본문을 비공개 파일로 첨부하십시오."
@@ -9017,6 +9215,10 @@ msgstr "참석자"
 msgid "Attending"
 msgstr "참석"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Attribute the cost to a Ministry so it appears in that ministry's Total Expenses and budget tracking."
+msgstr "비용을 사역에 배정하면 해당 사역의 총 지출과 예산 추적에 나타납니다."
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Audio"
 msgstr "오디오"
@@ -9058,6 +9260,10 @@ msgstr "인계 허용자"
 #. Label of the authors (Data) field in DocType 'Cit Song'
 msgid "Authors"
 msgstr "작사/작곡"
+
+#. Title of a step in the Form Tour 'Prayer Request'
+msgid "Auto-Expire"
+msgstr "자동 만료"
 
 #. Label of the auto_create_expenses (Check) field in DocType 'Cit Missionary'
 msgid "Auto-create Expenses"
@@ -9135,6 +9341,10 @@ msgstr "신원 조회"
 msgid "Background Check Expires"
 msgstr "신원 조회 만료일"
 
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Background Check Type names the screening you ran: Criminal Record, Driving, Child Safety. Keep one record per check, so a volunteer screened yearly has a row per year.<br><br><b>Pick a Check Type to continue.</b>"
+msgstr "신원 조회 유형은 실시한 심사의 종류입니다. 범죄 경력, 운전, 아동 안전 등입니다. 조회마다 기록을 하나씩 남기면, 매년 심사받는 봉사자는 연도별로 기록이 생깁니다.<br><br><b>계속하려면 조회 유형을 선택하십시오.</b>"
+
 #. Label of a Sidebar Item
 msgid "Background Check Types"
 msgstr "신원 조회 유형"
@@ -9171,6 +9381,10 @@ msgstr "백업"
 #. Label of the balance (Currency) field in DocType 'Cit Fund'
 msgid "Balance"
 msgstr "잔액"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Balance is computed from these transactions. Collections and Expenses write them automatically, so you'll rarely touch this by hand."
+msgstr "잔액은 이 거래들로 계산됩니다. 헌금 집계와 지출이 자동으로 기록하므로 직접 손댈 일은 거의 없습니다."
 
 #. Label of a Sidebar Item
 msgid "Bank Reconciliation"
@@ -9234,6 +9448,10 @@ msgstr "교회 앞에 알림"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until that's done, you'll see a message about it at the top of the form."
 msgstr "발송하려면 먼저 시스템 관리자가 이메일용 발신 이메일 계정을, 또는 문자용 <b>SMS 설정</b>을 구성해야 합니다. 그 전까지는 양식 위쪽에 그 내용이 표시됩니다."
+
+#. Title of the Form Tour 'Belief'
+msgid "Belief"
+msgstr "신앙 고백"
 
 #. Label of the belief_statement (Text Editor) field in DocType 'Cit Belief'
 msgid "Belief Statement"
@@ -9304,6 +9522,10 @@ msgstr "성경 구절"
 #. Label of the bible_references (Small Text) field in DocType 'Cit Belief'
 msgid "Bible References"
 msgstr "성경 구절"
+
+#. Title of the Form Tour 'Bible Translation'
+msgid "Bible Translation"
+msgstr "성경 번역본"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
@@ -9492,6 +9714,10 @@ msgstr "지교회 관리자 프로필"
 msgid "Branch churches are included: lists, reports and dashboards show every church you can see."
 msgstr "지교회가 포함되어 있습니다: 목록, 보고서, 대시보드에 볼 수 있는 모든 교회가 표시됩니다."
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Brand Image"
+msgstr "Brand Image"
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Breeze Import'
 msgid "Breeze ID"
 msgstr "Breeze ID"
@@ -9523,6 +9749,10 @@ msgstr "브라우저"
 
 msgid "Browser extensions and browser assistants that read the desk page."
 msgstr "데스크 페이지를 읽는 브라우저 확장 프로그램과 브라우저 도우미."
+
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "Browser needs nothing installed. The other three print silently to a label printer, and each needs its own software or network address. This also decides which of the two Print Formats below is used: ZPL for those three, HTML for Browser."
+msgstr "브라우저는 따로 설치할 것이 없습니다. 나머지 세 가지는 라벨 프린터로 바로 인쇄하며, 각각 고유한 소프트웨어나 네트워크 주소가 필요합니다. 아래 두 인쇄 형식 중 어느 것을 사용할지도 여기에서 정해집니다. 그 세 가지는 ZPL, 브라우저는 HTML입니다."
 
 msgid "Bucket"
 msgstr "연령대"
@@ -9563,11 +9793,19 @@ msgstr "예산 금액"
 msgid "Budgets"
 msgstr "예산"
 
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Build slides here for projection via sermon presentation mode."
+msgstr "설교 프레젠테이션 모드로 화면에 띄울 슬라이드를 여기에서 만드십시오."
+
 msgid "Builder's agent can read private Person fields. Disable every Builder AI Provider and clear the key in Builder Settings."
 msgstr "Builder의 에이전트는 교인의 비공개 필드를 읽을 수 있습니다. 모든 Builder AI Provider를 사용 중지하고 Builder Settings에서 키를 지우십시오."
 
 msgid "Building statements..."
 msgstr "내역서를 만드는 중..."
+
+#. Title of the Form Tour 'Bulletin'
+msgid "Bulletin"
+msgstr "주보"
 
 #. Title of an Onboarding Step
 msgid "Bulletin Defaults"
@@ -9617,6 +9855,10 @@ msgstr "CCLI 번호"
 #. Label of the ccli_license_number (Data) field in DocType 'Cit Church'
 msgid "CCLI License Number"
 msgstr "CCLI 라이선스 번호"
+
+#. Title of a step in the Form Tour 'Song'
+msgid "CCLI Number"
+msgstr "CCLI 번호"
 
 #, python-brace-format
 msgid "CCLI Song # {0}"
@@ -9759,6 +10001,10 @@ msgstr "이미 돌아온 카드가 있으므로 카드에 표시할 내용을 �
 msgid "Care"
 msgstr "돌봄"
 
+#. Title of the Form Tour 'Care Assignment'
+msgid "Care Assignment"
+msgstr "돌봄 담당 배정"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Care Assignments"
@@ -9778,6 +10024,10 @@ msgstr "돌봄 현황"
 
 msgid "Care Request"
 msgstr "돌봄 요청"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Care Request Type names the kind of help needed: Meal, Transport, Hospital Visit, etc. <br><br><b>Pick a Category to continue.</b>"
+msgstr "돌봄 요청 유형은 필요한 도움의 종류를 나타냅니다. 식사, 교통, 병원 심방 등입니다. <br><br><b>계속하려면 분류를 선택하십시오.</b>"
 
 #. Label of a Sidebar Item
 msgid "Care Request Types"
@@ -9814,6 +10064,10 @@ msgstr "사례 메모"
 msgid "Case Type"
 msgstr "사례 유형"
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
+msgstr "사례 유형은 주제를 넓은 범주(결혼, 애도, 재정)로만 기록하므로, 메모를 열지 않고도 사례 목록을 읽고 집계할 수 있습니다."
+
 #. Label of a Sidebar Item
 msgid "Case Types"
 msgstr "사례 유형"
@@ -9823,6 +10077,10 @@ msgstr "현금"
 
 msgid "Cash Denomination Breakdown"
 msgstr "현금 권종별 내역"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Categorize It"
+msgstr "분류하기"
 
 #. Label of the category (Link) field in DocType 'Cit Care Request'
 #. Label of the category_name (Data) field in DocType 'Cit Note Category'
@@ -9889,6 +10147,10 @@ msgstr "장"
 
 msgid "Chapters"
 msgstr "장"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Charge a Ministry"
+msgstr "사역에 배분"
 
 #. Description of the 'Media' (Table) field in DocType 'Cit Song'
 msgid "Charts and recordings for rehearsal. The team of an event with this song sees them on the Ministry Team page."
@@ -10162,6 +10424,10 @@ msgstr "한 달 횟수는 0 이상으로 선택하십시오."
 msgid "Choose Another Reviewer"
 msgstr "다른 검토자 선택"
 
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Choose Church as the Module Profile, so this user's menu shows all the Church modules."
+msgstr "Module Profile로 Church를 선택하면 이 사용자의 메뉴에 모든 교회 모듈이 표시됩니다."
+
 #. Label of the warning_turning_on_html (HTML) field in DocType 'Cit AI
 #. Settings'
 msgid "Choose Who Can Use AI Before You Turn It On"
@@ -10175,6 +10441,10 @@ msgstr "교회 양식에서 기본 성경 번역본을 선택하십시오."
 
 msgid "Choose a Fund to take the form's payments."
 msgstr "양식 결제금을 받을 기금을 선택하십시오."
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Choose a Question Set to ask some questions with each booking of this room, such as the number of guests. The booking form opens them when someone chooses the room."
+msgstr "질문 세트를 선택하면 이 장소를 예약할 때마다 손님 수 같은 질문을 할 수 있습니다. 예약 양식은 누군가 장소를 고르면 질문을 엽니다."
 
 msgid "Choose a Repeat from the list."
 msgstr "목록에서 반복을 선택하십시오."
@@ -10277,6 +10547,10 @@ msgstr "<b>체크인 설정</b>의 <b>이름표 인쇄</b>에서 이름표를 �
 msgid "Choose how the church may contact you."
 msgstr "교회가 연락할 수 있는 방법을 선택하십시오."
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Choose how the room is set up for this booking. The list shows only this room's setups. Add <b>Setup Notes</b> for the people who set it up, and print the <b>Setup Sheet</b> for them."
+msgstr "이 예약에서 장소를 어떻게 배치할지 선택하십시오. 목록에는 이 장소의 배치만 표시됩니다. 배치하는 사람을 위해 <b>배치 메모</b>를 추가하고, 그들에게 <b>장소 배치표</b>를 인쇄해 주십시오."
+
 msgid "Choose one"
 msgstr "하나 선택"
 
@@ -10289,14 +10563,42 @@ msgstr "제한 대상자를 선택하거나 이름을 입력하십시오."
 msgid "Choose the group in the Group field, not in Associations."
 msgstr "그룹은 연결 문서가 아니라 그룹 필드에서 선택하십시오."
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Choose the kind of prayer request. It is required."
+msgstr "기도 요청의 종류를 선택하십시오. 필수 항목입니다."
+
 msgid "Choose the most times a month you serve in each position. 0 means no limit."
 msgstr "직책마다 한 달에 봉사할 최대 횟수를 선택하십시오. 0은 제한 없음을 뜻합니다."
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Choose the person who asks for care. It is required."
+msgstr "돌봄을 요청하는 사람을 선택하십시오. 필수 항목입니다."
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Choose the person who gets the background check. It is required."
+msgstr "신원 조회를 받는 사람을 선택하십시오. 필수 항목입니다."
+
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Choose the person who is being counseled. It is required."
+msgstr "상담받는 사람을 선택하십시오. 필수 항목입니다."
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Choose the person who needs care. It is required."
+msgstr "돌봄이 필요한 사람을 선택하십시오. 필수 항목입니다."
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Choose the person you visited. It is required."
+msgstr "심방한 사람을 선택하십시오. 필수 항목입니다."
 
 msgid "Choose the room to block."
 msgstr "차단할 장소를 선택하십시오."
 
 msgid "Choose the sermon's series first."
 msgstr "먼저 설교의 시리즈를 선택하십시오."
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Choose what this user may do. Church Manager is for church leaders. For other staff, choose the profile for the job: Church Staff, Church Office, Church Treasurer, Church Care Team, Church Check-In Volunteer or Church Follow-up Team. The pastor, the elders and the deacons get Church Discipline from their positions, so they can open Discipline Cases. Church User is for members and gives no access to the desk."
+msgstr "이 사용자가 할 수 있는 일을 선택하십시오. 교회 관리자는 교회 지도자용입니다. 그 밖의 직원은 직무에 맞는 프로필을 고르십시오. 교회 직원, Church Office, Church Treasurer, Church Care Team, Church Check-In Volunteer 또는 Church Follow-up Team입니다. 담임목사, 장로, 집사는 직책을 통해 교회 권징을 받으므로 권징 사례를 열 수 있습니다. 교회 사용자는 교인용이며 데스크에 접근할 수 없습니다."
 
 msgid "Choose what you get"
 msgstr "받을 항목 선택"
@@ -10407,6 +10709,10 @@ msgstr "선택한 교인"
 msgid "Church"
 msgstr "교회"
 
+#. Title of the Form Tour 'Church AI Settings'
+msgid "Church AI Settings"
+msgstr "Church AI Settings"
+
 msgid "Church AI Settings apply to every church. You can turn AI off, turn the suggestions off and block more DocTypes. Only a System Manager or a Church Manager with no church restriction can turn AI or the suggestions on, remove a DocType from a list or change the reviewers."
 msgstr "교회 AI 설정은 모든 교회에 적용됩니다. AI를 끄고, 제안을 끄고, 문서 유형을 더 차단할 수 있습니다. AI나 제안을 켜고, 목록에서 문서 유형을 제거하고, 검토자를 변경하는 일은 시스템 관리자나 교회 제한이 없는 교회 관리자만 할 수 있습니다."
 
@@ -10416,6 +10722,10 @@ msgstr "교회 AI 설정은 모든 교회에 적용됩니다. AI를 끌 수 있�
 #, python-brace-format
 msgid "Church AI Settings blocks {0} from Flow knowledge, because Flow copies its records without checking who may read them."
 msgstr "Flow는 누가 읽을 수 있는지 확인하지 않고 기록을 복사하므로, 교회 AI 설정은 {0}을(를) Flow 지식에서 차단합니다."
+
+#. Title of the Form Tour 'Church Asset'
+msgid "Church Asset"
+msgstr "교회 자산"
 
 #. Name of a report
 #. Label of a Sidebar Item
@@ -10456,6 +10766,10 @@ msgstr "교회 이메일"
 #. Label of a Sidebar Item
 msgid "Church Emails"
 msgstr "교회 이메일"
+
+#. Title of the Form Tour 'Church Event'
+msgid "Church Event"
+msgstr "교회 행사"
 
 #. Name of a report
 msgid "Church Events"
@@ -10633,6 +10947,10 @@ msgstr "교회 교인 편집자, 교회 목양, 교회 관리자 사용자는 �
 msgid "Church Phone"
 msgstr "교회 전화"
 
+#. Title of a step in the Form Tour 'Person'
+msgid "Church Position"
+msgstr "교회 직책"
+
 #. Name of a role
 msgid "Church Prayer Team"
 msgstr "교회 기도팀"
@@ -10653,6 +10971,10 @@ msgstr "교회 직원은 자기 교회의 모든 예약을 읽을 수 있고, �
 #. Description of the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 msgid "Church Staff can read minutes only when they are Published. Church Managers can read them at every status."
 msgstr "교회 직원은 게시됨 상태의 회의록만 읽을 수 있습니다. 교회 관리자는 모든 상태의 회의록을 읽을 수 있습니다."
+
+#. Title of the Form Tour 'Church Task'
+msgid "Church Task"
+msgstr "교회 업무"
 
 #. Name of a Kanban board for Cit Task
 msgid "Church Tasks"
@@ -11214,7 +11536,7 @@ msgstr "행사 필요 봉사 인원"
 
 #. Name of a DocType
 msgid "Cit Event Type"
-msgstr "생애 기록 유형"
+msgstr "행사 유형"
 
 #. Name of a DocType
 msgid "Cit Expense"
@@ -12091,12 +12413,20 @@ msgstr "문의 페이지: {0}"
 msgid "Contact us"
 msgstr "문의하기"
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "Contacts for coordinating support and updates. Mark one as primary, since that is the address the church emails."
+msgstr "후원과 소식을 조율하는 연락처입니다. 교회가 이메일을 보내는 주소이므로 하나를 대표로 표시하십시오."
+
 #. Label of the content (Text Editor) field in DocType 'Cit Letter'
 #. Label of the content (Text Editor) field in DocType 'Cit Slide'
 #. Label of the content (Small Text) field in DocType 'Cit Prayer'
 #. Label of the content (Text Editor) field in DocType 'Cit Sermon Handout'
 msgid "Content"
 msgstr "내용"
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Context the caregiver should have before the first visit."
+msgstr "첫 방문 전에 돌봄 담당자가 알아야 할 배경입니다."
 
 msgid "Continue to Desk"
 msgstr "데스크로 계속"
@@ -12122,6 +12452,10 @@ msgstr "이 사역의 반복 행사를 만드는 행사 템플릿(auto_repeat=1)
 
 msgid "Copied"
 msgstr "복사됨"
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "Copied from Bulletin Settings when you picked the Event. Untick one to drop that section from this bulletin only. The Sermon Handout Insert, for instance, is the handout of any Sermon on the event's schedule."
+msgstr "행사를 선택할 때 주보 설정에서 복사된 값입니다. 체크를 해제하면 이 주보에서만 해당 섹션이 빠집니다. 예를 들어 설교 노트 속지는 행사 순서에 있는 설교의 설교 노트입니다."
 
 #. Description of the 'Person Email' (Data) field in DocType 'Cit Donation'
 msgid "Copied from the giver's primary email when the Collection is saved."
@@ -12219,6 +12553,10 @@ msgstr "{0}의 개인 정보를 삭제할 수 없습니다"
 msgid "Could not start payment. Please try again."
 msgstr "결제를 시작할 수 없습니다. 다시 시도하십시오."
 
+#. Title of the Form Tour 'Counseling Case'
+msgid "Counseling Case"
+msgstr "상담 사례"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Counseling Cases"
@@ -12235,6 +12573,10 @@ msgstr "상담자"
 
 msgid "Count"
 msgstr "개수"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "Count Verification"
+msgstr "계수 확인"
 
 #. Description of the 'Include Branch Churches' (Check) field in DocType 'Cit
 #. Budget'
@@ -12267,6 +12609,10 @@ msgstr "법원 명령"
 #. Label of the cover_image (Attach Image) field in DocType 'Cit Bulletin'
 msgid "Cover Image"
 msgstr "표지 이미지"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Cover image shown on the website series listing."
+msgstr "웹사이트의 시리즈 목록에 표시되는 표지 이미지입니다."
 
 msgid "Cover the processing fee"
 msgstr "결제 수수료 부담"
@@ -12514,6 +12860,10 @@ msgstr "행사 날짜부터 생일과 결혼기념일을 찾을 일수입니다.
 msgid "Db"
 msgstr "Db"
 
+#. Title of a step in the Form Tour 'Church Task'
+msgid "Deadline"
+msgstr "마감 기한"
+
 msgid "Debit"
 msgstr "차변"
 
@@ -12587,6 +12937,10 @@ msgstr "기본 기금"
 msgid "Default Key"
 msgstr "기본 키"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Default Outgoing"
+msgstr "Default Outgoing"
+
 #. Label of the section_break_sections (Section Break) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Default Sections"
@@ -12594,6 +12948,10 @@ msgstr "기본 섹션"
 
 msgid "Default Translation"
 msgstr "기본 번역본"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Default speaker for the series; individual sermons can still override it."
+msgstr "시리즈의 기본 설교자입니다. 개별 설교에서 바꿀 수 있습니다."
 
 #. Label of the column_break_defaults (Column Break) field in DocType 'Cit
 #. Group Type'
@@ -12608,6 +12966,10 @@ msgstr "기본값은 주보 설정에서 가져옵니다. 인쇄할 내용이 �
 #. Description of a DocType
 msgid "Defaults for new Bulletins: which sections start switched on, which church roles are printed, and how the automatic sections pick their content."
 msgstr "새 주보의 기본값으로, 처음에 켜 둘 섹션, 인쇄할 교회 직책, 자동 섹션이 내용을 고르는 방법을 정합니다."
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Defaults to now. Backdate it to record a past offering so it lands in the correct reporting period.<br><br><b>The Date is prefilled with the current time; adjust it if needed, then continue.</b>"
+msgstr "기본값은 현재 시각입니다. 지난 헌금을 기록할 때는 날짜를 앞당겨 올바른 보고 기간에 반영되게 하십시오.<br><br><b>날짜에는 현재 시각이 미리 입력되어 있습니다. 필요하면 조정한 다음 계속하십시오.</b>"
 
 #. Subtitle of the Module Onboarding 'Foundations'
 msgid "Define your church record and what it believes."
@@ -12867,6 +13229,10 @@ msgstr "도움말 문서"
 msgid "Does not repeat"
 msgstr "반복 안 함"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Domain Name"
+msgstr "Domain Name"
+
 #. Description of the Onboarding Step 'Church Manager'
 msgid ""
 "Don't use the Administrator user for daily work. Keep it for setup and repairs, and make a separate user for each leader or staff member.\n"
@@ -12973,6 +13339,10 @@ msgstr "AI로 초안 작성"
 msgid "Draft with AI does not work on this field."
 msgstr "이 필드에서는 AI로 초안 작성을 사용할 수 없습니다."
 
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Draft, Reviewed, Approved, then Published. Publishing notifies your Church Managers, so leave it in Draft until the wording is settled."
+msgstr "초안, 검토됨, 승인됨, 게시됨 순입니다. 게시하면 교회 관리자에게 알림이 가므로, 문구가 확정될 때까지는 초안으로 두십시오."
+
 #, python-brace-format
 msgid "Drafted with AI help ({0})."
 msgstr "AI의 도움으로 초안을 작성했습니다({0})."
@@ -13036,6 +13406,10 @@ msgstr "E"
 msgid "Each AI model in Flow has a <b>Privacy Label</b> that a System Manager sets from the terms of its provider (see Choose an AI provider for Flow). Churchit uses the label to decide which records may go to that model. From least to most private: Unknown, May train, No training, Zero retention, Local."
 msgstr "Flow의 각 AI 모델에는 시스템 관리자가 제공업체의 약관에 따라 설정하는 <b>개인정보 라벨</b>이 있습니다('Flow의 AI 제공업체 선택' 참조). Churchit은 이 라벨로 어떤 기록을 그 모델에 보낼 수 있는지 결정합니다. 보호 수준이 가장 낮은 것부터 가장 높은 것 순서로: 알 수 없음, 학습 가능, 학습 안 함, 보관 안 함, 로컬."
 
+#. Description of a step in the Form Tour 'Prayer'
+msgid "Each Prayer logs one person's prayer. Link the Person praying.<br><br><b>Select the Person to continue.</b>"
+msgstr "기도 하나는 한 사람의 기도를 기록합니다. 기도하는 교인을 연결하십시오.<br><br><b>계속하려면 교인을 선택하십시오.</b>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "Each Prayer that names a prayer request adds one to that request's prayed count. A Prayer's title is the person's name and the day, such as James Wilson, Sunday, November 15, 2026. A person's prayer requests and Prayers show on the Connections tab of their Person form."
 msgstr "기도 요청을 지정한 기도는 그 요청의 기도 횟수에 1을 더합니다. 기도의 제목은 교인 이름과 날짜로 정해집니다. 예: James Wilson, 2026년 11월 15일 일요일. 교인의 기도 요청과 기도는 교인 양식의 연결 탭에 표시됩니다."
@@ -13056,6 +13430,10 @@ msgstr "각 답변은 질문을 물었던 그대로 보관하므로, 나중에 �
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Each approver gets a To Do for every Requested booking, showing the room, the purpose and the time. The approver opens the booking and clicks <b>Actions</b>, then <b>Approve</b> or <b>Deny</b>. The To Dos then close, and the person who made the booking gets an email with the decision and a link to the booking. If a staff member booked the room for someone else, the email goes to the staff member, not the Requester."
 msgstr "각 승인자는 요청됨 상태의 예약마다 장소, 목적, 시간이 담긴 할 일을 받습니다. 승인자는 예약을 열고 <b>작업</b>을 클릭한 다음 <b>승인</b> 또는 <b>거부</b>를 클릭합니다. 그러면 할 일이 닫히고, 예약을 만든 사람은 결정 내용과 예약 링크가 담긴 이메일을 받습니다. 직원이 다른 사람을 위해 장소를 예약한 경우에는 요청자가 아니라 그 직원이 이 이메일을 받습니다."
+
+#. Description of a step in the Form Tour 'Sermon Handout'
+msgid "Each blank is sized to the phrase you bracketed, so <code>[grace]</code> prints a short rule and a bracketed sentence prints a long one. Everything outside brackets prints as written."
+msgstr "각 빈칸의 크기는 대괄호로 묶은 문구에 맞춰지므로, <code>[은혜]</code>는 짧은 밑줄로, 대괄호로 묶은 문장은 긴 밑줄로 인쇄됩니다. 대괄호 밖의 내용은 쓴 그대로 인쇄됩니다."
 
 #. Description of the 'Show on the Cards' (Section Break) field in DocType 'Cit
 #. Contact Verification'
@@ -13256,6 +13634,10 @@ msgstr "이메일 계정"
 msgid "Email Address"
 msgstr "이메일 주소"
 
+#. Title of a step in the Form Tour 'Missionary Agency'
+msgid "Email Addresses"
+msgstr "이메일 주소"
+
 #. Label of the remind_planned_visits (Check) field in DocType 'Cit People
 #. Settings'
 msgid "Email Before a Planned Visit"
@@ -13394,6 +13776,10 @@ msgstr "비상 연락처 이름"
 msgid "Emergency Contact Phone"
 msgstr "비상 연락처 전화번호"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Enable Incoming"
+msgstr "Enable Incoming"
+
 #. Label of the enable_multi_church (Check) field in DocType 'Cit Features'
 msgid "Enable Multi-Church"
 msgstr "다중 교회 사용"
@@ -13402,10 +13788,26 @@ msgstr "다중 교회 사용"
 msgid "Enable Online Giving"
 msgstr "온라인 헌금 사용"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Enable Outgoing"
+msgstr "Enable Outgoing"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Enable to expose Sign-Up Items so members can claim slots or bring items for this event from the portal."
+msgstr "켜면 신청 물품이 공개되어, 교인이 포털에서 이 행사의 자리를 맡거나 물품을 가져오겠다고 신청할 수 있습니다."
+
 #. Label of the enabled (Check) field in DocType 'Cit Push Settings'
 #. Label of the enabled (Check) field in DocType 'Cit Website Page Switch'
 msgid "Enabled"
 msgstr "사용"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Encrypt the incoming connection. Leave <strong>checked</strong> in almost all cases, since modern providers require it."
+msgstr "수신 연결을 암호화합니다. 최신 제공업체는 이를 요구하므로 거의 모든 경우에 <strong>체크한 상태</strong>로 두십시오."
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Encrypt the outgoing connection with STARTTLS (modern default). Leave <strong>checked</strong> unless your provider explicitly says otherwise."
+msgstr "STARTTLS(최신 기본 방식)로 발신 연결을 암호화합니다. 제공업체가 달리 명시하지 않는 한 <strong>체크한 상태</strong>로 두십시오."
 
 #. Label of the end (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the end_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -13431,6 +13833,10 @@ msgstr "종료일은 시작일보다 앞설 수 없습니다."
 #. Label of the end_time (Time) field in DocType 'Cit Event'
 msgid "End Time"
 msgstr "종료 시간"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "End must be after Start. The clash check compares these two times, so a booking that starts exactly when another ends is fine."
+msgstr "종료는 시작보다 뒤여야 합니다. 겹침 검사는 이 두 시간을 비교하므로, 다른 예약이 끝나는 바로 그 시각에 시작하는 예약은 괜찮습니다."
 
 msgid "End time must be after start time."
 msgstr "종료 시간은 시작 시간보다 뒤여야 합니다."
@@ -13469,10 +13875,22 @@ msgstr "작정할 금액을 입력하십시오."
 msgid "Enter the child's first name and birthday."
 msgstr "자녀의 이름과 생일을 입력하십시오."
 
+#. Description of a step in the Form Tour 'Collection'
+msgid "Enter the counted total here. The form compares it to the sum of donation rows and flags any Imbalance, so you can reconcile before submit.<br><br><b>Enter the Expected Total to continue.</b>"
+msgstr "계수한 총액을 여기에 입력하십시오. 양식이 헌금 행의 합계와 비교해 차액이 있으면 표시하므로, 제출하기 전에 맞춰 볼 수 있습니다.<br><br><b>계속하려면 예상 합계를 입력하십시오.</b>"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Enter the domain part of your email address, meaning everything after the <strong>@</strong>. For example, if your address is <em>pastor@gracechurch.org</em>, the domain is <em>gracechurch.org</em>. Any Email Account that uses this domain will share the server settings below."
+msgstr "이메일 주소의 도메인 부분, 즉 <strong>@</strong> 뒤의 모든 것을 입력하십시오. 예를 들어 주소가 <em>pastor@gracechurch.org</em>이면 도메인은 <em>gracechurch.org</em>입니다. 이 도메인을 사용하는 모든 이메일 계정은 아래 서버 설정을 함께 사용합니다."
+
 #. Description of the 'Expected Total' (Currency) field in DocType 'Cit
 #. Collection'
 msgid "Enter the manually calculated total here."
 msgstr "직접 계산한 합계를 여기에 입력하십시오."
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Enter the new user's email address. It's used to reset the password and to send notices."
+msgstr "새 사용자의 이메일 주소를 입력하십시오. 비밀번호 재설정과 알림 발송에 사용됩니다."
 
 msgid "Enter the translation's Free Use Bible API ID, such as BSB."
 msgstr "번역본의 Free Use Bible API ID를 입력하십시오(예: BSB)."
@@ -13585,7 +14003,7 @@ msgstr "행사 템플릿"
 #. Label of the event_type (Link) field in DocType 'Cit Event Check-In'
 #. Label of the event_type (Link) field in DocType 'Cit Life Event'
 msgid "Event Type"
-msgstr "생애 기록 유형"
+msgstr "행사 유형"
 
 #. Label of a Sidebar Item
 msgid "Event Types"
@@ -13691,6 +14109,10 @@ msgstr "이 페이지의 모든 이미지에 이미 대체 텍스트가 있습�
 msgid "Every member, on the prayer list."
 msgstr "모든 교인, 기도 목록에 표시."
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Every new Bulletin copies these switches the moment you pick its Event. Changing one here leaves bulletins you've already created exactly as they are."
+msgstr "새 주보는 행사를 선택하는 순간 이 설정을 복사합니다. 여기에서 바꿔도 이미 만든 주보는 그대로입니다."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Every page ends with a short footer. It shows the church name and founding year from the <a href=\"/desk/manual%3A-foundations\">Church</a> record, the church's phone number (or the one in <b>Contact Us Settings</b> if the church has none), the church address (which opens in OpenStreetMap), and the copyright from the <b>Footer</b> tab of Website Settings."
 msgstr "모든 페이지는 짧은 바닥글로 끝납니다. 바닥글에는 <a href=\"/desk/manual%3A-foundations\">교회</a> 기록의 교회 이름과 설립 연도, 교회 전화번호(교회 전화번호가 없으면 <b>문의하기 설정</b>의 전화번호), 교회 주소(OpenStreetMap에서 열림), 웹사이트 설정의 <b>바닥글</b> 탭에 있는 저작권 문구가 표시됩니다."
@@ -13793,6 +14215,10 @@ msgstr "지출 예산 항목"
 msgid "Expense Type"
 msgstr "지출 항목"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Expense Type controls how spending is grouped in reports and budgets, so pick the closest category to make it add up correctly.<br><br><b>Select an Expense Type to continue.</b>"
+msgstr "지출 항목은 보고서와 예산에서 지출을 묶는 기준이므로, 정확히 합산되도록 가장 가까운 분류를 고르십시오.<br><br><b>계속하려면 지출 항목을 선택하십시오.</b>"
+
 #, python-brace-format
 msgid "Expense Type {0} is listed more than once."
 msgstr "지출 항목 {0}이(가) 두 번 이상 나열되어 있습니다."
@@ -13856,6 +14282,10 @@ msgstr "만료됨"
 #. Label of the expires_on (Date) field in DocType 'Cit Background Check'
 msgid "Expires On"
 msgstr "만료일"
+
+#. Title of a step in the Form Tour 'Background Check'
+msgid "Expiry"
+msgstr "만료"
 
 msgid "Explain"
 msgstr "해설"
@@ -13973,6 +14403,10 @@ msgstr "가족 정보"
 msgid "Family to Keep"
 msgstr "유지할 가족"
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "FavIcon"
+msgstr "FavIcon"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Features that don't send a church record, such as Describe People or Draft with AI on text that you typed, leave no row. Flow chats and outside AI apps aren't in this report."
 msgstr "교회 기록을 보내지 않는 기능은 행을 남기지 않습니다. 예를 들어 설명으로 교인 찾기나, 직접 입력한 텍스트에 대한 AI로 초안 작성이 그렇습니다. Flow 채팅과 외부 AI 앱은 이 보고서에 포함되지 않습니다."
@@ -14048,6 +14482,10 @@ msgstr "환영 카드 작성하기"
 msgid "Fill the Last 52 Weeks"
 msgstr "최근 52주 채우기"
 
+#. Title of a step in the Form Tour 'Sermon Handout'
+msgid "Fill-In Blanks"
+msgstr "빈칸 채우기"
+
 #. Description of the 'Prayer For' (Data) field in DocType 'Cit Prayer Request'
 msgid "Filled from Prayer For, so lists and web pages show the name."
 msgstr "기도 대상에서 채워지므로, 목록과 웹 페이지에 이름이 표시됩니다."
@@ -14065,6 +14503,10 @@ msgstr "지도 주소가 설정되어 있으면 그 주소에서 채워집니다
 #. Check'
 msgid "Filled in from the check type's validity when left blank."
 msgstr "비워 두면 조회 유형의 유효 기간으로 채워집니다."
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Filled in from the person's current Care Assignment on save. Change it to hand the request to someone else. If the caregiver has a desk login, the request goes on their To Do list and they get a notice."
+msgstr "저장할 때 이 사람의 현재 돌봄 담당 배정에서 채워집니다. 다른 사람에게 넘기려면 바꾸십시오. 담당자에게 데스크 로그인이 있으면 요청이 ToDo 목록에 올라가고 알림을 받습니다."
 
 #. Description of the 'Notification Address' (Data) field in DocType 'Cit Email
 #. Address'
@@ -14283,6 +14725,10 @@ msgstr "Flow 트리거"
 msgid "Fm"
 msgstr "Fm"
 
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Follow-Up"
+msgstr "후속 조치"
+
 #. Label of the follow_up_needed (Check) field in DocType 'Cit Visitation Log'
 msgid "Follow-Up Needed"
 msgstr "후속 조치 필요"
@@ -14492,6 +14938,10 @@ msgstr "Free Use Bible API ID"
 #. Translation'
 msgid "Free Use Bible API downloads a free text for you. If a translation's text isn't free, such as the NIV, choose User Import and attach a copy your church is licensed to use."
 msgstr "Free Use Bible API는 무료 본문을 자동으로 다운로드합니다. NIV처럼 본문이 무료가 아닌 번역본은 직접 가져오기를 선택하고, 교회가 사용 허가를 받은 사본을 첨부하십시오."
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "Free Use Bible API downloads a free text for you: enter its id from the linked list, such as BSB or eng_kjv. If a translation isn't free, such as the NIV, choose User Import."
+msgstr "Free Use Bible API는 무료 본문을 내려받아 줍니다. 연결된 목록에서 BSB나 eng_kjv 같은 ID를 입력하십시오. NIV처럼 무료가 아닌 번역본은 직접 가져오기를 선택하십시오."
 
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Sign-Up Discount'
 msgid "Freely Given"
@@ -15035,6 +15485,10 @@ msgstr "그룹 역할"
 msgid "Group Statements By"
 msgstr "내역서 묶음 기준"
 
+#. Title of a step in the Form Tour 'Group'
+msgid "Group Status"
+msgstr "그룹 상태"
+
 #. Label of a Sidebar Item
 msgid "Group Statuses"
 msgstr "그룹 상태"
@@ -15062,6 +15516,14 @@ msgstr "그룹은 필수입니다."
 
 msgid "Group not found."
 msgstr "그룹을 찾을 수 없습니다."
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Group the sermon under a Series so it lists together on the website and archive."
+msgstr "설교를 시리즈로 묶으면 웹사이트와 보관함에 함께 나열됩니다."
+
+#. Title of a step in the Form Tour 'Location'
+msgid "Group vs. Place"
+msgstr "그룹과 실제 장소"
 
 #, python-brace-format
 msgid "Group {0} belongs to another church."
@@ -15092,6 +15554,10 @@ msgstr "그룹은 사역, 반, 포털에 표시되는 신청을 위해 사람들
 #. Name of a role
 msgid "Guest"
 msgstr "게스트"
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Guest Giving"
+msgstr "게스트 헌금"
 
 #. Description of the 'Kind' (Select) field in DocType 'Cit Event Check-In'
 msgid "Guest is a visitor added at the station. Volunteer is someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
@@ -15217,6 +15683,10 @@ msgstr "단어 더 숨기기"
 msgid "Hide the schedule"
 msgstr "순서 숨기기"
 
+#. Title of a step in the Form Tour 'Location'
+msgid "Hierarchy"
+msgstr "계층 구조"
+
 #. Option for the 'Priority' (Select) field in DocType 'Cit Task'
 #. Option for the 'Urgency' (Select) field in DocType 'Cit Care Request'
 msgid "High"
@@ -15314,6 +15784,14 @@ msgstr "호스팅 AI는 읽은 내용을 다른 회사로 보냅니다"
 msgid "Hosted apps (Claude, ChatGPT, Gemini) connect to your site from the internet, so a site on a private network cannot use them."
 msgstr "호스팅 앱(Claude, ChatGPT, Gemini)은 인터넷에서 사이트에 연결하므로, 사설 네트워크에 있는 사이트는 이 앱을 사용할 수 없습니다."
 
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Hostname of your <strong>incoming</strong> mail server, meaning the server you fetch messages from. Examples: <code>imap.gmail.com</code>, <code>outlook.office365.com</code>, <code>mail.gracechurch.org</code>. Your email provider's help docs list this; search “IMAP settings”."
+msgstr "<strong>수신</strong> 메일 서버, 즉 메시지를 가져오는 서버의 호스트 이름입니다. 예: <code>imap.gmail.com</code>, <code>outlook.office365.com</code>, <code>mail.gracechurch.org</code>. 이메일 제공업체의 도움말에 나와 있으며, “IMAP settings”를 검색하십시오."
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Hostname of your <strong>outgoing</strong> mail server, meaning where this site sends messages from. Examples: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Search your provider's docs for “SMTP settings”."
+msgstr "<strong>발신</strong> 메일 서버, 즉 이 사이트가 메시지를 보내는 곳의 호스트 이름입니다. 예: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. 제공업체의 문서에서 “SMTP settings”를 검색하십시오."
+
 msgid "Hours"
 msgstr "시간"
 
@@ -15387,6 +15865,10 @@ msgstr "방법"
 #. Label of a field in the connection-card Web Form
 msgid "How Did You Hear About Us?"
 msgstr "저희 교회를 어떻게 알게 되셨습니까?"
+
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "How Tags Print"
+msgstr "이름표 인쇄 방식"
 
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
 msgid "How They Heard"
@@ -15558,6 +16040,10 @@ msgstr "포털 메뉴에 <b>장소 예약</b>이 없으면 <b>포털 설정</b>�
 msgid "If Churchit can't tell, for example for a nephew under 18 or a member with no birth date, it leaves the role blank for you to set by hand. It never changes a role that someone set. If you link a spouse after the family has a Primary Contact, check the spouse's role. Churchit may have set Other Adult, in which case set Adult by hand. The role also sets the person's Life Stage."
 msgstr "18세 미만의 조카나 생년월일이 없는 구성원처럼 Churchit이 판단할 수 없으면 역할을 비워 두므로 직접 설정하십시오. Churchit은 누군가 설정한 역할을 절대 바꾸지 않습니다. 가족에 대표 연락인이 정해진 후에 배우자를 연결하면 배우자의 역할을 확인하십시오. Churchit이 기타 성인으로 설정했을 수 있으므로 직접 성인으로 설정하십시오. 역할은 교인의 생애 단계도 정합니다."
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
+msgstr "같은 장소의 다른 예약과 겹치면, 둘 다 장소 함께 사용 가능이 체크되어 있거나 그래도 요청을 체크하지 않는 한 저장되지 않습니다. 장소에서 질문을 하는 경우 대화 상자에 질문이 열리고 답은 <b>답변</b>에 보관됩니다.<br><br><b>계속하려면 장소를 선택하십시오.</b>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "<b>법적 명칭</b>, <b>납세자 번호</b>, <b>기본 성경 번역본</b> 또는 <b>웹사이트</b>를 비워 둔 지교회는 상위 교회의 값을 사용합니다. 본교회가 영수증을 발행하는 등록된 비영리 단체라면 지교회의 법적 명칭과 납세자 번호를 비워 두십시오. 지교회가 인쇄하는 모든 것의 이름, 주소, 연락처 줄은 항상 그 지교회의 것입니다."
@@ -15578,6 +16064,10 @@ msgstr "실패한 요청은 웹훅 요청 로그에 보관됩니다."
 msgid "If a room doesn't require approval, a new booking is <b>Approved</b> at once. If <b>Requires Approval</b> is ticked on the room, a new booking is <b>Requested</b> until an approver decides. When one of the room's approvers makes the booking, it's approved at once."
 msgstr "승인이 필요 없는 장소에서는 새 예약이 바로 <b>승인됨</b>이 됩니다. <b>승인 필요</b>가 체크된 장소에서는 승인자가 결정할 때까지 새 예약이 <b>요청됨</b> 상태입니다. 그 장소의 승인자가 만든 예약은 바로 승인됩니다."
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "If a room needs no approval, a new booking is saved as Approved outright, so <b>Requested</b> always means waiting on an approver of the room, who gets a ToDo. Only an approver can move it to Approved. <b>Blocked</b> keeps the room free and refuses every request at that time; only an approver can block a time. <b>Conflict</b> is a booking that clashes and waits for an approver to choose."
+msgstr "승인이 필요 없는 장소는 새 예약이 바로 승인됨으로 저장되므로, <b>요청됨</b>은 항상 장소 승인자의 처리를 기다린다는 뜻이며 승인자에게 ToDo가 갑니다. 승인자만 승인됨으로 바꿀 수 있습니다. <b>차단됨</b>은 장소를 비워 두고 그 시간의 모든 요청을 거부하며, 승인자만 시간을 차단할 수 있습니다. <b>충돌</b>은 겹치는 예약으로, 승인자가 선택할 때까지 기다립니다."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If a saved expense would take its fund below zero, it shows an orange note with the balance the fund would have, so whoever submits it sees that first. To undo an expense, cancel it."
 msgstr "지출로 인해 기금이 0 아래로 내려가게 되면, 저장된 지출에 기금이 갖게 될 잔액과 함께 주황색 안내가 표시되므로 제출하는 사람이 먼저 확인할 수 있습니다. 지출을 되돌리려면 취소하십시오."
@@ -15589,6 +16079,10 @@ msgstr "NIV, ESV, NLT처럼 저작권이 있는 번역본을 쓰려면 교회가
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "If an event has a price and isn't freely given, choose a <b>Sign-Up Fund</b> on the Registration tab. The fund must belong to the church of the event, or be shared."
 msgstr "행사에 가격이 있고 거저 주어라 옵션이 아닌 경우, 신청 탭에서 <b>신청 기금</b>을 선택하십시오. 기금은 행사의 교회에 속하거나 공유된 기금이어야 합니다."
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "If blank, it fills in from the check type's <b>Valid For (Years)</b> once Completed On is set. A type set to 0 years never expires. A daily job changes a Cleared check to Expired on the day it lapses, so nobody has to watch the list."
+msgstr "비워 두면 완료일이 설정될 때 조회 유형의 <b>유효 기간(년)</b>으로 채워집니다. 0년으로 설정한 유형은 만료되지 않습니다. 매일 실행되는 작업이 만료일에 통과된 조회를 만료됨으로 바꾸므로, 누군가 목록을 지켜볼 필요가 없습니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If no other app needs to add itself, untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>."
@@ -15735,6 +16229,10 @@ msgstr ""
 msgid "If you still need the room, tick <b>Request Anyway</b> in the <b>If the Room Is Taken</b> section and save. The booking gets the status <b>Conflict</b>, and each approver gets a To Do. A Conflict booking doesn't stop other people from booking the room. To settle it, the approver opens the booking and clicks <b>Actions</b>, then one of these:"
 msgstr "그래도 장소가 필요하면 <b>장소가 이미 예약된 경우</b> 섹션에서 <b>그래도 요청</b>을 체크하고 저장하십시오. 예약은 <b>충돌</b> 상태가 되고, 각 승인자에게 할 일이 생깁니다. 충돌 상태의 예약은 다른 사람이 그 장소를 예약하는 것을 막지 않습니다. 승인자는 예약을 열고 <b>작업</b>을 클릭한 다음, 다음 중 하나를 클릭합니다:"
 
+#. Description of a step in the Form Tour 'Vendor'
+msgid "If you stop using a vendor, untick this rather than deleting it. Past Expenses keep their link and reports stay correct."
+msgstr "거래처를 더 이상 이용하지 않으면 삭제하지 말고 이 체크를 해제하십시오. 지난 지출의 연결이 유지되고 보고서가 정확하게 남습니다."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "If you untick Publish, the recordings become private again. Don't publish a sermon if its recordings must stay private."
 msgstr "게시 체크를 해제하면 녹음은 다시 비공개가 됩니다. 녹음이 비공개로 남아야 하는 설교는 게시하지 마십시오."
@@ -15750,6 +16248,10 @@ msgstr "장소를 예약할 때마다 손님 수나 음향 필요 여부 같은 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If your church made its own copy of the Donation Acknowledgment notification, set its Condition to doc.donations and not doc.import_batch before you submit imported collections. Otherwise each giver will get an email for each old gift."
 msgstr "교회에서 Donation Acknowledgment 알림의 자체 사본을 만들었다면, 가져온 헌금 집계를 제출하기 전에 그 사본의 조건을 doc.donations and not doc.import_batch로 설정하십시오. 그렇지 않으면 헌금자가 이전 헌금마다 이메일을 한 통씩 받습니다."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "If your provider is in the list, pick it here (e.g. <b>GMail</b> for Gmail and Google Workspace) and the server settings on the <b>Outgoing</b> tab fill in for you. For any other provider, leave this empty and type the server settings on the <b>Outgoing</b> tab. If a System Manager has set up an Email Domain for your address, leave this empty and pick it under <b>Domain</b> instead."
+msgstr "제공업체가 목록에 있으면 여기에서 선택하십시오(예: Gmail과 Google Workspace는 <b>GMail</b>). 그러면 <b>Outgoing</b> 탭의 서버 설정이 자동으로 채워집니다. 그 밖의 제공업체는 비워 두고 <b>Outgoing</b> 탭에 서버 설정을 입력하십시오. 시스템 관리자가 해당 주소의 Email Domain을 설정했다면, 비워 두고 <b>Domain</b>에서 선택하십시오."
 
 #. Label of the image (Attach Image) field in DocType 'Cit Church'
 #. Label of the image (Attach Image) field in DocType 'Cit Asset'
@@ -15819,6 +16321,10 @@ msgstr "그리스도 안에서,"
 msgid "In Google Calendar, add the copied link under Other calendars, From URL. Anyone with the link can see where you serve."
 msgstr "Google 캘린더에서 다른 캘린더, URL로 추가를 선택한 다음 복사한 링크를 넣으십시오. 링크가 있는 사람은 누구나 내가 섬기는 곳을 볼 수 있습니다."
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "In Listing and Expiry, set an End Date to take the request off the prayer lists after a season of prayer."
+msgstr "목록 게시 및 만료에서 종료일을 설정하면, 기도 기간이 지난 뒤 요청이 기도 목록에서 내려갑니다."
+
 #. Option for the 'Preferred Contact' (Select) field in DocType 'Cit Care
 #. Request'
 #. Option for the 'Contact' (Select) field in DocType 'Cit Person Note'
@@ -15842,6 +16348,10 @@ msgstr "교인을 선택하는 필드에는 이름, 별명, 전화번호(네 자
 #, python-brace-format
 msgid "In at {0}"
 msgstr "{0}에 체크인함"
+
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "In inches. Both must be above zero or the record won't save. Match the stock actually loaded, or tags will print clipped."
+msgstr "단위는 인치입니다. 둘 다 0보다 커야 저장됩니다. 실제로 넣은 용지에 맞추지 않으면 이름표가 잘려 인쇄됩니다."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "In other countries, and with other providers, read the provider's rules. When someone replies STOP, the provider blocks every later text to that number until they reply START."
@@ -15912,6 +16422,10 @@ msgstr "비활성 시작일"
 msgid "Inactive Threshold (Days)"
 msgstr "비활성 기준(일)"
 
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Inactive ministries are kept for history but hidden from active rosters and pickers.<br><br><b>Set the Status to continue.</b>"
+msgstr "비활성 사역은 기록을 위해 보관되지만 활성 명단과 선택 목록에서는 숨겨집니다.<br><br><b>계속하려면 상태를 설정하십시오.</b>"
+
 #. Description of the 'Status' (Link) field in DocType 'Cit Missionary'
 msgid "Inactive ones are left off the website, directory and Missionary of the Week."
 msgstr "비활성 선교사는 웹사이트, 요람, 이 주의 선교사에서 빠집니다."
@@ -15953,6 +16467,18 @@ msgstr "수입"
 msgid "Income Statement"
 msgstr "수입 지출 보고서"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Incoming Port"
+msgstr "Incoming Port"
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Incoming Server"
+msgstr "Incoming Server"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "Individual Gifts"
+msgstr "개별 헌금"
+
 msgid "Install"
 msgstr "설치"
 
@@ -15980,6 +16506,10 @@ msgstr "정수"
 msgid "Intake"
 msgstr "접수"
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Intake, Active, then Closed, or Referred if the case passes to someone outside the church. Set the End Date at the same time."
+msgstr "접수, 활성, 종결 순이며, 교회 밖의 사람에게 넘기면 의뢰됨입니다. 종료일도 함께 설정하십시오."
+
 #. Label of the interest (Data) field in DocType 'Cit Connection Card Interest'
 #. Label of the interest (Link) field in DocType 'Cit Connection Card Interest
 #. Row'
@@ -15993,6 +16523,10 @@ msgstr "관심사: {0}"
 
 msgid "Internal"
 msgstr "내부용"
+
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Introduction"
+msgstr "Introduction"
 
 msgid "Invalid Email"
 msgstr "잘못된 이메일"
@@ -16218,6 +16752,10 @@ msgstr "키"
 msgid "Key Reports"
 msgstr "주요 보고서"
 
+#. Title of a step in the Form Tour 'Song'
+msgid "Key and Tempo"
+msgstr "키와 빠르기"
+
 #, python-brace-format
 msgid "Key of {0}"
 msgstr "{0}의 키"
@@ -16253,6 +16791,10 @@ msgstr "라벨 설정자"
 msgid "Label Set On"
 msgstr "라벨 설정일"
 
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "Label Size"
+msgstr "라벨 크기"
+
 #. Label of the label_width (Float) field in DocType 'Cit Check In Printer'
 #. Label of the label_width (Float) field in DocType 'Cit Check-In Settings'
 msgid "Label Width (in)"
@@ -16265,6 +16807,10 @@ msgstr "라벨 너비와 높이는 0보다 커야 합니다."
 #. Settings'
 msgid "Label width in inches. Common name tag labels are 4 x 2 in (Zebra) and 2.25 x 1.25 in (Dymo)."
 msgstr "라벨 너비(인치)입니다. 일반적인 이름표 라벨은 4 x 2인치(Zebra)와 2.25 x 1.25인치(Dymo)입니다."
+
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Landing Page"
+msgstr "Landing Page"
 
 #. Label of the language (Data) field in DocType 'Cit Bible Translation'
 msgid "Language"
@@ -16477,6 +17023,10 @@ msgstr "사이트 통화를 사용하려면 비워 두십시오."
 msgid "Leave group"
 msgstr "그룹 나가기"
 
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Leave it empty for an open-ended assignment. When care passes to someone else, end this row and add a new one instead of editing it, so you keep the history."
+msgstr "종료일 없는 배정은 비워 두십시오. 돌봄이 다른 사람에게 넘어가면 이 행을 고치지 말고 종료한 다음 새 행을 추가하여 이력을 남기십시오."
+
 #. Description of the 'Church' (Link) field in DocType 'Cit AI Reviewer'
 msgid "Leave it empty on a site with one church."
 msgstr "교회가 하나뿐인 사이트에서는 비워 두십시오."
@@ -16487,6 +17037,10 @@ msgstr "교회 AI 기능에서 나를 제외"
 #. Description of a field in the update-your-details Web Form
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "교인 요람, 인쇄된 교회 요람, 주보의 생일 및 결혼기념일에서 저를 제외합니다."
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Leave this <strong>checked</strong> for IMAP (recommended) so that read/unread state and folders stay in sync between this site and your other mail apps. Uncheck only if your provider supports just POP3."
+msgstr "IMAP(권장)을 쓰려면 <strong>체크한 상태</strong>로 두십시오. 그러면 읽음/안 읽음 상태와 폴더가 이 사이트와 다른 메일 앱 사이에서 동기화됩니다. 제공업체가 POP3만 지원할 때만 체크를 해제하십시오."
 
 #. Description of the 'Link Only' (Check) field in DocType 'Cit Event'
 msgid "Leave this event off the calendar, the feed and the home page. People with its link can still open it. Event names are a counter, so someone could guess the link. Don't use this to hide private events."
@@ -16562,6 +17116,10 @@ msgstr "워크플로가 할 수 없는 시작 조건 또는 작업 {0}개를 뺐
 msgid "Left out: {0}"
 msgstr "제외됨: {0}"
 
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Left unticked, the page shows the address on the Church record, so you only have one to keep right. Tick it only if enquiries go somewhere else, such as a post box or an office away from the building."
+msgstr "체크하지 않으면 페이지에 교회 기록의 주소가 표시되므로, 주소를 한 곳만 정확히 관리하면 됩니다. 우편함이나 건물과 떨어진 사무실처럼 문의가 다른 곳으로 가야 할 때만 체크하십시오."
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Donation'
 msgid "Legacy ID"
 msgstr "이전 시스템 ID"
@@ -16588,6 +17146,10 @@ msgstr "로그인하지 않은 사람도 공개 신청하기 페이지에서 신
 #. Gateway'
 msgid "Let the giver add the processing fee to the gift."
 msgstr "헌금자가 결제 수수료를 헌금에 더할 수 있게 합니다."
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Let visitors give without logging in. When off, givers must sign in so each gift links to their Person record."
+msgstr "방문자가 로그인하지 않고 헌금할 수 있게 합니다. 끄면 헌금하는 사람은 로그인해야 하며, 각 헌금은 교인 기록과 연결됩니다."
 
 #. Title of the Module Onboarding 'Web Site'
 msgid "Let's Set Up Your Public Church Website."
@@ -16702,6 +17264,30 @@ msgstr "링크"
 msgid "Link Only"
 msgstr "링크 전용"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Link a Vendor to track spend per supplier over time. Optional for one-off reimbursements."
+msgstr "거래처를 연결하면 공급처별 지출을 장기간 추적할 수 있습니다. 일회성 비용 정산에는 선택 사항입니다."
+
+#. Description of a step in the Form Tour 'Church'
+msgid ""
+"Link a physical address to this church.\n"
+"It may be used on the public website."
+msgstr ""
+"이 교회의 실제 주소를 연결하십시오.\n"
+"공개 웹사이트에 사용될 수 있습니다."
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Link an Address for mapping and directions."
+msgstr "지도와 길 안내를 위해 주소를 연결하십시오."
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Link the Location so you can see all assets in a room or building at a glance."
+msgstr "위치를 연결하면 방이나 건물의 모든 자산을 한눈에 볼 수 있습니다."
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Link the records this task is about, such as a Person, a Room or an Event. Tick Done as each one is finished."
+msgstr "교인, 장소, 행사처럼 이 업무와 관련된 기록을 연결하십시오. 하나를 마칠 때마다 완료를 체크하십시오."
+
 #. Description of the 'Associations' (Table) field in DocType 'Cit Event'
 msgid "Link this event to other church documents (e.g. Ministry, Group, Sermon, etc)."
 msgstr "이 행사를 다른 교회 문서(예: 사역, 그룹, 설교 등)와 연결합니다."
@@ -16709,9 +17295,21 @@ msgstr "이 행사를 다른 교회 문서(예: 사역, 그룹, 설교 등)와 �
 msgid "Link to Request"
 msgstr "요청 링크"
 
+#. Title of a step in the Form Tour 'Collection'
+msgid "Link to a Gathering"
+msgstr "모임에 연결"
+
+#. Title of a step in the Form Tour 'Room Booking'
+msgid "Linked Event"
+msgstr "연결된 행사"
+
 #. Label of the section_break_kwag (Section Break) field in DocType 'Cit Task'
 msgid "Linked Records"
 msgstr "연결된 기록"
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Linking a Group lets ministry membership and communication flow from your existing people groups."
+msgstr "그룹을 연결하면 사역 참여와 소통이 기존의 교인 그룹을 따라갑니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Linking each collection to its Event lets you compare giving across the different kinds of service later."
@@ -16727,9 +17325,25 @@ msgstr "목록"
 msgid "List the <a href=\"/desk/manual%3A-people\">People</a> the record is about in the <b>People</b> table on the Details tab. For a family, that's the parents and the children. For an organization, it's your contact person there. To add a whole household at once, click <b>Add Family</b> under the table and pick the <a href=\"/desk/manual%3A-people\">Family</a>. Everyone in the family who isn't listed yet is added to the table. Save the form to keep them."
 msgstr "세부 정보 탭의 <b>교인</b> 표에 이 기록의 대상인 <a href=\"/desk/manual%3A-people\">교인</a>을 나열하십시오. 가족이라면 부모와 자녀이고, 단체라면 그 단체의 연락 담당자입니다. 한 가정을 한 번에 모두 추가하려면 표 아래의 <b>가족 추가</b>를 클릭하고 <a href=\"/desk/manual%3A-people\">가족</a>을 고르십시오. 아직 목록에 없는 가족 구성원이 모두 표에 추가됩니다. 저장해야 추가한 내용이 유지됩니다."
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "List the People"
+msgstr "교인 나열"
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "List the People this missionary record is about, such as a couple and their children, or the contact person at a supported organization or ministry. If someone isn't in the system, create their Person first. Add Family lists a whole household at once."
+msgstr "부부와 자녀, 또는 후원하는 단체나 사역의 담당자처럼 이 선교사 기록에 해당하는 교인을 나열하십시오. 시스템에 없는 사람은 먼저 교인을 만드십시오. 가족 추가를 사용하면 한 가구 전체를 한 번에 나열합니다."
+
 #. Description of the 'Steps' (Section Break) field in DocType 'Cit Pathway'
 msgid "List the steps in the order people usually take them. Someone can do a later step before an earlier one."
 msgstr "사람들이 보통 거치는 순서대로 단계를 나열하십시오. 나중 단계를 앞 단계보다 먼저 마칠 수도 있습니다."
+
+#. Description of a step in the Form Tour 'Room'
+msgid "List the ways this room can be set up, such as Banquet or Theatre, each with its own name. A booking can then choose one of them."
+msgstr "연회식이나 극장식처럼 이 장소를 배치할 수 있는 방식을 각각 고유한 이름으로 나열하십시오. 예약할 때 그중 하나를 고를 수 있습니다."
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "List this missionary on the public missions webpage (still honoring the Sensitive flag)."
+msgstr "이 선교사를 공개 선교 웹페이지에 나열합니다(보안 표시는 그대로 적용됩니다)."
 
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
@@ -16748,6 +17362,10 @@ msgstr "요람에 표시가 체크된 각 그룹 아래에 구성원을 나열�
 
 msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
 msgstr "이 교회의 교인을 나열하며 표지에 교회 이름이 들어갑니다. 비워 두면 볼 수 있는 모든 교회를 포함합니다."
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Lists the series on the public sermons webpage with its image and description."
+msgstr "시리즈를 이미지와 설명과 함께 공개 설교 웹페이지에 나열합니다."
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -16838,6 +17456,14 @@ msgstr "교인 상태, 교인 구분, 지출 항목, 행사 유형 같은 기준
 msgid "Low"
 msgstr "낮음"
 
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Low through Urgent. This sets the Due On date: Urgent 1 day, High 3 days, Medium 7 days, Low 14 days. If you change the urgency later, the due date moves with it."
+msgstr "낮음부터 긴급까지입니다. 이에 따라 마감일이 정해집니다. 긴급 1일, 높음 3일, 보통 7일, 낮음 14일입니다. 나중에 긴급도를 바꾸면 마감일도 함께 옮겨집니다."
+
+#. Title of a step in the Form Tour 'Song'
+msgid "Lyric Slides"
+msgstr "가사 슬라이드"
+
 #. Option for the 'Gender' (Select) field in DocType 'Cit Planning Center
 #. Import'
 msgid "M"
@@ -16894,6 +17520,10 @@ msgstr "우편 주소"
 msgid "Main"
 msgstr "기본"
 
+#. Title of a step in the Form Tour 'Belief'
+msgid "Make It Public"
+msgstr "공개하기"
+
 msgid "Make Slides from ChordPro"
 msgstr "ChordPro로 슬라이드 만들기"
 
@@ -16911,6 +17541,10 @@ msgstr "작정 헌금하기"
 
 msgid "Make it my main email"
 msgstr "기본 이메일로 사용"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Make the sermon (with its audio and notes) public on the website."
+msgstr "설교(음성과 노트 포함)를 웹사이트에 공개합니다."
 
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group'
 msgid "Make this group visible on the /groups portal page to members (and to anyone if the group is Public)."
@@ -17072,6 +17706,10 @@ msgstr "아직 응답되지 않음으로 표시했습니다."
 #, python-brace-format
 msgid "Marked {0} inactive."
 msgstr "{0}을(를) 비활성으로 표시했습니다."
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Master Switch"
+msgstr "전체 스위치"
 
 msgid "Matthew 10:8"
 msgstr "마태복음 10:8"
@@ -17291,6 +17929,10 @@ msgstr "교인은 교인 포털의 <b>작정 헌금</b> 페이지에서 작정�
 msgid "Members can see the events where they serve in the calendar on their phone or computer. On the Serving page, they click <b>Make a calendar link</b>, then <b>Subscribe</b>, or copy the link into their calendar app. The calendar keeps itself up to date. Anyone with the link can see where the member serves, so if it was shared by mistake, <b>Stop this link and make a new one</b> replaces it."
 msgstr "교인은 자신이 섬기는 행사를 휴대폰이나 컴퓨터의 캘린더에서 볼 수 있습니다. 봉사 페이지에서 <b>캘린더 링크 만들기</b>를 클릭한 다음 <b>구독</b>을 클릭하거나, 링크를 캘린더 앱에 복사합니다. 캘린더는 자동으로 최신 상태로 유지됩니다. 링크가 있는 사람은 누구나 그 교인이 어디에서 섬기는지 볼 수 있으므로, 실수로 공유한 링크는 <b>이 링크를 중지하고 새 링크 만들기</b>로 바꾸십시오."
 
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Members can submit Care Requests themselves through the portal's Care Request form, so expect their own words here rather than a tidy summary."
+msgstr "교인은 포털의 돌봄 요청 양식에서 직접 요청할 수 있으므로, 깔끔한 요약이 아니라 본인의 말이 적혀 있을 수 있습니다."
+
 #. Description of the 'Allow Self Check-In' (Check) field in DocType 'Cit Event
 #. Type'
 msgid "Members may check themselves in to Events of this type at a self check-in kiosk or with a pre check-in code."
@@ -17359,6 +18001,14 @@ msgstr "교인 구분 변경"
 msgid "Membership Types"
 msgstr "교인 구분"
 
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Membership says how this person is connected to the church: Member, Regular Attender, Visitor or Contact.\n"
+"Adding a Membership life event sets Member for you. Let's choose Visitor for now.<br><br><b>Pick a Membership to continue.</b>"
+msgstr ""
+"교인 등록은 이 사람이 교회와 어떤 관계인지 나타냅니다. 등록 교인, 출석 교인, 방문자 또는 연락처입니다.\n"
+"교인 등록 생애 기록을 추가하면 자동으로 등록 교인이 됩니다. 지금은 방문자를 선택해 봅시다.<br><br><b>계속하려면 교인 등록을 선택하십시오.</b>"
+
 msgid "Memo"
 msgstr "적요"
 
@@ -17426,8 +18076,12 @@ msgstr "메시지: {0}"
 msgid "Messages"
 msgstr "메시지"
 
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
+msgstr "문의하기 페이지에서 보낸 메시지는 이 주소로 갑니다. 한 사람의 주소가 아니라 사무실 주소처럼 누군가 읽는 메일함을 사용하십시오."
+
 msgid "Method"
-msgstr "결제 수단"
+msgstr "방식"
 
 #. Label of the middle_name (Data) field in DocType 'Cit Breeze Import'
 #. Label of the middle_name (Data) field in DocType 'Cit People Import'
@@ -17592,6 +18246,10 @@ msgstr "선교사"
 msgid "Missionary Agencies"
 msgstr "선교 단체"
 
+#. Title of the Form Tour 'Missionary Agency'
+msgid "Missionary Agency"
+msgstr "선교 단체"
+
 #. Label of a Sidebar Item
 #. Name of a report
 msgid "Missionary Letters"
@@ -17664,6 +18322,10 @@ msgstr "허용되지 않은 모델"
 
 msgid "Model check"
 msgstr "모델 점검"
+
+#. Title of a step in the Form Tour 'Church Manager'
+msgid "Module Profile"
+msgstr "Module Profile"
 
 #. Label of a Sidebar Item
 msgid "Module Settings"
@@ -17859,6 +18521,10 @@ msgstr "다른 사람 언급"
 msgid "Names the Churchit guide"
 msgstr "Churchit 안내서 포함"
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Navbar"
+msgstr "Navbar"
+
 msgid "Needed"
 msgstr "필요 인원"
 
@@ -17898,6 +18564,10 @@ msgstr "응답 필요"
 
 msgid "Negative Fund Balance"
 msgstr "기금 잔액 마이너스"
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Nest this under a parent to build a campus → building → area tree."
+msgstr "상위 항목 아래에 두어 캠퍼스 → 건물 → 구역 구조를 만드십시오."
 
 msgid "Net"
 msgstr "순액"
@@ -18336,6 +19006,10 @@ msgstr "아직 헌금 내역서가 없습니다"
 msgid "No status"
 msgstr "상태 없음"
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "No switch stops staff who paste church data into an AI tool, or AI in other apps and browser extensions. That's up to your church's own policy. On a site with Flow, the sections after the warnings choose the records that go only to local or zero retention models, suggestions on new requests and a check of the models."
+msgstr "직원이 교회 데이터를 AI 도구에 붙여 넣는 것이나, 다른 앱과 브라우저 확장 프로그램의 AI는 어떤 스위치로도 막을 수 없습니다. 이는 교회 자체의 정책에 달려 있습니다. Flow가 있는 사이트에서는 경고 뒤의 섹션에서 로컬 또는 데이터 비보존 모델로만 보낼 기록, 새 요청에 대한 제안, 모델 점검을 설정합니다."
+
 msgid "No training"
 msgstr "학습 안 함"
 
@@ -18736,6 +19410,10 @@ msgstr "행사의 예배 계획 탭에 있는 <b>필요 봉사 인원</b>에 그
 msgid "On file now: {0}"
 msgstr "현재 기록: {0}"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "On submit, this comes out of the Expense Type's fund and lowers its balance.<br><br><b>Enter the Amount to continue.</b>"
+msgstr "제출하면 이 금액이 지출 항목의 기금에서 빠져 잔액이 줄어듭니다.<br><br><b>계속하려면 금액을 입력하십시오.</b>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "On the <b>Registration</b> tab of the Event:"
 msgstr "행사의 <b>신청</b> 탭에서:"
@@ -18776,12 +19454,20 @@ msgstr "봉사 페이지에서 <b>순서 보기</b>를 누르면 교인이 섬�
 msgid "On the Support tab, record the <b>Support Amount</b>, the <b>Support Frequency</b>, the <b>Support Start Date</b> and the <b>Support End Date</b>. The end date can't be before the start date. After the Support End Date, the bulletin no longer picks the missionary as the Missionary of the Week, but the website still shows them until you set the status to Inactive."
 msgstr "후원 탭에 <b>후원 금액</b>, <b>후원 주기</b>, <b>후원 시작일</b>, <b>후원 종료일</b>을 기록하십시오. 종료일은 시작일보다 앞설 수 없습니다. 후원 종료일이 지나면 주보는 더 이상 이 선교사를 이 주의 선교사로 고르지 않습니다. 웹사이트에는 상태를 비활성으로 바꿀 때까지 계속 표시됩니다."
 
+#. Description of a step in the Form Tour 'Missionary'
+msgid "On the Support tab: the amount the church gives each period. Pair it with Support Frequency. With an amount set, Auto-create Expenses makes a draft Expense each period for staff to review."
+msgstr "후원 탭에서 교회가 기간마다 후원하는 금액입니다. 후원 주기와 함께 설정하십시오. 금액이 있으면 지출 자동 생성이 기간마다 직원이 검토할 초안 지출을 만듭니다."
+
 msgid "On this site, turning AI on starts Flow, Frappe's AI agents, at once. People with the Flow User role, and System Managers, can chat with AI agents in the desk. A chat works with the person's own permissions and sends what it reads to the AI model that a System Manager added in Flow. Each Flow trigger that is on can start chats, and those chats approve their own changes."
 msgstr "이 사이트에서 AI를 켜면 Frappe의 AI 에이전트인 Flow가 즉시 시작됩니다. Flow User 역할이 있는 사람과 시스템 관리자는 데스크에서 AI 에이전트와 채팅할 수 있습니다. 채팅은 해당 사람 자신의 권한으로 작동하며, 읽은 내용을 시스템 관리자가 Flow에 추가한 AI 모델로 보냅니다. 켜져 있는 각 Flow 트리거는 채팅을 시작할 수 있으며, 그런 채팅은 자기 변경을 스스로 승인합니다."
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "Once a request is Answered, Archived, Closed, not approved or past its End Date, members other than the person who asked can't open it or pray for it, even from a link in an old email."
 msgstr "요청이 응답됨, 보관됨, 종결 상태가 되거나, 승인되지 않았거나, 종료일이 지나면, 요청한 사람이 아닌 교인은 그 요청을 열거나 그 요청을 위해 기도할 수 없습니다. 오래된 이메일의 링크로도 마찬가지입니다."
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "Once the list is filled, edit it freely. If you add a request marked private, it won't save, since those are never printed."
+msgstr "목록이 채워지면 자유롭게 편집하십시오. 비공개로 표시된 요청을 추가하면 저장되지 않습니다. 비공개 요청은 인쇄하지 않기 때문입니다."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Once your church's Default Bible Translation has its text, verses print with their words. Until then, only the reference prints. A section with nothing to print is left out."
@@ -18830,6 +19516,10 @@ msgstr "헌금 집계 안의 헌금 하나: 누가 얼마를 어느 기금에 �
 #. Description of a DocType
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "행사 순서의 한 항목입니다. 예를 들어 찬양, 성경 봉독, 설교입니다."
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "One line per Expense Type, with what you plan to spend. <b>Add All Expense Types</b> in the grid menu starts you from the full list. Actuals are matched to a line by Expense Type, so a type you leave out isn't tracked. A parent type already includes its children, so budgeting both counts that spending twice.<br><br><b>Add at least one line to continue.</b>"
+msgstr "지출 항목마다 한 행씩, 지출할 계획 금액을 입력하십시오. 표 메뉴의 <b>모든 지출 항목 추가</b>를 사용하면 전체 목록에서 시작할 수 있습니다. 실제 지출은 지출 항목으로 행에 연결되므로 빠뜨린 항목은 추적되지 않습니다. 상위 항목에는 이미 하위 항목이 포함되므로, 둘 다 예산에 넣으면 지출이 두 번 집계됩니다.<br><br><b>계속하려면 행을 하나 이상 추가하십시오.</b>"
 
 #. Description of a DocType
 msgid "One meeting or step in a Discipline Case."
@@ -18881,9 +19571,21 @@ msgstr "기금 원장의 한 행입니다. 헌금 집계, 지출 또는 이체�
 msgid "One row per gift. Leave Person blank for anonymous cash. Split a check across funds with one row per fund."
 msgstr "헌금마다 행 하나. 익명 현금은 교인을 비워 두십시오. 수표 하나를 여러 기금에 나누려면 기금마다 행을 하나씩 추가하십시오."
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "One row per meeting, with its notes. This is the confidential heart of the record; keep the Summary above it to what a colleague may safely read."
+msgstr "만남마다 한 행씩, 메모와 함께 기록하십시오. 이 부분이 기록에서 가장 중요한 비밀 정보입니다. 위의 요약에는 동료가 읽어도 안전한 내용만 적으십시오."
+
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "One row per year or milestone. If the table is empty, the section is left out of the page entirely, so there's no harm in skipping it."
+msgstr "연도나 주요 사건마다 한 행씩입니다. 표가 비어 있으면 그 섹션은 페이지에서 완전히 빠지므로 건너뛰어도 괜찮습니다."
+
 #. Description of a DocType
 msgid "One run of a follow-up workflow action on a card. It's kept so that the action never runs twice for the same event."
 msgstr "카드에서 후속 관리 워크플로 작업을 한 번 실행한 기록입니다. 같은 이벤트에서 작업이 두 번 실행되지 않도록 실행 기록을 보관합니다."
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "One sign-up per person per event. When a Church User saves, their own Person record is always used, so only a manager can sign others up."
+msgstr "한 사람당 행사마다 신청은 하나입니다. 교회 사용자가 저장하면 항상 본인의 교인 기록이 사용되므로, 다른 사람 대신 신청하는 것은 관리자만 할 수 있습니다."
 
 #. Description of a DocType
 msgid "One slide of a Sermon: a record from Churchit, or a passage of Scripture."
@@ -18892,6 +19594,10 @@ msgstr "설교의 슬라이드 하나입니다. Churchit의 기록이나 성경 
 #. Description of a DocType
 msgid "One slide of a song's words, with an optional background picture."
 msgstr "찬양 가사 슬라이드 한 장이며, 배경 그림을 넣을 수 있습니다."
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "One subject per line. The visitor picks one, so you can tell a prayer request from a booking question. A new site has a list of church subjects."
+msgstr "한 줄에 제목 하나씩입니다. 방문자가 하나를 고르므로 기도 요청과 예약 문의를 구분할 수 있습니다. 새 사이트에는 교회용 제목 목록이 있습니다."
 
 #, python-brace-format
 msgid "One text to a shared phone number also reaches {0}."
@@ -18967,6 +19673,10 @@ msgstr "교회 관리자와 시스템 관리자 사용자만 장비를 대여 �
 #. Person'
 msgid "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members can't see them on their Personal Details page."
 msgstr "교회 관리자, 교회 교인 편집자, 교회 체크인 사용자만 이 메모를 볼 수 있습니다. 교인은 인적 사항 페이지에서 이 메모를 볼 수 없습니다."
+
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Only Church Pastoral Care, Church Manager and System Manager users can open a counseling case. Other staff and members can't read it unless a manager shares it with them. Name the counselor so the users who can open the case know who leads it."
+msgstr "교회 목양, 교회 관리자, 시스템 관리자 사용자만 상담 사례를 열 수 있습니다. 다른 직원과 교인은 관리자가 공유하지 않는 한 읽을 수 없습니다. 사례를 열 수 있는 사용자가 누가 맡는지 알 수 있도록 상담자를 지정하십시오."
 
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Choosing another status removes the spouse from both people, but the Wedding life event stays."
@@ -19095,6 +19805,10 @@ msgstr "이 장소의 승인자만 차단된 시간을 해제할 수 있습니�
 
 msgid "Only applies while Missions is ticked on the Your Church step."
 msgstr "우리 교회 단계에서 선교가 선택된 경우에만 적용됩니다."
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Only audio files will save here, so a PDF of the agenda can't end up in this field by accident. A player appears below it once the record is saved."
+msgstr "여기에는 오디오 파일만 저장되므로, 회의 안건 PDF가 실수로 이 필드에 들어갈 수 없습니다. 기록을 저장하면 아래에 재생기가 나타납니다."
 
 #. Label of the private_model_doctypes (Table MultiSelect) field in DocType
 #. 'Cit AI Settings'
@@ -19417,6 +20131,18 @@ msgstr "운영"
 msgid "Operations Manual"
 msgstr "운영 매뉴얼"
 
+#. Description of a step in the Form Tour 'Fund'
+msgid "Optional window for time-bound funds (e.g. a one-year building drive). Leave blank for a permanent fund."
+msgstr "기간이 정해진 기금(예: 1년간의 건축 모금)을 위한 선택적 기간입니다. 상시 기금은 비워 두십시오."
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Optional. Link the Event the room is for, so the event and its room aren't tracked in two unconnected places."
+msgstr "선택 사항입니다. 장소를 사용하는 행사를 연결하면 행사와 장소가 서로 무관한 두 곳에서 관리되지 않습니다."
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Optional. Set a target and the Goal Progress bar fills as the Balance grows. It's useful for building or missions campaigns."
+msgstr "선택 사항입니다. 목표를 설정하면 잔액이 늘어남에 따라 목표 진행률 막대가 채워집니다. 건축이나 선교 캠페인에 유용합니다."
+
 #. Description of the 'Repeat Until' (Date) field in DocType 'Cit Event'
 msgid "Optional. Stop auto-creating new occurrences after this date."
 msgstr "선택 사항입니다. 이 날짜 후에는 새 회차를 자동으로 만들지 않습니다."
@@ -19517,6 +20243,14 @@ msgstr "전출"
 msgid "Outcome"
 msgstr "결과"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Outgoing Port"
+msgstr "Outgoing Port"
+
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Outgoing Server"
+msgstr "Outgoing Server"
+
 #, python-brace-format
 msgid "Outgoing email is not configured. Set up a default {0} first."
 msgstr "발신 이메일이 구성되지 않았습니다. 먼저 기본 {0}을(를) 설정하십시오."
@@ -19567,6 +20301,10 @@ msgstr "페이지"
 msgid "Page Numbers"
 msgstr "페이지 번호"
 
+#. Title of a step in the Form Tour 'About Us Settings'
+msgid "Page Title"
+msgstr "Page Title"
+
 msgid "Page parents"
 msgstr "부모 호출"
 
@@ -19609,6 +20347,10 @@ msgstr "상위 위치"
 msgid "Parent Task"
 msgstr "상위 업무"
 
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Part of a Series"
+msgstr "시리즈의 일부"
+
 #, python-brace-format
 msgid "Part of the church but no login yet? Ask {0}the church office{1} to invite you."
 msgstr "교회에 속해 있지만 아직 로그인 계정이 없으십니까? {0}교회 사무실{1}에 초대를 요청하십시오."
@@ -19621,6 +20363,10 @@ msgstr "암송 중인 구절"
 
 msgid "Passed"
 msgstr "통과"
+
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Password"
+msgstr "Password"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Past weeks show 0 for members, groups and serving, because Churchit has no way to know what those numbers were. A week that already has a record keeps its numbers. If you change the first day of the week in System Settings, the weeks around the change overlap."
@@ -19699,6 +20445,10 @@ msgstr "결제 게이트웨이"
 #. Label of the gateways (Table) field in DocType 'Cit Giving Settings'
 msgid "Payment Gateways"
 msgstr "결제 게이트웨이"
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Payment Methods"
+msgstr "결제 방법"
 
 #. Label of the payment_reference (Data) field in DocType 'Cit Expense'
 msgid "Payment Reference"
@@ -20124,8 +20874,16 @@ msgstr "행사 선택"
 msgid "Pick another translation, or try again."
 msgstr "다른 번역본을 선택하거나 다시 시도하십시오."
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Pick bookable equipment for this booking. To book only equipment, leave Room empty. Equipment that another booking holds at the same time is refused."
+msgstr "이 예약에 쓸 예약 가능한 장비를 고르십시오. 장비만 예약하려면 장소를 비워 두십시오. 다른 예약이 같은 시간에 사용하는 장비는 거부됩니다."
+
 msgid "Pick one of the groups below, or ask a leader to add you."
 msgstr "아래 그룹 중 하나를 고르거나, 리더에게 추가해 달라고 요청하십시오."
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Pick the Person this request is for, or leave it blank for a general request. To pray for another kind of record, such as a Missionary, change Prayer For Type first."
+msgstr "이 요청의 대상 교인을 고르거나, 일반 요청이면 비워 두십시오. 선교사 같은 다른 종류의 기록을 위해 기도하려면 먼저 기도 대상 유형을 바꾸십시오."
 
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "웹사이트와 교인 포털의 색상을 선택한 다음 저장하십시오. 각 테마에는 밝은 페이지와 어두운 페이지가 있습니다. 미리 보기를 누르면 저장하기 전에 홈페이지를 그 테마로 열어 볼 수 있습니다."
@@ -20147,6 +20905,10 @@ msgstr "현재 후원하는 선교사 중에서 차례대로 자동 선택됩니
 
 msgid "Picked in the list"
 msgstr "목록에서 고른 교인"
+
+#. Description of a step in the Form Tour 'Vendor'
+msgid "Picking this vendor on an Expense fills the type in for you, so a recurring bill is categorized the same way every month and the budget reports line up."
+msgstr "지출에서 이 거래처를 선택하면 항목이 자동으로 채워져, 반복되는 청구서가 매달 같은 방식으로 분류되고 예산 보고서가 맞습니다."
 
 #. Label of the pickup_section (Section Break) field in DocType 'Cit Event
 #. Check-In'
@@ -20282,6 +21044,18 @@ msgstr "작정 헌금"
 msgid "Podcast"
 msgstr "팟캐스트"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Port"
+msgstr "Port"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Port for the incoming server. Common values: <strong>993</strong> for IMAP+SSL, <strong>995</strong> for POP3+SSL, <strong>143</strong> for plain IMAP. If unsure, try 993."
+msgstr "수신 서버의 포트입니다. 일반적인 값은 IMAP+SSL은 <strong>993</strong>, POP3+SSL은 <strong>995</strong>, 일반 IMAP은 <strong>143</strong>입니다. 잘 모르면 993을 사용해 보십시오."
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Port for the outgoing server. Common values: <strong>587</strong> with TLS (most common), <strong>465</strong> with SSL, <strong>25</strong> plain (rarely allowed). If unsure, try 587."
+msgstr "발신 서버의 포트입니다. 일반적인 값은 TLS를 쓰는 <strong>587</strong>(가장 흔함), SSL을 쓰는 <strong>465</strong>, 암호화 없는 <strong>25</strong>(거의 허용되지 않음)입니다. 잘 모르면 587을 사용해 보십시오."
+
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 msgid "Portal"
 msgstr "포털"
@@ -20338,6 +21112,10 @@ msgstr "직책"
 #. Label of a Sidebar Item
 msgid "Positions Ending"
 msgstr "임기 종료 직책"
+
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Positions print in the order you list them here, and a position nobody holds on the bulletin's date is left out rather than printed empty."
+msgstr "직책은 여기에 나열한 순서대로 인쇄되며, 주보 날짜에 맡은 사람이 없는 직책은 빈칸으로 인쇄하지 않고 생략합니다."
 
 msgid "Possible Duplicate"
 msgstr "중복 의심"
@@ -20549,6 +21327,10 @@ msgstr "프레젠테이션"
 msgid "Presentation History"
 msgstr "설교 이력"
 
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Presentation Slides"
+msgstr "프레젠테이션 슬라이드"
+
 #. Label of the presented_by (Link) field in DocType 'Cit Sermon Presentation'
 msgid "Presented By"
 msgstr "설교자"
@@ -20710,6 +21492,14 @@ msgstr "모든 내역서 하단에 인쇄됩니다. 미국 교회는 $250 이상
 msgid "Printed at the foot of the front cover, in the church's default translation."
 msgstr "교회의 기본 번역본으로 앞표지 아래쪽에 인쇄됩니다."
 
+#. Description of a step in the Form Tour 'Sermon Handout'
+msgid "Printed at the top of the handout. A handout made from a sermon takes the sermon's title, which is usually what you want.<br><br><b>Enter a Title to continue.</b>"
+msgstr "설교 노트 맨 위에 인쇄됩니다. 설교에서 만든 설교 노트는 설교 제목을 가져오며, 대개 그대로 두면 됩니다.<br><br><b>계속하려면 제목을 입력하십시오.</b>"
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "Printed in the middle of the footer's top row, between the church name and its phone and address. Footer Items below adds the row of links under it."
+msgstr "바닥글 맨 윗줄의 가운데, 교회 이름과 전화번호 및 주소 사이에 인쇄됩니다. 아래의 Footer Items는 그 아래에 링크 줄을 추가합니다."
+
 #. Description of the 'Website' (Data) field in DocType 'Cit Church'
 msgid "Printed on the cover of the Church Directory."
 msgstr "교회 요람 표지에 인쇄됩니다."
@@ -20804,6 +21594,10 @@ msgstr "비공개 기록"
 msgid "Private: only the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
 msgstr "비공개: 목양 팀만 봅니다. 기도팀: 기도팀도 봅니다. 온 교회: 공동체 기도 요청 페이지와 주보에서 모든 교인이 봅니다."
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Private: only the requester and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
+msgstr "비공개는 요청자와 목양팀만 봅니다. 기도팀은 기도팀도 봅니다. 온 교회는 공동체 기도 요청 페이지와 주보에서 모든 교인이 봅니다."
+
 #. Description of the 'Visibility' (Select) field in DocType 'Cit Prayer
 #. Request'
 msgid "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
@@ -20865,6 +21659,10 @@ msgstr "퍼블릭 도메인"
 msgid "Public Key"
 msgstr "공개 키"
 
+#. Description of a step in the Form Tour 'Group'
+msgid "Public groups can be shown in the member portal; combine with Show in Portal to let members find and join."
+msgstr "공개 그룹은 교인 포털에 표시할 수 있습니다. 포털에 표시와 함께 사용하면 교인이 찾아 가입할 수 있습니다."
+
 #. Label of the publish (Check) field in DocType 'Cit Belief'
 #. Label of the publish (Check) field in DocType 'Cit Church'
 #. Label of the publish (Check) field in DocType 'Cit Event'
@@ -20882,6 +21680,10 @@ msgstr "양식으로 게시"
 msgid "Publish to Website"
 msgstr "웹사이트에 게시"
 
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Publish to list this ministry on the public website with its mission statement."
+msgstr "게시하면 이 사역이 사명 선언문과 함께 공개 웹사이트에 나열됩니다."
+
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 msgid "Published"
 msgstr "게시됨"
@@ -20891,6 +21693,10 @@ msgstr "게시된 설교"
 
 msgid "Published sermons of the series"
 msgstr "시리즈의 게시된 설교"
+
+#. Title of a step in the Form Tour 'About Us Settings'
+msgid "Publishing the Page"
+msgstr "페이지 게시"
 
 #. Label of the purpose (Link) field in DocType 'Cit Communication Consent'
 #. Label of the purpose (Data) field in DocType 'Cit Communication Purpose'
@@ -21009,11 +21815,19 @@ msgstr "다시 읽기"
 msgid "Read Card with AI"
 msgstr "AI로 카드 읽기"
 
+#. Title of a step in the Form Tour 'Church AI Settings'
+msgid "Read Each Warning"
+msgstr "각 경고 읽기"
+
 msgid "Read a chapter in the church's translations"
 msgstr "교회의 성경 번역본으로 한 장씩 읽기"
 
 msgid "Read and comment"
 msgstr "읽고 댓글 달기"
+
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "Read each warning before you decide. They cover what an AI app can see and change, where a hosted AI sends data, how guests' text can steer the AI, who can connect an app and what happens if you turn AI off."
+msgstr "결정하기 전에 각 경고를 읽으십시오. AI 앱이 무엇을 보고 바꿀 수 있는지, 호스팅 AI가 데이터를 어디로 보내는지, 게스트의 글이 AI를 어떻게 조종할 수 있는지, 누가 앱을 연결할 수 있는지, AI를 끄면 어떻게 되는지를 다룹니다."
 
 msgid "Read each warning below before you turn AI on."
 msgstr "AI를 켜기 전에 아래의 각 경고를 읽으십시오."
@@ -21175,6 +21989,10 @@ msgstr "출석은 그룹 일정이 아니라 각 모임에 기록하십시오."
 msgid "Record this gift as an Expense now?"
 msgstr "이 구제금을 지금 지출로 기록하시겠습니까?"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Record who attended here. Attendance Total updates automatically and feeds the ministry attendance charts."
+msgstr "누가 참석했는지 여기에 기록하십시오. 출석 합계는 자동으로 갱신되며 사역 출석 차트에 반영됩니다."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Record who came on the <b>Attendance</b> tab. Add a row for each person with an attendance type, or click <b>Add Multiple</b> under the table to add many people at once, for example from a sign-in sheet. Check-ins and sign-ups add their own rows. A person can be on only one row."
 msgstr "누가 왔는지 <b>출석</b> 탭에 기록하십시오. 사람마다 출석 유형과 함께 행을 추가하거나, 표 아래의 <b>여러 개 추가</b>를 클릭하여 출석 명부 등에 있는 여러 사람을 한 번에 추가하십시오. 체크인과 신청은 자동으로 행을 추가합니다. 한 사람은 한 행에만 있을 수 있습니다."
@@ -21212,6 +22030,10 @@ msgstr "녹음"
 #. Label of the records_tab (Tab Break) field in DocType 'Cit Person'
 msgid "Records"
 msgstr "기록"
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
+msgstr "심방한 직원이나 봉사자를 기록하며, 목양 관찰 목록에 반영됩니다."
 
 #. Description of the 'Task Items' (Table) field in DocType 'Cit Task'
 msgid "Records this task is about, such as a Person or an Event. Tick Done as each one is finished."
@@ -21618,9 +22440,17 @@ msgstr "요청자"
 msgid "Requested On"
 msgstr "요청일"
 
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Requested and Pending both mean <i>not yet cleared</i>. Before someone works with children, only Cleared is a pass. Cleared, Not Cleared and Expired each need a Completed On date before the record will save."
+msgstr "요청됨과 대기 중은 모두 <i>아직 통과되지 않음</i>을 뜻합니다. 어린이를 섬기기 전에는 통과만 합격입니다. 통과, 미통과, 만료됨은 각각 완료일이 있어야 기록이 저장됩니다."
+
 #, python-brace-format
 msgid "Requested by {0}"
 msgstr "요청자: {0}"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Requested, Triaged, In Progress, then Resolved or Closed. Write the Resolution Notes before resolving: whoever takes the next request reads them first."
+msgstr "요청됨, 분류됨, 진행 중 다음에 해결됨 또는 종결입니다. 해결하기 전에 해결 메모를 작성하십시오. 다음 요청을 맡는 사람이 이 메모를 먼저 읽습니다."
 
 #. Label of the requestor (Link) field in DocType 'Cit Alms Request'
 #. Label of the requester (Link) field in DocType 'Cit Room Booking'
@@ -21835,6 +22665,10 @@ msgstr "카드 주소록"
 msgid "Room"
 msgstr "장소"
 
+#. Title of the Form Tour 'Room Booking'
+msgid "Room Booking"
+msgstr "장소 예약"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Room Bookings"
@@ -22046,6 +22880,10 @@ msgstr "{0}행: {1}에는 {2}이(가) 필요합니다."
 msgid "Row {0}: {1} of {2}"
 msgstr "{0}행: {2}의 {1}"
 
+#. Title of a step in the Form Tour 'Fund'
+msgid "Running Ledger"
+msgstr "거래 내역"
+
 #. Option for the 'Channel' (Select) field in DocType 'Cit Communication
 #. Consent'
 msgid "SMS"
@@ -22160,6 +22998,10 @@ msgstr "어떻게 도와 드릴지 적어 주십시오."
 msgid "Say what the need is."
 msgstr "필요한 것을 적으십시오."
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Say what the room is for, such as 'Youth group' (required)."
+msgstr "'청년부 모임'처럼 장소를 무엇에 쓰는지 적으십시오(필수)."
+
 msgid "Say what to write, the tone or the language."
 msgstr "작성할 내용, 어조 또는 언어를 입력하십시오."
 
@@ -22218,6 +23060,10 @@ msgstr "점수"
 msgid "Scripture"
 msgstr "성경 말씀"
 
+#. Title of a step in the Form Tour 'Belief'
+msgid "Scripture Support"
+msgstr "성경 근거"
+
 msgid "Search by name"
 msgstr "이름으로 검색"
 
@@ -22262,8 +23108,16 @@ msgstr "교회별 섹션"
 msgid "Sections switched on in each new Bulletin. Each Bulletin can still switch its own sections on or off."
 msgstr "새 주보마다 켜져 있는 섹션입니다. 각 주보에서 섹션을 따로 켜거나 끌 수 있습니다."
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "Security"
+msgstr "보안"
+
 #. Label of the security_code (Data) field in DocType 'Cit Event Check-In'
 msgid "Security Code"
+msgstr "보안 코드"
+
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "Security Codes"
 msgstr "보안 코드"
 
 msgid "See all your serving requests"
@@ -22445,6 +23299,10 @@ msgstr "새로 추가되거나 변경된 교회 주소의 텍스트를 이름 �
 msgid "Sensitive"
 msgstr "보안"
 
+#. Title of a step in the Form Tour 'Bulletin Settings'
+msgid "Sensitive Missionaries"
+msgstr "보안 선교사"
+
 #. Description of the 'Field Location' (Geolocation) field in DocType 'Cit
 #. Missionary'
 msgid "Sensitive missionaries are left off the public missions map."
@@ -22475,6 +23333,10 @@ msgstr "9월"
 msgid "Series"
 msgstr "시리즈"
 
+#. Title of a step in the Form Tour 'Sermon Series'
+msgid "Series Art"
+msgstr "시리즈 이미지"
+
 msgid "Series Description"
 msgstr "시리즈 설명"
 
@@ -22496,6 +23358,10 @@ msgstr "설교"
 #. Label of the sermon_date (Date) field in DocType 'Cit Sermon'
 msgid "Sermon Date"
 msgstr "설교 날짜"
+
+#. Title of the Form Tour 'Sermon Handout'
+msgid "Sermon Handout"
+msgstr "설교 노트"
 
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
@@ -22555,6 +23421,10 @@ msgstr "섬기는 곳"
 msgid "Serves where it is unsafe to be named. Never shown on the website."
 msgstr "이름이 알려지면 위험한 곳에서 섬깁니다. 웹사이트에 절대 표시되지 않습니다."
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Service"
+msgstr "Service"
+
 #. Label of the service_plan_tab (Tab Break) field in DocType 'Cit Event'
 msgid "Service Plan"
 msgstr "예배 계획"
@@ -22598,6 +23468,14 @@ msgstr "이메일 계정 설정"
 
 msgid "Set Up Meetings"
 msgstr "모임 설정"
+
+#. Title of the Form Tour 'Email Domain Setup'
+msgid "Set Up Your Email Domain"
+msgstr "이메일 도메인 설정"
+
+#. Title of the Form Tour 'Email Account Setup'
+msgid "Set Up an Email Account"
+msgstr "이메일 계정 설정"
 
 #. Description of the 'Person' (Link) field in DocType 'Cit Online Donation'
 msgid "Set automatically when the giver is logged in. Blank for anonymous gifts."
@@ -22802,6 +23680,10 @@ msgstr "공유 대상"
 msgid "Shared by the whole household. A phone or email for one person goes on that Person."
 msgstr "가정 전체가 함께 사용합니다. 한 사람만의 전화번호나 이메일은 그 교인 기록에 입력하십시오."
 
+#. Description of a step in the Form Tour 'Family'
+msgid "Shared household addresses; the primary one appears in the Church Directory report, and the one marked as the mailing address is used for labels and statements."
+msgstr "함께 사는 가구의 주소입니다. 대표 주소는 교회 요람 보고서에 나타나고, 우편 주소로 표시한 주소는 라벨과 명세서에 사용됩니다."
+
 #. Label of the is_shared (Check) field in DocType 'Cit Fund'
 #. Label of the is_shared (Check) field in DocType 'Cit Vendor'
 #. Label of the is_shared (Check) field in DocType 'Cit Belief'
@@ -22897,6 +23779,10 @@ msgstr "요람에 표시"
 msgid "Show in Portal"
 msgstr "포털에 표시"
 
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Show on Website"
+msgstr "웹사이트에 표시"
+
 #. Label of the cards_section (Section Break) field in DocType 'Cit Contact
 #. Verification'
 msgid "Show on the Cards"
@@ -22964,6 +23850,10 @@ msgstr "헌금 내역서에 표시됩니다. 미국에서는 교회의 EIN입니
 #. Description of the 'Image' (Attach Image) field in DocType 'Cit Church'
 msgid "Shown on the bulletin, the directory cover, the podcast feed and the Locations page. For the logo in the website menu bar, set Brand Image in Website Settings."
 msgstr "주보, 요람 표지, 팟캐스트 피드, 위치 페이지에 표시됩니다. 웹사이트 메뉴 바의 로고는 웹사이트 설정에서 브랜드 이미지로 설정하십시오."
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Shown on the contact page and in the footer of every public page, so it is worth filling in even if you would rather people wrote."
+msgstr "문의하기 페이지와 모든 공개 페이지의 바닥글에 표시되므로, 글로 연락받는 편을 선호하더라도 입력해 두는 것이 좋습니다."
 
 #. Description of the 'Thank You Message' (Small Text) field in DocType 'Cit
 #. Giving Settings'
@@ -23303,6 +24193,10 @@ msgstr "문제가 발생했습니다. 다시 시도하십시오."
 msgid "Song"
 msgstr "찬양"
 
+#. Title of a step in the Form Tour 'Song'
+msgid "Song Details"
+msgstr "찬양 정보"
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Song Usage"
@@ -23342,6 +24236,10 @@ msgstr "보내는 기금과 받는 기금은 서로 달라야 합니다."
 #. Option for the 'Status' (Select) field in DocType 'Cit Connection Card'
 msgid "Spam"
 msgstr "스팸"
+
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Speaker"
+msgstr "설교자"
 
 #. Group in Cit Fund's connections
 #. Group in Cit Ministry's connections
@@ -23494,12 +24392,20 @@ msgstr "시스템 관리자가 발신 이메일을 설정하기 전에는 내역
 msgid "Status"
 msgstr "상태"
 
+#. Description of a step in the Form Tour 'Group'
+msgid "Status (Active or Inactive) controls whether the group appears in active lists."
+msgstr "상태(활성 또는 비활성)는 그룹이 활성 목록에 나타나는지를 정합니다."
+
 #. Label of the status_changed_on (Date) field in DocType 'Cit Person'
 msgid "Status Changed On"
 msgstr "상태 변경일"
 
 msgid "Status becomes Inactive and Inactive Since today. Anyone already Inactive keeps their reason."
 msgstr "상태가 비활성으로 바뀌고 비활성 시작일은 오늘이 됩니다. 이미 비활성인 사람은 기존 사유가 유지됩니다."
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Status helps track the number of answered/active requests. Active ones show to those allowed to pray.<br><br><b>Set the Status to continue.</b>"
+msgstr "상태는 응답받은 요청과 진행 중인 요청의 수를 추적하는 데 도움이 됩니다. 진행 중인 요청은 기도할 수 있는 사람에게 표시됩니다.<br><br><b>계속하려면 상태를 설정하십시오.</b>"
 
 #. Description of a DocType
 msgid "Statuses that a Group can have (e.g. Active, Inactive, etc.)"
@@ -23555,6 +24461,10 @@ msgstr "{1}에서 {2}(으)로 보내는 {0} 이메일을 중지하시겠습니�
 msgid "Streamed"
 msgstr "스트리밍"
 
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Streamed and Recorded"
+msgstr "스트리밍과 녹화"
+
 msgid "Street"
 msgstr "도로명 주소"
 
@@ -23578,9 +24488,17 @@ msgstr "학습 매뉴얼"
 msgid "Study with AI"
 msgstr "AI로 공부"
 
+#. Title of a step in the Form Tour 'Church Task'
+msgid "Sub-Tasks"
+msgstr "하위 업무"
+
 #. Label of the subject (Data) field in DocType 'Cit Email'
 msgid "Subject"
 msgstr "제목"
+
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Subject Options"
+msgstr "제목 선택지"
 
 msgid "Submitted"
 msgstr "제출됨"
@@ -23716,6 +24634,10 @@ msgstr "후원 주기"
 msgid "Support Frequency '{0}' is not supported for auto-creating expenses."
 msgstr "후원 주기 '{0}'은(는) 지출 자동 생성에 지원되지 않습니다."
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "Support Pledge"
+msgstr "후원 약정"
+
 #. Label of the support_start_date (Date) field in DocType 'Cit Missionary'
 msgid "Support Start Date"
 msgstr "후원 시작일"
@@ -23744,6 +24666,10 @@ msgstr "태그"
 #. Label of the tag_formats (Table) field in DocType 'Cit Check-In Settings'
 msgid "Tag Formats by Kind"
 msgstr "유형별 이름표 형식"
+
+#. Description of a step in the Form Tour 'Prayer'
+msgid "Tag the prayer with topics to group and report on what the congregation is praying about."
+msgstr "기도 제목에 주제 태그를 달아, 성도들이 무엇을 위해 기도하는지 묶어서 보고할 수 있게 하십시오."
 
 msgid "Take attendance"
 msgstr "출석 체크"
@@ -23780,6 +24706,10 @@ msgstr "업무"
 #. Label of a shortcut in the Operations Workspace
 msgid "Tasks Board"
 msgstr "업무 보드"
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Tasks move from Open to Assigned, In Progress and Completed. The task list hides Completed tasks.<br><br><b>Set a Status to continue.</b>"
+msgstr "업무는 열림에서 배정됨, 진행 중, 완료됨으로 넘어갑니다. 업무 목록은 완료된 업무를 숨깁니다.<br><br><b>계속하려면 상태를 설정하십시오.</b>"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Tasks that are not completed appear here by priority."
@@ -24190,6 +25120,10 @@ msgstr "AI가 메모를 작성하지 않았습니다."
 msgid "The AI wrote no summary."
 msgstr "AI가 요약을 작성하지 않았습니다."
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The About Us page is on after you install the app, and the website menu links to it. Ticking this box takes the page down, so remove its item from the website menu too."
+msgstr "교회 소개 페이지는 앱을 설치하면 켜져 있으며, 웹사이트 메뉴에 연결되어 있습니다. 이 상자를 체크하면 페이지가 내려가므로, 웹사이트 메뉴에서 해당 항목도 제거하십시오."
+
 #. Description of the Onboarding Step 'Set up your About Us page'
 msgid "The About Us page tells visitors about your church. Set the page title, introduction, history, and leadership sections to reflect your congregation's story and mission."
 msgstr "교회 소개 페이지는 방문자에게 교회를 소개합니다. 회중의 이야기와 사명이 드러나도록 페이지 제목, 소개글, 역사, 섬기는 사람들 섹션을 구성하십시오."
@@ -24238,6 +25172,10 @@ msgstr "성경 리더, 주보, 설교 슬라이드는 다른 번역본을 고르
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
 msgstr "성경 읽기, 번역본, 설교, 시리즈, 프레젠테이션, 암송."
 
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "The Caregiver"
+msgstr "돌봄 담당자"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The Check-In Station is the quickest way to check people in as they arrive. Open it from the sidebar, or from <b>Actions</b>, then <b>Check-In Station</b>, on an Event. Church Check-In volunteers use it."
 msgstr "체크인 스테이션은 사람들이 도착할 때 가장 빠르게 체크인하는 방법입니다. 사이드바에서 열거나, 행사에서 <b>작업</b>을 클릭한 다음 <b>체크인 스테이션</b>을 클릭하여 여십시오. 교회 체크인 봉사자가 이 스테이션을 사용합니다."
@@ -24275,6 +25213,10 @@ msgstr "문의 페이지를 통해 방문자가 교회에 연락할 수 있습�
 msgid "The Contact page is switched off."
 msgstr "문의 페이지가 꺼져 있습니다."
 
+#. Title of a step in the Form Tour 'Counseling Case'
+msgid "The Counselor"
+msgstr "상담자"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Email Templates Group Attendance Reminder, Group Message, Group Join Request and Group Join Decision hold the text of these emails."
 msgstr "이메일 템플릿 Group Attendance Reminder, Group Message, Group Join Request, Group Join Decision에 이 이메일들의 내용이 들어 있습니다."
@@ -24288,6 +25230,14 @@ msgstr "종료일은 상태를 바꾸지 않고 요청을 기도 목록에서 �
 
 msgid "The End Time cannot be before the Start Time on the same day."
 msgstr "같은 날에는 종료 시간이 시작 시간보다 이를 수 없습니다."
+
+#. Title of a step in the Form Tour 'Bulletin'
+msgid "The Event"
+msgstr "행사"
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "The Event must have <b>Allow Sign-Ups</b> ticked, or the sign-up won't save.<br><br><b>Pick an Event to continue.</b>"
+msgstr "행사에 <b>신청 허용</b>이 체크되어 있어야 신청이 저장됩니다.<br><br><b>계속하려면 행사를 선택하십시오.</b>"
 
 #, python-brace-format
 msgid "The Expense Type {0} has no fund. Set its Fund first."
@@ -24403,9 +25353,17 @@ msgstr "교인 데이터 품질 보고서는 기록에 확인이 필요한, 살�
 msgid "The People module is the heart of Churchit: it keeps every person and family your church knows, from the first-time visitor to the longtime member. Use it to keep contact details up to date, organize small groups, welcome and follow up visitors, care for people in need, and print the church directory."
 msgstr "교인 모듈은 Churchit의 중심입니다. 첫 방문자부터 오래 함께한 등록 교인까지, 교회가 아는 모든 교인과 가족을 보관합니다. 교인 모듈에서 연락처 정보를 최신으로 유지하고, 소그룹을 조직하고, 방문자를 환영하고 후속 관리하며, 도움이 필요한 사람을 돌보고, 교회 요람을 인쇄할 수 있습니다."
 
+#. Title of a step in the Form Tour 'Budget'
+msgid "The Period"
+msgstr "기간"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "The Person list also has <b>Email</b> and <b>Email Household Adults</b> in its actions. These open your own mail app with the people in BCC, but they don't check consent, add an unsubscribe link or keep a copy on the Person. For church news, use a Church Email."
 msgstr "교인 목록의 작업에는 <b>이메일</b>과 <b>가정 성인에게 이메일</b>도 있습니다. 이 작업은 사용자의 메일 앱을 열고 해당 교인들을 숨은 참조(BCC)에 넣습니다. 동의 여부를 확인하지 않고, 수신 거부 링크를 넣지 않으며, 교인 기록에 사본을 남기지 않습니다. 교회 소식에는 교회 이메일을 사용하십시오."
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "The Person who prepared the sermon. You can filter the sermon list by this person."
+msgstr "설교를 준비한 교인입니다. 설교 목록을 이 사람으로 걸러 볼 수 있습니다."
 
 #. Description of the 'Texts From Type' (Link) field in DocType 'Cit Phone
 #. Number'
@@ -24427,12 +25385,24 @@ msgstr "기도 워크스페이스는 처리를 기다리는 요청으로 시작�
 msgid "The Primary Contact must be one of the Family Members."
 msgstr "대표 연락인은 가족 구성원 중 한 명이어야 합니다."
 
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "The Print Format used to make the tags. It must be an Event Check-In format, HTML here and raw ZPL in the field beside it. Anything else won't save."
+msgstr "이름표를 만드는 데 사용하는 Print Format입니다. 행사 체크인 형식이어야 하며, 여기에는 HTML, 옆 필드에는 원시 ZPL을 지정합니다. 그 밖의 형식은 저장되지 않습니다."
+
+#. Title of a step in the Form Tour 'Background Check'
+msgid "The Provider's Report"
+msgstr "제공 기관의 보고서"
+
 msgid "The Restricted Person cannot be the child."
 msgstr "제한 대상자는 해당 어린이 본인일 수 없습니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Rolodex is the quickest way to look someone up and get in touch, on a computer or a phone. Every person has a card, sorted by last name, except people who have died. Church Staff, Church People Editor and Church Manager users can open it from the sidebar, the workspace, or the <b>Rolodex</b> button on the People and Families lists."
 msgstr "카드 주소록은 컴퓨터나 휴대폰에서 교인을 찾아 연락하는 가장 빠른 방법입니다. 교인마다 카드가 하나 있으며, 성의 순서로 정렬됩니다. 별세한 교인은 카드가 없습니다. 교회 직원, 교회 교인 편집자, 교회 관리자 사용자는 사이드바, 워크스페이스, 또는 교인 목록과 가족 목록의 <b>카드 주소록</b> 버튼에서 이를 열 수 있습니다."
+
+#. Title of a step in the Form Tour 'Room Booking'
+msgid "The Room"
+msgstr "장소"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Sample Data page fills the app with a made-up church, so you can try each part before you enter your own records. A Church Manager or a System Manager can open it, but only a System Manager can create or delete sample data."
@@ -24445,6 +25415,10 @@ msgstr "찬양 사용 현황 보고서는 기간 안에(처음에는 최근 6개
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The Songs list is your church's song library. Each song keeps its words as slides, its arrangements with chord charts, its rehearsal media and its copyright details. You add songs to the Schedule of an event to plan a service, show the words on a screen, and count the uses for your CCLI report."
 msgstr "찬양 목록은 교회의 찬양 자료실입니다. 각 찬양에는 슬라이드로 된 가사, 코드 악보가 있는 편곡, 연습용 자료, 저작권 정보가 들어 있습니다. 행사 순서에 찬양을 추가하여 예배를 계획하고, 가사를 화면에 띄우고, CCLI 보고서를 위해 사용 횟수를 계산하십시오."
+
+#. Title of a step in the Form Tour 'Belief'
+msgid "The Statement"
+msgstr "고백문"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The Study module holds the Bible and your sermons. Staff and members read the Bible in the app, the pastor keeps each sermon with its notes, slides and recording, and members memorize Scripture in the member portal. Published sermons appear on your website, and in a podcast when they have audio."
@@ -24489,9 +25463,17 @@ msgstr "주소의 국가를 Churchit에서 알 수 없습니다. 국가를 수�
 msgid "The address shown in the directory and on profile cards."
 msgstr "요람과 프로필 카드에 표시되는 주소입니다."
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The address the church sends from, e.g. <code>office@gracechurch.org</code>. Use a mailbox you can sign in to.<br><br><b>Enter an Email Address to continue.</b>"
+msgstr "교회가 메일을 보내는 주소입니다. 예: <code>office@gracechurch.org</code>. 로그인할 수 있는 메일함을 사용하십시오.<br><br><b>계속하려면 이메일 주소를 입력하십시오.</b>"
+
 #. Description of the 'Primary' (Check) field in DocType 'Cit Email Address'
 msgid "The address used when the church emails this record."
 msgstr "교회가 이 기록에 이메일을 보낼 때 사용하는 주소입니다."
+
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "The agency's site, shown on the public missions webpage when a linked missionary is published."
+msgstr "단체의 웹사이트이며, 연결된 선교사가 게시되면 공개 선교 웹페이지에 표시됩니다."
 
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Alms Request'
 msgid "The amount being requested."
@@ -24521,6 +25503,10 @@ msgstr "답변을 읽을 수 없습니다."
 
 msgid "The app chose this name. Revoke it by deleting its tokens."
 msgstr "앱이 직접 정한 이름입니다. 앱의 토큰을 삭제하여 접근 권한을 취소하십시오."
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The app installs a theme named <b>Churchit</b> and selects it here. Switching to Standard drops the church styling, so change it only if you have built your own theme."
+msgstr "앱은 <b>Churchit</b>이라는 테마를 설치하고 여기에서 선택합니다. Standard로 바꾸면 교회 스타일이 사라지므로, 직접 테마를 만든 경우에만 바꾸십시오."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
@@ -24679,6 +25665,10 @@ msgstr "교회는 현재 AI를 사용하고 있습니다."
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "교회 시스템은 AI를 사용하여 직원을 도울 수 있습니다: 브리핑, 메모 초안, 보고서 설명, 새 요청에 대한 제안."
 
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
+msgstr "한 번에 함께 체크인한 모든 사람이 같은 코드를 공유하므로, 형제자매는 각자가 아니라 하나의 인계 태그를 받게 됩니다."
+
 msgid "The collection of this gift is cancelled, so you cannot change its person."
 msgstr "이 헌금의 헌금 집계가 취소되었으므로 교인을 변경할 수 없습니다."
 
@@ -24711,9 +25701,17 @@ msgstr "이미 교회 기록이나 차단된 문서 유형을 읽고 있는 Flow
 msgid "The daily job ends a position for someone the day they grow past this age."
 msgstr "이 나이를 넘기는 날 일일 작업이 그 사람의 직책을 종료합니다."
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The date the church was originally founded or established. It shows on the public website."
+msgstr "교회가 처음 세워지거나 설립된 날짜입니다. 공개 웹사이트에 표시됩니다."
+
 #. Description of the 'Shared Date' (Date) field in DocType 'Cit Letter'
 msgid "The date the letter was shared to the church."
 msgstr "교회에 편지를 공유한 날짜입니다."
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "The date the meeting was held, not the date you are typing it up.<br><br><b>Set a Meeting Date to continue.</b>"
+msgstr "입력하는 날짜가 아니라 회의가 열린 날짜입니다.<br><br><b>계속하려면 회의 날짜를 설정하십시오.</b>"
 
 #. Description of the 'Sermon Date' (Date) field in DocType 'Cit Sermon'
 msgid "The date the sermon was first preached. If you leave it blank, it's set from the earliest date in Presentation History."
@@ -24778,6 +25776,10 @@ msgstr "다운로드에 실패했습니다. ID를 확인한 다음 다시 다운
 msgid "The email follows an instruction that was in its data."
 msgstr "이메일이 데이터 안에 있던 지시를 따랐습니다."
 
+#. Description of a step in the Form Tour 'Church Email'
+msgid "The email itself. To send files with it, save it and attach them in the sidebar. Then pick Actions, Send Test Email to see it in your own inbox, and click Send when it's ready."
+msgstr "이메일 본문입니다. 파일을 함께 보내려면 저장한 다음 사이드바에 첨부하십시오. 그런 다음 작업에서 테스트 이메일 보내기를 선택해 본인의 받은편지함에서 확인하고, 준비되면 보내기를 클릭하십시오."
+
 #, python-brace-format
 msgid "The email leaves out {0}."
 msgstr "이메일에 {0}이(가) 빠져 있습니다."
@@ -24796,6 +25798,10 @@ msgstr "행사 정원이 찼습니다. 자리가 나면 이메일을 받게 됩�
 msgid "The event that you set up is the <b>template</b>. It's a rule rather than an event, so it doesn't show on the calendar, nobody checks in to it, and no report counts it. Churchit makes the occurrences from it. Each one is a normal Event that copies the template's schedule, team needs, associations, sign-up settings, discounts and attendance roster. Requested and Approved room bookings move to the new date too."
 msgstr "설정한 행사가 <b>템플릿</b>입니다. 템플릿은 규칙이며 실제 행사가 아닙니다. 캘린더에 표시되지 않고, 아무도 체크인하지 않으며, 어떤 보고서에도 집계되지 않습니다. Churchit은 템플릿으로 각 회차를 만듭니다. 각 회차는 일반 행사이며 템플릿의 순서, 필요 봉사 인원, 연결 문서, 신청 설정, 할인, 출석 명단을 복사합니다. 요청됨 또는 승인됨 상태의 장소 예약도 새 날짜로 옮겨집니다."
 
+#. Description of a step in the Form Tour 'Family'
+msgid "The family is named after this family member, and each member's relationship is to them. Choose one of the Family Members. If you change it, the family is renamed and the relationships are updated to match."
+msgstr "가족 이름은 이 구성원의 이름을 따르며, 각 구성원의 관계는 이 사람을 기준으로 합니다. 가족 구성원 중 한 명을 고르십시오. 바꾸면 가족 이름이 변경되고 관계도 그에 맞게 갱신됩니다."
+
 #. Description of the 'Primary Contact' (Link) field in DocType 'Cit Family'
 msgid "The family member the family is named after. Every other member's relationship is to this person."
 msgstr "가족 이름의 기준이 되는 가족 구성원입니다. 다른 모든 구성원의 관계는 이 사람을 기준으로 합니다."
@@ -24804,6 +25810,10 @@ msgstr "가족 이름의 기준이 되는 가족 구성원입니다. 다른 모�
 msgid "The family ticks who is coming, picks an event if there's more than one, and taps <b>Check In</b>. The tags print using the printer settings of the kiosk's church. If the household already has a pickup code today, the kiosk prints the name tags without a new pickup tag, so use the earlier one."
 msgstr "가족이 참석하는 사람을 체크하고, 행사가 둘 이상이면 행사를 고른 다음 <b>체크인</b>을 누릅니다. 이름표는 키오스크가 속한 교회의 프린터 설정으로 인쇄됩니다. 그 가정에 오늘 이미 인계 코드가 있으면 키오스크는 새 인계표 없이 이름표만 인쇄합니다. 이전 인계표를 사용하십시오."
 
+#. Description of a step in the Form Tour 'Family'
+msgid "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. If the Primary Contact changes, so does the first name after the dash."
+msgstr "가족의 이름으로, 보통 '김 - 민수'처럼 성과 대표 연락인의 이름입니다. 대표 연락인이 바뀌면 하이픈 뒤의 이름도 바뀝니다."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The feed holds the published events from one month ago to six months ahead, with their address, description and online meeting link. It covers the church that the page shows, but not its branch churches."
 msgstr "피드에는 한 달 전부터 여섯 달 후까지의 게시된 행사가 주소, 설명, 온라인 모임 링크와 함께 들어 있습니다. 피드는 페이지가 보여 주는 교회의 캘린더를 보여 주며, 그 교회의 지교회는 포함하지 않습니다."
@@ -24811,6 +25821,10 @@ msgstr "피드에는 한 달 전부터 여섯 달 후까지의 게시된 행사�
 #. Paragraph text in the Manual: Study Workspace
 msgid "The feed lists every published sermon that has public audio. If a sermon has no audio of its own, the feed uses the recording of its newest presentation in Presentation History, along with that presentation's date. The feed's name, About, Image and Email come from the <a href=\"/desk/manual%3A-foundations\">Church</a>. If you have more than one church, each has its own feed, which also lists the sermons shared with all churches."
 msgstr "피드에는 공개 오디오가 있는 게시된 설교가 모두 나옵니다. 설교 자체에 오디오가 없으면 피드는 설교 이력에서 가장 최근 설교의 녹음을 그 설교 날짜와 함께 사용합니다. 피드는 <a href=\"/desk/manual%3A-foundations\">교회</a>의 이름, 소개, 이미지, 이메일을 사용합니다. 교회가 둘 이상이면 교회마다 자체 피드가 있으며, 모든 교회와 공유된 설교도 함께 나옵니다."
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "The few lines above the form. A new site has a neutral welcome. Replace it with your own, and say how soon someone will reply."
+msgstr "양식 위의 몇 줄입니다. 새 사이트에는 중립적인 환영 문구가 있습니다. 직접 쓴 글로 바꾸고, 얼마나 빨리 답장할지 알려 주십시오."
 
 msgid "The field is empty. Write some text first, or choose Write."
 msgstr "필드가 비어 있습니다. 먼저 텍스트를 입력하거나 작성을 선택하십시오."
@@ -24867,6 +25881,10 @@ msgstr "양식에는 탭이 세 개 있으며, 교회가 직접 필드를 추가
 #. Paragraph text in the Manual: Missions Workspace
 msgid "The form shows a colored note at the top that says whether the missionary is published, sensitive or both."
 msgstr "양식 맨 위의 색깔 있는 안내문에 선교사가 게시되었는지, 보안 선교사인지, 또는 둘 다인지 표시됩니다."
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "The full doctrinal statement. This is the body shown on the public Beliefs webpage when published.<br><br><b>Write the Belief Statement to continue.</b>"
+msgstr "교리 고백문 전체입니다. 게시하면 공개 신앙 고백 웹페이지에 본문으로 표시됩니다.<br><br><b>계속하려면 신앙 고백문을 작성하십시오.</b>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The fund reports are in the <b>Fund Activity</b> folder: Fund Balances, Fund Transactions, Transactions by Date, Fund Goals (the funds that have a goal, and what's left to raise) and the <b>Fund Goals Dashboard</b>, which shows the balance of each fund and the progress toward each goal."
@@ -24932,6 +25950,10 @@ msgstr "방문자가 교회 뉴스를 이메일로 받는 데 동의했습니다
 msgid "The guest agreed to get Church News by text message."
 msgstr "방문자가 교회 뉴스를 문자 메시지로 받는 데 동의했습니다."
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The heading at the top of the About Us page. It starts as 'About Our Church'. You write the text below it."
+msgstr "교회 소개 페이지 맨 위의 제목입니다. 처음에는 'About Our Church'입니다. 그 아래의 글은 직접 작성합니다."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The home page welcomes visitors and shows what's happening now. It's built from blocks, one after the other:"
 msgstr "홈 페이지는 방문자를 환영하고 지금 교회에서 일어나는 일을 보여 줍니다. 홈 페이지는 차례로 이어지는 블록으로 이루어져 있습니다:"
@@ -24941,6 +25963,10 @@ msgstr "가정 사진이 변경되었습니다."
 
 msgid "The items are not valid."
 msgstr "항목이 올바르지 않습니다."
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "The items offered here are the ones set up on the Event itself. Put what this person will bring in <b>My Quantity</b>. Quantity Needed shows the target and counts everyone's contributions, not just this row's."
+msgstr "여기에 제시되는 물품은 행사에 설정한 것입니다. 이 사람이 가져올 수량은 <b>내 수량</b>에 입력하십시오. 필요 수량은 목표이며, 이 행만이 아니라 모든 사람의 분량을 셉니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The journal only shows submitted records. If you cancel a record after exporting its dates, the journal won't show a line that reverses it, so use a negative donation for a refund after an export. If you have more than one church, each one keeps its own mappings, and a shared fund needs a mapping in each church that uses it."
@@ -24953,6 +25979,10 @@ msgstr "악보가 쓰인 키입니다. 코드 악보는 이 키를 기준으로 
 #. Description of the 'Default Key' (Select) field in DocType 'Cit Song'
 msgid "The key the team usually plays it in. Each arrangement can have its own key."
 msgstr "팀이 주로 연주하는 키입니다. 편곡마다 키를 따로 정할 수 있습니다."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The key the team usually plays the song in, with its tempo in beats per minute and its time signature. Each arrangement can have its own key."
+msgstr "팀이 보통 연주하는 키이며, 분당 박자 수의 빠르기와 박자표를 함께 적습니다. 편곡마다 키를 따로 가질 수 있습니다."
 
 #. Description of the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -25004,6 +26034,10 @@ msgstr "제한의 마지막 날입니다. 끝나는 날이 없으면 비워 두�
 msgid "The last day the discount applies."
 msgstr "할인이 적용되는 마지막 날입니다."
 
+#. Description of a step in the Form Tour 'Budget'
+msgid "The last day this budget covers (required). The budget starts on the start date."
+msgstr "이 예산이 다루는 마지막 날입니다(필수). 예산은 시작일부터 시작합니다."
+
 msgid "The last eight weeks"
 msgstr "최근 8주"
 
@@ -25044,6 +26078,10 @@ msgstr "로그인 페이지에도 바닥글이 표시되며, 교회 사무실에
 #. Description of the 'Minimum Grade' (Select) field in DocType 'Cit Event'
 msgid "The lowest school grade on the start date that may check in. If a limit is set, a person with no graduation year doesn't pass it."
 msgstr "체크인할 수 있는 최소 학년(시작일 기준)입니다. 제한이 설정되어 있으면 졸업 연도가 없는 사람은 통과하지 못합니다."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The lyrics on screen, one slide for each part of the song. Click <i>Present</i> to show them on a screen. <i>Actions</i>, <i>Make Slides from ChordPro</i> remakes them from an arrangement.<br><br><b>Add at least one slide to continue.</b>"
+msgstr "화면에 띄우는 가사이며, 곡의 각 부분마다 슬라이드 하나입니다. <i>프레젠테이션</i>을 클릭하면 화면에 보여 줍니다. <i>작업</i>의 <i>ChordPro로 슬라이드 만들기</i>는 편곡에서 슬라이드를 다시 만듭니다.<br><br><b>계속하려면 슬라이드를 하나 이상 추가하십시오.</b>"
 
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
@@ -25134,6 +26172,46 @@ msgstr "찬양의 편곡 중 하나의 이름입니다."
 msgid "The name of one of the song's arrangements. Leave empty for all of them."
 msgstr "찬양 편곡 중 하나의 이름입니다. 모든 편곡에 해당하면 비워 두십시오."
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "The name of the agency that sends the missionaries (required)."
+msgstr "선교사를 파송하는 단체의 이름입니다(필수)."
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "The name of the fund, such as 'General' or 'Building' (required)."
+msgstr "'일반'이나 '건축'처럼 기금의 이름입니다(필수)."
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "The name of the ministry, such as 'Children's Ministry' (required)."
+msgstr "'어린이 사역'처럼 사역의 이름입니다(필수)."
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "The name of the missionary, family or organization. It is required."
+msgstr "선교사, 가족 또는 단체의 이름입니다. 필수 항목입니다."
+
+#. Description of a step in the Form Tour 'Location'
+msgid "The name of the place, such as 'Main Building' or 'Fellowship Hall' (required)."
+msgstr "'본관'이나 '친교실'처럼 장소의 이름입니다(필수)."
+
+#. Description of a step in the Form Tour 'Room'
+msgid "The name of the room, such as 'Fellowship Hall' (required)."
+msgstr "'친교실'처럼 방의 이름입니다(필수)."
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "The name of the series, such as 'The Gospel of John'. It's required."
+msgstr "'요한복음'처럼 시리즈의 이름입니다. 필수 항목입니다."
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The name of this event, such as 'Sunday Worship' (required)."
+msgstr "'주일 예배'처럼 이 행사의 이름입니다(필수)."
+
+#. Description of a step in the Form Tour 'Church'
+msgid "The name of your church, as people know it. A new site is named 'My Church', so change it to yours. It shows on the website, in letters and in reports."
+msgstr "사람들이 아는 교회의 이름입니다. 새 사이트의 이름은 'My Church'이므로 교회 이름으로 바꾸십시오. 웹사이트, 서신, 보고서에 표시됩니다."
+
+#. Description of a step in the Form Tour 'Group'
+msgid "The name shown in lists, pickers and Find a Group.<br><br><b>Enter a Name to continue.</b>"
+msgstr "목록, 선택 목록, 그룹 찾기에 표시되는 이름입니다.<br><br><b>계속하려면 이름을 입력하십시오.</b>"
+
 #. Description of a DocType
 msgid "The name tag formats for one kind of check-in, standing in for the formats above."
 msgstr "한 체크인 유형의 이름표 형식으로, 위의 형식 대신 사용합니다."
@@ -25183,6 +26261,10 @@ msgstr "메모에 링크가 들어 있습니다."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "게시되지 않은 설교의 메모와 모든 녹취록은 교회 기록입니다. 이를 AI에 보내려면 AI 모델이 데이터 사본을 보관하지 않아야 합니다(<a href=\"/desk/manual%3A-foundations\">기본 정보 매뉴얼</a> 참조). AI로 공부는 한 사람당 한 시간에 20번까지 사용할 수 있습니다."
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
+msgstr "교회의 CCLI Church Copyright License 번호입니다. 프레젠테이션에서 찬양의 마지막 슬라이드에 곡의 CCLI 번호와 함께 표시됩니다."
+
 #. Description of the 'Envelope Number' (Data) field in DocType 'Cit Person'
 msgid "The number on this person's offering envelopes or bank references. It's unique in the church, and typing it in a gift's Person field finds the person."
 msgstr "이 교인의 헌금 봉투나 은행 입금 참조에 쓰는 번호입니다. 교회 안에서 고유합니다. 헌금의 교인 필드에 이 번호를 입력하면 해당 교인을 찾습니다."
@@ -25194,19 +26276,39 @@ msgstr "교회가 이 기록에 전화하거나 문자를 보낼 때 사용하�
 msgid "The office has not answered yet. You will get a message when it does."
 msgstr "사무실에서 아직 답변하지 않았습니다. 답변하면 메시지를 받게 됩니다."
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The official registered name of the church, if it's different from the common name. It shows in the header of each church card on the public Locations page and on the home page."
+msgstr "통상 이름과 다른 경우, 교회의 공식 등록 명칭입니다. 공개 위치 페이지의 각 교회 카드 머리글과 홈 페이지에 표시됩니다."
+
 msgid "The old link stops working. Add the new link to your calendar again."
 msgstr "기존 링크는 더 이상 작동하지 않습니다. 새 링크를 캘린더에 다시 추가하십시오."
+
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The opening paragraphs a first-time visitor reads. Write it for someone who has never been to your church. The About Us page shows this text only when the Church record has no About text. To write your main introduction, open Foundations, then Churches, and fill in About."
+msgstr "처음 방문하는 사람이 읽는 첫 문단입니다. 교회에 한 번도 와 본 적 없는 사람을 위해 쓰십시오. 교회 소개 페이지는 교회 기록에 소개 글이 없을 때만 이 글을 보여 줍니다. 주 소개 글을 쓰려면 기본 정보에서 교회 목록을 열고 소개를 채우십시오."
 
 #. Description of the 'Schedule' (Table) field in DocType 'Cit Event'
 msgid "The order of events for the church event."
 msgstr "교회 행사의 진행 순서입니다."
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin."
+msgstr "예배 순서입니다. 행에서 <i>머리글</i>을 체크하면 찬양처럼 예배의 한 부분이 시작됩니다. 찬양은 <i>편곡</i>을 고르고, 그 키를 사용하려면 <i>키</i>를 비워 두십시오. <i>화면 표시</i>와 <i>인쇄</i>는 CCLI를 위해 가사를 어떻게 복사했는지 나타냅니다. <i>팀 메모</i>는 섬기는 사람만을 위한 것이며 주보에는 인쇄되지 않습니다."
+
 msgid "The other person is merged into this one. Everything that names them moves to the person you keep, and their record is deleted. You cannot undo this."
 msgstr "다른 교인이 이 교인으로 병합됩니다. 그 교인을 가리키는 모든 기록은 남기는 교인으로 옮겨지고, 그 교인의 기록은 삭제됩니다. 이 작업은 되돌릴 수 없습니다."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The outgoing server's port, from the same SMTP settings: usually <b>587</b> with <b>Use TLS</b> ticked, or <b>465</b> with <b>Use SSL</b> ticked. Tick only one of the two. When you save, the site signs in to the server to check the settings."
+msgstr "발신 서버의 포트이며 같은 SMTP 설정에 있습니다. 보통 <b>Use TLS</b>를 체크한 <b>587</b> 또는 <b>Use SSL</b>을 체크한 <b>465</b>입니다. 둘 중 하나만 체크하십시오. 저장하면 사이트가 서버에 로그인해 설정을 확인합니다."
 
 #, python-brace-format
 msgid "The page <b>{0}</b> is no longer linked from the website menu, but it is still published and reachable at <code>/{1}</code>. Un-publish it?"
 msgstr "<b>{0}</b> 페이지는 더 이상 웹사이트 메뉴에 연결되어 있지 않지만, 아직 게시되어 있어 <code>/{1}</code>에서 열 수 있습니다. 게시를 취소하시겠습니까?"
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The page a visitor sees first. Type its address without the first slash. The app sets it to 'home'. Only change it after you've built your own page to replace it."
+msgstr "방문자가 처음 보는 페이지입니다. 첫 슬래시 없이 주소를 입력하십시오. 앱은 'home'으로 설정합니다. 대신할 페이지를 직접 만든 후에만 바꾸십시오."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The pages about the church are gone for members too: Home, Beliefs, Sermons, Missions, Ministries, About Us, Contact Us, Locations, Watch Live, Find a Group, the Connection Card, the prayer request form for visitors, and your own Web Pages that aren't Members Only."
@@ -25233,6 +26335,10 @@ msgstr "아직 입력하지 않은 단어가 숨겨진 본문"
 #. Belief'
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "이 신앙 고백의 근거가 되는 성경 본문입니다. 세미콜론으로 구분하십시오."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The password for this mailbox. Gmail, Google Workspace and Yahoo only accept an <strong>app password</strong>: turn on 2-step verification, then create one in your email account's security settings and paste it here. Microsoft 365 and Outlook.com don't accept a password from other apps at all, so set <b>Method</b> to OAuth and follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>."
+msgstr "이 메일함의 비밀번호입니다. Gmail, Google Workspace, Yahoo는 <strong>앱 비밀번호</strong>만 허용합니다. 2단계 인증을 켠 다음 이메일 계정의 보안 설정에서 만들어 여기에 붙여 넣으십시오. Microsoft 365와 Outlook.com은 다른 앱의 비밀번호를 전혀 허용하지 않으므로, <b>방식</b>(Method)을 OAuth로 설정하고 <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>를 따르십시오."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. This also gives the desk to a leader who is only a member, and it opens on the Discipline Case list."
@@ -25266,6 +26372,10 @@ msgstr "구제 요청을 하는 교인입니다."
 #. Request'
 msgid "The person or family that would receive the alms."
 msgstr "구제금을 받을 교인 또는 가족입니다."
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
+msgstr "이 교인의 돌봄을 책임지는 사람입니다. 이 교인의 돌봄 요청은 저장할 때 이 담당자에게 배정되므로, 누군가 직접 전달할 필요가 없습니다.<br><br><b>계속하려면 돌봄 담당자를 선택하십시오.</b>"
 
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
 msgid "The person this card was matched to, or the Visitor added for it. Churchit never changes an existing person from a card."
@@ -25311,6 +26421,10 @@ msgstr "사진의 비공개 파일이 없습니다. 이 기록을 삭제하고 �
 #. Check-In'
 msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
 msgstr "이 사람의 이름표와 가족의 인계표에 인쇄되는 인계 코드입니다. 체크인 설정에서 보안 코드 인쇄를 사용하면 설정됩니다."
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
+msgstr "이 행사에 필요한 직책과 직책별 필요 인원입니다. <i>메모</i>는 해당 직책의 사람을 위한 것입니다. <i>작업, 빈자리 채우기</i>는 각 직책 명단에서 가능한 사람에게 빈자리를 채워 달라고 요청합니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The preview also stops a row whose fund belongs to another church. You can import a gift again if its collection was cancelled. If the matching online gift is Pending or Needs Review, record it from the Online Donation, not from the import."
@@ -25377,6 +26491,10 @@ msgstr "선택한 기간에 행사가 {0}개 있습니다. 배치표에는 처�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The recommended list is: Alms Request, Authorized Pickup, Background Check, Care Assignment, Care Request, Collection, Connection Card, Connection Card Photo, Counseling Case, Giving Import, Giving Statement, Meeting Minutes, Member Transfer, Online Donation, Person Note, Pickup Restriction, Pledge, Prayer, Prayer Request and Visitation Log."
 msgstr "권장 목록은 다음과 같습니다: 구제 요청, 인계 허용자, 신원 조회, 돌봄 배정, 돌봄 요청, 헌금 집계, 환영 카드, 환영 카드 사진, 상담 사례, 헌금 가져오기, 헌금 내역서, 회의록, 교인 이명, 온라인 헌금, 교인 메모, 인계 제한, 작정 헌금, 기도, 기도 요청, 심방 기록."
+
+#. Description of a step in the Form Tour 'Vendor'
+msgid "The record is named after it, so use the name that appears on the invoices.<br><br><b>Enter a Vendor Name to continue.</b>"
+msgstr "기록 이름이 되므로 청구서에 적힌 이름을 사용하십시오.<br><br><b>계속하려면 거래처 이름을 입력하십시오.</b>"
 
 #. Description of the 'Shared From' (Dynamic Link) field in DocType 'Cit Email
 #. Address'
@@ -25473,6 +26591,14 @@ msgstr "위의 설정은 모든 교회에 적용됩니다. 여기에 행을 추�
 msgid "The settings above apply to every church. Church Roles are shared, but each church prints its own people."
 msgstr "위 설정은 모든 교회에 적용됩니다. 교회 직책은 공유되지만, 각 교회는 자기 교회 사람을 인쇄합니다."
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The small icon browsers show on a tab and in bookmarks. When a member installs the site on their phone, the icons come with the app, not from here."
+msgstr "브라우저가 탭과 북마크에 표시하는 작은 아이콘입니다. 교인이 휴대폰에 사이트를 설치할 때의 아이콘은 여기가 아니라 앱에서 제공됩니다."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The song's number in CCLI SongSelect, listed in the Song Usage report. Leave blank for a public-domain or original song."
+msgstr "CCLI SongSelect의 곡 번호이며 찬양 사용 현황 보고서에 표시됩니다. 퍼블릭 도메인이나 창작곡은 비워 두십시오."
+
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "CCLI SongSelect의 찬양 번호입니다."
@@ -25515,6 +26641,10 @@ msgstr "교인 정보를 가져온 시스템입니다. 비워 두면 스프레�
 msgid "The system this record was imported from."
 msgstr "이 기록을 가져온 원래 시스템입니다."
 
+#. Description of a step in the Form Tour 'Church Task'
+msgid "The task list puts the soonest due first, and each person assigned gets a reminder before it is due."
+msgstr "업무 목록은 마감이 가장 가까운 것을 먼저 보여 주며, 배정된 사람은 마감 전에 알림을 받습니다."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The team sees the key A, the arrangement and the MP3 on the Serving page of the member portal, and the worship leader prints the chord chart in A from the desk. During the service, the song's slides show on the screen."
 msgstr "팀은 교인 포털의 봉사 페이지에서 A 키, 편곡, MP3를 보고, 찬양 인도자는 데스크에서 A 키의 코드 악보를 인쇄합니다. 예배 중에는 찬양의 슬라이드가 화면에 표시됩니다."
@@ -25533,6 +26663,18 @@ msgstr "{0}의 본문을 사용할 수 없습니다."
 msgid "The third column at the top of the Details tab shows the person's family and marriage."
 msgstr "세부 정보 탭 위쪽의 세 번째 열에는 교인의 가족과 결혼 정보가 표시됩니다."
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The time the event starts. It's required unless the event lasts all day."
+msgstr "행사가 시작하는 시간입니다. 종일 행사가 아니면 필수입니다."
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "The title of the sermon. It is required."
+msgstr "설교의 제목입니다. 필수 항목입니다."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The title of the song. It is required."
+msgstr "찬양의 제목입니다. 필수 항목입니다."
+
 #. Description of the 'Pledged Amount' (Currency) field in DocType 'Cit Pledge'
 msgid "The total amount promised for the whole campaign."
 msgstr "캠페인 전체에 대해 약속한 총액입니다."
@@ -25549,6 +26691,14 @@ msgstr "한 헌금 집계가 한 결제 수단으로 받은 합계."
 #. Church'
 msgid "The translation used for verses printed on bulletins and slides, and the one the Bible reader opens first. Branch churches without their own use this one."
 msgstr "주보와 슬라이드에 구절을 인쇄할 때 쓰는 번역본이며, 성경 읽기 화면이 처음 여는 번역본입니다. 자체 번역본이 없는 지교회는 이 번역본을 사용합니다."
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "The translation's full name, such as English Standard Version.<br><br><b>Enter the Translation to continue.</b>"
+msgstr "English Standard Version처럼 번역본의 전체 이름입니다.<br><br><b>계속하려면 번역본을 입력하십시오.</b>"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The type of gathering (Service, Class, Meeting…), which is used to filter the attendance and giving reports.<br><br><b>Select an Event Type to continue.</b>"
+msgstr "모임의 종류(예배, 수업, 회의 등)이며, 출석 및 헌금 보고서를 걸러 볼 때 사용합니다.<br><br><b>계속하려면 행사 유형을 선택하십시오.</b>"
 
 #, python-brace-format
 msgid "The update did not add the field {0} to {1}. Restore the backup taken before the update and ask for help."
@@ -25579,6 +26729,10 @@ msgstr "웹사이트와 교인 포털은 인쇄된 주보처럼 꾸며진 하나
 msgid "The website menu is the <b>Top Bar Items</b> table in <b>Website Settings</b>, on the <b>Navbar</b> tab. Some pages, such as Announcements (/announcements) and Watch Live (/live), aren't in the menu at first. To add one:"
 msgstr "웹사이트 메뉴는 <b>웹사이트 설정</b>의 <b>내비게이션 바</b> 탭에 있는 <b>상단 바 항목</b> 표입니다. 일부 페이지는 처음에 메뉴에 없습니다. 예를 들어 교회 소식(/announcements)과 실시간 시청(/live)이 그렇습니다. 추가하는 방법:"
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The website menu. It starts with the pages that the app ships: Home, Beliefs, Sermons, Missions, Ministries, Calendar, About, Contact and Give. After that it's yours, and nothing changes it for you. If you remove a link, its page stays published, so when you save, the app asks if you want to unpublish it."
+msgstr "웹사이트 메뉴입니다. 처음에는 앱에 포함된 페이지(홈, 신앙 고백, 설교, 선교, 사역, 캘린더, 소개, 문의하기, 헌금하기)가 있습니다. 그 후에는 직접 관리하며, 아무것도 자동으로 바뀌지 않습니다. 링크를 제거해도 페이지는 게시된 상태로 남으므로, 저장할 때 게시를 취소할지 앱이 묻습니다."
+
 msgid "The website, letters and emails show these details. Change them later on the Church form."
 msgstr "웹사이트, 편지, 이메일에 이 정보가 표시됩니다. 나중에 교회 양식에서 바꿀 수 있습니다."
 
@@ -25591,6 +26745,10 @@ msgstr "읽거나 인쇄할 수 있는 매주 예배 순서"
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Giving Import'
 msgid "The whole amount the giver paid."
 msgstr "헌금자가 결제한 전체 금액입니다."
+
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "The window opens the day <i>after</i> this bulletin's own event, so the service the bulletin is for never lists itself as upcoming."
+msgstr "이 기간은 이 주보의 행사 <i>다음 날</i>부터 시작하므로, 주보가 만들어진 예배가 예정된 행사에 다시 나오지 않습니다."
 
 #. Description of the 'Printed' (Check) field in DocType 'Cit Event Schedule'
 msgid "The words were printed, such as in a bulletin. Song Usage counts it for CCLI."
@@ -25635,6 +26793,10 @@ msgstr "{0}에는 공백이나 줄바꿈이 없어야 합니다."
 #, python-brace-format
 msgid "The {0} report lists every connection."
 msgstr "{0} 보고서에 모든 연결이 나와 있습니다."
+
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Theme"
+msgstr "Theme"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "There are four ways to check in:"
@@ -26013,6 +27175,10 @@ msgstr "이 선교사는 보안 선교사입니다. 이 선교사의 정보를 �
 msgid "This notification ships with the app, so you cannot turn it on or change it here. To use it, click the ... menu, then Duplicate. Tick Enabled on the copy and save it."
 msgstr "이 알림은 앱과 함께 제공되므로 여기에서 켜거나 변경할 수 없습니다. 사용하려면 ... 메뉴를 클릭한 다음 복제를 클릭하십시오. 사본에서 사용을 체크하고 저장하십시오."
 
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "This only controls the portal. You can still print an unpublished bulletin or make a PDF of it, but members can't download it themselves."
+msgstr "이 설정은 포털만 제어합니다. 게시하지 않은 주보도 인쇄하거나 PDF로 만들 수 있지만, 교인이 직접 내려받을 수는 없습니다."
+
 msgid "This page has no content to translate."
 msgstr "이 페이지에는 번역할 내용이 없습니다."
 
@@ -26222,6 +27388,18 @@ msgstr "설교에서 <b>게시</b>를 체크하고 저장하십시오. 게시하
 msgid "Tick <b>Show in Portal</b> to share the bulletin with your members. Once they sign in, they'll see it on the <b>Bulletins</b> page of the member portal, and the newest one shows on their home page. They can read it in the browser or download the PDF. Members see only their own church's bulletins, and a visitor who opens a bulletin link goes to the login page first."
 msgstr "교인과 주보를 나누려면 <b>포털에 표시</b>를 선택하십시오. 로그인한 교인은 교인 포털의 <b>주보</b> 페이지에서 주보를 볼 수 있고, 가장 최근 주보는 홈 페이지에 표시됩니다. 브라우저에서 읽거나 PDF를 다운로드할 수 있습니다. 교인은 자기 교회의 주보만 봅니다. 주보 링크를 연 게스트는 먼저 로그인 페이지로 이동합니다."
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Tick All Day if the event has no set time. Otherwise set the start and end time."
+msgstr "정해진 시간이 없는 행사는 종일을 체크하십시오. 그렇지 않으면 시작 시간과 종료 시간을 설정하십시오."
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Tick Is Group to make this a container (e.g. a campus or building) that holds other Locations. Leave off for an actual place."
+msgstr "그룹 여부를 체크하면 다른 위치를 담는 묶음(예: 캠퍼스나 건물)이 됩니다. 실제 장소는 체크하지 마십시오."
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Tick Is Group to make this a parent (a project) that holds nested tasks, then add children under it."
+msgstr "그룹 여부를 체크해 이 업무를 하위 업무를 담는 상위 업무(프로젝트)로 만든 다음, 아래에 하위 업무를 추가하십시오."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Tick Is a Business on each vendor that is a company, shop or organization, because the name of a vendor who is a person is never sent. If a vendor's name or email matches a person in your directory, the vendor counts as a person even with Is a Business ticked. You won't see Suggest Type on an expense made for a missionary, because the Missionary sets its type."
 msgstr "회사, 상점, 단체인 거래처마다 사업체 여부를 체크하십시오. 개인인 거래처의 이름은 절대 보내지 않습니다. 이름이나 이메일이 교인 기록과 일치하는 거래처는 사업체 여부가 체크되어 있어도 개인으로 간주됩니다. 선교사를 위해 만든 지출에는 유형 추천이 표시되지 않습니다. 선교사 기록이 유형을 정하기 때문입니다."
@@ -26231,6 +27409,14 @@ msgstr "승인자가 고를 수 있게 하려면 장소 예약 양식에서 그�
 
 msgid "Tick Right or Wrong on each line, and write the correct one on the line. Fill in anything that is blank."
 msgstr "각 줄에 맞음 또는 틀림을 체크하고, 그 줄에 바른 내용을 적으십시오. 비어 있는 항목은 모두 채우십시오."
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "Tick Sensitive for a missionary in a closed country. It keeps them off the public website and the missions map, even when Publish is ticked, and out of bulletins unless Bulletin Settings includes sensitive missionaries."
+msgstr "폐쇄 국가의 선교사는 보안을 체크하십시오. 게시를 체크해도 공개 웹사이트와 선교 지도에 나타나지 않으며, 주보 설정에서 보안 선교사를 포함하지 않는 한 주보에도 실리지 않습니다."
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Tick Streamed if the service went out live, and Recorded if it was recorded. The Song Usage report counts these uses of each song for your CCLI report."
+msgstr "예배를 생방송했으면 스트리밍을, 녹화했으면 녹화를 체크하십시오. 찬양 사용 현황 보고서는 CCLI 보고를 위해 각 찬양의 이런 사용 횟수를 셉니다."
 
 msgid "Tick each fix to save. Each person is saved as the form saves them."
 msgstr "저장할 수정 사항마다 체크하십시오. 각 교인은 양식에서 저장할 때와 같은 방식으로 저장됩니다."
@@ -26254,6 +27440,14 @@ msgstr "우편을 받는 주소를 체크하십시오."
 msgid "Tick the children this person is collecting."
 msgstr "이 사람이 데려갈 어린이를 체크하십시오."
 
+#. Description of a step in the Form Tour 'Room'
+msgid "Tick this if an approver must approve each booking. Then add users to <b>Approvers</b>. Each needs the Church Staff or Church Manager role. Leave Approvers empty to let the Church Managers of the church approve. Approvers get a ToDo for each request, and only an approver can block a time."
+msgstr "승인자가 예약마다 승인해야 하면 체크하십시오. 그런 다음 <b>승인자</b>에 사용자를 추가하십시오. 각 사용자에게는 교회 직원 또는 교회 관리자 역할이 필요합니다. 승인자를 비워 두면 그 교회의 교회 관리자가 승인합니다. 승인자는 요청마다 ToDo를 받으며, 시간을 차단할 수 있는 사람은 승인자뿐입니다."
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Tick this if other groups can use the room at the same time. Two bookings that both have this ticked don't clash."
+msgstr "다른 그룹이 같은 시간에 이 장소를 함께 쓸 수 있으면 체크하십시오. 두 예약 모두 체크되어 있으면 충돌하지 않습니다."
+
 #. Description of the 'Needs Background Check' (Check) field in DocType 'Cit
 #. Ministry Team Position'
 msgid "Tick this if someone needs a current, cleared Background Check to fill this position, for example to serve children. You'll be warned when you assign a person who doesn't have one."
@@ -26266,6 +27460,10 @@ msgstr "이번에는 그룹이 모이지 않았습니다. 출석을 기록하지
 #. Description of the 'Texts' (Check) field in DocType 'Cit Phone Number'
 msgid "Tick this if the number can get texts, and untick it for a landline. A new number takes this from its Phone Type."
 msgstr "이 번호로 문자를 받을 수 있으면 체크되어 있습니다. 유선 전화이면 체크를 해제하십시오. 새 번호는 전화 유형에서 이 값을 가져옵니다."
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Tick this if the person needs another visit or call, then click <b>Schedule Follow Up</b> to book it as a new visit."
+msgstr "이 사람에게 다시 심방하거나 전화해야 하면 체크한 다음, <b>후속 조치 예약</b>을 클릭하여 새 심방으로 예약하십시오."
 
 #. Description of the 'Is a Business' (Check) field in DocType 'Cit Vendor'
 msgid "Tick this if the vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only if this is ticked."
@@ -26280,15 +27478,51 @@ msgstr "월과 일만 알 때 체크하십시오. 그러면 날짜의 연도는 
 msgid "Tick this if your church already has a website. A new site starts with it ticked. Visitors who aren't signed in then see only the login page. Members can still sign in to the member portal, but the pages about the church, and any of your Web Pages that aren't Members Only, are hidden from them too. Untick it to open the website."
 msgstr "교회에 이미 웹사이트가 있으면 이 항목을 체크하십시오. 새 사이트는 이 항목이 체크된 상태로 시작합니다. 그러면 로그인하지 않은 방문자는 로그인 페이지만 봅니다. 교인은 계속 교인 포털에 로그인할 수 있지만, 교회 소개 페이지와 교인 전용이 아닌 웹 페이지는 교인에게도 숨겨집니다. 웹사이트를 공개하려면 체크를 해제하십시오."
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this on the church's main account. The site sends church emails, notifications and invitations from it whenever no other account is chosen."
+msgstr "교회의 주 계정에 체크하십시오. 다른 계정을 고르지 않으면 사이트가 교회 이메일, 알림, 초대를 이 계정에서 보냅니다."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this only if the site should read the mail that arrives in this mailbox, such as replies and bounce reports. Its server settings then show on the <b>Incoming</b> tab. If you only want to send email, leave it off."
+msgstr "답장이나 반송 보고처럼 이 메일함에 도착하는 메일을 사이트가 읽어야 할 때만 체크하십시오. 그러면 서버 설정이 <b>Incoming</b> 탭에 표시됩니다. 이메일을 보내기만 하려면 꺼 두십시오."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Tick this only if the words and the music are free of copyright. Visitors who aren't signed in can see the slides of a public-domain song in a presentation, and no other song."
+msgstr "가사와 음악에 저작권이 없는 경우에만 체크하십시오. 로그인하지 않은 방문자는 퍼블릭 도메인 찬양의 슬라이드만 프레젠테이션에서 볼 수 있으며, 다른 찬양은 볼 수 없습니다."
+
 #. Description of the 'Text Another Number When the Primary Cannot Get Texts'
 #. (Check) field in DocType 'Cit Church'
 msgid "Tick this so that when a person's primary phone can't get texts, the text goes to their first number that can. If it's not ticked, that person gets no texts."
 msgstr "교인의 기본 전화번호로 문자를 받을 수 없을 때, 문자를 받을 수 있는 첫 번째 번호로 문자를 보내려면 체크하십시오. 체크하지 않으면 그 교인은 문자를 받지 않습니다."
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this so the site can send email through this account. The server settings then show on the <b>Outgoing</b> tab.<br><br><b>Tick Enable Outgoing to continue.</b>"
+msgstr "체크하면 사이트가 이 계정으로 이메일을 보낼 수 있습니다. 서버 설정은 <b>Outgoing</b> 탭에 표시됩니다.<br><br><b>계속하려면 Enable Outgoing을 체크하십시오.</b>"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Tick this to allow Room Bookings for the room. If a room isn't bookable, bookings are refused."
+msgstr "체크하면 이 장소에 대한 장소 예약이 허용됩니다. 예약 가능하지 않은 장소의 예약은 거부됩니다."
+
 #. Description of the 'Keep This Church Away From AI' (Check) field in DocType
 #. 'Cit Church'
 msgid "Tick this to keep this church away from Churchit's own AI features: Brief Me, Draft Note, Explain, Draft with AI, the study helpers, action items and suggestions on new requests. They then send no record of this church or its people, and staff who work only for churches that keep away no longer see their buttons. Flow chats, the Church Office agent and AI apps that connect over MCP still work on every church with each user's own permissions, so keep MCP off in System Settings while a church keeps away from AI."
 msgstr "이 교회를 Churchit 자체 AI 기능에서 제외하려면 체크하십시오. 해당 기능은 브리핑 받기, 메모 초안, 해설, AI로 초안 작성, 공부 도우미, 실행 항목, 새 요청에 대한 제안입니다. 그러면 이 기능들은 이 교회나 이 교회 교인의 기록을 보내지 않으며, AI에서 제외된 교회만 담당하는 직원에게는 해당 버튼이 더 이상 보이지 않습니다. Flow 채팅, 교회 사무실 에이전트, MCP로 연결하는 AI 앱은 각 사용자의 권한으로 모든 교회에서 계속 작동하므로, 교회를 AI에서 제외하는 동안에는 시스템 설정에서 MCP를 꺼 두십시오."
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Tick this to let people book this asset in a Room Booking, with or without a room."
+msgstr "체크하면 장소와 함께 또는 장소 없이 장소 예약에서 이 자산을 예약할 수 있습니다."
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Tick this to let the public /give webpage collect gifts toward this fund. Funds left unchecked stay internal-only."
+msgstr "체크하면 공개 /give 웹페이지에서 이 기금으로 헌금을 받을 수 있습니다. 체크하지 않은 기금은 내부 전용입니다."
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Tick this to send a booking that clashes to the approvers as a Conflict. A clash with a blocked time is always refused."
+msgstr "체크하면 겹치는 예약이 충돌로 승인자에게 전달됩니다. 차단된 시간과 겹치면 항상 거부됩니다."
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Tick this to start new donations and expense types with this fund. Only one fund can be the default for this church."
+msgstr "체크하면 새 헌금과 지출 항목이 이 기금으로 시작합니다. 이 교회의 기본 기금은 하나만 지정할 수 있습니다."
 
 #. Description of the 'Needs Background Check' (Check) field in DocType 'Cit
 #. Group'
@@ -26312,6 +27546,10 @@ msgstr "다른 업무가 이 업무를 상위 업무로 지정할 수 있게 하
 msgid "Tick {0} to turn AI on."
 msgstr "AI를 켜려면 {0}을(를) 체크하십시오."
 
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "Ticked, this adds a Signed-Up row to the Event's own attendance table. Unticking it takes the row back out. Attendance is never kept in two places."
+msgstr "체크하면 행사의 출석 표에 Signed-Up 행이 추가됩니다. 체크를 해제하면 그 행이 다시 제거됩니다. 출석은 두 곳에 따로 보관하지 않습니다."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Ticking <b>Share With Church</b> doesn't publish a letter, and no web page shows letters. It only puts the letter on the <b>Letters To Be Shared</b> report (in the sidebar and on the workspace), which lists the letters still waiting to be shared. Once you've shared one, fill in its <b>Shared Date</b> and it leaves the report. Private letters are never on it. <b>Missionary Letters</b> and <b>Person Letters</b> (in the Letters folder) list every letter."
 msgstr "<b>교회와 공유</b>를 체크해도 편지가 게시되지는 않으며, 편지를 보여 주는 웹 페이지도 없습니다. 체크하면 편지가 <b>공유할 편지</b> 보고서(사이드바와 작업 공간에 있음), 즉 아직 공유를 기다리는 편지 목록에 올라갈 뿐입니다. 편지를 공유한 뒤 <b>공유일</b>을 입력하면 보고서에서 빠집니다. 비공개 편지는 이 보고서에 나오지 않습니다. <b>선교사 편지</b>와 <b>교인 편지</b>(편지 폴더에 있음)는 모든 편지를 보여 줍니다."
@@ -26320,6 +27558,18 @@ msgstr "<b>교회와 공유</b>를 체크해도 편지가 게시되지는 않으
 #. Phone Type'
 msgid "Ticks Texts on a new number of this type, or on a number changed to it. Untick it for types such as a landline."
 msgstr "이 유형의 새 번호나 이 유형으로 바뀐 번호에 문자 수신을 체크합니다. 유선 전화 같은 유형에서는 체크를 해제하십시오."
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Tie the collection to an Event (e.g. Sunday service) to roll giving up by event in the giving and attendance reports."
+msgstr "헌금을 행사(예: 주일 예배)에 연결하면 헌금 및 출석 보고서에서 행사별로 헌금을 집계합니다."
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Tie the room to a Location so bookings and assets roll up by building or campus."
+msgstr "장소를 위치에 연결하면 예약과 자산이 건물이나 캠퍼스별로 집계됩니다."
+
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Tie to a Group"
+msgstr "그룹에 연결"
 
 msgid "Time"
 msgstr "시간"
@@ -26345,6 +27595,14 @@ msgstr "봉사 횟수(90일)"
 
 msgid "Times Used"
 msgstr "사용 횟수"
+
+#. Title of a step in the Form Tour 'Church Manager'
+msgid "Timezone"
+msgstr "시간대"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Timing"
+msgstr "시간"
 
 #. Label of the title (Data) field in DocType 'Cit Bulletin'
 #. Label of the title (Data) field in DocType 'Cit Bulletin Prayer Request'
@@ -26588,6 +27846,10 @@ msgstr "새로 시작하려면 모든 데이터 삭제를 클릭하십시오. �
 msgid "To the Pastor and Congregation:"
 msgstr "목사님과 회중 여러분께:"
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "To turn AI on, tick this and the acknowledgment that shows below it, then save. On a site with many churches, only a System Manager or a Church Manager of every church can turn it on. Turning AI off closes MCP, but connected apps keep their tokens until you revoke them."
+msgstr "AI를 켜려면 이것과 그 아래에 나타나는 확인란을 체크한 다음 저장하십시오. 교회가 여럿인 사이트에서는 시스템 관리자 또는 모든 교회의 교회 관리자만 켤 수 있습니다. AI를 끄면 MCP가 닫히지만, 연결된 앱은 직접 취소하기 전까지 토큰을 계속 보유합니다."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "To turn AI on:"
 msgstr "AI를 켜려면:"
@@ -26614,6 +27876,10 @@ msgstr "주제"
 #. Label of the topic_type (Link) field in DocType 'Cit Prayer Topic'
 msgid "Topic Type"
 msgstr "주제 유형"
+
+#. Title of a step in the Form Tour 'Prayer'
+msgid "Topics"
+msgstr "주제"
 
 #. Label of the total (Currency) field in DocType 'Cit Collection Fund Total'
 #. Label of the total (Currency) field in DocType 'Cit Collection Payment Type
@@ -26643,6 +27909,10 @@ msgstr "헌금 합계"
 #. Collection'
 msgid "Totals"
 msgstr "합계"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Track Attendance"
+msgstr "출석 확인"
 
 #. Description of the Onboarding Step 'Prayer Requests'
 msgid "Track the prayer requests of your congregation. Managers can create them, users can submit them, and guests can submit anonymous prayer requests."
@@ -26755,6 +28025,10 @@ msgstr "다중 교회를 켜시겠습니까? 저장하면 기존의 모든 기�
 msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
 msgstr "각 미리 알림은 알림이 아니라 여기에서 켜고 일수를 설정하십시오. 여기에서 저장하면 알림에서 변경한 내용이 모두 여기의 설정으로 바뀝니다."
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."
+msgstr "켜면 이 행사가 일정에 따라 반복됩니다. 그런 다음 반복 주기, 반복 간격, 요일 필드, 반복 종료일, 미리 만들 주 수가 어떤 회차를 만들지 정합니다."
+
 #. Label of the acknowledged_on (Datetime) field in DocType 'Cit AI Settings'
 msgid "Turned On"
 msgstr "켠 일시"
@@ -26800,6 +28074,10 @@ msgstr "다중 교회를 켜면 모든 기록과 모든 사용자가 바뀝니�
 #. Description of a DocType
 msgid "Turns one shipped website page on or off."
 msgstr "앱에 포함된 웹사이트 페이지 하나를 켜거나 끕니다."
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Turns the giving form on the public /give webpage on or off. When it's off, visitors see an 'unavailable' notice instead. Online giving needs the Payments app, so it's off until a System Manager installs it."
+msgstr "공개 /give 웹페이지의 헌금 양식을 켜거나 끕니다. 꺼져 있으면 방문자에게 '이용할 수 없음' 안내가 대신 표시됩니다. 온라인 헌금에는 Payments 앱이 필요하므로, 시스템 관리자가 설치하기 전까지는 꺼져 있습니다."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
@@ -26858,6 +28136,10 @@ msgstr "John 3:16-18(요한복음 3:16-18)처럼 성경 구절을 입력하십�
 msgid "Type of Attendance"
 msgstr "출석 유형"
 
+#. Title of a step in the Form Tour 'Background Check'
+msgid "Type of Check"
+msgstr "조회 유형"
+
 #. Label of the type (Data) field in DocType 'Cit Event Type'
 msgid "Type of Event"
 msgstr "행사 유형"
@@ -26866,8 +28148,16 @@ msgstr "행사 유형"
 msgid "Type of Payment"
 msgstr "결제 수단"
 
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Type of Visit"
+msgstr "심방 유형"
+
 msgid "Type the first letter of each word"
 msgstr "각 단어의 첫 글자 입력"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "Type the passages this belief rests on, such as Romans 3:23; Ephesians 2:8-9. They show beneath the statement on the website."
+msgstr "이 신앙 고백의 근거가 되는 구절을 Romans 3:23; Ephesians 2:8-9처럼 입력하십시오. 웹사이트에서 고백문 아래에 표시됩니다."
 
 msgid "Type the reference of the passage."
 msgstr "성경 구절을 입력하십시오."
@@ -26931,6 +28221,10 @@ msgstr "텍스트 파일에 알 수 없는 책이 있습니다: {0}"
 #. Response'
 msgid "Unpaid"
 msgstr "미결제"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "Unpublished beliefs stay internal. Tick to show this on the public Beliefs webpage."
+msgstr "게시하지 않은 신앙 고백은 내부에만 남습니다. 체크하면 공개 신앙 고백 웹페이지에 표시됩니다."
 
 msgid "Unschedule"
 msgstr "예약 취소"
@@ -27080,6 +28374,10 @@ msgstr "긴급 기도 요청"
 msgid "Urgent prayer request open"
 msgstr "미해결 긴급 기도 요청"
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Urgent requests are surfaced at the top of prayer lists and notifications."
+msgstr "긴급 요청은 기도 목록과 알림의 맨 위에 표시됩니다."
+
 msgid "Use"
 msgstr "사용"
 
@@ -27094,10 +28392,22 @@ msgstr "Churchit에서 AI 사용"
 msgid "Use Category"
 msgstr "분류 사용"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use IMAP"
+msgstr "Use IMAP"
+
 #. Description of the 'Cards' (Section Break) field in DocType 'Cit Contact
 #. Verification'
 msgid "Use Print to print the cards. When one comes back, click Record Returned Card or Scan Card."
 msgstr "인쇄 메뉴에서 카드를 인쇄하십시오. 카드가 돌아오면 회수된 카드 기록 또는 카드 스캔을 클릭하십시오."
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use SSL"
+msgstr "Use SSL"
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use TLS"
+msgstr "Use TLS"
 
 msgid "Use This Mapping"
 msgstr "이 매핑 사용"
@@ -27164,6 +28474,10 @@ msgstr "이 주소로 연락받기"
 #. Group in Cit Question Set's connections
 msgid "Used By"
 msgstr "사용처"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Used to flag over-capacity bookings."
+msgstr "정원을 초과한 예약을 표시하는 데 사용합니다."
 
 #. Label of the user (Link) field in DocType 'Cit Push Subscription'
 #. Label of the user (Link) field in DocType 'Cit Room Approver'
@@ -27275,6 +28589,10 @@ msgstr "심방일"
 msgid "Visit Type"
 msgstr "심방 유형"
 
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Visit Type groups visits (Hospital, Home, Phone…) for pastoral-care reports.<br><br><b>Select a Visit Type to continue.</b>"
+msgstr "심방 유형은 목양 보고서를 위해 심방(병원, 가정, 전화 등)을 분류합니다.<br><br><b>계속하려면 심방 유형을 선택하십시오.</b>"
+
 #. Label of a Sidebar Item
 msgid "Visit Types"
 msgstr "심방 유형"
@@ -27345,6 +28663,10 @@ msgstr "방문 횟수"
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Check-In'
 msgid "Volunteer"
 msgstr "봉사자"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Volunteer Sign-Ups"
+msgstr "봉사 신청"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Volunteers who can't come can ask someone else to take their place. On the Serving page, or on the page the request email opens, they click <b>Ask someone else</b> and choose a person. The list shows only people in that position who are free then."
@@ -27623,6 +28945,18 @@ msgstr "잘하셨습니다! 교회 설정이 순조롭게 진행되고 있습니
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers can read it. AI never changes the request; a person decides."
 msgstr "AI가 새 기도 요청이나 돌봄 요청에 대해 제안한 내용입니다: 유형, 긴급도, 발견한 표시, 그리고 기도 요청의 경우 온 교회를 위한 문구입니다. 교회 목양, 교회 관리자, 시스템 관리자만 읽을 수 있습니다. AI는 요청을 절대 변경하지 않으며, 사람이 결정합니다."
 
+#. Title of a step in the Form Tour 'Care Request'
+msgid "What Is Needed"
+msgstr "필요한 도움"
+
+#. Title of a step in the Form Tour 'Church AI Settings'
+msgid "What No Switch Stops"
+msgstr "어떤 스위치로도 막을 수 없는 것"
+
+#. Title of a step in the Form Tour 'Event Sign-Up'
+msgid "What They Are Bringing"
+msgstr "가져올 물품"
+
 #. Description of a DocType
 msgid "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up."
 msgstr "방문자가 환영 카드 양식에 작성한 내용입니다. Churchit이 해당 교인을 찾거나 추가하고 후속 관리를 시작합니다."
@@ -27652,6 +28986,10 @@ msgstr "사용 목적"
 #. 'Cit People Settings'
 msgid "What people added from now on share until they change it. People already on file keep their own choice."
 msgstr "앞으로 추가되는 교인은 본인이 바꿀 때까지 이 설정대로 공유합니다. 이미 등록된 교인은 각자의 선택을 유지합니다."
+
+#. Description of a step in the Form Tour 'Church Email'
+msgid "What people see in their inbox, so keep it short and clear.<br><br><b>Enter a Subject to continue.</b>"
+msgstr "받는 사람의 받은편지함에 보이는 내용이므로 짧고 분명하게 쓰십시오.<br><br><b>계속하려면 제목을 입력하십시오.</b>"
 
 msgid "What should happen, step by step?"
 msgstr "단계별로 어떤 일이 일어나야 합니까?"
@@ -27814,6 +29152,18 @@ msgstr "AI가 켜져 있으면 Churchit 보고서 대부분의 메뉴(오른쪽 
 msgid "When AI is turned on, you can open a pair and click <b>View</b>, then <b>Explain Match</b>, to read in a few sentences why the two may be one person and which value of each field to keep. AI never merges people."
 msgstr "AI가 켜져 있으면 한 쌍에서 <b>보기</b>, <b>일치 해설</b>을 차례로 클릭하면 두 기록이 같은 사람일 수 있는 이유와 각 필드에서 어떤 값을 남길지를 몇 문장으로 설명합니다. AI는 교인을 병합하지 않습니다."
 
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "When It Ends"
+msgstr "종료 시점"
+
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "When It Starts"
+msgstr "시작 시점"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "When It Was Received"
+msgstr "받은 시점"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "When a System Manager approves a member's Personal Data Deletion Request, Churchit removes the data in the same way."
 msgstr "시스템 관리자가 교인의 개인 정보 삭제 요청(Personal Data Deletion Request)을 승인하면 Churchit은 같은 방식으로 정보를 삭제합니다."
@@ -27916,6 +29266,14 @@ msgstr "교인 등록이 마지막으로 바뀐 날로, 기록의 변경 이력�
 #. Description of the 'Status Changed On' (Date) field in DocType 'Cit Person'
 msgid "When the Status last changed, from the record's history."
 msgstr "상태가 마지막으로 바뀐 날로, 기록의 변경 이력에서 가져옵니다."
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "When the booking ends. It is required."
+msgstr "예약이 끝나는 시간입니다. 필수 항목입니다."
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "When the church obtained the asset. Useful for depreciation and insurance records."
+msgstr "교회가 이 자산을 취득한 때입니다. 감가상각과 보험 기록에 유용합니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "When the gateway confirms a payment, Churchit checks what the gateway charged against the Online Donation:"
@@ -28047,6 +29405,18 @@ msgstr "교회가 Churchit으로 옮길 때 다른 교회 관리 시스템이나
 msgid "When:"
 msgstr "일시:"
 
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Where Enquiries Go"
+msgstr "문의가 가는 곳"
+
+#. Title of a step in the Form Tour 'Room'
+msgid "Where It Is"
+msgstr "장소의 위치"
+
+#. Title of a step in the Form Tour 'Church Asset'
+msgid "Where It Lives"
+msgstr "보관 위치"
+
 #. Description of a DocType
 msgid "Where a missionary stands with the church: Active, Pending, Inactive, or a status the church adds. Inactive missionaries are left out of the Church Directory and the bulletin's Missionary of the Week."
 msgstr "선교사와 교회의 관계 상태입니다: 활성, 대기 중, 비활성 또는 교회가 추가한 상태. 비활성 선교사는 교회 요람과 주보의 이 주의 선교사에서 빠집니다."
@@ -28118,6 +29488,10 @@ msgstr "AI가 켜져 있고 이 문장이 없으면, 시스템 관리자는 AI �
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "AI가 켜져 있는 동안, 트리거가 게스트나 교인이 작성하는 기록을 감시하면 Churchit은 경고하지만 트리거는 저장합니다. 이런 기록은 구제 요청, 돌봄 요청, 댓글, 커뮤니케이션, 환영 카드, 양식 응답, 행사 신청, 그룹 파일, 그룹 가입 요청, 사역팀 배정, 사역 불가일, 온라인 헌금, 교인, 기도, 기도 요청, 장소 예약입니다. 이런 기록의 텍스트에는 AI를 향한 지시가 들어 있을 수 있습니다."
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
+msgstr "이 설정이 꺼져 있으면, 보안으로 표시된 선교사를 싣는 주보는 섹션을 조용히 빼지 않고 저장을 거부합니다."
+
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
 msgid "While this is off, AI apps cannot connect and Churchit's AI features stay off."
@@ -28140,11 +29514,35 @@ msgstr "볼 수 있는 사람"
 msgid "Who Can Use It"
 msgstr "사용 권한"
 
+#. Title of a step in the Form Tour 'Bulletin Settings'
+msgid "Who Is Celebrated"
+msgstr "기념 대상"
+
+#. Title of a step in the Form Tour 'Event Sign-Up'
+msgid "Who Is Signing Up"
+msgstr "신청자"
+
 #. Label of the section_break_household (Section Break) field in DocType 'Cit
 #. Connection Card'
 #. Label of a field in the connection-card Web Form
 msgid "Who Is With You?"
 msgstr "함께 오신 분"
+
+#. Title of a step in the Form Tour 'Prayer Request'
+msgid "Who It Is For"
+msgstr "기도 대상"
+
+#. Title of a step in the Form Tour 'Prayer'
+msgid "Who Prayed"
+msgstr "기도한 사람"
+
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Who Visited"
+msgstr "심방자"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Who Was Paid"
+msgstr "지급 대상"
 
 #. Label of the present (Data) field in DocType 'Cit Discipline Step'
 msgid "Who Was There"
@@ -28168,6 +29566,10 @@ msgstr "가정에서 누가 함께 옵니까?"
 #. Line'
 msgid "Who gave, which differs from the statement recipient on a household statement."
 msgstr "헌금한 사람입니다. 가정 내역서에서는 내역서를 받는 사람과 다를 수 있습니다."
+
+#. Description of a step in the Form Tour 'Church Email'
+msgid "Who gets it. Active People is everyone whose Status is Active. Active Members is only those whose Membership is Member. Group sends it to the members of one Group, Smart List to the people on a saved list, and Chosen People to the people you pick. People who have died, and anyone who doesn't allow the Purpose, are always left out."
+msgstr "받는 대상입니다. 모든 활성 교인은 상태가 활성인 모든 사람입니다. 활성 등록 교인은 교인 등록이 등록 교인인 사람만입니다. 그룹은 한 그룹의 구성원에게, 스마트 목록은 저장된 목록의 사람에게, 선택한 교인은 직접 고른 사람에게 보냅니다. 세상을 떠난 사람과 해당 목적을 허용하지 않은 사람은 항상 제외됩니다."
 
 #. Description of the 'Assign To' (Link) field in DocType 'Cit Follow-up Step'
 msgid "Who gets the card's to-do at this step. They must be able to see the workflow's church. If you leave it empty, nobody is told when a card reaches this step."
@@ -28198,6 +29600,10 @@ msgstr "이 기록의 대상입니다(예: 부부와 자녀, 또는 단체의 �
 #. Person'
 msgid "Who to call in an emergency, for someone with no household adult in Churchit, such as a visiting child."
 msgstr "방문한 어린이처럼 Churchit에 같은 가정의 성인이 없는 사람을 위해, 비상시 연락할 사람입니다."
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Who was present. Record them here rather than in the minutes text, so attendance can be checked without anyone reading the minutes."
+msgstr "참석자입니다. 회의록 본문이 아니라 여기에 기록해야 회의록을 읽지 않고도 출석을 확인할 수 있습니다."
 
 #. Option for the 'Visibility' (Select) field in DocType 'Cit Prayer Request'
 #. Option in a Select field in the prayer-request-anonymous Web Form
@@ -28383,6 +29789,10 @@ msgstr "보내기 전에 문자 내용을 작성하십시오."
 
 msgid "Write the request."
 msgstr "요청 내용을 입력하십시오."
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Write what to pray for. It's required, except for the Unspoken and Salvation types."
+msgstr "무엇을 기도할지 적으십시오. Unspoken 및 Salvation 유형을 제외하면 필수입니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Write your bank transfer, standing order or mail details in <b>Other Ways to Give</b> on the Messages tab of <b>Giving Settings</b>. The Give page shows this text below the form. If online giving is off, the page shows only this text and a note that online giving isn't available. Enter these gifts in a collection as usual."
@@ -28676,6 +30086,10 @@ msgstr "어떤 분류에도 메모를 추가할 권한이 없습니다."
 msgid "You may not read {0}."
 msgstr "{0}을(를) 읽을 권한이 없습니다."
 
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "You may want to update the timezone if it doesn't match what you would expect."
+msgstr "시간대가 예상과 다르면 변경하는 것이 좋습니다."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "You must fill in <b>Gift ID</b>, <b>Date</b>, <b>Amount</b>, <b>Fund</b> and <b>Payment Type</b>."
 msgstr "<b>헌금 ID</b>, <b>날짜</b>, <b>금액</b>, <b>기금</b>, <b>결제 수단</b>을 반드시 입력해야 합니다."
@@ -28880,6 +30294,10 @@ msgstr "로그인 계정이 교인 기록에 연결되어 있지 않습니다. �
 msgid "Your login is not linked to anyone in the church directory. Please ask the church office."
 msgstr "로그인 계정이 교회 요람의 어떤 교인과도 연결되어 있지 않습니다. 교회 사무실에 문의하십시오."
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "Your logo, shown at the left of the website menu. A transparent PNG works best. The menu sets its own height for the logo."
+msgstr "웹사이트 메뉴 왼쪽에 표시되는 로고입니다. 배경이 투명한 PNG가 가장 좋습니다. 메뉴가 로고의 높이를 정합니다."
+
 msgid "Your message"
 msgstr "메시지"
 
@@ -28903,6 +30321,10 @@ msgstr "미완료 할 일"
 msgid "Your own"
 msgstr "내 기도 요청"
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "Your pastors, elders and staff, each with a photo and a short bio. These rows are typed here rather than pulled from Person records, so a leader's page entry is yours to word."
+msgstr "담임목사, 장로, 직원을 각각 사진과 짧은 약력과 함께 소개합니다. 이 행들은 교인 기록에서 가져오지 않고 여기에 직접 입력하므로, 지도자 소개 문구는 원하는 대로 쓸 수 있습니다."
+
 #. Success message of the Module Onboarding 'People'
 msgid "Your people, families, and groups are taking shape."
 msgstr "교인, 가족, 그룹이 자리를 잡아 가고 있습니다."
@@ -28923,6 +30345,10 @@ msgstr "작정 헌금이 저장되었습니다."
 #. Success message of the Module Onboarding 'Prayers'
 msgid "Your prayer ministry is ready."
 msgstr "기도 사역이 준비되었습니다."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Your provider's outgoing (SMTP) server, e.g. <code>smtp.gmail.com</code>. Picking a <b>Service</b> fills this in. Otherwise, search your provider's help pages for \"SMTP settings\", or look in the settings of an email app that already sends from this address. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for."
+msgstr "제공업체의 발신(SMTP) 서버입니다. 예: <code>smtp.gmail.com</code>. <b>Service</b>를 선택하면 자동으로 채워집니다. 그렇지 않으면 제공업체의 도움말에서 \"SMTP settings\"를 검색하거나, 이미 이 주소로 메일을 보내는 메일 앱의 설정을 확인하십시오. 무엇을 문의해야 하는지는 <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">이메일 제공업체에서 필요한 서버 설정</a>에 나와 있습니다."
 
 msgid "Your registration was not saved. Please check the form and try again."
 msgstr "신청이 저장되지 않았습니다. 양식을 확인하고 다시 시도하십시오."

@@ -6294,6 +6294,10 @@ msgstr "背景查核記錄一個人接受過的篩查，讓帶領人知道誰已
 msgid "A Belief is one statement of what your church believes, such as \"Salvation by grace through faith\", with the Bible passages it rests on. Published beliefs make up the <b>Beliefs</b> page of your website."
 msgstr "信條是對教會所信內容的一項宣告，例如「因信得救，本乎恩」，並附上其所依據的經文段落。已發佈的信條會組成您網站的<b>信條</b>頁面。"
 
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "A Bible Reference printed on the cover. The church's own key verse is separate, and prints inside when Church Verse is switched on below."
+msgstr "印在封面上的經文出處。教會自己的金句是另外的欄位，當下方的「教會經文」開啟時會印在內頁。"
+
 #. Description of the Onboarding Step 'Bible Translations'
 msgid "A Bible Translation holds the text that references are read in: the Bible reader, bulletin verses, sermon slides and Bible Memory all use it. A free translation such as the BSB or KJV downloads its own text. For any other, such as the NIV, you need to import the text from a copy your church is licensed to use."
 msgstr "聖經譯本保存顯示經文出處時所用的經文：聖經閱讀器、週報經節、講道投影片和背經都使用它。BSB 或 KJV 等免費譯本會自行下載經文。其他譯本（例如 NIV）需要從您教會獲得授權使用的副本匯入經文。"
@@ -6557,6 +6561,10 @@ msgstr "系統管理員可以在人員和家庭表單上新增教會自己的欄
 msgid "A Tithely ChMS (Breeze) people export, for Data Import. Its fields are the export's columns, so the file maps as it is. No records are kept here: each row adds or updates a Person, their Family and their Address."
 msgstr "Tithely ChMS（Breeze）的人員匯出檔，用於資料匯入。它的欄位就是匯出檔的欄，所以檔案可直接對應。它不保留記錄：每一列會新增或更新一位人員、其家庭和地址。"
 
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "A User Import reads its text from here: a CSV file with the columns book, chapter, verse and text. For a free translation, this fills in by itself after the download."
+msgstr "使用者匯入的譯本從這裡讀取經文：一個含有 book、chapter、verse 和 text 欄位的 CSV 檔案。免費譯本在下載後會自動填入。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "A Vendor is a company or person that the church pays, such as the electric company or a plumber."
 msgstr "收款對象是教會付款的公司或個人，例如電力公司或水電工。"
@@ -6602,6 +6610,14 @@ msgstr "可預約的場地或設施（禮拜堂、教室、團契廳）。"
 
 msgid "A booking from this page can last up to one day. Ask the church office for a longer one."
 msgstr "從這個頁面預約的時間最長為一天。如需更長時間，請洽詢教會辦公室。"
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "A budget covers one date range and is named after it. Overlapping budgets are allowed but warn on save: the budget reports show one budget at a time, so spending would be split between them.<br><br><b>Set a Start Date to continue.</b>"
+msgstr "一份預算涵蓋一段日期範圍，並以此命名。預算期間可以重疊，但儲存時會提出警告：預算報表一次只顯示一份預算，重疊期間的支出會分散在兩份預算之間。<br><br><b>請設定開始日期後繼續。</b>"
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "A bulletin belongs to one Event, and picking it does most of the work: the section switches come from Bulletin Settings, the Order of Worship is the event's own schedule, this week's missionary is chosen, and the open prayer requests are pulled in.<br><br><b>Pick an Event to continue.</b>"
+msgstr "一份週報屬於一場聚會，選好聚會就完成了大部分工作：各區塊的開關會從週報設定帶入，崇拜程序就是該聚會自己的流程，本週的宣教士會選好，尚未結束的代禱事項也會帶入。<br><br><b>請選擇聚會後繼續。</b>"
 
 #. Description of the 'Triggers' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
@@ -6708,6 +6724,10 @@ msgstr "死亡日期不能早於出生日期。"
 msgid "A death date cannot be in the future."
 msgstr "死亡日期不能在未來。"
 
+#. Description of a step in the Form Tour 'Church'
+msgid "A description of the church, shown in the About section of the public home page and on the About Us page. Write your own text here."
+msgstr "教會的介紹，顯示在公開首頁的「關於」區段和「關於我們」頁面。請在這裡寫下您自己的文字。"
+
 msgid "A details link changes only the person it was sent to."
 msgstr "詳細資料連結只會變更收到連結的那個人。"
 
@@ -6738,6 +6758,18 @@ msgstr "供聽眾使用的講道填空大綱，作為週報的講道筆記插頁
 #. Description of the 'Handout' (Link) field in DocType 'Cit Sermon'
 msgid "A fill-in-the-blank outline printed as the sermon notes insert of a Bulletin. To start one from the notes, use Actions, Create Handout."
 msgstr "填空式大綱，作為週報的講道筆記插頁列印。要從備註開始建立一份大綱，請點選「動作」，再點選「建立講道大綱」。"
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "A first name is required. A job name such as 'Office' or 'Pastor' is fine."
+msgstr "名字為必填。用「Office」或「Pastor」這類職務名稱也可以。"
+
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"A first name is the only required (*) field.\n"
+"Let's give this person one."
+msgstr ""
+"名字是唯一必填（*）的欄位。\n"
+"讓我們為這個人填上名字。"
 
 #. Description of a DocType
 msgid "A follow-up process: the steps a person moves through, and who handles each one. Cards can start on it automatically."
@@ -6859,6 +6891,10 @@ msgstr "每個勾選項目下方都有一行說明 AI 目前是否在使用，�
 msgid "A link to the media, such as a recording on another site."
 msgstr "媒體的連結，例如其他網站上的錄音。"
 
+#. Description of a step in the Form Tour 'Vendor'
+msgid "A linked Address record rather than free text, so the same address can be reused and corrected in one place."
+msgstr "使用連結的地址紀錄而非自由輸入的文字，同一個地址可以重複使用，也能在一處更正。"
+
 #. Paragraph text in the Help Workspace
 msgid "A list remembers the filters and the sort you last used on it. The number next to <b>Filters</b> at the top of the list shows how many filters are on. Click the x next to it to clear them. If you open a list from a shortcut with a count, or from a link on another page, that puts its filter on the list too."
 msgstr "清單會記住您上次在其上使用的篩選條件和排序。清單頂端<b>篩選條件</b>旁的數字顯示開啟了多少個篩選條件。點選旁邊的 x 即可清除。帶有數字的捷徑，或來自其他頁面的連結，也會在清單上套用其篩選條件。"
@@ -6868,6 +6904,10 @@ msgstr "在您自己電腦上的本機 AI 模型，例如使用 Ollama 或 LM St
 
 msgid "A local model can take several minutes."
 msgstr "本機模型可能需要幾分鐘。"
+
+#. Description of a step in the Form Tour 'Church'
+msgid "A logo or photo of your church. It shows in the bulletin, the directory and on the website."
+msgstr "教會的標誌或照片。會顯示在週報、通訊錄和網站上。"
 
 #. Description of the 'Previous Last Name' (Data) field in DocType 'Cit Person'
 msgid "A maiden name or other earlier last name. You can search for the person by it."
@@ -7228,14 +7268,58 @@ msgstr "一組請人核對教會所存聯絡資料的紙本卡片。每頁列印
 msgid "A shared fund names no church, so the gift keeps the church it was given to."
 msgstr "共用基金不屬於任何教會，因此奉獻款會保留其所奉獻的教會。"
 
+#. Description of a step in the Form Tour 'Church'
+msgid "A short abbreviation for the church name (e.g. \"GCC\" for Grace Community Church). It's used in reports and other places where space is limited."
+msgstr "教會名稱的簡短縮寫（例如 Grace Community Church 為「GCC」）。用於報表和其他空間有限的地方。"
+
 #. Description of the 'About' (Text Editor) field in DocType 'Cit Church'
 msgid "A short description of the church, shown on the About Us web page."
 msgstr "教會的簡短說明。「關於我們」網頁會顯示它。"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "A short heading for this belief, such as 'The Bible' (required)."
+msgstr "這項信條的簡短標題，例如「聖經」（必填）。"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "A short label for this account, e.g. <em>Office</em>, <em>Pastor Inbox</em>, or <em>Giving</em>. It's what you'll see in lists and selectors, and it doesn't need to match the email address."
+msgstr "此帳號的簡短標籤，例如<em>辦公室</em>、<em>牧師信箱</em>或<em>奉獻</em>。它會顯示在清單和選單中，不必與電子郵件地址相同。"
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "A short name for the meeting, such as 'Elder Board, March' (required)."
+msgstr "會議的簡短名稱，例如「長老會議，三月」（必填）。"
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "A short name for the task. It is required."
+msgstr "任務的簡短名稱。此欄必填。"
+
+#. Description of a step in the Form Tour 'Expense'
+msgid "A short name for this expense, such as 'Roof repair' (required)."
+msgstr "這筆支出的簡短名稱，例如「屋頂修繕」（必填）。"
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "A short name for this item, such as 'Sound mixer' (required)."
+msgstr "這項物品的簡短名稱，例如「混音器」（必填）。"
 
 #. Description of the 'Abbreviation' (Data) field in DocType 'Cit Bible
 #. Translation'
 msgid "A short name such as BSB or ESV. It names the translation throughout the app."
 msgstr "簡稱，例如 BSB 或 ESV。整個應用程式都用它來稱呼該譯本。"
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "A short name such as ESV. The app names the translation by it everywhere.<br><br><b>Enter the Abbreviation to continue.</b>"
+msgstr "簡短名稱，例如 ESV。應用程式各處都用它稱呼這個譯本。<br><br><b>請輸入簡稱後繼續。</b>"
+
+#. Description of a step in the Form Tour 'Church'
+msgid ""
+"A short statement of the church's purpose or calling.\n"
+"It appears under the welcome on the public home page."
+msgstr ""
+"教會宗旨或呼召的簡短聲明。\n"
+"它會顯示在公開首頁的歡迎詞下方。"
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "A short title that tells others what to pray for. It's required."
+msgstr "讓別人知道要為什麼禱告的簡短標題。此欄必填。"
 
 #. Description of a DocType
 msgid "A sign-up record indicating a person's intent to attend a church event."
@@ -7435,6 +7519,10 @@ msgstr "這個網站已關閉 AI。有人開啟 AI 時，這個選擇才會生�
 msgid "AI is off until a Church Manager or a System Manager turns it on, and your church can leave it off. Read what an AI app can see, change and send before you decide."
 msgstr "在教會管理員或系統管理員開啟之前，AI 一直是關閉的，您的教會也可以讓它保持關閉。決定之前，請先閱讀 AI 應用程式可以查看、變更和傳送什麼。"
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "AI is off until a Church Manager or a System Manager turns it on, and your church can leave it off. This summary and the warnings below say what an AI app can see, change and send."
+msgstr "AI 預設關閉，直到教會管理員或系統管理員將它開啟，您的教會也可以一直保持關閉。此摘要和下方的警告說明 AI 應用程式可以看到、變更和傳送哪些內容。"
+
 msgid "AI is reading the photo. A local model can take several minutes."
 msgstr "AI 正在讀取照片。本機模型可能需要數分鐘。"
 
@@ -7536,6 +7624,10 @@ msgstr "已接受"
 msgid "Account"
 msgstr "會計科目"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Account Name"
+msgstr "帳號名稱"
+
 #. Label of a Sidebar Item
 msgid "Accounting"
 msgstr "會計"
@@ -7546,6 +7638,10 @@ msgstr "會計"
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "確認文字"
+
+#. Title of a step in the Form Tour 'Church Asset'
+msgid "Acquired"
+msgstr "取得日期"
 
 #. Label of the acquisition_date (Date) field in DocType 'Cit Asset'
 msgid "Acquisition Date"
@@ -7604,6 +7700,10 @@ msgstr "活躍會友"
 msgid "Active Members"
 msgstr "活躍會友"
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Active Members keeps visitors and former members out of the birthday and anniversary lists. <b>Days From Event Date</b> beside it sets how long a window each covers."
+msgstr "「活躍會友」會讓來訪者和以前的會友不出現在生日及紀念日名單中。旁邊的<b>距聚會日期的天數</b>設定每份名單涵蓋多長的期間。"
+
 msgid "Active Only"
 msgstr "僅限活躍"
 
@@ -7614,6 +7714,10 @@ msgstr "活躍人員"
 #. Description of the 'Send To' (Select) field in DocType 'Cit Email'
 msgid "Active People is everyone whose Status is Active, while Active Members is only those whose Membership is Member. People who have died, and anyone who doesn't allow the Purpose, are always left out."
 msgstr "活躍人員是狀態為活躍的所有人。活躍會友只是會籍為會友的人。已過世的人，以及不允許這個目的的人，一律不會列入。"
+
+#. Title of a step in the Form Tour 'Fund'
+msgid "Active Period"
+msgstr "有效期間"
 
 #. Name of a report
 #. Label of a Sidebar Item
@@ -7631,6 +7735,14 @@ msgstr "依類型統計的目前代禱事項"
 
 msgid "Active Tokens"
 msgstr "有效權杖"
+
+#. Description of a step in the Form Tour 'Person'
+msgid "Active is for everyone who still takes part in the church. When someone leaves, set it to Inactive and give the reason. A Death life event sets it for you."
+msgstr "「活躍」適用於所有仍參與教會生活的人。有人離開時，請設為不活躍並填寫原因。過世的生命事件會自動設定。"
+
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Active or Inactive"
+msgstr "活躍或不活躍"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Active prayer requests appear here by type."
@@ -7756,6 +7868,16 @@ msgstr "新增檔案"
 msgid "Add a file and the members of the group can open it."
 msgstr "新增檔案後，小組成員就可以開啟它。"
 
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Add a last name.\n"
+"You'll need it if you want to create a family from this person.\n"
+"After you save, the full name shows as the title of the form."
+msgstr ""
+"加上姓氏。\n"
+"如果您想用這個人建立家庭，就需要姓氏。\n"
+"儲存後，全名會顯示為表單的標題。"
+
 msgid "Add a mobile number to your user, or a phone to your Person, to get a test text."
 msgstr "請在您的使用者新增手機號碼，或在您的人員記錄新增電話，才能收到測試簡訊。"
 
@@ -7786,6 +7908,10 @@ msgstr "有照片時請盡量新增。網站會把它顯示在宣教士的卡片
 #. Check-In Settings'
 msgid "Add a row for a church whose station prints somewhere else. Fields left blank in a row use the settings above."
 msgstr "請為在其他地方列印的教會新增一列。列中留空的欄位會使用上方的設定。"
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Add a row per gift with its Fund and Payment Type. Leave Person blank for anonymous gifts. Fund Totals and Payment Type Totals add up on their own.<br><br><b>Add at least one donation row to continue.</b>"
+msgstr "每筆奉獻新增一列，填上基金和付款方式。匿名奉獻請將「人員」留空。基金合計和付款方式合計會自動加總。<br><br><b>請至少新增一列奉獻後繼續。</b>"
 
 #. Label of an action in the Onboarding Step 'Agencies'
 msgid "Add an Agency"
@@ -7830,6 +7956,10 @@ msgstr "新增日期"
 msgid "Add dates you cannot serve"
 msgstr "新增無法服事的日期"
 
+#. Description of a step in the Form Tour 'Family'
+msgid "Add each Person and their relationship to the Primary Contact. A Person belongs to one family; adding them here links the relationship both ways.<br><br><b>Add at least one family member to continue.</b>"
+msgstr "新增每位人員及其與主要聯絡人的關係。一個人只屬於一個家庭；在這裡加入會建立雙向的關係。<br><br><b>請至少新增一位家庭成員後繼續。</b>"
+
 msgid "Add each missionary or missionary family your church supports, or leave this empty. They stay off the website until you tick Publish on each one."
 msgstr "新增您教會支持的每位宣教士或宣教士家庭，或保持空白。在您為每位勾選發佈之前，他們不會出現在網站上。"
 
@@ -7845,9 +7975,21 @@ msgstr "請先為講道新增備註：講道大綱的填空來自備註。"
 msgid "Add one Tag Formats by Kind row for each kind."
 msgstr "請為每個類別新增一列「依類別的名牌格式」。"
 
+#. Description of a step in the Form Tour 'Song'
+msgid "Add one row for each way the team plays the song, with its key and its chart in ChordPro. Put each chord in square brackets before the syllable, for example [G]Amazing [D/F#]grace. After you save, <i>Chord Chart</i> shows the chart in any key, and <i>Actions</i>, <i>Make Slides from ChordPro</i> makes the slides from it."
+msgstr "團隊演唱這首詩歌的每種方式新增一列，填上調性和 ChordPro 格式的和弦譜。每個和弦用方括號放在對應音節之前，例如 [G]Amazing [D/F#]grace。儲存後，<i>和弦譜</i>可以用任何調顯示樂譜，<i>動作</i> → <i>從 ChordPro 製作投影片</i>則可依樂譜製作投影片。"
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Add one row per gateway you accept. With more than one, donors choose at checkout. Mark exactly one row as Default. Without the Payments app this table stays empty."
+msgstr "每個您接受的金流閘道新增一列。若超過一個，奉獻者在結帳時自行選擇。請只將其中一列標為預設。沒有 Payments 應用程式時，這個表格會保持空白。"
+
 #, python-brace-format
 msgid "Add only a child under {0}. To add someone older, contact the church office."
 msgstr "只能新增 {0} 以下的孩子。若要新增年紀較大的人，請聯絡教會辦公室。"
+
+#. Description of a step in the Form Tour 'Group'
+msgid "Add people and their Group Role. Roles determine communication and permissions for the group.<br><br><b>Add at least one member to continue.</b>"
+msgstr "新增人員及其小組角色。角色決定聯絡方式和在小組中的權限。<br><br><b>請至少新增一位成員後繼續。</b>"
 
 msgid "Add puts the ticked songs on the schedule. Save the event to keep them."
 msgstr "「新增」會把勾選的詩歌放入流程。請儲存聚會以保留它們。"
@@ -7859,6 +8001,14 @@ msgstr "在報名分頁的<b>折扣</b>中新增列："
 msgid "Add the Churchit Sentence"
 msgstr "加入 Churchit 的那一句"
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "Add the agency's addresses and mark the one that receives mail, so support letters and statements are addressed correctly."
+msgstr "新增機構的地址，並標示收件地址，讓支持信函和對帳單寄到正確位置。"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Add the authors and the copyright line as the publisher gives them. For a theme, such as Advent, add a tag in the sidebar of the form. Then filter the Song list by that tag to find its songs."
+msgstr "依出版者提供的內容填寫作者和版權聲明。若要標示主題（例如將臨期），請在表單側邊欄加上標籤，之後用該標籤篩選詩歌清單即可找到相關詩歌。"
+
 msgid "Add the file"
 msgstr "新增檔案"
 
@@ -7869,6 +8019,14 @@ msgstr "新增您教會的人員。人員記錄包含其角色、出席、奉獻
 #. Paragraph text in the Manual: People Workspace
 msgid "Add the person's roles, such as Elder or Sunday School Teacher, in the <b>Positions</b> table on the Records tab, with a start and end date. You can add more position types."
 msgstr "在記錄分頁的<b>職務</b>表格中，新增此人的角色，例如長老或主日學老師，並填入開始和結束日期。您可以新增更多職務類型。"
+
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Add the positions this person has held or holds now.\n"
+"Go ahead and give this person a 'Secretary' position starting today. Click the Add Row button below."
+msgstr ""
+"新增此人曾經或目前擔任的職務。\n"
+"現在請給此人一個從今天開始的「Secretary」職務。按下方的「新增列」按鈕。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Add the ways that a room can be set up, such as Banquet or Theatre, in the <b>Setups</b> table. Give each setup a name the room doesn't use yet, and add the capacity, a description and a photo if you like. You can then choose one of these setups on a booking (see Room Bookings). If you remove a setup from a room, bookings that already use it keep it."
@@ -7914,6 +8072,10 @@ msgstr "新增日期"
 
 msgid "Added to your list."
 msgstr "已新增到您的清單。"
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "Added up from the expense lines below as you type. Once you save the budget, a Status section under it shows the actual spend, the percent used and what's left."
+msgstr "您輸入時會自動加總下方的支出明細。儲存預算後，下方的「狀態」區段會顯示實際支出、使用百分比和剩餘金額。"
 
 #, python-brace-format
 msgid "Added {0}"
@@ -8057,6 +8219,14 @@ msgstr "在這個日期之後，沒有人可以從入口網站加入或申請加
 #. Request'
 msgid "After this date the request leaves the prayer lists. Leave it blank to keep it."
 msgstr "此日期之後，事項會從代禱清單中移除。留空則保留。"
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "After you save the ministry, click here to make an Event that repeats, such as a weekly practice. The list above fills in by itself."
+msgstr "儲存事工後，按這裡可建立重複舉行的聚會，例如每週練習。上方的清單會自動填入。"
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "After you save, come back to this tab to set a password for the user."
+msgstr "儲存後，回到此分頁為使用者設定密碼。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "After you sign in, a card at the bottom of the page offers the app:"
@@ -8616,6 +8786,10 @@ msgstr "已完成的背經練習記錄，只能追加，不能修改。"
 msgid "Apply Filters"
 msgstr "套用篩選條件"
 
+#. Title of a step in the Form Tour 'Room'
+msgid "Approval"
+msgstr "審核"
+
 msgid "Approve"
 msgstr "核准"
 
@@ -8680,6 +8854,10 @@ msgstr "編曲名稱"
 #. Label of the arrangements (Table) field in DocType 'Cit Song'
 msgid "Arrangements"
 msgstr "編曲"
+
+#. Title of a step in the Form Tour 'Song'
+msgid "Arrangements and ChordPro"
+msgstr "編曲與 ChordPro"
 
 msgid "Ask"
 msgstr "詢問"
@@ -8869,6 +9047,10 @@ msgstr "{0} 透過 {1} 指派"
 msgid "Assignment for {0} {1}"
 msgstr "{0} {1} 的分派"
 
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Assignments go by date: the caregiver on duty is the one whose assignment covers today."
+msgstr "指派依日期生效：值班的關懷者是指派期間涵蓋今天的那一位。"
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Assimilation Funnel"
@@ -8905,6 +9087,14 @@ msgstr "關聯"
 msgid "At Least (Times)"
 msgstr "至少（次數）"
 
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Attach a photo for easy identification during inventory checks."
+msgstr "附上照片，盤點時方便辨認。"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Attach chord charts, lead sheets and recordings, or add a link. People who serve at an event with this song open them from their Ministry Team page. Nobody else can open the files."
+msgstr "附加和弦譜、主旋律譜和錄音，或加入連結。在使用這首詩歌的聚會中服事的人，可以從自己的事工團隊頁面開啟。其他人無法開啟這些檔案。"
+
 #. Description of the 'Court Order' (Attach) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Attach it as a private file."
@@ -8922,6 +9112,14 @@ msgstr "請以私人檔案附加法院命令，讓只有同工可以開啟。"
 
 msgid "Attach the file to import first."
 msgstr "請先附加要匯入的檔案。"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Attach the recording to make the sermon playable when published on the public website."
+msgstr "附上錄音，講道發佈到公開網站後即可播放。"
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Attach the result here instead of leaving it in somebody's inbox. Anyone who can read the record can open the attachment, so keep this doctype's permissions tight."
+msgstr "請把結果附在這裡，不要留在某人的信箱中。能閱讀此紀錄的人都能開啟附件，所以請嚴格控管這個文件類型的權限。"
 
 msgid "Attach the text as a private file, so the website does not publish it."
 msgstr "請將經文作為私人檔案附加，以免網站公開。"
@@ -9019,6 +9217,10 @@ msgstr "參加者"
 msgid "Attending"
 msgstr "參加"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Attribute the cost to a Ministry so it appears in that ministry's Total Expenses and budget tracking."
+msgstr "把費用歸到某個事工，它就會計入該事工的支出合計和預算追蹤。"
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Audio"
 msgstr "音訊"
@@ -9060,6 +9262,10 @@ msgstr "授權接送人"
 #. Label of the authors (Data) field in DocType 'Cit Song'
 msgid "Authors"
 msgstr "作者"
+
+#. Title of a step in the Form Tour 'Prayer Request'
+msgid "Auto-Expire"
+msgstr "自動到期"
 
 #. Label of the auto_create_expenses (Check) field in DocType 'Cit Missionary'
 msgid "Auto-create Expenses"
@@ -9137,6 +9343,10 @@ msgstr "背景查核"
 msgid "Background Check Expires"
 msgstr "背景查核到期日"
 
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Background Check Type names the screening you ran: Criminal Record, Driving, Child Safety. Keep one record per check, so a volunteer screened yearly has a row per year.<br><br><b>Pick a Check Type to continue.</b>"
+msgstr "背景查核類型說明您做的是哪種審查：犯罪紀錄、駕駛紀錄、兒童安全。每次查核保留一筆紀錄，因此每年審查一次的志工每年都有一筆。<br><br><b>請選擇查核類型後繼續。</b>"
+
 #. Label of a Sidebar Item
 msgid "Background Check Types"
 msgstr "背景查核類型"
@@ -9173,6 +9383,10 @@ msgstr "備份"
 #. Label of the balance (Currency) field in DocType 'Cit Fund'
 msgid "Balance"
 msgstr "餘額"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Balance is computed from these transactions. Collections and Expenses write them automatically, so you'll rarely touch this by hand."
+msgstr "餘額是由這些交易計算出來的。奉獻批次和支出會自動寫入交易，所以您幾乎不需要手動處理。"
 
 #. Label of a Sidebar Item
 msgid "Bank Reconciliation"
@@ -9236,6 +9450,10 @@ msgstr "告訴教會"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until that's done, you'll see a message about it at the top of the form."
 msgstr "寄送之前，系統管理員必須設定電子郵件用的寄信電子郵件帳號，或簡訊用的 <b>SMS 設定</b>。在那之前，表單最上方會說明。"
+
+#. Title of the Form Tour 'Belief'
+msgid "Belief"
+msgstr "信條"
 
 #. Label of the belief_statement (Text Editor) field in DocType 'Cit Belief'
 msgid "Belief Statement"
@@ -9306,6 +9524,10 @@ msgstr "經文出處"
 #. Label of the bible_references (Small Text) field in DocType 'Cit Belief'
 msgid "Bible References"
 msgstr "聖經經文出處"
+
+#. Title of the Form Tour 'Bible Translation'
+msgid "Bible Translation"
+msgstr "聖經譯本"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
@@ -9494,6 +9716,10 @@ msgstr "分堂管理員設定檔"
 msgid "Branch churches are included: lists, reports and dashboards show every church you can see."
 msgstr "已包含分堂：清單、報表和儀表板會顯示您能看到的每間教會。"
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Brand Image"
+msgstr "品牌圖片"
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Breeze Import'
 msgid "Breeze ID"
 msgstr "Breeze ID"
@@ -9525,6 +9751,10 @@ msgstr "瀏覽器"
 
 msgid "Browser extensions and browser assistants that read the desk page."
 msgstr "讀取 Desk 頁面的瀏覽器擴充功能和瀏覽器助理。"
+
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "Browser needs nothing installed. The other three print silently to a label printer, and each needs its own software or network address. This also decides which of the two Print Formats below is used: ZPL for those three, HTML for Browser."
+msgstr "「瀏覽器」不需安裝任何東西。另外三種會直接列印到標籤機，各自需要專用軟體或網路位址。這個選擇也決定下方兩個列印格式中使用哪一個：那三種用 ZPL，瀏覽器用 HTML。"
 
 msgid "Bucket"
 msgstr "年齡層"
@@ -9565,11 +9795,19 @@ msgstr "預算金額"
 msgid "Budgets"
 msgstr "預算"
 
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Build slides here for projection via sermon presentation mode."
+msgstr "在這裡製作投影片，供講道簡報模式投放。"
+
 msgid "Builder's agent can read private Person fields. Disable every Builder AI Provider and clear the key in Builder Settings."
 msgstr "Builder 的代理可以讀取私人的人員欄位。請停用每個 Builder AI 供應商，並清除 Builder 設定中的金鑰。"
 
 msgid "Building statements..."
 msgstr "正在建立證明……"
+
+#. Title of the Form Tour 'Bulletin'
+msgid "Bulletin"
+msgstr "週報"
 
 #. Title of an Onboarding Step
 msgid "Bulletin Defaults"
@@ -9619,6 +9857,10 @@ msgstr "CCLI 編號"
 #. Label of the ccli_license_number (Data) field in DocType 'Cit Church'
 msgid "CCLI License Number"
 msgstr "CCLI 授權號碼"
+
+#. Title of a step in the Form Tour 'Song'
+msgid "CCLI Number"
+msgstr "CCLI 編號"
 
 #, python-brace-format
 msgid "CCLI Song # {0}"
@@ -9761,6 +10003,10 @@ msgstr "已有卡片回收，所以卡片顯示的內容無法變更。請改為
 msgid "Care"
 msgstr "關懷"
 
+#. Title of the Form Tour 'Care Assignment'
+msgid "Care Assignment"
+msgstr "關懷指派"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Care Assignments"
@@ -9780,6 +10026,10 @@ msgstr "關懷數據"
 
 msgid "Care Request"
 msgstr "關懷需求"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Care Request Type names the kind of help needed: Meal, Transport, Hospital Visit, etc. <br><br><b>Pick a Category to continue.</b>"
+msgstr "關懷需求類型說明需要哪種幫助：送餐、交通接送、醫院探訪等等。<br><br><b>請選擇類別後繼續。</b>"
 
 #. Label of a Sidebar Item
 msgid "Care Request Types"
@@ -9816,6 +10066,10 @@ msgstr "個案備註"
 msgid "Case Type"
 msgstr "個案類型"
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
+msgstr "個案類型只粗略區分主題（婚姻、哀傷、財務），讓人不必打開備註就能瀏覽和統計個案清單。"
+
 #. Label of a Sidebar Item
 msgid "Case Types"
 msgstr "個案類型"
@@ -9825,6 +10079,10 @@ msgstr "現金"
 
 msgid "Cash Denomination Breakdown"
 msgstr "現金面額明細"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Categorize It"
+msgstr "分類"
 
 #. Label of the category (Link) field in DocType 'Cit Care Request'
 #. Label of the category_name (Data) field in DocType 'Cit Note Category'
@@ -9891,6 +10149,10 @@ msgstr "章"
 
 msgid "Chapters"
 msgstr "章"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Charge a Ministry"
+msgstr "歸屬事工"
 
 #. Description of the 'Media' (Table) field in DocType 'Cit Song'
 msgid "Charts and recordings for rehearsal. The team of an event with this song sees them on the Ministry Team page."
@@ -10164,6 +10426,10 @@ msgstr "請選擇每月 0 次或以上。"
 msgid "Choose Another Reviewer"
 msgstr "選擇其他審核人"
 
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Choose Church as the Module Profile, so this user's menu shows all the Church modules."
+msgstr "模組設定檔請選擇「教會」，讓此使用者的選單顯示所有教會模組。"
+
 #. Label of the warning_turning_on_html (HTML) field in DocType 'Cit AI
 #. Settings'
 msgid "Choose Who Can Use AI Before You Turn It On"
@@ -10177,6 +10443,10 @@ msgstr "請在教會表單上選擇預設聖經譯本。"
 
 msgid "Choose a Fund to take the form's payments."
 msgstr "請選擇一個基金來接收表單的付款。"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Choose a Question Set to ask some questions with each booking of this room, such as the number of guests. The booking form opens them when someone chooses the room."
+msgstr "選擇一組問卷，在每次預約這個場地時詢問一些問題，例如來賓人數。有人選擇該場地時，預約表單會開啟這些問題。"
 
 msgid "Choose a Repeat from the list."
 msgstr "請從清單中選擇重複方式。"
@@ -10279,6 +10549,10 @@ msgstr "在<b>報到設定</b>的<b>名牌列印</b>下選擇名牌如何送到�
 msgid "Choose how the church may contact you."
 msgstr "選擇教會可以如何聯絡您。"
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Choose how the room is set up for this booking. The list shows only this room's setups. Add <b>Setup Notes</b> for the people who set it up, and print the <b>Setup Sheet</b> for them."
+msgstr "選擇這次預約的場地布置方式。清單只顯示此場地的布置方式。可為布置人員加上<b>設定備註</b>，並列印<b>設定表</b>給他們。"
+
 msgid "Choose one"
 msgstr "請選擇一個"
 
@@ -10291,14 +10565,42 @@ msgstr "請選擇受限制的人，或輸入他們的姓名。"
 msgid "Choose the group in the Group field, not in Associations."
 msgstr "請在「小組」欄位選擇小組，不要在「關聯」中選擇。"
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Choose the kind of prayer request. It is required."
+msgstr "選擇代禱事項的種類。此欄必填。"
+
 msgid "Choose the most times a month you serve in each position. 0 means no limit."
 msgstr "請選擇您在每個職務每月最多服事的次數。0 表示沒有限制。"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Choose the person who asks for care. It is required."
+msgstr "選擇提出關懷需求的人。此欄必填。"
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Choose the person who gets the background check. It is required."
+msgstr "選擇接受背景查核的人。此欄必填。"
+
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Choose the person who is being counseled. It is required."
+msgstr "選擇接受輔導的人。此欄必填。"
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Choose the person who needs care. It is required."
+msgstr "選擇需要關懷的人。此欄必填。"
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Choose the person you visited. It is required."
+msgstr "選擇您探訪的人。此欄必填。"
 
 msgid "Choose the room to block."
 msgstr "請選擇要鎖定的場地。"
 
 msgid "Choose the sermon's series first."
 msgstr "請先選擇講道的系列。"
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Choose what this user may do. Church Manager is for church leaders. For other staff, choose the profile for the job: Church Staff, Church Office, Church Treasurer, Church Care Team, Church Check-In Volunteer or Church Follow-up Team. The pastor, the elders and the deacons get Church Discipline from their positions, so they can open Discipline Cases. Church User is for members and gives no access to the desk."
+msgstr "選擇這位使用者可以做什麼。教會管理員適用於教會領袖。其他同工請選擇符合其職務的設定檔：教會同工、Church Office、Church Treasurer、Church Care Team、Church Check-In Volunteer 或 Church Follow-up Team。牧師、長老和執事會因其職務而取得「教會懲戒」權限，因此可以開啟教會懲戒個案。教會使用者適用於會友，無法進入後台。"
 
 msgid "Choose what you get"
 msgstr "選擇您要收到的內容"
@@ -10409,6 +10711,10 @@ msgstr "選定的人員"
 msgid "Church"
 msgstr "教會"
 
+#. Title of the Form Tour 'Church AI Settings'
+msgid "Church AI Settings"
+msgstr "教會 AI 設定"
+
 msgid "Church AI Settings apply to every church. You can turn AI off, turn the suggestions off and block more DocTypes. Only a System Manager or a Church Manager with no church restriction can turn AI or the suggestions on, remove a DocType from a list or change the reviewers."
 msgstr "教會 AI 設定適用於每間教會。您可以關閉 AI、關閉建議，並封鎖更多 DocType。只有系統管理員，或沒有教會限制的教會管理員，才能開啟 AI 或建議、從清單中移除 DocType，或變更審核人。"
 
@@ -10418,6 +10724,10 @@ msgstr "教會 AI 設定適用於每間教會。您可以關閉 AI。只有系�
 #, python-brace-format
 msgid "Church AI Settings blocks {0} from Flow knowledge, because Flow copies its records without checking who may read them."
 msgstr "教會 AI 設定禁止 {0} 用於 Flow 知識，因為 Flow 複製它的記錄時不會檢查誰可以讀取。"
+
+#. Title of the Form Tour 'Church Asset'
+msgid "Church Asset"
+msgstr "教會資產"
 
 #. Name of a report
 #. Label of a Sidebar Item
@@ -10458,6 +10768,10 @@ msgstr "教會電子郵件"
 #. Label of a Sidebar Item
 msgid "Church Emails"
 msgstr "教會郵件"
+
+#. Title of the Form Tour 'Church Event'
+msgid "Church Event"
+msgstr "教會聚會"
 
 #. Name of a report
 msgid "Church Events"
@@ -10635,6 +10949,10 @@ msgstr "教會人員編輯者、教會牧養關懷和教會管理員使用者可
 msgid "Church Phone"
 msgstr "教會電話"
 
+#. Title of a step in the Form Tour 'Person'
+msgid "Church Position"
+msgstr "教會職務"
+
 #. Name of a role
 msgid "Church Prayer Team"
 msgstr "教會代禱團隊"
@@ -10655,6 +10973,10 @@ msgstr "教會同工可以閱讀所屬教會的所有預約，並新增和變更
 #. Description of the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 msgid "Church Staff can read minutes only when they are Published. Church Managers can read them at every status."
 msgstr "教會同工只能在會議記錄已發佈時閱讀。教會管理員在任何狀態下都能閱讀。"
+
+#. Title of the Form Tour 'Church Task'
+msgid "Church Task"
+msgstr "教會任務"
 
 #. Name of a Kanban board for Cit Task
 msgid "Church Tasks"
@@ -12093,12 +12415,20 @@ msgstr "聯絡頁面：{0}"
 msgid "Contact us"
 msgstr "聯絡我們"
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "Contacts for coordinating support and updates. Mark one as primary, since that is the address the church emails."
+msgstr "協調支持事宜和消息的聯絡人。請將一位標為主要聯絡人，教會會寄信到該位址。"
+
 #. Label of the content (Text Editor) field in DocType 'Cit Letter'
 #. Label of the content (Text Editor) field in DocType 'Cit Slide'
 #. Label of the content (Small Text) field in DocType 'Cit Prayer'
 #. Label of the content (Text Editor) field in DocType 'Cit Sermon Handout'
 msgid "Content"
 msgstr "內容"
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Context the caregiver should have before the first visit."
+msgstr "關懷者在第一次探訪前應該知道的背景。"
 
 msgid "Continue to Desk"
 msgstr "繼續前往 Desk"
@@ -12124,6 +12454,10 @@ msgstr "連到聚會範本（auto_repeat=1）的便利連結，會為此事工�
 
 msgid "Copied"
 msgstr "已複製"
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "Copied from Bulletin Settings when you picked the Event. Untick one to drop that section from this bulletin only. The Sermon Handout Insert, for instance, is the handout of any Sermon on the event's schedule."
+msgstr "您選擇聚會時，這些設定會從週報設定複製過來。取消勾選某一項，只會從這份週報中移除該區塊。例如「講道大綱插頁」就是該聚會流程中任何講道的大綱。"
 
 #. Description of the 'Person Email' (Data) field in DocType 'Cit Donation'
 msgid "Copied from the giver's primary email when the Collection is saved."
@@ -12221,6 +12555,10 @@ msgstr "無法移除 {0} 的個人資料"
 msgid "Could not start payment. Please try again."
 msgstr "無法開始付款。請再試一次。"
 
+#. Title of the Form Tour 'Counseling Case'
+msgid "Counseling Case"
+msgstr "輔導個案"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Counseling Cases"
@@ -12237,6 +12575,10 @@ msgstr "協談員"
 
 msgid "Count"
 msgstr "數量"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "Count Verification"
+msgstr "清點核對"
 
 #. Description of the 'Include Branch Churches' (Check) field in DocType 'Cit
 #. Budget'
@@ -12269,6 +12611,10 @@ msgstr "法院命令"
 #. Label of the cover_image (Attach Image) field in DocType 'Cit Bulletin'
 msgid "Cover Image"
 msgstr "封面圖片"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Cover image shown on the website series listing."
+msgstr "顯示在網站系列清單上的封面圖片。"
 
 msgid "Cover the processing fee"
 msgstr "負擔手續費"
@@ -12516,6 +12862,10 @@ msgstr "從聚會日期起，尋找生日和結婚紀念日的天數。"
 msgid "Db"
 msgstr "Db"
 
+#. Title of a step in the Form Tour 'Church Task'
+msgid "Deadline"
+msgstr "期限"
+
 msgid "Debit"
 msgstr "借方"
 
@@ -12589,6 +12939,10 @@ msgstr "預設基金"
 msgid "Default Key"
 msgstr "預設調性"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Default Outgoing"
+msgstr "預設寄件"
+
 #. Label of the section_break_sections (Section Break) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Default Sections"
@@ -12596,6 +12950,10 @@ msgstr "預設欄目"
 
 msgid "Default Translation"
 msgstr "預設譯本"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Default speaker for the series; individual sermons can still override it."
+msgstr "系列的預設講員；個別講道仍可另行指定。"
 
 #. Label of the column_break_defaults (Column Break) field in DocType 'Cit
 #. Group Type'
@@ -12610,6 +12968,10 @@ msgstr "預設值來自週報設定。沒有內容可印的欄目，即使已開
 #. Description of a DocType
 msgid "Defaults for new Bulletins: which sections start switched on, which church roles are printed, and how the automatic sections pick their content."
 msgstr "新週報的預設值：哪些欄目一開始就開啟、印出哪些教會職稱，以及自動欄目如何選取內容。"
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Defaults to now. Backdate it to record a past offering so it lands in the correct reporting period.<br><br><b>The Date is prefilled with the current time; adjust it if needed, then continue.</b>"
+msgstr "預設為現在。補登過去的奉獻時請往前調整日期，才會列入正確的報表期間。<br><br><b>日期已預先填入目前時間；如有需要請調整，然後繼續。</b>"
 
 #. Subtitle of the Module Onboarding 'Foundations'
 msgid "Define your church record and what it believes."
@@ -12869,6 +13231,10 @@ msgstr "說明文件"
 msgid "Does not repeat"
 msgstr "不重複"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Domain Name"
+msgstr "網域名稱"
+
 #. Description of the Onboarding Step 'Church Manager'
 msgid ""
 "Don't use the Administrator user for daily work. Keep it for setup and repairs, and make a separate user for each leader or staff member.\n"
@@ -12975,6 +13341,10 @@ msgstr "以 AI 起草"
 msgid "Draft with AI does not work on this field."
 msgstr "以 AI 起草無法用於這個欄位。"
 
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Draft, Reviewed, Approved, then Published. Publishing notifies your Church Managers, so leave it in Draft until the wording is settled."
+msgstr "依序為草稿、已審核、已核准、已發佈。發佈會通知您的教會管理員，文字定稿前請維持草稿。"
+
 #, python-brace-format
 msgid "Drafted with AI help ({0})."
 msgstr "已在 AI 協助下起草（{0}）。"
@@ -13038,6 +13408,10 @@ msgstr "E"
 msgid "Each AI model in Flow has a <b>Privacy Label</b> that a System Manager sets from the terms of its provider (see Choose an AI provider for Flow). Churchit uses the label to decide which records may go to that model. From least to most private: Unknown, May train, No training, Zero retention, Local."
 msgstr "Flow 中的每個 AI 模型都有<b>隱私標記</b>，由系統管理員依其服務商的條款設定（請見為 Flow 選擇 AI 服務商）。Churchit 用這個標記決定哪些記錄可以傳給該模型。從最不私密到最私密：未知、可能用於訓練、不用於訓練、零留存、本機。"
 
+#. Description of a step in the Form Tour 'Prayer'
+msgid "Each Prayer logs one person's prayer. Link the Person praying.<br><br><b>Select the Person to continue.</b>"
+msgstr "每一筆禱告紀錄一個人的禱告。請連結禱告的人員。<br><br><b>請選擇人員後繼續。</b>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "Each Prayer that names a prayer request adds one to that request's prayed count. A Prayer's title is the person's name and the day, such as James Wilson, Sunday, November 15, 2026. A person's prayer requests and Prayers show on the Connections tab of their Person form."
 msgstr "每筆提到某個代禱事項的禱告，都會讓該事項的代禱次數加一。禱告的標題是人員姓名加日期，例如 James Wilson，2026 年 11 月 15 日星期日。人員的代禱事項和禱告會顯示在其人員表單的關聯分頁。"
@@ -13058,6 +13432,10 @@ msgstr "每個答案都保留提問當時的問題，所以之後更改問卷不
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Each approver gets a To Do for every Requested booking, showing the room, the purpose and the time. The approver opens the booking and clicks <b>Actions</b>, then <b>Approve</b> or <b>Deny</b>. The To Dos then close, and the person who made the booking gets an email with the decision and a link to the booking. If a staff member booked the room for someone else, the email goes to the staff member, not the Requester."
 msgstr "每位核准人會為每筆已申請的預約收到一則待辦事項，內含場地、用途和時間。核准人開啟預約，點選<b>動作</b>，再點選<b>核准</b>或<b>拒絕</b>。待辦事項會關閉，建立預約的人會收到包含決定和預約連結的電子郵件。當同工為別人預約場地時，收到這封電子郵件的是該同工，而不是申請人。"
+
+#. Description of a step in the Form Tour 'Sermon Handout'
+msgid "Each blank is sized to the phrase you bracketed, so <code>[grace]</code> prints a short rule and a bracketed sentence prints a long one. Everything outside brackets prints as written."
+msgstr "每個空格的長度依您用方括號括起的詞語而定，所以 <code>[grace]</code> 印出短橫線，括起整句則印出長橫線。方括號以外的內容照原樣印出。"
 
 #. Description of the 'Show on the Cards' (Section Break) field in DocType 'Cit
 #. Contact Verification'
@@ -13258,6 +13636,10 @@ msgstr "電子郵件帳號"
 msgid "Email Address"
 msgstr "電子郵件地址"
 
+#. Title of a step in the Form Tour 'Missionary Agency'
+msgid "Email Addresses"
+msgstr "電子郵件地址"
+
 #. Label of the remind_planned_visits (Check) field in DocType 'Cit People
 #. Settings'
 msgid "Email Before a Planned Visit"
@@ -13396,6 +13778,10 @@ msgstr "緊急聯絡人姓名"
 msgid "Emergency Contact Phone"
 msgstr "緊急聯絡人電話"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Enable Incoming"
+msgstr "啟用收件"
+
 #. Label of the enable_multi_church (Check) field in DocType 'Cit Features'
 msgid "Enable Multi-Church"
 msgstr "啟用多教會"
@@ -13404,10 +13790,26 @@ msgstr "啟用多教會"
 msgid "Enable Online Giving"
 msgstr "啟用線上奉獻"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Enable Outgoing"
+msgstr "啟用寄件"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Enable to expose Sign-Up Items so members can claim slots or bring items for this event from the portal."
+msgstr "啟用後會開放報名項目，讓會友可以從入口網站認領這場聚會的名額或自備物品。"
+
 #. Label of the enabled (Check) field in DocType 'Cit Push Settings'
 #. Label of the enabled (Check) field in DocType 'Cit Website Page Switch'
 msgid "Enabled"
 msgstr "已啟用"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Encrypt the incoming connection. Leave <strong>checked</strong> in almost all cases, since modern providers require it."
+msgstr "將收件連線加密。幾乎所有情況都請保持<strong>勾選</strong>，因為現代供應商都要求加密。"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Encrypt the outgoing connection with STARTTLS (modern default). Leave <strong>checked</strong> unless your provider explicitly says otherwise."
+msgstr "以 STARTTLS 將寄件連線加密（現行預設）。除非供應商明確另有指示，否則請保持<strong>勾選</strong>。"
 
 #. Label of the end (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the end_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -13433,6 +13835,10 @@ msgstr "結束日期不可早於開始日期。"
 #. Label of the end_time (Time) field in DocType 'Cit Event'
 msgid "End Time"
 msgstr "結束時間"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "End must be after Start. The clash check compares these two times, so a booking that starts exactly when another ends is fine."
+msgstr "結束時間必須晚於開始時間。衝突檢查比較的就是這兩個時間，所以一筆預約剛好在另一筆結束時開始是沒問題的。"
 
 msgid "End time must be after start time."
 msgstr "結束時間必須晚於開始時間。"
@@ -13471,10 +13877,22 @@ msgstr "請輸入您認獻的金額。"
 msgid "Enter the child's first name and birthday."
 msgstr "請輸入孩子的名字和生日。"
 
+#. Description of a step in the Form Tour 'Collection'
+msgid "Enter the counted total here. The form compares it to the sum of donation rows and flags any Imbalance, so you can reconcile before submit.<br><br><b>Enter the Expected Total to continue.</b>"
+msgstr "在這裡輸入清點出的總額。表單會與各筆奉獻列的合計比對，並標示任何差額，讓您在提交前完成核對。<br><br><b>請輸入預期合計後繼續。</b>"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Enter the domain part of your email address, meaning everything after the <strong>@</strong>. For example, if your address is <em>pastor@gracechurch.org</em>, the domain is <em>gracechurch.org</em>. Any Email Account that uses this domain will share the server settings below."
+msgstr "輸入電子郵件地址的網域部分，也就是 <strong>@</strong> 之後的所有內容。例如您的地址是 <em>pastor@gracechurch.org</em>，網域就是 <em>gracechurch.org</em>。使用此網域的任何電子郵件帳號都會共用下方的伺服器設定。"
+
 #. Description of the 'Expected Total' (Currency) field in DocType 'Cit
 #. Collection'
 msgid "Enter the manually calculated total here."
 msgstr "請在此輸入人工計算的合計。"
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Enter the new user's email address. It's used to reset the password and to send notices."
+msgstr "輸入新使用者的電子郵件地址。它用於重設密碼和寄送通知。"
 
 msgid "Enter the translation's Free Use Bible API ID, such as BSB."
 msgstr "請輸入該譯本的 Free Use Bible API ID，例如 BSB。"
@@ -13693,6 +14111,10 @@ msgstr "這個頁面上的每張圖片都已有替代文字。"
 msgid "Every member, on the prayer list."
 msgstr "每位會友，在代禱清單上。"
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Every new Bulletin copies these switches the moment you pick its Event. Changing one here leaves bulletins you've already created exactly as they are."
+msgstr "每份新的週報在您選擇聚會的當下就會複製這些開關。在這裡修改，已經建立的週報完全不會改變。"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Every page ends with a short footer. It shows the church name and founding year from the <a href=\"/desk/manual%3A-foundations\">Church</a> record, the church's phone number (or the one in <b>Contact Us Settings</b> if the church has none), the church address (which opens in OpenStreetMap), and the copyright from the <b>Footer</b> tab of Website Settings."
 msgstr "每個頁面的結尾都有簡短的頁尾。它顯示<a href=\"/desk/manual%3A-foundations\">教會</a>記錄中的教會名稱和創立年份、教會的電話號碼（如果教會沒有電話號碼，則為<b>聯絡我們設定</b>中的號碼）、教會地址（會在 OpenStreetMap 中開啟），以及網站設定的<b>頁尾</b>分頁中的版權。"
@@ -13795,6 +14217,10 @@ msgstr "支出明細"
 msgid "Expense Type"
 msgstr "支出類型"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Expense Type controls how spending is grouped in reports and budgets, so pick the closest category to make it add up correctly.<br><br><b>Select an Expense Type to continue.</b>"
+msgstr "支出類型決定支出在報表和預算中如何分組，請選最接近的類別，數字才會正確。<br><br><b>請選擇支出類型後繼續。</b>"
+
 #, python-brace-format
 msgid "Expense Type {0} is listed more than once."
 msgstr "支出類型 {0} 重複列出。"
@@ -13858,6 +14284,10 @@ msgstr "已到期"
 #. Label of the expires_on (Date) field in DocType 'Cit Background Check'
 msgid "Expires On"
 msgstr "到期於"
+
+#. Title of a step in the Form Tour 'Background Check'
+msgid "Expiry"
+msgstr "到期"
 
 msgid "Explain"
 msgstr "說明"
@@ -13975,6 +14405,10 @@ msgstr "家庭資料"
 msgid "Family to Keep"
 msgstr "要保留的家庭"
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "FavIcon"
+msgstr "網站圖示"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Features that don't send a church record, such as Describe People or Draft with AI on text that you typed, leave no row. Flow chats and outside AI apps aren't in this report."
 msgstr "不傳送教會記錄的功能不會留下任何列，例如描述人員，或對您輸入的文字使用用 AI 撰寫。Flow 聊天和外部 AI 應用程式不在此報表中。"
@@ -14050,6 +14484,10 @@ msgstr "填寫聯絡卡"
 msgid "Fill the Last 52 Weeks"
 msgstr "補齊最近 52 週"
 
+#. Title of a step in the Form Tour 'Sermon Handout'
+msgid "Fill-In Blanks"
+msgstr "填空欄"
+
 #. Description of the 'Prayer For' (Data) field in DocType 'Cit Prayer Request'
 msgid "Filled from Prayer For, so lists and web pages show the name."
 msgstr "由代禱對象填入，所以清單和網頁會顯示姓名。"
@@ -14067,6 +14505,10 @@ msgstr "設定地圖地址時會自動填入。"
 #. Check'
 msgid "Filled in from the check type's validity when left blank."
 msgstr "留空時，會依查核類型的有效期間填入。"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Filled in from the person's current Care Assignment on save. Change it to hand the request to someone else. If the caregiver has a desk login, the request goes on their To Do list and they get a notice."
+msgstr "儲存時會依此人目前的關懷指派自動填入。修改它可把需求交給別人。如果關懷者有後台登入帳號，需求會加入他的待辦事項清單，並收到通知。"
 
 #. Description of the 'Notification Address' (Data) field in DocType 'Cit Email
 #. Address'
@@ -14285,6 +14727,10 @@ msgstr "Flow 觸發條件"
 msgid "Fm"
 msgstr "Fm"
 
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Follow-Up"
+msgstr "後續跟進"
+
 #. Label of the follow_up_needed (Check) field in DocType 'Cit Visitation Log'
 msgid "Follow-Up Needed"
 msgstr "需要跟進"
@@ -14494,6 +14940,10 @@ msgstr "Free Use Bible API ID"
 #. Translation'
 msgid "Free Use Bible API downloads a free text for you. If a translation's text isn't free, such as the NIV, choose User Import and attach a copy your church is licensed to use."
 msgstr "Free Use Bible API 會為您下載免費經文。如果譯本的經文不是免費的（例如 NIV），請選擇「使用者匯入」，並附加您教會獲得授權使用的副本。"
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "Free Use Bible API downloads a free text for you: enter its id from the linked list, such as BSB or eng_kjv. If a translation isn't free, such as the NIV, choose User Import."
+msgstr "Free Use Bible API 會替您下載免費經文：請從連結的清單中輸入其識別碼，例如 BSB 或 eng_kjv。如果某譯本並非免費（例如 NIV），請選擇使用者匯入。"
 
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Sign-Up Discount'
 msgid "Freely Given"
@@ -15037,6 +15487,10 @@ msgstr "小組角色"
 msgid "Group Statements By"
 msgstr "奉獻證明合併方式"
 
+#. Title of a step in the Form Tour 'Group'
+msgid "Group Status"
+msgstr "小組狀態"
+
 #. Label of a Sidebar Item
 msgid "Group Statuses"
 msgstr "小組狀態"
@@ -15064,6 +15518,14 @@ msgstr "必須填寫小組。"
 
 msgid "Group not found."
 msgstr "找不到小組。"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Group the sermon under a Series so it lists together on the website and archive."
+msgstr "將講道歸入系列，讓它在網站和存檔中一起列出。"
+
+#. Title of a step in the Form Tour 'Location'
+msgid "Group vs. Place"
+msgstr "群組與實際地點"
 
 #, python-brace-format
 msgid "Group {0} belongs to another church."
@@ -15094,6 +15556,10 @@ msgstr "小組為事工、班級和入口網站可見的報名聚集人員。"
 #. Name of a role
 msgid "Guest"
 msgstr "訪客"
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Guest Giving"
+msgstr "訪客奉獻"
 
 #. Description of the 'Kind' (Select) field in DocType 'Cit Event Check-In'
 msgid "Guest is a visitor added at the station. Volunteer is someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
@@ -15219,6 +15685,10 @@ msgstr "隱藏更多字詞"
 msgid "Hide the schedule"
 msgstr "隱藏排程"
 
+#. Title of a step in the Form Tour 'Location'
+msgid "Hierarchy"
+msgstr "階層"
+
 #. Option for the 'Priority' (Select) field in DocType 'Cit Task'
 #. Option for the 'Urgency' (Select) field in DocType 'Cit Care Request'
 msgid "High"
@@ -15316,6 +15786,14 @@ msgstr "託管 AI 會將它讀取的內容傳送給另一間公司"
 msgid "Hosted apps (Claude, ChatGPT, Gemini) connect to your site from the internet, so a site on a private network cannot use them."
 msgstr "託管的應用程式（Claude、ChatGPT、Gemini）會從網際網路連線到您的網站，因此位於私人網路中的網站無法使用。"
 
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Hostname of your <strong>incoming</strong> mail server, meaning the server you fetch messages from. Examples: <code>imap.gmail.com</code>, <code>outlook.office365.com</code>, <code>mail.gracechurch.org</code>. Your email provider's help docs list this; search “IMAP settings”."
+msgstr "<strong>收件</strong>郵件伺服器的主機名稱，也就是您收取郵件的伺服器。例如：<code>imap.gmail.com</code>、<code>outlook.office365.com</code>、<code>mail.gracechurch.org</code>。您的郵件供應商說明文件會列出；請搜尋「IMAP settings」。"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Hostname of your <strong>outgoing</strong> mail server, meaning where this site sends messages from. Examples: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Search your provider's docs for “SMTP settings”."
+msgstr "<strong>寄件</strong>郵件伺服器的主機名稱，也就是本網站寄出郵件所經的伺服器。例如：<code>smtp.gmail.com</code>、<code>smtp.office365.com</code>、<code>mail.gracechurch.org</code>。請在供應商文件中搜尋「SMTP settings」。"
+
 msgid "Hours"
 msgstr "時數"
 
@@ -15389,6 +15867,10 @@ msgstr "方式"
 #. Label of a field in the connection-card Web Form
 msgid "How Did You Hear About Us?"
 msgstr "您如何得知我們？"
+
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "How Tags Print"
+msgstr "名牌列印方式"
 
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
 msgid "How They Heard"
@@ -15560,6 +16042,10 @@ msgstr "如果您的入口網站選單沒有<b>預約場地</b>，請開啟<b>�
 msgid "If Churchit can't tell, for example for a nephew under 18 or a member with no birth date, it leaves the role blank for you to set by hand. It never changes a role that someone set. If you link a spouse after the family has a Primary Contact, check the spouse's role. Churchit may have set Other Adult, in which case set Adult by hand. The role also sets the person's Life Stage."
 msgstr "若 Churchit 無法判斷，例如未滿 18 歲的姪子或沒有出生日期的會友，它會將角色留空：請手動設定。Churchit 絕不會變更別人設定的角色。若您在家庭已有主要聯絡人之後才連結配偶，請檢查配偶的角色：Churchit 可能設為其他成人，請手動改為成人。角色也會決定此人的人生階段。"
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
+msgstr "如果預約與同一場地的另一筆預約衝突，除非兩者都勾選「可共用場地」或您勾選「仍要申請」，否則無法儲存。如果場地有問題要回答，會以對話框開啟，答案保存在<b>答案</b>中。<br><br><b>請選擇場地後繼續。</b>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "<b>法定名稱</b>、<b>稅籍編號</b>、<b>預設聖經譯本</b>或<b>網站</b>留空的分堂，會使用其母會的內容。當主堂是開立收據的登記慈善機構時，請把分堂的法定名稱和稅籍編號留空。分堂列印的任何內容上的名稱、地址和聯絡資訊，一律是它自己的。"
@@ -15580,6 +16066,10 @@ msgstr "失敗的請求會保存在 Webhook Request Log 中。"
 msgid "If a room doesn't require approval, a new booking is <b>Approved</b> at once. If <b>Requires Approval</b> is ticked on the room, a new booking is <b>Requested</b> until an approver decides. When one of the room's approvers makes the booking, it's approved at once."
 msgstr "不需要核准的場地，新預約會立即<b>已核准</b>。勾選了<b>需要核准</b>的場地，新預約會保持<b>已申請</b>，直到核准人決定。場地核准人自己建立的預約會立即核准。"
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "If a room needs no approval, a new booking is saved as Approved outright, so <b>Requested</b> always means waiting on an approver of the room, who gets a ToDo. Only an approver can move it to Approved. <b>Blocked</b> keeps the room free and refuses every request at that time; only an approver can block a time. <b>Conflict</b> is a booking that clashes and waits for an approver to choose."
+msgstr "如果場地不需審核，新預約會直接儲存為已核准，所以<b>已申請</b>一定代表正在等場地的核准人處理，核准人會收到待辦事項。只有核准人可以把它改為已核准。<b>已禁止</b>讓場地保持空置，該時段的任何申請都會被拒絕；只有核准人可以封鎖時段。<b>衝突</b>是指有衝突、正等待核准人抉擇的預約。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If a saved expense would take its fund below zero, it shows an orange note with the balance the fund would have, so whoever submits it sees that first. To undo an expense, cancel it."
 msgstr "當支出會使它的基金低於零時，已儲存的支出會顯示橘色提示，列出基金將有的餘額，所以送出的人會先看到。要復原支出，請取消它。"
@@ -15591,6 +16081,10 @@ msgstr "受版權保護的譯本，例如 NIV、ESV 或 NLT，您的教會必須
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "If an event has a price and isn't freely given, choose a <b>Sign-Up Fund</b> on the Registration tab. The fund must belong to the church of the event, or be shared."
 msgstr "聚會有價格且不是白白的捨去時，請在報名分頁選取<b>報名基金</b>。基金必須屬於聚會所屬的教會，或是共用的。"
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "If blank, it fills in from the check type's <b>Valid For (Years)</b> once Completed On is set. A type set to 0 years never expires. A daily job changes a Cleared check to Expired on the day it lapses, so nobody has to watch the list."
+msgstr "如果留空，填入完成日期後會依查核類型的<b>有效年數</b>自動填寫。設定為 0 年的類型永不到期。每日排程會在到期當天把已通過的查核改為已到期，不必有人盯著清單。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If no other app needs to add itself, untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>."
@@ -15737,6 +16231,10 @@ msgstr ""
 msgid "If you still need the room, tick <b>Request Anyway</b> in the <b>If the Room Is Taken</b> section and save. The booking gets the status <b>Conflict</b>, and each approver gets a To Do. A Conflict booking doesn't stop other people from booking the room. To settle it, the approver opens the booking and clicks <b>Actions</b>, then one of these:"
 msgstr "如果您仍然需要這個場地，請在<b>如果場地已被占用</b>區塊勾選<b>仍要申請</b>並儲存。預約的狀態會變成<b>衝突</b>，每位核准人都會收到一則待辦事項。衝突的預約不會阻止其他人預約該場地。核准人開啟它，點選<b>動作</b>，再選擇下列其中一項："
 
+#. Description of a step in the Form Tour 'Vendor'
+msgid "If you stop using a vendor, untick this rather than deleting it. Past Expenses keep their link and reports stay correct."
+msgstr "如果不再使用某個收款對象，請取消勾選，不要刪除。過去的支出仍保有連結，報表也維持正確。"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "If you untick Publish, the recordings become private again. Don't publish a sermon if its recordings must stay private."
 msgstr "取消勾選發佈後，錄音會再次變成私人。錄音必須保持私人的講道，請不要發佈。"
@@ -15752,6 +16250,10 @@ msgstr "若要對場地的每筆預約提出一些問題，例如賓客人數或
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If your church made its own copy of the Donation Acknowledgment notification, set its Condition to doc.donations and not doc.import_batch before you submit imported collections. Otherwise each giver will get an email for each old gift."
 msgstr "如果您的教會已建立奉獻感謝通知的自訂副本，請在送出匯入的奉獻批次之前，把它的條件設為 doc.donations 而不是 doc.import_batch。否則每位奉獻者會為每筆舊奉獻款各收到一封電子郵件。"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "If your provider is in the list, pick it here (e.g. <b>GMail</b> for Gmail and Google Workspace) and the server settings on the <b>Outgoing</b> tab fill in for you. For any other provider, leave this empty and type the server settings on the <b>Outgoing</b> tab. If a System Manager has set up an Email Domain for your address, leave this empty and pick it under <b>Domain</b> instead."
+msgstr "如果您的供應商在清單中，請在這裡選擇（例如 Gmail 和 Google Workspace 選 <b>GMail</b>），<b>寄件</b>分頁的伺服器設定就會自動填入。其他供應商請將此欄留空，自行在<b>寄件</b>分頁輸入伺服器設定。如果系統管理員已為您的地址設定電子郵件網域，請將此欄留空，改在<b>網域</b>中選擇。"
 
 #. Label of the image (Attach Image) field in DocType 'Cit Church'
 #. Label of the image (Attach Image) field in DocType 'Cit Asset'
@@ -15821,6 +16323,10 @@ msgstr "在基督裡，"
 msgid "In Google Calendar, add the copied link under Other calendars, From URL. Anyone with the link can see where you serve."
 msgstr "在 Google 日曆中，把複製的連結新增到「其他日曆」的「透過網址」。任何有這個連結的人都能看到您在哪裡服事。"
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "In Listing and Expiry, set an End Date to take the request off the prayer lists after a season of prayer."
+msgstr "在「列入清單與到期」中設定結束日期，經過一段代禱期間後，該事項就會從代禱清單中移除。"
+
 #. Option for the 'Preferred Contact' (Select) field in DocType 'Cit Care
 #. Request'
 #. Option for the 'Contact' (Select) field in DocType 'Cit Person Note'
@@ -15844,6 +16350,10 @@ msgstr "在任何選擇人員的欄位中，您都可以輸入姓名、暱稱、
 #, python-brace-format
 msgid "In at {0}"
 msgstr "{0} 報到"
+
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "In inches. Both must be above zero or the record won't save. Match the stock actually loaded, or tags will print clipped."
+msgstr "單位為英吋。兩者都必須大於零，否則紀錄無法儲存。請與實際裝入的標籤紙相符，否則名牌會印出不完整。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "In other countries, and with other providers, read the provider's rules. When someone replies STOP, the provider blocks every later text to that number until they reply START."
@@ -15914,6 +16424,10 @@ msgstr "不活躍起始日期"
 msgid "Inactive Threshold (Days)"
 msgstr "不活躍天數門檻"
 
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Inactive ministries are kept for history but hidden from active rosters and pickers.<br><br><b>Set the Status to continue.</b>"
+msgstr "不活躍的事工會保留供歷史查詢，但不會出現在使用中的名冊和選單中。<br><br><b>請設定狀態後繼續。</b>"
+
 #. Description of the 'Status' (Link) field in DocType 'Cit Missionary'
 msgid "Inactive ones are left off the website, directory and Missionary of the Week."
 msgstr "不活躍的宣教士不會顯示在網站、通訊錄和本週宣教士中。"
@@ -15955,6 +16469,18 @@ msgstr "收入"
 msgid "Income Statement"
 msgstr "收支表"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Incoming Port"
+msgstr "收件連接埠"
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Incoming Server"
+msgstr "收件伺服器"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "Individual Gifts"
+msgstr "個別奉獻"
+
 msgid "Install"
 msgstr "安裝"
 
@@ -15982,6 +16508,10 @@ msgstr "整數"
 msgid "Intake"
 msgstr "初談"
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Intake, Active, then Closed, or Referred if the case passes to someone outside the church. Set the End Date at the same time."
+msgstr "依序為初談、活躍、已關閉；若個案轉給教會以外的人，則為已轉介。同時請設定結束日期。"
+
 #. Label of the interest (Data) field in DocType 'Cit Connection Card Interest'
 #. Label of the interest (Link) field in DocType 'Cit Connection Card Interest
 #. Row'
@@ -15995,6 +16525,10 @@ msgstr "興趣：{0}"
 
 msgid "Internal"
 msgstr "內部"
+
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Introduction"
+msgstr "介紹"
 
 msgid "Invalid Email"
 msgstr "電子郵件無效"
@@ -16214,11 +16748,15 @@ msgstr "依這個人所屬教會的出席、小組和事工團隊持續更新。
 #. Label of the song_key (Select) field in DocType 'Cit Song Arrangement'
 #. Label of the key (Data) field in DocType 'Cit Follow-up Action Run'
 msgid "Key"
-msgstr "金鑰"
+msgstr "調性"
 
 #. Label of a Sidebar Item
 msgid "Key Reports"
 msgstr "重點報表"
+
+#. Title of a step in the Form Tour 'Song'
+msgid "Key and Tempo"
+msgstr "調性與速度"
 
 #, python-brace-format
 msgid "Key of {0}"
@@ -16255,6 +16793,10 @@ msgstr "標籤設定者"
 msgid "Label Set On"
 msgstr "標籤設定時間"
 
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "Label Size"
+msgstr "標籤尺寸"
+
 #. Label of the label_width (Float) field in DocType 'Cit Check In Printer'
 #. Label of the label_width (Float) field in DocType 'Cit Check-In Settings'
 msgid "Label Width (in)"
@@ -16267,6 +16809,10 @@ msgstr "標籤的寬度和高度必須大於零。"
 #. Settings'
 msgid "Label width in inches. Common name tag labels are 4 x 2 in (Zebra) and 2.25 x 1.25 in (Dymo)."
 msgstr "標籤寬度，單位為英吋。常見的名牌標籤為 4 x 2 英吋（Zebra）和 2.25 x 1.25 英吋（Dymo）。"
+
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Landing Page"
+msgstr "到達頁面"
 
 #. Label of the language (Data) field in DocType 'Cit Bible Translation'
 msgid "Language"
@@ -16479,6 +17025,10 @@ msgstr "留空則使用網站的幣別。"
 msgid "Leave group"
 msgstr "離開小組"
 
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Leave it empty for an open-ended assignment. When care passes to someone else, end this row and add a new one instead of editing it, so you keep the history."
+msgstr "不限期的指派請留空。當關懷工作交給別人時，請結束這一列並新增一列，而不是直接修改，這樣才能保留歷史紀錄。"
+
 #. Description of the 'Church' (Link) field in DocType 'Cit AI Reviewer'
 msgid "Leave it empty on a site with one church."
 msgstr "只有一間教會的網站請留空。"
@@ -16489,6 +17039,10 @@ msgstr "不要將我納入教會的 AI 功能"
 #. Description of a field in the update-your-details Web Form
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "不要將我列入會友通訊錄、紙本教會通訊錄，以及週報中的生日與結婚紀念日。"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Leave this <strong>checked</strong> for IMAP (recommended) so that read/unread state and folders stay in sync between this site and your other mail apps. Uncheck only if your provider supports just POP3."
+msgstr "使用 IMAP（建議）時請保持<strong>勾選</strong>，讓已讀／未讀狀態和資料夾在本網站與您其他的郵件應用程式之間保持同步。只有當供應商僅支援 POP3 時才取消勾選。"
 
 #. Description of the 'Link Only' (Check) field in DocType 'Cit Event'
 msgid "Leave this event off the calendar, the feed and the home page. People with its link can still open it. Event names are a counter, so someone could guess the link. Don't use this to hide private events."
@@ -16564,6 +17118,10 @@ msgstr "已略去 {0} 個流程無法執行的觸發條件或動作。"
 msgid "Left out: {0}"
 msgstr "已略去：{0}"
 
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Left unticked, the page shows the address on the Church record, so you only have one to keep right. Tick it only if enquiries go somewhere else, such as a post box or an office away from the building."
+msgstr "不勾選時，頁面顯示教會紀錄上的地址，您只需維護一個地址。只有當詢問信要寄到別處（例如郵政信箱或不在教會建築內的辦公室）時才勾選。"
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Donation'
 msgid "Legacy ID"
 msgstr "舊系統 ID"
@@ -16590,6 +17148,10 @@ msgstr "讓尚未登入的人員在公開的報名頁面報名。也請發佈該
 #. Gateway'
 msgid "Let the giver add the processing fee to the gift."
 msgstr "讓奉獻者把手續費加進奉獻款。"
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Let visitors give without logging in. When off, givers must sign in so each gift links to their Person record."
+msgstr "讓訪客不必登入即可奉獻。關閉時，奉獻者必須登入，每筆奉獻才能連結到他們的人員紀錄。"
 
 #. Title of the Module Onboarding 'Web Site'
 msgid "Let's Set Up Your Public Church Website."
@@ -16704,6 +17266,30 @@ msgstr "連結"
 msgid "Link Only"
 msgstr "僅限連結"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Link a Vendor to track spend per supplier over time. Optional for one-off reimbursements."
+msgstr "連結收款對象，可長期追蹤各供應商的支出。一次性的代墊款報銷可以不填。"
+
+#. Description of a step in the Form Tour 'Church'
+msgid ""
+"Link a physical address to this church.\n"
+"It may be used on the public website."
+msgstr ""
+"為這間教會連結實體地址。\n"
+"可能會用在公開網站上。"
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Link an Address for mapping and directions."
+msgstr "連結地址，供地圖和路線指引使用。"
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Link the Location so you can see all assets in a room or building at a glance."
+msgstr "連結地點，就能一眼看出某個場地或建築中的所有資產。"
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Link the records this task is about, such as a Person, a Room or an Event. Tick Done as each one is finished."
+msgstr "連結與此任務相關的紀錄，例如人員、場地或聚會。每完成一項就勾選「完成」。"
+
 #. Description of the 'Associations' (Table) field in DocType 'Cit Event'
 msgid "Link this event to other church documents (e.g. Ministry, Group, Sermon, etc)."
 msgstr "把此聚會與其他教會文件（例如事工、小組、講道等）關聯起來。"
@@ -16711,9 +17297,21 @@ msgstr "把此聚會與其他教會文件（例如事工、小組、講道等）
 msgid "Link to Request"
 msgstr "事項連結"
 
+#. Title of a step in the Form Tour 'Collection'
+msgid "Link to a Gathering"
+msgstr "連結聚會"
+
+#. Title of a step in the Form Tour 'Room Booking'
+msgid "Linked Event"
+msgstr "連結的聚會"
+
 #. Label of the section_break_kwag (Section Break) field in DocType 'Cit Task'
 msgid "Linked Records"
 msgstr "連結的記錄"
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Linking a Group lets ministry membership and communication flow from your existing people groups."
+msgstr "連結小組後，事工的成員和聯絡就能沿用您現有的人員小組。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Linking each collection to its Event lets you compare giving across the different kinds of service later."
@@ -16729,9 +17327,25 @@ msgstr "清單"
 msgid "List the <a href=\"/desk/manual%3A-people\">People</a> the record is about in the <b>People</b> table on the Details tab. For a family, that's the parents and the children. For an organization, it's your contact person there. To add a whole household at once, click <b>Add Family</b> under the table and pick the <a href=\"/desk/manual%3A-people\">Family</a>. Everyone in the family who isn't listed yet is added to the table. Save the form to keep them."
 msgstr "請在詳細資料分頁的<b>人員</b>表格中，列出這筆記錄所指的<a href=\"/desk/manual%3A-people\">人員</a>。若是家庭，就是父母和孩子；若是機構，就是您在那裡的聯絡人。若要一次新增整個家庭，請點選表格下方的<b>新增家庭</b>，並選擇<a href=\"/desk/manual%3A-people\">家庭</a>。家庭中尚未列出的每個人都會新增到表格。請儲存表單以保留這些變更。"
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "List the People"
+msgstr "列出人員"
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "List the People this missionary record is about, such as a couple and their children, or the contact person at a supported organization or ministry. If someone isn't in the system, create their Person first. Add Family lists a whole household at once."
+msgstr "列出這筆宣教士紀錄所指的人員，例如一對夫妻和他們的孩子，或受支持機構或事工的聯絡人。如果某人尚未建檔，請先建立其人員紀錄。「新增家庭」可一次加入整戶家人。"
+
 #. Description of the 'Steps' (Section Break) field in DocType 'Cit Pathway'
 msgid "List the steps in the order people usually take them. Someone can do a later step before an earlier one."
 msgstr "請依人員通常的順序列出步驟。人員可以在較早的步驟之前完成較後的步驟。"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "List the ways this room can be set up, such as Banquet or Theatre, each with its own name. A booking can then choose one of them."
+msgstr "列出這個場地可以布置的方式，例如宴會式或劇院式，各有自己的名稱。預約時可以選擇其中一種。"
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "List this missionary on the public missions webpage (still honoring the Sensitive flag)."
+msgstr "將這位宣教士列在公開的宣教網頁上（仍會遵守敏感標記）。"
 
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
@@ -16750,6 +17364,10 @@ msgstr "在每個已勾選「在通訊錄中顯示」的小組之下列出成員
 
 msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
 msgstr "列出這間教會的人員，並將教會名稱印在封面上。留空則包含您可以看到的每間教會。"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Lists the series on the public sermons webpage with its image and description."
+msgstr "將此系列連同圖片和說明列在公開的講道網頁上。"
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -16840,6 +17458,14 @@ msgstr "查詢項目，例如會友狀態、會籍類型、支出類型和聚會
 msgid "Low"
 msgstr "低"
 
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Low through Urgent. This sets the Due On date: Urgent 1 day, High 3 days, Medium 7 days, Low 14 days. If you change the urgency later, the due date moves with it."
+msgstr "從低到緊急。這會設定到期日：緊急 1 天、高 3 天、中 7 天、低 14 天。如果之後變更緊急程度，到期日也會跟著調整。"
+
+#. Title of a step in the Form Tour 'Song'
+msgid "Lyric Slides"
+msgstr "歌詞投影片"
+
 #. Option for the 'Gender' (Select) field in DocType 'Cit Planning Center
 #. Import'
 msgid "M"
@@ -16896,6 +17522,10 @@ msgstr "郵寄地址"
 msgid "Main"
 msgstr "主要"
 
+#. Title of a step in the Form Tour 'Belief'
+msgid "Make It Public"
+msgstr "公開發佈"
+
 msgid "Make Slides from ChordPro"
 msgstr "從 ChordPro 製作投影片"
 
@@ -16913,6 +17543,10 @@ msgstr "認獻"
 
 msgid "Make it my main email"
 msgstr "設為我的主要電子郵件"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Make the sermon (with its audio and notes) public on the website."
+msgstr "讓講道（包括音訊和講章筆記）在網站上公開。"
 
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group'
 msgid "Make this group visible on the /groups portal page to members (and to anyone if the group is Public)."
@@ -17074,6 +17708,10 @@ msgstr "已標示為尚未蒙應允。"
 #, python-brace-format
 msgid "Marked {0} inactive."
 msgstr "已把 {0} 標示為不活躍。"
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Master Switch"
+msgstr "總開關"
 
 msgid "Matthew 10:8"
 msgstr "馬太福音 10:8"
@@ -17293,6 +17931,10 @@ msgstr "會友在會友入口網站的<b>認獻</b>頁面認獻。會友點選<b
 msgid "Members can see the events where they serve in the calendar on their phone or computer. On the Serving page, they click <b>Make a calendar link</b>, then <b>Subscribe</b>, or copy the link into their calendar app. The calendar keeps itself up to date. Anyone with the link can see where the member serves, so if it was shared by mistake, <b>Stop this link and make a new one</b> replaces it."
 msgstr "會友可以在手機或電腦的日曆中看到自己服事的聚會。在服事頁面，他們點選<b>建立日曆連結</b>，再點選<b>訂閱</b>，或把連結複製到日曆應用程式。日曆會自動保持最新。任何有連結的人都可以看到會友在哪裡服事，所以<b>停用此連結並建立新連結</b>可取代誤傳出去的連結。"
 
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Members can submit Care Requests themselves through the portal's Care Request form, so expect their own words here rather than a tidy summary."
+msgstr "會友可以透過入口網站的關懷需求表單自行提交，所以這裡看到的是他們自己的話，而不是整理過的摘要。"
+
 #. Description of the 'Allow Self Check-In' (Check) field in DocType 'Cit Event
 #. Type'
 msgid "Members may check themselves in to Events of this type at a self check-in kiosk or with a pre check-in code."
@@ -17361,6 +18003,14 @@ msgstr "會籍類型變為"
 msgid "Membership Types"
 msgstr "會籍類型"
 
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Membership says how this person is connected to the church: Member, Regular Attender, Visitor or Contact.\n"
+"Adding a Membership life event sets Member for you. Let's choose Visitor for now.<br><br><b>Pick a Membership to continue.</b>"
+msgstr ""
+"會籍說明這個人與教會的關係：會友、固定聚會者、來訪者或聯絡人。\n"
+"新增會籍的生命事件會自動設為會友。現在我們先選擇來訪者。<br><br><b>請選擇會籍後繼續。</b>"
+
 msgid "Memo"
 msgstr "摘要"
 
@@ -17427,6 +18077,10 @@ msgstr "訊息：{0}"
 #. Label of the messages_tab (Tab Break) field in DocType 'Cit Giving Settings'
 msgid "Messages"
 msgstr "訊息"
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
+msgstr "從聯絡頁面送出的訊息會寄到此地址。請使用有人會查看的信箱，例如辦公室地址，而不是某個人的個人地址。"
 
 msgid "Method"
 msgstr "方式"
@@ -17594,6 +18248,10 @@ msgstr "宣教士"
 msgid "Missionary Agencies"
 msgstr "差會"
 
+#. Title of the Form Tour 'Missionary Agency'
+msgid "Missionary Agency"
+msgstr "宣教機構"
+
 #. Label of a Sidebar Item
 #. Name of a report
 msgid "Missionary Letters"
@@ -17666,6 +18324,10 @@ msgstr "不允許此模型"
 
 msgid "Model check"
 msgstr "模型檢查"
+
+#. Title of a step in the Form Tour 'Church Manager'
+msgid "Module Profile"
+msgstr "模組設定檔"
 
 #. Label of a Sidebar Item
 msgid "Module Settings"
@@ -17861,6 +18523,10 @@ msgstr "提到其他人"
 msgid "Names the Churchit guide"
 msgstr "已指向 Churchit 指南"
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Navbar"
+msgstr "導覽列"
+
 msgid "Needed"
 msgstr "需要人數"
 
@@ -17900,6 +18566,10 @@ msgstr "需要您的回覆"
 
 msgid "Negative Fund Balance"
 msgstr "基金餘額為負數"
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Nest this under a parent to build a campus → building → area tree."
+msgstr "把它掛在上層地點之下，建立園區 → 建築 → 區域的樹狀結構。"
 
 msgid "Net"
 msgstr "淨額"
@@ -18338,6 +19008,10 @@ msgstr "尚無證明"
 msgid "No status"
 msgstr "沒有狀態"
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "No switch stops staff who paste church data into an AI tool, or AI in other apps and browser extensions. That's up to your church's own policy. On a site with Flow, the sections after the warnings choose the records that go only to local or zero retention models, suggestions on new requests and a check of the models."
+msgstr "沒有任何開關能阻止同工把教會資料貼到 AI 工具中，也無法阻止其他應用程式和瀏覽器擴充功能中的 AI。這要靠您教會自己的政策。在安裝了 Flow 的網站上，警告之後的區段可以選擇哪些紀錄只送到本機或零資料保留的模型、對新申請的建議，以及模型檢查。"
+
 msgid "No training"
 msgstr "無訓練"
 
@@ -18738,6 +19412,10 @@ msgstr "在聚會上，於崇拜規劃分頁的<b>服事需求</b>中，列出�
 msgid "On file now: {0}"
 msgstr "目前資料：{0}"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "On submit, this comes out of the Expense Type's fund and lowers its balance.<br><br><b>Enter the Amount to continue.</b>"
+msgstr "提交後，這筆金額會從支出類型所屬的基金扣除，基金餘額隨之減少。<br><br><b>請輸入金額後繼續。</b>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "On the <b>Registration</b> tab of the Event:"
 msgstr "在聚會的<b>報名</b>分頁："
@@ -18778,12 +19456,20 @@ msgstr "在服事頁面，<b>顯示流程</b>會開啟會友服事的每場聚�
 msgid "On the Support tab, record the <b>Support Amount</b>, the <b>Support Frequency</b>, the <b>Support Start Date</b> and the <b>Support End Date</b>. The end date can't be before the start date. After the Support End Date, the bulletin no longer picks the missionary as the Missionary of the Week, but the website still shows them until you set the status to Inactive."
 msgstr "在支持分頁中，記錄<b>支持金額</b>、<b>支持頻率</b>、<b>支持開始日期</b>和<b>支持結束日期</b>。結束日期不能早於開始日期。支持結束日期之後，週報不再挑選這位宣教士作為本週宣教士。網站仍會顯示他們，直到您把狀態設為不活躍。"
 
+#. Description of a step in the Form Tour 'Missionary'
+msgid "On the Support tab: the amount the church gives each period. Pair it with Support Frequency. With an amount set, Auto-create Expenses makes a draft Expense each period for staff to review."
+msgstr "在「支持」分頁：教會每期給予的金額。請搭配支持頻率。設定金額後，「自動建立支出」會每期建立一筆支出草稿供同工審核。"
+
 msgid "On this site, turning AI on starts Flow, Frappe's AI agents, at once. People with the Flow User role, and System Managers, can chat with AI agents in the desk. A chat works with the person's own permissions and sends what it reads to the AI model that a System Manager added in Flow. Each Flow trigger that is on can start chats, and those chats approve their own changes."
 msgstr "在此網站上，開啟 AI 會立即啟動 Flow，也就是 Frappe 的 AI 代理。具有 Flow User 角色的人員和系統管理員可以在 Desk 中與 AI 代理對話。對話以該人員自己的權限運作，並將它讀取的內容傳送給系統管理員在 Flow 中新增的 AI 模型。每個已開啟的 Flow 觸發條件都可以開始對話，而這些對話會自行核准其變更。"
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "Once a request is Answered, Archived, Closed, not approved or past its End Date, members other than the person who asked can't open it or pray for it, even from a link in an old email."
 msgstr "事項在已蒙應允、已封存、已關閉、未核准或已過結束日期之後，提出者以外的會友不能開啟它或為它代禱，從舊電子郵件的連結也一樣。"
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "Once the list is filled, edit it freely. If you add a request marked private, it won't save, since those are never printed."
+msgstr "清單填好後可以自由編輯。如果您加入了標示為私人的代禱事項，週報會無法儲存，因為私人事項絕不會印出。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Once your church's Default Bible Translation has its text, verses print with their words. Until then, only the reference prints. A section with nothing to print is left out."
@@ -18832,6 +19518,10 @@ msgstr "奉獻批次中的一筆奉獻款：誰奉獻、金額多少、奉獻給
 #. Description of a DocType
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "聚會流程中的一個項目，例如一首詩歌、一段經文朗讀或講道。"
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "One line per Expense Type, with what you plan to spend. <b>Add All Expense Types</b> in the grid menu starts you from the full list. Actuals are matched to a line by Expense Type, so a type you leave out isn't tracked. A parent type already includes its children, so budgeting both counts that spending twice.<br><br><b>Add at least one line to continue.</b>"
+msgstr "每個支出類型一列，填上預計支出的金額。表格選單中的<b>新增所有支出類型</b>可以讓您從完整清單開始。實際支出是依支出類型對應到明細列，沒有列出的類型不會被追蹤。上層類型已包含其子類型，兩者都編列預算會重複計算。<br><br><b>請至少新增一列明細後繼續。</b>"
 
 #. Description of a DocType
 msgid "One meeting or step in a Discipline Case."
@@ -18883,9 +19573,21 @@ msgstr "基金帳簿的一列：奉獻批次、支出或轉帳加入基金或從
 msgid "One row per gift. Leave Person blank for anonymous cash. Split a check across funds with one row per fund."
 msgstr "每筆奉獻款一列。匿名現金請將人員留空。一張支票要分給多個基金時，每個基金一列。"
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "One row per meeting, with its notes. This is the confidential heart of the record; keep the Summary above it to what a colleague may safely read."
+msgstr "每次會談一列，附上紀錄。這是整筆紀錄中最機密的部分；上方的「摘要」只寫同工可以安心閱讀的內容。"
+
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "One row per year or milestone. If the table is empty, the section is left out of the page entirely, so there's no harm in skipping it."
+msgstr "每個年份或里程碑一列。如果表格是空的，整個區段不會出現在頁面上，所以略過也無妨。"
+
 #. Description of a DocType
 msgid "One run of a follow-up workflow action on a card. It's kept so that the action never runs twice for the same event."
 msgstr "跟進流程動作在一張卡片上的一次執行。執行記錄會保留，讓動作絕不會為同一個事件執行兩次。"
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "One sign-up per person per event. When a Church User saves, their own Person record is always used, so only a manager can sign others up."
+msgstr "每人每場聚會只能報名一次。教會使用者儲存時一律使用自己的人員紀錄，只有管理員可以替他人報名。"
 
 #. Description of a DocType
 msgid "One slide of a Sermon: a record from Churchit, or a passage of Scripture."
@@ -18894,6 +19596,10 @@ msgstr "講道的一張投影片：來自 Churchit 的一筆記錄，或一段�
 #. Description of a DocType
 msgid "One slide of a song's words, with an optional background picture."
 msgstr "一張歌詞投影片，可加背景圖片。"
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "One subject per line. The visitor picks one, so you can tell a prayer request from a booking question. A new site has a list of church subjects."
+msgstr "每行一個主旨。訪客從中選擇一個，讓您能分辨代禱事項和場地預約詢問。新網站附有一份教會常用主旨清單。"
 
 #, python-brace-format
 msgid "One text to a shared phone number also reaches {0}."
@@ -18969,6 +19675,10 @@ msgstr "只有教會管理員和系統管理員使用者可以領出或歸還設
 #. Person'
 msgid "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members can't see them on their Personal Details page."
 msgstr "只有教會管理員、教會人員編輯者和教會報到使用者可以看到這些備註。會友在個人資料頁面看不到它們。"
+
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Only Church Pastoral Care, Church Manager and System Manager users can open a counseling case. Other staff and members can't read it unless a manager shares it with them. Name the counselor so the users who can open the case know who leads it."
+msgstr "只有教會牧養關懷、教會管理員和系統管理員使用者可以開啟輔導個案。除非管理員分享給他們，否則其他同工和會友無法閱讀。請指定輔導者，讓能開啟個案的使用者知道由誰負責。"
 
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Choosing another status removes the spouse from both people, but the Wedding life event stays."
@@ -19097,6 +19807,10 @@ msgstr "只有這個場地的核准人才能移除它的鎖定時段。"
 
 msgid "Only applies while Missions is ticked on the Your Church step."
 msgstr "只有在「您的教會」步驟勾選宣教時才適用。"
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Only audio files will save here, so a PDF of the agenda can't end up in this field by accident. A player appears below it once the record is saved."
+msgstr "這裡只能儲存音訊檔，議程的 PDF 不會誤放進這個欄位。紀錄儲存後，下方會出現播放器。"
 
 #. Label of the private_model_doctypes (Table MultiSelect) field in DocType
 #. 'Cit AI Settings'
@@ -19419,6 +20133,18 @@ msgstr "總務"
 msgid "Operations Manual"
 msgstr "總務手冊"
 
+#. Description of a step in the Form Tour 'Fund'
+msgid "Optional window for time-bound funds (e.g. a one-year building drive). Leave blank for a permanent fund."
+msgstr "供有期限的基金使用（例如為期一年的建堂募款），可不填。長期基金請留空。"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Optional. Link the Event the room is for, so the event and its room aren't tracked in two unconnected places."
+msgstr "選填。連結使用場地的聚會，避免聚會和場地分別記在兩個互不相關的地方。"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Optional. Set a target and the Goal Progress bar fills as the Balance grows. It's useful for building or missions campaigns."
+msgstr "選填。設定目標後，目標進度條會隨餘額增加而填滿。適合建堂或宣教募款。"
+
 #. Description of the 'Repeat Until' (Date) field in DocType 'Cit Event'
 msgid "Optional. Stop auto-creating new occurrences after this date."
 msgstr "選填。在此日期之後，停止自動建立新的場次。"
@@ -19519,6 +20245,14 @@ msgstr "轉出"
 msgid "Outcome"
 msgstr "結果"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Outgoing Port"
+msgstr "寄件連接埠"
+
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Outgoing Server"
+msgstr "寄件伺服器"
+
 #, python-brace-format
 msgid "Outgoing email is not configured. Set up a default {0} first."
 msgstr "尚未設定外寄電子郵件。請先設定預設的 {0}。"
@@ -19569,6 +20303,10 @@ msgstr "頁面"
 msgid "Page Numbers"
 msgstr "頁碼"
 
+#. Title of a step in the Form Tour 'About Us Settings'
+msgid "Page Title"
+msgstr "頁面標題"
+
 msgid "Page parents"
 msgstr "呼叫家長"
 
@@ -19611,6 +20349,10 @@ msgstr "上層地點"
 msgid "Parent Task"
 msgstr "上層任務"
 
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Part of a Series"
+msgstr "屬於某個系列"
+
 #, python-brace-format
 msgid "Part of the church but no login yet? Ask {0}the church office{1} to invite you."
 msgstr "是教會一份子但還沒有登入帳號？請向{0}教會辦公室{1}索取邀請。"
@@ -19623,6 +20365,10 @@ msgstr "您正在背誦的經文"
 
 msgid "Passed"
 msgstr "通過"
+
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Password"
+msgstr "密碼"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Past weeks show 0 for members, groups and serving, because Churchit has no way to know what those numbers were. A week that already has a record keeps its numbers. If you change the first day of the week in System Settings, the weeks around the change overlap."
@@ -19701,6 +20447,10 @@ msgstr "金流服務"
 #. Label of the gateways (Table) field in DocType 'Cit Giving Settings'
 msgid "Payment Gateways"
 msgstr "金流服務"
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Payment Methods"
+msgstr "付款方式"
 
 #. Label of the payment_reference (Data) field in DocType 'Cit Expense'
 msgid "Payment Reference"
@@ -20126,8 +20876,16 @@ msgstr "選擇聚會"
 msgid "Pick another translation, or try again."
 msgstr "請選擇另一個譯本，或再試一次。"
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Pick bookable equipment for this booking. To book only equipment, leave Room empty. Equipment that another booking holds at the same time is refused."
+msgstr "選擇這次預約要借用的設備。若只借設備，場地請留空。同一時段已被其他預約借用的設備會被拒絕。"
+
 msgid "Pick one of the groups below, or ask a leader to add you."
 msgstr "請從下方選一個小組，或請帶領人把您加入。"
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Pick the Person this request is for, or leave it blank for a general request. To pray for another kind of record, such as a Missionary, change Prayer For Type first."
+msgstr "選擇這則代禱事項所指的人員，一般性事項則留空。若要為其他類型的紀錄禱告（例如宣教士），請先變更「代禱對象類型」。"
 
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "選擇您的網站和會友入口網站的顏色，然後儲存。每個佈景主題有淺色和深色頁面。「預覽」會在儲存前用該佈景主題開啟您的首頁。"
@@ -20149,6 +20907,10 @@ msgstr "從目前支持的宣教士中依序自動選出。只為這份週報在
 
 msgid "Picked in the list"
 msgstr "在清單中選取"
+
+#. Description of a step in the Form Tour 'Vendor'
+msgid "Picking this vendor on an Expense fills the type in for you, so a recurring bill is categorized the same way every month and the budget reports line up."
+msgstr "在支出上選擇這個收款對象會自動填入支出類型，讓固定帳單每個月都用同樣的分類，預算報表也能對得起來。"
 
 #. Label of the pickup_section (Section Break) field in DocType 'Cit Event
 #. Check-In'
@@ -20284,6 +21046,18 @@ msgstr "認獻"
 msgid "Podcast"
 msgstr "Podcast"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Port"
+msgstr "連接埠"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Port for the incoming server. Common values: <strong>993</strong> for IMAP+SSL, <strong>995</strong> for POP3+SSL, <strong>143</strong> for plain IMAP. If unsure, try 993."
+msgstr "收件伺服器的連接埠。常見值：IMAP+SSL 用 <strong>993</strong>，POP3+SSL 用 <strong>995</strong>，未加密 IMAP 用 <strong>143</strong>。不確定時請試 993。"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Port for the outgoing server. Common values: <strong>587</strong> with TLS (most common), <strong>465</strong> with SSL, <strong>25</strong> plain (rarely allowed). If unsure, try 587."
+msgstr "寄件伺服器的連接埠。常見值：TLS 用 <strong>587</strong>（最常見），SSL 用 <strong>465</strong>，未加密用 <strong>25</strong>（很少允許）。不確定時請試 587。"
+
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 msgid "Portal"
 msgstr "入口網站"
@@ -20340,6 +21114,10 @@ msgstr "職務"
 #. Label of a Sidebar Item
 msgid "Positions Ending"
 msgstr "即將到期的職務"
+
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Positions print in the order you list them here, and a position nobody holds on the bulletin's date is left out rather than printed empty."
+msgstr "職務會依您在這裡排列的順序印出；若某個職務在週報日期當天無人擔任，就會略過，不會印出空白。"
 
 msgid "Possible Duplicate"
 msgstr "疑似重複"
@@ -20551,6 +21329,10 @@ msgstr "簡報"
 msgid "Presentation History"
 msgstr "宣講記錄"
 
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Presentation Slides"
+msgstr "簡報投影片"
+
 #. Label of the presented_by (Link) field in DocType 'Cit Sermon Presentation'
 msgid "Presented By"
 msgstr "講員"
@@ -20712,6 +21494,14 @@ msgstr "列印在每份證明的底部。美國教會的奉獻款達 250 美元�
 msgid "Printed at the foot of the front cover, in the church's default translation."
 msgstr "印在封面下方，使用教會的預設譯本。"
 
+#. Description of a step in the Form Tour 'Sermon Handout'
+msgid "Printed at the top of the handout. A handout made from a sermon takes the sermon's title, which is usually what you want.<br><br><b>Enter a Title to continue.</b>"
+msgstr "印在大綱最上方。由講道製作的大綱會沿用講道標題，通常這正是您要的。<br><br><b>請輸入標題後繼續。</b>"
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "Printed in the middle of the footer's top row, between the church name and its phone and address. Footer Items below adds the row of links under it."
+msgstr "印在頁尾最上列的中央，位於教會名稱與其電話和地址之間。下方的「頁尾項目」可在其下加上一列連結。"
+
 #. Description of the 'Website' (Data) field in DocType 'Cit Church'
 msgid "Printed on the cover of the Church Directory."
 msgstr "列印在教會通訊錄的封面上。"
@@ -20806,6 +21596,10 @@ msgstr "私人記錄"
 msgid "Private: only the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
 msgstr "私人：只有牧養關懷團隊。代禱團隊：還包括代禱團隊。全教會：每位會友，顯示在社群代禱事項頁面和週報中。"
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Private: only the requester and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
+msgstr "私人：只有提出者和牧養關懷團隊。代禱團隊：另外加上代禱團隊。全教會：所有會友，顯示在社群代禱事項頁面和週報中。"
+
 #. Description of the 'Visibility' (Select) field in DocType 'Cit Prayer
 #. Request'
 msgid "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
@@ -20867,6 +21661,10 @@ msgstr "公共領域"
 msgid "Public Key"
 msgstr "公開金鑰"
 
+#. Description of a step in the Form Tour 'Group'
+msgid "Public groups can be shown in the member portal; combine with Show in Portal to let members find and join."
+msgstr "公開小組可以顯示在會友入口網站；搭配「顯示於入口網站」，讓會友能找到並加入。"
+
 #. Label of the publish (Check) field in DocType 'Cit Belief'
 #. Label of the publish (Check) field in DocType 'Cit Church'
 #. Label of the publish (Check) field in DocType 'Cit Event'
@@ -20884,6 +21682,10 @@ msgstr "以表單形式發佈"
 msgid "Publish to Website"
 msgstr "發佈到網站"
 
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Publish to list this ministry on the public website with its mission statement."
+msgstr "發佈後，這個事工及其使命宣言會列在公開網站上。"
+
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 msgid "Published"
 msgstr "已發佈"
@@ -20893,6 +21695,10 @@ msgstr "已發佈的講道"
 
 msgid "Published sermons of the series"
 msgstr "該系列已發佈的講道"
+
+#. Title of a step in the Form Tour 'About Us Settings'
+msgid "Publishing the Page"
+msgstr "發佈頁面"
 
 #. Label of the purpose (Link) field in DocType 'Cit Communication Consent'
 #. Label of the purpose (Data) field in DocType 'Cit Communication Purpose'
@@ -21011,11 +21817,19 @@ msgstr "重新讀取"
 msgid "Read Card with AI"
 msgstr "用 AI 讀取卡片"
 
+#. Title of a step in the Form Tour 'Church AI Settings'
+msgid "Read Each Warning"
+msgstr "閱讀每一則警告"
+
 msgid "Read a chapter in the church's translations"
 msgstr "閱讀教會譯本中的一章"
 
 msgid "Read and comment"
 msgstr "閱讀並留言"
+
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "Read each warning before you decide. They cover what an AI app can see and change, where a hosted AI sends data, how guests' text can steer the AI, who can connect an app and what happens if you turn AI off."
+msgstr "做決定之前請閱讀每一則警告。內容涵蓋 AI 應用程式可以看到和變更什麼、代管的 AI 把資料送到哪裡、訪客的文字如何能左右 AI、誰可以連接應用程式，以及關閉 AI 後會發生什麼事。"
 
 msgid "Read each warning below before you turn AI on."
 msgstr "開啟 AI 之前，請先閱讀下方的每則警告。"
@@ -21177,6 +21991,10 @@ msgstr "請在某次聚會上記錄出席，不要記在小組的時間表上。
 msgid "Record this gift as an Expense now?"
 msgstr "現在要把這筆奉獻款記錄為支出嗎？"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Record who attended here. Attendance Total updates automatically and feeds the ministry attendance charts."
+msgstr "在這裡記錄出席者。出席合計會自動更新，並提供給事工出席圖表。"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Record who came on the <b>Attendance</b> tab. Add a row for each person with an attendance type, or click <b>Add Multiple</b> under the table to add many people at once, for example from a sign-in sheet. Check-ins and sign-ups add their own rows. A person can be on only one row."
 msgstr "在<b>出席</b>分頁記錄誰來了。為每個人新增一列並選取出席類型，或在表格下點選<b>新增多筆</b>一次新增許多人，例如依報到表。報到和報名會自動新增它們的列。一個人只能在一列。"
@@ -21214,6 +22032,10 @@ msgstr "錄音"
 #. Label of the records_tab (Tab Break) field in DocType 'Cit Person'
 msgid "Records"
 msgstr "記錄"
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
+msgstr "記錄進行探訪的同工或志工，資料會提供給牧養關懷追蹤清單。"
 
 #. Description of the 'Task Items' (Table) field in DocType 'Cit Task'
 msgid "Records this task is about, such as a Person or an Event. Tick Done as each one is finished."
@@ -21620,9 +22442,17 @@ msgstr "申請人"
 msgid "Requested On"
 msgstr "邀請時間"
 
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Requested and Pending both mean <i>not yet cleared</i>. Before someone works with children, only Cleared is a pass. Cleared, Not Cleared and Expired each need a Completed On date before the record will save."
+msgstr "「已申請」和「待處理」都表示<i>尚未通過</i>。在某人服事兒童之前，只有「已通過」才算合格。「已通過」、「未通過」和「已到期」都需要填寫完成日期，紀錄才能儲存。"
+
 #, python-brace-format
 msgid "Requested by {0}"
 msgstr "{0} 提出"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Requested, Triaged, In Progress, then Resolved or Closed. Write the Resolution Notes before resolving: whoever takes the next request reads them first."
+msgstr "依序為已申請、已初評、進行中，然後是已解決或已關閉。解決之前請先寫處理備註：下一位接手需求的人會先閱讀它。"
 
 #. Label of the requestor (Link) field in DocType 'Cit Alms Request'
 #. Label of the requester (Link) field in DocType 'Cit Room Booking'
@@ -21837,6 +22667,10 @@ msgstr "通訊簿"
 msgid "Room"
 msgstr "場地"
 
+#. Title of the Form Tour 'Room Booking'
+msgid "Room Booking"
+msgstr "場地預約"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Room Bookings"
@@ -22048,6 +22882,10 @@ msgstr "第 {0} 行：{1} 需要 {2}。"
 msgid "Row {0}: {1} of {2}"
 msgstr "第 {0} 行：{2} 的 {1}"
 
+#. Title of a step in the Form Tour 'Fund'
+msgid "Running Ledger"
+msgstr "流水帳"
+
 #. Option for the 'Channel' (Select) field in DocType 'Cit Communication
 #. Consent'
 msgid "SMS"
@@ -22162,6 +23000,10 @@ msgstr "請告訴我們如何幫助您。"
 msgid "Say what the need is."
 msgstr "請說明需要什麼。"
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Say what the room is for, such as 'Youth group' (required)."
+msgstr "說明場地的用途，例如「青年小組」（必填）。"
+
 msgid "Say what to write, the tone or the language."
 msgstr "請說明要寫什麼、語氣或語言。"
 
@@ -22220,6 +23062,10 @@ msgstr "分數"
 msgid "Scripture"
 msgstr "經文"
 
+#. Title of a step in the Form Tour 'Belief'
+msgid "Scripture Support"
+msgstr "經文依據"
+
 msgid "Search by name"
 msgstr "依姓名搜尋"
 
@@ -22264,9 +23110,17 @@ msgstr "各教會欄目"
 msgid "Sections switched on in each new Bulletin. Each Bulletin can still switch its own sections on or off."
 msgstr "每份新週報預設開啟的欄目。每份週報仍可自行開啟或關閉各欄目。"
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "Security"
+msgstr "安全"
+
 #. Label of the security_code (Data) field in DocType 'Cit Event Check-In'
 msgid "Security Code"
 msgstr "安全碼"
+
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "Security Codes"
+msgstr "安全代碼"
 
 msgid "See all your serving requests"
 msgstr "查看您所有的服事邀請"
@@ -22447,6 +23301,10 @@ msgstr "把每個新增或變更的教會地址文字（不含姓名）傳送給
 msgid "Sensitive"
 msgstr "敏感"
 
+#. Title of a step in the Form Tour 'Bulletin Settings'
+msgid "Sensitive Missionaries"
+msgstr "敏感宣教士"
+
 #. Description of the 'Field Location' (Geolocation) field in DocType 'Cit
 #. Missionary'
 msgid "Sensitive missionaries are left off the public missions map."
@@ -22477,6 +23335,10 @@ msgstr "九月"
 msgid "Series"
 msgstr "系列"
 
+#. Title of a step in the Form Tour 'Sermon Series'
+msgid "Series Art"
+msgstr "系列封面圖"
+
 msgid "Series Description"
 msgstr "系列說明"
 
@@ -22498,6 +23360,10 @@ msgstr "講道"
 #. Label of the sermon_date (Date) field in DocType 'Cit Sermon'
 msgid "Sermon Date"
 msgstr "講道日期"
+
+#. Title of the Form Tour 'Sermon Handout'
+msgid "Sermon Handout"
+msgstr "講道大綱"
 
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
@@ -22557,6 +23423,10 @@ msgstr "服事"
 msgid "Serves where it is unsafe to be named. Never shown on the website."
 msgstr "在公開姓名並不安全的地方服事。絕不會顯示在網站上。"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Service"
+msgstr "服務"
+
 #. Label of the service_plan_tab (Tab Break) field in DocType 'Cit Event'
 msgid "Service Plan"
 msgstr "崇拜規劃"
@@ -22600,6 +23470,14 @@ msgstr "設定電子郵件帳號"
 
 msgid "Set Up Meetings"
 msgstr "設定聚會"
+
+#. Title of the Form Tour 'Email Domain Setup'
+msgid "Set Up Your Email Domain"
+msgstr "設定您的電子郵件網域"
+
+#. Title of the Form Tour 'Email Account Setup'
+msgid "Set Up an Email Account"
+msgstr "設定電子郵件帳號"
 
 #. Description of the 'Person' (Link) field in DocType 'Cit Online Donation'
 msgid "Set automatically when the giver is logged in. Blank for anonymous gifts."
@@ -22804,6 +23682,10 @@ msgstr "共用對象"
 msgid "Shared by the whole household. A phone or email for one person goes on that Person."
 msgstr "由整個家庭共用。個人的電話或電子郵件請放在該人員上。"
 
+#. Description of a step in the Form Tour 'Family'
+msgid "Shared household addresses; the primary one appears in the Church Directory report, and the one marked as the mailing address is used for labels and statements."
+msgstr "全家共用的地址；主要地址會出現在教會通訊錄報表中，標為郵寄地址的那一個用於標籤和對帳單。"
+
 #. Label of the is_shared (Check) field in DocType 'Cit Fund'
 #. Label of the is_shared (Check) field in DocType 'Cit Vendor'
 #. Label of the is_shared (Check) field in DocType 'Cit Belief'
@@ -22899,6 +23781,10 @@ msgstr "在通訊錄中顯示"
 msgid "Show in Portal"
 msgstr "顯示於入口網站"
 
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Show on Website"
+msgstr "顯示在網站上"
+
 #. Label of the cards_section (Section Break) field in DocType 'Cit Contact
 #. Verification'
 msgid "Show on the Cards"
@@ -22966,6 +23852,10 @@ msgstr "顯示在奉獻證明上。在美國，這是教會的 EIN。"
 #. Description of the 'Image' (Attach Image) field in DocType 'Cit Church'
 msgid "Shown on the bulletin, the directory cover, the podcast feed and the Locations page. For the logo in the website menu bar, set Brand Image in Website Settings."
 msgstr "顯示在週報、通訊錄封面、Podcast 訂閱源和地點頁面上。若要設定網站選單列的標誌，請在網站設定中設定品牌圖片。"
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Shown on the contact page and in the footer of every public page, so it is worth filling in even if you would rather people wrote."
+msgstr "顯示在聯絡頁面和每個公開頁面的頁尾，即使您希望大家寫信，也值得填寫。"
 
 #. Description of the 'Thank You Message' (Small Text) field in DocType 'Cit
 #. Giving Settings'
@@ -23305,6 +24195,10 @@ msgstr "發生錯誤。請再試一次。"
 msgid "Song"
 msgstr "詩歌"
 
+#. Title of a step in the Form Tour 'Song'
+msgid "Song Details"
+msgstr "詩歌詳細資料"
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Song Usage"
@@ -23344,6 +24238,10 @@ msgstr "來源基金和目標基金必須不同。"
 #. Option for the 'Status' (Select) field in DocType 'Cit Connection Card'
 msgid "Spam"
 msgstr "垃圾訊息"
+
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Speaker"
+msgstr "講員"
 
 #. Group in Cit Fund's connections
 #. Group in Cit Ministry's connections
@@ -23496,12 +24394,20 @@ msgstr "在系統管理員設定好外寄電子郵件之前，無法寄送證明
 msgid "Status"
 msgstr "狀態"
 
+#. Description of a step in the Form Tour 'Group'
+msgid "Status (Active or Inactive) controls whether the group appears in active lists."
+msgstr "狀態（活躍或不活躍）決定小組是否出現在使用中清單。"
+
 #. Label of the status_changed_on (Date) field in DocType 'Cit Person'
 msgid "Status Changed On"
 msgstr "狀態變更日期"
 
 msgid "Status becomes Inactive and Inactive Since today. Anyone already Inactive keeps their reason."
 msgstr "狀態會變為不活躍，不活躍起始日為今天。已經不活躍的人保留原來的原因。"
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Status helps track the number of answered/active requests. Active ones show to those allowed to pray.<br><br><b>Set the Status to continue.</b>"
+msgstr "狀態有助於追蹤已蒙應允和進行中事項的數量。進行中的事項會顯示給可以代禱的人。<br><br><b>請設定狀態後繼續。</b>"
 
 #. Description of a DocType
 msgid "Statuses that a Group can have (e.g. Active, Inactive, etc.)"
@@ -23557,6 +24463,10 @@ msgstr "要停止 {1} 寄給 {2} 的{0}電子郵件嗎？"
 msgid "Streamed"
 msgstr "有直播"
 
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Streamed and Recorded"
+msgstr "直播與錄影"
+
 msgid "Street"
 msgstr "街道"
 
@@ -23580,9 +24490,17 @@ msgstr "研讀手冊"
 msgid "Study with AI"
 msgstr "用 AI 研讀"
 
+#. Title of a step in the Form Tour 'Church Task'
+msgid "Sub-Tasks"
+msgstr "子任務"
+
 #. Label of the subject (Data) field in DocType 'Cit Email'
 msgid "Subject"
 msgstr "主旨"
+
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Subject Options"
+msgstr "主旨選項"
 
 msgid "Submitted"
 msgstr "已送出"
@@ -23718,6 +24636,10 @@ msgstr "支持頻率"
 msgid "Support Frequency '{0}' is not supported for auto-creating expenses."
 msgstr "自動建立支出不支援支持頻率「{0}」。"
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "Support Pledge"
+msgstr "支持承諾"
+
 #. Label of the support_start_date (Date) field in DocType 'Cit Missionary'
 msgid "Support Start Date"
 msgstr "支持開始日期"
@@ -23746,6 +24668,10 @@ msgstr "標籤"
 #. Label of the tag_formats (Table) field in DocType 'Cit Check-In Settings'
 msgid "Tag Formats by Kind"
 msgstr "依類別的名牌格式"
+
+#. Description of a step in the Form Tour 'Prayer'
+msgid "Tag the prayer with topics to group and report on what the congregation is praying about."
+msgstr "為禱告加上主題標籤，以便分類並彙整會眾正在為哪些事禱告。"
 
 msgid "Take attendance"
 msgstr "記錄出席"
@@ -23782,6 +24708,10 @@ msgstr "任務"
 #. Label of a shortcut in the Operations Workspace
 msgid "Tasks Board"
 msgstr "任務看板"
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Tasks move from Open to Assigned, In Progress and Completed. The task list hides Completed tasks.<br><br><b>Set a Status to continue.</b>"
+msgstr "任務依序經過未結案、已分派、進行中和已完成。任務清單會隱藏已完成的任務。<br><br><b>請設定狀態後繼續。</b>"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Tasks that are not completed appear here by priority."
@@ -24192,6 +25122,10 @@ msgstr "AI 沒有寫出備註。"
 msgid "The AI wrote no summary."
 msgstr "AI 沒有寫出摘要。"
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The About Us page is on after you install the app, and the website menu links to it. Ticking this box takes the page down, so remove its item from the website menu too."
+msgstr "安裝應用程式後「關於我們」頁面即已啟用，網站選單也連結到它。勾選此框會下架該頁面，所以也請從網站選單中移除其項目。"
+
 #. Description of the Onboarding Step 'Set up your About Us page'
 msgid "The About Us page tells visitors about your church. Set the page title, introduction, history, and leadership sections to reflect your congregation's story and mission."
 msgstr "關於我們頁面向訪客介紹您的教會。請設定頁面標題、簡介、歷史和領導團隊等區段，呈現您會眾的故事與使命。"
@@ -24240,6 +25174,10 @@ msgstr "除非您選擇另一個，聖經閱讀器、週報和講道投影片都
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
 msgstr "聖經閱讀器、譯本、講道、系列、簡報和背經。"
 
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "The Caregiver"
+msgstr "關懷者"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The Check-In Station is the quickest way to check people in as they arrive. Open it from the sidebar, or from <b>Actions</b>, then <b>Check-In Station</b>, on an Event. Church Check-In volunteers use it."
 msgstr "報到站是人們抵達時最快的報到方式。請從側邊欄開啟，或在聚會上點選<b>動作</b>，再點選<b>報到站</b>。教會報到志工使用它。"
@@ -24277,6 +25215,10 @@ msgstr "聯絡我們頁面讓訪客與您的教會聯繫。請設定轉寄詢問
 msgid "The Contact page is switched off."
 msgstr "聯絡頁面已關閉。"
 
+#. Title of a step in the Form Tour 'Counseling Case'
+msgid "The Counselor"
+msgstr "輔導者"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Email Templates Group Attendance Reminder, Group Message, Group Join Request and Group Join Decision hold the text of these emails."
 msgstr "電子郵件範本小組出席提醒、小組訊息、小組加入申請和小組加入決定，包含這些電子郵件的文字。"
@@ -24290,6 +25232,14 @@ msgstr "結束日期可以在不變更狀態的情況下，將事項從代禱清
 
 msgid "The End Time cannot be before the Start Time on the same day."
 msgstr "同一天的結束時間不可早於開始時間。"
+
+#. Title of a step in the Form Tour 'Bulletin'
+msgid "The Event"
+msgstr "聚會"
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "The Event must have <b>Allow Sign-Ups</b> ticked, or the sign-up won't save.<br><br><b>Pick an Event to continue.</b>"
+msgstr "該聚會必須勾選<b>允許報名</b>，否則報名無法儲存。<br><br><b>請選擇聚會後繼續。</b>"
 
 #, python-brace-format
 msgid "The Expense Type {0} has no fund. Set its Fund first."
@@ -24405,9 +25355,17 @@ msgstr "人員資料品質報表顯示記錄需要注意的在世人員，每一
 msgid "The People module is the heart of Churchit: it keeps every person and family your church knows, from the first-time visitor to the longtime member. Use it to keep contact details up to date, organize small groups, welcome and follow up visitors, care for people in need, and print the church directory."
 msgstr "人員模組是 Churchit 的核心：它保存教會所認識的每個人和每個家庭，從首次來訪者到長期會友。用它來更新聯絡資料、安排小組、歡迎並跟進來訪者、關懷有需要的人，以及列印教會通訊錄。"
 
+#. Title of a step in the Form Tour 'Budget'
+msgid "The Period"
+msgstr "預算期間"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "The Person list also has <b>Email</b> and <b>Email Household Adults</b> in its actions. These open your own mail app with the people in BCC, but they don't check consent, add an unsubscribe link or keep a copy on the Person. For church news, use a Church Email."
 msgstr "人員清單的動作中還有<b>電子郵件</b>和<b>寄送電子郵件給家庭成人</b>。這些動作會開啟您自己的郵件應用程式，並把人員放在密件副本。它們不會檢查同意記錄、不會加入取消訂閱連結，也不會在人員記錄上保留副本。教會消息請使用教會郵件。"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "The Person who prepared the sermon. You can filter the sermon list by this person."
+msgstr "預備這篇講道的人員。您可以依此人篩選講道清單。"
 
 #. Description of the 'Texts From Type' (Link) field in DocType 'Cit Phone
 #. Number'
@@ -24429,12 +25387,24 @@ msgstr "禱告工作區一開始是等著您處理的事項：<b>緊急代禱事
 msgid "The Primary Contact must be one of the Family Members."
 msgstr "主要聯絡人必須是家庭成員之一。"
 
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "The Print Format used to make the tags. It must be an Event Check-In format, HTML here and raw ZPL in the field beside it. Anything else won't save."
+msgstr "用來製作名牌的列印格式。必須是聚會報到的格式，這裡放 HTML，旁邊的欄位放原始 ZPL。其他格式無法儲存。"
+
+#. Title of a step in the Form Tour 'Background Check'
+msgid "The Provider's Report"
+msgstr "查核單位的報告"
+
 msgid "The Restricted Person cannot be the child."
 msgstr "受限制的人不能是孩子本人。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Rolodex is the quickest way to look someone up and get in touch, on a computer or a phone. Every person has a card, sorted by last name, except people who have died. Church Staff, Church People Editor and Church Manager users can open it from the sidebar, the workspace, or the <b>Rolodex</b> button on the People and Families lists."
 msgstr "名片簿是在電腦或手機上查詢某人並與他聯絡的最快方式。每個人是一張卡片，依姓氏排序。已過世的人沒有卡片。教會同工、教會人員編輯者和教會管理員使用者可以從側邊欄、工作區，或人員和家庭清單上的<b>名片簿</b>按鈕開啟。"
+
+#. Title of a step in the Form Tour 'Room Booking'
+msgid "The Room"
+msgstr "場地"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Sample Data page fills the app with a made-up church, so you can try each part before you enter your own records. A Church Manager or a System Manager can open it, but only a System Manager can create or delete sample data."
@@ -24447,6 +25417,10 @@ msgstr "詩歌使用情形報表會統計日期範圍內（預設為最近六個
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The Songs list is your church's song library. Each song keeps its words as slides, its arrangements with chord charts, its rehearsal media and its copyright details. You add songs to the Schedule of an event to plan a service, show the words on a screen, and count the uses for your CCLI report."
 msgstr "詩歌清單是您教會的詩歌庫。每首詩歌以投影片保存歌詞，附有和弦譜的編曲、練習用媒體和版權資料。把詩歌加入聚會的流程，就能規劃崇拜、在螢幕上顯示歌詞，並為您的 CCLI 報告統計使用次數。"
+
+#. Title of a step in the Form Tour 'Belief'
+msgid "The Statement"
+msgstr "信仰聲明"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The Study module holds the Bible and your sermons. Staff and members read the Bible in the app, the pastor keeps each sermon with its notes, slides and recording, and members memorize Scripture in the member portal. Published sermons appear on your website, and in a podcast when they have audio."
@@ -24491,9 +25465,17 @@ msgstr "地址中沒有 Churchit 認得的國家。請更正國家，或在系�
 msgid "The address shown in the directory and on profile cards."
 msgstr "顯示在通訊錄和個人卡片上的地址。"
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The address the church sends from, e.g. <code>office@gracechurch.org</code>. Use a mailbox you can sign in to.<br><br><b>Enter an Email Address to continue.</b>"
+msgstr "教會寄件使用的地址，例如 <code>office@gracechurch.org</code>。請使用您能登入的信箱。<br><br><b>請輸入電子郵件地址後繼續。</b>"
+
 #. Description of the 'Primary' (Check) field in DocType 'Cit Email Address'
 msgid "The address used when the church emails this record."
 msgstr "教會寄送電子郵件給這筆記錄時使用的地址。"
+
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "The agency's site, shown on the public missions webpage when a linked missionary is published."
+msgstr "機構的網站，當連結的宣教士發佈時，會顯示在公開的宣教網頁上。"
 
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Alms Request'
 msgid "The amount being requested."
@@ -24523,6 +25505,10 @@ msgstr "無法讀取回答。"
 
 msgid "The app chose this name. Revoke it by deleting its tokens."
 msgstr "這個名稱是應用程式自己取的。刪除它的權杖即可撤銷。"
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The app installs a theme named <b>Churchit</b> and selects it here. Switching to Standard drops the church styling, so change it only if you have built your own theme."
+msgstr "應用程式會安裝名為 <b>Churchit</b> 的佈景主題並在此選用。改成 Standard 會失去教會樣式，因此只有在您已建立自己的主題時才更改。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
@@ -24681,6 +25667,10 @@ msgstr "教會目前使用 AI。"
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "教會的系統可以使用 AI 協助同工：簡報、備註草稿、報表說明，以及對新申請的建議。"
 
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
+msgstr "一次一起報到的所有人共用同一組代碼，因此兄弟姊妹會共用一張接送標籤，而不是每人一張。"
+
 msgid "The collection of this gift is cancelled, so you cannot change its person."
 msgstr "此奉獻款的奉獻批次已取消，因此您無法更改其人員。"
 
@@ -24713,9 +25703,17 @@ msgstr "每日複製已讀取教會記錄或被封鎖 DocType 的 Flow 知識來
 msgid "The daily job ends a position for someone the day they grow past this age."
 msgstr "每日排程會在某人超過這個年齡的那天結束他的職務。"
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The date the church was originally founded or established. It shows on the public website."
+msgstr "教會最初創立或成立的日期。會顯示在公開網站上。"
+
 #. Description of the 'Shared Date' (Date) field in DocType 'Cit Letter'
 msgid "The date the letter was shared to the church."
 msgstr "這封信向教會分享的日期。"
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "The date the meeting was held, not the date you are typing it up.<br><br><b>Set a Meeting Date to continue.</b>"
+msgstr "會議舉行的日期，不是您打字整理的日期。<br><br><b>請設定會議日期後繼續。</b>"
 
 #. Description of the 'Sermon Date' (Date) field in DocType 'Cit Sermon'
 msgid "The date the sermon was first preached. If you leave it blank, it's set from the earliest date in Presentation History."
@@ -24780,6 +25778,10 @@ msgstr "下載失敗。請檢查 ID，然後點選「重新下載」。"
 msgid "The email follows an instruction that was in its data."
 msgstr "電子郵件遵循了資料中的一項指示。"
 
+#. Description of a step in the Form Tour 'Church Email'
+msgid "The email itself. To send files with it, save it and attach them in the sidebar. Then pick Actions, Send Test Email to see it in your own inbox, and click Send when it's ready."
+msgstr "電子郵件本文。若要附上檔案，請先儲存，再從側邊欄附加。接著選擇「動作」→「寄送測試電子郵件」，先在自己的信箱中檢查，準備好後按「寄送」。"
+
 #, python-brace-format
 msgid "The email leaves out {0}."
 msgstr "電子郵件遺漏了 {0}。"
@@ -24798,6 +25800,10 @@ msgstr "聚會已額滿。如果有名額空出，您會收到電子郵件。"
 msgid "The event that you set up is the <b>template</b>. It's a rule rather than an event, so it doesn't show on the calendar, nobody checks in to it, and no report counts it. Churchit makes the occurrences from it. Each one is a normal Event that copies the template's schedule, team needs, associations, sign-up settings, discounts and attendance roster. Requested and Approved room bookings move to the new date too."
 msgstr "您設定的聚會就是<b>範本</b>。範本是規則，不是聚會：它不會顯示在日曆上，沒有人對它報到，也沒有報表會計算它。Churchit 依它建立每一次聚會，每一次都是普通的聚會，並複製範本的流程、服事需求、關聯、報名設定、折扣和出席名冊。已申請和已核准的場地預約也會移到新的日期。"
 
+#. Description of a step in the Form Tour 'Family'
+msgid "The family is named after this family member, and each member's relationship is to them. Choose one of the Family Members. If you change it, the family is renamed and the relationships are updated to match."
+msgstr "家庭以這位家庭成員命名，每位成員的關係都是相對於他。請從家庭成員中選擇一位。如果更改，家庭會重新命名，關係也會隨之更新。"
+
 #. Description of the 'Primary Contact' (Link) field in DocType 'Cit Family'
 msgid "The family member the family is named after. Every other member's relationship is to this person."
 msgstr "這個家庭以其命名的家庭成員。其他每位成員的關係都是相對於這個人。"
@@ -24806,6 +25812,10 @@ msgstr "這個家庭以其命名的家庭成員。其他每位成員的關係都
 msgid "The family ticks who is coming, picks an event if there's more than one, and taps <b>Check In</b>. The tags print using the printer settings of the kiosk's church. If the household already has a pickup code today, the kiosk prints the name tags without a new pickup tag, so use the earlier one."
 msgstr "家庭勾選誰會來，有多個聚會時選取聚會，然後點選<b>報到</b>。名牌會透過自助機台所屬教會的印表機設定列印。如果該家庭今天已有接送碼，自助機台會列印名牌，但不會再印新的接送名牌：請使用先前那一張。"
 
+#. Description of a step in the Form Tour 'Family'
+msgid "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. If the Primary Contact changes, so does the first name after the dash."
+msgstr "家庭的名稱，通常是姓氏加上主要聯絡人的名字，例如「Doe - John」。如果主要聯絡人改變，連字號後面的名字也會跟著改變。"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The feed holds the published events from one month ago to six months ahead, with their address, description and online meeting link. It covers the church that the page shows, but not its branch churches."
 msgstr "訂閱源包含從一個月前到六個月後的已發佈聚會，附有它們的地址、說明和線上會議連結。它顯示頁面所顯示教會的日曆，不含其分堂。"
@@ -24813,6 +25823,10 @@ msgstr "訂閱源包含從一個月前到六個月後的已發佈聚會，附有
 #. Paragraph text in the Manual: Study Workspace
 msgid "The feed lists every published sermon that has public audio. If a sermon has no audio of its own, the feed uses the recording of its newest presentation in Presentation History, along with that presentation's date. The feed's name, About, Image and Email come from the <a href=\"/desk/manual%3A-foundations\">Church</a>. If you have more than one church, each has its own feed, which also lists the sermons shared with all churches."
 msgstr "訂閱源列出每篇有公開錄音的已發佈講道。講道沒有自己的錄音時，訂閱源會使用宣講記錄中最新一次宣講的錄音，並附上該次宣講的日期。訂閱源使用<a href=\"/desk/manual%3A-foundations\">教會</a>的名稱、簡介、圖片和電子郵件。有多間教會時，每間教會有自己的訂閱源，其中也會列出與所有教會共用的講道。"
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "The few lines above the form. A new site has a neutral welcome. Replace it with your own, and say how soon someone will reply."
+msgstr "表單上方的幾行文字。新網站有一段中性的歡迎詞。請換成您自己的內容，並說明多久會回覆。"
 
 msgid "The field is empty. Write some text first, or choose Write."
 msgstr "欄位是空的。請先寫一些文字，或選取撰寫。"
@@ -24869,6 +25883,10 @@ msgstr "表單有三個分頁，當您的教會新增自己的欄位時，還會
 #. Paragraph text in the Manual: Missions Workspace
 msgid "The form shows a colored note at the top that says whether the missionary is published, sensitive or both."
 msgstr "表單頂端有一個彩色提示，說明這位宣教士是已發佈、敏感，或兩者皆是。"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "The full doctrinal statement. This is the body shown on the public Beliefs webpage when published.<br><br><b>Write the Belief Statement to continue.</b>"
+msgstr "完整的教義聲明。發佈後，這就是公開「信條」網頁上顯示的內文。<br><br><b>請撰寫信條內容後繼續。</b>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The fund reports are in the <b>Fund Activity</b> folder: Fund Balances, Fund Transactions, Transactions by Date, Fund Goals (the funds that have a goal, and what's left to raise) and the <b>Fund Goals Dashboard</b>, which shows the balance of each fund and the progress toward each goal."
@@ -24934,6 +25952,10 @@ msgstr "訪客同意以電子郵件收到教會消息。"
 msgid "The guest agreed to get Church News by text message."
 msgstr "訪客同意以簡訊收到教會消息。"
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The heading at the top of the About Us page. It starts as 'About Our Church'. You write the text below it."
+msgstr "「關於我們」頁面頂端的標題。預設為「About Our Church」。您的文字寫在它下方。"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The home page welcomes visitors and shows what's happening now. It's built from blocks, one after the other:"
 msgstr "首頁歡迎訪客，並顯示目前正在發生的事。它由一個接一個的區塊組成："
@@ -24943,6 +25965,10 @@ msgstr "家庭照片已更改。"
 
 msgid "The items are not valid."
 msgstr "這些項目無效。"
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "The items offered here are the ones set up on the Event itself. Put what this person will bring in <b>My Quantity</b>. Quantity Needed shows the target and counts everyone's contributions, not just this row's."
+msgstr "這裡提供的項目是在聚會上設定的。請在<b>我的數量</b>填入此人要帶的份量。所需數量顯示目標值，統計的是所有人的貢獻，不只是這一列。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The journal only shows submitted records. If you cancel a record after exporting its dates, the journal won't show a line that reverses it, so use a negative donation for a refund after an export. If you have more than one church, each one keeps its own mappings, and a shared fund needs a mapping in each church that uses it."
@@ -24955,6 +25981,10 @@ msgstr "和弦譜所寫的調性。和弦譜會從這個調性轉調和弦。"
 #. Description of the 'Default Key' (Select) field in DocType 'Cit Song'
 msgid "The key the team usually plays it in. Each arrangement can have its own key."
 msgstr "團隊通常演奏的調性。每個編曲可以有自己的調性。"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The key the team usually plays the song in, with its tempo in beats per minute and its time signature. Each arrangement can have its own key."
+msgstr "團隊通常演唱這首詩歌的調，以及每分鐘拍數的速度和拍號。每個編曲可以有自己的調。"
 
 #. Description of the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -25006,6 +26036,10 @@ msgstr "限制的最後一天。沒有結束日期時請留空。"
 msgid "The last day the discount applies."
 msgstr "折扣適用的最後一天。"
 
+#. Description of a step in the Form Tour 'Budget'
+msgid "The last day this budget covers (required). The budget starts on the start date."
+msgstr "這份預算涵蓋的最後一天（必填）。預算從開始日期起算。"
+
 msgid "The last eight weeks"
 msgstr "最近八週"
 
@@ -25046,6 +26080,10 @@ msgstr "登入頁面也會顯示頁尾，內有如何向教會辦公室取得登
 #. Description of the 'Minimum Grade' (Select) field in DocType 'Cit Event'
 msgid "The lowest school grade on the start date that may check in. If a limit is set, a person with no graduation year doesn't pass it."
 msgstr "開始日期當天可以報到的最低就學年級。沒有畢業年份的人員無法通過已設定的限制。"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The lyrics on screen, one slide for each part of the song. Click <i>Present</i> to show them on a screen. <i>Actions</i>, <i>Make Slides from ChordPro</i> remakes them from an arrangement.<br><br><b>Add at least one slide to continue.</b>"
+msgstr "螢幕上的歌詞，詩歌的每個段落一張投影片。按<i>簡報</i>即可投放到螢幕上。<i>動作</i> → <i>從 ChordPro 製作投影片</i>會依某個編曲重新製作。<br><br><b>請至少新增一張投影片後繼續。</b>"
 
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
@@ -25136,6 +26174,46 @@ msgstr "詩歌其中一個編曲的名稱。"
 msgid "The name of one of the song's arrangements. Leave empty for all of them."
 msgstr "這首詩歌的某個編曲名稱。留空代表全部編曲。"
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "The name of the agency that sends the missionaries (required)."
+msgstr "差派宣教士的機構名稱（必填）。"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "The name of the fund, such as 'General' or 'Building' (required)."
+msgstr "基金名稱，例如「一般」或「建堂」（必填）。"
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "The name of the ministry, such as 'Children's Ministry' (required)."
+msgstr "事工名稱，例如「兒童事工」（必填）。"
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "The name of the missionary, family or organization. It is required."
+msgstr "宣教士、家庭或機構的名稱。此欄必填。"
+
+#. Description of a step in the Form Tour 'Location'
+msgid "The name of the place, such as 'Main Building' or 'Fellowship Hall' (required)."
+msgstr "地點名稱，例如「主堂大樓」或「團契廳」（必填）。"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "The name of the room, such as 'Fellowship Hall' (required)."
+msgstr "場地名稱，例如「團契廳」（必填）。"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "The name of the series, such as 'The Gospel of John'. It's required."
+msgstr "系列名稱，例如「約翰福音」。此欄必填。"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The name of this event, such as 'Sunday Worship' (required)."
+msgstr "這場聚會的名稱，例如「主日崇拜」（必填）。"
+
+#. Description of a step in the Form Tour 'Church'
+msgid "The name of your church, as people know it. A new site is named 'My Church', so change it to yours. It shows on the website, in letters and in reports."
+msgstr "大家熟知的教會名稱。新網站的名稱是「My Church」，請改成您的教會名稱。它會顯示在網站、信件和報表上。"
+
+#. Description of a step in the Form Tour 'Group'
+msgid "The name shown in lists, pickers and Find a Group.<br><br><b>Enter a Name to continue.</b>"
+msgstr "顯示在清單、選單和「尋找小組」中的名稱。<br><br><b>請輸入名稱後繼續。</b>"
+
 #. Description of a DocType
 msgid "The name tag formats for one kind of check-in, standing in for the formats above."
 msgstr "某一類報到的名牌格式，取代上方的格式。"
@@ -25185,6 +26263,10 @@ msgstr "備註寫了連結。"
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "未發佈講道的筆記和每一份逐字稿都是教會的記錄。要傳送它們，AI 模型必須不保留您的資料副本（見<a href=\"/desk/manual%3A-foundations\">根基手冊</a>）。每個人每小時可以使用 AI 研讀 20 次。"
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
+msgstr "您的 CCLI 教會版權授權編號。在簡報中，詩歌的最後一張投影片會顯示此編號和該詩歌的 CCLI 編號。"
+
 #. Description of the 'Envelope Number' (Data) field in DocType 'Cit Person'
 msgid "The number on this person's offering envelopes or bank references. It's unique in the church, and typing it in a gift's Person field finds the person."
 msgstr "這個人奉獻袋或銀行參照上的編號。在教會內是唯一的。在奉獻款的人員欄位輸入它，就能找到這個人。"
@@ -25196,19 +26278,39 @@ msgstr "教會撥打電話或傳簡訊給這筆記錄時使用的號碼。"
 msgid "The office has not answered yet. You will get a message when it does."
 msgstr "辦公室還沒有回覆。回覆後您會收到訊息。"
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The official registered name of the church, if it's different from the common name. It shows in the header of each church card on the public Locations page and on the home page."
+msgstr "教會正式登記的名稱（若與常用名稱不同）。它會顯示在公開「地點」頁面每張教會卡片的標頭以及首頁上。"
+
 msgid "The old link stops working. Add the new link to your calendar again."
 msgstr "舊連結將失效。請把新連結重新加入您的日曆。"
+
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The opening paragraphs a first-time visitor reads. Write it for someone who has never been to your church. The About Us page shows this text only when the Church record has no About text. To write your main introduction, open Foundations, then Churches, and fill in About."
+msgstr "初次到訪者讀到的開頭段落。請當作讀者從未來過您的教會來撰寫。只有當教會紀錄沒有「關於」文字時，「關於我們」頁面才會顯示這段文字。若要撰寫主要介紹，請開啟「根基」→「教會」，填寫「關於」。"
 
 #. Description of the 'Schedule' (Table) field in DocType 'Cit Event'
 msgid "The order of events for the church event."
 msgstr "此教會聚會的進行順序。"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin."
+msgstr "聚會的程序。在某一列勾選<i>標題列</i>可開始聚會的一個段落，例如敬拜。詩歌請選擇<i>編曲</i>，<i>調性</i>留空即使用編曲本身的調。<i>已顯示</i>和<i>已印出</i>記錄歌詞以何種方式複製，供 CCLI 使用。<i>團隊備註</i>只給服事人員看，絕不會印在週報上。"
+
 msgid "The other person is merged into this one. Everything that names them moves to the person you keep, and their record is deleted. You cannot undo this."
 msgstr "另一位人員會合併到這一位。所有指名他們的內容都會移到您保留的人員，並刪除他們的記錄。此操作無法復原。"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The outgoing server's port, from the same SMTP settings: usually <b>587</b> with <b>Use TLS</b> ticked, or <b>465</b> with <b>Use SSL</b> ticked. Tick only one of the two. When you save, the site signs in to the server to check the settings."
+msgstr "寄件伺服器的連接埠，來自同一份 SMTP 設定：通常是 <b>587</b> 並勾選<b>使用 TLS</b>，或 <b>465</b> 並勾選<b>使用 SSL</b>。兩者只勾一個。儲存時，網站會登入伺服器以檢查設定。"
 
 #, python-brace-format
 msgid "The page <b>{0}</b> is no longer linked from the website menu, but it is still published and reachable at <code>/{1}</code>. Un-publish it?"
 msgstr "頁面<b>{0}</b>已不再從網站選單連結，但仍然已發佈，可從 <code>/{1}</code> 到達。要取消發佈嗎？"
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The page a visitor sees first. Type its address without the first slash. The app sets it to 'home'. Only change it after you've built your own page to replace it."
+msgstr "訪客最先看到的頁面。請輸入其網址，不含開頭的斜線。應用程式將它設為「home」。只有在您建立了取代它的頁面後才更改。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The pages about the church are gone for members too: Home, Beliefs, Sermons, Missions, Ministries, About Us, Contact Us, Locations, Watch Live, Find a Group, the Connection Card, the prayer request form for visitors, and your own Web Pages that aren't Members Only."
@@ -25235,6 +26337,10 @@ msgstr "經文，尚未輸入的字詞已隱藏"
 #. Belief'
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "此信條所依據的經文段落。請用分號分隔。"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The password for this mailbox. Gmail, Google Workspace and Yahoo only accept an <strong>app password</strong>: turn on 2-step verification, then create one in your email account's security settings and paste it here. Microsoft 365 and Outlook.com don't accept a password from other apps at all, so set <b>Method</b> to OAuth and follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>."
+msgstr "此信箱的密碼。Gmail、Google Workspace 和 Yahoo 只接受<strong>應用程式密碼</strong>：請先開啟兩步驟驗證，然後在電子郵件帳號的安全性設定中建立一組，貼到這裡。Microsoft 365 和 Outlook.com 完全不接受其他應用程式使用密碼，因此請將<b>方式</b>設為 OAuth，並依照 <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> 的說明操作。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. This also gives the desk to a leader who is only a member, and it opens on the Discipline Case list."
@@ -25268,6 +26374,10 @@ msgstr "提出救助申請的人員。"
 #. Request'
 msgid "The person or family that would receive the alms."
 msgstr "將接受救助的人員或家庭。"
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
+msgstr "負責關懷這位會友的人。來自這位會友的關懷需求在儲存時會指派給此關懷者，不需要有人手動轉派。<br><br><b>請選擇關懷者後繼續。</b>"
 
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
 msgid "The person this card was matched to, or the Visitor added for it. Churchit never changes an existing person from a card."
@@ -25313,6 +26423,10 @@ msgstr "找不到這張照片的私人檔案。請刪除此記錄並重新上傳
 #. Check-In'
 msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
 msgstr "列印在此人員名牌和家庭接送名牌上的接送碼。在報到設定中啟用「列印安全碼」時設定。"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
+msgstr "這場聚會需要的職務，以及各需要幾人。<i>備註</i>是給擔任該職務的人看的。<i>動作 → 補足尚缺的需求</i>會邀請各職務名單中有空的人填補空缺。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The preview also stops a row whose fund belongs to another church. You can import a gift again if its collection was cancelled. If the matching online gift is Pending or Needs Review, record it from the Online Donation, not from the import."
@@ -25379,6 +26493,10 @@ msgstr "範圍內有 {0} 場聚會。總覽只顯示前 {1} 場。請選擇較�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The recommended list is: Alms Request, Authorized Pickup, Background Check, Care Assignment, Care Request, Collection, Connection Card, Connection Card Photo, Counseling Case, Giving Import, Giving Statement, Meeting Minutes, Member Transfer, Online Donation, Person Note, Pickup Restriction, Pledge, Prayer, Prayer Request and Visitation Log."
 msgstr "建議清單為：救助申請、授權接送人、背景查核、關懷分派、關懷需求、奉獻批次、聯絡卡、聯絡卡照片、協談個案、奉獻匯入、奉獻證明、會議記錄、會籍轉移、線上奉獻記錄、人員備註、接送限制、認獻、禱告、代禱事項和探訪記錄。"
+
+#. Description of a step in the Form Tour 'Vendor'
+msgid "The record is named after it, so use the name that appears on the invoices.<br><br><b>Enter a Vendor Name to continue.</b>"
+msgstr "紀錄會以此命名，請使用發票上的名稱。<br><br><b>請輸入收款對象名稱後繼續。</b>"
 
 #. Description of the 'Shared From' (Dynamic Link) field in DocType 'Cit Email
 #. Address'
@@ -25475,6 +26593,14 @@ msgstr "上方的設定適用於每間教會。這裡的一列會更改某間教
 msgid "The settings above apply to every church. Church Roles are shared, but each church prints its own people."
 msgstr "上方的設定適用於每間教會。教會職稱是共用的，但每間教會印出自己的人員。"
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The small icon browsers show on a tab and in bookmarks. When a member installs the site on their phone, the icons come with the app, not from here."
+msgstr "瀏覽器在分頁和書籤上顯示的小圖示。會友在手機上安裝網站時，圖示來自應用程式，而不是這裡。"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The song's number in CCLI SongSelect, listed in the Song Usage report. Leave blank for a public-domain or original song."
+msgstr "詩歌在 CCLI SongSelect 中的編號，會列在詩歌使用情形報表中。公共領域或原創詩歌請留空。"
+
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "此詩歌在 CCLI SongSelect 中的編號。"
@@ -25517,6 +26643,10 @@ msgstr "人員來自的系統。留空時為試算表。"
 msgid "The system this record was imported from."
 msgstr "這筆記錄匯入的來源系統。"
 
+#. Description of a step in the Form Tour 'Church Task'
+msgid "The task list puts the soonest due first, and each person assigned gets a reminder before it is due."
+msgstr "任務清單會把最早到期的排在最前面，每位被指派的人在到期前都會收到提醒。"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The team sees the key A, the arrangement and the MP3 on the Serving page of the member portal, and the worship leader prints the chord chart in A from the desk. During the service, the song's slides show on the screen."
 msgstr "團隊在會友入口網站的服事頁面看到調性 A、編曲和 MP3，敬拜主領則從 Desk 列印 A 調的和弦譜。崇拜期間，詩歌的投影片會顯示在螢幕上。"
@@ -25535,6 +26665,18 @@ msgstr "{0} 的經文無法取得。"
 msgid "The third column at the top of the Details tab shows the person's family and marriage."
 msgstr "詳細資訊分頁頂端的第三欄顯示此人的家庭和婚姻。"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The time the event starts. It's required unless the event lasts all day."
+msgstr "聚會開始的時間。除非是整天的聚會，否則必填。"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "The title of the sermon. It is required."
+msgstr "講道標題。此欄必填。"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The title of the song. It is required."
+msgstr "詩歌名稱。此欄必填。"
+
 #. Description of the 'Pledged Amount' (Currency) field in DocType 'Cit Pledge'
 msgid "The total amount promised for the whole campaign."
 msgstr "整個計畫承諾的總金額。"
@@ -25551,6 +26693,14 @@ msgstr "一個奉獻批次以一種付款方式收到的合計。"
 #. Church'
 msgid "The translation used for verses printed on bulletins and slides, and the one the Bible reader opens first. Branch churches without their own use this one."
 msgstr "週報和投影片上印出經節所用的譯本，也是聖經閱讀器最先開啟的譯本。沒有自己譯本的分堂會使用此譯本。"
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "The translation's full name, such as English Standard Version.<br><br><b>Enter the Translation to continue.</b>"
+msgstr "譯本的全名，例如 English Standard Version。<br><br><b>請輸入譯本後繼續。</b>"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The type of gathering (Service, Class, Meeting…), which is used to filter the attendance and giving reports.<br><br><b>Select an Event Type to continue.</b>"
+msgstr "聚集的類型（崇拜、課程、會議…），用於篩選出席和奉獻報表。<br><br><b>請選擇聚會類型後繼續。</b>"
 
 #, python-brace-format
 msgid "The update did not add the field {0} to {1}. Restore the backup taken before the update and ask for help."
@@ -25581,6 +26731,10 @@ msgstr "網站和會友入口網站共用同一種外觀，像印刷的週報一
 msgid "The website menu is the <b>Top Bar Items</b> table in <b>Website Settings</b>, on the <b>Navbar</b> tab. Some pages, such as Announcements (/announcements) and Watch Live (/live), aren't in the menu at first. To add one:"
 msgstr "網站選單是<b>網站設定</b>中<b>導覽列</b>分頁的<b>頂端列項目</b>資料表。有些頁面一開始不在選單中，例如公告（/announcements）和線上觀看（/live）。要新增一個："
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The website menu. It starts with the pages that the app ships: Home, Beliefs, Sermons, Missions, Ministries, Calendar, About, Contact and Give. After that it's yours, and nothing changes it for you. If you remove a link, its page stays published, so when you save, the app asks if you want to unpublish it."
+msgstr "網站選單。起初包含應用程式附帶的頁面：首頁、信條、講道、宣教、事工、日曆、關於、聯絡和奉獻。之後就由您作主，系統不會替您更動。如果您移除某個連結，其頁面仍保持發佈，所以儲存時應用程式會詢問您是否要取消發佈。"
+
 msgid "The website, letters and emails show these details. Change them later on the Church form."
 msgstr "網站、信件和電子郵件會顯示這些資料。之後可以在教會表單中更改。"
 
@@ -25593,6 +26747,10 @@ msgstr "每週崇拜程序，可閱讀或列印"
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Giving Import'
 msgid "The whole amount the giver paid."
 msgstr "奉獻者支付的全部金額。"
+
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "The window opens the day <i>after</i> this bulletin's own event, so the service the bulletin is for never lists itself as upcoming."
+msgstr "期間從這份週報所屬聚會的<i>隔天</i>開始計算，所以週報所用的那場聚會不會把自己列在近期活動中。"
 
 #. Description of the 'Printed' (Check) field in DocType 'Cit Event Schedule'
 msgid "The words were printed, such as in a bulletin. Song Usage counts it for CCLI."
@@ -25637,6 +26795,10 @@ msgstr "{0}不可包含空格或換行。"
 #, python-brace-format
 msgid "The {0} report lists every connection."
 msgstr "{0} 報表列出每個連結。"
+
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Theme"
+msgstr "主題"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "There are four ways to check in:"
@@ -26015,6 +27177,10 @@ msgstr "這位宣教士屬於敏感對象。請勿在教會以外分享他們的
 msgid "This notification ships with the app, so you cannot turn it on or change it here. To use it, click the ... menu, then Duplicate. Tick Enabled on the copy and save it."
 msgstr "此通知隨應用程式提供，所以您無法在這裡開啟或更改它。要使用它，請點選「…」選單，再點選「複製」。在副本上勾選已啟用並儲存。"
 
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "This only controls the portal. You can still print an unpublished bulletin or make a PDF of it, but members can't download it themselves."
+msgstr "這個設定只影響入口網站。未發佈的週報您仍然可以列印或製作 PDF，只是會友無法自行下載。"
+
 msgid "This page has no content to translate."
 msgstr "這個頁面沒有可翻譯的內容。"
 
@@ -26224,6 +27390,18 @@ msgstr "在講道上勾選<b>發佈</b>並儲存。發佈會讓以下內容公�
 msgid "Tick <b>Show in Portal</b> to share the bulletin with your members. Once they sign in, they'll see it on the <b>Bulletins</b> page of the member portal, and the newest one shows on their home page. They can read it in the browser or download the PDF. Members see only their own church's bulletins, and a visitor who opens a bulletin link goes to the login page first."
 msgstr "勾選<b>在入口網站顯示</b>，即可與會友分享週報。登入的會友會在會友入口網站的<b>週報</b>頁面看到，最新的一份也會顯示在首頁。他們可以在瀏覽器中閱讀，或下載 PDF。會友只能看到自己教會的週報。開啟週報連結的來訪者會先被帶到登入頁面。"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Tick All Day if the event has no set time. Otherwise set the start and end time."
+msgstr "若聚會沒有固定時間，請勾選「整天」。否則請設定開始和結束時間。"
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Tick Is Group to make this a container (e.g. a campus or building) that holds other Locations. Leave off for an actual place."
+msgstr "勾選「是否為群組」可讓它成為包含其他地點的容器（例如園區或建築）。實際地點則不要勾選。"
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Tick Is Group to make this a parent (a project) that holds nested tasks, then add children under it."
+msgstr "勾選「是否為群組」可讓它成為包含子任務的上層任務（專案），然後在其下新增子任務。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Tick Is a Business on each vendor that is a company, shop or organization, because the name of a vendor who is a person is never sent. If a vendor's name or email matches a person in your directory, the vendor counts as a person even with Is a Business ticked. You won't see Suggest Type on an expense made for a missionary, because the Missionary sets its type."
 msgstr "在每個屬於公司、商店或組織的收款對象上勾選「是商家」：是個人的收款對象，其姓名絕不會傳送出去。名稱或電子郵件與您通訊錄中某位人員相符的收款對象，即使勾選了「是商家」，也視為個人。為宣教士建立的支出不會顯示「建議類型」，因為類型是由宣教士決定的。"
@@ -26233,6 +27411,14 @@ msgstr "請在場地預約表單勾選「仍要申請」，讓核准人選擇。
 
 msgid "Tick Right or Wrong on each line, and write the correct one on the line. Fill in anything that is blank."
 msgstr "請在每一行勾選「正確」或「錯誤」，並在該行寫下正確的內容。空白的欄位請填寫。"
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "Tick Sensitive for a missionary in a closed country. It keeps them off the public website and the missions map, even when Publish is ticked, and out of bulletins unless Bulletin Settings includes sensitive missionaries."
+msgstr "位於封閉國家的宣教士請勾選「敏感」。即使勾選了發佈，他們也不會出現在公開網站和宣教地圖上；除非週報設定包含敏感宣教士，否則也不會出現在週報中。"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Tick Streamed if the service went out live, and Recorded if it was recorded. The Song Usage report counts these uses of each song for your CCLI report."
+msgstr "如果聚會有直播，請勾選「有直播」；有錄影則勾選「有錄影」。詩歌使用情形報表會將每首詩歌的這些使用次數計入 CCLI 回報。"
 
 msgid "Tick each fix to save. Each person is saved as the form saves them."
 msgstr "請勾選要儲存的修正。每位人員會在表單儲存時一併儲存。"
@@ -26256,6 +27442,14 @@ msgstr "勾選收取郵件的地址。"
 msgid "Tick the children this person is collecting."
 msgstr "請勾選此人要接走的孩子。"
 
+#. Description of a step in the Form Tour 'Room'
+msgid "Tick this if an approver must approve each booking. Then add users to <b>Approvers</b>. Each needs the Church Staff or Church Manager role. Leave Approvers empty to let the Church Managers of the church approve. Approvers get a ToDo for each request, and only an approver can block a time."
+msgstr "若每筆預約都需要核准人核准，請勾選。然後在<b>核准人</b>中加入使用者，每位都需要有教會同工或教會管理員角色。核准人留空則由該教會的教會管理員核准。核准人每收到一筆申請都會有一則待辦事項，而且只有核准人可以封鎖時段。"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Tick this if other groups can use the room at the same time. Two bookings that both have this ticked don't clash."
+msgstr "若其他小組可以同時使用該場地，請勾選。兩筆都勾選的預約不算衝突。"
+
 #. Description of the 'Needs Background Check' (Check) field in DocType 'Cit
 #. Ministry Team Position'
 msgid "Tick this if someone needs a current, cleared Background Check to fill this position, for example to serve children. You'll be warned when you assign a person who doesn't have one."
@@ -26268,6 +27462,10 @@ msgstr "小組這次沒有聚會。不會記錄出席，也不會收到提醒。
 #. Description of the 'Texts' (Check) field in DocType 'Cit Phone Number'
 msgid "Tick this if the number can get texts, and untick it for a landline. A new number takes this from its Phone Type."
 msgstr "這個號碼可以收簡訊時勾選。市話請取消勾選。新號碼會從其電話類型取得這項設定。"
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Tick this if the person needs another visit or call, then click <b>Schedule Follow Up</b> to book it as a new visit."
+msgstr "如果此人需要再次探訪或致電，請勾選此項，然後點擊 <b>安排跟進</b>，將它安排為一次新的探訪。"
 
 #. Description of the 'Is a Business' (Check) field in DocType 'Cit Vendor'
 msgid "Tick this if the vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only if this is ticked."
@@ -26282,15 +27480,51 @@ msgstr "只知道月份和日期時請勾選。這時日期中的年份會被忽
 msgid "Tick this if your church already has a website. A new site starts with it ticked. Visitors who aren't signed in then see only the login page. Members can still sign in to the member portal, but the pages about the church, and any of your Web Pages that aren't Members Only, are hidden from them too. Untick it to open the website."
 msgstr "如果貴教會已有網站，請勾選此項。新網站預設勾選。未登入的訪客只會看到登入頁面。會友仍可登入會友入口網站，但關於教會的頁面，以及您未設為僅限會友的網頁，也會對他們隱藏。取消勾選即可開放網站。"
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this on the church's main account. The site sends church emails, notifications and invitations from it whenever no other account is chosen."
+msgstr "請在教會的主要帳號上勾選。沒有選擇其他帳號時，網站會用它寄送教會郵件、通知和邀請。"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this only if the site should read the mail that arrives in this mailbox, such as replies and bounce reports. Its server settings then show on the <b>Incoming</b> tab. If you only want to send email, leave it off."
+msgstr "只有當網站需要讀取寄到此信箱的郵件（例如回覆和退信通知）時才勾選。勾選後，其伺服器設定會顯示在<b>收件</b>分頁。如果您只要寄信，請不要勾選。"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Tick this only if the words and the music are free of copyright. Visitors who aren't signed in can see the slides of a public-domain song in a presentation, and no other song."
+msgstr "只有當歌詞和音樂都不受版權限制時才勾選。未登入的訪客可以在簡報中看到公共領域詩歌的投影片，其他詩歌則看不到。"
+
 #. Description of the 'Text Another Number When the Primary Cannot Get Texts'
 #. (Check) field in DocType 'Cit Church'
 msgid "Tick this so that when a person's primary phone can't get texts, the text goes to their first number that can. If it's not ticked, that person gets no texts."
 msgstr "當人員的主要電話無法接收簡訊時，勾選此項，會傳簡訊給其第一個可接收簡訊的號碼。未勾選時，該人員不會收到簡訊。"
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this so the site can send email through this account. The server settings then show on the <b>Outgoing</b> tab.<br><br><b>Tick Enable Outgoing to continue.</b>"
+msgstr "勾選後網站就能透過此帳號寄送電子郵件。伺服器設定接著顯示在<b>寄件</b>分頁。<br><br><b>請勾選「啟用寄件」後繼續。</b>"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Tick this to allow Room Bookings for the room. If a room isn't bookable, bookings are refused."
+msgstr "勾選後可以為這個場地建立場地預約。不可預約的場地會拒絕預約。"
+
 #. Description of the 'Keep This Church Away From AI' (Check) field in DocType
 #. 'Cit Church'
 msgid "Tick this to keep this church away from Churchit's own AI features: Brief Me, Draft Note, Explain, Draft with AI, the study helpers, action items and suggestions on new requests. They then send no record of this church or its people, and staff who work only for churches that keep away no longer see their buttons. Flow chats, the Church Office agent and AI apps that connect over MCP still work on every church with each user's own permissions, so keep MCP off in System Settings while a church keeps away from AI."
 msgstr "勾選後，此教會會不使用 Churchit 自己的 AI 功能：為我簡報、用 AI 撰寫備註、解釋、用 AI 撰寫、研讀輔助、待辦事項，以及新需求的建議。這些功能就不會送出此教會或其人員的任何記錄，而且只為選擇不使用的教會工作的同工，也不會再看到這些按鈕。Flow 聊天、Church Office 代理程式，以及透過 MCP 連線的 AI 應用程式，仍會以各使用者自己的權限在每間教會運作，因此在有教會選擇不使用 AI 期間，請在系統設定中關閉 MCP。"
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Tick this to let people book this asset in a Room Booking, with or without a room."
+msgstr "勾選後，大家可以在場地預約中借用此資產，無論是否同時預約場地。"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Tick this to let the public /give webpage collect gifts toward this fund. Funds left unchecked stay internal-only."
+msgstr "勾選後，公開的 /give 網頁就能為這個基金收取奉獻。未勾選的基金只供內部使用。"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Tick this to send a booking that clashes to the approvers as a Conflict. A clash with a blocked time is always refused."
+msgstr "勾選後，有衝突的預約會以「衝突」狀態送交核准人。與封鎖時段衝突的預約一律拒絕。"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Tick this to start new donations and expense types with this fund. Only one fund can be the default for this church."
+msgstr "勾選後，新的奉獻和支出類型會預設使用這個基金。每間教會只能有一個預設基金。"
 
 #. Description of the 'Needs Background Check' (Check) field in DocType 'Cit
 #. Group'
@@ -26314,6 +27548,10 @@ msgstr "勾選後，其他任務可以將這個任務指定為上層任務。"
 msgid "Tick {0} to turn AI on."
 msgstr "請勾選 {0} 以開啟 AI。"
 
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "Ticked, this adds a Signed-Up row to the Event's own attendance table. Unticking it takes the row back out. Attendance is never kept in two places."
+msgstr "勾選後，會在該聚會自己的出席表中新增一列「已報名」。取消勾選會移除該列。出席紀錄絕不會分兩處保存。"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Ticking <b>Share With Church</b> doesn't publish a letter, and no web page shows letters. It only puts the letter on the <b>Letters To Be Shared</b> report (in the sidebar and on the workspace), which lists the letters still waiting to be shared. Once you've shared one, fill in its <b>Shared Date</b> and it leaves the report. Private letters are never on it. <b>Missionary Letters</b> and <b>Person Letters</b> (in the Letters folder) list every letter."
 msgstr "勾選<b>與教會分享</b>並不會公開信件，也沒有任何網頁會顯示信件。它只會把信件放進<b>待分享的信件</b>報表（在側邊欄和工作區），也就是仍等待分享的信件清單。分享之後，請填寫<b>分享日期</b>，信件就會從報表中移除。私人信件永遠不會出現在報表中。<b>宣教士信件</b>和<b>人員信件</b>（在信件資料夾中）會列出所有信件。"
@@ -26322,6 +27560,18 @@ msgstr "勾選<b>與教會分享</b>並不會公開信件，也沒有任何網�
 #. Phone Type'
 msgid "Ticks Texts on a new number of this type, or on a number changed to it. Untick it for types such as a landline."
 msgstr "在這個類型的新號碼，或變更為這個類型的號碼上，勾選「簡訊」。市話等類型請取消勾選。"
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Tie the collection to an Event (e.g. Sunday service) to roll giving up by event in the giving and attendance reports."
+msgstr "把這筆奉獻批次連結到某場聚會（例如主日崇拜），就能在奉獻與出席報表中按聚會彙總奉獻。"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Tie the room to a Location so bookings and assets roll up by building or campus."
+msgstr "把場地連結到地點，讓預約和資產能依建築或園區彙總。"
+
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Tie to a Group"
+msgstr "連結小組"
 
 msgid "Time"
 msgstr "時間"
@@ -26347,6 +27597,14 @@ msgstr "服事次數（90 天）"
 
 msgid "Times Used"
 msgstr "使用次數"
+
+#. Title of a step in the Form Tour 'Church Manager'
+msgid "Timezone"
+msgstr "時區"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Timing"
+msgstr "時間"
 
 #. Label of the title (Data) field in DocType 'Cit Bulletin'
 #. Label of the title (Data) field in DocType 'Cit Bulletin Prayer Request'
@@ -26590,6 +27848,10 @@ msgstr "若要重新開始，請點選「刪除所有資料」。這會移除範
 msgid "To the Pastor and Congregation:"
 msgstr "致牧師與會眾："
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "To turn AI on, tick this and the acknowledgment that shows below it, then save. On a site with many churches, only a System Manager or a Church Manager of every church can turn it on. Turning AI off closes MCP, but connected apps keep their tokens until you revoke them."
+msgstr "要開啟 AI，請勾選此項以及下方出現的確認事項，然後儲存。在有多間教會的網站上，只有系統管理員或所有教會的教會管理員可以開啟。關閉 AI 會關閉 MCP，但已連接的應用程式仍保有其權杖，直到您撤銷為止。"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "To turn AI on:"
 msgstr "開啟 AI："
@@ -26616,6 +27878,10 @@ msgstr "主題"
 #. Label of the topic_type (Link) field in DocType 'Cit Prayer Topic'
 msgid "Topic Type"
 msgstr "主題類型"
+
+#. Title of a step in the Form Tour 'Prayer'
+msgid "Topics"
+msgstr "主題"
 
 #. Label of the total (Currency) field in DocType 'Cit Collection Fund Total'
 #. Label of the total (Currency) field in DocType 'Cit Collection Payment Type
@@ -26645,6 +27911,10 @@ msgstr "奉獻合計"
 #. Collection'
 msgid "Totals"
 msgstr "合計"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Track Attendance"
+msgstr "記錄出席"
 
 #. Description of the Onboarding Step 'Prayer Requests'
 msgid "Track the prayer requests of your congregation. Managers can create them, users can submit them, and guests can submit anonymous prayer requests."
@@ -26757,6 +28027,10 @@ msgstr "要開啟多教會嗎？儲存時，每筆現有記錄都會歸到主堂
 msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
 msgstr "請在這裡開啟每個提醒並設定天數，不要在通知中設定。在這裡儲存，會取代在通知中對它們所做的任何更改。"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."
+msgstr "開啟後，這場聚會會依排程重複舉行。接著由重複頻率、重複間隔、各個日期欄位、重複至和提前建立週數控制要建立哪些場次。"
+
 #. Label of the acknowledged_on (Datetime) field in DocType 'Cit AI Settings'
 msgid "Turned On"
 msgstr "開啟時間"
@@ -26802,6 +28076,10 @@ msgstr "開啟多教會會改變每筆記錄和每位使用者。只要還有分
 #. Description of a DocType
 msgid "Turns one shipped website page on or off."
 msgstr "開啟或關閉一個內建的網站頁面。"
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Turns the giving form on the public /give webpage on or off. When it's off, visitors see an 'unavailable' notice instead. Online giving needs the Payments app, so it's off until a System Manager installs it."
+msgstr "開啟或關閉公開 /give 網頁上的奉獻表單。關閉時，訪客會看到「無法使用」的通知。線上奉獻需要 Payments 應用程式，因此在系統管理員安裝之前都是關閉的。"
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
@@ -26860,6 +28138,10 @@ msgstr "請輸入出處，例如約翰福音 3:16-18。"
 msgid "Type of Attendance"
 msgstr "出席的類型"
 
+#. Title of a step in the Form Tour 'Background Check'
+msgid "Type of Check"
+msgstr "查核類型"
+
 #. Label of the type (Data) field in DocType 'Cit Event Type'
 msgid "Type of Event"
 msgstr "聚會的類型"
@@ -26868,8 +28150,16 @@ msgstr "聚會的類型"
 msgid "Type of Payment"
 msgstr "付款類型"
 
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Type of Visit"
+msgstr "探訪方式"
+
 msgid "Type the first letter of each word"
 msgstr "輸入每個字詞的首字母"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "Type the passages this belief rests on, such as Romans 3:23; Ephesians 2:8-9. They show beneath the statement on the website."
+msgstr "輸入這項信條所依據的經文，例如 Romans 3:23; Ephesians 2:8-9。它們會顯示在網站上聲明的下方。"
 
 msgid "Type the reference of the passage."
 msgstr "請輸入經文的出處。"
@@ -26933,6 +28223,10 @@ msgstr "經文檔案中有未知的書卷：{0}"
 #. Response'
 msgid "Unpaid"
 msgstr "未付款"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "Unpublished beliefs stay internal. Tick to show this on the public Beliefs webpage."
+msgstr "未發佈的信條僅供內部使用。勾選後會顯示在公開的「信條」網頁上。"
 
 msgid "Unschedule"
 msgstr "取消排程"
@@ -27082,6 +28376,10 @@ msgstr "緊急代禱事項"
 msgid "Urgent prayer request open"
 msgstr "有未結案的緊急代禱事項"
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Urgent requests are surfaced at the top of prayer lists and notifications."
+msgstr "緊急事項會顯示在代禱清單和通知的最上方。"
+
 msgid "Use"
 msgstr "使用"
 
@@ -27096,10 +28394,22 @@ msgstr "在 Churchit 中使用 AI"
 msgid "Use Category"
 msgstr "使用類別"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use IMAP"
+msgstr "使用 IMAP"
+
 #. Description of the 'Cards' (Section Break) field in DocType 'Cit Contact
 #. Verification'
 msgid "Use Print to print the cards. When one comes back, click Record Returned Card or Scan Card."
 msgstr "用「列印」列印卡片。卡片回收時，請點選「記錄已回收的卡片」或「掃描卡片」。"
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use SSL"
+msgstr "使用 SSL"
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use TLS"
+msgstr "使用 TLS"
 
 msgid "Use This Mapping"
 msgstr "使用此對應"
@@ -27166,6 +28476,10 @@ msgstr "用這個聯絡我"
 #. Group in Cit Question Set's connections
 msgid "Used By"
 msgstr "使用於"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Used to flag over-capacity bookings."
+msgstr "用於標示超過容納人數的預約。"
 
 #. Label of the user (Link) field in DocType 'Cit Push Subscription'
 #. Label of the user (Link) field in DocType 'Cit Room Approver'
@@ -27277,6 +28591,10 @@ msgstr "探訪日期"
 msgid "Visit Type"
 msgstr "探訪類型"
 
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Visit Type groups visits (Hospital, Home, Phone…) for pastoral-care reports.<br><br><b>Select a Visit Type to continue.</b>"
+msgstr "探訪類型將探訪分類（醫院、家庭、電話…），供牧養關懷報表使用。<br><br><b>請選擇探訪類型後繼續。</b>"
+
 #. Label of a Sidebar Item
 msgid "Visit Types"
 msgstr "探訪類型"
@@ -27347,6 +28665,10 @@ msgstr "到訪次數"
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Check-In'
 msgid "Volunteer"
 msgstr "志工"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Volunteer Sign-Ups"
+msgstr "志願報名"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Volunteers who can't come can ask someone else to take their place. On the Serving page, or on the page the request email opens, they click <b>Ask someone else</b> and choose a person. The list shows only people in that position who are free then."
@@ -27625,6 +28947,18 @@ msgstr "做得好！您設定教會的進度很順利。"
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers can read it. AI never changes the request; a person decides."
 msgstr "AI 對新的代禱事項或關懷需求所提的建議：其類型、緊急程度、發現的標記，以及對於代禱事項，適合全教會的用語。只有教會牧養關懷、教會管理員和系統管理員可以閱讀。AI 絕不會變更事項，一切由人決定。"
 
+#. Title of a step in the Form Tour 'Care Request'
+msgid "What Is Needed"
+msgstr "需要什麼"
+
+#. Title of a step in the Form Tour 'Church AI Settings'
+msgid "What No Switch Stops"
+msgstr "開關擋不住的事"
+
+#. Title of a step in the Form Tour 'Event Sign-Up'
+msgid "What They Are Bringing"
+msgstr "自備物品"
+
 #. Description of a DocType
 msgid "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up."
 msgstr "訪客在聯絡卡表單填寫的內容。Churchit 會找出或新增該人員，並開始跟進。"
@@ -27654,6 +28988,10 @@ msgstr "用途"
 #. 'Cit People Settings'
 msgid "What people added from now on share until they change it. People already on file keep their own choice."
 msgstr "從現在起新增的人員會分享這項內容，直到他們自行變更。已有資料的人員保留自己的選擇。"
+
+#. Description of a step in the Form Tour 'Church Email'
+msgid "What people see in their inbox, so keep it short and clear.<br><br><b>Enter a Subject to continue.</b>"
+msgstr "收件人在信箱中看到的文字，請保持簡短清楚。<br><br><b>請輸入主旨後繼續。</b>"
 
 msgid "What should happen, step by step?"
 msgstr "應該依序發生什麼事？"
@@ -27816,6 +29154,18 @@ msgstr "開啟 AI 後，Churchit 的大多數報表，在選單（右上角的�
 msgid "When AI is turned on, you can open a pair and click <b>View</b>, then <b>Explain Match</b>, to read in a few sentences why the two may be one person and which value of each field to keep. AI never merges people."
 msgstr "當 AI 已開啟時，在一對記錄上點選<b>檢視</b>，再點選<b>說明比對</b>，會用幾句話說明這兩人為何可能是同一個人，以及每個欄位應保留哪個值。AI 絕不會合併人員。"
 
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "When It Ends"
+msgstr "結束時間"
+
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "When It Starts"
+msgstr "開始時間"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "When It Was Received"
+msgstr "收到時間"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "When a System Manager approves a member's Personal Data Deletion Request, Churchit removes the data in the same way."
 msgstr "當系統管理員核准會友的個人資料刪除申請時，Churchit 會以相同方式移除資料。"
@@ -27918,6 +29268,14 @@ msgstr "會籍最後一次變更的時間，取自記錄的歷史。"
 #. Description of the 'Status Changed On' (Date) field in DocType 'Cit Person'
 msgid "When the Status last changed, from the record's history."
 msgstr "狀態最後一次變更的時間，取自記錄的歷史。"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "When the booking ends. It is required."
+msgstr "預約結束的時間。此欄必填。"
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "When the church obtained the asset. Useful for depreciation and insurance records."
+msgstr "教會取得該資產的時間。對折舊和保險紀錄很有用。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "When the gateway confirms a payment, Churchit checks what the gateway charged against the Online Donation:"
@@ -28049,6 +29407,18 @@ msgstr "當您的教會改用 Churchit 時，可以從另一個教會系統或�
 msgid "When:"
 msgstr "時間："
 
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Where Enquiries Go"
+msgstr "詢問信寄到哪裡"
+
+#. Title of a step in the Form Tour 'Room'
+msgid "Where It Is"
+msgstr "場地位置"
+
+#. Title of a step in the Form Tour 'Church Asset'
+msgid "Where It Lives"
+msgstr "存放位置"
+
 #. Description of a DocType
 msgid "Where a missionary stands with the church: Active, Pending, Inactive, or a status the church adds. Inactive missionaries are left out of the Church Directory and the bulletin's Missionary of the Week."
 msgstr "宣教士與教會的關係：活躍、待處理、不活躍，或教會新增的狀態。不活躍的宣教士不會列入教會通訊錄，也不會成為週報的本週宣教士。"
@@ -28120,6 +29490,10 @@ msgstr "AI 開啟但缺少該句子時，系統管理員會在「AI 存取」面
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "AI 開啟時，當觸發條件監看訪客或會友撰寫的記錄時，Churchit 會警告您，但仍會儲存該觸發條件：救助申請、關懷需求、留言、通訊、聯絡卡、表單回覆、聚會報名、小組檔案、小組加入申請、事工團隊服事安排、事工團隊不可服事日期、線上奉獻記錄、人員、禱告、代禱事項或場地預約。它們的文字可能含有針對 AI 的指示。"
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
+msgstr "關閉時，刊登敏感宣教士的週報會拒絕儲存，而不是默默地把該區塊拿掉。"
+
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
 msgid "While this is off, AI apps cannot connect and Churchit's AI features stay off."
@@ -28142,11 +29516,35 @@ msgstr "誰可以看到"
 msgid "Who Can Use It"
 msgstr "誰可以使用"
 
+#. Title of a step in the Form Tour 'Bulletin Settings'
+msgid "Who Is Celebrated"
+msgstr "慶祝對象"
+
+#. Title of a step in the Form Tour 'Event Sign-Up'
+msgid "Who Is Signing Up"
+msgstr "誰要報名"
+
 #. Label of the section_break_household (Section Break) field in DocType 'Cit
 #. Connection Card'
 #. Label of a field in the connection-card Web Form
 msgid "Who Is With You?"
 msgstr "誰與您同行？"
+
+#. Title of a step in the Form Tour 'Prayer Request'
+msgid "Who It Is For"
+msgstr "為誰代禱"
+
+#. Title of a step in the Form Tour 'Prayer'
+msgid "Who Prayed"
+msgstr "代禱者"
+
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Who Visited"
+msgstr "探訪者"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Who Was Paid"
+msgstr "付款對象"
 
 #. Label of the present (Data) field in DocType 'Cit Discipline Step'
 msgid "Who Was There"
@@ -28170,6 +29568,10 @@ msgstr "您家庭中誰會與您一起來？"
 #. Line'
 msgid "Who gave, which differs from the statement recipient on a household statement."
 msgstr "奉獻者是誰；在家庭證明上，這可能與證明收件人不同。"
+
+#. Description of a step in the Form Tour 'Church Email'
+msgid "Who gets it. Active People is everyone whose Status is Active. Active Members is only those whose Membership is Member. Group sends it to the members of one Group, Smart List to the people on a saved list, and Chosen People to the people you pick. People who have died, and anyone who doesn't allow the Purpose, are always left out."
+msgstr "收件對象。「活躍人員」是狀態為活躍的所有人。「活躍會友」只包含會籍為會友的人。「小組」寄給某個小組的成員，「智慧名單」寄給已儲存名單上的人，「選定的人員」寄給您挑選的人。已過世的人，以及不允許該目的的人，一律不會收到。"
 
 #. Description of the 'Assign To' (Link) field in DocType 'Cit Follow-up Step'
 msgid "Who gets the card's to-do at this step. They must be able to see the workflow's church. If you leave it empty, nobody is told when a card reaches this step."
@@ -28200,6 +29602,10 @@ msgstr "這筆記錄所指的對象，例如一對夫婦和他們的孩子，或
 #. Person'
 msgid "Who to call in an emergency, for someone with no household adult in Churchit, such as a visiting child."
 msgstr "緊急時要聯絡的人，適用於 Churchit 中沒有家庭成人的人員，例如來訪的孩子。"
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Who was present. Record them here rather than in the minutes text, so attendance can be checked without anyone reading the minutes."
+msgstr "出席者。請記在這裡而不是寫在會議記錄內文中，這樣不必閱讀記錄就能查看出席情形。"
 
 #. Option for the 'Visibility' (Select) field in DocType 'Cit Prayer Request'
 #. Option in a Select field in the prayer-request-anonymous Web Form
@@ -28385,6 +29791,10 @@ msgstr "寄送前請先撰寫簡訊內容。"
 
 msgid "Write the request."
 msgstr "請寫下代禱事項。"
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Write what to pray for. It's required, except for the Unspoken and Salvation types."
+msgstr "寫下需要代禱的內容。除了「未明說」和「救恩」類型外，此欄必填。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Write your bank transfer, standing order or mail details in <b>Other Ways to Give</b> on the Messages tab of <b>Giving Settings</b>. The Give page shows this text below the form. If online giving is off, the page shows only this text and a note that online giving isn't available. Enter these gifts in a collection as usual."
@@ -28678,6 +30088,10 @@ msgstr "您無權在任何類別新增備註。"
 msgid "You may not read {0}."
 msgstr "您無權閱讀 {0}。"
 
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "You may want to update the timezone if it doesn't match what you would expect."
+msgstr "如果時區與您預期的不符，可以在此更新。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "You must fill in <b>Gift ID</b>, <b>Date</b>, <b>Amount</b>, <b>Fund</b> and <b>Payment Type</b>."
 msgstr "您必須填寫<b>奉獻款編號</b>、<b>日期</b>、<b>金額</b>、<b>基金</b>和<b>付款方式</b>。"
@@ -28882,6 +30296,10 @@ msgstr "您的登入帳號未連結到人員記錄。請聯絡教會辦公室。
 msgid "Your login is not linked to anyone in the church directory. Please ask the church office."
 msgstr "您的登入帳號沒有連結到教會通訊錄中的任何人。請向教會辦公室詢問。"
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "Your logo, shown at the left of the website menu. A transparent PNG works best. The menu sets its own height for the logo."
+msgstr "您的標誌，顯示在網站選單左側。透明背景的 PNG 效果最好。選單會自行設定標誌的高度。"
+
 msgid "Your message"
 msgstr "您的訊息"
 
@@ -28905,6 +30323,10 @@ msgstr "您未完成的待辦事項"
 msgid "Your own"
 msgstr "您自己的"
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "Your pastors, elders and staff, each with a photo and a short bio. These rows are typed here rather than pulled from Person records, so a leader's page entry is yours to word."
+msgstr "您的牧師、長老和同工，各附照片和簡短介紹。這些列是在這裡輸入的，不是從人員紀錄帶入，所以領袖在頁面上的條目由您自行撰寫。"
+
 #. Success message of the Module Onboarding 'People'
 msgid "Your people, families, and groups are taking shape."
 msgstr "您的人員、家庭和小組正在成形。"
@@ -28925,6 +30347,10 @@ msgstr "您的認獻已儲存。"
 #. Success message of the Module Onboarding 'Prayers'
 msgid "Your prayer ministry is ready."
 msgstr "您的代禱事工已就緒。"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Your provider's outgoing (SMTP) server, e.g. <code>smtp.gmail.com</code>. Picking a <b>Service</b> fills this in. Otherwise, search your provider's help pages for \"SMTP settings\", or look in the settings of an email app that already sends from this address. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for."
+msgstr "供應商的寄件（SMTP）伺服器，例如 <code>smtp.gmail.com</code>。選擇<b>服務</b>會自動填入。否則請在供應商的說明頁面搜尋「SMTP settings」，或查看已使用此地址寄信的郵件應用程式設定。<a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">您需要向電子郵件供應商取得的伺服器設定</a>列出了要詢問的項目。"
 
 msgid "Your registration was not saved. Please check the form and try again."
 msgstr "您的報名沒有儲存。請檢查表單後再試一次。"

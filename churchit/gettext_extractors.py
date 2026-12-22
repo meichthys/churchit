@@ -31,3 +31,18 @@ def extract_vue(fileobj, keywords, comment_tags, options):
 		if match.group("quote") == "`" and "${" in message:
 			continue
 		yield code.count("\n", 0, match.start()) + 1, "_", ESCAPE.sub(r"\1", message), []
+
+
+def extract_form_tour(fileobj, keywords, comment_tags, options):
+	"""The title of a Form Tour and of each step, and each step's description, which the desk passes to `__()`."""
+	data = json.load(fileobj)
+	if not isinstance(data, dict) or data.get("doctype") != "Form Tour":
+		return
+	name = data["name"]
+	strings = [("Title of the Form Tour", data.get("title"))]
+	for step in data.get("steps", []):
+		strings.append(("Title of a step in the Form Tour", step.get("title")))
+		strings.append(("Description of a step in the Form Tour", step.get("description")))
+	for kind, message in strings:
+		if message:
+			yield 1, "_", message, [f"{kind} '{name}'"]
