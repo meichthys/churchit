@@ -20891,8 +20891,8 @@ msgstr "Izaberite osobu za koju je ova molba, ili ostavite prazno za opštu molb
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "Izaberite boje svog veb-sajta i portala za članove, pa sačuvajte. Svaka tema ima svetlu i tamnu stranicu. Pregled otvara vašu početnu stranicu u temi pre nego što sačuvate."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Izaberite besplatne prevode koje vaša crkva čita, sa Free Use Bible API. Preporučujemo KJV. Svaki preuzima svoj tekst prvi put kada ga neko pročita. Kasnije dodajte još, ili prevod za koji vaša crkva ima licencu, u delu Prevod Biblije."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Izaberite besplatne prevode koje vaša crkva čita, sa Free Use Bible API. Svaki preuzima svoj tekst prvi put kada ga neko pročita. Kasnije dodajte još, ili prevod za koji vaša crkva ima licencu, u delu Prevod Biblije."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21924,9 +21924,6 @@ msgstr "Vrsta primaoca"
 #. Email'
 msgid "Recipients"
 msgstr "Primaoci"
-
-msgid "Recommended"
-msgstr "Preporučeno"
 
 msgid "Recommended DocType Removed"
 msgstr "Preporučeni DocType uklonjen"
@@ -25316,6 +25313,10 @@ msgstr "Primarni kontakt domaćinstva postaje primarni kontakt porodice. Osoba s
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Kartice Kandidati za neaktivnost i Posetioci prvi put u radnom prostoru Osobe računaju osobe na ovim listama u vašoj crkvi."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV) i Berean Standard Bible (BSB) su na vrhu liste, a KJV je već označen ako Churchit podešavate na engleskom."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
@@ -28781,10 +28782,6 @@ msgstr "Nemamo ništa. Upišite ovde:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "Imamo vašu prijavu. Čuva se za vas dok ne bude odobrena ili plaćena."
-
-#. Paragraph text in the Manual: Study Workspace
-msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
-msgstr "Preporučujemo King James Version (KJV). KJV i Berean Standard Bible (BSB) su na vrhu liste, a KJV je već označen ako Churchit podešavate na engleskom."
 
 #, python-brace-format
 msgid "We text {0}."

@@ -20891,8 +20891,8 @@ msgstr "فردی را که این درخواست برای اوست انتخاب 
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "رنگ‌های وب‌سایت و پورتال اعضای خود را انتخاب کنید، سپس ذخیره کنید. هر تم یک صفحه روشن و یک صفحه تاریک دارد. پیش‌نمایش پیش از ذخیره، صفحه اصلی شما را در یک تم باز می‌کند."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "ترجمه‌های رایگانی را که کلیسای شما می‌خواند از Free Use Bible API انتخاب کنید. ما KJV را پیشنهاد می‌کنیم. هر یک متن خود را اولین بار که کسی آن را بخواند دانلود می‌کند. موارد بیشتر، یا ترجمه‌ای که کلیسای شما مجوز آن را دارد، بعداً در ترجمه کتاب‌مقدس اضافه کنید."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "ترجمه‌های رایگانی را که کلیسای شما می‌خواند از Free Use Bible API انتخاب کنید. هر یک متن خود را اولین بار که کسی آن را بخواند دانلود می‌کند. موارد بیشتر، یا ترجمه‌ای که کلیسای شما مجوز آن را دارد، بعداً در ترجمه کتاب‌مقدس اضافه کنید."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21924,9 +21924,6 @@ msgstr "نوع گیرنده"
 #. Email'
 msgid "Recipients"
 msgstr "گیرندگان"
-
-msgid "Recommended"
-msgstr "پیشنهادی"
 
 msgid "Recommended DocType Removed"
 msgstr "DocType توصیه‌شده حذف شد"
@@ -25316,6 +25313,10 @@ msgstr "مخاطب اصلی خانوار مخاطب اصلی خانواده می
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "کارت‌های نامزدهای غیرفعال شدن و بازدیدکنندگان بار اول در محیط کار افراد افراد این فهرست‌ها را در کلیسای شما می‌شمارند."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV) و Berean Standard Bible (BSB) در بالای فهرست هستند و اگر Churchit را به انگلیسی راه‌اندازی کنید، KJV از پیش علامت خورده است."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
@@ -28781,10 +28782,6 @@ msgstr "نداریم. مال خودتان را اینجا بنویسید:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "ثبت‌نام شما را داریم. تا وقتی تأیید یا پرداخت شود برای شما نگه داشته می‌شود."
-
-#. Paragraph text in the Manual: Study Workspace
-msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
-msgstr "ما King James Version (KJV) را پیشنهاد می‌کنیم. KJV و Berean Standard Bible (BSB) در بالای فهرست هستند و اگر Churchit را به انگلیسی راه‌اندازی کنید، KJV از پیش علامت خورده است."
 
 #, python-brace-format
 msgid "We text {0}."

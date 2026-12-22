@@ -2638,9 +2638,9 @@ go through `refuse_another_churches_record` when the link or the task's church c
 
 The app ships no Bible Translation. The setup wizard's Bible slide (`public/js/setup_wizard.js`)
 lists the Free Use Bible API's translations from `cit_study/bible_catalog.get_catalog`, with the
-`LISTED_FIRST` ones (the KJV, then the BSB) on top. Only the `RECOMMENDED` one, the KJV, is marked
-as recommended, and it is ticked when setup is in English. The
-`setup_wizard_complete` hook adds only the ones ticked: the default downloads at once, each other one
+`LISTED_FIRST` ones (the KJV, then the BSB) on top. No translation is marked as recommended. The KJV
+is ticked when setup is in English. The `setup_wizard_complete` hook adds only the ones ticked: the
+default downloads at once, each other one
 the first time someone reads it (`scripture.is_readable`). Its hook runs before the sample data's,
 which reads the church's default translation, so sample data on a site with no translation has no
 Bible Memory. `get_catalog` calls the API in the request, not on the long queue, because the

@@ -20891,8 +20891,8 @@ msgstr "இந்த விண்ணப்பம் எந்த நபருக
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "உங்கள் இணையதளம் மற்றும் உறுப்பினர் போர்டலின் நிறங்களைத் தேர்ந்தெடுத்துச் சேமிக்கவும். ஒவ்வொரு தீமுக்கும் ஒளி மற்றும் இருண்ட பக்கம் உண்டு. சேமிக்கும் முன் ஒரு தீமில் உங்கள் முகப்புப் பக்கத்தை முன்னோட்டம் திறக்கும்."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Free Use Bible API-இலிருந்து உங்கள் சபை படிக்கும் இலவச மொழிபெயர்ப்புகளைத் தேர்ந்தெடுக்கவும். KJV ஐப் பரிந்துரைக்கிறோம். ஒவ்வொன்றும் முதல்முறை ஒருவர் படிக்கும்போது தனது உரையைப் பதிவிறக்கும். மேலும் சேர்க்க, அல்லது உங்கள் சபைக்கு உரிமம் உள்ள மொழிபெயர்ப்பைச் சேர்க்க, பின்னர் வேதாகம மொழிபெயர்ப்பில் செய்யலாம்."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Free Use Bible API-இலிருந்து உங்கள் சபை படிக்கும் இலவச மொழிபெயர்ப்புகளைத் தேர்ந்தெடுக்கவும். ஒவ்வொன்றும் முதல்முறை ஒருவர் படிக்கும்போது தனது உரையைப் பதிவிறக்கும். மேலும் சேர்க்க, அல்லது உங்கள் சபைக்கு உரிமம் உள்ள மொழிபெயர்ப்பைச் சேர்க்க, பின்னர் வேதாகம மொழிபெயர்ப்பில் செய்யலாம்."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21924,9 +21924,6 @@ msgstr "பெறுபவர் வகை"
 #. Email'
 msgid "Recipients"
 msgstr "பெறுநர்கள்"
-
-msgid "Recommended"
-msgstr "பரிந்துரைக்கப்படுகிறது"
 
 msgid "Recommended DocType Removed"
 msgstr "பரிந்துரைக்கப்பட்ட DocType நீக்கப்பட்டது"
@@ -25316,6 +25313,10 @@ msgstr "வீட்டாரின் முதன்மைத் தொடர�
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "நபர்கள் பணியிடத்தில் உள்ள செயலற்றவர்களாகக் குறிக்கத் தக்கவர்கள் மற்றும் முதல்முறை பார்வையாளர்கள் அட்டைகள் உங்கள் சபையில் இந்தப் பட்டியல்களில் உள்ள நபர்களை எண்ணுகின்றன."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV) மற்றும் Berean Standard Bible (BSB) பட்டியலின் மேலே உள்ளன, Churchit ஐ ஆங்கிலத்தில் அமைத்தால் KJV ஏற்கனவே தேர்வு செய்யப்பட்டிருக்கும்."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
@@ -28781,10 +28782,6 @@ msgstr "எங்களிடம் இல்லை. உங்களுடைய
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "உங்கள் பெயர்ப்பதிவு எங்களிடம் உள்ளது. அது அங்கீகரிக்கப்படும் அல்லது செலுத்தப்படும் வரை உங்களுக்காக வைக்கப்படும்."
-
-#. Paragraph text in the Manual: Study Workspace
-msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
-msgstr "King James Version (KJV) ஐப் பரிந்துரைக்கிறோம். KJV மற்றும் Berean Standard Bible (BSB) பட்டியலின் மேலே உள்ளன, Churchit ஐ ஆங்கிலத்தில் அமைத்தால் KJV ஏற்கனவே தேர்வு செய்யப்பட்டிருக்கும்."
 
 #, python-brace-format
 msgid "We text {0}."
