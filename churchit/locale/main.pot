@@ -7917,6 +7917,11 @@ msgstr ""
 msgid "A Belief is one statement of what your church believes, such as \"Salvation by grace through faith\", with the Bible passages it rests on. Published beliefs make up the <b>Beliefs</b> page of your website."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Bulletin'
+#: churchit/cit_communications/form_tour/bulletin/bulletin.json
+msgid "A Bible Reference printed on the cover. The church's own key verse is separate, and prints inside when Church Verse is switched on below."
+msgstr ""
+
 #. Description of the Onboarding Step 'Bible Translations'
 #: churchit/cit_study/onboarding_step/bible_translation/bible_translation.json:5
 msgid "A Bible Translation holds the text that references are read in: the Bible reader, bulletin verses, sermon slides and Bible Memory all use it. A free translation such as the BSB or KJV downloads its own text. For any other, such as the NIV, you need to import the text from a copy your church is licensed to use."
@@ -8250,6 +8255,11 @@ msgstr ""
 msgid "A Tithely ChMS (Breeze) people export, for Data Import. Its fields are the export's columns, so the file maps as it is. No records are kept here: each row adds or updates a Person, their Family and their Address."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Bible Translation'
+#: churchit/cit_study/form_tour/bible_translation/bible_translation.json
+msgid "A User Import reads its text from here: a CSV file with the columns book, chapter, verse and text. For a free translation, this fills in by itself after the download."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "A Vendor is a company or person that the church pays, such as the electric company or a plumber."
@@ -8306,6 +8316,16 @@ msgstr ""
 
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:343
 msgid "A booking from this page can last up to one day. Ask the church office for a longer one."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Budget'
+#: churchit/cit_finances/form_tour/budget/budget.json
+msgid "A budget covers one date range and is named after it. Overlapping budgets are allowed but warn on save: the budget reports show one budget at a time, so spending would be split between them.<br><br><b>Set a Start Date to continue.</b>"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Bulletin'
+#: churchit/cit_communications/form_tour/bulletin/bulletin.json
+msgid "A bulletin belongs to one Event, and picking it does most of the work: the section switches come from Bulletin Settings, the Order of Worship is the event's own schedule, this week's missionary is chosen, and the open prayer requests are pulled in.<br><br><b>Pick an Event to continue.</b>"
 msgstr ""
 
 #. Description of the 'Triggers' (Table) field in DocType 'Cit Follow-up
@@ -8450,6 +8470,11 @@ msgstr ""
 msgid "A death date cannot be in the future."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church'
+#: churchit/cit_setup/form_tour/church/church.json
+msgid "A description of the church, shown in the About section of the public home page and on the About Us page. Write your own text here."
+msgstr ""
+
 #: churchit/cit_people/details_link.py:90
 msgid "A details link changes only the person it was sent to."
 msgstr ""
@@ -8487,6 +8512,18 @@ msgstr ""
 #. Description of the 'Handout' (Link) field in DocType 'Cit Sermon'
 #: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:128
 msgid "A fill-in-the-blank outline printed as the sermon notes insert of a Bulletin. To start one from the notes, use Actions, Create Handout."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Manager'
+#: churchit/cit_setup/form_tour/church_manager/church_manager.json
+msgid "A first name is required. A job name such as 'Office' or 'Pastor' is fine."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Person'
+#: churchit/cit_people/form_tour/person/person.json
+msgid ""
+"A first name is the only required (*) field.\n"
+"Let's give this person one."
 msgstr ""
 
 #. Description of a DocType
@@ -8641,6 +8678,11 @@ msgstr ""
 msgid "A link to the media, such as a recording on another site."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Vendor'
+#: churchit/cit_finances/form_tour/vendor/vendor.json
+msgid "A linked Address record rather than free text, so the same address can be reused and corrected in one place."
+msgstr ""
+
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "A list remembers the filters and the sort you last used on it. The number next to <b>Filters</b> at the top of the list shows how many filters are on. Click the x next to it to clear them. If you open a list from a shortcut with a count, or from a link on another page, that puts its filter on the list too."
@@ -8652,6 +8694,11 @@ msgstr ""
 
 #: churchit/public/js/ai_actions.js:130
 msgid "A local model can take several minutes."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church'
+#: churchit/cit_setup/form_tour/church/church.json
+msgid "A logo or photo of your church. It shows in the bulletin, the directory and on the website."
 msgstr ""
 
 #. Description of the 'Previous Last Name' (Data) field in DocType 'Cit Person'
@@ -9116,15 +9163,67 @@ msgstr ""
 msgid "A shared fund names no church, so the gift keeps the church it was given to."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church'
+#: churchit/cit_setup/form_tour/church/church.json
+msgid "A short abbreviation for the church name (e.g. \"GCC\" for Grace Community Church). It's used in reports and other places where space is limited."
+msgstr ""
+
 #. Description of the 'About' (Text Editor) field in DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:230
 msgid "A short description of the church, shown on the About Us web page."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Belief'
+#: churchit/cit_foundations/form_tour/belief/belief.json
+msgid "A short heading for this belief, such as 'The Bible' (required)."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "A short label for this account, e.g. <em>Office</em>, <em>Pastor Inbox</em>, or <em>Giving</em>. It's what you'll see in lists and selectors, and it doesn't need to match the email address."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+#: churchit/cit_operations/form_tour/meeting_minutes/meeting_minutes.json
+msgid "A short name for the meeting, such as 'Elder Board, March' (required)."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Task'
+#: churchit/cit_operations/form_tour/church_task/church_task.json
+msgid "A short name for the task. It is required."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Expense'
+#: churchit/cit_finances/form_tour/expense/expense.json
+msgid "A short name for this expense, such as 'Roof repair' (required)."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Asset'
+#: churchit/cit_operations/form_tour/church_asset/church_asset.json
+msgid "A short name for this item, such as 'Sound mixer' (required)."
 msgstr ""
 
 #. Description of the 'Abbreviation' (Data) field in DocType 'Cit Bible
 #. Translation'
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:29
 msgid "A short name such as BSB or ESV. It names the translation throughout the app."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Bible Translation'
+#: churchit/cit_study/form_tour/bible_translation/bible_translation.json
+msgid "A short name such as ESV. The app names the translation by it everywhere.<br><br><b>Enter the Abbreviation to continue.</b>"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church'
+#: churchit/cit_setup/form_tour/church/church.json
+msgid ""
+"A short statement of the church's purpose or calling.\n"
+"It appears under the welcome on the public home page."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Prayer Request'
+#: churchit/cit_prayers/form_tour/prayer_request/prayer_request.json
+msgid "A short title that tells others what to pray for. It's required."
 msgstr ""
 
 #. Description of a DocType
@@ -9383,6 +9482,11 @@ msgstr ""
 msgid "AI is off until a Church Manager or a System Manager turns it on, and your church can leave it off. Read what an AI app can see, change and send before you decide."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+#: churchit/cit_setup/form_tour/church_ai_settings/church_ai_settings.json
+msgid "AI is off until a Church Manager or a System Manager turns it on, and your church can leave it off. This summary and the warnings below say what an AI app can see, change and send."
+msgstr ""
+
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:98
 msgid "AI is reading the photo. A local model can take several minutes."
 msgstr ""
@@ -9520,6 +9624,11 @@ msgstr ""
 msgid "Account"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Account Name"
+msgstr ""
+
 #. Label of a Sidebar Item
 #: churchit/cit_finances/sidebar/finances/finances.json:506
 msgid "Accounting"
@@ -9532,6 +9641,11 @@ msgstr ""
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:121
 #: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:39
 msgid "Acknowledgment Text"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Church Asset'
+#: churchit/cit_operations/form_tour/church_asset/church_asset.json
+msgid "Acquired"
 msgstr ""
 
 #. Label of the acquisition_date (Date) field in DocType 'Cit Asset'
@@ -9638,6 +9752,11 @@ msgstr ""
 msgid "Active Members"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+#: churchit/cit_communications/form_tour/bulletin_settings/bulletin_settings.json
+msgid "Active Members keeps visitors and former members out of the birthday and anniversary lists. <b>Days From Event Date</b> beside it sets how long a window each covers."
+msgstr ""
+
 #: churchit/cit_people/report/position_roster/position_roster.js:6
 msgid "Active Only"
 msgstr ""
@@ -9650,6 +9769,11 @@ msgstr ""
 #. Description of the 'Send To' (Select) field in DocType 'Cit Email'
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:106
 msgid "Active People is everyone whose Status is Active, while Active Members is only those whose Membership is Member. People who have died, and anyone who doesn't allow the Purpose, are always left out."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Fund'
+#: churchit/cit_finances/form_tour/fund/fund.json
+msgid "Active Period"
 msgstr ""
 
 #. Name of a report
@@ -9675,6 +9799,16 @@ msgstr ""
 
 #: churchit/cit_setup/report/connected_ai_apps/connected_ai_apps.py:38
 msgid "Active Tokens"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Person'
+#: churchit/cit_people/form_tour/person/person.json
+msgid "Active is for everyone who still takes part in the church. When someone leaves, set it to Inactive and give the reason. A Death life event sets it for you."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Ministry'
+#: churchit/cit_ministries/form_tour/ministry/ministry.json
+msgid "Active or Inactive"
 msgstr ""
 
 #. Message shown when a Dashboard Chart has no data
@@ -9852,6 +9986,14 @@ msgstr ""
 msgid "Add a file and the members of the group can open it."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Person'
+#: churchit/cit_people/form_tour/person/person.json
+msgid ""
+"Add a last name.\n"
+"You'll need it if you want to create a family from this person.\n"
+"After you save, the full name shows as the title of the form."
+msgstr ""
+
 #: churchit/cit_communications/sending.py:429
 msgid "Add a mobile number to your user, or a phone to your Person, to get a test text."
 msgstr ""
@@ -9895,6 +10037,11 @@ msgstr ""
 #. Check-In Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:199
 msgid "Add a row for a church whose station prints somewhere else. Fields left blank in a row use the settings above."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Collection'
+#: churchit/cit_finances/form_tour/collection/collection.json
+msgid "Add a row per gift with its Fund and Payment Type. Leave Person blank for anonymous gifts. Fund Totals and Payment Type Totals add up on their own.<br><br><b>Add at least one donation row to continue.</b>"
 msgstr ""
 
 #. Label of an action in the Onboarding Step 'Agencies'
@@ -9954,6 +10101,11 @@ msgstr ""
 msgid "Add dates you cannot serve"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Family'
+#: churchit/cit_people/form_tour/family/family.json
+msgid "Add each Person and their relationship to the Primary Contact. A Person belongs to one family; adding them here links the relationship both ways.<br><br><b>Add at least one family member to continue.</b>"
+msgstr ""
+
 #: churchit/public/js/setup_wizard.js:134
 msgid "Add each missionary or missionary family your church supports, or leave this empty. They stay off the website until you tick Publish on each one."
 msgstr ""
@@ -9974,9 +10126,24 @@ msgstr ""
 msgid "Add one Tag Formats by Kind row for each kind."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "Add one row for each way the team plays the song, with its key and its chart in ChordPro. Put each chord in square brackets before the syllable, for example [G]Amazing [D/F#]grace. After you save, <i>Chord Chart</i> shows the chart in any key, and <i>Actions</i>, <i>Make Slides from ChordPro</i> makes the slides from it."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Giving Settings'
+#: churchit/cit_finances/form_tour/giving_settings/giving_settings.json
+msgid "Add one row per gateway you accept. With more than one, donors choose at checkout. Mark exactly one row as Default. Without the Payments app this table stays empty."
+msgstr ""
+
 #: churchit/cit_people/member_access.py:177
 #, python-brace-format
 msgid "Add only a child under {0}. To add someone older, contact the church office."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Group'
+#: churchit/cit_people/form_tour/group/group.json
+msgid "Add people and their Group Role. Roles determine communication and permissions for the group.<br><br><b>Add at least one member to continue.</b>"
 msgstr ""
 
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:620
@@ -9992,6 +10159,16 @@ msgstr ""
 msgid "Add the Churchit Sentence"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+#: churchit/cit_missions/form_tour/missionary_agency/missionary_agency.json
+msgid "Add the agency's addresses and mark the one that receives mail, so support letters and statements are addressed correctly."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "Add the authors and the copyright line as the publisher gives them. For a theme, such as Advent, add a tag in the sidebar of the form. Then filter the Song list by that tag to find its songs."
+msgstr ""
+
 #: frontend/src/pages/groups/AddFileSheet.vue:70
 msgid "Add the file"
 msgstr ""
@@ -10004,6 +10181,13 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "Add the person's roles, such as Elder or Sunday School Teacher, in the <b>Positions</b> table on the Records tab, with a start and end date. You can add more position types."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Person'
+#: churchit/cit_people/form_tour/person/person.json
+msgid ""
+"Add the positions this person has held or holds now.\n"
+"Go ahead and give this person a 'Secretary' position starting today. Click the Add Row button below."
 msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
@@ -10063,6 +10247,11 @@ msgstr ""
 
 #: frontend/src/pages/faith/Memorize.vue:452
 msgid "Added to your list."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Budget'
+#: churchit/cit_finances/form_tour/budget/budget.json
+msgid "Added up from the expense lines below as you type. Once you save the budget, a Status section under it shows the actual spend, the percent used and what's left."
 msgstr ""
 
 #: frontend/src/pages/groups/GroupFilesPage.vue:51
@@ -10272,6 +10461,16 @@ msgstr ""
 #. Request'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:159
 msgid "After this date the request leaves the prayer lists. Leave it blank to keep it."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Ministry'
+#: churchit/cit_ministries/form_tour/ministry/ministry.json
+msgid "After you save the ministry, click here to make an Event that repeats, such as a weekly practice. The list above fills in by itself."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Manager'
+#: churchit/cit_setup/form_tour/church_manager/church_manager.json
+msgid "After you save, come back to this tab to set a password for the user."
 msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
@@ -11073,6 +11272,11 @@ msgstr ""
 msgid "Apply Filters"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Room'
+#: churchit/cit_operations/form_tour/room/room.json
+msgid "Approval"
+msgstr ""
+
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.js:36
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.js:45
 #: churchit/cit_people/doctype/cit_group_join_request/cit_group_join_request.js:13
@@ -11174,6 +11378,11 @@ msgstr ""
 #. Label of the arrangements (Table) field in DocType 'Cit Song'
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:146
 msgid "Arrangements"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "Arrangements and ChordPro"
 msgstr ""
 
 #: churchit/ai/exposure.py:273 churchit/www/ministry-team-response.html:55
@@ -11443,6 +11652,11 @@ msgstr ""
 msgid "Assignment for {0} {1}"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Care Assignment'
+#: churchit/cit_people/form_tour/care_assignment/care_assignment.json
+msgid "Assignments go by date: the caregiver on duty is the one whose assignment covers today."
+msgstr ""
+
 #. Name of a report
 #. Label of a Sidebar Item
 #: churchit/cit_people/report/assimilation_funnel/assimilation_funnel.json:21
@@ -11488,6 +11702,16 @@ msgstr ""
 msgid "At Least (Times)"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church Asset'
+#: churchit/cit_operations/form_tour/church_asset/church_asset.json
+msgid "Attach a photo for easy identification during inventory checks."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "Attach chord charts, lead sheets and recordings, or add a link. People who serve at an event with this song open them from their Ministry Team page. Nobody else can open the files."
+msgstr ""
+
 #. Description of the 'Court Order' (Attach) field in DocType 'Cit Pickup
 #. Restriction'
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:102
@@ -11510,6 +11734,16 @@ msgstr ""
 
 #: churchit/cit_people/ai_actions.py:567
 msgid "Attach the file to import first."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Sermon'
+#: churchit/cit_study/form_tour/sermon/sermon.json
+msgid "Attach the recording to make the sermon playable when published on the public website."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Background Check'
+#: churchit/cit_people/form_tour/background_check/background_check.json
+msgid "Attach the result here instead of leaving it in somebody's inbox. Anyone who can read the record can open the attachment, so keep this doctype's permissions tight."
 msgstr ""
 
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.py:49
@@ -11647,6 +11881,11 @@ msgstr ""
 msgid "Attending"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Expense'
+#: churchit/cit_finances/form_tour/expense/expense.json
+msgid "Attribute the cost to a Ministry so it appears in that ministry's Total Expenses and budget tracking."
+msgstr ""
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 #: churchit/cit_ministries/doctype/cit_song_media/cit_song_media.json:23
 msgid "Audio"
@@ -11699,6 +11938,11 @@ msgstr ""
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:91
 #: churchit/cit_ministries/songs/song_files.py:143
 msgid "Authors"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Prayer Request'
+#: churchit/cit_prayers/form_tour/prayer_request/prayer_request.json
+msgid "Auto-Expire"
 msgstr ""
 
 #. Label of the auto_create_expenses (Check) field in DocType 'Cit Missionary'
@@ -11801,6 +12045,11 @@ msgstr ""
 msgid "Background Check Expires"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Background Check'
+#: churchit/cit_people/form_tour/background_check/background_check.json
+msgid "Background Check Type names the screening you ran: Criminal Record, Driving, Child Safety. Keep one record per check, so a volunteer screened yearly has a row per year.<br><br><b>Pick a Check Type to continue.</b>"
+msgstr ""
+
 #. Label of a Sidebar Item
 #: churchit/cit_people/sidebar/people/people.json:1239
 msgid "Background Check Types"
@@ -11849,6 +12098,11 @@ msgstr ""
 #: churchit/cit_finances/report/fund_balances/fund_balances.py:18
 #: churchit/cit_finances/report/fund_goals/fund_goals.py:21
 msgid "Balance"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Fund'
+#: churchit/cit_finances/form_tour/fund/fund.json
+msgid "Balance is computed from these transactions. Collections and Expenses write them automatically, so you'll rarely touch this by hand."
 msgstr ""
 
 #. Label of a Sidebar Item
@@ -11935,6 +12189,11 @@ msgstr ""
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until that's done, you'll see a message about it at the top of the form."
+msgstr ""
+
+#. Title of the Form Tour 'Belief'
+#: churchit/cit_foundations/form_tour/belief/belief.json
+msgid "Belief"
 msgstr ""
 
 #. Label of the belief_statement (Text Editor) field in DocType 'Cit Belief'
@@ -12037,6 +12296,11 @@ msgstr ""
 #. Label of the bible_references (Small Text) field in DocType 'Cit Belief'
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:70
 msgid "Bible References"
+msgstr ""
+
+#. Title of the Form Tour 'Bible Translation'
+#: churchit/cit_study/form_tour/bible_translation/bible_translation.json
+msgid "Bible Translation"
 msgstr ""
 
 #. Title of an Onboarding Step
@@ -12316,6 +12580,11 @@ msgstr ""
 msgid "Branch churches are included: lists, reports and dashboards show every church you can see."
 msgstr ""
 
+#. Title of a step in the Form Tour 'Website Settings'
+#: churchit/cit_website/form_tour/website_settings/website_settings.json
+msgid "Brand Image"
+msgstr ""
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Breeze Import'
 #: churchit/cit_people/doctype/cit_breeze_import/cit_breeze_import.json:34
 msgid "Breeze ID"
@@ -12356,6 +12625,11 @@ msgstr ""
 
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:245
 msgid "Browser extensions and browser assistants that read the desk page."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Check-In Settings'
+#: churchit/cit_ministries/form_tour/check_in_settings/check_in_settings.json
+msgid "Browser needs nothing installed. The other three print silently to a label printer, and each needs its own software or network address. This also decides which of the two Print Formats below is used: ZPL for those three, HTML for Browser."
 msgstr ""
 
 #: churchit/cit_people/report/member_demographics/member_demographics.py:25
@@ -12413,12 +12687,22 @@ msgstr ""
 msgid "Budgets"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Sermon'
+#: churchit/cit_study/form_tour/sermon/sermon.json
+msgid "Build slides here for projection via sermon presentation mode."
+msgstr ""
+
 #: churchit/ai/exposure.py:521
 msgid "Builder's agent can read private Person fields. Disable every Builder AI Provider and clear the key in Builder Settings."
 msgstr ""
 
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement_list.js:46
 msgid "Building statements..."
+msgstr ""
+
+#. Title of the Form Tour 'Bulletin'
+#: churchit/cit_communications/form_tour/bulletin/bulletin.json
+msgid "Bulletin"
 msgstr ""
 
 #. Title of an Onboarding Step
@@ -12490,6 +12774,11 @@ msgstr ""
 #. Label of the ccli_license_number (Data) field in DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:80
 msgid "CCLI License Number"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "CCLI Number"
 msgstr ""
 
 #: churchit/www/sermon_presentation.py:145
@@ -12724,6 +13013,11 @@ msgstr ""
 msgid "Care"
 msgstr ""
 
+#. Title of the Form Tour 'Care Assignment'
+#: churchit/cit_people/form_tour/care_assignment/care_assignment.json
+msgid "Care Assignment"
+msgstr ""
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 #: churchit/cit_people/onboarding_step/care_assignment/care_assignment.json:20
@@ -12748,6 +13042,11 @@ msgstr ""
 
 #: churchit/cit_people/history.py:64 churchit/cit_website/pages.py:50
 msgid "Care Request"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Care Request'
+#: churchit/cit_people/form_tour/care_request/care_request.json
+msgid "Care Request Type names the kind of help needed: Meal, Transport, Hospital Visit, etc. <br><br><b>Pick a Category to continue.</b>"
 msgstr ""
 
 #. Label of a Sidebar Item
@@ -12799,6 +13098,11 @@ msgstr ""
 msgid "Case Type"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Counseling Case'
+#: churchit/cit_ministries/form_tour/counseling_case/counseling_case.json
+msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
+msgstr ""
+
 #. Label of a Sidebar Item
 #: churchit/cit_ministries/sidebar/ministries/ministries.json:535
 msgid "Case Types"
@@ -12810,6 +13114,11 @@ msgstr ""
 
 #: churchit/cit_finances/print_format/collection_count_sheet/collection_count_sheet.json:55
 msgid "Cash Denomination Breakdown"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Expense'
+#: churchit/cit_finances/form_tour/expense/expense.json
+msgid "Categorize It"
 msgstr ""
 
 #. Label of the category (Link) field in DocType 'Cit Care Request'
@@ -12909,6 +13218,11 @@ msgstr ""
 
 #: frontend/src/pages/faith/Bible.vue:146
 msgid "Chapters"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Expense'
+#: churchit/cit_finances/form_tour/expense/expense.json
+msgid "Charge a Ministry"
 msgstr ""
 
 #. Description of the 'Media' (Table) field in DocType 'Cit Song'
@@ -13298,6 +13612,11 @@ msgstr ""
 msgid "Choose Another Reviewer"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church Manager'
+#: churchit/cit_setup/form_tour/church_manager/church_manager.json
+msgid "Choose Church as the Module Profile, so this user's menu shows all the Church modules."
+msgstr ""
+
 #. Label of the warning_turning_on_html (HTML) field in DocType 'Cit AI
 #. Settings'
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:134
@@ -13314,6 +13633,11 @@ msgstr ""
 
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.py:31
 msgid "Choose a Fund to take the form's payments."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Room'
+#: churchit/cit_operations/form_tour/room/room.json
+msgid "Choose a Question Set to ask some questions with each booking of this room, such as the number of guests. The booking form opens them when someone chooses the room."
 msgstr ""
 
 #: churchit/cit_ministries/doctype/cit_ministry_team_block/cit_ministry_team_block.py:29
@@ -13460,6 +13784,11 @@ msgstr ""
 msgid "Choose how the church may contact you."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "Choose how the room is set up for this booking. The list shows only this room's setups. Add <b>Setup Notes</b> for the people who set it up, and print the <b>Setup Sheet</b> for them."
+msgstr ""
+
 #: frontend/src/pages/household/components/AddChildSheet.vue:49
 msgid "Choose one"
 msgstr ""
@@ -13476,8 +13805,38 @@ msgstr ""
 msgid "Choose the group in the Group field, not in Associations."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Prayer Request'
+#: churchit/cit_prayers/form_tour/prayer_request/prayer_request.json
+msgid "Choose the kind of prayer request. It is required."
+msgstr ""
+
 #: frontend/src/pages/serving/ServingPage.vue:195
 msgid "Choose the most times a month you serve in each position. 0 means no limit."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Care Request'
+#: churchit/cit_people/form_tour/care_request/care_request.json
+msgid "Choose the person who asks for care. It is required."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Background Check'
+#: churchit/cit_people/form_tour/background_check/background_check.json
+msgid "Choose the person who gets the background check. It is required."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Counseling Case'
+#: churchit/cit_ministries/form_tour/counseling_case/counseling_case.json
+msgid "Choose the person who is being counseled. It is required."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Care Assignment'
+#: churchit/cit_people/form_tour/care_assignment/care_assignment.json
+msgid "Choose the person who needs care. It is required."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Visitation Log'
+#: churchit/cit_people/form_tour/visitation_log/visitation_log.json
+msgid "Choose the person you visited. It is required."
 msgstr ""
 
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:482
@@ -13486,6 +13845,11 @@ msgstr ""
 
 #: churchit/cit_study/ai.py:145
 msgid "Choose the sermon's series first."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Manager'
+#: churchit/cit_setup/form_tour/church_manager/church_manager.json
+msgid "Choose what this user may do. Church Manager is for church leaders. For other staff, choose the profile for the job: Church Staff, Church Office, Church Treasurer, Church Care Team, Church Check-In Volunteer or Church Follow-up Team. The pastor, the elders and the deacons get Church Discipline from their positions, so they can open Discipline Cases. Church User is for members and gives no access to the desk."
 msgstr ""
 
 #: churchit/cit_communications/newsletter.py:120
@@ -13685,6 +14049,11 @@ msgstr ""
 msgid "Church"
 msgstr ""
 
+#. Title of the Form Tour 'Church AI Settings'
+#: churchit/cit_setup/form_tour/church_ai_settings/church_ai_settings.json
+msgid "Church AI Settings"
+msgstr ""
+
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:150
 msgid "Church AI Settings apply to every church. You can turn AI off, turn the suggestions off and block more DocTypes. Only a System Manager or a Church Manager with no church restriction can turn AI or the suggestions on, remove a DocType from a list or change the reviewers."
 msgstr ""
@@ -13696,6 +14065,11 @@ msgstr ""
 #: churchit/ai/flow_switch.py:233
 #, python-brace-format
 msgid "Church AI Settings blocks {0} from Flow knowledge, because Flow copies its records without checking who may read them."
+msgstr ""
+
+#. Title of the Form Tour 'Church Asset'
+#: churchit/cit_operations/form_tour/church_asset/church_asset.json
+msgid "Church Asset"
 msgstr ""
 
 #. Name of a report
@@ -13763,6 +14137,11 @@ msgstr ""
 #: churchit/cit_communications/onboarding_step/church_email/church_email.json:20
 #: churchit/cit_communications/sidebar/communications/communications.json:50
 msgid "Church Emails"
+msgstr ""
+
+#. Title of the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "Church Event"
 msgstr ""
 
 #. Name of a report
@@ -14176,6 +14555,11 @@ msgstr ""
 msgid "Church Phone"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Person'
+#: churchit/cit_people/form_tour/person/person.json
+msgid "Church Position"
+msgstr ""
+
 #. Name of a role
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:275
 msgid "Church Prayer Team"
@@ -14269,6 +14653,11 @@ msgstr ""
 #. Description of the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 #: churchit/cit_operations/doctype/cit_meeting_minutes/cit_meeting_minutes.json:85
 msgid "Church Staff can read minutes only when they are Published. Church Managers can read them at every status."
+msgstr ""
+
+#. Title of the Form Tour 'Church Task'
+#: churchit/cit_operations/form_tour/church_task/church_task.json
+msgid "Church Task"
 msgstr ""
 
 #. Name of a Kanban board for Cit Task
@@ -16204,6 +16593,11 @@ msgstr ""
 msgid "Contact us"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+#: churchit/cit_missions/form_tour/missionary_agency/missionary_agency.json
+msgid "Contacts for coordinating support and updates. Mark one as primary, since that is the address the church emails."
+msgstr ""
+
 #. Label of the content (Text Editor) field in DocType 'Cit Letter'
 #. Label of the content (Text Editor) field in DocType 'Cit Slide'
 #. Label of the content (Small Text) field in DocType 'Cit Prayer'
@@ -16218,6 +16612,11 @@ msgstr ""
 #: churchit/cit_prayers/doctype/cit_prayer/cit_prayer.json:64
 #: churchit/cit_study/doctype/cit_sermon_handout/cit_sermon_handout.json:55
 msgid "Content"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Care Assignment'
+#: churchit/cit_people/form_tour/care_assignment/care_assignment.json
+msgid "Context the caregiver should have before the first visit."
 msgstr ""
 
 #: churchit/public/js/login_portal_button.js:17
@@ -16252,6 +16651,11 @@ msgstr ""
 
 #: churchit/www/sermon.html:146 frontend/src/pages/serving/CalendarLink.vue:31
 msgid "Copied"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Bulletin'
+#: churchit/cit_communications/form_tour/bulletin/bulletin.json
+msgid "Copied from Bulletin Settings when you picked the Event. Untick one to drop that section from this bulletin only. The Sermon Handout Insert, for instance, is the handout of any Sermon on the event's schedule."
 msgstr ""
 
 #. Description of the 'Person Email' (Data) field in DocType 'Cit Donation'
@@ -16384,6 +16788,11 @@ msgstr ""
 msgid "Could not start payment. Please try again."
 msgstr ""
 
+#. Title of the Form Tour 'Counseling Case'
+#: churchit/cit_ministries/form_tour/counseling_case/counseling_case.json
+msgid "Counseling Case"
+msgstr ""
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 #: churchit/cit_ministries/onboarding_step/counseling_case/counseling_case.json:20
@@ -16406,6 +16815,11 @@ msgstr ""
 #: churchit/cit_finances/print_format/collection_count_sheet/collection_count_sheet.json:55
 #: churchit/cit_ministries/report/event_count_by_type/event_count_by_type.py:19
 msgid "Count"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Collection'
+#: churchit/cit_finances/form_tour/collection/collection.json
+msgid "Count Verification"
 msgstr ""
 
 #. Description of the 'Include Branch Churches' (Check) field in DocType 'Cit
@@ -16449,6 +16863,11 @@ msgstr ""
 #. Label of the cover_image (Attach Image) field in DocType 'Cit Bulletin'
 #: churchit/cit_communications/doctype/cit_bulletin/cit_bulletin.json:97
 msgid "Cover Image"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Sermon Series'
+#: churchit/cit_study/form_tour/sermon_series/sermon_series.json
+msgid "Cover image shown on the website series listing."
 msgstr ""
 
 #: churchit/www/give.html:85
@@ -16806,6 +17225,11 @@ msgstr ""
 msgid "Db"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Church Task'
+#: churchit/cit_operations/form_tour/church_task/church_task.json
+msgid "Deadline"
+msgstr ""
+
 #: churchit/cit_finances/report/gl_journal/gl_journal.py:24
 msgid "Debit"
 msgstr ""
@@ -16903,6 +17327,11 @@ msgstr ""
 msgid "Default Key"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Default Outgoing"
+msgstr ""
+
 #. Label of the section_break_sections (Section Break) field in DocType 'Cit
 #. Bulletin Settings'
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:43
@@ -16911,6 +17340,11 @@ msgstr ""
 
 #: churchit/public/js/setup_wizard.js:121
 msgid "Default Translation"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Sermon Series'
+#: churchit/cit_study/form_tour/sermon_series/sermon_series.json
+msgid "Default speaker for the series; individual sermons can still override it."
 msgstr ""
 
 #. Label of the column_break_defaults (Column Break) field in DocType 'Cit
@@ -16928,6 +17362,11 @@ msgstr ""
 #. Description of a DocType
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:4
 msgid "Defaults for new Bulletins: which sections start switched on, which church roles are printed, and how the automatic sections pick their content."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Collection'
+#: churchit/cit_finances/form_tour/collection/collection.json
+msgid "Defaults to now. Backdate it to record a past offering so it lands in the correct reporting period.<br><br><b>The Date is prefilled with the current time; adjust it if needed, then continue.</b>"
 msgstr ""
 
 #. Subtitle of the Module Onboarding 'Foundations'
@@ -17328,6 +17767,11 @@ msgstr ""
 msgid "Does not repeat"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Domain Name"
+msgstr ""
+
 #. Description of the Onboarding Step 'Church Manager'
 #: churchit/cit_setup/onboarding_step/church_manager/church_manager.json:5
 msgid ""
@@ -17456,6 +17900,11 @@ msgstr ""
 msgid "Draft with AI does not work on this field."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Meeting Minutes'
+#: churchit/cit_operations/form_tour/meeting_minutes/meeting_minutes.json
+msgid "Draft, Reviewed, Approved, then Published. Publishing notifies your Church Managers, so leave it in Draft until the wording is settled."
+msgstr ""
+
 #: churchit/ai/drafts.py:208
 #, python-brace-format
 msgid "Drafted with AI help ({0})."
@@ -17538,6 +17987,11 @@ msgstr ""
 msgid "Each AI model in Flow has a <b>Privacy Label</b> that a System Manager sets from the terms of its provider (see Choose an AI provider for Flow). Churchit uses the label to decide which records may go to that model. From least to most private: Unknown, May train, No training, Zero retention, Local."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Prayer'
+#: churchit/cit_prayers/form_tour/prayer/prayer.json
+msgid "Each Prayer logs one person's prayer. Link the Person praying.<br><br><b>Select the Person to continue.</b>"
+msgstr ""
+
 #. Paragraph text in the Manual: Prayers Workspace
 #: churchit/cit_prayers/workspace/manual:_prayers/manual:_prayers.json:3
 msgid "Each Prayer that names a prayer request adds one to that request's prayed count. A Prayer's title is the person's name and the day, such as James Wilson, Sunday, November 15, 2026. A person's prayer requests and Prayers show on the Connections tab of their Person form."
@@ -17562,6 +18016,11 @@ msgstr ""
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
 msgid "Each approver gets a To Do for every Requested booking, showing the room, the purpose and the time. The approver opens the booking and clicks <b>Actions</b>, then <b>Approve</b> or <b>Deny</b>. The To Dos then close, and the person who made the booking gets an email with the decision and a link to the booking. If a staff member booked the room for someone else, the email goes to the staff member, not the Requester."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Sermon Handout'
+#: churchit/cit_study/form_tour/sermon_handout/sermon_handout.json
+msgid "Each blank is sized to the phrase you bracketed, so <code>[grace]</code> prints a short rule and a bracketed sentence prints a long one. Everything outside brackets prints as written."
 msgstr ""
 
 #. Description of the 'Show on the Cards' (Section Break) field in DocType 'Cit
@@ -17856,6 +18315,11 @@ msgstr ""
 msgid "Email Address"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Missionary Agency'
+#: churchit/cit_missions/form_tour/missionary_agency/missionary_agency.json
+msgid "Email Addresses"
+msgstr ""
+
 #. Label of the remind_planned_visits (Check) field in DocType 'Cit People
 #. Settings'
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:161
@@ -18047,6 +18511,11 @@ msgstr ""
 msgid "Emergency Contact Phone"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Enable Incoming"
+msgstr ""
+
 #. Label of the enable_multi_church (Check) field in DocType 'Cit Features'
 #: churchit/cit_setup/doctype/cit_features/cit_features.json:180
 msgid "Enable Multi-Church"
@@ -18057,11 +18526,31 @@ msgstr ""
 msgid "Enable Online Giving"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Enable Outgoing"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "Enable to expose Sign-Up Items so members can claim slots or bring items for this event from the portal."
+msgstr ""
+
 #. Label of the enabled (Check) field in DocType 'Cit Push Settings'
 #. Label of the enabled (Check) field in DocType 'Cit Website Page Switch'
 #: churchit/cit_communications/doctype/cit_push_settings/cit_push_settings.json:21
 #: churchit/cit_setup/doctype/cit_website_page_switch/cit_website_page_switch.json:38
 msgid "Enabled"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Encrypt the incoming connection. Leave <strong>checked</strong> in almost all cases, since modern providers require it."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Encrypt the outgoing connection with STARTTLS (modern default). Leave <strong>checked</strong> unless your provider explicitly says otherwise."
 msgstr ""
 
 #. Label of the end (Datetime) field in DocType 'Cit Event Schedule'
@@ -18111,6 +18600,11 @@ msgstr ""
 #. Label of the end_time (Time) field in DocType 'Cit Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:224
 msgid "End Time"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "End must be after Start. The clash check compares these two times, so a booking that starts exactly when another ends is fine."
 msgstr ""
 
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.py:60
@@ -18163,10 +18657,25 @@ msgstr ""
 msgid "Enter the child's first name and birthday."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Collection'
+#: churchit/cit_finances/form_tour/collection/collection.json
+msgid "Enter the counted total here. The form compares it to the sum of donation rows and flags any Imbalance, so you can reconcile before submit.<br><br><b>Enter the Expected Total to continue.</b>"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Enter the domain part of your email address, meaning everything after the <strong>@</strong>. For example, if your address is <em>pastor@gracechurch.org</em>, the domain is <em>gracechurch.org</em>. Any Email Account that uses this domain will share the server settings below."
+msgstr ""
+
 #. Description of the 'Expected Total' (Currency) field in DocType 'Cit
 #. Collection'
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:93
 msgid "Enter the manually calculated total here."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Manager'
+#: churchit/cit_setup/form_tour/church_manager/church_manager.json
+msgid "Enter the new user's email address. It's used to reset the password and to send notices."
 msgstr ""
 
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.py:18
@@ -18491,6 +19000,11 @@ msgstr ""
 msgid "Every member, on the prayer list."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+#: churchit/cit_communications/form_tour/bulletin_settings/bulletin_settings.json
+msgid "Every new Bulletin copies these switches the moment you pick its Event. Changing one here leaves bulletins you've already created exactly as they are."
+msgstr ""
+
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "Every page ends with a short footer. It shows the church name and founding year from the <a href=\"/desk/manual%3A-foundations\">Church</a> record, the church's phone number (or the one in <b>Contact Us Settings</b> if the church has none), the church address (which opens in OpenStreetMap), and the copyright from the <b>Footer</b> tab of Website Settings."
@@ -18629,6 +19143,11 @@ msgstr ""
 msgid "Expense Type"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Expense'
+#: churchit/cit_finances/form_tour/expense/expense.json
+msgid "Expense Type controls how spending is grouped in reports and budgets, so pick the closest category to make it add up correctly.<br><br><b>Select an Expense Type to continue.</b>"
+msgstr ""
+
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.py:41
 #, python-brace-format
 msgid "Expense Type {0} is listed more than once."
@@ -18712,6 +19231,11 @@ msgstr ""
 #. Label of the expires_on (Date) field in DocType 'Cit Background Check'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:118
 msgid "Expires On"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Background Check'
+#: churchit/cit_people/form_tour/background_check/background_check.json
+msgid "Expiry"
 msgstr ""
 
 #: churchit/public/js/ai_actions.js:256
@@ -18896,6 +19420,11 @@ msgstr ""
 msgid "Family to Keep"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Website Settings'
+#: churchit/cit_website/form_tour/website_settings/website_settings.json
+msgid "FavIcon"
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "Features that don't send a church record, such as Describe People or Draft with AI on text that you typed, leave no row. Flow chats and outside AI apps aren't in this report."
@@ -19015,6 +19544,11 @@ msgstr ""
 msgid "Fill the Last 52 Weeks"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Sermon Handout'
+#: churchit/cit_study/form_tour/sermon_handout/sermon_handout.json
+msgid "Fill-In Blanks"
+msgstr ""
+
 #. Description of the 'Prayer For' (Data) field in DocType 'Cit Prayer Request'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:121
 msgid "Filled from Prayer For, so lists and web pages show the name."
@@ -19035,6 +19569,11 @@ msgstr ""
 #. Check'
 #: churchit/cit_people/doctype/cit_background_check/cit_background_check.json:114
 msgid "Filled in from the check type's validity when left blank."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Care Request'
+#: churchit/cit_people/form_tour/care_request/care_request.json
+msgid "Filled in from the person's current Care Assignment on save. Change it to hand the request to someone else. If the caregiver has a desk login, the request goes on their To Do list and they get a notice."
 msgstr ""
 
 #. Description of the 'Notification Address' (Data) field in DocType 'Cit Email
@@ -19337,6 +19876,11 @@ msgstr ""
 msgid "Fm"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Visitation Log'
+#: churchit/cit_people/form_tour/visitation_log/visitation_log.json
+msgid "Follow-Up"
+msgstr ""
+
 #. Label of the follow_up_needed (Check) field in DocType 'Cit Visitation Log'
 #: churchit/cit_people/doctype/cit_visitation_log/cit_visitation_log.json:101
 msgid "Follow-Up Needed"
@@ -19610,6 +20154,11 @@ msgstr ""
 #. Translation'
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:65
 msgid "Free Use Bible API downloads a free text for you. If a translation's text isn't free, such as the NIV, choose User Import and attach a copy your church is licensed to use."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Bible Translation'
+#: churchit/cit_study/form_tour/bible_translation/bible_translation.json
+msgid "Free Use Bible API downloads a free text for you: enter its id from the linked list, such as BSB or eng_kjv. If a translation isn't free, such as the NIV, choose User Import."
 msgstr ""
 
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Sign-Up Discount'
@@ -20433,6 +20982,11 @@ msgstr ""
 msgid "Group Statements By"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Group'
+#: churchit/cit_people/form_tour/group/group.json
+msgid "Group Status"
+msgstr ""
+
 #. Label of a Sidebar Item
 #: churchit/cit_people/sidebar/people/people.json:1074
 msgid "Group Statuses"
@@ -20470,6 +21024,16 @@ msgstr ""
 
 #: churchit/cit_people/group_api.py:151
 msgid "Group not found."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Sermon'
+#: churchit/cit_study/form_tour/sermon/sermon.json
+msgid "Group the sermon under a Series so it lists together on the website and archive."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Location'
+#: churchit/cit_operations/form_tour/location/location.json
+msgid "Group vs. Place"
 msgstr ""
 
 #: churchit/cit_communications/doctype/cit_email/cit_email.py:104
@@ -20532,6 +21096,11 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_marital_status/cit_marital_status.json:80
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:65
 msgid "Guest"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Giving Settings'
+#: churchit/cit_finances/form_tour/giving_settings/giving_settings.json
+msgid "Guest Giving"
 msgstr ""
 
 #. Description of the 'Kind' (Select) field in DocType 'Cit Event Check-In'
@@ -20698,6 +21267,11 @@ msgstr ""
 msgid "Hide the schedule"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Location'
+#: churchit/cit_operations/form_tour/location/location.json
+msgid "Hierarchy"
+msgstr ""
+
 #. Option for the 'Priority' (Select) field in DocType 'Cit Task'
 #. Option for the 'Urgency' (Select) field in DocType 'Cit Care Request'
 #: churchit/cit_operations/doctype/cit_task/cit_task.json:116
@@ -20839,6 +21413,16 @@ msgstr ""
 msgid "Hosted apps (Claude, ChatGPT, Gemini) connect to your site from the internet, so a site on a private network cannot use them."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Hostname of your <strong>incoming</strong> mail server, meaning the server you fetch messages from. Examples: <code>imap.gmail.com</code>, <code>outlook.office365.com</code>, <code>mail.gracechurch.org</code>. Your email provider's help docs list this; search “IMAP settings”."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Hostname of your <strong>outgoing</strong> mail server, meaning where this site sends messages from. Examples: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Search your provider's docs for “SMTP settings”."
+msgstr ""
+
 #: churchit/cit_operations/report/room_usage/room_usage.py:37
 msgid "Hours"
 msgstr ""
@@ -20937,6 +21521,11 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:13
 #: churchit/cit_people/web_form/connection_card/connection_card.json:85
 msgid "How Did You Hear About Us?"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Check-In Settings'
+#: churchit/cit_ministries/form_tour/check_in_settings/check_in_settings.json
+msgid "How Tags Print"
 msgstr ""
 
 #. Label of the consent_method (Select) field in DocType 'Cit Connection Card'
@@ -21197,6 +21786,11 @@ msgstr ""
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
@@ -21227,6 +21821,11 @@ msgstr ""
 msgid "If a room doesn't require approval, a new booking is <b>Approved</b> at once. If <b>Requires Approval</b> is ticked on the room, a new booking is <b>Requested</b> until an approver decides. When one of the room's approvers makes the booking, it's approved at once."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "If a room needs no approval, a new booking is saved as Approved outright, so <b>Requested</b> always means waiting on an approver of the room, who gets a ToDo. Only an approver can move it to Approved. <b>Blocked</b> keeps the room free and refuses every request at that time; only an approver can block a time. <b>Conflict</b> is a booking that clashes and waits for an approver to choose."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "If a saved expense would take its fund below zero, it shows an orange note with the balance the fund would have, so whoever submits it sees that first. To undo an expense, cancel it."
@@ -21240,6 +21839,11 @@ msgstr ""
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "If an event has a price and isn't freely given, choose a <b>Sign-Up Fund</b> on the Registration tab. The fund must belong to the church of the event, or be shared."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Background Check'
+#: churchit/cit_people/form_tour/background_check/background_check.json
+msgid "If blank, it fills in from the check type's <b>Valid For (Years)</b> once Completed On is set. A type set to 0 years never expires. A daily job changes a Cleared check to Expired on the day it lapses, so nobody has to watch the list."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -21419,6 +22023,11 @@ msgstr ""
 msgid "If you still need the room, tick <b>Request Anyway</b> in the <b>If the Room Is Taken</b> section and save. The booking gets the status <b>Conflict</b>, and each approver gets a To Do. A Conflict booking doesn't stop other people from booking the room. To settle it, the approver opens the booking and clicks <b>Actions</b>, then one of these:"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Vendor'
+#: churchit/cit_finances/form_tour/vendor/vendor.json
+msgid "If you stop using a vendor, untick this rather than deleting it. Past Expenses keep their link and reports stay correct."
+msgstr ""
+
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
 msgid "If you untick Publish, the recordings become private again. Don't publish a sermon if its recordings must stay private."
@@ -21437,6 +22046,11 @@ msgstr ""
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "If your church made its own copy of the Donation Acknowledgment notification, set its Condition to doc.donations and not doc.import_batch before you submit imported collections. Otherwise each giver will get an email for each old gift."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "If your provider is in the list, pick it here (e.g. <b>GMail</b> for Gmail and Google Workspace) and the server settings on the <b>Outgoing</b> tab fill in for you. For any other provider, leave this empty and type the server settings on the <b>Outgoing</b> tab. If a System Manager has set up an Email Domain for your address, leave this empty and pick it under <b>Domain</b> instead."
 msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
@@ -21539,6 +22153,11 @@ msgstr ""
 msgid "In Google Calendar, add the copied link under Other calendars, From URL. Anyone with the link can see where you serve."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Prayer Request'
+#: churchit/cit_prayers/form_tour/prayer_request/prayer_request.json
+msgid "In Listing and Expiry, set an End Date to take the request off the prayer lists after a season of prayer."
+msgstr ""
+
 #. Option for the 'Preferred Contact' (Select) field in DocType 'Cit Care
 #. Request'
 #. Option for the 'Contact' (Select) field in DocType 'Cit Person Note'
@@ -21571,6 +22190,11 @@ msgstr ""
 #: frontend/src/pages/household/components/CheckInPass.vue:94
 #, python-brace-format
 msgid "In at {0}"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Check-In Settings'
+#: churchit/cit_ministries/form_tour/check_in_settings/check_in_settings.json
+msgid "In inches. Both must be above zero or the record won't save. Match the stock actually loaded, or tags will print clipped."
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -21666,6 +22290,11 @@ msgstr ""
 msgid "Inactive Threshold (Days)"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Ministry'
+#: churchit/cit_ministries/form_tour/ministry/ministry.json
+msgid "Inactive ministries are kept for history but hidden from active rosters and pickers.<br><br><b>Set the Status to continue.</b>"
+msgstr ""
+
 #. Description of the 'Status' (Link) field in DocType 'Cit Missionary'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:128
 msgid "Inactive ones are left off the website, directory and Missionary of the Week."
@@ -21722,6 +22351,21 @@ msgstr ""
 msgid "Income Statement"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Incoming Port"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Incoming Server"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Collection'
+#: churchit/cit_finances/form_tour/collection/collection.json
+msgid "Individual Gifts"
+msgstr ""
+
 #: churchit/public/js/pwa.js:135
 #: frontend/src/pages/household/PreferencesPage.vue:187
 msgid "Install"
@@ -21758,6 +22402,11 @@ msgstr ""
 msgid "Intake"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Counseling Case'
+#: churchit/cit_ministries/form_tour/counseling_case/counseling_case.json
+msgid "Intake, Active, then Closed, or Referred if the case passes to someone outside the church. Set the End Date at the same time."
+msgstr ""
+
 #. Label of the interest (Data) field in DocType 'Cit Connection Card Interest'
 #. Label of the interest (Link) field in DocType 'Cit Connection Card Interest
 #. Row'
@@ -21775,6 +22424,11 @@ msgstr ""
 
 #: churchit/cit_finances/doctype/cit_fund/cit_fund_list.js:12
 msgid "Internal"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Contact Us Settings'
+#: churchit/cit_website/form_tour/contact_us_settings/contact_us_settings.json
+msgid "Introduction"
 msgstr ""
 
 #: churchit/cit_people/report/people_data_quality/people_data_quality.py:20
@@ -22081,6 +22735,11 @@ msgstr ""
 msgid "Key Reports"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "Key and Tempo"
+msgstr ""
+
 #: churchit/templates/includes/ministry_team_schedule.html:17
 #: frontend/src/pages/serving/ScheduleDetails.vue:51
 #, python-brace-format
@@ -22128,6 +22787,11 @@ msgstr ""
 msgid "Label Set On"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Check-In Settings'
+#: churchit/cit_ministries/form_tour/check_in_settings/check_in_settings.json
+msgid "Label Size"
+msgstr ""
+
 #. Label of the label_width (Float) field in DocType 'Cit Check In Printer'
 #. Label of the label_width (Float) field in DocType 'Cit Check-In Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_printer/cit_check_in_printer.json:65
@@ -22143,6 +22807,11 @@ msgstr ""
 #. Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:81
 msgid "Label width in inches. Common name tag labels are 4 x 2 in (Zebra) and 2.25 x 1.25 in (Dymo)."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Website Settings'
+#: churchit/cit_website/form_tour/website_settings/website_settings.json
+msgid "Landing Page"
 msgstr ""
 
 #. Label of the language (Data) field in DocType 'Cit Bible Translation'
@@ -22433,6 +23102,11 @@ msgstr ""
 msgid "Leave group"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Care Assignment'
+#: churchit/cit_people/form_tour/care_assignment/care_assignment.json
+msgid "Leave it empty for an open-ended assignment. When care passes to someone else, end this row and add a new one instead of editing it, so you keep the history."
+msgstr ""
+
 #. Description of the 'Church' (Link) field in DocType 'Cit AI Reviewer'
 #: churchit/cit_setup/doctype/cit_ai_reviewer/cit_ai_reviewer.json:14
 msgid "Leave it empty on a site with one church."
@@ -22446,6 +23120,11 @@ msgstr ""
 #: churchit/cit_people/web_form/update_your_details/update_your_details.json:244
 #: frontend/src/pages/household/PersonalDetailsPage.vue:278
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Leave this <strong>checked</strong> for IMAP (recommended) so that read/unread state and folders stay in sync between this site and your other mail apps. Uncheck only if your provider supports just POP3."
 msgstr ""
 
 #. Description of the 'Link Only' (Check) field in DocType 'Cit Event'
@@ -22543,6 +23222,11 @@ msgstr ""
 msgid "Left out: {0}"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Contact Us Settings'
+#: churchit/cit_website/form_tour/contact_us_settings/contact_us_settings.json
+msgid "Left unticked, the page shows the address on the Church record, so you only have one to keep right. Tick it only if enquiries go somewhere else, such as a post box or an office away from the building."
+msgstr ""
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Donation'
 #: churchit/cit_finances/doctype/cit_donation/cit_donation.json:97
 msgid "Legacy ID"
@@ -22574,6 +23258,11 @@ msgstr ""
 #. Gateway'
 #: churchit/cit_finances/doctype/cit_giving_gateway/cit_giving_gateway.json:59
 msgid "Let the giver add the processing fee to the gift."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Giving Settings'
+#: churchit/cit_finances/form_tour/giving_settings/giving_settings.json
+msgid "Let visitors give without logging in. When off, givers must sign in so each gift links to their Person record."
 msgstr ""
 
 #. Title of the Module Onboarding 'Web Site'
@@ -22719,6 +23408,33 @@ msgstr ""
 msgid "Link Only"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Expense'
+#: churchit/cit_finances/form_tour/expense/expense.json
+msgid "Link a Vendor to track spend per supplier over time. Optional for one-off reimbursements."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church'
+#: churchit/cit_setup/form_tour/church/church.json
+msgid ""
+"Link a physical address to this church.\n"
+"It may be used on the public website."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Location'
+#: churchit/cit_operations/form_tour/location/location.json
+msgid "Link an Address for mapping and directions."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Asset'
+#: churchit/cit_operations/form_tour/church_asset/church_asset.json
+msgid "Link the Location so you can see all assets in a room or building at a glance."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Task'
+#: churchit/cit_operations/form_tour/church_task/church_task.json
+msgid "Link the records this task is about, such as a Person, a Room or an Event. Tick Done as each one is finished."
+msgstr ""
+
 #. Description of the 'Associations' (Table) field in DocType 'Cit Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:477
 msgid "Link this event to other church documents (e.g. Ministry, Group, Sermon, etc)."
@@ -22726,6 +23442,16 @@ msgstr ""
 
 #: churchit/cit_prayers/report/prayer_requests_recently_created/prayer_requests_recently_created.py:42
 msgid "Link to Request"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Collection'
+#: churchit/cit_finances/form_tour/collection/collection.json
+msgid "Link to a Gathering"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "Linked Event"
 msgstr ""
 
 #. Label of the linked_on (Datetime) field in DocType 'Cit Connected Site
@@ -22737,6 +23463,11 @@ msgstr ""
 #. Label of the section_break_kwag (Section Break) field in DocType 'Cit Task'
 #: churchit/cit_operations/doctype/cit_task/cit_task.json:183
 msgid "Linked Records"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Ministry'
+#: churchit/cit_ministries/form_tour/ministry/ministry.json
+msgid "Linking a Group lets ministry membership and communication flow from your existing people groups."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -22758,9 +23489,29 @@ msgstr ""
 msgid "List the <a href=\"/desk/manual%3A-people\">People</a> the record is about in the <b>People</b> table on the Details tab. For a family, that's the parents and the children. For an organization, it's your contact person there. To add a whole household at once, click <b>Add Family</b> under the table and pick the <a href=\"/desk/manual%3A-people\">Family</a>. Everyone in the family who isn't listed yet is added to the table. Save the form to keep them."
 msgstr ""
 
+#. Title of a step in the Form Tour 'Missionary'
+#: churchit/cit_missions/form_tour/missionary/missionary.json
+msgid "List the People"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Missionary'
+#: churchit/cit_missions/form_tour/missionary/missionary.json
+msgid "List the People this missionary record is about, such as a couple and their children, or the contact person at a supported organization or ministry. If someone isn't in the system, create their Person first. Add Family lists a whole household at once."
+msgstr ""
+
 #. Description of the 'Steps' (Section Break) field in DocType 'Cit Pathway'
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.json:44
 msgid "List the steps in the order people usually take them. Someone can do a later step before an earlier one."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Room'
+#: churchit/cit_operations/form_tour/room/room.json
+msgid "List the ways this room can be set up, such as Banquet or Theatre, each with its own name. A booking can then choose one of them."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Missionary'
+#: churchit/cit_missions/form_tour/missionary/missionary.json
+msgid "List this missionary on the public missions webpage (still honoring the Sensitive flag)."
 msgstr ""
 
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
@@ -22784,6 +23535,11 @@ msgstr ""
 
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:106
 msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Sermon Series'
+#: churchit/cit_study/form_tour/sermon_series/sermon_series.json
+msgid "Lists the series on the public sermons webpage with its image and description."
 msgstr ""
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
@@ -22908,6 +23664,16 @@ msgstr ""
 msgid "Low"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Care Request'
+#: churchit/cit_people/form_tour/care_request/care_request.json
+msgid "Low through Urgent. This sets the Due On date: Urgent 1 day, High 3 days, Medium 7 days, Low 14 days. If you change the urgency later, the due date moves with it."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "Lyric Slides"
+msgstr ""
+
 #. Option for the 'Gender' (Select) field in DocType 'Cit Planning Center
 #. Import'
 #: churchit/cit_people/doctype/cit_planning_center_import/cit_planning_center_import.json:113
@@ -22983,6 +23749,11 @@ msgstr ""
 msgid "Main"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Belief'
+#: churchit/cit_foundations/form_tour/belief/belief.json
+msgid "Make It Public"
+msgstr ""
+
 #: churchit/cit_ministries/doctype/cit_song/cit_song.js:96
 #: churchit/cit_ministries/doctype/cit_song/cit_song.js:101
 msgid "Make Slides from ChordPro"
@@ -23008,6 +23779,11 @@ msgstr ""
 
 #: churchit/cit_people/contact_cards.py:244
 msgid "Make it my main email"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Sermon'
+#: churchit/cit_study/form_tour/sermon/sermon.json
+msgid "Make the sermon (with its audio and notes) public on the website."
 msgstr ""
 
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group'
@@ -23234,6 +24010,11 @@ msgstr ""
 #: churchit/public/js/people_actions.js:297
 #, python-brace-format
 msgid "Marked {0} inactive."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Giving Settings'
+#: churchit/cit_finances/form_tour/giving_settings/giving_settings.json
+msgid "Master Switch"
 msgstr ""
 
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:556
@@ -23546,6 +24327,11 @@ msgstr ""
 msgid "Members can see the events where they serve in the calendar on their phone or computer. On the Serving page, they click <b>Make a calendar link</b>, then <b>Subscribe</b>, or copy the link into their calendar app. The calendar keeps itself up to date. Anyone with the link can see where the member serves, so if it was shared by mistake, <b>Stop this link and make a new one</b> replaces it."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Care Request'
+#: churchit/cit_people/form_tour/care_request/care_request.json
+msgid "Members can submit Care Requests themselves through the portal's Care Request form, so expect their own words here rather than a tidy summary."
+msgstr ""
+
 #. Description of the 'Allow Self Check-In' (Check) field in DocType 'Cit Event
 #. Type'
 #: churchit/cit_ministries/doctype/cit_event_type/cit_event_type.json:45
@@ -23642,6 +24428,13 @@ msgstr ""
 #. Label of a Sidebar Item
 #: churchit/cit_people/sidebar/people/people.json:1089
 msgid "Membership Types"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Person'
+#: churchit/cit_people/form_tour/person/person.json
+msgid ""
+"Membership says how this person is connected to the church: Member, Regular Attender, Visitor or Contact.\n"
+"Adding a Membership life event sets Member for you. Let's choose Visitor for now.<br><br><b>Pick a Membership to continue.</b>"
 msgstr ""
 
 #: churchit/cit_finances/report/gl_journal/gl_journal.py:26
@@ -23746,6 +24539,11 @@ msgstr ""
 #. Label of the messages_tab (Tab Break) field in DocType 'Cit Giving Settings'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:144
 msgid "Messages"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+#: churchit/cit_website/form_tour/contact_us_settings/contact_us_settings.json
+msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr ""
 
 #: churchit/cit_finances/print_format/contribution_statement/contribution_statement.json:24
@@ -23996,6 +24794,11 @@ msgstr ""
 msgid "Missionary Agencies"
 msgstr ""
 
+#. Title of the Form Tour 'Missionary Agency'
+#: churchit/cit_missions/form_tour/missionary_agency/missionary_agency.json
+msgid "Missionary Agency"
+msgstr ""
+
 #. Label of a Sidebar Item
 #. Name of a report
 #: churchit/cit_communications/sidebar/communications/communications.json:160
@@ -24095,6 +24898,11 @@ msgstr ""
 
 #: churchit/ai/model_check.py:36
 msgid "Model check"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Church Manager'
+#: churchit/cit_setup/form_tour/church_manager/church_manager.json
+msgid "Module Profile"
 msgstr ""
 
 #. Label of a Sidebar Item
@@ -24373,6 +25181,11 @@ msgstr ""
 msgid "Names the Churchit guide"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Website Settings'
+#: churchit/cit_website/form_tour/website_settings/website_settings.json
+msgid "Navbar"
+msgstr ""
+
 #: churchit/cit_ministries/report/ministry_team_schedule/ministry_team_schedule.py:38
 msgid "Needed"
 msgstr ""
@@ -24424,6 +25237,11 @@ msgstr ""
 
 #: churchit/cit_finances/doctype/cit_fund/cit_fund.py:188
 msgid "Negative Fund Balance"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Location'
+#: churchit/cit_operations/form_tour/location/location.json
+msgid "Nest this under a parent to build a campus → building → area tree."
 msgstr ""
 
 #: churchit/cit_finances/report/income_statement/income_statement.py:22
@@ -25027,6 +25845,11 @@ msgstr ""
 msgid "No status"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+#: churchit/cit_setup/form_tour/church_ai_settings/church_ai_settings.json
+msgid "No switch stops staff who paste church data into an AI tool, or AI in other apps and browser extensions. That's up to your church's own policy. On a site with Flow, the sections after the warnings choose the records that go only to local or zero retention models, suggestions on new requests and a check of the models."
+msgstr ""
+
 #: churchit/ai/flow_models.py:18
 msgid "No training"
 msgstr ""
@@ -25610,6 +26433,11 @@ msgstr ""
 msgid "On file now: {0}"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Expense'
+#: churchit/cit_finances/form_tour/expense/expense.json
+msgid "On submit, this comes out of the Expense Type's fund and lowers its balance.<br><br><b>Enter the Amount to continue.</b>"
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "On the <b>Registration</b> tab of the Event:"
@@ -25660,6 +26488,11 @@ msgstr ""
 msgid "On the Support tab, record the <b>Support Amount</b>, the <b>Support Frequency</b>, the <b>Support Start Date</b> and the <b>Support End Date</b>. The end date can't be before the start date. After the Support End Date, the bulletin no longer picks the missionary as the Missionary of the Week, but the website still shows them until you set the status to Inactive."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Missionary'
+#: churchit/cit_missions/form_tour/missionary/missionary.json
+msgid "On the Support tab: the amount the church gives each period. Pair it with Support Frequency. With an amount set, Auto-create Expenses makes a draft Expense each period for staff to review."
+msgstr ""
+
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:211
 msgid "On this site, turning AI on starts Flow, Frappe's AI agents, at once. People with the Flow User role, and System Managers, can chat with AI agents in the desk. A chat works with the person's own permissions and sends what it reads to the AI model that a System Manager added in Flow. Each Flow trigger that is on can start chats, and those chats approve their own changes."
 msgstr ""
@@ -25667,6 +26500,11 @@ msgstr ""
 #. Paragraph text in the Manual: Prayers Workspace
 #: churchit/cit_prayers/workspace/manual:_prayers/manual:_prayers.json:3
 msgid "Once a request is Answered, Archived, Closed, not approved or past its End Date, members other than the person who asked can't open it or pray for it, even from a link in an old email."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Bulletin'
+#: churchit/cit_communications/form_tour/bulletin/bulletin.json
+msgid "Once the list is filled, edit it freely. If you add a request marked private, it won't save, since those are never printed."
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -25727,6 +26565,11 @@ msgstr ""
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_event_schedule/cit_event_schedule.json:5
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Budget'
+#: churchit/cit_finances/form_tour/budget/budget.json
+msgid "One line per Expense Type, with what you plan to spend. <b>Add All Expense Types</b> in the grid menu starts you from the full list. Actuals are matched to a line by Expense Type, so a type you leave out isn't tracked. A parent type already includes its children, so budgeting both counts that spending twice.<br><br><b>Add at least one line to continue.</b>"
 msgstr ""
 
 #. Description of a DocType
@@ -25791,9 +26634,24 @@ msgstr ""
 msgid "One row per gift. Leave Person blank for anonymous cash. Split a check across funds with one row per fund."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Counseling Case'
+#: churchit/cit_ministries/form_tour/counseling_case/counseling_case.json
+msgid "One row per meeting, with its notes. This is the confidential heart of the record; keep the Summary above it to what a colleague may safely read."
+msgstr ""
+
+#. Description of a step in the Form Tour 'About Us Settings'
+#: churchit/cit_website/form_tour/about_us_settings/about_us_settings.json
+msgid "One row per year or milestone. If the table is empty, the section is left out of the page entirely, so there's no harm in skipping it."
+msgstr ""
+
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_follow_up_action_run/cit_follow_up_action_run.json:5
 msgid "One run of a follow-up workflow action on a card. It's kept so that the action never runs twice for the same event."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+#: churchit/cit_ministries/form_tour/event_sign_up/event_sign_up.json
+msgid "One sign-up per person per event. When a Church User saves, their own Person record is always used, so only a manager can sign others up."
 msgstr ""
 
 #. Description of a DocType
@@ -25804,6 +26662,11 @@ msgstr ""
 #. Description of a DocType
 #: churchit/cit_communications/doctype/cit_slide/cit_slide.json:4
 msgid "One slide of a song's words, with an optional background picture."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+#: churchit/cit_website/form_tour/contact_us_settings/contact_us_settings.json
+msgid "One subject per line. The visitor picks one, so you can tell a prayer request from a booking question. A new site has a list of church subjects."
 msgstr ""
 
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:155
@@ -25898,6 +26761,11 @@ msgstr ""
 #. Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:572
 msgid "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members can't see them on their Personal Details page."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Counseling Case'
+#: churchit/cit_ministries/form_tour/counseling_case/counseling_case.json
+msgid "Only Church Pastoral Care, Church Manager and System Manager users can open a counseling case. Other staff and members can't read it unless a manager shares it with them. Name the counselor so the users who can open the case know who leads it."
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.py:50
@@ -26078,6 +26946,11 @@ msgstr ""
 
 #: churchit/public/js/setup_wizard.js:144
 msgid "Only applies while Missions is ticked on the Your Church step."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+#: churchit/cit_operations/form_tour/meeting_minutes/meeting_minutes.json
+msgid "Only audio files will save here, so a PDF of the agenda can't end up in this field by accident. A player appears below it once the record is saved."
 msgstr ""
 
 #. Label of the private_model_doctypes (Table MultiSelect) field in DocType
@@ -26509,6 +27382,21 @@ msgstr ""
 msgid "Operations Manual"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Fund'
+#: churchit/cit_finances/form_tour/fund/fund.json
+msgid "Optional window for time-bound funds (e.g. a one-year building drive). Leave blank for a permanent fund."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "Optional. Link the Event the room is for, so the event and its room aren't tracked in two unconnected places."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Fund'
+#: churchit/cit_finances/form_tour/fund/fund.json
+msgid "Optional. Set a target and the Goal Progress bar fills as the Balance grows. It's useful for building or missions campaigns."
+msgstr ""
+
 #. Description of the 'Repeat Until' (Date) field in DocType 'Cit Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:446
 msgid "Optional. Stop auto-creating new occurrences after this date."
@@ -26643,6 +27531,16 @@ msgstr ""
 msgid "Outcome"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Outgoing Port"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Outgoing Server"
+msgstr ""
+
 #: churchit/cit_people/doctype/cit_person/cit_person.py:94
 #, python-brace-format
 msgid "Outgoing email is not configured. Set up a default {0} first."
@@ -26710,6 +27608,11 @@ msgstr ""
 msgid "Page Numbers"
 msgstr ""
 
+#. Title of a step in the Form Tour 'About Us Settings'
+#: churchit/cit_website/form_tour/about_us_settings/about_us_settings.json
+msgid "Page Title"
+msgstr ""
+
 #: churchit/cit_ministries/page/check_in/check_in.js:751
 msgid "Page parents"
 msgstr ""
@@ -26767,6 +27670,11 @@ msgstr ""
 msgid "Parent Task"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Sermon'
+#: churchit/cit_study/form_tour/sermon/sermon.json
+msgid "Part of a Series"
+msgstr ""
+
 #: churchit/templates/includes/footer/footer.html:14
 #, python-brace-format
 msgid "Part of the church but no login yet? Ask {0}the church office{1} to invite you."
@@ -26782,6 +27690,11 @@ msgstr ""
 
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:111
 msgid "Passed"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Password"
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -26888,6 +27801,11 @@ msgstr ""
 #. Label of the gateways (Table) field in DocType 'Cit Giving Settings'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:64
 msgid "Payment Gateways"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Giving Settings'
+#: churchit/cit_finances/form_tour/giving_settings/giving_settings.json
+msgid "Payment Methods"
 msgstr ""
 
 #. Label of the payment_reference (Data) field in DocType 'Cit Expense'
@@ -27581,8 +28499,18 @@ msgstr ""
 msgid "Pick another translation, or try again."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "Pick bookable equipment for this booking. To book only equipment, leave Room empty. Equipment that another booking holds at the same time is refused."
+msgstr ""
+
 #: frontend/src/pages/groups/GroupsPage.vue:57
 msgid "Pick one of the groups below, or ask a leader to add you."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Prayer Request'
+#: churchit/cit_prayers/form_tour/prayer_request/prayer_request.json
+msgid "Pick the Person this request is for, or leave it blank for a general request. To pray for another kind of record, such as a Missionary, change Prayer For Type first."
 msgstr ""
 
 #: churchit/public/js/website_settings.js:133
@@ -27610,6 +28538,11 @@ msgstr ""
 
 #: churchit/cit_people/page/rolodex/rolodex.js:667
 msgid "Picked in the list"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Vendor'
+#: churchit/cit_finances/form_tour/vendor/vendor.json
+msgid "Picking this vendor on an Expense fills the type in for you, so a recurring bill is categorized the same way every month and the budget reports line up."
 msgstr ""
 
 #. Label of the pickup_section (Section Break) field in DocType 'Cit Event
@@ -27805,6 +28738,21 @@ msgstr ""
 msgid "Podcast"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Port"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Port for the incoming server. Common values: <strong>993</strong> for IMAP+SSL, <strong>995</strong> for POP3+SSL, <strong>143</strong> for plain IMAP. If unsure, try 993."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Port for the outgoing server. Common values: <strong>587</strong> with TLS (most common), <strong>465</strong> with SSL, <strong>25</strong> plain (rarely allowed). If unsure, try 587."
+msgstr ""
+
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:534
 msgid "Portal"
@@ -27888,6 +28836,11 @@ msgstr ""
 #: churchit/cit_people/report/person_positions_ending_this_month/person_positions_ending_this_month.js:18
 #: churchit/cit_people/sidebar/people/people.json:834
 msgid "Positions Ending"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Bulletin Settings'
+#: churchit/cit_communications/form_tour/bulletin_settings/bulletin_settings.json
+msgid "Positions print in the order you list them here, and a position nobody holds on the bulletin's date is left out rather than printed empty."
 msgstr ""
 
 #: churchit/cit_people/report/people_data_quality/people_data_quality.py:24
@@ -28183,6 +29136,11 @@ msgstr ""
 msgid "Presentation History"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Sermon'
+#: churchit/cit_study/form_tour/sermon/sermon.json
+msgid "Presentation Slides"
+msgstr ""
+
 #. Label of the presented_by (Link) field in DocType 'Cit Sermon Presentation'
 #: churchit/cit_study/doctype/cit_sermon_presentation/cit_sermon_presentation.json:29
 msgid "Presented By"
@@ -28401,6 +29359,16 @@ msgstr ""
 msgid "Printed at the foot of the front cover, in the church's default translation."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Sermon Handout'
+#: churchit/cit_study/form_tour/sermon_handout/sermon_handout.json
+msgid "Printed at the top of the handout. A handout made from a sermon takes the sermon's title, which is usually what you want.<br><br><b>Enter a Title to continue.</b>"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Website Settings'
+#: churchit/cit_website/form_tour/website_settings/website_settings.json
+msgid "Printed in the middle of the footer's top row, between the church name and its phone and address. Footer Items below adds the row of links under it."
+msgstr ""
+
 #. Description of the 'Website' (Data) field in DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:141
 msgid "Printed on the cover of the Church Directory."
@@ -28534,6 +29502,11 @@ msgstr ""
 msgid "Private: only the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Prayer Request'
+#: churchit/cit_prayers/form_tour/prayer_request/prayer_request.json
+msgid "Private: only the requester and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
+msgstr ""
+
 #. Description of the 'Visibility' (Select) field in DocType 'Cit Prayer
 #. Request'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:83
@@ -28618,6 +29591,11 @@ msgstr ""
 msgid "Public Key"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Group'
+#: churchit/cit_people/form_tour/group/group.json
+msgid "Public groups can be shown in the member portal; combine with Show in Portal to let members find and join."
+msgstr ""
+
 #. Label of the publish (Check) field in DocType 'Cit Belief'
 #. Label of the publish (Check) field in DocType 'Cit Church'
 #. Label of the publish (Check) field in DocType 'Cit Event'
@@ -28643,6 +29621,11 @@ msgstr ""
 msgid "Publish to Website"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Ministry'
+#: churchit/cit_ministries/form_tour/ministry/ministry.json
+msgid "Publish to list this ministry on the public website with its mission statement."
+msgstr ""
+
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 #: churchit/cit_ministries/doctype/cit_event/cit_event_list.js:12
 #: churchit/cit_ministries/report/ministries/ministries.js:22
@@ -28659,6 +29642,11 @@ msgstr ""
 
 #: churchit/cit_study/ai.py:183
 msgid "Published sermons of the series"
+msgstr ""
+
+#. Title of a step in the Form Tour 'About Us Settings'
+#: churchit/cit_website/form_tour/about_us_settings/about_us_settings.json
+msgid "Publishing the Page"
 msgstr ""
 
 #. Label of the purpose (Link) field in DocType 'Cit Communication Consent'
@@ -28828,12 +29816,22 @@ msgstr ""
 msgid "Read Card with AI"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Church AI Settings'
+#: churchit/cit_setup/form_tour/church_ai_settings/church_ai_settings.json
+msgid "Read Each Warning"
+msgstr ""
+
 #: frontend/src/pages/faith/Bible.vue:8
 msgid "Read a chapter in the church's translations"
 msgstr ""
 
 #: frontend/src/pages/care/CommunityPrayerPage.vue:93
 msgid "Read and comment"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church AI Settings'
+#: churchit/cit_setup/form_tour/church_ai_settings/church_ai_settings.json
+msgid "Read each warning before you decide. They cover what an AI app can see and change, where a hosted AI sends data, how guests' text can steer the AI, who can connect an app and what happens if you turn AI off."
 msgstr ""
 
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:163
@@ -29051,6 +30049,11 @@ msgstr ""
 msgid "Record this gift as an Expense now?"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "Record who attended here. Attendance Total updates automatically and feeds the ministry attendance charts."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "Record who came on the <b>Attendance</b> tab. Add a row for each person with an attendance type, or click <b>Add Multiple</b> under the table to add many people at once, for example from a sign-in sheet. Check-ins and sign-ups add their own rows. A person can be on only one row."
@@ -29099,6 +30102,11 @@ msgstr ""
 #. Label of the records_tab (Tab Break) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:900
 msgid "Records"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Visitation Log'
+#: churchit/cit_people/form_tour/visitation_log/visitation_log.json
+msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr ""
 
 #. Description of the 'Task Items' (Table) field in DocType 'Cit Task'
@@ -29682,9 +30690,19 @@ msgstr ""
 msgid "Requested On"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Background Check'
+#: churchit/cit_people/form_tour/background_check/background_check.json
+msgid "Requested and Pending both mean <i>not yet cleared</i>. Before someone works with children, only Cleared is a pass. Cleared, Not Cleared and Expired each need a Completed On date before the record will save."
+msgstr ""
+
 #: churchit/cit_prayers/print_format/prayer_list/prayer_list.json:24
 #, python-brace-format
 msgid "Requested by {0}"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Care Request'
+#: churchit/cit_people/form_tour/care_request/care_request.json
+msgid "Requested, Triaged, In Progress, then Resolved or Closed. Write the Resolution Notes before resolving: whoever takes the next request reads them first."
 msgstr ""
 
 #. Label of the requestor (Link) field in DocType 'Cit Alms Request'
@@ -29982,6 +31000,11 @@ msgstr ""
 msgid "Room"
 msgstr ""
 
+#. Title of the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "Room Booking"
+msgstr ""
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 #: churchit/cit_operations/onboarding_step/room_booking/room_booking.json:20
@@ -30255,6 +31278,11 @@ msgstr ""
 msgid "Row {0}: {1} of {2}"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Fund'
+#: churchit/cit_finances/form_tour/fund/fund.json
+msgid "Running Ledger"
+msgstr ""
+
 #. Option for the 'Channel' (Select) field in DocType 'Cit Communication
 #. Consent'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:62
@@ -30417,6 +31445,11 @@ msgstr ""
 msgid "Say what the need is."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "Say what the room is for, such as 'Youth group' (required)."
+msgstr ""
+
 #: churchit/ai/writing.py:185
 msgid "Say what to write, the tone or the language."
 msgstr ""
@@ -30495,6 +31528,11 @@ msgstr ""
 msgid "Scripture"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Belief'
+#: churchit/cit_foundations/form_tour/belief/belief.json
+msgid "Scripture Support"
+msgstr ""
+
 #: frontend/src/pages/care/DirectoryPage.vue:26
 msgid "Search by name"
 msgstr ""
@@ -30550,10 +31588,20 @@ msgstr ""
 msgid "Sections switched on in each new Bulletin. Each Bulletin can still switch its own sections on or off."
 msgstr ""
 
+#. Title of a step in the Form Tour 'Missionary'
+#: churchit/cit_missions/form_tour/missionary/missionary.json
+msgid "Security"
+msgstr ""
+
 #. Label of the security_code (Data) field in DocType 'Cit Event Check-In'
 #: churchit/cit_ministries/doctype/cit_event_check_in/cit_event_check_in.json:195
 #: churchit/cit_ministries/page/check_in/check_in.js:909
 msgid "Security Code"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Check-In Settings'
+#: churchit/cit_ministries/form_tour/check_in_settings/check_in_settings.json
+msgid "Security Codes"
 msgstr ""
 
 #: churchit/www/ministry-team-response.html:25
@@ -30803,6 +31851,11 @@ msgstr ""
 msgid "Sensitive"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Bulletin Settings'
+#: churchit/cit_communications/form_tour/bulletin_settings/bulletin_settings.json
+msgid "Sensitive Missionaries"
+msgstr ""
+
 #. Description of the 'Field Location' (Geolocation) field in DocType 'Cit
 #. Missionary'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:83
@@ -30841,6 +31894,11 @@ msgstr ""
 msgid "Series"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Sermon Series'
+#: churchit/cit_study/form_tour/sermon_series/sermon_series.json
+msgid "Series Art"
+msgstr ""
+
 #: churchit/public/js/ai_writing.js:248
 msgid "Series Description"
 msgstr ""
@@ -30867,6 +31925,11 @@ msgstr ""
 #. Label of the sermon_date (Date) field in DocType 'Cit Sermon'
 #: churchit/cit_study/doctype/cit_sermon/cit_sermon.json:94
 msgid "Sermon Date"
+msgstr ""
+
+#. Title of the Form Tour 'Sermon Handout'
+#: churchit/cit_study/form_tour/sermon_handout/sermon_handout.json
+msgid "Sermon Handout"
 msgstr ""
 
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
@@ -30952,6 +32015,11 @@ msgstr ""
 msgid "Serves where it is unsafe to be named. Never shown on the website."
 msgstr ""
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Service"
+msgstr ""
+
 #. Label of the service_plan_tab (Tab Break) field in DocType 'Cit Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:653
 msgid "Service Plan"
@@ -31008,6 +32076,16 @@ msgstr ""
 
 #: churchit/cit_people/doctype/cit_group/cit_group.js:32
 msgid "Set Up Meetings"
+msgstr ""
+
+#. Title of the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Set Up Your Email Domain"
+msgstr ""
+
+#. Title of the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Set Up an Email Account"
 msgstr ""
 
 #. Description of the 'Person' (Link) field in DocType 'Cit Online Donation'
@@ -31308,6 +32386,11 @@ msgstr ""
 msgid "Shared by the whole household. A phone or email for one person goes on that Person."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Family'
+#: churchit/cit_people/form_tour/family/family.json
+msgid "Shared household addresses; the primary one appears in the Church Directory report, and the one marked as the mailing address is used for labels and statements."
+msgstr ""
+
 #. Label of the is_shared (Check) field in DocType 'Cit Fund'
 #. Label of the is_shared (Check) field in DocType 'Cit Vendor'
 #. Label of the is_shared (Check) field in DocType 'Cit Belief'
@@ -31447,6 +32530,11 @@ msgstr ""
 msgid "Show in Portal"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Ministry'
+#: churchit/cit_ministries/form_tour/ministry/ministry.json
+msgid "Show on Website"
+msgstr ""
+
 #. Label of the cards_section (Section Break) field in DocType 'Cit Contact
 #. Verification'
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:111
@@ -31531,6 +32619,11 @@ msgstr ""
 #. Description of the 'Image' (Attach Image) field in DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:280
 msgid "Shown on the bulletin, the directory cover, the podcast feed and the Locations page. For the logo in the website menu bar, set Brand Image in Website Settings."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+#: churchit/cit_website/form_tour/contact_us_settings/contact_us_settings.json
+msgid "Shown on the contact page and in the footer of every public page, so it is worth filling in even if you would rather people wrote."
 msgstr ""
 
 #. Description of the 'Thank You Message' (Small Text) field in DocType 'Cit
@@ -31994,6 +33087,11 @@ msgstr ""
 msgid "Song"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "Song Details"
+msgstr ""
+
 #. Name of a report
 #. Label of a Sidebar Item
 #: churchit/cit_ministries/report/song_usage/song_usage.json:21
@@ -32051,6 +33149,11 @@ msgstr ""
 #. Option for the 'Status' (Select) field in DocType 'Cit Connection Card'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:161
 msgid "Spam"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Sermon'
+#: churchit/cit_study/form_tour/sermon/sermon.json
+msgid "Speaker"
 msgstr ""
 
 #. Group in Cit Fund's connections
@@ -32322,6 +33425,11 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Group'
+#: churchit/cit_people/form_tour/group/group.json
+msgid "Status (Active or Inactive) controls whether the group appears in active lists."
+msgstr ""
+
 #. Label of the status_changed_on (Date) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:518
 msgid "Status Changed On"
@@ -32329,6 +33437,11 @@ msgstr ""
 
 #: churchit/public/js/people_actions.js:285
 msgid "Status becomes Inactive and Inactive Since today. Anyone already Inactive keeps their reason."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Prayer Request'
+#: churchit/cit_prayers/form_tour/prayer_request/prayer_request.json
+msgid "Status helps track the number of answered/active requests. Active ones show to those allowed to pray.<br><br><b>Set the Status to continue.</b>"
 msgstr ""
 
 #. Description of a DocType
@@ -32425,6 +33538,11 @@ msgstr ""
 msgid "Streamed"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "Streamed and Recorded"
+msgstr ""
+
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:180
 msgid "Street"
 msgstr ""
@@ -32457,6 +33575,11 @@ msgstr ""
 msgid "Study with AI"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Church Task'
+#: churchit/cit_operations/form_tour/church_task/church_task.json
+msgid "Sub-Tasks"
+msgstr ""
+
 #. Label of the subject (Data) field in DocType 'Cit Email'
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:302
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:178
@@ -32465,6 +33588,11 @@ msgstr ""
 #: frontend/src/pages/groups/MessageSheet.vue:26
 #: frontend/src/pages/groups/MessageSheet.vue:27
 msgid "Subject"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Contact Us Settings'
+#: churchit/cit_website/form_tour/contact_us_settings/contact_us_settings.json
+msgid "Subject Options"
 msgstr ""
 
 #: churchit/cit_finances/doctype/cit_expense/cit_expense_list.js:20
@@ -32651,6 +33779,11 @@ msgstr ""
 msgid "Support Frequency '{0}' is not supported for auto-creating expenses."
 msgstr ""
 
+#. Title of a step in the Form Tour 'Missionary'
+#: churchit/cit_missions/form_tour/missionary/missionary.json
+msgid "Support Pledge"
+msgstr ""
+
 #. Label of the support_start_date (Date) field in DocType 'Cit Missionary'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:248
 msgid "Support Start Date"
@@ -32796,6 +33929,11 @@ msgstr ""
 msgid "Tag Formats by Kind"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Prayer'
+#: churchit/cit_prayers/form_tour/prayer/prayer.json
+msgid "Tag the prayer with topics to group and report on what the congregation is praying about."
+msgstr ""
+
 #. Label of the allow_connected_sites (Check) field in DocType 'Cit People
 #. Settings'
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:126
@@ -32848,6 +33986,11 @@ msgstr ""
 #. Label of a shortcut in the Operations Workspace
 #: churchit/cit_operations/workspace/operations/operations.json:70
 msgid "Tasks Board"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Task'
+#: churchit/cit_operations/form_tour/church_task/church_task.json
+msgid "Tasks move from Open to Assigned, In Progress and Completed. The task list hides Completed tasks.<br><br><b>Set a Status to continue.</b>"
 msgstr ""
 
 #. Message shown when a Dashboard Chart has no data
@@ -33391,6 +34534,11 @@ msgstr ""
 msgid "The AI wrote no summary."
 msgstr ""
 
+#. Description of a step in the Form Tour 'About Us Settings'
+#: churchit/cit_website/form_tour/about_us_settings/about_us_settings.json
+msgid "The About Us page is on after you install the app, and the website menu links to it. Ticking this box takes the page down, so remove its item from the website menu too."
+msgstr ""
+
 #. Description of the Onboarding Step 'Set up your About Us page'
 #: churchit/cit_website/onboarding_step/about_us_settings/about_us_settings.json:5
 msgid "The About Us page tells visitors about your church. Set the page title, introduction, history, and leadership sections to reflect your congregation's story and mission."
@@ -33451,6 +34599,11 @@ msgstr ""
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
 msgstr ""
 
+#. Title of a step in the Form Tour 'Care Assignment'
+#: churchit/cit_people/form_tour/care_assignment/care_assignment.json
+msgid "The Caregiver"
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "The Check-In Station is the quickest way to check people in as they arrive. Open it from the sidebar, or from <b>Actions</b>, then <b>Check-In Station</b>, on an Event. Church Check-In volunteers use it."
@@ -33497,6 +34650,11 @@ msgstr ""
 msgid "The Contact page is switched off."
 msgstr ""
 
+#. Title of a step in the Form Tour 'Counseling Case'
+#: churchit/cit_ministries/form_tour/counseling_case/counseling_case.json
+msgid "The Counselor"
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "The Email Templates Group Attendance Reminder, Group Message, Group Join Request and Group Join Decision hold the text of these emails."
@@ -33515,6 +34673,16 @@ msgstr ""
 
 #: churchit/cit_ministries/doctype/cit_event/cit_event.py:88
 msgid "The End Time cannot be before the Start Time on the same day."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Bulletin'
+#: churchit/cit_communications/form_tour/bulletin/bulletin.json
+msgid "The Event"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+#: churchit/cit_ministries/form_tour/event_sign_up/event_sign_up.json
+msgid "The Event must have <b>Allow Sign-Ups</b> ticked, or the sign-up won't save.<br><br><b>Pick an Event to continue.</b>"
 msgstr ""
 
 #: churchit/cit_finances/doctype/cit_expense/cit_expense.py:75
@@ -33665,9 +34833,19 @@ msgstr ""
 msgid "The People module is the heart of Churchit: it keeps every person and family your church knows, from the first-time visitor to the longtime member. Use it to keep contact details up to date, organize small groups, welcome and follow up visitors, care for people in need, and print the church directory."
 msgstr ""
 
+#. Title of a step in the Form Tour 'Budget'
+#: churchit/cit_finances/form_tour/budget/budget.json
+msgid "The Period"
+msgstr ""
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "The Person list also has <b>Email</b> and <b>Email Household Adults</b> in its actions. These open your own mail app with the people in BCC, but they don't check consent, add an unsubscribe link or keep a copy on the Person. For church news, use a Church Email."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Sermon'
+#: churchit/cit_study/form_tour/sermon/sermon.json
+msgid "The Person who prepared the sermon. You can filter the sermon list by this person."
 msgstr ""
 
 #. Description of the 'Texts From Type' (Link) field in DocType 'Cit Phone
@@ -33695,6 +34873,16 @@ msgstr ""
 msgid "The Primary Contact must be one of the Family Members."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Check-In Settings'
+#: churchit/cit_ministries/form_tour/check_in_settings/check_in_settings.json
+msgid "The Print Format used to make the tags. It must be an Event Check-In format, HTML here and raw ZPL in the field beside it. Anything else won't save."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Background Check'
+#: churchit/cit_people/form_tour/background_check/background_check.json
+msgid "The Provider's Report"
+msgstr ""
+
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.py:21
 msgid "The Restricted Person cannot be the child."
 msgstr ""
@@ -33702,6 +34890,11 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "The Rolodex is the quickest way to look someone up and get in touch, on a computer or a phone. Every person has a card, sorted by last name, except people who have died. Church Staff, Church People Editor and Church Manager users can open it from the sidebar, the workspace, or the <b>Rolodex</b> button on the People and Families lists."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "The Room"
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -33717,6 +34910,11 @@ msgstr ""
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "The Songs list is your church's song library. Each song keeps its words as slides, its arrangements with chord charts, its rehearsal media and its copyright details. You add songs to the Schedule of an event to plan a service, show the words on a screen, and count the uses for your CCLI report."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Belief'
+#: churchit/cit_foundations/form_tour/belief/belief.json
+msgid "The Statement"
 msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
@@ -33773,9 +34971,19 @@ msgstr ""
 msgid "The address shown in the directory and on profile cards."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "The address the church sends from, e.g. <code>office@gracechurch.org</code>. Use a mailbox you can sign in to.<br><br><b>Enter an Email Address to continue.</b>"
+msgstr ""
+
 #. Description of the 'Primary' (Check) field in DocType 'Cit Email Address'
 #: churchit/cit_people/doctype/cit_email_address/cit_email_address.json:42
 msgid "The address used when the church emails this record."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Missionary Agency'
+#: churchit/cit_missions/form_tour/missionary_agency/missionary_agency.json
+msgid "The agency's site, shown on the public missions webpage when a linked missionary is published."
 msgstr ""
 
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Alms Request'
@@ -33818,6 +35026,11 @@ msgstr ""
 
 #: churchit/ai/exposure.py:220
 msgid "The app chose this name. Revoke it by deleting its tokens."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Website Settings'
+#: churchit/cit_website/form_tour/website_settings/website_settings.json
+msgid "The app installs a theme named <b>Churchit</b> and selects it here. Switching to Standard drops the church styling, so change it only if you have built your own theme."
 msgstr ""
 
 #. Description of the 'From Connected Site' (Link) field in DocType 'Cit
@@ -34062,6 +35275,11 @@ msgstr ""
 msgid "The churches that can get replies from this app."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Check-In Settings'
+#: churchit/cit_ministries/form_tour/check_in_settings/check_in_settings.json
+msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
+msgstr ""
+
 #: churchit/cit_finances/doctype/cit_online_donation/cit_online_donation.py:44
 msgid "The collection of this gift is cancelled, so you cannot change its person."
 msgstr ""
@@ -34112,9 +35330,19 @@ msgstr ""
 msgid "The daily job ends a position for someone the day they grow past this age."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church'
+#: churchit/cit_setup/form_tour/church/church.json
+msgid "The date the church was originally founded or established. It shows on the public website."
+msgstr ""
+
 #. Description of the 'Shared Date' (Date) field in DocType 'Cit Letter'
 #: churchit/cit_communications/doctype/cit_letter/cit_letter.json:64
 msgid "The date the letter was shared to the church."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+#: churchit/cit_operations/form_tour/meeting_minutes/meeting_minutes.json
+msgid "The date the meeting was held, not the date you are typing it up.<br><br><b>Set a Meeting Date to continue.</b>"
 msgstr ""
 
 #. Description of the 'Sermon Date' (Date) field in DocType 'Cit Sermon'
@@ -34195,6 +35423,11 @@ msgstr ""
 msgid "The email follows an instruction that was in its data."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church Email'
+#: churchit/cit_communications/form_tour/church_email/church_email.json
+msgid "The email itself. To send files with it, save it and attach them in the sidebar. Then pick Actions, Send Test Email to see it in your own inbox, and click Send when it's ready."
+msgstr ""
+
 #: churchit/ai/model_check.py:236
 #, python-brace-format
 msgid "The email leaves out {0}."
@@ -34218,6 +35451,11 @@ msgstr ""
 msgid "The event that you set up is the <b>template</b>. It's a rule rather than an event, so it doesn't show on the calendar, nobody checks in to it, and no report counts it. Churchit makes the occurrences from it. Each one is a normal Event that copies the template's schedule, team needs, associations, sign-up settings, discounts and attendance roster. Requested and Approved room bookings move to the new date too."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Family'
+#: churchit/cit_people/form_tour/family/family.json
+msgid "The family is named after this family member, and each member's relationship is to them. Choose one of the Family Members. If you change it, the family is renamed and the relationships are updated to match."
+msgstr ""
+
 #. Description of the 'Primary Contact' (Link) field in DocType 'Cit Family'
 #: churchit/cit_people/doctype/cit_family/cit_family.json:115
 msgid "The family member the family is named after. Every other member's relationship is to this person."
@@ -34228,6 +35466,11 @@ msgstr ""
 msgid "The family ticks who is coming, picks an event if there's more than one, and taps <b>Check In</b>. The tags print using the printer settings of the kiosk's church. If the household already has a pickup code today, the kiosk prints the name tags without a new pickup tag, so use the earlier one."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Family'
+#: churchit/cit_people/form_tour/family/family.json
+msgid "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. If the Primary Contact changes, so does the first name after the dash."
+msgstr ""
+
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "The feed holds the published events from one month ago to six months ahead, with their address, description and online meeting link. It covers the church that the page shows, but not its branch churches."
@@ -34236,6 +35479,11 @@ msgstr ""
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
 msgid "The feed lists every published sermon that has public audio. If a sermon has no audio of its own, the feed uses the recording of its newest presentation in Presentation History, along with that presentation's date. The feed's name, About, Image and Email come from the <a href=\"/desk/manual%3A-foundations\">Church</a>. If you have more than one church, each has its own feed, which also lists the sermons shared with all churches."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+#: churchit/cit_website/form_tour/contact_us_settings/contact_us_settings.json
+msgid "The few lines above the form. A new site has a neutral welcome. Replace it with your own, and say how soon someone will reply."
 msgstr ""
 
 #: churchit/ai/writing.py:189
@@ -34311,6 +35559,11 @@ msgstr ""
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "The form shows a colored note at the top that says whether the missionary is published, sensitive or both."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Belief'
+#: churchit/cit_foundations/form_tour/belief/belief.json
+msgid "The full doctrinal statement. This is the body shown on the public Beliefs webpage when published.<br><br><b>Write the Belief Statement to continue.</b>"
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -34394,6 +35647,11 @@ msgstr ""
 msgid "The guest agreed to get Church News by text message."
 msgstr ""
 
+#. Description of a step in the Form Tour 'About Us Settings'
+#: churchit/cit_website/form_tour/about_us_settings/about_us_settings.json
+msgid "The heading at the top of the About Us page. It starts as 'About Our Church'. You write the text below it."
+msgstr ""
+
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "The home page welcomes visitors and shows what's happening now. It's built from blocks, one after the other:"
@@ -34405,6 +35663,11 @@ msgstr ""
 
 #: churchit/portal/events.py:332
 msgid "The items are not valid."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+#: churchit/cit_ministries/form_tour/event_sign_up/event_sign_up.json
+msgid "The items offered here are the ones set up on the Event itself. Put what this person will bring in <b>My Quantity</b>. Quantity Needed shows the target and counts everyone's contributions, not just this row's."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -34420,6 +35683,11 @@ msgstr ""
 #. Description of the 'Default Key' (Select) field in DocType 'Cit Song'
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:112
 msgid "The key the team usually plays it in. Each arrangement can have its own key."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "The key the team usually plays the song in, with its tempo in beats per minute and its time signature. Each arrangement can have its own key."
 msgstr ""
 
 #. Description of the 'Answer Type' (Select) field in DocType 'Cit Question Set
@@ -34484,6 +35752,11 @@ msgstr ""
 msgid "The last day the discount applies."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Budget'
+#: churchit/cit_finances/form_tour/budget/budget.json
+msgid "The last day this budget covers (required). The budget starts on the start date."
+msgstr ""
+
 #: frontend/src/pages/groups/LeaderGroup.vue:30
 msgid "The last eight weeks"
 msgstr ""
@@ -34534,6 +35807,11 @@ msgstr ""
 #. Description of the 'Minimum Grade' (Select) field in DocType 'Cit Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:361
 msgid "The lowest school grade on the start date that may check in. If a limit is set, a person with no graduation year doesn't pass it."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "The lyrics on screen, one slide for each part of the song. Click <i>Present</i> to show them on a screen. <i>Actions</i>, <i>Make Slides from ChordPro</i> remakes them from an arrangement.<br><br><b>Add at least one slide to continue.</b>"
 msgstr ""
 
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
@@ -34651,6 +35929,56 @@ msgstr ""
 msgid "The name of one of the song's arrangements. Leave empty for all of them."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+#: churchit/cit_missions/form_tour/missionary_agency/missionary_agency.json
+msgid "The name of the agency that sends the missionaries (required)."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Fund'
+#: churchit/cit_finances/form_tour/fund/fund.json
+msgid "The name of the fund, such as 'General' or 'Building' (required)."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Ministry'
+#: churchit/cit_ministries/form_tour/ministry/ministry.json
+msgid "The name of the ministry, such as 'Children's Ministry' (required)."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Missionary'
+#: churchit/cit_missions/form_tour/missionary/missionary.json
+msgid "The name of the missionary, family or organization. It is required."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Location'
+#: churchit/cit_operations/form_tour/location/location.json
+msgid "The name of the place, such as 'Main Building' or 'Fellowship Hall' (required)."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Room'
+#: churchit/cit_operations/form_tour/room/room.json
+msgid "The name of the room, such as 'Fellowship Hall' (required)."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Sermon Series'
+#: churchit/cit_study/form_tour/sermon_series/sermon_series.json
+msgid "The name of the series, such as 'The Gospel of John'. It's required."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "The name of this event, such as 'Sunday Worship' (required)."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church'
+#: churchit/cit_setup/form_tour/church/church.json
+msgid "The name of your church, as people know it. A new site is named 'My Church', so change it to yours. It shows on the website, in letters and in reports."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Group'
+#: churchit/cit_people/form_tour/group/group.json
+msgid "The name shown in lists, pickers and Find a Group.<br><br><b>Enter a Name to continue.</b>"
+msgstr ""
+
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_check_in_tag_format/cit_check_in_tag_format.json:4
 msgid "The name tag formats for one kind of check-in, standing in for the formats above."
@@ -34712,6 +36040,11 @@ msgstr ""
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church'
+#: churchit/cit_setup/form_tour/church/church.json
+msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
+msgstr ""
+
 #. Description of the 'Envelope Number' (Data) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:565
 msgid "The number on this person's offering envelopes or bank references. It's unique in the church, and typing it in a gift's Person field finds the person."
@@ -34726,8 +36059,18 @@ msgstr ""
 msgid "The office has not answered yet. You will get a message when it does."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church'
+#: churchit/cit_setup/form_tour/church/church.json
+msgid "The official registered name of the church, if it's different from the common name. It shows in the header of each church card on the public Locations page and on the home page."
+msgstr ""
+
 #: frontend/src/pages/serving/CalendarLink.vue:87
 msgid "The old link stops working. Add the new link to your calendar again."
+msgstr ""
+
+#. Description of a step in the Form Tour 'About Us Settings'
+#: churchit/cit_website/form_tour/about_us_settings/about_us_settings.json
+msgid "The opening paragraphs a first-time visitor reads. Write it for someone who has never been to your church. The About Us page shows this text only when the Church record has no About text. To write your main introduction, open Foundations, then Churches, and fill in About."
 msgstr ""
 
 #. Description of the 'Schedule' (Table) field in DocType 'Cit Event'
@@ -34735,13 +36078,28 @@ msgstr ""
 msgid "The order of events for the church event."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin."
+msgstr ""
+
 #: churchit/cit_people/doctype/cit_possible_duplicate/cit_possible_duplicate.js:107
 msgid "The other person is merged into this one. Everything that names them moves to the person you keep, and their record is deleted. You cannot undo this."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "The outgoing server's port, from the same SMTP settings: usually <b>587</b> with <b>Use TLS</b> ticked, or <b>465</b> with <b>Use SSL</b> ticked. Tick only one of the two. When you save, the site signs in to the server to check the settings."
 msgstr ""
 
 #: churchit/public/js/website_settings.js:58
 #, python-brace-format
 msgid "The page <b>{0}</b> is no longer linked from the website menu, but it is still published and reachable at <code>/{1}</code>. Un-publish it?"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Website Settings'
+#: churchit/cit_website/form_tour/website_settings/website_settings.json
+msgid "The page a visitor sees first. Type its address without the first slash. The app sets it to 'home'. Only change it after you've built your own page to replace it."
 msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
@@ -34775,6 +36133,11 @@ msgstr ""
 #. Belief'
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.json:67
 msgid "The passages this belief rests on. Separate them with a semicolon."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "The password for this mailbox. Gmail, Google Workspace and Yahoo only accept an <strong>app password</strong>: turn on 2-step verification, then create one in your email account's security settings and paste it here. Microsoft 365 and Outlook.com don't accept a password from other apps at all, so set <b>Method</b> to OAuth and follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -34817,6 +36180,11 @@ msgstr ""
 #. Request'
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:34
 msgid "The person or family that would receive the alms."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Care Assignment'
+#: churchit/cit_people/form_tour/care_assignment/care_assignment.json
+msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
 msgstr ""
 
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
@@ -34878,6 +36246,11 @@ msgstr ""
 #. Check-In'
 #: churchit/cit_ministries/doctype/cit_event_check_in/cit_event_check_in.json:191
 msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -34959,6 +36332,11 @@ msgstr ""
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "The recommended list is: Alms Request, Authorized Pickup, Background Check, Care Assignment, Care Request, Collection, Connection Card, Connection Card Photo, Counseling Case, Giving Import, Giving Statement, Meeting Minutes, Member Transfer, Online Donation, Person Note, Pickup Restriction, Pledge, Prayer, Prayer Request and Visitation Log."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Vendor'
+#: churchit/cit_finances/form_tour/vendor/vendor.json
+msgid "The record is named after it, so use the name that appears on the invoices.<br><br><b>Enter a Vendor Name to continue.</b>"
 msgstr ""
 
 #. Description of the 'Shared From' (Dynamic Link) field in DocType 'Cit Email
@@ -35091,6 +36469,16 @@ msgstr ""
 msgid "The site key of a connected site cannot change."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Website Settings'
+#: churchit/cit_website/form_tour/website_settings/website_settings.json
+msgid "The small icon browsers show on a tab and in bookmarks. When a member installs the site on their phone, the icons come with the app, not from here."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "The song's number in CCLI SongSelect, listed in the Song Usage report. Leave blank for a public-domain or original song."
+msgstr ""
+
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:75
 msgid "The song's number in CCLI SongSelect."
@@ -35144,6 +36532,11 @@ msgstr ""
 msgid "The system this record was imported from."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church Task'
+#: churchit/cit_operations/form_tour/church_task/church_task.json
+msgid "The task list puts the soonest due first, and each person assigned gets a reminder before it is due."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "The team sees the key A, the arrangement and the MP3 on the Serving page of the member portal, and the worship leader prints the chord chart in A from the desk. During the service, the song's slides show on the screen."
@@ -35167,6 +36560,21 @@ msgstr ""
 msgid "The third column at the top of the Details tab shows the person's family and marriage."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "The time the event starts. It's required unless the event lasts all day."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Sermon'
+#: churchit/cit_study/form_tour/sermon/sermon.json
+msgid "The title of the sermon. It is required."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "The title of the song. It is required."
+msgstr ""
+
 #. Description of the 'Pledged Amount' (Currency) field in DocType 'Cit Pledge'
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:61
 msgid "The total amount promised for the whole campaign."
@@ -35186,6 +36594,16 @@ msgstr ""
 #. Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:175
 msgid "The translation used for verses printed on bulletins and slides, and the one the Bible reader opens first. Branch churches without their own use this one."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Bible Translation'
+#: churchit/cit_study/form_tour/bible_translation/bible_translation.json
+msgid "The translation's full name, such as English Standard Version.<br><br><b>Enter the Translation to continue.</b>"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "The type of gathering (Service, Class, Meeting…), which is used to filter the attendance and giving reports.<br><br><b>Select an Event Type to continue.</b>"
 msgstr ""
 
 #: churchit/patches/v2_0/finish_rename_to_cit.py:69
@@ -35224,6 +36642,11 @@ msgstr ""
 msgid "The website menu is the <b>Top Bar Items</b> table in <b>Website Settings</b>, on the <b>Navbar</b> tab. Some pages, such as Announcements (/announcements) and Watch Live (/live), aren't in the menu at first. To add one:"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Website Settings'
+#: churchit/cit_website/form_tour/website_settings/website_settings.json
+msgid "The website menu. It starts with the pages that the app ships: Home, Beliefs, Sermons, Missions, Ministries, Calendar, About, Contact and Give. After that it's yours, and nothing changes it for you. If you remove a link, its page stays published, so when you save, the app asks if you want to unpublish it."
+msgstr ""
+
 #: churchit/public/js/setup_wizard.js:15
 msgid "The website, letters and emails show these details. Change them later on the Church form."
 msgstr ""
@@ -35239,6 +36662,11 @@ msgstr ""
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Giving Import'
 #: churchit/cit_finances/doctype/cit_giving_import/cit_giving_import.json:38
 msgid "The whole amount the giver paid."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Bulletin Settings'
+#: churchit/cit_communications/form_tour/bulletin_settings/bulletin_settings.json
+msgid "The window opens the day <i>after</i> this bulletin's own event, so the service the bulletin is for never lists itself as upcoming."
 msgstr ""
 
 #. Description of the 'Printed' (Check) field in DocType 'Cit Event Schedule'
@@ -35296,6 +36724,11 @@ msgstr ""
 #: churchit/ai/switch.py:277
 #, python-brace-format
 msgid "The {0} report lists every connection."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Website Settings'
+#: churchit/cit_website/form_tour/website_settings/website_settings.json
+msgid "Theme"
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -35815,6 +37248,11 @@ msgstr ""
 msgid "This notification ships with the app, so you cannot turn it on or change it here. To use it, click the ... menu, then Duplicate. Tick Enabled on the copy and save it."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Bulletin'
+#: churchit/cit_communications/form_tour/bulletin/bulletin.json
+msgid "This only controls the portal. You can still print an unpublished bulletin or make a PDF of it, but members can't download it themselves."
+msgstr ""
+
 #: churchit/cit_website/ai.py:140
 msgid "This page has no content to translate."
 msgstr ""
@@ -36099,6 +37537,21 @@ msgstr ""
 msgid "Tick <b>Show in Portal</b> to share the bulletin with your members. Once they sign in, they'll see it on the <b>Bulletins</b> page of the member portal, and the newest one shows on their home page. They can read it in the browser or download the PDF. Members see only their own church's bulletins, and a visitor who opens a bulletin link goes to the login page first."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "Tick All Day if the event has no set time. Otherwise set the start and end time."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Location'
+#: churchit/cit_operations/form_tour/location/location.json
+msgid "Tick Is Group to make this a container (e.g. a campus or building) that holds other Locations. Leave off for an actual place."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Task'
+#: churchit/cit_operations/form_tour/church_task/church_task.json
+msgid "Tick Is Group to make this a parent (a project) that holds nested tasks, then add children under it."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "Tick Is a Business on each vendor that is a company, shop or organization, because the name of a vendor who is a person is never sent. If a vendor's name or email matches a person in your directory, the vendor counts as a person even with Is a Business ticked. You won't see Suggest Type on an expense made for a missionary, because the Missionary sets its type."
@@ -36111,6 +37564,16 @@ msgstr ""
 #: churchit/cit_people/print_format/contact_verification_cards/contact_verification_cards.json:1
 #: churchit/templates/print_formats/contact_verification_cards.html:55
 msgid "Tick Right or Wrong on each line, and write the correct one on the line. Fill in anything that is blank."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Missionary'
+#: churchit/cit_missions/form_tour/missionary/missionary.json
+msgid "Tick Sensitive for a missionary in a closed country. It keeps them off the public website and the missions map, even when Publish is ticked, and out of bulletins unless Bulletin Settings includes sensitive missionaries."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "Tick Streamed if the service went out live, and Recorded if it was recorded. The Song Usage report counts these uses of each song for your CCLI report."
 msgstr ""
 
 #: churchit/cit_people/report/people_data_quality/people_data_quality.js:60
@@ -36141,6 +37604,16 @@ msgstr ""
 msgid "Tick the children this person is collecting."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Room'
+#: churchit/cit_operations/form_tour/room/room.json
+msgid "Tick this if an approver must approve each booking. Then add users to <b>Approvers</b>. Each needs the Church Staff or Church Manager role. Leave Approvers empty to let the Church Managers of the church approve. Approvers get a ToDo for each request, and only an approver can block a time."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "Tick this if other groups can use the room at the same time. Two bookings that both have this ticked don't clash."
+msgstr ""
+
 #. Description of the 'Needs Background Check' (Check) field in DocType 'Cit
 #. Ministry Team Position'
 #: churchit/cit_ministries/doctype/cit_ministry_team_position/cit_ministry_team_position.json:58
@@ -36155,6 +37628,11 @@ msgstr ""
 #. Description of the 'Texts' (Check) field in DocType 'Cit Phone Number'
 #: churchit/cit_people/doctype/cit_phone_number/cit_phone_number.json:60
 msgid "Tick this if the number can get texts, and untick it for a landline. A new number takes this from its Phone Type."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Visitation Log'
+#: churchit/cit_people/form_tour/visitation_log/visitation_log.json
+msgid "Tick this if the person needs another visit or call, then click <b>Schedule Follow Up</b> to book it as a new visit."
 msgstr ""
 
 #. Description of the 'Is a Business' (Check) field in DocType 'Cit Vendor'
@@ -36173,16 +37651,61 @@ msgstr ""
 msgid "Tick this if your church already has a website. A new site starts with it ticked. Visitors who aren't signed in then see only the login page. Members can still sign in to the member portal, but the pages about the church, and any of your Web Pages that aren't Members Only, are hidden from them too. Untick it to open the website."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Tick this on the church's main account. The site sends church emails, notifications and invitations from it whenever no other account is chosen."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Tick this only if the site should read the mail that arrives in this mailbox, such as replies and bounce reports. Its server settings then show on the <b>Incoming</b> tab. If you only want to send email, leave it off."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Song'
+#: churchit/cit_ministries/form_tour/song/song.json
+msgid "Tick this only if the words and the music are free of copyright. Visitors who aren't signed in can see the slides of a public-domain song in a presentation, and no other song."
+msgstr ""
+
 #. Description of the 'Text Another Number When the Primary Cannot Get Texts'
 #. (Check) field in DocType 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:192
 msgid "Tick this so that when a person's primary phone can't get texts, the text goes to their first number that can. If it's not ticked, that person gets no texts."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Tick this so the site can send email through this account. The server settings then show on the <b>Outgoing</b> tab.<br><br><b>Tick Enable Outgoing to continue.</b>"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Room'
+#: churchit/cit_operations/form_tour/room/room.json
+msgid "Tick this to allow Room Bookings for the room. If a room isn't bookable, bookings are refused."
+msgstr ""
+
 #. Description of the 'Keep This Church Away From AI' (Check) field in DocType
 #. 'Cit Church'
 #: churchit/cit_foundations/doctype/cit_church/cit_church.json:201
 msgid "Tick this to keep this church away from Churchit's own AI features: Brief Me, Draft Note, Explain, Draft with AI, the study helpers, action items and suggestions on new requests. They then send no record of this church or its people, and staff who work only for churches that keep away no longer see their buttons. Flow chats, the Church Office agent and AI apps that connect over MCP still work on every church with each user's own permissions, so keep MCP off in System Settings while a church keeps away from AI."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Asset'
+#: churchit/cit_operations/form_tour/church_asset/church_asset.json
+msgid "Tick this to let people book this asset in a Room Booking, with or without a room."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Fund'
+#: churchit/cit_finances/form_tour/fund/fund.json
+msgid "Tick this to let the public /give webpage collect gifts toward this fund. Funds left unchecked stay internal-only."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "Tick this to send a booking that clashes to the approvers as a Conflict. A clash with a blocked time is always refused."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Fund'
+#: churchit/cit_finances/form_tour/fund/fund.json
+msgid "Tick this to start new donations and expense types with this fund. Only one fund can be the default for this church."
 msgstr ""
 
 #. Description of the 'Needs Background Check' (Check) field in DocType 'Cit
@@ -36212,6 +37735,11 @@ msgstr ""
 msgid "Tick {0} to turn AI on."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Event Sign-Up'
+#: churchit/cit_ministries/form_tour/event_sign_up/event_sign_up.json
+msgid "Ticked, this adds a Signed-Up row to the Event's own attendance table. Unticking it takes the row back out. Attendance is never kept in two places."
+msgstr ""
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "Ticking <b>Share With Church</b> doesn't publish a letter, and no web page shows letters. It only puts the letter on the <b>Letters To Be Shared</b> report (in the sidebar and on the workspace), which lists the letters still waiting to be shared. Once you've shared one, fill in its <b>Shared Date</b> and it leaves the report. Private letters are never on it. <b>Missionary Letters</b> and <b>Person Letters</b> (in the Letters folder) list every letter."
@@ -36221,6 +37749,21 @@ msgstr ""
 #. Phone Type'
 #: churchit/cit_people/doctype/cit_phone_type/cit_phone_type.json:13
 msgid "Ticks Texts on a new number of this type, or on a number changed to it. Untick it for types such as a landline."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Collection'
+#: churchit/cit_finances/form_tour/collection/collection.json
+msgid "Tie the collection to an Event (e.g. Sunday service) to roll giving up by event in the giving and attendance reports."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Room'
+#: churchit/cit_operations/form_tour/room/room.json
+msgid "Tie the room to a Location so bookings and assets roll up by building or campus."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Ministry'
+#: churchit/cit_ministries/form_tour/ministry/ministry.json
+msgid "Tie to a Group"
 msgstr ""
 
 #: frontend/src/pages/household/components/CheckInPass.vue:73
@@ -36254,6 +37797,16 @@ msgstr ""
 
 #: churchit/cit_ministries/report/song_usage/song_usage.py:25
 msgid "Times Used"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Church Manager'
+#: churchit/cit_setup/form_tour/church_manager/church_manager.json
+msgid "Timezone"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "Timing"
 msgstr ""
 
 #. Label of the title (Data) field in DocType 'Cit Bulletin'
@@ -36621,6 +38174,11 @@ msgstr ""
 msgid "To the Pastor and Congregation:"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+#: churchit/cit_setup/form_tour/church_ai_settings/church_ai_settings.json
+msgid "To turn AI on, tick this and the acknowledgment that shows below it, then save. On a site with many churches, only a System Manager or a Church Manager of every church can turn it on. Turning AI off closes MCP, but connected apps keep their tokens until you revoke them."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "To turn AI on:"
@@ -36657,6 +38215,11 @@ msgstr ""
 #. Label of the topic_type (Link) field in DocType 'Cit Prayer Topic'
 #: churchit/cit_prayers/doctype/cit_prayer_topic/cit_prayer_topic.json:24
 msgid "Topic Type"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Prayer'
+#: churchit/cit_prayers/form_tour/prayer/prayer.json
+msgid "Topics"
 msgstr ""
 
 #. Label of the total (Currency) field in DocType 'Cit Collection Fund Total'
@@ -36709,6 +38272,11 @@ msgstr ""
 #. Collection'
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:147
 msgid "Totals"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "Track Attendance"
 msgstr ""
 
 #. Description of the Onboarding Step 'Prayer Requests'
@@ -36860,6 +38428,11 @@ msgstr ""
 msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."
+msgstr ""
+
 #. Label of the acknowledged_on (Datetime) field in DocType 'Cit AI Settings'
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:85
 msgid "Turned On"
@@ -36917,6 +38490,11 @@ msgstr ""
 #. Description of a DocType
 #: churchit/cit_setup/doctype/cit_website_page_switch/cit_website_page_switch.json:4
 msgid "Turns one shipped website page on or off."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Giving Settings'
+#: churchit/cit_finances/form_tour/giving_settings/giving_settings.json
+msgid "Turns the giving form on the public /give webpage on or off. When it's off, visitors see an 'unavailable' notice instead. Online giving needs the Payments app, so it's off until a System Manager installs it."
 msgstr ""
 
 #. Paragraph text in the Manual: Missions Workspace
@@ -37024,6 +38602,11 @@ msgstr ""
 msgid "Type of Attendance"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Background Check'
+#: churchit/cit_people/form_tour/background_check/background_check.json
+msgid "Type of Check"
+msgstr ""
+
 #. Label of the type (Data) field in DocType 'Cit Event Type'
 #: churchit/cit_ministries/doctype/cit_event_type/cit_event_type.json:29
 msgid "Type of Event"
@@ -37034,8 +38617,18 @@ msgstr ""
 msgid "Type of Payment"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Visitation Log'
+#: churchit/cit_people/form_tour/visitation_log/visitation_log.json
+msgid "Type of Visit"
+msgstr ""
+
 #: frontend/src/pages/faith/TypePractice.vue:46
 msgid "Type the first letter of each word"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Belief'
+#: churchit/cit_foundations/form_tour/belief/belief.json
+msgid "Type the passages this belief rests on, such as Romans 3:23; Ephesians 2:8-9. They show beneath the statement on the website."
 msgstr ""
 
 #: frontend/src/pages/faith/Memorize.vue:444
@@ -37119,6 +38712,11 @@ msgstr ""
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.json:227
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:113
 msgid "Unpaid"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Belief'
+#: churchit/cit_foundations/form_tour/belief/belief.json
+msgid "Unpublished beliefs stay internal. Tick to show this on the public Beliefs webpage."
 msgstr ""
 
 #: churchit/cit_communications/doctype/cit_email/cit_email.js:59
@@ -37328,6 +38926,11 @@ msgstr ""
 msgid "Urgent prayer request open"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Prayer Request'
+#: churchit/cit_prayers/form_tour/prayer_request/prayer_request.json
+msgid "Urgent requests are surfaced at the top of prayer lists and notifications."
+msgstr ""
+
 #: churchit/public/js/ai_actions.js:105 churchit/public/js/ai_writing.js:253
 msgid "Use"
 msgstr ""
@@ -37346,10 +38949,25 @@ msgstr ""
 msgid "Use Category"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Use IMAP"
+msgstr ""
+
 #. Description of the 'Cards' (Section Break) field in DocType 'Cit Contact
 #. Verification'
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:96
 msgid "Use Print to print the cards. When one comes back, click Record Returned Card or Scan Card."
+msgstr ""
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Use SSL"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+#: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
+msgid "Use TLS"
 msgstr ""
 
 #: churchit/public/js/ai_people.js:271
@@ -37435,6 +39053,11 @@ msgstr ""
 #. Group in Cit Question Set's connections
 #: churchit/cit_setup/doctype/cit_question_set/cit_question_set.json:145
 msgid "Used By"
+msgstr ""
+
+#. Description of a step in the Form Tour 'Room'
+#: churchit/cit_operations/form_tour/room/room.json
+msgid "Used to flag over-capacity bookings."
 msgstr ""
 
 #. Label of the user (Link) field in DocType 'Cit Push Subscription'
@@ -37594,6 +39217,11 @@ msgstr ""
 msgid "Visit Type"
 msgstr ""
 
+#. Description of a step in the Form Tour 'Visitation Log'
+#: churchit/cit_people/form_tour/visitation_log/visitation_log.json
+msgid "Visit Type groups visits (Hospital, Home, Phone…) for pastoral-care reports.<br><br><b>Select a Visit Type to continue.</b>"
+msgstr ""
+
 #. Label of a Sidebar Item
 #: churchit/cit_people/sidebar/people/people.json:1209
 msgid "Visit Types"
@@ -37688,6 +39316,11 @@ msgstr ""
 #: churchit/cit_ministries/print_format/volunteer_name_tag/volunteer_name_tag.json:1
 #: churchit/templates/print_formats/volunteer_name_tag.html:25
 msgid "Volunteer"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Church Event'
+#: churchit/cit_ministries/form_tour/church_event/church_event.json
+msgid "Volunteer Sign-Ups"
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -38055,6 +39688,21 @@ msgstr ""
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers can read it. AI never changes the request; a person decides."
 msgstr ""
 
+#. Title of a step in the Form Tour 'Care Request'
+#: churchit/cit_people/form_tour/care_request/care_request.json
+msgid "What Is Needed"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Church AI Settings'
+#: churchit/cit_setup/form_tour/church_ai_settings/church_ai_settings.json
+msgid "What No Switch Stops"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Event Sign-Up'
+#: churchit/cit_ministries/form_tour/event_sign_up/event_sign_up.json
+msgid "What They Are Bringing"
+msgstr ""
+
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:5
 msgid "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up."
@@ -38091,6 +39739,11 @@ msgstr ""
 #. 'Cit People Settings'
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:82
 msgid "What people added from now on share until they change it. People already on file keep their own choice."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Email'
+#: churchit/cit_communications/form_tour/church_email/church_email.json
+msgid "What people see in their inbox, so keep it short and clear.<br><br><b>Enter a Subject to continue.</b>"
 msgstr ""
 
 #: churchit/public/js/ai_writing.js:443
@@ -38297,6 +39950,21 @@ msgstr ""
 msgid "When AI is turned on, you can open a pair and click <b>View</b>, then <b>Explain Match</b>, to read in a few sentences why the two may be one person and which value of each field to keep. AI never merges people."
 msgstr ""
 
+#. Title of a step in the Form Tour 'Care Assignment'
+#: churchit/cit_people/form_tour/care_assignment/care_assignment.json
+msgid "When It Ends"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Care Assignment'
+#: churchit/cit_people/form_tour/care_assignment/care_assignment.json
+msgid "When It Starts"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Collection'
+#: churchit/cit_finances/form_tour/collection/collection.json
+msgid "When It Was Received"
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "When a System Manager approves a member's Personal Data Deletion Request, Churchit removes the data in the same way."
@@ -38424,6 +40092,16 @@ msgstr ""
 #. Description of the 'Status Changed On' (Date) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:515
 msgid "When the Status last changed, from the record's history."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Room Booking'
+#: churchit/cit_operations/form_tour/room_booking/room_booking.json
+msgid "When the booking ends. It is required."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Asset'
+#: churchit/cit_operations/form_tour/church_asset/church_asset.json
+msgid "When the church obtained the asset. Useful for depreciation and insurance records."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -38588,6 +40266,21 @@ msgstr ""
 msgid "When:"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Contact Us Settings'
+#: churchit/cit_website/form_tour/contact_us_settings/contact_us_settings.json
+msgid "Where Enquiries Go"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Room'
+#: churchit/cit_operations/form_tour/room/room.json
+msgid "Where It Is"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Church Asset'
+#: churchit/cit_operations/form_tour/church_asset/church_asset.json
+msgid "Where It Lives"
+msgstr ""
+
 #. Description of a DocType
 #: churchit/cit_missions/doctype/cit_missionary_status/cit_missionary_status.json:5
 msgid "Where a missionary stands with the church: Active, Pending, Inactive, or a status the church adds. Inactive missionaries are left out of the Church Directory and the bulletin's Missionary of the Week."
@@ -38678,6 +40371,11 @@ msgstr ""
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+#: churchit/cit_communications/form_tour/bulletin_settings/bulletin_settings.json
+msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
+msgstr ""
+
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.json:58
@@ -38705,6 +40403,16 @@ msgstr ""
 msgid "Who Can Use It"
 msgstr ""
 
+#. Title of a step in the Form Tour 'Bulletin Settings'
+#: churchit/cit_communications/form_tour/bulletin_settings/bulletin_settings.json
+msgid "Who Is Celebrated"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Event Sign-Up'
+#: churchit/cit_ministries/form_tour/event_sign_up/event_sign_up.json
+msgid "Who Is Signing Up"
+msgstr ""
+
 #. Label of the section_break_household (Section Break) field in DocType 'Cit
 #. Connection Card'
 #. Label of a field in the connection-card Web Form
@@ -38712,6 +40420,26 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.js:81
 #: churchit/cit_people/web_form/connection_card/connection_card.json:90
 msgid "Who Is With You?"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Prayer Request'
+#: churchit/cit_prayers/form_tour/prayer_request/prayer_request.json
+msgid "Who It Is For"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Prayer'
+#: churchit/cit_prayers/form_tour/prayer/prayer.json
+msgid "Who Prayed"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Visitation Log'
+#: churchit/cit_people/form_tour/visitation_log/visitation_log.json
+msgid "Who Visited"
+msgstr ""
+
+#. Title of a step in the Form Tour 'Expense'
+#: churchit/cit_finances/form_tour/expense/expense.json
+msgid "Who Was Paid"
 msgstr ""
 
 #. Label of the present (Data) field in DocType 'Cit Discipline Step'
@@ -38742,6 +40470,11 @@ msgstr ""
 #. Line'
 #: churchit/cit_finances/doctype/cit_giving_statement_line/cit_giving_statement_line.json:29
 msgid "Who gave, which differs from the statement recipient on a household statement."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Church Email'
+#: churchit/cit_communications/form_tour/church_email/church_email.json
+msgid "Who gets it. Active People is everyone whose Status is Active. Active Members is only those whose Membership is Member. Group sends it to the members of one Group, Smart List to the people on a saved list, and Chosen People to the people you pick. People who have died, and anyone who doesn't allow the Purpose, are always left out."
 msgstr ""
 
 #. Description of the 'Assign To' (Link) field in DocType 'Cit Follow-up Step'
@@ -38782,6 +40515,11 @@ msgstr ""
 #. Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:582
 msgid "Who to call in an emergency, for someone with no household adult in Churchit, such as a visiting child."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+#: churchit/cit_operations/form_tour/meeting_minutes/meeting_minutes.json
+msgid "Who was present. Record them here rather than in the minutes text, so attendance can be checked without anyone reading the minutes."
 msgstr ""
 
 #. Option for the 'Visibility' (Select) field in DocType 'Cit Prayer Request'
@@ -39030,6 +40768,11 @@ msgstr ""
 
 #: frontend/src/pages/care/PrayerRequestSheet.vue:167
 msgid "Write the request."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Prayer Request'
+#: churchit/cit_prayers/form_tour/prayer_request/prayer_request.json
+msgid "Write what to pray for. It's required, except for the Unspoken and Salvation types."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -39421,6 +41164,11 @@ msgstr ""
 msgid "You may not read {0}."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Church Manager'
+#: churchit/cit_setup/form_tour/church_manager/church_manager.json
+msgid "You may want to update the timezone if it doesn't match what you would expect."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "You must fill in <b>Gift ID</b>, <b>Date</b>, <b>Amount</b>, <b>Fund</b> and <b>Payment Type</b>."
@@ -39683,6 +41431,11 @@ msgstr ""
 msgid "Your login is not linked to anyone in the church directory. Please ask the church office."
 msgstr ""
 
+#. Description of a step in the Form Tour 'Website Settings'
+#: churchit/cit_website/form_tour/website_settings/website_settings.json
+msgid "Your logo, shown at the left of the website menu. A transparent PNG works best. The menu sets its own height for the logo."
+msgstr ""
+
 #: churchit/www/contact.html:44
 msgid "Your message"
 msgstr ""
@@ -39713,6 +41466,11 @@ msgstr ""
 msgid "Your own"
 msgstr ""
 
+#. Description of a step in the Form Tour 'About Us Settings'
+#: churchit/cit_website/form_tour/about_us_settings/about_us_settings.json
+msgid "Your pastors, elders and staff, each with a photo and a short bio. These rows are typed here rather than pulled from Person records, so a leader's page entry is yours to word."
+msgstr ""
+
 #. Success message of the Module Onboarding 'People'
 #: churchit/cit_people/module_onboarding/people/people.json:45
 msgid "Your people, families, and groups are taking shape."
@@ -39740,6 +41498,11 @@ msgstr ""
 #. Success message of the Module Onboarding 'Prayers'
 #: churchit/cit_prayers/module_onboarding/prayers/prayers.json:30
 msgid "Your prayer ministry is ready."
+msgstr ""
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+#: churchit/cit_setup/form_tour/email_account_setup/email_account_setup.json
+msgid "Your provider's outgoing (SMTP) server, e.g. <code>smtp.gmail.com</code>. Picking a <b>Service</b> fills this in. Otherwise, search your provider's help pages for \"SMTP settings\", or look in the settings of an email app that already sends from this address. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for."
 msgstr ""
 
 #: churchit/www/register.html:148

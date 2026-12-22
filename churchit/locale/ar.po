@@ -6328,6 +6328,10 @@ msgstr "يسجّل فحص الخلفية تدقيقًا خضع له شخص، ل�
 msgid "A Belief is one statement of what your church believes, such as \"Salvation by grace through faith\", with the Bible passages it rests on. Published beliefs make up the <b>Beliefs</b> page of your website."
 msgstr "المعتقد هو بيان واحد مما تؤمن به كنيستك، مثل \"الخلاص بالنعمة بالإيمان\"، مع النصوص الكتابية التي يقوم عليها. تشكل المعتقدات المنشورة صفحة <b>المعتقدات</b> في موقعك الإلكتروني."
 
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "A Bible Reference printed on the cover. The church's own key verse is separate, and prints inside when Church Verse is switched on below."
+msgstr "مرجع الكتاب المقدس يُطبع على الغلاف. أما الآية الرئيسية للكنيسة فهي منفصلة، وتُطبع في الداخل عند تفعيل آية الكنيسة أدناه."
+
 #. Description of the Onboarding Step 'Bible Translations'
 msgid "A Bible Translation holds the text that references are read in: the Bible reader, bulletin verses, sermon slides and Bible Memory all use it. A free translation such as the BSB or KJV downloads its own text. For any other, such as the NIV, you need to import the text from a copy your church is licensed to use."
 msgstr "تحتفظ ترجمة الكتاب المقدس بالنص الذي تُقرأ به المراجع: قارئ الكتاب المقدس وآيات النشرة وشرائح العظة وحفظ الكتاب المقدس كلها تستخدمه. الترجمة المجانية مثل BSB أو KJV تنزّل نصها بنفسها. أما أي ترجمة أخرى مثل NIV فيُستورد نصها من نسخة مرخّص لكنيستك استخدامها."
@@ -6594,6 +6598,10 @@ msgstr "يستطيع مدير النظام إضافة حقول الكنيسة ا
 msgid "A Tithely ChMS (Breeze) people export, for Data Import. Its fields are the export's columns, so the file maps as it is. No records are kept here: each row adds or updates a Person, their Family and their Address."
 msgstr "تصدير أشخاص من Tithely ChMS (Breeze)، لاستيراد البيانات. حقوله هي أعمدة التصدير، فيُربط الملف كما هو. لا يحتفظ بسجلات: كل صف يضيف أو يحدّث شخصًا وعائلته وعنوانه."
 
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "A User Import reads its text from here: a CSV file with the columns book, chapter, verse and text. For a free translation, this fills in by itself after the download."
+msgstr "يقرأ «استيراد المستخدم» نصه من هنا: ملف CSV بالأعمدة book وchapter وverse وtext. للترجمة المجانية، يمتلئ هذا من تلقاء نفسه بعد التنزيل."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "A Vendor is a company or person that the church pays, such as the electric company or a plumber."
 msgstr "المستفيد شركة أو شخص تدفع له الكنيسة، مثل شركة الكهرباء أو السباك."
@@ -6639,6 +6647,14 @@ msgstr "قاعة أو مرفق قابل للحجز (القاعة الرئيسي�
 
 msgid "A booking from this page can last up to one day. Ask the church office for a longer one."
 msgstr "يمكن أن يستمر الحجز من هذه الصفحة يومًا واحدًا على الأكثر. اطلب من مكتب الكنيسة حجزًا أطول."
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "A budget covers one date range and is named after it. Overlapping budgets are allowed but warn on save: the budget reports show one budget at a time, so spending would be split between them.<br><br><b>Set a Start Date to continue.</b>"
+msgstr "تغطي الميزانية فترة زمنية واحدة وتُسمى باسمها. يُسمح بالميزانيات المتداخلة لكنها تُظهر تحذيرًا عند الحفظ: تقارير الميزانية تعرض ميزانية واحدة في كل مرة، فيتوزع الإنفاق بينها.<br><br><b>حدد تاريخ البدء للمتابعة.</b>"
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "A bulletin belongs to one Event, and picking it does most of the work: the section switches come from Bulletin Settings, the Order of Worship is the event's own schedule, this week's missionary is chosen, and the open prayer requests are pulled in.<br><br><b>Pick an Event to continue.</b>"
+msgstr "تخص كل نشرة فعالية واحدة، واختيارها ينجز معظم العمل: تُؤخذ مفاتيح الأقسام من «إعدادات النشرة»، ويكون ترتيب العبادة هو برنامج الفعالية نفسها، ويُختار مرسَل هذا الأسبوع، وتُسحب طلبات الصلاة المفتوحة.<br><br><b>اختر فعالية للمتابعة.</b>"
 
 #. Description of the 'Triggers' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
@@ -6753,6 +6769,10 @@ msgstr "لا يمكن أن يسبق تاريخ الوفاة تاريخ المي�
 msgid "A death date cannot be in the future."
 msgstr "لا يمكن أن يكون تاريخ الوفاة في المستقبل."
 
+#. Description of a step in the Form Tour 'Church'
+msgid "A description of the church, shown in the About section of the public home page and on the About Us page. Write your own text here."
+msgstr "وصف للكنيسة، يظهر في قسم «نبذة» في الصفحة الرئيسية العامة وفي صفحة «من نحن». اكتب نصك الخاص هنا."
+
 msgid "A details link changes only the person it was sent to."
 msgstr "رابط البيانات يغيّر الشخص الذي أُرسل إليه فقط."
 
@@ -6783,6 +6803,18 @@ msgstr "مخطط بفراغات لعظة يتابعه المستمعون، يُ�
 #. Description of the 'Handout' (Link) field in DocType 'Cit Sermon'
 msgid "A fill-in-the-blank outline printed as the sermon notes insert of a Bulletin. To start one from the notes, use Actions, Create Handout."
 msgstr "مخطط بفراغات يُطبع كورقة ملاحظات العظة المرفقة بالنشرة. لإنشاء مخطط من الملاحظات، استخدم الإجراءات ثم إنشاء مخطط."
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "A first name is required. A job name such as 'Office' or 'Pastor' is fine."
+msgstr "الاسم الأول مطلوب. يصلح اسم وظيفة مثل 'المكتب' أو 'القس'."
+
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"A first name is the only required (*) field.\n"
+"Let's give this person one."
+msgstr ""
+"الاسم الأول هو الحقل المطلوب (*) الوحيد.\n"
+"لنعطِ هذا الشخص اسمًا أولًا."
 
 #. Description of a DocType
 msgid "A follow-up process: the steps a person moves through, and who handles each one. Cards can start on it automatically."
@@ -6904,6 +6936,10 @@ msgstr "تحت كل مربع، سطر يقول هل الذكاء الاصطنا�
 msgid "A link to the media, such as a recording on another site."
 msgstr "رابط إلى الوسائط، مثل تسجيل على موقع آخر."
 
+#. Description of a step in the Form Tour 'Vendor'
+msgid "A linked Address record rather than free text, so the same address can be reused and corrected in one place."
+msgstr "سجل «عنوان» مرتبط بدلًا من نص حر، حتى يمكن إعادة استخدام العنوان نفسه وتصحيحه في مكان واحد."
+
 #. Paragraph text in the Help Workspace
 msgid "A list remembers the filters and the sort you last used on it. The number next to <b>Filters</b> at the top of the list shows how many filters are on. Click the x next to it to clear them. If you open a list from a shortcut with a count, or from a link on another page, that puts its filter on the list too."
 msgstr "تتذكر القائمة التصفية والفرز اللذين استخدمتهما آخر مرة فيها. يعرض الرقم بجانب <b>التصفيات</b> في أعلى القائمة كم تصفية مفعّلة. انقر على x بجانبه لمسحها. والاختصار الذي فيه عدد، أو الرابط من صفحة أخرى، يضع أيضًا تصفيته على القائمة."
@@ -6913,6 +6949,10 @@ msgstr "نموذج الذكاء الاصطناعي المحلي على حاسو�
 
 msgid "A local model can take several minutes."
 msgstr "قد يستغرق النموذج المحلي عدة دقائق."
+
+#. Description of a step in the Form Tour 'Church'
+msgid "A logo or photo of your church. It shows in the bulletin, the directory and on the website."
+msgstr "شعار أو صورة لكنيستك. يظهر في النشرة والدليل وفي الموقع الإلكتروني."
 
 #. Description of the 'Previous Last Name' (Data) field in DocType 'Cit Person'
 msgid "A maiden name or other earlier last name. You can search for the person by it."
@@ -7281,14 +7321,58 @@ msgstr "مجموعة من البطاقات الورقية تطلب من الأش
 msgid "A shared fund names no church, so the gift keeps the church it was given to."
 msgstr "الصندوق المشترك لا يسمي كنيسة، لذا تحتفظ العطية بالكنيسة التي أُعطيت لها."
 
+#. Description of a step in the Form Tour 'Church'
+msgid "A short abbreviation for the church name (e.g. \"GCC\" for Grace Community Church). It's used in reports and other places where space is limited."
+msgstr "اختصار قصير لاسم الكنيسة (مثل \"GCC\" لكنيسة Grace Community Church). يُستخدم في التقارير والأماكن التي تضيق فيها المساحة."
+
 #. Description of the 'About' (Text Editor) field in DocType 'Cit Church'
 msgid "A short description of the church, shown on the About Us web page."
 msgstr "وصف قصير للكنيسة. تعرضه صفحة من نحن على الإنترنت."
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "A short heading for this belief, such as 'The Bible' (required)."
+msgstr "عنوان قصير لهذا المعتقد، مثل «الكتاب المقدس» (مطلوب)."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "A short label for this account, e.g. <em>Office</em>, <em>Pastor Inbox</em>, or <em>Giving</em>. It's what you'll see in lists and selectors, and it doesn't need to match the email address."
+msgstr "تسمية قصيرة لهذا الحساب، مثل <em>المكتب</em> أو <em>بريد القس</em> أو <em>العطاء</em>. هي ما ستراه في القوائم وأدوات الاختيار، ولا يلزم أن تطابق عنوان البريد الإلكتروني."
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "A short name for the meeting, such as 'Elder Board, March' (required)."
+msgstr "اسم قصير للاجتماع، مثل «مجلس الشيوخ، مارس» (مطلوب)."
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "A short name for the task. It is required."
+msgstr "اسم قصير للمهمة. مطلوب."
+
+#. Description of a step in the Form Tour 'Expense'
+msgid "A short name for this expense, such as 'Roof repair' (required)."
+msgstr "اسم قصير لهذا المصروف، مثل «إصلاح السقف» (مطلوب)."
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "A short name for this item, such as 'Sound mixer' (required)."
+msgstr "اسم قصير لهذا الغرض، مثل «خلاط الصوت» (مطلوب)."
 
 #. Description of the 'Abbreviation' (Data) field in DocType 'Cit Bible
 #. Translation'
 msgid "A short name such as BSB or ESV. It names the translation throughout the app."
 msgstr "اسم قصير مثل BSB أو ESV. يُسمّي الترجمة في كل أجزاء التطبيق."
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "A short name such as ESV. The app names the translation by it everywhere.<br><br><b>Enter the Abbreviation to continue.</b>"
+msgstr "اسم قصير مثل ESV. يسمي التطبيق الترجمة به في كل مكان.<br><br><b>أدخل الاختصار للمتابعة.</b>"
+
+#. Description of a step in the Form Tour 'Church'
+msgid ""
+"A short statement of the church's purpose or calling.\n"
+"It appears under the welcome on the public home page."
+msgstr ""
+"بيان قصير لهدف الكنيسة أو دعوتها.\n"
+"يظهر تحت عبارة الترحيب في الصفحة الرئيسية العامة."
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "A short title that tells others what to pray for. It's required."
+msgstr "عنوان قصير يخبر الآخرين بما يصلون من أجله. مطلوب."
 
 #. Description of a DocType
 msgid "A sign-up record indicating a person's intent to attend a church event."
@@ -7488,6 +7572,10 @@ msgstr "الذكاء الاصطناعي متوقف في هذا الموقع. ي�
 msgid "AI is off until a Church Manager or a System Manager turns it on, and your church can leave it off. Read what an AI app can see, change and send before you decide."
 msgstr "الذكاء الاصطناعي متوقف إلى أن يفعّله مدير الكنيسة أو مدير النظام، ويمكن لكنيستك أن تتركه متوقفًا. اقرأ ما يستطيع تطبيق الذكاء الاصطناعي رؤيته وتغييره وإرساله قبل أن تقرر."
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "AI is off until a Church Manager or a System Manager turns it on, and your church can leave it off. This summary and the warnings below say what an AI app can see, change and send."
+msgstr "الذكاء الاصطناعي متوقف إلى أن يشغّله مدير الكنيسة أو مدير النظام، ويمكن لكنيستك تركه متوقفًا. يوضح هذا الملخص والتحذيرات أدناه ما يستطيع تطبيق الذكاء الاصطناعي رؤيته وتغييره وإرساله."
+
 msgid "AI is reading the photo. A local model can take several minutes."
 msgstr "الذكاء الاصطناعي يقرأ الصورة. قد يستغرق النموذج المحلي عدة دقائق."
 
@@ -7589,6 +7677,10 @@ msgstr "مقبول"
 msgid "Account"
 msgstr "الحساب"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Account Name"
+msgstr "اسم الحساب"
+
 #. Label of a Sidebar Item
 msgid "Accounting"
 msgstr "المحاسبة"
@@ -7599,6 +7691,10 @@ msgstr "المحاسبة"
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "نص الإقرار"
+
+#. Title of a step in the Form Tour 'Church Asset'
+msgid "Acquired"
+msgstr "تاريخ الاقتناء"
 
 #. Label of the acquisition_date (Date) field in DocType 'Cit Asset'
 msgid "Acquisition Date"
@@ -7657,6 +7753,10 @@ msgstr "عضو نشط"
 msgid "Active Members"
 msgstr "الأعضاء النشطون"
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Active Members keeps visitors and former members out of the birthday and anniversary lists. <b>Days From Event Date</b> beside it sets how long a window each covers."
+msgstr "خيار «الأعضاء النشطون» يُبقي الزوار والأعضاء السابقين خارج قوائم أعياد الميلاد وذكرى الزواج. ويحدد <b>أيام من تاريخ الفعالية</b> بجانبه المدة التي تغطيها كل فترة."
+
 msgid "Active Only"
 msgstr "النشطون فقط"
 
@@ -7667,6 +7767,10 @@ msgstr "الأشخاص النشطون"
 #. Description of the 'Send To' (Select) field in DocType 'Cit Email'
 msgid "Active People is everyone whose Status is Active, while Active Members is only those whose Membership is Member. People who have died, and anyone who doesn't allow the Purpose, are always left out."
 msgstr "الأشخاص النشطون هم كل من حالته نشط. الأعضاء النشطون هم فقط من عضويته عضو. ويُستبعد دائمًا المتوفون، وكل من لا يسمح بالغرض."
+
+#. Title of a step in the Form Tour 'Fund'
+msgid "Active Period"
+msgstr "فترة النشاط"
 
 #. Name of a report
 #. Label of a Sidebar Item
@@ -7684,6 +7788,14 @@ msgstr "طلبات الصلاة النشطة حسب النوع"
 
 msgid "Active Tokens"
 msgstr "الرموز النشطة"
+
+#. Description of a step in the Form Tour 'Person'
+msgid "Active is for everyone who still takes part in the church. When someone leaves, set it to Inactive and give the reason. A Death life event sets it for you."
+msgstr "«نشط» لكل من لا يزال يشارك في الكنيسة. عندما يغادر أحد، اجعل الحالة «غير نشط» واذكر السبب. ويضبط الحدث الحياتي للوفاة ذلك عنك."
+
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Active or Inactive"
+msgstr "نشط أو غير نشط"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Active prayer requests appear here by type."
@@ -7809,6 +7921,16 @@ msgstr "إضافة ملف"
 msgid "Add a file and the members of the group can open it."
 msgstr "أضف ملفًا ليستطيع أعضاء المجموعة فتحه."
 
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Add a last name.\n"
+"You'll need it if you want to create a family from this person.\n"
+"After you save, the full name shows as the title of the form."
+msgstr ""
+"أضف اسم العائلة.\n"
+"ستحتاج إليه إذا أردت إنشاء عائلة من هذا الشخص.\n"
+"بعد الحفظ، يظهر الاسم الكامل عنوانًا للنموذج."
+
 msgid "Add a mobile number to your user, or a phone to your Person, to get a test text."
 msgstr "أضف رقم جوال إلى مستخدمك، أو هاتفًا إلى شخصك، لتحصل على رسالة نصية تجريبية."
 
@@ -7839,6 +7961,10 @@ msgstr "أضف صورة متى استطعت. يعرضها الموقع الإل�
 #. Check-In Settings'
 msgid "Add a row for a church whose station prints somewhere else. Fields left blank in a row use the settings above."
 msgstr "أضف صفًا لكنيسة تطبع محطتها في مكان آخر. الحقول التي تُترك فارغة في الصف تستخدم الإعدادات أعلاه."
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Add a row per gift with its Fund and Payment Type. Leave Person blank for anonymous gifts. Fund Totals and Payment Type Totals add up on their own.<br><br><b>Add at least one donation row to continue.</b>"
+msgstr "أضف صفًا لكل عطية مع «الصندوق» و«طريقة الدفع». اترك خانة «شخص» فارغة للعطايا المجهولة. تُحسب «إجماليات الصناديق» و«إجماليات طرق الدفع» تلقائيًا.<br><br><b>أضف صف تبرع واحدًا على الأقل للمتابعة.</b>"
 
 #. Label of an action in the Onboarding Step 'Agencies'
 msgid "Add an Agency"
@@ -7883,6 +8009,10 @@ msgstr "إضافة تواريخ"
 msgid "Add dates you cannot serve"
 msgstr "إضافة تواريخ لا تستطيع فيها الخدمة"
 
+#. Description of a step in the Form Tour 'Family'
+msgid "Add each Person and their relationship to the Primary Contact. A Person belongs to one family; adding them here links the relationship both ways.<br><br><b>Add at least one family member to continue.</b>"
+msgstr "أضف كل شخص وصلته بجهة الاتصال الأساسية. ينتمي الشخص إلى عائلة واحدة؛ وإضافتهم هنا تربط الصلة في الاتجاهين.<br><br><b>أضف فردًا واحدًا على الأقل من العائلة للمتابعة.</b>"
+
 msgid "Add each missionary or missionary family your church supports, or leave this empty. They stay off the website until you tick Publish on each one."
 msgstr "أضف كل مرسل أو عائلة مرسلين تدعمها كنيستك، أو اتركه فارغًا. يبقون خارج الموقع الإلكتروني حتى تضع علامة على نشر في كل واحد."
 
@@ -7898,9 +8028,21 @@ msgstr "أضف ملاحظات إلى العظة أولًا: فراغات الم�
 msgid "Add one Tag Formats by Kind row for each kind."
 msgstr "أضف صفًا واحدًا في تنسيقات البطاقات حسب النوع لكل نوع."
 
+#. Description of a step in the Form Tour 'Song'
+msgid "Add one row for each way the team plays the song, with its key and its chart in ChordPro. Put each chord in square brackets before the syllable, for example [G]Amazing [D/F#]grace. After you save, <i>Chord Chart</i> shows the chart in any key, and <i>Actions</i>, <i>Make Slides from ChordPro</i> makes the slides from it."
+msgstr "أضف صفًا لكل طريقة يعزف بها الفريق الترنيمة، مع مقامها ومخططها بصيغة ChordPro. ضع كل كورد بين قوسين مربعين قبل المقطع، مثلًا [G]Amazing [D/F#]grace. بعد الحفظ، تعرض <i>ورقة الكوردات</i> المخطط بأي مقام، ويمكنك عبر <i>الإجراءات</i> ثم <i>إنشاء شرائح من ChordPro</i> إنشاء الشرائح منه."
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Add one row per gateway you accept. With more than one, donors choose at checkout. Mark exactly one row as Default. Without the Payments app this table stays empty."
+msgstr "أضف صفًا لكل بوابة دفع تقبلها. عند وجود أكثر من واحدة يختار المتبرعون عند الدفع. علّم صفًا واحدًا فقط بأنه «الافتراضي». دون تطبيق Payments يبقى هذا الجدول فارغًا."
+
 #, python-brace-format
 msgid "Add only a child under {0}. To add someone older, contact the church office."
 msgstr "أضف طفلًا دون {0} فقط. لإضافة من هو أكبر سنًا، تواصل مع مكتب الكنيسة."
+
+#. Description of a step in the Form Tour 'Group'
+msgid "Add people and their Group Role. Roles determine communication and permissions for the group.<br><br><b>Add at least one member to continue.</b>"
+msgstr "أضف الأشخاص و«دور في المجموعة» لكل منهم. تحدد الأدوار التواصل والصلاحيات في المجموعة.<br><br><b>أضف عضوًا واحدًا على الأقل للمتابعة.</b>"
 
 msgid "Add puts the ticked songs on the schedule. Save the event to keep them."
 msgstr "تضع الإضافة الترانيم المحددة في الجدول. احفظ الفعالية للاحتفاظ بها."
@@ -7912,6 +8054,14 @@ msgstr "أضف صفوفًا إلى <b>الخصومات</b> في علامة ال�
 msgid "Add the Churchit Sentence"
 msgstr "إضافة جملة Churchit"
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "Add the agency's addresses and mark the one that receives mail, so support letters and statements are addressed correctly."
+msgstr "أضف عناوين الهيئة وعلّم العنوان الذي يستقبل البريد، حتى تُوجَّه خطابات الدعم والكشوف بشكل صحيح."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Add the authors and the copyright line as the publisher gives them. For a theme, such as Advent, add a tag in the sidebar of the form. Then filter the Song list by that tag to find its songs."
+msgstr "أضف المؤلفين وسطر حقوق النشر كما يذكرهما الناشر. ولموسم مثل المجيء، أضف وسمًا في الشريط الجانبي للنموذج. ثم صفِّ قائمة «ترنيمة» بذلك الوسم لتجد ترانيمه."
+
 msgid "Add the file"
 msgstr "إضافة الملف"
 
@@ -7922,6 +8072,14 @@ msgstr "أضف أشخاص كنيستك. يحتوي سجل الشخص على أد
 #. Paragraph text in the Manual: People Workspace
 msgid "Add the person's roles, such as Elder or Sunday School Teacher, in the <b>Positions</b> table on the Records tab, with a start and end date. You can add more position types."
 msgstr "أضف أدوار الشخص، مثل شيخ أو معلم مدارس الأحد، في جدول <b>المناصب</b> في علامة التبويب السجلات، مع تاريخ بدء وانتهاء. يمكنك إضافة أنواع مناصب أخرى."
+
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Add the positions this person has held or holds now.\n"
+"Go ahead and give this person a 'Secretary' position starting today. Click the Add Row button below."
+msgstr ""
+"أضف المناصب التي شغلها هذا الشخص أو يشغلها الآن.\n"
+"هيا أعطِ هذا الشخص منصب 'Secretary' بدءًا من اليوم. انقر زر Add Row أدناه."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Add the ways that a room can be set up, such as Banquet or Theatre, in the <b>Setups</b> table. Give each setup a name the room doesn't use yet, and add the capacity, a description and a photo if you like. You can then choose one of these setups on a booking (see Room Bookings). If you remove a setup from a room, bookings that already use it keep it."
@@ -7967,6 +8125,10 @@ msgstr "تاريخ الإضافة"
 
 msgid "Added to your list."
 msgstr "تمت إضافته إلى قائمتك."
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "Added up from the expense lines below as you type. Once you save the budget, a Status section under it shows the actual spend, the percent used and what's left."
+msgstr "يُجمع من بنود المصروفات أدناه أثناء الكتابة. بعد حفظ الميزانية، يظهر تحته قسم «الحالة» بالإنفاق الفعلي والنسبة المستخدمة والمتبقي."
 
 #, python-brace-format
 msgid "Added {0}"
@@ -8114,6 +8276,14 @@ msgstr "بعد هذا التاريخ لا يستطيع أحد الانضمام �
 #. Request'
 msgid "After this date the request leaves the prayer lists. Leave it blank to keep it."
 msgstr "بعد هذا التاريخ يخرج الطلب من قوائم الصلاة. اتركه فارغًا للإبقاء عليه."
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "After you save the ministry, click here to make an Event that repeats, such as a weekly practice. The list above fills in by itself."
+msgstr "بعد حفظ الخدمة، انقر هنا لإنشاء فعالية متكررة، مثل تدريب أسبوعي. تمتلئ القائمة أعلاه من تلقاء نفسها."
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "After you save, come back to this tab to set a password for the user."
+msgstr "بعد الحفظ، عد إلى هذا التبويب لتعيين كلمة مرور للمستخدم."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "After you sign in, a card at the bottom of the page offers the app:"
@@ -8698,6 +8868,10 @@ msgstr "سجل للإضافة فقط لجلسات حفظ الكتاب المقد
 msgid "Apply Filters"
 msgstr "تطبيق عوامل التصفية"
 
+#. Title of a step in the Form Tour 'Room'
+msgid "Approval"
+msgstr "الموافقة"
+
 msgid "Approve"
 msgstr "موافقة"
 
@@ -8771,6 +8945,10 @@ msgstr "اسم التوزيع"
 #. Label of the arrangements (Table) field in DocType 'Cit Song'
 msgid "Arrangements"
 msgstr "التوزيعات"
+
+#. Title of a step in the Form Tour 'Song'
+msgid "Arrangements and ChordPro"
+msgstr "التوزيعات وChordPro"
 
 msgid "Ask"
 msgstr "اسأل"
@@ -8964,6 +9142,10 @@ msgstr "أسندها {0} حتى {1}"
 msgid "Assignment for {0} {1}"
 msgstr "تكليف لـ {0} {1}"
 
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Assignments go by date: the caregiver on duty is the one whose assignment covers today."
+msgstr "التكليفات حسب التاريخ: مقدم الرعاية المناوب هو من يغطي تكليفه اليوم."
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Assimilation Funnel"
@@ -9000,6 +9182,14 @@ msgstr "الارتباطات"
 msgid "At Least (Times)"
 msgstr "على الأقل (مرات)"
 
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Attach a photo for easy identification during inventory checks."
+msgstr "أرفق صورة لتسهيل التعرف عليه عند الجرد."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Attach chord charts, lead sheets and recordings, or add a link. People who serve at an event with this song open them from their Ministry Team page. Nobody else can open the files."
+msgstr "أرفق أوراق الكوردات والنوتات والتسجيلات، أو أضف رابطًا. يفتحها الخادمون في فعالية فيها هذه الترنيمة من صفحة «فريق الخدمة» الخاصة بهم. ولا يستطيع أحد غيرهم فتح الملفات."
+
 #. Description of the 'Court Order' (Attach) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Attach it as a private file."
@@ -9017,6 +9207,14 @@ msgstr "أرفق أمر المحكمة كملف خاص، حتى لا يفتحه 
 
 msgid "Attach the file to import first."
 msgstr "أرفق ملف الاستيراد أولًا."
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Attach the recording to make the sermon playable when published on the public website."
+msgstr "أرفق التسجيل ليمكن تشغيل العظة عند نشرها في الموقع العام."
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Attach the result here instead of leaving it in somebody's inbox. Anyone who can read the record can open the attachment, so keep this doctype's permissions tight."
+msgstr "أرفق النتيجة هنا بدلًا من تركها في صندوق بريد أحدهم. كل من يستطيع قراءة السجل يستطيع فتح المرفق، فاجعل صلاحيات هذا النوع من المستندات ضيقة."
 
 msgid "Attach the text as a private file, so the website does not publish it."
 msgstr "أرفق النص كملف خاص حتى لا ينشره الموقع الإلكتروني."
@@ -9114,6 +9312,10 @@ msgstr "الحاضرون"
 msgid "Attending"
 msgstr "حاضر"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Attribute the cost to a Ministry so it appears in that ministry's Total Expenses and budget tracking."
+msgstr "انسب التكلفة إلى «الخدمة» حتى تظهر في «إجمالي المصروفات» لتلك الخدمة وفي متابعة ميزانيتها."
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Audio"
 msgstr "صوت"
@@ -9155,6 +9357,10 @@ msgstr "شخص مخوَّل بالاستلام"
 #. Label of the authors (Data) field in DocType 'Cit Song'
 msgid "Authors"
 msgstr "المؤلفون"
+
+#. Title of a step in the Form Tour 'Prayer Request'
+msgid "Auto-Expire"
+msgstr "الانتهاء التلقائي"
 
 #. Label of the auto_create_expenses (Check) field in DocType 'Cit Missionary'
 msgid "Auto-create Expenses"
@@ -9232,6 +9438,10 @@ msgstr "فحص الخلفية"
 msgid "Background Check Expires"
 msgstr "انتهاء فحص الخلفية"
 
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Background Check Type names the screening you ran: Criminal Record, Driving, Child Safety. Keep one record per check, so a volunteer screened yearly has a row per year.<br><br><b>Pick a Check Type to continue.</b>"
+msgstr "يسمّي «نوع فحص الخلفية» الفحص الذي أجريته: السجل الجنائي، القيادة، سلامة الأطفال. احتفظ بسجل لكل فحص، فالمتطوع الذي يُفحص سنويًا له صف لكل سنة.<br><br><b>اختر نوع الفحص للمتابعة.</b>"
+
 #. Label of a Sidebar Item
 msgid "Background Check Types"
 msgstr "أنواع فحص الخلفية"
@@ -9268,6 +9478,10 @@ msgstr "النسخ الاحتياطية"
 #. Label of the balance (Currency) field in DocType 'Cit Fund'
 msgid "Balance"
 msgstr "رصيد"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Balance is computed from these transactions. Collections and Expenses write them automatically, so you'll rarely touch this by hand."
+msgstr "يُحسب الرصيد من هذه الحركات. تكتبها «حصيلة التقدمات» و«المصروف» تلقائيًا، فنادرًا ما ستحتاج إلى تعديلها يدويًا."
 
 #. Label of a Sidebar Item
 msgid "Bank Reconciliation"
@@ -9331,6 +9545,10 @@ msgstr "أمام الكنيسة"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until that's done, you'll see a message about it at the top of the form."
 msgstr "قبل أن تتمكن من الإرسال، يجب على مدير النظام ضبط حساب بريد إلكتروني صادر للرسائل الإلكترونية، أو <b>إعدادات SMS</b> للرسائل النصية. وإلى ذلك الحين يخبرك النموذج بذلك في أعلاه."
+
+#. Title of the Form Tour 'Belief'
+msgid "Belief"
+msgstr "المعتقد"
 
 #. Label of the belief_statement (Text Editor) field in DocType 'Cit Belief'
 msgid "Belief Statement"
@@ -9401,6 +9619,10 @@ msgstr "مرجع الكتاب المقدس"
 #. Label of the bible_references (Small Text) field in DocType 'Cit Belief'
 msgid "Bible References"
 msgstr "المراجع الكتابية"
+
+#. Title of the Form Tour 'Bible Translation'
+msgid "Bible Translation"
+msgstr "ترجمة الكتاب المقدس"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
@@ -9594,6 +9816,10 @@ msgstr "ملف صلاحيات مدير الفرع"
 msgid "Branch churches are included: lists, reports and dashboards show every church you can see."
 msgstr "الكنائس الفرعية مضمّنة: تعرض القوائم والتقارير ولوحات القيادة كل كنيسة يمكنك رؤيتها."
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Brand Image"
+msgstr "صورة العلامة التجارية"
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Breeze Import'
 msgid "Breeze ID"
 msgstr "رقم Breeze"
@@ -9625,6 +9851,10 @@ msgstr "المستعرض"
 
 msgid "Browser extensions and browser assistants that read the desk page."
 msgstr "إضافات المتصفح ومساعدو المتصفح الذين يقرؤون صفحة المكتب."
+
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "Browser needs nothing installed. The other three print silently to a label printer, and each needs its own software or network address. This also decides which of the two Print Formats below is used: ZPL for those three, HTML for Browser."
+msgstr "خيار «المستعرض» لا يحتاج إلى تثبيت شيء. الثلاثة الأخرى تطبع دون نوافذ على طابعة ملصقات، وكل منها يحتاج إلى برنامجه أو عنوانه على الشبكة. ويحدد هذا أيضًا أي تنسيقي الطباعة أدناه يُستخدم: ZPL لتلك الثلاثة، وHTML لـ«المستعرض»."
 
 msgid "Bucket"
 msgstr "الفئة"
@@ -9665,11 +9895,19 @@ msgstr "المبلغ المخصص"
 msgid "Budgets"
 msgstr "الميزانيات"
 
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Build slides here for projection via sermon presentation mode."
+msgstr "أنشئ الشرائح هنا لعرضها على الشاشة عبر وضع عرض العظة."
+
 msgid "Builder's agent can read private Person fields. Disable every Builder AI Provider and clear the key in Builder Settings."
 msgstr "يستطيع وكيل Builder قراءة حقول الشخص الخاصة. عطّل كل مزوّد ذكاء اصطناعي في Builder وامسح المفتاح في إعدادات Builder."
 
 msgid "Building statements..."
 msgstr "جارٍ بناء الكشوف..."
+
+#. Title of the Form Tour 'Bulletin'
+msgid "Bulletin"
+msgstr "النشرة"
 
 #. Title of an Onboarding Step
 msgid "Bulletin Defaults"
@@ -9719,6 +9957,10 @@ msgstr "رقم CCLI"
 #. Label of the ccli_license_number (Data) field in DocType 'Cit Church'
 msgid "CCLI License Number"
 msgstr "رقم ترخيص CCLI"
+
+#. Title of a step in the Form Tour 'Song'
+msgid "CCLI Number"
+msgstr "رقم CCLI"
 
 #, python-brace-format
 msgid "CCLI Song # {0}"
@@ -9865,6 +10107,10 @@ msgstr "عادت بطاقات بالفعل، لذا لا يمكن تغيير م�
 msgid "Care"
 msgstr "الرعاية"
 
+#. Title of the Form Tour 'Care Assignment'
+msgid "Care Assignment"
+msgstr "تكليف رعاية"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Care Assignments"
@@ -9884,6 +10130,10 @@ msgstr "أرقام الرعاية"
 
 msgid "Care Request"
 msgstr "طلب رعاية"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Care Request Type names the kind of help needed: Meal, Transport, Hospital Visit, etc. <br><br><b>Pick a Category to continue.</b>"
+msgstr "يسمّي «نوع طلب الرعاية» نوع المساعدة المطلوبة: وجبة، مواصلات، زيارة مستشفى، وغيرها. <br><br><b>اختر فئة للمتابعة.</b>"
 
 #. Label of a Sidebar Item
 msgid "Care Request Types"
@@ -9920,6 +10170,10 @@ msgstr "ملاحظات الحالة"
 msgid "Case Type"
 msgstr "نوع الحالة"
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
+msgstr "يُبقي «نوع الحالة» الموضوع عامًا (الزواج، الحزن، المالية) حتى يمكن قراءة قائمة الحالات وعدّها دون أن يفتح أحد الملاحظات."
+
 #. Label of a Sidebar Item
 msgid "Case Types"
 msgstr "أنواع الحالات"
@@ -9929,6 +10183,10 @@ msgstr "نقد"
 
 msgid "Cash Denomination Breakdown"
 msgstr "تفصيل فئات النقد"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Categorize It"
+msgstr "صنّف المصروف"
 
 #. Label of the category (Link) field in DocType 'Cit Care Request'
 #. Label of the category_name (Data) field in DocType 'Cit Note Category'
@@ -9995,6 +10253,10 @@ msgstr "الأصحاح"
 
 msgid "Chapters"
 msgstr "الإصحاحات"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Charge a Ministry"
+msgstr "تحميل التكلفة على خدمة"
 
 #. Description of the 'Media' (Table) field in DocType 'Cit Song'
 msgid "Charts and recordings for rehearsal. The team of an event with this song sees them on the Ministry Team page."
@@ -10268,6 +10530,10 @@ msgstr "اختر 0 مرة أو أكثر في الشهر."
 msgid "Choose Another Reviewer"
 msgstr "اختيار مراجع آخر"
 
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Choose Church as the Module Profile, so this user's menu shows all the Church modules."
+msgstr "اختر Church كـ«ملف تعريف الوحدة»، حتى تعرض قائمة هذا المستخدم كل وحدات الكنيسة."
+
 #. Label of the warning_turning_on_html (HTML) field in DocType 'Cit AI
 #. Settings'
 msgid "Choose Who Can Use AI Before You Turn It On"
@@ -10281,6 +10547,10 @@ msgstr "اختر ترجمة افتراضية للكتاب المقدس في نم
 
 msgid "Choose a Fund to take the form's payments."
 msgstr "اختر صندوقًا ليستقبل دفعات النموذج."
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Choose a Question Set to ask some questions with each booking of this room, such as the number of guests. The booking form opens them when someone chooses the room."
+msgstr "اختر «استبيان» لطرح بعض الأسئلة مع كل حجز لهذه القاعة، مثل عدد الضيوف. يفتحها نموذج الحجز عندما يختار أحد القاعة."
 
 msgid "Choose a Repeat from the list."
 msgstr "اختر قيمة التكرار من القائمة."
@@ -10383,6 +10653,10 @@ msgstr "اختر كيف تصل البطاقات إلى الطابعة تحت <b>
 msgid "Choose how the church may contact you."
 msgstr "اختر كيف يجوز للكنيسة التواصل معك."
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Choose how the room is set up for this booking. The list shows only this room's setups. Add <b>Setup Notes</b> for the people who set it up, and print the <b>Setup Sheet</b> for them."
+msgstr "اختر طريقة تجهيز القاعة لهذا الحجز. لا تعرض القائمة إلا تجهيزات هذه القاعة. أضف <b>ملاحظات التجهيز</b> لمن يجهزونها، واطبع <b>ورقة التجهيز</b> لهم."
+
 msgid "Choose one"
 msgstr "اختر واحدًا"
 
@@ -10395,14 +10669,42 @@ msgstr "اختر الشخص المقيَّد أو اكتب اسمه."
 msgid "Choose the group in the Group field, not in Associations."
 msgstr "اختر المجموعة في حقل المجموعة، لا في الارتباطات."
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Choose the kind of prayer request. It is required."
+msgstr "اختر نوع طلب الصلاة. مطلوب."
+
 msgid "Choose the most times a month you serve in each position. 0 means no limit."
 msgstr "اختر الحد الأقصى لعدد مرات خدمتك في الشهر في كل دور. 0 يعني بلا حد."
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Choose the person who asks for care. It is required."
+msgstr "اختر الشخص الذي يطلب الرعاية. مطلوب."
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Choose the person who gets the background check. It is required."
+msgstr "اختر الشخص الذي يخضع لفحص الخلفية. مطلوب."
+
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Choose the person who is being counseled. It is required."
+msgstr "اختر الشخص الذي يتلقى المشورة. مطلوب."
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Choose the person who needs care. It is required."
+msgstr "اختر الشخص الذي يحتاج إلى الرعاية. مطلوب."
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Choose the person you visited. It is required."
+msgstr "اختر الشخص الذي زرته. مطلوب."
 
 msgid "Choose the room to block."
 msgstr "اختر القاعة المراد حجب وقتها."
 
 msgid "Choose the sermon's series first."
 msgstr "اختر سلسلة العظة أولًا."
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Choose what this user may do. Church Manager is for church leaders. For other staff, choose the profile for the job: Church Staff, Church Office, Church Treasurer, Church Care Team, Church Check-In Volunteer or Church Follow-up Team. The pastor, the elders and the deacons get Church Discipline from their positions, so they can open Discipline Cases. Church User is for members and gives no access to the desk."
+msgstr "اختر ما يُسمح لهذا المستخدم بفعله. دور مدير الكنيسة لقادة الكنيسة. ولباقي الطاقم، اختر ملف الوظيفة: طاقم الكنيسة، أو Church Office، أو Church Treasurer، أو Church Care Team، أو Church Check-In Volunteer، أو Church Follow-up Team. يحصل القس والشيوخ والشمامسة على التأديب الكنسي من مناصبهم، فيستطيعون فتح حالات التأديب الكنسي. ودور مستخدم الكنيسة للأعضاء ولا يمنح دخولًا إلى المكتب."
 
 msgid "Choose what you get"
 msgstr "اختر ما تتلقاه"
@@ -10513,6 +10815,10 @@ msgstr "الأشخاص المختارون"
 msgid "Church"
 msgstr "كنيسة"
 
+#. Title of the Form Tour 'Church AI Settings'
+msgid "Church AI Settings"
+msgstr "إعدادات الذكاء الاصطناعي للكنيسة"
+
 msgid "Church AI Settings apply to every church. You can turn AI off, turn the suggestions off and block more DocTypes. Only a System Manager or a Church Manager with no church restriction can turn AI or the suggestions on, remove a DocType from a list or change the reviewers."
 msgstr "تنطبق إعدادات الذكاء الاصطناعي للكنيسة على كل كنيسة. يمكنك إيقاف الذكاء الاصطناعي، وإيقاف الاقتراحات، وحظر المزيد من أنواع المستندات (DocType). ولا يستطيع تفعيل الذكاء الاصطناعي أو الاقتراحات، أو إزالة DocType من قائمة، أو تغيير المراجعين، إلا مدير النظام أو مدير الكنيسة بلا قيد كنيسة."
 
@@ -10522,6 +10828,10 @@ msgstr "تنطبق إعدادات الذكاء الاصطناعي للكنيسة
 #, python-brace-format
 msgid "Church AI Settings blocks {0} from Flow knowledge, because Flow copies its records without checking who may read them."
 msgstr "تحظر إعدادات الذكاء الاصطناعي للكنيسة {0} من معرفة Flow، لأن Flow ينسخ سجلاته دون التحقق ممن يحق له قراءتها."
+
+#. Title of the Form Tour 'Church Asset'
+msgid "Church Asset"
+msgstr "أصل الكنيسة"
 
 #. Name of a report
 #. Label of a Sidebar Item
@@ -10562,6 +10872,10 @@ msgstr "البريد الإلكتروني للكنيسة"
 #. Label of a Sidebar Item
 msgid "Church Emails"
 msgstr "رسائل الكنيسة"
+
+#. Title of the Form Tour 'Church Event'
+msgid "Church Event"
+msgstr "فعالية كنسية"
 
 #. Name of a report
 msgid "Church Events"
@@ -10739,6 +11053,10 @@ msgstr "يستطيع مستخدمو محرر أشخاص الكنيسة والر�
 msgid "Church Phone"
 msgstr "هاتف الكنيسة"
 
+#. Title of a step in the Form Tour 'Person'
+msgid "Church Position"
+msgstr "منصب في الكنيسة"
+
 #. Name of a role
 msgid "Church Prayer Team"
 msgstr "فريق صلاة الكنيسة"
@@ -10759,6 +11077,10 @@ msgstr "يستطيع طاقم الكنيسة قراءة كل حجوزات كني
 #. Description of the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 msgid "Church Staff can read minutes only when they are Published. Church Managers can read them at every status."
 msgstr "لا يقرأ طاقم الكنيسة المحاضر إلا عندما تكون منشورة. ويقرؤها مديرو الكنيسة في كل حالة."
+
+#. Title of the Form Tour 'Church Task'
+msgid "Church Task"
+msgstr "مهمة الكنيسة"
 
 #. Name of a Kanban board for Cit Task
 msgid "Church Tasks"
@@ -12247,12 +12569,20 @@ msgstr "صفحة الاتصال: {0}"
 msgid "Contact us"
 msgstr "اتصل بنا"
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "Contacts for coordinating support and updates. Mark one as primary, since that is the address the church emails."
+msgstr "جهات الاتصال لتنسيق الدعم والأخبار. علّم إحداها بأنها أساسية، فهو العنوان الذي تراسله الكنيسة."
+
 #. Label of the content (Text Editor) field in DocType 'Cit Letter'
 #. Label of the content (Text Editor) field in DocType 'Cit Slide'
 #. Label of the content (Small Text) field in DocType 'Cit Prayer'
 #. Label of the content (Text Editor) field in DocType 'Cit Sermon Handout'
 msgid "Content"
 msgstr "محتوى"
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Context the caregiver should have before the first visit."
+msgstr "معلومات ينبغي أن يعرفها مقدم الرعاية قبل الزيارة الأولى."
 
 msgid "Continue to Desk"
 msgstr "المتابعة إلى المكتب"
@@ -12278,6 +12608,10 @@ msgstr "رابط مريح إلى قالب فعالية (auto_repeat=1) ينتج 
 
 msgid "Copied"
 msgstr "تم النسخ"
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "Copied from Bulletin Settings when you picked the Event. Untick one to drop that section from this bulletin only. The Sermon Handout Insert, for instance, is the handout of any Sermon on the event's schedule."
+msgstr "نُسخت من إعدادات النشرة عند اختيارك الفعالية. ألغِ تحديد أحدها لإسقاط ذلك القسم من هذه النشرة فقط. فملحق مخطط العظة مثلًا هو مخطط أي عظة في برنامج الفعالية."
 
 #. Description of the 'Person Email' (Data) field in DocType 'Cit Donation'
 msgid "Copied from the giver's primary email when the Collection is saved."
@@ -12378,6 +12712,10 @@ msgstr "تعذر حذف البيانات الشخصية لـ {0}"
 msgid "Could not start payment. Please try again."
 msgstr "تعذر بدء الدفع. يُرجى المحاولة مرة أخرى."
 
+#. Title of the Form Tour 'Counseling Case'
+msgid "Counseling Case"
+msgstr "حالة المشورة"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Counseling Cases"
@@ -12394,6 +12732,10 @@ msgstr "مُشير"
 
 msgid "Count"
 msgstr "العدد"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "Count Verification"
+msgstr "التحقق من العد"
 
 #. Description of the 'Include Branch Churches' (Check) field in DocType 'Cit
 #. Budget'
@@ -12426,6 +12768,10 @@ msgstr "أمر المحكمة"
 #. Label of the cover_image (Attach Image) field in DocType 'Cit Bulletin'
 msgid "Cover Image"
 msgstr "صورة الغلاف"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Cover image shown on the website series listing."
+msgstr "صورة الغلاف الظاهرة في قائمة السلاسل بالموقع الإلكتروني."
 
 msgid "Cover the processing fee"
 msgstr "تغطية رسوم المعالجة"
@@ -12673,6 +13019,10 @@ msgstr "عدد الأيام للبحث عن أعياد الميلاد والذك
 msgid "Db"
 msgstr "Db"
 
+#. Title of a step in the Form Tour 'Church Task'
+msgid "Deadline"
+msgstr "الموعد النهائي"
+
 msgid "Debit"
 msgstr "مدين"
 
@@ -12746,6 +13096,10 @@ msgstr "الصندوق الافتراضي"
 msgid "Default Key"
 msgstr "المقام الافتراضي"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Default Outgoing"
+msgstr "الافتراضي الصادر"
+
 #. Label of the section_break_sections (Section Break) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Default Sections"
@@ -12753,6 +13107,10 @@ msgstr "الأقسام الافتراضية"
 
 msgid "Default Translation"
 msgstr "الترجمة الافتراضية"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Default speaker for the series; individual sermons can still override it."
+msgstr "المتحدث الافتراضي للسلسلة؛ ويمكن لكل عظة تغييره."
 
 #. Label of the column_break_defaults (Column Break) field in DocType 'Cit
 #. Group Type'
@@ -12767,6 +13125,10 @@ msgstr "تأتي القيم الافتراضية من إعدادات النشر�
 #. Description of a DocType
 msgid "Defaults for new Bulletins: which sections start switched on, which church roles are printed, and how the automatic sections pick their content."
 msgstr "القيم الافتراضية للنشرات الجديدة: أي الأقسام تبدأ مفعّلة، وأي مناصب الكنيسة تُطبع، وكيف تختار الأقسام التلقائية محتواها."
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Defaults to now. Backdate it to record a past offering so it lands in the correct reporting period.<br><br><b>The Date is prefilled with the current time; adjust it if needed, then continue.</b>"
+msgstr "القيمة الافتراضية هي الآن. أرجع التاريخ لتسجيل تقدمة سابقة حتى تقع في فترة التقرير الصحيحة.<br><br><b>التاريخ مملوء مسبقًا بالوقت الحالي؛ عدّله إن لزم ثم تابع.</b>"
 
 #. Subtitle of the Module Onboarding 'Foundations'
 msgid "Define your church record and what it believes."
@@ -13026,6 +13388,10 @@ msgstr "التوثيق"
 msgid "Does not repeat"
 msgstr "لا يتكرر"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Domain Name"
+msgstr "اسم النطاق"
+
 #. Description of the Onboarding Step 'Church Manager'
 msgid ""
 "Don't use the Administrator user for daily work. Keep it for setup and repairs, and make a separate user for each leader or staff member.\n"
@@ -13132,6 +13498,10 @@ msgstr "صياغة بالذكاء الاصطناعي"
 msgid "Draft with AI does not work on this field."
 msgstr "لا تعمل الصياغة بالذكاء الاصطناعي على هذا الحقل."
 
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Draft, Reviewed, Approved, then Published. Publishing notifies your Church Managers, so leave it in Draft until the wording is settled."
+msgstr "«مسودة»، ثم «مُراجَع»، ثم «موافق عليه»، ثم «منشور». يُخطر النشر مديري الكنيسة، فأبقه مسودة حتى تستقر الصياغة."
+
 #, python-brace-format
 msgid "Drafted with AI help ({0})."
 msgstr "صِيغ بمساعدة الذكاء الاصطناعي ({0})."
@@ -13195,6 +13565,10 @@ msgstr "E"
 msgid "Each AI model in Flow has a <b>Privacy Label</b> that a System Manager sets from the terms of its provider (see Choose an AI provider for Flow). Churchit uses the label to decide which records may go to that model. From least to most private: Unknown, May train, No training, Zero retention, Local."
 msgstr "لكل نموذج ذكاء اصطناعي في Flow <b>تصنيف خصوصية</b> يحدده مدير النظام من شروط مزوّده (راجع اختيار مزوّد ذكاء اصطناعي لـ Flow). تستخدم Churchit التصنيف لتقرر أي السجلات يجوز أن تذهب إلى ذلك النموذج. من الأقل خصوصية إلى الأكثر: غير معروف، قد يدرّب، بلا تدريب، بلا احتفاظ، محلي."
 
+#. Description of a step in the Form Tour 'Prayer'
+msgid "Each Prayer logs one person's prayer. Link the Person praying.<br><br><b>Select the Person to continue.</b>"
+msgstr "يسجّل كل سجل «صلاة» صلاة شخص واحد. اربط الشخص المصلّي.<br><br><b>اختر الشخص للمتابعة.</b>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "Each Prayer that names a prayer request adds one to that request's prayed count. A Prayer's title is the person's name and the day, such as James Wilson, Sunday, November 15, 2026. A person's prayer requests and Prayers show on the Connections tab of their Person form."
 msgstr "كل صلاة تسمّي طلب صلاة تضيف واحدًا إلى عدد مرات الصلاة لذلك الطلب. وعنوان الصلاة هو اسم الشخص واليوم، مثل James Wilson، الأحد، 15 نوفمبر 2026. وتظهر طلبات صلاة الشخص وصلواته في علامة التبويب الارتباطات في نموذج الشخص."
@@ -13215,6 +13589,10 @@ msgstr "تحتفظ كل إجابة بالسؤال كما طُرح، لذلك ل�
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Each approver gets a To Do for every Requested booking, showing the room, the purpose and the time. The approver opens the booking and clicks <b>Actions</b>, then <b>Approve</b> or <b>Deny</b>. The To Dos then close, and the person who made the booking gets an email with the decision and a link to the booking. If a staff member booked the room for someone else, the email goes to the staff member, not the Requester."
 msgstr "يصل كل مسؤول موافقة عنصر مهام عن كل حجز مطلوب، مع القاعة والغرض والوقت. يفتح مسؤول الموافقة الحجز وينقر على <b>الإجراءات</b>، ثم <b>موافقة</b> أو <b>رفض</b>. تُغلق عناصر المهام، ويصل من أجرى الحجز بريد إلكتروني بالقرار ورابط الحجز. عندما يحجز الطاقم قاعة لشخص آخر، يصل البريد الإلكتروني فرد الطاقم لا مقدم الطلب."
+
+#. Description of a step in the Form Tour 'Sermon Handout'
+msgid "Each blank is sized to the phrase you bracketed, so <code>[grace]</code> prints a short rule and a bracketed sentence prints a long one. Everything outside brackets prints as written."
+msgstr "يُحدد حجم كل فراغ حسب العبارة التي وضعتها بين قوسين، فيطبع <code>[grace]</code> خطًا قصيرًا وتطبع الجملة المقوسة خطًا طويلًا. وكل ما هو خارج الأقواس يُطبع كما كُتب."
 
 #. Description of the 'Show on the Cards' (Section Break) field in DocType 'Cit
 #. Contact Verification'
@@ -13415,6 +13793,10 @@ msgstr "حسابات البريد الإلكتروني"
 msgid "Email Address"
 msgstr "عنوان البريد الإلكتروني"
 
+#. Title of a step in the Form Tour 'Missionary Agency'
+msgid "Email Addresses"
+msgstr "عناوين البريد الإلكتروني"
+
 #. Label of the remind_planned_visits (Check) field in DocType 'Cit People
 #. Settings'
 msgid "Email Before a Planned Visit"
@@ -13553,6 +13935,10 @@ msgstr "اسم جهة الاتصال للطوارئ"
 msgid "Emergency Contact Phone"
 msgstr "هاتف جهة الاتصال للطوارئ"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Enable Incoming"
+msgstr "تمكين الوارد"
+
 #. Label of the enable_multi_church (Check) field in DocType 'Cit Features'
 msgid "Enable Multi-Church"
 msgstr "تفعيل عدة كنائس"
@@ -13561,10 +13947,26 @@ msgstr "تفعيل عدة كنائس"
 msgid "Enable Online Giving"
 msgstr "تفعيل العطاء عبر الإنترنت"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Enable Outgoing"
+msgstr "تمكين البريد الصادر"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Enable to expose Sign-Up Items so members can claim slots or bring items for this event from the portal."
+msgstr "فعّله لإظهار «بنود التسجيل» حتى يتمكن الأعضاء من حجز أماكن أو إحضار أشياء لهذه الفعالية من البوابة."
+
 #. Label of the enabled (Check) field in DocType 'Cit Push Settings'
 #. Label of the enabled (Check) field in DocType 'Cit Website Page Switch'
 msgid "Enabled"
 msgstr "مفعّل"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Encrypt the incoming connection. Leave <strong>checked</strong> in almost all cases, since modern providers require it."
+msgstr "تشفير الاتصال الوارد. أبقه <strong>محددًا</strong> في كل الحالات تقريبًا، لأن المزوّدين الحديثين يشترطونه."
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Encrypt the outgoing connection with STARTTLS (modern default). Leave <strong>checked</strong> unless your provider explicitly says otherwise."
+msgstr "تشفير الاتصال الصادر بـSTARTTLS (الافتراضي الحديث). أبقه <strong>محددًا</strong> ما لم ينص مزوّدك صراحةً على غير ذلك."
 
 #. Label of the end (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the end_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -13590,6 +13992,10 @@ msgstr "لا يمكن أن يكون تاريخ الانتهاء قبل تاري�
 #. Label of the end_time (Time) field in DocType 'Cit Event'
 msgid "End Time"
 msgstr "وقت الانتهاء"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "End must be after Start. The clash check compares these two times, so a booking that starts exactly when another ends is fine."
+msgstr "يجب أن يكون وقت الانتهاء بعد وقت البدء. يقارن فحص التعارض بين هذين الوقتين، فالحجز الذي يبدأ تمامًا عند انتهاء غيره لا مشكلة فيه."
 
 msgid "End time must be after start time."
 msgstr "يجب أن يكون وقت الانتهاء بعد وقت البدء."
@@ -13628,10 +14034,22 @@ msgstr "أدخل المبلغ الذي تتعهد به."
 msgid "Enter the child's first name and birthday."
 msgstr "أدخل الاسم الأول للطفل وعيد ميلاده."
 
+#. Description of a step in the Form Tour 'Collection'
+msgid "Enter the counted total here. The form compares it to the sum of donation rows and flags any Imbalance, so you can reconcile before submit.<br><br><b>Enter the Expected Total to continue.</b>"
+msgstr "أدخل الإجمالي المعدود هنا. يقارنه النموذج بمجموع صفوف التبرعات وينبه إلى أي «عدم التوازن»، حتى تسوّي الحساب قبل الاعتماد.<br><br><b>أدخل الإجمالي المتوقع للمتابعة.</b>"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Enter the domain part of your email address, meaning everything after the <strong>@</strong>. For example, if your address is <em>pastor@gracechurch.org</em>, the domain is <em>gracechurch.org</em>. Any Email Account that uses this domain will share the server settings below."
+msgstr "أدخل جزء النطاق من عنوان بريدك، أي كل ما بعد <strong>@</strong>. مثلًا، إذا كان عنوانك <em>pastor@gracechurch.org</em> فالنطاق هو <em>gracechurch.org</em>. كل حساب بريد إلكتروني يستخدم هذا النطاق سيشترك في إعدادات الخادم أدناه."
+
 #. Description of the 'Expected Total' (Currency) field in DocType 'Cit
 #. Collection'
 msgid "Enter the manually calculated total here."
 msgstr "أدخل هنا الإجمالي المحسوب يدويًا."
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Enter the new user's email address. It's used to reset the password and to send notices."
+msgstr "أدخل عنوان البريد الإلكتروني للمستخدم الجديد. يُستخدم لإعادة تعيين كلمة المرور وإرسال الإشعارات."
 
 msgid "Enter the translation's Free Use Bible API ID, such as BSB."
 msgstr "أدخل معرّف الترجمة في Free Use Bible API، مثل BSB."
@@ -13854,6 +14272,10 @@ msgstr "لكل صورة في هذه الصفحة نص بديل بالفعل."
 msgid "Every member, on the prayer list."
 msgstr "كل عضو، في قائمة الصلاة."
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Every new Bulletin copies these switches the moment you pick its Event. Changing one here leaves bulletins you've already created exactly as they are."
+msgstr "تنسخ كل نشرة جديدة هذه المفاتيح لحظة اختيار فعاليتها. تغيير أحدها هنا يترك النشرات التي أنشأتها من قبل كما هي تمامًا."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Every page ends with a short footer. It shows the church name and founding year from the <a href=\"/desk/manual%3A-foundations\">Church</a> record, the church's phone number (or the one in <b>Contact Us Settings</b> if the church has none), the church address (which opens in OpenStreetMap), and the copyright from the <b>Footer</b> tab of Website Settings."
 msgstr "تنتهي كل صفحة بتذييل قصير. يعرض اسم الكنيسة وسنة تأسيسها من سجل <a href=\"/desk/manual%3A-foundations\">الكنيسة</a>، ورقم هاتف الكنيسة (أو الرقم الموجود في <b>إعدادات صفحة اتصل بنا</b> إذا لم يكن للكنيسة رقم)، وعنوان الكنيسة (الذي يفتح في OpenStreetMap)، وحقوق النشر من تبويب <b>التذييل</b> في إعدادات الموقع الإلكتروني."
@@ -13956,6 +14378,10 @@ msgstr "بنود المصروفات"
 msgid "Expense Type"
 msgstr "نوع المصروف"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Expense Type controls how spending is grouped in reports and budgets, so pick the closest category to make it add up correctly.<br><br><b>Select an Expense Type to continue.</b>"
+msgstr "يتحكم «نوع المصروف» في طريقة تجميع الإنفاق في التقارير والميزانيات، فاختر أقرب فئة حتى تصح المجاميع.<br><br><b>اختر نوع المصروف للمتابعة.</b>"
+
 #, python-brace-format
 msgid "Expense Type {0} is listed more than once."
 msgstr "نوع المصروف {0} مذكور أكثر من مرة."
@@ -14019,6 +14445,10 @@ msgstr "منتهي الصلاحية"
 #. Label of the expires_on (Date) field in DocType 'Cit Background Check'
 msgid "Expires On"
 msgstr "تاريخ انتهاء الصلاحية"
+
+#. Title of a step in the Form Tour 'Background Check'
+msgid "Expiry"
+msgstr "انتهاء الصلاحية"
 
 msgid "Explain"
 msgstr "شرح"
@@ -14136,6 +14566,10 @@ msgstr "معلومات العائلة"
 msgid "Family to Keep"
 msgstr "العائلة التي ستبقى"
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "FavIcon"
+msgstr "أيقونة المفضلة"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Features that don't send a church record, such as Describe People or Draft with AI on text that you typed, leave no row. Flow chats and outside AI apps aren't in this report."
 msgstr "الميزات التي لا ترسل أي سجل كنيسة لا تترك صفًا، مثل وصف الأشخاص أو صياغة بالذكاء الاصطناعي على نص كتبته. ومحادثات Flow وتطبيقات الذكاء الاصطناعي الخارجية ليست في هذا التقرير."
@@ -14211,6 +14645,10 @@ msgstr "تعبئة بطاقة تواصل"
 msgid "Fill the Last 52 Weeks"
 msgstr "ملء آخر 52 أسبوعًا"
 
+#. Title of a step in the Form Tour 'Sermon Handout'
+msgid "Fill-In Blanks"
+msgstr "فراغات للتعبئة"
+
 #. Description of the 'Prayer For' (Data) field in DocType 'Cit Prayer Request'
 msgid "Filled from Prayer For, so lists and web pages show the name."
 msgstr "يُملأ من حقل الصلاة من أجل، لتعرض القوائم وصفحات الويب الاسم."
@@ -14228,6 +14666,10 @@ msgstr "يُملأ من عنوان الخريطة عند تحديده."
 #. Check'
 msgid "Filled in from the check type's validity when left blank."
 msgstr "يُملأ من مدة صلاحية نوع الفحص عند تركه فارغًا."
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Filled in from the person's current Care Assignment on save. Change it to hand the request to someone else. If the caregiver has a desk login, the request goes on their To Do list and they get a notice."
+msgstr "يُملأ من تكليف الرعاية الحالي للشخص عند الحفظ. غيّره لتسليم الطلب إلى شخص آخر. إذا كان لمقدم الرعاية حساب دخول إلى المكتب، يظهر الطلب في «قائمة المهام» لديه ويتلقى إشعارًا."
 
 #. Description of the 'Notification Address' (Data) field in DocType 'Cit Email
 #. Address'
@@ -14446,6 +14888,10 @@ msgstr "مُشغِّلات Flow"
 msgid "Fm"
 msgstr "Fm"
 
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Follow-Up"
+msgstr "المتابعة"
+
 #. Label of the follow_up_needed (Check) field in DocType 'Cit Visitation Log'
 msgid "Follow-Up Needed"
 msgstr "تلزم متابعة"
@@ -14655,6 +15101,10 @@ msgstr "معرّف Free Use Bible API"
 #. Translation'
 msgid "Free Use Bible API downloads a free text for you. If a translation's text isn't free, such as the NIV, choose User Import and attach a copy your church is licensed to use."
 msgstr "يُنزّل Free Use Bible API نصًا مجانيًا لك. اختر استيراد المستخدم لترجمة نصها غير مجاني، مثل NIV، وأرفق نسخة مرخّص للكنيسة استخدامها."
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "Free Use Bible API downloads a free text for you: enter its id from the linked list, such as BSB or eng_kjv. If a translation isn't free, such as the NIV, choose User Import."
+msgstr "يُنزّل Free Use Bible API لك نصًا مجانيًا: أدخل معرّفه من القائمة المرتبطة، مثل BSB أو eng_kjv. إذا لم تكن الترجمة مجانية، مثل NIV، فاختر «استيراد المستخدم»."
 
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Sign-Up Discount'
 msgid "Freely Given"
@@ -15205,6 +15655,10 @@ msgstr "أدوار المجموعات"
 msgid "Group Statements By"
 msgstr "تجميع الكشوف حسب"
 
+#. Title of a step in the Form Tour 'Group'
+msgid "Group Status"
+msgstr "حالة المجموعة"
+
 #. Label of a Sidebar Item
 msgid "Group Statuses"
 msgstr "حالات المجموعات"
@@ -15232,6 +15686,14 @@ msgstr "المجموعة مطلوبة."
 
 msgid "Group not found."
 msgstr "لم يتم العثور على المجموعة."
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Group the sermon under a Series so it lists together on the website and archive."
+msgstr "ضع العظة ضمن «السلسلة» حتى تُدرج مع غيرها في الموقع الإلكتروني والأرشيف."
+
+#. Title of a step in the Form Tour 'Location'
+msgid "Group vs. Place"
+msgstr "مجموعة أم مكان"
 
 #, python-brace-format
 msgid "Group {0} belongs to another church."
@@ -15262,6 +15724,10 @@ msgstr "تجمع المجموعات الأشخاص للخدمات والفصول
 #. Name of a role
 msgid "Guest"
 msgstr "ضيف"
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Guest Giving"
+msgstr "عطاء الضيوف"
 
 #. Description of the 'Kind' (Select) field in DocType 'Cit Event Check-In'
 msgid "Guest is a visitor added at the station. Volunteer is someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
@@ -15387,6 +15853,10 @@ msgstr "إخفاء المزيد من الكلمات"
 msgid "Hide the schedule"
 msgstr "إخفاء الجدول"
 
+#. Title of a step in the Form Tour 'Location'
+msgid "Hierarchy"
+msgstr "التسلسل الهرمي"
+
 #. Option for the 'Priority' (Select) field in DocType 'Cit Task'
 #. Option for the 'Urgency' (Select) field in DocType 'Cit Care Request'
 msgid "High"
@@ -15484,6 +15954,14 @@ msgstr "الذكاء الاصطناعي المستضاف يرسل ما يقرؤ�
 msgid "Hosted apps (Claude, ChatGPT, Gemini) connect to your site from the internet, so a site on a private network cannot use them."
 msgstr "التطبيقات المستضافة (Claude وChatGPT وGemini) تتصل بموقعك من الإنترنت، لذا لا يستطيع موقع على شبكة خاصة استخدامها."
 
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Hostname of your <strong>incoming</strong> mail server, meaning the server you fetch messages from. Examples: <code>imap.gmail.com</code>, <code>outlook.office365.com</code>, <code>mail.gracechurch.org</code>. Your email provider's help docs list this; search “IMAP settings”."
+msgstr "اسم مضيف خادم البريد <strong>الوارد</strong>، أي الخادم الذي تجلب منه الرسائل. أمثلة: <code>imap.gmail.com</code> و<code>outlook.office365.com</code> و<code>mail.gracechurch.org</code>. تذكره صفحات مساعدة مزوّد بريدك؛ ابحث عن \"IMAP settings\"."
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Hostname of your <strong>outgoing</strong> mail server, meaning where this site sends messages from. Examples: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Search your provider's docs for “SMTP settings”."
+msgstr "اسم مضيف خادم البريد <strong>الصادر</strong>، أي الخادم الذي يرسل منه هذا الموقع الرسائل. أمثلة: <code>smtp.gmail.com</code> و<code>smtp.office365.com</code> و<code>mail.gracechurch.org</code>. ابحث في وثائق مزوّدك عن \"SMTP settings\"."
+
 msgid "Hours"
 msgstr "الساعات"
 
@@ -15557,6 +16035,10 @@ msgstr "الطريقة"
 #. Label of a field in the connection-card Web Form
 msgid "How Did You Hear About Us?"
 msgstr "كيف سمعت عنا؟"
+
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "How Tags Print"
+msgstr "كيف تُطبع البطاقات"
 
 #. Label of the consent_method (Select) field in DocType 'Cit Connection Card'
 msgid "How They Agreed"
@@ -15753,6 +16235,10 @@ msgstr "إذا تعذر على Churchit التحديد، مثل ابن أخ دو
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "إذا كان EvangelizeIT على موقع إلكتروني آخر، يبيّن حقل <b>من الموقع المتصل</b> أي موقع أرسل البطاقة. انظر المواقع المتصلة."
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
+msgstr "إذا تعارض الحجز مع حجز آخر للقاعة نفسها، فلن يُحفظ ما لم يكن «يمكن مشاركة القاعة» محددًا في كليهما أو تحدد «طلب على أي حال». إذا كانت القاعة تطرح أسئلة، فإنها تظهر في نافذة حوار، وتُحفظ الأجوبة في <b>الإجابات</b>.<br><br><b>اختر قاعة للمتابعة.</b>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "الكنيسة الفرعية التي تترك <b>الاسم القانوني</b> أو <b>الرقم الضريبي</b> أو <b>ترجمة الكتاب المقدس الافتراضية</b> أو <b>الموقع الإلكتروني</b> فارغًا تستخدم ما لكنيستها الأم. اترك الاسم القانوني والرقم الضريبي فارغين في فرع عندما تكون الكنيسة الرئيسية هي الجمعية الخيرية المسجلة التي تصدر الإيصالات. أما الاسم والعنوان وسطر الاتصال على أي شيء يطبعه فرع فهي دائمًا له هو."
@@ -15777,6 +16263,10 @@ msgstr "يُحفظ الطلب الذي يفشل في سجل طلبات Webhook."
 msgid "If a room doesn't require approval, a new booking is <b>Approved</b> at once. If <b>Requires Approval</b> is ticked on the room, a new booking is <b>Requested</b> until an approver decides. When one of the room's approvers makes the booking, it's approved at once."
 msgstr "في القاعة التي لا تتطلب موافقة، يكون الحجز الجديد <b>موافقًا عليه</b> فورًا. وفي القاعة التي عليها علامة <b>تتطلب موافقة</b>، يكون الحجز الجديد <b>مطلوبًا</b> حتى يبت مسؤول الموافقة. أما الحجز الذي يجريه مسؤول الموافقة على القاعة فتتم الموافقة عليه فورًا."
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "If a room needs no approval, a new booking is saved as Approved outright, so <b>Requested</b> always means waiting on an approver of the room, who gets a ToDo. Only an approver can move it to Approved. <b>Blocked</b> keeps the room free and refuses every request at that time; only an approver can block a time. <b>Conflict</b> is a booking that clashes and waits for an approver to choose."
+msgstr "إذا لم تكن القاعة تحتاج إلى موافقة، يُحفظ الحجز الجديد مباشرةً بحالة «موافق عليه»، فحالة <b>مطلوب</b> تعني دائمًا انتظار مسؤول الموافقة على القاعة، الذي يتلقى مهمة في «قائمة المهام». ولا يستطيع نقله إلى «موافق عليه» إلا مسؤول الموافقة. حالة <b>محظور</b> تُبقي القاعة خالية وترفض كل طلب في ذلك الوقت؛ ولا يستطيع حظر وقت إلا مسؤول الموافقة. و<b>تعارض</b> حجز متعارض ينتظر أن يختار مسؤول الموافقة."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If a saved expense would take its fund below zero, it shows an orange note with the balance the fund would have, so whoever submits it sees that first. To undo an expense, cancel it."
 msgstr "عندما يُنزل مصروف صندوقه إلى ما دون الصفر، يعرض المصروف المحفوظ ملاحظة برتقالية بالرصيد الذي سيصبح للصندوق، ليراها من يعتمده أولًا. ولإلغاء أثر مصروف، ألغِه."
@@ -15788,6 +16278,10 @@ msgstr "للترجمة المحمية بحقوق النشر، مثل NIV أو ES
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "If an event has a price and isn't freely given, choose a <b>Sign-Up Fund</b> on the Registration tab. The fund must belong to the church of the event, or be shared."
 msgstr "عندما يكون للفعالية سعر وليست مقدَّمة مجانًا، اختر <b>صندوق التسجيل</b> في علامة التبويب التسجيل. يجب أن ينتمي الصندوق إلى كنيسة الفعالية، أو أن يكون مشتركًا."
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "If blank, it fills in from the check type's <b>Valid For (Years)</b> once Completed On is set. A type set to 0 years never expires. A daily job changes a Cleared check to Expired on the day it lapses, so nobody has to watch the list."
+msgstr "إذا تُرك فارغًا، يُملأ من حقل <b>صالح لمدة (بالسنوات)</b> في نوع الفحص عند تحديد «تاريخ الإكمال». النوع المحدد بـ0 سنة لا تنتهي صلاحيته أبدًا. وتغيّر مهمة يومية الفحص المُجاز إلى «منتهي الصلاحية» في يوم انقضائه، فلا يحتاج أحد إلى مراقبة القائمة."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If no other app needs to add itself, untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>."
@@ -15934,6 +16428,10 @@ msgstr ""
 msgid "If you still need the room, tick <b>Request Anyway</b> in the <b>If the Room Is Taken</b> section and save. The booking gets the status <b>Conflict</b>, and each approver gets a To Do. A Conflict booking doesn't stop other people from booking the room. To settle it, the approver opens the booking and clicks <b>Actions</b>, then one of these:"
 msgstr "إذا كنت ما زلت بحاجة إلى القاعة، فضع علامة على <b>طلب على أي حال</b> في قسم <b>إذا كانت القاعة محجوزة</b> واحفظ. يأخذ الحجز الحالة <b>تعارض</b>، ويصل كل مسؤول موافقة عنصر مهام. الحجز بحالة تعارض لا يمنع الآخرين من حجز القاعة. يفتحه مسؤول الموافقة وينقر على <b>الإجراءات</b>، ثم أحد هذه:"
 
+#. Description of a step in the Form Tour 'Vendor'
+msgid "If you stop using a vendor, untick this rather than deleting it. Past Expenses keep their link and reports stay correct."
+msgstr "إذا توقفت عن التعامل مع مستفيد، فألغِ هذا التحديد بدلًا من حذفه. تحتفظ المصروفات السابقة برابطها وتبقى التقارير صحيحة."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "If you untick Publish, the recordings become private again. Don't publish a sermon if its recordings must stay private."
 msgstr "عندما تلغي تحديد النشر، تصبح التسجيلات خاصة مرة أخرى. لا تنشر عظة يجب أن تبقى تسجيلاتها خاصة."
@@ -15949,6 +16447,10 @@ msgstr "لطرح أسئلة على كل حجز لقاعة، مثل عدد الض
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If your church made its own copy of the Donation Acknowledgment notification, set its Condition to doc.donations and not doc.import_batch before you submit imported collections. Otherwise each giver will get an email for each old gift."
 msgstr "إذا أنشأت كنيستك نسختها الخاصة من إشعار إشعار استلام التبرع، فاضبط شرطه على doc.donations وليس doc.import_batch قبل أن تعتمد حصائل التقدمات المستوردة. وإلا يصل إلى كل معطٍ بريد إلكتروني عن كل عطية قديمة."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "If your provider is in the list, pick it here (e.g. <b>GMail</b> for Gmail and Google Workspace) and the server settings on the <b>Outgoing</b> tab fill in for you. For any other provider, leave this empty and type the server settings on the <b>Outgoing</b> tab. If a System Manager has set up an Email Domain for your address, leave this empty and pick it under <b>Domain</b> instead."
+msgstr "إذا كان مزوّدك في القائمة، فاختره هنا (مثل <b>بريد جوجل</b> لـGmail وGoogle Workspace) فتُملأ إعدادات الخادم في تبويب <b>الصادر</b> عنك. لأي مزوّد آخر، اترك هذا فارغًا واكتب إعدادات الخادم في تبويب <b>الصادر</b>. إذا كان مدير النظام قد أعدّ «المجال البريد الإلكتروني» لعنوانك، فاترك هذا فارغًا واختره من <b>شبكة النطاق</b> بدلًا من ذلك."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "If your site has another app that the member can open, such as EvangelizeIT, the menu shows it under <b>Elsewhere</b>. If a row in the Portal Settings menu already opens that app, it shows only once, as that row."
@@ -16022,6 +16524,10 @@ msgstr "في المسيح،"
 msgid "In Google Calendar, add the copied link under Other calendars, From URL. Anyone with the link can see where you serve."
 msgstr "في Google Calendar، أضف الرابط المنسوخ ضمن تقاويم أخرى، من عنوان URL. يستطيع أي شخص لديه الرابط أن يرى أين تخدم."
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "In Listing and Expiry, set an End Date to take the request off the prayer lists after a season of prayer."
+msgstr "في «الإدراج والانتهاء»، حدد «تاريخ الانتهاء» لإزالة الطلب من قوائم الصلاة بعد فترة من الصلاة."
+
 #. Option for the 'Preferred Contact' (Select) field in DocType 'Cit Care
 #. Request'
 #. Option for the 'Contact' (Select) field in DocType 'Cit Person Note'
@@ -16045,6 +16551,10 @@ msgstr "في أي حقل تختار فيه شخصًا، يمكنك كتابة ا
 #, python-brace-format
 msgid "In at {0}"
 msgstr "وصل في {0}"
+
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "In inches. Both must be above zero or the record won't save. Match the stock actually loaded, or tags will print clipped."
+msgstr "بالبوصة. يجب أن يكون الاثنان أكبر من الصفر وإلا فلن يُحفظ السجل. طابق الورق المحمّل فعلًا، وإلا ستُطبع البطاقات مقصوصة."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "In other countries, and with other providers, read the provider's rules. When someone replies STOP, the provider blocks every later text to that number until they reply START."
@@ -16115,6 +16625,10 @@ msgstr "غير نشط منذ"
 msgid "Inactive Threshold (Days)"
 msgstr "حد الخمول (بالأيام)"
 
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Inactive ministries are kept for history but hidden from active rosters and pickers.<br><br><b>Set the Status to continue.</b>"
+msgstr "الخدمات غير النشطة تُحفظ للتاريخ لكنها تُخفى من القوائم النشطة وقوائم الاختيار.<br><br><b>حدد الحالة للمتابعة.</b>"
+
 #. Description of the 'Status' (Link) field in DocType 'Cit Missionary'
 msgid "Inactive ones are left off the website, directory and Missionary of the Week."
 msgstr "لا يظهر غير النشطين على الموقع الإلكتروني ولا في الدليل ولا في مرسَل الأسبوع."
@@ -16156,6 +16670,18 @@ msgstr "الدخل"
 msgid "Income Statement"
 msgstr "قائمة الدخل"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Incoming Port"
+msgstr "المنفذ الوارد"
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Incoming Server"
+msgstr "الخادم الوارد"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "Individual Gifts"
+msgstr "العطايا الفردية"
+
 msgid "Install"
 msgstr "تثبيت"
 
@@ -16183,6 +16709,10 @@ msgstr "عدد صحيح"
 msgid "Intake"
 msgstr "تقييم أولي"
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Intake, Active, then Closed, or Referred if the case passes to someone outside the church. Set the End Date at the same time."
+msgstr "«تقييم أولي»، ثم «نشط»، ثم «مغلق»، أو «مُحال» إذا انتقلت الحالة إلى شخص خارج الكنيسة. حدد «تاريخ الانتهاء» في الوقت نفسه."
+
 #. Label of the interest (Data) field in DocType 'Cit Connection Card Interest'
 #. Label of the interest (Link) field in DocType 'Cit Connection Card Interest
 #. Row'
@@ -16196,6 +16726,10 @@ msgstr "الاهتمامات: {0}"
 
 msgid "Internal"
 msgstr "داخلي"
+
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Introduction"
+msgstr "مقدمة"
 
 msgid "Invalid Email"
 msgstr "بريد إلكتروني غير صالح"
@@ -16421,6 +16955,10 @@ msgstr "المقام"
 msgid "Key Reports"
 msgstr "التقارير الرئيسية"
 
+#. Title of a step in the Form Tour 'Song'
+msgid "Key and Tempo"
+msgstr "المقام والسرعة"
+
 #, python-brace-format
 msgid "Key of {0}"
 msgstr "مقام {0}"
@@ -16456,6 +16994,10 @@ msgstr "ضبط التصنيف بواسطة"
 msgid "Label Set On"
 msgstr "تاريخ ضبط التصنيف"
 
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "Label Size"
+msgstr "مقاس الملصق"
+
 #. Label of the label_width (Float) field in DocType 'Cit Check In Printer'
 #. Label of the label_width (Float) field in DocType 'Cit Check-In Settings'
 msgid "Label Width (in)"
@@ -16468,6 +17010,10 @@ msgstr "يجب أن يكون عرض الملصق وارتفاعه أكبر من 
 #. Settings'
 msgid "Label width in inches. Common name tag labels are 4 x 2 in (Zebra) and 2.25 x 1.25 in (Dymo)."
 msgstr "عرض الملصق بالبوصة. الملصقات الشائعة لبطاقات الأسماء هي 4 × 2 بوصة (Zebra) و2.25 × 1.25 بوصة (Dymo)."
+
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Landing Page"
+msgstr "الصفحة المقصودة"
 
 #. Label of the language (Data) field in DocType 'Cit Bible Translation'
 msgid "Language"
@@ -16680,6 +17226,10 @@ msgstr "اتركه فارغًا لاستخدام عملة الموقع."
 msgid "Leave group"
 msgstr "مغادرة المجموعة"
 
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Leave it empty for an open-ended assignment. When care passes to someone else, end this row and add a new one instead of editing it, so you keep the history."
+msgstr "اتركه فارغًا لتكليف غير محدد المدة. عندما تنتقل الرعاية إلى شخص آخر، أنهِ هذا الصف وأضف صفًا جديدًا بدلًا من تعديله، حتى تحتفظ بالتاريخ."
+
 #. Description of the 'Church' (Link) field in DocType 'Cit AI Reviewer'
 msgid "Leave it empty on a site with one church."
 msgstr "اتركه فارغًا في موقع فيه كنيسة واحدة."
@@ -16690,6 +17240,10 @@ msgstr "استبعادي من ميزات الذكاء الاصطناعي في ا
 #. Description of a field in the update-your-details Web Form
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "استبعادي من دليل الأعضاء ودليل الكنيسة المطبوع وأعياد الميلاد والذكريات السنوية في النشرة."
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Leave this <strong>checked</strong> for IMAP (recommended) so that read/unread state and folders stay in sync between this site and your other mail apps. Uncheck only if your provider supports just POP3."
+msgstr "أبقِ هذا <strong>محددًا</strong> لاستخدام IMAP (موصى به) حتى تبقى حالة القراءة والمجلدات متزامنة بين هذا الموقع وتطبيقات بريدك الأخرى. ألغِ التحديد فقط إذا كان مزوّدك لا يدعم إلا POP3."
 
 #. Description of the 'Link Only' (Check) field in DocType 'Cit Event'
 msgid "Leave this event off the calendar, the feed and the home page. People with its link can still open it. Event names are a counter, so someone could guess the link. Don't use this to hide private events."
@@ -16765,6 +17319,10 @@ msgstr "تم حذف {0} من المُشغِّلات أو الإجراءات ال
 msgid "Left out: {0}"
 msgstr "تم الحذف: {0}"
 
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Left unticked, the page shows the address on the Church record, so you only have one to keep right. Tick it only if enquiries go somewhere else, such as a post box or an office away from the building."
+msgstr "إذا تُرك دون تحديد، تعرض الصفحة العنوان الموجود في سجل الكنيسة، فيبقى عندك عنوان واحد فقط تحافظ على صحته. حدده فقط إذا كانت الاستفسارات تذهب إلى مكان آخر، مثل صندوق بريد أو مكتب بعيد عن المبنى."
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Donation'
 msgid "Legacy ID"
 msgstr "المعرّف القديم"
@@ -16791,6 +17349,10 @@ msgstr "اسمح لمن لم يسجلوا الدخول بالتسجيل في ص�
 #. Gateway'
 msgid "Let the giver add the processing fee to the gift."
 msgstr "السماح للمعطي بإضافة رسوم المعالجة إلى العطية."
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Let visitors give without logging in. When off, givers must sign in so each gift links to their Person record."
+msgstr "اسمح للزوار بالعطاء دون تسجيل الدخول. عند إيقافه، يجب على المعطين تسجيل الدخول حتى ترتبط كل عطية بسجل الشخص."
 
 #. Title of the Module Onboarding 'Web Site'
 msgid "Let's Set Up Your Public Church Website."
@@ -16905,12 +17467,44 @@ msgstr "رابط"
 msgid "Link Only"
 msgstr "بالرابط فقط"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Link a Vendor to track spend per supplier over time. Optional for one-off reimbursements."
+msgstr "اربط مستفيدًا لتتبع الإنفاق لكل مورّد مع الوقت. اختياري للتعويضات التي تحدث مرة واحدة."
+
+#. Description of a step in the Form Tour 'Church'
+msgid ""
+"Link a physical address to this church.\n"
+"It may be used on the public website."
+msgstr ""
+"اربط عنوانًا فعليًا بهذه الكنيسة.\n"
+"قد يُستخدم في الموقع العام."
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Link an Address for mapping and directions."
+msgstr "اربط «عنوان» للخرائط والاتجاهات."
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Link the Location so you can see all assets in a room or building at a glance."
+msgstr "اربط «مكان» لترى كل الأصول في قاعة أو مبنى بنظرة واحدة."
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Link the records this task is about, such as a Person, a Room or an Event. Tick Done as each one is finished."
+msgstr "اربط السجلات التي تخصها المهمة، مثل شخص أو قاعة أو فعالية. حدد «منجز» عند الانتهاء من كل منها."
+
 #. Description of the 'Associations' (Table) field in DocType 'Cit Event'
 msgid "Link this event to other church documents (e.g. Ministry, Group, Sermon, etc)."
 msgstr "اربط هذه الفعالية بمستندات كنسية أخرى (مثل الخدمة أو المجموعة أو العظة وغيرها)."
 
 msgid "Link to Request"
 msgstr "رابط إلى الطلب"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "Link to a Gathering"
+msgstr "الربط باجتماع"
+
+#. Title of a step in the Form Tour 'Room Booking'
+msgid "Linked Event"
+msgstr "الفعالية المرتبطة"
 
 #. Label of the linked_on (Datetime) field in DocType 'Cit Connected Site
 #. Member'
@@ -16920,6 +17514,10 @@ msgstr "تاريخ الربط"
 #. Label of the section_break_kwag (Section Break) field in DocType 'Cit Task'
 msgid "Linked Records"
 msgstr "سجلات مرتبطة"
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Linking a Group lets ministry membership and communication flow from your existing people groups."
+msgstr "ربط «مجموعة» يجعل عضوية الخدمة والتواصل معها يأتيان من مجموعات الأشخاص الموجودة لديك."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Linking each collection to its Event lets you compare giving across the different kinds of service later."
@@ -16935,9 +17533,25 @@ msgstr "قائمة"
 msgid "List the <a href=\"/desk/manual%3A-people\">People</a> the record is about in the <b>People</b> table on the Details tab. For a family, that's the parents and the children. For an organization, it's your contact person there. To add a whole household at once, click <b>Add Family</b> under the table and pick the <a href=\"/desk/manual%3A-people\">Family</a>. Everyone in the family who isn't listed yet is added to the table. Save the form to keep them."
 msgstr "اسرد <a href=\"/desk/manual%3A-people\">الأشخاص</a> الذين يخصهم السجل في جدول <b>الأشخاص</b> في تبويب التفاصيل. للعائلة، هم الوالدان والأولاد. وللمنظمة، هو الشخص الذي تتواصل معه هناك. لإضافة أسرة كاملة دفعة واحدة، انقر على <b>إضافة عائلة</b> تحت الجدول واختر <a href=\"/desk/manual%3A-people\">العائلة</a>. يُضاف إلى الجدول كل من في العائلة ممن لم يُدرج بعد. احفظ النموذج للاحتفاظ بهم."
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "List the People"
+msgstr "أدرج الأشخاص"
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "List the People this missionary record is about, such as a couple and their children, or the contact person at a supported organization or ministry. If someone isn't in the system, create their Person first. Add Family lists a whole household at once."
+msgstr "أدرج الأشخاص الذين يخصهم سجل المرسَل هذا، مثل زوجين وأولادهما، أو جهة الاتصال في هيئة أو خدمة مدعومة. إذا لم يكن أحدهم في النظام، فأنشئ سجل «شخص» له أولًا. وتُدرج «إضافة عائلة» أهل بيت كاملين دفعة واحدة."
+
 #. Description of the 'Steps' (Section Break) field in DocType 'Cit Pathway'
 msgid "List the steps in the order people usually take them. Someone can do a later step before an earlier one."
 msgstr "اسرد الخطوات بالترتيب الذي يسلكه الأشخاص عادة. يمكن للشخص أن ينجز خطوة لاحقة قبل خطوة سابقة."
+
+#. Description of a step in the Form Tour 'Room'
+msgid "List the ways this room can be set up, such as Banquet or Theatre, each with its own name. A booking can then choose one of them."
+msgstr "أدرج طرق تجهيز هذه القاعة، مثل الولائم أو المسرح، ولكل منها اسمها. ويمكن للحجز بعدها اختيار إحداها."
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "List this missionary on the public missions webpage (still honoring the Sensitive flag)."
+msgstr "أدرج هذا المرسَل في صفحة الإرساليات العامة (مع مراعاة علامة «حساس»)."
 
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
@@ -16956,6 +17570,10 @@ msgstr "يعرض الأعضاء تحت كل مجموعة حُدد فيها ال�
 
 msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
 msgstr "يعرض أشخاص هذه الكنيسة، مع اسمها على الغلاف. اتركه فارغًا لتضمين كل كنيسة يمكنك رؤيتها."
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Lists the series on the public sermons webpage with its image and description."
+msgstr "يدرج السلسلة في صفحة العظات العامة مع صورتها ووصفها."
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -17046,6 +17664,14 @@ msgstr "جداول البحث مثل حالة العضو ونوع العضوية
 msgid "Low"
 msgstr "منخفض"
 
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Low through Urgent. This sets the Due On date: Urgent 1 day, High 3 days, Medium 7 days, Low 14 days. If you change the urgency later, the due date moves with it."
+msgstr "من «منخفض» إلى «عاجل». يحدد هذا «موعد الاستحقاق»: «عاجل» يوم واحد، و«مرتفع» 3 أيام، و«متوسط» 7 أيام، و«منخفض» 14 يومًا. إذا غيّرت درجة الاستعجال لاحقًا، يتغير موعد الاستحقاق معها."
+
+#. Title of a step in the Form Tour 'Song'
+msgid "Lyric Slides"
+msgstr "شرائح الكلمات"
+
 #. Option for the 'Gender' (Select) field in DocType 'Cit Planning Center
 #. Import'
 msgid "M"
@@ -17102,6 +17728,10 @@ msgstr "عنوان المراسلة"
 msgid "Main"
 msgstr "رئيسي"
 
+#. Title of a step in the Form Tour 'Belief'
+msgid "Make It Public"
+msgstr "اجعله عامًا"
+
 msgid "Make Slides from ChordPro"
 msgstr "إنشاء شرائح من ChordPro"
 
@@ -17119,6 +17749,10 @@ msgstr "تقديم تعهد"
 
 msgid "Make it my main email"
 msgstr "جعله بريدي الإلكتروني الرئيسي"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Make the sermon (with its audio and notes) public on the website."
+msgstr "اجعل العظة (مع صوتها وملاحظاتها) عامة في الموقع الإلكتروني."
 
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group'
 msgid "Make this group visible on the /groups portal page to members (and to anyone if the group is Public)."
@@ -17280,6 +17914,10 @@ msgstr "تم وسمه كغير مستجاب بعد."
 #, python-brace-format
 msgid "Marked {0} inactive."
 msgstr "تم وسم {0} كغير نشط."
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Master Switch"
+msgstr "المفتاح الرئيسي"
 
 msgid "Matthew 10:8"
 msgstr "متى 10:8"
@@ -17507,6 +18145,10 @@ msgstr "يتعهد الأعضاء في صفحة <b>التعهدات</b> في ب�
 msgid "Members can see the events where they serve in the calendar on their phone or computer. On the Serving page, they click <b>Make a calendar link</b>, then <b>Subscribe</b>, or copy the link into their calendar app. The calendar keeps itself up to date. Anyone with the link can see where the member serves, so if it was shared by mistake, <b>Stop this link and make a new one</b> replaces it."
 msgstr "يستطيع الأعضاء رؤية الفعاليات التي يخدمون فيها في التقويم على هواتفهم أو حواسيبهم. في صفحة الخدمة، ينقرون على <b>إنشاء رابط تقويم</b>، ثم <b>اشتراك</b>، أو ينسخون الرابط إلى تطبيق التقويم. يحدّث التقويم نفسه تلقائيًا. ويستطيع أي شخص معه الرابط رؤية أين يخدم العضو، لذلك يستبدل <b>إيقاف هذا الرابط وإنشاء رابط جديد</b> رابطًا شُورك بالخطأ."
 
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Members can submit Care Requests themselves through the portal's Care Request form, so expect their own words here rather than a tidy summary."
+msgstr "يستطيع الأعضاء تقديم طلبات الرعاية بأنفسهم عبر نموذج طلب الرعاية في البوابة، فتوقّع هنا كلماتهم لا ملخصًا مرتبًا."
+
 #. Description of the 'Allow Self Check-In' (Check) field in DocType 'Cit Event
 #. Type'
 msgid "Members may check themselves in to Events of this type at a self check-in kiosk or with a pre check-in code."
@@ -17575,6 +18217,14 @@ msgstr "يصبح نوع العضوية"
 msgid "Membership Types"
 msgstr "أنواع العضوية"
 
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Membership says how this person is connected to the church: Member, Regular Attender, Visitor or Contact.\n"
+"Adding a Membership life event sets Member for you. Let's choose Visitor for now.<br><br><b>Pick a Membership to continue.</b>"
+msgstr ""
+"تبيّن «العضوية» صلة هذا الشخص بالكنيسة: عضو، أو مواظب على الحضور، أو زائر، أو جهة اتصال.\n"
+"إضافة حدث حياتي للعضوية تضبط الحقل على «عضو» عنك. لنختر «زائر» الآن.<br><br><b>اختر العضوية للمتابعة.</b>"
+
 msgid "Memo"
 msgstr "مذكرة"
 
@@ -17641,6 +18291,10 @@ msgstr "الرسالة: {0}"
 #. Label of the messages_tab (Tab Break) field in DocType 'Cit Giving Settings'
 msgid "Messages"
 msgstr "رسائل"
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
+msgstr "تُرسل الرسائل من صفحة الاتصال إلى هذا العنوان. استخدم صندوق بريد يقرؤه أحد، مثل عنوان المكتب، لا عنوان شخص بعينه."
 
 msgid "Method"
 msgstr "الطريقة"
@@ -17808,6 +18462,10 @@ msgstr "مُرسَل"
 msgid "Missionary Agencies"
 msgstr "الهيئات الإرسالية"
 
+#. Title of the Form Tour 'Missionary Agency'
+msgid "Missionary Agency"
+msgstr "هيئة إرسالية"
+
 #. Label of a Sidebar Item
 #. Name of a report
 msgid "Missionary Letters"
@@ -17880,6 +18538,10 @@ msgstr "النموذج غير مسموح به"
 
 msgid "Model check"
 msgstr "فحص النموذج"
+
+#. Title of a step in the Form Tour 'Church Manager'
+msgid "Module Profile"
+msgstr "ملف تعريف الوحدة"
 
 #. Label of a Sidebar Item
 msgid "Module Settings"
@@ -18075,6 +18737,10 @@ msgstr "يذكر شخصًا آخر"
 msgid "Names the Churchit guide"
 msgstr "يذكر دليل Churchit"
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Navbar"
+msgstr "نافبار"
+
 msgid "Needed"
 msgstr "مطلوب"
 
@@ -18114,6 +18780,10 @@ msgstr "بحاجة إلى إجابتك"
 
 msgid "Negative Fund Balance"
 msgstr "رصيد صندوق سالب"
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Nest this under a parent to build a campus → building → area tree."
+msgstr "ضعه تحت مكان أب لبناء شجرة حرم → مبنى → منطقة."
 
 msgid "Net"
 msgstr "الصافي"
@@ -18552,6 +19222,10 @@ msgstr "لا توجد كشوف بعد"
 msgid "No status"
 msgstr "بلا حالة"
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "No switch stops staff who paste church data into an AI tool, or AI in other apps and browser extensions. That's up to your church's own policy. On a site with Flow, the sections after the warnings choose the records that go only to local or zero retention models, suggestions on new requests and a check of the models."
+msgstr "لا يوجد مفتاح يمنع أفراد الطاقم من لصق بيانات الكنيسة في أداة ذكاء اصطناعي، أو يمنع الذكاء الاصطناعي في التطبيقات وإضافات المتصفح الأخرى. هذا متروك لسياسة كنيستك. في الموقع المزوّد بـFlow، تختار الأقسام التي تلي التحذيرات السجلات التي لا تذهب إلا إلى نماذج محلية أو لا تحتفظ بالبيانات، والاقتراحات على الطلبات الجديدة، وفحصًا للنماذج."
+
 msgid "No training"
 msgstr "بلا تدريب"
 
@@ -18961,6 +19635,10 @@ msgstr "في الفعالية، اذكر المناصب التي تحتاج إل
 msgid "On file now: {0}"
 msgstr "المسجل حاليًا: {0}"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "On submit, this comes out of the Expense Type's fund and lowers its balance.<br><br><b>Enter the Amount to continue.</b>"
+msgstr "عند الاعتماد، يُخصم هذا من صندوق نوع المصروف ويقل رصيده.<br><br><b>أدخل المبلغ للمتابعة.</b>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "On the <b>Registration</b> tab of the Event:"
 msgstr "في علامة التبويب <b>التسجيل</b> في الفعالية:"
@@ -19001,12 +19679,20 @@ msgstr "في صفحة الخدمة، <b>إظهار الجدول</b> يفتح ت�
 msgid "On the Support tab, record the <b>Support Amount</b>, the <b>Support Frequency</b>, the <b>Support Start Date</b> and the <b>Support End Date</b>. The end date can't be before the start date. After the Support End Date, the bulletin no longer picks the missionary as the Missionary of the Week, but the website still shows them until you set the status to Inactive."
 msgstr "في تبويب الدعم، سجّل <b>مبلغ الدعم</b> و<b>تكرار الدعم</b> و<b>تاريخ بدء الدعم</b> و<b>تاريخ انتهاء الدعم</b>. لا يمكن أن يسبق تاريخ الانتهاء تاريخ البدء. بعد تاريخ انتهاء الدعم، لا تختار النشرة المرسَل مرسَلًا للأسبوع. ويظل الموقع الإلكتروني يعرضه حتى تجعل حالته غير نشط."
 
+#. Description of a step in the Form Tour 'Missionary'
+msgid "On the Support tab: the amount the church gives each period. Pair it with Support Frequency. With an amount set, Auto-create Expenses makes a draft Expense each period for staff to review."
+msgstr "في تبويب «الدعم»: المبلغ الذي تعطيه الكنيسة كل فترة. اقرنه بـ«تكرار الدعم». عند تحديد مبلغ، ينشئ خيار «إنشاء المصروفات تلقائيًا» مصروفًا بحالة مسودة كل فترة ليراجعه الطاقم."
+
 msgid "On this site, turning AI on starts Flow, Frappe's AI agents, at once. People with the Flow User role, and System Managers, can chat with AI agents in the desk. A chat works with the person's own permissions and sends what it reads to the AI model that a System Manager added in Flow. Each Flow trigger that is on can start chats, and those chats approve their own changes."
 msgstr "في هذا الموقع، يؤدي تفعيل الذكاء الاصطناعي إلى تشغيل Flow، وكلاء الذكاء الاصطناعي في Frappe، فورًا. يستطيع الأشخاص الذين لهم صلاحية مستخدم Flow، ومديرو النظام، الدردشة مع وكلاء الذكاء الاصطناعي في المكتب. تعمل المحادثة بصلاحيات الشخص نفسه وترسل ما تقرؤه إلى نموذج الذكاء الاصطناعي الذي أضافه مدير النظام في Flow. وكل مُشغِّل في Flow مفعّل يستطيع بدء محادثات، وتوافق تلك المحادثات على تغييراتها بنفسها."
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "Once a request is Answered, Archived, Closed, not approved or past its End Date, members other than the person who asked can't open it or pray for it, even from a link in an old email."
 msgstr "بعد أن يصبح الطلب مستجابًا أو مؤرشفًا أو مغلقًا أو غير معتمد أو يتجاوز تاريخ انتهائه، لا يستطيع الأعضاء غير الشخص الذي طلب فتحه أو الصلاة من أجله، حتى من رابط في بريد إلكتروني قديم."
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "Once the list is filled, edit it freely. If you add a request marked private, it won't save, since those are never printed."
+msgstr "بعد ملء القائمة، عدّلها كما تشاء. إذا أضفت طلبًا معلَّمًا بأنه خاص فلن يُحفظ، لأن تلك الطلبات لا تُطبع أبدًا."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Once your church's Default Bible Translation has its text, verses print with their words. Until then, only the reference prints. A section with nothing to print is left out."
@@ -19055,6 +19741,10 @@ msgstr "عطية واحدة في حصيلة التقدمات: من أعطاها�
 #. Description of a DocType
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "بند واحد من برنامج فعالية، مثل ترنيمة أو قراءة أو العظة."
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "One line per Expense Type, with what you plan to spend. <b>Add All Expense Types</b> in the grid menu starts you from the full list. Actuals are matched to a line by Expense Type, so a type you leave out isn't tracked. A parent type already includes its children, so budgeting both counts that spending twice.<br><br><b>Add at least one line to continue.</b>"
+msgstr "بند واحد لكل نوع مصروف، بالمبلغ الذي تخطط لإنفاقه. خيار <b>إضافة كل أنواع المصروفات</b> في قائمة الجدول يبدأ لك بالقائمة الكاملة. تُطابَق المصروفات الفعلية مع البند حسب نوع المصروف، فالنوع الذي تتركه لا يُتتبَّع. ويشمل النوع الأب أنواعه الفرعية، فوضع ميزانية لكليهما يحسب ذلك الإنفاق مرتين.<br><br><b>أضف بندًا واحدًا على الأقل للمتابعة.</b>"
 
 #. Description of a DocType
 msgid "One meeting or step in a Discipline Case."
@@ -19106,9 +19796,21 @@ msgstr "صف واحد من دفتر الصندوق: مال أضافته حصيل
 msgid "One row per gift. Leave Person blank for anonymous cash. Split a check across funds with one row per fund."
 msgstr "صف لكل عطية. اترك الشخص فارغًا للنقد المجهول. وزّع شيكًا على عدة صناديق بصف لكل صندوق."
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "One row per meeting, with its notes. This is the confidential heart of the record; keep the Summary above it to what a colleague may safely read."
+msgstr "صف لكل لقاء مع ملاحظاته. هذا هو الجزء السري من السجل؛ فاقصر حقل «ملخص» أعلاه على ما يجوز لزميل أن يقرأه."
+
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "One row per year or milestone. If the table is empty, the section is left out of the page entirely, so there's no harm in skipping it."
+msgstr "صف لكل سنة أو محطة مهمة. إذا كان الجدول فارغًا يُحذف القسم من الصفحة كليًا، فلا ضرر في تخطيه."
+
 #. Description of a DocType
 msgid "One run of a follow-up workflow action on a card. It's kept so that the action never runs twice for the same event."
 msgstr "تشغيل واحد لإجراء من تسلسل المتابعة على بطاقة. يُحتفظ بالتشغيل لكي لا يُنفَّذ الإجراء مرتين للحدث نفسه."
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "One sign-up per person per event. When a Church User saves, their own Person record is always used, so only a manager can sign others up."
+msgstr "تسجيل واحد لكل شخص في كل فعالية. عندما يحفظ مستخدم الكنيسة، يُستخدم دائمًا سجله الشخصي، فلا يستطيع تسجيل الآخرين إلا مدير."
 
 #. Description of a DocType
 msgid "One slide of a Sermon: a record from Churchit, or a passage of Scripture."
@@ -19117,6 +19819,10 @@ msgstr "شريحة واحدة من عظة: سجل من Churchit، أو مقطع 
 #. Description of a DocType
 msgid "One slide of a song's words, with an optional background picture."
 msgstr "شريحة واحدة من كلمات ترنيمة، مع صورة خلفية اختيارية."
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "One subject per line. The visitor picks one, so you can tell a prayer request from a booking question. A new site has a list of church subjects."
+msgstr "موضوع واحد في كل سطر. يختار الزائر واحدًا، فتميّز طلب الصلاة من سؤال الحجز. في الموقع الجديد قائمة بموضوعات كنسية."
 
 #, python-brace-format
 msgid "One text to a shared phone number also reaches {0}."
@@ -19192,6 +19898,10 @@ msgstr "لا يستطيع تسجيل مغادرة المعدات أو وصوله
 #. Person'
 msgid "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members can't see them on their Personal Details page."
 msgstr "لا يرى هذه الملاحظات إلا مستخدمو مدير الكنيسة ومحرر أشخاص الكنيسة وتسجيل الوصول في الكنيسة. لا يراها الأعضاء في صفحة بياناتهم الشخصية."
+
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Only Church Pastoral Care, Church Manager and System Manager users can open a counseling case. Other staff and members can't read it unless a manager shares it with them. Name the counselor so the users who can open the case know who leads it."
+msgstr "لا يستطيع فتح حالة المشورة إلا مستخدمو الرعاية الرعوية في الكنيسة ومدير الكنيسة ومدير النظام. ولا يقرؤها باقي الطاقم والأعضاء ما لم يشاركها معهم أحد المديرين. سمِّ المشير حتى يعرف من يستطيعون فتح الحالة من يتولاها."
 
 msgid "Only Churches and Cards a Day of a connected site can change by hand."
 msgstr "لا يمكن أن يُغيَّر يدويًا في الموقع المتصل إلا الكنائس والبطاقات في اليوم."
@@ -19329,6 +20039,10 @@ msgstr "لا يستطيع إزالة وقتها المحجوب إلا مسؤول
 
 msgid "Only applies while Missions is ticked on the Your Church step."
 msgstr "ينطبق فقط ما دامت الإرساليات محددة في خطوة كنيستك."
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Only audio files will save here, so a PDF of the agenda can't end up in this field by accident. A player appears below it once the record is saved."
+msgstr "لا تُحفظ هنا إلا ملفات الصوت، فلا يقع ملف PDF لجدول الأعمال في هذا الحقل بالخطأ. ويظهر مشغّل تحته بعد حفظ السجل."
 
 #. Label of the private_model_doctypes (Table MultiSelect) field in DocType
 #. 'Cit AI Settings'
@@ -19651,6 +20365,18 @@ msgstr "العمليات"
 msgid "Operations Manual"
 msgstr "دليل العمليات"
 
+#. Description of a step in the Form Tour 'Fund'
+msgid "Optional window for time-bound funds (e.g. a one-year building drive). Leave blank for a permanent fund."
+msgstr "فترة اختيارية للصناديق المحددة بوقت (مثل حملة بناء لمدة سنة). اتركها فارغة للصندوق الدائم."
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Optional. Link the Event the room is for, so the event and its room aren't tracked in two unconnected places."
+msgstr "اختياري. اربط الفعالية التي تُستخدم القاعة لأجلها، حتى لا تُتتبَّع الفعالية وقاعتها في مكانين غير متصلين."
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Optional. Set a target and the Goal Progress bar fills as the Balance grows. It's useful for building or missions campaigns."
+msgstr "اختياري. حدد هدفًا فيمتلئ شريط «التقدم نحو الهدف» كلما زاد «رصيد» الصندوق. مفيد لحملات البناء أو الإرساليات."
+
 #. Description of the 'Repeat Until' (Date) field in DocType 'Cit Event'
 msgid "Optional. Stop auto-creating new occurrences after this date."
 msgstr "اختياري. أوقف الإنشاء التلقائي لتكرارات جديدة بعد هذا التاريخ."
@@ -19751,6 +20477,14 @@ msgstr "صادر"
 msgid "Outcome"
 msgstr "النتيجة"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Outgoing Port"
+msgstr "المنفذ الصادر"
+
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Outgoing Server"
+msgstr "خادم الإرسال"
+
 #, python-brace-format
 msgid "Outgoing email is not configured. Set up a default {0} first."
 msgstr "البريد الإلكتروني الصادر غير مُعدّ. أعدّ {0} افتراضيًا أولًا."
@@ -19801,6 +20535,10 @@ msgstr "الصفحة"
 msgid "Page Numbers"
 msgstr "أرقام الصفحات"
 
+#. Title of a step in the Form Tour 'About Us Settings'
+msgid "Page Title"
+msgstr "عنوان الصفحة"
+
 msgid "Page parents"
 msgstr "نداء الوالدين"
 
@@ -19843,6 +20581,10 @@ msgstr "المكان الأصل"
 msgid "Parent Task"
 msgstr "المهمة الأصل"
 
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Part of a Series"
+msgstr "جزء من سلسلة"
+
 #, python-brace-format
 msgid "Part of the church but no login yet? Ask {0}the church office{1} to invite you."
 msgstr "أنت جزء من الكنيسة لكن ليس لديك حساب بعد؟ اطلب من {0}مكتب الكنيسة{1} أن يدعوك."
@@ -19855,6 +20597,10 @@ msgstr "مقاطع تحفظها"
 
 msgid "Passed"
 msgstr "نجح"
+
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Password"
+msgstr "كلمة السر"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Past weeks show 0 for members, groups and serving, because Churchit has no way to know what those numbers were. A week that already has a record keeps its numbers. If you change the first day of the week in System Settings, the weeks around the change overlap."
@@ -19933,6 +20679,10 @@ msgstr "بوابة الدفع"
 #. Label of the gateways (Table) field in DocType 'Cit Giving Settings'
 msgid "Payment Gateways"
 msgstr "بوابات الدفع"
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Payment Methods"
+msgstr "طرق الدفع"
 
 #. Label of the payment_reference (Data) field in DocType 'Cit Expense'
 msgid "Payment Reference"
@@ -20358,8 +21108,16 @@ msgstr "اختر فعالية"
 msgid "Pick another translation, or try again."
 msgstr "اختر ترجمة أخرى، أو حاول مرة أخرى."
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Pick bookable equipment for this booking. To book only equipment, leave Room empty. Equipment that another booking holds at the same time is refused."
+msgstr "اختر معدات قابلة للحجز لهذا الحجز. لحجز المعدات وحدها، اترك «قاعة» فارغة. تُرفض المعدات التي يحجزها حجز آخر في الوقت نفسه."
+
 msgid "Pick one of the groups below, or ask a leader to add you."
 msgstr "اختر إحدى المجموعات أدناه، أو اطلب من قائد أن يضيفك."
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Pick the Person this request is for, or leave it blank for a general request. To pray for another kind of record, such as a Missionary, change Prayer For Type first."
+msgstr "اختر «شخص» الذي يخصه الطلب، أو اتركه فارغًا لطلب عام. للصلاة من أجل نوع آخر من السجلات، مثل مرسَل، غيّر «نوع الصلاة من أجل» أولًا."
 
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "اختر ألوان موقعك الإلكتروني وبوابة الأعضاء، ثم احفظ. لكل قالب صفحة فاتحة وأخرى داكنة. تفتح المعاينة صفحتك الرئيسية بقالب قبل أن تحفظ."
@@ -20381,6 +21139,10 @@ msgstr "يُختار تلقائيًا بالتناوب من المرسلين ا�
 
 msgid "Picked in the list"
 msgstr "مختار في القائمة"
+
+#. Description of a step in the Form Tour 'Vendor'
+msgid "Picking this vendor on an Expense fills the type in for you, so a recurring bill is categorized the same way every month and the budget reports line up."
+msgstr "اختيار هذا المستفيد في مصروف يملأ النوع عنك، فتُصنَّف الفاتورة المتكررة بالطريقة نفسها كل شهر وتتطابق تقارير الميزانية."
 
 #. Label of the pickup_section (Section Break) field in DocType 'Cit Event
 #. Check-In'
@@ -20522,6 +21284,18 @@ msgstr "التعهدات"
 msgid "Podcast"
 msgstr "بودكاست"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Port"
+msgstr "المنفذ"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Port for the incoming server. Common values: <strong>993</strong> for IMAP+SSL, <strong>995</strong> for POP3+SSL, <strong>143</strong> for plain IMAP. If unsure, try 993."
+msgstr "منفذ الخادم الوارد. القيم الشائعة: <strong>993</strong> لـIMAP+SSL، و<strong>995</strong> لـPOP3+SSL، و<strong>143</strong> لـIMAP العادي. إذا لم تكن متأكدًا فجرّب 993."
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Port for the outgoing server. Common values: <strong>587</strong> with TLS (most common), <strong>465</strong> with SSL, <strong>25</strong> plain (rarely allowed). If unsure, try 587."
+msgstr "منفذ الخادم الصادر. القيم الشائعة: <strong>587</strong> مع TLS (الأكثر شيوعًا)، و<strong>465</strong> مع SSL، و<strong>25</strong> دون تشفير (نادرًا ما يُسمح به). إذا لم تكن متأكدًا فجرّب 587."
+
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 msgid "Portal"
 msgstr "البوابة"
@@ -20578,6 +21352,10 @@ msgstr "المناصب"
 #. Label of a Sidebar Item
 msgid "Positions Ending"
 msgstr "مناصب تنتهي"
+
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Positions print in the order you list them here, and a position nobody holds on the bulletin's date is left out rather than printed empty."
+msgstr "تُطبع المناصب بالترتيب الذي تسردها به هنا، والمنصب الذي لا يشغله أحد في تاريخ النشرة يُحذف بدلًا من طباعته فارغًا."
 
 msgid "Possible Duplicate"
 msgstr "تكرار محتمل"
@@ -20789,6 +21567,10 @@ msgstr "عرض"
 msgid "Presentation History"
 msgstr "سجل العروض"
 
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Presentation Slides"
+msgstr "شرائح العرض"
+
 #. Label of the presented_by (Link) field in DocType 'Cit Sermon Presentation'
 msgid "Presented By"
 msgstr "من تقديم"
@@ -20950,6 +21732,14 @@ msgstr "يُطبع في أسفل كل كشف. تحتاج الكنائس في ا�
 msgid "Printed at the foot of the front cover, in the church's default translation."
 msgstr "يُطبع أسفل الغلاف الأمامي، بترجمة الكنيسة الافتراضية."
 
+#. Description of a step in the Form Tour 'Sermon Handout'
+msgid "Printed at the top of the handout. A handout made from a sermon takes the sermon's title, which is usually what you want.<br><br><b>Enter a Title to continue.</b>"
+msgstr "يُطبع في أعلى المخطط. المخطط المصنوع من عظة يأخذ عنوانها، وهو عادةً ما تريده.<br><br><b>أدخل العنوان للمتابعة.</b>"
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "Printed in the middle of the footer's top row, between the church name and its phone and address. Footer Items below adds the row of links under it."
+msgstr "يُطبع في وسط الصف العلوي من التذييل، بين اسم الكنيسة ورقم هاتفها وعنوانها. ويضيف «تذييل العناصر» أدناه صف الروابط تحته."
+
 #. Description of the 'Website' (Data) field in DocType 'Cit Church'
 msgid "Printed on the cover of the Church Directory."
 msgstr "يُطبع على غلاف دليل الكنيسة."
@@ -21044,6 +21834,10 @@ msgstr "السجلات الخاصة"
 msgid "Private: only the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
 msgstr "خاص: فريق الرعاية الرعوية فقط. فريق الصلاة: وفريق الصلاة أيضًا. الكنيسة كلها: كل عضو، في صفحة طلبات صلاة المجتمع وفي النشرات."
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Private: only the requester and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
+msgstr "«خاص»: مقدم الطلب وفريق الرعاية الرعوية فقط. «فريق الصلاة»: فريق الصلاة أيضًا. «الكنيسة كلها»: كل الأعضاء، في صفحة طلبات صلاة المجتمع وفي النشرات."
+
 #. Description of the 'Visibility' (Select) field in DocType 'Cit Prayer
 #. Request'
 msgid "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
@@ -21105,6 +21899,10 @@ msgstr "ملكية عامة"
 msgid "Public Key"
 msgstr "المفتاح العام"
 
+#. Description of a step in the Form Tour 'Group'
+msgid "Public groups can be shown in the member portal; combine with Show in Portal to let members find and join."
+msgstr "يمكن عرض المجموعات العامة في بوابة الأعضاء؛ اجمع ذلك مع «عرض في البوابة» ليتمكن الأعضاء من إيجادها والانضمام إليها."
+
 #. Label of the publish (Check) field in DocType 'Cit Belief'
 #. Label of the publish (Check) field in DocType 'Cit Church'
 #. Label of the publish (Check) field in DocType 'Cit Event'
@@ -21122,6 +21920,10 @@ msgstr "النشر كنموذج"
 msgid "Publish to Website"
 msgstr "النشر على الموقع الإلكتروني"
 
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Publish to list this ministry on the public website with its mission statement."
+msgstr "انشرها لإدراج هذه الخدمة في الموقع العام مع بيان رسالتها."
+
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 msgid "Published"
 msgstr "منشور"
@@ -21131,6 +21933,10 @@ msgstr "العظات المنشورة"
 
 msgid "Published sermons of the series"
 msgstr "العظات المنشورة في السلسلة"
+
+#. Title of a step in the Form Tour 'About Us Settings'
+msgid "Publishing the Page"
+msgstr "نشر الصفحة"
 
 #. Label of the purpose (Link) field in DocType 'Cit Communication Consent'
 #. Label of the purpose (Data) field in DocType 'Cit Communication Purpose'
@@ -21249,11 +22055,19 @@ msgstr "القراءة مرة أخرى"
 msgid "Read Card with AI"
 msgstr "قراءة البطاقة بالذكاء الاصطناعي"
 
+#. Title of a step in the Form Tour 'Church AI Settings'
+msgid "Read Each Warning"
+msgstr "اقرأ كل تحذير"
+
 msgid "Read a chapter in the church's translations"
 msgstr "اقرأ إصحاحًا في ترجمات الكنيسة"
 
 msgid "Read and comment"
 msgstr "القراءة والتعليق"
+
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "Read each warning before you decide. They cover what an AI app can see and change, where a hosted AI sends data, how guests' text can steer the AI, who can connect an app and what happens if you turn AI off."
+msgstr "اقرأ كل تحذير قبل أن تقرر. تشمل ما يستطيع تطبيق الذكاء الاصطناعي رؤيته وتغييره، وأين يرسل الذكاء الاصطناعي المستضاف البيانات، وكيف يمكن لنص الضيوف أن يوجّه الذكاء الاصطناعي، ومن يستطيع ربط تطبيق، وماذا يحدث إذا أوقفت الذكاء الاصطناعي."
 
 msgid "Read each warning below before you turn AI on."
 msgstr "اقرأ كل تحذير أدناه قبل أن تفعّل الذكاء الاصطناعي."
@@ -21415,6 +22229,10 @@ msgstr "سجّل الحضور في اجتماع، لا في جدول المجم�
 msgid "Record this gift as an Expense now?"
 msgstr "هل تريد تسجيل هذه العطية الآن كمصروف؟"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Record who attended here. Attendance Total updates automatically and feeds the ministry attendance charts."
+msgstr "سجّل من حضر هنا. يتحدّث «إجمالي الحضور» تلقائيًا ويغذي مخططات حضور الخدمات."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Record who came on the <b>Attendance</b> tab. Add a row for each person with an attendance type, or click <b>Add Multiple</b> under the table to add many people at once, for example from a sign-in sheet. Check-ins and sign-ups add their own rows. A person can be on only one row."
 msgstr "سجّل من حضر في علامة التبويب <b>الحضور</b>. أضف صفًا لكل شخص بنوع حضور، أو انقر على <b>إضافة عدة</b> تحت الجدول لإضافة كثيرين دفعة واحدة، مثلًا من ورقة تسجيل حضور. تضيف عمليات تسجيل الوصول والتسجيلات صفوفها بنفسها. ولا يمكن أن يكون الشخص إلا في صف واحد."
@@ -21452,6 +22270,10 @@ msgstr "التسجيل"
 #. Label of the records_tab (Tab Break) field in DocType 'Cit Person'
 msgid "Records"
 msgstr "السجلات"
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
+msgstr "يسجّل عضو الطاقم أو المتطوع الذي قام بالزيارة، ويغذي قائمة متابعة الرعاية الرعوية."
 
 #. Description of the 'Task Items' (Table) field in DocType 'Cit Task'
 msgid "Records this task is about, such as a Person or an Event. Tick Done as each one is finished."
@@ -21886,9 +22708,17 @@ msgstr "مقدم الطلب"
 msgid "Requested On"
 msgstr "تاريخ الطلب"
 
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Requested and Pending both mean <i>not yet cleared</i>. Before someone works with children, only Cleared is a pass. Cleared, Not Cleared and Expired each need a Completed On date before the record will save."
+msgstr "كلتا الحالتين «مطلوب» و«معلّق» تعنيان <i>لم تتم الإجازة بعد</i>. قبل أن يعمل شخص مع الأطفال، لا يُقبل إلا «مُجاز». وتحتاج كل من «مُجاز» و«غير مُجاز» و«منتهي الصلاحية» إلى «تاريخ الإكمال» قبل أن يُحفظ السجل."
+
 #, python-brace-format
 msgid "Requested by {0}"
 msgstr "بطلب من {0}"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Requested, Triaged, In Progress, then Resolved or Closed. Write the Resolution Notes before resolving: whoever takes the next request reads them first."
+msgstr "«مطلوب»، ثم «مُصنَّف حسب الأولوية»، ثم «قيد التنفيذ»، ثم «محلول» أو «مغلق». اكتب «ملاحظات الحل» قبل جعله محلولًا: فمن يتولى الطلب التالي يقرؤها أولًا."
 
 #. Label of the requestor (Link) field in DocType 'Cit Alms Request'
 #. Label of the requester (Link) field in DocType 'Cit Room Booking'
@@ -22103,6 +22933,10 @@ msgstr "دليل البطاقات"
 msgid "Room"
 msgstr "قاعة"
 
+#. Title of the Form Tour 'Room Booking'
+msgid "Room Booking"
+msgstr "حجز قاعة"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Room Bookings"
@@ -22314,6 +23148,10 @@ msgstr "الصف {0}: {1} يحتاج إلى {2}."
 msgid "Row {0}: {1} of {2}"
 msgstr "الصف {0}: {1} من {2}"
 
+#. Title of a step in the Form Tour 'Fund'
+msgid "Running Ledger"
+msgstr "السجل الجاري"
+
 #. Option for the 'Channel' (Select) field in DocType 'Cit Communication
 #. Consent'
 msgid "SMS"
@@ -22428,6 +23266,10 @@ msgstr "اذكر كيف نستطيع مساعدتك."
 msgid "Say what the need is."
 msgstr "اذكر ما الحاجة."
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Say what the room is for, such as 'Youth group' (required)."
+msgstr "اذكر الغرض من استخدام القاعة، مثل «مجموعة الشباب» (مطلوب)."
+
 msgid "Say what to write, the tone or the language."
 msgstr "قل ماذا تكتب، أو النبرة أو اللغة."
 
@@ -22486,6 +23328,10 @@ msgstr "الدرجة"
 msgid "Scripture"
 msgstr "النص الكتابي"
 
+#. Title of a step in the Form Tour 'Belief'
+msgid "Scripture Support"
+msgstr "السند الكتابي"
+
 msgid "Search by name"
 msgstr "بحث بالاسم"
 
@@ -22530,9 +23376,17 @@ msgstr "الأقسام لكل كنيسة"
 msgid "Sections switched on in each new Bulletin. Each Bulletin can still switch its own sections on or off."
 msgstr "الأقسام المفعّلة في كل نشرة جديدة. ما زال بإمكان كل نشرة تفعيل أقسامها أو إيقافها."
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "Security"
+msgstr "الأمان"
+
 #. Label of the security_code (Data) field in DocType 'Cit Event Check-In'
 msgid "Security Code"
 msgstr "رمز الأمان"
+
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "Security Codes"
+msgstr "رموز الأمان"
 
 msgid "See all your serving requests"
 msgstr "عرض كل طلبات الخدمة الخاصة بك"
@@ -22713,6 +23567,10 @@ msgstr "يرسل نص كل عنوان كنيسة جديد أو معدّل، دو
 msgid "Sensitive"
 msgstr "حساس"
 
+#. Title of a step in the Form Tour 'Bulletin Settings'
+msgid "Sensitive Missionaries"
+msgstr "المرسَلون الحساسون"
+
 #. Description of the 'Field Location' (Geolocation) field in DocType 'Cit
 #. Missionary'
 msgid "Sensitive missionaries are left off the public missions map."
@@ -22743,6 +23601,10 @@ msgstr "سبتمبر"
 msgid "Series"
 msgstr "السلسلة"
 
+#. Title of a step in the Form Tour 'Sermon Series'
+msgid "Series Art"
+msgstr "صورة السلسلة"
+
 msgid "Series Description"
 msgstr "وصف السلسلة"
 
@@ -22764,6 +23626,10 @@ msgstr "عظة"
 #. Label of the sermon_date (Date) field in DocType 'Cit Sermon'
 msgid "Sermon Date"
 msgstr "تاريخ العظة"
+
+#. Title of the Form Tour 'Sermon Handout'
+msgid "Sermon Handout"
+msgstr "مخطط العظة"
 
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
@@ -22823,6 +23689,10 @@ msgstr "يخدم"
 msgid "Serves where it is unsafe to be named. Never shown on the website."
 msgstr "يخدم حيث لا يكون ذكر الاسم آمنًا. لا يظهر أبدًا على الموقع الإلكتروني."
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Service"
+msgstr "خدمة"
+
 #. Label of the service_plan_tab (Tab Break) field in DocType 'Cit Event'
 msgid "Service Plan"
 msgstr "خطة العبادة"
@@ -22866,6 +23736,14 @@ msgstr "إعداد حساب البريد الإلكتروني"
 
 msgid "Set Up Meetings"
 msgstr "إعداد الاجتماعات"
+
+#. Title of the Form Tour 'Email Domain Setup'
+msgid "Set Up Your Email Domain"
+msgstr "إعداد نطاق بريدك الإلكتروني"
+
+#. Title of the Form Tour 'Email Account Setup'
+msgid "Set Up an Email Account"
+msgstr "إعداد حساب بريد إلكتروني"
 
 #. Description of the 'Person' (Link) field in DocType 'Cit Online Donation'
 msgid "Set automatically when the giver is logged in. Blank for anonymous gifts."
@@ -23070,6 +23948,10 @@ msgstr "مشاركة مع"
 msgid "Shared by the whole household. A phone or email for one person goes on that Person."
 msgstr "مشترك بين الأسرة كلها. يوضع الهاتف أو البريد الإلكتروني الخاص بشخص واحد في سجل ذلك الشخص."
 
+#. Description of a step in the Form Tour 'Family'
+msgid "Shared household addresses; the primary one appears in the Church Directory report, and the one marked as the mailing address is used for labels and statements."
+msgstr "عناوين البيت المشتركة؛ يظهر العنوان الأساسي في تقرير دليل الكنيسة، ويُستخدم العنوان المعلَّم بأنه عنوان المراسلة للملصقات والكشوف."
+
 #. Label of the is_shared (Check) field in DocType 'Cit Fund'
 #. Label of the is_shared (Check) field in DocType 'Cit Vendor'
 #. Label of the is_shared (Check) field in DocType 'Cit Belief'
@@ -23165,6 +24047,10 @@ msgstr "العرض في الدليل"
 msgid "Show in Portal"
 msgstr "عرض في البوابة"
 
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Show on Website"
+msgstr "العرض في الموقع الإلكتروني"
+
 #. Label of the cards_section (Section Break) field in DocType 'Cit Contact
 #. Verification'
 msgid "Show on the Cards"
@@ -23232,6 +24118,10 @@ msgstr "يظهر في كشوف المساهمات. في الولايات الم�
 #. Description of the 'Image' (Attach Image) field in DocType 'Cit Church'
 msgid "Shown on the bulletin, the directory cover, the podcast feed and the Locations page. For the logo in the website menu bar, set Brand Image in Website Settings."
 msgstr "تظهر في النشرة وغلاف الدليل وخلاصة البودكاست وصفحة الأماكن. لشعار شريط قائمة الموقع الإلكتروني، حدد صورة العلامة في إعدادات الموقع الإلكتروني."
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Shown on the contact page and in the footer of every public page, so it is worth filling in even if you would rather people wrote."
+msgstr "يظهر في صفحة الاتصال وفي تذييل كل صفحة عامة، فهو يستحق الملء حتى لو كنت تفضّل أن يراسلك الناس."
 
 #. Description of the 'Thank You Message' (Small Text) field in DocType 'Cit
 #. Giving Settings'
@@ -23579,6 +24469,10 @@ msgstr "حدث خطأ. يُرجى المحاولة مرة أخرى."
 msgid "Song"
 msgstr "ترنيمة"
 
+#. Title of a step in the Form Tour 'Song'
+msgid "Song Details"
+msgstr "تفاصيل الترنيمة"
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Song Usage"
@@ -23618,6 +24512,10 @@ msgstr "يجب أن يكون صندوق المصدر وصندوق الوجهة �
 #. Option for the 'Status' (Select) field in DocType 'Cit Connection Card'
 msgid "Spam"
 msgstr "بريد مزعج"
+
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Speaker"
+msgstr "المتحدث"
 
 #. Group in Cit Fund's connections
 #. Group in Cit Ministry's connections
@@ -23773,12 +24671,20 @@ msgstr "لا يمكن إرسال الكشوف بالبريد الإلكترون�
 msgid "Status"
 msgstr "الحالة"
 
+#. Description of a step in the Form Tour 'Group'
+msgid "Status (Active or Inactive) controls whether the group appears in active lists."
+msgstr "تتحكم «الحالة» (نشط أو غير نشط) في ظهور المجموعة في القوائم النشطة."
+
 #. Label of the status_changed_on (Date) field in DocType 'Cit Person'
 msgid "Status Changed On"
 msgstr "تاريخ تغيير الحالة"
 
 msgid "Status becomes Inactive and Inactive Since today. Anyone already Inactive keeps their reason."
 msgstr "تصبح الحالة غير نشط ويصبح غير نشط منذ اليوم. من كان غير نشط بالفعل يحتفظ بسببه."
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Status helps track the number of answered/active requests. Active ones show to those allowed to pray.<br><br><b>Set the Status to continue.</b>"
+msgstr "تساعد «الحالة» على تتبع عدد الطلبات المستجابة والنشطة. تظهر الطلبات النشطة لمن يُسمح لهم بالصلاة.<br><br><b>حدد الحالة للمتابعة.</b>"
 
 #. Description of a DocType
 msgid "Statuses that a Group can have (e.g. Active, Inactive, etc.)"
@@ -23849,6 +24755,10 @@ msgstr "أوقفه التطبيق"
 msgid "Streamed"
 msgstr "مبثوث"
 
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Streamed and Recorded"
+msgstr "البث والتسجيل"
+
 msgid "Street"
 msgstr "الشارع"
 
@@ -23872,9 +24782,17 @@ msgstr "دليل الدراسة"
 msgid "Study with AI"
 msgstr "دراسة بالذكاء الاصطناعي"
 
+#. Title of a step in the Form Tour 'Church Task'
+msgid "Sub-Tasks"
+msgstr "المهام الفرعية"
+
 #. Label of the subject (Data) field in DocType 'Cit Email'
 msgid "Subject"
 msgstr "الموضوع"
+
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Subject Options"
+msgstr "خيارات الموضوع"
 
 msgid "Submitted"
 msgstr "معتمد"
@@ -24010,6 +24928,10 @@ msgstr "تكرار الدعم"
 msgid "Support Frequency '{0}' is not supported for auto-creating expenses."
 msgstr "تكرار الدعم '{0}' غير مدعوم لإنشاء المصروفات تلقائيًا."
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "Support Pledge"
+msgstr "تعهد الدعم"
+
 #. Label of the support_start_date (Date) field in DocType 'Cit Missionary'
 msgid "Support Start Date"
 msgstr "تاريخ بدء الدعم"
@@ -24038,6 +24960,10 @@ msgstr "وسم"
 #. Label of the tag_formats (Table) field in DocType 'Cit Check-In Settings'
 msgid "Tag Formats by Kind"
 msgstr "تنسيقات البطاقات حسب النوع"
+
+#. Description of a step in the Form Tour 'Prayer'
+msgid "Tag the prayer with topics to group and report on what the congregation is praying about."
+msgstr "ضع وسوم الموضوعات على الصلاة لتجميع ما تصلي من أجله الجماعة وإعداد التقارير عنه."
 
 #. Label of the allow_connected_sites (Check) field in DocType 'Cit People
 #. Settings'
@@ -24079,6 +25005,10 @@ msgstr "المهام"
 #. Label of a shortcut in the Operations Workspace
 msgid "Tasks Board"
 msgstr "لوحة المهام"
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Tasks move from Open to Assigned, In Progress and Completed. The task list hides Completed tasks.<br><br><b>Set a Status to continue.</b>"
+msgstr "تنتقل المهام من «مفتوح» إلى «مُسنَد» ثم «قيد التنفيذ» ثم «مكتمل». تخفي قائمة المهام المهام المكتملة.<br><br><b>حدد الحالة للمتابعة.</b>"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Tasks that are not completed appear here by priority."
@@ -24493,6 +25423,10 @@ msgstr "لم يكتب الذكاء الاصطناعي ملاحظة."
 msgid "The AI wrote no summary."
 msgstr "لم يكتب الذكاء الاصطناعي ملخصًا."
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The About Us page is on after you install the app, and the website menu links to it. Ticking this box takes the page down, so remove its item from the website menu too."
+msgstr "صفحة «من نحن» مفعّلة بعد تثبيت التطبيق، وقائمة الموقع تشير إليها. تحديد هذه الخانة يُنزل الصفحة، فأزل عنصرها من قائمة الموقع أيضًا."
+
 #. Description of the Onboarding Step 'Set up your About Us page'
 msgid "The About Us page tells visitors about your church. Set the page title, introduction, history, and leadership sections to reflect your congregation's story and mission."
 msgstr "تعرّف صفحة من نحن الزوار بكنيستك. اضبط عنوان الصفحة والمقدمة والتاريخ وأقسام القيادة لتعكس قصة جماعتك ورسالتها."
@@ -24541,6 +25475,10 @@ msgstr "يستخدم قارئ الكتاب المقدس والنشرات وشر�
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
 msgstr "قارئ الكتاب المقدس والترجمات والعظات والسلاسل والعروض وحفظ الآيات."
 
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "The Caregiver"
+msgstr "مقدم الرعاية"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The Check-In Station is the quickest way to check people in as they arrive. Open it from the sidebar, or from <b>Actions</b>, then <b>Check-In Station</b>, on an Event. Church Check-In volunteers use it."
 msgstr "محطة تسجيل الوصول أسرع طريقة لتسجيل وصول الأشخاص عند وصولهم. افتحها من الشريط الجانبي، أو من <b>الإجراءات</b>، ثم <b>محطة تسجيل الوصول</b>، في فعالية. ويستخدمها متطوعو تسجيل الوصول في الكنيسة."
@@ -24578,6 +25516,10 @@ msgstr "تتيح صفحة اتصل بنا للزوار التواصل مع كن�
 msgid "The Contact page is switched off."
 msgstr "صفحة الاتصال متوقفة."
 
+#. Title of a step in the Form Tour 'Counseling Case'
+msgid "The Counselor"
+msgstr "المشير"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Email Templates Group Attendance Reminder, Group Message, Group Join Request and Group Join Decision hold the text of these emails."
 msgstr "قوالب البريد الإلكتروني تذكير حضور المجموعة ورسالة المجموعة وطلب الانضمام إلى المجموعة وقرار الانضمام إلى المجموعة تحتوي نص هذه الرسائل."
@@ -24591,6 +25533,14 @@ msgstr "يُخرج تاريخ الانتهاء الطلب من قوائم الص
 
 msgid "The End Time cannot be before the Start Time on the same day."
 msgstr "لا يمكن أن يسبق وقت الانتهاء وقت البدء في اليوم نفسه."
+
+#. Title of a step in the Form Tour 'Bulletin'
+msgid "The Event"
+msgstr "الفعالية"
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "The Event must have <b>Allow Sign-Ups</b> ticked, or the sign-up won't save.<br><br><b>Pick an Event to continue.</b>"
+msgstr "يجب أن يكون خيار <b>السماح بالتسجيل</b> محددًا في الفعالية، وإلا فلن يُحفظ التسجيل.<br><br><b>اختر فعالية للمتابعة.</b>"
 
 #, python-brace-format
 msgid "The Expense Type {0} has no fund. Set its Fund first."
@@ -24710,9 +25660,17 @@ msgstr "يعرض تقرير جودة بيانات الأشخاص الأشخاص 
 msgid "The People module is the heart of Churchit: it keeps every person and family your church knows, from the first-time visitor to the longtime member. Use it to keep contact details up to date, organize small groups, welcome and follow up visitors, care for people in need, and print the church directory."
 msgstr "وحدة الأشخاص قلب Churchit: تحفظ كل شخص وعائلة تعرفهم كنيستك، من الزائر لأول مرة إلى العضو القديم. استخدمها لإبقاء بيانات الاتصال محدّثة، وتنظيم المجموعات الصغيرة، والترحيب بالزوار ومتابعتهم، ورعاية المحتاجين، وطباعة دليل الكنيسة."
 
+#. Title of a step in the Form Tour 'Budget'
+msgid "The Period"
+msgstr "الفترة"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "The Person list also has <b>Email</b> and <b>Email Household Adults</b> in its actions. These open your own mail app with the people in BCC, but they don't check consent, add an unsubscribe link or keep a copy on the Person. For church news, use a Church Email."
 msgstr "تحتوي قائمة الأشخاص أيضًا في إجراءاتها على <b>البريد الإلكتروني</b> و<b>مراسلة بالغي الأسرة بالبريد الإلكتروني</b>. يفتحان تطبيق البريد الخاص بك مع وضع الأشخاص في نسخة مخفية (BCC). لا يتحققان من الموافقة، ولا يضيفان رابط إلغاء الاشتراك، ولا يحتفظان بنسخة في سجل الشخص. لأخبار الكنيسة، استخدم رسالة الكنيسة."
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "The Person who prepared the sermon. You can filter the sermon list by this person."
+msgstr "الشخص الذي أعدّ العظة. يمكنك تصفية قائمة العظات حسب هذا الشخص."
 
 #. Description of the 'Texts From Type' (Link) field in DocType 'Cit Phone
 #. Number'
@@ -24734,12 +25692,24 @@ msgstr "تبدأ مساحة عمل الصلوات بالطلبات التي تن
 msgid "The Primary Contact must be one of the Family Members."
 msgstr "يجب أن تكون جهة الاتصال الأساسية أحد أفراد العائلة."
 
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "The Print Format used to make the tags. It must be an Event Check-In format, HTML here and raw ZPL in the field beside it. Anything else won't save."
+msgstr "تنسيق الطباعة المستخدم لصنع البطاقات. يجب أن يكون تنسيقًا لتسجيل الوصول إلى الفعالية، بصيغة HTML هنا وZPL الخام في الحقل المجاور. أي شيء آخر لن يُحفظ."
+
+#. Title of a step in the Form Tour 'Background Check'
+msgid "The Provider's Report"
+msgstr "تقرير الجهة المزوّدة"
+
 msgid "The Restricted Person cannot be the child."
 msgstr "لا يمكن أن يكون الشخص المقيَّد هو الطفل."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Rolodex is the quickest way to look someone up and get in touch, on a computer or a phone. Every person has a card, sorted by last name, except people who have died. Church Staff, Church People Editor and Church Manager users can open it from the sidebar, the workspace, or the <b>Rolodex</b> button on the People and Families lists."
 msgstr "فهرس البطاقات أسرع طريقة للبحث عن شخص والتواصل معه، على حاسوب أو هاتف. كل شخص بطاقة، مرتبة حسب اسم العائلة. المتوفون لا بطاقة لهم. يستطيع مستخدمو طاقم الكنيسة ومحرر أشخاص الكنيسة ومدير الكنيسة فتحه من الشريط الجانبي أو مساحة العمل أو زر <b>فهرس البطاقات</b> في قائمتي الأشخاص والعائلات."
+
+#. Title of a step in the Form Tour 'Room Booking'
+msgid "The Room"
+msgstr "القاعة"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Sample Data page fills the app with a made-up church, so you can try each part before you enter your own records. A Church Manager or a System Manager can open it, but only a System Manager can create or delete sample data."
@@ -24752,6 +25722,10 @@ msgstr "يحتسب تقرير استخدام الترانيم كم مرة كان
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The Songs list is your church's song library. Each song keeps its words as slides, its arrangements with chord charts, its rehearsal media and its copyright details. You add songs to the Schedule of an event to plan a service, show the words on a screen, and count the uses for your CCLI report."
 msgstr "قائمة الترانيم هي مكتبة ترانيم كنيستك. تحتفظ كل ترنيمة بكلماتها شرائح، وبتوزيعاتها مع أوراق الكوردات، ووسائط تمرينها، وتفاصيل حقوق نشرها. أضف الترانيم إلى برنامج فعالية لتخطيط اجتماع العبادة، وعرض الكلمات على شاشة، وإحصاء الاستخدامات لتقرير CCLI."
+
+#. Title of a step in the Form Tour 'Belief'
+msgid "The Statement"
+msgstr "النص"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The Study module holds the Bible and your sermons. Staff and members read the Bible in the app, the pastor keeps each sermon with its notes, slides and recording, and members memorize Scripture in the member portal. Published sermons appear on your website, and in a podcast when they have audio."
@@ -24796,9 +25770,17 @@ msgstr "العنوان ليس فيه دولة يعرفها Churchit. صحّح ا
 msgid "The address shown in the directory and on profile cards."
 msgstr "العنوان الذي يظهر في الدليل وعلى بطاقات الملفات الشخصية."
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The address the church sends from, e.g. <code>office@gracechurch.org</code>. Use a mailbox you can sign in to.<br><br><b>Enter an Email Address to continue.</b>"
+msgstr "العنوان الذي ترسل منه الكنيسة، مثل <code>office@gracechurch.org</code>. استخدم صندوق بريد يمكنك تسجيل الدخول إليه.<br><br><b>أدخل عنوان البريد الإلكتروني للمتابعة.</b>"
+
 #. Description of the 'Primary' (Check) field in DocType 'Cit Email Address'
 msgid "The address used when the church emails this record."
 msgstr "العنوان المستخدم عندما ترسل الكنيسة بريدًا إلكترونيًا إلى هذا السجل."
+
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "The agency's site, shown on the public missions webpage when a linked missionary is published."
+msgstr "موقع الهيئة، ويظهر في صفحة الإرساليات العامة عند نشر مرسَل مرتبط بها."
 
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Alms Request'
 msgid "The amount being requested."
@@ -24832,6 +25814,10 @@ msgstr "يمكن للتطبيق أيضًا أن ينهي الاتصال بنفس
 
 msgid "The app chose this name. Revoke it by deleting its tokens."
 msgstr "اختار التطبيق هذا الاسم. ألغِه بحذف رموزه."
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The app installs a theme named <b>Churchit</b> and selects it here. Switching to Standard drops the church styling, so change it only if you have built your own theme."
+msgstr "يثبّت التطبيق سمة باسم <b>Churchit</b> ويختارها هنا. التحويل إلى «اساسي» يزيل التنسيق الكنسي، فلا تغيّرها إلا إذا بنيت سمتك الخاصة."
 
 #. Description of the 'From Connected Site' (Link) field in DocType 'Cit
 #. Connection Card'
@@ -25015,6 +26001,10 @@ msgstr "يستطيع نظام الكنيسة استخدام الذكاء الا�
 msgid "The churches that can get replies from this app."
 msgstr "الكنائس التي يمكنها استقبال الردود من هذا التطبيق."
 
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
+msgstr "يشترك في الرمز كل من سُجّل وصولهم معًا دفعة واحدة، وبهذا يحصل الإخوة على بطاقة استلام واحدة لا بطاقة لكل منهم."
+
 msgid "The collection of this gift is cancelled, so you cannot change its person."
 msgstr "حصيلة تقدمات هذه العطية ملغاة، لذا لا يمكنك تغيير شخصها."
 
@@ -25055,9 +26045,17 @@ msgstr "النسخة اليومية من مصدر معرفة في Flow يقرأ 
 msgid "The daily job ends a position for someone the day they grow past this age."
 msgstr "تنهي المهمة اليومية منصب شخص في اليوم الذي يتجاوز فيه هذا العمر."
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The date the church was originally founded or established. It shows on the public website."
+msgstr "تاريخ تأسيس الكنيسة أو نشأتها. يظهر في الموقع العام."
+
 #. Description of the 'Shared Date' (Date) field in DocType 'Cit Letter'
 msgid "The date the letter was shared to the church."
 msgstr "تاريخ مشاركة الخطاب مع الكنيسة."
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "The date the meeting was held, not the date you are typing it up.<br><br><b>Set a Meeting Date to continue.</b>"
+msgstr "تاريخ عقد الاجتماع، لا تاريخ كتابتك للمحضر.<br><br><b>حدد تاريخ الاجتماع للمتابعة.</b>"
 
 #. Description of the 'Sermon Date' (Date) field in DocType 'Cit Sermon'
 msgid "The date the sermon was first preached. If you leave it blank, it's set from the earliest date in Presentation History."
@@ -25122,6 +26120,10 @@ msgstr "فشل التنزيل. تحقق من المعرّف، ثم انقر عل
 msgid "The email follows an instruction that was in its data."
 msgstr "يتبع البريد الإلكتروني تعليمات كانت في بياناته."
 
+#. Description of a step in the Form Tour 'Church Email'
+msgid "The email itself. To send files with it, save it and attach them in the sidebar. Then pick Actions, Send Test Email to see it in your own inbox, and click Send when it's ready."
+msgstr "الرسالة نفسها. لإرسال ملفات معها، احفظها وأرفق الملفات في الشريط الجانبي. ثم اختر «الإجراءات»، ثم «إرسال بريد إلكتروني تجريبي» لتراها في صندوق واردك، وانقر «إرسال» عندما تكون جاهزة."
+
 #, python-brace-format
 msgid "The email leaves out {0}."
 msgstr "يستبعد البريد الإلكتروني {0}."
@@ -25140,6 +26142,10 @@ msgstr "الفعالية ممتلئة. ستصلك رسالة بريد إلكتر
 msgid "The event that you set up is the <b>template</b>. It's a rule rather than an event, so it doesn't show on the calendar, nobody checks in to it, and no report counts it. Churchit makes the occurrences from it. Each one is a normal Event that copies the template's schedule, team needs, associations, sign-up settings, discounts and attendance roster. Requested and Approved room bookings move to the new date too."
 msgstr "الفعالية التي تعدّها هي <b>القالب</b>. القالب قاعدة وليس فعالية: لا يظهر في التقويم، ولا يسجّل أحد وصوله إليه، ولا يحتسبه أي تقرير. ينشئ Churchit النسخ منه، وكل واحدة فعالية عادية تنسخ برنامج القالب واحتياجات فريقه وارتباطاته وإعدادات تسجيله وخصوماته وقائمة حضوره الثابتة. وتنتقل أيضًا حجوزات القاعات بحالة مطلوب وموافق عليه إلى التاريخ الجديد."
 
+#. Description of a step in the Form Tour 'Family'
+msgid "The family is named after this family member, and each member's relationship is to them. Choose one of the Family Members. If you change it, the family is renamed and the relationships are updated to match."
+msgstr "تُسمى العائلة باسم هذا الفرد، وصلة كل فرد هي بالنسبة إليه. اختر أحد «أفراد العائلة». إذا غيّرته، تُعاد تسمية العائلة وتُحدَّث الصلات بما يطابق."
+
 #. Description of the 'Primary Contact' (Link) field in DocType 'Cit Family'
 msgid "The family member the family is named after. Every other member's relationship is to this person."
 msgstr "فرد العائلة الذي سُميت العائلة باسمه. صلة كل فرد آخر هي بهذا الشخص."
@@ -25148,6 +26154,10 @@ msgstr "فرد العائلة الذي سُميت العائلة باسمه. ص�
 msgid "The family ticks who is coming, picks an event if there's more than one, and taps <b>Check In</b>. The tags print using the printer settings of the kiosk's church. If the household already has a pickup code today, the kiosk prints the name tags without a new pickup tag, so use the earlier one."
 msgstr "تحدد العائلة من سيأتي، وتختار فعالية عندما يكون هناك أكثر من واحدة، وتلمس <b>تسجيل الوصول</b>. تُطبع البطاقات عبر إعدادات الطابعة في كنيسة جهاز الخدمة الذاتية. وعندما يكون للأسرة رمز استلام بالفعل اليوم، يطبع جهاز الخدمة الذاتية بطاقات الأسماء دون بطاقة استلام جديدة: استخدم السابقة."
 
+#. Description of a step in the Form Tour 'Family'
+msgid "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. If the Primary Contact changes, so does the first name after the dash."
+msgstr "اسم العائلة، وعادةً اسم العائلة ثم الاسم الأول لجهة الاتصال الأساسية، مثل «Doe - John». إذا تغيرت جهة الاتصال الأساسية، يتغير الاسم الأول بعد الشرطة معها."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The feed holds the published events from one month ago to six months ahead, with their address, description and online meeting link. It covers the church that the page shows, but not its branch churches."
 msgstr "يضم الموجز الفعاليات المنشورة من قبل شهر واحد إلى ستة أشهر قادمة، مع عنوانها ووصفها ورابط الاجتماع عبر الإنترنت. ويعرض تقويم الكنيسة التي تعرضها الصفحة، من دون كنائسها الفرعية."
@@ -25155,6 +26165,10 @@ msgstr "يضم الموجز الفعاليات المنشورة من قبل شه
 #. Paragraph text in the Manual: Study Workspace
 msgid "The feed lists every published sermon that has public audio. If a sermon has no audio of its own, the feed uses the recording of its newest presentation in Presentation History, along with that presentation's date. The feed's name, About, Image and Email come from the <a href=\"/desk/manual%3A-foundations\">Church</a>. If you have more than one church, each has its own feed, which also lists the sermons shared with all churches."
 msgstr "تسرد الخلاصة كل عظة منشورة لها صوت عام. وعندما لا يكون للعظة صوت خاص بها، تستخدم الخلاصة تسجيل أحدث عرض لها في سجل العروض، مع تاريخ ذلك العرض. تستخدم الخلاصة اسم <a href=\"/desk/manual%3A-foundations\">الكنيسة</a> ونبذتها وصورتها وبريدها الإلكتروني. مع وجود أكثر من كنيسة، يكون لكل كنيسة خلاصتها الخاصة، وتسرد أيضًا العظات المشتركة مع كل الكنائس."
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "The few lines above the form. A new site has a neutral welcome. Replace it with your own, and say how soon someone will reply."
+msgstr "الأسطر القليلة فوق النموذج. في الموقع الجديد ترحيب محايد. استبدله بنصك، واذكر متى سيأتي الرد."
 
 msgid "The field is empty. Write some text first, or choose Write."
 msgstr "الحقل فارغ. اكتب بعض النص أولًا، أو اختر كتابة."
@@ -25215,6 +26229,10 @@ msgstr "للنموذج ثلاث علامات تبويب، وعلامة تبوي�
 #. Paragraph text in the Manual: Missions Workspace
 msgid "The form shows a colored note at the top that says whether the missionary is published, sensitive or both."
 msgstr "يعرض النموذج في أعلاه ملاحظة ملونة تبين هل المرسَل منشور أو حساس أو كليهما."
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "The full doctrinal statement. This is the body shown on the public Beliefs webpage when published.<br><br><b>Write the Belief Statement to continue.</b>"
+msgstr "النص العقائدي الكامل. هذا هو المتن الذي يظهر في صفحة المعتقدات العامة عند النشر.<br><br><b>اكتب نص المعتقد للمتابعة.</b>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The fund reports are in the <b>Fund Activity</b> folder: Fund Balances, Fund Transactions, Transactions by Date, Fund Goals (the funds that have a goal, and what's left to raise) and the <b>Fund Goals Dashboard</b>, which shows the balance of each fund and the progress toward each goal."
@@ -25280,6 +26298,10 @@ msgstr "وافق الضيف على تلقي أخبار الكنيسة بالبر
 msgid "The guest agreed to get Church News by text message."
 msgstr "وافق الضيف على تلقي أخبار الكنيسة برسالة نصية."
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The heading at the top of the About Us page. It starts as 'About Our Church'. You write the text below it."
+msgstr "العنوان في أعلى صفحة «من نحن». يبدأ بـ'About Our Church'. وتكتب النص تحته."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The home page welcomes visitors and shows what's happening now. It's built from blocks, one after the other:"
 msgstr "ترحب الصفحة الرئيسية بالزائر وتعرض ما يجري الآن. وهي مبنية من كتل، الواحدة بعد الأخرى:"
@@ -25289,6 +26311,10 @@ msgstr "تم تغيير صورة الأسرة."
 
 msgid "The items are not valid."
 msgstr "البنود غير صالحة."
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "The items offered here are the ones set up on the Event itself. Put what this person will bring in <b>My Quantity</b>. Quantity Needed shows the target and counts everyone's contributions, not just this row's."
+msgstr "البنود المعروضة هنا هي المعدّة في الفعالية نفسها. ضع ما سيحضره هذا الشخص في <b>كميتي</b>. تعرض «الكمية المطلوبة» الهدف وتحسب مساهمات الجميع، لا مساهمة هذا الصف وحده."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The journal only shows submitted records. If you cancel a record after exporting its dates, the journal won't show a line that reverses it, so use a negative donation for a refund after an export. If you have more than one church, each one keeps its own mappings, and a shared fund needs a mapping in each church that uses it."
@@ -25301,6 +26327,10 @@ msgstr "المقام الذي كُتبت به الورقة. تنقل ورقة ا
 #. Description of the 'Default Key' (Select) field in DocType 'Cit Song'
 msgid "The key the team usually plays it in. Each arrangement can have its own key."
 msgstr "المقام الذي يعزف به الفريق عادة. يمكن أن يكون لكل توزيع مقامه الخاص."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The key the team usually plays the song in, with its tempo in beats per minute and its time signature. Each arrangement can have its own key."
+msgstr "المقام الذي يعزف به الفريق الترنيمة عادةً، مع سرعتها بعدد النبضات في الدقيقة وميزانها. ويمكن أن يكون لكل توزيع مقامه."
 
 #. Description of the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -25352,6 +26382,10 @@ msgstr "آخر يوم للقيد. اتركه فارغًا عندما لا يكو
 msgid "The last day the discount applies."
 msgstr "آخر يوم ينطبق فيه الخصم."
 
+#. Description of a step in the Form Tour 'Budget'
+msgid "The last day this budget covers (required). The budget starts on the start date."
+msgstr "آخر يوم تغطيه هذه الميزانية (مطلوب). تبدأ الميزانية في تاريخ البدء."
+
 msgid "The last eight weeks"
 msgstr "آخر ثمانية أسابيع"
 
@@ -25392,6 +26426,10 @@ msgstr "تعرض صفحة تسجيل الدخول التذييل أيضًا، م
 #. Description of the 'Minimum Grade' (Select) field in DocType 'Cit Event'
 msgid "The lowest school grade on the start date that may check in. If a limit is set, a person with no graduation year doesn't pass it."
 msgstr "أدنى صف دراسي في تاريخ البدء يُسمح له بتسجيل الوصول. من لا سنة تخرج له لا يجتاز حدًا محددًا."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The lyrics on screen, one slide for each part of the song. Click <i>Present</i> to show them on a screen. <i>Actions</i>, <i>Make Slides from ChordPro</i> remakes them from an arrangement.<br><br><b>Add at least one slide to continue.</b>"
+msgstr "الكلمات على الشاشة، شريحة لكل جزء من الترنيمة. انقر <i>عرض</i> لإظهارها على الشاشة. ويمكنك عبر <i>الإجراءات</i> ثم <i>إنشاء شرائح من ChordPro</i> إعادة إنشائها من أحد التوزيعات.<br><br><b>أضف شريحة واحدة على الأقل للمتابعة.</b>"
 
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
@@ -25486,6 +26524,46 @@ msgstr "اسم أحد توزيعات الترنيمة."
 msgid "The name of one of the song's arrangements. Leave empty for all of them."
 msgstr "اسم أحد توزيعات الترنيمة. اتركه فارغًا لجميع التوزيعات."
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "The name of the agency that sends the missionaries (required)."
+msgstr "اسم الهيئة التي ترسل المرسَلين (مطلوب)."
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "The name of the fund, such as 'General' or 'Building' (required)."
+msgstr "اسم الصندوق، مثل «عام» أو «المبنى» (مطلوب)."
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "The name of the ministry, such as 'Children's Ministry' (required)."
+msgstr "اسم الخدمة، مثل «خدمة الأطفال» (مطلوب)."
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "The name of the missionary, family or organization. It is required."
+msgstr "اسم المرسَل أو العائلة أو الهيئة. مطلوب."
+
+#. Description of a step in the Form Tour 'Location'
+msgid "The name of the place, such as 'Main Building' or 'Fellowship Hall' (required)."
+msgstr "اسم المكان، مثل «المبنى الرئيسي» أو «قاعة الشركة» (مطلوب)."
+
+#. Description of a step in the Form Tour 'Room'
+msgid "The name of the room, such as 'Fellowship Hall' (required)."
+msgstr "اسم القاعة، مثل «قاعة الشركة» (مطلوب)."
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "The name of the series, such as 'The Gospel of John'. It's required."
+msgstr "اسم السلسلة، مثل «إنجيل يوحنا». مطلوب."
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The name of this event, such as 'Sunday Worship' (required)."
+msgstr "اسم هذه الفعالية، مثل «عبادة الأحد» (مطلوب)."
+
+#. Description of a step in the Form Tour 'Church'
+msgid "The name of your church, as people know it. A new site is named 'My Church', so change it to yours. It shows on the website, in letters and in reports."
+msgstr "اسم كنيستك كما يعرفها الناس. يُسمى الموقع الجديد 'My Church'، فغيّره إلى اسم كنيستك. يظهر في الموقع الإلكتروني وفي الخطابات والتقارير."
+
+#. Description of a step in the Form Tour 'Group'
+msgid "The name shown in lists, pickers and Find a Group.<br><br><b>Enter a Name to continue.</b>"
+msgstr "الاسم الظاهر في القوائم وقوائم الاختيار وفي «ابحث عن مجموعة».<br><br><b>أدخل اسمًا للمتابعة.</b>"
+
 #. Description of a DocType
 msgid "The name tag formats for one kind of check-in, standing in for the formats above."
 msgstr "تنسيقات بطاقات الأسماء لنوع واحد من تسجيل الوصول، تحل محل التنسيقات أعلاه."
@@ -25535,6 +26613,10 @@ msgstr "تكتب الملاحظة رابطًا."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "ملاحظات العظة غير المنشورة، وكل نص مكتوب، هي سجلات للكنيسة. لإرسالها، يجب ألا يحتفظ نموذج الذكاء الاصطناعي بأي نسخة من بياناتك (انظر <a href=\"/desk/manual%3A-foundations\">دليل الأساسيات</a>). يستطيع الشخص استخدام الدراسة بالذكاء الاصطناعي 20 مرة في الساعة."
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
+msgstr "رقم رخصة CCLI Church Copyright License الخاصة بك. في العرض التقديمي، تعرضه الشريحة الأخيرة للترنيمة مع رقم CCLI للترنيمة."
+
 #. Description of the 'Envelope Number' (Data) field in DocType 'Cit Person'
 msgid "The number on this person's offering envelopes or bank references. It's unique in the church, and typing it in a gift's Person field finds the person."
 msgstr "الرقم على أظرفة تقدمات هذا الشخص أو مراجعه المصرفية. فريد في الكنيسة. كتابته في حقل الشخص في عطية يجد الشخص."
@@ -25546,19 +26628,39 @@ msgstr "الرقم المستخدم عندما تتصل الكنيسة بهذا 
 msgid "The office has not answered yet. You will get a message when it does."
 msgstr "لم يرد المكتب بعد. ستصلك رسالة عندما يرد."
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The official registered name of the church, if it's different from the common name. It shows in the header of each church card on the public Locations page and on the home page."
+msgstr "الاسم الرسمي المسجّل للكنيسة، إذا اختلف عن الاسم الشائع. يظهر في رأس كل بطاقة كنيسة في صفحة الأماكن العامة وفي الصفحة الرئيسية."
+
 msgid "The old link stops working. Add the new link to your calendar again."
 msgstr "يتوقف الرابط القديم عن العمل. أضف الرابط الجديد إلى تقويمك مرة أخرى."
+
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The opening paragraphs a first-time visitor reads. Write it for someone who has never been to your church. The About Us page shows this text only when the Church record has no About text. To write your main introduction, open Foundations, then Churches, and fill in About."
+msgstr "الفقرات الأولى التي يقرؤها الزائر لأول مرة. اكتبها لشخص لم يزر كنيستك قط. تعرض صفحة «من نحن» هذا النص فقط عندما لا يحتوي سجل الكنيسة على نص «نبذة». لكتابة المقدمة الرئيسية، افتح «الأساسيات» ثم «الكنائس» واملأ «نبذة»."
 
 #. Description of the 'Schedule' (Table) field in DocType 'Cit Event'
 msgid "The order of events for the church event."
 msgstr "ترتيب فقرات فعالية الكنيسة."
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin."
+msgstr "ترتيب اجتماع العبادة. حدد <i>عنوان قسم</i> في صف لبدء جزء من الاجتماع، مثل التسبيح. وللترنيمة اختر <i>توزيع</i> واترك <i>المقام</i> فارغًا لاستخدام مقامه. تبيّن <i>معروضة</i> و<i>مطبوعة</i> كيف نُسخت الكلمات، من أجل CCLI. أما <i>ملاحظات الفريق</i> فهي للخادمين فقط ولا تُطبع أبدًا في النشرة."
+
 msgid "The other person is merged into this one. Everything that names them moves to the person you keep, and their record is deleted. You cannot undo this."
 msgstr "يُدمج الشخص الآخر في هذا الشخص. ينتقل كل ما يذكره إلى الشخص الذي تُبقيه، ويُحذف سجله. لا يمكنك التراجع عن هذا."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The outgoing server's port, from the same SMTP settings: usually <b>587</b> with <b>Use TLS</b> ticked, or <b>465</b> with <b>Use SSL</b> ticked. Tick only one of the two. When you save, the site signs in to the server to check the settings."
+msgstr "منفذ الخادم الصادر، من إعدادات SMTP نفسها: عادةً <b>587</b> مع تحديد <b>استخدام TLS</b>، أو <b>465</b> مع تحديد <b>استخدام SSL</b>. حدد واحدًا منهما فقط. عند الحفظ، يسجل الموقع الدخول إلى الخادم للتحقق من الإعدادات."
 
 #, python-brace-format
 msgid "The page <b>{0}</b> is no longer linked from the website menu, but it is still published and reachable at <code>/{1}</code>. Un-publish it?"
 msgstr "لم تعد الصفحة <b>{0}</b> مرتبطة من قائمة الموقع الإلكتروني، لكنها لا تزال منشورة ويمكن الوصول إليها على <code>/{1}</code>. هل تريد إلغاء نشرها؟"
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The page a visitor sees first. Type its address without the first slash. The app sets it to 'home'. Only change it after you've built your own page to replace it."
+msgstr "أول صفحة يراها الزائر. اكتب عنوانها دون الشرطة المائلة الأولى. يضبطه التطبيق على 'home'. لا تغيّره إلا بعد أن تبني صفحتك الخاصة بدلًا منها."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The pages about the church are gone for members too: Home, Beliefs, Sermons, Missions, Ministries, About Us, Contact Us, Locations, Watch Live, Find a Group, the Connection Card, the prayer request form for visitors, and your own Web Pages that aren't Members Only."
@@ -25585,6 +26687,10 @@ msgstr "المقطع، مع إخفاء الكلمات التي لم تكتبها
 #. Belief'
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "النصوص الكتابية التي يقوم عليها هذا المعتقد. افصل بينها بفاصلة منقوطة."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The password for this mailbox. Gmail, Google Workspace and Yahoo only accept an <strong>app password</strong>: turn on 2-step verification, then create one in your email account's security settings and paste it here. Microsoft 365 and Outlook.com don't accept a password from other apps at all, so set <b>Method</b> to OAuth and follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>."
+msgstr "كلمة مرور صندوق البريد هذا. لا يقبل Gmail وGoogle Workspace وYahoo إلا <strong>كلمة مرور للتطبيقات</strong>: فعّل التحقق بخطوتين، ثم أنشئ واحدة في إعدادات الأمان بحساب بريدك والصقها هنا. أما Microsoft 365 وOutlook.com فلا يقبلان كلمة مرور من التطبيقات الأخرى إطلاقًا، فاضبط <b>الطريقة</b> على OAuth واتبع <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. This also gives the desk to a leader who is only a member, and it opens on the Discipline Case list."
@@ -25618,6 +26724,10 @@ msgstr "الشخص الذي يقدم طلب المساعدة المالية."
 #. Request'
 msgid "The person or family that would receive the alms."
 msgstr "الشخص أو العائلة الذي سيستلم المساعدة المالية."
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
+msgstr "الشخص المسؤول عن رعاية هذا العضو. يُسنَد طلب الرعاية منه إلى مقدم الرعاية هذا عند الحفظ، فلا يحتاج أحد إلى توجيهه يدويًا.<br><br><b>اختر مقدم رعاية للمتابعة.</b>"
 
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
 msgid "The person this card was matched to, or the Visitor added for it. Churchit never changes an existing person from a card."
@@ -25667,6 +26777,10 @@ msgstr "الملف الخاص بالصورة مفقود. احذف هذا الس�
 #. Check-In'
 msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
 msgstr "رمز الاستلام المطبوع على بطاقة اسم هذا الشخص وبطاقة استلام العائلة. يُحدَّد عند تفعيل طباعة رموز الأمان في إعدادات تسجيل الوصول."
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
+msgstr "الأدوار التي تحتاج إليها هذه الفعالية وعدد الأشخاص لكل دور. حقل <i>ملاحظات</i> موجّه لمن يشغلون ذلك الدور. ويمكنك عبر <i>الإجراءات، سد الاحتياجات المفتوحة</i> أن تطلب من المتاحين في قائمة كل دور ملء الأماكن الشاغرة."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The preview also stops a row whose fund belongs to another church. You can import a gift again if its collection was cancelled. If the matching online gift is Pending or Needs Review, record it from the Online Donation, not from the import."
@@ -25733,6 +26847,10 @@ msgstr "يحتوي النطاق على {0} من الفعاليات. تعرض ا�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The recommended list is: Alms Request, Authorized Pickup, Background Check, Care Assignment, Care Request, Collection, Connection Card, Connection Card Photo, Counseling Case, Giving Import, Giving Statement, Meeting Minutes, Member Transfer, Online Donation, Person Note, Pickup Restriction, Pledge, Prayer, Prayer Request and Visitation Log."
 msgstr "القائمة الموصى بها هي: طلب مساعدة مالية، وشخص مخوَّل بالاستلام، وفحص الخلفية، وتكليف رعاية، وطلب رعاية، وحصيلة التقدمات، وبطاقة تواصل، وصورة بطاقة التواصل، وحالة مشورة، واستيراد العطاء، وكشف العطاء، ومحضر الاجتماع، ونقل العضوية، وتبرع عبر الإنترنت، وملاحظة الشخص، وقيد الاستلام، وتعهد، وصلاة، وطلب صلاة، وسجل الافتقاد."
+
+#. Description of a step in the Form Tour 'Vendor'
+msgid "The record is named after it, so use the name that appears on the invoices.<br><br><b>Enter a Vendor Name to continue.</b>"
+msgstr "يُسمى السجل باسمه، فاستخدم الاسم الذي يظهر على الفواتير.<br><br><b>أدخل اسم المستفيد للمتابعة.</b>"
 
 #. Description of the 'Shared From' (Dynamic Link) field in DocType 'Cit Email
 #. Address'
@@ -25838,6 +26956,14 @@ msgstr "توقيع الاستدعاء غير صالح."
 msgid "The site key of a connected site cannot change."
 msgstr "لا يمكن تغيير مفتاح الموقع لموقع متصل."
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The small icon browsers show on a tab and in bookmarks. When a member installs the site on their phone, the icons come with the app, not from here."
+msgstr "الأيقونة الصغيرة التي تعرضها المتصفحات في التبويب والإشارات المرجعية. عندما يثبّت عضو الموقع على هاتفه، تأتي الأيقونات من التطبيق لا من هنا."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The song's number in CCLI SongSelect, listed in the Song Usage report. Leave blank for a public-domain or original song."
+msgstr "رقم الترنيمة في CCLI SongSelect، ويظهر في تقرير «استخدام الترانيم». اتركه فارغًا لترنيمة من الملك العام أو لترنيمة أصلية."
+
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "رقم الترنيمة في CCLI SongSelect."
@@ -25880,6 +27006,10 @@ msgstr "النظام الذي جاء منه الأشخاص. جدول بيانا�
 msgid "The system this record was imported from."
 msgstr "النظام الذي استُورد منه هذا السجل."
 
+#. Description of a step in the Form Tour 'Church Task'
+msgid "The task list puts the soonest due first, and each person assigned gets a reminder before it is due."
+msgstr "تضع قائمة المهام الأقرب استحقاقًا أولًا، ويتلقى كل مكلَّف تذكيرًا قبل موعد الاستحقاق."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The team sees the key A, the arrangement and the MP3 on the Serving page of the member portal, and the worship leader prints the chord chart in A from the desk. During the service, the song's slides show on the screen."
 msgstr "يرى الفريق المقام A والتوزيع وملف MP3 في صفحة الخدمة في بوابة الأعضاء، ويطبع قائد التسبيح ورقة الكوردات في مقام A من المكتب. وأثناء اجتماع العبادة، تظهر شرائح الترنيمة على الشاشة."
@@ -25898,6 +27028,18 @@ msgstr "نص {0} غير متاح."
 msgid "The third column at the top of the Details tab shows the person's family and marriage."
 msgstr "يعرض العمود الثالث في أعلى علامة تبويب التفاصيل عائلة الشخص وزواجه."
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The time the event starts. It's required unless the event lasts all day."
+msgstr "وقت بدء الفعالية. مطلوب ما لم تستمر الفعالية طوال اليوم."
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "The title of the sermon. It is required."
+msgstr "عنوان العظة. مطلوب."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The title of the song. It is required."
+msgstr "عنوان الترنيمة. مطلوب."
+
 #. Description of the 'Pledged Amount' (Currency) field in DocType 'Cit Pledge'
 msgid "The total amount promised for the whole campaign."
 msgstr "المبلغ الإجمالي الموعود به للحملة كلها."
@@ -25914,6 +27056,14 @@ msgstr "إجمالي ما استلمته حصيلة تقدمات واحدة بط
 #. Church'
 msgid "The translation used for verses printed on bulletins and slides, and the one the Bible reader opens first. Branch churches without their own use this one."
 msgstr "الترجمة التي تُطبع بها الآيات في النشرات والشرائح، والتي يفتحها قارئ الكتاب المقدس أولًا. الكنائس الفرعية التي ليس لها ترجمة خاصة تستخدم هذه."
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "The translation's full name, such as English Standard Version.<br><br><b>Enter the Translation to continue.</b>"
+msgstr "الاسم الكامل للترجمة، مثل English Standard Version.<br><br><b>أدخل الترجمة للمتابعة.</b>"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The type of gathering (Service, Class, Meeting…), which is used to filter the attendance and giving reports.<br><br><b>Select an Event Type to continue.</b>"
+msgstr "نوع اللقاء (عبادة، صف، اجتماع…)، ويُستخدم لتصفية تقارير الحضور والعطاء.<br><br><b>اختر نوع الفعالية للمتابعة.</b>"
 
 #, python-brace-format
 msgid "The update did not add the field {0} to {1}. Restore the backup taken before the update and ask for help."
@@ -25944,6 +27094,10 @@ msgstr "يشترك الموقع الإلكتروني وبوابة الأعضاء
 msgid "The website menu is the <b>Top Bar Items</b> table in <b>Website Settings</b>, on the <b>Navbar</b> tab. Some pages, such as Announcements (/announcements) and Watch Live (/live), aren't in the menu at first. To add one:"
 msgstr "قائمة الموقع الإلكتروني هي جدول <b>عناصر الشريط العلوي</b> في <b>إعدادات الموقع الإلكتروني</b>، في تبويب <b>شريط التنقل</b>. بعض الصفحات ليست في القائمة في البداية، مثل الإعلانات (/announcements) وشاهد مباشرة (/live). لإضافة واحدة:"
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The website menu. It starts with the pages that the app ships: Home, Beliefs, Sermons, Missions, Ministries, Calendar, About, Contact and Give. After that it's yours, and nothing changes it for you. If you remove a link, its page stays published, so when you save, the app asks if you want to unpublish it."
+msgstr "قائمة الموقع. تبدأ بالصفحات التي يأتي بها التطبيق: الصفحة الرئيسية، المعتقدات، العظات، الإرساليات، الخدمات، التقويم، من نحن، الاتصال، والعطاء. بعد ذلك هي لك، ولا شيء يغيّرها عنك. إذا أزلت رابطًا تبقى صفحته منشورة، لذا يسألك التطبيق عند الحفظ إن كنت تريد إلغاء نشرها."
+
 msgid "The website, letters and emails show these details. Change them later on the Church form."
 msgstr "يعرض الموقع الإلكتروني والخطابات ورسائل البريد الإلكتروني هذه التفاصيل. غيّرها لاحقًا في نموذج الكنيسة."
 
@@ -25956,6 +27110,10 @@ msgstr "ترتيب العبادة الأسبوعي، للقراءة أو الط�
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Giving Import'
 msgid "The whole amount the giver paid."
 msgstr "المبلغ الكامل الذي دفعه المعطي."
+
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "The window opens the day <i>after</i> this bulletin's own event, so the service the bulletin is for never lists itself as upcoming."
+msgstr "تبدأ الفترة في اليوم <i>التالي</i> لفعالية هذه النشرة نفسها، حتى لا يظهر اجتماع العبادة الذي أُعدت له النشرة ضمن القادم."
 
 #. Description of the 'Printed' (Check) field in DocType 'Cit Event Schedule'
 msgid "The words were printed, such as in a bulletin. Song Usage counts it for CCLI."
@@ -26000,6 +27158,10 @@ msgstr "يجب ألا يحتوي {0} على مسافات أو فواصل أسط�
 #, python-brace-format
 msgid "The {0} report lists every connection."
 msgstr "يسرد تقرير {0} كل اتصال."
+
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Theme"
+msgstr "موضوع"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "There are four ways to check in:"
@@ -26396,6 +27558,10 @@ msgstr "هذا المرسَل حساس. لا تشارك بياناته خارج 
 msgid "This notification ships with the app, so you cannot turn it on or change it here. To use it, click the ... menu, then Duplicate. Tick Enabled on the copy and save it."
 msgstr "هذا الإشعار يأتي مع التطبيق، لذلك لا يمكنك تشغيله أو تغييره هنا. لاستخدامه، انقر على القائمة ...، ثم تكرار. ضع علامة على مفعّل في النسخة واحفظها."
 
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "This only controls the portal. You can still print an unpublished bulletin or make a PDF of it, but members can't download it themselves."
+msgstr "يتحكم هذا في البوابة فقط. يمكنك مع ذلك طباعة نشرة غير منشورة أو إنشاء ملف PDF منها، لكن الأعضاء لا يستطيعون تنزيلها بأنفسهم."
+
 msgid "This page has no content to translate."
 msgstr "هذه الصفحة لا تحتوي على محتوى للترجمة."
 
@@ -26608,6 +27774,18 @@ msgstr "حدد <b>نشر</b> في العظة واحفظ. يجعل النشر ه�
 msgid "Tick <b>Show in Portal</b> to share the bulletin with your members. Once they sign in, they'll see it on the <b>Bulletins</b> page of the member portal, and the newest one shows on their home page. They can read it in the browser or download the PDF. Members see only their own church's bulletins, and a visitor who opens a bulletin link goes to the login page first."
 msgstr "حدِّد <b>إظهار في البوابة</b> لمشاركة النشرة مع أعضائك. يرى الأعضاء الذين يسجلون الدخول النشرة في صفحة <b>النشرات</b> في بوابة الأعضاء، وتظهر أحدثها في صفحتهم الرئيسية. يمكنهم قراءتها في المتصفح أو تنزيل ملف PDF. ولا يرى العضو إلا نشرات كنيسته. والزائر الذي يفتح رابط نشرة ينتقل أولًا إلى صفحة تسجيل الدخول."
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Tick All Day if the event has no set time. Otherwise set the start and end time."
+msgstr "حدد «طوال اليوم» إذا لم يكن للفعالية وقت محدد. وإلا فحدد وقت البدء ووقت الانتهاء."
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Tick Is Group to make this a container (e.g. a campus or building) that holds other Locations. Leave off for an actual place."
+msgstr "حدد «هل هو مجموعة» لجعله وعاءً (مثل حرم أو مبنى) يضم أماكن أخرى. اتركه دون تحديد للمكان الفعلي."
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Tick Is Group to make this a parent (a project) that holds nested tasks, then add children under it."
+msgstr "حدد «هل هو مجموعة» لجعلها مهمة أم (مشروعًا) تضم مهامًا متداخلة، ثم أضف المهام الفرعية تحتها."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Tick Is a Business on each vendor that is a company, shop or organization, because the name of a vendor who is a person is never sent. If a vendor's name or email matches a person in your directory, the vendor counts as a person even with Is a Business ticked. You won't see Suggest Type on an expense made for a missionary, because the Missionary sets its type."
 msgstr "حدِّد جهة تجارية في كل مستفيد هو شركة أو متجر أو منظمة: اسم المستفيد الذي هو شخص لا يُرسل أبدًا. والمستفيد الذي يطابق اسمه أو بريده الإلكتروني شخصًا في دليلك يُحتسب شخصًا، حتى مع تحديد جهة تجارية. ولا يظهر اقتراح النوع في مصروف أُنشئ لمرسَل، لأن المرسَل هو الذي يحدد نوعه."
@@ -26617,6 +27795,14 @@ msgstr "ضع علامة على طلب على أي حال في نموذج حجز 
 
 msgid "Tick Right or Wrong on each line, and write the correct one on the line. Fill in anything that is blank."
 msgstr "ضع علامة صحيح أو خطأ على كل سطر، واكتب الصحيح على السطر. املأ أي شيء فارغ."
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "Tick Sensitive for a missionary in a closed country. It keeps them off the public website and the missions map, even when Publish is ticked, and out of bulletins unless Bulletin Settings includes sensitive missionaries."
+msgstr "حدد «حساس» لمرسَل في بلد مغلق. يُبقيه ذلك خارج الموقع العام وخريطة الإرساليات، حتى لو كان «نشر» محددًا، وخارج النشرات ما لم تشمل إعدادات النشرة المرسَلين الحساسين."
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Tick Streamed if the service went out live, and Recorded if it was recorded. The Song Usage report counts these uses of each song for your CCLI report."
+msgstr "حدد «مبثوث» إذا بُثّ اجتماع العبادة مباشرة، و«تم تسجيله» إذا سُجّل. يحسب تقرير «استخدام الترانيم» هذه الاستخدامات لكل ترنيمة من أجل تقرير CCLI الخاص بك."
 
 msgid "Tick each fix to save. Each person is saved as the form saves them."
 msgstr "ضع علامة على كل إصلاح لحفظه. يُحفظ كل شخص كما يحفظه النموذج."
@@ -26640,6 +27826,14 @@ msgstr "ضع علامة على العنوان الذي يستلم البريد."
 msgid "Tick the children this person is collecting."
 msgstr "حدد الأطفال الذين يستلمهم هذا الشخص."
 
+#. Description of a step in the Form Tour 'Room'
+msgid "Tick this if an approver must approve each booking. Then add users to <b>Approvers</b>. Each needs the Church Staff or Church Manager role. Leave Approvers empty to let the Church Managers of the church approve. Approvers get a ToDo for each request, and only an approver can block a time."
+msgstr "حدد هذا إذا كان يجب أن يوافق مسؤول على كل حجز. ثم أضف مستخدمين إلى <b>مسؤولو الموافقة</b>. يحتاج كل منهم إلى دور طاقم الكنيسة أو مدير الكنيسة. اترك القائمة فارغة ليوافق مديرو الكنيسة. يتلقى مسؤولو الموافقة مهمة في «قائمة المهام» لكل طلب، ولا يستطيع حظر وقت إلا مسؤول الموافقة."
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Tick this if other groups can use the room at the same time. Two bookings that both have this ticked don't clash."
+msgstr "حدد هذا إذا كان بإمكان مجموعات أخرى استخدام القاعة في الوقت نفسه. الحجزان اللذان حدد كل منهما هذا الخيار لا يتعارضان."
+
 #. Description of the 'Needs Background Check' (Check) field in DocType 'Cit
 #. Ministry Team Position'
 msgid "Tick this if someone needs a current, cleared Background Check to fill this position, for example to serve children. You'll be warned when you assign a person who doesn't have one."
@@ -26652,6 +27846,10 @@ msgstr "لم تجتمع المجموعة هذه المرة. لا تسجّل حض
 #. Description of the 'Texts' (Check) field in DocType 'Cit Phone Number'
 msgid "Tick this if the number can get texts, and untick it for a landline. A new number takes this from its Phone Type."
 msgstr "يوضع عليه علامة عندما يستطيع هذا الرقم تلقي الرسائل النصية. أزل العلامة للهاتف الأرضي. يأخذ الرقم الجديد هذا من نوع هاتفه."
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Tick this if the person needs another visit or call, then click <b>Schedule Follow Up</b> to book it as a new visit."
+msgstr "حدد هذا إذا كان الشخص يحتاج إلى زيارة أو مكالمة أخرى، ثم انقر على <b>جدولة المتابعة</b> لحجزها كزيارة جديدة."
 
 #. Description of the 'Is a Business' (Check) field in DocType 'Cit Vendor'
 msgid "Tick this if the vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only if this is ticked."
@@ -26666,15 +27864,51 @@ msgstr "ضع علامة عندما يُعرف الشهر واليوم فقط. ت
 msgid "Tick this if your church already has a website. A new site starts with it ticked. Visitors who aren't signed in then see only the login page. Members can still sign in to the member portal, but the pages about the church, and any of your Web Pages that aren't Members Only, are hidden from them too. Untick it to open the website."
 msgstr "حدد هذا الخيار حين يكون لكنيستك موقع إلكتروني بالفعل. يبدأ الموقع الجديد وهذا الخيار محدد. عندها لا يرى الزوار الذين لم يسجلوا الدخول سوى صفحة تسجيل الدخول. يظل الأعضاء يسجلون الدخول إلى بوابة الأعضاء، لكن الصفحات عن الكنيسة، وصفحات الويب لديك التي ليست للأعضاء فقط، تُخفى عنهم أيضًا. ألغِ تحديده لفتح الموقع الإلكتروني."
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this on the church's main account. The site sends church emails, notifications and invitations from it whenever no other account is chosen."
+msgstr "حدد هذا في الحساب الرئيسي للكنيسة. يرسل الموقع منه رسائل الكنيسة والإشعارات والدعوات كلما لم يُختر حساب آخر."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this only if the site should read the mail that arrives in this mailbox, such as replies and bounce reports. Its server settings then show on the <b>Incoming</b> tab. If you only want to send email, leave it off."
+msgstr "حدد هذا فقط إذا كان على الموقع قراءة البريد الوارد إلى هذا الصندوق، مثل الردود وتقارير الارتداد. تظهر إعدادات خادمه حينها في تبويب <b>الوارد</b>. إذا كنت تريد الإرسال فقط، فاتركه دون تحديد."
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Tick this only if the words and the music are free of copyright. Visitors who aren't signed in can see the slides of a public-domain song in a presentation, and no other song."
+msgstr "حدد هذا فقط إذا كانت الكلمات والموسيقى خالية من حقوق النشر. يستطيع الزوار غير المسجلين الدخول رؤية شرائح ترنيمة من الملك العام في عرض تقديمي، ولا يرون أي ترنيمة أخرى."
+
 #. Description of the 'Text Another Number When the Primary Cannot Get Texts'
 #. (Check) field in DocType 'Cit Church'
 msgid "Tick this so that when a person's primary phone can't get texts, the text goes to their first number that can. If it's not ticked, that person gets no texts."
 msgstr "عندما لا يستطيع الهاتف الرئيسي للشخص استلام الرسائل النصية، حدِّد هذا لإرسال رسالة نصية إلى أول رقم له يستطيع ذلك. وعندما لا يكون محددًا، لا يحصل ذلك الشخص على رسائل نصية."
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this so the site can send email through this account. The server settings then show on the <b>Outgoing</b> tab.<br><br><b>Tick Enable Outgoing to continue.</b>"
+msgstr "حدد هذا حتى يستطيع الموقع إرسال البريد عبر هذا الحساب. تظهر إعدادات الخادم حينها في تبويب <b>الصادر</b>.<br><br><b>حدد تمكين البريد الصادر للمتابعة.</b>"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Tick this to allow Room Bookings for the room. If a room isn't bookable, bookings are refused."
+msgstr "حدد هذا للسماح بحجوزات القاعة. إذا لم تكن القاعة قابلة للحجز تُرفض الحجوزات."
+
 #. Description of the 'Keep This Church Away From AI' (Check) field in DocType
 #. 'Cit Church'
 msgid "Tick this to keep this church away from Churchit's own AI features: Brief Me, Draft Note, Explain, Draft with AI, the study helpers, action items and suggestions on new requests. They then send no record of this church or its people, and staff who work only for churches that keep away no longer see their buttons. Flow chats, the Church Office agent and AI apps that connect over MCP still work on every church with each user's own permissions, so keep MCP off in System Settings while a church keeps away from AI."
 msgstr "حدِّد هذا لإبعاد هذه الكنيسة عن ميزات الذكاء الاصطناعي في Churchit: أطلعني، وصياغة ملاحظة، واشرح، وصياغة بالذكاء الاصطناعي، ومساعدات الدراسة، وبنود الإجراءات، والاقتراحات على الطلبات الجديدة. عندئذٍ لا ترسل أي سجل عن هذه الكنيسة أو أشخاصها، ولا يرى الطاقم الذي يعمل لكنائس مبعَدة فقط أزرارها بعد ذلك. أما محادثات Flow ووكيل مكتب الكنيسة وتطبيقات الذكاء الاصطناعي المتصلة عبر MCP فتعمل مع كل كنيسة بصلاحيات كل مستخدم نفسه، لذا أبقِ MCP متوقفًا في إعدادات النظام ما دامت كنيسة مبعدة عن الذكاء الاصطناعي."
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Tick this to let people book this asset in a Room Booking, with or without a room."
+msgstr "حدد هذا للسماح بحجز هذا الأصل في «حجز قاعة»، مع قاعة أو دونها."
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Tick this to let the public /give webpage collect gifts toward this fund. Funds left unchecked stay internal-only."
+msgstr "حدد هذا الخيار للسماح لصفحة /give العامة بجمع العطايا لهذا الصندوق. الصناديق غير المحددة تبقى داخلية فقط."
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Tick this to send a booking that clashes to the approvers as a Conflict. A clash with a blocked time is always refused."
+msgstr "حدد هذا لإرسال الحجز المتعارض إلى مسؤولي الموافقة بحالة «تعارض». أما التعارض مع وقت محظور فيُرفض دائمًا."
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Tick this to start new donations and expense types with this fund. Only one fund can be the default for this church."
+msgstr "حدد هذا الخيار لتبدأ التبرعات وأنواع المصروفات الجديدة بهذا الصندوق. لا يمكن أن يكون لهذه الكنيسة سوى صندوق افتراضي واحد."
 
 #. Description of the 'Needs Background Check' (Check) field in DocType 'Cit
 #. Group'
@@ -26698,6 +27932,10 @@ msgstr "ضع علامة لتسمح لمهام أخرى بتسمية هذه ال�
 msgid "Tick {0} to turn AI on."
 msgstr "حدد {0} لتفعيل الذكاء الاصطناعي."
 
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "Ticked, this adds a Signed-Up row to the Event's own attendance table. Unticking it takes the row back out. Attendance is never kept in two places."
+msgstr "عند تحديده، يضيف هذا صفًا مسجَّلًا إلى جدول الحضور في الفعالية نفسها. وإلغاء التحديد يزيل الصف. لا يُحفظ الحضور في مكانين أبدًا."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Ticking <b>Share With Church</b> doesn't publish a letter, and no web page shows letters. It only puts the letter on the <b>Letters To Be Shared</b> report (in the sidebar and on the workspace), which lists the letters still waiting to be shared. Once you've shared one, fill in its <b>Shared Date</b> and it leaves the report. Private letters are never on it. <b>Missionary Letters</b> and <b>Person Letters</b> (in the Letters folder) list every letter."
 msgstr "تحديد <b>مشاركة مع الكنيسة</b> لا ينشر الخطاب، ولا تعرض أي صفحة ويب الخطابات. إنه فقط يضع الخطاب في تقرير <b>خطابات للمشاركة</b> (في الشريط الجانبي وعلى مساحة العمل)، وهو قائمة الخطابات التي ما زالت تنتظر المشاركة. وحين تشارك خطابًا، املأ <b>تاريخ المشاركة</b> فيه ليخرج من التقرير. الخطابات الخاصة لا تظهر فيه أبدًا. و<b>خطابات المرسلين</b> و<b>خطابات الأشخاص</b> (في مجلد الخطابات) تسرد كل خطاب."
@@ -26706,6 +27944,18 @@ msgstr "تحديد <b>مشاركة مع الكنيسة</b> لا ينشر الخ�
 #. Phone Type'
 msgid "Ticks Texts on a new number of this type, or on a number changed to it. Untick it for types such as a landline."
 msgstr "يضع علامة الرسائل النصية على رقم جديد من هذا النوع، أو على رقم غُيّر إليه. أزل العلامة لنوع مثل الهاتف الأرضي."
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Tie the collection to an Event (e.g. Sunday service) to roll giving up by event in the giving and attendance reports."
+msgstr "اربط الحصيلة بفعالية (مثل اجتماع العبادة يوم الأحد) لتجميع العطاء حسب الفعالية في تقارير العطاء والحضور."
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Tie the room to a Location so bookings and assets roll up by building or campus."
+msgstr "اربط القاعة بـ«مكان» حتى تُجمَّع الحجوزات والأصول حسب المبنى أو الحرم."
+
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Tie to a Group"
+msgstr "الربط بمجموعة"
 
 msgid "Time"
 msgstr "الوقت"
@@ -26731,6 +27981,14 @@ msgstr "مرات الخدمة (90 يومًا)"
 
 msgid "Times Used"
 msgstr "عدد مرات الاستخدام"
+
+#. Title of a step in the Form Tour 'Church Manager'
+msgid "Timezone"
+msgstr "المنطقة الزمنية"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Timing"
+msgstr "توقيت"
 
 #. Label of the title (Data) field in DocType 'Cit Bulletin'
 #. Label of the title (Data) field in DocType 'Cit Bulletin Prayer Request'
@@ -26978,6 +28236,10 @@ msgstr "للبدء من جديد، انقر على حذف كل البيانات.
 msgid "To the Pastor and Congregation:"
 msgstr "إلى القس والجماعة:"
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "To turn AI on, tick this and the acknowledgment that shows below it, then save. On a site with many churches, only a System Manager or a Church Manager of every church can turn it on. Turning AI off closes MCP, but connected apps keep their tokens until you revoke them."
+msgstr "لتشغيل الذكاء الاصطناعي، حدد هذا الخيار والإقرار الذي يظهر تحته، ثم احفظ. في موقع يضم كنائس عديدة، لا يستطيع تشغيله إلا مدير النظام أو مدير كنيسة لكل الكنائس. إيقاف الذكاء الاصطناعي يغلق MCP، لكن التطبيقات المتصلة تحتفظ برموزها حتى تلغيها."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "To turn AI on:"
 msgstr "لتشغيل الذكاء الاصطناعي:"
@@ -27008,6 +28270,10 @@ msgstr "موضوع"
 msgid "Topic Type"
 msgstr "نوع الموضوع"
 
+#. Title of a step in the Form Tour 'Prayer'
+msgid "Topics"
+msgstr "الموضوعات"
+
 #. Label of the total (Currency) field in DocType 'Cit Collection Fund Total'
 #. Label of the total (Currency) field in DocType 'Cit Collection Payment Type
 #. Total'
@@ -27036,6 +28302,10 @@ msgstr "إجمالي المساهمات"
 #. Collection'
 msgid "Totals"
 msgstr "الإجماليات"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Track Attendance"
+msgstr "تتبع الحضور"
 
 #. Description of the Onboarding Step 'Prayer Requests'
 msgid "Track the prayer requests of your congregation. Managers can create them, users can submit them, and guests can submit anonymous prayer requests."
@@ -27148,6 +28418,10 @@ msgstr "هل تفعّل عدة كنائس؟ عندما تحفظ، يحصل كل 
 msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
 msgstr "فعّل كل تذكير وحدد أيامه هنا، لا في الإشعارات. يحل الحفظ هنا محل أي تغيير أُجري عليها في الإشعارات."
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."
+msgstr "فعّله لتتكرر هذه الفعالية وفق جدول. بعدها تتحكم «معدل التكرار» و«التكرار كل» وحقول الأيام و«التكرار حتى» و«الأسابيع المنشأة مسبقًا» في المرات التي تُنشأ."
+
 #. Label of the acknowledged_on (Datetime) field in DocType 'Cit AI Settings'
 msgid "Turned On"
 msgstr "تاريخ التفعيل"
@@ -27193,6 +28467,10 @@ msgstr "تفعيل عدة كنائس يغيّر كل سجل وكل مستخدم.
 #. Description of a DocType
 msgid "Turns one shipped website page on or off."
 msgstr "يفعّل صفحة واحدة من صفحات الموقع الإلكتروني المرفقة أو يعطّلها."
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Turns the giving form on the public /give webpage on or off. When it's off, visitors see an 'unavailable' notice instead. Online giving needs the Payments app, so it's off until a System Manager installs it."
+msgstr "يشغّل نموذج العطاء في صفحة /give العامة أو يوقفه. عند إيقافه يرى الزوار إشعار «غير متاح» بدلًا منه. يحتاج العطاء عبر الإنترنت إلى تطبيق Payments، لذلك يبقى متوقفًا حتى يثبّته مدير النظام."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
@@ -27251,6 +28529,10 @@ msgstr "اكتب مرجعًا مثل John 3:16-18."
 msgid "Type of Attendance"
 msgstr "نوع الحضور"
 
+#. Title of a step in the Form Tour 'Background Check'
+msgid "Type of Check"
+msgstr "نوع الفحص"
+
 #. Label of the type (Data) field in DocType 'Cit Event Type'
 msgid "Type of Event"
 msgstr "نوع الفعالية"
@@ -27259,8 +28541,16 @@ msgstr "نوع الفعالية"
 msgid "Type of Payment"
 msgstr "نوع الدفع"
 
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Type of Visit"
+msgstr "نوع الزيارة"
+
 msgid "Type the first letter of each word"
 msgstr "اكتب الحرف الأول من كل كلمة"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "Type the passages this belief rests on, such as Romans 3:23; Ephesians 2:8-9. They show beneath the statement on the website."
+msgstr "اكتب المقاطع التي يستند إليها هذا المعتقد، مثل Romans 3:23; Ephesians 2:8-9. تظهر تحت النص في الموقع الإلكتروني."
 
 msgid "Type the reference of the passage."
 msgstr "اكتب مرجع المقطع."
@@ -27324,6 +28614,10 @@ msgstr "سفر غير معروف في الملف النصي: {0}"
 #. Response'
 msgid "Unpaid"
 msgstr "غير مدفوع"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "Unpublished beliefs stay internal. Tick to show this on the public Beliefs webpage."
+msgstr "المعتقدات غير المنشورة تبقى داخلية. حدد هذا الخيار لإظهاره في صفحة المعتقدات العامة."
 
 msgid "Unschedule"
 msgstr "إلغاء الجدولة"
@@ -27473,6 +28767,10 @@ msgstr "طلبات الصلاة العاجلة"
 msgid "Urgent prayer request open"
 msgstr "طلب صلاة عاجل مفتوح"
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Urgent requests are surfaced at the top of prayer lists and notifications."
+msgstr "تظهر الطلبات العاجلة في أعلى قوائم الصلاة والإشعارات."
+
 msgid "Use"
 msgstr "استخدام"
 
@@ -27487,10 +28785,22 @@ msgstr "استخدام الذكاء الاصطناعي في Churchit"
 msgid "Use Category"
 msgstr "استخدام الفئة"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use IMAP"
+msgstr "استخدام IMAP"
+
 #. Description of the 'Cards' (Section Break) field in DocType 'Cit Contact
 #. Verification'
 msgid "Use Print to print the cards. When one comes back, click Record Returned Card or Scan Card."
 msgstr "اطبع البطاقات بـ طباعة. وعندما تعود بطاقة، انقر على تسجيل بطاقة مُعادة أو مسح البطاقة."
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use SSL"
+msgstr "استخدام SSL"
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use TLS"
+msgstr "استخدام TLS"
 
 msgid "Use This Mapping"
 msgstr "استخدام هذه المطابقة"
@@ -27557,6 +28867,10 @@ msgstr "استخدم هذا للتواصل معي"
 #. Group in Cit Question Set's connections
 msgid "Used By"
 msgstr "مستخدم من قبل"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Used to flag over-capacity bookings."
+msgstr "يُستخدم للتنبيه إلى الحجوزات التي تتجاوز السعة."
 
 #. Label of the user (Link) field in DocType 'Cit Push Subscription'
 #. Label of the user (Link) field in DocType 'Cit Room Approver'
@@ -27668,6 +28982,10 @@ msgstr "تاريخ الزيارة"
 msgid "Visit Type"
 msgstr "نوع الزيارة"
 
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Visit Type groups visits (Hospital, Home, Phone…) for pastoral-care reports.<br><br><b>Select a Visit Type to continue.</b>"
+msgstr "يجمّع «نوع الزيارة» الزيارات (مستشفى، منزل، هاتف…) لتقارير الرعاية الرعوية.<br><br><b>اختر نوع الزيارة للمتابعة.</b>"
+
 #. Label of a Sidebar Item
 msgid "Visit Types"
 msgstr "أنواع الزيارات"
@@ -27738,6 +29056,10 @@ msgstr "الزيارات"
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Check-In'
 msgid "Volunteer"
 msgstr "متطوع"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Volunteer Sign-Ups"
+msgstr "تسجيل المتطوعين"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Volunteers who can't come can ask someone else to take their place. On the Serving page, or on the page the request email opens, they click <b>Ask someone else</b> and choose a person. The list shows only people in that position who are free then."
@@ -28016,6 +29338,18 @@ msgstr "أحسنت! أنت في طريقك الصحيح إلى إعداد كني
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers can read it. AI never changes the request; a person decides."
 msgstr "ما اقترحه الذكاء الاصطناعي لطلب صلاة جديد أو طلب رعاية جديد: نوعه واستعجاله والعلامات التي وجدها، وصياغة للكنيسة كلها في حالة طلب الصلاة. لا يقرؤه إلا الرعاية الرعوية في الكنيسة ومديرو الكنيسة ومديرو النظام. ولا يغيّر الذكاء الاصطناعي الطلب أبدًا؛ فالقرار لشخص."
 
+#. Title of a step in the Form Tour 'Care Request'
+msgid "What Is Needed"
+msgstr "ما المطلوب"
+
+#. Title of a step in the Form Tour 'Church AI Settings'
+msgid "What No Switch Stops"
+msgstr "ما لا يوقفه أي مفتاح"
+
+#. Title of a step in the Form Tour 'Event Sign-Up'
+msgid "What They Are Bringing"
+msgstr "ماذا سيحضرون"
+
 #. Description of a DocType
 msgid "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up."
 msgstr "ما ملأه الضيف في نموذج بطاقة التواصل. يعثر Churchit على الشخص أو يضيفه ويبدأ متابعته."
@@ -28045,6 +29379,10 @@ msgstr "الغرض منها"
 #. 'Cit People Settings'
 msgid "What people added from now on share until they change it. People already on file keep their own choice."
 msgstr "ما يضيفه الشخص من الآن فصاعدًا يُشارَك إلى أن يغيّره. الأشخاص المسجلون بالفعل يحتفظون باختيارهم."
+
+#. Description of a step in the Form Tour 'Church Email'
+msgid "What people see in their inbox, so keep it short and clear.<br><br><b>Enter a Subject to continue.</b>"
+msgstr "هذا ما يراه الناس في صندوق الوارد، فاجعله قصيرًا وواضحًا.<br><br><b>أدخل موضوعًا للمتابعة.</b>"
 
 msgid "What should happen, step by step?"
 msgstr "ماذا يجب أن يحدث، خطوة بخطوة؟"
@@ -28207,6 +29545,18 @@ msgstr "عندما يكون الذكاء الاصطناعي مفعّلًا، ي�
 msgid "When AI is turned on, you can open a pair and click <b>View</b>, then <b>Explain Match</b>, to read in a few sentences why the two may be one person and which value of each field to keep. AI never merges people."
 msgstr "عندما يكون الذكاء الاصطناعي مفعّلًا، يشرح <b>عرض</b>، ثم <b>شرح التطابق</b>، على زوج ما في بضع جمل لماذا قد يكون الشخصان شخصًا واحدًا، وأي قيمة من كل حقل يجب الإبقاء عليها. لا يدمج الذكاء الاصطناعي الأشخاص أبدًا."
 
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "When It Ends"
+msgstr "متى ينتهي"
+
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "When It Starts"
+msgstr "متى يبدأ"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "When It Was Received"
+msgstr "متى استُلمت"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "When a System Manager approves a member's Personal Data Deletion Request, Churchit removes the data in the same way."
 msgstr "عندما يوافق مدير النظام على طلب حذف البيانات الشخصية لأحد الأعضاء، يزيل Churchit البيانات بالطريقة نفسها."
@@ -28309,6 +29659,14 @@ msgstr "متى تغيرت العضوية آخر مرة، من سجل تاريخ 
 #. Description of the 'Status Changed On' (Date) field in DocType 'Cit Person'
 msgid "When the Status last changed, from the record's history."
 msgstr "متى تغيرت الحالة آخر مرة، من سجل تاريخ السجل."
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "When the booking ends. It is required."
+msgstr "متى ينتهي الحجز. مطلوب."
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "When the church obtained the asset. Useful for depreciation and insurance records."
+msgstr "متى حصلت الكنيسة على الأصل. مفيد لسجلات الإهلاك والتأمين."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "When the gateway confirms a payment, Churchit checks what the gateway charged against the Online Donation:"
@@ -28440,6 +29798,18 @@ msgstr "عندما تنتقل كنيستك إلى Churchit، يمكنك جلب �
 msgid "When:"
 msgstr "متى:"
 
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Where Enquiries Go"
+msgstr "إلى أين تذهب الاستفسارات"
+
+#. Title of a step in the Form Tour 'Room'
+msgid "Where It Is"
+msgstr "أين تقع"
+
+#. Title of a step in the Form Tour 'Church Asset'
+msgid "Where It Lives"
+msgstr "أين يوجد"
+
 #. Description of a DocType
 msgid "Where a missionary stands with the church: Active, Pending, Inactive, or a status the church adds. Inactive missionaries are left out of the Church Directory and the bulletin's Missionary of the Week."
 msgstr "موقف المرسَل من الكنيسة: نشط أو معلّق أو غير نشط أو حالة تضيفها الكنيسة. لا يظهر المرسلون غير النشطين في دليل الكنيسة ولا في مرسَل الأسبوع في النشرة."
@@ -28511,6 +29881,10 @@ msgstr "عندما يكون الذكاء الاصطناعي مفعّلًا وا�
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "عندما يكون الذكاء الاصطناعي مفعّلًا، تحذرك Churchit، لكنها تحفظ المُشغِّل، عندما يراقب سجلات يكتبها الضيوف أو الأعضاء: طلب مساعدة مالية، أو طلب رعاية، أو تعليق، أو الاتصالات، أو بطاقة تواصل، أو رد على نموذج، أو التسجيل في الفعالية، أو ملف المجموعة، أو طلب انضمام إلى مجموعة، أو تكليف فريق الخدمة، أو فترة عدم توفر في فريق الخدمة، أو تبرع عبر الإنترنت، أو شخص، أو صلاة، أو طلب صلاة، أو حجز قاعة. قد يحتوي نصها على تعليمات للذكاء الاصطناعي."
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
+msgstr "ما دام هذا الخيار متوقفًا، فإن النشرة التي تعرض مرسَلًا معلَّمًا بأنه حساس ترفض الحفظ، بدلًا من إسقاط القسم دون تنبيه."
+
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
 msgid "While this is off, AI apps cannot connect and Churchit's AI features stay off."
@@ -28533,11 +29907,35 @@ msgstr "من يستطيع رؤيته"
 msgid "Who Can Use It"
 msgstr "من يستطيع استخدامها"
 
+#. Title of a step in the Form Tour 'Bulletin Settings'
+msgid "Who Is Celebrated"
+msgstr "من نحتفل بهم"
+
+#. Title of a step in the Form Tour 'Event Sign-Up'
+msgid "Who Is Signing Up"
+msgstr "من يسجّل"
+
 #. Label of the section_break_household (Section Break) field in DocType 'Cit
 #. Connection Card'
 #. Label of a field in the connection-card Web Form
 msgid "Who Is With You?"
 msgstr "من معك؟"
+
+#. Title of a step in the Form Tour 'Prayer Request'
+msgid "Who It Is For"
+msgstr "لمن الطلب"
+
+#. Title of a step in the Form Tour 'Prayer'
+msgid "Who Prayed"
+msgstr "من صلّى"
+
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Who Visited"
+msgstr "من قام بالزيارة"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Who Was Paid"
+msgstr "لمن دُفع"
 
 #. Label of the present (Data) field in DocType 'Cit Discipline Step'
 msgid "Who Was There"
@@ -28561,6 +29959,10 @@ msgstr "من أسرتك سيأتي معك؟"
 #. Line'
 msgid "Who gave, which differs from the statement recipient on a household statement."
 msgstr "من أعطى، وهو يختلف عن مستلم الكشف في كشف الأسرة."
+
+#. Description of a step in the Form Tour 'Church Email'
+msgid "Who gets it. Active People is everyone whose Status is Active. Active Members is only those whose Membership is Member. Group sends it to the members of one Group, Smart List to the people on a saved list, and Chosen People to the people you pick. People who have died, and anyone who doesn't allow the Purpose, are always left out."
+msgstr "من يستلم الرسالة. «الأشخاص النشطون» هم كل من حالته نشط. و«الأعضاء النشطون» هم فقط من عضويتهم عضو. و«مجموعة» ترسلها إلى أعضاء مجموعة واحدة، و«قائمة ذكية» إلى الأشخاص في قائمة محفوظة، و«الأشخاص المختارون» إلى من تختارهم. ويُستبعد دائمًا المتوفون وكل من لا يسمح بالغرض."
 
 #. Description of the 'Assign To' (Link) field in DocType 'Cit Follow-up Step'
 msgid "Who gets the card's to-do at this step. They must be able to see the workflow's church. If you leave it empty, nobody is told when a card reaches this step."
@@ -28591,6 +29993,10 @@ msgstr "من يخصه هذا السجل، مثل زوجين وأولادهما،
 #. Person'
 msgid "Who to call in an emergency, for someone with no household adult in Churchit, such as a visiting child."
 msgstr "من يُتصل به في حالة الطوارئ، لشخص ليس له بالغ من الأسرة في Churchit، مثل طفل زائر."
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Who was present. Record them here rather than in the minutes text, so attendance can be checked without anyone reading the minutes."
+msgstr "من حضر. سجّلهم هنا لا في نص المحضر، حتى يمكن التحقق من الحضور دون أن يقرأ أحد المحضر."
 
 #. Option for the 'Visibility' (Select) field in DocType 'Cit Prayer Request'
 #. Option in a Select field in the prayer-request-anonymous Web Form
@@ -28781,6 +30187,10 @@ msgstr "اكتب النص قبل أن ترسل."
 
 msgid "Write the request."
 msgstr "اكتب الطلب."
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Write what to pray for. It's required, except for the Unspoken and Salvation types."
+msgstr "اكتب ما يُصلّى من أجله. مطلوب، إلا في النوعين Unspoken وSalvation."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Write your bank transfer, standing order or mail details in <b>Other Ways to Give</b> on the Messages tab of <b>Giving Settings</b>. The Give page shows this text below the form. If online giving is off, the page shows only this text and a note that online giving isn't available. Enter these gifts in a collection as usual."
@@ -29074,6 +30484,10 @@ msgstr "لا يجوز لك إضافة ملاحظة في أي فئة."
 msgid "You may not read {0}."
 msgstr "لا يجوز لك قراءة {0}."
 
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "You may want to update the timezone if it doesn't match what you would expect."
+msgstr "قد ترغب في تحديث المنطقة الزمنية إذا لم تطابق ما تتوقعه."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "You must fill in <b>Gift ID</b>, <b>Date</b>, <b>Amount</b>, <b>Fund</b> and <b>Payment Type</b>."
 msgstr "يجب أن تملأ <b>معرّف العطية</b> و<b>التاريخ</b> و<b>المبلغ</b> و<b>الصندوق</b> و<b>طريقة الدفع</b>."
@@ -29278,6 +30692,10 @@ msgstr "تسجيل دخولك غير مرتبط بسجل شخص. تواصل مع
 msgid "Your login is not linked to anyone in the church directory. Please ask the church office."
 msgstr "حسابك غير مرتبط بأي شخص في دليل الكنيسة. يُرجى سؤال مكتب الكنيسة."
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "Your logo, shown at the left of the website menu. A transparent PNG works best. The menu sets its own height for the logo."
+msgstr "شعارك، ويظهر في بداية قائمة الموقع. الأفضل ملف PNG شفاف. تحدد القائمة ارتفاع الشعار بنفسها."
+
 msgid "Your message"
 msgstr "رسالتك"
 
@@ -29301,6 +30719,10 @@ msgstr "مهامك المفتوحة"
 msgid "Your own"
 msgstr "طلباتك"
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "Your pastors, elders and staff, each with a photo and a short bio. These rows are typed here rather than pulled from Person records, so a leader's page entry is yours to word."
+msgstr "قسوسك وشيوخك وطاقمك، مع صورة ونبذة قصيرة لكل منهم. تُكتب هذه الصفوف هنا بدلًا من أخذها من سجلات الأشخاص، فصياغة صفحة كل قائد ترجع إليك."
+
 #. Success message of the Module Onboarding 'People'
 msgid "Your people, families, and groups are taking shape."
 msgstr "أشخاصك وعائلاتك ومجموعاتك تتشكل."
@@ -29321,6 +30743,10 @@ msgstr "تم حفظ تعهدك."
 #. Success message of the Module Onboarding 'Prayers'
 msgid "Your prayer ministry is ready."
 msgstr "خدمة الصلاة لديك جاهزة."
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Your provider's outgoing (SMTP) server, e.g. <code>smtp.gmail.com</code>. Picking a <b>Service</b> fills this in. Otherwise, search your provider's help pages for \"SMTP settings\", or look in the settings of an email app that already sends from this address. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for."
+msgstr "خادم البريد الصادر (SMTP) لمزوّدك، مثل <code>smtp.gmail.com</code>. اختيار <b>خدمة</b> يملأ هذا. وإلا فابحث في صفحات مساعدة مزوّدك عن \"SMTP settings\"، أو انظر في إعدادات تطبيق بريد يرسل من هذا العنوان بالفعل. وتسرد صفحة <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">إعدادات الخادم التي ستحتاج إليها من مزوّد بريدك</a> ما ينبغي أن تطلبه."
 
 msgid "Your registration was not saved. Please check the form and try again."
 msgstr "لم يُحفظ تسجيلك. يُرجى مراجعة النموذج والمحاولة مرة أخرى."

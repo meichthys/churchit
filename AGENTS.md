@@ -1955,8 +1955,9 @@ plus `sw`. `bench build` compiles them, and Frappe shows them to a user whose la
 - Text cached for every user (Redis, a site-wide cache, a doctype's dashboard data) stays in English
   and is translated where it is shown, or it would show in the language of whoever filled the cache.
 - Frappe finds strings in doctype, report, workspace and web form JSON by itself.
-  `churchit/gettext_extractors.py`, named in `babel_extractors.csv`, reads two more: the Jinja in Print
-  Format JSON, and a `__()` in a portal `.vue` file whose arguments span lines.
+  `churchit/gettext_extractors.py`, named in `babel_extractors.csv`, reads three more: the Jinja in
+  Print Format JSON, the titles and descriptions in Form Tour JSON, and a `__()` in a portal `.vue` file
+  whose arguments span lines.
 - Frappe merges every app's translations into one dictionary, so a Churchit translation of a string
   that Frappe also uses replaces Frappe's on every screen. Keep Frappe's translation, unless the
   church sense is the one users see most (Event, Key, Release, Position, Translation and Manual

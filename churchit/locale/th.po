@@ -6328,6 +6328,10 @@ msgstr "การตรวจสอบประวัติบันทึกก
 msgid "A Belief is one statement of what your church believes, such as \"Salvation by grace through faith\", with the Bible passages it rests on. Published beliefs make up the <b>Beliefs</b> page of your website."
 msgstr "ความเชื่อคือข้อความหนึ่งข้อว่าคริสตจักรของคุณเชื่ออะไร เช่น \"ความรอดโดยพระคุณผ่านความเชื่อ\" พร้อมตอนพระคัมภีร์ที่ความเชื่อนั้นตั้งอยู่ ความเชื่อที่เผยแพร่แล้วเป็นหน้า <b>ความเชื่อ</b> ของเว็บไซต์คุณ"
 
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "A Bible Reference printed on the cover. The church's own key verse is separate, and prints inside when Church Verse is switched on below."
+msgstr "ข้ออ้างอิงพระคัมภีร์ที่พิมพ์บนหน้าปก ส่วนข้อพระคัมภีร์หลักของคริสตจักรเองแยกต่างหาก และจะพิมพ์ไว้ด้านในเมื่อเปิดข้อพระคัมภีร์ของคริสตจักรด้านล่าง"
+
 #. Description of the Onboarding Step 'Bible Translations'
 msgid "A Bible Translation holds the text that references are read in: the Bible reader, bulletin verses, sermon slides and Bible Memory all use it. A free translation such as the BSB or KJV downloads its own text. For any other, such as the NIV, you need to import the text from a copy your church is licensed to use."
 msgstr "ฉบับแปลพระคัมภีร์เก็บข้อความที่ใช้อ่านข้อพระคัมภีร์อ้างอิง ทั้งเครื่องอ่านพระคัมภีร์ ข้อพระคัมภีร์ในสูจิบัตร สไลด์คำเทศนา และการท่องจำพระคัมภีร์ ฉบับแปลฟรี เช่น BSB หรือ KJV จะดาวน์โหลดข้อความเอง ส่วนฉบับอื่น เช่น NIV ต้องนำเข้าข้อความจากสำเนาที่คริสตจักรของคุณได้รับอนุญาตให้ใช้"
@@ -6594,6 +6598,10 @@ msgstr "ผู้จัดการระบบ เพิ่มฟิลด์�
 msgid "A Tithely ChMS (Breeze) people export, for Data Import. Its fields are the export's columns, so the file maps as it is. No records are kept here: each row adds or updates a Person, their Family and their Address."
 msgstr "ไฟล์ส่งออกบุคคลจาก Tithely ChMS (Breeze) สำหรับการนำเข้าข้อมูล ฟิลด์ของไฟล์คือคอลัมน์ของไฟล์ส่งออก จึงจับคู่ไฟล์ได้ทันที ไม่เก็บระเบียน: แต่ละแถวเพิ่มหรืออัปเดตบุคคล ครอบครัว และที่อยู่ของเขา"
 
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "A User Import reads its text from here: a CSV file with the columns book, chapter, verse and text. For a free translation, this fills in by itself after the download."
+msgstr "การนำเข้าโดยผู้ใช้จะอ่านข้อความจากที่นี่ คือไฟล์ CSV ที่มีคอลัมน์ book, chapter, verse และ text สำหรับฉบับแปลฟรี ช่องนี้จะกรอกเองหลังดาวน์โหลด"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "A Vendor is a company or person that the church pays, such as the electric company or a plumber."
 msgstr "ผู้ขายคือบริษัทหรือบุคคลที่คริสตจักรจ่ายเงินให้ เช่น การไฟฟ้าหรือช่างประปา"
@@ -6639,6 +6647,14 @@ msgstr "ห้องหรือสถานที่ที่จองได้
 
 msgid "A booking from this page can last up to one day. Ask the church office for a longer one."
 msgstr "การจองจากหน้านี้ยาวได้ไม่เกินหนึ่งวัน โปรดขอให้สำนักงานคริสตจักรจองให้นานกว่านั้น"
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "A budget covers one date range and is named after it. Overlapping budgets are allowed but warn on save: the budget reports show one budget at a time, so spending would be split between them.<br><br><b>Set a Start Date to continue.</b>"
+msgstr "งบประมาณหนึ่งรายการครอบคลุมช่วงวันที่เดียวและใช้ช่วงนั้นเป็นชื่อ งบประมาณที่ซ้อนทับกันทำได้แต่จะมีคำเตือนตอนบันทึก เพราะรายงานงบประมาณแสดงทีละงบ รายจ่ายจึงจะถูกแบ่งระหว่างงบเหล่านั้น<br><br><b>ตั้งวันที่เริ่มต้นเพื่อดำเนินการต่อ</b>"
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "A bulletin belongs to one Event, and picking it does most of the work: the section switches come from Bulletin Settings, the Order of Worship is the event's own schedule, this week's missionary is chosen, and the open prayer requests are pulled in.<br><br><b>Pick an Event to continue.</b>"
+msgstr "สูจิบัตรหนึ่งฉบับเป็นของกิจกรรมเดียว และการเลือกกิจกรรมก็ทำงานส่วนใหญ่ให้แล้ว คือสวิตช์ของแต่ละส่วนมาจากการตั้งค่าสูจิบัตร ลำดับการนมัสการคือกำหนดการของกิจกรรมนั้นเอง มิชชันนารีประจำสัปดาห์จะถูกเลือกให้ และคำขออธิษฐานที่ยังเปิดอยู่จะถูกดึงเข้ามา<br><br><b>เลือกกิจกรรมเพื่อดำเนินการต่อ</b>"
 
 #. Description of the 'Triggers' (Table) field in DocType 'Cit Follow-up
 #. Workflow'
@@ -6753,6 +6769,10 @@ msgstr "วันที่เสียชีวิตต้องไม่อย
 msgid "A death date cannot be in the future."
 msgstr "วันที่เสียชีวิตต้องไม่อยู่ในอนาคต"
 
+#. Description of a step in the Form Tour 'Church'
+msgid "A description of the church, shown in the About section of the public home page and on the About Us page. Write your own text here."
+msgstr "คำอธิบายคริสตจักร แสดงในส่วนเกี่ยวกับของหน้าแรกสาธารณะและบนหน้าเกี่ยวกับเรา เขียนข้อความของคุณเองที่นี่"
+
 msgid "A details link changes only the person it was sent to."
 msgstr "ลิงก์ข้อมูลเปลี่ยนได้เฉพาะบุคคลที่ได้รับลิงก์เท่านั้น"
 
@@ -6783,6 +6803,18 @@ msgstr "เค้าโครงแบบเติมคำในช่องว
 #. Description of the 'Handout' (Link) field in DocType 'Cit Sermon'
 msgid "A fill-in-the-blank outline printed as the sermon notes insert of a Bulletin. To start one from the notes, use Actions, Create Handout."
 msgstr "เค้าโครงแบบเติมคำในช่องว่างที่พิมพ์เป็นใบแทรกหมายเหตุคำเทศนาของสูจิบัตร หากต้องการสร้างจากหมายเหตุ ให้ใช้ การกระทำ แล้วเลือก สร้างเอกสารประกอบ"
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "A first name is required. A job name such as 'Office' or 'Pastor' is fine."
+msgstr "จำเป็นต้องใส่ชื่อ จะใช้ชื่อตามหน้าที่ เช่น 'สำนักงาน' หรือ 'ศิษยาภิบาล' ก็ได้"
+
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"A first name is the only required (*) field.\n"
+"Let's give this person one."
+msgstr ""
+"ชื่อเป็นช่องบังคับ (*) เพียงช่องเดียว\n"
+"มาตั้งชื่อให้คนนี้กัน"
 
 #. Description of a DocType
 msgid "A follow-up process: the steps a person moves through, and who handles each one. Cards can start on it automatically."
@@ -6904,6 +6936,10 @@ msgstr "ใต้แต่ละช่องทำเครื่องหมา
 msgid "A link to the media, such as a recording on another site."
 msgstr "ลิงก์ไปยังสื่อ เช่น การบันทึกเสียงในเว็บไซต์อื่น"
 
+#. Description of a step in the Form Tour 'Vendor'
+msgid "A linked Address record rather than free text, so the same address can be reused and corrected in one place."
+msgstr "ระเบียนที่อยู่ที่เชื่อมไว้ ไม่ใช่ข้อความอิสระ จึงนำที่อยู่เดิมไปใช้ซ้ำและแก้ไขได้ในที่เดียว"
+
 #. Paragraph text in the Help Workspace
 msgid "A list remembers the filters and the sort you last used on it. The number next to <b>Filters</b> at the top of the list shows how many filters are on. Click the x next to it to clear them. If you open a list from a shortcut with a count, or from a link on another page, that puts its filter on the list too."
 msgstr "รายการจำตัวกรองและการเรียงลำดับที่คุณใช้ล่าสุด ตัวเลขข้าง <b>ตัวกรอง</b> ที่ด้านบนของรายการแสดงว่าเปิดตัวกรองอยู่กี่ตัว คลิก x ข้างตัวเลขเพื่อล้าง ทางลัดที่มีตัวเลข หรือลิงก์จากหน้าอื่น ก็ใส่ตัวกรองลงในรายการด้วย"
@@ -6913,6 +6949,10 @@ msgstr "โมเดล AI ในเครื่องบนคอมพิว�
 
 msgid "A local model can take several minutes."
 msgstr "โมเดลในเครื่องอาจใช้เวลาหลายนาที"
+
+#. Description of a step in the Form Tour 'Church'
+msgid "A logo or photo of your church. It shows in the bulletin, the directory and on the website."
+msgstr "โลโก้หรือรูปถ่ายคริสตจักรของคุณ แสดงในสูจิบัตร ทำเนียบ และบนเว็บไซต์"
 
 #. Description of the 'Previous Last Name' (Data) field in DocType 'Cit Person'
 msgid "A maiden name or other earlier last name. You can search for the person by it."
@@ -7281,14 +7321,58 @@ msgstr "ชุดการ์ดกระดาษที่ขอให้ผู
 msgid "A shared fund names no church, so the gift keeps the church it was given to."
 msgstr "กองทุนที่แบ่งปันไม่ระบุคริสตจักร ดังนั้นเงินถวายจึงอยู่กับคริสตจักรที่ได้รับเงินถวาย"
 
+#. Description of a step in the Form Tour 'Church'
+msgid "A short abbreviation for the church name (e.g. \"GCC\" for Grace Community Church). It's used in reports and other places where space is limited."
+msgstr "ชื่อย่อสั้นๆ ของคริสตจักร (เช่น \"GCC\" สำหรับ Grace Community Church) ใช้ในรายงานและที่อื่นที่มีพื้นที่จำกัด"
+
 #. Description of the 'About' (Text Editor) field in DocType 'Cit Church'
 msgid "A short description of the church, shown on the About Us web page."
 msgstr "คำอธิบายสั้นๆ เกี่ยวกับคริสตจักร หน้าเว็บเกี่ยวกับเราแสดงข้อความนี้"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "A short heading for this belief, such as 'The Bible' (required)."
+msgstr "หัวเรื่องสั้นๆ ของความเชื่อนี้ เช่น 'พระคัมภีร์' (จำเป็นต้องกรอก)"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "A short label for this account, e.g. <em>Office</em>, <em>Pastor Inbox</em>, or <em>Giving</em>. It's what you'll see in lists and selectors, and it doesn't need to match the email address."
+msgstr "ป้ายสั้นๆ ของบัญชีนี้ เช่น <em>สำนักงาน</em> <em>กล่องจดหมายศิษยาภิบาล</em> หรือ <em>การถวาย</em> เป็นสิ่งที่คุณจะเห็นในรายการและตัวเลือก และไม่จำเป็นต้องตรงกับที่อยู่อีเมล"
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "A short name for the meeting, such as 'Elder Board, March' (required)."
+msgstr "ชื่อสั้นๆ ของการประชุม เช่น 'คณะผู้ปกครอง มีนาคม' (จำเป็นต้องกรอก)"
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "A short name for the task. It is required."
+msgstr "ชื่อสั้นๆ ของงาน จำเป็นต้องกรอก"
+
+#. Description of a step in the Form Tour 'Expense'
+msgid "A short name for this expense, such as 'Roof repair' (required)."
+msgstr "ชื่อสั้นๆ ของค่าใช้จ่ายนี้ เช่น 'ซ่อมหลังคา' (จำเป็นต้องกรอก)"
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "A short name for this item, such as 'Sound mixer' (required)."
+msgstr "ชื่อสั้นๆ ของสิ่งของนี้ เช่น 'เครื่องผสมเสียง' (จำเป็นต้องกรอก)"
 
 #. Description of the 'Abbreviation' (Data) field in DocType 'Cit Bible
 #. Translation'
 msgid "A short name such as BSB or ESV. It names the translation throughout the app."
 msgstr "ชื่อย่อ เช่น BSB หรือ ESV ใช้เรียกฉบับแปลนี้ทั่วทั้งแอป"
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "A short name such as ESV. The app names the translation by it everywhere.<br><br><b>Enter the Abbreviation to continue.</b>"
+msgstr "ชื่อสั้นๆ เช่น ESV แอปจะใช้ชื่อนี้เรียกฉบับแปลทุกที่<br><br><b>ใส่ชื่อย่อเพื่อดำเนินการต่อ</b>"
+
+#. Description of a step in the Form Tour 'Church'
+msgid ""
+"A short statement of the church's purpose or calling.\n"
+"It appears under the welcome on the public home page."
+msgstr ""
+"ถ้อยแถลงสั้นๆ ถึงจุดประสงค์หรือการทรงเรียกของคริสตจักร\n"
+"ปรากฏใต้ข้อความต้อนรับบนหน้าแรกสาธารณะ"
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "A short title that tells others what to pray for. It's required."
+msgstr "ชื่อเรื่องสั้นๆ ที่บอกคนอื่นว่าให้อธิษฐานเรื่องอะไร จำเป็นต้องกรอก"
 
 #. Description of a DocType
 msgid "A sign-up record indicating a person's intent to attend a church event."
@@ -7488,6 +7572,10 @@ msgstr "AI ปิดอยู่บนไซต์นี้ ตัวเลื�
 msgid "AI is off until a Church Manager or a System Manager turns it on, and your church can leave it off. Read what an AI app can see, change and send before you decide."
 msgstr "AI ปิดอยู่จนกว่าผู้จัดการคริสตจักรหรือผู้จัดการระบบจะเปิด และคริสตจักรของคุณเลือกปิดไว้ได้ อ่านสิ่งที่แอป AI เห็น เปลี่ยน และส่งได้ก่อนตัดสินใจ"
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "AI is off until a Church Manager or a System Manager turns it on, and your church can leave it off. This summary and the warnings below say what an AI app can see, change and send."
+msgstr "AI ปิดอยู่จนกว่าผู้จัดการคริสตจักรหรือผู้จัดการระบบจะเปิด และคริสตจักรของคุณจะปล่อยให้ปิดไว้ก็ได้ สรุปนี้และคำเตือนด้านล่างบอกว่าแอป AI เห็น เปลี่ยน และส่งอะไรได้บ้าง"
+
 msgid "AI is reading the photo. A local model can take several minutes."
 msgstr "AI กำลังอ่านรูปถ่าย โมเดลในเครื่องอาจใช้เวลาหลายนาที"
 
@@ -7589,6 +7677,10 @@ msgstr "ตอบรับแล้ว"
 msgid "Account"
 msgstr "บัญชี"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Account Name"
+msgstr "ชื่อบัญชี"
+
 #. Label of a Sidebar Item
 msgid "Accounting"
 msgstr "การบัญชี"
@@ -7599,6 +7691,10 @@ msgstr "การบัญชี"
 #. Giving Wording'
 msgid "Acknowledgment Text"
 msgstr "ข้อความรับทราบ"
+
+#. Title of a step in the Form Tour 'Church Asset'
+msgid "Acquired"
+msgstr "ได้มาเมื่อ"
 
 #. Label of the acquisition_date (Date) field in DocType 'Cit Asset'
 msgid "Acquisition Date"
@@ -7657,6 +7753,10 @@ msgstr "สมาชิกที่ยังร่วมอยู่"
 msgid "Active Members"
 msgstr "สมาชิกที่ยังร่วมอยู่"
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Active Members keeps visitors and former members out of the birthday and anniversary lists. <b>Days From Event Date</b> beside it sets how long a window each covers."
+msgstr "สมาชิกที่ยังร่วมอยู่ จะไม่รวมผู้มาเยี่ยมและอดีตสมาชิกในรายชื่อวันเกิดและวันครบรอบ <b>วันจากวันที่ของกิจกรรม</b> ที่อยู่ข้างๆ กำหนดว่าแต่ละช่วงครอบคลุมนานเท่าใด"
+
 msgid "Active Only"
 msgstr "เฉพาะที่ยังดำรงอยู่"
 
@@ -7667,6 +7767,10 @@ msgstr "บุคคลที่ยังร่วมอยู่"
 #. Description of the 'Send To' (Select) field in DocType 'Cit Email'
 msgid "Active People is everyone whose Status is Active, while Active Members is only those whose Membership is Member. People who have died, and anyone who doesn't allow the Purpose, are always left out."
 msgstr "บุคคลที่ยังร่วมอยู่คือทุกคนที่สถานะเป็นใช้งาน สมาชิกที่ยังร่วมอยู่คือเฉพาะผู้ที่การเป็นสมาชิกเป็นสมาชิก บุคคลที่เสียชีวิตแล้ว และทุกคนที่ไม่อนุญาตวัตถุประสงค์ จะไม่รวมเสมอ"
+
+#. Title of a step in the Form Tour 'Fund'
+msgid "Active Period"
+msgstr "ช่วงเวลาที่เปิดใช้"
 
 #. Name of a report
 #. Label of a Sidebar Item
@@ -7684,6 +7788,14 @@ msgstr "คำขออธิษฐานที่ยังเปิดอยู
 
 msgid "Active Tokens"
 msgstr "โทเค็นที่ใช้งานอยู่"
+
+#. Description of a step in the Form Tour 'Person'
+msgid "Active is for everyone who still takes part in the church. When someone leaves, set it to Inactive and give the reason. A Death life event sets it for you."
+msgstr "ใช้งาน สำหรับทุกคนที่ยังมีส่วนร่วมในคริสตจักร เมื่อมีคนจากไป ให้ตั้งเป็นไม่ใช้งานและระบุเหตุผล เหตุการณ์ชีวิตการเสียชีวิตจะตั้งให้เอง"
+
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Active or Inactive"
+msgstr "ใช้งานหรือไม่ใช้งาน"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Active prayer requests appear here by type."
@@ -7809,6 +7921,16 @@ msgstr "เพิ่มไฟล์"
 msgid "Add a file and the members of the group can open it."
 msgstr "เพิ่มไฟล์ แล้วสมาชิกของกลุ่มจะเปิดได้"
 
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Add a last name.\n"
+"You'll need it if you want to create a family from this person.\n"
+"After you save, the full name shows as the title of the form."
+msgstr ""
+"เพิ่มนามสกุล\n"
+"คุณจะต้องใช้หากต้องการสร้างครอบครัวจากบุคคลนี้\n"
+"หลังบันทึกแล้ว ชื่อเต็มจะแสดงเป็นชื่อเรื่องของแบบฟอร์ม"
+
 msgid "Add a mobile number to your user, or a phone to your Person, to get a test text."
 msgstr "เพิ่มหมายเลขมือถือในผู้ใช้ของคุณ หรือโทรศัพท์ในบุคคลของคุณ เพื่อรับ SMS ทดสอบ"
 
@@ -7839,6 +7961,10 @@ msgstr "เพิ่มรูปถ่ายเมื่อทำได้ เ�
 #. Check-In Settings'
 msgid "Add a row for a church whose station prints somewhere else. Fields left blank in a row use the settings above."
 msgstr "เพิ่มแถวสำหรับคริสตจักรที่จุดเช็กอินพิมพ์ที่อื่น ฟิลด์ที่เว้นว่างในแถวจะใช้การตั้งค่าด้านบน"
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Add a row per gift with its Fund and Payment Type. Leave Person blank for anonymous gifts. Fund Totals and Payment Type Totals add up on their own.<br><br><b>Add at least one donation row to continue.</b>"
+msgstr "เพิ่มหนึ่งแถวต่อการถวายหนึ่งรายการ พร้อมกองทุนและประเภทการชำระเงิน เว้นช่องบุคคลว่างไว้สำหรับการถวายแบบไม่ระบุชื่อ ยอดรวมตามกองทุนและยอดรวมตามประเภทการชำระเงินจะรวมให้เอง<br><br><b>เพิ่มแถวเงินถวายอย่างน้อยหนึ่งแถวเพื่อดำเนินการต่อ</b>"
 
 #. Label of an action in the Onboarding Step 'Agencies'
 msgid "Add an Agency"
@@ -7883,6 +8009,10 @@ msgstr "เพิ่มวันที่"
 msgid "Add dates you cannot serve"
 msgstr "เพิ่มวันที่ที่คุณรับใช้ไม่ได้"
 
+#. Description of a step in the Form Tour 'Family'
+msgid "Add each Person and their relationship to the Primary Contact. A Person belongs to one family; adding them here links the relationship both ways.<br><br><b>Add at least one family member to continue.</b>"
+msgstr "เพิ่มบุคคลแต่ละคนและความสัมพันธ์กับผู้ติดต่อหลัก บุคคลหนึ่งคนอยู่ได้เพียงครอบครัวเดียว การเพิ่มที่นี่จะเชื่อมความสัมพันธ์ทั้งสองทาง<br><br><b>เพิ่มสมาชิกครอบครัวอย่างน้อยหนึ่งคนเพื่อดำเนินการต่อ</b>"
+
 msgid "Add each missionary or missionary family your church supports, or leave this empty. They stay off the website until you tick Publish on each one."
 msgstr "เพิ่มมิชชันนารีหรือครอบครัวมิชชันนารีแต่ละรายที่คริสตจักรของคุณสนับสนุน หรือเว้นว่างไว้ จะยังไม่แสดงบนเว็บไซต์จนกว่าคุณจะทำเครื่องหมายเผยแพร่ที่แต่ละราย"
 
@@ -7898,9 +8028,21 @@ msgstr "โปรดเพิ่มหมายเหตุในคำเทศ
 msgid "Add one Tag Formats by Kind row for each kind."
 msgstr "เพิ่มหนึ่งแถวรูปแบบป้ายตามประเภทสำหรับแต่ละประเภท"
 
+#. Description of a step in the Form Tour 'Song'
+msgid "Add one row for each way the team plays the song, with its key and its chart in ChordPro. Put each chord in square brackets before the syllable, for example [G]Amazing [D/F#]grace. After you save, <i>Chord Chart</i> shows the chart in any key, and <i>Actions</i>, <i>Make Slides from ChordPro</i> makes the slides from it."
+msgstr "เพิ่มหนึ่งแถวต่อแต่ละแบบที่ทีมเล่นเพลงนี้ พร้อมคีย์และแผ่นคอร์ดในรูปแบบ ChordPro ใส่คอร์ดแต่ละตัวในวงเล็บเหลี่ยมไว้หน้าพยางค์ เช่น [G]Amazing [D/F#]grace หลังบันทึกแล้ว <i>แผ่นคอร์ด</i>จะแสดงแผ่นในคีย์ใดก็ได้ และ<i>การกระทำ</i>, <i>สร้างสไลด์จาก ChordPro</i> จะสร้างสไลด์จากแผ่นนั้น"
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Add one row per gateway you accept. With more than one, donors choose at checkout. Mark exactly one row as Default. Without the Payments app this table stays empty."
+msgstr "เพิ่มหนึ่งแถวต่อเกตเวย์ที่คุณรับ หากมีมากกว่าหนึ่ง ผู้ถวายจะเลือกตอนชำระเงิน ทำเครื่องหมายแถวเดียวเป็นค่าเริ่มต้น หากไม่มีแอป Payments ตารางนี้จะว่างอยู่"
+
 #, python-brace-format
 msgid "Add only a child under {0}. To add someone older, contact the church office."
 msgstr "เพิ่มได้เฉพาะเด็กที่อายุต่ำกว่า {0} หากต้องการเพิ่มผู้ที่อายุมากกว่า โปรดติดต่อสำนักงานคริสตจักร"
+
+#. Description of a step in the Form Tour 'Group'
+msgid "Add people and their Group Role. Roles determine communication and permissions for the group.<br><br><b>Add at least one member to continue.</b>"
+msgstr "เพิ่มคนและบทบาทในกลุ่มของแต่ละคน บทบาทกำหนดการสื่อสารและสิทธิ์ของกลุ่ม<br><br><b>เพิ่มสมาชิกอย่างน้อยหนึ่งคนเพื่อดำเนินการต่อ</b>"
 
 msgid "Add puts the ticked songs on the schedule. Save the event to keep them."
 msgstr "เพิ่มจะนำเพลงที่ทำเครื่องหมายไว้ไปใส่ในกำหนดการ โปรดบันทึกกิจกรรมเพื่อเก็บไว้"
@@ -7912,6 +8054,14 @@ msgstr "เพิ่มแถวใน <b>ส่วนลด</b> ในแท็
 msgid "Add the Churchit Sentence"
 msgstr "เพิ่มประโยคของ Churchit"
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "Add the agency's addresses and mark the one that receives mail, so support letters and statements are addressed correctly."
+msgstr "เพิ่มที่อยู่ขององค์กรและทำเครื่องหมายที่อยู่สำหรับรับจดหมาย เพื่อให้จดหมายสนับสนุนและใบแจ้งยอดส่งถึงถูกที่"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Add the authors and the copyright line as the publisher gives them. For a theme, such as Advent, add a tag in the sidebar of the form. Then filter the Song list by that tag to find its songs."
+msgstr "เพิ่มผู้แต่งและบรรทัดลิขสิทธิ์ตามที่ผู้จัดพิมพ์ให้ไว้ สำหรับหัวข้อ เช่น เทศกาลเตรียมรับเสด็จ ให้เพิ่มแท็กที่แถบด้านข้างของแบบฟอร์ม แล้วกรองรายการเพลงด้วยแท็กนั้นเพื่อหาเพลง"
+
 msgid "Add the file"
 msgstr "เพิ่มไฟล์นี้"
 
@@ -7922,6 +8072,14 @@ msgstr "เพิ่มบุคคลของคริสตจักรขอ
 #. Paragraph text in the Manual: People Workspace
 msgid "Add the person's roles, such as Elder or Sunday School Teacher, in the <b>Positions</b> table on the Records tab, with a start and end date. You can add more position types."
 msgstr "เพิ่มบทบาทของบุคคล เช่น ผู้ปกครองคริสตจักรหรือครูรวีวารศึกษา ในตาราง <b>ตำแหน่ง</b> ในแท็บระเบียน พร้อมวันที่เริ่มและสิ้นสุด คุณเพิ่มประเภทตำแหน่งได้อีก"
+
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Add the positions this person has held or holds now.\n"
+"Go ahead and give this person a 'Secretary' position starting today. Click the Add Row button below."
+msgstr ""
+"เพิ่มตำแหน่งที่คนนี้เคยดำรงหรือดำรงอยู่ตอนนี้\n"
+"ลองให้ตำแหน่ง 'เลขานุการ' แก่คนนี้โดยเริ่มวันนี้ คลิกปุ่มเพิ่มแถว ด้านล่าง"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Add the ways that a room can be set up, such as Banquet or Theatre, in the <b>Setups</b> table. Give each setup a name the room doesn't use yet, and add the capacity, a description and a photo if you like. You can then choose one of these setups on a booking (see Room Bookings). If you remove a setup from a room, bookings that already use it keep it."
@@ -7967,6 +8125,10 @@ msgstr "เพิ่มเมื่อ"
 
 msgid "Added to your list."
 msgstr "เพิ่มในรายการของคุณแล้ว"
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "Added up from the expense lines below as you type. Once you save the budget, a Status section under it shows the actual spend, the percent used and what's left."
+msgstr "รวมจากบรรทัดค่าใช้จ่ายด้านล่างขณะที่คุณพิมพ์ เมื่อบันทึกงบประมาณแล้ว ส่วนสถานะด้านล่างจะแสดงรายจ่ายจริง เปอร์เซ็นต์ที่ใช้ไป และยอดที่เหลือ"
 
 #, python-brace-format
 msgid "Added {0}"
@@ -8114,6 +8276,14 @@ msgstr "หลังวันที่นี้ ไม่มีใครเข�
 #. Request'
 msgid "After this date the request leaves the prayer lists. Leave it blank to keep it."
 msgstr "หลังวันที่นี้ คำขอจะออกจากรายการอธิษฐาน เว้นว่างไว้เพื่อเก็บไว้"
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "After you save the ministry, click here to make an Event that repeats, such as a weekly practice. The list above fills in by itself."
+msgstr "หลังบันทึกพันธกิจแล้ว คลิกที่นี่เพื่อสร้างกิจกรรมที่เกิดซ้ำ เช่น การซ้อมประจำสัปดาห์ รายการด้านบนจะเติมให้เอง"
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "After you save, come back to this tab to set a password for the user."
+msgstr "หลังบันทึกแล้ว กลับมาที่แท็บนี้เพื่อตั้งรหัสผ่านให้ผู้ใช้"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "After you sign in, a card at the bottom of the page offers the app:"
@@ -8698,6 +8868,10 @@ msgstr "บันทึกรอบการท่องจำพระคัม
 msgid "Apply Filters"
 msgstr "ใช้ตัวกรอง"
 
+#. Title of a step in the Form Tour 'Room'
+msgid "Approval"
+msgstr "การอนุมัติ"
+
 msgid "Approve"
 msgstr "อนุมัติ"
 
@@ -8771,6 +8945,10 @@ msgstr "ชื่อการเรียบเรียง"
 #. Label of the arrangements (Table) field in DocType 'Cit Song'
 msgid "Arrangements"
 msgstr "การเรียบเรียง"
+
+#. Title of a step in the Form Tour 'Song'
+msgid "Arrangements and ChordPro"
+msgstr "การเรียบเรียงและ ChordPro"
 
 msgid "Ask"
 msgstr "ถาม"
@@ -8964,6 +9142,10 @@ msgstr "มอบหมายโดย {0} ผ่าน {1}"
 msgid "Assignment for {0} {1}"
 msgstr "งานมอบหมายสำหรับ {0} {1}"
 
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Assignments go by date: the caregiver on duty is the one whose assignment covers today."
+msgstr "การมอบหมายจะดูตามวันที่ ผู้ดูแลที่ปฏิบัติหน้าที่คือคนที่การมอบหมายครอบคลุมวันนี้"
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Assimilation Funnel"
@@ -9000,6 +9182,14 @@ msgstr "ความเชื่อมโยง"
 msgid "At Least (Times)"
 msgstr "อย่างน้อย (ครั้ง)"
 
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Attach a photo for easy identification during inventory checks."
+msgstr "แนบรูปถ่ายเพื่อให้ระบุได้ง่ายตอนตรวจนับ"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Attach chord charts, lead sheets and recordings, or add a link. People who serve at an event with this song open them from their Ministry Team page. Nobody else can open the files."
+msgstr "แนบแผ่นคอร์ด โน้ตนำ และไฟล์บันทึกเสียง หรือเพิ่มลิงก์ ผู้ที่รับใช้ในกิจกรรมที่มีเพลงนี้จะเปิดได้จากหน้าทีมพันธกิจของตน คนอื่นเปิดไฟล์ไม่ได้"
+
 #. Description of the 'Court Order' (Attach) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "Attach it as a private file."
@@ -9017,6 +9207,14 @@ msgstr "โปรดแนบคำสั่งศาลเป็นไฟล์
 
 msgid "Attach the file to import first."
 msgstr "โปรดแนบไฟล์ที่จะนำเข้าก่อน"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Attach the recording to make the sermon playable when published on the public website."
+msgstr "แนบไฟล์บันทึกเสียงเพื่อให้เล่นคำเทศนาได้เมื่อเผยแพร่บนเว็บไซต์สาธารณะ"
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Attach the result here instead of leaving it in somebody's inbox. Anyone who can read the record can open the attachment, so keep this doctype's permissions tight."
+msgstr "แนบผลไว้ที่นี่แทนการปล่อยไว้ในกล่องจดหมายของใครคนหนึ่ง ใครที่อ่านระเบียนได้ก็เปิดไฟล์แนบได้ จึงควรจำกัดสิทธิ์ของระเบียนประเภทนี้ให้รัดกุม"
 
 msgid "Attach the text as a private file, so the website does not publish it."
 msgstr "แนบข้อความเป็นไฟล์ส่วนตัว เพื่อไม่ให้เว็บไซต์เผยแพร่"
@@ -9114,6 +9312,10 @@ msgstr "ผู้เข้าร่วม"
 msgid "Attending"
 msgstr "เข้าร่วม"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Attribute the cost to a Ministry so it appears in that ministry's Total Expenses and budget tracking."
+msgstr "ระบุว่าต้นทุนเป็นของพันธกิจใด เพื่อให้ปรากฏในค่าใช้จ่ายรวมและการติดตามงบประมาณของพันธกิจนั้น"
+
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Audio"
 msgstr "เสียง"
@@ -9155,6 +9357,10 @@ msgstr "ผู้มีสิทธิ์รับเด็ก"
 #. Label of the authors (Data) field in DocType 'Cit Song'
 msgid "Authors"
 msgstr "ผู้แต่ง"
+
+#. Title of a step in the Form Tour 'Prayer Request'
+msgid "Auto-Expire"
+msgstr "หมดอายุอัตโนมัติ"
 
 #. Label of the auto_create_expenses (Check) field in DocType 'Cit Missionary'
 msgid "Auto-create Expenses"
@@ -9232,6 +9438,10 @@ msgstr "การตรวจสอบประวัติ"
 msgid "Background Check Expires"
 msgstr "การตรวจสอบประวัติหมดอายุเมื่อ"
 
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Background Check Type names the screening you ran: Criminal Record, Driving, Child Safety. Keep one record per check, so a volunteer screened yearly has a row per year.<br><br><b>Pick a Check Type to continue.</b>"
+msgstr "ประเภทการตรวจสอบประวัติคือชื่อการคัดกรองที่คุณทำ เช่น ประวัติอาชญากรรม การขับขี่ ความปลอดภัยของเด็ก เก็บหนึ่งระเบียนต่อการตรวจหนึ่งครั้ง อาสาสมัครที่ถูกคัดกรองทุกปีจึงมีหนึ่งแถวต่อปี<br><br><b>เลือกประเภทการตรวจเพื่อดำเนินการต่อ</b>"
+
 #. Label of a Sidebar Item
 msgid "Background Check Types"
 msgstr "ประเภทการตรวจสอบประวัติ"
@@ -9268,6 +9478,10 @@ msgstr "สำรองข้อมูล"
 #. Label of the balance (Currency) field in DocType 'Cit Fund'
 msgid "Balance"
 msgstr "ยอดคงเหลือ"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Balance is computed from these transactions. Collections and Expenses write them automatically, so you'll rarely touch this by hand."
+msgstr "ยอดคงเหลือคำนวณจากธุรกรรมเหล่านี้ รอบรับถวายและค่าใช้จ่ายจะบันทึกให้อัตโนมัติ คุณจึงแทบไม่ต้องแตะส่วนนี้เอง"
 
 #. Label of a Sidebar Item
 msgid "Bank Reconciliation"
@@ -9331,6 +9545,10 @@ msgstr "ต่อหน้าคริสตจักร"
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until that's done, you'll see a message about it at the top of the form."
 msgstr "ก่อนที่คุณจะส่ง ผู้จัดการระบบต้องตั้งค่าบัญชีอีเมลขาออกสำหรับอีเมล หรือ <b>การตั้งค่า SMS</b> สำหรับ SMS จนกว่าจะทำ ฟอร์มจะแจ้งไว้ที่ด้านบน"
+
+#. Title of the Form Tour 'Belief'
+msgid "Belief"
+msgstr "ความเชื่อ"
 
 #. Label of the belief_statement (Text Editor) field in DocType 'Cit Belief'
 msgid "Belief Statement"
@@ -9401,6 +9619,10 @@ msgstr "ข้ออ้างอิงพระคัมภีร์"
 #. Label of the bible_references (Small Text) field in DocType 'Cit Belief'
 msgid "Bible References"
 msgstr "ข้อพระคัมภีร์อ้างอิง"
+
+#. Title of the Form Tour 'Bible Translation'
+msgid "Bible Translation"
+msgstr "ฉบับแปลพระคัมภีร์"
 
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
@@ -9594,6 +9816,10 @@ msgstr "โปรไฟล์ผู้จัดการสาขา"
 msgid "Branch churches are included: lists, reports and dashboards show every church you can see."
 msgstr "รวมคริสตจักรสาขาแล้ว: รายการ รายงาน และแดชบอร์ดแสดงทุกคริสตจักรที่คุณเห็นได้"
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Brand Image"
+msgstr "ภาพลักษณ์ของแบรนด์"
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Breeze Import'
 msgid "Breeze ID"
 msgstr "Breeze ID"
@@ -9625,6 +9851,10 @@ msgstr "เบราว์เซอร์"
 
 msgid "Browser extensions and browser assistants that read the desk page."
 msgstr "ส่วนขยายเบราว์เซอร์และผู้ช่วยในเบราว์เซอร์ที่อ่านหน้าเดสก์"
+
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "Browser needs nothing installed. The other three print silently to a label printer, and each needs its own software or network address. This also decides which of the two Print Formats below is used: ZPL for those three, HTML for Browser."
+msgstr "เบราว์เซอร์ไม่ต้องติดตั้งอะไรเลย อีกสามแบบพิมพ์ตรงไปยังเครื่องพิมพ์ฉลากโดยไม่ต้องยืนยัน และแต่ละแบบต้องมีซอฟต์แวร์หรือที่อยู่เครือข่ายของตัวเอง ตัวเลือกนี้ยังกำหนดว่าจะใช้รูปแบบการพิมพ์ใดในสองแบบด้านล่าง คือ ZPL สำหรับสามแบบนั้น และ HTML สำหรับเบราว์เซอร์"
 
 msgid "Bucket"
 msgstr "ช่วง"
@@ -9665,11 +9895,19 @@ msgstr "จำนวนเงินงบประมาณ"
 msgid "Budgets"
 msgstr "งบประมาณ"
 
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Build slides here for projection via sermon presentation mode."
+msgstr "สร้างสไลด์ที่นี่สำหรับฉายผ่านโหมดนำเสนอคำเทศนา"
+
 msgid "Builder's agent can read private Person fields. Disable every Builder AI Provider and clear the key in Builder Settings."
 msgstr "ตัวแทนของ Builder อ่านฟิลด์ส่วนตัวของบุคคลได้ ปิดใช้งานผู้ให้บริการ Builder AI ทุกราย และล้างคีย์ในการตั้งค่า Builder"
 
 msgid "Building statements..."
 msgstr "กำลังสร้างใบสรุป..."
+
+#. Title of the Form Tour 'Bulletin'
+msgid "Bulletin"
+msgstr "สูจิบัตร"
 
 #. Title of an Onboarding Step
 msgid "Bulletin Defaults"
@@ -9719,6 +9957,10 @@ msgstr "CCLI #"
 #. Label of the ccli_license_number (Data) field in DocType 'Cit Church'
 msgid "CCLI License Number"
 msgstr "เลขที่ใบอนุญาต CCLI"
+
+#. Title of a step in the Form Tour 'Song'
+msgid "CCLI Number"
+msgstr "หมายเลข CCLI"
 
 #, python-brace-format
 msgid "CCLI Song # {0}"
@@ -9865,6 +10107,10 @@ msgstr "มีการ์ดส่งคืนมาแล้ว สิ่ง�
 msgid "Care"
 msgstr "การดูแล"
 
+#. Title of the Form Tour 'Care Assignment'
+msgid "Care Assignment"
+msgstr "การมอบหมายการดูแล"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Care Assignments"
@@ -9884,6 +10130,10 @@ msgstr "ตัวเลขการดูแล"
 
 msgid "Care Request"
 msgstr "คำขอการดูแล"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Care Request Type names the kind of help needed: Meal, Transport, Hospital Visit, etc. <br><br><b>Pick a Category to continue.</b>"
+msgstr "ประเภทคำขอการดูแลระบุชนิดของความช่วยเหลือที่ต้องการ เช่น อาหาร การเดินทาง การเยี่ยมที่โรงพยาบาล ฯลฯ <br><br><b>เลือกหมวดหมู่เพื่อดำเนินการต่อ</b>"
 
 #. Label of a Sidebar Item
 msgid "Care Request Types"
@@ -9920,6 +10170,10 @@ msgstr "บันทึกกรณี"
 msgid "Case Type"
 msgstr "ประเภทกรณี"
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
+msgstr "ประเภทกรณีระบุเรื่องอย่างกว้างๆ (การสมรส ความโศกเศร้า การเงิน) เพื่อให้อ่านและนับรายการกรณีได้โดยไม่ต้องมีใครเปิดบันทึก"
+
 #. Label of a Sidebar Item
 msgid "Case Types"
 msgstr "ประเภทกรณี"
@@ -9929,6 +10183,10 @@ msgstr "เงินสด"
 
 msgid "Cash Denomination Breakdown"
 msgstr "รายละเอียดธนบัตรและเหรียญ"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Categorize It"
+msgstr "จัดหมวดหมู่"
 
 #. Label of the category (Link) field in DocType 'Cit Care Request'
 #. Label of the category_name (Data) field in DocType 'Cit Note Category'
@@ -9995,6 +10253,10 @@ msgstr "บท"
 
 msgid "Chapters"
 msgstr "บท"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Charge a Ministry"
+msgstr "คิดค่าใช้จ่ายกับพันธกิจ"
 
 #. Description of the 'Media' (Table) field in DocType 'Cit Song'
 msgid "Charts and recordings for rehearsal. The team of an event with this song sees them on the Ministry Team page."
@@ -10268,6 +10530,10 @@ msgstr "เลือก 0 ครั้งขึ้นไปต่อเดือ
 msgid "Choose Another Reviewer"
 msgstr "เลือกผู้ตรวจทานคนอื่น"
 
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Choose Church as the Module Profile, so this user's menu shows all the Church modules."
+msgstr "เลือก Church เป็นโปรไฟล์โมดูล เพื่อให้เมนูของผู้ใช้คนนี้แสดงโมดูลคริสตจักรทั้งหมด"
+
 #. Label of the warning_turning_on_html (HTML) field in DocType 'Cit AI
 #. Settings'
 msgid "Choose Who Can Use AI Before You Turn It On"
@@ -10281,6 +10547,10 @@ msgstr "โปรดเลือกฉบับแปลพระคัมภี
 
 msgid "Choose a Fund to take the form's payments."
 msgstr "เลือกกองทุนเพื่อรับการชำระเงินของฟอร์ม"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Choose a Question Set to ask some questions with each booking of this room, such as the number of guests. The booking form opens them when someone chooses the room."
+msgstr "เลือกชุดคำถามเพื่อถามคำถามไปกับการจองห้องนี้แต่ละครั้ง เช่น จำนวนแขก แบบฟอร์มการจองจะเปิดคำถามเมื่อมีคนเลือกห้องนี้"
 
 msgid "Choose a Repeat from the list."
 msgstr "โปรดเลือกการทำซ้ำจากรายการ"
@@ -10383,6 +10653,10 @@ msgstr "เลือกวิธีที่ป้ายส่งถึงเค
 msgid "Choose how the church may contact you."
 msgstr "เลือกวิธีที่คริสตจักรติดต่อคุณได้"
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Choose how the room is set up for this booking. The list shows only this room's setups. Add <b>Setup Notes</b> for the people who set it up, and print the <b>Setup Sheet</b> for them."
+msgstr "เลือกวิธีจัดห้องสำหรับการจองนี้ รายการจะแสดงเฉพาะรูปแบบของห้องนี้ เพิ่ม<b>หมายเหตุการจัดห้อง</b>สำหรับผู้จัด และพิมพ์<b>ใบตั้งห้อง</b>ให้พวกเขา"
+
 msgid "Choose one"
 msgstr "เลือกหนึ่งรายการ"
 
@@ -10395,14 +10669,42 @@ msgstr "โปรดเลือกบุคคลที่ถูกจำกั
 msgid "Choose the group in the Group field, not in Associations."
 msgstr "โปรดเลือกกลุ่มในฟิลด์กลุ่ม ไม่ใช่ในความเชื่อมโยง"
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Choose the kind of prayer request. It is required."
+msgstr "เลือกชนิดของคำขออธิษฐาน จำเป็นต้องกรอก"
+
 msgid "Choose the most times a month you serve in each position. 0 means no limit."
 msgstr "เลือกจำนวนครั้งสูงสุดต่อเดือนที่คุณรับใช้ในแต่ละตำแหน่ง 0 หมายถึงไม่จำกัด"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Choose the person who asks for care. It is required."
+msgstr "เลือกบุคคลที่ขอการดูแล จำเป็นต้องกรอก"
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Choose the person who gets the background check. It is required."
+msgstr "เลือกบุคคลที่รับการตรวจสอบประวัติ จำเป็นต้องกรอก"
+
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Choose the person who is being counseled. It is required."
+msgstr "เลือกบุคคลที่รับคำปรึกษา จำเป็นต้องกรอก"
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Choose the person who needs care. It is required."
+msgstr "เลือกบุคคลที่ต้องการการดูแล จำเป็นต้องกรอก"
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Choose the person you visited. It is required."
+msgstr "เลือกบุคคลที่คุณไปเยี่ยม จำเป็นต้องกรอก"
 
 msgid "Choose the room to block."
 msgstr "โปรดเลือกห้องที่จะบล็อก"
 
 msgid "Choose the sermon's series first."
 msgstr "โปรดเลือกชุดคำเทศนาของคำเทศนาก่อน"
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Choose what this user may do. Church Manager is for church leaders. For other staff, choose the profile for the job: Church Staff, Church Office, Church Treasurer, Church Care Team, Church Check-In Volunteer or Church Follow-up Team. The pastor, the elders and the deacons get Church Discipline from their positions, so they can open Discipline Cases. Church User is for members and gives no access to the desk."
+msgstr "เลือกว่าผู้ใช้คนนี้ทำอะไรได้ ผู้จัดการคริสตจักร สำหรับผู้นำคริสตจักร สำหรับเจ้าหน้าที่อื่น ให้เลือกโปรไฟล์ตามหน้าที่ ได้แก่ เจ้าหน้าที่คริสตจักร, Church Office, Church Treasurer, Church Care Team, Church Check-In Volunteer หรือ Church Follow-up Team ศิษยาภิบาล ผู้ปกครอง และมัคนายกจะได้รับบทบาทวินัยคริสตจักรจากตำแหน่งของตน จึงเปิดกรณีวินัยคริสตจักรได้ ผู้ใช้คริสตจักร สำหรับสมาชิก และไม่ให้สิทธิ์เข้าเดสก์"
 
 msgid "Choose what you get"
 msgstr "เลือกสิ่งที่คุณจะได้รับ"
@@ -10513,6 +10815,10 @@ msgstr "บุคคลที่เลือก"
 msgid "Church"
 msgstr "คริสตจักร"
 
+#. Title of the Form Tour 'Church AI Settings'
+msgid "Church AI Settings"
+msgstr "การตั้งค่า AI ของคริสตจักร"
+
 msgid "Church AI Settings apply to every church. You can turn AI off, turn the suggestions off and block more DocTypes. Only a System Manager or a Church Manager with no church restriction can turn AI or the suggestions on, remove a DocType from a list or change the reviewers."
 msgstr "การตั้งค่า AI ของคริสตจักรใช้กับทุกคริสตจักร คุณปิด AI ปิดคำแนะนำ และบล็อก DocType เพิ่มได้ เฉพาะผู้จัดการระบบหรือผู้จัดการคริสตจักรที่ไม่ถูกจำกัดคริสตจักรเท่านั้นที่เปิด AI หรือคำแนะนำ ลบ DocType ออกจากรายการ หรือเปลี่ยนผู้ตรวจทานได้"
 
@@ -10522,6 +10828,10 @@ msgstr "การตั้งค่า AI ของคริสตจักร�
 #, python-brace-format
 msgid "Church AI Settings blocks {0} from Flow knowledge, because Flow copies its records without checking who may read them."
 msgstr "การตั้งค่า AI ของคริสตจักรบล็อก {0} จากความรู้ของ Flow เพราะ Flow คัดลอกระเบียนของมันโดยไม่ตรวจสอบว่าใครอ่านได้"
+
+#. Title of the Form Tour 'Church Asset'
+msgid "Church Asset"
+msgstr "ทรัพย์สินคริสตจักร"
 
 #. Name of a report
 #. Label of a Sidebar Item
@@ -10562,6 +10872,10 @@ msgstr "อีเมลคริสตจักร"
 #. Label of a Sidebar Item
 msgid "Church Emails"
 msgstr "อีเมลคริสตจักร"
+
+#. Title of the Form Tour 'Church Event'
+msgid "Church Event"
+msgstr "กิจกรรมคริสตจักร"
 
 #. Name of a report
 msgid "Church Events"
@@ -10739,6 +11053,10 @@ msgstr "ผู้ใช้ผู้แก้ไขข้อมูลบุคค
 msgid "Church Phone"
 msgstr "โทรศัพท์คริสตจักร"
 
+#. Title of a step in the Form Tour 'Person'
+msgid "Church Position"
+msgstr "ตำแหน่งในคริสตจักร"
+
 #. Name of a role
 msgid "Church Prayer Team"
 msgstr "ทีมอธิษฐานของคริสตจักร"
@@ -10759,6 +11077,10 @@ msgstr "เจ้าหน้าที่คริสตจักรอ่าน
 #. Description of the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 msgid "Church Staff can read minutes only when they are Published. Church Managers can read them at every status."
 msgstr "เจ้าหน้าที่คริสตจักรอ่านบันทึกการประชุมได้เมื่อเผยแพร่แล้วเท่านั้น ผู้จัดการคริสตจักรอ่านได้ทุกสถานะ"
+
+#. Title of the Form Tour 'Church Task'
+msgid "Church Task"
+msgstr "งานคริสตจักร"
 
 #. Name of a Kanban board for Cit Task
 msgid "Church Tasks"
@@ -12247,12 +12569,20 @@ msgstr "หน้าติดต่อเรา: {0}"
 msgid "Contact us"
 msgstr "ติดต่อเรา"
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "Contacts for coordinating support and updates. Mark one as primary, since that is the address the church emails."
+msgstr "ผู้ติดต่อสำหรับประสานงานการสนับสนุนและข่าวสาร ทำเครื่องหมายคนหนึ่งเป็นหลัก เพราะคริสตจักรจะส่งอีเมลไปที่ที่อยู่นั้น"
+
 #. Label of the content (Text Editor) field in DocType 'Cit Letter'
 #. Label of the content (Text Editor) field in DocType 'Cit Slide'
 #. Label of the content (Small Text) field in DocType 'Cit Prayer'
 #. Label of the content (Text Editor) field in DocType 'Cit Sermon Handout'
 msgid "Content"
 msgstr "เนื้อหา"
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Context the caregiver should have before the first visit."
+msgstr "ข้อมูลพื้นฐานที่ผู้ดูแลควรรู้ก่อนเยี่ยมครั้งแรก"
 
 msgid "Continue to Desk"
 msgstr "ไปที่เดสก์"
@@ -12278,6 +12608,10 @@ msgstr "ลิงก์อำนวยความสะดวกไปยัง
 
 msgid "Copied"
 msgstr "คัดลอกแล้ว"
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "Copied from Bulletin Settings when you picked the Event. Untick one to drop that section from this bulletin only. The Sermon Handout Insert, for instance, is the handout of any Sermon on the event's schedule."
+msgstr "คัดลอกมาจากการตั้งค่าสูจิบัตรตอนที่คุณเลือกกิจกรรม ยกเลิกเครื่องหมายเพื่อตัดส่วนนั้นออกจากสูจิบัตรฉบับนี้เท่านั้น เช่น ใบแทรกเอกสารประกอบคำเทศนา คือเอกสารประกอบของคำเทศนาใดก็ตามที่อยู่ในกำหนดการของกิจกรรม"
 
 #. Description of the 'Person Email' (Data) field in DocType 'Cit Donation'
 msgid "Copied from the giver's primary email when the Collection is saved."
@@ -12378,6 +12712,10 @@ msgstr "ลบข้อมูลส่วนบุคคลของ {0} ไม�
 msgid "Could not start payment. Please try again."
 msgstr "เริ่มการชำระเงินไม่ได้ โปรดลองอีกครั้ง"
 
+#. Title of the Form Tour 'Counseling Case'
+msgid "Counseling Case"
+msgstr "กรณีการให้คำปรึกษา"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Counseling Cases"
@@ -12394,6 +12732,10 @@ msgstr "ผู้ให้คำปรึกษา"
 
 msgid "Count"
 msgstr "จำนวน"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "Count Verification"
+msgstr "การตรวจนับยอด"
 
 #. Description of the 'Include Branch Churches' (Check) field in DocType 'Cit
 #. Budget'
@@ -12426,6 +12768,10 @@ msgstr "คำสั่งศาล"
 #. Label of the cover_image (Attach Image) field in DocType 'Cit Bulletin'
 msgid "Cover Image"
 msgstr "รูปปก"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Cover image shown on the website series listing."
+msgstr "ภาพปกที่แสดงในรายการชุดบนเว็บไซต์"
 
 msgid "Cover the processing fee"
 msgstr "ช่วยชำระค่าธรรมเนียมการดำเนินการ"
@@ -12673,6 +13019,10 @@ msgstr "จำนวนวันที่ค้นหาวันเกิดแ
 msgid "Db"
 msgstr "Db"
 
+#. Title of a step in the Form Tour 'Church Task'
+msgid "Deadline"
+msgstr "กำหนดส่ง"
+
 msgid "Debit"
 msgstr "เดบิต"
 
@@ -12746,6 +13096,10 @@ msgstr "กองทุนเริ่มต้น"
 msgid "Default Key"
 msgstr "คีย์เริ่มต้น"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Default Outgoing"
+msgstr "ค่าเริ่มต้นขาออก"
+
 #. Label of the section_break_sections (Section Break) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "Default Sections"
@@ -12753,6 +13107,10 @@ msgstr "หมวดเริ่มต้น"
 
 msgid "Default Translation"
 msgstr "ฉบับแปลเริ่มต้น"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Default speaker for the series; individual sermons can still override it."
+msgstr "ผู้เทศน์ค่าเริ่มต้นของชุด คำเทศนาแต่ละเรื่องยังกำหนดเป็นคนอื่นได้"
 
 #. Label of the column_break_defaults (Column Break) field in DocType 'Cit
 #. Group Type'
@@ -12767,6 +13125,10 @@ msgstr "ค่าเริ่มต้นมาจากการตั้งค
 #. Description of a DocType
 msgid "Defaults for new Bulletins: which sections start switched on, which church roles are printed, and how the automatic sections pick their content."
 msgstr "ค่าเริ่มต้นสำหรับสูจิบัตรใหม่ ได้แก่ หมวดใดที่เปิดไว้ตั้งแต่แรก ตำแหน่งคริสตจักรใดที่พิมพ์ และหมวดอัตโนมัติเลือกเนื้อหาอย่างไร"
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Defaults to now. Backdate it to record a past offering so it lands in the correct reporting period.<br><br><b>The Date is prefilled with the current time; adjust it if needed, then continue.</b>"
+msgstr "ค่าเริ่มต้นคือเวลาปัจจุบัน ใส่วันที่ย้อนหลังเพื่อบันทึกเงินถวายในอดีตให้อยู่ในรอบรายงานที่ถูกต้อง<br><br><b>วันที่ถูกกรอกเป็นเวลาปัจจุบันไว้ให้แล้ว ปรับหากจำเป็น แล้วดำเนินการต่อ</b>"
 
 #. Subtitle of the Module Onboarding 'Foundations'
 msgid "Define your church record and what it believes."
@@ -13026,6 +13388,10 @@ msgstr "เอกสารประกอบ"
 msgid "Does not repeat"
 msgstr "ไม่ทำซ้ำ"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Domain Name"
+msgstr "ชื่อโดเมน"
+
 #. Description of the Onboarding Step 'Church Manager'
 msgid ""
 "Don't use the Administrator user for daily work. Keep it for setup and repairs, and make a separate user for each leader or staff member.\n"
@@ -13132,6 +13498,10 @@ msgstr "ร่างด้วย AI"
 msgid "Draft with AI does not work on this field."
 msgstr "ร่างด้วย AI ใช้กับฟิลด์นี้ไม่ได้"
 
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Draft, Reviewed, Approved, then Published. Publishing notifies your Church Managers, so leave it in Draft until the wording is settled."
+msgstr "ร่าง ตรวจทานแล้ว อนุมัติแล้ว แล้วจึงเผยแพร่แล้ว การเผยแพร่จะแจ้งผู้จัดการคริสตจักรของคุณ จึงควรคงไว้เป็นร่างจนกว่าถ้อยคำจะเรียบร้อย"
+
 #, python-brace-format
 msgid "Drafted with AI help ({0})."
 msgstr "ร่างด้วยความช่วยเหลือของ AI ({0})"
@@ -13195,6 +13565,10 @@ msgstr "E"
 msgid "Each AI model in Flow has a <b>Privacy Label</b> that a System Manager sets from the terms of its provider (see Choose an AI provider for Flow). Churchit uses the label to decide which records may go to that model. From least to most private: Unknown, May train, No training, Zero retention, Local."
 msgstr "แต่ละโมเดล AI ใน Flow มี <b>ป้ายความเป็นส่วนตัว</b> ที่ผู้จัดการระบบตั้งตามเงื่อนไขของผู้ให้บริการ (ดูเลือกผู้ให้บริการ AI สำหรับ Flow) Churchit ใช้ป้ายตัดสินว่าระเบียนใดไปยังโมเดลนั้นได้ จากส่วนตัวน้อยที่สุดไปมากที่สุด: Unknown, May train, No training, Zero retention, Local"
 
+#. Description of a step in the Form Tour 'Prayer'
+msgid "Each Prayer logs one person's prayer. Link the Person praying.<br><br><b>Select the Person to continue.</b>"
+msgstr "การอธิษฐานแต่ละรายการบันทึกคำอธิษฐานของหนึ่งคน เชื่อมบุคคลที่อธิษฐาน<br><br><b>เลือกบุคคลเพื่อดำเนินการต่อ</b>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "Each Prayer that names a prayer request adds one to that request's prayed count. A Prayer's title is the person's name and the day, such as James Wilson, Sunday, November 15, 2026. A person's prayer requests and Prayers show on the Connections tab of their Person form."
 msgstr "การอธิษฐานแต่ละรายการที่ระบุคำขออธิษฐานจะเพิ่มหนึ่งครั้งในจำนวนครั้งที่อธิษฐานของคำขอนั้น การอธิษฐานตั้งชื่อเรื่องด้วยชื่อบุคคลและวัน เช่น James Wilson วันอาทิตย์ 15 พฤศจิกายน 2026 คำขออธิษฐานและการอธิษฐานของบุคคลแสดงในแท็บการเชื่อมโยงของฟอร์มบุคคล"
@@ -13215,6 +13589,10 @@ msgstr "คำตอบแต่ละรายการเก็บคำถา
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Each approver gets a To Do for every Requested booking, showing the room, the purpose and the time. The approver opens the booking and clicks <b>Actions</b>, then <b>Approve</b> or <b>Deny</b>. The To Dos then close, and the person who made the booking gets an email with the decision and a link to the booking. If a staff member booked the room for someone else, the email goes to the staff member, not the Requester."
 msgstr "ผู้อนุมัติแต่ละคนจะได้รับสิ่งที่ต้องทำสำหรับทุกการจองที่ร้องขอแล้ว พร้อมห้อง วัตถุประสงค์ และเวลา ผู้อนุมัติเปิดการจองแล้วคลิก <b>การกระทำ</b> จากนั้นคลิก <b>อนุมัติ</b> หรือ <b>ปฏิเสธ</b> สิ่งที่ต้องทำจะปิด และผู้ที่ทำการจองจะได้รับอีเมลแจ้งผลการตัดสินพร้อมลิงก์ไปยังการจอง เมื่อเจ้าหน้าที่จองห้องให้คนอื่น เจ้าหน้าที่คนนั้นจะได้รับอีเมลนี้ ไม่ใช่ผู้ขอ"
+
+#. Description of a step in the Form Tour 'Sermon Handout'
+msgid "Each blank is sized to the phrase you bracketed, so <code>[grace]</code> prints a short rule and a bracketed sentence prints a long one. Everything outside brackets prints as written."
+msgstr "ช่องว่างแต่ละช่องมีขนาดตามวลีที่คุณใส่วงเล็บไว้ ดังนั้น <code>[grace]</code> จะพิมพ์เป็นเส้นสั้น และประโยคที่ใส่วงเล็บจะพิมพ์เป็นเส้นยาว ข้อความนอกวงเล็บพิมพ์ตามที่เขียน"
 
 #. Description of the 'Show on the Cards' (Section Break) field in DocType 'Cit
 #. Contact Verification'
@@ -13415,6 +13793,10 @@ msgstr "บัญชีอีเมล"
 msgid "Email Address"
 msgstr "ที่อยู่อีเมล"
 
+#. Title of a step in the Form Tour 'Missionary Agency'
+msgid "Email Addresses"
+msgstr "ที่อยู่อีเมล"
+
 #. Label of the remind_planned_visits (Check) field in DocType 'Cit People
 #. Settings'
 msgid "Email Before a Planned Visit"
@@ -13553,6 +13935,10 @@ msgstr "ชื่อผู้ติดต่อฉุกเฉิน"
 msgid "Emergency Contact Phone"
 msgstr "เบอร์โทรผู้ติดต่อฉุกเฉิน"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Enable Incoming"
+msgstr "เปิดใช้งานขาเข้า"
+
 #. Label of the enable_multi_church (Check) field in DocType 'Cit Features'
 msgid "Enable Multi-Church"
 msgstr "เปิดใช้หลายคริสตจักร"
@@ -13561,10 +13947,26 @@ msgstr "เปิดใช้หลายคริสตจักร"
 msgid "Enable Online Giving"
 msgstr "เปิดใช้งานการถวายออนไลน์"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Enable Outgoing"
+msgstr "เปิดใช้งานขาออก"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Enable to expose Sign-Up Items so members can claim slots or bring items for this event from the portal."
+msgstr "เปิดใช้งานเพื่อแสดงรายการลงชื่อ ให้สมาชิกจองช่วงหรือนำสิ่งของมาสำหรับกิจกรรมนี้จากพอร์ทัล"
+
 #. Label of the enabled (Check) field in DocType 'Cit Push Settings'
 #. Label of the enabled (Check) field in DocType 'Cit Website Page Switch'
 msgid "Enabled"
 msgstr "เปิดใช้งานแล้ว"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Encrypt the incoming connection. Leave <strong>checked</strong> in almost all cases, since modern providers require it."
+msgstr "เข้ารหัสการเชื่อมต่อขาเข้า คง<strong>เครื่องหมาย</strong>ไว้ในแทบทุกกรณี เพราะผู้ให้บริการสมัยใหม่กำหนดให้ต้องใช้"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Encrypt the outgoing connection with STARTTLS (modern default). Leave <strong>checked</strong> unless your provider explicitly says otherwise."
+msgstr "เข้ารหัสการเชื่อมต่อขาออกด้วย STARTTLS (ค่ามาตรฐานสมัยใหม่) คง<strong>เครื่องหมาย</strong>ไว้ เว้นแต่ผู้ให้บริการจะระบุเป็นอย่างอื่นชัดเจน"
 
 #. Label of the end (Datetime) field in DocType 'Cit Event Schedule'
 #. Label of the end_datetime (Datetime) field in DocType 'Cit Room Booking'
@@ -13590,6 +13992,10 @@ msgstr "วันที่สิ้นสุดต้องไม่ก่อน
 #. Label of the end_time (Time) field in DocType 'Cit Event'
 msgid "End Time"
 msgstr "เวลาสิ้นสุด"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "End must be after Start. The clash check compares these two times, so a booking that starts exactly when another ends is fine."
+msgstr "เวลาสิ้นสุดต้องอยู่หลังเวลาเริ่ม การตรวจการชนจะเปรียบเทียบสองเวลานี้ การจองที่เริ่มตรงกับตอนที่อีกรายการจบจึงใช้ได้"
 
 msgid "End time must be after start time."
 msgstr "เวลาสิ้นสุดต้องอยู่หลังเวลาเริ่ม"
@@ -13628,10 +14034,22 @@ msgstr "กรอกจำนวนเงินที่คุณสัญญา
 msgid "Enter the child's first name and birthday."
 msgstr "โปรดกรอกชื่อแรกและวันเกิดของเด็ก"
 
+#. Description of a step in the Form Tour 'Collection'
+msgid "Enter the counted total here. The form compares it to the sum of donation rows and flags any Imbalance, so you can reconcile before submit.<br><br><b>Enter the Expected Total to continue.</b>"
+msgstr "ใส่ยอดรวมที่นับได้ที่นี่ แบบฟอร์มจะเปรียบเทียบกับผลรวมของแถวเงินถวายและแจ้งส่วนต่างหากมี คุณจึงกระทบยอดได้ก่อนส่ง<br><br><b>ใส่ยอดรวมที่คาดไว้เพื่อดำเนินการต่อ</b>"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Enter the domain part of your email address, meaning everything after the <strong>@</strong>. For example, if your address is <em>pastor@gracechurch.org</em>, the domain is <em>gracechurch.org</em>. Any Email Account that uses this domain will share the server settings below."
+msgstr "ใส่ส่วนโดเมนของที่อยู่อีเมล คือทุกอย่างหลังเครื่องหมาย <strong>@</strong> เช่น หากที่อยู่ของคุณคือ <em>pastor@gracechurch.org</em> โดเมนคือ <em>gracechurch.org</em> บัญชีอีเมลทุกบัญชีที่ใช้โดเมนนี้จะใช้การตั้งค่าเซิร์ฟเวอร์ด้านล่างร่วมกัน"
+
 #. Description of the 'Expected Total' (Currency) field in DocType 'Cit
 #. Collection'
 msgid "Enter the manually calculated total here."
 msgstr "กรอกยอดรวมที่คำนวณด้วยมือที่นี่"
+
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "Enter the new user's email address. It's used to reset the password and to send notices."
+msgstr "ใส่ที่อยู่อีเมลของผู้ใช้ใหม่ ใช้สำหรับรีเซ็ตรหัสผ่านและส่งการแจ้งเตือน"
 
 msgid "Enter the translation's Free Use Bible API ID, such as BSB."
 msgstr "ใส่ ID ของฉบับแปลใน Free Use Bible API เช่น BSB"
@@ -13854,6 +14272,10 @@ msgstr "ทุกรูปภาพในหน้านี้มีข้อค
 msgid "Every member, on the prayer list."
 msgstr "สมาชิกทุกคน ในรายการอธิษฐาน"
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Every new Bulletin copies these switches the moment you pick its Event. Changing one here leaves bulletins you've already created exactly as they are."
+msgstr "สูจิบัตรใหม่ทุกฉบับจะคัดลอกสวิตช์เหล่านี้ทันทีที่คุณเลือกกิจกรรม การเปลี่ยนค่าที่นี่จะไม่กระทบสูจิบัตรที่คุณสร้างไปแล้ว"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Every page ends with a short footer. It shows the church name and founding year from the <a href=\"/desk/manual%3A-foundations\">Church</a> record, the church's phone number (or the one in <b>Contact Us Settings</b> if the church has none), the church address (which opens in OpenStreetMap), and the copyright from the <b>Footer</b> tab of Website Settings."
 msgstr "ทุกหน้าลงท้ายด้วยท้ายหน้าสั้นๆ ซึ่งแสดงชื่อคริสตจักรและปีที่ก่อตั้งจากระเบียน<a href=\"/desk/manual%3A-foundations\">คริสตจักร</a> หมายเลขโทรศัพท์ของคริสตจักร (หรือหมายเลขใน <b>การตั้งค่าติดต่อเรา</b> ถ้าคริสตจักรไม่มี) ที่อยู่ของคริสตจักร (ซึ่งเปิดใน OpenStreetMap) และลิขสิทธิ์จากแท็บ <b>ท้ายหน้า</b> ของการตั้งค่าเว็บไซต์"
@@ -13956,6 +14378,10 @@ msgstr "รายการค่าใช้จ่าย"
 msgid "Expense Type"
 msgstr "ประเภทค่าใช้จ่าย"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Expense Type controls how spending is grouped in reports and budgets, so pick the closest category to make it add up correctly.<br><br><b>Select an Expense Type to continue.</b>"
+msgstr "ประเภทค่าใช้จ่ายกำหนดว่ารายจ่ายจะถูกจัดกลุ่มอย่างไรในรายงานและงบประมาณ จึงควรเลือกหมวดที่ใกล้เคียงที่สุดเพื่อให้ยอดรวมถูกต้อง<br><br><b>เลือกประเภทค่าใช้จ่ายเพื่อดำเนินการต่อ</b>"
+
 #, python-brace-format
 msgid "Expense Type {0} is listed more than once."
 msgstr "ประเภทค่าใช้จ่าย {0} อยู่ในรายการมากกว่าหนึ่งครั้ง"
@@ -14019,6 +14445,10 @@ msgstr "หมดอายุ"
 #. Label of the expires_on (Date) field in DocType 'Cit Background Check'
 msgid "Expires On"
 msgstr "หมดอายุเมื่อ"
+
+#. Title of a step in the Form Tour 'Background Check'
+msgid "Expiry"
+msgstr "วันหมดอายุ"
 
 msgid "Explain"
 msgstr "อธิบาย"
@@ -14136,6 +14566,10 @@ msgstr "ข้อมูลครอบครัว"
 msgid "Family to Keep"
 msgstr "ครอบครัวที่จะเก็บไว้"
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "FavIcon"
+msgstr "ไอคอนโปรด"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Features that don't send a church record, such as Describe People or Draft with AI on text that you typed, leave no row. Flow chats and outside AI apps aren't in this report."
 msgstr "ฟีเจอร์ที่ไม่ส่งระเบียนของคริสตจักรจะไม่เหลือแถว เช่น อธิบายบุคคล หรือร่างด้วย AI กับข้อความที่คุณพิมพ์ แชต Flow และแอป AI ภายนอกไม่อยู่ในรายงานนี้"
@@ -14211,6 +14645,10 @@ msgstr "กรอกการ์ดแนะนำตัว"
 msgid "Fill the Last 52 Weeks"
 msgstr "เติมข้อมูล 52 สัปดาห์ที่ผ่านมา"
 
+#. Title of a step in the Form Tour 'Sermon Handout'
+msgid "Fill-In Blanks"
+msgstr "ช่องว่างให้เติมคำ"
+
 #. Description of the 'Prayer For' (Data) field in DocType 'Cit Prayer Request'
 msgid "Filled from Prayer For, so lists and web pages show the name."
 msgstr "กรอกจากอธิษฐานเพื่อ เพื่อให้รายการและหน้าเว็บแสดงชื่อ"
@@ -14228,6 +14666,10 @@ msgstr "กรอกให้จากที่อยู่บนแผนที
 #. Check'
 msgid "Filled in from the check type's validity when left blank."
 msgstr "กรอกให้จากอายุการใช้ได้ของประเภทการตรวจเมื่อเว้นว่างไว้"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Filled in from the person's current Care Assignment on save. Change it to hand the request to someone else. If the caregiver has a desk login, the request goes on their To Do list and they get a notice."
+msgstr "เติมจากการมอบหมายการดูแลปัจจุบันของบุคคลนั้นเมื่อบันทึก เปลี่ยนค่าเพื่อส่งคำขอให้คนอื่น หากผู้ดูแลเข้าใช้เดสก์ได้ คำขอจะอยู่ในรายการสิ่งที่ต้องทำของเขาและเขาจะได้รับการแจ้งเตือน"
 
 #. Description of the 'Notification Address' (Data) field in DocType 'Cit Email
 #. Address'
@@ -14446,6 +14888,10 @@ msgstr "ตัวกระตุ้นของ Flow"
 msgid "Fm"
 msgstr "Fm"
 
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Follow-Up"
+msgstr "การติดตาม"
+
 #. Label of the follow_up_needed (Check) field in DocType 'Cit Visitation Log'
 msgid "Follow-Up Needed"
 msgstr "ต้องติดตาม"
@@ -14655,6 +15101,10 @@ msgstr "ID ของ Free Use Bible API"
 #. Translation'
 msgid "Free Use Bible API downloads a free text for you. If a translation's text isn't free, such as the NIV, choose User Import and attach a copy your church is licensed to use."
 msgstr "Free Use Bible API จะดาวน์โหลดข้อความฟรีให้คุณ เลือก นำเข้าโดยผู้ใช้ สำหรับฉบับแปลที่ข้อความไม่ฟรี เช่น NIV แล้วแนบสำเนาที่คริสตจักรของคุณได้รับอนุญาตให้ใช้"
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "Free Use Bible API downloads a free text for you: enter its id from the linked list, such as BSB or eng_kjv. If a translation isn't free, such as the NIV, choose User Import."
+msgstr "Free Use Bible API ดาวน์โหลดข้อความฟรีให้คุณ ให้ใส่รหัสจากรายการที่เชื่อมไว้ เช่น BSB หรือ eng_kjv หากฉบับแปลไม่ฟรี เช่น NIV ให้เลือกนำเข้าโดยผู้ใช้"
 
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Sign-Up Discount'
 msgid "Freely Given"
@@ -15205,6 +15655,10 @@ msgstr "บทบาทในกลุ่ม"
 msgid "Group Statements By"
 msgstr "จัดกลุ่มใบสรุปตาม"
 
+#. Title of a step in the Form Tour 'Group'
+msgid "Group Status"
+msgstr "สถานะกลุ่ม"
+
 #. Label of a Sidebar Item
 msgid "Group Statuses"
 msgstr "สถานะกลุ่ม"
@@ -15232,6 +15686,14 @@ msgstr "ต้องระบุกลุ่ม"
 
 msgid "Group not found."
 msgstr "ไม่พบกลุ่ม"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Group the sermon under a Series so it lists together on the website and archive."
+msgstr "จัดคำเทศนาไว้ในชุดคำเทศนาเพื่อให้แสดงรวมกันบนเว็บไซต์และคลังเก่า"
+
+#. Title of a step in the Form Tour 'Location'
+msgid "Group vs. Place"
+msgstr "กลุ่มหรือสถานที่"
 
 #, python-brace-format
 msgid "Group {0} belongs to another church."
@@ -15262,6 +15724,10 @@ msgstr "กลุ่มรวมผู้คนสำหรับพันธก
 #. Name of a role
 msgid "Guest"
 msgstr "แขก"
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Guest Giving"
+msgstr "การถวายของแขก"
 
 #. Description of the 'Kind' (Select) field in DocType 'Cit Event Check-In'
 msgid "Guest is a visitor added at the station. Volunteer is someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
@@ -15387,6 +15853,10 @@ msgstr "ซ่อนคำเพิ่ม"
 msgid "Hide the schedule"
 msgstr "ซ่อนตารางเวลา"
 
+#. Title of a step in the Form Tour 'Location'
+msgid "Hierarchy"
+msgstr "ลำดับชั้น"
+
 #. Option for the 'Priority' (Select) field in DocType 'Cit Task'
 #. Option for the 'Urgency' (Select) field in DocType 'Cit Care Request'
 msgid "High"
@@ -15484,6 +15954,14 @@ msgstr "AI ที่โฮสต์ไว้ส่งสิ่งที่อ่
 msgid "Hosted apps (Claude, ChatGPT, Gemini) connect to your site from the internet, so a site on a private network cannot use them."
 msgstr "แอปแบบโฮสต์ (Claude, ChatGPT, Gemini) เชื่อมต่อกับเว็บไซต์ของคุณจากอินเทอร์เน็ต ดังนั้นเว็บไซต์ในเครือข่ายส่วนตัวใช้ไม่ได้"
 
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Hostname of your <strong>incoming</strong> mail server, meaning the server you fetch messages from. Examples: <code>imap.gmail.com</code>, <code>outlook.office365.com</code>, <code>mail.gracechurch.org</code>. Your email provider's help docs list this; search “IMAP settings”."
+msgstr "ชื่อโฮสต์ของเซิร์ฟเวอร์จดหมาย<strong>ขาเข้า</strong> คือเซิร์ฟเวอร์ที่คุณดึงข้อความมา ตัวอย่าง: <code>imap.gmail.com</code>, <code>outlook.office365.com</code>, <code>mail.gracechurch.org</code> เอกสารช่วยเหลือของผู้ให้บริการอีเมลมีข้อมูลนี้ ให้ค้นหา “IMAP settings”"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Hostname of your <strong>outgoing</strong> mail server, meaning where this site sends messages from. Examples: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Search your provider's docs for “SMTP settings”."
+msgstr "ชื่อโฮสต์ของเซิร์ฟเวอร์จดหมาย<strong>ขาออก</strong> คือที่ที่ไซต์นี้ใช้ส่งข้อความ ตัวอย่าง: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code> ค้นหา “SMTP settings” ในเอกสารของผู้ให้บริการ"
+
 msgid "Hours"
 msgstr "ชั่วโมง"
 
@@ -15557,6 +16035,10 @@ msgstr "อย่างไร"
 #. Label of a field in the connection-card Web Form
 msgid "How Did You Hear About Us?"
 msgstr "คุณรู้จักเราได้อย่างไร?"
+
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "How Tags Print"
+msgstr "วิธีพิมพ์ป้าย"
 
 #. Label of the consent_method (Select) field in DocType 'Cit Connection Card'
 msgid "How They Agreed"
@@ -15753,6 +16235,10 @@ msgstr "ถ้า Churchit บอกไม่ได้ เช่น หลาน
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "ถ้า EvangelizeIT อยู่บนเว็บไซต์อื่น <b>จากไซต์ที่เชื่อมต่อ</b> จะแสดงว่าไซต์ใดส่งการ์ดมา ดูไซต์ที่เชื่อมต่อ"
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
+msgstr "หากการจองชนกับการจองอื่นของห้องเดียวกัน จะบันทึกไม่ได้ เว้นแต่ทั้งสองรายการทำเครื่องหมายใช้ห้องร่วมกันได้ หรือคุณทำเครื่องหมายขอต่อไป หากห้องมีคำถาม คำถามจะเปิดในหน้าต่าง และคำตอบจะเก็บไว้ใน<b>คำตอบ</b><br><br><b>เลือกห้องเพื่อดำเนินการต่อ</b>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "คริสตจักรสาขาที่เว้น <b>ชื่อตามกฎหมาย</b> <b>เลขประจำตัวผู้เสียภาษี</b> <b>ฉบับแปลพระคัมภีร์เริ่มต้น</b> หรือ <b>เว็บไซต์</b> ไว้ว่างจะใช้ของคริสตจักรต้นสังกัด ให้เว้นชื่อตามกฎหมายและเลขประจำตัวผู้เสียภาษีว่างไว้ในสาขาเมื่อคริสตจักรหลักเป็นองค์กรการกุศลที่จดทะเบียนและออกใบเสร็จ ชื่อ ที่อยู่ และบรรทัดติดต่อบนทุกสิ่งที่สาขาพิมพ์เป็นของสาขาเองเสมอ"
@@ -15777,6 +16263,10 @@ msgstr "คำขอที่ล้มเหลวจะถูกเก็บไ
 msgid "If a room doesn't require approval, a new booking is <b>Approved</b> at once. If <b>Requires Approval</b> is ticked on the room, a new booking is <b>Requested</b> until an approver decides. When one of the room's approvers makes the booking, it's approved at once."
 msgstr "สำหรับห้องที่ไม่ต้องได้รับการอนุมัติ การจองใหม่จะ <b>อนุมัติแล้ว</b> ทันที สำหรับห้องที่ทำเครื่องหมาย <b>ต้องได้รับการอนุมัติ</b> การจองใหม่จะ <b>ร้องขอแล้ว</b> จนกว่าผู้อนุมัติจะตัดสิน การจองที่ผู้อนุมัติของห้องทำเองจะอนุมัติทันที"
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "If a room needs no approval, a new booking is saved as Approved outright, so <b>Requested</b> always means waiting on an approver of the room, who gets a ToDo. Only an approver can move it to Approved. <b>Blocked</b> keeps the room free and refuses every request at that time; only an approver can block a time. <b>Conflict</b> is a booking that clashes and waits for an approver to choose."
+msgstr "หากห้องไม่ต้องอนุมัติ การจองใหม่จะบันทึกเป็นอนุมัติแล้วทันที ดังนั้น<b>ร้องขอแล้ว</b>จึงหมายถึงกำลังรอผู้อนุมัติของห้อง ซึ่งจะได้รับสิ่งที่ต้องทำ มีเพียงผู้อนุมัติเท่านั้นที่ย้ายเป็นอนุมัติแล้วได้ <b>ถูกบล็อก</b>จะกันห้องให้ว่างและปฏิเสธทุกคำขอในเวลานั้น มีเพียงผู้อนุมัติเท่านั้นที่บล็อกเวลาได้ <b>ชนกัน</b>คือการจองที่ชนและรอให้ผู้อนุมัติเลือก"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If a saved expense would take its fund below zero, it shows an orange note with the balance the fund would have, so whoever submits it sees that first. To undo an expense, cancel it."
 msgstr "เมื่อค่าใช้จ่ายจะทำให้กองทุนต่ำกว่าศูนย์ ค่าใช้จ่ายที่บันทึกแล้วจะแสดงหมายเหตุสีส้มพร้อมยอดคงเหลือที่กองทุนจะมี เพื่อให้ผู้ที่ส่งเห็นก่อน หากต้องการเลิกทำค่าใช้จ่าย ให้ยกเลิก"
@@ -15788,6 +16278,10 @@ msgstr "สำหรับฉบับแปลที่มีลิขสิท
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "If an event has a price and isn't freely given, choose a <b>Sign-Up Fund</b> on the Registration tab. The fund must belong to the church of the event, or be shared."
 msgstr "เมื่อกิจกรรมมีราคาและไม่ได้ให้เปล่าๆ ให้เลือก <b>กองทุนการลงชื่อ</b> ในแท็บการลงชื่อเข้าร่วม กองทุนต้องเป็นของคริสตจักรของกิจกรรม หรือเป็นกองทุนที่แบ่งปัน"
+
+#. Description of a step in the Form Tour 'Background Check'
+msgid "If blank, it fills in from the check type's <b>Valid For (Years)</b> once Completed On is set. A type set to 0 years never expires. A daily job changes a Cleared check to Expired on the day it lapses, so nobody has to watch the list."
+msgstr "หากเว้นว่าง จะเติมจาก<b>มีผลกี่ปี</b>ของประเภทการตรวจ เมื่อกรอกช่องเสร็จสิ้นเมื่อแล้ว ประเภทที่ตั้งเป็น 0 ปีจะไม่หมดอายุ งานประจำวันจะเปลี่ยนการตรวจที่ผ่านเป็นหมดอายุในวันที่ครบกำหนด จึงไม่ต้องมีใครคอยดูรายการ"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If no other app needs to add itself, untick <b>Enable Dynamic Client Registration</b> in <b>OAuth Settings</b>."
@@ -15934,6 +16428,10 @@ msgstr ""
 msgid "If you still need the room, tick <b>Request Anyway</b> in the <b>If the Room Is Taken</b> section and save. The booking gets the status <b>Conflict</b>, and each approver gets a To Do. A Conflict booking doesn't stop other people from booking the room. To settle it, the approver opens the booking and clicks <b>Actions</b>, then one of these:"
 msgstr "ถ้ายังต้องการห้องนี้ ให้ทำเครื่องหมาย <b>ขอต่อไป</b> ในส่วน <b>ถ้าห้องไม่ว่าง</b> แล้วบันทึก การจองจะได้สถานะ <b>ชนกัน</b> และผู้อนุมัติแต่ละคนจะได้รับสิ่งที่ต้องทำ การจองที่ชนกันไม่ได้ห้ามผู้อื่นจองห้อง ผู้อนุมัติเปิดการจองแล้วคลิก <b>การกระทำ</b> จากนั้นเลือกอย่างใดอย่างหนึ่งต่อไปนี้:"
 
+#. Description of a step in the Form Tour 'Vendor'
+msgid "If you stop using a vendor, untick this rather than deleting it. Past Expenses keep their link and reports stay correct."
+msgstr "หากเลิกใช้ผู้ขายรายใด ให้ยกเลิกเครื่องหมายนี้แทนการลบ ค่าใช้จ่ายในอดีตจะยังเชื่อมอยู่และรายงานจะยังถูกต้อง"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "If you untick Publish, the recordings become private again. Don't publish a sermon if its recordings must stay private."
 msgstr "เมื่อคุณยกเลิกเครื่องหมายเผยแพร่ การบันทึกจะกลับเป็นส่วนตัวอีกครั้ง อย่าเผยแพร่คำเทศนาที่การบันทึกต้องเป็นส่วนตัว"
@@ -15949,6 +16447,10 @@ msgstr "หากต้องการถามคำถามกับทุก
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If your church made its own copy of the Donation Acknowledgment notification, set its Condition to doc.donations and not doc.import_batch before you submit imported collections. Otherwise each giver will get an email for each old gift."
 msgstr "หากคริสตจักรของคุณสร้างสำเนาการแจ้งเตือนการตอบรับการบริจาคของตนเอง ให้ตั้งเงื่อนไขเป็น doc.donations และไม่ใช่ doc.import_batch ก่อนส่งรอบรับถวายที่นำเข้า มิฉะนั้นผู้ถวายแต่ละคนจะได้รับอีเมลสำหรับเงินถวายเก่าทุกรายการ"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "If your provider is in the list, pick it here (e.g. <b>GMail</b> for Gmail and Google Workspace) and the server settings on the <b>Outgoing</b> tab fill in for you. For any other provider, leave this empty and type the server settings on the <b>Outgoing</b> tab. If a System Manager has set up an Email Domain for your address, leave this empty and pick it under <b>Domain</b> instead."
+msgstr "หากผู้ให้บริการของคุณอยู่ในรายการ ให้เลือกที่นี่ (เช่น <b>จีเมล</b> สำหรับ Gmail และ Google Workspace) แล้วการตั้งค่าเซิร์ฟเวอร์ในแท็บ<b>ขาออก</b>จะกรอกให้ สำหรับผู้ให้บริการอื่น ให้เว้นว่างและพิมพ์การตั้งค่าเซิร์ฟเวอร์ในแท็บ<b>ขาออก</b> หากผู้จัดการระบบตั้งโดเมนอีเมลสำหรับที่อยู่ของคุณไว้แล้ว ให้เว้นช่องนี้ว่างและเลือกที่<b>โดเมน</b>แทน"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "If your site has another app that the member can open, such as EvangelizeIT, the menu shows it under <b>Elsewhere</b>. If a row in the Portal Settings menu already opens that app, it shows only once, as that row."
@@ -16022,6 +16524,10 @@ msgstr "ในพระคริสต์"
 msgid "In Google Calendar, add the copied link under Other calendars, From URL. Anyone with the link can see where you serve."
 msgstr "ใน Google Calendar ให้เพิ่มลิงก์ที่คัดลอกไว้ใต้ ปฏิทินอื่นๆ จาก URL ทุกคนที่มีลิงก์เห็นได้ว่าคุณรับใช้ที่ไหน"
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "In Listing and Expiry, set an End Date to take the request off the prayer lists after a season of prayer."
+msgstr "ในส่วน “การแสดงรายการและวันหมดอายุ” ให้ตั้งวันที่สิ้นสุดเพื่อนำคำขอออกจากรายการอธิษฐานหลังจากอธิษฐานครบช่วงเวลา"
+
 #. Option for the 'Preferred Contact' (Select) field in DocType 'Cit Care
 #. Request'
 #. Option for the 'Contact' (Select) field in DocType 'Cit Person Note'
@@ -16045,6 +16551,10 @@ msgstr "ในฟิลด์ใดก็ตามที่คุณเลือ
 #, python-brace-format
 msgid "In at {0}"
 msgstr "เข้ามาเมื่อ {0}"
+
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "In inches. Both must be above zero or the record won't save. Match the stock actually loaded, or tags will print clipped."
+msgstr "หน่วยเป็นนิ้ว ทั้งสองค่าต้องมากกว่าศูนย์ ไม่เช่นนั้นระเบียนจะบันทึกไม่ได้ ให้ตรงกับฉลากที่ใส่อยู่จริง มิฉะนั้นป้ายจะพิมพ์ออกมาถูกตัดขอบ"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "In other countries, and with other providers, read the provider's rules. When someone replies STOP, the provider blocks every later text to that number until they reply START."
@@ -16115,6 +16625,10 @@ msgstr "ไม่ใช้งานตั้งแต่"
 msgid "Inactive Threshold (Days)"
 msgstr "เกณฑ์ที่ไม่ได้ร่วม (วัน)"
 
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Inactive ministries are kept for history but hidden from active rosters and pickers.<br><br><b>Set the Status to continue.</b>"
+msgstr "พันธกิจที่ไม่ใช้งานจะเก็บไว้เป็นประวัติ แต่ซ่อนจากรายชื่อที่ใช้งานและตัวเลือก<br><br><b>ตั้งสถานะเพื่อดำเนินการต่อ</b>"
+
 #. Description of the 'Status' (Link) field in DocType 'Cit Missionary'
 msgid "Inactive ones are left off the website, directory and Missionary of the Week."
 msgstr "รายที่ไม่ใช้งานจะไม่แสดงในเว็บไซต์ ทำเนียบ และมิชชันนารีประจำสัปดาห์"
@@ -16156,6 +16670,18 @@ msgstr "รายได้"
 msgid "Income Statement"
 msgstr "งบรายรับรายจ่าย"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Incoming Port"
+msgstr "พอร์ตขาเข้า"
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Incoming Server"
+msgstr "เซิร์ฟเวอร์ขาเข้า"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "Individual Gifts"
+msgstr "เงินถวายรายบุคคล"
+
 msgid "Install"
 msgstr "ติดตั้ง"
 
@@ -16183,6 +16709,10 @@ msgstr "จำนวนเต็ม"
 msgid "Intake"
 msgstr "การประเมินเบื้องต้น"
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Intake, Active, then Closed, or Referred if the case passes to someone outside the church. Set the End Date at the same time."
+msgstr "การประเมินเบื้องต้น ใช้งาน แล้วจึงปิดแล้ว หรือส่งต่อแล้วหากกรณีถูกส่งต่อให้คนนอกคริสตจักร ตั้งวันที่สิ้นสุดไปพร้อมกัน"
+
 #. Label of the interest (Data) field in DocType 'Cit Connection Card Interest'
 #. Label of the interest (Link) field in DocType 'Cit Connection Card Interest
 #. Row'
@@ -16196,6 +16726,10 @@ msgstr "ความสนใจ: {0}"
 
 msgid "Internal"
 msgstr "ภายใน"
+
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Introduction"
+msgstr "การแนะนำ"
 
 msgid "Invalid Email"
 msgstr "อีเมลไม่ถูกต้อง"
@@ -16421,6 +16955,10 @@ msgstr "คีย์"
 msgid "Key Reports"
 msgstr "รายงานสำคัญ"
 
+#. Title of a step in the Form Tour 'Song'
+msgid "Key and Tempo"
+msgstr "คีย์และจังหวะ"
+
 #, python-brace-format
 msgid "Key of {0}"
 msgstr "คีย์ของ {0}"
@@ -16456,6 +16994,10 @@ msgstr "ผู้ตั้งป้าย"
 msgid "Label Set On"
 msgstr "วันที่ตั้งป้าย"
 
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "Label Size"
+msgstr "ขนาดฉลาก"
+
 #. Label of the label_width (Float) field in DocType 'Cit Check In Printer'
 #. Label of the label_width (Float) field in DocType 'Cit Check-In Settings'
 msgid "Label Width (in)"
@@ -16468,6 +17010,10 @@ msgstr "ความกว้างและความสูงของป้
 #. Settings'
 msgid "Label width in inches. Common name tag labels are 4 x 2 in (Zebra) and 2.25 x 1.25 in (Dymo)."
 msgstr "ความกว้างป้ายเป็นนิ้ว ป้ายชื่อทั่วไปคือ 4 x 2 นิ้ว (Zebra) และ 2.25 x 1.25 นิ้ว (Dymo)"
+
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Landing Page"
+msgstr "หน้าแรก"
 
 #. Label of the language (Data) field in DocType 'Cit Bible Translation'
 msgid "Language"
@@ -16680,6 +17226,10 @@ msgstr "เว้นว่างไว้เพื่อใช้สกุลเ
 msgid "Leave group"
 msgstr "ออกจากกลุ่ม"
 
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "Leave it empty for an open-ended assignment. When care passes to someone else, end this row and add a new one instead of editing it, so you keep the history."
+msgstr "เว้นว่างไว้สำหรับการมอบหมายที่ไม่มีกำหนดสิ้นสุด เมื่อส่งต่อการดูแลให้คนอื่น ให้สิ้นสุดแถวนี้แล้วเพิ่มแถวใหม่แทนการแก้ไข เพื่อเก็บประวัติไว้"
+
 #. Description of the 'Church' (Link) field in DocType 'Cit AI Reviewer'
 msgid "Leave it empty on a site with one church."
 msgstr "เว้นว่างไว้ในไซต์ที่มีคริสตจักรเดียว"
@@ -16690,6 +17240,10 @@ msgstr "ไม่รวมฉันในฟีเจอร์ AI ของค�
 #. Description of a field in the update-your-details Web Form
 msgid "Leave me out of the member directory, the printed church directory, and the birthdays and anniversaries in the bulletin."
 msgstr "ไม่แสดงชื่อฉันในทำเนียบสมาชิก ทำเนียบคริสตจักรฉบับพิมพ์ และวันเกิดกับวันครบรอบแต่งงานในสูจิบัตร"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Leave this <strong>checked</strong> for IMAP (recommended) so that read/unread state and folders stay in sync between this site and your other mail apps. Uncheck only if your provider supports just POP3."
+msgstr "คง<strong>เครื่องหมาย</strong>ไว้สำหรับ IMAP (แนะนำ) เพื่อให้สถานะอ่านแล้ว/ยังไม่อ่านและโฟลเดอร์ตรงกันระหว่างไซต์นี้กับแอปอีเมลอื่นของคุณ ยกเลิกเฉพาะเมื่อผู้ให้บริการรองรับแค่ POP3"
 
 #. Description of the 'Link Only' (Check) field in DocType 'Cit Event'
 msgid "Leave this event off the calendar, the feed and the home page. People with its link can still open it. Event names are a counter, so someone could guess the link. Don't use this to hide private events."
@@ -16765,6 +17319,10 @@ msgstr "ตัดตัวกระตุ้นหรือการดำเน
 msgid "Left out: {0}"
 msgstr "ตัดออก: {0}"
 
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Left unticked, the page shows the address on the Church record, so you only have one to keep right. Tick it only if enquiries go somewhere else, such as a post box or an office away from the building."
+msgstr "หากไม่ทำเครื่องหมาย หน้าจะแสดงที่อยู่ในระเบียนคริสตจักร คุณจึงต้องดูแลให้ถูกต้องเพียงที่เดียว ทำเครื่องหมายเฉพาะเมื่อข้อความติดต่อควรไปที่อื่น เช่น ตู้ไปรษณีย์หรือสำนักงานที่อยู่นอกอาคาร"
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Donation'
 msgid "Legacy ID"
 msgstr "รหัสเดิม"
@@ -16791,6 +17349,10 @@ msgstr "ให้ผู้ที่ไม่ได้เข้าสู่ระ
 #. Gateway'
 msgid "Let the giver add the processing fee to the gift."
 msgstr "ให้ผู้ถวายเพิ่มค่าธรรมเนียมการดำเนินการเข้าไปในเงินถวาย"
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Let visitors give without logging in. When off, givers must sign in so each gift links to their Person record."
+msgstr "ให้ผู้เข้าชมถวายได้โดยไม่ต้องเข้าสู่ระบบ เมื่อปิด ผู้ถวายต้องลงชื่อเข้าใช้ เพื่อให้การถวายแต่ละครั้งเชื่อมกับระเบียนบุคคลของเขา"
 
 #. Title of the Module Onboarding 'Web Site'
 msgid "Let's Set Up Your Public Church Website."
@@ -16905,12 +17467,44 @@ msgstr "ลิงก์"
 msgid "Link Only"
 msgstr "เฉพาะผู้มีลิงก์"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "Link a Vendor to track spend per supplier over time. Optional for one-off reimbursements."
+msgstr "เชื่อมกับผู้ขายเพื่อติดตามรายจ่ายต่อผู้ขายแต่ละรายในระยะยาว ไม่จำเป็นสำหรับการเบิกคืนครั้งเดียว"
+
+#. Description of a step in the Form Tour 'Church'
+msgid ""
+"Link a physical address to this church.\n"
+"It may be used on the public website."
+msgstr ""
+"เชื่อมที่อยู่จริงกับคริสตจักรนี้\n"
+"อาจใช้บนเว็บไซต์สาธารณะ"
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Link an Address for mapping and directions."
+msgstr "เชื่อมที่อยู่สำหรับแผนที่และเส้นทาง"
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Link the Location so you can see all assets in a room or building at a glance."
+msgstr "เชื่อมสถานที่เพื่อให้เห็นทรัพย์สินทั้งหมดในห้องหรืออาคารได้ในพริบตา"
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Link the records this task is about, such as a Person, a Room or an Event. Tick Done as each one is finished."
+msgstr "เชื่อมระเบียนที่งานนี้เกี่ยวข้อง เช่น บุคคล ห้อง หรือกิจกรรม ทำเครื่องหมายเสร็จสิ้นเมื่อแต่ละรายการเสร็จ"
+
 #. Description of the 'Associations' (Table) field in DocType 'Cit Event'
 msgid "Link this event to other church documents (e.g. Ministry, Group, Sermon, etc)."
 msgstr "เชื่อมโยงกิจกรรมนี้กับเอกสารคริสตจักรอื่น (เช่น พันธกิจ กลุ่ม คำเทศนา เป็นต้น)"
 
 msgid "Link to Request"
 msgstr "ลิงก์ไปยังคำขอ"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "Link to a Gathering"
+msgstr "เชื่อมกับการรวมตัว"
+
+#. Title of a step in the Form Tour 'Room Booking'
+msgid "Linked Event"
+msgstr "กิจกรรมที่เชื่อม"
 
 #. Label of the linked_on (Datetime) field in DocType 'Cit Connected Site
 #. Member'
@@ -16920,6 +17514,10 @@ msgstr "วันที่ผูกบัญชี"
 #. Label of the section_break_kwag (Section Break) field in DocType 'Cit Task'
 msgid "Linked Records"
 msgstr "ระเบียนที่เชื่อมโยง"
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Linking a Group lets ministry membership and communication flow from your existing people groups."
+msgstr "การเชื่อมกลุ่มช่วยให้การเป็นสมาชิกและการสื่อสารของพันธกิจต่อเนื่องจากกลุ่มคนที่คุณมีอยู่แล้ว"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Linking each collection to its Event lets you compare giving across the different kinds of service later."
@@ -16935,9 +17533,25 @@ msgstr "รายการ"
 msgid "List the <a href=\"/desk/manual%3A-people\">People</a> the record is about in the <b>People</b> table on the Details tab. For a family, that's the parents and the children. For an organization, it's your contact person there. To add a whole household at once, click <b>Add Family</b> under the table and pick the <a href=\"/desk/manual%3A-people\">Family</a>. Everyone in the family who isn't listed yet is added to the table. Save the form to keep them."
 msgstr "ใส่ <a href=\"/desk/manual%3A-people\">บุคคล</a> ที่ระเบียนนี้เกี่ยวกับในตาราง <b>บุคคล</b> ที่แท็บรายละเอียด สำหรับครอบครัว คือพ่อแม่และลูก สำหรับองค์กร คือผู้ติดต่อของคุณที่นั่น หากต้องการเพิ่มทั้งครัวเรือนในครั้งเดียว ให้คลิก <b>เพิ่มครอบครัว</b> ใต้ตารางและเลือก <a href=\"/desk/manual%3A-people\">ครอบครัว</a> ทุกคนในครอบครัวที่ยังไม่อยู่ในรายการจะถูกเพิ่มลงในตาราง บันทึกแบบฟอร์มเพื่อเก็บไว้"
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "List the People"
+msgstr "ระบุบุคคล"
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "List the People this missionary record is about, such as a couple and their children, or the contact person at a supported organization or ministry. If someone isn't in the system, create their Person first. Add Family lists a whole household at once."
+msgstr "ระบุบุคคลที่ระเบียนมิชชันนารีนี้กล่าวถึง เช่น คู่สมรสและลูกๆ หรือผู้ติดต่อขององค์กรหรือพันธกิจที่คริสตจักรสนับสนุน หากใครยังไม่อยู่ในระบบ ให้สร้างบุคคลของเขาก่อน เพิ่มครอบครัว จะใส่ทั้งครัวเรือนในครั้งเดียว"
+
 #. Description of the 'Steps' (Section Break) field in DocType 'Cit Pathway'
 msgid "List the steps in the order people usually take them. Someone can do a later step before an earlier one."
 msgstr "ระบุขั้นตามลำดับที่ผู้คนมักทำ บุคคลทำขั้นหลังก่อนขั้นก่อนหน้าได้"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "List the ways this room can be set up, such as Banquet or Theatre, each with its own name. A booking can then choose one of them."
+msgstr "ระบุรูปแบบการจัดห้องนี้ เช่น จัดเลี้ยง หรือ แบบโรงละคร แต่ละแบบมีชื่อของตัวเอง แล้วการจองจะเลือกได้หนึ่งแบบ"
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "List this missionary on the public missions webpage (still honoring the Sensitive flag)."
+msgstr "แสดงมิชชันนารีคนนี้บนหน้าเว็บงานมิชชันสาธารณะ (ยังคงเคารพเครื่องหมายข้อมูลอ่อนไหว)"
 
 #. Description of the 'Pinned' (Check) field in DocType 'Cit Person Note'
 msgid "List this note first on the person's timeline."
@@ -16956,6 +17570,10 @@ msgstr "แสดงรายชื่อสมาชิกใต้แต่ล
 
 msgid "Lists the people of this church, with its name on the cover. Leave it blank to include every church you can see."
 msgstr "แสดงรายชื่อบุคคลของคริสตจักรนี้ โดยมีชื่อคริสตจักรบนปก เว้นว่างไว้เพื่อรวมทุกคริสตจักรที่คุณเห็นได้"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "Lists the series on the public sermons webpage with its image and description."
+msgstr "แสดงชุดบนหน้าเว็บคำเทศนาสาธารณะพร้อมภาพและคำอธิบาย"
 
 #. Label of the live_stream_url (Data) field in DocType 'Cit Church'
 msgid "Live Stream Link"
@@ -17046,6 +17664,14 @@ msgstr "ตารางค้นหา เช่น สถานะสมาช�
 msgid "Low"
 msgstr "ต่ำ"
 
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Low through Urgent. This sets the Due On date: Urgent 1 day, High 3 days, Medium 7 days, Low 14 days. If you change the urgency later, the due date moves with it."
+msgstr "ตั้งแต่ต่ำถึงเร่งด่วน ค่านี้กำหนดช่องครบกำหนดเมื่อ คือ เร่งด่วน 1 วัน สูง 3 วัน ปานกลาง 7 วัน ต่ำ 14 วัน หากคุณเปลี่ยนความเร่งด่วนภายหลัง วันครบกำหนดจะเลื่อนตาม"
+
+#. Title of a step in the Form Tour 'Song'
+msgid "Lyric Slides"
+msgstr "สไลด์เนื้อเพลง"
+
 #. Option for the 'Gender' (Select) field in DocType 'Cit Planning Center
 #. Import'
 msgid "M"
@@ -17102,6 +17728,10 @@ msgstr "ที่อยู่สำหรับจัดส่งไปรษณ
 msgid "Main"
 msgstr "หลัก"
 
+#. Title of a step in the Form Tour 'Belief'
+msgid "Make It Public"
+msgstr "เปิดเผยต่อสาธารณะ"
+
 msgid "Make Slides from ChordPro"
 msgstr "สร้างสไลด์จาก ChordPro"
 
@@ -17119,6 +17749,10 @@ msgstr "ให้คำสัญญาถวาย"
 
 msgid "Make it my main email"
 msgstr "ตั้งเป็นอีเมลหลักของฉัน"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "Make the sermon (with its audio and notes) public on the website."
+msgstr "ทำให้คำเทศนา (พร้อมเสียงและบันทึก) เป็นสาธารณะบนเว็บไซต์"
 
 #. Description of the 'Show in Portal' (Check) field in DocType 'Cit Group'
 msgid "Make this group visible on the /groups portal page to members (and to anyone if the group is Public)."
@@ -17280,6 +17914,10 @@ msgstr "ทำเครื่องหมายว่ายังไม่ได
 #, python-brace-format
 msgid "Marked {0} inactive."
 msgstr "ทำเครื่องหมาย {0} ว่าไม่ได้ร่วมแล้ว"
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Master Switch"
+msgstr "สวิตช์หลัก"
 
 msgid "Matthew 10:8"
 msgstr "มัทธิว 10:8"
@@ -17507,6 +18145,10 @@ msgstr "สมาชิกสัญญาถวายในหน้า <b>ค�
 msgid "Members can see the events where they serve in the calendar on their phone or computer. On the Serving page, they click <b>Make a calendar link</b>, then <b>Subscribe</b>, or copy the link into their calendar app. The calendar keeps itself up to date. Anyone with the link can see where the member serves, so if it was shared by mistake, <b>Stop this link and make a new one</b> replaces it."
 msgstr "สมาชิกดูกิจกรรมที่ตนรับใช้ในปฏิทินบนโทรศัพท์หรือคอมพิวเตอร์ได้ ในหน้าการรับใช้ พวกเขาคลิก <b>สร้างลิงก์ปฏิทิน</b> แล้ว <b>สมัครรับ</b> หรือคัดลอกลิงก์ไปยังแอปปฏิทิน ปฏิทินอัปเดตตัวเอง ทุกคนที่มีลิงก์เห็นได้ว่าสมาชิกรับใช้ที่ไหน ดังนั้น <b>หยุดลิงก์นี้และสร้างลิงก์ใหม่</b> จะแทนลิงก์ที่แชร์ผิดพลาด"
 
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Members can submit Care Requests themselves through the portal's Care Request form, so expect their own words here rather than a tidy summary."
+msgstr "สมาชิกส่งคำขอการดูแลได้เองผ่านแบบฟอร์มคำขอการดูแลของพอร์ทัล จึงอาจเป็นถ้อยคำของเขาเอง ไม่ใช่สรุปที่เรียบร้อย"
+
 #. Description of the 'Allow Self Check-In' (Check) field in DocType 'Cit Event
 #. Type'
 msgid "Members may check themselves in to Events of this type at a self check-in kiosk or with a pre check-in code."
@@ -17575,6 +18217,14 @@ msgstr "ประเภทการเป็นสมาชิกเปลี่
 msgid "Membership Types"
 msgstr "ประเภทการเป็นสมาชิก"
 
+#. Description of a step in the Form Tour 'Person'
+msgid ""
+"Membership says how this person is connected to the church: Member, Regular Attender, Visitor or Contact.\n"
+"Adding a Membership life event sets Member for you. Let's choose Visitor for now.<br><br><b>Pick a Membership to continue.</b>"
+msgstr ""
+"การเป็นสมาชิกบอกว่าคนนี้เชื่อมโยงกับคริสตจักรอย่างไร ได้แก่ สมาชิก ผู้มาร่วมประจำ ผู้มาเยี่ยม หรือผู้ติดต่อ\n"
+"การเพิ่มเหตุการณ์ชีวิตการเป็นสมาชิกจะตั้งเป็นสมาชิกให้ ตอนนี้เลือกผู้มาเยี่ยมไปก่อน<br><br><b>เลือกการเป็นสมาชิกเพื่อดำเนินการต่อ</b>"
+
 msgid "Memo"
 msgstr "บันทึกช่วยจำ"
 
@@ -17641,6 +18291,10 @@ msgstr "ข้อความ: {0}"
 #. Label of the messages_tab (Tab Break) field in DocType 'Cit Giving Settings'
 msgid "Messages"
 msgstr "ข้อความ"
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
+msgstr "ข้อความที่ส่งจากหน้าติดต่อจะไปที่ที่อยู่นี้ ใช้กล่องจดหมายที่มีคนอ่าน เช่น อีเมลสำนักงาน ไม่ใช่ที่อยู่ของคนใดคนหนึ่ง"
 
 msgid "Method"
 msgstr "วิธีการ"
@@ -17808,6 +18462,10 @@ msgstr "มิชชันนารี"
 msgid "Missionary Agencies"
 msgstr "องค์กรมิชชัน"
 
+#. Title of the Form Tour 'Missionary Agency'
+msgid "Missionary Agency"
+msgstr "องค์กรมิชชัน"
+
 #. Label of a Sidebar Item
 #. Name of a report
 msgid "Missionary Letters"
@@ -17880,6 +18538,10 @@ msgstr "ไม่อนุญาตโมเดล"
 
 msgid "Model check"
 msgstr "การตรวจสอบโมเดล"
+
+#. Title of a step in the Form Tour 'Church Manager'
+msgid "Module Profile"
+msgstr "โปรไฟล์โมดูล"
 
 #. Label of a Sidebar Item
 msgid "Module Settings"
@@ -18075,6 +18737,10 @@ msgstr "ระบุชื่อคนอื่น"
 msgid "Names the Churchit guide"
 msgstr "ระบุคู่มือ Churchit"
 
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Navbar"
+msgstr "แถบนำทาง"
+
 msgid "Needed"
 msgstr "ที่ต้องการ"
 
@@ -18114,6 +18780,10 @@ msgstr "ต้องการคำตอบของคุณ"
 
 msgid "Negative Fund Balance"
 msgstr "ยอดคงเหลือกองทุนติดลบ"
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Nest this under a parent to build a campus → building → area tree."
+msgstr "จัดไว้ใต้รายการหลักเพื่อสร้างโครงสร้าง วิทยาเขต → อาคาร → พื้นที่"
 
 msgid "Net"
 msgstr "สุทธิ"
@@ -18552,6 +19222,10 @@ msgstr "ยังไม่มีใบสรุป"
 msgid "No status"
 msgstr "ไม่มีสถานะ"
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "No switch stops staff who paste church data into an AI tool, or AI in other apps and browser extensions. That's up to your church's own policy. On a site with Flow, the sections after the warnings choose the records that go only to local or zero retention models, suggestions on new requests and a check of the models."
+msgstr "ไม่มีสวิตช์ใดหยุดเจ้าหน้าที่ที่วางข้อมูลคริสตจักรลงในเครื่องมือ AI หรือ AI ในแอปอื่นและส่วนขยายเบราว์เซอร์ได้ เรื่องนั้นขึ้นอยู่กับนโยบายของคริสตจักรคุณเอง ในไซต์ที่มี Flow ส่วนที่อยู่หลังคำเตือนใช้เลือกระเบียนที่จะส่งไปเฉพาะโมเดลภายในเครื่องหรือโมเดลที่ไม่เก็บข้อมูล ข้อเสนอแนะสำหรับคำขอใหม่ และการตรวจสอบโมเดล"
+
 msgid "No training"
 msgstr "No training"
 
@@ -18961,6 +19635,10 @@ msgstr "ในกิจกรรม ให้ลงรายการตำแ�
 msgid "On file now: {0}"
 msgstr "ในระบบตอนนี้: {0}"
 
+#. Description of a step in the Form Tour 'Expense'
+msgid "On submit, this comes out of the Expense Type's fund and lowers its balance.<br><br><b>Enter the Amount to continue.</b>"
+msgstr "เมื่อส่ง ยอดนี้จะหักออกจากกองทุนของประเภทค่าใช้จ่ายและทำให้ยอดคงเหลือลดลง<br><br><b>ใส่จำนวนเงินเพื่อดำเนินการต่อ</b>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "On the <b>Registration</b> tab of the Event:"
 msgstr "ในแท็บ <b>การลงชื่อเข้าร่วม</b> ของกิจกรรม:"
@@ -19001,12 +19679,20 @@ msgstr "ในหน้าการรับใช้ <b>แสดงกำห�
 msgid "On the Support tab, record the <b>Support Amount</b>, the <b>Support Frequency</b>, the <b>Support Start Date</b> and the <b>Support End Date</b>. The end date can't be before the start date. After the Support End Date, the bulletin no longer picks the missionary as the Missionary of the Week, but the website still shows them until you set the status to Inactive."
 msgstr "ที่แท็บการสนับสนุน บันทึก <b>จำนวนเงินสนับสนุน</b> <b>ความถี่การสนับสนุน</b> <b>วันที่เริ่มการสนับสนุน</b> และ <b>วันที่สิ้นสุดการสนับสนุน</b> วันที่สิ้นสุดต้องไม่อยู่ก่อนวันที่เริ่ม หลังวันที่สิ้นสุดการสนับสนุน สูจิบัตรจะไม่เลือกมิชชันนารีเป็นมิชชันนารีประจำสัปดาห์อีก เว็บไซต์ยังแสดงพวกเขาจนกว่าคุณจะตั้งสถานะเป็นไม่ใช้งาน"
 
+#. Description of a step in the Form Tour 'Missionary'
+msgid "On the Support tab: the amount the church gives each period. Pair it with Support Frequency. With an amount set, Auto-create Expenses makes a draft Expense each period for staff to review."
+msgstr "ในแท็บการสนับสนุน คือยอดที่คริสตจักรให้ในแต่ละรอบ ใช้คู่กับความถี่การสนับสนุน เมื่อกำหนดยอดแล้ว สร้างค่าใช้จ่ายอัตโนมัติ จะสร้างค่าใช้จ่ายฉบับร่างทุกรอบให้เจ้าหน้าที่ตรวจทาน"
+
 msgid "On this site, turning AI on starts Flow, Frappe's AI agents, at once. People with the Flow User role, and System Managers, can chat with AI agents in the desk. A chat works with the person's own permissions and sends what it reads to the AI model that a System Manager added in Flow. Each Flow trigger that is on can start chats, and those chats approve their own changes."
 msgstr "ในไซต์นี้ การเปิด AI เริ่ม Flow ซึ่งเป็นตัวแทน AI ของ Frappe ทันที บุคคลที่มีบทบาทผู้ใช้ Flow และผู้จัดการระบบแชตกับตัวแทน AI ในเดสก์ได้ แชตทำงานตามสิทธิ์ของบุคคลนั้นเองและส่งสิ่งที่อ่านไปยังโมเดล AI ที่ผู้จัดการระบบเพิ่มใน Flow ตัวกระตุ้น Flow แต่ละอันที่เปิดอยู่เริ่มแชตได้ และแชตเหล่านั้นอนุมัติการเปลี่ยนแปลงของตนเอง"
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "Once a request is Answered, Archived, Closed, not approved or past its End Date, members other than the person who asked can't open it or pray for it, even from a link in an old email."
 msgstr "หลังจากคำขอได้รับคำตอบแล้ว เก็บถาวรแล้ว ปิดแล้ว ไม่อนุมัติ หรือเลยวันที่สิ้นสุด สมาชิกอื่นนอกจากผู้ขอเปิดหรืออธิษฐานเพื่อคำขอนั้นไม่ได้ แม้จากลิงก์ในอีเมลเก่า"
+
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "Once the list is filled, edit it freely. If you add a request marked private, it won't save, since those are never printed."
+msgstr "เมื่อรายการถูกเติมแล้ว แก้ไขได้ตามต้องการ หากคุณเพิ่มคำขอที่ทำเครื่องหมายว่าเป็นส่วนตัว จะบันทึกไม่ได้ เพราะคำขอแบบนั้นไม่ถูกพิมพ์เลย"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Once your church's Default Bible Translation has its text, verses print with their words. Until then, only the reference prints. A section with nothing to print is left out."
@@ -19055,6 +19741,10 @@ msgstr "เงินถวายหนึ่งรายการในรอบ
 #. Description of a DocType
 msgid "One item of an Event's schedule, such as a song, a reading or the sermon."
 msgstr "รายการหนึ่งในกำหนดการของกิจกรรม เช่น เพลง การอ่านพระคัมภีร์ หรือคำเทศนา"
+
+#. Description of a step in the Form Tour 'Budget'
+msgid "One line per Expense Type, with what you plan to spend. <b>Add All Expense Types</b> in the grid menu starts you from the full list. Actuals are matched to a line by Expense Type, so a type you leave out isn't tracked. A parent type already includes its children, so budgeting both counts that spending twice.<br><br><b>Add at least one line to continue.</b>"
+msgstr "หนึ่งบรรทัดต่อประเภทค่าใช้จ่าย พร้อมยอดที่คุณวางแผนจะใช้ <b>เพิ่มประเภทค่าใช้จ่ายทั้งหมด</b> ในเมนูของตารางจะเริ่มให้คุณจากรายการทั้งหมด ยอดจริงจะจับคู่กับบรรทัดตามประเภทค่าใช้จ่าย ประเภทที่คุณไม่ใส่ไว้จึงไม่ถูกติดตาม ประเภทหลักรวมประเภทย่อยไว้แล้ว การตั้งงบทั้งสองจึงเป็นการนับรายจ่ายนั้นซ้ำ<br><br><b>เพิ่มอย่างน้อยหนึ่งบรรทัดเพื่อดำเนินการต่อ</b>"
 
 #. Description of a DocType
 msgid "One meeting or step in a Discipline Case."
@@ -19106,9 +19796,21 @@ msgstr "หนึ่งแถวในบัญชีแยกประเภท
 msgid "One row per gift. Leave Person blank for anonymous cash. Split a check across funds with one row per fund."
 msgstr "หนึ่งแถวต่อเงินถวายหนึ่งรายการ เว้นบุคคลไว้ว่างสำหรับเงินสดที่ไม่ระบุชื่อ แยกเช็คไปยังหลายกองทุนโดยใช้หนึ่งแถวต่อกองทุน"
 
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "One row per meeting, with its notes. This is the confidential heart of the record; keep the Summary above it to what a colleague may safely read."
+msgstr "หนึ่งแถวต่อการพบแต่ละครั้ง พร้อมบันทึก นี่คือหัวใจที่เป็นความลับของระเบียน ให้สรุปด้านบนมีเพียงสิ่งที่เพื่อนร่วมงานอ่านได้อย่างปลอดภัย"
+
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "One row per year or milestone. If the table is empty, the section is left out of the page entirely, so there's no harm in skipping it."
+msgstr "หนึ่งแถวต่อปีหรือหมุดหมายสำคัญ หากตารางว่าง ส่วนนี้จะไม่แสดงบนหน้าเลย จึงข้ามได้โดยไม่เสียหาย"
+
 #. Description of a DocType
 msgid "One run of a follow-up workflow action on a card. It's kept so that the action never runs twice for the same event."
 msgstr "การรันหนึ่งครั้งของการดำเนินการในลำดับงานติดตามบนการ์ด เก็บการรันไว้เพื่อให้การดำเนินการไม่รันสองครั้งสำหรับเหตุการณ์เดียวกัน"
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "One sign-up per person per event. When a Church User saves, their own Person record is always used, so only a manager can sign others up."
+msgstr "หนึ่งคนลงชื่อได้หนึ่งครั้งต่อกิจกรรม เมื่อผู้ใช้คริสตจักรบันทึก จะใช้ระเบียนบุคคลของตนเองเสมอ จึงมีเพียงผู้จัดการเท่านั้นที่ลงชื่อแทนคนอื่นได้"
 
 #. Description of a DocType
 msgid "One slide of a Sermon: a record from Churchit, or a passage of Scripture."
@@ -19117,6 +19819,10 @@ msgstr "สไลด์หนึ่งแผ่นของคำเทศนา
 #. Description of a DocType
 msgid "One slide of a song's words, with an optional background picture."
 msgstr "สไลด์หนึ่งแผ่นของเนื้อเพลง พร้อมภาพพื้นหลังที่ไม่บังคับ"
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "One subject per line. The visitor picks one, so you can tell a prayer request from a booking question. A new site has a list of church subjects."
+msgstr "หนึ่งหัวข้อต่อบรรทัด ผู้เข้าชมเลือกหนึ่งข้อ คุณจึงแยกคำขออธิษฐานออกจากคำถามเรื่องการจองได้ ไซต์ใหม่มีรายการหัวข้อสำหรับคริสตจักรอยู่แล้ว"
 
 #, python-brace-format
 msgid "One text to a shared phone number also reaches {0}."
@@ -19192,6 +19898,10 @@ msgstr "เฉพาะผู้ใช้ผู้จัดการคริส
 #. Person'
 msgid "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members can't see them on their Personal Details page."
 msgstr "เฉพาะผู้ใช้ผู้จัดการคริสตจักร ผู้แก้ไขข้อมูลบุคคลของคริสตจักร และเช็กอินคริสตจักรเท่านั้นที่เห็นหมายเหตุเหล่านี้ สมาชิกไม่เห็นในหน้าข้อมูลส่วนตัวของตน"
+
+#. Description of a step in the Form Tour 'Counseling Case'
+msgid "Only Church Pastoral Care, Church Manager and System Manager users can open a counseling case. Other staff and members can't read it unless a manager shares it with them. Name the counselor so the users who can open the case know who leads it."
+msgstr "มีเพียงผู้ใช้การดูแลด้านอภิบาลของคริสตจักร ผู้จัดการคริสตจักร และผู้จัดการระบบเท่านั้นที่เปิดกรณีการให้คำปรึกษาได้ เจ้าหน้าที่และสมาชิกคนอื่นอ่านไม่ได้ เว้นแต่ผู้จัดการจะแชร์ให้ ระบุชื่อผู้ให้คำปรึกษาเพื่อให้ผู้ที่เปิดกรณีได้รู้ว่าใครเป็นผู้นำ"
 
 msgid "Only Churches and Cards a Day of a connected site can change by hand."
 msgstr "ในไซต์ที่เชื่อมต่อ แก้ไขด้วยมือได้เฉพาะ \"คริสตจักร\" และ \"จำนวนการ์ดต่อวัน\" เท่านั้น"
@@ -19329,6 +20039,10 @@ msgstr "เฉพาะผู้อนุมัติห้องนี้เท
 
 msgid "Only applies while Missions is ticked on the Your Church step."
 msgstr "ใช้ได้เฉพาะเมื่อทำเครื่องหมายงานมิชชันในขั้นตอนคริสตจักรของคุณ"
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Only audio files will save here, so a PDF of the agenda can't end up in this field by accident. A player appears below it once the record is saved."
+msgstr "ช่องนี้บันทึกได้เฉพาะไฟล์เสียง จึงไม่มีทางที่ PDF ของวาระการประชุมจะหลุดเข้ามาโดยไม่ตั้งใจ เครื่องเล่นจะปรากฏด้านล่างเมื่อบันทึกระเบียนแล้ว"
 
 #. Label of the private_model_doctypes (Table MultiSelect) field in DocType
 #. 'Cit AI Settings'
@@ -19651,6 +20365,18 @@ msgstr "การดำเนินงาน"
 msgid "Operations Manual"
 msgstr "คู่มือการดำเนินงาน"
 
+#. Description of a step in the Form Tour 'Fund'
+msgid "Optional window for time-bound funds (e.g. a one-year building drive). Leave blank for a permanent fund."
+msgstr "ช่วงเวลาที่ไม่บังคับสำหรับกองทุนที่มีกำหนดเวลา (เช่น การระดมทุนก่อสร้างหนึ่งปี) เว้นว่างไว้สำหรับกองทุนถาวร"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Optional. Link the Event the room is for, so the event and its room aren't tracked in two unconnected places."
+msgstr "ไม่บังคับ เชื่อมกิจกรรมที่ใช้ห้องนี้ เพื่อให้กิจกรรมกับห้องของมันไม่ถูกติดตามแยกกันสองที่"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Optional. Set a target and the Goal Progress bar fills as the Balance grows. It's useful for building or missions campaigns."
+msgstr "ไม่บังคับ ตั้งเป้าหมายแล้วแถบความคืบหน้าเป้าหมายจะเพิ่มขึ้นตามยอดคงเหลือ มีประโยชน์สำหรับการรณรงค์ก่อสร้างหรืองานมิชชัน"
+
 #. Description of the 'Repeat Until' (Date) field in DocType 'Cit Event'
 msgid "Optional. Stop auto-creating new occurrences after this date."
 msgstr "ไม่บังคับ หยุดสร้างครั้งใหม่โดยอัตโนมัติหลังจากวันที่นี้"
@@ -19751,6 +20477,14 @@ msgstr "ย้ายออก"
 msgid "Outcome"
 msgstr "ผลลัพธ์"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Outgoing Port"
+msgstr "พอร์ตขาออก"
+
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Outgoing Server"
+msgstr "เซิร์ฟเวอร์ขาออก"
+
 #, python-brace-format
 msgid "Outgoing email is not configured. Set up a default {0} first."
 msgstr "ยังไม่ได้ตั้งค่าอีเมลขาออก โปรดตั้ง {0} เริ่มต้นก่อน"
@@ -19801,6 +20535,10 @@ msgstr "หน้า"
 msgid "Page Numbers"
 msgstr "เลขหน้า"
 
+#. Title of a step in the Form Tour 'About Us Settings'
+msgid "Page Title"
+msgstr "ชื่อเรื่องหน้า"
+
 msgid "Page parents"
 msgstr "เรียกพ่อแม่"
 
@@ -19843,6 +20581,10 @@ msgstr "สถานที่หลัก"
 msgid "Parent Task"
 msgstr "งานหลัก"
 
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Part of a Series"
+msgstr "ส่วนหนึ่งของชุดคำเทศนา"
+
 #, python-brace-format
 msgid "Part of the church but no login yet? Ask {0}the church office{1} to invite you."
 msgstr "เป็นส่วนหนึ่งของคริสตจักรแต่ยังไม่มีบัญชีเข้าสู่ระบบ? ขอให้{0}สำนักงานคริสตจักร{1}เชิญคุณ"
@@ -19855,6 +20597,10 @@ msgstr "ตอนพระคัมภีร์ที่คุณกำลัง
 
 msgid "Passed"
 msgstr "ผ่าน"
+
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Password"
+msgstr "รหัสผ่าน"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Past weeks show 0 for members, groups and serving, because Churchit has no way to know what those numbers were. A week that already has a record keeps its numbers. If you change the first day of the week in System Settings, the weeks around the change overlap."
@@ -19933,6 +20679,10 @@ msgstr "เกตเวย์การชำระเงิน"
 #. Label of the gateways (Table) field in DocType 'Cit Giving Settings'
 msgid "Payment Gateways"
 msgstr "เกตเวย์การชำระเงิน"
+
+#. Title of a step in the Form Tour 'Giving Settings'
+msgid "Payment Methods"
+msgstr "วิธีการชำระเงิน"
 
 #. Label of the payment_reference (Data) field in DocType 'Cit Expense'
 msgid "Payment Reference"
@@ -20358,8 +21108,16 @@ msgstr "เลือกกิจกรรม"
 msgid "Pick another translation, or try again."
 msgstr "เลือกฉบับแปลอื่น หรือลองอีกครั้ง"
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Pick bookable equipment for this booking. To book only equipment, leave Room empty. Equipment that another booking holds at the same time is refused."
+msgstr "เลือกอุปกรณ์ที่จองได้สำหรับการจองนี้ หากจองเฉพาะอุปกรณ์ ให้เว้นห้องว่างไว้ อุปกรณ์ที่การจองอื่นถืออยู่ในเวลาเดียวกันจะถูกปฏิเสธ"
+
 msgid "Pick one of the groups below, or ask a leader to add you."
 msgstr "เลือกกลุ่มใดกลุ่มหนึ่งด้านล่าง หรือขอให้ผู้นำเพิ่มคุณ"
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Pick the Person this request is for, or leave it blank for a general request. To pray for another kind of record, such as a Missionary, change Prayer For Type first."
+msgstr "เลือกบุคคลที่คำขอนี้อธิษฐานให้ หรือเว้นว่างสำหรับคำขอทั่วไป หากจะอธิษฐานเพื่อระเบียนประเภทอื่น เช่น มิชชันนารี ให้เปลี่ยนประเภทของผู้ที่อธิษฐานเพื่อก่อน"
 
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "เลือกสีของเว็บไซต์และพอร์ทัลสมาชิก แล้วบันทึก แต่ละธีมมีหน้าสว่างและหน้ามืด ดูตัวอย่างจะเปิดหน้าแรกของคุณในธีมนั้นก่อนบันทึก"
@@ -20381,6 +21139,10 @@ msgstr "เลือกอัตโนมัติเป็นรอบจาก
 
 msgid "Picked in the list"
 msgstr "ที่เลือกไว้ในรายการ"
+
+#. Description of a step in the Form Tour 'Vendor'
+msgid "Picking this vendor on an Expense fills the type in for you, so a recurring bill is categorized the same way every month and the budget reports line up."
+msgstr "การเลือกผู้ขายรายนี้ในค่าใช้จ่ายจะกรอกประเภทให้ บิลที่เกิดประจำจึงถูกจัดหมวดเหมือนกันทุกเดือนและรายงานงบประมาณจะตรงกัน"
 
 #. Label of the pickup_section (Section Break) field in DocType 'Cit Event
 #. Check-In'
@@ -20522,6 +21284,18 @@ msgstr "คำสัญญาถวาย"
 msgid "Podcast"
 msgstr "พอดแคสต์"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Port"
+msgstr "พอร์ต"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Port for the incoming server. Common values: <strong>993</strong> for IMAP+SSL, <strong>995</strong> for POP3+SSL, <strong>143</strong> for plain IMAP. If unsure, try 993."
+msgstr "พอร์ตของเซิร์ฟเวอร์ขาเข้า ค่าที่พบบ่อย: <strong>993</strong> สำหรับ IMAP+SSL, <strong>995</strong> สำหรับ POP3+SSL, <strong>143</strong> สำหรับ IMAP ธรรมดา หากไม่แน่ใจ ลอง 993"
+
+#. Description of a step in the Form Tour 'Email Domain Setup'
+msgid "Port for the outgoing server. Common values: <strong>587</strong> with TLS (most common), <strong>465</strong> with SSL, <strong>25</strong> plain (rarely allowed). If unsure, try 587."
+msgstr "พอร์ตของเซิร์ฟเวอร์ขาออก ค่าที่พบบ่อย: <strong>587</strong> กับ TLS (พบมากที่สุด), <strong>465</strong> กับ SSL, <strong>25</strong> แบบธรรมดา (แทบไม่อนุญาต) หากไม่แน่ใจ ลอง 587"
+
 #. Option for the 'Source' (Select) field in DocType 'Cit Person'
 msgid "Portal"
 msgstr "พอร์ทัล"
@@ -20578,6 +21352,10 @@ msgstr "ตำแหน่ง"
 #. Label of a Sidebar Item
 msgid "Positions Ending"
 msgstr "ตำแหน่งที่สิ้นสุด"
+
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "Positions print in the order you list them here, and a position nobody holds on the bulletin's date is left out rather than printed empty."
+msgstr "ตำแหน่งจะพิมพ์ตามลำดับที่คุณเรียงไว้ที่นี่ และตำแหน่งที่ไม่มีใครดำรงอยู่ในวันที่ของสูจิบัตรจะถูกตัดออก แทนที่จะพิมพ์เป็นช่องว่าง"
 
 msgid "Possible Duplicate"
 msgstr "รายการที่อาจซ้ำ"
@@ -20789,6 +21567,10 @@ msgstr "นำเสนอ"
 msgid "Presentation History"
 msgstr "ประวัติการนำเสนอ"
 
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Presentation Slides"
+msgstr "สไลด์นำเสนอ"
+
 #. Label of the presented_by (Link) field in DocType 'Cit Sermon Presentation'
 msgid "Presented By"
 msgstr "นำเสนอโดย"
@@ -20950,6 +21732,14 @@ msgstr "พิมพ์ท้ายใบสรุปทุกใบ คริ�
 msgid "Printed at the foot of the front cover, in the church's default translation."
 msgstr "พิมพ์ที่ด้านล่างของหน้าปกหน้า ด้วยฉบับแปลเริ่มต้นของคริสตจักร"
 
+#. Description of a step in the Form Tour 'Sermon Handout'
+msgid "Printed at the top of the handout. A handout made from a sermon takes the sermon's title, which is usually what you want.<br><br><b>Enter a Title to continue.</b>"
+msgstr "พิมพ์ไว้บนสุดของเอกสารประกอบ เอกสารประกอบที่สร้างจากคำเทศนาจะใช้ชื่อคำเทศนา ซึ่งมักเป็นสิ่งที่คุณต้องการ<br><br><b>ใส่ชื่อเรื่องเพื่อดำเนินการต่อ</b>"
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "Printed in the middle of the footer's top row, between the church name and its phone and address. Footer Items below adds the row of links under it."
+msgstr "พิมพ์ไว้กลางแถวบนของส่วนท้าย ระหว่างชื่อคริสตจักรกับโทรศัพท์และที่อยู่ รายการส่วนท้ายด้านล่างจะเพิ่มแถวลิงก์ไว้ใต้นั้น"
+
 #. Description of the 'Website' (Data) field in DocType 'Cit Church'
 msgid "Printed on the cover of the Church Directory."
 msgstr "พิมพ์บนปกทำเนียบคริสตจักร"
@@ -21044,6 +21834,10 @@ msgstr "ระเบียนส่วนตัว"
 msgid "Private: only the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
 msgstr "ส่วนตัว: เฉพาะทีมดูแลด้านอภิบาล ทีมอธิษฐาน: ทีมอธิษฐานด้วย ทั้งคริสตจักร: สมาชิกทุกคน ในหน้าคำขออธิษฐานของชุมชนและในสูจิบัตร"
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Private: only the requester and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
+msgstr "ส่วนตัว: เฉพาะผู้ขอและทีมดูแลด้านอภิบาล ทีมอธิษฐาน: รวมทีมอธิษฐานด้วย ทั้งคริสตจักร: สมาชิกทุกคน บนหน้าคำขออธิษฐานของชุมชนและในสูจิบัตร"
+
 #. Description of the 'Visibility' (Select) field in DocType 'Cit Prayer
 #. Request'
 msgid "Private: only you and the pastoral care team. Prayer Team: also the prayer team. Whole Church: every member, on the Community Prayer Requests page and in bulletins."
@@ -21105,6 +21899,10 @@ msgstr "สาธารณสมบัติ"
 msgid "Public Key"
 msgstr "กุญแจสาธารณะ"
 
+#. Description of a step in the Form Tour 'Group'
+msgid "Public groups can be shown in the member portal; combine with Show in Portal to let members find and join."
+msgstr "กลุ่มสาธารณะแสดงในพอร์ทัลสมาชิกได้ ใช้ร่วมกับแสดงในพอร์ทัลเพื่อให้สมาชิกค้นหาและเข้าร่วม"
+
 #. Label of the publish (Check) field in DocType 'Cit Belief'
 #. Label of the publish (Check) field in DocType 'Cit Church'
 #. Label of the publish (Check) field in DocType 'Cit Event'
@@ -21122,6 +21920,10 @@ msgstr "เผยแพร่เป็นฟอร์ม"
 msgid "Publish to Website"
 msgstr "เผยแพร่บนเว็บไซต์"
 
+#. Description of a step in the Form Tour 'Ministry'
+msgid "Publish to list this ministry on the public website with its mission statement."
+msgstr "เผยแพร่เพื่อแสดงพันธกิจนี้บนเว็บไซต์สาธารณะพร้อมข้อความพันธกิจ"
+
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
 msgid "Published"
 msgstr "เผยแพร่แล้ว"
@@ -21131,6 +21933,10 @@ msgstr "คำเทศนาที่เผยแพร่แล้ว"
 
 msgid "Published sermons of the series"
 msgstr "คำเทศนาที่เผยแพร่แล้วของชุดนี้"
+
+#. Title of a step in the Form Tour 'About Us Settings'
+msgid "Publishing the Page"
+msgstr "การเผยแพร่หน้า"
 
 #. Label of the purpose (Link) field in DocType 'Cit Communication Consent'
 #. Label of the purpose (Data) field in DocType 'Cit Communication Purpose'
@@ -21249,11 +22055,19 @@ msgstr "อ่านอีกครั้ง"
 msgid "Read Card with AI"
 msgstr "อ่านการ์ดด้วย AI"
 
+#. Title of a step in the Form Tour 'Church AI Settings'
+msgid "Read Each Warning"
+msgstr "อ่านคำเตือนแต่ละข้อ"
+
 msgid "Read a chapter in the church's translations"
 msgstr "อ่านหนึ่งบทในฉบับแปลของคริสตจักร"
 
 msgid "Read and comment"
 msgstr "อ่านและแสดงความคิดเห็น"
+
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "Read each warning before you decide. They cover what an AI app can see and change, where a hosted AI sends data, how guests' text can steer the AI, who can connect an app and what happens if you turn AI off."
+msgstr "อ่านคำเตือนแต่ละข้อก่อนตัดสินใจ คำเตือนครอบคลุมว่าแอป AI เห็นและเปลี่ยนอะไรได้ AI ที่โฮสต์ไว้ส่งข้อมูลไปที่ใด ข้อความของแขกชักจูง AI ได้อย่างไร ใครเชื่อมต่อแอปได้ และจะเกิดอะไรขึ้นหากคุณปิด AI"
 
 msgid "Read each warning below before you turn AI on."
 msgstr "อ่านคำเตือนแต่ละข้อด้านล่างก่อนเปิด AI"
@@ -21415,6 +22229,10 @@ msgstr "โปรดบันทึกการเข้าร่วมที่
 msgid "Record this gift as an Expense now?"
 msgstr "บันทึกเงินถวายนี้เป็นค่าใช้จ่ายตอนนี้เลยหรือไม่?"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Record who attended here. Attendance Total updates automatically and feeds the ministry attendance charts."
+msgstr "บันทึกว่าใครมาร่วมที่นี่ ผู้เข้าร่วมทั้งหมดจะอัปเดตอัตโนมัติและป้อนข้อมูลให้แผนภูมิการเข้าร่วมของพันธกิจ"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Record who came on the <b>Attendance</b> tab. Add a row for each person with an attendance type, or click <b>Add Multiple</b> under the table to add many people at once, for example from a sign-in sheet. Check-ins and sign-ups add their own rows. A person can be on only one row."
 msgstr "บันทึกว่าใครมาในแท็บ <b>การเข้าร่วม</b> เพิ่มแถวสำหรับบุคคลแต่ละคนพร้อมประเภทการเข้าร่วม หรือคลิก <b>เพิ่มหลายรายการ</b> ใต้ตารางเพื่อเพิ่มหลายคนพร้อมกัน เช่น จากใบลงชื่อ การเช็กอินและการลงชื่อเพิ่มแถวของตนเอง บุคคลอยู่ได้เพียงหนึ่งแถว"
@@ -21452,6 +22270,10 @@ msgstr "การบันทึกเสียง"
 #. Label of the records_tab (Tab Break) field in DocType 'Cit Person'
 msgid "Records"
 msgstr "ระเบียน"
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
+msgstr "บันทึกเจ้าหน้าที่หรืออาสาสมัครที่ไปเยี่ยม เพื่อป้อนให้รายการเฝ้าติดตามการดูแลด้านอภิบาล"
 
 #. Description of the 'Task Items' (Table) field in DocType 'Cit Task'
 msgid "Records this task is about, such as a Person or an Event. Tick Done as each one is finished."
@@ -21886,9 +22708,17 @@ msgstr "ผู้ขอ"
 msgid "Requested On"
 msgstr "ขอเมื่อ"
 
+#. Description of a step in the Form Tour 'Background Check'
+msgid "Requested and Pending both mean <i>not yet cleared</i>. Before someone works with children, only Cleared is a pass. Cleared, Not Cleared and Expired each need a Completed On date before the record will save."
+msgstr "ร้องขอแล้วและรอดำเนินการ หมายถึง<i>ยังไม่ผ่าน</i>ทั้งคู่ ก่อนที่ใครจะทำงานกับเด็ก มีเพียงผ่านเท่านั้นที่ใช้ได้ ผ่าน ไม่ผ่าน และหมดอายุ แต่ละสถานะต้องกรอกช่องเสร็จสิ้นเมื่อก่อน จึงจะบันทึกระเบียนได้"
+
 #, python-brace-format
 msgid "Requested by {0}"
 msgstr "ขอโดย {0}"
+
+#. Description of a step in the Form Tour 'Care Request'
+msgid "Requested, Triaged, In Progress, then Resolved or Closed. Write the Resolution Notes before resolving: whoever takes the next request reads them first."
+msgstr "ร้องขอแล้ว คัดกรองแล้ว กำลังดำเนินการ แล้วจึงแก้ไขแล้วหรือปิดแล้ว เขียนหมายเหตุการแก้ไขก่อนปิดเรื่อง คนที่รับคำขอถัดไปจะอ่านก่อน"
 
 #. Label of the requestor (Link) field in DocType 'Cit Alms Request'
 #. Label of the requester (Link) field in DocType 'Cit Room Booking'
@@ -22103,6 +22933,10 @@ msgstr "สมุดรายชื่อ"
 msgid "Room"
 msgstr "ห้อง"
 
+#. Title of the Form Tour 'Room Booking'
+msgid "Room Booking"
+msgstr "การจองห้อง"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Room Bookings"
@@ -22314,6 +23148,10 @@ msgstr "แถว {0}: {1} ต้องมี {2}"
 msgid "Row {0}: {1} of {2}"
 msgstr "แถว {0}: {1} จาก {2}"
 
+#. Title of a step in the Form Tour 'Fund'
+msgid "Running Ledger"
+msgstr "บัญชีแยกประเภทสะสม"
+
 #. Option for the 'Channel' (Select) field in DocType 'Cit Communication
 #. Consent'
 msgid "SMS"
@@ -22428,6 +23266,10 @@ msgstr "โปรดบอกว่าเราช่วยได้อย่า
 msgid "Say what the need is."
 msgstr "โปรดบอกว่าความต้องการคืออะไร"
 
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Say what the room is for, such as 'Youth group' (required)."
+msgstr "ระบุว่าใช้ห้องเพื่ออะไร เช่น 'กลุ่มเยาวชน' (จำเป็นต้องกรอก)"
+
 msgid "Say what to write, the tone or the language."
 msgstr "บอกว่าจะเขียนอะไร น้ำเสียง หรือภาษา"
 
@@ -22486,6 +23328,10 @@ msgstr "คะแนน"
 msgid "Scripture"
 msgstr "พระคัมภีร์"
 
+#. Title of a step in the Form Tour 'Belief'
+msgid "Scripture Support"
+msgstr "ข้อพระคัมภีร์สนับสนุน"
+
 msgid "Search by name"
 msgstr "ค้นหาตามชื่อ"
 
@@ -22530,8 +23376,16 @@ msgstr "หมวดแยกตามคริสตจักร"
 msgid "Sections switched on in each new Bulletin. Each Bulletin can still switch its own sections on or off."
 msgstr "หมวดที่เปิดไว้ในสูจิบัตรใหม่แต่ละฉบับ สูจิบัตรแต่ละฉบับยังเปิดหรือปิดหมวดของตนเองได้"
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "Security"
+msgstr "ความปลอดภัย"
+
 #. Label of the security_code (Data) field in DocType 'Cit Event Check-In'
 msgid "Security Code"
+msgstr "รหัสความปลอดภัย"
+
+#. Title of a step in the Form Tour 'Check-In Settings'
+msgid "Security Codes"
 msgstr "รหัสความปลอดภัย"
 
 msgid "See all your serving requests"
@@ -22713,6 +23567,10 @@ msgstr "ส่งข้อความของที่อยู่คริส
 msgid "Sensitive"
 msgstr "ข้อมูลอ่อนไหว"
 
+#. Title of a step in the Form Tour 'Bulletin Settings'
+msgid "Sensitive Missionaries"
+msgstr "มิชชันนารีที่มีข้อมูลอ่อนไหว"
+
 #. Description of the 'Field Location' (Geolocation) field in DocType 'Cit
 #. Missionary'
 msgid "Sensitive missionaries are left off the public missions map."
@@ -22743,6 +23601,10 @@ msgstr "กันยายน"
 msgid "Series"
 msgstr "ชุดคำเทศนา"
 
+#. Title of a step in the Form Tour 'Sermon Series'
+msgid "Series Art"
+msgstr "ภาพประจำชุด"
+
 msgid "Series Description"
 msgstr "คำอธิบายชุด"
 
@@ -22764,6 +23626,10 @@ msgstr "คำเทศนา"
 #. Label of the sermon_date (Date) field in DocType 'Cit Sermon'
 msgid "Sermon Date"
 msgstr "วันที่เทศนา"
+
+#. Title of the Form Tour 'Sermon Handout'
+msgid "Sermon Handout"
+msgstr "เอกสารประกอบคำเทศนา"
 
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_sermon_handout (Check) field in DocType 'Cit Bulletin
@@ -22823,6 +23689,10 @@ msgstr "รับใช้"
 msgid "Serves where it is unsafe to be named. Never shown on the website."
 msgstr "รับใช้ในที่ที่ไม่ปลอดภัยหากระบุชื่อ จะไม่แสดงบนเว็บไซต์เลย"
 
+#. Title of a step in the Form Tour 'Email Account Setup'
+msgid "Service"
+msgstr "บริการ"
+
 #. Label of the service_plan_tab (Tab Break) field in DocType 'Cit Event'
 msgid "Service Plan"
 msgstr "แผนการนมัสการ"
@@ -22866,6 +23736,14 @@ msgstr "ตั้งค่าบัญชีอีเมล"
 
 msgid "Set Up Meetings"
 msgstr "ตั้งค่าการประชุม"
+
+#. Title of the Form Tour 'Email Domain Setup'
+msgid "Set Up Your Email Domain"
+msgstr "ตั้งค่าโดเมนอีเมลของคุณ"
+
+#. Title of the Form Tour 'Email Account Setup'
+msgid "Set Up an Email Account"
+msgstr "ตั้งค่าบัญชีอีเมล"
 
 #. Description of the 'Person' (Link) field in DocType 'Cit Online Donation'
 msgid "Set automatically when the giver is logged in. Blank for anonymous gifts."
@@ -23070,6 +23948,10 @@ msgstr "แบ่งปันกับ"
 msgid "Shared by the whole household. A phone or email for one person goes on that Person."
 msgstr "ใช้ร่วมกันทั้งครัวเรือน โทรศัพท์หรืออีเมลของแต่ละคนใส่ในบุคคลนั้น"
 
+#. Description of a step in the Form Tour 'Family'
+msgid "Shared household addresses; the primary one appears in the Church Directory report, and the one marked as the mailing address is used for labels and statements."
+msgstr "ที่อยู่ของครัวเรือนที่ใช้ร่วมกัน ที่อยู่หลักจะปรากฏในรายงานทำเนียบคริสตจักร และที่อยู่ที่ทำเครื่องหมายว่าเป็นที่อยู่จัดส่งจดหมายจะใช้สำหรับฉลากและใบแจ้งยอด"
+
 #. Label of the is_shared (Check) field in DocType 'Cit Fund'
 #. Label of the is_shared (Check) field in DocType 'Cit Vendor'
 #. Label of the is_shared (Check) field in DocType 'Cit Belief'
@@ -23165,6 +24047,10 @@ msgstr "แสดงในทำเนียบ"
 msgid "Show in Portal"
 msgstr "แสดงในพอร์ทัล"
 
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Show on Website"
+msgstr "แสดงบนเว็บไซต์"
+
 #. Label of the cards_section (Section Break) field in DocType 'Cit Contact
 #. Verification'
 msgid "Show on the Cards"
@@ -23232,6 +24118,10 @@ msgstr "แสดงในใบสรุปการสนับสนุน �
 #. Description of the 'Image' (Attach Image) field in DocType 'Cit Church'
 msgid "Shown on the bulletin, the directory cover, the podcast feed and the Locations page. For the logo in the website menu bar, set Brand Image in Website Settings."
 msgstr "แสดงในสูจิบัตร ปกทำเนียบ ฟีดพอดแคสต์ และหน้าสถานที่ สำหรับโลโก้ในแถบเมนูของเว็บไซต์ ให้ตั้งภาพแบรนด์ในการตั้งค่าเว็บไซต์"
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "Shown on the contact page and in the footer of every public page, so it is worth filling in even if you would rather people wrote."
+msgstr "แสดงบนหน้าติดต่อและในส่วนท้ายของหน้าสาธารณะทุกหน้า จึงควรกรอกแม้คุณอยากให้คนเขียนมามากกว่า"
 
 #. Description of the 'Thank You Message' (Small Text) field in DocType 'Cit
 #. Giving Settings'
@@ -23579,6 +24469,10 @@ msgstr "เกิดข้อผิดพลาด โปรดลองอี�
 msgid "Song"
 msgstr "เพลง"
 
+#. Title of a step in the Form Tour 'Song'
+msgid "Song Details"
+msgstr "รายละเอียดเพลง"
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Song Usage"
@@ -23618,6 +24512,10 @@ msgstr "กองทุนต้นทางและปลายทางต้
 #. Option for the 'Status' (Select) field in DocType 'Cit Connection Card'
 msgid "Spam"
 msgstr "สแปม"
+
+#. Title of a step in the Form Tour 'Sermon'
+msgid "Speaker"
+msgstr "ผู้เทศน์"
 
 #. Group in Cit Fund's connections
 #. Group in Cit Ministry's connections
@@ -23773,12 +24671,20 @@ msgstr "ส่งอีเมลใบสรุปไม่ได้จนกว
 msgid "Status"
 msgstr "สถานะ"
 
+#. Description of a step in the Form Tour 'Group'
+msgid "Status (Active or Inactive) controls whether the group appears in active lists."
+msgstr "สถานะ (ใช้งานหรือไม่ใช้งาน) ควบคุมว่ากลุ่มจะปรากฏในรายการที่ใช้งานหรือไม่"
+
 #. Label of the status_changed_on (Date) field in DocType 'Cit Person'
 msgid "Status Changed On"
 msgstr "เปลี่ยนสถานะเมื่อ"
 
 msgid "Status becomes Inactive and Inactive Since today. Anyone already Inactive keeps their reason."
 msgstr "สถานะจะเป็นไม่ใช้งาน และไม่ได้ร่วมตั้งแต่วันนี้ ผู้ที่ไม่ได้ร่วมอยู่แล้วจะยังคงเหตุผลเดิม"
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Status helps track the number of answered/active requests. Active ones show to those allowed to pray.<br><br><b>Set the Status to continue.</b>"
+msgstr "สถานะช่วยติดตามจำนวนคำขอที่ได้รับคำตอบหรือยังใช้งานอยู่ คำขอที่ใช้งานจะแสดงต่อผู้ที่ได้รับอนุญาตให้อธิษฐาน<br><br><b>ตั้งสถานะเพื่อดำเนินการต่อ</b>"
 
 #. Description of a DocType
 msgid "Statuses that a Group can have (e.g. Active, Inactive, etc.)"
@@ -23849,6 +24755,10 @@ msgstr "หยุดโดยแอป"
 msgid "Streamed"
 msgstr "ถ่ายทอดสด"
 
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Streamed and Recorded"
+msgstr "ถ่ายทอดสดและบันทึก"
+
 msgid "Street"
 msgstr "ถนน"
 
@@ -23872,9 +24782,17 @@ msgstr "คู่มือการศึกษา"
 msgid "Study with AI"
 msgstr "ศึกษาด้วย AI"
 
+#. Title of a step in the Form Tour 'Church Task'
+msgid "Sub-Tasks"
+msgstr "งานย่อย"
+
 #. Label of the subject (Data) field in DocType 'Cit Email'
 msgid "Subject"
 msgstr "หัวข้อ"
+
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Subject Options"
+msgstr "ตัวเลือกหัวข้อ"
 
 msgid "Submitted"
 msgstr "ส่งแล้ว"
@@ -24010,6 +24928,10 @@ msgstr "ความถี่การสนับสนุน"
 msgid "Support Frequency '{0}' is not supported for auto-creating expenses."
 msgstr "ไม่รองรับความถี่การสนับสนุน '{0}' สำหรับการสร้างค่าใช้จ่ายอัตโนมัติ"
 
+#. Title of a step in the Form Tour 'Missionary'
+msgid "Support Pledge"
+msgstr "คำสัญญาสนับสนุน"
+
 #. Label of the support_start_date (Date) field in DocType 'Cit Missionary'
 msgid "Support Start Date"
 msgstr "วันที่เริ่มการสนับสนุน"
@@ -24038,6 +24960,10 @@ msgstr "แท็ก"
 #. Label of the tag_formats (Table) field in DocType 'Cit Check-In Settings'
 msgid "Tag Formats by Kind"
 msgstr "รูปแบบป้ายตามประเภท"
+
+#. Description of a step in the Form Tour 'Prayer'
+msgid "Tag the prayer with topics to group and report on what the congregation is praying about."
+msgstr "ติดแท็กหัวข้อให้การอธิษฐาน เพื่อจัดกลุ่มและรายงานว่าคริสตสมาชิกกำลังอธิษฐานเรื่องใด"
 
 #. Label of the allow_connected_sites (Check) field in DocType 'Cit People
 #. Settings'
@@ -24079,6 +25005,10 @@ msgstr "งาน"
 #. Label of a shortcut in the Operations Workspace
 msgid "Tasks Board"
 msgstr "กระดานงาน"
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Tasks move from Open to Assigned, In Progress and Completed. The task list hides Completed tasks.<br><br><b>Set a Status to continue.</b>"
+msgstr "งานจะเลื่อนจากเปิด ไปเป็นมอบหมายแล้ว กำลังดำเนินการ และเสร็จสิ้น รายการงานจะซ่อนงานที่เสร็จสิ้น<br><br><b>ตั้งสถานะเพื่อดำเนินการต่อ</b>"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Tasks that are not completed appear here by priority."
@@ -24493,6 +25423,10 @@ msgstr "AI ไม่ได้เขียนหมายเหตุ"
 msgid "The AI wrote no summary."
 msgstr "AI ไม่ได้เขียนสรุป"
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The About Us page is on after you install the app, and the website menu links to it. Ticking this box takes the page down, so remove its item from the website menu too."
+msgstr "หน้าเกี่ยวกับเราเปิดอยู่หลังติดตั้งแอป และเมนูเว็บไซต์ลิงก์ไปที่หน้านั้น การทำเครื่องหมายช่องนี้จะนำหน้านั้นลง จึงควรนำรายการออกจากเมนูเว็บไซต์ด้วย"
+
 #. Description of the Onboarding Step 'Set up your About Us page'
 msgid "The About Us page tells visitors about your church. Set the page title, introduction, history, and leadership sections to reflect your congregation's story and mission."
 msgstr "หน้าเกี่ยวกับเราบอกผู้เยี่ยมชมเกี่ยวกับคริสตจักรของคุณ ตั้งค่าชื่อหน้า คำแนะนำ ประวัติ และหมวดผู้นำ เพื่อสะท้อนเรื่องราวและพันธกิจของคริสตจักรของคุณ"
@@ -24541,6 +25475,10 @@ msgstr "เครื่องอ่านพระคัมภีร์ สู�
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
 msgstr "เครื่องอ่านพระคัมภีร์ ฉบับแปล คำเทศนา ชุดคำเทศนา งานนำเสนอ และการท่องจำ"
 
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "The Caregiver"
+msgstr "ผู้ดูแล"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The Check-In Station is the quickest way to check people in as they arrive. Open it from the sidebar, or from <b>Actions</b>, then <b>Check-In Station</b>, on an Event. Church Check-In volunteers use it."
 msgstr "จุดเช็กอินคือวิธีที่เร็วที่สุดในการเช็กอินผู้คนเมื่อมาถึง เปิดจากแถบด้านข้าง หรือจาก <b>การกระทำ</b> แล้ว <b>จุดเช็กอิน</b> ในกิจกรรม อาสาสมัครเช็กอินคริสตจักรใช้จุดนี้"
@@ -24578,6 +25516,10 @@ msgstr "หน้าติดต่อเราให้ผู้เยี่ย
 msgid "The Contact page is switched off."
 msgstr "หน้าติดต่อเราถูกปิดอยู่"
 
+#. Title of a step in the Form Tour 'Counseling Case'
+msgid "The Counselor"
+msgstr "ผู้ให้คำปรึกษา"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Email Templates Group Attendance Reminder, Group Message, Group Join Request and Group Join Decision hold the text of these emails."
 msgstr "แม่แบบอีเมล คำเตือนการเข้าร่วมกลุ่ม ข้อความกลุ่ม คำขอเข้าร่วมกลุ่ม และผลการเข้าร่วมกลุ่ม เก็บข้อความของอีเมลเหล่านี้"
@@ -24591,6 +25533,14 @@ msgstr "วันที่สิ้นสุดนำคำขอออกจา
 
 msgid "The End Time cannot be before the Start Time on the same day."
 msgstr "เวลาสิ้นสุดต้องไม่ก่อนเวลาเริ่มต้นในวันเดียวกัน"
+
+#. Title of a step in the Form Tour 'Bulletin'
+msgid "The Event"
+msgstr "กิจกรรม"
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "The Event must have <b>Allow Sign-Ups</b> ticked, or the sign-up won't save.<br><br><b>Pick an Event to continue.</b>"
+msgstr "กิจกรรมต้องทำเครื่องหมาย<b>อนุญาตการลงชื่อเข้าร่วม</b>ไว้ ไม่เช่นนั้นการลงชื่อจะบันทึกไม่ได้<br><br><b>เลือกกิจกรรมเพื่อดำเนินการต่อ</b>"
 
 #, python-brace-format
 msgid "The Expense Type {0} has no fund. Set its Fund first."
@@ -24710,9 +25660,17 @@ msgstr "รายงานคุณภาพข้อมูลบุคคลแ
 msgid "The People module is the heart of Churchit: it keeps every person and family your church knows, from the first-time visitor to the longtime member. Use it to keep contact details up to date, organize small groups, welcome and follow up visitors, care for people in need, and print the church directory."
 msgstr "โมดูลบุคคลคือหัวใจของ Churchit: เก็บทุกบุคคลและครอบครัวที่คริสตจักรของคุณรู้จัก ตั้งแต่ผู้มาเยี่ยมครั้งแรกถึงสมาชิกที่อยู่มานาน ใช้เพื่อรักษารายละเอียดการติดต่อให้เป็นปัจจุบัน จัดกลุ่มเล็ก ต้อนรับและติดตามผู้มาเยี่ยม ดูแลผู้ที่ขัดสน และพิมพ์ทำเนียบคริสตจักร"
 
+#. Title of a step in the Form Tour 'Budget'
+msgid "The Period"
+msgstr "ช่วงเวลา"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "The Person list also has <b>Email</b> and <b>Email Household Adults</b> in its actions. These open your own mail app with the people in BCC, but they don't check consent, add an unsubscribe link or keep a copy on the Person. For church news, use a Church Email."
 msgstr "รายการบุคคลยังมี <b>อีเมล</b> และ <b>อีเมลถึงผู้ใหญ่ในครัวเรือน</b> ในการดำเนินการ ทั้งสองจะเปิดแอปอีเมลของคุณเองโดยใส่บุคคลไว้ใน BCC ไม่มีการตรวจความยินยอม ไม่มีลิงก์เลิกรับ และไม่เก็บสำเนาไว้ที่บุคคล สำหรับข่าวคริสตจักร ให้ใช้อีเมลคริสตจักร"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "The Person who prepared the sermon. You can filter the sermon list by this person."
+msgstr "บุคคลที่เตรียมคำเทศนา คุณกรองรายการคำเทศนาตามคนนี้ได้"
 
 #. Description of the 'Texts From Type' (Link) field in DocType 'Cit Phone
 #. Number'
@@ -24734,12 +25692,24 @@ msgstr "พื้นที่ทำงานการอธิษฐานเร
 msgid "The Primary Contact must be one of the Family Members."
 msgstr "ผู้ติดต่อหลักต้องเป็นหนึ่งในสมาชิกครอบครัว"
 
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "The Print Format used to make the tags. It must be an Event Check-In format, HTML here and raw ZPL in the field beside it. Anything else won't save."
+msgstr "รูปแบบการพิมพ์ที่ใช้ทำป้าย ต้องเป็นรูปแบบของเช็กอินกิจกรรม โดยเป็น HTML ที่ช่องนี้ และ ZPL ดิบในช่องข้างๆ อย่างอื่นจะบันทึกไม่ได้"
+
+#. Title of a step in the Form Tour 'Background Check'
+msgid "The Provider's Report"
+msgstr "รายงานของผู้ให้บริการ"
+
 msgid "The Restricted Person cannot be the child."
 msgstr "บุคคลที่ถูกจำกัดต้องไม่ใช่เด็กคนนั้น"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Rolodex is the quickest way to look someone up and get in touch, on a computer or a phone. Every person has a card, sorted by last name, except people who have died. Church Staff, Church People Editor and Church Manager users can open it from the sidebar, the workspace, or the <b>Rolodex</b> button on the People and Families lists."
 msgstr "Rolodex คือวิธีที่เร็วที่สุดในการค้นหาใครสักคนและติดต่อ บนคอมพิวเตอร์หรือโทรศัพท์ ทุกบุคคลเป็นการ์ดหนึ่งใบ เรียงตามนามสกุล บุคคลที่เสียชีวิตแล้วไม่มีการ์ด ผู้ใช้เจ้าหน้าที่คริสตจักร, ผู้แก้ไขข้อมูลบุคคลของคริสตจักร และ ผู้จัดการคริสตจักร เปิดได้จากแถบด้านข้าง พื้นที่ทำงาน หรือปุ่ม <b>Rolodex</b> ในรายการบุคคลและครอบครัว"
+
+#. Title of a step in the Form Tour 'Room Booking'
+msgid "The Room"
+msgstr "ห้อง"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Sample Data page fills the app with a made-up church, so you can try each part before you enter your own records. A Church Manager or a System Manager can open it, but only a System Manager can create or delete sample data."
@@ -24752,6 +25722,10 @@ msgstr "รายงานการใช้เพลงนับว่าแต
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The Songs list is your church's song library. Each song keeps its words as slides, its arrangements with chord charts, its rehearsal media and its copyright details. You add songs to the Schedule of an event to plan a service, show the words on a screen, and count the uses for your CCLI report."
 msgstr "รายการเพลงคือคลังเพลงของคริสตจักรคุณ แต่ละเพลงเก็บเนื้อเพลงเป็นสไลด์ การเรียบเรียงพร้อมแผ่นคอร์ด สื่อสำหรับซ้อม และรายละเอียดลิขสิทธิ์ เพิ่มเพลงลงในกำหนดการของกิจกรรมเพื่อวางแผนการนมัสการ แสดงเนื้อเพลงบนหน้าจอ และนับการใช้สำหรับรายงาน CCLI ของคุณ"
+
+#. Title of a step in the Form Tour 'Belief'
+msgid "The Statement"
+msgstr "ถ้อยแถลง"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The Study module holds the Bible and your sermons. Staff and members read the Bible in the app, the pastor keeps each sermon with its notes, slides and recording, and members memorize Scripture in the member portal. Published sermons appear on your website, and in a podcast when they have audio."
@@ -24796,9 +25770,17 @@ msgstr "ที่อยู่ไม่มีประเทศที่ Churchit
 msgid "The address shown in the directory and on profile cards."
 msgstr "ที่อยู่ที่แสดงในทำเนียบและบนการ์ดโปรไฟล์"
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The address the church sends from, e.g. <code>office@gracechurch.org</code>. Use a mailbox you can sign in to.<br><br><b>Enter an Email Address to continue.</b>"
+msgstr "ที่อยู่ที่คริสตจักรใช้ส่งอีเมล เช่น <code>office@gracechurch.org</code> ใช้กล่องจดหมายที่คุณเข้าสู่ระบบได้<br><br><b>ใส่ที่อยู่อีเมลเพื่อดำเนินการต่อ</b>"
+
 #. Description of the 'Primary' (Check) field in DocType 'Cit Email Address'
 msgid "The address used when the church emails this record."
 msgstr "ที่อยู่ที่ใช้เมื่อคริสตจักรส่งอีเมลถึงระเบียนนี้"
+
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "The agency's site, shown on the public missions webpage when a linked missionary is published."
+msgstr "เว็บไซต์ขององค์กร แสดงบนหน้าเว็บงานมิชชันสาธารณะเมื่อมีการเผยแพร่มิชชันนารีที่เชื่อมอยู่"
 
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Alms Request'
 msgid "The amount being requested."
@@ -24832,6 +25814,10 @@ msgstr "แอปเองก็ยุติการเชื่อมต่อ
 
 msgid "The app chose this name. Revoke it by deleting its tokens."
 msgstr "แอปเลือกชื่อนี้เอง เพิกถอนได้โดยลบโทเค็นของแอป"
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The app installs a theme named <b>Churchit</b> and selects it here. Switching to Standard drops the church styling, so change it only if you have built your own theme."
+msgstr "แอปติดตั้งธีมชื่อ <b>Churchit</b> และเลือกไว้ที่นี่ การเปลี่ยนเป็นมาตรฐานจะทำให้สไตล์คริสตจักรหายไป จึงควรเปลี่ยนเฉพาะเมื่อคุณสร้างธีมของตัวเอง"
 
 #. Description of the 'From Connected Site' (Link) field in DocType 'Cit
 #. Connection Card'
@@ -25015,6 +26001,10 @@ msgstr "ระบบของคริสตจักรใช้ AI ช่ว�
 msgid "The churches that can get replies from this app."
 msgstr "คริสตจักรที่รับคำตอบกลับจากแอปนี้ได้"
 
+#. Description of a step in the Form Tour 'Check-In Settings'
+msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
+msgstr "ทุกคนที่เช็กอินพร้อมกันในครั้งเดียวจะใช้รหัสเดียวกัน พี่น้องจึงอยู่บนป้ายรับตัวใบเดียว แทนที่จะได้คนละใบ"
+
 msgid "The collection of this gift is cancelled, so you cannot change its person."
 msgstr "รอบรับถวายของเงินถวายนี้ถูกยกเลิก ดังนั้นคุณเปลี่ยนบุคคลของเงินถวายไม่ได้"
 
@@ -25055,9 +26045,17 @@ msgstr "สำเนารายวันของแหล่งความร
 msgid "The daily job ends a position for someone the day they grow past this age."
 msgstr "งานประจำวันจะสิ้นสุดตำแหน่งของบุคคลในวันที่เขาอายุเกินนี้"
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The date the church was originally founded or established. It shows on the public website."
+msgstr "วันที่ก่อตั้งหรือสถาปนาคริสตจักร แสดงบนเว็บไซต์สาธารณะ"
+
 #. Description of the 'Shared Date' (Date) field in DocType 'Cit Letter'
 msgid "The date the letter was shared to the church."
 msgstr "วันที่แบ่งปันจดหมายกับคริสตจักร"
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "The date the meeting was held, not the date you are typing it up.<br><br><b>Set a Meeting Date to continue.</b>"
+msgstr "วันที่จัดการประชุม ไม่ใช่วันที่คุณพิมพ์บันทึก<br><br><b>ตั้งวันที่ประชุมเพื่อดำเนินการต่อ</b>"
 
 #. Description of the 'Sermon Date' (Date) field in DocType 'Cit Sermon'
 msgid "The date the sermon was first preached. If you leave it blank, it's set from the earliest date in Presentation History."
@@ -25122,6 +26120,10 @@ msgstr "ดาวน์โหลดไม่สำเร็จ โปรดต�
 msgid "The email follows an instruction that was in its data."
 msgstr "อีเมลทำตามคำสั่งที่อยู่ในข้อมูลของมัน"
 
+#. Description of a step in the Form Tour 'Church Email'
+msgid "The email itself. To send files with it, save it and attach them in the sidebar. Then pick Actions, Send Test Email to see it in your own inbox, and click Send when it's ready."
+msgstr "ตัวอีเมล หากต้องการส่งไฟล์ไปด้วย ให้บันทึกก่อนแล้วแนบไฟล์ที่แถบด้านข้าง จากนั้นเลือกการกระทำ, ส่งอีเมลทดสอบ เพื่อดูในกล่องจดหมายของคุณเอง แล้วคลิกส่งเมื่อพร้อม"
+
 #, python-brace-format
 msgid "The email leaves out {0}."
 msgstr "อีเมลไม่รวม {0}"
@@ -25140,6 +26142,10 @@ msgstr "กิจกรรมเต็มแล้ว คุณจะได้�
 msgid "The event that you set up is the <b>template</b>. It's a rule rather than an event, so it doesn't show on the calendar, nobody checks in to it, and no report counts it. Churchit makes the occurrences from it. Each one is a normal Event that copies the template's schedule, team needs, associations, sign-up settings, discounts and attendance roster. Requested and Approved room bookings move to the new date too."
 msgstr "กิจกรรมที่คุณตั้งค่าคือ <b>แม่แบบ</b> แม่แบบเป็นกฎ ไม่ใช่กิจกรรม ไม่แสดงในปฏิทิน ไม่มีใครเช็กอินเข้า และไม่มีรายงานใดนับ Churchit สร้างรายการจากแม่แบบ แต่ละรายการเป็นกิจกรรมปกติที่คัดลอกกำหนดการ ความต้องการของทีม ความเกี่ยวข้อง การตั้งค่าการลงชื่อ ส่วนลด และรายชื่อประจำของแม่แบบ การจองห้องที่ร้องขอแล้วและอนุมัติแล้วก็ย้ายไปวันที่ใหม่ด้วย"
 
+#. Description of a step in the Form Tour 'Family'
+msgid "The family is named after this family member, and each member's relationship is to them. Choose one of the Family Members. If you change it, the family is renamed and the relationships are updated to match."
+msgstr "ครอบครัวตั้งชื่อตามสมาชิกคนนี้ และความสัมพันธ์ของสมาชิกแต่ละคนคือความสัมพันธ์กับเขา เลือกหนึ่งคนจากสมาชิกครอบครัว หากเปลี่ยน ครอบครัวจะถูกเปลี่ยนชื่อและความสัมพันธ์จะอัปเดตให้ตรงกัน"
+
 #. Description of the 'Primary Contact' (Link) field in DocType 'Cit Family'
 msgid "The family member the family is named after. Every other member's relationship is to this person."
 msgstr "สมาชิกครอบครัวที่ครอบครัวตั้งชื่อตาม ความสัมพันธ์ของสมาชิกคนอื่นทุกคนคือความสัมพันธ์กับบุคคลนี้"
@@ -25148,6 +26154,10 @@ msgstr "สมาชิกครอบครัวที่ครอบครั
 msgid "The family ticks who is coming, picks an event if there's more than one, and taps <b>Check In</b>. The tags print using the printer settings of the kiosk's church. If the household already has a pickup code today, the kiosk prints the name tags without a new pickup tag, so use the earlier one."
 msgstr "ครอบครัวทำเครื่องหมายคนที่มา เลือกกิจกรรมเมื่อมีมากกว่าหนึ่ง และแตะ <b>เช็กอิน</b> ป้ายพิมพ์ผ่านการตั้งค่าเครื่องพิมพ์ของคริสตจักรของตู้เช็กอิน เมื่อครัวเรือนมีรหัสรับเด็กวันนี้อยู่แล้ว ตู้จะพิมพ์ป้ายชื่อโดยไม่มีป้ายรับเด็กใหม่ ให้ใช้ป้ายเดิม"
 
+#. Description of a step in the Form Tour 'Family'
+msgid "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. If the Primary Contact changes, so does the first name after the dash."
+msgstr "ชื่อครอบครัว โดยปกติคือนามสกุลและชื่อของผู้ติดต่อหลัก เช่น 'Doe - John' หากผู้ติดต่อหลักเปลี่ยน ชื่อหลังขีดก็เปลี่ยนตาม"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The feed holds the published events from one month ago to six months ahead, with their address, description and online meeting link. It covers the church that the page shows, but not its branch churches."
 msgstr "ฟีดมีกิจกรรมที่เผยแพร่ตั้งแต่หนึ่งเดือนที่ผ่านมาถึงหกเดือนข้างหน้า พร้อมที่อยู่ คำอธิบาย และลิงก์ประชุมออนไลน์ ฟีดแสดงปฏิทินของคริสตจักรที่หน้านั้นแสดง โดยไม่รวมคริสตจักรสาขา"
@@ -25155,6 +26165,10 @@ msgstr "ฟีดมีกิจกรรมที่เผยแพร่ตั
 #. Paragraph text in the Manual: Study Workspace
 msgid "The feed lists every published sermon that has public audio. If a sermon has no audio of its own, the feed uses the recording of its newest presentation in Presentation History, along with that presentation's date. The feed's name, About, Image and Email come from the <a href=\"/desk/manual%3A-foundations\">Church</a>. If you have more than one church, each has its own feed, which also lists the sermons shared with all churches."
 msgstr "ฟีดแสดงรายการคำเทศนาที่เผยแพร่แต่ละเรื่องที่มีเสียงสาธารณะ เมื่อคำเทศนาไม่มีเสียงของตัวเอง ฟีดจะใช้การบันทึกของการนำเสนอล่าสุดใน ประวัติการนำเสนอ พร้อมวันที่ของการนำเสนอนั้น ฟีดใช้ชื่อ เกี่ยวกับ รูปภาพ และอีเมลของ<a href=\"/desk/manual%3A-foundations\">คริสตจักร</a> เมื่อมีมากกว่าหนึ่งคริสตจักร แต่ละคริสตจักรมีฟีดของตัวเอง และฟีดยังแสดงคำเทศนาที่แบ่งปันกับทุกคริสตจักรด้วย"
+
+#. Description of a step in the Form Tour 'Contact Us Settings'
+msgid "The few lines above the form. A new site has a neutral welcome. Replace it with your own, and say how soon someone will reply."
+msgstr "ข้อความไม่กี่บรรทัดเหนือแบบฟอร์ม ไซต์ใหม่มีคำต้อนรับแบบกลางๆ ให้แทนด้วยของคุณเอง และบอกว่าจะมีคนตอบกลับเร็วแค่ไหน"
 
 msgid "The field is empty. Write some text first, or choose Write."
 msgstr "ฟิลด์ว่างอยู่ เขียนข้อความก่อน หรือเลือก เขียน"
@@ -25215,6 +26229,10 @@ msgstr "ฟอร์มมีสามแท็บ และแท็บ <b>ฟ�
 #. Paragraph text in the Manual: Missions Workspace
 msgid "The form shows a colored note at the top that says whether the missionary is published, sensitive or both."
 msgstr "แบบฟอร์มแสดงหมายเหตุสีที่ด้านบน บอกว่ามิชชันนารีเผยแพร่แล้ว เป็นข้อมูลอ่อนไหว หรือทั้งสองอย่าง"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "The full doctrinal statement. This is the body shown on the public Beliefs webpage when published.<br><br><b>Write the Belief Statement to continue.</b>"
+msgstr "ถ้อยแถลงหลักคำสอนฉบับเต็ม เป็นเนื้อหาที่แสดงบนหน้าเว็บความเชื่อสาธารณะเมื่อเผยแพร่<br><br><b>เขียนข้อความความเชื่อเพื่อดำเนินการต่อ</b>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The fund reports are in the <b>Fund Activity</b> folder: Fund Balances, Fund Transactions, Transactions by Date, Fund Goals (the funds that have a goal, and what's left to raise) and the <b>Fund Goals Dashboard</b>, which shows the balance of each fund and the progress toward each goal."
@@ -25280,6 +26298,10 @@ msgstr "แขกยินยอมรับข่าวคริสตจัก
 msgid "The guest agreed to get Church News by text message."
 msgstr "แขกยินยอมรับข่าวคริสตจักรทางข้อความ SMS"
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The heading at the top of the About Us page. It starts as 'About Our Church'. You write the text below it."
+msgstr "หัวเรื่องที่ด้านบนของหน้าเกี่ยวกับเรา เริ่มต้นเป็น 'About Our Church' คุณเขียนข้อความใต้หัวเรื่องเอง"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The home page welcomes visitors and shows what's happening now. It's built from blocks, one after the other:"
 msgstr "หน้าแรกต้อนรับผู้เยี่ยมชมและแสดงสิ่งที่เกิดขึ้นตอนนี้ สร้างจากบล็อกเรียงต่อกัน:"
@@ -25289,6 +26311,10 @@ msgstr "เปลี่ยนรูปถ่ายครัวเรือนแ
 
 msgid "The items are not valid."
 msgstr "รายการไม่ถูกต้อง"
+
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "The items offered here are the ones set up on the Event itself. Put what this person will bring in <b>My Quantity</b>. Quantity Needed shows the target and counts everyone's contributions, not just this row's."
+msgstr "รายการที่ให้เลือกที่นี่คือรายการที่ตั้งไว้ในกิจกรรมนั้นเอง ใส่จำนวนที่คนนี้จะนำมาใน<b>จำนวนของฉัน</b> จำนวนที่ต้องการแสดงเป้าหมายและนับรวมสิ่งที่ทุกคนนำมา ไม่ใช่เฉพาะแถวนี้"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The journal only shows submitted records. If you cancel a record after exporting its dates, the journal won't show a line that reverses it, so use a negative donation for a refund after an export. If you have more than one church, each one keeps its own mappings, and a shared fund needs a mapping in each church that uses it."
@@ -25301,6 +26327,10 @@ msgstr "คีย์ที่ใช้เขียนแผ่นคอร์ด
 #. Description of the 'Default Key' (Select) field in DocType 'Cit Song'
 msgid "The key the team usually plays it in. Each arrangement can have its own key."
 msgstr "คีย์ที่ทีมมักเล่น แต่ละการเรียบเรียงมีคีย์ของตนเองได้"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The key the team usually plays the song in, with its tempo in beats per minute and its time signature. Each arrangement can have its own key."
+msgstr "คีย์ที่ทีมมักใช้เล่นเพลงนี้ พร้อมจังหวะเป็นบีตต่อนาทีและอัตราจังหวะ การเรียบเรียงแต่ละแบบมีคีย์ของตัวเองได้"
 
 #. Description of the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -25352,6 +26382,10 @@ msgstr "วันสุดท้ายของข้อจำกัด เว�
 msgid "The last day the discount applies."
 msgstr "วันสุดท้ายที่ส่วนลดใช้ได้"
 
+#. Description of a step in the Form Tour 'Budget'
+msgid "The last day this budget covers (required). The budget starts on the start date."
+msgstr "วันสุดท้ายที่งบประมาณนี้ครอบคลุม (จำเป็นต้องกรอก) งบประมาณจะเริ่มในวันที่เริ่มต้น"
+
 msgid "The last eight weeks"
 msgstr "แปดสัปดาห์ที่ผ่านมา"
 
@@ -25392,6 +26426,10 @@ msgstr "หน้าเข้าสู่ระบบก็แสดงท้า
 #. Description of the 'Minimum Grade' (Select) field in DocType 'Cit Event'
 msgid "The lowest school grade on the start date that may check in. If a limit is set, a person with no graduation year doesn't pass it."
 msgstr "ระดับชั้นต่ำสุด ณ วันที่เริ่ม ที่เช็กอินได้ บุคคลที่ไม่มีปีที่สำเร็จการศึกษาไม่ผ่านขีดจำกัดที่ตั้งไว้"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The lyrics on screen, one slide for each part of the song. Click <i>Present</i> to show them on a screen. <i>Actions</i>, <i>Make Slides from ChordPro</i> remakes them from an arrangement.<br><br><b>Add at least one slide to continue.</b>"
+msgstr "เนื้อเพลงบนจอ หนึ่งสไลด์ต่อหนึ่งท่อนของเพลง คลิก<i>นำเสนอ</i>เพื่อแสดงบนจอ <i>การกระทำ</i>, <i>สร้างสไลด์จาก ChordPro</i> จะสร้างใหม่จากการเรียบเรียง<br><br><b>เพิ่มอย่างน้อยหนึ่งสไลด์เพื่อดำเนินการต่อ</b>"
 
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
@@ -25486,6 +26524,46 @@ msgstr "ชื่อของการเรียบเรียงหนึ่
 msgid "The name of one of the song's arrangements. Leave empty for all of them."
 msgstr "ชื่อของการเรียบเรียงหนึ่งของเพลง เว้นว่างไว้เพื่อใช้กับทุกการเรียบเรียง"
 
+#. Description of a step in the Form Tour 'Missionary Agency'
+msgid "The name of the agency that sends the missionaries (required)."
+msgstr "ชื่อองค์กรที่ส่งมิชชันนารี (จำเป็นต้องกรอก)"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "The name of the fund, such as 'General' or 'Building' (required)."
+msgstr "ชื่อกองทุน เช่น 'ทั่วไป' หรือ 'อาคาร' (จำเป็นต้องกรอก)"
+
+#. Description of a step in the Form Tour 'Ministry'
+msgid "The name of the ministry, such as 'Children's Ministry' (required)."
+msgstr "ชื่อพันธกิจ เช่น 'พันธกิจเด็ก' (จำเป็นต้องกรอก)"
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "The name of the missionary, family or organization. It is required."
+msgstr "ชื่อมิชชันนารี ครอบครัว หรือองค์กร จำเป็นต้องกรอก"
+
+#. Description of a step in the Form Tour 'Location'
+msgid "The name of the place, such as 'Main Building' or 'Fellowship Hall' (required)."
+msgstr "ชื่อสถานที่ เช่น 'อาคารหลัก' หรือ 'ห้องสามัคคีธรรม' (จำเป็นต้องกรอก)"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "The name of the room, such as 'Fellowship Hall' (required)."
+msgstr "ชื่อห้อง เช่น 'ห้องสามัคคีธรรม' (จำเป็นต้องกรอก)"
+
+#. Description of a step in the Form Tour 'Sermon Series'
+msgid "The name of the series, such as 'The Gospel of John'. It's required."
+msgstr "ชื่อชุด เช่น 'พระกิตติคุณยอห์น' จำเป็นต้องกรอก"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The name of this event, such as 'Sunday Worship' (required)."
+msgstr "ชื่อกิจกรรมนี้ เช่น 'นมัสการวันอาทิตย์' (จำเป็นต้องกรอก)"
+
+#. Description of a step in the Form Tour 'Church'
+msgid "The name of your church, as people know it. A new site is named 'My Church', so change it to yours. It shows on the website, in letters and in reports."
+msgstr "ชื่อคริสตจักรของคุณตามที่คนรู้จัก ไซต์ใหม่จะใช้ชื่อว่า 'My Church' ให้เปลี่ยนเป็นของคุณ ชื่อนี้แสดงบนเว็บไซต์ ในจดหมาย และในรายงาน"
+
+#. Description of a step in the Form Tour 'Group'
+msgid "The name shown in lists, pickers and Find a Group.<br><br><b>Enter a Name to continue.</b>"
+msgstr "ชื่อที่แสดงในรายการ ตัวเลือก และค้นหากลุ่ม<br><br><b>ใส่ชื่อเพื่อดำเนินการต่อ</b>"
+
 #. Description of a DocType
 msgid "The name tag formats for one kind of check-in, standing in for the formats above."
 msgstr "รูปแบบป้ายชื่อสำหรับการเช็กอินหนึ่งประเภท ใช้แทนรูปแบบด้านบน"
@@ -25535,6 +26613,10 @@ msgstr "บันทึกเขียนลิงก์"
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "หมายเหตุของคำเทศนาที่ยังไม่เผยแพร่ และข้อความถอดเสียงทุกรายการ เป็นระเบียนของคริสตจักร ในการส่งข้อมูลเหล่านี้ โมเดล AI ต้องไม่เก็บสำเนาข้อมูลของคุณ (ดู<a href=\"/desk/manual%3A-foundations\">คู่มือพื้นฐาน</a>) บุคคลหนึ่งใช้ ศึกษาด้วย AI ได้ 20 ครั้งต่อชั่วโมง"
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
+msgstr "หมายเลขใบอนุญาตลิขสิทธิ์คริสตจักร CCLI ของคุณ ในการนำเสนอ สไลด์สุดท้ายของเพลงจะแสดงหมายเลขนี้คู่กับหมายเลข CCLI ของเพลง"
+
 #. Description of the 'Envelope Number' (Data) field in DocType 'Cit Person'
 msgid "The number on this person's offering envelopes or bank references. It's unique in the church, and typing it in a gift's Person field finds the person."
 msgstr "หมายเลขบนซองถวายหรืออ้างอิงธนาคารของบุคคลนี้ ไม่ซ้ำกันในคริสตจักร การพิมพ์ในช่องบุคคลของเงินถวายจะพบบุคคลนั้น"
@@ -25546,19 +26628,39 @@ msgstr "หมายเลขที่ใช้เมื่อคริสตจ
 msgid "The office has not answered yet. You will get a message when it does."
 msgstr "สำนักงานยังไม่ตอบ คุณจะได้รับข้อความเมื่อตอบ"
 
+#. Description of a step in the Form Tour 'Church'
+msgid "The official registered name of the church, if it's different from the common name. It shows in the header of each church card on the public Locations page and on the home page."
+msgstr "ชื่อจดทะเบียนอย่างเป็นทางการของคริสตจักร หากต่างจากชื่อที่ใช้ทั่วไป แสดงในส่วนหัวของการ์ดคริสตจักรแต่ละใบบนหน้าสถานที่สาธารณะและบนหน้าแรก"
+
 msgid "The old link stops working. Add the new link to your calendar again."
 msgstr "ลิงก์เก่าจะใช้ไม่ได้อีก เพิ่มลิงก์ใหม่ในปฏิทินของคุณอีกครั้ง"
+
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "The opening paragraphs a first-time visitor reads. Write it for someone who has never been to your church. The About Us page shows this text only when the Church record has no About text. To write your main introduction, open Foundations, then Churches, and fill in About."
+msgstr "ย่อหน้าเปิดที่ผู้มาเยี่ยมครั้งแรกจะอ่าน เขียนสำหรับคนที่ไม่เคยมาคริสตจักรของคุณ หน้าเกี่ยวกับเราจะแสดงข้อความนี้เฉพาะเมื่อระเบียนคริสตจักรไม่มีข้อความเกี่ยวกับ หากต้องการเขียนบทแนะนำหลัก ให้เปิดพื้นฐาน แล้วเปิดคริสตจักร และกรอกช่องเกี่ยวกับ"
 
 #. Description of the 'Schedule' (Table) field in DocType 'Cit Event'
 msgid "The order of events for the church event."
 msgstr "ลำดับของรายการในกิจกรรมของคริสตจักร"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin."
+msgstr "ลำดับของการนมัสการ ทำเครื่องหมาย<i>ส่วนหัว</i>ที่แถวเพื่อเริ่มช่วงหนึ่งของการนมัสการ เช่น การนมัสการพระเจ้า สำหรับเพลง ให้เลือก<i>การเรียบเรียง</i>และเว้น<i>คีย์</i>ว่างไว้เพื่อใช้คีย์ของการเรียบเรียงนั้น <i>แสดงบนจอ</i>และ<i>พิมพ์แล้ว</i>ระบุว่าเนื้อร้องถูกคัดลอกอย่างไร สำหรับ CCLI <i>บันทึกของทีม</i>มีไว้สำหรับผู้รับใช้เท่านั้นและไม่พิมพ์ในสูจิบัตร"
+
 msgid "The other person is merged into this one. Everything that names them moves to the person you keep, and their record is deleted. You cannot undo this."
 msgstr "บุคคลอีกคนถูกรวมเข้ากับคนนี้ ทุกอย่างที่ระบุถึงเขาจะย้ายไปยังบุคคลที่คุณเก็บไว้ และระเบียนของเขาจะถูกลบ คุณเลิกทำไม่ได้"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The outgoing server's port, from the same SMTP settings: usually <b>587</b> with <b>Use TLS</b> ticked, or <b>465</b> with <b>Use SSL</b> ticked. Tick only one of the two. When you save, the site signs in to the server to check the settings."
+msgstr "พอร์ตของเซิร์ฟเวอร์ขาออก จากการตั้งค่า SMTP ชุดเดียวกัน โดยปกติคือ <b>587</b> พร้อมทำเครื่องหมาย<b>ใช้ TLS</b> หรือ <b>465</b> พร้อมทำเครื่องหมาย<b>ใช้ SSL</b> ให้เลือกเพียงอย่างเดียว เมื่อบันทึก ไซต์จะเข้าสู่ระบบเซิร์ฟเวอร์เพื่อตรวจสอบการตั้งค่า"
 
 #, python-brace-format
 msgid "The page <b>{0}</b> is no longer linked from the website menu, but it is still published and reachable at <code>/{1}</code>. Un-publish it?"
 msgstr "หน้า <b>{0}</b> ไม่มีลิงก์จากเมนูเว็บไซต์อีกแล้ว แต่ยังเผยแพร่อยู่และเข้าถึงได้ที่ <code>/{1}</code> ต้องการยกเลิกการเผยแพร่หรือไม่?"
+
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The page a visitor sees first. Type its address without the first slash. The app sets it to 'home'. Only change it after you've built your own page to replace it."
+msgstr "หน้าที่ผู้เข้าชมเห็นก่อน พิมพ์ที่อยู่ของหน้าโดยไม่ใส่เครื่องหมายทับตัวแรก แอปตั้งไว้เป็น 'home' เปลี่ยนเฉพาะเมื่อคุณสร้างหน้าของตัวเองมาแทนแล้ว"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The pages about the church are gone for members too: Home, Beliefs, Sermons, Missions, Ministries, About Us, Contact Us, Locations, Watch Live, Find a Group, the Connection Card, the prayer request form for visitors, and your own Web Pages that aren't Members Only."
@@ -25585,6 +26687,10 @@ msgstr "ตอนพระคัมภีร์ โดยซ่อนคำท�
 #. Belief'
 msgid "The passages this belief rests on. Separate them with a semicolon."
 msgstr "ตอนพระคัมภีร์ที่ความเชื่อนี้ตั้งอยู่ คั่นด้วยเครื่องหมายอัฒภาค"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "The password for this mailbox. Gmail, Google Workspace and Yahoo only accept an <strong>app password</strong>: turn on 2-step verification, then create one in your email account's security settings and paste it here. Microsoft 365 and Outlook.com don't accept a password from other apps at all, so set <b>Method</b> to OAuth and follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>."
+msgstr "รหัสผ่านของกล่องจดหมายนี้ Gmail, Google Workspace และ Yahoo รับเฉพาะ<strong>รหัสผ่านสำหรับแอป</strong> ให้เปิดการยืนยันแบบ 2 ขั้นตอน แล้วสร้างรหัสในการตั้งค่าความปลอดภัยของบัญชีอีเมลและวางที่นี่ Microsoft 365 และ Outlook.com ไม่รับรหัสผ่านจากแอปอื่นเลย ดังนั้นให้ตั้ง<b>วิธีการ</b>เป็นโอเอต์ และทำตาม <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. This also gives the desk to a leader who is only a member, and it opens on the Discipline Case list."
@@ -25618,6 +26724,10 @@ msgstr "บุคคลที่ยื่นคำขอความช่วย
 #. Request'
 msgid "The person or family that would receive the alms."
 msgstr "บุคคลหรือครอบครัวที่จะได้รับความช่วยเหลือทางการเงิน"
+
+#. Description of a step in the Form Tour 'Care Assignment'
+msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
+msgstr "บุคคลที่รับผิดชอบการดูแลสมาชิกคนนี้ คำขอการดูแลจากเขาจะถูกมอบหมายให้ผู้ดูแลคนนี้เมื่อบันทึก จึงไม่ต้องมีใครส่งต่อด้วยมือ<br><br><b>เลือกผู้ดูแลเพื่อดำเนินการต่อ</b>"
 
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
 msgid "The person this card was matched to, or the Visitor added for it. Churchit never changes an existing person from a card."
@@ -25667,6 +26777,10 @@ msgstr "ไม่พบไฟล์ส่วนตัวของรูปถ่
 #. Check-In'
 msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
 msgstr "รหัสรับเด็กที่พิมพ์บนป้ายชื่อของบุคคลนี้และป้ายรับเด็กของครอบครัว กำหนดเมื่อเปิดพิมพ์รหัสความปลอดภัยในการตั้งค่าเช็กอิน"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
+msgstr "ตำแหน่งที่กิจกรรมนี้ต้องการและจำนวนคนของแต่ละตำแหน่ง <i>หมายเหตุ</i>มีไว้สำหรับคนในตำแหน่งนั้น <i>การกระทำ, เติมสิ่งที่ยังขาด</i> จะขอให้คนที่ว่างจากรายชื่อของแต่ละตำแหน่งมาเติมที่ว่าง"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "The preview also stops a row whose fund belongs to another church. You can import a gift again if its collection was cancelled. If the matching online gift is Pending or Needs Review, record it from the Online Donation, not from the import."
@@ -25733,6 +26847,10 @@ msgstr "ช่วงวันนี้มี {0} กิจกรรม ผัง
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The recommended list is: Alms Request, Authorized Pickup, Background Check, Care Assignment, Care Request, Collection, Connection Card, Connection Card Photo, Counseling Case, Giving Import, Giving Statement, Meeting Minutes, Member Transfer, Online Donation, Person Note, Pickup Restriction, Pledge, Prayer, Prayer Request and Visitation Log."
 msgstr "รายการที่แนะนำคือ: คำขอความช่วยเหลือทางการเงิน ผู้มีสิทธิ์รับเด็ก การตรวจสอบประวัติ การมอบหมายการดูแล คำขอการดูแล รอบรับถวาย การ์ดแนะนำตัว ภาพการ์ดแนะนำตัว กรณีให้คำปรึกษา การนำเข้าการถวาย ใบสรุปการถวาย รายงานการประชุม การโอนสมาชิก การบริจาคออนไลน์ บันทึกบุคคล ข้อจำกัดการรับเด็ก คำสัญญาถวาย การอธิษฐาน คำขออธิษฐาน และบันทึกการเยี่ยมเยียน"
+
+#. Description of a step in the Form Tour 'Vendor'
+msgid "The record is named after it, so use the name that appears on the invoices.<br><br><b>Enter a Vendor Name to continue.</b>"
+msgstr "ระเบียนใช้ชื่อนี้ จึงควรใช้ชื่อที่ปรากฏในใบแจ้งหนี้<br><br><b>ใส่ชื่อผู้ขายเพื่อดำเนินการต่อ</b>"
 
 #. Description of the 'Shared From' (Dynamic Link) field in DocType 'Cit Email
 #. Address'
@@ -25838,6 +26956,14 @@ msgstr "ลายเซ็นของการเรียกใช้ไม่
 msgid "The site key of a connected site cannot change."
 msgstr "เปลี่ยนคีย์ไซต์ของไซต์ที่เชื่อมต่อไม่ได้"
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The small icon browsers show on a tab and in bookmarks. When a member installs the site on their phone, the icons come with the app, not from here."
+msgstr "ไอคอนเล็กที่เบราว์เซอร์แสดงบนแท็บและในบุ๊กมาร์ก เมื่อสมาชิกติดตั้งไซต์ลงในโทรศัพท์ ไอคอนจะมาจากแอป ไม่ใช่จากที่นี่"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The song's number in CCLI SongSelect, listed in the Song Usage report. Leave blank for a public-domain or original song."
+msgstr "หมายเลขของเพลงใน CCLI SongSelect ซึ่งแสดงในรายงานการใช้เพลง เว้นว่างสำหรับเพลงสาธารณสมบัติหรือเพลงที่แต่งเอง"
+
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
 msgstr "หมายเลขของเพลงใน CCLI SongSelect"
@@ -25880,6 +27006,10 @@ msgstr "ระบบที่บุคคลมาจาก เป็นสเ�
 msgid "The system this record was imported from."
 msgstr "ระบบที่นำเข้าระเบียนนี้มา"
 
+#. Description of a step in the Form Tour 'Church Task'
+msgid "The task list puts the soonest due first, and each person assigned gets a reminder before it is due."
+msgstr "รายการงานจะเรียงงานที่ครบกำหนดเร็วที่สุดไว้ก่อน และผู้ได้รับมอบหมายแต่ละคนจะได้รับการเตือนก่อนถึงกำหนด"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "The team sees the key A, the arrangement and the MP3 on the Serving page of the member portal, and the worship leader prints the chord chart in A from the desk. During the service, the song's slides show on the screen."
 msgstr "ทีมเห็นคีย์ A การเรียบเรียง และไฟล์ MP3 ในหน้าการรับใช้ของพอร์ทัลสมาชิก และผู้นำนมัสการพิมพ์แผ่นคอร์ดในคีย์ A จากเดสก์ ระหว่างการนมัสการ สไลด์ของเพลงจะแสดงบนหน้าจอ"
@@ -25898,6 +27028,18 @@ msgstr "ไม่มีข้อความของ {0}"
 msgid "The third column at the top of the Details tab shows the person's family and marriage."
 msgstr "คอลัมน์ที่สามด้านบนของแท็บรายละเอียดแสดงครอบครัวและการสมรสของบุคคล"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The time the event starts. It's required unless the event lasts all day."
+msgstr "เวลาที่กิจกรรมเริ่ม จำเป็นต้องกรอก เว้นแต่กิจกรรมจะจัดทั้งวัน"
+
+#. Description of a step in the Form Tour 'Sermon'
+msgid "The title of the sermon. It is required."
+msgstr "ชื่อคำเทศนา จำเป็นต้องกรอก"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "The title of the song. It is required."
+msgstr "ชื่อเพลง จำเป็นต้องกรอก"
+
 #. Description of the 'Pledged Amount' (Currency) field in DocType 'Cit Pledge'
 msgid "The total amount promised for the whole campaign."
 msgstr "จำนวนเงินรวมที่สัญญาไว้สำหรับทั้งโครงการ"
@@ -25914,6 +27056,14 @@ msgstr "ยอดรวมที่รอบรับถวายหนึ่ง
 #. Church'
 msgid "The translation used for verses printed on bulletins and slides, and the one the Bible reader opens first. Branch churches without their own use this one."
 msgstr "ฉบับแปลที่พิมพ์ข้อพระคัมภีร์ในสูจิบัตรและสไลด์ และฉบับที่เครื่องอ่านพระคัมภีร์เปิดก่อน คริสตจักรสาขาที่ไม่มีของตนเองจะใช้ฉบับนี้"
+
+#. Description of a step in the Form Tour 'Bible Translation'
+msgid "The translation's full name, such as English Standard Version.<br><br><b>Enter the Translation to continue.</b>"
+msgstr "ชื่อเต็มของฉบับแปล เช่น English Standard Version<br><br><b>ใส่ฉบับแปลเพื่อดำเนินการต่อ</b>"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "The type of gathering (Service, Class, Meeting…), which is used to filter the attendance and giving reports.<br><br><b>Select an Event Type to continue.</b>"
+msgstr "ประเภทของการรวมตัว (การนมัสการ ชั้นเรียน การประชุม…) ซึ่งใช้กรองรายงานการเข้าร่วมและการถวาย<br><br><b>เลือกประเภทกิจกรรมเพื่อดำเนินการต่อ</b>"
 
 #, python-brace-format
 msgid "The update did not add the field {0} to {1}. Restore the backup taken before the update and ask for help."
@@ -25944,6 +27094,10 @@ msgstr "เว็บไซต์และพอร์ทัลสมาชิก
 msgid "The website menu is the <b>Top Bar Items</b> table in <b>Website Settings</b>, on the <b>Navbar</b> tab. Some pages, such as Announcements (/announcements) and Watch Live (/live), aren't in the menu at first. To add one:"
 msgstr "เมนูเว็บไซต์คือตาราง <b>รายการแถบด้านบน</b> ใน <b>การตั้งค่าเว็บไซต์</b> ในแท็บ <b>แถบนำทาง</b> บางหน้าตอนแรกไม่อยู่ในเมนู เช่น ประกาศ (/announcements) และดูถ่ายทอดสด (/live) หากต้องการเพิ่ม:"
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "The website menu. It starts with the pages that the app ships: Home, Beliefs, Sermons, Missions, Ministries, Calendar, About, Contact and Give. After that it's yours, and nothing changes it for you. If you remove a link, its page stays published, so when you save, the app asks if you want to unpublish it."
+msgstr "เมนูเว็บไซต์ เริ่มด้วยหน้าที่มากับแอป ได้แก่ หน้าแรก ความเชื่อ คำเทศนา งานมิชชัน พันธกิจ ปฏิทิน เกี่ยวกับ ผู้ติดต่อ และถวาย หลังจากนั้นเป็นของคุณ และไม่มีอะไรมาเปลี่ยนให้ หากคุณลบลิงก์ หน้านั้นยังเผยแพร่อยู่ ดังนั้นเมื่อบันทึก แอปจะถามว่าต้องการยกเลิกการเผยแพร่หรือไม่"
+
 msgid "The website, letters and emails show these details. Change them later on the Church form."
 msgstr "เว็บไซต์ จดหมาย และอีเมลจะแสดงรายละเอียดเหล่านี้ เปลี่ยนภายหลังได้ที่ฟอร์มคริสตจักร"
 
@@ -25956,6 +27110,10 @@ msgstr "ลำดับการนมัสการประจำสัปด
 #. Description of the 'Amount' (Currency) field in DocType 'Cit Giving Import'
 msgid "The whole amount the giver paid."
 msgstr "จำนวนเงินทั้งหมดที่ผู้ถวายชำระ"
+
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "The window opens the day <i>after</i> this bulletin's own event, so the service the bulletin is for never lists itself as upcoming."
+msgstr "ช่วงเวลาจะเริ่มในวัน<i>ถัดจาก</i>กิจกรรมของสูจิบัตรฉบับนี้ ดังนั้นการนมัสการที่สูจิบัตรนี้จัดทำให้จะไม่แสดงตัวเองเป็นกิจกรรมที่กำลังจะมาถึง"
 
 #. Description of the 'Printed' (Check) field in DocType 'Cit Event Schedule'
 msgid "The words were printed, such as in a bulletin. Song Usage counts it for CCLI."
@@ -26000,6 +27158,10 @@ msgstr "{0} ต้องไม่มีช่องว่างหรือก�
 #, python-brace-format
 msgid "The {0} report lists every connection."
 msgstr "รายงาน {0} แสดงทุกการเชื่อมต่อ"
+
+#. Title of a step in the Form Tour 'Website Settings'
+msgid "Theme"
+msgstr "ธีม"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "There are four ways to check in:"
@@ -26396,6 +27558,10 @@ msgstr "มิชชันนารีท่านนี้เป็นข้อ
 msgid "This notification ships with the app, so you cannot turn it on or change it here. To use it, click the ... menu, then Duplicate. Tick Enabled on the copy and save it."
 msgstr "การแจ้งเตือนนี้มาพร้อมแอป คุณจึงเปิดใช้หรือเปลี่ยนที่นี่ไม่ได้ หากต้องการใช้ ให้คลิกเมนู ... แล้วเลือก ทำซ้ำ ทำเครื่องหมายเปิดใช้งานแล้วที่สำเนาแล้วบันทึก"
 
+#. Description of a step in the Form Tour 'Bulletin'
+msgid "This only controls the portal. You can still print an unpublished bulletin or make a PDF of it, but members can't download it themselves."
+msgstr "ส่วนนี้ควบคุมเฉพาะพอร์ทัลเท่านั้น คุณยังพิมพ์สูจิบัตรที่ยังไม่เผยแพร่หรือทำเป็น PDF ได้ แต่สมาชิกจะดาวน์โหลดเองไม่ได้"
+
 msgid "This page has no content to translate."
 msgstr "หน้านี้ไม่มีเนื้อหาที่จะแปล"
 
@@ -26608,6 +27774,18 @@ msgstr "ทำเครื่องหมาย <b>เผยแพร่</b> บ
 msgid "Tick <b>Show in Portal</b> to share the bulletin with your members. Once they sign in, they'll see it on the <b>Bulletins</b> page of the member portal, and the newest one shows on their home page. They can read it in the browser or download the PDF. Members see only their own church's bulletins, and a visitor who opens a bulletin link goes to the login page first."
 msgstr "ทำเครื่องหมาย <b>แสดงในพอร์ทัล</b> เพื่อแบ่งปันสูจิบัตรกับสมาชิกของคุณ สมาชิกที่ลงชื่อเข้าใช้จะเห็นสูจิบัตรในหน้า <b>สูจิบัตร</b> ของพอร์ทัลสมาชิก และฉบับใหม่ล่าสุดจะแสดงในหน้าแรก สมาชิกอ่านในเบราว์เซอร์หรือดาวน์โหลด PDF ได้ สมาชิกเห็นเฉพาะสูจิบัตรของคริสตจักรตนเอง ผู้เยี่ยมชมที่เปิดลิงก์สูจิบัตรจะไปที่หน้าเข้าสู่ระบบก่อน"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Tick All Day if the event has no set time. Otherwise set the start and end time."
+msgstr "ทำเครื่องหมายทั้งวันหากกิจกรรมไม่มีเวลาที่กำหนด ไม่เช่นนั้นให้ตั้งเวลาเริ่มและเวลาสิ้นสุด"
+
+#. Description of a step in the Form Tour 'Location'
+msgid "Tick Is Group to make this a container (e.g. a campus or building) that holds other Locations. Leave off for an actual place."
+msgstr "ทำเครื่องหมายเป็นกลุ่มเพื่อให้สิ่งนี้เป็นที่รวม (เช่น วิทยาเขตหรืออาคาร) ที่มีสถานที่อื่นอยู่ข้างใน ไม่ต้องทำเครื่องหมายสำหรับสถานที่จริง"
+
+#. Description of a step in the Form Tour 'Church Task'
+msgid "Tick Is Group to make this a parent (a project) that holds nested tasks, then add children under it."
+msgstr "ทำเครื่องหมายเป็นกลุ่มเพื่อให้งานนี้เป็นงานหลัก (โครงการ) ที่มีงานซ้อนอยู่ แล้วเพิ่มงานย่อยไว้ข้างใต้"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Tick Is a Business on each vendor that is a company, shop or organization, because the name of a vendor who is a person is never sent. If a vendor's name or email matches a person in your directory, the vendor counts as a person even with Is a Business ticked. You won't see Suggest Type on an expense made for a missionary, because the Missionary sets its type."
 msgstr "ทำเครื่องหมาย เป็นธุรกิจ ที่ผู้ขายแต่ละรายที่เป็นบริษัท ร้านค้า หรือองค์กร ชื่อของผู้ขายที่เป็นบุคคลจะไม่ถูกส่งเลย ผู้ขายที่ชื่อหรืออีเมลตรงกับบุคคลในทำเนียบของคุณนับเป็นบุคคล แม้ทำเครื่องหมายเป็นธุรกิจไว้ แนะนำประเภทจะไม่แสดงในค่าใช้จ่ายที่ทำให้มิชชันนารี เพราะมิชชันนารีเป็นผู้ตั้งประเภท"
@@ -26617,6 +27795,14 @@ msgstr "ทำเครื่องหมาย ขอต่อไป ในแ�
 
 msgid "Tick Right or Wrong on each line, and write the correct one on the line. Fill in anything that is blank."
 msgstr "ทำเครื่องหมาย ถูกต้อง หรือ ไม่ถูกต้อง ในแต่ละบรรทัด และเขียนข้อมูลที่ถูกต้องไว้บนบรรทัด กรอกสิ่งที่ว่างอยู่"
+
+#. Description of a step in the Form Tour 'Missionary'
+msgid "Tick Sensitive for a missionary in a closed country. It keeps them off the public website and the missions map, even when Publish is ticked, and out of bulletins unless Bulletin Settings includes sensitive missionaries."
+msgstr "ทำเครื่องหมายข้อมูลอ่อนไหวสำหรับมิชชันนารีในประเทศปิด จะทำให้ไม่แสดงบนเว็บไซต์สาธารณะและแผนที่งานมิชชัน แม้จะทำเครื่องหมายเผยแพร่ไว้ และไม่อยู่ในสูจิบัตร เว้นแต่การตั้งค่าสูจิบัตรจะรวมมิชชันนารีที่มีข้อมูลอ่อนไหว"
+
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Tick Streamed if the service went out live, and Recorded if it was recorded. The Song Usage report counts these uses of each song for your CCLI report."
+msgstr "ทำเครื่องหมายถ่ายทอดสดหากการนมัสการออกอากาศสด และบันทึกไว้หากมีการบันทึก รายงานการใช้เพลงจะนับการใช้เพลงแต่ละเพลงเหล่านี้สำหรับรายงาน CCLI ของคุณ"
 
 msgid "Tick each fix to save. Each person is saved as the form saves them."
 msgstr "ทำเครื่องหมายการแก้ไขที่ต้องการบันทึก ระบบจะบันทึกแต่ละคนเหมือนเมื่อบันทึกจากฟอร์ม"
@@ -26640,6 +27826,14 @@ msgstr "ทำเครื่องหมายที่อยู่ที่ร
 msgid "Tick the children this person is collecting."
 msgstr "ทำเครื่องหมายเด็กที่บุคคลนี้มารับ"
 
+#. Description of a step in the Form Tour 'Room'
+msgid "Tick this if an approver must approve each booking. Then add users to <b>Approvers</b>. Each needs the Church Staff or Church Manager role. Leave Approvers empty to let the Church Managers of the church approve. Approvers get a ToDo for each request, and only an approver can block a time."
+msgstr "ทำเครื่องหมายที่นี่หากการจองแต่ละครั้งต้องได้รับอนุมัติ แล้วเพิ่มผู้ใช้ใน<b>ผู้อนุมัติ</b> แต่ละคนต้องมีบทบาทเจ้าหน้าที่คริสตจักรหรือผู้จัดการคริสตจักร เว้นผู้อนุมัติว่างไว้เพื่อให้ผู้จัดการคริสตจักรของคริสตจักรนั้นเป็นผู้อนุมัติ ผู้อนุมัติจะได้รับสิ่งที่ต้องทำสำหรับแต่ละคำขอ และมีเพียงผู้อนุมัติเท่านั้นที่บล็อกช่วงเวลาได้"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Tick this if other groups can use the room at the same time. Two bookings that both have this ticked don't clash."
+msgstr "ทำเครื่องหมายที่นี่หากกลุ่มอื่นใช้ห้องในเวลาเดียวกันได้ การจองสองรายการที่ทำเครื่องหมายนี้ทั้งคู่จะไม่ชนกัน"
+
 #. Description of the 'Needs Background Check' (Check) field in DocType 'Cit
 #. Ministry Team Position'
 msgid "Tick this if someone needs a current, cleared Background Check to fill this position, for example to serve children. You'll be warned when you assign a person who doesn't have one."
@@ -26652,6 +27846,10 @@ msgstr "กลุ่มไม่ได้พบกันครั้งนี้
 #. Description of the 'Texts' (Check) field in DocType 'Cit Phone Number'
 msgid "Tick this if the number can get texts, and untick it for a landline. A new number takes this from its Phone Type."
 msgstr "ทำเครื่องหมายเมื่อหมายเลขนี้รับ SMS ได้ ยกเลิกเครื่องหมายสำหรับโทรศัพท์บ้านแบบมีสาย หมายเลขใหม่รับค่านี้จากประเภทโทรศัพท์"
+
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Tick this if the person needs another visit or call, then click <b>Schedule Follow Up</b> to book it as a new visit."
+msgstr "ทำเครื่องหมายหากบุคคลนี้ต้องได้รับการเยี่ยมหรือโทรหาอีกครั้ง แล้วคลิก <b>กำหนดการติดตาม</b> เพื่อนัดเป็นการเยี่ยมครั้งใหม่"
 
 #. Description of the 'Is a Business' (Check) field in DocType 'Cit Vendor'
 msgid "Tick this if the vendor is a company, shop or organization, not a person. When AI is on, Suggest Type sends a vendor's name only if this is ticked."
@@ -26666,15 +27864,51 @@ msgstr "ทำเครื่องหมายเมื่อทราบเพ
 msgid "Tick this if your church already has a website. A new site starts with it ticked. Visitors who aren't signed in then see only the login page. Members can still sign in to the member portal, but the pages about the church, and any of your Web Pages that aren't Members Only, are hidden from them too. Untick it to open the website."
 msgstr "ทำเครื่องหมายตัวเลือกนี้เมื่อคริสตจักรของคุณมีเว็บไซต์อยู่แล้ว ไซต์ใหม่เริ่มต้นโดยทำเครื่องหมายไว้ ผู้เยี่ยมชมที่ยังไม่ได้เข้าสู่ระบบจะเห็นเฉพาะหน้าเข้าสู่ระบบ สมาชิกยังเข้าสู่ระบบพอร์ทัลสมาชิกได้ แต่หน้าเกี่ยวกับคริสตจักร และหน้าเว็บของคุณที่ไม่ใช่ เฉพาะสมาชิก ก็ถูกซ่อนจากพวกเขาเช่นกัน ยกเลิกการทำเครื่องหมายเพื่อเปิดเว็บไซต์"
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this on the church's main account. The site sends church emails, notifications and invitations from it whenever no other account is chosen."
+msgstr "ทำเครื่องหมายที่นี่ในบัญชีหลักของคริสตจักร ไซต์จะส่งอีเมลคริสตจักร การแจ้งเตือน และคำเชิญจากบัญชีนี้เมื่อไม่ได้เลือกบัญชีอื่น"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this only if the site should read the mail that arrives in this mailbox, such as replies and bounce reports. Its server settings then show on the <b>Incoming</b> tab. If you only want to send email, leave it off."
+msgstr "ทำเครื่องหมายเฉพาะเมื่อไซต์ควรอ่านจดหมายที่เข้ามาในกล่องนี้ เช่น การตอบกลับและรายงานอีเมลตีกลับ การตั้งค่าเซิร์ฟเวอร์จะแสดงในแท็บ<b>ขาเข้า</b> หากต้องการส่งอีเมลอย่างเดียว ให้ปิดไว้"
+
+#. Description of a step in the Form Tour 'Song'
+msgid "Tick this only if the words and the music are free of copyright. Visitors who aren't signed in can see the slides of a public-domain song in a presentation, and no other song."
+msgstr "ทำเครื่องหมายเฉพาะเมื่อเนื้อร้องและทำนองปลอดลิขสิทธิ์ ผู้เข้าชมที่ไม่ได้เข้าสู่ระบบจะเห็นสไลด์ของเพลงสาธารณสมบัติในการนำเสนอได้ แต่ไม่เห็นเพลงอื่น"
+
 #. Description of the 'Text Another Number When the Primary Cannot Get Texts'
 #. (Check) field in DocType 'Cit Church'
 msgid "Tick this so that when a person's primary phone can't get texts, the text goes to their first number that can. If it's not ticked, that person gets no texts."
 msgstr "เมื่อโทรศัพท์หลักของบุคคลรับข้อความ SMS ไม่ได้ ให้ทำเครื่องหมายเพื่อส่งข้อความไปยังหมายเลขแรกที่รับได้ เมื่อไม่ได้ทำเครื่องหมาย บุคคลนั้นจะไม่ได้รับข้อความ SMS"
 
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Tick this so the site can send email through this account. The server settings then show on the <b>Outgoing</b> tab.<br><br><b>Tick Enable Outgoing to continue.</b>"
+msgstr "ทำเครื่องหมายที่นี่เพื่อให้ไซต์ส่งอีเมลผ่านบัญชีนี้ได้ การตั้งค่าเซิร์ฟเวอร์จะแสดงในแท็บ<b>ขาออก</b><br><br><b>ทำเครื่องหมายเปิดใช้งานขาออกเพื่อดำเนินการต่อ</b>"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Tick this to allow Room Bookings for the room. If a room isn't bookable, bookings are refused."
+msgstr "ทำเครื่องหมายที่นี่เพื่ออนุญาตการจองห้องนี้ หากห้องจองไม่ได้ การจองจะถูกปฏิเสธ"
+
 #. Description of the 'Keep This Church Away From AI' (Check) field in DocType
 #. 'Cit Church'
 msgid "Tick this to keep this church away from Churchit's own AI features: Brief Me, Draft Note, Explain, Draft with AI, the study helpers, action items and suggestions on new requests. They then send no record of this church or its people, and staff who work only for churches that keep away no longer see their buttons. Flow chats, the Church Office agent and AI apps that connect over MCP still work on every church with each user's own permissions, so keep MCP off in System Settings while a church keeps away from AI."
 msgstr "ทำเครื่องหมายเพื่อให้คริสตจักรนี้อยู่ห่างจากฟีเจอร์ AI ของ Churchit เอง ได้แก่ สรุปให้ฟัง ร่างบันทึก อธิบาย ร่างด้วย AI ตัวช่วยศึกษา รายการสิ่งที่ต้องทำ และคำแนะนำเกี่ยวกับคำขอใหม่ ฟีเจอร์เหล่านั้นจะไม่ส่งระเบียนของคริสตจักรนี้หรือบุคคลของคริสตจักรนี้ และเจ้าหน้าที่ที่ทำงานให้เฉพาะคริสตจักรที่อยู่ห่างจะไม่เห็นปุ่มของฟีเจอร์เหล่านี้อีก การแชต Flow ตัวแทนสำนักงานคริสตจักร และแอป AI ที่เชื่อมต่อผ่าน MCP ยังใช้ได้กับทุกคริสตจักรตามสิทธิ์ของผู้ใช้แต่ละคน ดังนั้นโปรดปิด MCP ในการตั้งค่าระบบขณะที่คริสตจักรอยู่ห่างจาก AI"
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "Tick this to let people book this asset in a Room Booking, with or without a room."
+msgstr "ทำเครื่องหมายที่นี่เพื่อให้คนจองทรัพย์สินนี้ในการจองห้องได้ ไม่ว่าจะจองห้องด้วยหรือไม่"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Tick this to let the public /give webpage collect gifts toward this fund. Funds left unchecked stay internal-only."
+msgstr "ทำเครื่องหมายที่นี่เพื่อให้หน้าเว็บ /give สาธารณะรับการถวายเข้ากองทุนนี้ กองทุนที่ไม่ได้ทำเครื่องหมายจะใช้ภายในเท่านั้น"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "Tick this to send a booking that clashes to the approvers as a Conflict. A clash with a blocked time is always refused."
+msgstr "ทำเครื่องหมายที่นี่เพื่อส่งการจองที่ชนให้ผู้อนุมัติเป็นสถานะชนกัน การชนกับเวลาที่ถูกบล็อกจะถูกปฏิเสธเสมอ"
+
+#. Description of a step in the Form Tour 'Fund'
+msgid "Tick this to start new donations and expense types with this fund. Only one fund can be the default for this church."
+msgstr "ทำเครื่องหมายที่นี่เพื่อให้การถวายและประเภทค่าใช้จ่ายใหม่เริ่มต้นด้วยกองทุนนี้ แต่ละคริสตจักรมีกองทุนค่าเริ่มต้นได้เพียงกองทุนเดียว"
 
 #. Description of the 'Needs Background Check' (Check) field in DocType 'Cit
 #. Group'
@@ -26698,6 +27932,10 @@ msgstr "ทำเครื่องหมายเพื่อให้งาน
 msgid "Tick {0} to turn AI on."
 msgstr "ทำเครื่องหมาย {0} เพื่อเปิด AI"
 
+#. Description of a step in the Form Tour 'Event Sign-Up'
+msgid "Ticked, this adds a Signed-Up row to the Event's own attendance table. Unticking it takes the row back out. Attendance is never kept in two places."
+msgstr "เมื่อทำเครื่องหมาย จะเพิ่มแถว Signed-Up ในตารางการเข้าร่วมของกิจกรรมเอง เมื่อยกเลิกเครื่องหมาย แถวนั้นจะถูกนำออก ข้อมูลการเข้าร่วมจึงไม่ถูกเก็บไว้สองที่"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Ticking <b>Share With Church</b> doesn't publish a letter, and no web page shows letters. It only puts the letter on the <b>Letters To Be Shared</b> report (in the sidebar and on the workspace), which lists the letters still waiting to be shared. Once you've shared one, fill in its <b>Shared Date</b> and it leaves the report. Private letters are never on it. <b>Missionary Letters</b> and <b>Person Letters</b> (in the Letters folder) list every letter."
 msgstr "การทำเครื่องหมาย <b>แบ่งปันกับคริสตจักร</b> ไม่ได้เผยแพร่จดหมาย และไม่มีหน้าเว็บใดแสดงจดหมาย เป็นเพียงการนำจดหมายไปไว้ในรายงาน <b>จดหมายที่รอแบ่งปัน</b> (ในแถบด้านข้างและบนพื้นที่ทำงาน) ซึ่งเป็นรายการจดหมายที่ยังรอการแบ่งปัน เมื่อแบ่งปันแล้ว ให้กรอก <b>วันที่แบ่งปัน</b> แล้วจดหมายจะออกจากรายงาน จดหมายส่วนตัวจะไม่อยู่ในรายงานนี้ <b>จดหมายมิชชันนารี</b> และ <b>จดหมายจากบุคคล</b> (ในโฟลเดอร์จดหมาย) แสดงจดหมายทั้งหมด"
@@ -26706,6 +27944,18 @@ msgstr "การทำเครื่องหมาย <b>แบ่งปั�
 #. Phone Type'
 msgid "Ticks Texts on a new number of this type, or on a number changed to it. Untick it for types such as a landline."
 msgstr "ทำเครื่องหมายรับ SMS ที่หมายเลขใหม่ของประเภทนี้ หรือหมายเลขที่เปลี่ยนเป็นประเภทนี้ ยกเลิกเครื่องหมายสำหรับประเภทเช่นโทรศัพท์บ้านแบบมีสาย"
+
+#. Description of a step in the Form Tour 'Collection'
+msgid "Tie the collection to an Event (e.g. Sunday service) to roll giving up by event in the giving and attendance reports."
+msgstr "ผูกรอบรับถวายกับกิจกรรม (เช่น การนมัสการวันอาทิตย์) เพื่อสรุปการถวายตามกิจกรรมในรายงานการถวายและการเข้าร่วม"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Tie the room to a Location so bookings and assets roll up by building or campus."
+msgstr "ผูกห้องกับสถานที่เพื่อให้การจองและทรัพย์สินสรุปรวมตามอาคารหรือวิทยาเขต"
+
+#. Title of a step in the Form Tour 'Ministry'
+msgid "Tie to a Group"
+msgstr "ผูกกับกลุ่ม"
 
 msgid "Time"
 msgstr "เวลา"
@@ -26731,6 +27981,14 @@ msgstr "จำนวนครั้งที่รับใช้ (90 วัน)
 
 msgid "Times Used"
 msgstr "จำนวนครั้งที่ใช้"
+
+#. Title of a step in the Form Tour 'Church Manager'
+msgid "Timezone"
+msgstr "เขตเวลา"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Timing"
+msgstr "ช่วงเวลา"
 
 #. Label of the title (Data) field in DocType 'Cit Bulletin'
 #. Label of the title (Data) field in DocType 'Cit Bulletin Prayer Request'
@@ -26978,6 +28236,10 @@ msgstr "เพื่อเริ่มใหม่ ให้คลิกลบ�
 msgid "To the Pastor and Congregation:"
 msgstr "เรียน ศิษยาภิบาลและคริสตจักร:"
 
+#. Description of a step in the Form Tour 'Church AI Settings'
+msgid "To turn AI on, tick this and the acknowledgment that shows below it, then save. On a site with many churches, only a System Manager or a Church Manager of every church can turn it on. Turning AI off closes MCP, but connected apps keep their tokens until you revoke them."
+msgstr "หากต้องการเปิด AI ให้ทำเครื่องหมายที่นี่และที่การรับทราบซึ่งแสดงด้านล่าง แล้วบันทึก ในไซต์ที่มีหลายคริสตจักร มีเพียงผู้จัดการระบบหรือผู้จัดการคริสตจักรของทุกคริสตจักรเท่านั้นที่เปิดได้ การปิด AI จะปิด MCP แต่แอปที่เชื่อมต่อแล้วจะยังถือโทเคนไว้จนกว่าคุณจะเพิกถอน"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "To turn AI on:"
 msgstr "เพื่อเปิด AI:"
@@ -27008,6 +28270,10 @@ msgstr "หัวข้อ"
 msgid "Topic Type"
 msgstr "ประเภทหัวข้อ"
 
+#. Title of a step in the Form Tour 'Prayer'
+msgid "Topics"
+msgstr "หัวข้ออธิษฐาน"
+
 #. Label of the total (Currency) field in DocType 'Cit Collection Fund Total'
 #. Label of the total (Currency) field in DocType 'Cit Collection Payment Type
 #. Total'
@@ -27036,6 +28302,10 @@ msgstr "การสนับสนุนรวม"
 #. Collection'
 msgid "Totals"
 msgstr "รวมทั้งหมด"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Track Attendance"
+msgstr "ติดตามการเข้าร่วม"
 
 #. Description of the Onboarding Step 'Prayer Requests'
 msgid "Track the prayer requests of your congregation. Managers can create them, users can submit them, and guests can submit anonymous prayer requests."
@@ -27148,6 +28418,10 @@ msgstr "เปิดหลายคริสตจักรหรือไม่
 msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
 msgstr "เปิดการเตือนแต่ละอย่างและตั้งจำนวนวันที่นี่ ไม่ใช่ในการแจ้งเตือน การบันทึกที่นี่จะแทนที่การเปลี่ยนแปลงใดๆ ที่ทำกับการเตือนเหล่านี้ในการแจ้งเตือน"
 
+#. Description of a step in the Form Tour 'Church Event'
+msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."
+msgstr "เปิดเพื่อให้กิจกรรมนี้เกิดซ้ำตามกำหนด จากนั้นความถี่การเกิดซ้ำ เกิดซ้ำทุก ช่องวันต่างๆ เกิดซ้ำจนถึง และสร้างล่วงหน้ากี่สัปดาห์ จะควบคุมว่าจะสร้างครั้งใดบ้าง"
+
 #. Label of the acknowledged_on (Datetime) field in DocType 'Cit AI Settings'
 msgid "Turned On"
 msgstr "เปิดเมื่อ"
@@ -27193,6 +28467,10 @@ msgstr "การเปิดหลายคริสตจักรเปลี
 #. Description of a DocType
 msgid "Turns one shipped website page on or off."
 msgstr "เปิดหรือปิดหน้าเว็บไซต์ที่มีมาให้หนึ่งหน้า"
+
+#. Description of a step in the Form Tour 'Giving Settings'
+msgid "Turns the giving form on the public /give webpage on or off. When it's off, visitors see an 'unavailable' notice instead. Online giving needs the Payments app, so it's off until a System Manager installs it."
+msgstr "เปิดหรือปิดแบบฟอร์มถวายบนหน้าเว็บ /give สาธารณะ เมื่อปิด ผู้เข้าชมจะเห็นข้อความว่า 'ไม่พร้อมให้บริการ' แทน การถวายออนไลน์ต้องใช้แอป Payments จึงปิดอยู่จนกว่าผู้จัดการระบบจะติดตั้ง"
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
@@ -27251,6 +28529,10 @@ msgstr "พิมพ์ข้ออ้างอิง เช่น John 3:16-18"
 msgid "Type of Attendance"
 msgstr "ประเภทของการเข้าร่วม"
 
+#. Title of a step in the Form Tour 'Background Check'
+msgid "Type of Check"
+msgstr "ประเภทของการตรวจ"
+
 #. Label of the type (Data) field in DocType 'Cit Event Type'
 msgid "Type of Event"
 msgstr "ประเภทของกิจกรรม"
@@ -27259,8 +28541,16 @@ msgstr "ประเภทของกิจกรรม"
 msgid "Type of Payment"
 msgstr "ประเภทการชำระเงิน"
 
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Type of Visit"
+msgstr "ประเภทการเยี่ยม"
+
 msgid "Type the first letter of each word"
 msgstr "พิมพ์ตัวอักษรแรกของแต่ละคำ"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "Type the passages this belief rests on, such as Romans 3:23; Ephesians 2:8-9. They show beneath the statement on the website."
+msgstr "พิมพ์ข้อพระคัมภีร์ที่ความเชื่อนี้ตั้งอยู่ เช่น Romans 3:23; Ephesians 2:8-9 ข้อเหล่านี้จะแสดงใต้ถ้อยแถลงบนเว็บไซต์"
 
 msgid "Type the reference of the passage."
 msgstr "พิมพ์ข้ออ้างอิงของตอนพระคัมภีร์"
@@ -27324,6 +28614,10 @@ msgstr "ไม่รู้จักหนังสือในไฟล์ข้
 #. Response'
 msgid "Unpaid"
 msgstr "ยังไม่ได้ชำระ"
+
+#. Description of a step in the Form Tour 'Belief'
+msgid "Unpublished beliefs stay internal. Tick to show this on the public Beliefs webpage."
+msgstr "ความเชื่อที่ยังไม่เผยแพร่จะใช้ภายในเท่านั้น ทำเครื่องหมายเพื่อแสดงบนหน้าเว็บความเชื่อสาธารณะ"
 
 msgid "Unschedule"
 msgstr "ยกเลิกการตั้งเวลา"
@@ -27473,6 +28767,10 @@ msgstr "คำขออธิษฐานเร่งด่วน"
 msgid "Urgent prayer request open"
 msgstr "มีคำขออธิษฐานเร่งด่วนที่ยังเปิดอยู่"
 
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Urgent requests are surfaced at the top of prayer lists and notifications."
+msgstr "คำขอเร่งด่วนจะแสดงไว้บนสุดของรายการอธิษฐานและการแจ้งเตือน"
+
 msgid "Use"
 msgstr "ใช้"
 
@@ -27487,10 +28785,22 @@ msgstr "ใช้ AI ใน Churchit"
 msgid "Use Category"
 msgstr "ใช้หมวดหมู่"
 
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use IMAP"
+msgstr "ใช้ IMAP"
+
 #. Description of the 'Cards' (Section Break) field in DocType 'Cit Contact
 #. Verification'
 msgid "Use Print to print the cards. When one comes back, click Record Returned Card or Scan Card."
 msgstr "พิมพ์การ์ดด้วย พิมพ์ เมื่อการ์ดส่งคืน ให้คลิก บันทึกการ์ดที่ส่งคืน หรือ สแกนการ์ด"
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use SSL"
+msgstr "ใช้ SSL"
+
+#. Title of a step in the Form Tour 'Email Domain Setup'
+msgid "Use TLS"
+msgstr "ใช้ TLS"
 
 msgid "Use This Mapping"
 msgstr "ใช้การจับคู่นี้"
@@ -27557,6 +28867,10 @@ msgstr "ใช้อันนี้ติดต่อฉัน"
 #. Group in Cit Question Set's connections
 msgid "Used By"
 msgstr "ใช้โดย"
+
+#. Description of a step in the Form Tour 'Room'
+msgid "Used to flag over-capacity bookings."
+msgstr "ใช้แจ้งเตือนการจองที่เกินความจุ"
 
 #. Label of the user (Link) field in DocType 'Cit Push Subscription'
 #. Label of the user (Link) field in DocType 'Cit Room Approver'
@@ -27668,6 +28982,10 @@ msgstr "วันที่เยี่ยม"
 msgid "Visit Type"
 msgstr "ประเภทการเยี่ยม"
 
+#. Description of a step in the Form Tour 'Visitation Log'
+msgid "Visit Type groups visits (Hospital, Home, Phone…) for pastoral-care reports.<br><br><b>Select a Visit Type to continue.</b>"
+msgstr "ประเภทการเยี่ยมจัดกลุ่มการเยี่ยม (โรงพยาบาล บ้าน โทรศัพท์…) สำหรับรายงานการดูแลด้านอภิบาล<br><br><b>เลือกประเภทการเยี่ยมเพื่อดำเนินการต่อ</b>"
+
 #. Label of a Sidebar Item
 msgid "Visit Types"
 msgstr "ประเภทการเยี่ยม"
@@ -27738,6 +29056,10 @@ msgstr "การมาเยี่ยม"
 #. Option for the 'Kind' (Select) field in DocType 'Cit Event Check-In'
 msgid "Volunteer"
 msgstr "อาสาสมัคร"
+
+#. Title of a step in the Form Tour 'Church Event'
+msgid "Volunteer Sign-Ups"
+msgstr "การลงชื่อเป็นอาสาสมัคร"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Volunteers who can't come can ask someone else to take their place. On the Serving page, or on the page the request email opens, they click <b>Ask someone else</b> and choose a person. The list shows only people in that position who are free then."
@@ -28016,6 +29338,18 @@ msgstr "ทำได้ดีมาก! คุณตั้งค่าคริ�
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers can read it. AI never changes the request; a person decides."
 msgstr "สิ่งที่ AI เสนอสำหรับคำขออธิษฐานหรือคำขอการดูแลใหม่: ประเภท ความเร่งด่วน ข้อสังเกตที่พบ และสำหรับคำขออธิษฐาน ถ้อยคำสำหรับทั้งคริสตจักร เฉพาะการดูแลด้านอภิบาลของคริสตจักร ผู้จัดการคริสตจักร และผู้จัดการระบบเท่านั้นที่อ่านได้ AI ไม่เคยเปลี่ยนคำขอ: คนเป็นผู้ตัดสิน"
 
+#. Title of a step in the Form Tour 'Care Request'
+msgid "What Is Needed"
+msgstr "ต้องการอะไร"
+
+#. Title of a step in the Form Tour 'Church AI Settings'
+msgid "What No Switch Stops"
+msgstr "สิ่งที่สวิตช์ใดก็หยุดไม่ได้"
+
+#. Title of a step in the Form Tour 'Event Sign-Up'
+msgid "What They Are Bringing"
+msgstr "สิ่งที่จะนำมา"
+
 #. Description of a DocType
 msgid "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up."
 msgstr "สิ่งที่แขกกรอกในฟอร์มการ์ดแนะนำตัว Churchit หาหรือเพิ่มบุคคลและเริ่มการติดตามของเขา"
@@ -28045,6 +29379,10 @@ msgstr "ใช้เพื่ออะไร"
 #. 'Cit People Settings'
 msgid "What people added from now on share until they change it. People already on file keep their own choice."
 msgstr "สิ่งที่บุคคลที่เพิ่มต่อจากนี้แบ่งปันจนกว่าเขาจะเปลี่ยน บุคคลที่มีอยู่ในระบบแล้วเก็บตัวเลือกของตนไว้"
+
+#. Description of a step in the Form Tour 'Church Email'
+msgid "What people see in their inbox, so keep it short and clear.<br><br><b>Enter a Subject to continue.</b>"
+msgstr "นี่คือสิ่งที่ผู้รับเห็นในกล่องจดหมาย จึงควรสั้นและชัดเจน<br><br><b>ใส่หัวข้อเพื่อดำเนินการต่อ</b>"
 
 msgid "What should happen, step by step?"
 msgstr "ควรเกิดอะไรขึ้นทีละขั้นตอน?"
@@ -28207,6 +29545,18 @@ msgstr "เมื่อเปิด AI รายงานส่วนใหญ�
 msgid "When AI is turned on, you can open a pair and click <b>View</b>, then <b>Explain Match</b>, to read in a few sentences why the two may be one person and which value of each field to keep. AI never merges people."
 msgstr "เมื่อเปิด AI <b>ดู</b> แล้ว <b>อธิบายการจับคู่</b> ในคู่หนึ่งจะอธิบายในไม่กี่ประโยคว่าทำไมสองบุคคลอาจเป็นคนเดียวกัน และควรเก็บค่าไหนของแต่ละฟิลด์ AI ไม่เคยรวมบุคคล"
 
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "When It Ends"
+msgstr "สิ้นสุดเมื่อใด"
+
+#. Title of a step in the Form Tour 'Care Assignment'
+msgid "When It Starts"
+msgstr "เริ่มเมื่อใด"
+
+#. Title of a step in the Form Tour 'Collection'
+msgid "When It Was Received"
+msgstr "ได้รับเมื่อใด"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "When a System Manager approves a member's Personal Data Deletion Request, Churchit removes the data in the same way."
 msgstr "เมื่อ ผู้จัดการระบบ อนุมัติคำขอลบข้อมูลส่วนบุคคลของสมาชิก Churchit จะลบข้อมูลด้วยวิธีเดียวกัน"
@@ -28309,6 +29659,14 @@ msgstr "เมื่อการเป็นสมาชิกเปลี่ย
 #. Description of the 'Status Changed On' (Date) field in DocType 'Cit Person'
 msgid "When the Status last changed, from the record's history."
 msgstr "เมื่อสถานะเปลี่ยนล่าสุด จากประวัติของระเบียน"
+
+#. Description of a step in the Form Tour 'Room Booking'
+msgid "When the booking ends. It is required."
+msgstr "เวลาที่การจองสิ้นสุด จำเป็นต้องกรอก"
+
+#. Description of a step in the Form Tour 'Church Asset'
+msgid "When the church obtained the asset. Useful for depreciation and insurance records."
+msgstr "วันที่คริสตจักรได้ทรัพย์สินมา มีประโยชน์สำหรับการคิดค่าเสื่อมและบันทึกประกันภัย"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "When the gateway confirms a payment, Churchit checks what the gateway charged against the Online Donation:"
@@ -28440,6 +29798,18 @@ msgstr "เมื่อคริสตจักรของคุณย้าย
 msgid "When:"
 msgstr "เมื่อไร:"
 
+#. Title of a step in the Form Tour 'Contact Us Settings'
+msgid "Where Enquiries Go"
+msgstr "ข้อความติดต่อส่งไปที่ใด"
+
+#. Title of a step in the Form Tour 'Room'
+msgid "Where It Is"
+msgstr "อยู่ที่ใด"
+
+#. Title of a step in the Form Tour 'Church Asset'
+msgid "Where It Lives"
+msgstr "เก็บไว้ที่ใด"
+
 #. Description of a DocType
 msgid "Where a missionary stands with the church: Active, Pending, Inactive, or a status the church adds. Inactive missionaries are left out of the Church Directory and the bulletin's Missionary of the Week."
 msgstr "สถานะของมิชชันนารีกับคริสตจักร: ใช้งาน รอดำเนินการ ไม่ใช้งาน หรือสถานะที่คริสตจักรเพิ่ม มิชชันนารีที่ไม่ใช้งานจะไม่อยู่ในทำเนียบคริสตจักรและมิชชันนารีประจำสัปดาห์ในสูจิบัตร"
@@ -28511,6 +29881,10 @@ msgstr "ขณะที่ AI เปิดอยู่และไม่มี�
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "ขณะที่ AI เปิดอยู่ Churchit เตือนคุณ แต่ยังบันทึกตัวกระตุ้น เมื่อตัวกระตุ้นเฝ้าดูระเบียนที่แขกหรือสมาชิกเขียน ได้แก่ คำขอความช่วยเหลือทางการเงิน คำขอการดูแล ความคิดเห็น การสื่อสาร การ์ดแนะนำตัว การตอบฟอร์ม การลงชื่อกิจกรรม ไฟล์กลุ่ม คำขอเข้าร่วมกลุ่ม การมอบหมายทีมพันธกิจ การบล็อกทีมพันธกิจ การบริจาคออนไลน์ บุคคล การอธิษฐาน คำขออธิษฐาน หรือการจองห้อง ข้อความของระเบียนเหล่านี้อาจมีคำสั่งสำหรับ AI"
 
+#. Description of a step in the Form Tour 'Bulletin Settings'
+msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
+msgstr "เมื่อปิดไว้ สูจิบัตรที่แสดงมิชชันนารีซึ่งทำเครื่องหมายว่าข้อมูลอ่อนไหวจะบันทึกไม่ได้ แทนที่จะตัดส่วนนั้นออกไปเงียบๆ"
+
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
 msgid "While this is off, AI apps cannot connect and Churchit's AI features stay off."
@@ -28533,11 +29907,35 @@ msgstr "ใครเห็นได้"
 msgid "Who Can Use It"
 msgstr "ใครใช้ได้"
 
+#. Title of a step in the Form Tour 'Bulletin Settings'
+msgid "Who Is Celebrated"
+msgstr "ใครที่จะได้รับการเฉลิมฉลอง"
+
+#. Title of a step in the Form Tour 'Event Sign-Up'
+msgid "Who Is Signing Up"
+msgstr "ใครเป็นผู้ลงชื่อ"
+
 #. Label of the section_break_household (Section Break) field in DocType 'Cit
 #. Connection Card'
 #. Label of a field in the connection-card Web Form
 msgid "Who Is With You?"
 msgstr "ใครมากับคุณ?"
+
+#. Title of a step in the Form Tour 'Prayer Request'
+msgid "Who It Is For"
+msgstr "อธิษฐานเพื่อใคร"
+
+#. Title of a step in the Form Tour 'Prayer'
+msgid "Who Prayed"
+msgstr "ใครอธิษฐาน"
+
+#. Title of a step in the Form Tour 'Visitation Log'
+msgid "Who Visited"
+msgstr "ใครไปเยี่ยม"
+
+#. Title of a step in the Form Tour 'Expense'
+msgid "Who Was Paid"
+msgstr "จ่ายให้ใคร"
 
 #. Label of the present (Data) field in DocType 'Cit Discipline Step'
 msgid "Who Was There"
@@ -28561,6 +29959,10 @@ msgstr "ใครจากครัวเรือนของคุณจะม
 #. Line'
 msgid "Who gave, which differs from the statement recipient on a household statement."
 msgstr "ผู้ที่ถวาย ซึ่งต่างจากผู้รับใบสรุปในใบสรุปของครัวเรือน"
+
+#. Description of a step in the Form Tour 'Church Email'
+msgid "Who gets it. Active People is everyone whose Status is Active. Active Members is only those whose Membership is Member. Group sends it to the members of one Group, Smart List to the people on a saved list, and Chosen People to the people you pick. People who have died, and anyone who doesn't allow the Purpose, are always left out."
+msgstr "ใครจะได้รับ บุคคลที่ยังร่วมอยู่ คือทุกคนที่มีสถานะใช้งาน สมาชิกที่ยังร่วมอยู่ คือเฉพาะผู้ที่มีค่าการเป็นสมาชิกเป็น “สมาชิก” กลุ่ม จะส่งถึงสมาชิกของกลุ่มเดียว รายชื่ออัจฉริยะ ส่งถึงคนในรายชื่อที่บันทึกไว้ และบุคคลที่เลือก ส่งถึงคนที่คุณเลือก ผู้ที่เสียชีวิตแล้วและผู้ที่ไม่อนุญาตตามวัตถุประสงค์นั้นจะถูกตัดออกเสมอ"
 
 #. Description of the 'Assign To' (Link) field in DocType 'Cit Follow-up Step'
 msgid "Who gets the card's to-do at this step. They must be able to see the workflow's church. If you leave it empty, nobody is told when a card reaches this step."
@@ -28591,6 +29993,10 @@ msgstr "ระเบียนนี้เกี่ยวกับใคร เ�
 #. Person'
 msgid "Who to call in an emergency, for someone with no household adult in Churchit, such as a visiting child."
 msgstr "ใครที่ควรโทรหาในกรณีฉุกเฉิน สำหรับผู้ที่ไม่มีผู้ใหญ่ในครัวเรือนใน Churchit เช่น เด็กที่มาเยี่ยม"
+
+#. Description of a step in the Form Tour 'Meeting Minutes'
+msgid "Who was present. Record them here rather than in the minutes text, so attendance can be checked without anyone reading the minutes."
+msgstr "ใครเข้าร่วมบ้าง บันทึกไว้ที่นี่แทนการเขียนในข้อความรายงานการประชุม เพื่อให้ตรวจการเข้าร่วมได้โดยไม่ต้องมีใครอ่านรายงาน"
 
 #. Option for the 'Visibility' (Select) field in DocType 'Cit Prayer Request'
 #. Option in a Select field in the prayer-request-anonymous Web Form
@@ -28781,6 +30187,10 @@ msgstr "เขียนข้อความก่อนส่ง"
 
 msgid "Write the request."
 msgstr "โปรดเขียนคำขอ"
+
+#. Description of a step in the Form Tour 'Prayer Request'
+msgid "Write what to pray for. It's required, except for the Unspoken and Salvation types."
+msgstr "เขียนสิ่งที่ต้องการให้อธิษฐาน จำเป็นต้องกรอก ยกเว้นประเภท Unspoken และ Salvation"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Write your bank transfer, standing order or mail details in <b>Other Ways to Give</b> on the Messages tab of <b>Giving Settings</b>. The Give page shows this text below the form. If online giving is off, the page shows only this text and a note that online giving isn't available. Enter these gifts in a collection as usual."
@@ -29074,6 +30484,10 @@ msgstr "คุณเพิ่มหมายเหตุในหมวดหม
 msgid "You may not read {0}."
 msgstr "คุณอ่าน {0} ไม่ได้"
 
+#. Description of a step in the Form Tour 'Church Manager'
+msgid "You may want to update the timezone if it doesn't match what you would expect."
+msgstr "คุณอาจต้องอัปเดตเขตเวลา หากไม่ตรงกับที่คุณคาดไว้"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "You must fill in <b>Gift ID</b>, <b>Date</b>, <b>Amount</b>, <b>Fund</b> and <b>Payment Type</b>."
 msgstr "คุณต้องกรอก <b>รหัสเงินถวาย</b> <b>วันที่</b> <b>จำนวนเงิน</b> <b>กองทุน</b> และ <b>ประเภทการชำระเงิน</b>"
@@ -29278,6 +30692,10 @@ msgstr "บัญชีของคุณไม่ได้เชื่อมโ
 msgid "Your login is not linked to anyone in the church directory. Please ask the church office."
 msgstr "บัญชีของคุณไม่ได้เชื่อมกับบุคคลใดในทำเนียบคริสตจักร โปรดสอบถามสำนักงานคริสตจักร"
 
+#. Description of a step in the Form Tour 'Website Settings'
+msgid "Your logo, shown at the left of the website menu. A transparent PNG works best. The menu sets its own height for the logo."
+msgstr "โลโก้ของคุณ แสดงที่ด้านซ้ายของเมนูเว็บไซต์ PNG พื้นหลังโปร่งใสใช้ได้ดีที่สุด เมนูกำหนดความสูงของโลโก้เอง"
+
 msgid "Your message"
 msgstr "ข้อความของคุณ"
 
@@ -29301,6 +30719,10 @@ msgstr "สิ่งที่ต้องทำที่ยังเปิดอ
 msgid "Your own"
 msgstr "ของคุณเอง"
 
+#. Description of a step in the Form Tour 'About Us Settings'
+msgid "Your pastors, elders and staff, each with a photo and a short bio. These rows are typed here rather than pulled from Person records, so a leader's page entry is yours to word."
+msgstr "ศิษยาภิบาล ผู้ปกครอง และเจ้าหน้าที่ของคุณ แต่ละคนมีรูปและประวัติสั้นๆ แถวเหล่านี้พิมพ์ไว้ที่นี่ ไม่ได้ดึงจากระเบียนบุคคล คุณจึงกำหนดถ้อยคำแนะนำผู้นำบนหน้าได้เอง"
+
 #. Success message of the Module Onboarding 'People'
 msgid "Your people, families, and groups are taking shape."
 msgstr "บุคคล ครอบครัว และกลุ่มของคุณกำลังเป็นรูปเป็นร่าง"
@@ -29321,6 +30743,10 @@ msgstr "บันทึกคำสัญญาถวายของคุณแ
 #. Success message of the Module Onboarding 'Prayers'
 msgid "Your prayer ministry is ready."
 msgstr "พันธกิจการอธิษฐานของคุณพร้อมแล้ว"
+
+#. Description of a step in the Form Tour 'Email Account Setup'
+msgid "Your provider's outgoing (SMTP) server, e.g. <code>smtp.gmail.com</code>. Picking a <b>Service</b> fills this in. Otherwise, search your provider's help pages for \"SMTP settings\", or look in the settings of an email app that already sends from this address. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for."
+msgstr "เซิร์ฟเวอร์ขาออก (SMTP) ของผู้ให้บริการ เช่น <code>smtp.gmail.com</code> การเลือก<b>บริการ</b>จะกรอกให้ ไม่เช่นนั้นให้ค้นหา \"SMTP settings\" ในหน้าช่วยเหลือของผู้ให้บริการ หรือดูในการตั้งค่าของแอปอีเมลที่ส่งจากที่อยู่นี้อยู่แล้ว <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">การตั้งค่าเซิร์ฟเวอร์ที่ต้องขอจากผู้ให้บริการอีเมล</a> บอกว่าต้องขออะไรบ้าง"
 
 msgid "Your registration was not saved. Please check the form and try again."
 msgstr "ไม่ได้บันทึกการลงชื่อเข้าร่วมของคุณ โปรดตรวจสอบฟอร์มแล้วลองอีกครั้ง"
