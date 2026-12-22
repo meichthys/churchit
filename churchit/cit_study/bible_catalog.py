@@ -30,8 +30,6 @@ CATALOG_FIELDS = (
 )
 # The translations at the top of the list, in this order, and the abbreviation that churches know each one by.
 LISTED_FIRST = {"eng_kjv": "KJV", "BSB": "BSB"}
-# The one that the setup wizard marks as recommended, and ticks at the start when setup is in English.
-RECOMMENDED = "eng_kjv"
 CATALOG_ERRORS = (requests.RequestException, KeyError, TypeError, ValueError)
 
 
@@ -60,7 +58,6 @@ def download_catalog() -> list[dict]:
 		{field: entry.get(field) for field in CATALOG_FIELDS} for entry in response.json()["translations"]
 	]
 	for entry in entries:
-		entry["recommended"] = entry["id"] == RECOMMENDED
 		entry["shortName"] = LISTED_FIRST.get(entry["id"], entry["shortName"])
 	return sorted(entries, key=get_sort_key)
 

@@ -7,7 +7,7 @@ A Care Request records that someone needs practical help: meals after a surgery,
 
 <picture>
   <source srcset="../../churchit/public/manual/people/care-requests-dark.webp" media="(prefers-color-scheme: dark)">
-  <img src="../../churchit/public/manual/people/care-requests-light.webp" alt="The Care Board, with one request in each of Requested, Triaged and In Progress">
+  <img src="../../churchit/public/manual/people/care-requests-light.webp" alt="The Care Board, with requests in Requested, Triaged and In Progress">
 </picture>
 
 Church Pastoral Care and Church Manager users handle care requests, and Church Staff can add and read them.
