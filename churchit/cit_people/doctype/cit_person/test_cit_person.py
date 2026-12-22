@@ -22,12 +22,14 @@ from churchit.cit_people.doctype.cit_person.cit_person import SOURCE_IMPORT
 from churchit.cit_people.imports.test_imports import ImportCase
 from churchit.cit_people.merge import merge_people
 from churchit.cit_people.privacy import anonymize_person
+from churchit.cit_people.test_household import link_user, make_household, set_adult_age
 from churchit.cit_people.test_merge import email, phone
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
 	make_person,
 	make_primary_contact,
+	make_restriction,
 	make_two_churches,
 	set_private_people,
 )
@@ -469,6 +471,44 @@ class TestPerson(FrappeTestCase):
 				),
 				f"{link.link_doctype}.{link.link_fieldname}",
 			)
+
+
+class TestInvitingARestrictedChild(RollbackEachTest):
+	def test_a_child_with_a_pickup_restriction_is_not_invited_until_it_ends(self):
+		email = "_test_restricted_invitee@example.com"
+		child = make_person("_Test Invited", "Child", emails=[{"email_address": email, "is_primary": 1}])
+		restriction = make_restriction(child.name, None, restricted_name="_Test Stranger")
+		with (
+			patch("churchit.cit_people.doctype.cit_person.cit_person.get_email_problem", return_value=None),
+			patch("frappe.core.doctype.user.user.User.send_welcome_mail_to_user"),
+		):
+			with self.assertRaisesRegex(frappe.ValidationError, "active Pickup Restriction"):
+				child.invite_to_portal()
+			self.assertFalse(frappe.db.exists("User", email))
+
+			restriction.db_set("valid_until", add_days(nowdate(), -1))
+			child.invite_to_portal()
+		self.assertEqual(frappe.db.get_value("Cit Person", child.name, "user"), email)
+
+	def test_a_parent_invites_nobody_and_learns_of_no_restriction(self):
+		set_adult_age(18)
+		_family, father, _mother, son, _grandmother = make_household("_Test Inviting Household")
+		father_user = link_user(father, "_test_inviting_father@example.com")
+
+		def refusal():
+			frappe.set_user(father_user)
+			try:
+				doc = frappe.get_doc("Cit Person", son)
+				self.assertTrue(doc.has_permission("write"))
+				with self.assertRaises(frappe.PermissionError) as refused:
+					doc.invite_to_portal()
+			finally:
+				frappe.set_user("Administrator")
+			return str(refused.exception)
+
+		without_restriction = refusal()
+		make_restriction(son, None, restricted_name="_Test Stranger")
+		self.assertEqual(refusal(), without_restriction)
 
 
 class TestPersonMembership(FrappeTestCase):

@@ -1506,6 +1506,10 @@ msgid "- A case never shows on the timeline of the Person form. It appears only 
 msgstr "- Случај се никада не приказује на временској линији обрасца Особа. Приказује се само на њиховој картици Конекције, особама које могу да га отворе."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A child with an active Pickup Restriction gets no login either way. Someone who signs in with the child's email gets a Visitor of their own, and you can't merge a Visitor who has a <b>Portal User</b> into the child until the restriction ends."
+msgstr "- Дете са активном забраном преузимања не добија налог ни на један од ова два начина. Ко се пријави имејлом детета, добија сопственог посетиоца, а посетиоца који има <b>Корисника портала</b> не можете да спојите са дететом док се забрана не заврши."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A date can't be in the future, and a death or wedding can't be before the birth. A person can have only one Birth and one Death event. The Birth, Death and Wedding types can't be renamed or deleted, because Churchit fills in fields from them."
 msgstr "- Датум не може бити у будућности, а смрт или венчање не могу бити пре рођења. Особа има једну прекретницу Рођење и једну прекретницу Смрт. Врсте Рођење, Смрт и Венчање не могу се преименовати нити обрисати, јер Churchit из њих попуњава поља."
 
@@ -25945,6 +25949,10 @@ msgstr "Провере које група захтева, као што је О
 msgid "The checks this position needs, such as Criminal Background and Child Safety Training. Each one must be cleared and current on the day of the event. Leave this blank to accept any cleared check."
 msgstr "Провере које ова позиција захтева, као што су Кривична евиденција и Обука за безбедност деце. Свака мора бити прошла и важећа на дан окупљања. Оставите празно да се прихвати свака прошла провера."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The child gets no new login either: you can't invite the child to the portal, and a login with the same email isn't linked to the child at sign-in. A login the child already has keeps working, so clear <b>Portal User</b> on the child if the restricted person could use it."
+msgstr "Дете не добија ни нови налог: не можете да га позовете на портал, а налог са истим имејлом се при пријави не повезује са дететом. Налог који дете већ има и даље ради, зато испразните поље <b>Корисник портала</b> код детета ако би ограничена особа могла да га користи."
+
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "Дете које ограничена особа не сме да преузме."
@@ -30453,6 +30461,9 @@ msgstr "Да уклоните особе и породице које је до�
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Члан не може два пута додати исти одломак у истом преводу. <b>Уклони</b> скида одломак и његов напредак са листе, и одломак који је доделио управник."
 
+msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
+msgstr "Не можете да позовете на портал дете са активном забраном преузимања, јер би ограничена особа могла да прочита позивницу."
+
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "Не можете да пошаљете линк за податке о детету са активном забраном преузимања, јер би ограничена особа могла да га отвори. Уместо тога измените податке на овом обрасцу."
 
@@ -30912,6 +30923,9 @@ msgstr "ВИ апликација"
 #, python-brace-format
 msgid "and {0} more"
 msgstr "и још {0}"
+
+msgid "another person"
+msgstr "друга особа"
 
 msgid "another sign-up"
 msgstr "друга пријава"
@@ -31479,6 +31493,9 @@ msgstr "Приказано група: {0}"
 #, python-brace-format
 msgid "{0} has already started."
 msgstr "{0} је већ почело."
+
+msgid "{0} has an active Pickup Restriction, and the restricted person might use the login of {1}. Clear Portal User on {1} before you merge."
+msgstr "{0} има активну забрану преузимања, а ограничена особа би могла да користи налог који има {1}. Испразните поље Корисник портала код особе {1} пре спајања."
 
 #, python-brace-format
 msgid "{0} has died. Make sure that this {1} is correct."

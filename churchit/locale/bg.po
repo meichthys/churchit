@@ -1506,6 +1506,10 @@ msgid "- A case never shows on the timeline of the Person form. It appears only 
 msgstr "- Случай никога не се показва в хронологията на формуляра на Лицето. Показва се само в раздела Връзки на лицето, за хората, които могат да го отварят."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A child with an active Pickup Restriction gets no login either way. Someone who signs in with the child's email gets a Visitor of their own, and you can't merge a Visitor who has a <b>Portal User</b> into the child until the restriction ends."
+msgstr "- Дете с активно ограничение за взимане не получава вход по нито един от двата начина. Който влезе с имейла на детето, получава собствен запис на посетител, а посетител с <b>Потребител на портала</b> не може да се обедини с детето, докато ограничението не изтече."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A date can't be in the future, and a death or wedding can't be before the birth. A person can have only one Birth and one Death event. The Birth, Death and Wedding types can't be renamed or deleted, because Churchit fills in fields from them."
 msgstr "- Дата не може да е в бъдещето, а смърт или сватба не могат да са преди раждането. Лицето има едно събитие Раждане и едно Смърт. Видовете Раждане, Смърт и Сватба не могат да се преименуват или изтриват, защото Churchit попълва полета от тях."
 
@@ -25945,6 +25949,10 @@ msgstr "Проверките, от които групата има нужда, 
 msgid "The checks this position needs, such as Criminal Background and Child Safety Training. Each one must be cleared and current on the day of the event. Leave this blank to accept any cleared check."
 msgstr "Проверките, от които тази позиция има нужда, като Криминално досие и Обучение за защита на децата. Всяка трябва да е разрешена и текуща в деня на мероприятието. Оставете празно, за да се приеме всяка разрешена проверка."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The child gets no new login either: you can't invite the child to the portal, and a login with the same email isn't linked to the child at sign-in. A login the child already has keeps working, so clear <b>Portal User</b> on the child if the restricted person could use it."
+msgstr "Детето не получава и нов вход: не можете да го поканите в портала, а вход със същия имейл не се свързва с детето при влизане. Вход, който детето вече има, продължава да работи, затова изчистете <b>Потребител на портала</b> при детето, ако лицето с ограничение може да го използва."
+
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "Детето, което лицето с ограничение не може да взема."
@@ -30453,6 +30461,9 @@ msgstr "За да премахнете лицата и семействата, �
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Членът не може да добави един и същ пасаж в един и същ превод два пъти. <b>Премахване</b> маха пасаж и напредъка му от списъка, също и пасаж, който е възложил администратор."
 
+msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
+msgstr "Не можете да поканите в портала дете с активно ограничение за взимане, защото лицето с ограничение може да прочете поканата."
+
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "Не можете да изпратите връзка за данните, когато детето има активно ограничение за взимане, защото лицето с ограничение може да я отвори. Вместо това променете данните в този формуляр."
 
@@ -30912,6 +30923,9 @@ msgstr "приложение с ИИ"
 #, python-brace-format
 msgid "and {0} more"
 msgstr "и още {0}"
+
+msgid "another person"
+msgstr "друго лице"
 
 msgid "another sign-up"
 msgstr "друго записване"
@@ -31479,6 +31493,9 @@ msgstr "Показани са {0} групи"
 #, python-brace-format
 msgid "{0} has already started."
 msgstr "{0} вече е започнало."
+
+msgid "{0} has an active Pickup Restriction, and the restricted person might use the login of {1}. Clear Portal User on {1} before you merge."
+msgstr "{0} има активно ограничение за взимане и лицето с ограничение може да използва входа на {1}. Изчистете „Потребител на портала“ при {1}, преди да обедините."
 
 #, python-brace-format
 msgid "{0} has died. Make sure that this {1} is correct."

@@ -13,6 +13,8 @@ Members need a login to use the member portal. There are two ways to get one:
 
 - **First sign-in**: when your church lets people sign up on the website, or a System Manager adds a Website User, Churchit connects the new login to a Person at its first sign-in. It looks in the login's church for one living person with the same primary email (not a Shared From row) and no login.
 
+- A child with an active [Pickup Restriction](family.md#pickup-restrictions) gets no login either way. Someone who signs in with the child's email gets a Visitor of their own, and you can't merge a Visitor who has a **Portal User** into the child until the restriction ends.
+
 If there's no match, Churchit adds the person as a Visitor with the Source Portal, who shares nothing in the directory. If several people match, it connects nobody and lists them under Possible Duplicates, where you can merge them, or you can set the **Portal User** on the right person. Staff logins are never connected this way.
 
 ## My Household

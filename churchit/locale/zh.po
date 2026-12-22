@@ -1506,6 +1506,10 @@ msgid "- A case never shows on the timeline of the Person form. It appears only 
 msgstr "- 个案从不显示在人员表单的时间线上。它只显示在该人员的“关联”标签页上，且只有可以打开它的人才能看到。"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A child with an active Pickup Restriction gets no login either way. Someone who signs in with the child's email gets a Visitor of their own, and you can't merge a Visitor who has a <b>Portal User</b> into the child until the restriction ends."
+msgstr "- 有活跃接送限制的孩子不会通过这两种方式中的任何一种得到登录帐号。使用孩子的邮箱登录的人会得到自己的来访者记录，在限制结束之前，您不能把设有<b>门户用户</b>的来访者与该孩子合并。"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A date can't be in the future, and a death or wedding can't be before the birth. A person can have only one Birth and one Death event. The Birth, Death and Wedding types can't be renamed or deleted, because Churchit fills in fields from them."
 msgstr "- 日期不能是将来的日期，去世或结婚不能早于出生。一个人只有一条出生事件和一条去世事件。出生、去世和结婚类型不能重命名或删除，因为 Churchit 会根据它们填写字段。"
 
@@ -25945,6 +25949,10 @@ msgstr "小组所需的审查，例如儿童安全培训。每项审查都必须
 msgid "The checks this position needs, such as Criminal Background and Child Safety Training. Each one must be cleared and current on the day of the event. Leave this blank to accept any cleared check."
 msgstr "此岗位需要的审查，例如犯罪背景和儿童安全培训。每项审查在聚会当天都必须已通过且有效。留空则接受任何已通过的审查。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The child gets no new login either: you can't invite the child to the portal, and a login with the same email isn't linked to the child at sign-in. A login the child already has keeps working, so clear <b>Portal User</b> on the child if the restricted person could use it."
+msgstr "该孩子也不会得到新的登录帐号：您不能邀请该孩子加入门户，使用相同邮箱的登录帐号在登录时也不会关联到该孩子。孩子已有的登录帐号仍可使用，因此如果受限制人员可能使用该帐号，请清空该孩子的<b>门户用户</b>。"
+
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "受限制人员不得接走的孩子。"
@@ -30453,6 +30461,9 @@ msgstr "要删除某次导入添加的人员和家庭（例如导入时列有误
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "会友不能把同一译本的同一段经文添加两次。<b>移除</b>会把一段经文及其进度从列表中移走，包括管理员分配的经文。"
 
+msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
+msgstr "孩子有活跃的接送限制时，您不能邀请该孩子加入门户，因为受限制人员可能会读到邀请。"
+
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "孩子有活跃的接送限制时，您不能发送该孩子的资料链接，因为受限制人员可能会打开该链接。请改为在此表单上修改资料。"
 
@@ -30912,6 +30923,9 @@ msgstr "某个AI应用"
 #, python-brace-format
 msgid "and {0} more"
 msgstr "另有 {0} 个"
+
+msgid "another person"
+msgstr "其他人员"
 
 msgid "another sign-up"
 msgstr "另一个报名"
@@ -31479,6 +31493,9 @@ msgstr "显示{0}个小组"
 #, python-brace-format
 msgid "{0} has already started."
 msgstr "{0}已经开始。"
+
+msgid "{0} has an active Pickup Restriction, and the restricted person might use the login of {1}. Clear Portal User on {1} before you merge."
+msgstr "{0}有活跃的接送限制，受限制人员可能会使用{1}的登录帐号。合并之前，请清空{1}的门户用户。"
 
 #, python-brace-format
 msgid "{0} has died. Make sure that this {1} is correct."
