@@ -20891,8 +20891,8 @@ msgstr "Escolha a Pessoa a que este pedido se destina, ou deixe em branco num pe
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "Escolha as cores do seu website e do portal do membro e depois guarde. Cada tema tem uma página clara e uma escura. Pré-visualizar abre a sua página inicial num tema antes de guardar."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Escolha as traduções gratuitas que a sua igreja lê, da Free Use Bible API. Recomendamos a KJV. Cada uma descarrega o seu texto na primeira vez que alguém a ler. Adicione mais, ou uma tradução para a qual a sua igreja tem licença, mais tarde em Tradução da Bíblia."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Escolha as traduções gratuitas que a sua igreja lê, da Free Use Bible API. Cada uma descarrega o seu texto na primeira vez que alguém a ler. Adicione mais, ou uma tradução para a qual a sua igreja tem licença, mais tarde em Tradução da Bíblia."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21924,9 +21924,6 @@ msgstr "Tipo de destinatário"
 #. Email'
 msgid "Recipients"
 msgstr "Destinatários"
-
-msgid "Recommended"
-msgstr "Recomendada"
 
 msgid "Recommended DocType Removed"
 msgstr "DocType recomendado removido"
@@ -25316,6 +25313,10 @@ msgstr "O Contacto principal do agregado familiar passa a Contacto principal da 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Os cartões Candidatos a inatividade e Visitantes pela primeira vez no espaço de trabalho Pessoas contam as pessoas destas listas na sua igreja."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "A King James Version (KJV) e a Berean Standard Bible (BSB) estão no topo da lista, e a KJV já está assinalada se configurar o Churchit em inglês."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
@@ -28781,10 +28782,6 @@ msgstr "Não temos nenhum. Escreva o seu aqui:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "Temos a sua inscrição. Fica reservada para si até ser aprovada ou paga."
-
-#. Paragraph text in the Manual: Study Workspace
-msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
-msgstr "Recomendamos a King James Version (KJV). A KJV e a Berean Standard Bible (BSB) estão no topo da lista, e a KJV já está assinalada se configurar o Churchit em inglês."
 
 #, python-brace-format
 msgid "We text {0}."

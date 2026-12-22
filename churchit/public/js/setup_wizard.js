@@ -113,7 +113,7 @@ frappe.setup.on("before_load", function () {
 				fieldtype: "MultiSelectList",
 				placeholder: __("Search by name or language"),
 				description: __(
-					"Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation.",
+					"Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation.",
 				),
 			},
 			{
@@ -242,14 +242,14 @@ function setup_bible_translation_picker(slide) {
 	// Each pick becomes a record, so ticking the whole list at once is no help.
 	picker.$wrapper.find(".select-all-options").remove();
 
-	// A church that sets up in English starts with the recommended translation ticked.
+	// A church that sets up in English starts with the KJV ticked.
 	if (/^English/.test(frappe.wizard.values.language || "English")) {
 		picker.set_options().then(() => {
-			const recommended = picker._options.find(
-				(option) => option.recommended,
+			const is_listed = picker._options.some(
+				(option) => option.value === "eng_kjv",
 			);
-			if (recommended && !picker.get_value().length)
-				picker.set_value([recommended.value]);
+			if (is_listed && !picker.get_value().length)
+				picker.set_value(["eng_kjv"]);
 		});
 	}
 }
@@ -270,11 +270,6 @@ function get_translation_option(entry) {
 		label: frappe.utils.escape_html(
 			`${entry.name} (${entry.shortName || entry.id})`,
 		),
-		description: frappe.utils.escape_html(
-			entry.recommended
-				? `${__("Recommended")}: ${description}`
-				: description,
-		),
-		recommended: entry.recommended,
+		description: frappe.utils.escape_html(description),
 	};
 }

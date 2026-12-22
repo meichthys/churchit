@@ -20891,8 +20891,8 @@ msgstr "Chagua Mtu ambaye hitaji hili ni kwa ajili yake, au acha wazi kwa hitaji
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "Chagua rangi za tovuti yako na lango la washirika, kisha hifadhi. Kila mandhari ina ukurasa mwangavu na ukurasa wa giza. Onyesho la kukagua hufungua ukurasa wako wa mwanzo katika mandhari kabla ya kuhifadhi."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Chagua tafsiri za bure ambazo kanisa lako husoma, kutoka Free Use Bible API. Tunapendekeza KJV. Kila moja hupakua maandishi yake mtu anapoisoma kwa mara ya kwanza. Ongeza zaidi, au tafsiri ambayo kanisa lako lina leseni yake, baadaye katika Tafsiri ya Biblia."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Chagua tafsiri za bure ambazo kanisa lako husoma, kutoka Free Use Bible API. Kila moja hupakua maandishi yake mtu anapoisoma kwa mara ya kwanza. Ongeza zaidi, au tafsiri ambayo kanisa lako lina leseni yake, baadaye katika Tafsiri ya Biblia."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21924,9 +21924,6 @@ msgstr "Aina ya mpokeaji"
 #. Email'
 msgid "Recipients"
 msgstr "Wapokeaji"
-
-msgid "Recommended"
-msgstr "Inapendekezwa"
 
 msgid "Recommended DocType Removed"
 msgstr "DocType inayopendekezwa imeondolewa"
@@ -25316,6 +25313,10 @@ msgstr "Mtu mkuu wa mawasiliano wa kaya anakuwa Mtu mkuu wa mawasiliano wa famil
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Kadi za Huenda si amilifu na Wageni wa mara ya kwanza kwenye eneo la kazi la Watu zinahesabu watu walio kwenye orodha hizi katika kanisa lako."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV) na Berean Standard Bible (BSB) ziko juu ya orodha, na KJV tayari imewekewa tiki ukisanidi Churchit kwa Kiingereza."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
@@ -28781,10 +28782,6 @@ msgstr "Hatuna. Andika yako hapa:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "Tumepokea usajili wako. Nafasi yako imehifadhiwa hadi usajili uidhinishwe au ulipiwe."
-
-#. Paragraph text in the Manual: Study Workspace
-msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
-msgstr "Tunapendekeza King James Version (KJV). KJV na Berean Standard Bible (BSB) ziko juu ya orodha, na KJV tayari imewekewa tiki ukisanidi Churchit kwa Kiingereza."
 
 #, python-brace-format
 msgid "We text {0}."

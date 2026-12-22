@@ -20891,8 +20891,8 @@ msgstr "选择此事项所代祷的人员，一般性事项可留空。若要为
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "选择网站和会友门户的颜色，然后保存。每个主题都有浅色和深色页面。“预览”会在保存前用某个主题打开您的主页。"
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "从 Free Use Bible API 中选择您的教会阅读的免费译本。我们推荐 KJV。每个译本会在有人第一次阅读时下载其经文。以后可以在圣经译本中添加更多译本，或您的教会获得授权的译本。"
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "从 Free Use Bible API 中选择您的教会阅读的免费译本。每个译本会在有人第一次阅读时下载其经文。以后可以在圣经译本中添加更多译本，或您的教会获得授权的译本。"
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21924,9 +21924,6 @@ msgstr "受助人类型"
 #. Email'
 msgid "Recipients"
 msgstr "收件人"
-
-msgid "Recommended"
-msgstr "推荐"
 
 msgid "Recommended DocType Removed"
 msgstr "已移除推荐的单据类型"
@@ -25316,6 +25313,10 @@ msgstr "家庭主要联系人成为该家庭的主要联系人。标记为孩子
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "人员工作区上的“可能不活跃的人员”和“首次来访者”卡片统计您教会中在这些列表上的人数。"
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV) 和 Berean Standard Bible (BSB) 都在列表顶部；如果您用英语设置 Churchit，KJV 已经勾选。"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
@@ -28781,10 +28782,6 @@ msgstr "我们还没有您的记录。请在此填写："
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "我们已收到您的报名。在获批准或付款之前，会为您保留。"
-
-#. Paragraph text in the Manual: Study Workspace
-msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
-msgstr "我们推荐 King James Version (KJV)。KJV 和 Berean Standard Bible (BSB) 都在列表顶部；如果您用英语设置 Churchit，KJV 已经勾选。"
 
 #, python-brace-format
 msgid "We text {0}."

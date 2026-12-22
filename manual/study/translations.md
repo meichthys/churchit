@@ -18,7 +18,7 @@ A new site has no translations. The setup wizard asks which ones your church rea
 
 - Translations that aren't free, such as the NIV or the ESV, aren't in the list. To use one, import your church's licensed copy (see below).
 
-We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English.
+The King James Version (KJV) and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English.
 
 The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click **Download Again** on it, Churchit gets the newest text and keeps that copy on your site.
 

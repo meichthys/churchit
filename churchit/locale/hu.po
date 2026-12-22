@@ -20891,8 +20891,8 @@ msgstr "Válassza ki a Személyt, akiért a kérés szól, vagy általános kér
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "Válassza ki a webhely és a tagportál színeit, majd mentse. Minden témának van világos és sötét oldala. Az Előnézet mentés előtt megnyitja a kezdőlapot az adott témában."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Válassza ki a gyülekezete által olvasott ingyenes fordításokat a Free Use Bible API-ból. A KJV fordítást ajánljuk. Mindegyik akkor tölti le a szövegét, amikor valaki először olvassa. Továbbiakat, vagy olyan fordítást, amelyre a gyülekezetnek licence van, később adhat hozzá a Bibliafordításban."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Válassza ki a gyülekezete által olvasott ingyenes fordításokat a Free Use Bible API-ból. Mindegyik akkor tölti le a szövegét, amikor valaki először olvassa. Továbbiakat, vagy olyan fordítást, amelyre a gyülekezetnek licence van, később adhat hozzá a Bibliafordításban."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21924,9 +21924,6 @@ msgstr "Címzett típusa"
 #. Email'
 msgid "Recipients"
 msgstr "Címzettek"
-
-msgid "Recommended"
-msgstr "Ajánlott"
 
 msgid "Recommended DocType Removed"
 msgstr "Ajánlott DocType eltávolítva"
@@ -25316,6 +25313,10 @@ msgstr "A Háztartás elsődleges kapcsolattartója lesz a család Elsődleges k
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "A Személyek munkaterület Inaktívvá válás jelöltjei és Először érkező látogatók kártyái a gyülekezetében az ezeken a listákon lévő személyeket számolják."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "A King James Version (KJV) és a Berean Standard Bible (BSB) a lista elején van, és a KJV már be van jelölve, ha a Churchitet angolul állítja be."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
@@ -28781,10 +28782,6 @@ msgstr "Nincs. Írja ide a sajátját:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "Megkaptuk a jelentkezését. Fenntartjuk Önnek, amíg jóvá nem hagyják vagy ki nem fizetik."
-
-#. Paragraph text in the Manual: Study Workspace
-msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
-msgstr "A King James Version (KJV) fordítást ajánljuk. A KJV és a Berean Standard Bible (BSB) a lista elején van, és a KJV már be van jelölve, ha a Churchitet angolul állítja be."
 
 #, python-brace-format
 msgid "We text {0}."
