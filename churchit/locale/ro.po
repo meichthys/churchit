@@ -2815,6 +2815,10 @@ msgstr "1. În Rock, deschideți <b>Tools</b>, apoi <b>Reports</b>, și adăuga�
 msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
 msgstr "1. În lista Situații ale darurilor, faceți clic pe <b>Trimite situațiile prin e-mail</b>.<br>2. Introduceți aceeași Dată de început și aceeași Dată de sfârșit și faceți clic pe <b>E-mail</b>."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "1. In the People sidebar, open the Setup folder, then <b>Connected Sites</b>, and open the site.<br>2. Check <b>App</b>, <b>App Address</b> and <b>Asked By</b>. If you don't know the app or its address, click <b>Refuse</b>.<br>3. In <b>Churches</b>, remove any church that shouldn't get people from this app. <b>Cards a Day</b> is the most cards the app can send in one day.<br>4. Click <b>Approve</b>."
+msgstr "1. În bara laterală Persoane, deschideți dosarul Configurare, apoi <b>Site-uri conectate</b>, și deschideți site-ul.<br>2. Verificați <b>Aplicație</b>, <b>Adresa aplicației</b> și <b>Cerut de</b>. Dacă nu cunoașteți aplicația sau adresa ei, faceți clic pe <b>Refuză</b>.<br>3. În <b>Biserici</b>, eliminați orice biserică ce nu trebuie să primească persoane de la această aplicație. <b>Fișe pe zi</b> este numărul maxim de fișe pe care aplicația le poate trimite într-o zi.<br>4. Faceți clic pe <b>Aprobă</b>."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
 msgstr "1. În folderul Configurare din bara laterală, faceți clic pe <b>Importuri de date</b>, apoi pe <b>Adaugă import de date</b>. Setați <b>Tip de document</b> la <b>Import de daruri</b> și păstrați <b>Inserează înregistrări noi</b>."
@@ -3637,6 +3641,10 @@ msgstr "<b>Alegeți un gateway.</b> Churchit funcționează cu Stripe și PayPal
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<b>Churches in the EU or the UK.</b> Church records can show religious belief, which the law gives extra protection. Sign the provider's DPA before you send personal data, and ask your data protection adviser whether you need a data protection impact assessment (DPIA) first."
 msgstr "<b>Biserici din UE sau din Marea Britanie.</b> Înregistrările bisericii pot arăta convingeri religioase, pe care legea le protejează cu grijă suplimentară. Semnați DPA-ul furnizorului înainte de a trimite date personale și întrebați consilierul dumneavoastră pentru protecția datelor dacă aveți nevoie mai întâi de o evaluare a impactului asupra protecției datelor (DPIA)."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<b>Connected Site Members</b> lists the members who linked their account to an app. To end one member's link, delete their row. When a member's login is turned off, or their Person is set to Inactive or marked as deceased, the app drops the link by itself, usually within a day."
+msgstr "<b>Membrii site-ului conectat</b> arată membrii care și-au legat contul de o aplicație. Pentru a încheia legătura unui membru, ștergeți rândul lui. Când autentificarea unui membru este dezactivată, sau Persoana lui este trecută ca Inactiv sau marcată ca decedată, aplicația elimină singură legătura, de obicei într-o zi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<b>Contact Details</b> (all on at first)<br>- <b>Phone Numbers</b> and <b>Emails</b>: each family's primary phone and email, from the family's Household Phone and Email. If a member's own primary phone or email is different, it's shown under their name.<br>- <b>Addresses</b>: each family's primary address. If a member's own primary address is different, it's shown under their name."
@@ -4494,6 +4502,10 @@ msgstr "<span class=\"h2\">🔔Notificări</span>"
 msgid "<span class=\"h2\">🔖Bible References</span>"
 msgstr "<span class=\"h2\">🔖Referințe biblice</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h2\">🔗Connected Sites</span>"
+msgstr "<span class=\"h2\">🔗Site-uri conectate</span>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h2\">🔗Send records to other systems</span>"
 msgstr "<span class=\"h2\">🔗Trimiteți înregistrări către alte sisteme</span>"
@@ -4727,6 +4739,10 @@ msgstr "<span class=\"h3\">Aprobare</span>"
 msgid "<span class=\"h3\">Approve a request for the prayer list</span>"
 msgstr "<span class=\"h3\">Aprobați o cerere pentru lista de rugăciune</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Approve a site</span>"
+msgstr "<span class=\"h3\">Aprobarea unui site</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Arrangements and chord charts</span>"
 msgstr "<span class=\"h3\">Aranjamente și foi de acorduri</span>"
@@ -4810,6 +4826,10 @@ msgstr "<span class=\"h3\">Link de calendar pentru voluntari</span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">Capacitatea și lista de așteptare</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
+msgstr "<span class=\"h3\">Fișe de la EvangelizeIT</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
@@ -5170,6 +5190,10 @@ msgstr "<span class=\"h3\">Card QR de membru</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Member directory</span>"
 msgstr "<span class=\"h3\">Agenda membrilor</span>"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Members who linked their account</span>"
+msgstr "<span class=\"h3\">Membrii care și-au legat contul</span>"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Membership and Status</span>"
@@ -5575,6 +5599,10 @@ msgstr "<span class=\"h3\">Stare și cine poate citi procesul-verbal</span>"
 msgid "<span class=\"h3\">Status</span>"
 msgstr "<span class=\"h3\">Stare</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Stop a site</span>"
+msgstr "<span class=\"h3\">Oprirea unui site</span>"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Study with AI</span>"
 msgstr "<span class=\"h3\">Studiați cu ajutorul IA</span>"
@@ -5839,6 +5867,10 @@ msgstr "<span class=\"h4\"><b>Site web</b></span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
 msgstr "<span class=\"manual-callout manual-callout-caution\">După check-out sau preluare</span><br>După ce o persoană a făcut check-out sau a fost preluată, rămâne doar butonul de reimprimare, iar check-in-ul nu mai poate fi anulat sau șters. Anularea sau ștergerea unui check-in elimină rândul Check-in efectuat din prezența întâlnirii."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">An app that asks for All</span><br>A real connection never asks for <b>All</b>. If the Allow screen says <b>All</b>, click <b>Deny</b>."
+msgstr "<span class=\"manual-callout manual-callout-caution\">O aplicație care cere Toate</span><br>O conectare adevărată nu cere niciodată <b>Toate</b>. Dacă ecranul Allow arată <b>Toate</b>, faceți clic pe <b>Respinge</b>."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -6218,6 +6250,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Exemplu</span><br>Bis
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your church used Planning Center. You export the people as a CSV file, make a Data Import with the type Planning Center Import, and upload the file. The preview asks you to map the Name Prefix \"Mr.\" to Mr. After the import, 350 people and 140 families are in Churchit, and Possible Duplicates lists 4 pairs to check."
 msgstr "<span class=\"manual-callout manual-callout-note\">Exemplu</span><br>Biserica dumneavoastră a folosit Planning Center. Exportați persoanele ca fișier CSV, creați un Import de date cu tipul Import Planning Center și încărcați fișierul. Previzualizarea vă cere să asociați Prefixul de nume „Mr.” cu dl. După import, în Churchit sunt 350 de persoane și 140 de familii, iar Posibile duplicate listează 4 perechi de verificat."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with EvangelizeIT, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens EvangelizeIT and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
+msgstr "<span class=\"manual-callout manual-callout-note\">Exemplu</span><br>Membrii bisericii dumneavoastră împărtășesc Evanghelia cu EvangelizeIT, care rulează la <code>evangelize.example.org</code>. Ruth, Administrator al bisericii, deschide EvangelizeIT și conectează site-ul bisericii dumneavoastră. Churchit întreabă dacă să permită acest lucru, ea face clic pe <b>Allow</b>, iar site-ul este aprobat. Când un prieten al unui membru cere o vizită, membrul ia primul legătura, apoi fișa prietenului apare în <b>Fișe de legătură</b>."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-tip\">Find a gift from its payment</span><br>To find a gift from its payment record, type the reference in the <b>Transaction Reference</b> filter of the Online Donations list."
 msgstr "<span class=\"manual-callout manual-callout-tip\">Găsiți un dar după plata lui</span><br>Pentru a găsi un dar după înregistrarea plății lui, introduceți referința în filtrul <b>Referință tranzacție</b> din lista Donații online."
@@ -6339,6 +6375,9 @@ msgstr "O Cerere de îngrijire înregistrează faptul că cineva are nevoie de a
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A Church Email sends one message to many people at once, by email or by text message. Each person gets their own copy, so no one sees the other addresses or numbers, and Churchit leaves out anyone who asked not to get this kind of message."
 msgstr "Un E-mail al bisericii trimite un mesaj deodată mai multor persoane, prin e-mail sau mesaj SMS. Fiecare persoană primește propria copie, așa că nimeni nu vede celelalte adrese sau numere. Churchit omite persoanele care au cerut să nu primească acest fel de mesaj."
+
+msgid "A Church Manager has not approved this app yet."
+msgstr "Un Administrator al bisericii nu a aprobat încă această aplicație."
 
 msgid "A Church Manager sends this message."
 msgstr "Un Administrator al bisericii trimite acest mesaj."
@@ -6686,6 +6725,14 @@ msgstr "O înregistrare confidențială a consilierii cu o singură persoană. D
 msgid "A connected AI app can see and change everything that its user can see and change. A hosted AI app sends everything it reads to the company that runs it."
 msgstr "O aplicație IA conectată poate vedea și modifica tot ce poate vedea și modifica utilizatorul ei. O aplicație IA găzduită trimite tot ce citește companiei care o operează."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "A connected site is an app on another website, such as EvangelizeIT, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
+msgstr "Un site conectat este o aplicație de pe alt site web, cum ar fi EvangelizeIT, căreia biserica dumneavoastră i-a dat acces. După ce o aprobați, aplicația poate trimite bisericii persoanele care au cerut să fie contactate, iar fiecare sosește ca o Fișă de legătură."
+
+#, python-brace-format
+msgid "A connected site that is {0} cannot change to {1}."
+msgstr "Un site conectat cu starea {0} nu poate trece la {1}."
+
 msgid "A consent cannot be changed. If the person changes their mind, record it again."
 msgstr "Un consimțământ nu poate fi schimbat. Dacă persoana se răzgândește, înregistrați-l din nou."
 
@@ -6882,6 +6929,10 @@ msgstr "Un transfer de membru către sau dinspre această biserică (scrisoare d
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A member who allows notifications on a shared device takes that device over from the person before them. After that, the page shows a Push switch for each purpose, which stays off until the member turns it on."
 msgstr "Un membru care permite notificările pe un dispozitiv partajat preia acel dispozitiv de la persoana dinaintea lui. După aceea, pagina arată un comutator Push pentru fiecare scop, dezactivat până când membrul îl activează."
+
+#. Description of a DocType
+msgid "A member who connected their account to an app on another website. Delete the row to end the link."
+msgstr "Un membru care și-a conectat contul la o aplicație de pe alt site web. Ștergeți rândul pentru a încheia legătura."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "A members-only page is a page of the website that only your church's members can read. Use it for news and papers that are for the church family rather than the public: the agenda of a members' meeting, the annual report or budget, church policies, a newsletter, or how to get into the building."
@@ -7146,6 +7197,10 @@ msgstr "O întâlnire recurentă își dă limitele fiecărei apariții. Nu pute
 #. Description of a DocType
 msgid "A relationship to a person in another household, such as a grandparent."
 msgstr "O relație cu o persoană din altă gospodărie, de exemplu un bunic."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. If you have a Connection Card Interest with the same name, the card gets that interest, so a workflow can start on it. The ones without a match, and the friend's address, go in <b>Anything Else?</b>."
+msgstr "Un răspuns spune unul sau mai multe dintre acestea: Mi-am pus încrederea în Hristos, Am o întrebare, Vă rog să vă rugați pentru mine, Vă rog să mă vizitați. Dacă aveți un Interes din fișa de legătură cu același nume, fișa primește acel interes, astfel încât un flux de urmărire să poată porni de la el. Cele fără potrivire și adresa prietenului merg în <b>Altceva?</b>."
 
 #. Description of a DocType
 msgid "A request for financial help for a person or family."
@@ -7952,6 +8007,10 @@ msgstr "Adresa nu a putut fi localizată pe hartă."
 msgid "Address to place the map pin on. Kept apart from the mailing Addresses."
 msgstr "Adresa la care se pune pinul pe hartă. Este separată de adresele poștale."
 
+#, python-brace-format
+msgid "Address: {0}"
+msgstr "Adresă: {0}"
+
 #. Label of the addresses (Table) field in DocType 'Cit Missionary'
 #. Label of the addresses (Table) field in DocType 'Cit Missionary Agency'
 #. Label of the show_addresses (Check) field in DocType 'Cit Contact
@@ -8104,6 +8163,13 @@ msgstr "Instrucțiunile agentului numesc deja ghidul Churchit."
 
 msgid "Agent Instructions now name the Churchit guide."
 msgstr "Instrucțiunile agentului numesc acum ghidul Churchit."
+
+#. Label of the consented_at (Datetime) field in DocType 'Cit Connection Card'
+msgid "Agreed On"
+msgstr "Data consimțământului"
+
+msgid "Agreed On cannot be in the future."
+msgstr "Data consimțământului nu poate fi în viitor."
 
 #. Label of the is_alert (Check) field in DocType 'Cit Person Note'
 msgid "Alert"
@@ -8362,6 +8428,13 @@ msgstr "Un răspuns numește pe cineva care nu participă la această înscriere
 msgid "An answer to one question of a Question Set, kept on the record that asked it."
 msgstr "Un răspuns la o întrebare dintr-un Chestionar, păstrat în înregistrarea care a pus-o."
 
+msgid "An app name or a scope cannot hold < or >."
+msgstr "Numele unei aplicații sau un domeniu de acces nu poate conține < sau >."
+
+#. Description of a DocType
+msgid "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgstr "O aplicație de pe alt site web la care membrii își conectează contul de la biserică. După aprobare, trimite acestei biserici răspunsurile persoanelor care au cerut să fie contactate. O aprobă un Administrator de sistem sau un Administrator al bisericii care poate vedea toate bisericile."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
 msgstr "O aplicație pe care o conectează o persoană lucrează ca acea persoană."
@@ -8495,6 +8568,9 @@ msgstr "Anonim"
 msgid "Another address"
 msgstr "Altă adresă"
 
+msgid "Another app sent this reply."
+msgstr "Acest răspuns a fost trimis de o altă aplicație."
+
 #. Description of the 'Can Share Room' (Check) field in DocType 'Cit Room
 #. Booking'
 msgid "Another booking that can also share the room may use it at the same time."
@@ -8573,6 +8649,10 @@ msgstr "Orice utilizator din birou, inclusiv voluntarii, se poate autentifica î
 msgid "Any kind of church gathering, from regular services to one-off events."
 msgstr "Orice fel de adunare a bisericii. Aceasta include serviciile obișnuite, precum și întâlnirile unice."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Any member with a login can ask to connect an app, but only a System Manager, or a Church Manager who can see every church, can approve one. If one of them connects your church from the app, it's approved right away. If someone else does, the site waits, and the people who can approve it get a notice and an email."
+msgstr "Orice membru cu cont de autentificare poate cere conectarea unei aplicații, dar numai un Administrator de sistem sau un Administrator al bisericii care poate vedea toate bisericile o poate aproba. Dacă unul dintre ei conectează biserica din aplicație, ea este aprobată pe loc. Dacă o face altcineva, site-ul așteaptă, iar cei care îl pot aproba primesc o notificare și un e-mail."
+
 #. Description of the 'Public' (Check) field in DocType 'Cit Group'
 msgid "Anyone can join public groups."
 msgstr "Oricine poate adera la grupurile publice."
@@ -8592,6 +8672,10 @@ msgstr "Orice ar trebui să știe organizatorii, precum alergii sau o sosire tâ
 #. Label of the section_app (Section Break) field in DocType 'Cit Features'
 msgid "App"
 msgstr "Aplicație"
+
+#. Label of the site_host (Data) field in DocType 'Cit Connected Site'
+msgid "App Address"
+msgstr "Adresa aplicației"
 
 msgid "App Name, As the App Gave It"
 msgstr "Numele aplicației, așa cum l-a dat aplicația"
@@ -8619,6 +8703,10 @@ msgstr "Aprobă"
 
 msgid "Approve this booking and deny the requests it clashes with?"
 msgstr "Aprobați această rezervare și respingeți cererile cu care se suprapune?"
+
+#, python-brace-format
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
+msgstr "Aprobați {0}? Aplicația va putea apoi să trimită răspunsuri bisericilor din listă, până la {1} pe zi. Va putea vedea și dacă un membru conectat are 18 ani sau mai mult, biserica membrului și bisericile ale căror răspunsuri le poate vedea membrul."
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
@@ -8656,6 +8744,11 @@ msgstr "Aplicații"
 
 msgid "Apps open to every desk user"
 msgstr "Aplicații deschise tuturor utilizatorilor din birou"
+
+#. Description of the 'Take Connections from Apps on Other Sites' (Check) field
+#. in DocType 'Cit People Settings'
+msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
+msgstr "Aplicații precum EvangelizeIT, de pe alt site web, pot cere să se conecteze. Un Administrator de sistem sau un Administrator al bisericii care poate vedea toate bisericile le aprobă pe fiecare. Când opțiunea este oprită, aplicațiile nu se pot conecta și nu pot trimite răspunsuri, dar Churchit retrage în continuare un răspuns pe care un prieten îl retrage."
 
 #, python-brace-format
 msgid "Apps that registered before this update may be open to every desk user. Check the AI Access panel in {0} before you open MCP."
@@ -8773,6 +8866,10 @@ msgstr "Cerere de aderare"
 
 msgid "Ask to use a room of the church."
 msgstr "Cereți să folosiți o sală a bisericii."
+
+#. Label of the requested_by (Link) field in DocType 'Cit Connected Site'
+msgid "Asked By"
+msgstr "Cerut de"
 
 #. Description of the 'Questions' (Table) field in DocType 'Cit Question Set'
 msgid "Asked in this order. To ask different people different questions, make a second Question Set."
@@ -9389,6 +9486,11 @@ msgstr "Zile de naștere și aniversări"
 msgid "Blank Back Cover"
 msgstr "Verso gol al copertei"
 
+#. Description of the 'Agreed On' (Datetime) field in DocType 'Cit Connection
+#. Card'
+msgid "Blank is the time Churchit processes the card."
+msgstr "Dacă e gol, este ora la care Churchit procesează fișa."
+
 #, python-brace-format
 msgid "Blank {0}"
 msgstr "Spațiu liber {0}"
@@ -9750,6 +9852,10 @@ msgstr "Citirea cardului"
 #. Group in Cit Follow-up Workflow's connections
 msgid "Cards"
 msgstr "Fișe"
+
+#. Label of the cards_per_day (Int) field in DocType 'Cit Connected Site'
+msgid "Cards a Day"
+msgstr "Fișe pe zi"
 
 msgid "Cards have come back already, so what the cards show cannot change. Make a new Contact Verification instead."
 msgstr "Fișe s-au întors deja, deci ce arată fișele nu se mai poate schimba. Creați în schimb o nouă Verificare a datelor de contact."
@@ -10770,6 +10876,14 @@ msgstr "Churchit livrează aceste liste. Deschideți-le din folderele barei late
 msgid "Churchit did not refuse this request."
 msgstr "Churchit nu a refuzat această cerere."
 
+#, python-brace-format
+msgid "Churchit does not know the consent method {0}."
+msgstr "Churchit nu cunoaște modul de consimțământ {0}."
+
+#, python-brace-format
+msgid "Churchit does not know the reply kind {0}."
+msgstr "Churchit nu cunoaște tipul de răspuns {0}."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit nu verifică o etichetă: este declarația dumneavoastră, iar formularul arată cine a setat-o și când. Setați-o în formularul Model Flow din birou (deschideți fiecare model din panoul Acces IA). Setați eticheta și pentru modelul de încorporare, deoarece acesta primește textul fiecărei surse de cunoștințe."
@@ -10876,6 +10990,9 @@ msgstr "Churchit arată diapozitivele unei <a href=\"/desk/manual%3A-study\">Pre
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit începe cu tipuri de întâlniri precum Serviciul de duminică dimineață, Întâlnirea de rugăciune, Cina Domnului, Botez și Întâlnire de grup. Puteți adăuga altele la <b>Tipuri de întâlniri</b> în folderul Configurare."
+
+msgid "Churchit takes a contact only from someone who is 18 or older."
+msgstr "Churchit primește un contact numai de la cineva care are 18 ani sau mai mult."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit a dezactivat accesul IA (MCP) pe acest site"
@@ -11063,6 +11180,18 @@ msgstr "Consimțământ pentru comunicare"
 #. Name of a DocType
 msgid "Cit Communication Purpose"
 msgstr "Scop al comunicării"
+
+#. Name of a DocType
+msgid "Cit Connected Site"
+msgstr "Site conectat"
+
+#. Name of a DocType
+msgid "Cit Connected Site Church"
+msgstr "Biserică a site-ului conectat"
+
+#. Name of a DocType
+msgid "Cit Connected Site Member"
+msgstr "Membru al site-ului conectat"
 
 #. Name of a DocType
 msgid "Cit Connection Card"
@@ -11693,6 +11822,10 @@ msgstr "Faceți clic pe <b>Imprimă buletinul</b>. Buletinul se deschide într-o
 msgid "Click <b>Room Bookings</b> in the sidebar to open the calendar of bookings by month, week or day. Click a booking to open it. Denied and Cancelled bookings don't show on the calendar unless you remove the Status filter. To see the bookings as a list, click <b>Calendar View</b> at the top and choose <b>List View</b>. If you have a booking's number, such as BK-0012 on a setup sheet, type it in the <b>ID</b> box of the list to find it."
 msgstr "Faceți clic pe <b>Rezervări de săli</b> în bara laterală pentru a deschide calendarul rezervărilor pe lună, săptămână sau zi. Faceți clic pe o rezervare pentru a o deschide. Calendarul nu arată rezervările Respinse și Anulate: eliminați filtrul Stare pentru a le vedea. Pentru a vedea rezervările ca listă, faceți clic pe <b>Vizualizare calendar</b> în partea de sus și alegeți <b>Vizualizare listă</b>. Pentru a găsi o rezervare după număr, de exemplu BK-0012 de pe o fișă de configurare, scrieți-l în caseta <b>ID</b> a listei."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Click <b>Stop</b>, and the app can no longer send people or see anything about your members. If a friend withdraws their reply after that, Churchit still takes it back. Click <b>Start Again</b> to let the app back in."
+msgstr "Faceți clic pe <b>Oprește</b>, iar aplicația nu va mai putea trimite persoane și nu va mai vedea nimic despre membrii dumneavoastră. Dacă un prieten își retrage răspunsul după aceea, Churchit îl retrage în continuare. Faceți clic pe <b>Pornește din nou</b> pentru a reda accesul aplicației."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Click <b>View</b>, then <b>Budget vs Actual</b>, to compare the budget with the submitted expenses of each type. It also shows what you expected to spend by today, any draft expenses still waiting, and whether each type is over or under budget."
 msgstr "Faceți clic pe <b>Vizualizează</b>, apoi pe <b>Buget față de realizat</b>, pentru a compara bugetul cu cheltuielile validate de fiecare tip. Arată și ce ați estimat că veți cheltui până astăzi, cheltuielile în stare de ciornă care așteaptă și dacă fiecare tip este peste sau sub buget."
@@ -11728,6 +11861,9 @@ msgstr "Închis"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "Închis la"
+
+msgid "Closed when the person withdrew their reply."
+msgstr "Închisă când persoana și-a retras răspunsul."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "Închis când au fost eliminate datele personale ale persoanei."
@@ -11945,6 +12081,21 @@ msgstr "Aplicații IA conectate"
 msgid "Connected On"
 msgstr "Conectată la"
 
+#. Label of the connected_site (Link) field in DocType 'Cit Connected Site
+#. Member'
+msgid "Connected Site"
+msgstr "Site conectat"
+
+#. Label of a Sidebar Item
+msgid "Connected Site Members"
+msgstr "Membrii site-ului conectat"
+
+#. Label of the connected_sites_section (Section Break) field in DocType 'Cit
+#. People Settings'
+#. Label of a Sidebar Item
+msgid "Connected Sites"
+msgstr "Site-uri conectate"
+
 #, python-brace-format
 msgid "Connected app: {0}"
 msgstr "Aplicație conectată: {0}"
@@ -11985,6 +12136,11 @@ msgstr "Stare de conexiune"
 #. Label of the connections_tab (Tab Break) field in DocType 'Cit Question Set'
 msgid "Connections"
 msgstr "Conexiuni"
+
+#. Label of the section_break_consent (Section Break) field in DocType 'Cit
+#. Connection Card'
+msgid "Consent"
+msgstr "Consimțământ"
 
 #. Label of the section_break_1 (Section Break) field in DocType 'Cit Vendor'
 #. Label of the contact_section (Section Break) field in DocType 'Cit Church'
@@ -12141,6 +12297,9 @@ msgstr "Nu s-a putut descărca {0} de la Free Use Bible API"
 
 msgid "Could not email System Managers that an AI app was connected"
 msgstr "Nu s-a putut trimite prin e-mail Administratorilor de sistem că a fost conectată o aplicație IA"
+
+msgid "Could not email the approvers of a connected site"
+msgstr "Nu s-a putut trimite e-mail celor care aprobă un site conectat"
 
 #, python-brace-format
 msgid "Could not email the registrant of {0}"
@@ -13490,6 +13649,10 @@ msgstr "Eroare"
 msgid "Established {0}"
 msgstr "Înființată în {0}"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older."
+msgstr "EvangelizeIT este o aplicație însoțitoare care îi ajută pe membri să le împărtășească prietenilor Evanghelia. Când este conectată la Churchit, îi predă bisericii dumneavoastră, ca Fișă de legătură, fiecare prieten care cere să fie contactat, în mod implicit după ce membrul care îl cunoaște a luat primul legătura. <b>Cum ați aflat despre noi?</b> începe cu \"EvangelizeIT:\" și numește pagina pe care a răspuns prietenul. <b>ID răspuns</b> leagă fișa de răspunsul din EvangelizeIT, astfel încât un răspuns nu creează niciodată două fișe. EvangelizeIT trimite numai persoane care au 18 ani sau mai mult."
+
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
 #. Label of the event_section (Section Break) field in DocType 'Cit Event
@@ -14488,6 +14651,13 @@ msgstr "Prieten"
 msgid "From"
 msgstr "De la"
 
+#. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
+msgid "From Connected Site"
+msgstr "De la site-ul conectat"
+
+msgid "From Connected Site cannot be changed."
+msgstr "De la site-ul conectat nu poate fi modificat."
+
 #. Label of the from_date (Date) field in DocType 'Cit Giving Statement'
 #. Label of the from_date (Date) field in DocType 'Cit Ministry Team Block'
 msgid "From Date"
@@ -15356,6 +15526,10 @@ msgstr "Cum"
 msgid "How Did You Hear About Us?"
 msgstr "Cum ați aflat despre noi?"
 
+#. Label of the consent_method (Select) field in DocType 'Cit Connection Card'
+msgid "How They Agreed"
+msgstr "Modul de consimțământ"
+
 #. Label of the how_heard (Data) field in DocType 'Cit Person'
 msgid "How They Heard"
 msgstr "Cum a aflat"
@@ -15376,6 +15550,11 @@ msgstr "Cât de asemănătoare sunt cele două persoane, de la 0 la 100."
 #. People Settings'
 msgid "How alike two people must be, from 0 to 100, before Churchit warns that a new person may already exist or lists them as a possible duplicate."
 msgstr "Cât de asemănătoare trebuie să fie două persoane, de la 0 la 100, înainte ca Churchit să avertizeze că o persoană nouă poate exista deja sau să le listeze ca posibil duplicat."
+
+#. Description of the 'Consent' (Section Break) field in DocType 'Cit
+#. Connection Card'
+msgid "How and when the person agreed to be contacted. Each value is set once."
+msgstr "Cum și când persoana a fost de acord să fie contactată. Fiecare valoare se stabilește o singură dată."
 
 msgid "How can we help?"
 msgstr "Cum vă putem ajuta?"
@@ -15470,11 +15649,17 @@ msgstr "Vin"
 msgid "I can't this time"
 msgstr "Nu pot de data aceasta"
 
+msgid "I have a question"
+msgstr "Am o întrebare"
+
 msgid "I have stored up your word in my heart."
 msgstr "Strâng cuvântul Tău în inima mea."
 
 msgid "I prayed"
 msgstr "M-am rugat"
+
+msgid "I trusted Christ"
+msgstr "Mi-am pus încrederea în Hristos"
 
 msgid "I was not there"
 msgstr "Nu am fost acolo"
@@ -15514,6 +15699,12 @@ msgstr "Adresa IP sau numele de gazdă al imprimantei Zebra (vedeți eticheta de
 msgid "IV"
 msgstr "IV"
 
+msgid "Ibt.Church"
+msgstr "Trimite acestei biserici răspunsurile persoanelor care au cerut să fie contactate. Dacă dumneavoastră administrați acest site al bisericii, aceasta aprobă și aplicația."
+
+msgid "Ibt.Member"
+msgstr "Vede dacă aveți 18 ani sau mai mult, biserica dumneavoastră și bisericile ale căror răspunsuri le puteți vedea. Nimic altceva din contul dumneavoastră."
+
 #. Label of the legacy_id (Data) field in DocType 'Cit Rock RMS Import'
 msgid "Id"
 msgstr "ID"
@@ -15526,9 +15717,17 @@ msgstr "Dacă meniul portalului dumneavoastră nu are <b>Rezervă o sală</b>, d
 msgid "If Churchit can't tell, for example for a nephew under 18 or a member with no birth date, it leaves the role blank for you to set by hand. It never changes a role that someone set. If you link a spouse after the family has a Primary Contact, check the spouse's role. Churchit may have set Other Adult, in which case set Adult by hand. The role also sets the person's Life Stage."
 msgstr "Dacă Churchit nu poate stabili, de exemplu pentru un nepot sub 18 ani sau un membru fără dată de naștere, lasă rolul gol: setați-l manual. Churchit nu schimbă niciodată un rol setat de cineva. Dacă legați un soț sau o soție după ce familia are un Contact principal, verificați rolul soțului sau soției: Churchit poate să fi setat Alt adult, deci setați Adult manual. Rolul setează și Etapa vieții persoanei."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
+msgstr "Dacă EvangelizeIT este pe alt site web, <b>De la site-ul conectat</b> arată care dintre ele a trimis fișa. Vedeți Site-uri conectate."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "O biserică filială care lasă necompletate <b>Denumirea legală</b>, <b>Codul fiscal</b>, <b>Traducerea biblică implicită</b> sau <b>Site-ul web</b> folosește pe cele ale bisericii părinte. Lăsați necompletate Denumirea legală și Codul fiscal la o filială când biserica principală este organizația caritabilă înregistrată care emite chitanțele. Numele, adresa și linia de contact de pe orice tipărește o filială sunt întotdeauna ale ei."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet."
+msgstr "Dacă un prieten își retrage răspunsul, Churchit retrage numai ce a dat fișa: acordul pentru Noutăți din biserică prin e-mail, prin SMS sau prin ambele. Celelalte consimțăminte ale persoanei rămân cum sunt. Churchit închide și fișele de urmărire pornite de fișă și șterge fișa dacă nu a fost încă procesată."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -15718,6 +15917,10 @@ msgstr "Pentru a pune câteva întrebări la fiecare rezervare a unei săli, de 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If your church made its own copy of the Donation Acknowledgment notification, set its Condition to doc.donations and not doc.import_batch before you submit imported collections. Otherwise each giver will get an email for each old gift."
 msgstr "Dacă biserica dumneavoastră și-a făcut propria copie a notificării Donation Acknowledgment, setați Condiția ei la doc.donations și nu la doc.import_batch înainte de a valida colectele importate. Altfel, fiecare dăruitor primește un e-mail pentru fiecare dar vechi."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "If your site has another app that the member can open, such as EvangelizeIT, the menu shows it under <b>Elsewhere</b>. If a row in the Portal Settings menu already opens that app, it shows only once, as that row."
+msgstr "Dacă site-ul dumneavoastră are o altă aplicație pe care membrul o poate deschide, cum ar fi EvangelizeIT, meniul o arată sub <b>În alte părți</b>. Dacă un rând din meniul din Setări portal deschide deja aplicația, ea apare o singură dată, ca acel rând."
 
 #. Label of the image (Attach Image) field in DocType 'Cit Church'
 #. Label of the image (Attach Image) field in DocType 'Cit Asset'
@@ -16677,6 +16880,11 @@ msgstr "Asociați această întâlnire cu alte documente ale bisericii (de ex. L
 msgid "Link to Request"
 msgstr "Link către cerere"
 
+#. Label of the linked_on (Datetime) field in DocType 'Cit Connected Site
+#. Member'
+msgid "Linked On"
+msgstr "Legat la"
+
 #. Label of the section_break_kwag (Section Break) field in DocType 'Cit Task'
 msgid "Linked Records"
 msgstr "Înregistrări legate"
@@ -17149,6 +17357,10 @@ msgstr "Date demografice ale membrilor"
 msgid "Member Directory"
 msgstr "Agenda membrilor"
 
+#. Label of the member_key (Data) field in DocType 'Cit Connected Site Member'
+msgid "Member Key"
+msgstr "Cheia membrului"
+
 #. Label of a standard navbar item
 #. Type: Route
 #. Option for the 'How' (Select) field in DocType 'Cit Communication Consent'
@@ -17227,6 +17439,10 @@ msgstr "Membrii cer o sală pe pagina <b>Rezervă o sală</b> din portalul membr
 #. Label of a Sidebar Item
 msgid "Members by Last Visit"
 msgstr "Membri după ultima vizită"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
+msgstr "Membrii își pot lega și propriul cont de aplicație. Aplicația află atunci biserica lor, dacă au 18 ani sau mai mult și fișele căror biserici le pot citi. Poate verifica și dacă fișele pe care le-a trimis au fost preluate. Nu vede nimic altceva despre persoanele din biserica dumneavoastră."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Members can ask for help on the <b>Benevolence Requests</b> page of the member portal. They click <b>Ask for help</b>, choose who the help is for, and type the amount and the need. The page lists their requests with the status of each. They can change or delete a request only while it's Pending, and they can add a comment that the care team sees."
@@ -18607,6 +18823,10 @@ msgstr "Număr trimis"
 msgid "Numbers every page except the cover."
 msgstr "Numerotează toate paginile, cu excepția copertei."
 
+#. Label of the oauth_client (Link) field in DocType 'Cit Connected Site'
+msgid "OAuth Client"
+msgstr "Client OAuth"
+
 msgid "Occurrence deleted"
 msgstr "Apariție ștearsă"
 
@@ -18683,6 +18903,11 @@ msgstr "Pe un calculator, meniul este o coloană în stânga. Pe un telefon, cin
 #. Paragraph text in the Manual: Missions Workspace
 msgid "On a new site, the setup wizard has a <b>Missionaries You Support</b> step. Each row with a name there becomes an Active missionary with its agency, country and email. The website won't show any of them until you tick <b>Publish</b> on each one. In that step, tick <b>Sensitive</b> for a missionary who serves where it's unsafe to be named."
 msgstr "Asistentul de configurare al unui site nou are un pas <b>Misionari pe care îi susțineți</b>. Fiecare rând cu un nume de acolo devine un misionar activ, cu agenția, țara și e-mailul lui. Site-ul nu arată pe niciunul până nu bifați <b>Publică</b> la fiecare. Bifați acolo <b>Sensibil</b> pentru un misionar care slujește într-un loc în care nu este sigur să fie numit."
+
+#. Description of the 'How They Agreed' (Select) field in DocType 'Cit
+#. Connection Card'
+msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
+msgstr "Pe o pagină (Formular web), pe hârtie sau spunându-i cuiva. Dacă e gol, este Formular web."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -18936,6 +19161,9 @@ msgstr "Doar utilizatorii Administrator al bisericii și Administrator de sistem
 msgid "Only Church Manager, Church People Editor and Church Check-In users can see these notes. Members can't see them on their Personal Details page."
 msgstr "Doar utilizatorii Administrator al bisericii, Editor de persoane al bisericii și Check-in al bisericii pot vedea aceste note. Membrii nu le pot vedea pe pagina lor Date personale."
 
+msgid "Only Churches and Cards a Day of a connected site can change by hand."
+msgstr "La un site conectat pot fi modificate manual numai Biserici și Fișe pe zi."
+
 #. Description of the 'Marital Status' (Link) field in DocType 'Cit Person'
 msgid "Only Married and Widowed people have a Spouse and an Anniversary. Choosing another status removes the spouse from both people, but the Wedding life event stays."
 msgstr "Doar persoanele Căsătorit și Văduv au Soț/Soție și Aniversare. O altă stare elimină soțul/soția de la ambele persoane. Evenimentul din viață Nuntă rămâne."
@@ -19013,11 +19241,17 @@ msgstr "Doar un Administrator de sistem sau un Administrator al bisericii pentru
 msgid "Only a System Manager or a Church Manager of every church can turn AI on."
 msgstr "Doar un Administrator de sistem sau un Administrator al bisericii pentru toate bisericile poate porni IA."
 
+msgid "Only a System Manager, or a Church Manager who can see every church, can do this."
+msgstr "Numai un Administrator de sistem sau un Administrator al bisericii care poate vedea toate bisericile poate face acest lucru."
+
 msgid "Only a checked out booking that is not returned can be checked in."
 msgstr "Doar o rezervare cu check-out, care nu este returnată, poate avea check-in."
 
 msgid "Only a child checked in today with this code can be released."
 msgstr "Poate fi predat doar un copil pentru care s-a făcut check-in astăzi cu acest cod."
+
+msgid "Only a connected site can use this scope."
+msgstr "Numai un site conectat poate folosi acest domeniu de acces."
 
 msgid "Only a group assignment sets the group."
 msgstr "Doar o atribuire de grup stabilește grupul."
@@ -20199,6 +20433,9 @@ msgstr "Vă rugăm să vă autentificați pentru a dărui."
 msgid "Please log in to pray."
 msgstr "Autentificați-vă pentru a vă ruga."
 
+msgid "Please pray for me"
+msgstr "Vă rog să vă rugați pentru mine"
+
 msgid "Please provide your name and email."
 msgstr "Vă rugăm să furnizați numele și adresa de e-mail."
 
@@ -20217,6 +20454,9 @@ msgstr "Vă rugăm să specificați un nume de predică"
 #, python-brace-format
 msgid "Please type <code>{0}</code> exactly to confirm."
 msgstr "Tastați exact <code>{0}</code> pentru a confirma."
+
+msgid "Please visit me"
+msgstr "Vă rog să mă vizitați"
 
 msgid "Pledge"
 msgstr "Angajament"
@@ -21239,6 +21479,9 @@ msgstr "Rambursați plata la procesatorul de plăți, apoi faceți clic pe <b>Ac
 msgid "Refunded"
 msgstr "Rambursat"
 
+msgid "Refuse"
+msgstr "Refuză"
+
 #. Description of the 'Limited' (Check) field in DocType 'Cit Event Sign-Up
 #. Item'
 msgid "Refuse a sign-up that brings more than the quantity still needed."
@@ -21254,11 +21497,23 @@ msgstr "Refuză adăugarea cuiva fără verificări, în loc să avertizeze doar
 msgid "Refuse to assign someone without the checks, instead of only warning."
 msgstr "Refuză repartizarea cuiva fără verificări, în loc să doar avertizeze."
 
+#, python-brace-format
+msgid "Refuse {0}? It cannot connect until you approve it."
+msgstr "Refuzați {0}? Aplicația nu se poate conecta până nu o aprobați."
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Refused"
+msgstr "Refuzat"
+
 msgid "Refused by Churchit's input checks, with no model"
 msgstr "Refuzat de verificările de intrare ale Churchit, fără model"
 
 msgid "Register"
 msgstr "Înscriere"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Registered"
+msgstr "Înregistrat"
 
 #. Label of the registrant_name (Data) field in DocType 'Cit Event Sign-Up'
 msgid "Registrant Name"
@@ -21515,9 +21770,22 @@ msgstr "Înlocuit de {0}"
 msgid "Replaces"
 msgstr "Înlocuiește"
 
+#. Label of the replies_section (Section Break) field in DocType 'Cit Connected
+#. Site'
+msgid "Replies"
+msgstr "Răspunsuri"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Replies to texts go to your text provider, not to Churchit, so use a provider that handles STOP replies itself. Twilio does this for numbers in the US and Canada. To change its keywords and reply, put the number in a Twilio Messaging Service, turn on Advanced Opt-Out and send your texts with that Messaging Service."
 msgstr "Churchit nu primește răspunsurile la SMS-uri: furnizorul dumneavoastră de SMS-uri le primește. Folosiți un furnizor care gestionează singur răspunsurile STOP. Twilio face acest lucru pentru numerele din SUA și Canada. Pentru a-i schimba cuvintele-cheie și răspunsul, puneți numărul într-un Twilio Messaging Service, activați Advanced Opt-Out și trimiteți SMS-urile cu acel Messaging Service."
+
+#. Label of the reference (Data) field in DocType 'Cit Connection Card'
+msgid "Reply ID"
+msgstr "ID răspuns"
+
+#, python-brace-format
+msgid "Reply: {0}"
+msgstr "Răspuns: {0}"
 
 #. Label of the report (Attach) field in DocType 'Cit Background Check'
 msgid "Report"
@@ -23113,6 +23381,10 @@ msgstr "De la"
 msgid "Since a Frappe 16 update in October 2026, Frappe turns on AI access (MCP) for every site. Churchit turned it off on this site and keeps it off until you turn on AI in Church AI Settings."
 msgstr "De la o actualizare Frappe 16 din octombrie 2026, Frappe activează accesul IA (MCP) pentru fiecare site. Churchit l-a dezactivat pe acest site și îl ține dezactivat până când activați IA în Setări IA ale bisericii."
 
+#. Label of the site_key (Password) field in DocType 'Cit Connected Site'
+msgid "Site Key"
+msgstr "Cheia site-ului"
+
 #. Label of the skill (Link) field in DocType 'Cit Person Skill'
 #. Label of the skill_name (Data) field in DocType 'Cit Skill'
 #. Option for the 'Category' (Select) field in DocType 'Cit Skill'
@@ -23210,6 +23482,10 @@ msgstr "Unele întâlniri sunt deschise doar membrilor autentificați."
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Some mail apps, such as Apple Mail, load every email when it arrives, so a copy can show Read even though nobody opened it. If you don't want this tracking, untick Track Email Status. If you keep it, mention it in the church's privacy notice."
 msgstr "Unele aplicații de e-mail, precum Apple Mail, încarcă fiecare e-mail la sosire, așa că o copie poate apărea ca Citit când nimeni nu a deschis-o. Pentru a opri această urmărire, debifați Urmărește starea e-mailului. Dacă o păstrați, menționați-o în notificarea de confidențialitate a bisericii."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Some of these cards have no last name. Churchit never links a card like that to someone in People. It adds a new Visitor instead, and the follow-up card asks you to get the last name."
+msgstr "Unele dintre aceste fișe nu au nume de familie. Churchit nu leagă niciodată o astfel de fișă de cineva din Persoane. În schimb, adaugă un Vizitator nou, iar fișa de urmărire vă cere să aflați numele de familie."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Some organizations have more than one congregation: a main church with branch or satellite churches, or several campuses. Churchit can keep them all in one site. Each church then has its own people, events, giving and settings, and each church's staff see only their own church's records, unless something is shared. People and families are the exception: by default every church can look them up (see One people directory)."
@@ -23354,6 +23630,9 @@ msgstr "Etapă"
 #. Label of the start_datetime (Datetime) field in DocType 'Cit Room Booking'
 msgid "Start"
 msgstr "Început"
+
+msgid "Start Again"
+msgstr "Pornește din nou"
 
 #. Label of the start_date (Date) field in DocType 'Cit Budget'
 #. Label of the start_date (Date) field in DocType 'Cit Fund'
@@ -23508,6 +23787,9 @@ msgstr "Pași efectuați"
 msgid "Still to give"
 msgstr "Încă de dăruit"
 
+msgid "Stop"
+msgstr "Oprește"
+
 #, python-brace-format
 msgid "Stop all emails from {0} to {1}?"
 msgstr "Opriți toate e-mailurile de la {0} către {1}?"
@@ -23518,6 +23800,18 @@ msgstr "Oprește acest link și creează unul nou"
 #, python-brace-format
 msgid "Stop {0} emails from {1} to {2}?"
 msgstr "Opriți e-mailurile {0} de la {1} către {2}?"
+
+#, python-brace-format
+msgid "Stop {0}? It cannot send new replies or see member details. Churchit still takes back a reply that a friend withdraws."
+msgstr "Opriți {0}? Aplicația nu va mai putea trimite răspunsuri noi și nu va mai vedea datele membrilor. Churchit retrage în continuare un răspuns pe care un prieten îl retrage."
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Stopped"
+msgstr "Oprit"
+
+#. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
+msgid "Stopped by the app"
+msgstr "Oprit de aplicație"
 
 #. Label of the streamed (Check) field in DocType 'Cit Event'
 msgid "Streamed"
@@ -23712,6 +24006,11 @@ msgstr "Etichetă"
 #. Label of the tag_formats (Table) field in DocType 'Cit Check-In Settings'
 msgid "Tag Formats by Kind"
 msgstr "Formate de ecuson pe fel"
+
+#. Label of the allow_connected_sites (Check) field in DocType 'Cit People
+#. Settings'
+msgid "Take Connections from Apps on Other Sites"
+msgstr "Primește conectări de la aplicații de pe alte site-uri"
 
 msgid "Take attendance"
 msgstr "Înregistrează prezența"
@@ -24014,6 +24313,10 @@ msgstr "Spațiul de lucru <b>Comunicări</b> are două scurtături: <b>E-mailuri
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
 msgstr "Raportul <b>Aplicații IA conectate</b> (bara laterală Setări, Setări de modul) listează fiecare persoană și aplicație cu o conexiune activă: când s-a conectat, când s-a reîmprospătat ultima dată tokenul ei și câte tokenuri active deține. Nu arată niciodată un token. Pentru a deconecta o aplicație, folosiți linkul din notificare sau deschideți <b>Token OAuth Bearer</b>, filtrați după persoană și aplicație și ștergeți tokenurile sau setați Starea lor la Revocat. O persoană poate revoca o aplicație și pe propria pagină Aplicații terțe."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The <b>Consent</b> section shows how the friend agreed to be contacted. <b>How They Agreed</b> is Web Form if they agreed on the page, or Verbal if they told a member. <b>Agreed On</b> is when they agreed, and <b>Wording</b> is the text they saw. If they also asked for church news, Churchit records their yes to Church News with the same details. Nobody can change these after the card is saved."
+msgstr "Secțiunea <b>Consimțământ</b> arată cum a fost de acord prietenul să fie contactat. <b>Modul de consimțământ</b> este Formular web dacă a fost de acord pe pagină, sau Verbal dacă i-a spus unui membru. <b>Data consimțământului</b> arată când a fost de acord, iar <b>Text</b> este textul pe care l-a văzut. Dacă a cerut și noutăți din biserică, Churchit îi înregistrează acordul pentru Noutăți din biserică cu aceleași date. Nimeni nu le poate modifica după salvarea fișei."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. Messages from the contact form go to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that's empty."
@@ -24321,6 +24624,10 @@ msgstr "Capul gospodăriei devine Contactul principal. Un Copil este Copil, iar 
 msgid "The Household Primary Contact becomes the family's Primary Contact. Anyone with Child set becomes a Child, and everyone else an Adult."
 msgstr "Contactul principal al gospodăriei devine Contactul principal al familiei. O persoană cu Copil setat este Copil, iar ceilalți sunt Adulți."
 
+#. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
+msgid "The ID of the reply in another app, such as EvangelizeIT, that sent this card."
+msgstr "ID-ul răspunsului din altă aplicație, cum ar fi EvangelizeIT, care a trimis această fișă."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Cardurile Candidați pentru inactivitate și Vizitatori pentru prima dată din spațiul de lucru Persoane numără persoanele de pe aceste liste din biserica dumneavoastră."
@@ -24487,8 +24794,17 @@ msgstr "Răspunsul omite {0}."
 msgid "The answers could not be read."
 msgstr "Răspunsurile nu au putut fi citite."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The app can also end the connection itself. The site then shows <b>Stopped by the app</b>, and the people who can approve it get a notice."
+msgstr "Aplicația poate încheia și singură conectarea. Site-ul arată atunci <b>Oprit de aplicație</b>, iar cei care îl pot aproba primesc o notificare."
+
 msgid "The app chose this name. Revoke it by deleting its tokens."
 msgstr "Aplicația a ales acest nume. Revocați-o ștergându-i token-urile."
+
+#. Description of the 'From Connected Site' (Link) field in DocType 'Cit
+#. Connection Card'
+msgid "The app on another website that sent this card."
+msgstr "Aplicația de pe alt site web care a trimis această fișă."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
@@ -24527,6 +24843,12 @@ msgstr "Data nașterii pe care o dă un membru pe pagina Date personale. Salvare
 #. Paragraph text in the Manual: People Workspace
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Casetele de sub <b>Aș dori să</b> provin din lista Interese din fișa de legătură: Aderă la un grup, Slujește într-o echipă, Află despre mântuire, Află despre botez, Află despre calitatea de membru și Vorbește cu un pastor, inițial. Le puteți redenumi, șterge sau adăuga pe ale dumneavoastră. Pentru a porni un flux când un oaspete bifează una, adăugați fluxului un declanșator Fișă de legătură cu acel interes."
+
+msgid "The call is not valid."
+msgstr "Apelul nu este valid."
+
+msgid "The card has no last name. Ask for it."
+msgstr "Fișa nu are nume de familie. Cereți-l."
 
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
@@ -24582,6 +24904,9 @@ msgstr "Copilul pe care persoana restricționată nu are voie să îl preia."
 msgid "The church describes the gift but doesn't put a value on it, so a non-cash row can't have an amount. The giver's statement shows the description instead. Non-cash gifts don't change fund balances, collection totals or the giving reports. You can mark another Payment Type as non-cash on its form."
 msgstr "Biserica descrie darul și nu îi pune o valoare, așa că un rând fără numerar nu poate avea o sumă. Situația dăruitorului arată descrierea în locul unei sume. Darurile fără numerar nu schimbă soldurile fondurilor, totalurile colectelor sau rapoartele de dăruire. Puteți marca un alt Tip de plată ca fără numerar în formularul lui."
 
+msgid "The church did not approve this app."
+msgstr "Biserica nu a aprobat această aplicație."
+
 msgid "The church does not use AI now. Your choice applies if the church turns AI on."
 msgstr "Biserica nu folosește IA acum. Alegerea dumneavoastră se aplică dacă biserica activează IA."
 
@@ -24620,6 +24945,12 @@ msgstr "Înregistrarea bisericii, declarația de credință și referințele ei 
 msgid "The church shares a bulletin here after each service."
 msgstr "Biserica partajează aici un buletin după fiecare serviciu."
 
+msgid "The church site did not take this reply."
+msgstr "Site-ul bisericii nu a primit acest răspuns."
+
+msgid "The church stopped this app."
+msgstr "Biserica a oprit această aplicație."
+
 #. Description of the 'Shared By' (Link) field in DocType 'Cit Question Set'
 msgid "The church that shared these questions. If sharing stops, they go back to it."
 msgstr "Biserica ce a partajat aceste întrebări. Ele se întorc la ea dacă partajarea se oprește."
@@ -24647,6 +24978,11 @@ msgstr "Biserica folosește IA acum."
 msgid "The church's system can use AI to help staff: briefings, note drafts, report explanations and suggestions on new requests."
 msgstr "Sistemul bisericii poate folosi IA pentru a ajuta personalul: rezumate rapide, ciorne de note, explicații ale rapoartelor și sugestii la cereri noi."
 
+#. Description of the 'Churches' (Table MultiSelect) field in DocType 'Cit
+#. Connected Site'
+msgid "The churches that can get replies from this app."
+msgstr "Bisericile care pot primi răspunsuri de la această aplicație."
+
 msgid "The collection of this gift is cancelled, so you cannot change its person."
 msgstr "Colecta acestui dar este anulată, deci nu îi puteți schimba persoana."
 
@@ -24658,6 +24994,14 @@ msgstr "Rândul colectei nu are persoană, așa că plata nu apare într-o situa
 #. Case'
 msgid "The concern, in a few factual words."
 msgstr "Problema, în câteva cuvinte obiective."
+
+#. Description of the 'Wording' (Small Text) field in DocType 'Cit Connection
+#. Card'
+msgid "The consent text that the person agreed to, as the page or the card showed it."
+msgstr "Textul de consimțământ cu care persoana a fost de acord, așa cum îl arăta pagina sau fișa."
+
+msgid "The contact has no reference."
+msgstr "Contactul nu are referință."
 
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
@@ -24786,6 +25130,10 @@ msgstr "Câmpul este gol. Scrieți mai întâi niște text sau alegeți Scrie."
 #. Paragraph text in the Manual: People Workspace
 msgid "The field shows on the Church Fields tab, and you can filter lists on it. If a later update moves fields on the form, open Customize Form, choose Person or Family and click <b>Actions</b>, then <b>Reset Layout</b>. Your fields stay. Never use Reset All Customizations, because it deletes them."
 msgstr "Câmpul apare în fila Câmpuri ale bisericii și puteți filtra listele după el. Când o actualizare ulterioară mută câmpuri în formular, deschideți Personalizare formular, alegeți Persoană sau Familie și faceți clic pe <b>Acțiuni</b>, apoi pe <b>Resetează aspectul</b>. Câmpurile dumneavoastră rămân. Nu folosiți niciodată Resetează toate personalizările, care le șterge."
+
+#, python-brace-format
+msgid "The field {0} is not valid."
+msgstr "Câmpul {0} nu este valid."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The figures update soon after a record is saved, and again every night. They count records from the person's own church and shared records."
@@ -25062,6 +25410,10 @@ msgstr "Verificarea modelului a eșuat"
 msgid "The model check failed. Ask your administrator to read the Error Log."
 msgstr "Verificarea modelului a eșuat. Cereți administratorului dumneavoastră să citească Jurnalul de erori."
 
+#. Description of the 'Cards a Day' (Int) field in DocType 'Cit Connected Site'
+msgid "The most Connection Cards that this app can make in one day."
+msgstr "Numărul maxim de Fișe de legătură pe care această aplicație le poate crea într-o zi."
+
 #. Description of the 'Capacity' (Int) field in DocType 'Cit Event Sign-Up
 #. Selection'
 msgid "The most attendees who can choose this. 0 means no limit."
@@ -25243,6 +25595,10 @@ msgstr "Persoana cu care a fost asociată această fișă sau Vizitatorul adăug
 msgid "The person this statement is addressed to."
 msgstr "Persoana căreia i se adresează această situație."
 
+#, python-brace-format
+msgid "The person withdrew the reply that made Connection Card {0}."
+msgstr "Persoana a retras răspunsul care a creat Fișa de legătură {0}."
+
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
 msgstr "Statutul persoanei în Breeze, de exemplu Membru sau Vizitator. Asociați fiecare statut pe care Churchit nu îl cunoaște cu o Calitate de membru."
@@ -25380,6 +25736,9 @@ msgstr "Raportul listează fiecare persoană în viață care a făcut cel puți
 msgid "The request for {0} will be removed."
 msgstr "Cererea pentru {0} va fi eliminată."
 
+msgid "The return address of the app is not valid."
+msgstr "Adresa de întoarcere a aplicației nu este validă."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The reviewer must be an enabled staff user who may read that church's prayer requests, care requests and follow-up cards, such as a Church Pastoral Care user. A church with no reviewer gets no suggestions. A Church Manager who is limited to some churches cannot turn suggestions on or change the reviewers. Prayer and care suggestions need a private model (Zero retention or Local)."
 msgstr "Verificatorul trebuie să fie un utilizator de personal activat care are voie să citească cererile de rugăciune, cererile de îngrijire și fișele de urmărire ale acelei biserici, precum un utilizator Îngrijire pastorală a bisericii. O biserică fără verificator nu primește sugestii. Un Administrator al bisericii limitat la unele biserici nu poate activa sugestiile sau schimba verificatorii. Sugestiile pentru rugăciune și îngrijire au nevoie de un model privat (Zero retenție sau Local)."
@@ -25440,6 +25799,12 @@ msgstr "Setările de mai sus se aplică fiecărei biserici. Un rând de aici sch
 #. 'Cit Bulletin Settings'
 msgid "The settings above apply to every church. Church Roles are shared, but each church prints its own people."
 msgstr "Setările de mai sus se aplică tuturor bisericilor. Funcțiile în biserică sunt partajate, dar fiecare biserică își imprimă propriile persoane."
+
+msgid "The signature of the call is not valid."
+msgstr "Semnătura apelului nu este validă."
+
+msgid "The site key of a connected site cannot change."
+msgstr "Cheia de site a unui site conectat nu poate fi modificată."
 
 #. Description of the 'CCLI #' (Data) field in DocType 'Cit Song'
 msgid "The song's number in CCLI SongSelect."
@@ -25753,12 +26118,21 @@ msgstr "Lucruri care trebuie făcute (ca o listă de verificare sau o listă De 
 msgid "Third"
 msgstr "A treia"
 
+msgid "This account cannot connect an app."
+msgstr "Acest cont nu poate conecta o aplicație."
+
 msgid "This alms request already has an expense."
 msgstr "Această cerere de ajutor financiar are deja o cheltuială."
 
 #, python-brace-format
 msgid "This app can now see and change what {0} can see and change. If you did not expect this, revoke it: {1}."
 msgstr "Această aplicație poate vedea și modifica acum ce poate vedea și modifica {0}. Dacă nu v-ați așteptat la aceasta, revocați-o: {1}."
+
+msgid "This app cannot send replies to this church."
+msgstr "Această aplicație nu poate trimite răspunsuri acestei biserici."
+
+msgid "This app has reached its limit of replies for today."
+msgstr "Această aplicație a atins limita de răspunsuri pentru astăzi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "This asks everyone for a code, including members. To ask only staff, open the All role and untick <b>Two Factor Authentication</b>, then tick it on the Church Staff, Church Manager, Church Check-In and Church Follow-up roles."
@@ -25827,6 +26201,15 @@ msgstr "Părinții acestui copil au fost chemați în urmă cu mai puțin de 2 m
 
 msgid "This church is published to the public website"
 msgstr "Această biserică este publicată pe site-ul web public"
+
+msgid "This church site does not know this app."
+msgstr "Acest site al bisericii nu cunoaște această aplicație."
+
+msgid "This church site does not know this connected app."
+msgstr "Acest site al bisericii nu cunoaște această aplicație conectată."
+
+msgid "This church site does not take connections from apps now."
+msgstr "Acest site al bisericii nu primește acum conectări de la aplicații."
 
 msgid "This code is not from a contact verification card."
 msgstr "Acest cod nu este de pe o fișă de verificare a datelor de contact."
@@ -26095,6 +26478,9 @@ msgstr "Această predică nu este disponibilă."
 
 msgid "This sermon is published to the public website"
 msgstr "Această predică este publicată pe site-ul web public"
+
+msgid "This sign-in cannot connect an app."
+msgstr "Această autentificare nu poate conecta o aplicație."
 
 msgid "This sign-up cannot be changed here"
 msgstr "Această înscriere nu poate fi modificată aici"
@@ -26416,6 +26802,10 @@ msgstr "Pentru a vă schimba adresa, spuneți secretariatului bisericii."
 msgid "To check a number, compare it with the list that its link opens. If you want the note only in the bell, untick Weekly AI Note under Email me for these notification types in your Notification Settings. You won't get a note while AI is off, or when all your churches keep away from AI."
 msgstr "Verificați un număr cu lista pe care o deschide linkul său. Pentru a primi nota doar în clopoțel, debifați Nota săptămânală IA sub Trimite-mi e-mail pentru aceste tipuri de notificări în Setările dumneavoastră de notificări. Nu primiți nicio notă cât timp IA este oprită sau când toate bisericile dumneavoastră se țin departe de IA."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "To close Churchit to every app on another website, turn off <b>Take Connections from Apps on Other Sites</b> in <b>People Settings</b>."
+msgstr "Pentru a închide Churchit pentru toate aplicațiile de pe alte site-uri web, opriți <b>Primește conectări de la aplicații de pe alte site-uri</b> din <b>Setări pentru persoane</b>."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "To email a receipt to each giver when a collection is submitted, tick <b>Email Receipts</b> on the Messages tab of <b>Giving Settings</b>. Each giver with an email address then gets one email with their amount. This is off on a new site, and while it's off, a submitted collection shows a note that givers get no receipt."
 msgstr "Pentru a trimite prin e-mail o chitanță fiecărui dăruitor când o colectă este validată, bifați <b>Trimite chitanțe prin e-mail</b> în fila Mesaje din <b>Setări pentru dăruire</b>. Fiecare dăruitor cu adresă de e-mail primește un e-mail cu suma lui. Este dezactivat pe un site nou, iar o colectă validată arată atunci o notă că dăruitorii nu primesc chitanță."
@@ -26574,6 +26964,9 @@ msgstr "Pentru a-l folosi ca listă inteligentă, deschideți meniul din dreapta
 
 msgid "Today"
 msgstr "Astăzi"
+
+msgid "Too many apps wait for approval. Please try again later."
+msgstr "Prea multe aplicații așteaptă aprobarea. Încercați din nou mai târziu."
 
 #. Label of the topic (Dynamic Link) field in DocType 'Cit Prayer Topic'
 msgid "Topic"
@@ -28276,6 +28669,11 @@ msgstr "Martor"
 msgid "Word Mistakes"
 msgstr "Greșeli pe cuvinte"
 
+#. Label of the consent_wording (Small Text) field in DocType 'Cit Connection
+#. Card'
+msgid "Wording"
+msgstr "Text"
+
 #. Label of the church_wording (Table) field in DocType 'Cit Giving Settings'
 msgid "Wording Per Church"
 msgstr "Formulări pe biserică"
@@ -29311,6 +29709,14 @@ msgid "{0} apply to every church. Only someone who works across every church can
 msgstr "{0} se aplică fiecărei biserici. Doar cineva care lucrează pentru toate bisericile le poate schimba."
 
 #, python-brace-format
+msgid "{0} approved {1} when they signed in. You can stop it in {2}."
+msgstr "{0} a aprobat {1} la autentificare. O puteți opri în {2}."
+
+#, python-brace-format
+msgid "{0} asks to connect to your church site"
+msgstr "{0} cere să se conecteze la site-ul bisericii dumneavoastră"
+
+#, python-brace-format
 msgid "{0} assigned, {1} already had it."
 msgstr "Atribuit pentru {0}, {1} îl aveau deja."
 
@@ -29525,6 +29931,10 @@ msgstr "{0} a conectat o aplicație la site-ul bisericii dumneavoastră"
 #, python-brace-format
 msgid "{0} connected an app, perhaps an AI app such as Claude or ChatGPT, to this site."
 msgstr "{0} a conectat o aplicație, poate o aplicație IA precum Claude sau ChatGPT, la acest site."
+
+#, python-brace-format
+msgid "{0} connected {1} to your church site"
+msgstr "{0} a conectat {1} la site-ul bisericii dumneavoastră"
 
 #, python-brace-format
 msgid "{0} created, {1} rebuilt."
@@ -30095,6 +30505,10 @@ msgid "{0} statements that no giver needs any more were deleted."
 msgstr "{0} situații de care niciun dăruitor nu mai are nevoie au fost șterse."
 
 #, python-brace-format
+msgid "{0} stopped its connection"
+msgstr "{0} și-a încheiat conectarea"
+
+#, python-brace-format
 msgid "{0} to {1}"
 msgstr "{0} până la {1}"
 
@@ -30141,6 +30555,10 @@ msgstr "{0} nu va mai primi e-mailuri de la {1}."
 #, python-brace-format
 msgid "{0} will no longer receive {1} emails from {2}."
 msgstr "{0} nu va mai primi e-mailuri {1} de la {2}."
+
+#, python-brace-format
+msgid "{0} will send no more replies. Churchit still takes back a reply that a friend withdraws."
+msgstr "{0} nu va mai trimite răspunsuri. Churchit retrage în continuare un răspuns pe care un prieten îl retrage."
 
 #, python-brace-format
 msgid "{0} works in {1}, not in {2}. Linking it to this person does not change that."
@@ -30278,6 +30696,10 @@ msgstr "{0}: {1} ({2})"
 #, python-brace-format
 msgid "{0}: {1} is longer than {2} characters."
 msgstr "{0}: {1} este mai lung de {2} caractere."
+
+#, python-brace-format
+msgid "{1} signed in on {0} and asked to connect it. Approve or refuse it in {2}."
+msgstr "{1} s-a autentificat în {0} și a cerut conectarea ei. Aprobați-o sau refuzați-o în {2}."
 
 #, python-brace-format, python-format
 msgid "{{ first_name }}, a reminder: you serve as {{ position }} at {{ event }} on {{ date }}{% if time %} at {{ time }}{% endif %}. If you cannot come, answer here: {{ response_link }}"
