@@ -4843,6 +4843,10 @@ msgstr "<span class=\"h3\">Sức chứa và danh sách chờ</span>"
 msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
 msgstr "<span class=\"h3\">Thẻ từ EvangelizeIT</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from young people</span>"
+msgstr "<span class=\"h3\">Thẻ của người nhỏ tuổi</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
 msgstr "<span class=\"h3\">Ghi chú hồ sơ</span>"
@@ -8891,8 +8895,8 @@ msgid "Approve this booking and deny the requests it clashes with?"
 msgstr "Duyệt lần đặt này và không chấp thuận các yêu cầu trùng với nó?"
 
 #, python-brace-format
-msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
-msgstr "Duyệt {0}? Sau đó ứng dụng có thể gửi phản hồi đến các Hội Thánh trong danh sách, tối đa {1} mỗi ngày. Ứng dụng cũng có thể xem thành viên đã kết nối có từ 18 tuổi trở lên không, Hội Thánh của thành viên, và các Hội Thánh mà thành viên được xem phản hồi."
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is an adult, the member's church, and the churches whose replies the member may see."
+msgstr "Duyệt {0}? Sau đó ứng dụng có thể gửi phản hồi đến các Hội Thánh trong danh sách, tối đa {1} mỗi ngày. Ứng dụng cũng có thể xem thành viên đã kết nối có phải là người lớn không, Hội Thánh của thành viên, và các Hội Thánh mà thành viên được xem phản hồi."
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
@@ -11357,8 +11361,9 @@ msgstr "Churchit hiển thị các trang chiếu của một <a href=\"/desk/man
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit bắt đầu với các loại buổi nhóm như Buổi thờ phượng sáng Chúa Nhật, Buổi nhóm cầu nguyện, Tiệc Thánh, Báp-têm và Họp nhóm. Bạn có thể thêm nhiều loại hơn dưới <b>Loại buổi nhóm</b> trong thư mục Cấu hình."
 
-msgid "Churchit takes a contact only from someone who is 18 or older."
-msgstr "Churchit chỉ nhận thông tin liên hệ từ người 18 tuổi trở lên."
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
+msgstr "Churchit nhận Thẻ kết nối từ người ở mọi độ tuổi. Nếu người đó dưới <b>Tuổi người lớn</b> trong <b>Cài đặt người</b> (ban đầu là 18), thẻ hiện một lưu ý màu cam, và thẻ theo dõi của nó cũng bắt đầu bằng một lưu ý, để người liên hệ nói chuyện với cha mẹ hoặc người giám hộ trước."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit đã tắt quyền truy cập AI (MCP) trên website này"
@@ -14115,8 +14120,8 @@ msgid "Established {0}"
 msgstr "Thành lập năm {0}"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older."
-msgstr "EvangelizeIT là ứng dụng đồng hành giúp thành viên chia sẻ Phúc Âm với bạn bè. Khi được kết nối với Churchit, ứng dụng chuyển mỗi người bạn xin được liên lạc đến Hội Thánh của bạn dưới dạng một Thẻ kết nối, mặc định là sau khi thành viên quen họ đã liên lạc lần đầu. <b>Bạn biết đến chúng tôi qua đâu?</b> bắt đầu bằng \"EvangelizeIT:\" và ghi tên trang mà người bạn đã trả lời. <b>ID phản hồi</b> gắn thẻ với phản hồi trong EvangelizeIT, nên một phản hồi không bao giờ tạo hai thẻ. EvangelizeIT chỉ gửi những người từ 18 tuổi trở lên."
+msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
+msgstr "EvangelizeIT là ứng dụng đồng hành giúp thành viên chia sẻ Phúc Âm với bạn bè. Khi được kết nối với Churchit, ứng dụng chuyển mỗi người bạn xin được liên lạc đến Hội Thánh của bạn dưới dạng một Thẻ kết nối, mặc định là sau khi thành viên quen họ đã liên lạc lần đầu. <b>Bạn biết đến chúng tôi qua đâu?</b> bắt đầu bằng \"EvangelizeIT:\" và ghi tên trang mà người bạn đã trả lời. <b>ID phản hồi</b> gắn thẻ với phản hồi trong EvangelizeIT, nên một phản hồi không bao giờ tạo hai thẻ."
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -16232,7 +16237,7 @@ msgid "Ibt.Church"
 msgstr "Gửi cho Hội Thánh này phản hồi của những người đã xin được liên lạc. Nếu bạn quản lý trang Hội Thánh này, việc này cũng duyệt ứng dụng."
 
 msgid "Ibt.Member"
-msgstr "Xem bạn có từ 18 tuổi trở lên không, Hội Thánh của bạn, và các Hội Thánh mà bạn được xem phản hồi. Không gì khác từ tài khoản của bạn."
+msgstr "Xem bạn có phải là người lớn không, Hội Thánh của bạn, và các Hội Thánh mà bạn được xem phản hồi. Không gì khác từ tài khoản của bạn."
 
 #. Label of the legacy_id (Data) field in DocType 'Cit Rock RMS Import'
 msgid "Id"
@@ -18126,8 +18131,8 @@ msgid "Members by Last Visit"
 msgstr "Thành viên theo lần tham dự gần nhất"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
-msgstr "Thành viên cũng có thể liên kết tài khoản của mình với ứng dụng. Khi đó ứng dụng biết Hội Thánh của họ, họ có từ 18 tuổi trở lên không, và họ được đọc thẻ của những Hội Thánh nào. Ứng dụng cũng có thể kiểm tra các thẻ nó đã gửi đã được xử lý chưa. Nó không xem được gì khác về người của bạn."
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're an adult, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
+msgstr "Thành viên cũng có thể liên kết tài khoản của mình với ứng dụng. Khi đó ứng dụng biết Hội Thánh của họ, họ có phải là người lớn không, và họ được đọc thẻ của những Hội Thánh nào. Ứng dụng cũng có thể kiểm tra các thẻ nó đã gửi đã được xử lý chưa. Nó không xem được gì khác về người của bạn."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Members can ask for help on the <b>Benevolence Requests</b> page of the member portal. They click <b>Ask for help</b>, choose who the help is for, and type the amount and the need. The page lists their requests with the status of each. They can change or delete a request only while it's Pending, and they can add a comment that the care team sees."
@@ -25892,6 +25897,11 @@ msgstr "Các ô dưới <b>Tôi muốn</b> đến từ danh sách Mối quan tâ
 msgid "The call is not valid."
 msgstr "Lệnh gọi không hợp lệ."
 
+#. Description of the 'Under the Adult Age' (Check) field in DocType 'Cit
+#. Connection Card'
+msgid "The card and its follow-up then show a notice. People Settings sets the age."
+msgstr "Khi đó thẻ và thẻ theo dõi của nó hiện một lưu ý. Độ tuổi này được đặt trong Cài đặt người."
+
 msgid "The card has no last name. Ask for it."
 msgstr "Thẻ không có họ. Hãy hỏi người đó."
 
@@ -26648,6 +26658,10 @@ msgstr "Ghi chú viết ra một liên kết."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "Ghi chú của một bài giảng chưa xuất bản, và mọi Bản ghi lời giảng, là hồ sơ của Hội Thánh. Để gửi chúng, mô hình AI không được giữ bản sao dữ liệu của bạn (xem <a href=\"/desk/manual%3A-foundations\">hướng dẫn Nền tảng</a>). Mỗi người có thể dùng Học cùng AI 20 lần mỗi giờ."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "Lưu ý đến từ ô <b>Dưới tuổi người lớn</b> trên thẻ. Churchit đánh dấu ô này khi thẻ được liên kết với một người có Giai đoạn cuộc đời là Trẻ em, và khi EvangelizeIT gửi một người bạn đã nói rằng mình nhỏ tuổi hơn. Khi bạn nhập thẻ giấy của một người nhỏ tuổi, hãy đánh dấu ô này trước khi lưu, để thẻ theo dõi cũng có lưu ý."
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "Số Giấy phép bản quyền Hội Thánh CCLI của bạn. Khi trình chiếu, trang chiếu cuối của bài hát hiện số này cùng số CCLI của bài."
@@ -27120,6 +27134,10 @@ msgstr "Tình nguyện viên đã giao người đó ở Xác minh đón."
 #. Description of the 'Setups' (Table) field in DocType 'Cit Room'
 msgid "The ways this room can be set up. A booking can name one."
 msgstr "Các cách có thể bố trí phòng này. Một lần đặt có thể chọn một cách."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The web form never makes a guest give their age. A younger guest can tick the small gray <b>Under 18?</b> box, which shows your own Adult Age, and everyone else counts as an adult."
+msgstr "Web Form không bắt khách nào phải cho biết tuổi. Khách nhỏ tuổi hơn có thể đánh dấu ô nhỏ màu xám <b>Dưới 18 tuổi?</b>, ô này hiển thị Tuổi người lớn của hội thánh bạn, và mọi người khác được tính là người lớn."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The website and the member portal share one look, set like a printed bulletin: serif titles, a double line under each page title and fine lines between entries. The colors come from the <b>Website Theme</b>. To pick one, open <b>Website Settings</b> and, in the Theme section, click a theme in the picker under <b>Website Theme</b>, then save. Each card shows the light and the dark page of its theme. To try a theme before you save, click <b>Preview</b> on its card, and your home page opens in that theme. Only you see the preview."
@@ -27653,6 +27671,13 @@ msgstr "Người này đã check-out, nên không thể hoàn tác check-in củ
 #, python-brace-format
 msgid "This person is also on row {0}."
 msgstr "Người này cũng có ở hàng {0}."
+
+msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
+msgstr "Người này dưới Tuổi người lớn trong Cài đặt người. Hãy nói chuyện với cha mẹ hoặc người giám hộ trước khi bất kỳ ai liên hệ với người này."
+
+#, python-brace-format
+msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
+msgstr "Người này dưới tuổi người lớn là {0}. Hãy nói chuyện với cha mẹ hoặc người giám hộ trước khi bạn liên hệ với người này."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -28618,9 +28643,18 @@ msgstr "Trong phần <b>Địa chỉ hộ gia đình</b>, <b>Thông tin của t�
 msgid "Under Budget"
 msgstr "Dưới ngân sách"
 
+#. Label of the under_adult_age (Check) field in DocType 'Cit Connection Card'
+#. Label of a field in the connection-card Web Form
+msgid "Under the Adult Age"
+msgstr "Dưới tuổi người lớn"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Under the table, Churchit shows the relatives you don't type on this person:"
 msgstr "Dưới bảng, Churchit hiện những người thân mà bạn không nhập trên người này:"
+
+#, python-brace-format
+msgid "Under {0}?"
+msgstr "Dưới {0} tuổi?"
 
 msgid "Undo"
 msgstr "Hoàn tác"
@@ -30112,8 +30146,8 @@ msgid "Withdrawn"
 msgstr "Đã rút lại"
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
-msgid "Without a household role, a person is an Adult from this age, else a Child."
-msgstr "Nếu không có vai trò trong hộ gia đình, một người là Người lớn từ độ tuổi này, nếu không là Trẻ em."
+msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
+msgstr "Nếu không có vai trò trong hộ gia đình, một người là Người lớn từ độ tuổi này, nếu không là Trẻ em. Thẻ kết nối của người nhỏ tuổi hơn hiện một lưu ý."
 
 msgid "Witness"
 msgstr "Nhân chứng"

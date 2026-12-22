@@ -4843,6 +4843,10 @@ msgstr "<span class=\"h3\">Idadi ya juu na orodha ya kusubiri</span>"
 msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
 msgstr "<span class=\"h3\">Kadi kutoka EvangelizeIT</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from young people</span>"
+msgstr "<span class=\"h3\">Kadi kutoka kwa vijana</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
 msgstr "<span class=\"h3\">Madokezo ya kesi</span>"
@@ -8891,8 +8895,8 @@ msgid "Approve this booking and deny the requests it clashes with?"
 msgstr "Idhinisha uwekaji nafasi huu na ukatae maombi yanayogongana nao?"
 
 #, python-brace-format
-msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
-msgstr "Idhinisha {0}? Kisha itaweza kutuma majibu kwa makanisa yaliyo kwenye orodha, hadi {1} kila siku. Pia itaweza kuona kama mshirika aliyeunganishwa ana umri wa miaka 18 au zaidi, kanisa la mshirika, na makanisa ambayo mshirika anaweza kuona majibu yake."
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is an adult, the member's church, and the churches whose replies the member may see."
+msgstr "Idhinisha {0}? Kisha itaweza kutuma majibu kwa makanisa yaliyo kwenye orodha, hadi {1} kila siku. Pia itaweza kuona kama mshirika aliyeunganishwa ni mtu mzima, kanisa la mshirika, na makanisa ambayo mshirika anaweza kuona majibu yake."
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
@@ -11357,8 +11361,9 @@ msgstr "Churchit inaonyesha slaidi za <a href=\"/desk/manual%3A-study\">Mahubiri
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit inaanza na aina za shughuli kama Ibada ya Jumapili asubuhi, Kipindi cha maombi, Meza ya Bwana, Ubatizo na Mkutano wa kikundi. Unaweza kuongeza nyingine chini ya <b>Aina za shughuli</b> katika folda ya Usanidi."
 
-msgid "Churchit takes a contact only from someone who is 18 or older."
-msgstr "Churchit inapokea mawasiliano kutoka kwa mtu mwenye umri wa miaka 18 au zaidi tu."
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
+msgstr "Churchit hupokea Kadi ya mawasiliano kutoka kwa mtu wa umri wowote. Ikiwa mtu yuko chini ya <b>Umri wa utu uzima</b> katika <b>Mipangilio ya watu</b> (18 mwanzoni), kadi huonyesha ilani ya rangi ya machungwa, na kadi yake ya ufuatiliaji pia huanza na ilani, ili anayefuatilia azungumze kwanza na mzazi au mlezi."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit imezima ufikiaji wa AI (MCP) kwenye tovuti hii"
@@ -14115,8 +14120,8 @@ msgid "Established {0}"
 msgstr "Lilianzishwa {0}"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older."
-msgstr "EvangelizeIT ni programu mwenza inayowasaidia washirika kushiriki injili na rafiki zao. Inapounganishwa na Churchit, hukabidhi kwa kanisa lako kila rafiki anayeomba kuwasiliana naye kama kadi ya mawasiliano, kwa kawaida baada ya mshirika anayemfahamu kufanya mawasiliano ya kwanza. <b>Ulisikia kuhusu sisi kwa njia gani?</b> huanza na \"EvangelizeIT:\" na hutaja ukurasa ambao rafiki alijibu. <b>Kitambulisho cha jibu</b> huunganisha kadi na jibu katika EvangelizeIT, kwa hiyo jibu moja halitengenezi kadi mbili kamwe. EvangelizeIT hutuma watu wenye umri wa miaka 18 au zaidi tu."
+msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
+msgstr "EvangelizeIT ni programu mwenza inayowasaidia washirika kushiriki injili na rafiki zao. Inapounganishwa na Churchit, hukabidhi kwa kanisa lako kila rafiki anayeomba kuwasiliana naye kama kadi ya mawasiliano, kwa kawaida baada ya mshirika anayemfahamu kufanya mawasiliano ya kwanza. <b>Ulisikia kuhusu sisi kwa njia gani?</b> huanza na \"EvangelizeIT:\" na hutaja ukurasa ambao rafiki alijibu. <b>Kitambulisho cha jibu</b> huunganisha kadi na jibu katika EvangelizeIT, kwa hiyo jibu moja halitengenezi kadi mbili kamwe."
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -16232,7 +16237,7 @@ msgid "Ibt.Church"
 msgstr "Litumie kanisa hili majibu ya watu walioomba kuwasiliana nao. Ikiwa wewe ndiye unayesimamia tovuti hii ya kanisa, hili pia huidhinisha programu."
 
 msgid "Ibt.Member"
-msgstr "Kuona kama una umri wa miaka 18 au zaidi, kanisa lako, na makanisa ambayo unaweza kuona majibu yake. Hakuna kitu kingine kutoka kwenye akaunti yako."
+msgstr "Kuona kama wewe ni mtu mzima, kanisa lako, na makanisa ambayo unaweza kuona majibu yake. Hakuna kitu kingine kutoka kwenye akaunti yako."
 
 #. Label of the legacy_id (Data) field in DocType 'Cit Rock RMS Import'
 msgid "Id"
@@ -18126,8 +18131,8 @@ msgid "Members by Last Visit"
 msgstr "Washirika kwa mahudhurio ya mwisho"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
-msgstr "Washirika wanaweza pia kuunganisha akaunti zao wenyewe na programu. Programu basi hujua kanisa lao, kama wana umri wa miaka 18 au zaidi, na kadi za makanisa gani wanaweza kusoma. Inaweza pia kuangalia kama kadi ilizotuma zimeshughulikiwa. Haioni kitu kingine chochote kuhusu watu wenu."
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're an adult, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
+msgstr "Washirika wanaweza pia kuunganisha akaunti zao wenyewe na programu. Programu basi hujua kanisa lao, kama ni watu wazima, na kadi za makanisa gani wanaweza kusoma. Inaweza pia kuangalia kama kadi ilizotuma zimeshughulikiwa. Haioni kitu kingine chochote kuhusu watu wenu."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Members can ask for help on the <b>Benevolence Requests</b> page of the member portal. They click <b>Ask for help</b>, choose who the help is for, and type the amount and the need. The page lists their requests with the status of each. They can change or delete a request only while it's Pending, and they can add a comment that the care team sees."
@@ -25892,6 +25897,11 @@ msgstr "Visanduku vilivyo chini ya <b>Ningependa</b> vinatoka kwenye orodha ya H
 msgid "The call is not valid."
 msgstr "Ombi hili la mfumo si sahihi."
 
+#. Description of the 'Under the Adult Age' (Check) field in DocType 'Cit
+#. Connection Card'
+msgid "The card and its follow-up then show a notice. People Settings sets the age."
+msgstr "Kadi na kadi yake ya ufuatiliaji huonyesha ilani. Umri huu huwekwa katika Mipangilio ya watu."
+
 msgid "The card has no last name. Ask for it."
 msgstr "Kadi haina jina la ukoo. Liulize."
 
@@ -26648,6 +26658,10 @@ msgstr "Dokezo linaandika kiungo."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "Madokezo ya mahubiri ambayo hayajawekwa hadharani, na kila Nakala ya maneno, ni rekodi za kanisa. Ili kuyatuma, modeli ya AI lazima isihifadhi nakala yoyote ya data zako (tazama <a href=\"/desk/manual%3A-foundations\">Mwongozo: Misingi</a>). Mtu anaweza kutumia Jifunze kwa AI mara 20 kwa saa."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "Ilani hutoka kwenye kisanduku cha <b>Chini ya umri wa utu uzima</b> kwenye kadi. Churchit hukiteua kadi inapounganishwa na mtu ambaye Hatua yake ya maisha ni Mtoto, na EvangelizeIT inapotuma rafiki aliyesema kwamba ana umri mdogo zaidi. Unapoingiza kadi ya karatasi ya kijana, teua kisanduku kabla ya kuhifadhi, ili kadi ya ufuatiliaji pia ipate ilani."
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "Namba ya CCLI Church Copyright License yako. Katika uwasilishaji, slaidi ya mwisho ya wimbo inaionyesha pamoja na namba ya CCLI ya wimbo."
@@ -27120,6 +27134,10 @@ msgstr "Mtu wa kujitolea aliyemkabidhi mtu kwenye Hakiki mchukuaji."
 #. Description of the 'Setups' (Table) field in DocType 'Cit Room'
 msgid "The ways this room can be set up. A booking can name one."
 msgstr "Njia ambazo chumba hiki kinaweza kupangwa. Uwekaji nafasi unaweza kutaja mmoja."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The web form never makes a guest give their age. A younger guest can tick the small gray <b>Under 18?</b> box, which shows your own Adult Age, and everyone else counts as an adult."
+msgstr "Fomu ya wavuti haimlazimishi mgeni yeyote kutaja umri wake. Mgeni mwenye umri mdogo zaidi anaweza kuteua kisanduku kidogo cha kijivu cha <b>Chini ya miaka 18?</b>, ambacho huonyesha Umri wa utu uzima wa kanisa lenu, na wengine wote huhesabiwa kuwa watu wazima."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The website and the member portal share one look, set like a printed bulletin: serif titles, a double line under each page title and fine lines between entries. The colors come from the <b>Website Theme</b>. To pick one, open <b>Website Settings</b> and, in the Theme section, click a theme in the picker under <b>Website Theme</b>, then save. Each card shows the light and the dark page of its theme. To try a theme before you save, click <b>Preview</b> on its card, and your home page opens in that theme. Only you see the preview."
@@ -27653,6 +27671,13 @@ msgstr "Mtu huyu amethibitishwa kuondoka, kwa hiyo kuwasili kwake hakuwezi kuten
 #, python-brace-format
 msgid "This person is also on row {0}."
 msgstr "Mtu huyu yuko pia kwenye safu mlalo {0}."
+
+msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
+msgstr "Mtu huyu yuko chini ya Umri wa utu uzima katika Mipangilio ya watu. Zungumza na mzazi au mlezi kabla mtu yeyote hajawasiliana naye."
+
+#, python-brace-format
+msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
+msgstr "Mtu huyu yuko chini ya umri wa utu uzima wa miaka {0}. Zungumza na mzazi au mlezi kabla hujawasiliana naye."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -28618,9 +28643,18 @@ msgstr "Chini ya <b>Anwani za kaya</b>, <b>Taarifa zangu</b> pia inaonyesha anwa
 msgid "Under Budget"
 msgstr "Chini ya bajeti"
 
+#. Label of the under_adult_age (Check) field in DocType 'Cit Connection Card'
+#. Label of a field in the connection-card Web Form
+msgid "Under the Adult Age"
+msgstr "Chini ya umri wa utu uzima"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Under the table, Churchit shows the relatives you don't type on this person:"
 msgstr "Chini ya jedwali, Churchit huonyesha ndugu ambao huandiki kwa mtu huyu:"
+
+#, python-brace-format
+msgid "Under {0}?"
+msgstr "Chini ya miaka {0}?"
 
 msgid "Undo"
 msgstr "Tendua"
@@ -30112,8 +30146,8 @@ msgid "Withdrawn"
 msgstr "Imeondolewa"
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
-msgid "Without a household role, a person is an Adult from this age, else a Child."
-msgstr "Bila jukumu katika kaya, mtu ni Mtu mzima kuanzia umri huu, la sivyo ni Mtoto."
+msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
+msgstr "Bila jukumu katika kaya, mtu ni Mtu mzima kuanzia umri huu, la sivyo ni Mtoto. Kadi ya mawasiliano ya mtu mwenye umri mdogo zaidi huonyesha ilani."
 
 msgid "Witness"
 msgstr "Shahidi"

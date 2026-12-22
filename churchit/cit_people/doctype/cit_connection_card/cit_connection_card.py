@@ -4,7 +4,7 @@
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import add_to_date, get_datetime, getdate, now_datetime
+from frappe.utils import add_to_date, cint, get_datetime, getdate, now_datetime
 
 from churchit.church_scope import is_multi_church
 from churchit.cit_communications.consent import latest_statuses
@@ -20,7 +20,7 @@ from churchit.cit_communications.doctype.cit_communication_consent.cit_communica
 from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
 	CHURCH_NEWS,
 )
-from churchit.cit_people.derived import BIRTH
+from churchit.cit_people.derived import BIRTH, CHILD
 from churchit.cit_people.doctype.cit_connection_card_photo.cit_connection_card_photo import PHOTO
 from churchit.cit_people.doctype.cit_marital_status.cit_marital_status import MARRIED
 from churchit.cit_people.doctype.cit_person.cit_person import get_display_name
@@ -109,7 +109,15 @@ class CitConnectionCard(Document):
 			return
 
 		person = self.find_or_add_person()
-		self.db_set({"person": person, "status": PROCESSED, "processed_on": now_datetime()})
+		is_child = frappe.db.get_value("Cit Person", person, "life_stage") == CHILD
+		self.db_set(
+			{
+				"person": person,
+				"under_adult_age": cint(self.under_adult_age or is_child),
+				"status": PROCESSED,
+				"processed_on": now_datetime(),
+			}
+		)
 		self.record_consent(person)
 		# A trigger row with no value matches any card, so a card with no interests still starts those.
 		interests = [row.interest for row in self.interests]
@@ -118,11 +126,18 @@ class CitConnectionCard(Document):
 			start_cards(CONNECTION_CARD, person, self.church, value=interest, source=self, reason=reason)
 
 	def describe_request(self, interests: list[str]) -> str | None:
-		"""The card's reason: every interest ticked, the guest's message and a missing last name, or None.
+		"""The card's reason: the notice of someone under the Adult Age, every interest ticked, the guest's
+		message and a missing last name, or None.
 
 		The matcher links nobody without a last name, so the first contact asks for it.
 		"""
 		parts = []
+		if self.under_adult_age:
+			parts.append(
+				_(
+					"This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
+				).format(frappe.db.get_single_value("Cit People Settings", "adult_age"))
+			)
 		if interests:
 			parts.append(_("Interests: {0}").format(", ".join(interests)))
 		if self.message:

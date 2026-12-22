@@ -129,9 +129,15 @@ class TestReceiveContact(PeopleProviderTestCase):
 		provider.receive_contact(contact)
 		self.assertEqual(processing_queued(), 2)
 
-	def test_an_adult_may_come_as_a_check_value(self):
-		"""Frappe keeps a Check as 1, so the other app may hand over the value that it stores."""
-		self.assertEqual(self.receive("_test-provider-check", is_adult=1).reference, "_test-provider-check")
+	def test_a_contact_of_any_age_makes_a_card_that_says_who_is_known_to_be_younger(self):
+		"""Frappe keeps a Check as 1 or 0, so the other app may hand over the value that it stores."""
+		for is_adult, flag in ((True, 0), (1, 0), (False, 1), (0, 1), (None, 0)):
+			card = self.receive(
+				f"_test-provider-age-{is_adult!r}", is_adult=is_adult, email="_test_provider_age@example.com"
+			)
+			self.assertEqual(
+				(card.under_adult_age, card.email), (flag, "_test_provider_age@example.com"), is_adult
+			)
 
 	def test_the_card_carries_the_contact(self):
 		card = self.receive(
@@ -172,8 +178,6 @@ class TestReceiveContact(PeopleProviderTestCase):
 
 	def test_a_contact_it_cannot_take_is_refused_with_a_reason(self):
 		refused = {
-			"_test-provider-minor": {"is_adult": False},
-			"_test-provider-no-age": {"is_adult": None},
 			"_test-provider-kind": {"wants": ["dance"]},
 			"_test-provider-method": {"consent_method": "Shouted"},
 			"_test-provider-future": {"consented_at": str(add_days(get_datetime(), 1))},
@@ -339,12 +343,17 @@ class TestMemberLookups(PeopleProviderTestCase):
 		life_events = [{"event_type": BIRTH, "date": birth_date}] if birth_date else []
 		return make_person("_Test Provider", "Member", user=user, life_events=life_events).name
 
-	def test_the_age_is_adult_from_the_18th_birthday(self):
-		self.make_member("_test_provider_adult@example.com", add_years(today(), -18))
-		self.make_member("_test_provider_minor@example.com", add_days(add_years(today(), -18), 1))
+	def test_a_member_is_an_adult_from_the_birthday_that_people_settings_names(self):
+		for adult_age in (18, 21):
+			frappe.db.set_single_value("Cit People Settings", "adult_age", adult_age)
+			adult = f"_test_provider_adult_{adult_age}@example.com"
+			minor = f"_test_provider_minor_{adult_age}@example.com"
+			self.make_member(adult, add_years(today(), -adult_age))
+			self.make_member(minor, add_days(add_years(today(), -adult_age), 1))
 
-		self.assertEqual(provider.get_age_status("_test_provider_adult@example.com"), "adult")
-		self.assertEqual(provider.get_age_status("_test_provider_minor@example.com"), "minor")
+			self.assertEqual(provider.get_adult_age(), adult_age)
+			self.assertEqual(provider.get_age_status(adult), "adult")
+			self.assertEqual(provider.get_age_status(minor), "minor")
 
 	def test_the_age_is_unknown_without_a_birth_date_or_a_person(self):
 		self.make_member("_test_provider_no_birth@example.com")

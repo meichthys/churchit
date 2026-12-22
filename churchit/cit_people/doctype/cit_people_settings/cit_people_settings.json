@@ -33,12 +33,13 @@
  "fields": [
   {
    "default": "18",
-   "description": "Without a household role, a person is an Adult from this age, else a Child.",
+   "description": "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice.",
    "fieldname": "adult_age",
    "fieldtype": "Int",
    "label": "Adult Age",
    "non_negative": 1,
-   "reqd": 1
+   "reqd": 1,
+   "show_description_on_click": 1
   },
   {
    "default": "80",
@@ -204,7 +205,7 @@
  "grid_page_length": 50,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-22 08:00:00.000000",
+ "modified": "2026-12-22 11:36:00.000000",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit People Settings",

@@ -4845,6 +4845,10 @@ msgstr "<span class=\"h3\">人數上限和候補名單</span>"
 msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
 msgstr "<span class=\"h3\">來自 EvangelizeIT 的卡片</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from young people</span>"
+msgstr "<span class=\"h3\">來自未成年人的卡片</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
 msgstr "<span class=\"h3\">個案備註</span>"
@@ -8893,8 +8897,8 @@ msgid "Approve this booking and deny the requests it clashes with?"
 msgstr "要核准這筆預約，並拒絕與它衝突的申請嗎？"
 
 #, python-brace-format
-msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
-msgstr "要核准 {0} 嗎？之後它可以向清單中的教會傳送回覆，每天最多 {1} 則。它也可以查看已連結的會友是否年滿 18 歲、該會友所屬的教會，以及該會友可以查看哪些教會的回覆。"
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is an adult, the member's church, and the churches whose replies the member may see."
+msgstr "要核准 {0} 嗎？之後它可以向清單中的教會傳送回覆，每天最多 {1} 則。它也可以查看已連結的會友是否為成人、該會友所屬的教會，以及該會友可以查看哪些教會的回覆。"
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
@@ -11359,8 +11363,9 @@ msgstr "Churchit 在瀏覽器中以全螢幕顯示<a href=\"/desk/manual%3A-stud
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit 一開始就有聚會類型，例如主日崇拜、禱告會、聖餐、受洗和小組聚會。您可以在設定資料夾的<b>聚會類型</b>下新增更多。"
 
-msgid "Churchit takes a contact only from someone who is 18 or older."
-msgstr "Churchit 只接收年滿 18 歲者提供的聯絡資料。"
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
+msgstr "Churchit 接受任何年齡的人的聯絡卡。如果此人未達<b>人員設定</b>中的<b>成人年齡</b>（一開始為 18），卡片會顯示橘色提示，其跟進卡也會以提示開頭，讓跟進的人先與家長或監護人談談。"
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit 已在這個網站關閉 AI 存取（MCP）"
@@ -14117,8 +14122,8 @@ msgid "Established {0}"
 msgstr "創立於 {0}"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older."
-msgstr "EvangelizeIT 是一個幫助會友向朋友傳福音的配套應用程式。連結到 Churchit 後，它會將每位要求聯絡的朋友以聯絡卡的形式交給您的教會，預設是在認識對方的會友完成第一次聯絡之後。<b>您如何得知我們？</b>以「EvangelizeIT:」開頭，並寫出朋友回覆時所在的頁面。<b>回覆編號</b>將卡片與 EvangelizeIT 中的回覆對應起來，因此一則回覆絕不會產生兩張卡片。EvangelizeIT 只傳送年滿 18 歲的人。"
+msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
+msgstr "EvangelizeIT 是一個幫助會友向朋友傳福音的配套應用程式。連結到 Churchit 後，它會將每位要求聯絡的朋友以聯絡卡的形式交給您的教會，預設是在認識對方的會友完成第一次聯絡之後。<b>您如何得知我們？</b>以「EvangelizeIT:」開頭，並寫出朋友回覆時所在的頁面。<b>回覆編號</b>將卡片與 EvangelizeIT 中的回覆對應起來，因此一則回覆絕不會產生兩張卡片。"
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -16234,7 +16239,7 @@ msgid "Ibt.Church"
 msgstr "將要求聯絡者的回覆傳給本教會。如果您管理本教會網站，這也會核准該應用程式。"
 
 msgid "Ibt.Member"
-msgstr "查看您是否年滿 18 歲、您所屬的教會，以及您可以查看哪些教會的回覆。您帳號中的其他內容一概不看。"
+msgstr "查看您是否為成人、您所屬的教會，以及您可以查看哪些教會的回覆。您帳號中的其他內容一概不看。"
 
 #. Label of the legacy_id (Data) field in DocType 'Cit Rock RMS Import'
 msgid "Id"
@@ -18128,8 +18133,8 @@ msgid "Members by Last Visit"
 msgstr "依最近到訪排序的會友"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
-msgstr "會友也可以將自己的帳號連結到該應用程式。如此應用程式就能知道他們所屬的教會、他們是否年滿 18 歲，以及他們可以閱讀哪些教會的卡片。它也可以查看自己傳送的卡片是否已處理。它看不到您人員的其他任何資訊。"
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're an adult, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
+msgstr "會友也可以將自己的帳號連結到該應用程式。如此應用程式就能知道他們所屬的教會、他們是否為成人，以及他們可以閱讀哪些教會的卡片。它也可以查看自己傳送的卡片是否已處理。它看不到您人員的其他任何資訊。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Members can ask for help on the <b>Benevolence Requests</b> page of the member portal. They click <b>Ask for help</b>, choose who the help is for, and type the amount and the need. The page lists their requests with the status of each. They can change or delete a request only while it's Pending, and they can add a comment that the care team sees."
@@ -25894,6 +25899,11 @@ msgstr "<b>我想要</b>下的方塊來自聯絡卡興趣清單：一開始有�
 msgid "The call is not valid."
 msgstr "此呼叫無效。"
 
+#. Description of the 'Under the Adult Age' (Check) field in DocType 'Cit
+#. Connection Card'
+msgid "The card and its follow-up then show a notice. People Settings sets the age."
+msgstr "此時卡片及其跟進卡會顯示提示。這個年齡在人員設定中設定。"
+
 msgid "The card has no last name. Ask for it."
 msgstr "此卡片沒有姓氏。請詢問姓氏。"
 
@@ -26650,6 +26660,10 @@ msgstr "備註寫了連結。"
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "未發佈講道的筆記和每一份逐字稿都是教會的記錄。要傳送它們，AI 模型必須不保留您的資料副本（見<a href=\"/desk/manual%3A-foundations\">根基手冊</a>）。每個人每小時可以使用 AI 研讀 20 次。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "此提示來自卡片上的<b>未達成人年齡</b>核取方塊。當卡片連結到人生階段為「孩子」的人員時，以及當 EvangelizeIT 傳送一位表示自己未達這個年齡的朋友時，Churchit 會勾選它。輸入未成年人的紙本卡片時，請在儲存之前勾選此方塊，這樣跟進卡也會顯示提示。"
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "您的 CCLI 教會版權授權編號。在簡報中，詩歌的最後一張投影片會顯示此編號和該詩歌的 CCLI 編號。"
@@ -27122,6 +27136,10 @@ msgstr "在「驗證接送」放行該人員的志工。"
 #. Description of the 'Setups' (Table) field in DocType 'Cit Room'
 msgid "The ways this room can be set up. A booking can name one."
 msgstr "這個場地可以採用的佈置方式。預約可以指定其中一種。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The web form never makes a guest give their age. A younger guest can tick the small gray <b>Under 18?</b> box, which shows your own Adult Age, and everyone else counts as an adult."
+msgstr "網頁表單從不要求訪客填寫年齡。較年輕的訪客可以勾選灰色的<b>未滿 18 歲？</b>小核取方塊，其中顯示您設定的成人年齡，其他人都視為成人。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The website and the member portal share one look, set like a printed bulletin: serif titles, a double line under each page title and fine lines between entries. The colors come from the <b>Website Theme</b>. To pick one, open <b>Website Settings</b> and, in the Theme section, click a theme in the picker under <b>Website Theme</b>, then save. Each card shows the light and the dark page of its theme. To try a theme before you save, click <b>Preview</b> on its card, and your home page opens in that theme. Only you see the preview."
@@ -27655,6 +27673,13 @@ msgstr "此人員已簽退，因此無法復原其報到。"
 #, python-brace-format
 msgid "This person is also on row {0}."
 msgstr "這個人員也在第 {0} 行。"
+
+msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
+msgstr "此人未達人員設定中的成人年齡。在任何人聯絡此人之前，請先與其家長或監護人談談。"
+
+#, python-brace-format
+msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
+msgstr "此人未達 {0} 歲的成人年齡。在聯絡此人之前，請先與其家長或監護人談談。"
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -28620,9 +28645,18 @@ msgstr "在<b>家庭地址</b>下，<b>我的資料</b>也會顯示會友所屬�
 msgid "Under Budget"
 msgstr "低於預算"
 
+#. Label of the under_adult_age (Check) field in DocType 'Cit Connection Card'
+#. Label of a field in the connection-card Web Form
+msgid "Under the Adult Age"
+msgstr "未達成人年齡"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Under the table, Churchit shows the relatives you don't type on this person:"
 msgstr "在表格下方，Churchit 會顯示您不必在此人身上輸入的親屬："
+
+#, python-brace-format
+msgid "Under {0}?"
+msgstr "未滿 {0} 歲？"
 
 msgid "Undo"
 msgstr "復原"
@@ -30114,8 +30148,8 @@ msgid "Withdrawn"
 msgstr "已撤回"
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
-msgid "Without a household role, a person is an Adult from this age, else a Child."
-msgstr "沒有家庭角色時，達到這個年齡的人為成人，否則為孩子。"
+msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
+msgstr "沒有家庭角色時，達到這個年齡的人為成人，否則為孩子。未達到這個年齡的人的聯絡卡會顯示提示。"
 
 msgid "Witness"
 msgstr "見證人"

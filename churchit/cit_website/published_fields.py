@@ -52,6 +52,10 @@ MEMORIZE_SOURCE = {
 	"access": MEMBERS,
 }
 
+# The Connection Card form asks "Under 18?": its Python puts the Adult Age in the label, and the scan
+# reads only the fields of a Web Form.
+CONNECTION_CARD_SOURCE = {"title": "Connection Card", "route": "connection-card", "access": PUBLIC}
+
 # The member app's endpoints (churchit/portal), each module by the app page it serves at /portal/<route>.
 # A module not listed is badged at /portal itself.
 PORTAL_MODULE_PAGES = {
@@ -189,6 +193,7 @@ def scanned_entries():
 	for fieldname in (*PERSONAL_DETAILS_EDITABLE, *PERSONAL_DETAILS_READ_ONLY):
 		yield PERSONAL_DETAILS_SOURCE, "Cit Person", fieldname
 	yield MEMORIZE_SOURCE, "Cit Bible Memory Item", "word_mistakes"
+	yield CONNECTION_CARD_SOURCE, "Cit People Settings", "adult_age"
 
 
 def schedule_item_entries(doctypes):

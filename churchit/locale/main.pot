@@ -6056,6 +6056,11 @@ msgstr ""
 msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"h3\">Cards from young people</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "<span class=\"h3\">Case notes</span>"
@@ -11305,7 +11310,7 @@ msgstr ""
 
 #: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.js:32
 #, python-brace-format
-msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is an adult, the member's church, and the churches whose replies the member may see."
 msgstr ""
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
@@ -15009,8 +15014,9 @@ msgstr ""
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr ""
 
-#: churchit/cit_people/connected_sites.py:539 churchit/cit_people/people_provider.py:75
-msgid "Churchit takes a contact only from someone who is 18 or older."
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
 msgstr ""
 
 #: churchit/ai/switch.py:171
@@ -18767,7 +18773,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older."
+msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
 msgstr ""
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
@@ -24304,7 +24310,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're an adult, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -35126,6 +35132,12 @@ msgstr ""
 msgid "The call is not valid."
 msgstr ""
 
+#. Description of the 'Under the Adult Age' (Check) field in DocType 'Cit
+#. Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:104
+msgid "The card and its follow-up then show a notice. People Settings sets the age."
+msgstr ""
+
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.py:125
 msgid "The card has no last name. Ask for it."
 msgstr ""
@@ -36084,6 +36096,11 @@ msgstr ""
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr ""
+
 #. Description of a step in the Form Tour 'Church'
 #: churchit/cit_setup/form_tour/church/church.json
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -36674,6 +36691,11 @@ msgstr ""
 #. Description of the 'Setups' (Table) field in DocType 'Cit Room'
 #: churchit/cit_operations/doctype/cit_room/cit_room.json:132
 msgid "The ways this room can be set up. A booking can name one."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The web form never makes a guest give their age. A younger guest can tick the small gray <b>Under 18?</b> box, which shows your own Adult Age, and everyone else counts as an adult."
 msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
@@ -37370,6 +37392,15 @@ msgstr ""
 #: churchit/cit_people/imports/provider.py:77
 #, python-brace-format
 msgid "This person is also on row {0}."
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.js:17
+msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.py:138
+#, python-brace-format
+msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_person/cit_person.js:426
@@ -38715,9 +38746,21 @@ msgstr ""
 msgid "Under Budget"
 msgstr ""
 
+#. Label of the under_adult_age (Check) field in DocType 'Cit Connection Card'
+#. Label of a field in the connection-card Web Form
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:107
+#: churchit/cit_people/web_form/connection_card/connection_card.json:58
+msgid "Under the Adult Age"
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "Under the table, Churchit shows the relatives you don't type on this person:"
+msgstr ""
+
+#: churchit/cit_people/web_form/connection_card/connection_card.py:12
+#, python-brace-format
+msgid "Under {0}?"
 msgstr ""
 
 #: frontend/src/pages/faith/BlurPractice.vue:58
@@ -40668,8 +40711,8 @@ msgid "Withdrawn"
 msgstr ""
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
-#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:34
-msgid "Without a household role, a person is an Adult from this age, else a Child."
+#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:36
+msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
 msgstr ""
 
 #: churchit/cit_people/print_format/baptism_certificate/baptism_certificate.json:30

@@ -4843,6 +4843,10 @@ msgstr "<span class=\"h3\">Капацитет и листа чекања</span>"
 msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
 msgstr "<span class=\"h3\">Картице из EvangelizeIT</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from young people</span>"
+msgstr "<span class=\"h3\">Картице младих особа</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
 msgstr "<span class=\"h3\">Белешке о случају</span>"
@@ -8891,8 +8895,8 @@ msgid "Approve this booking and deny the requests it clashes with?"
 msgstr "Одобрити ову резервацију и одбити захтеве са којима се сукобљава?"
 
 #, python-brace-format
-msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
-msgstr "Одобрити {0}? Тада може да шаље одговоре црквама са листе, највише {1} дневно. Може да види и да ли повезани члан има 18 или више година, цркву тог члана и цркве чије одговоре члан сме да види."
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is an adult, the member's church, and the churches whose replies the member may see."
+msgstr "Одобрити {0}? Тада може да шаље одговоре црквама са листе, највише {1} дневно. Може да види и да ли је повезани члан одрасла особа, цркву тог члана и цркве чије одговоре члан сме да види."
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
@@ -11357,8 +11361,9 @@ msgstr "Churchit приказује слајдове <a href=\"/desk/manual%3A-s
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit почиње са врстама окупљања као што су Недељно јутарње богослужење, Молитвени састанак, Господња вечера, Крштење и Састанак групе. Више можете додати под <b>Врсте окупљања</b> у фасцикли Поставке."
 
-msgid "Churchit takes a contact only from someone who is 18 or older."
-msgstr "Churchit прима контакт само од особе која има 18 или више година."
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
+msgstr "Churchit прихвата Картицу за повезивање особе било ког узраста. Ако је особа испод <b>Узраста одраслих</b> у <b>Подешавањима за особе</b> (у почетку 18), картица приказује наранџасту напомену, а и њена картица праћења почиње напоменом, да би онај ко је контактира прво разговарао са родитељем или старатељем."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit је искључио ВИ приступ (MCP) на овом сајту"
@@ -14115,8 +14120,8 @@ msgid "Established {0}"
 msgstr "Основано {0}"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older."
-msgstr "EvangelizeIT је пратећа апликација која помаже члановима да деле јеванђеље са својим пријатељима. Када је повезан са Churchit, сваког пријатеља који затражи контакт предаје вашој цркви као Картицу за повезивање, подразумевано након што је члан који га познаје остварио први контакт. <b>Како сте чули за нас?</b> почиње са „EvangelizeIT:“ и наводи страницу на којој је пријатељ одговорио. <b>ID одговора</b> повезује картицу са одговором у EvangelizeIT, тако да од једног одговора никада не настају две картице. EvangelizeIT шаље само особе које имају 18 или више година."
+msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
+msgstr "EvangelizeIT је пратећа апликација која помаже члановима да деле јеванђеље са својим пријатељима. Када је повезан са Churchit, сваког пријатеља који затражи контакт предаје вашој цркви као Картицу за повезивање, подразумевано након што је члан који га познаје остварио први контакт. <b>Како сте чули за нас?</b> почиње са „EvangelizeIT:“ и наводи страницу на којој је пријатељ одговорио. <b>ID одговора</b> повезује картицу са одговором у EvangelizeIT, тако да од једног одговора никада не настају две картице."
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -16232,7 +16237,7 @@ msgid "Ibt.Church"
 msgstr "Слање овој цркви одговора особа које су затражиле контакт. Ако управљате овим црквеним сајтом, овим одобравате и апликацију."
 
 msgid "Ibt.Member"
-msgstr "Увид у то да ли имате 18 или више година, вашу цркву и цркве чије одговоре смете да видите. Ништа друго са вашег налога."
+msgstr "Увид у то да ли сте одрасла особа, вашу цркву и цркве чије одговоре смете да видите. Ништа друго са вашег налога."
 
 #. Label of the legacy_id (Data) field in DocType 'Cit Rock RMS Import'
 msgid "Id"
@@ -18126,8 +18131,8 @@ msgid "Members by Last Visit"
 msgstr "Чланови по последњој посети"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
-msgstr "Чланови могу и сами да повежу свој налог са апликацијом. Апликација тада зна њихову цркву, да ли имају 18 или више година и картице којих цркава могу да читају. Може и да провери да ли су картице које је послала обрађене. О вашим особама не види ништа друго."
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're an adult, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
+msgstr "Чланови могу и сами да повежу свој налог са апликацијом. Апликација тада зна њихову цркву, да ли су одрасли и картице којих цркава могу да читају. Може и да провери да ли су картице које је послала обрађене. О вашим особама не види ништа друго."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Members can ask for help on the <b>Benevolence Requests</b> page of the member portal. They click <b>Ask for help</b>, choose who the help is for, and type the amount and the need. The page lists their requests with the status of each. They can change or delete a request only while it's Pending, and they can add a comment that the care team sees."
@@ -25892,6 +25897,11 @@ msgstr "Поља под <b>Желим да</b> потичу са листе Ин
 msgid "The call is not valid."
 msgstr "Позив није важећи."
 
+#. Description of the 'Under the Adult Age' (Check) field in DocType 'Cit
+#. Connection Card'
+msgid "The card and its follow-up then show a notice. People Settings sets the age."
+msgstr "Картица и њена картица праћења тада приказују напомену. Узраст се одређује у Подешавањима за особе."
+
 msgid "The card has no last name. Ask for it."
 msgstr "Картица нема презиме. Питајте за њега."
 
@@ -26648,6 +26658,10 @@ msgstr "Белешка пише линк."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "Напомене проповеди која није објављена и сваки Транскрипт су записи цркве. Да би се послали, ВИ модел не сме да чува копију ваших података (погледајте <a href=\"/desk/manual%3A-foundations\">Приручник: Основе</a>). Особа може користити Проучавање уз ВИ 20 пута на сат."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "Напомена долази из поља <b>Испод узраста одраслих</b> на картици. Churchit га означава када је картица повезана са особом чије је Животно доба Дете и када EvangelizeIT пошаље пријатеља који је рекао да је млађи. Када уносите папирну картицу младе особе, означите поље пре него што сачувате, да би и картица праћења добила напомену."
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "Број ваше CCLI лиценце за ауторска права цркве. У презентацији га последњи слајд песме приказује уз CCLI број песме."
@@ -27120,6 +27134,10 @@ msgstr "Волонтер који је пустио особу при Прове
 #. Description of the 'Setups' (Table) field in DocType 'Cit Room'
 msgid "The ways this room can be set up. A booking can name one."
 msgstr "Начини на које ова просторија може да се постави. Резервација може навести један."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The web form never makes a guest give their age. A younger guest can tick the small gray <b>Under 18?</b> box, which shows your own Adult Age, and everyone else counts as an adult."
+msgstr "Веб-образац ниједног госта не обавезује да наведе узраст. Млађи гост може да означи мало сиво поље <b>Мање од 18 година?</b>, које показује ваш Узраст одраслих, а сви остали се рачунају као одрасли."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The website and the member portal share one look, set like a printed bulletin: serif titles, a double line under each page title and fine lines between entries. The colors come from the <b>Website Theme</b>. To pick one, open <b>Website Settings</b> and, in the Theme section, click a theme in the picker under <b>Website Theme</b>, then save. Each card shows the light and the dark page of its theme. To try a theme before you save, click <b>Preview</b> on its card, and your home page opens in that theme. Only you see the preview."
@@ -27653,6 +27671,13 @@ msgstr "Ова особа је чекирала одлазак, па се њен
 #, python-brace-format
 msgid "This person is also on row {0}."
 msgstr "Ова особа је и у реду {0}."
+
+msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
+msgstr "Ова особа је испод Узраста одраслих у Подешавањима за особе. Разговарајте са родитељем или старатељем пре него што је ико контактира."
+
+#, python-brace-format
+msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
+msgstr "Ова особа је испод узраста одраслих ({0}). Разговарајте са родитељем или старатељем пре него што је контактирате."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -28618,9 +28643,18 @@ msgstr "Под <b>Адресе домаћинства</b>, <b>Моји пода�
 msgid "Under Budget"
 msgstr "Испод буџета"
 
+#. Label of the under_adult_age (Check) field in DocType 'Cit Connection Card'
+#. Label of a field in the connection-card Web Form
+msgid "Under the Adult Age"
+msgstr "Испод узраста одраслих"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Under the table, Churchit shows the relatives you don't type on this person:"
 msgstr "Испод табеле Churchit приказује рођаке које не уносите код ове особе:"
+
+#, python-brace-format
+msgid "Under {0}?"
+msgstr "Мање од {0} година?"
 
 msgid "Undo"
 msgstr "Поништи"
@@ -30112,8 +30146,8 @@ msgid "Withdrawn"
 msgstr "Повучено"
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
-msgid "Without a household role, a person is an Adult from this age, else a Child."
-msgstr "Без улоге у домаћинству, особа је Одрасла од овог узраста, иначе Дете."
+msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
+msgstr "Без улоге у домаћинству, особа је Одрасла од овог узраста, иначе Дете. Картица за повезивање некога млађег приказује напомену."
 
 msgid "Witness"
 msgstr "Сведок"

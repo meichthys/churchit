@@ -5,7 +5,7 @@ sidebar_position: 23
 ---
 A connected site is an app on another website, such as EvangelizeIT, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a [Connection Card](connection-cards.md).
 
-Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people.
+Members can also link their own account to the app. The app then knows their church, whether they're an adult, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people.
 
 :::note[Example]
 Your members share the gospel with EvangelizeIT, which runs at `evangelize.example.org`. Ruth, a Church Manager, opens EvangelizeIT and connects your church website. Churchit asks whether to allow it, she clicks **Allow**, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in **Connection Cards**.
