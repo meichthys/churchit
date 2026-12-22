@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- Peristiwa <b>Meninggal Dunia</b> mencentang <b>Meninggal Dunia</b>, mengisi <b>Tanggal Meninggal</b>, mengubah Status menjadi Tidak Aktif dan, jika Alasan Tidak Aktif belum diisi, mengisi alasannya dengan Deceased. Pasangan orang itu menjadi Janda/Duda. Orang yang sudah meninggal dunia tidak dicantumkan di daftar dan kartu ulang tahun dan ulang tahun pernikahan, warta jemaat, Direktori Jemaat, Buku Alamat, Pos Check-in, dan Email Gereja."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Hasil <b>Tidak Lolos</b> membatalkan pemeriksaan berstatus Lolos milik orang itu yang jenisnya sama dari hari tersebut atau sebelumnya, meskipun belum kedaluwarsa. Agar orang itu kembali berstatus Lolos, catat pemeriksaan baru dengan tanggal <b>Selesai Pada</b> yang lebih baru."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- Peristiwa <b>Pernikahan</b> mengisi <b>Ulang Tahun Pernikahan</b> dan <b>Lama Menikah (Tahun)</b>, jadi Anda tidak mengetiknya. Saat Anda mengatur seseorang menjadi Menikah atau memberinya pasangan baru, Churchit menambahkan peristiwa Pernikahan tanpa tanggal: isi tanggalnya di sana. Centang <b>Tanpa Tahun</b> pada baris Pernikahan bila Anda hanya tahu bulan dan harinya. Buka baris itu untuk melihat <b>Pasangan</b>, yaitu orang yang dinikahi, yang diisi Churchit saat pasangan itu ditautkan."
 
@@ -1641,6 +1645,10 @@ msgstr "- Orang Dewasa dapat mengklik <b>Tambahkan anak</b> (yang usianya di baw
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- Orang Dewasa dapat mengklik <b>Ganti foto</b> untuk memasang foto baru pada keluarga. Foto itu bersifat publik, jadi anggota lain melihatnya di direktori."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- Orang Dewasa yang disebut dalam Larangan Penjemputan yang aktif untuk seorang anak tidak dapat menyunting data anak itu atau menambahkan anak lain."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Aplikasi yang mendaftarkan dirinya mendapat tiga peran ini sebagai Peran yang Diizinkan. Aplikasi yang Anda tambahkan secara manual di OAuth Client tetap memakai peran yang Anda berikan. Aplikasi yang lebih lama mungkin membiarkan setiap pengguna Desk masuk: panel Akses AI mencantumkannya. Jika salah satunya aplikasi AI, atur Peran yang Diizinkan-nya ke Pengelola Gereja, Manajer Sistem dan Church AI User."
@@ -1700,6 +1708,10 @@ msgstr "- Churchit membandingkan setiap orang baru dengan orang yang sudah ada d
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit menghitung periode berikutnya dari pengeluaran terbaru yang dibuatnya untuk misionaris itu. Jika Anda menghapus draf terbaru, Churchit membuat draf itu lagi keesokan harinya. Untuk melewati satu pembayaran, biarkan drafnya tidak dikirim."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit tidak mengeluarkan orang itu dari tim, kelompok, dan kegiatan yang sudah diikutinya, jadi lakukan itu sendiri."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -20896,8 +20908,8 @@ msgstr "Pilih terjemahan gratis yang dibaca gereja Anda, dari Free Use Bible API
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "Pilih orangnya jika ia ada di direktori. Dengan begitu, Verifikasi Penjemputan akan menolaknya."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "Pilih orangnya jika ia ada di direktori. Churchit tidak dapat memblokir nama yang diketik."
 
 msgid "Picked Up"
 msgstr "Sudah Dijemput"
@@ -26102,6 +26114,10 @@ msgstr "Lirik di layar, satu slide untuk setiap bagian lagu. Klik <i>Presentasik
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Lirik di layar. Buat Slide dari ChordPro menggantinya dengan lirik dari sebuah aransemen."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Portal Jemaat menerapkan larangan hanya jika Anda memilih <b>Orang yang Dilarang</b>, bukan jika Anda mengetik nama. Peran staf atau check-in tetap memungkinkan orang itu membuka data anak tersebut, jadi periksa juga peran yang ia miliki."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
 msgstr "Portal Jemaat adalah aplikasi di <code>/portal</code> yang dibuka anggota dan staf dengan login mereka, di ponsel atau komputer. Portal hanya menampilkan kepada seseorang apa yang menjadi miliknya atau apa yang dibagikan gereja kepadanya. Staf yang memiliki data Jemaat membukanya dari menu di bagian atas bilah sisi Desk: pilih <b>Portal Jemaat</b>. Siapa yang mendapat login, dan bagaimana caranya, dijelaskan di Panduan: Jemaat."
@@ -29506,6 +29522,10 @@ msgstr "Selama AI aktif, Churchit memperingatkan Anda, tetapi tetap menyimpan pe
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Selama ini nonaktif, warta jemaat yang menampilkan misionaris bertanda sensitif menolak disimpan, bukan menghilangkan bagian itu secara diam-diam."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "Selama larangan aktif, orang yang dilarang tidak dapat membuka atau mengubah data anak di Portal Jemaat, membuat kartu check-in untuk anak itu, atau menambahkan anak ke rumah tangga tersebut. Jika ia berada dalam keluarga yang sama, ia tetap melihat nama dan usia anak itu di <b>Rumah Tangga Saya</b>."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'

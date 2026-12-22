@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- Събитие <b>Смърт</b> отмята <b>Починал</b>, попълва <b>Дата на смъртта</b>, задава Статус „Неактивно“ и, ако няма зададена причина за неактивност, причина „Починал“. Съпругът или съпругата на лицето става вдовец или вдовица. Починалите са изключени от списъците и картите с рождени дни и годишнини, бюлетина, църковния указател, Rolodex, станцията за чекиране и имейлите на църквата."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Резултат <b>Със забележки</b> отменя за лицето проверките без забележки от същия вид, завършени в същия ден или по-рано, дори ако не са изтекли. За да бъде лицето отново без забележки, запишете нова проверка с по-късна дата в <b>Завършено на</b>."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- Събитие <b>Сватба</b> попълва <b>Годишнина</b> и <b>Години в брак</b>, така че не ги въвеждате вие. Когато зададете на лице „Женен/Омъжена“ или му дадете нов съпруг, Churchit добавя събитие Сватба без дата: попълнете датата там. Отметнете <b>Без година</b> на реда Сватба, когато знаете само месеца и деня. Отворете реда, за да видите <b>Съпруг</b>, лицето, за което са се оженили, което Churchit попълва, когато двойката е свързана."
 
@@ -1641,6 +1645,10 @@ msgstr "- Възрастен може да щракне върху <b>Добав
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- Възрастен може да щракне върху <b>Смяна на снимката</b>, за да постави нова снимка на семейството. Снимката е публична, така че другите членове я виждат в указателя."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- Възрастен, посочен в активно Ограничение за взимане за дадено дете, не може да редактира това дете или да добави друго."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Приложение, което се регистрира само, получава тези три роли като свои Разрешени роли. Приложение, което добавите на ръка в OAuth Client, запазва ролите, които му дадете. По-старите приложения може да позволяват вход на всеки потребител на бюрото: панелът Достъп на ИИ ги изброява. Ако едно е приложение с ИИ, задайте неговите Разрешени роли на Администратор на църквата, Системен администратор и Church AI User."
@@ -1700,6 +1708,10 @@ msgstr "- Churchit сравнява всяко ново лице с лицата
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit отчита следващия период от най-новия разход, който е създал за мисионера. Ако изтриете най-новата чернова, на следващия ден той я създава отново. За да пропуснете едно плащане, оставете черновата му непотвърдена."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit не премахва лицето от екипите, групите и мероприятията, в които вече участва, затова го направете сами."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -20896,8 +20908,8 @@ msgstr "Изберете безплатните преводи, които цъ�
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "Изберете го, когато е в указателя. Проверката на взимането тогава го отказва."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "Изберете лицето, ако е в указателя. Churchit не може да блокира име, което е само въведено като текст."
 
 msgid "Picked Up"
 msgstr "Взето"
@@ -26102,6 +26114,10 @@ msgstr "Текстът на екрана, по един слайд за всяк
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Текстът на екрана. Направете слайдове от ChordPro ги заменя с текста на аранжимент."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Порталът за членове прилага ограничение само когато изберете лицето в полето <b>Лице с ограничение</b>, а не когато въведете име. Роля на служител или роля за чекиране все пак позволява на това лице да отвори записа на детето, затова проверете и ролите на лицето с ограничение."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
 msgstr "Порталът за членове е приложение на <code>/portal</code>, което членовете и служителите отварят със своя вход, на телефон или компютър. Показва на лицето само това, което му принадлежи или което църквата споделя с него. Служителите, които имат запис Лице, го отварят от менюто най-горе в страничната лента на бюрото: изберете <b>Портал за членове</b>. Кой получава вход и как е описано в Ръководство: Хора."
@@ -29506,6 +29522,10 @@ msgstr "Докато ИИ е включен, Churchit ви предупрежд�
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Докато е изключено, бюлетин, в който е представен мисионер, отбелязан като чувствителен, отказва да се запише, вместо тихо да изпусне раздела."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "Докато ограничението е активно, лицето с ограничение не може в портала за членове да отваря или променя данните на детето, да прави пропуск за чекиране на детето или да добавя дете към това домакинство. Ако лицето с ограничение е от същото семейство, то все пак вижда името и възрастта на детето в <b>Моето домакинство</b>."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'

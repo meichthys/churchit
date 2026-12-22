@@ -4,6 +4,7 @@
 import frappe
 from frappe import _
 from frappe.model.document import Document
+from frappe.utils import today
 
 from churchit.church_scope import refuse_another_churches_parent
 
@@ -21,3 +22,15 @@ class CitPickupRestriction(Document):
 			frappe.throw(_("The Restricted Person cannot be the child."))
 		if self.court_order and not frappe.db.get_value("File", {"file_url": self.court_order}, "is_private"):
 			frappe.throw(_("Attach the court order as a private file, so only staff can open it."))
+
+
+def get_restrictions(children: list[str]) -> list[dict]:
+	"""The Pickup Restrictions on *children* that apply today, without their reason or court order."""
+	# church-scope: children the caller already found; the reason and the file stay with the office
+	return frappe.get_all(
+		"Cit Pickup Restriction",
+		filters=[["child", "in", children]],
+		or_filters=[["valid_until", "is", "not set"], ["valid_until", ">=", today()]],
+		fields=["child", "restricted_person", "restricted_name", "description", "valid_until"],
+		order_by="creation asc",
+	)

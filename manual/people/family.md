@@ -88,6 +88,10 @@ A Pickup Restriction names someone who may not collect a child, for example beca
 
 Only Church Manager and Church People Editor users can open a Pickup Restriction. At Verify Pickup, the station shows the restricted person, the child, What the Volunteer Sees and the last day, but never the reason or the court order. It refuses to release the child to that person. Only a Church Manager can override this, with a reason that Churchit records. When the parents are paged, the restricted person doesn't get the page. The list shows **Active** or **Ended** for each restriction.
 
+While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on **My Household**.
+
+The member portal follows a restriction only when you pick the **Restricted Person**, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too.
+
 :::note[Example]
 A court order says that a child's father may not collect her. The office adds a Pickup Restriction with the father as Restricted Person and "Call Pastor Tom at once" in What the Volunteer Sees. If the father comes with the pickup tag, the station shows the warning in red and doesn't let the volunteer release the child.
 :::

@@ -81,6 +81,19 @@ def make_person(first_name, last_name=None, **values):
 	).insert(ignore_permissions=True)
 
 
+def make_restriction(child, restricted_person, **values):
+	"""A Pickup Restriction that keeps *restricted_person* from collecting *child*."""
+	return frappe.get_doc(
+		{
+			"doctype": "Cit Pickup Restriction",
+			"child": child,
+			"restricted_person": restricted_person,
+			"description": "_Test Ask the office",
+			**values,
+		}
+	).insert(ignore_permissions=True)
+
+
 def make_smart_list(
 	name, filters=(("Cit Person", "last_name", "=", "_Test Smart List"),), ref_doctype="Cit Person"
 ):

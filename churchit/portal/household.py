@@ -11,7 +11,7 @@ from churchit.church_scope import is_multi_church, session_person
 from churchit.cit_foundations.doctype.cit_church.cit_church import address_line
 from churchit.cit_ministries.doctype.cit_event.cit_event import TIME_FORMAT, get_time_window
 from churchit.cit_ministries.pre_check_in import get_events, get_household_adults, get_pre_check_in_code
-from churchit.cit_people.household import ADULT, CHILD, get_ages, get_editable_children, members, role_of
+from churchit.cit_people.household import CHILD, can_add_child, get_ages, get_editable_children, members
 from churchit.cit_people.member_access import is_portal_member
 from churchit.contacts import mailing_address
 from churchit.portal.access import require_page, require_person
@@ -53,7 +53,7 @@ def get_household() -> dict:
 			}
 			for row in rows
 		],
-		"add_child": get_add_child(person) if role_of(person) == ADULT else None,
+		"add_child": get_add_child(person) if can_add_child(person) else None,
 	}
 
 

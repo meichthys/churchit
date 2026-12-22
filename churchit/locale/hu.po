@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- A <b>Halál</b> esemény bejelöli az <b>Elhunyt</b> mezőt, kitölti az <b>Elhalálozás dátumát</b>, az Állapotot Inaktívra állítja, és ha nincs Inaktivitási ok megadva, az okot Elhunytra. A személy házastársa Özvegy lesz. Az elhunyt személyek kimaradnak a születésnapi és évfordulós listákból és kártyákból, az értesítőből, a Gyülekezeti címtárból, a Címtárkártyákból, a Beléptetőpontról és a Gyülekezeti e-mailekből."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- A <b>Nem felelt meg</b> eredmény érvényteleníti a személy azonos típusú, megfelelt minősítésű, aznapi vagy korábbi ellenőrzéseit, még akkor is, ha nem jártak le. Ha a személyt újra jóvá szeretné hagyni, rögzítsen új ellenőrzést későbbi <b>Befejezés dátuma</b> értékkel."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- Az <b>Esküvő</b> esemény kitölti az <b>Évfordulót</b> és a <b>Házasság éveit</b>, így nem kell beírnia őket. Ha egy személyt Házasra állít, vagy új házastársat ad neki, a Churchit dátum nélküli Esküvő eseményt ad hozzá: ott töltse ki a dátumot. Jelölje be az <b>Évszám nélkül</b> mezőt az Esküvő soron, ha csak a hónapot és a napot tudja. Nyissa meg a sort a <b>Házastárs</b> megtekintéséhez, vagyis ahhoz, akivel házasságot kötött, amit a Churchit kitölt, ha a pár össze van kapcsolva."
 
@@ -1641,6 +1645,10 @@ msgstr "- A Felnőtt a <b>Gyermek hozzáadása</b> gombra kattinthat (a Felnőtt
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- A Felnőtt a <b>Fénykép módosítása</b> gombra kattinthat, hogy új fényképet tegyen a családra. A fénykép nyilvános, így a többi tag látja a címtárban."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- A gyermekre vonatkozó aktív Átvételi tilalomban megnevezett Felnőtt nem szerkesztheti azt a gyermeket, és nem vehet fel másik gyermeket."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Az az alkalmazás, amely magát regisztrálja, ezt a három szerepkört kapja Engedélyezett szerepköreként. Az az alkalmazás, amelyet kézzel ad hozzá az OAuth-kliensben, megtartja a megadott szerepköröket. A régebbi alkalmazások engedhetik, hogy minden asztali felhasználó bejelentkezzen: az MI-hozzáférés panel felsorolja őket. Ha az egyik MI-alkalmazás, állítsa be az Engedélyezett szerepköreit Gyülekezeti adminisztrátorra, Rendszergazdára és Gyülekezeti MI-felhasználóra."
@@ -1700,6 +1708,10 @@ msgstr "- A Churchit minden új személyt összehasonlít a már meglévőkkel, 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- A Churchit a következő időszakot a misszionáriushoz általa készített legújabb kiadástól számítja. Ha törli a legújabb vázlatot, másnap újra elkészíti. Egy kifizetés kihagyásához hagyja a vázlatát beküldetlenül."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- A Churchit nem veszi ki a személyt azokból a csapatokból, csoportokból és alkalmakból, amelyekben már benne van, ezért ezt Önnek kell megtennie."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -20896,8 +20908,8 @@ msgstr "Válassza ki a gyülekezete által olvasott ingyenes fordításokat a Fr
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "Válassza ki, ha szerepel a címtárban. Az Átvétel ellenőrzése ekkor elutasítja."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "Válassza ki a személyt, ha szerepel a címtárban. A Churchit a beírt nevet nem tudja letiltani."
 
 msgid "Picked Up"
 msgstr "Átvéve"
@@ -26102,6 +26114,10 @@ msgstr "A dalszöveg a kivetítőn, az ének minden részéhez egy dia. A <i>Vet
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "A szöveg a képernyőn. A Diák készítése ChordProból lecseréli őket egy feldolgozás szövegére."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "A tagportál csak akkor veszi figyelembe a tilalmat, ha a <b>Korlátozott személy</b> mezőben kiválasztja a személyt, akkor nem, ha nevet ír be. Munkatársi vagy beléptetési szerepkörrel az illető továbbra is megnyithatja a gyermek rekordját, ezért a szerepköreit is ellenőrizze."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
 msgstr "A tagportál egy alkalmazás a <code>/portal</code> címen, amelyet a tagok és a munkatársak a bejelentkezésükkel nyitnak meg telefonon vagy számítógépen. Egy személynek csak azt mutatja, ami hozzá tartozik, vagy amit a gyülekezet megoszt vele. Az a munkatárs, akinek van Személy rekordja, az asztal oldalsávjának tetején lévő menüből nyitja meg: válassza a <b>Tagportál</b> menüpontot. Hogy ki kap bejelentkezést és hogyan, az a Személyek kézikönyvében szerepel."
@@ -29506,6 +29522,10 @@ msgstr "Amíg az MI be van kapcsolva, a Churchit figyelmezteti, de mégis menti 
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Amíg ki van kapcsolva, az az értesítő, amely érzékeny adatúnak jelölt misszionáriust mutat be, nem menthető, ahelyett hogy csendben elhagyná a szakaszt."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "Amíg a tilalom aktív, a korlátozott személy a tagportálon nem nyithatja meg és nem módosíthatja a gyermek adatait, nem készíthet beléptetési belépőt a gyermeknek, és nem vehet fel gyermeket abba a háztartásba. Ha ugyanahhoz a családhoz tartozik, a gyermek nevét és életkorát továbbra is látja a <b>Háztartásom</b> oldalon."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'

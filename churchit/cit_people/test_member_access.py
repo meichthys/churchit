@@ -16,7 +16,13 @@ from churchit.cit_people.member_access import (
 	refuse_member_edits_beyond_photo,
 )
 from churchit.cit_people.test_household import born, link_user, make_household, set_adult_age
-from churchit.tests.helpers import RollbackEachTest, ensure_user, make_person, make_two_churches
+from churchit.tests.helpers import (
+	RollbackEachTest,
+	ensure_user,
+	make_person,
+	make_restriction,
+	make_two_churches,
+)
 
 PHOTO = "/files/_test_household_photo.png"
 
@@ -84,6 +90,16 @@ class TestPersonAccess(HouseholdAccessTestCase):
 		frappe.set_user(self.father_user)
 
 		self.assertFalse(frappe.has_permission("Cit Person", "read", doc=self.son))
+
+	def test_an_adult_a_pickup_restriction_names_reaches_that_child_no_more(self):
+		make_restriction(self.son, self.father)
+		frappe.set_user(self.father_user)
+
+		for ptype in ("read", "write"):
+			self.assertFalse(frappe.has_permission("Cit Person", ptype, doc=self.son), ptype)
+		self.assertEqual(frappe.get_list("Cit Person", pluck="name"), [self.father])
+		with self.assertRaises(frappe.PermissionError):
+			set_value("Cit Person", self.son, "alergies", "_Test Peanuts")
 
 	def test_staff_are_untouched(self):
 		frappe.set_user(self.staff)
@@ -242,6 +258,15 @@ class TestAddHouseholdChild(HouseholdAccessTestCase):
 		for user in (self.son_user, self.grandmother_user):
 			with self.assertRaises(frappe.PermissionError, msg=user):
 				self.add_child(user)
+
+	def test_an_adult_a_pickup_restriction_names_cannot_add_the_child_again(self):
+		make_restriction(self.son, self.father)
+		with self.assertRaises(frappe.PermissionError):
+			self.add_child(self.father_user, "Tim", years_old=10, gender="Male")
+
+		frappe.set_user("Administrator")
+		link_user(self.mother, "_test_access_mother@example.com")
+		self.assertTrue(self.add_child("_test_access_mother@example.com"))
 
 	def test_a_member_with_no_person_cannot_add_a_child(self):
 		with self.assertRaises(frappe.PermissionError):

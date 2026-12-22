@@ -31,6 +31,7 @@ from churchit.cit_people import household
 from churchit.cit_people.derived import BIRTH
 from churchit.cit_people.doctype.cit_people_settings.cit_people_settings import SHARE_DEFAULTS
 from churchit.cit_people.doctype.cit_person.cit_person import SOURCE_CHECK_IN
+from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
 from churchit.cit_people.membership import VISITOR, living_people_filter
 from churchit.contacts import phone_digits
 
@@ -285,18 +286,6 @@ def get_pickup_family(family: str | None, children: list[dict]) -> dict:
 		pickups=[{**row, **people[row.person]} for row in pickups if row.person in people],
 	)
 	return result
-
-
-def get_restrictions(children: list[str]) -> list[dict]:
-	"""The Pickup Restrictions on *children* that apply today, without their reason or court order."""
-	# church-scope: the children of check-ins the caller may read; the station never sees the reason or the file
-	return frappe.get_all(
-		"Cit Pickup Restriction",
-		filters=[["child", "in", children]],
-		or_filters=[["valid_until", "is", "not set"], ["valid_until", ">=", today()]],
-		fields=["child", "restricted_person", "restricted_name", "description", "valid_until"],
-		order_by="creation asc",
-	)
 
 
 @frappe.whitelist(methods=["POST"])

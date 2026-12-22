@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- Ein Lebensereignis <b>Tod</b> aktiviert <b>Verstorben</b>, füllt <b>Sterbedatum</b> aus, setzt den Status auf Inaktiv und, wenn kein Inaktivitätsgrund gesetzt ist, den Grund auf Verstorben. Der Ehepartner der Person erhält den Familienstand Verwitwet. Verstorbene Personen werden in den Geburtstags- und Hochzeitstagslisten und -karten, im Gemeindeblatt, im Gemeindeverzeichnis, in der Kartei, an der Check-in-Station und bei Gemeinde-E-Mails weggelassen."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Das Ergebnis <b>Nicht bestanden</b> hebt die bestandenen Prüfungen derselben Art auf, die die Person an diesem Tag oder früher abgeschlossen hat, auch wenn sie noch nicht abgelaufen sind. Um die Person wieder freizugeben, erfassen Sie eine neue Prüfung mit einem späteren Datum unter <b>Abgeschlossen am</b>."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- Ein Ereignis <b>Hochzeit</b> füllt <b>Hochzeitstag</b> und <b>Ehejahre</b> aus, sodass Sie sie nicht eingeben. Wenn Sie eine Person auf Verheiratet setzen oder ihr einen neuen Ehepartner geben, fügt Churchit ein Ereignis Hochzeit ohne Datum hinzu: Tragen Sie dort das Datum ein. Haken Sie in der Zeile Hochzeit <b>Ohne Jahr</b> an, wenn Sie nur Monat und Tag kennen. Öffnen Sie die Zeile, um den <b>Ehepartner</b> zu sehen, also die Person, die geheiratet wurde. Churchit füllt ihn aus, wenn das Paar verknüpft ist."
 
@@ -1641,6 +1645,10 @@ msgstr "- Ein Erwachsener kann auf <b>Kind hinzufügen</b> klicken (jünger als 
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- Ein Erwachsener kann auf <b>Foto ändern</b> klicken, um ein neues Foto für die Familie festzulegen. Das Foto ist öffentlich, daher sehen andere Mitglieder es im Verzeichnis."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- Ein Erwachsener, der in einem aktiven Abholverbot für ein Kind genannt ist, kann dieses Kind nicht bearbeiten und kein weiteres Kind hinzufügen."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Eine App, die sich selbst registriert, bekommt diese drei Rollen unter Erlaubte Rollen. Eine App, die Sie von Hand im OAuth-Client hinzufügen, behält die Rollen, die Sie ihr geben. Ältere Apps erlauben vielleicht jedem Schreibtisch-Benutzer, sich einzuloggen: Der Bereich KI-Zugriff listet sie auf. Wenn eine davon eine KI-App ist, legen Sie unter Erlaubte Rollen Gemeindeverwalter, System-Manager und Church AI User fest."
@@ -1700,6 +1708,10 @@ msgstr "- Churchit vergleicht jede neue Person mit den vorhandenen Personen und 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit berechnet den nächsten Zeitraum ab der neuesten Ausgabe, die es für den Missionar erstellt hat. Wenn Sie den neuesten Entwurf löschen, erstellt es diesen Entwurf am nächsten Tag wieder. Um eine Zahlung auszulassen, lassen Sie ihren Entwurf ungebucht."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit entfernt die Person nicht aus den Teams, Gruppen und Veranstaltungen, in denen sie bereits ist. Erledigen Sie das deshalb selbst."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -20896,8 +20908,8 @@ msgstr "Wählen Sie die kostenlosen Übersetzungen, die Ihre Gemeinde liest, aus
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "Wählen Sie die Person aus, wenn sie im Verzeichnis steht. „Abholung prüfen“ weist sie dann ab."
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "Wählen Sie die Person aus, wenn sie im Verzeichnis steht. Churchit kann einen eingetippten Namen nicht sperren."
 
 msgid "Picked Up"
 msgstr "Abgeholt"
@@ -26102,6 +26114,10 @@ msgstr "Der Text auf der Leinwand, eine Folie je Liedteil. Klicken Sie auf <i>Pr
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Der Liedtext auf dem Bildschirm. „Folien aus ChordPro erstellen“ ersetzt ihn durch den Text eines Arrangements."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Das Mitgliederportal beachtet ein Abholverbot nur, wenn Sie die <b>Person mit Abholverbot</b> auswählen, nicht wenn Sie einen Namen eintippen. Mit einer Mitarbeiter- oder Check-in-Rolle kann diese Person den Datensatz des Kindes trotzdem öffnen. Prüfen Sie deshalb auch ihre Rollen."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
 msgstr "Das Mitgliederportal ist eine App unter <code>/portal</code>, die Mitglieder und Mitarbeiter mit ihrem Login auf einem Handy oder Computer öffnen. Es zeigt einer Person nur, was zu ihr gehört oder was die Gemeinde mit ihr teilt. Mitarbeiter mit einem Personen-Datensatz öffnen es über das Menü oben in der Seitenleiste des Schreibtischs: Wählen Sie <b>Mitgliederportal</b>. Wer einen Login bekommt und wie, steht im Handbuch: Personen."
@@ -29506,6 +29522,10 @@ msgstr "Solange KI eingeschaltet ist, warnt Churchit Sie, speichert den Auslöse
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Solange dies ausgeschaltet ist, lässt sich ein Gemeindeblatt, das einen als sensibel markierten Missionar vorstellt, nicht speichern, statt den Abschnitt stillschweigend wegzulassen."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "Solange das Abholverbot aktiv ist, kann die Person mit Abholverbot im Mitgliederportal weder die Angaben des Kindes öffnen oder ändern noch einen Check-in-Pass für das Kind erstellen oder diesem Haushalt ein Kind hinzufügen. Gehört sie zur selben Familie, sieht sie unter <b>Mein Haushalt</b> weiterhin den Namen und das Alter des Kindes."
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'

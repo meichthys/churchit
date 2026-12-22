@@ -21,6 +21,8 @@ Members see their household on the **My Household** page of the member portal: t
 
 - Members click **Edit** beside their own name to change their details. An Adult can also edit each Child under the Adult Age.
 
+- An Adult named in an active [Pickup Restriction](family.md#pickup-restrictions) for a child can't edit that child or add another one.
+
 - An Adult can click **Change photo** to put a new photo on the family. The photo is public, so other members see it in the directory.
 
 - An Adult can click **Add a child** (younger than the Adult Age), and type the first name, last name, birthday and gender. The child joins the household as a Visitor with the Source Portal, the role Child and the relationship Son or Daughter. If the child may already be in Churchit, a Possible Duplicate opens for staff to check.

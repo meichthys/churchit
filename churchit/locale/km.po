@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- ហេតុការណ៍ <b>មរណភាព</b> ធីក <b>បានស្លាប់</b> បំពេញ <b>កាលបរិច្ឆេទស្លាប់</b> កំណត់ស្ថានភាពទៅអសកម្ម ហើយប្រសិនបើមិនទាន់មានមូលហេតុអសកម្ម នោះកំណត់មូលហេតុទៅបានស្លាប់។ ស្វាមី ឬភរិយារបស់បុគ្គលនោះក្លាយជាមេម៉ាយ។ អ្នកដែលបានស្លាប់ត្រូវបានដកចេញពីបញ្ជី និងកាតថ្ងៃកំណើត និងខួប ព្រឹត្តិប័ត្រ សៀវភៅរាយនាមក្រុមជំនុំ Rolodex ស្ថានីយឆែកអ៊ីន និងអ៊ីមែលក្រុមជំនុំ។"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- លទ្ធផល <b>មិនឆ្លងការពិនិត្យ</b> បោះបង់ការត្រួតពិនិត្យដែលឆ្លងរបស់បុគ្គលនោះ ដែលមានប្រភេទដូចគ្នា ហើយបានបញ្ចប់នៅថ្ងៃនោះ ឬមុនថ្ងៃនោះ ទោះបីជាវាមិនទាន់ផុតកំណត់ក៏ដោយ។ ដើម្បីឱ្យបុគ្គលនោះឆ្លងការពិនិត្យម្ដងទៀត សូមកត់ត្រាការត្រួតពិនិត្យថ្មីដែលមានកាលបរិច្ឆេទ <b>បានបញ្ចប់នៅថ្ងៃ</b> ក្រោយថ្ងៃនោះ។"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- ហេតុការណ៍ <b>អាពាហ៍ពិពាហ៍</b> បំពេញ <b>ខួប</b> និង <b>ចំនួនឆ្នាំរៀបការ</b> ដូច្នេះអ្នកមិនចាំបាច់វាយវាទេ។ នៅពេលអ្នកកំណត់បុគ្គលទៅរៀបការ ឬផ្ដល់ស្វាមី ឬភរិយាថ្មី Churchit បន្ថែមហេតុការណ៍អាពាហ៍ពិពាហ៍ដែលគ្មានកាលបរិច្ឆេទ៖ សូមបំពេញកាលបរិច្ឆេទរបស់វានៅទីនោះ។ ធីក <b>គ្មានឆ្នាំ</b> លើជួរអាពាហ៍ពិពាហ៍ នៅពេលអ្នកដឹងតែខែ និងថ្ងៃ។ បើកជួរដើម្បីមើល <b>ស្វាមី ឬភរិយា</b> ជាបុគ្គលដែលពួកគេបានរៀបការជាមួយ ដែល Churchit បំពេញនៅពេលគូត្រូវបានភ្ជាប់។"
 
@@ -1641,6 +1645,10 @@ msgstr "- មនុស្សពេញវ័យអាចចុច <b>បន្ថ
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- មនុស្សពេញវ័យអាចចុច <b>ប្ដូររូបថត</b> ដើម្បីដាក់រូបថតថ្មីលើគ្រួសារ។ រូបថតជាសាធារណៈ ដូច្នេះសមាជិកផ្សេងទៀតឃើញវាក្នុងសៀវភៅរាយនាម។"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- មនុស្សពេញវ័យដែលមានឈ្មោះក្នុងការហាមឃាត់ការមកទទួលកុមារដែលកំពុងសកម្មសម្រាប់កុមារណាម្នាក់ មិនអាចកែសម្រួលកុមារនោះ ឬបន្ថែមកុមារផ្សេងទៀតបានទេ។"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- កម្មវិធីដែលចុះឈ្មោះខ្លួនឯងទទួលបានតួនាទីទាំងបីនេះជាតួនាទីដែលបានអនុញ្ញាតរបស់វា។ កម្មវិធីដែលអ្នកបន្ថែមដោយដៃនៅក្នុង OAuth Client រក្សាតួនាទីដែលអ្នកផ្ដល់ឱ្យ។ កម្មវិធីចាស់ៗអាចអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ការិយាល័យគ្រប់គ្នាចូលគណនី៖ ផ្ទាំងការចូលប្រើ AI រាយវា។ ប្រសិនបើមួយជាកម្មវិធី AI សូមកំណត់តួនាទីដែលបានអនុញ្ញាតរបស់វាទៅអ្នកគ្រប់គ្រងក្រុមជំនុំ អ្នកគ្រប់គ្រងប្រព័ន្ធ និងអ្នកប្រើប្រាស់ AI ក្រុមជំនុំ។"
@@ -1700,6 +1708,10 @@ msgstr "- Churchit ប្រៀបធៀបបុគ្គលថ្មីម្�
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit រាប់រយៈពេលបន្ទាប់ពីចំណាយថ្មីបំផុតដែលវាបានបង្កើតសម្រាប់បេសកជន។ ប្រសិនបើអ្នកលុបសេចក្ដីព្រាងថ្មីបំផុត វាបង្កើតសេចក្ដីព្រាងនោះម្ដងទៀតនៅថ្ងៃបន្ទាប់។ ដើម្បីរំលងការទូទាត់មួយ សូមទុកសេចក្ដីព្រាងរបស់វាមិនដាក់ស្នើ។"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit មិនដកបុគ្គលនោះចេញពីក្រុមការងារ ក្រុម និងការជួបជុំដែលគាត់មានឈ្មោះរួចហើយទេ ដូច្នេះអ្នកត្រូវដកគាត់ចេញដោយខ្លួនឯង។"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -20896,8 +20908,8 @@ msgstr "សូមជ្រើសរើសការបកប្រែឥតគិ
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "សូមជ្រើសរើសគាត់ នៅពេលគាត់នៅក្នុងសៀវភៅរាយនាម។ បន្ទាប់មកការផ្ទៀងផ្ទាត់ការមកទទួលកុមារបដិសេធគាត់។"
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "សូមជ្រើសរើសគាត់ ប្រសិនបើគាត់មាននៅក្នុងសៀវភៅរាយនាម។ Churchit មិនអាចរារាំងឈ្មោះដែលវាយបញ្ចូលបានទេ។"
 
 msgid "Picked Up"
 msgstr "បានមកទទួល"
@@ -26102,6 +26114,10 @@ msgstr "ពាក្យចម្រៀងនៅលើអេក្រង់ ម�
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "អត្ថបទចម្រៀងលើអេក្រង់។ បង្កើតស្លាយពី ChordPro ជំនួសវាដោយអត្ថបទចម្រៀងរបស់ការរៀបចំភ្លេងមួយ។"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "វិបផតថលសមាជិកអនុវត្តតាមការហាមឃាត់ តែនៅពេលអ្នកជ្រើសរើស <b>អ្នកត្រូវបានហាមឃាត់</b> ប៉ុណ្ណោះ មិនមែននៅពេលអ្នកវាយបញ្ចូលឈ្មោះទេ។ តួនាទីបុគ្គលិក ឬតួនាទីឆែកអ៊ីននៅតែអនុញ្ញាតឱ្យបុគ្គលនោះបើកកំណត់ត្រារបស់កុមារបាន ដូច្នេះសូមពិនិត្យតួនាទីរបស់បុគ្គលនោះផងដែរ។"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
 msgstr "វិបផតថលសមាជិកជាកម្មវិធីនៅ <code>/portal</code> ដែលសមាជិក និងបុគ្គលិកបើកដោយគណនីចូលរបស់ខ្លួន លើទូរសព្ទ ឬកុំព្យូទ័រ។ វាបង្ហាញបុគ្គលម្នាក់តែអ្វីដែលជារបស់ពួកគេ ឬអ្វីដែលក្រុមជំនុំចែករំលែកជាមួយពួកគេ។ បុគ្គលិកដែលមានកំណត់ត្រាបុគ្គលបើកវាពីម៉ឺនុយនៅខាងលើរបារចំហៀងការិយាល័យ៖ សូមជ្រើសរើស <b>វិបផតថលសមាជិក</b>។ អ្នកណាទទួលបានគណនីចូល និងរបៀបណា មាននៅក្នុងសៀវភៅណែនាំបុគ្គល។"
@@ -29506,6 +29522,10 @@ msgstr "ខណៈពេល AI បើក Churchit ព្រមានអ្នក 
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "នៅពេលវាបិទ ព្រឹត្តិប័ត្រដែលបង្ហាញបេសកជនដែលបានសម្គាល់ថារសើប នឹងបដិសេធមិនរក្សាទុក ជាជាងដកផ្នែកនោះចេញដោយស្ងាត់ៗ។"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "ខណៈពេលដែលការហាមឃាត់កំពុងសកម្ម អ្នកត្រូវបានហាមឃាត់មិនអាចបើក ឬប្ដូរព័ត៌មានលម្អិតរបស់កុមារក្នុងវិបផតថលសមាជិក មិនអាចបង្កើតប័ណ្ណឆែកអ៊ីនសម្រាប់កុមារ ឬបន្ថែមកុមារទៅក្រុមគ្រួសារនោះបានទេ។ ប្រសិនបើគាត់ស្ថិតក្នុងគ្រួសារតែមួយជាមួយកុមារ គាត់នៅតែឃើញឈ្មោះ និងអាយុរបស់កុមារនៅលើ <b>ក្រុមគ្រួសាររបស់ខ្ញុំ</b>។"
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'

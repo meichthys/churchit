@@ -90,6 +90,33 @@ class TestBackgroundCheck(FrappeTestCase):
 		self.assertFalse(is_cleared(self.person, nowdate(), [self.check_type, other_type]))
 		self.assertFalse(is_cleared(self.person, add_days(nowdate(), 11), [self.check_type]))
 
+	def test_a_newer_not_cleared_result_cancels_the_older_clearance_of_its_type(self):
+		other_type = ensure("Cit Background Check Type", {"type": "_Test Other"})
+		for check_type in (self.check_type, other_type):
+			self._check(check_type=check_type, status="Cleared", completed_on=add_days(nowdate(), -30))
+		self._check(status="Not Cleared", completed_on=add_days(nowdate(), -1))
+
+		self.assertFalse(is_cleared(self.person, nowdate(), [self.check_type]))
+		self.assertTrue(is_cleared(self.person, nowdate(), [other_type]))
+
+	def test_a_clearance_after_a_not_cleared_result_counts(self):
+		self._check(status="Cleared", completed_on=nowdate())
+		self._check(status="Not Cleared", completed_on=add_days(nowdate(), -30))
+
+		self.assertTrue(is_cleared(self.person, nowdate(), [self.check_type]))
+
+	def test_not_cleared_wins_over_a_clearance_of_the_same_day(self):
+		self._check(status="Not Cleared", completed_on=nowdate())
+		self._check(status="Cleared", completed_on=nowdate())
+
+		self.assertFalse(is_cleared(self.person, nowdate(), [self.check_type]))
+
+	def test_a_newer_check_without_a_result_keeps_the_clearance(self):
+		self._check(status="Cleared", completed_on=add_days(nowdate(), -30))
+		self._check(status="Pending")
+
+		self.assertTrue(is_cleared(self.person, nowdate(), [self.check_type]))
+
 
 class TestCheckTypes(RollbackEachTest):
 	def test_child_safety_training_is_seeded_and_a_churchs_change_survives_a_rerun(self):

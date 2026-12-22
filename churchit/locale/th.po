@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- หมุดหมายแบบ <b>การเสียชีวิต</b> ทำเครื่องหมาย <b>เสียชีวิตแล้ว</b> กรอก <b>วันที่เสียชีวิต</b> ตั้งสถานะเป็นไม่ใช้งาน และถ้ายังไม่ได้ตั้งเหตุผลที่ไม่ได้ร่วมแล้ว จะตั้งเหตุผลเป็นเสียชีวิตแล้ว คู่สมรสของบุคคลนั้นจะเป็นหม้าย บุคคลที่เสียชีวิตแล้วจะไม่แสดงในรายชื่อและการ์ดวันเกิดและวันครบรอบแต่งงาน สูจิบัตร ทำเนียบคริสตจักร Rolodex จุดเช็กอิน และอีเมลคริสตจักร"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- ผล <b>ไม่ผ่าน</b> จะยกเลิกการตรวจสอบที่ผ่านของบุคคลนั้นในประเภทเดียวกัน ซึ่งเสร็จสิ้นในวันนั้นหรือก่อนหน้า แม้ยังไม่หมดอายุก็ตาม หากต้องการให้บุคคลนั้นผ่านอีกครั้ง ให้บันทึกการตรวจสอบใหม่ที่มีวันที่ <b>เสร็จสิ้นเมื่อ</b> หลังจากนั้น"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- หมุดหมายแบบ <b>งานแต่งงาน</b> กรอก <b>วันครบรอบแต่งงาน</b> และ <b>จำนวนปีที่สมรส</b> คุณจึงไม่ต้องพิมพ์ เมื่อคุณตั้งบุคคลเป็นสมรสหรือให้คู่สมรสใหม่ Churchit จะเพิ่มหมุดหมายงานแต่งงานที่ไม่มีวันที่ ให้กรอกวันที่ที่นั่น ทำเครื่องหมาย <b>ไม่มีปี</b> ที่แถวงานแต่งงานเมื่อคุณทราบเพียงเดือนและวัน เปิดแถวเพื่อดู <b>คู่สมรส</b> คือบุคคลที่เขาแต่งงานด้วย ซึ่ง Churchit กรอกให้เมื่อเชื่อมคู่สมรสเข้าด้วยกัน"
 
@@ -1641,6 +1645,10 @@ msgstr "- ผู้ใหญ่คลิก <b>เพิ่มเด็ก</b> (
 msgid "- An Adult can click <b>Change photo</b> to put a new photo on the family. The photo is public, so other members see it in the directory."
 msgstr "- ผู้ใหญ่คลิก <b>เปลี่ยนรูป</b> เพื่อใส่รูปใหม่ให้ครอบครัว รูปเป็นสาธารณะ สมาชิกคนอื่นจึงเห็นในทำเนียบ"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "- An Adult named in an active Pickup Restriction for a child can't edit that child or add another one."
+msgstr "- ผู้ใหญ่ที่ถูกระบุชื่อในข้อจำกัดการรับเด็กที่ใช้งานอยู่สำหรับเด็กคนใด จะแก้ไขเด็กคนนั้นหรือเพิ่มเด็กคนอื่นไม่ได้"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- แอปที่ลงทะเบียนตนเองจะได้บทบาททั้งสามนี้เป็นบทบาทที่อนุญาต แอปที่คุณเพิ่มเองใน OAuth Client จะคงบทบาทที่คุณให้ แอปรุ่นเก่าอาจให้ผู้ใช้เดสก์ทุกคนลงชื่อเข้าใช้ได้: แผงการเข้าถึง AI แสดงรายการเหล่านั้น ถ้ามีแอปหนึ่งเป็นแอป AI ให้ตั้งบทบาทที่อนุญาตเป็นผู้จัดการคริสตจักร ผู้จัดการระบบ และผู้ใช้ AI ของคริสตจักร"
@@ -1700,6 +1708,10 @@ msgstr "- Churchit เปรียบเทียบบุคคลใหม่�
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit นับรอบถัดไปจากค่าใช้จ่ายล่าสุดที่สร้างไว้ให้มิชชันนารี ถ้าคุณลบฉบับร่างล่าสุด ระบบจะสร้างฉบับร่างนั้นใหม่ในวันถัดไป หากต้องการข้ามการจ่ายหนึ่งครั้ง ให้ปล่อยฉบับร่างของรอบนั้นไว้โดยไม่ส่ง"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit จะไม่นำบุคคลนั้นออกจากทีม กลุ่ม และกิจกรรมที่บุคคลนั้นอยู่แล้ว คุณจึงต้องนำออกเอง"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
@@ -20896,8 +20908,8 @@ msgstr "เลือกฉบับแปลฟรีที่คริสตจ
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory, and Verify Pickup will refuse them."
-msgstr "เลือกเขาเมื่อเขาอยู่ในทำเนียบ ตรวจสอบการรับเด็กจะปฏิเสธเขา"
+msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgstr "ถ้าบุคคลนั้นอยู่ในทำเนียบ ให้เลือกบุคคลนั้น Churchit ไม่สามารถบล็อกชื่อที่พิมพ์เองได้"
 
 msgid "Picked Up"
 msgstr "รับแล้ว"
@@ -26102,6 +26114,10 @@ msgstr "เนื้อเพลงบนจอ หนึ่งสไลด์�
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "เนื้อร้องบนหน้าจอ สร้างสไลด์จาก ChordPro แทนที่ด้วยเนื้อร้องของการเรียบเรียง"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "พอร์ทัลสมาชิกจะทำตามข้อจำกัดเฉพาะเมื่อคุณเลือก <b>บุคคลที่ถูกจำกัด</b> เท่านั้น ไม่ใช่เมื่อพิมพ์ชื่อ บทบาทเจ้าหน้าที่หรือบทบาทเช็กอินยังทำให้บุคคลนั้นเปิดระเบียนของเด็กได้ จึงต้องตรวจสอบบทบาทของบุคคลนั้นด้วย"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
 msgstr "พอร์ทัลสมาชิกเป็นแอปที่ <code>/portal</code> ซึ่งสมาชิกและเจ้าหน้าที่เปิดด้วยบัญชีของตนบนโทรศัพท์หรือคอมพิวเตอร์ แอปแสดงให้แต่ละคนเห็นเฉพาะสิ่งที่เป็นของตนหรือที่คริสตจักรแบ่งปัน เจ้าหน้าที่ที่มีระเบียนบุคคลเปิดได้จากเมนูที่ด้านบนของแถบด้านข้างเดสก์: เลือก <b>พอร์ทัลสมาชิก</b> ใครได้รับบัญชีและได้อย่างไร อยู่ในคู่มือบุคคล"
@@ -29506,6 +29522,10 @@ msgstr "ขณะที่ AI เปิดอยู่ Churchit เตือน�
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "เมื่อปิดไว้ สูจิบัตรที่แสดงมิชชันนารีซึ่งทำเครื่องหมายว่าข้อมูลอ่อนไหวจะบันทึกไม่ได้ แทนที่จะตัดส่วนนั้นออกไปเงียบๆ"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on <b>My Household</b>."
+msgstr "ขณะที่ข้อจำกัดใช้งานอยู่ บุคคลที่ถูกจำกัดจะเปิดหรือเปลี่ยนข้อมูลของเด็กในพอร์ทัลสมาชิกไม่ได้ สร้างบัตรเช็กอินให้เด็กไม่ได้ และเพิ่มเด็กในครัวเรือนนั้นไม่ได้ หากบุคคลนั้นอยู่ในครอบครัวเดียวกัน จะยังเห็นชื่อและอายุของเด็กใน <b>ครัวเรือนของฉัน</b>"
 
 #. Description of the 'Use AI in Churchit' (Check) field in DocType 'Cit AI
 #. Settings'
