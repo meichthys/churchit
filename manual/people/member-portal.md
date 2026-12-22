@@ -47,6 +47,8 @@ To let a person correct their details without a login, open the Person and click
 
 The link works once, for 7 days. To send a new one, click Send Details Link again. You see this action only if you can change the person and they have a primary email, and the site must have an outgoing email account. The person's timeline shows when you sent it.
 
+You can't send one for a child with an active [Pickup Restriction](family.md#pickup-restrictions), and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead.
+
 :::note[Example]
 Before printing the new directory, the office sends a details link to every family without a login. Each family checks its phone numbers and birthdays and clicks Save, so the office doesn't have to retype anything.
 :::

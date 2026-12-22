@@ -25573,6 +25573,10 @@ msgstr "Bir üyenin Kişisel Bilgiler sayfasında verdiği doğum tarihi. Kaydet
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "<b>Şunları Yapmak İsterim</b> altındaki kutular Tanışma Kartı İlgi Alanı listesinden gelir: Bir gruba katıl, Bir ekipte hizmet et, Kurtuluş hakkında bilgi al, Vaftiz hakkında bilgi al, Üyelik hakkında bilgi al ve Bir pastörle konuş. Bunları yeniden adlandırabilir, silebilir veya kendinizinkini ekleyebilirsiniz. Bir misafir birini işaretlediğinde bir süreç başlatmak için sürece o ilgi alanıyla bir Tanışma Kartı tetikleyicisi ekleyin."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Etkin bir Teslim Alma Kısıtlaması olan bir çocuğun kartına <b>Veya çevrimiçi güncelleyin</b> QR kodu yazdırılmaz ve daha önce yazdırdığınız kod çalışmaz olur."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29519,6 +29523,10 @@ msgstr "Yapay zekâ açıkken ve cümle eksikken bir Sistem Yöneticisi Yapay Ze
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Yapay zekâ açıkken Churchit, misafirlerin veya üyelerin yazdığı kayıtları izleyen bir tetikleyiciyi sizi uyarır ama yine de kaydeder: Maddi Yardım Talebi, Bakım Talebi, Yorum, İletişim, Tanışma Kartı, Form Yanıtı, Faaliyet Başvurusu, Grup Dosyası, Gruba Katılma Talebi, Hizmet Ekibi Görevlendirmesi, Hizmet Ekibi Engeli, Çevrimiçi Bağış, Birey, Dua, Dua İsteği veya Oda Rezervasyonu. Bunların metni yapay zekâ için talimat içerebilir."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Bir çocukla ilgili herhangi bir kısıtlama etkin olduğu sürece, kısıtlanan kişi seçilmeyip yalnızca adı yazılmış olsa bile, Churchit o çocuk için bilgi bağlantısı göndermez ve daha önce gönderilen bağlantılar çalışmaz olur."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Bu kapalıyken, hassas olarak işaretlenmiş bir misyonere yer veren bülten bölümü sessizce çıkarmak yerine kaydedilmeyi reddeder."
@@ -30046,6 +30054,13 @@ msgstr "Bir içe aktarmanın eklediği bireyleri ve aileleri kaldırmak için, �
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Bir üye aynı pasajı aynı çeviride iki kez ekleyemez. <b>Kaldır</b>, bir pasajı ve ilerlemesini listeden çıkarır; bir yöneticinin atadığı pasajı da."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Etkin bir Teslim Alma Kısıtlaması olan bir çocuk için bilgi bağlantısı gönderemezsiniz, çünkü kısıtlanan kişi bağlantıyı açabilir. Bunun yerine bilgileri bu formda değiştirin."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Etkin bir Teslim Alma Kısıtlaması olan bir çocuk için bilgi bağlantısı gönderemezsiniz ve daha önce gönderdiğiniz bağlantı çalışmaz olur. Bağlantıya sahip olan herkes onu açabilir ve bu kişi kısıtlanan kişi olabilir. Bunun yerine çocuğun bilgilerini masaüstünde değiştirin."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

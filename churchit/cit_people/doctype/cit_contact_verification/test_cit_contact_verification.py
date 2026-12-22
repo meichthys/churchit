@@ -34,6 +34,7 @@ from churchit.tests.helpers import (
 	ensure_user,
 	make_address,
 	make_person,
+	make_restriction,
 	make_two_churches,
 )
 
@@ -380,6 +381,15 @@ class TestContactVerification(RollbackEachTest):
 		verification.save()
 		ends = frappe.db.get_value("Web Form Request", requests[0], "expires_on")
 		self.assertLessEqual(get_datetime(ends), now_datetime())
+
+	def test_the_card_of_a_child_with_an_active_pickup_restriction_has_no_link(self):
+		verification = make_verification([self.ann.name, self.bob.name])
+		restriction = make_restriction(self.ann.name, self.bob.name)
+		links = {card["person"]: bool(card["online_qr_code"]) for card in verification.get_cards()}
+		self.assertEqual(links, {self.ann.name: False, self.bob.name: True})
+
+		restriction.delete()
+		self.assertTrue(all(card["online_qr_code"] for card in verification.get_cards()))
 
 	def test_using_the_link_marks_the_card_answered_online(self):
 		verification = make_verification([self.ann.name, self.bob.name])

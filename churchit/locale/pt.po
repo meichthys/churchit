@@ -25573,6 +25573,10 @@ msgstr "A data de nascimento que um membro indica na página Dados pessoais. Ao 
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "As caixas em <b>Gostaria de</b> vêm da lista de Interesses do cartão de contacto: Juntar-me a um grupo, Servir numa equipa, Saber mais sobre a salvação, Saber mais sobre o batismo, Saber mais sobre a membresia e Falar com um pastor, por defeito. Pode renomear, eliminar ou adicionar as suas. Para iniciar um fluxo quando um convidado marca uma, adicione ao fluxo um acionador de Cartão de contacto com esse interesse."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "O cartão de uma criança com uma Restrição de recolha ativa não imprime o código QR <b>Ou atualize online</b>, e um código que já tenha impresso deixa de funcionar."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29519,6 +29523,10 @@ msgstr "Enquanto a IA está ligada e a frase falta, um Gestor do sistema vê <b>
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Enquanto a IA está ligada, o Churchit avisa-o, mas guarda o acionador na mesma, quando este vigia registos que convidados ou membros escrevem: Pedido de auxílio, Pedido de cuidado, Comentário, Comunicação, Cartão de contacto, Resposta de formulário, Inscrição no evento, Ficheiro do grupo, Pedido de adesão ao grupo, Designação da equipa ministerial, Bloqueio da equipa ministerial, Donativo online, Pessoa, Oração, Pedido de oração ou Reserva de sala. O seu texto pode conter instruções para a IA."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Enquanto qualquer restrição sobre uma criança estiver ativa, mesmo uma em que só se escreveu um nome, o Churchit não envia nenhuma ligação de dados da criança, e as ligações enviadas antes deixam de funcionar."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Enquanto estiver desativado, um boletim que destaque um missionário marcado como sensível recusa ser guardado, em vez de retirar a secção sem avisar."
@@ -30046,6 +30054,13 @@ msgstr "Para remover as pessoas e famílias que uma importação adicionou, por 
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Um membro não pode adicionar duas vezes a mesma passagem na mesma tradução. <b>Remover</b> retira da lista uma passagem e o seu progresso, também uma passagem que um gestor tenha atribuído."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Não pode enviar uma ligação de dados de uma criança com uma Restrição de recolha ativa, porque a pessoa com restrição poderia abrir a ligação. Em vez disso, altere os dados neste formulário."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Não pode enviar uma ligação de dados de uma criança com uma Restrição de recolha ativa, e uma ligação que tenha enviado antes deixa de funcionar. Qualquer pessoa que tenha a ligação pode abri-la, e pode ser a pessoa com restrição. Em vez disso, altere os dados da criança no Desk."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

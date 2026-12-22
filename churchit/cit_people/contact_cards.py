@@ -29,7 +29,7 @@ from churchit.cit_communications.doctype.cit_communication_consent.cit_communica
 )
 from churchit.cit_people.address_states import get_full_state
 from churchit.cit_people.derived import BIRTH
-from churchit.cit_people.details_link import get_details_url
+from churchit.cit_people.details_link import get_details_url, opens_restricted_child
 from churchit.cit_people.imports.record import ADDRESS_COLUMNS, get_contact_type
 from churchit.contacts import (
 	ADDRESS_DOCTYPE,
@@ -284,13 +284,15 @@ def forget_card_photos(person: str) -> None:
 
 
 def get_online_link(request: str | None) -> str | None:
-	"""The Update Your Details URL of a card's link, or None when it has none, it was used or it ended."""
+	"""The Update Your Details URL of a card's link, or None when it has none, it was used, it ended or it
+	opens a child with an active Pickup Restriction."""
 	if not request:
 		return None
 	values = frappe.db.get_value("Web Form Request", request, ["first_used_on", "expires_on"], as_dict=True)
 	if not values or values.first_used_on or (values.expires_on and values.expires_on < now_datetime()):
 		return None
-	return get_details_url(frappe.get_doc("Web Form Request", request))
+	link = frappe.get_doc("Web Form Request", request)
+	return None if opens_restricted_child(link) else get_details_url(link)
 
 
 def mark_answered_online(request: Document, method=None) -> None:

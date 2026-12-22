@@ -25573,6 +25573,10 @@ msgstr "Aʼzo Shaxsiy maʼlumotlar sahifasida bergan tugʻilgan sana. Uni saqlas
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "<b>Men xohlayman</b> ostidagi katakchalar Tanishuv kartasidagi qiziqishlar roʻyxatidan olinadi: dastlab Guruhga qoʻshilish, Jamoada xizmat qilish, Najot haqida bilish, Suvga choʻmish haqida bilish, Aʼzolik haqida bilish va Pastor bilan suhbatlashish. Ularni qayta nomlashingiz, oʻchirishingiz yoki oʻzingizniki qoʻshishingiz mumkin. Mehmon birini belgilaganda jarayonni boshlash uchun jarayonga shu qiziqish bilan Tanishuv kartasi ishga tushiruvchisini qoʻshing."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Faol Olib ketish cheklovi bor bolaning kartasiga <b>Yoki onlayn yangilang</b> QR kodi chop etilmaydi va avval chop etgan kodingiz ishlamay qoladi."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29519,6 +29523,10 @@ msgstr "SI yoqilgan va gap yetishmayotgan paytda Tizim menejeri SI kirish paneli
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "SI yoqilgan paytda mehmonlar yoki aʼzolar yozadigan yozuvlarni kuzatadigan ishga tushiruvchi uchun Churchit sizni ogohlantiradi, lekin baribir saqlaydi: Moddiy yordam soʻrovi, Gʻamxoʻrlik soʻrovi, Izoh, Aloqa, Tanishuv kartasi, Shakl javobi, Yigʻilishga roʻyxatdan oʻtish, Guruh fayli, Guruhga qoʻshilish soʻrovi, Xizmat jamoasiga tayinlash, Xizmat jamoasida band kunlar, Onlayn xayriya, Shaxs, Duo, Duo soʻrovi yoki Xonani band qilish. Ularning matni SI uchun koʻrsatmalarni oʻz ichiga olishi mumkin."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Bolaga oid biror cheklov faol ekan, hatto unda shaxs tanlanmay, faqat ismi yozilgan boʻlsa ham, Churchit bu bola uchun maʼlumotlar havolasini yubormaydi va avval yuborilgan havolalar ishlamay qoladi."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Bu oʻchiq boʻlsa, nozik deb belgilangan missioner koʻrsatilgan axborotnoma boʻlimni sezdirmay tashlab yuborish oʻrniga saqlanmaydi."
@@ -30046,6 +30054,13 @@ msgstr "Bitta import qoʻshgan odamlar va oilalarni olib tashlash uchun, masalan
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Aʼzo bir xil parchani bir xil tarjimada ikki marta qoʻsha olmaydi. <b>Olib tashlash</b> parchani va uning rivojlanishini roʻyxatdan olib tashlaydi, menejer tayinlagan parchani ham."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Faol Olib ketish cheklovi bor bola uchun maʼlumotlar havolasini yubora olmaysiz, chunki cheklangan shaxs havolani ochishi mumkin. Buning oʻrniga maʼlumotlarni shu shaklda oʻzgartiring."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Faol Olib ketish cheklovi bor bola uchun maʼlumotlar havolasini yubora olmaysiz va avval yuborgan havolangiz ishlamay qoladi. Havolaga ega boʻlgan har kim uni ocha oladi va u cheklangan shaxs boʻlishi mumkin. Buning oʻrniga bolaning maʼlumotlarini ish stolida oʻzgartiring."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

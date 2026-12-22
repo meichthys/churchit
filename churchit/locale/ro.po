@@ -25573,6 +25573,10 @@ msgstr "Data nașterii pe care o dă un membru pe pagina Date personale. Salvare
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Casetele de sub <b>Aș dori să</b> provin din lista Interese din fișa de legătură: Aderă la un grup, Slujește într-o echipă, Află despre mântuire, Află despre botez, Află despre calitatea de membru și Vorbește cu un pastor, inițial. Le puteți redenumi, șterge sau adăuga pe ale dumneavoastră. Pentru a porni un flux când un oaspete bifează una, adăugați fluxului un declanșator Fișă de legătură cu acel interes."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Pe fișa unui copil cu o Restricție de preluare activă nu se tipărește niciun cod QR <b>Sau actualizați online</b>, iar un cod pe care l-ați tipărit deja nu mai funcționează."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29519,6 +29523,10 @@ msgstr "Cât timp IA este activată și propoziția lipsește, un Administrator 
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Cât timp IA este activată, Churchit vă avertizează, dar salvează totuși declanșatorul, când acesta urmărește înregistrări scrise de oaspeți sau de membri: Cerere de ajutor financiar, Cerere de îngrijire, Comentariu, Comunicare, Fișă de legătură, Răspuns la formular, Înscriere la întâlnire, Fișier al grupului, Cerere de aderare la grup, Repartizare în echipa de slujire, Indisponibilitate în echipa de slujire, Donație online, Persoană, Rugăciune, Cerere de rugăciune sau Rezervare de sală. Textul lor poate conține instrucțiuni pentru IA."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Cât timp este activă orice restricție privind un copil, chiar și una în care s-a tastat doar un nume, Churchit nu trimite niciun link pentru datele copilului, iar linkurile trimise anterior nu mai funcționează."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Cât timp este dezactivată, un buletin care prezintă un misionar marcat ca sensibil refuză să se salveze, în loc să elimine secțiunea fără să spună nimic."
@@ -30046,6 +30054,13 @@ msgstr "Pentru a elimina persoanele și familiile adăugate de un import, de exe
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Un membru nu poate adăuga același pasaj în aceeași traducere de două ori. <b>Elimină</b> scoate din listă un pasaj și progresul lui, inclusiv un pasaj atribuit de un administrator."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Nu puteți trimite un link pentru datele unui copil cu o Restricție de preluare activă, deoarece persoana restricționată ar putea deschide linkul. În schimb, modificați datele în acest formular."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Nu puteți trimite un link pentru datele unui copil cu o Restricție de preluare activă, iar un link pe care l-ați trimis anterior nu mai funcționează. Oricine are linkul îl poate deschide, iar acea persoană ar putea fi chiar persoana restricționată. În schimb, modificați datele copilului în birou."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

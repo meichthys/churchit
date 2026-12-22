@@ -25573,6 +25573,10 @@ msgstr "La data di nascita che un membro indica nella pagina Dettagli personali.
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Le caselle sotto <b>Vorrei</b> provengono dall'elenco Interessi della scheda di benvenuto: Unirmi a un gruppo, Servire in un team, Conoscere la salvezza, Conoscere il battesimo, Conoscere l'appartenenza e Parlare con un pastore all'inizio. Si possono rinominare, eliminare o aggiungere le proprie. Per avviare un flusso quando un ospite ne spunta una, aggiungere al flusso un attivatore Scheda di benvenuto con quell'interesse."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Quando un Divieto di ritiro per un bambino è attivo, la scheda del bambino viene stampata senza il codice QR <b>Oppure aggiorna online</b>, e un codice già stampato smette di funzionare."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29519,6 +29523,10 @@ msgstr "Quando l'IA è attiva e la frase manca, un Amministratore Sistema vede <
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Quando l'IA è attiva, Churchit avvisa, ma salva comunque l'attivatore, quando osserva record che ospiti o membri scrivono: Richiesta di aiuto economico, Richiesta di assistenza, Commento, Comunicazione, Scheda di benvenuto, Risposta al modulo, Iscrizione all'incontro, File del gruppo, Richiesta di adesione al gruppo, Assegnazione al team di ministero, Indisponibilità nel team di ministero, Donazione online, Persona, Preghiera, Richiesta di preghiera o Prenotazione della sala. Il loro testo può contenere istruzioni per l'IA."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Finché un qualsiasi Divieto di ritiro per un bambino è attivo, anche uno in cui si è solo digitato un nome, Churchit non invia alcun collegamento per i dati del bambino, e i collegamenti inviati in precedenza smettono di funzionare."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Finché è disattivato, un bollettino che presenta un missionario contrassegnato come sensibile non si salva, invece di eliminare la sezione senza avvisare."
@@ -30046,6 +30054,13 @@ msgstr "Per rimuovere le persone e le famiglie aggiunte da un'importazione, per 
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Un membro non può aggiungere due volte lo stesso passo nella stessa versione. <b>Rimuovi</b> toglie dall'elenco un passo e il suo avanzamento, anche un passo assegnato da un responsabile."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Finché un Divieto di ritiro per un bambino è attivo, non si può inviare un collegamento per i dati del bambino, perché la persona soggetta a divieto potrebbe aprirlo. Modificare invece i dati in questo modulo."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Quando un Divieto di ritiro per un bambino è attivo, non si può inviare un collegamento di questo tipo, e un collegamento inviato in precedenza smette di funzionare. Chiunque abbia il collegamento può aprirlo, e potrebbe trattarsi della persona soggetta a divieto. Modificare invece i dati del bambino nella scrivania."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

@@ -25573,6 +25573,10 @@ msgstr "Den fødselsdato, et medlem angiver på siden Personlige oplysninger. N�
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Felterne under <b>Jeg vil gerne</b> kommer fra listen Interesser på kontaktkort: Kom med i en gruppe, Tjen i et team, Lær om frelse, Lær om dåb, Lær om medlemskab og Tal med en præst til at begynde med. Du kan omdøbe, slette eller tilføje dine egne. For at starte en proces, når en gæst markerer en, skal du tilføje en kontaktkortudløser med den interesse til processen."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Kortet for et barn med et aktivt afhentningsforbud udskrives uden QR-koden <b>Eller opdater online</b>, og en kode, du allerede har udskrevet, holder op med at virke."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29519,6 +29523,10 @@ msgstr "Mens AI er slået til, og sætningen mangler, ser en systemadministrator
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Mens AI er slået til, advarer Churchit dig, men gemmer stadig udløseren, når den overvåger poster, som gæster eller medlemmer skriver: Anmodning om hjælp, Omsorgsanmodning, Kommentar, Kommunikation, Kontaktkort, Formularsvar, Arrangementstilmelding, Gruppefil, Anmodning om optagelse i gruppe, Tildeling til tjenesteteam, Fravær fra tjenesteteam, Onlinedonation, Person, Bøn, Bønneønske eller Lokalebooking. Deres tekst kan rumme instruktioner til AI'en."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Så længe et afhentningsforbud for et barn er aktivt, også et med et indtastet navn, sender Churchit intet link til oplysninger for barnet, og links, der er sendt tidligere, holder op med at virke."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Så længe den er slået fra, kan en ugeseddel, der fremhæver en missionær markeret som følsom, ikke gemmes, i stedet for at sektionen bare udelades i stilhed."
@@ -30046,6 +30054,13 @@ msgstr "For at fjerne de personer og familier, som én import tilføjede, f.eks.
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Et medlem kan ikke tilføje det samme skriftsted i den samme oversættelse to gange. <b>Fjern</b> tager et skriftsted og dets fremgang af listen, også et skriftsted, som en leder har tildelt."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Du kan ikke sende et link til oplysninger for et barn med et aktivt afhentningsforbud, fordi den begrænsede person vil kunne åbne det. Ret i stedet oplysningerne på denne formular."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Du kan ikke sende et link til oplysninger for et barn med et aktivt afhentningsforbud, og et link, du har sendt tidligere, holder op med at virke. Alle, der har linket, kan åbne det, og det kan være den begrænsede person. Ret i stedet barnets oplysninger på skrivebordet."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

@@ -25573,6 +25573,10 @@ msgstr "تاریخ تولدی که عضو در صفحه اطلاعات شخصی 
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "کادرهای زیر <b>مایلم</b> از فهرست علاقه‌مندی‌های کارت آشنایی می‌آیند: پیوستن به یک گروه، خدمت در یک تیم، آشنایی با نجات، آشنایی با تعمید، آشنایی با عضویت و صحبت با یک شبان در آغاز. می‌توانید آن‌ها را تغییر نام دهید، حذف کنید یا مورد خودتان را اضافه کنید. برای شروع یک روند وقتی مهمانی یکی را علامت می‌زند، یک آغازگر کارت آشنایی با آن علاقه‌مندی را به روند اضافه کنید."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "روی کارت کودکی که محدودیت تحویل فعال دارد، کد QR با عنوان <b>یا آنلاین به‌روزرسانی کنید</b> چاپ نمی‌شود، و کدی که قبلاً چاپ کرده‌اید از کار می‌افتد."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29519,6 +29523,10 @@ msgstr "تا وقتی هوش مصنوعی روشن است و جمله وجود �
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "تا وقتی هوش مصنوعی روشن است، Churchit به شما هشدار می‌دهد، اما باز هم آغازگر را ذخیره می‌کند، وقتی رکوردهایی را که مهمانان یا اعضا می‌نویسند زیر نظر دارد: درخواست کمک خیریه، درخواست مراقبت، دیدگاه، ارتباط، کارت آشنایی، پاسخ فرم، ثبت‌نام جلسه، فایل گروه، درخواست پیوستن به گروه، تخصیص تیم خدمت، تاریخ‌های عدم حضور تیم خدمت، کمک مالی آنلاین، فرد، دعا، درخواست دعا یا رزرو اتاق. متن آن‌ها می‌تواند دستورهایی برای هوش مصنوعی داشته باشد."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "تا وقتی هرگونه محدودیتی برای کودک فعال است، حتی اگر در آن به‌جای انتخاب فرد، نام او تایپ شده باشد، Churchit برای آن کودک پیوند اطلاعات نمی‌فرستد و پیوندهایی که پیش‌تر فرستاده شده‌اند از کار می‌افتند."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "وقتی خاموش باشد، بولتنی که مبشری با علامت حساس را معرفی می‌کند ذخیره نمی‌شود، به‌جای اینکه آن بخش را بی‌صدا حذف کند."
@@ -30046,6 +30054,13 @@ msgstr "برای حذف افراد و خانواده‌هایی که یک درو
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "عضو نمی‌تواند یک قسمت را در یک ترجمه دو بار اضافه کند. <b>حذف</b> یک قسمت و پیشرفت آن را از فهرست برمی‌دارد، حتی قسمتی را که مدیر اختصاص داده است."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "نمی‌توانید برای کودکی که محدودیت تحویل فعال دارد پیوند اطلاعات بفرستید، چون ممکن است فرد محدودشده آن را باز کند. به‌جای آن، اطلاعات را در همین فرم تغییر دهید."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "نمی‌توانید برای کودکی که محدودیت تحویل فعال دارد پیوند اطلاعات بفرستید، و پیوندی که پیش‌تر فرستاده‌اید از کار می‌افتد. هر کس پیوند را داشته باشد می‌تواند آن را باز کند، و آن شخص ممکن است فرد محدودشده باشد. به‌جای آن، اطلاعات کودک را در پیشخوان تغییر دهید."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

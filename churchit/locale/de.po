@@ -25573,6 +25573,10 @@ msgstr "Das Geburtsdatum, das ein Mitglied auf der Seite Persönliche Angaben an
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Die Kästchen unter <b>Ich möchte</b> kommen aus der Liste Kontaktkarten-Interesse: anfangs Einer Gruppe beitreten, In einem Team mitarbeiten, Mehr über Bekehrung erfahren, Mehr über Taufe erfahren, Mehr über Mitgliedschaft erfahren und Mit einem Pastor sprechen. Sie können sie umbenennen, löschen oder eigene hinzufügen. Um einen Ablauf zu starten, wenn ein Gast eines davon ankreuzt, fügen Sie dem Ablauf einen Auslöser Kontaktkarte mit diesem Interesse hinzu."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Ist für ein Kind ein Abholverbot aktiv, wird seine Karte ohne den QR-Code <b>Oder online aktualisieren</b> gedruckt, und ein bereits gedruckter Code funktioniert nicht mehr."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29519,6 +29523,10 @@ msgstr "Solange KI eingeschaltet ist und der Satz fehlt, sieht ein System-Manage
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Solange KI eingeschaltet ist, warnt Churchit Sie, speichert den Auslöser aber trotzdem, wenn er Datensätze überwacht, die Gäste oder Mitglieder schreiben: Hilfsantrag, Betreuungsanfrage, Kommentar, Kommunikation, Kontaktkarte, Formularantwort, Veranstaltungsanmeldung, Gruppendatei, Beitrittsanfrage, Diensteinteilung, Dienst-Abwesenheit, Online-Spende, Person, Gebet, Gebetsanliegen oder Raumbuchung. Ihr Text kann Anweisungen für die KI enthalten."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Solange irgendein Abholverbot für ein Kind aktiv ist, auch eines mit eingetipptem Namen, sendet Churchit für das Kind keinen Link zu den Angaben, und früher gesendete Links funktionieren nicht mehr."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Solange dies ausgeschaltet ist, lässt sich ein Gemeindeblatt, das einen als sensibel markierten Missionar vorstellt, nicht speichern, statt den Abschnitt stillschweigend wegzulassen."
@@ -30046,6 +30054,13 @@ msgstr "Wenn Sie die Personen und Familien entfernen möchten, die ein Import hi
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Ein Mitglied kann dieselbe Bibelstelle in derselben Übersetzung nicht zweimal hinzufügen. <b>Entfernen</b> nimmt eine Bibelstelle samt Fortschritt von der Liste, auch eine Bibelstelle, die ein Verwalter zugewiesen hat."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Solange für ein Kind ein Abholverbot aktiv ist, können Sie keinen Link zu den Angaben senden, weil die Person mit Abholverbot ihn öffnen könnte. Ändern Sie die Angaben stattdessen in diesem Formular."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Ist für ein Kind ein Abholverbot aktiv, können Sie keinen solchen Link senden, und ein früher gesendeter Link funktioniert nicht mehr. Jeder, der den Link hat, kann ihn öffnen, und das könnte die Person mit Abholverbot sein. Ändern Sie die Angaben des Kindes stattdessen im Schreibtisch."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

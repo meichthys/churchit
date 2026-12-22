@@ -25573,6 +25573,10 @@ msgstr "Дата народження, яку член указує на сто�
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Поля в розділі <b>Я хотів би</b> беруться зі списку інтересів картки знайомства: спочатку «Долучитися до групи», «Служити в команді», «Дізнатися про спасіння», «Дізнатися про хрещення», «Дізнатися про членство» та «Поговорити з пастором». Ви можете перейменовувати, видаляти чи додавати власні. Щоб запустити процес, коли гість позначає один із них, додайте до процесу тригер картки знайомства з цим інтересом."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "На картці дитини з активним обмеженням на забирання QR-код <b>Або оновіть онлайн</b> не друкується, а вже надрукований вами код перестає діяти."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29519,6 +29523,10 @@ msgstr "Коли ШІ ввімкнено, а речення бракує, мен
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Поки ШІ ввімкнено, Churchit попереджає вас, але все одно зберігає тригер, коли той стежить за записами, які пишуть гості чи члени: запит на матеріальну допомогу, запит на опіку, коментар, комунікація, картка знайомства, відповідь на форму, реєстрація на захід, файл групи, запит на приєднання до групи, призначення в команді служіння, блок команди служіння, онлайн-пожертвування, особа, молитва, молитовна потреба чи бронювання кімнати. Їхній текст може містити інструкції для ШІ."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Поки активне будь-яке обмеження на забирання дитини, навіть те, у якому ім’я лише введено вручну, Churchit не надсилає посилання на дані цієї дитини, а надіслані раніше посилання перестають діяти."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Поки це вимкнено, бюлетень, у якому є місіонер із позначкою «Конфіденційний», не збережеться, а не мовчки пропустить розділ."
@@ -30046,6 +30054,13 @@ msgstr "Щоб видалити людей і сім’ї, додані одни
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Член не може двічі додати той самий уривок в тому самому перекладі. <b>Видалити</b> прибирає уривок і його прогрес зі списку, зокрема й уривок, призначений адміністратором."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Не можна надіслати посилання на дані дитини з активним обмеженням на забирання, бо це посилання може відкрити особа з обмеженням. Натомість змініть дані на цій формі."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Для дитини з активним обмеженням на забирання надіслати посилання не можна, а те, яке ви надіслали раніше, перестає діяти. Відкрити посилання може кожен, хто його має, і це може бути особа з обмеженням. Натомість змініть дані дитини на робочому місці."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

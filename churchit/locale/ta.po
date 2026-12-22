@@ -25573,6 +25573,10 @@ msgstr "ஓர் உறுப்பினர் தனிப்பட்ட வ
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "<b>நான் விரும்புவது</b> என்பதன் கீழ் உள்ள பெட்டிகள் அறிமுக அட்டை ஆர்வப் பட்டியலிலிருந்து வருகின்றன: தொடக்கத்தில் குழுவில் சேருங்கள், அணியில் ஊழியம் செய்யுங்கள், இரட்சிப்பைப் பற்றிக் கற்றுக்கொள்ளுங்கள், ஞானஸ்நானத்தைப் பற்றிக் கற்றுக்கொள்ளுங்கள், உறுப்புரிமையைப் பற்றிக் கற்றுக்கொள்ளுங்கள், போதகருடன் பேசுங்கள். நீங்கள் மறுபெயரிடலாம், நீக்கலாம் அல்லது சொந்தமாகச் சேர்க்கலாம். ஒரு விருந்தினர் ஒன்றை டிக் செய்யும்போது நடைமுறையைத் தொடங்க, அந்த ஆர்வத்துடன் ஓர் அறிமுக அட்டைத் தூண்டியை நடைமுறையில் சேர்க்கவும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "அழைத்துச் செல்லும் கட்டுப்பாடு செயலில் உள்ள குழந்தையின் அட்டையில் <b>அல்லது ஆன்லைனில் புதுப்பிக்கவும்</b> QR குறியீடு அச்சிடப்படாது, மேலும் நீங்கள் ஏற்கெனவே அச்சிட்ட குறியீடு இனி செயல்படாது."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29519,6 +29523,10 @@ msgstr "AI இயக்கத்தில் இருந்து வாக்�
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "AI இயக்கத்தில் இருக்கும்போது, விருந்தினர்களோ உறுப்பினர்களோ எழுதும் பதிவுகளைத் தூண்டி கவனிக்கும்போது Churchit உங்களை எச்சரிக்கிறது, ஆனாலும் தூண்டியைச் சேமிக்கிறது: நிதியுதவிக் கோரிக்கை, பராமரிப்புக் கோரிக்கை, கருத்து, தகவல்தொடர்பு, அறிமுக அட்டை, படிவ பதில், கூடுகைப் பெயர்ப்பதிவு, குழுக் கோப்பு, குழுவில் சேரும் கோரிக்கை, ஊழிய அணி ஒதுக்கீடு, ஊழிய அணித் தடை, ஆன்லைன் நன்கொடை, நபர், ஜெபம், ஜெப விண்ணப்பம் அல்லது அறை முன்பதிவு. அவற்றின் உரையில் AI-க்கான கட்டளைகள் இருக்கலாம்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "குழந்தைக்கான ஏதேனும் ஒரு கட்டுப்பாடு செயலில் இருக்கும் வரை, அதில் நபரைத் தேர்ந்தெடுக்காமல் பெயரை மட்டும் தட்டச்சு செய்திருந்தாலும், Churchit அந்தக் குழந்தைக்கான விவரங்கள் இணைப்பை அனுப்பாது, முன்பு அனுப்பிய இணைப்புகளும் இனி செயல்படாது."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "இது முடக்கப்பட்டிருக்கும்போது, உணர்திறன் மிக்கவர் எனக் குறிக்கப்பட்ட மிஷனரியைக் கொண்ட சபை மடல், அந்தப் பகுதியை அமைதியாக நீக்காமல், சேமிக்க மறுக்கும்."
@@ -30046,6 +30054,13 @@ msgstr "ஓர் இறக்குமதி சேர்த்த நபர்
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "ஒரு உறுப்பினர் ஒரே மொழிபெயர்ப்பில் ஒரே வேதப்பகுதியை இரண்டு முறை சேர்க்க முடியாது. <b>நீக்கு</b> என்பது ஒரு வேதப்பகுதியையும் அதன் முன்னேற்றத்தையும் பட்டியலிலிருந்து எடுத்துவிடும், மேலாளர் ஒதுக்கிய வேதப்பகுதியையும் சேர்த்து."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "அழைத்துச் செல்லும் கட்டுப்பாடு செயலில் உள்ள குழந்தைக்கான விவரங்கள் இணைப்பை நீங்கள் அனுப்ப முடியாது, ஏனெனில் கட்டுப்படுத்தப்பட்ட நபர் அந்த இணைப்பைத் திறக்கக்கூடும். அதற்குப் பதிலாக, இந்தப் படிவத்திலேயே விவரங்களை மாற்றவும்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "அழைத்துச் செல்லும் கட்டுப்பாடு செயலில் உள்ள குழந்தைக்கான விவரங்கள் இணைப்பை நீங்கள் அனுப்ப முடியாது, மேலும் நீங்கள் முன்பு அனுப்பிய இணைப்பு இனி செயல்படாது. இணைப்பை வைத்திருக்கும் எவராலும் அதைத் திறக்க முடியும், அவர் கட்டுப்படுத்தப்பட்ட நபராக இருக்கக்கூடும். அதற்குப் பதிலாக, குழந்தையின் விவரங்களை டெஸ்க்கில் மாற்றவும்."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

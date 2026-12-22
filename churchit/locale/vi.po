@@ -25573,6 +25573,10 @@ msgstr "Ngày sinh mà thành viên nhập trên trang Thông tin cá nhân. Lư
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Các ô dưới <b>Tôi muốn</b> đến từ danh sách Mối quan tâm trên thẻ kết nối: ban đầu là Tham gia một nhóm, Phục vụ trong một đội, Tìm hiểu về sự cứu rỗi, Tìm hiểu về báp-têm, Tìm hiểu về tư cách thành viên và Trò chuyện với mục sư. Bạn có thể đổi tên, xóa hoặc thêm mục của riêng bạn. Để bắt đầu một quy trình khi khách đánh dấu một mục, hãy thêm vào quy trình một điều kiện kích hoạt Thẻ kết nối với mối quan tâm đó."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The card of a child with an active Pickup Restriction prints no <b>Or update online</b> QR code, and one you already printed stops working."
+msgstr "Thẻ của một trẻ có Hạn chế đón đang hoạt động không in mã QR <b>Hoặc cập nhật trực tuyến</b>, và mã bạn đã in trước đó sẽ ngừng hoạt động."
+
 #. Description of the 'Fee Percent' (Percent) field in DocType 'Cit Giving
 #. Gateway'
 msgid "The card rate this gateway charges, for example 2.9."
@@ -29519,6 +29523,10 @@ msgstr "Khi AI bật mà thiếu câu này, Người quản lý hệ thống th�
 msgid "While AI is on, Churchit warns you, but still saves the trigger, if it watches records that guests or members write: Alms Request, Care Request, Comment, Communication, Connection Card, Form Response, Event Sign-Up, Group File, Group Join Request, Ministry Team Assignment, Ministry Team Block, Online Donation, Person, Prayer, Prayer Request or Room Booking. Their text can hold instructions for the AI."
 msgstr "Khi AI bật, Churchit cảnh báo bạn, nhưng vẫn lưu điều kiện kích hoạt, khi nó theo dõi các bản ghi do khách hoặc thành viên viết: Yêu cầu trợ giúp tài chính, Yêu cầu chăm sóc, Bình luận, Giao tiếp, Thẻ kết nối, Câu trả lời biểu mẫu, Đăng ký tham gia buổi nhóm, Tập tin nhóm, Yêu cầu tham gia nhóm, Phân công đội phục vụ, Ngày không thể phục vụ, Khoản dâng trực tuyến, Người, Cầu nguyện, Nan đề cầu nguyện hoặc Đặt phòng. Văn bản của chúng có thể chứa chỉ thị cho AI."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
+msgstr "Trong khi một trẻ có bất kỳ hạn chế nào đang hoạt động, kể cả hạn chế chỉ được gõ tên, Churchit không gửi liên kết thông tin nào của trẻ đó, và các liên kết đã gửi trước đó sẽ ngừng hoạt động."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Khi mục này đang tắt, bản tin giới thiệu một giáo sĩ được đánh dấu nhạy cảm sẽ không lưu được, thay vì âm thầm bỏ mục đó."
@@ -30046,6 +30054,13 @@ msgstr "Để xóa những người và gia đình mà một lần nhập dữ l
 #. Paragraph text in the Manual: Study Workspace
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Một thành viên không thể thêm cùng một phân đoạn trong cùng một bản dịch hai lần. <b>Xóa</b> gỡ một phân đoạn và tiến độ của nó khỏi danh sách, kể cả phân đoạn do người quản lý giao."
+
+msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
+msgstr "Bạn không thể gửi liên kết thông tin của một trẻ có Hạn chế đón đang hoạt động, vì người bị hạn chế có thể mở liên kết đó. Thay vào đó, hãy đổi thông tin ngay trên biểu mẫu này."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "You can't send one for a child with an active Pickup Restriction, and a link you sent earlier stops working. Anyone who has the link can open it, and that could be the restricted person. Change the child's details in the desk instead."
+msgstr "Bạn không thể gửi liên kết thông tin của một trẻ có Hạn chế đón đang hoạt động, và liên kết bạn đã gửi trước đó sẽ ngừng hoạt động. Bất kỳ ai có liên kết đều có thể mở liên kết, và người đó có thể chính là người bị hạn chế. Thay vào đó, hãy đổi thông tin của trẻ trong bàn làm việc."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "You can't turn on a shipped notification itself. To use one, make a copy:"

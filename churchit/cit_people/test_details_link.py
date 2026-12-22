@@ -6,16 +6,18 @@ from unittest import mock
 
 import frappe
 from frappe.model import no_value_fields
-from frappe.utils import add_days, get_datetime, now_datetime
-from frappe.website.doctype.web_form.web_form import accept
+from frappe.utils import add_days, get_datetime, now_datetime, nowdate
+from frappe.website.doctype.web_form.web_form import accept, get_form_data
 
 from churchit.cit_people.details_link import DETAILS_FORM, LINK_DAYS, send_details_link
 from churchit.cit_people.member_access import PERSONAL_DETAILS_EDITABLE, PERSONAL_DETAILS_READ_ONLY
+from churchit.cit_people.test_household import link_user, make_household, set_adult_age
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
 	force_single_church,
 	make_person,
+	make_restriction,
 	make_two_churches,
 )
 
@@ -68,6 +70,19 @@ class DetailsLinkTestCase(RollbackEachTest):
 			return accept(DETAILS_FORM, frappe.as_json(data), web_form_request_key=request.key)
 		finally:
 			frappe.set_user("Administrator")
+
+	def open_as_guest(self, request, person):
+		"""The page's context, as Frappe builds it for whoever has the link."""
+		self.addCleanup(setattr, frappe.local, "path", getattr(frappe.local, "path", None))
+		frappe.set_user("Guest")
+		frappe.local.form_dict = frappe._dict(name=person, is_edit=1, web_form_request_key=request.key)
+		frappe.local.path = f"{DETAILS_FORM}/{person}/edit"
+		context = frappe._dict()
+		try:
+			frappe.get_doc("Web Form", DETAILS_FORM).get_context(context)
+		finally:
+			frappe.set_user("Administrator")
+		return context
 
 
 class TestSendDetailsLink(DetailsLinkTestCase):
@@ -207,19 +222,97 @@ class TestUpdateYourDetails(DetailsLinkTestCase):
 	def test_the_page_sends_only_the_forms_fields(self):
 		person = self.make_holder(life_events=[{"event_type": "Birth", "date": "1980-03-03"}])
 		request = self.send_link(person.name)
-		self.addCleanup(setattr, frappe.local, "path", getattr(frappe.local, "path", None))
-		frappe.set_user("Guest")
-		frappe.local.form_dict = frappe._dict(name=person.name, is_edit=1, web_form_request_key=request.key)
-		frappe.local.path = f"{DETAILS_FORM}/{person.name}/edit"
 
-		context = frappe._dict()
-		frappe.get_doc("Web Form", DETAILS_FORM).get_context(context)
+		context = self.open_as_guest(request, person.name)
 
 		self.assertEqual(context.reference_doc["first_name"], "_Test Details")
 		self.assertEqual(str(context.reference_doc["birthday"]), "1980-03-03")
 		self.assertEqual([row["email_address"] for row in context.reference_doc["emails"]], [EMAIL])
 		self.assertNotIn("medical_notes", context.reference_doc)
 		self.assertNotIn("addresses", context.reference_doc)
+
+
+class TestRestrictedChild(DetailsLinkTestCase):
+	"""Whoever has the link can open it, so no link opens a child with an active Pickup Restriction."""
+
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		force_single_church()
+
+	def setUp(self):
+		super().setUp()
+		self.child = self.make_holder().name
+		self.father = make_person("_Test Details", "Father").name
+
+	def test_no_link_is_sent_until_the_restriction_ends(self):
+		restriction = make_restriction(self.child, self.father, valid_until=nowdate())
+		with self.assertRaisesRegex(frappe.ValidationError, "active Pickup Restriction"):
+			send_details_link(self.child)
+		self.sendmail.assert_not_called()
+
+		restriction.db_set("valid_until", add_days(nowdate(), -1))
+		self.assertEqual(send_details_link(self.child), EMAIL)
+
+	def test_a_typed_name_stops_the_link_too(self):
+		make_restriction(self.child, None, restricted_name="_Test Stranger")
+		with self.assertRaisesRegex(frappe.ValidationError, "active Pickup Restriction"):
+			send_details_link(self.child)
+
+	def test_a_link_sent_before_the_restriction_neither_shows_nor_changes_the_child(self):
+		request = self.send_link(self.child)
+		self.assertEqual(self.open_as_guest(request, self.child).reference_doc["last_name"], "Holder")
+		restriction = make_restriction(self.child, self.father)
+
+		with self.assertRaisesRegex(frappe.exceptions.LinkExpired, "has expired"):
+			self.open_as_guest(request, self.child)
+		with self.assertRaises(frappe.exceptions.LinkExpired):
+			get_form_data("Cit Person", self.child, DETAILS_FORM, request.key)
+		with self.assertRaises(frappe.exceptions.LinkExpired):
+			self.save_as_guest(request, form_data(self.child, first_name="_Test Changed"))
+		self.assertEqual(frappe.db.get_value("Cit Person", self.child, "first_name"), "_Test Details")
+
+		restriction.delete()
+		self.save_as_guest(request, form_data(self.child, first_name="_Test Changed"))
+		self.assertEqual(frappe.db.get_value("Cit Person", self.child, "first_name"), "_Test Changed")
+
+	def test_the_link_stays_closed_when_the_clock_goes_back(self):
+		request = self.send_link(self.child)
+		request.db_set("creation", add_days(now_datetime(), 1))
+		make_restriction(self.child, self.father)
+
+		with self.assertRaises(frappe.exceptions.LinkExpired):
+			self.open_as_guest(request, self.child)
+
+	def test_a_parent_sends_no_link_and_learns_of_no_restriction(self):
+		set_adult_age(18)
+		_family, father, _mother, son, _grandmother = make_household("_Test Details Household")
+		child = frappe.get_doc("Cit Person", son)
+		child.append("emails", {"email_address": EMAIL.replace("holder", "son")})
+		child.save()
+		father_user = link_user(father, "_test_details_adult@example.com")
+
+		def refusal():
+			frappe.set_user(father_user)
+			self.assertTrue(frappe.has_permission("Cit Person", "write", doc=son))
+			with self.assertRaises(frappe.PermissionError) as refused:
+				send_details_link(son)
+			frappe.set_user("Administrator")
+			return str(refused.exception)
+
+		without_restriction = refusal()
+		make_restriction(son, None, restricted_name="_Test Stranger")
+		self.assertEqual(refusal(), without_restriction)
+		self.sendmail.assert_not_called()
+
+	def test_the_restricted_persons_own_link_still_works(self):
+		make_restriction(self.child, self.father)
+		father = frappe.get_doc("Cit Person", self.father)
+		father.append("emails", {"email_address": "_test_details_father@example.com"})
+		father.save()
+
+		request = self.send_link(self.father)
+		self.assertEqual(self.open_as_guest(request, self.father).reference_doc["last_name"], "Father")
 
 
 class TestDetailsForm(DetailsLinkTestCase):
