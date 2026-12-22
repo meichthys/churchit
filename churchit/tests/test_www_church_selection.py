@@ -3,6 +3,8 @@
 
 """Which church the public website shows once branches exist."""
 
+from unittest.mock import patch
+
 import frappe
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils import add_days, getdate, set_request
@@ -31,6 +33,14 @@ def select_church(name):
 
 def locations_menu(context):
 	return next((item for item in context.get("top_bar_items", []) if item.label == "Locations"), None)
+
+
+def get_website_context(**values):
+	"""The website context of a page that no earlier test left in frappe.local.path."""
+	context = frappe._dict(values)
+	with patch.object(frappe.local, "path", "about", create=True):
+		update_website_context(context)
+	return context
 
 
 class TestWebsiteChurchSelection(FrappeTestCase):
@@ -99,8 +109,7 @@ class TestWebsiteChurchSelection(FrappeTestCase):
 		self.assertNotIn(bulletin.name, [row.name for row in get_published_bulletins()])
 
 	def test_the_navbar_offers_the_published_churches(self):
-		context = frappe._dict({})
-		update_website_context(context)
+		context = get_website_context()
 
 		menu = locations_menu(context)
 		labels = [item.label for item in menu.child_items]
@@ -191,12 +200,10 @@ class TestWebsiteSingleChurch(FrappeTestCase):
 		with self.assertRaises(frappe.PageDoesNotExistError):
 			locations.get_context(frappe._dict({}))
 
-		context = frappe._dict({})
-		update_website_context(context)
+		context = get_website_context()
 		self.assertIsNone(locations_menu(context))
 
 	def test_a_banner_image_shows_in_the_navbar_instead_of_the_church_name(self):
 		"""The navbar shows Banner Image only while brand_html is empty, so the church name must not fill it."""
-		context = frappe._dict({"banner_image": "/files/logo.png"})
-		update_website_context(context)
+		context = get_website_context(banner_image="/files/logo.png")
 		self.assertFalse(context.get("brand_html"))
