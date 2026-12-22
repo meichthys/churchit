@@ -27,16 +27,25 @@ fixtures = [
 	},
 	{
 		"dt": "Property Setter",
-		"filters": [
+		# Address setters have no module and ERPNext adds its own, so they are named.
+		"or_filters": [
+			["doc_type", "in", ["About Us Settings", "Contact Us Settings", "Website Settings"]],
 			[
-				"doc_type",
+				"name",
 				"in",
 				[
-					"About Us Settings",
-					"Contact Us Settings",
-					"Website Settings",
+					"Address-address_type-default",
+					"Address-disabled-depends_on",
+					"Address-disabled-description",
+					"Address-main-field_order",
+					"Address-main-search_fields",
+					"Address-main-show_title_field_in_link",
+					"Address-main-title_field",
+					"Address-state-fieldtype",
+					"Web Page-full_width-default",
+					"Web Page-show_title-default",
 				],
-			]
+			],
 		],
 	},
 	{"dt": "Role", "filters": [["Name", "like", "Church%"]]},

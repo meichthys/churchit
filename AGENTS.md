@@ -2059,7 +2059,7 @@ calls Nominatim from the browser. People Settings `look_up_addresses` turns all 
 after the patches, so a patch that needs one syncs its customization file first.
 
 An Address shows its street. The Address Property Setters in
-`cit_customizations/custom/address.json` set `title_field` to `address_line1`,
+`fixtures/property_setter.json` set `title_field` to `address_line1`,
 `show_title_field_in_link` and `search_fields` "address_line1, city" (`test_address_customization`).
 They apply to ERPNext's addresses on a shared site too, and every migrate puts them back over a
 site's own Customize Form choice. Address keeps List as its default view, because ERPNext uses the
