@@ -1506,6 +1506,10 @@ msgid "- A case never shows on the timeline of the Person form. It appears only 
 msgstr "- ករណីមួយមិនដែលបង្ហាញលើកាលក្រមនៃទម្រង់បុគ្គលទេ។ វាបង្ហាញតែនៅលើផ្ទាំងការស្គាល់គ្នារបស់ពួកគេ ដល់អ្នកដែលអាចបើកវា។"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A child with an active Pickup Restriction gets no login either way. Someone who signs in with the child's email gets a Visitor of their own, and you can't merge a Visitor who has a <b>Portal User</b> into the child until the restriction ends."
+msgstr "- កុមារដែលមានការហាមឃាត់ការមកទទួលកុមារកំពុងសកម្មមិនទទួលបានការចូលតាមវិធីណាមួយឡើយ។ អ្នកណាដែលចូលដោយប្រើអ៊ីមែលរបស់កុមារទទួលបានកំណត់ត្រាអ្នកមកលេងផ្ទាល់ខ្លួន ហើយអ្នកមិនអាចបញ្ចូលអ្នកមកលេងដែលមាន <b>អ្នកប្រើប្រាស់វិបផតថល</b> ជាមួយកុមារបានទេ រហូតដល់ការហាមឃាត់នោះបញ្ចប់។"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A date can't be in the future, and a death or wedding can't be before the birth. A person can have only one Birth and one Death event. The Birth, Death and Wedding types can't be renamed or deleted, because Churchit fills in fields from them."
 msgstr "- កាលបរិច្ឆេទមិនអាចនៅអនាគតបានទេ ហើយមរណភាព ឬអាពាហ៍ពិពាហ៍មិនអាចនៅមុនកំណើតបានទេ។ បុគ្គលម្នាក់មានហេតុការណ៍កំណើតមួយ និងមរណភាពមួយ។ ប្រភេទកំណើត មរណភាព និងអាពាហ៍ពិពាហ៍មិនអាចប្ដូរឈ្មោះ ឬលុបបានទេ ព្រោះ Churchit បំពេញវាលពីពួកវា។"
 
@@ -25955,6 +25959,10 @@ msgstr "ការត្រួតពិនិត្យដែលក្រុមត
 msgid "The checks this position needs, such as Criminal Background and Child Safety Training. Each one must be cleared and current on the day of the event. Leave this blank to accept any cleared check."
 msgstr "ការត្រួតពិនិត្យដែលមុខតំណែងនេះត្រូវការ ដូចជាប្រវត្តិឧក្រិដ្ឋកម្ម និងការបណ្តុះបណ្តាលសុវត្ថិភាពកុមារ។ នីមួយៗត្រូវតែឆ្លងរួច និងនៅបច្ចុប្បន្ននៅថ្ងៃនៃការជួបជុំ។ សូមទុកឱ្យនៅទទេ ដើម្បីទទួលយកការត្រួតពិនិត្យដែលឆ្លងរួចណាមួយ។"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The child gets no new login either: you can't invite the child to the portal, and a login with the same email isn't linked to the child at sign-in. A login the child already has keeps working, so clear <b>Portal User</b> on the child if the restricted person could use it."
+msgstr "កុមារក៏មិនទទួលបានការចូលថ្មីដែរ៖ អ្នកមិនអាចអញ្ជើញកុមារចូលវិបផតថលបានទេ ហើយការចូលដែលមានអ៊ីមែលដូចគ្នាមិនត្រូវបានភ្ជាប់ទៅកុមារនៅពេលចូលឡើយ។ ការចូលដែលកុមារមានរួចហើយនៅតែដំណើរការ ដូច្នេះសូមសម្អាត <b>អ្នកប្រើប្រាស់វិបផតថល</b> នៅលើកុមារ ប្រសិនបើបុគ្គលដែលត្រូវបានហាមឃាត់អាចប្រើវាបាន។"
+
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "កុមារដែលអ្នកត្រូវបានហាមមិនអាចមកទទួល។"
@@ -30487,6 +30495,9 @@ msgstr "ដើម្បីលុបបុគ្គល និងគ្រួស�
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "សមាជិកមិនអាចបន្ថែមបទគម្ពីរដូចគ្នាក្នុងការបកប្រែដូចគ្នាពីរដងបានទេ។ <b>ដកចេញ</b> ដកបទគម្ពីរ និងវឌ្ឍនភាពរបស់វាចេញពីបញ្ជី រួមទាំងបទគម្ពីរដែលអ្នកគ្រប់គ្រងបានចាត់តាំង។"
 
+msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
+msgstr "អ្នកមិនអាចអញ្ជើញកុមារដែលមានការហាមឃាត់ការមកទទួលកុមារកំពុងសកម្មចូលវិបផតថលបានទេ ព្រោះបុគ្គលដែលត្រូវបានហាមឃាត់អាចនឹងអានការអញ្ជើញនោះ។"
+
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "អ្នកមិនអាចផ្ញើតំណព័ត៌មានលម្អិតសម្រាប់កុមារដែលមានការហាមឃាត់ការមកទទួលកុមារកំពុងសកម្មបានទេ ព្រោះបុគ្គលដែលត្រូវបានហាមឃាត់អាចនឹងបើកតំណនោះ។ ជំនួសមកវិញ សូមប្ដូរព័ត៌មានលម្អិតនៅលើទម្រង់នេះ។"
 
@@ -30946,6 +30957,9 @@ msgstr "កម្មវិធី AI"
 #, python-brace-format
 msgid "and {0} more"
 msgstr "និង {0} ទៀត"
+
+msgid "another person"
+msgstr "បុគ្គលផ្សេង"
 
 msgid "another sign-up"
 msgstr "ការចុះឈ្មោះចូលរួមផ្សេងទៀត"
@@ -31513,6 +31527,9 @@ msgstr "បង្ហាញ {0} ក្រុម"
 #, python-brace-format
 msgid "{0} has already started."
 msgstr "{0} បានចាប់ផ្ដើមរួចហើយ។"
+
+msgid "{0} has an active Pickup Restriction, and the restricted person might use the login of {1}. Clear Portal User on {1} before you merge."
+msgstr "{0} មានការហាមឃាត់ការមកទទួលកុមារកំពុងសកម្ម ហើយបុគ្គលដែលត្រូវបានហាមឃាត់អាចនឹងប្រើការចូលរបស់ {1}។ សូមសម្អាតអ្នកប្រើប្រាស់វិបផតថលនៅលើ {1} មុនពេលអ្នកបញ្ចូលគ្នា។"
 
 #, python-brace-format
 msgid "{0} has died. Make sure that this {1} is correct."

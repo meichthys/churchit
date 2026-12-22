@@ -1506,6 +1506,10 @@ msgid "- A case never shows on the timeline of the Person form. It appears only 
 msgstr "- En sag vises aldrig på tidslinjen i formularen Person. Den vises kun på personens fane Forbindelser, for dem der må åbne den."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A child with an active Pickup Restriction gets no login either way. Someone who signs in with the child's email gets a Visitor of their own, and you can't merge a Visitor who has a <b>Portal User</b> into the child until the restriction ends."
+msgstr "- Et barn med et aktivt afhentningsforbud får ikke et login på nogen af måderne. En person, der logger ind med barnets e-mail, får sin egen Besøgende, og du kan ikke flette en Besøgende med en <b>Portalbruger</b> med barnet, før forbuddet slutter."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A date can't be in the future, and a death or wedding can't be before the birth. A person can have only one Birth and one Death event. The Birth, Death and Wedding types can't be renamed or deleted, because Churchit fills in fields from them."
 msgstr "- En dato kan ikke ligge i fremtiden, og en død eller et bryllup kan ikke ligge før fødslen. En person har én fødselshændelse og én dødshændelse. Typerne Fødsel, Død og Bryllup kan ikke omdøbes eller slettes, fordi Churchit udfylder felter ud fra dem."
 
@@ -25955,6 +25959,10 @@ msgstr "De tjek, gruppen kræver, f.eks. kursus i børnesikkerhed. Hvert tjek sk
 msgid "The checks this position needs, such as Criminal Background and Child Safety Training. Each one must be cleared and current on the day of the event. Leave this blank to accept any cleared check."
 msgstr "De tjek, som denne position kræver, f.eks. straffeattest og børnesikkerhedskursus. Hvert skal være bestået og gyldigt på arrangementets dag. Lad stå tomt for at acceptere ethvert bestået tjek."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The child gets no new login either: you can't invite the child to the portal, and a login with the same email isn't linked to the child at sign-in. A login the child already has keeps working, so clear <b>Portal User</b> on the child if the restricted person could use it."
+msgstr "Barnet får heller ikke et nyt login: Du kan ikke invitere barnet til portalen, og et login med den samme e-mail bliver ikke knyttet til barnet ved login. Et login, som barnet allerede har, bliver ved med at virke, så ryd <b>Portalbruger</b> på barnet, hvis den begrænsede person kan bruge det."
+
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "Det barn, som den begrænsede person ikke må hente."
@@ -30487,6 +30495,9 @@ msgstr "For at fjerne de personer og familier, som én import tilføjede, f.eks.
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Et medlem kan ikke tilføje det samme skriftsted i den samme oversættelse to gange. <b>Fjern</b> tager et skriftsted og dets fremgang af listen, også et skriftsted, som en leder har tildelt."
 
+msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
+msgstr "Du kan ikke invitere et barn med et aktivt afhentningsforbud til portalen, fordi den begrænsede person vil kunne læse invitationen."
+
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "Du kan ikke sende et link til oplysninger for et barn med et aktivt afhentningsforbud, fordi den begrænsede person vil kunne åbne det. Ret i stedet oplysningerne på denne formular."
 
@@ -30946,6 +30957,9 @@ msgstr "en AI-app"
 #, python-brace-format
 msgid "and {0} more"
 msgstr "og {0} mere"
+
+msgid "another person"
+msgstr "en anden person"
 
 msgid "another sign-up"
 msgstr "en anden tilmelding"
@@ -31513,6 +31527,9 @@ msgstr "{0} grupper vist"
 #, python-brace-format
 msgid "{0} has already started."
 msgstr "{0} er allerede begyndt."
+
+msgid "{0} has an active Pickup Restriction, and the restricted person might use the login of {1}. Clear Portal User on {1} before you merge."
+msgstr "{0} har et aktivt afhentningsforbud, og den begrænsede person kan måske bruge det login, som {1} har. Ryd Portalbruger på {1}, før du fletter."
 
 #, python-brace-format
 msgid "{0} has died. Make sure that this {1} is correct."

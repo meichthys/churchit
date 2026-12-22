@@ -1506,6 +1506,10 @@ msgid "- A case never shows on the timeline of the Person form. It appears only 
 msgstr "- Справа ніколи не показується на часовій шкалі форми особи. Вона показується лише на вкладці Зв’язки, людям, які можуть її відкрити."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A child with an active Pickup Restriction gets no login either way. Someone who signs in with the child's email gets a Visitor of their own, and you can't merge a Visitor who has a <b>Portal User</b> into the child until the restriction ends."
+msgstr "- Дитина з активним обмеженням на забирання не отримує логіна жодним із цих способів. Хто входить з електронною поштою дитини, отримує власний запис відвідувача, а відвідувача, у якого заповнено поле <b>Користувач порталу</b>, не можна об’єднати з дитиною, доки обмеження не закінчиться."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A date can't be in the future, and a death or wedding can't be before the birth. A person can have only one Birth and one Death event. The Birth, Death and Wedding types can't be renamed or deleted, because Churchit fills in fields from them."
 msgstr "- Дата не може бути в майбутньому, а смерть чи весілля не можуть бути раніше народження. Особа має одну подію «Народження» й одну подію «Смерть». Типи «Народження», «Смерть» і «Весілля» не можна перейменовувати чи видаляти, бо Churchit заповнює з них поля."
 
@@ -25955,6 +25959,10 @@ msgstr "Перевірки, потрібні групі, наприклад на
 msgid "The checks this position needs, such as Criminal Background and Child Safety Training. Each one must be cleared and current on the day of the event. Leave this blank to accept any cleared check."
 msgstr "Перевірки, потрібні цій позиції, як-от перевірка судимості та навчання з безпеки дітей. Кожна має бути допущеною та чинною в день заходу. Залиште порожнім, щоб приймати будь-яку допущену перевірку."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The child gets no new login either: you can't invite the child to the portal, and a login with the same email isn't linked to the child at sign-in. A login the child already has keeps working, so clear <b>Portal User</b> on the child if the restricted person could use it."
+msgstr "Нового логіна дитина також не отримує: її не можна запросити на портал, а логін із тією самою електронною поштою не пов’язується з дитиною під час входу. Логін, який дитина вже має, працює далі, тому очистьте в дитини поле <b>Користувач порталу</b>, якщо ним може скористатися особа з обмеженням."
+
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "Дитина, яку особа з обмеженням не може забирати."
@@ -30487,6 +30495,9 @@ msgstr "Щоб видалити людей і сім’ї, додані одни
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Член не може двічі додати той самий уривок в тому самому перекладі. <b>Видалити</b> прибирає уривок і його прогрес зі списку, зокрема й уривок, призначений адміністратором."
 
+msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
+msgstr "Не можна запросити на портал дитину з активним обмеженням на забирання, бо запрошення може прочитати особа з обмеженням."
+
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "Не можна надіслати посилання на дані дитини з активним обмеженням на забирання, бо це посилання може відкрити особа з обмеженням. Натомість змініть дані на цій формі."
 
@@ -30946,6 +30957,9 @@ msgstr "застосунок ШІ"
 #, python-brace-format
 msgid "and {0} more"
 msgstr "і ще {0}"
+
+msgid "another person"
+msgstr "іншою особою"
 
 msgid "another sign-up"
 msgstr "інша реєстрація"
@@ -31513,6 +31527,9 @@ msgstr "Показано груп: {0}"
 #, python-brace-format
 msgid "{0} has already started."
 msgstr "{0} уже почався."
+
+msgid "{0} has an active Pickup Restriction, and the restricted person might use the login of {1}. Clear Portal User on {1} before you merge."
+msgstr "{0} має активне обмеження на забирання, і особа з обмеженням може скористатися логіном {1}. Перш ніж об’єднувати, очистьте поле «Користувач порталу» в {1}."
 
 #, python-brace-format
 msgid "{0} has died. Make sure that this {1} is correct."

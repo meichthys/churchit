@@ -5,17 +5,20 @@ from unittest import mock
 
 import frappe
 from frappe.permissions import add_user_permission
+from frappe.utils import add_days, nowdate
 
 from churchit.cit_foundations.church_access import set_user_church, user_church_permissions
 from churchit.cit_people.accounts import PORTAL, link_portal_user
 from churchit.cit_people.doctype.cit_people_settings.cit_people_settings import SHARE_DEFAULTS
 from churchit.cit_people.matching import is_paired
 from churchit.cit_people.membership import VISITOR
+from churchit.contacts import EMAIL_DOCTYPE
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
 	ensure_user,
 	make_person,
+	make_restriction,
 	make_two_churches,
 	pop_logs,
 )
@@ -140,6 +143,31 @@ class TestPortalAccounts(RollbackEachTest):
 		self.assertNotEqual(person.name, namesake.name)
 		self.assertEqual(person.emails[0].shared_from, namesake.name)
 		self.assertTrue(is_paired(person.name, namesake.name))
+
+	def test_a_child_with_a_pickup_restriction_is_not_linked_until_it_ends(self):
+		"""The address on a child is often a parent's, and that parent may be the restricted person."""
+		child = self.holder("Child", self.branch_a).name
+		restriction = make_restriction(child, None, restricted_name="_Test Stranger")
+
+		self.sign_in()
+		visitor = self.person_of()
+		self.assertNotEqual(visitor, child)
+		self.assertEqual(frappe.db.get_value("Cit Person", visitor, "membership"), VISITOR)
+
+		frappe.delete_doc("Cit Person", visitor, force=True)
+		restriction.db_set("valid_until", add_days(nowdate(), -1))
+		self.sign_in()
+		self.assertEqual(self.person_of(), child)
+
+	def test_a_restriction_on_one_of_several_holders_links_no_other(self):
+		first = self.holder("First", self.branch_a).name
+		second = self.holder("Second", self.branch_a, email="_test_accounts_second@example.com")
+		# Data from before one address could have one owner.
+		frappe.db.set_value(EMAIL_DOCTYPE, second.emails[0].name, "email_address", MEMBER)
+		make_restriction(first, None, restricted_name="_Test Stranger")
+
+		self.sign_in()
+		self.assertIsNone(self.person_of())
 
 	def test_an_erpnext_customer_or_supplier_login_gets_no_visitor(self):
 		give_erpnext_party_role(MEMBER, "Customer")

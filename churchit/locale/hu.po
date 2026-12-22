@@ -1506,6 +1506,10 @@ msgid "- A case never shows on the timeline of the Person form. It appears only 
 msgstr "- Az eset soha nem jelenik meg a Személy űrlap idővonalán. Csak a Kapcsolatok fülön látszik, azoknak, akik megnyithatják."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A child with an active Pickup Restriction gets no login either way. Someone who signs in with the child's email gets a Visitor of their own, and you can't merge a Visitor who has a <b>Portal User</b> into the child until the restriction ends."
+msgstr "- Az aktív Átvételi tilalommal érintett gyermek egyik módon sem kap bejelentkezést. Aki a gyermek e-mailjével jelentkezik be, saját Látogatót kap, és <b>Portál felhasználóval</b> rendelkező Látogatót nem vonhat össze a gyermekkel, amíg a tilalom le nem jár."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A date can't be in the future, and a death or wedding can't be before the birth. A person can have only one Birth and one Death event. The Birth, Death and Wedding types can't be renamed or deleted, because Churchit fills in fields from them."
 msgstr "- A dátum nem lehet a jövőben, a halál vagy az esküvő pedig nem lehet a születés előtt. Egy személynek egy Születés és egy Halál eseménye lehet. A Születés, a Halál és az Esküvő típus nem nevezhető át és nem törölhető, mert a Churchit ezekből tölt ki mezőket."
 
@@ -25955,6 +25959,10 @@ msgstr "A csoport által megkövetelt ellenőrzések, például gyermekvédelmi 
 msgid "The checks this position needs, such as Criminal Background and Child Safety Training. Each one must be cleared and current on the day of the event. Leave this blank to accept any cleared check."
 msgstr "A feladatkörhöz szükséges ellenőrzések, például Büntetlen előélet és Gyermekvédelmi képzés. Mindegyiknek megfelelt és érvényes állapotúnak kell lennie az alkalom napján. Hagyja üresen bármely megfelelt ellenőrzés elfogadásához."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The child gets no new login either: you can't invite the child to the portal, and a login with the same email isn't linked to the child at sign-in. A login the child already has keeps working, so clear <b>Portal User</b> on the child if the restricted person could use it."
+msgstr "A gyermek új bejelentkezést sem kap: nem hívhatja meg a portálra, és az azonos e-mailű bejelentkezés sem kapcsolódik a gyermekhez belépéskor. A gyermek már meglévő bejelentkezése tovább működik, ezért törölje a gyermeknél a <b>Portál felhasználó</b> mezőt, ha a korlátozott személy használhatná."
+
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "A gyermek, akit a korlátozott személy nem vehet át."
@@ -30487,6 +30495,9 @@ msgstr "Hogy eltávolítsa az egy importálás által hozzáadott személyeket �
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "A tag nem adhatja hozzá kétszer ugyanazt az igeszakaszt ugyanabban a fordításban. Az <b>Eltávolítás</b> leveszi a listáról az igeszakaszt és a haladást is, a vezető által kiosztott igeszakaszt is."
 
+msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
+msgstr "Aktív Átvételi tilalommal érintett gyermeket nem hívhat meg a portálra, mert a korlátozott személy elolvashatná a meghívót."
+
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "Aktív Átvételi tilalommal érintett gyermek adataihoz nem küldhet adatfrissítő hivatkozást, mert a korlátozott személy megnyithatná. Az adatokat inkább ezen az űrlapon módosítsa."
 
@@ -30946,6 +30957,9 @@ msgstr "egy MI-alkalmazás"
 #, python-brace-format
 msgid "and {0} more"
 msgstr "és még {0}"
+
+msgid "another person"
+msgstr "másik személy"
 
 msgid "another sign-up"
 msgstr "másik jelentkezés"
@@ -31513,6 +31527,9 @@ msgstr "{0} csoport látható"
 #, python-brace-format
 msgid "{0} has already started."
 msgstr "A(z) {0} már elkezdődött."
+
+msgid "{0} has an active Pickup Restriction, and the restricted person might use the login of {1}. Clear Portal User on {1} before you merge."
+msgstr "{0} aktív Átvételi tilalommal érintett, és a korlátozott személy használhatná {1} bejelentkezését. Összevonás előtt törölje {1} Portál felhasználó mezőjét."
 
 #, python-brace-format
 msgid "{0} has died. Make sure that this {1} is correct."

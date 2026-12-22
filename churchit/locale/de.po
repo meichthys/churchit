@@ -1506,6 +1506,10 @@ msgid "- A case never shows on the timeline of the Person form. It appears only 
 msgstr "- Ein Fall erscheint nie in der Zeitleiste des Personenformulars. Er erscheint nur auf der Registerkarte Verknüpfungen der Person, und nur für die Personen, die ihn öffnen dürfen."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A child with an active Pickup Restriction gets no login either way. Someone who signs in with the child's email gets a Visitor of their own, and you can't merge a Visitor who has a <b>Portal User</b> into the child until the restriction ends."
+msgstr "- Ein Kind mit einem aktiven Abholverbot bekommt auf keinem der beiden Wege einen Login. Wer sich mit der E-Mail-Adresse des Kindes einloggt, bekommt einen eigenen Besucher. Einen Besucher mit einem <b>Portalbenutzer</b> können Sie nicht mit dem Kind zusammenführen, bis das Verbot endet."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A date can't be in the future, and a death or wedding can't be before the birth. A person can have only one Birth and one Death event. The Birth, Death and Wedding types can't be renamed or deleted, because Churchit fills in fields from them."
 msgstr "- Ein Datum darf nicht in der Zukunft liegen, und ein Tod oder eine Hochzeit darf nicht vor der Geburt liegen. Eine Person hat ein Ereignis Geburt und ein Ereignis Tod. Die Arten Geburt, Tod und Hochzeit können nicht umbenannt oder gelöscht werden, weil Churchit Felder aus ihnen ausfüllt."
 
@@ -25955,6 +25959,10 @@ msgstr "Die Prüfungen, die die Gruppe braucht, z. B. Kinderschutzschulung. Jede
 msgid "The checks this position needs, such as Criminal Background and Child Safety Training. Each one must be cleared and current on the day of the event. Leave this blank to accept any cleared check."
 msgstr "Die Prüfungen, die diese Position braucht, zum Beispiel erweitertes Führungszeugnis und Kinderschutzschulung. Jede muss am Tag der Veranstaltung bestanden und aktuell sein. Leer lassen, um jede bestandene Prüfung zu akzeptieren."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The child gets no new login either: you can't invite the child to the portal, and a login with the same email isn't linked to the child at sign-in. A login the child already has keeps working, so clear <b>Portal User</b> on the child if the restricted person could use it."
+msgstr "Das Kind bekommt auch keinen neuen Login: Sie können es nicht zum Portal einladen, und ein Login mit derselben E-Mail-Adresse wird beim Einloggen nicht mit dem Kind verknüpft. Ein Login, den das Kind schon hat, funktioniert weiter. Leeren Sie deshalb beim Kind das Feld <b>Portalbenutzer</b>, wenn die Person mit Abholverbot ihn nutzen könnte."
+
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "Das Kind, das die Person mit Abholverbot nicht abholen darf."
@@ -30487,6 +30495,9 @@ msgstr "Wenn Sie die Personen und Familien entfernen möchten, die ein Import hi
 msgid "You can't add the same passage in the same translation twice. <b>Remove</b> takes a passage and its progress off the list, even if a manager assigned it."
 msgstr "Ein Mitglied kann dieselbe Bibelstelle in derselben Übersetzung nicht zweimal hinzufügen. <b>Entfernen</b> nimmt eine Bibelstelle samt Fortschritt von der Liste, auch eine Bibelstelle, die ein Verwalter zugewiesen hat."
 
+msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
+msgstr "Solange für ein Kind ein Abholverbot aktiv ist, können Sie es nicht zum Portal einladen, weil die Person mit Abholverbot die Einladung lesen könnte."
+
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "Solange für ein Kind ein Abholverbot aktiv ist, können Sie keinen Link zu den Angaben senden, weil die Person mit Abholverbot ihn öffnen könnte. Ändern Sie die Angaben stattdessen in diesem Formular."
 
@@ -30946,6 +30957,9 @@ msgstr "eine KI-App"
 #, python-brace-format
 msgid "and {0} more"
 msgstr "und {0} weitere"
+
+msgid "another person"
+msgstr "einer anderen Person"
 
 msgid "another sign-up"
 msgstr "eine andere Anmeldung"
@@ -31513,6 +31527,9 @@ msgstr "{0} Gruppen angezeigt"
 #, python-brace-format
 msgid "{0} has already started."
 msgstr "{0} hat bereits begonnen."
+
+msgid "{0} has an active Pickup Restriction, and the restricted person might use the login of {1}. Clear Portal User on {1} before you merge."
+msgstr "{0} hat ein aktives Abholverbot, und die Person mit Abholverbot könnte den Login von {1} nutzen. Leeren Sie bei {1} das Feld Portalbenutzer, bevor Sie zusammenführen."
 
 #, python-brace-format
 msgid "{0} has died. Make sure that this {1} is correct."

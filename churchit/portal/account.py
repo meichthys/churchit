@@ -91,7 +91,10 @@ def get_contact_row(row, value_field: str) -> dict:
 	for column in CONTACT_COLUMNS["emails" if value_field == "email_address" else "phones"]:
 		result[column] = row.get(column)
 	if row.shared_from:
-		result["shared_from_title"] = frappe.db.get_value("Cit Person", row.shared_from, "display_name")
+		# A login that shares a child's address may be a restricted person's, who learns no name from it.
+		can_read = frappe.has_permission("Cit Person", "read", doc=row.shared_from)
+		name = can_read and frappe.db.get_value("Cit Person", row.shared_from, "display_name")
+		result["shared_from_title"] = name or _("another person")
 	return result
 
 

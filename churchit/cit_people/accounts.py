@@ -15,6 +15,7 @@ from frappe.query_builder.functions import Coalesce
 from churchit.church_scope import scoped, session_person
 from churchit.cit_ministries.kiosk import KIOSK_ROLE
 from churchit.cit_people.doctype.cit_people_settings.cit_people_settings import SHARE_DEFAULTS
+from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
 from churchit.cit_people.matching import (
 	Profile,
 	compare,
@@ -38,8 +39,9 @@ def link_portal_user(login_manager=None):
 
 	The one person of the user's churches who holds the address as their own primary
 	email and has no login is linked, unless a position of theirs gives a role profile.
-	With none, a Visitor is added and the people who may be them are left for the
-	office; an ERPNext customer or supplier gets none.
+	With none, or only a child with an active Pickup Restriction, a Visitor is added
+	and the people who may be them are left for the office; an ERPNext customer or
+	supplier gets none.
 	With several, nobody is linked and the office sorts them out. A linked user costs
 	one query on every later sign-in. A self check-in kiosk is a device, not a person,
 	so it gets none.
@@ -63,15 +65,18 @@ def link_portal_user(login_manager=None):
 
 
 def find_or_add_person(user: str) -> None:
-	"""Link *user* to the person who holds their address, add one, or leave the several who hold it for the office."""
+	"""Link *user* to the person who holds their address, add one, or leave the several who hold it for the office.
+
+	A child with an active Pickup Restriction is never linked: the address may be the restricted person's.
+	"""
 	details = frappe.db.get_value("User", user, ["email", "first_name", "last_name"], as_dict=True)
 	holders = get_unlinked_holders(details.email)
-	if len(holders) == 1:
+	if len(holders) > 1:
+		record_holders_as_duplicates(holders)
+	elif holders and not get_restrictions(holders):
 		# A System Manager links a person whose position would give the login a role profile.
 		if not get_open_profile_positions(frappe.get_doc("Cit Person", holders[0])):
 			link_person(holders[0], user)
-	elif holders:
-		record_holders_as_duplicates(holders)
 	elif ERPNEXT_PARTY_ROLES.isdisjoint(frappe.get_roles(user)):
 		add_person(user, details)
 
