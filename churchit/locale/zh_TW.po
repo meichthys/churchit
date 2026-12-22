@@ -20890,8 +20890,8 @@ msgstr "選擇這則代禱事項所指的人員，一般性事項則留空。若
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "選擇您的網站和會友入口網站的顏色，然後儲存。每個佈景主題有淺色和深色頁面。「預覽」會在儲存前用該佈景主題開啟您的首頁。"
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "從 Free Use Bible API 選擇您教會閱讀的免費譯本。每個譯本會在有人第一次閱讀時下載經文。之後可在聖經譯本中新增更多譯本，或您教會有授權的譯本。"
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "從 Free Use Bible API 選擇您教會閱讀的免費譯本。我們推薦 KJV。每個譯本會在有人第一次閱讀時下載經文。之後可在聖經譯本中新增更多譯本，或您教會有授權的譯本。"
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21923,6 +21923,9 @@ msgstr "受助對象類型"
 #. Email'
 msgid "Recipients"
 msgstr "收件者"
+
+msgid "Recommended"
+msgstr "推薦"
 
 msgid "Recommended DocType Removed"
 msgstr "已移除建議的 DocType"
@@ -25167,8 +25170,8 @@ msgstr "背經報表（在側邊欄）列出經文，以及人員、進度、背
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "聖經頁面一次顯示聖經的一章。在頁面上方選擇譯本、書卷和章，點選<b>下一步</b>或<b>上一步</b>即可翻頁。每一章有自己的網址，您可以加入書籤，或把連結傳給同工。Desk 的聖經頁面是給同工使用的。"
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "除非您選擇另一個，聖經閱讀器、週報和講道投影片都使用這個譯本。它的經文現在就會下載。"
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "除非您選擇另一個，聖經閱讀器、週報和講道投影片都使用這個譯本。"
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25312,6 +25315,10 @@ msgstr "家庭主要聯絡人會成為家庭的主要聯絡人。設為孩子的
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "人員工作區上的可能不活躍的人員和首次來訪者卡片，計算您教會中這些清單上的人數。"
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) 可立即使用。它的經文隨 Churchit 一起提供，因此您的網站不會儲存副本。如果您在該譯本上點選<b>重新下載</b>，Churchit 會取得最新的經文，並將該副本保留在您的網站上。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -28773,6 +28780,10 @@ msgstr "我們沒有資料。請在這裡填寫："
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "我們已收到您的報名。在核准或付款之前，會為您保留。"
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "我們推薦 King James Version (KJV)。KJV 和 Berean Standard Bible (BSB) 都在清單頂端；如果您用英文設定 Churchit，KJV 已經勾選。"
 
 #, python-brace-format
 msgid "We text {0}."

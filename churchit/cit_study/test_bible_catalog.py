@@ -52,8 +52,22 @@ class TestBibleCatalog(RollbackEachTest):
 			[item["id"] for item in catalog],
 			["_TEST_ASV", "_TEST_WEB", "_TEST_WEC", "_TEST_SPA", "_TEST_ZZZ"],
 		)
-		self.assertEqual(set(catalog[0]), set(bible_catalog.CATALOG_FIELDS))
+		self.assertEqual(set(catalog[0]), {*bible_catalog.CATALOG_FIELDS, "recommended"})
 		self.assertTrue(self.get.call_args.args[0].endswith("/available_translations.json"))
+
+	def test_the_kjv_and_the_bsb_come_first_and_only_the_kjv_is_recommended(self):
+		self.get.return_value.json.return_value = {
+			"translations": [
+				*CATALOG,
+				entry("BSB", "Berean Standard Bible", "BSB", "English"),
+				entry("eng_kjv", "King James (Authorized) Version", "KJAV", "English"),
+			]
+		}
+		catalog = bible_catalog.get_catalog()
+		self.assertEqual(
+			[(item["id"], item["shortName"]) for item in catalog[:2]], [("eng_kjv", "KJV"), ("BSB", "BSB")]
+		)
+		self.assertEqual([item["recommended"] for item in catalog[:3]], [True, False, False])
 
 	def test_the_list_is_downloaded_once_a_day(self):
 		bible_catalog.get_catalog()

@@ -20888,8 +20888,8 @@ msgstr "Odaberite osobu za koju je ova potreba ili ostavite prazno za općenitu 
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "Odaberite boje svog web-mjesta i portala za članove, zatim spremite. Svaka tema ima svijetlu i tamnu stranicu. Pregled otvara vašu početnu stranicu u temi prije spremanja."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Odaberite besplatne prijevode koje čita vaša crkva, s Free Use Bible API. Svaki preuzima svoj tekst prvi put kada ga netko pročita. Dodajte još prijevoda, ili prijevod za koji vaša crkva ima licencu, kasnije u Prijevodu Biblije."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Odaberite besplatne prijevode koje čita vaša crkva, s Free Use Bible API. Preporučujemo KJV. Svaki preuzima svoj tekst prvi put kada ga netko pročita. Dodajte još prijevoda, ili prijevod za koji vaša crkva ima licencu, kasnije u Prijevodu Biblije."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21921,6 +21921,9 @@ msgstr "Tip primatelja"
 #. Email'
 msgid "Recipients"
 msgstr "Primatelji"
+
+msgid "Recommended"
+msgstr "Preporučeno"
 
 msgid "Recommended DocType Removed"
 msgstr "Preporučeni DocType uklonjen"
@@ -25165,8 +25168,8 @@ msgstr "Izvješće Učenje Biblije napamet (u bočnoj traci) navodi odlomke s os
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "Stranica Biblija prikazuje Bibliju poglavlje po poglavlje. Na vrhu stranice odaberite prijevod, knjigu i poglavlje te kliknite <b>Sljedeće</b> ili <b>Prethodno</b> za listanje. Svako poglavlje ima vlastitu adresu, pa ga možete označiti zabilješkom ili poslati poveznicu kolegi. Stranica Biblija na radnoj površini namijenjena je osoblju."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "Čitač Biblije, bilteni i slajdovi propovijedi koriste ovaj prijevod osim ako odaberete drugi. Njegov se tekst preuzima sada."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "Čitač Biblije, bilteni i slajdovi propovijedi koriste ovaj prijevod osim ako odaberete drugi."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25310,6 +25313,10 @@ msgstr "Primarni kontakt kućanstva postaje Primarni kontakt obitelji. Osoba s p
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Kartice Kandidati za neaktivnost i Posjetitelji prvi put u radnom prostoru Osobe broje osobe na tim popisima u vašoj crkvi."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) odmah je spremna. Njezin tekst dolazi uz Churchit, pa vaša stranica ne sprema kopiju. Ako na njoj kliknete <b>Ponovno preuzmi</b>, Churchit preuzima najnoviji tekst i čuva tu kopiju na vašoj stranici."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -28771,6 +28778,10 @@ msgstr "Nemamo je. Upišite svoju ovdje:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "Imamo vašu prijavu. Čuva se za vas dok se ne odobri ili plati."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "Preporučujemo King James Version (KJV). KJV i Berean Standard Bible (BSB) su na vrhu popisa, a KJV je već označen ako Churchit postavljate na engleskom."
 
 #, python-brace-format
 msgid "We text {0}."

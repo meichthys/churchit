@@ -20888,8 +20888,8 @@ msgstr "Bu soʻrov tegishli Shaxs ni tanlang yoki umumiy soʻrov uchun boʻsh qo
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "Veb-saytingiz va aʼzolar portalingiz ranglarini tanlang, soʻng saqlang. Har bir mavzuning yorugʻ va qorongʻi sahifasi bor. Koʻrib chiqish saqlashdan oldin bosh sahifangizni mavzuda ochadi."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Free Use Bible API dan jamoatingiz oʻqiydigan bepul tarjimalarni tanlang. Har biri matnini birinchi marta kimdir oʻqiganda yuklab oladi. Koʻproq tarjima yoki jamoatingiz litsenziyasi bor tarjimani keyinroq Muqaddas Kitob tarjimasi boʻlimida qoʻshing."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Free Use Bible API dan jamoatingiz oʻqiydigan bepul tarjimalarni tanlang. Biz KJV tarjimasini tavsiya qilamiz. Har biri matnini birinchi marta kimdir oʻqiganda yuklab oladi. Koʻproq tarjima yoki jamoatingiz litsenziyasi bor tarjimani keyinroq Muqaddas Kitob tarjimasi boʻlimida qoʻshing."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21921,6 +21921,9 @@ msgstr "Oluvchi turi"
 #. Email'
 msgid "Recipients"
 msgstr "Qabul qiluvchilar"
+
+msgid "Recommended"
+msgstr "Tavsiya etiladi"
 
 msgid "Recommended DocType Removed"
 msgstr "Tavsiya etilgan DocType olib tashlandi"
@@ -25165,8 +25168,8 @@ msgstr "Oyatlarni yod olish hisoboti (yon panelda) parchalarni shaxs, rivojlanis
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "Muqaddas Kitob sahifasi Muqaddas Kitobni bir vaqtda bitta bob qilib koʻrsatadi. Sahifa tepasida tarjimani, kitobni va bobni tanlang, sahifani varaqlash uchun <b>Keyingi</b> yoki <b>Oldingi</b> tugmasini bosing. Har bir bobning oʻz manzili bor, shuning uchun uni xatcheklarga qoʻshishingiz yoki havolani hamkasbingizga yuborishingiz mumkin. Ish stolidagi Muqaddas Kitob sahifasi xodimlar uchun."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "Muqaddas Kitob oʻqish sahifasi, axborotnomalar va vaʼz slaydlari boshqasini tanlamasangiz shu tarjimadan foydalanadi. Uning matni hozir yuklab olinadi."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "Muqaddas Kitob oʻqish sahifasi, axborotnomalar va vaʼz slaydlari boshqasini tanlamasangiz shu tarjimadan foydalanadi."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25310,6 +25313,10 @@ msgstr "Xonadonning Asosiy aloqa shaxsi oilaning Asosiy aloqa shaxsi boʻladi. B
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Odamlar ish maydonidagi Faolsizlikka nomzodlar va Birinchi marta tashrif buyurganlar kartalari jamoatingizdagi shu roʻyxatlardagi odamlarni hisoblaydi."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) darhol tayyor boʻladi. Uning matni Churchit bilan birga keladi, shuning uchun saytingiz nusxa saqlamaydi. Unda <b>Qayta yuklab olish</b> tugmasini bossangiz, Churchit eng yangi matnni oladi va oʻsha nusxani saytingizda saqlaydi."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -28771,6 +28778,10 @@ msgstr "Bizda yoʻq. Oʻzingiznikini shu yerga yozing:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "Roʻyxatdan oʻtishingiz qabul qilindi. U maʼqullanguncha yoki toʻlanguncha siz uchun saqlanadi."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "Biz King James Version (KJV) tarjimasini tavsiya qilamiz. KJV va Berean Standard Bible (BSB) roʻyxatning boshida turadi, va Churchit ingliz tilida sozlansa, KJV allaqachon belgilangan boʻladi."
 
 #, python-brace-format
 msgid "We text {0}."

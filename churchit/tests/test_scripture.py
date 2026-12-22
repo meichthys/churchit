@@ -129,6 +129,11 @@ class TestTextFiles(FrappeTestCase):
 		books = scripture.from_free_use_json(free_use_bible([("GEN", "Genesis", 1, content)]))
 		self.assertEqual(books, {"GEN": {"name": "Genesis", "chapters": {1: content}}})
 
+	def test_free_use_json_drops_the_paragraph_mark_of_a_verse(self):
+		content = [{"type": "verse", "number": 16, "text": "¶ For God so loved the world"}]
+		books = scripture.from_free_use_json(free_use_bible([("JHN", "John", 3, content)]))
+		self.assertEqual(books["JHN"]["chapters"][3][0]["text"], "For God so loved the world")
+
 	def test_a_download_leaves_out_the_audio(self):
 		data = free_use_bible([("GEN", "Genesis", 1, [])])
 		data["books"][0]["chapters"][0].update(thisChapterAudioLinks={"a": "x"}, thisChapterAudioTimings={})
@@ -234,11 +239,47 @@ class TestReading(FrappeTestCase):
 		with self.assertRaises(frappe.PermissionError):
 			scripture.get_books(self.free)
 
-	def test_saving_a_translation_drops_its_cached_text(self):
+	def test_saving_an_import_drops_its_cached_text(self):
+		scripture.get_books(self.imported)
+		self.assertIsNotNone(frappe.cache.hget(f"bible_text:{self.imported}", "books"))
+		frappe.get_doc("Cit Bible Translation", self.imported).save(ignore_permissions=True)
+		self.assertIsNone(frappe.cache.hget(f"bible_text:{self.imported}", "books"))
+
+	def test_a_free_text_with_its_own_file_is_cached_for_its_site_and_expires(self):
+		key = f"bible_text:{self.free}"
+		self.assertEqual(scripture.get_cache_key(self.free), (key, None))
+		self.assertEqual(scripture.get_cache_key(self.imported), (f"bible_text:{self.imported}", None))
+
 		scripture.get_books(self.free)
-		self.assertIsNotNone(frappe.cache.hget(f"bible_text:{self.free}", "books"))
+		self.assertGreater(frappe.cache.ttl(frappe.cache.make_key(key)), 0)
 		frappe.get_doc("Cit Bible Translation", self.free).save(ignore_permissions=True)
-		self.assertIsNone(frappe.cache.hget(f"bible_text:{self.free}", "books"))
+		self.assertFalse(frappe.cache.exists(key))
+
+	def test_a_text_file_never_uses_the_shared_cache_even_with_the_shipped_hash(self):
+		"""A forged File content_hash must not let a site write text under the bench-wide name."""
+		shipped_hash = scripture.get_shipped_text_hash("eng_kjv")
+		text_file = frappe.db.get_value("Cit Bible Translation", self.free, "text_file")
+		file = frappe.db.get_value("File", {"file_url": text_file}, "name")
+		original_hash = frappe.db.get_value("File", file, "content_hash")
+		frappe.db.set_value("File", file, "content_hash", shipped_hash)
+		frappe.db.set_value("Cit Bible Translation", self.free, "source_id", "eng_kjv")
+		self.addCleanup(frappe.db.set_value, "File", file, "content_hash", original_hash)
+		self.addCleanup(frappe.db.set_value, "Cit Bible Translation", self.free, "source_id", "_TEST")
+		self.addCleanup(scripture.clear_cache, self.free)
+		scripture.clear_cache(self.free)
+
+		with (
+			patch.object(frappe.cache, "hget", wraps=frappe.cache.hget) as hget,
+			patch.object(frappe.cache, "hset", wraps=frappe.cache.hset) as hset,
+		):
+			text = scripture.get_passage_text("John 3:16", self.free)
+
+		self.assertEqual(text, "For God so loved the world.")
+		self.assertEqual(scripture.get_cache_key(self.free), (f"bible_text:{self.free}", None))
+		calls = hget.call_args_list + hset.call_args_list
+		self.assertTrue(calls)
+		self.assertFalse([call for call in calls if call.kwargs.get("shared")])
+		self.assertFalse([call for call in calls if shipped_hash in call.args[0]])
 
 	def test_the_church_default_is_read_first_and_answers_for_no_translation(self):
 		with patch.object(scripture, "get_default_translation", return_value=self.imported):

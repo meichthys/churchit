@@ -20888,8 +20888,8 @@ msgstr "ជ្រើសរើសបុគ្គលដែលសំណើនេះ
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "សូមជ្រើសរើសពណ៌នៃគេហទំព័រ និងវិបផតថលសមាជិករបស់អ្នក ហើយរក្សាទុក។ ធីមនីមួយៗមានទំព័រភ្លឺ និងងងឹត។ មើលជាមុនបើកទំព័រដើមរបស់អ្នកក្នុងធីមមួយមុនពេលអ្នករក្សាទុក។"
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "សូមជ្រើសរើសការបកប្រែឥតគិតថ្លៃដែលក្រុមជំនុំរបស់អ្នកអាន ពី Free Use Bible API។ ការបកប្រែនីមួយៗទាញយកអត្ថបទរបស់វានៅពេលមានអ្នកអានវាលើកដំបូង។ សូមបន្ថែមច្រើនទៀត ឬការបកប្រែដែលក្រុមជំនុំរបស់អ្នកមានអាជ្ញាបណ្ណ នៅពេលក្រោយក្នុងការបកប្រែព្រះគម្ពីរ។"
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "សូមជ្រើសរើសការបកប្រែឥតគិតថ្លៃដែលក្រុមជំនុំរបស់អ្នកអាន ពី Free Use Bible API។ យើងណែនាំ KJV។ ការបកប្រែនីមួយៗទាញយកអត្ថបទរបស់វានៅពេលមានអ្នកអានវាលើកដំបូង។ សូមបន្ថែមច្រើនទៀត ឬការបកប្រែដែលក្រុមជំនុំរបស់អ្នកមានអាជ្ញាបណ្ណ នៅពេលក្រោយក្នុងការបកប្រែព្រះគម្ពីរ។"
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21921,6 +21921,9 @@ msgstr "ប្រភេទអ្នកទទួល"
 #. Email'
 msgid "Recipients"
 msgstr "អ្នកទទួល"
+
+msgid "Recommended"
+msgstr "បានណែនាំ"
 
 msgid "Recommended DocType Removed"
 msgstr "DocType ដែលបានណែនាំត្រូវបានដកចេញ"
@@ -25165,8 +25168,8 @@ msgstr "របាយការណ៍ការទន្ទេញខគម្ពី
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "ទំព័រព្រះគម្ពីរបង្ហាញព្រះគម្ពីរម្ដងមួយជំពូក។ សូមជ្រើសរើសការបកប្រែ សៀវភៅ និងជំពូកនៅខាងលើទំព័រ ហើយចុច <b>បន្ទាប់</b> ឬ <b>មុន</b> ដើម្បីបត់ទំព័រ។ ជំពូកនីមួយៗមានអាសយដ្ឋានផ្ទាល់ខ្លួន ដូច្នេះអ្នកអាចចាប់ចំណាំវា ឬផ្ញើតំណទៅមិត្តរួមការងារ។ ទំព័រព្រះគម្ពីរក្នុងការិយាល័យសម្រាប់បុគ្គលិក។"
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "កម្មវិធីអានព្រះគម្ពីរ ព្រឹត្តិប័ត្រ និងស្លាយសេចក្ដីអធិប្បាយប្រើការបកប្រែនេះ លុះត្រាតែអ្នកជ្រើសរើសមួយផ្សេង។ អត្ថបទរបស់វាទាញយកឥឡូវនេះ។"
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "កម្មវិធីអានព្រះគម្ពីរ ព្រឹត្តិប័ត្រ និងស្លាយសេចក្ដីអធិប្បាយប្រើការបកប្រែនេះ លុះត្រាតែអ្នកជ្រើសរើសមួយផ្សេង។"
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25310,6 +25313,10 @@ msgstr "អ្នកទាក់ទងចម្បងក្រុមគ្រួ
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "កាតបុគ្គលដែលអាចក្លាយជាអសកម្ម និងអ្នកមកលេងលើកដំបូងនៅលើកន្លែងធ្វើការបុគ្គលរាប់បុគ្គលក្នុងបញ្ជីទាំងនេះនៅក្នុងក្រុមជំនុំរបស់អ្នក។"
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) រួចរាល់ភ្លាមៗ។ អត្ថបទរបស់វាមកជាមួយ Churchit ដូច្នេះគេហទំព័ររបស់អ្នកមិនរក្សាទុកច្បាប់ចម្លងទេ។ ប្រសិនបើអ្នកចុច <b>ទាញយកម្ដងទៀត</b> លើវា Churchit នឹងយកអត្ថបទថ្មីបំផុត ហើយរក្សាច្បាប់ចម្លងនោះនៅលើគេហទំព័ររបស់អ្នក។"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -28771,6 +28778,10 @@ msgstr "យើងគ្មានទេ។ សូមសរសេរអាសយ�
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "យើងមានការចុះឈ្មោះរបស់អ្នកហើយ។ វាត្រូវបានរក្សាទុកសម្រាប់អ្នករហូតដល់វាត្រូវបានអនុម័ត ឬបានបង់។"
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "យើងណែនាំ King James Version (KJV)។ KJV និង Berean Standard Bible (BSB) នៅខាងលើបញ្ជី ហើយ KJV ត្រូវបានធីករួចហើយ ប្រសិនបើអ្នករៀបចំ Churchit ជាភាសាអង់គ្លេស។"
 
 #, python-brace-format
 msgid "We text {0}."

@@ -2627,13 +2627,28 @@ go through `refuse_another_churches_record` when the link or the task's church c
 ## Bible translations
 
 The app ships no Bible Translation. The setup wizard's Bible slide (`public/js/setup_wizard.js`)
-lists the Free Use Bible API's translations from `cit_study/bible_catalog.get_catalog`, and the
+lists the Free Use Bible API's translations from `cit_study/bible_catalog.get_catalog`, with the
+`LISTED_FIRST` ones (the KJV, then the BSB) on top. Only the `RECOMMENDED` one, the KJV, is marked
+as recommended, and it is ticked when setup is in English. The
 `setup_wizard_complete` hook adds only the ones ticked: the default downloads at once, each other one
 the first time someone reads it (`scripture.is_readable`). Its hook runs before the sample data's,
 which reads the church's default translation, so sample data on a site with no translation has no
 Bible Memory. `get_catalog` calls the API in the request, not on the long queue, because the
 picker needs the list now: it needs create on Bible Translation and keeps the list in Redis for a
-day. Do not add translations in `after_install`.
+day. Do not add translations in `after_install`. The app does ship one *text* (below): a site that
+picks the KJV gets a Bible Translation that reads the app's copy.
+
+## Bible text
+
+A Free Use Bible API text that the app ships (`cit_study/bible_texts/<source_id>.json.gz`, now
+the KJV, without its footnotes) is read from the app, so a site stores no copy (`scripture.get_shipped_texts`). Download
+Again fetches the API copy into a site file (`download_text(from_api=True)`). Text is cached in
+Redis for `TEXT_CACHE_SECONDS`. Only a shipped text is cached once for the bench (`shared=True`),
+under the hash of the app's own file (`scripture.get_cache_key`). Never name a shared key from a
+value that a site's data can set, such as a File `content_hash`: one site could then fill the cache
+that every site on the bench reads. A translation with its own text file uses the site key
+`bible_text:<name>`. To ship another free text, add its gzipped JSON to that folder and
+run `use_shipped_text` from a versioned patch.
 
 ## Bible memory
 

@@ -20888,8 +20888,8 @@ msgstr "Chọn Người mà nan đề này dành cho, hoặc để trống nếu
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "Hãy chọn màu sắc cho website và cổng thông tin thành viên, rồi lưu. Mỗi giao diện có một trang sáng và một trang tối. Xem trước mở trang chủ của bạn với một giao diện trước khi lưu."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Hãy chọn các bản dịch miễn phí mà Hội Thánh bạn đọc, từ Free Use Bible API. Mỗi bản tải văn bản khi có người đọc lần đầu. Bạn có thể thêm bản khác, hoặc bản dịch mà Hội Thánh có giấy phép, sau trong Bản dịch Kinh Thánh."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Hãy chọn các bản dịch miễn phí mà Hội Thánh bạn đọc, từ Free Use Bible API. Chúng tôi đề xuất KJV. Mỗi bản tải văn bản khi có người đọc lần đầu. Bạn có thể thêm bản khác, hoặc bản dịch mà Hội Thánh có giấy phép, sau trong Bản dịch Kinh Thánh."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21921,6 +21921,9 @@ msgstr "Loại người nhận"
 #. Email'
 msgid "Recipients"
 msgstr "Người nhận"
+
+msgid "Recommended"
+msgstr "Đề xuất"
 
 msgid "Recommended DocType Removed"
 msgstr "Đã gỡ DocType được khuyến nghị"
@@ -25165,8 +25168,8 @@ msgstr "Báo cáo Học thuộc Kinh Thánh (trên thanh bên) liệt kê các p
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "Trang Kinh Thánh hiện Kinh Thánh từng chương một. Chọn một bản dịch, một sách và một chương ở đầu trang, rồi nhấn <b>Tiếp</b> hoặc <b>Trước</b> để lật trang. Mỗi chương có địa chỉ riêng, nên bạn có thể đánh dấu hoặc gửi liên kết cho đồng nghiệp. Trang Kinh Thánh trên bàn làm việc dành cho nhân viên."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "Trình đọc Kinh Thánh, bản tin và trang chiếu bài giảng dùng bản dịch này, trừ khi bạn chọn bản khác. Văn bản của nó được tải xuống ngay bây giờ."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "Trình đọc Kinh Thánh, bản tin và trang chiếu bài giảng dùng bản dịch này, trừ khi bạn chọn bản khác."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25310,6 +25313,10 @@ msgstr "Người liên hệ chính của hộ gia đình trở thành Người l
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Các thẻ Người có thể ngưng hoạt động và Khách thăm lần đầu trên không gian làm việc Người đếm những người trong các danh sách này của Hội Thánh bạn."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) sẵn sàng ngay. Văn bản của bản dịch này đi kèm với Churchit, nên trang của bạn không lưu bản sao. Nếu bạn nhấn <b>Tải xuống lại</b> ở bản dịch này, Churchit sẽ lấy văn bản mới nhất và giữ bản sao đó trên trang của bạn."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -28771,6 +28778,10 @@ msgstr "Chúng tôi chưa có. Hãy viết của bạn ở đây:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "Chúng tôi đã nhận đăng ký của bạn. Chỗ được giữ cho bạn cho đến khi được duyệt hoặc thanh toán."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "Chúng tôi đề xuất King James Version (KJV). KJV và Berean Standard Bible (BSB) nằm ở đầu danh sách, và KJV đã được đánh dấu sẵn nếu bạn thiết lập Churchit bằng tiếng Anh."
 
 #, python-brace-format
 msgid "We text {0}."

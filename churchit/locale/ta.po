@@ -20888,8 +20888,8 @@ msgstr "இந்த விண்ணப்பம் எந்த நபருக
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "உங்கள் இணையதளம் மற்றும் உறுப்பினர் போர்டலின் நிறங்களைத் தேர்ந்தெடுத்துச் சேமிக்கவும். ஒவ்வொரு தீமுக்கும் ஒளி மற்றும் இருண்ட பக்கம் உண்டு. சேமிக்கும் முன் ஒரு தீமில் உங்கள் முகப்புப் பக்கத்தை முன்னோட்டம் திறக்கும்."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Free Use Bible API-இலிருந்து உங்கள் சபை படிக்கும் இலவச மொழிபெயர்ப்புகளைத் தேர்ந்தெடுக்கவும். ஒவ்வொன்றும் முதல்முறை ஒருவர் படிக்கும்போது தனது உரையைப் பதிவிறக்கும். மேலும் சேர்க்க, அல்லது உங்கள் சபைக்கு உரிமம் உள்ள மொழிபெயர்ப்பைச் சேர்க்க, பின்னர் வேதாகம மொழிபெயர்ப்பில் செய்யலாம்."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Free Use Bible API-இலிருந்து உங்கள் சபை படிக்கும் இலவச மொழிபெயர்ப்புகளைத் தேர்ந்தெடுக்கவும். KJV ஐப் பரிந்துரைக்கிறோம். ஒவ்வொன்றும் முதல்முறை ஒருவர் படிக்கும்போது தனது உரையைப் பதிவிறக்கும். மேலும் சேர்க்க, அல்லது உங்கள் சபைக்கு உரிமம் உள்ள மொழிபெயர்ப்பைச் சேர்க்க, பின்னர் வேதாகம மொழிபெயர்ப்பில் செய்யலாம்."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21921,6 +21921,9 @@ msgstr "பெறுபவர் வகை"
 #. Email'
 msgid "Recipients"
 msgstr "பெறுநர்கள்"
+
+msgid "Recommended"
+msgstr "பரிந்துரைக்கப்படுகிறது"
 
 msgid "Recommended DocType Removed"
 msgstr "பரிந்துரைக்கப்பட்ட DocType நீக்கப்பட்டது"
@@ -25165,8 +25168,8 @@ msgstr "வசன மனப்பாடம் அறிக்கை (பக்�
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "வேதாகமப் பக்கம் வேதாகமத்தை ஒரு நேரத்தில் ஒரு அதிகாரமாகக் காட்டுகிறது. பக்கத்தின் மேலே ஒரு மொழிபெயர்ப்பு, ஒரு புத்தகம் மற்றும் ஒரு அதிகாரத்தைத் தேர்ந்தெடுத்து, பக்கத்தைப் புரட்ட <b>அடுத்தது</b> அல்லது <b>முந்தையது</b> என்பதைக் கிளிக் செய்யவும். ஒவ்வொரு அதிகாரத்துக்கும் சொந்த முகவரி உள்ளது, எனவே அதைப் புக்மார்க் செய்யலாம் அல்லது இணைப்பை சக ஊழியருக்கு அனுப்பலாம். டெஸ்க் வேதாகமப் பக்கம் பணியாளர்களுக்கானது."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "நீங்கள் வேறொன்றைத் தேர்ந்தெடுக்காவிட்டால், வேதாகம வாசிப்பான், சபை மடல்கள் மற்றும் பிரசங்க ஸ்லைடுகள் இந்த மொழிபெயர்ப்பையே பயன்படுத்தும். அதன் உரை இப்போதே பதிவிறக்கப்படும்."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "நீங்கள் வேறொன்றைத் தேர்ந்தெடுக்காவிட்டால், வேதாகம வாசிப்பான், சபை மடல்கள் மற்றும் பிரசங்க ஸ்லைடுகள் இந்த மொழிபெயர்ப்பையே பயன்படுத்தும்."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25310,6 +25313,10 @@ msgstr "வீட்டாரின் முதன்மைத் தொடர�
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "நபர்கள் பணியிடத்தில் உள்ள செயலற்றவர்களாகக் குறிக்கத் தக்கவர்கள் மற்றும் முதல்முறை பார்வையாளர்கள் அட்டைகள் உங்கள் சபையில் இந்தப் பட்டியல்களில் உள்ள நபர்களை எண்ணுகின்றன."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) உடனே தயாராக இருக்கும். அதன் உரை Churchit உடன் வருவதால், உங்கள் தளம் நகலைச் சேமிக்காது. அதில் <b>மீண்டும் பதிவிறக்கு</b> என்பதைக் கிளிக் செய்தால், Churchit மிகப் புதிய உரையைப் பெற்று அந்த நகலை உங்கள் தளத்தில் வைத்திருக்கும்."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -28771,6 +28778,10 @@ msgstr "எங்களிடம் இல்லை. உங்களுடைய
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "உங்கள் பெயர்ப்பதிவு எங்களிடம் உள்ளது. அது அங்கீகரிக்கப்படும் அல்லது செலுத்தப்படும் வரை உங்களுக்காக வைக்கப்படும்."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV) ஐப் பரிந்துரைக்கிறோம். KJV மற்றும் Berean Standard Bible (BSB) பட்டியலின் மேலே உள்ளன, Churchit ஐ ஆங்கிலத்தில் அமைத்தால் KJV ஏற்கனவே தேர்வு செய்யப்பட்டிருக்கும்."
 
 #, python-brace-format
 msgid "We text {0}."

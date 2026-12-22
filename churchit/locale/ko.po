@@ -20888,8 +20888,8 @@ msgstr "이 요청의 대상 교인을 고르거나, 일반 요청이면 비워 
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "웹사이트와 교인 포털의 색상을 선택한 다음 저장하십시오. 각 테마에는 밝은 페이지와 어두운 페이지가 있습니다. 미리 보기를 누르면 저장하기 전에 홈페이지를 그 테마로 열어 볼 수 있습니다."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Free Use Bible API에서 교회가 읽는 무료 번역본을 고르십시오. 각 번역본은 누군가 처음 읽을 때 본문을 내려받습니다. 더 추가하거나 교회가 라이선스를 가진 번역본을 추가하려면 나중에 성경 번역본에서 하십시오."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Free Use Bible API에서 교회가 읽는 무료 번역본을 고르십시오. KJV를 추천합니다. 각 번역본은 누군가 처음 읽을 때 본문을 내려받습니다. 더 추가하거나 교회가 라이선스를 가진 번역본을 추가하려면 나중에 성경 번역본에서 하십시오."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -21921,6 +21921,9 @@ msgstr "대상자 유형"
 #. Email'
 msgid "Recipients"
 msgstr "수신자"
+
+msgid "Recommended"
+msgstr "추천"
 
 msgid "Recommended DocType Removed"
 msgstr "권장 문서 유형 제거됨"
@@ -25165,8 +25168,8 @@ msgstr "성경 암송 보고서(사이드바에 있음)는 구절을 교인, 진
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "성경 페이지는 성경을 한 번에 한 장씩 보여 줍니다. 페이지 위쪽에서 번역본, 책, 장을 고르고 <b>다음</b> 또는 <b>이전</b>을 클릭하여 페이지를 넘기십시오. 장마다 고유한 주소가 있으므로 즐겨찾기에 추가하거나 동료에게 링크를 보낼 수 있습니다. 데스크의 성경 페이지는 직원용입니다."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "성경 리더, 주보, 설교 슬라이드는 다른 번역본을 고르지 않으면 이 번역본을 사용합니다. 본문은 지금 내려받습니다."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "성경 리더, 주보, 설교 슬라이드는 다른 번역본을 고르지 않으면 이 번역본을 사용합니다."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25310,6 +25313,10 @@ msgstr "가정 대표 연락인은 가족의 대표 연락인이 됩니다. 자�
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "교인 워크스페이스의 비활성 전환 후보 카드와 첫 방문자 카드는 교회에서 이 목록에 있는 사람 수를 셉니다."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV)는 바로 사용할 수 있습니다. 본문이 Churchit에 포함되어 있으므로 사이트에 사본을 저장하지 않습니다. 이 번역본에서 <b>다시 다운로드</b>를 클릭하면 Churchit이 최신 본문을 받아 그 사본을 사이트에 보관합니다."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -28771,6 +28778,10 @@ msgstr "정보가 없습니다. 여기에 적어 주십시오:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "신청을 받았습니다. 승인되거나 결제될 때까지 자리를 확보해 둡니다."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV)를 추천합니다. KJV와 Berean Standard Bible (BSB)는 목록 맨 위에 있으며, Churchit을 영어로 설정하면 KJV가 이미 선택되어 있습니다."
 
 #, python-brace-format
 msgid "We text {0}."

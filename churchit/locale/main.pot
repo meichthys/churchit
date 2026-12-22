@@ -28222,7 +28222,7 @@ msgid "Pick the colors of your website and member portal, then save. Each theme 
 msgstr ""
 
 #: churchit/public/js/setup_wizard.js:115
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
 msgstr ""
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
@@ -29653,6 +29653,10 @@ msgstr ""
 #. Email'
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:102
 msgid "Recipients"
+msgstr ""
+
+#: churchit/public/js/setup_wizard.js:277
+msgid "Recommended"
 msgstr ""
 
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:85
@@ -34208,7 +34212,7 @@ msgid "The Bible page shows the Bible one chapter at a time. Choose a translatio
 msgstr ""
 
 #: churchit/public/js/setup_wizard.js:123
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
 msgstr ""
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
@@ -34390,6 +34394,11 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
+msgstr ""
+
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
 msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
@@ -38955,6 +38964,11 @@ msgstr ""
 
 #: churchit/www/register.html:101
 msgid "We have your registration. It is held for you until it is approved or paid."
+msgstr ""
+
+#. Paragraph text in the Manual: Study Workspace
+#: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
 msgstr ""
 
 #: frontend/src/pages/household/PreferencesPage.vue:124
