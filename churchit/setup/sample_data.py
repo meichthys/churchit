@@ -8,10 +8,8 @@ when the user opts in to sample data.
 All inserts are idempotent, so they are safe to run more than once on the same site.
 """
 
-import hashlib
 import json
 from contextlib import contextmanager
-from urllib.parse import quote
 
 import frappe
 from frappe import _
@@ -62,7 +60,6 @@ _SKILLS = [
 # The sample data names the starter church after the church that sent out Barnabas and Saul (Acts 13:1 to 3).
 _STARTER_CHURCH = (DEFAULT_CHURCH_NAME, DEFAULT_CHURCH_ABBREVIATION)
 _SAMPLE_CHURCH = ("Church at Antioch", "ANTIOCH")
-_COMMONS_THUMBNAILS = "https://upload.wikimedia.org/wikipedia/commons/thumb"
 # Before its people came from the Bible, the sample data made these logins, addresses and skills. A site
 # that loaded that sample data deletes them with the rest, so no login with a known password stays behind.
 _EARLIER_LOGINS = (
@@ -903,36 +900,33 @@ def _build_people():
 	]
 
 
-# Pictures on Wikimedia Commons that are in the public domain, by person. The rest have no photo.
+# Headshots in public/media/sample_people, by person. The rest have no photo. Each is cropped from a
+# painting or print in the public domain that shows the person, never an icon, a halo or an altarpiece:
+# Aquila and Priscilla: Harold Copping, Priscilla. Abraham: Guercino, Abraham Casting Out Hagar.
+# Sarah: Guillaume Rouille, Promptuarii Iconum Insigniorum. Boaz: Barent Fabritius, Ruth and Boaz.
+# Ruth: Francesco Hayez, Ruth. Naomi: Jan Victors, Ruth Swearing Her Allegiance to Naomi.
+# Obed: Simeon Solomon, Naomi and the Child Obed. Thomas: Nicolaes Maes, Apostle Thomas.
+# Lydia: Harold Copping, Lydia of Thyatira. Barnabas: Nicolaes Berchem, Paul and Barnabas at Lystra.
+# Simon: Avanzino Nucci, Peter's Dispute with Simon Magus.
 _PHOTOS = {
-	"Aquila Pontus": "Jan_van_de_Venne_-_Saint_Paul_with_Saints_Aquila_and_Priscilla_(crop).jpg",
-	"Priscilla Pontus": (
-		"Harold_Copping_-_Priscilla_illustration_from_Women_of_the_Bible_published_by_-_(MeisterDrucke-225035).jpg"
-	),
-	"Abraham Hebron": "Guercino_Abramo_ripudia_Agar_(cropped_2).jpg",
-	"Sarah Hebron": "Sara-filia_Aran.jpg",
-	"Boaz Bethlehem": "RembrandtBoasRuth.jpg",
-	"Ruth Bethlehem": "Hayez_A_woman_as_Ruth.jpg",
-	"Naomi Bethlehem": "Victors_Ruth_swearing_her_allegiance_to_Naomi.jpg",
-	"Obed Bethlehem": "Michelangelo,_lunetta,_Salmon_-_Boaz_-_Obed_02.jpg",
-	"Thomas Didymus": "Rubens_apostel_thomas.jpg",
-	"Lydia Thyatira": "Harold_Copping_-_Lydia_of_Thyatira_-_(MeisterDrucke-388978).jpg",
-	"Barnabas Cyprus": "Galería_Uffizi,_Florencia,_Italia,_2022_09_18,_DD_42_(1)_(cropped).jpg",
-	"Onesimus Colossae": "Onesimus_and_Philemon.jpg",
-	"Simon Magus": "Nucci,_Avanzino_-_Petrus'_Auseinandersetzung_mit_Simon_Magus_-_1620.jpg",
+	"Aquila Pontus": "aquila",
+	"Priscilla Pontus": "priscilla",
+	"Abraham Hebron": "abraham",
+	"Sarah Hebron": "sarah",
+	"Boaz Bethlehem": "boaz",
+	"Ruth Bethlehem": "ruth",
+	"Naomi Bethlehem": "naomi",
+	"Obed Bethlehem": "obed",
+	"Thomas Didymus": "thomas",
+	"Lydia Thyatira": "lydia",
+	"Barnabas Cyprus": "barnabas",
+	"Simon Magus": "simon",
 }
 
 
-def _get_picture_url(file_name):
-	"""A 250px thumbnail of the Wikimedia Commons file *file_name*, or None.
-
-	Commons keeps a file under the first one and two hex digits of the MD5 of its name.
-	"""
-	if not file_name:
-		return None
-	digest = hashlib.md5(file_name.encode(), usedforsecurity=False).hexdigest()
-	quoted = quote(file_name)
-	return f"{_COMMONS_THUMBNAILS}/{digest[0]}/{digest[:2]}/{quoted}/250px-{quoted}"
+def _get_photo_url(name):
+	"""The headshot *name*, or None."""
+	return f"/assets/churchit/media/sample_people/{name}.webp" if name else None
 
 
 # ---------------------------------------------------------------------------
@@ -1008,7 +1002,7 @@ def _create_people(position_refs):
 				"first_name": first,
 				"last_name": last,
 				"gender": gender,
-				"photo": _get_picture_url(_PHOTOS.get(key)),
+				"photo": _get_photo_url(_PHOTOS.get(key)),
 				"membership": MEMBER if is_member else REGULAR_ATTENDER,
 				"alergies": allergies,
 				"positions": resolved_positions,
@@ -1413,9 +1407,7 @@ def _create_missionaries(people, agencies):
 	missionaries = [
 		{
 			"title": "Barnabas & Paul",
-			"photo": _get_picture_url(
-				"Breenbergh,_Bartholomeus,_Saints_Paul_and_Barnabas_at_Lystra_(Sacrifice_at_Lystra),_1637.jpg"
-			),
+			"photo": _get_photo_url("barnabas_and_paul"),
 			"person": people["Barnabas Cyprus"],
 			"agency": agencies["Macedonian Call Missions"],
 			"country": "Cyprus",
@@ -1466,7 +1458,7 @@ def _create_missionaries(people, agencies):
 		},
 		{
 			"title": "Thomas Didymus",
-			"photo": _get_picture_url("Thomas_the_Apostle_mosaic.jpg"),
+			"photo": _get_photo_url("thomas"),
 			"person": people["Thomas Didymus"],
 			"agency": agencies["Harvest Field Mission Board"],
 			"country": "India",
