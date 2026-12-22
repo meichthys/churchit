@@ -20,4 +20,4 @@ To add a Prayer by hand:
 
 4. In **Prayer Topics**, add a row for each thing that was prayed for. Choose the kind of record first, such as Prayer Request, Person, Event or Missionary, then the record itself. You can choose only a prayer request that you can open.
 
-Each Prayer that names a prayer request adds one to that request's prayed count. A Prayer is titled with the name of the person and the day, such as James Wilson, Sunday, November 15, 2026. A person's prayer requests and Prayers show on the Connections tab of their Person form.
+Each Prayer that names a prayer request adds one to that request's prayed count. A Prayer is titled with the name of the person and the day, such as Aquila Pontus, Sunday, November 15, 2026. A person's prayer requests and Prayers show on the Connections tab of their Person form.

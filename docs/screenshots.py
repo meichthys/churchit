@@ -7,7 +7,8 @@
 Each Shot is one feature on that page, and build_docs.py renders the page from
 SHOTS. Each ManualShot is one picture in manual/, cropped to the part of the page
 that the text talks about. Run it against a site that holds only the sample data,
-with Bible translations ticked in the setup wizard, from the app root:
+with Bible translations ticked in the setup wizard and one draft Church Email
+(EML-0001, which the sample data leaves out), from the app root:
 
     uvx --from playwright==1.63.0 playwright install chromium     # once
     uv run docs/screenshots.py                                    # every shot and picture
@@ -33,6 +34,7 @@ import json
 import os
 from collections.abc import Callable
 from dataclasses import dataclass
+from datetime import date, timedelta
 from urllib.parse import unquote
 
 DOCS = os.path.dirname(os.path.abspath(__file__))
@@ -267,6 +269,9 @@ SHOTS = [
 ]
 
 
+# The sample data records only this week and last, and its weeks start on a Sunday.
+THIS_WEEK = date.today() - timedelta(days=date.today().isoweekday() % 7)
+
 # The parts that most manual pictures show: a form's header and first section, a list, or a page.
 FORM_TOP = (".page-head", ".form-section:visible >> nth=0")
 FORM_TWO_SECTIONS = (*FORM_TOP, ".form-section:visible >> nth=1")
@@ -291,7 +296,7 @@ MANUAL_SHOTS = [
 	ManualShot(
 		"people/rolodex",
 		"/desk/rolodex?view=people",
-		(".rolodex-toolbar", ".rolodex-card >> nth=0", ".rolodex-card >> nth=1"),
+		(".rolodex-toolbar", ".rolodex-card >> nth=0", ".rolodex-card >> nth=2"),
 	),
 	ManualShot(
 		"people/care-requests",
@@ -320,7 +325,7 @@ MANUAL_SHOTS = [
 	ManualShot("foundations/churches", "/desk/cit-church/CHR-01", FORM_TOP),
 	ManualShot("foundations/beliefs", "/desk/cit-belief/god", FORM_TOP),
 	ManualShot("foundations/sample-data", "/desk/sample-data", PAGE, height=560),
-	ManualShot("foundations/weekly-metrics", "/desk/cit-weekly-metrics/CHR-01-2026-11-01", FORM_TOP),
+	ManualShot("foundations/weekly-metrics", f"/desk/cit-weekly-metrics/CHR-01-{THIS_WEEK}", FORM_TOP),
 	ManualShot("finances/collections", "/desk/cit-collection/COLL-0001", FORM_TWO_SECTIONS),
 	ManualShot("finances/funds", "/desk/cit-fund/FUND-0002", FORM_TOP),
 	ManualShot("finances/expenses", "/desk/cit-expense/EXP-0001", FORM_TOP),

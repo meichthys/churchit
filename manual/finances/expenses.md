@@ -7,7 +7,7 @@ An Expense records money that the church pays out, such as a utility bill, a mis
 
 <picture>
   <source srcset="../../churchit/public/manual/finances/expenses-dark.webp" media="(prefers-color-scheme: dark)">
-  <img src="../../churchit/public/manual/finances/expenses-light.webp" alt="An Expense: title, date, amount, vendor, type and fund">
+  <img src="../../churchit/public/manual/finances/expenses-light.webp" alt="An Expense: title, date, amount, type and fund">
 </picture>
 
 ## Add an expense

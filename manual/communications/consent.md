@@ -7,7 +7,7 @@ People can choose how the church may contact them. A Communication Consent recor
 
 <picture>
   <source srcset="../../churchit/public/manual/communications/consent-dark.webp" media="(prefers-color-scheme: dark)">
-  <img src="../../churchit/public/manual/communications/consent-light.webp" alt="A Communication Consent: the person, the channel, the purpose and the status">
+  <img src="../../churchit/public/manual/communications/consent-light.webp" alt="A Communication Consent: the person, the channel and the status">
 </picture>
 
 :::note[Example]
