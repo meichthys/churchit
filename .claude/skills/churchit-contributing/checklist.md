@@ -6,7 +6,7 @@ Work through "Every change" and each section that the change touches. Each item 
 
 - [ ] The pull request has one purpose. It changes no unrelated file, reformats no line that it does not change, and adds no dependency or `uv.lock` change that the maintainer did not agree to.
 - [ ] No em dash or en dash in any file, escaped forms included (`test_house_style`, [House style](../../../AGENTS.md#house-style)).
-- [ ] `pre-commit run --files <changed files>` passes. Ruff 0.8.1 formatted only the changed files.
+- [ ] `pre-commit run --files <changed files>` passes. Ruff formatted only the changed files.
 - [ ] New or changed behavior has a test, and the full suite ran on a test site. The pull request reports the result.
 - [ ] A user-facing change updates the matching manual in `manual/<module>/` (Markdown) in the same pull request, with links to other manual pages as relative `.md` paths (never `/desk/...`), and `python docs/build_manuals.py` rebuilt its workspace ([Documentation obligations](../../../AGENTS.md#documentation-obligations), `test_manual_hygiene`).
 - [ ] A manual change keeps the manual shape: each feature file starts with what it is and why, a confusing feature has an Example callout, tasks are numbered steps under `##` headings, blocks stay short, and UI names are bold ([Documentation obligations](../../../AGENTS.md#documentation-obligations)).

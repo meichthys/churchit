@@ -78,7 +78,7 @@ See "Commits" and "Pull requests" below. Do not push or open the pull request un
 
 ### Python
 
-- Ruff settings are in `pyproject.toml`: tabs, 110 columns, double quotes. Use ruff 0.8.1, the version that pre-commit pins (`uvx ruff@0.8.1`). Format only the files that you changed. A whole-repo format rewrites old files and hides your change in noise.
+- Ruff settings are in `pyproject.toml`: tabs, 110 columns, double quotes. Use the ruff version that `.pre-commit-config.yaml` pins, such as `uvx ruff@0.17.6`. Format only the files that you changed. A whole-repo format rewrites old files and hides your change in noise.
 - Put code where its area lives: the doctype controller for one record, a named module in its `churchit/cit_<module>/` folder for an area (`household.py`, `derived.py`). Do not add `utils`, `helpers` or `common` modules.
 - Use the shared modules before you write a new helper: `churchit/church_scope.py` (church filters), `churchit/contacts.py` (email, phone and address tables), `churchit/utils.py` (`set_report_link_titles`), `churchit/query.py`, `churchit/dashboard.py` (people counts and chart helpers), `churchit/scripture.py` (Bible references) and `churchit/tests/helpers.py`.
 - A new Python or JavaScript file starts with the two-line "freely given" notice that its neighbors carry. The pre-commit hook puts it into the files that Frappe generates.

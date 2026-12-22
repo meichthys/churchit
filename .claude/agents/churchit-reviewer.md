@@ -33,7 +33,7 @@ Check the diff against "Every change" and each checklist section that applies. T
 
 Confirm each finding in the code before you report it. Quote the line, and say what goes wrong and for whom. Drop a finding that you cannot confirm, or name it as a question.
 
-Optional checks that change nothing: `uvx ruff@0.8.1 check <changed .py files>` and `uvx ruff@0.8.1 format --check <changed .py files>` from the app directory, and a search of the diff for em dashes and en dashes (U+2014, U+2013).
+Optional checks that change nothing: `uvx ruff@<version> check <changed .py files>` and `uvx ruff@<version> format --check <changed .py files>` from the app directory, with the version that `.pre-commit-config.yaml` pins, and a search of the diff for em dashes and en dashes (U+2014, U+2013).
 
 ## Report
 
