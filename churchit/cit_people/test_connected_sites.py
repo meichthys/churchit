@@ -18,6 +18,7 @@ import secrets
 import time
 import uuid
 from contextlib import contextmanager
+from datetime import datetime
 from unittest.mock import patch
 from urllib.parse import parse_qs, quote, urlencode, urlsplit
 
@@ -33,7 +34,7 @@ from werkzeug.datastructures import Headers
 from werkzeug.test import EnvironBuilder
 from werkzeug.wrappers import Request, Response
 
-from churchit.cit_people import people_provider
+from churchit.cit_people import connected_sites, people_provider
 from churchit.cit_people.connected_sites import (
 	CARD,
 	CHURCH_SCOPE,
@@ -231,7 +232,7 @@ class ConnectedSitesTestCase(RollbackEachTest):
 		self.ip = f"_test-connected-{frappe.generate_hash(length=8)}"
 		self.form_dicts, self.error_logs = [], []
 		self.addCleanup(lambda: self.assertEqual(self.error_logs, [], "only an outage writes an Error Log"))
-		for prefix in ("rl:churchit.cit_people.connected_sites", "ibt_nonce:"):
+		for prefix in ("rl:churchit.cit_people.connected_sites", "ibt_nonce:", "ibt_cards:"):
 			frappe.cache.delete_keys(prefix)
 			self.addCleanup(frappe.cache.delete_keys, prefix)
 		enqueue = patch("frappe.enqueue_doc")
@@ -443,6 +444,17 @@ class TestSignature(ConnectedSitesTestCase):
 			self.call(self.site.name, "get_connection", method="GET", query="x=1"), SignatureRefused
 		)
 
+	def test_the_site_header_is_the_exact_name(self):
+		"""The database finds a name in any letter case, and each spelling would take the nonce again."""
+		path = METHOD_PATH + "ibt_people.get_connection"
+		headers = {**sign(self.site.name, TEST_KEY, "GET", path, b""), "Accept": "application/json"}
+
+		for name in (self.site.name.upper(), self.site.name + " "):
+			self.assertTrue(frappe.db.exists(SITE, name), name)
+			response = self.send(path, method="GET", headers={**headers, "X-Ibt-Site": name})
+			self.assertRefused(response, UnknownSite)
+		self.get_message(self.send(path, method="GET", headers=headers))
+
 	def test_a_nonce_is_taken_once(self):
 		path = METHOD_PATH + "ibt_people.get_connection"
 		headers = {**sign(self.site.name, TEST_KEY, "GET", path, b""), "Accept": "application/json"}
@@ -452,7 +464,8 @@ class TestSignature(ConnectedSitesTestCase):
 
 	def test_a_body_over_64_kb_or_not_a_json_object_is_refused(self):
 		too_big = b'{"names":["' + b"x" * MAX_BODY + b'"]}'
-		for body in (too_big, b'["CONN-00042"]', b"not json"):
+		half_a_pair = rb'{"names":["\ud800"]}'
+		for body in (too_big, b'["CONN-00042"]', b"not json", b"[" * 60000, half_a_pair):
 			self.assertRefused(self.call(self.site.name, "get_contact_statuses", body=body), InvalidCall)
 
 	def test_a_redis_outage_refuses_every_call(self):
@@ -670,6 +683,21 @@ class TestConnect(ConnectedSitesTestCase):
 			(answer["status"], [row["church"] for row in answer["churches"]]), (APPROVED, churches)
 		)
 		self.assertEqual(set(answer["member"]), {"church", "age_status", "leader_churches"})
+
+	def test_a_sign_in_that_can_skip_the_allow_screen_approves_nothing(self):
+		"""With Skip Authorization on, Frappe asks nobody again while a token of the app and user is Active."""
+		scope = f"{MEMBER_SCOPE} {CHURCH_SCOPE}"
+		skipping = self.register()
+		self.sign_in(skipping.site, self.approver)
+		with patch.object(connected_sites, "get_oauth_settings") as settings:
+			settings.return_value = frappe._dict(skip_authorization="Auto")
+			token = self.sign_in(skipping.site, self.approver, scope=scope)["access_token"]
+			self.assertEqual(self.get_message(self.connect(skipping, token))["status"], WAITING)
+
+		trusted = self.register()
+		frappe.db.set_value("OAuth Client", trusted.site, "skip_authorization", 1)
+		token = self.sign_in(trusted.site, self.approver, scope=scope)["access_token"]
+		self.assertEqual(self.get_message(self.connect(trusted, token))["status"], WAITING)
 
 	def test_a_member_makes_the_app_wait_and_gets_no_facts(self):
 		site = self.register()
@@ -937,6 +965,10 @@ class TestReceiveContact(ConnectedSitesTestCase):
 			("consent_method", "_test by pigeon"),
 			("consent_wording", "x" * 2001),
 			("consented_at", "_test yesterday"),
+			("consented_at", "1"),
+			("consented_at", "monday"),
+			("consented_at", "2026-12-20T10:00:00+25:00"),
+			("consented_at", "0001-01-01T00:00:00+05:00"),
 		):
 			response = self.receive(**{key: value})
 			self.assertRefused(response, ContactRefused)
@@ -973,6 +1005,19 @@ class TestReceiveContact(ConnectedSitesTestCase):
 		)
 		self.assertEqual(card, {"email": None, "phone": None, "consented_at": None})
 
+	def test_a_time_of_consent_is_kept_in_the_sites_time(self):
+		for sent, kept in (
+			("2026-10-20T10:00:00", datetime(2026, 10, 20, 10)),
+			("2026-10-20 10:00:00.5", datetime(2026, 10, 20, 10, 0, 0, 500000)),
+			("2026-10-20T10:00:00Z", people_provider.get_site_time("2026-10-20T10:00:00+00:00")),
+		):
+			name = self.get_message(self.receive(consented_at=sent))["name"]
+			self.assertEqual(frappe.db.get_value(CARD, name, "consented_at"), kept)
+
+	def test_a_line_break_after_a_phone_number_is_dropped(self):
+		name = self.get_message(self.receive(phone="+1 555 0142\n"))["name"]
+		self.assertEqual(frappe.db.get_value(CARD, name, "phone"), "+1 555 0142")
+
 	def test_a_church_outside_the_app_is_refused(self):
 		self.assertRefused(self.receive(church=self.branch_b), ChurchNotInConnection)
 		self.assertRefused(self.receive(church=None), ChurchNotInConnection)
@@ -984,6 +1029,29 @@ class TestReceiveContact(ConnectedSitesTestCase):
 
 		self.assertRefused(self.receive(), DailyCapReached)
 		self.assertEqual(self.get_message(self.receive(contact=contact))["name"], name)
+
+	def test_a_withdrawn_card_still_counts_toward_the_daily_cap(self):
+		frappe.db.set_value(SITE, self.site.name, "cards_per_day", 1)
+		name = self.get_message(self.receive())["name"]
+		self.get_message(self.call(self.site.name, "withdraw_contact", {"name": name}))
+		self.assertFalse(frappe.db.exists(CARD, name))
+
+		self.assertRefused(self.receive(), DailyCapReached)
+
+	def test_calls_at_once_share_the_daily_cap(self):
+		"""A call that waited for the site's row does not see the card of the call before it, but Redis does."""
+		frappe.db.set_value(SITE, self.site.name, "cards_per_day", 1)
+		self.get_message(self.receive())
+
+		with patch.object(frappe.db, "count", return_value=0):
+			self.assertRefused(self.receive(), DailyCapReached)
+
+	def test_the_cards_themselves_count_after_the_cache_was_cleared(self):
+		frappe.db.set_value(SITE, self.site.name, "cards_per_day", 1)
+		self.get_message(self.receive())
+		frappe.cache.delete_keys("ibt_cards:")
+
+		self.assertRefused(self.receive(), DailyCapReached)
 
 	def test_a_reference_of_another_app_or_of_the_church_sites_own_form_is_refused(self):
 		own_form = make_contact(new_reference(), church=self.root)
@@ -1093,6 +1161,14 @@ class TestStatusesAndWithdrawal(ConnectedSitesTestCase):
 		):
 			self.assertRefused(self.call(self.site.name, "withdraw_contact", body), CardOfAnotherSite)
 		self.assertTrue(frappe.db.exists(CARD, self.other_card))
+
+	def test_an_app_that_was_never_approved_learns_nothing_about_a_card_name(self):
+		"""Any guest can register a site and sign calls with its key."""
+		stranger = self.register()
+		for name in (self.card, self.own_form_card, "CONN-99999"):
+			response = self.call(stranger.site, "withdraw_contact", {"name": name}, key=stranger.key)
+			self.assertRefused(response, SiteWaiting)
+		self.assertTrue(frappe.db.exists(CARD, self.card))
 
 	def test_a_withdrawal_names_one_card_one_way(self):
 		for body in ({"name": self.card, "reference": self.reference}, {}, {"reference": "_test-not-a-uuid"}):
@@ -1222,6 +1298,7 @@ class TestFrameHeaders(ConnectedSitesTestCase):
 		for path, method, user, environ in (
 			(METHOD_PATH + AUTHORIZE, "GET", "Guest", {"query_string": query}),
 			("/api/v2/method/" + AUTHORIZE, "GET", "Guest", {"query_string": query}),
+			(f"/api/v2/method/{AUTHORIZE}/", "GET", self.member, {"query_string": query}),
 			("/", "GET", "Guest", {"query_string": f"cmd={AUTHORIZE}&{query}"}),
 			(METHOD_PATH + AUTHORIZE, "GET", self.member, {"query_string": query}),
 			(APPROVE_PATH, "POST", self.member, {"query_string": query}),
@@ -1370,19 +1447,29 @@ class TestDailyCleanup(ConnectedSitesTestCase):
 		)
 
 	def test_a_registration_that_no_member_signed_in_to_goes_after_a_day(self):
-		old, fresh = self.register(), self.register()
+		old, fresh, disconnected = (self.register() for _index in range(3))
+		self.get_message(self.call(disconnected.site, "disconnect", key=disconnected.key))
 		waiting = make_connected_site(status=WAITING)
+		stopped = make_connected_site(host="_test-stopped.example.com", status=STOPPED_BY_APP)
+		frappe.db.set_value(SITE, stopped.name, "requested_by", self.member)
 		token = self.sign_in(old.site, self.member)["access_token"]
 		code = self.get_code(old.site, self.member)
-		self.age(SITE, old.site, days=-2)
-		self.age(SITE, waiting.name, days=-2)
+		for name in (old.site, disconnected.site, waiting.name, stopped.name):
+			self.age(SITE, name, days=-2)
 		self.age(SITE, fresh.site, hours=-23)
 
 		remove_unused_registrations()
 
-		for doctype, name in ((SITE, old.site), ("OAuth Client", old.site), (TOKEN, token), (CODE, code)):
+		for doctype, name in (
+			(SITE, old.site),
+			("OAuth Client", old.site),
+			(TOKEN, token),
+			(CODE, code),
+			(SITE, disconnected.site),
+			("OAuth Client", disconnected.site),
+		):
 			self.assertFalse(frappe.db.exists(doctype, name), doctype)
-		for name in (fresh.site, waiting.name):
+		for name in (fresh.site, waiting.name, stopped.name):
 			self.assertTrue(frappe.db.exists(SITE, name))
 			self.assertTrue(frappe.db.exists("OAuth Client", name))
 

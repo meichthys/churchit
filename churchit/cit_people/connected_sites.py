@@ -17,15 +17,16 @@ import json
 import re
 import secrets
 import time
+from datetime import datetime
 
 import frappe
 from frappe import N_, _
 from frappe.core.doctype.role.role import get_info_based_on_role
+from frappe.integrations.utils import get_oauth_settings
 from frappe.rate_limiter import rate_limit
 from frappe.utils import (
 	add_to_date,
 	escape_html,
-	get_datetime,
 	get_link_to_form,
 	now_datetime,
 	strip_html_tags,
@@ -83,6 +84,7 @@ TITLE_LENGTH, CONTACT_LINE_LENGTH = 80, 140
 # The seconds that the app's clock may differ from this site's, and the seconds Redis keeps a nonce.
 CLOCK_SKEW = 300
 NONCE_SECONDS = 600
+DAY_SECONDS = 24 * 60 * 60
 TIME = re.compile(r"[0-9]{1,12}")
 NONCE = re.compile(r"[A-Za-z0-9_-]{16,64}")
 SIGNATURE = re.compile(r"v1=[0-9a-f]{64}")
@@ -99,7 +101,7 @@ TEST_REDIRECT = re.compile(
 )
 # The free texts of a contact, which lose their HTML tags as the card takes them.
 CONTACT_TEXTS = ("first_name", "last_name", "address", "message", "how_heard", "consent_wording")
-# The keys of a contact whose empty string counts as no value, so the card stays empty there.
+# The keys of a contact that lose the space around them; an empty one counts as no value.
 EMPTY_AS_NONE = ("email", "phone", "consented_at")
 
 
@@ -369,11 +371,12 @@ def can_connect(user: str) -> bool:
 def set_status(site, user: str, scopes: list[str]) -> None:
 	"""Approve the site when an approver allowed ibt.church; else let a new or app-stopped site wait.
 
+	A sign-in approves nothing when Frappe may have skipped the Allow screen, which asks the approver.
 	The first sign-in names who asked and gives the site every church, which an approver can narrow. A new
 	status tells the approvers, so a second member of a waiting site asks nobody again.
 	"""
 	before = site.status
-	if CHURCH_SCOPE in scopes and can_loosen(user):
+	if CHURCH_SCOPE in scopes and can_loosen(user) and is_allow_screen_shown(site.oauth_client):
 		if site.status != APPROVED:
 			site.update({"status": APPROVED, "approved_by": user, "approved_on": now_datetime()})
 	elif site.status in (REGISTERED, STOPPED_BY_APP):
@@ -388,6 +391,14 @@ def set_status(site, user: str, scopes: list[str]) -> None:
 	site.save(ignore_permissions=True)
 	if site.status != before:
 		tell_approvers_of_status(site, user)
+
+
+def is_allow_screen_shown(client: str) -> bool:
+	"""False when Frappe can skip the Allow screen: for this app, or for a user with an Active token of it."""
+	return not (
+		get_oauth_settings().skip_authorization == "Auto"
+		or frappe.db.get_value("OAuth Client", client, "skip_authorization")
+	)
 
 
 def link_member(site_name: str, user: str, member_key: str) -> None:
@@ -491,17 +502,30 @@ def receive_contact() -> dict:
 	Returns {"doctype", "name"}. The same reference gives the same card, so the app can send it again.
 	"""
 	site, body = get_signed_site()
+	site = frappe.get_doc(SITE, site.name, for_update=True)  # calls at once take turns at the daily limit
 	require_approved(site)
 	contact = check_contact(body.get("contact"))
 	if contact["church"] not in get_site_churches(site):
 		refuse(ChurchNotInConnection)
 
-	card = get_card(site.name, {"reference": contact["reference"]})
-	# church-scope: the cards of one connected site, which serves the churches its approver listed
-	made_today = frappe.db.count(CARD, {"connected_site": site.name, "creation": (">=", today())})
-	if not card and made_today >= site.cards_per_day:
-		refuse(DailyCapReached)
+	if not get_card(site.name, {"reference": contact["reference"]}):
+		count_new_card(site)
 	return {"doctype": CARD, "name": make_card(site.name, contact)}
+
+
+def count_new_card(site) -> None:
+	"""Count one more card toward the site's Cards a Day, or refuse it with DailyCapReached.
+
+	Redis also counts the cards that were withdrawn since, and those of a call that held the site's row
+	until now, which this transaction cannot see yet. The cards themselves count when the cache was cleared.
+	"""
+	key = frappe.cache.make_key(f"ibt_cards:{site.name}:{today()}")
+	# church-scope: the cards of one connected site, which serves the churches its approver listed
+	kept = frappe.db.count(CARD, {"connected_site": site.name, "creation": (">=", today())})
+	taken = max(kept, int(frappe.cache.get(key) or 0))
+	if taken >= site.cards_per_day:
+		refuse(DailyCapReached)
+	frappe.cache.set(key, taken + 1, ex=DAY_SECONDS)
 
 
 def check_contact(contact) -> dict:
@@ -517,7 +541,7 @@ def check_contact(contact) -> dict:
 		refuse(ContactRefused, _("The field {0} is not valid.").format(invalid))
 
 	contact = {**dict.fromkeys(CONTACT_RULES), **contact}
-	contact.update({key: contact[key] or None for key in EMPTY_AS_NONE})
+	contact.update({key: (contact[key] or "").strip() or None for key in EMPTY_AS_NONE})
 	return {
 		key: strip_html_tags(value) if key in CONTACT_TEXTS and value else value
 		for key, value in contact.items()
@@ -556,11 +580,13 @@ def is_phone(value) -> bool:
 
 
 def is_moment(value) -> bool:
-	"""Null, or an ISO date and time that get_datetime reads."""
+	"""Null, or an ISO date and time that the card can keep. get_datetime alone guesses a date from "monday"."""
 	if value in (None, ""):
 		return True
 	try:
-		return isinstance(value, str) and get_datetime(value) is not None
+		return isinstance(value, str) and bool(
+			datetime.fromisoformat(value) and people_provider.get_site_time(value)
+		)
 	except (ValueError, OverflowError):
 		return False
 
@@ -648,11 +674,15 @@ def get_contact_statuses() -> dict:
 def withdraw_contact() -> dict:
 	"""Withdraw a card that the signed app sent, by its name or by the reference of its reply. Changes data.
 
-	A card not processed yet is deleted; a processed one loses the Church News that it gave. It works in
-	every status and with the switch off. Returns {"withdrawn": true}, also when there is no such card.
+	A card not processed yet is deleted; a processed one loses the Church News that it gave. It works while
+	stopped and with the switch off. Returns {"withdrawn": true}, also when there is no such card.
 	"""
 	site, body = get_signed_site()
-	card = get_card(site.name, get_card_filters(body))
+	filters = get_card_filters(body)
+	if not site.approved_on:
+		# It never sent a card, and the answer for another app's card would tell a stranger which exist.
+		refuse_status(site.status)
+	card = get_card(site.name, filters)
 	if card:
 		people_provider.withdraw_contact(CARD, card)
 	return {"withdrawn": True}
@@ -717,7 +747,8 @@ def get_signed_site() -> tuple:
 		site and is_recent(moment) and NONCE.fullmatch(nonce or "") and SIGNATURE.fullmatch(signature or "")
 	):
 		refuse(SignatureRefused)
-	if not frappe.db.exists(SITE, site):
+	# The database finds a name in any letter case, which would give the same call a second nonce.
+	if frappe.db.get_value(SITE, site, "name") != site:
 		refuse(UnknownSite)
 	if not is_signed_by(site, moment, nonce, signature):
 		refuse(SignatureRefused)
@@ -759,7 +790,8 @@ def read_body(body: bytes) -> dict:
 		refuse(InvalidCall)
 	try:
 		data = json.loads(body) if body else {}
-	except ValueError:
+		json.dumps(data, ensure_ascii=False).encode()  # half a surrogate pair fits no text field
+	except (ValueError, RecursionError):
 		data = None
 	if not isinstance(data, dict):
 		refuse(InvalidCall)
@@ -856,7 +888,8 @@ def refuse_framing_of_sign_in(response, request) -> None:
 	It covers /api/method/, /api/v2/method/ and the cmd branch, and the Allow screen of every app.
 	"""
 	command = frappe.form_dict.get("cmd")
-	methods = (command if isinstance(command, str) else "", request.path.rpartition("/")[2])
+	# API v2 also takes a path that ends in a slash.
+	methods = (command if isinstance(command, str) else "", request.path.rstrip("/").rpartition("/")[2])
 	if response is not None and any(method.startswith(OAUTH_METHODS) for method in methods):
 		response.headers["Content-Security-Policy"] = "frame-ancestors 'none'"
 		response.headers["X-Frame-Options"] = "DENY"
@@ -934,6 +967,7 @@ def remove_unused_registrations() -> None:
 	"""Daily job: delete each registration that no member signed in to for a day, and end each sign-in that
 	no app finished within an hour.
 
+	Any guest can register a site and disconnect it, so a disconnected one that nobody asked for goes too.
 	connect revokes a sign-in's token at once, so an ibt. token that is still Active after an hour was never
 	used, whatever app it belongs to. Unused codes of the registrations go too. Frappe deletes revoked
 	tokens every hour.
@@ -941,7 +975,13 @@ def remove_unused_registrations() -> None:
 	a_day_ago, an_hour_ago = add_to_date(now_datetime(), days=-1), add_to_date(now_datetime(), hours=-1)
 	# church-scope: the registrations that no member signed in to, which serve no church yet
 	for name in frappe.get_all(
-		SITE, filters={"status": REGISTERED, "creation": ("<", a_day_ago)}, pluck="name"
+		SITE,
+		filters={
+			"status": ("in", (REGISTERED, STOPPED_BY_APP)),
+			"requested_by": ("is", "not set"),
+			"creation": ("<", a_day_ago),
+		},
+		pluck="name",
 	):
 		frappe.delete_doc(SITE, name, ignore_permissions=True, delete_permanently=True)
 
