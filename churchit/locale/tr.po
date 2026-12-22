@@ -6026,7 +6026,7 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>John
 msgstr "<span class=\"manual-callout manual-callout-note\">Örnek</span><br>John'un adresinde bir yazım hatası var, bu yüzden bir sonraki Kilise E-postası geri döner. Churchit adresinde Geri Dönen kutusunu işaretler ve sonraki e-postalar onu atlar. Ofis onu Birey Verisi Kalitesi raporunda bulur, arar ve adresi düzeltir."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the Membership Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the membership type as Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
 msgstr "<span class=\"manual-callout manual-callout-note\">Örnek</span><br>Maria ilk kez ziyaret eder ve bir Tanışma Kartı doldurur. Churchit onu Üyeliği Ziyaretçi olan bir Birey olarak ekler. Sonraki aylarda küçük bir gruba katılır ve ofis vaftizini yaşam olayı olarak ekler. Kiliseye katıldığında ofis bir Üyelik yaşam olayı ekler ve Üyeliği Üye olarak değişir."
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -6512,7 +6512,7 @@ msgid "A Pending sign-up with an amount due is cancelled after this, and its sea
 msgstr "Ödenecek tutarı olan Beklemede durumundaki bir başvuru bundan sonra iptal edilir ve yerleri bekleme listesine gider."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A Person is one record for each human being your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
+msgid "A Person is one record for each individual your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
 msgstr "Bir Birey, kilisenizin tanıdığı her insan için bir kayıttır: üyeler, düzenli katılımcılar, ziyaretçiler, çocuklar ve bir misyonerin destekçisi gibi kişiler. Churchit'teki diğer her şey bireye bağlanır: ailesi, grupları, katılımı, sunuları ve aldığı bakım."
 
 #. Description of the 'Prayer For Type' (Link) field in DocType 'Cit Prayer
@@ -10970,6 +10970,38 @@ msgstr "Churchit örnek görevleri gerçek özelliklerin çalıştığı gibi ç
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs the report again as you, so you get only what you're allowed to see. The AI gets at most 200 rows, and never a field that you're not allowed to read."
 msgstr "Churchit raporu sizin olarak yeniden çalıştırır, bu yüzden yalnızca görmenize izin verilenleri alırsınız. Yapay zekâ en fazla 200 satır alır ve okumanıza izin olmayan bir alanı asla almaz."
+
+#. Description of the Onboarding Step 'Email Configuration'
+msgid ""
+"Churchit sends church emails, notifications, giving statements, reminders and portal invitations through an email account, so nothing goes out until you set one up.\n"
+"\n"
+"**Who can do this:** only someone with the System Manager role. If you don't have it, ask the person who manages your site to do this step, or skip it for now.\n"
+"\n"
+"**What you'll need from your email provider:**\n"
+"- The address to send from (e.g. office@yourchurch.org) and its password\n"
+"- The outgoing (SMTP) server, its port and its security type (e.g. smtp.yourprovider.com, 587 and TLS)\n"
+"\n"
+"**Where to find them:**\n"
+"- **Gmail, Google Workspace or Yahoo:** pick your provider under **Service** and the server settings fill in for you. These providers only accept an app password: turn on 2-step verification, then create one in your email account's security settings.\n"
+"- **Microsoft 365 or Outlook.com:** Microsoft no longer lets other apps sign in with a password, so follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> instead.\n"
+"- **Any other provider:** search your provider's help pages for \"SMTP settings\", look in an email app that already sends from this address, or ask your provider. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for.\n"
+"\n"
+"Click **Set Up Email Account** and a tour walks you through each field. When you save, the site signs in to your email server to check the settings."
+msgstr ""
+"Churchit kilise e-postalarını, bildirimleri, sunu dökümlerini, hatırlatıcıları ve portal davetlerini bir e-posta hesabı üzerinden gönderir, bu yüzden bir hesap kurana kadar hiçbir şey gönderilmez.\n"
+"\n"
+"**Bunu kim yapabilir:** yalnızca Sistem Yöneticisi rolüne sahip biri. Bu rol sizde yoksa sitenizi yöneten kişiden bu adımı yapmasını isteyin ya da adımı şimdilik atlayın.\n"
+"\n"
+"**E-posta sağlayıcınızdan ihtiyacınız olanlar:**\n"
+"- Gönderim yapılacak adres (örn. office@yourchurch.org) ve şifresi\n"
+"- Giden (SMTP) sunucusu, bağlantı noktası ve güvenlik türü (örn. smtp.yourprovider.com, 587 ve TLS)\n"
+"\n"
+"**Bunları nerede bulursunuz:**\n"
+"- **Gmail, Google Workspace veya Yahoo:** sağlayıcınızı **Hizmet** alanından seçin, sunucu ayarları sizin için doldurulur. Bu sağlayıcılar yalnızca uygulama şifresi kabul eder: 2 adımlı doğrulamayı açın, ardından e-posta hesabınızın güvenlik ayarlarında bir uygulama şifresi oluşturun.\n"
+"- **Microsoft 365 veya Outlook.com:** Microsoft artık diğer uygulamaların şifreyle oturum açmasına izin vermiyor, bu yüzden bunun yerine <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> kılavuzunu izleyin.\n"
+"- **Diğer sağlayıcılar:** sağlayıcınızın yardım sayfalarında “SMTP ayarları” diye arayın, bu adresten zaten gönderim yapan bir e-posta uygulamasına bakın ya da sağlayıcınıza sorun. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">E-posta sağlayıcınızdan almanız gereken sunucu ayarları</a> sayfası neleri sormanız gerektiğini listeler.\n"
+"\n"
+"**E-posta Hesabı Kur**'a tıklayın, bir tur sizi her alanda adım adım yönlendirir. Kaydettiğinizde site, ayarları kontrol etmek için e-posta sunucunuzda oturum açar."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit sends each statement as a PDF to the giver's primary email, in the background. It tells you how many will be emailed, how many have no email address and how many were already emailed. The list shows each statement as <b>Emailed</b>, <b>Not Sent</b> or <b>No Email</b>."
@@ -16961,7 +16993,7 @@ msgid "Locations"
 msgstr "Konumlar"
 
 #. Description of the Onboarding Step 'Locations'
-msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets hang off."
+msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets can be located in."
 msgstr "Konumlar, odaların ve demirbaşların bağlı olduğu yerleşkelerden, binalardan ve alanlardan oluşan bir ağaç oluşturur."
 
 #. Subtitle of the Module Onboarding 'Operations'
@@ -28357,34 +28389,6 @@ msgstr "Bir <b>Giden</b> nakli onayladığınızda bireyin Üyeliği Kişi'ye, D
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "Bu yolla sunu verirken ödeme referansı olarak zarf numaranızı kullanın: {0}."
-
-#. Description of the Onboarding Step 'Email Configuration'
-msgid ""
-"When you invite church members as portal users, they're sent a welcome email with login instructions. For that to work, you need to set up an outgoing email account.\n"
-"\n"
-"**What you'll need:**\n"
-"- An email address to send from (e.g. noreply@yourchurch.org)\n"
-"- Your email provider's SMTP server, port, and credentials\n"
-"\n"
-"**Steps:**\n"
-"1. Click **Set Up Email Account** below.\n"
-"2. Enter your email address and follow the setup wizard.\n"
-"3. Check **Default Outgoing** so the system knows which account to use.\n"
-"\n"
-"You can skip this step and set up email later, but portal invitations won't work until you do."
-msgstr ""
-"Kilise üyelerini portal kullanıcısı olarak davet etmek için sistemin onlara giriş yönergeleriyle bir karşılama e-postası gönderebilmesi gerekir. Bunun için giden bir e-posta hesabı yapılandırılmış olmalıdır.\n"
-"\n"
-"**İhtiyacınız olanlar:**\n"
-"- Gönderen olarak kullanılacak bir e-posta adresi (örn. noreply@yourchurch.org)\n"
-"- E-posta sağlayıcınızın SMTP sunucusu, bağlantı noktası ve kimlik bilgileri\n"
-"\n"
-"**Adımlar:**\n"
-"1. Aşağıdaki **E-posta Hesabı Kur**'a tıklayın.\n"
-"2. E-posta adresinizi girin ve kurulum sihirbazını izleyin.\n"
-"3. Sistemin hangi hesabı kullanacağını bilmesi için **Varsayılan Giden**'i işaretlediğinizden emin olun.\n"
-"\n"
-"Bu adımı atlayıp e-postayı daha sonra yapılandırabilirsiniz, ancak kurulana kadar portal davetleri çalışmaz."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people will see this change on the Person, but not the case."

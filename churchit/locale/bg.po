@@ -6026,7 +6026,7 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>John
 msgstr "<span class=\"manual-callout manual-callout-note\">Пример</span><br>Адресът на Йоан има правописна грешка, така че следващият Имейл на църквата се връща. Churchit отмята Върнат на адреса му и по-късните имейли го пропускат. Канцеларията го намира в Качество на данните за хората, обажда му се и поправя адреса."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the Membership Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the membership type as Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
 msgstr "<span class=\"manual-callout manual-callout-note\">Пример</span><br>Мария посещава за първи път и попълва карта за връзка. Churchit я добавя като лице с членство „Посетител“. През следващите месеци тя се присъединява към малка група, а канцеларията добавя кръщението ѝ като житейско събитие. Когато се присъедини към църквата, канцеларията добавя житейско събитие „Членство“ и членството ѝ става „Член“."
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -6512,7 +6512,7 @@ msgid "A Pending sign-up with an amount due is cancelled after this, and its sea
 msgstr "Записване в очакване с дължима сума се анулира след това и местата му отиват в списъка на чакащите."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A Person is one record for each human being your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
+msgid "A Person is one record for each individual your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
 msgstr "Лицето е един запис за всяко човешко същество, което църквата познава: членове, редовни посетители, посетители, деца и контакти, например подкрепящ мисионер. Всичко останало в Churchit се свързва с лицето: семейството му, групите му, присъствията му, даренията му и грижата, която е получило."
 
 #. Description of the 'Prayer For Type' (Link) field in DocType 'Cit Prayer
@@ -10970,6 +10970,38 @@ msgstr "Churchit изпълнява примерни задачи така, ка
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs the report again as you, so you get only what you're allowed to see. The AI gets at most 200 rows, and never a field that you're not allowed to read."
 msgstr "Churchit изпълнява отчета отново като вас, така че получавате само това, което можете да виждате. ИИ получава най-много 200 реда и никога поле, което не можете да четете."
+
+#. Description of the Onboarding Step 'Email Configuration'
+msgid ""
+"Churchit sends church emails, notifications, giving statements, reminders and portal invitations through an email account, so nothing goes out until you set one up.\n"
+"\n"
+"**Who can do this:** only someone with the System Manager role. If you don't have it, ask the person who manages your site to do this step, or skip it for now.\n"
+"\n"
+"**What you'll need from your email provider:**\n"
+"- The address to send from (e.g. office@yourchurch.org) and its password\n"
+"- The outgoing (SMTP) server, its port and its security type (e.g. smtp.yourprovider.com, 587 and TLS)\n"
+"\n"
+"**Where to find them:**\n"
+"- **Gmail, Google Workspace or Yahoo:** pick your provider under **Service** and the server settings fill in for you. These providers only accept an app password: turn on 2-step verification, then create one in your email account's security settings.\n"
+"- **Microsoft 365 or Outlook.com:** Microsoft no longer lets other apps sign in with a password, so follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> instead.\n"
+"- **Any other provider:** search your provider's help pages for \"SMTP settings\", look in an email app that already sends from this address, or ask your provider. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for.\n"
+"\n"
+"Click **Set Up Email Account** and a tour walks you through each field. When you save, the site signs in to your email server to check the settings."
+msgstr ""
+"Churchit изпраща църковни имейли, известия, справки за дарения, напомняния и покани за портала чрез имейл акаунт, така че нищо няма да бъде изпратено, докато не настроите такъв.\n"
+"\n"
+"**Кой може да направи това:** само потребител с ролята „Системен администратор“. Ако нямате тази роля, помолете човека, който управлява сайта ви, да направи тази стъпка, или засега я пропуснете.\n"
+"\n"
+"**Какво ви трябва от вашия имейл доставчик:**\n"
+"- Адресът, от който да се изпраща (напр. office@yourchurch.org), и паролата му\n"
+"- Сървърът за изходяща поща (SMTP), портът му и видът защита (напр. smtp.yourprovider.com, 587 и TLS)\n"
+"\n"
+"**Къде да ги намерите:**\n"
+"- **Gmail, Google Workspace или Yahoo:** изберете своя доставчик в полето **Service** и настройките на сървъра ще се попълнят сами. Тези доставчици приемат само парола за приложение: включете потвърждаването в две стъпки, след това създайте такава парола в настройките за сигурност на пощенския си профил.\n"
+"- **Microsoft 365 или Outlook.com:** Microsoft вече не позволява на други приложения да влизат с парола, затова вместо това следвайте указанията в <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>.\n"
+"- **Всеки друг доставчик:** потърсете „SMTP настройки“ в помощните страници на доставчика си, погледнете в имейл приложение, което вече изпраща от този адрес, или попитайте доставчика си. В статията <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Настройки на сървъра, които трябва да получите от имейл доставчика си</a> е посочено какво да поискате.\n"
+"\n"
+"Щракнете върху **Настройване на имейл акаунт** и обиколката ще ви преведе през всяко поле. При запазване сайтът влиза в имейл сървъра ви, за да провери настройките."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit sends each statement as a PDF to the giver's primary email, in the background. It tells you how many will be emailed, how many have no email address and how many were already emailed. The list shows each statement as <b>Emailed</b>, <b>Not Sent</b> or <b>No Email</b>."
@@ -16961,7 +16993,7 @@ msgid "Locations"
 msgstr "Местоположения"
 
 #. Description of the Onboarding Step 'Locations'
-msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets hang off."
+msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets can be located in."
 msgstr "Местоположенията образуват дърво от филиали, сгради и области, към което са прикрепени залите и имуществото."
 
 #. Subtitle of the Module Onboarding 'Operations'
@@ -28357,34 +28389,6 @@ msgstr "Когато потвърдите прехвърляне <b>Изходя
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "Когато давате по този начин, използвайте номера на плика си {0} като основание за плащане."
-
-#. Description of the Onboarding Step 'Email Configuration'
-msgid ""
-"When you invite church members as portal users, they're sent a welcome email with login instructions. For that to work, you need to set up an outgoing email account.\n"
-"\n"
-"**What you'll need:**\n"
-"- An email address to send from (e.g. noreply@yourchurch.org)\n"
-"- Your email provider's SMTP server, port, and credentials\n"
-"\n"
-"**Steps:**\n"
-"1. Click **Set Up Email Account** below.\n"
-"2. Enter your email address and follow the setup wizard.\n"
-"3. Check **Default Outgoing** so the system knows which account to use.\n"
-"\n"
-"You can skip this step and set up email later, but portal invitations won't work until you do."
-msgstr ""
-"За да поканите членове на църквата като потребители на портала, системата трябва да може да им изпраща приветствен имейл с указания за вход. За това трябва да е настроен изходящ имейл акаунт.\n"
-"\n"
-"**Какво ви трябва:**\n"
-"- Имейл адрес, от който да се изпраща (напр. noreply@yourchurch.org)\n"
-"- SMTP сървър, порт и данни за вход на вашия имейл доставчик\n"
-"\n"
-"**Стъпки:**\n"
-"1. Щракнете върху **Настройване на имейл акаунт** по-долу.\n"
-"2. Въведете имейл адреса си и следвайте съветника за настройка.\n"
-"3. Отметнете **Изходящ по подразбиране**, за да знае системата кой акаунт да използва.\n"
-"\n"
-"Можете да пропуснете тази стъпка и да настроите имейла по-късно, но поканите за портала няма да работят, докато не е настроен."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people will see this change on the Person, but not the case."

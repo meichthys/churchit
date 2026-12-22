@@ -6026,7 +6026,7 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>John
 msgstr "<span class=\"manual-callout manual-callout-note\">उदाहरण</span><br>John के पते में गलती है, इसलिए अगला चर्च ईमेल वापस आ जाता है। Churchit उसके पते पर वापस आया पर टिक करता है, और बाद के ईमेल उसे छोड़ देते हैं। कार्यालय उसे लोगों के डेटा की गुणवत्ता में ढूँढता है, उसे कॉल करता है और पता ठीक करता है।"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the Membership Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the membership type as Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
 msgstr "<span class=\"manual-callout manual-callout-note\">उदाहरण</span><br>Maria पहली बार आती है और परिचय कार्ड भरती है। Churchit उसे सदस्यता आगंतुक के साथ व्यक्ति के रूप में जोड़ता है। अगले महीनों में वह किसी छोटे समूह से जुड़ती है, और कार्यालय उसका बपतिस्मा जीवन घटना के रूप में जोड़ता है। जब वह चर्च से जुड़ती है, तो कार्यालय सदस्यता जीवन घटना जोड़ता है, और उसकी सदस्यता सदस्य में बदल जाती है।"
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -6512,7 +6512,7 @@ msgid "A Pending sign-up with an amount due is cancelled after this, and its sea
 msgstr "देय राशि वाला लंबित पंजीकरण इसके बाद रद्द हो जाता है, और उसके स्थान प्रतीक्षा सूची को चले जाते हैं।"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A Person is one record for each human being your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
+msgid "A Person is one record for each individual your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
 msgstr "व्यक्ति आपके चर्च के जाने-पहचाने हर इंसान का एक रिकॉर्ड है: सदस्य, नियमित सहभागी, आगंतुक, बच्चे, और संपर्क जैसे किसी मिशनरी का सहयोगी। Churchit में बाकी सब कुछ व्यक्ति से जुड़ता है: उनका परिवार, उनके समूह, उनकी उपस्थिति, उनका दान और उन्हें मिली देखभाल।"
 
 #. Description of the 'Prayer For Type' (Link) field in DocType 'Cit Prayer
@@ -10970,6 +10970,38 @@ msgstr "Churchit नमूना कार्य वैसे ही चला�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs the report again as you, so you get only what you're allowed to see. The AI gets at most 200 rows, and never a field that you're not allowed to read."
 msgstr "Churchit रिपोर्ट को आपके रूप में फिर चलाता है, इसलिए आपको केवल वही मिलता है जो आप देख सकते हैं। एआई को अधिकतम 200 पंक्तियाँ मिलती हैं और ऐसा फ़ील्ड कभी नहीं जिसे आप पढ़ नहीं सकते।"
+
+#. Description of the Onboarding Step 'Email Configuration'
+msgid ""
+"Churchit sends church emails, notifications, giving statements, reminders and portal invitations through an email account, so nothing goes out until you set one up.\n"
+"\n"
+"**Who can do this:** only someone with the System Manager role. If you don't have it, ask the person who manages your site to do this step, or skip it for now.\n"
+"\n"
+"**What you'll need from your email provider:**\n"
+"- The address to send from (e.g. office@yourchurch.org) and its password\n"
+"- The outgoing (SMTP) server, its port and its security type (e.g. smtp.yourprovider.com, 587 and TLS)\n"
+"\n"
+"**Where to find them:**\n"
+"- **Gmail, Google Workspace or Yahoo:** pick your provider under **Service** and the server settings fill in for you. These providers only accept an app password: turn on 2-step verification, then create one in your email account's security settings.\n"
+"- **Microsoft 365 or Outlook.com:** Microsoft no longer lets other apps sign in with a password, so follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> instead.\n"
+"- **Any other provider:** search your provider's help pages for \"SMTP settings\", look in an email app that already sends from this address, or ask your provider. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for.\n"
+"\n"
+"Click **Set Up Email Account** and a tour walks you through each field. When you save, the site signs in to your email server to check the settings."
+msgstr ""
+"Churchit चर्च के ईमेल, सूचनाएँ, दान विवरण-पत्र, अनुस्मारक और पोर्टल आमंत्रण एक ईमेल खाते के ज़रिए भेजता है, इसलिए जब तक आप एक खाता सेट नहीं करते, तब तक कुछ भी नहीं भेजा जाता।\n"
+"\n"
+"**यह कौन कर सकता है:** केवल वही व्यक्ति जिसके पास सिस्टम प्रबंधक की भूमिका है। अगर आपके पास यह भूमिका नहीं है, तो अपनी साइट संभालने वाले व्यक्ति से यह चरण पूरा करने को कहें, या अभी इसे छोड़ दें।\n"
+"\n"
+"**आपको अपने ईमेल प्रदाता से क्या चाहिए:**\n"
+"- भेजने वाला पता (जैसे office@yourchurch.org) और उसका पासवर्ड\n"
+"- आउटगोइंग (SMTP) सर्वर, उसका पोर्ट और उसका सुरक्षा प्रकार (जैसे smtp.yourprovider.com, 587 और TLS)\n"
+"\n"
+"**ये कहाँ मिलेंगे:**\n"
+"- **Gmail, Google Workspace या Yahoo:** अपना प्रदाता **सेवा** में चुनें और सर्वर सेटिंग्स अपने आप भर जाएँगी। ये प्रदाता केवल ऐप पासवर्ड स्वीकार करते हैं: 2-चरणीय सत्यापन चालू करें, फिर अपने ईमेल खाते की सुरक्षा सेटिंग्स में एक ऐप पासवर्ड बनाएँ।\n"
+"- **Microsoft 365 या Outlook.com:** Microsoft अब दूसरे ऐप्स को पासवर्ड से साइन इन नहीं करने देता, इसलिए इसके बजाय <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> गाइड का पालन करें।\n"
+"- **कोई अन्य प्रदाता:** अपने प्रदाता के सहायता पेजों पर “SMTP सेटिंग्स” खोजें, किसी ऐसे ईमेल ऐप में देखें जो पहले से इस पते से भेजता है, या अपने प्रदाता से पूछें। <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">सर्वर सेटिंग्स जो आपको अपने ईमेल प्रदाता से चाहिए</a> पेज बताता है कि क्या माँगना है।\n"
+"\n"
+"**ईमेल खाता सेट करें** पर क्लिक करें और एक टूर हर फ़ील्ड में आपका मार्गदर्शन करेगा। सहेजने पर, साइट सेटिंग्स जाँचने के लिए आपके ईमेल सर्वर में साइन इन करती है।"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit sends each statement as a PDF to the giver's primary email, in the background. It tells you how many will be emailed, how many have no email address and how many were already emailed. The list shows each statement as <b>Emailed</b>, <b>Not Sent</b> or <b>No Email</b>."
@@ -16961,7 +16993,7 @@ msgid "Locations"
 msgstr "स्थान"
 
 #. Description of the Onboarding Step 'Locations'
-msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets hang off."
+msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets can be located in."
 msgstr "स्थान परिसरों, इमारतों और क्षेत्रों का एक वृक्ष बनाते हैं, जिससे कमरे और संपत्ति जुड़ी रहती हैं।"
 
 #. Subtitle of the Module Onboarding 'Operations'
@@ -28357,34 +28389,6 @@ msgstr "जब आप <b>प्रस्थान</b> स्थानांत�
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "जब आप इस तरह दान दें, तो अपना लिफ़ाफ़ा संख्या {0} भुगतान संदर्भ के रूप में उपयोग करें।"
-
-#. Description of the Onboarding Step 'Email Configuration'
-msgid ""
-"When you invite church members as portal users, they're sent a welcome email with login instructions. For that to work, you need to set up an outgoing email account.\n"
-"\n"
-"**What you'll need:**\n"
-"- An email address to send from (e.g. noreply@yourchurch.org)\n"
-"- Your email provider's SMTP server, port, and credentials\n"
-"\n"
-"**Steps:**\n"
-"1. Click **Set Up Email Account** below.\n"
-"2. Enter your email address and follow the setup wizard.\n"
-"3. Check **Default Outgoing** so the system knows which account to use.\n"
-"\n"
-"You can skip this step and set up email later, but portal invitations won't work until you do."
-msgstr ""
-"चर्च के सदस्यों को पोर्टल उपयोगकर्ता के रूप में आमंत्रित करने के लिए, सिस्टम को उन्हें लॉगिन निर्देशों के साथ स्वागत ईमेल भेज पाना चाहिए। इसके लिए एक आउटगोइंग ईमेल खाता सेट होना ज़रूरी है।\n"
-"\n"
-"**आपको क्या चाहिए:**\n"
-"- भेजने के लिए एक ईमेल पता (जैसे noreply@yourchurch.org)\n"
-"- आपके ईमेल प्रदाता का SMTP सर्वर, पोर्ट और क्रेडेंशियल\n"
-"\n"
-"**चरण:**\n"
-"1. नीचे **ईमेल खाता सेट करें** पर क्लिक करें।\n"
-"2. अपना ईमेल पता दर्ज करें और सेटअप विज़ार्ड का पालन करें।\n"
-"3. **Default Outgoing** को ज़रूर टिक करें ताकि सिस्टम को पता रहे कि कौन सा खाता उपयोग करना है।\n"
-"\n"
-"आप इस चरण को छोड़कर ईमेल बाद में सेट कर सकते हैं, पर जब तक यह सेट नहीं होता पोर्टल आमंत्रण काम नहीं करेंगे।"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people will see this change on the Person, but not the case."

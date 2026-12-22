@@ -6026,7 +6026,7 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>John
 msgstr "<span class=\"manual-callout manual-callout-note\">Esempio</span><br>L'indirizzo di Giovanni ha un errore di battitura, quindi la prossima Email della chiesa rimbalza. Churchit seleziona Rimbalzato sul suo indirizzo, e le email successive lo saltano. La segreteria lo trova in Qualità dei dati delle persone, lo chiama e corregge l'indirizzo."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the Membership Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the membership type as Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
 msgstr "<span class=\"manual-callout manual-callout-note\">Esempio</span><br>Maria viene per la prima volta e compila una Scheda di benvenuto. Churchit la aggiunge come Persona con l'Appartenenza Visitatore. Nei mesi successivi si unisce a un piccolo gruppo e la segreteria aggiunge il suo battesimo come avvenimento della vita. Quando entra nella chiesa, la segreteria aggiunge un avvenimento della vita Appartenenza e la sua Appartenenza diventa Membro."
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -6512,7 +6512,7 @@ msgid "A Pending sign-up with an amount due is cancelled after this, and its sea
 msgstr "Un'iscrizione In attesa con un importo dovuto viene annullata dopo questo termine, e i suoi posti vanno alla lista d'attesa."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A Person is one record for each human being your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
+msgid "A Person is one record for each individual your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
 msgstr "Una Persona è un record per ogni essere umano che la chiesa conosce: membri, frequentatori abituali, visitatori, bambini e contatti come un sostenitore di un missionario. Tutto il resto in Churchit rimanda alla persona: la sua famiglia, i suoi gruppi, le sue presenze, le sue offerte e l'assistenza ricevuta."
 
 #. Description of the 'Prayer For Type' (Link) field in DocType 'Cit Prayer
@@ -10970,6 +10970,38 @@ msgstr "Churchit esegue task di prova come li eseguono le funzioni reali: un ele
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs the report again as you, so you get only what you're allowed to see. The AI gets at most 200 rows, and never a field that you're not allowed to read."
 msgstr "Churchit esegue di nuovo il report come l'utente stesso, così si ottiene solo ciò che si può vedere. L'IA riceve al massimo 200 righe e mai un campo che non si può leggere."
+
+#. Description of the Onboarding Step 'Email Configuration'
+msgid ""
+"Churchit sends church emails, notifications, giving statements, reminders and portal invitations through an email account, so nothing goes out until you set one up.\n"
+"\n"
+"**Who can do this:** only someone with the System Manager role. If you don't have it, ask the person who manages your site to do this step, or skip it for now.\n"
+"\n"
+"**What you'll need from your email provider:**\n"
+"- The address to send from (e.g. office@yourchurch.org) and its password\n"
+"- The outgoing (SMTP) server, its port and its security type (e.g. smtp.yourprovider.com, 587 and TLS)\n"
+"\n"
+"**Where to find them:**\n"
+"- **Gmail, Google Workspace or Yahoo:** pick your provider under **Service** and the server settings fill in for you. These providers only accept an app password: turn on 2-step verification, then create one in your email account's security settings.\n"
+"- **Microsoft 365 or Outlook.com:** Microsoft no longer lets other apps sign in with a password, so follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> instead.\n"
+"- **Any other provider:** search your provider's help pages for \"SMTP settings\", look in an email app that already sends from this address, or ask your provider. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for.\n"
+"\n"
+"Click **Set Up Email Account** and a tour walks you through each field. When you save, the site signs in to your email server to check the settings."
+msgstr ""
+"Churchit invia le email della chiesa, le notifiche, le attestazioni delle offerte, i promemoria e gli inviti al portale tramite un account email, quindi non parte nulla finché non se ne configura uno.\n"
+"\n"
+"**Chi può farlo:** solo chi ha il ruolo Amministratore Sistema. Se non lo si ha, chiedere alla persona che gestisce il sito di svolgere questo passaggio, oppure saltarlo per ora.\n"
+"\n"
+"**Che cosa serve dal proprio provider di posta:**\n"
+"- L'indirizzo da cui inviare (ad es. office@yourchurch.org) e la relativa password\n"
+"- Il server in uscita (SMTP), la sua porta e il tipo di sicurezza (ad es. smtp.yourprovider.com, 587 e TLS)\n"
+"\n"
+"**Dove trovarli:**\n"
+"- **Gmail, Google Workspace o Yahoo:** scegliere il provider in **Servizio** e le impostazioni del server si compilano da sole. Questi provider accettano solo una password per le app: attivare la verifica in due passaggi, poi crearne una nelle impostazioni di sicurezza del proprio account email.\n"
+"- **Microsoft 365 o Outlook.com:** Microsoft non consente più ad altre app di accedere con una password, quindi seguire invece <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>.\n"
+"- **Qualsiasi altro provider:** cercare \"impostazioni SMTP\" nelle pagine di assistenza del provider, guardare in un'app di posta che invia già da questo indirizzo, oppure chiedere al provider. La pagina <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Impostazioni del server necessarie dal provider di posta elettronica</a> elenca che cosa chiedere.\n"
+"\n"
+"Fare clic su **Configura l'account email** e un tour guidato accompagna in ogni campo. Al salvataggio, il sito accede al server di posta per verificare le impostazioni."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit sends each statement as a PDF to the giver's primary email, in the background. It tells you how many will be emailed, how many have no email address and how many were already emailed. The list shows each statement as <b>Emailed</b>, <b>Not Sent</b> or <b>No Email</b>."
@@ -16961,7 +16993,7 @@ msgid "Locations"
 msgstr "Luoghi"
 
 #. Description of the Onboarding Step 'Locations'
-msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets hang off."
+msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets can be located in."
 msgstr "I luoghi formano un albero di sedi, edifici e aree da cui dipendono sale e beni."
 
 #. Subtitle of the Module Onboarding 'Operations'
@@ -28357,34 +28389,6 @@ msgstr "Quando si conferma un trasferimento in <b>Uscita</b>, l'Appartenenza del
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "Quando si dona in questo modo, usare il proprio numero di busta {0} come riferimento del pagamento."
-
-#. Description of the Onboarding Step 'Email Configuration'
-msgid ""
-"When you invite church members as portal users, they're sent a welcome email with login instructions. For that to work, you need to set up an outgoing email account.\n"
-"\n"
-"**What you'll need:**\n"
-"- An email address to send from (e.g. noreply@yourchurch.org)\n"
-"- Your email provider's SMTP server, port, and credentials\n"
-"\n"
-"**Steps:**\n"
-"1. Click **Set Up Email Account** below.\n"
-"2. Enter your email address and follow the setup wizard.\n"
-"3. Check **Default Outgoing** so the system knows which account to use.\n"
-"\n"
-"You can skip this step and set up email later, but portal invitations won't work until you do."
-msgstr ""
-"Per invitare i membri della chiesa come utenti del portale, il sistema deve poter inviare loro un'email di benvenuto con le istruzioni di accesso. Serve un account email in uscita configurato.\n"
-"\n"
-"**Che cosa serve:**\n"
-"- Un indirizzo email da cui inviare (ad es. noreply@yourchurch.org)\n"
-"- Il server SMTP, la porta e le credenziali del proprio provider di posta\n"
-"\n"
-"**Passaggi:**\n"
-"1. Fare clic su **Configura l'account email** qui sotto.\n"
-"2. Inserire il proprio indirizzo email e seguire la procedura guidata.\n"
-"3. Assicurarsi di spuntare **In uscita predefinito** così il sistema sa quale account usare.\n"
-"\n"
-"Si può saltare questo passaggio e configurare l'email più tardi, ma gli inviti al portale non funzioneranno finché non è configurata."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people will see this change on the Person, but not the case."

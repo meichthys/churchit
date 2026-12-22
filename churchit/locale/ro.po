@@ -6026,7 +6026,7 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>John
 msgstr "<span class=\"manual-callout manual-callout-note\">Exemplu</span><br>Adresa lui John are o greșeală de scriere, așa că următorul E-mail al bisericii este returnat. Churchit bifează Returnat la adresa lui, iar e-mailurile următoare îl omit. Secretariatul îl găsește în Calitatea datelor despre persoane, îl sună și corectează adresa."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the Membership Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the membership type as Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
 msgstr "<span class=\"manual-callout manual-callout-note\">Exemplu</span><br>Maria vizitează biserica pentru prima dată și completează o Fișă de legătură. Churchit o adaugă ca Persoană cu Calitatea de membru Vizitator. În lunile următoare aderă la un grup mic, iar secretariatul îi adaugă botezul ca eveniment din viață. Când intră în biserică, secretariatul adaugă un eveniment din viață Calitate de membru, iar Calitatea ei de membru devine Membru."
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -6512,7 +6512,7 @@ msgid "A Pending sign-up with an amount due is cancelled after this, and its sea
 msgstr "O înscriere În așteptare cu o sumă datorată este anulată după aceasta, iar locurile ei merg la lista de așteptare."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A Person is one record for each human being your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
+msgid "A Person is one record for each individual your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
 msgstr "O Persoană este o singură înregistrare pentru fiecare ființă umană pe care o cunoaște biserica dumneavoastră: membri, aparținători, vizitatori, copii și contacte, de exemplu un susținător al unui misionar. Tot ce este în Churchit se leagă de persoană: familia, grupurile, prezența, dăruirea și îngrijirea primită."
 
 #. Description of the 'Prayer For Type' (Link) field in DocType 'Cit Prayer
@@ -10970,6 +10970,38 @@ msgstr "Churchit rulează sarcini de probă așa cum le rulează funcționalită
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs the report again as you, so you get only what you're allowed to see. The AI gets at most 200 rows, and never a field that you're not allowed to read."
 msgstr "Churchit rulează raportul din nou ca dumneavoastră, deci primiți doar ce aveți voie să vedeți. IA primește cel mult 200 de rânduri și niciodată un câmp pe care nu aveți voie să îl citiți."
+
+#. Description of the Onboarding Step 'Email Configuration'
+msgid ""
+"Churchit sends church emails, notifications, giving statements, reminders and portal invitations through an email account, so nothing goes out until you set one up.\n"
+"\n"
+"**Who can do this:** only someone with the System Manager role. If you don't have it, ask the person who manages your site to do this step, or skip it for now.\n"
+"\n"
+"**What you'll need from your email provider:**\n"
+"- The address to send from (e.g. office@yourchurch.org) and its password\n"
+"- The outgoing (SMTP) server, its port and its security type (e.g. smtp.yourprovider.com, 587 and TLS)\n"
+"\n"
+"**Where to find them:**\n"
+"- **Gmail, Google Workspace or Yahoo:** pick your provider under **Service** and the server settings fill in for you. These providers only accept an app password: turn on 2-step verification, then create one in your email account's security settings.\n"
+"- **Microsoft 365 or Outlook.com:** Microsoft no longer lets other apps sign in with a password, so follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> instead.\n"
+"- **Any other provider:** search your provider's help pages for \"SMTP settings\", look in an email app that already sends from this address, or ask your provider. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for.\n"
+"\n"
+"Click **Set Up Email Account** and a tour walks you through each field. When you save, the site signs in to your email server to check the settings."
+msgstr ""
+"Churchit trimite e-mailurile bisericii, notificările, situațiile darurilor, memento-urile și invitațiile în portal printr-un cont de e-mail, așa că nu pleacă nimic până nu configurați unul.\n"
+"\n"
+"**Cine poate face acest lucru:** doar cineva cu rolul Administrator de sistem. Dacă nu aveți acest rol, rugați persoana care administrează site-ul să facă acest pas sau omiteți-l deocamdată.\n"
+"\n"
+"**De ce veți avea nevoie de la furnizorul de e-mail:**\n"
+"- Adresa de la care se trimite (de ex. office@yourchurch.org) și parola ei\n"
+"- Serverul de ieșire (SMTP), portul său și tipul de securitate (de ex. smtp.yourprovider.com, 587 și TLS)\n"
+"\n"
+"**Unde le găsiți:**\n"
+"- **Gmail, Google Workspace sau Yahoo:** alegeți furnizorul la **Service**, iar setările serverului se completează automat. Acești furnizori acceptă doar o parolă de aplicație: activați verificarea în doi pași, apoi creați o parolă de aplicație în setările de securitate ale contului de e-mail.\n"
+"- **Microsoft 365 sau Outlook.com:** Microsoft nu mai permite altor aplicații să se conecteze cu parolă, așa că urmați în schimb ghidul <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>.\n"
+"- **Orice alt furnizor:** căutați „setări SMTP” în paginile de ajutor ale furnizorului, uitați-vă într-o aplicație de e-mail care trimite deja de pe această adresă sau întrebați furnizorul. Articolul <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Setările de server de care aveți nevoie de la furnizorul de e-mail</a> enumeră ce trebuie să cereți.\n"
+"\n"
+"Faceți clic pe **Configurați contul de e-mail** și un tur ghidat vă conduce prin fiecare câmp. Când salvați, site-ul se conectează la serverul de e-mail pentru a verifica setările."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit sends each statement as a PDF to the giver's primary email, in the background. It tells you how many will be emailed, how many have no email address and how many were already emailed. The list shows each statement as <b>Emailed</b>, <b>Not Sent</b> or <b>No Email</b>."
@@ -16961,7 +16993,7 @@ msgid "Locations"
 msgstr "Locații"
 
 #. Description of the Onboarding Step 'Locations'
-msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets hang off."
+msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets can be located in."
 msgstr "Locațiile formează un arbore de locații, clădiri și zone de care depind sălile și bunurile."
 
 #. Subtitle of the Module Onboarding 'Operations'
@@ -28357,34 +28389,6 @@ msgstr "Când confirmați un transfer <b>Ieșire</b>, Calitatea de membru a pers
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "Când dăruiți în acest fel, folosiți numărul dumneavoastră de plic {0} ca referință de plată."
-
-#. Description of the Onboarding Step 'Email Configuration'
-msgid ""
-"When you invite church members as portal users, they're sent a welcome email with login instructions. For that to work, you need to set up an outgoing email account.\n"
-"\n"
-"**What you'll need:**\n"
-"- An email address to send from (e.g. noreply@yourchurch.org)\n"
-"- Your email provider's SMTP server, port, and credentials\n"
-"\n"
-"**Steps:**\n"
-"1. Click **Set Up Email Account** below.\n"
-"2. Enter your email address and follow the setup wizard.\n"
-"3. Check **Default Outgoing** so the system knows which account to use.\n"
-"\n"
-"You can skip this step and set up email later, but portal invitations won't work until you do."
-msgstr ""
-"Pentru a invita membrii bisericii ca utilizatori de portal, sistemul trebuie să le poată trimite un e-mail de bun venit cu instrucțiuni de autentificare. Pentru aceasta trebuie configurat un cont de e-mail de ieșire.\n"
-"\n"
-"**De ce veți avea nevoie:**\n"
-"- O adresă de e-mail de la care să se trimită (de ex. noreply@yourchurch.org)\n"
-"- Serverul SMTP al furnizorului dumneavoastră de e-mail, portul și datele de autentificare\n"
-"\n"
-"**Pași:**\n"
-"1. Faceți clic pe **Configurați contul de e-mail** mai jos.\n"
-"2. Introduceți adresa de e-mail și urmați expertul de configurare.\n"
-"3. Asigurați-vă că bifați **Implicit pentru trimitere**, ca sistemul să știe ce cont să folosească.\n"
-"\n"
-"Puteți omite acest pas și configura e-mailul mai târziu, dar invitațiile în portal nu vor funcționa până când nu este configurat."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people will see this change on the Person, but not the case."

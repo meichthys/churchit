@@ -6026,7 +6026,7 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>John
 msgstr "<span class=\"manual-callout manual-callout-note\">Ví dụ</span><br>Địa chỉ của anh John có lỗi chính tả, nên Email Hội Thánh tiếp theo bị trả lại. Churchit đánh dấu Bị trả lại trên địa chỉ của anh, và các email sau bỏ qua anh. Văn phòng tìm anh trong Chất lượng dữ liệu người, gọi điện và sửa địa chỉ."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the Membership Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the membership type as Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
 msgstr "<span class=\"manual-callout manual-callout-note\">Ví dụ</span><br>Maria đến lần đầu và điền một Thẻ kết nối. Churchit thêm chị làm một Người với Tư cách thành viên Khách thăm. Trong những tháng sau, chị vào một nhóm nhỏ, và văn phòng thêm lễ báp-têm của chị làm một dấu mốc cuộc đời. Khi chị gia nhập Hội Thánh, văn phòng thêm một dấu mốc cuộc đời Tư cách thành viên, và Tư cách thành viên của chị chuyển thành Thành viên."
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -6512,7 +6512,7 @@ msgid "A Pending sign-up with an amount due is cancelled after this, and its sea
 msgstr "Một đăng ký tham gia Đang chờ xử lý có số tiền phải trả sẽ bị hủy sau thời điểm này, và chỗ của nó chuyển cho danh sách chờ."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A Person is one record for each human being your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
+msgid "A Person is one record for each individual your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
 msgstr "Một Người là một bản ghi cho mỗi con người mà Hội Thánh bạn biết: thành viên, người nhóm thường xuyên, khách thăm, trẻ em, và những người liên hệ như người ủng hộ một giáo sĩ. Mọi thứ khác trong Churchit đều liên kết với người đó: gia đình, các nhóm, sự tham dự, sự dâng hiến và sự chăm sóc họ đã nhận."
 
 #. Description of the 'Prayer For Type' (Link) field in DocType 'Cit Prayer
@@ -10970,6 +10970,38 @@ msgstr "Churchit chạy các nhiệm vụ mẫu như các tính năng thật ch�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs the report again as you, so you get only what you're allowed to see. The AI gets at most 200 rows, and never a field that you're not allowed to read."
 msgstr "Churchit chạy lại báo cáo với tư cách bạn, nên bạn chỉ nhận những gì bạn được thấy. AI nhận tối đa 200 hàng và không bao giờ nhận một trường mà bạn không được đọc."
+
+#. Description of the Onboarding Step 'Email Configuration'
+msgid ""
+"Churchit sends church emails, notifications, giving statements, reminders and portal invitations through an email account, so nothing goes out until you set one up.\n"
+"\n"
+"**Who can do this:** only someone with the System Manager role. If you don't have it, ask the person who manages your site to do this step, or skip it for now.\n"
+"\n"
+"**What you'll need from your email provider:**\n"
+"- The address to send from (e.g. office@yourchurch.org) and its password\n"
+"- The outgoing (SMTP) server, its port and its security type (e.g. smtp.yourprovider.com, 587 and TLS)\n"
+"\n"
+"**Where to find them:**\n"
+"- **Gmail, Google Workspace or Yahoo:** pick your provider under **Service** and the server settings fill in for you. These providers only accept an app password: turn on 2-step verification, then create one in your email account's security settings.\n"
+"- **Microsoft 365 or Outlook.com:** Microsoft no longer lets other apps sign in with a password, so follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> instead.\n"
+"- **Any other provider:** search your provider's help pages for \"SMTP settings\", look in an email app that already sends from this address, or ask your provider. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for.\n"
+"\n"
+"Click **Set Up Email Account** and a tour walks you through each field. When you save, the site signs in to your email server to check the settings."
+msgstr ""
+"Churchit gửi email của Hội Thánh, thông báo, bảng kê dâng hiến, nhắc nhở và lời mời vào cổng thông tin qua một tài khoản email, nên sẽ không có gì được gửi đi cho đến khi bạn thiết lập tài khoản đó.\n"
+"\n"
+"**Ai có thể làm bước này:** chỉ người có vai trò Người quản lý hệ thống. Nếu bạn không có vai trò này, hãy nhờ người phụ trách website của bạn làm bước này, hoặc tạm bỏ qua.\n"
+"\n"
+"**Bạn cần những gì từ nhà cung cấp email:**\n"
+"- Địa chỉ dùng để gửi (ví dụ: office@yourchurch.org) và mật khẩu của địa chỉ đó\n"
+"- Máy chủ thư đi (SMTP), cổng và kiểu bảo mật của máy chủ (ví dụ: smtp.yourprovider.com, 587 và TLS)\n"
+"\n"
+"**Tìm các thông tin này ở đâu:**\n"
+"- **Gmail, Google Workspace hoặc Yahoo:** chọn nhà cung cấp của bạn ở **Dịch vụ**, các cài đặt máy chủ sẽ được tự động điền. Các nhà cung cấp này chỉ chấp nhận mật khẩu ứng dụng: hãy bật xác minh 2 bước, rồi tạo mật khẩu ứng dụng trong phần cài đặt bảo mật của tài khoản email.\n"
+"- **Microsoft 365 hoặc Outlook.com:** Microsoft không còn cho các ứng dụng khác đăng nhập bằng mật khẩu, nên thay vào đó, hãy làm theo <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>.\n"
+"- **Nhà cung cấp khác:** tìm “cài đặt SMTP” trong các trang trợ giúp của nhà cung cấp, xem trong ứng dụng email đang gửi thư từ địa chỉ này, hoặc hỏi nhà cung cấp của bạn. Bài <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Các cài đặt máy chủ bạn cần từ nhà cung cấp email</a> liệt kê những gì cần hỏi.\n"
+"\n"
+"Nhấn **Thiết lập tài khoản email** và một hướng dẫn từng bước sẽ dẫn bạn qua từng trường. Khi bạn lưu, website sẽ đăng nhập vào máy chủ email của bạn để kiểm tra các cài đặt."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit sends each statement as a PDF to the giver's primary email, in the background. It tells you how many will be emailed, how many have no email address and how many were already emailed. The list shows each statement as <b>Emailed</b>, <b>Not Sent</b> or <b>No Email</b>."
@@ -16961,7 +16993,7 @@ msgid "Locations"
 msgstr "Địa điểm"
 
 #. Description of the Onboarding Step 'Locations'
-msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets hang off."
+msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets can be located in."
 msgstr "Địa điểm tạo thành một cây gồm các cơ sở, tòa nhà và khu vực mà phòng và tài sản thuộc về."
 
 #. Subtitle of the Module Onboarding 'Operations'
@@ -28357,34 +28389,6 @@ msgstr "Khi bạn xác nhận một lần chuyển <b>Chuyển đi</b>, Tư các
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "Khi dâng theo cách này, hãy dùng số bao thư {0} của bạn làm mã tham chiếu thanh toán."
-
-#. Description of the Onboarding Step 'Email Configuration'
-msgid ""
-"When you invite church members as portal users, they're sent a welcome email with login instructions. For that to work, you need to set up an outgoing email account.\n"
-"\n"
-"**What you'll need:**\n"
-"- An email address to send from (e.g. noreply@yourchurch.org)\n"
-"- Your email provider's SMTP server, port, and credentials\n"
-"\n"
-"**Steps:**\n"
-"1. Click **Set Up Email Account** below.\n"
-"2. Enter your email address and follow the setup wizard.\n"
-"3. Check **Default Outgoing** so the system knows which account to use.\n"
-"\n"
-"You can skip this step and set up email later, but portal invitations won't work until you do."
-msgstr ""
-"Để mời các thành viên Hội Thánh làm người dùng cổng thông tin, hệ thống cần gửi được cho họ một email chào mừng kèm hướng dẫn đăng nhập. Việc này cần cấu hình một tài khoản email gửi đi.\n"
-"\n"
-"**Bạn sẽ cần:**\n"
-"- Một địa chỉ email để gửi đi (ví dụ: noreply@yourchurch.org)\n"
-"- Máy chủ SMTP, cổng và thông tin đăng nhập của nhà cung cấp email của bạn\n"
-"\n"
-"**Các bước:**\n"
-"1. Nhấn **Thiết lập tài khoản email** bên dưới.\n"
-"2. Nhập địa chỉ email của bạn và làm theo trình hướng dẫn thiết lập.\n"
-"3. Hãy đánh dấu **Mặc định gửi đi** để hệ thống biết dùng tài khoản nào.\n"
-"\n"
-"Bạn có thể bỏ qua bước này và cấu hình email sau, nhưng lời mời vào cổng thông tin sẽ không hoạt động cho đến khi thiết lập xong."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people will see this change on the Person, but not the case."

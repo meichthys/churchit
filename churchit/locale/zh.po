@@ -6026,7 +6026,7 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>John
 msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>John的邮箱地址有拼写错误，所以下一封教会邮件被退回。Churchit在他的地址上勾选“退回”，以后的邮件会跳过他。办公室在人员资料质量报表中找到他，给他打电话，并改正地址。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the Membership Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the membership type as Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
 msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>Maria第一次来访，填写了一张联络卡。Churchit把她添加为人员，会籍为“来访者”。在接下来的几个月里，她加入了一个小组，办公室把她的受洗添加为人生大事。当她加入教会时，办公室添加一条“会籍”人生大事，她的会籍随之变为“会友”。"
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -6512,7 +6512,7 @@ msgid "A Pending sign-up with an amount due is cancelled after this, and its sea
 msgstr "有应付金额的待处理报名会在此时间之后被取消，其名额让给候补名单。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A Person is one record for each human being your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
+msgid "A Person is one record for each individual your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
 msgstr "人员是您教会认识的每个人的一条记录：会友、固定聚会者、来访者、孩子，以及联系人（例如宣教士的支持者）。Churchit中的其他一切都关联到这个人员：其家庭、小组、出席、奉献和所受的关怀。"
 
 #. Description of the 'Prayer For Type' (Link) field in DocType 'Cit Prayer
@@ -10970,6 +10970,38 @@ msgstr "Churchit会像真实功能那样运行示例任务：根据文字描述�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs the report again as you, so you get only what you're allowed to see. The AI gets at most 200 rows, and never a field that you're not allowed to read."
 msgstr "Churchit会以您的身份重新运行报表，因此您只会得到您有权查看的内容。AI最多获得200行，并且永远不会获得您无权读取的字段。"
+
+#. Description of the Onboarding Step 'Email Configuration'
+msgid ""
+"Churchit sends church emails, notifications, giving statements, reminders and portal invitations through an email account, so nothing goes out until you set one up.\n"
+"\n"
+"**Who can do this:** only someone with the System Manager role. If you don't have it, ask the person who manages your site to do this step, or skip it for now.\n"
+"\n"
+"**What you'll need from your email provider:**\n"
+"- The address to send from (e.g. office@yourchurch.org) and its password\n"
+"- The outgoing (SMTP) server, its port and its security type (e.g. smtp.yourprovider.com, 587 and TLS)\n"
+"\n"
+"**Where to find them:**\n"
+"- **Gmail, Google Workspace or Yahoo:** pick your provider under **Service** and the server settings fill in for you. These providers only accept an app password: turn on 2-step verification, then create one in your email account's security settings.\n"
+"- **Microsoft 365 or Outlook.com:** Microsoft no longer lets other apps sign in with a password, so follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> instead.\n"
+"- **Any other provider:** search your provider's help pages for \"SMTP settings\", look in an email app that already sends from this address, or ask your provider. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for.\n"
+"\n"
+"Click **Set Up Email Account** and a tour walks you through each field. When you save, the site signs in to your email server to check the settings."
+msgstr ""
+"Churchit通过电子邮箱帐号发送教会邮件、通知、奉献明细、提醒和门户邀请，因此在您设置好帐号之前，任何邮件都不会发出。\n"
+"\n"
+"**谁可以操作：**只有拥有系统管理员角色的人。如果您没有这个角色，请让管理您站点的人来完成这一步，或者暂时跳过。\n"
+"\n"
+"**您需要从邮件服务商获取：**\n"
+"- 用来发件的邮箱地址（例如：office@yourchurch.org）及其密码\n"
+"- 发件（SMTP）服务器、端口和安全类型（例如：smtp.yourprovider.com、587和TLS）\n"
+"\n"
+"**在哪里找到这些信息：**\n"
+"- **Gmail、Google Workspace或Yahoo：**在**服务**中选择您的服务商，服务器设置就会自动填好。这些服务商只接受应用专用密码：请先开启两步验证，然后在您邮箱帐号的安全设置中创建一个应用专用密码。\n"
+"- **Microsoft 365或Outlook.com：**Microsoft已不再允许其他应用用密码登录，因此请改为按照<a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>操作。\n"
+"- **其他服务商：**在服务商的帮助页面中搜索“SMTP设置”，查看已经用这个地址发件的邮件应用，或者询问您的服务商。<a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">需要从电子邮件服务商获取的服务器设置</a>列出了需要询问的内容。\n"
+"\n"
+"点击**设置电子邮箱帐号**，导览会带您逐一了解每个字段。保存时，站点会登录您的邮件服务器来检查这些设置。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit sends each statement as a PDF to the giver's primary email, in the background. It tells you how many will be emailed, how many have no email address and how many were already emailed. The list shows each statement as <b>Emailed</b>, <b>Not Sent</b> or <b>No Email</b>."
@@ -16961,7 +16993,7 @@ msgid "Locations"
 msgstr "地点"
 
 #. Description of the Onboarding Step 'Locations'
-msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets hang off."
+msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets can be located in."
 msgstr "地点组成一个树状结构，包括堂点、建筑和区域，房间和资产都归属其下。"
 
 #. Subtitle of the Module Onboarding 'Operations'
@@ -28357,34 +28389,6 @@ msgstr "当您确认方向为<b>转出</b>的转移时，此人的会籍会变�
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "用这种方式奉献时，请使用您的奉献袋编号{0}作为付款备注。"
-
-#. Description of the Onboarding Step 'Email Configuration'
-msgid ""
-"When you invite church members as portal users, they're sent a welcome email with login instructions. For that to work, you need to set up an outgoing email account.\n"
-"\n"
-"**What you'll need:**\n"
-"- An email address to send from (e.g. noreply@yourchurch.org)\n"
-"- Your email provider's SMTP server, port, and credentials\n"
-"\n"
-"**Steps:**\n"
-"1. Click **Set Up Email Account** below.\n"
-"2. Enter your email address and follow the setup wizard.\n"
-"3. Check **Default Outgoing** so the system knows which account to use.\n"
-"\n"
-"You can skip this step and set up email later, but portal invitations won't work until you do."
-msgstr ""
-"要邀请教会会友成为门户用户，系统需要能给他们发送一封包含登录说明的欢迎邮件。为此需要配置一个发件电子邮箱帐号。\n"
-"\n"
-"**您需要准备：**\n"
-"- 用来发件的电子邮箱（例如：noreply@yourchurch.org）\n"
-"- 您的邮件服务商的SMTP服务器、端口和登录凭据\n"
-"\n"
-"**步骤：**\n"
-"1. 点击下面的**设置电子邮箱帐号**。\n"
-"2. 输入您的电子邮箱，并按照设置向导操作。\n"
-"3. 请务必勾选**默认外发**，这样系统就知道要使用哪个帐号。\n"
-"\n"
-"您可以跳过此步骤，以后再配置邮件，但在配置好之前，门户邀请将无法使用。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people will see this change on the Person, but not the case."

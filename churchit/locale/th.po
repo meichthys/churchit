@@ -6026,7 +6026,7 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>John
 msgstr "<span class=\"manual-callout manual-callout-note\">ตัวอย่าง</span><br>ที่อยู่ของ John พิมพ์ผิด อีเมลคริสตจักรครั้งถัดไปจึงถูกตีกลับ Churchit ทำเครื่องหมายตีกลับที่ที่อยู่ของเขา และอีเมลครั้งต่อไปจะข้ามเขา สำนักงานพบเขาในคุณภาพข้อมูลบุคคล โทรหาเขา และแก้ที่อยู่"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the Membership Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the membership type as Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member."
 msgstr "<span class=\"manual-callout manual-callout-note\">ตัวอย่าง</span><br>Maria มาเยี่ยมครั้งแรกและกรอกการ์ดแนะนำตัว Churchit เพิ่มเธอเป็นบุคคลที่มีการเป็นสมาชิกผู้มาเยี่ยม ในเดือนต่อมาเธอเข้าร่วมกลุ่มเล็ก และสำนักงานเพิ่มบัพติศมาของเธอเป็นหมุดหมายในชีวิต เมื่อเธอเข้าร่วมคริสตจักร สำนักงานเพิ่มหมุดหมายในชีวิตแบบการเป็นสมาชิก และการเป็นสมาชิกของเธอเปลี่ยนเป็นสมาชิก"
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -6512,7 +6512,7 @@ msgid "A Pending sign-up with an amount due is cancelled after this, and its sea
 msgstr "การลงชื่อที่รอดำเนินการและมีจำนวนเงินค้างจะถูกยกเลิกหลังจากนี้ และที่นั่งจะไปที่รายชื่อสำรอง"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A Person is one record for each human being your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
+msgid "A Person is one record for each individual your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received."
 msgstr "บุคคลคือหนึ่งระเบียนสำหรับมนุษย์แต่ละคนที่คริสตจักรของคุณรู้จัก: สมาชิก ผู้มาร่วมประจำ ผู้มาเยี่ยม เด็ก และผู้ติดต่อ เช่น ผู้สนับสนุนของมิชชันนารี ทุกอย่างใน Churchit เชื่อมโยงกับบุคคล: ครอบครัว กลุ่ม การเข้าร่วม การถวาย และการดูแลที่เขาได้รับ"
 
 #. Description of the 'Prayer For Type' (Link) field in DocType 'Cit Prayer
@@ -10970,6 +10970,38 @@ msgstr "Churchit รันงานตัวอย่างเหมือนท
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs the report again as you, so you get only what you're allowed to see. The AI gets at most 200 rows, and never a field that you're not allowed to read."
 msgstr "Churchit รันรายงานอีกครั้งในฐานะคุณ ดังนั้นคุณได้เฉพาะสิ่งที่คุณเห็นได้ AI ได้มากสุด 200 แถวและไม่เคยได้ฟิลด์ที่คุณอ่านไม่ได้"
+
+#. Description of the Onboarding Step 'Email Configuration'
+msgid ""
+"Churchit sends church emails, notifications, giving statements, reminders and portal invitations through an email account, so nothing goes out until you set one up.\n"
+"\n"
+"**Who can do this:** only someone with the System Manager role. If you don't have it, ask the person who manages your site to do this step, or skip it for now.\n"
+"\n"
+"**What you'll need from your email provider:**\n"
+"- The address to send from (e.g. office@yourchurch.org) and its password\n"
+"- The outgoing (SMTP) server, its port and its security type (e.g. smtp.yourprovider.com, 587 and TLS)\n"
+"\n"
+"**Where to find them:**\n"
+"- **Gmail, Google Workspace or Yahoo:** pick your provider under **Service** and the server settings fill in for you. These providers only accept an app password: turn on 2-step verification, then create one in your email account's security settings.\n"
+"- **Microsoft 365 or Outlook.com:** Microsoft no longer lets other apps sign in with a password, so follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> instead.\n"
+"- **Any other provider:** search your provider's help pages for \"SMTP settings\", look in an email app that already sends from this address, or ask your provider. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for.\n"
+"\n"
+"Click **Set Up Email Account** and a tour walks you through each field. When you save, the site signs in to your email server to check the settings."
+msgstr ""
+"Churchit ส่งอีเมลของคริสตจักร การแจ้งเตือน ใบสรุปการถวาย การเตือน และคำเชิญเข้าพอร์ทัลผ่านบัญชีอีเมล จึงไม่มีอะไรถูกส่งออกไปจนกว่าคุณจะตั้งค่าบัญชีอีเมล\n"
+"\n"
+"**ใครทำขั้นตอนนี้ได้:** เฉพาะผู้ที่มีบทบาท ผู้จัดการระบบ เท่านั้น ถ้าคุณไม่มีบทบาทนี้ ให้ขอให้ผู้ดูแลไซต์ของคุณทำขั้นตอนนี้ หรือข้ามไปก่อน\n"
+"\n"
+"**สิ่งที่คุณต้องได้จากผู้ให้บริการอีเมล:**\n"
+"- ที่อยู่อีเมลที่ใช้ส่ง (เช่น office@yourchurch.org) และรหัสผ่านของที่อยู่นั้น\n"
+"- เซิร์ฟเวอร์ขาออก (SMTP) พอร์ต และประเภทความปลอดภัย (เช่น smtp.yourprovider.com, 587 และ TLS)\n"
+"\n"
+"**หาข้อมูลเหล่านี้ได้ที่ไหน:**\n"
+"- **Gmail, Google Workspace หรือ Yahoo:** เลือกผู้ให้บริการของคุณที่ **บริการ** แล้วระบบจะกรอกการตั้งค่าเซิร์ฟเวอร์ให้ ผู้ให้บริการเหล่านี้รับเฉพาะรหัสผ่านสำหรับแอป: เปิดการยืนยันแบบ 2 ขั้นตอน แล้วสร้างรหัสผ่านสำหรับแอปในการตั้งค่าความปลอดภัยของบัญชีอีเมลของคุณ\n"
+"- **Microsoft 365 หรือ Outlook.com:** Microsoft ไม่อนุญาตให้แอปอื่นลงชื่อเข้าใช้ด้วยรหัสผ่านอีกต่อไป จึงให้ทำตาม <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> แทน\n"
+"- **ผู้ให้บริการอื่น:** ค้นหา “การตั้งค่า SMTP” ในหน้าความช่วยเหลือของผู้ให้บริการ ดูในแอปอีเมลที่ส่งจากที่อยู่นี้อยู่แล้ว หรือสอบถามผู้ให้บริการของคุณ บทความ <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">การตั้งค่าเซิร์ฟเวอร์ที่คุณต้องได้จากผู้ให้บริการอีเมล</a> บอกว่าต้องถามอะไรบ้าง\n"
+"\n"
+"คลิก **ตั้งค่าบัญชีอีเมล** แล้วทัวร์แนะนำจะพาคุณไปทีละช่อง เมื่อคุณบันทึก ไซต์จะลงชื่อเข้าใช้เซิร์ฟเวอร์อีเมลของคุณเพื่อตรวจสอบการตั้งค่า"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit sends each statement as a PDF to the giver's primary email, in the background. It tells you how many will be emailed, how many have no email address and how many were already emailed. The list shows each statement as <b>Emailed</b>, <b>Not Sent</b> or <b>No Email</b>."
@@ -16961,7 +16993,7 @@ msgid "Locations"
 msgstr "สถานที่"
 
 #. Description of the Onboarding Step 'Locations'
-msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets hang off."
+msgid "Locations form a tree of campuses, buildings, and areas that rooms and assets can be located in."
 msgstr "สถานที่เป็นโครงสร้างต้นไม้ของสาขา อาคาร และพื้นที่ ซึ่งห้องและทรัพย์สินสังกัดอยู่"
 
 #. Subtitle of the Module Onboarding 'Operations'
@@ -28357,34 +28389,6 @@ msgstr "เมื่อคุณยืนยันการย้าย <b>อ�
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
 msgstr "เมื่อถวายด้วยวิธีนี้ ให้ใช้หมายเลขซองถวายของคุณ {0} เป็นข้ออ้างอิงการชำระเงิน"
-
-#. Description of the Onboarding Step 'Email Configuration'
-msgid ""
-"When you invite church members as portal users, they're sent a welcome email with login instructions. For that to work, you need to set up an outgoing email account.\n"
-"\n"
-"**What you'll need:**\n"
-"- An email address to send from (e.g. noreply@yourchurch.org)\n"
-"- Your email provider's SMTP server, port, and credentials\n"
-"\n"
-"**Steps:**\n"
-"1. Click **Set Up Email Account** below.\n"
-"2. Enter your email address and follow the setup wizard.\n"
-"3. Check **Default Outgoing** so the system knows which account to use.\n"
-"\n"
-"You can skip this step and set up email later, but portal invitations won't work until you do."
-msgstr ""
-"หากต้องการเชิญสมาชิกคริสตจักรเป็นผู้ใช้พอร์ทัล ระบบต้องส่งอีเมลต้อนรับพร้อมวิธีเข้าสู่ระบบให้พวกเขาได้ ซึ่งต้องตั้งค่าบัญชีอีเมลขาออก\n"
-"\n"
-"**สิ่งที่คุณต้องมี:**\n"
-"- ที่อยู่อีเมลสำหรับส่ง (เช่น noreply@yourchurch.org)\n"
-"- เซิร์ฟเวอร์ SMTP พอร์ต และข้อมูลรับรองของผู้ให้บริการอีเมลของคุณ\n"
-"\n"
-"**ขั้นตอน:**\n"
-"1. คลิก **ตั้งค่าบัญชีอีเมล** ด้านล่าง\n"
-"2. ป้อนที่อยู่อีเมลของคุณและทำตามตัวช่วยตั้งค่า\n"
-"3. ทำเครื่องหมาย **ขาออกเริ่มต้น** เพื่อให้ระบบรู้ว่าจะใช้บัญชีใด\n"
-"\n"
-"คุณข้ามขั้นตอนนี้และตั้งค่าอีเมลภายหลังได้ แต่คำเชิญเข้าพอร์ทัลจะใช้ไม่ได้จนกว่าจะตั้งค่า"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "When you save a case as <b>Removed from Membership</b>, the person's Membership changes to Contact, their Status to Inactive, and their Inactive Reason to Removed from membership, as for a member transfer out. Staff who can see people will see this change on the Person, but not the case."

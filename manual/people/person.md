@@ -3,7 +3,7 @@ title: Person
 emoji: 👤
 sidebar_position: 1
 ---
-A Person is one record for each human being your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received.
+A Person is one record for each individual your church knows: members, regular attenders, visitors, children, and contacts such as a missionary's supporter. Everything else in Churchit links to the person: their family, their groups, their attendance, their giving and the care they received.
 
 <picture>
   <source srcset="../../churchit/public/manual/people/person-dark.webp" media="(prefers-color-scheme: dark)">
@@ -11,7 +11,7 @@ A Person is one record for each human being your church knows: members, regular 
 </picture>
 
 :::note[Example]
-Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the Membership Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member.
+Maria visits for the first time and fills in a Connection Card. Churchit adds her as a Person with the membership type as Visitor. Over the next months she joins a small group, and the office adds her baptism as a life event. When she joins the church, the office adds a Membership life event, and her Membership changes to Member.
 :::
 
 ## Add a person
