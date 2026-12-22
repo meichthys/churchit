@@ -101,7 +101,7 @@ REDIRECT_URI = "https://evangelize.example.org/evangelize/church-connected"
 MEMBER_USER = "_test_connected_member@example.com"
 LEADER = "_test_connected_leader@example.com"
 WRONG_KEY = "_test-wrong-site-key-0123456789abcdefghijk"
-# The test vector of the interface (cross_site.md 5.3.2), which the other app's suite checks too.
+# The test vector of the interface, which the other app's suite checks too.
 VECTOR_TIME, VECTOR_NONCE = "1766217600", "Zm9vYmFyYmF6cXV4cXV1eA"
 VECTOR_BODY = b'{"name":"CONN-00042"}'
 VECTOR_BODY_SHA256 = "0a7a785ef242e44c5f193acbb6bf91e77b3edb751470cfff5924b972f5aa40f2"
