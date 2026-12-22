@@ -452,7 +452,7 @@ Contributions are very welcome! If you plan any large contributions, please let 
 
 ## Before you open a pull request
 
-Every pull request runs the same lint and format checks with [pre-commit.ci](https://pre-commit.ci/). A pull request with a failed check cannot merge. Run the checks locally before you push.
+Every pull request runs the same lint and format checks in GitHub Actions. Fix a failed check before the merge. The check shows the mistakes but does not fix them, so run the checks locally before you push.
 
 1. Install pre-commit once. From this app directory (`apps/churchit` in your bench):
 

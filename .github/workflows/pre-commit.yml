@@ -1,0 +1,21 @@
+# Runs the hooks of .pre-commit-config.yaml on every file, for each pull request and each push to
+# develop or version-16. When it fails, "pre-commit run --all-files" fixes what it can and names the rest.
+name: pre-commit
+
+on:
+  pull_request:
+  push:
+    branches: [develop, version-16]
+
+permissions:
+  contents: read
+
+jobs:
+  pre-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - run: pipx run pre-commit run --all-files --show-diff-on-failure --color=always
+        env:
+          SKIP: manual-pictures # manual-pictures.yml does this for only the changed files
