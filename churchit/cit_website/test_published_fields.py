@@ -284,12 +284,18 @@ class TestPublishedFields(FrappeTestCase):
 		for doctype, fieldname in (
 			("Cit Family", "family_name"),
 			("Cit Family", "photo"),
+			("Cit Family Members", "member"),
+			("Cit Family Members", "household_role"),
 			("Cit Person", "display_name"),
 			("Cit Person", "age"),
 			("Address", "address_line1"),
 			("Address", "city"),
 		):
 			self.assertIn("portal/household", routes(published, doctype, fieldname), (doctype, fieldname))
+
+	def test_no_page_shows_a_pickup_restriction(self):
+		"""Pages follow a restriction but never show it, so no badge may tell staff that they do."""
+		self.assertNotIn("Cit Pickup Restriction", published_field_map())
 
 	def test_fields_shown_in_the_member_directory(self):
 		published = published_field_map()
