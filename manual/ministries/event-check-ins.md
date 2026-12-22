@@ -67,7 +67,7 @@ The list on the right shows everyone checked in to the event, newest first, with
 - **Page parents** (the bell): sends a short message to each Adult of the child's household. Adults who said yes to texts for Child Safety get a text, and the others get an email. An Adult named in a Pickup Restriction for the child gets nothing. The station then shows the names of the parents it reached. If it shows **No parent reached**, send a runner to find them. You can page a child's parents once every 2 minutes.
 
 :::caution[After checkout or pickup]
-Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance.
+Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started.
 :::
 
 To page by text, you need a gateway in **SMS Settings** with the Church Check-In role in its Allowed Roles. Without one, the station sends only emails.

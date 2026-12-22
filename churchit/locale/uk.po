@@ -5837,8 +5837,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>Веб-сайт</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Після чек-ауту або забирання</span><br>Після того як особі зроблено чек-аут або її забрано, залишається лише кнопка повторного друку, а чек-ін не можна скасувати чи видалити. Скасування або видалення чек-іну прибирає рядок «Чек-ін зроблено» з відвідуваності заходу."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Після чек-ауту або забирання</span><br>Після того як особі зроблено чек-аут або її забрано, залишається лише кнопка повторного друку, а чек-ін не можна скасувати чи видалити. Скасування або видалення чек-іну прибирає рядок «Чек-ін зроблено» з відвідуваності заходу. Також закриваються картки супроводу, які почав цей чек-ін."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -12082,6 +12082,9 @@ msgstr "Закрито"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "Закрито"
+
+msgid "Closed when the check-in was undone."
+msgstr "Закрито, коли чек-ін було скасовано."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "Закрито, коли персональні дані особи було видалено."

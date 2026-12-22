@@ -5837,8 +5837,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>ဝဘ်ဆိုက်</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">ချက်အောက်လုပ်ပြီးနောက် သို့မဟုတ် ကြိုယူပြီးနောက်</span><br>လူတစ်ဦးကို ချက်အောက်လုပ်ပြီးသောအခါ သို့မဟုတ် ခေါ်သွားပြီးသောအခါ ပြန်လည် ပရင့်ထုတ်ရန် ခလုတ်သာ ကျန်ရှိပြီး ချက်အင်ကို နောက်ပြန်ဖျက်၍ မရသလို ဖျက်၍လည်း မရတော့ပါ။ ချက်အင်ကို နောက်ပြန်ဖျက်ခြင်း သို့မဟုတ် ဖျက်ခြင်းသည် စုဝေးပွဲ၏ တက်ရောက်မှုမှ ချက်အင်လုပ်ပြီး အတန်းကို ဖယ်ရှားသည်။"
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">ချက်အောက်လုပ်ပြီးနောက် သို့မဟုတ် ကြိုယူပြီးနောက်</span><br>လူတစ်ဦးကို ချက်အောက်လုပ်ပြီးသောအခါ သို့မဟုတ် ခေါ်သွားပြီးသောအခါ ပြန်လည် ပရင့်ထုတ်ရန် ခလုတ်သာ ကျန်ရှိပြီး ချက်အင်ကို နောက်ပြန်ဖျက်၍ မရသလို ဖျက်၍လည်း မရတော့ပါ။ ချက်အင်ကို နောက်ပြန်ဖျက်ခြင်း သို့မဟုတ် ဖျက်ခြင်းသည် စုဝေးပွဲ၏ တက်ရောက်မှုမှ ချက်အင်လုပ်ပြီး အတန်းကို ဖယ်ရှားသည်။ ထိုချက်အင်က စတင်ခဲ့သော နောက်ဆက်တွဲ ကတ်များကိုလည်း ပိတ်သည်။"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -12082,6 +12082,9 @@ msgstr "ပိတ်ထားသည်"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "ပိတ်သည့် ရက်"
+
+msgid "Closed when the check-in was undone."
+msgstr "ချက်အင်ကို နောက်ပြန်ဖျက်သောအခါ ပိတ်ခဲ့သည်။"
 
 msgid "Closed when the person's personal data was removed."
 msgstr "ပုဂ္ဂိုလ်၏ ကိုယ်ရေးအချက်အလက်ကို ဖယ်ရှားသောအခါ ပိတ်ခဲ့သည်။"

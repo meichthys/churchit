@@ -5837,8 +5837,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>Web Sitesi</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Check-out veya teslimden sonra</span><br>Bir kişi check-out yapıldıktan veya teslim alındıktan sonra yalnızca yeniden yazdır düğmesi kalır ve check-in geri alınamaz ya da silinemez. Bir check-in'i geri almak veya silmek, faaliyetin katılımındaki Check-in Yapıldı satırını kaldırır."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Check-out veya teslimden sonra</span><br>Bir kişi check-out yapıldıktan veya teslim alındıktan sonra yalnızca yeniden yazdır düğmesi kalır ve check-in geri alınamaz ya da silinemez. Bir check-in'i geri almak veya silmek, faaliyetin katılımındaki Check-in Yapıldı satırını kaldırır. Check-in'in başlattığı takip kartlarını da kapatır."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -12082,6 +12082,9 @@ msgstr "Kapatıldı"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "Kapatıldığı Tarih"
+
+msgid "Closed when the check-in was undone."
+msgstr "Check-in geri alındığında kapatıldı."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "Bireyin kişisel verileri kaldırıldığında kapatıldı."

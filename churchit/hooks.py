@@ -513,6 +513,7 @@ doc_events = {
 	},
 	"Cit Event Check-In": {
 		"after_insert": "churchit.cit_people.followup.on_check_in",
+		"on_trash": "churchit.cit_people.followup.on_check_in_removed",
 	},
 	"Cit Event Sign-Up": {
 		"on_update": "churchit.cit_people.followup.on_sign_up",

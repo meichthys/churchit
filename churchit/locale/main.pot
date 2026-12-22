@@ -7303,7 +7303,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -15934,6 +15934,10 @@ msgstr ""
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:148
 msgid "Closed On"
+msgstr ""
+
+#: churchit/cit_people/followup.py:263
+msgid "Closed when the check-in was undone."
 msgstr ""
 
 #: churchit/cit_people/privacy.py:261

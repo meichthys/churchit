@@ -5837,8 +5837,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>இணையதளம்</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">செக்-அவுட் அல்லது அழைத்துச் சென்ற பிறகு</span><br>ஒருவர் செக்-அவுட் செய்யப்பட்ட அல்லது அழைத்துச் செல்லப்பட்ட பிறகு, மீண்டும் அச்சிடும் பொத்தான் மட்டுமே இருக்கும், செக்-இனைச் செயலிழக்கச் செய்யவோ நீக்கவோ முடியாது. செக்-இனைச் செயலிழக்கச் செய்வது அல்லது நீக்குவது கூடுகையின் வருகையிலிருந்து செக்-இன் செய்யப்பட்டது வரிசையை நீக்கும்."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">செக்-அவுட் அல்லது அழைத்துச் சென்ற பிறகு</span><br>ஒருவர் செக்-அவுட் செய்யப்பட்ட அல்லது அழைத்துச் செல்லப்பட்ட பிறகு, மீண்டும் அச்சிடும் பொத்தான் மட்டுமே இருக்கும், செக்-இனைச் செயலிழக்கச் செய்யவோ நீக்கவோ முடியாது. செக்-இனைச் செயலிழக்கச் செய்வது அல்லது நீக்குவது கூடுகையின் வருகையிலிருந்து செக்-இன் செய்யப்பட்டது வரிசையை நீக்கும். அந்தச் செக்-இன் தொடங்கிய பின்தொடர்வு அட்டைகளையும் இது மூடும்."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -12082,6 +12082,9 @@ msgstr "மூடப்பட்டது"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "மூடிய தேதி"
+
+msgid "Closed when the check-in was undone."
+msgstr "செக்-இன் செயலிழக்கச் செய்யப்பட்டபோது மூடப்பட்டது."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "நபரின் தனிப்பட்ட தரவு நீக்கப்பட்டபோது மூடப்பட்டது."

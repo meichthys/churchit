@@ -5837,8 +5837,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>وب‌سایت</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">پس از ثبت خروج یا تحویل</span><br>پس از اینکه فردی ثبت خروج شد یا تحویل گرفته شد، فقط دکمه چاپ دوباره می‌ماند و ثبت ورود را نمی‌توان واگرد کرد یا حذف کرد. واگرد یا حذف یک ثبت ورود، ردیف ثبت ورود شده را از حضور جلسه برمی‌دارد."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">پس از ثبت خروج یا تحویل</span><br>پس از اینکه فردی ثبت خروج شد یا تحویل گرفته شد، فقط دکمه چاپ دوباره می‌ماند و ثبت ورود را نمی‌توان واگرد کرد یا حذف کرد. واگرد یا حذف یک ثبت ورود، ردیف ثبت ورود شده را از حضور جلسه برمی‌دارد. این کار کارت‌های پیگیری را هم که آن ثبت ورود آغاز کرده بود می‌بندد."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -12082,6 +12082,9 @@ msgstr "بسته شده"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "تاریخ بسته شدن"
+
+msgid "Closed when the check-in was undone."
+msgstr "وقتی ثبت ورود واگرد شد بسته شد."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "وقتی داده‌های شخصی فرد حذف شد بسته شد."

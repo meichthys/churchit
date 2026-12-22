@@ -5837,8 +5837,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>वेबसाइट</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">चेक-आउट या पिकअप के बाद</span><br>जब किसी व्यक्ति को चेक-आउट किया जाता है या ले लिया जाता है, तो केवल फिर से छापने का बटन रहता है, और चेक-इन को पूर्ववत या हटाया नहीं जा सकता। चेक-इन को पूर्ववत करने या हटाने से कार्यक्रम की उपस्थिति से चेक-इन किया हुआ पंक्ति हट जाती है।"
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">चेक-आउट या पिकअप के बाद</span><br>जब किसी व्यक्ति को चेक-आउट किया जाता है या ले लिया जाता है, तो केवल फिर से छापने का बटन रहता है, और चेक-इन को पूर्ववत या हटाया नहीं जा सकता। चेक-इन को पूर्ववत करने या हटाने से कार्यक्रम की उपस्थिति से चेक-इन किया हुआ पंक्ति हट जाती है। इससे वे फ़ॉलो-अप कार्ड भी बंद हो जाते हैं जो उस चेक-इन से शुरू हुए थे।"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -12082,6 +12082,9 @@ msgstr "बंद किया हुआ"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "बंद करने की तारीख"
+
+msgid "Closed when the check-in was undone."
+msgstr "चेक-इन पूर्ववत करने पर बंद किया गया।"
 
 msgid "Closed when the person's personal data was removed."
 msgstr "व्यक्ति का व्यक्तिगत डेटा हटाने पर बंद किया गया।"

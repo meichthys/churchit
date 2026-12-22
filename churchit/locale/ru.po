@@ -5837,8 +5837,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>Сайт</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">После отметки ухода или забора</span><br>После того как отмечен уход или забор человека, остается только кнопка повторной печати, а отметку нельзя отменить или удалить. Отмена или удаление отметки убирает строку «Отмечен» из посещаемости мероприятия."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">После отметки ухода или забора</span><br>После того как отмечен уход или забор человека, остается только кнопка повторной печати, а отметку нельзя отменить или удалить. Отмена или удаление отметки убирает строку «Отмечен» из посещаемости мероприятия. Также закрываются карточки сопровождения, которые начала эта отметка."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -12082,6 +12082,9 @@ msgstr "Закрыт"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "Дата закрытия"
+
+msgid "Closed when the check-in was undone."
+msgstr "Закрыто, когда отметка была отменена."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "Закрыто, когда были удалены персональные данные человека."
