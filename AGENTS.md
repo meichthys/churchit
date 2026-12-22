@@ -1273,7 +1273,8 @@ does not know.
 - **Email open tracking is added at send time.** Email Queue `message` holds only
   `<!--email_open_check-->`; `SendMailContext.build_message` puts in the image when the Email Account
   has Track Email Status and the queue has a `communication`. A test builds the message the same way
-  (`cit_communications/test_open_tracking.py`).
+  (`cit_communications/test_open_tracking.py`). A copy that keeps a Communication is queued with
+  `redact_message_after_send`, so the queue drops its body once sent; the Communication keeps it.
 - **The desk draws field help as HTML.** A placeholder in angle brackets, such as `<name>`, is an
   unknown tag and vanishes. Write it in capitals, such as CHANNEL_ID, and put an example in the
   field's `placeholder`. A description uses only the inline tags in `HELP_TEXT_TAGS`
@@ -1941,7 +1942,9 @@ plus `sw`. `bench build` compiles them, and Frappe shows them to a user whose la
 `cit_people/events.py` emits the people events from `CitPerson.on_update`; its docstring lists them
 and shows how an app subscribes. Install, patches and migrate emit nothing; data import does, except
 for a Wedding life event, so an imported marriage starts no follow-up card. A
-`frappe.db.set_value` skips `on_update`, so it emits nothing.
+`frappe.db.set_value` skips `on_update`, so it emits nothing. One job after the commit runs the
+handlers of all the events of a transaction, in order. Each handler commits on its own, and a handler
+that fails is rolled back and logged without stopping the others.
 
 Membership history is Milestone rows written by `membership.record_changes` for
 `membership.TRACKED_FIELDS`, read by `membership.changed_between` and the Membership Changes report.

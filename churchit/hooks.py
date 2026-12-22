@@ -294,6 +294,7 @@ after_install = "churchit.patches.after_install.execute"
 # Workspaces ship as standard records, so migrate re-imports them and resets the
 # visibility Church Features set. Re-apply it, and add newly shipped dock entries.
 after_migrate = [
+	"churchit.cit_finances.razorpay_capture.stop_idle_capture_job",
 	"churchit.cit_setup.doctype.cit_features.cit_features.apply_on_migrate",
 	"churchit.cit_summary.home.add_return_to_framework_dock",
 	# A Frappe patch can turn MCP on directly; keep it closed while AI is off.
@@ -516,6 +517,10 @@ doc_events = {
 	"Cit Person": {
 		"on_trash": "churchit.cit_people.duplicates.drop_pairs",
 	},
+	# The payments app's capture job runs only while Razorpay has a key.
+	"Razorpay Settings": {
+		"on_update": "churchit.cit_finances.razorpay_capture.sync_capture_job",
+	},
 	# With AI and suggestions on, a reviewer's AI run suggests next steps on a new request.
 	"Cit Prayer Request": {
 		"after_insert": "churchit.ai.triage.dispatch",
@@ -675,10 +680,8 @@ scheduler_events = {
 	],
 	"weekly_long": ["churchit.cit_people.duplicates.scan"],
 	"cron": {
-		"*/5 * * * *": [
-			"churchit.cit_communications.doctype.cit_email.cit_email.send_scheduled",
-			"churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.release_expired_holds",
-		],
+		# Scheduled and stalled Church Emails, and expired sign-up holds.
+		"*/5 * * * *": ["churchit.cit_communications.schedule.run_due_jobs"],
 		# Monday morning: the weekly AI note to each user who asked for one.
 		"0 6 * * 1": ["churchit.cit_summary.ai.queue_weekly_notes"],
 	},
