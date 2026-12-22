@@ -536,7 +536,7 @@ def check_contact(contact) -> dict:
 	"""
 	invalid = get_invalid_key(contact)
 	if invalid == "is_adult":
-		refuse(ContactRefused, _("Churchit takes a contact only from a person who is 18 or older."))
+		refuse(ContactRefused, _("Churchit takes a contact only from someone who is 18 or older."))
 	if invalid:
 		refuse(ContactRefused, _("The field {0} is not valid.").format(invalid))
 
