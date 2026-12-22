@@ -5865,8 +5865,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>Site</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Depois do check-out ou da retirada</span><br>Depois que uma pessoa faz o check-out ou é buscada, só o botão de reimprimir continua, e o check-in não pode ser desfeito nem excluído. Desfazer ou excluir um check-in remove a linha Check-in feito da presença do encontro."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Depois do check-out ou da retirada</span><br>Depois que uma pessoa faz o check-out ou é buscada, só o botão de reimprimir continua, e o check-in não pode ser desfeito nem excluído. Desfazer ou excluir um check-in remove a linha Check-in feito da presença do encontro. Isso também fecha as fichas de acompanhamento que o check-in iniciou."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">An app that asks for All</span><br>A real connection never asks for <b>All</b>. If the Allow screen says <b>All</b>, click <b>Deny</b>."
@@ -8197,8 +8197,8 @@ msgstr "Adiciona uma página pautada para anotações à mão."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Adiciona uma lista de aniversariantes perto do fim, em ordem de calendário."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Adiciona uma lista dos grupos ativos, com o nome e a descrição de cada um."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Adiciona uma lista dos grupos ativos que têm Mostrar no diretório marcado, com o nome e a descrição de cada um."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Adiciona uma lista dos cargos da igreja, com as pessoas que ocupam cada um hoje."
@@ -12215,6 +12215,9 @@ msgstr "Fechado"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "Fechada em"
+
+msgid "Closed when the check-in was undone."
+msgstr "Fechada quando o check-in foi desfeito."
 
 msgid "Closed when the person withdrew their reply."
 msgstr "Fechada quando a pessoa retirou sua resposta."
@@ -17376,11 +17379,11 @@ msgstr "Permite que os membros corrijam a própria presença na página Presenç
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Permita que o Diretório da igreja cite os membros deste grupo: sob o grupo quando as opções Lista de grupos e Membros do grupo dele estão marcadas, e sob cada membro quando a opção Nomes dos grupos dele está marcada.\n"
-"Deixe desmarcado em um grupo cujos membros devem continuar privados."
+"Permite que o Diretório da igreja mostre este grupo e cite os membros dele quando as opções de grupos do diretório estão marcadas.\n"
+"Deixe desmarcado se o grupo deve continuar privado."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -21122,8 +21125,8 @@ msgstr "Escolha a Pessoa a quem este pedido se refere ou deixe em branco para um
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "Escolha as cores do seu site e do portal do membro e salve. Cada tema tem uma página clara e uma escura. Pré-visualização abre a sua página inicial em um tema antes de você salvar."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Escolha as traduções gratuitas que a sua igreja lê, da Free Use Bible API. Cada uma baixa o seu texto na primeira vez que alguém a lê. Adicione mais, ou uma tradução para a qual a sua igreja tem licença, depois em Tradução da Bíblia."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Escolha as traduções gratuitas que a sua igreja lê, da Free Use Bible API. Recomendamos a KJV. Cada uma baixa o seu texto na primeira vez que alguém a lê. Adicione mais, ou uma tradução para a qual a sua igreja tem licença, depois em Tradução da Bíblia."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -22161,6 +22164,9 @@ msgstr "Tipo de destinatário"
 #. Email'
 msgid "Recipients"
 msgstr "Destinatários"
+
+msgid "Recommended"
+msgstr "Recomendada"
 
 msgid "Recommended DocType Removed"
 msgstr "DocType recomendado removido"
@@ -25468,8 +25474,8 @@ msgstr "O relatório Memorização bíblica (na barra lateral) lista as passagen
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "A página Bíblia mostra a Bíblia um capítulo de cada vez. Escolha uma tradução, um livro e um capítulo no topo da página e clique em <b>Próximo</b> ou <b>Anterior</b> para virar a página. Cada capítulo tem o seu próprio endereço, então você pode salvá-lo nos favoritos ou enviar o link a um colega. A página Bíblia do Desk é para os colaboradores."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "O leitor da Bíblia, os boletins e os slides do sermão usam esta tradução, a menos que você escolha outra. O texto dela baixa agora."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "O leitor da Bíblia, os boletins e os slides do sermão usam esta tradução, a menos que você escolha outra."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25491,6 +25497,10 @@ msgstr "A Estação de check-in nunca mostra esta seção."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "O Diretório da igreja é um livro impresso (ou em PDF) da sua igreja: cada família com a sua foto, os nomes, os telefones, os e-mails e o endereço, e páginas extras como aniversariantes, grupos e missionários. Os Colaboradores da igreja e os Gerentes da igreja o fazem."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "O Diretório da igreja deixa de fora todo grupo que não tem <b>Mostrar no diretório</b> marcado."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
@@ -25613,6 +25623,10 @@ msgstr "O ID da resposta em outro aplicativo, como o EvangelizeIT, que enviou es
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Os cartões Candidatos à inatividade e Visitantes de primeira vez no espaço de trabalho Pessoas contam as pessoas dessas listas na sua igreja."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "A King James Version (KJV) fica pronta na hora. O texto dela vem com o Churchit, então o seu site não guarda uma cópia. Se você clicar em <b>Baixar de novo</b> nela, o Churchit obtém o texto mais recente e guarda essa cópia no seu site."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -26405,8 +26419,8 @@ msgid "The list already has every recommended DocType."
 msgstr "A lista já tem todos os DocTypes recomendados."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates every 10 seconds, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
-msgstr "A lista à direita mostra todos que fizeram check-in no encontro, os mais recentes primeiro, com a foto. Ela é atualizada a cada 10 segundos, então você também vê os check-ins das outras estações. Digite parte de um nome ou um código de segurança em <b>Filtrar por nome ou código</b> para encontrar uma pessoa. Os botões de cada linha:"
+msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates by itself, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
+msgstr "A lista à direita mostra todos que fizeram check-in no encontro, os mais recentes primeiro, com a foto. Ela se atualiza sozinha, então você também vê os check-ins das outras estações. Digite parte de um nome ou um código de segurança em <b>Filtrar por nome ou código</b> para encontrar uma pessoa. Os botões de cada linha:"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The list shows each card's status: <b>New</b> until Churchit finds or adds the person, <b>Processed</b>, or <b>Spam</b>. On a processed card, <b>Person</b> opens the person it was linked to or added, and Connections shows the follow-up cards it started. Church Manager and Church People Editor users can also enter a paper card in the desk, and Churchit handles it the same way."
@@ -28415,8 +28429,8 @@ msgstr "Ligar multi-igreja? Ao salvar, todos os registros existentes recebem a i
 
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
-msgstr "Ative cada lembrete e defina os dias dele aqui, não em Notificações. Ao salvar aqui, qualquer alteração feita neles em Notificações é substituída."
+msgid "Turn on each reminder and set its days here, not in Notifications."
+msgstr "Ative cada lembrete e defina os dias dele aqui, não em Notificações."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."
@@ -29160,6 +29174,10 @@ msgstr "Não temos nenhum. Escreva o seu aqui:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "Recebemos sua inscrição. Ela fica reservada para você até ser aprovada ou paga."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "Recomendamos a King James Version (KJV). A KJV e a Berean Standard Bible (BSB) estão no topo da lista, e a KJV já vem marcada se você configurar o Churchit em inglês."
 
 #, python-brace-format
 msgid "We text {0}."

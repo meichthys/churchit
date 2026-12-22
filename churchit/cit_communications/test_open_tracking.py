@@ -3,6 +3,7 @@
 
 from email import message_from_bytes
 from email.policy import default
+from unittest.mock import patch
 
 import frappe
 from frappe.email.doctype.email_queue.email_queue import EmailQueue, SendMailContext
@@ -32,6 +33,13 @@ class TestOpenTracking(RollbackEachTest):
 		ensure_root_church()
 		create_communication_purposes()
 		cls.reader = make_person("Reader", "_Test Open Tracking", emails=[{"email_address": ADDRESS}])
+
+	def setUp(self):
+		super().setUp()
+		# Frappe keeps the outgoing account it found first, such as another test's, for the whole run.
+		patcher = patch.object(frappe.local, "outgoing_email_account", {}, create=True)
+		patcher.start()
+		self.addCleanup(patcher.stop)
 
 	def make_account(self, track_email_status: int) -> str:
 		return (
@@ -82,3 +90,23 @@ class TestOpenTracking(RollbackEachTest):
 		queue = self.send_copy()
 
 		self.assertNotIn("mark_email_as_seen", built_html(queue, ADDRESS))
+
+	def test_a_copy_kept_as_a_communication_drops_its_queued_body_after_sending(self):
+		self.make_account(track_email_status=0)
+
+		queue = self.send_copy()
+
+		self.assertTrue(queue.communication)
+		self.assertEqual(queue.redact_message_after_send, 1)
+
+	def test_an_email_without_a_communication_keeps_its_queued_body(self):
+		self.make_account(track_email_status=0)
+		email = frappe.get_doc(
+			{"doctype": "Cit Email", "subject": "_Test Open Tracking", "message": "<p>Hello</p>"}
+		).insert()
+
+		Delivery(email).send_email(ADDRESS, frappe._dict(subject="_Test Team", message="<p>Team</p>"))
+
+		queue = frappe.get_last_doc("Email Queue", filters={"reference_name": email.name})
+		self.assertFalse(queue.communication)
+		self.assertEqual(queue.redact_message_after_send, 0)

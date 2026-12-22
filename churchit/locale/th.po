@@ -5865,8 +5865,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>เว็บไซต์</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">หลังเช็กเอาต์หรือรับเด็ก</span><br>หลังจากบุคคลเช็กเอาต์หรือถูกรับกลับ จะเหลือเพียงปุ่มพิมพ์ซ้ำ และเลิกทำหรือลบการเช็กอินไม่ได้ การเลิกทำหรือลบการเช็กอินจะลบแถวเช็กอินแล้วออกจากการเข้าร่วมของกิจกรรม"
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">หลังเช็กเอาต์หรือรับเด็ก</span><br>หลังจากบุคคลเช็กเอาต์หรือถูกรับกลับ จะเหลือเพียงปุ่มพิมพ์ซ้ำ และเลิกทำหรือลบการเช็กอินไม่ได้ การเลิกทำหรือลบการเช็กอินจะลบแถวเช็กอินแล้วออกจากการเข้าร่วมของกิจกรรม และจะปิดการ์ดติดตามที่การเช็กอินนั้นเริ่มไว้ด้วย"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">An app that asks for All</span><br>A real connection never asks for <b>All</b>. If the Allow screen says <b>All</b>, click <b>Deny</b>."
@@ -8197,8 +8197,8 @@ msgstr "เพิ่มหน้ากระดาษมีเส้นบรร
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "เพิ่มรายการวันเกิดไว้ใกล้ท้ายเล่ม เรียงตามปฏิทิน"
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "เพิ่มรายการกลุ่มที่ใช้งานอยู่ พร้อมชื่อและคำอธิบายของแต่ละกลุ่ม"
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "เพิ่มรายการกลุ่มที่ใช้งานอยู่ซึ่งทำเครื่องหมายแสดงในทำเนียบไว้ พร้อมชื่อและคำอธิบายของแต่ละกลุ่ม"
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "เพิ่มรายการตำแหน่งในคริสตจักร พร้อมผู้ที่ดำรงแต่ละตำแหน่งในวันนี้"
@@ -12215,6 +12215,9 @@ msgstr "ปิดแล้ว"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "ปิดเมื่อ"
+
+msgid "Closed when the check-in was undone."
+msgstr "ปิดเมื่อเลิกทำการเช็กอิน"
 
 msgid "Closed when the person withdrew their reply."
 msgstr "ปิดเมื่อบุคคลนั้นถอนคำตอบกลับของตน"
@@ -17376,11 +17379,11 @@ msgstr "ให้สมาชิกแก้ไขการเข้าร่ว
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"ให้ทำเนียบคริสตจักรระบุชื่อสมาชิกของกลุ่มนี้ได้: ใต้ชื่อกลุ่มเมื่อทำเครื่องหมายตัวเลือกรายชื่อกลุ่มและสมาชิกกลุ่ม และใต้ชื่อสมาชิกแต่ละคนเมื่อทำเครื่องหมายตัวเลือกชื่อกลุ่ม\n"
-"อย่าทำเครื่องหมายถ้าควรเก็บรายชื่อสมาชิกของกลุ่มเป็นส่วนตัว"
+"ให้ทำเนียบคริสตจักรแสดงกลุ่มนี้และระบุชื่อสมาชิกของกลุ่มได้ เมื่อทำเครื่องหมายตัวเลือกเกี่ยวกับกลุ่มของทำเนียบ\n"
+"อย่าทำเครื่องหมายถ้าควรเก็บกลุ่มนี้เป็นส่วนตัว"
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -21122,8 +21125,8 @@ msgstr "เลือกบุคคลที่คำขอนี้อธิษ
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "เลือกสีของเว็บไซต์และพอร์ทัลสมาชิก แล้วบันทึก แต่ละธีมมีหน้าสว่างและหน้ามืด ดูตัวอย่างจะเปิดหน้าแรกของคุณในธีมนั้นก่อนบันทึก"
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "เลือกฉบับแปลฟรีที่คริสตจักรของคุณอ่านจาก Free Use Bible API แต่ละฉบับจะดาวน์โหลดข้อความเมื่อมีคนอ่านเป็นครั้งแรก เพิ่มฉบับอื่น หรือฉบับแปลที่คริสตจักรของคุณมีใบอนุญาต ได้ภายหลังใน ฉบับแปลพระคัมภีร์"
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "เลือกฉบับแปลฟรีที่คริสตจักรของคุณอ่านจาก Free Use Bible API เราแนะนำ KJV แต่ละฉบับจะดาวน์โหลดข้อความเมื่อมีคนอ่านเป็นครั้งแรก เพิ่มฉบับอื่น หรือฉบับแปลที่คริสตจักรของคุณมีใบอนุญาต ได้ภายหลังใน ฉบับแปลพระคัมภีร์"
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -22161,6 +22164,9 @@ msgstr "ประเภทผู้รับ"
 #. Email'
 msgid "Recipients"
 msgstr "ผู้รับ"
+
+msgid "Recommended"
+msgstr "แนะนำ"
 
 msgid "Recommended DocType Removed"
 msgstr "ลบ DocType ที่แนะนำแล้ว"
@@ -25468,8 +25474,8 @@ msgstr "รายงานการท่องจำพระคัมภีร
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "หน้าพระคัมภีร์แสดงพระคัมภีร์ทีละบท เลือกฉบับแปล หนังสือ และบทที่ด้านบนของหน้า แล้วคลิก <b>ถัดไป</b> หรือ <b>ก่อนหน้า</b> เพื่อพลิกหน้า แต่ละบทมีที่อยู่ของตัวเอง คุณจึงบุ๊กมาร์กหรือส่งลิงก์ให้เพื่อนร่วมงานได้ หน้าพระคัมภีร์ในเดสก์ไว้สำหรับเจ้าหน้าที่"
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "เครื่องอ่านพระคัมภีร์ สูจิบัตร และสไลด์คำเทศนาใช้ฉบับแปลนี้ เว้นแต่คุณเลือกฉบับอื่น ข้อความของฉบับนี้จะดาวน์โหลดตอนนี้"
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "เครื่องอ่านพระคัมภีร์ สูจิบัตร และสไลด์คำเทศนาใช้ฉบับแปลนี้ เว้นแต่คุณเลือกฉบับอื่น"
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25491,6 +25497,10 @@ msgstr "จุดเช็กอินไม่แสดงส่วนนี้
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "ทำเนียบคริสตจักรคือหนังสือที่พิมพ์ (หรือ PDF) ของครอบครัวคริสตจักรของคุณ: แต่ละครัวเรือนพร้อมรูป ชื่อ หมายเลขโทรศัพท์ อีเมล และที่อยู่ และหน้าพิเศษ เช่น วันเกิด กลุ่ม และมิชชันนารี เจ้าหน้าที่คริสตจักร และ ผู้จัดการคริสตจักร เป็นผู้สร้าง"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "ทำเนียบคริสตจักรจะไม่แสดงกลุ่มที่ไม่ได้ทำเครื่องหมาย <b>แสดงในทำเนียบ</b>"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
@@ -25613,6 +25623,10 @@ msgstr "ID ของคำตอบกลับในแอปอื่น เ�
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "การ์ดผู้ที่อาจไม่ได้ร่วมแล้วและผู้มาเยี่ยมครั้งแรกในพื้นที่ทำงานบุคคลนับบุคคลในรายการเหล่านี้ในคริสตจักรของคุณ"
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) พร้อมใช้ทันที ข้อความของฉบับนี้มาพร้อมกับ Churchit เว็บไซต์ของคุณจึงไม่ต้องเก็บสำเนา ถ้าคุณคลิก <b>ดาวน์โหลดอีกครั้ง</b> ที่ฉบับนี้ Churchit จะรับข้อความล่าสุดและเก็บสำเนานั้นไว้ในเว็บไซต์ของคุณ"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -26405,8 +26419,8 @@ msgid "The list already has every recommended DocType."
 msgstr "รายการมี DocType ที่แนะนำครบทุกรายการแล้ว"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates every 10 seconds, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
-msgstr "รายการทางขวาแสดงทุกคนที่เช็กอินในกิจกรรม ใหม่สุดก่อน พร้อมรูปถ่าย รายการอัปเดตทุก 10 วินาที คุณจึงเห็นการเช็กอินของจุดอื่นด้วย พิมพ์ส่วนหนึ่งของชื่อหรือรหัสความปลอดภัยใน <b>กรองตามชื่อหรือรหัส</b> เพื่อหาบุคคล ปุ่มในแต่ละแถว:"
+msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates by itself, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
+msgstr "รายการทางขวาแสดงทุกคนที่เช็กอินในกิจกรรม ใหม่สุดก่อน พร้อมรูปถ่าย รายการอัปเดตเอง คุณจึงเห็นการเช็กอินของจุดอื่นด้วย พิมพ์ส่วนหนึ่งของชื่อหรือรหัสความปลอดภัยใน <b>กรองตามชื่อหรือรหัส</b> เพื่อหาบุคคล ปุ่มในแต่ละแถว:"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The list shows each card's status: <b>New</b> until Churchit finds or adds the person, <b>Processed</b>, or <b>Spam</b>. On a processed card, <b>Person</b> opens the person it was linked to or added, and Connections shows the follow-up cards it started. Church Manager and Church People Editor users can also enter a paper card in the desk, and Churchit handles it the same way."
@@ -28415,8 +28429,8 @@ msgstr "เปิดหลายคริสตจักรหรือไม่
 
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
-msgstr "เปิดการเตือนแต่ละอย่างและตั้งจำนวนวันที่นี่ ไม่ใช่ในการแจ้งเตือน การบันทึกที่นี่จะแทนที่การเปลี่ยนแปลงใดๆ ที่ทำกับการเตือนเหล่านี้ในการแจ้งเตือน"
+msgid "Turn on each reminder and set its days here, not in Notifications."
+msgstr "เปิดการเตือนแต่ละอย่างและตั้งจำนวนวันที่นี่ ไม่ใช่ในการแจ้งเตือน"
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."
@@ -29160,6 +29174,10 @@ msgstr "เรายังไม่มี โปรดเขียนของ�
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "เราได้รับการลงชื่อเข้าร่วมของคุณแล้ว ระบบจะกันที่ไว้ให้จนกว่าจะอนุมัติหรือชำระเงิน"
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "เราแนะนำ King James Version (KJV) KJV และ Berean Standard Bible (BSB) อยู่บนสุดของรายการ และ KJV จะถูกเลือกไว้แล้วถ้าคุณตั้งค่า Churchit เป็นภาษาอังกฤษ"
 
 #, python-brace-format
 msgid "We text {0}."

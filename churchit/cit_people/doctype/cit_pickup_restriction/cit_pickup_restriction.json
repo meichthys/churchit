@@ -27,7 +27,8 @@
    "fieldtype": "Link",
    "label": "Child",
    "options": "Cit Person",
-   "reqd": 1
+   "reqd": 1,
+   "search_index": 1
   },
   {
    "depends_on": "eval:!(frappe.boot.churchit && frappe.boot.churchit.single_church)",
@@ -106,7 +107,7 @@
   }
  ],
  "links": [],
- "modified": "2026-12-21 15:52:13.878810",
+ "modified": "2026-12-22 00:56:44.667210",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Pickup Restriction",

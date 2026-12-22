@@ -5865,8 +5865,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>Webwerf</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Ná uitboek of afhaal</span><br>Nadat 'n persoon uitgeboek of afgehaal is, bly net die herdrukknoppie, en die inboeking kan nie ongedaan gemaak of verwyder word nie. As u 'n inboeking ongedaan maak of verwyder, verwyder dit die Ingeboek-ry uit die byeenkoms se bywoning."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Ná uitboek of afhaal</span><br>Nadat 'n persoon uitgeboek of afgehaal is, bly net die herdrukknoppie, en die inboeking kan nie ongedaan gemaak of verwyder word nie. As u 'n inboeking ongedaan maak of verwyder, verwyder dit die Ingeboek-ry uit die byeenkoms se bywoning. Dit sluit ook die opvolgkaarte wat die inboeking begin het."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">An app that asks for All</span><br>A real connection never asks for <b>All</b>. If the Allow screen says <b>All</b>, click <b>Deny</b>."
@@ -8197,8 +8197,8 @@ msgstr "Voeg 'n gelynde bladsy vir handgeskrewe notas by."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Voeg naby die einde 'n lys verjaarsdae in kalendervolgorde by."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Voeg 'n lys van die aktiewe groepe by, met elke naam en beskrywing."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Voeg 'n lys van die aktiewe groepe by wat Wys in gids gemerk het, met elke naam en beskrywing."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Voeg 'n lys van die kerkposisies by, met die mense wat elkeen vandag beklee."
@@ -12215,6 +12215,9 @@ msgstr "Gesluit"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "Gesluit op"
+
+msgid "Closed when the check-in was undone."
+msgstr "Gesluit toe die inboeking ongedaan gemaak is."
 
 msgid "Closed when the person withdrew their reply."
 msgstr "Gesluit toe die persoon hul antwoord teruggetrek het."
@@ -17376,11 +17379,11 @@ msgstr "Laat lidmate hul eie bywoning op die portaal se Bywoning-bladsy regstel,
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Laat die Kerkgids toe om hierdie groep se lede te noem: onder die groep wanneer die opsies Groeplys en Groeplede gemerk is, en onder elke lid wanneer die opsie Groepname gemerk is.\n"
-"Laat dit ongemerk as die groep se lede privaat moet bly."
+"Laat die Kerkgids toe om hierdie groep te wys en sy lede te noem wanneer die gids se groepopsies gemerk is.\n"
+"Laat dit ongemerk as die groep privaat moet bly."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -21122,8 +21125,8 @@ msgstr "Kies die Persoon vir wie hierdie versoek is, of los dit leeg vir 'n alge
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "Kies die kleure van u webwerf en lidmaatportaal, en stoor dan. Elke tema het 'n ligte en 'n donker bladsy. Voorskou maak u tuisblad in 'n tema oop voordat u stoor."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Kies die gratis vertalings wat u kerk lees, uit die Free Use Bible API. Elkeen laai sy teks af die eerste keer wanneer iemand dit lees. Voeg later meer by, of 'n vertaling waarvoor u kerk 'n lisensie het, in Bybelvertaling."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Kies die gratis vertalings wat u kerk lees, uit die Free Use Bible API. Ons beveel die KJV aan. Elkeen laai sy teks af die eerste keer wanneer iemand dit lees. Voeg later meer by, of 'n vertaling waarvoor u kerk 'n lisensie het, in Bybelvertaling."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -22161,6 +22164,9 @@ msgstr "Tipe ontvanger"
 #. Email'
 msgid "Recipients"
 msgstr "Ontvangers"
+
+msgid "Recommended"
+msgstr "Aanbeveel"
 
 msgid "Recommended DocType Removed"
 msgstr "Aanbevole DocType verwyder"
@@ -25468,8 +25474,8 @@ msgstr "Die Bybelmemoriseringsverslag (in die sybalk) lys die skrifgedeeltes met
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "Die Bybelbladsy wys die Bybel een hoofstuk op 'n slag. Kies bo-aan die bladsy 'n vertaling, 'n boek en 'n hoofstuk, en klik op <b>Volgende</b> of <b>Vorige</b> om die bladsy om te blaai. Elke hoofstuk het sy eie adres, so u kan dit as boekmerk stoor of die skakel aan 'n kollega stuur. Die lessenaar-Bybelbladsy is vir personeel."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "Die Bybelleser, bulletins en preekskyfies gebruik hierdie vertaling tensy u 'n ander kies. Sy teks word nou afgelaai."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "Die Bybelleser, bulletins en preekskyfies gebruik hierdie vertaling tensy u 'n ander kies."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25491,6 +25497,10 @@ msgstr "Die inboekstasie wys nooit hierdie afdeling nie."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "Die Kerkgids is 'n gedrukte (of PDF-)boek van u kerkfamilie: elke huishouding met sy foto, name, foonnommers, e-posse en adres, en ekstra bladsye soos verjaarsdae, groepe en sendelinge. Kerkpersoneel en Kerkbestuurders maak dit."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "Die Kerkgids laat enige groep uit wat nie <b>Wys in gids</b> gemerk het nie."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
@@ -25613,6 +25623,10 @@ msgstr "Die ID van die antwoord in 'n ander toepassing, soos EvangelizeIT, wat h
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Die Moontlik onaktief- en Eerstekeerbesoekers-kaarte op die Mense-werkruimte tel die mense op hierdie lyste in u kerk."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "Die King James Version (KJV) is dadelik gereed. Sy teks kom saam met Churchit, so jou webwerf stoor nie 'n kopie nie. As jy daarop <b>Laai weer af</b> klik, haal Churchit die nuutste teks en hou daardie kopie op jou webwerf."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -26405,8 +26419,8 @@ msgid "The list already has every recommended DocType."
 msgstr "Die lys het reeds elke aanbevole DocType."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates every 10 seconds, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
-msgstr "Die lys regs wys almal wat by die byeenkoms ingeboek is, die nuutste eerste, met hul foto. Dit word elke 10 sekondes opgedateer, so u sien ook die inboekings van ander stasies. Tik 'n deel van 'n naam of 'n sekuriteitskode in <b>Filtreer volgens naam of kode</b> om 'n persoon te vind. Die knoppies op elke ry:"
+msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates by itself, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
+msgstr "Die lys regs wys almal wat by die byeenkoms ingeboek is, die nuutste eerste, met hul foto. Dit word vanself opgedateer, so u sien ook die inboekings van ander stasies. Tik 'n deel van 'n naam of 'n sekuriteitskode in <b>Filtreer volgens naam of kode</b> om 'n persoon te vind. Die knoppies op elke ry:"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The list shows each card's status: <b>New</b> until Churchit finds or adds the person, <b>Processed</b>, or <b>Spam</b>. On a processed card, <b>Person</b> opens the person it was linked to or added, and Connections shows the follow-up cards it started. Church Manager and Church People Editor users can also enter a paper card in the desk, and Churchit handles it the same way."
@@ -28415,8 +28429,8 @@ msgstr "Skakel Meer as een kerk aan? Wanneer u stoor, kry elke bestaande rekord 
 
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
-msgstr "Skakel elke herinnering hier aan en stel sy dae hier, nie in Kennisgewings nie. As u hier stoor, vervang dit enige verandering wat in Kennisgewings aan hulle gemaak is."
+msgid "Turn on each reminder and set its days here, not in Notifications."
+msgstr "Skakel elke herinnering hier aan en stel sy dae hier, nie in Kennisgewings nie."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."
@@ -29160,6 +29174,10 @@ msgstr "Ons het geen nie. Skryf u s'n hier:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "Ons het u inskrywing. Dit word vir u gehou totdat dit goedgekeur of betaal is."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "Ons beveel die King James Version (KJV) aan. Die KJV en die Berean Standard Bible (BSB) is boaan die lys, en die KJV is reeds gemerk as u Churchit in Engels opstel."
 
 #, python-brace-format
 msgid "We text {0}."

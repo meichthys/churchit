@@ -29,6 +29,7 @@ from churchit.ai.switch import (
 	close_mcp_while_ai_off,
 	extend_bootinfo,
 	get_mcp_closed_message,
+	get_setting,
 	has_flow,
 	is_ai_on,
 	refuse_mcp_to_other_users,
@@ -171,6 +172,12 @@ class TestSwitch(SwitchTestCase):
 			self.addCleanup(sys.modules.__setitem__, "churchit.ai.flow", flow)
 		extend_bootinfo(frappe._dict())
 		self.assertNotIn("churchit.ai.flow", sys.modules)
+
+	def test_a_missing_settings_doctype_reads_as_none_without_a_message(self):
+		"""Before migrate makes a settings doctype, a desk boot must not show "not found"."""
+		frappe.local.message_log = []
+		self.assertIsNone(get_setting("No Such Settings", "enabled"))
+		self.assertEqual(frappe.local.message_log, [])
 
 	def test_boot_adds_ai_after_church_scope_sets_the_churchit_keys(self):
 		"""church_scope replaces frappe.boot.churchit, so it must run first."""

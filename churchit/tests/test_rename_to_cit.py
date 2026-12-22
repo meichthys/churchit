@@ -25,7 +25,7 @@ from churchit.patches.v2_0.released_patches import LAST_RELEASE, PATCHES
 from churchit.patches.v2_0.rename_map import DOCTYPES, RECORDS
 from churchit.patches.v2_0.saved_views import ViewRenamer, rename_saved_views
 from churchit.patches.v2_0.starter_text import NOTIFICATION_TEXT, STARTER_TEXT
-from churchit.tests.helpers import RollbackEachTest
+from churchit.tests.helpers import RollbackEachTest, ensure
 
 OLD_SINGLE = "Test Cit Rename Old"
 NEW_SINGLE = "Test Cit Rename New"
@@ -448,7 +448,7 @@ class TestStoredNames(RollbackEachTest):
 		self.assertEqual(frappe.db.get_value("Role", other.name, "home_page"), "/desk/personal-page")
 
 	def test_doctype_names_kept_as_data_are_renamed(self):
-		fund = frappe.db.get_value("Cit Fund", {}, "name")
+		fund = ensure("Cit Fund", {"fund": "_Test Rename Fund"})
 		mapping = frappe.get_doc(
 			{
 				"doctype": "Cit GL Account Mapping",

@@ -314,7 +314,11 @@ def get_hidden_pages() -> set[str]:
 		hidden.add("give")
 	if "group-leader" not in hidden:
 		person = session_person()
-		if not (person and get_led_groups(person)):
+		# Each block of a page asks, so the groups are read once per transaction.
+		led_groups = person and get_transaction_cached(
+			"Cit Group", ("led_groups", person), lambda: get_led_groups(person)
+		)
+		if not led_groups:
 			hidden.add("group-leader")
 	return hidden
 
@@ -327,6 +331,8 @@ def is_online_giving_on() -> bool:
 
 def can_open_members_only_pages() -> bool:
 	"""True for an active, living member who is not a visitor or contact, and for a Web Page editor."""
+	if frappe.session.user == "Guest":
+		return False
 	person = session_person()
 	if person and is_directory_member(person):
 		return True

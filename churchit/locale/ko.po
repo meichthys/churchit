@@ -5865,8 +5865,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>웹사이트</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">체크아웃 또는 인계 후</span><br>교인이 체크아웃되거나 인계된 후에는 다시 인쇄 버튼만 남고, 체크인을 되돌리거나 삭제할 수 없습니다. 체크인을 되돌리거나 삭제하면 행사 출석에서 체크인 완료 행이 제거됩니다."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">체크아웃 또는 인계 후</span><br>교인이 체크아웃되거나 인계된 후에는 다시 인쇄 버튼만 남고, 체크인을 되돌리거나 삭제할 수 없습니다. 체크인을 되돌리거나 삭제하면 행사 출석에서 체크인 완료 행이 제거됩니다. 그 체크인으로 시작된 후속 관리 카드도 종결됩니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">An app that asks for All</span><br>A real connection never asks for <b>All</b>. If the Allow screen says <b>All</b>, click <b>Deny</b>."
@@ -8197,8 +8197,8 @@ msgstr "손으로 쓰는 메모를 위한 줄 쳐진 페이지를 추가합니�
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "끝부분에 생일 목록을 달력 순서대로 추가합니다."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "활성 그룹의 목록을 각 그룹의 이름과 설명과 함께 추가합니다."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "요람에 표시가 체크된 활성 그룹의 목록을 각 그룹의 이름과 설명과 함께 추가합니다."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "교회 직책의 목록을 현재 각 직책을 맡고 있는 사람들과 함께 추가합니다."
@@ -12215,6 +12215,9 @@ msgstr "종결"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "종결일"
+
+msgid "Closed when the check-in was undone."
+msgstr "체크인을 되돌려 종결되었습니다."
 
 msgid "Closed when the person withdrew their reply."
 msgstr "당사자가 응답을 철회하여 종료되었습니다."
@@ -17376,11 +17379,11 @@ msgstr "교인이 포털의 출석 페이지에서 이미 지난 행사에 대�
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"교회 요람에 이 그룹의 구성원 이름을 싣습니다. 그룹 목록과 그룹원 옵션이 체크되어 있으면 그룹 아래에, 그룹 이름 옵션이 체크되어 있으면 각 구성원 아래에 표시됩니다.\n"
-"구성원을 비공개로 두어야 하는 그룹은 체크하지 마십시오."
+"요람의 그룹 옵션이 체크되어 있으면 교회 요람에 이 그룹을 표시하고 구성원 이름을 싣습니다.\n"
+"비공개로 두어야 하는 그룹은 체크하지 마십시오."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -21122,8 +21125,8 @@ msgstr "이 요청의 대상 교인을 고르거나, 일반 요청이면 비워 
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "웹사이트와 교인 포털의 색상을 선택한 다음 저장하십시오. 각 테마에는 밝은 페이지와 어두운 페이지가 있습니다. 미리 보기를 누르면 저장하기 전에 홈페이지를 그 테마로 열어 볼 수 있습니다."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Free Use Bible API에서 교회가 읽는 무료 번역본을 고르십시오. 각 번역본은 누군가 처음 읽을 때 본문을 내려받습니다. 더 추가하거나 교회가 라이선스를 가진 번역본을 추가하려면 나중에 성경 번역본에서 하십시오."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Free Use Bible API에서 교회가 읽는 무료 번역본을 고르십시오. KJV를 추천합니다. 각 번역본은 누군가 처음 읽을 때 본문을 내려받습니다. 더 추가하거나 교회가 라이선스를 가진 번역본을 추가하려면 나중에 성경 번역본에서 하십시오."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -22161,6 +22164,9 @@ msgstr "대상자 유형"
 #. Email'
 msgid "Recipients"
 msgstr "수신자"
+
+msgid "Recommended"
+msgstr "추천"
 
 msgid "Recommended DocType Removed"
 msgstr "권장 문서 유형 제거됨"
@@ -25468,8 +25474,8 @@ msgstr "성경 암송 보고서(사이드바에 있음)는 구절을 교인, 진
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "성경 페이지는 성경을 한 번에 한 장씩 보여 줍니다. 페이지 위쪽에서 번역본, 책, 장을 고르고 <b>다음</b> 또는 <b>이전</b>을 클릭하여 페이지를 넘기십시오. 장마다 고유한 주소가 있으므로 즐겨찾기에 추가하거나 동료에게 링크를 보낼 수 있습니다. 데스크의 성경 페이지는 직원용입니다."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "성경 리더, 주보, 설교 슬라이드는 다른 번역본을 고르지 않으면 이 번역본을 사용합니다. 본문은 지금 내려받습니다."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "성경 리더, 주보, 설교 슬라이드는 다른 번역본을 고르지 않으면 이 번역본을 사용합니다."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25491,6 +25497,10 @@ msgstr "체크인 스테이션에는 이 섹션이 절대 표시되지 않습니
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "교회 요람은 교회 가족을 담은 인쇄본(또는 PDF) 책입니다: 각 가정의 사진, 이름, 전화번호, 이메일, 주소가 들어가고, 생일, 그룹, 선교사 같은 추가 페이지도 들어갑니다. 교회 직원과 교회 관리자가 만듭니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "교회 요람에는 <b>요람에 표시</b>가 체크되지 않은 그룹이 나오지 않습니다."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
@@ -25613,6 +25623,10 @@ msgstr "이 카드를 보낸 다른 앱(예: EvangelizeIT)의 응답 ID입니다
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "교인 워크스페이스의 비활성 전환 후보 카드와 첫 방문자 카드는 교회에서 이 목록에 있는 사람 수를 셉니다."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV)는 바로 사용할 수 있습니다. 본문이 Churchit에 포함되어 있으므로 사이트에 사본을 저장하지 않습니다. 이 번역본에서 <b>다시 다운로드</b>를 클릭하면 Churchit이 최신 본문을 받아 그 사본을 사이트에 보관합니다."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -26405,8 +26419,8 @@ msgid "The list already has every recommended DocType."
 msgstr "목록에 이미 모든 권장 문서 유형이 있습니다."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates every 10 seconds, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
-msgstr "오른쪽 목록에는 행사에 체크인한 모든 사람이 사진과 함께 최근 순으로 표시됩니다. 10초마다 업데이트되므로 다른 스테이션의 체크인도 볼 수 있습니다. 사람을 찾으려면 <b>이름이나 코드로 필터</b>에 이름 일부나 보안 코드를 입력하십시오. 각 행의 버튼:"
+msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates by itself, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
+msgstr "오른쪽 목록에는 행사에 체크인한 모든 사람이 사진과 함께 최근 순으로 표시됩니다. 자동으로 업데이트되므로 다른 스테이션의 체크인도 볼 수 있습니다. 사람을 찾으려면 <b>이름이나 코드로 필터</b>에 이름 일부나 보안 코드를 입력하십시오. 각 행의 버튼:"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The list shows each card's status: <b>New</b> until Churchit finds or adds the person, <b>Processed</b>, or <b>Spam</b>. On a processed card, <b>Person</b> opens the person it was linked to or added, and Connections shows the follow-up cards it started. Church Manager and Church People Editor users can also enter a paper card in the desk, and Churchit handles it the same way."
@@ -28415,8 +28429,8 @@ msgstr "다중 교회를 켜시겠습니까? 저장하면 기존의 모든 기�
 
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
-msgstr "각 미리 알림은 알림이 아니라 여기에서 켜고 일수를 설정하십시오. 여기에서 저장하면 알림에서 변경한 내용이 모두 여기의 설정으로 바뀝니다."
+msgid "Turn on each reminder and set its days here, not in Notifications."
+msgstr "각 미리 알림은 알림이 아니라 여기에서 켜고 일수를 설정하십시오."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."
@@ -29160,6 +29174,10 @@ msgstr "정보가 없습니다. 여기에 적어 주십시오:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "신청을 받았습니다. 승인되거나 결제될 때까지 자리를 확보해 둡니다."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV)를 추천합니다. KJV와 Berean Standard Bible (BSB)는 목록 맨 위에 있으며, Churchit을 영어로 설정하면 KJV가 이미 선택되어 있습니다."
 
 #, python-brace-format
 msgid "We text {0}."

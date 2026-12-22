@@ -5865,8 +5865,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>இணையதளம்</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">செக்-அவுட் அல்லது அழைத்துச் சென்ற பிறகு</span><br>ஒருவர் செக்-அவுட் செய்யப்பட்ட அல்லது அழைத்துச் செல்லப்பட்ட பிறகு, மீண்டும் அச்சிடும் பொத்தான் மட்டுமே இருக்கும், செக்-இனைச் செயலிழக்கச் செய்யவோ நீக்கவோ முடியாது. செக்-இனைச் செயலிழக்கச் செய்வது அல்லது நீக்குவது கூடுகையின் வருகையிலிருந்து செக்-இன் செய்யப்பட்டது வரிசையை நீக்கும்."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">செக்-அவுட் அல்லது அழைத்துச் சென்ற பிறகு</span><br>ஒருவர் செக்-அவுட் செய்யப்பட்ட அல்லது அழைத்துச் செல்லப்பட்ட பிறகு, மீண்டும் அச்சிடும் பொத்தான் மட்டுமே இருக்கும், செக்-இனைச் செயலிழக்கச் செய்யவோ நீக்கவோ முடியாது. செக்-இனைச் செயலிழக்கச் செய்வது அல்லது நீக்குவது கூடுகையின் வருகையிலிருந்து செக்-இன் செய்யப்பட்டது வரிசையை நீக்கும். அந்தச் செக்-இன் தொடங்கிய பின்தொடர்வு அட்டைகளையும் இது மூடும்."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">An app that asks for All</span><br>A real connection never asks for <b>All</b>. If the Allow screen says <b>All</b>, click <b>Deny</b>."
@@ -8197,8 +8197,8 @@ msgstr "கையால் குறிப்புகள் எழுத, க�
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "இறுதிக்கு அருகில், நாட்காட்டி வரிசையில் பிறந்தநாட்களின் பட்டியலைச் சேர்க்கும்."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "செயலில் உள்ள குழுக்களின் பட்டியலை, ஒவ்வொன்றின் பெயருடனும் விளக்கத்துடனும் சேர்க்கும்."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "அடைவில் காட்டு என்பது டிக் செய்யப்பட்ட, செயலில் உள்ள குழுக்களின் பட்டியலை, ஒவ்வொன்றின் பெயருடனும் விளக்கத்துடனும் சேர்க்கும்."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "சபைப் பொறுப்புகளின் பட்டியலை, இன்று ஒவ்வொன்றையும் வகிப்பவர்களுடன் சேர்க்கும்."
@@ -12215,6 +12215,9 @@ msgstr "மூடப்பட்டது"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "மூடிய தேதி"
+
+msgid "Closed when the check-in was undone."
+msgstr "செக்-இன் செயலிழக்கச் செய்யப்பட்டபோது மூடப்பட்டது."
 
 msgid "Closed when the person withdrew their reply."
 msgstr "நபர் தன் பதிலைத் திரும்பப் பெற்றபோது மூடப்பட்டது."
@@ -17376,11 +17379,11 @@ msgstr "ஏற்கெனவே நடந்த கூடுகைகளுக�
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"சபை அடைவில் இந்தக் குழுவின் உறுப்பினர்களின் பெயர்கள் வர அனுமதிக்கிறது: அதன் குழுப் பட்டியல், குழு உறுப்பினர்கள் விருப்பங்கள் டிக் செய்யப்பட்டிருந்தால் குழுவின் கீழ், அதன் குழுப் பெயர்கள் விருப்பம் டிக் செய்யப்பட்டிருந்தால் ஒவ்வோர் உறுப்பினரின் கீழ்.\n"
-"குழுவின் உறுப்பினர்கள் வெளியே தெரியக்கூடாது என்றால் இதை டிக் செய்யாமல் விடவும்."
+"அடைவின் குழு விருப்பங்கள் டிக் செய்யப்பட்டிருந்தால், சபை அடைவு இந்தக் குழுவைக் காட்டவும் அதன் உறுப்பினர்களின் பெயர்களைக் குறிப்பிடவும் அனுமதிக்கிறது.\n"
+"குழு வெளியே தெரியக்கூடாது என்றால் இதை டிக் செய்யாமல் விடவும்."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -21122,8 +21125,8 @@ msgstr "இந்த விண்ணப்பம் எந்த நபருக
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "உங்கள் இணையதளம் மற்றும் உறுப்பினர் போர்டலின் நிறங்களைத் தேர்ந்தெடுத்துச் சேமிக்கவும். ஒவ்வொரு தீமுக்கும் ஒளி மற்றும் இருண்ட பக்கம் உண்டு. சேமிக்கும் முன் ஒரு தீமில் உங்கள் முகப்புப் பக்கத்தை முன்னோட்டம் திறக்கும்."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Free Use Bible API-இலிருந்து உங்கள் சபை படிக்கும் இலவச மொழிபெயர்ப்புகளைத் தேர்ந்தெடுக்கவும். ஒவ்வொன்றும் முதல்முறை ஒருவர் படிக்கும்போது தனது உரையைப் பதிவிறக்கும். மேலும் சேர்க்க, அல்லது உங்கள் சபைக்கு உரிமம் உள்ள மொழிபெயர்ப்பைச் சேர்க்க, பின்னர் வேதாகம மொழிபெயர்ப்பில் செய்யலாம்."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Free Use Bible API-இலிருந்து உங்கள் சபை படிக்கும் இலவச மொழிபெயர்ப்புகளைத் தேர்ந்தெடுக்கவும். KJV ஐப் பரிந்துரைக்கிறோம். ஒவ்வொன்றும் முதல்முறை ஒருவர் படிக்கும்போது தனது உரையைப் பதிவிறக்கும். மேலும் சேர்க்க, அல்லது உங்கள் சபைக்கு உரிமம் உள்ள மொழிபெயர்ப்பைச் சேர்க்க, பின்னர் வேதாகம மொழிபெயர்ப்பில் செய்யலாம்."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -22161,6 +22164,9 @@ msgstr "பெறுபவர் வகை"
 #. Email'
 msgid "Recipients"
 msgstr "பெறுநர்கள்"
+
+msgid "Recommended"
+msgstr "பரிந்துரைக்கப்படுகிறது"
 
 msgid "Recommended DocType Removed"
 msgstr "பரிந்துரைக்கப்பட்ட DocType நீக்கப்பட்டது"
@@ -25468,8 +25474,8 @@ msgstr "வசன மனப்பாடம் அறிக்கை (பக்�
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "வேதாகமப் பக்கம் வேதாகமத்தை ஒரு நேரத்தில் ஒரு அதிகாரமாகக் காட்டுகிறது. பக்கத்தின் மேலே ஒரு மொழிபெயர்ப்பு, ஒரு புத்தகம் மற்றும் ஒரு அதிகாரத்தைத் தேர்ந்தெடுத்து, பக்கத்தைப் புரட்ட <b>அடுத்தது</b> அல்லது <b>முந்தையது</b> என்பதைக் கிளிக் செய்யவும். ஒவ்வொரு அதிகாரத்துக்கும் சொந்த முகவரி உள்ளது, எனவே அதைப் புக்மார்க் செய்யலாம் அல்லது இணைப்பை சக ஊழியருக்கு அனுப்பலாம். டெஸ்க் வேதாகமப் பக்கம் பணியாளர்களுக்கானது."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "நீங்கள் வேறொன்றைத் தேர்ந்தெடுக்காவிட்டால், வேதாகம வாசிப்பான், சபை மடல்கள் மற்றும் பிரசங்க ஸ்லைடுகள் இந்த மொழிபெயர்ப்பையே பயன்படுத்தும். அதன் உரை இப்போதே பதிவிறக்கப்படும்."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "நீங்கள் வேறொன்றைத் தேர்ந்தெடுக்காவிட்டால், வேதாகம வாசிப்பான், சபை மடல்கள் மற்றும் பிரசங்க ஸ்லைடுகள் இந்த மொழிபெயர்ப்பையே பயன்படுத்தும்."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25491,6 +25497,10 @@ msgstr "செக்-இன் நிலையம் இந்தப் பக�
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "சபை அடைவு உங்கள் சபைக் குடும்பத்தின் அச்சிடப்பட்ட (அல்லது PDF) புத்தகம்: ஒவ்வொரு வீட்டாரும் அதன் புகைப்படம், பெயர்கள், தொலைபேசி எண்கள், மின்னஞ்சல்கள், முகவரியுடன், பிறந்தநாட்கள், குழுக்கள், மிஷனரிகள் போன்ற கூடுதல் பக்கங்களுடன். சபைப் பணியாளர்களும் சபை மேலாளர்களும் அதை உருவாக்குகிறார்கள்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "<b>அடைவில் காட்டு</b> என்பது டிக் செய்யப்படாத எந்தக் குழுவும் சபை அடைவில் வராது."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
@@ -25613,6 +25623,10 @@ msgstr "இந்த அட்டையை அனுப்பிய, EvangelizeI
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "நபர்கள் பணியிடத்தில் உள்ள செயலற்றவர்களாகக் குறிக்கத் தக்கவர்கள் மற்றும் முதல்முறை பார்வையாளர்கள் அட்டைகள் உங்கள் சபையில் இந்தப் பட்டியல்களில் உள்ள நபர்களை எண்ணுகின்றன."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) உடனே தயாராக இருக்கும். அதன் உரை Churchit உடன் வருவதால், உங்கள் தளம் நகலைச் சேமிக்காது. அதில் <b>மீண்டும் பதிவிறக்கு</b> என்பதைக் கிளிக் செய்தால், Churchit மிகப் புதிய உரையைப் பெற்று அந்த நகலை உங்கள் தளத்தில் வைத்திருக்கும்."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -26405,8 +26419,8 @@ msgid "The list already has every recommended DocType."
 msgstr "பரிந்துரைக்கப்பட்ட ஒவ்வொரு DocType-உம் ஏற்கெனவே பட்டியலில் உள்ளது."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates every 10 seconds, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
-msgstr "வலப்பக்கப் பட்டியல் கூடுகைக்கு செக்-இன் செய்த அனைவரையும், புதியவரை முதலில், அவர்களின் புகைப்படத்துடன் காட்டும். அது ஒவ்வொரு 10 நொடிக்கும் புதுப்பிக்கப்படும், எனவே பிற நிலையங்களின் செக்-இன்களையும் பார்க்கலாம். ஒரு நபரைக் கண்டுபிடிக்க <b>பெயர் அல்லது குறியீட்டால் வடிகட்டு</b> என்பதில் பெயரின் பகுதியையோ பாதுகாப்புக் குறியீட்டையோ தட்டச்சு செய்யவும். ஒவ்வொரு வரிசையிலும் உள்ள பொத்தான்கள்:"
+msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates by itself, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
+msgstr "வலப்பக்கப் பட்டியல் கூடுகைக்கு செக்-இன் செய்த அனைவரையும், புதியவரை முதலில், அவர்களின் புகைப்படத்துடன் காட்டும். அது தானாகவே புதுப்பிக்கப்படும், எனவே பிற நிலையங்களின் செக்-இன்களையும் பார்க்கலாம். ஒரு நபரைக் கண்டுபிடிக்க <b>பெயர் அல்லது குறியீட்டால் வடிகட்டு</b> என்பதில் பெயரின் பகுதியையோ பாதுகாப்புக் குறியீட்டையோ தட்டச்சு செய்யவும். ஒவ்வொரு வரிசையிலும் உள்ள பொத்தான்கள்:"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The list shows each card's status: <b>New</b> until Churchit finds or adds the person, <b>Processed</b>, or <b>Spam</b>. On a processed card, <b>Person</b> opens the person it was linked to or added, and Connections shows the follow-up cards it started. Church Manager and Church People Editor users can also enter a paper card in the desk, and Churchit handles it the same way."
@@ -28415,8 +28429,8 @@ msgstr "பல சபைகளை இயக்கவா? நீங்கள் �
 
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
-msgstr "ஒவ்வொரு நினைவூட்டலையும் இயக்கி அதன் நாட்களை அறிவிப்புகளில் அல்ல, இங்கே அமைக்கவும். இங்கே சேமித்தால், அறிவிப்புகளில் அவற்றுக்குச் செய்யப்பட்ட எந்த மாற்றமும் இங்குள்ள அமைப்புகளால் மாற்றியெழுதப்படும்."
+msgid "Turn on each reminder and set its days here, not in Notifications."
+msgstr "ஒவ்வொரு நினைவூட்டலையும் இயக்கி அதன் நாட்களை அறிவிப்புகளில் அல்ல, இங்கே அமைக்கவும்."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."
@@ -29160,6 +29174,10 @@ msgstr "எங்களிடம் இல்லை. உங்களுடைய
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "உங்கள் பெயர்ப்பதிவு எங்களிடம் உள்ளது. அது அங்கீகரிக்கப்படும் அல்லது செலுத்தப்படும் வரை உங்களுக்காக வைக்கப்படும்."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV) ஐப் பரிந்துரைக்கிறோம். KJV மற்றும் Berean Standard Bible (BSB) பட்டியலின் மேலே உள்ளன, Churchit ஐ ஆங்கிலத்தில் அமைத்தால் KJV ஏற்கனவே தேர்வு செய்யப்பட்டிருக்கும்."
 
 #, python-brace-format
 msgid "We text {0}."

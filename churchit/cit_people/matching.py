@@ -3,8 +3,9 @@
 
 """Find the people a record may duplicate.
 
-`find_matches` is the one matcher. The new-Person warning in the desk, the weekly duplicate scan and the
-people imports all call it, so they agree on who is the same person. A `Match` names an existing person,
+`find_matches` is the one matcher. The new-Person warning in the desk and the people imports call it. The weekly
+duplicate scan finds the same candidates in memory (`duplicates.CandidateIndex`) and scores them with the same
+`get_best_matches`, so they all agree on who is the same person. A `Match` names an existing person,
 a score from 0 to 100 and the reasons that scored, such as "same email" or "nickname of first name". A
 person counts as a match when the score reaches People Settings' match threshold.
 
@@ -108,9 +109,16 @@ def find_matches(
 	if condition is None:
 		return []
 
-	threshold = get_match_threshold()
 	people = get_people(church, condition, exclude=exclude, limit=MAX_CANDIDATES)
-	matches = [compare(profile, Profile.from_record(person), person.name) for person in people]
+	others = {person.name: Profile.from_record(person) for person in people}
+	return get_best_matches(profile, others, get_match_threshold(), limit)
+
+
+def get_best_matches(
+	profile: "Profile", others: dict[str, "Profile"], threshold: int, limit: int = 5
+) -> list[Match]:
+	"""The people of *others*, a ``{person: Profile}``, scoring at or above *threshold* against *profile*, best first."""
+	matches = [compare(profile, other, person) for person, other in others.items()]
 	matches = [match for match in matches if match.score >= threshold]
 	return sorted(matches, key=lambda match: (-match.score, match.person))[:limit]
 
@@ -211,7 +219,10 @@ class Profile:
 		return tuple(filter(None, (self.first_name, self.nickname)))
 
 	def get_narrowing_condition(self) -> Criterion | None:
-		"""The lookups that pick the people worth scoring: same last name, email or phone, or a nickname and birthday."""
+		"""The lookups that pick the people worth scoring: same last name, email or phone, or a nickname and birthday.
+
+		`duplicates.CandidateIndex` makes the same lookups in memory: change both together.
+		"""
 		# church-scope: builds a criterion and reads nothing; get_people runs it inside the church it is given
 		Person = frappe.qb.DocType("Cit Person")
 		conditions = []
@@ -221,18 +232,28 @@ class Profile:
 		if self.emails:
 			Email = frappe.qb.DocType(EMAIL_DOCTYPE)
 			conditions.append(Person.name.isin(holders_query(Email, Email.email_address.isin(self.emails))))
-		phone_tails = {phone[-MIN_PHONE_DIGITS:] for phone in self.phones if len(phone) >= MIN_PHONE_DIGITS}
-		if phone_tails:
+		if self.phone_tails:
 			Phone = frappe.qb.DocType(PHONE_DOCTYPE)
-			matching_tail = Criterion.any(Phone.digits.like(f"%{tail}") for tail in phone_tails)
+			matching_tail = Criterion.any(Phone.digits.like(f"%{tail}") for tail in self.phone_tails)
 			conditions.append(Person.name.isin(holders_query(Phone, matching_tail)))
-		if self.birth_date and self.given_names:
-			first_names = sorted({name for given in self.given_names for name in get_nickname_group(given)})
+		if first_names := self.birthday_names:
 			conditions.append(
 				(Person.birth_date == self.birth_date)
 				& (Person.first_name.isin(first_names) | Person.nickname.isin(first_names))
 			)
 		return Criterion.any(conditions) if conditions else None
+
+	@property
+	def phone_tails(self) -> set[str]:
+		"""The last digits that a phone number of the same person ends with."""
+		return {phone[-MIN_PHONE_DIGITS:] for phone in self.phones if len(phone) >= MIN_PHONE_DIGITS}
+
+	@property
+	def birthday_names(self) -> list[str]:
+		"""The first names or nicknames that make someone born on the same day worth scoring."""
+		if not (self.birth_date and self.given_names):
+			return []
+		return sorted({name for given in self.given_names for name in get_nickname_group(given)})
 
 
 def holders_query(Child, condition: Criterion):

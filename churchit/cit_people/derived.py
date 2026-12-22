@@ -245,8 +245,9 @@ def refresh_daily():
 			*DERIVED_FIELDS,
 		],
 	)
+	roles = get_household_roles()
 	for person in people:
-		role = household.role_of(person.name) if person.family else None
+		role = roles.get((person.family, person.name))
 		current = get_derived_values(life_events.get(person.name, []), role)
 		current["next_anniversary"] = get_next_anniversary(person.anniversary, current["is_deceased"])
 		current["marriage_years"] = get_marriage_years(person.anniversary, person.anniversary_year_unknown)
@@ -256,6 +257,23 @@ def refresh_daily():
 		}
 		if changed:
 			frappe.db.set_value("Cit Person", person.name, changed, update_modified=False)
+
+
+def get_household_roles() -> dict[tuple[str, str], str | None]:
+	"""Every roster's household roles as ``{(family, member): role}``, read the way `household.role_of` reads one.
+
+	A member listed twice on one roster gets the role of their newest row, as `frappe.db.get_value` finds it.
+	"""
+	rows = frappe.get_all(
+		"Cit Family Members",
+		filters={"parenttype": "Cit Family"},
+		fields=["parent", "member", "household_role"],
+		order_by="creation desc, idx asc",
+	)
+	roles = {}
+	for row in rows:
+		roles.setdefault((row.parent, row.member), row.household_role or None)
+	return roles
 
 
 def get_birth_and_death_events() -> dict[str, list]:

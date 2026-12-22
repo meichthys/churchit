@@ -272,7 +272,7 @@ frappe.query_reports["Church Directory Report"] = {
 			default: 0,
 			group: __("Groups"),
 			description: __(
-				"Adds a list of the active groups, with each name and description.",
+				"Adds a list of the active groups that have Show in Directory ticked, with each name and description.",
 			),
 		},
 		{

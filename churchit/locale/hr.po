@@ -5865,8 +5865,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>Web-mjesto</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Nakon check-outa ili preuzimanja</span><br>Nakon što se osobi obavi check-out ili je preuzmu, ostaje samo gumb za ponovni ispis, a check-in se ne može poništiti ni izbrisati. Poništavanje ili brisanje check-ina uklanja redak Check-in obavljen iz prisutnosti okupljanja."
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Nakon check-outa ili preuzimanja</span><br>Nakon što se osobi obavi check-out ili je preuzmu, ostaje samo gumb za ponovni ispis, a check-in se ne može poništiti ni izbrisati. Poništavanje ili brisanje check-ina uklanja redak Check-in obavljen iz prisutnosti okupljanja. Time se zatvaraju i kartice praćenja koje je check-in pokrenuo."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">An app that asks for All</span><br>A real connection never asks for <b>All</b>. If the Allow screen says <b>All</b>, click <b>Deny</b>."
@@ -8197,8 +8197,8 @@ msgstr "Dodaje stranicu s crtama za rukom pisane bilješke."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Dodaje popis rođendana pri kraju, kalendarskim redom."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Dodaje popis aktivnih grupa, s nazivom i opisom svake."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Dodaje popis aktivnih grupa koje imaju označeno Prikaži u imeniku, s nazivom i opisom svake."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Dodaje popis dužnosti u crkvi, s osobama koje ih danas obnašaju."
@@ -12215,6 +12215,9 @@ msgstr "Zatvoreno"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "Zatvoreno dana"
+
+msgid "Closed when the check-in was undone."
+msgstr "Zatvoreno kad je check-in poništen."
 
 msgid "Closed when the person withdrew their reply."
 msgstr "Zatvoreno kada je osoba povukla svoj odgovor."
@@ -17376,11 +17379,11 @@ msgstr "Dopustite članovima da isprave vlastitu prisutnost na stranici Prisutno
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Dopušta da Imenik crkve navede članove ove grupe: ispod grupe kada su označene njegove opcije Popis grupa i Članovi grupe te ispod svakog člana kada je označena njegova opcija Nazivi grupa.\n"
-"Ostavite neoznačeno ako članovi grupe trebaju ostati privatni."
+"Dopušta da Imenik crkve prikaže ovu grupu i navede njezine članove kada su označene opcije imenika za grupe.\n"
+"Ostavite neoznačeno ako grupa treba ostati privatna."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -21122,8 +21125,8 @@ msgstr "Odaberite osobu za koju je ova potreba ili ostavite prazno za općenitu 
 msgid "Pick the colors of your website and member portal, then save. Each theme has a light and a dark page. Preview opens your home page in a theme before you save."
 msgstr "Odaberite boje svog web-mjesta i portala za članove, zatim spremite. Svaka tema ima svijetlu i tamnu stranicu. Pregled otvara vašu početnu stranicu u temi prije spremanja."
 
-msgid "Pick the free translations that your church reads, from the Free Use Bible API. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
-msgstr "Odaberite besplatne prijevode koje čita vaša crkva, s Free Use Bible API. Svaki preuzima svoj tekst prvi put kada ga netko pročita. Dodajte još prijevoda, ili prijevod za koji vaša crkva ima licencu, kasnije u Prijevodu Biblije."
+msgid "Pick the free translations that your church reads, from the Free Use Bible API. We recommend the KJV. Each one downloads its text the first time someone reads it. Add more, or a translation that your church has a license for, later in Bible Translation."
+msgstr "Odaberite besplatne prijevode koje čita vaša crkva, s Free Use Bible API. Preporučujemo KJV. Svaki preuzima svoj tekst prvi put kada ga netko pročita. Dodajte još prijevoda, ili prijevod za koji vaša crkva ima licencu, kasnije u Prijevodu Biblije."
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
@@ -22161,6 +22164,9 @@ msgstr "Tip primatelja"
 #. Email'
 msgid "Recipients"
 msgstr "Primatelji"
+
+msgid "Recommended"
+msgstr "Preporučeno"
 
 msgid "Recommended DocType Removed"
 msgstr "Preporučeni DocType uklonjen"
@@ -25468,8 +25474,8 @@ msgstr "Izvješće Učenje Biblije napamet (u bočnoj traci) navodi odlomke s os
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "Stranica Biblija prikazuje Bibliju poglavlje po poglavlje. Na vrhu stranice odaberite prijevod, knjigu i poglavlje te kliknite <b>Sljedeće</b> ili <b>Prethodno</b> za listanje. Svako poglavlje ima vlastitu adresu, pa ga možete označiti zabilješkom ili poslati poveznicu kolegi. Stranica Biblija na radnoj površini namijenjena je osoblju."
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "Čitač Biblije, bilteni i slajdovi propovijedi koriste ovaj prijevod osim ako odaberete drugi. Njegov se tekst preuzima sada."
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "Čitač Biblije, bilteni i slajdovi propovijedi koriste ovaj prijevod osim ako odaberete drugi."
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25491,6 +25497,10 @@ msgstr "Mjesto za check-in nikada ne prikazuje ovaj odjeljak."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "Imenik crkve je tiskana (ili PDF) knjiga vaše crkvene obitelji: svako kućanstvo s fotografijom, imenima, telefonskim brojevima, e-poštama i adresom te dodatnim stranicama kao što su rođendani, grupe i misionari. Izrađuju ga Osoblje crkve i Upravitelji crkve."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "Imenik crkve izostavlja svaku grupu koja nema označeno <b>Prikaži u imeniku</b>."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
@@ -25613,6 +25623,10 @@ msgstr "ID odgovora u drugoj aplikaciji, poput EvangelizeIT, koja je poslala ovu
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "Kartice Kandidati za neaktivnost i Posjetitelji prvi put u radnom prostoru Osobe broje osobe na tim popisima u vašoj crkvi."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) odmah je spremna. Njezin tekst dolazi uz Churchit, pa vaša stranica ne sprema kopiju. Ako na njoj kliknete <b>Ponovno preuzmi</b>, Churchit preuzima najnoviji tekst i čuva tu kopiju na vašoj stranici."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -26405,8 +26419,8 @@ msgid "The list already has every recommended DocType."
 msgstr "Popis već ima svaki preporučeni DocType."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates every 10 seconds, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
-msgstr "Popis s desne strane prikazuje sve kojima je obavljen check-in na okupljanje, najnovije prvo, s njihovom fotografijom. Ažurira se svakih 10 sekundi, pa vidite i check-inove s drugih mjesta. Upišite dio imena ili sigurnosni kod u <b>Filtriraj po imenu ili kodu</b> da pronađete osobu. Gumbi u svakom retku:"
+msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates by itself, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
+msgstr "Popis s desne strane prikazuje sve kojima je obavljen check-in na okupljanje, najnovije prvo, s njihovom fotografijom. Ažurira se sam, pa vidite i check-inove s drugih mjesta. Upišite dio imena ili sigurnosni kod u <b>Filtriraj po imenu ili kodu</b> da pronađete osobu. Gumbi u svakom retku:"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The list shows each card's status: <b>New</b> until Churchit finds or adds the person, <b>Processed</b>, or <b>Spam</b>. On a processed card, <b>Person</b> opens the person it was linked to or added, and Connections shows the follow-up cards it started. Church Manager and Church People Editor users can also enter a paper card in the desk, and Churchit handles it the same way."
@@ -28415,8 +28429,8 @@ msgstr "Uključiti Više crkava? Kada spremite, svaki postojeći zapis dobiva ma
 
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
-msgstr "Svaki podsjetnik uključite i njegove dane postavite ovdje, ne u Obavijestima. Spremanje ovdje zamjenjuje sve promjene podsjetnika napravljene u Obavijestima."
+msgid "Turn on each reminder and set its days here, not in Notifications."
+msgstr "Svaki podsjetnik uključite i njegove dane postavite ovdje, ne u Obavijestima."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."
@@ -29160,6 +29174,10 @@ msgstr "Nemamo je. Upišite svoju ovdje:"
 
 msgid "We have your registration. It is held for you until it is approved or paid."
 msgstr "Imamo vašu prijavu. Čuva se za vas dok se ne odobri ili plati."
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "We recommend the King James Version (KJV). The KJV and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "Preporučujemo King James Version (KJV). KJV i Berean Standard Bible (BSB) su na vrhu popisa, a KJV je već označen ako Churchit postavljate na engleskom."
 
 #, python-brace-format
 msgid "We text {0}."
