@@ -21,6 +21,7 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 	PASTORAL_CARE,
 	create_communication_purposes,
 )
+from churchit.cit_foundations.church_access import set_user_church
 from churchit.cit_people import people_provider as provider
 from churchit.cit_people.derived import BIRTH
 from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import CONNECTION_CARD
@@ -387,6 +388,16 @@ class TestChurchLookups(PeopleProviderTestCase):
 		self.assertIsNone(provider.get_leader_churches("Administrator"))
 		self.assertEqual(provider.get_member_church(self.leader), self.branch_a)
 		self.assertIsNone(provider.get_member_church("_test_provider_nobody@example.com"))
+
+	def test_a_login_without_a_person_belongs_to_its_own_church(self):
+		login = ensure_user("_test_provider_login@example.com", "Login")
+		set_user_church(login, self.branch_b)
+		self.addCleanup(frappe.set_user, "Administrator")
+
+		for asked_by in ("Administrator", "Guest", self.leader):
+			frappe.set_user(asked_by)
+			self.assertEqual(provider.get_member_church(login), self.branch_b)
+			self.assertIsNone(provider.get_member_church("Administrator"))
 
 	def test_one_church_means_every_church(self):
 		force_single_church()

@@ -192,12 +192,16 @@ def get_age_status(user: str) -> str | None:
 
 
 def get_member_church(user: str) -> str | None:
-	"""The church of the user's Person, else the user's own church, or None."""
-	return (
-		frappe.db.get_value("Cit Person", {"user": user}, "church")
-		or frappe.defaults.get_user_default("Cit Church", user)
-		or None
-	)
+	"""The church of the user's Person, else the default one of the user's Church permissions, or None.
+
+	frappe.defaults.get_user_default would read the permissions of the signed-in user instead.
+	"""
+	church = frappe.db.get_value("Cit Person", {"user": user}, "church")
+	if church:
+		return church
+
+	permissions = frappe.permissions.get_user_permissions(user).get("Cit Church", [])
+	return next((permission["doc"] for permission in permissions if permission["is_default"]), None)
 
 
 def get_leader_churches(user: str) -> list[str] | None:
