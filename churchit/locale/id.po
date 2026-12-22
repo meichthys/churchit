@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- Peristiwa <b>Meninggal Dunia</b> mencentang <b>Meninggal Dunia</b>, mengisi <b>Tanggal Meninggal</b>, mengubah Status menjadi Tidak Aktif dan, jika Alasan Tidak Aktif belum diisi, mengisi alasannya dengan Deceased. Pasangan orang itu menjadi Janda/Duda. Orang yang sudah meninggal dunia tidak dicantumkan di daftar dan kartu ulang tahun dan ulang tahun pernikahan, warta jemaat, Direktori Jemaat, Buku Alamat, Pos Check-in, dan Email Gereja."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Hasil <b>Tidak Lolos</b> membatalkan pemeriksaan berstatus Lolos milik orang itu yang jenisnya sama dari hari tersebut atau sebelumnya, meskipun belum kedaluwarsa. Agar orang itu kembali berstatus Lolos, catat pemeriksaan baru dengan tanggal <b>Selesai Pada</b> yang lebih baru."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- Peristiwa <b>Pernikahan</b> mengisi <b>Ulang Tahun Pernikahan</b> dan <b>Lama Menikah (Tahun)</b>, jadi Anda tidak mengetiknya. Saat Anda mengatur seseorang menjadi Menikah atau memberinya pasangan baru, Churchit menambahkan peristiwa Pernikahan tanpa tanggal: isi tanggalnya di sana. Centang <b>Tanpa Tahun</b> pada baris Pernikahan bila Anda hanya tahu bulan dan harinya. Buka baris itu untuk melihat <b>Pasangan</b>, yaitu orang yang dinikahi, yang diisi Churchit saat pasangan itu ditautkan."
 
@@ -1700,6 +1704,10 @@ msgstr "- Churchit membandingkan setiap orang baru dengan orang yang sudah ada d
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit menghitung periode berikutnya dari pengeluaran terbaru yang dibuatnya untuk misionaris itu. Jika Anda menghapus draf terbaru, Churchit membuat draf itu lagi keesokan harinya. Untuk melewati satu pembayaran, biarkan drafnya tidak dikirim."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit tidak mengeluarkan orang itu dari tim, kelompok, dan kegiatan yang sudah diikutinya, jadi lakukan itu sendiri."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."

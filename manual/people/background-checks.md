@@ -16,6 +16,10 @@ A Background Check records a screening that someone has had, so leaders know who
 
 - A ministry team position or a group can require certain check types and block people who don't have them (see the [Ministries manual](../ministries/README.md) and [Groups](group.md)). Any current cleared check of the right type is accepted.
 
+- A **Not Cleared** result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later **Completed On** date.
+
+- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself.
+
 - The **Checks Expiring** list (in the Care folder) shows the cleared checks that will expire in the next 30 days. The shipped **Background Check Expiring** notification can email the care team 30 days before (see [Notifications](../communications/notifications.md) in the Communications manual).
 
 :::note[Example]

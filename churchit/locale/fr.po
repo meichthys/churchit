@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- Un événement <b>Décès</b> coche <b>Décédé</b>, remplit <b>Date de décès</b>, règle le statut sur Inactif et, si aucune raison d'inactivité n'est définie, règle la raison sur Décédé. Le conjoint de la personne devient Veuf. Les personnes décédées sont exclues des listes et des cartes d'anniversaire et d'anniversaire de mariage, du bulletin, de l'annuaire de l'église, du répertoire, du poste de pointage et des courriels de l'église."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Un résultat <b>Défavorable</b> annule les vérifications favorables du même type que la personne a obtenues ce jour-là ou avant, même si elles n'ont pas expiré. Pour que la personne soit de nouveau admise, enregistrez une nouvelle vérification avec une date <b>Terminé le</b> postérieure."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- Un événement <b>Mariage</b> remplit <b>Anniversaire de mariage</b> et <b>Années de mariage</b>, donc vous ne les saisissez pas. Quand vous définissez une personne comme Mariée ou lui donnez un nouveau conjoint, Churchit ajoute un événement Mariage sans date : remplissez sa date là. Cochez <b>Sans année</b> sur la ligne Mariage quand vous connaissez seulement le mois et le jour. Ouvrez la ligne pour voir <b>Conjoint</b>, la personne épousée, que Churchit remplit quand le couple est lié."
 
@@ -1700,6 +1704,10 @@ msgstr "- Churchit compare chaque nouvelle personne avec les personnes déjà pr
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit compte la période suivante à partir de la dépense la plus récente qu'il a créée pour le missionnaire. Si vous supprimez le brouillon le plus récent, il recrée ce brouillon le lendemain. Pour sauter un paiement, laissez son brouillon non validé."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit ne retire pas la personne des équipes, des groupes et des rencontres où elle figure déjà ; faites-le donc vous-même."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."

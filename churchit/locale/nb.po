@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- En <b>Død</b>-hendelse krysser av for <b>Død</b>, fyller ut <b>Dødsdato</b>, setter Status til Inaktiv og, hvis ingen årsak til inaktivitet er satt, setter årsaken til Død. Ektefellen til personen blir enke/enkemann. Personer som er døde, utelates fra bursdags- og bryllupsdagslistene og kortene, menighetsbladet, menighetskatalogen, Rolodex, innsjekkingsstasjonen og menighetens e-poster."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Resultatet <b>Ikke bestått</b> opphever personens beståtte sjekker av samme type fra den dagen eller tidligere, selv om de ikke er utløpt. For å godkjenne personen igjen må du registrere en ny sjekk med en senere dato i <b>Fullført den</b>."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- En <b>Bryllup</b>-hendelse fyller ut <b>Bryllupsdag</b> og <b>Antall år gift</b>, så du slipper å skrive dem. Når du setter en person til Gift eller gir dem en ny ektefelle, legger Churchit til en Bryllup-hendelse uten dato: fyll ut datoen der. Kryss av for <b>Uten år</b> på Bryllup-raden når du bare kjenner måneden og dagen. Åpne raden for å se <b>Ektefelle</b>, personen de giftet seg med, som Churchit fyller ut når paret er koblet sammen."
 
@@ -1700,6 +1704,10 @@ msgstr "- Churchit sammenligner hver nye person med personene som allerede finne
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit regner ut neste periode fra den nyeste utgiften den har laget for misjonæren. Hvis du sletter det nyeste utkastet, lager den det utkastet på nytt dagen etter. For å hoppe over én betaling lar du utkastet stå uregistrert."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit fjerner ikke personen fra teamene, gruppene og arrangementene vedkommende allerede er med i, så det må du gjøre selv."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."

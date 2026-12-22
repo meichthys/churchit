@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- Một dấu mốc <b>Qua đời</b> đánh dấu <b>Đã qua đời</b>, điền <b>Ngày qua đời</b>, đặt Trạng thái thành Không hoạt động và, nếu chưa có Lý do ngưng hoạt động, đặt lý do thành Đã qua đời. Vợ hoặc chồng của người đó thành Góa. Người đã qua đời không có trong danh sách và thẻ sinh nhật và ngày kỷ niệm, bản tin, danh bạ Hội Thánh, Rolodex, Trạm check-in và Email Hội Thánh."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Một kết quả <b>Không đạt</b> sẽ hủy các kết quả kiểm tra Đạt cùng loại của người đó từ ngày đó trở về trước, kể cả khi chúng chưa hết hạn. Để người đó đạt trở lại, hãy ghi một lần kiểm tra mới với ngày <b>Hoàn thành vào</b> muộn hơn."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- Một dấu mốc <b>Hôn lễ</b> điền <b>Ngày kỷ niệm</b> và <b>Số năm kết hôn</b>, nên bạn không cần gõ. Khi bạn đặt một người là Đã kết hôn hoặc cho họ một vợ hoặc chồng mới, Churchit thêm một dấu mốc Hôn lễ không có ngày: hãy điền ngày vào đó. Đánh dấu <b>Không có năm</b> trên hàng Hôn lễ khi bạn chỉ biết tháng và ngày. Mở hàng để xem <b>Vợ hoặc chồng</b>, người họ đã kết hôn, mục mà Churchit điền khi hai người được liên kết."
 
@@ -1700,6 +1704,10 @@ msgstr "- Churchit so sánh mỗi người mới với những người đã có
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit tính kỳ tiếp theo từ chi phí mới nhất mà nó đã tạo cho giáo sĩ. Nếu bạn xóa bản nháp mới nhất, nó sẽ tạo lại bản nháp đó vào ngày hôm sau. Để bỏ qua một lần thanh toán, hãy để bản nháp của nó chưa gửi."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit không đưa người đó ra khỏi các đội, nhóm và buổi nhóm mà họ đang tham gia, vì vậy bạn hãy tự làm việc đó."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."

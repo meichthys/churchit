@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- <b>사망</b> 기록은 <b>별세</b>를 체크하고, <b>별세일</b>을 채우고, 상태를 비활성으로 바꾸며, 비활성 사유가 없으면 사유를 별세로 설정합니다. 그 사람의 배우자는 결혼 여부가 사별로 바뀝니다. 별세한 사람은 생일 및 결혼기념일 목록과 카드, 주보, 교회 요람, 카드 주소록, 체크인 스테이션, 교회 이메일에서 제외됩니다."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- <b>미통과</b> 결과가 나오면 그 사람의 같은 유형의 통과 조회 중 그날이나 그 이전에 완료된 것은 만료되지 않았더라도 모두 취소됩니다. 그 사람을 다시 통과 처리하려면 <b>완료일</b>이 더 늦은 새 조회를 기록하십시오."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- <b>결혼식</b> 기록은 <b>결혼기념일</b>과 <b>결혼 햇수</b>를 채우므로 직접 입력하지 않습니다. 교인을 기혼으로 설정하거나 새 배우자를 지정하면 Churchit이 날짜 없는 결혼식 기록을 추가합니다. 그곳에서 날짜를 채우십시오. 월과 일만 알면 결혼식 행에서 <b>연도 없음</b>을 선택하십시오. 행을 열면 결혼한 상대인 <b>배우자</b>를 볼 수 있으며, 부부가 연결되면 Churchit이 이를 채웁니다."
 
@@ -1700,6 +1704,10 @@ msgstr "- Churchit은 새로 들어온 사람을 이미 있는 사람과 비교�
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit은 선교사를 위해 만든 가장 최근 지출을 기준으로 다음 주기를 계산합니다. 가장 최근 초안을 삭제하면 다음 날 그 초안을 다시 만듭니다. 한 번의 지급을 건너뛰려면 그 초안을 제출하지 않은 채로 두십시오."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit은 그 사람이 이미 속해 있는 팀, 그룹, 행사에서 그 사람을 빼지 않으므로 직접 빼야 합니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."

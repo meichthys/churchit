@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- Dogodek <b>Smrt</b> označi <b>Umrl</b>, izpolni <b>Datum smrti</b>, nastavi Status na Neaktivno in, če Razlog neaktivnosti ni nastavljen, razlog na Umrl. Zakonec osebe postane Vdovec. Osebe, ki so umrle, so izpuščene s seznamov in kartic rojstnih dni in obletnic, iz biltena, imenika cerkve, Rolodexa, mesta za check-in in e-pošte cerkve."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Izid <b>Ne ustreza</b> razveljavi preverjanja te osebe z ustreznim izidom, ki so iste vrste in so bila dokončana tega dne ali prej, tudi če še niso potekla. Da bo oseba znova ustrezala, vnesite novo preverjanje s poznejšim datumom v polju <b>Dokončano dne</b>."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- Dogodek <b>Poroka</b> izpolni <b>Obletnica</b> in <b>Let v zakonu</b>, tako da ju ni treba vpisati. Ko osebo nastavite na Poročen ali ji dodate novega zakonca, Churchit doda dogodek Poroka brez datuma: tam vpišite datum. Označite <b>Brez leta</b> v vrstici Poroka, ko poznate samo mesec in dan. Odprite vrstico, da vidite <b>Zakonec</b>, osebo, s katero se je poročila, kar Churchit izpolni, ko je par povezan."
 
@@ -1700,6 +1704,10 @@ msgstr "- Churchit primerja vsako novo osebo z osebami, ki so že tam, in doda M
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit šteje naslednje obdobje od najnovejšega stroška, ki ga je naredil za misijonarja. Če izbrišete najnovejši osnutek, ga naredi znova naslednji dan. Če želite preskočiti eno plačilo, njegov osnutek pustite neoddan."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit osebe ne odstrani iz ekip, skupin in srečanj, v katere je že vključena, zato to naredite sami."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."

@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- Um evento de <b>Falecimento</b> marca <b>Falecido</b>, preenche a <b>Data de falecimento</b>, define o Estado como Inativo e, se não houver Motivo de inatividade, define o motivo como Falecido. O cônjuge da pessoa passa a Viúvo. As pessoas que faleceram ficam de fora das listas e fichas de aniversariantes e de aniversários de casamento, do boletim, do Diretório da igreja, do Ficheiro de cartões, do Posto de check-in e dos E-mails da igreja."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- Um resultado <b>Não apto</b> anula as verificações aptas do mesmo tipo que a pessoa tenha desse dia ou de dias anteriores, mesmo que não tenham expirado. Para que a pessoa volte a ficar apta, registe uma nova verificação com uma data <b>Concluído em</b> posterior."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- Um evento de <b>Casamento</b> preenche o <b>Aniversário de casamento</b> e os <b>Anos de casamento</b>, por isso não os escreve. Quando define uma pessoa como Casada ou lhe dá um novo cônjuge, o Churchit adiciona um evento de Casamento sem data: preencha aí a data. Marque <b>Sem ano</b> na linha de Casamento quando só conhece o mês e o dia. Abra a linha para ver o <b>Cônjuge</b>, a pessoa com quem casou, que o Churchit preenche quando o casal está ligado."
 
@@ -1700,6 +1704,10 @@ msgstr "- O Churchit compara cada nova pessoa com as pessoas que já lá estão 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- O Churchit conta o período seguinte a partir da despesa mais recente que criou para o missionário. Se eliminar o rascunho mais recente, cria esse rascunho de novo no dia seguinte. Para saltar um pagamento, deixe o respetivo rascunho por submeter."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- O Churchit não retira a pessoa das equipas, dos grupos e dos eventos em que já está, por isso tem de o fazer manualmente."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."

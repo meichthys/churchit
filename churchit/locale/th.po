@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- หมุดหมายแบบ <b>การเสียชีวิต</b> ทำเครื่องหมาย <b>เสียชีวิตแล้ว</b> กรอก <b>วันที่เสียชีวิต</b> ตั้งสถานะเป็นไม่ใช้งาน และถ้ายังไม่ได้ตั้งเหตุผลที่ไม่ได้ร่วมแล้ว จะตั้งเหตุผลเป็นเสียชีวิตแล้ว คู่สมรสของบุคคลนั้นจะเป็นหม้าย บุคคลที่เสียชีวิตแล้วจะไม่แสดงในรายชื่อและการ์ดวันเกิดและวันครบรอบแต่งงาน สูจิบัตร ทำเนียบคริสตจักร Rolodex จุดเช็กอิน และอีเมลคริสตจักร"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- ผล <b>ไม่ผ่าน</b> จะยกเลิกการตรวจสอบที่ผ่านของบุคคลนั้นในประเภทเดียวกัน ซึ่งเสร็จสิ้นในวันนั้นหรือก่อนหน้า แม้ยังไม่หมดอายุก็ตาม หากต้องการให้บุคคลนั้นผ่านอีกครั้ง ให้บันทึกการตรวจสอบใหม่ที่มีวันที่ <b>เสร็จสิ้นเมื่อ</b> หลังจากนั้น"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- หมุดหมายแบบ <b>งานแต่งงาน</b> กรอก <b>วันครบรอบแต่งงาน</b> และ <b>จำนวนปีที่สมรส</b> คุณจึงไม่ต้องพิมพ์ เมื่อคุณตั้งบุคคลเป็นสมรสหรือให้คู่สมรสใหม่ Churchit จะเพิ่มหมุดหมายงานแต่งงานที่ไม่มีวันที่ ให้กรอกวันที่ที่นั่น ทำเครื่องหมาย <b>ไม่มีปี</b> ที่แถวงานแต่งงานเมื่อคุณทราบเพียงเดือนและวัน เปิดแถวเพื่อดู <b>คู่สมรส</b> คือบุคคลที่เขาแต่งงานด้วย ซึ่ง Churchit กรอกให้เมื่อเชื่อมคู่สมรสเข้าด้วยกัน"
 
@@ -1700,6 +1704,10 @@ msgstr "- Churchit เปรียบเทียบบุคคลใหม่�
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit นับรอบถัดไปจากค่าใช้จ่ายล่าสุดที่สร้างไว้ให้มิชชันนารี ถ้าคุณลบฉบับร่างล่าสุด ระบบจะสร้างฉบับร่างนั้นใหม่ในวันถัดไป หากต้องการข้ามการจ่ายหนึ่งครั้ง ให้ปล่อยฉบับร่างของรอบนั้นไว้โดยไม่ส่ง"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit จะไม่นำบุคคลนั้นออกจากทีม กลุ่ม และกิจกรรมที่บุคคลนั้นอยู่แล้ว คุณจึงต้องนำออกเอง"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."

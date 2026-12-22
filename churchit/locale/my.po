@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- <b>ကွယ်လွန်ခြင်း</b> ဖြစ်စဉ်က <b>ကွယ်လွန်သူ</b> ကို အမှန်ခြစ်၊ <b>ကွယ်လွန်သည့်ရက်</b> ကို ဖြည့်၊ အခြေအနေကို မလှုပ်ရှား သို့ ပြောင်းပြီး မလှုပ်ရှားရသည့် အကြောင်းရင်း မသတ်မှတ်ထားလျှင် အကြောင်းရင်းကို ကွယ်လွန်သူ ဟု သတ်မှတ်သည်။ ပုဂ္ဂိုလ်၏ အိမ်ထောင်ဖက်သည် မုဆိုးမ/မုဆိုးဖို ဖြစ်လာသည်။ ကွယ်လွန်သူများကို မွေးနေ့နှင့် နှစ်ပတ်လည်နေ့ စာရင်းများနှင့် ကတ်များ၊ သတင်းလွှာ၊ အသင်းတော် လမ်းညွှန်၊ Rolodex၊ ချက်အင် စခန်းနှင့် အသင်းတော် အီးမေးလ်များမှ ချန်လှပ်ထားသည်။"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- <b>စစ်ဆေးမှု မအောင်ပါ</b> ဟူသော ရလဒ်သည် ထိုပုဂ္ဂိုလ်၏ အမျိုးအစားတူ အောင်ပြီးသား စစ်ဆေးမှုများအနက် ထိုနေ့ သို့မဟုတ် ထိုနေ့မတိုင်မီက ပြီးဆုံးခဲ့သည်များကို သက်တမ်းမကုန်သေးလျှင်ပင် ပယ်ဖျက်သည်။ ထိုပုဂ္ဂိုလ်ကို ပြန်လည် အောင်စေရန် <b>ပြီးဆုံးသည့် ရက်</b> ပိုနောက်ကျသော စစ်ဆေးမှုအသစ်ကို မှတ်တမ်းတင်ပါ။"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- <b>မင်္ဂလာဆောင်</b> ဖြစ်စဉ်က <b>နှစ်ပတ်လည်နေ့</b> နှင့် <b>အိမ်ထောင်သက်</b> ကို ဖြည့်ပေးသောကြောင့် သင် ရိုက်ရန် မလိုပါ။ ပုဂ္ဂိုလ်ကို အိမ်ထောင်ကျ ဟု သတ်မှတ်သည့်အခါ သို့မဟုတ် အိမ်ထောင်ဖက်သစ် ပေးသည့်အခါ Churchit က ရက်စွဲမပါသော မင်္ဂလာဆောင် ဖြစ်စဉ်တစ်ခု ထည့်ပေးသည်၊ ထိုနေရာတွင် ရက်စွဲကို ဖြည့်ပါ။ လနှင့် ရက်ကိုသာ သိလျှင် မင်္ဂလာဆောင် အတန်းပေါ်တွင် <b>နှစ်မပါ</b> ကို အမှန်ခြစ်ပါ။ အတန်းကို ဖွင့်၍ <b>အိမ်ထောင်ဖက်</b> ကို ကြည့်ပါ၊ ၎င်းမှာ ထိမ်းမြားသူ ဖြစ်ပြီး ဇနီးမောင်နှံကို ချိတ်ဆက်သောအခါ Churchit က ဖြည့်ပေးသည်။"
 
@@ -1700,6 +1704,10 @@ msgstr "- Churchit က လူအသစ်တိုင်းကို ရှိ�
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit သည် သာသနာပြုအတွက် ၎င်းပြုလုပ်ခဲ့သော အသစ်ဆုံး အသုံးစရိတ်မှ နောက်ကာလကို တွက်ပါသည်။ အသစ်ဆုံး မူကြမ်းကို ဖျက်လျှင် နောက်တစ်နေ့တွင် ထိုမူကြမ်းကို ပြန်ပြုလုပ်ပေးပါသည်။ ငွေပေးချေမှုတစ်ခုကို ကျော်လိုလျှင် ၎င်း၏ မူကြမ်းကို မတင်သွင်းဘဲ ထားပါ။"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit သည် ထိုပုဂ္ဂိုလ် ပါဝင်ပြီးသား အဖွဲ့များ၊ အုပ်စုများနှင့် စုဝေးပွဲများမှ ၎င်းကို မဖယ်ရှားပေးသဖြင့် သင်ကိုယ်တိုင် ဖယ်ရှားပါ။"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."

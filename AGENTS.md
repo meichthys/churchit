@@ -2726,7 +2726,8 @@ the Ministry Team Replacement Email Template. Keep the names and arguments of `a
 ## Care and child safety
 
 `cit_background_check.is_cleared(person, on_date, check_types)` is the one rule for "cleared to serve":
-code that decides who may serve calls it. `CitPerson.background_check_status` and the Person form's
+code that decides who may serve calls it. A Not Cleared result cancels the cleared checks of its type
+completed on or before its day. `CitPerson.background_check_status` and the Person form's
 indicator show only the latest check, so do not filter on them to find who may serve. A Care
 Request's caregiver gets the request through `assign_to`, which shares it only when the session user
 has the share right. So `CitCareRequest.assign` shares it first, with `ignore_share_permission`.

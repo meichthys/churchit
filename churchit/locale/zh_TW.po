@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- <b>過世</b>事件會勾選<b>已過世</b>、填入<b>過世日期</b>、將狀態設為不活躍，若未設定不活躍原因，則將原因設為已過世。此人的配偶會變為喪偶。已過世的人不會出現在生日和結婚紀念日的名單與卡片、週報、教會通訊錄、名片簿、報到站和教會郵件中。"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- <b>未通過</b>的結果會取消此人在當天或之前完成的同類型已通過查核，即使尚未到期也一樣。若要讓此人重新通過，請登錄一筆<b>完成日期</b>較晚的新查核。"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- <b>婚禮</b>事件會填入<b>結婚紀念日</b>和<b>結婚年數</b>，所以您不必自己輸入。當您將某人設為已婚或指定新配偶時，Churchit 會新增一個沒有日期的婚禮事件：請在該處填入日期。若只知道月和日，請在婚禮列勾選<b>無年份</b>。開啟該列可以看到<b>配偶</b>，也就是他們結婚的對象，兩人連結後 Churchit 會自動填入。"
 
@@ -1700,6 +1704,10 @@ msgstr "- Churchit 會將每位新人員與已有的人員比對，並新增疑�
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit 會從為這位宣教士建立的最新一筆支出開始，計算下一個週期。如果您刪除最新的草稿，隔天會再次建立該草稿。若要略過某一次付款，請不要送出該草稿。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit 不會將此人從已加入的團隊、小組和聚會中移除，因此請您自行移除。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."

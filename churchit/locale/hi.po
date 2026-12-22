@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- <b>मृत्यु</b> घटना <b>मृतक</b> पर टिक करती है, <b>मृत्यु की तारीख</b> भरती है, स्थिति को निष्क्रिय करती है और, यदि निष्क्रियता का कोई कारण तय नहीं है, तो कारण को मृत्यु पर तय करती है। व्यक्ति का जीवनसाथी विधवा/विधुर हो जाता है। जिन लोगों का देहांत हो चुका है वे जन्मदिन और वर्षगाँठ की सूचियों और कार्डों, बुलेटिन, चर्च निर्देशिका, रोलोडेक्स, चेक-इन स्टेशन और चर्च ईमेल से बाहर रहते हैं।"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- <b>अनुत्तीर्ण</b> परिणाम उस व्यक्ति की उसी प्रकार की उन उत्तीर्ण जाँचों को रद्द कर देता है जो उस दिन या उससे पहले की हैं, चाहे वे अभी समाप्त न हुई हों। उस व्यक्ति को फिर से उत्तीर्ण करने के लिए बाद की <b>पूरा होने की तारीख</b> वाली नई जाँच दर्ज करें।"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- <b>विवाह</b> घटना <b>वर्षगाँठ</b> और <b>विवाह के वर्ष</b> भरती है, इसलिए आपको उन्हें लिखना नहीं पड़ता। जब आप किसी व्यक्ति को विवाहित करते हैं या उसे नया जीवनसाथी देते हैं, तो Churchit बिना तारीख की विवाह घटना जोड़ता है: उसकी तारीख वहीं भरें। जब आपको केवल महीना और दिन पता हो, तो विवाह पंक्ति पर <b>कोई वर्ष नहीं</b> पर टिक करें। पंक्ति खोलकर <b>जीवनसाथी</b> देखें, यानी जिस व्यक्ति से उन्होंने विवाह किया, जिसे Churchit तब भरता है जब जोड़ा जुड़ा होता है।"
 
@@ -1700,6 +1704,10 @@ msgstr "- Churchit हर नए व्यक्ति की तुलना �
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit अगली अवधि की गिनती उस सबसे नए व्यय से करता है जो उसने मिशनरी के लिए बनाया। अगर आप सबसे नया मसौदा हटा दें, तो वह अगले दिन वही मसौदा फिर बना देता है। किसी एक भुगतान को छोड़ने के लिए उसके मसौदे को जमा किए बिना छोड़ दें।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit उस व्यक्ति को उन टीमों, समूहों और कार्यक्रमों से नहीं हटाता जिनमें वह पहले से है, इसलिए यह काम आप खुद करें।"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."

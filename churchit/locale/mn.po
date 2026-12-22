@@ -1458,6 +1458,10 @@ msgid "- A <b>Death</b> event ticks <b>Deceased</b>, fills in <b>Deceased Date</
 msgstr "- <b>Нас барсан</b> үйл явдал <b>Нас барсан</b>-ыг чагтлаж, <b>Нас барсан огноо</b>-г бөглөж, Статусыг Идэвхгүй болгож, Идэвхгүй болсон шалтгаан тохируулаагүй бол шалтгааныг Нас барсан болгоно. Хүний хань Бэлэвсэн болно. Нас барсан хүмүүс төрсөн өдөр, ойн баярын жагсаалт ба картууд, мэдээллийн хуудас, Чуулганы лавлах, Rolodex, Ирц бүртгэлийн цэг болон Чуулганы имэйлүүдээс хасагдана."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "- A <b>Not Cleared</b> result cancels the person's cleared checks of the same type from that day or earlier, even if they haven't expired. To clear the person again, record a new check with a later <b>Completed On</b> date."
+msgstr "- <b>Тэнцээгүй</b> үр дүн нь тухайн хүний ижил төрлийн, тэр өдөр эсвэл түүнээс өмнө дууссан тэнцсэн шалгалтуудыг хугацаа нь дуусаагүй байсан ч хүчингүй болгоно. Тэр хүнийг дахин тэнцүүлэхийн тулд <b>Дууссан огноо</b> нь түүнээс хойших өдөр байх шинэ шалгалт бүртгэнэ үү."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "- A <b>Wedding</b> event fills in <b>Anniversary</b> and <b>Years Married</b>, so you don't type them. When you set a person to Married or give them a new spouse, Churchit adds a Wedding event without a date for you to fill in. Tick <b>No Year</b> on the Wedding row if you know only the month and day. Open the row to see <b>Spouse</b>, the person they married, which Churchit fills in when the couple is linked."
 msgstr "- <b>Хурим</b> үйл явдал <b>Ойн баяр</b> болон <b>Гэрлэсэн жил</b>-ийг бөглөдөг тул та тэдгээрийг бичихгүй. Та хүнийг Гэрлэсэн болгох эсвэл шинэ хань өгөхөд Churchit огноогүй Хурим үйл явдал нэмнэ: огноог нь тэнд бөглөнө үү. Зөвхөн сар, өдрийг мэддэг бол Хурим мөр дээр <b>Жилгүй</b>-г чагтална. Мөрийг нээвэл тэдний гэрлэсэн хүн болох <b>Хань</b>-г харна, хосыг холбоход Churchit үүнийг бөглөнө."
 
@@ -1700,6 +1704,10 @@ msgstr "- Churchit шинэ хүн бүрийг аль хэдийн байгаа
 #. Paragraph text in the Manual: Missions Workspace
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit дараагийн хугацааг миссионерт үүсгэсэн хамгийн сүүлийн зардлаас тоолно. Хамгийн сүүлийн ноорогийг устгавал дараа өдөр нь тэр ноорогийг дахин үүсгэнэ. Нэг төлбөрийг алгасахын тулд ноорогийг нь илгээлгүй үлдээнэ үү."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
+msgstr "- Churchit тухайн хүнийг аль хэдийн орсон баг, бүлэг, арга хэмжээнүүдээс нь хасдаггүй тул үүнийг та өөрөө хийнэ үү."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the <b>Expense Pending Approval</b> notification (see <a href=\"/desk/manual%3A-communications\">Notifications</a> in the Communications manual)."
