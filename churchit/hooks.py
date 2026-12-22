@@ -606,6 +606,8 @@ doc_events = {
 	"Cit Missionary": {"on_update": _live_website_hook, "on_trash": _live_website_hook},
 	# A changed color of the website's theme reaches pages that Frappe keeps in its page cache.
 	"Color": {"on_update": "churchit.cit_website.palette.clear_pages_on_color_change"},
+	# The cached /manifest.json names the app after the church.
+	"Cit Church": {"on_update": "churchit.cit_website.pwa.clear_manifest"},
 }
 
 # Desk: whether multi-church is on and whether the user may include branches, and the tags

@@ -618,7 +618,10 @@ mode and while a members-only Web Page exists, because the menu then differs per
 `/api/` requests, which read no page cache. It also skips the file routes in `pages.FILE_ROUTES`
 (sw.js, manifest.json and the like), which are the same for every visitor or set `no_cache`
 themselves; `update_website_context` and `MembersOnlyPage` skip them too. Do not remove that without
-replacing it.
+replacing it. `/manifest.json` uses the page cache unless multi-church is on (it then names the
+visitor's church); `pwa.clear_manifest` (Church `on_update`) and the theme and color saves clear it.
+Desk requests return early from `before_request` and `update_website_context`, because desk.html
+renders none of the website context.
 
 Some portal surfaces read past document permissions by design and apply the member's church by
 hand: the community prayer request list (`get_community_filters`), the Join a public group picker
@@ -2067,7 +2070,8 @@ only churchit's doctypes, so it does not check Address.
 
 `cit_people/address_states.py` owns Address `state`. The Property Setter makes it an Autocomplete
 that keeps any text (ERPNext shares Address). For a country in `STATE_COUNTRIES` (US, CA, AU),
-`public/js/address.js` suggests its ISO 3166-2 states from pycountry, and the Address `validate` hook
+`public/js/address.js` suggests its ISO 3166-2 states from the static map in `address_states.py` (a
+test compares it with pycountry, so the process does not load pycountry's subdivisions), and the Address `validate` hook
 stores a changed state, typed as a code or a name, by its full name and refuses one the country lacks.
 Compare a state through `get_full_state`, never as raw text: ERPNext's Tax Rule matches it exactly.
 
