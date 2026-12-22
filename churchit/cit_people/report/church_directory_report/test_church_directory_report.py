@@ -386,12 +386,15 @@ class TestChurchDirectoryReport(FrappeTestCase):
 		)
 
 	def test_groups_are_listed_only_when_ticked(self):
-		make_group("_Test Directory Choir", description="_Test sings on Sundays")
+		make_group("_Test Directory Choir", description="_Test sings on Sundays", show_in_directory=1)
+		make_group("_Test Directory Private", description="_Test meets in private")
 
 		self.assertNotIn("_Test Directory Choir", self.render())
 		html = self.render(show_groups="1")
 		self.assertIn('<div class="group-name">_Test Directory Choir</div>', html)
 		self.assertIn('<div class="group-description">_Test sings on Sundays</div>', html)
+		self.assertNotIn("_Test Directory Private", html, "a group not shown in the directory stays private")
+		self.assertNotIn("_Test meets in private", html)
 
 	def test_groups_list_members_and_roles_only_when_shown_in_the_directory(self):
 		ensure("Cit Group Role", {"role": "Leader"})
@@ -415,6 +418,7 @@ class TestChurchDirectoryReport(FrappeTestCase):
 		self.assertIn(member.format("_Test Lead Choir"), html)
 		self.assertNotIn(member.format("_Test Shy Choir"), html)
 		self.assertNotIn(member.format("_Test Drummer Band"), html)
+		self.assertNotIn("_Test Directory Band", html)
 		self.assertNotIn(role, html)
 		self.assertIn(role, self.render(show_groups="1", show_group_members="1", show_group_roles="1"))
 
@@ -457,7 +461,7 @@ class TestChurchDirectoryReport(FrappeTestCase):
 
 	def test_inactive_groups_are_left_out(self):
 		ensure("Cit Group Status", {"status": "Inactive"})
-		make_group("_Test Directory Disbanded", status="Inactive")
+		make_group("_Test Directory Disbanded", show_in_directory=1, status="Inactive")
 
 		self.assertNotIn("_Test Directory Disbanded", self.render(show_groups="1"))
 

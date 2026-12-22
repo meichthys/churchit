@@ -13,9 +13,9 @@ import frappe
 
 from churchit.ai.switch import SETTINGS
 
-# Care, counseling, private notes, prayer, giving, background checks, who may or may not pick up a
-# child, alms, member transfers, meeting minutes and connection cards with their photos (a family card
-# holds children's names). Never Person or Church Email.
+# Care, counseling, church discipline, private notes, prayer, giving, background checks, who may or may
+# not pick up a child, alms, member transfers, meeting minutes and connection cards with their photos (a
+# family card holds children's names). Never Person or Church Email.
 RECOMMENDED = (
 	"Cit Alms Request",
 	"Cit Authorized Pickup",
@@ -26,6 +26,7 @@ RECOMMENDED = (
 	"Cit Connection Card",
 	"Cit Connection Card Photo",
 	"Cit Counseling Case",
+	"Cit Discipline Case",
 	"Cit Giving Import",
 	"Cit Giving Statement",
 	"Cit Meeting Minutes",

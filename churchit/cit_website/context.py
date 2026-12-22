@@ -29,6 +29,8 @@ from churchit.www.podcast import get_feed_url
 PORTAL_URL = "/portal"
 # The www page that holds the member app at /portal and every path under it.
 MEMBER_APP_PAGE = "member_portal"
+# The desk's page at /desk and every path under it. It renders none of the website context.
+DESK_PAGE = "desk"
 # The pages that draw a Leaflet map.
 MAP_PAGES = ("missions", "find-a-group", "calendar")
 FONTS_LINK = '<link rel="stylesheet" href="/assets/churchit/css/fonts.css">'
@@ -39,6 +41,8 @@ THEME_MODE_SCRIPT = (
 
 def update_website_context(context):
 	path = context.get("path")
+	if path == DESK_PAGE:
+		return
 	if is_file_route(path):
 		# A file such as /sw.js has no menu, head or footer; the sitemap still drops hidden links.
 		if path == "sitemap.xml":
@@ -76,10 +80,16 @@ def before_request():
 	own church, and their menu links the members-only pages, so serving them the
 	cached guest copy (or caching theirs for guests) would show the wrong church
 	or links. An API call reads no page cache, and a file such as /sw.js is the same for every
-	visitor or keeps itself out of the cache, so both skip the check.
+	visitor or keeps itself out of the cache, so both skip the check. So does the desk, which Frappe
+	keeps out of the cache.
 	"""
 	path = frappe.request.path
-	if frappe.session.user == "Guest" or path.startswith("/api/") or is_file_route(path):
+	if (
+		frappe.session.user == "Guest"
+		or path.startswith("/api/")
+		or is_file_route(path)
+		or path.strip("/").split("/")[0] == DESK_PAGE
+	):
 		return
 	if is_multi_church() or get_members_only_routes() or not is_public_website_on():
 		frappe.local.no_cache = 1

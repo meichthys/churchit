@@ -22,7 +22,10 @@ from frappe.utils import add_days, background_jobs, get_first_day_of_week, getda
 from churchit.cit_finances.doctype.cit_giving_statement.cit_giving_statement import generate_statements
 from churchit.cit_people import household
 from churchit.cit_people.dashboard_chart_source.life_events import life_events
-from churchit.cit_people.membership import INACTIVE
+from churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case import REMOVED_FROM_MEMBERSHIP
+from churchit.cit_people.doctype.cit_inactive_reason.cit_inactive_reason import REMOVED
+from churchit.cit_people.member_access import is_portal_member
+from churchit.cit_people.membership import CONTACT, INACTIVE
 from churchit.cit_people.report.person_anniversaries_this_month import (
 	person_anniversaries_this_month as anniversaries_this_month,
 )
@@ -167,6 +170,10 @@ class TestSampleDataLoader(FrappeTestCase):
 		# A new site has no translation until the setup wizard adds the ones the church picks.
 		translation = make_translation(cls, "_TSD", [("JHN", 3, 16, "For God so loved the world.")])
 		frappe.db.set_value("Cit Church", ensure_root_church(), "default_bible_translation", translation)
+		# A test site may still hold the earlier sample data, which the load refuses.
+		cls.jobs = QueuedJobs.start(cls)
+		sample_data.delete_sample_data()
+		cls.jobs.run()
 		sample_data.create_sample_data()
 
 	def test_seeds_every_module(self):
@@ -225,14 +232,21 @@ class TestSampleDataLoader(FrappeTestCase):
 		)
 		return root
 
-	def test_one_member_is_under_church_discipline(self):
+	def test_one_member_was_removed_from_membership_by_a_discipline_case(self):
+		"""The pastor opens Simon's case, and the Church Manager does not."""
 		simon = frappe.db.get_value(
 			"Cit Person",
 			{"first_name": "Simon", "last_name": "Magus"},
-			["membership_status", "inactive_reason"],
+			["name", "membership", "membership_status", "inactive_reason"],
 			as_dict=True,
 		)
-		self.assertEqual((simon.membership_status, simon.inactive_reason), (INACTIVE, "Church Discipline"))
+		self.assertEqual(
+			(simon.membership, simon.membership_status, simon.inactive_reason), (CONTACT, INACTIVE, REMOVED)
+		)
+		case = frappe.get_doc("Cit Discipline Case", {"person": simon.name})
+		self.assertEqual((case.status, case.stage), (REMOVED_FROM_MEMBERSHIP, "Before the Church"))
+		self.assertTrue(case.has_permission("read", user=sample_data._CHURCH_MEMBER_EMAIL))
+		self.assertFalse(case.has_permission("read", user=sample_data._CHURCH_MANAGER_EMAIL))
 
 	def test_delete_takes_what_the_earlier_sample_data_made(self):
 		"""The earlier sample data made logins whose password is their email, homes and skills."""
@@ -335,16 +349,18 @@ class TestSampleDataLoader(FrappeTestCase):
 			linked = frappe.db.get_value("Cit Person", {"user": email}, "full_name")
 			self.assertEqual(linked, person, f"{email} is linked to the wrong Person")
 
-	def test_demo_logins_cover_both_staff_and_a_plain_member(self):
-		"""A member account is the only way to see the portal, since staff are
-		System Users and Frappe hides its /me Portal link from them."""
+	def test_demo_logins_cover_staff_a_leader_and_a_plain_member(self):
+		"""The plain member shows the portal as members see it, since staff are System Users and Frappe hides
+		its /me Portal link from them. The pastor's position gives him Discipline Cases in the desk."""
 		types = {
 			email: frappe.db.get_value("User", email, "user_type")
 			for email, _person, _profile in sample_data._SAMPLE_USERS
 		}
-		self.assertEqual(types.pop(sample_data._CHURCH_MEMBER_EMAIL), "Website User")
 		self.assertEqual(types.pop(sample_data._DEMO_EMAIL), "Website User")
 		self.assertEqual(set(types.values()), {"System User"})
+
+		self.assertIn("Church Discipline", frappe.get_roles(sample_data._CHURCH_MEMBER_EMAIL))
+		self.assertTrue(is_portal_member(sample_data._CHURCH_MEMBER_EMAIL))
 
 	def test_the_member_has_giving_to_show_on_a_statement(self):
 		person = frappe.db.get_value("Cit Person", {"user": sample_data._CHURCH_MEMBER_EMAIL}, "name")
@@ -743,10 +759,10 @@ class TestSampleDataStatus(FrappeTestCase):
 	def tearDown(self):
 		frappe.set_user("Administrator")
 
-	def test_it_says_whether_the_demo_manager_exists_and_who_may_change_the_data(self):
+	def test_it_says_whether_any_sample_data_is_loaded_and_who_may_change_it(self):
+		logins = [sample_data._CHURCH_MANAGER_EMAIL, *sample_data._EARLIER_LOGINS]
 		self.assertEqual(
-			sample_data.get_status()["is_loaded"],
-			bool(frappe.db.exists("User", sample_data._CHURCH_MANAGER_EMAIL)),
+			sample_data.get_status()["is_loaded"], bool(frappe.db.exists("User", {"name": ["in", logins]}))
 		)
 		self.assertTrue(sample_data.get_status()["can_change"])
 

@@ -9,6 +9,7 @@ sends a new account a link to set its password; there is no other proof to wait 
 
 import frappe
 from frappe import _
+from frappe.permissions import is_system_user
 from frappe.query_builder.functions import Coalesce
 
 from churchit.church_scope import scoped, session_person
@@ -21,8 +22,8 @@ from churchit.cit_people.matching import (
 	get_people,
 	record_possible_duplicates,
 )
-from churchit.cit_people.member_access import is_portal_member
 from churchit.cit_people.membership import VISITOR, living_people_filter
+from churchit.cit_people.position_profiles import get_open_profile_positions
 from churchit.contacts import EMAIL_DOCTYPE, EMAIL_FIELD, get_other_holder
 
 # The Person source of the people added for a portal login.
@@ -36,14 +37,16 @@ def link_portal_user(login_manager=None):
 	"""on_session_creation: give a Website User who signs in with no Person one.
 
 	The one person of the user's churches who holds the address as their own primary
-	email and has no login is linked. With none, a Visitor is added and the people
-	who may be them are left for the office; an ERPNext customer or supplier gets none.
+	email and has no login is linked, unless a position of theirs gives a role profile.
+	With none, a Visitor is added and the people who may be them are left for the
+	office; an ERPNext customer or supplier gets none.
 	With several, nobody is linked and the office sorts them out. A linked user costs
 	one query on every later sign-in. A self check-in kiosk is a device, not a person,
 	so it gets none.
 	"""
 	user = frappe.session.user
-	if not is_portal_member(user) or session_person() or KIOSK_ROLE in frappe.get_roles(user):
+	# A desk login, even a volunteer's, may be a shared check-in station.
+	if user == "Guest" or is_system_user(user) or session_person() or KIOSK_ROLE in frappe.get_roles(user):
 		return
 
 	# A failed link must not stop the sign-in; the next sign-in tries again.
@@ -64,7 +67,9 @@ def find_or_add_person(user: str) -> None:
 	details = frappe.db.get_value("User", user, ["email", "first_name", "last_name"], as_dict=True)
 	holders = get_unlinked_holders(details.email)
 	if len(holders) == 1:
-		link_person(holders[0], user)
+		# A System Manager links a person whose position would give the login a role profile.
+		if not get_open_profile_positions(frappe.get_doc("Cit Person", holders[0])):
+			link_person(holders[0], user)
 	elif holders:
 		record_holders_as_duplicates(holders)
 	elif ERPNEXT_PARTY_ROLES.isdisjoint(frappe.get_roles(user)):
@@ -130,7 +135,6 @@ def add_person(user: str, details: frappe._dict) -> str:
 			"shared_from": get_other_holder(person, EMAIL_DOCTYPE, "email_address", details.email),
 		},
 	)
-	person.flags.from_portal_login = True
 	person.insert(ignore_permissions=True)
 
 	candidate = {"first_name": details.first_name, "last_name": details.last_name, "emails": [details.email]}

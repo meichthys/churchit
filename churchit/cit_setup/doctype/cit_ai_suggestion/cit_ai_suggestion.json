@@ -2,7 +2,7 @@
  "actions": [],
  "autoname": "hash",
  "creation": "2026-11-10 04:26:00.000000",
- "description": "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers read it. AI never changes the request; a person decides.",
+ "description": "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers can read it. AI never changes the request; a person decides.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-foundations",
  "engine": "InnoDB",
@@ -87,7 +87,7 @@
    "show_description_on_click": 1
   },
   {
-   "description": "Wording for the whole church that AI is asked to keep free of names, health and contact details. Check it. The request keeps its own text.",
+   "description": "Wording for the whole church. AI is asked to keep it free of names, health and contact details, but check it. The request keeps its own text.",
    "fieldname": "public_wording",
    "fieldtype": "Small Text",
    "label": "Suggested Wording",
@@ -98,7 +98,7 @@
  "in_create": 1,
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-11-10 05:57:18.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Setup",
  "name": "Cit AI Suggestion",

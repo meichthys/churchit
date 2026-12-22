@@ -27,7 +27,8 @@
    "fieldtype": "Link",
    "label": "Child",
    "options": "Cit Person",
-   "reqd": 1
+   "reqd": 1,
+   "search_index": 1
   },
   {
    "depends_on": "eval:!(frappe.boot.churchit && frappe.boot.churchit.single_church)",
@@ -53,7 +54,7 @@
    "fieldtype": "Column Break"
   },
   {
-   "description": "The last day of the restriction. Leave it empty when it has no end.",
+   "description": "The last day of the restriction. Leave it empty if it has no end.",
    "fieldname": "valid_until",
    "fieldtype": "Date",
    "in_list_view": 1,
@@ -65,14 +66,14 @@
    "label": "Restricted Person"
   },
   {
-   "description": "Pick them when they are in the directory. Verify Pickup then refuses them.",
+   "description": "Pick them if they're in the directory, and Verify Pickup will refuse them.",
    "fieldname": "restricted_person",
    "fieldtype": "Link",
    "label": "Restricted Person",
    "options": "Cit Person"
   },
   {
-   "description": "The name the volunteer sees. Type it when the person is not in the directory.",
+   "description": "The name the volunteer sees. Type it if the person isn't in the directory.",
    "fetch_from": "restricted_person.full_name",
    "fieldname": "restricted_name",
    "fieldtype": "Data",
@@ -81,7 +82,7 @@
    "read_only_depends_on": "eval:doc.restricted_person"
   },
   {
-   "description": "What the volunteer reads at Verify Pickup. Do not write the reason here.",
+   "description": "What the volunteer reads at Verify Pickup. Don't write the reason here.",
    "fieldname": "description",
    "fieldtype": "Small Text",
    "label": "What the Volunteer Sees",
@@ -106,7 +107,7 @@
   }
  ],
  "links": [],
- "modified": "2026-10-31 13:19:10.000000",
+ "modified": "2026-12-22 00:56:44.667210",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Pickup Restriction",

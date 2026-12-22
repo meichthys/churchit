@@ -9,6 +9,8 @@ from frappe.handler import run_doc_method
 from frappe.tests.utils import FrappeTestCase
 
 from churchit import scripture
+from churchit.cit_study.doctype.cit_bible_translation.cit_bible_translation import CitBibleTranslation
+from churchit.patches.v2_0 import use_shipped_bible_texts
 from churchit.tests.helpers import ensure_user, pop_logs
 from churchit.tests.test_scripture import free_use_bible
 
@@ -97,6 +99,83 @@ class TestBibleTranslation(FrappeTestCase):
 		)
 		self.assertEqual(len(files), 1)
 		self.assertEqual(scripture.get_passage_text("Genesis 1:1", doc.name), "Second.")
+
+	def shipped_translation(self):
+		"""A free translation of the KJV, whose text the app ships."""
+		frappe.delete_doc("Cit Bible Translation", "_TSH", force=True, ignore_missing=True)
+		with patch("frappe.enqueue_doc") as enqueue:
+			doc = frappe.get_doc(
+				{
+					"doctype": "Cit Bible Translation",
+					"abbreviation": "_TSH",
+					"translation": "_Test Shipped Version",
+					"source": scripture.FREE_USE_BIBLE_API,
+					"source_id": "eng_kjv",
+				}
+			).insert(ignore_permissions=True)
+		self.addCleanup(doc.remove_text_file)
+		return doc, enqueue
+
+	def test_a_shipped_text_is_read_from_the_app_without_a_download_or_a_file(self):
+		with patch.object(scripture, "download_free_use_bible") as download:
+			doc, enqueue = self.shipped_translation()
+		download.assert_not_called()
+		enqueue.assert_not_called()
+		self.assertEqual((doc.status, doc.text_file, doc.verse_count), ("Ready", None, 31102))
+		self.assertEqual(doc.website, "https://ebible.org/Scriptures/details.php?id=eng-kjv2006")
+		self.assertTrue(
+			scripture.get_passage_text("John 3:16", doc.name).startswith("For God so loved the world")
+		)
+		shipped_key = f"bible_text:{scripture.get_shipped_text_hash('eng_kjv')}"
+		self.assertEqual(scripture.get_cache_key(doc.name), (shipped_key, "eng_kjv"))
+
+	def test_download_again_fetches_the_api_copy_of_a_shipped_text(self):
+		doc, _enqueue = self.shipped_translation()
+		with patch("frappe.enqueue_doc") as enqueue:
+			doc.download_again()
+		self.assertTrue(enqueue.call_args.kwargs["from_api"])
+
+		data = free_use_bible([("GEN", "Genesis", 1, CHAPTER)])
+		with patch.object(scripture, "download_free_use_bible", return_value=data):
+			doc.download_text(from_api=True)
+		doc.reload()
+		self.assertTrue(doc.text_file)
+		self.assertEqual(scripture.get_chapter("GEN", 1, doc.name), CHAPTER)
+		self.assertEqual(scripture.get_cache_key(doc.name), (f"bible_text:{doc.name}", None))
+
+	def test_using_the_shipped_text_deletes_the_sites_copy(self):
+		"""What the patch use_shipped_bible_texts does to a site that downloaded the KJV."""
+		doc, _enqueue = self.shipped_translation()
+		data = free_use_bible([("GEN", "Genesis", 1, CHAPTER)])
+		with patch.object(scripture, "download_free_use_bible", return_value=data):
+			doc.download_text(from_api=True)
+		doc.reload()
+		file = frappe.db.get_value("File", {"file_url": doc.text_file}, "name")
+
+		doc.use_shipped_text()
+
+		self.assertFalse(frappe.db.exists("File", file))
+		self.assertEqual(
+			frappe.db.get_value("Cit Bible Translation", doc.name, ["status", "text_file", "verse_count"]),
+			("Ready", None, 31102),
+		)
+		verses = [item for item in scripture.get_chapter("GEN", 1, doc.name) if item["type"] == "verse"]
+		self.assertEqual(len(verses), 31)
+
+	def test_the_patch_drops_old_site_keys_and_uses_shipped_texts(self):
+		shipped, _enqueue = self.shipped_translation()
+		free, _enqueue = self.free_translation()
+		for name in (shipped.name, free.name):
+			frappe.cache.hset(f"bible_text:{name}", "books", [])
+
+		with patch.object(CitBibleTranslation, "use_shipped_text", autospec=True) as use_shipped_text:
+			use_shipped_bible_texts.execute()
+
+		self.assertFalse(frappe.cache.exists(f"bible_text:{shipped.name}"))
+		self.assertFalse(frappe.cache.exists(f"bible_text:{free.name}"))
+		names = {call.args[0].name for call in use_shipped_text.call_args_list}
+		self.assertIn(shipped.name, names)
+		self.assertNotIn(free.name, names)
 
 	def test_a_failed_download_is_marked_and_logged(self):
 		doc, _enqueue = self.free_translation()

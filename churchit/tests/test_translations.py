@@ -18,7 +18,7 @@ from collections import Counter
 from babel.messages.pofile import read_po
 from frappe.tests.utils import FrappeTestCase
 
-from churchit.gettext_extractors import extract_print_format, extract_vue
+from churchit.gettext_extractors import extract_form_tour, extract_print_format, extract_vue
 
 LOCALE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "locale"))
 KEPT = {
@@ -86,6 +86,18 @@ class TestExtractors(FrappeTestCase):
 		self.assertEqual(extracted(extract_print_format, json.dumps({"doctype": "Report", "html": "x"})), [])
 		self.assertEqual(extracted(extract_print_format, json.dumps({"doctype": "Print Format"})), [])
 		self.assertEqual(extracted(extract_print_format, json.dumps([{"doctype": "Print Format"}])), [])
+
+	def test_a_form_tour_gives_its_titles_and_step_descriptions(self):
+		tour = {
+			"doctype": "Form Tour",
+			"name": "Fund",
+			"title": "Set Up a Fund",
+			"steps": [{"title": "Fund", "description": "Name the <b>fund</b>."}],
+		}
+		self.assertEqual(
+			extracted(extract_form_tour, json.dumps(tour)),
+			["Set Up a Fund", "Fund", "Name the <b>fund</b>."],
+		)
 
 	def test_a_vue_call_over_several_lines_or_with_an_escaped_quote_is_read(self):
 		vue = """

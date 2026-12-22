@@ -32,10 +32,12 @@ from churchit.cit_people import summaries
 from churchit.cit_people.doctype.cit_background_check_type.cit_background_check_type import (
 	CHILD_SAFETY_TRAINING,
 )
+from churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case import REMOVED_FROM_MEMBERSHIP
 from churchit.cit_people.doctype.cit_marital_status.cit_marital_status import MARRIED
 from churchit.cit_people.doctype.cit_note_category.cit_note_category import GENERAL, PASTORAL_CARE
 from churchit.cit_people.followup import add_card
-from churchit.cit_people.membership import INACTIVE, MEMBER, REGULAR_ATTENDER
+from churchit.cit_people.membership import MEMBER, REGULAR_ATTENDER
+from churchit.cit_people.position_profiles import sync_all_role_profiles
 from churchit.cit_summary import metrics
 from churchit.contacts import get_primary_email
 from churchit.patches.after_install import DEFAULT_CHURCH_ABBREVIATION, DEFAULT_CHURCH_NAME
@@ -58,8 +60,6 @@ _SKILLS = [
 # The sample data names the starter church after the church that sent out Barnabas and Saul (Acts 13:1 to 3).
 _STARTER_CHURCH = (DEFAULT_CHURCH_NAME, DEFAULT_CHURCH_ABBREVIATION)
 _SAMPLE_CHURCH = ("Church at Antioch", "ANTIOCH")
-# The Inactive Reason of the member under church discipline: (reason, description).
-_DISCIPLINE = ("Church Discipline", "Removed from membership after church discipline (Matthew 18:15 to 17).")
 # Before its people came from the Bible, the sample data made these logins, addresses and skills. A site
 # that loaded that sample data deletes them with the rest, so no login with a known password stays behind.
 _EARLIER_LOGINS = (
@@ -151,8 +151,9 @@ _DELETE_STEPS = [
 	(False, "Report", {"name": ["in", [smart_list for _step, smart_list, _filters in _PATHWAY_STEPS]]}),
 	(False, "Cit Pickup Restriction", {}),
 	(False, "Cit Family", {}),
+	(False, "Cit Discipline Case", {}),
 	(False, "Cit Person", {}),
-	# Skills and inactive reasons are shared lookups, so only the sample's own go.
+	# Skills are shared lookups, so only the sample's own go.
 	(
 		False,
 		"Cit Skill",
@@ -161,7 +162,6 @@ _DELETE_STEPS = [
 			"description": ["in", [text for _, text in _SKILLS + _EARLIER_SKILLS]],
 		},
 	),
-	(False, "Cit Inactive Reason", {"name": _DISCIPLINE[0], "description": _DISCIPLINE[1]}),
 ]
 
 # ---------------------------------------------------------------------------
@@ -239,7 +239,7 @@ def _create_sample_data():
 
 	position_refs = _create_positions()
 	people = _create_people(position_refs)
-	_place_under_discipline(people)
+	_open_discipline_case(people)
 	_create_sample_users(people)
 
 	families = _create_families()
@@ -1017,16 +1017,46 @@ def _create_people(position_refs):
 	return refs
 
 
-def _place_under_discipline(people):
-	"""Simon offered money for the gift of God and did not repent (Acts 8:18 to 24), so he is a member no more."""
-	reason, description = _DISCIPLINE
-	_insert_if_missing("Cit Inactive Reason", {"reason": reason}, reason=reason, description=description)
-	person = frappe.get_doc("Cit Person", people["Simon Magus"])
-	if person.membership_status == INACTIVE:
+def _open_discipline_case(people):
+	"""Simon offered money for the gift of God and did not repent (Acts 8:18 to 24), so the church removed him.
+
+	Saving the case as Removed from Membership makes him an inactive Contact.
+	"""
+	simon = people["Simon Magus"]
+	if frappe.db.exists("Cit Discipline Case", {"person": simon}):
 		return
-	person.membership_status = INACTIVE
-	person.inactive_reason = reason
-	person.save(ignore_permissions=True)
+	frappe.get_doc(
+		{
+			"doctype": "Cit Discipline Case",
+			"person": simon,
+			"start_date": _near_date(-40),
+			"end_date": _near_date(-5),
+			"status": REMOVED_FROM_MEMBERSHIP,
+			"summary": "Offered money for the power to give the Holy Spirit, and did not repent (Acts 8:18 to 24).",
+			"steps": [
+				{
+					"step_date": _near_date(-40),
+					"stage": "Private Conversation",
+					"present": "Aquila Pontus",
+					"notes": "<p>Aquila told Simon alone that the gift of God cannot be bought with money, and "
+					"asked him to repent (Acts 8:20 to 22).</p>",
+				},
+				{
+					"step_date": _near_date(-25),
+					"stage": "With Witnesses",
+					"present": "Aquila Pontus, Abraham Hebron, Boaz Bethlehem",
+					"notes": "<p>Simon did not repent. He asked us to pray for him instead (Acts 8:24).</p>",
+				},
+				{
+					"step_date": _near_date(-5),
+					"stage": "Before the Church",
+					"present": "The church council",
+					"notes": "<p>The leaders told the church, and the church removed him from membership "
+					"(Matthew 18:17). We keep praying for him and will welcome him back when he repents.</p>",
+				},
+			],
+		}
+	).insert(ignore_permissions=True)
 
 
 # ---------------------------------------------------------------------------
@@ -1044,9 +1074,10 @@ _DEMO_PASSWORD = "Matthew10:8b"
 # so the credentials are self-evident when demonstrating the app and survive
 # whatever else touched the account. Sarah manages everything; the next four
 # each hold one staff role profile, so each desk role can be tried as its own
-# login. Aquila and Demo User each land in the portal, so the member experience
-# works for both the Aquila Pontus login and the generic demo@demo.com login
-# that the README advertises.
+# login. Aquila is a member and the pastor: his Pastor position adds the Church
+# Discipline profile, so he opens Discipline Cases in the desk and keeps the
+# member portal. Demo User, the login that the README advertises, is the plain
+# member who lands in the portal.
 _SAMPLE_USERS = (
 	(_CHURCH_MANAGER_EMAIL, "Sarah Hebron", "Church Manager"),
 	("priscilla.pontus@example.com", "Priscilla Pontus", "Church Office"),
@@ -1100,6 +1131,9 @@ def _create_sample_users(people):
 		person_name = people.get(person)
 		if person_name:
 			frappe.db.set_value("Cit Person", person_name, "user", email)
+	# The links skip the Person save, so the logins of the pastor, the elder and the deacon get their
+	# Church Discipline profile here.
+	sync_all_role_profiles()
 
 
 def _delete_sample_users():

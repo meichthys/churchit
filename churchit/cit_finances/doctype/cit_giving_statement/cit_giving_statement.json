@@ -4,7 +4,7 @@
  "autoname": "GS-.#####",
  "creation": "2026-09-11 00:00:00.000000",
  "default_print_format": "Contribution Statement",
- "description": "A giving statement for one person or household over a period. Use Generate Statements to make them for everyone who gave, then Email Statements.",
+ "description": "A giving statement for one person or household over a period. Use Generate Statements to make them for everyone who gave, then Email Statements to send them.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-finances",
  "editable_grid": 1,
@@ -42,7 +42,8 @@
    "in_standard_filter": 1,
    "label": "Person",
    "options": "Cit Person",
-   "reqd": 1
+   "reqd": 1,
+   "search_index": 1
   },
   {
    "depends_on": "eval:!(frappe.boot.churchit && frappe.boot.churchit.single_church)",
@@ -106,7 +107,7 @@
    "read_only": 1
   },
   {
-   "description": "When the statement was last emailed. A rebuild that changes any line clears it, so the next run sends the new statement.",
+   "description": "When the statement was last emailed. If a rebuild changes any line, this is cleared so the next run sends the new statement.",
    "fieldname": "emailed_on",
    "fieldtype": "Datetime",
    "label": "Emailed On",
@@ -116,7 +117,7 @@
   },
   {
    "default": "0",
-   "description": "Set when Generate Statements made it. A later run removes only such a statement.",
+   "description": "Set when Generate Statements made it. A later run removes only such statements.",
    "fieldname": "made_by_run",
    "fieldtype": "Check",
    "hidden": 1,
@@ -138,7 +139,7 @@
   }
  ],
  "links": [],
- "modified": "2026-11-17 01:17:52.667539",
+ "modified": "2026-12-22 00:56:44.667210",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Giving Statement",

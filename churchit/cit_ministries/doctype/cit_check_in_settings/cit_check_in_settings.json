@@ -108,7 +108,7 @@
   },
   {
    "default": "0",
-   "description": "Print a random pickup code on every name tag, and one extra pickup tag per family listing the names and code. Used to match children with the adult collecting them.",
+   "description": "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them.",
    "fieldname": "security_codes",
    "fieldtype": "Check",
    "label": "Print Security Codes",
@@ -116,7 +116,7 @@
   },
   {
    "default": "0",
-   "description": "Print the person's allergies under their name, from the Allergies field on the Person. Tags for people with no allergies stay as they are.",
+   "description": "Print the person's allergies under their name, taken from the Allergies field on the Person. Tags for people with no allergies stay as they are.",
    "fieldname": "print_allergies",
    "fieldtype": "Check",
    "label": "Print Allergies on Name Tags",
@@ -160,7 +160,7 @@
   },
   {
    "default": "Warn",
-   "description": "What check-in does when the rooms booked for an Event are full. Off does not check, Warn shows the station a warning, and Block refuses the check-in. An Event holds as many people as the Capacity of the rooms in its approved Room Bookings, added together.",
+   "description": "What check-in does when the rooms booked for an Event are full. Off doesn't check, Warn shows the station a warning, and Block refuses the check-in. An Event holds as many people as the combined Capacity of the rooms in its approved Room Bookings.",
    "fieldname": "capacity_mode",
    "fieldtype": "Select",
    "label": "Room Capacity",
@@ -173,7 +173,7 @@
   },
   {
    "default": "60",
-   "description": "How many minutes before an Event starts the self check-in kiosk and pre check-in codes accept it. They stop when the Event ends.",
+   "description": "How many minutes before an Event starts the self check-in kiosk and pre check-in codes begin to accept it. They stop when the Event ends.",
    "fieldname": "check_in_opens_minutes",
    "fieldtype": "Int",
    "label": "Self Check-In Opens (Minutes Before Start)",
@@ -182,7 +182,7 @@
   },
   {
    "default": "0",
-   "description": "When checked, an Adult of a household may also choose the other adults of the same household on the My Household page, to check them in before they arrive. When not checked, each adult checks in only themselves and the children of their household.",
+   "description": "When this is checked, an Adult can also choose the other adults of their household on the My Household page, to check them in before they arrive. When it isn't, each adult checks in only themselves and the children of their household.",
    "fieldname": "adults_pre_check_in_adults",
    "fieldtype": "Check",
    "label": "Adults may pre check in other adults in their household",
@@ -210,7 +210,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-11 15:28:05.546984",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Ministries",
  "name": "Cit Check-In Settings",

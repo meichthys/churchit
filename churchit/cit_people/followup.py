@@ -251,6 +251,22 @@ def start_check_in_cards(check_in: str) -> list[str]:
 	return start_cards(FIRST_CHECK_IN, doc.person, church, value=doc.event_type, source=doc)
 
 
+def on_check_in_removed(doc, method=None) -> None:
+	"""on_trash of Event Check-In: close the cards that it started, because a check-in made by mistake is no visit.
+
+	Each card loses its link to the check-in, which would refuse the delete. The person's next check-in is
+	then their first, and starts new cards.
+	"""
+	# church-scope: the cards that this one check-in started
+	cards = frappe.get_all(
+		CARD, filters={"source_type": doc.doctype, "source_name": doc.name}, fields=["name", "status"]
+	)
+	for card in cards:
+		frappe.db.set_value(CARD, card.name, {"source_type": None, "source_name": None})
+		if card.status == OPEN:
+			close_quietly(card.name, _("Closed when the check-in was undone."))
+
+
 def on_sign_up(doc, method=None) -> None:
 	"""on_update on Event Sign-Up: a Confirmed sign-up starts the Signed Up workflows of each new attendee.
 
@@ -426,7 +442,7 @@ def close_repeated_cards(person: str) -> list[str]:
 
 
 def close_quietly(card: str, outcome: str) -> None:
-	"""Close *card* with *outcome* and run no Card Closed actions or triggers, for a merged or anonymized person."""
+	"""Close *card* with *outcome* and run no Card Closed actions or triggers, because the person's follow-up ended for another reason."""
 	doc = frappe.get_doc(CARD, card)
 	doc.status = CLOSED
 	doc.outcome = outcome

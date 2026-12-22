@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Family",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. When the Primary Contact changes, the first name after the dash changes too.",
+   "description": "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. If the Primary Contact changes, so does the first name after the dash.",
    "fieldname": "family_name",
    "fieldtype": "Data",
    "has_next_condition": 0,
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "The family member the family is named after. Choose one of the Family Members. Each member's relationship is to this person. When you change it, the family is renamed and the relationships are changed to match.",
+   "description": "The family is named after this family member, and each member's relationship is to them. Choose one of the Family Members. If you change it, the family is renamed and the relationships are updated to match.",
    "fieldname": "primary_contact",
    "fieldtype": "Link",
    "has_next_condition": 0,

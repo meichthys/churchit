@@ -258,6 +258,8 @@ class TestMembersOnlyPage(FrappeTestCase):
 				("Guest", "/_test-open-page", False),
 				(self.member, "/api/method/ping", False),
 				(self.member, "/sw.js", False),
+				(self.member, "/desk", False),
+				(self.member, "/desk/cit-person", False),
 			):
 				frappe.set_user(user)
 				set_request(method="GET", path=path)
@@ -593,6 +595,26 @@ class TestLinksThatDoNotApply(RollbackEachTest):
 
 		self.assertIn("group-leader", portal_menu_pages(leader))
 		self.assertNotIn("group-leader", portal_menu_pages(member))
+
+	def test_lead_a_group_shows_as_soon_as_the_member_leads_one(self):
+		role = ensure(
+			"Cit Group Role", {"role": "_Test Links Leader"}, {"role": "_Test Links Leader", "is_leader": 1}
+		)
+		user = ensure_user("_test_links_new_leader@example.com", "_Test Links New Leader")
+		person = make_person("_Test Links", "New Leader", user=user)
+		frappe.set_user(user)
+		self.assertIn("group-leader", get_hidden_pages())
+
+		frappe.set_user("Administrator")
+		frappe.get_doc(
+			{
+				"doctype": "Cit Group",
+				"group_name": "_Test Links New Group",
+				"members": [{"person": person.name, "group_role": role}],
+			}
+		).insert(ignore_permissions=True)
+		frappe.set_user(user)
+		self.assertNotIn("group-leader", get_hidden_pages())
 
 
 def portal_menu_pages(user):

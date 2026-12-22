@@ -1,6 +1,8 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
+from unittest.mock import patch
+
 import frappe
 from frappe.tests.utils import FrappeTestCase
 
@@ -47,6 +49,17 @@ class TestConnectionCounts(FrappeTestCase):
 	def test_another_churchs_records_are_not_counted(self):
 		"""Every church reads the shared directory, but a counseling case stays with the person's church."""
 		self.assertEqual(self.counts_for(self.pastor_a), {"Cit Counseling Case": 0})
+
+	def test_an_external_link_is_counted_once(self):
+		with (
+			patch("frappe.get_all", wraps=frappe.get_all) as get_all,
+			patch("frappe.get_list", wraps=frappe.get_list) as get_list,
+		):
+			self.assertEqual(self.counts_for(self.pastor_b), {"Cit Counseling Case": 1})
+
+		counted = lambda mock: [c for c in mock.call_args_list if c.args[:1] == ("Cit Counseling Case",)]  # noqa: E731
+		self.assertEqual(len(counted(get_list)), 1)
+		self.assertEqual(counted(get_all), [])
 
 	def test_a_doctype_the_reader_cannot_read_is_not_counted(self):
 		"""Asked for by name, Frappe counted a person's counseling cases for anyone who could open the person."""

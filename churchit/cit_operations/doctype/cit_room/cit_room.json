@@ -97,7 +97,7 @@
   },
   {
    "depends_on": "requires_approval",
-   "description": "The users who approve this room's bookings. Each needs the Church Staff or Church Manager role. Leave empty to let every Church Manager of the room's church approve.",
+   "description": "The users who approve this room's bookings. Each needs the Church Staff or Church Manager role. Leave this empty to let every Church Manager of the room's church approve.",
    "fieldname": "approvers",
    "fieldtype": "Table MultiSelect",
    "label": "Approvers",
@@ -160,7 +160,7 @@
    "link_fieldname": "room"
   }
  ],
- "modified": "2026-10-31 13:19:53.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Operations",
  "name": "Cit Room",

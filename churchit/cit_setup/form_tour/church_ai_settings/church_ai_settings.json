@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-04 00:23:31.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Setup",
  "name": "Church AI Settings",
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "To turn AI on, tick it, then tick the acknowledgment that shows below it, and save. On a site with many churches, only a System Manager or a Church Manager of every church can turn it on. Turning AI off closes MCP, but connected apps keep their tokens until you revoke them.",
+   "description": "To turn AI on, tick this and the acknowledgment that shows below it, then save. On a site with many churches, only a System Manager or a Church Manager of every church can turn it on. Turning AI off closes MCP, but connected apps keep their tokens until you revoke them.",
    "fieldname": "enabled",
    "fieldtype": "Check",
    "has_next_condition": 0,
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Read each warning before you decide: what an AI app can see and change, where a hosted AI sends data, how text that guests write can steer the AI, who can connect an app and what happens when you turn AI off.",
+   "description": "Read each warning before you decide. They cover what an AI app can see and change, where a hosted AI sends data, how guests' text can steer the AI, who can connect an app and what happens if you turn AI off.",
    "fieldname": "warning_app_section",
    "fieldtype": "Section Break",
    "has_next_condition": 0,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "No switch stops staff who paste church data into an AI tool, or AI in other apps and browser extensions. Your church's own policy decides that. On a site with Flow, the sections after the warnings choose the records that go only to local or zero retention models, suggestions on new requests and a check of the models.",
+   "description": "No switch stops staff who paste church data into an AI tool, or AI in other apps and browser extensions. That's up to your church's own policy. On a site with Flow, the sections after the warnings choose the records that go only to local or zero retention models, suggestions on new requests and a check of the models.",
    "fieldname": "warning_no_switch_section",
    "fieldtype": "Section Break",
    "has_next_condition": 0,

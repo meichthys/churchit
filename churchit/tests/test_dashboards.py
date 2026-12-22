@@ -192,6 +192,25 @@ class TestPeopleChartPeriods(FrappeTestCase):
 		self.assertEqual(len(people_added.get(chart_name=self.people.name, **picked)["labels"]), 2)
 
 
+class TestLifeEventBuckets(FrappeTestCase):
+	def test_the_grouped_query_gives_the_per_bucket_counts(self):
+		person = make_person("_Test Bucket", "Baptized")
+		for day in (add_days(getdate(), -3), add_days(getdate(), -3), add_days(getdate(), -40)):
+			person.append("life_events", {"event_type": "Baptism", "date": day})
+		person.save()
+		buckets = time_buckets("Last Quarter", "Weekly", None, None)
+
+		per_day = life_events.count_events_per_day("Baptism", buckets[0][0], buckets[-1][1])
+
+		for start, end in buckets:
+			expected = frappe.db.count(
+				"Cit Life Event",
+				{"event_type": "Baptism", "parenttype": "Cit Person", "date": ("between", [start, end])},
+			)
+			self.assertEqual(life_events.sum_days(per_day, start, end), expected)
+		self.assertGreaterEqual(sum(life_events.sum_days(per_day, s, e) for s, e in buckets), 3)
+
+
 def make_quarterly_chart(chart_name, source, event_type=None):
 	filters = [["Cit Life Event", "event_type", "=", event_type, False]] if event_type else []
 	return frappe.get_doc(

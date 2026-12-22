@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Setup",
  "name": "Church",
@@ -17,7 +17,7 @@
  "save_on_complete": 0,
  "steps": [
   {
-   "description": "The name of your church, as people know it. A new site is named 'My Church'. Change it to your own name. It shows on the website, in letters and in reports.",
+   "description": "The name of your church, as people know it. A new site is named 'My Church', so change it to yours. It shows on the website, in letters and in reports.",
    "fieldname": "church_name",
    "fieldtype": "Data",
    "has_next_condition": 0,
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "A short abbreviation for the church name (e.g. \"GCC\" for Grace Community Church). Used as a compact identifier in reports and other places where space is limited.",
+   "description": "A short abbreviation for the church name (e.g. \"GCC\" for Grace Community Church). It's used in reports and other places where space is limited.",
    "fieldname": "abbreviation",
    "fieldtype": "Data",
    "has_next_condition": 0,
@@ -52,7 +52,7 @@
    "ui_tour": 0
   },
   {
-   "description": "The legal name is the official registered name of the church, if different from the common name. It shows in the header of each church card on the public Locations page and on the home page.",
+   "description": "The official registered name of the church, if it's different from the common name. It shows in the header of each church card on the public Locations page and on the home page.",
    "fieldname": "legal_name",
    "fieldtype": "Data",
    "has_next_condition": 0,
@@ -69,7 +69,7 @@
    "ui_tour": 0
   },
   {
-   "description": "The date the church was originally founded or established. This is displayed on the public website.",
+   "description": "The date the church was originally founded or established. It shows on the public website.",
    "fieldname": "founding_date",
    "fieldtype": "Date",
    "has_next_condition": 0,
@@ -104,7 +104,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Link a physical address to this church.\nThe address may be used on the public website.",
+   "description": "Link a physical address to this church.\nIt may be used on the public website.",
    "fieldname": "address",
    "fieldtype": "Link",
    "has_next_condition": 0,
@@ -155,7 +155,7 @@
    "ui_tour": 0
   },
   {
-   "description": "The number of your CCLI Church Copyright License. The last slide of a song in a presentation shows it with the song's CCLI number.",
+   "description": "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number.",
    "fieldname": "ccli_license_number",
    "fieldtype": "Data",
    "has_next_condition": 0,

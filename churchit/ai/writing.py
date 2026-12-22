@@ -23,7 +23,6 @@ from frappe.permissions import SYSTEM_USER_ROLE
 from frappe.rate_limiter import rate_limit
 from frappe.utils import add_days, cstr, strip_html_tags
 from markdownify import markdownify
-from pythonbible.regular_expressions import SCRIPTURE_REFERENCE_REGULAR_EXPRESSION
 
 from churchit import scripture
 from churchit.ai import opt_outs, runner
@@ -417,6 +416,8 @@ def drop_unreadable_sentences(text: str) -> tuple[str, list[str]]:
 
 def find_references(text: str) -> list[str]:
 	"""The passages with a chapter and a verse that *text* names, as typed."""
+	from pythonbible.regular_expressions import SCRIPTURE_REFERENCE_REGULAR_EXPRESSION
+
 	cleaned = scripture.clean_reference_text(text)
 	return [
 		match[0].strip()

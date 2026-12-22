@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Ministries",
  "name": "Event Sign-Up",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "Only an Event with <b>Allow Sign-Ups</b> ticked accepts one; anything else refuses to save.<br><br><b>Pick an Event to continue.</b>",
+   "description": "The Event must have <b>Allow Sign-Ups</b> ticked, or the sign-up won't save.<br><br><b>Pick an Event to continue.</b>",
    "fieldname": "event",
    "fieldtype": "Link",
    "has_next_condition": 1,
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "One sign-up per person per event. A Church User's own Person record is forced in here on save, so only a manager can sign somebody else up.",
+   "description": "One sign-up per person per event. When a Church User saves, their own Person record is always used, so only a manager can sign others up.",
    "fieldname": "person",
    "fieldtype": "Link",
    "has_next_condition": 0,
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Ticked, this writes a Signed-Up row into the Event's own attendance table; unticking it takes the row back out. Attendance is never kept in two places.",
+   "description": "Ticked, this adds a Signed-Up row to the Event's own attendance table. Unticking it takes the row back out. Attendance is never kept in two places.",
    "fieldname": "attending",
    "fieldtype": "Check",
    "has_next_condition": 0,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "The items offered here are the ones configured on the Event itself. Put what this person will bring in <b>My Quantity</b>; Quantity Needed shows the target and counts everyone's contributions, not just this row's.",
+   "description": "The items offered here are the ones set up on the Event itself. Put what this person will bring in <b>My Quantity</b>. Quantity Needed shows the target and counts everyone's contributions, not just this row's.",
    "fieldname": "table_iprj",
    "fieldtype": "Table",
    "has_next_condition": 0,

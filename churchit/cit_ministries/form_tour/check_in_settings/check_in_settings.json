@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Ministries",
  "name": "Check-In Settings",
@@ -17,7 +17,7 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "Browser needs nothing installed; the other three print silently to a label printer and each needs its own software or network address. The choice also decides which of the two Print Formats below is used: ZPL for those three, HTML for Browser.",
+   "description": "Browser needs nothing installed. The other three print silently to a label printer, and each needs its own software or network address. This also decides which of the two Print Formats below is used: ZPL for those three, HTML for Browser.",
    "fieldname": "name_tag_printing",
    "fieldtype": "Select",
    "has_next_condition": 0,
@@ -35,7 +35,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Inches, and both must be above zero or the record refuses to save. Match the stock actually loaded, or tags print clipped.",
+   "description": "In inches. Both must be above zero or the record won't save. Match the stock actually loaded, or tags will print clipped.",
    "fieldname": "label_width",
    "fieldtype": "Float",
    "has_next_condition": 0,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "The Print Format the tags are rendered from. It must be an Event Check-In format, HTML here and raw ZPL in the field beside it; anything else refuses to save.",
+   "description": "The Print Format used to make the tags. It must be an Event Check-In format, HTML here and raw ZPL in the field beside it. Anything else won't save.",
    "fieldname": "name_tag_format",
    "fieldtype": "Link",
    "has_next_condition": 0,

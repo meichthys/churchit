@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Care Request",
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Low through Urgent. The urgency sets the Due On date: Urgent 1 day, High 3 days, Medium 7 days, Low 14 days. Change the urgency later and the due date moves with it.",
+   "description": "Low through Urgent. This sets the Due On date: Urgent 1 day, High 3 days, Medium 7 days, Low 14 days. If you change the urgency later, the due date moves with it.",
    "fieldname": "urgency",
    "fieldtype": "Select",
    "has_next_condition": 0,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Requested, Triaged, In Progress, then Resolved or Closed. Write the Resolution Notes before resolving: they are what whoever takes the next request reads first.",
+   "description": "Requested, Triaged, In Progress, then Resolved or Closed. Write the Resolution Notes before resolving: whoever takes the next request reads them first.",
    "fieldname": "status",
    "fieldtype": "Select",
    "has_next_condition": 0,
@@ -89,7 +89,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Filled in on save from the person's current Care Assignment. Change it to hand the request to someone else. When the caregiver has a desk login, the request goes on their To Do list and they get a notice.",
+   "description": "Filled in from the person's current Care Assignment on save. Change it to hand the request to someone else. If the caregiver has a desk login, the request goes on their To Do list and they get a notice.",
    "fieldname": "caregiver",
    "fieldtype": "Link",
    "has_next_condition": 0,

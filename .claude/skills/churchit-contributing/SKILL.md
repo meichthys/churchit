@@ -112,7 +112,7 @@ See "Commits" and "Pull requests" below. Do not push or open the pull request un
 
 This covers manuals, the README, docstrings, commit messages and pull requests.
 
-- Write Simplified Technical English: short sentences, active voice, common words, one name for one thing.
+- Write naturally, the way you would explain it to a colleague: plain words, sentences that flow, and no more detail than the reader needs. Lead with what changed and why it matters.
 - Never write an em dash or an en dash, in any file. `test_house_style` fails on one. Rewrite the sentence with a comma, a colon, a full stop or "to".
 - Write the manuals for a church volunteer, not for a developer ([Documentation obligations](../../../AGENTS.md#documentation-obligations)).
 
@@ -171,7 +171,7 @@ Closes #<issue>
 <The contributor's reason, in their words.>
 
 ## What changed
-- <Behavior, settings, roles and permissions, patches, anything that a reviewer must know. No file names.>
+- <The three to five things a reviewer most needs to know. No file names.>
 
 ## Tests
 <The commands that you ran and their result. Name each failure that is also on develop.>

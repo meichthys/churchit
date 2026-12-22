@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 import frappe
 
+from churchit.cit_ministries.page.check_in.check_in import undo_check_in
 from churchit.cit_people.doctype.cit_follow_up_card.test_cit_follow_up_card import make_workflow
 from churchit.cit_people.followup import (
 	CARD,
@@ -19,6 +20,7 @@ from churchit.cit_people.followup import (
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
+	ensure_user,
 	force_single_church,
 	make_event,
 	make_person,
@@ -101,6 +103,24 @@ class TestFollowupTriggers(RollbackEachTest):
 			"Cit Event Check-In",
 		)
 		self.assertIsNone(check_in(second.name, self.person))
+
+	def test_undoing_a_first_check_in_closes_its_card_and_the_next_one_starts_another(self):
+		workflow_on("_Test Undone Check-In", ("First Check-In", None))
+		event = make_event("_Test Followup Mistaken Service").name
+		name = check_in(event, self.person)
+		started = start_check_in_cards(name)
+		frappe.set_user(ensure_user("_test_undo_volunteer@example.com", "_Test Undo", ("Church Check-In",)))
+
+		undo_check_in(name)
+
+		frappe.set_user("Administrator")
+		self.assertFalse(frappe.db.exists("Cit Event Check-In", name))
+		cards = frappe.get_all(CARD, {"person": self.person}, ["name", "status", "source_name", "outcome"])
+		self.assertEqual({card.name for card in cards}, set(started))
+		for card in cards:
+			self.assertEqual((card.status, card.source_name), (CLOSED, None))
+			self.assertEqual(card.outcome, "Closed when the check-in was undone.")
+		self.assertTrue(set(start_check_in_cards(check_in(event, self.person))) - set(started))
 
 	def test_a_volunteer_check_in_starts_no_card_and_leaves_the_first_check_in_to_come(self):
 		first_time = workflow_on("_Test First Check-In", ("First Check-In", None))

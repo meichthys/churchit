@@ -42,7 +42,7 @@
    "fieldtype": "Check",
    "in_list_view": 1,
    "label": "No Year",
-   "description": "Tick when only the month and day are known. The year in Date is then ignored."
+   "description": "Tick this if you only know the month and day. The year in Date is then ignored."
   },
   {
    "fieldname": "column_break_1",
@@ -65,7 +65,7 @@
   },
   {
    "depends_on": "eval:doc.event_type == \"Wedding\"",
-   "description": "Who the person married. Linking a spouse on the person fills it in.",
+   "description": "Who the person married. It's filled in when you link a spouse on the person.",
    "fieldname": "spouse",
    "fieldtype": "Link",
    "label": "Spouse",
@@ -84,7 +84,7 @@
  "grid_page_length": 50,
  "istable": 1,
  "links": [],
- "modified": "2026-12-11 15:28:05.546984",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Life Event",

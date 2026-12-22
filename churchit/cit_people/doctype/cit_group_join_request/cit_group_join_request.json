@@ -2,7 +2,7 @@
  "actions": [],
  "autoname": "GJR-.#####",
  "creation": "2026-10-23 22:01:00.000000",
- "description": "A person's request to join a group that needs a leader's approval. A member asks from the portal or the group finder, the group's leaders get an email, and a leader approves or denies it on the Lead a Group page. Approval adds the person to the group.",
+ "description": "A person's request to join a group that needs a leader's approval. When a member asks from the portal or the group finder, the group's leaders get an email, and a leader approves or denies it on the Lead a Group page. Approving it adds the person to the group.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-people",
  "engine": "InnoDB",
@@ -24,7 +24,8 @@
    "label": "Person",
    "options": "Cit Person",
    "reqd": 1,
-   "set_only_once": 1
+   "set_only_once": 1,
+   "search_index": 1
   },
   {
    "fetch_from": "person.full_name",
@@ -63,7 +64,7 @@
   },
   {
    "default": "Requested",
-   "description": "A leader decides a request on the Lead a Group page, or staff use Approve and Deny on this form. Approval adds the person to the group.",
+   "description": "A leader decides on a request on the Lead a Group page, or staff use Approve and Deny on this form. Approving it adds the person to the group.",
    "fieldname": "status",
    "fieldtype": "Select",
    "in_list_view": 1,
@@ -93,7 +94,7 @@
  ],
  "grid_page_length": 50,
  "links": [],
- "modified": "2026-11-15 02:36:18.637797",
+ "modified": "2026-12-22 00:56:44.667210",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Group Join Request",

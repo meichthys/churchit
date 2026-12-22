@@ -78,7 +78,8 @@
    "fieldtype": "Link",
    "label": "Person",
    "options": "Cit Person",
-   "read_only": 1
+   "read_only": 1,
+   "search_index": 1
   },
   {
    "fieldname": "section_break_answers",
@@ -124,7 +125,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-11-15 02:36:44.707885",
+ "modified": "2026-12-22 00:56:44.667210",
  "modified_by": "Administrator",
  "module": "Cit Setup",
  "name": "Cit Form Response",

@@ -116,7 +116,7 @@
   },
   {
    "default": "Regular",
-   "description": "Guest: a visitor added at the station. Volunteer: someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card.",
+   "description": "Guest is a visitor added at the station. Volunteer is someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card.",
    "fieldname": "check_in_kind",
    "fieldtype": "Select",
    "in_list_view": 1,
@@ -188,7 +188,7 @@
    "fieldtype": "Column Break"
   },
   {
-   "description": "Pickup code printed on this person's name tag and the family's pickup tag. Set when Print Security Codes is enabled in Check-In Settings.",
+   "description": "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings.",
    "fieldname": "security_code",
    "fieldtype": "Data",
    "in_list_view": 1,
@@ -205,7 +205,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-11-15 15:18:37.971406",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Ministries",
  "name": "Cit Event Check-In",

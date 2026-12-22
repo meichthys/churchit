@@ -82,7 +82,7 @@
   },
   {
    "default": "Draft",
-   "description": "Church Staff can read minutes only when they are Published. Church Managers read them at every status.",
+   "description": "Church Staff can read minutes only when they are Published. Church Managers can read them at every status.",
    "fieldname": "status",
    "fieldtype": "Select",
    "in_list_view": 1,
@@ -151,7 +151,7 @@
  ],
  "grid_page_length": 50,
  "links": [],
- "modified": "2026-11-17 01:17:52.754320",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Operations",
  "name": "Cit Meeting Minutes",

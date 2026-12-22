@@ -6,7 +6,7 @@
  "idx": 0,
  "include_name_field": 0,
  "is_standard": 1,
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 21:54:20.000000",
  "modified_by": "Administrator",
  "module": "Cit Setup",
  "name": "Email Account Setup",
@@ -16,19 +16,20 @@
  "save_on_complete": 1,
  "steps": [
   {
-   "description": "The full email address for this account, e.g. <code>office@gracechurch.org</code>. Make sure the domain (the part after <strong>@</strong>) matches an Email Domain you have already created, since the site takes the server settings from that domain.",
+   "description": "The address the church sends from, e.g. <code>office@gracechurch.org</code>. Use a mailbox you can sign in to.<br><br><b>Enter an Email Address to continue.</b>",
    "field": "",
    "fieldname": "email_id",
    "fieldtype": "Data",
-   "has_next_condition": 0,
+   "has_next_condition": 1,
    "is_table_field": 0,
    "label": "Email Address",
+   "next_step_condition": "eval: doc.email_id",
    "parent_field": "",
    "position": "Right",
    "title": "Email Address"
   },
   {
-   "description": "A short label for this account, e.g. <em>Office</em>, <em>Pastor Inbox</em>, or <em>Giving</em>. This is how the account will appear in lists and selectors. It doesn't need to match the email address.",
+   "description": "A short label for this account, e.g. <em>Office</em>, <em>Pastor Inbox</em>, or <em>Giving</em>. It's what you'll see in lists and selectors, and it doesn't need to match the email address.",
    "field": "",
    "fieldname": "email_account_name",
    "fieldtype": "Data",
@@ -40,7 +41,7 @@
    "title": "Account Name"
   },
   {
-   "description": "Check this to pull messages from this mailbox into this site. Incoming emails appear in the <a href=\"/app/communication\">Communication</a> inbox and can be linked to records like Prayer Requests, People, and Letters. When you check it, <strong>Default Incoming</strong> appears. Tick that on the one account that gets mail addressed to no specific inbox.",
+   "description": "Tick this only if the site should read the mail that arrives in this mailbox, such as replies and bounce reports. Its server settings then show on the <b>Incoming</b> tab. If you only want to send email, leave it off.",
    "field": "",
    "fieldname": "enable_incoming",
    "fieldtype": "Check",
@@ -52,31 +53,32 @@
    "title": "Enable Incoming"
   },
   {
-   "description": "Check this to send mail through this account. Notifications, replies, and the \"Send\" button on Communications will use this account's SMTP credentials. When you check it, <strong>Default Outgoing</strong> appears. Tick that on the one account whose address is the From address when no account is chosen.",
+   "description": "Tick this so the site can send email through this account. The server settings then show on the <b>Outgoing</b> tab.<br><br><b>Tick Enable Outgoing to continue.</b>",
    "field": "",
    "fieldname": "enable_outgoing",
    "fieldtype": "Check",
-   "has_next_condition": 0,
+   "has_next_condition": 1,
    "is_table_field": 0,
    "label": "Enable Outgoing",
+   "next_step_condition": "eval: doc.enable_outgoing",
    "parent_field": "",
    "position": "Right",
    "title": "Enable Outgoing"
   },
   {
-   "description": "Select the <a href=\"/app/email-domain\">Email Domain</a> you set up earlier. The incoming/outgoing server and port settings will be inherited from it, so you don't have to enter them again.",
+   "description": "If your provider is in the list, pick it here (e.g. <b>GMail</b> for Gmail and Google Workspace) and the server settings on the <b>Outgoing</b> tab fill in for you. For any other provider, leave this empty and type the server settings on the <b>Outgoing</b> tab. If a System Manager has set up an Email Domain for your address, leave this empty and pick it under <b>Domain</b> instead.",
    "field": "",
-   "fieldname": "domain",
-   "fieldtype": "Link",
+   "fieldname": "service",
+   "fieldtype": "Select",
    "has_next_condition": 0,
    "is_table_field": 0,
-   "label": "Domain",
+   "label": "Service",
    "parent_field": "",
    "position": "Right",
-   "title": "Domain"
+   "title": "Service"
   },
   {
-   "description": "The password for this mailbox. If your provider uses two-factor authentication (Gmail, Microsoft 365, etc.), generate an <strong>app password</strong> in your provider's security settings and use that here instead of your regular password.",
+   "description": "The password for this mailbox. Gmail, Google Workspace and Yahoo only accept an <strong>app password</strong>: turn on 2-step verification, then create one in your email account's security settings and paste it here. Microsoft 365 and Outlook.com don't accept a password from other apps at all, so set <b>Method</b> to OAuth and follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a>.",
    "field": "",
    "fieldname": "password",
    "fieldtype": "Password",
@@ -86,6 +88,42 @@
    "parent_field": "",
    "position": "Right",
    "title": "Password"
+  },
+  {
+   "description": "Tick this on the church's main account. The site sends church emails, notifications and invitations from it whenever no other account is chosen.",
+   "field": "",
+   "fieldname": "default_outgoing",
+   "fieldtype": "Check",
+   "has_next_condition": 0,
+   "is_table_field": 0,
+   "label": "Default Outgoing",
+   "parent_field": "",
+   "position": "Right",
+   "title": "Default Outgoing"
+  },
+  {
+   "description": "Your provider's outgoing (SMTP) server, e.g. <code>smtp.gmail.com</code>. Picking a <b>Service</b> fills this in. Otherwise, search your provider's help pages for \"SMTP settings\", or look in the settings of an email app that already sends from this address. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for.",
+   "field": "",
+   "fieldname": "smtp_server",
+   "fieldtype": "Data",
+   "has_next_condition": 0,
+   "is_table_field": 0,
+   "label": "Outgoing Server",
+   "parent_field": "",
+   "position": "Right",
+   "title": "Outgoing Server"
+  },
+  {
+   "description": "The outgoing server's port, from the same SMTP settings: usually <b>587</b> with <b>Use TLS</b> ticked, or <b>465</b> with <b>Use SSL</b> ticked. Tick only one of the two. When you save, the site signs in to the server to check the settings.",
+   "field": "",
+   "fieldname": "smtp_port",
+   "fieldtype": "Data",
+   "has_next_condition": 0,
+   "is_table_field": 0,
+   "label": "Port",
+   "parent_field": "",
+   "position": "Right",
+   "title": "Port"
   }
  ],
  "title": "Set Up an Email Account"

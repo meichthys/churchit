@@ -145,7 +145,7 @@
    "options": "URL"
   },
   {
-   "description": "An https link to this church's live stream, shown at /live on the website. A YouTube video link, a youtube.com/channel/CHANNEL_ID/live link, or a Let's Church, PeerTube or Owncast player link plays on the page. A youtube.com/@name/live link and any other link open directly. A branch without one uses its parent church's link.",
+   "description": "An https link to this church's live stream, shown at /live on the website. A YouTube video link, a youtube.com/channel/CHANNEL_ID/live link, or a Let's Church, PeerTube or Owncast player link plays on the page. A youtube.com/@name/live link, or any other link, opens directly. A branch without a link uses its parent church's.",
    "fieldname": "live_stream_url",
    "fieldtype": "Data",
    "label": "Live Stream Link",
@@ -172,7 +172,7 @@
    "fieldtype": "Column Break"
   },
   {
-   "description": "The translation verses are printed in on bulletins and slides, and the one the Bible reader opens first. Branch churches without their own use this one.",
+   "description": "The translation used for verses printed on bulletins and slides, and the one the Bible reader opens first. Branch churches without their own use this one.",
    "fieldname": "default_bible_translation",
    "fieldtype": "Link",
    "label": "Default Bible Translation",
@@ -181,7 +181,7 @@
   },
   {
    "default": "0",
-   "description": "Tick this where people must agree before the church contacts them, as in the UK and the EU. When it is not ticked, the church may contact people until they ask it to stop.",
+   "description": "Tick this where people must agree before the church contacts them, as in the UK and the EU. If it's not ticked, the church may contact people until they ask it to stop.",
    "fieldname": "contact_only_with_consent",
    "fieldtype": "Check",
    "label": "Contact People Only With Their Consent",
@@ -189,7 +189,7 @@
   },
   {
    "default": "0",
-   "description": "When a person's primary phone cannot get texts, tick this to text their first number that can. When it is not ticked, that person gets no texts.",
+   "description": "Tick this so that when a person's primary phone can't get texts, the text goes to their first number that can. If it's not ticked, that person gets no texts.",
    "fieldname": "text_another_number",
    "fieldtype": "Check",
    "label": "Text Another Number When the Primary Cannot Get Texts",
@@ -227,7 +227,7 @@
    "fieldtype": "Section Break"
   },
   {
-   "description": "A short description of the church. The About Us web page shows it.",
+   "description": "A short description of the church, shown on the About Us web page.",
    "fieldname": "about",
    "fieldtype": "Text Editor",
    "label": "About"
@@ -262,7 +262,7 @@
    "options": "Cit Church"
   },
   {
-   "description": "Short name used where the full one will not fit. No two churches may share one.",
+   "description": "Short name used where the full one won't fit. No two churches may share one.",
    "fieldname": "abbreviation",
    "fieldtype": "Data",
    "in_preview": 1,
@@ -289,7 +289,7 @@
  "index_web_pages_for_search": 1,
  "is_tree": 1,
  "links": [],
- "modified": "2026-11-24 21:00:00.000000",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit Foundations",
  "name": "Cit Church",

@@ -66,6 +66,7 @@ def set_report_link_titles(columns, data):
 					doctype,
 					filters={"name": ("in", list(names))},
 					fields=["name", meta.title_field],
+					order_by=None,
 					as_list=True,
 				)
 			)
@@ -100,6 +101,7 @@ def set_report_link_titles(columns, data):
 						linked_dt,
 						filters={"name": ("in", list(names))},
 						fields=["name", linked_meta.title_field],
+						order_by=None,
 						as_list=True,
 					)
 				)

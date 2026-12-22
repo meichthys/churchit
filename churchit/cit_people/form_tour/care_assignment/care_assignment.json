@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-12-03 02:01:55.636506",
+ "modified": "2026-12-21 15:52:13.878810",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Care Assignment",
@@ -53,7 +53,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Assignments are read by date: the caregiver on duty is whoever's assignment covers today.",
+   "description": "Assignments go by date: the caregiver on duty is the one whose assignment covers today.",
    "fieldname": "start_date",
    "fieldtype": "Date",
    "has_next_condition": 0,
@@ -71,7 +71,7 @@
    "ui_tour": 0
   },
   {
-   "description": "Leave it empty for an open-ended assignment. When care passes to someone else, end this row and add a new one rather than editing this one, so the history survives.",
+   "description": "Leave it empty for an open-ended assignment. When care passes to someone else, end this row and add a new one instead of editing it, so you keep the history.",
    "fieldname": "end_date",
    "fieldtype": "Date",
    "has_next_condition": 0,
