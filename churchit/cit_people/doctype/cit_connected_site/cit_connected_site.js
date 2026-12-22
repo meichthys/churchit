@@ -47,7 +47,7 @@ function get_actions(frm) {
 			from: ["Approved"],
 			question: () =>
 				__(
-					"Stop {0}? It cannot send new replies or see member details. Withdrawals still come in.",
+					"Stop {0}? It cannot send new replies or see member details. Churchit still takes back a reply that a friend withdraws.",
 					[app()],
 				),
 		},

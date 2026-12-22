@@ -20,6 +20,10 @@ Any member with a login can ask to connect an app, but only a System Manager, or
 3. In **Churches**, remove any church that shouldn't get people from this app. **Cards a Day** is the most cards the app can send in one day.
 4. Click **Approve**.
 
+:::caution[An app that asks for All]
+A real connection never asks for **All**. If the Allow screen says **All**, click **Deny**.
+:::
+
 ## Stop a site
 
 Click **Stop**, and the app can no longer send people or see anything about your members. If a friend withdraws their reply after that, Churchit still takes it back. Click **Start Again** to let the app back in.

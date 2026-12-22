@@ -1096,11 +1096,13 @@ Three OAuth rules keep such a token from doing anything but `connect`:
 - An `ibt.` token can only POST `ibt_people.connect`, with no `cmd` (`limit_connected_site_tokens`).
 
 Only an approver (`cit_ai_settings.can_loosen()`) changes a registration, also through REST, and its
-key never changes. `is_connected_sites_on()` closes registration, sign-in, cards and facts, but
-withdrawals, status checks, unlinks and disconnects still go through, so a friend's withdrawal always
-reaches the church. EvangelizeIT refuses a long title or contact line, or one with `<` or `>`, so
-send them through `clean_text`. `refuse_framing_of_sign_in` stops other sites from framing Frappe's
-OAuth pages. `tell_approvers` sends the notices, and the daily `remove_unused_registrations` removes
+key never changes. A sign-in approves nothing when Frappe can skip the Allow screen (Skip
+Authorization in OAuth Settings, or on the client), so the site waits for an approver. When the
+switch is off, registration, sign-in, cards and facts are refused, but withdrawals, status checks,
+unlinks and disconnects still go through, so a friend's withdrawal always reaches the church.
+EvangelizeIT refuses a long title or contact line, or one with `<` or `>`, so send them through
+`clean_text`. `refuse_framing_of_sign_in` stops other sites from framing Frappe's OAuth pages.
+`tell_approvers` sends the notices, and the daily `remove_unused_registrations` removes
 registrations that nobody signed in to and sign-ins that no app finished.
 
 ## The switch

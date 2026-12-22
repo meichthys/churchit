@@ -141,7 +141,7 @@ class NotInChurch(CallRefused, frappe.PermissionError):
 
 
 class UnknownSite(CallRefused, frappe.AuthenticationError):
-	text = N_("This church site does not know this app site.")
+	text = N_("This church site does not know this connected app.")
 
 
 class SignatureRefused(CallRefused, frappe.AuthenticationError):
@@ -182,7 +182,7 @@ class TooManyWaiting(CallRefused, frappe.RateLimitExceededError):
 
 
 class DailyCapReached(CallRefused, frappe.RateLimitExceededError):
-	text = N_("This app sent the most replies for today.")
+	text = N_("This app has reached its limit of replies for today.")
 
 
 def refuse(error: type[CallRefused], text: str | None = None) -> None:
@@ -922,7 +922,9 @@ def tell_approvers_of_status(site, user: str | None = None) -> None:
 		)
 	else:
 		subject = _("{0} stopped its connection").format(app)
-		message = _("{0} will send no more replies. Withdrawals still come in.").format(app)
+		message = _(
+			"{0} will send no more replies. Churchit still takes back a reply that a friend withdraws."
+		).format(app)
 	tell_approvers(subject, message, site.name, email=site.status == WAITING)
 
 

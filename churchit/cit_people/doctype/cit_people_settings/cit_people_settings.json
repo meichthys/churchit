@@ -120,7 +120,7 @@
   },
   {
    "default": "1",
-   "description": "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but withdrawals still come in.",
+   "description": "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws.",
    "fieldname": "allow_connected_sites",
    "fieldtype": "Check",
    "label": "Take Connections from Apps on Other Sites",
@@ -204,7 +204,7 @@
  "grid_page_length": 50,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-21 18:30:00.000000",
+ "modified": "2026-12-21 19:50:00.000000",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit People Settings",

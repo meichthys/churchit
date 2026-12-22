@@ -7341,6 +7341,11 @@ msgstr ""
 msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "<span class=\"manual-callout manual-callout-caution\">An app that asks for All</span><br>A real connection never asks for <b>All</b>. If the Allow screen says <b>All</b>, click <b>Deny</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -11138,7 +11143,7 @@ msgstr ""
 #. Description of the 'Take Connections from Apps on Other Sites' (Check) field
 #. in DocType 'Cit People Settings'
 #: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.json:123
-msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but withdrawals still come in."
+msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
 msgstr ""
 
 #: churchit/ai/switch.py:209
@@ -32384,9 +32389,9 @@ msgstr ""
 msgid "Stop {0} emails from {1} to {2}?"
 msgstr ""
 
-#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.js:51
+#: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.js:50
 #, python-brace-format
-msgid "Stop {0}? It cannot send new replies or see member details. Withdrawals still come in."
+msgid "Stop {0}? It cannot send new replies or see member details. Churchit still takes back a reply that a friend withdraws."
 msgstr ""
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Connected Site'
@@ -35485,8 +35490,8 @@ msgstr ""
 msgid "This app cannot send replies to this church."
 msgstr ""
 
-#: churchit/cit_people/connected_sites.py:183
-msgid "This app sent the most replies for today."
+#: churchit/cit_people/connected_sites.py:185
+msgid "This app has reached its limit of replies for today."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -35580,12 +35585,12 @@ msgstr ""
 msgid "This church is published to the public website"
 msgstr ""
 
-#: churchit/cit_people/connected_sites.py:142
-msgid "This church site does not know this app site."
-msgstr ""
-
 #: churchit/cit_people/connected_sites.py:150
 msgid "This church site does not know this app."
+msgstr ""
+
+#: churchit/cit_people/connected_sites.py:144
+msgid "This church site does not know this connected app."
 msgstr ""
 
 #: churchit/cit_people/connected_sites.py:118
@@ -41334,9 +41339,9 @@ msgstr ""
 msgid "{0} will no longer receive {1} emails from {2}."
 msgstr ""
 
-#: churchit/cit_people/connected_sites.py:893
+#: churchit/cit_people/connected_sites.py:927
 #, python-brace-format
-msgid "{0} will send no more replies. Withdrawals still come in."
+msgid "{0} will send no more replies. Churchit still takes back a reply that a friend withdraws."
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_person/cit_person.js:206
