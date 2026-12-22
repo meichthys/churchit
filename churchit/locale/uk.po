@@ -8138,8 +8138,8 @@ msgstr "Додає розлінієну сторінку для рукописн
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Додає ближче до кінця список днів народження в календарному порядку."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Додає список активних груп із назвою та описом кожної."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Додає список активних груп, у яких позначено «Показувати в довіднику», із назвою та описом кожної."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Додає список церковних посад і людей, які обіймають кожну з них сьогодні."
@@ -17173,11 +17173,11 @@ msgstr "Дозвольте членам виправляти власну від
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Дозволяє довіднику церкви називати учасників цієї групи: під групою, коли позначено параметри «Список груп» і «Учасники груп», і під кожним учасником, коли позначено параметр «Назви груп».\n"
-"Не позначайте, якщо склад групи має залишатися приватним."
+"Дозволяє довіднику церкви показувати цю групу й називати її учасників, коли позначено параметри груп у довіднику.\n"
+"Не позначайте, якщо група має залишатися приватною."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "Станція чек-іну ніколи не показує цей р�
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "Довідник церкви це друкована (або PDF) книга вашої церковної родини: кожне домогосподарство з фото, іменами, телефонами, електронними адресами та адресою й додатковими сторінками, як-от дні народження, групи та місіонери. Створюють його «Працівники церкви» та «Адміністратор церкви»."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "Довідник церкви пропускає кожну групу, у якої не позначено <b>Показувати в довіднику</b>."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

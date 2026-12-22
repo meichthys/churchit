@@ -8138,8 +8138,8 @@ msgstr "Vonalazott oldalt ad hozzá a kézzel írt jegyzetekhez."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "A végéhez közel hozzáadja a születésnapok listáját, naptári sorrendben."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Hozzáadja az aktív csoportok listáját, mindegyik nevével és leírásával."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Hozzáadja azoknak az aktív csoportoknak a listáját, amelyeknél a Megjelenítés a címtárban be van jelölve, mindegyik nevével és leírásával."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Hozzáadja a gyülekezeti tisztségek listáját azokkal a személyekkel, akik ma betöltik őket."
@@ -17173,11 +17173,11 @@ msgstr "Engedje, hogy a tagok a portál Jelenlét oldalán kijavítsák a saját
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Lehetővé teszi, hogy a Gyülekezeti címtár megnevezze ennek a csoportnak a tagjait: a csoport alatt, ha a címtár Csoportok listája és Csoporttagok lehetősége be van jelölve, és minden tag alatt, ha a Csoportnevek lehetőség be van jelölve.\n"
-"Hagyja üresen, ha a csoport tagjai nem nyilvánosak."
+"Lehetővé teszi, hogy a Gyülekezeti címtár megjelenítse ezt a csoportot és megnevezze a tagjait, ha a címtár csoportokra vonatkozó lehetőségei be vannak jelölve.\n"
+"Hagyja üresen, ha a csoport nem nyilvános."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "A Beléptetőpont soha nem mutatja ezt a szakaszt."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "A Gyülekezeti címtár a gyülekezeti család nyomtatott (vagy PDF) könyve: minden háztartás a fényképével, nevével, telefonszámaival, e-mailjeivel és címével, valamint extra oldalak, például születésnapok, csoportok és misszionáriusok. A Gyülekezeti munkatársak és a Gyülekezeti adminisztrátorok készítik."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "A Gyülekezeti címtár kihagy minden olyan csoportot, amelynél a <b>Megjelenítés a címtárban</b> nincs bejelölve."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

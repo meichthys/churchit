@@ -8138,8 +8138,8 @@ msgstr "Qoʻlda eslatma yozish uchun chiziqli sahifa qoʻshadi."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Oxiriga yaqin joyga tugʻilgan kunlar roʻyxatini taqvim tartibida qoʻshadi."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Faol guruhlar roʻyxatini har birining nomi va tavsifi bilan qoʻshadi."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Maʼlumotnomada koʻrsatish belgilangan faol guruhlar roʻyxatini har birining nomi va tavsifi bilan qoʻshadi."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Jamoat lavozimlari roʻyxatini bugun har birini egallab turgan odamlar bilan qoʻshadi."
@@ -17173,11 +17173,11 @@ msgstr "Aʼzolarga allaqachon boʻlib oʻtgan yigʻilishlar uchun portal Davomat
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Jamoat maʼlumotnomasida shu guruh aʼzolarining nomlari chiqishiga ruxsat beradi: maʼlumotnomaning Guruhlar roʻyxati va Guruh aʼzolari tanlovlari belgilanganda guruh ostida, Guruh nomlari tanlovi belgilanganda esa har bir aʼzo ostida.\n"
-"Guruh aʼzolari maxfiy qolishi kerak boʻlsa, uni belgilamang."
+"Maʼlumotnomaning guruh tanlovlari belgilanganda Jamoat maʼlumotnomasida shu guruh koʻrsatilishiga va aʼzolarining nomlari chiqishiga ruxsat beradi.\n"
+"Guruh maxfiy qolishi kerak boʻlsa, uni belgilamang."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "Kelish qaydi nuqtasi bu boʻlimni hech qachon koʻrsatmaydi."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "Jamoat maʼlumotnomasi jamoat oilangizning chop etiladigan (yoki PDF) kitobi: har bir xonadon surati, ismlari, telefon raqamlari, elektron pochtalari va manzili bilan, hamda tugʻilgan kunlar, guruhlar va missionerlar kabi qoʻshimcha sahifalar. Uni Jamoat xodimlari va Jamoat menejerlari tayyorlaydi."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "Jamoat maʼlumotnomasi <b>Maʼlumotnomada koʻrsatish</b> belgilanmagan har qanday guruhni tashlab ketadi."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

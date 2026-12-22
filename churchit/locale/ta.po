@@ -8138,8 +8138,8 @@ msgstr "கையால் குறிப்புகள் எழுத, க�
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "இறுதிக்கு அருகில், நாட்காட்டி வரிசையில் பிறந்தநாட்களின் பட்டியலைச் சேர்க்கும்."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "செயலில் உள்ள குழுக்களின் பட்டியலை, ஒவ்வொன்றின் பெயருடனும் விளக்கத்துடனும் சேர்க்கும்."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "அடைவில் காட்டு என்பது டிக் செய்யப்பட்ட, செயலில் உள்ள குழுக்களின் பட்டியலை, ஒவ்வொன்றின் பெயருடனும் விளக்கத்துடனும் சேர்க்கும்."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "சபைப் பொறுப்புகளின் பட்டியலை, இன்று ஒவ்வொன்றையும் வகிப்பவர்களுடன் சேர்க்கும்."
@@ -17173,11 +17173,11 @@ msgstr "ஏற்கெனவே நடந்த கூடுகைகளுக�
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"சபை அடைவில் இந்தக் குழுவின் உறுப்பினர்களின் பெயர்கள் வர அனுமதிக்கிறது: அதன் குழுப் பட்டியல், குழு உறுப்பினர்கள் விருப்பங்கள் டிக் செய்யப்பட்டிருந்தால் குழுவின் கீழ், அதன் குழுப் பெயர்கள் விருப்பம் டிக் செய்யப்பட்டிருந்தால் ஒவ்வோர் உறுப்பினரின் கீழ்.\n"
-"குழுவின் உறுப்பினர்கள் வெளியே தெரியக்கூடாது என்றால் இதை டிக் செய்யாமல் விடவும்."
+"அடைவின் குழு விருப்பங்கள் டிக் செய்யப்பட்டிருந்தால், சபை அடைவு இந்தக் குழுவைக் காட்டவும் அதன் உறுப்பினர்களின் பெயர்களைக் குறிப்பிடவும் அனுமதிக்கிறது.\n"
+"குழு வெளியே தெரியக்கூடாது என்றால் இதை டிக் செய்யாமல் விடவும்."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "செக்-இன் நிலையம் இந்தப் பக�
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "சபை அடைவு உங்கள் சபைக் குடும்பத்தின் அச்சிடப்பட்ட (அல்லது PDF) புத்தகம்: ஒவ்வொரு வீட்டாரும் அதன் புகைப்படம், பெயர்கள், தொலைபேசி எண்கள், மின்னஞ்சல்கள், முகவரியுடன், பிறந்தநாட்கள், குழுக்கள், மிஷனரிகள் போன்ற கூடுதல் பக்கங்களுடன். சபைப் பணியாளர்களும் சபை மேலாளர்களும் அதை உருவாக்குகிறார்கள்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "<b>அடைவில் காட்டு</b> என்பது டிக் செய்யப்படாத எந்தக் குழுவும் சபை அடைவில் வராது."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

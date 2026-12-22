@@ -8138,8 +8138,8 @@ msgstr "Lägger till en linjerad sida för handskrivna anteckningar."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Lägger till en lista över födelsedagar mot slutet, i kalenderordning."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Lägger till en lista över de aktiva grupperna, med varje grupps namn och beskrivning."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Lägger till en lista över de aktiva grupper som har Visa i katalogen ikryssat, med varje grupps namn och beskrivning."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Lägger till en lista över uppdragen i församlingen, med de personer som har varje uppdrag i dag."
@@ -17173,11 +17173,11 @@ msgstr "Låt medlemmar rätta sin egen närvaro på portalsidan Närvaro, för s
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Låter Församlingskatalogen namnge den här gruppens medlemmar: under gruppen när katalogens alternativ Grupplista och Gruppmedlemmar är ikryssade, och under varje medlem när alternativet Gruppnamn är ikryssat.\n"
-"Lämna den okryssad om gruppens medlemmar ska förbli privata."
+"Låter Församlingskatalogen visa den här gruppen och namnge dess medlemmar när katalogens gruppalternativ är ikryssade.\n"
+"Lämna den okryssad om gruppen ska förbli privat."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "Incheckningsstationen visar aldrig det här avsnittet."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "Församlingskatalogen är en tryckt (eller PDF) bok över din församlingsfamilj: varje hushåll med sitt foto, sina namn, telefonnummer, e-postadresser och sin adress, och extra sidor som födelsedagar, grupper och missionärer. Församlingspersonal och församlingsadministratörer gör den."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "Församlingskatalogen utelämnar alla grupper som inte har <b>Visa i katalogen</b> ikryssat."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

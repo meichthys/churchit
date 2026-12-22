@@ -8138,8 +8138,8 @@ msgstr "손으로 쓰는 메모를 위한 줄 쳐진 페이지를 추가합니�
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "끝부분에 생일 목록을 달력 순서대로 추가합니다."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "활성 그룹의 목록을 각 그룹의 이름과 설명과 함께 추가합니다."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "요람에 표시가 체크된 활성 그룹의 목록을 각 그룹의 이름과 설명과 함께 추가합니다."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "교회 직책의 목록을 현재 각 직책을 맡고 있는 사람들과 함께 추가합니다."
@@ -17173,11 +17173,11 @@ msgstr "교인이 포털의 출석 페이지에서 이미 지난 행사에 대�
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"교회 요람에 이 그룹의 구성원 이름을 싣습니다. 그룹 목록과 그룹원 옵션이 체크되어 있으면 그룹 아래에, 그룹 이름 옵션이 체크되어 있으면 각 구성원 아래에 표시됩니다.\n"
-"구성원을 비공개로 두어야 하는 그룹은 체크하지 마십시오."
+"요람의 그룹 옵션이 체크되어 있으면 교회 요람에 이 그룹을 표시하고 구성원 이름을 싣습니다.\n"
+"비공개로 두어야 하는 그룹은 체크하지 마십시오."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "체크인 스테이션에는 이 섹션이 절대 표시되지 않습니
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "교회 요람은 교회 가족을 담은 인쇄본(또는 PDF) 책입니다: 각 가정의 사진, 이름, 전화번호, 이메일, 주소가 들어가고, 생일, 그룹, 선교사 같은 추가 페이지도 들어갑니다. 교회 직원과 교회 관리자가 만듭니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "교회 요람에는 <b>요람에 표시</b>가 체크되지 않은 그룹이 나오지 않습니다."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

@@ -8138,8 +8138,8 @@ msgstr "လက်ရေးမှတ်စုများအတွက် မျ�
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "အဆုံးနားတွင် မွေးနေ့စာရင်းကို ပြက္ခဒိန် အစီအစဉ်အတိုင်း ထည့်သည်။"
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "အသက်ဝင်နေသော အုပ်စုများ စာရင်းကို အုပ်စုတစ်ခုစီ၏ အမည်နှင့် ဖော်ပြချက်တို့ဖြင့် ထည့်သည်။"
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "လမ်းညွှန်တွင် ပြရန်ကို အမှန်ခြစ်ထားပြီး အသက်ဝင်နေသော အုပ်စုများ စာရင်းကို အုပ်စုတစ်ခုစီ၏ အမည်နှင့် ဖော်ပြချက်တို့ဖြင့် ထည့်သည်။"
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "အသင်းတော် ရာထူးများ စာရင်းကို ယနေ့ ရာထူးတစ်ခုစီကို ထမ်းဆောင်နေသူများနှင့်အတူ ထည့်သည်။"
@@ -17173,11 +17173,11 @@ msgstr "ပေါ်တယ် တက်ရောက်မှု စာမျက�
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"အသင်းတော် လမ်းညွှန်တွင် ဤအုပ်စု၏ အဖွဲ့ဝင်များ အမည်ကို ဖော်ပြခွင့်ပေးသည်: ၎င်း၏ အုပ်စု စာရင်းနှင့် အုပ်စုဝင်များ ရွေးချယ်စရာများကို အမှန်ခြစ်ထားလျှင် အုပ်စုအောက်တွင်၊ အုပ်စု အမည်များ ရွေးချယ်စရာကို အမှန်ခြစ်ထားလျှင် အဖွဲ့ဝင်တစ်ဦးစီ၏အောက်တွင်။\n"
-"အုပ်စု၏ အဖွဲ့ဝင်များကို လူသိမခံသင့်လျှင် အမှန်မခြစ်ဘဲ ထားပါ။"
+"လမ်းညွှန်၏ အုပ်စု ရွေးချယ်စရာများကို အမှန်ခြစ်ထားလျှင် အသင်းတော် လမ်းညွှန်တွင် ဤအုပ်စုကို ပြပြီး ၎င်း၏ အဖွဲ့ဝင်များ အမည်ကို ဖော်ပြခွင့်ပေးသည်။\n"
+"အုပ်စုကို လူသိမခံသင့်လျှင် အမှန်မခြစ်ဘဲ ထားပါ။"
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "ချက်အင် စခန်းသည် ဤအပိုင်း�
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "အသင်းတော် လမ်းညွှန်သည် သင့်အသင်းတော် မိသားစု၏ ပရင့်ထုတ်ထားသော (သို့မဟုတ် PDF) စာအုပ်ဖြစ်သည်: အိမ်ထောင်စုတစ်ခုစီ၏ ဓာတ်ပုံ၊ အမည်များ၊ ဖုန်းနံပါတ်များ၊ အီးမေးလ်များနှင့် လိပ်စာ၊ မွေးနေ့များ၊ အုပ်စုများနှင့် သာသနာပြုများကဲ့သို့ အပို စာမျက်နှာများ။ အသင်းတော် ဝန်ထမ်းနှင့် အသင်းတော် စီမံခန့်ခွဲသူများက ပြုလုပ်သည်။"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "အသင်းတော် လမ်းညွှန်တွင် <b>လမ်းညွှန်တွင် ပြရန်</b>ကို အမှန်မခြစ်ထားသော အုပ်စုများ မပါဝင်ပါ။"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

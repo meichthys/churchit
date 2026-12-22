@@ -8138,8 +8138,8 @@ msgstr "El yazısı notlar için çizgili bir sayfa ekler."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Sona yakın bir yere, takvim sırasına göre doğum günleri listesi ekler."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Aktif grupların, her birinin adı ve açıklamasıyla bir listesini ekler."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Rehberde Göster işaretli aktif grupların, her birinin adı ve açıklamasıyla bir listesini ekler."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Kilise pozisyonlarının, bugün her birinde olan bireylerle birlikte bir listesini ekler."
@@ -17173,11 +17173,11 @@ msgstr "Üyelerin, portaldaki Katılım sayfasında, gerçekleşmiş faaliyetler
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Kilise Rehberi'nin bu grubun üyelerini adlarıyla göstermesine izin verir: Grup Listesi ve Grup Üyeleri seçenekleri işaretliyse grubun altında, Grup Adları seçeneği işaretliyse her üyenin altında.\n"
-"Grubun üyeleri gizli kalmalıysa işaretlemeyin."
+"Rehberin grup seçenekleri işaretliyse Kilise Rehberi'nin bu grubu göstermesine ve üyelerini adlarıyla belirtmesine izin verir.\n"
+"Grup gizli kalmalıysa işaretlemeyin."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "Check-in İstasyonu bu bölümü hiçbir zaman göstermez."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "Kilise Rehberi, kilise ailenizin basılı (veya PDF) bir kitabıdır: her hane fotoğrafı, adları, telefon numaraları, e-postaları ve adresiyle, ayrıca doğum günleri, gruplar ve misyonerler gibi ek sayfalarla. Bunu Kilise Personeli ve Kilise Yöneticileri hazırlar."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "Kilise Rehberi, <b>Rehberde Göster</b> işaretli olmayan grupları dışarıda bırakır."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

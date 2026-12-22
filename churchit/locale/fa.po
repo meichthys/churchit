@@ -8138,8 +8138,8 @@ msgstr "یک صفحه خط‌دار برای یادداشت‌های دست‌ن
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "فهرستی از تولدها را، به ترتیب تقویم، نزدیک پایان اضافه می‌کند."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "فهرستی از گروه‌های فعال را، با نام و توضیح هر کدام، اضافه می‌کند."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "فهرستی از گروه‌های فعالی را که نمایش در فهرست تماس برایشان علامت خورده است، با نام و توضیح هر کدام، اضافه می‌کند."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "فهرستی از سمت‌های کلیسا را، همراه با افرادی که امروز هر سمت را بر عهده دارند، اضافه می‌کند."
@@ -17173,11 +17173,11 @@ msgstr "به اعضا اجازه دهید حضور خود را در صفحه ح�
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"اجازه می‌دهد فهرست تماس کلیسا نام اعضای این گروه را بیاورد: زیر گروه وقتی گزینه‌های فهرست گروه‌ها و اعضای گروه آن علامت خورده باشند، و زیر هر عضو وقتی گزینه نام گروه‌ها در آن علامت خورده باشد.\n"
-"اگر اعضای گروه باید خصوصی بمانند، آن را بدون علامت بگذارید."
+"اجازه می‌دهد فهرست تماس کلیسا این گروه را نشان دهد و نام اعضای آن را بیاورد، وقتی گزینه‌های گروه در فهرست تماس علامت خورده باشند.\n"
+"اگر گروه باید خصوصی بماند، آن را بدون علامت بگذارید."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "ایستگاه ثبت ورود هرگز این بخش را نشان نم
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "فهرست تماس کلیسا یک کتاب چاپی (یا PDF) از خانواده کلیسای شماست: هر خانوار با عکس، نام‌ها، شماره‌های تلفن، ایمیل‌ها و آدرسش، و صفحه‌های اضافه مانند تولدها، گروه‌ها و مبشران. کارکنان کلیسا و مدیران کلیسا آن را می‌سازند."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "فهرست تماس کلیسا هر گروهی را که <b>نمایش در فهرست تماس</b> برایش علامت نخورده باشد کنار می‌گذارد."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

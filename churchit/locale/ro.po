@@ -8138,8 +8138,8 @@ msgstr "Adaugă o pagină liniată pentru note scrise de mână."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Adaugă spre final o listă a zilelor de naștere, în ordine calendaristică."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Adaugă o listă a grupurilor active, cu numele și descrierea fiecăruia."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Adaugă o listă a grupurilor active care au Arată în agendă bifat, cu numele și descrierea fiecăruia."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Adaugă o listă a funcțiilor din biserică, cu persoanele care dețin astăzi fiecare funcție."
@@ -17173,11 +17173,11 @@ msgstr "Lăsați membrii să-și corecteze singuri prezența pe pagina Prezenț�
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Permite ca Agenda bisericii să numească membrii acestui grup: sub grup când opțiunile Listă de grupuri și Membrii grupului ale agendei sunt bifate și sub fiecare membru când opțiunea Numele grupurilor este bifată.\n"
-"Lăsați nebifat dacă membrii grupului trebuie să rămână privați."
+"Permite ca Agenda bisericii să arate acest grup și să îi numească membrii când opțiunile agendei pentru grupuri sunt bifate.\n"
+"Lăsați nebifat dacă grupul trebuie să rămână privat."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "Stația de check-in nu arată niciodată această secțiune."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "Agenda bisericii este o carte tipărită (sau PDF) a familiei bisericii dumneavoastră: fiecare gospodărie cu fotografia, numele, numerele de telefon, e-mailurile și adresa ei, plus pagini suplimentare, de exemplu zile de naștere, grupuri și misionari. Personalul bisericii și Administratorii bisericii o creează."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "Agenda bisericii omite orice grup care nu are <b>Arată în agendă</b> bifat."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

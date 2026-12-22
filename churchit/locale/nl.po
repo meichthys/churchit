@@ -8138,8 +8138,8 @@ msgstr "Voegt een gelinieerde pagina toe voor handgeschreven notities."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Voegt bijna aan het einde een lijst met verjaardagen toe, in kalendervolgorde."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Voegt een lijst van de actieve groepen toe, met elke naam en beschrijving."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Voegt een lijst toe van de actieve groepen waarbij Tonen in ledenlijst is aangevinkt, met elke naam en beschrijving."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Voegt een lijst van de functies in de kerk toe, met de personen die elke functie vandaag bekleden."
@@ -17173,11 +17173,11 @@ msgstr "Laat leden hun eigen aanwezigheid corrigeren op de portaalpagina Aanwezi
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Hiermee mag de Ledenlijst van de kerk de leden van deze groep noemen: onder de groep als de opties Groepenlijst en Groepsleden zijn aangevinkt, en onder elk lid als de optie Groepsnamen is aangevinkt.\n"
-"Laat dit uitgevinkt als de leden van de groep privé moeten blijven."
+"Hiermee mag de Ledenlijst van de kerk deze groep tonen en de leden ervan noemen als de groepsopties van de ledenlijst zijn aangevinkt.\n"
+"Laat dit uitgevinkt als de groep privé moet blijven."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "Het incheckstation toont dit onderdeel nooit."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "De ledenlijst van de kerk is een gedrukt (of pdf-)boek van uw kerkfamilie: elk huishouden met foto, namen, telefoonnummers, e-mailadressen en adres, en extra pagina's zoals verjaardagen, groepen en zendelingen. Kerkmedewerkers en kerkbeheerders maken hem."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "De Ledenlijst van de kerk laat elke groep weg waarbij <b>Tonen in ledenlijst</b> niet is aangevinkt."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

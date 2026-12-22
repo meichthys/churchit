@@ -8140,8 +8140,8 @@ msgstr "加入一頁有橫線的頁面，供手寫筆記使用。"
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "在接近結尾處加入生日名單，依日曆順序排列。"
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "加入活躍小組的清單，包含每個小組的名稱和說明。"
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "加入已勾選「在通訊錄中顯示」的活躍小組清單，包含每個小組的名稱和說明。"
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "加入教會職務的清單，以及目前擔任每項職務的人。"
@@ -17175,11 +17175,11 @@ msgstr "讓會友在入口網站的出席頁面更正自己的出席記錄，適
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"讓教會通訊錄列出此小組成員的姓名：勾選通訊錄的「小組名單」和「小組成員」選項時，列在小組之下；勾選「小組名稱」選項時，小組名稱列在每位成員之下。\n"
-"如果小組的成員應該保密，請不要勾選。"
+"勾選通訊錄的小組選項時，讓教會通訊錄顯示此小組並列出其成員的姓名。\n"
+"如果小組應該保密，請不要勾選。"
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25190,6 +25190,10 @@ msgstr "報到站絕不會顯示這個區塊。"
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "教會通訊錄是您教會家人的印刷（或 PDF）冊子：每個家庭附有照片、姓名、電話號碼、電子郵件和地址，以及額外的頁面，例如生日、小組和宣教士。教會同工和教會管理員負責製作。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "教會通訊錄不會列出未勾選<b>在通訊錄中顯示</b>的小組。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

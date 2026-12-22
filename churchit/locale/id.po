@@ -8138,8 +8138,8 @@ msgstr "Menambahkan halaman bergaris untuk catatan tulisan tangan."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Menambahkan daftar ulang tahun di dekat bagian akhir, berurutan menurut kalender."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Menambahkan daftar kelompok yang aktif, dengan nama dan deskripsi masing-masing."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Menambahkan daftar kelompok aktif yang Tampilkan di Direktori-nya dicentang, dengan nama dan deskripsi masing-masing."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Menambahkan daftar posisi gereja, dengan orang-orang yang memegang setiap posisi hari ini."
@@ -17173,11 +17173,11 @@ msgstr "Izinkan anggota memperbaiki kehadirannya sendiri di halaman Kehadiran pa
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Biarkan Direktori Jemaat menyebutkan anggota kelompok ini: di bawah kelompok jika opsi Daftar Kelompok dan Anggota Kelompok dicentang, dan di bawah setiap anggota jika opsi Nama Kelompok dicentang.\n"
-"Biarkan tidak dicentang untuk kelompok yang anggotanya harus tetap dirahasiakan."
+"Memungkinkan Direktori Jemaat menampilkan kelompok ini dan menyebutkan anggotanya jika opsi kelompok di direktori dicentang.\n"
+"Biarkan tidak dicentang jika kelompok ini harus tetap dirahasiakan."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "Pos Check-in tidak pernah menampilkan bagian ini."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "Direktori Jemaat adalah buku cetak (atau PDF) tentang keluarga besar gereja Anda: setiap rumah tangga dengan foto, nama, nomor telepon, email dan alamatnya, serta halaman tambahan seperti ulang tahun, kelompok dan misionaris. Staf Gereja dan Pengelola Gereja yang membuatnya."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "Direktori Jemaat tidak memuat kelompok yang <b>Tampilkan di Direktori</b>-nya tidak dicentang."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

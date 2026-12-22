@@ -8138,8 +8138,8 @@ msgstr "हाथ से लिखे नोट्स के लिए एक �
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "अंत के पास जन्मदिनों की सूची जोड़ता है, कैलेंडर के क्रम में।"
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "सक्रिय समूहों की सूची जोड़ता है, हर एक के नाम और विवरण के साथ।"
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "उन सक्रिय समूहों की सूची जोड़ता है जिनमें निर्देशिका में दिखाएँ पर टिक है, हर एक के नाम और विवरण के साथ।"
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "चर्च के पदों की सूची जोड़ता है, उन लोगों के साथ जो आज हर पद पर हैं।"
@@ -17173,11 +17173,11 @@ msgstr "सदस्यों को पोर्टल की उपस्थ�
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"चर्च निर्देशिका में इस समूह के सदस्यों के नाम आने देता है: जब उसके समूह सूची और समूह सदस्य विकल्पों पर टिक हो तो समूह के नीचे, और जब उसके समूहों के नाम विकल्प पर टिक हो तो हर सदस्य के नीचे।\n"
-"अगर समूह के सदस्य निजी रहने चाहिए, तो इस पर टिक न करें।"
+"जब निर्देशिका के समूह विकल्पों पर टिक हो, तो चर्च निर्देशिका को यह समूह दिखाने और इसके सदस्यों के नाम देने देता है।\n"
+"अगर समूह निजी रहना चाहिए, तो इस पर टिक न करें।"
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "चेक-इन स्टेशन यह अनुभाग कभी 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "चर्च निर्देशिका आपके चर्च परिवार की एक छपी (या PDF) पुस्तक है: हर घराना अपनी फ़ोटो, नामों, फ़ोन नंबरों, ईमेल और पते के साथ, और अतिरिक्त पृष्ठ जैसे जन्मदिन, समूह और मिशनरी। चर्च स्टाफ़ और चर्च प्रबंधक इसे बनाते हैं।"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "चर्च निर्देशिका हर उस समूह को छोड़ देती है जिसमें <b>निर्देशिका में दिखाएँ</b> पर टिक नहीं है।"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."

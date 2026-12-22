@@ -8138,8 +8138,8 @@ msgstr "Huongeza ukurasa wenye mistari kwa madokezo ya mkono."
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "Huongeza orodha ya siku za kuzaliwa karibu na mwisho, kwa mpangilio wa kalenda."
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "Huongeza orodha ya vikundi amilifu, pamoja na jina na maelezo ya kila kimoja."
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "Huongeza orodha ya vikundi amilifu vyenye Onyesha kwenye saraka imeteuliwa, pamoja na jina na maelezo ya kila kimoja."
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "Huongeza orodha ya nafasi za kanisa, pamoja na watu wanaoshikilia kila moja leo."
@@ -17173,11 +17173,11 @@ msgstr "Waruhusu washirika wasahihishe mahudhurio yao wenyewe kwenye ukurasa wa 
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"Ruhusu Saraka ya kanisa iwataje wanakikundi wa kikundi hiki: chini ya kikundi chaguo zake za Orodha ya vikundi na Wanakikundi zikiwa zimeteuliwa, na chini ya kila mwanakikundi chaguo lake la Majina ya vikundi likiwa limeteuliwa.\n"
-"Kiache bila kuteuliwa kwa kikundi ambacho wanakikundi wake wanapaswa kubaki siri."
+"Huruhusu Saraka ya kanisa ionyeshe kikundi hiki na iwataje wanakikundi wake, chaguo za vikundi za saraka zikiwa zimeteuliwa.\n"
+"Kiache bila kuteuliwa ikiwa kikundi kinapaswa kubaki siri."
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25188,6 +25188,10 @@ msgstr "Kituo cha kuwasili hakionyeshi kamwe kifungu hiki."
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "Saraka ya kanisa ni kitabu kilichochapishwa (au PDF) cha familia ya kanisa lako: kila kaya pamoja na picha yake, majina, namba za simu, barua pepe na anwani, na kurasa za ziada kama siku za kuzaliwa, vikundi na wamisionari. Wafanyakazi wa kanisa na Wasimamizi wa kanisa ndio wanaoiunda."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "Saraka ya kanisa huacha nje kikundi chochote ambacho <b>Onyesha kwenye saraka</b> haijateuliwa."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
