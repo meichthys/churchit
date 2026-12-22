@@ -14418,6 +14418,25 @@ msgstr ""
 msgid "Churchit runs the report again as you, so you get only what you're allowed to see. The AI gets at most 200 rows, and never a field that you're not allowed to read."
 msgstr ""
 
+#. Description of the Onboarding Step 'Email Configuration'
+#: churchit/cit_setup/onboarding_step/email_configuration/email_configuration.json:5
+msgid ""
+"Churchit sends church emails, notifications, giving statements, reminders and portal invitations through an email account, so nothing goes out until you set one up.\n"
+"\n"
+"**Who can do this:** only someone with the System Manager role. If you don't have it, ask the person who manages your site to do this step, or skip it for now.\n"
+"\n"
+"**What you'll need from your email provider:**\n"
+"- The address to send from (e.g. office@yourchurch.org) and its password\n"
+"- The outgoing (SMTP) server, its port and its security type (e.g. smtp.yourprovider.com, 587 and TLS)\n"
+"\n"
+"**Where to find them:**\n"
+"- **Gmail, Google Workspace or Yahoo:** pick your provider under **Service** and the server settings fill in for you. These providers only accept an app password: turn on 2-step verification, then create one in your email account's security settings.\n"
+"- **Microsoft 365 or Outlook.com:** Microsoft no longer lets other apps sign in with a password, so follow <a href=\"https://docs.frappe.io/framework/user/en/microsoft-email-oauth\" target=\"_blank\">Microsoft Office365 Email OAuth</a> instead.\n"
+"- **Any other provider:** search your provider's help pages for \"SMTP settings\", look in an email app that already sends from this address, or ask your provider. <a href=\"https://support.microsoft.com/en-us/office/server-settings-you-ll-need-from-your-email-provider-c82de912-adcc-4787-8283-45a1161f3cc3\" target=\"_blank\">Server settings you'll need from your email provider</a> lists what to ask for.\n"
+"\n"
+"Click **Set Up Email Account** and a tour walks you through each field. When you save, the site signs in to your email server to check the settings."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "Churchit sends each statement as a PDF to the giver's primary email, in the background. It tells you how many will be emailed, how many have no email address and how many were already emailed. The list shows each statement as <b>Emailed</b>, <b>Not Sent</b> or <b>No Email</b>."
@@ -38005,23 +38024,6 @@ msgstr ""
 #: churchit/www/give.html:12
 #, python-brace-format
 msgid "When you give this way, use your envelope number {0} as the payment reference."
-msgstr ""
-
-#. Description of the Onboarding Step 'Email Configuration'
-#: churchit/cit_setup/onboarding_step/email_configuration/email_configuration.json:5
-msgid ""
-"When you invite church members as portal users, they're sent a welcome email with login instructions. For that to work, you need to set up an outgoing email account.\n"
-"\n"
-"**What you'll need:**\n"
-"- An email address to send from (e.g. noreply@yourchurch.org)\n"
-"- Your email provider's SMTP server, port, and credentials\n"
-"\n"
-"**Steps:**\n"
-"1. Click **Set Up Email Account** below.\n"
-"2. Enter your email address and follow the setup wizard.\n"
-"3. Check **Default Outgoing** so the system knows which account to use.\n"
-"\n"
-"You can skip this step and set up email later, but portal invitations won't work until you do."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
