@@ -28,12 +28,14 @@ CATALOG_FIELDS = (
 	"languageName",
 	"numberOfBooks",
 )
+# The translations at the top of the list, in this order, and the abbreviation that churches know each one by.
+LISTED_FIRST = {"eng_kjv": "KJV", "BSB": "BSB"}
 CATALOG_ERRORS = (requests.RequestException, KeyError, TypeError, ValueError)
 
 
 @frappe.whitelist(methods=["GET"])
 def get_catalog() -> list[dict]:
-	"""The translations that the Free Use Bible API offers, by language and then by name. Reads only."""
+	"""The translations that the Free Use Bible API offers, the LISTED_FIRST ones on top. Reads only."""
 	frappe.has_permission(TRANSLATION, "create", throw=True)
 	try:
 		return download_catalog()
@@ -48,13 +50,23 @@ def get_catalog() -> list[dict]:
 
 @redis_cache(ttl=24 * 60 * 60)
 def download_catalog() -> list[dict]:
-	"""Each entry of the Free Use Bible API's list of translations, by language and then by name."""
+	"""Each entry of the Free Use Bible API's list of translations: the LISTED_FIRST ones, then the others
+	by language and then by name."""
 	response = requests.get(f"{get_free_use_api_url()}/available_translations.json", timeout=15)
 	response.raise_for_status()
 	entries = [
 		{field: entry.get(field) for field in CATALOG_FIELDS} for entry in response.json()["translations"]
 	]
-	return sorted(entries, key=lambda entry: (get_language(entry), entry["name"] or ""))
+	for entry in entries:
+		entry["shortName"] = LISTED_FIRST.get(entry["id"], entry["shortName"])
+	return sorted(entries, key=get_sort_key)
+
+
+def get_sort_key(entry: dict) -> tuple:
+	"""Sorts the LISTED_FIRST translations first, in their own order, then by language and name."""
+	order = list(LISTED_FIRST)
+	rank = order.index(entry["id"]) if entry["id"] in LISTED_FIRST else len(order)
+	return rank, get_language(entry), entry["name"] or ""
 
 
 def get_language(entry: dict) -> str:

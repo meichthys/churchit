@@ -11,7 +11,9 @@ import frappe
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils import set_request
 from frappe.website.serve import get_response
+from frappe.website.utils import WEBSITE_PAGE_CACHE_PREFIX, delete_page_cache
 
+from churchit.church_scope import root_church
 from churchit.cit_website import pwa
 from churchit.cit_website.context import update_website_context
 from churchit.cit_website.palette import get_theme_color
@@ -19,7 +21,9 @@ from churchit.patches.after_install import DEFAULT_CHURCH_NAME
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
+	force_single_church,
 	forget_website_settings,
+	set_multi_church,
 	use_the_starter_church_name,
 )
 
@@ -75,6 +79,42 @@ class TestManifest(FrappeTestCase):
 		self.assertEqual(response.status_code, 200)
 		self.assertEqual(response.mimetype, "application/json")
 		self.assertEqual(json.loads(body)["start_url"], pwa.START_URL)
+
+
+class TestManifestPageCache(RollbackEachTest):
+	"""Frappe's page cache serves the manifest until the church changes."""
+
+	def setUp(self):
+		super().setUp()
+		# Developer mode keeps every page out of the cache.
+		conf = patch.dict(frappe.conf, {"developer_mode": 0, "disable_website_cache": 0})
+		conf.start()
+		self.addCleanup(conf.stop)
+		# Another test may leave Frappe's no_cache flag on.
+		self.addCleanup(setattr, frappe.local, "no_cache", getattr(frappe.local, "no_cache", False))
+		frappe.local.no_cache = False
+		delete_page_cache(pwa.MANIFEST_PATH)
+		self.addCleanup(delete_page_cache, pwa.MANIFEST_PATH)
+
+	def cached(self):
+		return frappe.cache.get_value(WEBSITE_PAGE_CACHE_PREFIX + pwa.MANIFEST_PATH)
+
+	def test_a_church_rename_reaches_the_cached_manifest(self):
+		force_single_church()
+		serve(pwa.MANIFEST_URL)
+		self.assertTrue(self.cached())
+
+		church = frappe.get_doc("Cit Church", root_church())
+		church.church_name = "_Test Renamed Church"
+		church.save()
+		self.assertIsNone(self.cached())
+		_response, body = serve(pwa.MANIFEST_URL)
+		self.assertEqual(json.loads(body)["name"], "_Test Renamed Church")
+
+	def test_with_branches_each_visitor_gets_their_own(self):
+		set_multi_church(True)
+		serve(pwa.MANIFEST_URL)
+		self.assertIsNone(self.cached())
 
 
 class TestHeadTags(FrappeTestCase):

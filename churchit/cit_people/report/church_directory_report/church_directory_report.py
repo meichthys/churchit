@@ -729,20 +729,23 @@ def held_positions(filters):
 	return scoped(listed(query, Person, filters), Person, filters)
 
 
+def is_directory_group(Group):
+	"""Condition: the group is not Inactive and has Show in Directory ticked."""
+	return (Group.show_in_directory == 1) & (Coalesce(Group.status, "") != "Inactive")
+
+
 def get_directory_groups(filters, show_members=False):
-	"""Groups that are not Inactive, and with *show_members* the members of each one shown in the directory."""
+	"""The groups the directory may show, and with *show_members* the members of each one."""
 	Group = frappe.qb.DocType("Cit Group")
 	groups_query = (
 		frappe.qb.from_(Group)
-		.select(Group.name, Group.group_name, Group.description, Group.show_in_directory)
-		.where(Coalesce(Group.status, "") != "Inactive")
+		.select(Group.name, Group.group_name, Group.description)
+		.where(is_directory_group(Group))
 		.orderby(Group.group_name)
 	)
 	groups = scoped(groups_query, Group, filters).run(as_dict=True)
 
-	members = {}
-	if show_members:
-		members = get_group_members([group.name for group in groups if group.show_in_directory], filters)
+	members = get_group_members([group.name for group in groups], filters) if show_members else {}
 	for group in groups:
 		group["members"] = members.get(group.name, [])
 	return groups
@@ -771,7 +774,7 @@ def get_group_members(groups, filters):
 
 
 def get_group_names_by_person(filters):
-	"""{person: [group names]} by group name, of the groups that are not Inactive and have Show in Directory ticked."""
+	"""{person: [group names]} by group name, of the groups the directory may show."""
 	Group = frappe.qb.DocType("Cit Group")
 	GroupMember = frappe.qb.DocType("Cit Group Member")
 	query = (
@@ -779,11 +782,7 @@ def get_group_names_by_person(filters):
 		.join(Group)
 		.on(Group.name == GroupMember.parent)
 		.select(GroupMember.person, Group.group_name)
-		.where(
-			(GroupMember.parenttype == "Cit Group")
-			& (Group.show_in_directory == 1)
-			& (Coalesce(Group.status, "") != "Inactive")
-		)
+		.where((GroupMember.parenttype == "Cit Group") & is_directory_group(Group))
 		.orderby(Group.group_name)
 	)
 	group_names = {}

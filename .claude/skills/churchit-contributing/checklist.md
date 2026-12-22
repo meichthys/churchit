@@ -21,6 +21,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] Discipline Cases stay with the Church Discipline role: no right, share, timeline card, search entry or report gives one to another role ([Church discipline](../../../AGENTS.md#church-discipline)).
 - [ ] Code that saves a Person with `ignore_permissions` takes no positions or login from a request, because the check that only a System Manager gives a position's role profile steps aside for it ([Church discipline](../../../AGENTS.md#church-discipline)).
 - [ ] Existing sites keep working after migrate: no renamed or removed field, setting, whitelisted method or route without a patch and an upgrade path.
+- [ ] A new cache has a TTL or is cleared when its source changes. A key that every site on the bench shares (`shared=True`) is never named from a value that a site's data can set ([Bible text](../../../AGENTS.md#bible-text)).
 
 ## Reading data
 

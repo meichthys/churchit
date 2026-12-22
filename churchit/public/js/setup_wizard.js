@@ -121,7 +121,7 @@ frappe.setup.on("before_load", function () {
 				label: __("Default Translation"),
 				fieldtype: "Select",
 				description: __(
-					"The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now.",
+					"The Bible reader, bulletins and sermon slides use this translation unless you choose another one.",
 				),
 			},
 		],
@@ -241,6 +241,17 @@ function setup_bible_translation_picker(slide) {
 	};
 	// Each pick becomes a record, so ticking the whole list at once is no help.
 	picker.$wrapper.find(".select-all-options").remove();
+
+	// A church that sets up in English starts with the KJV ticked.
+	if (/^English/.test(frappe.wizard.values.language || "English")) {
+		picker.set_options().then(() => {
+			const is_listed = picker._options.some(
+				(option) => option.value === "eng_kjv",
+			);
+			if (is_listed && !picker.get_value().length)
+				picker.set_value(["eng_kjv"]);
+		});
+	}
 }
 
 // A catalog entry as a picker option. The list comes from outside, so its text is escaped.

@@ -60,6 +60,8 @@ People with **Hide from Directory and Bulletin** ticked, and people who have die
 - **Group Members**: the members of each group that has **Show in Directory** ticked.
 - **Member Roles**: each member's role, such as John Smith | Leader.
 
+The Church Directory leaves out any group that doesn't have **Show in Directory** ticked.
+
 **Printing**
 
 - **Church Image on Cover**: the image of the [Church](../foundations/churches.md), such as a logo, at the bottom of the cover.

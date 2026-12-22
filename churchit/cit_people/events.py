@@ -7,7 +7,9 @@ An app subscribes in its hooks.py, with dotted paths to its handlers:
 
 	churchit_people_events = {"membership_changed": ["my_app.people.on_membership_changed"]}
 
-A handler runs in a background job after the save commits, and receives ``(person, **data)``:
+A handler runs in a background job after the save commits, and receives ``(person, **data)``. One job runs the
+handlers of all the events of a transaction, in the order they happened, and a handler that fails is logged and
+stops none of the others:
 
 - `membership_changed`: field (one of `membership.TRACKED_FIELDS`), old, new
 - `life_event_added`: event_type, date. An import adds no Wedding event: an imported marriage is history,
@@ -36,12 +38,38 @@ def emit(event: str, person: str, **data) -> None:
 	"""
 	if frappe.flags.in_install or frappe.flags.in_patch or frappe.flags.in_migrate:
 		return
-	for handler in frappe.get_hooks(HOOK, {}).get(event, []):
-		frappe.enqueue(run_handler, enqueue_after_commit=True, handler=handler, person=person, data=data)
+	handlers = frappe.get_hooks(HOOK, {}).get(event, [])
+	if not handlers:
+		return
+	if frappe.flags.people_event_calls is None:
+		frappe.flags.people_event_calls = []
+		frappe.db.after_commit.add(enqueue_queued)
+		frappe.db.after_rollback.add(lambda: frappe.flags.pop("people_event_calls", None))
+	frappe.flags.people_event_calls.extend((handler, person, data) for handler in handlers)
+
+
+def enqueue_queued() -> None:
+	"""After the commit: queue one job for the handler calls of the events this transaction emitted."""
+	if calls := frappe.flags.pop("people_event_calls", None):
+		frappe.enqueue(run_handlers, calls=calls)
+
+
+def run_handlers(calls: list[tuple[str, str, dict]]) -> None:
+	"""Background job: run each ``(handler, person, data)`` in order, each in its own transaction.
+
+	A handler that fails is rolled back, with whatever it queued after the commit, and logged; the next one still runs.
+	"""
+	for handler, person, data in calls:
+		try:
+			run_handler(handler, person, data)
+		except Exception:
+			frappe.db.rollback()
+			frappe.log_error(f"People event handler {handler} failed")
+		frappe.db.commit()  # nosemgrep: frappe-manual-commit (keep each handler's work)
 
 
 def run_handler(handler: str, person: str, data: dict) -> None:
-	"""Background job: call *handler* with *person* and the event's *data*.
+	"""Call *handler* with *person* and the event's *data*. A job queued before an upgrade also runs it.
 
 	The data travels as one dict so its keys cannot clash with `frappe.enqueue`'s own arguments.
 	"""

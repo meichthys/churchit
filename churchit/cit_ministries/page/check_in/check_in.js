@@ -14,6 +14,9 @@ frappe.pages["check-in"].on_page_show = function (wrapper) {
 const API = "churchit.cit_ministries.page.check_in.check_in";
 const LAST_EVENT_KEY = "check_in_station_event";
 const ROSTER_REFRESH_SECONDS = 10;
+// While the realtime socket is connected, a roster poll is only a safety net behind its events.
+const ROSTER_SAFETY_SECONDS = 60;
+const ROSTER_DOCTYPE = "Cit Event Check-In";
 
 const STATION_HTML = `
 <style>
@@ -118,6 +121,7 @@ class CheckInStation {
 		document.addEventListener("visibilitychange", () =>
 			this.start_polling(),
 		);
+		this.listen_for_check_ins();
 	}
 
 	make() {
@@ -648,25 +652,59 @@ class CheckInStation {
 		this.focus_search();
 	}
 
+	is_socket_connected() {
+		return Boolean(frappe.realtime.socket?.connected);
+	}
+
+	is_in_view() {
+		return (
+			Boolean(this.event) &&
+			!document.hidden &&
+			frappe.get_route()[0] === "check-in"
+		);
+	}
+
+	// Another station's check-in or checkout reaches this one as an Event Check-In list update. A
+	// reconnect reloads the roster, because the events sent while the socket was down are lost.
+	listen_for_check_ins() {
+		frappe.realtime.on("list_update", (data) => {
+			if (data.doctype !== ROSTER_DOCTYPE || !this.is_in_view()) return;
+			clearTimeout(this.realtime_refresh);
+			this.realtime_refresh = setTimeout(
+				() => this.refresh_roster(true).catch(() => {}),
+				500,
+			);
+		});
+		frappe.realtime.on("connect", () => {
+			frappe.realtime.doctype_subscribe(ROSTER_DOCTYPE);
+			if (this.is_in_view()) this.refresh_roster(true).catch(() => {});
+		});
+	}
+
 	// Loads the roster now and every 10 s while an event is picked and this page is in view, so other
-	// stations' check-ins and checkouts show; a hidden tab or another page sends nothing.
+	// stations' check-ins and checkouts show; a hidden tab or another page sends nothing. With a
+	// realtime socket connected, the 10 s tick only reloads a roster that is 60 s old.
 	start_polling() {
 		this.stop_polling();
-		if (
-			!this.event ||
-			document.hidden ||
-			frappe.get_route()[0] !== "check-in"
-		)
-			return;
+		if (!this.is_in_view()) return;
+		if (this.is_socket_connected())
+			frappe.realtime.doctype_subscribe(ROSTER_DOCTYPE);
 		this.poll_roster();
 		this.poll = setInterval(
-			() => this.poll_roster(),
+			() => this.poll_if_due(),
 			ROSTER_REFRESH_SECONDS * 1000,
 		);
 	}
 
+	poll_if_due() {
+		const age = (Date.now() - (this.roster_loaded_at || 0)) / 1000;
+		if (this.is_socket_connected() && age < ROSTER_SAFETY_SECONDS) return;
+		this.poll_roster();
+	}
+
 	stop_polling() {
 		clearInterval(this.poll);
+		clearTimeout(this.realtime_refresh);
 		clearTimeout(this.poll_retry);
 	}
 
@@ -694,6 +732,7 @@ class CheckInStation {
 		return frappe
 			.call({ method: `${API}.get_check_ins`, type: "GET", args, silent })
 			.then((r) => {
+				this.roster_loaded_at = Date.now();
 				const rows = r.message || [];
 				// A poll that finds no change leaves the page alone, so a tap in progress is not lost.
 				if (

@@ -5851,8 +5851,8 @@ msgid "<span class=\"h4\"><b>Website</b></span>"
 msgstr "<span class=\"h4\"><b>網站</b></span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance."
-msgstr "<span class=\"manual-callout manual-callout-caution\">簽退或接送之後</span><br>人員簽退或被領走後，只剩下重新列印按鈕，且報到無法復原或刪除。復原或刪除報到，會從聚會的出席中移除已報到的列。"
+msgid "<span class=\"manual-callout manual-callout-caution\">After checkout or pickup</span><br>Once a person is checked out or collected, only the reprint button stays, and the check-in can't be undone or deleted. Undoing or deleting a check-in removes the Checked-In row from the event's attendance. It also closes the follow-up cards that the check-in started."
+msgstr "<span class=\"manual-callout manual-callout-caution\">簽退或接送之後</span><br>人員簽退或被領走後，只剩下重新列印按鈕，且報到無法復原或刪除。復原或刪除報到，會從聚會的出席中移除已報到的列。它也會關閉由該報到開啟的跟進卡。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Changing the Event</span><br>If you change a bulletin's Event later, Churchit picks the Missionary of the Week and the prayer requests again, so you lose any changes you made to those rows."
@@ -8152,8 +8152,8 @@ msgstr "加入一頁有橫線的頁面，供手寫筆記使用。"
 msgid "Adds a list of birthdays near the end, in calendar order."
 msgstr "在接近結尾處加入生日名單，依日曆順序排列。"
 
-msgid "Adds a list of the active groups, with each name and description."
-msgstr "加入活躍小組的清單，包含每個小組的名稱和說明。"
+msgid "Adds a list of the active groups that have Show in Directory ticked, with each name and description."
+msgstr "加入已勾選「在通訊錄中顯示」的活躍小組清單，包含每個小組的名稱和說明。"
 
 msgid "Adds a list of the church positions, with the people who hold each one today."
 msgstr "加入教會職務的清單，以及目前擔任每項職務的人。"
@@ -12096,6 +12096,9 @@ msgstr "已關閉"
 #. Label of the closed_on (Date) field in DocType 'Cit Follow-up Card'
 msgid "Closed On"
 msgstr "關閉日期"
+
+msgid "Closed when the check-in was undone."
+msgstr "在復原報到時關閉。"
 
 msgid "Closed when the person's personal data was removed."
 msgstr "在移除這個人的個人資料時關閉。"
@@ -17187,11 +17190,11 @@ msgstr "讓會友在入口網站的出席頁面更正自己的出席記錄，適
 
 #. Description of the 'Show in Directory' (Check) field in DocType 'Cit Group'
 msgid ""
-"Lets the Church Directory name this group's members: under the group when its Group List and Group Members options are ticked, and under each member when its Group Names option is ticked.\n"
-"Leave it unticked if the group's members should stay private."
+"Lets the Church Directory show this group and name its members, when the directory's group options are ticked.\n"
+"Leave it unticked if the group should stay private."
 msgstr ""
-"讓教會通訊錄列出此小組成員的姓名：勾選通訊錄的「小組名單」和「小組成員」選項時，列在小組之下；勾選「小組名稱」選項時，小組名稱列在每位成員之下。\n"
-"如果小組的成員應該保密，請不要勾選。"
+"勾選通訊錄的小組選項時，讓教會通訊錄顯示此小組並列出其成員的姓名。\n"
+"如果小組應該保密，請不要勾選。"
 
 #. Label of the letter_date (Date) field in DocType 'Cit Member Transfer'
 msgid "Letter Date"
@@ -25179,8 +25182,8 @@ msgstr "背經報表（在側邊欄）列出經文，以及人員、進度、背
 msgid "The Bible page shows the Bible one chapter at a time. Choose a translation, a book and a chapter at the top of the page, and click <b>Next</b> or <b>Previous</b> to turn the page. Each chapter has its own address, so you can bookmark it or send the link to a colleague. The desk Bible page is for staff."
 msgstr "聖經頁面一次顯示聖經的一章。在頁面上方選擇譯本、書卷和章，點選<b>下一步</b>或<b>上一步</b>即可翻頁。每一章有自己的網址，您可以加入書籤，或把連結傳給同工。Desk 的聖經頁面是給同工使用的。"
 
-msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one. Its text downloads now."
-msgstr "除非您選擇另一個，聖經閱讀器、週報和講道投影片都使用這個譯本。它的經文現在就會下載。"
+msgid "The Bible reader, bulletins and sermon slides use this translation unless you choose another one."
+msgstr "除非您選擇另一個，聖經閱讀器、週報和講道投影片都使用這個譯本。"
 
 #. Description of the 'Study' (Check) field in DocType 'Cit Features'
 msgid "The Bible reader, translations, sermons, series, presentations and memory work."
@@ -25202,6 +25205,10 @@ msgstr "報到站絕不會顯示這個區塊。"
 #. Paragraph text in the Manual: People Workspace
 msgid "The Church Directory is a printed (or PDF) book of your church family: each household with its photo, names, phone numbers, emails and address, plus extra pages such as birthdays, groups and missionaries. Church Staff and Church Managers can make it."
 msgstr "教會通訊錄是您教會家人的印刷（或 PDF）冊子：每個家庭附有照片、姓名、電話號碼、電子郵件和地址，以及額外的頁面，例如生日、小組和宣教士。教會同工和教會管理員負責製作。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The Church Directory leaves out any group that doesn't have <b>Show in Directory</b> ticked."
+msgstr "教會通訊錄不會列出未勾選<b>在通訊錄中顯示</b>的小組。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
@@ -25320,6 +25327,14 @@ msgstr "家庭主要聯絡人會成為家庭的主要聯絡人。設為孩子的
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
 msgstr "人員工作區上的可能不活躍的人員和首次來訪者卡片，計算您教會中這些清單上的人數。"
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) and the Berean Standard Bible (BSB) are at the top of the list, and the KJV is already ticked if you set up Churchit in English."
+msgstr "King James Version (KJV) 和 Berean Standard Bible (BSB) 都在清單頂端；如果您用英文設定 Churchit，KJV 已經勾選。"
+
+#. Paragraph text in the Manual: Study Workspace
+msgid "The King James Version (KJV) is ready at once. Its text comes with Churchit, so your site doesn't store a copy. If you click <b>Download Again</b> on it, Churchit gets the newest text and keeps that copy on your site."
+msgstr "King James Version (KJV) 可立即使用。它的經文隨 Churchit 一起提供，因此您的網站不會儲存副本。如果您在該譯本上點選<b>重新下載</b>，Churchit 會取得最新的經文，並將該副本保留在您的網站上。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Locations list opens as a tree that starts at All Locations. Click the arrow next to a location to see the places in it, or click a name to open it. If you'd rather see a plain list, click <b>Tree View</b> at the top and choose <b>List View</b>."
@@ -26071,8 +26086,8 @@ msgid "The list already has every recommended DocType."
 msgstr "清單中已有每個建議的 DocType。"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates every 10 seconds, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
-msgstr "右側清單顯示已為該聚會報到的每個人，最新的在最前面，附有照片。它每 10 秒更新一次，所以您也會看到其他報到站的報到。在<b>依姓名或代碼篩選</b>輸入姓名或安全碼的一部分，即可找到某人。每一列上的按鈕："
+msgid "The list on the right shows everyone checked in to the event, newest first, with their photo. It updates by itself, so you also see the check-ins of other stations. To find someone, type part of a name or a security code in <b>Filter by name or code</b>. Each row has these buttons:"
+msgstr "右側清單顯示已為該聚會報到的每個人，最新的在最前面，附有照片。它會自動更新，所以您也會看到其他報到站的報到。在<b>依姓名或代碼篩選</b>輸入姓名或安全碼的一部分，即可找到某人。每一列上的按鈕："
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The list shows each card's status: <b>New</b> until Churchit finds or adds the person, <b>Processed</b>, or <b>Spam</b>. On a processed card, <b>Person</b> opens the person it was linked to or added, and Connections shows the follow-up cards it started. Church Manager and Church People Editor users can also enter a paper card in the desk, and Churchit handles it the same way."
@@ -28040,8 +28055,8 @@ msgstr "要開啟多教會嗎？儲存時，每筆現有記錄都會歸到主堂
 
 #. Description of the 'Reminders' (Section Break) field in DocType 'Cit People
 #. Settings'
-msgid "Turn on each reminder and set its days here, not in Notifications. Saving here replaces any change made to them in Notifications."
-msgstr "請在這裡開啟每個提醒並設定天數，不要在通知中設定。在這裡儲存，會取代在通知中對它們所做的任何更改。"
+msgid "Turn on each reminder and set its days here, not in Notifications."
+msgstr "請在這裡開啟每個提醒並設定天數，不要在通知中設定。"
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "Turn on to make this event repeat on a schedule. Repeat Frequency, Repeat Every, the day fields, Repeat Until and Create Weeks Ahead then control which occurrences are made."

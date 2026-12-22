@@ -27,7 +27,8 @@
    "fieldtype": "Link",
    "label": "Person",
    "options": "Cit Person",
-   "reqd": 1
+   "reqd": 1,
+   "search_index": 1
   },
   {
    "fetch_from": "person.full_name",
@@ -119,7 +120,7 @@
  ],
  "grid_page_length": 50,
  "links": [],
- "modified": "2026-11-15 15:15:53.652332",
+ "modified": "2026-12-22 00:56:44.667210",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Visitation Log",

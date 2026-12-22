@@ -526,7 +526,11 @@ class TestChurchPermissions(FrappeTestCase):
 			("_Test Listed Group A", self.branch_a),
 			("_Test Listed Group B", self.branch_b),
 		):
-			ensure("Cit Group", {"group_name": name}, {"group_name": name, "church": church})
+			ensure(
+				"Cit Group",
+				{"group_name": name},
+				{"group_name": name, "church": church, "show_in_directory": 1},
+			)
 
 		frappe.set_user(self.manager_a)
 		names = [group.group_name for group in directory.get_directory_groups({})]

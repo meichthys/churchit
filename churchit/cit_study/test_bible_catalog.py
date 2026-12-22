@@ -55,6 +55,19 @@ class TestBibleCatalog(RollbackEachTest):
 		self.assertEqual(set(catalog[0]), set(bible_catalog.CATALOG_FIELDS))
 		self.assertTrue(self.get.call_args.args[0].endswith("/available_translations.json"))
 
+	def test_the_kjv_and_the_bsb_come_first(self):
+		self.get.return_value.json.return_value = {
+			"translations": [
+				*CATALOG,
+				entry("BSB", "Berean Standard Bible", "BSB", "English"),
+				entry("eng_kjv", "King James (Authorized) Version", "KJAV", "English"),
+			]
+		}
+		catalog = bible_catalog.get_catalog()
+		self.assertEqual(
+			[(item["id"], item["shortName"]) for item in catalog[:2]], [("eng_kjv", "KJV"), ("BSB", "BSB")]
+		)
+
 	def test_the_list_is_downloaded_once_a_day(self):
 		bible_catalog.get_catalog()
 		bible_catalog.get_catalog()

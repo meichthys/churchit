@@ -42,7 +42,7 @@ def require_ai(feature: str | None = None) -> None:
 
 def has_flow() -> bool:
 	"""True on a Frappe that ships Flow, Frappe's AI agents."""
-	return bool(frappe.db.exists("DocType", "Flow Agent"))
+	return frappe.db.table_exists("Flow Agent", cached=True)
 
 
 def extend_bootinfo(bootinfo) -> None:
@@ -146,8 +146,15 @@ def limit_new_app_to_ai_roles(doc, method=None) -> None:
 
 def get_setting(doctype: str, fieldname: str) -> bool | None:
 	"""A Check on a Single of Frappe or another app, or None when this site has no such field."""
-	if not frappe.db.exists("DocType", doctype) or not frappe.get_meta(doctype).has_field(fieldname):
+	try:
+		has_field = frappe.get_meta(doctype).has_field(fieldname)
+	except frappe.DoesNotExistError:
+		frappe.clear_last_message()
 		return None
+
+	if not has_field:
+		return None
+
 	return bool(frappe.db.get_single_value(doctype, fieldname))
 
 
