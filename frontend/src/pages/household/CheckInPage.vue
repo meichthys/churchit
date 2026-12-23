@@ -15,6 +15,7 @@
 		<LoadState :resource="preCheckIn" v-slot="{ data }">
 			<EmptyState
 				v-if="!data.events.length"
+				drawing="pass"
 				:title="closedTitle(data)"
 				:body="closedBody(data)"
 			>
@@ -29,6 +30,7 @@
 
 			<EmptyState
 				v-else-if="!data.people.length"
+				drawing="people"
 				:title="__('No one to check in')"
 				:body="
 					__(

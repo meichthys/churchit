@@ -54,7 +54,7 @@
 	--outline-elevation-1: oklch(0.915 0.01 85);
 	--outline-elevation-2: oklch(0.915 0.01 85);
 
-	/* The one accent: "now" and "do this", never a status or a button. */
+	/* The one accent: "now", "do this" and one part of a small drawing, never a status or a button. */
 	--accent: #9b2f22;
 	/* The QR code stays dark on light paper in both themes, so door scanners read it. */
 	--qr-paper: #fbfaf6;
@@ -112,6 +112,63 @@ body,
 body {
 	background-color: var(--surface-base);
 	color: var(--ink-gray-8);
+}
+
+/* The opening screen (index.html): the lines of the church draw themselves, then its door lights up. It
+   waits a moment, so that a fast start shows none of it. No line is longer than a quarter of the path. */
+.opening path:first-of-type {
+	stroke-dasharray: 0.25;
+	animation: draw-lines 0.9s 0.3s ease-out backwards;
+}
+.opening path:last-of-type {
+	animation:
+		light-up 0.4s 1.1s ease-out backwards,
+		glow 1s 1.8s ease-in-out infinite alternate;
+}
+@keyframes draw-lines {
+	from {
+		stroke-dashoffset: 0.25;
+	}
+}
+@keyframes light-up {
+	from {
+		opacity: 0;
+	}
+}
+@keyframes glow {
+	to {
+		opacity: 0.4;
+	}
+}
+
+/* Something worked: a small check writes itself from left to right, and the icon of a toast pops up. */
+.written {
+	animation: write 0.35s 0.1s ease-out backwards;
+}
+[data-sonner-toast][data-type="success"] [data-icon] svg {
+	animation: pop 0.35s 0.15s cubic-bezier(0.3, 1.5, 0.5, 1) backwards;
+}
+@keyframes write {
+	from {
+		clip-path: inset(0 100% 0 0);
+	}
+	to {
+		clip-path: inset(0);
+	}
+}
+@keyframes pop {
+	from {
+		opacity: 0;
+		transform: scale(0.4);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.opening path,
+	.written,
+	[data-sonner-toast] [data-icon] svg {
+		animation: none !important;
+	}
 }
 
 /* A word still to type in practice: a blank the width of the word, like sermon-notes fill-ins. */

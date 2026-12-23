@@ -11,6 +11,7 @@
 		<LoadState :resource="translations" v-slot="{ data: choices }">
 			<EmptyState
 				v-if="!choices.length"
+				drawing="bible"
 				:title="__('No Bible text yet')"
 				:body="
 					__(

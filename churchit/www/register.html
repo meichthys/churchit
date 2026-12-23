@@ -51,7 +51,10 @@
 	</form>
 
 	<div id="register-success" style="display: none;">
-		<div class="alert alert-success" role="alert" id="register-message"></div>
+		<div class="alert alert-success done-line" role="alert">
+			{% include "churchit/public/drawings/done.svg" %}
+			<span id="register-message"></span>
+		</div>
 		<p id="register-amount" style="display: none;"></p>
 		<p>
 			<a class="btn btn-default mr-2" id="register-calendar" style="display: none;">{{ _("Add to calendar") }}</a>
@@ -80,6 +83,7 @@
 	</ul>
 	{% else %}
 	<div class="ch-empty">
+		{% include "churchit/public/drawings/calendar.svg" %}
 		<p class="t-dateline is-large">{{ _("Nothing is open for registration right now. Please check back soon.") }}</p>
 	</div>
 	{% endif %}
@@ -126,6 +130,10 @@ frappe.ready(function () {
 				form.style.display = 'none';
 				document.getElementById('register-message').textContent =
 					messages[response.status] || messages.Confirmed;
+				// A place on the waitlist is not a seat yet, so it gets no check.
+				if (response.status === 'Waitlisted') {
+					document.querySelector('#register-success .drawing').remove();
+				}
 				showLink('register-calendar', response.calendar_url);
 				showLink('register-pay', response.pay_url);
 				if (response.amount_due) {

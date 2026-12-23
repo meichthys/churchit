@@ -73,6 +73,7 @@
 						<SectionHead :title="__('Where you serve')" />
 						<EmptyState
 							v-if="!schedule(data).length"
+							drawing="basin"
 							:title="__('Nothing is asked of you yet')"
 							:body="
 								__(

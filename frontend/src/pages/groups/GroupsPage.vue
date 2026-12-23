@@ -51,6 +51,7 @@
 				</ul>
 				<EmptyState
 					v-else
+					drawing="people"
 					:title="__('You are not in a group yet')"
 					:body="
 						data.joinable.length

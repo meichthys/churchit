@@ -3,7 +3,11 @@
 		v-if="request.prayed_today"
 		class="flex min-h-11 items-center gap-2 text-p-lg text-ink-green-8 md:text-p-base"
 	>
-		<span class="lucide-check size-5" aria-hidden="true" />
+		<span
+			class="lucide-check size-5"
+			:class="{ written: hasJustPrayed }"
+			aria-hidden="true"
+		/>
 		<span>{{ __("You prayed") }}</span>
 		<span v-if="request.prayer_count" class="text-ink-gray-6">{{
 			request.prayer_count === 1
@@ -35,6 +39,7 @@
 
 <script setup lang="ts">
 import { Button } from "frappe-ui";
+import { ref } from "vue";
 
 import { useFrappeAction } from "@/api";
 
@@ -42,6 +47,7 @@ import type { PrayerRequest } from "./types";
 
 const props = defineProps<{ request: PrayerRequest; note?: string }>();
 const emit = defineEmits<{ prayed: [] }>();
+const hasJustPrayed = ref(false);
 const pray = useFrappeAction<
 	unknown,
 	{ prayer_request: string; content: string | null }
@@ -54,7 +60,10 @@ async function prayNow() {
 			content: props.note?.trim() || null,
 		})
 		.then(
-			() => emit("prayed"),
+			() => {
+				hasJustPrayed.value = true;
+				emit("prayed");
+			},
 			() => {},
 		);
 }

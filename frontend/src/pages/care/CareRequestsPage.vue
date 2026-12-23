@@ -66,6 +66,7 @@
 				</ul>
 				<EmptyState
 					v-else
+					drawing="care"
 					:title="__('No requests yet')"
 					:body="
 						__(

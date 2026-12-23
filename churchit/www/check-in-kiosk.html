@@ -34,7 +34,9 @@
 	.kiosk-detail { color: var(--text-muted, #64748b); }
 	.kiosk-who select { margin-top: 6px; font-size: 1rem; }
 	.kiosk-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
-	.kiosk-done { font-size: 1.5rem; margin: 48px 0; }
+	.kiosk-check { padding-top: 48px; }
+	.kiosk-check .drawing { width: 7rem; }
+	.kiosk-done { font-size: 1.5rem; margin: 32px 0 48px; }
 </style>
 {% endblock %}
 
@@ -69,6 +71,7 @@
 	</section>
 
 	<section class="kiosk-step" data-step="done" hidden>
+		<div class="kiosk-check">{% include "churchit/public/drawings/done.svg" %}</div>
 		<p class="kiosk-done" role="status"></p>
 		<button type="button" class="btn btn-primary btn-lg kiosk-restart">{{ _("Done") }}</button>
 	</section>
@@ -282,6 +285,7 @@ frappe.ready(function () {
 	function finish(result) {
 		var message = kiosk.querySelector(".kiosk-done");
 		show("done");
+		kiosk.querySelector(".kiosk-check").hidden = !result.print;
 		if (!result.print) {
 			message.textContent = __("You are already checked in. Ask at the welcome desk for a new name tag.");
 			return;

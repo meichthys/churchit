@@ -121,6 +121,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] An endpoint for the app lives in `churchit/portal/<area>.py`, starts with `access.require_person()` and `access.require_page("<old route>")`, takes the member from the session, and returns explicit fields, never a whole document. The module never contains the text `frappe.qb` or `frappe.db.sql`.
 - [ ] A member's change goes through a POST endpoint there with a rate limit. It takes only the fields that its page shows and changes only the member's own record. A member page is never a web form.
 - [ ] A page uses the components in `frontend/src/components`, frappe-ui's semantic tokens only, and `__()` for every string, frappe-ui props included. It works at 390px wide with 44px tap targets, and reads through `useRead` (GET) and writes through `useAction` (POST).
+- [ ] An empty page has at most one small drawing from `public/drawings`, with a width and no color of its own (`test_drawings`). A motion plays once and stops for a visitor who asks for less motion ([Public website and portal](../../../AGENTS.md#public-website-and-portal)).
 - [ ] `yarn build` in `frontend/` passes and the build output stays out of git. A new npm package was agreed with the maintainer.
 - [ ] A change the member should see at once sends `churchit.portal.realtime.notify` from where it happens, never through a doctype room.
 - [ ] An old member route keeps working: it redirects into the app (`hooks.py` `website_redirects`), and the app accepts its legacy sub-paths.

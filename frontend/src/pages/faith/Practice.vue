@@ -60,46 +60,51 @@
 
 			<section
 				v-if="result"
-				class="mt-8 border-y border-outline-gray-1 py-6"
+				class="mt-8 flex items-start gap-4 border-y border-outline-gray-1 py-6"
 				role="status"
 			>
-				<p class="t-subhead text-ink-gray-9">
-					{{ __("Session complete") }}
-				</p>
-				<p
-					class="mt-2 flex flex-wrap items-center gap-x-3 text-lg text-ink-gray-7"
-				>
-					{{ resultWords(result) }}
-					<span
-						v-if="result.memorized"
-						class="inline-flex items-center gap-1.5 text-ink-green-8"
-						><span
-							class="lucide-check size-4"
-							aria-hidden="true"
-						/>{{ __("Memorized") }}</span
+				<div class="min-w-0 flex-1">
+					<div class="done-line t-subhead text-ink-gray-9">
+						<Drawing v-if="!result.memorized" name="done" />
+						{{ __("Session complete") }}
+					</div>
+					<p
+						class="mt-2 flex flex-wrap items-center gap-x-3 text-lg text-ink-gray-7"
 					>
-				</p>
-				<div class="mt-5 flex flex-wrap gap-2">
-					<Button
-						variant="solid"
-						size="lg"
-						class="min-h-11"
-						:label="__('Practice again')"
-						@click="again"
-					/>
-					<Button
-						variant="outline"
-						size="lg"
-						class="min-h-11"
-						:label="__('Back to your list')"
-						route="/memorize"
-					/>
+						{{ resultWords(result) }}
+						<span
+							v-if="result.memorized"
+							class="inline-flex items-center gap-1.5 text-ink-green-8"
+							><span
+								class="lucide-check size-4"
+								aria-hidden="true"
+							/>{{ __("Memorized") }}</span
+						>
+					</p>
+					<div class="mt-5 flex flex-wrap gap-2">
+						<Button
+							variant="solid"
+							size="lg"
+							class="min-h-11"
+							:label="__('Practice again')"
+							@click="again"
+						/>
+						<Button
+							variant="outline"
+							size="lg"
+							class="min-h-11"
+							:label="__('Back to your list')"
+							route="/memorize"
+						/>
+					</div>
 				</div>
+				<Drawing v-if="result.memorized" name="memory" />
 			</section>
 
 			<div v-else class="mt-8" :key="`${mode}-${attempt}`">
 				<EmptyState
 					v-if="!hasWords(data.text)"
+					drawing="bible"
 					:title="__('No passage text')"
 					:body="
 						__(
@@ -140,6 +145,7 @@ import { Button, Progress, TabButtons } from "frappe-ui";
 import { ref, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
 
+import Drawing from "@/components/Drawing.vue";
 import EmptyState from "@/components/EmptyState.vue";
 import LoadState from "@/components/LoadState.vue";
 import PageBody from "@/components/PageBody.vue";

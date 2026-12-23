@@ -50,6 +50,7 @@
 		<EmptyState
 			v-if="!boot.person"
 			class="mt-8"
+			drawing="church"
 			:title="__('Your login is not linked to a member yet')"
 			:body="
 				__(
@@ -122,6 +123,7 @@
 						</template>
 						<EmptyState
 							v-else
+							drawing="calendar"
 							:title="__('Nothing is planned for you this week')"
 							:body="
 								__(

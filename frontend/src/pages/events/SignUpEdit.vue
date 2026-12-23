@@ -25,6 +25,7 @@
 			/>
 			<EmptyState
 				v-else
+				drawing="calendar"
 				:title="__('This sign-up cannot be changed here')"
 				:body="
 					__(

@@ -46,6 +46,7 @@
 			<EmptyState
 				v-else
 				class="mt-8"
+				drawing="statement"
 				:title="__('No statements yet')"
 				:body="
 					__(

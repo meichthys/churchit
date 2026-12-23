@@ -3,7 +3,7 @@
   weekly bulletin a member picks up at the door. The website loads this file (hooks.py web_include_css)
   and frontend/src/style.css imports it. Colors come only from the Espresso tokens, which the Website
   Theme's palette sets (cit_website/palette.py), and from --accent, the one color that marks "now"
-  and "do this". --font-serif names Newsreader (css/fonts.css).
+  and "do this", and one part of a small drawing. --font-serif names Newsreader (css/fonts.css).
 */
 :root {
 	--font-serif: "Newsreader Variable", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
@@ -160,6 +160,47 @@
 	background-position: left bottom;
 }
 
+/* ---------- Drawings (public/drawings) ---------- */
+
+/* Gray lines, and one part in the accent, which the file itself colors. */
+.drawing {
+	display: block;
+	width: 6rem;
+	margin-inline: auto;
+	color: var(--ink-gray-5);
+}
+
+/* Something worked (done.svg): its ring and then its check draw themselves once, in green. */
+.drawing.is-done {
+	width: 3.5rem;
+	color: var(--ink-green-8);
+}
+.drawing.is-done path {
+	stroke-dasharray: 1;
+	animation: draw 0.5s ease-out backwards;
+}
+.drawing.is-done path + path {
+	animation-duration: 0.3s;
+	animation-delay: 0.45s;
+}
+@keyframes draw {
+	from {
+		stroke-dashoffset: 1;
+	}
+}
+/* The same in front of a line of text. */
+.done-line {
+	display: flex;
+	align-items: center;
+	gap: 0.625rem;
+}
+.done-line .drawing {
+	flex: none;
+	width: 1.5rem;
+	margin: 0;
+	stroke-width: 3.5;
+}
+
 /* ---------- Motion ---------- */
 
 @keyframes settle {
@@ -224,7 +265,8 @@
 @media (prefers-reduced-motion: reduce) {
 	.settle > *,
 	.is-fresh,
-	.is-fresh::before {
+	.is-fresh::before,
+	.drawing.is-done path {
 		animation: none;
 	}
 }

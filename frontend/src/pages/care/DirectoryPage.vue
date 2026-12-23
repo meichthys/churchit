@@ -12,6 +12,7 @@
 		<LoadState :resource="directory" v-slot="{ data }">
 			<EmptyState
 				v-if="data.status === 'not_member'"
+				drawing="directory"
 				:title="__('The directory is for members')"
 				:body="
 					__('Ask the church office if you would like to be listed.')
@@ -102,11 +103,13 @@
 				</ul>
 				<EmptyState
 					v-else-if="search.trim()"
+					drawing="search"
 					:title="__('No one found')"
 					:body="__('Try another spelling, or clear the search.')"
 				/>
 				<EmptyState
 					v-else
+					drawing="directory"
 					:title="__('No one is listed yet')"
 					:body="__('Members who share their details appear here.')"
 				/>

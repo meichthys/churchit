@@ -9,7 +9,10 @@
 		{{ head_html or "" }}
 	</head>
 	<body>
-		<div id="app"></div>
+		<div id="app">
+			<!-- The opening screen, until the app has loaded. -->
+			<div class="opening flex h-full items-center justify-center">{% include "churchit/public/drawings/church.svg" %}</div>
+		</div>
 		<script type="module" src="/src/main.ts"></script>
 	</body>
 </html>

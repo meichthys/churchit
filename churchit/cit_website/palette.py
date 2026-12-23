@@ -10,8 +10,8 @@ the website and the member app (frontend/). Each token keeps the lightness of it
 app's "Order of Service" look, so every palette reads as well as that look does. The theme sets only
 the hue and a little chroma, blending from the paper's tint on light steps to the ink's on dark ones.
 
-The accent marks only "now" and "do this" (today's date, an instruction, a line a live update changed),
-so any brand color has to pass as text on the paper in both modes. Its hue is kept and its OKLCH
+The accent marks only "now" and "do this" (today's date, an instruction, a line a live update changed)
+and one part of a small drawing, so any brand color has to pass as text on the paper in both modes. Its hue is kept and its OKLCH
 lightness forced into a band, with chroma capped so no color shouts.
 
 The values are hex colors, which every browser reads, and the style uses selectors that outrank
