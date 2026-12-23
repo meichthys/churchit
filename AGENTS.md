@@ -1103,7 +1103,9 @@ An IBTools app on another website, such as EvangelizeIT on a hosted site, connec
 `cit_people/connected_sites.py` (Manual: People, Connected Sites). The app's server registers with
 the guest call `ibt_people.register_site`. That makes a public OAuth Client with the scopes
 `ibt.member` and `ibt.church`, and a `Cit Connected Site` with a site key in a Password field, which
-only that answer gives out. The app signs every later call with the key (HMAC-SHA256 over the time, a
+only that answer gives out. Any app can register, under a name that it gives itself, so the approver
+decides by its address: show `site_host` wherever you show `app_title`. `is_app_name` refuses a name that
+could look like an address. The app signs every later call with the key (HMAC-SHA256 over the time, a
 nonce, the method, the path, the query and the body hash). Redis takes each nonce once, so calls are
 refused while it is down. The calls are the `ibt_people.*` names in `override_whitelisted_methods`. A
 member links their account on Frappe's own Allow screen, and the app then exchanges the code with

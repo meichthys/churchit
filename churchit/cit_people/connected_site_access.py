@@ -76,10 +76,6 @@ class SignatureRefused(CallRefused, frappe.AuthenticationError):
 	text = N_("The signature of the call is not valid.")
 
 
-class UnknownApp(CallRefused, frappe.ValidationError):
-	text = N_("This church site does not know this app.")
-
-
 class InvalidRedirect(CallRefused, frappe.ValidationError):
 	text = N_("The return address of the app is not valid.")
 

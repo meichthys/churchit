@@ -21,6 +21,7 @@ import time
 import uuid
 from contextlib import contextmanager
 from datetime import datetime
+from email import message_from_string, policy
 from unittest.mock import patch
 from urllib.parse import parse_qs, quote, urlencode, urlsplit
 
@@ -57,7 +58,6 @@ from churchit.cit_people.connected_site_access import (
 	SiteStopped,
 	SiteWaiting,
 	TooManyWaiting,
-	UnknownApp,
 	UnknownSite,
 	get_signature,
 	has_ibt_scope,
@@ -529,10 +529,37 @@ class TestRegisterSite(ConnectedSitesTestCase):
 		self.assertEqual(get_decrypted_password(SITE, answer.site, "site_key"), answer.key)
 		self.assertEqual(answer.interface, 1)
 
-	def test_the_switch_and_the_app_are_checked(self):
-		self.assertRefused(
-			self.send(REGISTER_PATH, json={"app": "_Test App", "redirect_uri": REDIRECT_URI}), UnknownApp
+	def test_any_app_registers_with_a_name_that_cannot_look_like_an_address(self):
+		"""The church office decides by the address, which stands behind the name everywhere."""
+		longest = f"https://{'a' * 78}.example.org/evangelize"
+		for index, (app, redirect_uri) in enumerate(
+			(
+				("A", REDIRECT_URI),
+				("5 Loaves & 2 Fish", REDIRECT_URI),
+				("Children's Help-Desk", REDIRECT_URI),
+				("हिन्दी सेवा", REDIRECT_URI),
+				("x" * 40, longest),
+			)
+		):
+			# Each name from its own IP, so that the rate limit of 10 an hour does not answer first.
+			site = self.register(redirect_uri, app, ip=f"{self.ip}-{index}").site
+			title, host = frappe.db.get_value(SITE, site, ["app_title", "site_host"])
+			self.assertEqual((title, host), (app, urlsplit(redirect_uri).hostname))
+			self.assertEqual(frappe.db.get_value("OAuth Client", site, "app_name"), f"{app} at {host}")
+
+		bad = (
+			"",
+			"x" * 41,
+			*(first + "Church" for first in " -&'\u0301"),
+			*(f"church{mark}org" for mark in ".:/@_<\n\u00a0\u202e\u2488\u3002"),
+			"church&middotorg",  # Frappe's Allow screen prints the name as HTML: church·org
 		)
+		for index, app in enumerate(bad):
+			body = {"app": app, "redirect_uri": REDIRECT_URI}
+			response = self.send(REGISTER_PATH, json=body, ip=f"{self.ip}-bad-{index}")
+			self.assertRefused(response, InvalidCall)
+
+	def test_the_switch_is_checked(self):
 		frappe.db.set_single_value(SETTINGS, "allow_connected_sites", 0)
 		self.assertRefused(
 			self.send(REGISTER_PATH, json={"app": "EvangelizeIT", "redirect_uri": REDIRECT_URI}),
@@ -550,7 +577,7 @@ class TestRegisterSite(ConnectedSitesTestCase):
 			"https://evangelize.example.org/evangelize?next=1",
 			"https://evangelize.example.org/evangelize#top",
 			"https://evangelize.example.org/church%2Dconnected",
-			"https://" + "a" * 90 + ".example.org/evangelize",
+			"https://" + "a" * 79 + ".example.org/evangelize",
 			"https://evangelize.example.org/" + "a" * 200,
 			"evangelize.example.org/evangelize",
 			"",
@@ -1383,6 +1410,19 @@ class TestNotices(ConnectedSitesTestCase):
 		for other in (self.member, self.branch_manager):
 			self.assertEqual(self.notices(other, site.site), [], other)
 			self.assertNotIn(other, recipients)
+
+	def test_the_signs_in_a_name_read_plain_in_the_notice_and_in_the_subject_of_the_email(self):
+		"""The bell shows HTML, and a mail program shows the subject as it is."""
+		site = self.register(app="Loaves & Children's Fish")
+
+		self.ask(self.member, site)
+
+		text = "Loaves & Children's Fish at evangelize.example.org asks to connect to your church site"
+		self.assertEqual(self.notices(self.approver, site.site), [frappe.utils.escape_html(text)])
+		email = frappe.db.get_value(
+			"Email Queue", {"reference_doctype": SITE, "reference_name": site.site}, "message"
+		)
+		self.assertEqual(message_from_string(email, policy=policy.default)["Subject"], text)
 
 	def test_an_approver_who_connects_the_app_tells_the_approvers_by_bell_only(self):
 		site = self.register()

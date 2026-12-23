@@ -12,6 +12,8 @@ contact as Connection Cards, and can withdraw them. connected_site_access.py che
 
 import re
 import secrets
+import unicodedata
+from html import unescape
 
 import frappe
 from frappe import N_, _
@@ -40,7 +42,6 @@ from churchit.cit_people.connected_site_access import (
 	SiteStopped,
 	SiteWaiting,
 	TooManyWaiting,
-	UnknownApp,
 	get_bearer_token,
 	get_signed_site,
 	has_ibt_scope,
@@ -59,7 +60,7 @@ from churchit.cit_people.membership import INACTIVE
 from churchit.cit_setup.doctype.cit_ai_settings.cit_ai_settings import can_loosen
 
 CARD = "Cit Connection Card"
-APPS = ("EvangelizeIT",)
+# It marks a church website for the app that asks, and stays 1 for good.
 INTERFACE = 1
 # The church roles whose holders may connect their account to an app: not the check-in kiosk.
 CONNECT_ROLES = (
@@ -126,13 +127,14 @@ def get_site_info() -> dict:
 def register_site(app: str, redirect_uri: str) -> dict:
 	"""Register the site of an app on another website, which an approver then approves. Changes data.
 
+	Any app can register under a name of its own (`is_app_name`), because the approver decides by its address.
 	Makes a public OAuth Client with the ibt. scopes and a Connected Site that waits for its first sign-in.
 	Returns {"site", "key", "title", "interface"}: this answer is the only one that gives out the key.
 	"""
 	if not is_connected_sites_on():
 		refuse(ConnectedSitesOff)
-	if app not in APPS:
-		refuse(UnknownApp)
+	if not is_app_name(app):
+		refuse(InvalidCall)
 
 	redirect = get_redirect(redirect_uri)
 	host = redirect["host"].lower()
@@ -168,6 +170,27 @@ def register_site(app: str, redirect_uri: str) -> dict:
 	return {"site": site.name, "key": key, "title": get_title(), "interface": INTERFACE}
 
 
+def is_app_name(name: str) -> bool:
+	"""True for 1 to 40 letters and digits of any script, spaces, -, & and ', with a letter or a digit first.
+
+	So a name never looks like a web address. The vowel signs of Hindi and other scripts (category M) belong to
+	the letters. Frappe's Allow screen prints the name as HTML, so a name with a sign that HTML reads, such as
+	"&middot", is refused.
+	"""
+	return (
+		1 <= len(name) <= 40
+		and (name[0].isalpha() or name[0].isdecimal())
+		and all(
+			character.isalpha()
+			or character.isdecimal()
+			or character in " -&'"
+			or unicodedata.category(character).startswith("M")
+			for character in name
+		)
+		and unescape(name) == name
+	)
+
+
 def get_redirect(redirect_uri: str) -> re.Match:
 	"""The parts of the address that Frappe sends the member back to with the code, else InvalidRedirect."""
 	if frappe.conf.developer_mode or frappe.conf.allow_tests:
@@ -177,7 +200,8 @@ def get_redirect(redirect_uri: str) -> re.Match:
 		if redirect and redirect["host"].lower().endswith(".localhost"):
 			redirect = None
 
-	if not redirect or len(redirect["host"]) > 100 or len(redirect["path"] or "") > 200:
+	# The host stands behind the app's name in the name of the OAuth Client, a field of 140 characters.
+	if not redirect or len(redirect["host"]) > 90 or len(redirect["path"] or "") > 200:
 		refuse(InvalidRedirect)
 	return redirect
 
@@ -614,7 +638,7 @@ def tell_approvers(subject: str, message: str, site: str, email: bool = False) -
 			recipients=[
 				frappe.db.get_value("User", user, "email") for user in approvers if user != "Administrator"
 			],
-			subject=subject,
+			subject=unescape(subject),
 			message=message,
 			reference_doctype=SITE,
 			reference_name=site,
