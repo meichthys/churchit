@@ -32,7 +32,7 @@ from churchit.cit_communications.sending import Delivery, Recipient
 from churchit.cit_communications.test_sending import log_sms
 from churchit.cit_communications.test_unsubscribe_link import click_unsubscribe_link
 from churchit.cit_people.list_actions import new_church_email
-from churchit.cit_people.test_household import born, label
+from churchit.cit_people.test_household import born, label, make_protected_household, set_adult_age
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
@@ -41,6 +41,7 @@ from churchit.tests.helpers import (
 	force_single_church,
 	make_person,
 	make_primary_contact,
+	make_restriction,
 	make_smart_list,
 	make_two_churches,
 	set_private_people,
@@ -211,6 +212,33 @@ class TestChurchEmail(ChurchEmailTestCase):
 	def test_a_group_email_goes_to_the_groups_living_members(self):
 		email = self.make_email(send_to="Group", group=self.group.name)
 		self.assertEqual(sorted(addresses(email)), sorted([email_of(self.member), email_of(self.inactive)]))
+
+	def test_a_protected_childs_copy_goes_to_the_unrestricted_adult(self):
+		"""A child with an active Pickup Restriction gets none, and nothing on the form says so."""
+		set_adult_age(18)
+		_family, father, mother, son = make_protected_household()
+		email = self.make_email(send_to="Chosen People", people=[{"person": son}])
+
+		self.assertEqual(addresses(email), ["_test_protected_mother@example.com"])
+		self.assertEqual(email.get_recipient_count(), {"count": 1, "left_out": {}})
+
+		email.update({"include_household": 1, "household_roles": "Adults"})
+		self.assertEqual(email.get_people(), [mother], "the household adds no Adult the restriction names")
+
+		email.append("people", {"person": father})
+		self.assertEqual(email.get_people(), [mother, father], "someone chosen still gets their own")
+
+	def test_a_protected_child_with_no_unrestricted_adult_is_named_as_one_without_an_address(self):
+		set_adult_age(18)
+		_family, _father, mother, son = make_protected_household()
+		make_restriction(son, mother)
+		email = self.make_email(send_to="Chosen People", people=[{"person": son}])
+
+		name = frappe.db.get_value("Cit Person", son, "full_name")
+		self.assertEqual(
+			email.get_recipient_count(),
+			{"count": 0, "left_out": {"no_address": {"count": 1, "names": [name]}}},
+		)
 
 	def test_a_smart_list_email_goes_to_the_living_people_on_the_list(self):
 		smart_list = make_smart_list(

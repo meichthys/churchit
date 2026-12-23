@@ -20,7 +20,6 @@ from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_t
 	can_send_email,
 	send_team_email,
 )
-from churchit.contacts import get_primary_email
 from churchit.ics import calendar_response, make_calendar, make_event
 
 # A calendar app drops an event the feed stops listing, so the feed keeps recent ones.
@@ -287,15 +286,13 @@ def ask_replacement(assignment: str, replacement: str):
 
 def send_replacement_request(request):
 	"""Email the request at once. Without an email, the daily job sends it as it sends every request."""
-	email = can_send_email() and get_primary_email("Cit Person", request.person)
-	if not email:
+	if not can_send_email():
 		return
 
 	context = request.get_email_context()
-	send_team_email(
-		REQUEST_TEMPLATE, email, {"first_name": context.first_name, "assignments": [context]}, request
-	)
-	request.db_set("requested_on", now_datetime(), update_modified=False)
+	values = {"first_name": context.first_name, "assignments": [context]}
+	if send_team_email(REQUEST_TEMPLATE, request.person, values, request):
+		request.db_set("requested_on", now_datetime(), update_modified=False)
 
 
 @frappe.whitelist(methods=["GET"])

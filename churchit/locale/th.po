@@ -18316,6 +18316,10 @@ msgstr "ข้อความ: {0}"
 msgid "Messages"
 msgstr "ข้อความ"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "ขณะที่เด็กมีข้อจำกัดใดก็ตามที่ใช้งานอยู่ ข้อความสำหรับเด็กจะไม่ส่งไปยังอีเมลหรือโทรศัพท์ของเด็กเอง การยืนยันการลงทะเบียน คำขอให้รับใช้ ใบเสร็จ และอีเมลคริสตจักรจะส่งไปยังผู้ใหญ่ของครัวเรือนแทน แต่จะไม่ส่งไปยังบุคคลที่ถูกจำกัด หรือไปยังอีเมลหรือหมายเลขโทรศัพท์ที่บุคคลนั้นใช้ด้วย หากไม่เหลือผู้ใหญ่เช่นนั้น จะไม่มีใครได้รับ เด็กที่มีอายุถึงอายุที่ถือเป็นผู้ใหญ่ในการตั้งค่าบุคคลยังได้รับข้อความของตนเอง"
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "ข้อความที่ส่งจากหน้าติดต่อจะไปที่ที่อยู่นี้ ใช้กล่องจดหมายที่มีคนอ่าน เช่น อีเมลสำนักงาน ไม่ใช่ที่อยู่ของคนใดคนหนึ่ง"
@@ -19094,6 +19098,10 @@ msgstr "ไม่มีที่อยู่อีเมลสำหรับ {0
 
 msgid "No email address on file"
 msgstr "ไม่มีที่อยู่อีเมลในระบบ"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "ไม่มีอีเมลส่งถึง {0} ดังนั้นคำขอจะแสดงเฉพาะในพอร์ทัลของเขา"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "เลื่อนเตือนอยู่"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "เลื่อนเตือนถึง"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "ดังนั้นให้ตรวจสอบว่าครัวเรือนมีผู้ใหญ่ที่ถูกต้อง และแต่ละคนมีอีเมลหรือโทรศัพท์ของตนเอง ชื่อที่พิมพ์จะกันข้อความไม่ให้ถึงผู้ใหญ่คนหนึ่งก็ต่อเมื่อตรงกับชื่อของเขาใน Churchit ทุกประการ ดังนั้นให้เลือก <b>บุคคลที่ถูกจำกัด</b> หากเขามีระเบียน"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "{0} ไม่มีการ์ดในการยืนยันข�
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} ไม่มีบัญชีเข้าเดสก์ คำขอนี้จึงไม่อยู่ในรายการสิ่งที่ต้องทำของเขาและเขาไม่ได้รับแจ้ง โปรดแจ้งให้เขาทราบเอง"
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} ไม่มีที่อยู่อีเมล ดังนั้นคำขอจะแสดงเฉพาะในพอร์ทัลของเขา"
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

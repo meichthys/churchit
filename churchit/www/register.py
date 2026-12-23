@@ -21,6 +21,8 @@ from frappe.utils.verified_command import verify_request
 from werkzeug.wrappers import Response
 
 from churchit.church_scope import church_filters, session_church, session_person
+from churchit.cit_communications.consent import closed_values
+from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import EMAIL
 from churchit.cit_finances.doctype.cit_giving_settings.cit_giving_settings import get_currency
 from churchit.cit_finances.payments import get_payment_url
 from churchit.cit_foundations.doctype.cit_church.cit_church import selected_church_name
@@ -353,5 +355,6 @@ def pay(sign_up: str, **signed_params) -> None:
 		event_name,
 		_("Registration for {0}").format(event_name),
 		payer_name=doc.registrant_name or None,
-		payer_email=doc.email or None,
+		# Never the address on file: a guest may have typed someone else's name and phone.
+		payer_email=None if closed_values([doc.email], EMAIL) else doc.email or None,
 	)

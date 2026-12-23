@@ -18316,6 +18316,10 @@ msgstr "செய்தி: {0}"
 msgid "Messages"
 msgstr "செய்திகள்"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "குழந்தைக்கான ஏதேனும் ஒரு கட்டுப்பாடு செயலில் இருக்கும் வரை, குழந்தைக்கான செய்திகள் குழந்தையின் சொந்த மின்னஞ்சலுக்கோ தொலைபேசிக்கோ செல்லாது. பதிவு உறுதிப்படுத்தல்கள், ஊழியக் கோரிக்கைகள், ரசீதுகள் மற்றும் சபை மின்னஞ்சல்கள் அதற்குப் பதிலாக வீட்டாரில் உள்ள பெரியவர்களுக்குச் செல்லும், ஆனால் கட்டுப்படுத்தப்பட்ட நபருக்கோ அந்த நபரும் பயன்படுத்தும் மின்னஞ்சல் அல்லது தொலைபேசி எண்ணுக்கோ ஒருபோதும் செல்லாது. அத்தகைய பெரியவர் யாரும் இல்லையென்றால், அவை யாருக்கும் கிடைக்காது. நபர் அமைப்புகளில் உள்ள பெரியவர் வயதை அடைந்த குழந்தை தனது செய்திகளைத் தொடர்ந்து பெறும்."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "தொடர்புப் பக்கத்திலிருந்து அனுப்பப்படும் செய்திகள் இந்த முகவரிக்குச் செல்லும். ஒருவரின் தனிப்பட்ட முகவரி அல்லாமல், அலுவலக முகவரி போல யாராவது படிக்கும் அஞ்சல்பெட்டியைப் பயன்படுத்தவும்."
@@ -19094,6 +19098,10 @@ msgstr "{0}-க்கு மின்னஞ்சல் முகவரி இ�
 
 msgid "No email address on file"
 msgstr "மின்னஞ்சல் முகவரி பதிவில் இல்லை"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0} க்கு மின்னஞ்சல் எதுவும் அனுப்பப்படாது, எனவே கோரிக்கை அவர்களின் போர்டலில் மட்டுமே தெரியும்."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "ஒத்திவைக்கப்பட்டது"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "ஒத்திவைக்கப்பட்ட தேதி"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "எனவே வீட்டாரில் சரியான பெரியவர்கள் பட்டியலிடப்பட்டுள்ளார்களா, ஒவ்வொருவருக்கும் சொந்த மின்னஞ்சல் அல்லது தொலைபேசி உள்ளதா என்று சரிபார்க்கவும். தட்டச்சு செய்த பெயர் Churchit இல் உள்ள அவர்களின் பெயருடன் சரியாகப் பொருந்தினால் மட்டுமே ஒரு பெரியவருக்குச் செய்திகள் செல்வதைத் தடுக்கும், எனவே அவர்களுக்குப் பதிவு இருந்தால் <b>கட்டுப்படுத்தப்பட்ட நபர்</b> என்பதைத் தேர்ந்தெடுக்கவும்."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "இந்தத் தொடர்பு விவரச் சரிப
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0}-க்கு டெஸ்க் உள்நுழைவு இல்லை, எனவே இந்தக் கோரிக்கை அவர்களின் செய்ய வேண்டியவை பட்டியலில் இல்லை, அவர்களுக்குத் தெரிவிக்கப்படவும் இல்லை. நீங்களே அவர்களுக்குத் தெரியப்படுத்துங்கள்."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} க்கு மின்னஞ்சல் முகவரி இல்லை, எனவே கோரிக்கை அவர்களின் போர்டலில் மட்டுமே தெரியும்."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

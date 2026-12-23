@@ -29,6 +29,7 @@ from churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up import 
 	settle_payment_holds,
 )
 from churchit.cit_ministries.doctype.cit_event_sign_up.test_sign_up_seats import make_sign_up
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
@@ -246,6 +247,21 @@ class TestPayLink(SignUpPaymentTestCase):
 		settings.gateways = []
 		settings.save(ignore_permissions=True)
 		self.assertEqual(get_payment_link(held), {"amount_due": fmt_money(20, currency="USD")})
+
+	def test_the_gateway_gets_only_a_typed_email_that_is_not_a_protected_childs(self):
+		"""The checkout page shows it, so an email on file never goes there."""
+		set_adult_age(18)
+		_family, _father, _mother, son = make_protected_household()
+		sign_up = self.sign_up(self.make_event(), son)
+
+		for typed, sent in (
+			(None, None),
+			("_test_protected_son@example.com", None),
+			("_test_payer@example.com", "_test_payer@example.com"),
+		):
+			sign_up.db_set("email", typed)
+			controller = self.open_link(get_payment_link(sign_up)["pay_url"])
+			self.assertEqual(controller.get_payment_url.call_args.kwargs["payer_email"], sent)
 
 
 class TestPaymentRequest(SignUpPaymentTestCase):

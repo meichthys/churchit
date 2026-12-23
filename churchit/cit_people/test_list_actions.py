@@ -22,6 +22,7 @@ from churchit.cit_people.list_actions import (
 	new_church_email,
 )
 from churchit.cit_people.membership import ACTIVE, INACTIVE
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
@@ -30,6 +31,7 @@ from churchit.tests.helpers import (
 	make_address,
 	make_person,
 	make_primary_contact,
+	make_restriction,
 	make_two_churches,
 	set_private_people,
 )
@@ -116,6 +118,25 @@ class TestListEmails(RollbackEachTest):
 		result = get_household_adult_emails([self.loner])
 
 		self.assertEqual((result.emails, result.without_adults), ([], [title(self.loner)]))
+
+	def test_a_protected_child_is_emailed_through_the_unrestricted_adult(self):
+		set_adult_age(18)
+		_family, _father, mother, son = make_protected_household()
+
+		for get_emails in (get_people_emails, get_household_adult_emails):
+			result = get_emails([son])
+			self.assertEqual(result.emails, ["_test_protected_mother@example.com"], get_emails.__name__)
+			self.assertEqual((result.without_email, result.refused), ([], []), get_emails.__name__)
+
+		record([mother], EMAIL, WITHDRAWN)
+		result = get_people_emails([son])
+		self.assertEqual((result.emails, result.refused), ([], [title(son)]), "it does not name the Adult")
+
+		make_restriction(son, mother)
+		result = get_people_emails([son])
+		self.assertEqual((result.emails, result.without_email), ([], [title(son)]))
+		result = get_household_adult_emails([son])
+		self.assertEqual((result.emails, result.without_adults), ([], [title(son)]))
 
 	def test_a_household_is_emailed_at_its_own_address_before_its_primary_contacts(self):
 		own = make_family("_Test List Own Email", emails=emails("_test_list_home@example.com"))

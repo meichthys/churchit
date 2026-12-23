@@ -22,6 +22,7 @@ from churchit.cit_finances.doctype.cit_payment_type.cit_payment_type import (
 	create_non_cash_payment_type,
 )
 from churchit.cit_foundations.church_access import set_include_branches, set_user_church
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
 from churchit.patches.after_install import create_unsynced_records
 from churchit.tests.helpers import (
 	RollbackEachTest,
@@ -134,6 +135,11 @@ class TestGivingStatement(FrappeTestCase):
 
 		self.assertEqual(len(statement.lines), 1)
 		self.assertEqual(statement.total_amount, 100)
+
+	def test_a_protected_childs_statement_goes_to_the_unrestricted_adult(self):
+		set_adult_age(18)
+		_family, _father, _mother, son = make_protected_household()
+		self.assertEqual(self._statement(person=son).email, "_test_protected_mother@example.com")
 
 	def test_title_carries_the_name_and_year(self):
 		statement = self._statement()

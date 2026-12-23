@@ -29,6 +29,11 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 )
 from churchit.cit_communications.newsletter import UNSUBSCRIBE_REFERENCE, email_church
 from churchit.cit_people.membership import living_people_filter
+from churchit.cit_people.message_readers import (
+	get_message_readers,
+	get_protected_children,
+	get_restricted_people,
+)
 from churchit.contacts import EMAIL_DOCTYPE, PHONE_DOCTYPE, contact_key
 
 RENEW_METHOD = "/api/method/churchit.cit_communications.consent.renew_consent"
@@ -153,6 +158,29 @@ def refused_values(values: list[str], channel: str) -> set[str]:
 		for value in values
 		if (people := holders.get(contact_key(child_doctype, value))) and not people & reachable
 	}
+
+
+def closed_values(values: list[str], channel: str, person: str | None = None) -> set[str]:
+	"""The email addresses or phone numbers among *values* that a child with an active Pickup Restriction holds.
+
+	One stays open when an Adult who gets the child's messages holds it (`message_readers.get_message_readers`) and no
+	restricted person does. It also stays open for *person*, whom the message is about, when it is their own.
+	"""
+	holders = holders_by_key(values, channel)
+	protected = get_protected_children(list(set().union(*holders.values())))
+	readers = get_message_readers(list(protected), channel)
+	child_doctype = CONTACT_COLUMNS[channel][0]
+	closed = set()
+	for value in filter(None, values):
+		people = holders.get(contact_key(child_doctype, value), set())
+		children = people & protected
+		if not children or person in people - protected:
+			continue
+		if people & get_restricted_people(list(children)) or not all(
+			people.intersection(readers[child]) for child in children
+		):
+			closed.add(value)
+	return closed
 
 
 def holders_by_key(values: list[str], channel: str) -> dict[str, set[str]]:

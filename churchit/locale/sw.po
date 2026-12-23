@@ -18316,6 +18316,10 @@ msgstr "Ujumbe: {0}"
 msgid "Messages"
 msgstr "Jumbe"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Wakati zuio lolote linalomhusu mtoto liko amilifu, ujumbe wa mtoto hauendi kwenye barua pepe au simu yake mwenyewe. Uthibitisho wa kujiandikisha, maombi ya kuhudumu, risiti na Barua pepe za kanisa huenda badala yake kwa Watu wazima wa kaya, lakini kamwe haziendi kwa mtu aliyezuiwa, wala kwenye barua pepe au namba ya simu ambayo mtu huyo pia anaitumia. Ikiwa hakuna Mtu mzima wa aina hiyo aliyebaki, hakuna anayezipata. Mtoto aliyefikia Umri wa utu uzima katika Mipangilio ya watu bado anapata ujumbe wake mwenyewe."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Ujumbe unaotumwa kutoka ukurasa wa mawasiliano unakwenda kwenye anwani hii. Tumia kisanduku cha barua ambacho mtu anakisoma, kama anwani ya ofisi, na si anwani ya mtu mmoja."
@@ -19094,6 +19098,10 @@ msgstr "Hakuna anwani ya barua pepe kwa {0}."
 
 msgid "No email address on file"
 msgstr "Hakuna anwani ya barua pepe iliyohifadhiwa"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Hakuna barua pepe inayotumwa kwa {0}, kwa hiyo ombi linaonekana kwenye lango lake tu."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "Imeahirishwa"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Imeahirishwa hadi"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Kwa hiyo hakikisha kaya ina Watu wazima sahihi, kila mmoja akiwa na barua pepe au simu yake mwenyewe. Jina lililoandikwa humzuilia Mtu mzima ujumbe pale tu linapolingana kabisa na jina lake katika Churchit, kwa hiyo chagua <b>Mtu aliyezuiwa</b> ikiwa ana rekodi."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "{0} hana kadi kwenye Uhakiki huu wa taarifa za mawasiliano."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} hana akaunti ya kuingia kwenye dawati, kwa hiyo hitaji hili haliko kwenye orodha yake ya Kazi za kufanya na hakujulishwa. Mjulishe wewe mwenyewe."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} hana anwani ya barua pepe, kwa hiyo ombi linaonekana kwenye lango lake tu."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

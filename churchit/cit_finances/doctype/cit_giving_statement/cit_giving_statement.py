@@ -18,7 +18,7 @@ from churchit.church_scope import (
 )
 from churchit.cit_foundations.doctype.cit_church.cit_church import inherited_value
 from churchit.cit_people.household import salutation
-from churchit.contacts import primary_email
+from churchit.cit_people.message_readers import get_message_email
 
 STATEMENT_ROLES = ("Church Manager", "Church Finance", "System Manager")
 EMAIL_TEMPLATE = "Giving Statement"
@@ -73,7 +73,7 @@ class CitGivingStatement(Document):
 		self.title = f"{full_name} - {self.period}"
 
 	def set_email(self):
-		self.email = primary_email(frappe.get_doc("Cit Person", self.person))
+		self.email = get_message_email(self.person)
 
 	@property
 	def covered_people(self):

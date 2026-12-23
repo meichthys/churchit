@@ -18316,6 +18316,10 @@ msgstr "မက်ဆေ့ချ်: {0}"
 msgid "Messages"
 msgstr "မက်ဆေ့ချ်များ"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "ကလေးအတွက် ကန့်သတ်ချက် တစ်ခုခု တက်ကြွနေစဉ် ကလေးအတွက် မက်ဆေ့ချ်များသည် ကလေး၏ ကိုယ်ပိုင် အီးမေးလ် သို့မဟုတ် ဖုန်းသို့ မရောက်ပါ။ စာရင်းသွင်းမှု အတည်ပြုချက်များ၊ အမှုဆောင်ရန် တောင်းဆိုချက်များ၊ ပြေစာများနှင့် အသင်းတော် အီးမေးလ်များသည် ယင်းအစား အိမ်ထောင်စု၏ လူကြီးများထံ ရောက်ပါသည်။ သို့သော် ကန့်သတ်ခံရသူထံ သို့မဟုတ် ထိုသူလည်း သုံးသော အီးမေးလ် သို့မဟုတ် ဖုန်းနံပါတ်သို့ ဘယ်တော့မှ မရောက်ပါ။ ထိုသို့သော လူကြီး မကျန်လျှင် မည်သူမျှ မရပါ။ လူများ ဆက်တင်များရှိ လူကြီး အသက်သို့ ရောက်ပြီးသော ကလေးသည် မိမိ၏ မက်ဆေ့ချ်များကို ဆက်လက် ရရှိပါသည်။"
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "ဆက်သွယ်ရန် စာမျက်နှာမှ ပို့သော စာများ ဤလိပ်စာသို့ ရောက်ပါသည်။ လူတစ်ဦးတည်း၏ လိပ်စာမဟုတ်ဘဲ ရုံးလိပ်စာကဲ့သို့ တစ်ဦးဦး ဖတ်သော စာတိုက်ပုံးကို သုံးပါ။"
@@ -19094,6 +19098,10 @@ msgstr "{0} အတွက် အီးမေးလ် လိပ်စာ မရ�
 
 msgid "No email address on file"
 msgstr "မှတ်တမ်းတွင် အီးမေးလ် လိပ်စာ မရှိပါ"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0} ထံ အီးမေးလ် မပို့သဖြင့် တောင်းဆိုချက်ကို ၎င်း၏ ပေါ်တယ်တွင်သာ ပြပါသည်။"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "ဆိုင်းငံ့ထားသည်"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "ဆိုင်းငံ့ထားသည့် ရက်"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "ထို့ကြောင့် အိမ်ထောင်စုတွင် မှန်ကန်သော လူကြီးများ ပါဝင်ပြီး တစ်ဦးစီတွင် ကိုယ်ပိုင် အီးမေးလ် သို့မဟုတ် ဖုန်း ရှိကြောင်း စစ်ဆေးပါ။ ရိုက်ထည့်ထားသော အမည်သည် Churchit ရှိ ၎င်း၏ အမည်နှင့် အတိအကျ တူမှသာ လူကြီးတစ်ဦးထံ မက်ဆေ့ချ်များ မရောက်စေရန် တားပါသည်၊ ထို့ကြောင့် ၎င်းတွင် မှတ်တမ်း ရှိလျှင် <b>ကန့်သတ်ခံရသူ</b> ကို ရွေးပါ။"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "{0} တွင် ဤအဆက်အသွယ် အချက်အလက
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} တွင် ဒက်စ် ဝင်ရောက်ခွင့် မရှိသောကြောင့် ဤတောင်းခံချက်သည် ၎င်း၏ လုပ်ရန်စာရင်းတွင် မရှိပါ၊ ၎င်းကိုလည်း မပြောပြခဲ့ပါ။ ကိုယ်တိုင် အသိပေးပါ။"
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} တွင် အီးမေးလ်လိပ်စာ မရှိသဖြင့် တောင်းဆိုချက်ကို ၎င်း၏ ပေါ်တယ်တွင်သာ ပြပါသည်။"
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

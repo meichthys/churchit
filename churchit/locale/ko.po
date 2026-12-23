@@ -18316,6 +18316,10 @@ msgstr "메시지: {0}"
 msgid "Messages"
 msgstr "메시지"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "자녀에 대한 제한이 하나라도 활성 상태인 동안에는 자녀에게 보내는 메시지가 자녀 본인의 이메일이나 전화로 가지 않습니다. 등록 확인, 봉사 요청, 영수증, 교회 이메일은 대신 가정의 성인에게 가지만, 제한 대상자나 제한 대상자가 함께 쓰는 이메일 또는 전화번호로는 절대 가지 않습니다. 그런 성인이 남아 있지 않으면 아무도 받지 않습니다. 교인 설정의 성인 기준 나이에 이른 자녀는 계속 자신의 메시지를 직접 받습니다."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "문의하기 페이지에서 보낸 메시지는 이 주소로 갑니다. 한 사람의 주소가 아니라 사무실 주소처럼 누군가 읽는 메일함을 사용하십시오."
@@ -19094,6 +19098,10 @@ msgstr "{0}에게는 이메일 주소가 없습니다."
 
 msgid "No email address on file"
 msgstr "등록된 이메일 주소 없음"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0}에게는 이메일이 발송되지 않으므로 요청은 포털에만 표시됩니다."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "미뤄 둠"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "미룬 기한"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "따라서 가정에 올바른 성인이 등록되어 있고 각자 자신의 이메일이나 전화가 있는지 확인하십시오. 입력한 이름은 Churchit에 있는 이름과 정확히 같을 때만 그 성인에게 메시지가 가지 않게 하므로, 기록이 있는 사람이면 <b>제한 대상자</b>를 선택하십시오."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "{0}에게는 이 연락처 확인의 카드가 없습니다."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0}에게 데스크 로그인 계정이 없으므로, 이 요청은 그 사람의 할 일 목록에 올라가지 않았고 알림도 가지 않았습니다. 직접 알려 주십시오."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0}은(는) 이메일 주소가 없으므로 요청은 포털에만 표시됩니다."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

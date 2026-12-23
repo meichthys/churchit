@@ -100,6 +100,7 @@ Work through "Every change" and each section that the change touches. Each item 
 
 - [ ] A notification with role recipients is on a doctype with a `church` field, so that each church gets only its own.
 - [ ] The message uses fields that exist on the doctype. A wrong `doc.` field renders blank, with no error.
+- [ ] Code that calls `frappe.sendmail` for a person takes the address from `message_readers.get_message_emails`, so that nothing goes to the own address of a child with an active Pickup Restriction.
 - [ ] A change to who a Church Email reaches goes in `sending.get_usable_emails` or `get_recipients`, so that the left-out notes of Preview and Send (`sending.get_left_out`) follow it.
 - [ ] A yearly notification (a birthday or an anniversary) uses Days Before on `next_birthday` or `next_anniversary`. Days Before and Days After match the year too, so a birth date or an anniversary never sends ([Adding a report, chart or number card](../../../AGENTS.md#adding-a-report-chart-or-number-card)).
 

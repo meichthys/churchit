@@ -5,6 +5,7 @@ import frappe
 from frappe.exceptions import PermissionError, ValidationError
 from frappe.tests.utils import FrappeTestCase
 
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
 from churchit.contacts import (
 	create_default_contact_types,
 	format_phone_number,
@@ -24,7 +25,7 @@ from churchit.contacts import (
 	primary_phone_query,
 	search_holders,
 )
-from churchit.tests.helpers import RollbackEachTest, ensure_user, make_address, make_person
+from churchit.tests.helpers import RollbackEachTest, ensure_user, make_address, make_person, make_restriction
 
 
 class TestPick(FrappeTestCase):
@@ -120,6 +121,17 @@ class TestContactLookups(RollbackEachTest):
 	def test_get_emails_for_returns_found_and_missing(self):
 		result = get_emails_for("Cit Person", frappe.as_json([self.person.name, self.emailless.name]))
 		self.assertEqual(result, {"emails": ["home@example.com"], "missing": [self.emailless.name]})
+
+	def test_get_emails_for_gives_the_unrestricted_adult_for_a_protected_child(self):
+		set_adult_age(18)
+		_family, _father, mother, son = make_protected_household()
+		self.assertEqual(
+			get_emails_for("Cit Person", [son, mother]),
+			{"emails": ["_test_protected_mother@example.com"], "missing": []},
+		)
+
+		make_restriction(son, mother)
+		self.assertEqual(get_emails_for("Cit Person", [son]), {"emails": [], "missing": [son]})
 
 	def test_get_emails_for_enforces_read_permission(self):
 		frappe.set_user(ensure_user("_test_contact_nobody@example.com", "_Test Nobody", roles=()))

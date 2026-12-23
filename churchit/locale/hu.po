@@ -18316,6 +18316,10 @@ msgstr "Üzenet: {0}"
 msgid "Messages"
 msgstr "Üzenetek"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Amíg a gyermeknél bármilyen tilalom aktív, a gyermeknek szóló üzenetek nem a gyermek saját e-mail címére vagy telefonjára mennek. A jelentkezések visszaigazolásait, a szolgálati kéréseket, a nyugtákat és a Gyülekezeti e-maileket helyette a háztartás Felnőttjei kapják meg, de soha nem a korlátozott személy, és soha nem mennek olyan e-mail címre vagy telefonszámra, amelyet ez a személy is használ. Ha nem marad ilyen Felnőtt, senki sem kapja meg őket. Az a gyermek, aki elérte a Személyek beállításaiban megadott Felnőtt kort, továbbra is maga kapja az üzeneteit."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "A Kapcsolat oldalról küldött üzenetek erre a címre mennek. Olyan postafiókot adjon meg, amelyet valaki olvas, például irodai címet, ne egyetlen személy címét."
@@ -19094,6 +19098,10 @@ msgstr "Nincs e-mail cím ehhez: {0}."
 
 msgid "No email address on file"
 msgstr "Nincs nyilvántartott e-mail cím"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0} részére nem megy ki e-mail, ezért a kérés csak a portálján jelenik meg."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "Elhalasztva"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Elhalasztva eddig"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Ezért ellenőrizze, hogy a háztartásban a megfelelő Felnőttek szerepelnek-e, mindegyik saját e-mail címmel vagy telefonnal. A beírt név csak akkor tartja távol az üzeneteket egy Felnőttől, ha pontosan megegyezik a Churchitben szereplő nevével, ezért válassza ki a <b>Korlátozott személy</b> mezőben, ha van rekordja."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "A(z) {0} személynek nincs kártyája ezen az Elérhetőségek ellenőrz
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "A(z) {0} személynek nincs asztali bejelentkezése, ezért ez a kérés nincs a Tennivalók listáján, és nem értesült róla. Szóljon neki Ön."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "A(z) {0} személynek nincs e-mail címe, ezért a kérés csak a portálján jelenik meg."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

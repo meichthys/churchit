@@ -18316,6 +18316,10 @@ msgstr "Pesan: {0}"
 msgid "Messages"
 msgstr "Pesan"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Selama ada larangan apa pun yang aktif untuk anak itu, pesan untuk anak itu tidak dikirim ke email atau telepon miliknya sendiri. Konfirmasi pendaftaran, permintaan pelayanan, tanda terima, dan Email Gereja dikirim kepada orang Dewasa dalam rumah tangga itu, tetapi tidak pernah kepada orang yang dilarang, atau ke email atau nomor telepon yang juga dipakai orang itu. Jika tidak ada lagi orang Dewasa seperti itu, tidak seorang pun menerimanya. Anak yang sudah mencapai Usia Dewasa di Pengaturan Jemaat tetap menerima pesannya sendiri."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Pesan yang dikirim dari halaman Kontak masuk ke alamat ini. Gunakan kotak surat yang dibaca seseorang, misalnya alamat kantor, bukan alamat pribadi seseorang."
@@ -19094,6 +19098,10 @@ msgstr "Tidak ada alamat email untuk {0}."
 
 msgid "No email address on file"
 msgstr "Tidak ada alamat email tercatat"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Tidak ada email yang dikirim ke {0}, jadi permintaan hanya tampil di portalnya."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "Ditunda"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Ditunda Sampai"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Jadi, pastikan rumah tangga itu mencantumkan orang Dewasa yang benar, masing-masing dengan email atau telepon sendiri. Nama yang diketik menahan pesan dari seorang Dewasa hanya jika persis sama dengan namanya di Churchit, jadi pilih <b>Orang yang Dilarang</b> jika orang itu memiliki catatan."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "{0} tidak punya kartu di Verifikasi Kontak ini."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} tidak punya akun Desk, jadi permohonan ini tidak ada di daftar To Do-nya dan ia tidak diberi tahu. Beri tahukan sendiri kepadanya."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} tidak memiliki alamat email, jadi permintaan hanya tampil di portalnya."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

@@ -24,6 +24,7 @@ from churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up import 
 	send_reminder,
 )
 from churchit.cit_ministries.doctype.cit_event_sign_up.test_sign_up_seats import make_sign_up
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
 from churchit.ics import calendar_times
 from churchit.patches.after_install import create_unsynced_records
 from churchit.tests.helpers import (
@@ -32,6 +33,7 @@ from churchit.tests.helpers import (
 	ensure_user,
 	make_event,
 	make_person,
+	make_restriction,
 	pop_logs,
 )
 
@@ -137,6 +139,28 @@ class TestSignUpConfirmation(RollbackEachTest):
 		[(_recipients, message)] = queued(make_sign_up(event.name, self.person, attending=1))
 
 		self.assertIn("DTSTART;VALUE=DATE:20310501", calendar_of(message).split("\r\n"))
+
+	def test_a_protected_childs_sign_up_is_emailed_to_the_unrestricted_adult(self):
+		set_adult_age(18)
+		_family, _father, _mother, son = make_protected_household()
+
+		[(recipients, message)] = queued(make_sign_up(self.make_event().name, son, attending=1))
+
+		self.assertEqual(recipients, ["_test_protected_mother@example.com"])
+		self.assertIn("Dear Tim,", message.as_string())
+
+	def test_a_guest_sign_up_with_a_protected_childs_email_goes_to_the_unrestricted_adult(self):
+		set_adult_age(18)
+		_family, _father, mother, son = make_protected_household()
+		guest = {"registrant_name": "Tim _Test Guest", "email": "_test_protected_son@example.com"}
+
+		sign_up = make_sign_up(self.make_event().name, attending=1, **guest)
+		self.assertFalse(sign_up.person)
+		[(recipients, _message)] = queued(sign_up)
+		self.assertEqual(recipients, ["_test_protected_mother@example.com"])
+
+		make_restriction(son, mother)
+		self.assertEqual(sign_up.registrant_emails, [])
 
 	def test_a_guest_sign_up_is_emailed_at_its_email(self):
 		event = self.make_event()

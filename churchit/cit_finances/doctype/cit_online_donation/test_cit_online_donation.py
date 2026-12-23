@@ -13,6 +13,7 @@ from churchit.cit_finances.doctype.cit_online_donation.cit_online_donation impor
 )
 from churchit.cit_people import summaries
 from churchit.cit_people.summaries.test_serving import queued_people
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_person, make_two_churches
 
 # The payments app is optional, so its Payment Gateway may not exist.
@@ -96,6 +97,18 @@ class TestOnlineDonation(RollbackEachTest):
 		self.assertEqual(gift.status, "Paid")
 		collection = frappe.get_doc("Cit Collection", gift.collection)
 		self.assertFalse(collection.donations[0].person)
+
+	def test_a_protected_childs_receipt_goes_to_the_unrestricted_adult(self):
+		set_adult_age(18)
+		_family, _father, _mother, son = make_protected_household()
+		fund = self._make_fund()
+
+		# /give fills in the email of a signed-in giver.
+		for email in (None, "_test_protected_son@example.com"):
+			gift = self._make_gift(fund, 5, person=son, email=email)
+			with patch("frappe.sendmail") as sendmail:
+				gift.on_payment_authorized("Completed")
+			self.assertEqual(sendmail.call_args.kwargs["recipients"], ["_test_protected_mother@example.com"])
 
 	def test_failed_payment_marks_failed(self):
 		fund = self._make_fund()

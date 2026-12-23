@@ -23,6 +23,7 @@ from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_t
 	send_team_emails,
 	send_team_emails_now,
 )
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
@@ -215,6 +216,23 @@ class TestMinistryTeamTexts(RollbackEachTest):
 		self.assertEqual(self.emailed(ann), ["_test_text_team_ann@example.com"])
 		self.assertEqual(len(self.texts(ann, "request")), 1)
 		gateway.assert_called_once()
+
+	def test_a_protected_childs_request_waits_for_the_text_to_the_unrestricted_adult(self):
+		set_adult_age(18)
+		_family, _father, mother, son = make_protected_household()
+		position = make_team_position("_Test Text Protected", [son])
+		assignment = make_team_assignment(self.sunday, position.name, son)
+		record([mother], SMS, GIVEN, SERVING)
+		self.use_the_real_send_sms(allowed_roles=[])
+		frappe.set_user(self.manager())
+		self.assertEqual(send_team_emails_now(), 0)
+
+		frappe.set_user("Administrator")
+		self.assertEqual(send_team_emails(), 2)
+		self.assertEqual(self.emailed(assignment), ["_test_protected_mother@example.com"])
+		[text] = self.texts(assignment, "request")
+		self.assertEqual(text.reference_name, mother)
+		self.assertIn("Tim", text.content)
 
 	def test_a_church_manager_texts_when_sms_settings_allows_the_role(self):
 		gateway = self.use_the_real_send_sms(allowed_roles=["Church Manager"])

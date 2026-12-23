@@ -2575,11 +2575,12 @@ endpoint checks the event against that list. The member app links to /register f
 events it does not sign members up for itself (`portal.events.get_app_events`).
 
 Emails that answer the registrant's own request (the Sign-Up Confirmation with its `.ics` and the
-Sign-Up Payment Due) go through `CitEventSignUp.send_registrant_email`: to the Person's primary
-email, or to the sign-up's `email` only while it has no Person, with no consent check, and only when
-an outgoing account exists. Reminders go through `send()` (see "Church Emails, consent and
-bounces"). The `.ics` event comes from `get_event_calendar_file`, whose UID is the Event name, as in the
-public calendar feed.
+Sign-Up Payment Due) go through `CitEventSignUp.send_registrant_email` to `registrant_emails`: where the
+Person's messages go, or the sign-up's `email` only while it has no Person, with no consent check, and
+only when an outgoing account exists. `register.pay` gives the gateway only the typed email, never the
+one on file, because a guest may have typed a member's name and phone. Reminders go through `send()`
+(see "Church Emails, consent and bounces"). The `.ics` event comes from `get_event_calendar_file`, whose
+UID is the Event name, as in the public calendar feed.
 
 Sign-ups of a shared Event have an empty church, so every church sees them.
 
@@ -3140,6 +3141,19 @@ and the copy apply. Giving statements are the exception: they are tax receipts, 
 `CitGivingStatement.send_by_email` sends them with `frappe.sendmail` and the Giving Statement Email
 Template, as Online Donation sends its receipt, with no consent check (a global unsubscribe still
 stops them; see "Giving and the fund ledger").
+
+No message goes to the own address of a child with an active Pickup Restriction, because the restricted
+person may read it. `message_readers.get_message_readers(people, channel)` says who gets the messages meant
+for each person: the person, or for such a child the household Adults whom no restriction on the child
+names and whose address no restricted person holds too, or nobody. `send` applies it and fills the
+copy with the child's names, and it returns the child, not the Adult. A Church Email applies it in
+`get_readers`. Code that calls `frappe.sendmail` itself (sign-up answers, ministry team emails, receipts,
+giving statements) takes the addresses from `message_readers.get_message_emails` or `get_message_email`, never
+from `contacts.get_primary_email`, which only says what is on file. Where only an address is known, such
+as in a Notification or an email that someone typed, `consent.closed_values` says which ones not to use.
+Code that adds a household's members to a message takes them from `message_readers.get_household_members`,
+which leaves out the restricted person. Never tell the sender why a child got nothing: Church Staff may
+not read a Pickup Restriction.
 
 `send(..., PUSH, ...)` sends a push notification: *subject* is the title and *text* the plain-text
 body (a push with no text is refused). A click opens *url*, a page of this site. Without it the

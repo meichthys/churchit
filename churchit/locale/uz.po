@@ -18316,6 +18316,10 @@ msgstr "Xabar: {0}"
 msgid "Messages"
 msgstr "Xabarlar"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Bolaga oid biror cheklov faol ekan, bola uchun xabarlar uning oʻz elektron pochtasi yoki telefoniga bormaydi. Roʻyxatdan oʻtish tasdiqlari, xizmat soʻrovlari, kvitansiyalar va Jamoat xabarnomalari buning oʻrniga xonadondagi Katta yoshlilarga boradi, lekin hech qachon cheklangan shaxsga yoki u ham foydalanadigan elektron pochta yoki telefon raqamiga bormaydi. Agar bunday Katta yoshli qolmasa, ularni hech kim olmaydi. Odamlar sozlamalaridagi Katta yoshli yoshiga yetgan bola oʻz xabarlarini olishda davom etadi."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Aloqa sahifasidan yuborilgan xabarlar shu manzilga boradi. Bir kishining manzilidan emas, kimdir oʻqiydigan pochta qutisidan, masalan ofis manzilidan foydalaning."
@@ -19094,6 +19098,10 @@ msgstr "{0} uchun elektron pochta manzili yoʻq."
 
 msgid "No email address on file"
 msgstr "Elektron pochta manzili saqlanmagan"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0} ga elektron xat yuborilmaydi, shuning uchun soʻrov faqat uning portalida koʻrinadi."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "Keyinga qoldirilgan"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Shu sanagacha keyinga qoldirilgan"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Shuning uchun xonadonda toʻgʻri Katta yoshlilar koʻrsatilganini va har birining oʻz elektron pochtasi yoki telefoni borligini tekshiring. Yozilgan ism Churchitdagi ismi bilan aynan bir xil boʻlgandagina xabarlarni Katta yoshlidan toʻsadi, shuning uchun uning yozuvi boʻlsa, <b>Cheklangan shaxs</b> maydonida uni tanlang."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "{0} ning bu Aloqa maʼlumotlarini tekshirishda kartasi yoʻq."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} ning ish stoliga kirishi yoʻq, shuning uchun bu soʻrov uning Bajarish roʻyxatida emas va unga aytilmadi. Oʻzingiz xabar bering."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} ning elektron pochta manzili yoʻq, shuning uchun soʻrov faqat uning portalida koʻrinadi."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

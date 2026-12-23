@@ -71,7 +71,7 @@ class TestAvailability(RollbackEachTest):
 		problems = get_problems(self.person, start, end, nursery.name, self.sunday.name)
 		self.assertEqual(len(problems), 3, problems)
 		[email_warning] = [w for w in assignment.get_warnings() if w not in problems]
-		self.assertIn("no email address", email_warning)
+		self.assertIn("No email goes out", email_warning)
 		self.assertEqual(assignment.get_warnings(), [*problems, email_warning])
 
 	def test_a_deceased_person_or_one_with_a_problem_is_not_available(self):

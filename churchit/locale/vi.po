@@ -18316,6 +18316,10 @@ msgstr "Tin nhắn: {0}"
 msgid "Messages"
 msgstr "Tin nhắn"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Trong khi trẻ có bất kỳ hạn chế nào đang hoạt động, tin nhắn cho trẻ không được gửi đến email hay điện thoại riêng của trẻ. Xác nhận đăng ký, lời mời phục vụ, biên nhận và Email Hội Thánh được gửi cho những Người lớn trong hộ gia đình, nhưng không bao giờ gửi cho người bị hạn chế, hoặc đến email hay số điện thoại mà người đó cũng dùng. Nếu không còn Người lớn nào như vậy, không ai nhận được. Một trẻ đã đến Tuổi người lớn trong Cài đặt người vẫn nhận tin nhắn của chính mình."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Tin nhắn gửi từ trang Liên hệ sẽ đến địa chỉ này. Hãy dùng một hộp thư có người đọc, chẳng hạn địa chỉ văn phòng, chứ không phải địa chỉ cá nhân."
@@ -19094,6 +19098,10 @@ msgstr "Không có địa chỉ email cho {0}."
 
 msgid "No email address on file"
 msgstr "Chưa có địa chỉ email trong hồ sơ"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Không có email nào được gửi cho {0}, nên lời mời chỉ hiện trong cổng thông tin của họ."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "Đã hoãn"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Hoãn đến"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Vì vậy, hãy kiểm tra rằng hộ gia đình có đúng những Người lớn cần có, mỗi người có email hoặc điện thoại riêng. Tên được gõ chỉ ngăn tin nhắn đến một Người lớn khi trùng khớp hoàn toàn với tên của họ trong Churchit, nên hãy chọn <b>Người bị hạn chế</b> nếu họ có hồ sơ."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "{0} không có thẻ nào trong Xác minh thông tin liên hệ này."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} không có tài khoản bàn làm việc, nên yêu cầu này không nằm trong danh sách Việc cần làm của họ và họ chưa được báo. Hãy tự báo cho họ."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} không có địa chỉ email, nên lời mời chỉ hiện trong cổng thông tin của họ."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

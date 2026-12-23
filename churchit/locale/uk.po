@@ -18316,6 +18316,10 @@ msgstr "Повідомлення: {0}"
 msgid "Messages"
 msgstr "Повідомлення"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Поки активне будь-яке обмеження щодо дитини, повідомлення для дитини не надходять на її власну електронну пошту чи телефон. Підтвердження реєстрації, запити на служіння, квитанції та Розсилки церкви натомість отримують дорослі з домогосподарства, але ніколи не особа з обмеженням, і вони ніколи не надходять на електронну пошту чи номер телефону, якими ця особа теж користується. Якщо такого дорослого не залишилося, їх не отримує ніхто. Дитина, яка досягла віку з поля «Вік дорослого» в Налаштуваннях людей, і далі отримує свої повідомлення сама."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Повідомлення зі сторінки контактів надсилаються на цю адресу. Використовуйте скриньку, яку хтось читає, наприклад офісну, а не особисту адресу однієї людини."
@@ -19094,6 +19098,10 @@ msgstr "Немає адреси електронної пошти для {0}."
 
 msgid "No email address on file"
 msgstr "Немає адреси електронної пошти в записах"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Для {0} електронний лист не надсилається, тож запит показується лише на порталі цієї особи."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "Відкладено"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Відкладено до"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Тому перевірте, чи в домогосподарстві вказані потрібні дорослі й чи кожен має власну електронну пошту або телефон. Введене вручну ім’я зупиняє повідомлення дорослому, лише якщо воно точно збігається з його ім’ям у Churchit, тому виберіть поле <b>Особа з обмеженням</b>, якщо ця особа має запис."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "У {0} немає картки в цій перевірці контак
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "У {0} немає входу на робоче місце, тож цього запиту немає в його списку ToDo, і його не повідомлено. Повідомте його самі."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} не має адреси електронної пошти, тож запит показується лише на її порталі."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

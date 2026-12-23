@@ -18316,6 +18316,10 @@ msgstr "Mesaj: {0}"
 msgid "Messages"
 msgstr "Mesaje"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Cât timp este activă orice restricție privind copilul, mesajele pentru copil nu ajung la e-mailul sau telefonul propriu al copilului. Confirmările de înscriere, cererile de slujire, chitanțele și E-mailurile bisericii ajung în schimb la Adulții din gospodărie, dar niciodată la persoana restricționată sau la un e-mail ori un număr de telefon pe care îl folosește și acea persoană. Dacă nu mai rămâne niciun astfel de Adult, nu le primește nimeni. Un copil care a împlinit Vârsta de adult din Setări pentru persoane își primește în continuare propriile mesaje."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Mesajele trimise din pagina Contact ajung la această adresă. Folosiți o căsuță pe care o citește cineva, precum o adresă de secretariat, și nu adresa unei singure persoane."
@@ -19094,6 +19098,10 @@ msgstr "Nicio adresă de e-mail pentru {0}."
 
 msgid "No email address on file"
 msgstr "Nicio adresă de e-mail în evidență"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Nu se trimite niciun e-mail către {0}, deci cererea apare doar în portalul său."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "Amânat"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Amânat până la"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Verificați deci că gospodăria are Adulții potriviți, fiecare cu e-mailul sau telefonul său. Un nume tastat oprește mesajele către un Adult numai când este exact numele său din Churchit, așa că alegeți <b>Persoană restricționată</b> dacă aceasta are o înregistrare."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "{0} nu are nicio fișă în această Verificare a datelor de contact."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} nu are cont în birou, deci această cerere nu este în lista lui De făcut și nu a fost anunțat. Anunțați-l dumneavoastră."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} nu are adresă de e-mail, deci cererea apare doar în portalul său."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

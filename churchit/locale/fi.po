@@ -18316,6 +18316,10 @@ msgstr "Viesti: {0}"
 msgid "Messages"
 msgstr "Viestit"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Kun mikä tahansa lasta koskeva kielto on aktiivinen, lapselle tarkoitetut viestit eivät mene lapsen omaan sähköpostiin tai puhelimeen. Ilmoittautumisvahvistukset, palvelupyynnöt, kuitit ja Seurakunnan sähköpostit menevät sen sijaan kotitalouden Aikuisille, mutta eivät koskaan rajoitetulle henkilölle eivätkä sähköpostiin tai puhelinnumeroon, jota myös hän käyttää. Jos tällaista Aikuista ei ole, kukaan ei saa niitä. Lapsi, joka on saavuttanut Henkilöiden asetusten Aikuisuuden ikärajan, saa edelleen omat viestinsä."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Yhteydenottosivulta lähetetyt viestit menevät tähän osoitteeseen. Käytä postilaatikkoa, jota joku lukee, esimerkiksi toimiston osoitetta, älä yksittäisen henkilön osoitetta."
@@ -19094,6 +19098,10 @@ msgstr "Ei sähköpostiosoitetta kohteelle {0}."
 
 msgid "No email address on file"
 msgstr "Sähköpostiosoitetta ei ole tiedoissa"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Henkilölle {0} ei lähde sähköpostia, joten pyyntö näkyy vain hänen portaalissaan."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24404,6 +24412,10 @@ msgstr "Lykätty"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Lykätty päivään"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Tarkista siis, että kotitalouteen on merkitty oikeat Aikuiset ja että jokaisella on oma sähköposti tai puhelin. Kirjoitettu nimi estää viestit Aikuiselle vain, kun se on täsmälleen hänen nimensä Churchitissa, joten valitse <b>Rajoitettu henkilö</b>, jos hänellä on tietue."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31554,10 +31566,6 @@ msgstr "Henkilöllä {0} ei ole korttia tässä Yhteystietojen tarkistuksessa."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "Henkilöllä {0} ei ole työpöydän tunnusta, joten tämä pyyntö ei ole hänen ToDo-listallaan eikä hänelle kerrottu siitä. Kerro hänelle itse."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "Henkilöllä {0} ei ole sähköpostiosoitetta, joten pyyntö näkyy vain hänen portaalissaan."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

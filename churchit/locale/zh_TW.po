@@ -18318,6 +18318,10 @@ msgstr "訊息：{0}"
 msgid "Messages"
 msgstr "訊息"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "只要該孩子有任何一項限制處於活躍狀態，給該孩子的訊息就不會傳送到孩子自己的電子郵件或電話。報名確認、服事邀請、收據和教會郵件會改為傳送給家庭中的成人，但絕不會傳送給受限制的人，也不會傳送到此人同時使用的電子郵件或電話號碼。如果沒有這樣的成人，則沒有人會收到。已達到人員設定中成人年齡的孩子仍會收到自己的訊息。"
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "從聯絡頁面送出的訊息會寄到此地址。請使用有人會查看的信箱，例如辦公室地址，而不是某個人的個人地址。"
@@ -19096,6 +19100,10 @@ msgstr "{0} 沒有電子郵件地址。"
 
 msgid "No email address on file"
 msgstr "沒有電子郵件地址資料"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "系統不會傳送電子郵件給 {0}，因此邀請只會顯示在其入口網站中。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24406,6 +24414,10 @@ msgstr "已延後"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "延後至"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "因此，請檢查家庭中列出的成人是否正確，且每個人都有自己的電子郵件或電話。輸入的姓名只有與該成人在 Churchit 中的姓名完全相同時，才會阻止訊息傳送給該成人，因此如果此人有記錄，請選擇<b>受限制的人</b>。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31556,10 +31568,6 @@ msgstr "{0} 在這個聯絡資料核對中沒有卡片。"
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} 沒有 Desk 登入帳號，所以這項需求不在他們的待辦事項中，也沒有通知他們。請自行告知他們。"
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} 沒有電子郵件地址，因此邀請只會顯示在其入口網站中。"
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."
