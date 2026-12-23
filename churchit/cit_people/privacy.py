@@ -374,9 +374,9 @@ def erase_traces(records: list[tuple[str, str]]) -> None:
 		forget(doctype, name)
 		delete_copies(doctype, name)
 		delete_dynamic_links(doctype, name)
-		# What staff deleted by hand, such as a comment, and the error of a failed job name it only in a text.
+		# What staff deleted by hand, such as a comment, and the log of a failed job or save name it in a text.
 		delete_history("Deleted Document", {"data": ("like", f'%"{name}"%')})
-		delete_history("Error Log", {"metadata": ("like", f'%"{name}"%')})
+		delete_history("Error Log", {"metadata": ("like", f"%{name}%")})
 		delete_for_document(frappe._dict(doctype=doctype, name=name))
 		frappe.db.set_value(doctype, name, {**blank, **NOBODY}, update_modified=False)
 

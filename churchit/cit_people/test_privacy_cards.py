@@ -27,7 +27,7 @@ from frappe.desk.form import assign_to
 from frappe.model import display_fieldtypes, table_fields
 from frappe.model.document import Document
 from frappe.model.meta import Meta
-from frappe.utils import add_days, now_datetime
+from frappe.utils import add_days, now_datetime, set_request
 from frappe.utils.global_search import sync_global_search
 
 from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
@@ -395,6 +395,20 @@ class TestWholeDatabase(CardPrivacyTestCase):
 		people_provider.withdraw_contact(REFERENCE)
 
 		self.assertEqual((self.get_errors(), find(WHO + TEXT)), ([], {}))
+
+	def test_nothing_is_left_of_a_save_that_failed_in_the_office(self):
+		"""Frappe logs the form of the request, which holds the whole record as a text."""
+		card, follow_up = self.receive_and_process()
+		self.addCleanup(setattr, frappe.local, "form_dict", frappe.local.form_dict)
+		set_request(method="POST", path="/api/method/frappe.desk.form.save.savedocs")
+		for doctype, name in ((CARD, card), (FOLLOW_UP_CARD, follow_up)):
+			frappe.local.form_dict = frappe._dict(doc=frappe.get_doc(doctype, name).as_json(), action="Save")
+			log = frappe.log_error(title="savedocs", message=NOTE)
+			self.assertIn(CONTACT["message"], log.metadata)
+
+		people_provider.withdraw_contact(REFERENCE)
+
+		self.assertEqual(self.get_errors(), [])
 
 	def test_the_login_of_a_signed_in_individual_stays_only_on_what_is_about_the_person(self):
 		login = ensure_user("_test_cards_friend@example.com", "Friend")
