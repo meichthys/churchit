@@ -4848,10 +4848,6 @@ msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">Kapacitet i lista čekanja</span>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
-msgstr "<span class=\"h3\">Kartice iz EvangelizeIT</span>"
-
-#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Cards from young people</span>"
 msgstr "<span class=\"h3\">Kartice mladih osoba</span>"
 
@@ -8636,10 +8632,6 @@ msgstr "Odgovor na jedno pitanje Upitnika, sačuvan na zapisu koji je postavio p
 msgid "An app name or a scope cannot hold < or >."
 msgstr "Naziv aplikacije ili opseg ne može da sadrži < ili >."
 
-#. Description of a DocType
-msgid "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
-msgstr "Aplikacija na drugom veb-sajtu sa kojom članovi povezuju svoj crkveni nalog. Nakon odobrenja šalje ovoj crkvi odgovore osoba koje su zatražile kontakt. Odobrava je sistem menadžer ili upravnik crkve koji vidi sve crkve."
-
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
 msgstr "Aplikacija koju osoba povezuje radi kao ta osoba."
@@ -11237,14 +11229,6 @@ msgstr "Churchit isporučuje ove liste. Otvorite ih iz fascikli bočne trake Oso
 msgid "Churchit did not refuse this request."
 msgstr "Churchit nije odbio ovaj zahtev."
 
-#, python-brace-format
-msgid "Churchit does not know the consent method {0}."
-msgstr "Churchit ne poznaje način pristanka {0}."
-
-#, python-brace-format
-msgid "Churchit does not know the reply kind {0}."
-msgstr "Churchit ne poznaje vrstu odgovora {0}."
-
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit ne proverava oznaku: to je vaša izjava, a obrazac pokazuje ko ju je postavio i kada. Podesite je na obrascu Flow modela na radnoj površini (otvorite svaki model iz panela VI pristup). Podesite oznaku i modelu za ugrađivanje, jer on prima tekst svakog izvora znanja."
@@ -12258,9 +12242,6 @@ msgstr "Zatvoreno dana"
 
 msgid "Closed when the check-in was undone."
 msgstr "Zatvoreno kada je čekiranje poništeno."
-
-msgid "Closed when the person withdrew their reply."
-msgstr "Zatvoreno kada je osoba povukla svoj odgovor."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "Zatvoreno kada su lični podaci osobe uklonjeni."
@@ -16278,10 +16259,6 @@ msgstr "Ako Churchit ne može da odredi, na primer za nećaka mlađeg od 18 godi
 msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
 msgstr "Ako Churchit poveže pogrešnu osobu zato što neko drugi ima isto ime, obrišite polje <b>Ograničena osoba</b> i upišite više od samog imena, na primer „John Smith, otac“."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
-msgstr "Ako je EvangelizeIT na drugom veb-sajtu, <b>Sa povezanog sajta</b> pokazuje koji je poslao karticu. Pogledajte Povezani sajtovi."
-
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "Ako se rezervacija preklapa sa drugom za istu prostoriju, neće moći da se sačuva, osim ako obe imaju označeno Može da deli prostoriju ili označite Ipak zatraži. Ako prostorija postavlja pitanja, ona se otvaraju u dijalogu, a odgovori se čuvaju u <b>Odgovori</b>.<br><br><b>Izaberite prostoriju da biste nastavili.</b>"
@@ -16289,10 +16266,6 @@ msgstr "Ako se rezervacija preklapa sa drugom za istu prostoriju, neće moći da
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "Ogranak crkve koji ostavi prazno <b>Pravni naziv</b>, <b>Poreski ID</b>, <b>Podrazumevani prevod Biblije</b> ili <b>Veb-sajt</b> koristi ono što ima njegova matična crkva. Ostavite Pravni naziv i Poreski ID prazne na ogranku kada je matična crkva registrovano udruženje koje izdaje priznanice. Naziv, adresa i red za kontakt na svemu što ogranak štampa uvek su njegovi."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet."
-msgstr "Ako prijatelj povuče svoj odgovor, Churchit povlači samo ono što je kartica dala: pristanak na crkvene vesti imejlom, SMS porukom ili oboje. Ostale saglasnosti osobe ostaju kakve jesu. Churchit takođe zatvara kartice praćenja koje je kartica pokrenula i briše karticu ako još nije obrađena."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -18947,10 +18920,6 @@ msgstr "Novi telefon: {0}"
 #. Paragraph text in the Help Workspace
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
 msgstr "Novi ste u sistemu Churchit ili vam treba podsećanje? Ova stranica objašnjava reči i poteze koji rade svuda u aplikaciji. Svaki modul, kao što su Osobe ili Finansije, ima svoj priručnik: izaberite jedan iz bočne trake ili kliknite <b>Priručnik</b>, odmah ispod <b>Početna stranica</b>, u bočnoj traci tog modula. Na obrascu, ikona pomoći na vrhu otvara priručnik za taj obrazac."
-
-#. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
-msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed."
-msgstr "Novo dok Churchit ne pronađe ili doda osobu. Neželjeno kada je popunjeno skriveno polje Veb-sajt na obrascu, što rade samo roboti. Neželjena kartica se čuva, ali se ne obrađuje."
 
 msgid "Newest first"
 msgstr "Najnovije prvo"
@@ -26120,9 +26089,6 @@ msgstr "O čemu je reč, u nekoliko reči i samo činjenice."
 msgid "The consent text that the person agreed to, as the page or the card showed it."
 msgstr "Tekst saglasnosti na koji je osoba pristala, onako kako ga je prikazala stranica ili kartica."
 
-msgid "The contact has no reference."
-msgstr "Kontakt nema referencu."
-
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
 msgstr "Red sa autorskim pravima pesme, onako kako ga daje izdavač."
@@ -26715,10 +26681,6 @@ msgstr "Beleška piše link."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "Napomene propovedi koja nije objavljena i svaki Transkript su zapisi crkve. Da bi se poslali, VI model ne sme da čuva kopiju vaših podataka (pogledajte <a href=\"/desk/manual%3A-foundations\">Priručnik: Osnove</a>). Osoba može koristiti Proučavanje uz VI 20 puta na sat."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "Napomena dolazi iz polja <b>Ispod uzrasta odraslih</b> na kartici. Churchit ga označava kada je kartica povezana sa osobom čije je Životno doba Dete i kada EvangelizeIT pošalje prijatelja koji je rekao da je mlađi. Kada unosite papirnu karticu mlade osobe, označite polje pre nego što sačuvate, da bi i kartica praćenja dobila napomenu."
-
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "Broj vaše licence CCLI Church Copyright License. U prezentaciji poslednji slajd pesme prikazuje ga zajedno sa CCLI brojem pesme."
@@ -26842,10 +26804,6 @@ msgstr "Osoba sa kojom je ova kartica uparena, ili Posetilac dodat za nju. Churc
 #. Description of the 'Person' (Link) field in DocType 'Cit Giving Statement'
 msgid "The person this statement is addressed to."
 msgstr "Osoba kojoj je ova potvrda upućena."
-
-#, python-brace-format
-msgid "The person withdrew the reply that made Connection Card {0}."
-msgstr "Osoba je povukla odgovor od kojeg je nastala Kartica za povezivanje {0}."
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
@@ -27505,9 +27463,6 @@ msgstr "Roditelji ovog deteta su pozvani pre manje od 2 minuta."
 
 msgid "This church is published to the public website"
 msgstr "Ova crkva je objavljena na javnom veb-sajtu"
-
-msgid "This church site does not know this app."
-msgstr "Ovaj crkveni sajt ne poznaje ovu aplikaciju."
 
 msgid "This church site does not know this connected app."
 msgstr "Ovaj crkveni sajt ne poznaje ovu povezanu aplikaciju."

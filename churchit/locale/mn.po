@@ -4848,10 +4848,6 @@ msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">Багтаамж ба хүлээлгийн жагсаалт</span>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
-msgstr "<span class=\"h3\">EvangelizeIT-ээс ирэх картууд</span>"
-
-#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Cards from young people</span>"
 msgstr "<span class=\"h3\">Залуу хүмүүсийн картууд</span>"
 
@@ -8636,10 +8632,6 @@ msgstr "Асуултын багцын нэг асуултад өгсөн хар�
 msgid "An app name or a scope cannot hold < or >."
 msgstr "Аппын нэр эсвэл хамрах хүрээнд < эсвэл > байж болохгүй."
 
-#. Description of a DocType
-msgid "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
-msgstr "Гишүүд чуулганы бүртгэлээ холбодог, өөр вэбсайт дээрх апп. Батлагдсаны дараа холбоо барихыг хүссэн хүмүүсийн хариуг энэ чуулганд илгээнэ. Системийн менежер эсвэл бүх чуулганыг харах эрхтэй Чуулганы менежер батална."
-
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
 msgstr "Хүний холбосон апп тэр хүн болон ажиллана."
@@ -11237,14 +11229,6 @@ msgstr "Churchit эдгээр жагсаалтыг дагуулан ирдэг. 
 msgid "Churchit did not refuse this request."
 msgstr "Churchit энэ хүсэлтээс татгалзаагүй."
 
-#, python-brace-format
-msgid "Churchit does not know the consent method {0}."
-msgstr "Churchit зөвшөөрлийн {0} гэсэн аргыг танихгүй."
-
-#, python-brace-format
-msgid "Churchit does not know the reply kind {0}."
-msgstr "Churchit хариуны {0} гэсэн төрлийг танихгүй."
-
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit шошгыг шалгадаггүй: энэ бол таны мэдэгдэл бөгөөд маягт хэн, хэзээ тохируулсныг харуулна. Үүнийг ширээн дэх Flow загварын маягт дээр тохируулна уу (загвар бүрийг ХОУ хандалтын самбараас нээнэ). Embedding загварын шошгыг мөн тохируулна уу, учир нь тэр мэдлэгийн эх сурвалж бүрийн бичвэрийг хүлээн авдаг."
@@ -12258,9 +12242,6 @@ msgstr "Хаасан огноо"
 
 msgid "Closed when the check-in was undone."
 msgstr "Ирц бүртгэлийг буцаахад хаагдсан."
-
-msgid "Closed when the person withdrew their reply."
-msgstr "Хүн хариугаа буцаасан тул хаагдсан."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "Хүний хувийн мэдээлэл устгагдахад хаагдсан."
@@ -16278,10 +16259,6 @@ msgstr "Churchit тодорхойлж чадахгүй бол, жишээ нь 1
 msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
 msgstr "Өөр хүн ижил нэртэй тул Churchit буруу хүнийг холбовол <b>Хязгаарлагдсан хүн</b> талбарыг арилгаж, нэрээс илүү дэлгэрэнгүй бичнэ үү, жишээ нь \"John Smith, эцэг\"."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
-msgstr "EvangelizeIT өөр вэбсайт дээр байвал картыг аль сайт илгээсэн болохыг <b>Холбогдсон сайтаас</b> харуулна. Холбогдсон сайтуудыг үзнэ үү."
-
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "Захиалга нэг өрөөний өөр захиалгатай давхцвал хоёуланд нь Өрөөг хуваалцаж болно чагтлагдсан эсвэл та Ямартай ч хүсэх-ийг чагтлаагүй бол хадгалагдахгүй. Өрөө асуулт асуудаг бол харилцах цонхонд нээгдэж, хариултууд <b>Хариултууд</b>-д хадгалагдана.<br><br><b>Үргэлжлүүлэхийн тулд Өрөө сонгоно уу.</b>"
@@ -16289,10 +16266,6 @@ msgstr "Захиалга нэг өрөөний өөр захиалгатай д�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "<b>Хууль ёсны нэр</b>, <b>Татвар төлөгчийн дугаар</b>, <b>Үндсэн Библийн орчуулга</b> эсвэл <b>Вэбсайт</b>-ыг хоосон орхисон салбар чуулган эцэг чуулганынхаа утгыг ашиглана. Баримт олгодог бүртгэлтэй буяны байгууллага төв чуулган бол салбар дээр Хууль ёсны нэр болон Татвар төлөгчийн дугаарыг хоосон орхино уу. Салбарын хэвлэсэн аливаа зүйл дээрх нэр, хаяг, холбоо барих мөр үргэлж өөрийнх нь байна."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet."
-msgstr "Найз хариугаа буцаавал Churchit зөвхөн картын өгсөн зүйлийг буцаана: имэйл, текст мессеж эсвэл хоёуланг нь ашиглан Чуулганы мэдээ авахад өгсөн зөвшөөрөл. Тухайн хүний бусад зөвшөөрөл хэвээр үлдэнэ. Churchit мөн картын эхлүүлсэн эргэн холбогдох картуудыг хааж, картыг боловсруулаагүй бол устгана."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -18947,10 +18920,6 @@ msgstr "Шинэ утас: {0}"
 #. Paragraph text in the Help Workspace
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
 msgstr "Churchit-д шинэ, эсвэл сэргээх хэрэгтэй юу? Энэ хуудас апп-ын хаа сайгүй ажилладаг үгс болон үйлдлүүдийг тайлбарлана. Хүмүүс эсвэл Санхүү гэх мэт модуль бүр өөрийн гарын авлагатай: хажуугийн самбараас нэгийг сонгох, эсвэл тэр модулийн хажуугийн самбарт <b>Нүүр</b>-ийн яг доорх <b>Гарын авлага</b> дээр дарна уу. Маягт дээр дээд талын тусламжийн дүрс тэр маягтын гарын авлагыг нээнэ."
-
-#. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
-msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed."
-msgstr "Churchit хүнийг олох эсвэл нэмэх хүртэл Шинэ. Маягтын нуугдмал Вэбсайт нүд бөглөгдсөн бол Спам, үүнийг зөвхөн робот хийдэг. Спам карт хадгалагдах боловч боловсруулагдахгүй."
 
 msgid "Newest first"
 msgstr "Хамгийн шинэ нь эхэнд"
@@ -26120,9 +26089,6 @@ msgstr "Санаа зовоож буй зүйл, баримттай цөөн ү�
 msgid "The consent text that the person agreed to, as the page or the card showed it."
 msgstr "Хуудас эсвэл картад харуулсанчлан тухайн хүний зөвшөөрсөн зөвшөөрлийн текст."
 
-msgid "The contact has no reference."
-msgstr "Холбоо барих мэдээлэлд лавлах дугаар алга."
-
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
 msgstr "Дууны зохиогчийн эрхийн мөр, хэвлэн нийтлэгчийн өгсөн хэлбэрээр."
@@ -26715,10 +26681,6 @@ msgstr "Тэмдэглэл холбоос бичиж байна."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "Нийтлэгдээгүй номлолын тэмдэглэл болон бүх Бичвэр нь чуулганы бичлэг юм. Тэдгээрийг илгээхийн тулд ХОУ загвар таны өгөгдлийн хуулбарыг хадгалах ёсгүй (<a href=\"/desk/manual%3A-foundations\">Үндэс суурийн гарын авлага</a>-ыг үзнэ үү). Хүн нэг цагт 20 удаа ХОУ-тай судлах боломжтой."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "Мэдэгдэл нь картын <b>Насанд хүрэгчийн наснаас доош</b> нүднээс гарна. Карт Амьдралын үе шат нь Хүүхэд байгаа хүнтэй холбогдсон үед, мөн EvangelizeIT өөрийгөө залуу гэж хэлсэн найзыг илгээх үед Churchit үүнийг чагтална. Залуу хүний цаасан картыг оруулахдаа хадгалахаас өмнө нүдийг чагтална уу. Ингэвэл эргэн холбогдох карт ч мэдэгдэлтэй болно."
-
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "Таны CCLI Church Copyright License-ийн дугаар. Танилцуулгад дууны сүүлийн слайд үүнийг дууны CCLI дугаартай хамт харуулна."
@@ -26842,10 +26804,6 @@ msgstr "Энэ карттай таарсан хүн, эсвэл түүнд нэ�
 #. Description of the 'Person' (Link) field in DocType 'Cit Giving Statement'
 msgid "The person this statement is addressed to."
 msgstr "Энэ тодорхойлолтыг хаягласан хүн."
-
-#, python-brace-format
-msgid "The person withdrew the reply that made Connection Card {0}."
-msgstr "Танилцах карт {0}-г үүсгэсэн хариуг тухайн хүн буцаасан."
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
@@ -27505,9 +27463,6 @@ msgstr "Энэ хүүхдийн эцэг эхийг 2 минутаас бага 
 
 msgid "This church is published to the public website"
 msgstr "Энэ чуулган олон нийтийн вэбсайтад нийтлэгдсэн"
-
-msgid "This church site does not know this app."
-msgstr "Энэ чуулганы сайт энэ аппыг танихгүй."
 
 msgid "This church site does not know this connected app."
 msgstr "Энэ чуулганы сайт энэ холбогдсон аппыг танихгүй."

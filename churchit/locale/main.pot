@@ -1185,6 +1185,11 @@ msgstr ""
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr ""
 
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "- <b>Other apps</b>: an app such as EvangelizeIT shows guests the name, phone and email of a church only when <b>Publish</b> is ticked on it."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- <b>Page Numbers</b>: numbers each page except the cover."
@@ -1829,6 +1834,11 @@ msgstr ""
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "- A Builder page takes its address before Churchit's own pages do. So before you choose an address, open it in a private window, and use it only if you see \"Page not found\". Don't use an address listed under Website Pages in Churchit Features, even when that page is off."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "- A Connection Card from another app, such as EvangelizeIT, isn't deleted. Churchit empties it and marks it <b>Withdrawn</b>, so the app can see that the request is closed."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -6063,7 +6073,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
+msgid "<span class=\"h3\">Cards from other apps</span>"
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -7112,6 +7122,11 @@ msgstr ""
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "<span class=\"h3\">The Church form</span>"
+msgstr ""
+
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "<span class=\"h3\">The ID of a church</span>"
 msgstr ""
 
 #. Paragraph text in the Manual: Prayers Workspace
@@ -8362,6 +8377,11 @@ msgstr ""
 #. Workflow'
 #: churchit/cit_people/doctype/cit_follow_up_workflow/cit_follow_up_workflow.json:86
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
 msgstr ""
 
 #. Description of a DocType
@@ -10951,7 +10971,7 @@ msgstr ""
 
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:5
-msgid "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgid "An app on another website that asked to connect to this church site. After approval, it can send this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -11141,6 +11161,11 @@ msgstr ""
 msgid "Another address"
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Another app can send your church Connection Cards too. <b>From App</b> says which app sent the card, and <b>Language</b> is the language in which the person answered. The follow-up card names the language too, so whoever contacts the person knows it."
+msgstr ""
+
 #: churchit/cit_people/connected_sites.py:175
 msgid "Another app sent this reply."
 msgstr ""
@@ -11232,6 +11257,11 @@ msgstr ""
 #: churchit/www/register.html:37
 #, python-brace-format
 msgid "Answers for {0}"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Any app can ask to connect, and it chooses its own name. So go by the <b>App Address</b>, and approve only a website that you know. If you're not sure, ask the person in <b>Asked By</b>."
 msgstr ""
 
 #: churchit/cit_customizations/page/sample_data/sample_data.js:105
@@ -14880,16 +14910,6 @@ msgstr ""
 msgid "Churchit did not refuse this request."
 msgstr ""
 
-#: churchit/cit_people/people_provider.py:114
-#, python-brace-format
-msgid "Churchit does not know the consent method {0}."
-msgstr ""
-
-#: churchit/cit_people/people_provider.py:95
-#, python-brace-format
-msgid "Churchit does not know the reply kind {0}."
-msgstr ""
-
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
@@ -16157,8 +16177,8 @@ msgstr ""
 msgid "Closed when the check-in was undone."
 msgstr ""
 
-#: churchit/cit_people/people_provider.py:169
-msgid "Closed when the person withdrew their reply."
+#: churchit/cit_people/people_provider.py:309
+msgid "Closed when the person withdrew their request for contact."
 msgstr ""
 
 #: churchit/cit_people/privacy.py:261
@@ -18091,6 +18111,11 @@ msgstr ""
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
 msgid "Each church gives its rooms their own names, so two churches can each have a room called Sanctuary. Within one church, two rooms can't have the same name. The <b>Bookings</b> and <b>Work Orders</b> sections at the top of a room show its bookings and the work orders that name it. You can't delete a room if a booking or a task names it."
+msgstr ""
+
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "Each church has an ID, such as CHR-01, which other apps and calendar links use. It never changes, and the ID of a deleted church isn't used again. To correct a church's name, change <b>Name</b> on its form."
 msgstr ""
 
 #. Message shown when a Dashboard Chart has no data
@@ -20264,6 +20289,11 @@ msgstr ""
 msgid "From"
 msgstr ""
 
+#. Label of the source_app (Data) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:260
+msgid "From App"
+msgstr ""
+
 #. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:250
 msgid "From Connected Site"
@@ -21840,11 +21870,6 @@ msgstr ""
 msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
 msgstr ""
 
-#. Paragraph text in the Manual: People Workspace
-#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
-msgstr ""
-
 #. Description of a step in the Form Tour 'Room Booking'
 #: churchit/cit_operations/form_tour/room_booking/room_booking.json
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
@@ -21855,14 +21880,19 @@ msgstr ""
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr ""
 
-#. Paragraph text in the Manual: People Workspace
-#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet."
+#. Paragraph text in the Manual: Foundations Workspace
+#: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
+msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "If a person withdraws their request in the other app, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also empties the card, and closes and empties the follow-up cards that it started. The comments, files, emails and to-dos on these cards are deleted too."
 msgstr ""
 
 #. Paragraph text in the Help Workspace
@@ -21948,6 +21978,11 @@ msgstr ""
 #. Room Booking'
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.json:201
 msgid "If the Room Is Taken"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "If the app is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
@@ -22886,6 +22921,11 @@ msgstr ""
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:49
 #: churchit/public/js/web_page_ai.js:50
 msgid "Language"
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.py:168
+#, python-brace-format
+msgid "Language: {0}"
 msgstr ""
 
 #. Label of the is_lapsed_giver (Check) field in DocType 'Cit Person'
@@ -25459,8 +25499,8 @@ msgid "New to Churchit, or need a refresher? This page explains the words and mo
 msgstr ""
 
 #. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
-#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:154
-msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed."
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:179
+msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
 msgstr ""
 
 #: frontend/src/pages/faith/Bulletins.vue:13
@@ -33084,6 +33124,11 @@ msgstr ""
 msgid "Some answers are for someone who is not on this registration."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Some apps only send cards and link no members. They have no rows in this list."
+msgstr ""
+
 #: churchit/ai/reports.py:36
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
 msgstr ""
@@ -33120,6 +33165,18 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "Some useful filters:"
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.py:50
+msgid "Somebody asked your church to contact them, and no follow-up started. Read their card and contact them."
+msgstr ""
+
+#: churchit/cit_people/people_provider.py:90
+msgid "Somebody withdrew their request for contact, so their card is empty now."
+msgstr ""
+
+#: churchit/cit_people/people_provider.py:92
+msgid "Somebody withdrew their request for contact. If your church knows them only because of this request, remove their personal data too."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -33172,6 +33229,11 @@ msgstr ""
 
 #: churchit/www/give.html:159 frontend/src/api.ts:36 frontend/src/api.ts:39
 msgid "Something went wrong. Please try again."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Sometimes no follow-up starts for such a card, for example because the person already has an open follow-up card. The Church Managers and Church People Editors of that church then get a notice that asks them to read the card and contact the person."
 msgstr ""
 
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:617
@@ -34646,6 +34708,10 @@ msgstr ""
 msgid "The Active Prayer List report shows the open requests with their text and who may see them, urgent first. It leaves out requests whose End Date has passed. Unless you set a filter, it shows the Whole Church and Prayer Team requests. To see the Private requests, choose Private in the <b>Shared With</b> filter. Click <b>Print</b> to give a copy to the prayer team."
 msgstr ""
 
+#: churchit/cit_people/doctype/cit_people_settings/cit_people_settings.py:40
+msgid "The Adult Age must be 1 or more."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "The Adults of a household may always collect its children after check-in. To let another person collect them, such as a grandparent, an aunt or a neighbor, open the family and click <b>+</b> next to <b>Authorized Pickup</b> in Connections (or open <b>Authorized Pickups</b> in the Care folder). Set the <b>Person</b>, the <b>Relationship</b> and any <b>Notes</b>, such as \"Sundays only\". The person must have a Person record. An Other Adult of the household can be one."
@@ -35151,6 +35217,11 @@ msgstr ""
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
 msgstr ""
 
+#. Description of the 'From App' (Data) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:257
+msgid "The app that sent this card, such as EvangelizeIT."
+msgstr ""
+
 #: churchit/cit_ministries/doctype/cit_song/cit_song.py:51
 #, python-brace-format
 msgid "The arrangement {0} has no ChordPro chart."
@@ -35398,6 +35469,10 @@ msgstr ""
 msgid "The churches that can get replies from this app."
 msgstr ""
 
+#: churchit/cit_people/connected_site_access.py:80
+msgid "The clock of the app's server is wrong."
+msgstr ""
+
 #. Description of a step in the Form Tour 'Check-In Settings'
 #: churchit/cit_ministries/form_tour/check_in_settings/check_in_settings.json
 msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
@@ -35422,10 +35497,6 @@ msgstr ""
 #. Card'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:229
 msgid "The consent text that the person agreed to, as the page or the card showed it."
-msgstr ""
-
-#: churchit/cit_people/people_provider.py:59
-msgid "The contact has no reference."
 msgstr ""
 
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
@@ -35868,6 +35939,11 @@ msgstr ""
 msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
 msgstr ""
 
+#. Description of the 'Language' (Data) field in DocType 'Cit Connection Card'
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:90
+msgid "The language in which the person answered."
+msgstr ""
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:56
@@ -36170,7 +36246,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when your records show that the person is younger: by their birth date or, without one, by the Life Stage Child. It also ticks it when another app, such as EvangelizeIT, sends someone who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
 msgstr ""
 
 #. Description of a step in the Form Tour 'Church'
@@ -36320,6 +36396,11 @@ msgstr ""
 msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "The person stays in People, because your church may also know them in another way. The Church Managers and Church People Editors get a notice. If your church knows the person only because of this request, remove their personal data too."
+msgstr ""
+
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:170
 msgid "The person this card was matched to, or the Visitor added for it. Churchit never changes an existing person from a card."
@@ -36330,9 +36411,9 @@ msgstr ""
 msgid "The person this statement is addressed to."
 msgstr ""
 
-#: churchit/cit_people/people_provider.py:157
+#: churchit/cit_people/people_provider.py:321
 #, python-brace-format
-msgid "The person withdrew the reply that made Connection Card {0}."
+msgid "The person withdrew the request that made Connection Card {0}."
 msgstr ""
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
@@ -37134,6 +37215,11 @@ msgstr ""
 msgid "This card has no email that AI drafted."
 msgstr ""
 
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.js:31
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.py:99
+msgid "This card is empty, because the person withdrew their request or their personal data was removed."
+msgstr ""
+
 #: churchit/cit_people/doctype/cit_connection_card_photo/cit_connection_card_photo.py:77
 msgid "This card photo has its connection card already."
 msgstr ""
@@ -37169,10 +37255,6 @@ msgstr ""
 
 #: churchit/cit_foundations/doctype/cit_church/cit_church.js:27
 msgid "This church is published to the public website"
-msgstr ""
-
-#: churchit/cit_people/connected_sites.py:150
-msgid "This church site does not know this app."
 msgstr ""
 
 #: churchit/cit_people/connected_sites.py:144

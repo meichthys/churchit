@@ -4848,10 +4848,6 @@ msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">Sức chứa và danh sách chờ</span>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
-msgstr "<span class=\"h3\">Thẻ từ EvangelizeIT</span>"
-
-#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Cards from young people</span>"
 msgstr "<span class=\"h3\">Thẻ của người nhỏ tuổi</span>"
 
@@ -8636,10 +8632,6 @@ msgstr "Câu trả lời cho một câu hỏi của một Bộ câu hỏi, đư�
 msgid "An app name or a scope cannot hold < or >."
 msgstr "Tên ứng dụng hoặc phạm vi quyền không được chứa < hoặc >."
 
-#. Description of a DocType
-msgid "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
-msgstr "Một ứng dụng trên website khác mà thành viên kết nối tài khoản Hội Thánh của mình vào. Sau khi được duyệt, ứng dụng gửi cho Hội Thánh này phản hồi của những người đã xin được liên lạc. Người quản lý hệ thống, hoặc một Quản lý Hội Thánh xem được mọi Hội Thánh, sẽ duyệt ứng dụng."
-
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
 msgstr "Một ứng dụng mà một người kết nối làm việc với tư cách người đó."
@@ -11237,14 +11229,6 @@ msgstr "Churchit cung cấp sẵn các danh sách này. Hãy mở chúng từ c�
 msgid "Churchit did not refuse this request."
 msgstr "Churchit không từ chối yêu cầu này."
 
-#, python-brace-format
-msgid "Churchit does not know the consent method {0}."
-msgstr "Churchit không biết cách đồng ý {0}."
-
-#, python-brace-format
-msgid "Churchit does not know the reply kind {0}."
-msgstr "Churchit không biết loại phản hồi {0}."
-
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit không kiểm tra một nhãn: đó là lời khai của bạn, và biểu mẫu cho biết ai đã đặt nó và khi nào. Hãy đặt nó trên biểu mẫu Mô hình Flow trong bàn làm việc (mở từng mô hình từ bảng Truy cập AI). Cũng hãy đặt nhãn của mô hình nhúng, vì nó nhận văn bản của mỗi nguồn kiến thức."
@@ -12258,9 +12242,6 @@ msgstr "Đóng vào"
 
 msgid "Closed when the check-in was undone."
 msgstr "Đã đóng khi check-in được hoàn tác."
-
-msgid "Closed when the person withdrew their reply."
-msgstr "Đã đóng khi người đó rút lại phản hồi."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "Đã đóng khi dữ liệu cá nhân của người đó bị xóa."
@@ -16278,10 +16259,6 @@ msgstr "Nếu Churchit không xác định được, ví dụ với một cháu 
 msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
 msgstr "Nếu Churchit liên kết nhầm người vì có người khác trùng tên, hãy xóa <b>Người bị hạn chế</b> và gõ nhiều hơn tên, chẳng hạn “John Smith, người cha”."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
-msgstr "Nếu EvangelizeIT ở trên website khác, <b>Từ trang đã kết nối</b> cho biết trang nào đã gửi thẻ. Xem Trang đã kết nối."
-
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "Nếu lần đặt trùng với lần đặt khác của cùng phòng, nó sẽ không lưu được trừ khi cả hai đều chọn Có thể dùng chung phòng hoặc bạn chọn Vẫn yêu cầu. Nếu phòng có câu hỏi, chúng sẽ mở trong một hộp thoại, và câu trả lời được lưu ở <b>Câu trả lời</b>.<br><br><b>Chọn một Phòng để tiếp tục.</b>"
@@ -16289,10 +16266,6 @@ msgstr "Nếu lần đặt trùng với lần đặt khác của cùng phòng, n
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "Một Hội Thánh chi nhánh để trống <b>Tên pháp lý</b>, <b>Mã số thuế</b>, <b>Bản dịch Kinh Thánh mặc định</b> hoặc <b>Website</b> sẽ dùng của Hội Thánh cấp trên. Hãy để trống Tên pháp lý và Mã số thuế trên một chi nhánh khi Hội Thánh chính là tổ chức từ thiện đã đăng ký cấp biên nhận. Tên, địa chỉ và dòng liên hệ trên mọi thứ một chi nhánh in ra luôn là của chính chi nhánh."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet."
-msgstr "Nếu một người bạn rút lại phản hồi, Churchit chỉ thu hồi những gì thẻ đã cấp: sự đồng ý nhận Tin tức Hội Thánh qua email, qua SMS, hoặc cả hai. Các đồng ý khác của người đó giữ nguyên. Churchit cũng đóng các thẻ theo dõi mà thẻ này đã khởi tạo, và xóa thẻ nếu thẻ chưa được xử lý."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -18947,10 +18920,6 @@ msgstr "Điện thoại mới: {0}"
 #. Paragraph text in the Help Workspace
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
 msgstr "Mới biết đến Churchit, hoặc cần ôn lại? Trang này giải thích các từ và thao tác dùng được ở mọi nơi trong ứng dụng. Mỗi mô-đun, như Người hoặc Tài chính, có hướng dẫn sử dụng riêng: hãy chọn một cái từ thanh bên, hoặc nhấn <b>Hướng dẫn sử dụng</b>, ngay dưới <b>Trang chủ</b>, trong thanh bên của mô-đun đó. Trên một biểu mẫu, biểu tượng trợ giúp ở đầu mở hướng dẫn sử dụng cho biểu mẫu đó."
-
-#. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
-msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed."
-msgstr "Mới cho đến khi Churchit tìm hoặc thêm người đó. Thư rác khi ô Website ẩn của biểu mẫu bị điền, điều mà chỉ robot làm. Thẻ Thư rác được giữ lại nhưng không xử lý."
 
 msgid "Newest first"
 msgstr "Mới nhất trước"
@@ -26120,9 +26089,6 @@ msgstr "Điều đáng lo ngại, bằng vài từ đúng sự thật."
 msgid "The consent text that the person agreed to, as the page or the card showed it."
 msgstr "Lời xin đồng ý mà người đó đã chấp nhận, đúng như trang hoặc thẻ đã hiển thị."
 
-msgid "The contact has no reference."
-msgstr "Thông tin liên hệ không có mã tham chiếu."
-
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
 msgstr "Dòng bản quyền của bài hát, như nhà xuất bản cung cấp."
@@ -26715,10 +26681,6 @@ msgstr "Ghi chú viết ra một liên kết."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "Ghi chú của một bài giảng chưa xuất bản, và mọi Bản ghi lời giảng, là hồ sơ của Hội Thánh. Để gửi chúng, mô hình AI không được giữ bản sao dữ liệu của bạn (xem <a href=\"/desk/manual%3A-foundations\">hướng dẫn Nền tảng</a>). Mỗi người có thể dùng Học cùng AI 20 lần mỗi giờ."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "Lưu ý đến từ ô <b>Dưới tuổi người lớn</b> trên thẻ. Churchit đánh dấu ô này khi thẻ được liên kết với một người có Giai đoạn cuộc đời là Trẻ em, và khi EvangelizeIT gửi một người bạn đã nói rằng mình nhỏ tuổi hơn. Khi bạn nhập thẻ giấy của một người nhỏ tuổi, hãy đánh dấu ô này trước khi lưu, để thẻ theo dõi cũng có lưu ý."
-
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "Số Giấy phép bản quyền Hội Thánh CCLI của bạn. Khi trình chiếu, trang chiếu cuối của bài hát hiện số này cùng số CCLI của bài."
@@ -26842,10 +26804,6 @@ msgstr "Người mà thẻ này được khớp với, hoặc Khách thăm đư�
 #. Description of the 'Person' (Link) field in DocType 'Cit Giving Statement'
 msgid "The person this statement is addressed to."
 msgstr "Người nhận bảng kê này."
-
-#, python-brace-format
-msgid "The person withdrew the reply that made Connection Card {0}."
-msgstr "Người đó đã rút lại phản hồi đã tạo Thẻ kết nối {0}."
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
@@ -27505,9 +27463,6 @@ msgstr "Cha mẹ của em này đã được nhắn gọi cách đây chưa đ�
 
 msgid "This church is published to the public website"
 msgstr "Hội Thánh này được xuất bản lên website công khai"
-
-msgid "This church site does not know this app."
-msgstr "Trang Hội Thánh này không biết ứng dụng này."
 
 msgid "This church site does not know this connected app."
 msgstr "Trang Hội Thánh này không biết ứng dụng đã kết nối này."
