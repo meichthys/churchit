@@ -105,6 +105,9 @@ CORE_SCRIPT_POSTS = {
 	"churchit.cit_website.pages.get_list_data": (
 		"overrides frappe.www.list.get_list_data, which Frappe's web form list script calls with POST"
 	),
+	"churchit.cit_summary.chart_access.get_chart": (
+		"overrides frappe.desk.doctype.dashboard_chart.dashboard_chart.get, which the chart widget calls with POST"
+	),
 	"churchit.dashboard.count_families": DASHBOARD_COUNT,
 	"churchit.dashboard.count_people": DASHBOARD_COUNT,
 	"churchit.dashboard.count_weekly_attendance": DASHBOARD_COUNT,

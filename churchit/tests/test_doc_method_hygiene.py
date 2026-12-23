@@ -614,6 +614,10 @@ NAME_CHECK_EXEMPT = {
 	"churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.assign_memory": TRANSLATION,
 	"churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.record_mistake": OWN_RECORD,
 	"churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.complete_session": OWN_RECORD,
+	"churchit.cit_summary.chart_access.get_chart": (
+		"it reads a heatmap with get_list, and Frappe's method, which it calls for the others, reads those as "
+		"the user too"
+	),
 	"churchit.ics.get_public_calendar": (
 		"a guest feed; it lists a ministry's Events only when the Ministry is published"
 	),

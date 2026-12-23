@@ -359,9 +359,9 @@ Python, not from a dependent subquery per row (YTD Giving by Person, Inactive Me
 
 Charts and number cards of type **Document Type** go through `get_list` and apply the reader's
 churches, except over `Cit Person` and `Cit Family`, which total every church while the directory is shared
-(see "The one invariant"). A Heatmap chart reads with `get_all` and is never scoped. **Custom**
-sources and methods are not scoped either: scope them by hand, as `churchit/dashboard.py` and the
-Life Events chart source do.
+(see "The one invariant"). Frappe counts a **Heatmap** chart with no permission check, so
+`cit_summary/chart_access.py` reads it with `get_list` in its place. **Custom** sources and methods
+are not scoped: scope them by hand, as `churchit/dashboard.py` and the Life Events chart source do.
 
 A **Custom** chart or card method is whitelisted, so any signed-in user can call it, portal
 members included. Start it with `frappe.has_permission(<doctype>, "report", throw=True)`: staff

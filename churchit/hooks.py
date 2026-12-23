@@ -737,8 +737,8 @@ before_tests = "churchit.tests.helpers.open_public_website"
 # Overriding Methods
 # ------------------------------
 
-# Connection counts on a form cover only the records the reader may see, and Data Import's
-# Export Data writes an Access Log entry like Frappe's other exports.
+# Connection counts on a form and a heatmap chart cover only the records the reader may see, and Data
+# Import's Export Data writes an Access Log entry like Frappe's other exports.
 override_whitelisted_methods = {
 	# The payments app replaces Frappe's web form save with an older copy that ignores Web Form
 	# Request keys, skips the form's own checks and inserts whatever doctype the browser names.
@@ -746,6 +746,8 @@ override_whitelisted_methods = {
 	# Remove it once frappe/payments#276 is fixed; the steps are in #272.
 	"frappe.website.doctype.web_form.web_form.accept": "frappe.website.doctype.web_form.web_form.accept",
 	"frappe.desk.notifications.get_open_count": "churchit.connections.get_open_count",
+	"frappe.desk.doctype.dashboard_chart.dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",
+	"frappe.desk.doctype.dashboard_chart.test_dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",
 	"frappe.core.doctype.data_import.data_import.download_template": "churchit.exports.download_template",
 	# Frappe's portal list API lists every published Web Page to any signed-in user; this one leaves
 	# out members-only pages for a non-member.
