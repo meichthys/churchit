@@ -454,6 +454,7 @@ class CitPerson(Document):
 		refuse_member_edits_beyond_personal_details(self)
 		self.refuse_clearing_another_ai_opt_out()
 		self.refuse_linking_another_login()
+		self.refuse_taking_off_ones_own_login()
 		self.take_imported_email_and_phone()
 		# Normalise the emails / phones / addresses tables before anything else
 		# reads a primary value off them.
@@ -634,6 +635,17 @@ class CitPerson(Document):
 					"{0} belongs to a church you cannot see, so only that church can link it to a person."
 				).format(frappe.bold(self.user)),
 				frappe.PermissionError,
+			)
+
+	def refuse_taking_off_ones_own_login(self):
+		"""The login says whose Discipline Case a leader never sees, so they can't take it off their own person."""
+		before = self.get_doc_before_save()
+		is_own_save = self.flags.ignore_permissions and not frappe.flags.in_web_form
+		if is_own_save or not before or before.user != frappe.session.user or self.user == before.user:
+			return
+		if "System Manager" not in frappe.get_roles():
+			frappe.throw(
+				_("Only a System Manager can take your own login off a person."), frappe.PermissionError
 			)
 
 	def sync_spouse(self):

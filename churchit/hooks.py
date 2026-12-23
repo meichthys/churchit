@@ -258,6 +258,7 @@ extend_doctype_class = {
 	"Notification": ["churchit.cit_communications.outgoing_email.EmailOnlyWithAnAccount"],
 	"Email Template": ["churchit.cit_communications.sending.ChurchNameInEmailTemplates"],
 	"Web Form Request": ["churchit.cit_people.details_link.ClosedToRestrictedChildren"],
+	"Auto Email Report": ["churchit.confidential.NeverMailsConfidentialReports"],
 }
 
 # website user home page (by Role)
@@ -353,7 +354,7 @@ setup_wizard_complete = [
 	"churchit.setup.setup_wizard.setup_wizard_complete",
 	"churchit.cit_study.bible_catalog.setup_wizard_complete",
 	"churchit.setup.sample_data.setup_wizard_complete",
-	"churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.setup_wizard_complete",
+	"churchit.confidential.setup_wizard_complete",
 ]
 
 # Uninstallation
@@ -432,8 +433,17 @@ has_permission = {
 	"Flow Agent": "churchit.ai.flow_switch.has_agent_permission",
 	"Flow Session": "churchit.ai.flow_switch.has_session_permission",
 	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.has_minutes_permission",
-	"Number Card": "churchit.cit_summary.card_access.has_card_permission",
+	"Number Card": [
+		"churchit.cit_summary.card_access.has_card_permission",
+		"churchit.confidential.has_subject_permission",
+	],
 	"Cit Discipline Case": "churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.has_case_permission",
+	# What users save beside a confidential record, such as a list filter with a name in it.
+	"Dashboard Chart": "churchit.confidential.has_subject_permission",
+	"Kanban Board": "churchit.confidential.has_subject_permission",
+	"List Filter": "churchit.confidential.has_subject_permission",
+	"Report": "churchit.confidential.has_subject_permission",
+	"ToDo": "churchit.confidential.has_subject_permission",
 	"Tag Link": "churchit.annotations.has_tag_permission",
 }
 
@@ -443,8 +453,8 @@ has_permission = {
 # or that they made, and a user lists only their own push subscriptions. Church Staff list only
 # Published minutes, a user who reads only their own prayer or care requests gets no card that
 # counts every request, a leader lists no discipline case about themselves, nobody lists a comment, a file,
-# a message or a tag on a record that they can't read, and only an approver lists the members linked to
-# connected sites. Church scoping never uses this.
+# a message or a tag on a record that they can't read, or what others saved beside a confidential one, and
+# only an approver lists the members linked to connected sites. Church scoping never uses this.
 permission_query_conditions = {
 	"Cit Person": "churchit.cit_people.member_access.person_query_conditions",
 	"Cit Family": "churchit.cit_people.member_access.family_query_conditions",
@@ -459,11 +469,25 @@ permission_query_conditions = {
 	"Cit Connected Site Member": "churchit.cit_people.connected_sites.member_query_conditions",
 	"Flow Agent": "churchit.ai.flow_switch.agent_query_conditions",
 	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.minutes_query_conditions",
-	"Number Card": "churchit.cit_summary.card_access.card_query_conditions",
-	"Cit Discipline Case": "churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.case_query_conditions",
+	"Number Card": [
+		"churchit.cit_summary.card_access.card_query_conditions",
+		"churchit.confidential.subject_query_conditions",
+	],
+	"Cit Discipline Case": [
+		"churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.case_query_conditions",
+		"churchit.confidential.reader_query_conditions",
+	],
 	"Comment": "churchit.annotations.annotation_query_conditions",
 	"Communication": "churchit.annotations.annotation_query_conditions",
-	"File": "churchit.annotations.file_query_conditions",
+	"Dashboard Chart": "churchit.confidential.subject_query_conditions",
+	"File": [
+		"churchit.annotations.file_query_conditions",
+		"churchit.confidential.subject_query_conditions",
+	],
+	"Kanban Board": "churchit.confidential.subject_query_conditions",
+	"List Filter": "churchit.confidential.subject_query_conditions",
+	"Report": "churchit.confidential.subject_query_conditions",
+	"ToDo": "churchit.confidential.subject_query_conditions",
 	"Tag Link": "churchit.annotations.tag_query_conditions",
 }
 
@@ -524,14 +548,18 @@ doc_events = {
 			"churchit.church_scope.refuse_deleting_another_churches_record",
 			"churchit.cit_foundations.church_access.refuse_changing_global_lookup",
 			"churchit.cit_people.summaries.on_change",
+			"churchit.confidential.keep_no_copy",
 		],
 	},
 	"Address": {
 		"validate": "churchit.cit_people.address_states.set_state",
 		"on_update": "churchit.cit_people.geocoding.queue_geocode",
 	},
+	"Auto Email Report": {
+		"validate": "churchit.confidential.refuse_mailing_reports",
+	},
 	"Comment": {
-		"validate": "churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.refuse_mentions_of_outsiders",
+		"validate": "churchit.confidential.refuse_mentions_of_outsiders",
 	},
 	"Communication": {
 		"after_insert": "churchit.cit_communications.bounces.record_bounce",
@@ -556,10 +584,14 @@ doc_events = {
 		"on_trash": "churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.clear_group",
 	},
 	"Notification Log": {
+		"before_insert": "churchit.confidential.name_only_the_record",
 		"after_insert": "churchit.cit_communications.outgoing_email.forget_no_account_message",
 	},
 	"Cit Person": {
-		"on_trash": "churchit.cit_people.duplicates.drop_pairs",
+		"on_trash": [
+			"churchit.cit_people.duplicates.drop_pairs",
+			"churchit.confidential.refuse_deleting_a_named_person",
+		],
 	},
 	"Cit Pickup Restriction": {
 		"on_update": "churchit.cit_ministries.member_ministry_team.on_pickup_restriction",
@@ -646,6 +678,7 @@ doc_events = {
 		],
 	},
 	"Web Form": {
+		"validate": "churchit.confidential.refuse_web_forms",
 		"on_update": "churchit.cit_website.published_fields.clear_published_field_cache",
 		"on_trash": "churchit.cit_website.published_fields.clear_published_field_cache",
 	},
@@ -767,6 +800,7 @@ override_whitelisted_methods = {
 	"frappe.client.get": "churchit.client.get",
 	"frappe.desk.notifications.get_open_count": "churchit.connections.get_open_count",
 	"frappe.tests.test_dashboard_connections.get_open_count": "churchit.connections.get_open_count",
+	"frappe.desk.form.linked_with.get": "churchit.connections.get_linked_records",
 	"frappe.desk.doctype.tag.tag.get_tagged_docs": "churchit.annotations.get_tagged_docs",
 	"frappe.desk.doctype.dashboard_chart.dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",
 	"frappe.desk.doctype.dashboard_chart.test_dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",

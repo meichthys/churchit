@@ -2,13 +2,12 @@
 # and is licensed under MIT No Attribution (MIT-0).
 
 import frappe
-from frappe.utils import CallbackManager, getdate, today
+from frappe.desk import query_report
+from frappe.desk.doctype.tag.tag import add_tag
+from frappe.utils import getdate, today
 
 from churchit.ai.switch import SETTINGS
-from churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case import (
-	REMOVED_FROM_MEMBERSHIP,
-	setup_wizard_complete,
-)
+from churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case import REMOVED_FROM_MEMBERSHIP
 from churchit.cit_people.doctype.cit_inactive_reason.cit_inactive_reason import REMOVED
 from churchit.cit_people.membership import ACTIVE, CONTACT, INACTIVE, MEMBER
 from churchit.patches.v2_0 import add_church_discipline
@@ -23,45 +22,18 @@ from churchit.tests.helpers import (
 
 CASE = "Cit Discipline Case"
 LEADER_ROLE = "Church Discipline"
-# Frappe skips Version rows while it runs tests, unless a save asks for them.
-SAVE_WITH_HISTORY = {"ignore_permissions": True, "ignore_version": False}
 
 
 def open_case(person, **values):
 	return frappe.new_doc(CASE, person=person, **values).insert(ignore_permissions=True)
 
 
-def mention(user):
-	return f'<p><span class="mention" data-id="{user}" data-value="{user}" data-denotation-char="@">@{user}</span></p>'
-
-
 class TestDisciplineCaseAccess(RollbackEachTest):
 	@classmethod
 	def setUpClass(cls):
 		super().setUpClass()
-		cls.leader = ensure_user("_test_discipline_leader@example.com", "Leader", roles=(LEADER_ROLE,))
 		cls.case = open_case(make_person("_Test Discipline", "Access").name).name
-
-	def test_only_the_church_discipline_role_opens_a_case(self):
-		"""Not the church office, the care team or a System Manager: only the leaders given the role."""
-		for role in (
-			"Church Manager",
-			"Church Pastoral Care",
-			"Church People Editor",
-			"Church Staff",
-			"System Manager",
-		):
-			user = ensure_user(
-				f"_test_discipline_{role.lower().replace(' ', '_')}@example.com", role, (role,)
-			)
-			frappe.set_user(user)
-			self.assertFalse(frappe.has_permission(CASE, "read", doc=self.case), role)
-			self.assertFalse(frappe.has_permission(CASE, "create"), role)
-
-		frappe.set_user(self.leader)
-		self.assertIn(self.case, frappe.get_list(CASE, pluck="name"))
-		self.assertTrue(frappe.has_permission(CASE, "create"))
-		self.assertFalse(frappe.has_permission(CASE, "share", doc=self.case), "a share hands the case on")
+		cls.leader = ensure_user("_test_discipline_leader@example.com", "Leader", roles=(LEADER_ROLE,))
 
 	def test_a_leader_neither_opens_nor_lists_a_case_about_themselves(self):
 		"""The notes of the other leaders stay with them when an elder is under discipline."""
@@ -74,54 +46,47 @@ class TestDisciplineCaseAccess(RollbackEachTest):
 		self.assertNotIn(own, cases)
 		self.assertIn(self.case, cases)
 
-	def test_a_comment_mentions_only_users_who_open_the_case(self):
-		"""Frappe emails a mention with no permission check."""
-		manager = ensure_user("_test_discipline_mentioned@example.com", "Mentioned", ("Church Manager",))
-		other_leader = ensure_user("_test_discipline_witness@example.com", "Witness", roles=(LEADER_ROLE,))
-		case = frappe.get_doc(CASE, self.case)
+	def test_a_leader_finds_nothing_about_their_own_case_beside_it(self):
+		"""A pastor who is a System Manager too lists every comment, file, tag and task."""
+		roles = (LEADER_ROLE, "System Manager")
+		pastor = ensure_user("_test_discipline_pastor@example.com", "Pastor", roles=roles)
+		own = open_case(make_person("_Test Discipline", "Pastor", user=pastor).name).name
+		beside = {
+			case: {
+				"Comment": frappe.get_doc(CASE, case).add_comment("Comment", "Talk with him").name,
+				"File": self.attach_file(case),
+				"Tag Link": self.tag(case),
+				"ToDo": self.assign(case),
+			}
+			for case in (own, self.case)
+		}
 
-		frappe.set_user(self.leader)
-		with self.assertRaisesRegex(frappe.PermissionError, "can be mentioned"):
-			case.add_comment("Comment", mention(manager))
-		case.add_comment("Comment", mention(other_leader))
+		frappe.set_user(pastor)
+		for kind, name in beside[own].items():
+			self.assertFalse(frappe.get_list(kind, filters={"name": name}), kind)
+			self.assertTrue(frappe.get_list(kind, filters={"name": beside[self.case][kind]}), kind)
+		self.assertFalse(frappe.has_permission("ToDo", "read", beside[own]["ToDo"]))
+		self.assertTrue(frappe.has_permission("ToDo", "read", beside[self.case]["ToDo"]))
 
-	def test_a_case_keeps_no_history(self):
-		"""Every System Manager reads Version rows, so none keeps a copy of a case."""
-		case = frappe.get_doc(CASE, self.case)
-		case.summary = "Unrepentant after two private meetings"
-		case.save(**SAVE_WITH_HISTORY)
+		filters = {"user": self.leader, "doctype": CASE}
+		listed = [
+			row["name"] for row in query_report.run("Permitted Documents For User", filters=filters)["result"]
+		]
+		self.assertIn(self.case, listed)
+		self.assertNotIn(own, listed)
 
-		self.assertFalse(frappe.db.exists("Version", {"ref_doctype": CASE, "docname": case.name}))
+	def attach_file(self, case: str) -> str:
+		file = frappe.new_doc("File", file_name="_test_talk.txt", content=case, is_private=1)
+		file.update({"attached_to_doctype": CASE, "attached_to_name": case})
+		return file.insert().name
 
-	def test_a_deleted_case_leaves_no_copy_in_deleted_documents(self):
-		"""Every System Manager reads and restores Deleted Documents."""
-		case = open_case(make_person("_Test Discipline", "Deleted").name).name
-		pending, frappe.db.before_commit = frappe.db.before_commit, CallbackManager()
-		try:
-			frappe.delete_doc(CASE, case, ignore_permissions=True)
-			frappe.db.before_commit.run()
-		finally:
-			frappe.db.before_commit = pending
+	def tag(self, case: str) -> str:
+		add_tag("_Test Talk", CASE, case)
+		return frappe.db.get_value("Tag Link", {"document_name": case})
 
-		self.assertFalse(
-			frappe.db.exists("Deleted Document", {"deleted_doctype": CASE, "deleted_name": case})
-		)
-
-	def test_the_first_user_of_the_setup_wizard_loses_the_role(self):
-		"""Frappe gives that user every role. A leader with the role profile keeps it."""
-		first_user = ensure_user("_test_discipline_wizard@example.com", "Wizard")
-		frappe.get_doc("User", first_user).add_roles(LEADER_ROLE, "System Manager")
-		setup_wizard_complete({"email": first_user})
-		self.assertNotIn(LEADER_ROLE, frappe.get_roles(first_user))
-		self.assertIn("System Manager", frappe.get_roles(first_user))
-
-		leader = frappe.get_doc("User", self.leader)
-		leader.append("role_profiles", {"role_profile": LEADER_ROLE})
-		leader.save(ignore_permissions=True)
-		setup_wizard_complete({"email": self.leader})
-		self.assertIn(LEADER_ROLE, frappe.get_roles(self.leader))
-
-		setup_wizard_complete(None)
+	def assign(self, case: str) -> str:
+		task = {"reference_type": CASE, "reference_name": case, "description": "Visit him"}
+		return frappe.new_doc("ToDo", allocated_to=self.leader, **task).insert().name
 
 
 class TestDisciplinePatch(RollbackEachTest):

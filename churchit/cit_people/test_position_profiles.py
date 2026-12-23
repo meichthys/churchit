@@ -3,10 +3,12 @@
 
 """A position's Role Profile follows the people who hold it, and only a System Manager gives it out."""
 
+import json
 from unittest.mock import patch
 
 import frappe
 from frappe.utils import add_days, today
+from frappe.website.doctype.web_form.web_form import accept
 
 from churchit.cit_people.accounts import link_portal_user
 from churchit.cit_people.member_access import is_portal_member
@@ -170,6 +172,29 @@ class TestOnlyASystemManagerGivesTheProfile(PositionProfilesTestCase):
 		person.user = login
 		with self.assertRaisesRegex(frappe.PermissionError, "link a login"):
 			person.save()
+
+	def test_a_web_form_does_not_give_the_position_or_the_login_either(self):
+		"""A web form saves past the permissions of the person who fills it in."""
+		self.addCleanup(frappe.flags.pop, "in_web_form", None)
+		member = make_login("_test_profile_web_form@example.com")
+		fields = (("first_name", "Data"), ("user", "Link"), ("positions", "Table"))
+		form = frappe.get_doc(
+			{
+				"doctype": "Web Form",
+				"title": "_Test Profile Form",
+				"doc_type": "Cit Person",
+				"published": 1,
+				"login_required": 1,
+				"web_form_fields": [{"fieldname": name, "fieldtype": kind} for name, kind in fields],
+			}
+		).insert()
+		answers = {"first_name": "_Test Profile Web", "user": member, "positions": [position(LEADER)]}
+
+		frappe.set_user(member)
+		with self.assertRaisesRegex(frappe.PermissionError, "link a login"):
+			accept(form.name, json.dumps(answers))
+		frappe.set_user("Administrator")
+		self.assertNotIn(PROFILE, frappe.get_roles(member))
 
 	def test_the_office_can_end_the_position(self):
 		member = make_login("_test_profile_ended@example.com")

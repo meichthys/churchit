@@ -111,6 +111,9 @@ CORE_SCRIPT_POSTS = {
 	"churchit.cit_website.pages.get_list_data": (
 		"overrides frappe.www.list.get_list_data, which Frappe's web form list script calls with POST"
 	),
+	"churchit.connections.get_linked_records": (
+		"overrides frappe.desk.form.linked_with.get, which the Links window of a form calls with POST"
+	),
 	"churchit.cit_summary.chart_access.get_chart": (
 		"overrides frappe.desk.doctype.dashboard_chart.dashboard_chart.get, which the chart widget calls with POST"
 	),

@@ -1526,8 +1526,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- Katta xabar biroz vaqt olishi mumkin. Ruxsat etilgan vaqtdan keyin ham yuborilayotgan boʻlsa, u taxminan 15 daqiqadan keyin oʻzi davom etadi."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- Yetakchi hech qachon oʻzi haqidagi ishni koʻrmaydi."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- Yetakchi hech qachon oʻzi haqidagi ishni koʻrmaydi. Churchit yetakchini uning Shaxs yozuvidagi <b>Portal foydalanuvchisi</b> orqali taniydi, shuning uchun har bir yetakchining loginini oʻsha yerga bogʻlang. Oʻzinikini u yerdan faqat Tizim menejeri olib tashlay oladi."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1738,8 +1738,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit shablonni saqlaganingizdan bir lahza keyin birinchi takrorlanishlarni yaratadi. Har kuni u keyingilarini <b>Necha hafta oldin yaratish</b> dagi haftalar soni uchun (dastlab 8) oldindan yaratadi, shuning uchun ular taqvimda erta koʻrinadi."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit ishni ocha olmaydigan foydalanuvchini @ bilan eslatgan izohni rad etadi. Tizim menejeri esa ishning har bir tayinlovini ToDo roʻyxatida, izohi bilan birga, baribir koʻra oladi."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit ishni ocha olmaydigan foydalanuvchini @ bilan eslatgan izohni rad etadi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5905,8 +5905,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Shaxsni oʻchirish</span><br>Shaxsni oʻchirish boshqacha: u shaxsni oilasidan va turmush oʻrtogʻidan olib tashlaydi, boshqalarning u bilan munosabatlarini olib tashlaydi va aʼzolik tarixini oʻchiradi, shuning uchun u Aʼzolikdagi oʻzgarishlar hisobotidan tushib qoladi. Kimdir unutilishini soʻrasa, Shaxsiy maʼlumotlarni oʻchirish dan, dublikat uchun esa Birlashtirish dan foydalaning."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Ishlarni maxfiy saqlang</span><br>Mish-mishlarni emas, faktlarni va faqat yetakchilarga kerak narsani yozing. Ishning oʻzgarish tarixi yoʻq, shuning uchun oʻchirilgan eslatma yoki ish butunlay yoʻqoladi. Ishlar shaxsning xronologiyasida ham, qidiruvda ham koʻrinmaydi. Yetakchi SI ilovasini ulasa, ilova yetakchi oʻqiy oladigan ishlarni oʻqiy oladi.<br>Izohda @ bilan faqat boshqa yetakchilarni eslating, chunki eslatish izohni shu foydalanuvchiga, elektron pochta orqali ham, yuboradi. Ishga biriktiradigan fayllaringiz xususiy boʻlishi kerak."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Ishlarni maxfiy saqlang</span><br>Mish-mishlarni emas, faktlarni va faqat yetakchilarga kerak narsani yozing. Ishning oʻzgarish tarixi yoʻq, shuning uchun oʻchirilgan eslatma yoki ish butunlay yoʻqoladi. Ishlar shaxsning xronologiyasida ham, qidiruvda ham koʻrinmaydi. Yetakchi SI ilovasini ulasa, ilova yetakchi oʻqiy oladigan ishlarni oʻqiy oladi.<br>Izohda @ bilan faqat boshqa yetakchilarni eslating, chunki eslatish izohni shu foydalanuvchiga koʻrsatadi. Eslatish yoki topshiriq haqidagi elektron xatda faqat ishning nomi boʻladi, shaxsning ismi emas. Ishga biriktiradigan fayllaringiz xususiy boʻlishi kerak."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7230,6 +7230,10 @@ msgstr "Kimdir yozgan yoki aytgan ibodat va u nima haqida duo qilgani."
 #. Description of a DocType
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "Bitta yigʻilish uchun chop etiladigan axborotnoma: muqovasi, ibodat tartibi va yoqilgan boʻlimlari bor buklangan Letter varagʻi. Uni ikki tomonlama, qisqa chetidan aylantirib chop eting va ikkiga buklang."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "Qoʻlda qoʻshgan profilingiz faqat bu lavozimlarning birortasini ham hech qachon egallamagan yetakchida qoladi. Yetakchining lavozimi tugagan yoki hali boshlanmagan boʻlsa, Churchit profilni olib qoʻyadi, shuning uchun yaxshisi yetakchiga lavozim bering."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
@@ -20051,6 +20055,9 @@ msgstr "{0} lavozimini egallagan shaxsga hisobni faqat Tizim menejeri bogʻlay o
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "Lavozimni {0} bilan faqat Tizim menejeri birlashtira oladi, chunki {0} uni egallaganlarga {1} rol profilini beradi."
 
+msgid "Only a System Manager can take your own login off a person."
+msgstr "Oʻz loginingizni shaxsdan faqat Tizim menejeri olib tashlay oladi."
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Yangi soʻrovlardagi takliflarni yoki ularning tekshiruvchilarini faqat Tizim menejeri yoki har bir jamoatning Jamoat menejeri oʻzgartira oladi."
 
@@ -20219,8 +20226,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "Bu eslatmalarni faqat jamoa Xizmat jamoasi sahifasida koʻradi. Axborotnoma ularni hech qachon chop etmaydi."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "Bu ishning izohlarida faqat uni ocha oladigan foydalanuvchilarni eslatish mumkin. {0} ni olib tashlang."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "Izohlarda faqat bu yozuvni ocha oladigan foydalanuvchilarni eslatish mumkin. {0} ni olib tashlang."
 
 msgid "Only you and the pastoral care team."
 msgstr "Faqat siz va pastorlik gʻamxoʻrligi jamoasi."
@@ -20530,6 +20537,10 @@ msgstr "Hadya qilishning boshqa usullari"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "Bu missioner haqidagi boshqa yozuvlar, masalan odamlar, yigʻilishlar yoki hadyalar toʻplami."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "Boshqa yozuvlarda {0} koʻrsatilgan, shuning uchun bu shaxsni oʻchirib boʻlmaydi."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22351,6 +22362,10 @@ msgstr "Yozuv"
 msgid "Records"
 msgstr "Yozuvlar"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "{0} yozuvlari maxfiy, shuning uchun veb-shakl ularni koʻrsata yoki yarata olmaydi."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "Tashrif buyurgan xodim yoki koʻngillini qayd etadi va pastorlik gʻamxoʻrligi kuzatuv roʻyxatini taʼminlaydi."
@@ -22728,6 +22743,10 @@ msgstr "Hisobot"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "Hisobotlar"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "{0} haqidagi hisobotlar maxfiy, shuning uchun Churchit ularni e-pochta orqali yubormaydi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."

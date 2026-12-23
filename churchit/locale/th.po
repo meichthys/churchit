@@ -1526,8 +1526,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- ข้อความขนาดใหญ่ใช้เวลาสักพัก หากยังส่งอยู่เมื่อเกินเวลาที่กำหนด ระบบจะส่งต่อเองประมาณ 15 นาทีต่อมา"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- ผู้นำจะไม่มีทางเห็นกรณีที่เกี่ยวกับตนเอง"
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- ผู้นำจะไม่มีทางเห็นกรณีที่เกี่ยวกับตนเอง Churchit รู้ว่าใครเป็นผู้นำจาก <b>ผู้ใช้พอร์ทัล</b> ในระเบียนบุคคลของผู้นำ จึงให้เชื่อมบัญชีผู้ใช้ของผู้นำแต่ละคนไว้ที่นั่น ผู้นำถอดบัญชีผู้ใช้ของตนเองออกจากที่นั่นไม่ได้ เว้นแต่จะเป็นผู้จัดการระบบ"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1738,8 +1738,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit สร้างรายการแรกๆ ไม่นานหลังจากคุณบันทึกแม่แบบ แต่ละวันจะสร้างรายการถัดไปไว้ล่วงหน้าตามจำนวนสัปดาห์ใน <b>สร้างล่วงหน้า (สัปดาห์)</b> (8 ตั้งแต่แรก) เพื่อให้แสดงในปฏิทินแต่เนิ่นๆ"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit ไม่รับความคิดเห็นที่ @กล่าวถึงผู้ใช้ซึ่งเปิดกรณีนั้นไม่ได้ ผู้จัดการระบบยังคงเห็นการมอบหมายกรณีแต่ละรายการในรายการสิ่งที่ต้องทำ พร้อมความคิดเห็นของการมอบหมายนั้น"
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit ไม่รับความคิดเห็นที่ @กล่าวถึงผู้ใช้ซึ่งเปิดกรณีนั้นไม่ได้"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5905,8 +5905,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">การลบบุคคล</span><br>การลบบุคคลต่างออกไป: ระบบลบบุคคลออกจากครอบครัวและคู่สมรส ลบความสัมพันธ์ที่คนอื่นมีกับเขา และลบประวัติการเป็นสมาชิก เขาจึงหายไปจากรายงานการเปลี่ยนแปลงการเป็นสมาชิก ใช้ลบข้อมูลส่วนบุคคลเมื่อมีคนขอให้ลืมเขา และใช้รวมสำหรับรายการซ้ำ"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">เก็บกรณีเป็นส่วนตัว</span><br>เขียนข้อเท็จจริง ไม่ใช่ข่าวลือ และเขียนเฉพาะสิ่งที่ผู้นำจำเป็นต้องรู้ กรณีไม่มีประวัติการเปลี่ยนแปลง หมายเหตุหรือกรณีที่ลบแล้วจึงหายไปถาวร กรณีไม่แสดงในไทม์ไลน์ของบุคคลหรือในการค้นหา ถ้าผู้นำเชื่อมต่อแอป AI แอปนั้นจะอ่านกรณีที่ผู้นำคนนั้นอ่านได้<br>ในความคิดเห็น ให้ @กล่าวถึงเฉพาะผู้นำคนอื่น เพราะการกล่าวถึงจะส่งความคิดเห็นไปให้ผู้ใช้นั้น รวมถึงทางอีเมลด้วย ไฟล์ที่คุณแนบกับกรณีต้องเป็นส่วนตัว"
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">เก็บกรณีเป็นส่วนตัว</span><br>เขียนข้อเท็จจริง ไม่ใช่ข่าวลือ และเขียนเฉพาะสิ่งที่ผู้นำจำเป็นต้องรู้ กรณีไม่มีประวัติการเปลี่ยนแปลง หมายเหตุหรือกรณีที่ลบแล้วจึงหายไปถาวร กรณีไม่แสดงในไทม์ไลน์ของบุคคลหรือในการค้นหา ถ้าผู้นำเชื่อมต่อแอป AI แอปนั้นจะอ่านกรณีที่ผู้นำคนนั้นอ่านได้<br>ในความคิดเห็น ให้ @กล่าวถึงเฉพาะผู้นำคนอื่น เพราะการกล่าวถึงจะทำให้ผู้ใช้นั้นเห็นความคิดเห็น อีเมลแจ้งการกล่าวถึงหรือการมอบหมายจะระบุเฉพาะกรณี ไม่ระบุชื่อบุคคล ไฟล์ที่คุณแนบกับกรณีต้องเป็นส่วนตัว"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7230,6 +7230,10 @@ msgstr "คำอธิษฐานที่ใครบางคนเขีย
 #. Description of a DocType
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "สูจิบัตรที่พิมพ์สำหรับหนึ่งกิจกรรม คือแผ่นขนาด Letter พับครึ่งที่มีหน้าปก ลำดับการนมัสการ และหมวดที่เปิดไว้ พิมพ์สองหน้า พลิกด้านสั้น แล้วพับครึ่ง"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "โปรไฟล์ที่คุณเพิ่มด้วยตนเองจะคงอยู่กับผู้นำที่ไม่เคยดำรงตำแหน่งเหล่านี้เท่านั้น ถ้าตำแหน่งของผู้นำสิ้นสุดแล้วหรือยังไม่เริ่ม Churchit จะถอนโปรไฟล์นี้คืน ดังนั้นให้มอบตำแหน่งแก่ผู้นำคนนั้นแทน"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
@@ -20051,6 +20055,9 @@ msgstr "เฉพาะผู้จัดการระบบเท่านั
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "เฉพาะผู้จัดการระบบเท่านั้นที่รวมตำแหน่งเข้ากับ {0} ได้ เพราะ {0} ให้โปรไฟล์บทบาท {1} แก่ผู้ดำรงตำแหน่ง"
 
+msgid "Only a System Manager can take your own login off a person."
+msgstr "เฉพาะผู้จัดการระบบเท่านั้นที่ถอดบัญชีผู้ใช้ของคุณเองออกจากระเบียนบุคคลได้"
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "เฉพาะผู้จัดการระบบหรือผู้จัดการคริสตจักรของทุกคริสตจักรเท่านั้นที่เปลี่ยนคำแนะนำเกี่ยวกับคำขอใหม่หรือผู้ตรวจทานได้"
 
@@ -20219,8 +20226,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "เฉพาะทีมที่เห็นบันทึกเหล่านี้ ในหน้าทีมพันธกิจ สูจิบัตรไม่พิมพ์บันทึกเหล่านี้เลย"
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "กล่าวถึงในความคิดเห็นของกรณีนี้ได้เฉพาะผู้ใช้ที่เปิดกรณีนี้ได้ โปรดลบ {0} ออก"
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "กล่าวถึงในความคิดเห็นของระเบียนนี้ได้เฉพาะผู้ใช้ที่เปิดระเบียนนี้ได้ โปรดนำ {0} ออกจากความคิดเห็น"
 
 msgid "Only you and the pastoral care team."
 msgstr "เฉพาะคุณและทีมดูแลด้านอภิบาล"
@@ -20530,6 +20537,10 @@ msgstr "วิธีถวายอื่นๆ"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "ระเบียนอื่นเกี่ยวกับมิชชันนารีท่านนี้ เช่น บุคคล กิจกรรม หรือรอบรับถวาย"
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "มีระเบียนอื่นระบุถึง {0} จึงลบบุคคลนี้ไม่ได้"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22351,6 +22362,10 @@ msgstr "การบันทึกเสียง"
 msgid "Records"
 msgstr "ระเบียน"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "ระเบียนของ {0} เป็นความลับ ฟอร์มเว็บจึงแสดงหรือสร้างไม่ได้"
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "บันทึกเจ้าหน้าที่หรืออาสาสมัครที่ไปเยี่ยม เพื่อป้อนให้รายการเฝ้าติดตามการดูแลด้านอภิบาล"
@@ -22728,6 +22743,10 @@ msgstr "รายงาน"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "รายงาน"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "รายงานเกี่ยวกับ {0} เป็นความลับ Churchit จึงไม่ส่งทางอีเมล"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."

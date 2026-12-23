@@ -1526,8 +1526,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- Một tin nhắn lớn có thể mất một lúc. Nếu vẫn đang gửi sau thời gian cho phép, nó tự tiếp tục khoảng 15 phút sau."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- Một người lãnh đạo không bao giờ thấy hồ sơ về chính mình."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- Một người lãnh đạo không bao giờ thấy hồ sơ về chính mình. Churchit nhận ra người lãnh đạo qua <b>Người dùng cổng thông tin</b> trên bản ghi Người của họ, nên hãy liên kết tài khoản đăng nhập của mỗi người lãnh đạo ở đó. Người lãnh đạo không thể tự gỡ tài khoản đăng nhập của chính mình ở đó, trừ khi họ là Người quản lý hệ thống."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1738,8 +1738,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit tạo các lần lặp đầu tiên ngay sau khi bạn lưu bản mẫu. Mỗi ngày, Churchit tạo trước các lần tiếp theo, theo số tuần trong <b>Số tuần tạo trước</b> (lúc đầu là 8), để chúng sớm hiển thị trên lịch."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit từ chối bình luận có @nhắc đến một người dùng không mở được hồ sơ. Người quản lý hệ thống vẫn có thể thấy mỗi lần giao việc của một hồ sơ trong danh sách việc cần làm (ToDo), kèm bình luận của nó."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit từ chối bình luận có @nhắc đến một người dùng không mở được hồ sơ."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5905,8 +5905,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Xóa một người</span><br>Xóa một người thì khác: việc này gỡ người đó khỏi gia đình và vợ hoặc chồng, gỡ các quan hệ mà người khác có với họ, và xóa lịch sử tư cách thành viên của họ, nên họ biến mất khỏi báo cáo Thay đổi tư cách thành viên. Hãy dùng Xóa dữ liệu cá nhân khi ai đó xin được quên đi, và Hợp nhất cho một bản ghi trùng lặp."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Giữ hồ sơ riêng tư</span><br>Hãy viết sự thật, không viết lời đồn, và chỉ viết những gì những người lãnh đạo cần. Hồ sơ không có lịch sử thay đổi, nên một ghi chú hoặc hồ sơ đã xóa là mất hẳn. Hồ sơ không hiện trên dòng thời gian của người đó hoặc trong tìm kiếm. Nếu một người lãnh đạo kết nối một ứng dụng AI, ứng dụng đó có thể đọc các hồ sơ mà người lãnh đạo đó đọc được.<br>Trong bình luận, chỉ @nhắc đến những người lãnh đạo khác, vì khi được nhắc đến, người dùng đó sẽ nhận bình luận, cả qua email. Các tập tin bạn đính kèm vào hồ sơ phải là riêng tư."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Giữ hồ sơ riêng tư</span><br>Hãy viết sự thật, không viết lời đồn, và chỉ viết những gì những người lãnh đạo cần. Hồ sơ không có lịch sử thay đổi, nên một ghi chú hoặc hồ sơ đã xóa là mất hẳn. Hồ sơ không hiện trên dòng thời gian của người đó hoặc trong tìm kiếm. Nếu một người lãnh đạo kết nối một ứng dụng AI, ứng dụng đó có thể đọc các hồ sơ mà người lãnh đạo đó đọc được.<br>Trong bình luận, chỉ @nhắc đến những người lãnh đạo khác, vì khi được nhắc đến, người dùng đó sẽ thấy bình luận. Email về việc được nhắc đến hoặc được giao việc chỉ nêu hồ sơ, không nêu tên người liên quan. Các tập tin bạn đính kèm vào hồ sơ phải là riêng tư."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7230,6 +7230,10 @@ msgstr "Một lời cầu nguyện mà ai đó đã viết hoặc nói, và đi�
 #. Description of a DocType
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "Bản tin in cho một buổi nhóm: một tờ khổ Letter gấp đôi có trang bìa, chương trình thờ phượng và các phần được bật. Hãy in hai mặt, lật theo cạnh ngắn, rồi gấp làm đôi."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "Hồ sơ vai trò mà bạn thêm bằng tay chỉ được giữ lại cho người lãnh đạo chưa từng giữ chức vụ nào trong số này. Nếu chức vụ của họ đã kết thúc hoặc chưa bắt đầu, Churchit sẽ thu lại hồ sơ vai trò, vì vậy hãy giao chức vụ cho họ thay vì thêm hồ sơ vai trò."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
@@ -20051,6 +20055,9 @@ msgstr "Chỉ Người quản lý hệ thống mới có thể liên kết tài 
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "Chỉ Người quản lý hệ thống mới có thể gộp một chức vụ vào {0}, vì {0} cấp cho những người giữ chức vụ đó hồ sơ vai trò {1}."
 
+msgid "Only a System Manager can take your own login off a person."
+msgstr "Chỉ Người quản lý hệ thống mới có thể gỡ tài khoản đăng nhập của chính bạn khỏi bản ghi của một người."
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Chỉ Người quản lý hệ thống hoặc Quản lý Hội Thánh của mọi Hội Thánh mới có thể đổi các gợi ý trên yêu cầu mới hoặc người duyệt của chúng."
 
@@ -20219,8 +20226,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "Chỉ đội thấy các ghi chú này, trên trang Đội phục vụ. Bản tin không bao giờ in chúng."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "Chỉ những người dùng mở được hồ sơ này mới có thể được nhắc đến trong bình luận của hồ sơ. Hãy bỏ {0}."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "Chỉ những người dùng mở được bản ghi này mới có thể được nhắc đến trong bình luận của nó. Hãy xóa phần nhắc đến {0}."
 
 msgid "Only you and the pastoral care team."
 msgstr "Chỉ bạn và đội chăm sóc mục vụ."
@@ -20530,6 +20537,10 @@ msgstr "Các cách dâng khác"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "Các bản ghi khác về giáo sĩ này, như người, buổi nhóm hoặc đợt thu dâng hiến."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "Các bản ghi khác có nhắc đến {0}, nên không thể xóa người này."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22351,6 +22362,10 @@ msgstr "Ghi âm"
 msgid "Records"
 msgstr "Bản ghi"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "Bản ghi {0} là bí mật, nên biểu mẫu web không thể hiển thị hay tạo chúng."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "Ghi lại nhân viên hoặc tình nguyện viên đã đi thăm, cung cấp số liệu cho danh sách theo dõi chăm sóc mục vụ."
@@ -22728,6 +22743,10 @@ msgstr "Báo cáo"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "Báo cáo"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "Báo cáo về {0} là bí mật, nên Churchit không gửi chúng qua email."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."

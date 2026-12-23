@@ -1526,8 +1526,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- A nagy üzenet eltarthat egy ideig. Ha a megengedett idő után is küld, magától folytatja körülbelül 15 perc múlva."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- A vezető soha nem lát olyan esetet, amely róla szól."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- A vezető soha nem lát olyan esetet, amely róla szól. A Churchit a vezetőt a személyénél megadott <b>Portál felhasználó</b> alapján ismeri fel, ezért ott kapcsolja hozzá minden vezető bejelentkezését. A sajátját onnan csak a Rendszergazda távolíthatja el."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1738,8 +1738,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- A Churchit a sablon mentése után egy pillanattal elkészíti az első előfordulásokat. Ezután naponta előre elkészíti a következőket a <b>Hány hétre előre</b> mezőben megadott számú hétre (kezdetben 8), így azok korán megjelennek a naptárban."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- A Churchit elutasítja az olyan megjegyzést, amely @említéssel olyan felhasználót nevez meg, aki nem nyithatja meg az esetet. A Rendszergazda az eset minden hozzárendelését továbbra is láthatja a tennivalók (ToDo) listájában, a megjegyzésével együtt."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- A Churchit elutasítja az olyan megjegyzést, amely @említéssel olyan felhasználót nevez meg, aki nem nyithatja meg az esetet."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5905,8 +5905,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Személy törlése</span><br>A személy törlése más: eltávolítja a személyt a családjából és a házastársától, eltávolítja a viszonyokat, amelyek másoknak vannak vele, és törli a tagsági előzményeit, így kikerül a Tagsági változások jelentésből. Ha valaki azt kéri, hogy felejtsék el, használja a Személyes adatok eltávolítását, duplikátum esetén pedig az Összevonást."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Tartsa bizalmasan az eseteket</span><br>Tényeket írjon, ne híreszteléseket, és csak azt, amire a vezetőknek szükségük van. Az esetnek nincs módosítási előzménye, ezért a törölt jegyzet vagy eset végleg elvész. Az esetek nem jelennek meg a személy idővonalán és a keresésben sem. Ha egy vezető MI-alkalmazást csatlakoztat, az ugyanazokat az eseteket olvashatja, amelyeket a vezető.<br>A megjegyzésekben csak más vezetőket említsen meg (@említés), mert az említés elküldi a megjegyzést annak a felhasználónak, e-mailben is. Az esethez csatolt fájloknak privátnak kell lenniük."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Tartsa bizalmasan az eseteket</span><br>Tényeket írjon, ne híreszteléseket, és csak azt, amire a vezetőknek szükségük van. Az esetnek nincs módosítási előzménye, ezért a törölt jegyzet vagy eset végleg elvész. Az esetek nem jelennek meg a személy idővonalán és a keresésben sem. Ha egy vezető MI-alkalmazást csatlakoztat, az ugyanazokat az eseteket olvashatja, amelyeket a vezető.<br>A megjegyzésekben csak más vezetőket említsen meg (@említés), mert az említés megmutatja a megjegyzést annak a felhasználónak. Az említésről vagy kiosztásról szóló e-mail csak az esetet nevezi meg, a személyt nem. Az esethez csatolt fájloknak privátnak kell lenniük."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7230,6 +7230,10 @@ msgstr "Egy ima, amelyet valaki leírt vagy elmondott, és amiért imádkozott."
 #. Description of a DocType
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "Egy alkalom nyomtatott értesítője: összehajtott Letter méretű lap borítóval, az istentiszteleti renddel és azokkal a szakaszokkal, amelyek be vannak kapcsolva. Nyomtassa kétoldalasan, a rövid élen megfordítva, és hajtsa félbe."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "A kézzel hozzáadott profil csak annál a vezetőnél marad meg, aki soha nem töltötte be e tisztségek egyikét sem. Ha a vezető tisztsége lejárt vagy még nem kezdődött el, a Churchit visszaveszi a profilt, ezért inkább adjon neki tisztséget."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
@@ -20051,6 +20055,9 @@ msgstr "Csak a Rendszergazda kapcsolhat bejelentkezést olyan személyhez, aki a
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "Csak a Rendszergazda vonhat össze egy tisztséget ezzel: {0}, mert a(z) {0} a(z) {1} szerepkörprofilt adja a betöltőinek."
 
+msgid "Only a System Manager can take your own login off a person."
+msgstr "Az Ön saját bejelentkezését csak a Rendszergazda veheti le egy személyről."
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Csak a Rendszergazda vagy az összes gyülekezet Gyülekezeti adminisztrátora módosíthatja az új kérésekre vonatkozó javaslatokat vagy az ellenőreiket."
 
@@ -20219,8 +20226,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "Csak a csapat látja ezeket a jegyzeteket, a Szolgálati csapat oldalon. Az értesítő soha nem nyomtatja ki őket."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "Az eset megjegyzéseiben csak olyan felhasználók említhetők, akik megnyithatják az esetet. Távolítsa el: {0}."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "A megjegyzésekben csak olyan felhasználók említhetők, akik megnyithatják ezt a rekordot. Távolítsa el: {0}."
 
 msgid "Only you and the pastoral care team."
 msgstr "Csak Ön és a lelkigondozó csapat."
@@ -20530,6 +20537,10 @@ msgstr "Egyéb adakozási módok"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "A misszionáriushoz tartozó egyéb rekordok, például személyek, alkalmak vagy gyűjtések."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "Más rekordok hivatkoznak erre a személyre ({0}), ezért nem törölhető."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22351,6 +22362,10 @@ msgstr "Felvétel"
 msgid "Records"
 msgstr "Rekordok"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "A(z) {0} rekordjai bizalmasak, ezért webes űrlap nem mutathatja meg és nem hozhatja létre őket."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "Rögzíti a látogatást végző munkatársat vagy önkéntest, és táplálja a lelkigondozói figyelőlistát."
@@ -22728,6 +22743,10 @@ msgstr "Jelentés"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "Jelentések"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "A(z) {0} jelentései bizalmasak, ezért a Churchit nem küldi el őket e-mailben."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."

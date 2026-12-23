@@ -1526,8 +1526,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- Ujumbe mkubwa unaweza kuchukua muda. Ikiwa bado unatumwa baada ya muda unaoruhusiwa, huendelea wenyewe baada ya takriban dakika 15."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- Kiongozi kamwe haoni kesi inayomhusu yeye mwenyewe."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- Kiongozi kamwe haoni kesi inayomhusu yeye mwenyewe. Churchit humtambua kiongozi kwa <b>Mtumiaji wa lango</b> kwenye rekodi yake ya Mtu, kwa hiyo unganisha akaunti ya kila kiongozi hapo. Kiongozi hawezi kuondoa akaunti yake mwenyewe hapo, isipokuwa awe Msimamizi wa mfumo."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1738,8 +1738,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit hutengeneza mara za kwanza za shughuli muda mfupi baada ya kuhifadhi kiolezo. Kila siku, hutengeneza zinazofuata mapema, kwa idadi ya wiki iliyo katika <b>Unda wiki ngapi mbele</b> (8 mwanzoni), ili zionekane kwenye kalenda mapema."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit hukataa maoni yanayomtaja kwa @ mtumiaji asiyeweza kufungua kesi hiyo. Hata hivyo Msimamizi wa mfumo bado huona kila kazi iliyokabidhiwa ya kesi katika orodha ya ToDo, pamoja na maoni yake."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit hukataa maoni yanayomtaja kwa @ mtumiaji asiyeweza kufungua kesi hiyo."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5905,8 +5905,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Kufuta mtu</span><br>Kufuta mtu ni tofauti: kunamwondoa mtu kwenye familia yake na kwa mwenzi wake wa ndoa, kunaondoa mahusiano ambayo wengine wanayo naye, na kunafuta historia yake ya uanachama, hivyo anatoka kwenye ripoti ya Mabadiliko ya uanachama. Tumia Ondoa data binafsi mtu anapoomba asahauliwe, na Unganisha kwa nakala rudufu."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Weka kesi kuwa siri</span><br>Andika ukweli, si uvumi, na yale tu ambayo viongozi wanahitaji. Kesi haihifadhi historia ya mabadiliko, kwa hiyo dokezo au kesi iliyofutwa imepotea milele. Kesi hazionekani kwenye ratiba ya matukio ya mtu wala kwenye utafutaji. Programu ya AI ambayo kiongozi anaiunganisha inaweza kusoma kesi, kama kiongozi mwenyewe.<br>Katika maoni, mtaje kwa @ kiongozi mwingine tu: kumtaja mtu kunamtumia mtumiaji huyo maoni, pia kwa barua pepe. Faili unazoambatisha kwenye kesi lazima ziwe binafsi."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Weka kesi kuwa siri</span><br>Andika ukweli, si uvumi, na yale tu ambayo viongozi wanahitaji. Kesi haihifadhi historia ya mabadiliko, kwa hiyo dokezo au kesi iliyofutwa imepotea milele. Kesi hazionekani kwenye ratiba ya matukio ya mtu wala kwenye utafutaji. Programu ya AI ambayo kiongozi anaiunganisha inaweza kusoma kesi, kama kiongozi mwenyewe.<br>Katika maoni, mtaje kwa @ kiongozi mwingine tu, kwa sababu kumtaja mtu kunamwonyesha mtumiaji huyo maoni. Barua pepe kuhusu kutajwa au kupewa kazi hutaja kesi tu, si mtu husika. Faili unazoambatisha kwenye kesi lazima ziwe binafsi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7230,6 +7230,10 @@ msgstr "Maombi ambayo mtu aliandika au aliyasema, na alichoombea."
 #. Description of a DocType
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "Kijarida kilichochapishwa kwa shughuli moja: karatasi moja ya ukubwa wa Letter iliyokunjwa, yenye jalada, utaratibu wa ibada, na vifungu vyovyote vilivyowashwa. Kichapishe pande zote mbili, ukigeuza kwenye ukingo mfupi, kisha ukikunje katikati."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "Wasifu unaouongeza mwenyewe hubaki tu kwa kiongozi ambaye hajawahi kushika nafasi yoyote kati ya hizi. Ikiwa nafasi yake imekwisha au bado haijaanza, Churchit huuondoa tena wasifu huo, kwa hiyo badala yake mpe nafasi."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
@@ -20051,6 +20055,9 @@ msgstr "Msimamizi wa mfumo pekee ndiye anayeweza kuunganisha akaunti na mtu anay
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "Msimamizi wa mfumo pekee ndiye anayeweza kuunganisha nafasi na {0}, kwa sababu {0} huwapa wanaoishika wasifu wa majukumu {1}."
 
+msgid "Only a System Manager can take your own login off a person."
+msgstr "Ni Msimamizi wa mfumo pekee anayeweza kuondoa akaunti yako mwenyewe kwenye rekodi ya mtu."
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Ni Msimamizi wa mfumo au Msimamizi wa kanisa wa kila kanisa tu anayeweza kubadilisha mapendekezo kwenye maombi mapya au wapitiaji wake."
 
@@ -20219,8 +20226,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "Ni timu pekee inayoona madokezo haya, kwenye ukurasa wa Timu ya huduma. Kijarida hakiyachapishi kamwe."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "Ni watumiaji wanaoweza kufungua kesi hii pekee wanaoweza kutajwa katika maoni yake. Ondoa {0}."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "Ni watumiaji wanaoweza kufungua rekodi hii pekee wanaoweza kutajwa katika maoni yake. Ondoa {0}."
 
 msgid "Only you and the pastoral care team."
 msgstr "Wewe tu na timu ya utunzaji wa kichungaji."
@@ -20530,6 +20537,10 @@ msgstr "Njia nyingine za kutoa"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "Rekodi nyingine kuhusu mmisionari huyu, kama vile watu, shughuli au makusanyo."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "Rekodi nyingine zinamtaja {0}, kwa hiyo mtu huyu hawezi kufutwa."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22351,6 +22362,10 @@ msgstr "Sauti iliyorekodiwa"
 msgid "Records"
 msgstr "Rekodi"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "Rekodi za {0} ni za siri, kwa hiyo fomu ya wavuti haiwezi kuzionyesha wala kuzitengeneza."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "Inarekodi mfanyakazi au mtu aliyejitolea aliyefanya ziara, na kulisha orodha ya ufuatiliaji ya utunzaji wa kichungaji."
@@ -22728,6 +22743,10 @@ msgstr "Ripoti"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "Ripoti"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "Ripoti kuhusu {0} ni za siri, kwa hiyo Churchit haizitumi kwa barua pepe."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."

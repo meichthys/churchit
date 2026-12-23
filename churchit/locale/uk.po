@@ -1526,8 +1526,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- Велике повідомлення може надсилатися певний час. Якщо воно все ще надсилається після дозволеного часу, воно продовжується саме приблизно через 15 хвилин."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- Лідер ніколи не бачить справи, яка стосується його самого."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- Лідер ніколи не бачить справи, яка стосується його самого. Churchit впізнає лідера за полем <b>Користувач порталу</b> в його картці особи, тож укажіть там логін кожного лідера. Прибрати власний логін може лише менеджер системи."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1738,8 +1738,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit створює перші повторення одразу після збереження шаблону. Щодня він створює наступні заздалегідь, на кількість тижнів у <b>Створювати тижнів наперед</b> (спочатку 8), щоб вони показувалися в календарі завчасно."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit не приймає коментар, у якому через @ згадано користувача, що не може відкрити справу. Менеджер системи все одно бачить кожне призначення у справі в списку ToDo разом із його коментарем."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit не приймає коментар, у якому через @ згадано користувача, що не може відкрити справу."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5905,8 +5905,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Видалення особи</span><br>Видалення особи працює інакше: воно видаляє особу з її сім’ї та від чоловіка чи дружини, видаляє стосунки, які мають з нею інші, і видаляє історію її членства, тож вона зникає зі звіту «Зміни членства». Використовуйте «Видалити персональні дані», коли хтось просить забути його, а «Об’єднати» для дубліката."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Зберігайте справи в таємниці</span><br>Пишіть факти, а не чутки, і лише те, що потрібно лідерам. Справа не має історії змін, тож видалена нотатка чи видалена справа зникає назавжди. Справи не показуються у хронології особи та в пошуку. Якщо лідер підключає застосунок ШІ, той може читати ті самі справи, що й цей лідер.<br>У коментарі згадуйте через @ лише інших лідерів, бо згадка надсилає коментар цьому користувачеві, зокрема й електронною поштою. Файли, які ви прикріплюєте до справи, мають бути приватними."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Зберігайте справи в таємниці</span><br>Пишіть факти, а не чутки, і лише те, що потрібно лідерам. Справа не має історії змін, тож видалена нотатка чи видалена справа зникає назавжди. Справи не показуються у хронології особи та в пошуку. Якщо лідер підключає застосунок ШІ, той може читати ті самі справи, що й цей лідер.<br>У коментарі згадуйте через @ лише інших лідерів, бо згадка показує коментар цьому користувачеві. У листі про згадку чи призначення названо лише справу, а не особу. Файли, які ви прикріплюєте до справи, мають бути приватними."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7230,6 +7230,10 @@ msgstr "Молитва, яку хтось написав або промовив
 #. Description of a DocType
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "Друкований бюлетень для одного заходу: складений аркуш формату Letter з обкладинкою, порядком богослужіння й тими розділами, що ввімкнені. Друкуйте його з двох боків, перевертаючи за коротку сторону, і складіть навпіл."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "Профіль, який ви додаєте вручну, залишається лише в лідера, який ніколи не обіймав жодної з цих посад. Якщо його посада закінчилася або ще не почалася, Churchit знову забирає профіль, тому натомість надайте йому посаду."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
@@ -20051,6 +20055,9 @@ msgstr "Лише менеджер системи може прив’язати 
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "Лише менеджер системи може об’єднати посаду з {0}, бо {0} надає тим, хто її обіймає, профіль ролі {1}."
 
+msgid "Only a System Manager can take your own login off a person."
+msgstr "Лише менеджер системи може прибрати ваш власний логін з картки особи."
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Лише Менеджер системи або Адміністратор усіх церков може змінювати пропозиції щодо нових потреб чи їхніх рецензентів."
 
@@ -20219,8 +20226,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "Ці нотатки бачить лише команда, на сторінці команди служіння. Бюлетень ніколи їх не друкує."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "У коментарях до цієї справи можна згадувати лише користувачів, які можуть її відкрити. Приберіть {0}."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "У коментарях до цього запису можна згадувати лише користувачів, які можуть його відкрити. Приберіть згадку: {0}."
 
 msgid "Only you and the pastoral care team."
 msgstr "Лише ви та команда пасторської опіки."
@@ -20530,6 +20537,10 @@ msgstr "Інші способи пожертвувати"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "Інші записи про цього місіонера, наприклад люди, заходи чи збори."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "{0} згадується в інших записах, тому цю особу не можна видалити."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22351,6 +22362,10 @@ msgstr "Запис"
 msgid "Records"
 msgstr "Записи"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "Записи «{0}» конфіденційні, тому веб-форма не може їх показувати чи створювати."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "Фіксує працівника чи волонтера, який здійснив візит, і наповнює список спостереження пасторської опіки."
@@ -22728,6 +22743,10 @@ msgstr "Звіт"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "Звіти"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "Звіти про записи «{0}» конфіденційні, тому Churchit не надсилає їх електронною поштою."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."

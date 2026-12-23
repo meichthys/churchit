@@ -3008,25 +3008,52 @@ reads the count back with a lock, so a stale form cannot undo it. A desk save th
 needs read on that request, because child tables skip User Permissions. Moderation uses only
 `approved_for_list` (permlevel 1), which Church Staff cannot set, also from the list Edit action.
 
+## Confidential records
+
+Only its own role (`confidential.ROLES`) opens a Discipline Case (`confidential.DOCTYPES`). Church Manager and
+System Manager have no right on it. Frappe has ways around the permission rows, so each is closed:
+
+- The setup wizard gives its first user every role. `confidential.setup_wizard_complete` takes these away
+  again, and a role profile gives them back on the save.
+- Frappe emails an @mention with no permission check. `refuse_mentions_of_outsiders` (Comment validate)
+  refuses a comment that mentions a user who cannot open the record.
+- The mail about a mention or an assignment stays in Email Queue, which a System Manager reads.
+  `name_only_the_record` (Notification Log before_insert) leaves only the doctype and the ID in it.
+- An Auto Email Report runs as the user that it names, or as Administrator. It is refused when it is saved,
+  and again when it is sent, because its report can change in between.
+- The report Permitted Documents For User reads as the user that it names. `reader_query_conditions`, a
+  query condition on each of the doctypes that is no table, shows only what the reader may read too.
+- Frappe refuses to delete a person whom a record names, and says which record.
+  `refuse_deleting_a_named_person` (Person on_trash) says the same sentence for every kind of record.
+- The Links window of a form says how many records it leaves out. `connections.get_linked_records` says
+  nothing about them.
+- A public file opens for anyone with its URL, so an attachment must be private
+  (`member_access.PRIVATE_ATTACHMENTS`).
+- A delete leaves a copy in Deleted Documents, which a System Manager reads and restores.
+  `confidential.keep_no_copy` (`on_trash` of every doctype) drops the copy of the record, its files and its
+  comments.
+- A System Manager reads every Version row, so the doctypes do not track changes.
+- A ToDo, a list filter, a report, a chart, a card or a board can hold a name or an amount of a record, and
+  a System Manager reads them all. The hooks on `confidential.SUBJECT_FIELDS` show each only to a user who
+  may read such records, and a task or a file (`NAME_FIELDS`) only to one who may read its record.
+- A web form shows and takes records with no permission check, so `refuse_web_forms` refuses one that names
+  these doctypes.
+
+A new confidential doctype goes into `confidential.DOCTYPES` with its child tables, into
+`PRIVATE_ATTACHMENTS`, into `permission_query_conditions` and into both AI lists.
+`tests/test_confidential.py` fails until it makes one, and then tries each of these ways.
+
 ## Church discipline
 
 A Discipline Case (`cit_people/doctype/cit_discipline_case`) has one DocPerm, Church Discipline's,
 with no share, email or export right, and it keeps no Version rows. Church Manager and System Manager
-have no right on it, but a System Manager can give themselves the role and reads every ToDo, so an
-assignment shows them the case name and its comment. No leader opens or lists a case about
-themselves (`has_case_permission`, `case_query_conditions`). Keep it off the Person timeline
+have no right on it, but a System Manager can give themselves the role. No leader opens or lists a case
+about themselves (`has_case_permission`, `case_query_conditions`). The login on their Person tells which
+one it is, so only a System Manager takes their own login off a person. Keep a case off the Person timeline
 (`history.py`) and out of `global_search_doctypes`, and add no report, card or chart over it for
 another role: each would show a case to people that the church did not choose. It is in `privacy.RECORDS_ABOUT_THE_PERSON`
 and in both AI lists (`private_doctypes.RECOMMENDED` and, through its Person link, the recommended
 Flow knowledge blocks); the `add_church_discipline` patch adds it to the lists of existing sites.
-
-Four other places would hand a case on, so each is closed. Frappe's setup wizard gives its first
-user every role, so the case module's `setup_wizard_complete` takes Church Discipline away again (a
-role profile gives it back on the save). A delete leaves a copy in Deleted Documents, which a System
-Manager reads and restores, so `on_trash` calls `merge.drop_deleted_document`. An attachment must be
-private (`member_access.PRIVATE_ATTACHMENTS`), because a public file opens for anyone with its URL.
-Frappe emails an @mention with no permission check, so `refuse_mentions_of_outsiders` (Comment
-validate) refuses a comment on a case that mentions a user who cannot open it.
 
 `stage` is the stage of the latest step (`CitDisciplineCase.set_stage`), so change it only through
 the steps. A save that changes `status` to Removed from Membership makes the person an inactive

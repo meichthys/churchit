@@ -1526,8 +1526,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- பெரிய செய்தி சிறிது நேரம் எடுக்கலாம். அனுமதிக்கப்பட்ட நேரத்துக்குப் பிறகும் அது இன்னும் அனுப்பப்பட்டுக்கொண்டிருந்தால், சுமார் 15 நிமிடங்களுக்குப் பிறகு அது தானாகத் தொடரும்."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- ஒரு தலைவர் தன்னைப் பற்றிய வழக்கை ஒருபோதும் பார்க்க முடியாது."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- ஒரு தலைவர் தன்னைப் பற்றிய வழக்கை ஒருபோதும் பார்க்க முடியாது. Churchit தலைவரை அவருடைய நபர் பதிவில் உள்ள <b>போர்டல் பயனர்</b> மூலம் அடையாளம் காண்கிறது, எனவே ஒவ்வொரு தலைவரின் உள்நுழைவையும் அங்கே இணைக்கவும். தன் சொந்த உள்நுழைவைக் கணினி மேலாளர் மட்டுமே நீக்க முடியும்."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1738,8 +1738,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- வார்ப்புருவைச் சேமித்த சில நொடிகளில் Churchit முதல் கூடுகைகளை உருவாக்கும். தினமும், <b>முன்கூட்டியே உருவாக்கும் வாரங்கள்</b> (தொடக்கத்தில் 8) என்பதில் உள்ள வாரங்களுக்கு அடுத்தவற்றை முன்கூட்டியே உருவாக்கும், எனவே அவை நாள்காட்டியில் முன்கூட்டியே தெரியும்."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- வழக்கைத் திறக்க முடியாத பயனரை @ மூலம் குறிப்பிடும் கருத்தை Churchit ஏற்காது. ஆனாலும் வழக்கின் ஒவ்வோர் ஒதுக்கீட்டையும் அதன் கருத்துடன் கணினி மேலாளர் ToDo பட்டியலில் பார்க்க முடியும்."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- வழக்கைத் திறக்க முடியாத பயனரை @ மூலம் குறிப்பிடும் கருத்தை Churchit ஏற்காது."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5905,8 +5905,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">நபரை நீக்குதல்</span><br>நபரை நீக்குவது வேறானது: அது நபரை அவருடைய குடும்பத்திலிருந்தும் வாழ்க்கைத் துணையிடமிருந்தும் நீக்கி, மற்றவர்களுக்கு அவருடன் உள்ள உறவுகளை நீக்கி, அவருடைய உறுப்புரிமை வரலாற்றை நீக்கும், எனவே அவர் உறுப்புரிமை மாற்றங்கள் அறிக்கையிலிருந்து மறைவார். ஒருவர் மறக்கப்பட வேண்டும் எனக் கேட்டால் தனிப்பட்ட தரவை நீக்கு என்பதையும், நகலுக்கு ஒன்றிணை என்பதையும் பயன்படுத்தவும்."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">வழக்குகளைத் தனிப்பட்டதாக வைத்திருக்கவும்</span><br>வதந்திகளை அல்ல, உண்மைகளை எழுதவும், தலைவர்களுக்குத் தேவையானதை மட்டும் எழுதவும். வழக்குக்கு மாற்ற வரலாறு இல்லை, எனவே நீக்கப்பட்ட குறிப்போ வழக்கோ நிரந்தரமாகப் போய்விடும். வழக்குகள் நபரின் காலவரிசையிலோ தேடலிலோ காட்டப்படாது. ஒரு தலைவர் AI செயலியை இணைத்தால், அந்தத் தலைவர் படிக்கக்கூடிய வழக்குகளை அதுவும் படிக்க முடியும்.<br>கருத்துகளில் மற்றத் தலைவர்களை மட்டுமே @ மூலம் குறிப்பிடவும், ஏனெனில் அப்படிக் குறிப்பிட்டால் கருத்து அந்தப் பயனருக்கு அனுப்பப்படும், மின்னஞ்சலிலும் கூட. வழக்கில் நீங்கள் இணைக்கும் கோப்புகள் தனிப்பட்டதாக இருக்க வேண்டும்."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">வழக்குகளைத் தனிப்பட்டதாக வைத்திருக்கவும்</span><br>வதந்திகளை அல்ல, உண்மைகளை எழுதவும், தலைவர்களுக்குத் தேவையானதை மட்டும் எழுதவும். வழக்குக்கு மாற்ற வரலாறு இல்லை, எனவே நீக்கப்பட்ட குறிப்போ வழக்கோ நிரந்தரமாகப் போய்விடும். வழக்குகள் நபரின் காலவரிசையிலோ தேடலிலோ காட்டப்படாது. ஒரு தலைவர் AI செயலியை இணைத்தால், அந்தத் தலைவர் படிக்கக்கூடிய வழக்குகளை அதுவும் படிக்க முடியும்.<br>கருத்துகளில் மற்றத் தலைவர்களை மட்டுமே @ மூலம் குறிப்பிடவும், ஏனெனில் அப்படிக் குறிப்பிட்டால் கருத்து அந்தப் பயனருக்குக் காட்டப்படும். குறிப்பிடுதல் அல்லது பணி ஒதுக்கீடு பற்றிய மின்னஞ்சலில் வழக்கின் பெயர் மட்டுமே இருக்கும், நபரின் பெயர் இருக்காது. வழக்கில் நீங்கள் இணைக்கும் கோப்புகள் தனிப்பட்டதாக இருக்க வேண்டும்."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7230,6 +7230,10 @@ msgstr "யாரோ எழுதிய அல்லது பேசிய ஒ�
 #. Description of a DocType
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "ஒரு கூடுகைக்கான அச்சிடப்பட்ட சபை மடல்: அட்டை, ஆராதனை ஒழுங்கு, இயக்கப்பட்டுள்ள பிரிவுகளுடன் மடிக்கப்பட்ட Letter தாள். இருபுறமும் அச்சிட்டு, குறுகிய விளிம்பில் புரட்டி, பாதியாக மடிக்கவும்."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "நீங்கள் கையால் சேர்க்கும் சுயவிவரம், இந்தப் பொறுப்புகளில் எதையும் ஒருபோதும் வகிக்காத தலைவரிடம் மட்டுமே நிலைக்கும். அவருடைய பொறுப்பு முடிந்திருந்தாலோ இன்னும் தொடங்கவில்லை என்றாலோ, Churchit சுயவிவரத்தை மீண்டும் எடுத்துவிடும். எனவே அதற்குப் பதிலாக அவருக்கு ஒரு பொறுப்பைக் கொடுக்கவும்."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
@@ -20051,6 +20055,9 @@ msgstr "கணினி மேலாளர் மட்டுமே {0} பொ�
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "கணினி மேலாளர் மட்டுமே ஒரு பொறுப்பை {0} உடன் ஒன்றிணைக்க முடியும், ஏனெனில் {0} தன்னை வகிப்பவர்களுக்கு {1} பங்குச் சுயவிவரத்தைக் கொடுக்கிறது."
 
+msgid "Only a System Manager can take your own login off a person."
+msgstr "ஒரு நபரின் பதிவிலிருந்து உங்கள் சொந்த உள்நுழைவைக் கணினி மேலாளர் மட்டுமே நீக்க முடியும்."
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "கணினி மேலாளர், அல்லது ஒவ்வொரு சபையின் சபை மேலாளர் மட்டுமே புதிய விண்ணப்பங்களில் பரிந்துரைகளையோ அவற்றின் மதிப்பாய்வாளர்களையோ மாற்ற முடியும்."
 
@@ -20219,8 +20226,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "குழு மட்டுமே இந்தக் குறிப்புகளை ஊழிய அணிப் பக்கத்தில் பார்க்கிறது. சபை மடல் அவற்றை ஒருபோதும் அச்சிடாது."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "இந்த வழக்கைத் திறக்கக்கூடிய பயனர்களை மட்டுமே இதன் கருத்துகளில் குறிப்பிட முடியும். {0} என்பதை நீக்கவும்."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "இந்தப் பதிவைத் திறக்கக்கூடிய பயனர்களை மட்டுமே இதன் கருத்துகளில் குறிப்பிட முடியும். {0} என்பதை நீக்கவும்."
 
 msgid "Only you and the pastoral care team."
 msgstr "நீங்களும் மேய்ப்புப் பராமரிப்புக் குழுவும் மட்டும்."
@@ -20530,6 +20537,10 @@ msgstr "காணிக்கை செலுத்தும் பிற வழ
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "இந்த மிஷனரி பற்றிய பிற பதிவுகள், எடுத்துக்காட்டாக நபர்கள், கூடுகைகள் அல்லது காணிக்கைச் சேகரிப்புகள்."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "வேறு பதிவுகள் {0} என்பவரைக் குறிப்பிடுகின்றன, எனவே இந்த நபரை நீக்க முடியாது."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22351,6 +22362,10 @@ msgstr "பதிவு"
 msgid "Records"
 msgstr "பதிவுகள்"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "{0} பதிவுகள் இரகசியமானவை, எனவே இணையப் படிவம் அவற்றைக் காட்டவோ உருவாக்கவோ முடியாது."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "சந்திப்பைச் செய்த பணியாளர் அல்லது தன்னார்வலரைப் பதிகிறது. இது மேய்ப்புப் பராமரிப்புக் கண்காணிப்புப் பட்டியலுக்குச் செல்கிறது."
@@ -22728,6 +22743,10 @@ msgstr "அறிக்கை"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "அறிக்கைகள்"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "{0} பற்றிய அறிக்கைகள் இரகசியமானவை, எனவே Churchit அவற்றை மின்னஞ்சலில் அனுப்பாது."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."

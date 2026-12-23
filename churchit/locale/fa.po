@@ -1526,8 +1526,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- یک پیام بزرگ ممکن است کمی طول بکشد. اگر پس از زمان مجاز هنوز در حال ارسال باشد، حدود ۱۵ دقیقه بعد خودش ادامه می‌یابد."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- رهبر هرگز پرونده‌ای را که درباره خودش باشد نمی‌بیند."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- رهبر هرگز پرونده‌ای را که درباره خودش باشد نمی‌بیند. Churchit رهبر را از روی <b>کاربر پورتال</b> در رکورد فرد او می‌شناسد، پس ورود هر رهبر را آنجا پیوند دهید. ورود خود را فقط مدیر سیستم می‌تواند بردارد."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1738,8 +1738,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit نخستین نمونه‌ها را لحظه‌ای پس از ذخیره الگو می‌سازد. هر روز نمونه‌های بعدی را از پیش می‌سازد، به تعداد هفته‌های <b>ساخت چند هفته جلوتر</b> (در ابتدا ۸)، پس زود در تقویم دیده می‌شوند."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit دیدگاهی را که در آن با @ به کاربری اشاره شده که نمی‌تواند پرونده را باز کند، نمی‌پذیرد. مدیر سیستم همچنان می‌تواند هر واگذاری پرونده را، همراه با دیدگاه آن، در فهرست کارها (ToDo) ببیند."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit دیدگاهی را که در آن با @ به کاربری اشاره شده که نمی‌تواند پرونده را باز کند، نمی‌پذیرد."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5905,8 +5905,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">حذف یک فرد</span><br>حذف یک فرد فرق دارد: او را از خانواده و همسرش حذف می‌کند، نسبت‌هایی را که دیگران با او دارند برمی‌دارد و تاریخچه عضویتش را پاک می‌کند، پس از گزارش تغییرات عضویت بیرون می‌افتد. وقتی کسی می‌خواهد فراموش شود از حذف داده‌های شخصی و برای تکراری از ادغام استفاده کنید."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">پرونده‌ها را خصوصی نگه دارید</span><br>واقعیت‌ها را بنویسید، نه شایعه‌ها را، و فقط آنچه را که رهبران نیاز دارند. پرونده تاریخچه تغییرات ندارد، پس یادداشت یا پرونده حذف‌شده برای همیشه از بین می‌رود. پرونده‌ها در خط زمانی فرد یا در جست‌وجو نشان داده نمی‌شوند. اگر رهبری یک برنامه هوش مصنوعی را وصل کند، آن برنامه می‌تواند پرونده‌هایی را که خود رهبر می‌تواند بخواند، بخواند.<br>در دیدگاه‌ها فقط به رهبران دیگر با @ اشاره کنید، چون این اشاره دیدگاه را برای آن کاربر می‌فرستد، با ایمیل هم. فایل‌هایی که به پرونده پیوست می‌کنید باید خصوصی باشند."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">پرونده‌ها را خصوصی نگه دارید</span><br>واقعیت‌ها را بنویسید، نه شایعه‌ها را، و فقط آنچه را که رهبران نیاز دارند. پرونده تاریخچه تغییرات ندارد، پس یادداشت یا پرونده حذف‌شده برای همیشه از بین می‌رود. پرونده‌ها در خط زمانی فرد یا در جست‌وجو نشان داده نمی‌شوند. اگر رهبری یک برنامه هوش مصنوعی را وصل کند، آن برنامه می‌تواند پرونده‌هایی را که خود رهبر می‌تواند بخواند، بخواند.<br>در دیدگاه‌ها فقط به رهبران دیگر با @ اشاره کنید، چون این اشاره دیدگاه را به آن کاربر نشان می‌دهد. ایمیل مربوط به اشاره یا واگذاری فقط نام پرونده را می‌آورد، نه نام فرد را. فایل‌هایی که به پرونده پیوست می‌کنید باید خصوصی باشند."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7230,6 +7230,10 @@ msgstr "دعایی که کسی نوشته یا گفته است، و آنچه ب�
 #. Description of a DocType
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "یک بولتن چاپی برای یک جلسه: یک برگ تاشده اندازه Letter با جلد، ترتیب جلسه پرستشی و هر بخشی که روشن باشد. آن را دورو و با برگرداندن از لبه کوتاه چاپ کنید و از وسط تا کنید."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "نمایه‌ای که دستی اضافه می‌کنید فقط برای رهبری می‌ماند که هرگز هیچ‌یک از این سمت‌ها را بر عهده نداشته است. اگر سمت او پایان یافته یا هنوز شروع نشده باشد، Churchit نمایه را دوباره از او می‌گیرد، پس به جای آن به او سمتی بدهید."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
@@ -20051,6 +20055,9 @@ msgstr "فقط مدیر سیستم می‌تواند یک ورود را به ف�
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "فقط مدیر سیستم می‌تواند سمتی را در {0} ادغام کند، چون {0} نمایه نقش {1} را به دارندگانش می‌دهد."
 
+msgid "Only a System Manager can take your own login off a person."
+msgstr "فقط مدیر سیستم می‌تواند ورود خود شما را از رکورد یک فرد بردارد."
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "فقط مدیر سیستم یا مدیر کلیسای همه کلیساها می‌تواند پیشنهادها برای درخواست‌های جدید یا بازبین‌های آن‌ها را تغییر دهد."
 
@@ -20219,8 +20226,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "فقط تیم این یادداشت‌ها را در صفحه تیم خدمت می‌بیند. بولتن هرگز آن‌ها را چاپ نمی‌کند."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "در دیدگاه‌های این پرونده فقط می‌توان به کاربرانی اشاره کرد که می‌توانند آن را باز کنند. {0} را بردارید."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "در دیدگاه‌های این رکورد فقط می‌توان به کاربرانی اشاره کرد که می‌توانند آن را باز کنند. {0} را بردارید."
 
 msgid "Only you and the pastoral care team."
 msgstr "فقط شما و تیم مراقبت شبانی."
@@ -20530,6 +20537,10 @@ msgstr "راه‌های دیگر هدیه دادن"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "رکوردهای دیگر درباره این مبشر، مانند افراد، جلسات یا جمع‌آوری‌های هدایا."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "رکوردهای دیگری نام {0} را آورده‌اند، پس نمی‌توان این فرد را حذف کرد."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22351,6 +22362,10 @@ msgstr "ضبط"
 msgid "Records"
 msgstr "رکوردها"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "رکوردهای {0} محرمانه هستند، پس فرم وب نمی‌تواند آن‌ها را نشان دهد یا بسازد."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "کارمند یا داوطلبی را که ملاقات را انجام داده ثبت می‌کند و فهرست پیگیری مراقبت شبانی را تغذیه می‌کند."
@@ -22728,6 +22743,10 @@ msgstr "گزارش"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "گزارش‌ها"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "گزارش‌های مربوط به {0} محرمانه هستند، پس Churchit آن‌ها را ایمیل نمی‌کند."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."

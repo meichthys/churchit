@@ -81,8 +81,9 @@ def refuse_linking_a_holder(person: Document) -> None:
 def refuse_giving_a_role_profile(person: Document) -> None:
 	"""Person validate: refuse a user who is not a System Manager a save that gives *person*'s login a role
 	profile: a login link while they hold such a position, or such a position that this save starts or opens
-	again while they have a login."""
-	if not person.user or person.flags.ignore_permissions:
+	again while they have a login. The app's own saves pass, but not a web form, whose maker picks the fields."""
+	is_own_save = person.flags.ignore_permissions and not frappe.flags.in_web_form
+	if not person.user or is_own_save:
 		return
 	before = person.get_doc_before_save()
 	if not before or before.user != person.user:

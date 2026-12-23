@@ -133,10 +133,10 @@ def drop_deleted_document(doctype: str, name: str) -> None:
 	"""Delete the copy of the deleted record *name* that Frappe leaves in Deleted Documents, when the change commits.
 
 	A merge calls it in after_rename: the copy of the removed record still holds personal data, and restoring it
-	would bring back a record nothing links to. A Discipline Case calls it in on_trash, because a System Manager
-	reads Deleted Documents. Frappe makes the copy after every hook has run, so it goes at the commit. Only a copy
-	made since this call goes: a change undone before the commit leaves none, and older copies of a reused name
-	stay.
+	would bring back a record nothing links to. `churchit.confidential` calls it for a confidential record, because
+	a System Manager reads Deleted Documents. Frappe makes the copy after every hook has run, so it goes at the
+	commit. Only a copy made since this call goes: a change undone before the commit leaves none, and older copies
+	of a reused name stay.
 	"""
 	since = frappe.utils.now()
 	frappe.db.before_commit.add(

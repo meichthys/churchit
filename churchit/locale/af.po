@@ -1526,8 +1526,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- 'n Groot boodskap kan 'n rukkie neem. As dit na die toegelate tyd nog stuur, gaan dit ongeveer 15 minute later vanself voort."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- 'n Leier sien nooit 'n saak oor hulself nie."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- 'n Leier sien nooit 'n saak oor hulself nie. Churchit ken die leier aan die <b>Portaalgebruiker</b> op hul persoon, so koppel elke leier se aanmelding daar. Net 'n Stelselbestuurder kan hul eie aanmelding daar verwyder."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1738,8 +1738,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit maak die eerste voorkomste 'n oomblik nadat u die sjabloon gestoor het. Elke dag maak dit die volgende ene vooruit, vir die aantal weke in <b>Skep weke vooruit</b> (eers 8), sodat hulle vroeg op die kalender wys."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit weier 'n opmerking wat met @ 'n gebruiker noem wat nie die saak kan oopmaak nie. 'n Stelselbestuurder kan steeds elke toewysing van 'n saak in die ToDo-lys sien, met die opmerking daarby."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit weier 'n kommentaar wat met @ 'n gebruiker noem wat nie die saak kan oopmaak nie."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5905,8 +5905,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">'n Persoon uitvee</span><br>'n Persoon uitvee is anders: dit verwyder die persoon uit hul gesin en eggenoot, verwyder die verwantskappe wat ander met hulle het, en vee hul lidmaatskapgeskiedenis uit, sodat hulle uit die Lidmaatskapveranderinge-verslag verdwyn. Gebruik Verwyder persoonlike data wanneer iemand vra om vergeet te word, en Voeg saam vir 'n duplikaat."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Hou sake privaat</span><br>Skryf feite, nie gerugte nie, en net wat die leiers nodig het. 'n Saak het geen veranderingsgeskiedenis nie, so 'n geskrapte nota of saak is vir goed weg. Sake wys nie op die persoon se tydlyn of in soekresultate nie. As 'n leier 'n KI-toepassing koppel, kan dit die sake lees wat die leier kan lees.<br>Noem in 'n opmerking net ander leiers met @, want so 'n vermelding stuur die opmerking aan daardie gebruiker, ook per e-pos. Lêers wat u by 'n saak aanheg, moet privaat wees."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Hou sake privaat</span><br>Skryf feite, nie gerugte nie, en net wat die leiers nodig het. 'n Saak het geen veranderingsgeskiedenis nie, so 'n geskrapte nota of saak is vir goed weg. Sake wys nie op die persoon se tydlyn of in soekresultate nie. As 'n leier 'n KI-toepassing koppel, kan dit die sake lees wat die leier kan lees.<br>Noem in 'n opmerking net ander leiers met @, want so 'n vermelding wys die opmerking aan daardie gebruiker. Die e-pos oor 'n vermelding of 'n toewysing noem net die saak, nie die persoon nie. Lêers wat u by 'n saak aanheg, moet privaat wees."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7230,6 +7230,10 @@ msgstr "'n Gebed wat iemand geskryf of uitgespreek het, en waarvoor hulle gebid 
 #. Description of a DocType
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "'n Gedrukte bulletin vir een byeenkoms: 'n gevoude Letter-vel met 'n voorblad, die erediensorde, en watter afdelings ook al aangeskakel is. Druk dit dubbelsydig, omgeslaan op die kort rand, en vou dit in die helfte."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "'n Profiel wat u met die hand byvoeg, bly net by 'n leier wat nog nooit een van hierdie posisies beklee het nie. As die leier se posisie geëindig het of nog nie begin het nie, neem Churchit die profiel weer weg. Gee dus eerder aan die leier 'n posisie."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
@@ -20051,6 +20055,9 @@ msgstr "Net 'n Stelselbestuurder kan 'n aanmelding koppel aan 'n persoon wat die
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "Net 'n Stelselbestuurder kan 'n posisie by {0} saamvoeg, omdat {0} die rolprofiel {1} gee aan almal wat dit beklee."
 
+msgid "Only a System Manager can take your own login off a person."
+msgstr "Net 'n Stelselbestuurder kan u eie aanmelding van 'n persoon afhaal."
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Net 'n Stelselbestuurder of 'n Kerkbestuurder van elke kerk kan die voorstelle op nuwe versoeke of hul naganers verander."
 
@@ -20219,8 +20226,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "Slegs die span sien hierdie notas, op die Bedieningspan-bladsy. Die bulletin druk dit nooit nie."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "Net gebruikers wat hierdie saak kan oopmaak, kan in die opmerkings daarvan genoem word. Verwyder {0}."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "Net gebruikers wat hierdie rekord kan oopmaak, kan in sy kommentare genoem word. Verwyder {0}."
 
 msgid "Only you and the pastoral care team."
 msgstr "Slegs u en die pastorale sorgspan."
@@ -20530,6 +20537,10 @@ msgstr "Ander maniere om te gee"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "Ander rekords oor hierdie sendeling, soos mense, byeenkomste of kollektes."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "Ander rekords verwys na {0}, so hierdie persoon kan nie uitgevee word nie."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22351,6 +22362,10 @@ msgstr "Opname"
 msgid "Records"
 msgstr "Rekords"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "Rekords van {0} is vertroulik, so 'n webvorm kan dit nie wys of maak nie."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "Teken aan watter personeellid of vrywilliger die besoek afgelê het. Dit voed die dophoulys vir pastorale sorg."
@@ -22728,6 +22743,10 @@ msgstr "Verslag"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "Verslae"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "Verslae oor {0} is vertroulik, so Churchit stuur dit nie per e-pos nie."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."

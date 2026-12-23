@@ -1526,8 +1526,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- Obsežno sporočilo lahko traja nekaj časa. Če se še vedno pošilja po dovoljenem času, se samo nadaljuje približno 15 minut pozneje."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- Vodja nikoli ne vidi primera o sebi."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- Vodja nikoli ne vidi primera o sebi. Churchit vodjo prepozna po polju <b>Uporabnik portala</b> v njegovem zapisu Oseba, zato tam povežite prijavo vsakega vodje. Svojo prijavo lahko vodja od tam odstrani le, če je Voditelj sistema."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1738,8 +1738,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit prve pojavitve naredi trenutek po tem, ko shranite predlogo. Vsak dan vnaprej naredi naslednje, za število tednov v <b>Ustvari tednov vnaprej</b> (sprva 8), zato se zgodaj prikažejo v koledarju."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit zavrne komentar, ki z @ omeni uporabnika, ki primera ne more odpreti. Voditelj sistema lahko še vedno vidi vsako dodelitev primera na seznamu ToDo, skupaj z njenim komentarjem."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit zavrne komentar, ki z @ omeni uporabnika, ki primera ne more odpreti."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5905,8 +5905,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Brisanje osebe</span><br>Brisanje osebe je drugače: osebo odstrani iz njene družine in od zakonca, odstrani odnose, ki jih imajo drugi z njo, in izbriše zgodovino njenega članstva, zato izpade iz poročila Spremembe članstva. Ko nekdo prosi, naj ga pozabimo, uporabite Odstrani osebne podatke, za dvojnik pa Združi."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Primeri naj ostanejo zasebni</span><br>Pišite dejstva, ne govoric, in samo to, kar vodje potrebujejo. Primer nima zgodovine sprememb, zato je izbrisana opomba ali izbrisan primer za vedno izgubljen. Primeri se ne prikažejo na časovnici osebe ali v iskanju. Če vodja poveže aplikacijo UI, lahko ta bere primere, ki jih lahko bere vodja.<br>V komentarju z @ omenjajte samo druge vodje, ker omemba pošlje komentar temu uporabniku, tudi po e-pošti. Datoteke, ki jih priložite primeru, morajo biti zasebne."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Primeri naj ostanejo zasebni</span><br>Pišite dejstva, ne govoric, in samo to, kar vodje potrebujejo. Primer nima zgodovine sprememb, zato je izbrisana opomba ali izbrisan primer za vedno izgubljen. Primeri se ne prikažejo na časovnici osebe ali v iskanju. Če vodja poveže aplikacijo UI, lahko ta bere primere, ki jih lahko bere vodja.<br>V komentarju z @ omenjajte samo druge vodje, ker omemba temu uporabniku pokaže komentar. E-poštno sporočilo o omembi ali dodelitvi navaja samo primer, ne osebe. Datoteke, ki jih priložite primeru, morajo biti zasebne."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7230,6 +7230,10 @@ msgstr "Molitev, ki jo je nekdo napisal ali izrekel, in za kaj je molil."
 #. Description of a DocType
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "Natisnjen bilten za eno srečanje: prepognjen list Letter z naslovnico, potekom bogoslužja in razdelki, ki so vklopljeni. Natisnite ga obojestransko, obračanje po kratkem robu, in ga prepognite na pol."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "Profil, ki ga dodate ročno, ostane le vodji, ki ni nikoli opravljal nobene od teh funkcij. Če se je njegova funkcija končala ali se še ni začela, Churchit profil spet odvzame, zato mu raje dodelite funkcijo."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
@@ -20051,6 +20055,9 @@ msgstr "Samo Voditelj sistema lahko poveže prijavo z osebo, ki opravlja funkcij
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "Samo Voditelj sistema lahko združi funkcijo s funkcijo {0}, ker {0} svojim nosilcem da profil vloge {1}."
 
+msgid "Only a System Manager can take your own login off a person."
+msgstr "Vašo lastno prijavo lahko z zapisa osebe odstrani samo Voditelj sistema."
+
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Predloge pri novih prošnjah ali njihove pregledovalce lahko spremeni samo Voditelj sistema ali Upravitelj vseh cerkva."
 
@@ -20219,8 +20226,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "Te opombe vidi samo ekipa, na strani Ekipa službe. Bilten jih nikoli ne natisne."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "V komentarjih tega primera je mogoče omeniti samo uporabnike, ki ga lahko odprejo. Odstranite {0}."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "V komentarjih tega zapisa je mogoče omeniti samo uporabnike, ki ga lahko odprejo. Odstranite: {0}."
 
 msgid "Only you and the pastoral care team."
 msgstr "Samo vi in ekipa za pastoralno skrb."
@@ -20530,6 +20537,10 @@ msgstr "Drugi načini darovanja"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "Drugi zapisi o tem misijonarju, na primer osebe, srečanja ali nabirke."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "Drugi zapisi navajajo osebo {0}, zato te osebe ni mogoče izbrisati."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22351,6 +22362,10 @@ msgstr "Posnetek"
 msgid "Records"
 msgstr "Zapisi"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "Zapisi vrste {0} so zaupni, zato jih spletni obrazec ne more prikazati ali ustvariti."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "Zabeleži člana osebja ali prostovoljca, ki je opravil obisk, in polni seznam spremljanja pastoralne skrbi."
@@ -22728,6 +22743,10 @@ msgstr "Poročilo"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "Poročila"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "Poročila o zapisih vrste {0} so zaupna, zato jih Churchit ne pošilja po e-pošti."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."
