@@ -753,7 +753,9 @@ before_tests = "churchit.tests.helpers.open_public_website"
 # ------------------------------
 
 # Connection counts on a form, a heatmap chart, the records with a tag and a record found by filters cover only
-# what the reader may see, and Data Import's Export Data writes an Access Log entry like Frappe's other exports.
+# what the reader may see, and Data Import's Export Data writes an Access Log entry like Frappe's other
+# exports. Frappe looks a method up here by the name that the caller gave, so each other name of a replaced
+# one needs a line too (test_hooks_hygiene).
 override_whitelisted_methods = {
 	# The payments app replaces Frappe's web form save with an older copy that ignores Web Form
 	# Request keys, skips the form's own checks and inserts whatever doctype the browser names.
@@ -764,6 +766,7 @@ override_whitelisted_methods = {
 	"payments.overrides.payment_webform.accept": "frappe.website.doctype.web_form.web_form.accept",
 	"frappe.client.get": "churchit.client.get",
 	"frappe.desk.notifications.get_open_count": "churchit.connections.get_open_count",
+	"frappe.tests.test_dashboard_connections.get_open_count": "churchit.connections.get_open_count",
 	"frappe.desk.doctype.tag.tag.get_tagged_docs": "churchit.annotations.get_tagged_docs",
 	"frappe.desk.doctype.dashboard_chart.dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",
 	"frappe.desk.doctype.dashboard_chart.test_dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",

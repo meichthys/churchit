@@ -5,7 +5,6 @@ from unittest.mock import patch
 
 import frappe
 from frappe.api.v1 import read_doc
-from frappe.client import get as client_get
 from frappe.core.doctype.data_import.importer import UPDATE
 from frappe.desk.form.load import getdoc
 from frappe.desk.search import search_link
@@ -24,6 +23,7 @@ from churchit.cit_people.merge import merge_people
 from churchit.cit_people.privacy import anonymize_person
 from churchit.cit_people.test_household import link_user, make_household, set_adult_age
 from churchit.cit_people.test_merge import email, phone
+from churchit.client import get as client_get
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,

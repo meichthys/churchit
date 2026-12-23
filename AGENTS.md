@@ -1258,6 +1258,11 @@ does not know.
   and the copy's own name, back at Frappe's. The last installed app wins, so
   `cit_setup/app_order.py` keeps Payments before Churchit. A test that calls Frappe's `accept`
   directly tests the real path only while that override holds.
+- **A replaced method keeps its other names.** Frappe looks a method up in
+  `override_whitelisted_methods` by the name that the caller gave, and a module that imports the
+  function offers it under a name of its own. Give each of these names a line too
+  (`tests/test_hooks_hygiene.py` fails on a missing one). A test module is such a module, so a test
+  imports Churchit's version and not Frappe's.
 - **Frappe finds a record by a filter before it checks the right to it**, in `frappe.client.get` and
   wherever it takes a name, so its answer tells whether a hidden record holds a value. The Payments app
   does the same on pages that a visitor can open. `churchit/client.py` finds the first with `get_list`,

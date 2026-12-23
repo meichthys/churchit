@@ -44,6 +44,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] A document method that writes, sends or reads beyond the document first checks the stored record (`self.reload()` or `load_from_db()`, then `self.check_permission(...)`).
 - [ ] `ignore_permissions=True` follows such a check, and never replaces it.
 - [ ] `allow_guest=True` is only for a public page. The function checks each argument and has a rate limit.
+- [ ] A new line in `override_whitelisted_methods` covers each name of the method that it replaces ([Frappe behaviours](../../../AGENTS.md#frappe-behaviours-worth-knowing), `test_hooks_hygiene`).
 - [ ] No whitelisted method that a script under `public/js` calls is renamed or removed. Browsers keep those scripts for 12 hours, so the old path works for one more release: a method that moves keeps its old path in `churchit/moved_methods.py` for that release (`test_moved_methods`).
 
 ## New doctype

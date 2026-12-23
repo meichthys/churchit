@@ -1,12 +1,17 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-"""Every doctype that hooks.py names exists.
+"""Every doctype that hooks.py names exists, and every method it replaces is replaced under each of its names.
 
 Frappe looks a hook up by the doctype at hand, so a hook keyed on a name that no doctype has never
 runs and raises no error: a permission hook stops applying, a document event stops firing, a desk
-script stops loading and a fixture stops exporting.
+script stops loading and a fixture stops exporting. It looks a replaced method up by the name that the caller
+gave, and each module that imports the method gives it another one.
 """
+
+import ast
+from collections.abc import Iterator
+from pathlib import Path
 
 import frappe
 from frappe.tests.utils import FrappeTestCase
@@ -90,6 +95,22 @@ def get_named_doctypes() -> set[tuple[str, str]]:
 	return named
 
 
+def get_other_names(app: str, methods: dict[str, str]) -> Iterator[tuple[str, str]]:
+	"""(name, method) for each module of *app* that imports one of *methods*."""
+	imports = {f"{method.split('.')[-2]} import" for method in methods}
+	root = Path(frappe.get_app_path(app))
+	for path in root.rglob("*.py"):
+		text = path.read_text(encoding="utf-8")
+		if not any(words in text for words in imports):
+			continue
+		module = ".".join((app, *path.relative_to(root).with_suffix("").parts))
+		for node in ast.parse(text).body:
+			for imported in node.names if isinstance(node, ast.ImportFrom) else ():
+				method = f"{node.module}.{imported.name}"
+				if method in methods:
+					yield f"{module}.{imported.asname or imported.name}", method
+
+
 class TestHooksHygiene(FrappeTestCase):
 	def test_every_doctype_that_a_hook_names_exists(self):
 		missing = sorted(
@@ -102,3 +123,19 @@ class TestHooksHygiene(FrappeTestCase):
 	def test_every_optional_doctype_is_named_by_a_hook(self):
 		named = {doctype for _hook, doctype in get_named_doctypes()}
 		self.assertEqual(sorted(set(OPTIONAL_DOCTYPES) - named), [])
+
+	def test_a_replaced_method_is_replaced_under_each_of_its_names(self):
+		"""A test of Churchit imports Churchit's version, or it adds a name for the one that is replaced."""
+		apps = frappe.get_installed_apps()
+		replaced = {
+			method: replacement
+			for method, replacement in hooks.override_whitelisted_methods.items()
+			if method != replacement and method.split(".")[0] in set(apps) - {"churchit"}
+		}
+		self.assertIn("frappe.client.get", replaced)
+		names = [name for app in apps for name in get_other_names(app, replaced)]
+		self.assertTrue(names)
+		self.assertEqual(
+			[name for name, method in names if frappe.override_whitelisted_method(name) != replaced[method]],
+			[],
+		)

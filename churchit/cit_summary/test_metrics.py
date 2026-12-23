@@ -4,12 +4,12 @@
 from unittest import mock
 
 import frappe
-from frappe.client import get as get_document
-from frappe.desk.doctype.dashboard_chart.dashboard_chart import get as get_chart
 from frappe.utils import add_days, get_first_day_of_week, getdate, today
 
 from churchit.cit_finances.doctype.cit_payment_type.cit_payment_type import create_non_cash_payment_type
 from churchit.cit_summary import metrics
+from churchit.cit_summary.chart_access import get_chart
+from churchit.client import get as get_document
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	assert_scoped,
