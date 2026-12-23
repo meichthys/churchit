@@ -13,6 +13,7 @@ from churchit.cit_payroll.doctype.cit_payroll_due_item.cit_payroll_due_item impo
 from churchit.cit_payroll.report.payroll_register.payroll_register import execute as get_register
 from churchit.cit_payroll.run_view import get_run_view
 from churchit.cit_payroll.slip_window import add_worker, get_new_run_values, get_pay_slip, set_check_numbers
+from churchit.setup.sample_data import _delete_submittable_docs
 from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user
 from churchit.tests.payroll_helpers import (
 	INCOME_TAX,
@@ -590,4 +591,18 @@ class TestCorrectionRun(PayRunTest):
 
 		correction.cancel()
 		january.cancel()
+		self.assertEqual(get_balance(self.employer), 0)
+
+	def test_delete_sample_data_takes_a_correction_before_the_run_that_it_puts_right(self):
+		anna = make_worker(self.employer, "_Test Anna")
+		for payday, run_types in (
+			("2026-01-30", ("Regular", "Correction")),
+			("2026-02-27", ("Correction", "Regular")),
+		):
+			for run_type in run_types:
+				pay(anna, payday, WAGES, run_type=run_type)
+
+		_delete_submittable_docs(RUN, {"employer": self.employer.name})
+
+		self.assertFalse(frappe.db.exists(RUN, {"employer": self.employer.name}))
 		self.assertEqual(get_balance(self.employer), 0)
