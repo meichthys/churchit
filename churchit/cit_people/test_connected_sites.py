@@ -82,6 +82,7 @@ from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site impo
 	make_connected_site,
 	make_member_link,
 )
+from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import CARD_WITHDRAWN, NEW
 from churchit.cit_people.doctype.cit_person.test_cit_person import ensure_outgoing_email_account
 from churchit.cit_people.membership import INACTIVE
 from churchit.cit_people.test_people_provider import make_contact
@@ -399,7 +400,6 @@ class TestSignature(ConnectedSitesTestCase):
 		)
 
 	def test_calls_signed_as_the_vector_pass_at_the_vectors_time(self):
-		frappe.db.delete(CARD, {"name": "CONN-00042"})
 		other = make_connected_site(host="_test-vector.example.com")
 		headers = {"X-Ibt-Time": VECTOR_TIME, "X-Ibt-Nonce": VECTOR_NONCE, "Accept": "application/json"}
 
@@ -418,7 +418,7 @@ class TestSignature(ConnectedSitesTestCase):
 			)
 
 		self.assertEqual(self.get_message(connection)["status"], WAITING)
-		self.assertEqual(self.get_message(withdrawal), {"withdrawn": True})
+		self.assertRefused(withdrawal, InvalidCall)  # its signature is right, and its body has no reference
 
 	def test_each_missing_header_is_refused(self):
 		for part in ("Site", "Time", "Nonce", "Signature"):
@@ -463,15 +463,16 @@ class TestSignature(ConnectedSitesTestCase):
 		self.assertRefused(self.send(path, method="GET", headers=headers), SignatureRefused)
 
 	def test_a_body_over_64_kb_or_not_a_json_object_is_refused(self):
-		too_big = b'{"names":["' + b"x" * MAX_BODY + b'"]}'
-		half_a_pair = rb'{"names":["\ud800"]}'
+		too_big = b'{"references":["' + b"x" * MAX_BODY + b'"]}'
+		half_a_pair = rb'{"references":["\ud800"]}'
 		for body in (too_big, b'["CONN-00042"]', b"not json", b"[" * 60000, half_a_pair):
 			self.assertRefused(self.call(self.site.name, "get_contact_statuses", body=body), InvalidCall)
 
 	def test_a_redis_outage_refuses_every_call(self):
 		"""The raw Redis set raises while Redis is down, so a nonce never passes unchecked. The Error Log
 		of the outage holds no key and no contact, also with the locals of developer_mode."""
-		card = people_provider.receive_contact(make_contact(new_reference()))["name"]
+		reference = new_reference()
+		card = people_provider.receive_contact(make_contact(reference))["name"]
 		frappe.db.set_value(CARD, card, "connected_site", self.site.name)
 		contact = make_contact(new_reference(), email="_test_connected_outage@example.com")
 		set_key = frappe.cache.set
@@ -486,11 +487,11 @@ class TestSignature(ConnectedSitesTestCase):
 			patch.dict(frappe.conf, {"developer_mode": 1}),
 			patch.object(frappe.cache, "set", side_effect=lose_the_nonce),
 		):
-			withdrawal = self.call(self.site.name, "withdraw_contact", {"name": card})
+			withdrawal = self.call(self.site.name, "withdraw_contact", {"reference": reference})
 			reply = self.call(self.site.name, "receive_contact", {"contact": contact})
 
 		self.assertEqual((withdrawal.status_code, reply.status_code), (500, 500))
-		self.assertTrue(frappe.db.exists(CARD, card))
+		self.assertEqual(frappe.db.get_value(CARD, card, "status"), NEW)
 		self.assertFalse(frappe.db.exists(CARD, {"reference": contact["reference"]}))
 
 		self.assertEqual(len(self.error_logs), 2)
@@ -1044,9 +1045,10 @@ class TestReceiveContact(ConnectedSitesTestCase):
 
 	def test_a_withdrawn_card_still_counts_toward_the_daily_cap(self):
 		frappe.db.set_value(SITE, self.site.name, "cards_per_day", 1)
-		name = self.get_message(self.receive())["name"]
-		self.get_message(self.call(self.site.name, "withdraw_contact", {"name": name}))
-		self.assertFalse(frappe.db.exists(CARD, name))
+		contact = make_contact(new_reference(), church=self.root)
+		name = self.get_message(self.receive(contact=contact))["name"]
+		self.get_message(self.call(self.site.name, "withdraw_contact", {"reference": contact["reference"]}))
+		self.assertEqual(frappe.db.get_value(CARD, name, "status"), CARD_WITHDRAWN)
 
 		self.assertRefused(self.receive(), DailyCapReached)
 
@@ -1123,79 +1125,91 @@ class TestStatusesAndWithdrawal(ConnectedSitesTestCase):
 		super().setUp()
 		self.site = make_connected_site(churches=(self.root,))
 		self.other_site = make_connected_site(host="_test-other-app.example.com", churches=(self.root,))
-		self.reference, self.other_reference = new_reference(), new_reference()
+		self.reference, self.other_reference, self.local_reference = (new_reference() for _ in range(3))
 		self.card = self.make_card(self.site, self.reference)
 		self.other_card = self.make_card(self.other_site, self.other_reference)
-		self.own_form_card = people_provider.receive_contact(make_contact(new_reference()))["name"]
+		# An app on this site sent it, so it names no connected site.
+		self.local_card = people_provider.receive_contact(make_contact(self.local_reference))["name"]
 
 	def make_card(self, site, reference: str) -> str:
 		name = people_provider.receive_contact(make_contact(reference, church=self.root))["name"]
 		frappe.db.set_value(CARD, name, "connected_site", site.name)
 		return name
 
-	def get_statuses(self, names: list[str]) -> dict:
-		return self.get_message(self.call(self.site.name, "get_contact_statuses", {"names": names}))[
-			"statuses"
-		]
+	def get_statuses(self, references: list[str]) -> dict:
+		body = {"references": references}
+		return self.get_message(self.call(self.site.name, "get_contact_statuses", body))["statuses"]
 
-	def test_the_app_sees_only_its_own_cards(self):
-		names = [self.card, self.other_card, self.own_form_card, "CONN-99999"]
-		self.assertEqual(self.get_statuses(names), {self.card: "waiting", **dict.fromkeys(names[1:], "gone")})
+	def withdraw(self, reference: str) -> Response:
+		return self.call(self.site.name, "withdraw_contact", {"reference": reference})
 
-		for body in ({"names": []}, {"names": ["x"] * 101}, {"names": "CONN-00001"}, {}):
+	def test_the_app_hears_only_of_its_own_contacts(self):
+		nobodys = new_reference()
+		others = [self.other_reference, self.local_reference, self.other_reference.upper()]
+
+		self.assertEqual(
+			self.get_statuses([self.reference, *others, nobodys]),
+			{self.reference: "waiting", nobodys: "unknown"},
+		)
+
+		for body in (
+			{"references": []},
+			{"references": [self.reference] * 101},
+			{"references": self.reference},
+			{"references": [self.card]},
+			{"names": [self.card]},
+			{},
+		):
 			self.assertRefused(self.call(self.site.name, "get_contact_statuses", body), InvalidCall)
 
-	def test_a_withdrawal_by_name_or_by_reference_takes_the_card_away(self):
-		second = self.make_card(self.site, new_reference())
-		self.assertEqual(
-			self.get_message(self.call(self.site.name, "withdraw_contact", {"name": self.card})),
-			{"withdrawn": True},
-		)
-		reference = frappe.db.get_value(CARD, second, "reference")
-		self.assertEqual(
-			self.get_message(self.call(self.site.name, "withdraw_contact", {"reference": reference})),
-			{"withdrawn": True},
-		)
+	def test_a_withdrawal_empties_the_card_also_when_it_comes_twice(self):
+		for _time in range(2):
+			self.assertEqual(self.get_message(self.withdraw(self.reference)), {"withdrawn": True})
 
-		self.assertFalse(frappe.db.exists(CARD, self.card))
-		self.assertFalse(frappe.db.exists(CARD, second))
-		self.assertEqual(self.get_statuses([self.card]), {self.card: "gone"})
+		self.assertEqual(
+			frappe.db.get_value(CARD, self.card, ["status", "first_name", "connected_site"]),
+			(CARD_WITHDRAWN, None, self.site.name),
+		)
+		self.assertEqual(self.get_statuses([self.reference]), {self.reference: "gone"})
+
+	def test_the_contact_of_a_withdrawn_card_makes_no_second_one(self):
+		self.get_message(self.withdraw(self.reference))
+		contact = make_contact(self.reference, church=self.root)
+
+		answer = self.get_message(self.call(self.site.name, "receive_contact", {"contact": contact}))
+
+		self.assertEqual(answer, {"doctype": CARD, "name": self.card})
+		self.assertEqual(self.get_statuses([self.reference]), {self.reference: "gone"})
 
 	def test_a_withdrawal_of_no_card_is_done_and_of_another_apps_card_is_refused(self):
-		self.assertEqual(
-			self.get_message(self.call(self.site.name, "withdraw_contact", {"reference": new_reference()})),
-			{"withdrawn": True},
-		)
-		for body in (
-			{"name": self.other_card},
-			{"reference": self.other_reference},
-			{"name": self.own_form_card},
-		):
-			self.assertRefused(self.call(self.site.name, "withdraw_contact", body), CardOfAnotherSite)
-		self.assertTrue(frappe.db.exists(CARD, self.other_card))
+		self.assertEqual(self.get_message(self.withdraw(new_reference())), {"withdrawn": True})
 
-	def test_an_app_that_was_never_approved_learns_nothing_about_a_card_name(self):
+		for reference in (self.other_reference, self.local_reference):
+			self.assertRefused(self.withdraw(reference), CardOfAnotherSite)
+		for card in (self.other_card, self.local_card):
+			self.assertEqual(frappe.db.get_value(CARD, card, "status"), NEW)
+
+	def test_an_app_that_was_never_approved_learns_nothing_about_a_reference(self):
 		"""Any guest can register a site and sign calls with its key."""
 		stranger = self.register()
-		for name in (self.card, self.own_form_card, "CONN-99999"):
-			response = self.call(stranger.site, "withdraw_contact", {"name": name}, key=stranger.key)
+		for reference in (self.reference, self.local_reference, new_reference()):
+			body = {"reference": reference}
+			response = self.call(stranger.site, "withdraw_contact", body, key=stranger.key)
 			self.assertRefused(response, SiteWaiting)
-		self.assertTrue(frappe.db.exists(CARD, self.card))
+		self.assertEqual(frappe.db.get_value(CARD, self.card, "status"), NEW)
 
-	def test_a_withdrawal_names_one_card_one_way(self):
-		for body in ({"name": self.card, "reference": self.reference}, {}, {"reference": "_test-not-a-uuid"}):
+	def test_a_withdrawal_without_a_reference_is_refused(self):
+		for body in ({"name": self.card}, {"reference": self.card}, {"reference": None}, {}):
 			self.assertRefused(self.call(self.site.name, "withdraw_contact", body), InvalidCall)
+		self.assertEqual(frappe.db.get_value(CARD, self.card, "status"), NEW)
 
 	def test_withdrawals_and_statuses_still_come_in_while_stopped_and_with_the_switch_off(self):
-		second = self.make_card(self.site, new_reference())
 		frappe.db.set_value(SITE, self.site.name, "status", STOPPED)
 		frappe.db.set_single_value(SETTINGS, "allow_connected_sites", 0)
 
-		self.assertEqual(self.get_statuses([self.card]), {self.card: "waiting"})
-		self.get_message(self.call(self.site.name, "withdraw_contact", {"reference": self.reference}))
-		self.get_message(self.call(self.site.name, "withdraw_contact", {"name": second}))
-		self.assertFalse(frappe.db.exists(CARD, self.card))
-		self.assertFalse(frappe.db.exists(CARD, second))
+		self.assertEqual(self.get_statuses([self.reference]), {self.reference: "waiting"})
+		self.get_message(self.withdraw(self.reference))
+		self.assertEqual(self.get_statuses([self.reference]), {self.reference: "gone"})
 
 
 class TestMembers(ConnectedSitesTestCase):

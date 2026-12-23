@@ -24,7 +24,10 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 from churchit.cit_foundations.church_access import set_user_church
 from churchit.cit_people import people_provider as provider
 from churchit.cit_people.derived import BIRTH
-from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import CONNECTION_CARD
+from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import (
+	CARD_WITHDRAWN,
+	CONNECTION_CARD,
+)
 from churchit.cit_people.followup import CLOSED, OPEN, add_card
 from churchit.cit_people.privacy import anonymize
 from churchit.tests.helpers import (
@@ -243,27 +246,33 @@ class TestHooks(PeopleProviderTestCase):
 
 
 class TestContactStatus(PeopleProviderTestCase):
-	def test_a_card_waits_then_is_done_then_gone_when_the_person_is_erased(self):
+	def test_a_contact_waits_then_is_done_then_gone_when_the_church_removes_the_persons_data(self):
 		card = self.receive("_test-provider-status", last_name="Status")
-		self.assertEqual(provider.get_contact_status(CARD, card.name), "waiting")
+		self.assertEqual(provider.get_contact_status("_test-provider-status"), "waiting")
 
 		card = self.process(card)
-		self.assertEqual(provider.get_contact_status(CARD, card.name), "done")
+		self.assertEqual(provider.get_contact_status("_test-provider-status"), "done")
 
 		anonymize(card.person)
-		self.assertEqual(provider.get_contact_status(CARD, card.name), "gone")
+		self.assertEqual(provider.get_contact_status("_test-provider-status"), "gone")
 
-	def test_a_deleted_card_is_gone(self):
-		card = self.receive("_test-provider-deleted")
-		frappe.delete_doc(CARD, card.name, ignore_permissions=True)
+	def test_a_contact_is_gone_when_the_person_is(self):
+		card = self.process(self.receive("_test-provider-no-person", last_name="NoPerson"))
+		frappe.db.delete("Cit Person", {"name": card.person})
 
-		self.assertEqual(provider.get_contact_status(CARD, card.name), "gone")
+		self.assertEqual(provider.get_contact_status("_test-provider-no-person"), "gone")
 
-	def test_another_doctype_is_refused(self):
-		with self.assertRaises(ValueError):
-			provider.get_contact_status("Cit Person", "anything")
-		with self.assertRaises(ValueError):
-			provider.withdraw_contact("Cit Person", "anything")
+	def test_a_reference_that_no_card_has_is_unknown(self):
+		"""The cards of the website's own form have no reference, so asking about none must not find one."""
+		deleted = self.receive("_test-provider-deleted")
+		frappe.delete_doc(CARD, deleted.name, ignore_permissions=True)
+		own = {"doctype": CARD, "first_name": "_Test Own", "last_name": "Form"}
+		card = frappe.get_doc(own).insert(ignore_permissions=True)
+
+		for reference in ("_test-provider-deleted", "_test-provider-nobodys", "", None):
+			self.assertEqual(provider.get_contact_status(reference), "unknown", reference)
+			provider.withdraw_contact(reference)
+		self.assertEqual(frappe.db.get_value(CARD, card.name, "first_name"), "_Test Own")
 
 
 class TestWithdrawContact(PeopleProviderTestCase):
@@ -272,6 +281,12 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		super().setUpClass()
 		cls.workflow = make_workflow("_Test Provider Welcome", [{"trigger": CONNECTION_CARD}])
 		cls.other_workflow = make_workflow("_Test Provider By Hand", [])
+
+	def withdraw(self, reference: str) -> None:
+		"""As a guest, who opens the link of the other app without a login."""
+		frappe.set_user("Guest")
+		provider.withdraw_contact(reference)
+		frappe.set_user("Administrator")
 
 	def test_withdrawing_stops_only_the_church_news_that_the_card_gave_and_closes_its_follow_up_once(self):
 		card = self.process(
@@ -287,9 +302,9 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		follow_up = frappe.db.get_value(FOLLOW_UP_CARD, {"source_name": card.name, "workflow": self.workflow})
 		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, follow_up, "status"), OPEN)
 
-		provider.withdraw_contact(CARD, card.name)
+		self.withdraw("_test-provider-withdraw")
 		rows = frappe.db.count("Cit Communication Consent", {"person": card.person})
-		provider.withdraw_contact(CARD, card.name)
+		self.withdraw("_test-provider-withdraw")
 
 		self.assertEqual(frappe.db.count("Cit Communication Consent", {"person": card.person}), rows)
 		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, follow_up, "status"), CLOSED)
@@ -315,7 +330,7 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		)
 		record([card.person], EMAIL, GIVEN, CHURCH_NEWS)
 
-		provider.withdraw_contact(CARD, card.name)
+		self.withdraw("_test-provider-no-news")
 
 		self.assertTrue(allowed(card.person, EMAIL, CHURCH_NEWS))
 
@@ -323,18 +338,52 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		card = self.process(self.receive("_test-provider-other", last_name="Other"))
 		by_hand = add_card(card.person, self.other_workflow, reason="_Test started by hand")
 
-		provider.withdraw_contact(CARD, card.name)
+		self.withdraw("_test-provider-other")
 
-		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, by_hand, "status"), OPEN)
+		self.assertEqual(
+			frappe.db.get_value(FOLLOW_UP_CARD, by_hand, ["status", "reason"]),
+			(OPEN, "_Test started by hand"),
+		)
 
-	def test_withdrawing_a_card_not_processed_yet_deletes_it(self):
+	def test_a_card_withdrawn_before_its_job_ran_is_empty_and_the_job_does_nothing(self):
 		card = self.receive("_test-provider-early", email="_test_provider_early@example.com")
 
-		provider.withdraw_contact(CARD, card.name)
-		provider.withdraw_contact(CARD, card.name)
+		self.withdraw("_test-provider-early")
+		card.process()  # the job read the card before the withdrawal
 
-		self.assertFalse(frappe.db.exists(CARD, card.name))
-		self.assertEqual(provider.get_contact_status(CARD, card.name), "gone")
+		self.assertEqual(
+			frappe.db.get_value(CARD, card.name, ["status", "first_name", "email", "person"]),
+			(CARD_WITHDRAWN, None, None, None),
+		)
+		self.assertFalse(frappe.db.exists("Cit Email Address", {"email_address": card.email}))
+		self.assertEqual(provider.get_contact_status("_test-provider-early"), "gone")
+
+	def test_a_contact_that_comes_again_after_its_withdrawal_fills_nothing_in(self):
+		contact = make_contact("_test-provider-again", message="_Test Please call me.")
+		first = provider.receive_contact(contact)
+		self.withdraw("_test-provider-again")
+		self.enqueue_doc.reset_mock()
+
+		self.assertEqual(provider.receive_contact(contact), first)
+
+		self.enqueue_doc.assert_not_called()
+		self.assertEqual(frappe.db.count(CARD, {"reference": "_test-provider-again"}), 1)
+		self.assertIsNone(frappe.db.get_value(CARD, first["name"], "message"))
+
+	def test_a_withdrawal_that_waited_for_the_cards_job_fails_and_changes_nothing(self):
+		"""Its transaction is older than what the job made, so it would leave the follow-up as it is."""
+		card = self.process(self.receive("_test-provider-stale", last_name="Stale"))
+		locked = provider.get_card("_test-provider-stale")
+		before_the_job = frappe._dict(locked, status="New", person=None)
+
+		with (
+			patch.object(provider, "get_card", side_effect=[locked, before_the_job]) as get_card,
+			self.assertRaises(frappe.DocumentLockedError),
+		):
+			provider.withdraw_contact("_test-provider-stale")
+
+		self.assertEqual(get_card.call_args_list[0], call("_test-provider-stale", for_update=True))
+		self.assertEqual(frappe.db.get_value(CARD, card.name, "status"), "Processed")
 
 
 class TestMemberLookups(PeopleProviderTestCase):

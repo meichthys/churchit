@@ -509,7 +509,7 @@ def receive_contact() -> dict:
 	if contact["church"] not in get_site_churches(site):
 		refuse(ChurchNotInConnection)
 
-	if not get_card(site.name, {"reference": contact["reference"]}):
+	if not get_card(site.name, contact["reference"]):
 		count_new_card(site)
 	return {"doctype": CARD, "name": make_card(site.name, contact)}
 
@@ -517,8 +517,8 @@ def receive_contact() -> dict:
 def count_new_card(site) -> None:
 	"""Count one more card toward the site's Cards a Day, or refuse it with DailyCapReached.
 
-	Redis also counts the cards that were withdrawn since, and those of a call that held the site's row
-	until now, which this transaction cannot see yet. The cards themselves count when the cache was cleared.
+	Redis also counts the cards of a call that held the site's row until now, which this transaction cannot
+	see yet. The cards themselves count when the cache was cleared.
 	"""
 	key = frappe.cache.make_key(f"ibt_cards:{site.name}:{today()}")
 	# church-scope: the cards of one connected site, which serves the churches its approver listed
@@ -618,9 +618,9 @@ CONTACT_RULES = {
 }
 
 
-def get_card(site_name: str, filters: dict, for_update: bool = False) -> str | None:
-	"""The card that *filters* find, when the site sent it; CardOfAnotherSite for a card that another app
-	or this church site's own form made."""
+def get_card(site_name: str, reference: str, for_update: bool = False) -> str | None:
+	"""The card of *reference*, when the site sent it; CardOfAnotherSite for a card that another app sent."""
+	filters = {"reference": reference}
 	card = frappe.db.get_value(CARD, filters, ["name", "connected_site"], as_dict=True, for_update=for_update)
 	if card and card.connected_site != site_name:
 		refuse(CardOfAnotherSite)
@@ -638,7 +638,7 @@ def make_card(site_name: str, contact: dict) -> str:
 		name = people_provider.receive_contact(contact)["name"]
 	except frappe.UniqueValidationError:
 		frappe.clear_messages()
-		name = get_card(site_name, {"reference": contact["reference"]}, for_update=True)
+		name = get_card(site_name, contact["reference"], for_update=True)
 	except frappe.ValidationError:
 		frappe.clear_messages()
 		name = None
@@ -652,18 +652,24 @@ def make_card(site_name: str, contact: dict) -> str:
 @frappe.whitelist(allow_guest=True, methods=["POST"])
 @rate_limit(limit=600, seconds=60 * 60)
 def get_contact_statuses() -> dict:
-	"""The statuses of up to 100 cards that the signed app sent, by card name. Reads only.
+	"""The statuses of up to 100 contacts that the signed app sent, by their reference. Reads only.
 
-	Returns {"statuses": {name: "waiting", "done" or "gone"}}. A card of another app is gone.
+	Returns {"statuses": {reference: "waiting", "done", "gone" or "unknown"}}. It leaves out a card that another
+	app sent.
 	"""
 	site, body = get_signed_site()
-	names = get_texts(body, "names", lambda name: is_text(name, NAME_LENGTH, 1))
-	# church-scope: the cards of one connected site, which serves the churches its approver listed
-	own = frappe.get_all(CARD, filters={"name": ("in", names), "connected_site": site.name}, pluck="name")
+	references = get_texts(body, "references", CONTACT_RULES["reference"])
+	# church-scope: which app sent these cards, whatever church each one is in
+	cards = frappe.get_all(
+		CARD, filters={"reference": ("in", references)}, fields=["reference", "connected_site"]
+	)
+	# The database finds a reference in any letter case.
+	others = {card.reference.lower() for card in cards if card.connected_site != site.name}
 	return {
 		"statuses": {
-			name: people_provider.get_contact_status(CARD, name) if name in own else people_provider.GONE
-			for name in names
+			reference: people_provider.get_contact_status(reference)
+			for reference in references
+			if reference.lower() not in others
 		}
 	}
 
@@ -671,30 +677,21 @@ def get_contact_statuses() -> dict:
 @frappe.whitelist(allow_guest=True, methods=["POST"])
 @rate_limit(limit=600, seconds=60 * 60)
 def withdraw_contact() -> dict:
-	"""Withdraw a card that the signed app sent, by its name or by the reference of its reply. Changes data.
+	"""Take back a contact that the signed app sent, by its reference. Changes data.
 
-	A card not processed yet is deleted; a processed one loses the Church News that it gave. It works while
-	stopped and with the switch off. Returns {"withdrawn": true}, also when there is no such card.
+	It works in every status of the card, while the app is stopped and with the switch off. Returns
+	{"withdrawn": true}, also when there is no such card.
 	"""
 	site, body = get_signed_site()
-	filters = get_card_filters(body)
+	reference = body.get("reference")
+	if not CONTACT_RULES["reference"](reference):
+		refuse(InvalidCall)
 	if not site.approved_on:
 		# It never sent a card, and the answer for another app's card would tell a stranger which exist.
 		refuse_status(site.status)
-	card = get_card(site.name, filters)
-	if card:
-		people_provider.withdraw_contact(CARD, card)
+	if get_card(site.name, reference, for_update=True):
+		people_provider.withdraw_contact(reference)
 	return {"withdrawn": True}
-
-
-def get_card_filters(body: dict) -> dict:
-	"""{"name"} or {"reference"} of a withdrawal: one of the two, never both."""
-	name, reference = body.get("name"), body.get("reference")
-	if name and not reference and is_text(name, NAME_LENGTH):
-		return {"name": name}
-	if reference and not name and CONTACT_RULES["reference"](reference):
-		return {"reference": reference}
-	refuse(InvalidCall)
 
 
 @frappe.whitelist(allow_guest=True, methods=["POST"])

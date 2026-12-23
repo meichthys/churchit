@@ -5,6 +5,7 @@ frappe.ui.form.on("Cit Connection Card", {
 	refresh(frm) {
 		show_card_photo(frm);
 		show_age_notice(frm);
+		lock_withdrawn_card(frm);
 	},
 	card_photo: show_card_photo,
 	under_adult_age: show_age_notice,
@@ -19,6 +20,18 @@ function show_age_notice(frm) {
 				)
 			: "",
 		"orange",
+	);
+}
+
+// An emptied card has no name to show, and the server refuses to save it (refuse_filling_in_again).
+function lock_withdrawn_card(frm) {
+	if (frm.doc.status !== "Withdrawn") return;
+	frm.disable_form();
+	frm.set_intro(
+		__(
+			"This card is empty, because the person withdrew their request or their personal data was removed.",
+		),
+		"blue",
 	);
 }
 

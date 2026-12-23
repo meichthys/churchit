@@ -27,9 +27,12 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 )
 from churchit.cit_foundations.doctype.cit_church.cit_church import church_contact_details
 from churchit.cit_people.derived import get_age
-from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import NEW, PROCESSED
-from churchit.cit_people.followup import CARD as FOLLOW_UP_CARD
-from churchit.cit_people.followup import OPEN, close_quietly
+from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import (
+	CARD_WITHDRAWN,
+	NEW,
+	PROCESSED,
+)
+from churchit.cit_people.privacy import empty_card
 
 TITLE = "Churchit"
 INTERFACE = 1
@@ -38,6 +41,7 @@ CARD = "Cit Connection Card"
 WAITING = "waiting"
 DONE = "done"
 GONE = "gone"
+UNKNOWN = "unknown"
 ADULT = "adult"
 MINOR = "minor"
 # What the person asked for, by the code a contact gives in "wants", as the reply showed it.
@@ -59,7 +63,7 @@ def receive_contact(contact: dict) -> dict:
 	"""
 	if not contact.get("reference"):
 		frappe.throw(_("The contact has no reference."))
-	card = frappe.db.get_value(CARD, {"reference": contact["reference"]}, ["name", "status"], as_dict=True)
+	card = get_card(contact["reference"])
 	if not card:
 		card = frappe.get_doc(get_card_values(contact)).insert(ignore_permissions=True)
 	elif card.status == NEW:
@@ -129,32 +133,42 @@ def get_site_time(value: str | None):
 	return moment
 
 
-def get_contact_status(doctype: str, name: str) -> str:
-	"""The card's state: "waiting", then "done" once processed; "gone" when it or its person was removed."""
-	check_doctype(doctype)
-	card = frappe.db.get_value(CARD, name, ["status", "person"], as_dict=True)
-	if card and card.status == NEW:
-		return WAITING
-	if card and card.status == PROCESSED and card.person and frappe.db.exists("Cit Person", card.person):
-		return DONE
-	return GONE
+def get_card(reference: str, for_update: bool = False) -> frappe._dict | None:
+	"""The card of a contact. No reference finds none: the cards of the website's own form have none either."""
+	if not reference:
+		return None
+	fields = ["name", "status", "person", "church"]
+	return frappe.db.get_value(CARD, {"reference": reference}, fields, as_dict=True, for_update=for_update)
 
 
-def withdraw_contact(doctype: str, name: str) -> None:
-	"""Withdraw what the card gave and close its follow-up. Delete a card not processed yet."""
-	check_doctype(doctype)
-	card = frappe.db.get_value(
-		CARD, name, ["name", "status", "person", "email", "phone"], as_dict=True, for_update=True
-	)
+def get_contact_status(reference: str) -> str:
+	"""Where a contact is: "waiting" until its card is processed, "done" while the person it made is there, "gone"
+	when the church removed it on purpose, and "unknown" when no card has the reference."""
+	card = get_card(reference)
 	if not card:
-		return
+		return UNKNOWN
 	if card.status == NEW:
-		# No person yet: processing would add one, and the person asked for no contact.
-		frappe.delete_doc(CARD, name, ignore_permissions=True, delete_permanently=True)
+		return WAITING
+	is_done = card.status == PROCESSED and card.person and frappe.db.exists("Cit Person", card.person)
+	return DONE if is_done else GONE
+
+
+def withdraw_contact(reference: str) -> None:
+	"""Take a contact back, in every status: withdraw the Church News that it gave, and empty its card with all
+	that was made from it.
+
+	A second call does nothing, and nor does one with a reference that no card has.
+	"""
+	card = get_card(reference, for_update=True)
+	if not card or card.status == CARD_WITHDRAWN:
 		return
+	if card != get_card(reference):
+		# The card's job ended while this call waited for the row. This transaction is older, so it does not see
+		# the person and the follow-up that the job made. The other app calls again.
+		raise frappe.DocumentLockedError
 	if card.person and frappe.db.exists("Cit Person", card.person):
 		withdraw_consent(card)
-	close_follow_up(name)
+	empty_card(card.name, _("Closed when the person withdrew their reply."))
 
 
 def withdraw_consent(card: frappe._dict) -> None:
@@ -163,21 +177,6 @@ def withdraw_consent(card: frappe._dict) -> None:
 	for channel in frappe.get_doc(CARD, card.name).get_consent_channels(card.person):
 		if latest_statuses([card.person], channel, CHURCH_NEWS).get(card.person) != WITHDRAWN:
 			record([card.person], channel, WITHDRAWN, CHURCH_NEWS, UNSUBSCRIBE_LINK, notes=notes)
-
-
-def close_follow_up(card: str) -> None:
-	"""Close, with no Card Closed actions, each open Follow-up Card that the Connection Card *card* started."""
-	# church-scope: the follow-up of one card, whichever church holds it
-	for name in frappe.get_all(
-		FOLLOW_UP_CARD, filters={"source_type": CARD, "source_name": card, "status": OPEN}, pluck="name"
-	):
-		close_quietly(name, _("Closed when the person withdrew their reply."))
-
-
-def check_doctype(doctype: str) -> None:
-	"""Refuse a record that receive_contact did not return: Churchit makes only Connection Cards."""
-	if doctype != CARD:
-		raise ValueError(f"The people provider knows only {CARD}, not {doctype}")
 
 
 def get_adult_age() -> int:

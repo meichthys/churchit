@@ -63,6 +63,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] A doctype that needs setting up has an onboarding step and a form tour, listed in the module onboarding ([Onboarding steps and form tours](../../../AGENTS.md#onboarding-steps-and-form-tours), `test_onboarding_hygiene`).
 - [ ] The list and form follow [Desk lists and forms](../../../AGENTS.md#desk-lists-and-forms).
 - [ ] Sample records for the doctype have a delete step in `delete_sample_data` (`test_sample_data`).
+- [ ] A doctype that can name a Connection Card or a Follow-up Card loses its rows when the card is emptied, or `STAYS` says why they stay ([Connection Cards](../../../AGENTS.md#connection-cards), `test_privacy_cards`).
 - [ ] A lookup that every church shares (no `church` field) is in `church_access.GLOBAL_LOOKUPS` ([Settings a church can differ on](../../../AGENTS.md#settings-a-church-can-differ-on), `test_church_permissions`).
 - [ ] A per-church table on a shared Single is listed in the controller's `church_access.refuse_changing_shared_settings` call, its `church` Link has `ignore_user_permissions: 1`, and the form sets a `set_query` on it ([Settings a church can differ on](../../../AGENTS.md#settings-a-church-can-differ-on)).
 

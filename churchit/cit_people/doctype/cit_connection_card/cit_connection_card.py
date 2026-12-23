@@ -38,6 +38,8 @@ from churchit.contacts import EMAIL_DOCTYPE, PHONE_DOCTYPE, format_phone_number,
 NEW = "New"
 PROCESSED = "Processed"
 SPAM = "Spam"
+# An emptied card (`privacy.empty_card`). WITHDRAWN is the status of a consent.
+CARD_WITHDRAWN = "Withdrawn"
 # The Follow-up Trigger a card starts workflows on, and the Person source of the people it adds.
 CONNECTION_CARD = "Connection Card"
 
@@ -50,6 +52,7 @@ class CitConnectionCard(Document):
 		self.phone = format_phone_number(self.phone)
 		self.keep_only_a_published_church()
 		self.refuse_changing_connected_site()
+		self.refuse_filling_in_again()
 		if self.is_new():
 			self.refuse_future_birth_dates()
 			self.refuse_a_future_consent()
@@ -80,6 +83,15 @@ class CitConnectionCard(Document):
 		"""The site named here can withdraw the card, so only `connected_sites` sets it, in the database."""
 		if (self.connected_site or None) != (self.get_value_before_save("connected_site") or None):
 			frappe.throw(_("From Connected Site cannot be changed."), frappe.PermissionError)
+
+	def refuse_filling_in_again(self):
+		"""Refuse to save an emptied card: what the person took back must not come back."""
+		if self.get_value_before_save("status") == CARD_WITHDRAWN:
+			frappe.throw(
+				_(
+					"This card is empty, because the person withdrew their request or their personal data was removed."
+				)
+			)
 
 	def refuse_future_birth_dates(self):
 		"""Refuse a household birth date in the future when the card is sent.

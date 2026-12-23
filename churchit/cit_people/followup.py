@@ -447,4 +447,6 @@ def close_quietly(card: str, outcome: str) -> None:
 	doc.status = CLOSED
 	doc.outcome = outcome
 	doc.flags.closed_quietly = True
+	# The card can be blank by then (`privacy.empty_card`), also in a field that the church made mandatory.
+	doc.flags.ignore_mandatory = True
 	doc.save(ignore_permissions=True)

@@ -23,6 +23,7 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 )
 from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site import make_connected_site
 from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import (
+	CARD_WITHDRAWN,
 	CONNECTION_CARD,
 	NEW,
 	PROCESSED,
@@ -31,7 +32,7 @@ from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import 
 from churchit.cit_people.doctype.cit_people_settings.cit_people_settings import SHARE_DEFAULTS
 from churchit.cit_people.matching import is_paired
 from churchit.cit_people.membership import VISITOR
-from churchit.cit_people.privacy import anonymize
+from churchit.cit_people.privacy import anonymize, empty_card
 from churchit.cit_people.test_accounts import share_in_the_directory_by_default
 from churchit.cit_people.test_household import born
 from churchit.connections import get_open_count
@@ -234,10 +235,30 @@ class TestConnectionCardProcessing(ConnectionCardTestCase):
 		card.process()
 		self.assertEqual(frappe.db.count("Cit Person", {"last_name": "Once", "first_name": "_Test Card"}), 1)
 
-	def test_anonymizing_the_person_deletes_their_cards(self):
-		card = self.processed(self.make_card(last_name="Forgotten"))
-		anonymize(card.person)
-		self.assertFalse(frappe.db.exists("Cit Connection Card", card.name))
+	def test_anonymizing_the_person_deletes_their_cards_and_empties_one_that_another_app_sent(self):
+		"""The other app asks for its card by the reference, and hears that the church removed it."""
+		same = {"last_name": "Forgotten", "email": "_test_card_forgotten@example.com"}
+		own = self.processed(self.make_card(**same))
+		sent = self.processed(self.make_card(**same, reference="_test-card-forgotten"))
+		self.assertEqual(own.person, sent.person)
+
+		anonymize(own.person)
+
+		self.assertFalse(frappe.db.exists("Cit Connection Card", own.name))
+		fields = ["status", "reference", "first_name", "full_name", "email", "person"]
+		self.assertEqual(
+			frappe.db.get_value("Cit Connection Card", sent.name, fields),
+			(CARD_WITHDRAWN, "_test-card-forgotten", None, None, None, None),
+		)
+
+	def test_nobody_fills_an_emptied_card_in_again(self):
+		card = self.make_card(reference="_test-card-emptied")
+		empty_card(card.name, "_Test Taken back")
+
+		card.reload()
+		card.first_name = "_Test Card"
+		with self.assertRaisesRegex(frappe.ValidationError, "This card is empty"):
+			card.save()
 
 
 class TestConnectionCardFollowUp(ConnectionCardTestCase):
