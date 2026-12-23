@@ -434,6 +434,7 @@ has_permission = {
 	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.has_minutes_permission",
 	"Number Card": "churchit.cit_summary.card_access.has_card_permission",
 	"Cit Discipline Case": "churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.has_case_permission",
+	"Tag Link": "churchit.annotations.has_tag_permission",
 }
 
 # A portal member lists only their own Person, a Note Category limits who reads its
@@ -441,8 +442,9 @@ has_permission = {
 # lists only the files of their own groups and the pledges and sign-ups that name them
 # or that they made, and a user lists only their own push subscriptions. Church Staff list only
 # Published minutes, a user who reads only their own prayer or care requests gets no card that
-# counts every request, a leader lists no discipline case about themselves, and only an approver lists
-# the members linked to connected sites. Church scoping never uses this.
+# counts every request, a leader lists no discipline case about themselves, nobody lists a comment, a file,
+# a message or a tag on a record that they can't read, and only an approver lists the members linked to
+# connected sites. Church scoping never uses this.
 permission_query_conditions = {
 	"Cit Person": "churchit.cit_people.member_access.person_query_conditions",
 	"Cit Family": "churchit.cit_people.member_access.family_query_conditions",
@@ -459,6 +461,10 @@ permission_query_conditions = {
 	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.minutes_query_conditions",
 	"Number Card": "churchit.cit_summary.card_access.card_query_conditions",
 	"Cit Discipline Case": "churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.case_query_conditions",
+	"Comment": "churchit.annotations.annotation_query_conditions",
+	"Communication": "churchit.annotations.annotation_query_conditions",
+	"File": "churchit.annotations.file_query_conditions",
+	"Tag Link": "churchit.annotations.tag_query_conditions",
 }
 
 # A person's notes, visits, care requests, life events, transfers and connection cards show on their
@@ -746,8 +752,8 @@ before_tests = "churchit.tests.helpers.open_public_website"
 # Overriding Methods
 # ------------------------------
 
-# Connection counts on a form, a heatmap chart and a record found by filters cover only what the reader may see,
-# and Data Import's Export Data writes an Access Log entry like Frappe's other exports.
+# Connection counts on a form, a heatmap chart, the records with a tag and a record found by filters cover only
+# what the reader may see, and Data Import's Export Data writes an Access Log entry like Frappe's other exports.
 override_whitelisted_methods = {
 	# The payments app replaces Frappe's web form save with an older copy that ignores Web Form
 	# Request keys, skips the form's own checks and inserts whatever doctype the browser names.
@@ -758,6 +764,7 @@ override_whitelisted_methods = {
 	"payments.overrides.payment_webform.accept": "frappe.website.doctype.web_form.web_form.accept",
 	"frappe.client.get": "churchit.client.get",
 	"frappe.desk.notifications.get_open_count": "churchit.connections.get_open_count",
+	"frappe.desk.doctype.tag.tag.get_tagged_docs": "churchit.annotations.get_tagged_docs",
 	"frappe.desk.doctype.dashboard_chart.dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",
 	"frappe.desk.doctype.dashboard_chart.test_dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",
 	"frappe.core.doctype.data_import.data_import.download_template": "churchit.exports.download_template",

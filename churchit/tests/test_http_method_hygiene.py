@@ -105,6 +105,9 @@ CORE_SCRIPT_POSTS = {
 	"churchit.client.get": (
 		"overrides frappe.client.get, which scripts of Frappe and of other programs call with GET or with POST"
 	),
+	"churchit.annotations.get_tagged_docs": (
+		"overrides frappe.desk.doctype.tag.tag.get_tagged_docs, which other programs call with GET or with POST"
+	),
 	"churchit.cit_website.pages.get_list_data": (
 		"overrides frappe.www.list.get_list_data, which Frappe's web form list script calls with POST"
 	),

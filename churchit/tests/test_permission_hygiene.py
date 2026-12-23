@@ -45,6 +45,9 @@ NOTE = "Cit Person Note"
 # Doctypes that carry one of the two permission hooks on purpose, and why the other is not needed.
 ONE_SIDED_PERMISSION_HOOKS: dict[str, str] = {
 	"*": "refuses only a record that was sent with a filter as its name, which no list holds",
+	"Comment": "Frappe's own hook opens a comment only for who may read its record",
+	"Communication": "Frappe's own hook opens a message only for who may read its record",
+	"File": "Frappe's own hook opens a private file only for who may read its record",
 	"Flow Session": (
 		"refuses only starting or continuing a chat while AI is off; who lists and reads past chats "
 		"stays Flow's own rule"

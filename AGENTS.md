@@ -1266,6 +1266,9 @@ does not know.
   `before_request`). Only the address of the desk may hold one, because the browser writes the filters of
   a list there. When a new method of theirs takes a name in an argument of another name, add it to
   the tuples there. A method of any other app, such as ERPNext, is not covered.
+- **Frappe lists a comment, a file, a message or a tag for everyone who may read that kind of record at
+  all**, with its text, although it opens the first three only for who may read the record itself.
+  `churchit/annotations.py` lists each only for who may.
 - **Kanban v2 keeps only the new column from a card move**, and ignores its own realtime update for
   that card. A doctype whose save changes other card fields reloads the board in its
   `<doctype>_kanban.js` `onAfterCardMove`, as `cit_follow_up_card_kanban.js` does.
