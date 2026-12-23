@@ -13,7 +13,7 @@ Elder Brown hears that Tom, a member, has left his family. He meets Tom alone an
 
 The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a **Pastor**, **Elder** or **Deacon** position in the **Positions** table of their [Person](person.md), their login gets the profile. When the position ends, the login loses the profile. This also gives the desk to a leader who is only a member, and it opens on the Discipline Case list.
 
-Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position.
+Only a System Manager can give one of these positions to a person who has a login, let them hold it for longer, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position.
 
 To give the profile to another position, such as Bishop, a System Manager sets the **Role Profile** of that position type to Church Discipline. To give it to one more leader, a System Manager adds **Church Discipline** to the **Role Profiles** of the leader's **User**. If a leader holds one of these positions, end the position to take the profile away.
 

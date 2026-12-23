@@ -3074,8 +3074,8 @@ wizard's first user) gets the profile's roles, not the profile, because Frappe d
 the profiles when a user gets a first profile, and keeps the roles of a user left with none.
 
 Only a System Manager changes a User's roles, so only a System Manager gives a login such a position.
-`refuse_giving_a_role_profile` (Person validate) refuses a save that starts one for a person with a
-login. `refuse_linking_a_holder` refuses a login for a holder: a link, Invite to Portal and a merge with
+`refuse_giving_a_role_profile` (Person validate) refuses a save that starts or lengthens one for a person
+with a login. `refuse_linking_a_holder` refuses a login for a holder: a link, Invite to Portal and a merge with
 a person who has a login. A sign-in does not link a Website User to a holder (`accounts.find_or_add_person`),
 because the office can change the person's email address first. A merge of Position Types moves the
 holders in SQL, past these checks, so `CitPositionType.before_rename` lets only a System Manager merge
