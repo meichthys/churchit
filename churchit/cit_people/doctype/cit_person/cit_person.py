@@ -16,6 +16,7 @@ from churchit.cit_ministries.attendance import COUNTED_TYPES
 from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_team_assignment import (
 	can_send_email,
 )
+from churchit.cit_ministries.member_ministry_team import stop_links_after_merge
 from churchit.cit_people import events, followup, household, matching, membership, summaries, weddings
 from churchit.cit_people.date_rules import refuse_impossible_dates
 from churchit.cit_people.derived import (
@@ -435,6 +436,7 @@ class CitPerson(Document):
 		if removed.team_calendar_key and not self.team_calendar_key:
 			# Through the database, so no Version shows the key to every reader of the person.
 			frappe.db.set_value("Cit Person", self.name, "team_calendar_key", removed.team_calendar_key)
+		stop_links_after_merge(self.name)
 		matching.resolve_merged(self.name)
 		followup.close_repeated_cards(self.name)
 		summaries.refresh([self.name])

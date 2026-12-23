@@ -20,6 +20,8 @@ from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_t
 	can_send_email,
 	send_team_email,
 )
+from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
+from churchit.cit_people.message_readers import get_protected_children, get_restricted_people
 from churchit.ics import calendar_response, make_calendar, make_event
 
 # A calendar app drops an event the feed stops listing, so the feed keeps recent ones.
@@ -251,6 +253,10 @@ def get_candidates(assignment, for_update: bool = False) -> list[frappe._dict]:
 		for row in assignment.position_doc.people
 		if row.person not in asked and availability.is_available(row.person, start, end, assignment.position)
 	]
+	# An accepted request tells the person who asked where the child serves.
+	for child in get_protected_children(free):
+		if assignment.person in get_restricted_people([child]):
+			free.remove(child)
 	# church-scope: the roster of the one position the member serves on
 	names = dict(
 		frappe.get_all(
@@ -329,7 +335,7 @@ def ask_for_replacement_by_key(key: str, replacement: str) -> None:
 def get_team_calendar(key: str) -> Response:
 	"""The calendar feed a member's calendar link points at, for any calendar app that holds the link. Reads only."""
 	person = key and frappe.db.get_value("Cit Person", {"team_calendar_key": key})
-	if not person:
+	if not person or get_protected_children([person]):
 		frappe.throw(
 			_("This calendar link is not valid. Make a new one on the Ministry Team page."),
 			frappe.PermissionError,
@@ -344,9 +350,61 @@ def make_own_calendar_key() -> None:
 	person = session_person()
 	if not person:
 		frappe.throw(_("Your account is not linked to a member record."), frappe.PermissionError)
+	# The restricted person may use the child's login, and the link would outlast it. The refusal gives no reason.
+	if get_protected_children([person]):
+		frappe.throw(_("Not permitted"), frappe.PermissionError)
 	frappe.db.set_value(
 		"Cit Person", person, "team_calendar_key", frappe.generate_hash(length=32), update_modified=False
 	)
+
+
+def on_pickup_restriction(doc, method=None) -> None:
+	"""on_update on Pickup Restriction: one that starts, or that names someone else, stops the child's links."""
+
+	def names(restriction):
+		return restriction.child, restriction.restricted_person or restriction.restricted_name
+
+	before = doc.get_doc_before_save()
+	if doc.is_active and not (before and before.is_active and names(before) == names(doc)):
+		stop_sent_links(doc.child)
+
+
+def stop_links_after_merge(person: str) -> None:
+	"""Stop the links of *person*, and of each child whose Pickup Restriction names them since the merge."""
+	# church-scope: the children of the restrictions that name this one person
+	children = frappe.get_all("Cit Pickup Restriction", filters={"restricted_person": person}, pluck="child")
+	for child in {person, *children}:
+		stop_sent_links(child)
+
+
+def stop_sent_links(child: str) -> None:
+	"""While a Pickup Restriction on *child* is active, stop the links sent before it that work with no login.
+
+	The restricted person may have them, and they tell where the child serves. The daily job asks and reminds
+	again with the new answer links, which go to whoever gets the child's messages (`message_readers`).
+	"""
+	if not get_restrictions([child]):
+		return
+
+	# Each write changes `modified`, so a form that was open before cannot save an old key back.
+	if frappe.db.get_value("Cit Person", child, "team_calendar_key"):
+		frappe.db.set_value("Cit Person", child, "team_calendar_key", None)
+
+	status = {row.name: row.status for row in get_own_assignments(child) if not row.has_started}
+	# church-scope: the child's own assignments, past ones too, because an event can move to a later day
+	assignments = frappe.get_all("Cit Ministry Team Assignment", filters={"person": child}, pluck="name")
+	for name in assignments:
+		values = {"response_key": frappe.generate_hash(length=32)}
+		if name in status:
+			values["reminded_on"] = None
+		if status.get(name) == PENDING:
+			values["requested_on"] = None
+		frappe.db.set_value("Cit Ministry Team Assignment", name, values)
+
+	# An emailed print has a web link of its own, which Frappe keeps open for 30 days.
+	# church-scope: the child's own sign-ups
+	sign_ups = frappe.get_all("Cit Event Sign-Up", filters={"person": child}, pluck="name")
+	frappe.db.delete("Document Share Key", {"reference_docname": ("in", [child, *assignments, *sign_ups])})
 
 
 @frappe.whitelist(methods=["POST"])

@@ -2405,6 +2405,14 @@ member and for a save from the member app.
 `CitPerson.team_calendar_key` is at permlevel 4 (System Manager only). Code reads and writes it with
 `frappe.db`; do not read it through a document a user sees.
 
+A Pickup Restriction that starts, or names someone else, stops the links about its child that work with no
+login: `member_ministry_team.stop_sent_links` clears `team_calendar_key`, gives each assignment a new
+`response_key`, deletes the Document Share Keys of emailed prints, and lets the daily job ask and remind
+again, which reaches the Adults who get the child's messages. A merge calls it too, for the child and for
+the person a restriction names (`stop_links_after_merge`). While the child is protected, the calendar feed
+answers as for a wrong key and `make_own_calendar_key` refuses. A new link that works with no login and
+tells where someone will be has to stop there as well.
+
 A person leads a group when their Group Member row has a Group Role with `is_leader` (Leads the
 Group). Ask only `cit_people/group_leaders.py`: `get_leaders`, `is_group_leader`,
 `get_led_groups` and `require_leader`, which returns the session's Person or raises PermissionError
