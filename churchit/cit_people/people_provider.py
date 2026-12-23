@@ -5,7 +5,8 @@
 
 Another app hands Churchit a person who asked the church to contact them, and asks about its own
 members, without knowing Churchit's doctypes. Only server code calls these functions, so none is
-whitelisted. Their names and signatures are a contract: a change that breaks it takes a new INTERFACE.
+whitelisted. Their names, arguments and answers are the contract in contracts/README.md of the IBTools
+repository ibit: a change that an older app cannot follow gets a new function name beside the old one.
 """
 
 import re
@@ -47,9 +48,6 @@ from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import 
 )
 from churchit.cit_people.doctype.cit_person.cit_person import get_display_name
 from churchit.cit_people.privacy import empty_card
-
-TITLE = "Churchit"
-INTERFACE = 1
 
 CARD = "Cit Connection Card"
 WAITING = "waiting"

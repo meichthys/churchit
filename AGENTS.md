@@ -1082,16 +1082,20 @@ to the user (not installed, or Raven's own permission check refuses). Do not add
 Document Notification to a Churchit doctype. Raven does not follow church scoping, so the manual
 gives Raven access by hand.
 
+Connections with the other IBTools apps follow `contracts/README.md` in the IBTools repository `ibit`.
+This app gives: people, palette. It asks for: nothing. The pages Connection Cards and Connected Sites in
+the manual say what moves.
+
 Other IBTools apps on the site, such as EvangelizeIT, find Churchit only through `ibt_*` hooks in
 `hooks.py`, and Churchit never checks one of them by its app name. Churchit declares two:
 `ibt_people_provider` names `cit_people/people_provider.py`, through which another app hands over
 a person who asked the church to contact them (a Connection Card that keeps the app's `reference`)
 and asks about its members, and `ibt_palette_style` names `cit_website.palette.get_palette_style`.
-Only server code calls the provider, so nothing in it is whitelisted. Its names and signatures are
-a contract that another repository depends on: change one only with a new `INTERFACE`, and keep
-`cit_people/test_people_provider.py` passing. The member app finds the other apps a member may
-open on Frappe's Apps screen (`add_to_apps_screen`, through `portal.nav.get_other_apps`), never by
-name.
+Only server code calls the provider, so nothing in it is whitelisted. Other repositories depend on its
+names, arguments and answers. A change that an older app cannot follow gets a new function name beside
+the old one, and `cit_people/test_people_provider.py` keeps passing. The member app finds the other apps
+a member may open on Frappe's Apps screen (`add_to_apps_screen`, through `portal.nav.get_other_apps`),
+never by name.
 
 The other app, on this site or on another website, shows a guest only the churches whose `is_public` is
 true (`publish`). The provider's `get_contact_line` is for a public page too, so it answers for no other
