@@ -528,7 +528,15 @@ class TestEveryTable(CardPrivacyTestCase):
 			if texts := {field for field, value in row.items() if WORD in str(value)}:
 				left[way] |= texts
 		self.assertEqual(left.pop("Cit Follow-up Action Run.card"), {"action", "key", "step"})
-		self.assertEqual(set(left), set().union(*STAYS.values()))
+		listed = set().union(*STAYS.values())
+		self.assertEqual(
+			sorted(left.keys() - listed),
+			[],
+			"These fields name the card in a row that keeps its text, maybe in a table that a newer Frappe added. "
+			"Let `privacy.empty_card` delete such rows, most of them with a line in COPIES, or list the field in "
+			"STAYS with the reason",
+		)
+		self.assertEqual(sorted(listed - left.keys()), [], "STAYS lists fields that name no such row now")
 
 	def test_each_thing_that_staff_add_in_that_moment_is_found_alone(self):
 		card, follow_up = self.receive_and_process()
