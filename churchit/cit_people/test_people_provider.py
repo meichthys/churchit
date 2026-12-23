@@ -24,7 +24,7 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 )
 from churchit.cit_foundations.church_access import set_user_church
 from churchit.cit_people import people_provider as provider
-from churchit.cit_people.derived import BIRTH
+from churchit.cit_people.derived import BIRTH, CHILD
 from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import (
 	CARD_KEEPER_ROLES,
 	CARD_WITHDRAWN,
@@ -555,11 +555,14 @@ class TestMemberLookups(PeopleProviderTestCase):
 			self.assertEqual(provider.get_age_status(adult), "adult")
 			self.assertEqual(provider.get_age_status(minor), "minor")
 
-	def test_the_age_is_unknown_without_a_birth_date_or_a_person(self):
-		self.make_member("_test_provider_no_birth@example.com")
-		ensure_user("_test_provider_no_person@example.com", "_Test Provider")
-
+	def test_without_a_birth_date_only_a_child_has_a_known_age(self):
+		"""Of a login without a Person, the church knows nothing."""
+		person = self.make_member("_test_provider_no_birth@example.com")
 		self.assertIsNone(provider.get_age_status("_test_provider_no_birth@example.com"))
+		frappe.db.set_value("Cit Person", person, "life_stage", CHILD)
+		self.assertEqual(provider.get_age_status("_test_provider_no_birth@example.com"), "minor")
+
+		ensure_user("_test_provider_no_person@example.com", "_Test Provider")
 		self.assertIsNone(provider.get_age_status("_test_provider_no_person@example.com"))
 
 	def test_send_push_says_whether_a_browser_took_it(self):

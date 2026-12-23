@@ -38,7 +38,7 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 	CHURCH_NEWS,
 )
 from churchit.cit_foundations.doctype.cit_church.cit_church import church_contact_details
-from churchit.cit_people.derived import get_age
+from churchit.cit_people.derived import is_minor
 from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import (
 	CARD_WITHDRAWN,
 	NEW,
@@ -315,14 +315,9 @@ def get_adult_age() -> int:
 
 
 def get_age_status(user: str) -> str | None:
-	"""The user's age from the birth date on their Person: "adult", "minor", or None when it is not known."""
-	person = frappe.db.get_value(
-		"Cit Person", {"user": user}, ["birth_date", "is_deceased", "deceased_date"], as_dict=True
-	)
-	age = get_age(person.birth_date, person.is_deceased, person.deceased_date) if person else None
-	if age is None:
-		return None
-	return ADULT if age >= get_adult_age() else MINOR
+	"""What the church knows of the user's age: "adult", "minor", or None when it cannot tell (`is_minor`)."""
+	person = frappe.db.get_value("Cit Person", {"user": user})
+	return {True: MINOR, False: ADULT}.get(is_minor(person)) if person else None
 
 
 def get_member_church(user: str) -> str | None:

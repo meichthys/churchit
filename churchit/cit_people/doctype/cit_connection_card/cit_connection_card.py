@@ -22,7 +22,7 @@ from churchit.cit_communications.doctype.cit_communication_consent.cit_communica
 from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
 	CHURCH_NEWS,
 )
-from churchit.cit_people.derived import BIRTH, CHILD
+from churchit.cit_people.derived import BIRTH, is_minor
 from churchit.cit_people.doctype.cit_connection_card_photo.cit_connection_card_photo import PHOTO
 from churchit.cit_people.doctype.cit_marital_status.cit_marital_status import MARRIED
 from churchit.cit_people.doctype.cit_person.cit_person import get_display_name
@@ -128,11 +128,10 @@ class CitConnectionCard(Document):
 			return
 
 		person = self.find_or_add_person()
-		is_child = frappe.db.get_value("Cit Person", person, "life_stage") == CHILD
 		self.db_set(
 			{
 				"person": person,
-				"under_adult_age": cint(self.under_adult_age or is_child),
+				"under_adult_age": cint(self.under_adult_age or is_minor(person)),
 				"status": PROCESSED,
 				"processed_on": now_datetime(),
 			}

@@ -3107,9 +3107,10 @@ otherwise. `under_adult_age` puts a notice on the card's form and at the start o
 reason (`describe_request`). It recommends talking with a parent or guardian first and never requires
 it, so keep it blue. The guest sets it with the web form's gray box ("Under 18?"),
 `people_provider.receive_contact` when the other app says that `is_adult` is false, and `process` when the
-card's person has the Life Stage Child. The Adult Age in People Settings is the only number: other apps
-get it from `people_provider.get_adult_age` or `connected_sites.get_connection`, so write no age of your
-own in code.
+church itself knows the card's person as a minor. `derived.is_minor` is that rule, also for
+`people_provider.get_age_status`: a known age counts alone, and without one, somebody with the Life Stage
+Child is a minor. The Adult Age in People Settings is the only number: other apps get it from
+`people_provider.get_adult_age` or `connected_sites.get_connection`, so write no age of your own in code.
 
 The other app knows its card only by the `reference`, on this site and from another website.
 `people_provider.get_contact_status` answers `waiting` for a New card, `done` for a processed one whose

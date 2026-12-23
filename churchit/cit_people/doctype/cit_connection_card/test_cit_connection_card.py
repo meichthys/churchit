@@ -21,6 +21,7 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 	CHURCH_NEWS,
 	create_communication_purposes,
 )
+from churchit.cit_people.derived import CHILD
 from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site import make_connected_site
 from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import (
 	CARD_WITHDRAWN,
@@ -341,17 +342,17 @@ class TestConnectionCardFollowUp(ConnectionCardTestCase):
 		self.assertNotIn("last name", reason)
 
 	def test_the_follow_up_of_someone_under_the_adult_age_starts_with_the_notice(self):
+		"""The church knows a person as younger by the birth date, or by the Life Stage Child without one."""
 		frappe.db.set_single_value("Cit People Settings", "adult_age", 16)
-		child = make_person(
-			"_Test Card",
-			"Child",
-			emails=[{"email_address": "_test_card_child@example.com"}],
-			life_events=[born(12)],
-		)
+		people = {}
+		for key, life_events in (("known", [born(12)]), ("child", []), ("grown", [born(20)])):
+			emails = [{"email_address": f"_test_card_{key}@example.com"}]
+			people[key] = make_person("_Test Card", key, emails=emails, life_events=life_events).name
+		frappe.db.set_value("Cit Person", {"name": ("in", list(people.values()))}, "life_stage", CHILD)
 		cards = {
 			"ticked": self.make_card(last_name="Ticked", under_adult_age=1),
-			"known": self.make_card(last_name="Child", email="_test_card_child@example.com"),
-			"adult": self.make_card(last_name="Grown Up"),
+			"new": self.make_card(last_name="New"),
+			**{key: self.make_card(last_name=key, email=f"_test_card_{key}@example.com") for key in people},
 		}
 
 		notices = {}
@@ -362,9 +363,12 @@ class TestConnectionCardFollowUp(ConnectionCardTestCase):
 			)
 			is_first = (reason or "").startswith("This person is under the adult age of 16.")
 			notices[key] = (card.under_adult_age, is_first)
+			self.assertEqual(card.person, people.get(key, card.person))
 
-		self.assertEqual(self.processed(cards["known"]).person, child.name)
-		self.assertEqual(notices, {"ticked": (1, True), "known": (1, True), "adult": (0, False)})
+		noticed, plain = (1, True), (0, False)
+		self.assertEqual(
+			notices, {"ticked": noticed, "new": plain, "known": noticed, "child": noticed, "grown": plain}
+		)
 
 	def test_the_web_form_still_needs_a_last_name(self):
 		with self.assertRaises(frappe.ValidationError):
