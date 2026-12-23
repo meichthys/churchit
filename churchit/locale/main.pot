@@ -8365,6 +8365,11 @@ msgid "A card starts automatically when one of these happens to a person. They h
 msgstr ""
 
 #. Description of a DocType
+#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:5
+msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
+msgstr ""
+
+#. Description of a DocType
 #: churchit/cit_people/doctype/cit_life_event_type/cit_life_event_type.json:6
 msgid "A category for Life Event (Birth, Death, Baptism, Wedding, etc.)"
 msgstr ""
@@ -39860,11 +39865,6 @@ msgstr ""
 #. Title of a step in the Form Tour 'Event Sign-Up'
 #: churchit/cit_ministries/form_tour/event_sign_up/event_sign_up.json
 msgid "What They Are Bringing"
-msgstr ""
-
-#. Description of a DocType
-#: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:5
-msgid "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up."
 msgstr ""
 
 #. Description of a DocType
