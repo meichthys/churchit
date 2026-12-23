@@ -172,6 +172,19 @@ class TestPageParents(RollbackEachTest):
 		frappe.set_user(self.volunteer)
 		self.assertIn("John Pageley", page_parents(self.check_in), "a restriction that ended pages the Adult")
 
+	def test_an_adult_a_typed_restricted_name_matches_is_not_paged(self):
+		frappe.get_doc(
+			{
+				"doctype": "Cit Pickup Restriction",
+				"child": self.son,
+				"restricted_name": "john pageley",
+				"description": "_Test Call the office",
+			}
+		).insert()
+		frappe.set_user(self.volunteer)
+
+		self.assertEqual(page_parents(self.check_in), ["Jane Pageley"])
+
 	def test_a_second_page_within_two_minutes_is_refused(self):
 		frappe.set_user(self.volunteer)
 		page_parents(self.check_in)

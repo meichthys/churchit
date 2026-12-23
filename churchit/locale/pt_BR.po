@@ -6378,8 +6378,8 @@ msgstr "Um boletim é a folha impressa de um culto. Escolha o encontro dele e qu
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "Um arquivo CSV com as colunas book, chapter, verse e text, um versículo por linha, ou um arquivo complete.simple.json da Free Use Bible API. Anexe-o como arquivo privado: um texto importado só é mostrado para usuários que entraram no sistema."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "Um arquivo CSV com as colunas book, chapter, verse e text, um versículo por linha, ou um arquivo complete.json da Free Use Bible API. Anexe-o como arquivo privado: um texto importado só é mostrado para usuários que entraram no sistema."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "Um arquivo de texto CSV precisa das colunas book, chapter, verse e text."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "O Churchit começa com tipos de encontro como Culto de domingo de manhã, Reunião de oração, Ceia do Senhor, Batismo e Reunião de grupo. Você pode adicionar outros em <b>Tipos de encontro</b> na pasta Configuração."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "O Churchit aceita um Cartão de conexão de uma pessoa de qualquer idade. Se a pessoa estiver abaixo da <b>Idade adulta</b> em <b>Configurações de pessoas</b> (18 no início), o cartão mostra um aviso laranja, e sua ficha de acompanhamento também começa com um, para que quem faz o acompanhamento fale primeiro com um dos pais ou com o responsável."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "O Churchit aceita um Cartão de conexão de uma pessoa de qualquer idade. Se a pessoa estiver abaixo da <b>Idade adulta</b> em <b>Configurações de pessoas</b> (18 no início), o cartão mostra um aviso, e sua ficha de acompanhamento também começa com um. É uma boa ideia falar primeiro com um dos pais ou com o responsável."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "O Churchit desligou o acesso da IA (MCP) neste site"
@@ -18316,6 +18316,10 @@ msgstr "Mensagem: {0}"
 msgid "Messages"
 msgstr "Mensagens"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Enquanto qualquer restrição sobre a criança estiver ativa, as mensagens para a criança não vão para o e-mail nem para o telefone da própria criança. As confirmações de inscrição, os pedidos para servir, os recibos e os E-mails da igreja vão para os Adultos da família, mas nunca para a pessoa com restrição, nem para um e-mail ou número de telefone que essa pessoa também use. Se não restar nenhum Adulto assim, ninguém as recebe. Uma criança que já atingiu a Idade adulta em Configurações de pessoas continua recebendo as próprias mensagens."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "As mensagens enviadas pela página de Contato vão para este endereço. Use uma caixa de correio que alguém leia, como um endereço do escritório, e não o de uma só pessoa."
@@ -19095,6 +19099,10 @@ msgstr "Nenhum endereço de e-mail para {0}."
 msgid "No email address on file"
 msgstr "Nenhum endereço de e-mail cadastrado"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Nenhum e-mail é enviado para {0}, então o pedido aparece somente no portal dessa pessoa."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "Nenhum e-mail sai enquanto o site não tiver uma Conta de e-mail de saída. Uma pessoa sem endereço de e-mail e sem consentimento para mensagens de texto nunca recebe o pedido, então confira o aviso ao salvar. Mude o texto nos modelos de e-mail Ministry Team Request, Ministry Team Reminder, Ministry Team Decline e Ministry Team Replacement."
@@ -19638,6 +19646,10 @@ msgstr "O assistente de configuração de um novo site tem uma etapa <b>Mission�
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "Em uma página (Formulário web), em papel ou dizendo a alguém. Em branco, é Formulário web."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "No celular, você também pode puxar uma página de cima para baixo para recarregá-la."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "Adiado"
 msgid "Snoozed Until"
 msgstr "Adiada até"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Por isso, verifique se a família tem os Adultos certos, cada um com seu próprio e-mail ou telefone. Um nome digitado só impede que um Adulto receba as mensagens quando é exatamente o nome dele no Churchit, então escolha a <b>Pessoa com restrição</b> se ela tiver um registro."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "Então lance as contribuições, confira-as e só submeta quando os totais estiverem certos."
@@ -27680,12 +27696,12 @@ msgstr "Esta pessoa já fez o check-out, então o check-in dela não pode ser de
 msgid "This person is also on row {0}."
 msgstr "Esta pessoa também está na linha {0}."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Esta pessoa está abaixo da Idade adulta em Configurações de pessoas. Fale com um dos pais ou com o responsável antes que alguém entre em contato com ela."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Esta pessoa está abaixo da Idade adulta em Configurações de pessoas. É uma boa ideia falar primeiro com um dos pais ou com o responsável."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Esta pessoa está abaixo da idade adulta de {0} anos. Fale com um dos pais ou com o responsável antes de entrar em contato com ela."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Esta pessoa está abaixo da idade adulta de {0} anos. É uma boa ideia falar primeiro com um dos pais ou com o responsável."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "Quando uma inscrição paga é cancelada ou recusada, ou perde a vaga, a
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "Quando uma pessoa paga em dinheiro ou com cheque, abra a inscrição e clique em <b>Ações</b> e depois em <b>Registrar pagamento offline</b>, e coloque o dinheiro na coleta da semana. Se um pagamento chegar depois do fim da reserva da vaga, ou se uma inscrição paga for cancelada ou recusada, a situação do pagamento passa a ser <b>Reembolso pendente</b> e Finanças da igreja recebe um alerta."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "Quando uma restrição começa, os links que a criança recebeu antes deixam de funcionar: o link do calendário da página Servir e os links para responder aos pedidos para servir. O Churchit então pergunta de novo aos Adultos sobre cada pedido sem resposta, com um link novo. A criança não pode criar um novo link do calendário enquanto uma restrição estiver ativa."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "Quando um sermão tem um Esboço, a página do sermão mostra o esboço como <b>Anotações do sermão</b> no lugar das notas. A página Sermões e a página inicial então não mostram notas desse sermão, porque as notas contêm as respostas. Cada palavra entre colchetes vira uma caixa vazia. Abaixo do esboço há uma caixa <b>Minhas notas</b>. O que um ouvinte digita fica no próprio navegador dele, e o Churchit não o recebe. <b>Imprimir</b> imprime somente as anotações, e <b>Copiar</b> copia o esboço preenchido e as anotações."
@@ -31554,10 +31574,6 @@ msgstr "{0} não tem cartão nesta Verificação de contato."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} não tem login no Desk, então este pedido não está na lista de tarefas dessa pessoa e ela não foi avisada. Avise-a você mesmo."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} não tem endereço de e-mail, então o pedido aparece somente no portal dessa pessoa."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

@@ -6378,8 +6378,8 @@ msgstr "Seurakuntatiedote on tulostettu arkki yhtä jumalanpalvelusta varten. Va
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "CSV-tiedosto, jossa on sarakkeet book, chapter, verse ja text, yksi jae riviä kohti, tai Free Use Bible API:n complete.simple.json-tiedosto. Liitä se yksityisenä tiedostona: tuotu teksti näkyy vain kirjautuneille käyttäjille."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "CSV-tiedosto, jossa on sarakkeet book, chapter, verse ja text, yksi jae riviä kohti, tai Free Use Bible API:n complete.json-tiedosto. Liitä se yksityisenä tiedostona: tuotu teksti näkyy vain kirjautuneille käyttäjille."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "CSV-tekstitiedostossa tarvitaan sarakkeet book, chapter, verse ja text."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchitissa on aluksi tilaisuuden tyyppejä, kuten Sunnuntaiaamun jumalanpalvelus, Rukouskokous, Ehtoollinen, Kaste ja Ryhmän kokous. Voit lisätä lisää kohdassa <b>Tilaisuuden tyypit</b> Asetukset-kansiossa."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit ottaa Yhteydenottokortin vastaan kaikenikäisiltä. Jos henkilö on alle <b>Henkilöiden asetusten</b> <b>Aikuisuuden ikärajan</b> (aluksi 18), kortti näyttää oranssin huomautuksen, ja myös sen seurantakortti alkaa huomautuksella, jotta yhteyttä ottava henkilö puhuu ensin vanhemman tai huoltajan kanssa."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit ottaa Yhteydenottokortin vastaan kaikenikäisiltä. Jos henkilö on alle <b>Henkilöiden asetusten</b> <b>Aikuisuuden ikärajan</b> (aluksi 18), kortti näyttää huomautuksen, ja myös sen seurantakortti alkaa huomautuksella. On hyvä ajatus puhua ensin vanhemman tai huoltajan kanssa."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit otti tekoälyn käytön (MCP) pois käytöstä tällä sivustolla"
@@ -18316,6 +18316,10 @@ msgstr "Viesti: {0}"
 msgid "Messages"
 msgstr "Viestit"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Kun mikä tahansa lasta koskeva kielto on aktiivinen, lapselle tarkoitetut viestit eivät mene lapsen omaan sähköpostiin tai puhelimeen. Ilmoittautumisvahvistukset, palvelupyynnöt, kuitit ja Seurakunnan sähköpostit menevät sen sijaan kotitalouden Aikuisille, mutta eivät koskaan rajoitetulle henkilölle eivätkä sähköpostiin tai puhelinnumeroon, jota myös hän käyttää. Jos tällaista Aikuista ei ole, kukaan ei saa niitä. Lapsi, joka on saavuttanut Henkilöiden asetusten Aikuisuuden ikärajan, saa edelleen omat viestinsä."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Yhteydenottosivulta lähetetyt viestit menevät tähän osoitteeseen. Käytä postilaatikkoa, jota joku lukee, esimerkiksi toimiston osoitetta, älä yksittäisen henkilön osoitetta."
@@ -19095,6 +19099,10 @@ msgstr "Ei sähköpostiosoitetta kohteelle {0}."
 msgid "No email address on file"
 msgstr "Sähköpostiosoitetta ei ole tiedoissa"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Henkilölle {0} ei lähde sähköpostia, joten pyyntö näkyy vain hänen portaalissaan."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "Sähköpostia ei lähde, ennen kuin sivustolla on lähtevä Sähköpostitili. Henkilöltä, jolla ei ole sähköpostiosoitetta eikä tekstiviestisuostumusta, ei koskaan kysytä, joten tarkista varoitus tallentaessasi. Muuta sanamuotoja sähköpostin mallipohjissa Palvelutiimin pyyntö, Palvelutiimin muistutus, Palvelutiimin kieltäytyminen ja Palvelutiimin korvaaja."
@@ -19638,6 +19646,10 @@ msgstr "Uuden sivuston asennusavustajassa on <b>Tukemanne lähetystyöntekijät<
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "Sivulla (Verkkolomake), paperilla tai kertomalla jollekulle. Tyhjä tarkoittaa Verkkolomake."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "Puhelimessa voit myös vetää sivua ylhäältä alaspäin, jolloin se latautuu uudelleen."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "Lykätty"
 msgid "Snoozed Until"
 msgstr "Lykätty päivään"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Tarkista siis, että kotitalouteen on merkitty oikeat Aikuiset ja että jokaisella on oma sähköposti tai puhelin. Kirjoitettu nimi estää viestit Aikuiselle vain, kun se on täsmälleen hänen nimensä Churchitissa, joten valitse <b>Rajoitettu henkilö</b>, jos hänellä on tietue."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "Kirjaa siis lahjat, tarkista ne ja vahvista vasta, kun summat ovat oikein."
@@ -27680,12 +27696,12 @@ msgstr "Tämän henkilön lähtö on kirjattu, joten hänen saapumiskirjaustaan 
 msgid "This person is also on row {0}."
 msgstr "Tämä henkilö on myös rivillä {0}."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Tämä henkilö on alle Henkilöiden asetusten Aikuisuuden ikärajan. Puhu vanhemman tai huoltajan kanssa, ennen kuin kukaan ottaa häneen yhteyttä."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Tämä henkilö on alle Henkilöiden asetusten Aikuisuuden ikärajan. On hyvä ajatus puhua ensin vanhemman tai huoltajan kanssa."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Tämä henkilö on alle aikuisuuden ikärajan ({0} vuotta). Puhu vanhemman tai huoltajan kanssa, ennen kuin otat häneen yhteyttä."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Tämä henkilö on alle aikuisuuden ikärajan ({0} vuotta). On hyvä ajatus puhua ensin vanhemman tai huoltajan kanssa."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "Kun maksettu ilmoittautuminen perutaan tai siitä kieltäydytään tai s
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "Kun henkilö maksaa käteisellä tai šekillä, avaa ilmoittautuminen ja napsauta <b>Toiminnot</b> ja sitten <b>Kirjaa offline-maksu</b> ja laita raha viikon kolehtiin. Jos maksu saapuu varauksen päätyttyä tai maksettu ilmoittautuminen perutaan tai siitä kieltäydytään, maksun tilaksi tulee <b>Hyvitys maksamatta</b> ja Seurakunnan talous saa hälytyksen."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "Kun kielto alkaa, lapsen aiemmin saamat linkit lakkaavat toimimasta: Palvelu-sivun kalenterilinkki ja linkit, joilla vastataan palvelupyyntöihin. Churchit kysyy sitten Aikuisilta uudelleen jokaisesta pyynnöstä, johon ei ole vastattu, uudella linkillä. Lapsi ei voi tehdä uutta kalenterilinkkiä, kun kielto on aktiivinen."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "Kun saarnalla on Moniste, saarnan sivu näyttää monisteen muistiinpanojen tilalla otsikolla <b>Saarnamuistiinpanot</b>. Saarnat-sivu ja etusivu eivät silloin näytä saarnan muistiinpanoja, koska muistiinpanot sisältävät vastaukset. Jokainen hakasulkeissa oleva sana muuttuu tyhjäksi kentäksi. Jäsennyksen alla on <b>Omat muistiinpanot</b> -kenttä. Mitä kuulija kirjoittaa, pysyy hänen omassa selaimessaan, eikä Churchit saa sitä. <b>Tulosta</b> tulostaa vain muistiinpanot, ja <b>Kopioi</b> kopioi täytetyn jäsennyksen ja muistiinpanot."
@@ -31554,10 +31574,6 @@ msgstr "Henkilöllä {0} ei ole korttia tässä Yhteystietojen tarkistuksessa."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "Henkilöllä {0} ei ole työpöydän tunnusta, joten tämä pyyntö ei ole hänen ToDo-listallaan eikä hänelle kerrottu siitä. Kerro hänelle itse."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "Henkilöllä {0} ei ole sähköpostiosoitetta, joten pyyntö näkyy vain hänen portaalissaan."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

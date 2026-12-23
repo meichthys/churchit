@@ -14,6 +14,7 @@ from churchit.cit_communications.doctype.cit_communication_consent.cit_communica
 from churchit.cit_communications.doctype.cit_email.cit_email import CHOSEN_PEOPLE
 from churchit.cit_people.household import ADULT, members
 from churchit.cit_people.membership import INACTIVE
+from churchit.cit_people.message_readers import get_household_members, get_message_readers
 from churchit.contacts import get_primary_emails
 
 
@@ -21,13 +22,30 @@ from churchit.contacts import get_primary_emails
 def get_people_emails(people: str | list[str]) -> frappe._dict:
 	"""The primary emails of *people*, each once, and the names of those with none or who refuse email. Reads only.
 
-	The caller needs the Email permission on each person.
+	The caller needs the Email permission on each person. The Adults who get a child's messages stand in for a
+	child with an active Pickup Restriction (`message_readers.get_message_readers`).
 	"""
 	people = get_permitted("Cit Person", people, "email")
-	allowed, refused = split_by_email_consent(people)
-	result = get_email_list("Cit Person", allowed, get_primary_emails("Cit Person", allowed))
-	result.refused = refused
-	return result
+	chosen = set(people)
+	readers = {
+		person: [reader for reader in found if reader in chosen or may_email(reader)]
+		for person, found in get_message_readers(people, EMAIL).items()
+	}
+	allowed = allowed_people([reader for found in readers.values() for reader in found], EMAIL)
+	# Named by the person picked, so that nobody learns who stands in for them.
+	refused = [person for person in people if readers[person] and not allowed.intersection(readers[person])]
+	primary_emails = get_primary_emails("Cit Person", list(allowed))
+	emails = {
+		person: [primary_emails[reader] for reader in found if reader in primary_emails]
+		for person, found in readers.items()
+	}
+	without_email = [person for person in people if not emails[person] and person not in refused]
+	titles = get_titles("Cit Person", refused + without_email)
+	return frappe._dict(
+		emails=list(dict.fromkeys(email for person in people for email in emails[person])),
+		without_email=[titles[person] for person in without_email],
+		refused=[titles[person] for person in refused],
+	)
 
 
 @frappe.whitelist(methods=["GET", "POST"])
@@ -72,7 +90,8 @@ def get_household_adult_emails(people: str | list[str]) -> frappe._dict:
 	"""The emails of the Adults in *people*'s households, each address once. Reads only.
 
 	Also names the Adults with no email or who refuse email, and those of *people* whose household
-	has no Adult on file.
+	has no Adult on file. A Pickup Restriction on one of *people* leaves some Adults out
+	(`message_readers.get_household_members`).
 	"""
 	people = get_permitted("Cit Person", people, "email")
 	# church-scope: only the people named, each checked above
@@ -82,8 +101,8 @@ def get_household_adult_emails(people: str | list[str]) -> frappe._dict:
 		)
 	)
 	adults_of = {
-		family: [adult for adult in members(family, [ADULT]) if may_email(adult)]
-		for family in set(filter(None, families.values()))
+		family: [adult for adult in adults if may_email(adult)]
+		for family, adults in get_household_members(people, [ADULT], EMAIL).items()
 	}
 	adults = list(dict.fromkeys(adult for found in adults_of.values() for adult in found))
 	allowed, refused = split_by_email_consent(adults)

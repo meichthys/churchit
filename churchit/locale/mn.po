@@ -6378,8 +6378,8 @@ msgstr "Мэдээллийн хуудас бол нэг мөргөлд зори�
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "book, chapter, verse, text багана бүхий CSV файл (нэг мөрөнд нэг шүлэг), эсвэл Free Use Bible API-ийн complete.simple.json файл. Үүнийг хувийн файлаар хавсаргана уу: импортолсон бичвэрийг зөвхөн нэвтэрсэн хэрэглэгчдэд харуулна."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "book, chapter, verse, text багана бүхий CSV файл (нэг мөрөнд нэг шүлэг), эсвэл Free Use Bible API-ийн complete.json файл. Үүнийг хувийн файлаар хавсаргана уу: импортолсон бичвэрийг зөвхөн нэвтэрсэн хэрэглэгчдэд харуулна."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "CSV бичвэрийн файлд book, chapter, verse, text багана хэрэгтэй."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit Ням гарагийн өглөөний мөргөл, Залбирлын цуглаан, Эзэний зоог, Баптисм болон Бүлгийн хурал гэх мэт цуглааны төрлүүдтэй эхэлнэ. Та Тохиргоо хавтсын <b>Цуглааны төрлүүд</b> хэсэгт илүү нэмж болно."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit ямар ч насны хүний Танилцах картыг хүлээн авна. Хэрэв тухайн хүн <b>Хүмүүсийн тохиргоо</b> дахь <b>Насанд хүрэгчийн нас</b>-аас (эхэндээ 18) доош бол карт улбар шар мэдэгдэл харуулж, эргэн холбогдох карт нь мөн мэдэгдлээр эхэлнэ. Ингэснээр эргэн холбогдох хүн эхлээд эцэг эх эсвэл асран хамгаалагчтай нь ярина."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit ямар ч насны хүний Танилцах картыг хүлээн авна. Хэрэв тухайн хүн <b>Хүмүүсийн тохиргоо</b> дахь <b>Насанд хүрэгчийн нас</b>-аас (эхэндээ 18) доош бол карт мэдэгдэл харуулж, эргэн холбогдох карт нь мөн мэдэгдлээр эхэлнэ. Эхлээд эцэг эх эсвэл асран хамгаалагчтай нь ярьвал сайн."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit энэ сайтад ХОУ хандалтыг (MCP) унтраасан"
@@ -18316,6 +18316,10 @@ msgstr "Мессеж: {0}"
 msgid "Messages"
 msgstr "Мессежүүд"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Хүүхдэд хамаарах аль нэг хязгаарлалт идэвхтэй байх хугацаанд хүүхдэд зориулсан мессеж хүүхдийн өөрийн имэйл эсвэл утас руу очихгүй. Бүртгэлийн баталгаажуулалт, үйлчлэлийн хүсэлт, баримт болон Чуулганы имэйлүүд оронд нь өрхийн Насанд хүрэгчдэд очих боловч хязгаарлагдсан хүнд, эсвэл тэр хүний бас ашигладаг имэйл, утасны дугаарт хэзээ ч очихгүй. Ийм Насанд хүрэгч үлдээгүй бол хэн ч авахгүй. Хүмүүсийн тохиргоон дахь Насанд хүрэгчийн насанд хүрсэн хүүхэд өөрийн мессежээ авсаар байна."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Холбоо барих хуудаснаас илгээсэн мессеж энэ хаяг руу очно. Нэг хүний хаяг биш, оффисын хаяг гэх мэт хэн нэгэн уншдаг хайрцгийг ашиглана уу."
@@ -19095,6 +19099,10 @@ msgstr "{0}-д имэйл хаяг алга."
 msgid "No email address on file"
 msgstr "Имэйл хаяг бүртгэлд алга"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0}-д имэйл илгээгдэхгүй тул хүсэлт зөвхөн түүний порталд харагдана."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "Сайтад гарах Имэйл данс байх хүртэл ямар ч имэйл явахгүй. Имэйл хаяггүй, текстийн зөвшөөрөлгүй хүнээс хэзээ ч асуухгүй тул хадгалахдаа анхааруулгыг шалгана уу. Үгийг Имэйлийн загвар Ministry Team Request, Ministry Team Reminder, Ministry Team Decline болон Ministry Team Replacement-д өөрчилнө үү."
@@ -19638,6 +19646,10 @@ msgstr "Шинэ сайтын тохиргооны шидтэн <b>Таны дэ
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "Хуудсан дээр (Вэб маягт), цаасан дээр, эсвэл хэн нэгэнд хэлж. Хоосон бол Вэб маягт."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "Утсан дээр та мөн хуудсыг дээрээс нь доош татаж дахин ачаалж болно."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "Хойшлуулсан"
 msgid "Snoozed Until"
 msgstr "Хойшлуулсан огноо"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Тиймээс өрхөд зөв Насанд хүрэгчид бүртгэгдсэн, тус бүр өөрийн имэйл эсвэл утастай эсэхийг шалгана уу. Бичсэн нэр нь Churchit дахь нэртэй нь яг таарч байвал л мессежийг тухайн Насанд хүрэгчид хүргэхгүй тул бүртгэлтэй бол <b>Хязгаарлагдсан хүн</b>-ийг сонгоно уу."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "Тиймээс өргөлүүдийг оруулж, шалгаад зөвхөн нийт дүн зөв байхад илгээнэ үү."
@@ -27680,12 +27696,12 @@ msgstr "Энэ хүн гарсан тул түүний ирц бүртгэлий
 msgid "This person is also on row {0}."
 msgstr "Энэ хүн мөн {0}-р мөрөнд байна."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Энэ хүн Хүмүүсийн тохиргоо дахь Насанд хүрэгчийн наснаас доош настай. Хэн нэгэн түүнтэй холбогдохоос өмнө эцэг эх эсвэл асран хамгаалагчтай нь ярина уу."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Энэ хүн Хүмүүсийн тохиргоо дахь Насанд хүрэгчийн наснаас доош настай. Эхлээд эцэг эх эсвэл асран хамгаалагчтай нь ярьвал сайн."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Энэ хүн насанд хүрэгчийн нас болох {0}-аас доош настай. Түүнтэй холбогдохоосоо өмнө эцэг эх эсвэл асран хамгаалагчтай нь ярина уу."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Энэ хүн насанд хүрэгчийн нас болох {0}-аас доош настай. Эхлээд эцэг эх эсвэл асран хамгаалагчтай нь ярьвал сайн."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "Төлсөн бүртгүүлэлт цуцлагдах, татгалза
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "Хүн бэлэн мөнгө эсвэл чекээр төлөхөд бүртгүүлэлтийг нээж <b>Үйлдлүүд</b>, дараа нь <b>Офлайн төлбөр бүртгэх</b> дээр дарж, мөнгийг долоо хоногийн цуглуулгад оруулна уу. Хадгалалт дууссаны дараа төлбөр ирвэл, эсвэл төлсөн бүртгүүлэлт цуцлагдах эсвэл татгалзагдвал төлбөрийн статус <b>Буцаан олгох ёстой</b> болж Чуулганы санхүү сануулга авна."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "Хязгаарлалт эхлэхэд хүүхдийн өмнө нь авсан холбоосууд ажиллахаа болино: Үйлчлэл хуудасны хуанлийн холбоос болон үйлчлэлийн хүсэлтэд хариулах холбоосууд. Дараа нь Churchit хариугүй хүсэлт бүрийн талаар Насанд хүрэгчдээс шинэ холбоостойгоор дахин асууна. Хязгаарлалт идэвхтэй байх хугацаанд хүүхэд шинэ хуанлийн холбоос хийх боломжгүй."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "Номлол Тойм хуудастай үед номлолын хуудас тэмдэглэлийн оронд тойм хуудсыг <b>Номлолын тэмдэглэл</b> болгон харуулна. Тэгвэл Номлолууд хуудас болон нүүр хуудас тэр номлолын тэмдэглэлийг харуулахгүй, учир нь тэмдэглэл хариултуудыг агуулна. Хаалтан дахь үг бүр хоосон нүд болно. Тоймын доор <b>Миний тэмдэглэл</b> нүд байна. Сонсогчийн бичсэн зүйл өөрийнх нь хөтөчид хадгалагдах бөгөөд Churchit үүнийг хүлээн авахгүй. <b>Хэвлэх</b> нь зөвхөн тэмдэглэлийг хэвлэнэ, <b>Хуулбарлах</b> нь бөглөсөн тойм болон тэмдэглэлийг хуулна."
@@ -31554,10 +31574,6 @@ msgstr "{0}-д энэ Холбоо барих мэдээллийн баталг�
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0}-д ширээнд нэвтрэх эрх байхгүй тул энэ хүсэлт түүний Хийх зүйлсийн жагсаалтад ороогүй бөгөөд түүнд мэдэгдээгүй. Өөрөө мэдэгдээрэй."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0}-д имэйл хаяг байхгүй тул хүсэлт зөвхөн түүний порталд харагдана."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

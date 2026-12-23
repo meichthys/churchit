@@ -6378,8 +6378,8 @@ msgstr "Un Buletin este foaia imprimată pentru un serviciu. Alegeți Întâlnir
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "Un fișier CSV cu coloanele book, chapter, verse și text, un verset pe rând, sau un fișier complete.simple.json de la Free Use Bible API. Atașați-l ca fișier privat: un text importat este afișat doar utilizatorilor autentificați."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "Un fișier CSV cu coloanele book, chapter, verse și text, un verset pe rând, sau un fișier complete.json de la Free Use Bible API. Atașați-l ca fișier privat: un text importat este afișat doar utilizatorilor autentificați."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "Un fișier text CSV are nevoie de coloanele book, chapter, verse și text."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit începe cu tipuri de întâlniri precum Serviciul de duminică dimineață, Întâlnirea de rugăciune, Cina Domnului, Botez și Întâlnire de grup. Puteți adăuga altele la <b>Tipuri de întâlniri</b> în folderul Configurare."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit acceptă o Fișă de legătură de la o persoană de orice vârstă. Dacă persoana este sub <b>Vârsta de adult</b> din <b>Setări pentru persoane</b> (inițial 18), fișa afișează un avertisment portocaliu, iar fișa ei de urmărire începe și ea cu unul, astfel încât cine ia legătura să discute mai întâi cu un părinte sau cu tutorele."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit acceptă o Fișă de legătură de la o persoană de orice vârstă. Dacă persoana este sub <b>Vârsta de adult</b> din <b>Setări pentru persoane</b> (inițial 18), fișa afișează un mesaj, iar fișa ei de urmărire începe și ea cu unul. Este o idee bună să discutați mai întâi cu un părinte sau cu tutorele."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit a dezactivat accesul IA (MCP) pe acest site"
@@ -18316,6 +18316,10 @@ msgstr "Mesaj: {0}"
 msgid "Messages"
 msgstr "Mesaje"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Cât timp este activă orice restricție privind copilul, mesajele pentru copil nu ajung la e-mailul sau telefonul propriu al copilului. Confirmările de înscriere, cererile de slujire, chitanțele și E-mailurile bisericii ajung în schimb la Adulții din gospodărie, dar niciodată la persoana restricționată sau la un e-mail ori un număr de telefon pe care îl folosește și acea persoană. Dacă nu mai rămâne niciun astfel de Adult, nu le primește nimeni. Un copil care a împlinit Vârsta de adult din Setări pentru persoane își primește în continuare propriile mesaje."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Mesajele trimise din pagina Contact ajung la această adresă. Folosiți o căsuță pe care o citește cineva, precum o adresă de secretariat, și nu adresa unei singure persoane."
@@ -19095,6 +19099,10 @@ msgstr "Nicio adresă de e-mail pentru {0}."
 msgid "No email address on file"
 msgstr "Nicio adresă de e-mail în evidență"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Nu se trimite niciun e-mail către {0}, deci cererea apare doar în portalul său."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "Niciun e-mail nu pleacă până când site-ul nu are un Cont de e-mail de ieșire. O persoană fără adresă de e-mail și fără consimțământ pentru SMS nu este niciodată solicitată, așa că verificați avertismentul când salvați. Schimbați cuvintele în Șabloanele de e-mail Ministry Team Request, Ministry Team Reminder, Ministry Team Decline și Ministry Team Replacement."
@@ -19638,6 +19646,10 @@ msgstr "Asistentul de configurare al unui site nou are un pas <b>Misionari pe ca
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "Pe o pagină (Formular web), pe hârtie sau spunându-i cuiva. Dacă e gol, este Formular web."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "Pe un telefon, puteți și trage o pagină de sus în jos pentru a o reîncărca."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "Amânat"
 msgid "Snoozed Until"
 msgstr "Amânat până la"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Verificați deci că gospodăria are Adulții potriviți, fiecare cu e-mailul sau telefonul său. Un nume tastat oprește mesajele către un Adult numai când este exact numele său din Churchit, așa că alegeți <b>Persoană restricționată</b> dacă aceasta are o înregistrare."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "Așadar, introduceți darurile, verificați-le și validați doar când totalurile sunt corecte."
@@ -26668,7 +26684,7 @@ msgstr "Notele unei predici nepublicate și fiecare Transcriere sunt înregistr�
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "Avertismentul vine din caseta <b>Sub vârsta de adult</b> de pe fișă. Churchit o bifează când fișa este legată de o persoană cu Etapa vieții Copil și când EvangelizeIT trimite un prieten care a spus că este mai tânăr. Când introduceți o fișă pe hârtie de la o persoană tânără, bifați caseta înainte de a salva, pentru ca și fișa de urmărire să primească avertismentul."
+msgstr "Mesajul vine din caseta <b>Sub vârsta de adult</b> de pe fișă. Churchit o bifează când fișa este legată de o persoană cu Etapa vieții Copil și când EvangelizeIT trimite un prieten care a spus că este mai tânăr. Când introduceți o fișă pe hârtie de la o persoană tânără, bifați caseta înainte de a salva, pentru ca și fișa de urmărire să primească mesajul."
 
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -27680,12 +27696,12 @@ msgstr "Acestei persoane i s-a făcut check-out, deci check-in-ul ei nu poate fi
 msgid "This person is also on row {0}."
 msgstr "Această persoană este și pe rândul {0}."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Această persoană este sub Vârsta de adult din Setări pentru persoane. Discutați cu un părinte sau cu tutorele înainte ca cineva să o contacteze."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Această persoană este sub Vârsta de adult din Setări pentru persoane. Este o idee bună să discutați mai întâi cu un părinte sau cu tutorele."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Această persoană este sub vârsta de adult de {0} ani. Discutați cu un părinte sau cu tutorele înainte de a o contacta."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Această persoană este sub vârsta de adult de {0} ani. Este o idee bună să discutați mai întâi cu un părinte sau cu tutorele."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "Când o înscriere plătită este anulată sau refuzată sau își pierd
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "Când o persoană plătește în numerar sau cu cec, deschideți înscrierea și faceți clic pe <b>Acțiuni</b>, apoi pe <b>Înregistrează plata offline</b> și puneți banii în colecta săptămânală. Dacă o plată sosește după încheierea rezervării sau o înscriere plătită este anulată sau refuzată, starea plății devine <b>Rambursare datorată</b>, iar Finanțele bisericii primesc o alertă."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "Când începe o restricție, linkurile pe care copilul le-a primit anterior nu mai funcționează: linkul de calendar de pe pagina Slujire și linkurile pentru răspuns la cererile de slujire. Churchit îi întreabă apoi din nou pe Adulți despre fiecare cerere fără răspuns, cu un link nou. Copilul nu poate crea un link de calendar nou cât timp este activă o restricție."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "Când o predică are o Schiță, pagina predicii arată schița ca <b>Note de predică</b>, în locul notelor. Pagina Predici și pagina principală nu mai arată atunci note pentru acea predică, pentru că notele conțin răspunsurile. Fiecare cuvânt între paranteze devine o casetă goală. Sub schiță este o casetă <b>Notele mele</b>. Ce scrie un ascultător rămâne în propriul lui browser, iar Churchit nu primește nimic. <b>Imprimă</b> tipărește doar notele, iar <b>Copiază</b> copiază schița completată și notele."
@@ -31554,10 +31574,6 @@ msgstr "{0} nu are nicio fișă în această Verificare a datelor de contact."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} nu are cont în birou, deci această cerere nu este în lista lui De făcut și nu a fost anunțat. Anunțați-l dumneavoastră."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} nu are adresă de e-mail, deci cererea apare doar în portalul său."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

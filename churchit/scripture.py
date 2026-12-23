@@ -17,7 +17,7 @@ import json
 import os
 import re
 import unicodedata
-from itertools import chain, islice
+from itertools import chain, groupby, islice
 
 import frappe
 import requests
@@ -526,9 +526,26 @@ def get_shipped_texts() -> dict[str, str]:
 
 
 def read_shipped_text(source_id: str) -> dict:
-	"""A shipped text as the Free Use Bible API publishes it, without the audio links and the footnotes."""
+	"""A shipped text, in the shape of a download but without the footnotes."""
 	with gzip.open(get_shipped_texts()[source_id], "rt", encoding="utf-8") as file:
 		return json.load(file)
+
+
+def write_shipped_text(source_id: str):
+	"""Make the app's own file of a text from the API, for a maintainer to commit (see AGENTS.md).
+
+	Without a time in the gzip header, a text that has not changed gives the same file.
+	"""
+	data = download_free_use_bible(source_id)
+	for book in data["books"]:
+		book["chapters"] = [{"chapter": chapter["chapter"]} for chapter in book["chapters"]]
+		for chapter in book["chapters"]:
+			for item in (chapter["chapter"], *chapter["chapter"]["content"]):
+				item.pop("footnotes", None)
+	content = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
+	folder = frappe.get_app_path("churchit", "cit_study", "bible_texts")
+	with open(os.path.join(folder, f"{source_id}.json.gz"), "wb") as file:
+		file.write(gzip.compress(content, mtime=0))
 
 
 @functools.lru_cache(maxsize=16)
@@ -546,7 +563,7 @@ def load_text(file_url: str | None) -> dict:
 	try:
 		if file_url.lower().endswith(".csv"):
 			return _from_csv(content)
-		return from_free_use_json(json.loads(content))
+		return from_free_use_json(join_verses(json.loads(content)))
 	except (KeyError, TypeError, ValueError) as error:
 		frappe.throw(_("Could not read {0}: {1}").format(file_url, str(error)))
 
@@ -566,15 +583,129 @@ def get_free_use_api_url() -> str:
 
 
 def download_free_use_bible(source_id: str) -> dict:
-	"""A whole translation from the Free Use Bible API, without its audio data."""
-	response = requests.get(f"{get_free_use_api_url()}/{source_id}/complete.simple.json", timeout=300)
+	"""A whole translation from the Free Use Bible API, each verse in one text, without its audio data."""
+	response = requests.get(f"{get_free_use_api_url()}/{source_id}/complete.json", timeout=300)
 	response.raise_for_status()
 	data = response.json()
 	for book in data["books"]:
 		for chapter in book["chapters"]:
 			chapter.pop("thisChapterAudioLinks", None)
 			chapter.pop("thisChapterAudioTimings", None)
+	return join_verses(data)
+
+
+def join_verses(data: dict) -> dict:
+	"""A Free Use Bible API `complete.json`, whose verses are in parts, with each verse in one text.
+
+	The API publishes that shape too, as `complete.simple.json`, but it puts no space between two parts:
+	"Jesus saith unto him,I am the way". A verse that is in one text already stays as it is.
+	"""
+	chapters = [chapter["chapter"] for book in data["books"] for chapter in book["chapters"]]
+	items = [item for chapter in chapters for item in chapter["content"] if "content" in item]
+	spacing = Spacing([part["text"] for item in items for part in get_parts(item) if "text" in part])
+	for chapter in chapters:
+		notes = {note["noteId"]: note for note in chapter.get("footnotes", ())}
+		chapter["content"] = [
+			join_verse(item, notes, spacing) if "content" in item else item for item in chapter["content"]
+		]
+		chapter["footnotes"] = []
 	return data
+
+
+class Spacing:
+	"""Where one translation puts a space, learned from the *parts* of its verses.
+
+	The API trims every part, so "him," and "I am the way" do not show that a space stood between them. The
+	signs at their ends do not settle it either: the mark that opens a quotation in English closes one in
+	Serbian, French sets a semicolon apart, and Chinese has no spaces. But inside its parts each translation
+	shows how it writes its signs: a sign belongs to the word that it touches more often than not.
+	"""
+
+	def __init__(self, parts: list[str]):
+		text = "\n".join(parts)
+		kinds = {char: unicodedata.category(char)[0] for char in set(text) if not char.isspace()}
+		self.signs = {char for char, kind in kinds.items() if kind in "PS"}  # punctuation and symbols
+		# With each letter, mark and joiner as "a", counting shows what stands beside a sign. A digit stays
+		# as it is, because "10:30" says nothing about the colon.
+		text = text.translate({ord(char): "a" for char, kind in kinds.items() if kind in "LMC"})
+		text = re.sub(r"(?<=a)['\u2019](?=a)", "", text)  # "LORD's" is one word
+		self.closing = {sign for sign in self.signs if text.count(f"a{sign}") > text.count(f"a {sign}")}
+		self.opening = {sign for sign in self.signs if text.count(f"{sign}a") > text.count(f"{sign} a")}
+		# Thai has a space after 50 to 90 letters. A whole Bible in Chinese or Japanese has one or two.
+		self.has_word_spaces = text.count("a a") * 300 > text.count("a")
+
+	def needs_space(self, text: str, following: str) -> bool:
+		"""Whether a space belongs between *text* and the part *following* it."""
+		before, after = text[-1:], following[:1]
+		if before.isspace() or after.isspace() or before in self.opening or after in self.closing:
+			return False
+		return self.has_word_spaces or before in self.signs or after in self.signs
+
+
+def join_verse(item: dict, notes: dict, spacing: Spacing) -> dict:
+	"""A verse, psalm title or heading in one text, with the places in it of its notes, lines and so on."""
+	text, parts = join_parts(get_parts(item), spacing)
+	if item["type"] == "heading":
+		return {"type": "heading", "text": text}
+
+	footnotes = [
+		{"noteId": note["noteId"], "offset": part["start"], "text": note["text"], "caller": note["caller"]}
+		for part in parts
+		if (note := notes.get(part.get("noteId")))
+	]
+	texts = groupby((part for part in parts if "text" in part), lambda part: part.get("wordsOfJesus"))
+	spoken = [list(group) for of_jesus, group in texts if of_jesus]
+	places = {
+		"headings": [
+			{"offset": part["start"], "text": part["heading"]} for part in parts if "heading" in part
+		],
+		"paragraphs": [
+			{"offset": part["start"], "style": part["paragraph"]} for part in parts if "paragraph" in part
+		],
+		"wordsOfJesus": [{"start": group[0]["start"], "end": group[-1]["end"]} for group in spoken],
+		"poem": [
+			{"start": part["start"], "end": part["end"], "level": part["poem"]}
+			for part in parts
+			if "poem" in part
+		],
+	}
+	joined = {key: value for key, value in item.items() if key != "content"}
+	joined.update(text=text, footnotes=footnotes)
+	# Like the API, leave out the others when they are empty.
+	joined.update({key: found for key, found in places.items() if found})
+	return joined
+
+
+def join_parts(parts: list[dict], spacing: Spacing) -> tuple[str, list[dict]]:
+	"""The parts of a verse in one text, and the parts with the place where each starts and ends in it."""
+	text, last, placed = "", {}, []
+	for part in parts:
+		if text and not text.endswith("\n"):
+			# The API gives no line break where the indent of a poem changes.
+			if "lineBreak" in part or ("text" in part and part.get("poem") != last.get("poem")):
+				text += "\n"
+			elif "text" in part and spacing.needs_space(text, part["text"]):
+				text += " "
+		start = count_utf16(text)
+		if "text" in part:
+			text += part["text"]
+			last = part
+		placed.append({**part, "start": start, "end": count_utf16(text)})
+	text = text.rstrip()
+	length = count_utf16(text)
+	for part in placed:
+		part.update(start=min(part["start"], length), end=min(part["end"], length))
+	return text, placed
+
+
+def get_parts(item: dict) -> list[dict]:
+	"""The texts, notes, headings and line breaks of an item. The API gives a plain text as a string."""
+	return [{"text": part} if isinstance(part, str) else part for part in item["content"]]
+
+
+def count_utf16(text: str) -> int:
+	"""The length of a text in UTF-16 code units, in which the API counts its places."""
+	return len(text.encode("utf-16-le")) // 2
 
 
 def from_free_use_json(data: dict) -> dict:

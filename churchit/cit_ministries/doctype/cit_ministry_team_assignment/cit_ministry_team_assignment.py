@@ -17,7 +17,7 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 from churchit.cit_communications.sending import can_send_texts, send
 from churchit.cit_ministries import availability
 from churchit.cit_ministries.doctype.cit_event.cit_event import TIME_FORMAT, get_time_window
-from churchit.contacts import get_primary_email, get_primary_emails
+from churchit.cit_people.message_readers import get_message_emails, get_message_readers
 from churchit.portal.realtime import notify_person
 from churchit.utils import LONG_DATE_FORMAT
 
@@ -134,9 +134,9 @@ class CitMinistryTeamAssignment(Document):
 	def get_warnings(self) -> list[str]:
 		start, end = get_time_window(self.event_doc)
 		warnings = availability.get_problems(self.person, start, end, self.position, self.event)
-		if not get_primary_email("Cit Person", self.person):
+		if not get_message_emails([self.person]):
 			warnings.append(
-				_("{0} has no email address, so the request shows only in their portal.").format(
+				_("No email goes out to {0}, so the request shows only in their portal.").format(
 					self.person_name
 				)
 			)
@@ -173,11 +173,10 @@ class CitMinistryTeamAssignment(Document):
 
 	def tell_the_coordinator(self):
 		coordinator = frappe.db.get_value("Cit Ministry", self.position_doc.ministry, "team_coordinator")
-		email = coordinator and get_primary_email("Cit Person", coordinator)
-		if email and can_send_email():
+		if coordinator and can_send_email():
 			context = self.get_email_context()
 			context.update(replaced_by=self.flags.replaced_by or "")
-			send_team_email(DECLINE_TEMPLATE, email, context, self)
+			send_team_email(DECLINE_TEMPLATE, coordinator, context, self)
 
 	def get_replaced_assignment(self) -> Document | None:
 		"""The assignment this one replaces, locked, while its person still serves."""
@@ -196,11 +195,10 @@ class CitMinistryTeamAssignment(Document):
 			original.save(ignore_permissions=True)
 
 		notify_person(original.person, "serving", original.name)
-		email = get_primary_email("Cit Person", original.person)
-		if email and can_send_email():
+		if can_send_email():
 			context = original.get_email_context()
 			context.update(replacement_name=self.person_name, has_accepted=self.status == ACCEPTED)
-			send_team_email(REPLACEMENT_TEMPLATE, email, context, original)
+			send_team_email(REPLACEMENT_TEMPLATE, original.person, context, original)
 
 
 def can_send_email(sender: str | None = None, doctype: str | None = None) -> bool:
@@ -208,15 +206,21 @@ def can_send_email(sender: str | None = None, doctype: str | None = None) -> boo
 	return bool(EmailAccount.find_outgoing(match_by_email=sender, match_by_doctype=doctype))
 
 
-def send_team_email(template: str, recipient: str, context: dict, assignment: Document):
+def send_team_email(template: str, person: str, context: dict, assignment: Document) -> bool:
+	"""Email *person*, or whoever gets their messages (`get_message_emails`), and return whether one went out."""
+	recipients = get_message_emails([person]).get(person)
+	if not recipients:
+		return False
+
 	email = frappe.get_doc("Email Template", template).get_formatted_email(context)
 	frappe.sendmail(
-		recipients=[recipient],
+		recipients=recipients,
 		subject=email["subject"],
 		message=email["message"],
 		reference_doctype=assignment.doctype,
 		reference_name=assignment.name,
 	)
+	return True
 
 
 class TeamTexts:
@@ -233,12 +237,16 @@ class TeamTexts:
 		self.is_held = not self.is_on and can_send_texts()
 
 	def is_waiting(self, person: str) -> bool:
-		"""Whether *person* allows texts for Serving that the user may not send, so the daily job asks them."""
-		return self.is_held and bool(allowed_people([person], SMS, SERVING))
+		"""Whether *person* allows texts for Serving that the user may not send, so the daily job asks them.
+
+		For a child with an active Pickup Restriction, whether an Adult who gets the child's messages does.
+		"""
+		return self.is_held and bool(allowed_people(get_message_readers([person], SMS)[person], SMS, SERVING))
 
 	def send_about(self, assignment: Document, key: str, text: str) -> int:
 		"""Text the person about *assignment* if they allow texts for Serving, and return how many left.
 
+		`send` sends one copy for each key, so the key changes with the answer link: a new link goes out again.
 		A text leaves at once, so the caller commits as soon as it marks the assignment sent.
 		"""
 		if not self.is_on:
@@ -251,7 +259,7 @@ class TeamTexts:
 				SMS,
 				SERVING,
 				assignment,
-				key=key,
+				key=f"{key}-{assignment.response_key[:8]}",
 				text=text,
 				context=assignment.get_email_context(),
 			)
@@ -302,9 +310,9 @@ def get_team_emails(event: str) -> frappe._dict:
 		order_by="person_name asc",
 	)
 	people = {row.person: row.person_name for row in assignments}
-	emails = get_primary_emails("Cit Person", list(people))
+	emails = get_message_emails(list(people))
 	return frappe._dict(
-		emails=[emails[person] for person in people if person in emails],
+		emails=list(dict.fromkeys(email for found in emails.values() for email in found)),
 		without_email=[name for person, name in people.items() if person not in emails],
 	)
 
@@ -356,12 +364,10 @@ def send_requests(texts: TeamTexts) -> int:
 	for person, assignments in by_person.items():
 		if texts.is_waiting(person):
 			continue
-		email = is_emailing and get_primary_email("Cit Person", person)
-		if email:
+		if is_emailing:
 			contexts = [assignment.get_email_context() for assignment in assignments]
 			context = {"first_name": contexts[0]["first_name"], "assignments": contexts}
-			send_team_email(REQUEST_TEMPLATE, email, context, assignments[0])
-			sent += 1
+			sent += send_team_email(REQUEST_TEMPLATE, person, context, assignments[0])
 		for assignment in assignments:
 			texted = texts.send_about(assignment, "request", _(REQUEST_TEXT))
 			if is_emailing or texted:
@@ -386,10 +392,8 @@ def send_reminders(texts: TeamTexts) -> int:
 			continue
 
 		assignment = frappe.get_doc("Cit Ministry Team Assignment", row.name)
-		email = is_emailing and get_primary_email("Cit Person", row.person)
-		if email:
-			send_team_email(REMINDER_TEMPLATE, email, assignment.get_email_context(), assignment)
-			sent += 1
+		if is_emailing:
+			sent += send_team_email(REMINDER_TEMPLATE, row.person, assignment.get_email_context(), assignment)
 		texted = texts.send_about(assignment, "reminder", _(REMINDER_TEXT))
 		if is_emailing or texted:
 			assignment.db_set("reminded_on", now_datetime(), update_modified=False)

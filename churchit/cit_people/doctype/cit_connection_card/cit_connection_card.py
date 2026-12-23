@@ -162,7 +162,7 @@ class CitConnectionCard(Document):
 		if self.under_adult_age:
 			parts.append(
 				_(
-					"This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
+					"This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
 				).format(frappe.db.get_single_value("Cit People Settings", "adult_age"))
 			)
 		if interests:

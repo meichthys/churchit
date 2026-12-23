@@ -10,17 +10,22 @@
 	<title>{{ title }}</title>
 	{{ head_html or "" }}
 	<style>
+		/* The default palette, as in the member app. The website theme's own comes with head_html and wins. */
 		:root {
-			--bg: #eef1fb;
-			--fg: #0f172a;
-			--muted: #64748b;
-			--brand: #4338ca;
+			--surface-base: oklch(0.985 0.007 85);
+			--ink-base: oklch(0.985 0.007 85);
+			--ink-gray-5: oklch(0.535 0.01 80);
+			--ink-gray-6: oklch(0.439 0.01 75);
+			--ink-gray-9: oklch(0.175 0.01 70);
+			--accent: #9b2f22;
 		}
 		[data-theme="dark"] {
-			--bg: #0b1020;
-			--fg: #f8fafc;
-			--muted: #94a3b8;
-			--brand: #a5b4fc;
+			--surface-base: oklch(0.205 0.006 70);
+			--ink-base: oklch(0.205 0.006 70);
+			--ink-gray-5: oklch(0.645 0.008 75);
+			--ink-gray-6: oklch(0.72 0.008 80);
+			--ink-gray-9: oklch(0.95 0.01 85);
+			--accent: #f18a79;
 		}
 		body {
 			margin: 0;
@@ -31,39 +36,40 @@
 			padding: 1.5rem;
 			box-sizing: border-box;
 			font-family: InterVariable, Inter, -apple-system, system-ui, sans-serif;
-			background: var(--bg);
-			color: var(--fg);
+			background: var(--surface-base);
+			color: var(--ink-gray-9);
 			text-align: center;
 		}
-		img {
-			width: 96px;
-			height: 96px;
-			border-radius: 22%;
+		.drawing {
+			width: 6rem;
+			color: var(--ink-gray-5);
 		}
 		h1 {
-			font-size: 1.5rem;
-			letter-spacing: -0.02em;
+			font-family: "Newsreader Variable", "Iowan Old Style", Palatino, Georgia, serif;
+			font-size: 1.75rem;
+			font-weight: 500;
 			margin: 1rem 0 0.5rem;
 		}
 		p {
-			color: var(--muted);
+			color: var(--ink-gray-6);
+			line-height: 1.5;
 			margin: 0 0 1.5rem;
 		}
 		button {
 			font: inherit;
-			font-weight: 650;
-			color: #fff;
-			background: var(--brand);
+			font-weight: 500;
+			color: var(--ink-base);
+			background: var(--ink-gray-9);
 			border: 0;
-			border-radius: 999px;
-			padding: 0.75rem 1.5rem;
+			border-radius: 10px;
+			padding: 0.75rem 1.25rem;
 			cursor: pointer;
 		}
 	</style>
 </head>
 <body>
 	<main>
-		<img src="/assets/churchit/icons/pwa/icon-192.png" alt="">
+		{% include "churchit/public/drawings/cloud.svg" %}
 		<h1>{{ _("You're offline") }}</h1>
 		<p>{{ _("{0} needs a connection to load this page.").format(title) }}</p>
 		<button type="button" onclick="location.reload()">{{ _("Try again") }}</button>

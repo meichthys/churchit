@@ -86,7 +86,7 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 - Save contact on each Member Directory entry: a contact card with only the details the entry shows
 - Forms: publish a Question Set as a web form for anyone or only members, with an optional price, and follow up each response
 - A guest Connection Card with a QR code (staff can also photograph a paper card and type it from the photo, or let AI draft it when AI is on), a one-time link for a person to update their details without a login, and new portal logins linked to their person
-- A notice on the Connection Card and the follow-up card of someone under the Adult Age in People Settings (18 at first), so that staff talk with a parent or guardian first
+- A notice on the Connection Card and the follow-up card of someone under the Adult Age in People Settings (18 at first), which suggests talking with a parent or guardian first
 - Other IBTools apps on the same site, such as EvangelizeIT, give Churchit the people who ask for contact as Connection Cards, with how and when each person agreed to be contacted. The member app shows the other apps that a member can open
 - An app such as EvangelizeIT on another website can connect too. Once a System Manager, or a Church Manager who can see every church, approves the app, it can send Connection Cards and see a member's church and whether they're an adult
 - Anonymous prayer request submission (no login required)

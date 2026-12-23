@@ -12,6 +12,7 @@
 		<LoadState :resource="directory" v-slot="{ data }">
 			<EmptyState
 				v-if="data.status === 'not_member'"
+				drawing="directory"
 				:title="__('The directory is for members')"
 				:body="
 					__('Ask the church office if you would like to be listed.')
@@ -102,11 +103,13 @@
 				</ul>
 				<EmptyState
 					v-else-if="search.trim()"
+					drawing="search"
 					:title="__('No one found')"
 					:body="__('Try another spelling, or clear the search.')"
 				/>
 				<EmptyState
 					v-else
+					drawing="directory"
 					:title="__('No one is listed yet')"
 					:body="__('Members who share their details appear here.')"
 				/>
@@ -126,6 +129,7 @@ import LoadState from "@/components/LoadState.vue";
 import Masthead from "@/components/Masthead.vue";
 import PageBody from "@/components/PageBody.vue";
 import PageHead from "@/components/PageHead.vue";
+import { useLiveRefresh } from "@/realtime";
 
 interface Entry {
 	name: string;
@@ -142,6 +146,7 @@ interface Entry {
 const directory = useRead<{ status: "ok" | "not_member"; entries: Entry[] }>(
 	"directory.get_directory",
 );
+useLiveRefresh([], () => directory.reload());
 const search = ref("");
 
 const shown = computed(() => {

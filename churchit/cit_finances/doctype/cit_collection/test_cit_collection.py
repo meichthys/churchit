@@ -23,6 +23,7 @@ from churchit.cit_finances.doctype.cit_collection.cit_collection import (
 from churchit.cit_finances.doctype.cit_fund.cit_fund import add_transaction, format_amount
 from churchit.cit_finances.doctype.cit_online_donation import cit_online_donation as online_donation
 from churchit.cit_finances.report.fund_transactions_by_date import fund_transactions_by_date
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
 from churchit.cit_summary.metrics import record_week
 from churchit.tests.helpers import RollbackEachTest, ensure_root_church, make_event, make_person
 
@@ -102,6 +103,27 @@ class TestCollection(RollbackEachTest):
 		self.assertIn(format_amount(42.5), sent["_test_receipt_anna@example.com"]["message"])
 		self.assertIn("_Test Anna", sent["_test_receipt_anna@example.com"]["message"])
 		self.assertIn("Sunday, April 7, 2030", sent["_test_receipt_ben@example.com"]["message"])
+
+	def test_a_protected_childs_receipt_goes_to_the_unrestricted_adult(self):
+		set_adult_age(18)
+		_family, _father, _mother, son = make_protected_household()
+
+		[call] = self.submit_with_receipts([(son, 5)])
+
+		self.assertEqual(call.kwargs["recipients"], ["_test_protected_mother@example.com"])
+		self.assertIn("Tim", call.kwargs["message"])
+
+	def test_a_draft_saved_before_the_restriction_does_not_keep_the_childs_address(self):
+		set_adult_age(18)
+		_family, _father, _mother, son = make_protected_household()
+		collection = self._make_collection()
+		collection.donations[0].person = son
+		collection.save(ignore_permissions=True)
+		collection.donations[0].db_set("person_email", "_test_protected_son@example.com")
+
+		collection.submit()
+
+		self.assertEqual(collection.donations[0].person_email, "_test_protected_mother@example.com")
 
 	def test_no_receipts_while_the_setting_is_off(self):
 		anna = self.make_giver("_Test Anna", "_test_receipt_off@example.com")

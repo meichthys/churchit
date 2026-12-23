@@ -535,6 +535,9 @@ doc_events = {
 	"Cit Person": {
 		"on_trash": "churchit.cit_people.duplicates.drop_pairs",
 	},
+	"Cit Pickup Restriction": {
+		"on_update": "churchit.cit_ministries.member_ministry_team.on_pickup_restriction",
+	},
 	# The payments app's capture job runs only while Razorpay has a key.
 	"Razorpay Settings": {
 		"on_update": "churchit.cit_finances.razorpay_capture.sync_capture_job",

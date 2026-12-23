@@ -6378,8 +6378,8 @@ msgstr "주보는 예배 한 번을 위한 인쇄물입니다. 행사를 고르�
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "book, chapter, verse, text 열이 있고 한 행에 한 절씩 들어 있는 CSV 파일, 또는 Free Use Bible API의 complete.simple.json 파일입니다. 비공개 파일로 첨부하십시오: 가져온 본문은 로그인한 사용자에게만 표시됩니다."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "book, chapter, verse, text 열이 있고 한 행에 한 절씩 들어 있는 CSV 파일, 또는 Free Use Bible API의 complete.json 파일입니다. 비공개 파일로 첨부하십시오: 가져온 본문은 로그인한 사용자에게만 표시됩니다."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "CSV 텍스트 파일에는 book, chapter, verse, text 열이 필요합니다."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit에는 주일 오전 예배, 기도회, 성찬, 세례, 그룹 모임 같은 행사 유형이 처음부터 들어 있습니다. 구성 폴더의 <b>행사 유형</b>에서 더 추가할 수 있습니다."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit은 나이와 관계없이 누구의 환영 카드든 받습니다. 그 사람이 <b>교인 설정</b>의 <b>성인 기준 나이</b>(처음에는 18세)보다 어리면 카드에 주황색 알림이 표시되고, 후속 관리 카드도 알림으로 시작합니다. 그래서 연락하는 사람이 먼저 부모나 보호자와 이야기할 수 있습니다."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit은 나이와 관계없이 누구의 환영 카드든 받습니다. 그 사람이 <b>교인 설정</b>의 <b>성인 기준 나이</b>(처음에는 18세)보다 어리면 카드에 알림이 표시되고, 후속 관리 카드도 알림으로 시작합니다. 먼저 부모나 보호자와 이야기하는 것이 좋습니다."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit이 이 사이트의 AI 접근(MCP)을 껐습니다"
@@ -18316,6 +18316,10 @@ msgstr "메시지: {0}"
 msgid "Messages"
 msgstr "메시지"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "자녀에 대한 제한이 하나라도 활성 상태인 동안에는 자녀에게 보내는 메시지가 자녀 본인의 이메일이나 전화로 가지 않습니다. 등록 확인, 봉사 요청, 영수증, 교회 이메일은 대신 가정의 성인에게 가지만, 제한 대상자나 제한 대상자가 함께 쓰는 이메일 또는 전화번호로는 절대 가지 않습니다. 그런 성인이 남아 있지 않으면 아무도 받지 않습니다. 교인 설정의 성인 기준 나이에 이른 자녀는 계속 자신의 메시지를 직접 받습니다."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "문의하기 페이지에서 보낸 메시지는 이 주소로 갑니다. 한 사람의 주소가 아니라 사무실 주소처럼 누군가 읽는 메일함을 사용하십시오."
@@ -19095,6 +19099,10 @@ msgstr "{0}에게는 이메일 주소가 없습니다."
 msgid "No email address on file"
 msgstr "등록된 이메일 주소 없음"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0}에게는 이메일이 발송되지 않으므로 요청은 포털에만 표시됩니다."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "사이트에 발신 이메일 계정이 있어야 이메일이 발송됩니다. 이메일 주소도 없고 문자 수신 동의도 없는 사람에게는 요청이 가지 않으므로, 저장할 때 경고를 확인하십시오. 문구는 이메일 템플릿 Ministry Team Request, Ministry Team Reminder, Ministry Team Decline, Ministry Team Replacement에서 바꾸십시오."
@@ -19638,6 +19646,10 @@ msgstr "새 사이트의 설정 마법사에는 <b>후원하는 선교사</b> �
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "페이지(웹 양식)에서, 종이로, 또는 누군가에게 말로 동의합니다. 비워 두면 웹 양식입니다."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "휴대폰에서는 페이지를 위에서 아래로 당겨 새로 고칠 수도 있습니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "미뤄 둠"
 msgid "Snoozed Until"
 msgstr "미룬 기한"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "따라서 가정에 올바른 성인이 등록되어 있고 각자 자신의 이메일이나 전화가 있는지 확인하십시오. 입력한 이름은 Churchit에 있는 이름과 정확히 같을 때만 그 성인에게 메시지가 가지 않게 하므로, 기록이 있는 사람이면 <b>제한 대상자</b>를 선택하십시오."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "그러므로 헌금을 입력하고 확인한 뒤, 합계가 맞을 때만 제출하십시오."
@@ -27680,12 +27696,12 @@ msgstr "이 사람은 체크아웃되었으므로 체크인을 되돌릴 수 없
 msgid "This person is also on row {0}."
 msgstr "이 교인은 {0}행에도 있습니다."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "이 사람은 교인 설정의 성인 기준 나이보다 어립니다. 누구든 연락하기 전에 부모나 보호자와 먼저 이야기하십시오."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "이 사람은 교인 설정의 성인 기준 나이보다 어립니다. 먼저 부모나 보호자와 이야기하는 것이 좋습니다."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "이 사람은 성인 기준 나이인 {0}세보다 어립니다. 연락하기 전에 부모나 보호자와 먼저 이야기하십시오."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "이 사람은 성인 기준 나이인 {0}세보다 어립니다. 먼저 부모나 보호자와 이야기하는 것이 좋습니다."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "유료 신청이 취소되거나 거절되거나 자리를 잃으면 그
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "현금이나 수표로 결제하는 경우 신청을 열고 <b>작업</b>을 클릭한 다음 <b>오프라인 결제 기록</b>을 클릭하고, 돈은 주간 헌금 집계에 넣으십시오. 보류 기간이 끝난 뒤에 결제가 들어오거나 결제된 신청이 취소 또는 거절되면 결제 상태가 <b>환불 예정</b>이 되고 교회 재정 사용자에게 알림이 갑니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "제한이 시작되면 자녀가 이전에 받은 링크는 작동하지 않습니다. 봉사 페이지의 캘린더 링크와 봉사 요청에 답하는 링크가 이에 해당합니다. 그런 다음 Churchit은 답변이 없는 요청마다 새 링크로 성인에게 다시 묻습니다. 제한이 활성 상태인 동안에는 자녀가 새 캘린더 링크를 만들 수 없습니다."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "설교에 설교 노트가 있으면 설교 페이지는 메모 대신 설교 노트를 <b>설교 노트</b>로 보여 줍니다. 이때 메모에 정답이 들어 있으므로 설교 목록 페이지와 홈페이지에는 그 설교의 메모가 표시되지 않습니다. 대괄호 안의 단어는 각각 빈 상자가 됩니다. 개요 아래에는 <b>내 메모</b> 상자가 있습니다. 청중이 입력한 내용은 자신의 브라우저에만 남으며 Churchit은 이를 받지 않습니다. <b>인쇄</b>는 설교 노트 부분만 인쇄하고, <b>복사</b>는 채운 개요와 메모를 복사합니다."
@@ -31554,10 +31574,6 @@ msgstr "{0}에게는 이 연락처 확인의 카드가 없습니다."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0}에게 데스크 로그인 계정이 없으므로, 이 요청은 그 사람의 할 일 목록에 올라가지 않았고 알림도 가지 않았습니다. 직접 알려 주십시오."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0}은(는) 이메일 주소가 없으므로 요청은 포털에만 표시됩니다."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

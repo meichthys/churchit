@@ -6378,8 +6378,8 @@ msgstr "周报是一场聚会的印刷单张。选择它的聚会后，大部分
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "一个CSV文件，包含book、chapter、verse和text四列，每行一节经文；或Free Use Bible API的complete.simple.json文件。请作为私有文件附加：导入的经文只向已登录用户显示。"
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "一个CSV文件，包含book、chapter、verse和text四列，每行一节经文；或Free Use Bible API的complete.json文件。请作为私有文件附加：导入的经文只向已登录用户显示。"
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "CSV经文文件需要book（书卷）、chapter（章）、verse（节）和text（经文）这几列。"
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit预置了一些聚会类型，例如主日上午崇拜、祷告会、圣餐、受洗和小组聚会。您可以在“设置”文件夹的<b>聚会类型</b>中添加更多。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit 接受任何年龄的人的联络卡。如果此人未达到<b>人员设置</b>中的<b>成人年龄</b>（初始为18岁），卡片会显示一条橙色提示，其跟进卡也以提示开头，以便跟进的人先与其父母或监护人沟通。"
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit 接受任何年龄的人的联络卡。如果此人未达到<b>人员设置</b>中的<b>成人年龄</b>（初始为18岁），卡片会显示一条提示，其跟进卡也以提示开头。建议先与其父母或监护人沟通。"
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit已关闭此站点的AI访问（MCP）"
@@ -18316,6 +18316,10 @@ msgstr "留言：{0}"
 msgid "Messages"
 msgstr "消息"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "只要该孩子有任何一项限制处于活跃状态，发给该孩子的消息就不会发送到孩子自己的邮箱或电话。报名确认、服事请求、收据和教会邮件会改为发送给家庭中的成人，但绝不会发送给受限制人员，也不会发送到该人员同时使用的邮箱或电话号码。如果没有这样的成人，则没有人会收到。已达到人员设置中成人年龄的孩子仍会收到自己的消息。"
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "从联系页面发送的留言会发到此地址。请使用有人查看的邮箱，例如办公室地址，而不是某个人的个人地址。"
@@ -19095,6 +19099,10 @@ msgstr "{0}没有电子邮箱。"
 msgid "No email address on file"
 msgstr "未登记电子邮箱"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "系统不会向{0}发送电子邮件，因此该请求只会显示在其门户中。"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "网站设置好发件的电子邮箱帐号之前，不会发出任何邮件。没有电子邮箱地址且没有同意接收短信的人永远不会收到请求，所以保存时请留意警告。可在以下电子邮件模板中修改文字：Ministry Team Request、Ministry Team Reminder、Ministry Team Decline和Ministry Team Replacement。"
@@ -19638,6 +19646,10 @@ msgstr "新站点的设置向导有<b>您支持的宣教士</b>步骤。该步�
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "在网页上（网页表单）、在纸上，或告诉某人。留空则为网页表单。"
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "在手机上，您也可以从顶部向下拉动页面来重新加载。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "已暂缓"
 msgid "Snoozed Until"
 msgstr "暂缓至"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "因此，请检查家庭中列出的成人是否正确，并且每个人都有自己的邮箱或电话。输入的姓名只有与该成人在Churchit中的姓名完全相同时，才会阻止消息发送给该成人，因此如果此人有记录，请选择<b>受限制人员</b>。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "因此请先录入奉献款，再进行核对，只有在合计正确时才提交。"
@@ -27680,12 +27696,12 @@ msgstr "此人已签退，因此不能撤销其签到。"
 msgid "This person is also on row {0}."
 msgstr "此人员也在第{0}行。"
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "此人未达到人员设置中的成人年龄。在任何人联系此人之前，请先与其父母或监护人沟通。"
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "此人未达到人员设置中的成人年龄。建议先与其父母或监护人沟通。"
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "此人未达到 {0} 岁的成人年龄。在联系此人之前，请先与其父母或监护人沟通。"
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "此人未达到 {0} 岁的成人年龄。建议先与其父母或监护人沟通。"
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "已付款的报名被取消、被拒绝或失去名额时，其<b>付款
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "有人用现金或支票付款时，请打开报名，点击<b>操作</b>，然后点击<b>记录线下付款</b>，并把钱放入每周的奉献批次。如果付款在名额保留期结束后才到，或已付款的报名被取消或谢绝，付款状态会变为<b>待退款</b>，教会财务会收到提醒。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "限制开始后，孩子之前收到的链接会失效：“服事”页面的日历链接，以及用于答复服事请求的链接。随后，Churchit会就每个尚未答复的请求，用新链接再次询问成人。只要有限制处于活跃状态，孩子就无法生成新的日历链接。"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "讲道有讲义时，讲道页面会以<b>讲道笔记</b>显示讲义，取代备注。此时“讲道”页面和主页不显示该讲道的备注，因为备注中含有答案。括号中的每个词都会变成一个空白框。大纲下方有一个<b>我的笔记</b>框。听众输入的内容只保存在他们自己的浏览器中，Churchit不会收到。<b>打印</b>只打印笔记，<b>复制</b>复制填好的大纲和笔记。"
@@ -31554,10 +31574,6 @@ msgstr "{0}在这条联系信息核对中没有卡片。"
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0}没有工作台账号，所以这项请求不在其待办列表中，也没有通知对方。请您亲自告诉对方。"
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0}没有电子邮箱，因此该请求只会显示在其门户中。"
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

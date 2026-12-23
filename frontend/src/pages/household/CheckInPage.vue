@@ -15,6 +15,7 @@
 		<LoadState :resource="preCheckIn" v-slot="{ data }">
 			<EmptyState
 				v-if="!data.events.length"
+				drawing="pass"
 				:title="closedTitle(data)"
 				:body="closedBody(data)"
 			>
@@ -29,6 +30,7 @@
 
 			<EmptyState
 				v-else-if="!data.people.length"
+				drawing="people"
 				:title="__('No one to check in')"
 				:body="
 					__(
@@ -355,13 +357,13 @@ async function showScan(previous: Pass, before: Set<string>) {
 }
 
 useLiveRefresh(["check-in"], () => {
-	if (!pass.value) return void preCheckIn.reload();
+	if (!pass.value) return preCheckIn.reload();
 	const before = new Set(
 		people.value
 			.filter((person) => person.checked_in[pass.value!.event])
 			.map((person) => person.name),
 	);
-	void showScan(pass.value, before);
+	return showScan(pass.value, before);
 });
 
 const reopenTimer = setInterval(() => {

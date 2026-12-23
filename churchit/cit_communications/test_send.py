@@ -20,7 +20,8 @@ from churchit.cit_communications.newsletter import UNSUBSCRIBE_METHOD
 from churchit.cit_communications.sending import send
 from churchit.cit_communications.test_preferences import send_sms_hooks
 from churchit.cit_communications.test_sending import gateway_error, log_sms
-from churchit.tests.helpers import RollbackEachTest, ensure, make_person, make_two_churches
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
+from churchit.tests.helpers import RollbackEachTest, ensure, make_person, make_restriction, make_two_churches
 
 SENDING = "churchit.cit_communications.sending"
 TEXT = "Hi {{ first_name }}, {{ code }}"
@@ -184,3 +185,51 @@ class TestSend(RollbackEachTest):
 
 		self.assertEqual(texted, ["555 010 0142", "555 010 0144", "555 010 0144"])
 		self.assertEqual(sorted(copy.reference_name for copy in self.copies()), sorted(people))
+
+	def test_a_protected_childs_copy_goes_to_the_unrestricted_adult_with_the_childs_name(self):
+		set_adult_age(18)
+		_family, father, mother, son = make_protected_household()
+		record([father, mother, son], SMS, GIVEN)
+		message = {"key": "camp", "text": TEXT, "context": {"code": "X7"}}
+
+		self.assertEqual(send([son], SMS, CHURCH_NEWS, self.source, **message), {son})
+		[copy] = self.copies()
+		self.assertEqual((copy.reference_name, copy.phone_no), (mother, "555 010 0932"))
+		self.assertEqual(copy.content, "Hi Tim, X7")
+		self.assertEqual(send([son], SMS, CHURCH_NEWS, self.source, **message), set(), "one copy per key")
+
+	def test_an_adult_reached_for_themselves_too_gets_one_copy_with_their_own_name(self):
+		set_adult_age(18)
+		_family, father, mother, son = make_protected_household()
+
+		sent = send(
+			[son, father, mother],
+			EMAIL,
+			None,
+			self.source,
+			key="all",
+			template=self.template,
+			context={"code": "X7"},
+		)
+
+		self.assertEqual(sent, {son, father, mother})
+		copies = {
+			call.kwargs["recipients"][0]: call.kwargs["subject"] for call in self.sendmail.call_args_list
+		}
+		self.assertEqual(
+			copies,
+			{
+				"_test_protected_father@example.com": "Hello John",
+				"_test_protected_mother@example.com": "Hello Jane",
+			},
+		)
+
+	def test_a_protected_childs_copy_goes_to_nobody_when_every_adult_is_restricted(self):
+		set_adult_age(18)
+		_family, _father, mother, son = make_protected_household()
+		make_restriction(son, mother)
+
+		sent = send([son], EMAIL, None, self.source, template=self.template, context={"code": "X7"})
+
+		self.assertEqual(sent, set())
+		self.sendmail.assert_not_called()

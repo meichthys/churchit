@@ -6378,8 +6378,8 @@ msgstr "النشرة ورقة مطبوعة لاجتماع عبادة واحد. �
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "ملف CSV بالأعمدة book وchapter وverse وtext، وآية واحدة في كل صف، أو ملف complete.simple.json من Free Use Bible API. أرفقه كملف خاص: النص المستورد يظهر للمستخدمين المسجلين الدخول فقط."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "ملف CSV بالأعمدة book وchapter وverse وtext، وآية واحدة في كل صف، أو ملف complete.json من Free Use Bible API. أرفقه كملف خاص: النص المستورد يظهر للمستخدمين المسجلين الدخول فقط."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "يحتاج ملف CSV النصي إلى الأعمدة book وchapter وverse وtext."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "يبدأ Churchit بأنواع فعاليات مثل عبادة صباح الأحد واجتماع الصلاة والعشاء الرباني والمعمودية واجتماع المجموعة. يمكنك إضافة المزيد تحت <b>أنواع الفعاليات</b> في مجلد الإعدادات."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "يقبل Churchit بطاقة تواصل من أي شخص مهما كان عمره. إذا كان الشخص دون <b>سن البلوغ</b> في <b>إعدادات الأشخاص</b> (18 في البداية)، تُظهر البطاقة تنبيهًا برتقاليًا، وتبدأ بطاقة متابعتها بتنبيه أيضًا، حتى يتحدث من يتولى المتابعة أولًا مع أحد الوالدين أو وليّ الأمر."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "يقبل Churchit بطاقة تواصل من أي شخص مهما كان عمره. إذا كان الشخص دون <b>سن البلوغ</b> في <b>إعدادات الأشخاص</b> (18 في البداية)، تُظهر البطاقة تنبيهًا، وتبدأ بطاقة متابعتها بتنبيه أيضًا. يُستحسن التحدث أولًا مع أحد الوالدين أو وليّ الأمر."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "أوقف Churchit الوصول بالذكاء الاصطناعي (MCP) في هذا الموقع"
@@ -18316,6 +18316,10 @@ msgstr "الرسالة: {0}"
 msgid "Messages"
 msgstr "رسائل"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "ما دام هناك أي قيد نشط للطفل، لا تُرسَل الرسائل الموجهة إلى الطفل إلى بريده الإلكتروني أو هاتفه. بل تصل تأكيدات التسجيل وطلبات الخدمة والإيصالات ورسائل الكنيسة إلى البالغين في الأسرة، ولا تصل أبدًا إلى الشخص المقيَّد ولا إلى بريد إلكتروني أو رقم هاتف يستخدمه ذلك الشخص أيضًا. وإذا لم يبقَ أي بالغ كهذا، فلن يستلمها أحد. أما الطفل الذي بلغ سن البلوغ المحددة في إعدادات الأشخاص فتبقى رسائله تصل إليه."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "تُرسل الرسائل من صفحة الاتصال إلى هذا العنوان. استخدم صندوق بريد يقرؤه أحد، مثل عنوان المكتب، لا عنوان شخص بعينه."
@@ -19095,6 +19099,10 @@ msgstr "لا يوجد عنوان بريد إلكتروني لـ {0}."
 msgid "No email address on file"
 msgstr "لا يوجد عنوان بريد إلكتروني مسجل"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "لا يُرسَل أي بريد إلكتروني إلى {0}، ولذلك يظهر الطلب في بوابته فقط."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "لا يُرسل أي بريد إلكتروني حتى يكون للموقع حساب بريد إلكتروني صادر. والشخص الذي ليس له عنوان بريد إلكتروني ولا موافقة على الرسائل النصية لا يُطلب منه شيء أبدًا، لذلك راجع التحذير عندما تحفظ. غيّر الكلمات في قوالب البريد الإلكتروني طلب فريق الخدمة وتذكير فريق الخدمة واعتذار فريق الخدمة واستبدال فريق الخدمة."
@@ -19638,6 +19646,10 @@ msgstr "في معالج إعداد الموقع الجديد خطوة <b>الم�
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "في صفحة (نموذج ويب)، أو على الورق، أو بإخبار أحد. إذا تُرك فارغًا، فهو نموذج ويب."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "على الهاتف، يمكنك أيضًا سحب الصفحة من أعلاها إلى الأسفل لإعادة تحميلها."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "مؤجلة"
 msgid "Snoozed Until"
 msgstr "مؤجلة حتى"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "لذا تأكد من أن الأسرة تضم البالغين الصحيحين، ولكل منهم بريد إلكتروني أو هاتف خاص به. لا يمنع الاسم المكتوب وصول الرسائل إلى أحد البالغين إلا إذا طابق اسمه في Churchit تمامًا، لذا اختر <b>الشخص المقيَّد</b> إذا كان له سجل."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "لذلك أدخل العطايا وراجعها، ولا تعتمد إلا عندما تكون الإجماليات صحيحة."
@@ -27680,12 +27696,12 @@ msgstr "سُجّلت مغادرة هذا الشخص، ولذلك لا يمكن �
 msgid "This person is also on row {0}."
 msgstr "هذا الشخص موجود أيضًا في الصف {0}."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "هذا الشخص دون سن البلوغ المحددة في إعدادات الأشخاص. تحدث مع أحد والديه أو وليّ أمره قبل أن يتواصل معه أي أحد."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "هذا الشخص دون سن البلوغ المحددة في إعدادات الأشخاص. يُستحسن التحدث أولًا مع أحد الوالدين أو وليّ الأمر."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "هذا الشخص دون سن البلوغ، وهي {0}. تحدث مع أحد والديه أو وليّ أمره قبل أن تتواصل معه."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "هذا الشخص دون سن البلوغ، وهي {0}. يُستحسن التحدث أولًا مع أحد الوالدين أو وليّ الأمر."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "عندما يُلغى تسجيل مدفوع أو يُرفض أو يفق�
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "عندما يدفع شخص نقدًا أو بشيك، افتح التسجيل وانقر على <b>الإجراءات</b>، ثم <b>تسجيل دفعة خارج الإنترنت</b>، وضع المال في حصيلة التقدمات الأسبوعية. وإذا وصلت دفعة بعد انتهاء الحجز، أو أُلغي تسجيل مدفوع أو رُفض، تصبح حالة الدفع <b>مستحق الاسترداد</b> ويصل تنبيه إلى مالية الكنيسة."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "عندما يبدأ قيد، تتوقف الروابط التي حصل عليها الطفل سابقًا عن العمل: رابط التقويم من صفحة الخدمة، وروابط الرد على طلبات الخدمة. ثم يسأل Churchit البالغين من جديد عن كل طلب بلا رد، مع رابط جديد. ولا يستطيع الطفل إنشاء رابط تقويم جديد ما دام هناك قيد نشط."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "عندما يكون للعظة مخطط، تعرض صفحة العظة المخطط باسم <b>ملاحظات العظة</b> بدلًا من الملاحظات. ولا تعرض صفحة العظات ولا الصفحة الرئيسية ملاحظات لتلك العظة، لأن الملاحظات تحتوي على الإجابات. تصبح كل كلمة بين أقواس خانة فارغة. وتحت المخطط خانة <b>ملاحظاتي</b>. ما يكتبه المستمع يبقى في متصفحه، ولا يستلمه Churchit. <b>طباعة</b> تطبع الملاحظات فقط، و<b>نسخ</b> ينسخ المخطط المملوء والملاحظات."
@@ -31554,10 +31574,6 @@ msgstr "ليس لـ {0} بطاقة في هذا التحقق من بيانات ا
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "ليس لـ {0} حساب دخول إلى المكتب، لذا لا يظهر هذا الطلب في قائمة مهامه ولم يُبلَّغ به. أخبره بنفسك."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "لا يوجد عنوان بريد إلكتروني لـ {0}، ولذلك يظهر الطلب في بوابته فقط."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

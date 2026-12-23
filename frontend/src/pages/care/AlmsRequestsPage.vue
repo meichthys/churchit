@@ -103,6 +103,7 @@
 				</ul>
 				<EmptyState
 					v-else
+					drawing="bread"
 					:title="__('No requests yet')"
 					:body="
 						__(

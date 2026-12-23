@@ -5,7 +5,10 @@
 {% block page_content %}
 <div class="bible-reader">
 {% if not translations %}
-	<p class="text-muted">{{ _("No Bible translation is ready to read yet.") }}</p>
+	<div class="ch-empty">
+		{% include "churchit/public/drawings/bible.svg" %}
+		<p class="t-dateline is-large">{{ _("No Bible translation is ready to read yet.") }}</p>
+	</div>
 {% else %}
 	{% if notice %}<div class="alert alert-info" role="status">{{ notice | e }}</div>{% endif %}
 	<form class="bible-picker" method="get" action="/bible">

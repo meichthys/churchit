@@ -6378,8 +6378,8 @@ msgstr "Az Értesítő egy istentisztelet nyomtatott lapja. Válassza ki az Alka
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "Egy CSV-fájl a book, chapter, verse és text oszlopokkal, soronként egy verssel, vagy egy Free Use Bible API complete.simple.json fájlja. Privát fájlként csatolja: az importált szöveget csak a bejelentkezett felhasználók látják."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "Egy CSV-fájl a book, chapter, verse és text oszlopokkal, soronként egy verssel, vagy egy Free Use Bible API complete.json fájlja. Privát fájlként csatolja: az importált szöveget csak a bejelentkezett felhasználók látják."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "A CSV szövegfájlhoz szükségesek a book, chapter, verse és text oszlopok."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "A Churchit olyan alkalomtípusokkal indul, mint a Vasárnap délelőtti istentisztelet, Imaóra, Úrvacsora, Keresztség és Csoportos összejövetel. Továbbiakat a Beállítás mappa <b>Alkalomtípusok</b> pontjában vehet fel."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "A Churchit bármilyen életkorú személytől elfogad Kapcsolatfelvételi kártyát. Ha a személy a <b>Személyek beállításaiban</b> megadott <b>Felnőtt kor</b> (kezdetben 18) alatt van, a kártya narancssárga figyelmeztetést jelenít meg, és az utánkövetési kártyája is figyelmeztetéssel kezdődik, hogy aki felveszi a kapcsolatot, először egy szülővel vagy gondviselővel beszéljen."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "A Churchit bármilyen életkorú személytől elfogad Kapcsolatfelvételi kártyát. Ha a személy a <b>Személyek beállításaiban</b> megadott <b>Felnőtt kor</b> (kezdetben 18) alatt van, a kártya megjegyzést jelenít meg, és az utánkövetési kártyája is megjegyzéssel kezdődik. Érdemes először egy szülővel vagy gondviselővel beszélni."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "A Churchit kikapcsolta az MI-hozzáférést (MCP) ezen a webhelyen"
@@ -18316,6 +18316,10 @@ msgstr "Üzenet: {0}"
 msgid "Messages"
 msgstr "Üzenetek"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Amíg a gyermeknél bármilyen tilalom aktív, a gyermeknek szóló üzenetek nem a gyermek saját e-mail címére vagy telefonjára mennek. A jelentkezések visszaigazolásait, a szolgálati kéréseket, a nyugtákat és a Gyülekezeti e-maileket helyette a háztartás Felnőttjei kapják meg, de soha nem a korlátozott személy, és soha nem mennek olyan e-mail címre vagy telefonszámra, amelyet ez a személy is használ. Ha nem marad ilyen Felnőtt, senki sem kapja meg őket. Az a gyermek, aki elérte a Személyek beállításaiban megadott Felnőtt kort, továbbra is maga kapja az üzeneteit."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "A Kapcsolat oldalról küldött üzenetek erre a címre mennek. Olyan postafiókot adjon meg, amelyet valaki olvas, például irodai címet, ne egyetlen személy címét."
@@ -19095,6 +19099,10 @@ msgstr "Nincs e-mail cím ehhez: {0}."
 msgid "No email address on file"
 msgstr "Nincs nyilvántartott e-mail cím"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0} részére nem megy ki e-mail, ezért a kérés csak a portálján jelenik meg."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "Addig nem megy ki e-mail, amíg a webhelynek nincs kimenő E-mail fiókja. Azt a személyt, akinek nincs e-mail címe és nincs SMS-hozzájárulása, soha nem kérik meg, ezért mentéskor nézze meg a figyelmeztetést. A szöveget az E-mail sablonokban módosíthatja: Szolgálati csapat kérése, Szolgálati csapat emlékeztetője, Szolgálati csapat visszautasítása és Szolgálati csapat helyettesítése."
@@ -19638,6 +19646,10 @@ msgstr "Az új webhely beállítási varázslójában van egy <b>Támogatott mis
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "Egy oldalon (Webes űrlap), papíron, vagy úgy, hogy elmondta valakinek. Üresen hagyva Webes űrlap."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "Telefonon az oldalt felülről lefelé húzva is újratöltheti."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "Elhalasztva"
 msgid "Snoozed Until"
 msgstr "Elhalasztva eddig"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Ezért ellenőrizze, hogy a háztartásban a megfelelő Felnőttek szerepelnek-e, mindegyik saját e-mail címmel vagy telefonnal. A beírt név csak akkor tartja távol az üzeneteket egy Felnőttől, ha pontosan megegyezik a Churchitben szereplő nevével, ezért válassza ki a <b>Korlátozott személy</b> mezőben, ha van rekordja."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "Ezért vegye fel az adományokat, ellenőrizze őket, és csak akkor küldje be, ha az összesítések helyesek."
@@ -26668,7 +26684,7 @@ msgstr "A nem közzétett igehirdetés jegyzetei és minden Átirat gyülekezeti
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "A figyelmeztetés a kártya <b>Felnőtt kor alatt</b> jelölőnégyzetéből jön. A Churchit akkor jelöli be, ha a kártya olyan személyhez kapcsolódik, akinek az Életszakasza Gyermek, és ha az EvangelizeIT olyan barátot küld, aki azt mondta, hogy fiatalabb. Ha egy fiatal papíralapú kártyáját írja be, mentés előtt jelölje be a négyzetet, hogy az utánkövetési kártya is megkapja a figyelmeztetést."
+msgstr "A megjegyzés a kártya <b>Felnőtt kor alatt</b> jelölőnégyzetéből jön. A Churchit akkor jelöli be, ha a kártya olyan személyhez kapcsolódik, akinek az Életszakasza Gyermek, és ha az EvangelizeIT olyan barátot küld, aki azt mondta, hogy fiatalabb. Ha egy fiatal papíralapú kártyáját írja be, mentés előtt jelölje be a négyzetet, hogy az utánkövetési kártya is megkapja a megjegyzést."
 
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -27680,12 +27696,12 @@ msgstr "Ezt a személyt már kiléptették, ezért a beléptetése nem vonható 
 msgid "This person is also on row {0}."
 msgstr "Ez a személy a(z) {0}. sorban is szerepel."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Ez a személy a Személyek beállításaiban megadott Felnőtt kor alatt van. Beszéljen egy szülővel vagy gondviselővel, mielőtt bárki felveszi vele a kapcsolatot."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Ez a személy a Személyek beállításaiban megadott Felnőtt kor alatt van. Érdemes először egy szülővel vagy gondviselővel beszélni."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Ez a személy a felnőtt kor ({0} év) alatt van. Beszéljen egy szülővel vagy gondviselővel, mielőtt felveszi vele a kapcsolatot."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Ez a személy a felnőtt kor ({0} év) alatt van. Érdemes először egy szülővel vagy gondviselővel beszélni."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "Ha egy fizetett jelentkezést visszavonnak vagy elutasítanak, vagy elve
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "Ha egy személy készpénzzel vagy csekkel fizet, nyissa meg a jelentkezést, kattintson a <b>Műveletek</b>, majd az <b>Offline fizetés rögzítése</b> gombra, és tegye a pénzt a heti gyűjtésbe. Ha a fizetés a foglalás lejárta után érkezik, vagy egy fizetett jelentkezést visszavonnak vagy elutasítanak, a fizetési állapot <b>Visszatérítés esedékes</b> lesz, és a Gyülekezeti pénzügyek értesítést kap."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "Amikor egy tilalom elkezdődik, a gyermek által korábban kapott hivatkozások nem működnek tovább: a Szolgálat oldal naptárhivatkozása és a szolgálati kérések megválaszolására szolgáló hivatkozások. A Churchit ezután minden megválaszolatlan kérésről újra megkérdezi a Felnőtteket, új hivatkozással. A gyermek nem készíthet új naptárhivatkozást, amíg egy tilalom aktív."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "Ha az igehirdetésnek van Jegyzetlapja, az igehirdetés oldala a jegyzet helyett a jegyzetlapot mutatja <b>Igehirdetési jegyzetként</b>. Az Igehirdetések oldal és a kezdőlap ekkor nem mutat jegyzetet az adott igehirdetéshez, mert a jegyzet tartalmazza a válaszokat. Minden zárójelbe tett szó üres mező lesz. A vázlat alatt egy <b>Saját jegyzeteim</b> mező van. Amit a hallgató beír, az a saját böngészőjében marad, a Churchit nem kapja meg. A <b>Nyomtatás</b> csak a jegyzeteket nyomtatja, a <b>Másolás</b> a kitöltött vázlatot és a jegyzeteket másolja."
@@ -31554,10 +31574,6 @@ msgstr "A(z) {0} személynek nincs kártyája ezen az Elérhetőségek ellenőrz
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "A(z) {0} személynek nincs asztali bejelentkezése, ezért ez a kérés nincs a Tennivalók listáján, és nem értesült róla. Szóljon neki Ön."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "A(z) {0} személynek nincs e-mail címe, ezért a kérés csak a portálján jelenik meg."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

@@ -24,8 +24,7 @@ from churchit.cit_ministries.doctype.cit_check_in_settings.cit_check_in_settings
 from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_team_assignment import (
 	can_send_email,
 )
-from churchit.cit_people import household
-from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
+from churchit.cit_people.message_readers import get_adult_readers
 
 PAGE_KEY = "churchit_page_parents:{}"
 PAGE_INTERVAL_SECONDS = 120
@@ -49,9 +48,7 @@ def page_parents(check_in: str) -> list[str]:
 	frappe.db.commit()  # nosemgrep: frappe-manual-commit
 
 	child = frappe.get_doc("Cit Person", doc.person)
-	adults = household.members(child.family, [household.ADULT]) if child.family else []
-	restricted = {row.restricted_person for row in get_restrictions([child.name])}
-	adults = [adult for adult in adults if adult not in restricted]
+	adults = get_adult_readers(child.name)
 	key = f"page-{check_in}-{now_datetime():%Y%m%d%H%M%S}"
 	context = {
 		"child": name_gone_by(child.name),

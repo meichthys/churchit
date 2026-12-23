@@ -37,6 +37,7 @@
 				</ul>
 				<EmptyState
 					v-else
+					drawing="calendar"
 					:title="__('No sign-ups yet')"
 					:body="
 						__(
@@ -105,6 +106,7 @@
 				</ul>
 				<EmptyState
 					v-else
+					drawing="calendar"
 					:title="__('Nothing is open right now')"
 					:body="
 						__('When an event takes sign-ups, it is listed here.')

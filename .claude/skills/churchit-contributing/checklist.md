@@ -101,6 +101,7 @@ Work through "Every change" and each section that the change touches. Each item 
 
 - [ ] A notification with role recipients is on a doctype with a `church` field, so that each church gets only its own.
 - [ ] The message uses fields that exist on the doctype. A wrong `doc.` field renders blank, with no error.
+- [ ] Code that calls `frappe.sendmail` for a person takes the address from `message_readers.get_message_emails`, so that nothing goes to the own address of a child with an active Pickup Restriction.
 - [ ] A change to who a Church Email reaches goes in `sending.get_usable_emails` or `get_recipients`, so that the left-out notes of Preview and Send (`sending.get_left_out`) follow it.
 - [ ] A yearly notification (a birthday or an anniversary) uses Days Before on `next_birthday` or `next_anniversary`. Days Before and Days After match the year too, so a birth date or an anniversary never sends ([Adding a report, chart or number card](../../../AGENTS.md#adding-a-report-chart-or-number-card)).
 
@@ -122,6 +123,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] An endpoint for the app lives in `churchit/portal/<area>.py`, starts with `access.require_person()` and `access.require_page("<old route>")`, takes the member from the session, and returns explicit fields, never a whole document. The module never contains the text `frappe.qb` or `frappe.db.sql`.
 - [ ] A member's change goes through a POST endpoint there with a rate limit. It takes only the fields that its page shows and changes only the member's own record. A member page is never a web form.
 - [ ] A page uses the components in `frontend/src/components`, frappe-ui's semantic tokens only, and `__()` for every string, frappe-ui props included. It works at 390px wide with 44px tap targets, and reads through `useRead` (GET) and writes through `useAction` (POST).
+- [ ] An empty page has at most one small drawing from `public/drawings`, with a width and no color of its own (`test_drawings`). A motion plays once and stops for a visitor who asks for less motion ([Public website and portal](../../../AGENTS.md#public-website-and-portal)).
 - [ ] `yarn build` in `frontend/` passes and the build output stays out of git. A new npm package was agreed with the maintainer.
 - [ ] A change the member should see at once sends `churchit.portal.realtime.notify` from where it happens, never through a doctype room.
 - [ ] An old member route keeps working: it redirects into the app (`hooks.py` `website_redirects`), and the app accepts its legacy sub-paths.

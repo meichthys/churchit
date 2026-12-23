@@ -12,12 +12,14 @@ from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_t
 	send_team_emails,
 	send_team_emails_now,
 )
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
 	ensure_user,
 	make_event,
 	make_person,
+	make_restriction,
 	make_team_assignment,
 	make_team_position,
 	make_two_churches,
@@ -192,11 +194,27 @@ class TestMinistryTeamAssignment(RollbackEachTest):
 		self.clear(self.alice.name, "_Test Safety Training", add_days(getdate(), 365))
 		self.new_assignment(position=nursery.name).insert(ignore_permissions=True)
 
-	def test_warns_when_the_person_has_no_email_address(self):
+	def test_warns_when_no_email_goes_out_to_the_person(self):
 		self.assertTrue(
-			any("no email address" in w for w in self.new_assignment(person=self.bob.name).get_warnings())
+			any("No email goes out" in w for w in self.new_assignment(person=self.bob.name).get_warnings())
 		)
-		self.assertFalse(any("no email address" in w for w in self.new_assignment().get_warnings()))
+		self.assertFalse(any("No email goes out" in w for w in self.new_assignment().get_warnings()))
+
+	def test_a_protected_childs_request_goes_to_the_unrestricted_adult(self):
+		set_adult_age(18)
+		_family, _father, mother, son = make_protected_household()
+		position = make_team_position("_Test Protected Greeter", [son])
+		assignment = make_team_assignment(self.sunday.name, position.name, son)
+
+		self.assertEqual(send_team_emails(), 1)
+		self.assertEqual(self.sent_to(assignment), ["_test_protected_mother@example.com"])
+		self.assertIn("Tim", self.sendmail.call_args.kwargs["message"])
+		self.assertEqual(get_team_emails(self.sunday.name).emails, ["_test_protected_mother@example.com"])
+		self.assertFalse(any("No email goes out" in w for w in assignment.get_warnings()))
+
+		make_restriction(son, mother)
+		self.assertEqual(get_team_emails(self.sunday.name).without_email, [assignment.person_name])
+		self.assertTrue(any("No email goes out" in w for w in assignment.get_warnings()))
 
 	def test_an_answer_is_recorded_until_the_event_starts(self):
 		assignment = make_team_assignment(self.sunday.name, self.greeter.name, self.alice.name)

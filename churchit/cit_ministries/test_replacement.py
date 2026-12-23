@@ -23,12 +23,15 @@ from churchit.cit_ministries.member_ministry_team import (
 	get_replacement_candidates,
 	get_replacement_candidates_by_key,
 )
+from churchit.cit_people.test_household import set_adult_age
+from churchit.contacts import EMAIL_DOCTYPE
 from churchit.patches.after_install import create_unsynced_records
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
 	make_event,
 	make_person,
+	make_restriction,
 	make_team_assignment,
 	make_team_position,
 )
@@ -130,6 +133,21 @@ class TestReplacementRequests(RollbackEachTest):
 			if f"_test_replace_{name}@example.com" in call.kwargs["recipients"]
 		]
 
+	def test_a_child_is_no_candidate_for_the_person_a_restriction_names(self):
+		"""An accepted request would tell them where the child serves."""
+		set_adult_age(18)
+		frappe.db.set_value("Cit Person", self.ruth.name, "age", 10)
+		make_restriction(self.ruth.name, self.boaz.name)
+		self.assertIn(self.ruth.name, self.candidates())
+
+		make_restriction(self.ruth.name, self.member.name)
+		self.assertNotIn(self.ruth.name, self.candidates())
+		with self.assertRaisesRegex(frappe.ValidationError, "Choose someone"):
+			self.ask(self.ruth.name)
+
+	def candidates(self):
+		return {row.person for row in get_replacement_candidates_by_key(self.mine.response_key)}
+
 	def test_the_candidates_are_the_roster_people_free_to_serve_then(self):
 		frappe.set_user(self.user)
 		candidates = get_replacement_candidates(self.mine.name)
@@ -162,8 +180,8 @@ class TestReplacementRequests(RollbackEachTest):
 		self.assertEqual(self.get(self.mine.name).status, "Pending")
 
 	def test_a_request_without_an_email_waits_for_the_daily_job(self):
-		with mock.patch(f"{MEMBER}.get_primary_email", return_value=None):
-			request = self.ask(self.ruth.name)
+		frappe.db.delete(EMAIL_DOCTYPE, {"parent": self.ruth.name})
+		request = self.ask(self.ruth.name)
 
 		self.assertIsNone(request.requested_on)
 		self.assertEqual(self.emailed("ruth"), [])

@@ -27,6 +27,7 @@ from churchit.church_scope import (
 	session_church,
 	session_person,
 )
+from churchit.cit_communications.consent import closed_values, people_with_email
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import EMAIL, SMS
 from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
 	EVENT_REGISTRATIONS,
@@ -46,7 +47,8 @@ from churchit.cit_ministries.sign_up_amounts import get_amount_due, get_discount
 from churchit.cit_people.derived import warn_if_after_death
 from churchit.cit_people.matching import find_or_add_person
 from churchit.cit_people.member_access import is_member_only, is_portal_member
-from churchit.contacts import format_phone_number, get_primary_email
+from churchit.cit_people.message_readers import get_message_emails, get_protected_children
+from churchit.contacts import format_phone_number
 from churchit.ics import make_calendar, make_event
 from churchit.portal.realtime import notify, notify_person
 from churchit.questions import get_questions, validate_answers
@@ -475,21 +477,19 @@ class CitEventSignUp(Document):
 	) -> None:
 		"""Email the registrant an answer to their own request, from the Email Template *template*.
 
-		It goes to the Person's primary email, else, while there is no Person, to the sign-up's email, with no
-		consent check: the registrant asked for it, and a new guest Visitor has no consent yet. An email that
-		names a Person goes only to that Person, never to an `email` someone typed. With no outgoing email
-		account, or when the church deleted the template, nothing is sent. A failure is logged and never undoes
-		the sign-up.
+		It goes to `registrant_emails` with no consent check: the registrant asked for it, and a new guest
+		Visitor has no consent yet. With no outgoing email account, or when the church deleted the template,
+		nothing is sent. A failure is logged and never undoes the sign-up.
 		"""
-		recipient = get_primary_email("Cit Person", self.person) if self.person else self.email
-		if not (recipient and can_send_email() and frappe.db.exists("Email Template", template)):
+		recipients = self.registrant_emails
+		if not (recipients and can_send_email() and frappe.db.exists("Email Template", template)):
 			return
 
 		context = {**self.get_email_context(), **(context or {})}
 		try:
 			email = frappe.get_doc("Email Template", template).get_formatted_email(context)
 			frappe.sendmail(
-				recipients=[recipient],
+				recipients=recipients,
 				subject=email["subject"],
 				message=email["message"],
 				attachments=attachments,
@@ -502,6 +502,21 @@ class CitEventSignUp(Document):
 				reference_doctype=self.doctype,
 				reference_name=self.name,
 			)
+
+	@property
+	def registrant_emails(self) -> list[str]:
+		"""Where the registrant's emails go: their Person's (`get_message_emails`), never an `email` someone typed.
+
+		While there is no Person it is the sign-up's email. One that is closed, because a child with an active
+		Pickup Restriction holds it, gives way to where that child's emails go.
+		"""
+		if self.person:
+			people = [self.person]
+		elif not closed_values([self.email], EMAIL):
+			return [self.email] if self.email else []
+		else:
+			people = list(get_protected_children(people_with_email(self.email)))
+		return list(dict.fromkeys(email for found in get_message_emails(people).values() for email in found))
 
 	def get_email_context(self) -> dict:
 		"""What a registrant email names: the registrant's first name, the event, its date and time, who attends,

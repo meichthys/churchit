@@ -1,13 +1,16 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-"""Notification subclass that keeps role recipients inside the document's church and members to their consent."""
+"""Notification subclass that keeps role recipients inside the document's church and members to their consent.
+
+It also sends nothing to the address or number of a child with an active Pickup Restriction.
+"""
 
 import frappe
 from frappe.email.doctype.notification.notification import Notification
 
 from churchit.church_scope import document_church, has_church_access, is_multi_church
-from churchit.cit_communications.consent import refused_values
+from churchit.cit_communications.consent import closed_values, refused_values
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import EMAIL, SMS
 
 
@@ -17,14 +20,14 @@ class ScopedNotification(Notification):
 		recipients = drop_out_of_scope(recipients, doc, "email")
 		if not is_under_church_consent(doc):
 			return recipients, cc, bcc
-		return tuple(drop_refused(values, "email", EMAIL) for values in (recipients, cc, bcc))
+		return tuple(drop_refused(values, doc, "email", EMAIL) for values in (recipients, cc, bcc))
 
 	def get_receiver_list(self, doc, context, field_on_user="mobile_no", recipient_extractor_func=None):
 		receivers = super().get_receiver_list(doc, context, field_on_user, recipient_extractor_func)
 		receivers = drop_out_of_scope(receivers, doc, field_on_user)
 		if not is_under_church_consent(doc):
 			return receivers
-		return drop_refused(receivers, field_on_user, SMS)
+		return drop_refused(receivers, doc, field_on_user, SMS)
 
 
 def is_under_church_consent(doc) -> bool:
@@ -48,8 +51,8 @@ def drop_out_of_scope(values, doc, field):
 	return [value for value in values if value not in users or has_church_access(users[value].name, church)]
 
 
-def drop_refused(values, field, channel):
-	"""Remove addresses or numbers that no one holding them lets the church use on *channel*.
+def drop_refused(values, doc, field, channel):
+	"""Remove addresses or numbers that no one holding them lets the church use on *channel*, or that are closed.
 
 	A Notification has no purpose, so only consent for every purpose counts. Staff
 	logins are kept: what they receive is their work, not the church contacting them.
@@ -59,8 +62,10 @@ def drop_refused(values, field, channel):
 	staff = {
 		value for value, user in users_by_field(values, field).items() if user.user_type == "System User"
 	}
-	refused = refused_values([value for value in values if value not in staff], channel)
-	return [value for value in values if value not in refused]
+	others = [value for value in values if value not in staff]
+	person = doc.name if doc.doctype == "Cit Person" else doc.get("person")
+	left_out = refused_values(others, channel) | closed_values(others, channel, person)
+	return [value for value in values if value not in left_out]
 
 
 def users_by_field(values, field):

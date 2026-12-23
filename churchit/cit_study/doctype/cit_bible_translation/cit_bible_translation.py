@@ -85,7 +85,8 @@ class CitBibleTranslation(Document):
 	def download_text(self, from_api: bool = False):
 		"""Background job: fetch the whole translation and attach it as a private file.
 
-		A text the app ships is read from the app instead, unless *from_api* asks for the API's copy.
+		A text the app ships is read from the app instead, unless *from_api* asks for the API's copy. A
+		translation that is still Ready is read from its old file until then, and when the download fails.
 		"""
 		if not self.is_free_use:
 			return
@@ -97,7 +98,8 @@ class CitBibleTranslation(Document):
 			verse_count = scripture.count_verses(scripture.from_free_use_json(data))
 		except (requests.RequestException, KeyError, TypeError, ValueError):
 			self.log_error(_("Could not download {0} from the Free Use Bible API").format(self.name))
-			self.db_set("status", "Failed")
+			if self.status != "Ready":
+				self.db_set("status", "Failed")
 			return
 		self.attach_text(data, verse_count)
 
@@ -113,8 +115,10 @@ class CitBibleTranslation(Document):
 		return self.get_text_details(data, verse_count, text_file=None)
 
 	def attach_text(self, data, verse_count):
-		"""Replace the text file with a Free Use Bible API download and fill in what it says about itself."""
-		self.remove_text_file()
+		"""Replace the text file with a Free Use Bible API download and fill in what it says about itself.
+
+		The old file goes last, because a File is deleted from the disk at once and no rollback restores it.
+		"""
 		file = frappe.get_doc(
 			{
 				"doctype": "File",
@@ -127,6 +131,7 @@ class CitBibleTranslation(Document):
 			}
 		).insert(ignore_permissions=True)
 		self.db_set(self.get_text_details(data, verse_count, file.file_url))
+		self.remove_text_file(keep=file.name)
 		scripture.clear_cache(self.name)
 
 	def get_text_details(self, data: dict, verse_count: int, text_file: str | None) -> dict:
@@ -142,11 +147,15 @@ class CitBibleTranslation(Document):
 			"license_url": self.license_url or details.get("licenseUrl"),
 		}
 
-	def remove_text_file(self):
-		"""Delete the text's file, though text_file still names it (Frappe 17 refuses that unless forced)."""
+	def remove_text_file(self, keep: str = ""):
+		"""Delete the text's file, though text_file still names it (Frappe 17 refuses that unless forced).
+
+		*keep* names the File that has replaced it.
+		"""
 		for file in frappe.get_all(
 			"File",
 			filters={
+				"name": ("!=", keep),
 				"attached_to_doctype": self.doctype,
 				"attached_to_name": self.name,
 				"attached_to_field": "text_file",

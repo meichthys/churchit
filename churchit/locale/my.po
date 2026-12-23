@@ -6378,8 +6378,8 @@ msgstr "သတင်းလွှာသည် ဝတ်ပြုမှုတစ�
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "ကျမ်းအုပ်၊ အခန်း၊ ကျမ်းချက်နှင့် စာသား (book, chapter, verse, text) ကော်လံများပါသော CSV ဖိုင်၊ တစ်တန်းလျှင် ကျမ်းချက်တစ်ခု၊ သို့မဟုတ် Free Use Bible API ၏ complete.simple.json ဖိုင်။ ကိုယ်ပိုင်ဖိုင်အဖြစ် ပူးတွဲပါ၊ သွင်းယူထားသော စာသားကို ဝင်ရောက်ထားသူများကိုသာ ပြသသည်။"
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "ကျမ်းအုပ်၊ အခန်း၊ ကျမ်းချက်နှင့် စာသား (book, chapter, verse, text) ကော်လံများပါသော CSV ဖိုင်၊ တစ်တန်းလျှင် ကျမ်းချက်တစ်ခု၊ သို့မဟုတ် Free Use Bible API ၏ complete.json ဖိုင်။ ကိုယ်ပိုင်ဖိုင်အဖြစ် ပူးတွဲပါ၊ သွင်းယူထားသော စာသားကို ဝင်ရောက်ထားသူများကိုသာ ပြသသည်။"
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "CSV စာသား ဖိုင်တွင် ကျမ်းအုပ်၊ အခန်း၊ ကျမ်းချက်နှင့် စာသား (book, chapter, verse, text) ကော်လံများ လိုသည်။"
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit သည် တနင်္ဂနွေနံနက် ဝတ်ပြုစည်းဝေးပွဲ၊ ဆုတောင်းပွဲ၊ သခင့်ညစာ၊ နှစ်ခြင်းမင်္ဂလာနှင့် အုပ်စု အစည်းအဝေးကဲ့သို့ စုဝေးပွဲ အမျိုးအစားများဖြင့် စတင်သည်။ တပ်ဆင်မှု ဖိုဒါရှိ <b>စုဝေးပွဲ အမျိုးအစားများ</b> အောက်တွင် ထပ်ထည့်နိုင်သည်။"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit သည် မည်သည့်အသက်အရွယ် ပုဂ္ဂိုလ်ထံမှမဆို မိတ်ဆက်ကတ်ကို လက်ခံသည်။ ပုဂ္ဂိုလ်သည် <b>လူများ ဆက်တင်များ</b> ရှိ <b>လူကြီး အသက်</b> (အစပိုင်းတွင် 18) အောက် ဖြစ်လျှင် ကတ်က လိမ္မော်ရောင် သတိပေးချက် ပြပြီး ၎င်း၏ နောက်ဆက်တွဲ ကတ်ကလည်း သတိပေးချက်ဖြင့် စသည်။ ထို့ကြောင့် ဆက်သွယ်မည့်သူသည် မိဘ သို့မဟုတ် အုပ်ထိန်းသူနှင့် အရင် စကားပြောပါမည်။"
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit သည် မည်သည့်အသက်အရွယ် ပုဂ္ဂိုလ်ထံမှမဆို မိတ်ဆက်ကတ်ကို လက်ခံသည်။ ပုဂ္ဂိုလ်သည် <b>လူများ ဆက်တင်များ</b> ရှိ <b>လူကြီး အသက်</b> (အစပိုင်းတွင် 18) အောက် ဖြစ်လျှင် ကတ်က အသိပေးချက် ပြပြီး ၎င်း၏ နောက်ဆက်တွဲ ကတ်ကလည်း အသိပေးချက်ဖြင့် စသည်။ မိဘ သို့မဟုတ် အုပ်ထိန်းသူနှင့် အရင် စကားပြောလျှင် ကောင်းပါသည်။"
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit သည် ဤဆိုက်ရှိ AI ဝင်ရောက်ခွင့် (MCP) ကို ပိတ်လိုက်သည်"
@@ -18316,6 +18316,10 @@ msgstr "မက်ဆေ့ချ်: {0}"
 msgid "Messages"
 msgstr "မက်ဆေ့ချ်များ"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "ကလေးအတွက် ကန့်သတ်ချက် တစ်ခုခု တက်ကြွနေစဉ် ကလေးအတွက် မက်ဆေ့ချ်များသည် ကလေး၏ ကိုယ်ပိုင် အီးမေးလ် သို့မဟုတ် ဖုန်းသို့ မရောက်ပါ။ စာရင်းသွင်းမှု အတည်ပြုချက်များ၊ အမှုဆောင်ရန် တောင်းဆိုချက်များ၊ ပြေစာများနှင့် အသင်းတော် အီးမေးလ်များသည် ယင်းအစား အိမ်ထောင်စု၏ လူကြီးများထံ ရောက်ပါသည်။ သို့သော် ကန့်သတ်ခံရသူထံ သို့မဟုတ် ထိုသူလည်း သုံးသော အီးမေးလ် သို့မဟုတ် ဖုန်းနံပါတ်သို့ ဘယ်တော့မှ မရောက်ပါ။ ထိုသို့သော လူကြီး မကျန်လျှင် မည်သူမျှ မရပါ။ လူများ ဆက်တင်များရှိ လူကြီး အသက်သို့ ရောက်ပြီးသော ကလေးသည် မိမိ၏ မက်ဆေ့ချ်များကို ဆက်လက် ရရှိပါသည်။"
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "ဆက်သွယ်ရန် စာမျက်နှာမှ ပို့သော စာများ ဤလိပ်စာသို့ ရောက်ပါသည်။ လူတစ်ဦးတည်း၏ လိပ်စာမဟုတ်ဘဲ ရုံးလိပ်စာကဲ့သို့ တစ်ဦးဦး ဖတ်သော စာတိုက်ပုံးကို သုံးပါ။"
@@ -19095,6 +19099,10 @@ msgstr "{0} အတွက် အီးမေးလ် လိပ်စာ မရ�
 msgid "No email address on file"
 msgstr "မှတ်တမ်းတွင် အီးမေးလ် လိပ်စာ မရှိပါ"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0} ထံ အီးမေးလ် မပို့သဖြင့် တောင်းဆိုချက်ကို ၎င်း၏ ပေါ်တယ်တွင်သာ ပြပါသည်။"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "ဆိုက်တွင် အီးမေးလ် ပို့သော အကောင့် မရှိမချင်း အီးမေးလ် မပို့ပါ။ အီးမေးလ် လိပ်စာ မရှိဘဲ မိုဘိုင်းစာတို သဘောတူခွင့် မရှိသော ပုဂ္ဂိုလ်ကို ဘယ်တော့မှ မတောင်းဆိုသောကြောင့် သိမ်းသောအခါ သတိပေးချက်ကို စစ်ဆေးပါ။ စာသားများကို အီးမေးလ် ပုံစံခွက်များ အမှုတော်အဖွဲ့ တောင်းဆိုချက်၊ အမှုတော်အဖွဲ့ သတိပေးချက်၊ အမှုတော်အဖွဲ့ ငြင်းဆိုချက်နှင့် အမှုတော်အဖွဲ့ အစားထိုးမှုတို့တွင် ပြောင်းပါ။"
@@ -19638,6 +19646,10 @@ msgstr "ဆိုက်အသစ်၏ တပ်ဆင်မှု ဝီဇက�
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "စာမျက်နှာတစ်ခုတွင် (ဝဘ်ပုံစံ)၊ စာရွက်ပေါ်တွင်၊ သို့မဟုတ် တစ်စုံတစ်ဦးကို ပြောပြခြင်းဖြင့်။ ကွက်လပ်ထားပါက ဝဘ်ပုံစံ ဖြစ်သည်။"
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "ဖုန်းတွင် စာမျက်နှာကို အပေါ်မှ အောက်သို့ ဆွဲချ၍လည်း ပြန်ဖွင့်နိုင်သည်။"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "ဆိုင်းငံ့ထားသည်"
 msgid "Snoozed Until"
 msgstr "ဆိုင်းငံ့ထားသည့် ရက်"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "ထို့ကြောင့် အိမ်ထောင်စုတွင် မှန်ကန်သော လူကြီးများ ပါဝင်ပြီး တစ်ဦးစီတွင် ကိုယ်ပိုင် အီးမေးလ် သို့မဟုတ် ဖုန်း ရှိကြောင်း စစ်ဆေးပါ။ ရိုက်ထည့်ထားသော အမည်သည် Churchit ရှိ ၎င်း၏ အမည်နှင့် အတိအကျ တူမှသာ လူကြီးတစ်ဦးထံ မက်ဆေ့ချ်များ မရောက်စေရန် တားပါသည်၊ ထို့ကြောင့် ၎င်းတွင် မှတ်တမ်း ရှိလျှင် <b>ကန့်သတ်ခံရသူ</b> ကို ရွေးပါ။"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "ထို့ကြောင့် အလှူငွေများကို ထည့်၍ စစ်ဆေးပြီး စုစုပေါင်းများ မှန်မှသာ တင်သွင်းပါ။"
@@ -26668,7 +26684,7 @@ msgstr "မထုတ်ဝေရသေးသော တရားဒေသနာ�
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "သတိပေးချက်သည် ကတ်ပေါ်ရှိ <b>လူကြီး အသက်အောက်</b> အကွက်မှ လာသည်။ ကတ်ကို ဘဝအဆင့် ကလေး ဖြစ်သော ပုဂ္ဂိုလ်နှင့် ချိတ်ထားသောအခါနှင့် EvangelizeIT က ပိုငယ်သည်ဟု ပြောခဲ့သော မိတ်ဆွေကို ပို့သောအခါ Churchit က ၎င်းကို အမှန်ခြစ်သည်။ လူငယ်တစ်ဦး၏ စက္ကူကတ်ကို ထည့်သောအခါ မသိမ်းမီ အကွက်ကို အမှန်ခြစ်ပါ။ သို့မှသာ နောက်ဆက်တွဲ ကတ်လည်း သတိပေးချက် ရပါမည်။"
+msgstr "အသိပေးချက်သည် ကတ်ပေါ်ရှိ <b>လူကြီး အသက်အောက်</b> အကွက်မှ လာသည်။ ကတ်ကို ဘဝအဆင့် ကလေး ဖြစ်သော ပုဂ္ဂိုလ်နှင့် ချိတ်ထားသောအခါနှင့် EvangelizeIT က ပိုငယ်သည်ဟု ပြောခဲ့သော မိတ်ဆွေကို ပို့သောအခါ Churchit က ၎င်းကို အမှန်ခြစ်သည်။ လူငယ်တစ်ဦး၏ စက္ကူကတ်ကို ထည့်သောအခါ မသိမ်းမီ အကွက်ကို အမှန်ခြစ်ပါ။ သို့မှသာ နောက်ဆက်တွဲ ကတ်လည်း အသိပေးချက် ရပါမည်။"
 
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -27680,12 +27696,12 @@ msgstr "ဤပုဂ္ဂိုလ်သည် ချက်အောက်လ�
 msgid "This person is also on row {0}."
 msgstr "ဤပုဂ္ဂိုလ်သည် အတန်း {0} တွင်လည်း ရှိပါသည်။"
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "ဤပုဂ္ဂိုလ်သည် လူများ ဆက်တင်များရှိ လူကြီး အသက်အောက် ဖြစ်ပါသည်။ မည်သူမျှ မဆက်သွယ်မီ မိဘ သို့မဟုတ် အုပ်ထိန်းသူနှင့် စကားပြောပါ။"
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "ဤပုဂ္ဂိုလ်သည် လူများ ဆက်တင်များရှိ လူကြီး အသက်အောက် ဖြစ်ပါသည်။ မိဘ သို့မဟုတ် အုပ်ထိန်းသူနှင့် အရင် စကားပြောလျှင် ကောင်းပါသည်။"
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "ဤပုဂ္ဂိုလ်သည် လူကြီး အသက် {0} နှစ်အောက် ဖြစ်ပါသည်။ သင် မဆက်သွယ်မီ မိဘ သို့မဟုတ် အုပ်ထိန်းသူနှင့် စကားပြောပါ။"
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "ဤပုဂ္ဂိုလ်သည် လူကြီး အသက် {0} နှစ်အောက် ဖြစ်ပါသည်။ မိဘ သို့မဟုတ် အုပ်ထိန်းသူနှင့် အရင် စကားပြောလျှင် ကောင်းပါသည်။"
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "ပေးချေပြီး စာရင်းသွင်းမှ�
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "ပုဂ္ဂိုလ်တစ်ဦးသည် ငွေသား သို့မဟုတ် ချက်လက်မှတ်ဖြင့် ပေးချေသောအခါ စာရင်းသွင်းမှုကို ဖွင့်ပြီး <b>လုပ်ဆောင်ချက်များ</b> ၊ ထို့နောက် <b>အော့ဖ်လိုင်း ငွေပေးချေမှု မှတ်တမ်းတင်ရန်</b> ကို နှိပ်ကာ ငွေကို အပတ်စဉ် အလှူခံမှုတွင် ထည့်ပါ။ ထိန်းထားချိန် ပြီးဆုံးပြီးနောက် ငွေပေးချေမှု ရောက်လာလျှင် သို့မဟုတ် ပေးချေပြီး စာရင်းသွင်းမှုကို ပယ်ဖျက်ခြင်း သို့မဟုတ် ငြင်းဆိုခြင်း ခံရလျှင် ငွေပေးချေမှု အခြေအနေသည် <b>ငွေပြန်အမ်းရန် ကျန်သည်</b> ဖြစ်လာပြီး အသင်းတော် ငွေကြေးသည် သတိပေးချက်ရသည်။"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "ကန့်သတ်ချက် စတင်သောအခါ ကလေး ယခင်က ရထားသော လင့်ခ်များ အလုပ်မလုပ်တော့ပါ၊ ၎င်းတို့မှာ အမှုဆောင်ခြင်း စာမျက်နှာမှ ပြက္ခဒိန် လင့်ခ်နှင့် အမှုဆောင်ရန် တောင်းဆိုချက်များကို ဖြေသော လင့်ခ်များ ဖြစ်သည်။ ထို့နောက် Churchit သည် အဖြေမရှိသော တောင်းဆိုချက်တိုင်းအတွက် လူကြီးများကို လင့်ခ်အသစ်ဖြင့် ထပ်မေးပါသည်။ ကန့်သတ်ချက် တက်ကြွနေစဉ် ကလေးသည် ပြက္ခဒိန် လင့်ခ် အသစ် မပြုလုပ်နိုင်ပါ။"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "တရားဒေသနာတွင် လက်ကမ်းစာ ရှိလျှင် တရားဒေသနာ စာမျက်နှာသည် မှတ်ချက်များအစား လက်ကမ်းစာကို <b>တရားဒေသနာ မှတ်စု</b> အဖြစ် ပြသည်။ မှတ်ချက်များတွင် အဖြေများ ပါသဖြင့် တရားဒေသနာများ စာမျက်နှာနှင့် ပင်မစာမျက်နှာတွင် ထိုတရားဒေသနာအတွက် မှတ်ချက်များ မပြပါ။ ကွင်းပိတ်ထဲရှိ စကားလုံးတိုင်းသည် အကွက်လွတ်တစ်ခု ဖြစ်လာသည်။ အကျဉ်းချုပ်အောက်တွင် <b>ကျွန်ုပ်၏ မှတ်ချက်များ</b> အကွက်တစ်ခု ရှိသည်။ တရားနာသူ ရိုက်ထည့်သည့်အရာသည် ၎င်း၏ ကိုယ်ပိုင် ဘရောက်ဇာတွင်သာ ရှိပြီး Churchit က မရရှိပါ။ <b>ပုံနှိပ်ရန်</b> က မှတ်စုများကိုသာ ပုံနှိပ်ပြီး <b>ကူးယူရန်</b> က ဖြည့်ပြီးသော အကျဉ်းချုပ်နှင့် မှတ်စုများကို ကူးယူသည်။"
@@ -31554,10 +31574,6 @@ msgstr "{0} တွင် ဤအဆက်အသွယ် အချက်အလက
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} တွင် ဒက်စ် ဝင်ရောက်ခွင့် မရှိသောကြောင့် ဤတောင်းခံချက်သည် ၎င်း၏ လုပ်ရန်စာရင်းတွင် မရှိပါ၊ ၎င်းကိုလည်း မပြောပြခဲ့ပါ။ ကိုယ်တိုင် အသိပေးပါ။"
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} တွင် အီးမေးလ်လိပ်စာ မရှိသဖြင့် တောင်းဆိုချက်ကို ၎င်း၏ ပေါ်တယ်တွင်သာ ပြပါသည်။"
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

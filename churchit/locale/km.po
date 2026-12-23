@@ -6378,8 +6378,8 @@ msgstr "ព្រឹត្តិប័ត្រគឺជាសន្លឹកប
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "ឯកសារ CSV ដែលមានជួរឈរ book, chapter, verse និង text មួយខគម្ពីរក្នុងមួយជួរ ឬឯកសារ complete.simple.json របស់ Free Use Bible API។ សូមភ្ជាប់វាជាឯកសារឯកជន៖ អត្ថបទដែលបាននាំចូលបង្ហាញតែអ្នកប្រើប្រាស់ដែលបានចូលប៉ុណ្ណោះ។"
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "ឯកសារ CSV ដែលមានជួរឈរ book, chapter, verse និង text មួយខគម្ពីរក្នុងមួយជួរ ឬឯកសារ complete.json របស់ Free Use Bible API។ សូមភ្ជាប់វាជាឯកសារឯកជន៖ អត្ថបទដែលបាននាំចូលបង្ហាញតែអ្នកប្រើប្រាស់ដែលបានចូលប៉ុណ្ណោះ។"
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "ឯកសារអត្ថបទ CSV ត្រូវការជួរឈរ book, chapter, verse និង text។"
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit ចាប់ផ្ដើមជាមួយប្រភេទការជួបជុំដូចជាការថ្វាយបង្គំព្រឹកថ្ងៃអាទិត្យ ការប្រជុំអធិស្ឋាន ពិធីលៀងព្រះអម្ចាស់ ពិធីជ្រមុជទឹក និងកិច្ចប្រជុំក្រុម។ អ្នកអាចបន្ថែមបានទៀតក្រោម <b>ប្រភេទការជួបជុំ</b> ក្នុងថតការរៀបចំ។"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit ទទួលយកកាតស្គាល់គ្នាពីមនុស្សគ្រប់អាយុ។ ប្រសិនបើបុគ្គលនោះមានអាយុក្រោម <b>អាយុមនុស្សពេញវ័យ</b> ក្នុង <b>ការកំណត់បុគ្គល</b> (ពីដំបូង 18) កាតបង្ហាញសេចក្ដីជូនដំណឹងពណ៌ទឹកក្រូច ហើយកាតតាមដានរបស់វាក៏ចាប់ផ្ដើមដោយសេចក្ដីជូនដំណឹងដែរ ដើម្បីឱ្យអ្នកដែលតាមដាននិយាយជាមួយឪពុកម្ដាយ ឬអាណាព្យាបាលជាមុនសិន។"
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit ទទួលយកកាតស្គាល់គ្នាពីមនុស្សគ្រប់អាយុ។ ប្រសិនបើបុគ្គលនោះមានអាយុក្រោម <b>អាយុមនុស្សពេញវ័យ</b> ក្នុង <b>ការកំណត់បុគ្គល</b> (ពីដំបូង 18) កាតបង្ហាញសេចក្ដីជូនដំណឹង ហើយកាតតាមដានរបស់វាក៏ចាប់ផ្ដើមដោយសេចក្ដីជូនដំណឹងដែរ។ ជាការល្អ បើនិយាយជាមួយឪពុកម្ដាយ ឬអាណាព្យាបាលជាមុនសិន។"
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit បានបិទការចូលប្រើ AI (MCP) នៅលើគេហទំព័រនេះ"
@@ -18316,6 +18316,10 @@ msgstr "សារ៖ {0}"
 msgid "Messages"
 msgstr "សារ"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "ខណៈពេលដែលការហាមឃាត់ណាមួយសម្រាប់កុមារកំពុងសកម្ម សារសម្រាប់កុមារមិនត្រូវបានផ្ញើទៅអ៊ីមែល ឬទូរសព្ទផ្ទាល់ខ្លួនរបស់កុមារទេ។ ការបញ្ជាក់ការចុះឈ្មោះ សំណើបម្រើ បង្កាន់ដៃ និងអ៊ីមែលក្រុមជំនុំ ត្រូវបានផ្ញើទៅមនុស្សពេញវ័យនៃក្រុមគ្រួសារជំនួសវិញ ប៉ុន្តែមិនដែលផ្ញើទៅបុគ្គលដែលត្រូវបានហាមឃាត់ ឬទៅអ៊ីមែល ឬលេខទូរសព្ទដែលបុគ្គលនោះប្រើដែរឡើយ។ ប្រសិនបើគ្មានមនុស្សពេញវ័យបែបនេះនៅសល់ទេ គ្មាននរណាម្នាក់ទទួលបានសារទាំងនោះឡើយ។ កុមារដែលឈានដល់អាយុមនុស្សពេញវ័យក្នុងការកំណត់បុគ្គល នៅតែទទួលបានសាររបស់ខ្លួន។"
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "សារដែលផ្ញើពីទំព័រទំនាក់ទំនងទៅកាន់អាសយដ្ឋាននេះ។ សូមប្រើប្រអប់សំបុត្រដែលមាននរណាម្នាក់អាន ដូចជាអាសយដ្ឋានការិយាល័យ មិនមែនអាសយដ្ឋានរបស់មនុស្សម្នាក់ទេ។"
@@ -19095,6 +19099,10 @@ msgstr "គ្មានអាសយដ្ឋានអ៊ីមែលសម្រ
 msgid "No email address on file"
 msgstr "គ្មានអាសយដ្ឋានអ៊ីមែលក្នុងបញ្ជី"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "គ្មានអ៊ីមែលណាមួយត្រូវបានផ្ញើទៅ {0} ទេ ដូច្នេះសំណើបង្ហាញតែនៅក្នុងវិបផតថលរបស់ពួកគេប៉ុណ្ណោះ។"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "គ្មានអ៊ីមែលណាចេញទេ រហូតដល់គេហទំព័រមានគណនីអ៊ីមែលចេញ។ បុគ្គលដែលគ្មានអាសយដ្ឋានអ៊ីមែល និងគ្មានការយល់ព្រមទទួលសារជាអក្សរ មិនដែលត្រូវបានសុំទេ ដូច្នេះសូមពិនិត្យការព្រមាននៅពេលអ្នករក្សាទុក។ ប្ដូរពាក្យក្នុងគំរូអ៊ីមែល សំណើក្រុមព័ន្ធកិច្ច ការរំលឹកក្រុមព័ន្ធកិច្ច ការបដិសេធក្រុមព័ន្ធកិច្ច និងការជំនួសក្រុមព័ន្ធកិច្ច។"
@@ -19638,6 +19646,10 @@ msgstr "អ្នកជំនួយការរៀបចំរបស់គេហ
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "នៅលើទំព័រ (ទម្រង់បណ្ដាញ) លើក្រដាស ឬដោយប្រាប់នរណាម្នាក់។ បើទុកទទេ គឺទម្រង់បណ្ដាញ។"
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "នៅលើទូរសព្ទ អ្នកក៏អាចទាញទំព័រពីលើចុះក្រោមដើម្បីផ្ទុកវាឡើងវិញបានដែរ។"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "បានពន្យារ"
 msgid "Snoozed Until"
 msgstr "ពន្យារដល់"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "ដូច្នេះសូមពិនិត្យថា ក្រុមគ្រួសារមានមនុស្សពេញវ័យត្រឹមត្រូវ ដែលម្នាក់ៗមានអ៊ីមែល ឬទូរសព្ទផ្ទាល់ខ្លួន។ ឈ្មោះដែលបានវាយបញ្ចូលរារាំងសារមិនឱ្យទៅដល់មនុស្សពេញវ័យម្នាក់ លុះត្រាតែវាដូចគ្នាបេះបិទនឹងឈ្មោះរបស់ពួកគេក្នុង Churchit ដូច្នេះសូមជ្រើសរើស <b>អ្នកត្រូវបានហាមឃាត់</b> ប្រសិនបើពួកគេមានកំណត់ត្រា។"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "ដូច្នេះសូមបញ្ចូលតង្វាយ ពិនិត្យវា ហើយដាក់ស្នើតែនៅពេលចំនួនសរុបត្រឹមត្រូវប៉ុណ្ណោះ។"
@@ -27680,12 +27696,12 @@ msgstr "បុគ្គលនេះបានឆែកអៅរួចហើយ �
 msgid "This person is also on row {0}."
 msgstr "បុគ្គលនេះក៏នៅជួរទី {0} ដែរ។"
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "បុគ្គលនេះមានអាយុក្រោមអាយុមនុស្សពេញវ័យក្នុងការកំណត់បុគ្គល។ សូមនិយាយជាមួយឪពុកម្ដាយ ឬអាណាព្យាបាល មុនពេលនរណាម្នាក់ទាក់ទងពួកគេ។"
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "បុគ្គលនេះមានអាយុក្រោមអាយុមនុស្សពេញវ័យក្នុងការកំណត់បុគ្គល។ ជាការល្អ បើនិយាយជាមួយឪពុកម្ដាយ ឬអាណាព្យាបាលជាមុនសិន។"
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "បុគ្គលនេះមានអាយុក្រោមអាយុមនុស្សពេញវ័យ {0} ឆ្នាំ។ សូមនិយាយជាមួយឪពុកម្ដាយ ឬអាណាព្យាបាល មុនពេលអ្នកទាក់ទងពួកគេ។"
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "បុគ្គលនេះមានអាយុក្រោមអាយុមនុស្សពេញវ័យ {0} ឆ្នាំ។ ជាការល្អ បើនិយាយជាមួយឪពុកម្ដាយ ឬអាណាព្យាបាលជាមុនសិន។"
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "នៅពេលការចុះឈ្មោះដែលបានបង
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "នៅពេលបុគ្គលម្នាក់បង់ជាប្រាក់សុទ្ធ ឬសែក សូមបើកការចុះឈ្មោះ ហើយចុច <b>សកម្មភាព</b> បន្ទាប់មក <b>កត់ត្រាការទូទាត់ក្រៅប្រព័ន្ធ</b> ហើយដាក់លុយក្នុងការប្រមូលតង្វាយប្រចាំសប្ដាហ៍។ ប្រសិនបើការទូទាត់មកដល់បន្ទាប់ពីការរក្សាបញ្ចប់ ឬការចុះឈ្មោះដែលបានបង់ត្រូវបានបោះបង់ ឬបដិសេធ ស្ថានភាពការទូទាត់ក្លាយជា <b>ត្រូវសងប្រាក់វិញ</b> ហើយហិរញ្ញវត្ថុក្រុមជំនុំទទួលបានការជូនដំណឹង។"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "នៅពេលការហាមឃាត់ចាប់ផ្តើម តំណដែលកុមារបានទទួលពីមុនឈប់ដំណើរការ៖ តំណប្រតិទិនពីទំព័របម្រើ និងតំណសម្រាប់ឆ្លើយសំណើបម្រើ។ បន្ទាប់មក Churchit សួរមនុស្សពេញវ័យម្តងទៀតអំពីសំណើនីមួយៗដែលគ្មានចម្លើយ ជាមួយតំណថ្មី។ កុមារមិនអាចបង្កើតតំណប្រតិទិនថ្មីបានទេ ខណៈពេលដែលការហាមឃាត់កំពុងសកម្ម។"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "នៅពេលសេចក្ដីអធិប្បាយមានឯកសារចែក ទំព័រសេចក្ដីអធិប្បាយបង្ហាញឯកសារចែកជា <b>កំណត់ចំណាំសេចក្ដីអធិប្បាយ</b> ជំនួសកំណត់ចំណាំ។ ទំព័រសេចក្ដីអធិប្បាយ និងទំព័រដើមមិនបង្ហាញកំណត់ចំណាំសម្រាប់សេចក្ដីអធិប្បាយនោះទេ ព្រោះកំណត់ចំណាំមានចម្លើយ។ ពាក្យនីមួយៗក្នុងតង្កៀបក្លាយជាប្រអប់ទទេ។ ខាងក្រោមគ្រោងមានប្រអប់ <b>កំណត់ចំណាំរបស់ខ្ញុំ</b>។ អ្វីដែលអ្នកស្ដាប់វាយនៅក្នុងកម្មវិធីរុករករបស់ខ្លួនផ្ទាល់ ហើយ Churchit មិនទទួលវាទេ។ <b>បោះពុម្ព</b> បោះពុម្ពតែកំណត់ចំណាំប៉ុណ្ណោះ ហើយ <b>ចម្លង</b> ចម្លងគ្រោងដែលបានបំពេញ និងកំណត់ចំណាំ។"
@@ -31554,10 +31574,6 @@ msgstr "{0} គ្មានកាតនៅលើការផ្ទៀងផ្�
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} គ្មានគណនីចូលការិយាល័យ ដូច្នេះសំណើនេះមិននៅក្នុងបញ្ជីកិច្ចការត្រូវធ្វើរបស់គាត់ ហើយគាត់មិនត្រូវបានប្រាប់ទេ។ សូមប្រាប់គាត់ដោយខ្លួនឯង។"
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} គ្មានអាសយដ្ឋានអ៊ីមែលទេ ដូច្នេះសំណើបង្ហាញតែនៅក្នុងវិបផតថលរបស់ពួកគេប៉ុណ្ណោះ។"
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

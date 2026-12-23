@@ -819,6 +819,15 @@ shared classes (`t-title`, `t-label`, `t-dateline`, `rule-double`, and the `ch-i
 `ch-date` and `ch-empty` of `website.css`) and Espresso's `es-button`, never a color of its own. No app
 SCSS goes into a compiled theme: a compiled theme stays stale until someone saves it again.
 
+Small drawings help a page to say one thing: nothing is here yet, this did not load, it worked. They are
+the SVG files in `public/drawings`, which the website includes
+(`{% include "churchit/public/drawings/bell.svg" %}`) and the member app shows with
+`components/Drawing.vue`. A page shows at most one. A drawing is gray lines and one part in `--accent`, has
+no color of its own, stays hidden from screen readers and has a `width`, because a visitor's browser can
+keep an older stylesheet (`test_drawings`). `done.svg` is the green check of something that worked, alone
+or in front of a line of text (`done-line`). A motion plays once and is over in about a second; only while
+something loads may one repeat, and `prefers-reduced-motion` turns each off.
+
 Each shipped palette is a user-owned Website Theme with three Color records
 (`after_install.create_website_theme`, from `palette.PALETTES`). A test keeps every shipped palette
 readable, and `test_the_churchit_palette_is_the_member_app_look` keeps the Churchit palette and
@@ -2406,6 +2415,14 @@ member and for a save from the member app.
 `CitPerson.team_calendar_key` is at permlevel 4 (System Manager only). Code reads and writes it with
 `frappe.db`; do not read it through a document a user sees.
 
+A Pickup Restriction that starts, or names someone else, stops the links about its child that work with no
+login: `member_ministry_team.stop_sent_links` clears `team_calendar_key`, gives each assignment a new
+`response_key`, deletes the Document Share Keys of emailed prints, and lets the daily job ask and remind
+again, which reaches the Adults who get the child's messages. A merge calls it too, for the child and for
+the person a restriction names (`stop_links_after_merge`). While the child is protected, the calendar feed
+answers as for a wrong key and `make_own_calendar_key` refuses. A new link that works with no login and
+tells where someone will be has to stop there as well.
+
 A person leads a group when their Group Member row has a Group Role with `is_leader` (Leads the
 Group). Ask only `cit_people/group_leaders.py`: `get_leaders`, `is_group_leader`,
 `get_led_groups` and `require_leader`, which returns the session's Person or raises PermissionError
@@ -2519,9 +2536,13 @@ The look ("Order of Service") retunes frappe-ui's neutral tokens in one block of
 for the Standard theme: the website theme's palette (see "Public website and portal") overrides it on the
 page, accent included. The type, rules and motion are `churchit/public/css/order_of_service.css`, which
 the website shares, and the fonts come from `public/css/fonts.css`, linked in the page's head, not from
-npm. Pages are built from the components in `frontend/src/components`. Every string goes through
-`__()`, including frappe-ui props, which default to English; `babel_extractors.csv` adds the `.ts`
-files to Frappe's extraction.
+npm. Pages are built from the components in `frontend/src/components`. The church that draws itself while
+the app starts is in `frontend/index.html`. A pull at the top of a phone page reads its data again
+(`layouts/PullToRefresh.vue`): every page that calls `useLiveRefresh` takes part, so its refresh returns
+the promise of the read, and a page without live topics passes `[]`. A page that a member fills in does
+not call it, as a new read would replace what they typed. Every string goes through `__()`, including
+frappe-ui props, which default to English; `babel_extractors.csv` adds the `.ts` files to Frappe's
+extraction.
 `test_house_style` scans `.vue` and `.ts` and skips the build output. frappe-ui's `call()` and
 `createResource` send POST, which a GET-only endpoint refuses: use `useRead` and `useAction` from
 `frontend/src/api.ts`.
@@ -2576,11 +2597,12 @@ endpoint checks the event against that list. The member app links to /register f
 events it does not sign members up for itself (`portal.events.get_app_events`).
 
 Emails that answer the registrant's own request (the Sign-Up Confirmation with its `.ics` and the
-Sign-Up Payment Due) go through `CitEventSignUp.send_registrant_email`: to the Person's primary
-email, or to the sign-up's `email` only while it has no Person, with no consent check, and only when
-an outgoing account exists. Reminders go through `send()` (see "Church Emails, consent and
-bounces"). The `.ics` event comes from `get_event_calendar_file`, whose UID is the Event name, as in the
-public calendar feed.
+Sign-Up Payment Due) go through `CitEventSignUp.send_registrant_email` to `registrant_emails`: where the
+Person's messages go, or the sign-up's `email` only while it has no Person, with no consent check, and
+only when an outgoing account exists. `register.pay` gives the gateway only the typed email, never the
+one on file, because a guest may have typed a member's name and phone. Reminders go through `send()`
+(see "Church Emails, consent and bounces"). The `.ics` event comes from `get_event_calendar_file`, whose
+UID is the Event name, as in the public calendar feed.
 
 Sign-ups of a shared Event have an empty church, so every church sees them.
 
@@ -2718,8 +2740,24 @@ Redis for `TEXT_CACHE_SECONDS`. Only a shipped text is cached once for the bench
 under the hash of the app's own file (`scripture.get_cache_key`). Never name a shared key from a
 value that a site's data can set, such as a File `content_hash`: one site could then fill the cache
 that every site on the bench reads. A translation with its own text file uses the site key
-`bible_text:<name>`. To ship another free text, add its gzipped JSON to that folder and
-run `use_shipped_text` from a versioned patch.
+`bible_text:<name>`.
+
+Read the API's `complete.json`, never its `complete.simple.json`, which puts no space between two
+parts of a verse: "Jesus saith unto him,I am the way". `scripture.join_verses` gives each verse one
+text, for a download and for a church's import, and leaves a text that is joined already as it is.
+The API trims the parts, so they don't say where a space belongs. `scripture.Spacing` learns it from
+the translation itself. Try a change to it on whole Bibles in several scripts, because a rule that is
+right for English is wrong for French, Serbian or Chinese.
+
+To ship another free text, run
+`bench --site <site> execute churchit.scripture.write_shipped_text --args "['BSB']"` with its id in
+the API, which writes its file into that folder, and run `use_shipped_text` from a versioned patch.
+The same command makes the file of a shipped text again, with the same bytes when the text is the
+same.
+
+To make every site take its texts from the API again, call `queue_download(from_api=True)` from a
+versioned patch and leave the status alone (`download_bible_texts_again`). A translation that is Ready
+is read from its old file until the new one is there, and it stays Ready when the download fails.
 
 ## Bible memory
 
@@ -3059,7 +3097,8 @@ form. The matcher links no card without one, so the card's follow-up reason asks
 
 No card is refused for age, and nobody has to give one: everyone counts as an adult until something says
 otherwise. `under_adult_age` puts a notice on the card's form and at the start of the follow-up card's
-reason (`describe_request`). The guest sets it with the web form's gray box ("Under 18?"),
+reason (`describe_request`). It recommends talking with a parent or guardian first and never requires
+it, so keep it blue. The guest sets it with the web form's gray box ("Under 18?"),
 `people_provider.receive_contact` when the other app says that `is_adult` is false, and `process` when the
 card's person has the Life Stage Child. The Adult Age in People Settings is the only number: other apps
 get it from `people_provider.get_adult_age` or `connected_sites.get_connection`, so write no age of your
@@ -3168,6 +3207,19 @@ and the copy apply. Giving statements are the exception: they are tax receipts, 
 `CitGivingStatement.send_by_email` sends them with `frappe.sendmail` and the Giving Statement Email
 Template, as Online Donation sends its receipt, with no consent check (a global unsubscribe still
 stops them; see "Giving and the fund ledger").
+
+No message goes to the own address of a child with an active Pickup Restriction, because the restricted
+person may read it. `message_readers.get_message_readers(people, channel)` says who gets the messages meant
+for each person: the person, or for such a child the household Adults whom no restriction on the child
+names and whose address no restricted person holds too, or nobody. `send` applies it and fills the
+copy with the child's names, and it returns the child, not the Adult. A Church Email applies it in
+`get_readers`. Code that calls `frappe.sendmail` itself (sign-up answers, ministry team emails, receipts,
+giving statements) takes the addresses from `message_readers.get_message_emails` or `get_message_email`, never
+from `contacts.get_primary_email`, which only says what is on file. Where only an address is known, such
+as in a Notification or an email that someone typed, `consent.closed_values` says which ones not to use.
+Code that adds a household's members to a message takes them from `message_readers.get_household_members`,
+which leaves out the restricted person. Never tell the sender why a child got nothing: Church Staff may
+not read a Pickup Restriction.
 
 `send(..., PUSH, ...)` sends a push notification: *subject* is the title and *text* the plain-text
 body (a push with no text is refused). A click opens *url*, a page of this site. Without it the

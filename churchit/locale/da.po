@@ -6378,8 +6378,8 @@ msgstr "En Ugeseddel er det printede ark til én gudstjeneste. Vælg dens Arrang
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "En CSV-fil med kolonnerne book, chapter, verse og text, ét vers pr. række, eller en complete.simple.json-fil fra Free Use Bible API. Vedhæft den som en privat fil: en importeret tekst vises kun for brugere, der er logget ind."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "En CSV-fil med kolonnerne book, chapter, verse og text, ét vers pr. række, eller en complete.json-fil fra Free Use Bible API. Vedhæft den som en privat fil: en importeret tekst vises kun for brugere, der er logget ind."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "En CSV-tekstfil skal have kolonnerne book, chapter, verse og text."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit starter med arrangementstyper som Søndagsgudstjeneste, Bønnemøde, Nadver, Dåb og Gruppemøde. Du kan tilføje flere under <b>Arrangementstyper</b> i mappen Opsætning."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit tager imod et Kontaktkort fra personer i alle aldre. Hvis personen er under <b>Voksenalder</b> i <b>Personindstillinger</b> (først 18), viser kortet en orange besked, og opfølgningskortet begynder også med en, så den, der følger op, først taler med en forælder eller værge."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit tager imod et Kontaktkort fra personer i alle aldre. Hvis personen er under <b>Voksenalder</b> i <b>Personindstillinger</b> (først 18), viser kortet en besked, og opfølgningskortet begynder også med en. Det er en god idé at tale med en forælder eller værge først."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit slog AI-adgang (MCP) fra på dette websted"
@@ -18316,6 +18316,10 @@ msgstr "Besked: {0}"
 msgid "Messages"
 msgstr "Beskeder"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Så længe et forbud for barnet er aktivt, sendes beskeder til barnet ikke til barnets egen e-mail eller telefon. Bekræftelser på tilmelding, anmodninger om tjeneste, kvitteringer og Kirkens e-mails sendes i stedet til de Voksne i husstanden, men aldrig til den begrænsede person eller til en e-mail eller et telefonnummer, som den person også bruger. Hvis der ikke er en sådan Voksen tilbage, får ingen dem. Et barn, der har nået Voksenalder i Personindstillinger, får stadig sine egne beskeder."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Beskeder fra siden Kontakt sendes til denne adresse. Brug en postkasse, som nogen læser, f.eks. en kontoradresse og ikke en enkelt persons adresse."
@@ -19095,6 +19099,10 @@ msgstr "Ingen e-mailadresse for {0}."
 msgid "No email address on file"
 msgstr "Ingen e-mailadresse registreret"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Der sendes ingen e-mail til {0}, så anmodningen vises kun i vedkommendes portal."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "Ingen e-mail sendes, før webstedet har en E-mailkonto til udgående e-mail. En person uden e-mailadresse og uden samtykke til SMS bliver aldrig spurgt, så tjek advarslen, når du gemmer. Ændr teksten i e-mailskabelonerne Anmodning til tjenesteteam, Påmindelse til tjenesteteam, Afslag fra tjenesteteam og Erstatning i tjenesteteam."
@@ -19638,6 +19646,10 @@ msgstr "Opsætningsguiden på et nyt websted har et trin, <b>Missionærer, du st
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "På en side (Webformular), på papir eller ved at fortælle det til nogen. Tomt betyder Webformular."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "På en telefon kan du også trække en side ned fra toppen for at genindlæse den."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "Udsat"
 msgid "Snoozed Until"
 msgstr "Udsat til"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Kontrollér derfor, at husstanden har de rigtige Voksne, hver med sin egen e-mail eller telefon. Et indtastet navn holder kun beskeder fra en Voksen, når det er præcis personens navn i Churchit, så vælg <b>Begrænset person</b>, hvis vedkommende har en post."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "Så indtast gaverne, kontrollér dem, og indsend først, når totalerne er rigtige."
@@ -27680,12 +27696,12 @@ msgstr "Denne person er tjekket ud, så deres check-in kan ikke fortrydes."
 msgid "This person is also on row {0}."
 msgstr "Denne person står også på række {0}."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Denne person er under Voksenalder i Personindstillinger. Tal med en forælder eller værge, før nogen kontakter personen."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Denne person er under Voksenalder i Personindstillinger. Det er en god idé at tale med en forælder eller værge først."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Denne person er under voksenalderen på {0} år. Tal med en forælder eller værge, før du kontakter personen."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Denne person er under voksenalderen på {0} år. Det er en god idé at tale med en forælder eller værge først."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "Når en betalt tilmelding annulleres eller afvises eller mister sin plad
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "Når en person betaler kontant eller med check, skal du åbne tilmeldingen og klikke på <b>Handlinger</b> og derefter <b>Registrer betaling uden for systemet</b> og lægge pengene i den ugentlige kollekt. Hvis en betaling kommer, efter at reservationen sluttede, eller en betalt tilmelding annulleres eller afvises, bliver betalingsstatus <b>Refusion udestår</b>, og Kirkens økonomi får en påmindelse."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "Når et forbud begynder, holder de links, som barnet har fået tidligere, op med at virke: kalenderlinket fra siden Tjeneste og de links, der besvarer anmodninger om tjeneste. Churchit spørger derefter de Voksne igen om hver anmodning uden svar, med et nyt link. Barnet kan ikke lave et nyt kalenderlink, så længe et forbud er aktivt."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "Når en prædiken har et prædikenark, viser prædikenens side prædikenarket som <b>Prædiknoter</b> i stedet for noterne. Siden Prædikener og forsiden viser så ingen noter for den prædiken, fordi noterne rummer svarene. Hvert ord i parentes bliver et tomt felt. Under gennemgangen er der et felt <b>Mine noter</b>. Det, en tilhører skriver, bliver i tilhørerens egen browser, og Churchit modtager det ikke. <b>Udskriv</b> udskriver kun noterne, og <b>Kopiér</b> kopierer den udfyldte gennemgang og noterne."
@@ -31554,10 +31574,6 @@ msgstr "{0} har intet kort i denne bekræftelse af kontaktoplysninger."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} har intet login til skrivebordet, så denne anmodning er ikke på vedkommendes ToDo-liste, og vedkommende fik ikke besked. Giv selv besked."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} har ingen e-mailadresse, så anmodningen vises kun i vedkommendes portal."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

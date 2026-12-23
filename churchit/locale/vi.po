@@ -6378,8 +6378,8 @@ msgstr "Bản tin là tờ in cho một buổi thờ phượng. Chọn Buổi nh
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "Một tệp CSV có các cột book, chapter, verse và text, mỗi câu một dòng, hoặc một tệp complete.simple.json của Free Use Bible API. Hãy đính kèm dưới dạng tệp riêng tư: văn bản đã nhập chỉ hiển thị cho người dùng đã đăng nhập."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "Một tệp CSV có các cột book, chapter, verse và text, mỗi câu một dòng, hoặc một tệp complete.json của Free Use Bible API. Hãy đính kèm dưới dạng tệp riêng tư: văn bản đã nhập chỉ hiển thị cho người dùng đã đăng nhập."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "Tệp văn bản CSV cần các cột book, chapter, verse và text."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit bắt đầu với các loại buổi nhóm như Buổi thờ phượng sáng Chúa Nhật, Buổi nhóm cầu nguyện, Tiệc Thánh, Báp-têm và Họp nhóm. Bạn có thể thêm nhiều loại hơn dưới <b>Loại buổi nhóm</b> trong thư mục Cấu hình."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit nhận Thẻ kết nối từ người ở mọi độ tuổi. Nếu người đó dưới <b>Tuổi người lớn</b> trong <b>Cài đặt người</b> (ban đầu là 18), thẻ hiện một lưu ý màu cam, và thẻ theo dõi của nó cũng bắt đầu bằng một lưu ý, để người liên hệ nói chuyện với cha mẹ hoặc người giám hộ trước."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit nhận Thẻ kết nối từ người ở mọi độ tuổi. Nếu người đó dưới <b>Tuổi người lớn</b> trong <b>Cài đặt người</b> (ban đầu là 18), thẻ hiện một lưu ý, và thẻ theo dõi của nó cũng bắt đầu bằng một lưu ý. Nên nói chuyện với cha mẹ hoặc người giám hộ trước."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit đã tắt quyền truy cập AI (MCP) trên website này"
@@ -18316,6 +18316,10 @@ msgstr "Tin nhắn: {0}"
 msgid "Messages"
 msgstr "Tin nhắn"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Trong khi trẻ có bất kỳ hạn chế nào đang hoạt động, tin nhắn cho trẻ không được gửi đến email hay điện thoại riêng của trẻ. Xác nhận đăng ký, lời mời phục vụ, biên nhận và Email Hội Thánh được gửi cho những Người lớn trong hộ gia đình, nhưng không bao giờ gửi cho người bị hạn chế, hoặc đến email hay số điện thoại mà người đó cũng dùng. Nếu không còn Người lớn nào như vậy, không ai nhận được. Một trẻ đã đến Tuổi người lớn trong Cài đặt người vẫn nhận tin nhắn của chính mình."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Tin nhắn gửi từ trang Liên hệ sẽ đến địa chỉ này. Hãy dùng một hộp thư có người đọc, chẳng hạn địa chỉ văn phòng, chứ không phải địa chỉ cá nhân."
@@ -19095,6 +19099,10 @@ msgstr "Không có địa chỉ email cho {0}."
 msgid "No email address on file"
 msgstr "Chưa có địa chỉ email trong hồ sơ"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Không có email nào được gửi cho {0}, nên lời mời chỉ hiện trong cổng thông tin của họ."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "Không có email nào được gửi đi cho đến khi website có Tài khoản email gửi đi. Người không có địa chỉ email và không đồng ý nhận tin nhắn thì không bao giờ được mời, nên hãy xem cảnh báo khi bạn lưu. Hãy đổi nội dung trong các Bản mẫu email Yêu cầu đội phục vụ, Nhắc nhở đội phục vụ, Từ chối đội phục vụ và Thay thế đội phục vụ."
@@ -19638,6 +19646,10 @@ msgstr "Trình hướng dẫn cấu hình của một website mới có bước 
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "Trên một trang (Web Form), trên giấy, hoặc bằng cách nói với ai đó. Để trống là Web Form."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "Trên điện thoại, bạn cũng có thể kéo một trang từ trên xuống để tải lại."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "Đã hoãn"
 msgid "Snoozed Until"
 msgstr "Hoãn đến"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Vì vậy, hãy kiểm tra rằng hộ gia đình có đúng những Người lớn cần có, mỗi người có email hoặc điện thoại riêng. Tên được gõ chỉ ngăn tin nhắn đến một Người lớn khi trùng khớp hoàn toàn với tên của họ trong Churchit, nên hãy chọn <b>Người bị hạn chế</b> nếu họ có hồ sơ."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "Vì vậy hãy nhập các của dâng, kiểm tra, và chỉ gửi khi các tổng đã đúng."
@@ -27680,12 +27696,12 @@ msgstr "Người này đã check-out, nên không thể hoàn tác check-in củ
 msgid "This person is also on row {0}."
 msgstr "Người này cũng có ở hàng {0}."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Người này dưới Tuổi người lớn trong Cài đặt người. Hãy nói chuyện với cha mẹ hoặc người giám hộ trước khi bất kỳ ai liên hệ với người này."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Người này dưới Tuổi người lớn trong Cài đặt người. Nên nói chuyện với cha mẹ hoặc người giám hộ trước."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Người này dưới tuổi người lớn là {0}. Hãy nói chuyện với cha mẹ hoặc người giám hộ trước khi bạn liên hệ với người này."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Người này dưới tuổi người lớn là {0}. Nên nói chuyện với cha mẹ hoặc người giám hộ trước."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "Khi một đăng ký tham gia đã thanh toán bị hủy hoặc từ ch
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "Khi một người thanh toán bằng tiền mặt hoặc séc, hãy mở đăng ký tham gia và nhấn <b>Chức năng</b>, rồi <b>Ghi nhận thanh toán ngoại tuyến</b>, và đưa số tiền vào đợt thu dâng hiến hàng tuần. Nếu khoản thanh toán đến sau khi thời hạn giữ chỗ đã hết, hoặc đăng ký tham gia đã thanh toán bị hủy hoặc từ chối, trạng thái thanh toán trở thành <b>Cần hoàn tiền</b> và Tài chính Hội Thánh nhận một cảnh báo."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "Khi một hạn chế bắt đầu, các liên kết mà trẻ đã nhận trước đó sẽ ngừng hoạt động: liên kết lịch từ trang Phục vụ, và các liên kết để trả lời lời mời phục vụ. Sau đó Churchit hỏi lại những Người lớn về mỗi lời mời chưa được trả lời, với một liên kết mới. Trẻ không thể tạo liên kết lịch mới trong khi một hạn chế đang hoạt động."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "Khi một bài giảng có Dàn bài, trang bài giảng hiện dàn bài là <b>Ghi chú bài giảng</b> thay cho ghi chú. Khi đó trang Bài giảng và trang chủ không hiện ghi chú nào cho bài giảng đó, vì ghi chú chứa đáp án. Mỗi từ trong ngoặc trở thành một ô trống. Bên dưới dàn bài là ô <b>Ghi chú của tôi</b>. Những gì người nghe gõ vẫn nằm trong trình duyệt của họ, và Churchit không nhận được. <b>In</b> chỉ in ghi chú, và <b>Sao chép</b> sao chép dàn bài đã điền và ghi chú."
@@ -31554,10 +31574,6 @@ msgstr "{0} không có thẻ nào trong Xác minh thông tin liên hệ này."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} không có tài khoản bàn làm việc, nên yêu cầu này không nằm trong danh sách Việc cần làm của họ và họ chưa được báo. Hãy tự báo cho họ."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} không có địa chỉ email, nên lời mời chỉ hiện trong cổng thông tin của họ."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

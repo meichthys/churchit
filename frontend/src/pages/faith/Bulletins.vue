@@ -50,6 +50,7 @@
 				</ul>
 				<EmptyState
 					v-else
+					drawing="bulletin"
 					:title="__('No bulletins yet')"
 					:body="
 						__(

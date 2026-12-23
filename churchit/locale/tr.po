@@ -6378,8 +6378,8 @@ msgstr "Bülten, tek bir tapınma için basılı sayfadır. Faaliyetini seçin; 
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "book, chapter, verse ve text sütunlarından oluşan, her satırda bir ayet bulunan bir CSV dosyası veya Free Use Bible API'nin complete.simple.json dosyası. Özel dosya olarak ekleyin: içe aktarılan metin yalnızca oturum açmış kullanıcılara gösterilir."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "book, chapter, verse ve text sütunlarından oluşan, her satırda bir ayet bulunan bir CSV dosyası veya Free Use Bible API'nin complete.json dosyası. Özel dosya olarak ekleyin: içe aktarılan metin yalnızca oturum açmış kullanıcılara gösterilir."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "Bir CSV metin dosyasında book, chapter, verse ve text sütunları gerekir."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit, Pazar Sabah Tapınması, Dua Buluşması, Rab'bin Sofrası, Vaftiz ve Grup Buluşması gibi faaliyet türleriyle başlar. Kurulum klasöründeki <b>Faaliyet Türleri</b> altında daha fazlasını ekleyebilirsiniz."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit her yaştan kişinin Tanışma Kartını kabul eder. Kişi <b>Birey Ayarları</b>'ndaki <b>Yetişkinlik Yaşı</b>'nın (başlangıçta 18) altındaysa kart turuncu bir uyarı gösterir ve takip kartı da bir uyarıyla başlar. Böylece takip eden kişi önce bir ebeveyn veya vasi ile konuşur."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit her yaştan kişinin Tanışma Kartını kabul eder. Kişi <b>Birey Ayarları</b>'ndaki <b>Yetişkinlik Yaşı</b>'nın (başlangıçta 18) altındaysa kart bir not gösterir ve takip kartı da bir notla başlar. Önce bir ebeveyni veya vasisi ile konuşmak iyi olur."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit bu sitede yapay zekâ erişimini (MCP) kapattı"
@@ -18316,6 +18316,10 @@ msgstr "Mesaj: {0}"
 msgid "Messages"
 msgstr "Mesajlar"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Çocukla ilgili herhangi bir kısıtlama etkin olduğu sürece, çocuğa yönelik mesajlar çocuğun kendi e-postasına veya telefonuna gitmez. Kayıt onayları, hizmet talepleri, makbuzlar ve Kilise E-postaları bunun yerine hanedeki Yetişkinlere gider, ama kısıtlanan kişiye veya o kişinin de kullandığı bir e-postaya ya da telefon numarasına asla gitmez. Böyle bir Yetişkin kalmazsa bunları kimse almaz. Birey Ayarları'ndaki Yetişkinlik Yaşına ulaşmış bir çocuk kendi mesajlarını almaya devam eder."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "İletişim sayfasından gönderilen iletiler bu adrese gider. Bir kişinin adresi değil, ofis adresi gibi birinin düzenli okuduğu bir posta kutusu kullanın."
@@ -19095,6 +19099,10 @@ msgstr "{0} için e-posta adresi yok."
 msgid "No email address on file"
 msgstr "Kayıtlı e-posta adresi yok"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0} için e-posta gönderilmez, bu yüzden talep yalnızca portalında görünür."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "Sitede bir giden E-posta Hesabı olana kadar hiçbir e-posta gönderilmez. E-posta adresi ve kısa mesaj izni olmayan bir bireye hiçbir zaman sorulmaz, bu yüzden kaydederken uyarıyı kontrol edin. Metinleri Hizmet Ekibi Teklifi, Hizmet Ekibi Hatırlatması, Hizmet Ekibi Reddi ve Hizmet Ekibi Yedeği E-posta Şablonlarında değiştirin."
@@ -19638,6 +19646,10 @@ msgstr "Yeni bir sitenin kurulum sihirbazında <b>Desteklediğiniz Misyonerler</
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "Bir sayfada (Web Formu), kâğıt üzerinde veya birine söyleyerek. Boş bırakılırsa Web Formu'dur."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "Telefonda bir sayfayı yukarıdan aşağı çekerek de yeniden yükleyebilirsiniz."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "Ertelendi"
 msgid "Snoozed Until"
 msgstr "Erteleme Tarihi"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Bu yüzden hanede doğru Yetişkinlerin bulunduğunu ve her birinin kendi e-postası veya telefonu olduğunu kontrol edin. Yazılan bir ad, yalnızca Churchit'teki adıyla tam olarak aynıysa mesajların bir Yetişkine gitmesini engeller, bu yüzden kişinin kaydı varsa <b>Kısıtlanan Kişi</b> alanında onu seçin."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "Bu yüzden sunuları girin, kontrol edin ve yalnızca toplamlar doğru olduğunda gönderin."
@@ -26668,7 +26684,7 @@ msgstr "Yayınlanmamış bir vaazın notları ve her Yazıya Dökülmüş Metin 
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "Uyarı, karttaki <b>Yetişkinlik Yaşının Altında</b> kutusundan gelir. Kart, Yaşam Evresi Çocuk olan bir bireye bağlandığında ve EvangelizeIT yaşının daha küçük olduğunu söyleyen bir arkadaşı gönderdiğinde Churchit bu kutuyu işaretler. Yaşı küçük birinin kâğıt kartını girerken kaydetmeden önce kutuyu işaretleyin, böylece takip kartı da uyarıyı alır."
+msgstr "Not, karttaki <b>Yetişkinlik Yaşının Altında</b> kutusundan gelir. Kart, Yaşam Evresi Çocuk olan bir bireye bağlandığında ve EvangelizeIT yaşının daha küçük olduğunu söyleyen bir arkadaşı gönderdiğinde Churchit bu kutuyu işaretler. Yaşı küçük birinin kâğıt kartını girerken kaydetmeden önce kutuyu işaretleyin, böylece takip kartı da notu alır."
 
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -27680,12 +27696,12 @@ msgstr "Bu birey check-out yaptı, bu yüzden check-in'i geri alınamaz."
 msgid "This person is also on row {0}."
 msgstr "Bu birey {0}. satırda da var."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Bu kişi, Birey Ayarları'ndaki Yetişkinlik Yaşı'nın altında. Biri onunla iletişime geçmeden önce bir ebeveyni veya vasisi ile konuşun."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Bu kişi, Birey Ayarları'ndaki Yetişkinlik Yaşı'nın altında. Önce bir ebeveyni veya vasisi ile konuşmak iyi olur."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Bu kişi {0} olan yetişkinlik yaşının altında. Onunla iletişime geçmeden önce bir ebeveyni veya vasisi ile konuşun."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Bu kişi {0} olan yetişkinlik yaşının altında. Önce bir ebeveyni veya vasisi ile konuşmak iyi olur."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "Ödenmiş bir başvuru iptal edildiğinde, geri çevrildiğinde veya yer
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "Bir birey nakit veya çekle ödediğinde başvuruyu açın ve <b>İşlemler</b> ve ardından <b>Çevrimdışı Ödemeyi Kaydet</b> düğmesine tıklayın ve parayı haftalık tahsilata koyun. Ödeme tutma süresi bittikten sonra gelirse veya ödenmiş bir başvuru iptal edilir ya da geri çevrilirse ödeme durumu <b>İade Bekliyor</b> olur ve Kilise Finansı bir uyarı alır."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "Bir kısıtlama başladığında, çocuğun daha önce aldığı bağlantılar çalışmaz olur: Hizmet sayfasındaki takvim bağlantısı ve hizmet taleplerini yanıtlayan bağlantılar. Churchit daha sonra yanıtlanmamış her talebi yeni bir bağlantıyla Yetişkinlere yeniden sorar. Bir kısıtlama etkin olduğu sürece çocuk yeni bir takvim bağlantısı oluşturamaz."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "Bir vaazın Çalışma Kâğıdı varsa vaaz sayfası, notların yerine çalışma kâğıdını <b>Vaaz Notları</b> olarak gösterir. Notlar cevapları tuttuğundan Vaazlar sayfası ve ana sayfa o vaaz için not göstermez. Parantez içindeki her kelime boş bir kutu olur. Ana hattın altında bir <b>Notlarım</b> kutusu vardır. Dinleyicinin yazdığı kendi tarayıcısında kalır ve Churchit onu almaz. <b>Yazdır</b> yalnızca notları yazdırır, <b>Kopyala</b> ise doldurulmuş ana hattı ve notları kopyalar."
@@ -31554,10 +31574,6 @@ msgstr "{0} için bu İletişim Bilgisi Doğrulama'da kart yok."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} adlı kişinin masaüstü girişi yok, bu yüzden bu istek Yapılacaklar listesinde değil ve kendisine haber verilmedi. Ona kendiniz haber verin."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} için e-posta adresi yok, bu yüzden talep yalnızca portalında görünür."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

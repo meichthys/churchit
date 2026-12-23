@@ -23,12 +23,14 @@ from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_t
 	send_team_emails,
 	send_team_emails_now,
 )
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
 	force_single_church,
 	make_event,
 	make_person,
+	make_restriction,
 	make_team_assignment,
 	make_team_position,
 	pop_logs,
@@ -82,7 +84,11 @@ class TestMinistryTeamTexts(RollbackEachTest):
 		"""The text copies of *key* about *assignment*, as the people they went to."""
 		copies = frappe.get_all(
 			"Communication",
-			filters={"send_key": key, "communication_medium": "SMS", "reference_doctype": "Cit Person"},
+			filters={
+				"send_key": ("like", f"{key}-%"),
+				"communication_medium": "SMS",
+				"reference_doctype": "Cit Person",
+			},
 			fields=["name", "reference_name", "content"],
 		)
 		linked = set(
@@ -215,6 +221,32 @@ class TestMinistryTeamTexts(RollbackEachTest):
 		self.assertEqual(self.emailed(ann), ["_test_text_team_ann@example.com"])
 		self.assertEqual(len(self.texts(ann, "request")), 1)
 		gateway.assert_called_once()
+
+	def test_a_protected_childs_request_waits_for_the_text_to_the_unrestricted_adult(self):
+		set_adult_age(18)
+		_family, _father, mother, son = make_protected_household()
+		position = make_team_position("_Test Text Protected", [son])
+		assignment = make_team_assignment(self.sunday, position.name, son)
+		record([mother], SMS, GIVEN, SERVING)
+		self.use_the_real_send_sms(allowed_roles=[])
+		frappe.set_user(self.manager())
+		self.assertEqual(send_team_emails_now(), 0)
+
+		frappe.set_user("Administrator")
+		self.assertEqual(send_team_emails(), 2)
+		self.assertEqual(self.emailed(assignment), ["_test_protected_mother@example.com"])
+		[text] = self.texts(assignment, "request")
+		self.assertEqual(text.reference_name, mother)
+		self.assertIn("Tim", text.content)
+
+		# Her answer link stops with the next restriction, so a new one goes out.
+		make_restriction(son, None, restricted_name="_Test Stranger")
+		self.assertEqual(send_team_emails(), 2)
+		self.assertEqual(send_team_emails(), 0)
+		new_key = frappe.db.get_value(ASSIGNMENT, assignment.name, "response_key")
+		self.assertEqual(
+			[f"?key={new_key}" in copy.content for copy in self.texts(assignment, "request")].count(True), 1
+		)
 
 	def test_a_church_manager_texts_when_sms_settings_allows_the_role(self):
 		gateway = self.use_the_real_send_sms(allowed_roles=["Church Manager"])

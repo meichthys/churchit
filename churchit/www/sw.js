@@ -3,9 +3,10 @@
 // or another user's. All it keeps is the offline page, shown when a navigation
 // fails instead of the browser's error. Served from www/ so its scope is the
 // site root, which /assets could not give it.
-const CACHE = "churchit-v1";
+// A new name makes installed apps fetch the offline page again.
+const CACHE = "churchit-v2";
 const OFFLINE_URL = "/offline";
-const OFFLINE_ICON = "/assets/churchit/icons/pwa/icon-192.png";
+const APP_ICON = "/assets/churchit/icons/pwa/icon-192.png";
 // The status bar icon on Android, which only draws the shape of a picture.
 const BADGE_ICON = "/assets/churchit/icons/pwa/badge-96.png";
 
@@ -13,7 +14,7 @@ self.addEventListener("install", (event) => {
 	event.waitUntil(
 		caches
 			.open(CACHE)
-			.then((cache) => cache.addAll([OFFLINE_URL, OFFLINE_ICON]))
+			.then((cache) => cache.add(OFFLINE_URL))
 			.then(() => self.skipWaiting()),
 	);
 });
@@ -54,7 +55,7 @@ self.addEventListener("push", (event) => {
 	event.waitUntil(
 		self.registration.showNotification(message.title || "", {
 			body: message.body || "",
-			icon: OFFLINE_ICON,
+			icon: APP_ICON,
 			badge: BADGE_ICON,
 			data: { url: message.url || "/" },
 		}),

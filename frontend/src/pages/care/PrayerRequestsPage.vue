@@ -117,6 +117,7 @@
 				</ul>
 				<EmptyState
 					v-else
+					drawing="prayer"
 					:title="__('Nothing here yet')"
 					:body="
 						__(

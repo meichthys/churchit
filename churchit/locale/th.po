@@ -6378,8 +6378,8 @@ msgstr "สูจิบัตรคือแผ่นที่พิมพ์ส
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "ไฟล์ CSV ที่มีคอลัมน์ book, chapter, verse และ text โดยหนึ่งข้อต่อหนึ่งแถว หรือไฟล์ complete.simple.json ของ Free Use Bible API แนบเป็นไฟล์ส่วนตัว เพราะข้อความที่นำเข้าจะแสดงเฉพาะผู้ใช้ที่เข้าสู่ระบบ"
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "ไฟล์ CSV ที่มีคอลัมน์ book, chapter, verse และ text โดยหนึ่งข้อต่อหนึ่งแถว หรือไฟล์ complete.json ของ Free Use Bible API แนบเป็นไฟล์ส่วนตัว เพราะข้อความที่นำเข้าจะแสดงเฉพาะผู้ใช้ที่เข้าสู่ระบบ"
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "ไฟล์ข้อความ CSV ต้องมีคอลัมน์ book, chapter, verse และ text"
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit เริ่มต้นด้วยประเภทกิจกรรม เช่น การนมัสการเช้าวันอาทิตย์ การประชุมอธิษฐาน พิธีมหาสนิท บัพติศมา และการประชุมกลุ่ม คุณเพิ่มได้อีกใต้ <b>ประเภทกิจกรรม</b> ในโฟลเดอร์การตั้งค่า"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit รับการ์ดแนะนำตัวจากคนทุกวัย ถ้าบุคคลนั้นอายุต่ำกว่า <b>อายุที่ถือเป็นผู้ใหญ่</b> ใน <b>การตั้งค่าบุคคล</b> (เริ่มต้นที่ 18) การ์ดจะแสดงข้อความแจ้งสีส้ม และการ์ดติดตามก็จะขึ้นต้นด้วยข้อความแจ้งเช่นกัน เพื่อให้ผู้ที่ติดตามพูดคุยกับพ่อแม่หรือผู้ปกครองก่อน"
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit รับการ์ดแนะนำตัวจากคนทุกวัย ถ้าบุคคลนั้นอายุต่ำกว่า <b>อายุที่ถือเป็นผู้ใหญ่</b> ใน <b>การตั้งค่าบุคคล</b> (เริ่มต้นที่ 18) การ์ดจะแสดงข้อความแจ้ง และการ์ดติดตามก็จะขึ้นต้นด้วยข้อความแจ้งเช่นกัน แนะนำให้พูดคุยกับพ่อแม่หรือผู้ปกครองก่อน"
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit ปิดการเข้าถึง AI (MCP) บนไซต์นี้แล้ว"
@@ -18316,6 +18316,10 @@ msgstr "ข้อความ: {0}"
 msgid "Messages"
 msgstr "ข้อความ"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "ขณะที่เด็กมีข้อจำกัดใดก็ตามที่ใช้งานอยู่ ข้อความสำหรับเด็กจะไม่ส่งไปยังอีเมลหรือโทรศัพท์ของเด็กเอง การยืนยันการลงทะเบียน คำขอให้รับใช้ ใบเสร็จ และอีเมลคริสตจักรจะส่งไปยังผู้ใหญ่ของครัวเรือนแทน แต่จะไม่ส่งไปยังบุคคลที่ถูกจำกัด หรือไปยังอีเมลหรือหมายเลขโทรศัพท์ที่บุคคลนั้นใช้ด้วย หากไม่เหลือผู้ใหญ่เช่นนั้น จะไม่มีใครได้รับ เด็กที่มีอายุถึงอายุที่ถือเป็นผู้ใหญ่ในการตั้งค่าบุคคลยังได้รับข้อความของตนเอง"
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "ข้อความที่ส่งจากหน้าติดต่อจะไปที่ที่อยู่นี้ ใช้กล่องจดหมายที่มีคนอ่าน เช่น อีเมลสำนักงาน ไม่ใช่ที่อยู่ของคนใดคนหนึ่ง"
@@ -19095,6 +19099,10 @@ msgstr "ไม่มีที่อยู่อีเมลสำหรับ {0
 msgid "No email address on file"
 msgstr "ไม่มีที่อยู่อีเมลในระบบ"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "ไม่มีอีเมลส่งถึง {0} ดังนั้นคำขอจะแสดงเฉพาะในพอร์ทัลของเขา"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "จะไม่มีอีเมลส่งออกจนกว่าไซต์จะมีบัญชีอีเมลขาออก บุคคลที่ไม่มีที่อยู่อีเมลและไม่ได้ยินยอมรับ SMS จะไม่ถูกขอ ดังนั้นให้ดูคำเตือนเมื่อบันทึก เปลี่ยนถ้อยคำในแม่แบบอีเมล คำขอทีมพันธกิจ การเตือนทีมพันธกิจ การปฏิเสธของทีมพันธกิจ และการแทนที่ของทีมพันธกิจ"
@@ -19638,6 +19646,10 @@ msgstr "ตัวช่วยตั้งค่าของไซต์ใหม
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "บนหน้าเว็บ (ฟอร์มเว็บ) บนกระดาษ หรือโดยบอกใครสักคน ถ้าเว้นว่างคือฟอร์มเว็บ"
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "บนโทรศัพท์ คุณยังดึงหน้าลงจากด้านบนเพื่อโหลดใหม่ได้"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "เลื่อนเตือนอยู่"
 msgid "Snoozed Until"
 msgstr "เลื่อนเตือนถึง"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "ดังนั้นให้ตรวจสอบว่าครัวเรือนมีผู้ใหญ่ที่ถูกต้อง และแต่ละคนมีอีเมลหรือโทรศัพท์ของตนเอง ชื่อที่พิมพ์จะกันข้อความไม่ให้ถึงผู้ใหญ่คนหนึ่งก็ต่อเมื่อตรงกับชื่อของเขาใน Churchit ทุกประการ ดังนั้นให้เลือก <b>บุคคลที่ถูกจำกัด</b> หากเขามีระเบียน"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "ดังนั้นให้ป้อนเงินถวาย ตรวจสอบ และส่งเมื่อยอดรวมถูกต้องเท่านั้น"
@@ -27680,12 +27696,12 @@ msgstr "บุคคลนี้เช็กเอาต์แล้ว ดั�
 msgid "This person is also on row {0}."
 msgstr "บุคคลนี้อยู่ในแถว {0} ด้วย"
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "บุคคลนี้อายุต่ำกว่าอายุที่ถือเป็นผู้ใหญ่ในการตั้งค่าบุคคล โปรดพูดคุยกับพ่อแม่หรือผู้ปกครองก่อนที่ใครจะติดต่อบุคคลนี้"
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "บุคคลนี้อายุต่ำกว่าอายุที่ถือเป็นผู้ใหญ่ในการตั้งค่าบุคคล แนะนำให้พูดคุยกับพ่อแม่หรือผู้ปกครองก่อน"
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "บุคคลนี้อายุต่ำกว่าอายุที่ถือเป็นผู้ใหญ่ ซึ่งคือ {0} ปี โปรดพูดคุยกับพ่อแม่หรือผู้ปกครองก่อนที่คุณจะติดต่อบุคคลนี้"
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "บุคคลนี้อายุต่ำกว่าอายุที่ถือเป็นผู้ใหญ่ ซึ่งคือ {0} ปี แนะนำให้พูดคุยกับพ่อแม่หรือผู้ปกครองก่อน"
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "เมื่อการลงชื่อที่ชำระแล้
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "เมื่อบุคคลชำระด้วยเงินสดหรือเช็ค ให้เปิดการลงชื่อแล้วคลิก <b>การกระทำ</b> แล้ว <b>บันทึกการชำระเงินนอกระบบ</b> และนำเงินไปรวมในรอบรับถวายประจำสัปดาห์ หากการชำระเงินมาถึงหลังการกันที่นั่งสิ้นสุด หรือการลงชื่อที่ชำระแล้วถูกยกเลิกหรือตอบปฏิเสธ สถานะการชำระเงินจะเป็น <b>รอคืนเงิน</b> และการเงินคริสตจักรจะได้รับการแจ้งเตือน"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "เมื่อข้อจำกัดเริ่มต้น ลิงก์ที่เด็กเคยได้รับก่อนหน้านี้จะใช้ไม่ได้อีก ได้แก่ ลิงก์ปฏิทินจากหน้าการรับใช้ และลิงก์สำหรับตอบคำขอให้รับใช้ จากนั้น Churchit จะถามผู้ใหญ่อีกครั้งเกี่ยวกับคำขอแต่ละรายการที่ยังไม่มีคำตอบ พร้อมลิงก์ใหม่ เด็กสร้างลิงก์ปฏิทินใหม่ไม่ได้ขณะที่มีข้อจำกัดใช้งานอยู่"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "เมื่อคำเทศนามีเอกสารประกอบ หน้าคำเทศนาจะแสดงเอกสารประกอบเป็น <b>หมายเหตุคำเทศนา</b> แทนหมายเหตุ หน้าคำเทศนาและหน้าแรกจึงไม่แสดงหมายเหตุของคำเทศนานั้น เพราะหมายเหตุมีเฉลย คำแต่ละคำในวงเล็บจะกลายเป็นช่องว่าง ใต้เค้าโครงมีช่อง <b>หมายเหตุของฉัน</b> สิ่งที่ผู้ฟังพิมพ์จะอยู่ในเบราว์เซอร์ของเขาเอง และ Churchit ไม่ได้รับ <b>พิมพ์</b> พิมพ์เฉพาะหมายเหตุ และ <b>คัดลอก</b> คัดลอกเค้าโครงที่กรอกแล้วและหมายเหตุ"
@@ -31554,10 +31574,6 @@ msgstr "{0} ไม่มีการ์ดในการยืนยันข�
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} ไม่มีบัญชีเข้าเดสก์ คำขอนี้จึงไม่อยู่ในรายการสิ่งที่ต้องทำของเขาและเขาไม่ได้รับแจ้ง โปรดแจ้งให้เขาทราบเอง"
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} ไม่มีที่อยู่อีเมล ดังนั้นคำขอจะแสดงเฉพาะในพอร์ทัลของเขา"
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

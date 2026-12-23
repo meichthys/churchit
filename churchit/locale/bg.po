@@ -6378,8 +6378,8 @@ msgstr "Бюлетинът е отпечатаният лист за едно б
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "CSV файл с колоните book, chapter, verse и text, по един стих на ред, или файл complete.simple.json от Free Use Bible API. Прикачете го като частен файл: импортираният текст се показва само на влезли потребители."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "CSV файл с колоните book, chapter, verse и text, по един стих на ред, или файл complete.json от Free Use Bible API. Прикачете го като частен файл: импортираният текст се показва само на влезли потребители."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "CSV текстов файл изисква колоните book, chapter, verse и text."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit започва с видове мероприятия като Неделно утринно богослужение, Молитвено събрание, Господна вечеря, Кръщение и Събрание на група. Можете да добавите още под <b>Видове мероприятия</b> в папката Настройка."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit приема Карта за връзка от човек на всяка възраст. Ако лицето е под <b>Възрастта за възрастен</b> в <b>Настройки за хората</b> (първоначално 18), картата показва оранжево съобщение, а картата за проследяване също започва с такова, така че който се свързва с лицето, първо да говори с родител или настойник."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit приема Карта за връзка от човек на всяка възраст. Ако лицето е под <b>Възрастта за възрастен</b> в <b>Настройки за хората</b> (първоначално 18), картата показва съобщение, а картата за проследяване също започва с такова. Добре е първо да поговорите с родител или настойник."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit изключи достъпа на ИИ (MCP) на този сайт"
@@ -18316,6 +18316,10 @@ msgstr "Съобщение: {0}"
 msgid "Messages"
 msgstr "Съобщения"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Докато е активно което и да е ограничение за детето, съобщенията за детето не отиват на собствения му имейл или телефон. Потвържденията за записване, заявките за служение, разписките и имейлите на църквата отиват вместо това при възрастните от домакинството, но никога при лицето с ограничение или на имейл или телефонен номер, който и това лице използва. Ако не остане такъв възрастен, никой не ги получава. Дете, което е навършило възрастта за възрастен в Настройки за хората, продължава да получава собствените си съобщения."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Съобщенията, изпратени от страницата за контакт, отиват на този адрес. Използвайте кутия, която някой чете, например офисен адрес, а не личен адрес на един човек."
@@ -19095,6 +19099,10 @@ msgstr "Няма имейл адрес за {0}."
 msgid "No email address on file"
 msgstr "Няма имейл адрес в записите"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "До {0} не се изпраща имейл, затова заявката се показва само в неговия портал."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "Никакъв имейл не излиза, докато сайтът няма изходящ Имейл акаунт. Лице без имейл адрес и без съгласие за SMS никога не се пита, затова проверете предупреждението, когато запазвате. Променете думите в шаблоните за имейл Заявка към екип на служение, Напомняне към екип на служение, Отказ от екип на служение и Замяна в екип на служение."
@@ -19638,6 +19646,10 @@ msgstr "Съветникът за настройка на нов сайт има
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "На страница (Уеб формуляр), на хартия или като е казано на някого. Празно означава Уеб формуляр."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "На телефон можете и да издърпате страницата отгоре надолу, за да я презаредите."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "Отложено"
 msgid "Snoozed Until"
 msgstr "Отложено до"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Затова проверете дали в домакинството са вписани правилните възрастни, всеки със собствен имейл или телефон. Въведено име спира съобщенията до възрастен само когато е точно името му в Churchit, затова изберете <b>Лице с ограничение</b>, ако то има запис."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "Затова въведете даровете, проверете ги и потвърдете само когато общите суми са верни."
@@ -27680,12 +27696,12 @@ msgstr "Това лице е изписано, затова чекирането
 msgid "This person is also on row {0}."
 msgstr "Това лице е и на ред {0}."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Това лице е под Възрастта за възрастен в Настройки за хората. Говорете с родител или настойник, преди някой да се свърже с него."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Това лице е под Възрастта за възрастен в Настройки за хората. Добре е първо да поговорите с родител или настойник."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Това лице е под възрастта за възрастен ({0} години). Говорете с родител или настойник, преди да се свържете с него."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Това лице е под възрастта за възрастен ({0} години). Добре е първо да поговорите с родител или настойник."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "Когато платено записване е анулирано и�
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "Когато лице плати в брой или с чек, отворете записването и щракнете върху <b>Действия</b>, после <b>Записване на плащане извън системата</b> и сложете парите в седмичната колекта. Ако плащане пристигне, след като задържането е свършило, или платено записване е анулирано или отклонено, статусът на плащането става <b>Дължи се възстановяване</b> и Финанси на църквата получава сигнал."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "Когато започне ограничение, връзките, които детето е получило по-рано, спират да работят: връзката към календара от страницата Служене и връзките за отговор на заявки за служение. След това Churchit пита отново възрастните за всяка заявка без отговор, с нова връзка. Детето не може да направи нова връзка към календара, докато е активно ограничение."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "Когато проповедта има Конспект, страницата ѝ показва конспекта като <b>Бележки към проповедта</b> вместо бележките. Страницата Проповеди и началната страница тогава не показват бележки за тази проповед, защото бележките съдържат отговорите. Всяка дума в скоби става празно поле. Под плана има поле <b>Моите бележки</b>. Каквото слушателят напише, остава в неговия браузър и Churchit не го получава. <b>Печат</b> отпечатва само бележките, а <b>Копиране</b> копира попълнения план и бележките."
@@ -31554,10 +31574,6 @@ msgstr "{0} няма карта в тази Проверка на данните
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} няма вход в бюрото, затова тази заявка не е в списъка му със задачи за изпълнение и той не е уведомен. Уведомете го сами."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} няма имейл адрес, затова заявката се показва само в неговия портал."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

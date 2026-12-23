@@ -6378,8 +6378,8 @@ msgstr "Axborotnoma bitta ibodat uchun chop etiladigan varaq. Uning Yigʻilishin
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "book, chapter, verse va text ustunlari bor CSV fayl (har qatorda bitta oyat) yoki Free Use Bible API ning complete.simple.json fayli. Uni xususiy fayl sifatida biriktiring: import qilingan matn faqat tizimga kirgan foydalanuvchilarga koʻrsatiladi."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "book, chapter, verse va text ustunlari bor CSV fayl (har qatorda bitta oyat) yoki Free Use Bible API ning complete.json fayli. Uni xususiy fayl sifatida biriktiring: import qilingan matn faqat tizimga kirgan foydalanuvchilarga koʻrsatiladi."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "CSV matn fayli uchun book, chapter, verse va text ustunlari kerak."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit Yakshanba ertalabki ibodati, Duo uchrashuvi, Rabbimizning kechki taomi, Suvga choʻmish va Guruh uchrashuvi kabi yigʻilish turlari bilan boshlanadi. Koʻproq turlarni Sozlash papkasidagi <b>Yigʻilish turlari</b> ostida qoʻshishingiz mumkin."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit Tanishuv kartasini har qanday yoshdagi kishidan qabul qiladi. Agar shaxs <b>Odamlar sozlamalari</b> dagi <b>Katta yoshli yoshi</b> dan (dastlab 18) kichik boʻlsa, karta toʻq sariq ogohlantirish koʻrsatadi va uning qayta bogʻlanish kartasi ham ogohlantirish bilan boshlanadi. Shunda bogʻlanadigan kishi avval ota-onasi yoki vasiysi bilan gaplashadi."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit Tanishuv kartasini har qanday yoshdagi kishidan qabul qiladi. Agar shaxs <b>Odamlar sozlamalari</b> dagi <b>Katta yoshli yoshi</b> dan (dastlab 18) kichik boʻlsa, karta eslatma koʻrsatadi va uning qayta bogʻlanish kartasi ham eslatma bilan boshlanadi. Avval ota-onasi yoki vasiysi bilan gaplashgan maʼqul."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit bu saytda SI ga kirishni (MCP) oʻchirdi"
@@ -18316,6 +18316,10 @@ msgstr "Xabar: {0}"
 msgid "Messages"
 msgstr "Xabarlar"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Bolaga oid biror cheklov faol ekan, bola uchun xabarlar uning oʻz elektron pochtasi yoki telefoniga bormaydi. Roʻyxatdan oʻtish tasdiqlari, xizmat soʻrovlari, kvitansiyalar va Jamoat xabarnomalari buning oʻrniga xonadondagi Katta yoshlilarga boradi, lekin hech qachon cheklangan shaxsga yoki u ham foydalanadigan elektron pochta yoki telefon raqamiga bormaydi. Agar bunday Katta yoshli qolmasa, ularni hech kim olmaydi. Odamlar sozlamalaridagi Katta yoshli yoshiga yetgan bola oʻz xabarlarini olishda davom etadi."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Aloqa sahifasidan yuborilgan xabarlar shu manzilga boradi. Bir kishining manzilidan emas, kimdir oʻqiydigan pochta qutisidan, masalan ofis manzilidan foydalaning."
@@ -19095,6 +19099,10 @@ msgstr "{0} uchun elektron pochta manzili yoʻq."
 msgid "No email address on file"
 msgstr "Elektron pochta manzili saqlanmagan"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0} ga elektron xat yuborilmaydi, shuning uchun soʻrov faqat uning portalida koʻrinadi."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "Saytda chiquvchi Elektron pochta hisobi boʻlmaguncha hech qanday elektron xat ketmaydi. Elektron pochta manzili ham, SMS roziligi ham yoʻq shaxsdan hech qachon soʻralmaydi, shuning uchun saqlaganingizda ogohlantirishni tekshiring. Soʻzlarni Xizmat jamoasi soʻrovi, Xizmat jamoasi eslatmasi, Xizmat jamoasidan voz kechish va Xizmat jamoasida almashtirish elektron pochta shablonlarida oʻzgartiring."
@@ -19638,6 +19646,10 @@ msgstr "Yangi saytning sozlash ustasida <b>Siz qoʻllab-quvvatlaydigan missioner
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "Sahifada (Veb-shakl), qogʻozda yoki kimgadir aytib. Boʻsh qolsa, Veb-shakl hisoblanadi."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "Telefonda sahifani yuqoridan pastga tortib ham qayta yuklashingiz mumkin."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "Keyinga qoldirilgan"
 msgid "Snoozed Until"
 msgstr "Shu sanagacha keyinga qoldirilgan"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Shuning uchun xonadonda toʻgʻri Katta yoshlilar koʻrsatilganini va har birining oʻz elektron pochtasi yoki telefoni borligini tekshiring. Yozilgan ism Churchitdagi ismi bilan aynan bir xil boʻlgandagina xabarlarni Katta yoshlidan toʻsadi, shuning uchun uning yozuvi boʻlsa, <b>Cheklangan shaxs</b> maydonida uni tanlang."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "Shuning uchun hadyalarni kiriting, tekshiring va faqat jami toʻgʻri boʻlganda yuboring."
@@ -26668,7 +26684,7 @@ msgstr "Nashr qilinmagan vaʼzning eslatmalari va har bir Matn yozuvi jamoat yoz
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "Ogohlantirish kartadagi <b>Katta yoshli yoshidan kichik</b> katakchasidan keladi. Karta Hayot bosqichi Bola boʻlgan shaxsga bogʻlanganda va EvangelizeIT yoshi kichikroq ekanini aytgan doʻstni yuborganda, Churchit uni belgilaydi. Yoshi kichik kishining qogʻoz kartasini kiritayotganda, saqlashdan oldin katakchani belgilang, shunda qayta bogʻlanish kartasida ham ogohlantirish boʻladi."
+msgstr "Eslatma kartadagi <b>Katta yoshli yoshidan kichik</b> katakchasidan keladi. Karta Hayot bosqichi Bola boʻlgan shaxsga bogʻlanganda va EvangelizeIT yoshi kichikroq ekanini aytgan doʻstni yuborganda, Churchit uni belgilaydi. Yoshi kichik kishining qogʻoz kartasini kiritayotganda, saqlashdan oldin katakchani belgilang, shunda qayta bogʻlanish kartasida ham eslatma boʻladi."
 
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -27680,12 +27696,12 @@ msgstr "Bu shaxs ketishni qayd etgan, shuning uchun uning kelish qaydini bekor q
 msgid "This person is also on row {0}."
 msgstr "Bu shaxs {0}-qatorda ham bor."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Bu shaxs Odamlar sozlamalaridagi Katta yoshli yoshidan kichik. Kimdir u bilan bogʻlanishidan oldin ota-onasi yoki vasiysi bilan gaplashing."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Bu shaxs Odamlar sozlamalaridagi Katta yoshli yoshidan kichik. Avval ota-onasi yoki vasiysi bilan gaplashgan maʼqul."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Bu shaxs katta yoshli yoshi boʻlgan {0} yoshdan kichik. U bilan bogʻlanishdan oldin ota-onasi yoki vasiysi bilan gaplashing."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Bu shaxs katta yoshli yoshi boʻlgan {0} yoshdan kichik. Avval ota-onasi yoki vasiysi bilan gaplashgan maʼqul."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "Toʻlangan roʻyxatdan oʻtish bekor qilinganda, rad etilganda yoki oʻr
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "Shaxs naqd yoki chek bilan toʻlaganda roʻyxatdan oʻtishni oching va <b>Harakatlar</b>, keyin <b>Oflayn toʻlovni qayd etish</b> tugmasini bosing va pulni haftalik hadyalar toʻplamiga qoʻying. Toʻlov ushlab turish tugagandan keyin kelsa yoki toʻlangan roʻyxatdan oʻtish bekor qilinsa yoki rad etilsa, toʻlov holati <b>Pul qaytarilishi kerak</b> boʻladi va Jamoat moliyasi ogohlantirish oladi."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "Cheklov boshlanganda, bola avval olgan havolalar ishlamay qoladi: Xizmat sahifasidagi taqvim havolasi va xizmat soʻrovlariga javob beradigan havolalar. Keyin Churchit javobsiz qolgan har bir soʻrov haqida Katta yoshlilardan yangi havola bilan yana soʻraydi. Cheklov faol ekan, bola yangi taqvim havolasini yarata olmaydi."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "Vaʼzda Ish varagʻi boʻlsa, vaʼz sahifasi ish varagʻini eslatmalar oʻrniga <b>Vaʼz eslatmalari</b> sifatida koʻrsatadi. Shunda Vaʼzlar sahifasi va bosh sahifa bu vaʼz uchun eslatmalarni koʻrsatmaydi, chunki eslatmalarda javoblar bor. Qavs ichidagi har bir soʻz boʻsh katakka aylanadi. Rejaning ostida <b>Mening eslatmalarim</b> katagi bor. Tinglovchi yozgan narsa oʻzining brauzerida qoladi va Churchit uni olmaydi. <b>Chop etish</b> faqat eslatmalarni chop etadi, <b>Nusxalash</b> esa toʻldirilgan reja va eslatmalardan nusxa oladi."
@@ -31554,10 +31574,6 @@ msgstr "{0} ning bu Aloqa maʼlumotlarini tekshirishda kartasi yoʻq."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} ning ish stoliga kirishi yoʻq, shuning uchun bu soʻrov uning Bajarish roʻyxatida emas va unga aytilmadi. Oʻzingiz xabar bering."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} ning elektron pochta manzili yoʻq, shuning uchun soʻrov faqat uning portalida koʻrinadi."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

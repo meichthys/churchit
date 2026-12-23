@@ -6,7 +6,8 @@
 		class="border-t border-outline-gray-1 py-10 text-center"
 		role="alert"
 	>
-		<p class="t-dateline is-large text-ink-gray-8">
+		<Drawing name="cloud" />
+		<p class="t-dateline is-large mt-5 text-ink-gray-8">
 			{{ __("This did not load") }}
 		</p>
 		<p class="mx-auto mt-2 max-w-[30rem] text-p-lg text-ink-gray-6">
@@ -39,6 +40,8 @@
 import { Button } from "frappe-ui";
 
 import { errorText } from "@/api";
+
+import Drawing from "./Drawing.vue";
 
 withDefaults(
 	defineProps<{

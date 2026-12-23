@@ -18,8 +18,10 @@
 
 	{% if replaced_by %}
 		<p><b>{{ _("Your place went to {0}.").format(replaced_by | e) }}</b></p>
-	{% elif request.status != "Pending" %}
-		<p><b>{{ _("You accepted.") if request.status == "Accepted" else _("You declined.") }}</b></p>
+	{% elif request.status == "Accepted" %}
+		<p class="done-line">{% include "churchit/public/drawings/done.svg" %}<b>{{ _("You accepted.") }}</b></p>
+	{% elif request.status == "Declined" %}
+		<p><b>{{ _("You declined.") }}</b></p>
 	{% endif %}
 	{% if (replaced_by or request.status != "Pending") and "ministry-team" not in get_switched_off_pages() %}
 		<p><a href="/ministry-team">{{ _("See all your serving requests") }}</a></p>

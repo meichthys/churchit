@@ -6378,8 +6378,8 @@ msgstr "சபை மடல் என்பது ஓர் ஆராதனை�
 
 #. Description of the 'Text File' (Attach) field in DocType 'Cit Bible
 #. Translation'
-msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.simple.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
-msgstr "book, chapter, verse, text என்ற நெடுவரிசைகளுடன், ஒரு வரிசைக்கு ஒரு வசனமாக உள்ள CSV கோப்பு, அல்லது Free Use Bible API-இன் complete.simple.json கோப்பு. இதைத் தனிப்பட்ட கோப்பாக இணைக்கவும்: இறக்குமதி செய்த உரை உள்நுழைந்த பயனர்களுக்கு மட்டுமே காட்டப்படும்."
+msgid "A CSV file with the columns book, chapter, verse and text, one verse to a row, or a Free Use Bible API complete.json file. Attach it as a private file, because an imported text is only shown to signed-in users."
+msgstr "book, chapter, verse, text என்ற நெடுவரிசைகளுடன், ஒரு வரிசைக்கு ஒரு வசனமாக உள்ள CSV கோப்பு, அல்லது Free Use Bible API-இன் complete.json கோப்பு. இதைத் தனிப்பட்ட கோப்பாக இணைக்கவும்: இறக்குமதி செய்த உரை உள்நுழைந்த பயனர்களுக்கு மட்டுமே காட்டப்படும்."
 
 msgid "A CSV text file needs the columns book, chapter, verse and text."
 msgstr "CSV உரைக் கோப்புக்கு book, chapter, verse மற்றும் text நெடுவரிசைகள் தேவை."
@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit ஞாயிறு காலை ஆராதனை, ஜெபக் கூட்டம், திருவிருந்து, ஞானஸ்நானம், குழுக் கூட்டம் போன்ற கூடுகை வகைகளுடன் தொடங்கும். அமைவு கோப்புறையில் <b>கூடுகை வகைகளின்</b> கீழ் மேலும் சேர்க்கலாம்."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "எந்த வயதினரின் அறிமுக அட்டையையும் Churchit ஏற்கும். அந்த நபர் <b>நபர் அமைப்புகளில்</b> உள்ள <b>பெரியவர் வயதுக்குக்</b> (தொடக்கத்தில் 18) கீழ் இருந்தால், அட்டை ஓர் ஆரஞ்சு நிற அறிவிப்பைக் காட்டும், அதன் பின்தொடர்வு அட்டையும் ஓர் அறிவிப்புடன் தொடங்கும். இதனால் பின்தொடர்பவர் முதலில் பெற்றோர் அல்லது பாதுகாவலரிடம் பேசுவார்."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "எந்த வயதினரின் அறிமுக அட்டையையும் Churchit ஏற்கும். அந்த நபர் <b>நபர் அமைப்புகளில்</b> உள்ள <b>பெரியவர் வயதுக்குக்</b> (தொடக்கத்தில் 18) கீழ் இருந்தால், அட்டை ஓர் அறிவிப்பைக் காட்டும், அதன் பின்தொடர்வு அட்டையும் ஓர் அறிவிப்புடன் தொடங்கும். முதலில் பெற்றோர் அல்லது பாதுகாவலரிடம் பேசுவது நல்லது."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit இந்தத் தளத்தில் AI அணுகலை (MCP) அணைத்தது"
@@ -18316,6 +18316,10 @@ msgstr "செய்தி: {0}"
 msgid "Messages"
 msgstr "செய்திகள்"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "குழந்தைக்கான ஏதேனும் ஒரு கட்டுப்பாடு செயலில் இருக்கும் வரை, குழந்தைக்கான செய்திகள் குழந்தையின் சொந்த மின்னஞ்சலுக்கோ தொலைபேசிக்கோ செல்லாது. பதிவு உறுதிப்படுத்தல்கள், ஊழியக் கோரிக்கைகள், ரசீதுகள் மற்றும் சபை மின்னஞ்சல்கள் அதற்குப் பதிலாக வீட்டாரில் உள்ள பெரியவர்களுக்குச் செல்லும், ஆனால் கட்டுப்படுத்தப்பட்ட நபருக்கோ அந்த நபரும் பயன்படுத்தும் மின்னஞ்சல் அல்லது தொலைபேசி எண்ணுக்கோ ஒருபோதும் செல்லாது. அத்தகைய பெரியவர் யாரும் இல்லையென்றால், அவை யாருக்கும் கிடைக்காது. நபர் அமைப்புகளில் உள்ள பெரியவர் வயதை அடைந்த குழந்தை தனது செய்திகளைத் தொடர்ந்து பெறும்."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "தொடர்புப் பக்கத்திலிருந்து அனுப்பப்படும் செய்திகள் இந்த முகவரிக்குச் செல்லும். ஒருவரின் தனிப்பட்ட முகவரி அல்லாமல், அலுவலக முகவரி போல யாராவது படிக்கும் அஞ்சல்பெட்டியைப் பயன்படுத்தவும்."
@@ -19095,6 +19099,10 @@ msgstr "{0}-க்கு மின்னஞ்சல் முகவரி இ�
 msgid "No email address on file"
 msgstr "மின்னஞ்சல் முகவரி பதிவில் இல்லை"
 
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0} க்கு மின்னஞ்சல் எதுவும் அனுப்பப்படாது, எனவே கோரிக்கை அவர்களின் போர்டலில் மட்டுமே தெரியும்."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
 msgstr "தளத்தில் வெளிச்செல்லும் மின்னஞ்சல் கணக்கு இருக்கும் வரை எந்த மின்னஞ்சலும் போகாது. மின்னஞ்சல் முகவரியும் குறுஞ்செய்தி ஒப்புதலும் இல்லாத நபரிடம் ஒருபோதும் கேட்கப்படாது, எனவே சேமிக்கும்போது எச்சரிக்கையைச் சரிபார்க்கவும். வார்த்தைகளை மின்னஞ்சல் வார்ப்புருக்கள் ஊழிய அணிக் கோரிக்கை, ஊழிய அணி நினைவூட்டல், ஊழிய அணி மறுப்பு, ஊழிய அணி மாற்றீடு ஆகியவற்றில் மாற்றவும்."
@@ -19638,6 +19646,10 @@ msgstr "புதிய தளத்தின் அமைவு வழிகா
 #. Connection Card'
 msgid "On a page (Web Form), on paper, or by telling someone. Blank is Web Form."
 msgstr "ஒரு பக்கத்தில் (இணையப் படிவம்), காகிதத்தில், அல்லது ஒருவரிடம் சொல்வதன் மூலம். காலியாக இருந்தால் இணையப் படிவம்."
+
+#. Paragraph text in the Manual: Website Workspace
+msgid "On a phone, you can also pull a page down from the top to load it again."
+msgstr "கைபேசியில், பக்கத்தை மேலிருந்து கீழே இழுத்தும் மீண்டும் ஏற்றலாம்."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "On a saved alms request, click <b>View</b>, then <b>Case Notes</b>, to read the notes about the person receiving the alms. To add a note in the Benevolence category, click <b>Actions</b>, then <b>Add Case Note</b>. For a Family, the notes go on its primary contact, or on the Requester if the family doesn't have one. Only the Pastoral Care team and the Church Managers can read Benevolence notes, so the finance team doesn't see them."
@@ -24405,6 +24417,10 @@ msgstr "ஒத்திவைக்கப்பட்டது"
 msgid "Snoozed Until"
 msgstr "ஒத்திவைக்கப்பட்ட தேதி"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "எனவே வீட்டாரில் சரியான பெரியவர்கள் பட்டியலிடப்பட்டுள்ளார்களா, ஒவ்வொருவருக்கும் சொந்த மின்னஞ்சல் அல்லது தொலைபேசி உள்ளதா என்று சரிபார்க்கவும். தட்டச்சு செய்த பெயர் Churchit இல் உள்ள அவர்களின் பெயருடன் சரியாகப் பொருந்தினால் மட்டுமே ஒரு பெரியவருக்குச் செய்திகள் செல்வதைத் தடுக்கும், எனவே அவர்களுக்குப் பதிவு இருந்தால் <b>கட்டுப்படுத்தப்பட்ட நபர்</b> என்பதைத் தேர்ந்தெடுக்கவும்."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
 msgstr "எனவே காணிக்கைகளை உள்ளிட்டு, சரிபார்த்து, மொத்தங்கள் சரியாக இருக்கும்போது மட்டுமே சமர்ப்பிக்கவும்."
@@ -27680,12 +27696,12 @@ msgstr "இந்த நபர் செக்-அவுட் செய்ய�
 msgid "This person is also on row {0}."
 msgstr "இந்த நபர் வரிசை {0}-இலும் இருக்கிறார்."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "இவர் நபர் அமைப்புகளில் உள்ள பெரியவர் வயதுக்குக் கீழ் உள்ளவர். யாரும் இவரைத் தொடர்புகொள்ளும் முன், பெற்றோர் அல்லது பாதுகாவலரிடம் பேசவும்."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "இவர் நபர் அமைப்புகளில் உள்ள பெரியவர் வயதுக்குக் கீழ் உள்ளவர். முதலில் பெற்றோர் அல்லது பாதுகாவலரிடம் பேசுவது நல்லது."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "இவர் பெரியவர் வயதான {0} வயதுக்குக் கீழ் உள்ளவர். இவரைத் தொடர்புகொள்ளும் முன், பெற்றோர் அல்லது பாதுகாவலரிடம் பேசவும்."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "இவர் பெரியவர் வயதான {0} வயதுக்குக் கீழ் உள்ளவர். முதலில் பெற்றோர் அல்லது பாதுகாவலரிடம் பேசுவது நல்லது."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -29670,6 +29686,10 @@ msgstr "செலுத்தப்பட்ட பெயர்ப்பதி�
 msgid "When a person pays in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>, and put the money in the weekly collection. If a payment arrives after the hold has ended, or a paid sign-up is cancelled or declined, the payment status becomes <b>Refund Due</b> and Church Finance gets an alert."
 msgstr "ஒருவர் ரொக்கமாகவோ காசோலையாகவோ செலுத்தும்போது, பெயர்ப்பதிவைத் திறந்து <b>செயல்கள்</b>, பிறகு <b>ஆஃப்லைன் கட்டணத்தைப் பதிவுசெய்</b> என்பதைக் கிளிக் செய்து, பணத்தை வாராந்திரக் காணிக்கைச் சேகரிப்பில் வைக்கவும். தடுப்பு முடிந்த பிறகு கட்டணம் வந்தால், அல்லது செலுத்தப்பட்ட பெயர்ப்பதிவு ரத்து செய்யப்பட்டால் அல்லது ஏற்க மறுக்கப்பட்டால், கட்டண நிலை <b>பணம் திருப்பித் தர வேண்டும்</b> என்று மாறும், சபை நிதி நிர்வாகம் ஓர் எச்சரிக்கையைப் பெறும்."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "When a restriction starts, links that the child got earlier stop working: the calendar link from the Serving page, and the links that answer serving requests. Churchit then asks the Adults again about each request without an answer, with a new link. The child can't make a new calendar link while a restriction is active."
+msgstr "ஒரு கட்டுப்பாடு தொடங்கும்போது, குழந்தைக்கு முன்பு கிடைத்த இணைப்புகள் இனி செயல்படாது: ஊழியம் பக்கத்தின் நாள்காட்டி இணைப்பு, ஊழியக் கோரிக்கைகளுக்குப் பதிலளிக்கும் இணைப்புகள். பிறகு பதில் இல்லாத ஒவ்வொரு கோரிக்கையைப் பற்றியும் Churchit பெரியவர்களிடம் புதிய இணைப்புடன் மீண்டும் கேட்கும். ஒரு கட்டுப்பாடு செயலில் இருக்கும் வரை குழந்தை புதிய நாள்காட்டி இணைப்பை உருவாக்க முடியாது."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "When a sermon has a Handout, the sermon page shows the handout as <b>Sermon Notes</b> in place of the notes. The Sermons page and the home page then show no notes for that sermon, because the notes give away the answers. Each word in brackets becomes an empty box, and below the outline there's a <b>My Notes</b> box. What a listener types stays in their own browser, and Churchit doesn't receive it. <b>Print</b> prints only the notes, and <b>Copy</b> copies the filled outline and the notes."
 msgstr "ஒரு பிரசங்கத்துக்குக் குறிப்புத்தாள் இருந்தால், பிரசங்கப் பக்கம் குறிப்புகளுக்குப் பதிலாக அந்தக் குறிப்புத்தாளை <b>பிரசங்கக் குறிப்புகள்</b> என்று காட்டும். குறிப்புகளில் விடைகள் இருப்பதால், பிரசங்கங்கள் பக்கமும் முகப்புப் பக்கமும் அந்தப் பிரசங்கத்துக்குக் குறிப்புகளைக் காட்டாது. அடைப்புக்குறிகளில் உள்ள ஒவ்வொரு சொல்லும் ஒரு வெற்றுப் பெட்டியாகும். வரைவுக்குக் கீழே <b>என் குறிப்புகள்</b> பெட்டி உள்ளது. கேட்பவர் தட்டச்சு செய்வது அவரது சொந்த உலாவியிலேயே இருக்கும், Churchit அதைப் பெறாது. <b>அச்சிடு</b> குறிப்புகளை மட்டுமே அச்சிடும், <b>நகலெடு</b> நிரப்பிய வரைவையும் குறிப்புகளையும் நகலெடுக்கும்."
@@ -31554,10 +31574,6 @@ msgstr "இந்தத் தொடர்பு விவரச் சரிப
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0}-க்கு டெஸ்க் உள்நுழைவு இல்லை, எனவே இந்தக் கோரிக்கை அவர்களின் செய்ய வேண்டியவை பட்டியலில் இல்லை, அவர்களுக்குத் தெரிவிக்கப்படவும் இல்லை. நீங்களே அவர்களுக்குத் தெரியப்படுத்துங்கள்."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} க்கு மின்னஞ்சல் முகவரி இல்லை, எனவே கோரிக்கை அவர்களின் போர்டலில் மட்டுமே தெரியும்."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."
