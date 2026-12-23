@@ -3095,6 +3095,13 @@ once) gives the How, Recorded On and Notes of the Given that `record_consent` wr
 Form, at the time of processing. `last_name` is optional on the doctype but required on the web
 form. The matcher links no card without one, so the card's follow-up reason asks for it.
 
+`people_provider.CONTACT_RULES` holds the rules of such a contact, for an app on this site and for one
+on another website. `check_contact` refuses a contact that breaks one, with a sentence that names the
+key and never holds the value: a plain `frappe.throw` on this site, because the other app takes every
+other error for a fault, and `ContactRefused` between websites. It ignores a key that it does not know,
+keeps an unknown code of `wants` as text in the message, and gives a contact without a church to the
+main church.
+
 No card is refused for age, and nobody has to give one: everyone counts as an adult until something says
 otherwise. `under_adult_age` puts a notice on the card's form and at the start of the follow-up card's
 reason (`describe_request`). It recommends talking with a parent or guardian first and never requires

@@ -17,23 +17,13 @@ import json
 import re
 import secrets
 import time
-from datetime import datetime
 
 import frappe
 from frappe import N_, _
 from frappe.core.doctype.role.role import get_info_based_on_role
 from frappe.integrations.utils import get_oauth_settings
 from frappe.rate_limiter import rate_limit
-from frappe.utils import (
-	add_to_date,
-	escape_html,
-	get_link_to_form,
-	now_datetime,
-	strip_html_tags,
-	today,
-	validate_email_address,
-	validate_phone_number,
-)
+from frappe.utils import add_to_date, escape_html, get_link_to_form, now_datetime, today
 from frappe.utils.password import get_decrypted_password
 
 from churchit.ai.switch import tell_system_managers
@@ -78,7 +68,6 @@ OAUTH_METHODS = "frappe.integrations.oauth2."
 MAX_BODY = 64 * 1024
 MAX_WAITING_PER_USER = 3
 MOST_RECORDS = 100
-NAME_LENGTH = 140
 # The most characters that another app takes of a title or a contact line that this site sends.
 TITLE_LENGTH, CONTACT_LINE_LENGTH = 80, 140
 # The seconds that the app's clock may differ from this site's, and the seconds Redis keeps a nonce.
@@ -89,7 +78,6 @@ TIME = re.compile(r"[0-9]{1,12}")
 NONCE = re.compile(r"[A-Za-z0-9_-]{16,64}")
 SIGNATURE = re.compile(r"v1=[0-9a-f]{64}")
 MEMBER_KEY = re.compile(r"[A-Za-z0-9_-]{22,64}")
-REFERENCE = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", re.IGNORECASE)
 # Where Frappe sends a member with the sign-in code: https to a host name whose last label starts with a
 # letter, so never an IP address or localhost, with no user, port, query or fragment.
 REDIRECT = re.compile(
@@ -99,10 +87,6 @@ REDIRECT = re.compile(
 TEST_REDIRECT = re.compile(
 	r"(?P<origin>https?://(?P<host>[A-Za-z0-9.-]+)(?::[0-9]{1,5})?)(?P<path>/[A-Za-z0-9._~/-]*)?"
 )
-# The free texts of a contact, which lose their HTML tags as the card takes them.
-CONTACT_TEXTS = ("first_name", "last_name", "address", "message", "how_heard", "consent_wording")
-# The keys of a contact that lose the space around them; an empty one counts as no value.
-EMPTY_AS_NONE = ("email", "phone", "consented_at")
 
 
 class CallRefused:
@@ -505,7 +489,7 @@ def receive_contact() -> dict:
 	site, body = get_signed_site()
 	site = frappe.get_doc(SITE, site.name, for_update=True)  # calls at once take turns at the daily limit
 	require_approved(site)
-	contact = check_contact(body.get("contact"))
+	contact = people_provider.check_contact(body.get("contact"), ContactRefused)
 	if contact["church"] not in get_site_churches(site):
 		refuse(ChurchNotInConnection)
 
@@ -527,95 +511,6 @@ def count_new_card(site) -> None:
 	if taken >= site.cards_per_day:
 		refuse(DailyCapReached)
 	frappe.cache.set(key, taken + 1, ex=DAY_SECONDS)
-
-
-def check_contact(contact) -> dict:
-	"""*contact* after the contact check, with the tags taken out of its free texts.
-
-	The rules are those of the Connection Card, with Frappe's own phone and email rules, so the card cannot
-	fail later with a message that holds a value. Each message names the field, never its value.
-	"""
-	invalid = get_invalid_key(contact)
-	if invalid:
-		refuse(ContactRefused, _("The field {0} is not valid.").format(invalid))
-
-	contact = {**dict.fromkeys(CONTACT_RULES), **contact}
-	contact.update({key: (contact[key] or "").strip() or None for key in EMPTY_AS_NONE})
-	return {
-		key: strip_html_tags(value) if key in CONTACT_TEXTS and value else value
-		for key, value in contact.items()
-	}
-
-
-def get_invalid_key(contact) -> str | None:
-	"""The first key of *contact* that breaks its rule; "contact" for a contact with a key of its own."""
-	if not isinstance(contact, dict) or set(contact) - set(CONTACT_RULES):
-		return "contact"
-	invalid = next((key for key, is_valid in CONTACT_RULES.items() if not is_valid(contact.get(key))), None)
-	last_name = contact.get("last_name")
-	if not invalid and last_name and len(f"{contact['first_name']} {last_name}") > NAME_LENGTH:
-		return "last_name"  # the card's full name
-	return invalid
-
-
-def is_text(value, most: int, least: int = 0) -> bool:
-	return isinstance(value, str) and least <= len(value) <= most
-
-
-def is_optional_text(value, most: int) -> bool:
-	return value is None or is_text(value, most)
-
-
-def is_email(value) -> bool:
-	"""Null, or one plain address: Frappe's own check gives it back unchanged."""
-	return value in (None, "") or (
-		is_text(value, NAME_LENGTH) and "," not in value and validate_email_address(value) == value
-	)
-
-
-def is_phone(value) -> bool:
-	"""Null, or Frappe's own phone rule. Never with throw=True, whose message holds the number."""
-	return value in (None, "") or (isinstance(value, str) and validate_phone_number(value))
-
-
-def is_moment(value) -> bool:
-	"""Null, or an ISO date and time that the card can keep. get_datetime alone guesses a date from "monday"."""
-	if value in (None, ""):
-		return True
-	try:
-		return isinstance(value, str) and bool(
-			datetime.fromisoformat(value) and people_provider.get_site_time(value)
-		)
-	except (ValueError, OverflowError):
-		return False
-
-
-# The keys of a contact (interface 1) and their rules. A missing key counts as null.
-CONTACT_RULES = {
-	"reference": lambda value: isinstance(value, str) and bool(REFERENCE.fullmatch(value)),
-	"source_app": lambda value: is_text(value, 40),
-	"first_name": lambda value: is_text(value, NAME_LENGTH, 1),
-	"last_name": lambda value: is_optional_text(value, NAME_LENGTH),
-	"email": is_email,
-	"phone": is_phone,
-	"address": lambda value: is_optional_text(value, 500),
-	"message": lambda value: is_optional_text(value, 2000),
-	"wants": lambda value: (
-		isinstance(value, list)
-		and len(value) <= len(people_provider.REPLY_KINDS)
-		and all(isinstance(code, str) and code in people_provider.REPLY_KINDS for code in value)
-	),
-	"how_heard": lambda value: is_optional_text(value, NAME_LENGTH),
-	"church": lambda value: is_optional_text(value, NAME_LENGTH),
-	"language": lambda value: is_optional_text(value, 10),
-	"church_news": lambda value: isinstance(value, bool),
-	"consent_method": lambda value: (
-		value in (None, "") or (isinstance(value, str) and value in people_provider.CONSENT_METHODS)
-	),
-	"consent_wording": lambda value: is_optional_text(value, 2000),
-	"consented_at": is_moment,
-	"is_adult": lambda value: value is None or (type(value) in (bool, int) and value in (0, 1)),
-}
 
 
 def get_card(site_name: str, reference: str, for_update: bool = False) -> str | None:
@@ -658,7 +553,7 @@ def get_contact_statuses() -> dict:
 	app sent.
 	"""
 	site, body = get_signed_site()
-	references = get_texts(body, "references", CONTACT_RULES["reference"])
+	references = get_texts(body, "references", people_provider.is_reference)
 	# church-scope: which app sent these cards, whatever church each one is in
 	cards = frappe.get_all(
 		CARD, filters={"reference": ("in", references)}, fields=["reference", "connected_site"]
@@ -684,7 +579,7 @@ def withdraw_contact() -> dict:
 	"""
 	site, body = get_signed_site()
 	reference = body.get("reference")
-	if not CONTACT_RULES["reference"](reference):
+	if not people_provider.is_reference(reference):
 		refuse(InvalidCall)
 	if not site.approved_on:
 		# It never sent a card, and the answer for another app's card would tell a stranger which exist.

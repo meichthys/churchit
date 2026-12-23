@@ -472,9 +472,9 @@ class TestSignature(ConnectedSitesTestCase):
 		"""The raw Redis set raises while Redis is down, so a nonce never passes unchecked. The Error Log
 		of the outage holds no key and no contact, also with the locals of developer_mode."""
 		reference = new_reference()
-		card = people_provider.receive_contact(make_contact(reference))["name"]
+		card = people_provider.receive_contact(make_contact(reference=reference))["name"]
 		frappe.db.set_value(CARD, card, "connected_site", self.site.name)
-		contact = make_contact(new_reference(), email="_test_connected_outage@example.com")
+		contact = make_contact(email="_test_connected_outage@example.com")
 		set_key = frappe.cache.set
 
 		def lose_the_nonce(name, *args, **kwargs):
@@ -914,13 +914,12 @@ class TestReceiveContact(ConnectedSitesTestCase):
 		self.site = make_connected_site(churches=(self.root, self.branch_a))
 
 	def receive(self, site=None, contact=None, **values) -> Response:
-		contact = contact or {**make_contact(new_reference(), church=self.root), **values}
+		contact = contact or make_contact(**{"church": self.root, **values})
 		return self.call((site or self.site).name, "receive_contact", {"contact": contact})
 
 	def test_an_approved_app_makes_a_card_that_names_it(self):
-		reference = new_reference()
 		contact = make_contact(
-			reference, church=self.branch_a, email="_test_connected_friend@example.com", phone="+1 555 0142"
+			church=self.branch_a, email="_test_connected_friend@example.com", phone="+1 555 0142"
 		)
 
 		answer = self.get_message(self.receive(contact=contact))
@@ -928,11 +927,12 @@ class TestReceiveContact(ConnectedSitesTestCase):
 		self.assertEqual(answer["doctype"], CARD)
 		card = frappe.get_doc(CARD, answer["name"])
 		self.assertEqual(
-			(card.reference, card.connected_site, card.church), (reference, self.site.name, self.branch_a)
+			(card.reference, card.connected_site, card.church),
+			(contact["reference"], self.site.name, self.branch_a),
 		)
 
 	def test_the_same_reference_gives_the_same_card(self):
-		contact = make_contact(new_reference(), church=self.root)
+		contact = make_contact(church=self.root)
 		first, second = (self.get_message(self.receive(contact=contact))["name"] for _call in range(2))
 		self.assertEqual(first, second)
 		self.assertEqual(frappe.db.count(CARD, {"reference": contact["reference"]}), 1)
@@ -952,51 +952,21 @@ class TestReceiveContact(ConnectedSitesTestCase):
 		frappe.db.set_single_value(SETTINGS, "allow_connected_sites", 0)
 		self.assertRefused(self.receive(), ConnectedSitesOff)
 
-	def test_each_contact_rule_names_the_field_and_never_the_value(self):
-		for key, value in (
-			("reference", "_test-not-a-uuid"),
-			("source_app", "x" * 41),
-			("first_name", ""),
-			("first_name", None),
-			("last_name", "x" * 141),
-			("email", "_test_friend_a@example.com, _test_friend_b@example.com"),
-			("email", "_Test Friend <_test_friend_a@example.com>"),
-			("email", "_test not an address"),
-			("phone", "_test call at noon"),
-			("phone", "+1 555 0142 0142 0142 0142"),
-			("address", "x" * 501),
-			("message", "x" * 2001),
-			("wants", ["pray", "_test-dance"]),
-			("wants", "pray"),
-			("wants", [["pray"]]),
-			("how_heard", "x" * 141),
-			("church", 42),
-			("language", "x" * 11),
-			("church_news", "yes"),
-			("consent_method", "_test by pigeon"),
-			("consent_wording", "x" * 2001),
-			("consented_at", "_test yesterday"),
-			("consented_at", "1"),
-			("consented_at", "monday"),
-			("consented_at", "2026-12-20T10:00:00+25:00"),
-			("consented_at", "0001-01-01T00:00:00+05:00"),
-		):
-			response = self.receive(**{key: value})
-			self.assertRefused(response, ContactRefused)
-			self.assertEqual(get_messages(response), [f"The field {key} is not valid."])
-			self.assertNotIn("_test", response.get_data(as_text=True), (key, value))
-
-	def test_the_shape_name_length_and_age_of_a_contact_are_checked(self):
-		contact = make_contact(new_reference(), church=self.root)
+	def test_a_contact_that_breaks_a_rule_names_the_field_and_never_the_value(self):
+		"""The rules are those of the people provider, so its own tests have each of them."""
+		contact = make_contact(church=self.root)
 		for bad, field in (
-			({**contact, "password": "x"}, "contact"),
-			(["not", "a", "dict"], "contact"),
-			({**contact, "first_name": "x" * 70, "last_name": "y" * 70}, "last_name"),
-			*(({**contact, "is_adult": is_adult}, "is_adult") for is_adult in ("1", 2, 1.5)),
+			({**contact, "phone": "_test call at noon"}, "phone"),
+			({**contact, "church": "_test-no-such-church"}, "church"),
+			({**contact, "consented_at": "_test yesterday"}, "consented_at"),
+			({**contact, "consent_method": None}, "consent_method"),
+			(["_test", "a", "list"], "contact"),
+			(None, "contact"),
 		):
 			response = self.call(self.site.name, "receive_contact", {"contact": bad})
 			self.assertRefused(response, ContactRefused)
 			self.assertEqual(get_messages(response), [f"The field {field} is not valid."])
+			self.assertNotIn("_test", response.get_data(as_text=True), field)
 
 	def test_the_card_of_someone_under_the_adult_age_is_taken_with_the_notice(self):
 		for is_adult, flag in ((False, 1), (0, 1), (True, 0), (1, 0), (None, 0)):
@@ -1009,14 +979,6 @@ class TestReceiveContact(ConnectedSitesTestCase):
 			frappe.db.get_value(CARD, self.get_message(response)["name"], "email"),
 			"_test_connected_good@example.com",
 		)
-
-	def test_an_empty_email_phone_or_time_of_consent_counts_as_no_value(self):
-		response = self.receive(email="", phone="", consented_at="")
-
-		card = frappe.db.get_value(
-			CARD, self.get_message(response)["name"], ["email", "phone", "consented_at"], as_dict=True
-		)
-		self.assertEqual(card, {"email": None, "phone": None, "consented_at": None})
 
 	def test_a_time_of_consent_is_kept_in_the_sites_time(self):
 		for sent, kept in (
@@ -1033,11 +995,17 @@ class TestReceiveContact(ConnectedSitesTestCase):
 
 	def test_a_church_outside_the_app_is_refused(self):
 		self.assertRefused(self.receive(church=self.branch_b), ChurchNotInConnection)
-		self.assertRefused(self.receive(church=None), ChurchNotInConnection)
+
+	def test_a_contact_without_a_church_goes_to_the_main_church_when_the_app_serves_it(self):
+		name = self.get_message(self.receive(church=None))["name"]
+		self.assertEqual(frappe.db.get_value(CARD, name, "church"), self.root)
+
+		branch_only = make_connected_site(host="_test-branch-app.example.com", churches=(self.branch_a,))
+		self.assertRefused(self.receive(site=branch_only, church=None), ChurchNotInConnection)
 
 	def test_the_daily_cap_holds_but_a_retry_passes(self):
 		frappe.db.set_value(SITE, self.site.name, "cards_per_day", 1)
-		contact = make_contact(new_reference(), church=self.root)
+		contact = make_contact(church=self.root)
 		name = self.get_message(self.receive(contact=contact))["name"]
 
 		self.assertRefused(self.receive(), DailyCapReached)
@@ -1045,7 +1013,7 @@ class TestReceiveContact(ConnectedSitesTestCase):
 
 	def test_a_withdrawn_card_still_counts_toward_the_daily_cap(self):
 		frappe.db.set_value(SITE, self.site.name, "cards_per_day", 1)
-		contact = make_contact(new_reference(), church=self.root)
+		contact = make_contact(church=self.root)
 		name = self.get_message(self.receive(contact=contact))["name"]
 		self.get_message(self.call(self.site.name, "withdraw_contact", {"reference": contact["reference"]}))
 		self.assertEqual(frappe.db.get_value(CARD, name, "status"), CARD_WITHDRAWN)
@@ -1068,10 +1036,10 @@ class TestReceiveContact(ConnectedSitesTestCase):
 		self.assertRefused(self.receive(), DailyCapReached)
 
 	def test_a_reference_of_another_app_or_of_the_church_sites_own_form_is_refused(self):
-		own_form = make_contact(new_reference(), church=self.root)
+		own_form = make_contact(church=self.root)
 		people_provider.receive_contact(own_form)
 		other_site = make_connected_site(host="_test-other-app.example.com", churches=(self.root,))
-		other = make_contact(new_reference(), church=self.root)
+		other = make_contact(church=self.root)
 		self.get_message(self.receive(site=other_site, contact=other))
 
 		for contact in (own_form, other):
@@ -1081,7 +1049,7 @@ class TestReceiveContact(ConnectedSitesTestCase):
 
 	def test_two_calls_at_once_give_one_card(self):
 		"""The second insert of a reference fails as unique; the card of the first call is the answer."""
-		contact = make_contact(new_reference(), church=self.root)
+		contact = make_contact(church=self.root)
 
 		def insert_after_the_other_call(values: dict) -> None:
 			card = frappe.get_doc(people_provider.get_card_values(values)).insert(ignore_permissions=True)
@@ -1098,7 +1066,7 @@ class TestReceiveContact(ConnectedSitesTestCase):
 		self.assertEqual(get_messages(response), [])
 
 	def test_a_provider_error_gives_the_fixed_text(self):
-		contact = make_contact(new_reference(), church=self.root, phone="+1 555 0199")
+		contact = make_contact(church=self.root, phone="+1 555 0199")
 		with patch.object(
 			people_provider, "receive_contact", side_effect=frappe.ValidationError("+1 555 0199 is not valid")
 		):
@@ -1129,10 +1097,12 @@ class TestStatusesAndWithdrawal(ConnectedSitesTestCase):
 		self.card = self.make_card(self.site, self.reference)
 		self.other_card = self.make_card(self.other_site, self.other_reference)
 		# An app on this site sent it, so it names no connected site.
-		self.local_card = people_provider.receive_contact(make_contact(self.local_reference))["name"]
+		contact = make_contact(reference=self.local_reference)
+		self.local_card = people_provider.receive_contact(contact)["name"]
 
 	def make_card(self, site, reference: str) -> str:
-		name = people_provider.receive_contact(make_contact(reference, church=self.root))["name"]
+		contact = make_contact(reference=reference, church=self.root)
+		name = people_provider.receive_contact(contact)["name"]
 		frappe.db.set_value(CARD, name, "connected_site", site.name)
 		return name
 
@@ -1174,7 +1144,7 @@ class TestStatusesAndWithdrawal(ConnectedSitesTestCase):
 
 	def test_the_contact_of_a_withdrawn_card_makes_no_second_one(self):
 		self.get_message(self.withdraw(self.reference))
-		contact = make_contact(self.reference, church=self.root)
+		contact = make_contact(reference=self.reference, church=self.root)
 
 		answer = self.get_message(self.call(self.site.name, "receive_contact", {"contact": contact}))
 

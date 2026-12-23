@@ -281,7 +281,7 @@ class CardPrivacyTestCase(PeopleProviderTestCase):
 
 	def receive_and_process(self) -> tuple[str, str]:
 		"""The request as another app hands it over, processed: the card and its follow-up."""
-		card = self.process(self.receive(REFERENCE, **CONTACT, church_news=True))
+		card = self.process(self.receive(reference=REFERENCE, **CONTACT, church_news=True))
 		return card.name, frappe.db.get_value(FOLLOW_UP_CARD, {"source_name": card.name})
 
 
@@ -383,7 +383,7 @@ class TestWholeDatabase(CardPrivacyTestCase):
 	def test_nothing_is_left_of_a_request_whose_job_failed(self):
 		"""Its card is still New, so the church has no person from it. The log of the failed job names the card
 		only in what the job was given."""
-		card = self.receive(REFERENCE, **CONTACT)
+		card = self.receive(reference=REFERENCE, **CONTACT)
 		given = {"doctype": CARD, "name": card.name, "doc_method": "process"}
 		job = frappe._dict(id="_test", origin="default", kwargs={"method": "run_doc_method", "kwargs": given})
 		with patch("rq.get_current_job", return_value=job):

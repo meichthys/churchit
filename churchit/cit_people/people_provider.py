@@ -8,14 +8,26 @@ members, without knowing Churchit's doctypes. Only server code calls these funct
 whitelisted. Their names and signatures are a contract: a change that breaks it takes a new INTERFACE.
 """
 
+import re
+from datetime import datetime
+
 import frappe
 from frappe import N_, _
-from frappe.utils import cint, convert_utc_to_system_timezone, get_datetime
+from frappe.utils import (
+	add_to_date,
+	cint,
+	convert_utc_to_system_timezone,
+	now_datetime,
+	strip_html_tags,
+	validate_email_address,
+	validate_phone_number,
+)
 
 from churchit.church_scope import allowed_churches, root_church
 from churchit.cit_communications import push
 from churchit.cit_communications.consent import latest_statuses
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
+	CLOCK_SKEW_MINUTES,
 	UNSUBSCRIBE_LINK,
 	VERBAL,
 	WEB_FORM,
@@ -33,6 +45,7 @@ from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import 
 	PROCESSED,
 	tell_card_keepers,
 )
+from churchit.cit_people.doctype.cit_person.cit_person import get_display_name
 from churchit.cit_people.privacy import empty_card
 
 TITLE = "Churchit"
@@ -52,8 +65,25 @@ REPLY_KINDS = {
 	"pray": N_("Please pray for me"),
 	"visit": N_("Please visit me"),
 }
+ON_THE_PAGE = "On the page"
 # The Communication Consent method of each way a contact says the person agreed.
-CONSENT_METHODS = {"On the page": WEB_FORM, "Told a member": VERBAL}
+CONSENT_METHODS = {ON_THE_PAGE: WEB_FORM, "Told a member": VERBAL}
+# The most characters of a Data field.
+DATA_LENGTH = 140
+REFERENCE = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", re.IGNORECASE)
+REPLY_CODE = re.compile(r"[a-z_]{1,40}")
+# The texts of a contact, which lose their HTML tags and the space around them.
+CONTACT_TEXTS = (
+	"source_app",
+	"first_name",
+	"last_name",
+	"email",
+	"phone",
+	"address",
+	"message",
+	"how_heard",
+	"consent_wording",
+)
 # What the people who look after the cards read about a withdrawal. The first notice opens the card, and the
 # second one the person.
 TAKEN_BACK = N_("Somebody withdrew their request for contact, so their card is empty now.")
@@ -68,8 +98,7 @@ def receive_contact(contact: dict) -> dict:
 	A card found that is still New queues its processing again, so the other app's Retry reaches a card whose
 	job was lost or failed. Processing runs once, because it acts only on a New card.
 	"""
-	if not contact.get("reference"):
-		frappe.throw(_("The contact has no reference."))
+	contact = check_contact(contact)
 	card = get_card(contact["reference"])
 	if not card:
 		card = frappe.get_doc(get_card_values(contact)).insert(ignore_permissions=True)
@@ -78,66 +107,157 @@ def receive_contact(contact: dict) -> dict:
 	return {"doctype": CARD, "name": card.name}
 
 
+def check_contact(contact: dict, error: type[Exception] = frappe.ValidationError) -> dict:
+	"""*contact* as the card takes it, or a refusal with *error*, which names the key and never holds its value.
+
+	The rules are those of the card, so the card cannot fail later with a message of Frappe that holds one. An app
+	on this site and one on another website meet the same rules. Without a church, the contact belongs to the main
+	church.
+	"""
+	invalid = "contact"
+	if isinstance(contact, dict):
+		contact = clean_contact(contact)
+		invalid = get_invalid_key(contact)
+	if invalid:
+		frappe.throw(_("The field {0} is not valid.").format(invalid), error)
+	return {**contact, "church": contact["church"] or root_church()}
+
+
+def clean_contact(contact: dict) -> dict:
+	"""The keys of *contact* that Churchit knows, with None for a missing or empty value."""
+	values = {key: contact.get(key) for key in CONTACT_RULES}
+	for key in CONTACT_TEXTS:
+		if isinstance(values[key], str):
+			values[key] = strip_html_tags(values[key]).strip()
+	return {key: None if value == "" else value for key, value in values.items()}
+
+
+def get_invalid_key(contact: dict) -> str | None:
+	"""The first key of a cleaned *contact* that breaks its rule."""
+	for key, is_valid in CONTACT_RULES.items():
+		if not is_valid(contact[key]):
+			return key
+	if len(get_display_name(contact["first_name"], contact["last_name"])) > DATA_LENGTH:
+		return "last_name"  # the card's full name
+	if contact["consent_method"] == ON_THE_PAGE and not contact["consent_wording"]:
+		return "consent_wording"
+	return None
+
+
+def is_reference(value) -> bool:
+	return isinstance(value, str) and bool(REFERENCE.fullmatch(value))
+
+
+def is_text(value, most: int) -> bool:
+	return isinstance(value, str) and len(value) <= most
+
+
+def is_optional_text(value, most: int) -> bool:
+	return value is None or is_text(value, most)
+
+
+def is_email(value) -> bool:
+	"""One plain address: Frappe's own check gives it back unchanged."""
+	return is_text(value, DATA_LENGTH) and "," not in value and validate_email_address(value) == value
+
+
+def is_optional_tick(value) -> bool:
+	"""True or false, also as the 1 or 0 of a Check field."""
+	return value is None or (type(value) in (bool, int) and value in (0, 1))
+
+
+def is_past_moment(value) -> bool:
+	"""An ISO date and time that a consent record takes, so not one in the future."""
+	latest = add_to_date(now_datetime(), minutes=CLOCK_SKEW_MINUTES)
+	try:
+		return isinstance(value, str) and get_site_time(value) <= latest
+	except (ValueError, OverflowError):
+		return False
+
+
+# The rule of each key of a contact, for its value in a cleaned contact.
+CONTACT_RULES = {
+	"reference": is_reference,
+	"source_app": lambda value: is_text(value, 40),
+	"first_name": lambda value: is_text(value, DATA_LENGTH),
+	"last_name": lambda value: is_optional_text(value, DATA_LENGTH),
+	"email": lambda value: value is None or is_email(value),
+	# Never with throw=True, whose message holds the number.
+	"phone": lambda value: value is None or (isinstance(value, str) and validate_phone_number(value)),
+	"address": lambda value: is_optional_text(value, 500),
+	"message": lambda value: is_optional_text(value, 2000),
+	"wants": lambda value: (
+		value is None
+		or (
+			isinstance(value, list)
+			and all(isinstance(code, str) and REPLY_CODE.fullmatch(code) for code in value)
+		)
+	),
+	"how_heard": lambda value: is_optional_text(value, DATA_LENGTH),
+	"church": lambda value: (
+		value is None or (is_text(value, DATA_LENGTH) and frappe.db.exists("Cit Church", value))
+	),
+	"language": lambda value: is_optional_text(value, 10),
+	"church_news": is_optional_tick,
+	"consent_method": lambda value: isinstance(value, str) and value in CONSENT_METHODS,
+	"consent_wording": lambda value: is_optional_text(value, 2000),
+	"consented_at": is_past_moment,
+	"is_adult": is_optional_tick,
+}
+
+
 def get_card_values(contact: dict) -> dict:
-	"""The Connection Card of *contact*. Its ticks say yes to Church News, so only church_news sets them.
+	"""The Connection Card of a checked *contact*. Its ticks say yes to Church News, so only church_news sets them.
 
 	Someone counts as an adult unless is_adult is false. The card then shows the notice of a younger person.
 	"""
-	interests, other_kinds = get_reply_kinds(contact.get("wants") or [])
-	wants_news = bool(contact.get("church_news"))
+	interests, other_kinds = get_reply_kinds(contact["wants"] or [])
+	wants_news = bool(contact["church_news"])
 	return {
 		"doctype": CARD,
 		"reference": contact["reference"],
-		"first_name": contact.get("first_name"),
-		"last_name": contact.get("last_name"),
-		"email": contact.get("email"),
-		"phone": contact.get("phone"),
-		"church": contact.get("church"),
-		"under_adult_age": contact.get("is_adult") in (False, 0),
-		"how_heard": (contact.get("how_heard") or "")[:140] or None,
+		"first_name": contact["first_name"],
+		"last_name": contact["last_name"],
+		"email": contact["email"],
+		"phone": contact["phone"],
+		"church": contact["church"],
+		"under_adult_age": contact["is_adult"] in (False, 0),
+		"how_heard": contact["how_heard"],
 		"interests": [{"interest": interest} for interest in interests],
 		"message": get_message(contact, other_kinds),
-		"email_consent": wants_news and bool(contact.get("email")),
-		"sms_consent": wants_news and bool(contact.get("phone")),
-		"consent_method": get_consent_method(contact.get("consent_method")),
-		"consented_at": get_site_time(contact.get("consented_at")),
-		"consent_wording": contact.get("consent_wording"),
+		"email_consent": wants_news and bool(contact["email"]),
+		"sms_consent": wants_news and bool(contact["phone"]),
+		"consent_method": CONSENT_METHODS[contact["consent_method"]],
+		"consented_at": get_site_time(contact["consented_at"]),
+		"consent_wording": contact["consent_wording"],
 	}
 
 
 def get_reply_kinds(wants: list[str]) -> tuple[list[str], list[str]]:
-	"""The names of the reply kinds in *wants*: those that are a Connection Card Interest, and the others."""
-	unknown = [code for code in wants if code not in REPLY_KINDS]
-	if unknown:
-		frappe.throw(_("Churchit does not know the reply kind {0}.").format(", ".join(unknown)))
-	names = [_(REPLY_KINDS[code]) for code in dict.fromkeys(wants)]
-	interests = [name for name in names if frappe.db.exists("Cit Connection Card Interest", name)]
-	return interests, [name for name in names if name not in interests]
+	"""The names of the reply kinds in *wants*: those that are a Connection Card Interest, and the others.
+
+	A code that Churchit does not know, as a newer app may send it, has no name and is never an interest.
+	"""
+	names = {code: _(REPLY_KINDS[code]) for code in wants if code in REPLY_KINDS}
+	interests = [name for name in names.values() if frappe.db.exists("Cit Connection Card Interest", name)]
+	others = [names.get(code, code) for code in dict.fromkeys(wants) if names.get(code) not in interests]
+	return interests, others
 
 
 def get_message(contact: dict, kinds: list[str]) -> str | None:
 	"""The person's message, then the reply kinds that are no interest and the address the person gave."""
 	lines = [
-		contact.get("message"),
+		contact["message"],
 		kinds and _("Reply: {0}").format("; ".join(kinds)),
-		contact.get("address") and _("Address: {0}").format(contact["address"]),
+		contact["address"] and _("Address: {0}").format(contact["address"]),
 	]
 	return "\n".join(filter(None, lines)) or None
 
 
-def get_consent_method(method: str | None) -> str | None:
-	"""The Communication Consent method of *method*; blank stays blank, which processing reads as Web Form."""
-	if method and method not in CONSENT_METHODS:
-		frappe.throw(_("Churchit does not know the consent method {0}.").format(method))
-	return CONSENT_METHODS.get(method)
-
-
-def get_site_time(value: str | None):
+def get_site_time(value: str) -> datetime:
 	"""*value*, an ISO date and time, as a Datetime field keeps it: site time, with no zone."""
-	moment = get_datetime(value) if value else None
-	if moment and moment.tzinfo:
-		return convert_utc_to_system_timezone(moment).replace(tzinfo=None)
-	return moment
+	moment = datetime.fromisoformat(value)
+	return convert_utc_to_system_timezone(moment).replace(tzinfo=None) if moment.tzinfo else moment
 
 
 def get_card(reference: str, for_update: bool = False) -> frappe._dict | None:

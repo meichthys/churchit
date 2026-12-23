@@ -1,6 +1,7 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
+import uuid
 from unittest.mock import call, patch
 
 import frappe
@@ -48,10 +49,10 @@ CARD = "Cit Connection Card"
 FOLLOW_UP_CARD = "Cit Follow-up Card"
 
 
-def make_contact(reference: str, **values) -> dict:
+def make_contact(**values) -> dict:
 	"""A contact as another app hands it over: a friend who agreed on the page, with no church news."""
 	return {
-		"reference": reference,
+		"reference": str(uuid.uuid4()),
 		"source_app": "EvangelizeIT",
 		"first_name": "_Test Friend",
 		"last_name": None,
@@ -100,8 +101,8 @@ class PeopleProviderTestCase(RollbackEachTest):
 		self.addCleanup(enqueue.stop)
 		frappe.db.set_single_value("Cit People Settings", "match_threshold", 80)
 
-	def receive(self, reference: str, **values) -> frappe.model.document.Document:
-		result = provider.receive_contact(make_contact(reference, **values))
+	def receive(self, **values) -> frappe.model.document.Document:
+		result = provider.receive_contact(make_contact(**values))
 		self.assertEqual(result["doctype"], CARD)
 		return frappe.get_doc(CARD, result["name"])
 
@@ -112,17 +113,17 @@ class PeopleProviderTestCase(RollbackEachTest):
 
 class TestReceiveContact(PeopleProviderTestCase):
 	def test_a_contact_makes_one_card_and_a_second_call_finds_it(self):
-		contact = make_contact("_test-provider-twice", email="_test_provider_twice@example.com")
+		contact = make_contact(email="_test_provider_twice@example.com")
 
 		first = provider.receive_contact(contact)
 		second = provider.receive_contact(contact)
 
 		self.assertEqual(first, second)
-		self.assertEqual(frappe.db.count(CARD, {"reference": "_test-provider-twice"}), 1)
+		self.assertEqual(frappe.db.count(CARD, {"reference": contact["reference"]}), 1)
 		self.assertEqual(frappe.db.get_value(CARD, first["name"], "status"), "New")
 
 	def test_a_retry_queues_a_waiting_card_again_and_never_a_processed_one(self):
-		contact = make_contact("_test-provider-retry", last_name="Retry")
+		contact = make_contact(last_name="Retry")
 		card = frappe.get_doc(CARD, provider.receive_contact(contact)["name"])
 
 		def processing_queued() -> int:
@@ -140,16 +141,13 @@ class TestReceiveContact(PeopleProviderTestCase):
 	def test_a_contact_of_any_age_makes_a_card_that_says_who_is_known_to_be_younger(self):
 		"""Frappe keeps a Check as 1 or 0, so the other app may hand over the value that it stores."""
 		for is_adult, flag in ((True, 0), (1, 0), (False, 1), (0, 1), (None, 0)):
-			card = self.receive(
-				f"_test-provider-age-{is_adult!r}", is_adult=is_adult, email="_test_provider_age@example.com"
-			)
+			card = self.receive(is_adult=is_adult, email="_test_provider_age@example.com")
 			self.assertEqual(
 				(card.under_adult_age, card.email), (flag, "_test_provider_age@example.com"), is_adult
 			)
 
 	def test_the_card_carries_the_contact(self):
 		card = self.receive(
-			"_test-provider-fields",
 			last_name="Rivers",
 			email="_test_provider_fields@example.com",
 			message="_Test Please call after six.",
@@ -166,9 +164,7 @@ class TestReceiveContact(PeopleProviderTestCase):
 	def test_a_reply_kind_named_like_an_interest_becomes_that_interest(self):
 		ensure("Cit Connection Card Interest", {"interest": "Please pray for me"})
 
-		card = self.receive(
-			"_test-provider-kinds", wants=["pray", "question"], address="_Test 12 Example Road"
-		)
+		card = self.receive(wants=["pray", "question"], address="_Test 12 Example Road")
 
 		self.assertEqual([row.interest for row in card.interests], ["Please pray for me"])
 		self.assertIn("I have a question", card.message)
@@ -176,43 +172,85 @@ class TestReceiveContact(PeopleProviderTestCase):
 		self.assertIn("_Test 12 Example Road", card.message)
 
 	def test_church_news_ticks_the_box_beside_each_contact_given(self):
-		news = self.receive("_test-provider-news", church_news=True, email="_test_provider_news@example.com")
-		no_news = self.receive(
-			"_test-provider-no-news", email="_test_provider_no_news@example.com", phone="+1 555 010 4491"
-		)
+		news = self.receive(church_news=True, email="_test_provider_news@example.com")
+		no_news = self.receive(email="_test_provider_no_news@example.com", phone="+1 555 010 4491")
 
 		self.assertEqual((news.email_consent, news.sms_consent), (1, 0))
 		self.assertEqual((no_news.email_consent, no_news.sms_consent), (0, 0))
 
-	def test_a_contact_it_cannot_take_is_refused_with_a_reason(self):
-		refused = {
-			"_test-provider-kind": {"wants": ["dance"]},
-			"_test-provider-method": {"consent_method": "Shouted"},
-			"_test-provider-future": {"consented_at": str(add_days(get_datetime(), 1))},
-		}
-		for reference, values in refused.items():
-			with self.assertRaises(frappe.ValidationError, msg=reference):
-				provider.receive_contact(make_contact(reference, **values))
-		with self.assertRaises(frappe.ValidationError):
-			provider.receive_contact(make_contact(None))
+	def test_a_reply_kind_that_churchit_does_not_know_stays_as_text(self):
+		"""A newer app may send it, so it never becomes an interest of the church by chance."""
+		ensure("Cit Connection Card Interest", {"interest": "camp"})
 
-		self.assertFalse(frappe.db.exists(CARD, {"reference": ("in", list(refused))}))
+		card = self.receive(wants=["camp", "question", "camp"])
+
+		self.assertEqual((card.interests, card.message), ([], "Reply: camp; I have a question"))
+
+	def assertRefused(self, contact, key: str) -> None:
+		"""A plain frappe.throw, because the other app takes every other error for a fault. The sentence names the
+		key and never holds the value."""
+		with self.assertRaises(frappe.ValidationError) as refused:
+			provider.receive_contact(contact)
+		self.assertIs(type(refused.exception), frappe.ValidationError, contact)
+		self.assertEqual(str(refused.exception), f"The field {key} is not valid.", contact)
+
+	def test_a_contact_that_breaks_a_rule_is_refused_with_the_name_of_the_field(self):
+		cards = frappe.db.count(CARD)
+		for key, *values in (
+			("reference", None, "", "_test-not-a-uuid", 17),
+			("source_app", None, "", "x" * 41, 17),
+			("first_name", None, "", " ", "<b></b>", "x" * 141, 17),
+			("last_name", "x" * 141, 17),
+			(
+				"email",
+				"_test not an address",
+				"_Test Friend <_test_friend@example.com>",
+				f"{'x' * 130}@example.com",
+			),
+			("email", "_test_friend_a@example.com, _test_friend_b@example.com", ["_test_friend@example.com"]),
+			("phone", "_test call at noon", "+1 555 0142 0142 0142 0142", 5550142),
+			("address", "x" * 501, 17),
+			("message", "x" * 2001, ["x"]),
+			("wants", "pray", [["pray"]], [""], ["pray", "Summer Camp"], ["x" * 41]),
+			("how_heard", "x" * 141, 17),
+			("church", "_test-no-such-church", 17),
+			("language", "x" * 11, 17),
+			("church_news", "yes", "0", 2),
+			("consent_method", None, "", "_test by pigeon", ["On the page"]),
+			("consent_wording", None, "", " ", "x" * 2001, 17),
+			("consented_at", None, "", "monday", "1", get_datetime(), str(add_days(get_datetime(), 1))),
+			("consented_at", "2026-12-20T10:00:00+25:00", "0001-01-01T00:00:00+05:00"),
+			("is_adult", "0", "no", 2, 1.0),
+		):
+			for value in values:
+				self.assertRefused(make_contact(**{key: value}), key)
+
+		self.assertRefused(make_contact(first_name="x" * 70, last_name="y" * 70), "last_name")
+		self.assertRefused(["not", "a", "dict"], "contact")
+		self.assertEqual(frappe.db.count(CARD), cards)
+
+	def test_a_missing_or_empty_value_and_an_unknown_key_refuse_nothing(self):
+		contact = make_contact(consent_method="Told a member")
+		required = ("source_app", "first_name", "consent_method", "consented_at")
+		optional = set(contact) - {"reference", *required}
+		least = {key: contact[key] for key in required}
+		for others in ({}, dict.fromkeys(optional), dict.fromkeys(optional, ""), {"_test_next_year": "x"}):
+			answer = provider.receive_contact({**least, "reference": str(uuid.uuid4()), **others})
+			card = frappe.get_doc(CARD, answer["name"])
+			for field in ("last_name", "email", "phone", "message", "how_heard", "consent_wording"):
+				self.assertIsNone(card.get(field), (field, others))
+			self.assertEqual((card.under_adult_age, card.email_consent, card.interests), (0, 0, []), others)
 
 	def test_a_time_with_a_zone_is_kept_in_the_sites_time(self):
-		card = self.receive("_test-provider-zone", consented_at="2026-12-01T10:00:00+00:00")
+		card = self.receive(consented_at="2026-12-01T10:00:00+00:00")
 
 		expected = convert_utc_to_system_timezone(get_datetime("2026-12-01 10:00:00")).replace(tzinfo=None)
 		self.assertEqual(get_datetime(card.consented_at), expected)
-
-	def test_a_long_how_heard_is_cut_to_fit(self):
-		card = self.receive("_test-provider-long", how_heard="EvangelizeIT: " + "x" * 200)
-		self.assertEqual(len(card.how_heard), 140)
 
 	def test_a_processed_card_records_church_news_as_the_person_agreed(self):
 		agreed_on = add_to_date(get_datetime(), hours=-3).replace(microsecond=0)
 		card = self.process(
 			self.receive(
-				"_test-provider-told",
 				last_name="Told",
 				email="_test_provider_told@example.com",
 				church_news=True,
@@ -252,29 +290,29 @@ class TestHooks(PeopleProviderTestCase):
 
 class TestContactStatus(PeopleProviderTestCase):
 	def test_a_contact_waits_then_is_done_then_gone_when_the_church_removes_the_persons_data(self):
-		card = self.receive("_test-provider-status", last_name="Status")
-		self.assertEqual(provider.get_contact_status("_test-provider-status"), "waiting")
+		card = self.receive(last_name="Status")
+		self.assertEqual(provider.get_contact_status(card.reference), "waiting")
 
 		card = self.process(card)
-		self.assertEqual(provider.get_contact_status("_test-provider-status"), "done")
+		self.assertEqual(provider.get_contact_status(card.reference), "done")
 
 		anonymize(card.person)
-		self.assertEqual(provider.get_contact_status("_test-provider-status"), "gone")
+		self.assertEqual(provider.get_contact_status(card.reference), "gone")
 
 	def test_a_contact_is_gone_when_the_person_is(self):
-		card = self.process(self.receive("_test-provider-no-person", last_name="NoPerson"))
+		card = self.process(self.receive(last_name="NoPerson"))
 		frappe.db.delete("Cit Person", {"name": card.person})
 
-		self.assertEqual(provider.get_contact_status("_test-provider-no-person"), "gone")
+		self.assertEqual(provider.get_contact_status(card.reference), "gone")
 
 	def test_a_reference_that_no_card_has_is_unknown(self):
 		"""The cards of the website's own form have no reference, so asking about none must not find one."""
-		deleted = self.receive("_test-provider-deleted")
+		deleted = self.receive()
 		frappe.delete_doc(CARD, deleted.name, ignore_permissions=True)
 		own = {"doctype": CARD, "first_name": "_Test Own", "last_name": "Form"}
 		card = frappe.get_doc(own).insert(ignore_permissions=True)
 
-		for reference in ("_test-provider-deleted", "_test-provider-nobodys", "", None):
+		for reference in (deleted.reference, str(uuid.uuid4()), "", None):
 			self.assertEqual(provider.get_contact_status(reference), "unknown", reference)
 			provider.withdraw_contact(reference)
 		self.assertEqual(frappe.db.get_value(CARD, card.name, "first_name"), "_Test Own")
@@ -296,7 +334,6 @@ class TestWithdrawContact(PeopleProviderTestCase):
 	def test_withdrawing_stops_only_the_church_news_that_the_card_gave_and_closes_its_follow_up_once(self):
 		card = self.process(
 			self.receive(
-				"_test-provider-withdraw",
 				last_name="Withdraw",
 				email="_test_provider_withdraw@example.com",
 				phone="+1 555 010 4492",
@@ -307,10 +344,10 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		follow_up = frappe.db.get_value(FOLLOW_UP_CARD, {"source_name": card.name, "workflow": self.workflow})
 		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, follow_up, "status"), OPEN)
 
-		self.withdraw("_test-provider-withdraw")
+		self.withdraw(card.reference)
 		rows = frappe.db.count("Cit Communication Consent", {"person": card.person})
 		notices = frappe.db.count("Notification Log")
-		self.withdraw("_test-provider-withdraw")
+		self.withdraw(card.reference)
 
 		self.assertEqual(frappe.db.count("Cit Communication Consent", {"person": card.person}), rows)
 		self.assertEqual(frappe.db.count("Notification Log"), notices)
@@ -330,22 +367,18 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		)
 
 	def test_withdrawing_a_card_without_church_news_keeps_the_church_news_given_before(self):
-		card = self.process(
-			self.receive(
-				"_test-provider-no-news", last_name="NoNews", email="_test_provider_no_news@example.com"
-			)
-		)
+		card = self.process(self.receive(last_name="NoNews", email="_test_provider_no_news@example.com"))
 		record([card.person], EMAIL, GIVEN, CHURCH_NEWS)
 
-		self.withdraw("_test-provider-no-news")
+		self.withdraw(card.reference)
 
 		self.assertTrue(allowed(card.person, EMAIL, CHURCH_NEWS))
 
 	def test_withdrawing_leaves_follow_up_that_the_card_did_not_start(self):
-		card = self.process(self.receive("_test-provider-other", last_name="Other"))
+		card = self.process(self.receive(last_name="Other"))
 		by_hand = add_card(card.person, self.other_workflow, reason="_Test started by hand")
 
-		self.withdraw("_test-provider-other")
+		self.withdraw(card.reference)
 
 		self.assertEqual(
 			frappe.db.get_value(FOLLOW_UP_CARD, by_hand, ["status", "reason"]),
@@ -353,9 +386,9 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		)
 
 	def test_a_card_withdrawn_before_its_job_ran_is_empty_and_the_job_does_nothing(self):
-		card = self.receive("_test-provider-early", email="_test_provider_early@example.com")
+		card = self.receive(email="_test_provider_early@example.com")
 
-		self.withdraw("_test-provider-early")
+		self.withdraw(card.reference)
 		card.process()  # the job read the card before the withdrawal
 
 		self.assertEqual(
@@ -363,33 +396,33 @@ class TestWithdrawContact(PeopleProviderTestCase):
 			(CARD_WITHDRAWN, None, None, None),
 		)
 		self.assertFalse(frappe.db.exists("Cit Email Address", {"email_address": card.email}))
-		self.assertEqual(provider.get_contact_status("_test-provider-early"), "gone")
+		self.assertEqual(provider.get_contact_status(card.reference), "gone")
 
 	def test_a_contact_that_comes_again_after_its_withdrawal_fills_nothing_in(self):
-		contact = make_contact("_test-provider-again", message="_Test Please call me.")
+		contact = make_contact(message="_Test Please call me.")
 		first = provider.receive_contact(contact)
-		self.withdraw("_test-provider-again")
+		self.withdraw(contact["reference"])
 		self.enqueue_doc.reset_mock()
 
 		self.assertEqual(provider.receive_contact(contact), first)
 
 		self.enqueue_doc.assert_not_called()
-		self.assertEqual(frappe.db.count(CARD, {"reference": "_test-provider-again"}), 1)
+		self.assertEqual(frappe.db.count(CARD, {"reference": contact["reference"]}), 1)
 		self.assertIsNone(frappe.db.get_value(CARD, first["name"], "message"))
 
 	def test_a_withdrawal_that_waited_for_the_cards_job_fails_and_changes_nothing(self):
 		"""Its transaction is older than what the job made, so it would leave the follow-up as it is."""
-		card = self.process(self.receive("_test-provider-stale", last_name="Stale"))
-		locked = provider.get_card("_test-provider-stale")
+		card = self.process(self.receive(last_name="Stale"))
+		locked = provider.get_card(card.reference)
 		before_the_job = frappe._dict(locked, status="New", person=None)
 
 		with (
 			patch.object(provider, "get_card", side_effect=[locked, before_the_job]) as get_card,
 			self.assertRaises(frappe.DocumentLockedError),
 		):
-			provider.withdraw_contact("_test-provider-stale")
+			provider.withdraw_contact(card.reference)
 
-		self.assertEqual(get_card.call_args_list[0], call("_test-provider-stale", for_update=True))
+		self.assertEqual(get_card.call_args_list[0], call(card.reference, for_update=True))
 		self.assertEqual(frappe.db.get_value(CARD, card.name, "status"), "Processed")
 
 
@@ -438,7 +471,7 @@ class TestCardKeepers(PeopleProviderTestCase):
 	def test_they_hear_of_a_contact_that_started_no_follow_up(self):
 		"""The login of the person who asked, when they were signed in, does not stay on the notices."""
 		frappe.set_user(self.staff)
-		card = self.process(self.receive("_test-keepers-alone", church=self.branch_a, last_name="Alone"))
+		card = self.process(self.receive(church=self.branch_a, last_name="Alone"))
 
 		self.assertTold(NO_FOLLOW_UP, CARD, card.name)
 		self.assertEqual(
@@ -450,10 +483,10 @@ class TestCardKeepers(PeopleProviderTestCase):
 		workflow = make_workflow("_Test Keepers Welcome", triggers, church=self.branch_a)
 		same = {"last_name": "Twice", "email": "_test_keepers_twice@example.com", "church": self.branch_a}
 
-		first = self.process(self.receive("_test-keepers-first", **same))
+		first = self.process(self.receive(**same))
 		self.assertEqual(self.get_notices(), [])
 
-		second = self.process(self.receive("_test-keepers-second", **same))
+		second = self.process(self.receive(**same))
 		self.assertEqual(second.person, first.person)
 		self.assertEqual(frappe.db.count(FOLLOW_UP_CARD, {"person": first.person, "workflow": workflow}), 1)
 		self.assertTold(NO_FOLLOW_UP, CARD, second.name)
@@ -465,25 +498,25 @@ class TestCardKeepers(PeopleProviderTestCase):
 		self.assertEqual(self.get_notices(), [])
 
 	def test_they_read_that_a_person_took_their_contact_back(self):
-		card = self.process(self.receive("_test-keepers-back", church=self.branch_a, last_name="Back"))
-		provider.withdraw_contact("_test-keepers-back")
+		card = self.process(self.receive(church=self.branch_a, last_name="Back"))
+		provider.withdraw_contact(card.reference)
 		self.assertTold(TAKEN_BACK_PERSON_STAYS, "Cit Person", card.person)
 
 		frappe.db.delete("Notification Log")
-		waiting = self.receive("_test-keepers-waiting", church=self.branch_a, last_name="Waiting")
-		provider.withdraw_contact("_test-keepers-waiting")
+		waiting = self.receive(church=self.branch_a, last_name="Waiting")
+		provider.withdraw_contact(waiting.reference)
 		self.assertTold(TAKEN_BACK, CARD, waiting.name)
 
 	def test_removing_the_persons_data_tells_nobody(self):
 		"""Somebody of the church did it, so nobody has to hear of it."""
-		card = self.process(self.receive("_test-keepers-removed", church=self.branch_a, last_name="Removed"))
+		card = self.process(self.receive(church=self.branch_a, last_name="Removed"))
 		anonymize(card.person)
 
 		self.assertEqual(self.get_notices(), [])
 
 	def test_the_system_managers_hear_when_nobody_looks_after_the_cards(self):
 		frappe.db.delete("Has Role", {"role": ("in", CARD_KEEPER_ROLES)})
-		card = self.process(self.receive("_test-keepers-nobody", church=self.branch_a, last_name="Nobody"))
+		card = self.process(self.receive(church=self.branch_a, last_name="Nobody"))
 
 		self.assertEqual(self.get_notices(), [])
 		notices = {"document_name": card.name, "for_user": "Administrator"}
@@ -564,6 +597,11 @@ class TestChurchLookups(PeopleProviderTestCase):
 		self.assertIsNone(provider.get_leader_churches("Administrator"))
 		self.assertEqual(provider.get_member_church(self.leader), self.branch_a)
 		self.assertIsNone(provider.get_member_church("_test_provider_nobody@example.com"))
+
+	def test_a_contact_without_a_church_belongs_to_the_main_church(self):
+		"""Also when a member of another church is signed in, whose own records get that church."""
+		frappe.set_user(self.leader)
+		self.assertEqual(self.receive(church=None).church, self.root)
 
 	def test_a_login_without_a_person_belongs_to_its_own_church(self):
 		login = ensure_user("_test_provider_login@example.com", "Login")
