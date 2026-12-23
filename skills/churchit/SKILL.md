@@ -34,7 +34,7 @@ Each Churchit doctype has an internal name that starts with "Cit ", for example 
 | ministry | Cit Ministry | An area of the church's work, such as children or music. |
 | serving request | Cit Ministry Team Assignment | A request for a person to serve in a position at an event. |
 | smart list | Report | A saved list of people: a Report Builder report on `Cit Person`. |
-| connection card | Cit Connection Card | The welcome card that a guest fills in, on the website or on paper. Another app, such as EvangelizeIT, can also send one for a person who asked for contact. |
+| connection card | Cit Connection Card | The welcome card that a guest fills in, on the website or on paper. Another app, such as Evangelizeit, can also send one for a person who asked for contact. |
 | follow-up card | Cit Follow-up Card | A next step with one person, from a follow-up workflow. |
 | prayer request | Cit Prayer Request | A request for prayer. `visibility` tells who can see it. |
 | care request | Cit Care Request | A request for pastoral care. |

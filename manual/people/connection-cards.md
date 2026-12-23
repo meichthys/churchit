@@ -66,13 +66,13 @@ When you're done, delete any photo you didn't use. Deleting a Connection Card de
 
 Churchit takes a Connection Card from someone of any age. If the person is under the **Adult Age** in **People Settings** (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first.
 
-The notice comes from the **Under the Adult Age** box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too.
+The notice comes from the **Under the Adult Age** box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when Evangelizeit sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too.
 
 The web form never makes a guest give their age. A younger guest can tick the small gray **Under 18?** box, which shows your own Adult Age, and everyone else counts as an adult.
 
-## Cards from EvangelizeIT
+## Cards from Evangelizeit
 
-EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. **How Did You Hear About Us?** starts with "EvangelizeIT:" and names the page the friend answered on. **Reply ID** ties the card to the reply in EvangelizeIT, so one reply never makes two cards.
+Evangelizeit is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. **How Did You Hear About Us?** starts with "Evangelizeit:" and names the page the friend answered on. **Reply ID** ties the card to the reply in Evangelizeit, so one reply never makes two cards.
 
 A reply says one or more of these: I trusted Christ, I have a question, Please pray for me, Please visit me. If you have a Connection Card Interest with the same name, the card gets that interest, so a workflow can start on it. The ones without a match, and the friend's address, go in **Anything Else?**.
 
@@ -82,4 +82,4 @@ Some of these cards have no last name. Churchit never links a card like that to 
 
 If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet.
 
-If EvangelizeIT is on another website, **From Connected Site** shows which one sent the card. See [Connected Sites](connected-sites.md).
+If Evangelizeit is on another website, **From Connected Site** shows which one sent the card. See [Connected Sites](connected-sites.md).
