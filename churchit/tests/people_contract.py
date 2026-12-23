@@ -25,12 +25,12 @@ FUNCTIONS = {
 # A question that came after the first release goes here. An app that gives people may have it or not.
 LATER_FUNCTIONS: dict[str, list[str]] = {}
 STRANGER = "stranger@example.com"
-# What the app says about a login that it does not know.
+# What the app says about a login that it does not know, by the arguments after the login.
 STRANGER_ANSWERS = (
-	("get_member_church", (STRANGER,), None),
-	("get_leader_churches", (STRANGER,), []),
-	("get_age_status", (STRANGER,), None),
-	("send_push", (STRANGER, "Title", "Body", "/"), False),
+	("get_member_church", (), None),
+	("get_leader_churches", (), []),
+	("get_age_status", (), None),
+	("send_push", ("Title", "Body", "/"), False),
 )
 CHURCH_KEYS = {"name": str, "title": str, "is_public": bool}
 # The required keys only, so an app that fails without another one is found.
@@ -49,10 +49,12 @@ TAKEN = (
 	{"wants": ["camp"], "language": "sw"},
 	{"is_adult": False},
 	{"is_adult": None},
+	{"is_adult": 0, "church_news": 1},
 	{"a_key_of_next_year": "x"},
 )
 REFUSED = (
 	{"is_adult": "yes"},
+	{"church_news": "yes"},
 	{"reference": None},
 	{"reference": "camp-17"},
 	{"source_app": None},
@@ -60,9 +62,11 @@ REFUSED = (
 	{"first_name": ""},
 	{"first_name": "x" * 100, "last_name": "y" * 100},
 	{"email": "theophilus@"},
+	{"email": "lüdia@example.com"},
 	{"email": "theophilus@example.com, lydia@example.com"},
 	{"email": f"{'x' * 130}@example.com"},
 	{"phone": "call me"},
+	{"phone": "+1 202 555 0100 0101 0102"},
 	{"address": "x" * 501},
 	{"message": "x" * 2001},
 	{"how_heard": "x" * 141},
@@ -71,6 +75,7 @@ REFUSED = (
 	{"church": "no-such-church"},
 	{"consented_at": None},
 	{"consented_at": "monday"},
+	{"consented_at": "2999-12-01T09:30:00"},
 	{"consent_method": None},
 	{"consent_method": "By phone"},
 	{"consent_wording": None},
@@ -80,7 +85,7 @@ REFUSED = (
 
 def get_problems(provider) -> list[str]:
 	"""Every difference between the provider and the contract. Run it in a test that rolls back. It asks as Guest, because
-	no answer depends on who is signed in."""
+	no answer may depend on who is signed in."""
 	user = frappe.session.user
 	frappe.set_user("Guest")
 	try:
@@ -90,6 +95,7 @@ def get_problems(provider) -> list[str]:
 			*get_church_problems(provider),
 			*get_contact_problems(provider),
 			*get_record_problems(provider),
+			*get_login_problems(provider),
 		]
 	finally:
 		frappe.set_user(user)
@@ -107,10 +113,6 @@ def get_function_problems(provider) -> list[str]:
 			problems.append(f"{name} takes {found}, not {arguments}")
 		if function in frappe.whitelisted:
 			problems.append(f"{name} is whitelisted")
-
-	for name, arguments, answer in STRANGER_ANSWERS:
-		if getattr(provider, name, None) and (found := get_answer(provider, name, *arguments)) != answer:
-			problems.append(f"{name} of a stranger is {found!r}, not {answer!r}")
 
 	return problems
 
@@ -183,6 +185,18 @@ def get_record_problems(provider) -> list[str]:
 	for problem, name, argument, right in steps:
 		if (answer := get_answer(provider, name, argument)) not in right:
 			problems.append(f"{problem}: {answer!r}")
+
+	return problems
+
+
+def get_login_problems(provider) -> list[str]:
+	"""A login that it does not know, and no login at all. That one is nobody, and never the login that is signed in."""
+	problems = []
+	for login, signed_in in ((STRANGER, "Guest"), (None, "Administrator")):
+		frappe.set_user(signed_in)
+		for name, arguments, answer in STRANGER_ANSWERS:
+			if getattr(provider, name, None) and (found := get_answer(provider, name, login, *arguments)) != answer:
+				problems.append(f"{name} of the login {login!r} is {found!r}, not {answer!r}")
 
 	return problems
 

@@ -302,6 +302,15 @@ class TestContract(PeopleProviderTestCase):
 	this module, and those of test_privacy_cards, have what the contract asks about these.
 	"""
 
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		root, branch, _other = make_two_churches()
+		cls.addClassCleanup(frappe.clear_cache)
+		# The check file asks for the contact line of each church. The one that is not public must have none.
+		for church, publish in ((root, 1), (branch, 0)):
+			frappe.db.set_value("Cit Church", church, {"publish": publish, "phone": "+1 555 010 4498"})
+
 	def test_the_module_that_the_hook_names_keeps_the_contract(self):
 		module = frappe.get_module(frappe.get_hooks("ibt_people_provider", app_name="churchit")[0])
 

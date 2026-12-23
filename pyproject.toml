@@ -67,3 +67,6 @@ allowed-confusables = ["ℹ"]
 quote-style = "double"
 indent-style = "tab"
 docstring-code-format = true
+exclude = [
+    "churchit/tests/people_contract.py", # a copy from the repository ibit, the same in each app
+]
