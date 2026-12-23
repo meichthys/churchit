@@ -89,7 +89,7 @@ CONTACT_TEXTS = (
 # second one the person.
 TAKEN_BACK = N_("Somebody withdrew their request for contact, so their card is empty now.")
 TAKEN_BACK_PERSON_STAYS = N_(
-	"Somebody withdrew their request for contact. If your church knows them only from it, remove their personal data too."
+	"Somebody withdrew their request for contact. If your church knows them only because of this request, remove their personal data too."
 )
 
 
@@ -306,7 +306,7 @@ def withdraw_contact(reference: str) -> None:
 	if card.person and frappe.db.exists("Cit Person", card.person):
 		notice, opens = TAKEN_BACK_PERSON_STAYS, ("Cit Person", card.person)
 		withdraw_consent(card)
-	empty_card(card.name, _("Closed when the person withdrew their reply."))
+	empty_card(card.name, _("Closed when the person withdrew their request for contact."))
 	tell_card_keepers(card.church, notice, *opens)
 
 
@@ -318,7 +318,7 @@ def withdraw_consent(card: frappe._dict) -> None:
 	given = {"person": card.person, "purpose": CHURCH_NEWS, "status": GIVEN, "recorded_on": card.consented_at}
 	# The newest consent counts, and the clock of the other app can have dated the yes ahead.
 	recorded_on = max(now_datetime(), card.consented_at)
-	notes = _("The person withdrew the reply that made Connection Card {0}.").format(card.name)
+	notes = _("The person withdrew the request that made Connection Card {0}.").format(card.name)
 	# church-scope: what one card recorded, whichever church holds it
 	for channel in frappe.get_all("Cit Communication Consent", filters=given, pluck="channel"):
 		if latest_statuses([card.person], channel, CHURCH_NEWS).get(card.person) != WITHDRAWN:
