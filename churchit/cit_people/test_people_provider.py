@@ -673,6 +673,17 @@ class TestChurchLookups(PeopleProviderTestCase):
 			self.assertEqual(provider.get_member_church(login), self.branch_b)
 			self.assertIsNone(provider.get_member_church("Administrator"))
 
+	def test_an_empty_login_is_nobody(self):
+		"""Not the leader who is signed in, and not one of the many people who have no login."""
+		child = make_person("_Test Provider", "No Login", church=self.branch_a).name
+		frappe.db.set_value("Cit Person", child, "life_stage", CHILD)
+		frappe.set_user(self.leader)
+
+		for user in (None, ""):
+			self.assertEqual(provider.get_leader_churches(user), [], user)
+			self.assertIsNone(provider.get_member_church(user), user)
+			self.assertIsNone(provider.get_age_status(user), user)
+
 	def test_one_church_means_every_church(self):
 		force_single_church()
 		self.assertEqual(provider.get_leader_churches(self.leader), self.get_church_names())

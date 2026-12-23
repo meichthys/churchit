@@ -7,6 +7,7 @@ Another app hands Churchit a person who asked the church to contact them, and as
 members, without knowing Churchit's doctypes. Only server code calls these functions, so none is
 whitelisted. Their names, arguments and answers are the contract in contracts/README.md of the IBTools
 repository ibit: a change that an older app cannot follow gets a new function name beside the old one.
+An empty login is nobody: Frappe would take the signed-in user for it, or the first person who has none.
 """
 
 import re
@@ -323,7 +324,7 @@ def get_adult_age() -> int:
 
 def get_age_status(user: str) -> str | None:
 	"""What the church knows of the user's age: "adult", "minor", or None when it cannot tell (`is_minor`)."""
-	person = frappe.db.get_value("Cit Person", {"user": user})
+	person = user and frappe.db.get_value("Cit Person", {"user": user})
 	return {True: MINOR, False: ADULT}.get(is_minor(person)) if person else None
 
 
@@ -332,6 +333,9 @@ def get_member_church(user: str) -> str | None:
 
 	frappe.defaults.get_user_default would read the permissions of the signed-in user instead.
 	"""
+	if not user:
+		return None
+
 	church = frappe.db.get_value("Cit Person", {"user": user}, "church")
 	if church:
 		return church
@@ -343,7 +347,7 @@ def get_member_church(user: str) -> str | None:
 def get_leader_churches(user: str) -> list[str]:
 	"""The churches whose Connection Cards the user may see. [] for a login whose roles do not read them, also
 	when Frappe shared a card with it, as it does for an assignment."""
-	if not frappe.has_permission(CARD, "read", user=user, ignore_share_permissions=True):
+	if not user or not frappe.has_permission(CARD, "read", user=user, ignore_share_permissions=True):
 		return []
 	allowed = allowed_churches(user)
 	return [church["name"] for church in get_churches() if allowed is None or church["name"] in allowed]
