@@ -4,19 +4,14 @@
 """Apps on other websites, such as EvangelizeIT, that members connect to this church site.
 
 The app's server registers its site (`register_site`) and gets a site key that only that answer gives
-out; it signs every later call with the key (`get_signed_site`). A member signs in on Frappe's own Allow
-screen, and the app calls `connect` once with the member's token. An approver
-(`cit_ai_settings.can_loosen`) approves the site, in the desk or by signing in with `ibt.church`. Then the
-app sends the replies of people who asked for contact as Connection Cards, and can withdraw them. The
-OAuth rules near the end keep the power of an `ibt.` token inside `connect`.
+out; it signs every later call with the key. A member signs in on Frappe's own Allow screen, and the app
+calls `connect` once with the member's token. An approver (`cit_ai_settings.can_loosen`) approves the site,
+in the desk or by signing in with `ibt.church`. Then the app sends the replies of people who asked for
+contact as Connection Cards, and can withdraw them. connected_site_access.py checks who calls.
 """
 
-import hashlib
-import hmac
-import json
 import re
 import secrets
-import time
 
 import frappe
 from frappe import N_, _
@@ -24,11 +19,33 @@ from frappe.core.doctype.role.role import get_info_based_on_role
 from frappe.integrations.utils import get_oauth_settings
 from frappe.rate_limiter import rate_limit
 from frappe.utils import add_to_date, escape_html, get_link_to_form, now_datetime, today
-from frappe.utils.password import get_decrypted_password
 
 from churchit.ai.switch import tell_system_managers
 from churchit.church_scope import root_church
 from churchit.cit_people import people_provider
+from churchit.cit_people.connected_site_access import (
+	SCOPE_PREFIX,
+	SITE,
+	CardOfAnotherSite,
+	ChurchNotInConnection,
+	ConnectedSitesOff,
+	ContactRefused,
+	DailyCapReached,
+	InvalidCall,
+	InvalidRedirect,
+	NotAConnectToken,
+	NotInChurch,
+	SignatureRefused,
+	SiteRefused,
+	SiteStopped,
+	SiteWaiting,
+	TooManyWaiting,
+	UnknownApp,
+	get_bearer_token,
+	get_signed_site,
+	has_ibt_scope,
+	refuse,
+)
 from churchit.cit_people.doctype.cit_connected_site.cit_connected_site import (
 	APPROVED,
 	MEMBER,
@@ -41,7 +58,6 @@ from churchit.cit_people.doctype.cit_connected_site.cit_connected_site import (
 from churchit.cit_people.membership import INACTIVE
 from churchit.cit_setup.doctype.cit_ai_settings.cit_ai_settings import can_loosen
 
-SITE = "Cit Connected Site"
 CARD = "Cit Connection Card"
 APPS = ("EvangelizeIT",)
 INTERFACE = 1
@@ -60,23 +76,13 @@ CONNECT_ROLES = (
 	"System Manager",
 )
 MEMBER_SCOPE, CHURCH_SCOPE = "ibt.member", "ibt.church"
-SCOPE_PREFIX = "ibt."
 # The Allow screen shows _(scope.title()); en.csv gives the English sentences.
 SCOPE_TITLES = (N_("Ibt.Member"), N_("Ibt.Church"))
-CONNECT_PATH = "/api/method/ibt_people.connect"
-OAUTH_METHODS = "frappe.integrations.oauth2."
-MAX_BODY = 64 * 1024
 MAX_WAITING_PER_USER = 3
 MOST_RECORDS = 100
 # The most characters that another app takes of a title or a contact line that this site sends.
 TITLE_LENGTH, CONTACT_LINE_LENGTH = 80, 140
-# The seconds that the app's clock may differ from this site's, and the seconds Redis keeps a nonce.
-CLOCK_SKEW = 300
-NONCE_SECONDS = 600
 DAY_SECONDS = 24 * 60 * 60
-TIME = re.compile(r"[0-9]{1,12}")
-NONCE = re.compile(r"[A-Za-z0-9_-]{16,64}")
-SIGNATURE = re.compile(r"v1=[0-9a-f]{64}")
 MEMBER_KEY = re.compile(r"[A-Za-z0-9_-]{22,64}")
 # Where Frappe sends a member with the sign-in code: https to a host name whose last label starts with a
 # letter, so never an IP address or localhost, with no user, port, query or fragment.
@@ -87,91 +93,6 @@ REDIRECT = re.compile(
 TEST_REDIRECT = re.compile(
 	r"(?P<origin>https?://(?P<host>[A-Za-z0-9.-]+)(?::[0-9]{1,5})?)(?P<path>/[A-Za-z0-9._~/-]*)?"
 )
-
-
-class CallRefused:
-	"""The errors of the calls of an app on another website, each with its fixed text.
-
-	The app reads the class name from exc_type and shows its own text. Frappe takes no Error Log snapshot
-	of an error with skip_error_log, also in developer_mode, where a snapshot keeps the call's locals.
-	"""
-
-	skip_error_log = True
-	text = ""
-
-
-class ConnectedSitesOff(CallRefused, frappe.PermissionError):
-	text = N_("This church site does not take connections from apps now.")
-
-
-class NotAConnectToken(CallRefused, frappe.PermissionError):
-	text = N_("This sign-in cannot connect an app.")
-
-
-class SiteWaiting(CallRefused, frappe.PermissionError):
-	text = N_("A Church Manager has not approved this app yet.")
-
-
-class SiteStopped(CallRefused, frappe.PermissionError):
-	text = N_("The church stopped this app.")
-
-
-class SiteRefused(CallRefused, frappe.PermissionError):
-	text = N_("The church did not approve this app.")
-
-
-class NotInChurch(CallRefused, frappe.PermissionError):
-	text = N_("This account cannot connect an app.")
-
-
-class UnknownSite(CallRefused, frappe.AuthenticationError):
-	text = N_("This church site does not know this connected app.")
-
-
-class SignatureRefused(CallRefused, frappe.AuthenticationError):
-	text = N_("The signature of the call is not valid.")
-
-
-class UnknownApp(CallRefused, frappe.ValidationError):
-	text = N_("This church site does not know this app.")
-
-
-class InvalidRedirect(CallRefused, frappe.ValidationError):
-	text = N_("The return address of the app is not valid.")
-
-
-class InvalidCall(CallRefused, frappe.ValidationError):
-	text = N_("The call is not valid.")
-
-
-class ContactRefused(CallRefused, frappe.ValidationError):
-	text = N_("The church site did not take this reply.")
-
-
-class ChurchNotInConnection(CallRefused, frappe.ValidationError):
-	text = N_("This app cannot send replies to this church.")
-
-
-class AppNotAllowed(CallRefused, frappe.ValidationError):
-	text = N_("Only a connected site can use this scope.")
-
-
-class CardOfAnotherSite(CallRefused, frappe.ValidationError):
-	http_status_code = 409
-	text = N_("Another app sent this reply.")
-
-
-class TooManyWaiting(CallRefused, frappe.RateLimitExceededError):
-	text = N_("Too many apps wait for approval. Please try again later.")
-
-
-class DailyCapReached(CallRefused, frappe.RateLimitExceededError):
-	text = N_("This app has reached its limit of replies for today.")
-
-
-def refuse(error: type[CallRefused], text: str | None = None) -> None:
-	"""Raise *error* with its fixed text, or *text*, which never holds a value that the app sent."""
-	frappe.throw(text or _(error.text), error)
 
 
 def is_connected_sites_on() -> bool:
@@ -321,15 +242,6 @@ def get_connect_token() -> frappe._dict:
 	):
 		refuse(NotAConnectToken)
 	return token
-
-
-def get_bearer_token() -> str | None:
-	"""The token of the Authorization header, read as frappe.auth.validate_auth reads it: split on one
-	space, with the scheme word in any case."""
-	parts = frappe.get_request_header("Authorization", "").split(" ")
-	if len(parts) == 2 and parts[0].lower() == "bearer" and parts[1]:
-		return parts[1]
-	return None
 
 
 def revoke_tokens(client: str, user: str) -> None:
@@ -617,72 +529,6 @@ def disconnect() -> dict:
 	return {"status": site.status}
 
 
-def get_signed_site() -> tuple:
-	"""The Connected Site that signed this call, and the JSON object of the call's body.
-
-	The checks run in the order of the interface: the headers, the site, the signature, a nonce used once,
-	then the body. The raw Redis set raises while Redis is down, so a nonce never passes unchecked. No
-	local holds the headers or the body until the checks pass, so a developer_mode traceback of a Redis
-	error shows neither.
-	"""
-	site, moment, nonce, signature = (
-		frappe.request.headers.get(f"X-Ibt-{part}") for part in ("Site", "Time", "Nonce", "Signature")
-	)
-	if not (
-		site and is_recent(moment) and NONCE.fullmatch(nonce or "") and SIGNATURE.fullmatch(signature or "")
-	):
-		refuse(SignatureRefused)
-	# The database finds a name in any letter case, which would give the same call a second nonce.
-	if frappe.db.get_value(SITE, site, "name") != site:
-		refuse(UnknownSite)
-	if not is_signed_by(site, moment, nonce, signature):
-		refuse(SignatureRefused)
-	if not frappe.cache.set(frappe.cache.make_key(f"ibt_nonce:{site}:{nonce}"), 1, ex=NONCE_SECONDS, nx=True):
-		refuse(SignatureRefused)
-
-	return frappe.get_doc(SITE, site), read_body(frappe.request.get_data())
-
-
-def is_signed_by(site: str, moment: str, nonce: str, signature: str) -> bool:
-	"""True when the key of *site* made *signature* for this request's method, path, query and body."""
-	request = frappe.request
-	key = get_decrypted_password(SITE, site, "site_key", raise_exception=False)
-	query = request.query_string.decode(errors="replace")
-	expected = get_signature(
-		key or "", moment, nonce, request.method, request.path, query, request.get_data()
-	)
-	return bool(key) and hmac.compare_digest(expected, signature)
-
-
-def is_recent(moment: str | None) -> bool:
-	"""True for whole Unix seconds within CLOCK_SKEW of now."""
-	return bool(moment and TIME.fullmatch(moment)) and abs(int(moment) - time.time()) <= CLOCK_SKEW
-
-
-def get_signature(key: str, moment: str, nonce: str, method: str, path: str, query: str, body: bytes) -> str:
-	"""The X-Ibt-Signature of a call: "v1=" and the hex HMAC-SHA256, with the site key, of the signed text.
-
-	The text joins with line breaks: v1, the time, the nonce, the method, the path, the query without "?",
-	and the hex SHA-256 of the body. The other app signs the same way: keep the test vector passing.
-	"""
-	text = "\n".join(("v1", moment, nonce, method.upper(), path, query, hashlib.sha256(body).hexdigest()))
-	return "v1=" + hmac.new(key.encode(), text.encode(), hashlib.sha256).hexdigest()
-
-
-def read_body(body: bytes) -> dict:
-	"""The JSON object of a signed call's body, of MAX_BODY bytes or fewer. An empty body is {}."""
-	if len(body) > MAX_BODY:
-		refuse(InvalidCall)
-	try:
-		data = json.loads(body) if body else {}
-		json.dumps(data, ensure_ascii=False).encode()  # half a surrogate pair fits no text field
-	except (ValueError, RecursionError):
-		data = None
-	if not isinstance(data, dict):
-		refuse(InvalidCall)
-	return data
-
-
 def require_approved(site) -> None:
 	"""Refuse cards and facts unless the switch is on and the site is approved."""
 	if not is_connected_sites_on():
@@ -717,67 +563,6 @@ def get_texts(body: dict, key: str, is_valid) -> list[str]:
 	):
 		refuse(InvalidCall)
 	return values
-
-
-def limit_connected_site_tokens() -> None:
-	"""auth_hooks: a token with an ibt. scope can only POST ibt_people.connect, with no cmd.
-
-	Frappe runs a cmd field before it looks at /api/, and v1 sets its own cmd only after this hook, so a
-	cmd here means another method. A request without a bearer token passes with no read.
-	"""
-	token = get_bearer_token()
-	if not (token and has_ibt_scope(frappe.db.get_value("OAuth Bearer Token", token, "scopes"))):
-		return
-	request = frappe.request
-	if request.method != "POST" or request.path != CONNECT_PATH or frappe.form_dict.get("cmd"):
-		refuse(NotAConnectToken)
-
-
-def refuse_other_ibt_tokens(doc, method=None) -> None:
-	"""OAuth Bearer Token before_insert: an ibt. token comes only from the code exchange of a registration.
-
-	Frappe saves the token of every grant with new_doc and save, so a refresh comes through here too. The
-	token request is a form POST, so its grant_type is in form_dict, and oauthlib refuses a query string
-	on it.
-	"""
-	if has_ibt_scope(doc.scopes) and not (
-		frappe.form_dict.get("grant_type") == "authorization_code" and frappe.db.exists(SITE, doc.client)
-	):
-		refuse(NotAConnectToken)
-
-
-def check_oauth_client(doc, method=None) -> None:
-	"""OAuth Client validate: only register_site gives the ibt. scopes, and no name or scope holds markup.
-
-	Members read both on the Allow screen, so both stay plain text.
-	"""
-	if has_ibt_scope(doc.scopes) and not (
-		doc.flags.connected_site_client or frappe.db.exists(SITE, doc.name)
-	):
-		refuse(AppNotAllowed)
-	if any(mark in f"{doc.app_name}{doc.scopes}" for mark in "<>"):
-		refuse(AppNotAllowed, _("An app name or a scope cannot hold < or >."))
-
-
-def has_ibt_scope(scopes: str | None) -> bool:
-	"""True when *scopes* hold a scope that the Allow screen shows as an ibt. scope.
-
-	The screen shows _(scope.title()), so "IBT.Member" reads as "ibt.member" does.
-	"""
-	return any(scope.title().lower().startswith(SCOPE_PREFIX) for scope in (scopes or "").split())
-
-
-def refuse_framing_of_sign_in(response, request) -> None:
-	"""after_request: no other site may frame Frappe's OAuth pages, where an approver's Allow approves an app.
-
-	It covers /api/method/, /api/v2/method/ and the cmd branch, and the Allow screen of every app.
-	"""
-	command = frappe.form_dict.get("cmd")
-	# API v2 also takes a path that ends in a slash.
-	methods = (command if isinstance(command, str) else "", request.path.rstrip("/").rpartition("/")[2])
-	if response is not None and any(method.startswith(OAUTH_METHODS) for method in methods):
-		response.headers["Content-Security-Policy"] = "frame-ancestors 'none'"
-		response.headers["X-Frame-Options"] = "DENY"
 
 
 def forget_user(user, method=None) -> None:

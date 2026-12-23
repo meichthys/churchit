@@ -15,6 +15,8 @@ import hmac
 import inspect
 import json
 import secrets
+import subprocess
+import sys
 import time
 import uuid
 from contextlib import contextmanager
@@ -28,21 +30,17 @@ import redis
 from frappe.app import make_form_dict
 from frappe.integrations.utils import OAuth2DynamicClientMetadata, create_new_oauth_client
 from frappe.permissions import clear_user_permissions_for_doctype
+from frappe.tests.utils import FrappeTestCase
 from frappe.utils import add_to_date, cint, now_datetime
 from frappe.utils.password import get_decrypted_password
 from werkzeug.datastructures import Headers
 from werkzeug.test import EnvironBuilder
 from werkzeug.wrappers import Request, Response
 
-from churchit.cit_people import connected_sites, people_provider
-from churchit.cit_people.connected_sites import (
-	CARD,
-	CHURCH_SCOPE,
+from churchit.cit_people import connected_site_access, connected_sites, people_provider
+from churchit.cit_people.connected_site_access import (
 	CONNECT_PATH,
-	CONNECT_ROLES,
 	MAX_BODY,
-	MAX_WAITING_PER_USER,
-	MEMBER_SCOPE,
 	SITE,
 	AppNotAllowed,
 	CardOfAnotherSite,
@@ -61,9 +59,16 @@ from churchit.cit_people.connected_sites import (
 	TooManyWaiting,
 	UnknownApp,
 	UnknownSite,
-	get_redirect,
 	get_signature,
 	has_ibt_scope,
+)
+from churchit.cit_people.connected_sites import (
+	CARD,
+	CHURCH_SCOPE,
+	CONNECT_ROLES,
+	MAX_WAITING_PER_USER,
+	MEMBER_SCOPE,
+	get_redirect,
 	remove_unused_registrations,
 )
 from churchit.cit_people.doctype.cit_connected_site.cit_connected_site import (
@@ -403,7 +408,7 @@ class TestSignature(ConnectedSitesTestCase):
 		other = make_connected_site(host="_test-vector.example.com")
 		headers = {"X-Ibt-Time": VECTOR_TIME, "X-Ibt-Nonce": VECTOR_NONCE, "Accept": "application/json"}
 
-		with patch("churchit.cit_people.connected_sites.time") as clock:
+		with patch.object(connected_site_access, "time") as clock:
 			clock.time.return_value = int(VECTOR_TIME)
 			connection = self.send(
 				METHOD_PATH + "ibt_people.get_connection",
@@ -1296,12 +1301,22 @@ class TestMembers(ConnectedSitesTestCase):
 			self.assertEqual(frappe.db.get_value(SITE, self.site.name, "status"), after)
 
 
-class TestFrameHeaders(ConnectedSitesTestCase):
-	def test_the_hook_runs_after_every_request(self):
-		self.assertIn(
-			"churchit.cit_people.connected_sites.refuse_framing_of_sign_in", frappe.get_hooks("after_request")
-		)
+class TestHooksOfEveryRequest(FrappeTestCase):
+	def test_they_load_without_the_rest_of_churchit(self):
+		"""A fault in the people provider, or in something that it imports, must not close the whole site."""
+		module = connected_site_access.__name__
+		self.assertIn(f"{module}.limit_connected_site_tokens", frappe.get_hooks("auth_hooks"))
+		self.assertIn(f"{module}.refuse_framing_of_sign_in", frappe.get_hooks("after_request"))
 
+		code = f"import sys, {module}; print(*(name for name in sys.modules if name.startswith('churchit')))"
+		loaded = subprocess.run(
+			[sys.executable, "-c", code], check=True, capture_output=True, text=True
+		).stdout
+
+		self.assertEqual(set(loaded.split()), {"churchit", "churchit.cit_people", module})
+
+
+class TestFrameHeaders(ConnectedSitesTestCase):
 	def test_no_other_site_frames_frappes_sign_in_page(self):
 		site = self.register()
 		query = self.get_sign_in_query(site.site)

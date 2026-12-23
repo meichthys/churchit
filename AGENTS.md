@@ -1109,7 +1109,9 @@ PKCE and calls `ibt_people.connect` once with the token, which first revokes eve
 that app and member. The signature test vector in `cit_people/test_connected_sites.py` is shared with
 the other repository, so keep it passing.
 
-Three OAuth rules keep such a token from doing anything but `connect`:
+The checks of a call are in `cit_people/connected_site_access.py`. Two of its hooks run at every
+request, so it imports nothing but Frappe: a fault in the people provider must not close the whole site.
+Three OAuth rules there keep such a token from doing anything but `connect`:
 
 - Only `register_site` makes a client with an `ibt.` scope. `check_oauth_client` also refuses `<` and
   `>` in any app name or scope, because members read both on the Allow screen.
