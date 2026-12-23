@@ -3068,10 +3068,10 @@ own in code.
 The other app knows its card only by the `reference`, on this site and from another website.
 `people_provider.get_contact_status` answers `waiting` for a New card, `done` for a processed one whose
 person is still there, `unknown` when no card has the reference, and `gone` for everything else.
-`withdraw_contact` works in every status: it takes back the Church News that the card gave and empties
-the card. It locks the card first. When the card's job ended while it waited, it raises
-`DocumentLockedError`, because its older snapshot does not show what the job made, and the other app
-calls again.
+`withdraw_contact` works in every status: it takes back the Church News that the card gave, empties the
+card and tells the church office. It locks the card first. When the card's job ended while it waited, it
+raises `DocumentLockedError`, because its older snapshot does not show what the job made, and the other
+app calls again.
 
 `privacy.empty_card` is the one way to empty a card. Removing a person's data uses it too, for a card
 that has a `reference`, so the other app hears `gone`; a card without one is deleted. The card gets the
@@ -3084,6 +3084,12 @@ emails, to-dos, notices, logs (`COPIES`), AI suggestions and Flow chats. While F
 reached, a card with such chats is not emptied, and the other app calls again. `test_privacy_cards`
 searches the whole database for what the person wrote, and plants a row in each table that can name the
 card. A new table fails there until `empty_card` deletes its rows or `STAYS` says why they stay.
+
+`tell_card_keepers` leaves a bell notice with each enabled login that looks after the cards of a church:
+each Church Manager and Church People Editor with access to that church, or else each System Manager.
+It tells them about a card of another app that started no follow-up (an open one that another card
+started does not count), and about a withdrawal. The person's own request makes the notice, so it names
+nobody, its owner is Guest, and it is in the language of its reader.
 
 A card from an app on another website has `connected_site`, which only
 `connected_sites.receive_contact` sets. That app can read the status of, and withdraw, only its own

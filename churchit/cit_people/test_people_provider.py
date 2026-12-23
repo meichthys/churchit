@@ -25,10 +25,14 @@ from churchit.cit_foundations.church_access import set_user_church
 from churchit.cit_people import people_provider as provider
 from churchit.cit_people.derived import BIRTH
 from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import (
+	CARD_KEEPER_ROLES,
 	CARD_WITHDRAWN,
 	CONNECTION_CARD,
+	NO_FOLLOW_UP,
+	tell_card_keepers,
 )
 from churchit.cit_people.followup import CLOSED, OPEN, add_card
+from churchit.cit_people.people_provider import TAKEN_BACK, TAKEN_BACK_PERSON_STAYS
 from churchit.cit_people.privacy import anonymize
 from churchit.tests.helpers import (
 	RollbackEachTest,
@@ -68,13 +72,14 @@ def make_contact(reference: str, **values) -> dict:
 	}
 
 
-def make_workflow(name: str, triggers: list[dict]) -> str:
+def make_workflow(name: str, triggers: list[dict], **values) -> str:
 	workflow = frappe.get_doc(
 		{
 			"doctype": "Cit Follow-up Workflow",
 			"workflow_name": name,
 			"steps": [{"step": "Call"}],
 			"triggers": triggers,
+			**values,
 		}
 	)
 	return workflow.insert(ignore_permissions=True).name
@@ -304,9 +309,11 @@ class TestWithdrawContact(PeopleProviderTestCase):
 
 		self.withdraw("_test-provider-withdraw")
 		rows = frappe.db.count("Cit Communication Consent", {"person": card.person})
+		notices = frappe.db.count("Notification Log")
 		self.withdraw("_test-provider-withdraw")
 
 		self.assertEqual(frappe.db.count("Cit Communication Consent", {"person": card.person}), rows)
+		self.assertEqual(frappe.db.count("Notification Log"), notices)
 		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, follow_up, "status"), CLOSED)
 		for channel in (EMAIL, SMS):
 			self.assertEqual(
@@ -384,6 +391,117 @@ class TestWithdrawContact(PeopleProviderTestCase):
 
 		self.assertEqual(get_card.call_args_list[0], call("_test-provider-stale", for_update=True))
 		self.assertEqual(frappe.db.get_value(CARD, card.name, "status"), "Processed")
+
+
+class TestCardKeepers(PeopleProviderTestCase):
+	"""The bell notices of the logins that look after the cards of a church."""
+
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		cls.root, cls.branch_a, cls.branch_b = make_two_churches()
+		cls.addClassCleanup(frappe.clear_cache)
+		cls.manager, cls.editor, cls.manager_b, cls.staff, cls.left = cls.logins = [
+			ensure_user(f"_test_keeper_{name}@example.com", name, roles=(role,))
+			for name, role in (
+				("manager", "Church Manager"),
+				("editor", "Church People Editor"),
+				("manager_b", "Church Manager"),
+				("staff", "Church Staff"),
+				("left", "Church Manager"),
+			)
+		]
+		set_user_church(cls.manager, cls.branch_a)
+		set_user_church(cls.manager_b, cls.branch_b)
+		# A new login starts limited to the main church. This one sees every church.
+		frappe.db.delete("User Permission", {"user": cls.editor})
+		frappe.clear_cache(user=cls.editor)
+		frappe.db.set_value("User", cls.left, "enabled", 0)
+
+	def get_notices(self) -> list[tuple]:
+		"""(login, text, what the notice opens) of each notice to the logins of this test."""
+		return sorted(
+			frappe.get_all(
+				"Notification Log",
+				filters={"for_user": ("in", self.logins)},
+				fields=["for_user", "subject", "document_type", "document_name"],
+				as_list=True,
+			)
+		)
+
+	def assertTold(self, text: str, doctype: str, name: str) -> None:
+		"""Only the enabled logins with one of the two roles that see the cards of branch A have a notice."""
+		self.assertEqual(
+			self.get_notices(), [(user, text, doctype, name) for user in (self.editor, self.manager)]
+		)
+
+	def test_they_hear_of_a_contact_that_started_no_follow_up(self):
+		"""The login of the person who asked, when they were signed in, does not stay on the notices."""
+		frappe.set_user(self.staff)
+		card = self.process(self.receive("_test-keepers-alone", church=self.branch_a, last_name="Alone"))
+
+		self.assertTold(NO_FOLLOW_UP, CARD, card.name)
+		self.assertEqual(
+			set(frappe.get_all("Notification Log", {"document_name": card.name}, pluck="owner")), {"Guest"}
+		)
+
+	def test_they_hear_when_only_an_earlier_contact_has_a_follow_up(self):
+		triggers = [{"trigger": CONNECTION_CARD}]
+		workflow = make_workflow("_Test Keepers Welcome", triggers, church=self.branch_a)
+		same = {"last_name": "Twice", "email": "_test_keepers_twice@example.com", "church": self.branch_a}
+
+		first = self.process(self.receive("_test-keepers-first", **same))
+		self.assertEqual(self.get_notices(), [])
+
+		second = self.process(self.receive("_test-keepers-second", **same))
+		self.assertEqual(second.person, first.person)
+		self.assertEqual(frappe.db.count(FOLLOW_UP_CARD, {"person": first.person, "workflow": workflow}), 1)
+		self.assertTold(NO_FOLLOW_UP, CARD, second.name)
+
+	def test_a_card_of_the_websites_own_form_tells_nobody(self):
+		own = {"doctype": CARD, "first_name": "_Test Own", "last_name": "Form", "church": self.branch_a}
+		self.process(frappe.get_doc(own).insert(ignore_permissions=True))
+
+		self.assertEqual(self.get_notices(), [])
+
+	def test_they_read_that_a_person_took_their_contact_back(self):
+		card = self.process(self.receive("_test-keepers-back", church=self.branch_a, last_name="Back"))
+		provider.withdraw_contact("_test-keepers-back")
+		self.assertTold(TAKEN_BACK_PERSON_STAYS, "Cit Person", card.person)
+
+		frappe.db.delete("Notification Log")
+		waiting = self.receive("_test-keepers-waiting", church=self.branch_a, last_name="Waiting")
+		provider.withdraw_contact("_test-keepers-waiting")
+		self.assertTold(TAKEN_BACK, CARD, waiting.name)
+
+	def test_removing_the_persons_data_tells_nobody(self):
+		"""Somebody of the church did it, so nobody has to hear of it."""
+		card = self.process(self.receive("_test-keepers-removed", church=self.branch_a, last_name="Removed"))
+		anonymize(card.person)
+
+		self.assertEqual(self.get_notices(), [])
+
+	def test_the_system_managers_hear_when_nobody_looks_after_the_cards(self):
+		frappe.db.delete("Has Role", {"role": ("in", CARD_KEEPER_ROLES)})
+		card = self.process(self.receive("_test-keepers-nobody", church=self.branch_a, last_name="Nobody"))
+
+		self.assertEqual(self.get_notices(), [])
+		notices = {"document_name": card.name, "for_user": "Administrator"}
+		self.assertEqual(frappe.get_all("Notification Log", notices, pluck="subject"), [NO_FOLLOW_UP])
+
+	def test_each_of_them_reads_it_in_their_language(self):
+		module = "churchit.cit_people.doctype.cit_connection_card.cit_connection_card"
+		languages = {self.manager: "de", self.editor: "sw"}
+		with (
+			patch(f"{module}._", side_effect=lambda text, lang=None: f"{lang}: {text}"),
+			patch(f"{module}.get_user_lang", side_effect=lambda user: languages.get(user, "en")),
+		):
+			tell_card_keepers(self.branch_a, NO_FOLLOW_UP, CARD, "_test-keepers-card")
+
+		self.assertEqual(
+			[(user, text) for user, text, *_opens in self.get_notices()],
+			[(self.editor, f"sw: {NO_FOLLOW_UP}"), (self.manager, f"de: {NO_FOLLOW_UP}")],
+		)
 
 
 class TestMemberLookups(PeopleProviderTestCase):

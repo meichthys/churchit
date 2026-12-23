@@ -2,11 +2,13 @@
 # and is licensed under MIT No Attribution (MIT-0).
 
 import frappe
-from frappe import _
+from frappe import N_, _
+from frappe.core.doctype.role.role import get_info_based_on_role
 from frappe.model.document import Document
+from frappe.translate import get_user_lang
 from frappe.utils import add_to_date, cint, get_datetime, getdate, now_datetime
 
-from churchit.church_scope import is_multi_church
+from churchit.church_scope import has_church_access, is_multi_church
 from churchit.cit_communications.consent import latest_statuses
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
 	CLOCK_SKEW_MINUTES,
@@ -25,7 +27,7 @@ from churchit.cit_people.doctype.cit_connection_card_photo.cit_connection_card_p
 from churchit.cit_people.doctype.cit_marital_status.cit_marital_status import MARRIED
 from churchit.cit_people.doctype.cit_person.cit_person import get_display_name
 from churchit.cit_people.family_relations import ROLE_OF_TYPE, ROLE_TYPES
-from churchit.cit_people.followup import start_cards
+from churchit.cit_people.followup import CARD, start_cards
 from churchit.cit_people.matching import (
 	SHARES_NOTHING,
 	find_matches,
@@ -42,6 +44,11 @@ SPAM = "Spam"
 CARD_WITHDRAWN = "Withdrawn"
 # The Follow-up Trigger a card starts workflows on, and the Person source of the people it adds.
 CONNECTION_CARD = "Connection Card"
+# The roles that look after the connection cards of their church.
+CARD_KEEPER_ROLES = ("Church Manager", "Church People Editor")
+NO_FOLLOW_UP = N_(
+	"Somebody asked your church to contact them, and no follow-up started. Read their card and contact them."
+)
 
 
 class CitConnectionCard(Document):
@@ -136,6 +143,14 @@ class CitConnectionCard(Document):
 		reason = self.describe_request(interests)
 		for interest in interests or [None]:
 			start_cards(CONNECTION_CARD, person, self.church, value=interest, source=self, reason=reason)
+		if self.reference and not self.has_follow_up():
+			tell_card_keepers(self.church, NO_FOLLOW_UP, self.doctype, self.name)
+
+	def has_follow_up(self) -> bool:
+		"""True when this card started a follow-up. One that was open for the person already does not count,
+		because it says nothing about this card."""
+		# church-scope: the follow-up of one card, whichever church holds it
+		return bool(frappe.db.exists(CARD, {"source_type": self.doctype, "source_name": self.name}))
 
 	def describe_request(self, interests: list[str]) -> str | None:
 		"""The card's reason: the notice of someone under the Adult Age, every interest ticked, the guest's
@@ -262,6 +277,33 @@ class CitConnectionCard(Document):
 			person.name, find_matches(candidate, church=self.church, exclude=person.name)
 		)
 		return person.name
+
+
+def tell_card_keepers(church: str | None, text: str, document_type: str, document_name: str) -> None:
+	"""Leave each login that looks after the cards of *church* a bell notice that opens the document, or each
+	System Manager when nobody does. *text* is marked with N_ and names nobody.
+
+	The person who sent or withdrew the card runs this, so each notice is in the language of its reader, and
+	nobody's login stays on it.
+	"""
+	keepers = {
+		user
+		for role in CARD_KEEPER_ROLES
+		for user in get_info_based_on_role(role, "name", ignore_permissions=True)
+		if has_church_access(user, church)
+	}
+	for user in keepers or get_info_based_on_role("System Manager", "name", ignore_permissions=True):
+		notice = frappe.get_doc(
+			{
+				"doctype": "Notification Log",
+				"type": "Alert",
+				"for_user": user,
+				"subject": _(text, get_user_lang(user)),
+				"document_type": document_type,
+				"document_name": document_name,
+			}
+		).insert(ignore_permissions=True)
+		notice.db_set({"owner": "Guest", "modified_by": "Guest"}, update_modified=False)
 
 
 def get_relationship_values(relationship: str | None, guest: str) -> dict:

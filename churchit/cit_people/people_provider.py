@@ -31,6 +31,7 @@ from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import 
 	CARD_WITHDRAWN,
 	NEW,
 	PROCESSED,
+	tell_card_keepers,
 )
 from churchit.cit_people.privacy import empty_card
 
@@ -53,6 +54,12 @@ REPLY_KINDS = {
 }
 # The Communication Consent method of each way a contact says the person agreed.
 CONSENT_METHODS = {"On the page": WEB_FORM, "Told a member": VERBAL}
+# What the people who look after the cards read about a withdrawal. The first notice opens the card, and the
+# second one the person.
+TAKEN_BACK = N_("Somebody withdrew their request for contact, so their card is empty now.")
+TAKEN_BACK_PERSON_STAYS = N_(
+	"Somebody withdrew their request for contact. If your church knows them only from it, remove their personal data too."
+)
 
 
 def receive_contact(contact: dict) -> dict:
@@ -154,8 +161,8 @@ def get_contact_status(reference: str) -> str:
 
 
 def withdraw_contact(reference: str) -> None:
-	"""Take a contact back, in every status: withdraw the Church News that it gave, and empty its card with all
-	that was made from it.
+	"""Take a contact back, in every status: withdraw the Church News that it gave, empty its card with all that
+	was made from it, and tell the people who look after the cards.
 
 	A second call does nothing, and nor does one with a reference that no card has.
 	"""
@@ -166,9 +173,12 @@ def withdraw_contact(reference: str) -> None:
 		# The card's job ended while this call waited for the row. This transaction is older, so it does not see
 		# the person and the follow-up that the job made. The other app calls again.
 		raise frappe.DocumentLockedError
+	notice, opens = TAKEN_BACK, (CARD, card.name)
 	if card.person and frappe.db.exists("Cit Person", card.person):
+		notice, opens = TAKEN_BACK_PERSON_STAYS, ("Cit Person", card.person)
 		withdraw_consent(card)
 	empty_card(card.name, _("Closed when the person withdrew their reply."))
+	tell_card_keepers(card.church, notice, *opens)
 
 
 def withdraw_consent(card: frappe._dict) -> None:
