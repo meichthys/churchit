@@ -223,12 +223,13 @@ def clean_text(text: str | None, most: int) -> str | None:
 @frappe.whitelist(methods=["POST"])
 @rate_limit(limit=10, seconds=60 * 60, user_based=True)
 def connect() -> dict:
-	"""Link the member of this sign-in to the app that signed the call. Changes data.
+	"""Connect the app that signed the call by this sign-in, and link its member to the app. Changes data.
 
 	The app calls it once, with the bearer token of Frappe's Allow screen. That token, and every other Active
 	token of the app and member, is revoked and committed first. An approver's ibt.church approves the app;
-	another member's sign-in asks the approvers. Returns the answer of get_connection with "member",
-	which holds the member's facts once the app is approved.
+	another member's sign-in asks the approvers. With no "member_key" in the body it links nobody, for an app
+	that asks only the church office. Returns the answer of get_connection with "member", which holds the facts
+	of the linked member once the app is approved.
 	"""
 	token = get_connect_token()
 	revoke_tokens(token.client, token.user)
@@ -244,10 +245,11 @@ def connect() -> dict:
 	if not can_connect(token.user):
 		refuse(NotInChurch)
 
-	member_key = get_member_key(body)
+	member_key = None if body.get("member_key") is None else get_member_key(body)
 	set_status(site, token.user, token.scopes.split())
-	link_member(site.name, token.user, member_key)
-	member = get_facts(site, token.user) if site.status == APPROVED else None
+	if member_key:
+		link_member(site.name, token.user, member_key)
+	member = get_facts(site, token.user) if member_key and site.status == APPROVED else None
 	return {**get_connection_answer(site), "member": member}
 
 

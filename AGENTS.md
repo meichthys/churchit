@@ -1110,8 +1110,9 @@ nonce, the method, the path, the query and the body hash). Redis takes each nonc
 refused while it is down. The calls are the `ibt_people.*` names in `override_whitelisted_methods`. A
 member links their account on Frappe's own Allow screen, and the app then exchanges the code with
 PKCE and calls `ibt_people.connect` once with the token, which first revokes every Active token of
-that app and member. The signature test vector in `cit_people/test_connected_sites.py` is shared with
-the other repository, so keep it passing.
+that app and member. Without a `member_key` it links nobody: such an app asks only the church office. The
+signature test vector in `cit_people/test_connected_sites.py` is shared with the other repository, so keep
+it passing.
 
 The checks of a call are in `cit_people/connected_site_access.py`. Two of its hooks run at every
 request, so it imports nothing but Frappe: a fault in the people provider must not close the whole site.

@@ -752,6 +752,29 @@ class TestConnect(ConnectedSitesTestCase):
 		)
 		self.assertTrue(frappe.db.exists(MEMBER, {"connected_site": site.site, "user": self.member}))
 
+	def test_without_a_member_key_the_app_connects_and_nobody_is_linked(self):
+		"""An app whose users never sign in at the church asks only the church office."""
+		for user, status, churches in (
+			(self.member, WAITING, []),
+			(self.approver, APPROVED, [church["name"] for church in people_provider.get_churches()]),
+		):
+			site = self.register()
+			for body in (b"{}", b'{"member_key": null}'):
+				token = self.sign_in(site.site, user, scope=CHURCH_SCOPE)["access_token"]
+				answer = self.get_message(self.connect(site, token, body=body))
+
+				self.assertEqual((answer["status"], answer["member"]), (status, None))
+				self.assertEqual([row["church"] for row in answer["churches"]], churches)
+			self.assertFalse(frappe.db.exists(MEMBER, {"connected_site": site.site}))
+
+	def test_a_member_key_that_is_not_valid_is_refused(self):
+		site = self.register()
+		for member_key in ("", "short", 5, [new_member_key()]):
+			token = self.sign_in(site.site, self.approver, scope=CHURCH_SCOPE)["access_token"]
+			body = json.dumps({"member_key": member_key}).encode()
+			self.assertRefused(self.connect(site, token, body=body), InvalidCall)
+		self.assertEqual(frappe.db.get_value(SITE, site.site, "status"), REGISTERED)
+
 	def test_an_app_that_stopped_itself_waits_again(self):
 		site = self.register()
 		frappe.db.set_value(SITE, site.site, "status", STOPPED_BY_APP)
