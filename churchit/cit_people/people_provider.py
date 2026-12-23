@@ -49,7 +49,7 @@ from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import 
 	tell_card_keepers,
 )
 from churchit.cit_people.doctype.cit_person.cit_person import get_display_name
-from churchit.cit_people.privacy import empty_card
+from churchit.cit_people.privacy import empty_card, forget_deleted_cards
 
 CARD = "Cit Connection Card"
 WAITING = "waiting"
@@ -274,7 +274,7 @@ def get_card(reference: str, for_update: bool = False) -> frappe._dict | None:
 	"""The card of a contact. No reference finds none: the cards of the website's own form have none either."""
 	if not reference:
 		return None
-	fields = ["name", "status", "person", "church", "consented_at"]
+	fields = ["name", "status", "person", "church", "consented_at", "connected_site"]
 	return frappe.db.get_value(CARD, {"reference": reference}, fields, as_dict=True, for_update=for_update)
 
 
@@ -292,11 +292,14 @@ def get_contact_status(reference: str) -> str:
 
 def withdraw_contact(reference: str) -> None:
 	"""Take a contact back, in every status: withdraw the Church News that it gave, empty its card with all that
-	was made from it, and tell the people who look after the cards.
+	was made from it, and tell the people who look after the cards. When staff deleted the card by hand, delete the
+	copy that Frappe keeps.
 
-	A second call does nothing, and nor does one with a reference that no card has.
+	A second call does nothing, and nor does one with a reference that no card has or had.
 	"""
 	card = get_card(reference, for_update=True)
+	if is_reference(reference):
+		forget_deleted_cards(reference, card and card.connected_site)
 	if not card or card.status == CARD_WITHDRAWN:
 		return
 	if card != get_card(reference):

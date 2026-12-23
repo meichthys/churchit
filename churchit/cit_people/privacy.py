@@ -342,6 +342,37 @@ def empty_card(name: str, outcome: str) -> None:
 	erase_traces(records)
 
 
+def forget_deleted_cards(reference: str, connected_site: str | None) -> None:
+	"""Delete the copy that Frappe keeps of a Connection Card that staff deleted by hand, and the copies of what they
+	deleted from it before, such as its follow-up and the comments on both.
+
+	*reference* is a whole UUID, and *connected_site* the app on another website that sent the card, or None for an
+	app on this site. The copy of a card that anybody else sent stays.
+	"""
+	filters = {"deleted_doctype": CONNECTION_CARD, "data": ("like", f'%"reference": "{reference}"%')}
+	fields = ["deleted_name", "data", "creation"]
+	# A locking read finds the copy of a card that staff deleted while this transaction waited for it.
+	for card in frappe.db.get_values("Deleted Document", filters, fields, as_dict=True, for_update=True):
+		if (json.loads(card.data).get("connected_site") or None) != (connected_site or None):
+			continue
+		made = [*get_filters_of_copies(card), ["deleted_doctype", "=", CARD]]
+		for record in (card, *frappe.get_all("Deleted Document", filters=made, fields=fields)):
+			delete_history("Deleted Document", get_filters_of_copies(record))
+
+
+def get_filters_of_copies(deleted: frappe._dict) -> list[list]:
+	"""The filters of the Deleted Documents about the record in the row *deleted*: this row, and what staff deleted
+	from the record before.
+
+	Frappe can give its number to another record, before and after, so only what was deleted in its time counts.
+	"""
+	return [
+		["data", "like", f'%"{deleted.deleted_name}"%'],
+		["creation", ">=", json.loads(deleted.data)["creation"]],
+		["creation", "<=", deleted.creation],
+	]
+
+
 def get_made_records(doctype: str, name: str) -> list[tuple[str, str]]:
 	"""The record, and each follow-up, email and to-do that was made from it or from one of these."""
 	# church-scope: what was made from one record, whichever church holds it
@@ -374,8 +405,10 @@ def erase_traces(records: list[tuple[str, str]]) -> None:
 		forget(doctype, name)
 		delete_copies(doctype, name)
 		delete_dynamic_links(doctype, name)
-		# What staff deleted by hand, such as a comment, and the log of a failed job or save name it in a text.
-		delete_history("Deleted Document", {"data": ("like", f'%"{name}"%')})
+		# What staff deleted by hand, such as a comment, and the log of a failed job or save name it in a text. An
+		# older copy is about another record that had its number, which Frappe can give again.
+		created = frappe.db.get_value(doctype, name, "creation")
+		delete_history("Deleted Document", {"data": ("like", f'%"{name}"%'), "creation": (">=", created)})
 		delete_history("Error Log", {"metadata": ("like", f"%{name}%")})
 		delete_for_document(frappe._dict(doctype=doctype, name=name))
 		frappe.db.set_value(doctype, name, {**blank, **NOBODY}, update_modified=False)

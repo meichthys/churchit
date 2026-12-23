@@ -57,6 +57,7 @@ from churchit.cit_people.doctype.cit_connected_site.cit_connected_site import (
 	WAITING,
 )
 from churchit.cit_people.membership import INACTIVE
+from churchit.cit_people.privacy import forget_deleted_cards
 from churchit.cit_setup.doctype.cit_ai_settings.cit_ai_settings import can_loosen
 
 CARD = "Cit Connection Card"
@@ -513,7 +514,8 @@ def withdraw_contact() -> dict:
 	"""Take back a contact that the signed app sent, by its reference. Changes data.
 
 	It works in every status of the card, while the app is stopped and with the switch off. Returns
-	{"withdrawn": true}, also when there is no such card.
+	{"withdrawn": true}, also when there is no such card. When staff deleted the card by hand, the copy that Frappe
+	keeps goes, and for one that another app sent, the answer is the same and the copy stays.
 	"""
 	site, body = get_signed_site()
 	reference = body.get("reference")
@@ -524,6 +526,8 @@ def withdraw_contact() -> dict:
 		refuse_status(site.status)
 	if get_card(site.name, reference, for_update=True):
 		people_provider.withdraw_contact(reference)
+	else:
+		forget_deleted_cards(reference, site.name)
 	return {"withdrawn": True}
 
 

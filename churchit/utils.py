@@ -37,7 +37,7 @@ def link_title(doctype, name):
 	return (frappe.db.get_value(doctype, name, title_field) if title_field else None) or name
 
 
-def delete_history(doctype: str, filters: dict) -> None:
+def delete_history(doctype: str, filters: dict | list) -> None:
 	"""Delete the rows of a history table that match *filters*.
 
 	Frappe 17 keeps Error, Activity and Access Logs in a log database that frappe.db does not reach and

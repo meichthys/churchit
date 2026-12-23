@@ -1247,6 +1247,47 @@ class TestStatusesAndWithdrawal(ConnectedSitesTestCase):
 		for card in (self.other_card, self.local_card):
 			self.assertEqual(frappe.db.get_value(CARD, card, "status"), NEW)
 
+	def get_deleted_cards(self) -> set[str]:
+		"""The references of the cards that staff deleted by hand and Frappe keeps in Deleted Documents."""
+		copies = frappe.get_all("Deleted Document", {"deleted_doctype": CARD}, pluck="data")
+		return {json.loads(copy)["reference"] for copy in copies}
+
+	def test_a_withdrawal_reaches_only_the_copy_of_a_card_that_the_app_sent(self):
+		"""The answer for the card of another app is the same as for a reference that was never here."""
+		again = new_reference()
+		for card in (self.card, self.other_card, self.local_card, self.make_card(self.site, again)):
+			frappe.delete_doc(CARD, card)
+		self.make_card(self.site, again)
+
+		others = (self.other_reference, self.local_reference)
+		for reference in (*others, new_reference(), self.reference, again):
+			response = self.withdraw(reference)
+			self.assertEqual(self.get_message(response), {"withdrawn": True})
+			self.assertEqual(get_messages(response), [])
+		people_provider.withdraw_contact(self.other_reference)
+
+		self.assertEqual(self.get_deleted_cards() & {self.reference, again, *others}, set(others))
+
+	def test_a_number_that_frappe_gives_again_reaches_no_copy_of_another_app(self):
+		"""The number of the last card goes to the next one, when staff deleted the last one by hand."""
+		name = self.local_card
+		before, own, after = self.local_reference, new_reference(), new_reference()
+		frappe.delete_doc(CARD, name)
+
+		self.assertEqual(self.make_card(self.site, own), name)
+		self.get_message(self.withdraw(own))
+		self.assertIn(before, self.get_deleted_cards())
+
+		frappe.delete_doc(CARD, name)
+		own = new_reference()
+		self.assertEqual(self.make_card(self.site, own), name)
+		frappe.delete_doc(CARD, name)
+		contact = make_contact(reference=after)
+		self.assertEqual(people_provider.receive_contact(contact)["name"], name)
+		frappe.delete_doc(CARD, name)
+		self.get_message(self.withdraw(own))
+		self.assertEqual(self.get_deleted_cards() & {before, own, after}, {before, after})
+
 	def test_an_app_that_was_never_approved_learns_nothing_about_a_reference(self):
 		"""Any guest can register a site and sign calls with its key."""
 		stranger = self.register()

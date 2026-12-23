@@ -527,6 +527,38 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		self.assertEqual(frappe.db.count(CARD, {"reference": contact["reference"]}), 1)
 		self.assertIsNone(frappe.db.get_value(CARD, first["name"], "message"))
 
+	def get_deleted_cards(self) -> list[str]:
+		return frappe.get_all("Deleted Document", {"deleted_doctype": CARD}, pluck="deleted_name")
+
+	def test_the_copy_of_a_card_that_staff_deleted_goes_when_the_contact_came_again(self):
+		contact = make_contact()
+		first = provider.receive_contact(contact)["name"]
+		self.receive()  # so that Frappe does not give the number of the first card again
+		frappe.delete_doc(CARD, first)
+		self.assertIn(first, self.get_deleted_cards())
+		self.assertNotEqual(provider.receive_contact(contact)["name"], first)
+
+		self.withdraw(contact["reference"])
+
+		self.assertNotIn(first, self.get_deleted_cards())
+
+	def test_only_the_reference_of_a_deleted_card_reaches_its_copy(self):
+		"""The cards of the website's own form have no reference. In a search, "%" and "_" stand for any text."""
+		card = self.receive()
+		card.db_set("connected_site", "")  # a form can save an empty field as a text
+		own = {"doctype": CARD, "first_name": "_Test Own", "last_name": "Form"}
+		for name in (card.name, frappe.get_doc(own).insert(ignore_permissions=True).name):
+			frappe.delete_doc(CARD, name)
+		copies = self.get_deleted_cards()
+
+		wildcards = ("%", "%" * 36, "_" * 36, f"{card.reference[:-1]}_", f"{card.reference}%")
+		for reference in (None, "", *wildcards, card.name, "null", str(uuid.uuid4())):
+			self.withdraw(reference)
+		self.assertEqual(self.get_deleted_cards(), copies)
+
+		self.withdraw(card.reference.upper())
+		self.assertEqual(len(self.get_deleted_cards()), len(copies) - 1)
+
 	def test_a_withdrawal_that_waited_for_the_cards_job_fails_and_changes_nothing(self):
 		"""Its transaction is older than what the job made, so it would leave the follow-up as it is."""
 		card = self.process(self.receive(last_name="Stale"))

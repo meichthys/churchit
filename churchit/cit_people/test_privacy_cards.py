@@ -396,6 +396,21 @@ class TestWholeDatabase(CardPrivacyTestCase):
 
 		self.assertEqual((self.get_errors(), find(WHO + TEXT)), ([], {}))
 
+	def test_nothing_is_left_of_a_card_that_staff_deleted_by_hand(self):
+		"""Frappe keeps each deleted record in Deleted Documents, also the follow-up, which has to go before the card."""
+		card, follow_up = self.receive_and_process()
+		for record in (frappe.get_doc(CARD, card), frappe.get_doc(FOLLOW_UP_CARD, follow_up)):
+			frappe.delete_doc("Comment", record.add_comment("Comment", NOTE).name)
+		self.assertRaises(frappe.LinkExistsError, frappe.delete_doc, CARD, card)
+		frappe.delete_doc(FOLLOW_UP_CARD, follow_up)
+		frappe.delete_doc(CARD, card)
+		self.assertEqual(find(TEXT), {"Deleted Document": {"data"}})
+
+		people_provider.withdraw_contact(REFERENCE)
+
+		self.assertEqual(find(TEXT), {})
+		self.assertNotIn("Deleted Document", find(WHO))
+
 	def test_a_job_of_the_workflow_that_waits_does_nothing_any_more(self):
 		"""The welcome email and the next follow-up come from a job, and the person can take the request back first."""
 		_card, follow_up = self.receive_and_process()
