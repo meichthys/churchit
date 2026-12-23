@@ -14,7 +14,10 @@ develop_version = "develop"
 expose_discovery_source = True
 
 update_website_context = "churchit.cit_website.context.update_website_context"
-before_request = ["churchit.cit_website.context.before_request"]
+before_request = [
+	"churchit.cit_website.context.before_request",
+	"churchit.client.refuse_filters_as_names",
+]
 
 fixtures = [
 	{
@@ -332,6 +335,8 @@ never_skip_patches = [
 	"churchit.patches.v2_0.finish_rename_to_cit",
 ]
 
+before_login = "churchit.client.read_login_as_text"
+
 # Frappe collects the login notes on `on_login`, which runs before the session
 # is the user's, so it stores them for Guest and the desk shows none. Collect
 # them again once the session belongs to the user. A Website User's first login
@@ -405,6 +410,7 @@ override_doctype_class = {
 # Hook on document methods and events
 
 has_permission = {
+	"*": "churchit.client.has_permission",
 	"Cit Person": [
 		"churchit.church_scope.refuse_changing_another_churches_people",
 		"churchit.cit_people.member_access.refuse_other_people_to_members",
@@ -740,8 +746,8 @@ before_tests = "churchit.tests.helpers.open_public_website"
 # Overriding Methods
 # ------------------------------
 
-# Connection counts on a form and a heatmap chart cover only the records the reader may see, and Data
-# Import's Export Data writes an Access Log entry like Frappe's other exports.
+# Connection counts on a form, a heatmap chart and a record found by filters cover only what the reader may see,
+# and Data Import's Export Data writes an Access Log entry like Frappe's other exports.
 override_whitelisted_methods = {
 	# The payments app replaces Frappe's web form save with an older copy that ignores Web Form
 	# Request keys, skips the form's own checks and inserts whatever doctype the browser names.
@@ -750,6 +756,7 @@ override_whitelisted_methods = {
 	# Remove all of it once frappe/payments#276 is fixed; the steps are in #272.
 	"frappe.website.doctype.web_form.web_form.accept": "frappe.website.doctype.web_form.web_form.accept",
 	"payments.overrides.payment_webform.accept": "frappe.website.doctype.web_form.web_form.accept",
+	"frappe.client.get": "churchit.client.get",
 	"frappe.desk.notifications.get_open_count": "churchit.connections.get_open_count",
 	"frappe.desk.doctype.dashboard_chart.dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",
 	"frappe.desk.doctype.dashboard_chart.test_dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",

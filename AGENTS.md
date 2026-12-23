@@ -1258,6 +1258,14 @@ does not know.
   and the copy's own name, back at Frappe's. The last installed app wins, so
   `cit_setup/app_order.py` keeps Payments before Churchit. A test that calls Frappe's `accept`
   directly tests the real path only while that override holds.
+- **Frappe finds a record by a filter before it checks the right to it**, in `frappe.client.get` and
+  wherever it takes a name, so its answer tells whether a hidden record holds a value. The Payments app
+  does the same on pages that a visitor can open. `churchit/client.py` finds the first with `get_list`,
+  and refuses a filter in the place of a name: in each request to the code of these two apps, in each
+  save (the `"*"` hook of `has_permission`) and in the login (`before_login`, as Frappe handles it before
+  `before_request`). Only the address of the desk may hold one, because the browser writes the filters of
+  a list there. When a new method of theirs takes a name in an argument of another name, add it to
+  the tuples there. A method of any other app, such as ERPNext, is not covered.
 - **Kanban v2 keeps only the new column from a card move**, and ignores its own realtime update for
   that card. A doctype whose save changes other card fields reloads the board in its
   `<doctype>_kanban.js` `onAfterCardMove`, as `cit_follow_up_card_kanban.js` does.

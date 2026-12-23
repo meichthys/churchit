@@ -11,19 +11,25 @@ update must not save, and a saved one returns the whole record.
 """
 
 import json
+from typing import ClassVar
 from unittest.mock import patch
 
 import frappe
+from frappe.api import API_URL_MAP
 from frappe.api.v1 import document_list, read_doc, update_doc
-from frappe.client import get as client_get
+from frappe.auth import LoginManager
 from frappe.desk.form.save import savedocs
 from frappe.handler import run_doc_method
+from frappe.utils import set_request
 
+from churchit.ai.switch import MCP_PATH
 from churchit.cit_finances.doctype.cit_budget import cit_budget as church_budget
 from churchit.cit_foundations.church_access import set_user_church
 from churchit.cit_people.doctype.cit_follow_up_card.test_cit_follow_up_card import make_workflow
 from churchit.cit_people.followup import CARD, add_card
 from churchit.cit_people.test_household import link_user, make_household, set_adult_age
+from churchit.client import get as client_get
+from churchit.client import refuse_filters_as_names
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
@@ -36,6 +42,7 @@ from churchit.tests.helpers import (
 PRAYER = "Cit Prayer Request"
 PERSON = "Cit Person"
 FAMILY = "Cit Family"
+RAZORPAY = "payments.payment_gateways.doctype.razorpay_settings.razorpay_settings"
 
 
 class RestTestCase(RollbackEachTest):
@@ -318,6 +325,239 @@ class TestBudgetProgressOverRest(RestTestCase):
 		self.assertLessEqual(
 			totalled, {(self.branch_a, False)}, "Spending totalled for a church the caller sent"
 		)
+
+
+class TestRecordFoundByFilters(RestTestCase):
+	"""`frappe.client.get` with filters in place of a name finds only what the caller may read (churchit/client.py)."""
+
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		force_single_church()
+		cls.member = ensure_user("_test_filters_member@example.com", "Member")
+		cls.staff = ensure_user("_test_filters_staff@example.com", "Staff", roles=("Church Staff",))
+		cls.category = ensure("Cit Care Request Type", {"type": "_Test Filters Care"})
+		cls.person = make_person("_Test Filters", "Person", middle_name="Barnabas", user=cls.member)
+
+	def ask_for_care(self, user, description) -> str:
+		frappe.set_user(user)
+		request = frappe.new_doc(
+			"Cit Care Request", person=self.person.name, category=self.category, description=description
+		)
+		return request.insert(ignore_permissions=True).name
+
+	def get_answer(self, doctype, filters, **values):
+		"""What Frappe's own name answers a request: the record, or the kind of the refusal."""
+		get = frappe.get_attr(frappe.override_whitelisted_method("frappe.client.get"))
+		try:
+			return get(doctype, filters=json.dumps(filters), **values).name
+		except (frappe.PermissionError, frappe.DoesNotExistError) as refusal:
+			return type(refusal)
+
+	def test_a_filter_tells_nothing_about_a_record_that_the_caller_cannot_open(self):
+		self.ask_for_care("Administrator", "_Test lost her job")
+		own = self.ask_for_care(self.member, "_Test lost his house")
+
+		for word, answer in (
+			("job", frappe.DoesNotExistError),
+			("ship", frappe.DoesNotExistError),
+			("house", own),
+			("lost", own),
+		):
+			with self.subTest(word=word):
+				filters = {"description": ["like", f"_Test%{word}%"]}
+				self.assertEqual(self.get_answer("Cit Care Request", filters), answer)
+				as_list = [["Cit Care Request", "description", "like", f"_Test%{word}%"]]
+				self.assertEqual(self.get_answer("Cit Care Request", as_list), answer)
+
+	def test_a_filter_tells_nothing_about_a_doctype_or_a_field_that_the_caller_cannot_read(self):
+		"""Church Staff read every person, but not whether they give."""
+		self.person.db_set("is_lapsed_giver", 1, update_modified=False)
+		for user, doctype, field, true, untrue in (
+			(self.member, "Cit Weekly Metrics", "name", ["is", "set"], "_Test"),
+			(self.staff, "Cit Person", "is_lapsed_giver", 1, 7),
+		):
+			frappe.set_user(user)
+			for value in (true, untrue):
+				with self.subTest(doctype=doctype, value=value):
+					self.assertEqual(self.get_answer(doctype, {field: value}), frappe.PermissionError)
+
+	def test_the_first_match_is_the_newest_record(self):
+		for description in ("_Test first", "_Test second"):
+			newest = self.ask_for_care("Administrator", description)
+
+		self.assertEqual(self.get_answer("Cit Care Request", {"description": ["like", "_Test%"]}), newest)
+		self.assertEqual(self.get_answer("Cit Person", {"middle_name": "Barnabas"}), self.person.name)
+
+	def test_a_row_of_a_table_is_found_with_the_doctype_of_its_record(self):
+		usher = ensure("Cit Position Type", {"position": "_Test Filters Usher"})
+		self.person.append("positions", {"position": usher})
+		self.person.save()
+		filters = {"parent": self.person.name, "position": usher}
+
+		frappe.set_user(self.staff)
+		self.assertEqual(
+			self.get_answer("Cit Position", filters, parent="Cit Person"), self.person.positions[0].name
+		)
+		self.assertEqual(self.get_answer("Cit Position", filters), frappe.PermissionError)
+
+	def test_a_record_with_a_name_and_settings_need_no_filters(self):
+		self.assertEqual(client_get("Cit Person", self.person.name).name, self.person.name)
+		for filters in (None, "{}"):
+			self.assertEqual(client_get("Website Settings", filters=filters).name, "Website Settings")
+
+
+class TestFilterInPlaceOfAName(RestTestCase):
+	"""Frappe and Payments also search with a filter where they take a name, before any check (churchit/client.py)."""
+
+	FILTER: ClassVar = {"request": ["like", "_Test%"]}
+	FLAT_FILTER: ClassVar = ["request", "like", "_Test%"]
+
+	def is_refused(self, path, body="", **arguments) -> bool:
+		"""True when a request to *path*, or to a method, stops before Frappe reads its arguments."""
+		set_request(path=path if path.startswith("/") else f"/api/method/{path}", data=body)
+		frappe.local.form_dict = frappe._dict(arguments)
+		try:
+			refuse_filters_as_names()
+			return False
+		except frappe.ValidationError:
+			return True
+		finally:
+			del frappe.local.request
+
+	def test_a_request_with_a_filter_in_the_place_of_a_name_is_refused(self):
+		record = {"doctype": PRAYER, "name": self.FILTER}
+		assign = "frappe.desk.form.assign_to.add_multiple"
+		for path, arguments in (
+			(assign, {"name": self.FILTER}),
+			(assign, {"name": json.dumps([self.FILTER])}),
+			(assign, {"name": self.FLAT_FILTER}),
+			(assign, {"name": ["request", None, "LIKE", "_Test%"]}),
+			(f"/api/v2/method/{assign}", {"name": self.FILTER}),
+			("/", {"cmd": assign, "name": self.FILTER}),
+			(
+				"frappe.automation.doctype.assignment_rule.assignment_rule.bulk_apply",
+				{"docnames": [self.FILTER]},
+			),
+			("frappe.model.workflow.get_transitions", {"doc": json.dumps(record)}),
+			("frappe.client.bulk_update", {"docs": json.dumps([{"docname": self.FILTER}])}),
+			("frappe.desk.doctype.tag.tag.add_tags", {"tags": "[]", "docs": json.dumps([self.FILTER])}),
+			(
+				"frappe.desk.reportview.delete_items",
+				{"doctype": PRAYER, "items": json.dumps([[self.FILTER]])},
+			),
+			("frappe.desk.form.utils.remove_attach", {"fid": [self.FILTER]}),
+			# The same method under the name of a module that imports it.
+			("churchit.tests.test_api_permissions.savedocs", {"doc": json.dumps(record)}),
+			# These hand the call on to a method, whose arguments have other names.
+			(
+				"frappe.model.mapper.make_mapped_doc",
+				{"method": "frappe.client.delete", "source_name": PRAYER},
+			),
+			("frappe.desk.treeview.get_all_nodes", {"tree_method": "frappe.client.delete"}),
+			(MCP_PATH, {"params": {"arguments": {"method": assign, "args": {"name": self.FILTER}}}}),
+			("/api/resource/Cit Prayer Request/x", {"name": self.FILTER}),
+			("/api/resource/Cit Prayer Request/x", {"data": json.dumps({"name": self.FILTER})}),
+			("/printview", {"name": self.FILTER}),
+			# A visitor can send the rest.
+			("/api/resource/Personal Data Download Request", {"user": self.FILTER}),
+			(
+				"frappe.website.doctype.web_form.web_form.accept",
+				{"web_form": "request-data", "data": json.dumps({"user": self.FILTER})},
+			),
+			(f"{RAZORPAY}.get_order", {"doctype": PRAYER, "docname": self.FILTER}),
+			(f"{RAZORPAY}.order_payment_failure", {"integration_request": self.FILTER, "params": "{}"}),
+			("/razorpay_checkout", {"token": self.FILTER}),
+			# A number finds each payment whose secret name starts with it, and 0 the names that start with a letter.
+			("/razorpay_checkout", {"token": 7}),
+			("/razorpay_checkout", {"token": 0}),
+			("/payment-cancel", {"token": [7]}),
+		):
+			with self.subTest(path=path, arguments=arguments):
+				self.assertTrue(self.is_refused(path, **arguments))
+
+	def test_a_method_is_known_by_each_address_that_frappe_takes(self):
+		"""More can follow its name, and in /api/v2 it can stand by its short name after a doctype."""
+		method = f"{RAZORPAY}.order_payment_failure"
+		addresses = {
+			"<path:method>": f"{method}/x",
+			"<doctype>/<method>": "Razorpay Settings/order_payment_failure/",
+			"<method>": f"{method}/",
+		}
+		rules = [
+			rule.rule for rule in API_URL_MAP.iter_rules() if rule.endpoint.__name__ == "handle_rpc_call"
+		]
+		self.assertTrue(rules)
+		for path in rules:
+			for part, address in addresses.items():
+				path = path.replace(part, address)
+			with self.subTest(path=path):
+				self.assertFalse(self.is_refused(path, integration_request="7ab3"))
+				for name in (self.FILTER, 7):
+					self.assertTrue(self.is_refused(path, integration_request=name))
+
+	def test_a_record_that_is_not_sent_as_json_is_read_too(self):
+		"""/api/resource takes it from the body of the request itself (frappe.api.v1.get_request_form_data)."""
+		path = "/api/resource/Cit Prayer Request/x"
+		self.assertTrue(self.is_refused(path, json.dumps({"parent": self.FILTER}), title="x"))
+		for body in (json.dumps({"parent": "x"}), "parent=x"):
+			self.assertFalse(self.is_refused(path, body))
+
+	def test_a_request_with_names_filters_and_rows_is_not_refused(self):
+		rows = [{"name": "x"}, {"label": "y"}]
+		for path, arguments in (
+			("/about", {}),
+			# The browser writes the filters of a list into the address of the desk.
+			("/desk/cit-person/view/list", {"name": json.dumps(["in", ["x", "y"]])}),
+			("/app/user-permission", {"user": json.dumps(["not in", ["x"]])}),
+			("frappe.client.get_list", {"doctype": PRAYER, "filters": {"name": ["in", ["x", "y"]]}}),
+			("frappe.desk.form.assign_to.add_multiple", {"name": json.dumps(["x", "y", "z"])}),
+			("frappe.desk.form.load.getdoc", {"name": "[x], {y}"}),
+			("frappe.desk.form.load.getdoc", {"name": 7}),
+			(f"{RAZORPAY}.get_order", {"doctype": PRAYER, "docname": "x"}),
+			("/razorpay_checkout", {"token": "7ab3", "order_id": None}),
+			("frappe.model.workflow.get_common_transition_actions", {"docs": json.dumps(rows)}),
+			("frappe.desk.doctype.dock.dock.save_user_dock", {"items": json.dumps(rows)}),
+			("frappe.desk.treeview.get_all_nodes", {"tree_method": "frappe.desk.treeview.get_children"}),
+			("frappe.model.mapper.make_mapped_doc", {"method": "churchit.client.get", "source_name": "x"}),
+			# A record of another app can have tables and numbers with these names.
+			("/api/resource/Cit Prayer Request", {"contacts": [{"phone": "1"}], "items": [{"quantity": 1}]}),
+			("/api/resource/Cit Prayer Request", {"order_id": 1234, "token": {"scope": "all"}}),
+			("frappe.client.insert", {"doc": {"doctype": PRAYER, "order_id": [{"quantity": 1}]}}),
+			# Another app's own method says itself what it takes.
+			("churchit.client.get", {"name": self.FILTER}),
+		):
+			with self.subTest(path=path, arguments=arguments):
+				self.assertFalse(self.is_refused(path, **arguments))
+
+	def test_the_login_finds_nobody_by_a_filter(self):
+		for usr, text in ((["like", "a%"], "['like', 'a%']"), ("a@example.com", "a@example.com"), (None, "")):
+			with self.subTest(usr=usr):
+				frappe.local.form_dict = frappe._dict(usr=usr)
+				LoginManager.run_trigger(None, "before_login")
+				self.assertEqual(frappe.form_dict.usr, text)
+
+	def test_no_record_is_saved_with_a_filter_as_its_name(self):
+		"""Frappe looks for the stored record under the name that was sent, before it compares anything else."""
+		force_single_church()
+		member = ensure_user("_test_filter_name@example.com", "Member")
+		person = make_person("_Test Filter", "Name", user=member)
+		values = {
+			"doctype": PRAYER,
+			"type": ensure("Cit Prayer Request Type", {"type": "Health"}),
+			"visibility": "Private",
+			"request": "_Test debt",
+		}
+		frappe.get_doc({**values, "title": "_Test hidden"}).insert(ignore_permissions=True)
+		frappe.set_user(member)
+		own = frappe.get_doc({**values, "title": "_Test own", "requestor": person.name, "request": "_Test"})
+		own.insert(ignore_permissions=True)
+
+		self.assertTrue(self.saves(member, PRAYER, own.name, {"title": "_Test changed"}))
+		for word in ("debt", "ship"):
+			for name in ({"request": ["like", f"%{word}"]}, ["request", "like", f"%{word}"]):
+				with self.subTest(name=name):
+					self.assertFalse(self.saves(member, PRAYER, own.name, {"name": name}))
 
 
 class TestStoredChurch(RestTestCase):

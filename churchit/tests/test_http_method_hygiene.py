@@ -102,6 +102,9 @@ CONFIRM_PAGE_POSTS = {
 # Reads that take GET and POST because a script that Frappe owns posts, so churchit cannot drop POST.
 # A read with a caller under public/js takes POST too, for one release (see the next test).
 CORE_SCRIPT_POSTS = {
+	"churchit.client.get": (
+		"overrides frappe.client.get, which scripts of Frappe and of other programs call with GET or with POST"
+	),
 	"churchit.cit_website.pages.get_list_data": (
 		"overrides frappe.www.list.get_list_data, which Frappe's web form list script calls with POST"
 	),
