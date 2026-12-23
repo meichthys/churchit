@@ -1361,7 +1361,7 @@ On Frappe 17 (the Flow bench) also:
 
 - Error, Access, Activity Log and Route History live in a log database. `frappe.db` cannot read or
   delete them, a rollback does not undo them, and `get_all` returns 20 rows unless you pass a limit.
-  In tests, use `tests.helpers.pop_logs`.
+  Delete them with `utils.delete_history`, and in tests with `tests.helpers.pop_logs`.
 - An Expression autoname reads YY, MM, DD, WW, JJJ or YYYY before `-.####` as a date. Do not start a
   series prefix with one of them (`CitMeetingMinutes.autoname` keeps `MM-`).
 - A File that an Attach field still names cannot be deleted. Pass `force=True` only when you replace
