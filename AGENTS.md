@@ -3137,6 +3137,12 @@ other error for a fault, and `ContactRefused` between websites. It ignores a key
 keeps an unknown code of `wants` as text in the message, and gives a contact without a church to the
 main church.
 
+A field that the church made mandatory (Customize Form) is no such rule. Nobody can fill it in for a
+contact, and nobody sees the error of a job. So each record that code makes for a contact is inserted
+with `ignore_mandatory`: the card, the Visitor, the possible duplicates, the follow-up and the consent.
+A Visitor still needs a first name (`matching.insert_visitor`). Whoever saves such a record in its form
+fills the field in.
+
 No card is refused for age, and nobody has to give one: everyone counts as an adult until something says
 otherwise. `under_adult_age` puts a notice on the card's form and at the start of the follow-up card's
 reason (`describe_request`). It recommends talking with a parent or guardian first and never requires

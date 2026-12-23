@@ -5,6 +5,7 @@ import json
 from unittest.mock import patch
 
 import frappe
+from frappe.custom.doctype.property_setter.property_setter import make_property_setter
 from frappe.utils import add_days, add_to_date, add_years, getdate, now_datetime, set_request, today
 from frappe.website.doctype.web_form.web_form import accept
 from frappe.website.serve import get_response
@@ -652,6 +653,15 @@ class TestConnectionCardHousehold(ConnectionCardTestCase):
 		)
 		sam = frappe.get_doc("Cit Person", {"family": family.name, "first_name": "Sam"})
 		self.assertEqual(getdate(sam.birth_date), getdate(self.child_birth_date))
+
+	def test_a_field_that_the_church_made_mandatory_on_a_person_keeps_nobody_out(self):
+		"""Nobody can fill it in for the people of a card, and nobody sees the error of the job."""
+		make_property_setter("Cit Person", "middle_name", "reqd", 1, "Check")
+
+		card = self.processed(self.make_card(last_name="Mandatory", household_members=self.household()))
+
+		self.assertEqual(card.status, PROCESSED)
+		self.assertEqual(len(self.members(frappe.db.get_value("Cit Person", card.person, "family"))), 4)
 
 	def test_the_people_a_card_adds_share_nothing_in_the_directory(self):
 		"""A guest never saw the choice, whatever People Settings gives a new person."""

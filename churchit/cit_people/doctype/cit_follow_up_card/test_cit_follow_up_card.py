@@ -5,6 +5,7 @@ import json
 
 import frappe
 from frappe.api.v1 import create_doc, update_doc
+from frappe.custom.doctype.property_setter.property_setter import make_property_setter
 from frappe.desk.doctype.kanban_board.kanban_board import update_order_for_single_card
 from frappe.desk.form import assign_to
 from frappe.desk.form.load import getdoc
@@ -176,6 +177,16 @@ class TestFollowupCard(RollbackEachTest):
 
 		self.assertIsNone(frappe.db.get_value(CARD, woken.name, "snoozed_until"))
 		self.assertEqual(str(frappe.db.get_value(CARD, sleeping.name, "snoozed_until")), add_days(today(), 1))
+
+	def test_a_field_that_the_church_made_mandatory_later_keeps_no_card_asleep(self):
+		"""The error of one card would end the job, and nobody sees it."""
+		card = add_card(self.person.name, self.workflow)
+		frappe.db.set_value(CARD, card, "snoozed_until", today())
+		make_property_setter(CARD, "outcome", "reqd", 1, "Check")
+
+		wake_snoozed_cards()
+
+		self.assertIsNone(frappe.db.get_value(CARD, card, "snoozed_until"))
 
 	def test_the_follow_up_role_reaches_only_the_cards_assigned_to_it(self):
 		mine = add_card(self.person.name, self.workflow)

@@ -5,6 +5,7 @@ import uuid
 from unittest.mock import call, patch
 
 import frappe
+from frappe.custom.doctype.property_setter.property_setter import make_property_setter
 from frappe.utils import add_days, add_to_date, convert_utc_to_system_timezone, get_datetime, now_datetime
 
 from churchit.cit_communications.consent import allowed, latest_statuses
@@ -310,6 +311,60 @@ class TestContract(PeopleProviderTestCase):
 	def test_the_palette_hook_names_a_function_that_gives_text(self):
 		function = frappe.get_attr(frappe.get_hooks("ibt_palette_style", app_name="churchit")[0])
 		self.assertIsInstance(function(), str)
+
+
+class TestMandatoryFields(PeopleProviderTestCase):
+	"""A church can make any field mandatory (Customize Form). That is no rule for a contact, because nobody can fill
+	the field in for it, and nobody at the church would hear of the person."""
+
+	def setUp(self):
+		super().setUp()
+		make_workflow("_Test Provider Mandatory", [{"trigger": CONNECTION_CARD}])
+		for doctype, fieldname in (
+			(CARD, "interests"),
+			("Cit Person", "middle_name"),
+			("Cit Email Address", "notification_address"),
+			(FOLLOW_UP_CARD, "outcome"),
+			("Cit Communication Consent", "notes"),
+			# The one field of a Possible Duplicate that is always empty stands in for a field of the church.
+			("Cit Possible Duplicate", "comparison"),
+		):
+			make_property_setter(doctype, fieldname, "reqd", 1, "Check", validate_fields_for_doctype=False)
+
+	def test_they_stop_a_contact_nowhere(self):
+		email = "_test_provider_mandatory@example.com"
+		make_person(
+			"_Test Card",
+			"Mandatory",
+			middle_name="_Test",
+			emails=[{"email_address": email, "notification_address": email}],
+		)
+		card = self.process(
+			self.receive(
+				first_name="T",
+				last_name="Mandatory",
+				email=email,
+				church_news=True,
+				consent_method="Told a member",
+				consent_wording=None,
+			)
+		)
+
+		self.assertEqual(provider.get_contact_status(card.reference), "done")
+		self.assertTrue(allowed(card.person, EMAIL, CHURCH_NEWS))
+		self.assertTrue(frappe.db.exists("Cit Possible Duplicate", {"other_person": card.person}))
+		follow_up = frappe.db.get_value(FOLLOW_UP_CARD, {"source_name": card.name})
+		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, follow_up, "status"), OPEN)
+		# Whoever saves the card sees the field and can fill it in.
+		self.assertRaises(frappe.MandatoryError, card.save)
+
+		provider.withdraw_contact(card.reference)
+		self.assertEqual(provider.get_contact_status(card.reference), "gone")
+		self.assertFalse(allowed(card.person, EMAIL, CHURCH_NEWS))
+		self.assertEqual(frappe.db.get_value(FOLLOW_UP_CARD, follow_up, "status"), CLOSED)
+
+		anonymize(card.person)
+		self.assertEqual(frappe.db.get_value("Cit Person", card.person, "first_name"), "Anonymized")
 
 
 class TestContactStatus(PeopleProviderTestCase):

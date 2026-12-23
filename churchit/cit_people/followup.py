@@ -95,7 +95,7 @@ def add_card(
 		}
 	)
 	card.flags.assignee = assignee
-	card.insert(ignore_permissions=True)
+	card.insert(ignore_permissions=True, ignore_mandatory=True)
 	return card.name
 
 
@@ -381,6 +381,8 @@ def wake_snoozed_cards() -> None:
 	for name in frappe.get_all(CARD, filters={"snoozed_until": ("<=", today())}, pluck="name"):
 		card = frappe.get_doc(CARD, name)
 		card.snoozed_until = None
+		# A card without a field that the church made mandatory would end the job for the cards after it.
+		card.flags.ignore_mandatory = True
 		card.save(ignore_permissions=True)
 
 

@@ -32,6 +32,7 @@ from churchit.cit_people.matching import (
 	SHARES_NOTHING,
 	find_matches,
 	find_or_add_person,
+	insert_visitor,
 	record_possible_duplicates,
 )
 from churchit.cit_people.membership import VISITOR
@@ -267,7 +268,7 @@ class CitConnectionCard(Document):
 			}
 		)
 		person.update(get_relationship_values(row.relationship, guest))
-		person.insert(ignore_permissions=True)
+		insert_visitor(person)
 
 		candidate = {
 			"first_name": person.first_name,

@@ -97,12 +97,13 @@ def receive_contact(contact: dict) -> dict:
 	"""Make the Connection Card of a person who asked the church to contact them, or find it by its reference.
 
 	A card found that is still New queues its processing again, so the other app's Retry reaches a card whose
-	job was lost or failed. Processing runs once, because it acts only on a New card.
+	job was lost or failed. Processing runs once, because it acts only on a New card. A field that the church
+	made mandatory refuses no contact, because the other app cannot fill it in.
 	"""
 	contact = check_contact(contact)
 	card = get_card(contact["reference"])
 	if not card:
-		card = frappe.get_doc(get_card_values(contact)).insert(ignore_permissions=True)
+		card = frappe.get_doc(get_card_values(contact)).insert(ignore_permissions=True, ignore_mandatory=True)
 	elif card.status == NEW:
 		frappe.enqueue_doc(CARD, card.name, "process", enqueue_after_commit=True)
 	return {"doctype": CARD, "name": card.name}
