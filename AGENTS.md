@@ -2754,6 +2754,10 @@ the API, which writes its file into that folder, and run `use_shipped_text` from
 The same command makes the file of a shipped text again, with the same bytes when the text is the
 same.
 
+To make every site take its texts from the API again, call `queue_download(from_api=True)` from a
+versioned patch and leave the status alone (`download_bible_texts_again`). A translation that is Ready
+is read from its old file until the new one is there, and it stays Ready when the download fails.
+
 ## Bible memory
 
 Bible Memory Item `group` is set only by `assign_memory`, on the items it makes for the group's

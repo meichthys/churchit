@@ -5,12 +5,13 @@ from unittest.mock import patch
 
 import frappe
 import requests
+from frappe.core.doctype.file.file import File
 from frappe.handler import run_doc_method
 from frappe.tests.utils import FrappeTestCase
 
 from churchit import scripture
 from churchit.cit_study.doctype.cit_bible_translation.cit_bible_translation import CitBibleTranslation
-from churchit.patches.v2_0 import use_shipped_bible_texts
+from churchit.patches.v2_0 import download_bible_texts_again, use_shipped_bible_texts
 from churchit.tests.helpers import ensure_user, pop_logs
 from churchit.tests.test_scripture import free_use_bible, of_jesus, published_bible
 
@@ -177,6 +178,80 @@ class TestBibleTranslation(FrappeTestCase):
 		self.assertIn(shipped.name, names)
 		self.assertNotIn(free.name, names)
 
+	def downloaded_translation(self, text):
+		"""A free translation with a file of its own, which holds this text of Genesis 1:1."""
+		doc, _enqueue = self.free_translation()
+		with patch.object(scripture, "download_free_use_bible", return_value=genesis(text)):
+			doc.download_text()
+		return doc
+
+	def run_patch(self, name, **answer):
+		"""Run the patch, then the jobs that it queued for this translation, with this answer from the API.
+
+		The other jobs don't run: a translation of the site itself would lose its file for good.
+		"""
+		with patch("frappe.enqueue_doc") as enqueue:
+			download_bible_texts_again.execute()
+		jobs = [call for call in enqueue.call_args_list if call.args[1] == name]
+		with patch.object(scripture, "download_free_use_bible", **answer):
+			for job in jobs:
+				doctype, _name, method = job.args
+				getattr(frappe.get_doc(doctype, name), method)(from_api=job.kwargs["from_api"])
+		return len(jobs)
+
+	def read_from_file(self, name):
+		"""Genesis 1:1 as a reader gets it when nothing is cached."""
+		scripture.clear_cache(name)
+		return scripture.get_passage_text("Genesis 1:1", name)
+
+	def test_the_patch_gets_a_new_text_and_the_old_one_is_read_until_then(self):
+		doc = self.downloaded_translation("He said,Come.")
+
+		def download(source_id):
+			self.assertEqual(self.read_from_file(doc.name), "He said,Come.")
+			return genesis("He said, Come.")
+
+		self.assertEqual(self.run_patch(doc.name, side_effect=download), 1)
+		self.assertEqual(self.read_from_file(doc.name), "He said, Come.")
+
+	def test_running_the_patch_again_leaves_one_file(self):
+		"""The second download is the same text, for which Frappe keeps one file on the disk."""
+		doc = self.downloaded_translation("He said,Come.")
+		for _run in range(2):
+			self.run_patch(doc.name, return_value=genesis("He said, Come."))
+		self.assertEqual(self.read_from_file(doc.name), "He said, Come.")
+		self.assertEqual(frappe.db.count("File", {"attached_to_name": doc.name}), 1)
+
+	def test_the_old_text_stays_when_the_patch_cannot_download_a_new_one(self):
+		doc = self.downloaded_translation("He said,Come.")
+		self.run_patch(doc.name, side_effect=requests.ConnectionError)
+		self.assertTrue(pop_logs("Error Log", {"reference_name": doc.name}))
+		self.assertEqual(self.read_from_file(doc.name), "He said,Come.")
+
+	def test_the_old_text_stays_when_the_new_file_cannot_be_saved(self):
+		doc = self.downloaded_translation("He said,Come.")
+		with (
+			patch.object(File, "check_max_file_size", side_effect=frappe.ValidationError),
+			self.assertRaises(frappe.ValidationError),
+		):
+			self.run_patch(doc.name, return_value=genesis("He said, Come."))
+		self.assertEqual(self.read_from_file(doc.name), "He said,Come.")
+
+	def test_the_patch_downloads_the_api_copy_of_a_shipped_text(self):
+		"""A site has that copy because somebody clicked Download Again."""
+		doc, _enqueue = self.shipped_translation()
+		self.assertFalse(self.run_patch(doc.name))
+		with patch.object(scripture, "download_free_use_bible", return_value=genesis("He said,Come.")):
+			doc.download_text(from_api=True)
+		self.run_patch(doc.name, return_value=genesis("He said, Come."))
+		self.assertEqual(self.read_from_file(doc.name), "He said, Come.")
+
+	def test_the_patch_leaves_an_import_alone(self):
+		url = self.private_file("_test_own.csv", "book,chapter,verse,text\nGEN,1,1,Come\n")
+		doc = self.imported_translation(url)
+		self.assertFalse(self.run_patch(doc.name))
+		self.assertEqual(self.read_from_file(doc.name), "Come")
+
 	def test_a_failed_download_is_marked_and_logged(self):
 		doc, _enqueue = self.free_translation()
 		with patch.object(scripture, "download_free_use_bible", side_effect=requests.ConnectionError):
@@ -292,3 +367,8 @@ class TestBibleTranslation(FrappeTestCase):
 				"text_file": text_file,
 			}
 		).insert(ignore_permissions=True)
+
+
+def genesis(text):
+	"""A Free Use Bible API text that holds only Genesis 1:1."""
+	return free_use_bible([("GEN", "Genesis", 1, [{"type": "verse", "number": 1, "text": text}])])
