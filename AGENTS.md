@@ -693,7 +693,7 @@ doctypes to `frappe.get_all` and similar calls as literals. An Event's schedule 
 title of whatever record it links to, so `schedule_item_entries` badges the title field of each
 doctype that a schedule row names, as members-only. The member app's My Details page reads the Person
 fields of `member_access.PERSONAL_DETAILS_EDITABLE` by names held in a variable, which the scan cannot
-see, so `PERSONAL_DETAILS_SOURCE` badges them, as members-only. `MEMORIZE_SOURCE` does the same for `Cit Bible Memory Item.word_mistakes`. The scan reads the fields of a Web Form but not its Python, so `CONNECTION_CARD_SOURCE` badges the Adult Age in the label of the Connection Card form. The scan also counts an import path
+see, so `PERSONAL_DETAILS_SOURCE` badges them, as members-only. `PREFERENCES_SOURCE` does the same for the email and phone on Preferences, and `MEMORIZE_SOURCE` for `Cit Bible Memory Item.word_mistakes`. The scan reads the fields of a Web Form but not its Python, so `CONNECTION_CARD_SOURCE` badges the Adult Age in the label of the Connection Card form. The scan also counts an import path
 such as `churchit.cit_people.membership` as a read of the field `membership`, so a badge can name
 a field the page does not show. It takes in the whole of a module that a page or its helper imports, so a
 function that only follows a private record, as `household.get_restricted_children` follows a Pickup
@@ -2494,8 +2494,13 @@ and `access.require_page("<old route>")`, takes the member from the session, and
 fields, never a whole document. Home (`home.get_home`) is the one endpoint without `require_page`,
 because Home is always on: it leaves out the sections of the pages that are off. `care.search_recipients`
 takes the page of its request (`prayer-request` or `alms-request`), refuses any other page, and calls
-`require_page` for it. `published_fields.portal_api_sources` reads each module as a members-only source
-(`PORTAL_MODULE_PAGES`), so the text `frappe.qb` or `frappe.db.sql` must not appear in them. The menu is
+`require_page` for it. `published_fields.portal_api_sources` makes each page a members-only source, so
+turning a page off takes away its badges, and those of the parts of other pages that need it. A page's
+code is what its endpoints reach in their module (`cit_website/portal_page_code.py`). A part that shows
+only while another page is on goes in the body of `if is_on("<page>"):` or in
+`... if is_on("<page>") else ...`, with `is_on` from `access.get_switches`, as on Home. The scan reads no
+other condition (`test_every_condition_on_another_page_is_one_that_the_scan_reads`). The text `frappe.qb` or
+`frappe.db.sql` must not appear in these modules. The menu is
 the Portal Settings rows the member may see, in the `portal_home.get_sections` sections, less
 `get_hidden_pages()` (`churchit/portal/nav.py`). A desk user with a Person opens the app from Member
 Portal in the desk menu that Navbar Settings fills (`standard_navbar_items`, shown while

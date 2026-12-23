@@ -1,6 +1,7 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
+import ast
 import tempfile
 from pathlib import Path
 from unittest.mock import patch
@@ -20,11 +21,13 @@ from churchit.cit_website.published_fields import (
 	code_sources,
 	fields_used_in,
 	get_reachable_field_map,
+	portal_api_sources,
 	published_field_map,
 	web_form_access,
 	web_form_entries,
 	www_routes,
 )
+from churchit.portal.nav import APP_PAGES
 from churchit.tests.helpers import RollbackEachTest, make_event, make_person
 
 
@@ -164,25 +167,48 @@ class TestPublishedFields(FrappeTestCase):
 
 		sources = published_field_map()["Cit Prayer"]["title"]
 
-		# The member app's prayer endpoints read Prayer too, also for members only.
-		self.assertLessEqual({"bulletins", "portal/ministry-team"}, {source["route"] for source in sources})
+		self.assertEqual({source["route"] for source in sources}, {"bulletins", "portal/ministry-team"})
 		self.assertEqual({source["access"] for source in sources}, {MEMBERS})
 
 	def test_fields_read_through_an_included_template(self):
-		# The member app's giving module renders the statement body, which calls the statement_header
-		# jinja method.
+		# The member app's Giving Statements page renders the statement body, which calls the
+		# statement_header jinja method.
 		published = published_field_map()
-		self.assertIn("portal/pledge", routes(published, "Cit Giving Statement", "total_amount"))
-		self.assertIn("portal/pledge", routes(published, "Cit Church", "tax_id"))
+		self.assertIn("portal/statements", routes(published, "Cit Giving Statement", "total_amount"))
+		self.assertIn("portal/statements", routes(published, "Cit Church", "tax_id"))
 
 	def test_fields_read_through_an_imported_helper(self):
-		# The app's account module reads each purpose and the church's name through
+		# The app's Preferences page reads each purpose and the church's name through
 		# cit_communications.preferences.
 		published = published_field_map()
-		self.assertIn("portal/personal-details", routes(published, "Cit Church", "church_name"))
-		self.assertIn(
-			"portal/personal-details", routes(published, "Cit Communication Purpose", "description")
-		)
+		self.assertIn("portal/preferences", routes(published, "Cit Church", "church_name"))
+		self.assertIn("portal/preferences", routes(published, "Cit Communication Purpose", "description"))
+
+	def test_every_page_of_the_member_app_is_scanned(self):
+		"""A page added to the app later is scanned under its own route. Its Bible reads through the /bible page."""
+		scanned = {source["route"] for source, _ in code_sources() if source["route"].startswith("portal")}
+		self.assertEqual(scanned, {"portal"} | {f"portal/{page}" for page in APP_PAGES - {"bible"}})
+
+	def test_a_page_of_the_member_app_shows_only_what_its_own_endpoints_read(self):
+		"""One module of churchit/portal serves these pages, and the browser names the page of a comment."""
+		published = published_field_map()
+		prayer, community, alms = "prayer-request", "community-prayer-requests", "alms-request"
+		for doctype, fieldname, pages in (
+			("Cit Care Request", "urgency", {"care-request"}),
+			("Cit Alms Request", "amount", {alms}),
+			("Cit Prayer Request", "recipient_name", {prayer, community}),
+			("Comment", "content", {prayer, community, alms}),
+		):
+			expected = {f"portal/{page}" for page in pages}
+			self.assertEqual(set(routes(published, doctype, fieldname)), expected, (doctype, fieldname))
+
+	def test_every_condition_on_another_page_is_one_that_the_scan_reads(self):
+		"""`is_on("<page>")` stands alone in a condition, or the scan counts the part behind it as always shown."""
+		for source, code in portal_api_sources():
+			for node in ast.walk(ast.parse(code)):
+				condition = node if isinstance(node, ast.BoolOp) else getattr(node, "test", None)
+				if condition and "is_on('" in (text := ast.unparse(condition)):
+					self.assertRegex(text, r"^is_on\('[\w-]+'\)$", source["title"])
 
 	def test_every_www_page_is_scanned(self):
 		"""A page added under www/ later is scanned without touching the scanner."""
@@ -364,6 +390,49 @@ class TestBadgeReach(RollbackEachTest):
 
 		self.set_features(off_routes=("podcast.xml",))
 		self.assertNotIn("podcast", self.get_access("Cit Sermon", "sermon_date"))
+
+	def test_a_page_of_the_member_app_that_is_off_shows_no_field(self):
+		self.assertEqual(self.get_access("Cit Care Request", "urgency"), {"portal/care-request": MEMBERS})
+
+		self.set_features(off_routes=("care-request",))
+		self.assertEqual(self.get_access("Cit Care Request", "urgency"), {})
+		self.assertIn("portal/alms-request", self.get_access("Cit Alms Request", "amount"))
+
+	def test_the_member_directory_follows_its_switch_in_people_settings_too(self):
+		for is_directory_on in (True, False):
+			frappe.db.set_single_value("Cit People Settings", "member_directory", int(is_directory_on))
+			access = self.get_access("Cit Person", "first_name")
+			self.assertEqual("portal/directory" in access, is_directory_on)
+			self.assertIn("portal/personal-details", access)
+
+	def test_preferences_shows_the_email_and_phone_while_my_details_is_off(self):
+		self.set_features(off_routes=("personal-details",))
+		for fieldname in ("emails", "phones"):
+			access = self.get_access("Cit Person", fieldname)
+			self.assertEqual(access.get("portal/preferences"), MEMBERS, fieldname)
+			self.assertNotIn("portal/personal-details", access, fieldname)
+
+	def test_a_part_of_a_page_that_needs_another_page_goes_with_that_page(self):
+		parts = (
+			("portal", "announcements", "Cit Bulletin", "announcements"),
+			("portal", "community-prayer-requests", "Cit Prayer Request", "request"),
+			("portal", "household", "Cit Family", "members"),
+			("portal", "ministry-team", "Cit Ministry Team Assignment", "position"),
+			("portal/groups", "group-files", "Cit Group File", "title"),
+		)
+		for route, needed, doctype, fieldname in parts:
+			self.assertIn(route, self.get_access(doctype, fieldname), needed)
+
+		for route, needed, doctype, fieldname in parts:
+			with patch("churchit.cit_website.published_fields.get_switched_off_pages", return_value={needed}):
+				self.assertNotIn(route, self.get_access(doctype, fieldname), needed)
+				self.assertIn("portal", self.get_access("Cit Church", "church_name"), needed)
+
+	def test_a_field_names_each_page_once(self):
+		for doctype, fields in get_reachable_field_map().items():
+			for fieldname, sources in fields.items():
+				pages = [(source["title"], source["route"]) for source in sources]
+				self.assertEqual(len(pages), len(set(pages)), (doctype, fieldname))
 
 	def test_with_the_website_off_only_members_see_a_page_behind_the_login(self):
 		self.set_features(closed=1)

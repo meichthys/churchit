@@ -118,11 +118,12 @@ class TestMemberAppHome(RollbackEachTest):
 			"announcements": ("get_notices", "notices", [{"name": "x"}], []),
 			"bulletins": ("get_newest_bulletin", "bulletin", {"name": "x"}, None),
 			"ministry-team": ("get_requests_to_answer", "needs_answer", [{"name": "x"}], []),
+			"household": ("get_check_in", "check_in", {"events": [], "people": []}, None),
 		}
 		for page, (getter, key, value, empty) in sections.items():
 			with self.subTest(page=page), patch.object(home, getter, return_value=value):
 				self.assertEqual(home.get_home()[key], value)
-				with patch.object(home, "get_hidden_pages", return_value={page}):
+				with patch("churchit.portal.access.get_hidden_pages", return_value={page}):
 					self.assertEqual(home.get_home()[key], empty)
 
 	def test_an_entry_of_a_switched_off_page_has_no_link_and_serving_is_left_out(self):
@@ -130,11 +131,11 @@ class TestMemberAppHome(RollbackEachTest):
 		make_event("_Test Home Linked Meeting", group=group, start_date=add_days(today(), 1))
 		frappe.set_user(self.member)
 
-		with patch.object(home, "get_hidden_pages", return_value={"groups"}):
+		with patch("churchit.portal.access.get_hidden_pages", return_value={"groups"}):
 			entry = home.get_home()["week"][0]["entries"][0]
 		self.assertIsNone(entry["route"])
 
-		with patch.object(home, "get_hidden_pages", return_value={"ministry-team"}):
+		with patch("churchit.portal.access.get_hidden_pages", return_value={"ministry-team"}):
 			with patch.object(home, "get_serving_entries") as serving:
 				home.get_home()
 		serving.assert_not_called()
