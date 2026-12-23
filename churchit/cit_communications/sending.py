@@ -40,6 +40,7 @@ from churchit.cit_communications.newsletter import (
 )
 from churchit.cit_communications.push import SUBSCRIPTION, is_push_on, send_push
 from churchit.cit_foundations.doctype.cit_church.cit_church import church_name
+from churchit.cit_people.message_readers import get_message_readers
 from churchit.contacts import (
 	EMAIL_DOCTYPE,
 	PHONE_DOCTYPE,
@@ -274,6 +275,8 @@ def send(
 	A push notification has *subject* as its title and *text* as its body, and opens *url*, a page of this site.
 	Without *url* it opens the source's desk form, which members with no desk access cannot see.
 	*context* adds placeholders to the person's names. Returns the people whose copy left; the caller commits.
+	A copy for a child with an active Pickup Restriction goes to the child's Adults instead, with the child's
+	names (`message_readers.get_message_readers`).
 	A text leaves at once, so a caller that texts many people calls this once per person and commits after
 	each, as `Delivery.send_all` does. Otherwise a rollback forgets texts that left, and a rerun repeats them.
 	Push notifications and emails leave after the commit.
@@ -300,18 +303,26 @@ def send(
 	if not frappe.db.get_value(source.doctype, source.name, "name", for_update=True):
 		frappe.throw(_("A message needs the saved record it is about."))
 	church = church or document_church(source) or default_church()
-	recipients = get_recipients(people, channel, purpose, church)
-	handled = get_people_sent(source.name, people, True, doctype=source.doctype, key=key)
+	readers = get_message_readers(people, channel)
+	meant_for = {reader: person for person, found in readers.items() for reader in found}
+	# An Adult who gets a message of their own reads their own names in it.
+	meant_for |= {person: person for person, found in readers.items() if person in found}
+	if not meant_for:
+		return set()
+	recipients = get_recipients(list(meant_for), channel, purpose, church)
+	handled = get_people_sent(source.name, list(meant_for), True, doctype=source.doctype, key=key)
 	waiting = [recipient for recipient in recipients if recipient.person not in handled]
-	values = get_person_values([recipient.person for recipient in waiting], email_church(church))
+	values = get_person_values(list(meant_for.values()), email_church(church))
 	sender = Sender(source, channel, email_church(church), purpose, key=key, email_template=template, url=url)
-	return {
+	reached = {
 		recipient.person
 		for recipient in waiting
 		if sender.deliver(
-			recipient, get_copy(channel, {**values[recipient.person], **context}, subject, message, text)
+			recipient,
+			get_copy(channel, {**values[meant_for[recipient.person]], **context}, subject, message, text),
 		)
 	}
+	return {person for person, found in readers.items() if reached.intersection(found)}
 
 
 def get_copy(

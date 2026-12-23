@@ -28,6 +28,7 @@ from churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up import 
 	WAITLISTED,
 	send_reminders,
 )
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
 from churchit.patches.after_install import create_unsynced_records
 from churchit.tests.helpers import RollbackEachTest, force_single_church, make_event, make_person
 
@@ -120,6 +121,18 @@ class TestSignUpReminders(RollbackEachTest):
 		self.assertIn("Dear Ada", email["message"])
 		self.assertIn("6:30 PM", email["message"])
 		self.assertEqual(email["unsubscribe_params"]["purpose"], EVENT_REGISTRATIONS)
+
+	def test_a_protected_childs_reminder_goes_to_the_unrestricted_adult_once(self):
+		set_adult_age(18)
+		_family, _father, mother, son = make_protected_household()
+		make_sign_up(self.event, son)
+
+		send_reminders()
+		send_reminders()
+
+		self.assertEqual(self.reminded(), [mother])
+		sent = {address for call in self.sendmail.call_args_list for address in call.kwargs["recipients"]}
+		self.assertEqual(sent, {"_test_protected_mother@example.com"})
 
 	def test_only_an_event_within_its_reminder_days_reminds(self):
 		ada, ben, cy, di, _eve = self.people

@@ -18311,6 +18311,10 @@ msgstr "संदेश: {0}"
 msgid "Messages"
 msgstr "संदेश"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "जब तक बच्चे के लिए कोई भी प्रतिबंध सक्रिय है, बच्चे के संदेश उसके अपने ईमेल या फ़ोन पर नहीं जाते। साइन-अप की पुष्टि, सेवा के अनुरोध, रसीदें और चर्च ईमेल इसके बजाय घराने के वयस्कों को जाते हैं, लेकिन प्रतिबंधित व्यक्ति को या ऐसे ईमेल या फ़ोन नंबर पर कभी नहीं जाते जिसका उपयोग वह व्यक्ति भी करता है। अगर ऐसा कोई वयस्क नहीं बचता, तो वे किसी को नहीं मिलते। जो बच्चा लोग सेटिंग्स में दी गई वयस्क आयु तक पहुँच चुका है, उसे अपने संदेश मिलते रहते हैं।"
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "संपर्क पेज से भेजे गए संदेश इस पते पर जाते हैं। ऐसा मेलबॉक्स इस्तेमाल करें जिसे कोई पढ़ता हो, जैसे कार्यालय का पता, न कि किसी एक व्यक्ति का पता।"
@@ -19089,6 +19093,10 @@ msgstr "{0} के लिए ईमेल पता नहीं है।"
 
 msgid "No email address on file"
 msgstr "कोई ईमेल पता दर्ज नहीं है"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0} को कोई ईमेल नहीं भेजा जाता, इसलिए अनुरोध केवल उनके पोर्टल में दिखता है।"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24399,6 +24407,10 @@ msgstr "स्थगित"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "स्थगित किए जाने की तारीख"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "इसलिए जाँचें कि घराने में सही वयस्क दर्ज हैं और हर एक का अपना ईमेल या फ़ोन है। टाइप किया गया नाम किसी वयस्क तक संदेश जाने से तभी रोकता है जब वह Churchit में उनके नाम से बिल्कुल मेल खाता हो, इसलिए अगर उनका रिकॉर्ड है तो <b>प्रतिबंधित व्यक्ति</b> चुनें।"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31520,10 +31532,6 @@ msgstr "इस संपर्क जानकारी सत्यापन �
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} का कोई डेस्क लॉगिन नहीं है, इसलिए यह अनुरोध उनकी करने के लिए सूची में नहीं है और उन्हें बताया नहीं गया। उन्हें खुद बताएँ।"
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} का कोई ईमेल पता नहीं है, इसलिए अनुरोध केवल उनके पोर्टल में दिखता है।"
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

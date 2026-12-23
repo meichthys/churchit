@@ -61,6 +61,21 @@ def make_household(family_name, last_name="Smith"):
 	return family.name, father.name, mother.name, son.name, grandmother.name
 
 
+def make_protected_household():
+	"""A household whose father a Pickup Restriction on the son names, each of the three with an email and a phone.
+
+	The addresses are _test_protected_<father, mother or son>@example.com.
+	"""
+	family, father, mother, son, _grandmother = make_household("_Test Protected Household", "_Test Protected")
+	for index, (key, person) in enumerate({"father": father, "mother": mother, "son": son}.items(), start=1):
+		doc = frappe.get_doc("Cit Person", person)
+		doc.append("emails", {"email_address": f"_test_protected_{key}@example.com", "is_primary": 1})
+		doc.append("phones", {"phone_number": f"555 010 093{index}", "is_primary": 1})
+		doc.save(ignore_permissions=True)
+	make_restriction(son, father)
+	return family, father, mother, son
+
+
 def label(family_name, relationships):
 	"""Set each member's relationship to the primary contact from *relationships* and save the family."""
 	family = frappe.get_doc("Cit Family", family_name)

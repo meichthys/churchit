@@ -594,7 +594,8 @@ def get_emails_for(parenttype: str, parents: str | list[str]) -> dict:
 	"""The primary emails of *parents*, records the caller may read, and the names of those with none. Reads only.
 
 	Returns ``{"emails": [...], "missing": [...]}``. Used by the Group form's "Email Members" action, which
-	needs a mailto list plus the names of anyone it had to leave out.
+	needs a mailto list plus the names of anyone it had to leave out. The Adults who get a child's messages
+	stand in for a child with an active Pickup Restriction (`message_readers.get_message_readers`).
 	"""
 	if parenttype not in CONTACT_PARENTS:
 		frappe.throw(_("{0} does not carry contact tables").format(parenttype))
@@ -606,8 +607,20 @@ def get_emails_for(parenttype: str, parents: str | list[str]) -> dict:
 	for parent in parents:
 		frappe.has_permission(parenttype, doc=parent, throw=True)
 
-	by_parent = get_primary_emails(parenttype, parents)
+	readers = {parent: [parent] for parent in parents}
+	if parenttype == "Cit Person":
+		from churchit.cit_people.message_readers import get_message_readers  # it imports this module
+
+		readers = {
+			person: [r for r in found if r in parents or frappe.has_permission(parenttype, doc=r)]
+			for person, found in get_message_readers(parents, "Email").items()
+		}
+	emails = get_primary_emails(parenttype, [reader for found in readers.values() for reader in found])
 	return {
-		"emails": [by_parent[p] for p in parents if by_parent.get(p)],
-		"missing": [p for p in parents if not by_parent.get(p)],
+		"emails": list(
+			dict.fromkeys(
+				emails[reader] for parent in parents for reader in readers[parent] if reader in emails
+			)
+		),
+		"missing": [parent for parent in parents if not any(reader in emails for reader in readers[parent])],
 	}

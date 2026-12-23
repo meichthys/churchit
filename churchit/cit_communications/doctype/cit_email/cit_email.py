@@ -13,6 +13,7 @@ from churchit.church_scope import default_church, document_church, is_multi_chur
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import EMAIL, SMS
 from churchit.cit_communications.newsletter import email_church
 from churchit.cit_communications.sending import (
+	NO_ADDRESS,
 	PLACEHOLDERS,
 	Delivery,
 	Recipient,
@@ -30,7 +31,7 @@ from churchit.cit_communications.sending import (
 from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_team_assignment import (
 	can_send_email,
 )
-from churchit.cit_people import household, smart_lists
+from churchit.cit_people import household, message_readers, smart_lists
 from churchit.cit_people.membership import ACTIVE, MEMBER, living_people_filter
 
 # Church Office edits a message; only these roles send or unschedule it.
@@ -275,17 +276,33 @@ class CitEmail(Document):
 
 	def get_reach(self) -> tuple[list[Recipient], dict[str, dict]]:
 		"""Everyone this goes to, and who is left out for each reason (see `describe_left_out`)."""
-		people = self.get_people()
+		readers = self.get_readers()
+		people = list(dict.fromkeys(reader for found in readers.values() for reader in found))
 		recipients = get_recipients(people, self.consent_channel, self.purpose, self.church)
 		left_out = get_left_out(people, recipients, self.consent_channel, self.purpose, self.church)
+		# Church Staff may not read a Pickup Restriction, so a child with no reader is only one with no address.
+		if without_reader := [person for person, found in readers.items() if not found]:
+			left_out.setdefault(NO_ADDRESS, []).extend(without_reader)
 		return recipients, describe_left_out(left_out)
 
 	def get_people(self) -> list[str]:
-		"""The people this is for, worked out now so that nobody who died or left is included."""
+		"""The people this goes to (`get_readers`), each once."""
+		return list(dict.fromkeys(reader for found in self.get_readers().values() for reader in found))
+
+	def get_readers(self) -> dict[str, list[str]]:
+		"""{person: who gets their copy} of the people this is for, now, so that nobody who died or left is included.
+
+		The Adults who get a child's messages stand in for a child with an active Pickup Restriction
+		(`message_readers.get_message_readers`).
+		"""
 		people = self.get_audience()
 		if self.include_household:
 			people = list(dict.fromkeys(people + self.get_household_members(people)))
-		return people
+
+		readers = message_readers.get_message_readers(people, self.consent_channel)
+		added = {reader for found in readers.values() for reader in found} - set(people)
+		kept = {*people, *self.keep_own_church(list(added))}
+		return {person: [reader for reader in found if reader in kept] for person, found in readers.items()}
 
 	def get_audience(self) -> list[str]:
 		"""The living people Send To names, before their households are added."""
@@ -318,28 +335,26 @@ class CitEmail(Document):
 	def get_household_members(self, people: list[str]) -> list[str]:
 		"""The living members of *people*'s families who hold the roles Household Members picks.
 
-		On a multi-church site only this message's own church's people are added.
+		A Pickup Restriction on one of *people* leaves some out (`message_readers.get_household_members`). On a
+		multi-church site only this message's own church's people are added.
 		"""
 		if not people:
 			return []
-		# church-scope: the families of people this message already reaches
-		families = frappe.get_all(
-			"Cit Person",
-			filters={"name": ("in", people), "family": ("is", "set")},
-			pluck="family",
-			distinct=True,
-		)
 		roles = HOUSEHOLD_ROLES.get(self.household_roles)
-		added = [member for family in families for member in household.members(family, roles)]
-		if not added or not is_multi_church():
-			return added
+		families = message_readers.get_household_members(people, roles, self.consent_channel)
+		return self.keep_own_church([member for found in families.values() for member in found])
+
+	def keep_own_church(self, people: list[str]) -> list[str]:
+		"""Those of *people* in this message's own church on a multi-church site, else all of them."""
+		if not people or not is_multi_church():
+			return people
 		# church-scope: keeps the added people of this message's own church; a Person is never shared
 		own = set(
 			frappe.get_all(
-				"Cit Person", filters={"name": ("in", added), "church": self.own_church}, pluck="name"
+				"Cit Person", filters={"name": ("in", people), "church": self.own_church}, pluck="name"
 			)
 		)
-		return [person for person in added if person in own]
+		return [person for person in people if person in own]
 
 	def get_group_members(self) -> list[str]:
 		Person = frappe.qb.DocType("Cit Person")

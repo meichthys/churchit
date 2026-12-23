@@ -18311,6 +18311,10 @@ msgstr "Meddelande: {0}"
 msgid "Messages"
 msgstr "Meddelanden"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Så länge något förbud för barnet är aktivt skickas meddelanden till barnet inte till barnets egen e-postadress eller telefon. Anmälningsbekräftelser, förfrågningar om att tjäna, kvitton och Församlingsutskick skickas i stället till de vuxna i hushållet, men aldrig till personen med förbud eller till en e-postadress eller ett telefonnummer som den personen också använder. Om ingen sådan vuxen finns kvar får ingen dem. Ett barn som har nått Vuxenålder i Personinställningar får fortfarande sina egna meddelanden."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Meddelanden som skickas från kontaktsidan går till den här adressen. Använd en brevlåda som någon läser, till exempel expeditionens adress och inte en enskild persons."
@@ -19089,6 +19093,10 @@ msgstr "Ingen e-postadress för {0}."
 
 msgid "No email address on file"
 msgstr "Ingen e-postadress registrerad"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Ingen e-post skickas till {0}, så förfrågan visas bara i personens portal."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24399,6 +24407,10 @@ msgstr "Uppskjuten"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Uppskjuten till"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Kontrollera därför att hushållet har rätt vuxna, var och en med en egen e-postadress eller telefon. Ett inskrivet namn håller meddelanden borta från en vuxen bara när det är exakt personens namn i Churchit, så välj <b>Person med förbud</b> om personen har en post."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31520,10 +31532,6 @@ msgstr "{0} har inget kort i den här kontrollen av kontaktuppgifter."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} har ingen inloggning på skrivbordet, så förfrågan finns inte i deras Att göra-lista och de har inte fått veta det. Berätta det själv för dem."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} har ingen e-postadress, så förfrågan visas bara i personens portal."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

@@ -18311,6 +18311,10 @@ msgstr "Nachricht: {0}"
 msgid "Messages"
 msgstr "Nachrichten"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Solange irgendein Abholverbot für das Kind aktiv ist, gehen Nachrichten für das Kind nicht an die eigene E-Mail-Adresse oder Telefonnummer des Kindes. Anmeldebestätigungen, Dienstanfragen, Quittungen und Gemeinde-E-Mails gehen stattdessen an die Erwachsenen des Haushalts, aber nie an die Person mit Abholverbot oder an eine E-Mail-Adresse oder Telefonnummer, die auch diese Person nutzt. Bleibt kein solcher Erwachsener übrig, bekommt sie niemand. Ein Kind, das das Erwachsenenalter aus den Personeneinstellungen erreicht hat, bekommt seine Nachrichten weiterhin selbst."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Nachrichten von der Kontaktseite gehen an diese Adresse. Verwenden Sie ein Postfach, das jemand liest, etwa eine Büroadresse, und nicht die Adresse einer einzelnen Person."
@@ -19089,6 +19093,10 @@ msgstr "Keine E-Mail-Adresse für {0}."
 
 msgid "No email address on file"
 msgstr "Keine E-Mail-Adresse hinterlegt"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "An {0} geht keine E-Mail, daher erscheint die Anfrage nur im Portal dieser Person."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24399,6 +24407,10 @@ msgstr "Zurückgestellt"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Zurückgestellt bis"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Prüfen Sie deshalb, ob im Haushalt die richtigen Erwachsenen stehen, jeder mit einer eigenen E-Mail-Adresse oder Telefonnummer. Ein eingetippter Name hält Nachrichten nur dann von einem Erwachsenen fern, wenn er genau dem Namen in Churchit entspricht. Wählen Sie deshalb die <b>Person mit Abholverbot</b> aus, wenn es einen Eintrag für sie gibt."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31520,10 +31532,6 @@ msgstr "{0} hat keine Karte in dieser Kontaktdatenprüfung."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} hat keinen Zugang zum Schreibtisch, daher steht diese Anfrage nicht auf der Aufgabenliste dieser Person, und sie wurde nicht benachrichtigt. Sagen Sie ihr selbst Bescheid."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} hat keine E-Mail-Adresse, daher erscheint die Anfrage nur im Portal dieser Person."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

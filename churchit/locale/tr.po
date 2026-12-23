@@ -18311,6 +18311,10 @@ msgstr "Mesaj: {0}"
 msgid "Messages"
 msgstr "Mesajlar"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Çocukla ilgili herhangi bir kısıtlama etkin olduğu sürece, çocuğa yönelik mesajlar çocuğun kendi e-postasına veya telefonuna gitmez. Kayıt onayları, hizmet talepleri, makbuzlar ve Kilise E-postaları bunun yerine hanedeki Yetişkinlere gider, ama kısıtlanan kişiye veya o kişinin de kullandığı bir e-postaya ya da telefon numarasına asla gitmez. Böyle bir Yetişkin kalmazsa bunları kimse almaz. Birey Ayarları'ndaki Yetişkinlik Yaşına ulaşmış bir çocuk kendi mesajlarını almaya devam eder."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "İletişim sayfasından gönderilen iletiler bu adrese gider. Bir kişinin adresi değil, ofis adresi gibi birinin düzenli okuduğu bir posta kutusu kullanın."
@@ -19089,6 +19093,10 @@ msgstr "{0} için e-posta adresi yok."
 
 msgid "No email address on file"
 msgstr "Kayıtlı e-posta adresi yok"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "{0} için e-posta gönderilmez, bu yüzden talep yalnızca portalında görünür."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24399,6 +24407,10 @@ msgstr "Ertelendi"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Erteleme Tarihi"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Bu yüzden hanede doğru Yetişkinlerin bulunduğunu ve her birinin kendi e-postası veya telefonu olduğunu kontrol edin. Yazılan bir ad, yalnızca Churchit'teki adıyla tam olarak aynıysa mesajların bir Yetişkine gitmesini engeller, bu yüzden kişinin kaydı varsa <b>Kısıtlanan Kişi</b> alanında onu seçin."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31520,10 +31532,6 @@ msgstr "{0} için bu İletişim Bilgisi Doğrulama'da kart yok."
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} adlı kişinin masaüstü girişi yok, bu yüzden bu istek Yapılacaklar listesinde değil ve kendisine haber verilmedi. Ona kendiniz haber verin."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} için e-posta adresi yok, bu yüzden talep yalnızca portalında görünür."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

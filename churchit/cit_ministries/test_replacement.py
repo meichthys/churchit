@@ -23,6 +23,7 @@ from churchit.cit_ministries.member_ministry_team import (
 	get_replacement_candidates,
 	get_replacement_candidates_by_key,
 )
+from churchit.contacts import EMAIL_DOCTYPE
 from churchit.patches.after_install import create_unsynced_records
 from churchit.tests.helpers import (
 	RollbackEachTest,
@@ -162,8 +163,8 @@ class TestReplacementRequests(RollbackEachTest):
 		self.assertEqual(self.get(self.mine.name).status, "Pending")
 
 	def test_a_request_without_an_email_waits_for_the_daily_job(self):
-		with mock.patch(f"{MEMBER}.get_primary_email", return_value=None):
-			request = self.ask(self.ruth.name)
+		frappe.db.delete(EMAIL_DOCTYPE, {"parent": self.ruth.name})
+		request = self.ask(self.ruth.name)
 
 		self.assertIsNone(request.requested_on)
 		self.assertEqual(self.emailed("ruth"), [])

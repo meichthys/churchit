@@ -24565,6 +24565,11 @@ msgstr ""
 msgid "Messages"
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr ""
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 #: churchit/cit_website/form_tour/contact_us_settings/contact_us_settings.json
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
@@ -25661,6 +25666,11 @@ msgstr ""
 
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.js:47
 msgid "No email address on file"
+msgstr ""
+
+#: churchit/cit_ministries/doctype/cit_ministry_team_assignment/cit_ministry_team_assignment.py:139
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -32996,6 +33006,11 @@ msgstr ""
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.json:109
 msgid "Snoozed Until"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -42504,11 +42519,6 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_care_request/cit_care_request.py:154
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
-msgstr ""
-
-#: churchit/cit_ministries/doctype/cit_ministry_team_assignment/cit_ministry_team_assignment.py:139
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
 msgstr ""
 
 #: churchit/cit_people/ai.py:211

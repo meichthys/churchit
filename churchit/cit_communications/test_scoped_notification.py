@@ -16,6 +16,8 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 	CHURCH_NEWS,
 	create_communication_purposes,
 )
+from churchit.cit_people.test_household import make_protected_household, set_adult_age
+from churchit.contacts import EMAIL_DOCTYPE
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_root_church,
@@ -121,3 +123,44 @@ class TestNotificationConsent(RollbackEachTest):
 
 		sms = make_notification("SMS", "mobile_no", "Contact")
 		self.assertIn("555 010 0102", sms.get_receiver_list(contact, {"doc": contact}))
+
+
+class TestNotificationToAProtectedChild(RollbackEachTest):
+	"""A Notification sends nothing to an address or number of a child with an active Pickup Restriction."""
+
+	def setUp(self):
+		super().setUp()
+		force_single_church()
+		create_communication_purposes()
+		set_adult_age(18)
+		_family, self.father, self.mother, self.son = make_protected_household()
+		record([self.father, self.mother, self.son], SMS, GIVEN)
+
+	def recipients(self, person):
+		"""Who an email Notification about *person* reaches by To, CC and BCC, and a text one."""
+		doc = frappe.get_doc("Cit Person", person)
+		notification = make_notification("Email", "notification_address,emails")
+		address = doc.emails[0].email_address
+		notification.recipients[0].update({"cc": address, "bcc": address})
+		email = notification.get_list_of_recipients(doc, {"doc": doc})
+		receivers = make_notification("SMS", "phone_number,phones").get_receiver_list(doc, {"doc": doc})
+		return [address in found for found in email], doc.phones[0].phone_number in receivers
+
+	def test_the_childs_own_address_and_number_are_dropped_and_an_adults_kept(self):
+		self.assertEqual(self.recipients(self.son), ([False] * 3, False))
+		self.assertEqual(self.recipients(self.father), ([True] * 3, True))
+
+	def test_an_address_an_unrestricted_adult_holds_too_is_kept(self):
+		mother = "_test_protected_mother@example.com"
+		row = {"parent": self.son, "parenttype": "Cit Person"}
+		frappe.db.set_value(EMAIL_DOCTYPE, row, {"email_address": mother, "notification_address": mother})
+
+		self.assertEqual(self.recipients(self.son)[0], [True] * 3)
+
+	def test_an_address_the_restricted_person_shares_is_dropped_but_not_from_their_own_messages(self):
+		shared = "_test_protected_home@example.com"
+		rows = {"parenttype": "Cit Person", "parent": ("in", [self.father, self.mother, self.son])}
+		frappe.db.set_value(EMAIL_DOCTYPE, rows, {"email_address": shared, "notification_address": shared})
+
+		self.assertEqual(self.recipients(self.son)[0], [False] * 3)
+		self.assertEqual(self.recipients(self.father)[0], [True] * 3)

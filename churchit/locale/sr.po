@@ -18311,6 +18311,10 @@ msgstr "Порука: {0}"
 msgid "Messages"
 msgstr "Поруке"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Messages for the child don't go to the child's own email or phone while any restriction on the child is active. Sign-up confirmations, serving requests, receipts and Church Emails go to the Adults of the household instead, but never to the restricted person, or to an email or phone number that person also uses. If no such Adult is left, no one gets them. A child who has reached the Adult Age in People Settings still gets their own messages."
+msgstr "Док је активна било која забрана за дете, поруке за дете не иду на његов сопствени имејл или телефон. Потврде пријаве, захтеви за службу, признанице и Имејлови цркве иду уместо тога одраслим особама из домаћинства, али никада ограниченој особи, ни на имејл или број телефона који и та особа користи. Ако не остане ниједна таква одрасла особа, нико их не добија. Дете које је навршило Узраст одраслих из Подешавања за особе и даље добија своје поруке."
+
 #. Description of a step in the Form Tour 'Contact Us Settings'
 msgid "Messages sent from the Contact page go to this address. Use a mailbox that someone reads, such as an office address, and not one person's address."
 msgstr "Поруке послате са странице Контакт стижу на ову адресу. Користите сандуче које неко чита, на пример адресу канцеларије, а не адресу једне особе."
@@ -19089,6 +19093,10 @@ msgstr "Нема имејл адресе за {0}."
 
 msgid "No email address on file"
 msgstr "Нема имејл адресе у евиденцији"
+
+#, python-brace-format
+msgid "No email goes out to {0}, so the request shows only in their portal."
+msgstr "Особи {0} се не шаље имејл, па се захтев приказује само на њеном порталу."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "No email goes out until the site has an outgoing Email Account. Someone with no email address and no text consent is never asked, so check the warning when you save. To change the wording, edit the Email Templates Ministry Team Request, Ministry Team Reminder, Ministry Team Decline and Ministry Team Replacement."
@@ -24399,6 +24407,10 @@ msgstr "Одложено"
 #. Label of the snoozed_until (Date) field in DocType 'Cit Follow-up Card'
 msgid "Snoozed Until"
 msgstr "Одложено до"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "So check that the household lists the right Adults, each with an email or phone of their own. A typed name keeps messages from an Adult only when it's exactly their name in Churchit, so pick the <b>Restricted Person</b> if they have a record."
+msgstr "Зато проверите да ли су у домаћинству наведене праве одрасле особе, свака са сопственим имејлом или телефоном. Уписано име задржава поруке од одрасле особе само када је то тачно њено име у Churchit-у, зато изаберите поље <b>Ограничена особа</b> ако та особа има запис."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "So enter the gifts, check them, and submit only when the totals are right."
@@ -31520,10 +31532,6 @@ msgstr "{0} нема картицу у овој Провери контакт п
 #, python-brace-format
 msgid "{0} has no desk login, so this request is not on their To Do list and they were not told. Let them know yourself."
 msgstr "{0} нема налог за радну површину, па овај захтев није на листи За урадити те особе и она није обавештена. Обавестите је сами."
-
-#, python-brace-format
-msgid "{0} has no email address, so the request shows only in their portal."
-msgstr "{0} нема имејл адресу, па се захтев приказује само на његовом порталу."
 
 #, python-brace-format
 msgid "{0} has no field {1} to filter or show."

@@ -31,8 +31,8 @@ from churchit.cit_foundations.doctype.cit_church.cit_church import church_name
 from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_team_assignment import (
 	can_send_email,
 )
+from churchit.cit_people.message_readers import get_message_emails
 from churchit.cit_summary.metrics import record_week
-from churchit.contacts import get_primary_emails
 from churchit.utils import LONG_DATE_FORMAT, get_dated_title
 
 # Payment Type of the money a gateway takes (created in after_install / patch).
@@ -72,7 +72,7 @@ class CitCollection(Document):
 		self.set_donor_emails()
 
 	def set_donor_emails(self):
-		"""Copy each giver's primary email onto their Donation row.
+		"""Copy the address each giver's receipt goes to onto their Donation row (`get_message_emails`).
 
 		The Donation Acknowledgment notification reads ``person_email`` off the
 		rows it walks. This used to be a ``fetch_from`` on ``person.email``, which
@@ -80,9 +80,9 @@ class CitCollection(Document):
 		fetch across a Link but not into the linked record's own child rows.
 		"""
 		people = [d.person for d in self.donations if d.person]
-		by_person = get_primary_emails("Cit Person", people)
+		emails = get_message_emails(people)
 		for donation in self.donations:
-			donation.person_email = by_person.get(donation.person) if donation.person else None
+			donation.person_email = emails[donation.person][0] if donation.person in emails else None
 
 	def send_receipts(self):
 		"""Email each giver one receipt with their total, while Giving Settings asks for it.
@@ -157,6 +157,8 @@ class CitCollection(Document):
 			frappe.throw(
 				_("Resolve the imbalance of {0} before you submit.").format(format_amount(self.imbalance))
 			)
+		# Frappe skips before_save on submit, and a draft may be older than a Pickup Restriction.
+		self.set_donor_emails()
 
 	def on_submit(self):
 		self.update_funds(reverse=False)

@@ -10,11 +10,13 @@ from frappe.query_builder.functions import Coalesce
 from frappe.utils import flt, fmt_money, formatdate, nowdate
 
 from churchit.church_scope import refuse_another_churches_record
+from churchit.cit_communications.consent import closed_values
+from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import EMAIL
 from churchit.cit_finances.doctype.cit_collection.cit_collection import add_single_donation
 from churchit.cit_finances.payments import get_integration_request, is_charge_confirmed, notify_finance
 from churchit.cit_foundations.doctype.cit_church.cit_church import church_name
 from churchit.cit_people import summaries
-from churchit.contacts import get_primary_email
+from churchit.cit_people.message_readers import get_message_email
 
 # Statuses reported by Payments-app gateway controllers that mean the
 # payment succeeded. Different gateways use slightly different words.
@@ -137,7 +139,7 @@ class CitOnlineDonation(Document):
 			{"parent": self.collection, "parenttype": "Cit Collection"},
 			{
 				"person": self.person,
-				"person_email": get_primary_email("Cit Person", self.person) if self.person else None,
+				"person_email": get_message_email(self.person) if self.person else None,
 			},
 		)
 		giver = frappe.db.get_value("Cit Person", self.person, "full_name") if self.person else _("nobody")
@@ -153,12 +155,12 @@ class CitOnlineDonation(Document):
 		"""Email the giver a receipt using the shipped "Donation Acknowledgment"
 		Email Template. Best-effort: a mail failure must not undo the recorded
 		gift."""
-		recipient = self.email
+		recipient = None if closed_values([self.email], EMAIL) else self.email
 		first_name = (self.donor_name or "").split(" ")[0]
 		if self.person:
 			person = frappe.db.get_value("Cit Person", self.person, ["first_name"], as_dict=True)
 			if person:
-				recipient = recipient or get_primary_email("Cit Person", self.person)
+				recipient = recipient or get_message_email(self.person)
 				first_name = person.first_name or first_name
 
 		if not recipient:
