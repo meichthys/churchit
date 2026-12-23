@@ -1247,9 +1247,10 @@ does not know.
   user's untick, so Group Type defaults are copied only by `cit_group.js` when `group_type` changes, and
   the server copies nothing. Do not use `fetch_from` or `fetch_if_empty` for such defaults.
 - **The payments app replaces Frappe's web form save.** Its copy of `accept` takes the doctype from
-  the browser and ignores Web Form Request keys (frappe/payments#276), so hooks.py points `accept`
-  back at Frappe's own; the last installed app wins. A test that calls Frappe's `accept` directly
-  tests the real path only while that override holds.
+  the browser and ignores Web Form Request keys (frappe/payments#276), so hooks.py points `accept`,
+  and the copy's own name, back at Frappe's. The last installed app wins, so
+  `cit_setup/app_order.py` keeps Payments before Churchit. A test that calls Frappe's `accept`
+  directly tests the real path only while that override holds.
 - **Kanban v2 keeps only the new column from a card move**, and ignores its own realtime update for
   that card. A doctype whose save changes other card fields reloads the board in its
   `<doctype>_kanban.js` `onAfterCardMove`, as `cit_follow_up_card_kanban.js` does.

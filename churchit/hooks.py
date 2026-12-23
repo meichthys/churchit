@@ -366,7 +366,10 @@ before_app_install = [
 	"churchit.cit_setup.app_clashes.refuse_clashing_app",
 	"churchit.patches.after_install.remember_letter_head",
 ]
-after_app_install = "churchit.patches.after_install.keep_church_letter_head"
+after_app_install = [
+	"churchit.patches.after_install.keep_church_letter_head",
+	"churchit.cit_setup.app_order.put_payments_first",
+]
 
 # Integration Cleanup
 # -------------------
@@ -742,9 +745,11 @@ before_tests = "churchit.tests.helpers.open_public_website"
 override_whitelisted_methods = {
 	# The payments app replaces Frappe's web form save with an older copy that ignores Web Form
 	# Request keys, skips the form's own checks and inserts whatever doctype the browser names.
-	# The last installed app wins, so this puts Frappe's own back. No Churchit web form takes payment.
-	# Remove it once frappe/payments#276 is fixed; the steps are in #272.
+	# These two put Frappe's own back, also under the copy's own name. The last installed app wins, so
+	# cit_setup/app_order.py keeps Payments before Churchit. No Churchit web form takes payment.
+	# Remove all of it once frappe/payments#276 is fixed; the steps are in #272.
 	"frappe.website.doctype.web_form.web_form.accept": "frappe.website.doctype.web_form.web_form.accept",
+	"payments.overrides.payment_webform.accept": "frappe.website.doctype.web_form.web_form.accept",
 	"frappe.desk.notifications.get_open_count": "churchit.connections.get_open_count",
 	"frappe.desk.doctype.dashboard_chart.dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",
 	"frappe.desk.doctype.dashboard_chart.test_dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",
