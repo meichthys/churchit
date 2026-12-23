@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>បោះពុម្ពអាឡែស៊ីលើស្លាកឈ្មោះ</b>៖ បោះពុម្ពអាឡែស៊ីរបស់បុគ្គល ពីវាលអាឡែស៊ីនៃបុគ្គល ក្រោមឈ្មោះរបស់ពួកគេ។ ស្លាកទទួលមិនបង្ហាញអាឡែស៊ីទេ។"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>បោះពុម្ពលេខកូដសុវត្ថិភាព</b>៖ សម្រាប់ព័ន្ធកិច្ចកុមារ។ អ្នកទាំងអស់គ្នាក្នុងក្រុមគ្រួសារតែមួយទទួលបានលេខកូដដូចគ្នាលើស្លាកសម្រាប់ថ្ងៃនោះ ហើយស្លាក <b>ទទួល</b> បន្ថែមដែលមានឈ្មោះរបស់ពួកគេ និងលេខកូដ ត្រូវបានបោះពុម្ពសម្រាប់មនុស្សពេញវ័យដែលមកទទួលពួកគេ។"
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>បោះពុម្ពលេខកូដសុវត្ថិភាព</b>៖ សម្រាប់ព័ន្ធកិច្ចកុមារ។ កុមារ និងអ្នកទាំងអស់ដែលបានឆែកអ៊ីនជាមួយកុមារទទួលបានលេខកូដដូចគ្នាលើស្លាក ហើយស្លាក <b>ទទួល</b> បន្ថែមដែលមានឈ្មោះរបស់ពួកគេ និងលេខកូដ ត្រូវបានបោះពុម្ពសម្រាប់មនុស្សពេញវ័យដែលមកទទួលពួកគេ។"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- ប្រសិនបើទំព័រ Frappe ដូចជាគណ�
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- បើក្រុមមួយត្រូវបានលុប ខគម្ពីររបស់វានៅតែមានក្នុងបញ្ជីរបស់បុគ្គល ប៉ុន្តែលែងបង្ហាញក្រុមទៀតហើយ។ អ្នកមិនអាចកំណត់ក្រុមរបស់ខគម្ពីរដោយដៃបានទេ។"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- ប្រសិនបើឪពុកម្ដាយគ្មានស្លាកទទួលកុមារ ប៉ុន្តែបញ្ជីបានឆែកអ៊ីនបង្ហាញកូនរបស់ពួកគេជាមួយលេខកូដ អាចមាននរណាផ្សេងបានឆែកអ៊ីនឱ្យកុមារ។ ជាដំបូង សូមបញ្ជាក់ឱ្យច្បាស់ថាឪពុកម្ដាយជានរណា។ បន្ទាប់មក វាយលេខកូដនោះក្នុងផ្ទៀងផ្ទាត់ការមកទទួលកុមារ ដើម្បីមើលអ្នកទាំងអស់ដែលមានលេខកូដនោះ និងនៅព្រឹត្តិការណ៍ណា រួចចុច <b>មិនធ្វើវិញ</b> លើការឆែកអ៊ីននីមួយៗទាំងនោះ ហើយឆែកអ៊ីនកុមារម្ដងទៀត។ កុមារទទួលបានលេខកូដថ្មី ហើយស្លាកចាស់រកមិនឃើញនរណាឡើយ។ សូមធ្វើដូចគ្នា នៅពេលការហាមឃាត់ការមកទទួលកុមារចាប់ផ្ដើម បន្ទាប់ពីកុមារបានឆែកអ៊ីនរួចហើយ។"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "ស្លាកឈ្មោះខុសគ្នាសម្រាប់
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "ការបញ្ចុះតម្លៃលើការចុះឈ្មោះចូលរួមរបស់ការជួបជុំ៖ លេខកូដ កាលបរិច្ឆេទចុះឈ្មោះមុន ឬទំហំក្រុម។ ការចុះឈ្មោះចូលរួមមួយទទួលបានតែការបញ្ចុះតម្លៃធំបំផុតដែលអនុវត្តបាន។"
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "គ្រួសារដែលគ្មានស្លាកទទួលកុមារមុននោះ ឬឃើញនរណាម្នាក់ត្រូវបានឆែកអ៊ីន ដែលពួកគេមិនបានឆែកអ៊ីនឱ្យ សូមសួរនៅតុស្វាគមន៍។ ស្ថានីយឆែកអ៊ីនព្រមានអ្នកស្ម័គ្រចិត្ត នៅពេលឃីអូសបានបោះពុម្ពស្លាកទទួលកុមាររបស់គ្រួសារនោះ។"
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "ឯកសារ ឬតំណដែលក្រុមប្រើដើម្បីហាត់ចម្រៀង ដូចជាតារាងអាកូដ ឬសំឡេងថត។"
@@ -6916,6 +6924,9 @@ msgstr "ប្រភេទនៃការត្រួតពិនិត្យប
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "ប្រភេទកំណត់ចំណាំអំពីបុគ្គលម្នាក់ និងតួនាទីណាដែលអាចអាន និងបន្ថែមវា។"
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "ថ្ងៃនេះ ឃីអូសបានបោះពុម្ពស្លាកទទួលកុមាររបស់គ្រួសារនេះហើយ។ ប្រសិនបើពួកគេមិនមានស្លាកនោះទេ សូមចុចមិនធ្វើវិញលើការឆែកអ៊ីនទាំងអស់ដែលមានលេខកូដនេះ ហើយឆែកអ៊ីនឱ្យពួកគេម្ដងទៀត។"
 
 msgid "A leader answered your request."
 msgstr "អ្នកដឹកនាំបានឆ្លើយសំណើរបស់អ្នក។"
@@ -8279,6 +8290,10 @@ msgstr "មនុស្សពេញវ័យមកទទួលរួចហើយ
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "មនុស្សពេញវ័យអាចឆែកអ៊ីនជាមុនមនុស្សពេញវ័យផ្សេងទៀតក្នុងក្រុមគ្រួសាររបស់ពួកគេ"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "មនុស្សពេញវ័យដែលឆែកអ៊ីនដោយគ្មានកុមារ មិនទទួលបានលេខកូដទេ។ អ្នកដែល Churchit មិនស្គាល់អាយុ និងតួនាទីក្នុងក្រុមគ្រួសារ ទទួលបានលេខកូដ។ ដើម្បីផ្ដល់លេខកូដឱ្យមនុស្សពេញវ័យដែលត្រូវមាននរណាម្នាក់មកទទួល សូមកំណត់<b>តួនាទីក្នុងក្រុមគ្រួសារ</b>របស់បុគ្គលនោះនៅក្នុងគ្រួសារជា កុមារ។"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "Churchit ក៏ភ្ជាប់ការចូលទៅបុគ្គ
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit ក៏មកជាមួយការជូនដំណឹងដែលបិទ រហូតដល់អ្នកគ្រប់គ្រងប្រព័ន្ធបើកវា៖"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit អាចរារាំងបានតែ<b>អ្នកត្រូវបានហាមឃាត់</b>ប៉ុណ្ណោះ។ នៅពេលអ្នកវាយបញ្ចូលឈ្មោះ ហើយមានមនុស្សតែម្នាក់គត់ក្នុងក្រុមគ្រួសាររបស់កុមារដែលមានឈ្មោះនោះ Churchit ភ្ជាប់បុគ្គលនោះនៅពេលអ្នករក្សាទុក។ ឈ្មោះដែលវាយបញ្ចូលផ្សេងទៀត គ្រាន់តែព្រមានអ្នកស្ម័គ្រចិត្តប៉ុណ្ណោះ។ តួនាទីបុគ្គលិក ឬតួនាទីឆែកអ៊ីននៅតែអនុញ្ញាតឱ្យបុគ្គលនោះបើកកំណត់ត្រារបស់កុមារបាន ដូច្នេះសូមពិនិត្យតួនាទីរបស់បុគ្គលនោះផងដែរ។"
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "ប្រសិនបើ Churchit មិនអាចកំណត់បាន ឧទាហរណ៍សម្រាប់ក្មួយប្រុសអាយុក្រោម 18 ឬសមាជិកដែលគ្មានថ្ងៃកំណើត វាទុកតួនាទីឱ្យទទេ៖ សូមកំណត់ដោយដៃ។ Churchit មិនដែលប្ដូរតួនាទីដែលនរណាម្នាក់បានកំណត់ទេ។ ប្រសិនបើអ្នកភ្ជាប់ស្វាមី ឬភរិយាបន្ទាប់ពីគ្រួសារមានអ្នកទាក់ទងចម្បង សូមពិនិត្យតួនាទីរបស់ស្វាមី ឬភរិយា៖ Churchit អាចបានកំណត់មនុស្សពេញវ័យផ្សេងទៀត ដូច្នេះសូមកំណត់មនុស្សពេញវ័យដោយដៃ។ តួនាទីក៏កំណត់ដំណាក់កាលជីវិតរបស់បុគ្គលនោះដែរ។"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "ប្រសិនបើ Churchit ភ្ជាប់ខុសបុគ្គល ដោយសារមានអ្នកផ្សេងមានឈ្មោះដូចគ្នា សូមលុប<b>អ្នកត្រូវបានហាមឃាត់</b> ហើយវាយបញ្ចូលលើសពីឈ្មោះ ដូចជា \"John Smith ជាឪពុក\"។"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "ប្រសិនបើ EvangelizeIT ស្ថិតនៅលើគេហទំព័រផ្សេង <b>ពីគេហទំព័រដែលបានភ្ជាប់</b> បង្ហាញថាគេហទំព័រណាបានផ្ញើកាត។ សូមមើល គេហទំព័រដែលបានភ្ជាប់។"
 
@@ -16314,6 +16337,9 @@ msgstr "ប្រសិនបើគ្មានកម្មវិធីផ្ស
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "នៅពេលបុគ្គលម្នាក់មានកំណត់ត្រាពីរ សូមបញ្ចូលវាគ្នា។ បើកកំណត់ត្រាដែលអ្នកមិនចង់រក្សា ចុច <b>...</b> បន្ទាប់មក <b>បញ្ចូលទៅក្នុង...</b> ជ្រើសរើសបុគ្គលដែលត្រូវរក្សា ហើយចុច <b>បញ្ចូលគ្នា</b>។ មានតែអ្នកប្រើប្រាស់ដែលអាចលុបបុគ្គលបាន ដូចជាអ្នកគ្រប់គ្រងក្រុមជំនុំ ទើបអាចបញ្ចូលគ្នាបាន។"
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "ប្រសិនបើមាននរណាម្នាក់នៅទីនេះបានឆែកអ៊ីនរួចហើយ ហើយអ្នកមិនមែនជាអ្នកឆែកអ៊ីនឱ្យទេ សូមសួរនៅតុស្វាគមន៍។"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "ផ្ទាល់ខ្លួន"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "កំពុងដំណើរការ"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "ក្នុងក្រុមគ្រួសារដែលមានកុមារមាន<a href=\"/desk/manual%3A-people\">ការហាមឃាត់ការមកទទួលកុមារ</a>កំពុងសកម្ម ការឆែកអ៊ីននីមួយៗទទួលបានលេខកូដថ្មី ដូច្នេះស្លាកទទួលកុមាររកឃើញតែអ្នកដែលបានបោះពុម្ពជាមួយស្លាកនោះប៉ុណ្ណោះ។"
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "បន្ថែមអំពីយើង"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "មានបុគ្គលច្រើនជាងម្នាក់មានអ៊ីមែលនេះ។ សូមដាក់លេខសម្គាល់បុគ្គលឱ្យជួរនេះ។"
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "មានមនុស្សលើសពីម្នាក់ក្នុងក្រុមគ្រួសារដែលមានឈ្មោះ {0}។ សូមជ្រើសរើសអ្នកត្រូវបានហាមឃាត់។"
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "សូមជ្រើសរើសការបកប្រែឥតគិ
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "សូមជ្រើសរើសគាត់ ប្រសិនបើគាត់មាននៅក្នុងសៀវភៅរាយនាម។ Churchit មិនអាចរារាំងឈ្មោះដែលវាយបញ្ចូលបានទេ។"
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "សូមជ្រើសរើសគាត់ ប្រសិនបើគាត់មាននៅក្នុងសៀវភៅរាយនាម។ Churchit អាចរារាំងឈ្មោះដែលវាយបញ្ចូលបាន លុះត្រាតែមានមនុស្សតែម្នាក់គត់ក្នុងក្រុមគ្រួសាររបស់កុមារដែលមានឈ្មោះនោះ។"
 
 msgid "Picked Up"
 msgstr "បានមកទទួល"
@@ -21728,8 +21761,8 @@ msgstr "បោះពុម្ពស្លាកសាកល្បង"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "បោះពុម្ពលេខកូដទទួលកុមារចៃដន្យលើស្លាកឈ្មោះនីមួយៗ និងស្លាកទទួលកុមារបន្ថែមមួយសម្រាប់គ្រួសារនីមួយៗ ដែលរាយឈ្មោះ និងលេខកូដ។ ប្រើដើម្បីផ្គូផ្គងកុមារជាមួយមនុស្សពេញវ័យដែលមកទទួល។"
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "បោះពុម្ពលេខកូដទទួលកុមារចៃដន្យលើស្លាកឈ្មោះ លើកលែងតែនៅពេលមានតែមនុស្សពេញវ័យឆែកអ៊ីនជាមួយគ្នា ព្រមទាំងស្លាកទទួលកុមារបន្ថែមមួយសម្រាប់គ្រួសារនីមួយៗ ដែលរាយឈ្មោះ និងលេខកូដ។ លេខកូដប្រើដើម្បីផ្គូផ្គងកុមារជាមួយមនុស្សពេញវ័យដែលមកទទួល។"
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "ប្រភេទតំណែងដែលមនុស្សអាចក
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "ឃីអូសមិនអាចបន្ថែមអ្នកមកលេង ឆែកអៅមនុស្ស ឬបើកកំណត់ត្រាណាមួយបានទេ។ កុមារចាកចេញតាមរយៈការផ្ទៀងផ្ទាត់ការទទួលនៅស្ថានីយឆែកអ៊ីន។ QZ Tray មិនដំណើរការលើទំព័រឃីអូសទេ។"
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "ឃីអូសមិនរកក្រុមគ្រួសាររបស់កុមារដែលមាន<a href=\"/desk/manual%3A-people\">ការហាមឃាត់ការមកទទួលកុមារ</a>កំពុងសកម្មទេ ព្រោះអ្នកត្រូវបានហាមឃាត់អាចស្គាល់លេខទូរសព្ទរបស់ក្រុមគ្រួសារ។ គ្រួសារនេះឆែកអ៊ីននៅស្ថានីយឆែកអ៊ីន ឬដោយប្រើប័ណ្ណពីវិបផតថលសមាជិក។"
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "ពាក្យចម្រៀងនៅលើអេក្រង់ ម�
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "អត្ថបទចម្រៀងលើអេក្រង់។ បង្កើតស្លាយពី ChordPro ជំនួសវាដោយអត្ថបទចម្រៀងរបស់ការរៀបចំភ្លេងមួយ។"
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "វិបផតថលសមាជិកអនុវត្តតាមការហាមឃាត់ តែនៅពេលអ្នកជ្រើសរើស <b>អ្នកត្រូវបានហាមឃាត់</b> ប៉ុណ្ណោះ មិនមែននៅពេលអ្នកវាយបញ្ចូលឈ្មោះទេ។ តួនាទីបុគ្គលិក ឬតួនាទីឆែកអ៊ីននៅតែអនុញ្ញាតឱ្យបុគ្គលនោះបើកកំណត់ត្រារបស់កុមារបាន ដូច្នេះសូមពិនិត្យតួនាទីរបស់បុគ្គលនោះផងដែរ។"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "ឯកសារឯកជននៃរូបថតបាត់។ សូ�
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "លេខកូដទទួលកុមារដែលបានបោះពុម្ពលើស្លាកឈ្មោះរបស់បុគ្គលនេះ និងស្លាកទទួលកុមាររបស់គ្រួសារ។ កំណត់នៅពេលបោះពុម្ពលេខកូដសុវត្ថិភាពត្រូវបានបើកនៅក្នុងការកំណត់ឆែកអ៊ីន។"
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "លេខកូដទទួលកុមារដែលបានបោះពុម្ពលើស្លាកឈ្មោះរបស់បុគ្គលនេះ និងស្លាកទទួលកុមាររបស់គ្រួសារ។ កំណត់នៅពេលបោះពុម្ពលេខកូដសុវត្ថិភាពត្រូវបានបើកនៅក្នុងការកំណត់ឆែកអ៊ីន ប៉ុន្តែមិនកំណត់សម្រាប់អ្នកស្ម័គ្រចិត្ត ឬមនុស្សពេញវ័យដែលឆែកអ៊ីនដោយគ្មានកុមារទេ។"
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "ខណៈពេល AI បើក Churchit ព្រមានអ្នក 
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "ខណៈពេលដែលការហាមឃាត់ណាមួយសម្រាប់កុមារកំពុងសកម្ម ទោះបីជាការហាមឃាត់នោះមានតែឈ្មោះដែលបានវាយបញ្ចូលក៏ដោយ Churchit មិនផ្ញើតំណព័ត៌មានលម្អិតសម្រាប់កុមារនោះទេ ហើយតំណដែលបានផ្ញើពីមុននឹងឈប់ដំណើរការ។"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "ខណៈពេលដែលការហាមឃាត់ណាមួយសម្រាប់កុមារកំពុងសកម្ម <a href=\"/desk/manual%3A-ministries\">ឃីអូសឆែកអ៊ីនដោយខ្លួនឯង</a>មិនរកនរណាម្នាក់ក្នុងក្រុមគ្រួសារតាមលេខទូរសព្ទទេ។ សូមប្រាប់ឪពុកម្ដាយដែលនាំកុមារមក ឱ្យប្រើស្ថានីយឆែកអ៊ីន ឬប័ណ្ណពីវិបផតថលសមាជិក។"
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "នៅពេលវាបិទ ព្រឹត្តិប័ត្រដែលបង្ហាញបេសកជនដែលបានសម្គាល់ថារសើប នឹងបដិសេធមិនរក្សាទុក ជាជាងដកផ្នែកនោះចេញដោយស្ងាត់ៗ។"
@@ -30384,8 +30421,8 @@ msgstr "អ្នកត្រូវបានសុំឱ្យបម្រើជ
 msgid "You are checked in. Take your name tags."
 msgstr "អ្នកបានឆែកអ៊ីនហើយ។ សូមយកស្លាកឈ្មោះរបស់អ្នក។"
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "អ្នកបានឆែកអ៊ីនហើយ។ សូមយកស្លាកឈ្មោះរបស់អ្នក។ សូមរក្សាស្លាកទទួលដែលអ្នកទទួលបានមុននេះនៅថ្ងៃនេះ៖ វានៅតែមានសុពលភាព។"
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "អ្នកបានឆែកអ៊ីនហើយ។ សូមយកស្លាកឈ្មោះរបស់អ្នក។ មាននរណាម្នាក់ក្នុងក្រុមគ្រួសាររបស់អ្នកបានយកស្លាកទទួលសម្រាប់ថ្ងៃនេះរួចហើយ។ ប្រសិនបើអ្នកមិនមានស្លាកនោះទេ សូមសួរនៅតុស្វាគមន៍។"
 
 msgid "You are here"
 msgstr "អ្នកនៅទីនេះ"
@@ -31682,6 +31719,9 @@ msgstr "{0} ពេញហើយ។"
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} ពេញហើយ។ សូមបង្កើនចំណុះរបស់វា ឬមិនអនុញ្ញាតសំណើ។"
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0} ស្ថិតនៅក្នុងក្រុមគ្រួសាររបស់កុមារ ដូច្នេះ Churchit បានកំណត់បុគ្គលនោះជាអ្នកត្រូវបានហាមឃាត់។"
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

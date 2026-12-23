@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>Allergieën op naamstickers afdrukken</b>: drukt de allergieën van een persoon, uit het veld Allergieën van de Persoon, onder de naam af. Ophaalstickers tonen nooit allergieën."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>Beveiligingscodes afdrukken</b>: voor de kinderbediening. Iedereen in één huishouden krijgt die dag dezelfde code op de sticker, en er wordt een extra <b>Ophaal</b>sticker met hun namen en de code afgedrukt voor de volwassene die hen ophaalt."
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>Beveiligingscodes afdrukken</b>: voor de kinderbediening. Een kind en iedereen die samen met het kind wordt ingecheckt, krijgen dezelfde code op hun sticker, en er wordt een extra <b>Ophaal</b>sticker met hun namen en de code afgedrukt voor de volwassene die hen ophaalt."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- Als een Frappe-pagina, zoals E-mailaccount, opent met een dock die u n
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- Als een groep wordt verwijderd, blijven de Bijbelgedeelten ervan op de lijsten van personen staan, maar ze tonen geen groep meer. U kunt de groep van een Bijbelgedeelte niet met de hand instellen."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- Als een ouder geen ophaalsticker heeft, maar de lijst Ingecheckt de kinderen met een code toont, heeft iemand anders hen misschien ingecheckt. Ga eerst na wie de ouder is. Typ dan de code in Ophalen controleren om te zien wie die code allemaal heeft en bij welk evenement, klik bij elk van die check-ins op <b>Ongedaan maken</b> en check de kinderen opnieuw in. Ze krijgen een nieuwe code, en de oude sticker vindt niemand. Doe hetzelfde als een Ophaalverbod ingaat nadat het kind is ingecheckt."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "Een andere naamsticker voor incheckers die Gast of Vrijwilliger zijn. Ee
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "Een korting op de aanmeldingen voor een bijeenkomst: een code, een vroegboekdatum of een groepsgrootte. Een aanmelding krijgt alleen de grootste korting die van toepassing is."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "Een gezin dat de eerdere ophaalsticker niet heeft, of ziet dat iemand is ingecheckt die ze niet zelf hebben ingecheckt, vraagt het bij de welkomstbalie. Het Incheckstation waarschuwt de vrijwilliger als een zuil de ophaalsticker van het gezin heeft afgedrukt."
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "Een bestand of link waarmee een team een lied instudeert, zoals een akkoordenschema of een opname."
@@ -6916,6 +6924,9 @@ msgstr "Een soort screening, verklaring of training die een persoon kan hebben (
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "Een soort notitie over een persoon, en welke rollen die mogen lezen en toevoegen."
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "Een zuil heeft vandaag de ophaalsticker van dit gezin afgedrukt. Als ze die niet hebben, maak dan elke check-in met deze code ongedaan en check hen opnieuw in."
 
 msgid "A leader answered your request."
 msgstr "Een leider heeft uw verzoek beantwoord."
@@ -8279,6 +8290,10 @@ msgstr "Volwassenen halen al op, dus alleen een Andere volwassene of iemand buit
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "Volwassenen mogen andere volwassenen in hun huishouden vooraf inchecken"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "Volwassenen die zonder kind inchecken, krijgen geen code. Iemand van wie Churchit de leeftijd en de rol in het huishouden niet kent, krijgt er wel een. Om een code te geven aan een volwassene die door iemand moet worden opgehaald, zet u de <b>Rol in huishouden</b> van die persoon bij het Gezin op Kind."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "Churchit koppelt ook zelf een login aan een persoon bij de eerste keer i
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit levert ook meldingen mee die uit staan totdat een Systeembeheerder ze inschakelt:"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit kan alleen een <b>Persoon met ophaalverbod</b> blokkeren. Als u een naam typt en precies één persoon in het huishouden van het kind die naam heeft, koppelt Churchit die persoon wanneer u opslaat. Elke andere getypte naam waarschuwt alleen de vrijwilliger. Met een medewerkers- of incheckrol kan die persoon het record van het kind nog steeds openen, controleer dus ook de rollen van die persoon."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "Als Churchit het niet kan bepalen, bijvoorbeeld bij een neef onder de 18 of een lid zonder geboortedatum, laat het de rol leeg: stel die met de hand in. Churchit wijzigt nooit een rol die iemand heeft ingesteld. Als u een echtgenoot koppelt nadat het gezin een Hoofdcontactpersoon heeft, controleer dan de rol van de echtgenoot: Churchit kan Andere volwassene hebben ingesteld, dus stel Volwassene met de hand in. De rol bepaalt ook de Levensfase van de persoon."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "Als Churchit de verkeerde persoon koppelt, omdat iemand anders dezelfde naam heeft, wis dan <b>Persoon met ophaalverbod</b> en typ meer dan de naam, bijvoorbeeld \"John Smith, de vader\"."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "Als EvangelizeIT op een andere website staat, toont <b>Van gekoppelde website</b> welke de kaart heeft gestuurd. Zie Gekoppelde websites."
 
@@ -16314,6 +16337,9 @@ msgstr "Als geen andere app zichzelf hoeft toe te voegen, vinkt u <b>Dynamische 
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "Als één persoon twee records heeft, voegt u ze samen. Open het record dat u niet wilt bewaren, klik op <b>...</b> en dan op <b>Samenvoegen met...</b>, kies de persoon die u wilt bewaren en klik op <b>Samenvoegen</b>. Alleen gebruikers die personen mogen verwijderen, zoals een kerkbeheerder, kunnen samenvoegen."
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "Is iemand hier al ingecheckt en hebt u dat niet zelf gedaan? Vraag het dan bij de welkomstbalie."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "Persoonlijk"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "Bezig"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "In een huishouden met een kind waarvoor een <a href=\"/desk/manual%3A-people\">Ophaalverbod</a> actief is, krijgt elke check-in een nieuwe code, zodat een ophaalsticker alleen de personen vindt met wie hij is afgedrukt."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "Meer over ons"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "Meer dan één persoon heeft dit e-mailadres. Geef de rij een Persoon-ID."
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "Meer dan één persoon in het huishouden heet {0}. Kies de Persoon met ophaalverbod."
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "Kies de gratis vertalingen die uw kerk leest, uit de Free Use Bible API.
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "Kies de persoon als die in het adresboek staat. Churchit kan een getypte naam niet blokkeren."
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "Kies de persoon als die in het adresboek staat. Churchit kan een getypte naam alleen blokkeren als één persoon in het huishouden van het kind die naam heeft."
 
 msgid "Picked Up"
 msgstr "Opgehaald"
@@ -21728,8 +21761,8 @@ msgstr "Teststicker afdrukken"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "Druk een willekeurige ophaalcode af op elke naamsticker, en één extra ophaalsticker per gezin met de namen en de code. Wordt gebruikt om kinderen te koppelen aan de volwassene die hen ophaalt."
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "Druk een willekeurige ophaalcode af op de naamstickers, behalve wanneer alleen volwassenen samen inchecken, en één extra ophaalsticker per gezin met de namen en de code. De codes worden gebruikt om kinderen te koppelen aan de volwassene die hen ophaalt."
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "De soorten functies die mensen in de kerk kunnen vervullen."
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "De zuil kan geen bezoekers toevoegen, geen mensen uitchecken en geen record openen. Kinderen vertrekken via Ophalen controleren bij het Incheckstation. QZ Tray werkt niet op de zuilpagina."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "De zuil vindt het huishouden niet van een kind waarvoor een <a href=\"/desk/manual%3A-people\">Ophaalverbod</a> actief is, omdat de persoon met het verbod het telefoonnummer ervan kan kennen. Dit gezin checkt in bij het Incheckstation, of met een pas uit het ledenportaal."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "De liedtekst op het scherm, één dia per onderdeel van het lied. Klik o
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "De tekst op het scherm. Dia's maken uit ChordPro vervangt hem door de tekst van een arrangement."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "Het ledenportaal houdt alleen rekening met een verbod als u de <b>Persoon met ophaalverbod</b> kiest, niet als u een naam typt. Met een medewerkers- of incheckrol kan die persoon het record van het kind nog steeds openen, controleer dus ook de rollen van die persoon."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "Het privébestand van de foto ontbreekt. Verwijder dit record en upload 
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "Ophaalcode afgedrukt op de naamsticker van deze persoon en de ophaalsticker van het gezin. Ingesteld wanneer Beveiligingscodes afdrukken is ingeschakeld in Incheckinstellingen."
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "Ophaalcode afgedrukt op de naamsticker van deze persoon en de ophaalsticker van het gezin. Ingesteld wanneer Beveiligingscodes afdrukken is ingeschakeld in Incheckinstellingen, maar niet voor vrijwilligers, of voor volwassenen die zonder kind inchecken."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "Zolang AI aanstaat, waarschuwt Churchit u, maar slaat de trigger toch op
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "Zolang er voor een kind een ophaalverbod actief is, ook een verbod met een ingetypte naam, verzendt Churchit voor dat kind geen link voor gegevens, en eerder verzonden links werken niet meer."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "Zolang er een verbod voor een kind actief is, vindt de <a href=\"/desk/manual%3A-ministries\">zuil voor zelf inchecken</a> niemand uit het huishouden op telefoonnummer. Vraag de ouder die het kind brengt om het Incheckstation te gebruiken, of een pas uit het ledenportaal."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Zolang dit uit staat, weigert een weekbrief met een als gevoelig gemarkeerde zendeling op te slaan, in plaats van de sectie stilletjes weg te laten."
@@ -30384,8 +30421,8 @@ msgstr "U wordt gevraagd te dienen als {0} bij {1} op {2}."
 msgid "You are checked in. Take your name tags."
 msgstr "U bent ingecheckt. Neem uw naamstickers mee."
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "U bent ingecheckt. Neem uw naamstickers mee. Bewaar de ophaalsticker die u eerder vandaag kreeg: die geldt nog steeds."
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "U bent ingecheckt. Neem uw naamstickers mee. Iemand in uw huishouden heeft de ophaalsticker van vandaag al gekregen. Als u die niet hebt, vraag het dan bij de welkomstbalie."
 
 msgid "You are here"
 msgstr "U bent hier"
@@ -31682,6 +31719,9 @@ msgstr "{0} is vol."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} is vol. Verhoog de capaciteit, of weiger het verzoek."
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0} hoort bij het huishouden van het kind, daarom heeft Churchit die persoon als Persoon met ophaalverbod ingesteld."
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

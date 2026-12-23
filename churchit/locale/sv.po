@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>Skriv ut allergier på namnlappar</b>: skriver ut en persons allergier, från fältet Allergier hos Personen, under namnet. Hämtningslappar visar aldrig allergier."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>Skriv ut säkerhetskoder</b>: för barnverksamhet. Alla i ett hushåll får samma kod på sin lapp för dagen, och en extra <b>Hämtning</b>-lapp med deras namn och koden skrivs ut åt den vuxne som hämtar dem."
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>Skriv ut säkerhetskoder</b>: för barnverksamhet. Ett barn och alla som checkas in tillsammans med barnet får samma kod på sina lappar, och en extra <b>Hämtning</b>-lapp med deras namn och koden skrivs ut åt den vuxne som hämtar dem."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- Om en Frappe-sida, till exempel E-postkonto, öppnas med en dock som d
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- Om en grupp tas bort finns dess bibelställen kvar på personernas listor men visar inte längre någon grupp. Du kan inte ange ett bibelställes grupp för hand."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- Om en förälder inte har någon hämtningslapp, men listan Incheckad visar deras barn med en kod, kan någon annan ha checkat in dem. Ta först reda på säkert vem föräldern är. Skriv sedan in koden i Verifiera hämtning för att se alla som har den och vid vilket evenemang, klicka på <b>Ångra</b> på var och en av de incheckningarna och checka in barnen igen. De får en ny kod, och den gamla lappen hittar ingen. Gör likadant när ett hämtningsförbud börjar gälla efter att barnet har checkats in."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "En annan namnlapp för incheckningar av gäster eller volontärer. En so
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "En rabatt på en samlings anmälningar: en kod, ett datum för tidig anmälan eller en gruppstorlek. En anmälan får bara den största rabatten som gäller."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "En familj som inte har den tidigare hämtningslappen, eller ser att någon är incheckad som de inte själva har checkat in, frågar i välkomstdisken. Incheckningsstationen varnar volontären när en terminal har skrivit ut familjens hämtningslapp."
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "En fil eller länk som ett team använder för att öva in en sång, till exempel ett ackordblad eller en inspelning."
@@ -6916,6 +6924,9 @@ msgstr "En sorts bakgrundskontroll, godkännande eller utbildning som en person 
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "En sorts anteckning om en person, och vilka roller som får läsa och lägga till den."
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "En terminal skrev ut den här familjens hämtningslapp i dag. Om de inte har den, ångra varje incheckning med den här koden och checka in dem igen."
 
 msgid "A leader answered your request."
 msgstr "En ledare har svarat på din förfrågan."
@@ -8279,6 +8290,10 @@ msgstr "Vuxna hämtar redan, så bara en Annan vuxen eller någon utanför hush�
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "Vuxna får förhandsinchecka andra vuxna i sitt hushåll"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "Vuxna som checkar in utan ett barn får ingen kod. Den vars ålder och roll i hushållet Churchit inte känner till får en. Om du vill ge en kod till en vuxen som någon måste hämta, ställ in personens <b>Roll i hushållet</b> på Familj till Barn."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "Churchit länkar också en inloggning till en person av sig självt vid 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit levereras också med aviseringar som är av tills en Systemansvarig slår på dem:"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit kan bara spärra en <b>Person med förbud</b>. När du skriver in ett namn och exakt en person i barnets hushåll har det, kopplar Churchit den personen när du sparar. Alla andra inskrivna namn varnar bara volontären. Med en personal- eller incheckningsroll kan personen fortfarande öppna barnets post, så kontrollera även personens roller."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "Om Churchit inte kan avgöra det, till exempel för ett syskonbarn under 18 eller en medlem utan födelsedatum, lämnar den rollen tom: ange den för hand. Churchit ändrar aldrig en roll som någon har angett. Om du länkar en make eller maka efter att familjen fått en huvudkontakt, kontrollera makens eller makans roll: Churchit kan ha satt Annan vuxen, så sätt Vuxen för hand. Rollen anger också personens livsskede."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "Om Churchit kopplar fel person, eftersom någon annan har samma namn, töm <b>Person med förbud</b> och skriv mer än namnet, till exempel ”John Smith, pappan”."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "Om EvangelizeIT finns på en annan webbplats visar <b>Från ansluten webbplats</b> vilken som skickade kortet. Se Anslutna webbplatser."
 
@@ -16314,6 +16337,9 @@ msgstr "Om ingen annan app behöver lägga till sig själv kryssar du ur <b>Akti
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "När en person har två poster slår du samman dem. Öppna den post som du inte vill behålla, klicka på <b>...</b> och sedan på <b>Slå samman med...</b>, välj personen som ska behållas och klicka på <b>Slå samman</b>. Bara användare som får ta bort personer, till exempel en församlingsadministratör, kan slå samman."
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "Om någon här redan är incheckad och det inte var du som gjorde det, fråga i välkomstdisken."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "På plats"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "Pågående"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "I ett hushåll med ett barn som har ett aktivt <a href=\"/desk/manual%3A-people\">hämtningsförbud</a> får varje incheckning en ny kod, så att en hämtningslapp bara hittar de personer som den skrevs ut tillsammans med."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "Mer om oss"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "Mer än en person har den här e-postadressen. Ge raden ett person-ID."
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "Fler än en person i hushållet heter {0}. Välj Person med förbud."
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "Välj de gratis översättningar som din församling läser, från Free 
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "Välj personen om den finns i katalogen. Churchit kan inte spärra ett inskrivet namn."
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "Välj personen om den finns i katalogen. Churchit kan spärra ett inskrivet namn bara när en enda person i barnets hushåll har det."
 
 msgid "Picked Up"
 msgstr "Hämtad"
@@ -21728,8 +21761,8 @@ msgstr "Skriv ut testlapp"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "Skriv ut en slumpmässig hämtningskod på varje namnlapp, och en extra hämtningslapp per familj som listar namnen och koden. Används för att para ihop barn med den vuxna som hämtar dem."
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "Skriv ut en slumpmässig hämtningskod på namnlapparna, utom när bara vuxna checkar in tillsammans, och en extra hämtningslapp per familj som listar namnen och koden. Koderna används för att para ihop barn med den vuxna som hämtar dem."
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "De sorters uppdrag som personer kan ha i församlingen."
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "Terminalen kan inte lägga till besökare, checka ut personer eller öppna någon post. Barn lämnar genom Verifiera hämtning vid Incheckningsstationen. QZ Tray fungerar inte på terminalsidan."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "Terminalen hittar inte hushållet för ett barn som har ett aktivt <a href=\"/desk/manual%3A-people\">hämtningsförbud</a>, eftersom personen med förbud kan känna till telefonnumret. Den här familjen checkar in vid Incheckningsstationen, eller med ett pass från medlemsportalen."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "Sångtexten på skärmen, en bild för varje del av sången. Klicka på 
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Texten på skärmen. Skapa bilder från ChordPro ersätter den med ett arrangemangs text."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "Medlemsportalen följer ett förbud bara när du väljer <b>Person med förbud</b>, inte när du skriver in ett namn. Med en personal- eller incheckningsroll kan personen fortfarande öppna barnets post, så kontrollera även personens roller."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "Fotots privata fil saknas. Ta bort den här posten och ladda upp fotot i
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "Hämtningskod som skrivs ut på personens namnlapp och familjens hämtningslapp. Anges när Skriv ut säkerhetskoder är aktiverat i Incheckningsinställningar."
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "Hämtningskod som skrivs ut på personens namnlapp och familjens hämtningslapp. Anges när Skriv ut säkerhetskoder är aktiverat i Incheckningsinställningar, men inte för volontärer eller för vuxna som checkar in utan ett barn."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "Medan AI är på varnar Churchit dig, men sparar ändå utlösaren, när
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "Så länge något hämtningsförbud för ett barn är aktivt, även ett där du har skrivit in ett namn, skickar Churchit ingen länk till uppgifter för barnet, och länkar som har skickats tidigare slutar fungera."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "Så länge något förbud för ett barn är aktivt hittar <a href=\"/desk/manual%3A-ministries\">terminalen för självincheckning</a> ingen i hushållet via telefonnumret. Be föräldern som kommer med barnet att använda Incheckningsstationen eller ett pass från medlemsportalen."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "När det är avstängt går det inte att spara ett församlingsblad som lyfter fram en missionär markerad som känslig, i stället för att avsnittet tyst tas bort."
@@ -30384,8 +30421,8 @@ msgstr "Du blir tillfrågad om att tjänstgöra som {0} vid {1} den {2}."
 msgid "You are checked in. Take your name tags."
 msgstr "Du är incheckad. Ta dina namnlappar."
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "Du är incheckad. Ta dina namnlappar. Behåll hämtningslappen som du fick tidigare i dag: den gäller fortfarande."
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "Du är incheckad. Ta dina namnlappar. Någon i ditt hushåll har redan fått dagens hämtningslapp. Om du inte har den, fråga i välkomstdisken."
 
 msgid "You are here"
 msgstr "Du är här"
@@ -31682,6 +31719,9 @@ msgstr "{0} är full."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} är full. Höj dess kapacitet eller neka förfrågan."
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0} finns i barnets hushåll, så Churchit har angett den personen som Person med förbud."
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

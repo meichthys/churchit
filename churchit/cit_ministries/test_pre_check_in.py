@@ -17,6 +17,7 @@ from churchit.tests.helpers import (
 	ensure_user,
 	force_single_church,
 	make_event,
+	make_restriction,
 	make_two_churches,
 )
 
@@ -234,6 +235,16 @@ class TestPreCheckIn(RollbackEachTest):
 		result = self.scan_at_kiosk(payload)
 		self.assertEqual(result["print"]["count"], 1)
 		self.assertEqual(self.check_ins(), [self.son])
+
+	def test_a_restricted_childs_parent_still_checks_in_with_a_code(self):
+		mother_user = link_user(self.mother, "_test_pre_check_in_mother@example.com")
+		set_user_church(mother_user, self.branch_a)
+		make_restriction(self.son, self.father)
+		self.assertRaises(frappe.PermissionError, self.get_code, [self.son])
+
+		self.scan_at_kiosk(self.get_code([self.mother, self.son], user=mother_user))
+
+		self.assertEqual(sorted(self.check_ins()), sorted([self.mother, self.son]))
 
 	def test_a_code_works_until_the_last_second_of_the_event(self):
 		frappe.db.set_value("Cit Event", self.event, "end_time", None)

@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>Allergiák nyomtatása a névkártyákra</b>: kinyomtatja a személy allergiáit a Személy Allergiák mezőjéből a neve alá. Az átvételi kártyákon soha nem jelenik meg allergia."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>Biztonsági kódok nyomtatása</b>: a gyermekszolgálathoz. Egy háztartás minden tagja ugyanazt a kódot kapja a névkártyájára aznapra, és a gyermekeiket átvevő felnőttnek egy külön <b>Átvétel</b> kártya is nyomtatódik a nevükkel és a kóddal."
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>Biztonsági kódok nyomtatása</b>: a gyermekszolgálathoz. A gyermek és a vele együtt beléptetett összes személy ugyanazt a kódot kapja a névkártyájára, és az őket átvevő felnőttnek egy külön <b>Átvétel</b> kártya is nyomtatódik a nevükkel és a kóddal."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- Ha egy Frappe-oldal, például az E-mail fiók, olyan Dockkal nyílik 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- Ha töröl egy csoportot, az igeszakaszai az emberek listáin maradnak, de már nem mutatnak csoportot. Az igeszakasz csoportját nem lehet kézzel beállítani."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- Ha egy szülőnek nincs átvételi kártyája, de a Beléptetve lista kóddal mutatja a gyermekeit, lehet, hogy valaki más léptette be őket. Először győződjön meg arról, ki a szülő. Ezután írja be a kódot az Átvétel ellenőrzése mezőbe, hogy lássa, kinek van ilyen kódja és melyik eseményen, kattintson a <b>Visszavonás</b> gombra mindegyik ilyen beléptetésnél, és léptesse be újra a gyermekeket. Új kódot kapnak, a régi kártya pedig senkit sem talál meg. Ugyanígy járjon el, ha egy Átvételi tilalom azután lép életbe, hogy a gyermeket már beléptették."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "Más névkártya a Vendég vagy az Önkéntes beléptetéseihez. Az a fa
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "Egy alkalom jelentkezéseinek kedvezménye: kód, korai jelentkezési dátum vagy csoportméret. A jelentkezés csak a legnagyobb alkalmazható kedvezményt kapja."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "Az a család, amelynek nincs meg a korábbi átvételi kártyája, vagy olyasvalakit lát beléptetettként, akit nem ő léptetett be, a fogadópultnál érdeklődik. A Beléptetőpont figyelmezteti az önkéntest, ha a család átvételi kártyáját egy terminál nyomtatta ki."
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "Fájl vagy hivatkozás, amellyel egy csapat az éneket gyakorolja, például akkordlap vagy felvétel."
@@ -6916,6 +6924,9 @@ msgstr "Háttérellenőrzés, alkalmassági igazolás vagy képzés, amellyel eg
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "A személyről szóló jegyzet egy fajtája, és hogy mely szerepkörök olvashatják és adhatják hozzá."
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "Egy terminál ma kinyomtatta ennek a családnak az átvételi kártyáját. Ha nincs náluk, vonja vissza az ezzel a kóddal történt összes beléptetést, és léptesse be őket újra."
 
 msgid "A leader answered your request."
 msgstr "A vezető válaszolt a kérésére."
@@ -8279,6 +8290,10 @@ msgstr "A felnőttek már elvihetik a gyermeket, ezért csak Más felnőtt vagy 
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "A felnőttek előzetesen beléptethetik a háztartásuk többi felnőttjét"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "A gyermek nélkül belépő felnőttek nem kapnak kódot. Az kap kódot, akinek a Churchit sem az életkorát, sem a háztartásbeli szerepét nem ismeri. Ha olyan felnőttnek szeretne kódot adni, akit valakinek át kell vennie, állítsa az illető <b>Háztartásbeli szerep</b> mezőjét a Család rekordon Gyermek értékre."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "A Churchit az első bejelentkezéskor önállóan is összekapcsol egy b
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "A Churchit olyan értesítéseket is mellékel, amelyek ki vannak kapcsolva, amíg a Rendszergazda be nem kapcsolja őket:"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "A Churchit csak <b>Korlátozott személyt</b> tud letiltani. Ha beír egy nevet, és a gyermek háztartásában pontosan egy személy viseli, a Churchit mentéskor összekapcsolja azt a személyt. Minden más beírt név csak az önkéntest figyelmezteti. Munkatársi vagy beléptetési szerepkörrel az illető továbbra is megnyithatja a gyermek rekordját, ezért a szerepköreit is ellenőrizze."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "Ha a Churchit nem tudja megállapítani, például egy 18 év alatti unokaöccsnél vagy egy születési dátum nélküli tagnál, üresen hagyja a szerepet: állítsa be kézzel. A Churchit soha nem módosít olyan szerepet, amelyet valaki beállított. Ha azután köt össze házastársat, hogy a családnak már van Elsődleges kapcsolattartója, ellenőrizze a házastárs szerepét: a Churchit Más felnőttet állíthatott be, ezért állítsa be kézzel a Felnőttet. A szerep az adott személy Életszakaszát is beállítja."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "Ha a Churchit rossz személyt kapcsol össze, mert valaki másnak is ugyanez a neve, törölje a <b>Korlátozott személy</b> mezőt, és írjon be a névnél többet, például: „Kovács János, az apa”."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "Ha az EvangelizeIT egy másik webhelyen van, a <b>Küldő csatlakoztatott webhely</b> mutatja, melyik küldte a kártyát. Lásd: Csatlakoztatott webhelyek."
 
@@ -16314,6 +16337,9 @@ msgstr "Ha más alkalmazásnak nem kell magát hozzáadnia, törölje a <b>Dinam
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "Ha egy személynek két rekordja van, vonja össze őket. Nyissa meg azt a rekordot, amelyet nem akar megtartani, kattintson a <b>...</b>, majd az <b>Összevonás ebbe...</b> gombra, válassza ki a megtartandó személyt, és kattintson az <b>Összevonás</b> gombra. Csak azok a felhasználók vonhatnak össze, akik törölhetnek személyeket, például a Gyülekezeti adminisztrátor."
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "Ha itt valaki már be van léptetve, és nem Ön léptette be, kérdezzen a fogadópultnál."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "Személyesen"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "Folyamatban"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "Olyan háztartásban, ahol egy gyermeknél <a href=\"/desk/manual%3A-people\">Átvételi tilalom</a> aktív, minden beléptetés új kódot kap, így egy átvételi kártya csak azokat a személyeket találja meg, akikkel együtt nyomtatták."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "Még többet rólunk"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "Több személynek is ez az e-mail címe. Adjon a sornak Személy ID-t."
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "A háztartásban több személy is a(z) {0} nevet viseli. Válassza ki a Korlátozott személyt."
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "Válassza ki a gyülekezete által olvasott ingyenes fordításokat a Fr
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "Válassza ki a személyt, ha szerepel a címtárban. A Churchit a beírt nevet nem tudja letiltani."
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "Válassza ki a személyt, ha szerepel a címtárban. A Churchit a beírt nevet csak akkor tudja letiltani, ha a gyermek háztartásában egyetlen személy viseli."
 
 msgid "Picked Up"
 msgstr "Átvéve"
@@ -21728,8 +21761,8 @@ msgstr "Próbakártya nyomtatása"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "Véletlenszerű átvételi kód nyomtatása minden névkártyára, és egy további átvételi kártya családonként, amely felsorolja a neveket és a kódot. A gyermekek és az őket átvevő felnőtt összeillesztésére szolgál."
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "Véletlenszerű átvételi kód nyomtatása a névkártyákra, kivéve, ha csak felnőttek lépnek be együtt, és egy további átvételi kártya családonként, amely felsorolja a neveket és a kódot. A kódok a gyermekek és az őket átvevő felnőtt összepárosítására szolgálnak."
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "A tisztségek fajtái, amelyeket az emberek a gyülekezetben betölthetn
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "A terminál nem tud látogatókat felvenni, embereket kiléptetni vagy bármilyen rekordot megnyitni. A gyermekek a Beléptetőpont Átvétel ellenőrzése lépésén át távoznak. A QZ Tray nem működik a terminál oldalán."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "A terminál nem találja meg annak a gyermeknek a háztartását, akinél <a href=\"/desk/manual%3A-people\">Átvételi tilalom</a> aktív, mert a korlátozott személy ismerheti a telefonszámát. Ez a család a Beléptetőponton lép be, vagy a tagportálról származó belépővel."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "A dalszöveg a kivetítőn, az ének minden részéhez egy dia. A <i>Vet
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "A szöveg a képernyőn. A Diák készítése ChordProból lecseréli őket egy feldolgozás szövegére."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "A tagportál csak akkor veszi figyelembe a tilalmat, ha a <b>Korlátozott személy</b> mezőben kiválasztja a személyt, akkor nem, ha nevet ír be. Munkatársi vagy beléptetési szerepkörrel az illető továbbra is megnyithatja a gyermek rekordját, ezért a szerepköreit is ellenőrizze."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "A fénykép privát fájlja hiányzik. Törölje ezt a rekordot, és tö
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "A személy névkártyájára és a család átvételi kártyájára nyomtatott átvételi kód. Akkor van megadva, ha a Biztonsági kódok nyomtatása engedélyezve van a Beléptetés beállításaiban."
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "A személy névkártyájára és a család átvételi kártyájára nyomtatott átvételi kód. Akkor van megadva, ha a Biztonsági kódok nyomtatása engedélyezve van a Beléptetés beállításaiban, de önkénteseknél, illetve gyermek nélkül belépő felnőtteknél nem."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "Amíg az MI be van kapcsolva, a Churchit figyelmezteti, de mégis menti 
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "Amíg egy gyermeknél bármilyen Átvételi tilalom aktív, akkor is, ha a korlátozott személy nevét csak beírta, a Churchit nem küld adatfrissítő hivatkozást a gyermek adataihoz, és a korábban elküldött hivatkozások sem működnek tovább."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "Amíg egy gyermeknél bármilyen tilalom aktív, az <a href=\"/desk/manual%3A-ministries\">önkiszolgáló beléptető terminál</a> a háztartásból senkit sem talál meg telefonszám alapján. Kérje meg a gyermeket hozó szülőt, hogy a Beléptetőpontot vagy a tagportálról származó belépőt használja."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Amíg ki van kapcsolva, az az értesítő, amely érzékeny adatúnak jelölt misszionáriust mutat be, nem menthető, ahelyett hogy csendben elhagyná a szakaszt."
@@ -30384,8 +30421,8 @@ msgstr "Szolgálatra kérik Önt mint {0}, itt: {1}, ekkor: {2}."
 msgid "You are checked in. Take your name tags."
 msgstr "Be van léptetve. Vegye el a névkártyáit."
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "Be van léptetve. Vegye el a névkártyáit. Tartsa meg a korábban kapott átvételi jegyet: az továbbra is érvényes."
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "Be van léptetve. Vegye el a névkártyáit. A háztartásából valaki már megkapta a mai átvételi jegyet. Ha az nincs Önnél, kérdezzen a fogadópultnál."
 
 msgid "You are here"
 msgstr "Itt van"
@@ -31682,6 +31719,9 @@ msgstr "A(z) {0} megtelt."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "A(z) {0} megtelt. Növelje a férőhelyét, vagy utasítsa el a kérést."
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0} a gyermek háztartásába tartozik, ezért a Churchit őt állította be Korlátozott személynek."
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

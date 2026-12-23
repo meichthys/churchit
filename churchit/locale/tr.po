@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>İsim Etiketlerine Alerjileri Yazdır</b>: bireyin Alerjiler alanındaki alerjileri adının altına yazdırır. Teslim etiketlerinde alerjiler asla görünmez."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>Güvenlik Kodlarını Yazdır</b>: çocuk hizmeti için. Aynı haneden herkes gün boyunca etiketinde aynı kodu alır ve onları teslim alan yetişkin için adlarının ve kodun yazılı olduğu ek bir <b>Teslim Alma</b> etiketi yazdırılır."
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>Güvenlik Kodlarını Yazdır</b>: çocuk hizmeti için. Bir çocuk ve onunla birlikte check-in yapılan herkes etiketlerinde aynı kodu alır ve onları teslim alan yetişkin için adlarının ve kodun yazılı olduğu ek bir <b>Teslim Alma</b> etiketi yazdırılır."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- E-posta Hesabı gibi bir Frappe sayfası tanımadığınız bir dock i
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- Bir grup silinirse pasajları bireylerin listelerinde kalır ama artık bir grup göstermez. Bir pasajın grubunu elle belirleyemezsiniz."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- Bir ebeveynde teslim etiketi yoksa ama Check-in Yapıldı listesi çocuklarını bir kodla gösteriyorsa, check-in'lerini başka biri yapmış olabilir. Önce ebeveynin kim olduğundan emin olun. Ardından kodu Teslim Almayı Doğrula'ya yazarak koda sahip herkesi ve hangi etkinlikte olduklarını görün, bu check-in'lerin her birinde <b>Geri Al</b>'a tıklayın ve çocukların check-in'ini yeniden yapın. Yeni bir kod alırlar ve eski etiket kimseyi bulmaz. Çocuk check-in yaptıktan sonra bir Teslim Alma Kısıtlaması başladığında da aynısını yapın."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "Misafir veya Gönüllü check-in'leri için farklı bir isim etiketi. Sa
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "Bir faaliyetin başvurularında indirim: bir kod, bir erken başvuru tarihi veya bir grup büyüklüğü. Bir başvuru yalnızca geçerli olan en büyük indirimi alır."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "Önceki teslim etiketi elinde olmayan veya kendisinin check-in yapmadığı birini check-in yapılmış gören aile karşılama masasına sorar. Ailenin teslim etiketini bir kiosk yazdırdığında Check-in İstasyonu gönüllüyü uyarır."
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "Bir ekibin ilahiyi çalışmak için kullandığı dosya veya bağlantı, örneğin bir akor şeması ya da bir kayıt."
@@ -6916,6 +6924,9 @@ msgstr "Bir Bireyin sahip olabileceği geçmiş kontrolü, uygunluk onayı veya 
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "Bir birey hakkındaki not türü ve hangi rollerin onu okuyup ekleyebileceği."
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "Bu ailenin teslim etiketini bugün bir kiosk yazdırdı. Etiket onlarda değilse, bu kodu taşıyan her check-in'i geri alın ve check-in'lerini yeniden yapın."
 
 msgid "A leader answered your request."
 msgstr "Bir önder talebinizi yanıtladı."
@@ -8279,6 +8290,10 @@ msgstr "Yetişkinler zaten teslim alabilir, bu yüzden yalnızca bir Diğer Yeti
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "Yetişkinler hanelerindeki diğer yetişkinlerin check-in'ini önceden yapabilir"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "Yanında çocuk olmadan check-in yapan yetişkinler kod almaz. Churchit'in yaşını ve hane rolünü bilmediği kişi ise kod alır. Birinin teslim alması gereken bir yetişkine kod vermek için o kişinin Ailedeki <b>Hane Rolü</b>'nü Çocuk olarak ayarlayın."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "Churchit ayrıca, bir bireyin aynı birincil e-postası olup girişi olm
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit ayrıca bir Sistem Yöneticisi açana kadar kapalı olan bildirimlerle gelir:"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit yalnızca bir <b>Kısıtlanan Kişi</b>'yi engelleyebilir. Bir ad yazdığınızda ve çocuğun hanesinde bu ada sahip tam olarak bir kişi olduğunda, kaydettiğinizde Churchit o kişiyi bağlar. Yazılan diğer adlar yalnızca gönüllüyü uyarır. Bir personel rolü veya check-in rolü bu kişinin çocuğun kaydını açmasına yine de izin verir, bu yüzden rollerini de kontrol edin."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "Churchit belirleyemezse, örneğin 18 yaşın altında bir yeğen veya doğum tarihi olmayan bir üye için, rolü boş bırakır: elle belirleyin. Churchit, birinin belirlediği bir rolü asla değiştirmez. Ailenin bir Birincil İletişim Kişisi olduktan sonra bir eş bağlarsanız eşin rolünü kontrol edin: Churchit Diğer Yetişkin yapmış olabilir, o zaman Yetişkin'i elle belirleyin. Rol ayrıca bireyin Yaşam Evresini belirler."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "Başka biri aynı ada sahip olduğu için Churchit yanlış kişiyi bağlarsa, <b>Kısıtlanan Kişi</b> alanını temizleyin ve addan fazlasını yazın, örneğin \"John Smith, baba\"."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "EvangelizeIT başka bir web sitesindeyse, <b>Gönderen Bağlı Site</b> kartı hangisinin gönderdiğini gösterir. Bağlı Siteler'e bakın."
 
@@ -16314,6 +16337,9 @@ msgstr "Başka hiçbir uygulamanın kendini eklemesi gerekmiyorsa <b>OAuth Ayarl
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "Bir bireyin iki kaydı olduğunda onları birleştirin. Tutmak istemediğiniz kaydı açın, <b>...</b>'ya, sonra <b>Şununla Birleştir...</b>'e tıklayın, tutulacak bireyi seçin ve <b>Birleştir</b>'e tıklayın. Yalnızca Kilise Yöneticisi gibi bireyleri silebilen kullanıcılar birleştirebilir."
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "Buradaki birinin check-in'i zaten yapılmışsa ve bunu siz yapmadıysanız, karşılama masasına sorun."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "Yüz Yüze"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "Devam ediyor"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "Etkin bir <a href=\"/desk/manual%3A-people\">Teslim Alma Kısıtlaması</a> olan bir çocuğun bulunduğu hanede her check-in yeni bir kod alır, böylece bir teslim etiketi yalnızca birlikte yazdırıldığı kişileri bulur."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "Bizi daha yakından tanıyın"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "Bu e-postaya sahip birden fazla birey var. Satıra bir Birey Kimliği verin."
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "Hanede {0} adlı birden fazla kişi var. Kısıtlanan Kişiyi seçin."
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "Free Use Bible API'den kilisenizin okuduğu ücretsiz çevirileri seçin
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "Kişi rehberde varsa onu seçin. Churchit elle yazılan bir adı engelleyemez."
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "Kişi rehberde varsa onu seçin. Churchit elle yazılan bir adı yalnızca çocuğun hanesinde bu ada sahip tek bir kişi olduğunda engelleyebilir."
 
 msgid "Picked Up"
 msgstr "Teslim Alındı"
@@ -21728,8 +21761,8 @@ msgstr "Deneme Etiketi Yazdır"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "Her isim etiketine rastgele bir teslim alma kodu ve aile başına isimleri ve kodu listeleyen bir ek teslim alma etiketi yazdırın. Çocukları onları teslim alan yetişkinle eşleştirmek için kullanılır."
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "Yalnızca yetişkinlerin birlikte check-in yaptığı durumlar dışında isim etiketlerine rastgele bir teslim alma kodu ve aile başına isimleri ve kodu listeleyen bir ek teslim alma etiketi yazdırın. Kodlar, çocukları onları teslim alan yetişkinle eşleştirmek için kullanılır."
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "İnsanların kilisede üstlenebileceği pozisyon türleri."
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "Kiosk ziyaretçi ekleyemez, bireyleri check-out yapamaz veya hiçbir kaydı açamaz. Çocuklar Check-in İstasyonu'ndaki Teslimi Doğrula ile ayrılır. QZ Tray kiosk sayfasında çalışmaz."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "Kiosk, etkin bir <a href=\"/desk/manual%3A-people\">Teslim Alma Kısıtlaması</a> olan bir çocuğun hanesini bulmaz, çünkü kısıtlanan kişi hanenin telefon numarasını biliyor olabilir. Bu aile check-in'ini Check-in İstasyonu'nda veya üye portalından bir geçiş kartıyla yapar."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "Ekrandaki sözler, ilahinin her bölümü için bir slayt. Ekranda göst
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Ekrandaki söz metni. ChordPro'dan Slayt Oluştur bunları bir düzenlemenin sözleriyle değiştirir."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "Üye Portalı bir kısıtlamayı yalnızca <b>Kısıtlanan Kişi</b> alanında kişiyi seçtiğinizde uygular, bir ad yazdığınızda uygulamaz. Bir personel rolü veya check-in rolü bu kişinin çocuğun kaydını açmasına yine de izin verir, bu yüzden rollerini de kontrol edin."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "Fotoğrafın özel dosyası eksik. Bu kaydı silin ve fotoğrafı yenide
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "Bu bireyin isim etiketine ve ailenin teslim alma etiketine basılan teslim alma kodu. Check-in Ayarları'nda Güvenlik Kodlarını Yazdır etkinse ayarlanır."
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "Bu bireyin isim etiketine ve ailenin teslim alma etiketine basılan teslim alma kodu. Check-in Ayarları'nda Güvenlik Kodlarını Yazdır etkinse ayarlanır, ancak gönüllüler veya yanında çocuk olmadan check-in yapan yetişkinler için ayarlanmaz."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "Yapay zekâ açıkken Churchit, misafirlerin veya üyelerin yazdığı k
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "Bir çocukla ilgili herhangi bir kısıtlama etkin olduğu sürece, kısıtlanan kişi seçilmeyip yalnızca adı yazılmış olsa bile, Churchit o çocuk için bilgi bağlantısı göndermez ve daha önce gönderilen bağlantılar çalışmaz olur."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "Bir çocuk üzerinde herhangi bir kısıtlama etkinken <a href=\"/desk/manual%3A-ministries\">kendi kendine check-in kiosku</a> hanedeki hiç kimseyi telefon numarasıyla bulmaz. Çocuğu getiren ebeveyne Check-in İstasyonu'nu veya üye portalından bir geçiş kartını kullanmasını söyleyin."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Bu kapalıyken, hassas olarak işaretlenmiş bir misyonere yer veren bülten bölümü sessizce çıkarmak yerine kaydedilmeyi reddeder."
@@ -30384,8 +30421,8 @@ msgstr "{2} tarihinde {1} faaliyetinde {0} olarak hizmet etmeniz isteniyor."
 msgid "You are checked in. Take your name tags."
 msgstr "Check-in'iniz yapıldı. İsim etiketlerinizi alın."
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "Check-in'iniz yapıldı. İsim etiketlerinizi alın. Bugün daha önce aldığınız teslim etiketini saklayın: o hâlâ geçerli."
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "Check-in'iniz yapıldı. İsim etiketlerinizi alın. Hanenizden biri bugünün teslim etiketini zaten aldı. Etiket sizde değilse karşılama masasına sorun."
 
 msgid "You are here"
 msgstr "Buradasınız"
@@ -31682,6 +31719,9 @@ msgstr "{0} dolu."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} dolu. Kapasitesini artırın veya talebi reddedin."
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0} çocuğun hanesinde, bu yüzden Churchit bu kişiyi Kısıtlanan Kişi yaptı."
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

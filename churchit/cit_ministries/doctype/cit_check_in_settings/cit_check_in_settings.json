@@ -108,7 +108,7 @@
   },
   {
    "default": "0",
-   "description": "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them.",
+   "description": "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them.",
    "fieldname": "security_codes",
    "fieldtype": "Check",
    "label": "Print Security Codes",
@@ -210,7 +210,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-21 15:52:13.878810",
+ "modified": "2026-12-23 00:10:00.000000",
  "modified_by": "Administrator",
  "module": "Cit Ministries",
  "name": "Cit Check-In Settings",
