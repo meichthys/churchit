@@ -1,7 +1,7 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-"""Apps on other websites, such as EvangelizeIT, that members connect to this church site.
+"""Apps on other websites, such as EvangelizeIT, that ask to connect to this church site.
 
 The app's server registers its site (`register_site`) and gets a site key that only that answer gives
 out; it signs every later call with the key. A member signs in on Frappe's own Allow screen, and the app
