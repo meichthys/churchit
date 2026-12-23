@@ -82,6 +82,7 @@ CONTACT_TEXTS = (
 	"address",
 	"message",
 	"how_heard",
+	"language",
 	"consent_wording",
 )
 # What the people who look after the cards read about a withdrawal. The first notice opens the card, and the
@@ -216,10 +217,12 @@ def get_card_values(contact: dict) -> dict:
 	return {
 		"doctype": CARD,
 		"reference": contact["reference"],
+		"source_app": contact["source_app"],
 		"first_name": contact["first_name"],
 		"last_name": contact["last_name"],
 		"email": contact["email"],
 		"phone": contact["phone"],
+		"answer_language": get_language(contact["language"]),
 		"church": contact["church"],
 		"under_adult_age": contact["is_adult"] in (False, 0),
 		"how_heard": contact["how_heard"],
@@ -231,6 +234,12 @@ def get_card_values(contact: dict) -> dict:
 		"consented_at": get_site_time(contact["consented_at"]),
 		"consent_wording": contact["consent_wording"],
 	}
+
+
+def get_language(code: str | None) -> str | None:
+	"""The language as people read it, "Español (es)", or the *code* alone when Frappe does not know it."""
+	name = code and frappe.db.get_value("Language", code, "language_name")
+	return f"{name} ({code})" if name else code
 
 
 def get_reply_kinds(wants: list[str]) -> tuple[list[str], list[str]]:

@@ -141,8 +141,8 @@ RECORDS_ABOUT_THE_PERSON = (
 )
 CONNECTION_CARD = "Cit Connection Card"
 # What stays on an emptied Connection Card: the reference and the connected site answer the app that sent it, and
-# the church says who may see it.
-KEPT_ON_AN_EMPTY_CARD = ("reference", "church", "connected_site")
+# the church says who may see it. The name of the app says nothing about the person.
+KEPT_ON_AN_EMPTY_CARD = ("reference", "source_app", "church", "connected_site")
 # What stays on a follow-up that such a card started. Its title is the name of the person, who stays as well.
 KEPT_ON_AN_EMPTY_FOLLOW_UP = (
 	"person",

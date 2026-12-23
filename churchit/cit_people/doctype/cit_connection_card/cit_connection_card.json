@@ -14,6 +14,7 @@
   "column_break_name",
   "email",
   "phone",
+  "answer_language",
   "person",
   "section_break_visit",
   "visit",
@@ -37,6 +38,7 @@
   "column_break_processing",
   "processed_on",
   "card_photo",
+  "source_app",
   "reference",
   "connected_site"
  ],
@@ -83,6 +85,14 @@
    "fieldtype": "Data",
    "label": "Phone",
    "options": "Phone"
+  },
+  {
+   "description": "The language in which the person answered.",
+   "fieldname": "answer_language",
+   "fieldtype": "Data",
+   "label": "Language",
+   "no_copy": 1,
+   "read_only": 1
   },
   {
    "fieldname": "section_break_visit",
@@ -244,6 +254,14 @@
    "set_only_once": 1
   },
   {
+   "description": "The app that sent this card, such as EvangelizeIT.",
+   "fieldname": "source_app",
+   "fieldtype": "Data",
+   "label": "From App",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
    "description": "The ID of the reply in another app, such as EvangelizeIT, that sent this card.",
    "fieldname": "reference",
    "fieldtype": "Data",
@@ -265,7 +283,7 @@
  ],
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-12-22 23:46:00.000000",
+ "modified": "2026-12-23 02:41:00.693838",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Connection Card",

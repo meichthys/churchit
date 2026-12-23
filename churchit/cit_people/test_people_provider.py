@@ -161,6 +161,17 @@ class TestReceiveContact(PeopleProviderTestCase):
 		self.assertEqual(card.consent_method, "Web Form")
 		self.assertEqual(card.consent_wording, "_Test consent text, version 1")
 
+	def test_the_card_shows_the_app_and_the_language_of_the_answer(self):
+		"""The language with its name in Frappe's list. One that Frappe does not know refuses nothing."""
+		for code, language in (
+			("es", "Español (es)"),
+			("pt-BR", "Português Brasileiro (pt-BR)"),
+			("_test-lang", "_test-lang"),
+			(None, None),
+		):
+			card = self.receive(language=code)
+			self.assertEqual((card.source_app, card.answer_language), ("EvangelizeIT", language))
+
 	def test_a_reply_kind_named_like_an_interest_becomes_that_interest(self):
 		ensure("Cit Connection Card Interest", {"interest": "Please pray for me"})
 

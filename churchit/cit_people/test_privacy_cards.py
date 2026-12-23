@@ -449,7 +449,9 @@ class TestEveryTable(CardPrivacyTestCase):
 
 		people_provider.withdraw_contact(REFERENCE)
 
-		self.assertEqual(get_filled(CARD, card), {"reference", "church", "connected_site", "status"})
+		self.assertEqual(
+			get_filled(CARD, card), {"reference", "source_app", "church", "connected_site", "status"}
+		)
 		self.assertEqual(
 			get_filled(FOLLOW_UP_CARD, follow_up),
 			{

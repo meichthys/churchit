@@ -152,8 +152,8 @@ class CitConnectionCard(Document):
 		return bool(frappe.db.exists(CARD, {"source_type": self.doctype, "source_name": self.name}))
 
 	def describe_request(self, interests: list[str]) -> str | None:
-		"""The card's reason: the notice of someone under the Adult Age, every interest ticked, the guest's
-		message and a missing last name, or None.
+		"""The card's reason: the notice of someone under the Adult Age, the language of an answer in another app,
+		every interest ticked, the guest's message and a missing last name, or None.
 
 		The matcher links nobody without a last name, so the first contact asks for it.
 		"""
@@ -164,6 +164,8 @@ class CitConnectionCard(Document):
 					"This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
 				).format(frappe.db.get_single_value("Cit People Settings", "adult_age"))
 			)
+		if self.answer_language:
+			parts.append(_("Language: {0}").format(self.answer_language))
 		if interests:
 			parts.append(_("Interests: {0}").format(", ".join(interests)))
 		if self.message:

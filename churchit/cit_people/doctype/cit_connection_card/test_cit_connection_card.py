@@ -370,6 +370,18 @@ class TestConnectionCardFollowUp(ConnectionCardTestCase):
 			notices, {"ticked": noticed, "new": plain, "known": noticed, "child": noticed, "grown": plain}
 		)
 
+	def test_the_first_contact_reads_the_language_of_the_answer_after_the_notice(self):
+		card = self.processed(
+			self.make_card(under_adult_age=1, answer_language="Español (es)", message="_Test Hola")
+		)
+
+		reason = frappe.db.get_value(
+			"Cit Follow-up Card", {"workflow": self.any_card, "source_name": card.name}, "reason"
+		)
+		notice, *others = reason.splitlines()
+		self.assertTrue(notice.startswith("This person is under the adult age"))
+		self.assertEqual(others, ["Language: Español (es)", "Message: _Test Hola"])
+
 	def test_the_web_form_still_needs_a_last_name(self):
 		with self.assertRaises(frappe.ValidationError):
 			self.send(last_name="")

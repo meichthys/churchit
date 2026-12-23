@@ -3095,6 +3095,12 @@ once) gives the How, Recorded On and Notes of the Given that `record_consent` wr
 Form, at the time of processing. `last_name` is optional on the doctype but required on the web
 form. The matcher links no card without one, so the card's follow-up reason asks for it.
 
+The card also shows the app that sent it (`source_app`) and the language in which the person
+answered (`answer_language`), which the follow-up's reason names for whoever makes the first contact.
+The language is text, its name in Frappe's Language list with the code, and never a Link, because a
+language that Frappe does not know must not refuse the contact. The field is not named `language`:
+Frappe prints and emails a record in the language that a field of that name holds.
+
 `people_provider.CONTACT_RULES` holds the rules of such a contact, for an app on this site and for one
 on another website. `check_contact` refuses a contact that breaks one, with a sentence that names the
 key and never holds the value: a plain `frappe.throw` on this site, because the other app takes every
