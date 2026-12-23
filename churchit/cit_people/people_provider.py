@@ -30,6 +30,7 @@ from churchit.cit_communications import push
 from churchit.cit_communications.consent import latest_statuses
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
 	CLOCK_SKEW_MINUTES,
+	GIVEN,
 	UNSUBSCRIBE_LINK,
 	VERBAL,
 	WEB_FORM,
@@ -272,7 +273,7 @@ def get_card(reference: str, for_update: bool = False) -> frappe._dict | None:
 	"""The card of a contact. No reference finds none: the cards of the website's own form have none either."""
 	if not reference:
 		return None
-	fields = ["name", "status", "person", "church"]
+	fields = ["name", "status", "person", "church", "consented_at"]
 	return frappe.db.get_value(CARD, {"reference": reference}, fields, as_dict=True, for_update=for_update)
 
 
@@ -310,11 +311,18 @@ def withdraw_contact(reference: str) -> None:
 
 
 def withdraw_consent(card: frappe._dict) -> None:
-	"""Withdraw the yes to Church News that the card gave, on each of its channels. Other consents stay."""
+	"""Withdraw the yes to Church News that the card gave, on each of its channels. Other consents stay.
+
+	Its time finds it, because the church can change the person's address or number later.
+	"""
+	given = {"person": card.person, "purpose": CHURCH_NEWS, "status": GIVEN, "recorded_on": card.consented_at}
+	# The newest consent counts, and the clock of the other app can have dated the yes ahead.
+	recorded_on = max(now_datetime(), card.consented_at)
 	notes = _("The person withdrew the reply that made Connection Card {0}.").format(card.name)
-	for channel in frappe.get_doc(CARD, card.name).get_consent_channels(card.person):
+	# church-scope: what one card recorded, whichever church holds it
+	for channel in frappe.get_all("Cit Communication Consent", filters=given, pluck="channel"):
 		if latest_statuses([card.person], channel, CHURCH_NEWS).get(card.person) != WITHDRAWN:
-			record([card.person], channel, WITHDRAWN, CHURCH_NEWS, UNSUBSCRIBE_LINK, notes=notes)
+			record([card.person], channel, WITHDRAWN, CHURCH_NEWS, UNSUBSCRIBE_LINK, recorded_on, notes)
 
 
 def get_adult_age() -> int:

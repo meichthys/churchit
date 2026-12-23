@@ -5,7 +5,7 @@ import uuid
 from unittest.mock import call, patch
 
 import frappe
-from frappe.utils import add_days, add_to_date, convert_utc_to_system_timezone, get_datetime
+from frappe.utils import add_days, add_to_date, convert_utc_to_system_timezone, get_datetime, now_datetime
 
 from churchit.cit_communications.consent import allowed, latest_statuses
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
@@ -397,6 +397,44 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		self.withdraw(card.reference)
 
 		self.assertTrue(allowed(card.person, EMAIL, CHURCH_NEWS))
+
+	def test_withdrawing_stops_the_church_news_of_the_card_after_the_church_corrected_the_address(self):
+		card = self.process(
+			self.receive(last_name="Typo", email="_test_provider_tpyo@example.com", church_news=True)
+		)
+		person = frappe.get_doc("Cit Person", card.person)
+		person.emails[0].email_address = "_test_provider_typo@example.com"
+		person.save()
+		self.assertTrue(allowed(card.person, EMAIL, CHURCH_NEWS))
+
+		self.withdraw(card.reference)
+
+		self.assertFalse(allowed(card.person, EMAIL, CHURCH_NEWS))
+
+	def test_withdrawing_keeps_the_church_news_of_an_address_that_came_to_the_person_later(self):
+		"""The card gave no yes for it, so the one that is there comes from the person."""
+		phone, email = "+1 555 010 4496", "_test_provider_later@example.com"
+		person = make_person("_Test Friend", "Later", phones=[{"phone_number": phone}])
+		record([person.name], EMAIL, GIVEN, CHURCH_NEWS)
+		card = self.process(self.receive(last_name="Later", phone=phone, email=email, church_news=True))
+		self.assertEqual(card.person, person.name)
+		person.reload()
+		person.append("emails", {"email_address": email})
+		person.save()
+
+		self.withdraw(card.reference)
+
+		self.assertTrue(allowed(person.name, EMAIL, CHURCH_NEWS))
+		self.assertFalse(allowed(person.name, SMS, CHURCH_NEWS))
+
+	def test_withdrawing_at_once_stops_a_church_news_that_another_clock_dated_ahead(self):
+		consented_at = str(add_to_date(now_datetime(), minutes=4))
+		email = "_test_provider_ahead@example.com"
+		card = self.process(self.receive(email=email, church_news=True, consented_at=consented_at))
+
+		self.withdraw(card.reference)
+
+		self.assertFalse(allowed(card.person, EMAIL, CHURCH_NEWS))
 
 	def test_withdrawing_leaves_follow_up_that_the_card_did_not_start(self):
 		card = self.process(self.receive(last_name="Other"))
