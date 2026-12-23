@@ -21,7 +21,7 @@ from churchit.cit_ministries.doctype.cit_ministry_team_assignment.cit_ministry_t
 	send_team_email,
 )
 from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
-from churchit.cit_people.message_readers import get_protected_children
+from churchit.cit_people.message_readers import get_protected_children, get_restricted_people
 from churchit.ics import calendar_response, make_calendar, make_event
 
 # A calendar app drops an event the feed stops listing, so the feed keeps recent ones.
@@ -253,6 +253,10 @@ def get_candidates(assignment, for_update: bool = False) -> list[frappe._dict]:
 		for row in assignment.position_doc.people
 		if row.person not in asked and availability.is_available(row.person, start, end, assignment.position)
 	]
+	# An accepted request tells the person who asked where the child serves.
+	for child in get_protected_children(free):
+		if assignment.person in get_restricted_people([child]):
+			free.remove(child)
 	# church-scope: the roster of the one position the member serves on
 	names = dict(
 		frappe.get_all(
