@@ -28,7 +28,7 @@ MAX_BODY = 64 * 1024
 # The seconds that the app's clock may differ from this site's, and the seconds Redis keeps a nonce.
 CLOCK_SKEW = 300
 NONCE_SECONDS = 600
-TIME = re.compile(r"[0-9]{1,12}")
+TIME = re.compile(r"[0-9]{1,20}")
 NONCE = re.compile(r"[A-Za-z0-9_-]{16,64}")
 SIGNATURE = re.compile(r"v1=[0-9a-f]{64}")
 
@@ -76,6 +76,10 @@ class SignatureRefused(CallRefused, frappe.AuthenticationError):
 	text = N_("The signature of the call is not valid.")
 
 
+class WrongClock(CallRefused, frappe.AuthenticationError):
+	text = N_("The clock of the app's server is wrong.")
+
+
 class InvalidRedirect(CallRefused, frappe.ValidationError):
 	text = N_("The return address of the app is not valid.")
 
@@ -117,8 +121,8 @@ def refuse(error: type[CallRefused], text: str | None = None) -> None:
 def get_signed_site() -> tuple:
 	"""The Connected Site that signed this call, and the JSON object of the call's body.
 
-	The checks run in the order of the interface: the headers, the site, the signature, a nonce used once,
-	then the body. The raw Redis set raises while Redis is down, so a nonce never passes unchecked. No
+	The checks run in the order of the interface: the headers, the time, the site, the signature, a nonce used
+	once, then the body. The raw Redis set raises while Redis is down, so a nonce never passes unchecked. No
 	local holds the headers or the body until the checks pass, so a developer_mode traceback of a Redis
 	error shows neither.
 	"""
@@ -126,9 +130,14 @@ def get_signed_site() -> tuple:
 		frappe.request.headers.get(f"X-Ibt-{part}") for part in ("Site", "Time", "Nonce", "Signature")
 	)
 	if not (
-		site and is_recent(moment) and NONCE.fullmatch(nonce or "") and SIGNATURE.fullmatch(signature or "")
+		site
+		and TIME.fullmatch(moment or "")
+		and NONCE.fullmatch(nonce or "")
+		and SIGNATURE.fullmatch(signature or "")
 	):
 		refuse(SignatureRefused)
+	if abs(int(moment) - time.time()) > CLOCK_SKEW:
+		refuse(WrongClock)
 	# The database finds a name in any letter case, which would give the same call a second nonce.
 	if frappe.db.get_value(SITE, site, "name") != site:
 		refuse(UnknownSite)
@@ -149,11 +158,6 @@ def is_signed_by(site: str, moment: str, nonce: str, signature: str) -> bool:
 		key or "", moment, nonce, request.method, request.path, query, request.get_data()
 	)
 	return bool(key) and hmac.compare_digest(expected, signature)
-
-
-def is_recent(moment: str | None) -> bool:
-	"""True for whole Unix seconds within CLOCK_SKEW of now."""
-	return bool(moment and TIME.fullmatch(moment)) and abs(int(moment) - time.time()) <= CLOCK_SKEW
 
 
 def get_signature(key: str, moment: str, nonce: str, method: str, path: str, query: str, body: bytes) -> str:

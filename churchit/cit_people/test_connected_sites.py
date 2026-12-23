@@ -59,6 +59,7 @@ from churchit.cit_people.connected_site_access import (
 	SiteWaiting,
 	TooManyWaiting,
 	UnknownSite,
+	WrongClock,
 	get_signature,
 	has_ibt_scope,
 )
@@ -432,13 +433,20 @@ class TestSignature(ConnectedSitesTestCase):
 			)
 			self.assertRefused(response, SignatureRefused)
 
-	def test_a_time_more_than_five_minutes_away_is_refused(self):
+	def test_a_time_more_than_five_minutes_away_means_a_wrong_clock(self):
+		"""It has an error of its own, because a new registration does not help the app there."""
 		now = int(time.time())
-		for moment in (now - 301, now + 301):
-			self.assertRefused(
-				self.call(self.site.name, "get_connection", method="GET", moment=moment), SignatureRefused
-			)
+		for moment in (now - 301, now + 301, 0, now * 1000):
+			response = self.call(self.site.name, "get_connection", method="GET", moment=moment)
+			self.assertRefused(response, WrongClock)
+			self.assertEqual(get_messages(response), ["The clock of the app's server is wrong."])
 		self.get_message(self.call(self.site.name, "get_connection", method="GET", moment=now - 290))
+
+	def test_a_time_that_is_not_in_whole_seconds_is_refused(self):
+		now = int(time.time())
+		for moment in ("now", f"-{now}", f"{now}.5", "\u0661\u0667", "9" * 5000):
+			response = self.call(self.site.name, "get_connection", method="GET", moment=moment)
+			self.assertRefused(response, SignatureRefused)
 
 	def test_a_wrong_key_an_unknown_site_and_an_added_query_are_refused(self):
 		self.assertRefused(
