@@ -20,6 +20,8 @@
   "enable_operations",
   "column_break_features_2",
   "enable_finances",
+  "enable_payroll",
+  "payroll_access",
   "enable_website",
   "enable_setup",
   "section_website_pages",
@@ -37,7 +39,7 @@
   {
    "fieldname": "features_intro",
    "fieldtype": "HTML",
-   "options": "<p class=\"text-muted small\">Unchecking a module hides its workspaces and its entry in the dock for everyone, and takes its website pages off the website. Nothing is deleted and no permissions change, so records stay reachable in the desk by direct link for anyone who already has access. Re-check the box to bring the module back exactly as it was. Under Website Pages you can also take one page off the website. The Multi-Church switch below is different: it changes what every user can see, so read its warning before you turn it on.</p>"
+   "options": "<p class=\"text-muted small\">Unchecking a module hides its workspaces and its entry in the dock for everyone, and takes its website pages off the website. Nothing is deleted and no permissions change, so records stay reachable in the desk by direct link for anyone who already has access. Re-check the box to bring the module back exactly as it was. Payroll is different: turning it on gives people access to pay, so Churchit shows you who before it starts. Under Website Pages you can also take one page off the website. The Multi-Church switch below is different: it changes what every user can see, so read its warning before you turn it on.</p>"
   },
   {
    "fieldname": "section_modules",
@@ -199,12 +201,24 @@
    "hidden": 1,
    "label": "Managed Records",
    "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "Pay for pastors and staff, pay slips, and the money you still owe.",
+   "fieldname": "enable_payroll",
+   "fieldtype": "Check",
+   "label": "Payroll"
+  },
+  {
+   "depends_on": "enable_payroll",
+   "fieldname": "payroll_access",
+   "fieldtype": "HTML"
   }
  ],
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-21 15:52:13.878810",
+ "modified": "2026-12-22 23:13:57.000000",
  "modified_by": "Administrator",
  "module": "Cit Setup",
  "name": "Cit Features",

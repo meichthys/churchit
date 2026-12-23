@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "autoname": "TAX-.####",
+ "creation": "2026-12-22 17:54:04.457256",
+ "description": "One country's tax rates between two dates. Every church on the site shares them.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-church-payroll",
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "country",
+  "is_shipped",
+  "column_break_1",
+  "from_date",
+  "to_date",
+  "revision",
+  "section_break_1",
+  "source",
+  "rates"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1,
+   "width": "220px"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Country",
+   "options": "Country",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_shipped",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Comes with Churchit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "From Date",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "To Date",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "description": "If two tables cover a payday, the highest revision counts.",
+   "fieldname": "revision",
+   "fieldtype": "Int",
+   "label": "Revision",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "Where the rates were published.",
+   "fieldname": "source",
+   "fieldtype": "Small Text",
+   "label": "Source"
+  },
+  {
+   "fieldname": "rates",
+   "fieldtype": "JSON",
+   "label": "Rates",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-22 23:15:53.000000",
+ "modified_by": "Administrator",
+ "module": "Cit Payroll",
+ "name": "Cit Tax Table",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Church Payroll",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Church Payroll Editor",
+   "select": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "from_date",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "title"
+}

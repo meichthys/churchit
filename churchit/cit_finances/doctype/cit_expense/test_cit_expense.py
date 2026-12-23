@@ -9,6 +9,7 @@ from frappe.utils import add_days, getdate, now, today
 from churchit.cit_finances.doctype.cit_alms_request.cit_alms_request import create_expense
 from churchit.cit_finances.doctype.cit_fund.cit_fund import add_transaction, format_amount
 from churchit.tests.helpers import RollbackEachTest, make_person
+from churchit.tests.payroll_helpers import WAGES, get_balance, make_employer, make_worker, pay
 
 
 def _ensure(doctype, filters, values):
@@ -235,3 +236,48 @@ class TestAlmsExpenseCancel(RollbackEachTest):
 		self.assertEqual(self.request(), (amended.name, "Distributed"))
 		with self.assertRaises(ValidationError):
 			create_expense(self.alms.name)
+
+
+class TestPayrollExpense(RollbackEachTest):
+	"""An expense that a pay run made follows the run, so one payday leaves the fund once."""
+
+	@classmethod
+	def setUpClass(cls):
+		super().setUpClass()
+		cls.employer = make_employer("_Test Payroll Expense Church")
+		cls.pay_run = pay(make_worker(cls.employer, "_Test Anna", WAGES), "2026-01-30")
+
+	def get_expense(self):
+		return frappe.get_doc("Cit Expense", {"pay_run": self.pay_run.name})
+
+	def test_nobody_is_asked_to_approve_it(self):
+		"""The pay run has already submitted it."""
+		condition = frappe.db.get_value("Notification", "Expense Pending Approval", "condition")
+
+		self.assertFalse(frappe.safe_eval(condition, None, {"doc": self.get_expense()}))
+		self.assertTrue(frappe.safe_eval(condition, None, {"doc": frappe.new_doc("Cit Expense")}))
+
+	def test_it_is_canceled_only_with_its_pay_run(self):
+		with self.assertRaisesRegex(ValidationError, "Cancel the pay run to put its money back"):
+			self.get_expense().cancel()
+		self.assertEqual(get_balance(self.employer), -1000)
+
+	def test_nobody_copies_or_amends_it(self):
+		"""Not even once the run is canceled."""
+		with self.assertRaisesRegex(ValidationError, "Amend the pay run instead"):
+			frappe.copy_doc(self.get_expense()).insert()
+
+		self.pay_run.cancel()
+		canceled = self.get_expense()
+		amended = frappe.copy_doc(canceled)
+		amended.update({"docstatus": 0, "amended_from": canceled.name, "pay_run": None})
+		with self.assertRaisesRegex(ValidationError, "Amend the pay run instead"):
+			amended.insert()
+		self.assertEqual(get_balance(self.employer), 0)
+
+	def test_paid_on_and_the_payment_reference_can_still_be_filled_in(self):
+		expense = self.get_expense()
+		expense.update({"paid_on": "2026-01-30", "payment_reference": "Check 1042"})
+		expense.save()
+
+		self.assertEqual(self.get_expense().payment_reference, "Check 1042")

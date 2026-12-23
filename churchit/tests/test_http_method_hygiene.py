@@ -4,6 +4,8 @@
 """Whitelisted functions and Document methods that change data refuse GET, and none takes every verb."""
 
 import ast
+import glob
+import json
 import os
 
 from frappe.tests.utils import FrappeTestCase
@@ -129,6 +131,7 @@ CORE_SCRIPT_POSTS = {
 }
 for _card in (
 	"cit_missions.number_card.missionaries.missionaries.get_value",
+	"cit_payroll.due_items.get_money_owed",
 	"cit_people.number_card.anniversaries_this_week.anniversaries_this_week.get_count",
 	"cit_people.number_card.birthdays_this_week.birthdays_this_week.get_count",
 	"cit_people.number_card.first_time_visitors.first_time_visitors.get_count",
@@ -273,6 +276,17 @@ class TestWhitelistedFunctionsTakeTheVerbsTheyNeed(FrappeTestCase):
 			"CORE_SCRIPT_POSTS when a script of Frappe's own posts, to CONFIRM_PAGE_POSTS when a signed "
 			"link shows a confirm button, or to LONG_LIST_POSTS when the caller sends a list too long for "
 			"a URL: " + ", ".join(unexplained)
+		)
+
+	def test_the_method_of_a_number_card_takes_post(self):
+		refusing = []
+		for path in sorted(glob.glob(os.path.join(APP_DIR, "*", "number_card", "*", "*.json"))):
+			with open(path) as card:
+				method = json.load(card).get("method") or ""
+			if method.startswith("churchit.") and "POST" not in self.verbs.get(method, set()):
+				refusing.append(method)
+		self.assertEqual(
+			refusing, [], f"{NUMBER_CARD}, so a card whose method refuses POST shows Not permitted"
 		)
 
 	def test_every_listed_verb_exception_still_applies(self):

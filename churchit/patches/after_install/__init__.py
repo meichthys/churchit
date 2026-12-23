@@ -360,7 +360,7 @@ def _create_event_attendance_types():
 
 def _create_position_types():
 	"""The common positions. The pastor, the elders and the deacons open Discipline Cases (`STARTER_PROFILES`)."""
-	for position in ("Pastor", "Elder", "Deacon", "Secretary", "Treasurer"):
+	for position in ("Pastor", "Elder", "Deacon", "Secretary", "Treasurer", "Trustee"):
 		if frappe.db.exists("Cit Position Type", position):
 			continue
 		doc = frappe.new_doc("Cit Position Type", position=position)

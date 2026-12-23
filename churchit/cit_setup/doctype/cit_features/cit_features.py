@@ -13,10 +13,13 @@ from frappe.website.utils import clear_website_cache
 
 from churchit.church_scope import root_church
 from churchit.cit_foundations import church_access
+from churchit.cit_people.position_profiles import SYSTEM_MANAGER, sync_switched_profiles
 from churchit.cit_setup import multi_church
 from churchit.cit_setup.doctype.cit_features.user_dock import (
+	add_shipped_entry,
 	get_sidebars_of_modules,
 	set_dock_flags,
+	sync_every_user,
 	sync_user_dock,
 )
 from churchit.cit_website.pages import sync_page_switches
@@ -33,6 +36,7 @@ MODULE_FIELDS = {
 	"enable_missions": ("Cit Missions",),
 	"enable_operations": ("Cit Operations",),
 	"enable_finances": ("Cit Finances",),
+	"enable_payroll": ("Cit Payroll", "Cit Payroll US"),
 	"enable_website": ("Cit Website",),
 	"enable_setup": ("Cit Summary", "Cit Help"),
 }
@@ -53,16 +57,29 @@ class CitFeatures(Document):
 			frappe.throw(_("Create the Church record before enabling Multi-Church."))
 		if self.multi_church_changed_to(False) and frappe.db.count("Cit Church") > 1:
 			frappe.throw(_("Multi-Church cannot be turned off while branch churches exist."))
+		self.refuse_payroll_switch_by_others()
 
 	def on_update(self):
 		self.apply()
 		if self.multi_church_changed_to(True):
 			self.start_multi_church()
+		if self.is_switched("enable_payroll"):
+			self.clear_cache()  # the positions read the new value from the cache
+			sync_switched_profiles("enable_payroll")
+			sync_every_user()
+
+	def is_switched(self, fieldname):
+		"""True when this save ticks or unticks the box *fieldname*."""
+		before = self.get_doc_before_save()
+		return bool(cint(self.get(fieldname))) != bool(cint(before and before.get(fieldname)))
 
 	def multi_church_changed_to(self, enabled):
-		before = self.get_doc_before_save()
-		was_enabled = bool(cint(before and before.enable_multi_church))
-		return bool(cint(self.enable_multi_church)) == enabled and was_enabled != enabled
+		return self.is_switched("enable_multi_church") and bool(cint(self.enable_multi_church)) == enabled
+
+	def refuse_payroll_switch_by_others(self):
+		"""Turning payroll on gives people access to pay, and only a System Manager gives roles."""
+		if self.is_switched("enable_payroll") and SYSTEM_MANAGER not in frappe.get_roles():
+			frappe.throw(_("Only a System Manager can turn payroll on or off."), frappe.PermissionError)
 
 	def apply(self):
 		"""Hide the desk surfaces of every disabled module, restore the enabled ones.
@@ -170,7 +187,7 @@ class CitFeatures(Document):
 		named = {row.link_to for row in dock.items if row.link_type == "Sidebar"}
 		missing = [entry for entry in get_app_dock("churchit") if entry["link_to"] not in named]
 		for entry in missing:
-			dock.append("items", {"link_type": entry["link_type"], "link_to": entry["link_to"]})
+			add_shipped_entry(dock, entry["link_to"])
 
 		return set_dock_flags(dock, should_hide, reveal, save=bool(missing) or dock.is_new())
 

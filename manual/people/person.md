@@ -142,6 +142,8 @@ Add the person's roles, such as Elder or Sunday School Teacher, in the **Positio
 
 - A position type can give **Role Profiles** to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see [Church Discipline](church-discipline.md#give-the-leaders-access)). Only a System Manager can set the Role Profiles, or give such a position to a person who has a login.
 
+- While payroll is on, the Treasurer, Pastor, Elder, Deacon, Secretary and Trustee types also give access to pay (see [Who can see pay](../payroll/who-can-see-pay.md)).
+
 - The **Positions Ending** report (in the Dates folder) shows the positions that end in the next 60 days.
 
 ## Photo and the directory

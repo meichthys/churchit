@@ -1,0 +1,164 @@
+{
+ "actions": [],
+ "autoname": "DUE-.#####",
+ "creation": "2026-12-22 17:54:04.457256",
+ "description": "One payment to make or one form to file for payroll. Record the payment to mark it as done.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-church-payroll",
+ "engine": "InnoDB",
+ "field_order": [
+  "item_type",
+  "title",
+  "employer",
+  "church",
+  "column_break_1",
+  "amount",
+  "pay_run",
+  "due_date",
+  "section_break_1",
+  "done_on",
+  "column_break_2",
+  "confirmation_number",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "default": "Payment",
+   "fieldname": "item_type",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Type",
+   "options": "Payment\nForm",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Owed To or Form",
+   "read_only": 1,
+   "reqd": 1,
+   "width": "220px"
+  },
+  {
+   "fieldname": "employer",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Employer",
+   "options": "Cit Payroll Employer",
+   "read_only": 1,
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "depends_on": "eval:!(frappe.boot.churchit && frappe.boot.churchit.single_church)",
+   "fetch_from": "employer.church",
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "in_standard_filter": 0,
+   "label": "Church",
+   "options": "Cit Church",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "bold": 1,
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pay_run",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Pay Run",
+   "options": "Cit Pay Run",
+   "read_only": 1,
+   "search_index": 1,
+   "width": "240px"
+  },
+  {
+   "description": "In the letter or on the website of whoever gets it.",
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Due Date",
+   "search_index": 1
+  },
+  {
+   "depends_on": "eval:doc.docstatus !== 0",
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "done_on",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Paid or Filed On",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "From the website where you paid, or the check number.",
+   "fieldname": "confirmation_number",
+   "fieldtype": "Data",
+   "label": "Confirmation Number",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Cit Payroll Due Item",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 0,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-22 19:47:33.329184",
+ "modified_by": "Administrator",
+ "module": "Cit Payroll",
+ "name": "Cit Payroll Due Item",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Church Payroll",
+   "select": 1
+  },
+  {
+   "cancel": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Payroll Editor",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "due_date",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "title"
+}

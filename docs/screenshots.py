@@ -7,8 +7,9 @@
 Each Shot is one feature on that page, and build_docs.py renders the page from
 SHOTS. Each ManualShot is one picture in manual/, cropped to the part of the page
 that the text talks about. Run it against a site that holds only the sample data,
-with Bible translations ticked in the setup wizard and one draft Church Email
-(EML-0001, which the sample data leaves out), from the app root:
+with Bible translations ticked in the setup wizard, Payroll ticked in Churchit
+Features and one draft Church Email (EML-0001, which the sample data leaves out),
+from the app root:
 
     uvx --from playwright==1.63.0 playwright install chromium     # once
     uv run docs/screenshots.py                                    # every shot and picture
@@ -35,6 +36,7 @@ import os
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date, timedelta
+from functools import partial
 from urllib.parse import unquote
 
 DOCS = os.path.dirname(os.path.abspath(__file__))
@@ -45,11 +47,14 @@ MANUAL_PICTURES = os.path.join(APP_ROOT, "churchit", "public", "manual")
 SCREEN_FILES = (".json", ".js", ".html", ".css")
 DEFAULT_URL = "http://churchit.localhost:8000"
 
-# Sample data logins. The manager's password is the email address. The member is the plain portal login
-# that the README publishes, because the sample pastor Aquila Pontus also has the desk.
+# Sample data logins. The manager's and the treasurer's password is the email address. The member is the plain
+# portal login that the README publishes, because the sample pastor Aquila Pontus also has the desk. The
+# administrator has the password of a new development site.
 MANAGER = "sarah.hebron@example.com"
+TREASURER = "abraham.hebron@example.com"
 MEMBER = "demo@demo.com"
-PASSWORDS = {MANAGER: MANAGER, MEMBER: "Matthew10:8b"}
+ADMINISTRATOR = "Administrator"
+PASSWORDS = {MANAGER: MANAGER, TREASURER: TREASURER, MEMBER: "Matthew10:8b", ADMINISTRATOR: "admin"}
 
 DEVICES = {
 	"desktop": {"viewport": {"width": 1280, "height": 800}, "device_scale_factor": 2},
@@ -178,6 +183,17 @@ def search_room_bookings(page):
 def open_shortcuts(page):
 	page.keyboard.press("Shift+?")
 	page.wait_for_timeout(800)
+
+
+def open_who_can_see_pay(page):
+	page.get_by_role("button", name="Who Can See Pay").click()
+	page.locator(".modal.show .access-summary").wait_for()
+
+
+def open_pay_run(page, status):
+	"""Open the newest pay run of the list that has this *status*."""
+	page.locator(".list-row", has_text=status).locator(".list-subject a").first.click()
+	page.locator(".payroll-money").wait_for()
 
 
 def hide_directory_cover(page):
@@ -366,6 +382,36 @@ MANUAL_SHOTS = [
 	ManualShot("operations/meeting-minutes", "/desk/cit-meeting-minutes/MM-0001", FORM_TOP),
 	ManualShot("operations/locations", "/desk/cit-location/view/tree", PAGE, height=480),
 	ManualShot("website/website", "/desk/web-page", LIST, height=480),
+	ManualShot(
+		"payroll/who-can-see-pay",
+		"/desk/cit-features",
+		(DIALOG,),
+		open_who_can_see_pay,
+		user=ADMINISTRATOR,
+		frame=DIALOG,
+	),
+	ManualShot("payroll/workers", "/desk/cit-payroll-worker/WKR-0001", FORM_TWO_SECTIONS, user=TREASURER),
+	ManualShot(
+		"payroll/pay-runs",
+		"/desk/cit-pay-run",
+		(".page-head", ".form-message", ".form-section:visible"),
+		partial(open_pay_run, status="Pending"),
+		user=TREASURER,
+	),
+	ManualShot(
+		"payroll/payments-and-forms",
+		"/desk/cit-pay-run",
+		(".page-head", ".form-message", "[data-fieldname=todo_section]"),
+		partial(open_pay_run, status="Submitted"),
+		user=TREASURER,
+	),
+	ManualShot(
+		"payroll/payroll-register",
+		"/desk/query-report/Payroll Register",
+		(".page-form", ".report-wrapper"),
+		user=TREASURER,
+		height=480,
+	),
 	ManualShot("help/search", "/desk/people", (DIALOG,), search_room_bookings, frame=DIALOG),
 	ManualShot("help/keyboard-shortcuts", "/desk/people", (DIALOG,), open_shortcuts, frame=DIALOG),
 ]

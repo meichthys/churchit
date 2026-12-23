@@ -1,9 +1,10 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-"""Records that only their own role may see, not even a System Manager on the normal screens: church discipline.
+"""Records that only their own role may see, not even a System Manager on the normal screens: church discipline
+and payroll.
 
-Each has permission rows only for its own role. This module closes the ways around those rows that Frappe
+Each has permission rows only for its own roles. This module closes the ways around those rows that Frappe
 leaves open: the role itself, which Frappe gives to the setup wizard's first user, a mention, which Frappe
 emails without a permission check, the mail about a mention or an assignment, which stays in Email Queue, an
 Auto Email Report, which runs as the user that its form names, or as Administrator in the scheduler, a report
@@ -24,9 +25,21 @@ from frappe.utils import comma_and, get_fullname
 from churchit.annotations import get_subject_condition
 from churchit.cit_people.merge import drop_deleted_document
 
-ROLES = ("Church Discipline",)
+ROLES = ("Church Discipline", "Church Payroll", "Church Payroll Editor")
 # The records and their rows.
-DOCTYPES = frozenset({"Cit Discipline Case", "Cit Discipline Step"})
+DOCTYPES = frozenset(
+	{
+		"Cit Discipline Case",
+		"Cit Discipline Step",
+		"Cit Pay Run",
+		"Cit Pay Slip",
+		"Cit Pay Slip Line",
+		"Cit Payroll Due Item",
+		"Cit Payroll Employer",
+		"Cit Payroll Worker",
+		"Cit Regular Pay",
+	}
+)
 # What Frappe keeps beside a record, and its field with the doctype of that record. A Comment and a File open only
 # for who may read their record; the others are open to every System Manager or to every desk user.
 SUBJECT_FIELDS = {
@@ -47,7 +60,7 @@ NAME_FIELDS = {"File": "attached_to_name", "ToDo": "reference_name"}
 def setup_wizard_complete(args: dict | None) -> None:
 	"""Take the confidential roles from the wizard's first user, to whom Frappe gives every role.
 
-	The leaders get them from their role profiles, as any other user does.
+	The leaders and the treasurer get them from their role profiles, as any other user does.
 	"""
 	email = (args or {}).get("email")
 	if email and frappe.db.exists("User", email):

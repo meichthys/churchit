@@ -8,7 +8,8 @@ New sites give Pastor, Elder and Deacon the Church Discipline profile (`STARTER_
 syncs its login (`sync_role_profiles`). The daily job and each migrate sync every holder, for positions
 that start or end by date (`sync_all_role_profiles`). A change to the Role Profiles of a Position Type
 syncs its holders (`sync_holders`). A profile that no position of the person gives stays as it is, so a
-System Manager can still give one by hand.
+System Manager can still give one by hand. The payroll profiles wait for the Payroll box in Churchit Features
+(`SWITCHED_PROFILES`): while it is off, no position gives them.
 
 Only a System Manager changes a User's roles, so only a System Manager may start such a position for a
 person with a login (`refuse_giving_a_role_profile`), or give a login to a person who holds one: a link,
@@ -22,19 +23,26 @@ from frappe.model.document import Document
 from frappe.query_builder.functions import Coalesce
 from frappe.utils import comma_and, getdate, today
 
+from churchit.church_scope import is_feature_enabled
+
 SYSTEM_MANAGER = "System Manager"
 DISCIPLINE = "Church Discipline"
 # The Role Profile of each starter Position Type: the pastor, the elders and the deacons open Discipline Cases.
 STARTER_PROFILES = {"Pastor": DISCIPLINE, "Elder": DISCIPLINE, "Deacon": DISCIPLINE}
+# A role profile that positions give only while its area is on -> the Churchit Features box of the area.
+SWITCHED_PROFILES = {"Church Payroll": "enable_payroll", "Church Payroll Editor": "enable_payroll"}
 
 
 def get_position_profiles(position_types: set[str]) -> dict[str, set[str]]:
-	"""{position type: role profiles} of the *position_types* that give any."""
+	"""{position type: role profiles} of the *position_types* that give any, without those of an area that
+	is off."""
 	if not position_types:
 		return {}
 	profiles = {}
 	for row in get_profile_rows({"parent": ("in", list(position_types))}):
-		profiles.setdefault(row.parent, set()).add(row.role_profile)
+		feature = SWITCHED_PROFILES.get(row.role_profile)
+		if not feature or is_feature_enabled(feature):
+			profiles.setdefault(row.parent, set()).add(row.role_profile)
 	return profiles
 
 
@@ -173,6 +181,17 @@ def sync_holders(position_type: str, also_take: set[str]) -> None:
 	)
 	for name in people:
 		sync_role_profiles(frappe.get_doc("Cit Person", name), also_take=frozenset(also_take))
+
+
+def sync_switched_profiles(feature: str) -> None:
+	"""Churchit Features on_update: after the box *feature* changed, give the holders the profiles that wait for
+	it, or take the ones that their positions gave."""
+	switched = [profile for profile, field in SWITCHED_PROFILES.items() if field == feature]
+	by_type = {}
+	for row in get_profile_rows({"role_profile": ("in", switched)}):
+		by_type.setdefault(row.parent, set()).add(row.role_profile)
+	for position_type, profiles in by_type.items():
+		sync_holders(position_type, profiles)
 
 
 def sync_all_role_profiles() -> None:

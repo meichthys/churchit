@@ -1,0 +1,179 @@
+.payroll-table-box {
+	overflow-x: auto;
+	border: 1px solid var(--border-color);
+	border-radius: var(--border-radius-md);
+}
+
+.payroll-table {
+	width: 100%;
+	font-variant-numeric: tabular-nums;
+}
+
+.payroll-table th,
+.payroll-table td {
+	padding: 8px 10px;
+	border-bottom: 1px solid var(--border-color);
+	font-weight: var(--weight-regular);
+	vertical-align: top;
+}
+
+.payroll-table td.text-right {
+	white-space: nowrap;
+}
+
+.payroll-table thead th {
+	background: var(--subtle-fg);
+	color: var(--text-muted);
+}
+
+.payroll-table tbody th {
+	color: var(--heading-color);
+	font-weight: var(--weight-medium);
+}
+
+.payroll-table tfoot > tr > * {
+	color: var(--heading-color);
+	font-weight: var(--weight-semibold);
+}
+
+.payroll-table tfoot > tr > *,
+.payroll-table:not(:has(tfoot tr)) tbody tr:last-child > * {
+	border-bottom: 0;
+}
+
+.payroll-table small,
+.payroll-figures small {
+	display: block;
+	color: var(--text-muted);
+	font-weight: var(--weight-regular);
+}
+
+.payroll-workers {
+	min-width: 640px;
+}
+
+.payroll-todo .es-button {
+	margin: 0 4px 4px 0;
+}
+
+.payroll-link {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	text-align: start;
+	text-decoration: underline;
+	text-decoration-color: var(--gray-500);
+	text-underline-offset: 3px;
+}
+
+[data-fieldname="todo_section"] > .section-body,
+[data-fieldname="workers_section"] > .section-body {
+	padding-top: 0;
+}
+
+.frappe-control > .payroll-table-box,
+.payroll-money {
+	margin-bottom: var(--margin-md);
+}
+
+.payroll-others {
+	margin-bottom: var(--margin-md);
+}
+
+.payroll-note {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 10px;
+	align-items: center;
+}
+
+.payroll-note > span {
+	flex: 1 1 260px;
+}
+
+.payroll-money {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+	gap: 20px 30px;
+}
+
+.payroll-money > div:only-child {
+	max-width: 440px;
+}
+
+.payroll-money h4 {
+	margin: 0 0 8px;
+	font-size: var(--text-md);
+	font-weight: var(--weight-medium);
+}
+
+.payroll-money .payroll-table-box + p {
+	margin-top: 10px;
+}
+
+.payroll-figures {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 12px 18px;
+	margin-top: var(--margin-md);
+	padding: 12px 15px;
+	border-radius: var(--border-radius-md);
+	background: var(--subtle-fg);
+	font-variant-numeric: tabular-nums;
+}
+
+.payroll-slip .form-section,
+.payroll-slip .form-section > .section-body:first-child {
+	margin-top: 0;
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+.payroll-slip .grid-field > .control-label {
+	display: none;
+}
+
+/* Frappe centers the last column of a grid, where it usually has the pencil. */
+.payroll-slip .grid-row > .row .col:last-child {
+	justify-content: flex-start;
+}
+
+.payroll-phone {
+	display: none;
+}
+
+/* On a phone each thing to do is a card, so its buttons need no sideways scrolling. */
+@media (max-width: 767px) {
+	.payroll-todo thead,
+	.payroll-wide {
+		display: none;
+	}
+
+	.payroll-phone {
+		display: inline;
+	}
+
+	.payroll-todo tr {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 6px 14px;
+		padding: 10px;
+		border-bottom: 1px solid var(--border-color);
+	}
+
+	.payroll-todo tr:last-child {
+		border-bottom: 0;
+	}
+
+	.payroll-todo tr > * {
+		padding: 0;
+		border: 0;
+	}
+
+	.payroll-todo tr > :first-child,
+	.payroll-todo tr > :last-child {
+		flex-basis: 100%;
+	}
+}

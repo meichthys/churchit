@@ -101,7 +101,7 @@
    "link_fieldname": "type"
   }
  ],
- "modified": "2026-12-11 15:28:05.546984",
+ "modified": "2026-12-22 17:54:49.581460",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Expense Type",
@@ -151,6 +151,14 @@
    "read": 1,
    "report": 1,
    "role": "Church Pastoral Care",
+   "select": 1
+  },
+  {
+   "role": "Church Payroll",
+   "select": 1
+  },
+  {
+   "role": "Church Payroll Editor",
    "select": 1
   }
  ],

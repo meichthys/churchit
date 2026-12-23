@@ -35,6 +35,20 @@ class TestSetChurchBrand(RollbackEachTest):
 		self.assertTrue(frappe.db.get_default("disable_standard_email_footer"))
 
 
+class TestNewModule(FrappeTestCase):
+	def test_a_migrate_finds_a_module_that_is_new_in_the_update(self):
+		"""Frappe starts a migrate with the list that it kept from before the update."""
+		self.addCleanup(frappe.setup_module_map)
+		frappe.local.app_modules = {**frappe.local.app_modules, "churchit": ["cit_people"]}
+		frappe.clear_cache()
+
+		for hook in frappe.get_hooks("before_migrate", app_name="churchit"):
+			frappe.get_attr(hook)()
+
+		self.assertIn("cit_payroll", frappe.local.app_modules["churchit"])
+		self.assertEqual(frappe.local.module_app["cit_payroll"], "churchit")
+
+
 class TestErpnextLetterHead(RollbackEachTest):
 	"""ERPNext makes its company letterhead the site default; a church site keeps the church's."""
 

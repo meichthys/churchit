@@ -101,6 +101,12 @@ SENSITIVE_DOCTYPES = (
 	"Cit Giving Import",
 	"Cit Group File",
 	"Cit Missionary",
+	# Pay. A worker has no link to a Person, so the rule below does not find these.
+	"Cit Pay Run",
+	"Cit Pay Slip",
+	"Cit Payroll Due Item",
+	"Cit Payroll Employer",
+	"Cit Payroll Worker",
 	"Cit People Import",
 	"Cit Planning Center Import",
 	"Cit Rock RMS Import",

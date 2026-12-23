@@ -186,6 +186,13 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 - Import giving history from another system, a spreadsheet or a payment processor's export into draft collections
 - GL export: map funds, payment types, expense types and the church to accounts, and export a balanced GL Journal as CSV
 
+### Church Payroll
+- Pay runs for pastors and staff in any country: type the amounts from a payroll company or an accountant, and Churchit adds them up and prints the pay slips
+- One submit takes the whole cost out of the funds, with no names in the expenses, and lists what the church still has to send to a tax office or a pension fund
+- Pay that stays the same comes back on every payday, and a raise can be typed ahead
+- Opening runs for a start in the middle of a year, Correction runs for an earlier period, and a Payroll Register for each payday, month, quarter or year that downloads as a spreadsheet
+- Off until a System Manager turns it on and picks the positions that give access to pay. Church Managers have no access to it
+
 ### Missions
 - Missionary profiles with contact info, location, and support details
 - Missionary agency tracking
@@ -311,7 +318,7 @@ On a live site, use Frappe 16.55 or later. Before that release, a login with a U
 
 The member portal at /portal is an app that the build makes (it needs Node and Yarn, as every Frappe app with a front end does). `get-app`, `update` and Frappe Cloud build it for you. If you pull Churchit by hand, run `bench build --app churchit` afterwards: until it runs, /portal and the old member page addresses, which open /portal, answer "Page not found".
 
-Frappe makes PDFs with wkhtmltopdf. On a server without it, the bulletin PDF uses Frappe's Chrome engine instead, which downloads Chromium into the bench the first time. To use a Chromium that is already installed, set `chromium_path` in `common_site_config.json`.
+Frappe makes PDFs with wkhtmltopdf. On a server without it, the PDFs of a bulletin and of a Pay Run's pay slips use Frappe's Chrome engine instead, which downloads Chromium into the bench the first time. To use a Chromium that is already installed, set `chromium_path` in `common_site_config.json`.
 
 Churchit cannot share a site with an app that ships a doctype, report or other standard record of the same name. Installing Churchit on such a site, or installing such an app on a Churchit site, stops with an error that names the shared records.
 

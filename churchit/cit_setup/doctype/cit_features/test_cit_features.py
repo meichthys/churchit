@@ -91,7 +91,8 @@ class TestChurchFeatures(RollbackEachTest):
 
 	def test_a_users_own_dock_follows_the_modules(self):
 		"""A user's own arrangement is laid over the site's and would otherwise keep the module."""
-		user = ensure_user("_test_dock_user@example.com", "Dock", roles=("Church Manager",))
+		roles = ("Church Manager", "Workspace Manager")  # sees every entry, so gets no arrangement by itself
+		user = ensure_user("_test_dock_user@example.com", "Dock", roles=roles)
 		frappe.get_doc(
 			{
 				"doctype": "Dock",
@@ -145,6 +146,7 @@ class TestChurchFeatures(RollbackEachTest):
 		features = frappe.get_single("Cit Features")
 		self.assertEqual(features.enable_missions, 1)
 		self.assertEqual(features.enable_multi_church, 0)
+		self.assertEqual(features.enable_payroll, 0)
 		self.assertEqual(frappe.db.get_value("Workspace", "Missions", "is_hidden"), 0)
 		self.assertEqual(dock_flags().get("Missions", 0), 0)
 

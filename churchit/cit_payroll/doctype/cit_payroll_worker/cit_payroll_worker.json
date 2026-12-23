@@ -1,0 +1,187 @@
+{
+ "actions": [],
+ "autoname": "WKR-.####",
+ "creation": "2026-12-22 17:54:04.457256",
+ "description": "A person whom the church pays. The name and address are the ones on the tax papers, so this record has no link to People.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-church-payroll",
+ "engine": "InnoDB",
+ "field_order": [
+  "legal_name",
+  "employer",
+  "church",
+  "tax_id_ending",
+  "column_break_1",
+  "pay_frequency",
+  "start_date",
+  "end_date",
+  "section_break_1",
+  "regular_pay",
+  "section_break_2",
+  "address_line_1",
+  "address_line_2",
+  "city",
+  "column_break_2",
+  "state",
+  "postal_code",
+  "country"
+ ],
+ "fields": [
+  {
+   "description": "As on the worker's tax papers.",
+   "fieldname": "legal_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Full Legal Name",
+   "reqd": 1,
+   "width": "220px"
+  },
+  {
+   "fieldname": "employer",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Employer",
+   "options": "Cit Payroll Employer",
+   "reqd": 1,
+   "search_index": 1,
+   "set_only_once": 1
+  },
+  {
+   "depends_on": "eval:!(frappe.boot.churchit && frappe.boot.churchit.single_church)",
+   "fetch_from": "employer.church",
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "in_standard_filter": 0,
+   "label": "Church",
+   "options": "Cit Church",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "description": "The last four digits only.",
+   "fieldname": "tax_id_ending",
+   "fieldtype": "Data",
+   "label": "Tax ID Ending"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pay_frequency",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "How Often Paid",
+   "options": "Monthly\nTwice a Month\nEvery Other Week\nWeekly",
+   "reqd": 1
+  },
+  {
+   "description": "The first day of work, or the first day back.",
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Start Date",
+   "reqd": 1
+  },
+  {
+   "description": "The last day of work. Blank while they work here.",
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "End Date"
+  },
+  {
+   "description": "What stays the same on every payday. A newer row takes over from its date on. Gray rows don't count today.",
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Regular Pay"
+  },
+  {
+   "fieldname": "regular_pay",
+   "fieldtype": "Table",
+   "label": "Regular Pay",
+   "no_copy": 1,
+   "options": "Cit Regular Pay"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "address_line_1",
+   "fieldtype": "Data",
+   "label": "Address Line 1"
+  },
+  {
+   "fieldname": "address_line_2",
+   "fieldtype": "Data",
+   "label": "Address Line 2"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "label": "State or Province"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "label": "Country",
+   "options": "Country"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 0,
+ "links": [
+  {
+   "link_doctype": "Cit Pay Slip",
+   "link_fieldname": "worker"
+  }
+ ],
+ "modified": "2026-12-23 09:02:44.896579",
+ "modified_by": "Administrator",
+ "module": "Cit Payroll",
+ "name": "Cit Payroll Worker",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Church Payroll",
+   "select": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Church Payroll Editor",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "legal_name",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "legal_name"
+}

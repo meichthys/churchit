@@ -27,6 +27,8 @@ If a saved expense would take its fund below zero, it shows an orange note with 
 
 - Churchit makes a draft expense each day for each missionary support payment that's due, if the missionary has Auto-create Expenses on (see the [Missions manual](../missions/README.md)). These drafts show the **Missionary**, and it's up to you to check and submit them.
 
+- An expense with a title such as "Payroll, Friday, January 29, 2027" comes from a [pay run](../payroll/pay-runs.md). It names nobody, and you can't cancel it by itself. To put its money back, someone who runs payroll cancels the pay run.
+
 - Churchit has no approval step for expenses apart from Submit. If you want the Church Managers emailed about each new expense, a System Manager can turn on a copy of the **Expense Pending Approval** notification (see [Notifications](../communications/notifications.md) in the Communications manual).
 
 ## Expense types

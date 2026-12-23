@@ -11,11 +11,12 @@ user's permissions and are not limited by the list. It is separate from Blocked 
 
 import frappe
 
+from churchit.ai.flow_switch import forget_missing_blocked_doctypes
 from churchit.ai.switch import SETTINGS
 
-# Care, counseling, church discipline, private notes, prayer, giving, background checks, who may or may
-# not pick up a child, alms, member transfers, meeting minutes and connection cards with their photos (a
-# family card holds children's names). Never Person or Church Email.
+# Care, counseling, church discipline, private notes, prayer, giving, payroll, background checks, who may
+# or may not pick up a child, alms, member transfers, meeting minutes and connection cards with their photos
+# (a family card holds children's names). Never Person or Church Email.
 RECOMMENDED = (
 	"Cit Alms Request",
 	"Cit Authorized Pickup",
@@ -32,6 +33,11 @@ RECOMMENDED = (
 	"Cit Meeting Minutes",
 	"Cit Member Transfer",
 	"Cit Online Donation",
+	"Cit Pay Run",
+	"Cit Pay Slip",
+	"Cit Payroll Due Item",
+	"Cit Payroll Employer",
+	"Cit Payroll Worker",
 	"Cit Person Note",
 	"Cit Pickup Restriction",
 	"Cit Pledge",
@@ -62,6 +68,24 @@ def add_recommended_private_doctypes(settings) -> int:
 	if missing:
 		settings.save()
 	return len(missing)
+
+
+def add_to_lists_with_rows(doctypes: dict[str, tuple[str, ...]]) -> None:
+	"""A patch that adds a private doctype: put it on the two lists of Church AI Settings, given as {table:
+	doctypes}. A list without rows stays as it is, because a church emptied it on purpose."""
+	forget_missing_blocked_doctypes()  # a row of a removed doctype fails the save; after_migrate runs too late
+	settings = frappe.get_single(SETTINGS)
+	missing = [
+		(table, doctype)
+		for table, names in doctypes.items()
+		if settings.get(table)
+		for doctype in names
+		if doctype not in {row.document_type for row in settings.get(table)}
+	]
+	for table, doctype in missing:
+		settings.append(table, {"document_type": doctype})
+	if missing:
+		settings.save()
 
 
 @frappe.whitelist(methods=["POST"])

@@ -470,8 +470,8 @@ Birthday Greeting and Anniversary Greeting do. Code that writes a spouse's anniv
 
 Church User is the **portal member** role, with no desk access. Staff hold desk roles, bundled
 into Role Profiles in `fixtures/role_profile.json`. A member who also holds one narrow desk role
-(`member_access.NARROW_DESK_ROLES`: Church Check-In, Church Follow-up or Church Discipline) is still a
-portal member (see the member paragraphs below):
+(`member_access.NARROW_DESK_ROLES`: Church Check-In, Church Follow-up, Church Discipline or a payroll role)
+is still a portal member (see the member paragraphs below):
 
 | Role | Owns |
 | --- | --- |
@@ -482,7 +482,9 @@ portal member (see the member paragraphs below):
 | Church Check-In | The Check-In Station. Reads people, families and events. |
 | Church Follow-up | The Follow-up Cards assigned to it (`followup.has_card_permission`), and reads the cards it was assigned before. Reads connection cards and follow-up workflows. |
 | Church Discipline | Discipline Cases, as the only role with rights on them, and reads people to pick the person (see "Church discipline"). It comes in its own Church Discipline profile, because Frappe rebuilds the roles of a user who has a profile from their profiles on each save, so a role added by hand drops off. The Pastor, Elder and Deacon positions give the profile to their holders. Its home page is the Discipline Case list. |
-| Church Manager | Everything, including settings, except Discipline Cases |
+| Church Payroll | Reads pay runs, pay slips, workers, employers and the Payroll Register, and changes none of them (see "Payroll"). It comes in its own profile, which the Pastor, Elder, Deacon, Secretary and Trustee positions give while payroll is on. |
+| Church Payroll Editor | The same records, and it also changes them, runs payroll and exports the register. Its own profile comes from the Treasurer position. |
+| Church Manager | Everything, including settings, except Discipline Cases and pay |
 
 Church Prayer Team has no desk access and is in no profile. Give it on its own to a member or staff
 user who prays for the requests: it reads Prayer Team and Whole Church requests.
@@ -501,7 +503,8 @@ names, photos and grades of one whole phone number's household, and the Events i
 to. `accounts.link_portal_user` adds no Person for a kiosk login.
 
 A new doctype gives its rights to Church Manager and to the role that owns its area, and read to
-Church Staff if staff look it up. Discipline Case is the one exception (see "Church discipline").
+Church Staff if staff look it up. Discipline Case and the pay records are the exceptions (see "Church
+discipline" and "Payroll").
 Church Check-In and Church Follow-up do not hold Church Staff, so give them read on what their forms
 link to. `tests/test_role_hygiene.py` fails when a profile can fill in a form but cannot pick what
 one of its Link fields points at. It also fails when a profile reads a list whose default `filters`
@@ -1071,7 +1074,8 @@ directly, or handles its own protocol or payment payloads: it breaks when the ot
   fields on that module's settings Single (People Settings holds the address lookup), or one
   `<Name> Settings` Single when the module has none. Keep secrets in Password fields.
 - **Give each connector one switch, `is_<name>_on()`**, like `geocoding.is_address_lookup_on()`, and
-  ask it before each call. Add no connector registry and no Churchit Features check.
+  ask it before each call. Add no connector registry and no Churchit Features check. (A payroll pack is no
+  connector: `churchit_payroll_packs` names one class for each country, see "Payroll".)
 - **An inbound endpoint refuses while the switch is off**, compares its secret with
   `hmac.compare_digest`, and sets a `rate_limit`. Follow "Whitelisted endpoints" for everything else.
 - **An outbound call runs on the long queue, from the server**, never from the browser, and is safe
@@ -3044,8 +3048,9 @@ needs read on that request, because child tables skip User Permissions. Moderati
 
 ## Confidential records
 
-Only its own role (`confidential.ROLES`) opens a Discipline Case (`confidential.DOCTYPES`). Church Manager and
-System Manager have no right on it. Frappe has ways around the permission rows, so each is closed:
+Only their own roles (`confidential.ROLES`) open a Discipline Case and the pay records
+(`confidential.DOCTYPES`). Church Manager and System Manager have no right on them. Frappe has ways around
+the permission rows, so each is closed:
 
 - The setup wizard gives its first user every role. `confidential.setup_wizard_complete` takes these away
   again, and a role profile gives them back on the save.
@@ -3116,6 +3121,66 @@ holders in SQL, past these checks, so `CitPositionType.before_rename` lets only 
 into a type that gives a profile. The validate check steps aside for
 `ignore_permissions` saves, so code that saves a Person that way must not take positions or a login from
 a request.
+
+## Payroll
+
+`cit_payroll` records what the church pays. The core stores, adds up, posts and protects, and it never
+decides a tax. `packs.RecordOnly` takes the lines that the treasurer typed. A country's pack is one class
+that extends it and works the lines out, named in the `churchit_payroll_packs` hook under the country's
+code. The employer's country picks the pack, never the site's. Keep a word of one country, such as a tax or
+the number of a form, in its pack: `test_packs` fails on one in the core.
+
+**Only its run changes a pay slip.** Submitting a Pay Run freezes the slips, posts one Expense for each
+expense type and makes the due items, and one cancel undoes all of it. `save_from_run` is the one way to
+save a slip, and no role has the right to. A draft stores only the slips that somebody typed on, added or
+skipped: `roster.Roster` makes the others each time the run is read, with the workers' newest
+amounts. So never count on a stored slip or total before the submit, and take every sum from the lines of
+submitted slips (`lines.py`).
+
+**Whose turn it is** (`turns.py`) is worked out from the slips of submitted Regular runs, never from the calendar
+alone. The submit marks each slip that settles its pay period (`Cit Pay Slip.settles_period`, `settling.py`): regular
+pay always does, a gift or a skip only when the usual payday is there. The next period follows the last settled one,
+and `paydays.py` learns the usual payday from the last six slips, so one that moved for a holiday changes nothing.
+Test a change of these rules with `tests/payday_church.py`, which runs years of paydays without a database.
+
+A submit, a cancel and each window of the run take a lock and then call `refuse_old_reads`, because a
+request that waited for a lock still reads the state from before the wait. It skips a locked run: somebody
+who waits for the employer's lock holds the run that they are submitting, so waiting for that run would end in
+a deadlock (`test_two_people`). Start a new method that changes a draft with `slip_window.get_draft`.
+
+A slip line keeps only an expense type of its own. The employer's usual one is looked up when the run posts,
+so an amended run follows a corrected employer. An Opening run counts in the totals and never settles a pay
+period. A slip does keep how often the worker was paid (`pay_frequency`): the next payday and its days are
+worked out from earlier slips, which a change on the worker must not move.
+
+**Money.** More people read Expenses than pay, so an Expense of a run names nobody. It refuses a cancel, an
+amendment and a copy by hand, and only `flags.from_pay_run` lets it be below zero. The withheld money
+leaves the funds together with the pay, so recording a payment (submitting a due item) posts nothing. An
+Opening run posts nothing at all.
+
+**A worker has no link to a Person.** Remove Personal Data and a merge rewrite the name on every record that
+links to a person, and a tax record has to keep its name. Copy from a Person copies the name and address
+once.
+
+**Regular Pay** rows count from their date on: the newest row for each item, kind and Owed To
+(`regular_pay.get_key`) that starts by the last day of the pay period, whatever day the payday is. A raise is
+a new row, so an earlier payday still finds its own amount. A row whose key changes would bring an older one
+back, so `regular_pay.part_renamed_rows` ends the old line with a row of 0. A row that somebody typed in the
+window of a run knows that run (`typed_on_run`) and moves with its payday. One that was typed on the worker
+stays where it is.
+
+**The year.** `year_totals.get_item_key` decides which lines are one item, for the print of a pay slip and the
+Payroll Register. `get_year_lines` checks the right to read the worker itself, because Frappe's print page
+renders the slip that the browser sends.
+
+**Who can see pay.** Only Church Payroll and Church Payroll Editor have rights on the pay records, with no
+share or email right (see "Confidential records"). The positions give the two roles while `enable_payroll`
+is on (`position_profiles.SWITCHED_PROFILES`), and only a System Manager switches it, in the window that
+`access.py` serves. The switch decides who gets a role and what the dock shows, never what a role may open.
+Add no report, card or chart over pay for another role. A report over pay has Cit Pay Run as its
+`ref_doctype`, which nobody may print, because Frappe keeps the HTML of a report's PDF in the Access Log,
+where a System Manager reads it. It also refuses to run in a job, because Frappe attaches the file to the
+report.
 
 ## Follow-up cards
 

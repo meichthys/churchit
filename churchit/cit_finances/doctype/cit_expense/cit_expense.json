@@ -19,6 +19,7 @@
   "associated_fund",
   "ministry",
   "missionary",
+  "pay_run",
   "paid_on",
   "payment_reference",
   "section_break_fdwq",
@@ -50,7 +51,6 @@
    "in_list_view": 1,
    "in_preview": 1,
    "label": "Amount",
-   "non_negative": 1,
    "reqd": 1
   },
   {
@@ -152,13 +152,23 @@
    "options": "Cit Missionary",
    "read_only": 1,
    "search_index": 1
+  },
+  {
+   "description": "Set when the expense comes from a pay run.",
+   "fieldname": "pay_run",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Pay Run",
+   "options": "Cit Pay Run",
+   "read_only": 1,
+   "search_index": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-12-21 15:52:13.878810",
+ "modified": "2026-12-22 19:17:38.794625",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Cit Expense",

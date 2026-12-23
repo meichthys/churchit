@@ -158,6 +158,8 @@ class Journal:
 				self.add_line(source, doctype, record, flt(amount, self.precision), side)
 
 	def add_line(self, source, doctype, record, amount, side):
+		if amount < 0:  # pay that comes back; an accounting program takes no amount below zero
+			amount, side = -amount, "credit" if side == "debit" else "debit"
 		church = self.get_church(source["church"])
 		account = self.accounts.get((church, doctype, record))
 		if not account:

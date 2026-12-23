@@ -1,0 +1,99 @@
+{#- Pay slip for the worker and for the church's file. No page size is set, so it prints on A4 and on Letter.
+    Tables lay it out, because wkhtmltopdf has no flexbox. Names and items are typed, so they are escaped. -#}
+{%- macro money(amount) -%}
+{%- if amount is not none %}{{ frappe.format(amount, {"fieldtype": "Currency"}) }}{% endif -%}
+{%- endmacro -%}
+{%- set long_date = "EEEE, MMMM d, yyyy" -%}
+{%- set employer = frappe.db.get_value("Cit Payroll Employer", doc.employer, ["legal_name", "country"], as_dict=True) -%}
+{%- set worker = frappe.get_doc("Cit Payroll Worker", doc.worker) -%}
+{%- set lines = doc.get_year_lines() -%}
+{%- set year_pay = lines | selectattr("kind", "equalto", "Pay") | sum(attribute="year_amount") -%}
+{%- set year_withheld = lines | selectattr("kind", "equalto", "Withheld") | sum(attribute="year_amount") -%}
+<style>
+  @page { margin: 15mm; }
+  .pay-slip { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 1.35; color: #000; }
+  .pay-slip table { width: 100%; margin: 0; border-collapse: collapse; table-layout: fixed; }
+  .pay-slip td, .pay-slip th { padding: 3px 0 !important; border: 0 !important; color: #000; font-weight: 400; text-align: start; vertical-align: top; word-wrap: break-word; }
+  .pay-slip .head td { padding-bottom: 6px !important; border-bottom: 1px solid #000 !important; vertical-align: baseline; }
+  .pay-slip .head .employer { font-size: 14pt; font-weight: 700; }
+  .pay-slip .head .title { width: 25%; font-size: 12pt; text-align: end; }
+  .pay-slip .people { margin: 10px 0 14px; }
+  .pay-slip .people .worker { width: 34%; padding-inline-end: 12px !important; -webkit-padding-end: 12px !important; }
+  .pay-slip .worker-name { font-size: 12pt; font-weight: 700; }
+  .pay-slip .amount { width: 22%; text-align: end; white-space: nowrap; }
+  .pay-slip .columns th { padding: 0 0 2px !important; font-size: 9pt; }
+  .pay-slip .kind th { padding-top: 10px !important; border-bottom: 1px solid #000 !important; font-weight: 700; }
+  .pay-slip .kind .note { font-weight: 400; font-size: 9pt; }
+  .pay-slip .total td { border-top: 1px solid #999 !important; font-weight: 700; }
+  .pay-slip .take-home { margin-top: 14px; border-top: 2px solid #000; border-bottom: 2px solid #000; }
+  .pay-slip .take-home td { padding: 8px 0 !important; vertical-align: middle; font-size: 12pt; font-weight: 700; }
+  .pay-slip .take-home .now { width: 34%; font-size: 18pt; }
+  .pay-slip .take-home .year { font-size: 10pt; font-weight: 400; }
+  .pay-slip .verse { margin-top: 16px; font-style: italic; }
+  .pay-slip tr, .pay-slip .take-home { page-break-inside: avoid; }
+</style>
+<div class="pay-slip">
+{%- if doc.docstatus != 1 %}
+  <p>{{ _("This pay slip can't be printed, because its pay run is not submitted.") }}</p>
+{%- elif not doc.lines %}
+  <p>{{ _("There is nothing to print. {0} was not paid on this payday.").format(doc.worker_name)|e }}</p>
+{%- else %}
+  <table class="head">
+    <tr><td class="employer">{{ employer.legal_name|e }}</td><td class="title">{{ _("Pay Slip") }}</td></tr>
+  </table>
+  <table class="people">
+    <tr>
+      <td class="worker">
+        <div class="worker-name">{{ doc.worker_name|e }}</div>
+        {%- set town = [worker.city, [worker.state, worker.postal_code] | select | join(" ")] | select | join(", ") %}
+        {%- for part in [worker.address_line_1, worker.address_line_2, town] | select %}
+        <div>{{ part|e }}</div>
+        {%- endfor %}
+        {%- if worker.country and worker.country != employer.country %}
+        <div>{{ _(worker.country)|e }}</div>
+        {%- endif %}
+      </td>
+      <td>
+        <div>{{ _("Pay Period: {0} to {1}").format(frappe.utils.formatdate(doc.period_from, long_date), frappe.utils.formatdate(doc.period_to, long_date)) }}</div>
+        <div>{{ _("Payday: {0}").format(frappe.utils.formatdate(doc.payday, long_date)) }}</div>
+        {%- if doc.run_type != "Regular" %}
+        <div>{{ _("Run Type: {0}").format(_(doc.run_type)) }}</div>
+        {%- endif %}
+        {%- if doc.check_number %}
+        <div>{{ _("Check Number: {0}").format(doc.check_number)|e }}</div>
+        {%- endif %}
+        {%- if worker.tax_id_ending %}
+        <div>{{ _("Tax ID Ending: {0}").format(worker.tax_id_ending)|e }}</div>
+        {%- endif %}
+      </td>
+    </tr>
+  </table>
+
+  <table class="lines">
+    <tr class="columns"><th></th><th class="amount">{{ _("This Payday") }}</th><th class="amount">{{ _("This Year") }}</th></tr>
+    {%- for kind, title, note, total, year_total in [
+      ("Pay", _("Pay"), "", doc.gross_pay, year_pay),
+      ("Withheld", _("Withheld"), "", doc.withheld, year_withheld),
+      ("Church's Share", _("Church's Share"), _("The church pays this on top of your pay."), none, none),
+      ("Shown Only", _("For Your Information"), "", none, none),
+    ] %}
+    {%- set items = lines | selectattr("kind", "equalto", kind) | list %}
+    {%- if items %}
+    <tr class="kind"><th colspan="3">{{ title }}{% if note %} <span class="note">{{ note }}</span>{% endif %}</th></tr>
+    {%- for line in items %}
+    <tr><td>{{ line.item|e }}</td><td class="amount">{{ money(line.amount) }}</td><td class="amount">{{ money(line.year_amount) }}</td></tr>
+    {%- endfor %}
+    {%- if total is not none %}
+    <tr class="total"><td>{{ _("Total") }}</td><td class="amount">{{ money(total) }}</td><td class="amount">{{ money(year_total) }}</td></tr>
+    {%- endif %}
+    {%- endif %}
+    {%- endfor %}
+  </table>
+
+  <table class="take-home">
+    <tr><td>{{ _("Take-Home Pay") }}</td><td class="amount now">{{ money(doc.take_home_pay) }}</td><td class="amount year">{{ money(year_pay - year_withheld) }}</td></tr>
+  </table>
+
+  <p class="verse">{{ _('"The labourer is worthy of his reward." (1 Timothy 5:18, KJV)') }}</p>
+{%- endif %}
+</div>

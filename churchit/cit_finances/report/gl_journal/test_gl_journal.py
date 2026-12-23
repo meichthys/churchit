@@ -170,6 +170,25 @@ class TestGLJournal(RollbackEachTest):
 			self.assertEqual(debits, credits, source)
 		self.assertIn(f"Collection {collection}", {row["memo"] for row in data})
 
+	def test_pay_that_comes_back_swaps_debit_and_credit(self):
+		"""Only a pay run makes an expense below zero."""
+		expense = frappe.new_doc("Cit Expense")
+		expense.update(
+			{
+				"title": "_Test GL Payroll Correction",
+				"type": self.supplies,
+				"amount": -30,
+				"date": "2032-05-12 10:00:00",
+				"church": self.branch_a,
+			}
+		)
+		expense.flags.from_pay_run = True
+		expense.insert(ignore_permissions=True).submit()
+
+		lines = lines_by_source(execute(DATES)[1])
+
+		self.assertEqual(lines[expense.name], {("1000 Checking A", 30, 0), ("5010 Supplies", 0, 30)})
+
 	def test_a_document_that_does_not_balance_is_refused(self):
 		collection = collect([(self.cash, self.general, 100, None)], self.branch_a)
 		frappe.db.set_value("Cit Collection Fund Total", {"parent": collection}, "total", 90)
