@@ -6,7 +6,7 @@ import frappe
 from churchit.ai.flow_switch import forget_missing_blocked_doctypes
 from churchit.ai.switch import SETTINGS
 from churchit.cit_people.doctype.cit_inactive_reason.cit_inactive_reason import create_inactive_reasons
-from churchit.cit_people.position_profiles import STARTER_PROFILES
+from churchit.cit_people.position_profiles import STARTER_PROFILES, give_starter_profile
 
 DISCIPLINE_DOCTYPES = {
 	"private_model_doctypes": ("Cit Discipline Case",),
@@ -25,9 +25,8 @@ def execute():
 	"""
 	create_inactive_reasons()
 	for position, profile in STARTER_PROFILES.items():
-		has_one = frappe.db.get_value("Cit Position Type", position, "role_profile")
-		if frappe.db.exists("Cit Position Type", position) and not has_one:
-			frappe.db.set_value("Cit Position Type", position, "role_profile", profile)
+		if frappe.db.exists("Cit Position Type", position):
+			give_starter_profile(position, profile)
 
 	forget_missing_blocked_doctypes()  # a row of a removed doctype fails the save; after_migrate runs too late
 	settings = frappe.get_single(SETTINGS)

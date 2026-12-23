@@ -15,7 +15,7 @@ The pastor, the elders and the deacons get the Church Discipline role profile fr
 
 Only a System Manager can give one of these positions to a person who has a login, let them hold it for longer, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position.
 
-To give the profile to another position, such as Bishop, a System Manager sets the **Role Profile** of that position type to Church Discipline. To give it to one more leader, a System Manager adds **Church Discipline** to the **Role Profiles** of the leader's **User**. If a leader holds one of these positions, end the position to take the profile away.
+To give the profile to another position, such as Bishop, a System Manager adds **Church Discipline** to the **Role Profiles** of that position type. To give it to one more leader, a System Manager adds **Church Discipline** to the **Role Profiles** of the leader's **User**. If a leader holds one of these positions, end the position to take the profile away.
 
 A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead.
 

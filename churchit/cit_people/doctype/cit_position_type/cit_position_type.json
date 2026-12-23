@@ -11,7 +11,7 @@
  "field_order": [
   "position",
   "is_single_person_role",
-  "role_profile",
+  "role_profiles",
   "description",
   "restrictions_section",
   "membership_requirement",
@@ -34,11 +34,11 @@
    "label": "Is Single-Person Role"
   },
   {
-   "description": "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it.",
-   "fieldname": "role_profile",
-   "fieldtype": "Link",
-   "label": "Role Profile",
-   "options": "Role Profile",
+   "description": "Each holder of this position who has a login gets these role profiles while the position is open, and loses them when the position ends. Only a System Manager can change them.",
+   "fieldname": "role_profiles",
+   "fieldtype": "Table MultiSelect",
+   "label": "Role Profiles",
+   "options": "Cit Position Role Profile",
    "permlevel": 1,
    "show_description_on_click": 1
   },
@@ -98,7 +98,7 @@
    "table_fieldname": "positions"
   }
  ],
- "modified": "2026-12-21 16:06:10.967740",
+ "modified": "2026-12-22 17:54:49.581460",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Position Type",

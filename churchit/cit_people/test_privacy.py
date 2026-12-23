@@ -457,7 +457,7 @@ class TestPersonalDataRequests(RollbackEachTest):
 		"""Taking it saves the login, which holds what Frappe wrote into it."""
 		ensure("Cit Position Type", {"position": "_Test Gdpr Elder"})
 		position_type = frappe.get_doc("Cit Position Type", "_Test Gdpr Elder")
-		position_type.role_profile = "Church Discipline"
+		position_type.append("role_profiles", {"role_profile": "Church Discipline"})
 		position_type.save(ignore_permissions=True)
 		self.person.append("positions", {"position": position_type.name, "start_date": "2024-01-01"})
 		self.person.save(ignore_permissions=True)

@@ -1570,8 +1570,8 @@ msgid "- A person's notes show in the Activity list at the bottom of their form,
 msgstr "- 교인의 메모는 양식 아래쪽의 활동 목록에 각 메모가 기록한 날짜로 나옵니다. 메모를 맨 위에 두려면 <b>고정됨</b>을 체크하십시오."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
-msgstr "- 직책 유형은 그 직책을 맡은 각 사람의 로그인에 직책이 열려 있는 동안 <b>역할 프로필</b>을 줄 수 있습니다. Pastor, Elder, Deacon 유형은 교회 권징을 줍니다(교회 권징 참조). 시스템 관리자만 역할 프로필을 설정하거나, 로그인이 있는 사람에게 그런 직책을 줄 수 있습니다."
+msgid "- A position type can give <b>Role Profiles</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profiles, or give such a position to a person who has a login."
+msgstr "- 직책 유형은 그 직책을 맡은 각 사람의 로그인에 직책이 열려 있는 동안 <b>역할 프로필</b>을 줄 수 있습니다. 목사(Pastor), 장로(Elder), 집사(Deacon) 유형은 교회 권징을 줍니다(교회 권징 참조). 시스템 관리자만 역할 프로필을 설정하거나, 로그인이 있는 사람에게 그런 직책을 줄 수 있습니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A position's End Date can't be before its Start Date."
@@ -7332,6 +7332,10 @@ msgstr "필수 질문은 사람마다 답해야 합니다. 답변은 각 신청�
 msgid "A required tick must be ticked."
 msgstr "필수 체크박스는 반드시 체크해야 합니다."
 
+#. Description of a DocType
+msgid "A role profile that a position gives to its holders."
+msgstr "직책이 담당자에게 주는 역할 프로필입니다."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A room belongs to one church, and only that church can book it. Tick <b>Shared with All Churches</b> on a room to let every church book it. A shared room has one calendar for every church: every church sees its bookings, and a booking blocks that time for all of them. A shared room's name must be different from every other room's. You see the bookings of your churches and of the shared rooms."
 msgstr "장소는 한 교회에 속하며, 그 교회만 예약할 수 있습니다. 모든 교회가 예약할 수 있게 하려면 장소에서 <b>모든 교회와 공유</b>에 체크하십시오. 공유 장소에는 모든 교회가 함께 쓰는 캘린더가 하나 있습니다. 모든 교회가 그 예약을 볼 수 있고, 예약 하나가 모든 교회에 대해 그 시간을 막습니다. 공유 장소의 이름은 다른 모든 장소의 이름과 달라야 합니다. 사용자는 자신이 속한 교회의 예약과 공유 장소의 예약을 볼 수 있습니다."
@@ -12054,6 +12058,10 @@ msgid "Cit Position"
 msgstr "직책"
 
 #. Name of a DocType
+msgid "Cit Position Role Profile"
+msgstr "직책 역할 프로필"
+
+#. Name of a DocType
 msgid "Cit Position Type"
 msgstr "직책 유형"
 
@@ -13706,9 +13714,9 @@ msgstr "헌금 설정의 각 게이트웨이 행에는 <b>교회</b>가 있습�
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "각 헌금과 지출은 여전히 그 헌금을 받거나 그 돈을 지출한 교회에 속하므로, 보고서는 각 교회에 자기 교회의 돈만 보여 줍니다. 기금 공유를 중단할 수 있는 교회는 그 기금을 공유한 교회뿐이며, 이체로 기금의 돈을 옮길 수 있는 교회는 그 기금을 소유한 교회뿐입니다."
 
-#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
-#. Type'
-msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
+#. Description of the 'Role Profiles' (Table MultiSelect) field in DocType 'Cit
+#. Position Type'
+msgid "Each holder of this position who has a login gets these role profiles while the position is open, and loses them when the position ends. Only a System Manager can change them."
 msgstr "로그인이 있는 이 직책의 각 담당자는 직책이 열려 있는 동안 이 역할 프로필을 받고, 직책이 끝나면 잃습니다. 시스템 관리자만 변경할 수 있습니다."
 
 #. Paragraph text in the Manual: People Workspace
@@ -28383,8 +28391,8 @@ msgid "To give the people who set up a room what they need, open the Room Bookin
 msgstr "장소를 준비하는 사람들에게 필요한 정보를 주려면 장소 예약을 열고 <b>인쇄</b>를 클릭한 뒤 <b>Setup Sheet</b>(배치 안내서)를 선택하십시오. 이 안내서에는 장소, 시간, 목적, 요청자, 정원과 설명이 포함된 배치, 배치 메모, 장비, 장소 질문에 대한 답변이 나옵니다. 인쇄하거나 <b>PDF 받기</b>를 클릭하십시오."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
-msgstr "다른 직책(예: 감독)에 이 프로필을 주려면 시스템 관리자가 그 직책 유형의 <b>역할 프로필</b>을 교회 권징으로 설정합니다. 지도자 한 명에게 더 주려면 시스템 관리자가 그 지도자의 <b>사용자</b>에서 <b>역할 프로필</b>에 <b>교회 권징</b>을 추가합니다. 이 직책 중 하나를 맡은 지도자에게서 프로필을 빼려면 그 직책을 끝내십시오."
+msgid "To give the profile to another position, such as Bishop, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of that position type. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
+msgstr "다른 직책(예: 감독)에 이 프로필을 주려면 시스템 관리자가 그 직책 유형의 <b>역할 프로필</b>에 <b>교회 권징</b>을 추가합니다. 지도자 한 명에게 더 주려면 시스템 관리자가 그 지도자의 <b>사용자</b>에서 <b>역할 프로필</b>에 <b>교회 권징</b>을 추가합니다. 이 직책 중 하나를 맡은 지도자에게서 프로필을 빼려면 그 직책을 끝내십시오."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "To keep a room free, for example for repairs or a holiday, an approver of the room adds a Room Booking with the status <b>Blocked</b>. It doesn't need a Requester. If the room has no Approvers, a Church Manager blocks it."

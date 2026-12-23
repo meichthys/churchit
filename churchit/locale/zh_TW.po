@@ -1570,7 +1570,7 @@ msgid "- A person's notes show in the Activity list at the bottom of their form,
 msgstr "- 一個人的備註會依各筆備註記錄的日期，顯示在其表單底部的活動清單中。勾選<b>已釘選</b>可將備註固定在最上方。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgid "- A position type can give <b>Role Profiles</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profiles, or give such a position to a person who has a login."
 msgstr "- 職務類型可以在職務有效期間，為每位擔任者的登入帳號提供<b>角色設定檔</b>。牧師、長老和執事類型會提供「教會懲戒」（見「教會懲戒」）。只有系統管理員可以設定角色設定檔，或把這類職務指派給有登入帳號的人。"
 
 #. Paragraph text in the Manual: People Workspace
@@ -7334,6 +7334,10 @@ msgstr "必填的問題必須為每個人回答。您可以在每筆報名的<b>
 msgid "A required tick must be ticked."
 msgstr "必填的勾選項目必須勾選。"
 
+#. Description of a DocType
+msgid "A role profile that a position gives to its holders."
+msgstr "職務提供給擔任者的角色設定檔。"
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A room belongs to one church, and only that church can book it. Tick <b>Shared with All Churches</b> on a room to let every church book it. A shared room has one calendar for every church: every church sees its bookings, and a booking blocks that time for all of them. A shared room's name must be different from every other room's. You see the bookings of your churches and of the shared rooms."
 msgstr "一個場地屬於一間教會，只有該教會可以預約。在場地上勾選<b>與所有教會共用</b>，可讓每間教會預約它。共用場地對所有教會只有一個日曆：每間教會都看得到其預約，一筆預約會為所有教會鎖定該時段。共用場地的名稱必須與其他每個場地不同。您會看到所屬教會的預約，以及共用場地的預約。"
@@ -12056,6 +12060,10 @@ msgid "Cit Position"
 msgstr "職務"
 
 #. Name of a DocType
+msgid "Cit Position Role Profile"
+msgstr "職務角色設定檔"
+
+#. Name of a DocType
 msgid "Cit Position Type"
 msgstr "職務類型"
 
@@ -13708,10 +13716,10 @@ msgstr "奉獻設定中的每個金流列都有<b>教會</b>。指定一間教�
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "每筆奉獻款和支出仍屬於奉獻或支出的那間教會，所以報表只會向每間教會顯示它自己的款項。只有分享基金的教會可以停止分享，也只有擁有基金的教會可以用轉帳移動它的款項。"
 
-#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
-#. Type'
-msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
-msgstr "每位擔任此職務且有登入帳號的人，會在職務有效期間獲得這個角色設定檔，並在職務結束時失去它。只有系統管理員可以更改。"
+#. Description of the 'Role Profiles' (Table MultiSelect) field in DocType 'Cit
+#. Position Type'
+msgid "Each holder of this position who has a login gets these role profiles while the position is open, and loses them when the position ends. Only a System Manager can change them."
+msgstr "每位擔任此職務且有登入帳號的人，會在職務有效期間獲得這些角色設定檔，並在職務結束時失去它們。只有系統管理員可以更改。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
@@ -28385,8 +28393,8 @@ msgid "To give the people who set up a room what they need, open the Room Bookin
 msgstr "若要讓佈置場地的人拿到所需資料，請開啟場地預約，點選<b>列印</b>並選擇<b>設定表</b>。表上會顯示場地、時間、用途和申請人、含人數和說明的設定、設定備註、設備，以及場地問題的答案。可以直接列印，或點選<b>取得 PDF</b>。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
-msgstr "若要把這個設定檔提供給另一個職務，例如主教，由系統管理員將該職務類型的<b>角色設定檔</b>設為「教會懲戒」。若要再提供給一位帶領人，由系統管理員在該帶領人的<b>使用者</b>的<b>角色設定檔</b>中新增<b>教會懲戒</b>。如果帶領人擔任上述其中一個職務，結束該職務即可收回設定檔。"
+msgid "To give the profile to another position, such as Bishop, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of that position type. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
+msgstr "若要把這個設定檔提供給另一個職務，例如主教，由系統管理員將<b>教會懲戒</b>新增到該職務類型的<b>角色設定檔</b>中。若要再提供給一位帶領人，由系統管理員在該帶領人的<b>使用者</b>的<b>角色設定檔</b>中新增<b>教會懲戒</b>。如果帶領人擔任上述其中一個職務，結束該職務即可收回設定檔。"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "To keep a room free, for example for repairs or a holiday, an approver of the room adds a Room Booking with the status <b>Blocked</b>. It doesn't need a Requester. If the room has no Approvers, a Church Manager blocks it."

@@ -1570,8 +1570,8 @@ msgid "- A person's notes show in the Activity list at the bottom of their form,
 msgstr "- Beleške osobe prikazuju se na listi Aktivnost pri dnu njenog obrasca, na dan koji svaka beleška beleži. Označite <b>Zakačeno</b> da beleška ostane na vrhu."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
-msgstr "- Vrsta dužnosti može da dodeli <b>profil uloge</b> nalogu svake osobe koja obavlja tu dužnost, dok dužnost traje. Vrste Pastor, Starešina i Đakon dodeljuju profil Crkvena disciplina (pogledajte Crkvena disciplina). Samo Sistem menadžer može da podesi profil uloge ili da dodeli takvu dužnost osobi koja ima nalog."
+msgid "- A position type can give <b>Role Profiles</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profiles, or give such a position to a person who has a login."
+msgstr "- Preko polja <b>Profili uloga</b> vrsta dužnosti može da dodeli profile nalogu svake osobe koja obavlja tu dužnost, dok dužnost traje. Vrste Pastor, Starešina i Đakon dodeljuju profil Crkvena disciplina (pogledajte Crkvena disciplina). Samo Sistem menadžer može da podesi profile uloga ili da dodeli takvu dužnost osobi koja ima nalog."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A position's End Date can't be before its Start Date."
@@ -7332,6 +7332,10 @@ msgstr "Na obavezno pitanje mora se odgovoriti za svaku osobu. Odgovore vidite u
 msgid "A required tick must be ticked."
 msgstr "Obavezno polje za potvrdu mora biti označeno."
 
+#. Description of a DocType
+msgid "A role profile that a position gives to its holders."
+msgstr "Profil uloge koji dužnost daje onima koji je obavljaju."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A room belongs to one church, and only that church can book it. Tick <b>Shared with All Churches</b> on a room to let every church book it. A shared room has one calendar for every church: every church sees its bookings, and a booking blocks that time for all of them. A shared room's name must be different from every other room's. You see the bookings of your churches and of the shared rooms."
 msgstr "Prostorija pripada jednoj crkvi i samo ta crkva može da je rezerviše. Označite <b>Podeljeno sa svim crkvama</b> na prostoriji da bi je svaka crkva mogla rezervisati. Zajednička prostorija ima jedan kalendar za sve crkve: svaka crkva vidi njene rezervacije, a rezervacija blokira to vreme za sve njih. Naziv zajedničke prostorije mora se razlikovati od svake druge prostorije. Vidite rezervacije svojih crkava i zajedničkih prostorija."
@@ -12054,6 +12058,10 @@ msgid "Cit Position"
 msgstr "Dužnost"
 
 #. Name of a DocType
+msgid "Cit Position Role Profile"
+msgstr "Profil uloge dužnosti"
+
+#. Name of a DocType
 msgid "Cit Position Type"
 msgstr "Vrsta dužnosti"
 
@@ -13706,10 +13714,10 @@ msgstr "Svaki red platnog portala u podešavanjima darivanja ima <b>Crkvu</b>. N
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "Svaki dar i trošak i dalje pripada crkvi koja je dala ili potrošila, pa izveštaji svakoj crkvi pokazuju samo njen novac. Samo crkva koja je podelila fond može da prestane da ga deli, a samo crkva koja poseduje fond može da premešta njegov novac prenosom."
 
-#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
-#. Type'
-msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
-msgstr "Svako ko obavlja ovu dužnost i ima nalog dobija ovaj profil uloge dok dužnost traje, a gubi ga kada se dužnost završi. Samo Sistem menadžer može da ga promeni."
+#. Description of the 'Role Profiles' (Table MultiSelect) field in DocType 'Cit
+#. Position Type'
+msgid "Each holder of this position who has a login gets these role profiles while the position is open, and loses them when the position ends. Only a System Manager can change them."
+msgstr "Svako ko obavlja ovu dužnost i ima nalog dobija ove profile uloga dok dužnost traje, a gubi ih kada se dužnost završi. Samo Sistem menadžer može da ih promeni."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
@@ -28383,8 +28391,8 @@ msgid "To give the people who set up a room what they need, open the Room Bookin
 msgstr "Da osobama koje postavljaju prostoriju date ono što im treba, otvorite Rezervaciju prostorije, kliknite <b>Štampaj</b> i izaberite <b>List postavke</b>. List prikazuje prostoriju, vremena, svrhu i podnosioca zahteva, postavku sa kapacitetom i opisom, napomene o postavci, opremu i odgovore na pitanja prostorije. Odštampajte ga ili kliknite <b>Preuzmi PDF</b>."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
-msgstr "Da bi taj profil dodelio drugoj dužnosti, na primer Episkop, Sistem menadžer postavlja <b>Profil uloge</b> te vrste dužnosti na Crkvena disciplina. Da bi ga dodelio još jednom vođi, Sistem menadžer dodaje <b>Crkvena disciplina</b> u <b>Profili uloga</b> u zapisu <b>Korisnik</b> tog vođe. Ako vođa obavlja neku od ovih dužnosti, okončajte dužnost da biste mu oduzeli profil."
+msgid "To give the profile to another position, such as Bishop, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of that position type. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
+msgstr "Da bi taj profil dodelio drugoj dužnosti, na primer Episkop, Sistem menadžer dodaje <b>Crkvena disciplina</b> u polje <b>Profili uloga</b> te vrste dužnosti. Da bi ga dodelio još jednom vođi, Sistem menadžer dodaje <b>Crkvena disciplina</b> u polje <b>Profili uloga</b> u zapisu <b>Korisnik</b> tog vođe. Ako vođa obavlja neku od ovih dužnosti, okončajte dužnost da biste mu oduzeli profil."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "To keep a room free, for example for repairs or a holiday, an approver of the room adds a Room Booking with the status <b>Blocked</b>. It doesn't need a Requester. If the room has no Approvers, a Church Manager blocks it."

@@ -1570,8 +1570,8 @@ msgid "- A person's notes show in the Activity list at the bottom of their form,
 msgstr "- En persons anteckningar visas i aktivitetslistan längst ned i formuläret, på den dag som varje anteckning anger. Kryssa i <b>Fäst</b> för att behålla en anteckning överst."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
-msgstr "- En uppdragstyp kan ge en <b>Rollprofil</b> till inloggningen för varje person som har uppdraget, så länge uppdraget pågår. Typerna Pastor, Äldste och Diakon ger Församlingstukt (se Församlingstukt). Bara en Systemansvarig kan ange Rollprofil, eller ge ett sådant uppdrag till en person som har en inloggning."
+msgid "- A position type can give <b>Role Profiles</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profiles, or give such a position to a person who has a login."
+msgstr "- En uppdragstyp kan ge <b>Rollprofiler</b> till inloggningen för varje person som har uppdraget, så länge uppdraget pågår. Typerna Pastor, Äldste och Diakon ger Församlingstukt (se Församlingstukt). Bara en Systemansvarig kan ange Rollprofiler, eller ge ett sådant uppdrag till en person som har en inloggning."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A position's End Date can't be before its Start Date."
@@ -7332,6 +7332,10 @@ msgstr "En obligatorisk fråga måste besvaras för varje person. Du ser svaren 
 msgid "A required tick must be ticked."
 msgstr "En obligatorisk kryssruta måste vara ikryssad."
 
+#. Description of a DocType
+msgid "A role profile that a position gives to its holders."
+msgstr "En rollprofil som ett uppdrag ger till dem som har det."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A room belongs to one church, and only that church can book it. Tick <b>Shared with All Churches</b> on a room to let every church book it. A shared room has one calendar for every church: every church sees its bookings, and a booking blocks that time for all of them. A shared room's name must be different from every other room's. You see the bookings of your churches and of the shared rooms."
 msgstr "En lokal tillhör en församling, och bara den församlingen kan boka den. Kryssa i <b>Delad med alla församlingar</b> på en lokal för att låta varje församling boka den. En delad lokal har en kalender för alla församlingar: varje församling ser dess bokningar, och en bokning blockerar den tiden för alla. Namnet på en delad lokal måste skilja sig från alla andra lokaler. Du ser bokningarna för dina församlingar och för de delade lokalerna."
@@ -12054,6 +12058,10 @@ msgid "Cit Position"
 msgstr "Uppdrag"
 
 #. Name of a DocType
+msgid "Cit Position Role Profile"
+msgstr "Uppdragets rollprofil"
+
+#. Name of a DocType
 msgid "Cit Position Type"
 msgstr "Uppdragstyp"
 
@@ -13706,10 +13714,10 @@ msgstr "Varje rad för betalningstjänst i Inställningar för givande har en <b
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "Varje gåva och utgift tillhör fortfarande församlingen som gav eller spenderade, så rapporterna visar varje församling bara dess egna pengar. Bara församlingen som delade en fond kan sluta dela den, och bara församlingen som äger en fond kan flytta dess pengar med en överföring."
 
-#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
-#. Type'
-msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
-msgstr "Alla som har det här uppdraget och en inloggning får den här rollprofilen medan uppdraget pågår, och förlorar den när uppdraget upphör. Bara en Systemansvarig kan ändra den."
+#. Description of the 'Role Profiles' (Table MultiSelect) field in DocType 'Cit
+#. Position Type'
+msgid "Each holder of this position who has a login gets these role profiles while the position is open, and loses them when the position ends. Only a System Manager can change them."
+msgstr "Alla som har det här uppdraget och en inloggning får de här rollprofilerna medan uppdraget pågår, och förlorar dem när uppdraget upphör. Bara en Systemansvarig kan ändra dem."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
@@ -28383,8 +28391,8 @@ msgid "To give the people who set up a room what they need, open the Room Bookin
 msgstr "För att ge dem som möblerar en lokal det de behöver öppnar du lokalbokningen, klickar på <b>Skriv ut</b> och väljer <b>Möbleringsblad</b>. Bladet visar lokalen, tiderna, syftet och den sökande, möbleringen med sin kapacitet och beskrivning, anteckningarna om möblering, utrustningen och svaren på lokalens frågor. Skriv ut det eller klicka på <b>Hämta PDF</b>."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
-msgstr "För att ge profilen till ett annat uppdrag, till exempel Biskop, sätter en Systemansvarig <b>Rollprofil</b> för den uppdragstypen till Församlingstukt. För att ge den till ytterligare en ledare lägger en Systemansvarig till <b>Församlingstukt</b> i <b>Rollprofiler</b> på ledarens <b>Användare</b>. Om en ledare har ett av de här uppdragen avslutar du uppdraget för att ta bort profilen."
+msgid "To give the profile to another position, such as Bishop, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of that position type. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
+msgstr "För att ge profilen till ett annat uppdrag, till exempel Biskop, lägger en Systemansvarig till <b>Församlingstukt</b> i <b>Rollprofiler</b> för den uppdragstypen. För att ge den till ytterligare en ledare lägger en Systemansvarig till <b>Församlingstukt</b> i <b>Rollprofiler</b> på ledarens <b>Användare</b>. Om en ledare har ett av de här uppdragen avslutar du uppdraget för att ta bort profilen."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "To keep a room free, for example for repairs or a holiday, an approver of the room adds a Room Booking with the status <b>Blocked</b>. It doesn't need a Requester. If the room has no Approvers, a Church Manager blocks it."

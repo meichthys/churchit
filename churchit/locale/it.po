@@ -1570,8 +1570,8 @@ msgid "- A person's notes show in the Activity list at the bottom of their form,
 msgstr "- Le note di una persona compaiono nell'elenco Attività in fondo al suo modulo, nel giorno che ogni nota registra. Spuntare <b>Fissata</b> per tenere una nota in alto."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
-msgstr "- Un tipo di incarico può dare un <b>Profilo di ruolo</b> all'accesso di ogni persona che lo ricopre, finché l'incarico è aperto. I tipi Pastore, Anziano e Diacono danno Disciplina ecclesiale (vedere Disciplina ecclesiale). Solo un Amministratore Sistema può impostare il Profilo di ruolo, o dare un incarico di questo tipo a una persona che ha un accesso."
+msgid "- A position type can give <b>Role Profiles</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profiles, or give such a position to a person who has a login."
+msgstr "- Un tipo di incarico può dare <b>Profili dei ruoli</b> all'account di ogni persona che lo ricopre, finché l'incarico dura. I tipi Pastor (pastore), Elder (anziano) e Deacon (diacono) danno Disciplina ecclesiale (vedere Disciplina ecclesiale). Solo un Amministratore Sistema può impostare i Profili dei ruoli, o dare un incarico di questo tipo a una persona che ha un account."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A position's End Date can't be before its Start Date."
@@ -7332,6 +7332,10 @@ msgstr "Una domanda obbligatoria deve avere risposta per ogni persona. Le rispos
 msgid "A required tick must be ticked."
 msgstr "Una spunta obbligatoria deve essere spuntata."
 
+#. Description of a DocType
+msgid "A role profile that a position gives to its holders."
+msgstr "Un profilo di ruolo che un incarico dà a chi lo ricopre."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A room belongs to one church, and only that church can book it. Tick <b>Shared with All Churches</b> on a room to let every church book it. A shared room has one calendar for every church: every church sees its bookings, and a booking blocks that time for all of them. A shared room's name must be different from every other room's. You see the bookings of your churches and of the shared rooms."
 msgstr "Una sala appartiene a una chiesa, e solo quella chiesa può prenotarla. Selezionare <b>Condivisa con tutte le chiese</b> su una sala per lasciarla prenotare a ogni chiesa. Una sala condivisa ha un solo calendario per tutte le chiese: ogni chiesa ne vede le prenotazioni, e una prenotazione blocca quell'orario per tutte. Il nome di una sala condivisa deve essere diverso da quello di ogni altra sala. Si vedono le prenotazioni delle proprie chiese e delle sale condivise."
@@ -12054,6 +12058,10 @@ msgid "Cit Position"
 msgstr "Incarico"
 
 #. Name of a DocType
+msgid "Cit Position Role Profile"
+msgstr "Profilo di ruolo dell'incarico"
+
+#. Name of a DocType
 msgid "Cit Position Type"
 msgstr "Tipo di incarico"
 
@@ -13706,10 +13714,10 @@ msgstr "Ogni riga di gateway in Impostazioni delle offerte ha una <b>Chiesa</b>.
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "Ogni offerta e ogni spesa appartiene ancora alla chiesa che ha donato o speso, quindi i report mostrano a ogni chiesa solo il proprio denaro. Solo la chiesa che ha condiviso un fondo può smettere di condividerlo, e solo la chiesa che possiede un fondo può spostarne il denaro con un trasferimento."
 
-#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
-#. Type'
-msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
-msgstr "Chiunque ricopre questo incarico e ha un accesso riceve questo profilo di ruolo finché l'incarico è aperto, e lo perde quando l'incarico termina. Solo un Amministratore Sistema può modificarlo."
+#. Description of the 'Role Profiles' (Table MultiSelect) field in DocType 'Cit
+#. Position Type'
+msgid "Each holder of this position who has a login gets these role profiles while the position is open, and loses them when the position ends. Only a System Manager can change them."
+msgstr "Chiunque ricopre questo incarico e ha un account riceve questi profili di ruolo finché l'incarico dura, e li perde quando l'incarico termina. Solo un Amministratore Sistema può modificarli."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
@@ -28383,8 +28391,8 @@ msgid "To give the people who set up a room what they need, open the Room Bookin
 msgstr "Per dare alle persone che allestiscono una sala ciò che serve, aprire la Prenotazione della sala, fare clic su <b>Stampa</b> e scegliere <b>Scheda di allestimento</b>. La scheda mostra la sala, gli orari, lo scopo e il richiedente, l'allestimento con la sua capienza e descrizione, le note sull'allestimento, l'attrezzatura e le risposte alle domande della sala. Stamparla o fare clic su <b>Ottieni PDF</b>."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
-msgstr "Per dare il profilo a un altro incarico, come Vescovo, un Amministratore Sistema imposta il <b>Profilo di ruolo</b> di quel tipo di incarico su Disciplina ecclesiale. Per darlo a un altro responsabile, un Amministratore Sistema aggiunge <b>Disciplina ecclesiale</b> ai <b>Profili dei ruoli</b> dell'<b>Utente</b> del responsabile. Se un responsabile ricopre uno di questi incarichi, terminare l'incarico per togliere il profilo."
+msgid "To give the profile to another position, such as Bishop, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of that position type. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
+msgstr "Per dare il profilo a un altro incarico, come Vescovo, un Amministratore Sistema aggiunge <b>Disciplina ecclesiale</b> ai <b>Profili dei ruoli</b> di quel tipo di incarico. Per darlo a un altro responsabile, un Amministratore Sistema aggiunge <b>Disciplina ecclesiale</b> ai <b>Profili dei ruoli</b> dell'<b>Utente</b> del responsabile. Se un responsabile ricopre uno di questi incarichi, terminare l'incarico per togliere il profilo."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "To keep a room free, for example for repairs or a holiday, an approver of the room adds a Room Booking with the status <b>Blocked</b>. It doesn't need a Requester. If the room has no Approvers, a Church Manager blocks it."

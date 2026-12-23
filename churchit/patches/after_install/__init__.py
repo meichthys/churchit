@@ -363,13 +363,9 @@ def _create_position_types():
 	for position in ("Pastor", "Elder", "Deacon", "Secretary", "Treasurer"):
 		if frappe.db.exists("Cit Position Type", position):
 			continue
-		doc = frappe.get_doc(
-			{
-				"doctype": "Cit Position Type",
-				"position": position,
-				"role_profile": STARTER_PROFILES.get(position),
-			}
-		)
+		doc = frappe.new_doc("Cit Position Type", position=position)
+		if position in STARTER_PROFILES:
+			doc.append("role_profiles", {"role_profile": STARTER_PROFILES[position]})
 		doc.flags.ignore_links = True  # install imports the role profiles after this hook
 		doc.insert(ignore_permissions=True)
 

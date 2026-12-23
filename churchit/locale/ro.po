@@ -1570,8 +1570,8 @@ msgid "- A person's notes show in the Activity list at the bottom of their form,
 msgstr "- Notele unei persoane apar în lista Activitate din partea de jos a formularului, în ziua pe care o înregistrează fiecare notă. Bifați <b>Fixat</b> pentru a păstra o notă sus."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
-msgstr "- Un tip de funcție poate da un <b>Profil de rol</b> contului de autentificare al fiecărei persoane care deține funcția, cât timp funcția este deschisă. Tipurile Pastor, Prezbiter și Diacon dau Disciplină bisericească (vedeți Disciplină bisericească). Doar un Administrator de sistem poate seta Profilul de rol sau poate da o astfel de funcție unei persoane care are un cont de autentificare."
+msgid "- A position type can give <b>Role Profiles</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profiles, or give such a position to a person who has a login."
+msgstr "- Un tip de funcție poate da <b>Profiluri de rol</b> contului de autentificare al fiecărei persoane care deține funcția, cât timp funcția este deschisă. Tipurile Pastor, Prezbiter și Diacon dau Disciplină bisericească (vedeți Disciplină bisericească). Doar un Administrator de sistem poate seta Profilurile de rol sau poate da o astfel de funcție unei persoane care are un cont de autentificare."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- A position's End Date can't be before its Start Date."
@@ -7332,6 +7332,10 @@ msgstr "La o întrebare obligatorie trebuie să se răspundă pentru fiecare per
 msgid "A required tick must be ticked."
 msgstr "O bifă obligatorie trebuie bifată."
 
+#. Description of a DocType
+msgid "A role profile that a position gives to its holders."
+msgstr "Un profil de rol pe care o funcție îl dă celor care o dețin."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A room belongs to one church, and only that church can book it. Tick <b>Shared with All Churches</b> on a room to let every church book it. A shared room has one calendar for every church: every church sees its bookings, and a booking blocks that time for all of them. A shared room's name must be different from every other room's. You see the bookings of your churches and of the shared rooms."
 msgstr "O sală aparține unei singure biserici și doar acea biserică o poate rezerva. Bifați <b>Partajat cu toate bisericile</b> la o sală pentru a permite fiecărei biserici să o rezerve. O sală partajată are un singur calendar pentru toate bisericile: fiecare biserică îi vede rezervările, iar o rezervare blochează acel timp pentru toate. Numele unei săli partajate trebuie să difere de al oricărei alte săli. Vedeți rezervările bisericilor dumneavoastră și ale sălilor partajate."
@@ -12054,6 +12058,10 @@ msgid "Cit Position"
 msgstr "Funcție"
 
 #. Name of a DocType
+msgid "Cit Position Role Profile"
+msgstr "Profil de rol al funcției"
+
+#. Name of a DocType
 msgid "Cit Position Type"
 msgstr "Tip de funcție"
 
@@ -13706,10 +13714,10 @@ msgstr "Fiecare rând de gateway din Setări pentru dăruire are o <b>Biserică<
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "Fiecare dar și fiecare cheltuială aparțin în continuare bisericii care a dăruit sau a cheltuit, așa că rapoartele arată fiecărei biserici doar banii ei. Doar biserica care a partajat un fond poate înceta să-l partajeze și doar biserica care deține un fond își poate muta banii printr-un transfer."
 
-#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
-#. Type'
-msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
-msgstr "Fiecare persoană care deține această funcție și are un cont de autentificare primește acest profil de rol cât timp funcția este deschisă și îl pierde când funcția se încheie. Doar un Administrator de sistem îl poate schimba."
+#. Description of the 'Role Profiles' (Table MultiSelect) field in DocType 'Cit
+#. Position Type'
+msgid "Each holder of this position who has a login gets these role profiles while the position is open, and loses them when the position ends. Only a System Manager can change them."
+msgstr "Fiecare persoană care deține această funcție și are un cont de autentificare primește aceste profiluri de rol cât timp funcția este deschisă și le pierde când funcția se încheie. Doar un Administrator de sistem le poate schimba."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
@@ -28383,8 +28391,8 @@ msgid "To give the people who set up a room what they need, open the Room Bookin
 msgstr "Pentru a le da persoanelor care pregătesc o sală ce au nevoie, deschideți Rezervarea de sală, faceți clic pe <b>Imprimă</b> și alegeți <b>Fișă de configurare</b>. Fișa arată sala, orele, scopul și solicitantul, configurarea cu capacitatea și descrierea ei, notele despre configurare, echipamentele și răspunsurile la întrebările sălii. Imprimați-o sau faceți clic pe <b>Descarcă PDF</b>."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
-msgstr "Pentru a da profilul unei alte funcții, de exemplu Episcop, un Administrator de sistem setează <b>Profilul de rol</b> al acelui tip de funcție la Disciplină bisericească. Pentru a-l da încă unui lider, un Administrator de sistem adaugă <b>Disciplină bisericească</b> la <b>Profiluri de rol</b> în înregistrarea <b>Utilizator</b> a liderului. Dacă un lider deține una dintre aceste funcții, încheiați funcția pentru a-i retrage profilul."
+msgid "To give the profile to another position, such as Bishop, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of that position type. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
+msgstr "Pentru a da profilul unei alte funcții, de exemplu Episcop, un Administrator de sistem adaugă <b>Disciplină bisericească</b> la <b>Profiluri de rol</b> ale acelui tip de funcție. Pentru a-l da încă unui lider, un Administrator de sistem adaugă <b>Disciplină bisericească</b> la <b>Profiluri de rol</b> în înregistrarea <b>Utilizator</b> a liderului. Dacă un lider deține una dintre aceste funcții, încheiați funcția pentru a-i retrage profilul."
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "To keep a room free, for example for repairs or a holiday, an approver of the room adds a Room Booking with the status <b>Blocked</b>. It doesn't need a Requester. If the room has no Approvers, a Church Manager blocks it."

@@ -1958,7 +1958,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgid "- A position type can give <b>Role Profiles</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profiles, or give such a position to a person who has a login."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -9177,6 +9177,11 @@ msgstr ""
 msgid "A required tick must be ticked."
 msgstr ""
 
+#. Description of a DocType
+#: churchit/cit_people/doctype/cit_position_role_profile/cit_position_role_profile.json:4
+msgid "A role profile that a position gives to its holders."
+msgstr ""
+
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
 msgid "A room belongs to one church, and only that church can book it. Tick <b>Shared with All Churches</b> on a room to let every church book it. A shared room has one calendar for every church: every church sees its bookings, and a booking blocks that time for all of them. A shared room's name must be different from every other room's. You see the bookings of your churches and of the shared rooms."
@@ -15886,6 +15891,11 @@ msgid "Cit Position"
 msgstr ""
 
 #. Name of a DocType
+#: churchit/cit_people/doctype/cit_position_role_profile/cit_position_role_profile.json:29
+msgid "Cit Position Role Profile"
+msgstr ""
+
+#. Name of a DocType
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:94
 msgid "Cit Position Type"
 msgstr ""
@@ -18164,10 +18174,10 @@ msgstr ""
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr ""
 
-#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
-#. Type'
+#. Description of the 'Role Profiles' (Table MultiSelect) field in DocType 'Cit
+#. Position Type'
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.json:37
-msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
+msgid "Each holder of this position who has a login gets these role profiles while the position is open, and loses them when the position ends. Only a System Manager can change them."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -38361,7 +38371,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
+msgid "To give the profile to another position, such as Bishop, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of that position type. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
 msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace

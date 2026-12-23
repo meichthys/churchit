@@ -3097,9 +3097,9 @@ with `ignore_permissions`, after it refuses a person whose church the leader can
 save ends the person's open positions that give a role profile, so a removed leader loses the role at
 once: a position whose end date is today has ended (`has_ended`).
 
-The role comes from positions (`cit_people/position_profiles.py`). A Position Type's `role_profile`
-(permlevel 1, written only by System Manager) goes to the login of each person who holds the position
-today, and leaves it when no position of theirs gives it. New sites and the `add_church_discipline`
+The role comes from positions (`cit_people/position_profiles.py`). A Position Type's `role_profiles`
+(permlevel 1, written only by System Manager) go to the login of each person who holds the position
+today, and leave it when no position of theirs gives them. New sites and the `add_church_discipline`
 patch give Pastor, Elder and Deacon the Church Discipline profile (`STARTER_PROFILES`). A Person save
 syncs its login, the daily job and `after_migrate` sync every holder (`sync_all_role_profiles`), and a
 change to a type's profile syncs its holders. A profile that no position of the person gives, open or

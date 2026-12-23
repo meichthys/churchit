@@ -1570,7 +1570,7 @@ msgid "- A person's notes show in the Activity list at the bottom of their form,
 msgstr "- व्यक्ति के नोट उनके फॉर्म के नीचे गतिविधि सूची में उस दिन दिखते हैं जो हर नोट दर्ज करता है। नोट को ऊपर रखने के लिए <b>पिन किया हुआ</b> पर टिक करें।"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A position type can give a <b>Role Profile</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profile, or give such a position to a person who has a login."
+msgid "- A position type can give <b>Role Profiles</b> to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see Church Discipline). Only a System Manager can set the Role Profiles, or give such a position to a person who has a login."
 msgstr "- पद का प्रकार, जब तक पद जारी है, उस पद पर मौजूद हर व्यक्ति के लॉगिन को <b>भूमिका प्रोफ़ाइल</b> दे सकता है। पास्टर, प्राचीन और डीकन प्रकार कलीसियाई अनुशासन देते हैं (कलीसियाई अनुशासन देखें)। केवल सिस्टम प्रबंधक भूमिका प्रोफ़ाइल सेट कर सकता है, या ऐसा पद किसी ऐसे व्यक्ति को दे सकता है जिसका लॉगिन है।"
 
 #. Paragraph text in the Manual: People Workspace
@@ -7332,6 +7332,10 @@ msgstr "आवश्यक प्रश्न का उत्तर हर व�
 msgid "A required tick must be ticked."
 msgstr "ज़रूरी टिक पर टिक होना चाहिए।"
 
+#. Description of a DocType
+msgid "A role profile that a position gives to its holders."
+msgstr "एक भूमिका प्रोफ़ाइल जो कोई पद अपने धारकों को देता है।"
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "A room belongs to one church, and only that church can book it. Tick <b>Shared with All Churches</b> on a room to let every church book it. A shared room has one calendar for every church: every church sees its bookings, and a booking blocks that time for all of them. A shared room's name must be different from every other room's. You see the bookings of your churches and of the shared rooms."
 msgstr "कमरा एक चर्च का होता है, और केवल वही चर्च उसे बुक कर सकता है। हर चर्च को कमरा बुक करने देने के लिए कमरे पर <b>सभी चर्चों के साथ साझा</b> पर टिक करें। साझा कमरे का सभी चर्चों के लिए एक कैलेंडर होता है: हर चर्च उसकी बुकिंग देखता है, और एक बुकिंग उन सभी के लिए वह समय रोक देती है। साझा कमरे का नाम हर दूसरे कमरे से अलग होना चाहिए। आप अपने चर्चों की और साझा कमरों की बुकिंग देखते हैं।"
@@ -12054,6 +12058,10 @@ msgid "Cit Position"
 msgstr "पद"
 
 #. Name of a DocType
+msgid "Cit Position Role Profile"
+msgstr "पद भूमिका प्रोफ़ाइल"
+
+#. Name of a DocType
 msgid "Cit Position Type"
 msgstr "पद का प्रकार"
 
@@ -13706,10 +13714,10 @@ msgstr "दान सेटिंग्स की हर गेटवे पं�
 msgid "Each gift and expense still belongs to the church that gave or spent it, so the reports show each church only its own money. Only the church that shared a fund can stop sharing it, and only the church that owns a fund can move its money with a transfer."
 msgstr "हर दान और व्यय अब भी उसी चर्च का होता है जिसने दिया या खर्च किया, इसलिए रिपोर्टें हर चर्च को केवल उसका अपना पैसा दिखाती हैं। केवल वही चर्च जिसने निधि साझा की थी उसे साझा करना बंद कर सकता है, और केवल वही चर्च जो निधि का स्वामी है उसका पैसा हस्तांतरण से भेज सकता है।"
 
-#. Description of the 'Role Profile' (Link) field in DocType 'Cit Position
-#. Type'
-msgid "Each holder of this position who has a login gets this role profile while the position is open, and loses it when the position ends. Only a System Manager can change it."
-msgstr "इस पद पर मौजूद हर व्यक्ति को, जिसका लॉगिन है, पद जारी रहने तक यह भूमिका प्रोफ़ाइल मिलती है, और पद समाप्त होने पर यह हट जाती है। इसे केवल सिस्टम प्रबंधक बदल सकता है।"
+#. Description of the 'Role Profiles' (Table MultiSelect) field in DocType 'Cit
+#. Position Type'
+msgid "Each holder of this position who has a login gets these role profiles while the position is open, and loses them when the position ends. Only a System Manager can change them."
+msgstr "इस पद पर मौजूद हर व्यक्ति को, जिसका लॉगिन है, पद जारी रहने तक ये भूमिका प्रोफ़ाइल मिलती हैं, और पद समाप्त होने पर ये हट जाती हैं। इन्हें केवल सिस्टम प्रबंधक बदल सकता है।"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
@@ -28383,8 +28391,8 @@ msgid "To give the people who set up a room what they need, open the Room Bookin
 msgstr "कमरा सजाने वालों को उनकी ज़रूरत की जानकारी देने के लिए कमरा बुकिंग खोलें, <b>प्रिंट</b> पर क्लिक करें और <b>सेटअप शीट</b> चुनें। शीट में कमरा, समय, उद्देश्य और निवेदक, क्षमता और विवरण के साथ सेटअप, सेटअप नोट्स, उपकरण और कमरे के प्रश्नों के उत्तर दिखते हैं। इसे प्रिंट करें या <b>PDF पाएँ</b> पर क्लिक करें।"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To give the profile to another position, such as Bishop, a System Manager sets the <b>Role Profile</b> of that position type to Church Discipline. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
-msgstr "किसी दूसरे पद को, जैसे बिशप को, यह प्रोफ़ाइल देने के लिए सिस्टम प्रबंधक उस पद प्रकार की <b>भूमिका प्रोफ़ाइल</b> को कलीसियाई अनुशासन पर सेट करता है। इसे एक और अगुवे को देने के लिए सिस्टम प्रबंधक उस अगुवे के <b>उपयोगकर्ता</b> की <b>भूमिका प्रोफ़ाइल</b> में <b>कलीसियाई अनुशासन</b> जोड़ता है। अगर कोई अगुवा इनमें से किसी पद पर है, तो प्रोफ़ाइल वापस लेने के लिए वह पद समाप्त करें।"
+msgid "To give the profile to another position, such as Bishop, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of that position type. To give it to one more leader, a System Manager adds <b>Church Discipline</b> to the <b>Role Profiles</b> of the leader's <b>User</b>. If a leader holds one of these positions, end the position to take the profile away."
+msgstr "किसी दूसरे पद को, जैसे बिशप को, यह प्रोफ़ाइल देने के लिए सिस्टम प्रबंधक उस पद प्रकार की <b>भूमिका प्रोफ़ाइल</b> में <b>कलीसियाई अनुशासन</b> जोड़ता है। इसे एक और अगुवे को देने के लिए सिस्टम प्रबंधक उस अगुवे के <b>उपयोगकर्ता</b> की <b>भूमिका प्रोफ़ाइल</b> में <b>कलीसियाई अनुशासन</b> जोड़ता है। अगर कोई अगुवा इनमें से किसी पद पर है, तो प्रोफ़ाइल वापस लेने के लिए वह पद समाप्त करें।"
 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "To keep a room free, for example for repairs or a holiday, an approver of the room adds a Room Booking with the status <b>Blocked</b>. It doesn't need a Requester. If the room has no Approvers, a Church Manager blocks it."

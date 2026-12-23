@@ -140,7 +140,7 @@ Add the person's roles, such as Elder or Sunday School Teacher, in the **Positio
 
 - A position's End Date can't be before its Start Date.
 
-- A position type can give a **Role Profile** to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see [Church Discipline](church-discipline.md#give-the-leaders-access)). Only a System Manager can set the Role Profile, or give such a position to a person who has a login.
+- A position type can give **Role Profiles** to the login of each person who holds it, while the position is open. The Pastor, Elder and Deacon types give Church Discipline (see [Church Discipline](church-discipline.md#give-the-leaders-access)). Only a System Manager can set the Role Profiles, or give such a position to a person who has a login.
 
 - The **Positions Ending** report (in the Dates folder) shows the positions that end in the next 60 days.
 
