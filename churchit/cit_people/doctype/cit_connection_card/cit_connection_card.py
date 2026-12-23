@@ -43,7 +43,7 @@ CONNECTION_CARD = "Connection Card"
 
 
 class CitConnectionCard(Document):
-	"""What a guest filled in on the Connection Card web form, and the person Churchit found or added for it."""
+	"""A guest's welcome card, from the website, paper or another app, and the person Churchit found or added."""
 
 	def validate(self):
 		self.full_name = get_display_name(self.first_name, self.last_name)
