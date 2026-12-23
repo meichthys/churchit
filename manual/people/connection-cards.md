@@ -26,6 +26,8 @@ After a guest sends a card, Churchit looks for them in People:
 
 The list shows each card's status: **New** until Churchit finds or adds the person, **Processed**, or **Spam**. On a processed card, **Person** opens the person it was linked to or added, and Connections shows the follow-up cards it started. Church Manager and Church People Editor users can also enter a paper card in the desk, and Churchit handles it the same way.
 
+A card that another app sent can also be **Withdrawn**. That card is empty, because the person withdrew their request or their personal data was removed.
+
 ## What guests can tick
 
 The boxes under **I Would Like To** come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow.
@@ -66,11 +68,15 @@ When you're done, delete any photo you didn't use. Deleting a Connection Card de
 
 Churchit takes a Connection Card from someone of any age. If the person is under the **Adult Age** in **People Settings** (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first.
 
-The notice comes from the **Under the Adult Age** box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too.
+The notice comes from the **Under the Adult Age** box on the card. Churchit ticks it when your records show that the person is younger: by their birth date or, without one, by the Life Stage Child. It also ticks it when another app, such as EvangelizeIT, sends someone who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too.
 
 The web form never makes a guest give their age. A younger guest can tick the small gray **Under 18?** box, which shows your own Adult Age, and everyone else counts as an adult.
 
-## Cards from EvangelizeIT
+## Cards from other apps
+
+Another app can send your church Connection Cards too. **From App** says which app sent the card, and **Language** is the language in which the person answered. The follow-up card names the language too, so whoever contacts the person knows it.
+
+Sometimes no follow-up starts for such a card, for example because the person already has an open follow-up card. The Church Managers and Church People Editors of that church then get a notice that asks them to read the card and contact the person.
 
 EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. **How Did You Hear About Us?** starts with "EvangelizeIT:" and names the page the friend answered on. **Reply ID** ties the card to the reply in EvangelizeIT, so one reply never makes two cards.
 
@@ -80,6 +86,8 @@ The **Consent** section shows how the friend agreed to be contacted. **How They 
 
 Some of these cards have no last name. Churchit never links a card like that to someone in People. It adds a new Visitor instead, and the follow-up card asks you to get the last name.
 
-If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet.
+If a person withdraws their request in the other app, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also empties the card, and closes and empties the follow-up cards that it started. The comments, files, emails and to-dos on these cards are deleted too.
 
-If EvangelizeIT is on another website, **From Connected Site** shows which one sent the card. See [Connected Sites](connected-sites.md).
+The person stays in People, because your church may also know them in another way. The Church Managers and Church People Editors get a notice. If your church knows the person only because of this request, [remove their personal data](person.md#remove-the-personal-data-of-a-person) too.
+
+If the app is on another website, **From Connected Site** shows which one sent the card. See [Connected Sites](connected-sites.md).

@@ -20,6 +20,8 @@ Any member with a login can ask to connect an app, but only a System Manager, or
 3. In **Churches**, remove any church that shouldn't get people from this app. **Cards a Day** is the most cards the app can send in one day.
 4. Click **Approve**.
 
+Any app can ask to connect, and it chooses its own name. So go by the **App Address**, and approve only a website that you know. If you're not sure, ask the person in **Asked By**.
+
 :::caution[An app that asks for All]
 A real connection never asks for **All**. If the Allow screen says **All**, click **Deny**.
 :::
@@ -35,3 +37,5 @@ To close Churchit to every app on another website, turn off **Take Connections f
 ## Members who linked their account
 
 **Connected Site Members** lists the members who linked their account to an app. To end one member's link, delete their row. When a member's login is turned off, or their [Person](person.md) is set to Inactive or marked as deceased, the app drops the link by itself, usually within a day.
+
+Some apps only send cards and link no members. They have no rows in this list.

@@ -260,6 +260,8 @@ You can't undo Remove Personal Data.
 
 - Records about the person lose their history, comments and attachments: background checks, care requests, counseling cases, giving statements, serving assignments and others. Their Person Notes, Connection Cards, Form Responses, group join requests and the Pickup Restrictions that protect them are deleted. Their open follow-up cards are closed. Their answers and typed details on event sign-ups are removed, including on guest sign-ups made with one of their email addresses. Their Gender becomes Unknown, and the family name loses their first name.
 
+- A Connection Card from another app, such as EvangelizeIT, isn't deleted. Churchit empties it and marks it **Withdrawn**, so the app can see that the request is closed.
+
 - Emails and texts sent to the person lose their address and text. Other records that name the person keep the link but lose the person's name and email.
 
 - AI chats and suggestions about the person and their requests are deleted (see the [Foundations manual](../foundations/README.md)).
