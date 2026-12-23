@@ -36,7 +36,7 @@ def make_connected_site(host: str = "_test-app.example.com", status: str = APPRO
 	client = frappe.get_doc(
 		{
 			"doctype": "OAuth Client",
-			"app_name": f"EvangelizeIT at {host}",
+			"app_name": f"Evangelizeit at {host}",
 			"scopes": "ibt.member ibt.church",
 			"redirect_uris": f"https://{host}/evangelize/church-connected",
 			"default_redirect_uri": f"https://{host}/evangelize/church-connected",
@@ -52,7 +52,7 @@ def make_connected_site(host: str = "_test-app.example.com", status: str = APPRO
 		{
 			"doctype": SITE,
 			"oauth_client": client.name,
-			"app_title": "EvangelizeIT",
+			"app_title": "Evangelizeit",
 			"site_host": host,
 			"status": status,
 			"site_key": TEST_KEY,

@@ -1080,7 +1080,7 @@ to the user (not installed, or Raven's own permission check refuses). Do not add
 Document Notification to a Churchit doctype. Raven does not follow church scoping, so the manual
 gives Raven access by hand.
 
-Other IBTools apps on the site, such as EvangelizeIT, find Churchit only through `ibt_*` hooks in
+Other IBTools apps on the site, such as Evangelizeit, find Churchit only through `ibt_*` hooks in
 `hooks.py`, and Churchit never checks one of them by its app name. Churchit declares two:
 `ibt_people_provider` names `cit_people/people_provider.py`, through which another app hands over
 a person who asked the church to contact them (a Connection Card that keeps the app's `reference`)
@@ -1091,7 +1091,7 @@ a contract that another repository depends on: change one only with a new `INTER
 open on Frappe's Apps screen (`add_to_apps_screen`, through `portal.nav.get_other_apps`), never by
 name.
 
-An IBTools app on another website, such as EvangelizeIT on a hosted site, connects through
+An IBTools app on another website, such as Evangelizeit on a hosted site, connects through
 `cit_people/connected_sites.py` (Manual: People, Connected Sites). The app's server registers with
 the guest call `ibt_people.register_site`. That makes a public OAuth Client with the scopes
 `ibt.member` and `ibt.church`, and a `Cit Connected Site` with a site key in a Password field, which
@@ -1116,7 +1116,7 @@ key never changes. A sign-in approves nothing when Frappe can skip the Allow scr
 Authorization in OAuth Settings, or on the client), so the site waits for an approver. When the
 switch is off, registration, sign-in, cards and facts are refused, but withdrawals, status checks,
 unlinks and disconnects still go through, so a friend's withdrawal always reaches the church.
-EvangelizeIT refuses a long title or contact line, or one with `<` or `>`, so send them through
+Evangelizeit refuses a long title or contact line, or one with `<` or `>`, so send them through
 `clean_text`. `refuse_framing_of_sign_in` stops other sites from framing Frappe's OAuth pages.
 `tell_approvers` sends the notices, and the daily `remove_unused_registrations` removes
 registrations that nobody signed in to and sign-ins that no app finished.

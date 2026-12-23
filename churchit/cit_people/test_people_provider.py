@@ -45,7 +45,7 @@ def make_contact(reference: str, **values) -> dict:
 	"""A contact as another app hands it over: a friend who agreed on the page, with no church news."""
 	return {
 		"reference": reference,
-		"source_app": "EvangelizeIT",
+		"source_app": "Evangelizeit",
 		"first_name": "_Test Friend",
 		"last_name": None,
 		"email": None,
@@ -53,7 +53,7 @@ def make_contact(reference: str, **values) -> dict:
 		"address": None,
 		"message": None,
 		"wants": ["pray"],
-		"how_heard": "EvangelizeIT: The Romans Road",
+		"how_heard": "Evangelizeit: The Romans Road",
 		"church": None,
 		"language": "en",
 		"church_news": False,
@@ -150,7 +150,7 @@ class TestReceiveContact(PeopleProviderTestCase):
 		self.assertEqual(card.first_name, "_Test Friend")
 		self.assertEqual(card.last_name, "Rivers")
 		self.assertEqual(card.email, "_test_provider_fields@example.com")
-		self.assertEqual(card.how_heard, "EvangelizeIT: The Romans Road")
+		self.assertEqual(card.how_heard, "Evangelizeit: The Romans Road")
 		self.assertTrue(card.message.startswith("_Test Please call after six."))
 		self.assertEqual(card.consent_method, "Web Form")
 		self.assertEqual(card.consent_wording, "_Test consent text, version 1")
@@ -197,7 +197,7 @@ class TestReceiveContact(PeopleProviderTestCase):
 		self.assertEqual(get_datetime(card.consented_at), expected)
 
 	def test_a_long_how_heard_is_cut_to_fit(self):
-		card = self.receive("_test-provider-long", how_heard="EvangelizeIT: " + "x" * 200)
+		card = self.receive("_test-provider-long", how_heard="Evangelizeit: " + "x" * 200)
 		self.assertEqual(len(card.how_heard), 140)
 
 	def test_a_processed_card_records_church_news_as_the_person_agreed(self):

@@ -85,6 +85,7 @@ from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site impo
 from churchit.cit_people.doctype.cit_person.test_cit_person import ensure_outgoing_email_account
 from churchit.cit_people.membership import INACTIVE
 from churchit.cit_people.test_people_provider import make_contact
+from churchit.patches.v2_0 import write_the_name_evangelizeit
 from churchit.patches.v2_0.allow_connected_sites import execute as allow_connected_sites
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_person, make_two_churches
 
@@ -326,7 +327,7 @@ class ConnectedSitesTestCase(RollbackEachTest):
 		self.assertEqual(answer.get("exc_type") or answer["errors"][0]["type"], error.__name__, answer)
 		self.assertEqual(response.status_code, error.http_status_code)
 
-	def register(self, redirect_uri: str = REDIRECT_URI, app: str = "EvangelizeIT", **send) -> frappe._dict:
+	def register(self, redirect_uri: str = REDIRECT_URI, app: str = "Evangelizeit", **send) -> frappe._dict:
 		"""register_site, as the app's server calls it: {"site", "key", "title", "interface"}."""
 		response = self.send(REGISTER_PATH, json={"app": app, "redirect_uri": redirect_uri}, **send)
 		return frappe._dict(self.get_message(response))
@@ -512,16 +513,38 @@ class TestRegisterSite(ConnectedSitesTestCase):
 		self.assertTrue(client.is_public_client())
 		self.assertFalse(client.skip_authorization)
 		self.assertEqual(
-			(client.app_name, client.redirect_uris), ("EvangelizeIT at evangelize.example.org", REDIRECT_URI)
+			(client.app_name, client.redirect_uris), ("Evangelizeit at evangelize.example.org", REDIRECT_URI)
 		)
 
 		site = frappe.get_doc(SITE, answer.site)
 		self.assertEqual(
 			(site.status, site.site_host, site.app_title),
-			(REGISTERED, "evangelize.example.org", "EvangelizeIT"),
+			(REGISTERED, "evangelize.example.org", "Evangelizeit"),
 		)
 		self.assertEqual(get_decrypted_password(SITE, answer.site, "site_key"), answer.key)
 		self.assertEqual(answer.interface, 1)
+
+	def test_the_old_spelling_of_the_app_connects_under_the_new_one(self):
+		answer = self.register(app="EvangelizeIT")
+
+		self.assertEqual(frappe.db.get_value(SITE, answer.site, "app_title"), "Evangelizeit")
+		self.assertEqual(
+			frappe.db.get_value("OAuth Client", answer.site, "app_name"),
+			"Evangelizeit at evangelize.example.org",
+		)
+
+	def test_the_patch_shows_the_new_spelling_of_the_app(self):
+		site = make_connected_site()
+		frappe.db.set_value(SITE, site.name, "app_title", "EvangelizeIT")
+		frappe.db.set_value("OAuth Client", site.name, "app_name", "EvangelizeIT at _test-app.example.com")
+
+		write_the_name_evangelizeit.execute()
+
+		self.assertEqual(frappe.db.get_value(SITE, site.name, "app_title"), "Evangelizeit")
+		self.assertEqual(
+			frappe.db.get_value("OAuth Client", site.name, "app_name"),
+			"Evangelizeit at _test-app.example.com",
+		)
 
 	def test_the_switch_and_the_app_are_checked(self):
 		self.assertRefused(
@@ -529,7 +552,7 @@ class TestRegisterSite(ConnectedSitesTestCase):
 		)
 		frappe.db.set_single_value(SETTINGS, "allow_connected_sites", 0)
 		self.assertRefused(
-			self.send(REGISTER_PATH, json={"app": "EvangelizeIT", "redirect_uri": REDIRECT_URI}),
+			self.send(REGISTER_PATH, json={"app": "Evangelizeit", "redirect_uri": REDIRECT_URI}),
 			ConnectedSitesOff,
 		)
 
@@ -552,7 +575,7 @@ class TestRegisterSite(ConnectedSitesTestCase):
 		with patch.dict(frappe.conf, {"developer_mode": 0, "allow_tests": 0}):
 			for index, redirect_uri in enumerate(bad):
 				# Each address from its own IP, so that the rate limit of 10 an hour does not answer first.
-				body = {"app": "EvangelizeIT", "redirect_uri": redirect_uri}
+				body = {"app": "Evangelizeit", "redirect_uri": redirect_uri}
 				response = self.send(REGISTER_PATH, json=body, ip=f"{self.ip}-{index}")
 				self.assertRefused(response, InvalidRedirect)
 			self.register()
@@ -569,7 +592,7 @@ class TestRegisterSite(ConnectedSitesTestCase):
 		# The refusal is Frappe's own, and in developer_mode Frappe writes an Error Log for it.
 		with patch.dict(frappe.conf, {"developer_mode": 0}):
 			self.assertRefused(
-				self.send(REGISTER_PATH, json={"app": "EvangelizeIT", "redirect_uri": REDIRECT_URI}),
+				self.send(REGISTER_PATH, json={"app": "Evangelizeit", "redirect_uri": REDIRECT_URI}),
 				frappe.RateLimitExceededError,
 			)
 		self.register(ip=f"{self.ip}-other")
@@ -607,7 +630,7 @@ class TestRegisterSite(ConnectedSitesTestCase):
 		site = make_connected_site()
 		frappe.get_doc("OAuth Client", site.name).save(ignore_permissions=True)
 		renamed = frappe.get_doc("OAuth Client", site.name)
-		renamed.app_name = "EvangelizeIT <b>at</b> app.example.org"
+		renamed.app_name = "Evangelizeit <b>at</b> app.example.org"
 		self.assertRaises(AppNotAllowed, renamed.save, ignore_permissions=True)
 
 	def test_a_scope_counts_as_the_allow_screen_shows_it(self):
@@ -1362,7 +1385,7 @@ class TestNotices(ConnectedSitesTestCase):
 		self.ask(self.member, site)
 		self.ask(self.branch_manager, site)
 
-		subject = "EvangelizeIT at evangelize.example.org asks to connect to your church site"
+		subject = "Evangelizeit at evangelize.example.org asks to connect to your church site"
 		recipients = self.emailed(site.site)
 		for approver in (self.approver, self.manager):
 			self.assertEqual(self.notices(approver, site.site), [subject], approver)
@@ -1379,7 +1402,7 @@ class TestNotices(ConnectedSitesTestCase):
 
 		self.assertEqual(
 			self.notices(self.manager, site.site),
-			[f"{self.approver} connected EvangelizeIT at evangelize.example.org to your church site"],
+			[f"{self.approver} connected Evangelizeit at evangelize.example.org to your church site"],
 		)
 		self.assertEqual(self.emailed(site.site), [])
 
@@ -1392,7 +1415,7 @@ class TestNotices(ConnectedSitesTestCase):
 
 		self.assertEqual(
 			self.notices(self.manager, approved.name),
-			["EvangelizeIT at _test-app.example.com stopped its connection"],
+			["Evangelizeit at _test-app.example.com stopped its connection"],
 		)
 		self.assertEqual(self.notices(self.manager, waiting.name), [])
 		self.assertEqual(self.emailed(approved.name), [])
