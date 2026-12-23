@@ -3158,13 +3158,14 @@ The other app knows its card only by the `reference`, on this site and from anot
 `people_provider.get_contact_status` answers `waiting` for a New card, `done` for a processed one whose
 person is still there, `unknown` when no card has the reference, and `gone` for everything else.
 `withdraw_contact` works in every status: it takes back the Church News that the card gave, empties the
-card and tells the church office. It locks the card first. When the card's job ended while it waited, it
-raises `DocumentLockedError`, because its older snapshot does not show what the job made, and the other
-app calls again. When staff deleted the card by hand, `privacy.forget_deleted_cards` deletes the copy that
-Frappe keeps in Deleted Documents, and the copies of what they deleted from the card before. It takes a
-whole UUID and the sender of the card, so no app reaches the copy of a card that another one sent. Frappe
-gives the number of the last record again, so a delete by number counts only the copies made while that
-record was there.
+card and tells the church office. One runs at a time, because each locks the place of its card's
+notices, where another one leaves its own. So it locks the row of the card's DocType first and then the
+card. When the card's job ended while it waited, it raises `DocumentLockedError`, because its older
+snapshot does not show what the job made, and the other app calls again. When staff deleted the card by
+hand, `privacy.forget_deleted_cards` deletes the copy that Frappe keeps in Deleted Documents, and the
+copies of what they deleted from the card before. It takes a whole UUID and the sender of the card, so
+no app reaches the copy of a card that another one sent. Frappe gives the number of the last record
+again, so a delete by number counts only the copies made while that record was there.
 
 `privacy.empty_card` is the one way to empty a card. Removing a person's data uses it too, for a card
 that has a `reference`, so the other app hears `gone`; a card without one is deleted. The card gets the

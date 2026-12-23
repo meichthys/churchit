@@ -297,6 +297,9 @@ def withdraw_contact(reference: str) -> None:
 
 	A second call does nothing, and nor does one with a reference that no card has or had.
 	"""
+	# One withdrawal at a time. Each deletes the notices about its card and so locks the place where another one
+	# leaves its own: two at once would end in a deadlock.
+	frappe.db.get_value("DocType", CARD, "name", for_update=True)
 	card = get_card(reference, for_update=True)
 	if is_reference(reference):
 		forget_deleted_cards(reference, card and card.connected_site)

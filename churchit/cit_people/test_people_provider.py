@@ -568,6 +568,16 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		self.withdraw(card.reference.upper())
 		self.assertEqual(len(self.get_deleted_cards()), len(copies) - 1)
 
+	def test_two_withdrawals_at_once_wait_for_each_other(self):
+		"""Each locks a row that they share, before anything else, so none holds what the other needs."""
+		card = self.receive()
+
+		with patch.object(frappe.db, "get_values", wraps=frappe.db.get_values) as get_values:
+			self.withdraw(card.reference)
+
+		locked = [read.args[:2] for read in get_values.mock_calls if read.kwargs.get("for_update")]
+		self.assertEqual(locked[:2], [("DocType", CARD), (CARD, {"reference": card.reference})])
+
 	def test_a_withdrawal_that_waited_for_the_cards_job_fails_and_changes_nothing(self):
 		"""Its transaction is older than what the job made, so it would leave the follow-up as it is."""
 		card = self.process(self.receive(last_name="Stale"))
