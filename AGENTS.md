@@ -134,6 +134,11 @@ a login, and `PRSN-.####` names are a counter anyone can walk.
   no different: Frappe measures the `church` the caller sent, so
   `church_scope.refuse_changing_another_churches_record` refuses a save (from `ensure_church`), a
   cancel or an update after submit when the user cannot see the church stored on the record.
+- A **row of a table** can be sent by itself (`/api/resource/Cit Position/<row>`, `frappe.client.save`).
+  Frappe asks only for write on the record, and the record's `validate` then sees no change. A record
+  can also be sent with the name of another record's row, and Frappe then moves that row, with no check
+  of the record that loses it. `churchit/table_rows.py`, document events on every doctype, refuses both
+  for the rows of each Churchit record, so a check in `validate` can count on seeing every change of a row.
 - A **module-level function taking a name** is not checked at all. `frappe.get_doc`,
   `frappe.db.get_value` and `frappe.qb` check nothing. Add the check yourself, against the record
   the caller named:

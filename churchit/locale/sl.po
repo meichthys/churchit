@@ -7322,6 +7322,10 @@ msgstr "Prostor lahko zaprosite za največ en dan naenkrat. Pisarna odgovori na 
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Seznam: vsaka nova ponovitev kopira te osebe. Tukaj se ne štejejo kot udeležba."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Vrstica tega zapisa ({0}) pripada drugemu zapisu."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Najprej shranite nastavitve, nato uporabite priporočeni seznam."
 
 msgid "Save the song first."
 msgstr "Najprej shranite pesem."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Shranite celoten zapis ({0}), ne le ene vrstice."
 
 msgid "Saved"
 msgstr "Shranjeno"

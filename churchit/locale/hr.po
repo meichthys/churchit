@@ -7322,6 +7322,10 @@ msgstr "Prostorija se može tražiti najviše za jedan dan odjednom. Ured odgova
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Popis: svako novo ponavljanje kopira ove osobe. One se ovdje ne računaju kao prisutnost."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Redak ovog zapisa ({0}) pripada drugom zapisu."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Prvo spremite postavke, zatim koristite preporučeni popis."
 
 msgid "Save the song first."
 msgstr "Prvo spremite pjesmu."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Spremite cijeli zapis ({0}), a ne samo jedan redak."
 
 msgid "Saved"
 msgstr "Spremljeno"

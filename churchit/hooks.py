@@ -486,15 +486,26 @@ doc_events = {
 	"*": {
 		# Only someone across every church changes a lookup that every church picks from (church_access.GLOBAL_LOOKUPS).
 		"validate": [
+			"churchit.table_rows.refuse_changing_a_row_alone",
+			"churchit.table_rows.refuse_rows_of_other_records",
 			"churchit.church_scope.ensure_church",
 			"churchit.cit_foundations.church_access.refuse_changing_global_lookup",
 		],
 		"before_rename": "churchit.cit_foundations.church_access.refuse_changing_global_lookup",
-		"before_cancel": "churchit.church_scope.refuse_changing_another_churches_record",
-		"before_update_after_submit": "churchit.church_scope.refuse_changing_another_churches_record",
+		"before_cancel": [
+			"churchit.table_rows.refuse_changing_a_row_alone",
+			"churchit.table_rows.refuse_rows_of_other_records",
+			"churchit.church_scope.refuse_changing_another_churches_record",
+		],
+		"before_update_after_submit": [
+			"churchit.table_rows.refuse_changing_a_row_alone",
+			"churchit.table_rows.refuse_rows_of_other_records",
+			"churchit.church_scope.refuse_changing_another_churches_record",
+		],
 		"on_update": "churchit.cit_people.summaries.on_change",
 		"on_cancel": "churchit.cit_people.summaries.on_change",
 		"on_trash": [
+			"churchit.table_rows.refuse_changing_a_row_alone",
 			"churchit.church_scope.refuse_deleting_another_churches_record",
 			"churchit.cit_foundations.church_access.refuse_changing_global_lookup",
 			"churchit.cit_people.summaries.on_change",

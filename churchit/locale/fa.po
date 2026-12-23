@@ -7322,6 +7322,10 @@ msgstr "یک اتاق را حداکثر برای یک روز در هر بار م
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "یک فهرست: هر بار برگزاری جدید این افراد را کپی می‌کند. اینجا به حساب حضور نمی‌آیند."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "یک ردیف از این {0} متعلق به رکورد دیگری است."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "ابتدا تنظیمات را ذخیره کنید، سپس از فهر�
 
 msgid "Save the song first."
 msgstr "ابتدا سرود را ذخیره کنید."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "کل {0} را ذخیره کنید، نه یک ردیف از آن را."
 
 msgid "Saved"
 msgstr "ذخیره شد"

@@ -7322,6 +7322,10 @@ msgstr "Chumba kinaweza kuombwa kwa muda usiozidi siku moja kwa kila ombi. Ofisi
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Orodha ya kudumu: kila mara mpya ya shughuli inanakili watu hawa. Hawahesabiwi kama mahudhurio hapa."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Katika {0}, kuna safu mlalo ambayo ni ya rekodi nyingine."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Hifadhi mipangilio kwanza, kisha utumie orodha inayopendekezwa."
 
 msgid "Save the song first."
 msgstr "Hifadhi wimbo kwanza."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Hifadhi {0} nzima, si safu mlalo yake moja tu."
 
 msgid "Saved"
 msgstr "Zilizohifadhiwa"

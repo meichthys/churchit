@@ -7322,6 +7322,10 @@ msgstr "အခန်းတစ်ခုကို တစ်ကြိမ်လျ�
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "အမည်စာရင်း: ပွဲကြိမ်အသစ်တိုင်းသည် ဤလူများကို ကူးယူပါသည်။ ၎င်းတို့ကို ဤနေရာတွင် တက်ရောက်မှုအဖြစ် မရေတွက်ပါ။"
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "ဤ {0} ၏ အတန်းတစ်ခုသည် အခြားမှတ်တမ်းတစ်ခုနှင့် သက်ဆိုင်ပါသည်။"
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "ဆက်တင်များကို အရင်သိမ်းပ�
 
 msgid "Save the song first."
 msgstr "သီချင်းကို ဦးစွာ သိမ်းပါ။"
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "{0} တစ်ခုလုံးကို သိမ်းပါ၊ အတန်းတစ်ခုတည်းကို မသိမ်းပါနှင့်။"
 
 msgid "Saved"
 msgstr "သိမ်းပြီး"

@@ -7322,6 +7322,10 @@ msgstr "O sală poate fi cerută pentru cel mult o zi odată. Secretariatul răs
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "O listă de persoane: fiecare apariție nouă copiază aceste persoane. Ele nu se numără aici ca prezență."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Un rând al acestei înregistrări ({0}) aparține altei înregistrări."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Salvați mai întâi setările, apoi folosiți lista recomandată."
 
 msgid "Save the song first."
 msgstr "Salvați mai întâi cântarea."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Salvați {0} în întregime, nu doar un rând."
 
 msgid "Saved"
 msgstr "Salvat"

@@ -7322,6 +7322,10 @@ msgstr "Egy termet legfeljebb egy napra lehet kérni egyszerre. Az iroda válasz
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Névsor: minden új előfordulás átmásolja ezeket a személyeket. Itt nem számítanak jelenlétnek."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Ennek a(z) {0} rekordnak az egyik sora egy másik rekordhoz tartozik."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Először mentse a beállításokat, azután használja az ajánlott lis
 
 msgid "Save the song first."
 msgstr "Előbb mentse az éneket."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "A teljes {0} rekordot mentse, ne csak egy sorát."
 
 msgid "Saved"
 msgstr "Mentve"

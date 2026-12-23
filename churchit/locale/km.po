@@ -7322,6 +7322,10 @@ msgstr "អាចសុំបន្ទប់បានរហូតដល់មួ
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "បញ្ជីឈ្មោះ៖ ការកើតឡើងថ្មីនីមួយៗចម្លងមនុស្សទាំងនេះ។ ពួកគេមិនរាប់ជាវត្តមាននៅទីនេះទេ។"
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "ជួរមួយនៃ {0} នេះ ជារបស់កំណត់ត្រាផ្សេង។"
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "សូមរក្សាទុកការកំណត់ជាមុន
 
 msgid "Save the song first."
 msgstr "សូមរក្សាទុកចម្រៀងជាមុន។"
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "សូមរក្សាទុក {0} ទាំងមូល មិនមែនតែមួយជួរទេ។"
 
 msgid "Saved"
 msgstr "បានរក្សាទុក"

@@ -7322,6 +7322,10 @@ msgstr "Приміщення можна попросити не більше н�
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Список осіб: кожне нове повторення копіює цих людей. Тут вони не враховуються як відвідуваність."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Один із рядків цього запису («{0}») належить іншому запису."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Спершу збережіть налаштування, потім с�
 
 msgid "Save the song first."
 msgstr "Спершу збережіть пісню."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Зберігайте «{0}» цілком, а не один рядок."
 
 msgid "Saved"
 msgstr "Збережено"

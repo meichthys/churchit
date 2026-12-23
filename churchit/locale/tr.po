@@ -7322,6 +7322,10 @@ msgstr "Bir oda en fazla bir gün için istenebilir. Ofis, onay gerektiren bir t
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Bir liste: her yeni tekrar bu bireyleri kopyalar. Burada katılım olarak sayılmazlar."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Bu {0} kaydının bir satırı başka bir kayda ait."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Önce ayarları kaydedin, sonra önerilen listeyi kullanın."
 
 msgid "Save the song first."
 msgstr "Önce ilahiyi kaydedin."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Tek bir satırı değil, {0} kaydının tamamını kaydedin."
 
 msgid "Saved"
 msgstr "Kaydedildi"

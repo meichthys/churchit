@@ -7322,6 +7322,10 @@ msgstr "يمكن طلب القاعة لمدة يوم واحد كحد أقصى ف
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "قائمة أسماء: كل تكرار جديد ينسخ هؤلاء الأشخاص. لا يُحتسبون حضورًا هنا."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "يوجد في هذا السجل ({0}) صف يخص سجلًا آخر."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "احفظ الإعدادات أولًا، ثم استخدم القائم�
 
 msgid "Save the song first."
 msgstr "احفظ الترنيمة أولًا."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "احفظ السجل كله ({0})، لا صفًا واحدًا منه."
 
 msgid "Saved"
 msgstr "محفوظ"

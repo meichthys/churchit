@@ -7322,6 +7322,10 @@ msgstr "Có thể xin một phòng tối đa một ngày mỗi lần. Văn phòn
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Một danh sách: mỗi lần diễn ra mới sao chép những người này. Họ không được tính là tham dự ở đây."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Một dòng của {0} này thuộc về một bản ghi khác."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Hãy lưu cài đặt trước, rồi dùng danh sách được khuyến
 
 msgid "Save the song first."
 msgstr "Hãy lưu bài hát trước."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Hãy lưu toàn bộ {0}, không phải một dòng của nó."
 
 msgid "Saved"
 msgstr "Đã lưu"

@@ -7324,6 +7324,10 @@ msgstr "一次最多可以申請一天的場地。需要核准的申請，辦公
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "名冊：每個新的場次都會複製這些人員。他們在這裡不計入出席。"
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "這個 {0} 有一列屬於另一筆記錄。"
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23317,6 +23321,10 @@ msgstr "請先儲存設定，再使用建議清單。"
 
 msgid "Save the song first."
 msgstr "請先儲存詩歌。"
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "請儲存整個 {0}，而不是其中一列。"
 
 msgid "Saved"
 msgstr "已儲存"

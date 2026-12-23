@@ -9165,6 +9165,11 @@ msgstr ""
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr ""
 
+#: churchit/table_rows.py:48
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr ""
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 #: churchit/cit_communications/doctype/cit_bulletin_settings/cit_bulletin_settings.json:199
@@ -31504,6 +31509,11 @@ msgstr ""
 #: churchit/cit_ministries/doctype/cit_song/cit_song.js:84
 #: churchit/cit_ministries/doctype/cit_song/cit_song.js:161
 msgid "Save the song first."
+msgstr ""
+
+#: churchit/table_rows.py:32
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
 msgstr ""
 
 #: churchit/cit_people/page/rolodex/rolodex.js:1135

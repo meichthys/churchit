@@ -7322,6 +7322,10 @@ msgstr "Ruangan dapat diminta paling lama satu hari setiap kali. Kantor gereja m
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Daftar peserta tetap: setiap kegiatan baru yang dibuat menyalin orang-orang ini. Mereka tidak dihitung sebagai kehadiran di sini."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Satu baris pada {0} ini milik data lain."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Simpan pengaturan dulu, lalu pakai daftar yang direkomendasikan."
 
 msgid "Save the song first."
 msgstr "Simpan lagu terlebih dahulu."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Simpan seluruh {0}, bukan satu barisnya saja."
 
 msgid "Saved"
 msgstr "Disimpan"

@@ -7322,6 +7322,10 @@ msgstr "En lokal kan efterfrågas för högst en dag åt gången. Expeditionen s
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "En lista: varje ny förekomst kopierar de här personerna. De räknas inte som närvaro här."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "En rad i den här posten ({0}) hör till en annan post."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Spara först inställningarna och använd sedan den rekommenderade lista
 
 msgid "Save the song first."
 msgstr "Spara sången först."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Spara hela posten {0}, inte bara en rad av den."
 
 msgid "Saved"
 msgstr "Sparad"

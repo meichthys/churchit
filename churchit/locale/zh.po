@@ -7322,6 +7322,10 @@ msgstr "每次申请房间最多一天。需要审批的申请由办公室回复
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "名册：每次新生成的聚会都会复制这些人员。他们在这里不计入出席。"
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "此{0}中有一行属于另一条记录。"
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "请先保存设置，然后再使用推荐列表。"
 
 msgid "Save the song first."
 msgstr "请先保存诗歌。"
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "请保存整个{0}，而不是其中一行。"
 
 msgid "Saved"
 msgstr "已保存"

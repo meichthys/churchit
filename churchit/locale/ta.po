@@ -7322,6 +7322,10 @@ msgstr "ஒரு நேரத்தில் ஒரு நாள் வரை �
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "ஒரு பட்டியல்: ஒவ்வொரு புதிய கூடுகையும் இந்த நபர்களை நகலெடுக்கிறது. அவர்கள் இங்கே வருகையாகக் கணக்கிடப்படுவதில்லை."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "இந்த {0} பதிவின் ஒரு வரிசை வேறொரு பதிவுக்குச் சொந்தமானது."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "முதலில் அமைப்புகளைச் சேமி�
 
 msgid "Save the song first."
 msgstr "முதலில் பாடலைச் சேமிக்கவும்."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "{0} முழுவதையும் சேமிக்கவும், அதன் ஒரு வரிசையை மட்டும் அல்ல."
 
 msgid "Saved"
 msgstr "சேமிக்கப்பட்டது"

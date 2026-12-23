@@ -7322,6 +7322,10 @@ msgstr "Xonani bir vaqtda koʻpi bilan bir kunga soʻrash mumkin. Maʼqullashni 
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Roʻyxat: har bir yangi takrorlanish bu odamlarni nusxalaydi. Ular bu yerda davomat hisoblanmaydi."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Ushbu {0} yozuvining bir qatori boshqa yozuvga tegishli."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Avval sozlamalarni saqlang, soʻng tavsiya etilgan roʻyxatdan foydalani
 
 msgid "Save the song first."
 msgstr "Avval qoʻshiqni saqlang."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Bitta qatorini emas, butun {0} ni saqlang."
 
 msgid "Saved"
 msgstr "Saqlandi"

@@ -7322,6 +7322,10 @@ msgstr "कमरा एक बार में अधिकतम एक दि
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "एक नामावली: हर नई आवृत्ति इन लोगों की प्रति बनाती है। वे यहाँ उपस्थिति में नहीं गिने जाते।"
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "इस {0} की एक पंक्ति किसी दूसरे रिकॉर्ड की है।"
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "पहले सेटिंग्स सहेजें, फिर स�
 
 msgid "Save the song first."
 msgstr "पहले गीत सहेजें।"
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "{0} को पूरा सहेजें, उसकी केवल एक पंक्ति नहीं।"
 
 msgid "Saved"
 msgstr "सहेजा गया"

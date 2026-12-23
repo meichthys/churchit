@@ -7322,6 +7322,10 @@ msgstr "장소는 한 번에 최대 하루까지 요청할 수 있습니다. 승
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "명단입니다: 새 회차마다 이 사람들을 복사합니다. 여기서는 출석으로 계산되지 않습니다."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "이 {0}의 한 행이 다른 기록에 속해 있습니다."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "먼저 설정을 저장한 다음 권장 목록을 사용하십시오."
 
 msgid "Save the song first."
 msgstr "먼저 찬양을 저장하십시오."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "한 행이 아니라 {0} 전체를 저장하십시오."
 
 msgid "Saved"
 msgstr "저장됨"

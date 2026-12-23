@@ -7322,6 +7322,10 @@ msgstr "Une salle peut être demandée pour une journée au plus à la fois. Le 
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Une liste nominative : chaque nouvelle occurrence copie ces personnes. Elles ne comptent pas comme présentes ici."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Une ligne de cette fiche ({0}) appartient à une autre fiche."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Enregistrez d'abord les paramètres, puis utilisez la liste recommandée
 
 msgid "Save the song first."
 msgstr "Enregistrez d'abord le chant."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Enregistrez la fiche entière ({0}), pas seulement une ligne."
 
 msgid "Saved"
 msgstr "Enregistré"

@@ -7322,6 +7322,10 @@ msgstr "Et lokale kan bestilles for opptil én dag om gangen. Kontoret svarer p�
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "En vaktliste: hver nye forekomst kopierer disse personene. De teller ikke som oppmøte her."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "En rad i denne oppføringen ({0}) hører til en annen oppføring."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Lagre innstillingene først, og bruk så den anbefalte listen."
 
 msgid "Save the song first."
 msgstr "Lagre sangen først."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Lagre hele {0}, ikke bare én rad."
 
 msgid "Saved"
 msgstr "Lagret"

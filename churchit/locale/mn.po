@@ -7322,6 +7322,10 @@ msgstr "Өрөөг нэг удаад хамгийн ихдээ нэг өдрөө
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Нэрсийн жагсаалт: шинэ давтагдсан цуглаан бүр эдгээр хүмүүсийг хуулна. Тэд энд ирц болж тоологдохгүй."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Энэ «{0}» бүртгэлийн нэг мөр өөр бүртгэлд харьяалагдаж байна."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Эхлээд тохиргоог хадгалаад дараа нь са�
 
 msgid "Save the song first."
 msgstr "Эхлээд дууг хадгална уу."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Нэг мөрийг биш, «{0}» бүртгэлийг бүтнээр нь хадгална уу."
 
 msgid "Saved"
 msgstr "Хадгалсан"

@@ -7322,6 +7322,10 @@ msgstr "'n Lokaal kan vir hoogstens een dag op 'n slag gevra word. Die kantoor b
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "'n Rooster: elke nuwe voorkoms kopieer hierdie mense. Hulle tel nie hier as bywoning nie."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "'n Ry van hierdie {0} behoort aan 'n ander rekord."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Stoor eers die instellings, gebruik dan die aanbevole lys."
 
 msgid "Save the song first."
 msgstr "Stoor eers die lied."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Stoor die hele {0}, nie een ry daarvan nie."
 
 msgid "Saved"
 msgstr "Gestoor"

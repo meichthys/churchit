@@ -7322,6 +7322,10 @@ msgstr "Huonetta voi pyytää enintään yhdeksi päiväksi kerrallaan. Toimisto
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Luettelo: jokainen uusi toistokerta kopioi nämä ihmiset. Ne eivät lasketa tässä osallistumiseksi."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Yksi tämän tietueen ({0}) rivi kuuluu toiseen tietueeseen."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Tallenna ensin asetukset ja käytä sitten suositeltua listaa."
 
 msgid "Save the song first."
 msgstr "Tallenna laulu ensin."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Tallenna koko {0}, ei vain yhtä sen riviä."
 
 msgid "Saved"
 msgstr "Tallennettu"

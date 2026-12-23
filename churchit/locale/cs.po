@@ -7322,6 +7322,10 @@ msgstr "O místnost lze požádat nejvýše na jeden den najednou. Žádost, kte
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Soupis: každý nový výskyt zkopíruje tyto lidi. Zde se nepočítají jako účast."
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Řádek tohoto záznamu ({0}) patří k jinému záznamu."
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "Nejdřív uložte nastavení a pak použijte doporučený seznam."
 
 msgid "Save the song first."
 msgstr "Nejprve uložte píseň."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Uložte celý záznam ({0}), ne jen jeden řádek."
 
 msgid "Saved"
 msgstr "Uloženo"

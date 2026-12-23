@@ -7322,6 +7322,10 @@ msgstr "ขอใช้ห้องได้ครั้งละไม่เก
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "รายชื่อประจำ: แต่ละครั้งที่เกิดขึ้นใหม่จะคัดลอกบุคคลเหล่านี้ ไม่นับเป็นการเข้าร่วมที่นี่"
 
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "แถวหนึ่งของ {0} นี้เป็นของระเบียนอื่น"
+
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
 msgid "A row replaces the whole set above for that church, so set every option in it."
@@ -23315,6 +23319,10 @@ msgstr "บันทึกการตั้งค่าก่อน แล้�
 
 msgid "Save the song first."
 msgstr "โปรดบันทึกเพลงก่อน"
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "โปรดบันทึก {0} ทั้งรายการ ไม่ใช่แถวเดียว"
 
 msgid "Saved"
 msgstr "บันทึกแล้ว"
