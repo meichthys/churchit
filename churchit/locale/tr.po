@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit, Pazar Sabah Tapınması, Dua Buluşması, Rab'bin Sofrası, Vaftiz ve Grup Buluşması gibi faaliyet türleriyle başlar. Kurulum klasöründeki <b>Faaliyet Türleri</b> altında daha fazlasını ekleyebilirsiniz."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit her yaştan kişinin Tanışma Kartını kabul eder. Kişi <b>Birey Ayarları</b>'ndaki <b>Yetişkinlik Yaşı</b>'nın (başlangıçta 18) altındaysa kart turuncu bir uyarı gösterir ve takip kartı da bir uyarıyla başlar. Böylece takip eden kişi önce bir ebeveyn veya vasi ile konuşur."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit her yaştan kişinin Tanışma Kartını kabul eder. Kişi <b>Birey Ayarları</b>'ndaki <b>Yetişkinlik Yaşı</b>'nın (başlangıçta 18) altındaysa kart bir not gösterir ve takip kartı da bir notla başlar. Önce bir ebeveyni veya vasisi ile konuşmak iyi olur."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit bu sitede yapay zekâ erişimini (MCP) kapattı"
@@ -26684,7 +26684,7 @@ msgstr "Yayınlanmamış bir vaazın notları ve her Yazıya Dökülmüş Metin 
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "Uyarı, karttaki <b>Yetişkinlik Yaşının Altında</b> kutusundan gelir. Kart, Yaşam Evresi Çocuk olan bir bireye bağlandığında ve EvangelizeIT yaşının daha küçük olduğunu söyleyen bir arkadaşı gönderdiğinde Churchit bu kutuyu işaretler. Yaşı küçük birinin kâğıt kartını girerken kaydetmeden önce kutuyu işaretleyin, böylece takip kartı da uyarıyı alır."
+msgstr "Not, karttaki <b>Yetişkinlik Yaşının Altında</b> kutusundan gelir. Kart, Yaşam Evresi Çocuk olan bir bireye bağlandığında ve EvangelizeIT yaşının daha küçük olduğunu söyleyen bir arkadaşı gönderdiğinde Churchit bu kutuyu işaretler. Yaşı küçük birinin kâğıt kartını girerken kaydetmeden önce kutuyu işaretleyin, böylece takip kartı da notu alır."
 
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -27696,12 +27696,12 @@ msgstr "Bu birey check-out yaptı, bu yüzden check-in'i geri alınamaz."
 msgid "This person is also on row {0}."
 msgstr "Bu birey {0}. satırda da var."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Bu kişi, Birey Ayarları'ndaki Yetişkinlik Yaşı'nın altında. Biri onunla iletişime geçmeden önce bir ebeveyni veya vasisi ile konuşun."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Bu kişi, Birey Ayarları'ndaki Yetişkinlik Yaşı'nın altında. Önce bir ebeveyni veya vasisi ile konuşmak iyi olur."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Bu kişi {0} olan yetişkinlik yaşının altında. Onunla iletişime geçmeden önce bir ebeveyni veya vasisi ile konuşun."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Bu kişi {0} olan yetişkinlik yaşının altında. Önce bir ebeveyni veya vasisi ile konuşmak iyi olur."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"

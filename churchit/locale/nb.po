@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit starter med arrangementstyper som søndagsgudstjeneste, bønnemøte, nattverd, dåp og gruppemøte. Du kan legge til flere under <b>Arrangementstyper</b> i mappen Oppsett."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit tar imot et Kontaktkort fra personer i alle aldre. Hvis personen er under <b>Voksenalder</b> i <b>Innstillinger for personer</b> (18 til å begynne med), viser kortet et oransje varsel, og oppfølgingskortet begynner også med et varsel, slik at den som følger opp, først snakker med en forelder eller foresatt."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit tar imot et Kontaktkort fra personer i alle aldre. Hvis personen er under <b>Voksenalder</b> i <b>Innstillinger for personer</b> (18 til å begynne med), viser kortet en merknad, og oppfølgingskortet begynner også med en merknad. Det er lurt å snakke med en forelder eller foresatt først."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit slo av KI-tilgang (MCP) på dette nettstedet"
@@ -26684,7 +26684,7 @@ msgstr "Notatene til en preken som ikke er publisert, og hver transkripsjon, er 
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "Varselet kommer fra avmerkingsboksen <b>Under voksenalder</b> på kortet. Churchit huker av den når kortet er knyttet til en person med Livsfase Barn, og når EvangelizeIT sender en venn som har sagt at vedkommende er yngre. Når du skriver inn et papirkort fra en ung person, huker du av boksen før du lagrer, slik at oppfølgingskortet også får varselet."
+msgstr "Merknaden kommer fra avmerkingsboksen <b>Under voksenalder</b> på kortet. Churchit huker av den når kortet er knyttet til en person med Livsfase Barn, og når EvangelizeIT sender en venn som har sagt at vedkommende er yngre. Når du skriver inn et papirkort fra en ung person, huker du av boksen før du lagrer, slik at oppfølgingskortet også får merknaden."
 
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -27696,12 +27696,12 @@ msgstr "Denne personen er sjekket ut, så innsjekkingen kan ikke angres."
 msgid "This person is also on row {0}."
 msgstr "Denne personen står også på rad {0}."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Denne personen er under Voksenalder i Innstillinger for personer. Snakk med en forelder eller foresatt før noen tar kontakt med personen."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Denne personen er under Voksenalder i Innstillinger for personer. Det er lurt å snakke med en forelder eller foresatt først."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Denne personen er under voksenalderen på {0} år. Snakk med en forelder eller foresatt før du tar kontakt med personen."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Denne personen er under voksenalderen på {0} år. Det er lurt å snakke med en forelder eller foresatt først."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"

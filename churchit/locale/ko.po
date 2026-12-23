@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit에는 주일 오전 예배, 기도회, 성찬, 세례, 그룹 모임 같은 행사 유형이 처음부터 들어 있습니다. 구성 폴더의 <b>행사 유형</b>에서 더 추가할 수 있습니다."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit은 나이와 관계없이 누구의 환영 카드든 받습니다. 그 사람이 <b>교인 설정</b>의 <b>성인 기준 나이</b>(처음에는 18세)보다 어리면 카드에 주황색 알림이 표시되고, 후속 관리 카드도 알림으로 시작합니다. 그래서 연락하는 사람이 먼저 부모나 보호자와 이야기할 수 있습니다."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit은 나이와 관계없이 누구의 환영 카드든 받습니다. 그 사람이 <b>교인 설정</b>의 <b>성인 기준 나이</b>(처음에는 18세)보다 어리면 카드에 알림이 표시되고, 후속 관리 카드도 알림으로 시작합니다. 먼저 부모나 보호자와 이야기하는 것이 좋습니다."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit이 이 사이트의 AI 접근(MCP)을 껐습니다"
@@ -27696,12 +27696,12 @@ msgstr "이 사람은 체크아웃되었으므로 체크인을 되돌릴 수 없
 msgid "This person is also on row {0}."
 msgstr "이 교인은 {0}행에도 있습니다."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "이 사람은 교인 설정의 성인 기준 나이보다 어립니다. 누구든 연락하기 전에 부모나 보호자와 먼저 이야기하십시오."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "이 사람은 교인 설정의 성인 기준 나이보다 어립니다. 먼저 부모나 보호자와 이야기하는 것이 좋습니다."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "이 사람은 성인 기준 나이인 {0}세보다 어립니다. 연락하기 전에 부모나 보호자와 먼저 이야기하십시오."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "이 사람은 성인 기준 나이인 {0}세보다 어립니다. 먼저 부모나 보호자와 이야기하는 것이 좋습니다."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
