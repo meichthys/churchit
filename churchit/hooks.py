@@ -702,6 +702,7 @@ scheduler_events = {
 		"churchit.cit_people.followup.wake_snoozed_cards",
 		"churchit.cit_people.followup.start_smart_list_cards",
 		"churchit.cit_people.privacy.remove_due_personal_data",
+		"churchit.cit_people.privacy.delete_late_additions",
 		"churchit.cit_people.group_meetings.send_attendance_reminders",
 		"churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.send_reminders",
 		"churchit.cit_summary.metrics.record_recent_weeks",

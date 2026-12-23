@@ -13,7 +13,7 @@ import json
 import os
 import re
 from collections import defaultdict
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from datetime import datetime
 from unittest.mock import patch
 
@@ -27,7 +27,7 @@ from frappe.desk.form import assign_to
 from frappe.model import display_fieldtypes, table_fields
 from frappe.model.document import Document
 from frappe.model.meta import Meta
-from frappe.utils import add_days, now_datetime, set_request
+from frappe.utils import add_days, add_to_date, now_datetime, set_request
 from frappe.utils.global_search import sync_global_search
 
 from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
@@ -303,10 +303,15 @@ class TestWholeDatabase(CardPrivacyTestCase):
 			run_actions(follow_up, CARD_OPENED, "Call")
 
 	def work_on(self, doctype: str, name: str, fieldname: str) -> None:
-		"""What staff leave on a record: a change, notes, emails, a file, a to-do, a tag and a reminder."""
+		"""What staff leave on a record: a change, and what they add to it."""
 		doc = frappe.get_doc(doctype, name)
 		doc.set(fieldname, f"{doc.get(fieldname)}\n{NOTE}")
 		doc.save(ignore_version=False)
+		self.add_to(doctype, name)
+
+	def add_to(self, doctype: str, name: str) -> None:
+		"""Notes, emails, a file, a to-do, a tag and a reminder, which change no field of the record."""
+		doc = frappe.get_doc(doctype, name)
 		note = doc.add_comment("Comment", NOTE)
 		note.content = f"{NOTE} Nobody answers."
 		note.save(ignore_version=False)
@@ -411,6 +416,50 @@ class TestWholeDatabase(CardPrivacyTestCase):
 		self.assertEqual(find(TEXT), {})
 		self.assertNotIn("Deleted Document", find(WHO))
 
+	def test_nothing_is_left_the_next_day_of_what_staff_saved_in_that_moment(self):
+		"""The withdrawal does not see an email that is saved at the same time, so it comes to the empty follow-up."""
+		card, follow_up = self.receive_and_process()
+		people_provider.withdraw_contact(REFERENCE)
+		self.add_to(CARD, card)
+		self.add_to(FOLLOW_UP_CARD, follow_up)
+
+		privacy.delete_late_additions()
+		sync_global_search()
+
+		self.assertEqual(find(TEXT), {"Email Queue": {"message"}})
+
+	def test_what_staff_add_later_stays(self):
+		"""The church can go on with the person. A request that nobody took back keeps all, and so does the notice
+		of the withdrawal, which opens the card when the church has no person from it."""
+		_card, follow_up = self.receive_and_process()
+		waiting = self.receive(last_name="_Test Waiting")
+		for reference in (REFERENCE, waiting.reference):
+			people_provider.withdraw_contact(reference)
+		later = frappe.get_doc(FOLLOW_UP_CARD, follow_up).add_comment("Comment", NOTE)
+		later.db_set("creation", add_to_date(now_datetime(), minutes=11))
+		other = self.receive(last_name="_Test Other").add_comment("Comment", NOTE)
+
+		privacy.delete_late_additions()
+
+		for comment in (later, other):
+			self.assertTrue(frappe.db.exists("Comment", comment.name))
+		self.assertTrue(frappe.db.exists("Notification Log", {"document_name": waiting.name}))
+
+	def test_a_withdrawal_sees_what_staff_saved_after_it_began(self):
+		"""It reads the database as it was when it began, except with a lock. What it deletes unseen would leave its
+		addresses, its history and its text in the search bar."""
+		card, _follow_up = self.receive_and_process()
+
+		self.assertEqual(self.get_locked(privacy.get_made_records, CARD, card), {"Communication", "ToDo"})
+		locked = self.get_locked(people_provider.withdraw_contact, REFERENCE)
+		self.assertLessEqual({"Comment", "Communication", "Email Queue"}, locked)
+
+	def get_locked(self, function: Callable, *args) -> set[str]:
+		"""The doctypes that *function* reads with a lock."""
+		with patch.object(frappe.db, "get_values", wraps=frappe.db.get_values) as get_values:
+			function(*args)
+		return {call.args[0] for call in get_values.mock_calls if call.kwargs.get("for_update")}
+
 	def test_a_job_of_the_workflow_that_waits_does_nothing_any_more(self):
 		"""The welcome email and the next follow-up come from a job, and the person can take the request back first."""
 		_card, follow_up = self.receive_and_process()
@@ -480,6 +529,20 @@ class TestEveryTable(CardPrivacyTestCase):
 				left[way] |= texts
 		self.assertEqual(left.pop("Cit Follow-up Action Run.card"), {"action", "key", "step"})
 		self.assertEqual(set(left), set().union(*STAYS.values()))
+
+	def test_each_thing_that_staff_add_in_that_moment_is_found_alone(self):
+		card, follow_up = self.receive_and_process()
+		people_provider.withdraw_contact(REFERENCE)
+		additions = {"Communication", "ToDo", "Comment", "File", "Reminder", "Tag Link"}
+		for doctype, name in ((CARD, card), (FOLLOW_UP_CARD, follow_up)):
+			ways = [way for way in get_ways_to_name(doctype) if way[0] in additions]
+			self.assertEqual({table for table, *_fields in ways}, additions)
+			for table, type_field, name_field in ways:
+				row = plant(table, type_field, doctype, name_field, name)
+
+				privacy.delete_late_additions()
+
+				self.assertFalse(frappe.db.exists(table, row), (table, name_field, doctype))
 
 	def test_every_field_and_table_is_empty_but_those_listed(self):
 		card, follow_up = self.receive_and_process()

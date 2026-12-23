@@ -58,6 +58,7 @@ from frappe.model.delete_doc import delete_dynamic_links, delete_references, get
 from frappe.model.document import Document
 from frappe.model.workflow import get_workflow_name, get_workflow_state_field
 from frappe.query_builder.functions import Coalesce, Lower
+from frappe.utils import add_days, add_to_date, now_datetime
 from frappe.utils.global_search import delete_for_document, sync_global_search, update_global_search
 
 from churchit.ai.switch import has_flow
@@ -173,6 +174,15 @@ COPIES = (
 	("Milestone", "reference_type", "reference_name"),
 	("Automation Run", "reference_doctype", "reference_name"),
 	("Automation Trigger Queue", "ref_doctype", "ref_name"),
+)
+# What staff add to a record beside its fields, by the fields that name the record.
+ADDED_BY_STAFF = (
+	("Communication", "reference_doctype", "reference_name"),
+	("ToDo", "reference_type", "reference_name"),
+	("Comment", "reference_doctype", "reference_name"),
+	("File", "attached_to_doctype", "attached_to_name"),
+	("Reminder", "reminder_doctype", "reminder_docname"),
+	("Tag Link", "document_type", "document_name"),
 )
 # The login of the individual, when they were signed in, must not stay as who made or changed a record.
 NOBODY = {"owner": "Guest", "modified_by": "Guest"}
@@ -374,14 +384,19 @@ def get_filters_of_copies(deleted: frappe._dict) -> list[list]:
 
 
 def get_made_records(doctype: str, name: str) -> list[tuple[str, str]]:
-	"""The record, and each follow-up, email and to-do that was made from it or from one of these."""
+	"""The record, and each follow-up, email and to-do that was made from it or from one of these.
+
+	A locking read also finds an email that staff saved after this transaction began, and the next one waits until
+	it ends.
+	"""
 	# church-scope: what was made from one record, whichever church holds it
 	records = [(doctype, name)]
 	for record in records:  # it grows
 		for made, doctype_field, name_field in MADE_FROM_A_RECORD:
 			filters = {doctype_field: record[0], name_field: record[1]}
-			found = [(made, row) for row in frappe.get_all(made, filters=filters, pluck="name")]
-			records += [row for row in found if row not in records]
+			# No index finds a follow-up by its source, so a lock would hold them all.
+			found = frappe.db.get_values(made, filters, pluck=True, for_update=made != CARD)
+			records += [(made, row) for row in found if (made, row) not in records]
 	return records
 
 
@@ -414,13 +429,33 @@ def erase_traces(records: list[tuple[str, str]]) -> None:
 		frappe.db.set_value(doctype, name, {**blank, **NOBODY}, update_modified=False)
 
 
+def delete_late_additions() -> None:
+	"""Daily job: erase what staff saved on a Connection Card or its follow-up in the moment when it was emptied.
+
+	The transaction that empties a card cannot see such an email, comment or file. What staff add more than ten
+	minutes later stays, because the church can go on with the person. But when a card has something from that
+	moment, all that was added since goes with it.
+	"""
+	emptied = {"status": CARD_WITHDRAWN, "modified": (">", add_days(now_datetime(), -2))}
+	# church-scope: the cards that were just emptied, whichever church holds them
+	for card in frappe.get_all(CONNECTION_CARD, filters=emptied, fields=["name", "modified"]):
+		records = get_made_records(CONNECTION_CARD, card.name)
+		late = {"creation": ("<", add_to_date(card.modified, minutes=10))}
+		if any(
+			frappe.db.exists(added, {doctype_field: doctype, name_field: name, **late})
+			for doctype, name in records
+			for added, doctype_field, name_field in ADDED_BY_STAFF
+		):
+			erase_traces(records)
+
+
 def delete_copies(doctype: str, name: str) -> None:
 	"""Delete the rows of COPIES about a record, with their tables. A normal delete would leave a comment that
 	names who deletes."""
 	for copy, doctype_field, name_field in COPIES:
 		if tables := frappe.get_meta(copy).get_table_fields():
 			filters = {doctype_field: doctype, name_field: name}
-			parents = frappe.get_all(copy, filters=filters, pluck="name")
+			parents = frappe.db.get_values(copy, filters, pluck=True, for_update=True)
 			for table in tables if parents else ():
 				frappe.db.delete(table.options, {"parenttype": copy, "parent": ("in", parents)})
 		delete_references(copy, doctype, name, doctype_field, name_field)
@@ -586,7 +621,7 @@ def forget(doctype: str, name: str, addresses: Iterable[str] = ()) -> None:
 		frappe.delete_doc("File", file, ignore_permissions=True, delete_permanently=True)
 	frappe.db.delete("Version", {"ref_doctype": doctype, "docname": name})
 	comments = {"reference_doctype": doctype, "reference_name": name}
-	if edited := frappe.get_all("Comment", filters=comments, pluck="name"):
+	if edited := frappe.db.get_values("Comment", comments, pluck=True, for_update=True):
 		# An edited comment keeps its old text in a history of its own.
 		frappe.db.delete("Version", {"ref_doctype": "Comment", "docname": ("in", edited)})
 	frappe.db.delete("Comment", comments)
