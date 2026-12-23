@@ -305,8 +305,8 @@ class ConnectedSitesTestCase(RollbackEachTest):
 	def call(self, site: str, function: str, payload=None, method="POST", key=TEST_KEY, **options):
 		"""A call of the app's server to ibt_people.<function>, signed with *key* as the app signs it.
 
-		*options* can give the signed body, the time or nonce of the signature, an unsigned query, more
-		headers, and the user or IP of the request.
+		*options* can give the signed body and its type, the time or nonce of the signature, an unsigned query,
+		more headers, and the user or IP of the request.
 		"""
 		path = METHOD_PATH + f"ibt_people.{function}"
 		body = options.pop("body", None)
@@ -319,7 +319,7 @@ class ConnectedSitesTestCase(RollbackEachTest):
 			method=method,
 			headers=headers,
 			data=body,
-			content_type="application/octet-stream",
+			content_type=options.pop("content_type", "application/octet-stream"),
 			query_string=options.pop("query", ""),
 			**options,
 		)
@@ -1162,12 +1162,15 @@ class TestReceiveContact(ConnectedSitesTestCase):
 		self.assertNotIn("0199", response.get_data(as_text=True))
 
 	def test_no_error_log_and_no_form_dict_holds_a_contact_also_in_developer_mode(self):
+		"""Frappe reads a body that is sent as JSON or as a form into form_dict, and logs it when a call fails."""
 		with patch.dict(frappe.conf, {"developer_mode": 1}):
 			refused = self.receive(email="_test_connected_private@example.com", phone="_test 555")
-			taken = self.receive(email="_test_connected_private@example.com")
+			self.assertRefused(refused, ContactRefused)
+			for sent_as in ("octet-stream", "json", "x-www-form-urlencoded"):
+				contact = {"contact": make_contact(church=self.root)}
+				options = {"content_type": f"application/{sent_as}"}
+				self.get_message(self.call(self.site.name, "receive_contact", contact, **options))
 
-		self.assertRefused(refused, ContactRefused)
-		self.get_message(taken)
 		self.assertEqual(self.error_logs, [])
 		for values in self.form_dicts:
 			self.assertLessEqual(set(values), {"cmd"})

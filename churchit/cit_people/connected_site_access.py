@@ -126,6 +126,8 @@ def get_signed_site() -> tuple:
 	local holds the headers or the body until the checks pass, so a developer_mode traceback of a Redis
 	error shows neither.
 	"""
+	# Frappe reads a body that is sent as JSON or as a form into it, and logs it when a call fails.
+	frappe.local.form_dict.clear()
 	site, moment, nonce, signature = (
 		frappe.request.headers.get(f"X-Ibt-{part}") for part in ("Site", "Time", "Nonce", "Signature")
 	)
