@@ -693,7 +693,7 @@ doctypes to `frappe.get_all` and similar calls as literals. An Event's schedule 
 title of whatever record it links to, so `schedule_item_entries` badges the title field of each
 doctype that a schedule row names, as members-only. The member app's My Details page reads the Person
 fields of `member_access.PERSONAL_DETAILS_EDITABLE` by names held in a variable, which the scan cannot
-see, so `PERSONAL_DETAILS_SOURCE` badges them, as members-only. `MEMORIZE_SOURCE` does the same for `Cit Bible Memory Item.word_mistakes`. The scan also counts an import path
+see, so `PERSONAL_DETAILS_SOURCE` badges them, as members-only. `MEMORIZE_SOURCE` does the same for `Cit Bible Memory Item.word_mistakes`. The scan reads the fields of a Web Form but not its Python, so `CONNECTION_CARD_SOURCE` badges the Adult Age in the label of the Connection Card form. The scan also counts an import path
 such as `churchit.cit_people.membership` as a read of the field `membership`, so a badge can name
 a field the page does not show. It takes in the whole of a module that a page or its helper imports, so a
 function that only follows a private record, as `household.get_restricted_children` follows a Pickup
@@ -3055,6 +3055,14 @@ A card can also come from another app through `people_provider.receive_contact` 
 once) gives the How, Recorded On and Notes of the Given that `record_consent` writes; blank is Web
 Form, at the time of processing. `last_name` is optional on the doctype but required on the web
 form. The matcher links no card without one, so the card's follow-up reason asks for it.
+
+No card is refused for age, and nobody has to give one: everyone counts as an adult until something says
+otherwise. `under_adult_age` puts a notice on the card's form and at the start of the follow-up card's
+reason (`describe_request`). The guest sets it with the web form's gray box ("Under 18?"),
+`people_provider.receive_contact` when the other app says that `is_adult` is false, and `process` when the
+card's person has the Life Stage Child. The Adult Age in People Settings is the only number: other apps
+get it from `people_provider.get_adult_age` or `connected_sites.get_connection`, so write no age of your
+own in code.
 
 A card from an app on another website has `connected_site`, which only
 `connected_sites.receive_contact` sets. That app can read the status of, and withdraw, only its own

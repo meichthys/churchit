@@ -10,6 +10,12 @@
 	overflow: hidden;
 }
 
+/* Nobody has to answer this one, so it stays quiet until someone ticks it. */
+.frappe-control[data-fieldname="under_adult_age"]:not(:has(input:checked))
+	.label-area {
+	color: var(--text-light);
+}
+
 /* The interests show as checkboxes (connection_card.js) instead of the table rows Frappe draws. */
 .frappe-control[data-fieldname="interests"] .form-grid-container,
 .frappe-control[data-fieldname="interests"] .grid-footer {

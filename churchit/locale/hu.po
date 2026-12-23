@@ -4847,6 +4847,10 @@ msgstr "<span class=\"h3\">Férőhely és a várólista</span>"
 msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
 msgstr "<span class=\"h3\">Kártyák az EvangelizeIT alkalmazásból</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from young people</span>"
+msgstr "<span class=\"h3\">Fiatalok kártyái</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
 msgstr "<span class=\"h3\">Esetjegyzetek</span>"
@@ -8895,8 +8899,8 @@ msgid "Approve this booking and deny the requests it clashes with?"
 msgstr "Jóváhagyja ezt a foglalást, és elutasítja a vele ütköző kéréseket?"
 
 #, python-brace-format
-msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
-msgstr "Jóváhagyja ezt: {0}? Ezután válaszokat küldhet a listán szereplő gyülekezeteknek, naponta legfeljebb ennyit: {1}. Azt is láthatja, hogy egy csatlakoztatott tag elmúlt-e 18 éves, a tag gyülekezetét, és azokat a gyülekezeteket, amelyek válaszait a tag láthatja."
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is an adult, the member's church, and the churches whose replies the member may see."
+msgstr "Jóváhagyja ezt: {0}? Ezután válaszokat küldhet a listán szereplő gyülekezeteknek, naponta legfeljebb ennyit: {1}. Azt is láthatja, hogy egy csatlakoztatott tag felnőtt-e, a tag gyülekezetét, és azokat a gyülekezeteket, amelyek válaszait a tag láthatja."
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
@@ -11361,8 +11365,9 @@ msgstr "A Churchit egy <a href=\"/desk/manual%3A-study\">Igehirdetés</a> diáit
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "A Churchit olyan alkalomtípusokkal indul, mint a Vasárnap délelőtti istentisztelet, Imaóra, Úrvacsora, Keresztség és Csoportos összejövetel. Továbbiakat a Beállítás mappa <b>Alkalomtípusok</b> pontjában vehet fel."
 
-msgid "Churchit takes a contact only from someone who is 18 or older."
-msgstr "A Churchit csak 18 éves vagy idősebb személytől fogad kapcsolatfelvételt."
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
+msgstr "A Churchit bármilyen életkorú személytől elfogad Kapcsolatfelvételi kártyát. Ha a személy a <b>Személyek beállításaiban</b> megadott <b>Felnőtt kor</b> (kezdetben 18) alatt van, a kártya narancssárga figyelmeztetést jelenít meg, és az utánkövetési kártyája is figyelmeztetéssel kezdődik, hogy aki felveszi a kapcsolatot, először egy szülővel vagy gondviselővel beszéljen."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "A Churchit kikapcsolta az MI-hozzáférést (MCP) ezen a webhelyen"
@@ -14119,8 +14124,8 @@ msgid "Established {0}"
 msgstr "Alapítva: {0}"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older."
-msgstr "Az EvangelizeIT egy kísérőalkalmazás, amely segít a tagoknak továbbadni az evangéliumot a barátaiknak. Ha csatlakoztatva van a Churchithez, minden kapcsolatfelvételt kérő barátot Kapcsolatfelvételi kártyaként ad át a gyülekezetnek, alapértelmezés szerint azután, hogy az őt ismerő tag először felvette vele a kapcsolatot. A <b>Hogyan hallott rólunk?</b> mező az \"EvangelizeIT:\" szöveggel kezdődik, és megnevezi az oldalt, amelyen a barát válaszolt. A <b>Válaszazonosító</b> az EvangelizeIT válaszához köti a kártyát, így egy válaszból soha nem lesz két kártya. Az EvangelizeIT csak 18 éves vagy idősebb személyeket küld."
+msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
+msgstr "Az EvangelizeIT egy kísérőalkalmazás, amely segít a tagoknak továbbadni az evangéliumot a barátaiknak. Ha csatlakoztatva van a Churchithez, minden kapcsolatfelvételt kérő barátot Kapcsolatfelvételi kártyaként ad át a gyülekezetnek, alapértelmezés szerint azután, hogy az őt ismerő tag először felvette vele a kapcsolatot. A <b>Hogyan hallott rólunk?</b> mező az \"EvangelizeIT:\" szöveggel kezdődik, és megnevezi az oldalt, amelyen a barát válaszolt. A <b>Válaszazonosító</b> az EvangelizeIT válaszához köti a kártyát, így egy válaszból soha nem lesz két kártya."
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -16236,7 +16241,7 @@ msgid "Ibt.Church"
 msgstr "Elküldi ennek a gyülekezetnek azoknak a válaszait, akik kapcsolatfelvételt kértek. Ha Ön kezeli ezt a gyülekezeti webhelyet, ezzel az alkalmazást is jóváhagyja."
 
 msgid "Ibt.Member"
-msgstr "Láthatja, hogy Ön elmúlt-e 18 éves, a gyülekezetét, és azokat a gyülekezeteket, amelyek válaszait Ön láthatja. A fiókjából semmi mást."
+msgstr "Láthatja, hogy Ön felnőtt-e, a gyülekezetét, és azokat a gyülekezeteket, amelyek válaszait Ön láthatja. A fiókjából semmi mást."
 
 #. Label of the legacy_id (Data) field in DocType 'Cit Rock RMS Import'
 msgid "Id"
@@ -18130,8 +18135,8 @@ msgid "Members by Last Visit"
 msgstr "Tagok utolsó látogatás szerint"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
-msgstr "A tagok a saját fiókjukat is összekapcsolhatják az alkalmazással. Az alkalmazás ekkor tudja, melyik a gyülekezetük, elmúltak-e 18 évesek, és mely gyülekezetek kártyáit olvashatják. Azt is ellenőrizheti, hogy az általa küldött kártyákkal foglalkoztak-e. Az emberekről semmi mást nem lát."
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're an adult, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
+msgstr "A tagok a saját fiókjukat is összekapcsolhatják az alkalmazással. Az alkalmazás ekkor tudja, melyik a gyülekezetük, felnőttek-e, és mely gyülekezetek kártyáit olvashatják. Azt is ellenőrizheti, hogy az általa küldött kártyákkal foglalkoztak-e. Az emberekről semmi mást nem lát."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Members can ask for help on the <b>Benevolence Requests</b> page of the member portal. They click <b>Ask for help</b>, choose who the help is for, and type the amount and the need. The page lists their requests with the status of each. They can change or delete a request only while it's Pending, and they can add a comment that the care team sees."
@@ -25908,6 +25913,11 @@ msgstr "A <b>Szeretnék</b> alatti négyzetek a Kapcsolatfelvételi kártya érd
 msgid "The call is not valid."
 msgstr "A hívás érvénytelen."
 
+#. Description of the 'Under the Adult Age' (Check) field in DocType 'Cit
+#. Connection Card'
+msgid "The card and its follow-up then show a notice. People Settings sets the age."
+msgstr "A kártya és az utánkövetési kártyája ekkor figyelmeztetést jelenít meg. A kort a Személyek beállításai adja meg."
+
 msgid "The card has no last name. Ask for it."
 msgstr "A kártyán nincs vezetéknév. Kérdezze meg."
 
@@ -26668,6 +26678,10 @@ msgstr "A jegyzet hivatkozást ír."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "A nem közzétett igehirdetés jegyzetei és minden Átirat gyülekezeti rekord. Az elküldésükhöz az MI-modell nem őrizhet másolatot az adatairól (lásd az <a href=\"/desk/manual%3A-foundations\">Alapvetések kézikönyvét</a>). Egy személy óránként 20-szor használhatja a Tanulás MI-vel funkciót."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "A figyelmeztetés a kártya <b>Felnőtt kor alatt</b> jelölőnégyzetéből jön. A Churchit akkor jelöli be, ha a kártya olyan személyhez kapcsolódik, akinek az Életszakasza Gyermek, és ha az EvangelizeIT olyan barátot küld, aki azt mondta, hogy fiatalabb. Ha egy fiatal papíralapú kártyáját írja be, mentés előtt jelölje be a négyzetet, hogy az utánkövetési kártya is megkapja a figyelmeztetést."
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "A CCLI egyházi szerzői jogi licencének száma. Vetítéskor az ének utolsó diája az ének CCLI-számával együtt mutatja."
@@ -27140,6 +27154,10 @@ msgstr "Az önkéntes, aki az Átvétel ellenőrzésénél kiadta a személyt."
 #. Description of the 'Setups' (Table) field in DocType 'Cit Room'
 msgid "The ways this room can be set up. A booking can name one."
 msgstr "A terem berendezésének módjai. Egy foglalás megnevezhet egyet."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The web form never makes a guest give their age. A younger guest can tick the small gray <b>Under 18?</b> box, which shows your own Adult Age, and everyone else counts as an adult."
+msgstr "A webes űrlap egyetlen vendéget sem kötelez arra, hogy megadja az életkorát. Egy fiatalabb vendég bejelölheti a kis szürke <b>18 év alatti?</b> jelölőnégyzetet, amely az Önök által beállított Felnőtt kort mutatja, és mindenki más felnőttnek számít."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The website and the member portal share one look, set like a printed bulletin: serif titles, a double line under each page title and fine lines between entries. The colors come from the <b>Website Theme</b>. To pick one, open <b>Website Settings</b> and, in the Theme section, click a theme in the picker under <b>Website Theme</b>, then save. Each card shows the light and the dark page of its theme. To try a theme before you save, click <b>Preview</b> on its card, and your home page opens in that theme. Only you see the preview."
@@ -27673,6 +27691,13 @@ msgstr "Ezt a személyt már kiléptették, ezért a beléptetése nem vonható 
 #, python-brace-format
 msgid "This person is also on row {0}."
 msgstr "Ez a személy a(z) {0}. sorban is szerepel."
+
+msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
+msgstr "Ez a személy a Személyek beállításaiban megadott Felnőtt kor alatt van. Beszéljen egy szülővel vagy gondviselővel, mielőtt bárki felveszi vele a kapcsolatot."
+
+#, python-brace-format
+msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
+msgstr "Ez a személy a felnőtt kor ({0} év) alatt van. Beszéljen egy szülővel vagy gondviselővel, mielőtt felveszi vele a kapcsolatot."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -28638,9 +28663,18 @@ msgstr "A <b>Háztartási címek</b> alatt az <b>Adataim</b> a tag Családjának
 msgid "Under Budget"
 msgstr "Költségvetés alatt"
 
+#. Label of the under_adult_age (Check) field in DocType 'Cit Connection Card'
+#. Label of a field in the connection-card Web Form
+msgid "Under the Adult Age"
+msgstr "Felnőtt kor alatt"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Under the table, Churchit shows the relatives you don't type on this person:"
 msgstr "A táblázat alatt a Churchit megmutatja azokat a rokonokat, akiket nem Ön ír be ennél a személynél:"
+
+#, python-brace-format
+msgid "Under {0}?"
+msgstr "{0} év alatti?"
 
 msgid "Undo"
 msgstr "Visszavonás"
@@ -30132,8 +30166,8 @@ msgid "Withdrawn"
 msgstr "Visszavont"
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
-msgid "Without a household role, a person is an Adult from this age, else a Child."
-msgstr "Háztartásbeli szerep nélkül a személy ettől az életkortól Felnőtt, előtte Gyermek."
+msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
+msgstr "Háztartásbeli szerep nélkül a személy ettől az életkortól Felnőtt, előtte Gyermek. Egy fiatalabb személy Kapcsolatfelvételi kártyája figyelmeztetést jelenít meg."
 
 msgid "Witness"
 msgstr "Tanú"

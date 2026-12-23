@@ -40,8 +40,6 @@ DONE = "done"
 GONE = "gone"
 ADULT = "adult"
 MINOR = "minor"
-# The age the IBTools apps' safety rules name, whatever People Settings calls an adult.
-ADULT_AGE = 18
 # What the person asked for, by the code a contact gives in "wants", as the reply showed it.
 REPLY_KINDS = {
 	"trusted": N_("I trusted Christ"),
@@ -70,9 +68,10 @@ def receive_contact(contact: dict) -> dict:
 
 
 def get_card_values(contact: dict) -> dict:
-	"""The Connection Card of *contact*. Its ticks say yes to Church News, so only church_news sets them."""
-	if not cint(contact.get("is_adult")):
-		frappe.throw(_("Churchit takes a contact only from someone who is 18 or older."))
+	"""The Connection Card of *contact*. Its ticks say yes to Church News, so only church_news sets them.
+
+	Someone counts as an adult unless is_adult is false. The card then shows the notice of a younger person.
+	"""
 	interests, other_kinds = get_reply_kinds(contact.get("wants") or [])
 	wants_news = bool(contact.get("church_news"))
 	return {
@@ -83,6 +82,7 @@ def get_card_values(contact: dict) -> dict:
 		"email": contact.get("email"),
 		"phone": contact.get("phone"),
 		"church": contact.get("church"),
+		"under_adult_age": contact.get("is_adult") in (False, 0),
 		"how_heard": (contact.get("how_heard") or "")[:140] or None,
 		"interests": [{"interest": interest} for interest in interests],
 		"message": get_message(contact, other_kinds),
@@ -180,6 +180,11 @@ def check_doctype(doctype: str) -> None:
 		raise ValueError(f"The people provider knows only {CARD}, not {doctype}")
 
 
+def get_adult_age() -> int:
+	"""The Adult Age in People Settings, for the question another app asks before it hands someone over."""
+	return cint(frappe.db.get_single_value("Cit People Settings", "adult_age"))
+
+
 def get_age_status(user: str) -> str | None:
 	"""The user's age from the birth date on their Person: "adult", "minor", or None when it is not known."""
 	person = frappe.db.get_value(
@@ -188,7 +193,7 @@ def get_age_status(user: str) -> str | None:
 	age = get_age(person.birth_date, person.is_deceased, person.deceased_date) if person else None
 	if age is None:
 		return None
-	return ADULT if age >= ADULT_AGE else MINOR
+	return ADULT if age >= get_adult_age() else MINOR
 
 
 def get_member_church(user: str) -> str | None:

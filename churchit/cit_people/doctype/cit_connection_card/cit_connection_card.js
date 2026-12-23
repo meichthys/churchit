@@ -1,13 +1,29 @@
 // This source code is freely given for the sake of the gospel (Matthew 10:8)
 // and is licensed under MIT No Attribution (MIT-0).
 
-// The photo of the paper card above the form, so a person can check an AI draft against it or copy
-// the card by hand (Copy by Hand on the Connection Card Photo).
 frappe.ui.form.on("Cit Connection Card", {
-	refresh: show_card_photo,
+	refresh(frm) {
+		show_card_photo(frm);
+		show_age_notice(frm);
+	},
 	card_photo: show_card_photo,
+	under_adult_age: show_age_notice,
 });
 
+// The follow-up card gets its own notice from the server (describe_request).
+function show_age_notice(frm) {
+	frm.set_intro(
+		frm.doc.under_adult_age
+			? __(
+					"This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them.",
+				)
+			: "",
+		"orange",
+	);
+}
+
+// The photo of the paper card above the form, so a person can check an AI draft against it or copy
+// the card by hand (Copy by Hand on the Connection Card Photo).
 function show_card_photo(frm) {
 	const doctype = "Cit Connection Card Photo";
 	frm.dashboard.parent.find(".card-photo-section").remove();

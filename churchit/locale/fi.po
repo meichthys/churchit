@@ -4847,6 +4847,10 @@ msgstr "<span class=\"h3\">Paikkamäärä ja jonotuslista</span>"
 msgid "<span class=\"h3\">Cards from EvangelizeIT</span>"
 msgstr "<span class=\"h3\">Kortit EvangelizeIT-sovelluksesta</span>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from young people</span>"
+msgstr "<span class=\"h3\">Nuorten kortit</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Case notes</span>"
 msgstr "<span class=\"h3\">Tapauksen muistiinpanot</span>"
@@ -8895,8 +8899,8 @@ msgid "Approve this booking and deny the requests it clashes with?"
 msgstr "Hyväksytäänkö tämä varaus ja evätäänkö pyynnöt, joiden kanssa se on ristiriidassa?"
 
 #, python-brace-format
-msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see."
-msgstr "Hyväksytäänkö {0}? Se voi sitten lähettää vastauksia luettelon seurakunnille, enintään {1} päivässä. Se näkee myös, onko yhdistetty jäsen vähintään 18-vuotias, jäsenen seurakunnan ja ne seurakunnat, joiden vastaukset jäsen saa nähdä."
+msgid "Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is an adult, the member's church, and the churches whose replies the member may see."
+msgstr "Hyväksytäänkö {0}? Se voi sitten lähettää vastauksia luettelon seurakunnille, enintään {1} päivässä. Se näkee myös, onko yhdistetty jäsen aikuinen, jäsenen seurakunnan ja ne seurakunnat, joiden vastaukset jäsen saa nähdä."
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Meeting Minutes'
@@ -11361,8 +11365,9 @@ msgstr "Churchit näyttää <a href=\"/desk/manual%3A-study\">Saarnan</a> diat k
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchitissa on aluksi tilaisuuden tyyppejä, kuten Sunnuntaiaamun jumalanpalvelus, Rukouskokous, Ehtoollinen, Kaste ja Ryhmän kokous. Voit lisätä lisää kohdassa <b>Tilaisuuden tyypit</b> Asetukset-kansiossa."
 
-msgid "Churchit takes a contact only from someone who is 18 or older."
-msgstr "Churchit ottaa yhteystiedon vain vähintään 18-vuotiaalta."
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
+msgstr "Churchit ottaa Yhteydenottokortin vastaan kaikenikäisiltä. Jos henkilö on alle <b>Henkilöiden asetusten</b> <b>Aikuisuuden ikärajan</b> (aluksi 18), kortti näyttää oranssin huomautuksen, ja myös sen seurantakortti alkaa huomautuksella, jotta yhteyttä ottava henkilö puhuu ensin vanhemman tai huoltajan kanssa."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit otti tekoälyn käytön (MCP) pois käytöstä tällä sivustolla"
@@ -14119,8 +14124,8 @@ msgid "Established {0}"
 msgstr "Perustettu {0}"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards. EvangelizeIT only sends people who are 18 or older."
-msgstr "EvangelizeIT on rinnakkaissovellus, joka auttaa jäseniä jakamaan evankeliumia ystävilleen. Kun se on yhdistetty Churchitiin, se välittää jokaisen yhteydenottoa pyytävän ystävän seurakunnallesi Yhteydenottokorttina, oletuksena sen jälkeen, kun ystävän tunteva jäsen on ottanut ensimmäisen yhteyden. <b>Mistä kuulit meistä?</b> alkaa sanalla \"EvangelizeIT:\" ja nimeää sivun, jolla ystävä vastasi. <b>Vastauksen tunnus</b> liittää kortin EvangelizeIT-sovelluksen vastaukseen, joten yhdestä vastauksesta ei koskaan tule kahta korttia. EvangelizeIT lähettää vain vähintään 18-vuotiaita."
+msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
+msgstr "EvangelizeIT on rinnakkaissovellus, joka auttaa jäseniä jakamaan evankeliumia ystävilleen. Kun se on yhdistetty Churchitiin, se välittää jokaisen yhteydenottoa pyytävän ystävän seurakunnallesi Yhteydenottokorttina, oletuksena sen jälkeen, kun ystävän tunteva jäsen on ottanut ensimmäisen yhteyden. <b>Mistä kuulit meistä?</b> alkaa sanalla \"EvangelizeIT:\" ja nimeää sivun, jolla ystävä vastasi. <b>Vastauksen tunnus</b> liittää kortin EvangelizeIT-sovelluksen vastaukseen, joten yhdestä vastauksesta ei koskaan tule kahta korttia."
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -16236,7 +16241,7 @@ msgid "Ibt.Church"
 msgstr "Lähettää tälle seurakunnalle yhteydenottoa pyytäneiden henkilöiden vastaukset. Jos hallinnoit tätä seurakunnan sivustoa, tämä myös hyväksyy sovelluksen."
 
 msgid "Ibt.Member"
-msgstr "Näkee, oletko vähintään 18-vuotias, seurakuntasi ja ne seurakunnat, joiden vastaukset saat nähdä. Ei mitään muuta tililtäsi."
+msgstr "Näkee, oletko aikuinen, seurakuntasi ja ne seurakunnat, joiden vastaukset saat nähdä. Ei mitään muuta tililtäsi."
 
 #. Label of the legacy_id (Data) field in DocType 'Cit Rock RMS Import'
 msgid "Id"
@@ -18130,8 +18135,8 @@ msgid "Members by Last Visit"
 msgstr "Jäsenet viimeisimmän käynnin mukaan"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Members can also link their own account to the app. The app then knows their church, whether they're 18 or older, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
-msgstr "Jäsenet voivat myös liittää oman tilinsä sovellukseen. Sovellus tietää silloin heidän seurakuntansa, sen, ovatko he vähintään 18-vuotiaita, ja minkä seurakuntien kortteja he voivat lukea. Se voi myös tarkistaa, onko sen lähettämät kortit käsitelty. Se ei näe henkilöistänne mitään muuta."
+msgid "Members can also link their own account to the app. The app then knows their church, whether they're an adult, and which churches' cards they can read. It can also check whether the cards it sent have been handled. It sees nothing else about your people."
+msgstr "Jäsenet voivat myös liittää oman tilinsä sovellukseen. Sovellus tietää silloin heidän seurakuntansa, sen, ovatko he aikuisia, ja minkä seurakuntien kortteja he voivat lukea. Se voi myös tarkistaa, onko sen lähettämät kortit käsitelty. Se ei näe henkilöistänne mitään muuta."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Members can ask for help on the <b>Benevolence Requests</b> page of the member portal. They click <b>Ask for help</b>, choose who the help is for, and type the amount and the need. The page lists their requests with the status of each. They can change or delete a request only while it's Pending, and they can add a comment that the care team sees."
@@ -25908,6 +25913,11 @@ msgstr "<b>Haluaisin</b>-kohdan ruudut tulevat Yhteydenottokortin kiinnostuksen 
 msgid "The call is not valid."
 msgstr "Kutsu ei ole kelvollinen."
 
+#. Description of the 'Under the Adult Age' (Check) field in DocType 'Cit
+#. Connection Card'
+msgid "The card and its follow-up then show a notice. People Settings sets the age."
+msgstr "Kortti ja sen seurantakortti näyttävät silloin huomautuksen. Ikä määritetään Henkilöiden asetuksissa."
+
 msgid "The card has no last name. Ask for it."
 msgstr "Kortissa ei ole sukunimeä. Kysy se."
 
@@ -26668,6 +26678,10 @@ msgstr "Muistiinpano kirjoittaa linkin."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "Julkaisemattoman saarnan muistiinpanot ja jokainen Tekstitys ovat seurakunnan tietueita. Jotta ne voi lähettää, tekoälymallin ei saa säilyttää kopiota tiedoistasi (ks. <a href=\"/desk/manual%3A-foundations\">Perusteet-käsikirja</a>). Henkilö voi käyttää Opiskele tekoälyn kanssa -toimintoa 20 kertaa tunnissa."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "Huomautus tulee kortin ruudusta <b>Alle aikuisuuden ikärajan</b>. Churchit valitsee sen, kun kortti on yhdistetty henkilöön, jonka Elämänvaihe on Lapsi, ja kun EvangelizeIT lähettää ystävän, joka on kertonut olevansa nuorempi. Kun syötät nuoren paperikortin, valitse ruutu ennen tallentamista, jotta myös seurantakortti saa huomautuksen."
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "CCLI Church Copyright License -lisenssisi numero. Esityksessä laulun viimeinen dia näyttää sen yhdessä laulun CCLI-numeron kanssa."
@@ -27140,6 +27154,10 @@ msgstr "Vapaaehtoinen, joka luovutti henkilön kohdassa Tarkista haku."
 #. Description of the 'Setups' (Table) field in DocType 'Cit Room'
 msgid "The ways this room can be set up. A booking can name one."
 msgstr "Tavat, joilla tämä huone voidaan järjestää. Varauksessa voi mainita yhden."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "The web form never makes a guest give their age. A younger guest can tick the small gray <b>Under 18?</b> box, which shows your own Adult Age, and everyone else counts as an adult."
+msgstr "Verkkolomake ei vaadi ketään vierasta kertomaan ikäänsä. Nuorempi vieras voi valita pienen harmaan ruudun <b>Alle 18-vuotias?</b>, joka näyttää seurakuntanne Aikuisuuden ikärajan, ja kaikki muut lasketaan aikuisiksi."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The website and the member portal share one look, set like a printed bulletin: serif titles, a double line under each page title and fine lines between entries. The colors come from the <b>Website Theme</b>. To pick one, open <b>Website Settings</b> and, in the Theme section, click a theme in the picker under <b>Website Theme</b>, then save. Each card shows the light and the dark page of its theme. To try a theme before you save, click <b>Preview</b> on its card, and your home page opens in that theme. Only you see the preview."
@@ -27673,6 +27691,13 @@ msgstr "Tämän henkilön lähtö on kirjattu, joten hänen saapumiskirjaustaan 
 #, python-brace-format
 msgid "This person is also on row {0}."
 msgstr "Tämä henkilö on myös rivillä {0}."
+
+msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
+msgstr "Tämä henkilö on alle Henkilöiden asetusten Aikuisuuden ikärajan. Puhu vanhemman tai huoltajan kanssa, ennen kuin kukaan ottaa häneen yhteyttä."
+
+#, python-brace-format
+msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
+msgstr "Tämä henkilö on alle aikuisuuden ikärajan ({0} vuotta). Puhu vanhemman tai huoltajan kanssa, ennen kuin otat häneen yhteyttä."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
@@ -28638,9 +28663,18 @@ msgstr "<b>Kotitalouden osoitteet</b> -kohdassa <b>Omat tiedot</b> näyttää my
 msgid "Under Budget"
 msgstr "Alle talousarvion"
 
+#. Label of the under_adult_age (Check) field in DocType 'Cit Connection Card'
+#. Label of a field in the connection-card Web Form
+msgid "Under the Adult Age"
+msgstr "Alle aikuisuuden ikärajan"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Under the table, Churchit shows the relatives you don't type on this person:"
 msgstr "Taulukon alla Churchit näyttää sukulaiset, joita et kirjoita tälle henkilölle:"
+
+#, python-brace-format
+msgid "Under {0}?"
+msgstr "Alle {0}-vuotias?"
 
 msgid "Undo"
 msgstr "Kumoa"
@@ -30132,8 +30166,8 @@ msgid "Withdrawn"
 msgstr "Peruttu"
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
-msgid "Without a household role, a person is an Adult from this age, else a Child."
-msgstr "Ilman kotitalouden roolia henkilö on Aikuinen tästä iästä alkaen, muuten Lapsi."
+msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
+msgstr "Ilman kotitalouden roolia henkilö on Aikuinen tästä iästä alkaen, muuten Lapsi. Nuoremman henkilön Yhteydenottokortti näyttää huomautuksen."
 
 msgid "Witness"
 msgstr "Todistaja"

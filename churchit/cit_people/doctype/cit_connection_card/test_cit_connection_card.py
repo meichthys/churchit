@@ -5,8 +5,9 @@ import json
 from unittest.mock import patch
 
 import frappe
-from frappe.utils import add_days, add_to_date, add_years, getdate, now_datetime, today
+from frappe.utils import add_days, add_to_date, add_years, getdate, now_datetime, set_request, today
 from frappe.website.doctype.web_form.web_form import accept
+from frappe.website.serve import get_response
 
 from churchit.cit_communications.consent import allowed
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
@@ -32,6 +33,7 @@ from churchit.cit_people.matching import is_paired
 from churchit.cit_people.membership import VISITOR
 from churchit.cit_people.privacy import anonymize
 from churchit.cit_people.test_accounts import share_in_the_directory_by_default
+from churchit.cit_people.test_household import born
 from churchit.connections import get_open_count
 from churchit.tests.helpers import (
 	RollbackEachTest,
@@ -42,6 +44,7 @@ from churchit.tests.helpers import (
 	force_single_church,
 	make_person,
 	make_two_churches,
+	open_public_website,
 )
 
 WEB_FORM = "connection-card"
@@ -96,6 +99,22 @@ class TestConnectionCardWebForm(ConnectionCardTestCase):
 
 		self.assertEqual((card.status, card.person), (SPAM, None))
 		self.assertFalse(frappe.db.exists("Cit Person", {"first_name": "_Test Card Robot"}))
+
+	def test_a_guest_counts_as_an_adult_until_they_tick_the_box(self):
+		self.assertEqual(self.send().under_adult_age, 0)
+		self.assertEqual(self.send(under_adult_age=1).under_adult_age, 1)
+
+	def test_the_box_shows_the_adult_age_of_people_settings(self):
+		frappe.db.set_single_value("Cit People Settings", "adult_age", 16)
+		open_public_website()
+		self.addCleanup(setattr, frappe.local, "request", None)
+		self.addCleanup(frappe.set_user, "Administrator")
+		set_request(method="GET", path=f"{WEB_FORM}/new")
+		frappe.set_user("Guest")
+
+		html = get_response(f"{WEB_FORM}/new").get_data(as_text=True)
+
+		self.assertIn("Under 16?", html)
 
 	def test_a_single_church_site_keeps_no_church_from_the_address(self):
 		force_single_church()
@@ -299,6 +318,32 @@ class TestConnectionCardFollowUp(ConnectionCardTestCase):
 			"Cit Follow-up Card", {"workflow": self.any_card, "source_name": card.name}, "reason"
 		)
 		self.assertNotIn("last name", reason)
+
+	def test_the_follow_up_of_someone_under_the_adult_age_starts_with_the_notice(self):
+		frappe.db.set_single_value("Cit People Settings", "adult_age", 16)
+		child = make_person(
+			"_Test Card",
+			"Child",
+			emails=[{"email_address": "_test_card_child@example.com"}],
+			life_events=[born(12)],
+		)
+		cards = {
+			"ticked": self.make_card(last_name="Ticked", under_adult_age=1),
+			"known": self.make_card(last_name="Child", email="_test_card_child@example.com"),
+			"adult": self.make_card(last_name="Grown Up"),
+		}
+
+		notices = {}
+		for key, card in cards.items():
+			card = self.processed(card)
+			reason = frappe.db.get_value(
+				"Cit Follow-up Card", {"workflow": self.any_card, "source_name": card.name}, "reason"
+			)
+			is_first = (reason or "").startswith("This person is under the adult age of 16.")
+			notices[key] = (card.under_adult_age, is_first)
+
+		self.assertEqual(self.processed(cards["known"]).person, child.name)
+		self.assertEqual(notices, {"ticked": (1, True), "known": (1, True), "adult": (0, False)})
 
 	def test_the_web_form_still_needs_a_last_name(self):
 		with self.assertRaises(frappe.ValidationError):
