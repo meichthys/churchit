@@ -99,8 +99,26 @@ class CitChurch(NestedSet):
 
 	def before_rename(self, old, new, merge=False):
 		"""A church's ID goes only by a merge into another church, because other apps hold it."""
-		refuse_all_but_a_merge(self, frappe.get_doc("Cit Church", new) if merge else None)
-		super().before_rename(old, new, merge)
+		kept = frappe.get_doc("Cit Church", new) if merge else None
+		refuse_all_but_a_merge(self, kept)
+		self.refuse_merging_into_a_branch(kept)
+		# Frappe would also refuse to merge a church without branches into one that has some, such as its parent.
+		if self.is_group:
+			super().before_rename(old, new, merge)
+
+	def refuse_merging_into_a_branch(self, kept: NestedSet) -> None:
+		"""Refuse to merge this church into a branch under it, which would become its own parent.
+
+		That branch and those under it would leave the tree, and a login of another church could reach them.
+		"""
+		if self.name in get_ancestors_of("Cit Church", kept.name):
+			frappe.throw(
+				_(
+					"{0} is a branch under {1}, so write down the details of {0} that you need, merge {0} into {1} "
+					"instead, and then enter them on {1}."
+				).format(frappe.bold(kept.church_name), frappe.bold(self.church_name)),
+				title=_("Not Merged"),
+			)
 
 	def on_trash(self):
 		"""Move everyone scoped to this church up to its parent as the tree forgets it.
