@@ -44,6 +44,14 @@ PERSONAL_DETAILS_SOURCE = {
 	"access": MEMBERS,
 }
 
+# The member app's My Household page: portal.household reads the roster from the Family document, and the
+# scan does not know which doctype the rows of a table hold.
+HOUSEHOLD_SOURCE = {
+	"title": "Member Portal: Household",
+	"route": "portal/household",
+	"access": MEMBERS,
+}
+
 # The member app's Memorize page: portal.faith.get_practice sends word_mistakes through
 # Bible Memory Item.load_word_mistakes, which the scan cannot follow.
 MEMORIZE_SOURCE = {
@@ -188,6 +196,8 @@ def scanned_entries():
 	yield from web_form_entries()
 	for fieldname in (*PERSONAL_DETAILS_EDITABLE, *PERSONAL_DETAILS_READ_ONLY):
 		yield PERSONAL_DETAILS_SOURCE, "Cit Person", fieldname
+	for fieldname in ("member", "household_role"):
+		yield HOUSEHOLD_SOURCE, "Cit Family Members", fieldname
 	yield MEMORIZE_SOURCE, "Cit Bible Memory Item", "word_mistakes"
 
 

@@ -19,7 +19,7 @@ If your site has another app that the member can open, the menu shows it under *
 
 - **This week**: the first page. It shows what the member signed up for, when they serve and when their groups meet. When check-in is open, a button to check in is the first thing on the page. A request to serve shows the buttons **Yes, I can** and **I can't this time**. Beside the week are the bulletin's notices, the newest prayer requests with an **I prayed** button, the latest bulletin and the members-only pages that the member can open.
 
-- **My Household**: the people in the household, the household photo and the address. An adult of the household can change the photo, add a child, and edit their own details and their children's details. To add another adult or remove someone, the member asks the church office.
+- **My Household**: the people in the household, the household photo and the address. An adult of the household can change the photo, add a child, and edit their own details and their children's details. An adult named in an active [Pickup Restriction](../people/family.md#pickup-restrictions) for a child can't edit that child or add another one. To add another adult or remove someone, the member asks the church office.
 
 - **Check-in**: when your church uses self check-in, the member opens it a little before the service, chooses who is coming and taps **Show our pass**. Name tags print when a volunteer scans the pass at the door (see the [Ministries manual](../ministries/README.md)).
 

@@ -13,7 +13,6 @@ from frappe import _
 from frappe.model.document import Document
 
 from churchit.cit_foundations.doctype.cit_church.cit_church import ADDRESS_FIELDS, address_line
-from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
 from churchit.cit_people.family_relations import ROLE_OF_TYPE, get_display_type, get_rebased_roles
 from churchit.cit_people.membership import living_people_filter
 from churchit.contacts import ADDRESS_FIELD, EMAIL_FIELD, PHONE_FIELD
@@ -127,6 +126,10 @@ def get_editable_children(user: str) -> list[str]:
 
 def get_restricted_children(person: str, children: list[str]) -> set[str]:
 	"""Those of *children* whose active Pickup Restriction names *person*."""
+	# Imported here: the check-in kiosk imports this module, and the scan of published_fields.py would tell
+	# staff that members see the restriction there.
+	from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
+
 	return {row.child for row in get_restrictions(children) if row.restricted_person == person}
 
 

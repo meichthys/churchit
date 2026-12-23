@@ -474,16 +474,22 @@ class TestSignature(ConnectedSitesTestCase):
 		card = people_provider.receive_contact(make_contact(new_reference()))["name"]
 		frappe.db.set_value(CARD, card, "connected_site", self.site.name)
 		contact = make_contact(new_reference(), email="_test_connected_outage@example.com")
+		set_key = frappe.cache.set
+
+		def lose_the_nonce(name, *args, **kwargs):
+			"""Frappe's rate limiter sets its own key first, and must not be what refuses the call here."""
+			if "ibt_nonce:" in str(name):
+				raise redis.exceptions.ConnectionError
+			return set_key(name, *args, **kwargs)
 
 		with (
 			patch.dict(frappe.conf, {"developer_mode": 1}),
-			patch.object(frappe.cache, "set", side_effect=redis.exceptions.ConnectionError) as store,
+			patch.object(frappe.cache, "set", side_effect=lose_the_nonce),
 		):
 			withdrawal = self.call(self.site.name, "withdraw_contact", {"name": card})
 			reply = self.call(self.site.name, "receive_contact", {"contact": contact})
 
 		self.assertEqual((withdrawal.status_code, reply.status_code), (500, 500))
-		self.assertTrue(any("ibt_nonce:" in str(call) for call in store.call_args_list))
 		self.assertTrue(frappe.db.exists(CARD, card))
 		self.assertFalse(frappe.db.exists(CARD, {"reference": contact["reference"]}))
 
@@ -560,10 +566,12 @@ class TestRegisterSite(ConnectedSitesTestCase):
 	def test_one_ip_meets_the_rate_limit_and_the_site_has_no_cap(self):
 		for _attempt in range(10):
 			self.register()
-		self.assertRefused(
-			self.send(REGISTER_PATH, json={"app": "EvangelizeIT", "redirect_uri": REDIRECT_URI}),
-			frappe.RateLimitExceededError,
-		)
+		# The refusal is Frappe's own, and in developer_mode Frappe writes an Error Log for it.
+		with patch.dict(frappe.conf, {"developer_mode": 0}):
+			self.assertRefused(
+				self.send(REGISTER_PATH, json={"app": "EvangelizeIT", "redirect_uri": REDIRECT_URI}),
+				frappe.RateLimitExceededError,
+			)
 		self.register(ip=f"{self.ip}-other")
 
 	def test_dynamic_client_registration_takes_no_ibt_scope_and_no_markup(self):

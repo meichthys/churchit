@@ -695,7 +695,11 @@ doctype that a schedule row names, as members-only. The member app's My Details 
 fields of `member_access.PERSONAL_DETAILS_EDITABLE` by names held in a variable, which the scan cannot
 see, so `PERSONAL_DETAILS_SOURCE` badges them, as members-only. `MEMORIZE_SOURCE` does the same for `Cit Bible Memory Item.word_mistakes`. The scan also counts an import path
 such as `churchit.cit_people.membership` as a read of the field `membership`, so a badge can name
-a field the page does not show.
+a field the page does not show. It takes in the whole of a module that a page or its helper imports, so a
+function that only follows a private record, as `household.get_restricted_children` follows a Pickup
+Restriction, imports the reader inside the function (`test_no_page_shows_a_pickup_restriction`).
+`HOUSEHOLD_SOURCE` lists the roster on My Household by hand, as members-only. The desk draws a badge only on
+a form's own fields, so a column of a table shows only in `get_published_fields`, which AI apps read.
 
 The scan is cached in `frappe.cache` (`published_field_map(use_cache=True)`).
 A Web Page or Web Form save or delete and every migrate clear it (`clear_published_field_cache`);
