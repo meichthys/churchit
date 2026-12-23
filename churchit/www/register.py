@@ -55,7 +55,7 @@ def get_context(context):
 		event.when = format_date(event.start_date)
 		if event.start_time and not event.all_day:
 			event.when += ", " + format_time(event.start_time, TIME_FORMAT)
-	chosen = frappe.form_dict.get("event")
+	chosen = cstr(frappe.form_dict.get("event"))
 	context.event = next((event for event in context.events if event.name == chosen), None)
 	context.is_unknown_event = bool(chosen and not context.event)
 	if context.is_unknown_event and frappe.session.user == "Guest":

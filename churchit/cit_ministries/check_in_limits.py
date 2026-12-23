@@ -17,6 +17,7 @@ from churchit.cit_people.derived import (
 	get_grade_number,
 	years_between,
 )
+from churchit.cit_people.list_actions import parse_names
 
 # The Event grade bounds, at the index of their grade number.
 GRADES = [KINDERGARTEN, *(f"Grade {grade}" for grade in range(1, FINAL_GRADE + 1))]
@@ -121,7 +122,7 @@ def get_bound_problems(event: str, persons: str | list[str]) -> dict[str, dict]:
 
 	frappe.has_permission("Cit Event Check-In", "create", throw=True)
 	frappe.has_permission("Cit Event", doc=event, throw=True)
-	persons = frappe.parse_json(persons)
+	persons = parse_names(persons)
 	# The same rule as check_in_persons: a shared event takes any church's people.
 	if not is_shared_event(event):
 		for person in persons:

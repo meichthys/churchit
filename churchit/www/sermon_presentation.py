@@ -5,7 +5,7 @@ import json
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import escape_html
+from frappe.utils import cstr, escape_html
 
 from churchit.church_scope import default_church
 from churchit.scripture import get_default_translation, get_passage, is_readable
@@ -180,8 +180,8 @@ def get_context(context):
 	context.no_sidebar = 1
 	context.no_breadcrumbs = 1
 
-	if frappe.form_dict.get("song"):
-		song = frappe.get_doc("Cit Song", frappe.form_dict.get("song"))
+	if song_name := cstr(frappe.form_dict.get("song")):
+		song = frappe.get_doc("Cit Song", song_name)
 		frappe.has_permission("Cit Song", "read", doc=song, throw=True)
 		song.apply_fieldlevel_read_permissions()
 		context.sermon_title = escape_html(song.title)
@@ -190,7 +190,7 @@ def get_context(context):
 		context.slides = song_slides(song, default_church())
 		return
 
-	name = frappe.form_dict.get("name")
+	name = cstr(frappe.form_dict.get("name"))
 	if not name:
 		frappe.throw(_("Please specify a sermon name"), frappe.exceptions.ValidationError)
 

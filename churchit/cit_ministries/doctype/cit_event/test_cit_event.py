@@ -490,6 +490,16 @@ class TestEventCalendar(RollbackEachTest):
 
 		self.assertEqual(set(self.get_events(mine.name, theirs.name)), {mine.name})
 
+	def test_a_drag_takes_only_the_name_of_an_event(self):
+		"""Frappe searches with a filter, and its refusal would say whether an event the caller cannot read matches."""
+		event = make_event("_Test Named Service")
+		with self.assertRaises(frappe.DoesNotExistError):
+			move_on_calendar(
+				json.dumps(
+					{"name": {"name": event.name}, "start_date": "2031-05-02", "end_date": "2031-05-02"}
+				)
+			)
+
 	def test_a_drag_needs_write_access(self):
 		event = make_event("_Test Unmovable Service", start_time="09:00:00")
 		frappe.set_user("Guest")

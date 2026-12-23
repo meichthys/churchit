@@ -5,7 +5,7 @@ from urllib.parse import urlencode
 
 import frappe
 from frappe import _
-from frappe.utils import cint
+from frappe.utils import cint, cstr
 
 from churchit.scripture import TRANSLATION, get_books, get_chapter, get_readable_translations
 
@@ -17,15 +17,15 @@ def get_context(context):
 	context.title = _("Bible")
 	# The page is public; the portal menu is only for signed-in members.
 	context.show_sidebar = frappe.session.user != "Guest"
-	context.church = frappe.form_dict.get("church")
+	context.church = cstr(frappe.form_dict.get("church"))
 	context.translations = get_readable_translations()
 	if not context.translations:
 		return
-	context.translation, context.books = open_translation(context, frappe.form_dict.get("translation"))
+	context.translation, context.books = open_translation(context, cstr(frappe.form_dict.get("translation")))
 	if not context.translation:
 		context.translations = []
 		return
-	requested = (frappe.form_dict.get("book") or "").upper()
+	requested = cstr(frappe.form_dict.get("book")).upper()
 	context.book = next((book for book in context.books if book["id"] == requested), context.books[0])
 	context.chapter = min(max(cint(frappe.form_dict.get("chapter")), 1), context.book["chapters"])
 	context.content = get_chapter(context.book["id"], context.chapter, context.translation.name)

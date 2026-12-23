@@ -6,6 +6,7 @@
 1. A doctype with a `has_permission` hook has a `permission_query_conditions` hook, and the reverse.
 2. Person Note is read only through `frappe.get_list`, or `get_doc` plus a permission check.
 3. Person Note grants no share right and does not track changes.
+4. A page reads each value of the request as text or a number.
 
 Whitelisted Document methods are checked in test_doc_method_hygiene.py. Every way out takes a
 reason, so the next person can tell a deliberate choice from an oversight.
@@ -36,6 +37,7 @@ from churchit.tests.test_doc_method_hygiene import (
 	overrides_checks,
 	parameter_names,
 	passed_argument,
+	shipped_python_files,
 )
 
 NOTE = "Cit Person Note"
@@ -80,6 +82,9 @@ RAW_NOTE_CALLS = (
 	"DocType",
 )
 DOCUMENT_READS = ("frappe.get_doc", "frappe.get_cached_doc", "frappe.get_last_doc")
+
+REQUEST_VALUES = ("frappe.form_dict", "frappe.local.form_dict")
+PLAIN_VALUES = ("cstr", "cint", "flt")
 
 
 def target_names(node) -> set[str]:
@@ -261,3 +266,26 @@ class TestPersonNoteMeta(FrappeTestCase):
 	def test_notes_do_not_track_changes(self):
 		self.assertFalse(self.shipped().get("track_changes"), "person_note.json turns on Track Changes")
 		self.assertFalse(frappe.get_meta(NOTE).track_changes, "A Property Setter turns on Track Changes")
+
+
+class TestPageValues(FrappeTestCase):
+	def test_every_page_reads_the_request_as_text_or_a_number(self):
+		"""A JSON body can hold a filter, which finds a record whose name or key the visitor does not know."""
+		raw = []
+		for path in shipped_python_files():
+			if not path.startswith(os.path.join(APP_DIR, "www")):
+				continue
+			with open(path, encoding="utf-8") as source:
+				tree = ast.parse(source.read())
+			plain = {
+				id(node)
+				for call in calls(tree)
+				if last_name(call.func) in PLAIN_VALUES
+				for node in ast.walk(call)
+			}
+			raw += [
+				f"{os.path.relpath(path, APP_DIR)}:{node.lineno}"
+				for node in ast.walk(tree)
+				if dotted(node) in REQUEST_VALUES and id(node) not in plain
+			]
+		self.assertEqual(raw, [], "Read these values with cstr, cint or flt")

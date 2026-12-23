@@ -5,6 +5,7 @@ from urllib.parse import urlencode
 
 import frappe
 from frappe import _
+from frappe.utils import cstr
 
 from churchit.cit_communications.doctype.cit_bulletin.sections import BulletinSections
 
@@ -12,7 +13,7 @@ no_cache = 1
 
 
 def get_context(context):
-	name = frappe.form_dict.get("name")
+	name = cstr(frappe.form_dict.get("name"))
 	if frappe.session.user == "Guest":
 		frappe.local.flags.redirect_location = "/login?" + urlencode(
 			{"redirect-to": "/bulletins?" + urlencode({"name": name}) if name else "/bulletins"}, safe="/"

@@ -423,7 +423,7 @@ def move_on_calendar(args: str) -> None:
 	*args* holds the Event's name and the new start and end in Start Date and End Date.
 	"""
 	args = frappe._dict(json.loads(args))
-	event = frappe.get_doc("Cit Event", args.name)
+	event = frappe.get_doc("Cit Event", str(args.name))
 	event.check_permission("write")
 	starts_at, ends_at = get_datetime(args.start_date), get_datetime(args.end_date)
 	if cint(args.all_day) and event.start_time and not event.all_day:

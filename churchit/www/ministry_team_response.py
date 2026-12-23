@@ -3,6 +3,7 @@
 
 import frappe
 from frappe import _
+from frappe.utils import cstr
 
 from churchit.cit_ministries.member_ministry_team import (
 	can_pass_on,
@@ -15,7 +16,7 @@ no_cache = 1
 
 def get_context(context):
 	"""Anyone holding a request email's link may answer it, signed in or not."""
-	assignment = get_assignment_by_key(frappe.form_dict.get("key"))
+	assignment = get_assignment_by_key(cstr(frappe.form_dict.get("key")))
 
 	context.no_cache = 1
 	context.title = _("Ministry Team Request")

@@ -148,6 +148,13 @@ frappe.has_permission("Cit Event", doc=event, throw=True)  # before reading anyt
 frappe.get_doc("Cit Group", group).check_permission("read")  # when you need the document anyway
 ```
 
+- A **name can be a filter.** Where Frappe takes a name or a key it also takes a dict or a list, and
+  finds the first record that matches. A plain number finds each text that starts with it. The type
+  hints of a whitelisted function refuse them, but not inside JSON text that the function reads itself,
+  and a page has no type hints. So read a list of names with `list_actions.parse_names`, and each value
+  of the request in a page with `cstr`, `cint` or `flt` (`tests/test_permission_hygiene.py` fails on a
+  page that does not).
+
 Do not reason from "this is keyed to one event, and an event belongs to one church". That says
 the *data* cannot cross churches; it says nothing about whether this caller may see that event.
 "Templates are shared on purpose" is the same trap: it justifies reading a template, not reading any

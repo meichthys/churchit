@@ -9,7 +9,7 @@ from typing import Any
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import cint
+from frappe.utils import cint, cstr
 from frappe.utils.nestedset import get_descendants_of
 
 CHURCH_FIELD = "church"
@@ -171,7 +171,7 @@ def requested_church():
 	visitor could otherwise name any church on the site.
 	"""
 	form_dict = getattr(frappe.local, "form_dict", None)
-	requested = form_dict.get(CHURCH_FIELD) if form_dict else None
+	requested = cstr(form_dict.get(CHURCH_FIELD)) if form_dict else None
 	return requested if requested and frappe.db.get_value("Cit Church", requested, "publish") else None
 
 

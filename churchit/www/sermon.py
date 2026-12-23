@@ -2,6 +2,7 @@
 # and is licensed under MIT No Attribution (MIT-0).
 
 import frappe
+from frappe.utils import cstr
 from frappe.utils.html_utils import sanitize_html
 
 from churchit.church_scope import is_multi_church
@@ -18,7 +19,7 @@ def get_context(context):
 	# A query string also fills form_dict, so /sermon?name=<name> must not open it.
 	if not frappe.local.path.startswith("sermon/"):
 		raise frappe.PageDoesNotExistError
-	sermon = get_published_sermon(frappe.form_dict.get("name"))
+	sermon = get_published_sermon(cstr(frappe.form_dict.get("name")))
 	context.no_cache = 1
 	context.title = sermon.title
 	context.sermon = sermon

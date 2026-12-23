@@ -13,6 +13,7 @@ from churchit.cit_ministries.attendance import record, record_many, refuse_a_tem
 from churchit.cit_ministries.check_in_limits import refuse_a_full_room
 from churchit.cit_people import household
 from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
+from churchit.cit_people.list_actions import parse_names
 
 CHECKED_IN = "Checked-In"
 REGULAR = "Regular"
@@ -209,10 +210,10 @@ def print_name_tags(check_ins: str | list[str] | None = None, persons: str | lis
 	A Network Printer station prints them from the server; otherwise the browser prints the returned
 	content. The tags carry pickup codes.
 	"""
-	docs = [frappe.get_doc("Cit Event Check-In", name) for name in frappe.parse_json(check_ins) or []]
+	docs = [frappe.get_doc("Cit Event Check-In", name) for name in parse_names(check_ins or [])]
 	for doc in docs:
 		doc.check_permission("read")
-	for person in frappe.parse_json(persons) or []:
+	for person in parse_names(persons or []):
 		frappe.has_permission("Cit Person", doc=person, throw=True)
 		docs.append(frappe.get_doc({"doctype": "Cit Event Check-In", "person": person}))
 	if not docs:
