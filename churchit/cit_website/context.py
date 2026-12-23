@@ -23,7 +23,6 @@ from churchit.cit_website.pages import (
 	is_link_off,
 	is_public_website_on,
 )
-from churchit.cit_website.palette import get_palette_style
 from churchit.www.podcast import get_feed_url
 
 PORTAL_URL = "/portal"
@@ -54,7 +53,7 @@ def update_website_context(context):
 		context["head_html"] = (
 			(context.get("head_html") or "")
 			+ pwa.head_tags(pwa.get_app_theme_color())
-			+ get_palette_style()
+			+ (pwa.ask_palette("get_palette_style") or "")
 			+ FONTS_LINK
 		)
 		_add_theme_mode_script(context)
@@ -197,7 +196,9 @@ def _add_pwa_head_tags(context):
 	"""Make every page installable and color it with the website theme's palette. Anything the church
 	put in head_html stays in front."""
 	context["head_html"] = (
-		(context.get("head_html") or "") + pwa.head_tags(pwa.get_website_theme_color()) + get_palette_style()
+		(context.get("head_html") or "")
+		+ pwa.head_tags(pwa.get_website_theme_color())
+		+ (pwa.ask_palette("get_palette_style") or "")
 	)
 
 

@@ -814,7 +814,9 @@ come only from Espresso's tokens (`--surface-*`, `--ink-*`, `--outline-*`, the n
 and accent, and `cit_website/palette.py` works out every token from them, for the light and the dark
 mode, at the lightness of the member app's own steps. `update_website_context` puts that `<style>` in the
 head of each website page and of the member app page, with selectors that outrank the token blocks of
-Espresso and frappe-ui. The Standard theme has no palette and keeps Frappe's colors. A page uses the
+Espresso and frappe-ui. Code that a page runs asks for them through `pwa.ask_palette` and imports nothing
+from `palette.py`, so a fault there costs the pages their colors and never closes the site; one Error Log an
+hour names it. The Standard theme has no palette and keeps Frappe's colors. A page uses the
 shared classes (`t-title`, `t-label`, `t-dateline`, `rule-double`, and the `ch-index`, `ch-row`,
 `ch-date` and `ch-empty` of `website.css`) and Espresso's `es-button`, never a color of its own. No app
 SCSS goes into a compiled theme: a compiled theme stays stale until someone saves it again.

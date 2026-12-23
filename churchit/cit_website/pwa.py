@@ -3,6 +3,7 @@
 
 """What makes the site installable as an app: the web app manifest and the head tags that point to it."""
 
+import traceback
 from urllib.parse import urlencode
 
 import frappe
@@ -14,7 +15,6 @@ from frappe.website.utils import delete_page_cache
 from churchit.church_scope import is_feature_enabled
 from churchit.cit_foundations.doctype.cit_church.cit_church import get_church
 from churchit.cit_website.pages import SHIPPED_PAGES, get_switched_off_pages
-from churchit.cit_website.palette import get_theme_color
 
 MANIFEST_URL = "/manifest.json"
 MANIFEST_PATH = MANIFEST_URL.strip("/")
@@ -81,12 +81,30 @@ def get_shortcuts():
 
 def get_website_theme_color() -> dict[str, str]:
 	"""The paper of the website's pages in each mode."""
-	return get_theme_color() or STANDARD_THEME_COLOR
+	return ask_palette("get_theme_color") or STANDARD_THEME_COLOR
 
 
 def get_app_theme_color() -> dict[str, str]:
 	"""The paper of the member app, where the installed app opens for a member, in each mode."""
-	return get_theme_color() or APP_THEME_COLOR
+	return ask_palette("get_theme_color") or APP_THEME_COLOR
+
+
+def ask_palette(function: str):
+	"""The answer of *function* in palette.py, or None when that fails or does not load.
+
+	Every page needs it, so a fault costs the colors and never the page. One Error Log an hour names the
+	class and the place. frappe.log_error would add the form that a guest sent.
+	"""
+	try:
+		return frappe.get_attr(f"churchit.cit_website.palette.{function}")()
+	except Exception as error:
+		title = f"The pages have no colors from the website theme: {type(error).__name__}"
+		if not frappe.cache.get_value(f"churchit_palette_fault:{title}"):
+			frappe.cache.set_value(f"churchit_palette_fault:{title}", 1, expires_in_sec=60 * 60)
+			place = "".join(traceback.format_tb(error.__traceback__))
+			# Frappe rolls a page view back, so the row goes in later.
+			frappe.get_doc({"doctype": "Error Log", "method": title, "error": place}).deferred_insert()
+		return None
 
 
 def head_tags(theme_color: dict[str, str]) -> str:
