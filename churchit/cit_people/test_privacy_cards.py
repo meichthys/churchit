@@ -264,6 +264,8 @@ class CardPrivacyTestCase(PeopleProviderTestCase):
 		self.make_workflow()
 
 	def make_workflow(self) -> None:
+		"""The only one that starts on the card: the sample data has one of its own."""
+		frappe.db.set_value("Cit Follow-up Workflow", {"is_active": 1}, "is_active", 0)
 		send = {"run_on": CARD_OPENED, "purpose": CHURCH_NEWS}
 		frappe.get_doc(
 			{
