@@ -453,6 +453,23 @@ class TestPersonalDataRequests(RollbackEachTest):
 			(self.person.first_name, self.person.user, self.person.emails), (ANONYMIZED, None, [])
 		)
 
+	def test_a_deletion_request_takes_the_role_that_a_position_gave(self):
+		"""Taking it saves the login, which holds what Frappe wrote into it."""
+		ensure("Cit Position Type", {"position": "_Test Gdpr Elder"})
+		position_type = frappe.get_doc("Cit Position Type", "_Test Gdpr Elder")
+		position_type.role_profile = "Church Discipline"
+		position_type.save(ignore_permissions=True)
+		self.person.append("positions", {"position": position_type.name, "start_date": "2024-01-01"})
+		self.person.save(ignore_permissions=True)
+		self.assertIn("Church Discipline", frappe.get_roles(self.user))
+
+		self.delete_account()
+
+		self.person.reload()
+		self.assertEqual((self.person.first_name, self.person.user), (ANONYMIZED, None))
+		login = frappe.db.get_value("Personal Data Deletion Request", {"email": self.user})
+		self.assertNotIn("Church Discipline", frappe.get_roles(login))
+
 	def test_a_deletion_request_leaves_other_peoples_rows_of_the_address(self):
 		spouse, family = self.make_spouse_and_family_sharing_the_address()
 
