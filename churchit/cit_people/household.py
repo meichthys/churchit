@@ -73,6 +73,19 @@ def get_ages(people: list[str]) -> dict[str, int]:
 	return {person.name: person.age for person in born if not person.is_deceased or person.deceased_date}
 
 
+def get_known_adults(people: list[str]) -> set[str]:
+	"""Those of *people* whose Life Stage is Adult, without anyone known to be under People Settings' adult age.
+
+	A household role decides the Life Stage before the age does, so a child who is a family's primary contact
+	has the Life Stage Adult.
+	"""
+	# church-scope: only the people named, by name
+	adults = frappe.get_all("Cit Person", filters={"name": ("in", people), "life_stage": ADULT}, pluck="name")
+	adult_age = frappe.db.get_single_value("Cit People Settings", "adult_age")
+	ages = get_ages(adults)
+	return {adult for adult in adults if ages.get(adult, adult_age) >= adult_age}
+
+
 def members(family: str, roles: list[str] | None = None) -> list[str]:
 	"""The living people on *family*'s roster, primary contact first, then in roster order.
 

@@ -12,6 +12,7 @@ from churchit.church_scope import default_church, refuse_another_churches_parent
 from churchit.cit_ministries.attendance import record, record_many, refuse_a_template, remove
 from churchit.cit_ministries.check_in_limits import refuse_a_full_room
 from churchit.cit_people import household
+from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
 
 CHECKED_IN = "Checked-In"
 REGULAR = "Regular"
@@ -139,7 +140,9 @@ def add_check_ins(event: str, persons: list[str], kind: str = REGULAR) -> list[s
 	)
 	new = [person for person in unique if person not in names]
 	refuse_a_full_room(event, 0 if kind == VOLUNTEER else len(new))
-	code = get_security_code(new) if new and kind != VOLUNTEER and is_coded else None
+	# Adults alone get no code: it would become the household's, and whoever checked them in holds the pickup tag.
+	needs_code = is_coded and kind != VOLUNTEER and set(new) - household.get_known_adults(new)
+	code = get_security_code(new) if needs_code else None
 	for person in new:
 		check_in = frappe.get_doc(
 			{
@@ -157,8 +160,17 @@ def add_check_ins(event: str, persons: list[str], kind: str = REGULAR) -> list[s
 	return [names[person] for person in persons]
 
 
+def has_restricted_child(people: list[str]) -> bool:
+	"""True when an active Pickup Restriction is on one of *people* who is not a known adult."""
+	restricted = {row.child for row in get_restrictions(people)}
+	return bool(restricted - household.get_known_adults(list(restricted)))
+
+
 def get_security_code(persons: list[str]) -> str:
 	"""The oldest code a check-in of *persons* or their households got today, else a code no check-in has today.
+
+	A household with a restricted child never gets a code twice: the restricted person may hold the pickup tag of
+	an earlier check-in, and it must not find the child.
 
 	Verify Pickup finds a code at any church, so a code is unique on the site for the day. The Check-In
 	Settings row lock holds to commit, so a second station waits and then sees this code. The reads after it
@@ -180,7 +192,7 @@ def get_security_code(persons: list[str]) -> str:
 		for_update=True,
 	)
 	household_code = next((code for person, code in held if person in people), None)
-	if household_code:
+	if household_code and not has_restricted_child(list(people)):
 		return household_code
 
 	used = {code for _person, code in held}

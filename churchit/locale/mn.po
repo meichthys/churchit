@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>Нэрийн наалтад харшлыг хэвлэх</b>: Хүний Харшил талбараас хүний харшлыг нэрийнх нь доор хэвлэнэ. Авах наалт харшлыг хэзээ ч харуулахгүй."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>Хамгаалалтын кодыг хэвлэх</b>: хүүхдийн үйлчлэлд зориулсан. Нэг өрхийн бүх хүн тухайн өдөр наалт дээрээ ижил код авах бөгөөд тэднийг авч буй насанд хүрэгчид нэрс болон кодтой нэмэлт <b>Авах</b> наалт хэвлэгдэнэ."
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>Хамгаалалтын кодыг хэвлэх</b>: хүүхдийн үйлчлэлд зориулсан. Хүүхэд болон түүнтэй хамт ирц бүртгүүлсэн бүх хүн наалт дээрээ ижил код авах бөгөөд тэднийг авч буй насанд хүрэгчид нэрс болон кодтой нэмэлт <b>Авах</b> наалт хэвлэгдэнэ."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- Хэрэв Имэйл бүртгэл гэх мэт Frappe хуудас
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- Бүлгийг устгавал түүний эшлэлүүд хүмүүсийн жагсаалтад үлдэх боловч бүлгийг цаашид харуулахгүй. Та эшлэлийн бүлгийг гараар тохируулж чадахгүй."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- Хэрэв эцэг эхэд хүүхэд авах наалт байхгүй ч Ирц бүртгүүлсэн жагсаалтад хүүхдүүд нь кодтой харагдаж байвал өөр хүн тэдний ирцийг бүртгэсэн байж магадгүй. Эхлээд эцэг эх нь хэн болохыг нягтлана уу. Дараа нь кодыг Хүүхэд авахыг шалгах хэсэгт бичиж, уг кодтой бүх хүнийг болон ямар арга хэмжээнд байгааг харж, тэдгээр ирц бүртгэл бүр дээр <b>Буцаах</b> дээр дарж, хүүхдүүдийн ирцийг дахин бүртгэнэ үү. Тэд шинэ код авах бөгөөд хуучин наалтаар хэн ч олдохгүй. Хүүхдийн ирц бүртгэгдсэний дараа Хүүхэд авах хязгаарлалт эхэлбэл мөн адил хийнэ үү."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "Зочин эсвэл Сайн дурын ирц бүртгэлд өөр
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "Цуглааны бүртгүүлэлтийн хөнгөлөлт: код, эрт бүртгүүлэлтийн огноо эсвэл бүлгийн хэмжээ. Бүртгүүлэлт зөвхөн хамгийн их хамаарах хөнгөлөлтийг авна."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "Өмнөх хүүхэд авах наалтаа аваагүй, эсвэл өөрсдөө бүртгүүлээгүй хүний ирц бүртгэгдсэнийг харсан гэр бүл угтах ширээнээс асууна. Киоск гэр бүлийн хүүхэд авах наалтыг хэвлэсэн үед Ирц бүртгэлийн цэг сайн дурын ажилтанд анхааруулга өгнө."
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "Баг дууг бэлтгэхэд ашигладаг файл эсвэл холбоос, жишээ нь аккордын хуудас эсвэл бичлэг."
@@ -6916,6 +6924,9 @@ msgstr "Хүний авч болох суурь шалгалт, тэнцүүлэ
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "Хүний тухай тэмдэглэлийн нэг төрөл, мөн аль үүрэг унших, нэмэх эрхтэй."
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "Өнөөдөр энэ гэр бүлийн авах наалтыг киоск хэвлэсэн байна. Хэрэв тэдэнд тэр наалт байхгүй бол энэ кодтой ирц бүртгэл бүрийг буцааж, ирцийг нь дахин бүртгэнэ үү."
 
 msgid "A leader answered your request."
 msgstr "Удирдагч таны хүсэлтэд хариу өгсөн."
@@ -8279,6 +8290,10 @@ msgstr "Насанд хүрэгчид аль хэдийн авдаг тул зө
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "Насанд хүрэгчид өрхийнхөө бусад насанд хүрэгчийг урьдчилан ирц бүртгэж болно"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "Хүүхэдгүйгээр ирц бүртгүүлсэн насанд хүрэгчид код авахгүй. Нас болон өрхийн үүргийг нь Churchit мэдэхгүй хүн код авна. Заавал хэн нэгэн авч явах ёстой насанд хүрэгчид код өгөхийн тулд Гэр бүл дээрх тухайн хүний <b>Өрхийн үүрэг</b>-ийг Хүүхэд болгоно уу."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "Churchit мөн нэг хүн ижил үндсэн имэйлтэй, н
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit мөн Системийн менежер асаах хүртэл унтраалттай мэдэгдлүүдийг хамт нийлүүлдэг:"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit зөвхөн <b>Хязгаарлагдсан хүн</b>-ийг хориглож чадна. Та нэр бичихэд хүүхдийн өрхөд тэр нэртэй яг нэг хүн байвал хадгалах үед Churchit тэр хүнийг холбоно. Бичсэн бусад нэр зөвхөн сайн дурын ажилтанд анхааруулга өгнө. Ажилтны эсвэл ирц бүртгэлийн үүрэг нь тэр хүнд хүүхдийн бүртгэлийг нээх боломж олгосоор байх тул түүний үүргүүдийг мөн шалгана уу."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "Churchit тодорхойлж чадахгүй бол, жишээ нь 18-аас доош дүү эсвэл төрсөн огноогүй гишүүний хувьд, үүргийг хоосон үлдээнэ: гараар тохируулна уу. Churchit хэн нэгний тохируулсан үүргийг хэзээ ч өөрчилдөггүй. Гэр бүлд Үндсэн холбоо барих хүн байгаа болсны дараа ханийг холбовол ханийн үүргийг шалгана уу: Churchit Бусад насанд хүрэгч гэж тохируулсан байж болох тул Насанд хүрэгчийг гараар тохируулна. Үүрэг мөн хүний Амьдралын үе шатыг тогтооно."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "Өөр хүн ижил нэртэй тул Churchit буруу хүнийг холбовол <b>Хязгаарлагдсан хүн</b> талбарыг арилгаж, нэрээс илүү дэлгэрэнгүй бичнэ үү, жишээ нь \"John Smith, эцэг\"."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "EvangelizeIT өөр вэбсайт дээр байвал картыг аль сайт илгээсэн болохыг <b>Холбогдсон сайтаас</b> харуулна. Холбогдсон сайтуудыг үзнэ үү."
 
@@ -16314,6 +16337,9 @@ msgstr "Өөр аппад өөрийгөө нэмэх шаардлагагүй �
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "Нэг хүнд хоёр бүртгэл байвал тэдгээрийг нэгтгэнэ. Хадгалахыг хүсэхгүй байгаа бүртгэлийг нээгээд <b>...</b>, дараа нь <b>Нэгтгэх...</b> дээр дарж хадгалах хүнийг сонгоод <b>Нэгтгэх</b> дээр дарна. Зөвхөн хүн устгах эрхтэй хэрэглэгчид, жишээ нь Чуулганы менежер нэгтгэж чадна."
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "Хэрэв энд байгаа хэн нэгний ирц аль хэдийн бүртгэгдсэн бөгөөд та бүртгээгүй бол угтах ширээнээс асууна уу."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "Биечлэн"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "Явагдаж байна"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "Идэвхтэй <a href=\"/desk/manual%3A-people\">Хүүхэд авах хязгаарлалт</a>-тай хүүхэдтэй өрхөд ирц бүртгэл бүр шинэ код авах тул хүүхэд авах наалт зөвхөн өөртэй нь хамт хэвлэгдсэн хүмүүсийг олно."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "Бидний тухай илүү"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "Нэгээс олон хүнд энэ имэйл байна. Мөрөнд Хүний ID өгнө үү."
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "Өрхөд {0} нэртэй нэгээс олон хүн байна. Хязгаарлагдсан хүнийг сонгоно уу."
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "Free Use Bible API-аас чуулганы уншдаг үнэгүй о�
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "Лавлахад байгаа бол тэр хүнийг сонгоно уу. Churchit гараар бичсэн нэрийг хориглож чадахгүй."
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "Лавлахад байгаа бол тэр хүнийг сонгоно уу. Хүүхдийн өрхөд тухайн нэртэй ганц хүн байгаа үед л Churchit гараар бичсэн нэрийг хориглож чадна."
 
 msgid "Picked Up"
 msgstr "Авсан"
@@ -21728,8 +21761,8 @@ msgstr "Туршилтын наалт хэвлэх"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "Нэрийн наалт бүр дээр санамсаргүй авах код, мөн гэр бүл бүрд нэр болон кодыг жагсаасан нэг нэмэлт авах наалт хэвлэнэ. Хүүхдийг авч буй насанд хүрэгчтэй тааруулахад ашиглана."
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "Зөвхөн насанд хүрэгчид хамт ирц бүртгүүлэхээс бусад тохиолдолд нэрийн наалт дээр санамсаргүй авах код, мөн гэр бүл бүрд нэр болон кодыг жагсаасан нэг нэмэлт авах наалт хэвлэнэ. Кодыг хүүхдийг авч буй насанд хүрэгчтэй тааруулахад ашиглана."
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "Чуулганд хүмүүсийн хашиж болох албан т�
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "Киоск айлчлагч нэмэх, хүмүүсийг гарсныг бүртгэх эсвэл ямар ч бичлэг нээх боломжгүй. Хүүхдүүд Ирц бүртгэлийн цэг дээрх Хүүхэд авахыг шалгах-аар гарна. QZ Tray киоскийн хуудсан дээр ажиллахгүй."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "Киоск идэвхтэй <a href=\"/desk/manual%3A-people\">Хүүхэд авах хязгаарлалт</a>-тай хүүхдийн өрхийг олдоггүй, учир нь хязгаарлагдсан хүн тэдний утасны дугаарыг мэдэж байж болно. Энэ гэр бүл Ирц бүртгэлийн цэг дээр эсвэл гишүүдийн порталын пассаар ирц бүртгүүлнэ."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "Дэлгэц дээрх үг, дууны хэсэг бүрд нэг сл
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Дэлгэц дээрх дууны үг. ChordPro-оос слайд үүсгэх нь тэдгээрийг аранжементийн дууны үгээр орлоно."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "Гишүүдийн портал нь таныг нэр бичсэн үед бус, зөвхөн <b>Хязгаарлагдсан хүн</b>-ийг сонгосон үед хязгаарлалтыг мөрдөнө. Ажилтны эсвэл ирц бүртгэлийн үүрэг нь тэр хүнд хүүхдийн бүртгэлийг нээх боломж олгосоор байх тул түүний үүргүүдийг мөн шалгана уу."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "Зургийн хувийн файл алга. Энэ бичлэгийг
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "Энэ хүний нэрийн наалт болон гэр бүлийн авах наалт дээр хэвлэсэн авах код. Ирц бүртгэлийн тохиргоонд Аюулгүй байдлын код хэвлэх идэвхжсэн үед тохируулна."
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "Энэ хүний нэрийн наалт болон гэр бүлийн авах наалт дээр хэвлэсэн авах код. Ирц бүртгэлийн тохиргоонд Аюулгүй байдлын код хэвлэх идэвхжсэн үед тохируулна, гэхдээ сайн дурын ажилтнууд болон хүүхэдгүйгээр ирц бүртгүүлсэн насанд хүрэгчдэд тохируулахгүй."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "ХОУ асаалттай үед Churchit зочид эсвэл гишү
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "Хүүхдэд хамаарах аль нэг хязгаарлалт идэвхтэй байх хугацаанд, хүнийг нь сонгоогүй, зөвхөн нэрийг нь бичсэн хязгаарлалт байсан ч, Churchit тухайн хүүхдийн мэдээллийн холбоосыг илгээхгүй бөгөөд өмнө нь илгээсэн холбоосууд ажиллахаа болино."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "Хүүхдэд ямар нэг хязгаарлалт идэвхтэй байх хугацаанд <a href=\"/desk/manual%3A-ministries\">өөрөө ирц бүртгэх киоск</a> тухайн өрхийн хэнийг ч утасны дугаараар олохгүй. Хүүхдийг авчирдаг эцэг эхэд Ирц бүртгэлийн цэг эсвэл гишүүдийн порталын пассыг ашиглахыг хэлнэ үү."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Унтраалттай үед нууц гэж тэмдэглэсэн миссионерийг онцолсон мэдээллийн хуудас тэр хэсгийг чимээгүй хасахын оронд хадгалагдахаас татгалзана."
@@ -30384,8 +30421,8 @@ msgstr "Таныг {2}-д {1}-д {0}-аар үйлчлэхийг хүссэн."
 msgid "You are checked in. Take your name tags."
 msgstr "Та ирц бүртгүүллээ. Нэрийн наалтаа аваарай."
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "Та ирц бүртгүүллээ. Нэрийн наалтаа аваарай. Өнөөдөр өмнө нь авсан хүүхэд авах наалтаа хадгалаарай: энэ нь хүчинтэй хэвээр байна."
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "Та ирц бүртгүүллээ. Нэрийн наалтаа аваарай. Танай өрхийн хэн нэгэн өнөөдрийн хүүхэд авах наалтыг аль хэдийн авсан байна. Хэрэв танд тэр наалт байхгүй бол угтах ширээнээс асууна уу."
 
 msgid "You are here"
 msgstr "Та энд байна"
@@ -31682,6 +31719,9 @@ msgstr "{0} дүүрсэн байна."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} дүүрсэн байна. Багтаамжийг нэмэх, эсвэл хүсэлтийг зөвшөөрөхгүй байна уу."
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0} хүүхдийн өрхөд байгаа тул Churchit түүнийг Хязгаарлагдсан хүн болгосон."
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

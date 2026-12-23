@@ -5,6 +5,8 @@ import frappe
 from frappe.api.v1 import document_list, read_doc
 
 from churchit.cit_foundations.church_access import set_user_church
+from churchit.cit_people.test_household import make_household
+from churchit.patches.v2_0 import link_typed_restricted_names
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	assert_scoped,
@@ -82,6 +84,44 @@ class TestPickupRestriction(RollbackEachTest):
 			else:
 				with self.assertRaisesRegex(frappe.ValidationError, "private file"):
 					doc.save(ignore_permissions=True)
+
+	def test_a_typed_name_links_the_one_person_of_the_household_who_has_it(self):
+		_family, father, _mother, son, _grandmother = make_household("_Test Typed Names", "Typeton")
+
+		restriction = make_restriction(son, None, restricted_name=" john typeton")
+		self.assertEqual(
+			(restriction.restricted_person, restriction.restricted_name), (father, "John Typeton")
+		)
+
+		for name in ("_Test Stranger", "John", "Tim Typeton"):
+			self.assertIsNone(make_restriction(son, None, restricted_name=name).restricted_person, name)
+		self.assertIsNone(make_restriction(self.child, None, restricted_name="Rex").restricted_person)
+
+	def test_a_typed_name_that_two_of_the_household_have_asks_for_the_person(self):
+		family, _father, _mother, son, _grandmother = make_household("_Test Typed Names", "Typeton")
+		make_person("John", "Typeton", family=family)
+
+		with self.assertRaisesRegex(frappe.ValidationError, "Choose the Restricted Person"):
+			make_restriction(son, None, restricted_name="John Typeton")
+
+		old = make_restriction(son, None, restricted_name="_Test Stranger")
+		old.db_set("restricted_name", "John Typeton")
+		link_typed_restricted_names.execute()
+		old.reload().update({"valid_until": "2099-01-01"}).save(ignore_permissions=True)
+		self.assertIsNone(old.restricted_person, "an edit of something else is not refused")
+
+	def test_the_patch_links_the_names_typed_before(self):
+		_family, father, _mother, son, _grandmother = make_household("_Test Typed Names", "Typeton")
+		known, stranger = (make_restriction(son, None, restricted_name="_Test Stranger") for _ in range(2))
+		known.db_set("restricted_name", "John Typeton")
+
+		for _run in range(2):
+			link_typed_restricted_names.execute()
+
+		self.assertEqual(known.reload().restricted_person, father)
+		self.assertIsNone(stranger.reload().restricted_person)
+		(version,) = frappe.get_all("Version", {"docname": known.name}, pluck="data")
+		self.assertIn('["restricted_person","","John Typeton"]', version, "the timeline tells who was linked")
 
 	def test_a_restriction_names_someone_other_than_the_child(self):
 		for values in ({}, {"restricted_person": self.child}):

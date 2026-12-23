@@ -66,11 +66,12 @@
    "label": "Restricted Person"
   },
   {
-   "description": "Pick them if they're in the directory. Churchit can't block a typed name.",
+   "description": "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it.",
    "fieldname": "restricted_person",
    "fieldtype": "Link",
    "label": "Restricted Person",
-   "options": "Cit Person"
+   "options": "Cit Person",
+   "show_description_on_click": 1
   },
   {
    "description": "The name the volunteer sees. Type it if the person isn't in the directory.",
@@ -107,7 +108,7 @@
   }
  ],
  "links": [],
- "modified": "2026-12-22 12:03:10.108340",
+ "modified": "2026-12-23 00:55:00.000000",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Pickup Restriction",

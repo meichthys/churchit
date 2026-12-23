@@ -394,15 +394,7 @@ class CheckInStation {
 						: __("Already checked in to {0}.", [event_name]),
 					indicator: result.new.length ? "green" : "orange",
 				});
-				if (result.capacity_warning) {
-					frappe.show_alert(
-						{
-							message: result.capacity_warning,
-							indicator: "orange",
-						},
-						10,
-					);
-				}
+				this.show_warnings(result);
 				this.refresh_roster();
 				if (result.print) return church.name_tags.print(result.print);
 			});
@@ -551,6 +543,14 @@ class CheckInStation {
 			.text(count ? __("Check In ({0})", [count]) : __("Check In"));
 	}
 
+	// A full room, or a pickup tag that a kiosk printed first.
+	show_warnings(result) {
+		for (const message of [result.capacity_warning, result.code_warning]) {
+			if (message)
+				frappe.show_alert({ message, indicator: "orange" }, 10);
+		}
+	}
+
 	// Enter checks in the current selection, or the single matching person.
 	check_in_from_enter() {
 		if (this.selected.size) return this.check_in([...this.selected]);
@@ -584,15 +584,7 @@ class CheckInStation {
 						message: __("{0} checked in.", [persons.length]),
 						indicator: "green",
 					});
-					if (r.message.capacity_warning) {
-						frappe.show_alert(
-							{
-								message: r.message.capacity_warning,
-								indicator: "orange",
-							},
-							10,
-						);
-					}
+					this.show_warnings(r.message);
 					this.clear();
 					this.refresh_roster();
 					if (r.message.print)

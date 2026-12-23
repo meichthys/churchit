@@ -90,7 +90,11 @@ Only Church Manager and Church People Editor users can open a Pickup Restriction
 
 While the restriction is active, the restricted person can't open or change the child's details in the member portal, make a check-in pass for the child, or add a child to that household. If they're in the same family, they still see the child's name and age on **My Household**.
 
-The member portal follows a restriction only when you pick the **Restricted Person**, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too.
+Churchit can block only a **Restricted Person**. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too.
+
+If Churchit links the wrong person, because someone else has the same name, clear **Restricted Person** and type more than the name, such as "John Smith, the father".
+
+While any restriction on a child is active, the [self check-in kiosk](../ministries/event-check-ins.md#self-check-in-kiosk) doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal.
 
 While any restriction on a child is active, even one with a typed name, Churchit sends no [details link](member-portal.md#send-details-link) for the child, and links sent earlier stop working.
 

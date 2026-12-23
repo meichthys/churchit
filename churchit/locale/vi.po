@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>In dị ứng trên thẻ tên</b>: in dị ứng của một người, lấy từ trường Dị ứng của Người, bên dưới tên của họ. Thẻ đón không bao giờ hiển thị dị ứng."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>In mã bảo mật</b>: dành cho mục vụ thiếu nhi. Mọi người trong một hộ gia đình nhận cùng một mã trên thẻ trong ngày, và một thẻ <b>Đón</b> thêm có tên của các em và mã được in cho người lớn đến đón."
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>In mã bảo mật</b>: dành cho mục vụ thiếu nhi. Trẻ và mọi người được check-in cùng trẻ nhận cùng một mã trên thẻ, và một thẻ <b>Đón</b> thêm có tên của họ và mã được in cho người lớn đến đón."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- Nếu một trang Frappe, như Tài khoản email, mở ra với một
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- Nếu một nhóm bị xóa, các phân đoạn của nhóm vẫn còn trong danh sách của mọi người nhưng không còn hiện tên nhóm. Bạn không thể tự đặt nhóm cho một phân đoạn."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- Nếu phụ huynh không có thẻ đón, nhưng danh sách Đã check-in cho thấy con của họ đã có mã, có thể người khác đã check-in cho các em. Trước tiên hãy xác định chắc chắn phụ huynh là ai. Sau đó gõ mã vào Xác minh đón để xem tất cả những người có mã đó và ở sự kiện nào, bấm <b>Hoàn tác</b> trên từng lượt check-in đó rồi check-in lại cho các em. Các em nhận mã mới, và thẻ cũ không còn tìm được ai. Hãy làm tương tự khi một Hạn chế đón bắt đầu sau khi trẻ đã check-in."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "Một thẻ tên khác cho check-in của Khách hoặc Tình nguyện v
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "Một mức giảm giá cho các đăng ký tham gia của buổi nhóm: một mã, một ngày đăng ký sớm hoặc quy mô nhóm. Một đăng ký tham gia chỉ nhận mức giảm giá lớn nhất áp dụng được."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "Gia đình nào không có thẻ đón đã in trước đó, hoặc thấy có người được ghi là đã check-in mà họ không check-in cho, thì hỏi tại bàn tiếp đón. Trạm check-in cảnh báo tình nguyện viên khi một kiosk đã in thẻ đón của gia đình đó."
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "Một tập tin hoặc liên kết để đội tập một bài hát, như bảng hợp âm hoặc bản ghi âm."
@@ -6916,6 +6924,9 @@ msgstr "Một loại kiểm tra lý lịch, thanh tra hoặc huấn luyện mà 
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "Một loại ghi chú về một người, và những vai trò nào được đọc và thêm."
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "Hôm nay một kiosk đã in thẻ đón của gia đình này. Nếu họ không có thẻ đó, hãy hoàn tác mọi lượt check-in có mã này rồi check-in lại cho họ."
 
 msgid "A leader answered your request."
 msgstr "Người dẫn dắt đã trả lời yêu cầu của bạn."
@@ -8279,6 +8290,10 @@ msgstr "Người lớn vốn đã được đón, nên chỉ có thể thêm m�
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "Người lớn có thể check-in trước cho những người lớn khác trong hộ gia đình"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "Người lớn check-in mà không có trẻ đi cùng thì không nhận mã. Người mà Churchit không biết tuổi và vai trò trong hộ gia đình thì được nhận mã. Để cấp mã cho một người lớn cần có người đến đón, hãy đặt <b>Vai trò trong hộ gia đình</b> của người đó trong Gia đình thành Trẻ em."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "Churchit cũng tự liên kết một tài khoản đăng nhập với m
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit cũng có sẵn các thông báo tắt cho đến khi một Người quản lý hệ thống bật:"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit chỉ có thể chặn một <b>Người bị hạn chế</b>. Khi bạn gõ một tên và trong hộ gia đình của trẻ có đúng một người mang tên đó, Churchit liên kết người đó khi bạn lưu. Mọi tên được gõ vào khác chỉ cảnh báo tình nguyện viên. Vai trò nhân viên hoặc check-in vẫn cho phép họ mở bản ghi của trẻ, vì vậy hãy kiểm tra cả vai trò của họ."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "Nếu Churchit không xác định được, ví dụ với một cháu trai dưới 18 tuổi hoặc một thành viên chưa có ngày sinh, Churchit để trống vai trò: hãy đặt bằng tay. Churchit không bao giờ đổi một vai trò mà ai đó đã đặt. Nếu bạn liên kết vợ hoặc chồng sau khi gia đình đã có Người liên hệ chính, hãy kiểm tra vai trò của người vợ hoặc chồng: Churchit có thể đã đặt là Người lớn khác, nên hãy đặt Người lớn bằng tay. Vai trò này cũng đặt Giai đoạn cuộc đời của người đó."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "Nếu Churchit liên kết nhầm người vì có người khác trùng tên, hãy xóa <b>Người bị hạn chế</b> và gõ nhiều hơn tên, chẳng hạn “John Smith, người cha”."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "Nếu EvangelizeIT ở trên website khác, <b>Từ trang đã kết nối</b> cho biết trang nào đã gửi thẻ. Xem Trang đã kết nối."
 
@@ -16314,6 +16337,9 @@ msgstr "Nếu không có ứng dụng nào khác cần tự đăng ký, hãy b�
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "Khi một người có hai bản ghi, hãy hợp nhất chúng. Mở bản ghi bạn không muốn giữ, nhấn <b>...</b>, rồi <b>Hợp nhất vào...</b>, chọn người cần giữ và nhấn <b>Hợp nhất</b>. Chỉ người dùng được xóa người, như Quản lý Hội Thánh, mới hợp nhất được."
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "Nếu có người ở đây đã được check-in mà không phải do bạn thực hiện, hãy hỏi tại bàn tiếp đón."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "Trực tiếp"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "Đang tiến hành"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "Trong hộ gia đình có trẻ đang có <a href=\"/desk/manual%3A-people\">Hạn chế đón</a> hoạt động, mỗi lần check-in đều nhận một mã mới, nên một thẻ đón chỉ tìm được những người được in cùng với thẻ đó."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "Tìm hiểu thêm về chúng tôi"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "Có nhiều hơn một người dùng email này. Hãy cho hàng này một Mã người."
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "Trong hộ gia đình có nhiều hơn một người tên {0}. Hãy chọn Người bị hạn chế."
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "Hãy chọn các bản dịch miễn phí mà Hội Thánh bạn đọc,
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "Hãy chọn người đó nếu họ có trong danh bạ. Churchit không thể chặn một tên được gõ vào."
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "Hãy chọn người đó nếu họ có trong danh bạ. Churchit chỉ có thể chặn một tên được gõ vào khi trong hộ gia đình của trẻ có đúng một người mang tên đó."
 
 msgid "Picked Up"
 msgstr "Đã được đón"
@@ -21728,8 +21761,8 @@ msgstr "In thẻ tên thử"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "In một mã đón ngẫu nhiên trên mỗi thẻ tên, và thêm một thẻ đón cho mỗi gia đình liệt kê các tên và mã. Dùng để đối chiếu trẻ em với người lớn đến đón."
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "In một mã đón ngẫu nhiên trên thẻ tên, trừ khi chỉ có người lớn check-in cùng nhau, và thêm một thẻ đón cho mỗi gia đình liệt kê các tên và mã. Mã dùng để đối chiếu trẻ em với người lớn đến đón."
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "Các loại chức vụ mà mọi người có thể đảm nhận trong
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "Kiosk không thể thêm khách thăm, check-out cho người hoặc mở bất kỳ bản ghi nào. Trẻ em ra về qua Xác minh đón tại Trạm check-in. QZ Tray không hoạt động trên trang kiosk."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "Kiosk không tìm hộ gia đình của trẻ đang có <a href=\"/desk/manual%3A-people\">Hạn chế đón</a> hoạt động, vì người bị hạn chế có thể biết số điện thoại của gia đình. Gia đình này check-in tại Trạm check-in, hoặc bằng thẻ vào cửa từ cổng thông tin thành viên."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "Lời bài hát trên màn hình, mỗi phần của bài là một tran
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Lời bài hát trên màn hình. Tạo trang chiếu từ ChordPro thay chúng bằng lời bài hát của một bản phối."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "Cổng thông tin thành viên chỉ áp dụng hạn chế khi bạn chọn <b>Người bị hạn chế</b>, không áp dụng khi bạn gõ tên. Vai trò nhân viên hoặc check-in vẫn cho phép họ mở bản ghi của trẻ, vì vậy hãy kiểm tra cả vai trò của họ."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "Thiếu tập tin riêng của ảnh. Hãy xóa bản ghi này và tải
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "Mã đón được in trên thẻ tên của người này và thẻ đón của gia đình. Được đặt khi In mã bảo mật được bật trong Cài đặt check-in."
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "Mã đón được in trên thẻ tên của người này và thẻ đón của gia đình. Được đặt khi In mã bảo mật được bật trong Cài đặt check-in, nhưng không áp dụng cho tình nguyện viên, hoặc cho người lớn check-in mà không có trẻ đi cùng."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "Khi AI bật, Churchit cảnh báo bạn, nhưng vẫn lưu điều ki�
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "Trong khi một trẻ có bất kỳ hạn chế nào đang hoạt động, kể cả hạn chế chỉ được gõ tên, Churchit không gửi liên kết thông tin nào của trẻ đó, và các liên kết đã gửi trước đó sẽ ngừng hoạt động."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "Trong khi một trẻ có bất kỳ hạn chế nào đang hoạt động, <a href=\"/desk/manual%3A-ministries\">kiosk tự check-in</a> không tìm ai trong hộ gia đình bằng số điện thoại. Hãy bảo phụ huynh đưa trẻ đến dùng Trạm check-in, hoặc thẻ vào cửa từ cổng thông tin thành viên."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Khi mục này đang tắt, bản tin giới thiệu một giáo sĩ được đánh dấu nhạy cảm sẽ không lưu được, thay vì âm thầm bỏ mục đó."
@@ -30384,8 +30421,8 @@ msgstr "Bạn được mời phục vụ với vai trò {0} tại {1} vào {2}."
 msgid "You are checked in. Take your name tags."
 msgstr "Bạn đã check-in. Hãy nhận thẻ tên của bạn."
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "Bạn đã check-in. Hãy nhận thẻ tên của bạn. Hãy giữ thẻ đón bạn đã nhận trước đó trong ngày: thẻ vẫn có hiệu lực."
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "Bạn đã check-in. Hãy nhận thẻ tên của bạn. Một người trong hộ gia đình bạn đã nhận thẻ đón của hôm nay. Nếu bạn không có thẻ đó, hãy hỏi tại bàn tiếp đón."
 
 msgid "You are here"
 msgstr "Bạn đang ở đây"
@@ -31682,6 +31719,9 @@ msgstr "{0} đã đầy."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} đã đầy. Hãy tăng sức chứa, hoặc không chấp thuận yêu cầu."
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0} thuộc hộ gia đình của trẻ, nên Churchit đã đặt người này làm Người bị hạn chế."
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

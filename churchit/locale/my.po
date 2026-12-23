@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>အမည်ကတ်တွင် ဓာတ်မတည့်မှုများ ပရင့်ထုတ်ရန်</b>: ပုဂ္ဂိုလ်၏ ဓာတ်မတည့်မှုများ အကွက်မှ ဓာတ်မတည့်မှုများကို ၎င်း၏ အမည်အောက်တွင် ပရင့်ထုတ်သည်။ ကြိုယူကတ်များတွင် ဓာတ်မတည့်မှုများကို ဘယ်တော့မှ မပြပါ။"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>လုံခြုံရေးကုဒ်များ ပရင့်ထုတ်ရန်</b>: ကလေးများ အမှုတော်အတွက်။ အိမ်ထောင်စုတစ်ခုလုံးရှိ လူတိုင်းသည် ထိုနေ့အတွက် ၎င်းတို့၏ ကတ်ပေါ်တွင် ကုဒ်တူ ရရှိပြီး ၎င်းတို့ကို ပြန်ခေါ်မည့် လူကြီးအတွက် အမည်များနှင့် ကုဒ်ပါသော <b>ကြိုယူ</b> ကတ်ထပ်တိုးတစ်ခု ပရင့်ထုတ်ပေးသည်။"
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>လုံခြုံရေးကုဒ်များ ပရင့်ထုတ်ရန်</b>: ကလေးများ အမှုတော်အတွက်။ ကလေးနှင့် ကလေးနှင့်အတူ ချက်အင်လုပ်သူ အားလုံးသည် ၎င်းတို့၏ ကတ်ပေါ်တွင် ကုဒ်တူ ရရှိပြီး ၎င်းတို့ကို ပြန်ခေါ်မည့် လူကြီးအတွက် အမည်များနှင့် ကုဒ်ပါသော <b>ကြိုယူ</b> ကတ်ထပ်တိုးတစ်ခု ပရင့်ထုတ်ပေးသည်။"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- Email Account ကဲ့သို့ Frappe စာမျက်နှာ
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- အုပ်စုတစ်ခုကို ဖျက်လျှင် ၎င်း၏ ကျမ်းပိုဒ်များသည် လူများ၏ စာရင်းများတွင် ကျန်ရှိသော်လည်း အုပ်စုကို မပြတော့ပါ။ ကျမ်းပိုဒ်၏ အုပ်စုကို ကိုယ်တိုင် သတ်မှတ်၍ မရပါ။"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- မိဘတွင် ကြိုယူကတ် မရှိသော်လည်း ချက်အင်လုပ်ပြီး စာရင်းတွင် ၎င်း၏ ကလေးများကို ကုဒ်နှင့်အတူ ပြနေပါက၊ အခြားသူတစ်ဦးက ကလေးများကို ချက်အင်လုပ်ပေးထားခြင်း ဖြစ်နိုင်ပါသည်။ ပထမဦးစွာ မိဘသည် မည်သူဖြစ်သည်ကို သေချာအောင် စစ်ဆေးပါ။ ထို့နောက် ထိုကုဒ်ရှိသူ အားလုံးနှင့် မည်သည့်ပွဲတွင် ရှိသည်ကို ကြည့်ရန် ကြိုယူမှု အတည်ပြုရန် တွင် ကုဒ်ကို ရိုက်ထည့်ပါ၊ ထိုချက်အင်တစ်ခုစီတွင် <b>နောက်ပြန်</b> ကို နှိပ်ပြီး ကလေးများကို ထပ်မံ ချက်အင်လုပ်ပါ။ ကလေးများသည် ကုဒ်အသစ် ရပြီး ကတ်ဟောင်းဖြင့် မည်သူ့ကိုမျှ ရှာမတွေ့တော့ပါ။ ကလေး ချက်အင်လုပ်ပြီးမှ ကြိုယူခွင့် ကန့်သတ်ချက် စတင်သောအခါတွင်လည်း ထိုနည်းအတိုင်း လုပ်ပါ။"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "ဧည့်သည် သို့မဟုတ် စေတနာ့ဝ�
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "စုဝေးပွဲ၏ စာရင်းသွင်းမှုများအတွက် လျှော့စျေး: ကုဒ်၊ စောစီးစွာ စာရင်းသွင်းသည့်ရက် သို့မဟုတ် အုပ်စု အရွယ်အစား။ စာရင်းသွင်းမှုသည် သက်ဆိုင်သော အကြီးဆုံး လျှော့စျေးကိုသာ ရပါသည်။"
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "ယခင် ကြိုယူကတ် မရှိသော မိသားစု သို့မဟုတ် ၎င်းတို့ ချက်အင်မလုပ်ပေးခဲ့သူကို ချက်အင်လုပ်ပြီးဟု တွေ့သော မိသားစုသည် ကြိုဆိုရေးစားပွဲတွင် မေးပါသည်။ ကီအော့စ်က ထိုမိသားစု၏ ကြိုယူကတ်ကို ပရင့်ထုတ်ခဲ့လျှင် ချက်အင် စခန်းက ဆန္ဒအလျောက်အမှုဆောင်သူကို သတိပေးပါသည်။"
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "ကော့ဒ် ဇယား သို့မဟုတ် အသံသွင်းချက်ကဲ့သို့ အဖွဲ့တစ်ဖွဲ့ သီချင်းတစ်ပုဒ်ကို လေ့ကျင့်ရန် အသုံးပြုသော ဖိုင် သို့မဟုတ် လင့်ခ်။"
@@ -6916,6 +6924,9 @@ msgstr "ပုဂ္ဂိုလ်တစ်ဦး ရရှိနိုင်�
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "ပုဂ္ဂိုလ်တစ်ဦးအကြောင်း မှတ်စု အမျိုးအစားတစ်ခုနှင့် မည်သည့် အခန်းကဏ္ဍများက ဖတ်နိုင်၊ ထည့်နိုင်သည်။"
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "ယနေ့ ကီအော့စ်တစ်ခုက ဤမိသားစု၏ ကြိုယူကတ်ကို ပရင့်ထုတ်ခဲ့ပါသည်။ ၎င်းတို့ထံ ထိုကတ် မရှိပါက ဤကုဒ်ပါသော ချက်အင်တိုင်းကို နောက်ပြန်လုပ်ပြီး ၎င်းတို့ကို ထပ်မံ ချက်အင်လုပ်ပေးပါ။"
 
 msgid "A leader answered your request."
 msgstr "ခေါင်းဆောင်တစ်ဦးက သင့်တောင်းဆိုချက်ကို ဖြေပြီးပါပြီ။"
@@ -8279,6 +8290,10 @@ msgstr "လူကြီးများ ကြိုယူပြီးသား�
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "လူကြီးများသည် ၎င်းတို့၏ အိမ်ထောင်စုရှိ အခြားလူကြီးများကို ကြိုတင် ချက်အင်လုပ်နိုင်သည်"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "ကလေးမပါဘဲ ချက်အင်လုပ်သော လူကြီးများသည် ကုဒ် မရပါ။ Churchit က အသက်နှင့် အိမ်ထောင်စု အခန်းကဏ္ဍကို မသိသူသည် ကုဒ် ရပါသည်။ တစ်ဦးဦးက လာကြိုရမည့် လူကြီးကို ကုဒ်ပေးရန် မိသားစုတွင် ထိုသူ၏ <b>အိမ်ထောင်စု အခန်းကဏ္ဍ</b> ကို ကလေး ဟု သတ်မှတ်ပါ။"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "လူတစ်ဦးတွင် အီးမေးလ် တူညီ�
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit သည် စနစ်စီမံခန့်ခွဲသူက မဖွင့်မချင်း ပိတ်ထားသော အသိပေးချက်များကိုလည်း ပါလာသည်:"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit သည် <b>ကန့်သတ်ခံရသူ</b> ကိုသာ တားဆီးနိုင်ပါသည်။ သင် အမည်ရိုက်ထည့်ပြီး ကလေး၏ အိမ်ထောင်စုတွင် ထိုအမည်ရှိသူ တစ်ဦးတည်း အတိအကျ ရှိပါက၊ သင် သိမ်းသောအခါ Churchit က ထိုသူနှင့် ချိတ်ဆက်ပေးပါသည်။ အခြား ရိုက်ထည့်ထားသော အမည်များသည် ဆန္ဒအလျောက်အမှုဆောင်သူကို သတိပေးရုံသာ ဖြစ်ပါသည်။ ဝန်ထမ်း သို့မဟုတ် ချက်အင် အခန်းကဏ္ဍ ရှိပါက ထိုသူသည် ကလေး၏ မှတ်တမ်းကို ဖွင့်နိုင်သေးသဖြင့် ၎င်း၏ အခန်းကဏ္ဍများကိုပါ စစ်ဆေးပါ။"
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "Churchit က မသိနိုင်လျှင်၊ ဥပမာ အသက် 18 အောက် တူ/တူမ သို့မဟုတ် မွေးသက္ကရာဇ် မရှိသော အသင်းဝင်အတွက် အခန်းကဏ္ဍကို ဗလာထားသည်: ကိုယ်တိုင် သတ်မှတ်ပါ။ တစ်စုံတစ်ဦး သတ်မှတ်ထားသော အခန်းကဏ္ဍကို Churchit က ဘယ်တော့မှ မပြောင်းပါ။ မိသားစုတွင် ပင်မ အဆက်အသွယ် ရှိပြီးနောက် အိမ်ထောင်ဖက်ကို ချိတ်ဆက်လျှင် အိမ်ထောင်ဖက်၏ အခန်းကဏ္ဍကို စစ်ပါ: Churchit က အခြား လူကြီး ဟု သတ်မှတ်ထားနိုင်သောကြောင့် လူကြီး ကို ကိုယ်တိုင် သတ်မှတ်ပါ။ အခန်းကဏ္ဍက ပုဂ္ဂိုလ်၏ ဘဝအဆင့်ကိုလည်း သတ်မှတ်သည်။"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "အခြားသူတစ်ဦးတွင် အမည်တူနေသဖြင့် Churchit က လူမှားကို ချိတ်ဆက်ပါက <b>ကန့်သတ်ခံရသူ</b> ကို ရှင်းလင်းပြီး \"John Smith၊ ဖခင်\" ကဲ့သို့ အမည်ထက် ပို၍ ရိုက်ထည့်ပါ။"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "EvangelizeIT သည် အခြား ဝဘ်ဆိုက်ပေါ်တွင် ရှိပါက <b>ချိတ်ဆက်ထားသော ဆိုက်မှ</b> က မည်သည့်ဆိုက်က ကတ်ကို ပို့သည်ကို ပြသည်။ ချိတ်ဆက်ထားသော ဆိုက်များ ကို ကြည့်ပါ။"
 
@@ -16314,6 +16337,9 @@ msgstr "အခြားအက်ပ်က ကိုယ်တိုင် ထည�
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "ပုဂ္ဂိုလ်တစ်ဦးတွင် မှတ်တမ်းနှစ်ခု ရှိလျှင် ၎င်းတို့ကို ပေါင်းစည်းပါ။ မထားလိုသော မှတ်တမ်းကို ဖွင့်ပြီး <b>...</b> ကို နှိပ်ကာ <b>သို့ ပေါင်းစည်းရန်...</b> ကို နှိပ်၍ ထားမည့်ပုဂ္ဂိုလ်ကို ရွေးပြီး <b>ပေါင်းစည်းရန်</b> ကို နှိပ်ပါ။ အသင်းတော် စီမံခန့်ခွဲသူကဲ့သို့ လူများကို ဖျက်နိုင်သော အသုံးပြုသူများသာ ပေါင်းစည်းနိုင်သည်။"
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "ဤနေရာရှိ တစ်ဦးဦးသည် ချက်အင်လုပ်ပြီးဖြစ်နေပြီး သင် လုပ်ပေးခဲ့ခြင်း မဟုတ်ပါက ကြိုဆိုရေးစားပွဲတွင် မေးပါ။"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "ကိုယ်တိုင် လာရောက်၍"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "ဆောင်ရွက်ဆဲ"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "တက်ကြွနေသော <a href=\"/desk/manual%3A-people\">ကြိုယူခွင့် ကန့်သတ်ချက်</a> ရှိသည့် ကလေးပါသော အိမ်ထောင်စုတွင် ချက်အင်တိုင်းသည် ကုဒ်အသစ် ရသဖြင့်၊ ကြိုယူကတ်တစ်ခုဖြင့် ၎င်းနှင့်အတူ ပရင့်ထုတ်ခဲ့သူများကိုသာ ရှာတွေ့နိုင်ပါသည်။"
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "ကျွန်ုပ်တို့အကြောင်း ပို�
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "ဤအီးမေးလ်ကို လူတစ်ဦးထက်ပို၍ ရှိပါသည်။ အတန်းကို ပုဂ္ဂိုလ် ID ပေးပါ။"
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "အိမ်ထောင်စုတွင် {0} ဟု အမည်ရသူ တစ်ဦးထက်ပို၍ ရှိပါသည်။ ကန့်သတ်ခံရသူကို ရွေးပါ။"
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "Free Use Bible API မှ သင့်အသင်းတော် ဖတ
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "ထိုပုဂ္ဂိုလ် လမ်းညွှန်တွင် ရှိပါက ၎င်းကို ရွေးပါ။ ရိုက်ထည့်ထားသော အမည်ကို Churchit က မတားဆီးနိုင်ပါ။"
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "ထိုပုဂ္ဂိုလ် လမ်းညွှန်တွင် ရှိပါက ၎င်းကို ရွေးပါ။ ကလေး၏ အိမ်ထောင်စုတွင် ထိုအမည်ရှိသူ တစ်ဦးတည်းသာ ရှိမှ Churchit က ရိုက်ထည့်ထားသော အမည်ကို တားဆီးနိုင်ပါသည်။"
 
 msgid "Picked Up"
 msgstr "ခေါ်ယူပြီး"
@@ -21728,8 +21761,8 @@ msgstr "စမ်းသပ် ကတ် ပရင့်ထုတ်ရန်"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "အမည်ကတ်တိုင်းတွင် ကျပန်း ကြိုယူကုဒ်တစ်ခုနှင့် မိသားစုတစ်ခုစီအတွက် အမည်များနှင့် ကုဒ်ကို စာရင်းပြသော အပိုကြိုယူကတ် တစ်ခုကို ပရင့်ထုတ်ပါသည်။ ကလေးများကို ခေါ်ယူသော လူကြီးနှင့် တိုက်ဆိုင်စစ်ဆေးရန် သုံးပါသည်။"
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "လူကြီးများချည်း အတူ ချက်အင်လုပ်သည့်အခါမှအပ အမည်ကတ်များတွင် ကျပန်း ကြိုယူကုဒ်တစ်ခုကို ပရင့်ထုတ်ပြီး၊ မိသားစုတစ်ခုစီအတွက် အမည်များနှင့် ကုဒ်ကို စာရင်းပြသော အပိုကြိုယူကတ် တစ်ခုကိုလည်း ပရင့်ထုတ်ပါသည်။ ကုဒ်များကို ကလေးများနှင့် ခေါ်ယူသော လူကြီး တိုက်ဆိုင်စစ်ဆေးရန် သုံးပါသည်။"
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "လူများ အသင်းတော်တွင် ထမ်း�
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "ကီအော့စ်သည် လာရောက်သူများကို ထည့်၍ မရ၊ လူများကို ချက်အောက်လုပ်၍ မရ သို့မဟုတ် မည်သည့်မှတ်တမ်းကိုမျှ ဖွင့်၍ မရပါ။ ကလေးများသည် ချက်အင် စခန်းရှိ ကြိုယူမှု အတည်ပြုခြင်းမှတစ်ဆင့် ထွက်ခွာသည်။ QZ Tray သည် ကီအော့စ် စာမျက်နှာတွင် အလုပ်မလုပ်ပါ။"
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "ကီအော့စ်သည် တက်ကြွနေသော <a href=\"/desk/manual%3A-people\">ကြိုယူခွင့် ကန့်သတ်ချက်</a> ရှိသည့် ကလေး၏ အိမ်ထောင်စုကို မရှာပေးပါ။ အကြောင်းမှာ ကန့်သတ်ခံရသူသည် ထိုအိမ်ထောင်စု၏ ဖုန်းနံပါတ်ကို သိနိုင်သောကြောင့် ဖြစ်ပါသည်။ ဤမိသားစုသည် ချက်အင် စခန်းတွင် သို့မဟုတ် အသင်းဝင် ပေါ်တယ်မှ ပါစ်ဖြင့် ချက်အင်လုပ်ပါသည်။"
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "စခရင်ပေါ်ရှိ သီချင်းစာသာ�
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "မျက်နှာပြင်ပေါ်ရှိ သီချင်းစာသား။ ChordPro မှ ဆလိုက်များ ပြုလုပ်ရန်သည် ၎င်းတို့ကို တီးလုံးစီစဉ်မှု၏ သီချင်းစာသားဖြင့် အစားထိုးပါသည်။"
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "အသင်းဝင် ပေါ်တယ်သည် <b>ကန့်သတ်ခံရသူ</b> ကို ရွေးထားမှသာ ကန့်သတ်ချက်ကို လိုက်နာပြီး အမည် ရိုက်ထည့်ရုံဖြင့် မလိုက်နာပါ။ ကန့်သတ်ခံရသူတွင် ဝန်ထမ်း သို့မဟုတ် ချက်အင် အခန်းကဏ္ဍ ရှိပါက ကလေး၏ မှတ်တမ်းကို ဖွင့်နိုင်သေးသဖြင့် ထိုသူ၏ အခန်းကဏ္ဍများကိုပါ စစ်ဆေးပါ။"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "ဓာတ်ပုံ၏ ကိုယ်ပိုင်ဖိုင် �
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "ဤပုဂ္ဂိုလ်၏ အမည်ကတ်နှင့် မိသားစု၏ ကြိုယူကတ်တွင် ပရင့်ထုတ်သော ကြိုယူကုဒ်။ ချက်အင် ဆက်တင်များတွင် လုံခြုံရေး ကုဒ်များ ပရင့်ထုတ်ရန် ဖွင့်ထားလျှင် သတ်မှတ်ပါသည်။"
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "ဤပုဂ္ဂိုလ်၏ အမည်ကတ်နှင့် မိသားစု၏ ကြိုယူကတ်တွင် ပရင့်ထုတ်သော ကြိုယူကုဒ်။ ချက်အင် ဆက်တင်များတွင် လုံခြုံရေး ကုဒ်များ ပရင့်ထုတ်ရန် ဖွင့်ထားလျှင် သတ်မှတ်ပါသည်။ သို့သော် ဆန္ဒအလျောက်အမှုဆောင်သူများ သို့မဟုတ် ကလေးမပါဘဲ ချက်အင်လုပ်သော လူကြီးများအတွက် မသတ်မှတ်ပါ။"
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "AI ဖွင့်ထားစဉ် ဧည့်သည်များ �
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "ကလေးအတွက် ကန့်သတ်ချက် တစ်ခုခု တက်ကြွနေစဉ်၊ ပုဂ္ဂိုလ်ကို မရွေးဘဲ အမည်ကိုသာ ရိုက်ထည့်ထားသော ကန့်သတ်ချက် ဖြစ်နေလျှင်ပင်၊ Churchit သည် ထိုကလေးအတွက် အသေးစိတ် လင့်ခ် မပို့ပါ၊ ယခင်က ပို့ထားသော လင့်ခ်များလည်း အလုပ်မလုပ်တော့ပါ။"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "ကလေးအတွက် ကန့်သတ်ချက် တစ်ခုခု တက်ကြွနေစဉ် <a href=\"/desk/manual%3A-ministries\">ကိုယ်တိုင် ချက်အင်လုပ်သော ကီအော့စ်</a> သည် ထိုအိမ်ထောင်စုမှ မည်သူ့ကိုမျှ ဖုန်းနံပါတ်ဖြင့် မရှာပေးပါ။ ကလေးကို ခေါ်လာသော မိဘအား ချက်အင် စခန်း သို့မဟုတ် အသင်းဝင် ပေါ်တယ်မှ ပါစ်ကို သုံးရန် ပြောပါ။"
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "ဤအရာ ပိတ်ထားစဉ် အထိခိုက်လွယ်သော ဟု မှတ်ထားသည့် သာသနာပြုကို ဖော်ပြသော သတင်းလွှာသည် အပိုင်းကို တိတ်တဆိတ် ဖြုတ်မည့်အစား သိမ်းရန် ငြင်းဆိုပါသည်။"
@@ -30384,8 +30421,8 @@ msgstr "{2} တွင် {1} ၌ {0} အဖြစ် အမှုဆောင်
 msgid "You are checked in. Take your name tags."
 msgstr "သင် ချက်အင်လုပ်ပြီးပါပြီ။ သင့်အမည်ကတ်များကို ယူပါ။"
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "သင် ချက်အင်လုပ်ပြီးပါပြီ။ သင့်အမည်ကတ်များကို ယူပါ။ ယနေ့အစောပိုင်း ရရှိထားသော ကြိုယူကတ်ကို ထိန်းထားပါ: ၎င်းသည် ဆက်သက်ရောက်သည်။"
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "သင် ချက်အင်လုပ်ပြီးပါပြီ။ သင့်အမည်ကတ်များကို ယူပါ။ သင့်အိမ်ထောင်စုမှ တစ်ဦးဦးသည် ယနေ့အတွက် ကြိုယူကတ်ကို ယူပြီးဖြစ်ပါသည်။ ထိုကတ် သင့်ထံ မရှိပါက ကြိုဆိုရေးစားပွဲတွင် မေးပါ။"
 
 msgid "You are here"
 msgstr "သင်ရှိရာနေရာ"
@@ -31682,6 +31719,9 @@ msgstr "{0} ပြည့်နေပါပြီ။"
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} ပြည့်နေပါပြီ။ ၎င်း၏ ဆံ့နိုင်သည့် အရေအတွက်ကို တိုးပါ၊ သို့မဟုတ် တောင်းဆိုချက်ကို ငြင်းပါ။"
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0} သည် ကလေး၏ အိမ်ထောင်စုတွင် ပါဝင်သဖြင့် Churchit က ၎င်းကို ကန့်သတ်ခံရသူအဖြစ် သတ်မှတ်ခဲ့ပါသည်။"
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

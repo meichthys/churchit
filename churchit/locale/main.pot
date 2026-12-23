@@ -1282,7 +1282,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -2344,6 +2344,11 @@ msgstr ""
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
+msgstr ""
+
+#. Paragraph text in the Manual: Ministries Workspace
+#: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json:3
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
 msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
@@ -8519,6 +8524,11 @@ msgstr ""
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr ""
 
+#. Paragraph text in the Manual: Ministries Workspace
+#: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json:3
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr ""
+
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_song_media/cit_song_media.json:4
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
@@ -8651,6 +8661,10 @@ msgstr ""
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_note_category/cit_note_category.json:5
 msgid "A kind of note about a person, and which roles may read and add it."
+msgstr ""
+
+#: churchit/cit_ministries/kiosk.py:180
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
 msgstr ""
 
 #: frontend/src/pages/groups/GroupsPage.vue:148
@@ -10465,6 +10479,11 @@ msgstr ""
 #. Check-In Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:188
 msgid "Adults may pre check in other adults in their household"
+msgstr ""
+
+#. Paragraph text in the Manual: Ministries Workspace
+#: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json:3
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -14810,6 +14829,11 @@ msgstr ""
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
 msgstr ""
 
 #. Paragraph text in the Manual: Missions Workspace
@@ -21813,6 +21837,11 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr ""
 
@@ -21884,6 +21913,10 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
+msgstr ""
+
+#: churchit/www/check-in-kiosk.html:66
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
 msgstr ""
 
 #. Paragraph text in the Manual: Study Workspace
@@ -22204,6 +22237,11 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.json:78
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item_list.js:11
 msgid "In Progress"
+msgstr ""
+
+#. Paragraph text in the Manual: Ministries Workspace
+#: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json:3
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
 msgstr ""
 
 #. Paragraph text in the Help Workspace
@@ -25001,6 +25039,10 @@ msgstr ""
 
 #: churchit/cit_finances/imports/giving.py:100
 msgid "More than one person has this email. Give the row a Person ID."
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.py:35
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
 msgstr ""
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
@@ -28569,7 +28611,7 @@ msgstr ""
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:68
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
 msgstr ""
 
 #: churchit/cit_ministries/doctype/cit_event_check_in/cit_event_check_in_list.js:12
@@ -29355,7 +29397,7 @@ msgstr ""
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
 #: churchit/cit_ministries/doctype/cit_check_in_settings/cit_check_in_settings.json:111
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
 msgstr ""
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
@@ -35821,6 +35863,11 @@ msgstr ""
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr ""
 
+#. Paragraph text in the Manual: Ministries Workspace
+#: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json:3
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr ""
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:56
@@ -35898,11 +35945,6 @@ msgstr ""
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 #: churchit/cit_ministries/doctype/cit_song/cit_song.json:166
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
-msgstr ""
-
-#. Paragraph text in the Manual: People Workspace
-#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
 msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
@@ -36336,7 +36378,7 @@ msgstr ""
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
 #: churchit/cit_ministries/doctype/cit_event_check_in/cit_event_check_in.json:191
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
 msgstr ""
 
 #. Description of a step in the Form Tour 'Church Event'
@@ -40498,6 +40540,11 @@ msgstr ""
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr ""
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 #: churchit/cit_communications/form_tour/bulletin_settings/bulletin_settings.json
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
@@ -41032,7 +41079,7 @@ msgid "You are checked in. Take your name tags."
 msgstr ""
 
 #: churchit/www/check-in-kiosk.html:290
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
 msgstr ""
 
 #: frontend/src/components/PageHead.vue:5
@@ -42707,6 +42754,10 @@ msgstr ""
 #: churchit/cit_people/group_api.py:256
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.py:43
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_family/cit_family.py:294

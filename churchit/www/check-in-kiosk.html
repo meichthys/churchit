@@ -63,6 +63,7 @@
 	<section class="kiosk-step" data-step="people" hidden>
 		<p class="kiosk-prompt">{{ _("Choose who to check in") }}</p>
 		<div class="kiosk-households"></div>
+		<p class="kiosk-checked-in-note" hidden>{{ _("If someone here is already checked in and you did not do it, ask at the welcome desk.") }}</p>
 		<p class="kiosk-error" role="alert"></p>
 		<div class="kiosk-actions">
 			<button type="button" class="btn btn-default btn-lg kiosk-restart">{{ _("Start Over") }}</button>
@@ -174,6 +175,7 @@ frappe.ready(function () {
 			});
 			list.appendChild(group);
 		});
+		kiosk.querySelector(".kiosk-checked-in-note").hidden = !list.querySelector(".is-checked-in");
 	}
 
 	// Someone checked in already shows greyed, as on the Check-In Station, and cannot be ticked.
@@ -291,7 +293,7 @@ frappe.ready(function () {
 			return;
 		}
 		message.textContent = result.has_earlier_code
-			? __("You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies.")
+			? __("You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk.")
 			: __("You are checked in. Take your name tags.");
 		return church.name_tags.print(result.print);
 	}

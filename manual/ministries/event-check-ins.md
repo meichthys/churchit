@@ -106,6 +106,10 @@ An event's capacity is the total **Capacity** of the rooms in its approved room 
 
 Use Verify Pickup when an adult comes to collect a child. It works only when **Print Security Codes** is ticked in **Check-In Settings**. A household keeps one code for the whole day, even for a child checked in later or at another event. No two households have the same code on the same day.
 
+Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's **Household Role** on the Family to Child.
+
+In a household with a child who has an active [Pickup Restriction](../people/family.md#pickup-restrictions), every check-in gets a new code, so a pickup tag finds only the people it was printed with.
+
 ```mermaid
 flowchart TD
     A["A family arrives"] --> B["The Check-In Station finds them by name or phone"]
@@ -131,6 +135,8 @@ flowchart TD
 
 - The station won't release a child to a restricted person. Only a Church Manager can override this, and they must give a reason, which Churchit records with the manager's name.
 
+- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click **Undo** on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in.
+
 - If the station shows **No child is checked in with this code today**, do not release the child. Ask a member of staff. A code from an earlier day won't work. If the station shows two families, ask for the child's name.
 
 - In the Event Check-In list, pills show **Awaiting Pickup**, **Picked Up** and **Checked Out**. Add the Collected By and Collected At columns to see who collected each child and when.
@@ -145,7 +151,7 @@ A name tag prints for every check-in at the station. You can also print tags fro
 
 In **Check-In Settings**:
 
-- **Print Security Codes**: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra **Pickup** tag with their names and the code prints for the adult who collects them.
+- **Print Security Codes**: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra **Pickup** tag with their names and the code prints for the adult who collects them.
 
 - **Print Allergies on Name Tags**: prints a person's allergies, from the Allergies field of the Person, under their name. Pickup tags never show allergies.
 
@@ -182,6 +188,10 @@ To set up a kiosk:
 Families must type their whole phone number, because part of a number finds nobody. The kiosk then shows the people in that household who may check in now, with their photo and grade. Anyone already checked in is grey and can't be ticked again.
 
 The family ticks who is coming, picks an event if there's more than one, and taps **Check In**. The tags print using the printer settings of the kiosk's church. If the household already has a pickup code today, the kiosk prints the name tags without a new pickup tag, so use the earlier one.
+
+A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag.
+
+The kiosk doesn't find the household of a child who has an active [Pickup Restriction](../people/family.md#pickup-restrictions), because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal.
 
 The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page.
 

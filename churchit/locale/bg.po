@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>Печат на алергии върху етикетите с име</b>: отпечатва алергиите на лицето, от полето Алергии на Лицето, под името му. Етикетите за взимане никога не показват алергии."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>Печат на кодове за сигурност</b>: за детското служение. Всички от едно домакинство получават един и същ код на етикета си за деня, а за възрастния, който ги взима, се отпечатва допълнителен етикет <b>Взимане</b> с имената им и кода."
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>Печат на кодове за сигурност</b>: за детското служение. Детето и всички, чекирани заедно с него, получават един и същ код на етикетите си, а за възрастния, който ги взима, се отпечатва допълнителен етикет <b>Взимане</b> с имената им и кода."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- Ако страница на Frappe, като Имейл акаунт,
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- Ако една група бъде изтрита, нейните пасажи остават в списъците на хората, но вече не показват група. Не можете да зададете групата на пасаж ръчно."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- Ако родител няма етикет за взимане, но списъкът Чекирано показва децата му с код, може да ги е чекирал някой друг. Първо се уверете кой е родителят. След това въведете кода в Проверка на взимането, за да видите всички, които го имат, и на кое събитие, щракнете върху <b>Отмяна</b> за всяко от тези чекирания и чекирайте децата отново. Те получават нов код, а по стария етикет не се намира никой. Направете същото, когато Ограничение за взимане влезе в сила, след като детето вече е чекирано."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "Различен етикет с име за чекиране на го�
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "Отстъпка за записванията на мероприятие: код, дата за ранно записване или размер на група. Записването получава само най-голямата отстъпка, която важи."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "Семейство, което няма по-ранния етикет за взимане или вижда като чекиран някого, когото не е чекирало, пита на информационното гише. Станцията за чекиране предупреждава доброволеца, когато киоск е отпечатал етикета за взимане на семейството."
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "Файл или връзка, които екипът използва за репетиция на песен, например таблица с акорди или запис."
@@ -6916,6 +6924,9 @@ msgstr "Вид проверка за благонадеждност, разре�
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "Вид бележка за лице и кои роли могат да я четат и добавят."
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "Днес киоск е отпечатал етикета за взимане на това семейство. Ако той не е у тях, отменете всяко чекиране с този код и ги чекирайте отново."
 
 msgid "A leader answered your request."
 msgstr "Лидер отговори на заявката ви."
@@ -8279,6 +8290,10 @@ msgstr "Възрастните вече взимат децата, затова 
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "Възрастните могат да чекират предварително други възрастни от своето домакинство"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "Възрастните, които се чекират без дете, не получават код. Лице, чиито възраст и роля в домакинството не са известни на Churchit, получава код. За да дадете код на възрастен, който трябва да бъде взет от някого, задайте <b>Роля в домакинството</b> на това лице в семейството да е Дете."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "Churchit също свързва вход с лице сам при пъ
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit предоставя и известия, които са изключени, докато Системен администратор не ги включи:"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit може да блокира само <b>Лице с ограничение</b>. Когато въведете име и точно едно лице в домакинството на детето носи това име, Churchit свързва това лице при записване. Всяко друго въведено име само предупреждава доброволеца. Роля на служител или роля за чекиране все пак позволява на това лице да отвори записа на детето, затова проверете и ролите му."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "Ако Churchit не може да определи, например за племенник под 18 години или член без дата на раждане, оставя ролята празна: задайте я на ръка. Churchit никога не променя роля, която някой е задал. Ако свържете съпруг, след като семейството има основен контакт, проверете ролята на съпруга: Churchit може да е задал „Друг възрастен“, затова задайте „Възрастен“ на ръка. Ролята задава и етапа от живота на лицето."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "Ако Churchit свърже грешното лице, защото някой друг носи същото име, изчистете <b>Лице с ограничение</b> и въведете нещо повече от името, например „Иван Петров, бащата“."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "Ако EvangelizeIT е на друг уебсайт, <b>От свързан сайт</b> показва кой е изпратил картата. Вижте „Свързани сайтове“."
 
@@ -16314,6 +16337,9 @@ msgstr "Ако никое друго приложение не трябва да
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "Когато едно лице има два записа, обединете ги. Отворете записа, който не искате да запазите, щракнете върху <b>...</b>, после върху <b>Обединяване с...</b>, изберете лицето за запазване и щракнете върху <b>Обединяване</b>. Само потребители, които могат да изтриват хора, например администраторът на църквата, могат да обединяват."
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "Ако някой тук вече е чекиран, а не сте го направили вие, попитайте на информационното гише."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "Лично"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "В процес"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "В домакинство с дете, което има активно <a href=\"/desk/manual%3A-people\">Ограничение за взимане</a>, всяко чекиране получава нов код, така че с етикет за взимане се намират само лицата, с които е отпечатан."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "Повече за нас"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "Повече от едно лице има този имейл. Задайте на реда ID на лице."
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "Повече от едно лице в домакинството се казва {0}. Изберете лицето с ограничение."
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "Изберете безплатните преводи, които цъ�
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "Изберете лицето, ако е в указателя. Churchit не може да блокира име, което е само въведено като текст."
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "Изберете лицето, ако е в указателя. Churchit може да блокира въведено като текст име само когато точно едно лице в домакинството на детето носи това име."
 
 msgid "Picked Up"
 msgstr "Взето"
@@ -21728,8 +21761,8 @@ msgstr "Печат на пробен етикет"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "Отпечатва случаен код за взимане на всеки етикет с име и един допълнителен етикет за взимане за всяко семейство с имената и кода. Използва се за съпоставяне на деца с възрастния, който ги взима."
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "Печата произволен код за взимане върху етикетите с имена, освен когато заедно се чекират само възрастни, плюс по един допълнителен етикет за взимане за всяко семейство с имената и кода. Кодовете служат, за да се свържат децата с възрастния, който ги взима."
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "Видовете длъжности, които хората могат 
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "Киоскът не може да добавя посетители, да изписва хора или да отваря записи. Децата си тръгват чрез Проверка на взимането на Станцията за чекиране. QZ Tray не работи на страницата на киоска."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "Киоскът не намира домакинството на дете, което има активно <a href=\"/desk/manual%3A-people\">Ограничение за взимане</a>, защото лицето с ограничение може да знае телефонния му номер. Това семейство се чекира на Станцията за чекиране или с пропуск от портала за членове."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "Текстът на екрана, по един слайд за всяк
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Текстът на екрана. Направете слайдове от ChordPro ги заменя с текста на аранжимент."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "Порталът за членове прилага ограничение само когато изберете лицето в полето <b>Лице с ограничение</b>, а не когато въведете име. Роля на служител или роля за чекиране все пак позволява на това лице да отвори записа на детето, затова проверете и ролите на лицето с ограничение."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "Частният файл на снимката липсва. Изтри
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "Код за взимане, отпечатан на етикета с име на това лице и на етикета за взимане на семейството. Задава се, когато Печат на кодове за сигурност е включен в Настройки за чекиране."
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "Код за взимане, отпечатан на етикета с име на това лице и на етикета за взимане на семейството. Задава се, когато Печат на кодове за сигурност е включен в Настройки за чекиране, но не и за доброволци или за възрастни, които се чекират без дете."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "Докато ИИ е включен, Churchit ви предупрежд�
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "Докато е активно което и да е ограничение за взимане на детето, дори такова, в което името е само въведено, Churchit не изпраща връзка за данните за това дете, а изпратените по-рано връзки спират да работят."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "Докато има активно ограничение за дете, <a href=\"/desk/manual%3A-ministries\">киоскът за самостоятелно чекиране</a> не намира никого от домакинството по телефонен номер. Кажете на родителя, който води детето, да използва Станцията за чекиране или пропуск от портала за членове."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Докато е изключено, бюлетин, в който е представен мисионер, отбелязан като чувствителен, отказва да се запише, вместо тихо да изпусне раздела."
@@ -30384,8 +30421,8 @@ msgstr "Поканени сте да служите като {0} на {1} на {
 msgid "You are checked in. Take your name tags."
 msgstr "Чекирани сте. Вземете етикетите си с имена."
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "Чекирани сте. Вземете етикетите си с имена. Запазете етикета за взимане, който получихте по-рано днес: той още важи."
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "Чекирани сте. Вземете етикетите си с имена. Някой от вашето домакинство вече получи днешния етикет за взимане. Ако той не е у вас, попитайте на информационното гише."
 
 msgid "You are here"
 msgstr "Вие сте тук"
@@ -31682,6 +31719,9 @@ msgstr "{0} е пълна."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} е пълна. Увеличете капацитета ѝ или откажете заявката."
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0} е в домакинството на детето, затова Churchit записа това име като Лице с ограничение."
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

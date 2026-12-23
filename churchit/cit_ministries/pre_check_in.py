@@ -25,7 +25,7 @@ from churchit.cit_ministries.check_in_limits import (
 )
 from churchit.cit_ministries.doctype.cit_event.cit_event import TIME_FORMAT, get_time_window
 from churchit.cit_ministries.doctype.cit_event_check_in.cit_event_check_in import print_name_tags
-from churchit.cit_ministries.kiosk import add_household_check_ins, get_open_events
+from churchit.cit_ministries.kiosk import add_household_check_ins, get_kiosk_code_warning, get_open_events
 from churchit.cit_people import household
 
 SIGNATURE = "&_signature="
@@ -129,6 +129,8 @@ def check_in(payload: str, print_tags: bool = False) -> dict:
 	}
 	if warning := get_capacity_warning(event):
 		result["capacity_warning"] = warning
+	if warning := get_kiosk_code_warning(names):
+		result["code_warning"] = warning
 	if new and cint(print_tags):
 		# A network printer can take seconds, so the check-in locks must not wait for it.
 		frappe.db.commit()  # nosemgrep: frappe-manual-commit
