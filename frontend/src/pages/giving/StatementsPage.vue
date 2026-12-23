@@ -70,11 +70,13 @@ import Masthead from "@/components/Masthead.vue";
 import PageBody from "@/components/PageBody.vue";
 import PageHead from "@/components/PageHead.vue";
 import SectionHead from "@/components/SectionHead.vue";
+import { useLiveRefresh } from "@/realtime";
 import { __ } from "@/translate";
 
 import type { Statement } from "./types";
 
 const statements = useRead<{ items: Statement[] }>("giving.get_statements");
+useLiveRefresh([], () => statements.reload());
 
 function years(items: Statement[]) {
 	const groups: { year: string; items: Statement[] }[] = [];

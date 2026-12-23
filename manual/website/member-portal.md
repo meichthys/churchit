@@ -46,3 +46,5 @@ If your site has another app that the member can open, the menu shows it under *
 - **Pledges** and **Giving Statements**: what the member promised to give and has given, and the yearly statements to print (see the [Finances manual](../finances/README.md)).
 
 An open page updates by itself when something changes for the member, for example when a place opens on a waitlist, a child is checked in, or a leader answers a join request. The app uses the logo of the Church and takes its colors (the paper, the ink and the accent) from the website's Website Theme (see [Colors and look](website.md#colors-and-look)). It makes the accent dark enough to read in light mode and light enough to read in dark mode.
+
+On a phone, you can also pull a page down from the top to load it again.

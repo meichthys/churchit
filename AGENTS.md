@@ -2524,9 +2524,12 @@ for the Standard theme: the website theme's palette (see "Public website and por
 page, accent included. The type, rules and motion are `churchit/public/css/order_of_service.css`, which
 the website shares, and the fonts come from `public/css/fonts.css`, linked in the page's head, not from
 npm. Pages are built from the components in `frontend/src/components`. The church that draws itself while
-the app starts is in `frontend/index.html`. Every string goes through
-`__()`, including frappe-ui props, which default to English; `babel_extractors.csv` adds the `.ts`
-files to Frappe's extraction.
+the app starts is in `frontend/index.html`. A pull at the top of a phone page reads its data again
+(`layouts/PullToRefresh.vue`): every page that calls `useLiveRefresh` takes part, so its refresh returns
+the promise of the read, and a page without live topics passes `[]`. A page that a member fills in does
+not call it, as a new read would replace what they typed. Every string goes through `__()`, including
+frappe-ui props, which default to English; `babel_extractors.csv` adds the `.ts` files to Frappe's
+extraction.
 `test_house_style` scans `.vue` and `.ts` and skips the build output. frappe-ui's `call()` and
 `createResource` send POST, which a GET-only endpoint refuses: use `useRead` and `useAction` from
 `frontend/src/api.ts`.

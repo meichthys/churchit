@@ -129,6 +129,7 @@ import LoadState from "@/components/LoadState.vue";
 import Masthead from "@/components/Masthead.vue";
 import PageBody from "@/components/PageBody.vue";
 import PageHead from "@/components/PageHead.vue";
+import { useLiveRefresh } from "@/realtime";
 
 interface Entry {
 	name: string;
@@ -145,6 +146,7 @@ interface Entry {
 const directory = useRead<{ status: "ok" | "not_member"; entries: Entry[] }>(
 	"directory.get_directory",
 );
+useLiveRefresh([], () => directory.reload());
 const search = ref("");
 
 const shown = computed(() => {
