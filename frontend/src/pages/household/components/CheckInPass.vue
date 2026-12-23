@@ -1,6 +1,6 @@
 <template>
-	<!-- The one drawn object of the app: a pass to show at the door. The QR code never moves; the live strip
-	     under it has a fixed height so a scan does not shift anything. -->
+	<!-- A pass to show at the door. The QR code never moves; the live strip under it has a fixed height so a
+	     scan does not shift anything. -->
 	<article
 		class="mx-auto w-full max-w-[26rem] rounded-6 border border-outline-gray-2 bg-surface-elevation-1 shadow-sm"
 		:aria-label="__('Your check-in pass')"
@@ -23,10 +23,7 @@
 				v-if="isDone"
 				class="flex min-h-[13rem] flex-col items-center justify-center gap-3 rounded-5 border border-outline-gray-1 px-4 py-8 text-center"
 			>
-				<span
-					class="lucide-check-circle size-10 text-ink-green-8"
-					aria-hidden="true"
-				/>
+				<Drawing name="done" />
 				<p class="text-lg-medium text-ink-gray-9">
 					{{
 						__(
@@ -102,6 +99,7 @@
 
 <script setup lang="ts">
 import DateStack from "@/components/DateStack.vue";
+import Drawing from "@/components/Drawing.vue";
 import TimeText from "@/components/TimeText.vue";
 import { formatTime } from "@/format";
 import { __ } from "@/translate";

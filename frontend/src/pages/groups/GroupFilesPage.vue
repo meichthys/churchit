@@ -62,6 +62,7 @@
 				</ul>
 				<EmptyState
 					v-else
+					drawing="folder"
 					:title="__('No files yet')"
 					:body="
 						data.can_add

@@ -45,6 +45,7 @@
 				</ul>
 				<EmptyState
 					v-else
+					drawing="calendar"
 					:title="__('No attendance yet')"
 					:body="
 						__('Events you attend are listed here after the day.')

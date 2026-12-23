@@ -97,6 +97,7 @@
 					</ul>
 					<EmptyState
 						v-else
+						drawing="prayer"
 						:title="__('No requests to pray for right now')"
 						:body="
 							__(

@@ -2,6 +2,7 @@ import { FrappeResponseError, toast, useCall } from "frappe-ui";
 import type { BasicParams, UseCallOptions } from "frappe-ui";
 
 import { boot } from "./boot";
+import { countFailedRead } from "./readAgain";
 import { __ } from "./translate";
 
 type CallOptions<T, P extends BasicParams> = Omit<UseCallOptions<T, P>, "url" | "method">;
@@ -13,7 +14,12 @@ export function portalUrl(path: string): string {
 
 /** A GET read of a portal endpoint. It runs at once; the page shows `error` itself. */
 export function useRead<T, P extends BasicParams = undefined>(path: string, options: CallOptions<T, P> = {}) {
-	return useCall<T, P>({ url: portalUrl(path), method: "GET", onError: handleSessionError, ...options });
+	return useCall<T, P>({ url: portalUrl(path), method: "GET", onError: onReadError, ...options });
+}
+
+function onReadError(error: unknown): void {
+	countFailedRead();
+	handleSessionError(error);
 }
 
 /** A POST change through a portal endpoint. Nothing is sent until submit(); a failure is shown as a toast,

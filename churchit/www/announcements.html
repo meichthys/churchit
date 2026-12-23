@@ -13,6 +13,7 @@
 	</section>
 	{% else %}
 	<div class="ch-empty">
+		{% include "churchit/public/drawings/bell.svg" %}
 		<p class="t-dateline is-large">{{ _("There are no announcements right now.") }}</p>
 	</div>
 	{% endfor %}

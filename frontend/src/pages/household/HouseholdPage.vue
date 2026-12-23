@@ -262,18 +262,17 @@ const dateline = computed(() => {
 	);
 });
 
-useLiveRefresh(["household"], (hint) => {
+useLiveRefresh(["household"], async (hint) => {
 	const before = new Set(
 		household.data?.members.map((member) => member.name),
 	);
-	Promise.resolve(household.reload()).then(() => {
-		const added = household.data?.members.filter(
-			(member) => !before.has(member.name),
-		);
-		if (hint && added?.length) added.forEach((member) => mark(member.name));
-		else if (hint && household.data?.family)
-			mark(household.data.family.name);
-	});
+	await household.reload();
+
+	const added = household.data?.members.filter(
+		(member) => !before.has(member.name),
+	);
+	if (hint && added?.length) added.forEach((member) => mark(member.name));
+	else if (hint && household.data?.family) mark(household.data.family.name);
 });
 
 function validatePhoto(file: File): string | undefined {

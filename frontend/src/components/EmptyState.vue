@@ -1,8 +1,10 @@
 <template>
-	<!-- A blank space in the bulletin: a short rule, one quiet line, one plain sentence that says how the
-	     space fills, and at most one action. No illustration, no icon tile. -->
+	<!-- A blank space in the bulletin: a small drawing, or a short rule where the page has a drawing already,
+	     then one quiet line, one plain sentence that says how the space fills, and at most one action. -->
 	<div class="border-t border-outline-gray-1 px-4 py-10 text-center md:py-12">
+		<Drawing v-if="drawing" :name="drawing" />
 		<span
+			v-else
 			class="mx-auto block w-8 border-t border-ink-gray-3"
 			aria-hidden="true"
 		/>
@@ -23,5 +25,7 @@
 </template>
 
 <script setup lang="ts">
-defineProps<{ title: string; body?: string }>();
+import Drawing, { type DrawingName } from "./Drawing.vue";
+
+defineProps<{ title: string; body?: string; drawing?: DrawingName }>();
 </script>

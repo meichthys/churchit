@@ -56,6 +56,7 @@ import { useRead } from "@/api";
 import LoadState from "@/components/LoadState.vue";
 import PageBody from "@/components/PageBody.vue";
 import PageHead from "@/components/PageHead.vue";
+import { useLiveRefresh } from "@/realtime";
 import { __ } from "@/translate";
 
 import type { StatementSheet } from "./types";
@@ -69,6 +70,8 @@ const statement = useRead<StatementSheet, { name: string }>(
 		refetch: true,
 	},
 );
+
+useLiveRefresh([], () => statement.reload());
 
 function print() {
 	window.print();

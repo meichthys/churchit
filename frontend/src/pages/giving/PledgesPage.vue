@@ -34,6 +34,7 @@
 				</div>
 				<EmptyState
 					v-else
+					drawing="offering"
 					:title="__('No pledges yet')"
 					:body="
 						data.campaigns.length

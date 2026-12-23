@@ -52,6 +52,7 @@
 				</ul>
 				<EmptyState
 					v-else
+					drawing="door"
 					:title="__('No requests yet')"
 					:body="
 						__(

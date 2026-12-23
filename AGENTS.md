@@ -819,6 +819,15 @@ shared classes (`t-title`, `t-label`, `t-dateline`, `rule-double`, and the `ch-i
 `ch-date` and `ch-empty` of `website.css`) and Espresso's `es-button`, never a color of its own. No app
 SCSS goes into a compiled theme: a compiled theme stays stale until someone saves it again.
 
+Small drawings help a page to say one thing: nothing is here yet, this did not load, it worked. They are
+the SVG files in `public/drawings`, which the website includes
+(`{% include "churchit/public/drawings/bell.svg" %}`) and the member app shows with
+`components/Drawing.vue`. A page shows at most one. A drawing is gray lines and one part in `--accent`, has
+no color of its own, stays hidden from screen readers and has a `width`, because a visitor's browser can
+keep an older stylesheet (`test_drawings`). `done.svg` is the green check of something that worked, alone
+or in front of a line of text (`done-line`). A motion plays once and is over in about a second; only while
+something loads may one repeat, and `prefers-reduced-motion` turns each off.
+
 Each shipped palette is a user-owned Website Theme with three Color records
 (`after_install.create_website_theme`, from `palette.PALETTES`). A test keeps every shipped palette
 readable, and `test_the_churchit_palette_is_the_member_app_look` keeps the Churchit palette and
@@ -2526,9 +2535,13 @@ The look ("Order of Service") retunes frappe-ui's neutral tokens in one block of
 for the Standard theme: the website theme's palette (see "Public website and portal") overrides it on the
 page, accent included. The type, rules and motion are `churchit/public/css/order_of_service.css`, which
 the website shares, and the fonts come from `public/css/fonts.css`, linked in the page's head, not from
-npm. Pages are built from the components in `frontend/src/components`. Every string goes through
-`__()`, including frappe-ui props, which default to English; `babel_extractors.csv` adds the `.ts`
-files to Frappe's extraction.
+npm. Pages are built from the components in `frontend/src/components`. The church that draws itself while
+the app starts is in `frontend/index.html`. A pull at the top of a phone page reads its data again
+(`layouts/PullToRefresh.vue`): every page that calls `useLiveRefresh` takes part, so its refresh returns
+the promise of the read, and a page without live topics passes `[]`. A page that a member fills in does
+not call it, as a new read would replace what they typed. Every string goes through `__()`, including
+frappe-ui props, which default to English; `babel_extractors.csv` adds the `.ts` files to Frappe's
+extraction.
 `test_house_style` scans `.vue` and `.ts` and skips the build output. frappe-ui's `call()` and
 `createResource` send POST, which a GET-only endpoint refuses: use `useRead` and `useAction` from
 `frontend/src/api.ts`.

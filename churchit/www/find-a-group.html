@@ -16,7 +16,10 @@
 
 {% block page_content %}
 {% if not groups %}
-<p class="text-muted">{{ _("No groups are open to visitors right now. Please check back soon.") }}</p>
+<div class="ch-empty">
+	{% include "churchit/public/drawings/people.svg" %}
+	<p class="t-dateline is-large">{{ _("No groups are open to visitors right now. Please check back soon.") }}</p>
+</div>
 {% else %}
 <div class="find-group-filters">
 	{% if group_types %}

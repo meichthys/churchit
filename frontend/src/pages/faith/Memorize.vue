@@ -156,6 +156,7 @@
 				</ul>
 				<EmptyState
 					v-else
+					drawing="memory"
 					:title="__('Nothing to learn yet')"
 					:body="
 						__(

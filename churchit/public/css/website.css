@@ -301,18 +301,14 @@ a.ch-row::after {
   font-size: 3.5rem;
 }
 
-/* A blank space in the bulletin: a short rule, one quiet line, one plain sentence. */
+/* A blank space in the bulletin: a small drawing, one quiet line, one plain sentence. */
 .ch-empty {
   padding: 2.5rem 1rem;
   border-top: 1px solid var(--outline-gray-1);
   text-align: center;
 }
-.ch-empty::before {
-  content: "";
-  display: block;
-  width: 2rem;
-  margin: 0 auto 1.25rem;
-  border-top: 1px solid var(--ink-gray-3);
+.ch-empty .drawing {
+  margin-bottom: 1.25rem;
 }
 .ch-empty .t-dateline {
   margin: 0;
@@ -529,6 +525,9 @@ a.es-button {
 .alert {
   border: 0;
   border-radius: var(--radius-5, 10px);
+}
+.alert .drawing {
+  color: inherit;
 }
 /* an information note is a quiet aside on the paper, not a blue box */
 .alert.alert-info {

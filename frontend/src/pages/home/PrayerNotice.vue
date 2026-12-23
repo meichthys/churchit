@@ -17,7 +17,7 @@
 				v-if="prayed"
 				class="flex min-h-11 items-center gap-1.5 text-lg font-medium text-ink-green-8"
 			>
-				<span class="lucide-check size-4" aria-hidden="true" />
+				<span class="lucide-check written size-4" aria-hidden="true" />
 				{{ __("You prayed") }}
 			</p>
 			<Button

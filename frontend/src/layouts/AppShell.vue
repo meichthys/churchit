@@ -1,5 +1,6 @@
 <template>
 	<MobileShell v-if="isMobile">
+		<PullToRefresh />
 		<RouterView />
 		<template #nav>
 			<AppMobileNav @more="moreOpen = true" />
@@ -21,6 +22,7 @@ import { ref } from "vue";
 import AppMobileNav from "@/layouts/AppMobileNav.vue";
 import AppSidebar from "@/layouts/AppSidebar.vue";
 import MoreSheet from "@/layouts/MoreSheet.vue";
+import PullToRefresh from "@/layouts/PullToRefresh.vue";
 import { useIsMobile } from "@/layouts/useIsMobile";
 
 const isMobile = useIsMobile();

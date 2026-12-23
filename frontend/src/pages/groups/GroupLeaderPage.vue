@@ -17,6 +17,7 @@
 		<LoadState :resource="view" v-slot="{ data }">
 			<EmptyState
 				v-if="!data.groups.length"
+				drawing="people"
 				:title="__('You do not lead a group')"
 				:body="__('This page opens for the leaders of a group.')"
 			>

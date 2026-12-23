@@ -22,8 +22,9 @@
 	</p>
 
 	{% if success %}
-	<div class="alert alert-success" role="alert">
-		{{ thank_you_message or _("Thank you for your generous gift!") }}
+	<div class="alert alert-success done-line" role="alert">
+		{% include "churchit/public/drawings/done.svg" %}
+		<div>{{ thank_you_message or _("Thank you for your generous gift!") }}</div>
 	</div>
 	{% endif %}
 

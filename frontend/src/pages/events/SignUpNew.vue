@@ -35,6 +35,7 @@
 					:dateline="onRegister(data.items)!.date_long"
 				/>
 				<EmptyState
+					drawing="calendar"
 					:title="__('This event has its own sign-up page')"
 					:body="__('It asks you some questions first.')"
 				>
@@ -53,6 +54,7 @@
 					:dateline="__('Pick an event')"
 				/>
 				<EmptyState
+					drawing="calendar"
 					:title="__('This event is not open for you')"
 					:body="
 						__('Events that take sign-ups are listed under Open.')
