@@ -246,6 +246,7 @@ class TeamTexts:
 	def send_about(self, assignment: Document, key: str, text: str) -> int:
 		"""Text the person about *assignment* if they allow texts for Serving, and return how many left.
 
+		`send` sends one copy for each key, so the key changes with the answer link: a new link goes out again.
 		A text leaves at once, so the caller commits as soon as it marks the assignment sent.
 		"""
 		if not self.is_on:
@@ -258,7 +259,7 @@ class TeamTexts:
 				SMS,
 				SERVING,
 				assignment,
-				key=key,
+				key=f"{key}-{assignment.response_key[:8]}",
 				text=text,
 				context=assignment.get_email_context(),
 			)

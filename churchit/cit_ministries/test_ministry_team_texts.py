@@ -30,6 +30,7 @@ from churchit.tests.helpers import (
 	force_single_church,
 	make_event,
 	make_person,
+	make_restriction,
 	make_team_assignment,
 	make_team_position,
 	pop_logs,
@@ -83,7 +84,11 @@ class TestMinistryTeamTexts(RollbackEachTest):
 		"""The text copies of *key* about *assignment*, as the people they went to."""
 		copies = frappe.get_all(
 			"Communication",
-			filters={"send_key": key, "communication_medium": "SMS", "reference_doctype": "Cit Person"},
+			filters={
+				"send_key": ("like", f"{key}-%"),
+				"communication_medium": "SMS",
+				"reference_doctype": "Cit Person",
+			},
 			fields=["name", "reference_name", "content"],
 		)
 		linked = set(
@@ -233,6 +238,15 @@ class TestMinistryTeamTexts(RollbackEachTest):
 		[text] = self.texts(assignment, "request")
 		self.assertEqual(text.reference_name, mother)
 		self.assertIn("Tim", text.content)
+
+		# Her answer link stops with the next restriction, so a new one goes out.
+		make_restriction(son, None, restricted_name="_Test Stranger")
+		self.assertEqual(send_team_emails(), 2)
+		self.assertEqual(send_team_emails(), 0)
+		new_key = frappe.db.get_value(ASSIGNMENT, assignment.name, "response_key")
+		self.assertEqual(
+			[f"?key={new_key}" in copy.content for copy in self.texts(assignment, "request")].count(True), 1
+		)
 
 	def test_a_church_manager_texts_when_sms_settings_allows_the_role(self):
 		gateway = self.use_the_real_send_sms(allowed_roles=["Church Manager"])
