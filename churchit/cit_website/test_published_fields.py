@@ -131,6 +131,7 @@ class TestPublishedFields(FrappeTestCase):
 	def test_fields_shown_by_a_published_web_form(self):
 		published = published_field_map()
 		self.assertIn("connection-card", routes(published, "Cit Connection Card", "how_heard"))
+		self.assertIn("connection-card", routes(published, "Cit People Settings", "adult_age"))
 		self.assertIn("prayer-request-anonymous", routes(published, "Cit Prayer Request", "request"))
 
 	def test_the_cached_map_is_the_scanned_map_until_it_is_cleared(self):

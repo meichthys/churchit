@@ -821,8 +821,9 @@ class TestConnect(ConnectedSitesTestCase):
 		self.assertEqual(answer["status"], WAITING)
 		self.assertTrue(frappe.db.exists(MEMBER, {"connected_site": site.site, "user": user}))
 
-	def test_titles_and_contact_lines_fit_what_the_app_takes(self):
+	def test_the_app_gets_the_adult_age_and_texts_that_fit(self):
 		site = make_connected_site(churches=(self.root,))
+		frappe.db.set_single_value("Cit People Settings", "adult_age", 21)
 		frappe.db.set_value("Cit Church", self.root, "church_name", "<Grace> " + "x" * 100)
 
 		with patch.object(people_provider, "get_contact_line", return_value="<b> " + "y" * 200):
@@ -831,6 +832,7 @@ class TestConnect(ConnectedSitesTestCase):
 
 		title = "Grace " + "x" * 74
 		self.assertEqual((answer["title"], info["title"], self.register()["title"]), (title,) * 3)
+		self.assertEqual(answer["adult_age"], 21)
 		self.assertEqual(
 			answer["churches"],
 			[{"church": self.root, "title": title, "contact_line": "b " + "y" * 138}],
@@ -989,14 +991,16 @@ class TestReceiveContact(ConnectedSitesTestCase):
 			({**contact, "password": "x"}, "contact"),
 			(["not", "a", "dict"], "contact"),
 			({**contact, "first_name": "x" * 70, "last_name": "y" * 70}, "last_name"),
+			*(({**contact, "is_adult": is_adult}, "is_adult") for is_adult in ("1", 2, 1.5)),
 		):
 			response = self.call(self.site.name, "receive_contact", {"contact": bad})
+			self.assertRefused(response, ContactRefused)
 			self.assertEqual(get_messages(response), [f"The field {field} is not valid."])
 
-		for is_adult in (False, None, "1", 2):
-			response = self.receive(is_adult=is_adult)
-			self.assertRefused(response, ContactRefused)
-			self.assertIn("18 or older", get_messages(response)[0])
+	def test_the_card_of_someone_under_the_adult_age_is_taken_with_the_notice(self):
+		for is_adult, flag in ((False, 1), (0, 1), (True, 0), (1, 0), (None, 0)):
+			name = self.get_message(self.receive(is_adult=is_adult))["name"]
+			self.assertEqual(frappe.db.get_value(CARD, name, "under_adult_age"), flag, is_adult)
 
 	def test_frappes_own_phone_and_email_rules_pass_a_good_contact(self):
 		response = self.receive(email="_test_connected_good@example.com", phone="+1 (555) 014-2000", wants=[])

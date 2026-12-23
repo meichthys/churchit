@@ -28,7 +28,7 @@ function get_actions(frm) {
 			from: ["Waiting", "Refused"],
 			question: () =>
 				__(
-					"Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is 18 or older, the member's church, and the churches whose replies the member may see.",
+					"Approve {0}? It can then send replies to the churches in the list, up to {1} each day. It can also see if a connected member is an adult, the member's church, and the churches whose replies the member may see.",
 					[app(), frm.doc.cards_per_day],
 				),
 		},

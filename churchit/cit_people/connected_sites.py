@@ -298,8 +298,8 @@ def connect() -> dict:
 
 	The app calls it once, with the bearer token of Frappe's Allow screen. That token, and every other Active
 	token of the app and member, is revoked and committed first. An approver's ibt.church approves the app;
-	another member's sign-in asks the approvers. Returns {"status", "accepts", "title", "churches",
-	"member"}, where member holds the member's facts once the app is approved.
+	another member's sign-in asks the approvers. Returns the answer of get_connection with "member",
+	which holds the member's facts once the app is approved.
 	"""
 	token = get_connect_token()
 	revoke_tokens(token.client, token.user)
@@ -443,7 +443,7 @@ def get_site_churches(site) -> list[str]:
 def get_connection() -> dict:
 	"""The status of the signed app's registration, and its churches once approved. Reads only.
 
-	Returns {"status", "accepts", "title", "churches": [{"church", "title", "contact_line"}]}.
+	Returns {"status", "accepts", "title", "adult_age", "churches": [{"church", "title", "contact_line"}]}.
 	"""
 	site, _body = get_signed_site()
 	return get_connection_answer(site)
@@ -456,6 +456,7 @@ def get_connection_answer(site) -> dict:
 		"status": site.status,
 		"accepts": is_connected_sites_on(),
 		"title": get_title(),
+		"adult_age": people_provider.get_adult_age(),
 		"churches": [
 			{
 				"church": church,
@@ -535,8 +536,6 @@ def check_contact(contact) -> dict:
 	fail later with a message that holds a value. Each message names the field, never its value.
 	"""
 	invalid = get_invalid_key(contact)
-	if invalid == "is_adult":
-		refuse(ContactRefused, _("Churchit takes a contact only from someone who is 18 or older."))
 	if invalid:
 		refuse(ContactRefused, _("The field {0} is not valid.").format(invalid))
 
@@ -615,7 +614,7 @@ CONTACT_RULES = {
 	),
 	"consent_wording": lambda value: is_optional_text(value, 2000),
 	"consented_at": is_moment,
-	"is_adult": lambda value: value is True or (type(value) is int and value == 1),
+	"is_adult": lambda value: value is None or (type(value) in (bool, int) and value in (0, 1)),
 }
 
 
