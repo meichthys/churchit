@@ -359,7 +359,9 @@ def get_site_churches(site) -> list[str]:
 def get_connection() -> dict:
 	"""The status of the signed app's registration, and its churches once approved. Reads only.
 
-	Returns {"status", "accepts", "title", "adult_age", "churches": [{"church", "title", "contact_line"}]}.
+	Returns {"status", "accepts", "title", "adult_age",
+	"churches": [{"church", "title", "contact_line", "is_public"}]}. The app shows a guest only the public
+	churches, and only these have a contact line.
 	"""
 	site, _body = get_signed_site()
 	return get_connection_answer(site)
@@ -375,11 +377,15 @@ def get_connection_answer(site) -> dict:
 		"adult_age": people_provider.get_adult_age(),
 		"churches": [
 			{
-				"church": church,
-				"title": clean_text(frappe.db.get_value("Cit Church", church, "church_name"), TITLE_LENGTH),
-				"contact_line": clean_text(people_provider.get_contact_line(church), CONTACT_LINE_LENGTH),
+				"church": church["name"],
+				"title": clean_text(church["title"], TITLE_LENGTH),
+				"contact_line": clean_text(
+					people_provider.get_contact_line(church["name"]), CONTACT_LINE_LENGTH
+				),
+				"is_public": church["is_public"],
 			}
-			for church in churches
+			for church in people_provider.get_churches()
+			if church["name"] in churches
 		],
 	}
 

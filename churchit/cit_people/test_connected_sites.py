@@ -899,7 +899,20 @@ class TestConnect(ConnectedSitesTestCase):
 		self.assertEqual(answer["adult_age"], 21)
 		self.assertEqual(
 			answer["churches"],
-			[{"church": self.root, "title": title, "contact_line": "b " + "y" * 138}],
+			[{"church": self.root, "title": title, "contact_line": "b " + "y" * 138, "is_public": True}],
+		)
+
+	def test_the_app_hears_which_churches_are_public(self):
+		"""It shows its guests only these, and the contact line of no other one leaves this site."""
+		site = make_connected_site(churches=(self.branch_a, self.root))
+		for church, publish in ((self.root, 1), (self.branch_a, 0)):
+			frappe.db.set_value("Cit Church", church, {"publish": publish, "phone": "+1 555 0142"})
+
+		churches = self.get_message(self.call(site.name, "get_connection", method="GET"))["churches"]
+
+		self.assertEqual(
+			[(row["church"], row["is_public"], bool(row["contact_line"])) for row in churches],
+			[(self.root, True, True), (self.branch_a, False, False)],
 		)
 
 	def test_a_church_that_took_another_one_in_is_named_once(self):
