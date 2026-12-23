@@ -2739,8 +2739,20 @@ Redis for `TEXT_CACHE_SECONDS`. Only a shipped text is cached once for the bench
 under the hash of the app's own file (`scripture.get_cache_key`). Never name a shared key from a
 value that a site's data can set, such as a File `content_hash`: one site could then fill the cache
 that every site on the bench reads. A translation with its own text file uses the site key
-`bible_text:<name>`. To ship another free text, add its gzipped JSON to that folder and
-run `use_shipped_text` from a versioned patch.
+`bible_text:<name>`.
+
+Read the API's `complete.json`, never its `complete.simple.json`, which puts no space between two
+parts of a verse: "Jesus saith unto him,I am the way". `scripture.join_verses` gives each verse one
+text, for a download and for a church's import, and leaves a text that is joined already as it is.
+The API trims the parts, so they don't say where a space belongs. `scripture.Spacing` learns it from
+the translation itself. Try a change to it on whole Bibles in several scripts, because a rule that is
+right for English is wrong for French, Serbian or Chinese.
+
+To ship another free text, run
+`bench --site <site> execute churchit.scripture.write_shipped_text --args "['BSB']"` with its id in
+the API, which writes its file into that folder, and run `use_shipped_text` from a versioned patch.
+The same command makes the file of a shipped text again, with the same bytes when the text is the
+same.
 
 ## Bible memory
 

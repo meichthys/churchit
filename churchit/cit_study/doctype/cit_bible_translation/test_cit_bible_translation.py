@@ -12,7 +12,7 @@ from churchit import scripture
 from churchit.cit_study.doctype.cit_bible_translation.cit_bible_translation import CitBibleTranslation
 from churchit.patches.v2_0 import use_shipped_bible_texts
 from churchit.tests.helpers import ensure_user, pop_logs
-from churchit.tests.test_scripture import free_use_bible
+from churchit.tests.test_scripture import free_use_bible, of_jesus, published_bible
 
 CHAPTER = [{"type": "verse", "number": 1, "text": "In the beginning."}]
 
@@ -236,6 +236,27 @@ class TestBibleTranslation(FrappeTestCase):
 		)
 		doc = self.imported_translation(url)
 		self.assertEqual((doc.status, doc.verse_count), ("Ready", 2))
+
+	def test_an_import_reads_both_files_of_the_api(self):
+		"""In complete.json a verse has its parts, in complete.simple.json it is one text."""
+		parts = ["Jesus saith unto him,", of_jesus("I am the way.")]
+		verse = {"type": "verse", "number": 6}
+		for data, text in (
+			(published_bible([{**verse, "content": parts}]), "Jesus saith unto him, I am the way."),
+			(free_use_bible([("JHN", "John", 14, [{**verse, "text": "I am the way."}])]), "I am the way."),
+		):
+			doc = self.imported_translation(self.private_file("_test_api.json", frappe.as_json(data)))
+			self.assertEqual(scripture.get_passage_text("John 14:6", doc.name), text)
+
+	def test_an_import_refuses_a_json_file_of_another_kind(self):
+		for chapter in (["In the beginning"], {"chapter": 1}, {"chapter": {"number": 1, "content": ["In"]}}):
+			data = {"books": [{"id": "GEN", "chapters": [chapter]}]}
+			url = self.private_file("_test_other.json", frappe.as_json(data))
+			with (
+				self.subTest(chapter=chapter),
+				self.assertRaisesRegex(frappe.ValidationError, "Could not read"),
+			):
+				self.imported_translation(url)
 
 	def test_an_import_needs_a_private_file_holding_verses(self):
 		public = self.private_file("_test_public.csv", "book,chapter,verse,text\nJHN,3,16,x\n", is_private=0)

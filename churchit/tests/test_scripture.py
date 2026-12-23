@@ -1,7 +1,12 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
+import gzip
+import json
+import re
+import tempfile
 import unicodedata
+from pathlib import Path
 from unittest.mock import MagicMock, patch
 
 import frappe
@@ -135,14 +140,12 @@ class TestTextFiles(FrappeTestCase):
 		self.assertEqual(books["JHN"]["chapters"][3][0]["text"], "For God so loved the world")
 
 	def test_a_download_leaves_out_the_audio(self):
-		data = free_use_bible([("GEN", "Genesis", 1, [])])
+		data = published_bible([])
 		data["books"][0]["chapters"][0].update(thisChapterAudioLinks={"a": "x"}, thisChapterAudioTimings={})
 		response = MagicMock(json=MagicMock(return_value=data))
 		with patch("churchit.scripture.requests.get", return_value=response) as get:
 			chapter = scripture.download_free_use_bible("BSB")["books"][0]["chapters"][0]
-		self.assertEqual(
-			get.call_args.args[0], f"{scripture.FREE_USE_BIBLE_API_URL}/BSB/complete.simple.json"
-		)
+		self.assertEqual(get.call_args.args[0], f"{scripture.FREE_USE_BIBLE_API_URL}/BSB/complete.json")
 		self.assertNotIn("thisChapterAudioLinks", chapter)
 		self.assertNotIn("thisChapterAudioTimings", chapter)
 
@@ -153,7 +156,205 @@ class TestTextFiles(FrappeTestCase):
 			patch("churchit.scripture.requests.get", return_value=response) as get,
 		):
 			scripture.download_free_use_bible("BSB")
-		self.assertEqual(get.call_args.args[0], "https://bible.example.org/api/BSB/complete.simple.json")
+		self.assertEqual(get.call_args.args[0], "https://bible.example.org/api/BSB/complete.json")
+
+
+class TestJoiningParts(FrappeTestCase):
+	"""The API publishes a verse in parts, and trims the spaces that stood between them."""
+
+	def download(self, *verses, footnotes=()):
+		"""What a download makes of a chapter whose verses have these parts."""
+		content = [
+			{"type": "verse", "number": number, "content": list(parts)}
+			for number, parts in enumerate(verses, 1)
+		]
+		response = MagicMock(json=MagicMock(return_value=published_bible(content, footnotes)))
+		with patch("churchit.scripture.requests.get", return_value=response):
+			data = scripture.download_free_use_bible("_TEST")
+		return data["books"][0]["chapters"][0]["chapter"]["content"]
+
+	def assert_joined(self, *verses):
+		"""Each verse is its parts and the text that they make. Together they show how the text writes its signs."""
+		joined = self.download(*(parts for parts, _text in verses))
+		self.assertEqual([verse["text"] for verse in joined], [text for _parts, text in verses])
+
+	def test_words_of_jesus_stand_apart_from_the_words_around_them(self):
+		self.assert_joined(
+			(["Jesus saith unto him,", of_jesus("I am the way.")], "Jesus saith unto him, I am the way."),
+			([of_jesus("Follow me."), "And he arose, and went."], "Follow me. And he arose, and went."),
+			([of_jesus("Go"), "said he", of_jesus("home.")], "Go said he home."),
+		)
+
+	def test_a_sign_stays_at_its_word(self):
+		self.assert_joined(
+			(["The man said, “I am (he)”, and he left."], "The man said, “I am (he)”, and he left."),
+			(["He said, “", of_jesus("Rise"), ", and walk”; and"], "He said, “Rise, and walk”; and"),
+			(["He said,", "“", of_jesus("Rise."), "”", "And he rose"], "He said, “Rise.” And he rose"),
+			(["The Salt Sea", NOTE, "(the valley", NOTE, ")"], "The Salt Sea (the valley)"),
+		)
+
+	def test_an_apostrophe_in_a_word_closes_no_quotation(self):
+		for sign in ("'", "\u2019"):
+			with self.subTest(sign=sign):
+				self.assert_joined(
+					([f"The LORD{sign}s hand isn{sign}t short"], f"The LORD{sign}s hand isn{sign}t short"),
+					([of_jesus(f"Rise{sign}"), "said he"], f"Rise{sign} said he"),
+				)
+
+	def test_a_number_says_nothing_about_a_sign(self):
+		self.assert_joined(
+			(["At 9:30 and 10:45 he said: Come"], "At 9:30 and 10:45 he said: Come"),
+			(["He began:", of_jesus("Hear.")], "He began: Hear."),
+		)
+
+	def test_each_language_has_its_own_signs(self):
+		"""“ closes a quotation in Serbian, a semicolon stands apart in French, and Chinese has no spaces."""
+		self.assert_joined(
+			(["И рече: „Дођи за мном“ и оде"], "И рече: „Дођи за мном“ и оде"),
+			(["И рече: „", of_jesus("Дођи"), "“", "и оде"], "И рече: „Дођи“ и оде"),
+		)
+		self.assert_joined(
+			(["Il dit : « Viens ; suis-moi »"], "Il dit : « Viens ; suis-moi »"),
+			(["ce lieu Béthel", NOTE, "; mais"], "ce lieu Béthel ; mais"),
+		)
+		self.assert_joined(
+			(["起初神创造天地。神说“要有光”。就有了光"], "起初神创造天地。神说“要有光”。就有了光"),
+			(["耶稣说", of_jesus("“我就是道路”"), "。他就", NOTE, "去了"], "耶稣说“我就是道路”。他就去了"),
+		)
+
+	def test_a_dash_stands_as_it_does_elsewhere_in_the_text(self):
+		dash = unicodedata.lookup("EM DASH")
+		self.assert_joined(
+			([f"the way{dash}and the life"], f"the way{dash}and the life"),
+			([of_jesus("the way"), f"{dash}he said"], f"the way{dash}he said"),
+		)
+		self.assert_joined(
+			([f"the way {dash} and the life"], f"the way {dash} and the life"),
+			([of_jesus("the way"), f"{dash} he said"], f"the way {dash} he said"),
+		)
+
+	def test_a_space_that_a_part_brings_is_kept_and_not_doubled(self):
+		self.assert_joined(
+			(["He said, ", of_jesus("Come."), " And he came"], "He said, Come. And he came"),
+		)
+
+	def test_a_line_begins_at_a_line_break_and_where_the_indent_changes(self):
+		self.assert_joined(
+			(
+				["He said,", poem(1, "Awake, my soul"), poem(2, "and sing"), "Selah"],
+				"He said,\nAwake, my soul\nand sing\nSelah",
+			),
+			(
+				[poem(1, "Awake"), NOTE, poem(1, ", my soul"), LINE, poem(1, "and sing")],
+				"Awake, my soul\nand sing",
+			),
+			([LINE, "First.", LINE, NOTE, "Second.", LINE], "First.\nSecond."),
+		)
+
+	def test_the_places_in_a_verse_count_as_the_api_counts_them(self):
+		"""In UTF-16, so a letter outside the basic plane is two."""
+		note = {"noteId": 7, "caller": "+", "text": "Or Rock", "reference": {"chapter": 1, "verse": 1}}
+		verse = self.download(
+			[
+				"\U00010330,",
+				of_jesus("Come,"),
+				{"noteId": 7},
+				of_jesus("all"),
+				{"lineBreak": True, "paragraph": "p"},
+				{"heading": "A Song"},
+				poem(1, "sing"),
+				LINE,
+				{"noteId": 8},
+			],
+			footnotes=[note, {**note, "noteId": 8}],
+		)[0]
+		self.assertEqual(
+			verse,
+			{
+				"type": "verse",
+				"number": 1,
+				"text": "\U00010330, Come, all\nsing",
+				"footnotes": [
+					{"noteId": 7, "offset": 9, "text": "Or Rock", "caller": "+"},
+					{"noteId": 8, "offset": 18, "text": "Or Rock", "caller": "+"},
+				],
+				"headings": [{"offset": 14, "text": "A Song"}],
+				"paragraphs": [{"offset": 14, "style": "p"}],
+				"wordsOfJesus": [{"start": 4, "end": 13}],
+				"poem": [{"start": 14, "end": 18, "level": 1}],
+			},
+		)
+
+	def test_what_stands_between_the_verses_keeps_its_shape(self):
+		data = published_bible(
+			[
+				{"type": "heading", "content": ["The Way", "to the Father"]},
+				{"type": "line_break", "paragraph": "p"},
+				{"type": "hebrew_subtitle", "content": ["A Psalm,", of_jesus("a Song")]},
+			]
+		)
+		response = MagicMock(json=MagicMock(return_value=data))
+		with patch("churchit.scripture.requests.get", return_value=response):
+			chapter = scripture.download_free_use_bible("_TEST")["books"][0]["chapters"][0]["chapter"]
+		self.assertEqual(
+			chapter["content"],
+			[
+				{"type": "heading", "text": "The Way to the Father"},
+				{"type": "line_break", "paragraph": "p"},
+				{
+					"type": "hebrew_subtitle",
+					"text": "A Psalm, a Song",
+					"footnotes": [],
+					"wordsOfJesus": [{"start": 9, "end": 15}],
+				},
+			],
+		)
+
+
+class TestShippedText(FrappeTestCase):
+	def test_no_word_of_the_kjv_runs_into_the_sign_before_it(self):
+		books = scripture.from_free_use_json(scripture.read_shipped_text("eng_kjv"))
+		verses = {
+			(book, chapter, item["number"]): item["text"]
+			for book, details in books.items()
+			for chapter, content in details["chapters"].items()
+			for item in content
+			if item["type"] == "verse"
+		}
+		self.assertEqual(len(verses), 31102)
+		self.assertEqual([key for key, text in verses.items() if re.search(r"[,;:.?!][^\W\d_]", text)], [])
+		self.assertEqual(
+			verses["JHN", 14, 6],
+			"Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.",
+		)
+		self.assertEqual(
+			verses["MAT", 4, 4],
+			"But he answered and said, It is written, Man shall not live by bread alone, but by every word that "
+			"proceedeth out of the mouth of God.",
+		)
+		self.assertEqual(
+			verses["LUK", 9, 59],
+			"And he said unto another, Follow me. But he said, Lord, suffer me first to go and bury my father.",
+		)
+
+	def test_a_shipped_text_is_made_without_its_notes_and_the_time(self):
+		"""A time in the file would make it another file each time that somebody makes it."""
+		verse = {"type": "verse", "number": 1, "text": "In the beginning"}
+		data = free_use_bible([("GEN", "Genesis", 1, [{**verse, "footnotes": [NOTE]}])])
+		data["books"][0]["chapters"][0]["numberOfVerses"] = 1
+		with (
+			tempfile.TemporaryDirectory() as folder,
+			patch("frappe.get_app_path", return_value=folder),
+			patch.object(scripture, "download_free_use_bible", return_value=data),
+		):
+			scripture.write_shipped_text("_TEST")
+			content = Path(folder, "_TEST.json.gz").read_bytes()
+
+		time_in_header = content[4:8]
+		self.assertEqual(time_in_header, bytes(4))
+		self.assertEqual(
+			json.loads(gzip.decompress(content)), free_use_bible([("GEN", "Genesis", 1, [verse])])
+		)
 
 
 class TestReading(FrappeTestCase):
@@ -344,8 +545,27 @@ class TestReading(FrappeTestCase):
 			self.assertNotIn(doc.name, names, status)
 
 
+NOTE = {"noteId": 0}
+LINE = {"lineBreak": True}
+
+
+def of_jesus(text):
+	return {"text": text, "wordsOfJesus": True}
+
+
+def poem(level, text):
+	return {"text": text, "poem": level}
+
+
+def published_bible(content, footnotes=()):
+	"""A Free Use Bible API complete.json of one chapter, whose verses still have their parts."""
+	data = free_use_bible([("JHN", "John", 14, content)])
+	data["books"][0]["chapters"][0]["chapter"]["footnotes"] = list(footnotes)
+	return data
+
+
 def free_use_bible(books):
-	"""A Free Use Bible API complete.simple.json holding (id, name, chapter, content) chapters."""
+	"""The text of a translation as we store it, holding (id, name, chapter, content) chapters."""
 	return {
 		"translation": {"id": "_TEST"},
 		"books": [
