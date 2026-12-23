@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>이름표에 알레르기 인쇄</b>: 교인의 알레르기 필드에 있는 알레르기를 이름 아래에 인쇄합니다. 인계표에는 알레르기가 표시되지 않습니다."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>보안 코드 인쇄</b>: 어린이 사역용입니다. 한 가정의 모든 사람은 그날 이름표에 같은 코드를 받고, 어린이를 데려갈 성인을 위해 이름과 코드가 적힌 <b>인계</b>표가 추가로 인쇄됩니다."
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>보안 코드 인쇄</b>: 어린이 사역용입니다. 어린이와 함께 체크인한 모든 사람은 이름표에 같은 코드를 받고, 어린이를 데려갈 성인을 위해 이름과 코드가 적힌 <b>인계</b>표가 추가로 인쇄됩니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- 이메일 계정 같은 Frappe 페이지가 낯선 독과 함께 열�
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- 그룹이 삭제되어도 그 그룹의 본문은 각 사람의 목록에 남지만, 더 이상 그룹이 표시되지 않습니다. 본문의 그룹은 직접 지정할 수 없습니다."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- 부모에게 인계표가 없는데 체크인 완료 목록에 자녀가 코드와 함께 표시되면, 다른 사람이 자녀를 체크인했을 수 있습니다. 먼저 부모가 누구인지 확인하십시오. 그런 다음 인계 확인에 그 코드를 입력하여 코드를 가진 모든 사람과 해당 행사를 확인하고, 그 체크인마다 <b>되돌리기</b>를 클릭한 후 자녀를 다시 체크인하십시오. 자녀는 새 코드를 받고, 이전 인계표로는 아무도 찾을 수 없습니다. 자녀가 체크인한 뒤에 인계 제한이 시작된 경우에도 똑같이 하십시오."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "게스트 또는 봉사자 체크인용 별도 이름표입니다. 행�
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "행사 신청에 적용되는 할인입니다: 코드, 조기 신청 날짜 또는 그룹 인원. 한 신청에는 적용되는 할인 중 가장 큰 할인 하나만 적용됩니다."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "이전 인계표가 없거나, 본인이 체크인하지 않은 사람이 체크인된 것으로 보이는 가족은 안내 데스크에 문의합니다. 키오스크에서 그 가족의 인계표가 인쇄된 경우 체크인 스테이션이 봉사자에게 경고합니다."
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "팀이 찬양을 연습할 때 쓰는 파일이나 링크입니다(예: 코드 악보, 녹음)."
@@ -6916,6 +6924,9 @@ msgstr "교인이 받을 수 있는 신원 조회, 확인 또는 교육의 종�
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "교인에 관한 메모의 종류이며, 어떤 역할이 읽고 추가할 수 있는지 정합니다."
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "오늘 키오스크에서 이 가족의 인계표가 인쇄되었습니다. 가족에게 인계표가 없으면 이 코드가 있는 모든 체크인을 되돌리고 다시 체크인하십시오."
 
 msgid "A leader answered your request."
 msgstr "리더가 요청에 답변했습니다."
@@ -8279,6 +8290,10 @@ msgstr "성인은 이미 자녀를 데려갈 수 있으므로, 기타 성인이�
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "성인이 같은 가정의 다른 성인을 사전 체크인할 수 있음"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "어린이 없이 체크인하는 성인은 코드를 받지 않습니다. Churchit이 나이와 가정 내 역할을 모르는 사람은 코드를 받습니다. 누군가가 데려가야 하는 성인에게 코드를 주려면, 가족에서 그 사람의 <b>가정 내 역할</b>을 자녀로 설정하십시오."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "또한 한 교인이 같은 기본 이메일을 가지고 있고 로그�
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit은 시스템 관리자가 켜기 전까지 꺼져 있는 알림도 기본으로 제공합니다."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit은 <b>제한 대상자</b>만 차단할 수 있습니다. 이름을 입력했을 때 자녀의 가정에서 그 이름을 가진 사람이 정확히 한 명이면, 저장할 때 Churchit이 그 사람을 연결합니다. 그 밖에 직접 입력한 이름은 봉사자에게 경고만 합니다. 직원 역할이나 체크인 역할이 있으면 그 사람이 여전히 자녀의 기록을 열 수 있으므로, 그 사람의 역할도 확인하십시오."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "18세 미만의 조카나 생년월일이 없는 구성원처럼 Churchit이 판단할 수 없으면 역할을 비워 두므로 직접 설정하십시오. Churchit은 누군가 설정한 역할을 절대 바꾸지 않습니다. 가족에 대표 연락인이 정해진 후에 배우자를 연결하면 배우자의 역할을 확인하십시오. Churchit이 기타 성인으로 설정했을 수 있으므로 직접 성인으로 설정하십시오. 역할은 교인의 생애 단계도 정합니다."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "다른 사람의 이름이 같아서 Churchit이 엉뚱한 사람을 연결한 경우에는 <b>제한 대상자</b>를 지우고 \"John Smith, 아버지\"처럼 이름보다 더 자세히 입력하십시오."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "EvangelizeIT가 다른 웹사이트에 있으면 <b>보낸 연결된 사이트</b>에 어느 사이트가 카드를 보냈는지 표시됩니다. 연결된 사이트를 참조하십시오."
 
@@ -16314,6 +16337,9 @@ msgstr "다른 앱이 스스로 등록할 필요가 없으면 <b>OAuth Settings<
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "한 교인의 기록이 두 개이면 병합하십시오. 남기지 않을 기록을 열고 <b>...</b>, <b>다른 항목에 병합…</b>을 차례로 클릭한 다음, 남길 교인을 선택하고 <b>병합</b>을 클릭하십시오. 교회 관리자처럼 교인을 삭제할 수 있는 사용자만 병합할 수 있습니다."
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "여기에 있는 사람이 이미 체크인되어 있는데 본인이 체크인한 것이 아니라면, 안내 데스크에 문의하십시오."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "대면"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "진행 중"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "활성 상태인 <a href=\"/desk/manual%3A-people\">인계 제한</a>이 있는 자녀가 속한 가정에서는 체크인할 때마다 새 코드가 생성되므로, 인계표로는 그 인계표와 함께 인쇄된 사람만 찾을 수 있습니다."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "교회 더 알아보기"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "이 이메일을 가진 교인이 둘 이상입니다. 이 행에 교인 ID를 입력하십시오."
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "가정에 {0}(이)라는 이름의 사람이 두 명 이상 있습니다. 제한 대상자를 선택하십시오."
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "Free Use Bible API에서 교회가 읽는 무료 번역본을 고르십�
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "교인 기록에 있는 사람이면 선택하십시오. Churchit은 직접 입력한 이름은 차단할 수 없습니다."
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "교인 기록에 있는 사람이면 선택하십시오. Churchit은 자녀의 가정에서 그 이름을 가진 사람이 한 명뿐일 때에만 직접 입력한 이름을 차단할 수 있습니다."
 
 msgid "Picked Up"
 msgstr "인계 완료"
@@ -21728,8 +21761,8 @@ msgstr "테스트 이름표 인쇄"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "모든 이름표에 무작위 인계 코드를 인쇄하고, 가족마다 이름과 코드가 적힌 인계표를 한 장 더 인쇄합니다. 어린이와 어린이를 데려갈 성인을 맞춰 보는 데 사용합니다."
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "성인만 함께 체크인하는 경우를 제외하고 이름표에 무작위 인계 코드를 인쇄하며, 가족마다 이름과 코드가 적힌 인계표를 한 장 더 인쇄합니다. 이 코드는 어린이와 어린이를 데려갈 성인을 맞춰 보는 데 사용합니다."
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "교회에서 사람들이 맡을 수 있는 직책의 종류입니다."
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "키오스크에서는 방문자를 추가하거나, 체크아웃하거나, 기록을 열 수 없습니다. 어린이는 체크인 스테이션의 인계 확인을 거쳐 귀가합니다. QZ Tray는 키오스크 페이지에서 작동하지 않습니다."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "키오스크는 활성 상태인 <a href=\"/desk/manual%3A-people\">인계 제한</a>이 있는 자녀의 가정을 찾지 않습니다. 제한 대상자가 그 가정의 전화번호를 알 수 있기 때문입니다. 이 가족은 체크인 스테이션에서 체크인하거나 교인 포털의 패스로 체크인합니다."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "화면에 띄우는 가사이며, 곡의 각 부분마다 슬라이드 �
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "화면에 표시되는 가사입니다. ChordPro로 슬라이드 만들기를 하면 편곡의 가사로 바뀝니다."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "교인 포털은 <b>제한 대상자</b>를 선택한 경우에만 제한을 적용하며, 이름만 입력한 경우에는 적용하지 않습니다. 직원 역할이나 체크인 역할이 있으면 그 사람이 여전히 자녀의 기록을 열 수 있으므로, 그 사람의 역할도 확인하십시오."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "사진의 비공개 파일이 없습니다. 이 기록을 삭제하고 �
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "이 사람의 이름표와 가족의 인계표에 인쇄되는 인계 코드입니다. 체크인 설정에서 보안 코드 인쇄를 사용하면 설정됩니다."
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "이 사람의 이름표와 가족의 인계표에 인쇄되는 인계 코드입니다. 체크인 설정에서 보안 코드 인쇄를 사용하면 설정되지만, 봉사자나 어린이 없이 체크인하는 성인에게는 설정되지 않습니다."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "AI가 켜져 있는 동안, 트리거가 게스트나 교인이 작성�
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "자녀에 대한 제한이 하나라도 활성 상태인 동안에는, 이름만 입력한 제한이라도 Churchit이 그 자녀의 정보 확인 링크를 보내지 않으며, 이전에 보낸 링크도 더 이상 작동하지 않습니다."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "자녀에 대한 제한이 하나라도 활성 상태인 동안에는 <a href=\"/desk/manual%3A-ministries\">셀프 체크인 키오스크</a>가 그 가정의 누구도 전화번호로 찾지 않습니다. 자녀를 데려오는 부모에게 체크인 스테이션이나 교인 포털의 패스를 사용하라고 알려 주십시오."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "이 설정이 꺼져 있으면, 보안으로 표시된 선교사를 싣는 주보는 섹션을 조용히 빼지 않고 저장을 거부합니다."
@@ -30384,8 +30421,8 @@ msgstr "{2} {1}에서 {0}(으)로 봉사해 달라는 요청이 있습니다."
 msgid "You are checked in. Take your name tags."
 msgstr "체크인되었습니다. 이름표를 가져가십시오."
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "체크인되었습니다. 이름표를 가져가십시오. 오늘 앞서 받은 인계표는 계속 유효하니 잘 보관하십시오."
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "체크인되었습니다. 이름표를 가져가십시오. 가정의 다른 분이 이미 오늘의 인계표를 받았습니다. 인계표가 없으면 안내 데스크에 문의하십시오."
 
 msgid "You are here"
 msgstr "현재 위치"
@@ -31682,6 +31719,9 @@ msgstr "{0}은(는) 정원이 찼습니다."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0}은(는) 정원이 찼습니다. 정원을 늘리거나 요청을 거부하십시오."
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0}님이 자녀의 가정에 속해 있으므로 Churchit이 이 사람을 제한 대상자로 지정했습니다."
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

@@ -13,6 +13,7 @@ from churchit.cit_foundations.church_access import set_user_church
 from churchit.cit_ministries.check_in_limits import RoomFullError, is_check_in_open
 from churchit.cit_ministries.doctype.cit_event_check_in.cit_event_check_in import add_check_ins
 from churchit.cit_ministries.kiosk import KIOSK_ROLE, check_in, find_household, get_household_title
+from churchit.cit_ministries.page.check_in.check_in import check_in as station_check_in
 from churchit.cit_people.accounts import link_portal_user
 from churchit.tests.helpers import (
 	RollbackEachTest,
@@ -21,6 +22,7 @@ from churchit.tests.helpers import (
 	force_single_church,
 	make_event,
 	make_person,
+	make_restriction,
 	make_two_churches,
 	set_private_people,
 )
@@ -304,6 +306,89 @@ class TestKiosk(RollbackEachTest):
 			),
 			code,
 		)
+
+	def test_an_adult_alone_gets_a_name_tag_with_no_code(self):
+		frappe.db.set_single_value("Cit Check-In Settings", "security_codes", 1)
+		frappe.db.set_value("Cit Person", self.parent, "life_stage", "Adult")
+
+		result = self.check_in({self.parent: self.event})
+		self.assertEqual((result["print"]["count"], result["has_earlier_code"]), (1, False))
+		self.assertNotIn("pickup-title", result["print"]["content"].split("</style>")[-1])
+
+		result = self.check_in({self.child: self.event})
+		self.assertFalse(result["has_earlier_code"], "the child's pickup tag prints")
+		self.assertIn("pickup-title", result["print"]["content"].split("</style>")[-1])
+
+	def test_a_parent_and_a_child_at_two_events_print_one_pickup_tag(self):
+		frappe.db.set_single_value("Cit Check-In Settings", "security_codes", 1)
+		frappe.db.set_value("Cit Person", self.parent, "life_stage", "Adult")
+		later = self.make_class("_Test Kiosk Later Class")
+
+		result = self.check_in({self.parent: self.event, self.child: later})
+
+		codes = dict(
+			frappe.get_all(
+				"Cit Event Check-In",
+				{"event": ("in", [self.event, later])},
+				["person", "security_code"],
+				as_list=True,
+			)
+		)
+		self.assertIsNone(codes[self.parent])
+		self.assertTrue(codes[self.child])
+		self.assertEqual(result["print"]["content"].count('<div class="pickup-title">'), 1)
+
+	def test_the_station_warns_when_a_kiosk_gave_out_the_code(self):
+		frappe.db.set_single_value("Cit Check-In Settings", "security_codes", 1)
+		self.assertNotIn("code_warning", station_check_in(self.event, [self.loner]))
+
+		later = self.make_class("_Test Kiosk Later Class")
+		self.check_in({self.child: self.event})
+		self.assertIn("kiosk", station_check_in(later, [self.sibling])["code_warning"])
+
+	def test_a_restricted_child_with_no_family_is_an_unknown_number(self):
+		frappe.db.set_value("Cit Phone Number", {"parent": self.parent}, "parent", self.loner)
+		self.assertIn(self.loner, self.members(self.find()))
+
+		make_restriction(self.loner, None, restricted_name="_Test Stranger")
+		self.assertEqual(self.find()["households"], [])
+
+	def test_a_restricted_childs_household_is_an_unknown_number(self):
+		unknown = self.find("555 010 0000")
+		restriction = make_restriction(self.child, None, restricted_name="_Test Stranger")
+
+		self.assertEqual(self.find(), unknown)
+		for person in (self.child, self.sibling, self.parent):
+			self.assertRaises(frappe.PermissionError, self.check_in, {person: self.event})
+
+		restriction.db_set("valid_until", "2001-01-01")
+		self.assertIn(self.child, self.members(self.find()))
+
+	def test_a_restricted_child_whom_the_kiosk_may_not_show_hides_the_household_too(self):
+		make_restriction(self.child, None, restricted_name="_Test Stranger")
+		set_private_people(True)
+		self.addCleanup(set_private_people, False)
+		frappe.db.set_value("Cit Person", self.child, "church", self.branch_b)
+
+		self.assertEqual(self.find()["households"], [])
+
+	def test_another_household_with_the_same_number_is_still_found(self):
+		make_restriction(self.child, None, restricted_name="_Test Stranger")
+		neighbor = make_person(
+			"Ned",
+			"_Test Neighbor",
+			church=self.branch_a,
+			phones=[
+				{
+					"phone_number": PHONE,
+					"is_primary": 1,
+					"shared_from_type": "Cit Person",
+					"shared_from": self.parent,
+				}
+			],
+		).name
+
+		self.assertEqual(self.members(self.find()), {neighbor: [self.event]})
 
 	def test_a_kiosk_without_exactly_one_church_is_refused(self):
 		self.addCleanup(frappe.clear_cache, user=self.kiosk)

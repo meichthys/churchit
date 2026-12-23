@@ -10,7 +10,10 @@ child's inbox or phone, so the child's messages go to the household Adults whom 
 import frappe
 
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import EMAIL, SMS
-from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import get_restrictions
+from churchit.cit_people.doctype.cit_pickup_restriction.cit_pickup_restriction import (
+	get_people_named,
+	get_restrictions,
+)
 from churchit.cit_people.household import ADULT, get_ages, members
 from churchit.contacts import (
 	EMAIL_DOCTYPE,
@@ -29,18 +32,8 @@ def get_restricted_people(children: list[str]) -> set[str]:
 	restrictions = get_restrictions(children)
 	restricted = {row.restricted_person for row in restrictions if row.restricted_person}
 	for row in restrictions:
-		family = not row.restricted_person and frappe.db.get_value("Cit Person", row.child, "family")
-		if family:
-			name = row.restricted_name.strip()
-			# church-scope: one household's own people, by name
-			restricted.update(
-				frappe.get_all(
-					"Cit Person",
-					filters={"family": family},
-					or_filters={"full_name": name, "display_name": name},
-					pluck="name",
-				)
-			)
+		if not row.restricted_person:
+			restricted.update(person.name for person in get_people_named(row.child, row.restricted_name))
 	return restricted
 
 

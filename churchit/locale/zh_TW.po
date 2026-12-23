@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>在名牌上列印過敏資訊</b>：在姓名下方列印人員的「過敏」欄位內容。接送名牌絕不會顯示過敏資訊。"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>列印安全碼</b>：用於兒童事工。同一個家庭的每個人當天名牌上有相同的代碼，並會為接孩子的成人另外列印一張<b>接送</b>名牌，上面有他們的姓名和代碼。"
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>列印安全碼</b>：用於兒童事工。孩子和與他一起報到的所有人名牌上有相同的代碼，並會為接孩子的成人另外列印一張<b>接送</b>名牌，上面有他們的姓名和代碼。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- 如果 Frappe 頁面（例如電子郵件帳號）開啟時帶有您�
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- 如果刪除小組，該小組的經文仍會留在大家的清單上，但不再顯示小組。您無法手動設定經文的小組。"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- 如果家長沒有接送牌，但已報到清單顯示其孩子帶有接送碼，可能是別人幫孩子報到了。請先確認家長的身分。然後在「驗證接送」中輸入該接送碼，查看持有此碼的所有人以及所在的活動，對其中每一筆報到點選<b>復原</b>，再重新為孩子報到。孩子會拿到新的接送碼，舊的接送牌將找不到任何人。如果接送限制是在孩子報到之後才開始的，也請這樣處理。"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6810,6 +6814,10 @@ msgstr "訪客或志工報到所用的不同名牌。沒有列的類別會使用
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "聚會報名的折扣：優惠碼、早鳥日期或團體人數。每個報名只會取得適用的最大折扣。"
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "如果某個家庭沒有先前的接送牌，或發現有人顯示已報到但並非他們幫忙報到的，請洽詢接待處。當報到機台列印過該家庭的接送牌時，報到站會提醒志工。"
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "團隊用來練習詩歌的檔案或連結，例如和弦譜或錄音。"
@@ -6918,6 +6926,9 @@ msgstr "人員可以持有的背景查核、安全審查或培訓類型（犯罪
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "關於某人的一種備註，以及哪些角色可以閱讀和新增。"
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "報到機台今天列印過這個家庭的接送牌。如果他們沒有這張接送牌，請復原帶有此接送碼的所有報到，然後重新為他們報到。"
 
 msgid "A leader answered your request."
 msgstr "帶領人已回覆您的申請。"
@@ -8281,6 +8292,10 @@ msgstr "成人本來就可以接送，所以只能新增其他成人或家庭以
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "成人可以為其家庭中的其他成人預先報到"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "沒有帶孩子報到的成人不會拿到接送碼。Churchit 不知道其年齡和家庭角色的人會拿到接送碼。若要給必須有人來接的成人接送碼，請將此人在家庭中的<b>家庭角色</b>設為「孩子」。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11184,6 +11199,10 @@ msgstr "當某個人有相同的主要電子郵件而且沒有帳號時，Church
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit 也提供一些通知，在系統管理員開啟之前都是關閉的："
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit 只能阻擋<b>受限制的人</b>。當您輸入姓名，而孩子的家庭中恰好有一人使用該姓名時，Churchit 會在您儲存時連結此人。輸入的其他姓名只會提醒志工。同工角色或報到角色仍可讓此人開啟孩子的記錄，因此也要檢查他們的角色。"
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16258,6 +16277,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "若 Churchit 無法判斷，例如未滿 18 歲的姪子或沒有出生日期的會友，它會將角色留空：請手動設定。Churchit 絕不會變更別人設定的角色。若您在家庭已有主要聯絡人之後才連結配偶，請檢查配偶的角色：Churchit 可能設為其他成人，請手動改為成人。角色也會決定此人的人生階段。"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "如果因為他人同名而使 Churchit 連結了錯誤的人，請清除<b>受限制的人</b>，並輸入比姓名更多的內容，例如「John Smith，孩子的父親」。"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "當 EvangelizeIT 位於另一個網站時，<b>來自已連結網站</b>會顯示是哪個網站傳送了該卡片。請參閱「已連結網站」。"
 
@@ -16316,6 +16339,9 @@ msgstr "若沒有其他應用程式需要自行註冊，請在 <b>OAuth 設定</
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "當一個人有兩筆記錄時，請合併它們。開啟您不想保留的那筆記錄，點選<b>...</b>，再點選<b>合併到…</b>，選擇要保留的人員並點選<b>合併</b>。只有能刪除人員的使用者（例如教會管理員）可以合併。"
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "如果這裡有人已經報到，但不是您幫他報到的，請洽詢接待處。"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16565,6 +16591,10 @@ msgstr "當面"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "進行中"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "如果家庭中有孩子設有活躍的<a href=\"/desk/manual%3A-people\">接送限制</a>，每次報到都會產生新的接送碼，因此一張接送牌只能找到與它一起列印的人。"
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18618,6 +18648,9 @@ msgstr "更多關於我們"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "有多位人員使用此電子郵件。請為此列提供人員 ID。"
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "家庭中有不只一人名叫{0}。請選擇受限制的人。"
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21165,8 +21198,8 @@ msgstr "從 Free Use Bible API 選擇您教會閱讀的免費譯本。每個譯�
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "如果此人在通訊錄中，請直接選取。Churchit 無法阻擋手動輸入的姓名。"
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "如果此人在通訊錄中，請直接選取。只有當孩子的家庭中恰好有一人使用該姓名時，Churchit 才能阻擋手動輸入的姓名。"
 
 msgid "Picked Up"
 msgstr "已接走"
@@ -21730,8 +21763,8 @@ msgstr "列印測試名牌"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "在每張名牌上列印隨機的接送碼，並為每個家庭多列印一張接送名牌，列出姓名和接送碼。用來比對孩子與前來接送的成人。"
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "在名牌上列印隨機的接送碼（只有成人一起報到時除外），並為每個家庭多列印一張接送名牌，列出姓名和接送碼。接送碼用來比對孩子與前來接送的成人。"
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26439,6 +26472,10 @@ msgstr "人員在教會中可以擔任的職務種類。"
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "自助機台無法新增來訪者、為人員簽退或開啟任何記錄。孩子要透過報到站的驗證接送離開。QZ Tray 在自助機台頁面無法使用。"
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "如果孩子設有活躍的<a href=\"/desk/manual%3A-people\">接送限制</a>，自助報到機台不會查找該孩子的家庭，因為受限制的人可能知道其電話號碼。這個家庭請在報到站報到，或使用會友入口網站的通行證報到。"
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26501,10 +26538,6 @@ msgstr "螢幕上的歌詞，詩歌的每個段落一張投影片。按<i>簡報
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "螢幕上的歌詞。「從 ChordPro 製作投影片」會用編曲的歌詞取代它們。"
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "只有當您選取<b>受限制的人</b>時，會友入口網站才會執行限制，僅輸入姓名則不會。受限制的人如果具有同工角色或報到角色，仍可開啟孩子的記錄，因此也要檢查此人的角色。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26850,8 +26883,8 @@ msgstr "找不到這張照片的私人檔案。請刪除此記錄並重新上傳
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "列印在此人員名牌和家庭接送名牌上的接送碼。在報到設定中啟用「列印安全碼」時設定。"
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "列印在此人員名牌和家庭接送名牌上的接送碼。在報到設定中啟用「列印安全碼」時設定，但志工以及沒有帶孩子報到的成人除外。"
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29984,6 +30017,10 @@ msgstr "AI 開啟時，當觸發條件監看訪客或會友撰寫的記錄時，
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "只要某個孩子有任何一項限制處於活躍狀態，即使是僅輸入姓名的限制，Churchit 就不會傳送該孩子的詳細資料連結，先前傳送的連結也會失效。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "只要某個孩子有任何一項限制處於活躍狀態，<a href=\"/desk/manual%3A-ministries\">自助報到機台</a>就無法用電話號碼找到該家庭中的任何人。請告訴帶孩子來的家長使用報到站，或使用會友入口網站的通行證。"
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "關閉時，刊登敏感宣教士的週報會拒絕儲存，而不是默默地把該區塊拿掉。"
@@ -30386,8 +30423,8 @@ msgstr "邀請您於 {2} 在 {1} 擔任 {0}。"
 msgid "You are checked in. Take your name tags."
 msgstr "您已經報到了。請領取您的名牌。"
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "您已經報到了。請領取您的名牌。請保留您今天稍早拿到的接送牌：它仍然有效。"
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "您已經報到了。請領取您的名牌。您家中已有人拿到今天的接送牌。如果您沒有這張接送牌，請洽詢接待處。"
 
 msgid "You are here"
 msgstr "您在這裡"
@@ -31684,6 +31721,9 @@ msgstr "{0} 已額滿。"
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} 已額滿。請提高人數上限，或拒絕這個申請。"
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0}在孩子的家庭中，因此 Churchit 已將此人設為受限制的人。"
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

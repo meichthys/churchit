@@ -2880,7 +2880,10 @@ order. `add_check_ins` takes the code lock on every call, then finds the people'
 locking read. MariaDB runs REPEATABLE READ, so a plain read after a lock answers from the request's older
 snapshot: a read that decides a write after a lock is a locking read, and Event Check-In has an
 index on `event` so that read locks one Event's rows. `get_security_code` gives a household
-one code a day, unique on the site. A Volunteer check-in gets no code, does not count in a room, and
+one code a day, unique on the site, but a new one for every check-in call while the household has a restricted
+child (`has_restricted_child`), because the restricted person may hold an earlier pickup tag. People who are
+all known adults (`household.get_known_adults`) get no code, so nobody can take the household's code by
+checking in an adult first. The station warns when a kiosk gave the code out (`kiosk.get_kiosk_code_warning`). A Volunteer check-in gets no code, does not count in a room, and
 starts no First Check-In card. Neither does a check-in saved under `frappe.flags.in_import`, which is history.
 
 `check_in_limits` owns who may check in. `get_bound_problem(event, person)` measures the
@@ -2923,7 +2926,9 @@ Check-In create right. `group_by_family` sends allergies and grade to every stat
 permlevel 1; do not send those rows to the kiosk as they are. The self check-in kiosk
 (`cit_ministries/kiosk.py`, `/check-in-kiosk`) applies the station's rule to the kiosk's one
 church, checks in only the (person, Event) pairs that its phone lookup offered, and never prints
-a security code that an earlier check-in holds. A pre check-in code
+a security code that an earlier check-in holds. Its phone lookup answers for a household with a restricted child
+as for an unknown number, siblings included. Only a linked `restricted_person` blocks
+anyone, so `CitPickupRestriction.link_typed_name` links a typed name that one person of the household has. A pre check-in code
 (`cit_ministries/pre_check_in.py`) is `get_signed_params` of the Event, the people and an
 expiry, made by the member app's Check-in (`portal.household`) for people the member may write and an
 open self check-in Event of their church. `read_payload` accepts only the keys `f`, `p`, `u` in that order, because other signed

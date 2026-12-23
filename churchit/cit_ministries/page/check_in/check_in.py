@@ -380,10 +380,14 @@ def check_in(event: str, persons: str | list[str], print_tags: bool = False, kin
 
 	A Network Printer station prints the tags from the server.
 	"""
+	from churchit.cit_ministries.kiosk import get_kiosk_code_warning  # it imports this module
+
 	names = check_in_persons(event, persons, kind)
 	result = {"check_ins": names}
 	if warning := get_capacity_warning(event):
 		result["capacity_warning"] = warning
+	if warning := get_kiosk_code_warning(names):
+		result["code_warning"] = warning
 	if cint(print_tags):
 		# A network printer can take seconds, so the check-in locks must not wait for it.
 		frappe.db.commit()  # nosemgrep: frappe-manual-commit

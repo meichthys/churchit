@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>Imprimă alergiile pe ecusoane</b>: imprimă alergiile unei persoane, din câmpul Alergii al persoanei, sub numele ei. Ecusoanele de preluare nu arată niciodată alergiile."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>Imprimă coduri de securitate</b>: pentru lucrarea cu copiii. Toți membrii unei gospodării primesc același cod pe ecuson pentru acea zi, iar un ecuson suplimentar de <b>Preluare</b>, cu numele lor și codul, se imprimă pentru adultul care îi preia."
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>Imprimă coduri de securitate</b>: pentru lucrarea cu copiii. Un copil și toți cei care au făcut check-in împreună cu el primesc același cod pe ecusoane, iar un ecuson suplimentar de <b>Preluare</b>, cu numele lor și codul, se imprimă pentru adultul care îi preia."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- Dacă o pagină Frappe, precum Cont de e-mail, se deschide cu un dock 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- Dacă un grup este șters, pasajele lui rămân în listele persoanelor, dar nu mai arată un grup. Nu puteți seta manual grupul unui pasaj."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- Dacă un părinte nu are ecusonul de preluare, dar lista Check-in efectuat îi arată copiii cu un cod, este posibil ca altcineva să le fi făcut check-in. Mai întâi asigurați-vă cine este părintele. Apoi tastați codul în Verifică preluarea pentru a vedea toate persoanele care îl au și la ce eveniment, faceți clic pe <b>Anulează acțiunea</b> la fiecare dintre aceste check-in-uri și faceți din nou check-in copiilor. Ei primesc un cod nou, iar ecusonul vechi nu mai găsește pe nimeni. Faceți la fel când o Restricție de preluare începe după ce copilul a făcut check-in."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "Un ecuson diferit pentru check-in-urile de Oaspete sau de Voluntar. Un f
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "O reducere la înscrierile unei întâlniri: un cod, o dată de înscriere timpurie sau o dimensiune de grup. O înscriere primește doar cea mai mare reducere care se aplică."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "O familie care nu are ecusonul de preluare anterior sau care vede cu check-in o persoană căreia nu ea i l-a făcut întreabă la biroul de primire. Stația de check-in îl avertizează pe voluntar când un chioșc a imprimat ecusonul de preluare al familiei."
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "Un fișier sau un link pe care o echipă îl folosește pentru a repeta o cântare, de exemplu o foaie de acorduri sau o înregistrare."
@@ -6916,6 +6924,9 @@ msgstr "Un fel de verificare de antecedente, aviz sau instruire pe care o poate 
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "Un fel de notă despre o persoană și ce roluri o pot citi și adăuga."
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "Un chioșc a imprimat azi ecusonul de preluare al acestei familii. Dacă nu îl au, anulați fiecare check-in cu acest cod și faceți din nou check-in acestor persoane."
 
 msgid "A leader answered your request."
 msgstr "Un lider a răspuns cererii dumneavoastră."
@@ -8279,6 +8290,10 @@ msgstr "Adulții preiau deja copiii, deci pot fi adăugați doar un Alt adult sa
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "Adulții pot face check-in anticipat pentru alți adulți din gospodăria lor"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "Adulții care fac check-in fără un copil nu primesc niciun cod. O persoană a cărei vârstă și al cărei rol în gospodărie Churchit nu le cunoaște primește un cod. Pentru a da un cod unui adult pe care cineva trebuie să îl preia, setați <b>Rol în gospodărie</b> al acelei persoane, în Familie, la Copil."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "Churchit leagă singur o autentificare de o persoană la prima autentifi
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit include și notificări care sunt dezactivate până când un Administrator de sistem le activează:"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit poate bloca doar o <b>Persoană restricționată</b>. Când tastați un nume și exact o persoană din gospodăria copilului îl are, Churchit leagă acea persoană când salvați. Orice alt nume tastat doar îl avertizează pe voluntar. Un rol al personalului sau de check-in îi permite în continuare să deschidă fișa copilului, așa că verificați și rolurile acestei persoane."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "Dacă Churchit nu poate stabili, de exemplu pentru un nepot sub 18 ani sau un membru fără dată de naștere, lasă rolul gol: setați-l manual. Churchit nu schimbă niciodată un rol setat de cineva. Dacă legați un soț sau o soție după ce familia are un Contact principal, verificați rolul soțului sau soției: Churchit poate să fi setat Alt adult, deci setați Adult manual. Rolul setează și Etapa vieții persoanei."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "Dacă Churchit leagă persoana greșită, pentru că altcineva are același nume, goliți <b>Persoană restricționată</b> și tastați mai mult decât numele, de exemplu „John Smith, tatăl”."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "Dacă EvangelizeIT este pe alt site web, <b>De la site-ul conectat</b> arată care dintre ele a trimis fișa. Vedeți Site-uri conectate."
 
@@ -16314,6 +16337,9 @@ msgstr "Dacă nicio altă aplicație nu trebuie să se adauge singură, debifaț
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "Când o persoană are două înregistrări, îmbinați-le. Deschideți înregistrarea pe care nu doriți s-o păstrați, faceți clic pe <b>...</b>, apoi pe <b>Îmbină în...</b>, alegeți persoana de păstrat și faceți clic pe <b>Îmbină</b>. Doar utilizatorii care pot șterge persoane, de exemplu un Administrator al bisericii, pot îmbina."
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "Dacă cineva din această listă are deja check-in și nu dumneavoastră l-ați făcut, întrebați la biroul de primire."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "În persoană"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "În desfășurare"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "Într-o gospodărie cu un copil care are o <a href=\"/desk/manual%3A-people\">Restricție de preluare</a> activă, fiecare check-in primește un cod nou, astfel încât un ecuson de preluare găsește doar persoanele cu care a fost imprimat."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "Mai multe despre noi"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "Mai multe persoane au acest e-mail. Dați rândului un ID de persoană."
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "Mai multe persoane din gospodărie se numesc {0}. Alegeți Persoana restricționată."
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "Alegeți traducerile gratuite pe care le citește biserica dumneavoastr�
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "Alegeți persoana dacă se află în agendă. Churchit nu poate bloca un nume tastat."
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "Alegeți persoana dacă se află în agendă. Churchit poate bloca un nume tastat doar când o singură persoană din gospodăria copilului îl are."
 
 msgid "Picked Up"
 msgstr "Preluat"
@@ -21728,8 +21761,8 @@ msgstr "Imprimă un ecuson de test"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "Imprimă un cod de preluare aleatoriu pe fiecare ecuson și un ecuson suplimentar de preluare pentru fiecare familie, cu numele și codul. Se folosește pentru a asocia copiii cu adultul care îi preia."
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "Imprimă un cod de preluare aleatoriu pe ecusoane, cu excepția cazului în care fac check-in împreună numai adulți, plus un ecuson suplimentar de preluare pentru fiecare familie, cu numele și codul. Codurile se folosesc pentru a asocia copiii cu adultul care îi preia."
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "Felurile de funcții pe care le pot ocupa persoanele în biserică."
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "Chioșcul nu poate adăuga vizitatori, nu poate face check-out persoanelor și nu poate deschide nicio înregistrare. Copiii pleacă prin Verifică preluarea la Stația de check-in. QZ Tray nu funcționează pe pagina chioșcului."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "Chioșcul nu găsește gospodăria unui copil care are o <a href=\"/desk/manual%3A-people\">Restricție de preluare</a> activă, deoarece persoana restricționată ar putea ști numărul de telefon al gospodăriei. Această familie face check-in la Stația de check-in sau cu un permis din portalul membrilor."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "Versurile de pe ecran, câte un diapozitiv pentru fiecare parte a cânt�
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Versurile pe ecran. Creează diapozitive din ChordPro le înlocuiește cu versurile unui aranjament."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "Portalul membrilor aplică o restricție doar când alegeți o persoană în câmpul <b>Persoană restricționată</b>, nu și când tastați un nume. Un rol al personalului sau de check-in îi permite în continuare să deschidă fișa copilului, așa că verificați și rolurile acestei persoane."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "Fișierul privat al fotografiei lipsește. Ștergeți această înregist
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "Codul de preluare tipărit pe ecusonul acestei persoane și pe ecusonul de preluare al familiei. Se setează când Imprimă coduri de securitate este activat în Setări pentru check-in."
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "Codul de preluare tipărit pe ecusonul acestei persoane și pe ecusonul de preluare al familiei. Se setează când Imprimă coduri de securitate este activat în Setări pentru check-in, dar nu pentru voluntari și nici pentru adulții care fac check-in fără un copil."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "Cât timp IA este activată, Churchit vă avertizează, dar salvează to
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "Cât timp este activă orice restricție privind un copil, chiar și una în care s-a tastat doar un nume, Churchit nu trimite niciun link pentru datele copilului, iar linkurile trimise anterior nu mai funcționează."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "Cât timp este activă orice restricție privind un copil, <a href=\"/desk/manual%3A-ministries\">chioșcul de check-in individual</a> nu găsește pe nimeni din gospodărie după numărul de telefon. Spuneți părintelui care aduce copilul să folosească Stația de check-in sau un permis din portalul membrilor."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Cât timp este dezactivată, un buletin care prezintă un misionar marcat ca sensibil refuză să se salveze, în loc să elimine secțiunea fără să spună nimic."
@@ -30384,8 +30421,8 @@ msgstr "Vi se cere să slujiți ca {0} la {1} pe {2}."
 msgid "You are checked in. Take your name tags."
 msgstr "Ați făcut check-in. Luați-vă ecusoanele."
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "Ați făcut check-in. Luați-vă ecusoanele. Păstrați ecusonul de preluare primit mai devreme astăzi: este încă valabil."
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "Ați făcut check-in. Luați-vă ecusoanele. Cineva din gospodăria dumneavoastră a primit deja ecusonul de preluare de azi. Dacă nu îl aveți, întrebați la biroul de primire."
 
 msgid "You are here"
 msgstr "Sunteți aici"
@@ -31682,6 +31719,9 @@ msgstr "{0} este plin."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} este plin. Măriți capacitatea sau respingeți cererea."
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0} face parte din gospodăria copilului, așa că Churchit a înregistrat această persoană ca Persoană restricționată."
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

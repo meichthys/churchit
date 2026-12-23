@@ -22,7 +22,10 @@ from churchit.church_scope import (
 	root_church,
 )
 from churchit.cit_ministries.check_in_limits import get_bound_problem, is_check_in_open
-from churchit.cit_ministries.doctype.cit_event_check_in.cit_event_check_in import add_check_ins
+from churchit.cit_ministries.doctype.cit_event_check_in.cit_event_check_in import (
+	add_check_ins,
+	has_restricted_child,
+)
 from churchit.cit_ministries.page.check_in.check_in import group_by_family
 from churchit.cit_people import household
 from churchit.cit_people.directory import is_public
@@ -154,6 +157,32 @@ def hide_earlier_codes(check_ins: list) -> bool:
 	return bool(earlier)
 
 
+def get_kiosk_code_warning(check_ins: list[str]) -> str | None:
+	"""A warning for the station when a kiosk already gave out the pickup code of *check_ins* today, or None.
+
+	Anyone who knows the household's phone number could have taken that pickup tag.
+	"""
+	# church-scope: codes are unique across the site for the day, and only whether a kiosk gave one is told
+	codes = frappe.get_all(
+		"Cit Event Check-In",
+		filters={"name": ("in", check_ins), "security_code": ("is", "set")},
+		pluck="security_code",
+	)
+	if not codes:
+		return None
+	owners = frappe.get_all(
+		"Cit Event Check-In",
+		filters={"security_code": ("in", codes), "creation": (">=", getdate())},
+		pluck="owner",
+	)
+	if not frappe.db.exists("Has Role", {"parenttype": "User", "parent": ("in", owners), "role": KIOSK_ROLE}):
+		return None
+	return _(
+		"A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this"
+		" code and check them in again."
+	)
+
+
 def add_household_check_ins(choices: dict[str, str]) -> tuple[list[str], list[str]]:
 	"""Check in each person of *choices* to their event: (every check-in, the new ones)."""
 	persons_by_event = {}
@@ -184,7 +213,7 @@ def get_households(phone: str, church: str) -> dict:
 
 	Only a whole number matches a Person's or a Family's phone. The people pass the station's rule:
 	any church's, unless the directory is private and no open Event is shared. A member who may
-	check in to nothing is left out.
+	check in to nothing is left out, and so is a household with a restricted child.
 	"""
 	events = get_open_events(church)
 	result = {
@@ -199,7 +228,12 @@ def get_households(phone: str, church: str) -> dict:
 
 	private = is_people_directory_private()
 	scope = church_filters(church) if private and not any(row.is_shared for row in events) else {}
-	groups = group_by_family(find_by_phone(digits, scope), scope)
+	# The restricted person may know the phone number, and siblings share a pickup code.
+	groups = [
+		group
+		for group in group_by_family(find_by_phone(digits, scope), scope)
+		if not has_restricted_child(get_whole_household(group))
+	]
 	own = get_own_people(groups, church) if private else None
 	checked_in = get_checked_in(groups, events)
 
@@ -225,6 +259,12 @@ def get_households(phone: str, church: str) -> dict:
 				{"family_name": get_household_title(group, members), "members": members}
 			)
 	return result
+
+
+def get_whole_household(group: dict) -> list[str]:
+	"""The people of *group* and the rest of their household, whom the kiosk may not show."""
+	people = [member.name for member in group["members"]]
+	return people + (household.members(group["family"]) if group["family"] else [])
 
 
 def get_household_title(group: dict, offered: list[dict]) -> str | None:

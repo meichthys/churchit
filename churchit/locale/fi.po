@@ -1029,8 +1029,8 @@ msgid "- <b>Print Allergies on Name Tags</b>: prints a person's allergies, from 
 msgstr "- <b>Tulosta allergiat nimitarroihin</b>: tulostaa henkilön allergiat Henkilö-tietueen Allergiat-kentästä nimen alle. Hakutarrat eivät koskaan näytä allergioita."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Print Security Codes</b>: for children's ministry. Everyone in one household gets the same code on their tag for the day, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
-msgstr "- <b>Tulosta turvakoodit</b>: lapsityötä varten. Kaikki yhden kotitalouden jäsenet saavat samana päivänä saman koodin tarraansa, ja lapset hakevalle aikuiselle tulostuu lisäksi <b>Haku</b>-tarra, jossa on heidän nimensä ja koodi."
+msgid "- <b>Print Security Codes</b>: for children's ministry. A child and everyone checked in with them get the same code on their tags, and an extra <b>Pickup</b> tag with their names and the code prints for the adult who collects them."
+msgstr "- <b>Tulosta turvakoodit</b>: lapsityötä varten. Lapsi ja kaikki hänen kanssaan kirjatut saavat saman koodin tarroihinsa, ja lapset hakevalle aikuiselle tulostuu lisäksi <b>Haku</b>-tarra, jossa on heidän nimensä ja koodi."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- <b>Print</b> (Ctrl+P) opens the <b>Collection Count Sheet</b>: the cash, check and other amounts for each fund, with the totals, and a list of the non-cash gifts."
@@ -1880,6 +1880,10 @@ msgstr "- Jos Frappe-sivu, kuten Sähköpostitili, avautuu Dockilla, jota et tun
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a group is deleted, its passages stay on people's lists but no longer show a group. You can't set a passage's group by hand."
 msgstr "- Jos ryhmä poistetaan, sen raamatunkohdat pysyvät ihmisten listoilla mutta eivät enää näytä ryhmää. Raamatunkohdan ryhmää ei voi asettaa käsin."
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "- If a parent has no pickup tag, but the Checked In list shows their children with a code, someone else may have checked them in. First make sure who the parent is. Then type the code in Verify Pickup to see everyone who has it and at which event, click <b>Undo</b> on each of those check-ins, and check the children in again. They get a new code, and the old tag finds nobody. Do the same when a Pickup Restriction starts after the child has checked in."
+msgstr "- Jos vanhemmalla ei ole hakutarraa, mutta Saapuminen kirjattu -luettelossa hänen lapsillaan on koodi, joku muu on voinut kirjata heidät. Varmista ensin, kuka vanhempi on. Kirjoita sitten koodi Tarkista haku -kohtaan nähdäksesi kaikki, joilla se on, ja missä tapahtumassa, napsauta <b>Kumoa</b> jokaisen näistä saapumiskirjauksista kohdalla ja kirjaa lapset uudelleen. He saavat uuden koodin, eikä vanha tarra löydä ketään. Toimi samoin, kun Hakukielto alkaa sen jälkeen, kun lapsi on jo kirjattu."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "- If a person already has the passage in that translation, Churchit skips them. Their own item won't show a group."
@@ -6808,6 +6812,10 @@ msgstr "Eri nimitarra Vieras- tai Vapaaehtoinen-saapumiskirjauksille. Laji, joll
 msgid "A discount on an event's sign-ups: a code, an early bird date or a group size. If several apply, a sign-up gets only the largest."
 msgstr "Alennus tilaisuuden ilmoittautumisista: koodi, ennakkoalennuksen päivä tai ryhmän koko. Ilmoittautuminen saa vain suurimman sovellettavan alennuksen."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
+msgstr "Perhe, jolla ei ole aiempaa hakutarraa tai joka näkee kirjattuna jonkun, jota se ei ole itse kirjannut, kysyy asiaa infopisteestä. Saapumiskirjauspiste varoittaa vapaaehtoista, kun pääte on tulostanut perheen hakutarran."
+
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
 msgstr "Tiedosto tai linkki, jonka avulla tiimi harjoittelee laulua, esim. sointukaavio tai äänite."
@@ -6916,6 +6924,9 @@ msgstr "Taustaselvityksen, hyväksynnän tai koulutuksen laji, joka Henkilöllä
 #. Description of a DocType
 msgid "A kind of note about a person, and which roles may read and add it."
 msgstr "Henkilöä koskevan muistiinpanon laji ja se, mitkä roolit saavat lukea ja lisätä sitä."
+
+msgid "A kiosk printed this family's pickup tag today. If they don't have it, undo every check-in with this code and check them in again."
+msgstr "Pääte on tänään tulostanut tämän perheen hakutarran. Jos heillä ei ole sitä, kumoa jokainen tätä koodia käyttävä saapumiskirjaus ja kirjaa heidät uudelleen."
 
 msgid "A leader answered your request."
 msgstr "Vetäjä vastasi pyyntöösi."
@@ -8279,6 +8290,10 @@ msgstr "Aikuiset hakevat jo, joten vain Muu aikuinen tai kotitalouden ulkopuolin
 #. Check-In Settings'
 msgid "Adults may pre check in other adults in their household"
 msgstr "Aikuiset voivat tehdä ennakkokirjauksen myös kotitalouden muille aikuisille"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "Adults who check in without a child get no code. Someone whose age and household role Churchit doesn't know gets one. To give a code to an adult whom someone must collect, set that person's <b>Household Role</b> on the Family to Child."
+msgstr "Aikuiset, jotka kirjaavat saapumisensa ilman lasta, eivät saa koodia. Henkilö, jonka ikää ja roolia kotitaloudessa Churchit ei tiedä, saa koodin. Jos haluat antaa koodin aikuiselle, jonka jonkun täytyy hakea, aseta hänen <b>Rooli kotitaloudessa</b> -kenttänsä arvoksi Perhe-tietueessa Lapsi."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "After a Church Manager or System Manager turns on AI, a System Manager ticks <b>Enable MCP</b> on the AI Agents tab of <b>System Settings</b>. Churchit never ticks it for you. If you want MCP for another app, such as ERPNext, you have to turn on AI first."
@@ -11182,6 +11197,10 @@ msgstr "Churchit myös yhdistää tunnuksen henkilöön itse ensimmäisessä sis
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit also ships notifications that are off until a System Manager turns them on:"
 msgstr "Churchit toimittaa mukana myös ilmoituksia, jotka ovat pois päältä, kunnes Järjestelmän ylläpitäjä ottaa ne käyttöön:"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Churchit can block only a <b>Restricted Person</b>. When you type a name and exactly one person in the child's household has it, Churchit links that person when you save. Any other typed name only warns the volunteer. A staff or check-in role still lets them open the child's record, so check their roles too."
+msgstr "Churchit voi estää vain <b>Rajoitetun henkilön</b>. Kun kirjoitat nimen ja täsmälleen yhdellä lapsen kotitalouden henkilöllä on se, Churchit linkittää kyseisen henkilön, kun tallennat. Muu kirjoitettu nimi vain varoittaa vapaaehtoista. Henkilökunnan tai saapumiskirjauksen rooli antaa hänen silti avata lapsen tietueen, joten tarkista myös hänen roolinsa."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit can create the expense for each support payment for you. Tick <b>Auto-create Expenses</b> (it appears once the Support Amount is filled in) and choose an <b>Expense Type</b>. Churchit then makes a draft Expense for each support period, charged to that expense type and its fund. A Church Finance user checks each draft and submits it (see the <a href=\"/desk/manual%3A-finances\">Finances manual</a>)."
@@ -16256,6 +16275,10 @@ msgid "If Churchit can't tell, for example for a nephew under 18 or a member wit
 msgstr "Jos Churchit ei pysty päättelemään, esimerkiksi alle 18-vuotiaalle veljenpojalle tai jäsenelle, jolla ei ole syntymäaikaa, se jättää roolin tyhjäksi: aseta se käsin. Churchit ei koskaan muuta roolia, jonka joku on asettanut. Jos yhdistät puolison sen jälkeen, kun perheellä on Ensisijainen yhteyshenkilö, tarkista puolison rooli: Churchit on voinut asettaa Muu aikuinen, joten aseta Aikuinen käsin. Rooli asettaa myös henkilön Elämänvaiheen."
 
 #. Paragraph text in the Manual: People Workspace
+msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
+msgstr "Jos Churchit linkittää väärän henkilön, koska jollakulla toisella on sama nimi, tyhjennä <b>Rajoitettu henkilö</b> ja kirjoita muutakin kuin nimi, esimerkiksi ”Matti Virtanen, isä”."
+
+#. Paragraph text in the Manual: People Workspace
 msgid "If EvangelizeIT is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
 msgstr "Jos EvangelizeIT on toisella sivustolla, <b>Lähettänyt yhdistetty sivusto</b> näyttää, mikä niistä lähetti kortin. Katso Yhdistetyt sivustot."
 
@@ -16314,6 +16337,9 @@ msgstr "Jos mikään toinen sovellus ei tarvitse lisätä itseään, poista vali
 #. Paragraph text in the Manual: People Workspace
 msgid "If one person has two records, merge them. Open the record you don't want to keep, click <b>...</b>, then <b>Merge Into...</b>, choose the person to keep and click <b>Merge</b>. Only users who can delete people, such as a Church Manager, can merge."
 msgstr "Kun yhdellä henkilöllä on kaksi tietuetta, yhdistä ne. Avaa tietue, jota et halua säilyttää, napsauta <b>...</b> ja sitten <b>Yhdistä kohteeseen...</b>, valitse säilytettävä henkilö ja napsauta <b>Yhdistä</b>. Vain käyttäjät, jotka voivat poistaa henkilöitä, kuten Seurakunnan ylläpitäjä, voivat yhdistää."
+
+msgid "If someone here is already checked in and you did not do it, ask at the welcome desk."
+msgstr "Jos joku täällä on jo kirjattu etkä tehnyt kirjausta itse, kysy infopisteestä."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If someone is missing from the User list, they don't have a portal login yet. On the member's list, each new passage shows <b>Assigned by</b> the manager, and the group. If the member has the list open, a message says \"A new passage is on your list\". No email is sent."
@@ -16563,6 +16589,10 @@ msgstr "Paikan päällä"
 #. Option for the 'Status' (Select) field in DocType 'Cit Contact Verification'
 msgid "In Progress"
 msgstr "Käynnissä"
+
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
+msgstr "Kotitaloudessa, jossa lapsella on aktiivinen <a href=\"/desk/manual%3A-people\">Hakukielto</a>, jokainen saapumiskirjaus saa uuden koodin, joten hakutarra löytää vain ne henkilöt, joiden kanssa se tulostettiin."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -18616,6 +18646,9 @@ msgstr "Lisää meistä"
 
 msgid "More than one person has this email. Give the row a Person ID."
 msgstr "Useammalla kuin yhdellä henkilöllä on tämä sähköposti. Anna riville Henkilötunnus."
+
+msgid "More than one person in the household is named {0}. Choose the Restricted Person."
+msgstr "Kotitaloudessa on useampi kuin yksi henkilö nimeltä {0}. Valitse Rajoitettu henkilö."
 
 #. Label of the max_times_per_month (Int) field in DocType 'Cit Ministry Team
 #. Position Person'
@@ -21163,8 +21196,8 @@ msgstr "Valitse Free Use Bible API:sta ilmaiset käännökset, joita seurakuntas
 
 #. Description of the 'Restricted Person' (Link) field in DocType 'Cit Pickup
 #. Restriction'
-msgid "Pick them if they're in the directory. Churchit can't block a typed name."
-msgstr "Valitse henkilö, jos hän on henkilöluettelossa. Churchit ei voi estää kirjoitettua nimeä."
+msgid "Pick them if they're in the directory. Churchit can block a typed name only when one person in the child's household has it."
+msgstr "Valitse henkilö, jos hän on henkilöluettelossa. Churchit voi estää kirjoitetun nimen vain, kun lapsen kotitaloudessa on yksi sen niminen henkilö."
 
 msgid "Picked Up"
 msgstr "Haettu"
@@ -21728,8 +21761,8 @@ msgstr "Tulosta testitarra"
 
 #. Description of the 'Print Security Codes' (Check) field in DocType 'Cit
 #. Check-In Settings'
-msgid "Print a random pickup code on every name tag, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
-msgstr "Tulosta satunnainen hakukoodi jokaiseen nimitarraan ja yksi ylimääräinen hakutarra perhettä kohden, jossa on nimet ja koodi. Käytetään täsmäyttämään lapset heidät hakevaan aikuiseen."
+msgid "Print a random pickup code on the name tags, except when only adults check in together, plus one extra pickup tag per family listing the names and code. The codes are used to match children with the adult collecting them."
+msgstr "Tulosta satunnainen hakukoodi nimitarroihin, paitsi kun vain aikuisia kirjataan yhdessä, sekä yksi ylimääräinen hakutarra perhettä kohden, jossa on nimet ja koodi. Koodeilla täsmäytetään lapset heidät hakevaan aikuiseen."
 
 #. Description of the 'Print Only Cards Not Returned' (Check) field in DocType
 #. 'Cit Contact Verification'
@@ -26437,6 +26470,10 @@ msgstr "Vastuutehtävien lajit, joita ihmiset voivat hoitaa seurakunnassa."
 msgid "The kiosk can't add visitors, check people out or open any record. Children leave through Verify Pickup at the Check-In Station. QZ Tray doesn't work on the kiosk page."
 msgstr "Itsepalvelupääte ei voi lisätä vierailijoita, kirjata ihmisiä ulos tai avata mitään tietuetta. Lapset lähtevät Tarkista haku -toiminnolla saapumiskirjauspisteessä. QZ Tray ei toimi päätesivulla."
 
+#. Paragraph text in the Manual: Ministries Workspace
+msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
+msgstr "Pääte ei löydä sellaisen lapsen kotitaloutta, jolla on aktiivinen <a href=\"/desk/manual%3A-people\">Hakukielto</a>, koska rajoitettu henkilö voi tietää sen puhelinnumeron. Tämä perhe kirjaa saapumisensa saapumiskirjauspisteessä tai jäsenportaalista saatavalla kortilla."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26499,10 +26536,6 @@ msgstr "Sanat näytöllä, yksi dia jokaista laulun osaa kohti. Napsauta <i>Esit
 #. Description of the 'Slides' (Table) field in DocType 'Cit Song'
 msgid "The lyrics on screen. Make Slides from ChordPro replaces them with an arrangement's lyrics."
 msgstr "Sanat ruudulla. Tee diat ChordProsta korvaa ne sovituksen sanoilla."
-
-#. Paragraph text in the Manual: People Workspace
-msgid "The member portal follows a restriction only when you pick the <b>Restricted Person</b>, not when you type a name. A staff or check-in role still lets them open the child's record, so check their roles too."
-msgstr "Jäsenportaali noudattaa rajoitusta vain, kun valitset henkilön kenttään <b>Rajoitettu henkilö</b>, ei silloin, kun kirjoitat nimen. Henkilökunnan tai saapumiskirjauksen rooli antaa hänen silti avata lapsen tietueen, joten tarkista myös hänen roolinsa."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The member portal is an app at <code>/portal</code> that members and staff open with their login, on a phone or a computer. It shows you only what belongs to you or what the church shares with you. Staff who have a Person record can open it from the menu at the top of the desk sidebar by choosing <b>Member Portal</b>. The People manual explains who gets a login, and how."
@@ -26848,8 +26881,8 @@ msgstr "Kuvan yksityinen tiedosto puuttuu. Poista tämä tietue ja lataa kuva uu
 
 #. Description of the 'Security Code' (Data) field in DocType 'Cit Event
 #. Check-In'
-msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings."
-msgstr "Hakukoodi, joka tulostetaan tämän henkilön nimitarraan ja perheen hakutarraan. Asetetaan, kun Tulosta turvakoodit on otettu käyttöön Saapumiskirjauksen asetuksissa."
+msgid "The pickup code printed on this person's name tag and the family's pickup tag. It's set when Print Security Codes is enabled in Check-In Settings, but not for volunteers, or for adults who check in without a child."
+msgstr "Hakukoodi, joka tulostetaan tämän henkilön nimitarraan ja perheen hakutarraan. Asetetaan, kun Tulosta turvakoodit on otettu käyttöön Saapumiskirjauksen asetuksissa, mutta ei vapaaehtoisille eikä aikuisille, jotka kirjaavat saapumisensa ilman lasta."
 
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The positions this event needs and how many people each needs. <i>Notes</i> is for the people in that position. <i>Actions, Fill Open Needs</i> asks free people from each position's list to fill the open places."
@@ -29982,6 +30015,10 @@ msgstr "Kun tekoäly on käytössä, Churchit varoittaa sinua mutta tallentaa k�
 msgid "While any restriction on a child is active, even one with a typed name, Churchit sends no details link for the child, and links sent earlier stop working."
 msgstr "Kun mikä tahansa lasta koskeva Hakukielto on aktiivinen, myös sellainen, johon on vain kirjoitettu nimi, Churchit ei lähetä lapsen tietolinkkiä, ja aiemmin lähetetyt linkit lakkaavat toimimasta."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "While any restriction on a child is active, the <a href=\"/desk/manual%3A-ministries\">self check-in kiosk</a> doesn't find anyone in the household by phone number. Tell the parent who brings the child to use the Check-In Station, or a pass from the member portal."
+msgstr "Kun jokin lasta koskeva rajoitus on aktiivinen, <a href=\"/desk/manual%3A-ministries\">omatoiminen saapumiskirjauspääte</a> ei löydä ketään kotitaloudesta puhelinnumerolla. Pyydä lasta tuovaa vanhempaa käyttämään saapumiskirjauspistettä tai jäsenportaalista saatavaa korttia."
+
 #. Description of a step in the Form Tour 'Bulletin Settings'
 msgid "While it is off, a bulletin that features a missionary marked sensitive refuses to save, rather than quietly dropping the section."
 msgstr "Kun tämä on pois käytöstä, tiedote, jossa esitellään arkaluonteiseksi merkitty lähetystyöntekijä, ei tallennu. Osiota ei siis jätetä pois huomaamatta."
@@ -30384,8 +30421,8 @@ msgstr "Pyyntö palvella tehtävässä {0}: {1}, {2}."
 msgid "You are checked in. Take your name tags."
 msgstr "Saapuminen kirjattu. Ota nimitarrasi."
 
-msgid "You are checked in. Take your name tags. Keep the pickup tag you got earlier today: it still applies."
-msgstr "Saapuminen kirjattu. Ota nimitarrasi. Pidä aiemmin tänään saamasi hakutarra: se on edelleen voimassa."
+msgid "You are checked in. Take your name tags. Someone in your household already got today's pickup tag. If you don't have it, ask at the welcome desk."
+msgstr "Saapuminen kirjattu. Ota nimitarrasi. Joku kotitaloudestasi on jo saanut tämän päivän hakutarran. Jos sinulla ei ole sitä, kysy infopisteestä."
 
 msgid "You are here"
 msgstr "Olet täällä"
@@ -31682,6 +31719,9 @@ msgstr "{0} on täynnä."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} on täynnä. Nosta sen paikkamäärää tai epää pyyntö."
+
+msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
+msgstr "{0} kuuluu lapsen kotitalouteen, joten Churchit asetti hänet Rajoitetuksi henkilöksi."
 
 #, python-brace-format
 msgid "{0} is in the household {1}. Remove them there first, or open their Person record and change Family."

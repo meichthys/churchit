@@ -20,12 +20,14 @@ from churchit.cit_ministries.doctype.cit_event_check_in.cit_event_check_in impor
 )
 from churchit.cit_ministries.page.check_in.check_in import add_visitor
 from churchit.cit_ministries.page.check_in.check_in import check_in as station_check_in
-from churchit.cit_people.test_household import make_household
+from churchit.cit_people.test_household import born, make_household, set_adult_age
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
 	make_event,
 	make_person,
+	make_primary_contact,
+	make_restriction,
 	make_two_churches,
 )
 
@@ -150,6 +152,65 @@ class TestEventCheckIn(FrappeTestCase):
 	def test_a_call_with_no_kind_stores_a_regular_check_in(self):
 		(name,) = check_in_persons(self.event.name, [self.person.name])
 		self.assertEqual(frappe.db.get_value(CHECK_IN, name, "check_in_kind"), "Regular")
+
+	def codes_of(self, *batches):
+		"""The one code of each batch of people, checked in to an event of its own."""
+		return [
+			self.get_code(add_check_ins(make_event(f"_Test Codes {number}").name, list(batch)))
+			for number, batch in enumerate(batches)
+		]
+
+	def test_adults_alone_get_no_code_and_the_children_after_them_get_a_new_one(self):
+		self.use_security_codes()
+		set_adult_age(18)
+		_family, father, mother, son, grandmother = make_household("_Test Adults Alone", "Aloneton")
+
+		alone, others, with_child = self.codes_of([father], [mother, grandmother], [mother, son])
+
+		self.assertEqual((alone, others), (None, None))
+		self.assertRegex(with_child, r"^[A-Z2-9]{4}$")
+
+	def test_everyone_not_known_to_be_an_adult_gets_a_code(self):
+		self.use_security_codes()
+		set_adult_age(18)
+		family = make_household("_Test Unknown Adults", "Unsureton")[0]
+		dependent = make_person("Dan", "Unsureton", family=family, life_events=[born(30)]).name
+		row = {"parent": family, "member": dependent}
+		frappe.db.set_value("Cit Family Members", row, "household_role", "Child")
+		frappe.get_doc("Cit Person", dependent).save(ignore_permissions=True)
+		teenager = make_person("Tess", "Unsureton", life_events=[born(15)]).name
+		self.assertNotIn(None, self.codes_of([self.person.name], [dependent], [teenager]))
+
+		alone = frappe.get_doc({"doctype": "Cit Family", "family_name": "_Test Child Alone"})
+		alone.insert(ignore_permissions=True)
+		contact = make_primary_contact(make_person("Anna", "Alone", family=alone.name, life_events=[born(9)]))
+		self.assertEqual(frappe.db.get_value("Cit Person", contact.name, "life_stage"), "Adult")
+		self.assertNotIn(None, self.codes_of([contact.name]))
+
+	def test_a_household_with_a_restricted_child_never_gets_a_code_twice(self):
+		self.use_security_codes()
+		family, father, mother, son, _grandmother = make_household("_Test Protected Codes", "Guardton")
+		daughter = make_person("Dot", "Guardton", family=family, life_events=[born(7)]).name
+		restriction = make_restriction(son, father)
+
+		with_father, with_mother = self.codes_of([father, daughter], [mother, son])
+		self.assertNotEqual(with_father, with_mother)
+
+		(both,) = self.codes_of([son, daughter])
+		self.assertNotIn(both, (with_father, with_mother))
+
+		restriction.db_set("valid_until", "2001-01-01")
+		self.assertEqual(self.codes_of([daughter]), [with_father], "the household's first code again")
+
+	def test_undoing_a_households_check_ins_gives_it_a_new_code(self):
+		self.use_security_codes()
+		_family, _father, _mother, son, _grandmother = make_household("_Test Undone Codes", "Undoneton")
+		(taken,) = add_check_ins(self.event.name, [son])
+		code = self.get_code([taken])
+
+		frappe.delete_doc(CHECK_IN, taken)
+
+		self.assertNotEqual(self.get_code(add_check_ins(self.event.name, [son])), code)
 
 	def test_a_volunteer_check_in_gets_no_security_code(self):
 		self.use_security_codes()
