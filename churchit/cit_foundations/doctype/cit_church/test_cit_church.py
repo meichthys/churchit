@@ -7,9 +7,10 @@ from pathlib import Path
 import frappe
 from frappe.desk.treeview import make_tree_args
 from frappe.exceptions import ValidationError
+from frappe.model.rename_doc import update_document_title
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils.jinja import render_template
-from frappe.utils.nestedset import NestedSetMultipleRootsError
+from frappe.utils.nestedset import NestedSetInvalidMergeError, NestedSetMultipleRootsError
 
 from churchit.church_scope import allowed_churches
 from churchit.cit_foundations.church_access import set_user_church, user_church_permissions
@@ -148,6 +149,49 @@ class TestMultiChurch(FrappeTestCase):
 			frappe.delete_doc("Cit Church", self.root, ignore_permissions=True)
 		frappe.delete_doc("Cit Church", branch, ignore_permissions=True)
 		self.assertFalse(frappe.db.exists("Cit Church", branch))
+
+	def test_a_church_keeps_its_number_and_changes_its_name(self):
+		"""Other apps hold the number. Frappe's Rename dialog sends the title and the ID together."""
+		branch = self.insert_branch("_Test Keeps Number", "TKN", self.root).name
+
+		with self.assertRaisesRegex(ValidationError, "A Church keeps its ID"):
+			frappe.rename_doc("Cit Church", branch, "_Test New ID", force=True)
+
+		update_document_title(doctype="Cit Church", docname=branch, name=branch, title="_Test New Name")
+		self.assertEqual(frappe.db.get_value("Cit Church", branch, "church_name"), "_Test New Name")
+
+	def test_a_merge_moves_the_records_and_the_users_of_a_church(self):
+		kept = self.insert_branch("_Test Kept", "TKPT", self.root).name
+		gone = self.insert_branch("_Test Merged", "TMRG", self.root).name
+		fund = frappe.get_doc({"doctype": "Cit Fund", "fund": "_Test Merged Fund", "church": gone}).insert()
+		user = ensure_user("_test_merged_branch@example.com", "Merged")
+		set_user_church(user, gone)
+
+		frappe.rename_doc("Cit Church", gone, kept, merge=True, rebuild_search=False)
+
+		self.assertFalse(frappe.db.exists("Cit Church", gone))
+		self.assertEqual(frappe.db.get_value("Cit Fund", fund.name, "church"), kept)
+		self.assertEqual(allowed_churches(user), [kept])
+
+	def test_a_church_with_branches_merges_only_into_another_one(self):
+		group = self.insert_branch("_Test Group", "TGRP", self.root).name
+		frappe.db.set_value("Cit Church", group, "is_group", 1)
+		leaf = self.insert_branch("_Test Leaf", "TLEAF", self.root).name
+
+		with self.assertRaises(NestedSetInvalidMergeError):
+			frappe.rename_doc("Cit Church", group, leaf, merge=True, rebuild_search=False)
+
+	def test_the_number_of_a_church_that_went_never_comes_back(self):
+		"""Another app may still hold it. Frappe gives the last number of a DocType series to the next record."""
+		kept = self.insert_branch("_Test Stays", "TSTY", self.root).name
+		deleted = self.insert_branch("_Test Deleted", "TDEL", self.root).name
+		frappe.delete_doc("Cit Church", deleted, ignore_permissions=True)
+		merged = self.insert_branch("_Test Goes", "TGOE", self.root).name
+		frappe.rename_doc("Cit Church", merged, kept, merge=True, rebuild_search=False)
+		new = self.insert_branch("_Test New", "TNEW", self.root).name
+
+		numbers = [int(name.removeprefix("CHR-")) for name in (kept, deleted, merged, new)]
+		self.assertEqual(numbers, list(range(numbers[0], numbers[0] + 4)))
 
 	def test_inherited_value_walks_up_the_tree(self):
 		frappe.db.set_value("Cit Church", self.root, "tax_id", "12-3456789")

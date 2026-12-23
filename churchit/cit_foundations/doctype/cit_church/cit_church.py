@@ -3,6 +3,7 @@
 
 import frappe
 from frappe import _
+from frappe.model.naming import make_autoname
 from frappe.utils.nestedset import NestedSet, NestedSetMultipleRootsError, get_ancestors_of
 
 from churchit.church_scope import (
@@ -13,6 +14,7 @@ from churchit.church_scope import (
 	session_church,
 )
 from churchit.cit_foundations import church_access
+from churchit.cit_people.merge import refuse_all_but_a_merge
 from churchit.contacts import format_phone_number
 from churchit.utils import validate_https_url
 
@@ -27,6 +29,14 @@ class CitChurch(NestedSet):
 		from churchit.ai.opt_outs import get_staff_ai_state  # opt_outs reads modules that import this one
 
 		self.set_onload("ai_state", get_staff_ai_state(self.name))
+
+	def autoname(self):
+		"""CHR-01 and on. Another app can hold the number of a church that went, so it never comes back.
+
+		With this series as the Auto Name of the DocType, Frappe would give the last number to the next church
+		after a delete.
+		"""
+		self.name = make_autoname("CHR-.##", doc=self)
 
 	def before_insert(self):
 		# The tree view's Add Child names the parent after the doctype, not after nsm_parent_field.
@@ -86,6 +96,11 @@ class CitChurch(NestedSet):
 		frappe.msgprint(
 			steps, title=_("Next Steps for {0}").format(self.church_name), as_list=True, indicator="green"
 		)
+
+	def before_rename(self, old, new, merge=False):
+		"""A church's ID goes only by a merge into another church, because other apps hold it."""
+		refuse_all_but_a_merge(self, frappe.get_doc("Cit Church", new) if merge else None)
+		super().before_rename(old, new, merge)
 
 	def on_trash(self):
 		"""Move everyone scoped to this church up to its parent as the tree forgets it.

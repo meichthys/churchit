@@ -412,7 +412,8 @@ def get_facts(site, user: str) -> dict:
 
 
 def get_site_churches(site) -> list[str]:
-	return [row.church for row in site.churches]
+	"""The churches that the site serves, each one once: a merge of two churches leaves two rows for one."""
+	return list(dict.fromkeys(row.church for row in site.churches))
 
 
 @frappe.whitelist(allow_guest=True, methods=["GET"])

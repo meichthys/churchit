@@ -1727,6 +1727,11 @@ loses its color. `test_every_status_has_a_color` and
 - Set `allow_rename` to 0 on a record whose ID is printed or sent (Collection, Expense, Fund Transfer,
   Giving Statement, Pledge, Alms Request, Event, Event Sign-Up). Person and Family keep
   `allow_rename` 1 for Merge Into, and their form scripts set `frm.meta.allow_rename = 0` to hide Rename.
+  Church keeps it 1 for Frappe's own merge. All three refuse every other rename in `before_rename`
+  (`cit_people/merge.refuse_all_but_a_merge`).
+- An ID that another app holds, such as the ID of a church, never comes back. With a series in the
+  DocType, Frappe gives the last number to the next record after a delete. So name the record in the
+  controller's `autoname()` and leave Auto Name empty (`CitChurch.autoname`).
 - Set `track_changes` on documents that staff edit, and `ignore_version` on automatic saves, but not
   on Counseling Case or Person Note: a Version row keeps the old text of a changed or deleted note,
   and a counselor who deletes a note expects it gone. Never set `timeline_field`, which shows nothing in Frappe 16.54 (`test_doctypes_set_no_timeline_field`).

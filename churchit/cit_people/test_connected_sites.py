@@ -839,6 +839,15 @@ class TestConnect(ConnectedSitesTestCase):
 			[{"church": self.root, "title": title, "contact_line": "b " + "y" * 138}],
 		)
 
+	def test_a_church_that_took_another_one_in_is_named_once(self):
+		"""A merge points the row of the church that went at the church that stayed."""
+		site = make_connected_site(churches=(self.root, self.branch_a, self.branch_b))
+		frappe.rename_doc("Cit Church", self.branch_b, self.branch_a, merge=True, rebuild_search=False)
+
+		answer = self.get_message(self.call(site.name, "get_connection", method="GET"))
+
+		self.assertEqual([row["church"] for row in answer["churches"]], [self.root, self.branch_a])
+
 	def test_the_switch_off_refuses_connect(self):
 		site = self.register()
 		token = self.sign_in(site.site, self.member)["access_token"]
