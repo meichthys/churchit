@@ -323,9 +323,12 @@ def run_actions(card: str, run_on: str, step: str) -> None:
 	workflows waiting for it.
 
 	It runs as the user who saved the card, Guest after a connection card, so it writes with
-	ignore_permissions. An action with no step runs at every step.
+	ignore_permissions. An action with no step runs at every step. Nothing runs once the person took back the
+	connection card that started *card*, which can happen while this job waits.
 	"""
 	doc = frappe.get_doc(CARD, card)
+	if frappe.db.exists("Cit Connection Card", {"name": doc.source_name, "status": "Withdrawn"}):
+		return
 	for row in frappe.get_doc(WORKFLOW, doc.workflow).actions:
 		if row.run_on == run_on and not (run_on == STEP_REACHED and row.step and row.step != step):
 			run_action(doc, row, run_on, step)

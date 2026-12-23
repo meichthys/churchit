@@ -3064,7 +3064,8 @@ card opens, reaches a step or closes. The card's `after_insert` and `on_update` 
 action for that event or another workflow starts on it. `followup.close_quietly` closes a card with
 `flags.closed_quietly` and queues nothing: a merge closes the repeated cards with it, anonymizing
 closes the person's open cards with it, and emptying a Connection Card closes the open cards that it
-started, so no tag, group or new card is made for them. The job runs as the saver, Guest
+started, so no tag, group or new card is made for them. A job that was queued before the emptying does
+nothing either. The job runs as the saver, Guest
 after a connection card, and writes with `ignore_permissions`. Pass the event as `run_on`:
 `frappe.enqueue` keeps an `event` argument for itself. Each action is logged once in a Follow-up
 Action Run, inserted first under the unique key `<card>:<row>:<event>:<step hash>` (a short sha256

@@ -396,6 +396,15 @@ class TestWholeDatabase(CardPrivacyTestCase):
 
 		self.assertEqual((self.get_errors(), find(WHO + TEXT)), ([], {}))
 
+	def test_a_job_of_the_workflow_that_waits_does_nothing_any_more(self):
+		"""The welcome email and the next follow-up come from a job, and the person can take the request back first."""
+		_card, follow_up = self.receive_and_process()
+
+		people_provider.withdraw_contact(REFERENCE)
+		self.run_workflow(follow_up)
+
+		self.assertFalse(frappe.db.exists(ACTION_RUN, {"card": follow_up}))
+
 	def test_nothing_is_left_of_a_save_that_failed_in_the_office(self):
 		"""Frappe logs the form of the request, which holds the whole record as a text."""
 		card, follow_up = self.receive_and_process()
