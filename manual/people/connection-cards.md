@@ -64,7 +64,7 @@ When you're done, delete any photo you didn't use. Deleting a Connection Card de
 
 ## Cards from young people
 
-Churchit takes a Connection Card from someone of any age. If the person is under the **Adult Age** in **People Settings** (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first.
+Churchit takes a Connection Card from someone of any age. If the person is under the **Adult Age** in **People Settings** (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first.
 
 The notice comes from the **Under the Adult Age** box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too.
 

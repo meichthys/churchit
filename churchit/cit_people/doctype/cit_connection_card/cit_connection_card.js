@@ -15,10 +15,10 @@ function show_age_notice(frm) {
 	frm.set_intro(
 		frm.doc.under_adult_age
 			? __(
-					"This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them.",
+					"This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first.",
 				)
 			: "",
-		"orange",
+		"blue",
 	);
 }
 

@@ -3079,7 +3079,8 @@ form. The matcher links no card without one, so the card's follow-up reason asks
 
 No card is refused for age, and nobody has to give one: everyone counts as an adult until something says
 otherwise. `under_adult_age` puts a notice on the card's form and at the start of the follow-up card's
-reason (`describe_request`). The guest sets it with the web form's gray box ("Under 18?"),
+reason (`describe_request`). It recommends talking with a parent or guardian first and never requires
+it, so keep it blue. The guest sets it with the web form's gray box ("Under 18?"),
 `people_provider.receive_contact` when the other app says that `is_adult` is false, and `process` when the
 card's person has the Life Stage Child. The Adult Age in People Settings is the only number: other apps
 get it from `people_provider.get_adult_age` or `connected_sites.get_connection`, so write no age of your

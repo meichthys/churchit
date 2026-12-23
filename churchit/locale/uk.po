@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "Churchit починає з типів заходів, як-от недільне ранкове богослужіння, молитовна зустріч, Вечеря Господня, хрещення та зустріч групи. Ви можете додати більше в розділі <b>Типи заходів</b> папки «Налаштування»."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "Churchit приймає Картку знайомства від особи будь-якого віку. Якщо особа молодша за <b>Вік дорослого</b> в <b>Налаштуваннях людей</b> (спочатку 18), картка показує помаранчеве попередження, і її картка супроводу теж починається з нього, щоб той, хто виходить на зв’язок, спочатку поговорив із батьком, матір’ю чи опікуном."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "Churchit приймає Картку знайомства від особи будь-якого віку. Якщо особа молодша за <b>Вік дорослого</b> в <b>Налаштуваннях людей</b> (спочатку 18), картка показує примітку, і її картка супроводу теж починається з неї. Варто спочатку поговорити з батьком, матір’ю чи опікуном."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "Churchit вимкнув доступ ШІ (MCP) на цьому сайті"
@@ -26684,7 +26684,7 @@ msgstr "Нотатки неопублікованої проповіді та к
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "Попередження залежить від позначки <b>Молодше віку дорослого</b> на картці. Churchit ставить її, коли картку пов’язано з особою, у якої Етап життя «Дитина», і коли EvangelizeIT надсилає друга, який сказав, що він молодший. Коли ви вводите паперову картку від дитини чи підлітка, поставте позначку до збереження, щоб попередження було й у картці супроводу."
+msgstr "Примітка залежить від позначки <b>Молодше віку дорослого</b> на картці. Churchit ставить її, коли картку пов’язано з особою, у якої Етап життя «Дитина», і коли EvangelizeIT надсилає друга, який сказав, що він молодший. Коли ви вводите паперову картку від дитини чи підлітка, поставте позначку до збереження, щоб примітка була й у картці супроводу."
 
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -27696,12 +27696,12 @@ msgstr "Цій особі вже зроблено чек-аут, тож її ч�
 msgid "This person is also on row {0}."
 msgstr "Ця особа також у рядку {0}."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Ця особа молодша за Вік дорослого в Налаштуваннях людей. Поговоріть із батьком, матір’ю чи опікуном, перш ніж хтось зв’яжеться з нею."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Ця особа молодша за Вік дорослого в Налаштуваннях людей. Варто спочатку поговорити з батьком, матір’ю чи опікуном."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Ця особа молодша за вік дорослого ({0}). Поговоріть із батьком, матір’ю чи опікуном, перш ніж зв’язуватися з нею."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Ця особа молодша за вік дорослого ({0}). Варто спочатку поговорити з батьком, матір’ю чи опікуном."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"

@@ -15021,7 +15021,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
 msgstr ""
 
 #: churchit/ai/switch.py:171
@@ -37425,12 +37425,12 @@ msgid "This person is also on row {0}."
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.js:17
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.py:138
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_person/cit_person.js:426

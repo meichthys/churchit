@@ -11366,8 +11366,8 @@ msgid "Churchit starts with event types such as Sunday Morning Service, Prayer M
 msgstr "A Churchit olyan alkalomtípusokkal indul, mint a Vasárnap délelőtti istentisztelet, Imaóra, Úrvacsora, Keresztség és Csoportos összejövetel. Továbbiakat a Beállítás mappa <b>Alkalomtípusok</b> pontjában vehet fel."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows an orange notice, and its follow-up card starts with one too, so that whoever follows up talks with a parent or guardian first."
-msgstr "A Churchit bármilyen életkorú személytől elfogad Kapcsolatfelvételi kártyát. Ha a személy a <b>Személyek beállításaiban</b> megadott <b>Felnőtt kor</b> (kezdetben 18) alatt van, a kártya narancssárga figyelmeztetést jelenít meg, és az utánkövetési kártyája is figyelmeztetéssel kezdődik, hogy aki felveszi a kapcsolatot, először egy szülővel vagy gondviselővel beszéljen."
+msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
+msgstr "A Churchit bármilyen életkorú személytől elfogad Kapcsolatfelvételi kártyát. Ha a személy a <b>Személyek beállításaiban</b> megadott <b>Felnőtt kor</b> (kezdetben 18) alatt van, a kártya megjegyzést jelenít meg, és az utánkövetési kártyája is megjegyzéssel kezdődik. Érdemes először egy szülővel vagy gondviselővel beszélni."
 
 msgid "Churchit turned off AI access (MCP) on this site"
 msgstr "A Churchit kikapcsolta az MI-hozzáférést (MCP) ezen a webhelyen"
@@ -26684,7 +26684,7 @@ msgstr "A nem közzétett igehirdetés jegyzetei és minden Átirat gyülekezeti
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when EvangelizeIT sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "A figyelmeztetés a kártya <b>Felnőtt kor alatt</b> jelölőnégyzetéből jön. A Churchit akkor jelöli be, ha a kártya olyan személyhez kapcsolódik, akinek az Életszakasza Gyermek, és ha az EvangelizeIT olyan barátot küld, aki azt mondta, hogy fiatalabb. Ha egy fiatal papíralapú kártyáját írja be, mentés előtt jelölje be a négyzetet, hogy az utánkövetési kártya is megkapja a figyelmeztetést."
+msgstr "A megjegyzés a kártya <b>Felnőtt kor alatt</b> jelölőnégyzetéből jön. A Churchit akkor jelöli be, ha a kártya olyan személyhez kapcsolódik, akinek az Életszakasza Gyermek, és ha az EvangelizeIT olyan barátot küld, aki azt mondta, hogy fiatalabb. Ha egy fiatal papíralapú kártyáját írja be, mentés előtt jelölje be a négyzetet, hogy az utánkövetési kártya is megkapja a megjegyzést."
 
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -27696,12 +27696,12 @@ msgstr "Ezt a személyt már kiléptették, ezért a beléptetése nem vonható 
 msgid "This person is also on row {0}."
 msgstr "Ez a személy a(z) {0}. sorban is szerepel."
 
-msgid "This person is under the Adult Age in People Settings. Talk with a parent or guardian before anyone contacts them."
-msgstr "Ez a személy a Személyek beállításaiban megadott Felnőtt kor alatt van. Beszéljen egy szülővel vagy gondviselővel, mielőtt bárki felveszi vele a kapcsolatot."
+msgid "This person is under the Adult Age in People Settings. It's a good idea to talk with a parent or guardian first."
+msgstr "Ez a személy a Személyek beállításaiban megadott Felnőtt kor alatt van. Érdemes először egy szülővel vagy gondviselővel beszélni."
 
 #, python-brace-format
-msgid "This person is under the adult age of {0}. Talk with a parent or guardian before you contact them."
-msgstr "Ez a személy a felnőtt kor ({0} év) alatt van. Beszéljen egy szülővel vagy gondviselővel, mielőtt felveszi vele a kapcsolatot."
+msgid "This person is under the adult age of {0}. It's a good idea to talk with a parent or guardian first."
+msgstr "Ez a személy a felnőtt kor ({0} év) alatt van. Érdemes először egy szülővel vagy gondviselővel beszélni."
 
 #, python-brace-format
 msgid "This person may already be in the directory: {0}"
