@@ -1091,6 +1091,12 @@ a contract that another repository depends on: change one only with a new `INTER
 open on Frappe's Apps screen (`add_to_apps_screen`, through `portal.nav.get_other_apps`), never by
 name.
 
+The other app shows a guest only the churches whose `is_public` is true (`publish`). The provider's
+`get_contact_line` is for a public page too, so it answers for no other church, and never with the
+line of another one. `get_leader_churches` goes by the roles that read Connection Cards and the
+login's Church permissions. A card that Frappe shared with a login, as each assignment does, makes
+nobody a leader.
+
 An IBTools app on another website, such as EvangelizeIT on a hosted site, connects through
 `cit_people/connected_sites.py` (Manual: People, Connected Sites). The app's server registers with
 the guest call `ibt_people.register_site`. That makes a public OAuth Client with the scopes

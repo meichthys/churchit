@@ -402,20 +402,13 @@ def get_facts(site, user: str) -> dict:
 	"""What the app may know of a member: the church, when the site serves it, the age group, and the
 	site's churches whose replies the member may see as a leader."""
 	churches = get_site_churches(site)
-	church = people_provider.get_member_church(user)
+	own_church = people_provider.get_member_church(user)
+	leads = people_provider.get_leader_churches(user)
 	return {
-		"church": church if church in churches else None,
+		"church": own_church if own_church in churches else None,
 		"age_status": people_provider.get_age_status(user),
-		"leader_churches": get_reply_churches(user, churches),
+		"leader_churches": [church for church in churches if church in leads],
 	}
-
-
-def get_reply_churches(user: str, churches: list[str]) -> list[str]:
-	"""The churches of *churches* whose Connection Cards *user* may read."""
-	if not frappe.has_permission(CARD, "read", user=user):
-		return []
-	allowed = people_provider.get_leader_churches(user)
-	return [church for church in churches if allowed is None or church in allowed]
 
 
 def get_site_churches(site) -> list[str]:

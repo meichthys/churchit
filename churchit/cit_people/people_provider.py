@@ -342,16 +342,21 @@ def get_member_church(user: str) -> str | None:
 	return next((permission["doc"] for permission in permissions if permission["is_default"]), None)
 
 
-def get_leader_churches(user: str) -> list[str] | None:
-	"""The churches the user may see, as Churchit's church scoping reads them; None for every church."""
-	return allowed_churches(user)
+def get_leader_churches(user: str) -> list[str]:
+	"""The churches whose Connection Cards the user may see. [] for a login whose roles do not read them, also
+	when Frappe shared a card with it, as it does for an assignment."""
+	if not frappe.has_permission(CARD, "read", user=user, ignore_share_permissions=True):
+		return []
+	allowed = allowed_churches(user)
+	return [church["name"] for church in get_churches() if allowed is None or church["name"] in allowed]
 
 
 def get_churches() -> list[dict]:
-	"""Every church, the main church first, as [{"name", "title"}]. Churchit has no inactive church."""
+	"""Every church, the main church first, as [{"name", "title", "is_public"}]. Churchit has no inactive church."""
+	fields = ["name", "church_name", "publish"]
 	return [
-		{"name": church.name, "title": church.church_name}
-		for church in frappe.get_all("Cit Church", fields=["name", "church_name"], order_by="lft asc")
+		{"name": church.name, "title": church.church_name, "is_public": bool(church.publish)}
+		for church in frappe.get_all("Cit Church", fields=fields, order_by="lft asc")
 	]
 
 
@@ -364,10 +369,10 @@ def send_push(user: str, title: str, body: str, url: str) -> bool:
 
 
 def get_contact_line(church: str | None) -> str | None:
-	"""The name, phone and email of *church* if it is published, else of the main church; None with neither."""
+	"""The name, phone and email of *church*, else of the main church, for a public page. None for a church that
+	is not public, and for one with no phone and no email."""
+	church = church or root_church()
 	if not (church and frappe.db.get_value("Cit Church", church, "publish")):
-		church = root_church()
-	if not church:
 		return None
 	doc = frappe.get_cached_doc("Cit Church", church)
 	details = church_contact_details(doc)

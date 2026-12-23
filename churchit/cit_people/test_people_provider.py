@@ -597,18 +597,48 @@ class TestChurchLookups(PeopleProviderTestCase):
 		cls.leader = ensure_user("_test_provider_leader_a@example.com", "LeaderA", roles=("Church Manager",))
 		make_person("_Test Provider", "Leader A", church=cls.branch_a, user=cls.leader)
 
-	def test_every_church_is_listed_with_its_title_the_main_church_first(self):
-		churches = provider.get_churches()
+	def set_church(self, church: str, **values) -> None:
+		frappe.db.set_value("Cit Church", church, values)
+		frappe.clear_document_cache("Cit Church", church)
+		self.addCleanup(frappe.clear_document_cache, "Cit Church", church)
 
-		self.assertEqual(churches[0]["name"], self.root)
-		names = [church["name"] for church in churches]
-		self.assertTrue({self.root, self.branch_a, self.branch_b} <= set(names))
-		title = frappe.db.get_value("Cit Church", self.branch_a, "church_name")
-		self.assertIn({"name": self.branch_a, "title": title}, churches)
+	def get_church_names(self) -> list[str]:
+		return [church["name"] for church in provider.get_churches()]
 
-	def test_a_leader_sees_their_own_church_and_a_member_has_one(self):
+	def test_every_church_is_listed_the_main_church_first_and_says_whether_it_is_public(self):
+		self.set_church(self.branch_a, publish=1)
+		self.set_church(self.branch_b, publish=0)
+
+		churches = {church.pop("name"): church for church in provider.get_churches()}
+
+		self.assertEqual(next(iter(churches)), self.root)
+		for name, is_public in ((self.branch_a, True), (self.branch_b, False)):
+			title = frappe.db.get_value("Cit Church", name, "church_name")
+			self.assertEqual(churches[name], {"title": title, "is_public": is_public})
+			self.assertIsInstance(churches[name]["is_public"], bool)
+
+	def test_a_login_that_reads_the_cards_leads_the_churches_that_it_may_see(self):
+		staff = ensure_user("_test_provider_staff@example.com", "Staff", roles=("Church Staff",))
+		# A new login starts limited to the main church. This one sees every church.
+		frappe.db.delete("User Permission", {"user": staff})
+		frappe.clear_cache(user=staff)
+
 		self.assertEqual(provider.get_leader_churches(self.leader), [self.branch_a])
-		self.assertIsNone(provider.get_leader_churches("Administrator"))
+		for user in (staff, "Administrator"):
+			self.assertEqual(provider.get_leader_churches(user), self.get_church_names(), user)
+
+	def test_a_login_that_may_not_read_the_cards_leads_no_church(self):
+		"""Not with a church of its own, and not with one card that somebody assigned to it, which shares it."""
+		member = ensure_user("_test_provider_member@example.com", "Member")
+		set_user_church(member, self.branch_a)
+		card = self.receive(church=self.branch_a)
+		frappe.share.add_docshare(CARD, card.name, member, flags={"ignore_share_permission": True})
+
+		self.assertTrue(frappe.has_permission(CARD, "read", doc=card.name, user=member))
+		for user in (member, "Guest", "_test_provider_nobody@example.com"):
+			self.assertEqual(provider.get_leader_churches(user), [], user)
+
+	def test_a_member_has_the_church_of_their_person(self):
 		self.assertEqual(provider.get_member_church(self.leader), self.branch_a)
 		self.assertIsNone(provider.get_member_church("_test_provider_nobody@example.com"))
 
@@ -629,32 +659,34 @@ class TestChurchLookups(PeopleProviderTestCase):
 
 	def test_one_church_means_every_church(self):
 		force_single_church()
-		self.assertIsNone(provider.get_leader_churches(self.leader))
+		self.assertEqual(provider.get_leader_churches(self.leader), self.get_church_names())
 
-	def test_the_contact_line_is_the_published_churchs_else_the_main_churchs(self):
-		emails = {}
-		for index, (church, publish) in enumerate(((self.root, 0), (self.branch_a, 1), (self.branch_b, 0))):
-			emails[church] = f"_test_provider_church_{index}@example.com"
-			values = {"publish": publish, "phone": "+1 555 010 4493", "email": emails[church]}
-			frappe.db.set_value("Cit Church", church, values)
-			frappe.clear_document_cache("Cit Church", church)
-			self.addCleanup(frappe.clear_document_cache, "Cit Church", church)
+	def test_only_a_public_church_has_a_contact_line(self):
+		"""It goes on a public page. Without a church, it is the line of the main church."""
+		lines = {}
+		for index, (church, publish) in enumerate(((self.root, 1), (self.branch_a, 1), (self.branch_b, 0))):
+			email = f"_test_provider_church_{index}@example.com"
+			self.set_church(church, publish=publish, phone="+1 555 010 4493", email=email)
+			name = frappe.db.get_value("Cit Church", church, "church_name")
+			lines[church] = f"{name} · +1 555 010 4493 · {email}"
 
-		for church, expected in (
-			(self.branch_a, self.branch_a),
-			(self.branch_b, self.root),
-			(None, self.root),
+		for church, line in (
+			(self.root, lines[self.root]),
+			(None, lines[self.root]),
+			(self.branch_a, lines[self.branch_a]),
+			(self.branch_b, None),
+			("_test-no-such-church", None),
 		):
-			name = frappe.db.get_value("Cit Church", expected, "church_name")
-			self.assertEqual(
-				provider.get_contact_line(church), f"{name} · +1 555 010 4493 · {emails[expected]}"
-			)
+			self.assertEqual(provider.get_contact_line(church), line, church)
+
+		self.set_church(self.root, publish=0)
+		for church, line in ((self.root, None), (None, None), (self.branch_a, lines[self.branch_a])):
+			self.assertEqual(provider.get_contact_line(church), line, church)
 
 	def test_no_contact_line_without_a_phone_or_email(self):
-		frappe.db.set_value("Cit Church", self.root, {"phone": None, "email": None})
+		self.set_church(self.root, publish=1, phone=None, email=None)
 		frappe.db.set_single_value("Contact Us Settings", {"phone": None, "email_id": None})
-		for doctype, name in (("Cit Church", self.root), ("Contact Us Settings", "Contact Us Settings")):
-			frappe.clear_document_cache(doctype, name)
-			self.addCleanup(frappe.clear_document_cache, doctype, name)
+		frappe.clear_document_cache("Contact Us Settings", "Contact Us Settings")
+		self.addCleanup(frappe.clear_document_cache, "Contact Us Settings", "Contact Us Settings")
 
 		self.assertIsNone(provider.get_contact_line(None))

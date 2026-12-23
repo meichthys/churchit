@@ -1210,11 +1210,16 @@ class TestMembers(ConnectedSitesTestCase):
 		)
 		self.assertEqual(members[member]["leader_churches"], [])
 
-	def test_the_church_is_given_only_inside_the_app(self):
-		outside = ensure_user("_test_connected_outside@example.com", "ConnectedOutside")
+	def test_a_church_that_the_app_does_not_serve_is_not_given(self):
+		outside = ensure_user(
+			"_test_connected_outside@example.com", "ConnectedOutside", roles=("Church Manager",)
+		)
 		make_person("_Test Connected", "Outside", church=self.branch_b, user=outside)
+		self.assertEqual(people_provider.get_leader_churches(outside), [self.branch_b])
+
 		key = self.link(outside)
-		self.assertIsNone(self.get_members([key])[key]["church"])
+		facts = self.get_members([key])[key]
+		self.assertEqual((facts["church"], facts["leader_churches"]), (None, []))
 
 	def test_a_login_that_can_no_longer_connect_is_null(self):
 		disabled = ensure_user("_test_connected_disabled@example.com", "ConnectedDisabled")
