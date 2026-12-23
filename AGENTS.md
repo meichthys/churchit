@@ -1093,9 +1093,10 @@ a person who asked the church to contact them (a Connection Card that keeps the 
 and asks about its members, and `ibt_palette_style` names `cit_website.palette.get_palette_style`.
 Only server code calls the provider, so nothing in it is whitelisted. Other repositories depend on its
 names, arguments and answers. A change that an older app cannot follow gets a new function name beside
-the old one, and `cit_people/test_people_provider.py` keeps passing. The member app finds the other apps
-a member may open on Frappe's Apps screen (`add_to_apps_screen`, through `portal.nav.get_other_apps`),
-never by name.
+the old one. `cit_people/test_people_provider.py` runs the check file `tests/people_contract.py` on the
+provider. That file is a copy from `ibit`, so change it there and never here. The member app finds the
+other apps a member may open on Frappe's Apps screen (`add_to_apps_screen`, through
+`portal.nav.get_other_apps`), never by name.
 
 The other app, on this site or on another website, shows a guest only the churches whose `is_public` is
 true (`publish`). The provider's `get_contact_line` is for a public page too, so it answers for no other

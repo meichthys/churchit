@@ -5,7 +5,7 @@ import uuid
 from unittest.mock import call, patch
 
 import frappe
-from frappe.utils import add_days, add_to_date, add_years, convert_utc_to_system_timezone, get_datetime, today
+from frappe.utils import add_days, add_to_date, convert_utc_to_system_timezone, get_datetime
 
 from churchit.cit_communications.consent import allowed, latest_statuses
 from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import (
@@ -44,6 +44,7 @@ from churchit.tests.helpers import (
 	make_person,
 	make_two_churches,
 )
+from churchit.tests.people_contract import get_problems
 
 CARD = "Cit Connection Card"
 FOLLOW_UP_CARD = "Cit Follow-up Card"
@@ -138,13 +139,16 @@ class TestReceiveContact(PeopleProviderTestCase):
 		provider.receive_contact(contact)
 		self.assertEqual(processing_queued(), 2)
 
-	def test_a_contact_of_any_age_makes_a_card_that_says_who_is_known_to_be_younger(self):
+	def test_only_the_follow_up_of_someone_known_to_be_younger_names_a_parent_or_guardian(self):
 		"""Frappe keeps a Check as 1 or 0, so the other app may hand over the value that it stores."""
-		for is_adult, flag in ((True, 0), (1, 0), (False, 1), (0, 1), (None, 0)):
-			card = self.receive(is_adult=is_adult, email="_test_provider_age@example.com")
-			self.assertEqual(
-				(card.under_adult_age, card.email), (flag, "_test_provider_age@example.com"), is_adult
-			)
+		make_workflow("_Test Provider Ages", [{"trigger": CONNECTION_CARD}])
+		for is_adult, is_younger in ((True, False), (1, False), (False, True), (0, True), (None, False)):
+			email = f"_test_provider_age_{is_adult}@example.com"
+			card = self.process(self.receive(is_adult=is_adult, last_name=f"Said {is_adult}", email=email))
+			reason = frappe.db.get_value(FOLLOW_UP_CARD, {"source_name": card.name}, "reason")
+
+			self.assertEqual(card.under_adult_age, is_younger, is_adult)
+			self.assertEqual("parent or guardian" in reason, is_younger, is_adult)
 
 	def test_the_card_carries_the_contact(self):
 		card = self.receive(
@@ -290,13 +294,22 @@ class TestReceiveContact(PeopleProviderTestCase):
 		)
 
 
-class TestHooks(PeopleProviderTestCase):
-	def test_the_hooks_name_the_provider_and_the_palette(self):
-		"""Other apps find Churchit only through these hooks, so a wrong path would cut them off with no error."""
-		hooks = frappe.get_hooks(app_name="churchit")
+class TestContract(PeopleProviderTestCase):
+	"""Other apps find Churchit only through its hooks, so a wrong name there would cut them off with no error.
 
-		self.assertIs(frappe.get_module(hooks["ibt_people_provider"][-1]), provider)
-		self.assertIsInstance(frappe.get_attr(hooks["ibt_palette_style"][-1])(), str)
+	The check file is the same in each IBTools app. It knows no logins and processes no card, so the other tests of
+	this module, and those of test_privacy_cards, have what the contract asks about these.
+	"""
+
+	def test_the_module_that_the_hook_names_keeps_the_contract(self):
+		module = frappe.get_module(frappe.get_hooks("ibt_people_provider", app_name="churchit")[0])
+
+		self.assertIs(module, provider)
+		self.assertEqual(get_problems(module), [])
+
+	def test_the_palette_hook_names_a_function_that_gives_text(self):
+		function = frappe.get_attr(frappe.get_hooks("ibt_palette_style", app_name="churchit")[0])
+		self.assertIsInstance(function(), str)
 
 
 class TestContactStatus(PeopleProviderTestCase):
@@ -555,16 +568,19 @@ class TestMemberLookups(PeopleProviderTestCase):
 		return make_person("_Test Provider", "Member", user=user, life_events=life_events).name
 
 	def test_a_member_is_an_adult_from_the_birthday_that_people_settings_names(self):
-		for adult_age in (18, 21):
+		"""The same logins, also after the church changed the number."""
+		birth_dates = ("2005-06-15", "2005-06-16", "2008-06-15", "2008-06-16")
+		users = [f"_test_provider_born_{birth_date}@example.com" for birth_date in birth_dates]
+		for user, birth_date in zip(users, birth_dates, strict=True):
+			self.make_member(user, birth_date)
+
+		for adult_age, adults in ((18, 3), (21, 1), (18, 3)):
 			frappe.db.set_single_value("Cit People Settings", "adult_age", adult_age)
-			adult = f"_test_provider_adult_{adult_age}@example.com"
-			minor = f"_test_provider_minor_{adult_age}@example.com"
-			self.make_member(adult, add_years(today(), -adult_age))
-			self.make_member(minor, add_days(add_years(today(), -adult_age), 1))
+			with patch("churchit.cit_people.derived.nowdate", return_value="2026-06-15"):
+				statuses = [provider.get_age_status(user) for user in users]
 
 			self.assertEqual(provider.get_adult_age(), adult_age)
-			self.assertEqual(provider.get_age_status(adult), "adult")
-			self.assertEqual(provider.get_age_status(minor), "minor")
+			self.assertEqual(statuses, ["adult"] * adults + ["minor"] * (4 - adults), adult_age)
 
 	def test_without_a_birth_date_only_a_child_has_a_known_age(self):
 		"""Of a login without a Person, the church knows nothing."""
