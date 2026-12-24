@@ -17,7 +17,7 @@ from frappe.utils import flt, getdate
 
 from churchit.cit_payroll.lines import COST_KINDS, OWED_KINDS, clean_text
 
-LINE_FIELDS = ("item", "kind", "amount", "owed_to", "expense_type")
+LINE_FIELDS = ("item", "kind", "amount", "owed_to", "approved_on", "expense_type")
 
 
 def get_key(row) -> tuple[str, str, str]:

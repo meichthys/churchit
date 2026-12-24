@@ -66,6 +66,7 @@ from churchit.tests.payroll_helpers import (
 	INCOME_TAX,
 	WAGES,
 	get_slip,
+	make_answers,
 	make_employer,
 	make_run,
 	make_worker,
@@ -759,6 +760,7 @@ class TestChurchPermissions(FrappeTestCase):
 				"Cit Pay Run": run.name,
 				"Cit Pay Slip": get_slip(run, worker).name,
 				"Cit Payroll Due Item": frappe.db.get_value("Cit Payroll Due Item", {"pay_run": run.name}),
+				"Cit US Tax Answers": make_answers(worker, from_date="2026-12-01").name,
 			}
 
 		for doctype, name in records[self.branch_a].items():

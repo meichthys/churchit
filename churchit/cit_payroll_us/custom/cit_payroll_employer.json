@@ -1,0 +1,63 @@
+{
+  "custom_fields": [
+    {
+      "dt": "Cit Payroll Employer",
+      "fieldname": "us_section",
+      "fieldtype": "Section Break",
+      "insert_after": "share_expense_type",
+      "label": "United States",
+      "module": "Cit Payroll US",
+      "name": "Cit Payroll Employer-us_section",
+      "depends_on": "eval:doc.country === 'United States' && doc.calculation === 'Calculate'"
+    },
+    {
+      "dt": "Cit Payroll Employer",
+      "fieldname": "us_state",
+      "fieldtype": "Autocomplete",
+      "insert_after": "us_section",
+      "label": "State",
+      "module": "Cit Payroll US",
+      "name": "Cit Payroll Employer-us_state",
+      "options": "\nAlabama\nAlaska\nArizona\nArkansas\nCalifornia\nColorado\nConnecticut\nDelaware\nDistrict of Columbia\nFlorida\nGeorgia\nHawaii\nIdaho\nIllinois\nIndiana\nIowa\nKansas\nKentucky\nLouisiana\nMaine\nMaryland\nMassachusetts\nMichigan\nMinnesota\nMississippi\nMissouri\nMontana\nNebraska\nNevada\nNew Hampshire\nNew Jersey\nNew Mexico\nNew York\nNorth Carolina\nNorth Dakota\nOhio\nOklahoma\nOregon\nPennsylvania\nRhode Island\nSouth Carolina\nSouth Dakota\nTennessee\nTexas\nUtah\nVermont\nVirginia\nWashington\nWest Virginia\nWisconsin\nWyoming",
+      "mandatory_depends_on": "eval:doc.country === 'United States' && doc.calculation === 'Calculate'",
+      "description": "Where the workers do their work."
+    },
+    {
+      "dt": "Cit Payroll Employer",
+      "fieldname": "us_column_break",
+      "fieldtype": "Column Break",
+      "insert_after": "us_state",
+      "label": null,
+      "module": "Cit Payroll US",
+      "name": "Cit Payroll Employer-us_column_break"
+    },
+    {
+      "dt": "Cit Payroll Employer",
+      "fieldname": "us_pays_irs",
+      "fieldtype": "Select",
+      "insert_after": "us_column_break",
+      "label": "The Church Pays the IRS",
+      "module": "Cit Payroll US",
+      "name": "Cit Payroll Employer-us_pays_irs",
+      "options": "Each Month\nAnother Way",
+      "default": "Each Month",
+      "description": "Most small churches pay each month. Choose Another Way if the IRS told you to pay more often, or to file Form 944 once a year."
+    },
+    {
+      "dt": "Cit Payroll Employer",
+      "fieldname": "us_filed_941",
+      "fieldtype": "Check",
+      "insert_after": "us_pays_irs",
+      "label": "Filed Form 941 Before",
+      "module": "Cit Payroll US",
+      "name": "Cit Payroll Employer-us_filed_941",
+      "default": "0",
+      "description": "Tick it if the church has filed this quarterly form at any time."
+    }
+  ],
+  "custom_perms": [],
+  "doctype": "Cit Payroll Employer",
+  "links": [],
+  "property_setters": [],
+  "sync_on_migrate": 1
+}

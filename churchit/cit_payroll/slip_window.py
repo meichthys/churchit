@@ -27,8 +27,8 @@ from churchit.cit_payroll.roster import Roster
 from churchit.cit_payroll.run_view import EVERY_PAYDAY, SUMS, get_lines_from
 from churchit.cit_payroll.turns import get_suggested_payday
 
-# The window has no column for the expense type. It gives it back as it got it.
-WINDOW_LINE_FIELDS = ("item", "amount", "kind", "owed_to", "expense_type")
+# The window has no column for the last two. It gives them back as it got them.
+WINDOW_LINE_FIELDS = ("item", "amount", "kind", "owed_to", "approved_on", "expense_type")
 
 
 @frappe.whitelist(methods=["GET"])
@@ -203,6 +203,7 @@ def clean_lines(rows: list[dict], slip: Document, worker: Document) -> list[dict
 			kind=row.get("kind"),
 			amount=flt(row.get("amount")),
 			owed_to=clean_text(row.get("owed_to")),
+			approved_on=getdate(row["approved_on"]) if row.get("approved_on") else None,
 			is_typed=1,
 		)
 		if not line.item or line.kind not in KINDS or not line.amount:

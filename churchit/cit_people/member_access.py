@@ -40,7 +40,14 @@ PRIVATE_ATTACHMENTS = {
 		"Files of a discipline case are private. Upload the file again with Private ticked."
 	),
 	**dict.fromkeys(
-		("Cit Pay Run", "Cit Pay Slip", "Cit Payroll Due Item", "Cit Payroll Employer", "Cit Payroll Worker"),
+		(
+			"Cit Pay Run",
+			"Cit Pay Slip",
+			"Cit Payroll Due Item",
+			"Cit Payroll Employer",
+			"Cit Payroll Worker",
+			"Cit US Tax Answers",
+		),
 		N_("Files of payroll are private. Upload the file again with Private ticked."),
 	),
 }

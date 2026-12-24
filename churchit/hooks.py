@@ -486,6 +486,7 @@ permission_query_conditions = {
 	"Cit Payroll Due Item": "churchit.confidential.reader_query_conditions",
 	"Cit Payroll Employer": "churchit.confidential.reader_query_conditions",
 	"Cit Payroll Worker": "churchit.confidential.reader_query_conditions",
+	"Cit US Tax Answers": "churchit.confidential.reader_query_conditions",
 	"Comment": "churchit.annotations.annotation_query_conditions",
 	"Communication": "churchit.annotations.annotation_query_conditions",
 	"Dashboard Chart": "churchit.confidential.subject_query_conditions",

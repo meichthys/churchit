@@ -106,3 +106,23 @@ def get_balance(employer: Document) -> float:
 
 def as_line(line: tuple) -> dict:
 	return dict(zip(("item", "kind", "amount", "owed_to"), line, strict=False))
+
+
+def make_answers(worker: Document, from_date: str | None = None, **values) -> Document:
+	"""The US tax answers of *worker*, a married pastor who asked for the withholding of $850 more each payday."""
+	return frappe.get_doc(
+		{
+			"doctype": "Cit US Tax Answers",
+			"worker": worker.name,
+			"from_date": from_date or worker.start_date,
+			"kind": "Pastor or Other Minister",
+			"decided_by": "Elders' meeting",
+			"decided_on": "2024-12-14",
+			"withhold_federal_tax": 1,
+			"no_state_tax": 1,
+			"w4_signed_on": "2024-12-28",
+			"filing_status": "Married Filing Jointly or Qualifying Surviving Spouse",
+			"extra_withholding": 850,
+			**values,
+		}
+	).insert(ignore_permissions=True)

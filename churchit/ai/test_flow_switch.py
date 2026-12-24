@@ -60,6 +60,7 @@ NEVER_TO_AI = (
 	"Cit Payroll Due Item",
 	"Cit Payroll Employer",
 	"Cit Payroll Worker",
+	"Cit US Tax Answers",
 	"Cit Person Note",
 	"Cit Pickup Restriction",
 	"Cit Pledge",

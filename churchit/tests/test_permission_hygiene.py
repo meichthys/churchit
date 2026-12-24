@@ -53,7 +53,14 @@ ONE_SIDED_PERMISSION_HOOKS: dict[str, str] = {
 		"stays Flow's own rule"
 	),
 	**dict.fromkeys(
-		("Cit Pay Run", "Cit Pay Slip", "Cit Payroll Due Item", "Cit Payroll Employer", "Cit Payroll Worker"),
+		(
+			"Cit Pay Run",
+			"Cit Pay Slip",
+			"Cit Payroll Due Item",
+			"Cit Payroll Employer",
+			"Cit Payroll Worker",
+			"Cit US Tax Answers",
+		),
 		"limits only a list that is read as another user; the roles already decide who opens one",
 	),
 }
