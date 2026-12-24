@@ -109,12 +109,14 @@ function get_introduction(table, year) {
 
 function get_number_fields(table) {
 	const fields = [];
-	let group;
-	table.numbers.forEach((row, index) => {
+	let group, place;
+	table.numbers.forEach((row) => {
 		if (row.group !== group) {
 			fields.push({ fieldtype: "Section Break", label: row.group });
 			group = row.group;
-		} else if (index % 2) fields.push({ fieldtype: "Column Break" });
+			place = 0;
+		} else if (++place % 2 === 0)
+			fields.push({ fieldtype: "Column Break" });
 		fields.push({
 			fieldname: row.key,
 			fieldtype: "Float",

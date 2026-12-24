@@ -8,6 +8,7 @@ from frappe.utils import formatdate, getdate
 
 from churchit.church_scope import refuse_another_churches_parent
 from churchit.cit_payroll.lines import clean_text
+from churchit.cit_payroll.packs import get_pack
 from churchit.cit_payroll.posting import refuse_another_churches_funds
 from churchit.cit_payroll.regular_pay import get_checked_on, get_key, get_newest_rows, part_renamed_rows
 from churchit.cit_people.contact_cards import get_address_holder
@@ -98,3 +99,13 @@ def get_name_and_address(person: str) -> dict:
 	if not address:
 		del values["country"]  # the form already has the country of the church
 	return {"legal_name": " ".join(name for name in names if name), **values}
+
+
+@frappe.whitelist(methods=["GET"])
+def get_pay_items(employer: str, worker: str | None = None) -> dict[str, tuple[str, ...]]:
+	"""{pay item: its kinds} for the Regular Pay of a worker of *employer*. Empty when any name will do. Reads only."""
+	frappe.has_permission("Cit Payroll Employer", "read", employer, throw=True)
+	if worker:
+		worker = frappe.get_doc("Cit Payroll Worker", worker)
+		worker.check_permission("read")
+	return get_pack(employer).get_items(worker)

@@ -187,3 +187,13 @@
 .payroll-foot {
 	margin-top: 20px;
 }
+
+.payroll-slip h4 {
+	margin: 18px 0 8px;
+	font-size: var(--text-base);
+	font-weight: var(--weight-medium);
+}
+
+.payroll-slip ul {
+	padding-inline-start: 18px;
+}

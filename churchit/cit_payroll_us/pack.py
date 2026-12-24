@@ -99,7 +99,8 @@ class UnitedStates(RecordOnly):
 
 		typed = [line.as_dict() for line in slip.lines if line.is_typed]
 		regular = [] if slip.no_regular_pay else get_regular_lines(worker, getdate(slip.period_to))
-		if any(line["item"] == STATE_TAX for line in typed):
+		if self.is_other_pay(typed) or any(line["item"] == STATE_TAX for line in typed):
+			# The state's tax on the worker is for the usual pay only.
 			regular = [line for line in regular if line["item"] != STATE_TAX]
 		lines = [self.with_owed_to(line) for line in (*regular, *typed)]
 		for line in lines:
@@ -110,6 +111,10 @@ class UnitedStates(RecordOnly):
 			*self.get_income_tax_lines(lines, slip, worker),
 			*(line for line in lines if line["kind"] != PAY),
 		]
+
+	def is_other_pay(self, typed: list) -> bool:
+		"""True when one of the *typed* lines changes the pay that is taxed."""
+		return any(line.item in ITEMS and ITEMS[line.item].income_tax for line in typed)
 
 	def with_owed_to(self, line: dict) -> dict:
 		"""*line* with the one payee that its item has, so that one payment holds all of it."""
@@ -209,7 +214,7 @@ class UnitedStates(RecordOnly):
 		is_typed = any(line.item == STATE_TAX and line.is_typed for line in slip.lines)
 		if not is_typed and any(asked.is_needed for asked in self.get_asked_amounts(slip, worker)):
 			message = _("type the state tax, or tick No State Tax.")
-			if any(line.item == STATE_TAX for line in slip.lines):
+			if self.is_other_pay([line for line in slip.lines if line.is_typed]):
 				message = _("the pay is not the usual one. Type the state tax for this payday.")
 			problems.append(Problem(message))
 		return problems
@@ -281,12 +286,7 @@ class UnitedStates(RecordOnly):
 		answers, state = self.get_answers(slip, worker), self.employer.us_state
 		if answers.no_state_tax or state in STATES_WITHOUT_INCOME_TAX:
 			return []
-		has_amount = any(line.item == STATE_TAX and not line.is_typed for line in slip.lines)
-		is_other_pay = slip.no_regular_pay or any(
-			line.is_typed and flt(line.taxable_base) for line in slip.lines
-		)
-		is_typed = any(line.item == STATE_TAX and line.is_typed for line in slip.lines)
-		is_needed = bool(is_typed or is_other_pay or not has_amount)
+		is_needed = not any(line.item == STATE_TAX and not line.is_typed for line in slip.lines)
 		page = STATE_TAX_PAGES.get(state, "")
 		return [AskedAmount(STATE_TAX, state, is_needed, answers.state_tax_note or "", page)]
 

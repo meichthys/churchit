@@ -5,6 +5,7 @@ from unittest.mock import patch
 
 import frappe
 
+from churchit.cit_payroll.doctype.cit_payroll_worker.cit_payroll_worker import get_pay_items
 from churchit.cit_payroll.packs import CALCULATE
 from churchit.cit_payroll.roster import Roster
 from churchit.cit_payroll.run_view import get_run_view
@@ -192,6 +193,14 @@ class TestUnitedStates(PastorTest):
 		self.assertIn("Form 941", self.get_messages(self.get_view(), is_stop=False))
 		submit_run(frappe.get_doc("Cit Pay Run", {"employer": self.employer.name}))
 		self.assertNotIn("Form 941", self.get_messages(self.get_view("2027-02-26"), is_stop=False))
+
+	def test_the_worker_form_offers_the_items_of_the_country(self):
+		pastor = self.make_pastor()
+		items = get_pay_items(self.employer.name, pastor.name)
+		self.assertEqual(items["Housing Allowance"], ("Pay",))
+		self.assertNotIn("Social Security", items)
+		self.assertIn("Social Security", get_pay_items(self.employer.name))
+		self.assertEqual(get_pay_items(make_employer("_Test Typed Church").name), {})
 
 	def test_the_reasons_name_each_rule(self):
 		pastor = self.make_pastor()
