@@ -119,6 +119,8 @@ pilot -b church setup production</code><button class="btn cmd-copy" type="button
 
 <p>On a plain <code>bench</code> (without Pilot), the equivalent is <code>bench get-app https://github.com/meichthys/churchit --branch version-16</code>, <code>bench --site &lt;your-site&gt; install-app churchit</code>, and <code>bench update</code> to upgrade.</p>
 
+<p>On a live site, use Frappe 16.55 or later. Before that release, a login with a User Permission for a doctype that is gone could not sign in, and an app that you uninstall leaves such permissions behind.</p>
+
 <p>The member portal at /portal is an app that the build makes (it needs Node and Yarn, as every Frappe app with a front end does). <code>get-app</code>, <code>update</code> and Frappe Cloud build it for you. If you pull Churchit by hand, run <code>bench build --app churchit</code> afterwards: until it runs, /portal and the old member page addresses, which open /portal, answer "Page not found".</p>
 
 <p>Frappe makes PDFs with wkhtmltopdf. On a server without it, the bulletin PDF uses Frappe's Chrome engine instead, which downloads Chromium into the bench the first time. To use a Chromium that is already installed, set <code>chromium_path</code> in <code>common_site_config.json</code>.</p>
