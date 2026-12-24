@@ -9,7 +9,9 @@ from collections import defaultdict
 from pathlib import Path
 
 import frappe
+from frappe.model import table_fields
 
+from churchit.church_scope import is_multi_church
 from churchit.cit_people.member_access import PERSONAL_DETAILS_EDITABLE, PERSONAL_DETAILS_READ_ONLY
 from churchit.cit_website.pages import (
 	SHIPPED_PAGES,
@@ -38,12 +40,22 @@ def get_portal_source(page: str) -> dict:
 	return {"title": f"Member Portal: {label}", "route": f"portal/{page}".rstrip("/"), "access": MEMBERS}
 
 
+ABOUT_SOURCE = {"title": "About", "route": "about", "access": PUBLIC}
+BULLETIN_SOURCE = {"title": "Bulletins", "route": "bulletins", "access": MEMBERS}
+FORM_SOURCE = {"title": "Form", "route": "form", "access": PUBLIC}
+GIVE_SOURCE = {"title": "Give", "route": "give", "access": PUBLIC}
+REGISTER_SOURCE = {"title": "Register", "route": "register", "access": PUBLIC}
+STATEMENTS_SOURCE = get_portal_source("statements")
+# The page that a ministry team request email links to.
+TEAM_REQUEST_SOURCE = {
+	"title": "Ministry Team Response",
+	"route": "ministry-team-response",
+	"access": LINK_HOLDERS,
+}
+
 # Pages that show an Event's schedule, where a row shows the title of the record it links to: the
 # digital bulletin and the member app's Ministry Team page.
-SCHEDULE_SOURCES = (
-	{"title": "Bulletins", "route": "bulletins", "access": MEMBERS},
-	get_portal_source("ministry-team"),
-)
+SCHEDULE_SOURCES = (BULLETIN_SOURCE, get_portal_source("ministry-team"))
 
 # The member app's My Details page: portal.account reads the Person fields of PERSONAL_DETAILS_EDITABLE
 # and PERSONAL_DETAILS_READ_ONLY by names held in a variable, which the scan cannot see.
@@ -65,6 +77,52 @@ MEMORIZE_SOURCE = get_portal_source("memorize")
 # reads only the fields of a Web Form.
 CONNECTION_CARD_SOURCE = {"title": "Connection Card", "route": "connection-card", "access": PUBLIC}
 
+# Tables that a page shows but reads through `self`, frappe.qb, a property or a constant, so that the scan
+# cannot follow it. The comment names the reader.
+TABLES_SHOWN = (
+	(ABOUT_SOURCE, "About Us Settings", "company_history"),  # about.html, through doc.get
+	(ABOUT_SOURCE, "About Us Settings", "team_members"),  # about.html, through doc.get
+	(BULLETIN_SOURCE, "Cit Person", "positions"),  # sections.position_holders
+	(GIVE_SOURCE, "Cit Giving Settings", "church_wording"),  # CitGivingSettings.wording_for
+	(GIVE_SOURCE, "Cit Giving Settings", "gateways"),  # CitGivingSettings.gateways_for
+	(STATEMENTS_SOURCE, "Cit Giving Settings", "church_wording"),  # CitGivingSettings.wording_for
+	(HOUSEHOLD_SOURCE, "Cit Family", "addresses"),  # contacts.mailing_address
+	(PERSONAL_DETAILS_SOURCE, "Cit Family", "addresses"),  # contacts.get_address_rows
+	(FORM_SOURCE, "Cit Question Set", "questions"),  # questions.get_questions
+	(REGISTER_SOURCE, "Cit Question Set", "questions"),  # questions.get_questions
+	(TEAM_REQUEST_SOURCE, "Cit Ministry Team Position", "people"),  # member_ministry_team.get_candidates
+)
+
+# The checkboxes whose tick shows on a page, as a word, a sign, a link or a choice, and the share_ boxes,
+# which publish a detail or the announcements, with the routes of those pages. Any other page only decides
+# with a checkbox what it shows, as with Publish, Deceased or a bulletin's section switches, and the scan
+# cannot tell the two apart. A Web Form and My Details show their own checkboxes.
+SHOWN_CHECKBOXES = {
+	("Cit Bible Memory Item", "memorized"): {"portal/memorize"},
+	("Cit Bulletin", "share_announcements"): {"announcements", "home", "portal"},
+	("Cit Check-In Settings", "security_codes"): {"portal/household"},
+	("Cit Event", "all_day"): {
+		"api/method/churchit.ics.get_public_calendar",
+		"calendar",
+		"home",
+		"portal/event-sign-up",
+	},
+	("Cit Event", "did_not_meet"): {"portal/group-leader"},
+	("Cit Event", "streamed"): {"calendar", "home"},
+	("Cit Event Schedule", "is_header"): {"portal/ministry-team"},
+	("Cit Event Sign-Up", "attending"): {"portal/event-sign-up"},
+	("Cit Fund", "allow_giving"): {"give", "portal/pledge"},
+	("Cit Group", "requires_approval"): {"portal/groups"},
+	("Cit Ministry Team Block", "whole_household"): {"portal/ministry-team"},
+	("Cit People Settings", "member_directory"): {"portal/personal-details"},
+	("Cit Person", "share_address"): {"portal/directory"},
+	("Cit Person", "share_birthday"): {"portal/directory"},
+	("Cit Person", "share_email"): {"portal/directory", "portal/group-leader", "portal/groups"},
+	("Cit Person", "share_phone"): {"portal/directory", "portal/group-leader", "portal/groups"},
+	("Cit Prayer Request", "urgent"): {"portal/community-prayer-requests", "portal/prayer-request"},
+	("Portal Settings", "members_can_change_attendance"): {"portal/attendance"},
+}
+
 # A page that sends every guest to the login screen is the portal, not the public site.
 # A redirect gated on anything else (giving allows anonymous gifts) still serves guests.
 GUEST_REDIRECT = re.compile(
@@ -77,6 +135,7 @@ READ_CALL = (
 )
 DOCTYPE_READ = re.compile(READ_CALL + r"""["'](?P<doctype>[^"']+)["']""")
 QUOTED_NAME = re.compile(r"""['"](\w+)['"]""")
+FIELDS_ARGUMENT = re.compile(r"\bfields\s*=\s*[\[(]")
 
 # A guest-callable function: from its decorator to the next top-level definition.
 GUEST_EVENT = re.compile(
@@ -130,6 +189,9 @@ def get_reachable_field_map() -> dict:
 	# The Member Directory has a second switch, in People Settings.
 	if not frappe.db.get_single_value("Cit People Settings", "member_directory"):
 		off_pages.add("directory")
+	# /locations does not exist while the site has one church.
+	if not is_multi_church():
+		off_pages.add("locations")
 	off_routes = {
 		route for route in routes if any(is_page_off(page, off_pages) for page in page_routes(route))
 	}
@@ -192,7 +254,11 @@ def scanned_entries():
 		attributes = attribute_reads(code)
 		for doctype in {match["doctype"] for match in DOCTYPE_READ.finditer(code)} & doctypes:
 			for fieldname in fields_used_in(doctype, code, attributes):
-				yield source, doctype, fieldname
+				if is_shown(source, doctype, fieldname):
+					yield source, doctype, fieldname
+			for form, fieldname in tables_read_in(doctype, code):
+				yield source, form, fieldname
+	yield from TABLES_SHOWN
 	yield from web_form_entries()
 	for fieldname in (*PERSONAL_DETAILS_EDITABLE, *PERSONAL_DETAILS_READ_ONLY):
 		yield PERSONAL_DETAILS_SOURCE, "Cit Person", fieldname
@@ -472,6 +538,43 @@ def fields_used_in(doctype, code, attributes=None):
 		attributes = attribute_reads(code)
 	quoted = set(QUOTED_NAME.findall(" ".join(calls)))
 	return field_names(doctype) & (quoted | attributes)
+
+
+def is_shown(source, doctype, fieldname):
+	"""Whether the page of *source*, which reads *fieldname*, shows it. A page only decides with most checkboxes."""
+	if frappe.get_meta(doctype).get_field(fieldname).fieldtype != "Check":
+		return True
+	return source["route"] in SHOWN_CHECKBOXES.get((doctype, fieldname), ())
+
+
+def tables_read_in(doctype, code):
+	"""Each table, as ``(form, fieldname)``, whose rows *code* shows, when *doctype* is a child table.
+
+	Such a call asks for ``fields`` of the rows, where a lookup asks for their parent only. The call names
+	the form, or only one form has such a table.
+	"""
+	if not frappe.get_meta(doctype).istable:
+		return set()
+	columns = field_names(doctype)
+	calls = [
+		call
+		for call in read_call_arguments(doctype, code)
+		for match in FIELDS_ARGUMENT.finditer(call)
+		if columns.intersection(QUOTED_NAME.findall(call_arguments(call, match.end())))
+	]
+	if not calls:
+		return set()
+	tables = frappe.get_all(
+		"DocField",
+		filters={"fieldtype": ("in", table_fields), "options": doctype},
+		fields=["parent", "fieldname"],
+		as_list=True,
+	)
+	return {
+		(form, fieldname)
+		for form, fieldname in tables
+		if len(tables) == 1 or any(re.search(rf"""["']{re.escape(form)}["']""", call) for call in calls)
+	}
 
 
 def attribute_reads(code):

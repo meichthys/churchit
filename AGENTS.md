@@ -300,9 +300,19 @@ A Room is named `ROOM-.####`, so code that shows a room to a person reads `room_
 `CitRoom.refuse_a_second_room_with_this_name` keeps `room_name` unique among the rooms one church
 lists: its own and the shared ones. A shared room's name is compared with every room. A clash read
 of a room or of equipment crosses churches on purpose (see "Room bookings").
-`churchit/unique_names.refuse_a_second_with_this_name` gives Fund, Group, Sermon and Missionary the
-same rule with a message that names the field. It checks a new or changed name, church or sharing, so
-a stored duplicate still saves.
+`churchit/unique_names.refuse_a_second_with_this_name` gives Fund, Group, Sermon, Sermon Series,
+Missionary, Ministry, Belief, Vendor, Pathway and Follow-up Workflow the same rule with a message that
+names the field. It checks a new or changed name, church or sharing, so a stored duplicate still saves.
+The name field of a doctype with a church is never `unique`: that index covers the whole site, so it
+refuses one church a name that another uses, and tells it so (`test_unique_names` checks this).
+
+A record's ID is unique on the whole site too. A doctype whose ID comes from its name (Vendor, Sermon
+Series, Pathway, Follow-up Workflow, Belief, and a Sermon once its title changes) takes it from
+`unique_names.get_record_name`: on a multi-church site the name and the abbreviation of the record's
+church, or of the church that shares it, such as `Easter - BC`. The doctype shows its title in links,
+so code that prints such a link reads the name field. A record named before multi-church keeps its ID,
+so find a record by its name field, never by a literal ID. A workflow's Kanban Board is named by the
+workflow's ID, because a board's name is unique on the whole site.
 
 Two shapes that are neither, and how they are handled today:
 
@@ -697,11 +707,17 @@ when it starts with `https://`, and `make_event` writes it as the event `URL` on
 line break.
 
 Every field a page shows carries a badge on its desk form, worked out by scanning the pages
-themselves (`cit_website/published_fields.py`). Nothing is declared by hand: a new www page,
-published Web Page, Web Form or guest endpoint is picked up, and so are the helpers, jinja methods
+themselves (`cit_website/published_fields.py`). A new www page,
+published Web Page, Web Form or guest endpoint is picked up by itself, and so are the helpers, jinja methods
 and included templates it calls, and a template it renders with `frappe.render_template` and a literal
 `churchit/...` path (a path held in a variable is not followed). The scan finds a read by the doctype it names as a string, so pass
-doctypes to `frappe.get_all` and similar calls as literals. An Event's schedule row shows the
+doctypes to `frappe.get_all` and similar calls as literals. A checkbox counts only in a Web Form, on
+My Details and on the pages that `SHOWN_CHECKBOXES` names for it. A page reads most checkboxes, such as
+Publish and Deceased, only to decide what it shows, and the scan cannot tell the two apart, so name a page
+there when it starts to show a tick, or to show what a `share_` box publishes. A table counts when a page reads it on its form (`sermon.slides`), or
+asks for `fields` of its rows in a call that names the form or whose child doctype only one form has
+(`tables_read_in`). `TABLES_SHOWN` lists by hand each table that a page reads in another way, such as
+through `self` or `frappe.qb`. An Event's schedule row shows the
 title of whatever record it links to, so `schedule_item_entries` badges the title field of each
 doctype that a schedule row names, as members-only. The member app's My Details page reads the Person
 fields of `member_access.PERSONAL_DETAILS_EDITABLE` by names held in a variable, which the scan cannot
@@ -716,9 +732,9 @@ a form's own fields, so a column of a table shows only in `get_published_fields`
 The scan is cached in `frappe.cache` (`published_field_map(use_cache=True)`).
 A Web Page or Web Form save or delete and every migrate clear it (`clear_published_field_cache`);
 Event schedule entries are read on each call. The badges read `get_reachable_field_map`, which
-applies the page switches on each call: a page that is off badges no field, and while the public
-website is off, a page that sends guests to the login page (`pages.sends_guests_to_login`) counts
-as members-only.
+applies the page switches on each call: a page that is off badges no field, nor does /locations while
+multi-church is off. While the public website is off, a page that sends guests to the login page
+(`pages.sends_guests_to_login`) counts as members-only.
 
 Each source is public, members-only or for link holders (`PUBLIC`, `MEMBERS`, `LINK_HOLDERS`). A
 web form with `login_required`, or a page that sends every guest to the login screen, is
@@ -732,7 +748,9 @@ on `frappe.qb` or `frappe.db.sql` in a source's own code, but not in a helper it
 
 The scan counts any `record.fieldname` attribute in a page's code, so a page that reads a field
 whose name is also a private field of a published doctype reads it with `.get()` (the sermon
-presentation reads slide notes this way).
+presentation reads slide notes this way). It also counts every fieldname in quotes inside a read
+call, a filter too. So a page that only looks records up by a private field builds the filter outside
+the call, as `care.get_prayed_today` does.
 
 The sermon presentation shows a Song row with no fields picked as the Song's own slides, then a
 last slide with its copyright and CCLI numbers. A viewer without Song read sees only a
@@ -1268,6 +1286,10 @@ does not know.
 - **Administrator is never restricted.** User permissions do not apply to it, so it always sees every
   church. Test scoping as a Church Manager, never as Administrator.
 - **Booleans over `frappe.xcall` arrive as strings.** Use `frappe.utils.sbool`, not `cint`.
+- **Frappe sends `form-refresh` before it draws the fields.** A script that adds to a label or a table
+  waits one tick (`frappe.timeout(0)`), because a table has no wrapper yet and the first draw of a label
+  writes over what was added. A field that shows later writes its label on first show, so call
+  `set_label()` before adding to it (`published_fields_indicator.js`).
 - **A Check of 0 cannot be told from not set.** A server copy of a type's defaults would undo a
   user's untick, so Group Type defaults are copied only by `cit_group.js` when `group_type` changes, and
   the server copies nothing. Do not use `fetch_from` or `fetch_if_empty` for such defaults.

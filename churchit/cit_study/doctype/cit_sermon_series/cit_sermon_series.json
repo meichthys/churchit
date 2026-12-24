@@ -1,7 +1,6 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "field:series_name",
  "creation": "2026-05-29 00:00:00.000000",
  "description": "A sermon series (e.g., 'Romans', 'Sermon on the Mount', 'Advent 2025').",
  "doctype": "DocType",
@@ -28,8 +27,7 @@
    "in_global_search": 1,
    "in_list_view": 1,
    "label": "Series Name",
-   "reqd": 1,
-   "unique": 1
+   "reqd": 1
   },
   {
    "depends_on": "eval:!doc.is_shared && !(frappe.boot.churchit && frappe.boot.churchit.single_church)",
@@ -116,11 +114,11 @@
    "link_fieldname": "series"
   }
  ],
- "modified": "2026-11-03 01:33:46.000000",
+ "modified": "2026-12-11 11:17:08.730807",
  "modified_by": "Administrator",
  "module": "Cit Study",
  "name": "Cit Sermon Series",
- "naming_rule": "By fieldname",
+ "naming_rule": "By script",
  "owner": "Administrator",
  "permissions": [
   {

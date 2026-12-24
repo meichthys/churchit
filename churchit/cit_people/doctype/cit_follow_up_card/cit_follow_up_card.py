@@ -85,6 +85,10 @@ class CitFollowupCard(Document):
 		"""True when this save brings an open card to a step: a new card, a move, or a card reopened."""
 		return self.status == OPEN and (self.has_value_changed("step") or self.has_value_changed("status"))
 
+	@property
+	def workflow_name(self) -> str:
+		return frappe.db.get_value(WORKFLOW, self.workflow, "workflow_name")
+
 	def get_step(self) -> frappe._dict | None:
 		return frappe.db.get_value(
 			STEP,
@@ -96,7 +100,7 @@ class CitFollowupCard(Document):
 	def validate_step(self):
 		if not self.get_step():
 			frappe.throw(
-				_("{0} is not a step of {1}.").format(frappe.bold(self.step), frappe.bold(self.workflow))
+				_("{0} is not a step of {1}.").format(frappe.bold(self.step), frappe.bold(self.workflow_name))
 			)
 
 	def refuse_second_open_card(self):
@@ -104,7 +108,7 @@ class CitFollowupCard(Document):
 		if other:
 			frappe.throw(
 				_("{0} already has an open card on {1}: {2}.").format(
-					self.person_name or self.person, self.workflow, other
+					self.person_name or self.person, self.workflow_name, other
 				),
 				frappe.DuplicateEntryError,
 			)

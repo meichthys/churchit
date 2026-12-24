@@ -1785,6 +1785,10 @@ msgstr "- 원장에 행을 직접 입력하지 마십시오. 잔액은 행에 �
 msgid "- Drag the pin to the exact spot on the map."
 msgstr "- 핀을 지도의 정확한 위치로 끌어다 놓으십시오."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- Each church picks its own names for records such as ministries, vendors and sermon series, so two churches can each have a sermon series called Easter. One church can't have two, and a shared one can't repeat a name that any church uses. An ID can end with the church's <b>Abbreviation</b>, such as Easter - BC, but the name shows as you typed it."
+msgstr "- 각 교회는 사역, 거래처, 설교 시리즈 같은 기록의 이름을 직접 정하므로, 두 교회가 각각 부활절이라는 설교 시리즈를 둘 수 있습니다. 한 교회가 같은 이름을 두 개 둘 수는 없으며, 공유한 시리즈는 어느 교회에서든 쓰고 있는 이름을 되풀이할 수 없습니다. ID는 부활절 - BC처럼 교회의 <b>약칭</b>으로 끝날 수 있지만, 이름은 입력한 그대로 표시됩니다."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, just as they got it. The Church Email lists its copies in its own timeline."
 msgstr "- 각 사본은 받은 그대로 그 사람의 교인 양식 타임라인에 표시됩니다. 교회 이메일은 자체 타임라인에 사본 목록을 보여 줍니다."
@@ -2880,8 +2884,8 @@ msgid "1. Open <b>Background Checks</b> and click <b>Add Background Check</b>.<b
 msgstr "1. <b>신원 조회</b>를 열고 <b>신원 조회 추가</b>를 클릭하십시오.<br>2. 교인과 신원 조회 유형을 고르십시오: 범죄 경력 조회, 성범죄자 등록 조회, 아동 학대 확인, 운전 기록 조회, 아동 안전 교육 또는 직접 만든 유형.<br>3. 조회 기관과 그 기관의 참조 번호를 기록하고, 보고서가 있으면 첨부하십시오.<br>4. <b>상태</b>를 <b>요청됨</b>에서 <b>대기 중</b>으로, 그다음 <b>통과</b> 또는 <b>미통과</b>로 바꾸십시오. 결과를 기록하려면 <b>완료일</b>이 필요합니다."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
-msgstr "1. <b>신앙 고백</b>을 열고 <b>신앙 고백 추가</b>를 클릭하십시오.<br>2. <b>제목</b>과 <b>신앙 고백문</b>을 입력하십시오. 제목은 서로 달라야 합니다.<br>3. Romans 3:23; Ephesians 2:8-9(로마서 3:23; 에베소서 2:8-9)처럼 <b>성경 구절</b>을 입력하십시오. 웹사이트에서 고백문 아래에 표시됩니다.<br>4. 웹사이트에 표시하려면 <b>게시</b>를 체크하고 저장하십시오."
+msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs in the same church can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
+msgstr "1. <b>신앙 고백</b>을 열고 <b>신앙 고백 추가</b>를 클릭하십시오.<br>2. <b>제목</b>과 <b>신앙 고백문</b>을 입력하십시오. 한 교회 안에서 제목은 서로 달라야 합니다.<br>3. Romans 3:23; Ephesians 2:8-9(로마서 3:23; 에베소서 2:8-9)처럼 <b>성경 구절</b>을 입력하십시오. 웹사이트에서 고백문 아래에 표시됩니다.<br>4. 웹사이트에 표시하려면 <b>게시</b>를 체크하고 저장하십시오."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "1. Open <b>Bible Memory Items</b> and click <b>Assign a Passage</b>.<br>2. Type the passage and choose its translation. You can only choose a translation that you can read.<br>3. Pick a <a href=\"/desk/manual%3A-people\">Group</a>, a <b>User</b>, or both, and click <b>Assign</b>."
@@ -3210,8 +3214,8 @@ msgid "2. Type the <b>Client ID</b> and <b>Client Secret</b> the other system gi
 msgstr "2. 다른 시스템에서 받은 <b>클라이언트 ID</b>와 <b>클라이언트 시크릿</b>을 입력하십시오. Keycloak의 경우 <b>기본 URL</b>에 realm 주소를 입력하십시오. 사용자 정의의 경우 한 단어로 된 <b>제공자 이름</b>(예: authentik), <b>인증 URL</b>, <b>액세스 토큰 URL</b>, <b>API 엔드포인트</b>를 입력하고, <b>리디렉션 URL</b>을 /api/method/frappe.integrations.oauth2_logins.custom/authentik으로 설정하십시오."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "2. Type the <b>Title</b>. Two sermons can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
-msgstr "2. <b>제목</b>을 입력하십시오. 두 설교가 같은 제목을 가질 수 없습니다. 같은 설교를 다시 전하려면 그 설교의 설교 이력에 새 날짜를 추가하거나, 새 제목에 연도나 시리즈를 추가하십시오."
+msgid "2. Type the <b>Title</b>. Two sermons in the same church can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
+msgstr "2. <b>제목</b>을 입력하십시오. 한 교회의 두 설교가 같은 제목을 가질 수 없습니다. 같은 설교를 다시 전하려면 그 설교의 설교 이력에 새 날짜를 추가하거나, 새 제목에 연도나 시리즈를 추가하십시오."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Type the title, the <b>CCLI</b> number if you know it, and the <b>Authors</b> (the writers of the words and the music)."
@@ -4031,8 +4035,8 @@ msgid "<i><a href=\"https://docs.churchit.app/manual/people/follow-up\" target=\
 msgstr "<i><a href=\"https://docs.churchit.app/manual/people/follow-up\" target=\"_blank\">온라인 매뉴얼에서 다이어그램 보기</a></i>"
 
 #. Paragraph text in the Manual: Communications Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=c3fe293f\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=608bf200\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=c3fe293f\" alt=\"주보: 행사, 날짜, 표지 이미지, 이번 주 말씀 구절, 포털에 표시\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=608bf200\" alt=\"주보: 행사, 날짜, 표지 이미지, 이번 주 말씀 구절, 포털에 표시\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=a3f0aa89\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=8c22f009\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=a3f0aa89\" alt=\"주보: 행사, 날짜, 표지 이미지, 이번 주 말씀 구절, 포털에 표시\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=8c22f009\" alt=\"주보: 행사, 날짜, 표지 이미지, 이번 주 말씀 구절, 포털에 표시\">"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/church-emails-light.webp?v=eaed5231\" alt=\"A draft Church Email: Send As, Purpose, Status and Send At\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/church-emails-dark.webp?v=c3073826\" alt=\"A draft Church Email: Send As, Purpose, Status and Send At\">"
@@ -4059,8 +4063,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/expenses-light.webp?v=e62038d9\" alt=\"지출: 제목, 날짜, 금액, 유형, 기금\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/expenses-dark.webp?v=97619885\" alt=\"지출: 제목, 날짜, 금액, 유형, 기금\">"
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=a91c9ba6\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=9e72db33\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=a91c9ba6\" alt=\"기금: 이름, 설명, 잔액, 그리고 온라인 헌금을 받는지와 세금 공제 대상인지 여부\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=9e72db33\" alt=\"기금: 이름, 설명, 잔액, 그리고 온라인 헌금을 받는지와 세금 공제 대상인지 여부\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=d379e31b\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=269b9120\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=d379e31b\" alt=\"기금: 이름, 설명, 잔액, 그리고 온라인 헌금을 받는지와 세금 공제 대상인지 여부\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=269b9120\" alt=\"기금: 이름, 설명, 잔액, 그리고 온라인 헌금을 받는지와 세금 공제 대상인지 여부\">"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/pledges-light.webp?v=45aca028\" alt=\"A Pledge Campaign: its title, fund, dates and goal amount\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/pledges-dark.webp?v=2f17e2e5\" alt=\"A Pledge Campaign: its title, fund, dates and goal amount\">"
@@ -4103,20 +4107,20 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-check-ins-light.webp?v=4e6b90ba\" alt=\"체크인 스테이션: Bethlehem을 검색하면 가족이 표시되고, 한 명은 이미 체크인했으며 두 명이 선택되어 있고 체크인 (2) 버튼이 보입니다\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-check-ins-dark.webp?v=3f96578f\" alt=\"체크인 스테이션: Bethlehem을 검색하면 가족이 표시되고, 한 명은 이미 체크인했으며 두 명이 선택되어 있고 체크인 (2) 버튼이 보입니다\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=b3ab12e1\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=caae27ea\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=b3ab12e1\" alt=\"행사 신청: 행사, 교인, 참석 여부, 상태, 메모\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=caae27ea\" alt=\"행사 신청: 행사, 교인, 참석 여부, 상태, 메모\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=f027ff83\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=c3a0b70e\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=f027ff83\" alt=\"행사 신청: 행사, 교인, 참석 여부, 상태, 메모\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=c3a0b70e\" alt=\"행사 신청: 행사, 교인, 참석 여부, 상태, 메모\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=cd5f2ed1\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=f1968592\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=cd5f2ed1\" alt=\"행사의 세부 정보 탭: 유형, 이름, 날짜와 시간, 사역, 그룹, 주소\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=f1968592\" alt=\"행사의 세부 정보 탭: 유형, 이름, 날짜와 시간, 사역, 그룹, 주소\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=dc7e0857\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=07ae0397\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=dc7e0857\" alt=\"행사의 세부 정보 탭: 유형, 이름, 날짜와 시간, 사역, 그룹, 주소\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=07ae0397\" alt=\"행사의 세부 정보 탭: 유형, 이름, 날짜와 시간, 사역, 그룹, 주소\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/ministries-light.webp?v=9196fb02\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/ministries-dark.webp?v=c0c70c71\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\">"
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/ministries-light.webp?v=9196fb02\" alt=\"사역: 이름, 그룹, 팀 코디네이터, 상태, 총 지출\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/ministries-dark.webp?v=c0c70c71\" alt=\"사역: 이름, 그룹, 팀 코디네이터, 상태, 총 지출\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=312b1cf2\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=e0e06746\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=312b1cf2\" alt=\"질문 세트: 제목과 설명, 그리고 각 답변 유형이 있는 질문 표\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=e0e06746\" alt=\"질문 세트: 제목과 설명, 그리고 각 답변 유형이 있는 질문 표\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=0288e93f\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=bcd25786\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=0288e93f\" alt=\"질문 세트: 제목과 설명, 그리고 각 답변 유형이 있는 질문 표\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=bcd25786\" alt=\"질문 세트: 제목과 설명, 그리고 각 답변 유형이 있는 질문 표\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/songs-light.webp?v=a0994e9b\" alt=\"The Details tab of a Song: title, CCLI number, authors, default key, tempo and time signature\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/songs-dark.webp?v=c54771a4\" alt=\"The Details tab of a Song: title, CCLI number, authors, default key, tempo and time signature\">"
@@ -4167,16 +4171,16 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"처리된 환영 카드: 방문자의 이름, 이메일, 전화번호와 이 카드로 만들어진 교인\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"처리된 환영 카드: 방문자의 이름, 이메일, 전화번호와 이 카드로 만들어진 교인\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=8e7aa638\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=d1992e1e\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=8e7aa638\" alt=\"가족: 가족 이름과 대표 연락인, 그리고 각 가정 내 역할이 나오는 가족 구성원 표\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=d1992e1e\" alt=\"가족: 가족 이름과 대표 연락인, 그리고 각 가정 내 역할이 나오는 가족 구성원 표\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"가족: 가족 이름과 대표 연락인, 그리고 각 가정 내 역할이 나오는 가족 구성원 표\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"가족: 가족 이름과 대표 연락인, 그리고 각 가정 내 역할이 나오는 가족 구성원 표\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/follow-up-light.webp?v=60ffe6ce\" alt=\"A follow-up board, with cards in the Welcome Call and Coffee Invitation steps\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/follow-up-dark.webp?v=6eba8201\" alt=\"A follow-up board, with cards in the Welcome Call and Coffee Invitation steps\">"
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/follow-up-light.webp?v=60ffe6ce\" alt=\"환영 전화와 커피 초대 단계에 카드가 있는 후속 관리 보드\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/follow-up-dark.webp?v=6eba8201\" alt=\"환영 전화와 커피 초대 단계에 카드가 있는 후속 관리 보드\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=6c4cd269\" alt=\"The Members table of a group, with one Leader and three Members\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=a51d7db7\" alt=\"The Members table of a group, with one Leader and three Members\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=6c4cd269\" alt=\"리더 한 명과 구성원 세 명이 있는 그룹의 구성원 표\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=a51d7db7\" alt=\"리더 한 명과 구성원 세 명이 있는 그룹의 구성원 표\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=b81ea0a1\" alt=\"The Members table of a group, with one Leader and three Members\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=cd3c6123\" alt=\"The Members table of a group, with one Leader and three Members\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=b81ea0a1\" alt=\"리더 한 명과 구성원 세 명이 있는 그룹의 구성원 표\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=cd3c6123\" alt=\"리더 한 명과 구성원 세 명이 있는 그룹의 구성원 표\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/person-light.webp?v=59c78509\" alt=\"The Details tab of a Person: name, membership, status, family, marital status and spouse\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/person-dark.webp?v=3dc27d2b\" alt=\"The Details tab of a Person: name, membership, status, family, marital status and spouse\">"
@@ -4187,16 +4191,16 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/rolodex-light.webp?v=006ee884\" alt=\"카드 주소록: 검색창, 필터, 첫 카드들\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/rolodex-dark.webp?v=0177c44a\" alt=\"카드 주소록: 검색창, 필터, 첫 카드들\">"
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=6c7f3da1\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=bad22467\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=6c7f3da1\" alt=\"기도 요청: 제목, 기도 대상, 요청자, 상태, 유형, 공개 범위, 긴급, 기도 횟수\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=bad22467\" alt=\"기도 요청: 제목, 기도 대상, 요청자, 상태, 유형, 공개 범위, 긴급, 기도 횟수\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=f72e8b9f\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=b63bac8b\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=f72e8b9f\" alt=\"기도 요청: 제목, 기도 대상, 요청자, 상태, 유형, 공개 범위, 긴급, 기도 횟수\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=b63bac8b\" alt=\"기도 요청: 제목, 기도 대상, 요청자, 상태, 유형, 공개 범위, 긴급, 기도 횟수\">"
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=3809bce9\" alt=\"A Prayer: the person, the date and the words of the prayer\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=cd61915c\" alt=\"A Prayer: the person, the date and the words of the prayer\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=3809bce9\" alt=\"기도: 교인, 날짜, 기도 내용\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=cd61915c\" alt=\"기도: 교인, 날짜, 기도 내용\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=62bf916c\" alt=\"A Prayer: the person, the date and the words of the prayer\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=7dee759e\" alt=\"A Prayer: the person, the date and the words of the prayer\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=62bf916c\" alt=\"기도: 교인, 날짜, 기도 내용\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=7dee759e\" alt=\"기도: 교인, 날짜, 기도 내용\">"
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=cc8f0485\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=eb3011ed\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=cc8f0485\" alt=\"성경 암송 구절: 사용자, 성경 구절, 번역본, 진행률, 암송 완료\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=eb3011ed\" alt=\"성경 암송 구절: 사용자, 성경 구절, 번역본, 진행률, 암송 완료\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=97721e1e\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=07e08dbb\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=97721e1e\" alt=\"성경 암송 구절: 사용자, 성경 구절, 번역본, 진행률, 암송 완료\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=07e08dbb\" alt=\"성경 암송 구절: 사용자, 성경 구절, 번역본, 진행률, 암송 완료\">"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-reader-light.webp?v=91f59f9b\" alt=\"The Bible page: the translation, book and chapter at the top, and Genesis 1\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-reader-dark.webp?v=f6426263\" alt=\"The Bible page: the translation, book and chapter at the top, and Genesis 1\">"
@@ -18702,6 +18706,10 @@ msgstr "가정에 {0}(이)라는 이름의 사람이 두 명 이상 있습니다
 msgid "Most Times a Month"
 msgstr "월 최대 횟수"
 
+#. Paragraph text in the Manual: Website Workspace
+msgid "Most boxes that you tick, such as <b>Publish</b>, only decide what a page shows, so they have no badge. A box has one when a page shows whether it's ticked, such as <b>All Day</b> on an Event."
+msgstr "<b>게시</b>처럼 대부분의 체크박스는 페이지에 무엇을 표시할지만 정하므로 배지가 없습니다. 행사의 <b>종일</b>처럼 체크 여부가 페이지에 표시되는 체크박스에는 배지가 있습니다."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Most church events repeat: the Sunday service every week, the women's Bible study every other Tuesday, the elders' meeting on the first Monday of the month. You set up the event once, and Churchit makes each occurrence for you."
 msgstr "대부분의 교회 행사는 반복됩니다: 매주 주일 예배, 격주 화요일 여성 성경 공부, 매월 첫째 월요일 장로 회의. 행사를 한 번만 설정하면 Churchit이 각 회차를 만들어 줍니다."
@@ -27401,6 +27409,14 @@ msgid "There are two other statuses. <b>Cancelled</b> frees the room, and anyone
 msgstr "그 밖의 상태: <b>취소됨</b>은 장소를 비우며, 예약을 변경할 수 있는 사람은 누구나 설정할 수 있습니다. <b>완료됨</b>은 끝난 예약을 표시합니다. 거부됨 상태의 예약은 승인자만 다시 열 수 있습니다."
 
 #, python-brace-format
+msgid "There is already a belief called {0}. Give this belief another name."
+msgstr "{0}(이)라는 신앙 고백이 이미 있습니다. 이 신앙 고백에 다른 이름을 지정하십시오."
+
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "{0}(이)라는 후속 관리 워크플로가 이미 있습니다. 이 워크플로에 다른 이름을 지정하십시오."
+
+#, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
 msgstr "{0}(이)라는 기금이 이미 있습니다. 이 기금에 다른 이름을 지정하십시오."
 
@@ -27417,8 +27433,20 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "{0}(이)라는 선교사가 이미 있습니다. 이 선교사에게 다른 이름을 지정하십시오."
 
 #, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "{0}(이)라는 성장 경로가 이미 있습니다. 이 경로에 다른 이름을 지정하십시오."
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "{0}(이)라는 장소가 이미 있습니다. 이 장소에 다른 이름을 지정하십시오."
+
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "{0}(이)라는 설교 시리즈가 이미 있습니다. 이 시리즈에 다른 이름을 지정하십시오."
+
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "{0}(이)라는 거래처가 이미 있습니다. 이 거래처에 다른 이름을 지정하십시오."
 
 msgid "There is no church yet. Create the church record first."
 msgstr "아직 교회가 없습니다. 먼저 교회 기록을 만드십시오."

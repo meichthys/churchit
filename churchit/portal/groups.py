@@ -41,9 +41,9 @@ def get_my_groups() -> dict:
 	person = require_person()
 	require_page("groups")
 
-	groups = [
-		get_group_row(person, row) for row in get_portal_groups(person, GROUP_FIELDS, limit_page_length=0)
-	]
+	rows = get_portal_groups(person, GROUP_FIELDS, limit_page_length=0)
+	leaders = get_leader_names([row.name for row in rows])
+	groups = [get_group_row(person, row, leaders) for row in rows]
 	joinable = joinable_public_groups()
 	return {
 		"groups": groups,
@@ -66,7 +66,7 @@ def get_group(group: str) -> dict:
 	if not rows:
 		frappe.throw(_("You can only open a group you belong to."), frappe.PermissionError)
 
-	result = get_group_row(person, rows[0])
+	result = get_group_row(person, rows[0], get_leader_names([group]))
 	meetings = get_upcoming_meetings(group)
 	result["next_meeting"] = meetings[0] if meetings else None
 	result["later_meetings"] = meetings[1:]
@@ -141,7 +141,7 @@ def get_portal_groups(
 	limit_start: int = 0,
 	limit_page_length: int = 20,
 ) -> list[frappe._dict]:
-	"""The groups *person* is in that are shown in the portal, plus the groups they lead, with their leaders' names."""
+	"""The groups *person* is in that are shown in the portal, plus the groups they lead."""
 	if not person:
 		return []
 
@@ -150,7 +150,7 @@ def get_portal_groups(
 		"Cit Group Member", {"person": person, "parenttype": "Cit Group"}, pluck="parent", distinct=True
 	)
 	led_groups = get_led_groups(person)
-	rows = frappe.get_list(
+	return frappe.get_list(
 		"Cit Group",
 		fields=fields,
 		distinct=True,
@@ -161,14 +161,12 @@ def get_portal_groups(
 		order_by="group_name",
 		ignore_permissions=True,
 	)
-	leaders = get_leader_names([row.name for row in rows]) if rows else {}
-	for row in rows:
-		row["leaders"] = leaders.get(row.name, "")
-	return rows
 
 
 def get_leader_names(groups: list[str]) -> dict[str, str]:
 	"""{group: its living leaders' names, comma separated}: a member sees who leads their own group."""
+	if not groups:
+		return {}
 	# church-scope: the leaders of groups the reader is a member of
 	rows = frappe.get_all(
 		"Cit Group Member",
@@ -192,7 +190,7 @@ def get_leader_names(groups: list[str]) -> dict[str, str]:
 	return {group: ", ".join(sorted(people)) for group, people in leaders.items()}
 
 
-def get_group_row(person: str, row: frappe._dict) -> dict:
+def get_group_row(person: str, row: frappe._dict, leader_names: dict[str, str]) -> dict:
 	"""The fields of a group the member page shows, with whether the member leads it or may leave it."""
 	leaders = get_leaders(row.name)
 	return {
@@ -200,7 +198,7 @@ def get_group_row(person: str, row: frappe._dict) -> dict:
 		"group_name": row.group_name,
 		"description": row.description or "",
 		"meets": row.meets or "",
-		"leaders": row.leaders,
+		"leaders": leader_names.get(row.name, ""),
 		"is_leader": person in leaders,
 		"can_leave": leaders != [person],
 	}

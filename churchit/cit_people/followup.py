@@ -333,7 +333,8 @@ def run_actions(card: str, run_on: str, step: str) -> None:
 		if row.run_on == run_on and not (run_on == STEP_REACHED and row.step and row.step != step):
 			run_action(doc, row, run_on, step)
 	if run_on in CARD_TRIGGERS:
-		start_cards(run_on, doc.person, doc.church, value=doc.workflow, step=step, source=doc)
+		reason = describe_trigger(run_on, doc.workflow_name)
+		start_cards(run_on, doc.person, doc.church, value=doc.workflow, step=step, reason=reason, source=doc)
 
 
 def run_action(card: Document, row: Document, event: str, step: str) -> None:

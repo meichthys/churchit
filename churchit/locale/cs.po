@@ -1785,6 +1785,10 @@ msgstr "- Nezapisujte řádky do Knihy pohybů ručně: zůstatek se řídí ř�
 msgid "- Drag the pin to the exact spot on the map."
 msgstr "- Přetáhněte špendlík na přesné místo na mapě."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- Each church picks its own names for records such as ministries, vendors and sermon series, so two churches can each have a sermon series called Easter. One church can't have two, and a shared one can't repeat a name that any church uses. An ID can end with the church's <b>Abbreviation</b>, such as Easter - BC, but the name shows as you typed it."
+msgstr "- Každý sbor si sám volí názvy záznamů, jako jsou služby, příjemci plateb a série kázání, takže dva sbory mohou mít každý svou sérii kázání s názvem Velikonoce. Jeden sbor nemůže mít dvě a sdílená série nesmí opakovat název, který používá kterýkoli sbor. ID může končit údajem <b>Zkratka</b> daného sboru, například Velikonoce - BC, ale název se zobrazuje tak, jak jste ho napsali."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, just as they got it. The Church Email lists its copies in its own timeline."
 msgstr "- Každá kopie se zobrazí na časové ose formuláře Osoby dané osoby tak, jak ji dostala. E-mail sboru uvádí své kopie na vlastní časové ose."
@@ -2880,8 +2884,8 @@ msgid "1. Open <b>Background Checks</b> and click <b>Add Background Check</b>.<b
 msgstr "1. Otevřete <b>Prověrky</b> a klikněte na <b>Přidat prověrku</b>.<br>2. Vyberte osobu a Typ prověrky: Trestní bezúhonnost, Rejstřík sexuálních delikventů, Potvrzení o bezúhonnosti pro práci s dětmi, Záznam o řízení, Školení o ochraně dětí, nebo vlastní.<br>3. Poznamenejte poskytovatele a jeho referenční číslo a pokud máte zprávu, připojte ji.<br>4. Posuňte <b>Stav</b> z <b>Vyžádáno</b> na <b>Čeká na vyřízení</b> a pak na <b>Vyhovuje</b> nebo <b>Nevyhovuje</b>. Výsledek vyžaduje datum <b>Dokončeno dne</b>."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
-msgstr "1. Otevřete <b>Články víry</b> a klikněte na <b>Přidat článek víry</b>.<br>2. Napište <b>Název</b> a <b>Znění článku víry</b>. Každý název musí být jedinečný.<br>3. Napište <b>Odkazy na Bibli</b>, například Římanům 3,23; Efezským 2,8-9. Na webu se zobrazí pod zněním.<br>4. Zaškrtněte <b>Zveřejnit</b>, aby se zobrazil na webu, a uložte."
+msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs in the same church can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
+msgstr "1. Otevřete <b>Články víry</b> a klikněte na <b>Přidat článek víry</b>.<br>2. Napište <b>Název</b> a <b>Znění článku víry</b>. Každý název musí být v rámci jednoho sboru jedinečný.<br>3. Napište <b>Odkazy na Bibli</b>, například Římanům 3,23; Efezským 2,8-9. Na webu se zobrazí pod zněním.<br>4. Zaškrtněte <b>Zveřejnit</b>, aby se zobrazil na webu, a uložte."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "1. Open <b>Bible Memory Items</b> and click <b>Assign a Passage</b>.<br>2. Type the passage and choose its translation. You can only choose a translation that you can read.<br>3. Pick a <a href=\"/desk/manual%3A-people\">Group</a>, a <b>User</b>, or both, and click <b>Assign</b>."
@@ -3210,8 +3214,8 @@ msgid "2. Type the <b>Client ID</b> and <b>Client Secret</b> the other system gi
 msgstr "2. Napište <b>ID klienta</b> a <b>Tajný klíč klienta</b>, které vám dá druhý systém. Pro Keycloak napište adresu realmu do pole <b>Základní URL</b>. Pro Custom napište jednoslovný <b>Název poskytovatele</b>, například authentik, dále <b>URL autorizace</b>, <b>URL přístupového tokenu</b> a <b>Koncový bod API</b> a nastavte <b>URL přesměrování</b> na /api/method/frappe.integrations.oauth2_logins.custom/authentik."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "2. Type the <b>Title</b>. Two sermons can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
-msgstr "2. Napište <b>Název</b>. Dvě kázání nemohou mít stejný název. Chcete-li kázání kázat znovu, přidejte nové datum do jeho Historie prezentací, nebo přidejte k novému názvu rok či sérii."
+msgid "2. Type the <b>Title</b>. Two sermons in the same church can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
+msgstr "2. Napište <b>Název</b>. Dvě kázání v témže sboru nemohou mít stejný název. Chcete-li kázání kázat znovu, přidejte nové datum do jeho Historie prezentací, nebo přidejte k novému názvu rok či sérii."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Type the title, the <b>CCLI</b> number if you know it, and the <b>Authors</b> (the writers of the words and the music)."
@@ -4031,8 +4035,8 @@ msgid "<i><a href=\"https://docs.churchit.app/manual/people/follow-up\" target=\
 msgstr "<i><a href=\"https://docs.churchit.app/manual/people/follow-up\" target=\"_blank\">Diagram najdete v online příručce</a></i>"
 
 #. Paragraph text in the Manual: Communications Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=c3fe293f\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=608bf200\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=c3fe293f\" alt=\"Zpravodaj: jeho setkání, datum, obrázek na obálce, verš týdne a Zobrazit v portálu\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=608bf200\" alt=\"Zpravodaj: jeho setkání, datum, obrázek na obálce, verš týdne a Zobrazit v portálu\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=a3f0aa89\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=8c22f009\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=a3f0aa89\" alt=\"Zpravodaj: jeho setkání, datum, obrázek na obálce, verš týdne a Zobrazit v portálu\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=8c22f009\" alt=\"Zpravodaj: jeho setkání, datum, obrázek na obálce, verš týdne a Zobrazit v portálu\">"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/church-emails-light.webp?v=eaed5231\" alt=\"A draft Church Email: Send As, Purpose, Status and Send At\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/church-emails-dark.webp?v=c3073826\" alt=\"A draft Church Email: Send As, Purpose, Status and Send At\">"
@@ -4059,8 +4063,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/expenses-light.webp?v=e62038d9\" alt=\"Výdaj: název, datum, částka, typ a fond\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/expenses-dark.webp?v=97619885\" alt=\"Výdaj: název, datum, částka, typ a fond\">"
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=a91c9ba6\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=9e72db33\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=a91c9ba6\" alt=\"Fond: název, popis a zůstatek a zda přijímá online dary a zda je odpočitatelný z daní\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=9e72db33\" alt=\"Fond: název, popis a zůstatek a zda přijímá online dary a zda je odpočitatelný z daní\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=d379e31b\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=269b9120\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=d379e31b\" alt=\"Fond: název, popis a zůstatek a zda přijímá online dary a zda je odpočitatelný z daní\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=269b9120\" alt=\"Fond: název, popis a zůstatek a zda přijímá online dary a zda je odpočitatelný z daní\">"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/pledges-light.webp?v=45aca028\" alt=\"A Pledge Campaign: its title, fund, dates and goal amount\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/pledges-dark.webp?v=2f17e2e5\" alt=\"A Pledge Campaign: its title, fund, dates and goal amount\">"
@@ -4103,20 +4107,20 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-check-ins-light.webp?v=4e6b90ba\" alt=\"Stanoviště check-inu: hledání „Bethlehem“ ukáže rodinu, jedna osoba už má check-in, dvě osoby jsou vybrány a tlačítko Provést check-in (2)\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-check-ins-dark.webp?v=3f96578f\" alt=\"Stanoviště check-inu: hledání „Bethlehem“ ukáže rodinu, jedna osoba už má check-in, dvě osoby jsou vybrány a tlačítko Provést check-in (2)\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=b3ab12e1\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=caae27ea\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=b3ab12e1\" alt=\"Přihláška na setkání: setkání, osoba, Zúčastní se, stav a poznámky\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=caae27ea\" alt=\"Přihláška na setkání: setkání, osoba, Zúčastní se, stav a poznámky\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=f027ff83\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=c3a0b70e\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=f027ff83\" alt=\"Přihláška na setkání: setkání, osoba, Zúčastní se, stav a poznámky\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=c3a0b70e\" alt=\"Přihláška na setkání: setkání, osoba, Zúčastní se, stav a poznámky\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=cd5f2ed1\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=f1968592\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=cd5f2ed1\" alt=\"Záložka Podrobnosti setkání: typ, název, datum a čas, služba, skupina a adresa\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=f1968592\" alt=\"Záložka Podrobnosti setkání: typ, název, datum a čas, služba, skupina a adresa\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=dc7e0857\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=07ae0397\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=dc7e0857\" alt=\"Záložka Podrobnosti setkání: typ, název, datum a čas, služba, skupina a adresa\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=07ae0397\" alt=\"Záložka Podrobnosti setkání: typ, název, datum a čas, služba, skupina a adresa\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/ministries-light.webp?v=9196fb02\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/ministries-dark.webp?v=c0c70c71\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\">"
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/ministries-light.webp?v=9196fb02\" alt=\"Služba: název, skupina, koordinátor týmu, stav a celkové výdaje\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/ministries-dark.webp?v=c0c70c71\" alt=\"Služba: název, skupina, koordinátor týmu, stav a celkové výdaje\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=312b1cf2\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=e0e06746\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=312b1cf2\" alt=\"Dotazník: název a popis a tabulka Otázky s typem každé odpovědi\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=e0e06746\" alt=\"Dotazník: název a popis a tabulka Otázky s typem každé odpovědi\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=0288e93f\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=bcd25786\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=0288e93f\" alt=\"Dotazník: název a popis a tabulka Otázky s typem každé odpovědi\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=bcd25786\" alt=\"Dotazník: název a popis a tabulka Otázky s typem každé odpovědi\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/songs-light.webp?v=a0994e9b\" alt=\"The Details tab of a Song: title, CCLI number, authors, default key, tempo and time signature\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/songs-dark.webp?v=c54771a4\" alt=\"The Details tab of a Song: title, CCLI number, authors, default key, tempo and time signature\">"
@@ -4167,16 +4171,16 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"Zpracovaná kontaktní karta: jméno, e-mail a telefon hosta a osoba, kterou vytvořila\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"Zpracovaná kontaktní karta: jméno, e-mail a telefon hosta a osoba, kterou vytvořila\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=8e7aa638\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=d1992e1e\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=8e7aa638\" alt=\"Rodina: její název a hlavní kontakt a tabulka Členové rodiny s rolí každého v domácnosti\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=d1992e1e\" alt=\"Rodina: její název a hlavní kontakt a tabulka Členové rodiny s rolí každého v domácnosti\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"Rodina: její název a hlavní kontakt a tabulka Členové rodiny s rolí každého v domácnosti\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"Rodina: její název a hlavní kontakt a tabulka Členové rodiny s rolí každého v domácnosti\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/follow-up-light.webp?v=60ffe6ce\" alt=\"A follow-up board, with cards in the Welcome Call and Coffee Invitation steps\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/follow-up-dark.webp?v=6eba8201\" alt=\"A follow-up board, with cards in the Welcome Call and Coffee Invitation steps\">"
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/follow-up-light.webp?v=60ffe6ce\" alt=\"Nástěnka následného kontaktu s kartami v krocích Uvítací hovor a Pozvání na kávu\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/follow-up-dark.webp?v=6eba8201\" alt=\"Nástěnka následného kontaktu s kartami v krocích Uvítací hovor a Pozvání na kávu\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=6c4cd269\" alt=\"The Members table of a group, with one Leader and three Members\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=a51d7db7\" alt=\"The Members table of a group, with one Leader and three Members\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=6c4cd269\" alt=\"Tabulka Členové skupiny s jedním vedoucím a třemi členy\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=a51d7db7\" alt=\"Tabulka Členové skupiny s jedním vedoucím a třemi členy\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=b81ea0a1\" alt=\"The Members table of a group, with one Leader and three Members\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=cd3c6123\" alt=\"The Members table of a group, with one Leader and three Members\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=b81ea0a1\" alt=\"Tabulka Členové skupiny s jedním vedoucím a třemi členy\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=cd3c6123\" alt=\"Tabulka Členové skupiny s jedním vedoucím a třemi členy\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/person-light.webp?v=59c78509\" alt=\"The Details tab of a Person: name, membership, status, family, marital status and spouse\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/person-dark.webp?v=3dc27d2b\" alt=\"The Details tab of a Person: name, membership, status, family, marital status and spouse\">"
@@ -4187,16 +4191,16 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/rolodex-light.webp?v=006ee884\" alt=\"Rolodex: vyhledávací pole, filtry a první karty\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/rolodex-dark.webp?v=0177c44a\" alt=\"Rolodex: vyhledávací pole, filtry a první karty\">"
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=6c7f3da1\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=bad22467\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=6c7f3da1\" alt=\"Prosba o modlitbu: název, za koho je, žadatel, stav, typ, viditelnost, Naléhavé a počet modliteb\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=bad22467\" alt=\"Prosba o modlitbu: název, za koho je, žadatel, stav, typ, viditelnost, Naléhavé a počet modliteb\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=f72e8b9f\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=b63bac8b\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=f72e8b9f\" alt=\"Prosba o modlitbu: název, za koho je, žadatel, stav, typ, viditelnost, Naléhavé a počet modliteb\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=b63bac8b\" alt=\"Prosba o modlitbu: název, za koho je, žadatel, stav, typ, viditelnost, Naléhavé a počet modliteb\">"
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=3809bce9\" alt=\"A Prayer: the person, the date and the words of the prayer\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=cd61915c\" alt=\"A Prayer: the person, the date and the words of the prayer\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=3809bce9\" alt=\"Modlitba: osoba, datum a slova modlitby\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=cd61915c\" alt=\"Modlitba: osoba, datum a slova modlitby\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=62bf916c\" alt=\"A Prayer: the person, the date and the words of the prayer\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=7dee759e\" alt=\"A Prayer: the person, the date and the words of the prayer\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=62bf916c\" alt=\"Modlitba: osoba, datum a slova modlitby\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=7dee759e\" alt=\"Modlitba: osoba, datum a slova modlitby\">"
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=cc8f0485\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=eb3011ed\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=cc8f0485\" alt=\"Verš k zapamatování: uživatel, odkaz na verš, překlad, pokrok a Zapamatováno\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=eb3011ed\" alt=\"Verš k zapamatování: uživatel, odkaz na verš, překlad, pokrok a Zapamatováno\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=97721e1e\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=07e08dbb\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=97721e1e\" alt=\"Verš k zapamatování: uživatel, odkaz na verš, překlad, pokrok a Zapamatováno\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=07e08dbb\" alt=\"Verš k zapamatování: uživatel, odkaz na verš, překlad, pokrok a Zapamatováno\">"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-reader-light.webp?v=91f59f9b\" alt=\"The Bible page: the translation, book and chapter at the top, and Genesis 1\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-reader-dark.webp?v=f6426263\" alt=\"The Bible page: the translation, book and chapter at the top, and Genesis 1\">"
@@ -18702,6 +18706,10 @@ msgstr "Jméno {0} má v domácnosti více osob. Vyberte Omezenou osobu."
 msgid "Most Times a Month"
 msgstr "Nejvíce za měsíc"
 
+#. Paragraph text in the Manual: Website Workspace
+msgid "Most boxes that you tick, such as <b>Publish</b>, only decide what a page shows, so they have no badge. A box has one when a page shows whether it's ticked, such as <b>All Day</b> on an Event."
+msgstr "Většina zaškrtávacích políček, například <b>Zveřejnit</b>, jen určuje, co stránka zobrazuje, a proto znak nemá. Políčko má znak, když stránka ukazuje, zda je zaškrtnuté, například <b>Celý den</b> u Setkání."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Most church events repeat: the Sunday service every week, the women's Bible study every other Tuesday, the elders' meeting on the first Monday of the month. You set up the event once, and Churchit makes each occurrence for you."
 msgstr "Většina sborových setkání se opakuje: nedělní bohoslužba každý týden, ženská biblická hodina každé druhé úterý, schůze starších první pondělí v měsíci. Setkání nastavte jednou a Churchit za vás vytvoří každý výskyt."
@@ -27401,6 +27409,14 @@ msgid "There are two other statuses. <b>Cancelled</b> frees the room, and anyone
 msgstr "Další stavy: <b>Zrušeno</b> uvolní místnost a může ho nastavit každý, kdo smí rezervaci změnit. <b>Dokončeno</b> označuje rezervaci, která už skončila. Zamítnutou rezervaci může znovu otevřít jen schvalovatel."
 
 #, python-brace-format
+msgid "There is already a belief called {0}. Give this belief another name."
+msgstr "Článek víry s názvem {0} už existuje. Dejte tomuto článku víry jiný název."
+
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "Postup následného kontaktu s názvem {0} už existuje. Dejte tomuto postupu jiný název."
+
+#, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
 msgstr "Fond s názvem {0} už existuje. Dejte tomuto fondu jiný název."
 
@@ -27417,8 +27433,20 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "Misionář s názvem {0} už existuje. Dejte tomuto misionáři jiný název."
 
 #, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "Cesta s názvem {0} už existuje. Dejte této cestě jiný název."
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "Místnost s názvem {0} už existuje. Dejte této místnosti jiný název."
+
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "Série kázání s názvem {0} už existuje. Dejte této sérii jiný název."
+
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "Příjemce platby s názvem {0} už existuje. Dejte tomuto příjemci jiný název."
 
 msgid "There is no church yet. Create the church record first."
 msgstr "Zatím není žádný sbor. Nejprve vytvořte záznam sboru."

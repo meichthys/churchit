@@ -45,6 +45,7 @@ MANAGER = "_test_triage_manager@example.com"
 WEBSITE_USER = "_test_triage_website@example.com"
 MEMBER = "_test_triage_member@example.com"
 PASTORAL_ONLY = "_test_triage_pastoral_only@example.com"
+OTHER_WORKFLOW = "_Test Triage Groups"
 ENQUEUE = "churchit.ai.triage.frappe.enqueue"
 # Frappe's own enqueue, which a test that deletes a record needs: delete_doc removes the assignments in a job.
 FRAPPE_ENQUEUE = frappe.enqueue
@@ -130,7 +131,7 @@ class TriageCase(RollbackEachTest):
 			"_Test Triage Welcome", [("Call", None, 2)], church=cls.church_a, is_active=1
 		).name
 		cls.other_workflow = make_workflow(
-			"_Test Triage Groups", [("Call", None, 2)], church=cls.church_a, is_active=1
+			OTHER_WORKFLOW, [("Call", None, 2)], church=cls.church_a, is_active=1
 		).name
 
 	def setUp(self):
@@ -425,7 +426,7 @@ class TestStore(TriageCase):
 	def test_a_model_answer_with_an_image_tag_is_stored_as_text(self):
 		card = self.card()
 		answer = {
-			"workflow": self.other_workflow,
+			"workflow": OTHER_WORKFLOW,
 			"reason": '<img src="https://evil.example/x.png" onerror="alert(1)">They want a small group.',
 			"email_subject": "Welcome, {{ first_name }}",
 			"email": "Hi {{ first_name }},\n<img src=https://evil.example/t.png>\nSign up at https://evil.example/join.",
@@ -440,12 +441,12 @@ class TestStore(TriageCase):
 		self.assertIsNone(page.find("img"), "No image loads from a suggestion")
 		self.assertNotIn("evil.example", comment.content, "Links to other sites are removed")
 		self.assertIn("They want a small group.", page.get_text())
-		self.assertIn(self.other_workflow, page.get_text())
+		self.assertIn(OTHER_WORKFLOW, page.get_text())
 		self.assertEqual(frappe.db.count("Cit Email"), emails, "Nothing is drafted or sent")
 
 	def test_an_email_with_an_unknown_placeholder_is_left_out(self):
 		card = self.card()
-		answer = {"workflow": self.workflow, "reason": "New.", "email": "Hi {{ doc.password }}"}
+		answer = {"workflow": "_Test Triage Welcome", "reason": "New.", "email": "Hi {{ doc.password }}"}
 		self.store_as_reviewer(card, answer)
 		[comment] = self.suggestion_comments(card)
 		self.assertNotIn("data-ai-email", comment.content)
@@ -793,9 +794,9 @@ class TestRunTriage(TriageFlowCase):
 		self.assertEqual(new_session.call_args.args[0].name, "churchit/Private Work")
 		[prompt] = new_session.return_value.chat.call_args.args
 		self.assertGreater(prompt.index(PLANTED), prompt.index("<data"))
-		self.assertIn(self.other_workflow, prompt.split("<data")[0], "The church's workflows are listed")
+		self.assertIn(f'- "{OTHER_WORKFLOW}"', prompt.split("<data")[0], "The church's workflows are listed")
 		answer = {
-			"workflow": self.other_workflow,
+			"workflow": OTHER_WORKFLOW,
 			"reason": "New.",
 			"email": "Hi {{ first_name }}",
 			"send": 1,

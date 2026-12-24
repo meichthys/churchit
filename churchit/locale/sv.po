@@ -1785,6 +1785,10 @@ msgstr "- Skriv inga rader i Huvudboken för hand: saldot följer raderna. Anvä
 msgid "- Drag the pin to the exact spot on the map."
 msgstr "- Dra nålen till den exakta platsen på kartan."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- Each church picks its own names for records such as ministries, vendors and sermon series, so two churches can each have a sermon series called Easter. One church can't have two, and a shared one can't repeat a name that any church uses. An ID can end with the church's <b>Abbreviation</b>, such as Easter - BC, but the name shows as you typed it."
+msgstr "- Varje kyrka väljer själv namn på poster som verksamheter, betalningsmottagare och predikoserier, så två kyrkor kan ha var sin predikoserie som heter Påsk. En kyrka kan inte ha två, och en delad serie kan inte upprepa ett namn som någon kyrka använder. Ett ID kan sluta med kyrkans <b>Förkortning</b>, till exempel Påsk - BC, men namnet visas som du skrev det."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, just as they got it. The Church Email lists its copies in its own timeline."
 msgstr "- Varje kopia visas på tidslinjen i personens formulär Person, så som personen fick den. Församlingsutskicket listar sina kopior på sin egen tidslinje."
@@ -2880,8 +2884,8 @@ msgid "1. Open <b>Background Checks</b> and click <b>Add Background Check</b>.<b
 msgstr "1. Öppna <b>Bakgrundskontroller</b> och klicka på <b>Lägg till bakgrundskontroll</b>.<br>2. Välj personen och typ av bakgrundskontroll: Brottsregister, Register över sexualbrottsdömda, Utdrag om övergrepp mot barn, Körhistorik, Utbildning i trygghet för barn eller din egen.<br>3. Notera leverantören och deras referensnummer, och bifoga rapporten om du har den.<br>4. Flytta <b>Status</b> från <b>Begärd</b> till <b>Väntande</b> till <b>Utan anmärkning</b> eller <b>Med anmärkning</b>. Ett resultat kräver ett <b>Slutfört den</b>-datum."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
-msgstr "1. Öppna <b>Trospunkter</b> och klicka på <b>Lägg till trospunkt</b>.<br>2. Skriv <b>Titeln</b> och <b>Text om trospunkten</b>. Varje titel måste vara unik.<br>3. Skriv <b>Bibelhänvisningarna</b>, till exempel Romans 3:23; Ephesians 2:8-9. De visas under texten på webbplatsen.<br>4. Kryssa i <b>Publicera</b> för att visa den på webbplatsen och spara."
+msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs in the same church can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
+msgstr "1. Öppna <b>Trospunkter</b> och klicka på <b>Lägg till trospunkt</b>.<br>2. Skriv <b>Titeln</b> och <b>Text om trospunkten</b>. Varje titel måste vara unik inom en och samma kyrka.<br>3. Skriv <b>Bibelhänvisningarna</b>, till exempel Romans 3:23; Ephesians 2:8-9. De visas under texten på webbplatsen.<br>4. Kryssa i <b>Publicera</b> för att visa den på webbplatsen och spara."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "1. Open <b>Bible Memory Items</b> and click <b>Assign a Passage</b>.<br>2. Type the passage and choose its translation. You can only choose a translation that you can read.<br>3. Pick a <a href=\"/desk/manual%3A-people\">Group</a>, a <b>User</b>, or both, and click <b>Assign</b>."
@@ -3210,8 +3214,8 @@ msgid "2. Type the <b>Client ID</b> and <b>Client Secret</b> the other system gi
 msgstr "2. Skriv <b>Klient-ID</b> och <b>Klienthemlighet</b> som det andra systemet ger dig. För Keycloak skriver du realmens adress i <b>Bas-URL</b>. För Anpassad skriver du ett <b>Leverantörsnamn</b> på ett ord, till exempel authentik, <b>Auktoriserings-URL</b>, <b>Åtkomsttoken-URL</b> och <b>API-slutpunkt</b>, och sätter <b>Omdirigerings-URL</b> till /api/method/frappe.integrations.oauth2_logins.custom/authentik."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "2. Type the <b>Title</b>. Two sermons can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
-msgstr "2. Skriv <b>Titel</b>. Två predikningar kan inte ha samma titel. Om du vill hålla en predikan igen lägger du till det nya datumet i dess Presentationshistorik, eller lägger till året eller serien i den nya titeln."
+msgid "2. Type the <b>Title</b>. Two sermons in the same church can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
+msgstr "2. Skriv <b>Titel</b>. Två predikningar i samma kyrka kan inte ha samma titel. Om du vill hålla en predikan igen lägger du till det nya datumet i dess Presentationshistorik, eller lägger till året eller serien i den nya titeln."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Type the title, the <b>CCLI</b> number if you know it, and the <b>Authors</b> (the writers of the words and the music)."
@@ -4031,8 +4035,8 @@ msgid "<i><a href=\"https://docs.churchit.app/manual/people/follow-up\" target=\
 msgstr "<i><a href=\"https://docs.churchit.app/manual/people/follow-up\" target=\"_blank\">Se diagrammet i den digitala handboken</a></i>"
 
 #. Paragraph text in the Manual: Communications Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=c3fe293f\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=608bf200\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=c3fe293f\" alt=\"Ett församlingsblad: dess samling, datum, omslagsbild, veckans bibelvers och Visa i portalen\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=608bf200\" alt=\"Ett församlingsblad: dess samling, datum, omslagsbild, veckans bibelvers och Visa i portalen\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=a3f0aa89\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=8c22f009\" alt=\"A Bulletin: its event, date, cover image, verse of the week and Show in Portal\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/bulletins-light.webp?v=a3f0aa89\" alt=\"Ett församlingsblad: dess samling, datum, omslagsbild, veckans bibelvers och Visa i portalen\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/bulletins-dark.webp?v=8c22f009\" alt=\"Ett församlingsblad: dess samling, datum, omslagsbild, veckans bibelvers och Visa i portalen\">"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/communications/church-emails-light.webp?v=eaed5231\" alt=\"A draft Church Email: Send As, Purpose, Status and Send At\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/communications/church-emails-dark.webp?v=c3073826\" alt=\"A draft Church Email: Send As, Purpose, Status and Send At\">"
@@ -4059,8 +4063,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/expenses-light.webp?v=e62038d9\" alt=\"En utgift: titel, datum, belopp, typ och fond\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/expenses-dark.webp?v=97619885\" alt=\"En utgift: titel, datum, belopp, typ och fond\">"
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=a91c9ba6\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=9e72db33\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=a91c9ba6\" alt=\"En fond: dess namn, beskrivning och saldo, och om den tar emot onlinegåvor och är avdragsgill\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=9e72db33\" alt=\"En fond: dess namn, beskrivning och saldo, och om den tar emot onlinegåvor och är avdragsgill\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=d379e31b\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=269b9120\" alt=\"A Fund: its name, description and balance, and whether it takes online gifts and is tax deductible\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/funds-light.webp?v=d379e31b\" alt=\"En fond: dess namn, beskrivning och saldo, och om den tar emot onlinegåvor och är avdragsgill\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/funds-dark.webp?v=269b9120\" alt=\"En fond: dess namn, beskrivning och saldo, och om den tar emot onlinegåvor och är avdragsgill\">"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/finances/pledges-light.webp?v=45aca028\" alt=\"A Pledge Campaign: its title, fund, dates and goal amount\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/finances/pledges-dark.webp?v=2f17e2e5\" alt=\"A Pledge Campaign: its title, fund, dates and goal amount\">"
@@ -4103,20 +4107,20 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-check-ins-light.webp?v=4e6b90ba\" alt=\"Incheckningsstationen: en sökning efter Bethlehem visar familjen, med en person som redan är incheckad, två valda personer och Checka in (2)\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-check-ins-dark.webp?v=3f96578f\" alt=\"Incheckningsstationen: en sökning efter Bethlehem visar familjen, med en person som redan är incheckad, två valda personer och Checka in (2)\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=b3ab12e1\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=caae27ea\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=b3ab12e1\" alt=\"En anmälan till samling: samlingen, personen, Deltar, statusen och anteckningarna\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=caae27ea\" alt=\"En anmälan till samling: samlingen, personen, Deltar, statusen och anteckningarna\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=f027ff83\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=c3a0b70e\" alt=\"An Event Sign-Up: the event, the person, Attending, the status and the notes\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/event-sign-ups-light.webp?v=f027ff83\" alt=\"En anmälan till samling: samlingen, personen, Deltar, statusen och anteckningarna\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/event-sign-ups-dark.webp?v=c3a0b70e\" alt=\"En anmälan till samling: samlingen, personen, Deltar, statusen och anteckningarna\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=cd5f2ed1\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=f1968592\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=cd5f2ed1\" alt=\"Fliken Detaljer i en samling: typ, namn, datum och tid, verksamhet, grupp och adress\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=f1968592\" alt=\"Fliken Detaljer i en samling: typ, namn, datum och tid, verksamhet, grupp och adress\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=dc7e0857\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=07ae0397\" alt=\"The Details tab of an Event: type, name, date and time, ministry, group and address\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/events-light.webp?v=dc7e0857\" alt=\"Fliken Detaljer i en samling: typ, namn, datum och tid, verksamhet, grupp och adress\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/events-dark.webp?v=07ae0397\" alt=\"Fliken Detaljer i en samling: typ, namn, datum och tid, verksamhet, grupp och adress\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/ministries-light.webp?v=9196fb02\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/ministries-dark.webp?v=c0c70c71\" alt=\"A Ministry: its name, group, team coordinator, status and total expenses\">"
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/ministries-light.webp?v=9196fb02\" alt=\"En verksamhet: dess namn, grupp, teamkoordinator, status och totala utgifter\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/ministries-dark.webp?v=c0c70c71\" alt=\"En verksamhet: dess namn, grupp, teamkoordinator, status och totala utgifter\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=312b1cf2\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=e0e06746\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=312b1cf2\" alt=\"Ett frågeformulär: dess titel och beskrivning, och tabellen Frågor med varje svarstyp\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=e0e06746\" alt=\"Ett frågeformulär: dess titel och beskrivning, och tabellen Frågor med varje svarstyp\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=0288e93f\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=bcd25786\" alt=\"A Question Set: its title and description, and the Questions table with each answer type\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/question-sets-light.webp?v=0288e93f\" alt=\"Ett frågeformulär: dess titel och beskrivning, och tabellen Frågor med varje svarstyp\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/question-sets-dark.webp?v=bcd25786\" alt=\"Ett frågeformulär: dess titel och beskrivning, och tabellen Frågor med varje svarstyp\">"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/ministries/songs-light.webp?v=a0994e9b\" alt=\"The Details tab of a Song: title, CCLI number, authors, default key, tempo and time signature\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/ministries/songs-dark.webp?v=c54771a4\" alt=\"The Details tab of a Song: title, CCLI number, authors, default key, tempo and time signature\">"
@@ -4167,16 +4171,16 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"Ett behandlat kontaktkort: gästens namn, e-postadress och telefon samt personen som det skapade\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"Ett behandlat kontaktkort: gästens namn, e-postadress och telefon samt personen som det skapade\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=8e7aa638\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=d1992e1e\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=8e7aa638\" alt=\"En familj: dess namn och huvudkontakt, och tabellen Familjemedlemmar med varje roll i hushållet\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=d1992e1e\" alt=\"En familj: dess namn och huvudkontakt, och tabellen Familjemedlemmar med varje roll i hushållet\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"En familj: dess namn och huvudkontakt, och tabellen Familjemedlemmar med varje roll i hushållet\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"En familj: dess namn och huvudkontakt, och tabellen Familjemedlemmar med varje roll i hushållet\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/follow-up-light.webp?v=60ffe6ce\" alt=\"A follow-up board, with cards in the Welcome Call and Coffee Invitation steps\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/follow-up-dark.webp?v=6eba8201\" alt=\"A follow-up board, with cards in the Welcome Call and Coffee Invitation steps\">"
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/follow-up-light.webp?v=60ffe6ce\" alt=\"En uppföljningstavla, med kort i stegen Välkomstsamtal och Kaffeinbjudan\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/follow-up-dark.webp?v=6eba8201\" alt=\"En uppföljningstavla, med kort i stegen Välkomstsamtal och Kaffeinbjudan\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=6c4cd269\" alt=\"The Members table of a group, with one Leader and three Members\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=a51d7db7\" alt=\"The Members table of a group, with one Leader and three Members\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=6c4cd269\" alt=\"Tabellen Medlemmar i en grupp, med en ledare och tre medlemmar\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=a51d7db7\" alt=\"Tabellen Medlemmar i en grupp, med en ledare och tre medlemmar\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=b81ea0a1\" alt=\"The Members table of a group, with one Leader and three Members\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=cd3c6123\" alt=\"The Members table of a group, with one Leader and three Members\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/group-light.webp?v=b81ea0a1\" alt=\"Tabellen Medlemmar i en grupp, med en ledare och tre medlemmar\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/group-dark.webp?v=cd3c6123\" alt=\"Tabellen Medlemmar i en grupp, med en ledare och tre medlemmar\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/person-light.webp?v=59c78509\" alt=\"The Details tab of a Person: name, membership, status, family, marital status and spouse\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/person-dark.webp?v=3dc27d2b\" alt=\"The Details tab of a Person: name, membership, status, family, marital status and spouse\">"
@@ -4187,16 +4191,16 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/rolodex-light.webp?v=006ee884\" alt=\"Rolodex: sökfältet, filtren och de första korten\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/rolodex-dark.webp?v=0177c44a\" alt=\"Rolodex: sökfältet, filtren och de första korten\">"
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=6c7f3da1\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=bad22467\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=6c7f3da1\" alt=\"Ett förbönsämne: titel, vem det gäller, sökande, status, typ, synlighet, Brådskande och antal böner\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=bad22467\" alt=\"Ett förbönsämne: titel, vem det gäller, sökande, status, typ, synlighet, Brådskande och antal böner\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=f72e8b9f\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=b63bac8b\" alt=\"A Prayer Request: title, who it is for, requester, status, type, visibility, Urgent and the number of prayers\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayer-request-light.webp?v=f72e8b9f\" alt=\"Ett förbönsämne: titel, vem det gäller, sökande, status, typ, synlighet, Brådskande och antal böner\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayer-request-dark.webp?v=b63bac8b\" alt=\"Ett förbönsämne: titel, vem det gäller, sökande, status, typ, synlighet, Brådskande och antal böner\">"
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=3809bce9\" alt=\"A Prayer: the person, the date and the words of the prayer\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=cd61915c\" alt=\"A Prayer: the person, the date and the words of the prayer\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=3809bce9\" alt=\"En bön: personen, datumet och bönens ord\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=cd61915c\" alt=\"En bön: personen, datumet och bönens ord\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=62bf916c\" alt=\"A Prayer: the person, the date and the words of the prayer\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=7dee759e\" alt=\"A Prayer: the person, the date and the words of the prayer\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/prayers/prayers-light.webp?v=62bf916c\" alt=\"En bön: personen, datumet och bönens ord\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/prayers/prayers-dark.webp?v=7dee759e\" alt=\"En bön: personen, datumet och bönens ord\">"
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=cc8f0485\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=eb3011ed\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=cc8f0485\" alt=\"Ett bibelord att lära in: användaren, referensen, översättningen, framstegen och Memorerad\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=eb3011ed\" alt=\"Ett bibelord att lära in: användaren, referensen, översättningen, framstegen och Memorerad\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=97721e1e\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=07e08dbb\" alt=\"A Bible Memory Item: the user, the reference, the translation, the progress and Memorized\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-memory-light.webp?v=97721e1e\" alt=\"Ett bibelord att lära in: användaren, referensen, översättningen, framstegen och Memorerad\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-memory-dark.webp?v=07e08dbb\" alt=\"Ett bibelord att lära in: användaren, referensen, översättningen, framstegen och Memorerad\">"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/study/bible-reader-light.webp?v=91f59f9b\" alt=\"The Bible page: the translation, book and chapter at the top, and Genesis 1\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/study/bible-reader-dark.webp?v=f6426263\" alt=\"The Bible page: the translation, book and chapter at the top, and Genesis 1\">"
@@ -18702,6 +18706,10 @@ msgstr "Fler än en person i hushållet heter {0}. Välj Person med förbud."
 msgid "Most Times a Month"
 msgstr "Högsta antal gånger per månad"
 
+#. Paragraph text in the Manual: Website Workspace
+msgid "Most boxes that you tick, such as <b>Publish</b>, only decide what a page shows, so they have no badge. A box has one when a page shows whether it's ticked, such as <b>All Day</b> on an Event."
+msgstr "De flesta rutor som du kryssar i, till exempel <b>Publicera</b>, avgör bara vad en sida visar, så de har inget märke. En ruta har ett märke när en sida visar om den är ikryssad, till exempel <b>Hela dagen</b> på en Samling."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Most church events repeat: the Sunday service every week, the women's Bible study every other Tuesday, the elders' meeting on the first Monday of the month. You set up the event once, and Churchit makes each occurrence for you."
 msgstr "De flesta samlingar i församlingen upprepas: söndagsgudstjänsten varje vecka, kvinnornas bibelstudium varannan tisdag, äldstemötet den första måndagen i månaden. Ställ in samlingen en gång så skapar Churchit varje tillfälle åt dig."
@@ -27401,6 +27409,14 @@ msgid "There are two other statuses. <b>Cancelled</b> frees the room, and anyone
 msgstr "Andra statusar: <b>Annullerad</b> frigör lokalen, och den som får ändra bokningen kan sätta den. <b>Klar</b> markerar en bokning som är över. En nekad bokning kan bara öppnas på nytt av en godkännare."
 
 #, python-brace-format
+msgid "There is already a belief called {0}. Give this belief another name."
+msgstr "Det finns redan en trospunkt som heter {0}. Ge den här trospunkten ett annat namn."
+
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "Det finns redan ett uppföljningsflöde som heter {0}. Ge det här flödet ett annat namn."
+
+#, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
 msgstr "Det finns redan en fond som heter {0}. Ge den här fonden ett annat namn."
 
@@ -27417,8 +27433,20 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "Det finns redan en missionär som heter {0}. Ge den här missionären ett annat namn."
 
 #, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "Det finns redan en församlingsväg som heter {0}. Ge den här församlingsvägen ett annat namn."
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "Det finns redan en lokal som heter {0}. Ge den här lokalen ett annat namn."
+
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "Det finns redan en predikoserie som heter {0}. Ge den här serien ett annat namn."
+
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "Det finns redan en betalningsmottagare som heter {0}. Ge den här betalningsmottagaren ett annat namn."
 
 msgid "There is no church yet. Create the church record first."
 msgstr "Det finns ingen församling än. Skapa församlingsposten först."
