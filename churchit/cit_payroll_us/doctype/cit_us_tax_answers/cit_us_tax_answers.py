@@ -44,6 +44,8 @@ class CitUSTaxAnswers(Document):
 		self.refuse_a_second_from_this_day()
 		self.refuse_a_change_after_a_payday()
 		self.refuse_a_form_to_come()
+		if self.is_calculated and not self.has_the_whole_w4:
+			frappe.throw(_("Type the day the Form W-4 was signed, and the filing status on it."))
 
 	def on_trash(self):
 		self.refuse_past_a_payday(self.from_date)
@@ -56,6 +58,16 @@ class CitUSTaxAnswers(Document):
 	def is_calculated(self) -> bool:
 		"""True when Churchit works out the tax. Otherwise the treasurer types each amount."""
 		return self.is_minister and not self.is_rare_case
+
+	@property
+	def has_the_whole_w4(self) -> bool:
+		"""True when nothing is missing on the Form W-4 to withhold federal tax, or none is withheld."""
+		if not self.withhold_federal_tax:
+			return True
+		if not self.w4_signed_on:
+			return False
+		is_old_form = getdate(self.w4_signed_on) < NEW_FORM_SINCE
+		return bool(self.old_marital_status if is_old_form else self.filing_status)
 
 	def refuse_a_second_from_this_day(self):
 		other = {"worker": self.worker, "from_date": self.from_date, "name": ("!=", self.name or "")}

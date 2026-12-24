@@ -9,6 +9,11 @@ frappe.listview_settings["Cit Payroll Due Item"] = {
 	has_indicator_for_draft: true,
 	has_indicator_for_cancelled: true,
 	add_fields: ["item_type"],
+	formatters: {
+		// A form has no amount.
+		amount: (value, _df, doc) =>
+			doc.item_type === "Form" ? "" : format_currency(value),
+	},
 	get_indicator(doc) {
 		if (doc.docstatus === 0)
 			return [__("To Do"), "orange", "docstatus,=,0"];

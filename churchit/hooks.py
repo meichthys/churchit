@@ -155,6 +155,8 @@ doctype_js = {
 doctype_list_js = {
 	# Names each notification as the manuals do, not by its subject template.
 	"Notification": "public/js/notification_list.js",
+	# Asks for a worker and their US tax answers in one window.
+	"Cit Payroll Worker": "cit_payroll_us/add_worker.js",
 }
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
