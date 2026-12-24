@@ -231,6 +231,13 @@ class TestEventCheckIn(FrappeTestCase):
 		with self.assertRaises(ValidationError):
 			print_name_tags()
 
+	def test_print_name_tags_takes_only_names(self):
+		"""Frappe searches with a filter, and its refusal would say whether another church's code starts with an A."""
+		(name,) = check_in_persons(self.event.name, [self.person.name])
+		for check_in in ({"name": name}, [["name", "=", name]]):
+			with self.subTest(check_in=check_in), self.assertRaises(TypeError):
+				print_name_tags(json.dumps([check_in]))
+
 	def test_print_name_tags_refuses_get(self):
 		"""With a network printer it prints at once, so another site's GET must not start it.
 

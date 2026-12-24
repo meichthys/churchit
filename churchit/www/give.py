@@ -5,7 +5,7 @@ from urllib.parse import urlencode
 
 import frappe
 from frappe import _
-from frappe.utils import flt, get_fullname, sbool
+from frappe.utils import cstr, flt, get_fullname, sbool
 
 from churchit.church_scope import church_filters
 from churchit.cit_finances.doctype.cit_fund.cit_fund import get_default_fund
@@ -33,13 +33,13 @@ def get_context(context):
 	context.currency = get_currency()
 	context.thank_you_message = settings.get_thank_you_message(church)
 	context.other_ways_to_give = settings.get_other_ways_to_give(church)
-	context.success = frappe.form_dict.get("success")
+	context.success = cstr(frappe.form_dict.get("success"))
 
 	# When anonymous giving is off, the giver must log in so the gift links to a Person.
 	# The login returns to the give link's church, fund and amount.
 	if context.enabled and not settings.allow_anonymous and frappe.session.user == "Guest":
 		link = {
-			key: frappe.form_dict[key] for key in ("church", "fund", "amount") if frappe.form_dict.get(key)
+			key: value for key in ("church", "fund", "amount") if (value := cstr(frappe.form_dict.get(key)))
 		}
 		page = "/give?" + urlencode(link) if link else "/give"
 		frappe.local.flags.redirect_location = "/login?" + urlencode({"redirect-to": page}, safe="/")
@@ -54,7 +54,7 @@ def get_context(context):
 		order_by="fund",
 	)
 	# A give link (?fund=&amount=) chooses only a fund this page offers.
-	chosen_fund = frappe.form_dict.get("fund") or get_default_fund(church)
+	chosen_fund = cstr(frappe.form_dict.get("fund")) or get_default_fund(church)
 	context.default_fund = chosen_fund if chosen_fund in {fund.name for fund in context.funds} else None
 	amount = flt(frappe.form_dict.get("amount"))
 	context.amount = amount if amount > 0 else None

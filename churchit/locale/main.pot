@@ -1913,7 +1913,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- A leader never sees a case about themselves."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -2178,7 +2178,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -7408,7 +7408,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -9075,6 +9075,11 @@ msgstr ""
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr ""
 
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr ""
+
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
@@ -9188,6 +9193,11 @@ msgstr ""
 
 #: churchit/cit_ministries/doctype/cit_event/cit_event.js:152
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
+msgstr ""
+
+#: churchit/table_rows.py:48
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
 msgstr ""
 
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
@@ -22564,6 +22574,10 @@ msgstr ""
 msgid "Invalid mode for completion"
 msgstr ""
 
+#: churchit/client.py:68
+msgid "Invalid request arguments"
+msgstr ""
+
 #: churchit/cit_people/doctype/cit_person/cit_person.py:816
 msgid "Invitation Sent"
 msgstr ""
@@ -26980,7 +26994,7 @@ msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
+msgid "Only a System Manager can give one of these positions to a person who has a login, let them hold it for longer, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
 msgstr ""
 
 #: churchit/cit_people/position_profiles.py:102
@@ -26996,6 +27010,10 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_position_type/cit_position_type.py:48
 #, python-brace-format
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
+msgstr ""
+
+#: churchit/cit_people/doctype/cit_person/cit_person.py:648
+msgid "Only a System Manager can take your own login off a person."
 msgstr ""
 
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.py:98
@@ -27215,9 +27233,9 @@ msgstr ""
 msgid "Only the team sees these notes, on the Ministry Team page. They're never printed in the bulletin."
 msgstr ""
 
-#: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.py:114
+#: churchit/confidential.py:69
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
 msgstr ""
 
 #: churchit/portal/care.py:103
@@ -27636,6 +27654,11 @@ msgstr ""
 #. Missionary'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:103
 msgid "Other records about this missionary, such as people, events or collections."
+msgstr ""
+
+#: churchit/confidential.py:139
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -30246,6 +30269,11 @@ msgstr ""
 msgid "Records"
 msgstr ""
 
+#: churchit/confidential.py:160
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr ""
+
 #. Description of a step in the Form Tour 'Visitation Log'
 #: churchit/cit_people/form_tour/visitation_log/visitation_log.json
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
@@ -30742,6 +30770,11 @@ msgstr ""
 #: churchit/cit_operations/sidebar/operations/operations.json:130
 #: churchit/cit_prayers/sidebar/prayers/prayers.json:98
 msgid "Reports"
+msgstr ""
+
+#: churchit/confidential.py:81
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -31554,6 +31587,11 @@ msgstr ""
 #: churchit/cit_ministries/doctype/cit_song/cit_song.js:84
 #: churchit/cit_ministries/doctype/cit_song/cit_song.js:161
 msgid "Save the song first."
+msgstr ""
+
+#: churchit/table_rows.py:32
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
 msgstr ""
 
 #: churchit/cit_people/page/rolodex/rolodex.js:1135

@@ -3,10 +3,12 @@
 
 """A position's Role Profile follows the people who hold it, and only a System Manager gives it out."""
 
+import json
 from unittest.mock import patch
 
 import frappe
 from frappe.utils import add_days, today
+from frappe.website.doctype.web_form.web_form import accept
 
 from churchit.cit_people.accounts import link_portal_user
 from churchit.cit_people.member_access import is_portal_member
@@ -169,6 +171,63 @@ class TestOnlyASystemManagerGivesTheProfile(PositionProfilesTestCase):
 
 		person.user = login
 		with self.assertRaisesRegex(frappe.PermissionError, "link a login"):
+			person.save()
+
+	def test_a_web_form_does_not_give_the_position_or_the_login_either(self):
+		"""A web form saves past the permissions of the person who fills it in."""
+		self.addCleanup(frappe.flags.pop, "in_web_form", None)
+		member = make_login("_test_profile_web_form@example.com")
+		fields = (("first_name", "Data"), ("user", "Link"), ("positions", "Table"))
+		form = frappe.get_doc(
+			{
+				"doctype": "Web Form",
+				"title": "_Test Profile Form",
+				"doc_type": "Cit Person",
+				"published": 1,
+				"login_required": 1,
+				"web_form_fields": [{"fieldname": name, "fieldtype": kind} for name, kind in fields],
+			}
+		).insert()
+		answers = {"first_name": "_Test Profile Web", "user": member, "positions": [position(LEADER)]}
+
+		frappe.set_user(member)
+		with self.assertRaisesRegex(frappe.PermissionError, "link a login"):
+			accept(form.name, json.dumps(answers))
+		frappe.set_user("Administrator")
+		self.assertNotIn(PROFILE, frappe.get_roles(member))
+
+	def test_the_office_cannot_give_the_position_for_longer(self):
+		"""A System Manager gave it from a later day, or up to one."""
+		next_week, next_month = add_days(today(), 7), add_days(today(), 30)
+		for dates, longer in (
+			((next_month, None), ({"start_date": today()}, {"start_date": next_week}, {"start_date": None})),
+			(("2024-01-01", next_week), ({"end_date": None}, {"end_date": next_month})),
+		):
+			member = make_login(f"_test_profile_{len(longer)}@example.com")
+			rows = [position(LEADER, *dates)]
+			name = make_person("_Test Profile", "Limited", user=member, positions=rows).name
+			frappe.set_user(self.office)
+			for values in longer:
+				person = frappe.get_doc("Cit Person", name)
+				person.positions[0].update(values)
+				with self.assertRaisesRegex(frappe.PermissionError, "give the position", msg=values):
+					person.save()
+			frappe.set_user("Administrator")
+
+	def test_the_office_corrects_the_dates_of_the_position(self):
+		member = make_login("_test_profile_dates@example.com")
+		rows = [position(LEADER, "2024-01-01", add_days(today(), 30))]
+		name = make_person("_Test Profile", "Dates", user=member, positions=rows).name
+
+		frappe.set_user(self.office)
+		person = frappe.get_doc("Cit Person", name)
+		for values in (
+			{"start_date": "2023-06-01"},
+			{"start_date": None},
+			{"end_date": add_days(today(), 7)},
+			{"start_date": add_days(today(), 1)},
+		):
+			person.positions[0].update(values)
 			person.save()
 
 	def test_the_office_can_end_the_position(self):

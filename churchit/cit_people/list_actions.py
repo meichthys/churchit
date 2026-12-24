@@ -151,7 +151,10 @@ def mark_inactive(people: str | list[str], reason: str) -> frappe._dict:
 
 
 def parse_names(names: str | list[str]) -> list[str]:
-	"""Record names sent by the browser, each once, in the order given."""
+	"""Record names sent by the browser, each once, in the order given.
+
+	A dict or a list among them, which Frappe would search with, raises TypeError.
+	"""
 	return list(dict.fromkeys(frappe.parse_json(names)))
 
 

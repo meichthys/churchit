@@ -14,7 +14,10 @@ develop_version = "develop"
 expose_discovery_source = True
 
 update_website_context = "churchit.cit_website.context.update_website_context"
-before_request = ["churchit.cit_website.context.before_request"]
+before_request = [
+	"churchit.cit_website.context.before_request",
+	"churchit.client.refuse_filters_as_names",
+]
 
 fixtures = [
 	{
@@ -255,6 +258,7 @@ extend_doctype_class = {
 	"Notification": ["churchit.cit_communications.outgoing_email.EmailOnlyWithAnAccount"],
 	"Email Template": ["churchit.cit_communications.sending.ChurchNameInEmailTemplates"],
 	"Web Form Request": ["churchit.cit_people.details_link.ClosedToRestrictedChildren"],
+	"Auto Email Report": ["churchit.confidential.NeverMailsConfidentialReports"],
 }
 
 # website user home page (by Role)
@@ -332,6 +336,8 @@ never_skip_patches = [
 	"churchit.patches.v2_0.finish_rename_to_cit",
 ]
 
+before_login = "churchit.client.read_login_as_text"
+
 # Frappe collects the login notes on `on_login`, which runs before the session
 # is the user's, so it stores them for Guest and the desk shows none. Collect
 # them again once the session belongs to the user. A Website User's first login
@@ -348,7 +354,7 @@ setup_wizard_complete = [
 	"churchit.setup.setup_wizard.setup_wizard_complete",
 	"churchit.cit_study.bible_catalog.setup_wizard_complete",
 	"churchit.setup.sample_data.setup_wizard_complete",
-	"churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.setup_wizard_complete",
+	"churchit.confidential.setup_wizard_complete",
 ]
 
 # Uninstallation
@@ -366,7 +372,10 @@ before_app_install = [
 	"churchit.cit_setup.app_clashes.refuse_clashing_app",
 	"churchit.patches.after_install.remember_letter_head",
 ]
-after_app_install = "churchit.patches.after_install.keep_church_letter_head"
+after_app_install = [
+	"churchit.patches.after_install.keep_church_letter_head",
+	"churchit.cit_setup.app_order.put_payments_first",
+]
 
 # Integration Cleanup
 # -------------------
@@ -402,6 +411,7 @@ override_doctype_class = {
 # Hook on document methods and events
 
 has_permission = {
+	"*": "churchit.client.has_permission",
 	"Cit Person": [
 		"churchit.church_scope.refuse_changing_another_churches_people",
 		"churchit.cit_people.member_access.refuse_other_people_to_members",
@@ -423,8 +433,18 @@ has_permission = {
 	"Flow Agent": "churchit.ai.flow_switch.has_agent_permission",
 	"Flow Session": "churchit.ai.flow_switch.has_session_permission",
 	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.has_minutes_permission",
-	"Number Card": "churchit.cit_summary.card_access.has_card_permission",
+	"Number Card": [
+		"churchit.cit_summary.card_access.has_card_permission",
+		"churchit.confidential.has_subject_permission",
+	],
 	"Cit Discipline Case": "churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.has_case_permission",
+	# What users save beside a confidential record, such as a list filter with a name in it.
+	"Dashboard Chart": "churchit.confidential.has_subject_permission",
+	"Kanban Board": "churchit.confidential.has_subject_permission",
+	"List Filter": "churchit.confidential.has_subject_permission",
+	"Report": "churchit.confidential.has_subject_permission",
+	"ToDo": "churchit.confidential.has_subject_permission",
+	"Tag Link": "churchit.annotations.has_tag_permission",
 }
 
 # A portal member lists only their own Person, a Note Category limits who reads its
@@ -432,8 +452,9 @@ has_permission = {
 # lists only the files of their own groups and the pledges and sign-ups that name them
 # or that they made, and a user lists only their own push subscriptions. Church Staff list only
 # Published minutes, a user who reads only their own prayer or care requests gets no card that
-# counts every request, a leader lists no discipline case about themselves, and only an approver lists
-# the members linked to connected sites. Church scoping never uses this.
+# counts every request, a leader lists no discipline case about themselves, nobody lists a comment, a file,
+# a message or a tag on a record that they can't read, or what others saved beside a confidential one, and
+# only an approver lists the members linked to connected sites. Church scoping never uses this.
 permission_query_conditions = {
 	"Cit Person": "churchit.cit_people.member_access.person_query_conditions",
 	"Cit Family": "churchit.cit_people.member_access.family_query_conditions",
@@ -448,8 +469,26 @@ permission_query_conditions = {
 	"Cit Connected Site Member": "churchit.cit_people.connected_sites.member_query_conditions",
 	"Flow Agent": "churchit.ai.flow_switch.agent_query_conditions",
 	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.minutes_query_conditions",
-	"Number Card": "churchit.cit_summary.card_access.card_query_conditions",
-	"Cit Discipline Case": "churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.case_query_conditions",
+	"Number Card": [
+		"churchit.cit_summary.card_access.card_query_conditions",
+		"churchit.confidential.subject_query_conditions",
+	],
+	"Cit Discipline Case": [
+		"churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.case_query_conditions",
+		"churchit.confidential.reader_query_conditions",
+	],
+	"Comment": "churchit.annotations.annotation_query_conditions",
+	"Communication": "churchit.annotations.annotation_query_conditions",
+	"Dashboard Chart": "churchit.confidential.subject_query_conditions",
+	"File": [
+		"churchit.annotations.file_query_conditions",
+		"churchit.confidential.subject_query_conditions",
+	],
+	"Kanban Board": "churchit.confidential.subject_query_conditions",
+	"List Filter": "churchit.confidential.subject_query_conditions",
+	"Report": "churchit.confidential.subject_query_conditions",
+	"ToDo": "churchit.confidential.subject_query_conditions",
+	"Tag Link": "churchit.annotations.tag_query_conditions",
 }
 
 # A person's notes, visits, care requests, life events, transfers and connection cards show on their
@@ -486,26 +525,41 @@ doc_events = {
 	"*": {
 		# Only someone across every church changes a lookup that every church picks from (church_access.GLOBAL_LOOKUPS).
 		"validate": [
+			"churchit.table_rows.refuse_changing_a_row_alone",
+			"churchit.table_rows.refuse_rows_of_other_records",
 			"churchit.church_scope.ensure_church",
 			"churchit.cit_foundations.church_access.refuse_changing_global_lookup",
 		],
 		"before_rename": "churchit.cit_foundations.church_access.refuse_changing_global_lookup",
-		"before_cancel": "churchit.church_scope.refuse_changing_another_churches_record",
-		"before_update_after_submit": "churchit.church_scope.refuse_changing_another_churches_record",
+		"before_cancel": [
+			"churchit.table_rows.refuse_changing_a_row_alone",
+			"churchit.table_rows.refuse_rows_of_other_records",
+			"churchit.church_scope.refuse_changing_another_churches_record",
+		],
+		"before_update_after_submit": [
+			"churchit.table_rows.refuse_changing_a_row_alone",
+			"churchit.table_rows.refuse_rows_of_other_records",
+			"churchit.church_scope.refuse_changing_another_churches_record",
+		],
 		"on_update": "churchit.cit_people.summaries.on_change",
 		"on_cancel": "churchit.cit_people.summaries.on_change",
 		"on_trash": [
+			"churchit.table_rows.refuse_changing_a_row_alone",
 			"churchit.church_scope.refuse_deleting_another_churches_record",
 			"churchit.cit_foundations.church_access.refuse_changing_global_lookup",
 			"churchit.cit_people.summaries.on_change",
+			"churchit.confidential.keep_no_copy",
 		],
 	},
 	"Address": {
 		"validate": "churchit.cit_people.address_states.set_state",
 		"on_update": "churchit.cit_people.geocoding.queue_geocode",
 	},
+	"Auto Email Report": {
+		"validate": "churchit.confidential.refuse_mailing_reports",
+	},
 	"Comment": {
-		"validate": "churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.refuse_mentions_of_outsiders",
+		"validate": "churchit.confidential.refuse_mentions_of_outsiders",
 	},
 	"Communication": {
 		"after_insert": "churchit.cit_communications.bounces.record_bounce",
@@ -530,10 +584,14 @@ doc_events = {
 		"on_trash": "churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.clear_group",
 	},
 	"Notification Log": {
+		"before_insert": "churchit.confidential.name_only_the_record",
 		"after_insert": "churchit.cit_communications.outgoing_email.forget_no_account_message",
 	},
 	"Cit Person": {
-		"on_trash": "churchit.cit_people.duplicates.drop_pairs",
+		"on_trash": [
+			"churchit.cit_people.duplicates.drop_pairs",
+			"churchit.confidential.refuse_deleting_a_named_person",
+		],
 	},
 	"Cit Pickup Restriction": {
 		"on_update": "churchit.cit_ministries.member_ministry_team.on_pickup_restriction",
@@ -620,6 +678,7 @@ doc_events = {
 		],
 	},
 	"Web Form": {
+		"validate": "churchit.confidential.refuse_web_forms",
 		"on_update": "churchit.cit_website.published_fields.clear_published_field_cache",
 		"on_trash": "churchit.cit_website.published_fields.clear_published_field_cache",
 	},
@@ -727,15 +786,25 @@ before_tests = "churchit.tests.helpers.open_public_website"
 # Overriding Methods
 # ------------------------------
 
-# Connection counts on a form cover only the records the reader may see, and Data Import's
-# Export Data writes an Access Log entry like Frappe's other exports.
+# Connection counts on a form, a heatmap chart, the records with a tag and a record found by filters cover only
+# what the reader may see, and Data Import's Export Data writes an Access Log entry like Frappe's other
+# exports. Frappe looks a method up here by the name that the caller gave, so each other name of a replaced
+# one needs a line too (test_hooks_hygiene).
 override_whitelisted_methods = {
 	# The payments app replaces Frappe's web form save with an older copy that ignores Web Form
 	# Request keys, skips the form's own checks and inserts whatever doctype the browser names.
-	# The last installed app wins, so this puts Frappe's own back. No Churchit web form takes payment.
-	# Remove it once frappe/payments#276 is fixed; the steps are in #272.
+	# These two put Frappe's own back, also under the copy's own name. The last installed app wins, so
+	# cit_setup/app_order.py keeps Payments before Churchit. No Churchit web form takes payment.
+	# Remove all of it once frappe/payments#276 is fixed; the steps are in #272.
 	"frappe.website.doctype.web_form.web_form.accept": "frappe.website.doctype.web_form.web_form.accept",
+	"payments.overrides.payment_webform.accept": "frappe.website.doctype.web_form.web_form.accept",
+	"frappe.client.get": "churchit.client.get",
 	"frappe.desk.notifications.get_open_count": "churchit.connections.get_open_count",
+	"frappe.tests.test_dashboard_connections.get_open_count": "churchit.connections.get_open_count",
+	"frappe.desk.form.linked_with.get": "churchit.connections.get_linked_records",
+	"frappe.desk.doctype.tag.tag.get_tagged_docs": "churchit.annotations.get_tagged_docs",
+	"frappe.desk.doctype.dashboard_chart.dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",
+	"frappe.desk.doctype.dashboard_chart.test_dashboard_chart.get": "churchit.cit_summary.chart_access.get_chart",
 	"frappe.core.doctype.data_import.data_import.download_template": "churchit.exports.download_template",
 	# Frappe's portal list API lists every published Web Page to any signed-in user; this one leaves
 	# out members-only pages for a non-member.

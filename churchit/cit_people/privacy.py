@@ -756,6 +756,8 @@ def anonymize_on_data_deletion(doc: Document, method=None) -> None:
 	"""
 	if doc.status != "Deleted":
 		return
+	# Frappe writes the new name into Mobile No too, and refuses to save a login whose phone number is no number.
+	frappe.db.set_value("User", doc.name, "mobile_no", None)
 	# church-scope: the people of one deleted login, whichever church they belong to
 	for person in frappe.get_all("Cit Person", filters={"user": doc.name}, pluck="name"):
 		anonymize(person, emails=[doc.email])

@@ -1534,8 +1534,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- ကြီးမားသော စာတစ်စောင်သည် အချိန်ယူနိုင်သည်။ ခွင့်ပြုထားသောအချိန်ပြီးသည်အထိ ပို့နေဆဲဖြစ်လျှင် ၎င်းသည် မိနစ် 15 ခန့်အကြာတွင် ကိုယ်တိုင် ဆက်လုပ်သည်။"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- ခေါင်းဆောင်တစ်ဦးသည် မိမိနှင့်ပတ်သက်သော ကိစ္စကို မည်သည့်အခါမျှ မမြင်ရပါ။"
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- ခေါင်းဆောင်တစ်ဦးသည် မိမိနှင့်ပတ်သက်သော ကိစ္စကို မည်သည့်အခါမျှ မမြင်ရပါ။ Churchit သည် ခေါင်းဆောင်၏ ပုဂ္ဂိုလ်မှတ်တမ်းရှိ <b>ပေါ်တယ် အသုံးပြုသူ</b> ဖြင့် ခေါင်းဆောင်ကို သိသောကြောင့် ခေါင်းဆောင်တစ်ဦးစီ၏ ဝင်ရောက်ခွင့်ကို ထိုနေရာတွင် ချိတ်ဆက်ပါ။ ခေါင်းဆောင်သည် စနစ်စီမံခန့်ခွဲသူ မဟုတ်လျှင် မိမိ၏ ဝင်ရောက်ခွင့်ကို ထိုနေရာမှ ကိုယ်တိုင် ဖြုတ်၍ မရပါ။"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1746,8 +1746,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- ပုံစံခွက်ကို သိမ်းပြီး ခဏအကြာတွင် Churchit သည် ပထမဆုံး စုဝေးပွဲအကြိမ်များကို ပြုလုပ်သည်။ နေ့စဉ် ၎င်းသည် <b>ကြိုတင်ပြုလုပ်မည့် အပတ်များ</b> (အစတွင် 8) ရှိ အပတ်အရေအတွက်အတိုင်း နောက်အကြိမ်များကို ကြိုတင် ပြုလုပ်သောကြောင့် ပြက္ခဒိန်တွင် စောစီးစွာ ပေါ်သည်။"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- ကိစ္စကို မဖွင့်နိုင်သော အသုံးပြုသူကို @ဖြင့် ရည်ညွှန်းသော မှတ်ချက်ကို Churchit က ပယ်သည်။ စနစ်စီမံခန့်ခွဲသူသည် ကိစ္စတစ်ခု၏ တာဝန်ပေးမှုတိုင်းကို ၎င်း၏ မှတ်ချက်နှင့်အတူ လုပ်ရန်စာရင်းတွင် မြင်နိုင်ဆဲ ဖြစ်သည်။"
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- ကိစ္စကို မဖွင့်နိုင်သော အသုံးပြုသူကို @ဖြင့် ရည်ညွှန်းသော မှတ်ချက်ကို Churchit က ပယ်သည်။"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5921,8 +5921,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">ပုဂ္ဂိုလ်တစ်ဦးကို ဖျက်ခြင်း</span><br>ပုဂ္ဂိုလ်တစ်ဦးကို ဖျက်ခြင်းသည် ကွဲပြားသည်: ၎င်းသည် ပုဂ္ဂိုလ်ကို ၎င်း၏ မိသားစုနှင့် အိမ်ထောင်ဖက်မှ ဖယ်ရှားပြီး အခြားသူများနှင့် ၎င်းတို့၏ တော်စပ်မှုများကို ဖယ်ရှားကာ အသင်းဝင်အဖြစ် သမိုင်းကို ဖျက်သောကြောင့် အသင်းဝင်အဖြစ် ပြောင်းလဲမှုများ အစီရင်ခံစာမှ ပျောက်သွားသည်။ တစ်စုံတစ်ဦးက မေ့ပစ်ရန် တောင်းဆိုလျှင် ကိုယ်ရေးအချက်အလက် ဖယ်ရှားခြင်းကို သုံးပါ၊ ထပ်နေသူအတွက် ပေါင်းစည်းခြင်းကို သုံးပါ။"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">ကိစ္စများကို လူသိမခံဘဲ ထားပါ</span><br>ကောလာဟလမဟုတ်ဘဲ အဖြစ်မှန်ကို ရေးပါ၊ ခေါင်းဆောင်များ လိုအပ်သည်ကိုသာ ရေးပါ။ ကိစ္စတွင် ပြောင်းလဲမှု မှတ်တမ်း မရှိသောကြောင့် ဖျက်လိုက်သော မှတ်ချက် သို့မဟုတ် ကိစ္စသည် အပြီးတိုင် ပျောက်သွားသည်။ ကိစ္စများသည် ပုဂ္ဂိုလ်၏ အချိန်ဇယား သို့မဟုတ် ရှာဖွေမှုတွင် မပေါ်ပါ။ ခေါင်းဆောင်တစ်ဦးက AI အက်ပ်ကို ချိတ်ဆက်လျှင် ထိုအက်ပ်သည် ခေါင်းဆောင် ဖတ်နိုင်သော ကိစ္စများကို ဖတ်နိုင်သည်။<br>မှတ်ချက်တွင် အခြားခေါင်းဆောင်များကိုသာ @ဖြင့် ရည်ညွှန်းပါ၊ အကြောင်းမှာ ရည်ညွှန်းခြင်းသည် မှတ်ချက်ကို ထိုအသုံးပြုသူထံ အီးမေးလ်ဖြင့်ပါ ပို့သောကြောင့် ဖြစ်သည်။ ကိစ္စတွင် သင်ပူးတွဲသော ဖိုင်များသည် ကိုယ်ပိုင် ဖြစ်ရမည်။"
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">ကိစ္စများကို လူသိမခံဘဲ ထားပါ</span><br>ကောလာဟလမဟုတ်ဘဲ အဖြစ်မှန်ကို ရေးပါ၊ ခေါင်းဆောင်များ လိုအပ်သည်ကိုသာ ရေးပါ။ ကိစ္စတွင် ပြောင်းလဲမှု မှတ်တမ်း မရှိသောကြောင့် ဖျက်လိုက်သော မှတ်ချက် သို့မဟုတ် ကိစ္စသည် အပြီးတိုင် ပျောက်သွားသည်။ ကိစ္စများသည် ပုဂ္ဂိုလ်၏ အချိန်ဇယား သို့မဟုတ် ရှာဖွေမှုတွင် မပေါ်ပါ။ ခေါင်းဆောင်တစ်ဦးက AI အက်ပ်ကို ချိတ်ဆက်လျှင် ထိုအက်ပ်သည် ခေါင်းဆောင် ဖတ်နိုင်သော ကိစ္စများကို ဖတ်နိုင်သည်။<br>မှတ်ချက်တွင် အခြားခေါင်းဆောင်များကိုသာ @ဖြင့် ရည်ညွှန်းပါ၊ အကြောင်းမှာ ရည်ညွှန်းခံရသော အသုံးပြုသူသည် မှတ်ချက်ကို မြင်ရသောကြောင့် ဖြစ်သည်။ ရည်ညွှန်းခြင်း သို့မဟုတ် တာဝန်ပေးခြင်းအကြောင်း အီးမေးလ်တွင် ကိစ္စကိုသာ ဖော်ပြပြီး ပုဂ္ဂိုလ်ကို မဖော်ပြပါ။ ကိစ္စတွင် သင်ပူးတွဲသော ဖိုင်များသည် ကိုယ်ပိုင် ဖြစ်ရမည်။"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7251,6 +7251,10 @@ msgstr "တစ်စုံတစ်ဦး ရေးခဲ့သော သို�
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "စုဝေးပွဲတစ်ခုအတွက် ပရင့်ထုတ်ထားသော သတင်းလွှာ: မျက်နှာဖုံး၊ ဝတ်ပြုကိုးကွယ်ခြင်း အစီအစဉ်နှင့် ဖွင့်ထားသော အပိုင်းများပါသည့် ခေါက်ထားသော Letter စာရွက်တစ်ရွက်။ နှစ်ဖက်ပရင့်ထုတ်ပြီး အတိုဘက်ဖြင့် လှန်ကာ ထက်ဝက်ခေါက်ပါ။"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "သင်ကိုယ်တိုင် ထည့်ပေးထားသော ပရိုဖိုင်သည် ဤရာထူးများကို တစ်ခါမျှ မထမ်းဆောင်ဖူးသော ခေါင်းဆောင်ထံတွင်သာ ဆက်ရှိနေပါသည်။ ထိုခေါင်းဆောင်၏ ရာထူး ပြီးဆုံးသွားလျှင် သို့မဟုတ် မစသေးလျှင် Churchit က ပရိုဖိုင်ကို ပြန်ရုပ်သိမ်းပါသည်။ ထို့ကြောင့် ပရိုဖိုင်အစား ရာထူးကို ပေးပါ။"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
 msgstr "ထုတ်ဝေထားသော တရားဒေသနာ စီးရီးသည် တရားဒေသနာများ စာမျက်နှာတွင် ၎င်း၏ တရားဒေသနာများကို စာရင်းပြသော ကတ်တစ်ခုအဖြစ် ၎င်း၏ ဖော်ပြချက်နှင့် <b>စီးရီး ပုံ</b> ဖြင့် ပေါ်သည်။ မထုတ်ဝေရသေးသော စီးရီးတွင်ပါသည့် တရားဒေသနာသည် ကိုယ်ပိုင်ကတ်ဖြင့် ပေါ်ပြီး ၎င်း၏စာမျက်နှာတွင် စီးရီးအမည် မပါပါ။ စီးရီး ပုံကို အများသုံးဖိုင်အဖြစ် ပူးတွဲပါ: ဖိုင်တင်သည့် ဝင်းဒိုးတွင် <b>ကိုယ်ပိုင်</b> ကို အမှန်ခြစ် ဖြုတ်ပါ။ ကိုယ်ပိုင်ပုံသည် ဝဘ်ဆိုက်တွင် မပေါ်ပါ။"
@@ -7341,6 +7345,10 @@ msgstr "အခန်းတစ်ခုကို တစ်ကြိမ်လျ�
 
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "အမည်စာရင်း: ပွဲကြိမ်အသစ်တိုင်းသည် ဤလူများကို ကူးယူပါသည်။ ၎င်းတို့ကို ဤနေရာတွင် တက်ရောက်မှုအဖြစ် မရေတွက်ပါ။"
+
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "ဤ {0} ၏ အတန်းတစ်ခုသည် အခြားမှတ်တမ်းတစ်ခုနှင့် သက်ဆိုင်ပါသည်။"
 
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
@@ -16836,6 +16844,9 @@ msgstr "အသံသွင်းချက် မမှန်ကန်ပါ"
 msgid "Invalid mode for completion"
 msgstr "ပြီးဆုံးမှုအတွက် မဟုတ်မမှန်သော ပုံစံ"
 
+msgid "Invalid request arguments"
+msgstr "တောင်းဆိုချက် အကြောင်းပြချက်များ မမှန်ကန်ပါ"
+
 msgid "Invitation Sent"
 msgstr "ဖိတ်ကြားချက် ပို့ပြီး"
 
@@ -20069,8 +20080,8 @@ msgid "Only a System Manager can create or delete the sample data. To remove it,
 msgstr "System Manager သာလျှင် နမူနာ ဒေတာကို ဖန်တီးခြင်း သို့မဟုတ် ဖျက်ခြင်းကို လုပ်နိုင်ပါသည်။ ၎င်းကို ဖယ်ရှားရန် ထိုစာမျက်နှာတွင်ပင် <b>ဒေတာအားလုံး ဖျက်ရန်</b> ကို နှိပ်ပါ။ အမျိုးအစားတစ်ခုစီ၏ နောက်မှတ်တမ်းအသစ်သည် PRSN-0001 ကဲ့သို့ နံပါတ် 1 မှ ပြန်စပါသည်။ သင့်အသင်းတော်က ဆိုက်ကို မသုံးမီ နမူနာ ဒေတာကို ဖယ်ရှားပါ။"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
-msgstr "စနစ်စီမံခန့်ခွဲသူသာ ဤရာထူးများထဲမှ တစ်ခုကို ဝင်ရောက်ခွင့်ရှိသူအား ပေးနိုင်သည်၊ သို့မဟုတ် ဝင်ရောက်ခွင့်ကို ထိုရာထူး ထမ်းဆောင်သူနှင့် ချိတ်ဆက်နိုင်သည်။ အသင်းတော် ရုံးသည် ဝင်ရောက်ခွင့် မရှိသူများအတွက် ဤရာထူးများကို မှတ်တမ်းတင်နိုင်ဆဲဖြစ်ပြီး ရာထူးကိုလည်း အဆုံးသတ်နိုင်သည်။"
+msgid "Only a System Manager can give one of these positions to a person who has a login, let them hold it for longer, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
+msgstr "စနစ်စီမံခန့်ခွဲသူသာ ဤရာထူးများထဲမှ တစ်ခုကို ဝင်ရောက်ခွင့်ရှိသူအား ပေးခြင်း၊ ထိုသူကို ရာထူးတွင် ပိုကြာကြာ ဆက်ရှိစေခြင်း၊ သို့မဟုတ် ဝင်ရောက်ခွင့်ကို ထိုရာထူး ထမ်းဆောင်သူနှင့် ချိတ်ဆက်ခြင်းတို့ကို လုပ်နိုင်သည်။ အသင်းတော် ရုံးသည် ဝင်ရောက်ခွင့် မရှိသူများအတွက် ဤရာထူးများကို မှတ်တမ်းတင်နိုင်ဆဲဖြစ်ပြီး ရာထူးကိုလည်း အဆုံးသတ်နိုင်သည်။"
 
 #, python-brace-format
 msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
@@ -20083,6 +20094,9 @@ msgstr "{0} ရာထူးသည် ဝင်ရောက်ခွင့်က�
 #, python-brace-format
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "{0} သည် ၎င်းကို ထမ်းဆောင်သူများအား {1} အခန်းကဏ္ဍ ပရိုဖိုင် ပေးသောကြောင့် စနစ်စီမံခန့်ခွဲသူသာ ရာထူးတစ်ခုကို {0} ထဲသို့ ပေါင်းစည်းနိုင်သည်။"
+
+msgid "Only a System Manager can take your own login off a person."
+msgstr "သင်ကိုယ်တိုင်၏ ဝင်ရောက်ခွင့်ကို ပုဂ္ဂိုလ်မှတ်တမ်းမှ ဖြုတ်ခြင်းကို စနစ်စီမံခန့်ခွဲသူသာ လုပ်နိုင်ပါသည်။"
 
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "System Manager သို့မဟုတ် အသင်းတော်အားလုံး၏ အသင်းတော် စီမံခန့်ခွဲသူသာ တောင်းဆိုချက်အသစ်များပေါ်ရှိ အကြံပြုချက်များ သို့မဟုတ် ၎င်းတို့၏ စစ်ဆေးသူများကို ပြောင်းနိုင်သည်။"
@@ -20252,8 +20266,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "အဖွဲ့သာလျှင် အမှုတော်အဖွဲ့ စာမျက်နှာတွင် ဤမှတ်ချက်များကို မြင်ပါသည်။ သတင်းလွှာက ၎င်းတို့ကို ဘယ်တော့မှ မပရင့်ထုတ်ပါ။"
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "ဤကိစ္စကို ဖွင့်နိုင်သော အသုံးပြုသူများကိုသာ ၎င်း၏ မှတ်ချက်များတွင် ရည်ညွှန်းနိုင်သည်။ {0} ကို ဖယ်ရှားပါ။"
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "ဤမှတ်တမ်းကို ဖွင့်နိုင်သော အသုံးပြုသူများကိုသာ ၎င်း၏ မှတ်ချက်များတွင် ရည်ညွှန်းနိုင်သည်။ {0} ကို ဖယ်ရှားပါ။"
 
 msgid "Only you and the pastoral care team."
 msgstr "သင်နှင့် သင်းအုပ်စောင့်ရှောက်မှု အဖွဲ့သာ။"
@@ -20563,6 +20577,10 @@ msgstr "ပေးလှူရန် အခြားနည်းလမ်းမ�
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "ဤသာသနာပြုနှင့် ပတ်သက်သော အခြားမှတ်တမ်းများ၊ ဥပမာ လူများ၊ စုဝေးပွဲများ သို့မဟုတ် အလှူခံမှုများ။"
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "အခြားမှတ်တမ်းများက {0} ကို ရည်ညွှန်းထားသောကြောင့် ဤပုဂ္ဂိုလ်ကို ဖျက်၍ မရပါ။"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22384,6 +22402,10 @@ msgstr "အသံသွင်းချက်"
 msgid "Records"
 msgstr "မှတ်တမ်းများ"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "{0} ၏ မှတ်တမ်းများသည် လျှို့ဝှက်ဖြစ်သောကြောင့် ဝဘ်ပုံစံက ၎င်းတို့ကို ပြ၍ သို့မဟုတ် ပြုလုပ်၍ မရပါ။"
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "သွားရောက်ခဲ့သော ဝန်ထမ်း သို့မဟုတ် စေတနာ့ဝန်ထမ်းကို မှတ်တမ်းတင်ပြီး သင်းအုပ်စောင့်ရှောက်မှု စောင့်ကြည့်စာရင်းသို့ ပေးပို့ပါသည်။"
@@ -22761,6 +22783,10 @@ msgstr "အစီရင်ခံစာ"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "အစီရင်ခံစာများ"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "{0} ဆိုင်ရာ အစီရင်ခံစာများသည် လျှို့ဝှက်ဖြစ်သောကြောင့် Churchit က အီးမေးလ်ဖြင့် မပို့ပါ။"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."
@@ -23355,6 +23381,10 @@ msgstr "ဆက်တင်များကို အရင်သိမ်းပ�
 
 msgid "Save the song first."
 msgstr "သီချင်းကို ဦးစွာ သိမ်းပါ။"
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "{0} တစ်ခုလုံးကို သိမ်းပါ၊ အတန်းတစ်ခုတည်းကို မသိမ်းပါနှင့်။"
 
 msgid "Saved"
 msgstr "သိမ်းပြီး"

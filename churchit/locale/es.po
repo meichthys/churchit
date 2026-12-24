@@ -1534,8 +1534,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- Un mensaje grande puede tardar un poco. Si todavía se está enviando cuando se acaba el tiempo permitido, continúa solo unos 15 minutos después."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- Un líder nunca ve un caso sobre sí mismo."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- Un líder nunca ve un caso sobre sí mismo. Churchit reconoce al líder por el <b>Usuario del portal</b> de su registro de Persona, así que vincule ahí el acceso de cada líder. Un líder solo puede quitar su propio acceso de ahí si es Administrador del sistema."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1746,8 +1746,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit crea las primeras repeticiones un momento después de que usted guarda la plantilla. Cada día crea las siguientes por adelantado, para el número de semanas indicado en <b>Semanas a crear por adelantado</b> (8 al principio), para que aparezcan pronto en el calendario."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit rechaza un comentario que @menciona a un usuario que no puede abrir el caso. Aun así, un Administrador del sistema ve cada asignación de un caso en la lista ToDo, con su comentario."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit rechaza un comentario que @menciona a un usuario que no puede abrir el caso."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5921,8 +5921,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Eliminar a una persona</span><br>Eliminar a una persona es distinto: la quita de su familia y de su cónyuge, quita las relaciones que otros tienen con ella y borra su historial de membresía, así que deja de aparecer en el reporte Cambios de membresía. Use Eliminar datos personales cuando alguien pida que lo olviden, y Fusionar para un duplicado."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Mantenga los casos en privado</span><br>Escriba hechos, no rumores, y solo lo que los líderes necesitan. Un caso no guarda historial de cambios, así que una nota o un caso eliminado se pierde para siempre. Los casos no aparecen en la cronología de la persona ni en la búsqueda. Una aplicación de IA que un líder conecta puede leer los casos, igual que el líder.<br>En un comentario, mencione con @ solo a otros líderes: una mención envía el comentario a ese usuario, también por correo electrónico. Los archivos que adjunte a un caso deben ser privados."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Mantenga los casos en privado</span><br>Escriba hechos, no rumores, y solo lo que los líderes necesitan. Un caso no guarda historial de cambios, así que una nota o un caso eliminado se pierde para siempre. Los casos no aparecen en la cronología de la persona ni en la búsqueda. Una aplicación de IA que un líder conecta puede leer los casos, igual que el líder.<br>En un comentario, mencione con @ solo a otros líderes, porque una mención le muestra el comentario a ese usuario. El correo electrónico sobre una mención o una asignación nombra solo el caso, no a la persona. Los archivos que adjunte a un caso deben ser privados."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7251,6 +7251,10 @@ msgstr "Una oración que alguien escribió o pronunció, y por qué oró."
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "Un boletín impreso para una actividad: una hoja tamaño carta doblada con una portada, el orden del culto y las secciones que estén activadas. Imprímalo a doble cara, volteando por el borde corto, y dóblelo por la mitad."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "Un perfil que usted agrega a mano solo lo conserva un líder que nunca haya ocupado uno de estos cargos. Si el cargo del líder terminó o todavía no empieza, Churchit le quita el perfil de nuevo, así que en vez de eso dele un cargo."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
 msgstr "Una serie de sermones publicada se muestra en la página Sermones como una tarjeta que lista sus sermones, con su descripción y su <b>Imagen de la serie</b>. Un sermón de una serie que no está publicada se muestra en su propia tarjeta, y su página no nombra la serie. Adjunte la Imagen de la serie como archivo público: desmarque <b>Privado</b> en la ventana de carga. Una imagen privada no se muestra en el sitio web."
@@ -7341,6 +7345,10 @@ msgstr "Un salón se puede pedir por un día como máximo a la vez. La oficina r
 
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Una lista fija: cada nueva repetición copia a estas personas. Aquí no cuentan como asistencia."
+
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Una fila de este registro de {0} pertenece a otro registro."
 
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
@@ -16836,6 +16844,9 @@ msgstr "Grabación no válida"
 msgid "Invalid mode for completion"
 msgstr "Modo no válido para completar"
 
+msgid "Invalid request arguments"
+msgstr "Argumentos de solicitud inválidos"
+
 msgid "Invitation Sent"
 msgstr "Invitación enviada"
 
@@ -20069,8 +20080,8 @@ msgid "Only a System Manager can create or delete the sample data. To remove it,
 msgstr "Solo un Administrador del sistema puede crear o eliminar los datos de ejemplo. Haga clic en <b>Eliminar todos los datos</b> en la misma página para quitarlos. El siguiente registro nuevo de cada tipo vuelve a empezar en el número 1, como PRSN-0001. Quite los datos de ejemplo antes de que su iglesia empiece a usar el sitio."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
-msgstr "Solo un Administrador del sistema puede dar uno de estos cargos a una persona que tiene un acceso, o vincular un acceso a una persona que ocupa uno. La oficina de la iglesia todavía puede registrar estos cargos para personas sin acceso, y puede terminar un cargo."
+msgid "Only a System Manager can give one of these positions to a person who has a login, let them hold it for longer, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
+msgstr "Solo un Administrador del sistema puede dar uno de estos cargos a una persona que tiene un acceso, permitirle ocuparlo por más tiempo, o vincular un acceso a una persona que ocupa uno. La oficina de la iglesia todavía puede registrar estos cargos para personas sin acceso, y puede terminar un cargo."
 
 #, python-brace-format
 msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
@@ -20083,6 +20094,9 @@ msgstr "Solo un Administrador del sistema puede vincular un acceso a una persona
 #, python-brace-format
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "Solo un Administrador del sistema puede fusionar un cargo con {0}, porque {0} da a quienes lo ocupan el perfil de rol {1}."
+
+msgid "Only a System Manager can take your own login off a person."
+msgstr "Para quitar su propio acceso del registro de una persona, se necesita un Administrador del sistema."
 
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Solo un Administrador del sistema o un Administrador de la iglesia con acceso a todas las iglesias puede cambiar las sugerencias en peticiones nuevas o sus revisores."
@@ -20252,8 +20266,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "Solo el equipo ve estas notas, en la página Equipo de ministerio. El boletín nunca las imprime."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "En los comentarios de este caso solo se puede mencionar a usuarios que pueden abrir el caso. Quite {0}."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "Solo se puede mencionar en los comentarios de este registro a usuarios que pueden abrirlo. Quite {0}."
 
 msgid "Only you and the pastoral care team."
 msgstr "Solo usted y el equipo de cuidado pastoral."
@@ -20563,6 +20577,10 @@ msgstr "Otras formas de ofrendar"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "Otros registros sobre este misionero, como personas, actividades o colectas."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "Otros registros mencionan a {0}, así que no se puede eliminar a esta persona."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22384,6 +22402,10 @@ msgstr "Grabación"
 msgid "Records"
 msgstr "Registros"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "Los registros de {0} son confidenciales, así que un formulario web no puede mostrarlos ni crearlos."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "Registra el miembro del personal o voluntario que hizo la visita, y alimenta la lista de seguimiento de cuidado pastoral."
@@ -22761,6 +22783,10 @@ msgstr "Reporte"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "Reportes"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "Los reportes sobre {0} son confidenciales, así que Churchit no los envía por correo."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."
@@ -23355,6 +23381,10 @@ msgstr "Guarde primero la configuración y luego use la lista recomendada."
 
 msgid "Save the song first."
 msgstr "Primero guarde la canción."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Guarde todo el registro de {0}, no una sola fila."
 
 msgid "Saved"
 msgstr "Guardado"

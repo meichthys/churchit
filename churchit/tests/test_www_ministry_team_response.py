@@ -177,6 +177,14 @@ class TestMinistryTeamResponse(RollbackEachTest):
 			with self.assertRaises(frappe.PermissionError):
 				answer_by_key(key, "Accepted")
 
+	def test_the_page_finds_a_request_only_by_its_key(self):
+		"""A JSON body can hold a filter in the place of the key, which fits somebody's request."""
+		frappe.set_user("Guest")
+		for key in (["!=", "x"], ["like", "%"], {"creation": ["is", "set"]}):
+			frappe.local.form_dict = frappe._dict(key=key)
+			with self.subTest(key=key), self.assertRaises(frappe.PermissionError):
+				self.context(ministry_team_response)
+
 	def test_a_member_adds_and_removes_their_own_blocks(self):
 		frappe.set_user(self.email)
 		add_own_block(str(add_days(getdate(), 1)), str(add_days(getdate(), 3)), "Away", "1")

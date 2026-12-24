@@ -15,12 +15,12 @@ from pathlib import Path
 import frappe
 from frappe.desk.desktop import Workspace as DeskWorkspace
 from frappe.desk.desktop import get_desktop_page
-from frappe.desk.doctype.dashboard_chart.dashboard_chart import get as get_chart
 from frappe.desk.doctype.number_card.number_card import get_result
 from frappe.desk.query_report import run as run_report
 from frappe.tests.utils import FrappeTestCase
 
 from churchit.cit_people.member_access import NARROW_DESK_ROLES
+from churchit.cit_summary.chart_access import get_chart
 
 # Profiles made of the narrow desk roles. Church Manager holds everything and
 # Church User is the portal, where forms carry their own link options.

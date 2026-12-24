@@ -13,9 +13,11 @@ Elder Brown hears that Tom, a member, has left his family. He meets Tom alone an
 
 The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a **Pastor**, **Elder** or **Deacon** position in the **Positions** table of their [Person](person.md), their login gets the profile. When the position ends, the login loses the profile. This also gives the desk to a leader who is only a member, and it opens on the Discipline Case list.
 
-Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position.
+Only a System Manager can give one of these positions to a person who has a login, let them hold it for longer, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position.
 
 To give the profile to another position, such as Bishop, a System Manager sets the **Role Profile** of that position type to Church Discipline. To give it to one more leader, a System Manager adds **Church Discipline** to the **Role Profiles** of the leader's **User**. If a leader holds one of these positions, end the position to take the profile away.
+
+A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead.
 
 ## Open a case
 
@@ -52,12 +54,12 @@ To receive the person back into membership later, ask the church office to set t
 :::caution[Keep cases private]
 Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.
 
-In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private.
+In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private.
 :::
 
 **Good to know**
 
-- A leader never sees a case about themselves.
+- A leader never sees a case about themselves. Churchit knows the leader by the **Portal User** on their [Person](person.md), so link each leader's login there. Only a System Manager can remove their own.
 
 - With more than one church, leaders see only the cases of their own churches, and only the person's church can open a case for them.
 
@@ -65,4 +67,4 @@ In a comment, @mention only other leaders, because a mention sends the comment t
 
 - Remove Personal Data keeps the case but deletes its comments and attachments.
 
-- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment.
+- Churchit refuses a comment that @mentions a user who can't open the case.

@@ -1534,8 +1534,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- 큰 메시지는 시간이 걸릴 수 있습니다. 허용된 시간이 지나도 발송 중이면 약 15분 후에 자동으로 이어서 보냅니다."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- 지도자는 자신에 관한 사례를 절대 볼 수 없습니다."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- 지도자는 자신에 관한 사례를 절대 볼 수 없습니다. Churchit은 교인 기록의 <b>포털 사용자</b>로 지도자를 알아보므로, 각 지도자의 로그인을 거기에 연결하십시오. 시스템 관리자가 아닌 지도자는 자신의 로그인 연결을 스스로 해제할 수 없습니다."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1746,8 +1746,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit은 템플릿을 저장하고 잠시 후 첫 회차들을 만듭니다. 그 후 매일 <b>미리 만들 주 수</b>(처음에는 8)만큼 다음 회차들을 미리 만들어, 캘린더에 일찍 표시되게 합니다."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit은 사례를 열 수 없는 사용자를 @멘션하는 댓글을 거부합니다. 그래도 시스템 관리자는 ToDo 목록에서 사례의 각 배정과 그 댓글을 볼 수 있습니다."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit은 사례를 열 수 없는 사용자를 @멘션하는 댓글을 거부합니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5921,8 +5921,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">교인 삭제</span><br>교인 삭제는 다릅니다. 교인을 삭제하면 그 교인이 가족과 배우자에서 빠지고, 다른 사람이 그 교인과 맺은 관계가 삭제되며, 교인 등록 이력도 삭제되므로 교인 등록 변동 보고서에서도 빠집니다. 누군가 자기 정보를 지워 달라고 요청하면 개인 정보 삭제를 사용하고, 중복 기록에는 병합을 사용하십시오."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">사례를 비공개로 지키십시오</span><br>소문이 아닌 사실만, 지도자에게 필요한 내용만 쓰십시오. 사례에는 변경 이력이 남지 않으므로 삭제한 메모나 사례는 영영 사라집니다. 사례는 그 사람의 타임라인이나 검색에 나타나지 않습니다. 지도자가 연결한 AI 앱은 지도자와 같이 사례를 읽을 수 있습니다.<br>댓글에서는 다른 지도자만 @로 언급하십시오. 언급하면 그 사용자에게 댓글이 전달되며, 이메일로도 보내집니다. 사례에 첨부하는 파일은 비공개여야 합니다."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">사례를 비공개로 지키십시오</span><br>소문이 아닌 사실만, 지도자에게 필요한 내용만 쓰십시오. 사례에는 변경 이력이 남지 않으므로 삭제한 메모나 사례는 영영 사라집니다. 사례는 그 사람의 타임라인이나 검색에 나타나지 않습니다. 지도자가 연결한 AI 앱은 지도자와 같이 사례를 읽을 수 있습니다.<br>댓글에서는 다른 지도자만 @로 언급하십시오. 언급하면 그 사용자에게 댓글이 보입니다. 언급이나 배정을 알리는 이메일에는 사례 이름만 나오고 당사자 이름은 나오지 않습니다. 사례에 첨부하는 파일은 비공개여야 합니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7251,6 +7251,10 @@ msgstr "누군가 쓰거나 소리 내어 드린 기도와 그 기도 제목입�
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "한 행사를 위한 인쇄용 주보입니다. 반으로 접는 Letter 용지에 표지, 예배 순서, 그리고 켜 둔 섹션이 들어갑니다. 짧은 쪽을 기준으로 뒤집어 양면 인쇄한 다음 반으로 접으십시오."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "직접 추가한 프로필은 이 직책을 한 번도 맡은 적이 없는 지도자에게만 남습니다. 지도자의 직책이 끝났거나 아직 시작되지 않았다면 Churchit이 프로필을 다시 빼므로, 프로필 대신 직책을 주십시오."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
 msgstr "게시된 설교 시리즈는 설교 페이지에 하나의 카드로 표시되며, 카드에는 그 시리즈의 설교 목록, 설명, <b>시리즈 이미지</b>가 나옵니다. 게시되지 않은 시리즈에 속한 설교는 별도의 카드로 표시되며, 설교 페이지에 시리즈 이름이 나오지 않습니다. 시리즈 이미지는 공개 파일로 첨부하십시오. 업로드 창에서 <b>비공개</b> 체크를 해제하면 됩니다. 비공개 이미지는 웹사이트에 표시되지 않습니다."
@@ -7341,6 +7345,10 @@ msgstr "장소는 한 번에 최대 하루까지 요청할 수 있습니다. 승
 
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "명단입니다: 새 회차마다 이 사람들을 복사합니다. 여기서는 출석으로 계산되지 않습니다."
+
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "이 {0}의 한 행이 다른 기록에 속해 있습니다."
 
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
@@ -16836,6 +16844,9 @@ msgstr "잘못된 녹음"
 msgid "Invalid mode for completion"
 msgstr "완료에 사용할 수 없는 모드입니다"
 
+msgid "Invalid request arguments"
+msgstr "요청 인수가 잘못되었습니다"
+
 msgid "Invitation Sent"
 msgstr "초대 발송됨"
 
@@ -20069,8 +20080,8 @@ msgid "Only a System Manager can create or delete the sample data. To remove it,
 msgstr "샘플 데이터는 시스템 관리자만 만들거나 삭제할 수 있습니다. 삭제하려면 같은 페이지에서 <b>모든 데이터 삭제</b>를 클릭하십시오. 그러면 종류마다 다음 새 기록은 PRSN-0001처럼 다시 1번부터 시작합니다. 교회에서 사이트를 사용하기 시작하기 전에 샘플 데이터를 삭제하십시오."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
-msgstr "시스템 관리자만 로그인이 있는 사람에게 이 직책 중 하나를 주거나, 이 직책 중 하나를 맡은 사람에게 로그인을 연결할 수 있습니다. 교회 사무실은 로그인이 없는 사람의 이 직책을 계속 기록할 수 있고, 직책을 끝낼 수 있습니다."
+msgid "Only a System Manager can give one of these positions to a person who has a login, let them hold it for longer, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
+msgstr "시스템 관리자만 로그인이 있는 사람에게 이 직책 중 하나를 주거나, 그 직책을 더 오래 맡게 하거나, 이 직책 중 하나를 맡은 사람에게 로그인을 연결할 수 있습니다. 교회 사무실은 로그인이 없는 사람의 이 직책을 계속 기록할 수 있고, 직책을 끝낼 수 있습니다."
 
 #, python-brace-format
 msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
@@ -20083,6 +20094,9 @@ msgstr "시스템 관리자만 {0} 직책을 맡은 사람에게 로그인을 �
 #, python-brace-format
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "시스템 관리자만 직책을 {0}에 병합할 수 있습니다. {0}이(가) 그 직책을 맡은 사람에게 {1} 역할 프로필을 주기 때문입니다."
+
+msgid "Only a System Manager can take your own login off a person."
+msgstr "교인 기록에서 본인의 로그인을 해제하는 것은 시스템 관리자만 할 수 있습니다."
 
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "시스템 관리자나 모든 교회의 교회 관리자만 새 요청 제안이나 그 검토자를 변경할 수 있습니다."
@@ -20252,8 +20266,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "이 메모는 사역팀 페이지에서 팀만 볼 수 있습니다. 주보에는 절대 인쇄되지 않습니다."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "이 사례를 열 수 있는 사용자만 댓글에서 언급할 수 있습니다. {0}을(를) 삭제하세요."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "이 기록을 열 수 있는 사용자만 댓글에서 언급할 수 있습니다. {0}에 대한 언급을 지우십시오."
 
 msgid "Only you and the pastoral care team."
 msgstr "본인과 목양팀만."
@@ -20563,6 +20577,10 @@ msgstr "다른 헌금 방법"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "이 선교사와 관련된 다른 기록(예: 교인, 행사, 헌금 집계)입니다."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "다른 기록에 {0}이(가) 지정되어 있으므로 이 교인을 삭제할 수 없습니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22384,6 +22402,10 @@ msgstr "녹음"
 msgid "Records"
 msgstr "기록"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "{0}의 기록은 기밀이므로 웹 양식에서 보여 주거나 만들 수 없습니다."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "심방한 직원이나 봉사자를 기록하며, 목양 관찰 목록에 반영됩니다."
@@ -22761,6 +22783,10 @@ msgstr "보고서"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "보고서"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "{0}에 관한 보고서는 기밀이므로 Churchit은 이메일로 보내지 않습니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."
@@ -23355,6 +23381,10 @@ msgstr "먼저 설정을 저장한 다음 권장 목록을 사용하십시오."
 
 msgid "Save the song first."
 msgstr "먼저 찬양을 저장하십시오."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "한 행이 아니라 {0} 전체를 저장하십시오."
 
 msgid "Saved"
 msgstr "저장됨"

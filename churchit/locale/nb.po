@@ -1534,8 +1534,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- En stor melding kan ta tid. Hvis den fortsatt sender etter den tillatte tiden, fortsetter den av seg selv omtrent 15 minutter senere."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- En leder ser aldri en sak om seg selv."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- En leder ser aldri en sak om seg selv. Churchit kjenner igjen lederen på <b>Portalbruker</b> på personen til lederen, så knytt hver leders innlogging der. Bare en Systemansvarlig kan fjerne sin egen."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1746,8 +1746,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit lager de første forekomstene et øyeblikk etter at du har lagret malen. Hver dag lager det de neste på forhånd, for antall uker i <b>Opprett uker på forhånd</b> (først 8), slik at de vises tidlig i kalenderen."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit avviser en kommentar som med @ nevner en bruker som ikke kan åpne saken. En Systemansvarlig kan fortsatt se hver tildeling av en sak i gjøremålslisten, med kommentaren."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit avviser en kommentar som med @ nevner en bruker som ikke kan åpne saken."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5921,8 +5921,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Å slette en person</span><br>Å slette en person er noe annet: det fjerner personen fra familien og ektefellen, fjerner relasjonene andre har til vedkommende, og sletter medlemskapshistorikken, så personen forsvinner fra rapporten Endringer i medlemskap. Bruk Fjern personopplysninger når noen ber om å bli glemt, og Slå sammen for et duplikat."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Hold saker private</span><br>Skriv fakta, ikke rykter, og bare det lederne trenger. En sak har ingen endringshistorikk, så et slettet notat eller en slettet sak er borte for godt. Saker vises ikke på tidslinjen til personen eller i søk. Hvis en leder kobler til en KI-app, kan den lese sakene som lederen kan lese.<br>Nevn bare andre ledere med @ i en kommentar, for en omtale sender kommentaren til den brukeren, også på e-post. Filer du legger ved en sak, må være private."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Hold saker private</span><br>Skriv fakta, ikke rykter, og bare det lederne trenger. En sak har ingen endringshistorikk, så et slettet notat eller en slettet sak er borte for godt. Saker vises ikke på tidslinjen til personen eller i søk. Hvis en leder kobler til en KI-app, kan den lese sakene som lederen kan lese.<br>Nevn bare andre ledere med @ i en kommentar, for en omtale viser kommentaren til den brukeren. E-posten om en omtale eller en tildeling nevner bare saken, ikke personen. Filer du legger ved en sak, må være private."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7251,6 +7251,10 @@ msgstr "En bønn som noen skrev eller sa høyt, og hva de ba om."
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "Et trykt menighetsblad for ett arrangement: et brettet Letter-ark med forside, gudstjenesteprogram og de seksjonene som er slått på. Skriv det ut dobbeltsidig, vendt på den korte kanten, og brett det på midten."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "En profil som du legger til for hånd, blir bare værende hos en leder som aldri har hatt et av disse vervene. Hvis vervet til lederen er avsluttet eller ikke har begynt ennå, tar Churchit bort profilen igjen, så gi heller lederen et verv."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
 msgstr "En publisert prekenserie vises på siden Prekener som ett kort med en liste over prekenene, med beskrivelsen og <b>Seriebildet</b>. En preken i en serie som ikke er publisert, vises på et eget kort, og siden nevner ikke serien. Legg ved seriebildet som en offentlig fil: fjern avhukingen for <b>Privat</b> i opplastingsvinduet. Et privat bilde vises ikke på nettstedet."
@@ -7341,6 +7345,10 @@ msgstr "Et lokale kan bestilles for opptil én dag om gangen. Kontoret svarer p�
 
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "En vaktliste: hver nye forekomst kopierer disse personene. De teller ikke som oppmøte her."
+
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "En rad i denne oppføringen ({0}) hører til en annen oppføring."
 
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
@@ -16836,6 +16844,9 @@ msgstr "Ugyldig opptak"
 msgid "Invalid mode for completion"
 msgstr "Ugyldig modus for fullføring"
 
+msgid "Invalid request arguments"
+msgstr "Ugyldige forespørselsargumenter"
+
 msgid "Invitation Sent"
 msgstr "Invitasjon sendt"
 
@@ -20069,8 +20080,8 @@ msgid "Only a System Manager can create or delete the sample data. To remove it,
 msgstr "Bare en systemansvarlig kan opprette eller slette eksempeldataene. Klikk på <b>Slett alle data</b> på samme side for å fjerne dem. Neste nye oppføring av hver type starter på nummer 1 igjen, som PRSN-0001. Fjern eksempeldataene før menigheten begynner å bruke nettstedet."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
-msgstr "Bare en Systemansvarlig kan gi et av disse vervene til en person som har en innlogging, eller knytte en innlogging til en person som har et av dem. Menighetskontoret kan fortsatt registrere disse vervene for personer som ikke har innlogging, og kan avslutte et verv."
+msgid "Only a System Manager can give one of these positions to a person who has a login, let them hold it for longer, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
+msgstr "Bare en Systemansvarlig kan gi et av disse vervene til en person som har en innlogging, forlenge et slikt verv for personen eller knytte en innlogging til en person som har et av dem. Menighetskontoret kan fortsatt registrere disse vervene for personer som ikke har innlogging, og kan avslutte et verv."
 
 #, python-brace-format
 msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
@@ -20083,6 +20094,9 @@ msgstr "Bare en Systemansvarlig kan knytte en innlogging til en person som har v
 #, python-brace-format
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "Bare en Systemansvarlig kan slå sammen et verv med {0}, fordi {0} gir rolleprofilen {1} til dem som har vervet."
+
+msgid "Only a System Manager can take your own login off a person."
+msgstr "Bare en Systemansvarlig kan fjerne din egen innlogging fra en person."
 
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Bare en systemansvarlig eller en menighetsadministrator for alle menigheter kan endre forslagene på nye ønsker eller kontrollørene deres."
@@ -20252,8 +20266,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "Bare teamet ser disse notatene, på siden Tjenesteteam. Menighetsbladet skriver dem aldri ut."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "Bare brukere som kan åpne denne saken, kan nevnes i kommentarene. Fjern {0}."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "Bare brukere som kan åpne denne oppføringen, kan nevnes i kommentarene. Fjern {0}."
 
 msgid "Only you and the pastoral care team."
 msgstr "Bare du og sjelesorgteamet."
@@ -20563,6 +20577,10 @@ msgstr "Andre måter å gi på"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "Andre oppføringer om denne misjonæren, for eksempel personer, arrangementer eller kollekter."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "Andre oppføringer viser til {0}, så denne personen kan ikke slettes."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22384,6 +22402,10 @@ msgstr "Opptak"
 msgid "Records"
 msgstr "Oppføringer"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "Oppføringer av {0} er fortrolige, så et nettskjema kan ikke vise eller lage dem."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "Registrerer den ansatte eller frivillige som gjorde besøket, og gir grunnlag for oppfølgingslisten i sjelesorgen."
@@ -22761,6 +22783,10 @@ msgstr "Rapport"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "Rapporter"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "Rapporter om {0} er fortrolige, så Churchit sender dem ikke på e-post."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."
@@ -23355,6 +23381,10 @@ msgstr "Lagre innstillingene først, og bruk så den anbefalte listen."
 
 msgid "Save the song first."
 msgstr "Lagre sangen først."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Lagre hele {0}, ikke bare én rad."
 
 msgid "Saved"
 msgstr "Lagret"

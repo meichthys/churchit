@@ -1534,8 +1534,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- 内容较多的信息可能需要一段时间才能发完。如果超过允许的时间仍在发送，它会在大约15分钟后自动继续。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- 领袖永远看不到关于自己的个案。"
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- 领袖永远看不到关于自己的个案。Churchit根据人员记录上的<b>门户用户</b>来辨认领袖，所以请在那里关联每位领袖的登录帐号。领袖不能自行解除自己的关联，除非其本人是系统管理员。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1746,8 +1746,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- 保存模板片刻后，Churchit会创建最初的几次聚会。之后每天按<b>提前创建周数</b>（初始为8）提前创建后续的聚会，使它们早早显示在日历上。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit 会拒绝 @提及无法打开该个案的用户的评论。不过，系统管理员仍能在 ToDo 列表中看到个案的每项分配及其备注。"
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit 会拒绝 @提及无法打开该个案的用户的评论。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5921,8 +5921,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">删除人员</span><br>删除人员则不同：这会把该人员从其家庭中移除并解除配偶关系，移除其他人与其之间的关系，并删除其会籍历史，因此该人员不会再出现在会籍变动报表中。有人要求被遗忘时，请使用“删除个人资料”；遇到重复记录时，请使用“合并”。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">请为个案保密</span><br>只写事实，不写传言，只写领袖需要知道的内容。个案不保留更改记录，因此删除的备注或个案将永久消失。个案不会显示在此人的时间线中，也无法搜索到。领袖连接的AI应用可以像领袖一样读取个案。<br>在评论中只用@提及其他领袖：提及会把评论发送给该用户，也会通过电子邮件发送。附加到个案的文件必须设为私密。"
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">请为个案保密</span><br>只写事实，不写传言，只写领袖需要知道的内容。个案不保留更改记录，因此删除的备注或个案将永久消失。个案不会显示在此人的时间线中，也无法搜索到。领袖连接的AI应用可以像领袖一样读取个案。<br>在评论中只用@提及其他领袖，因为提及会让该用户看到评论。关于提及或分配的电子邮件只提到个案，不提当事人。附加到个案的文件必须设为私密。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7251,6 +7251,10 @@ msgstr "某人写下或说出的祷告，以及为何事祷告。"
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "一场聚会的打印版周报：一张对折的Letter纸，包含封面、崇拜程序以及所有已开启的栏目。请双面打印，沿短边翻转，然后对折。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "您手动添加的角色配置，只会保留在从未担任过这些岗位的领袖身上。如果领袖的岗位已结束或尚未开始，Churchit会把该配置收回，因此请改为授予其岗位。"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
 msgstr "已发布的讲道系列在讲道页面上显示为一张卡片，列出其中的讲道，并显示系列描述和<b>系列图片</b>。如果讲道所属的系列未发布，该讲道会单独显示为一张卡片，其页面也不会提到该系列。请把系列图片作为公开文件附上：在上传窗口中取消勾选<b>私密</b>。私密图片不会显示在网站上。"
@@ -7341,6 +7345,10 @@ msgstr "每次申请房间最多一天。需要审批的申请由办公室回复
 
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "名册：每次新生成的聚会都会复制这些人员。他们在这里不计入出席。"
+
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "此{0}中有一行属于另一条记录。"
 
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
@@ -16836,6 +16844,9 @@ msgstr "录音无效"
 msgid "Invalid mode for completion"
 msgstr "无效的完成模式"
 
+msgid "Invalid request arguments"
+msgstr "请求参数无效"
+
 msgid "Invitation Sent"
 msgstr "邀请已发送"
 
@@ -20069,8 +20080,8 @@ msgid "Only a System Manager can create or delete the sample data. To remove it,
 msgstr "只有系统管理员可以创建或删除示例数据。在同一页面上点击<b>删除所有数据</b>即可删除。之后每一类记录的下一条新记录会重新从编号1开始，例如PRSN-0001。请在教会开始使用站点之前删除示例数据。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
-msgstr "只有系统管理员可以把这些岗位之一授予有登录帐号的人，或把登录帐号关联到担任其中一个岗位的人。教会办公室仍可为没有登录帐号的人记录这些岗位，也可以结束岗位。"
+msgid "Only a System Manager can give one of these positions to a person who has a login, let them hold it for longer, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
+msgstr "只有系统管理员可以把这些岗位之一授予有登录帐号的人、让其担任得更久，或把登录帐号关联到担任其中一个岗位的人。教会办公室仍可为没有登录帐号的人记录这些岗位，也可以结束岗位。"
 
 #, python-brace-format
 msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
@@ -20083,6 +20094,9 @@ msgstr "只有系统管理员可以把登录帐号关联到担任岗位{0}的人
 #, python-brace-format
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "只有系统管理员可以把岗位合并到{0}，因为{0}会把角色配置{1}授予担任该岗位的人。"
+
+msgid "Only a System Manager can take your own login off a person."
+msgstr "只有系统管理员可以把您自己的登录帐号从人员记录上移除。"
 
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "只有系统管理员或管理所有教会的教会管理员可以更改新请求的建议或其审核人。"
@@ -20252,8 +20266,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "只有团队能在事工团队页面上看到这些备注。周报从不打印它们。"
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "只有能打开此个案的用户才能在其评论中被提及。请删除{0}。"
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "只有能打开此记录的用户才能在其评论中被提及。请删除对{0}的提及。"
 
 msgid "Only you and the pastoral care team."
 msgstr "仅您和牧养关怀团队。"
@@ -20563,6 +20577,10 @@ msgstr "其他奉献方式"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "与这位宣教士相关的其他记录，例如人员、聚会或奉献批次。"
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "其他记录引用了{0}，所以不能删除此人。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22384,6 +22402,10 @@ msgstr "录音"
 msgid "Records"
 msgstr "记录"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "{0}的记录是保密的，因此网页表单无法显示或创建它们。"
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "记录进行探访的同工或志愿者，数据用于牧养关怀关注名单。"
@@ -22761,6 +22783,10 @@ msgstr "报表"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "报表"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "关于{0}的报表是保密的，因此 Churchit 不会用邮件发送。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."
@@ -23355,6 +23381,10 @@ msgstr "请先保存设置，然后再使用推荐列表。"
 
 msgid "Save the song first."
 msgstr "请先保存诗歌。"
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "请保存整个{0}，而不是其中一行。"
 
 msgid "Saved"
 msgstr "已保存"

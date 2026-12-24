@@ -1534,8 +1534,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- Velká zpráva může chvíli trvat. Pokud se po povolené době stále odesílá, pokračuje sama asi o 15 minut později."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- Vedoucí nikdy nevidí případ, který se týká jeho samotného."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- Vedoucí nikdy nevidí případ, který se týká jeho samotného. Churchit pozná vedoucího podle pole <b>Uživatel portálu</b> v jeho záznamu Osoba, proto tam propojte přihlášení každého vedoucího. Vlastní přihlášení si tam vedoucí může odebrat jen tehdy, je-li Systémový správce."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1746,8 +1746,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit vytvoří první výskyty chvíli po uložení šablony. Každý den vytváří další dopředu, na počet týdnů uvedený v <b>Vytvářet týdnů dopředu</b> (zpočátku 8), takže se v kalendáři zobrazí s předstihem."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Churchit odmítne komentář, který @zmiňuje uživatele, jenž případ nemůže otevřít. Systémový správce může i tak vidět každé přidělení případu v seznamu úkolů i s jeho komentářem."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Churchit odmítne komentář, který @zmiňuje uživatele, jenž případ nemůže otevřít."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5921,8 +5921,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Smazání osoby</span><br>Smazání osoby je něco jiného: odebere osobu z její rodiny a od manžela nebo manželky, odebere vztahy, které k ní mají ostatní, a smaže historii jejího členství, takže zmizí ze sestavy Změny členství. Když o to někdo požádá, použijte Odstranit osobní údaje, a u duplikátu Sloučit."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Uchovávejte případy v soukromí</span><br>Pište fakta, ne pověsti, a jen to, co vedoucí potřebují. Případ nemá historii změn, takže smazaná poznámka nebo smazaný případ jsou nenávratně pryč. Případy se nezobrazují na časové ose osoby ani ve vyhledávání. Pokud vedoucí připojí aplikaci AI, může číst případy, které může číst tento vedoucí.<br>V komentáři @zmiňujte jen další vedoucí, protože zmínka pošle komentář danému uživateli, a to i e-mailem. Soubory, které k případu přiložíte, musí být soukromé."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Uchovávejte případy v soukromí</span><br>Pište fakta, ne pověsti, a jen to, co vedoucí potřebují. Případ nemá historii změn, takže smazaná poznámka nebo smazaný případ jsou nenávratně pryč. Případy se nezobrazují na časové ose osoby ani ve vyhledávání. Pokud vedoucí připojí aplikaci AI, může číst případy, které může číst tento vedoucí.<br>V komentáři @zmiňujte jen další vedoucí, protože zmínka komentář danému uživateli zobrazí. E-mail o zmínce nebo přiřazení uvádí jen případ, ne osobu. Soubory, které k případu přiložíte, musí být soukromé."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7251,6 +7251,10 @@ msgstr "Modlitba, kterou někdo napsal nebo vyslovil, a za co se modlil."
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "Tištěný zpravodaj pro jedno setkání: přeložený list formátu Letter s obálkou, pořadem bohoslužby a všemi zapnutými sekcemi. Tiskněte oboustranně, otáčejte přes krátkou hranu a přeložte napůl."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "Profil, který přidáte ručně, zůstane jen vedoucímu, který nikdy nezastával žádnou z těchto funkcí. Pokud jeho funkce skončila nebo ještě nezačala, Churchit mu profil zase odebere, proto mu místo toho dejte funkci."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
 msgstr "Zveřejněná Série kázání se na stránce Kázání zobrazí jako jedna karta s výpisem jejích kázání, s popisem a <b>Obrázkem série</b>. Kázání v nezveřejněné sérii se zobrazí na vlastní kartě a jeho stránka sérii neuvádí. Obrázek série připojte jako veřejný soubor: v okně nahrávání zrušte zaškrtnutí <b>Soukromé</b>. Soukromý obrázek se na webu nezobrazí."
@@ -7341,6 +7345,10 @@ msgstr "O místnost lze požádat nejvýše na jeden den najednou. Žádost, kte
 
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Soupis: každý nový výskyt zkopíruje tyto lidi. Zde se nepočítají jako účast."
+
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Řádek tohoto záznamu ({0}) patří k jinému záznamu."
 
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
@@ -16836,6 +16844,9 @@ msgstr "Neplatná nahrávka"
 msgid "Invalid mode for completion"
 msgstr "Neplatný režim pro dokončení"
 
+msgid "Invalid request arguments"
+msgstr "Neplatné argumenty požadavku"
+
 msgid "Invitation Sent"
 msgstr "Pozvánka odeslána"
 
@@ -20069,8 +20080,8 @@ msgid "Only a System Manager can create or delete the sample data. To remove it,
 msgstr "Ukázková data může vytvořit nebo smazat jen Systémový správce. Odstraníte je kliknutím na <b>Smazat všechna data</b> na téže stránce. Další nový záznam každého druhu pak znovu začne číslem 1, například PRSN-0001. Odstraňte ukázková data dříve, než váš sbor začne web používat."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
-msgstr "Dát některou z těchto funkcí osobě, která má přihlášení, nebo propojit přihlášení s osobou, která takovou funkci zastává, může jen Systémový správce. Kancelář sboru může tyto funkce i nadále zapisovat lidem, kteří přihlášení nemají, a může funkci ukončit."
+msgid "Only a System Manager can give one of these positions to a person who has a login, let them hold it for longer, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
+msgstr "Dát některou z těchto funkcí osobě, která má přihlášení, nechat ji takovou funkci zastávat déle nebo propojit přihlášení s osobou, která ji zastává, může jen Systémový správce. Kancelář sboru může tyto funkce i nadále zapisovat lidem, kteří přihlášení nemají, a může funkci ukončit."
 
 #, python-brace-format
 msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
@@ -20083,6 +20094,9 @@ msgstr "Propojit přihlášení s osobou, která zastává funkci {0}, může je
 #, python-brace-format
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "Sloučit funkci do {0} může jen Systémový správce, protože {0} dává těm, kdo ji zastávají, profil role {1}."
+
+msgid "Only a System Manager can take your own login off a person."
+msgstr "Vaše vlastní přihlášení může od záznamu osoby odpojit jen Systémový správce."
 
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Návrhy u nových proseb nebo jejich revizory může změnit jen Systémový správce nebo Správce všech sborů."
@@ -20252,8 +20266,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "Tyto poznámky vidí jen tým, na stránce týmu služby. Zpravodaj je nikdy netiskne."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "V komentářích tohoto případu lze zmínit jen uživatele, kteří ho mohou otevřít. Odeberte: {0}."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "V komentářích tohoto záznamu lze zmínit jen uživatele, kteří ho mohou otevřít. Odeberte: {0}."
 
 msgid "Only you and the pastoral care team."
 msgstr "Jen vy a tým pastorační péče."
@@ -20563,6 +20577,10 @@ msgstr "Další způsoby darování"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "Další záznamy o tomto misionáři, například osoby, setkání nebo sbírky."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "Jméno {0} uvádějí jiné záznamy, proto tuto osobu nelze smazat."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22384,6 +22402,10 @@ msgstr "Nahrávka"
 msgid "Records"
 msgstr "Záznamy"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "Záznamy typu {0} jsou důvěrné, takže je webový formulář nemůže zobrazit ani vytvořit."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "Zaznamenává pracovníka nebo dobrovolníka, který návštěvu vykonal, a promítá se do seznamu pastorační péče ke sledování."
@@ -22761,6 +22783,10 @@ msgstr "Sestava"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "Sestavy"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "Sestavy se záznamy typu {0} jsou důvěrné, proto je Churchit neposílá e-mailem."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."
@@ -23355,6 +23381,10 @@ msgstr "Nejdřív uložte nastavení a pak použijte doporučený seznam."
 
 msgid "Save the song first."
 msgstr "Nejprve uložte píseň."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Uložte celý záznam ({0}), ne jen jeden řádek."
 
 msgid "Saved"
 msgstr "Uloženo"

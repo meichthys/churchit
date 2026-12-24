@@ -18,7 +18,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] A message about a fund goes through `cit_fund.show_fund_change` or `cit_fund.warn_of_negative_balance`, and an amount in it through `cit_fund.format_amount`, never a written '$' or a raw float ([Giving and the fund ledger](../../../AGENTS.md#giving-and-the-fund-ledger)).
 - [ ] Code that sets a marriage date writes the Wedding life event (or `anniversary`, which `weddings.record_typed_anniversary` moves onto it), and code that reads one reads `anniversary`, `next_anniversary` or `marriage_years`, never a Wedding row ([Adding a report, chart or number card](../../../AGENTS.md#adding-a-report-chart-or-number-card)).
 - [ ] A currency comes from `cit_giving_settings.get_currency()`, and a shipped number card or chart leaves `currency` empty ([Giving and the fund ledger](../../../AGENTS.md#giving-and-the-fund-ledger)).
-- [ ] Discipline Cases stay with the Church Discipline role: no right, share, timeline card, search entry or report gives one to another role ([Church discipline](../../../AGENTS.md#church-discipline)).
+- [ ] Discipline Cases stay with the Church Discipline role: no right, share, timeline card, search entry, report, card or chart shows one to another role, and a new doctype of this kind is in `confidential.DOCTYPES` ([Confidential records](../../../AGENTS.md#confidential-records), `test_confidential`).
 - [ ] Code that saves a Person with `ignore_permissions` takes no positions or login from a request, because the check that only a System Manager gives a position's role profile steps aside for it ([Church discipline](../../../AGENTS.md#church-discipline)).
 - [ ] Existing sites keep working after migrate: no renamed or removed field, setting, whitelisted method or route without a patch and an upgrade path.
 - [ ] Another IBTools app reaches Churchit only through an `ibt_*` hook, and Churchit never checks another app by its name. A change to `churchit/cit_people/people_provider.py` keeps its names, arguments and answers, and a change that an older app cannot follow gets a new function name beside the old one (`contracts/README.md` in the IBTools repository `ibit`). `test_people_provider` passes ([Integrations](../../../AGENTS.md#integrations)).
@@ -44,6 +44,7 @@ Work through "Every change" and each section that the change touches. Each item 
 - [ ] A document method that writes, sends or reads beyond the document first checks the stored record (`self.reload()` or `load_from_db()`, then `self.check_permission(...)`).
 - [ ] `ignore_permissions=True` follows such a check, and never replaces it.
 - [ ] `allow_guest=True` is only for a public page. The function checks each argument and has a rate limit.
+- [ ] A new line in `override_whitelisted_methods` covers each name of the method that it replaces ([Frappe behaviours](../../../AGENTS.md#frappe-behaviours-worth-knowing), `test_hooks_hygiene`).
 - [ ] No whitelisted method that a script under `public/js` calls is renamed or removed. Browsers keep those scripts for 12 hours, so the old path works for one more release: a method that moves keeps its old path in `churchit/moved_methods.py` for that release (`test_moved_methods`).
 
 ## New doctype

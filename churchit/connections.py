@@ -1,10 +1,12 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-"""The counts on a form's Connections, limited to the records the reader may see."""
+"""What is connected to a record, on a form's Connections and in its Links window, limited to the records
+the reader may see."""
 
 import frappe
 from frappe.desk import notifications
+from frappe.desk.form import linked_with
 
 
 @frappe.whitelist(methods=["GET"])
@@ -35,6 +37,18 @@ def get_open_count(doctype: str, name: str | int, items: str | list[str] | None 
 		for fieldname in notifications.get_external_link_fieldnames(item, links):
 			counts["count"]["external_links_found"].append(count_external(item, name, links, fieldname))
 	return counts
+
+
+@frappe.whitelist(methods=["GET", "POST"])
+def get_linked_records(doctype: str, docname: str) -> dict:
+	"""The records that link to a record, only those that the caller may read. Reads only.
+
+	It replaces Frappe's `linked_with.get` (override_whitelisted_methods), which the Links window of a form posts.
+	Frappe also says how many records it left out, so anyone who could open a person learned that a discipline
+	case or a counseling case names them.
+	"""
+	linked = linked_with.get(doctype, docname)
+	return {name: {**found, "hidden_count": 0} for name, found in linked.items() if found["docs"]}
 
 
 def is_plain_external(link_doctype: str, links: dict) -> bool:

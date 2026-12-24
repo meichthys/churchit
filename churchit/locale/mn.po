@@ -1534,8 +1534,8 @@ msgid "- A large message can take a while. If it's still sending after the time 
 msgstr "- Том мессеж хэсэг хугацаа авч болно. Зөвшөөрөгдсөн хугацаанаас хойш ч илгээж байвал 15 орчим минутын дараа өөрөө үргэлжилнэ."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- A leader never sees a case about themselves."
-msgstr "- Удирдагч өөрийнхөө тухай тохиолдлыг хэзээ ч харахгүй."
+msgid "- A leader never sees a case about themselves. Churchit knows the leader by the <b>Portal User</b> on their Person, so link each leader's login there. Only a System Manager can remove their own."
+msgstr "- Удирдагч өөрийнхөө тухай тохиолдлыг хэзээ ч харахгүй. Churchit удирдагчийг түүний хүний бүртгэл дэх <b>Порталын хэрэглэгч</b>-ээр таньдаг тул удирдагч бүрийн нэвтрэх эрхийг тэнд холбоно уу. Өөрийн нэвтрэх эрхийг зөвхөн Системийн менежер салгаж чадна."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- A member can choose only themselves and the children they may edit. To let an Adult also choose the other adults of the household, tick <b>Adults may pre check in other adults in their household</b> in Check-In Settings."
@@ -1746,8 +1746,8 @@ msgid "- Churchit makes the first occurrences a moment after you save the templa
 msgstr "- Churchit загварыг хадгалсны дараа эхний тохиолдлуудыг удалгүй үүсгэнэ. Өдөр бүр <b>Хэдэн долоо хоногийн өмнө үүсгэх</b>-д заасан долоо хоногийн тоогоор (эхэндээ 8) дараагийнхыг нь урьдчилан үүсгэх тул тэд хуанли дээр эрт харагдана."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "- Churchit refuses a comment that @mentions a user who can't open the case. A System Manager can still see each assignment of a case in the ToDo list, with its comment."
-msgstr "- Тохиолдлыг нээж чадахгүй хэрэглэгчийг @дурдсан сэтгэгдлийг Churchit хүлээж авахгүй. Системийн менежер тохиолдлын оноолт бүрийг сэтгэгдлийнх нь хамт Хийх зүйлсийн жагсаалтад харж чадсаар байна."
+msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr "- Тохиолдлыг нээж чадахгүй хэрэглэгчийг @дурдсан сэтгэгдлийг Churchit хүлээж авахгүй."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -5921,8 +5921,8 @@ msgid "<span class=\"manual-callout manual-callout-caution\">Deleting a person</
 msgstr "<span class=\"manual-callout manual-callout-caution\">Хүнийг устгах</span><br>Хүнийг устгах нь өөр: энэ нь хүнийг гэр бүл, ханиас нь хасч, бусад хүмүүсийн түүнтэй холбоотой харилцааг устгаж, гишүүнчлэлийн түүхийг нь устгадаг тул тэд Гишүүнчлэлийн өөрчлөлтүүд тайлангаас гарна. Хэн нэгэн мартагдахыг хүссэн үед Хувийн өгөгдлийг устгах-ыг, давхардалд Нэгтгэх-ийг хэрэглэнэ үү."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention sends the comment to that user, by email too. Files that you attach to a case must be private."
-msgstr "<span class=\"manual-callout manual-callout-caution\">Тохиолдлуудыг нууцална уу</span><br>Цуу яриа биш баримт бичиж, зөвхөн удирдагчдад хэрэгтэй зүйлийг бичнэ үү. Тохиолдолд өөрчлөлтийн түүх байдаггүй тул устгасан тэмдэглэл эсвэл тохиолдол бүрмөсөн алга болно. Тохиолдлууд хүний цагийн хуваарь болон хайлтад харагдахгүй. Хэрэв удирдагч ХОУ апп холбовол тэр апп удирдагчийн уншиж чадах тохиолдлуудыг уншиж чадна.<br>Сэтгэгдэлд зөвхөн бусад удирдагчдыг @дурдана уу, учир нь дурдвал сэтгэгдэл тухайн хэрэглэгчид, мөн имэйлээр илгээгдэнэ. Таны тохиолдолд хавсаргах файлууд хувийн байх ёстой."
+msgid "<span class=\"manual-callout manual-callout-caution\">Keep cases private</span><br>Write facts, not rumors, and only what the leaders need. A case has no change history, so a deleted note or case is gone for good. Cases don't show on the person's timeline or in search. If a leader connects an AI app, it can read the cases that the leader can.<br>In a comment, @mention only other leaders, because a mention shows the comment to that user. The email about a mention or an assignment names only the case, not the person. Files that you attach to a case must be private."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Тохиолдлуудыг нууцална уу</span><br>Цуу яриа биш бодит баримтыг, зөвхөн удирдагчдад хэрэгтэй зүйлийг л бичнэ үү. Тохиолдолд өөрчлөлтийн түүх байдаггүй тул устгасан тэмдэглэл эсвэл тохиолдол бүрмөсөн алга болно. Тохиолдлууд хүний цагийн хуваарь болон хайлтад харагдахгүй. Хэрэв удирдагч ХОУ апп холбовол тэр апп удирдагчийн уншиж чадах тохиолдлуудыг уншиж чадна.<br>Сэтгэгдэлд зөвхөн бусад удирдагчдыг @дурдана уу, учир нь дурдвал тухайн хэрэглэгчид сэтгэгдэл харагдана. Дурдсан эсвэл даалгасан тухай имэйлд зөвхөн тохиолдлын нэрийг бичдэг, хүний нэрийг бичдэггүй. Тохиолдолд хавсаргах файлууд хувийн байх ёстой."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
@@ -7251,6 +7251,10 @@ msgstr "Хэн нэгний бичсэн эсвэл хэлсэн залбира�
 msgid "A printed bulletin for one event: a folded Letter sheet with a cover, the order of worship, and whichever sections are switched on. Print it double-sided, flipped on the short edge, and fold it in half."
 msgstr "Нэг цуглаанд зориулсан хэвлэсэн мэдээллийн хуудас: нүүр хуудас, мөргөлийн дараалал болон асаалттай бусад хэсэгтэй, нугалсан Letter хуудас. Үүнийг хоёр талдаа, богино ирмэгээр нь эргүүлж хэвлээд хоёр хуваан нугална уу."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "A profile that you add by hand stays only with a leader who never held one of these positions. If their position has ended or hasn't started yet, Churchit takes the profile away again, so give them a position instead."
+msgstr "Таны гараар нэмсэн профайл нь эдгээр албан тушаалын аль нэгийг хэзээ ч хашиж байгаагүй удирдагчид л үлдэнэ. Түүний албан тушаал дууссан эсвэл хараахан эхлээгүй бол Churchit профайлыг дахин хураадаг тул оронд нь түүнд албан тушаал өгнө үү."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "A published Sermon Series shows on the Sermons page as one card that lists its sermons, with its description and its <b>Series Image</b>. If the series isn't published, its sermons show on their own cards, and their pages don't name the series. A private image doesn't show on the website, so attach the Series Image as a public file by unticking <b>Private</b> in the upload window."
 msgstr "Нийтлэгдсэн Номлолын цуврал нь Номлолууд хуудсан дээр өөрийн тайлбар болон <b>Цувралын зураг</b>-тай, номлолуудаа жагсаасан нэг карт болж харагдана. Нийтлэгдээгүй цуврал дахь номлол өөрийн картаар харагдах бөгөөд түүний хуудас цувралыг нэрлэхгүй. Цувралын зургийг нийтийн файлаар хавсаргана уу: байршуулах цонхонд <b>Хувийн</b>-ийн чагтыг арилгана уу. Хувийн зураг вэбсайтад харагдахгүй."
@@ -7341,6 +7345,10 @@ msgstr "Өрөөг нэг удаад хамгийн ихдээ нэг өдрөө
 
 msgid "A roster: each new occurrence copies these people. They do not count as attendance here."
 msgstr "Нэрсийн жагсаалт: шинэ давтагдсан цуглаан бүр эдгээр хүмүүсийг хуулна. Тэд энд ирц болж тоологдохгүй."
+
+#, python-brace-format
+msgid "A row of this {0} belongs to another record."
+msgstr "Энэ «{0}» бүртгэлийн нэг мөр өөр бүртгэлд харьяалагдаж байна."
 
 #. Description of the 'Sections Per Church' (Table) field in DocType 'Cit
 #. Bulletin Settings'
@@ -16836,6 +16844,9 @@ msgstr "Буруу бичлэг"
 msgid "Invalid mode for completion"
 msgstr "Дуусгах горим буруу байна"
 
+msgid "Invalid request arguments"
+msgstr "Хүсэлтийн аргументууд буруу байна"
+
 msgid "Invitation Sent"
 msgstr "Урилга илгээгдсэн"
 
@@ -20069,8 +20080,8 @@ msgid "Only a System Manager can create or delete the sample data. To remove it,
 msgstr "Зөвхөн Системийн менежер жишээ өгөгдөл үүсгэх эсвэл устгаж чадна. Үүнийг устгахын тулд ижил хуудсан дээр <b>Бүх өгөгдлийг устгах</b> дээр дарна уу. Төрөл бүрийн дараагийн шинэ бүртгэл PRSN-0001 гэх мэт дахин 1-р дугаараас эхэлнэ. Чуулган сайтыг ашиглаж эхлэхээс өмнө жишээ өгөгдлийг устгана уу."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Only a System Manager can give one of these positions to a person who has a login, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
-msgstr "Зөвхөн Системийн менежер эдгээр албан тушаалын аль нэгийг нэвтрэх эрхтэй хүнд өгч, эсвэл ийм албан тушаал хашдаг хүнд нэвтрэх эрх холбож чадна. Чуулганы оффис нэвтрэх эрхгүй хүмүүст эдгээр албан тушаалыг бүртгэж чадсаар байх бөгөөд албан тушаалыг дуусгаж ч чадна."
+msgid "Only a System Manager can give one of these positions to a person who has a login, let them hold it for longer, or link a login to a person who holds one. The church office can still record these positions for people who don't have a login, and can end a position."
+msgstr "Зөвхөн Системийн менежер эдгээр албан тушаалын аль нэгийг нэвтрэх эрхтэй хүнд өгөх, тэр хүний албан тушаал хашах хугацааг сунгах, эсвэл ийм албан тушаал хашдаг хүнд нэвтрэх эрх холбох боломжтой. Чуулганы оффис нэвтрэх эрхгүй хүмүүст эдгээр албан тушаалыг бүртгэж чадсаар байх бөгөөд албан тушаалыг дуусгаж ч чадна."
 
 #, python-brace-format
 msgid "Only a System Manager can give the position {0} to a person who has a login, because the position gives the login the role profile {1}."
@@ -20083,6 +20094,9 @@ msgstr "Зөвхөн Системийн менежер {0} албан тушаа
 #, python-brace-format
 msgid "Only a System Manager can merge a position into {0}, because {0} gives its holders the role profile {1}."
 msgstr "Зөвхөн Системийн менежер албан тушаалыг {0} руу нэгтгэж чадна, учир нь {0} түүнийг хашдаг хүмүүст {1} үүргийн профайлыг өгдөг."
+
+msgid "Only a System Manager can take your own login off a person."
+msgstr "Таны өөрийн нэвтрэх эрхийг хүний бүртгэлээс зөвхөн Системийн менежер салгаж чадна."
 
 msgid "Only a System Manager or a Church Manager of every church can change the suggestions on new requests or their reviewers."
 msgstr "Зөвхөн Системийн менежер эсвэл бүх чуулганы Чуулганы менежер шинэ хүсэлт дээрх санал эсвэл тэдний хянагчдыг өөрчилж чадна."
@@ -20252,8 +20266,8 @@ msgid "Only the team sees these notes, on the Ministry Team page. They're never 
 msgstr "Зөвхөн баг эдгээр тэмдэглэлийг Үйлчлэлийн багийн хуудсан дээр харна. Мэдээллийн хуудас тэдгээрийг хэзээ ч хэвлэхгүй."
 
 #, python-brace-format
-msgid "Only users who can open this case can be mentioned in its comments. Remove {0}."
-msgstr "Энэ тохиолдлын сэтгэгдэлд зөвхөн түүнийг нээж чадах хэрэглэгчдийг дурдаж болно. {0}-г хасна уу."
+msgid "Only users who can open this record can be mentioned in its comments. Remove {0}."
+msgstr "Энэ бүртгэлийн сэтгэгдэлд зөвхөн түүнийг нээж чадах хэрэглэгчдийг дурдаж болно. Дурдсаныг хасна уу: {0}."
 
 msgid "Only you and the pastoral care team."
 msgstr "Зөвхөн та болон пасторын халамжийн баг."
@@ -20563,6 +20577,10 @@ msgstr "Өргөл өргөх бусад арга"
 #. Missionary'
 msgid "Other records about this missionary, such as people, events or collections."
 msgstr "Энэ миссионертой холбоотой бусад бүртгэл, жишээ нь хүмүүс, цуглаан эсвэл өргөлийн цуглуулга."
+
+#, python-brace-format
+msgid "Other records name {0}, so this person can't be deleted."
+msgstr "{0} бусад бүртгэлд дурдагдсан тул энэ хүнийг устгах боломжгүй."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Other settings on the Online Giving and Messages tabs:"
@@ -22384,6 +22402,10 @@ msgstr "Бичлэг"
 msgid "Records"
 msgstr "Бүртгэлүүд"
 
+#, python-brace-format
+msgid "Records of {0} are confidential, so a web form can't show or make them."
+msgstr "{0} бүртгэлүүд нууц тул вэб маягт тэдгээрийг харуулах, үүсгэх боломжгүй."
+
 #. Description of a step in the Form Tour 'Visitation Log'
 msgid "Records the staff or volunteer who made the visit, feeding the pastoral-care watch list."
 msgstr "Айлчилсан ажилтан эсвэл сайн дурын хүнийг бүртгэж, пасторын халамжийн хяналтын жагсаалтад оруулна."
@@ -22761,6 +22783,10 @@ msgstr "Тайлан"
 #. Label of a Sidebar Item
 msgid "Reports"
 msgstr "Тайлангууд"
+
+#, python-brace-format
+msgid "Reports about {0} are confidential, so Churchit does not email them."
+msgstr "{0} тухай тайлангууд нууц тул Churchit тэдгээрийг имэйлээр илгээдэггүй."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Reports, the Church Directory, the Members card and the bulletin count a person as a member only when Membership is Member and Status is Active. The Visitor Log shows new people whose Membership is Visitor or empty. The <b>New Members (30 days)</b> card counts the active members whose first Membership life event is in the last 30 days."
@@ -23355,6 +23381,10 @@ msgstr "Эхлээд тохиргоог хадгалаад дараа нь са�
 
 msgid "Save the song first."
 msgstr "Эхлээд дууг хадгална уу."
+
+#, python-brace-format
+msgid "Save the whole {0}, not one row of it."
+msgstr "Нэг мөрийг биш, «{0}» бүртгэлийг бүтнээр нь хадгална уу."
 
 msgid "Saved"
 msgstr "Хадгалсан"

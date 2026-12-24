@@ -5,7 +5,6 @@ from unittest.mock import patch
 
 import frappe
 from frappe.api.v1 import read_doc
-from frappe.client import get as client_get
 from frappe.core.doctype.data_import.importer import UPDATE
 from frappe.desk.form.load import getdoc
 from frappe.desk.search import search_link
@@ -24,6 +23,7 @@ from churchit.cit_people.merge import merge_people
 from churchit.cit_people.privacy import anonymize_person
 from churchit.cit_people.test_household import link_user, make_household, set_adult_age
 from churchit.cit_people.test_merge import email, phone
+from churchit.client import get as client_get
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
@@ -976,6 +976,21 @@ class TestPersonAcrossChurches(RollbackEachTest):
 		with self.assertRaises(frappe.ValidationError):
 			self.link_as(self.staff["a"], person, login)
 		self.assertIsNone(frappe.db.get_value("Cit Person", person, "user"))
+
+	def test_only_a_system_manager_takes_their_own_login_off_their_person(self):
+		"""The login tells whose Discipline Case a leader never sees, so without it they could open their own."""
+		staff = self.staff["a"]
+		own = make_person("_Test Across", "Staff", church=self.branch_a, user=staff).name
+		other_login = ensure_user("_test_across_other@example.com", "Other")
+		set_user_church(other_login, self.branch_a)
+
+		for login in (None, other_login):
+			with self.assertRaisesRegex(frappe.PermissionError, "your own login"):
+				self.link_as(staff, own, login)
+
+		frappe.get_doc("User", staff).add_roles("System Manager")
+		self.link_as(staff, own, None)
+		self.assertIsNone(frappe.db.get_value("Cit Person", own, "user"))
 
 	def test_linking_a_login_by_hand_scopes_a_member_but_never_staff(self):
 		"""A staff login's churches are an administrator's to set; a link would change them silently."""
