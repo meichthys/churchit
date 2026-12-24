@@ -4,6 +4,7 @@
 from pathlib import Path
 
 import frappe
+from frappe import _
 from frappe.custom.doctype.property_setter.property_setter import make_property_setter
 from frappe.email.doctype.notification.notification import create_notifications, get_notification_templates
 from frappe.model.document import Document
@@ -35,6 +36,8 @@ class CitPeopleSettings(Document):
 
 	def validate(self):
 		church_access.refuse_changing_shared_settings(self)
+		if cint(self.adult_age) < 1 and self.has_value_changed("adult_age"):
+			frappe.throw(_("The Adult Age must be 1 or more."))
 
 	def on_update(self):
 		if self.has_value_changed("adult_age") or self.has_value_changed("school_year_start_month"):

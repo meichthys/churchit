@@ -23,7 +23,7 @@ from churchit.ai.switch import SETTINGS, has_flow
 from churchit.ai.test_runner import FlowRunnerTestCase, fake_run, flow_session, set_ai
 from churchit.cit_foundations.church_access import set_user_church
 from churchit.cit_people.doctype.cit_follow_up_card.test_cit_follow_up_card import make_workflow
-from churchit.cit_people.followup import add_card
+from churchit.cit_people.followup import add_card, close_quietly
 from churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion import SUGGESTION_DOCTYPE
 from churchit.portal import care
 from churchit.tests.helpers import (
@@ -533,6 +533,17 @@ class TestDeliver(TriageCase):
 		deliver_as(REVIEWER, run_of(request, '{"flags": ["risk"]}'))
 		self.assertEqual(get_suggestion(request), {})
 		self.assertEqual(self.todos(request), set())
+
+	def test_a_follow_up_that_closed_while_the_run_goes_stores_nothing(self):
+		"""One whose person took their card back is empty, so an answer must not bring the text back."""
+		card = self.card()
+		answer = run_of(card, frappe.as_json({"reason": "They are new in town."}))
+		deliver_as(REVIEWER, answer)
+		self.assertEqual(len(self.suggestion_comments(card)), 1)
+
+		close_quietly(card.name, "_Test Taken back")
+		deliver_as(REVIEWER, answer)
+		self.assertEqual(len(self.suggestion_comments(card)), 1)
 
 	def test_an_opt_out_while_the_run_goes_stores_nothing(self):
 		request = self.care_request()

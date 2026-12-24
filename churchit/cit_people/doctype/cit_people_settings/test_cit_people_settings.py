@@ -10,7 +10,7 @@ from frappe.tests.utils import FrappeTestCase
 from frappe.utils import add_days, today
 
 from churchit.cit_foundations.church_access import set_user_church
-from churchit.cit_people.derived import refresh_daily
+from churchit.cit_people.derived import ADULT, CHILD, refresh_daily
 from churchit.cit_people.doctype.cit_follow_up_card.test_cit_follow_up_card import make_workflow
 from churchit.cit_people.doctype.cit_people_settings.cit_people_settings import (
 	DIRECTORY_ROUTE,
@@ -20,6 +20,8 @@ from churchit.cit_people.doctype.cit_people_settings.cit_people_settings import 
 	sync_directory_menu_item,
 )
 from churchit.cit_people.followup import CARD, add_card
+from churchit.cit_people.test_household import born
+from churchit.patches.v2_0 import raise_adult_age_below_one
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure_user,
@@ -63,6 +65,30 @@ class TestPeopleSettings(FrappeTestCase):
 			settings.save(ignore_permissions=True)
 
 		enqueue.assert_called_once_with(refresh_daily, enqueue_after_commit=True)
+
+	def test_an_adult_age_below_one_is_refused(self):
+		save_adult_age(18)
+		for age in (0, None, -1):
+			with self.assertRaisesRegex(frappe.ValidationError, "The Adult Age must be 1 or more."):
+				save_adult_age(age)
+
+		save_adult_age(1)
+
+	def test_the_patch_puts_18_where_a_site_holds_less_and_works_out_the_life_stages_again(self):
+		"""The released version took a 0, and then everybody whose age the church knows was an Adult."""
+		frappe.db.set_single_value("Cit People Settings", "adult_age", 0)
+		child = make_person("_Test Settings", "Child", life_events=[born(10)]).name
+		self.assertEqual(frappe.db.get_value("Cit Person", child, "life_stage"), ADULT)
+
+		raise_adult_age_below_one.execute()
+
+		self.assertEqual(frappe.db.get_single_value("Cit People Settings", "adult_age"), 18)
+		self.assertEqual(frappe.db.get_value("Cit Person", child, "life_stage"), CHILD)
+
+	def test_the_patch_keeps_every_other_adult_age(self):
+		save_adult_age(16)
+		raise_adult_age_below_one.execute()
+		self.assertEqual(frappe.db.get_single_value("Cit People Settings", "adult_age"), 16)
 
 
 def save_settings(**values):

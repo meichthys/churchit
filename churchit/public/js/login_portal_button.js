@@ -3,7 +3,9 @@
 // successful login, so this adds a second submit button that sets that query
 // to /portal before the form submits. The existing Continue button is renamed
 // to name its destination, and reverts any redirect-to that this script set
-// so a user who changes their mind still lands on the desk.
+// so a user who changes their mind still lands on the desk. A page that sent
+// the user here, such as Give or the one that connects another app, gets them
+// back, so there is nothing to choose.
 (function () {
 	if (window.location.pathname !== "/login") return;
 
@@ -72,7 +74,8 @@
 	}
 
 	function start() {
-		enhance();
+		const params = new URLSearchParams(window.location.search);
+		if (!params.has("redirect-to")) enhance();
 		fill_demo_login();
 	}
 

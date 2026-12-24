@@ -952,6 +952,10 @@ msgstr "- <b>Tapınma Akışı</b>: faaliyetin programı; saatleri ve bağlı il
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>Diğer Yetişkin</b>: orada yaşayan ama çocuklar üzerinde yetkisi olmayan bir yetişkin, örneğin bir büyükanne veya büyükbaba, yetişkin bir oğul ya da bir kiracı."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- <b>Other apps</b>: an app such as Evangelizeit shows guests the name, phone and email of a church only when <b>Publish</b> is ticked on it."
+msgstr "- <b>Diğer uygulamalar</b>: Evangelizeit gibi bir uygulama, bir kilisenin adını, telefonunu ve e-postasını misafirlere yalnızca o kilisede <b>Yayınla</b> kutusu işaretliyse gösterir."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Page Numbers</b>: numbers each page except the cover."
 msgstr "- <b>Sayfa Numaraları</b>: kapak dışındaki her sayfayı numaralandırır."
@@ -1468,6 +1472,10 @@ msgstr "- Bir <b>Düğün</b> olayı <b>Yıl Dönümü</b> ve <b>Evlilik Yılı<
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A Builder page takes its address before Churchit's own pages do. So before you choose an address, open it in a private window, and use it only if you see \"Page not found\". Don't use an address listed under Website Pages in Churchit Features, even when that page is off."
 msgstr "- Bir Builder sayfası adresini Churchit'in kendi sayfalarından önce alır. Bir adres seçmeden önce onu özel bir pencerede açın ve yalnızca \"Sayfa bulunamadı\" gösterdiğinde kullanın. Kilise Özellikleri'nde Web Sitesi Sayfaları altında listelenen bir adresi, o sayfa kapalı olsa bile kullanmayın."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A Connection Card from another app, such as Evangelizeit, isn't deleted. Churchit empties it and marks it <b>Withdrawn</b>, so the app can see that the request is closed."
+msgstr "- Evangelizeit gibi başka bir uygulamadan gelen Tanışma Kartı silinmez. Churchit kartı boşaltır ve <b>Geri Çekildi</b> olarak işaretler, böylece uygulama talebin kapandığını görebilir."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A Flow chat, the Church Office agent and an outside AI app work with each user's permissions, on every church. While a church keeps away from AI, keep outside AI apps (MCP) off."
@@ -4848,8 +4856,8 @@ msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">Kapasite ve bekleme listesi</span>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"h3\">Cards from Evangelizeit</span>"
-msgstr "<span class=\"h3\">Evangelizeit'ten gelen kartlar</span>"
+msgid "<span class=\"h3\">Cards from other apps</span>"
+msgstr "<span class=\"h3\">Diğer uygulamalardan gelen kartlar</span>"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Cards from young people</span>"
@@ -5686,6 +5694,10 @@ msgstr "<span class=\"h3\">Check-in Yapılanlar listesi</span>"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">The Church form</span>"
 msgstr "<span class=\"h3\">Kilise formu</span>"
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "<span class=\"h3\">The ID of a church</span>"
+msgstr "<span class=\"h3\">Bir kilisenin kimliği</span>"
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">The Prayer List in the member portal</span>"
@@ -6684,6 +6696,10 @@ msgstr "Bir bülten tek bir Faaliyete aittir ve onu seçmek işin çoğunu halle
 #. Workflow'
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
 msgstr "Bir bireyin başına bunlardan biri geldiğinde kart kendiliğinden başlar. Bir bireyin bir süreçte aynı anda bir açık kartı olur."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Başka bir uygulamanın gönderdiği bir kart <b>Geri Çekildi</b> durumunda da olabilir. Böyle bir kart boştur, çünkü birey talebini geri çekti ya da kişisel verileri kaldırıldı."
 
 #. Description of a DocType
 msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
@@ -8641,8 +8657,8 @@ msgid "An app name or a scope cannot hold < or >."
 msgstr "Uygulama adı veya kapsam < ya da > içeremez."
 
 #. Description of a DocType
-msgid "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
-msgstr "Üyelerin kilise hesaplarını bağladığı, başka bir web sitesindeki bir uygulama. Onaylandıktan sonra, iletişime geçilmesini isteyen kişilerin yanıtlarını bu kiliseye gönderir. Bir Sistem Yöneticisi veya her kiliseyi görebilen bir Kilise Yöneticisi onaylar."
+msgid "An app on another website that asked to connect to this church site. After approval, it can send this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgstr "Başka bir web sitesinde bulunan ve bu kilise sitesine bağlanmak isteyen bir uygulama. Onaylandıktan sonra, iletişime geçilmesini isteyen kişilerin yanıtlarını bu kiliseye gönderebilir. Bir Sistem Yöneticisi veya her kiliseyi görebilen bir Kilise Yöneticisi onaylar."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
@@ -8777,6 +8793,10 @@ msgstr "Anonim"
 msgid "Another address"
 msgstr "Başka bir adres"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Another app can send your church Connection Cards too. <b>From App</b> says which app sent the card, and <b>Language</b> is the language in which the person answered. The follow-up card names the language too, so whoever contacts the person knows it."
+msgstr "Başka bir uygulama da kilisenize Tanışma Kartları gönderebilir. <b>Gönderen Uygulama</b> alanı kartı hangi uygulamanın gönderdiğini, <b>Dil</b> alanı ise bireyin hangi dilde yanıt verdiğini gösterir. Takip kartında da dil belirtilir, böylece bireyle iletişime geçecek kişi bunu bilir."
+
 msgid "Another app sent this reply."
 msgstr "Bu yanıtı başka bir uygulama gönderdi."
 
@@ -8844,6 +8864,10 @@ msgstr "Yanıtlar"
 #, python-brace-format
 msgid "Answers for {0}"
 msgstr "{0} için yanıtlar"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Any app can ask to connect, and it chooses its own name. So go by the <b>App Address</b>, and approve only a website that you know. If you're not sure, ask the person in <b>Asked By</b>."
+msgstr "Her uygulama bağlanmak isteyebilir ve adını kendisi seçer. Bu yüzden <b>Uygulama Adresi</b> alanına bakın ve yalnızca tanıdığınız bir web sitesini onaylayın. Emin değilseniz <b>İsteyen</b> alanındaki kişiye sorun."
 
 msgid "Any data you created after installation will <strong>also be deleted</strong>."
 msgstr "Kurulumdan sonra oluşturduğunuz tüm veriler de <strong>silinecek</strong>."
@@ -11241,14 +11265,6 @@ msgstr "Churchit şu listeleri hazır sunar. Bunları Birey kenar çubuğunun kl
 msgid "Churchit did not refuse this request."
 msgstr "Churchit bu isteği reddetmedi."
 
-#, python-brace-format
-msgid "Churchit does not know the consent method {0}."
-msgstr "Churchit {0} izin yöntemini tanımıyor."
-
-#, python-brace-format
-msgid "Churchit does not know the reply kind {0}."
-msgstr "Churchit {0} yanıt türünü tanımıyor."
-
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit bir etiketi denetlemez: o sizin beyanınızdır ve form onu kimin ve ne zaman ayarladığını gösterir. Bunu masaüstünde Flow Modeli formunda ayarlayın (her modeli Yapay Zekâ Erişimi panelinden açın). Gömme modelinin etiketini de ayarlayın, çünkü o her bilgi kaynağının metnini alır."
@@ -12263,8 +12279,8 @@ msgstr "Kapatıldığı Tarih"
 msgid "Closed when the check-in was undone."
 msgstr "Check-in geri alındığında kapatıldı."
 
-msgid "Closed when the person withdrew their reply."
-msgstr "Birey yanıtını geri çektiğinde kapatıldı."
+msgid "Closed when the person withdrew their request for contact."
+msgstr "Birey iletişim talebini geri çektiğinde kapatıldı."
 
 msgid "Closed when the person's personal data was removed."
 msgstr "Bireyin kişisel verileri kaldırıldığında kapatıldı."
@@ -13653,6 +13669,10 @@ msgstr "Her check-in'in bir <b>Türü</b> vardır: <b>Düzenli</b>, <b>Misafir</
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Each church gives its rooms their own names, so two churches can each have a room called Sanctuary. Within one church, two rooms can't have the same name. The <b>Bookings</b> and <b>Work Orders</b> sections at the top of a room show its bookings and the work orders that name it. You can't delete a room if a booking or a task names it."
 msgstr "Her kilise odalarına kendi adlarını verir, bu yüzden iki kilisenin de Tapınma Salonu adlı bir odası olabilir. Bir kilisenin aynı adı taşıyan iki odası olamaz. Bir odanın en üstündeki <b>Rezervasyonlar</b> ve <b>İş Emirleri</b> bölümleri onun rezervasyonlarını ve onu belirten iş emirlerini gösterir. Bir rezervasyonun veya görevin belirttiği odayı silemezsiniz."
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "Each church has an ID, such as CHR-01, which other apps and calendar links use. It never changes, and the ID of a deleted church isn't used again. To correct a church's name, change <b>Name</b> on its form."
+msgstr "Her kilisenin CHR-01 gibi bir kimliği vardır; diğer uygulamalar ve takvim bağlantıları bunu kullanır. Kimlik hiç değişmez ve silinen bir kilisenin kimliği yeniden kullanılmaz. Bir kilisenin adını düzeltmek için formundaki <b>Adı</b> alanını değiştirin."
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Each day Churchit updates the rows of this week and last week. A Church Manager can fill the past year: open Weekly Metrics and click Fill the Last 52 Weeks."
@@ -15180,6 +15200,10 @@ msgstr "Arkadaş"
 msgid "From"
 msgstr "Kimden"
 
+#. Label of the source_app (Data) field in DocType 'Cit Connection Card'
+msgid "From App"
+msgstr "Gönderen Uygulama"
+
 #. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
 msgid "From Connected Site"
 msgstr "Gönderen Bağlı Site"
@@ -16282,10 +16306,6 @@ msgstr "Churchit belirleyemezse, örneğin 18 yaşın altında bir yeğen veya d
 msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
 msgstr "Başka biri aynı ada sahip olduğu için Churchit yanlış kişiyi bağlarsa, <b>Kısıtlanan Kişi</b> alanını temizleyin ve addan fazlasını yazın, örneğin \"John Smith, baba\"."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "If Evangelizeit is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
-msgstr "Evangelizeit başka bir web sitesindeyse, <b>Gönderen Bağlı Site</b> kartı hangisinin gönderdiğini gösterir. Bağlı Siteler'e bakın."
-
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "Bir rezervasyon aynı odanın başka bir rezervasyonuyla çakışırsa, ikisinde de Oda Paylaşılabilir işaretli olmadıkça veya Yine de Talep Et'i işaretlemedikçe kaydedilmez. Oda soru soruyorsa sorular bir iletişim penceresinde açılır ve yanıtlar <b>Yanıtlar</b> alanında tutulur.<br><br><b>Devam etmek için bir Oda seçin.</b>"
@@ -16294,13 +16314,17 @@ msgstr "Bir rezervasyon aynı odanın başka bir rezervasyonuyla çakışırsa, 
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "<b>Yasal Ad</b>, <b>Vergi Kimliği</b>, <b>Varsayılan Kutsal Kitap Çevirisi</b> veya <b>Web Sitesi</b> alanını boş bırakan bir şube kilise, ana kilisesinin değerini kullanır. Makbuzları düzenleyen kayıtlı hayır kurumu ana kiliseyse bir şubede Yasal Ad ve Vergi Kimliğini boş bırakın. Bir şubenin bastığı her şeydeki ad, adres ve iletişim satırı her zaman kendisine aittir."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet."
-msgstr "Bir arkadaş yanıtını geri çekerse Churchit yalnızca kartın verdiğini geri alır: Kilise Haberleri'ni e-postayla, kısa mesajla veya her ikisiyle alma iznini. Kişinin diğer izinleri olduğu gibi kalır. Churchit ayrıca kartın başlattığı takip kartlarını kapatır ve kart henüz işlenmemişse kartı siler."
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
+msgstr "Bir kilise Churchit'te iki kez kayıtlıysa, kaldırılacak olan kaydı açın, <b>...</b> düğmesine, ardından <b>Yeniden Adlandır</b> seçeneğine tıklayın. Kalacak kilisenin kimliğini <b>Yeni İsim</b> alanına yazın, <b>Varolan ile Birleştir</b> kutusunu işaretleyin ve <b>Yeniden Adlandır</b> düğmesine tıklayın. Bunun ardından o kaydın bireyleri, faaliyetleri, fonları ve diğer kayıtları, tuttuğunuz kiliseye taşınır. Bu işlem geri alınamaz."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
 msgstr "Bir birey kilisenin kendisini unutmasını istediğinde bir Kilise Yöneticisi veya Sistem Yöneticisi bireyi açar ve <b>...</b>'ya, sonra <b>Kişisel Verileri Sil</b>'e tıklar. Kayıt kalır, adı Anonimleştirildi ve soyadı ile birlikte, böylece sunuları ve katılımı raporlarda yine sayılır."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If a person withdraws their request in the other app, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also empties the card, and closes and empties the follow-up cards that it started. The comments, files, emails and to-dos on these cards are deleted too."
+msgstr "Bir birey diğer uygulamada talebini geri çekerse Churchit yalnızca kartın verdiğini geri alır: Kilise Haberleri'ni e-postayla, kısa mesajla veya her ikisiyle alma iznini. Bireyin diğer izinleri olduğu gibi kalır. Churchit ayrıca kartı boşaltır, kartın başlattığı takip kartlarını da kapatıp boşaltır. Bu kartlardaki yorumlar, dosyalar, e-postalar ve yapılacak işler de silinir."
 
 #. Paragraph text in the Help Workspace
 msgid "If a reference isn't in the Bible, it's outlined in red with the reason, such as \"Mark 16 has 20 verses\", and you can't save the record until you fix it. Point at a reference to read its words in your church's default translation. If a sermon slide or a Bible Memory passage names its own translation, you'll see that one."
@@ -16369,6 +16393,10 @@ msgstr "Onaylayıcı olmayan biri onaylanmış bir rezervasyonun odasını, baş
 #. Room Booking'
 msgid "If the Room Is Taken"
 msgstr "Oda Doluysa"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If the app is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
+msgstr "Uygulama başka bir web sitesindeyse, <b>Gönderen Bağlı Site</b> kartı hangi sitenin gönderdiğini gösterir. Bağlı Siteler'e bakın."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If the download fails, check the id and click <b>Download Again</b>. If a free translation has no text yet, click <b>Download</b> to get it now."
@@ -17076,6 +17104,10 @@ msgstr "Açılış Sayfası"
 #. Label of the language (Data) field in DocType 'Cit Bible Translation'
 msgid "Language"
 msgstr "Dil"
+
+#, python-brace-format
+msgid "Language: {0}"
+msgstr "Dil: {0}"
 
 #. Label of the is_lapsed_giver (Check) field in DocType 'Cit Person'
 msgid "Lapsed Giver"
@@ -18953,8 +18985,8 @@ msgid "New to Churchit, or need a refresher? This page explains the words and mo
 msgstr "Churchit'te yeni misiniz veya bir hatırlatmaya mı ihtiyacınız var? Bu sayfa, uygulamanın her yerinde çalışan sözcükleri ve hareketleri açıklar. Bireyler veya Finans gibi her modülün kendi kılavuzu vardır: kenar çubuğundan birini seçin veya o modülün kenar çubuğunda <b>Ana Sayfa</b>'nın hemen altındaki <b>Kılavuz</b>'a tıklayın. Bir formda üstteki yardım simgesi, o formun kılavuzunu açar."
 
 #. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
-msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed."
-msgstr "Churchit bireyi bulana veya ekleyene kadar Yeni. Formun gizli Web Sitesi kutusu doldurulmuşsa Gereksiz, bunu yalnızca robotlar yapar. Gereksiz bir kart saklanır ama işlenmez."
+msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Churchit bireyi bulana veya ekleyene kadar Yeni. Formun gizli Web Sitesi kutusu doldurulmuşsa Gereksiz, bunu yalnızca robotlar yapar. Gereksiz bir kart saklanır ama işlenmez. Geri Çekildi durumundaki bir kart boştur, çünkü birey talebini geri çekti ya da kişisel verileri kaldırıldı."
 
 msgid "Newest first"
 msgstr "Önce en yeni"
@@ -24472,6 +24504,10 @@ msgstr "Sosyal Medya Paylaşımı"
 msgid "Some answers are for someone who is not on this registration."
 msgstr "Bazı yanıtlar bu başvuruda olmayan biri için."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Some apps only send cards and link no members. They have no rows in this list."
+msgstr "Bazı uygulamalar yalnızca kart gönderir ve üye bağlamaz. Bu listede onlara ait satır yoktur."
+
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
 msgstr "Bu rapordaki bazı kiliseler kayıtlarını churchit'in yapay zekâ özelliklerinden uzak tutar. Kilise filtresinde böyle yapmayan bir kilise seçin."
 
@@ -24501,6 +24537,15 @@ msgstr "Bazı ayarlar her kiliseye hizmet eder: <b>Kilise Özellikleri</b>, <b>B
 #. Paragraph text in the Manual: People Workspace
 msgid "Some useful filters:"
 msgstr "Yararlı bazı filtreler:"
+
+msgid "Somebody asked your church to contact them, and no follow-up started. Read their card and contact them."
+msgstr "Biri, kilisenizin kendisiyle iletişime geçmesini istedi ve hiçbir takip başlamadı. Kartını okuyun ve onunla iletişime geçin."
+
+msgid "Somebody withdrew their request for contact, so their card is empty now."
+msgstr "Biri iletişim talebini geri çekti, bu yüzden kartı artık boş."
+
+msgid "Somebody withdrew their request for contact. If your church knows them only because of this request, remove their personal data too."
+msgstr "Biri iletişim talebini geri çekti. Kiliseniz bu bireyi yalnızca bu talep nedeniyle tanıyorsa, kişisel verilerini de kaldırın."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Someone at a church with branches sees only their own church at first. To bring the branches in, choose <b>Include Branch Churches</b> in the user menu. While the branches are included:"
@@ -24542,6 +24587,10 @@ msgstr "Bir şeyler ters gitti. Karşılama masasına sorun."
 
 msgid "Something went wrong. Please try again."
 msgstr "Bir şeyler ters gitti. Lütfen yeniden deneyin."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Sometimes no follow-up starts for such a card, for example because the person already has an open follow-up card. The Church Managers and Church People Editors of that church then get a notice that asks them to read the card and contact the person."
+msgstr "Bazen böyle bir kart için takip başlamaz, örneğin bireyin zaten açık bir takip kartı olduğu için. Bu durumda o kilisenin Kilise Yöneticileri ve Kilise Birey Düzenleyicileri, kartı okuyup bireyle iletişime geçmelerini isteyen bir bildirim alır."
 
 msgid "Song"
 msgstr "İlahi"
@@ -25516,6 +25565,9 @@ msgstr "Aktif Dua Listesi Liste İçin Onaylandı alanını kontrol etmez. Bası
 msgid "The Active Prayer List report shows the open requests with their text and who may see them, urgent first. It leaves out requests whose End Date has passed. Unless you set a filter, it shows the Whole Church and Prayer Team requests. To see the Private requests, choose Private in the <b>Shared With</b> filter. Click <b>Print</b> to give a copy to the prayer team."
 msgstr "Aktif Dua Listesi raporu, açık istekleri metinleri ve kimlerin görebildiğiyle, acil olanlar önce gelecek şekilde gösterir. Bitiş Tarihi geçmiş istekleri dışarıda bırakır. Filtre olmadan Tüm Kilise ve Dua Ekibi isteklerini gösterir. Özel istekleri görmek için <b>Paylaşılan</b> filtresinde Özel'i seçin. Dua ekibine bir kopya vermek için <b>Yazdır</b>'a tıklayın."
 
+msgid "The Adult Age must be 1 or more."
+msgstr "Yetişkinlik Yaşı 1 veya daha büyük olmalıdır."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Adults of a household may always collect its children after check-in. To let another person collect them, such as a grandparent, an aunt or a neighbor, open the family and click <b>+</b> next to <b>Authorized Pickup</b> in Connections (or open <b>Authorized Pickups</b> in the Care folder). Set the <b>Person</b>, the <b>Relationship</b> and any <b>Notes</b>, such as \"Sundays only\". The person must have a Person record. An Other Adult of the household can be one."
 msgstr "Bir hanenin Yetişkinleri check-in sonrasında çocuklarını her zaman teslim alabilir. Başka bir bireyin, örneğin bir büyükanne veya büyükbabanın, bir teyzenin ya da bir komşunun teslim almasına izin vermek için aileyi açın ve Bağlantılar'da <b>Teslim Almaya Yetkili Kişi</b>'nin yanındaki <b>+</b>'ya tıklayın (veya Bakım klasöründeki <b>Teslim Almaya Yetkili Kişiler</b>'i açın). <b>Birey</b>'i, <b>İlişki</b>'yi ve \"Yalnızca pazar günleri\" gibi <b>Notlar</b>'ı belirleyin. Bireyin bir Birey kaydı olmalıdır. Hanenin bir Diğer Yetişkini bu kişi olabilir."
@@ -25917,6 +25969,10 @@ msgstr "Bu kartı gönderen, başka bir web sitesindeki uygulama."
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
 msgstr "Personel uygulamayı masaüstünde, üyeler üye portalında açar. Telefonda simgeye dokunup basılı tutarak (veya bilgisayarda sağ tıklayarak) doğrudan Takvim, Dua İsteği, Sunu Ver veya Vaazlar sayfasına gidin."
 
+#. Description of the 'From App' (Data) field in DocType 'Cit Connection Card'
+msgid "The app that sent this card, such as Evangelizeit."
+msgstr "Bu kartı gönderen uygulama, örneğin Evangelizeit."
+
 #, python-brace-format
 msgid "The arrangement {0} has no ChordPro chart."
 msgstr "{0} düzenlemesinin ChordPro akor şeması yok."
@@ -26103,6 +26159,9 @@ msgstr "Kilisenin sistemi personele yardım etmek için yapay zekâ kullanabilir
 msgid "The churches that can get replies from this app."
 msgstr "Bu uygulamadan yanıt alabilecek kiliseler."
 
+msgid "The clock of the app's server is wrong."
+msgstr "Uygulamanın sunucusunun saati yanlış."
+
 #. Description of a step in the Form Tour 'Check-In Settings'
 msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
 msgstr "Kod, birlikte tek seferde check-in yapılan herkes için ortaktır; böylece kardeşlerin her biri ayrı bir etiket yerine ortak tek bir teslim alma etiketi alır."
@@ -26123,9 +26182,6 @@ msgstr "Olgulara dayanan birkaç sözcükle konu."
 #. Card'
 msgid "The consent text that the person agreed to, as the page or the card showed it."
 msgstr "Bireyin kabul ettiği, sayfanın veya kartın gösterdiği izin metni."
-
-msgid "The contact has no reference."
-msgstr "İletişim bilgisinin referansı yok."
 
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
@@ -26478,6 +26534,10 @@ msgstr "Kiosk ziyaretçi ekleyemez, bireyleri check-out yapamaz veya hiçbir kay
 msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
 msgstr "Kiosk, etkin bir <a href=\"/desk/manual%3A-people\">Teslim Alma Kısıtlaması</a> olan bir çocuğun hanesini bulmaz, çünkü kısıtlanan kişi hanenin telefon numarasını biliyor olabilir. Bu aile check-in'ini Check-in İstasyonu'nda veya üye portalından bir geçiş kartıyla yapar."
 
+#. Description of the 'Language' (Data) field in DocType 'Cit Connection Card'
+msgid "The language in which the person answered."
+msgstr "Bireyin yanıt verdiği dil."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26720,8 +26780,8 @@ msgid "The notes of an unpublished sermon, and every Transcript, are church reco
 msgstr "Yayınlanmamış bir vaazın notları ve her Yazıya Dökülmüş Metin kilise kayıtlarıdır. Bunları göndermek için yapay zekâ modelinin verilerinizin hiçbir kopyasını tutmaması gerekir (bkz. <a href=\"/desk/manual%3A-foundations\">Temeller kılavuzu</a>). Bir kişi Yapay Zekâ ile Çalış özelliğini saatte 20 kez kullanabilir."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when Evangelizeit sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "Not, karttaki <b>Yetişkinlik Yaşının Altında</b> kutusundan gelir. Kart, Yaşam Evresi Çocuk olan bir bireye bağlandığında ve Evangelizeit yaşının daha küçük olduğunu söyleyen bir arkadaşı gönderdiğinde Churchit bu kutuyu işaretler. Yaşı küçük birinin kâğıt kartını girerken kaydetmeden önce kutuyu işaretleyin, böylece takip kartı da notu alır."
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when your records show that the person is younger: by their birth date or, without one, by the Life Stage Child. It also ticks it when another app, such as Evangelizeit, sends someone who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "Not, karttaki <b>Yetişkinlik Yaşının Altında</b> kutusundan gelir. Kayıtlarınız bireyin daha küçük olduğunu gösterdiğinde Churchit bu kutuyu işaretler: doğum tarihine göre, doğum tarihi yoksa Yaşam Evresi Çocuk olmasına göre. Evangelizeit gibi başka bir uygulama, yaşının daha küçük olduğunu söyleyen birini gönderdiğinde de işaretler. Yaşı küçük birinin kâğıt kartını girerken kaydetmeden önce kutuyu işaretleyin, böylece takip kartı da notu alır."
 
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -26839,6 +26899,10 @@ msgstr "Maddi yardımı alacak birey veya aile."
 msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
 msgstr "Bu üyenin bakımından sorumlu birey. Onlardan gelen bir Bakım Talebi kaydedilirken bu bakım verene atanır, böylece kimsenin elle yönlendirmesi gerekmez.<br><br><b>Devam etmek için bir Bakım Veren seçin.</b>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The person stays in People, because your church may also know them in another way. The Church Managers and Church People Editors get a notice. If your church knows the person only because of this request, remove their personal data too."
+msgstr "Birey, Bireyler bölümünde kalır, çünkü kiliseniz onu başka bir yoldan da tanıyor olabilir. Kilise Yöneticileri ve Kilise Birey Düzenleyicileri bir bildirim alır. Kiliseniz bu bireyi yalnızca bu talep nedeniyle tanıyorsa, kişisel verilerini de kaldırın."
+
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
 msgid "The person this card was matched to, or the Visitor added for it. Churchit never changes an existing person from a card."
 msgstr "Bu kartın eşleştirildiği birey veya onun için eklenen Ziyaretçi. Churchit hiçbir zaman mevcut bir bireyi karttan değiştirmez."
@@ -26848,8 +26912,8 @@ msgid "The person this statement is addressed to."
 msgstr "Bu dökümün muhatabı olan birey."
 
 #, python-brace-format
-msgid "The person withdrew the reply that made Connection Card {0}."
-msgstr "Birey, {0} numaralı Tanışma Kartını oluşturan yanıtı geri çekti."
+msgid "The person withdrew the request that made Connection Card {0}."
+msgstr "Birey, {0} numaralı Tanışma Kartını oluşturan talebi geri çekti."
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
@@ -27483,6 +27547,9 @@ msgstr "Bu işlem geri alınamaz."
 msgid "This card has no email that AI drafted."
 msgstr "Bu kartta yapay zekânın hazırladığı bir e-posta yok."
 
+msgid "This card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Bu kart boş, çünkü birey talebini geri çekti ya da kişisel verileri kaldırıldı."
+
 msgid "This card photo has its connection card already."
 msgstr "Bu kart fotoğrafının tanışma kartı zaten var."
 
@@ -27509,9 +27576,6 @@ msgstr "Bu çocuğun ebeveynleri 2 dakikadan kısa süre önce çağrıldı."
 
 msgid "This church is published to the public website"
 msgstr "Bu kilise herkese açık web sitesinde yayınlanır"
-
-msgid "This church site does not know this app."
-msgstr "Bu kilise sitesi bu uygulamayı tanımıyor."
 
 msgid "This church site does not know this connected app."
 msgstr "Bu kilise sitesi bu bağlı uygulamayı tanımıyor."
@@ -31659,6 +31723,10 @@ msgstr "{0} ilahi eklendi."
 #, python-brace-format
 msgid "{0} hymns skipped: a song with the same title is listed."
 msgstr "{0} ilahi atlandı: Aynı başlığa sahip bir ilahi listede var."
+
+#, python-brace-format
+msgid "{0} is a branch under {1}, so write down the details of {0} that you need, merge {0} into {1} instead, and then enter them on {1}."
+msgstr "{0}, {1} kilisesinin bir şubesidir; bu yüzden {0} hakkında ihtiyacınız olan bilgileri not edin, bunun yerine {0} kaydını {1} içine birleştirin ve sonra bu bilgileri {1} kaydına girin."
 
 #, python-brace-format
 msgid "{0} is a child of this family."

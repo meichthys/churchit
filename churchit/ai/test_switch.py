@@ -35,6 +35,7 @@ from churchit.ai.switch import (
 	refuse_mcp_to_other_users,
 	require_ai,
 )
+from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site import make_connected_site
 from churchit.cit_people.doctype.cit_person.test_cit_person import ensure_outgoing_email_account
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_two_churches
 
@@ -538,7 +539,9 @@ class TestExposure(SwitchTestCase):
 		self.assertIn("Church+AI+User", line["link"])
 
 	def test_a_system_manager_sees_each_app_that_every_desk_user_may_sign_in(self):
+		"""Not the app of a connected site: churchit decides who may connect it."""
 		manager = ensure_user(MANAGER, "AI Manager", roles=("System Manager",))
+		connected_site = make_connected_site()
 		open_client = make_client("_Test Open App", roles=("Desk User",))
 		everyone_client = make_client("_Test Everyone App", roles=("All",))
 		make_client("_Test Staff App", roles=("Church Staff",))
@@ -551,6 +554,7 @@ class TestExposure(SwitchTestCase):
 		)
 		self.assertEqual(lines["App open to every desk user: _Test Everyone App"]["state"], "Every user")
 		self.assertIn(everyone_client, lines["App open to every desk user: _Test Everyone App"]["link"])
+		self.assertNotIn(connected_site.name, frappe.as_json(lines))
 		self.assertNotIn("_Test Staff App", frappe.as_json(lines))
 		self.assertNotIn("_Test Registered App", frappe.as_json(lines))
 

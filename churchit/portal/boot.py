@@ -18,7 +18,7 @@ from churchit.cit_communications.push import get_public_key
 from churchit.cit_finances.doctype.cit_giving_settings.cit_giving_settings import get_currency
 from churchit.cit_ministries.pre_check_in import get_events
 from churchit.cit_website.pages import is_page_off, is_public_website_on
-from churchit.cit_website.palette import get_accent
+from churchit.cit_website.pwa import ask_palette
 from churchit.portal.nav import get_menu
 
 
@@ -52,7 +52,7 @@ def get_app_boot() -> dict:
 		"offer_app_install": is_feature_enabled("offer_app_install"),
 		"website_home": get_website_home(),
 		# Builds of the app before the shared palette read it; remove it one release (to 2027) after.
-		"accent": get_accent(),
+		"accent": ask_palette("get_accent"),
 		**menu,
 	}
 

@@ -106,7 +106,7 @@ def get_consent_rows(
 	# church-scope: a person's consent counts wherever it was recorded
 	return (
 		frappe.qb.from_(Consent)
-		.select(Consent.person, Consent.purpose, Consent.status)
+		.select(Consent.person, Consent.purpose, Consent.status, Consent.recorded_on)
 		.where(condition)
 		.orderby(Consent.recorded_on)
 		.orderby(Consent.creation)

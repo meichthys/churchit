@@ -952,6 +952,10 @@ msgstr "- <b>崇拜程序</b>：聚會的流程，含時間和連結的詩歌、
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>其他成人</b>：住在那裡，但對孩子沒有管教權的成年人，例如祖父母、已成年的兒子或房客。"
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- <b>Other apps</b>: an app such as Evangelizeit shows guests the name, phone and email of a church only when <b>Publish</b> is ticked on it."
+msgstr "- <b>其他應用程式</b>：Evangelizeit 等應用程式只有在教會勾選了<b>發佈</b>時，才會向訪客顯示該教會的名稱、電話和電子郵件。"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Page Numbers</b>: numbers each page except the cover."
 msgstr "- <b>頁碼</b>：為封面以外的每一頁標上頁碼。"
@@ -1468,6 +1472,10 @@ msgstr "- <b>婚禮</b>事件會填入<b>結婚紀念日</b>和<b>結婚年數</
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A Builder page takes its address before Churchit's own pages do. So before you choose an address, open it in a private window, and use it only if you see \"Page not found\". Don't use an address listed under Website Pages in Churchit Features, even when that page is off."
 msgstr "- Builder 頁面的網址優先於 Churchit 自己的頁面。選擇網址之前，請在私密視窗中開啟它，只有在顯示「找不到頁面」時才使用。請不要使用教會功能的網站頁面中列出的網址，即使該頁面已關閉。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A Connection Card from another app, such as Evangelizeit, isn't deleted. Churchit empties it and marks it <b>Withdrawn</b>, so the app can see that the request is closed."
+msgstr "- 來自其他應用程式（例如 Evangelizeit）的聯絡卡不會刪除。Churchit 會清空它並標示為<b>已撤回</b>，讓該應用程式知道這項請求已經結案。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A Flow chat, the Church Office agent and an outside AI app work with each user's permissions, on every church. While a church keeps away from AI, keep outside AI apps (MCP) off."
@@ -4850,8 +4858,8 @@ msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">人數上限和候補名單</span>"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"h3\">Cards from Evangelizeit</span>"
-msgstr "<span class=\"h3\">來自 Evangelizeit 的卡片</span>"
+msgid "<span class=\"h3\">Cards from other apps</span>"
+msgstr "<span class=\"h3\">來自其他應用程式的卡片</span>"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Cards from young people</span>"
@@ -5688,6 +5696,10 @@ msgstr "<span class=\"h3\">已報到清單</span>"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">The Church form</span>"
 msgstr "<span class=\"h3\">教會表單</span>"
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "<span class=\"h3\">The ID of a church</span>"
+msgstr "<span class=\"h3\">教會的 ID</span>"
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">The Prayer List in the member portal</span>"
@@ -6686,6 +6698,10 @@ msgstr "一份週報屬於一場聚會，選好聚會就完成了大部分工作
 #. Workflow'
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
 msgstr "當下列其中一件事發生在某人身上時，會自動啟動一張卡片。一個人在同一個流程上同時只有一張未結案的卡片。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "其他應用程式傳送的卡片也可能是<b>已撤回</b>狀態。這種卡片是空白的，因為此人撤回了聯絡請求，或其個人資料已被移除。"
 
 #. Description of a DocType
 msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
@@ -8643,8 +8659,8 @@ msgid "An app name or a scope cannot hold < or >."
 msgstr "應用程式名稱或授權範圍不能包含 < 或 >。"
 
 #. Description of a DocType
-msgid "An app on another website that members connect their church account to. After approval, it sends this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
-msgstr "另一個網站上的應用程式，會友將自己的教會帳號連結到它。核准後，它會把要求聯絡者的回覆傳給本教會。由系統管理員，或能查看所有教會的教會管理員核准。"
+msgid "An app on another website that asked to connect to this church site. After approval, it can send this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgstr "另一個網站上要求連結本教會網站的應用程式。核准後，它可以把要求聯絡者的回覆傳給本教會。由系統管理員，或能查看所有教會的教會管理員核准。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
@@ -8779,6 +8795,10 @@ msgstr "匿名"
 msgid "Another address"
 msgstr "另一個地址"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Another app can send your church Connection Cards too. <b>From App</b> says which app sent the card, and <b>Language</b> is the language in which the person answered. The follow-up card names the language too, so whoever contacts the person knows it."
+msgstr "其他應用程式也可以傳送聯絡卡給您的教會。<b>來自應用程式</b>顯示是哪個應用程式傳送了該卡片，<b>語言</b>是此人作答時使用的語言。跟進卡上也會註明語言，讓聯絡此人的同工知道。"
+
 msgid "Another app sent this reply."
 msgstr "這則回覆是由另一個應用程式傳送的。"
 
@@ -8846,6 +8866,10 @@ msgstr "答案"
 #, python-brace-format
 msgid "Answers for {0}"
 msgstr "{0} 的回答"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Any app can ask to connect, and it chooses its own name. So go by the <b>App Address</b>, and approve only a website that you know. If you're not sure, ask the person in <b>Asked By</b>."
+msgstr "任何應用程式都可以要求連結，名稱也由它自己決定。因此請以<b>應用程式網址</b>為準，只核准您認識的網站。如果不確定，請向<b>申請人</b>欄位中的人詢問。"
 
 msgid "Any data you created after installation will <strong>also be deleted</strong>."
 msgstr "安裝後您建立的任何資料<strong>也會被刪除</strong>。"
@@ -11243,14 +11267,6 @@ msgstr "Churchit 提供這些清單。請從人員側邊欄的資料夾開啟。
 msgid "Churchit did not refuse this request."
 msgstr "Churchit 沒有拒絕這個請求。"
 
-#, python-brace-format
-msgid "Churchit does not know the consent method {0}."
-msgstr "Churchit 無法辨識同意方式 {0}。"
-
-#, python-brace-format
-msgid "Churchit does not know the reply kind {0}."
-msgstr "Churchit 無法辨識回覆種類 {0}。"
-
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit 不會檢查標記：那是您的聲明，表單會顯示是誰、何時設定的。請在 Desk 的 Flow Model 表單中設定（從「AI 存取」面板開啟每個模型）。也請設定嵌入模型的標記，因為它會收到每個知識來源的文字。"
@@ -12265,8 +12281,8 @@ msgstr "關閉日期"
 msgid "Closed when the check-in was undone."
 msgstr "在復原報到時關閉。"
 
-msgid "Closed when the person withdrew their reply."
-msgstr "因此人撤回回覆而結案。"
+msgid "Closed when the person withdrew their request for contact."
+msgstr "此人撤回聯絡請求後結案。"
 
 msgid "Closed when the person's personal data was removed."
 msgstr "在移除這個人的個人資料時關閉。"
@@ -13655,6 +13671,10 @@ msgstr "每筆報到都有<b>種類</b>：<b>一般</b>、<b>訪客</b>（在報
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Each church gives its rooms their own names, so two churches can each have a room called Sanctuary. Within one church, two rooms can't have the same name. The <b>Bookings</b> and <b>Work Orders</b> sections at the top of a room show its bookings and the work orders that name it. You can't delete a room if a booking or a task names it."
 msgstr "每間教會各自為場地命名，所以兩間教會都可以有名為「禮拜堂」的場地。同一間教會不能有兩個名稱相同的場地。場地頂端的<b>預約</b>和<b>工單</b>區塊會顯示它的預約和指名它的工單。預約或任務已指名的場地無法刪除。"
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "Each church has an ID, such as CHR-01, which other apps and calendar links use. It never changes, and the ID of a deleted church isn't used again. To correct a church's name, change <b>Name</b> on its form."
+msgstr "每間教會都有一個 ID，例如 CHR-01，供其他應用程式和行事曆連結使用。ID 永遠不變，已刪除教會的 ID 也不會再次使用。要更正教會名稱，請在教會表單上修改<b>名稱</b>。"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Each day Churchit updates the rows of this week and last week. A Church Manager can fill the past year: open Weekly Metrics and click Fill the Last 52 Weeks."
@@ -15182,6 +15202,10 @@ msgstr "朋友"
 msgid "From"
 msgstr "從"
 
+#. Label of the source_app (Data) field in DocType 'Cit Connection Card'
+msgid "From App"
+msgstr "來自應用程式"
+
 #. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
 msgid "From Connected Site"
 msgstr "來自已連結網站"
@@ -16284,10 +16308,6 @@ msgstr "若 Churchit 無法判斷，例如未滿 18 歲的姪子或沒有出生�
 msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
 msgstr "如果因為他人同名而使 Churchit 連結了錯誤的人，請清除<b>受限制的人</b>，並輸入比姓名更多的內容，例如「John Smith，孩子的父親」。"
 
-#. Paragraph text in the Manual: People Workspace
-msgid "If Evangelizeit is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
-msgstr "當 Evangelizeit 位於另一個網站時，<b>來自已連結網站</b>會顯示是哪個網站傳送了該卡片。請參閱「已連結網站」。"
-
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "如果預約與同一場地的另一筆預約衝突，除非兩者都勾選「可共用場地」或您勾選「仍要申請」，否則無法儲存。如果場地有問題要回答，會以對話框開啟，答案保存在<b>答案</b>中。<br><br><b>請選擇場地後繼續。</b>"
@@ -16296,13 +16316,17 @@ msgstr "如果預約與同一場地的另一筆預約衝突，除非兩者都勾
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "<b>法定名稱</b>、<b>稅籍編號</b>、<b>預設聖經譯本</b>或<b>網站</b>留空的分堂，會使用其母會的內容。當主堂是開立收據的登記慈善機構時，請把分堂的法定名稱和稅籍編號留空。分堂列印的任何內容上的名稱、地址和聯絡資訊，一律是它自己的。"
 
-#. Paragraph text in the Manual: People Workspace
-msgid "If a friend withdraws their reply, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also closes the follow-up cards that the card started, and deletes the card if it hasn't been processed yet."
-msgstr "如果朋友撤回回覆，Churchit 只撤回該卡片給出的部分：同意以電子郵件、簡訊或兩者接收教會消息。此人的其他同意維持不變。Churchit 也會將該卡片啟動的跟進卡結案，並在卡片尚未處理時刪除它。"
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
+msgstr "如果同一間教會在 Churchit 中有兩筆記錄，請開啟應該去掉的那一筆，點選<b>...</b>，再點選<b>重新命名</b>。在<b>新名稱</b>中輸入要保留的教會的 ID，勾選<b>與既有項目合併</b>，然後點選<b>重新命名</b>。它的人員、聚會、基金和其他記錄就會移到您保留的教會。此操作無法復原。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
 msgstr "當某人要求教會忘記他們時，教會管理員或系統管理員開啟該人員，點選<b>...</b>，再點選<b>移除個人資料</b>。記錄會保留，名字變為匿名，只剩姓氏，讓他們的奉獻和出席仍計入報表。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If a person withdraws their request in the other app, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also empties the card, and closes and empties the follow-up cards that it started. The comments, files, emails and to-dos on these cards are deleted too."
+msgstr "如果此人在另一個應用程式中撤回聯絡請求，Churchit 只撤回該卡片給出的部分：同意以電子郵件、簡訊或兩者接收教會消息。此人的其他同意維持不變。Churchit 也會清空該卡片，並將它啟動的跟進卡結案及清空。這些卡片上的留言、檔案、電子郵件和待辦事項也會一併刪除。"
 
 #. Paragraph text in the Help Workspace
 msgid "If a reference isn't in the Bible, it's outlined in red with the reason, such as \"Mark 16 has 20 verses\", and you can't save the record until you fix it. Point at a reference to read its words in your church's default translation. If a sermon slide or a Bible Memory passage names its own translation, you'll see that one."
@@ -16371,6 +16395,10 @@ msgstr "如果不是核准人的人變更已核准預約的場地、開始或結
 #. Room Booking'
 msgid "If the Room Is Taken"
 msgstr "如果場地已被占用"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If the app is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
+msgstr "如果該應用程式位於另一個網站，<b>來自已連結網站</b>會顯示是哪個網站傳送了該卡片。請參閱「已連結網站」。"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If the download fails, check the id and click <b>Download Again</b>. If a free translation has no text yet, click <b>Download</b> to get it now."
@@ -17078,6 +17106,10 @@ msgstr "到達頁面"
 #. Label of the language (Data) field in DocType 'Cit Bible Translation'
 msgid "Language"
 msgstr "語言"
+
+#, python-brace-format
+msgid "Language: {0}"
+msgstr "語言：{0}"
 
 #. Label of the is_lapsed_giver (Check) field in DocType 'Cit Person'
 msgid "Lapsed Giver"
@@ -18955,8 +18987,8 @@ msgid "New to Churchit, or need a refresher? This page explains the words and mo
 msgstr "剛接觸 Churchit，或需要複習嗎？這一頁說明在應用程式中隨處可用的詞彙和操作。每個模組，例如人員或財務，都有自己的手冊：請從側邊欄選擇一個，或在該模組側邊欄的<b>首頁</b>正下方點選<b>手冊</b>。在表單上，頂端的說明圖示會開啟該表單的手冊。"
 
 #. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
-msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed."
-msgstr "在 Churchit 找出或新增該人員之前為「新增」。表單中隱藏的網站欄位被填寫時為「垃圾訊息」，只有機器人會這樣做。垃圾訊息卡片會保留，但不會處理。"
+msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "在 Churchit 找出或新增該人員之前為「新增」。表單中隱藏的網站欄位被填寫時為「垃圾訊息」，只有機器人會這樣做。垃圾訊息卡片會保留，但不會處理。「已撤回」的卡片是空白的，因為此人撤回了聯絡請求，或其個人資料已被移除。"
 
 msgid "Newest first"
 msgstr "最新的在前"
@@ -24474,6 +24506,10 @@ msgstr "社群貼文"
 msgid "Some answers are for someone who is not on this registration."
 msgstr "有些回答屬於不在此報名中的人。"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Some apps only send cards and link no members. They have no rows in this list."
+msgstr "有些應用程式只傳送卡片，不連結任何會友。它們在此清單中沒有任何列。"
+
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
 msgstr "這份報表中有些教會的記錄不用於 Churchit 的 AI 功能。請在教會篩選條件中選取沒有這樣做的教會。"
 
@@ -24503,6 +24539,15 @@ msgstr "有些設定服務每間教會：<b>教會功能</b>、<b>人員設定</
 #. Paragraph text in the Manual: People Workspace
 msgid "Some useful filters:"
 msgstr "一些實用的篩選條件："
+
+msgid "Somebody asked your church to contact them, and no follow-up started. Read their card and contact them."
+msgstr "有人請求您的教會與其聯絡，但沒有啟動任何跟進。請閱讀此人的聯絡卡並與之聯絡。"
+
+msgid "Somebody withdrew their request for contact, so their card is empty now."
+msgstr "有人撤回了聯絡請求，其聯絡卡現已清空。"
+
+msgid "Somebody withdrew their request for contact. If your church knows them only because of this request, remove their personal data too."
+msgstr "有人撤回了聯絡請求。如果您的教會只是因為這項請求才認識此人，請一併移除其個人資料。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Someone at a church with branches sees only their own church at first. To bring the branches in, choose <b>Include Branch Churches</b> in the user menu. While the branches are included:"
@@ -24544,6 +24589,10 @@ msgstr "發生錯誤。請向服務台詢問。"
 
 msgid "Something went wrong. Please try again."
 msgstr "發生錯誤。請再試一次。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Sometimes no follow-up starts for such a card, for example because the person already has an open follow-up card. The Church Managers and Church People Editors of that church then get a notice that asks them to read the card and contact the person."
+msgstr "有時這種卡片不會啟動跟進，例如因為此人已經有一張尚未結案的跟進卡。這時該教會的教會管理員和教會人員編輯者會收到通知，請他們閱讀該卡片並聯絡此人。"
 
 msgid "Song"
 msgstr "詩歌"
@@ -25518,6 +25567,9 @@ msgstr "目前代禱清單不會檢查核准列入清單。發出列印的清單
 msgid "The Active Prayer List report shows the open requests with their text and who may see them, urgent first. It leaves out requests whose End Date has passed. Unless you set a filter, it shows the Whole Church and Prayer Team requests. To see the Private requests, choose Private in the <b>Shared With</b> filter. Click <b>Print</b> to give a copy to the prayer team."
 msgstr "目前代禱清單報表顯示未結案的事項及其內容和誰可以看到，緊急的在最前。它會略過結束日期已過的事項。不設篩選條件時，會顯示全教會和代禱團隊的事項。若要看私人事項，請在<b>共用對象</b>篩選條件中選擇私人。點選<b>列印</b>，可給代禱團隊一份。"
 
+msgid "The Adult Age must be 1 or more."
+msgstr "成人年齡必須為 1 或以上。"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Adults of a household may always collect its children after check-in. To let another person collect them, such as a grandparent, an aunt or a neighbor, open the family and click <b>+</b> next to <b>Authorized Pickup</b> in Connections (or open <b>Authorized Pickups</b> in the Care folder). Set the <b>Person</b>, the <b>Relationship</b> and any <b>Notes</b>, such as \"Sundays only\". The person must have a Person record. An Other Adult of the household can be one."
 msgstr "家庭中的成人報到後一律可以接走孩子。若要讓其他人接走孩子，例如祖父母、姑姨或鄰居，請開啟家庭，在關聯中點選<b>授權接送人</b>旁的 <b>+</b>（或開啟關懷資料夾中的<b>授權接送人</b>）。設定<b>人員</b>、<b>關係</b>和任何<b>備註</b>，例如「僅限主日」。此人必須有人員記錄。家庭中的其他成人也可以是授權接送人。"
@@ -25919,6 +25971,10 @@ msgstr "傳送此卡片的另一個網站上的應用程式。"
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
 msgstr "同工在 Desk 開啟應用程式，會友在會友入口網站開啟。在手機上長按圖示（或在電腦上按一下滑鼠右鍵），即可直接前往日曆、代禱事項、奉獻或講道頁面。"
 
+#. Description of the 'From App' (Data) field in DocType 'Cit Connection Card'
+msgid "The app that sent this card, such as Evangelizeit."
+msgstr "傳送此卡片的應用程式，例如 Evangelizeit。"
+
 #, python-brace-format
 msgid "The arrangement {0} has no ChordPro chart."
 msgstr "編曲 {0} 沒有 ChordPro 和弦譜。"
@@ -26105,6 +26161,9 @@ msgstr "教會的系統可以使用 AI 協助同工：簡報、備註草稿、�
 msgid "The churches that can get replies from this app."
 msgstr "可以從此應用程式接收回覆的教會。"
 
+msgid "The clock of the app's server is wrong."
+msgstr "應用程式所在伺服器的時鐘不準確。"
+
 #. Description of a step in the Form Tour 'Check-In Settings'
 msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
 msgstr "一次一起報到的所有人共用同一組代碼，因此兄弟姊妹會共用一張接送標籤，而不是每人一張。"
@@ -26125,9 +26184,6 @@ msgstr "用幾個字如實寫下所關切的事。"
 #. Card'
 msgid "The consent text that the person agreed to, as the page or the card showed it."
 msgstr "此人所同意的同意文字，依網頁或卡片顯示的內容。"
-
-msgid "The contact has no reference."
-msgstr "此聯絡資料沒有參照編號。"
 
 #. Description of the 'Copyright' (Small Text) field in DocType 'Cit Song'
 msgid "The copyright line of the song, as the publisher gives it."
@@ -26480,6 +26536,10 @@ msgstr "自助機台無法新增來訪者、為人員簽退或開啟任何記錄
 msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
 msgstr "如果孩子設有活躍的<a href=\"/desk/manual%3A-people\">接送限制</a>，自助報到機台不會查找該孩子的家庭，因為受限制的人可能知道其電話號碼。這個家庭請在報到站報到，或使用會友入口網站的通行證報到。"
 
+#. Description of the 'Language' (Data) field in DocType 'Cit Connection Card'
+msgid "The language in which the person answered."
+msgstr "此人作答時使用的語言。"
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26722,8 +26782,8 @@ msgid "The notes of an unpublished sermon, and every Transcript, are church reco
 msgstr "未發佈講道的筆記和每一份逐字稿都是教會的記錄。要傳送它們，AI 模型必須不保留您的資料副本（見<a href=\"/desk/manual%3A-foundations\">根基手冊</a>）。每個人每小時可以使用 AI 研讀 20 次。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when the card is linked to a person whose Life Stage is Child, and when Evangelizeit sends a friend who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
-msgstr "此提示來自卡片上的<b>未達成人年齡</b>核取方塊。當卡片連結到人生階段為「孩子」的人員時，以及當 Evangelizeit 傳送一位表示自己未達這個年齡的朋友時，Churchit 會勾選它。輸入未成年人的紙本卡片時，請在儲存之前勾選此方塊，這樣跟進卡也會顯示提示。"
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when your records show that the person is younger: by their birth date or, without one, by the Life Stage Child. It also ticks it when another app, such as Evangelizeit, sends someone who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "此提示來自卡片上的<b>未達成人年齡</b>核取方塊。當您的記錄顯示此人未達成人年齡時，Churchit 會勾選它：依據其出生日期，沒有出生日期時則依據人生階段「孩子」。當 Evangelizeit 等其他應用程式傳來的人表示自己未達這個年齡時，Churchit 也會勾選它。輸入未成年人的紙本卡片時，請在儲存之前勾選此方塊，這樣跟進卡也會顯示提示。"
 
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
@@ -26841,6 +26901,10 @@ msgstr "將接受救助的人員或家庭。"
 msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
 msgstr "負責關懷這位會友的人。來自這位會友的關懷需求在儲存時會指派給此關懷者，不需要有人手動轉派。<br><br><b>請選擇關懷者後繼續。</b>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The person stays in People, because your church may also know them in another way. The Church Managers and Church People Editors get a notice. If your church knows the person only because of this request, remove their personal data too."
+msgstr "此人仍保留在「人員」中，因為您的教會可能還透過其他途徑認識此人。教會管理員和教會人員編輯者會收到通知。如果您的教會只是因為這項請求才認識此人，請一併移除其個人資料。"
+
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
 msgid "The person this card was matched to, or the Visitor added for it. Churchit never changes an existing person from a card."
 msgstr "這張卡片對應到的人員，或為它新增的來訪者。Churchit 絕不會依卡片變更現有人員。"
@@ -26850,8 +26914,8 @@ msgid "The person this statement is addressed to."
 msgstr "此證明的收件人員。"
 
 #, python-brace-format
-msgid "The person withdrew the reply that made Connection Card {0}."
-msgstr "建立聯絡卡 {0} 的回覆已被此人撤回。"
+msgid "The person withdrew the request that made Connection Card {0}."
+msgstr "此人撤回了建立聯絡卡 {0} 的聯絡請求。"
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
@@ -27485,6 +27549,9 @@ msgstr "此動作無法復原。"
 msgid "This card has no email that AI drafted."
 msgstr "這張卡片沒有 AI 起草的電子郵件。"
 
+msgid "This card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "此卡片是空白的，因為此人撤回了聯絡請求，或其個人資料已被移除。"
+
 msgid "This card photo has its connection card already."
 msgstr "這張卡片照片已有聯絡卡。"
 
@@ -27511,9 +27578,6 @@ msgstr "不到 2 分鐘前已呼叫過這個孩子的家長。"
 
 msgid "This church is published to the public website"
 msgstr "此教會已發佈到公開網站"
-
-msgid "This church site does not know this app."
-msgstr "本教會網站不認識此應用程式。"
 
 msgid "This church site does not know this connected app."
 msgstr "本教會網站不認識此已連結的應用程式。"
@@ -31661,6 +31725,10 @@ msgstr "已新增 {0} 首聖詩。"
 #, python-brace-format
 msgid "{0} hymns skipped: a song with the same title is listed."
 msgstr "已略過 {0} 首聖詩：已有相同標題的詩歌。"
+
+#, python-brace-format
+msgid "{0} is a branch under {1}, so write down the details of {0} that you need, merge {0} into {1} instead, and then enter them on {1}."
+msgstr "{0} 是 {1} 的分堂，因此請先記下 {0} 中您需要的詳細資料，再改為將 {0} 合併到 {1}，然後把這些資料輸入到 {1}。"
 
 #, python-brace-format
 msgid "{0} is a child of this family."

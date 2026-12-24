@@ -43,6 +43,7 @@ from churchit.contacts import get_primary_email
 from churchit.patches.after_install import DEFAULT_CHURCH_ABBREVIATION, DEFAULT_CHURCH_NAME
 from churchit.query import this_week
 from churchit.scripture import get_default_translation
+from churchit.utils import delete_history
 
 _PATHWAY = "Next Steps"
 # (step, its smart list, the list's Person filters), in the order people usually take them.
@@ -594,22 +595,9 @@ def _clear_history(emptied):
 	frappe.db.delete("Email Queue", {"name": ["in", emails or [""]]})
 
 	for doctype, field in _HISTORY:
-		_delete_history(doctype, {field: ["in", emptied]})
+		delete_history(doctype, {field: ["in", emptied]})
 	for doctype, type_field, name_field in _MENTIONS:
 		_drop_mentions(doctype, {type_field: ["in", emptied]}, {type_field: None, name_field: None})
-
-
-def _delete_history(doctype, filters):
-	"""Delete the rows of a history table that match *filters*.
-
-	Frappe 17 keeps Activity and Access Logs in a log database that frappe.db does not reach and
-	pages its lists, so their rows go a page of documents at a time. A doctype this Frappe lacks is skipped.
-	"""
-	if frappe.db.get_value("DocType", doctype, "is_virtual"):
-		while names := frappe.get_all(doctype, filters=filters, pluck="name", limit=500):
-			frappe.delete_doc(doctype, names, ignore_permissions=True)
-	elif frappe.db.table_exists(doctype):
-		frappe.db.delete(doctype, filters)
 
 
 def _drop_mentions(doctype, filters, values):

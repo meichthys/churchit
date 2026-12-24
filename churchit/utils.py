@@ -37,6 +37,19 @@ def link_title(doctype, name):
 	return (frappe.db.get_value(doctype, name, title_field) if title_field else None) or name
 
 
+def delete_history(doctype: str, filters: dict | list) -> None:
+	"""Delete the rows of a history table that match *filters*.
+
+	Frappe 17 keeps Error, Activity and Access Logs in a log database that frappe.db does not reach and
+	pages its lists, so their rows go a page of documents at a time. A doctype this Frappe lacks is skipped.
+	"""
+	if frappe.db.get_value("DocType", doctype, "is_virtual"):
+		while names := frappe.get_all(doctype, filters=filters, pluck="name", limit=500):
+			frappe.delete_doc(doctype, names, ignore_permissions=True)
+	elif frappe.db.table_exists(doctype):
+		frappe.db.delete(doctype, filters)
+
+
 def set_report_link_titles(columns, data):
 	"""Pre-fetch titles for Link/Dynamic Link columns and attach them to each row.
 
