@@ -3191,8 +3191,9 @@ card. A new table fails there until `empty_card` deletes its rows or `STAYS` say
 `tell_card_keepers` leaves a bell notice with each enabled login that looks after the cards of a church:
 each Church Manager and Church People Editor with access to that church, or else each System Manager.
 It tells them about a card of another app that started no follow-up (an open one that another card
-started does not count), and about a withdrawal. The person's own request makes the notice, so it names
-nobody, its owner is Guest, and it is in the language of its reader.
+started does not count), and about a withdrawal. When a person stays after one, the notice goes to the
+church where they are now, because only its staff can remove them. The person's own request makes the
+notice, so it names nobody, its owner is Guest, and it is in the language of its reader.
 
 A card from an app on another website has `connected_site`, which only
 `connected_sites.receive_contact` sets. That app can read the status of, and withdraw, only its own

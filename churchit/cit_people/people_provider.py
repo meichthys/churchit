@@ -307,12 +307,9 @@ def withdraw_contact(reference: str) -> None:
 		# The card's job ended while this call waited for the row. This transaction is older, so it does not see
 		# the person and the follow-up that the job made. The other app calls again.
 		raise frappe.DocumentLockedError
-	notice, opens = TAKEN_BACK, (CARD, card.name)
-	if card.person and frappe.db.exists("Cit Person", card.person):
-		notice, opens = TAKEN_BACK_PERSON_STAYS, ("Cit Person", card.person)
-		withdraw_consent(card)
 	empty_card(card.name, _("Closed when the person withdrew their request for contact."))
-	tell_card_keepers(card.church, notice, *opens)
+	if not withdraw_from_person(card):
+		tell_card_keepers(card.church, TAKEN_BACK, CARD, card.name)
 
 
 def withdraw_deleted_cards(reference: str, connected_site: str | None) -> None:
@@ -320,9 +317,18 @@ def withdraw_deleted_cards(reference: str, connected_site: str | None) -> None:
 	stays, with the Church News that it gave. The copy goes (`forget_deleted_cards`)."""
 	wait_for_other_withdrawals()
 	for card in forget_deleted_cards(reference, connected_site):
-		if card.person and frappe.db.exists("Cit Person", card.person):
-			withdraw_consent(card)
-			tell_card_keepers(card.church, TAKEN_BACK_PERSON_STAYS, "Cit Person", card.person)
+		withdraw_from_person(card)
+
+
+def withdraw_from_person(card: frappe._dict) -> bool:
+	"""Withdraw the Church News that the card gave its person, and ask the church where they are now to remove them
+	if it knows them only because of the card. False when the card has no person."""
+	person = card.person and frappe.db.get_value("Cit Person", card.person, ["name", "church"], as_dict=True)
+	if not person:
+		return False
+	withdraw_consent(card)
+	tell_card_keepers(person.church, TAKEN_BACK_PERSON_STAYS, "Cit Person", person.name)
+	return True
 
 
 def wait_for_other_withdrawals() -> None:

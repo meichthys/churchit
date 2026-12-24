@@ -713,6 +713,21 @@ class TestCardKeepers(PeopleProviderTestCase):
 
 		self.assertTold(TAKEN_BACK_PERSON_STAYS, "Cit Person", card.person)
 
+	def test_the_church_where_the_person_is_now_reads_that_they_stay(self):
+		"""Only its staff can remove their personal data, also when the card came to another church."""
+		for last_name, is_deleted in (("Moved", False), ("Moved Deleted", True)):
+			card = self.process(self.receive(church=self.branch_a, last_name=last_name))
+			frappe.db.set_value("Cit Person", card.person, "church", self.branch_b)
+			if is_deleted:
+				frappe.delete_doc(CARD, card.name)
+			frappe.db.delete("Notification Log")
+
+			provider.withdraw_contact(card.reference)
+
+			opens = (TAKEN_BACK_PERSON_STAYS, "Cit Person", card.person)
+			told = [(user, *opens) for user in (self.editor, self.manager_b)]
+			self.assertEqual(self.get_notices(), told, last_name)
+
 	def test_removing_the_persons_data_tells_nobody(self):
 		"""Somebody of the church did it, so nobody has to hear of it."""
 		card = self.process(self.receive(church=self.branch_a, last_name="Removed"))
