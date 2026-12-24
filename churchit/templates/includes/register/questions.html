@@ -18,7 +18,7 @@ frappe.ready(function () {
 
 	// The registrant, then each attendee the household part lists, with the name it shows.
 	function getAttendees() {
-		const rows = JSON.parse((form.elements.attendees || {}).value || '[]');
+		const rows = JSON.parse((form.elements['attendees'] || {}).value || '[]');
 		const attendees = [{ key: '', label: {{ _("Your answers") | tojson }} }];
 		rows.forEach(function (row) {
 			const key = row.person || row.attendee_name;

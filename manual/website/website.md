@@ -64,6 +64,8 @@ An open page updates by itself a few seconds after staff publish or change somet
 
 In the desk, a small badge beside a field label tells you that the field appears outside the desk. An outgoing-link badge means anyone can see it, and a people badge means only signed-in members can. Point at the badge to see which pages show the field, and click it to open one. On a phone, tap the badge. A page that is off marks no field. While the public website is off, a page that sends visitors to the login page counts as members only, so the outgoing-link badge stays only where anyone can still see the field, for example in the podcast feed.
 
+Most boxes that you tick, such as **Publish**, only decide what a page shows, so they have no badge. A box has one when a page shows whether it's ticked, such as **All Day** on an Event.
+
 :::note[Example]
 On a Missionary form, the badge beside Photo says that the Missions page shows it to anyone. So before you add a photo of a missionary in a closed country, you know that the public would see it.
 :::

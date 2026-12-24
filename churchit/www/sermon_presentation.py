@@ -202,7 +202,7 @@ def get_context(context):
 	# A shared sermon, and every record on a single-church site, stores no church.
 	church = sermon.get("church") or default_church()
 	slides = []
-	for row in sermon.get("slides", []):
+	for row in sermon.slides:
 		# get(): the published-field scan reads an attribute named notes as Missionary notes.
 		slide_data = {"idx": row.idx, "slide_type": row.slide_type, "notes": row.get("notes") or ""}
 		if row.scripture:
