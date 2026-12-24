@@ -11,7 +11,7 @@ Churchit works out the tax of ministers only. For other staff, type the tax from
 
 1. Open your [employer](employers.md) and set **Tax Amounts** to **Calculate**.
 
-2. Choose the **State**.
+2. Choose the **US State**.
 
 3. Leave **The Church Pays the IRS** at **Each Month**, as most small churches do. If the IRS told you to pay more often, or to file Form 944 once a year, choose **Another Way**. Churchit then shows no dates for the IRS.
 
