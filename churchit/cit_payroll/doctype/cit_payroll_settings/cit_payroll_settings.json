@@ -14,13 +14,14 @@
    "description": "Churchit looks online each day for new tax rates, while an employer uses them. It sends nothing about your church.",
    "fieldname": "get_new_rates",
    "fieldtype": "Check",
-   "label": "Get New Rates"
+   "label": "Get New Rates",
+   "show_description_on_click": 1
   }
  ],
  "index_web_pages_for_search": 0,
  "issingle": 1,
  "links": [],
- "modified": "2026-12-24 07:32:04.000000",
+ "modified": "2026-12-24 08:02:40.000000",
  "modified_by": "Administrator",
  "module": "Cit Payroll",
  "name": "Cit Payroll Settings",

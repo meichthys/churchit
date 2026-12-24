@@ -216,8 +216,9 @@ def check_for_new_rates() -> list[str]:
 
 @frappe.whitelist(methods=["GET"])
 def get_table_to_fill(country: str, year: int) -> dict:
-	"""What the Make a Tax Table window shows for *year*: each number, filled in from the official page if it has that
-	year, beside the one that counts now. Reads only."""
+	"""The numbers of the Make a Tax Table window for *year*. Reads only.
+
+	Each is filled in from the official page if it has that year, beside the one that counts now."""
 	refuse_unless_in_charge()
 	tax_rates = get_tax_rates_of(country)
 	# church-scope: tax tables are the same for every church

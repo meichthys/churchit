@@ -55,8 +55,9 @@ def record_as_done(
 	confirmation_number: str | None = None,
 	together: str | list | None = None,
 ) -> None:
-	"""Record that a payment was made or a form was filed, which moves no fund. *together* are the items of other runs
-	that the same payment covered. Changes data."""
+	"""Record that a payment was made or a form was filed, which moves no fund. Changes data.
+
+	*together* are the items of other runs that the same payment covered."""
 	first, *others = lock_items(due_item, together)
 	known = {other.name for other in get_together(first.as_dict(), get_pack(first.employer))}
 	if any(other.name not in known for other in others):
@@ -69,8 +70,9 @@ def record_as_done(
 
 @frappe.whitelist(methods=["POST"])
 def set_due_date(due_item: str, due_date: str, together: str | list | None = None) -> None:
-	"""Add the date by which a payment or a form is due, when Churchit does not know it. *together* are the items of
-	other runs that belong to the same payment. Changes data."""
+	"""Add the date by which a payment or a form is due, when Churchit does not know it. Changes data.
+
+	*together* are the items of other runs that belong to the same payment."""
 	for item in lock_items(due_item, together):
 		item.due_date = getdate(due_date)
 		item.save()

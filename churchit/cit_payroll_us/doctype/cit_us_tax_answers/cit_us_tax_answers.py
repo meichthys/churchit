@@ -147,8 +147,7 @@ def get_answers(worker: str, payday: date) -> CitUSTaxAnswers | None:
 
 @frappe.whitelist(methods=["GET"])
 def get_first_day(worker: str) -> date:
-	"""The day from which new answers for *worker* can count: the day after the last payday, else the start date.
-	Reads only."""
+	"""The day after *worker*'s last payday, else the start date, from which new answers can count. Reads only."""
 	frappe.has_permission("Cit Payroll Worker", "read", worker, throw=True)
 	payday = get_last_payday(worker)
 	return add_days(payday, 1) if payday else frappe.db.get_value("Cit Payroll Worker", worker, "start_date")

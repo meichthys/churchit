@@ -30,8 +30,9 @@ NOT_ASKED = ("worker", "worker_name", "church", "from_date")
 
 @frappe.whitelist(methods=["POST"])
 def add_worker(values: str | dict) -> dict:
-	"""Add a worker with their tax answers, both or neither. *values* are the fields of the two records, and
-	`regular_pay`. Changes data."""
+	"""Add a worker with their tax answers, both or neither. Changes data.
+
+	*values* are the fields of the two records, and `regular_pay`."""
 	worker, answers = make_records(frappe._dict(frappe.parse_json(values)))
 	worker.insert()
 	answers.worker = worker.name
