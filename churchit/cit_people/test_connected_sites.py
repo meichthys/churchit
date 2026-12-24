@@ -521,13 +521,10 @@ class TestSignature(ConnectedSitesTestCase):
 
 
 class TestRegisterSite(ConnectedSitesTestCase):
-	def test_a_registration_is_a_public_client_with_the_ibt_scopes_and_the_connect_roles(self):
+	def test_a_registration_is_a_public_client_with_the_ibt_scopes(self):
 		answer = self.register()
 
 		client = frappe.get_doc("OAuth Client", answer.site)
-		roles = {row.role for row in client.allowed_roles}
-		self.assertEqual(roles, {role for role in CONNECT_ROLES if frappe.db.exists("Role", role)})
-		self.assertNotIn("Church AI User", roles)
 		self.assertEqual(client.scopes, f"{MEMBER_SCOPE} {CHURCH_SCOPE}")
 		self.assertTrue(client.is_public_client())
 		self.assertFalse(client.skip_authorization)
@@ -726,18 +723,16 @@ class TestFrappeSignIn(ConnectedSitesTestCase):
 		code = self.get_code(site.site, self.member, code_challenge=None, code_challenge_method=None)
 		self.assertIn("access_token", read(self.get_token(site.site, code, verifier=None)))
 
-	def test_only_a_church_login_allows_the_app_and_only_for_its_own_scopes_and_address(self):
-		"""Frappe checks the client's Allowed Roles, the exact redirect address and the scopes."""
+	def test_a_login_allows_the_app_only_for_its_own_scopes_and_address(self):
+		"""Frappe checks the exact redirect address and the scopes."""
 		site = self.register()
-		website_user = ensure_user("_test_connected_website_user@example.com", "ConnectedWebsite", roles=())
-		for user, query in (
-			(website_user, {}),
-			(self.member, {"redirect_uri": REDIRECT_URI + "/other"}),
-			(self.member, {"scope": "all"}),
-			(self.member, {"scope": f"{MEMBER_SCOPE} openid"}),
+		for query in (
+			{"redirect_uri": REDIRECT_URI + "/other"},
+			{"scope": "all"},
+			{"scope": f"{MEMBER_SCOPE} openid"},
 		):
 			response = self.send(
-				APPROVE_PATH, query_string=self.get_sign_in_query(site.site, **query), user=user
+				APPROVE_PATH, query_string=self.get_sign_in_query(site.site, **query), user=self.member
 			)
 			self.assertNotIn("Location", response.headers, query)
 		self.assertFalse(frappe.db.exists(CODE, {"client": site.site}))
@@ -835,6 +830,16 @@ class TestConnect(ConnectedSitesTestCase):
 			frappe.db.set_value(SITE, site.site, "status", status)
 
 			self.assertRefused(self.connect(site, token), error)
+			self.assertEqual(frappe.db.get_value(TOKEN, token, "status"), "Revoked")
+
+	def test_a_login_without_a_church_role_hears_that_it_cannot_connect(self):
+		"""Frappe's own check of the roles would end the sign-in with a page of JSON."""
+		self.assertNotIn("Church AI User", CONNECT_ROLES)
+		for name, roles in (("no_role", ()), ("ai", ("Church AI User",))):
+			user = ensure_user(f"_test_connected_{name}@example.com", name, roles=roles)
+			site = self.register()
+			token = self.sign_in(site.site, user)["access_token"]
+			self.assertRefused(self.connect(site, token), NotInChurch)
 			self.assertEqual(frappe.db.get_value(TOKEN, token, "status"), "Revoked")
 
 	def test_inactive_deceased_and_administrator_logins_cannot_connect(self):

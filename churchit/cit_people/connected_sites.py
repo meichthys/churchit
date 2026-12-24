@@ -153,7 +153,8 @@ def register_site(app: str, redirect_uri: str) -> dict:
 			"skip_authorization": 0,
 			"token_endpoint_auth_method": "None",
 			"client_uri": redirect["origin"],
-			"allowed_roles": [{"role": role} for role in CONNECT_ROLES if frappe.db.exists("Role", role)],
+			# can_connect decides, and its refusal has a reason. Frappe's own is a page of JSON.
+			"allowed_roles": [{"role": "All"}],
 		}
 	)
 	client.flags.connected_site_client = True
