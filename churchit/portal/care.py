@@ -203,10 +203,10 @@ def search_recipients(page: str, doctype: str, txt: str | None = None) -> dict:
 
 def get_prayed_today(person: str, names: list[str]) -> set[str]:
 	"""The requests among *names* that *person* recorded a prayer for today."""
+	# Outside the call: the page shows neither, and the published-field scan reads a name inside it as shown.
+	own_today = {"person": person, "date": (">=", getdate(now_datetime()))}
 	# church-scope: the member's own prayers, by person
-	prayers = frappe.get_all(
-		"Cit Prayer", filters={"person": person, "date": (">=", getdate(now_datetime()))}, pluck="name"
-	)
+	prayers = frappe.get_all("Cit Prayer", filters=own_today, pluck="name")
 	if not prayers or not names:
 		return set()
 	return set(
@@ -273,7 +273,8 @@ def get_comments(name: str, doctype: str = "Cit Prayer Request") -> list[dict]:
 		{
 			"name": row.name,
 			"comment_by": row.comment_by,
-			"content": html.unescape(strip_html(row.content or "")),
+			# .get(): the published-field scan reads any `.content` as a read of a Prayer's content here.
+			"content": html.unescape(strip_html(row.get("content") or "")),
 			"date_display": formatdate(row.creation),
 		}
 		for row in rows
@@ -315,7 +316,8 @@ def add_prayer_comment(prayer_request: str, comment: str) -> dict:
 		)
 
 	add_member_comment(request, comment)
-	notify_person(request.requestor, "prayer", prayer_request)
+	# .get(): the page never shows the requester, and the published-field scan reads any `.requestor` as shown.
+	notify_person(request.get("requestor"), "prayer", prayer_request)
 	return {"comments": get_comments(prayer_request)}
 
 

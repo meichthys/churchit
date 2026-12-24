@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import frappe
+from frappe.model import table_fields
 from frappe.tests.utils import FrappeTestCase
 
 from churchit.cit_setup.doctype.cit_features.cit_features import MODULE_FIELDS
@@ -16,19 +17,22 @@ from churchit.cit_website.published_fields import (
 	LINK_HOLDERS,
 	MEMBERS,
 	PUBLIC,
+	SHOWN_CHECKBOXES,
 	SITE_WIDE_SOURCE,
+	TABLES_SHOWN,
 	clear_published_field_cache,
 	code_sources,
 	fields_used_in,
 	get_reachable_field_map,
 	portal_api_sources,
 	published_field_map,
+	tables_read_in,
 	web_form_access,
 	web_form_entries,
 	www_routes,
 )
 from churchit.portal.nav import APP_PAGES
-from churchit.tests.helpers import RollbackEachTest, make_event, make_person
+from churchit.tests.helpers import RollbackEachTest, make_event, make_person, set_multi_church
 
 
 def routes(published, doctype, fieldname):
@@ -94,6 +98,85 @@ class TestPublishedFields(FrappeTestCase):
 			{"all_day", "start_date"},
 		)
 		self.assertEqual(fields_used_in("Cit Event", 'x = "all_day"'), set())
+
+	def test_a_checkbox_counts_only_where_a_page_shows_its_tick(self):
+		"""A page reads any other checkbox only to decide what to show, as with Publish and Deceased."""
+		published = published_field_map()
+		for doctype, fieldname, route in (
+			("Cit Event", "all_day", "calendar"),
+			("Cit Prayer Request", "urgent", "portal/community-prayer-requests"),
+			("Cit Connection Card", "email_consent", "connection-card"),
+			("Cit Person", "share_email", "portal/directory"),
+			("Cit Bulletin", "share_announcements", "announcements"),
+			("Cit Check-In Settings", "security_codes", "portal/household"),
+			("Cit Fund", "allow_giving", "portal/pledge"),
+			("Cit People Settings", "member_directory", "portal/personal-details"),
+			("Portal Settings", "members_can_change_attendance", "portal/attendance"),
+		):
+			self.assertIn(route, routes(published, doctype, fieldname), (doctype, fieldname))
+		# These pages leave out the time of an all-day event, ask a guest to sign in, or only look up what to show.
+		for doctype, fieldname, route in (
+			("Cit Event", "all_day", "bulletins"),
+			("Cit Group", "requires_approval", "find-a-group"),
+			("Cit Check-In Settings", "security_codes", "check-in-kiosk"),
+			("Cit People Settings", "member_directory", "portal/directory"),
+		):
+			self.assertNotIn(route, routes(published, doctype, fieldname), (doctype, fieldname))
+		for doctype, fieldname in (
+			("Cit Event", "publish"),
+			("Cit Missionary", "sensitive"),
+			("Cit Person", "is_deceased"),
+			("User", "enabled"),
+		):
+			self.assertEqual(routes(published, doctype, fieldname), [], (doctype, fieldname))
+
+	def test_every_page_of_a_shown_checkbox_still_reads_it(self):
+		published = published_field_map()
+		for (doctype, fieldname), pages in SHOWN_CHECKBOXES.items():
+			self.assertEqual(frappe.get_meta(doctype).get_field(fieldname).fieldtype, "Check", fieldname)
+			self.assertLessEqual(pages, set(routes(published, doctype, fieldname)), (doctype, fieldname))
+
+	def test_a_table_shows_where_a_page_reads_its_rows(self):
+		published = published_field_map()
+		for doctype, fieldname, route in (
+			("Cit Event", "attendance", "portal/attendance"),
+			("Cit Event", "team_needs", "portal/ministry-team"),
+			("Cit Group", "members", "portal/groups"),
+			("Cit Person", "emails", "portal/groups"),
+			("Cit Person", "phones", "portal/directory"),
+			("Cit Sermon", "slides", "sermon-presentation"),
+			("About Us Settings", "team_members", "about"),
+		):
+			self.assertIn(route, routes(published, doctype, fieldname), (doctype, fieldname))
+		# The kiosk looks a phone number up, Group Files asks which groups are the member's own, and a
+		# visitor to /register types the names of the people who come.
+		for doctype, fieldname, route in (
+			("Cit Person", "phones", "check-in-kiosk"),
+			("Cit Group", "members", "portal/group-files"),
+			("Cit Event Sign-Up", "attendees", "register"),
+		):
+			self.assertNotIn(route, routes(published, doctype, fieldname), (doctype, fieldname))
+
+	def test_every_table_listed_by_hand_exists(self):
+		scanned = {source["route"] for source, _code in code_sources()} | {
+			source["route"] for source, _doctype, _fieldname in web_form_entries()
+		}
+		for source, doctype, fieldname in TABLES_SHOWN:
+			self.assertIn(frappe.get_meta(doctype).get_field(fieldname).fieldtype, table_fields, fieldname)
+			self.assertIn(source["route"], scanned)
+
+	def test_a_read_of_table_rows_names_their_form(self):
+		rows = 'frappe.get_all("Cit Phone Number", filters={"parenttype": "Cit Family"}, fields=["phone_number"])'
+		# The code of the member app comes with single quotes (portal_page_code).
+		for code in (rows, rows.replace('"', "'")):
+			self.assertEqual(tables_read_in("Cit Phone Number", code), {("Cit Family", "phones")})
+		# Several forms have phone numbers, and this call names none of them.
+		self.assertEqual(tables_read_in("Cit Phone Number", rows.replace("Cit Family", "")), set())
+		# This call only looks up whose number it is.
+		self.assertEqual(tables_read_in("Cit Phone Number", rows.replace("phone_number", "parent")), set())
+		# Only an Event has team needs.
+		needs = 'frappe.get_all("Cit Event Team Need", filters={"parent": event}, fields=["position"])'
+		self.assertEqual(tables_read_in("Cit Event Team Need", needs), {("Cit Event", "team_needs")})
 
 	def test_fields_read_on_every_page(self):
 		published = published_field_map()
@@ -202,6 +285,23 @@ class TestPublishedFields(FrappeTestCase):
 			expected = {f"portal/{page}" for page in pages}
 			self.assertEqual(set(routes(published, doctype, fieldname)), expected, (doctype, fieldname))
 
+	def test_the_community_page_shows_neither_who_asked_nor_who_prayed(self):
+		"""It sends a comment to the requester, finds the member's own prayers and shows a comment's content."""
+		published = published_field_map()
+		for doctype, fieldname in (
+			("Cit Prayer Request", "requestor"),
+			("Cit Prayer", "person"),
+			("Cit Prayer", "date"),
+			("Cit Prayer", "content"),
+		):
+			self.assertNotIn(
+				"portal/community-prayer-requests", routes(published, doctype, fieldname), fieldname
+			)
+
+	def test_the_people_of_a_missionary_show_on_no_page(self):
+		"""The bulletin prints the people of each church role, which a Missionary table is named like."""
+		self.assertEqual(routes(published_field_map(), "Cit Missionary", "people"), [])
+
 	def test_every_condition_on_another_page_is_one_that_the_scan_reads(self):
 		"""`is_on("<page>")` stands alone in a condition, or the scan counts the part behind it as always shown."""
 		for source, code in portal_api_sources():
@@ -227,6 +327,25 @@ class TestPublishedFields(FrappeTestCase):
 		self.assertTrue(forms)
 		for route in forms:
 			self.assertIn(route, scanned, route)
+
+	def test_frappe_draws_each_label_where_the_badge_looks_for_it(self):
+		"""published_fields_indicator.js puts its badge in these labels, and only after Frappe draws the fields."""
+		form = Path(frappe.get_app_path("frappe", "public", "js", "frappe", "form"))
+		for control in ("base_input", "check"):
+			self.assertIn("this.label_area = ", (form / "controls" / f"{control}.js").read_text(), control)
+		self.assertRegex(
+			(form / "grid.js").read_text(), r'<div class="grid-field">\s*<label class="control-label">'
+		)
+		script = Path(
+			frappe.get_app_path("churchit", "public", "js", "published_fields_indicator.js")
+		).read_text()
+		for part in (
+			"field.label_area",
+			'$(field.grid.wrapper).children(".control-label")',
+			"field.set_label()",
+			"frappe.timeout(0)",
+		):
+			self.assertIn(part, script)
 
 	def test_a_page_built_from_the_church_s_blocks_shows_what_the_blocks_read(self):
 		page = frappe.get_doc(
@@ -404,6 +523,13 @@ class TestBadgeReach(RollbackEachTest):
 			access = self.get_access("Cit Person", "first_name")
 			self.assertEqual("portal/directory" in access, is_directory_on)
 			self.assertIn("portal/personal-details", access)
+
+	def test_the_locations_page_exists_only_with_more_than_one_church(self):
+		for has_branches in (True, False):
+			set_multi_church(has_branches)
+			access = self.get_access("Cit Church", "church_name")
+			self.assertEqual("locations" in access, has_branches)
+			self.assertIn("calendar", access)
 
 	def test_preferences_shows_the_email_and_phone_while_my_details_is_off(self):
 		self.set_features(off_routes=("personal-details",))

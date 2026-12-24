@@ -135,12 +135,12 @@
 
 			if (frappe.is_mobile()) show_on_first_tap($badge, tooltip, route);
 
-			// Append to the label area if available
-			const $label = field.$wrapper.find(
-				".clearfix .label-area, .clearfix label",
-			);
-			if ($label.length) {
-				$label.first().append($badge);
+			if (field.grid) {
+				$(field.grid.wrapper).children(".control-label").append($badge);
+			} else if (field.label_area) {
+				// Frappe writes the label when the field first shows, over the badge. Write it now.
+				field.set_label();
+				$(field.label_area).append($badge);
 			}
 		}
 	}
@@ -152,8 +152,11 @@
 		if (!MANAGER_ROLES.some((role) => frappe.user_roles.includes(role)))
 			return;
 
-		fetch_published_fields().then(function (published) {
-			apply_indicators(frm, published[frm.doctype] || {});
-		});
+		// Frappe sends this event before it draws the fields, and a table has no label until then.
+		Promise.all([fetch_published_fields(), frappe.timeout(0)]).then(
+			function ([published]) {
+				apply_indicators(frm, published[frm.doctype] || {});
+			},
+		);
 	});
 })();
