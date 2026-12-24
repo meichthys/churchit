@@ -330,6 +330,7 @@ after_migrate = [
 	"churchit.cit_website.published_fields.clear_published_field_cache",
 	# After the fixtures, so a role profile that a patch gave a Position Type exists for its holders.
 	"churchit.cit_people.position_profiles.sync_all_role_profiles",
+	"churchit.cit_payroll.tax_tables.load_shipped_tables",
 ]
 
 # `migrate --skip-failing` would go on after a failed rename, and the model sync would then make new,
@@ -776,6 +777,7 @@ scheduler_events = {
 		"churchit.cit_summary.metrics.record_recent_weeks",
 		"churchit.cit_people.connected_sites.remove_unused_registrations",
 	],
+	"daily_long": ["churchit.cit_payroll.tax_tables.get_new_rates_daily"],
 	"weekly_long": ["churchit.cit_people.duplicates.scan"],
 	"cron": {
 		# Scheduled and stalled Church Emails, and expired sign-up holds.

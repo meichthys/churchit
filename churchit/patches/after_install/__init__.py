@@ -34,6 +34,7 @@ from churchit.cit_missions.doctype.cit_missionary_status.cit_missionary_status i
 )
 from churchit.cit_operations.doctype.cit_room_booking.cit_room_booking import create_decided_notification
 from churchit.cit_operations.doctype.cit_task.cit_task import create_due_notification
+from churchit.cit_payroll.tax_tables import load_shipped_tables
 from churchit.cit_people.doctype.cit_background_check_type.cit_background_check_type import (
 	create_background_check_types,
 )
@@ -184,6 +185,7 @@ def execute():
 	fill_blocked_knowledge_doctypes()
 	fill_private_doctypes()
 	create_note_type()
+	load_shipped_tables()
 
 	# Cleanup
 	_clean_gender_options()

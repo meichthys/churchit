@@ -42,6 +42,8 @@ class RecordOnly:
 
 	# The currency a pack calculates in. Empty: the lines are typed, so any currency will do.
 	currency = ""
+	# The `tax_tables.TaxRates` of a pack that works out tax from yearly rates.
+	tax_rates = None
 
 	def __init__(self, employer: Document):
 		self.employer = employer

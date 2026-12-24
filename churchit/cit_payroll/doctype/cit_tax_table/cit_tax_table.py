@@ -9,9 +9,27 @@ from frappe import _
 from frappe.model.document import Document
 from frappe.utils import getdate
 
+from churchit.cit_payroll import tax_tables
+
 
 class CitTaxTable(Document):
 	"""One country's rates between two dates. The country's pack reads them, and the core never looks inside."""
+
+	def onload(self):
+		"""The numbers of this table beside the ones of the table that it took over from."""
+		tax_rates = tax_tables.get_tax_rates().get(self.country)
+		if not tax_rates:
+			return
+		before = tax_tables.get_table_before(self)
+		title, rates = (before and frappe.db.get_value(self.doctype, before, ["title", "rates"])) or (
+			None,
+			None,
+		)
+		self.set_onload("title_before", title)
+		self.set_onload(
+			"numbers",
+			tax_tables.get_numbers_beside(tax_rates, json.loads(self.rates), rates and json.loads(rates)),
+		)
 
 	def validate(self):
 		if getdate(self.to_date) < getdate(self.from_date):
