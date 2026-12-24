@@ -352,22 +352,26 @@ def empty_card(name: str, outcome: str) -> None:
 	erase_traces(records)
 
 
-def forget_deleted_cards(reference: str, connected_site: str | None) -> None:
+def forget_deleted_cards(reference: str, connected_site: str | None) -> list[frappe._dict]:
 	"""Delete the copy that Frappe keeps of a Connection Card that staff deleted by hand, and the copies of what they
-	deleted from it before, such as its follow-up and the comments on both.
+	deleted from it before, such as its follow-up and the comments on both. Returns what each card held.
 
 	*reference* is a whole UUID, and *connected_site* the app on another website that sent the card, or None for an
 	app on this site. The copy of a card that anybody else sent stays.
 	"""
 	filters = {"deleted_doctype": CONNECTION_CARD, "data": ("like", f'%"reference": "{reference}"%')}
 	fields = ["deleted_name", "data", "creation"]
+	cards = []
 	# A locking read finds the copy of a card that staff deleted while this transaction waited for it.
-	for card in frappe.db.get_values("Deleted Document", filters, fields, as_dict=True, for_update=True):
-		if (json.loads(card.data).get("connected_site") or None) != (connected_site or None):
+	for copy in frappe.db.get_values("Deleted Document", filters, fields, as_dict=True, for_update=True):
+		card = frappe._dict(json.loads(copy.data))
+		if (card.connected_site or None) != (connected_site or None):
 			continue
-		made = [*get_filters_of_copies(card), ["deleted_doctype", "=", CARD]]
-		for record in (card, *frappe.get_all("Deleted Document", filters=made, fields=fields)):
+		cards.append(card)
+		made = [*get_filters_of_copies(copy), ["deleted_doctype", "=", CARD]]
+		for record in (copy, *frappe.get_all("Deleted Document", filters=made, fields=fields)):
 			delete_history("Deleted Document", get_filters_of_copies(record))
+	return cards
 
 
 def get_filters_of_copies(deleted: frappe._dict) -> list[list]:

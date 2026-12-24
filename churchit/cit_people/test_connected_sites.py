@@ -38,6 +38,11 @@ from werkzeug.datastructures import Headers
 from werkzeug.test import EnvironBuilder
 from werkzeug.wrappers import Request, Response
 
+from churchit.cit_communications.consent import allowed
+from churchit.cit_communications.doctype.cit_communication_consent.cit_communication_consent import EMAIL
+from churchit.cit_communications.doctype.cit_communication_purpose.cit_communication_purpose import (
+	CHURCH_NEWS,
+)
 from churchit.cit_people import connected_site_access, connected_sites, people_provider
 from churchit.cit_people.connected_site_access import (
 	CONNECT_PATH,
@@ -1290,6 +1295,21 @@ class TestStatusesAndWithdrawal(ConnectedSitesTestCase):
 		people_provider.withdraw_contact(self.other_reference)
 
 		self.assertEqual(self.get_deleted_cards() & {self.reference, again, *others}, set(others))
+
+	def test_a_withdrawal_stops_the_church_news_of_a_card_that_staff_deleted(self):
+		"""Only the app that sent the card can do that."""
+		contact = make_contact(
+			church=self.root, email="_test_connected_deleted@example.com", church_news=True
+		)
+		card = frappe.get_doc(CARD, people_provider.receive_contact(contact)["name"])
+		card.db_set("connected_site", self.site.name)
+		card.process()
+		frappe.delete_doc(CARD, card.name)
+
+		for site, is_allowed in ((self.other_site, True), (self.site, False)):
+			body = {"reference": contact["reference"]}
+			self.get_message(self.call(site.name, "withdraw_contact", body))
+			self.assertEqual(allowed(card.person, EMAIL, CHURCH_NEWS), is_allowed)
 
 	def test_a_number_that_frappe_gives_again_reaches_no_copy_of_another_app(self):
 		"""The number of the last card goes to the next one, when staff deleted the last one by hand."""

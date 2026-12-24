@@ -19,6 +19,7 @@ from frappe.utils import (
 	add_to_date,
 	cint,
 	convert_utc_to_system_timezone,
+	get_datetime,
 	now_datetime,
 	strip_html_tags,
 	validate_email_address,
@@ -292,17 +293,14 @@ def get_contact_status(reference: str) -> str:
 
 def withdraw_contact(reference: str) -> None:
 	"""Take a contact back, in every status: withdraw the Church News that it gave, empty its card with all that
-	was made from it, and tell the people who look after the cards. When staff deleted the card by hand, delete the
-	copy that Frappe keeps.
+	was made from it, and tell the people who look after the cards.
 
 	A second call does nothing, and nor does one with a reference that no card has or had.
 	"""
-	# One withdrawal at a time. Each deletes the notices about its card and so locks the place where another one
-	# leaves its own: two at once would end in a deadlock.
-	frappe.db.get_value("DocType", CARD, "name", for_update=True)
+	wait_for_other_withdrawals()
 	card = get_card(reference, for_update=True)
 	if is_reference(reference):
-		forget_deleted_cards(reference, card and card.connected_site)
+		withdraw_deleted_cards(reference, card and card.connected_site)
 	if not card or card.status == CARD_WITHDRAWN:
 		return
 	if card != get_card(reference):
@@ -317,14 +315,31 @@ def withdraw_contact(reference: str) -> None:
 	tell_card_keepers(card.church, notice, *opens)
 
 
+def withdraw_deleted_cards(reference: str, connected_site: str | None) -> None:
+	"""The same for a card that staff deleted by hand. Frappe keeps a copy of it, and the person whom the card added
+	stays, with the Church News that it gave. The copy goes (`forget_deleted_cards`)."""
+	wait_for_other_withdrawals()
+	for card in forget_deleted_cards(reference, connected_site):
+		if card.person and frappe.db.exists("Cit Person", card.person):
+			withdraw_consent(card)
+			tell_card_keepers(card.church, TAKEN_BACK_PERSON_STAYS, "Cit Person", card.person)
+
+
+def wait_for_other_withdrawals() -> None:
+	"""One withdrawal at a time. Each deletes the notices about its card and so locks the place where another one
+	leaves its own: two at once would end in a deadlock."""
+	frappe.db.get_value("DocType", CARD, "name", for_update=True)
+
+
 def withdraw_consent(card: frappe._dict) -> None:
 	"""Withdraw the yes to Church News that the card gave, on each of its channels. Other consents stay.
 
 	Its time finds it, because the church can change the person's address or number later.
 	"""
 	given = {"person": card.person, "purpose": CHURCH_NEWS, "status": GIVEN, "recorded_on": card.consented_at}
-	# The newest consent counts, and the clock of the other app can have dated the yes ahead.
-	recorded_on = max(now_datetime(), card.consented_at)
+	# The newest consent counts, and the clock of the other app can have dated the yes ahead. The copy of a card
+	# that staff deleted holds the time as text.
+	recorded_on = max(now_datetime(), get_datetime(card.consented_at))
 	notes = _("The person withdrew the request that made Connection Card {0}.").format(card.name)
 	# church-scope: what one card recorded, whichever church holds it
 	for channel in frappe.get_all("Cit Communication Consent", filters=given, pluck="channel"):

@@ -500,6 +500,34 @@ class TestWithdrawContact(PeopleProviderTestCase):
 
 		self.assertFalse(allowed(card.person, EMAIL, CHURCH_NEWS))
 
+	def test_withdrawing_stops_the_church_news_of_a_card_that_staff_deleted(self):
+		"""The person whom the card added is still there, and so is the yes that the card gave."""
+		given = {"email": "_test_provider_deleted@example.com", "phone": "+1 555 010 4497"}
+		card = self.process(self.receive(last_name="Deleted", church_news=True, **given))
+		record([card.person], EMAIL, GIVEN, PASTORAL_CARE)
+		frappe.delete_doc(FOLLOW_UP_CARD, frappe.db.get_value(FOLLOW_UP_CARD, {"source_name": card.name}))
+		frappe.delete_doc(CARD, card.name)
+		self.assertTrue(allowed(card.person, EMAIL, CHURCH_NEWS))
+
+		self.withdraw(card.reference)
+
+		for channel in (EMAIL, SMS):
+			self.assertFalse(allowed(card.person, channel, CHURCH_NEWS), channel)
+		self.assertTrue(allowed(card.person, EMAIL, PASTORAL_CARE))
+		self.assertNotIn(card.name, self.get_deleted_cards())
+
+	def test_withdrawing_a_deleted_card_whose_person_is_gone_changes_nothing_else(self):
+		card = self.process(self.receive(last_name="Gone"))
+		card.db_set("person", "_Test No Person")
+		frappe.delete_doc(FOLLOW_UP_CARD, frappe.db.get_value(FOLLOW_UP_CARD, {"source_name": card.name}))
+		frappe.delete_doc(CARD, card.name)
+		notices = frappe.db.count("Notification Log")
+
+		self.withdraw(card.reference)
+
+		self.assertEqual(frappe.db.count("Notification Log"), notices)
+		self.assertNotIn(card.name, self.get_deleted_cards())
+
 	def test_withdrawing_leaves_follow_up_that_the_card_did_not_start(self):
 		card = self.process(self.receive(last_name="Other"))
 		by_hand = add_card(card.person, self.other_workflow, reason="_Test started by hand")
@@ -674,6 +702,16 @@ class TestCardKeepers(PeopleProviderTestCase):
 		waiting = self.receive(church=self.branch_a, last_name="Waiting")
 		provider.withdraw_contact(waiting.reference)
 		self.assertTold(TAKEN_BACK, CARD, waiting.name)
+
+	def test_they_read_it_once_also_when_they_deleted_the_card(self):
+		card = self.process(self.receive(church=self.branch_a, last_name="Deleted"))
+		frappe.delete_doc(CARD, card.name)
+		frappe.db.delete("Notification Log")
+
+		for _time in range(2):
+			provider.withdraw_contact(card.reference)
+
+		self.assertTold(TAKEN_BACK_PERSON_STAYS, "Cit Person", card.person)
 
 	def test_removing_the_persons_data_tells_nobody(self):
 		"""Somebody of the church did it, so nobody has to hear of it."""
