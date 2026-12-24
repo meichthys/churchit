@@ -14,9 +14,12 @@ churchit.payroll.open_slip = (frm, worker) =>
 			{ pay_run: frm.doc.name, worker },
 			"GET",
 		)
-		.then((slip) =>
-			slip.can_edit ? edit_slip(frm, slip) : show_slip(frm, slip),
-		);
+		.then((slip) => {
+			if (!slip.can_edit) return show_slip(frm, slip);
+			return slip.is_calculated
+				? churchit.payroll.edit_calculated_slip(frm, slip)
+				: edit_slip(frm, slip);
+		});
 
 churchit.payroll.print_slips = (frm, names) => {
 	const query = new URLSearchParams({
@@ -46,7 +49,7 @@ function edit_slip(frm, slip) {
 		},
 	});
 	dialog.$wrapper.addClass("payroll-slip");
-	dialog.fields_dict.about.$wrapper.html(get_about(slip));
+	dialog.fields_dict.about.$wrapper.html(churchit.payroll.get_about(slip));
 	const note = __(
 		"In Owed To, type who you still have to pay. Blank means your payroll company already paid it.",
 	);
@@ -68,9 +71,15 @@ function show_slip(frm, slip) {
 		secondary_action_label: __("Close"),
 		secondary_action: () => dialog.hide(),
 	});
-	dialog.fields_dict.about.$wrapper.html(get_about(slip));
-	dialog.fields_dict.lines.$wrapper.html(get_lines_table(slip));
-	dialog.fields_dict.figures.$wrapper.html(get_figures(slip));
+	dialog.fields_dict.about.$wrapper.html(churchit.payroll.get_about(slip));
+	dialog.fields_dict.lines.$wrapper.html(
+		slip.is_calculated
+			? churchit.payroll.get_calculated_result(slip)
+			: churchit.payroll.get_lines_table(slip),
+	);
+	dialog.fields_dict.figures.$wrapper.html(
+		slip.is_calculated ? "" : get_figures(slip),
+	);
 	const can_print =
 		frm.doc.docstatus === 1 &&
 		slip.lines.length &&
@@ -82,7 +91,7 @@ function show_slip(frm, slip) {
 	dialog.show();
 }
 
-function get_about(slip) {
+churchit.payroll.get_about = (slip) => {
 	const values = [
 		churchit.payroll.format_period(slip.period_from, slip.period_to),
 		churchit.payroll.format_long_date(slip.payday),
@@ -101,17 +110,24 @@ function get_about(slip) {
 	}[slip.pay_frequency];
 	const route = frappe.utils.get_form_link("Cit Payroll Worker", slip.worker);
 	const link = __("Open Worker");
-	return `<p class="text-muted">${about} <a class="payroll-link" href="${route}" target="_blank">${link}</a></p>`;
-}
+	const kind = slip.kind_of_worker
+		? `${frappe.utils.escape_html(slip.kind_of_worker)}. `
+		: "";
+	return `<p class="text-muted">${kind}${about} <a class="payroll-link" href="${route}" target="_blank">${link}</a></p>`;
+};
 
 function get_slip_fields(slip, onchange) {
 	const has_regular_pay = "eval:!doc.no_regular_pay";
 	const fields = [
 		{ fieldtype: "HTML", fieldname: "about" },
 		{ fieldtype: "Section Break", hide_border: 1 },
-		get_date_field("period_from", __("Pay Period From"), slip),
+		churchit.payroll.get_date_field(
+			"period_from",
+			__("Pay Period From"),
+			slip,
+		),
 		{ fieldtype: "Column Break" },
-		get_date_field("period_to", __("Pay Period To"), slip),
+		churchit.payroll.get_date_field("period_to", __("Pay Period To"), slip),
 		{
 			fieldtype: "Section Break",
 			hide_border: 1,
@@ -148,7 +164,7 @@ function get_slip_fields(slip, onchange) {
 	return fields;
 }
 
-function get_date_field(fieldname, label, slip) {
+churchit.payroll.get_date_field = (fieldname, label, slip) => {
 	return {
 		fieldtype: "Date",
 		fieldname,
@@ -156,7 +172,7 @@ function get_date_field(fieldname, label, slip) {
 		default: slip[fieldname],
 		reqd: 1,
 	};
-}
+};
 
 function get_grid_field(slip, onchange) {
 	const column = (fieldtype, fieldname, label, columns, more) => ({
@@ -167,6 +183,7 @@ function get_grid_field(slip, onchange) {
 		in_list_view: 1,
 		...more,
 	});
+	const names = Object.keys(slip.items);
 	return {
 		fieldtype: "Table",
 		fieldname: "lines",
@@ -176,9 +193,13 @@ function get_grid_field(slip, onchange) {
 		),
 		data: slip.lines.length ? slip.lines : [{}],
 		fields: [
-			column("Data", "item", __("Item"), 4, {
-				placeholder: __("As on your report"),
-			}),
+			names.length
+				? column("Autocomplete", "item", __("Item"), 4, {
+						options: names,
+					})
+				: column("Data", "item", __("Item"), 4, {
+						placeholder: __("As on your report"),
+					}),
 			column("Currency", "amount", __("Amount"), 2, { onchange }),
 			column("Select", "kind", __("Kind"), 3, {
 				options: [
@@ -265,7 +286,7 @@ function get_figures(sums) {
 	return `<div class="payroll-figures">${figures.map(make_figure).join("")}</div>`;
 }
 
-function get_lines_table(slip) {
+churchit.payroll.get_lines_table = (slip) => {
 	if (!slip.lines.length) {
 		const text = slip.no_regular_pay
 			? __("No regular pay")
@@ -275,22 +296,35 @@ function get_lines_table(slip) {
 	return churchit.payroll.make_table({
 		head: [__("Item"), __("Amount"), __("Kind"), __("Owed To")],
 		rows: slip.lines.map((line) => [
-			frappe.utils.escape_html(line.item),
+			get_item_cell(line),
 			churchit.payroll.money(line.amount),
 			__(line.kind),
 			frappe.utils.escape_html(line.owed_to),
 		]),
 		amounts: [1],
 	});
+};
+
+function get_item_cell(line) {
+	const approved = line.approved_on
+		? __("Approved {0}", [frappe.datetime.str_to_user(line.approved_on)])
+		: "";
+	const note = [line.note && frappe.utils.escape_html(line.note), approved]
+		.filter(Boolean)
+		.join(", ");
+	const item = frappe.utils.escape_html(line.item);
+	return note ? `${item}<small>${note}</small>` : item;
 }
 
 function save_slip(frm, slip, dialog, values) {
 	const lines = values.no_regular_pay ? [] : values.lines.filter(is_typed);
 	const missing = get_missing(lines);
 	if (missing.length)
-		return refuse(__("Still needed: {0}.", [missing.join(", ")]));
+		return churchit.payroll.refuse(
+			__("Still needed: {0}.", [missing.join(", ")]),
+		);
 	if (!lines.length && !values.no_regular_pay)
-		return refuse(
+		return churchit.payroll.refuse(
 			__("Type at least one line, or tick No Regular Pay This Time."),
 		);
 	return frappe
@@ -305,9 +339,9 @@ function save_slip(frm, slip, dialog, values) {
 		});
 }
 
-function refuse(message) {
+churchit.payroll.refuse = (message) => {
 	frappe.msgprint({ message, indicator: "orange" });
-}
+};
 
 // What the typed *lines* lack, such as "Kind for State Tax".
 function get_missing(lines) {

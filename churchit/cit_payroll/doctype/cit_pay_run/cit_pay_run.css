@@ -177,3 +177,13 @@
 		flex-basis: 100%;
 	}
 }
+
+.payroll-home {
+	display: flex;
+	justify-content: space-between;
+	padding: 10px 8px 0;
+}
+
+.payroll-foot {
+	margin-top: 20px;
+}

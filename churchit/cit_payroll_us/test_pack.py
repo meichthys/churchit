@@ -8,6 +8,7 @@ import frappe
 from churchit.cit_payroll.packs import CALCULATE
 from churchit.cit_payroll.roster import Roster
 from churchit.cit_payroll.run_view import get_run_view
+from churchit.cit_payroll.slip_window import get_pay_slip, preview_pay_slip, save_pay_slip
 from churchit.cit_payroll.tax_tables import add_shipped_table
 from churchit.cit_payroll_us.pack import UnitedStates
 from churchit.cit_payroll_us.states import STATE_TAX_PAGES, STATES_WITHOUT_INCOME_TAX
@@ -30,7 +31,7 @@ HOUSING = ("Housing Allowance", "Pay", 2000)
 STATE_TAX = ("State Tax", "Withheld", 80)
 
 
-class TestUnitedStates(RollbackEachTest):
+class PastorTest(RollbackEachTest):
 	"""A pastor with $4,000 of ministry pay and $2,000 of housing a month, who asked for $850 more than the tables
 	take, in the state of Arizona."""
 
@@ -66,6 +67,8 @@ class TestUnitedStates(RollbackEachTest):
 	def get_messages(self, view, is_stop: bool) -> str:
 		return " ".join(row["message"] for row in view["problems"] if bool(row["is_stop"]) == is_stop)
 
+
+class TestUnitedStates(PastorTest):
 	def test_the_example_of_the_plan(self):
 		"""Housing stays out of the taxable pay, and the tax on the rest is $973.33 a month."""
 		self.assertEqual(
@@ -202,6 +205,82 @@ class TestUnitedStates(RollbackEachTest):
 			"no Social Security",
 		):
 			self.assertIn(words, reasons)
+
+
+class TestTheWindow(PastorTest):
+	"""The window of a pastor's pay slip: it saves only what somebody typed, and the rest is worked out again."""
+
+	def type_in_window(self, run, worker, **values):
+		window = get_pay_slip(run.name, worker.name)
+		sent = {field: window[field] for field in ("period_from", "period_to", "no_regular_pay", "version")}
+		sent |= values
+		preview = preview_pay_slip(run.name, worker.name, sent)
+		save_pay_slip(run.name, worker.name, sent)
+		saved = get_pay_slip(run.name, worker.name)
+		self.assertEqual(preview["lines"], saved["lines"], "the preview shows what is saved")
+		return saved
+
+	def test_a_gift_is_taxed_beside_the_regular_pay(self):
+		pastor = self.make_pastor()
+		run = make_run(self.employer, "2027-01-29")
+		gift = {"item": "Ministry Pay", "amount": 500, "note": "Christmas gift"}
+		window = self.type_in_window(run, pastor, one_time=[gift])
+
+		self.assertTrue(window["is_calculated"])
+		self.assertEqual([row["note"] for row in window["one_time"]], ["Christmas gift"])
+		self.assertEqual([row["amount"] for row in window["lines"]], [4000, 2000, 500, 1023.33])
+		run = submit_run(run)
+		self.assertEqual(get_slip(run, pastor).take_home_pay, 5476.67)
+		self.assertTrue(get_slip(run, pastor).settles_period)
+
+	def test_other_pay_asks_for_another_state_tax(self):
+		"""The amount on the worker fits the usual pay only."""
+		pastor = self.make_pastor(MINISTRY_PAY, STATE_TAX, no_state_tax=0)
+		run = make_run(self.employer, "2027-01-29")
+		self.assertFalse(get_pay_slip(run.name, pastor.name)["asked"][0]["is_needed"])
+
+		gift = [{"item": "Ministry Pay", "amount": 500}]
+		window = self.type_in_window(run, pastor, one_time=gift)
+		self.assertTrue(window["asked"][0]["is_needed"])
+		self.assertIn("not the usual one", self.get_messages(get_run_view(run), is_stop=True))
+
+		window = self.type_in_window(run, pastor, one_time=gift, asked={"State Tax": {"amount": 90}})
+		state_taxes = [row["amount"] for row in window["lines"] if row["item"] == "State Tax"]
+		self.assertEqual((state_taxes, window["asked"][0]["amount"]), ([90], 90))
+		self.assertTrue(get_run_view(run)["can_submit"])
+
+		window = self.type_in_window(run, pastor, one_time=gift, asked={"State Tax": {"is_none": 1}})
+		self.assertEqual(window["asked"][0]["is_none"], 1)
+		self.assertTrue(get_run_view(run)["can_submit"])
+
+	def test_no_regular_pay_leaves_no_line(self):
+		pastor = self.make_pastor()
+		run = make_run(self.employer, "2027-01-29")
+		self.assertEqual(self.type_in_window(run, pastor, no_regular_pay=1)["lines"], [])
+
+	def test_the_run_shows_each_tax_in_its_column(self):
+		self.make_pastor(MINISTRY_PAY, STATE_TAX, ("403(b) Roth", "Withheld", 50, "Plan"), no_state_tax=0)
+		view = self.get_view()
+		self.assertEqual(view["withheld_columns"][0], "Federal Income Tax")
+		self.assertEqual(view["workers"][0]["withheld_parts"], [973.33, 0, 80, 50])
+		self.assertEqual(view["withheld_totals"], [973.33, 0, 80, 50])
+		self.assertEqual(view["workers"][0]["kind_of_worker"], "Pastor")
+		self.assertEqual(view["tax_table"]["title"], "United States 2027")
+		run = submit_run(frappe.get_doc("Cit Pay Run", {"employer": self.employer.name}))
+		self.assertEqual(run.tax_table, view["tax_table"]["name"])
+
+	def test_an_amended_run_keeps_only_what_was_typed(self):
+		pastor = self.make_pastor()
+		run = make_run(self.employer, "2027-01-29")
+		self.type_in_window(run, pastor, one_time=[{"item": "Ministry Pay", "amount": 500}])
+		run = submit_run(run)
+		run.cancel()
+		amended = frappe.copy_doc(run)
+		amended.update({"amended_from": run.name, "docstatus": 0})
+		amended.insert()
+		window = get_pay_slip(amended.name, pastor.name)
+		self.assertEqual([row["amount"] for row in window["one_time"]], [500])
+		self.assertEqual(len(window["lines"]), 4)
 
 
 class TestStates(RollbackEachTest):

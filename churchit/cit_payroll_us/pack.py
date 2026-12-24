@@ -73,10 +73,10 @@ class UnitedStates(RecordOnly):
 		answers = self.get_answers(slip, worker)
 		return slip.run_type == REGULAR and bool(answers) and answers.is_calculated
 
-	def get_item_names(self, worker: Document | None = None) -> list[str]:
+	def get_items(self, worker: Document | None = None) -> dict[str, tuple[str, ...]]:
 		answers = worker and get_answers(worker.name, getdate())
 		is_calculated = bool(answers) and answers.is_calculated
-		return [item.name for item in ITEMS.values() if not (is_calculated and item.is_for_staff)]
+		return {item.name: item.kinds for item in ITEMS.values() if not (is_calculated and item.is_for_staff)}
 
 	def get_kind_of_worker(self, slip: Document, worker: Document) -> str:
 		answers = self.get_answers(slip, worker)
@@ -206,14 +206,12 @@ class UnitedStates(RecordOnly):
 			message = _("Churchit has no tax rates for {0} yet.").format(payday.year)
 			problems.append(Problem(message, needs_tax_table=True))
 
-		if self.get_asked_amounts(slip, worker):
-			rows = [line for line in slip.lines if line.item == STATE_TAX]
-			has_other_pay = any(line.is_typed and flt(line.taxable_base) for line in slip.lines)
-			if not rows:
-				problems.append(Problem(_("type the state tax, or tick No State Tax.")))
-			elif has_other_pay and not any(row.is_typed for row in rows):
+		is_typed = any(line.item == STATE_TAX and line.is_typed for line in slip.lines)
+		if not is_typed and any(asked.is_needed for asked in self.get_asked_amounts(slip, worker)):
+			message = _("type the state tax, or tick No State Tax.")
+			if any(line.item == STATE_TAX for line in slip.lines):
 				message = _("the pay is not the usual one. Type the state tax for this payday.")
-				problems.append(Problem(message))
+			problems.append(Problem(message))
 		return problems
 
 	def get_check_reminders(self, slip: Document, worker: Document) -> list[Problem]:
@@ -283,7 +281,14 @@ class UnitedStates(RecordOnly):
 		answers, state = self.get_answers(slip, worker), self.employer.us_state
 		if answers.no_state_tax or state in STATES_WITHOUT_INCOME_TAX:
 			return []
-		return [AskedAmount(STATE_TAX, state, answers.state_tax_note or "", STATE_TAX_PAGES.get(state, ""))]
+		has_amount = any(line.item == STATE_TAX and not line.is_typed for line in slip.lines)
+		is_other_pay = slip.no_regular_pay or any(
+			line.is_typed and flt(line.taxable_base) for line in slip.lines
+		)
+		is_typed = any(line.item == STATE_TAX and line.is_typed for line in slip.lines)
+		is_needed = bool(is_typed or is_other_pay or not has_amount)
+		page = STATE_TAX_PAGES.get(state, "")
+		return [AskedAmount(STATE_TAX, state, is_needed, answers.state_tax_note or "", page)]
 
 	def get_reasons(self, slip: Document, worker: Document) -> list[str]:
 		answers = self.get_answers(slip, worker)

@@ -80,7 +80,76 @@ churchit.payroll.make_table = ({ head, rows, total, amounts, css = "" }) => {
 	</table></div>`;
 };
 
-churchit.payroll.get_workers_table = (view) => {
+churchit.payroll.get_workers_table = (view) =>
+	view.withheld_columns.length
+		? get_calculated_workers(view)
+		: get_typed_workers(view);
+
+function get_worker_cell(row) {
+	const period = churchit.payroll.format_period(
+		row.period_from,
+		row.period_to,
+	);
+	const kind = row.kind_of_worker
+		? `${frappe.utils.escape_html(row.kind_of_worker)}, `
+		: "";
+	return (
+		churchit.payroll.link_button("open_slip", row.worker, row.worker_name) +
+		`<small>${kind}${period}</small>`
+	);
+}
+
+function get_check_note(row) {
+	const text = row.check_number
+		? __("check {0}", [frappe.utils.escape_html(row.check_number)])
+		: "";
+	return `<small>${text}</small>`;
+}
+
+// For an employer whose tax Churchit works out: what is withheld, in the columns that the country's rules name.
+function get_calculated_workers(view) {
+	const { amount_or_none, has_lines } = churchit.payroll;
+	const make_row = (row) => {
+		if (!has_lines(row)) {
+			const text =
+				row.lines_from === "skipped"
+					? __("No regular pay")
+					: __("Not typed yet");
+			return [
+				get_worker_cell(row),
+				text,
+				...row.withheld_parts.map(() => ""),
+				"",
+			];
+		}
+		return [
+			get_worker_cell(row),
+			amount_or_none(row.gross_pay),
+			...row.withheld_parts.map(amount_or_none),
+			amount_or_none(row.take_home_pay) + get_check_note(row),
+		];
+	};
+	const columns = [
+		__("Pay"),
+		...view.withheld_columns,
+		__("Other Withheld"),
+		__("Take-Home Pay"),
+	];
+	const totals = [
+		view.totals.gross_pay,
+		...view.withheld_totals,
+		view.totals.take_home_pay,
+	];
+	return churchit.payroll.make_table({
+		head: [__("Worker"), ...columns],
+		rows: view.workers.map(make_row),
+		total: [__("Total"), ...totals.map(amount_or_none)],
+		amounts: columns.map((_label, index) => index + 1),
+		css: "payroll-workers",
+	});
+}
+
+function get_typed_workers(view) {
 	const { amount_or_none, has_lines } = churchit.payroll;
 	const sources = {
 		every_payday: __("Every payday"),
@@ -90,22 +159,11 @@ churchit.payroll.get_workers_table = (view) => {
 	};
 	const make_row = (row) => {
 		const amount = (value) => (has_lines(row) ? amount_or_none(value) : "");
-		const period = churchit.payroll.format_period(
-			row.period_from,
-			row.period_to,
-		);
-		const check = row.check_number
-			? __("check {0}", [frappe.utils.escape_html(row.check_number)])
-			: "";
 		return [
-			churchit.payroll.link_button(
-				"open_slip",
-				row.worker,
-				row.worker_name,
-			) + `<small>${period}</small>`,
+			get_worker_cell(row),
 			amount(row.gross_pay),
 			amount(row.withheld),
-			`${amount(row.take_home_pay)}<small>${check}</small>`,
+			amount(row.take_home_pay) + get_check_note(row),
 			amount(row.church_share),
 			sources[row.lines_from],
 		];
@@ -131,7 +189,7 @@ churchit.payroll.get_workers_table = (view) => {
 		amounts: [1, 2, 3, 4],
 		css: "payroll-workers",
 	});
-};
+}
 
 churchit.payroll.get_funds_table = (view) =>
 	churchit.payroll.make_table({

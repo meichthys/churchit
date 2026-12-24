@@ -13,8 +13,8 @@ from frappe.utils import flt, getdate, sha256_hash
 from frappe.utils.pdf import get_wkhtmltopdf_version
 
 from churchit.cit_payroll.due_items import get_items
-from churchit.cit_payroll.lines import get_already_paid, get_owed, round_amount
-from churchit.cit_payroll.packs import RecordOnly, get_pack
+from churchit.cit_payroll.lines import WITHHELD, get_already_paid, get_owed, get_sum, round_amount
+from churchit.cit_payroll.packs import RecordOnly
 from churchit.cit_payroll.periods import OPENING, REGULAR
 from churchit.cit_payroll.posting import get_costs, get_expenses, get_total_cost
 from churchit.cit_payroll.roster import Roster, get_stored_slips
@@ -28,14 +28,23 @@ def get_run_view(run: Document) -> dict:
 	"""Everything the form of *run* shows below its fields."""
 	employer = frappe.get_doc("Cit Payroll Employer", run.employer)
 	roster = Roster(run)
+	pack = roster.pack
 	slips = get_stored_slips(run) if run.docstatus else roster.get_slips()
-	problems = [] if run.docstatus else get_problems(slips, get_pack(employer))
+	problems = [] if run.docstatus else get_problems(slips, pack)
+	workers = [get_worker_row(slip, pack) for slip in slips]
 	is_paid = any(slip.lines for slip in slips)
 	return {
 		"calculation": employer.calculation,
+		"country": employer.country,
+		"withheld_columns": [label for label, _items in pack.withheld_columns],
+		"tax_table": get_tax_table(run, pack),
 		"previous_payday": get_previous_payday(run),
-		"workers": [get_worker_row(slip) for slip in slips],
+		"workers": workers,
 		"totals": {field: round_amount(sum(flt(slip.get(field)) for slip in slips)) for field in SUMS},
+		"withheld_totals": [
+			round_amount(sum(column))
+			for column in zip(*(row["withheld_parts"] for row in workers), strict=True)
+		],
 		"cost": 0 if run.run_type == OPENING else get_total_cost(slips),
 		"fingerprint": None if run.docstatus else get_fingerprint(run, slips),
 		"problems": problems,
@@ -55,7 +64,12 @@ def get_fingerprint(run: Document, slips: list[Document]) -> str:
 	"""A short text that changes with the days, the amounts, the funds and the money owed of the draft *slips*."""
 	costs = get_costs(slips, frappe.get_doc("Cit Payroll Employer", run.employer))
 	funds = [frappe.db.get_value("Cit Expense Type", expense_type, "fund") for expense_type in costs]
-	shown = [get_worker_row(slip) for slip in slips], costs, funds, get_owed(slips)
+	shown = (
+		[[slip.worker, slip.period_from, slip.period_to, *map(slip.get, SUMS)] for slip in slips],
+		costs,
+		funds,
+		get_owed(slips),
+	)
 	return sha256_hash(frappe.as_json(shown))
 
 
@@ -77,14 +91,32 @@ def get_problems(slips: list[Document], pack: RecordOnly) -> list[dict]:
 	]
 
 
-def get_worker_row(slip: Document) -> dict:
+def get_tax_table(run: Document, pack: RecordOnly) -> dict | None:
+	"""The tax table that *run* used, or that a draft would use now."""
+	name = run.tax_table if run.docstatus else pack.get_tax_table(getdate(run.payday))
+	return frappe.db.get_value("Cit Tax Table", name, ["name", "title"], as_dict=True) if name else None
+
+
+def get_worker_row(slip: Document, pack: RecordOnly) -> dict:
 	"""One row of the workers table."""
+	worker = slip.flags.worker or frappe.get_doc("Cit Payroll Worker", slip.worker)
 	fields = ("worker", "worker_name", "period_from", "period_to", "check_number", *SUMS)
 	return {
 		**{field: slip.get(field) for field in fields},
 		"slip": None if slip.is_new() else slip.name,
 		"lines_from": get_lines_from(slip),
+		"kind_of_worker": pack.get_kind_of_worker(slip, worker),
+		"withheld_parts": get_withheld_parts(slip, pack),
 	}
+
+
+def get_withheld_parts(slip: Document, pack: RecordOnly) -> list[float]:
+	"""What *slip* withholds in each column of *pack*, and the rest of it last."""
+	parts = [
+		get_sum((line for line in slip.lines if line.item in items), WITHHELD)
+		for _label, items in pack.withheld_columns
+	]
+	return [*parts, round_amount(flt(slip.withheld) - sum(parts))]
 
 
 def get_lines_from(slip: Document) -> str:

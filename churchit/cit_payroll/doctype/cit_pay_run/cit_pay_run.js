@@ -6,6 +6,8 @@
 // {% include "churchit/cit_payroll/doctype/cit_pay_run/run_bars.js" %}
 // {% include "churchit/cit_payroll/doctype/cit_pay_run/record_payment.js" %}
 // {% include "churchit/cit_payroll/doctype/cit_pay_run/slip_window.js" %}
+// {% include "churchit/cit_payroll/doctype/cit_pay_run/calculated_slip.js" %}
+// {% include "churchit/cit_payroll/tax_table_window.js" %}
 
 frappe.ui.form.on("Cit Pay Run", {
 	setup(frm) {
@@ -129,6 +131,12 @@ function show_workers(frm, view) {
 function get_workers_note(frm, view) {
 	const { docstatus } = frm.doc;
 	const can_write = frm.has_perm("write");
+	if (docstatus === 0 && view.calculation === "Calculate")
+		return can_write && view.workers.length
+			? __(
+					"Click a name to type one-time pay, or to see how the amounts were worked out.",
+				)
+			: "";
 	if (docstatus === 0)
 		return can_write && view.workers.length
 			? __(
@@ -169,8 +177,22 @@ function get_not_listed(view) {
 function show_money(frm, view) {
 	const owed = frm.doc.docstatus === 0 ? get_owed(view) : "";
 	frm.get_field("money").$wrapper.html(
-		`<div class="payroll-money">${get_funds(frm, view)}${owed}</div>`,
+		`<div class="payroll-money">${get_funds(frm, view)}${owed}</div>${get_foot(view)}`,
 	);
+}
+
+// The tax table that the amounts come from, and what Churchit is not.
+function get_foot(view) {
+	if (view.calculation !== "Calculate") return "";
+	const table = view.tax_table
+		? __("Tax rates: {0}.", [
+				`<a class="payroll-link" href="${frappe.utils.get_form_link("Cit Tax Table", view.tax_table.name)}">${frappe.utils.escape_html(view.tax_table.title)}</a>`,
+			])
+		: "";
+	const note = __(
+		"Churchit does not give tax or legal advice. Please confirm the legal requirements for your church.",
+	);
+	return `<p class="payroll-foot text-muted small">${table} ${note}</p>`;
 }
 
 function get_funds(frm, view) {
@@ -225,6 +247,13 @@ const ACTIONS = {
 	mark_as_checked: (frm, worker) =>
 		change_draft(frm, "mark_as_checked", worker),
 	add_worker: (frm, worker) => ask_to_add(frm, worker),
+	open_page: (_frm, route) => frappe.set_route(route),
+	make_tax_table: (frm) =>
+		churchit.payroll.make_tax_table(
+			frm.doc.__onload.payroll.country,
+			Number(frm.doc.payday.slice(0, 4)),
+			() => frm.reload_doc(),
+		),
 	print_slips: (frm) =>
 		churchit.payroll.print_slips(
 			frm,

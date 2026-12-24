@@ -48,6 +48,8 @@ class AskedAmount:
 
 	item: str
 	owed_to: str
+	# False while the regular pay has it, and no other pay on the slip makes that amount wrong.
+	is_needed: bool
 	# What to type, and where to look it up.
 	note: str = ""
 	address: str = ""
@@ -76,9 +78,9 @@ class RecordOnly:
 		"""True when this pack works out the lines of *slip*, and the treasurer types only what comes once."""
 		return False
 
-	def get_item_names(self, worker: Document | None = None) -> list[str]:
-		"""The items to choose from for *worker*'s pay. Empty: any name will do."""
-		return []
+	def get_items(self, worker: Document | None = None) -> dict[str, tuple[str, ...]]:
+		"""{item: its kinds} to choose from for *worker*'s pay. Empty: any name will do."""
+		return {}
 
 	def get_kind_of_worker(self, slip: Document, worker: Document) -> str:
 		"""What the workers table says of *worker*, such as "Staff"."""
