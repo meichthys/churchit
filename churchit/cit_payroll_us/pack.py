@@ -24,6 +24,7 @@ from churchit.cit_payroll.lines import OWED_KINDS, PAY, WITHHELD, clean_text, ro
 from churchit.cit_payroll.packs import AskedAmount, Form, Problem, RecordOnly
 from churchit.cit_payroll.periods import EVERY_OTHER_WEEK, MONTHLY, REGULAR, TWICE_A_MONTH, WEEKLY
 from churchit.cit_payroll.regular_pay import get_newest_rows, get_regular_lines
+from churchit.cit_payroll.year_totals import CORRECTION
 from churchit.cit_payroll_us.doctype.cit_us_tax_answers.cit_us_tax_answers import (
 	NEW_FORM_SINCE,
 	CitUSTaxAnswers,
@@ -327,27 +328,26 @@ class UnitedStates(RecordOnly):
 			query = query.where(Slip.payday <= until)
 		return bool(query.run())
 
-	def get_due_items(self, run: Document, slips: list[Document]) -> list[dict]:
-		return [
-			{**item, **self.get_payment_help(item["title"], getdate(run.payday))}
-			for item in super().get_due_items(run, slips)
-		]
-
-	def get_payment_help(self, payee: str, payday: date) -> dict:
-		"""How to pay *payee*, and by when, if Churchit knows it."""
+	def get_payment_help(self, payee: str, run: Document) -> dict:
 		if payee == IRS:
 			return {
 				"note": _("Use EFTPS, IRS Direct Pay or the IRS business tax account."),
-				"due_date": get_deposit_day(payday) if self.employer.us_pays_irs == EACH_MONTH else None,
+				"due_date": self.get_irs_day(run) if self.employer.us_pays_irs == EACH_MONTH else None,
 			}
 		if payee == self.employer.us_state:
 			return {"note": _("Use the state's own website.")}
 		return {"note": _("Send it the way they ask for it.")}
 
+	def get_irs_day(self, run: Document) -> date:
+		"""The last day to pay the IRS for *run*. A correction takes the money today, not on the payday that it is
+		about."""
+		if run.run_type != CORRECTION:
+			return get_deposit_day(getdate(run.payday))
+		return get_deposit_day(getdate(run.modified) if run.docstatus else getdate())
+
 	def get_forms_of_run(self, run: Document) -> list[Form]:
 		"""Form 941 for the quarter of *run*, from the first tax that the church ever withheld on."""
-		if self.employer.us_pays_irs != EACH_MONTH:
-			return []
+		is_quarterly = self.employer.us_pays_irs == EACH_MONTH
 		first, last = get_quarter(getdate(run.payday))
 		months = _("{0} to {1}").format(formatdate(first, "MMMM"), formatdate(last, "MMMM yyyy"))
 		return [
@@ -358,7 +358,8 @@ class UnitedStates(RecordOnly):
 				note=_(
 					"The Payroll Register has the numbers. Wait until after the last payday of the quarter."
 				),
-				is_needed=bool(self.employer.us_filed_941) or self.has_withheld(until=last),
+				is_needed=is_quarterly
+				and (bool(self.employer.us_filed_941) or self.has_withheld(until=last)),
 			)
 		]
 

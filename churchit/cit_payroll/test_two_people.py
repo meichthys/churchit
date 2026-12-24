@@ -8,8 +8,11 @@ from threading import Barrier, Event
 
 import frappe
 from frappe.tests.utils import FrappeTestCase
+from frappe.utils import add_days, getdate, today
 
 from churchit.cit_payroll.doctype.cit_payroll_due_item.cit_payroll_due_item import record_as_done
+from churchit.cit_payroll.due_items import update_forms
+from churchit.cit_payroll.packs import Form
 from churchit.cit_payroll.slip_window import get_pay_slip, save_pay_slip
 from churchit.tests.payroll_helpers import (
 	INCOME_TAX,
@@ -119,6 +122,27 @@ class TestTwoPeopleAtOnce(FrappeTestCase):
 		self.assertEqual(do_at_once(take_the_payment_back, cancel_the_run), [None, None])
 		frappe.db.rollback()
 		self.assertFalse(frappe.db.exists("Cit Payroll Due Item", {"pay_run": run.name, "docstatus": 0}))
+
+	def test_a_form_that_somebody_files_at_the_same_moment_does_not_come_back(self):
+		employer = self.employer.name
+		form = Form(key="_Test Form", title="_Test Form", due_date=getdate(add_days(today(), 30)))
+		update_forms(employer, [form])
+		frappe.db.commit()
+		item = frappe.db.get_value("Cit Payroll Due Item", {"employer": employer, "form_key": form.key})
+		is_filed = Event()
+
+		def file_it():
+			record_as_done(item, today())
+			frappe.db.commit()
+			is_filed.set()
+
+		def look_at_the_forms_again():
+			is_filed.wait(30)
+			update_forms(employer, [form])
+
+		self.assertEqual(do_at_once(file_it, look_at_the_forms_again), [None, None])
+		frappe.db.rollback()
+		self.assertEqual(frappe.db.count("Cit Payroll Due Item", {"form_key": form.key}), 1)
 
 	def test_two_people_who_type_the_first_slip_of_one_worker_make_one_slip(self):
 		run, worker = self.january.name, self.worker.name

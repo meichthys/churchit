@@ -4,7 +4,7 @@
 from datetime import date
 
 import frappe
-from frappe.utils import add_days, today
+from frappe.utils import add_days, getdate, today
 
 from churchit.cit_payroll.doctype.cit_payroll_due_item.cit_payroll_due_item import (
 	record_as_done,
@@ -15,7 +15,7 @@ from churchit.cit_payroll.run_view import get_run_view
 from churchit.cit_payroll_us.due_dates import get_business_day, get_deposit_day, get_filing_day, get_quarter
 from churchit.cit_payroll_us.test_pack import HOUSING, MINISTRY_PAY, STATE_TAX, PastorTest
 from churchit.tests.helpers import RollbackEachTest
-from churchit.tests.payroll_helpers import make_run, make_worker, pay, submit_run
+from churchit.tests.payroll_helpers import make_run, make_worker, pay, submit_run, type_amounts
 
 
 class TestDueDates(RollbackEachTest):
@@ -133,6 +133,38 @@ class TestPaymentsAndForms(PastorTest):
 		self.employer.reload().update({"us_pays_irs": "Another Way"}).save()
 		items = get_run_view(pay(self.pastor, "2027-01-15"))["due_items"]
 		self.assertEqual([(item.title, item.due_date) for item in items], [("IRS", None), ("Arizona", None)])
+
+	def test_another_answer_about_the_irs_changes_what_is_still_open(self):
+		pay(self.pastor, "2027-01-15")
+		self.employer.reload().update({"us_pays_irs": "Another Way"}).save()
+		self.assertFalse(self.get_forms("Form 941"))
+		self.assertEqual([item.due_date for item in self.get_items(title="IRS")], [None])
+
+		self.employer.update({"us_pays_irs": "Each Month"}).save()
+		self.assertTrue(self.get_forms("Form 941"))
+		self.assertEqual([item.due_date for item in self.get_items(title="IRS")], [date(2027, 2, 16)])
+
+		self.employer.update({"calculation": "Record Only"}).save()
+		self.assertFalse(self.get_forms("Form 941"))
+		self.assertEqual([item.due_date for item in self.get_items(title="IRS")], [date(2027, 2, 16)])
+
+	def test_a_due_date_that_somebody_typed_stays(self):
+		pay(self.pastor, "2027-01-15")
+		[irs] = self.get_items(title="IRS")
+		set_due_date(irs.name, "2027-01-20")
+		self.employer.reload().update({"us_pays_irs": "Another Way"}).save()
+		self.assertEqual([item.due_date for item in self.get_items(title="IRS")], [date(2027, 1, 20)])
+
+	def test_a_correction_is_due_after_the_day_that_it_is_made(self):
+		"""The money for the IRS is taken today, however long ago the payday was."""
+		pay(self.pastor, "2026-01-15")
+		run = make_run(self.employer, "2026-01-15", "Correction")
+		type_amounts(run, self.pastor, ("Federal Tax Correction", "Withheld", 25, "IRS"))
+		expected = get_deposit_day(getdate())
+		[owed] = get_run_view(run)["owed"]
+		self.assertEqual(owed["due_date"], expected)
+		submit_run(run)
+		self.assertEqual([item.due_date for item in self.get_items(pay_run=run.name)], [expected])
 
 	def test_the_state_hears_of_a_new_worker(self):
 		"""Somebody who started before the church added its payroll was reported some other way."""

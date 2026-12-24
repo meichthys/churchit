@@ -162,10 +162,19 @@ class RecordOnly:
 	def get_due_items(self, run: Document, slips: list[Document]) -> list[dict]:
 		"""The payments, and the forms about this run alone, that submitting *run* adds to Payments and Forms."""
 		return [
-			{"item_type": "Payment", "title": owed_to, "amount": amount}
+			{
+				"item_type": "Payment",
+				"title": owed_to,
+				"amount": amount,
+				**self.get_payment_help(owed_to, run),
+			}
 			for owed_to, amount in get_owed(slips).items()
 			if amount
 		]
+
+	def get_payment_help(self, payee: str, run: Document) -> dict:
+		"""How to pay *payee* what *run* owes them, as `note`, and by when, as `due_date`, if the pack knows it."""
+		return {}
 
 	def get_forms_of_run(self, run: Document) -> list[Form]:
 		"""The forms that *run* and others are about. They are looked at again when a run is submitted or canceled."""

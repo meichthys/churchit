@@ -96,7 +96,14 @@ def get_new_rates() -> list[str]:
 				content = read_online(tax_rates, year)
 				if content and add_shipped_table(country, tax_rates, content):
 					added.append(content["title"])
-			except (requests.RequestException, ValueError, KeyError, TypeError) as error:
+			except (
+				requests.RequestException,
+				ValueError,
+				KeyError,
+				TypeError,
+				ArithmeticError,
+				frappe.ValidationError,
+			) as error:
 				frappe.log_error(f"Payroll: no new tax rates for {country} {year}", str(error))
 	return added
 
@@ -112,7 +119,10 @@ def read_online(tax_rates: TaxRates, year: int) -> dict | None:
 	if response.status_code == requests.codes.not_found:
 		return None
 	response.raise_for_status()
-	return response.json()
+	content = response.json()
+	if (content["from_date"], content["to_date"]) != tax_rates.get_dates(year):
+		raise ValueError(f"the file of {year} is about other days")
+	return content
 
 
 def add_shipped_table(country: str, tax_rates: TaxRates, content: dict) -> str | None:

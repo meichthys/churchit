@@ -13,10 +13,10 @@ A form about more than one run, or about a worker, belongs to no run. Its `form_
 import frappe
 from frappe.model.document import Document
 from frappe.query_builder.functions import Sum
-from frappe.utils import flt, getdate
+from frappe.utils import add_years, flt, getdate
 
 from churchit.church_scope import scoped
-from churchit.cit_payroll.packs import Form, RecordOnly, get_pack
+from churchit.cit_payroll.packs import CALCULATE, Form, RecordOnly, get_pack
 from churchit.cit_payroll.periods import OPENING
 
 DUE_ITEM = "Cit Payroll Due Item"
@@ -76,8 +76,55 @@ def update_forms(employer: str, forms: list[Form]) -> None:
 
 
 def is_filed(filters: dict, form: Form) -> bool:
+	"""True once *form* is recorded as done, even by somebody else after this request began."""
 	since = {"done_on": (">=", form.filed_since)} if form.filed_since else {}
-	return bool(frappe.db.exists(DUE_ITEM, {**filters, **since, "docstatus": 1}))
+	return bool(frappe.db.get_value(DUE_ITEM, {**filters, **since, "docstatus": 1}, for_update=True))
+
+
+def update_open_items(employer: Document, before: Document) -> None:
+	"""Bring what is still open in line with the answers of *employer*, which were those of *before* until now."""
+	if employer.calculation != CALCULATE:
+		# church-scope: the forms of one employer, which the user has just saved
+		for name in frappe.get_all(
+			DUE_ITEM,
+			filters={"employer": employer.name, "form_key": ("is", "set"), "docstatus": 0},
+			pluck="name",
+		):
+			frappe.delete_doc(DUE_ITEM, name, ignore_permissions=True, delete_permanently=True)
+		return
+
+	pack, pack_before = get_pack(employer), get_pack(before)
+	forms = {}
+	# church-scope: the runs of one employer, which the user has just saved
+	for name in frappe.get_all(
+		"Cit Pay Run",
+		filters={
+			"employer": employer.name,
+			"docstatus": 1,
+			"run_type": ("!=", OPENING),
+			"payday": (">=", add_years(getdate(), -1)),
+		},
+		pluck="name",
+	):
+		run = frappe.get_doc("Cit Pay Run", name)
+		forms.update({form.key: form for form in pack.get_forms_of_run(run)})
+		update_due_dates(run, pack, pack_before)
+	update_forms(employer.name, list(forms.values()))
+
+
+def update_due_dates(run: Document, pack: RecordOnly, pack_before: RecordOnly) -> None:
+	"""Give the open payments of *run* the dates of *pack*, where they are others than those of *pack_before*. A date
+	that somebody typed stays."""
+	# church-scope: the payments of one run, whose church the caller has checked
+	for item in frappe.get_all(
+		DUE_ITEM,
+		filters={"pay_run": run.name, "item_type": "Payment", "docstatus": 0},
+		fields=["name", "title", "due_date"],
+	):
+		due_date = pack.get_payment_help(item.title, run).get("due_date")
+		old_date = pack_before.get_payment_help(item.title, run).get("due_date")
+		if due_date != old_date and item.due_date == old_date:
+			frappe.get_doc(DUE_ITEM, item.name).update({"due_date": due_date}).save(ignore_permissions=True)
 
 
 def get_items(run: Document, pack: RecordOnly) -> list[frappe._dict]:

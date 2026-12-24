@@ -115,6 +115,10 @@ class TestTaxTables(RollbackEachTest):
 		tax_tables.add_shipped_table(COUNTRY, OneRate(), make_file())
 		with answer({getdate().year: make_file(rate=0, revision=2)}):
 			self.assertEqual(tax_tables.get_new_rates(), [])
+		with answer({getdate().year: make_file(getdate().year + 1, rate=11)}):
+			self.assertEqual(tax_tables.get_new_rates(), [], "a file with the days of another year")
+		with answer({getdate().year: make_file(rate="ten", revision=2)}):
+			self.assertEqual(tax_tables.get_new_rates(), [])
 		with patch.object(tax_tables.requests, "get", side_effect=requests.ConnectionError):
 			self.assertEqual(tax_tables.get_new_rates(), [])
 		self.assertEqual(self.get_rate(), 10)
