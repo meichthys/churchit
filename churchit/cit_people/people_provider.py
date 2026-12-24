@@ -50,7 +50,7 @@ from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import 
 	tell_card_keepers,
 )
 from churchit.cit_people.doctype.cit_person.cit_person import get_display_name
-from churchit.cit_people.privacy import empty_card, forget_deleted_cards
+from churchit.cit_people.privacy import empty_card, forget_deleted_cards, wait_for_other_removals
 
 CARD = "Cit Connection Card"
 WAITING = "waiting"
@@ -297,7 +297,7 @@ def withdraw_contact(reference: str) -> None:
 
 	A second call does nothing, and nor does one with a reference that no card has or had.
 	"""
-	wait_for_other_withdrawals()
+	wait_for_other_removals()
 	card = get_card(reference, for_update=True)
 	if is_reference(reference):
 		withdraw_deleted_cards(reference, card and card.connected_site)
@@ -315,7 +315,7 @@ def withdraw_contact(reference: str) -> None:
 def withdraw_deleted_cards(reference: str, connected_site: str | None) -> None:
 	"""The same for a card that staff deleted by hand. Frappe keeps a copy of it, and the person whom the card added
 	stays, with the Church News that it gave. The copy goes (`forget_deleted_cards`)."""
-	wait_for_other_withdrawals()
+	wait_for_other_removals()
 	for card in forget_deleted_cards(reference, connected_site):
 		withdraw_from_person(card)
 
@@ -329,12 +329,6 @@ def withdraw_from_person(card: frappe._dict) -> bool:
 	withdraw_consent(card)
 	tell_card_keepers(person.church, TAKEN_BACK_PERSON_STAYS, "Cit Person", person.name)
 	return True
-
-
-def wait_for_other_withdrawals() -> None:
-	"""One withdrawal at a time. Each deletes the notices about its card and so locks the place where another one
-	leaves its own: two at once would end in a deadlock."""
-	frappe.db.get_value("DocType", CARD, "name", for_update=True)
 
 
 def withdraw_consent(card: frappe._dict) -> None:

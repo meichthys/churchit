@@ -35,7 +35,8 @@ from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import 
 )
 from churchit.cit_people.followup import CLOSED, OPEN, add_card
 from churchit.cit_people.people_provider import TAKEN_BACK, TAKEN_BACK_PERSON_STAYS
-from churchit.cit_people.privacy import anonymize
+from churchit.cit_people.person_data_map import linked_records
+from churchit.cit_people.privacy import ANONYMIZED, anonymize
 from churchit.tests.helpers import (
 	RollbackEachTest,
 	ensure,
@@ -609,15 +610,37 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		self.withdraw(card.reference.upper())
 		self.assertEqual(len(self.get_deleted_cards()), len(copies) - 1)
 
-	def test_two_withdrawals_at_once_wait_for_each_other(self):
-		"""Each locks a row that they share, before anything else, so none holds what the other needs."""
-		card = self.receive()
-
+	def get_locks(self, run) -> list[tuple]:
+		"""(doctype, filters) of each row that *run* locks, in order."""
 		with patch.object(frappe.db, "get_values", wraps=frappe.db.get_values) as get_values:
-			self.withdraw(card.reference)
+			run()
+		return [read.args[:2] for read in get_values.mock_calls if read.kwargs.get("for_update")]
 
-		locked = [read.args[:2] for read in get_values.mock_calls if read.kwargs.get("for_update")]
-		self.assertEqual(locked[:2], [("DocType", CARD), (CARD, {"reference": card.reference})])
+	def test_withdrawals_and_removals_at_once_wait_for_each_other(self):
+		"""Each locks a row that they share, before anything else, so none holds what the other needs."""
+		card = self.process(self.receive(last_name="At Once"))
+
+		withdrawal = self.get_locks(lambda: self.withdraw(card.reference))
+		removal = self.get_locks(lambda: anonymize(card.person))
+
+		self.assertEqual(withdrawal[:2], [("DocType", CARD), (CARD, {"reference": card.reference})])
+		self.assertEqual(removal[0], ("DocType", CARD))
+
+	def test_a_removal_takes_the_name_off_the_consent_of_a_withdrawal_that_it_waited_for(self):
+		"""Its transaction is older than that consent, so the reads of the removal do not show it."""
+		email = "_test_provider_removed@example.com"
+		card = self.process(self.receive(last_name="Removed", email=email, church_news=True))
+		self.withdraw(card.reference)
+		consent = "Cit Communication Consent"
+
+		def get_older_records(person: str) -> list:
+			return [record for record in linked_records(person) if record.doctype != consent]
+
+		with patch("churchit.cit_people.privacy.linked_records", get_older_records):
+			anonymize(card.person)
+
+		names = frappe.get_all(consent, filters={"person": card.person}, pluck="person_name")
+		self.assertEqual(names, [ANONYMIZED] * 2)
 
 	def test_a_withdrawal_that_waited_for_the_cards_job_fails_and_changes_nothing(self):
 		"""Its transaction is older than what the job made, so it would leave the follow-up as it is."""

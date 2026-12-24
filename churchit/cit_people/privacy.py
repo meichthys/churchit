@@ -211,6 +211,7 @@ def anonymize(person: str, emails: Iterable[str] = ()) -> None:
 
 	*emails* adds addresses of the person's that their record may no longer show, such as a deletion request's.
 	"""
+	wait_for_other_removals()
 	doc = frappe.get_doc("Cit Person", person)
 	names, own_emails = get_identity(doc)
 	emails = own_emails | {email.lower() for email in emails}
@@ -237,10 +238,20 @@ def anonymize(person: str, emails: Iterable[str] = ()) -> None:
 	forget_sign_up_details(person, emails)
 	records = linked_records(person)
 	remove_copies(records, histories, names, emails)
+	# `linked_records` does not show the consent of a withdrawal that ended after this transaction began.
+	frappe.db.set_value(
+		"Cit Communication Consent", {"person": person}, "person_name", ANONYMIZED, update_modified=False
+	)
 	for record in records:
 		if get_answer_tables(record.doctype):
 			clear_answers(frappe.get_doc(record.doctype, record.name))
 	doc.add_comment("Info", _("Personal data removed."))
+
+
+def wait_for_other_removals() -> None:
+	"""One removal of a person's data, or withdrawal of a contact, at a time. Each deletes the notices about its
+	cards and so locks the place where another one leaves its own: two at once would end in a deadlock."""
+	frappe.db.get_value("DocType", CONNECTION_CARD, "name", for_update=True)
 
 
 def disable_login(user: str | None) -> None:
