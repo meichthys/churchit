@@ -8,13 +8,16 @@ the slip. Saving a slip also saves the run, so a run that somebody else still ha
 without the change.
 """
 
+from dataclasses import asdict
+
 import frappe
 from frappe import _
 from frappe.model.document import Document
 from frappe.utils import cint, flt, getdate
 
 from churchit.cit_payroll.doctype.cit_pay_run.cit_pay_run import refuse_old_reads, save_from_run
-from churchit.cit_payroll.lines import COST_KINDS, KINDS, clean_text
+from churchit.cit_payroll.lines import COST_KINDS, KINDS, WITHHELD, clean_text
+from churchit.cit_payroll.packs import RecordOnly
 from churchit.cit_payroll.periods import REGULAR
 from churchit.cit_payroll.regular_pay import (
 	get_key,
@@ -27,8 +30,8 @@ from churchit.cit_payroll.roster import Roster
 from churchit.cit_payroll.run_view import EVERY_PAYDAY, SUMS, get_lines_from
 from churchit.cit_payroll.turns import get_suggested_payday
 
-# The window has no column for the expense type. It gives it back as it got it.
-WINDOW_LINE_FIELDS = ("item", "amount", "kind", "owed_to", "expense_type")
+# The window that types every line has no column for the last three. It gives them back.
+WINDOW_LINE_FIELDS = ("item", "amount", "kind", "owed_to", "approved_on", "note", "expense_type")
 
 
 @frappe.whitelist(methods=["GET"])
@@ -82,6 +85,13 @@ def get_pay_slip(pay_run: str, worker: str) -> dict:
 		"use_every_payday": get_lines_from(filled) == EVERY_PAYDAY,
 		"can_keep_lines": run.run_type == REGULAR,
 		"can_edit": can_edit,
+		"items": roster.pack.get_items(worker_doc),
+		"kind_of_worker": roster.pack.get_kind_of_worker(slip, worker_doc),
+		**(
+			get_calculated_part(roster.pack, slip, worker_doc)
+			if roster.pack.is_calculated(slip, worker_doc)
+			else {}
+		),
 	}
 
 
@@ -98,15 +108,16 @@ def save_pay_slip(pay_run: str, worker: str, values: str | dict) -> None:
 	roster = Roster(run)
 	slip = roster.get_slip(worker_doc)
 	refuse_an_old_window(slip, worker_doc, values.version)
+	if roster.pack.is_calculated(slip, worker_doc):
+		take_calculated_values(roster, slip, worker_doc, values)
+		save_from_run(slip)
+		run.save()
+		return
 
 	# The window's lines are those of the days that it opened with.
 	lines = [] if cint(values.no_regular_pay) else clean_lines(values.lines or [], slip, worker_doc)
 	is_unchanged = is_regular_pay(worker_doc, lines, getdate(slip.period_to))
-	days = getdate(values.period_from), getdate(values.period_to)
-	slip.update({"period_from": values.period_from, "period_to": values.period_to})
-	slip.is_period_typed = int(days != roster.get_usual_days(worker_doc))
-	slip.is_added = int(bool(slip.is_added) or not roster.is_expected(worker_doc))
-	slip.no_regular_pay = cint(values.no_regular_pay)
+	take_days(roster, slip, worker_doc, values)
 
 	if lines and cint(values.use_every_payday) and run.run_type == REGULAR:
 		if is_unchanged:
@@ -118,6 +129,21 @@ def save_pay_slip(pay_run: str, worker: str, values: str | dict) -> None:
 	slip.set("lines", lines)
 	save_from_run(slip)
 	run.save()
+
+
+@frappe.whitelist(methods=["GET"])
+def preview_pay_slip(pay_run: str, worker: str, values: str | dict) -> dict:
+	"""What a calculated pay slip would be with the *values* that somebody is typing. Reads only."""
+	run = frappe.get_doc("Cit Pay Run", pay_run)
+	run.check_permission("write")
+	worker_doc = get_worker(run, worker)
+	roster = Roster(run)
+	slip = roster.get_slip(worker_doc)
+	if run.docstatus or not roster.pack.is_calculated(slip, worker_doc):
+		frappe.throw(_("The amounts of this pay run are final."))
+	take_calculated_values(roster, slip, worker_doc, frappe._dict(frappe.parse_json(values)))
+	roster.fill_slip(slip, worker_doc)
+	return get_calculated_part(roster.pack, slip, worker_doc)
 
 
 @frappe.whitelist(methods=["POST"])
@@ -153,6 +179,54 @@ def set_check_numbers(pay_run: str, numbers: str | dict) -> None:
 		if (slip.check_number or "") != clean_text(number):
 			slip.check_number = clean_text(number)
 			save_from_run(slip)
+
+
+def take_days(roster: Roster, slip: Document, worker: Document, values: frappe._dict) -> None:
+	"""Give the draft *slip* the days of the window, and note what somebody decided there."""
+	days = getdate(values.period_from), getdate(values.period_to)
+	slip.period_from, slip.period_to = days
+	slip.is_period_typed = int(days != roster.get_usual_days(worker))
+	slip.is_added = int(bool(slip.is_added) or not roster.is_expected(worker))
+	slip.no_regular_pay = cint(values.no_regular_pay)
+
+
+def take_calculated_values(roster: Roster, slip: Document, worker: Document, values: frappe._dict) -> None:
+	"""Give *slip* what somebody typed in the window of a calculated one: the days, the `one_time` lines and the
+	`asked` amounts, {item: {`amount`, `is_none`}}. The pack works out the rest from them."""
+	take_days(roster, slip, worker, values)
+	items = roster.pack.get_items(worker)
+	rows = [{**row, "kind": items.get(row.get("item"), ("",))[0]} for row in values.one_time or []]
+	lines = clean_lines(rows, slip, worker)
+	answers = values.asked or {}
+	for asked in roster.pack.get_asked_amounts(slip, worker):
+		answer = answers.get(asked.item) or {}
+		if cint(answer.get("is_none")) or flt(answer.get("amount")):
+			amount = 0 if cint(answer.get("is_none")) else flt(answer["amount"])
+			line = {"item": asked.item, "kind": WITHHELD, "amount": amount, "owed_to": asked.owed_to}
+			lines.append({**line, "is_typed": 1})
+	slip.set("lines", lines)
+
+
+def get_calculated_part(pack: RecordOnly, slip: Document, worker: Document) -> dict:
+	"""What the window of a calculated *slip* shows: what somebody typed, and what the pack made of it."""
+	asked = {row.item: row for row in pack.get_asked_amounts(slip, worker)}
+	typed = [line for line in slip.lines if line.is_typed]
+	answers = {line.item: line.amount for line in typed if line.item in asked}
+	return {
+		"is_calculated": True,
+		"one_time": [
+			{field: line.get(field) for field in WINDOW_LINE_FIELDS}
+			for line in typed
+			if line.item not in asked
+		],
+		"asked": [
+			{**asdict(row), "amount": answers.get(item) or None, "is_none": int(answers.get(item) == 0)}
+			for item, row in asked.items()
+		],
+		"lines": [{field: line.get(field) for field in WINDOW_LINE_FIELDS} for line in slip.lines],
+		"take_home_pay": slip.take_home_pay,
+		"reasons": pack.get_reasons(slip, worker) if slip.lines else [],
+	}
 
 
 def get_draft(pay_run: str) -> Document:
@@ -203,6 +277,8 @@ def clean_lines(rows: list[dict], slip: Document, worker: Document) -> list[dict
 			kind=row.get("kind"),
 			amount=flt(row.get("amount")),
 			owed_to=clean_text(row.get("owed_to")),
+			approved_on=getdate(row["approved_on"]) if row.get("approved_on") else None,
+			note=clean_text(row.get("note")),
 			is_typed=1,
 		)
 		if not line.item or line.kind not in KINDS or not line.amount:

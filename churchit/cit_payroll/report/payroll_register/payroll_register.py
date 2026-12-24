@@ -33,7 +33,8 @@ def execute(filters=None):
 	for slip in slips:
 		add_slip(rows, slip, get_period(slip, filters), lines.get(slip.name, []))
 	data = get_sorted_rows(rows)
-	columns = [*get_columns(filters, items), *get_church_columns(filters)]
+	has_taxable_pay = any(slip.taxable_pay for slip in slips)
+	columns = [*get_columns(filters, items, has_taxable_pay), *get_church_columns(filters)]
 	set_report_link_titles(columns, data)
 	return columns, data
 
@@ -63,6 +64,7 @@ def get_slips(filters) -> list[frappe._dict]:
 			Slip.church,
 			Slip.payday,
 			Slip.check_number,
+			Slip.taxable_pay,
 			*(Slip[field] for field in SUMS),
 		)
 		.where((Slip.docstatus == 1) & (Slip.no_regular_pay == 0))
@@ -140,7 +142,7 @@ def add_slip(rows: dict, slip, period: tuple[date, str], lines: list) -> None:
 		{"period": label, "worker": slip.worker, "worker_name": slip.worker_name, "church": slip.church},
 	)
 	row["check_number"] = ", ".join(filter(None, [row.get("check_number"), slip.check_number]))
-	for field in SUMS:
+	for field in (*SUMS, "taxable_pay"):
 		row[field] = flt(row.get(field)) + flt(slip.get(field))
 	row["cost"] = row["gross_pay"] + row["church_share"]
 	for line in lines:
@@ -158,8 +160,8 @@ def get_item_fieldname(key: tuple[str, str]) -> str:
 	return ": ".join(key)
 
 
-def get_columns(filters, items: dict) -> list[dict]:
-	"""The worker, the period, the sums, then one column for each item."""
+def get_columns(filters, items: dict, has_taxable_pay: bool) -> list[dict]:
+	"""The worker, the period, the sums, then one column for each item. Taxable Pay only when Churchit knows it."""
 	show = filters.get("show") or PAYDAY
 	columns = [
 		# The name as text, because a download holds the ID of a link. The report's script links it to the worker.
@@ -174,6 +176,7 @@ def get_columns(filters, items: dict) -> list[dict]:
 	]
 	for field, label in (
 		("gross_pay", _("Pay")),
+		*([("taxable_pay", _("Taxable Pay"))] if has_taxable_pay else []),
 		("withheld", _("Withheld")),
 		("take_home_pay", _("Take-Home Pay")),
 		("church_share", _("Church's Share")),

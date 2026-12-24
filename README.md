@@ -188,6 +188,7 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 
 ### Church Payroll
 - Pay runs for pastors and staff in any country: type the amounts from a payroll company or an accountant, and Churchit adds them up and prints the pay slips
+- For a pastor in the United States, Churchit works out the federal income tax with the housing allowance, and lists what to pay the IRS and to file, with due dates and reminders
 - One submit takes the whole cost out of the funds, with no names in the expenses, and lists what the church still has to send to a tax office or a pension fund
 - Pay that stays the same comes back on every payday, and a raise can be typed ahead
 - Opening runs for a start in the middle of a year, Correction runs for an earlier period, and a Payroll Register for each payday, month, quarter or year that downloads as a spreadsheet

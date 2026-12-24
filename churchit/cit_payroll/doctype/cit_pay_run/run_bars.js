@@ -63,7 +63,7 @@ function get_draft_bars(frm, view) {
 function get_main_bar(view, stops) {
 	if (stops.length) {
 		const title = __("Before you continue:");
-		const lines = stops.map((stop) => `<div>${name_problem(stop)}</div>`);
+		const lines = stops.map(get_problem_line);
 		return ["orange", `<b>${title}</b>${lines.join("")}`];
 	}
 	if (!view.can_submit)
@@ -95,18 +95,31 @@ function get_effect(view) {
 }
 
 function get_note_bar(note) {
-	const button = note.can_mark_as_checked
-		? churchit.payroll.action_button(
-				"mark_as_checked",
-				note.worker,
-				__("Mark as Checked"),
-				__("Mark as Checked for {0}", [note.worker_name]),
-			)
-		: "";
-	return [
-		"white",
-		`<div class="payroll-note"><span>${name_problem(note)}</span>${button}</div>`,
-	];
+	return ["white", get_problem_line(note)];
+}
+
+// A problem with the button that settles it, when there is one.
+function get_problem_line(problem) {
+	return `<div class="payroll-note"><span>${name_problem(problem)}</span>${get_problem_button(problem)}</div>`;
+}
+
+function get_problem_button(problem) {
+	const { action_button } = churchit.payroll;
+	if (problem.can_mark_as_checked)
+		return action_button(
+			"mark_as_checked",
+			problem.worker,
+			__("Mark as Checked"),
+			__("Mark as Checked for {0}", [problem.worker_name]),
+		);
+	if (
+		problem.needs_tax_table &&
+		frappe.user.has_role("Church Payroll Editor")
+	)
+		return action_button("make_tax_table", "", __("Make a Tax Table"));
+	if (problem.route)
+		return action_button("open_page", problem.route, problem.button);
+	return "";
 }
 
 function name_problem(problem) {

@@ -38,6 +38,7 @@ DOCTYPES = frozenset(
 		"Cit Payroll Employer",
 		"Cit Payroll Worker",
 		"Cit Regular Pay",
+		"Cit US Tax Answers",
 	}
 )
 # What Frappe keeps beside a record, and its field with the doctype of that record. A Comment and a File open only

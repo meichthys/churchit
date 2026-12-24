@@ -22,6 +22,9 @@ churchit.payroll.format_day = (date, more = {}) => {
 	return /M\d/.test(text) ? frappe.datetime.str_to_user(date) : text;
 };
 
+churchit.payroll.format_long_day = (date) =>
+	churchit.payroll.format_day(date, { weekday: "long" });
+
 churchit.payroll.format_long_date = (date) =>
 	churchit.payroll.format_day(date, { weekday: "long", year: "numeric" });
 
@@ -80,7 +83,76 @@ churchit.payroll.make_table = ({ head, rows, total, amounts, css = "" }) => {
 	</table></div>`;
 };
 
-churchit.payroll.get_workers_table = (view) => {
+churchit.payroll.get_workers_table = (view) =>
+	view.withheld_columns.length
+		? get_calculated_workers(view)
+		: get_typed_workers(view);
+
+function get_worker_cell(row) {
+	const period = churchit.payroll.format_period(
+		row.period_from,
+		row.period_to,
+	);
+	const kind = row.kind_of_worker
+		? `${frappe.utils.escape_html(row.kind_of_worker)}, `
+		: "";
+	return (
+		churchit.payroll.link_button("open_slip", row.worker, row.worker_name) +
+		`<small>${kind}${period}</small>`
+	);
+}
+
+function get_check_note(row) {
+	const text = row.check_number
+		? __("check {0}", [frappe.utils.escape_html(row.check_number)])
+		: "";
+	return `<small>${text}</small>`;
+}
+
+// For an employer whose tax Churchit works out: what is withheld, in the columns that the country's rules name.
+function get_calculated_workers(view) {
+	const { amount_or_none, has_lines } = churchit.payroll;
+	const make_row = (row) => {
+		if (!has_lines(row)) {
+			const text =
+				row.lines_from === "skipped"
+					? __("No regular pay")
+					: __("Not typed yet");
+			return [
+				get_worker_cell(row),
+				text,
+				...row.withheld_parts.map(() => ""),
+				"",
+			];
+		}
+		return [
+			get_worker_cell(row),
+			amount_or_none(row.gross_pay),
+			...row.withheld_parts.map(amount_or_none),
+			amount_or_none(row.take_home_pay) + get_check_note(row),
+		];
+	};
+	const columns = [
+		__("Pay"),
+		...view.withheld_columns,
+		__("Other Withheld"),
+		__("Take-Home Pay"),
+	];
+	const totals = [
+		view.totals.gross_pay,
+		...view.withheld_totals,
+		view.totals.take_home_pay,
+	];
+	return churchit.payroll.make_table({
+		head: [__("Worker"), ...columns],
+		rows: view.workers.map(make_row),
+		total: [__("Total"), ...totals.map(amount_or_none)],
+		amounts: columns.map((_label, index) => index + 1),
+		css: "payroll-workers",
+	});
+}
+
+function get_typed_workers(view) {
 	const { amount_or_none, has_lines } = churchit.payroll;
 	const sources = {
 		every_payday: __("Every payday"),
@@ -90,22 +162,11 @@ churchit.payroll.get_workers_table = (view) => {
 	};
 	const make_row = (row) => {
 		const amount = (value) => (has_lines(row) ? amount_or_none(value) : "");
-		const period = churchit.payroll.format_period(
-			row.period_from,
-			row.period_to,
-		);
-		const check = row.check_number
-			? __("check {0}", [frappe.utils.escape_html(row.check_number)])
-			: "";
 		return [
-			churchit.payroll.link_button(
-				"open_slip",
-				row.worker,
-				row.worker_name,
-			) + `<small>${period}</small>`,
+			get_worker_cell(row),
 			amount(row.gross_pay),
 			amount(row.withheld),
-			`${amount(row.take_home_pay)}<small>${check}</small>`,
+			amount(row.take_home_pay) + get_check_note(row),
 			amount(row.church_share),
 			sources[row.lines_from],
 		];
@@ -131,7 +192,7 @@ churchit.payroll.get_workers_table = (view) => {
 		amounts: [1, 2, 3, 4],
 		css: "payroll-workers",
 	});
-};
+}
 
 churchit.payroll.get_funds_table = (view) =>
 	churchit.payroll.make_table({
@@ -145,15 +206,29 @@ churchit.payroll.get_funds_table = (view) =>
 		amounts: [2],
 	});
 
-churchit.payroll.get_owed_table = (view) =>
-	churchit.payroll.make_table({
-		head: [__("Owed To"), __("Amount")],
+churchit.payroll.get_owed_table = (view) => {
+	const { make_table, money, format_long_day } = churchit.payroll;
+	const escape = frappe.utils.escape_html;
+	if (!view.withheld_columns.length)
+		return make_table({
+			head: [__("Owed To"), __("Amount")],
+			rows: view.owed.map((row) => [
+				escape(row.owed_to),
+				money(row.amount),
+			]),
+			amounts: [1],
+		});
+	return make_table({
+		head: [__("Owed To"), __("This Run"), __("Total Due"), __("Due Date")],
 		rows: view.owed.map((row) => [
-			frappe.utils.escape_html(row.owed_to),
-			churchit.payroll.money(row.amount),
+			escape(row.owed_to),
+			money(row.amount),
+			money(row.total_due),
+			row.due_date ? format_long_day(row.due_date) : __("No date yet"),
 		]),
-		amounts: [1],
+		amounts: [1, 2],
 	});
+};
 
 // What is left to do for a submitted run. *may* says which buttons its reader gets.
 churchit.payroll.get_todo_table = (frm, view, may) => {
@@ -210,12 +285,16 @@ function get_due_item_row(item, may) {
 	const title = frappe.utils.escape_html(
 		churchit.payroll.get_item_title(item),
 	);
-	const note = __("From this pay run.");
 	const is_form = item.item_type === "Form";
-	const can_record = item.docstatus === 0 && may.record;
+	// A form about more than one run is filed later, from the Payments and Forms list.
+	const can_record = item.docstatus === 0 && may.record && !item.form_key;
 	return [
-		`${title}<small>${note}</small>`,
-		is_form ? "" : churchit.payroll.money(Math.abs(item.amount)),
+		`${title}<small>${get_item_note(item)}</small>`,
+		is_form
+			? ""
+			: churchit.payroll.money(
+					Math.abs(churchit.payroll.get_total(item)),
+				),
 		get_due_cell(item, can_record),
 		can_record
 			? churchit.payroll.action_button(
@@ -228,6 +307,15 @@ function get_due_item_row(item, may) {
 				)
 			: "",
 	];
+}
+
+function get_item_note(item) {
+	const note = item.note
+		? frappe.utils.escape_html(item.note)
+		: __("From this pay run.");
+	if (!item.together?.length) return note;
+	const paydays = churchit.payroll.format_paydays(item.together);
+	return `${note} ${__("Includes {0}.", [paydays])}`;
 }
 
 // When an item is due, or when it was done.
@@ -251,7 +339,7 @@ function get_due_cell(item, can_record) {
 
 // A phone shows no column heads, so there the date says what it is.
 function get_due_text(date) {
-	const day = churchit.payroll.format_day(date, { weekday: "long" });
+	const day = churchit.payroll.format_long_day(date);
 	const labeled_day = __("Due {0}", [day]);
 	return `<span class="payroll-phone">${labeled_day}</span><span class="payroll-wide">${day}</span>`;
 }

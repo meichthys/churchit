@@ -306,6 +306,7 @@ COLLAPSIBLE_EXCEPTIONS = {}
 # Doctype.fieldname: collapsed sections of routine system values, which stay closed. Each has a
 # one-line description of what it holds.
 ROUTINE_COLLAPSED = {
+	"Cit Tax Table.section_break_2": "The rates as the calculation reads them, which nobody types",
 	"Cit Bible Memory Item.internal_section": "Mistake counts per word that the Bible Memory page keeps",
 	"Cit Bulletin.section_break_sections": "Print toggles that Bulletin Settings defaults, set once",
 	"Cit AI Settings.warning_app_section": "A warning to read before AI is turned on; it holds no data",

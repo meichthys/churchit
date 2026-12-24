@@ -1,0 +1,45 @@
+{
+ "actions": [],
+ "creation": "2026-12-24 07:32:04.000000",
+ "description": "How Churchit gets the yearly tax rates. Every church on the site shares these settings.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-church-payroll",
+ "engine": "InnoDB",
+ "field_order": [
+  "get_new_rates"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "description": "Churchit looks online each day for new tax rates, while an employer uses them. It sends nothing about your church.",
+   "fieldname": "get_new_rates",
+   "fieldtype": "Check",
+   "label": "Get New Rates",
+   "show_description_on_click": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-24 08:02:40.000000",
+ "modified_by": "Administrator",
+ "module": "Cit Payroll",
+ "name": "Cit Payroll Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "read": 1,
+   "role": "Church Payroll"
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Church Payroll Editor",
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

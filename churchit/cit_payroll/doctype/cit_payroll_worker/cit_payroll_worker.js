@@ -13,6 +13,10 @@ frappe.ui.form.on("Cit Payroll Worker", {
 		limit_expense_types(frm);
 	},
 
+	employer(frm) {
+		offer_pay_items(frm);
+	},
+
 	refresh(frm) {
 		if (frm.is_new() && frappe.model.can_read("Cit Person")) {
 			frm.add_custom_button(__("Copy from a Person"), () =>
@@ -20,8 +24,37 @@ frappe.ui.form.on("Cit Payroll Worker", {
 			);
 		}
 		gray_other_rows(frm);
+		offer_pay_items(frm);
 	},
 });
+
+frappe.ui.form.on("Cit Regular Pay", {
+	// An item of the list says what kind of line it is. One with two kinds starts as the worker's part.
+	item(frm, doctype, name) {
+		const kinds = frm.pay_items?.[locals[doctype][name].item];
+		if (kinds) frappe.model.set_value(doctype, name, "kind", kinds[0]);
+	},
+});
+
+// Where Churchit works out the tax, a pay item comes from the list of the employer's country.
+async function offer_pay_items(frm) {
+	if (!frm.doc.employer) return;
+	frm.pay_items = await frappe.xcall(
+		"churchit.cit_payroll.doctype.cit_payroll_worker.cit_payroll_worker.get_pay_items",
+		{
+			employer: frm.doc.employer,
+			worker: frm.is_new() ? null : frm.doc.name,
+		},
+		"GET",
+	);
+	const names = Object.keys(frm.pay_items);
+	const { grid } = frm.fields_dict.regular_pay;
+	grid.update_docfield_property("item", "options", names);
+	grid.update_docfield_property("approved_on", "in_list_view", names.length);
+	grid.update_docfield_property("approved_on", "hidden", !names.length);
+	grid.reset_grid();
+	gray_other_rows(frm);
+}
 
 function fill_only_employer(frm) {
 	frappe.db

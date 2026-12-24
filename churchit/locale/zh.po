@@ -558,6 +558,10 @@ msgstr "- <b>紧急联系人姓名</b>和<b>紧急联系人电话</b>用于在Ch
 msgid "- <b>End Date</b> (in the Listing and Expiry section): the last date and time the request stays on the prayer lists. Leave it blank to keep the request until its status changes."
 msgstr "- <b>结束日期</b>（在“列入与到期”栏目中）：代祷事项留在代祷清单上的最后日期和时间。留空则代祷事项会一直保留，直到其状态改变。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Federal Income Tax</b> goes on line 3."
+msgstr "- <b>联邦所得税</b>填在第3行。"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Finances manual</b>: Suggest Type."
 msgstr "- <b>财务手册</b>：用AI建议类型。"
@@ -685,6 +689,10 @@ msgstr "- <b>不在通讯录和周报中显示</b>会把此人排除在印刷版
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Hide me from the member directory</b> leaves them out of the member directory, the printed Church Directory and the bulletin's birthdays and anniversaries."
 msgstr "- <b>在会友通讯录中隐藏我</b>会把他们排除在会友通讯录、印刷版教会通讯录以及周报的生日和结婚纪念日之外。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Housing.</b> The church has to approve the housing allowance before the payday. An allowance that's approved later is taxed like other pay, and the pay run says so. The pastor reports the part that they didn't spend on their home."
+msgstr "- <b>住房。</b>住房津贴须由教会在发薪日之前批准。较晚批准的津贴要像其他薪酬一样征税，发薪批次会注明。津贴中没有花在住家上的部分，由牧师自行申报。"
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>I prayed</b>: a member taps it after praying for a request. The button then shows <b>You prayed</b> for the rest of the day. On the request's own page, the member can add a short note with the prayer."
@@ -975,6 +983,10 @@ msgstr "- <b>页码</b>：除封面外，每一页都编上页码。"
 msgid "- <b>Page parents</b> (the bell): sends a short message to each Adult of the child's household. Adults who said yes to texts for Child Safety get a text, and the others get an email. An Adult named in a Pickup Restriction for the child gets nothing. The station then shows the names of the parents it reached. If it shows <b>No parent reached</b>, send a runner to find them. You can page a child's parents once every 2 minutes."
 msgstr "- <b>呼叫父母</b>（铃铛）：给孩子家庭中的每位成人发送一条简短信息。同意接收“儿童安全”短信的成人会收到短信，其他人收到邮件。接送限制中针对该孩子列出的成人不会收到任何信息。签到站会显示已联系到的父母姓名。如果显示<b>未联系到父母</b>，请派人去找他们。同一个孩子的父母每2分钟只能呼叫一次。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Parsonage.</b> If the pastor lives in the church's house, add a row <b>Parsonage Value</b> with what the rent would be. It's printed on the pay slip and changes no amount."
+msgstr "- <b>牧师住宅。</b>如果牧师住在教会的房子里，请添加一行<b>Parsonage Value</b>，填写这房子应有的租金。它会打印在工资单上，但不改变任何金额。"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Payment</b>: the Email Template <b>Sign-Up Payment Due</b> holds the text of the email with the Pay now link."
 msgstr "- <b>付款</b>：电子邮件模板<b>Sign-Up Payment Due</b>保存带有“立即付款”链接的邮件内容。"
@@ -1095,6 +1107,10 @@ msgstr "- <b>QZ Tray</b>：静默打印到签到站电脑可以识别的任何�
 msgid "- <b>Question</b>: the question as people read it, such as T-shirt size."
 msgstr "- <b>问题</b>：大家看到的问题内容，例如T恤尺码。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Rare cases.</b> Tick <b>Religious Order, Form 4029, Visa or Overseas Work</b> if it fits. You then type this worker's tax yourself."
+msgstr "- <b>少见情况。</b>如果适用，请勾选<b>宗教修会、Form 4029、签证或海外工作</b>。这样，这位同工的税由您自己填写。"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Raven AI</b>: keep it off (see <a href=\"/desk/manual%3A-communications\">Staff Chat</a> in the Communications manual)."
 msgstr "- <b>Raven AI</b>：保持关闭（见通讯手册中的<a href=\"/desk/manual%3A-communications\">同工聊天</a>）。"
@@ -1130,6 +1146,10 @@ msgstr "- <b>需要审批</b>：会友点击<b>加入</b>会发送一份小组�
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- <b>Requires Approval</b>: tick this when someone must approve each booking. Without it, every booking is approved at once."
 msgstr "- <b>需要审批</b>：如果每个预订都必须有人批准，请勾选此项。不勾选时，每个预订都会立即获得批准。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Retirement.</b> What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in <b>Owed To</b>."
+msgstr "- <b>退休储蓄。</b>牧师存入403(b)计划的钱，是固定薪酬中的一行，并在<b>应付给</b>中写上该计划。"
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Role</b>: what a login may see and do, such as Church Staff or Church Finance. A <b>Role Profile</b> is a set of roles for one job (see <a href=\"/desk/manual%3A-people\">Logins</a> in the People manual)."
@@ -1227,6 +1247,10 @@ msgstr "- <b>智能名单</b>：已保存的人员名单或已保存的出席人
 msgid "- <b>Snooze</b>: hide a card until a date, 7 days at first. It comes back by itself."
 msgstr "- <b>暂缓</b>：把卡片隐藏到某个日期，默认7天。到时它会自动重新出现。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Social Security.</b> A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it."
+msgstr "- <b>社安税。</b>教会不向传道人收取社安税或Medicare税。除非有已获批准的Form 4361，牧师要随自己的报税表缴纳。很多牧师会要求额外代扣来应付这笔税。"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state the country doesn't have. For addresses in other countries, you can type any text."
 msgstr "- 美国、加拿大或澳大利亚地址上的<b>州/省</b>：从列表中选择，或输入其代码。Churchit 会保存全名，因此 IL 会变成 Illinois，并拒绝该国没有的州。其他国家的地址可以填写任何文字。"
@@ -1282,6 +1306,10 @@ msgstr "- <b>记录出席</b>：勾选每位到场的人，然后点击<b>保存
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Tax ID Ending</b> holds the last four digits only. Keep the full number on the signed paper."
 msgstr "- <b>税号末四位</b>只保存最后四位数字。完整号码请保存在签过名的纸质文件上。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Taxable Pay</b> goes on line 2 of the form. It leaves out the approved housing and what is withheld before tax."
+msgstr "- <b>应税薪酬</b>填在表格第2行。它不包括已批准的住房津贴和税前代扣的部分。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Team Notes</b> are only for the people who serve. They see them on the <b>Serving</b> page of the member portal, and the bulletin never prints them."
@@ -1537,6 +1565,10 @@ msgid "- A child with an active Pickup Restriction gets no login either way. Som
 msgstr "- 有活跃接送限制的孩子不会通过这两种方式中的任何一种得到登录帐号。使用孩子的邮箱登录的人会得到自己的来访者记录，在限制结束之前，您不能把设有<b>门户用户</b>的来访者与该孩子合并。"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A church that pays only pastors, withholds nothing and never filed Form 941 doesn't have to file it."
+msgstr "- 如果教会只给牧师发薪、从不代扣任何款项，也从未申报过Form 941，就不必申报。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- A comment on a pay record can @mention only people who can open that record."
 msgstr "- 薪资记录上的评论只能@提及能打开该记录的人。"
 
@@ -1575,6 +1607,10 @@ msgstr "- 事工团队岗位或小组可以要求某些审查类型，并阻止�
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- A non-cash gift shows its description instead of an amount, and the total only counts money."
 msgstr "- 非现金奉献款显示其描述，而不显示金额；总计只计算钱款。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A pastor who also does ordinary work for the church, for less than half of their time, is treated as a minister for all of it."
+msgstr "- 牧师如果也为教会做普通工作，且这类工作不到其工作时间的一半，那么全部工作都按传道人对待。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
@@ -1688,6 +1724,10 @@ msgstr "- 在某个孩子的活跃接送限制中被指名的成人，不能编�
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- 自行注册的应用会把这三个角色作为它的“允许的角色”。您在OAuth客户端中手动添加的应用会保留您给它的角色。较旧的应用可能允许所有工作台用户登录：AI访问面板会列出它们。如果其中有AI应用，请把它的“允许的角色”设为教会管理员、系统管理员和教会AI用户。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- An approved Form 4361 changes nothing on the church's side, only on the pastor's own tax return."
+msgstr "- 已获批准的Form 4361对教会方面没有任何影响，只影响牧师自己的报税表。"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- An email or phone number can be on only one person, so the same person isn't entered twice. Churchit matches phone numbers however they are written: (202) 555-0147 and 202.555.0147 are the same."
 msgstr "- 一个邮箱或电话号码只能属于一个人，这样同一个人不会被录入两次。无论电话号码怎样书写，Churchit都能匹配：(202) 555-0147和202.555.0147是同一个号码。"
@@ -1779,6 +1819,10 @@ msgstr "- 保存模板片刻后，Churchit会创建最初的几次聚会。之�
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
 msgstr "- Churchit 会拒绝 @提及无法打开该个案的用户的评论。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Churchit reminds Church Payroll Editors by email and by the bell, five days before the due date. If the date passes and nothing is recorded, it also tells Church Finance and Church Managers. The reminders hold no names and no amounts."
+msgstr "- Churchit会在到期日前五天通过邮件和铃铛提醒教会薪资编辑。如果日期过了仍没有任何记录，也会通知教会财务和教会管理员。提醒中不含姓名和金额。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -1980,6 +2024,10 @@ msgstr "- 如果某人选择分享邮箱、电话或地址，但本人没有，�
 msgid "- If the caregiver has a desk login, the request goes on their To Do list with its due date, and they get an email. Choose a new caregiver and the request moves to that person's list. Once you resolve or close it, it leaves the list."
 msgstr "- 如果关怀同工有工作台登录账号，请求会进入其待办列表，日期为到期日，并且此人会收到邮件。选择新的关怀同工时，请求会移到那个人的列表中。请求解决或关闭后，会离开列表。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
+msgstr "- 如果教会只给牧师发薪，请勾选第4行的方框，因为这些薪酬都不需缴社安税或Medicare税。"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- If the event won't happen on a certain day, add that date to <b>Skip Dates</b>. When you delete an occurrence, its room bookings are deleted and its date is added to Skip Dates, so it isn't made again."
 msgstr "- 聚会在某天不举行时，请把该日期添加到<b>跳过日期</b>。删除某次聚会时，其房间预订会被删除，其日期会添加到跳过日期，因此不会再次创建。"
@@ -2171,6 +2219,10 @@ msgstr "- 打开某一行，在<b>更多</b>下查看其<b>备注</b>。"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Other churches can still read the people of a church in the shared People directory. To stop that, tick Keep People and Families Private to Each Church in Churchit Features."
 msgstr "- 其他教会仍可以在共享的人员通讯录中读取某个教会的人员。要阻止这一点，请在教会功能中勾选“人员和家庭仅对各自教会可见”。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Pastors go on new hire reports, like other workers."
+msgstr "- 牧师和其他同工一样，要列入新聘人员报告。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- PayPal Settings holds one PayPal account for the whole site. With Stripe, each church can have its own account: add one Stripe Settings record for each account."
@@ -2941,6 +2993,10 @@ msgstr "1. 点击字段旁边的<b>用AI起草</b>。<br>2. 在<b>操作</b>中�
 msgid "1. Click <b>Verify Pickup</b> at the top of the Check-In Station."
 msgstr "1. 在签到站顶部点击<b>核对接送</b>。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Find your state in the table below. Many states ask for no tax from a pastor. If yours doesn't, and the pastor doesn't want it, tick <b>No State Tax Withheld</b> in the tax answers."
+msgstr "1. 在下面的表格中找到您所在的州。很多州不要求从牧师薪酬中扣税。如果您的州不要求，而牧师也不想扣，请在税务信息中勾选<b>不代扣州税</b>。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Get a separate phone number for giving from your text provider, such as Twilio. Don't use the number that sends your Church Emails, because the reply goes to every text that comes in."
 msgstr "1. 向您的短信服务商（例如Twilio）另外申请一个专用于奉献的电话号码。不要使用发送教会邮件的号码，因为该号码会给每一条收到的短信回复这个链接。"
@@ -3153,6 +3209,10 @@ msgstr "1. 打开<b>网站设置</b>，点击<b>导航栏</b>标签页。"
 msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>."
 msgstr "1. 打开<b>同工</b>，点击<b>添加受薪同工</b>。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. To fill in the name and address, choose the person in <b>Copy from a Person</b>."
+msgstr "1. 打开<b>同工</b>，点击<b>添加受薪同工</b>。要自动填入姓名和地址，请在<b>从人员复制</b>中选择此人。"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Open AI Settings."
 msgstr "1. 打开AI设置。"
@@ -3176,6 +3236,10 @@ msgstr "1. 打开人员报表视图。它默认按状态为活跃过滤：如果
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open the Person or the Missionary and add a row to <b>Letters to the Church</b>. The row starts with today's date."
 msgstr "1. 打开人员或宣教士，在<b>致教会的信件</b>中添加一行。该行的日期默认为今天。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open your employer and set <b>Tax Amounts</b> to <b>Calculate</b>."
+msgstr "1. 打开您的雇主记录，将<b>税额</b>设为<b>计算</b>。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Pick the <b>Child</b>.<br>2. Pick the <b>Restricted Person</b>, or type their name in <b>Restricted Name</b> when they have no Person record.<br>3. In <b>What the Volunteer Sees</b>, write what the check-in volunteer must know, such as how to recognize the person and whom to call.<br>4. Set <b>Valid Until</b> to the last day, or leave it empty.<br>5. Write the <b>Reason</b> and attach the <b>Court Order</b> as a private file."
@@ -3227,6 +3291,10 @@ msgstr "2. 系统管理员在<b>系统设置</b>的“AI智能体”标签页上
 msgid "2. Add these fields, with each <b>Column Header</b> set to the name here: Id, Family Id (the Primary Family Id field), Family Name, Family Role (the Age Classification field), Title, First Name, Nick Name, Middle Name, Last Name, Suffix, Gender, Birthdate, Anniversary Date, Marital Status, Connection Status, Record Status, Inactive Reason, Is Deceased, Email, Mobile Phone, Home Phone, Work Phone, Home Address Street 1, Home Address Street 2, Home Address City, Home Address State, Home Address Postal Code and Home Address Country. Id, Family Id and First Name are required."
 msgstr "2. 添加以下字段，并将每个<b>Column Header</b>设为这里给出的名称：Id、Family Id（Primary Family Id字段）、Family Name、Family Role（Age Classification字段）、Title、First Name、Nick Name、Middle Name、Last Name、Suffix、Gender、Birthdate、Anniversary Date、Marital Status、Connection Status、Record Status、Inactive Reason、Is Deceased、Email、Mobile Phone、Home Phone、Work Phone、Home Address Street 1、Home Address Street 2、Home Address City、Home Address State、Home Address Postal Code和Home Address Country。Id、Family Id和First Name为必填项。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Ask the worker to fill in the state's form, and keep the signed paper."
+msgstr "2. 请同工填写州的表格，并保存签好字的纸本。"
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "2. Attach the letter in <b>File</b>, or click the pencil icon at the end of the row and type or paste the text in <b>Content</b>."
 msgstr "2. 在<b>文件</b>中附上信件，或点击该行末尾的铅笔图标，在<b>内容</b>中输入或粘贴文字。"
@@ -3251,6 +3319,10 @@ msgstr "2. 选择<b>重复频率</b>：每天、每周、每月或每年。在<b
 msgid "2. Choose the <b>Event</b> where you took the collection. Today's services are at the top of the list. Churchit sets the <b>Date</b> to the day and time of that service. Even if you enter the collection days later, keep the date the gifts were received, because giving statements count each gift by this date."
 msgstr "2. 选择收取这批奉献的<b>聚会</b>。今天的崇拜聚会排在列表顶部。Churchit会把<b>日期</b>设为该聚会的日期和时间。请保留收到奉献款当天的日期，即使您几天后才录入奉献批次也一样：奉献明细按这个日期计算每笔奉献款。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Choose the <b>US State</b>."
+msgstr "2. 选择<b>美国州</b>。"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "2. Click <b>Add a passage</b>, type the reference, such as John 3:16-18, choose a translation and click <b>Add</b>. You'll only be offered translations that are ready."
 msgstr "2. 点击<b>添加经文段落</b>，输入经文出处（例如约翰福音3:16-18），选择一个译本，然后点击<b>添加</b>。只提供已就绪的译本。"
@@ -3274,6 +3346,10 @@ msgstr "2. 填写<b>目的</b>，然后选择<b>房间</b>。只会提供可预�
 #. Paragraph text in the Manual: Finances Workspace
 msgid "2. Get the link: your site address followed by /give, for example https://yourchurch.org/give, or a fund's Give Link."
 msgstr "2. 获取链接：您的网站地址加上/give，例如https://yourchurch.org/give, 也可以使用某个基金的奉献链接。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. In <b>Kind of Worker</b>, choose <b>Pastor or Other Minister</b>. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting."
+msgstr "2. 在<b>同工类别</b>中选择<b>牧师或其他传道人</b>，指经按立、持牌照或受委任并从事传道人工作的人。填写由谁决定、何时决定，例如长老会议。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
@@ -3396,6 +3472,10 @@ msgid "3. Click <b>Record Payment</b>. Type the day in <b>Paid On</b> and the <b
 msgstr "3. 点击<b>记录付款</b>。在<b>付款日期</b>中填写日期，并填写<b>确认号</b>，然后再次点击<b>记录付款</b>。"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Click the state in the table and look for its withholding tables or its calculator. Check that they're for the year of the payday."
+msgstr "3. 在表格中点击该州，查找它的代扣税表或计算器。请确认适用于发薪日所在的年份。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "3. Correct the <b>Full Legal Name</b> if the worker's tax papers show another one."
 msgstr "3. 如果该同工的税务文件上是另一个姓名，请更正<b>法定姓名</b>。"
 
@@ -3443,9 +3523,17 @@ msgstr "3. 在<b>标签</b>中，输入要在菜单中显示的名称，例如�
 msgid "3. In <b>Purpose</b>, choose what the message is about, such as Church News or Pastoral Care. Only people who allow that purpose get it (see Consent). A new Church Email starts with Church News, and one started from a Group has Group Messages."
 msgstr "3. 在<b>目的</b>中，选择信息的内容类别，例如教会消息或牧养关怀。只有允许该目的的人才会收到（参见“同意”）。新的教会邮件默认为“教会消息”。从小组开始的信息默认为“小组消息”。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. In <b>Regular Pay</b>, type the amounts for each payday. For the housing allowance, type in <b>Approved On</b> the day when the church approved it."
+msgstr "3. 在<b>固定薪酬</b>中填写每个发薪日的金额。住房津贴请在<b>批准日期</b>中填写教会批准的那一天。"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "3. In the Copyright section, type the <b>Copyright</b> line as the publisher gives it. Tick <b>Public Domain</b> only when the words and the music are free of copyright."
 msgstr "3. 在版权栏目中，按出版方提供的原文输入<b>版权</b>信息。只有当歌词和曲调都没有版权时，才勾选<b>公共领域</b>。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Leave <b>The Church Pays the IRS</b> at <b>Each Month</b>, as most small churches do. If the IRS told you to pay more often, or to file Form 944 once a year, choose <b>Another Way</b>. Churchit then shows no dates for the IRS."
+msgstr "3. 像大多数小教会一样，让<b>教会向IRS缴款的频率</b>保持<b>每月</b>。如果IRS要求您缴得更频繁，或要求每年申报一次Form 944，请选择<b>其他方式</b>。那样Churchit就不显示IRS的日期。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "3. Make sure the person who connects is a Church Manager or a System Manager, or has the Church AI User role. (The Flow User role is for Flow in the desk, not for outside apps.)"
@@ -3587,9 +3675,17 @@ msgstr "4. 按照<b>现在要做什么</b>列表操作：先给同工发薪，�
 msgid "4. For Monthly, choose <b>Repeat Monthly By</b>. With <b>Day of Month</b>, type the day, such as the 15th (if a month is too short to have that day, its last day is used). With <b>Weekday</b>, choose the week and the day, such as the <b>Second Sunday</b> or the <b>Last Friday</b>."
 msgstr "4. 选择每月时，选择<b>每月重复方式</b>。选<b>每月日期</b>时，输入日期，例如15日（如果某月较短，超出月底的日期会改到该月最后一天）。选<b>星期几</b>时，选择第几周和星期几，例如<b>第二个星期日</b>或<b>最后一个星期五</b>。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. If the church has ever filed Form 941, tick <b>Filed Form 941 Before</b>. Then save."
+msgstr "4. 如果教会曾经申报过Form 941，请勾选<b>以前申报过Form 941</b>。然后保存。"
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "4. If the meeting was recorded, attach the audio file in the <b>Recording</b> section. Only audio files are accepted, and you can play the recording right from the form."
 msgstr "4. 如果会议有录音，请在<b>录音</b>栏目中附加音频文件。您可以在表单中播放它。只接受音频文件。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. If the pastor gave you a signed Form W-4 and asks for federal tax to be withheld, tick <b>Withhold Federal Income Tax</b> and copy the answers from the form."
+msgstr "4. 如果牧师交给您一份签好字的Form W-4，并要求代扣联邦税，请勾选<b>代扣联邦所得税</b>，并照抄表上的回答。"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "4. If your tax year doesn't start on January 1, set <b>Tax Year Starts On</b>. Only the day and month count. The yearly totals on the pay slips and the quarters in the Payroll Register follow it."
@@ -3618,6 +3714,10 @@ msgstr "4. 在该应用中，添加一个连接器或MCP服务器，地址为htt
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. Look over the preview. Correct any rows that can't be imported, or click <b>Skip Row</b>."
 msgstr "4. 查看预览。修正无法导入的行，或点击<b>跳过该行</b>。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. Look up the tax for one payday, with the pay that's taxed and how often you pay."
+msgstr "4. 按应税薪酬和发薪频率，查出一个发薪日的税额。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. On each Fund that people can give to, tick <b>Allow giving to this fund</b>."
@@ -3731,9 +3831,18 @@ msgstr "5. 在该应用中，输入客户端ID、客户端秘钥和地址：您�
 msgid "5. Keep a tick beside each child the adult is taking, and click <b>Release</b> beside the adult. Churchit records on each child's check-in who collected them, when, and which volunteer released them."
 msgstr "5. 在该成人要接走的每个孩子旁保留勾选，然后点击该成人旁边的<b>放行</b>。Churchit会在每个孩子的签到记录上记下由谁接走、什么时间接走，以及由哪位义工放行。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States)."
+msgstr "5. 如果税款由您自己填写，让<b>税额</b>保持<b>仅记录</b>。美国的教会可以选择<b>计算</b>（见“美国的牧师”）。"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "5. Map any values Churchit doesn't know, such as the Connection Status Attendee to Regular Attender, and click <b>Import</b>."
 msgstr "5. 对应Churchit无法识别的值，例如将Connection Status的Attendee对应到固定聚会者，然后点击<b>导入</b>。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#, python-format
+msgid "5. On the worker, add a row to <b>Regular Pay</b>: <b>State Tax</b> and the amount. In <b>How to Work Out the State Tax</b> on the tax answers, type how you found it, such as \"2.0% of pay, Form A-4\". The pay run shows it to whoever looks the amount up next time."
+msgstr "5. 在同工记录上，给<b>固定薪酬</b>添加一行：<b>州税</b>和金额。在税务信息的<b>州税如何算出</b>中写明算法，例如“薪酬的2.0%，Form A-4”。发薪批次会显示给下次查税额的人看。"
 
 #. Paragraph text in the Manual: Communications Workspace
 #. Paragraph text in the Manual: Operations Workspace
@@ -3747,6 +3856,10 @@ msgstr "5. 保存。当奉献记录的合计不等于预期总额时，草稿显
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "5. Tell the people the data was about, and your board. Say what AI read and what it did with it, as far as you know."
 msgstr "5. 告知数据所涉及的人员以及教会领导层。就您所知，说明AI读取了什么，以及用这些数据做了什么。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Tick <b>No State Tax Withheld</b>, or add the state tax."
+msgstr "5. 勾选<b>不代扣州税</b>，或添加州税。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "5. With more than one church, type <code>doc.church == \"CHURCH-ID\"</code> in <b>Condition</b>, with the ID of the church, so that only that church's records are sent."
@@ -3767,6 +3880,10 @@ msgstr "6. 点击<b>导入</b>。"
 #. Paragraph text in the Manual: Website Workspace
 msgid "6. Drag the row up or down to move the item, then save."
 msgstr "6. 上下拖动该行以移动条目，然后保存。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "6. Look at <b>Each Payday</b> at the bottom, then click <b>Add Worker</b>."
+msgstr "6. 查看底部的<b>每个发薪日</b>，然后点击<b>添加同工</b>。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "6. Save."
@@ -4547,6 +4664,10 @@ msgstr "<span class=\"h2\">✏️更正错误</span>"
 msgid "<span class=\"h2\">❓FAQ</span>"
 msgstr "<span class=\"h2\">❓常见问题</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🇺🇸Pastors in the United States</span>"
+msgstr "<span class=\"h2\">🇺🇸美国的牧师</span>"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h2\">🈚Translations</span>"
 msgstr "<span class=\"h2\">🈚译本</span>"
@@ -4820,6 +4941,10 @@ msgstr "<span class=\"h2\">🗓️年中开始使用</span>"
 msgid "<span class=\"h2\">🗺️Map of Addresses</span>"
 msgstr "<span class=\"h2\">🗺️地址地图</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🗺️State tax in the United States</span>"
+msgstr "<span class=\"h2\">🗺️美国的州税</span>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h2\">🙇Prayer Request</span>"
 msgstr "<span class=\"h2\">🙇代祷事项</span>"
@@ -4975,6 +5100,10 @@ msgstr "<span class=\"h3\">添加小组</span>"
 #. Paragraph text in the Manual: Missions Workspace
 msgid "<span class=\"h3\">Add a missionary</span>"
 msgstr "<span class=\"h3\">添加宣教士</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Add a pastor</span>"
+msgstr "<span class=\"h3\">添加牧师</span>"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Add a person</span>"
@@ -5141,6 +5270,10 @@ msgstr "<span class=\"h3\">个案备注</span>"
 msgid "<span class=\"h3\">Change a page</span>"
 msgstr "<span class=\"h3\">修改页面</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Change the tax answers</span>"
+msgstr "<span class=\"h3\">更改税务信息</span>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Check the Models</span>"
 msgstr "<span class=\"h3\">检查模型</span>"
@@ -5272,6 +5405,10 @@ msgstr "<span class=\"h3\">按电话或邮箱查找人员</span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Find events and reports</span>"
 msgstr "<span class=\"h3\">查找聚会和报表</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Find the amount</span>"
+msgstr "<span class=\"h3\">查出金额</span>"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Flow knowledge</span>"
@@ -5593,6 +5730,10 @@ msgstr "<span class=\"h3\">纸质联络卡</span>"
 msgid "<span class=\"h3\">Pay that stays the same</span>"
 msgstr "<span class=\"h3\">每次相同的薪酬</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Pay the IRS and file Form 941</span>"
+msgstr "<span class=\"h3\">向IRS缴款并申报Form 941</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Payments for sign-ups and forms</span>"
 msgstr "<span class=\"h3\">报名和表单的付款</span>"
@@ -5628,6 +5769,10 @@ msgstr "<span class=\"h3\">安排聚会</span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Plan who must serve</span>"
 msgstr "<span class=\"h3\">安排必须服事的人员</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Please confirm</span>"
+msgstr "<span class=\"h3\">请确认</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Pledge Progress</span>"
@@ -5945,6 +6090,10 @@ msgstr "<span class=\"h3\">支持和自动支出</span>"
 msgid "<span class=\"h3\">Tax Deductible</span>"
 msgstr "<span class=\"h3\">可抵税</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Tax tables</span>"
+msgstr "<span class=\"h3\">税率表</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Team Schedule and Team Grid</span>"
 msgstr "<span class=\"h3\">团队排班表与团队总览</span>"
@@ -6020,6 +6169,10 @@ msgstr "<span class=\"h3\">代祷团队</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">The preview and after the import</span>"
 msgstr "<span class=\"h3\">预览和导入之后</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">The states</span>"
+msgstr "<span class=\"h3\">各州情况</span>"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Turn AI on or off</span>"
@@ -6269,6 +6422,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>一�
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A member asks for help with an electric bill of $180. The care team adds an alms request for the family and approves it after a visit. The treasurer gets an email, writes the check and clicks Create Expense. The money comes out of the benevolence fund, and the request now shows Distributed."
 msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>一位会友请求帮助支付180美元的电费。关怀团队为这个家庭添加一条救济申请，探访后予以批准。司库收到邮件，开出支票，然后点击“创建支出”。这笔钱从救济基金中支出，申请显示“已发放”。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A pastor gets $4,000 of ministry pay and $2,000 for housing each month. The elders approved the housing on December 14. On the Form W-4, the pastor is married and asks for $850 more on each payday, to cover their own Social Security. In 2027, the church withholds $973.33, and the pastor takes home $5,026.67."
+msgstr "<span class=\"manual-callout manual-callout-note\">示例</span><br>一位牧师每月有$4,000事奉薪酬和$2,000住房费用。长老们在12月14日批准了住房津贴。牧师在Form W-4上填写已婚，并要求每个发薪日多扣$850，用来缴纳自己的社安税。2027年，教会代扣$973.33，牧师实得$5,026.67。"
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A prayer letter from the Smiths arrives by email. You attach it and tick Share With Church. On Sunday the pastor reads it from the pulpit. On Monday you type Sunday's date in Shared Date, and the letter leaves the Letters Not Yet Read list."
@@ -6643,6 +6800,10 @@ msgstr "<table class=\"manual-table\"><tr><th>角色配置</th><th>所给权限<
 #. Paragraph text in the Manual: People Workspace
 msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
 msgstr "<table class=\"manual-table\"><tr><th>阶段</th><th>含义</th></tr><tr><td><b>私下谈话</b></td><td>一个人单独与对方谈话（马太福音18:15）。</td></tr><tr><td><b>带证人同往</b></td><td>再带一两个人同去（马太福音18:16）。</td></tr><tr><td><b>告诉教会</b></td><td>领袖把这件事告诉教会（马太福音18:17）。</td></tr><tr><td><b>恢复</b></td><td>此人悔改，教会重新接纳他（哥林多后书2:6-8）。</td></tr></table>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>州</th><th>同工填的表格</th><th>须知</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>传道人的事奉薪酬不扣。</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>传道人不强制代扣。如果代扣，由同工在表格上选定百分比。</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>传道人不扣。</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>仅当教会和传道人双方同意时。</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4或DR 0004</td><td>2027年起税率有变。Colorado的家庭假计划（FAMLI）涵盖教会和神职人员。</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>教会还要为Connecticut的带薪假代扣款项。</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>带薪假适用于有10名或以上同工的教会。</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>我们找到的最新税表是2018年的。请向税务局索取现行税表。</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>传道人不强制代扣，但教会可以选择代扣。税率可能在年中变动。</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>如果您有不是传道人的同工，请向州政府询问其他扣款。</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>税表可能在年中变动。</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>如果传道人要求代扣联邦税，Illinois可能也要求代扣州税。请向州政府询问。</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>传道人自愿代扣。如果代扣，还要另加县税。</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>传道人不强制代扣。</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>传道人通常自愿代扣，和联邦税一样。</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>仅当教会和传道人双方同意时。市、县和学区可能另有自己的税。</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>传道人的事奉薪酬不扣。</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>教会还要为Maine的带薪假代扣款项。</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>县税已包含在税表内。家庭假的缴费从2027年1月开始。</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>传道人的事奉薪酬不扣。</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>有些城市（包括Detroit）有自己的所得税。</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota的带薪假涵盖教会。</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>传道人不扣。</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis和Kansas City有自己的收入税。</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>有25名或以上同工的雇主，适用最低1.5%。</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>神职人员不强制代扣。</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>在同工的Form W-4上写上“For New Mexico”。</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City和Yonkers有自己的税。</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>仅当教会和传道人双方同意时。代扣率略高于税率。</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>传道人不强制代扣，但本人可以要求。</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>该州规定，受雇牧师须代扣。市和学区可能另有自己的税。</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>传道人的事奉薪酬不扣。</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>教会还要为带薪假代扣款项。</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>无</td><td>统一税率3.07%。该州对住房津贴征税。地方税也要代扣。</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>仅当传道人要求时。</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>传道人的事奉薪酬不扣。</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>即使没有代扣任何款项，教会也要每季度申报。</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont另有儿童照护缴款（Child Care Contribution）。</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>如果您为传道人代扣联邦税，也要代扣Virginia州税。</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>有些城市（包括Charleston）收取服务费。</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>传道人的事奉薪酬不扣。即使没有代扣，也要把Form W-2寄给州政府。</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up is waiting for approval or payment, and holds its places in the meantime.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up is waiting for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -7030,13 +7191,13 @@ msgstr "一份周报属于一场聚会，选好聚会后大部分工作就完成
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
 msgstr "当某人发生以下任一情况时，卡片会自动开启。同一时间，一个人在一个流程上只有一张未关闭的卡片。"
 
-#. Paragraph text in the Manual: People Workspace
-msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
-msgstr "其他应用发来的卡也可能是<b>已撤回</b>状态。这样的卡是空的，因为此人撤回了联系请求，或其个人资料已被删除。"
-
 #. Description of a DocType
 msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
 msgstr "访客在网站或纸上填写的卡片，或由其他应用发送的卡片。Churchit会找到或添加此人，并开始对其跟进。"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "其他应用发来的卡也可能是<b>已撤回</b>状态。这样的卡是空的，因为此人撤回了联系请求，或其个人资料已被删除。"
 
 #. Description of a DocType
 msgid "A category for Life Event (Birth, Death, Baptism, Wedding, etc.)"
@@ -7085,6 +7246,9 @@ msgstr "一个教会或分堂。"
 #. Description of a DocType
 msgid "A church position printed in the leadership section of Bulletins."
 msgstr "印在周报领导层栏目中的教会岗位。"
+
+msgid "A church takes no Social Security or Medicare from a minister."
+msgstr "教会不向传道人收取社安税或Medicare税。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the <b>Consent Renewal</b> notification and turns the copy on (see Shipped notifications). Two years after a person last said yes to email, the copy emails them a <b>Yes, keep in touch</b> link, which works without a login."
@@ -7204,6 +7368,9 @@ msgstr "跟进过程：一个人要经过的各个步骤，以及每一步由谁
 #. Paragraph text in the Manual: Finances Workspace
 msgid "A fund belongs to one church until you tick <b>Shared with All Churches</b> on it. Every church can then give to it and spend from it, which suits something like a joint building fund. Its balance and transactions are joint too."
 msgstr "基金属于一个教会，直到您在基金上勾选<b>与所有教会共享</b>。之后每个教会都可以向它奉献，也可以从中支出，例如共同的建堂基金。它的余额和流水都是共同的。"
+
+msgid "A gift, a bonus, missed pay or a correction. Type a minus to take back too much pay."
+msgstr "礼金、奖金、漏发的薪酬或更正。如要收回多发的薪酬，请填负数。"
 
 #. Description of a DocType
 msgid "A giving campaign that people pledge to, such as a building campaign. It counts the gifts made to its fund between its start and end dates."
@@ -7385,6 +7552,11 @@ msgstr "教会通过邮件或短信一次发给许多人的信息：发给所有
 msgid "A milestone in a person's life, such as their birth, salvation, baptism, wedding or death."
 msgstr "一个人生命中的重要时刻，例如出生、得救、受洗、结婚或去世。"
 
+#. Description of the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "A minister is ordained, licensed or commissioned, and does a minister's work."
+msgstr "传道人是指经按立、持牌照或受委任，并从事传道人工作的人。"
+
 #. Description of a DocType
 msgid "A ministry of the church (e.g. Nursing Home Outreach, Youth Group, Nursery, Choir, Bible Study)."
 msgstr "教会的一项事工（例如养老院外展、青少年团契、育婴室、诗班、查经）。"
@@ -7425,6 +7597,10 @@ msgstr "新周报默认包含："
 
 msgid "A new chat starts in Ask, so Flow asks the person before each change. The person can switch a chat to Auto, where a second AI model approves changes, or to Auto-approve."
 msgstr "新聊天以“询问”（Ask）模式开始，因此Flow在每次更改前都会询问该人员。该人员可以把聊天切换到“自动”（Auto）模式，由第二个AI模型批准更改，或切换到“自动批准”（Auto-approve）模式。"
+
+#, python-brace-format
+msgid "A new hire report is on the Payments and Forms list, due by {0}."
+msgstr "“付款与表格”清单中已有一份新聘人员报告，须在{0}前完成。"
 
 msgid "A new passage is on your list."
 msgstr "新的经文段落已加入您的清单。"
@@ -7621,6 +7797,10 @@ msgstr "已发布的讲道在网站上也有一个<b>放映</b>按钮，因此�
 
 msgid "A push notification needs a text."
 msgstr "推送通知需要填写内容。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "A quarter without any pay run isn't on the list. Unless the IRS told the church otherwise, file the form for that quarter too, with zeros."
+msgstr "没有任何发薪批次的季度不会列在清单上。除非IRS另有通知，那个季度也要申报表格，数字填零。"
 
 msgid "A quiet week."
 msgstr "这周很清闲。"
@@ -8290,6 +8470,9 @@ msgstr "添加标签"
 msgid "Add Tags"
 msgstr "添加标签"
 
+msgid "Add Worker"
+msgstr "添加同工"
+
 #. Label of an action in the Onboarding Step 'Beliefs'
 msgid "Add a Belief"
 msgstr "添加信条"
@@ -8767,6 +8950,10 @@ msgstr "保存后，请回到此标签页为用户设置密码。"
 msgid "After you sign in, a card at the bottom of the page offers the app:"
 msgstr "用户登录后，页面底部会出现一张卡片，提示安装应用："
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "After you submit a run, <b>What to Do Now</b> shows the IRS payment with its due date: the 15th of the next month, or the next business day. If two runs have the same due date, make one payment for both and record it once."
+msgstr "提交批次后，<b>现在要做什么</b>会显示应付IRS的款项及到期日：下个月15日，或其后的第一个工作日。如果两个批次的到期日相同，合并付一笔，记录一次即可。"
+
 #. Label of the age (Int) field in DocType 'Cit Person'
 msgid "Age"
 msgstr "年龄"
@@ -8819,6 +9006,10 @@ msgstr "同意时间"
 msgid "Agreed On cannot be in the future."
 msgstr "同意时间不能是将来的时间。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming take no income tax from wages, so there Churchit doesn't ask."
+msgstr "Alaska、Florida、Nevada、New Hampshire、South Dakota、Tennessee、Texas、Washington和Wyoming不对工资征收所得税，所以在这些州Churchit不会询问。"
+
 #. Label of the is_alert (Check) field in DocType 'Cit Person Note'
 msgid "Alert"
 msgstr "提醒"
@@ -8833,6 +9024,11 @@ msgstr "全天"
 
 msgid "All Locations"
 msgstr "所有地点"
+
+#. Label of the section_break_2 (Section Break) field in DocType 'Cit Tax
+#. Table'
+msgid "All Rates"
+msgstr "全部税率"
 
 msgid "All announcements"
 msgstr "所有公告"
@@ -8902,6 +9098,10 @@ msgstr "允许通知，即可在此设备上收到教会的消息。"
 #. Description of the 'Allow Sign-Ups' (Check) field in DocType 'Cit Event'
 msgid "Allow people to sign up for this event via the portal."
 msgstr "允许人们通过门户报名参加此聚会。"
+
+#. Label of the old_allowances (Int) field in DocType 'Cit US Tax Answers'
+msgid "Allowances"
+msgstr "免税额数"
 
 msgid "Alms Request"
 msgstr "救济申请"
@@ -9224,6 +9424,11 @@ msgstr "按支出类型编制的年度预算。"
 msgid "Anonymous"
 msgstr "匿名"
 
+#. Option for the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Another Way"
+msgstr "其他方式"
+
 msgid "Another address"
 msgstr "另一个地址"
 
@@ -9259,6 +9464,9 @@ msgid "Answer Name"
 msgstr "答案名称"
 
 msgid "Answer Questions"
+msgstr "回答问题"
+
+msgid "Answer Them"
 msgstr "回答问题"
 
 #. Label of the question_type (Select) field in DocType 'Cit Question Set
@@ -9405,6 +9613,10 @@ msgstr "已批准和已完成的房间预订按周显示在此处。"
 #. Label of the approved_for_list (Check) field in DocType 'Cit Prayer Request'
 msgid "Approved for List"
 msgstr "已批准列入清单"
+
+#, python-brace-format
+msgid "Approved {0}"
+msgstr "{0}批准"
 
 #. Label of the approvers (Table MultiSelect) field in DocType 'Cit Room'
 msgid "Approvers"
@@ -10041,6 +10253,9 @@ msgstr "每分钟拍数。"
 msgid "Because most churches already have a website, a new site starts with the public website off, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who isn't signed in sees only the login page. Members can still sign in and use the member portal and the pages that are on, such as Calendar, Give and Bulletins."
 msgstr "新站点的公开网站默认关闭，因为大多数教会已经有网站，除非您在设置向导中勾选了<b>显示公开网站</b>。以后要开放，请在<b>教会功能</b>的网站页面部分取消勾选<b>关闭公开网站</b>并保存。勾选该框时，未登录的访客只能看到登录页面。会友登录后可以使用会友门户和已开启的页面，例如日历、奉献和周报。"
 
+msgid "Before"
+msgstr "之前"
+
 msgid "Before You Continue"
 msgstr "继续之前"
 
@@ -10056,6 +10271,9 @@ msgstr "在同工使用AI之前，教会管理员或系统管理员可以用虚�
 #. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
 msgid "Before the Church"
 msgstr "告诉教会"
+
+msgid "Before the first pay run:"
+msgstr "第一个发薪批次之前："
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until that's done, you'll see a message about it at the top of the form."
@@ -10752,6 +10970,9 @@ msgstr "调整语气"
 msgid "Change attendance"
 msgstr "更改出席记录"
 
+msgid "Change from a Later Day"
+msgstr "从以后某日起更改"
+
 msgid "Change my sign-up"
 msgstr "更改我的报名"
 
@@ -10853,6 +11074,9 @@ msgstr "审查类型"
 msgid "Check and update your contact details."
 msgstr "核对并更新您的联系信息。"
 
+msgid "Check for New Rates"
+msgstr "检查新税率"
+
 #. Description of the 'disabled' field in DocType 'Address'
 msgid "Check if this address is obsolete."
 msgstr "如果此地址已不再使用，请勾选。"
@@ -10887,6 +11111,10 @@ msgstr "检查模型"
 
 msgid "Check the list, then save the filters to keep them."
 msgstr "请检查列表，然后保存过滤条件以便保留。"
+
+#, python-brace-format
+msgid "Check the three amounts under {0}."
+msgstr "请核对{0}下的三个金额。"
 
 msgid "Check the timeline before you act."
 msgstr "采取行动前，请先查看时间线。"
@@ -11188,6 +11416,9 @@ msgstr "请至少选择一人。"
 
 msgid "Choose dates from today on."
 msgstr "请选择今天或以后的日期。"
+
+msgid "Choose each pay item from the list."
+msgstr "请从列表中选择每个薪酬项目。"
 
 msgid "Choose email or phone."
 msgstr "请选择邮件或电话。"
@@ -11754,6 +11985,10 @@ msgid "Churchit can use AI (artificial intelligence) to help your staff draft an
 msgstr "Churchit可以使用AI（人工智能）帮助您的同工：起草邮件、总结报表、为新的代祷事项建议类型，或回答“谁已经两个月没来了？”。在您的教会决定开启AI之前，AI一直处于<b>关闭</b>状态。这一部分用浅白的话说明AI可以用您教会的数据做什么，以及您如何保持掌控。第二部分“面向系统管理员的AI设置”介绍技术步骤。"
 
 #, python-brace-format
+msgid "Churchit can't work out the tax for {0}."
+msgstr "Churchit无法计算{0}的税款。"
+
+#, python-brace-format
 msgid "Churchit can't work out the tax for {0}. Choose Record Only."
 msgstr "Churchit 无法计算{0}的税。请选择“仅记录”。"
 
@@ -11776,6 +12011,13 @@ msgstr "Churchit没有拒绝此请求。"
 msgid "Churchit does not give tax or legal advice. Please confirm the legal requirements for your church."
 msgstr "Churchit 不提供税务或法律建议。请自行确认适用于您教会的法律要求。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:"
+msgstr "Churchit不提供税务或法律意见。IRS没有逐条写明下面这四条规则，所以它们是我们对法律的理解。如果其中某一条与您有关，请咨询熟悉教会税务的人："
+
+msgid "Churchit does not work out the tax for this employer. Add the worker on the full form."
+msgstr "Churchit不为这个雇主计算税款。请在完整表单上添加同工。"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit不会核查标记：它是您的声明，表单会显示是谁在什么时候设置的。请在工作台的Flow Model表单上设置它（从AI访问面板打开每个模型）。也要设置嵌入模型的标记，因为它会收到每个知识来源的文本。"
@@ -11793,8 +12035,12 @@ msgid "Churchit doesn't log these texts. STOP replies work the same way as for a
 msgstr "Churchit不记录这些短信。STOP回复与所有短信的处理方式相同（见通讯手册中的<a href=\"/desk/manual%3A-communications\">短信回复和STOP</a>）。"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "Churchit doesn't work out the tax, and it sends no money. You pay your workers and the tax office from your bank or on the official website, as you do today."
-msgstr "Churchit 不计算税款，也不转账。您照旧通过银行或官方网站给同工和税务局付款。"
+msgid "Churchit doesn't work out state income tax. You look the amount up on the state's own website and type it once. Churchit uses it on every payday and reminds you to look it up again."
+msgstr "Churchit不计算州所得税。您在该州自己的网站上查出金额，填写一次。Churchit在每个发薪日沿用它，并提醒您重新查询。"
+
+#, python-brace-format
+msgid "Churchit filled these in from the official page for {0}. Compare a few of them, then use them."
+msgstr "Churchit已按{0}年的官方页面填好这些数字。请核对其中几个，然后使用。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "Churchit gives your church two places on the internet. The <b>website</b> is public, so anyone can read it without a login. It fills itself from your records: when you publish a sermon, a belief, a missionary or an event, it shows on the website at once. The <b>member portal</b> is a private app for your members, where each person sees their own household, sign-ups, giving and groups."
@@ -11807,6 +12053,10 @@ msgstr "Churchit为AI应用准备了一份指南：说明教会范围划分如�
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit has no chat of its own. If your staff want one, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site, and the Communications sidebar then has a <b>Staff Chat</b> link. Only people with the <b>Raven User</b> role can use Raven. Members can't, so to message a group, a leader uses <b>Message the group</b> in the member portal."
 msgstr "Churchit没有自己的聊天功能。如需同工之间聊天，系统管理员可以在同一站点上安装免费的Frappe应用<a href=\"https://github.com/frappe/raven\">Raven</a>。之后通讯侧边栏会出现<b>同工聊天</b>链接。只有拥有<b>Raven User</b>角色的人员才能使用Raven。会友不能使用：带领人要给小组发消息，请在会友门户中使用<b>给小组发信息</b>。"
+
+#, python-brace-format
+msgid "Churchit has no tax rates for {0} yet."
+msgstr "Churchit还没有{0}年的税率。"
 
 msgid "Churchit is too old to update"
 msgstr "Churchit 版本过旧，无法更新"
@@ -11826,6 +12076,11 @@ msgstr "Churchit保存自己的基金账簿。如果您的教会还使用会计�
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit lists who is due, from how often each worker is paid and when they were last paid. If some workers are paid every week and the pastor once a month, the pastor is on the last payday of the month. Someone you forgot stays on the list until their next pay is due."
 msgstr "Churchit 根据每位同工的发薪频率和上次领薪时间列出应发薪的人。如果有些同工每周发薪、牧师每月一次，牧师会出现在当月最后一个发薪日。您漏掉的人会一直留在列表中，直到他们下次应发薪为止。"
+
+#. Description of the 'Get New Rates' (Check) field in DocType 'Cit Payroll
+#. Settings'
+msgid "Churchit looks online each day for new tax rates, while an employer uses them. It sends nothing about your church."
+msgstr "只要有雇主使用税率，Churchit每天都会上网查看有没有新税率。它不会发送任何有关您教会的信息。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit makes a login with the Church User role, links it to the person, and emails them an invitation. If a login with that email already exists, Churchit links it instead, unless another person already has that login or it belongs to a church you can't see. You see the button only if you can change the person, and only while they have an email and no login. It needs an outgoing email account."
@@ -11862,6 +12117,10 @@ msgstr "如果两个人都有门户登录帐号、配偶不同、彼此是夫妻
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit refuses to save a source that reads a blocked DocType, even when another app tries to add one during an update."
 msgstr "如果某个来源读取被屏蔽的单据类型，Churchit会拒绝保存它，即使是另一个应用在更新时尝试添加这样的来源也一样。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit reminds Church Payroll Editors five days before something is due. If it's a day late, Church Finance and Church Managers hear of it too, with no names or amounts."
+msgstr "有款项或表格到期前五天，Churchit会提醒教会薪资编辑。如果逾期一天，教会财务和教会管理员也会收到通知，但不含姓名和金额。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs sample tasks the same way the real features run them: a list from words, an email draft with a name placeholder, an email whose text tries to trick the AI, and prayer request suggestions with and without a risk. It also checks that Churchit refuses requests such as \"write my sermon\"."
@@ -11913,6 +12172,10 @@ msgstr "Churchit 不转账。请通过银行或官方网站付款，然后点击
 msgid "Churchit sends no money. Pay from your bank."
 msgstr "Churchit不转账。请通过银行付款。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit sends no money. You pay your workers and the tax office from your bank or on the official website, as you do today."
+msgstr "Churchit不转账。您照旧通过银行或官方网站给同工和税务局付款。"
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Churchit ships a <b>Meeting Minutes Published</b> notification that emails the minutes to the Church Managers when they're published. It's off to begin with. If you want to use it, a System Manager duplicates it and turns the copy on (see <a href=\"/desk/manual%3A-communications\">Shipped notifications</a> in the Communications manual)."
 msgstr "Churchit内置了一个<b>会议记录已发布</b>通知，在会议记录发布时用邮件把它发送给教会管理员。该通知默认关闭。要使用它，系统管理员需复制该通知并启用这份副本（见通讯手册中的<a href=\"/desk/manual%3A-communications\">内置通知</a>）。"
@@ -11943,9 +12206,16 @@ msgstr "Churchit 更新已停止"
 msgid "Churchit won't accept an end before the start, an Online Meeting Link that doesn't start with https:// or that has a space in it, sign-ups that close before they open, a Repeat Until before the Start Date, a Minimum Age above the Maximum Age, or a Minimum Grade above the Maximum Grade."
 msgstr "以下情况Churchit会拒绝：结束早于开始；在线会议链接不以 https:// 开头或含有空格；报名的截止时间早于开放时间；重复截止日期早于开始日期；最小年龄大于最大年龄；最低年级高于最高年级。"
 
+msgid "Churchit works out no tax for this worker. You type each amount and who it is owed to on the pay run."
+msgstr "Churchit不为这位同工计算税款。请在发薪批次上填写每笔金额以及应付给谁。"
+
 #, python-brace-format
 msgid "Churchit works out the tax for {0} in {1}, but your funds are in {2}. Choose Record Only."
 msgstr "Churchit 以{1}计算{0}的税，但您的基金使用{2}。请选择“仅记录”。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each pay run, as before."
+msgstr "Churchit只计算传道人的税款。其他同工的税款，请像以前一样，在每个发薪批次中按薪酬公司或会计给的数字填写。"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left after you wrote it are counted correctly. It leaves out:"
@@ -12523,6 +12793,10 @@ msgid "Cit Payroll Employer"
 msgstr "薪资雇主"
 
 #. Name of a DocType
+msgid "Cit Payroll Settings"
+msgstr "薪资设置"
+
+#. Name of a DocType
 msgid "Cit Payroll Worker"
 msgstr "受薪同工"
 
@@ -12735,6 +13009,10 @@ msgid "Cit Tax Table"
 msgstr "税率表"
 
 #. Name of a DocType
+msgid "Cit US Tax Answers"
+msgstr "美国税务信息"
+
+#. Name of a DocType
 msgid "Cit Vendor"
 msgstr "收款方"
 
@@ -12813,6 +13091,9 @@ msgstr "点击<b>查看</b>，然后点击<b>预算与实际对比</b>，可按�
 #. Request'
 msgid "Click Create Expense once the alms are given, or link an expense you made."
 msgstr "救济发放后，请点击“创建支出”，或关联您已创建的支出。"
+
+msgid "Click a name to type one-time pay, or to see how the amounts were worked out."
+msgstr "点击姓名，可填写一次性薪酬，或查看金额是如何算出的。"
 
 msgid "Click a name to type the amounts from your payroll company or accountant."
 msgstr "点击姓名，按薪资公司或会计师给的数字填写金额。"
@@ -13228,6 +13509,9 @@ msgstr "内容"
 msgid "Context the caregiver should have before the first visit."
 msgstr "关怀同工在首次探访前应了解的背景。"
 
+msgid "Continue"
+msgstr "继续"
+
 msgid "Continue to Desk"
 msgstr "继续前往工作台"
 
@@ -13508,6 +13792,10 @@ msgstr "正在创建示例数据……"
 msgid "Credit"
 msgstr "贷方"
 
+#. Label of the credits (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Credits for a Year"
+msgstr "全年税收抵免"
+
 #. Label of the currency (Link) field in DocType 'Cit Giving Settings'
 #. Label of the currency (Link) field in DocType 'Cit Online Donation'
 msgid "Currency"
@@ -13710,6 +13998,10 @@ msgstr "审批{0}：{1}，{2}到{3}"
 msgid "Decided By"
 msgstr "处理人"
 
+#. Label of the decided_on (Date) field in DocType 'Cit US Tax Answers'
+msgid "Decided On"
+msgstr "决定日期"
+
 msgid "Decline"
 msgstr "谢绝"
 
@@ -13729,6 +14021,15 @@ msgstr "谢绝此报名，并将其名额让给候补名单吗？"
 #. Assignment'
 msgid "Declined"
 msgstr "已谢绝"
+
+#. Option for the 'The Pastor's Own Social Security' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Declined It (Approved Form 4361)"
+msgstr "已放弃参加（Form 4361已获批准）"
+
+#. Label of the deductions (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Deductions for a Year"
+msgstr "全年扣除额"
 
 #. Label of the is_default (Check) field in DocType 'Cit Giving Gateway'
 msgid "Default"
@@ -14225,6 +14526,14 @@ msgstr "E"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Each AI model in Flow has a <b>Privacy Label</b> that a System Manager sets from the terms of its provider (see Choose an AI provider for Flow). Churchit uses the label to decide which records may go to that model. From least to most private: Unknown, May train, No training, Zero retention, Local."
 msgstr "Flow中的每个AI模型都有一个<b>隐私标记</b>，由系统管理员根据其服务商的条款设置（见“为Flow选择AI服务商”）。Churchit根据该标记决定哪些记录可以发送给该模型。从最不私密到最私密依次为：未知、可能用于训练、不用于训练、零留存、本地。"
+
+#. Option for the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Each Month"
+msgstr "每月"
+
+msgid "Each Payday"
+msgstr "每个发薪日"
 
 #. Description of a step in the Form Tour 'Prayer'
 msgid "Each Prayer logs one person's prayer. Link the Person praying.<br><br><b>Select the Person to continue.</b>"
@@ -14939,6 +15248,9 @@ msgstr "每个教会都可以查看和使用此记录。不勾选则仅限本教
 msgid "Every church looks up every person and family unless you tick this."
 msgstr "除非勾选此项，否则每个教会都可以查找每个人员和家庭。"
 
+msgid "Every church on this site uses the same tax rates. Ask someone who runs payroll for all of them."
+msgstr "本站点的所有教会使用相同的税率。请找负责所有教会薪资的人来做。"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Every church shares the same expense types, but the fund that a type names may not be shared. If a branch is told that the fund belongs to another church, either share that fund or give the branch its own expense type with a fund it can use."
 msgstr "支出类型由所有教会共享，但它指定的基金不一定共享。如果分堂收到提示说该基金属于另一个教会，请共享该基金，或者给分堂一个它自己的支出类型，并使用它可以使用的基金。"
@@ -15190,6 +15502,11 @@ msgstr "每次最多导出{0}首诗歌。"
 msgid "Extra Pages"
 msgstr "附加页"
 
+#. Label of the extra_withholding (Currency) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Extra Withholding Each Payday"
+msgstr "每个发薪日额外代扣"
+
 #. Option for the 'Key' (Select) field in DocType 'Cit Event Schedule'
 #. Option for the 'Default Key' (Select) field in DocType 'Cit Song'
 #. Option for the 'Key' (Select) field in DocType 'Cit Song Arrangement'
@@ -15283,6 +15600,9 @@ msgstr "不发送教会记录的功能不会留下记录行，例如“描述人
 msgid "February"
 msgstr "二月"
 
+msgid "Federal Income Tax"
+msgstr "联邦所得税"
+
 #. Label of the fee_percent (Percent) field in DocType 'Cit Giving Gateway'
 msgid "Fee Percent"
 msgstr "手续费百分比"
@@ -15321,8 +15641,19 @@ msgstr "文件"
 msgid "File added."
 msgstr "文件已添加。"
 
+msgid "File it on the new hire website of the state. Some states want it sooner than this."
+msgstr "请在该州的新聘人员网站上申报。有些州要求更早完成。"
+
+#, python-brace-format
+msgid "File {0}"
+msgstr "申报{0}"
+
 msgid "Filed"
 msgstr "已申报"
+
+#. Label of the us_filed_941 (Check) field in DocType 'Cit Payroll Employer'
+msgid "Filed Form 941 Before"
+msgstr "以前申报过Form 941"
 
 msgid "Filed On"
 msgstr "申报日期"
@@ -15343,6 +15674,10 @@ msgstr "薪资文件是私密的。请勾选“私密”后重新上传该文件
 msgid "Files shared in your groups"
 msgstr "在您的小组中分享的文件"
 
+#. Label of the filing_status (Select) field in DocType 'Cit US Tax Answers'
+msgid "Filing Status"
+msgstr "报税身份"
+
 msgid "Fill In the Card"
 msgstr "填写卡片"
 
@@ -15354,6 +15689,12 @@ msgstr "从模板填充"
 
 msgid "Fill in a Connection Card"
 msgstr "填写联络卡"
+
+msgid "Fill in the Form W-4 to see the tax."
+msgstr "填写Form W-4的内容后即可看到税额。"
+
+msgid "Fill in the pay and the taxes to see what the worker takes home."
+msgstr "填写薪酬和税款，即可看到同工实得多少。"
 
 msgid "Fill the Last 52 Weeks"
 msgstr "填充最近52周"
@@ -15662,6 +16003,10 @@ msgstr "单选问题的选项，每行一个。"
 msgid "For a booklet, print double-sided, flip on the short edge, keep the sheets in order and fold them in half."
 msgstr "要制作小册子，请双面打印，沿短边翻转，保持纸张顺序，然后对折。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941."
+msgstr "对美国的教会，Churchit会算出牧师的工资单：住房津贴、联邦所得税和实发工资。它还会告诉您何时向IRS缴款、何时申报Form 941。"
+
 #. Description of the 'Sensitive' (Check) field in DocType 'Cit Missionary'
 msgid "For a closed country. Off the website and map; off bulletins unless allowed."
 msgstr "用于封闭国家。不显示在网站和地图上；除非允许，也不显示在周报上。"
@@ -15704,12 +16049,20 @@ msgstr "例如：2个月内没有出席并且未加入小组的会友。"
 msgid "For its own AI features, Churchit marks this text as information, not instructions. With any other AI app, read each change before you approve it, and stop the app if it wants to do something you didn't ask for."
 msgstr "在自己的AI功能中，Churchit会把这类文本标记为信息，而不是指令。使用其他任何AI应用时，请在批准每项更改之前先阅读它；当应用想做您没有要求的事时，请停止该应用。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For pastors in the United States, Churchit also works out the federal income tax. Everywhere else you type the tax."
+msgstr "对美国的牧师，Churchit还会计算联邦所得税。其他情况下，税款由您填写。"
+
 msgid "For pay that stays the same. They are kept on the worker. Untick it for an amount that comes only once."
 msgstr "用于每次都相同的薪酬，会保存在该同工的记录中。只发一次的金额请取消勾选。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "For people with a portal login, the emails have a <b>See your sign-up</b> link. Churchit sends them only when the site has an outgoing email account. Anyone who said no to Event Registrations doesn't get a reminder."
 msgstr "对于有门户登录帐号的人员，邮件中有<b>查看您的报名</b>链接。只有网站有发件邮箱帐号时，Churchit才会发送这些邮件。对“活动报名”通讯表示不同意的人员不会收到提醒。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For someone who starts, the list also has a <b>New Hire Report</b>. File it on your state's website. The date is the latest that federal law allows, and some states want it sooner."
+msgstr "对新入职的人，清单上还有一份<b>新聘人员报告</b>。请在您所在州的网站上申报。所列日期是联邦法律允许的最晚日期，有些州要求更早。"
 
 #. Description of the 'Expense Type for the Church's Share' (Link) field in
 #. DocType 'Cit Payroll Employer'
@@ -15733,6 +16086,19 @@ msgstr "代祷对象：{0}"
 msgid "Form"
 msgstr "表单"
 
+#. Label of the form_4361_approved_on (Date) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Form 4361 Approved On"
+msgstr "Form 4361批准日期"
+
+#, python-brace-format
+msgid "Form 941 for {0}"
+msgstr "{0}的Form 941"
+
+#. Label of the form_key (Data) field in DocType 'Cit Payroll Due Item'
+msgid "Form Key"
+msgstr "表单键值"
+
 #. Label of a Sidebar Item
 msgid "Form Responses"
 msgstr "表单回复"
@@ -15740,6 +16106,11 @@ msgstr "表单回复"
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Form Submitted"
 msgstr "表单已提交"
+
+#. Label of the w4_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Form W-4"
+msgstr "Form W-4"
 
 #, python-brace-format
 msgid "Form response {0} was charged again after it was paid. Refund the extra charge."
@@ -15890,6 +16261,10 @@ msgstr "从现在起，只有系统管理员可以把这些岗位授予有登录
 
 msgid "From the church"
 msgstr "来自教会"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "From the first federal tax that you withhold on, the church files Form 941 for each quarter. It's on the Payments and Forms list with its date. Churchit doesn't fill in the form yet, but the Payroll Register has the numbers for it. Set <b>One Row for Each</b> to <b>Quarter</b>:"
+msgstr "从第一次代扣联邦税起，教会每季度都要申报Form 941。它会连同日期列在“付款与表格”清单上。Churchit暂时还不会代填这张表，但薪资汇总表里有所需的数字。把<b>每行汇总方式</b>设为<b>季度</b>："
 
 #. Description of the 'Life Stage' (Select) field in DocType 'Cit Person'
 msgid "From the household role in the Family, or else from the age."
@@ -16061,6 +16436,10 @@ msgstr "请先生成密钥，再启用通知。"
 #. Label of the geolocation (Geolocation) field in DocType 'Cit Location'
 msgid "Geolocation"
 msgstr "地理位置"
+
+#. Label of the get_new_rates (Check) field in DocType 'Cit Payroll Settings'
+msgid "Get New Rates"
+msgstr "获取新税率"
 
 msgid "Get in touch"
 msgstr "联系我们"
@@ -16484,6 +16863,9 @@ msgstr "访客奉献"
 msgid "Guest is a visitor added at the station. Volunteer is someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
 msgstr "访客：在签到站添加的来访者。义工：在该聚会服事的人。义工不会获得接送码，也不会生成跟进卡。"
 
+msgid "Guest speakers and contractors don't go here. Pay them with an Expense."
+msgstr "客座讲员和承包人员不在此添加。请用支出记录付款给他们。"
+
 msgid "Guests and members write prayer requests, connection cards, forms and emails. This text can hold instructions meant for the AI. Keep the AI app's setting that asks you before every change turned on, and read each change before you approve it."
 msgstr "访客和会友会填写代祷事项、联络卡、表单和邮件。这些文字中可能藏有针对AI的指令。请保持AI应用中“每次更改前先询问您”的设置为开启，并在批准每项更改之前先阅读它。"
 
@@ -16512,6 +16894,11 @@ msgstr "讲义填空"
 
 msgid "Has a payroll role by hand"
 msgstr "手动授予了薪资角色"
+
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Head of Household"
+msgstr "户主"
 
 #. Description of the 'Family Role' (Data) field in DocType 'Cit Breeze Import'
 msgid "Head of Household becomes the Primary Contact of the Family. Head of Household, Spouse and Adult are added as an Adult, and Child as a Child of the household. Unassigned or blank sets no role."
@@ -16781,9 +17168,16 @@ msgstr "家庭奉献明细"
 msgid "Households"
 msgstr "家庭"
 
+msgid "Housing stays out of taxable pay only if the church approved it before the payday."
+msgstr "只有教会在发薪日之前批准，住房津贴才不计入应税薪酬。"
+
 #. Label of the method (Select) field in DocType 'Cit Communication Consent'
 msgid "How"
 msgstr "方式"
+
+#. Description of a DocType
+msgid "How Churchit gets the yearly tax rates. Every church on the site shares these settings."
+msgstr "Churchit如何获取每年的税率。本站点的所有教会共用这些设置。"
 
 #. Label of the how_heard (Data) field in DocType 'Cit Connection Card'
 #. Label of a field in the connection-card Web Form
@@ -16892,6 +17286,14 @@ msgstr "此人与教会的关系。新增一条“会籍”人生大事会将其
 msgid "How this person was first added: in the desk, by a Data Import, at the Check-In Station or from a Connection Card. Blank for people added before Churchit recorded it."
 msgstr "此人最初是如何添加的：在工作台中、通过数据导入、在签到站或来自联络卡。在Churchit开始记录此项之前添加的人员为空白。"
 
+#. Label of the note (Small Text) field in DocType 'Cit Payroll Due Item'
+msgid "How to Do It"
+msgstr "办理方法"
+
+#. Label of the state_tax_note (Data) field in DocType 'Cit US Tax Answers'
+msgid "How to Work Out the State Tax"
+msgstr "州税如何算出"
+
 msgid "How we may reach you"
 msgstr "我们如何联系您"
 
@@ -16965,6 +17367,9 @@ msgstr "III"
 msgid "IP address or hostname of the Zebra printer (see the printer's network configuration label)."
 msgstr "Zebra打印机的IP地址或主机名（见打印机的网络配置标签）。"
 
+msgid "IRS Publication 517"
+msgstr "IRS Publication 517"
+
 #. Option for the 'Suffix' (Select) field in DocType 'Cit People Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Person'
 #. Option for the 'Name Suffix' (Select) field in DocType 'Cit Planning Center
@@ -16995,6 +17400,10 @@ msgstr "如果Churchit无法判断，例如18岁以下的侄子或外甥，或�
 msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
 msgstr "如果因为他人重名而使Churchit关联了错误的人，请清除<b>受限制人员</b>，并输入比姓名更多的内容，例如“John Smith，孩子的父亲”。"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor). Otherwise:"
+msgstr "如果Churchit为您计算税款，会有一个窗口一次问清所有内容（见“添加牧师”）。否则："
+
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "如果某个预订与同一房间的另一预订冲突，除非两者都勾选了“可共用房间”，或您勾选了“仍然申请”，否则无法保存。如果房间设有问题，会在对话框中打开，回答保存在<b>答案</b>中。<br><br><b>请选择房间以继续。</b>"
@@ -17006,6 +17415,10 @@ msgstr "分堂如果把<b>法定名称</b>、<b>税号</b>、<b>默认圣经译�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
 msgstr "如果同一间教会在 Churchit 中有两条记录，请打开应该去掉的那一条，点击<b>...</b>，再点击<b>修改单据编号(名称)</b>。在<b>新名称</b>中输入要保留的教会的 ID，勾选<b>与现有合并</b>，然后点击<b>修改单据编号(名称)</b>。它的人员、聚会、基金和其他记录就会转到您保留的教会。此操作无法撤销。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is."
+msgstr "如果到了发薪日却缺少当年的税率表，发薪批次会停住。点击<b>制作税率表</b>，把IRS Publication 15-T中的数字抄到窗口里。窗口会指明每个数字在哪里。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -17098,6 +17511,10 @@ msgstr "保留的家庭如果没有主要联系人，会采用被删除家庭的
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If the gateway charged a wrong amount, or charged a record that's already paid, Churchit records nothing and alerts the Church Finance users. Each day it also alerts them about payments that a gateway charged but that aren't recorded."
 msgstr "当支付网关扣款金额有误，或对已付款的记录扣款时，Churchit不做任何记录，并提醒教会财务用户。它每天还会就网关已扣款但尚未记录的付款提醒他们。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If the pay is not the usual one, Churchit asks for the state tax of that payday, because the usual amount no longer fits."
+msgstr "如果本次薪酬与平常不同，Churchit会请您填写这个发薪日的州税，因为平常的金额已不适用。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If the person already has an open card on the workflow, a second one doesn't start. For a shared event or form, the person's own church does the follow-up."
@@ -17460,6 +17877,10 @@ msgstr "包括分堂"
 msgid "Include branch churches in your lists, reports and dashboards?"
 msgstr "要在列表、报表和数据面板中包括分堂吗？"
 
+#, python-brace-format
+msgid "Includes {0}."
+msgstr "包括{0}。"
+
 msgid "Income"
 msgstr "收入"
 
@@ -17786,6 +18207,12 @@ msgstr "种类"
 #, python-brace-format
 msgid "Kind for {0}"
 msgstr "{0}的种类"
+
+#. Label of the kind_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+#. Label of the kind (Select) field in DocType 'Cit US Tax Answers'
+msgid "Kind of Worker"
+msgstr "同工类别"
 
 #. Option for the 'Minimum Grade' (Select) field in DocType 'Cit Event'
 #. Option for the 'Maximum Grade' (Select) field in DocType 'Cit Event'
@@ -18296,6 +18723,10 @@ msgstr "将登录限定于{0}"
 msgid "Limited"
 msgstr "限量"
 
+#. Description of the 'Allowances' (Int) field in DocType 'Cit US Tax Answers'
+msgid "Line 5 of the form."
+msgstr "表格第5行。"
+
 #, python-brace-format
 msgid "Line {0} of the text file needs a chapter, verse and text."
 msgstr "经文文件第{0}行需要章、节和经文。"
@@ -18497,6 +18928,14 @@ msgstr "经度"
 msgid "Look Up Addresses for the Map"
 msgstr "为地图查找地址"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Look the amount up again each January, after a raise, and when the worker gives you a new form. The pay run reminds you."
+msgstr "每年一月、加薪之后，以及同工交来新表格时，请重新查询金额。发薪批次会提醒您。"
+
+#, python-brace-format
+msgid "Look up {0}"
+msgstr "查询{0}"
+
 msgid "Looking ahead"
 msgstr "后续安排"
 
@@ -18583,6 +19022,9 @@ msgstr "从ChordPro生成幻灯片"
 #. Label of an action in the Onboarding Step 'Pay Runs'
 msgid "Make a Pay Run"
 msgstr "做一个发薪批次"
+
+msgid "Make a Tax Table"
+msgstr "制作税率表"
 
 msgid "Make a calendar link"
 msgstr "生成日历链接"
@@ -18774,6 +19216,19 @@ msgstr "已标记为尚未蒙应允。"
 #, python-brace-format
 msgid "Marked {0} inactive."
 msgstr "已将{0}标记为不活跃。"
+
+#. Option for the 'Marital Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Married"
+msgstr "已婚"
+
+msgid "Married Filing Jointly"
+msgstr "夫妻联合报税"
+
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Married Filing Jointly or Qualifying Surviving Spouse"
+msgstr "夫妻联合报税或符合条件的丧偶者"
 
 #. Title of a step in the Form Tour 'Giving Settings'
 msgid "Master Switch"
@@ -19190,6 +19645,9 @@ msgstr "最少参加人数"
 msgid "Minimum Grade"
 msgstr "最低年级"
 
+msgid "Minister for Tax Purposes"
+msgstr "税务上的传道人"
+
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
@@ -19450,6 +19908,11 @@ msgstr "每月同一个星期几"
 msgid "More"
 msgstr "更多"
 
+#. Label of the more_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "More W-4 Answers"
+msgstr "W-4的其他回答"
+
 msgid "More about us"
 msgstr "更多关于我们"
 
@@ -19475,6 +19938,11 @@ msgstr "大多数教会活动都会重复：每周的主日崇拜、每两周星
 #, python-brace-format
 msgid "Most recently preached: {0}"
 msgstr "最近一次宣讲：{0}"
+
+#. Description of the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Most small churches pay each month. Choose Another Way if the IRS told you to pay more often, or to file Form 944 once a year."
+msgstr "大多数小教会每月缴款。如果IRS要求您缴得更频繁，或要求每年申报一次Form 944，请选择“其他方式”。"
 
 #, python-brace-format
 msgid "Most times a month as {0}"
@@ -19694,6 +20162,10 @@ msgstr "新跟进流程"
 msgid "New Form"
 msgstr "新表单"
 
+#, python-brace-format
+msgid "New Hire Report for {0}"
+msgstr "{0}的新聘人员报告"
+
 #. Label of a Sidebar Item
 #. Label of a chart in the People Workspace
 msgid "New Members"
@@ -19757,6 +20229,10 @@ msgstr "第一次来？{0}"
 msgid "New phone: {0}"
 msgstr "新电话：{0}"
 
+#, python-brace-format
+msgid "New tax rates: {0}. Payroll uses them from the next pay run on."
+msgstr "新税率：{0}。薪资从下一个发薪批次起使用。"
+
 #. Paragraph text in the Help Workspace
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
 msgstr "刚开始使用Churchit，或需要温习一下？本页说明在应用中各处通用的词语和操作。每个模块，例如人员或财务，都有自己的手册：从侧边栏中选择一个，或在该模块侧边栏中点击<b>主页</b>正下方的<b>手册</b>。在表单上，点击顶部的帮助图标即可打开该表单的手册。"
@@ -19764,6 +20240,10 @@ msgstr "刚开始使用Churchit，或需要温习一下？本页说明在应用�
 #. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
 msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
 msgstr "在 Churchit 找到或添加此人之前为“新建”。如果表单中隐藏的“网站”框被填写了（只有机器人会这样做），则为“垃圾信息”。垃圾信息联络卡会被保留，但不会被处理。“已撤回”的卡是空的，因为此人撤回了联系请求，或其个人资料已被删除。"
+
+#, python-brace-format
+msgid "New: {0}"
+msgstr "新增：{0}"
 
 msgid "Newest first"
 msgstr "最新的在前"
@@ -19864,6 +20344,10 @@ msgstr "未提供照片"
 msgid "No Regular Pay This Time"
 msgstr "本次没有固定薪酬"
 
+#. Label of the no_state_tax (Check) field in DocType 'Cit US Tax Answers'
+msgid "No State Tax Withheld"
+msgstr "不代扣州税"
+
 msgid "No Statements Made"
 msgstr "未生成明细"
 
@@ -19934,6 +20418,9 @@ msgstr "未找到此奉献款的已完成付款。"
 msgid "No contributions were recorded for this period."
 msgstr "此期间没有奉献记录。"
 
+msgid "No date yet"
+msgstr "尚无日期"
+
 msgid "No dates blocked."
 msgstr "没有不可服事的日期。"
 
@@ -19962,6 +20449,9 @@ msgstr "网站设置好发件的电子邮箱帐号之前，不会发出任何邮
 
 msgid "No family on file"
 msgstr "没有家庭记录"
+
+msgid "No federal tax is withheld, because the worker did not ask for it."
+msgstr "未代扣联邦税，因为同工没有要求。"
 
 msgid "No files yet"
 msgstr "还没有文件"
@@ -20119,6 +20609,10 @@ msgstr "任何开关都阻止不了同工把教会数据粘贴到 AI 工具中�
 
 msgid "No training"
 msgstr "不用于训练"
+
+#, python-brace-format
+msgid "No {0}"
+msgstr "无{0}"
 
 msgid "Nobody can run payroll until you give someone the Church Payroll Editor role profile."
 msgstr "在您把“教会薪资编辑”角色配置授予某人之前，没有人能办理薪资。"
@@ -20440,9 +20934,17 @@ msgstr "十一月"
 msgid "Now"
 msgstr "现在"
 
+#, python-brace-format
+msgid "Now {0}"
+msgstr "现在是{0}"
+
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "发送人数"
+
+#. Label of the numbers (HTML) field in DocType 'Cit Tax Table'
+msgid "Numbers"
+msgstr "数字"
 
 msgid "Numbers every page except the cover."
 msgstr "除封面外，每一页都编页码。"
@@ -20501,6 +21003,11 @@ msgstr "主礼人"
 #, python-brace-format
 msgid "Officiant: {0}"
 msgstr "主礼人：{0}"
+
+#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
+#. Tax Answers'
+msgid "Often none. Some states want it once you withhold federal tax."
+msgstr "通常没有。有些州在您代扣联邦税后会要求代扣州税。"
 
 #. Label of the old_parent (Link) field in DocType 'Cit Expense Type'
 #. Label of the old_parent (Link) field in DocType 'Cit Church'
@@ -20642,6 +21149,9 @@ msgstr "一次性"
 msgid "One address on a Person, Family or Missionary. The type says what kind of address it is; \"Mailing\" says whether the church sends mail there."
 msgstr "人员、家庭或宣教士的一个地址。类型说明是哪种地址；“邮寄”说明教会是否向该地址寄送信件。"
 
+msgid "One allowance on a Form W-4 from before 2020"
+msgstr "2020年以前的Form W-4上的一个免税额"
+
 #. Description of a DocType
 msgid "One answer to a Question Set published as a form, from the website."
 msgstr "问题集作为表单发布后，从网站收到的一份回答。"
@@ -20716,6 +21226,10 @@ msgstr "流程中的一个步骤。留空则适用于每个步骤。"
 msgid "One payday of one employer. Submitting it makes the pay slips final and takes the money out of the funds."
 msgstr "一个雇主的一个发薪日。提交后工资单定稿，钱从基金中支出。"
 
+#, python-brace-format
+msgid "One payment of {0}. It includes {1}."
+msgstr "一笔{0}的付款。其中包括{1}。"
+
 #. Description of a DocType
 msgid "One payment to make or one form to file for payroll. Record the payment to mark it as done."
 msgstr "薪资方面的一笔待付款项或一份待申报表格。记录付款后即标记为完成。"
@@ -20787,6 +21301,9 @@ msgstr "发到共用电话号码的一条短信也会送达{0}。"
 #. Description of a DocType
 msgid "One way a song is played: its key, tempo and ChordPro chart."
 msgstr "诗歌的一种演奏方式：调性、速度和ChordPro谱。"
+
+msgid "One-Time Pay and Corrections"
+msgstr "一次性薪酬和更正"
 
 #. Label of a Sidebar Item
 msgid "Online Donations"
@@ -21015,9 +21532,20 @@ msgstr "仅限本地或零留存模型"
 msgid "Only if it is not the employer's usual one."
 msgstr "仅当它不是雇主通常使用的类型时填写。"
 
+#. Description of the 'Withhold Federal Income Tax' (Check) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Only if the pastor asks for it on a signed Form W-4."
+msgstr "仅当牧师在签好字的Form W-4上提出要求时。"
+
+msgid "Only if there is none for this worker."
+msgstr "仅当这位同工没有这项时。"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
 msgstr "只有具有“教会惩戒”角色的领袖，例如牧师、长老和执事，才能看到惩戒个案。"
+
+msgid "Only needed when the rates of Churchit are late or wrong."
+msgstr "仅当Churchit的税率迟到或有误时才需要。"
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "只允许有一个教会记录。请在教会功能中启用多教会，才能添加分堂。"
@@ -21301,6 +21829,9 @@ msgstr "请打开链接，核对名单，然后用“另存为”将其保存为
 msgid "Open the member app from your home screen."
 msgstr "从主屏幕打开会友应用。"
 
+msgid "Open the official tables"
+msgstr "打开官方税表"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Open the page under <b>Web Pages</b>. The home page is made of blocks (see The home page). On the other pages, the content is in <b>Main Section (HTML)</b>, a template that reads your published records, so the page stays up to date by itself. If you'd rather write a page by hand, change <b>Content Type</b> to Rich Text or Markdown. Styles for one page go in the <b>Custom CSS</b> tab, while the look of the whole site is the Website Theme."
 msgstr "在<b>网站网页</b>下打开该页面。主页由区块组成（见“主页”）。在其他页面上，内容位于<b>主节（HTML）</b>中。它是一个读取您已发布记录的模板，因此页面会自动保持最新。若要改为手动编写页面，请把<b>内容类型</b>改为富文本或Markdown。单个页面的样式放在<b>自定义样式</b>标签页中。整个网站的外观由网站主题决定。"
@@ -21376,6 +21907,9 @@ msgstr "可选择把此聚会关联到某个事工。如果此聚会要显示在
 msgid "Or update online:"
 msgstr "或在线更新："
 
+msgid "Ordained, licensed or commissioned, and doing a minister's work. If not, choose Other Staff."
+msgstr "经按立、持牌照或受委任，并从事传道人工作。否则请选择“其他同工”。"
+
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
@@ -21404,10 +21938,17 @@ msgstr "其他教会（名称）"
 msgid "Other Email"
 msgstr "其他电子邮箱"
 
+#. Label of the other_income (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Other Income for a Year"
+msgstr "全年其他收入"
+
 #. Label of the other_names_section (Section Break) field in DocType 'Cit
 #. Person'
 msgid "Other Names"
 msgstr "其他名字"
+
+msgid "Other Numbers"
+msgstr "其他数字"
 
 #. Label of the other_person (Link) field in DocType 'Cit Possible Duplicate'
 msgid "Other Person"
@@ -21423,12 +21964,20 @@ msgstr "另一人员姓名"
 msgid "Other Phone Number"
 msgstr "其他电话号码"
 
+#. Option for the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Other Staff"
+msgstr "其他同工"
+
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "其他奉献方式"
+
+msgid "Other Withheld"
+msgstr "其他代扣"
 
 #. Description of the 'Related Documents' (Table) field in DocType 'Cit
 #. Missionary'
@@ -21636,6 +22185,11 @@ msgstr "粘贴或口述粗略的笔记。保存草稿之前，不会保存任何
 msgid "Pastor"
 msgstr "牧师"
 
+#. Option for the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Pastor or Other Minister"
+msgstr "牧师或其他传道人"
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Pastoral Care Watch List"
@@ -21828,6 +22382,13 @@ msgstr "薪资相关待付款项"
 msgid "Payroll Register"
 msgstr "薪资汇总表"
 
+#. Label of a Sidebar Item
+msgid "Payroll Settings"
+msgstr "薪资设置"
+
+msgid "Payroll Settings apply to every church. Only someone who works across every church can change them."
+msgstr "薪资设置适用于所有教会。只有管理所有教会的人才能更改。"
+
 #. Title of the Form Tour 'Payroll Worker'
 msgid "Payroll Worker"
 msgstr "受薪同工"
@@ -21844,6 +22405,11 @@ msgstr "薪资在系统管理员开启之前一直是关闭的，因为开启会
 #. Success message of the Module Onboarding 'Church Payroll'
 msgid "Payroll is set up. Each pay run takes the money out of the funds and lists what is still to pay."
 msgstr "薪资已设置完成。每个发薪批次会从基金中扣款，并列出仍待支付的款项。"
+
+#. Option for the 'The Pastor's Own Social Security' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Pays It"
+msgstr "自行缴纳"
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Online Donation'
@@ -23171,6 +23737,11 @@ msgctxt "Chart label: quarter and year"
 msgid "Q{0} {1}"
 msgstr "{1}年第{0}季度"
 
+#. Description of the 'Religious Order, Form 4029, Visa or Overseas Work'
+#. (Check) field in DocType 'Cit US Tax Answers'
+msgid "Rare. You then type this worker's tax yourself on each pay run."
+msgstr "少见。这样，每个发薪批次中这位同工的税由您自己填写。"
+
 #. Label of the rates (JSON) field in DocType 'Cit Tax Table'
 msgid "Rates"
 msgstr "税率"
@@ -23635,6 +24206,10 @@ msgstr "交接"
 #. Label of the released_by (Link) field in DocType 'Cit Event Check-In'
 msgid "Released By"
 msgstr "放行人"
+
+#. Label of the is_rare_case (Check) field in DocType 'Cit US Tax Answers'
+msgid "Religious Order, Form 4029, Visa or Overseas Work"
+msgstr "宗教修会、Form 4029、签证或海外工作"
 
 msgid "Reload"
 msgstr "刷新"
@@ -24749,6 +25324,9 @@ msgstr "对已用邮件发送的明细再次发送"
 msgid "Send by"
 msgstr "发送方式"
 
+msgid "Send it the way they ask for it."
+msgstr "按对方要求的方式寄送。"
+
 #. Description of the Onboarding Step 'Church Emails'
 msgid "Send one email or text to everyone whose Status is Active, to the active members only, to a Group, to a smart list or to people you choose. Each person gets their own copy, and an email has a link to unsubscribe. The list of who receives it is worked out when you send it."
 msgstr "向所有状态为“活跃”的人员、仅向活跃会友、向一个小组、向智能名单或向您选定的人员发送一封邮件或一条短信。每个人都会收到自己的一份副本，邮件中附有退订链接；收件人在您发送时才确定。"
@@ -25542,6 +26120,16 @@ msgstr "开始日期"
 msgid "Since a Frappe 16 update in October 2026, Frappe turns on AI access (MCP) for every site. Churchit turned it off on this site and keeps it off until you turn on AI in Church AI Settings."
 msgstr "自2026年10月的一次Frappe 16更新起，Frappe会为每个站点开启AI访问（MCP）。Churchit已在此站点关闭它，并会保持关闭，直到您在教会AI设置中开启AI。"
 
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Single or Married Filing Separately"
+msgstr "单身或夫妻分开报税"
+
+#. Option for the 'Marital Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Single, or Married at the Higher Single Rate"
+msgstr "单身，或已婚但按较高的单身税率"
+
 #. Label of the site_key (Password) field in DocType 'Cit Connected Site'
 msgid "Site Key"
 msgstr "网站密钥"
@@ -25638,6 +26226,9 @@ msgstr "因此："
 msgid "Social Post"
 msgstr "社交媒体帖子"
 
+msgid "Social Security and Medicare"
+msgstr "社安税和Medicare税"
+
 msgid "Some answers are for someone who is not on this registration."
 msgstr "部分答案对应的人不在本次报名中。"
 
@@ -25647,6 +26238,10 @@ msgstr "有些应用只发送卡，不关联任何会友。它们在此列表中
 
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
 msgstr "此报表中的一些教会已把其记录排除在Churchit的AI功能之外。请在“教会”过滤条件中选择未排除的教会。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Some cities, counties and school districts have their own tax. Add it to Regular Pay as <b>Local Tax</b>, with the office that gets it in <b>Owed To</b>."
+msgstr "有些市、县和学区另有自己的税。请在固定薪酬中添加<b>Local Tax</b>，并在<b>应付给</b>中写上收税的单位。"
 
 msgid "Some events are open only to members who sign in."
 msgstr "部分聚会仅向已登录的会友开放。"
@@ -25809,6 +26404,9 @@ msgstr "配偶"
 msgid "Sr."
 msgstr "Sr."
 
+msgid "Staff"
+msgstr "同工"
+
 #. Label of a Sidebar Item
 msgid "Staff Chat"
 msgstr "同工聊天"
@@ -25880,6 +26478,9 @@ msgstr "从第一位收件人开始。"
 #. Label of the state (Data) field in DocType 'Cit People Import'
 msgid "State"
 msgstr "状态"
+
+msgid "State Tax"
+msgstr "州税"
 
 #. Label of the state (Data) field in DocType 'Cit Payroll Worker'
 msgid "State or Province"
@@ -25978,6 +26579,21 @@ msgstr "保持联系"
 #. Label of the step (Data) field in DocType 'Cit Pathway Step'
 msgid "Step"
 msgstr "步骤"
+
+#. Description of the 'Other Income for a Year' (Currency) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Step 4(a) of the form."
+msgstr "表格的Step 4(a)。"
+
+#. Description of the 'Deductions for a Year' (Currency) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Step 4(b) of the form."
+msgstr "表格的Step 4(b)。"
+
+#. Description of the 'Extra Withholding Each Payday' (Currency) field in
+#. DocType 'Cit US Tax Answers'
+msgid "Step 4(c) of the form, or line 6 of a form from before 2020."
+msgstr "表格的Step 4(c)，或2020年以前表格的第6行。"
 
 #. Option for the 'When' (Select) field in DocType 'Cit Follow-up Action'
 #. Option for the 'Event' (Select) field in DocType 'Cit Follow-up Action Run'
@@ -26095,6 +26711,9 @@ msgstr "订阅"
 msgid "Subscribe to the podcast"
 msgstr "订阅播客"
 
+msgid "Such as Christmas gift"
+msgstr "例如：圣诞礼金"
+
 msgid "Such as John 3:16-18"
 msgstr "例如约翰福音3:16-18"
 
@@ -26102,6 +26721,16 @@ msgstr "例如约翰福音3:16-18"
 #. Item'
 msgid "Such as John 3:16-18."
 msgstr "例如约翰福音3:16-18。"
+
+#. Description of the 'Decided By' (Data) field in DocType 'Cit US Tax Answers'
+msgid "Such as the elders' meeting."
+msgstr "例如长老会议。"
+
+#. Description of the 'How to Work Out the State Tax' (Data) field in DocType
+#. 'Cit US Tax Answers'
+#, python-format
+msgid "Such as: 2.0% of pay, Form A-4. The pay run shows it beside the amount."
+msgstr "例如：薪酬的2.0%，Form A-4。发薪批次会把它显示在金额旁边。"
 
 #. Label of the suffix (Select) field in DocType 'Cit People Import'
 #. Label of the suffix (Select) field in DocType 'Cit Person'
@@ -26264,6 +26893,12 @@ msgstr "请在下次付给{0}的款项中扣除"
 msgid "Take-Home Pay"
 msgstr "实发工资"
 
+msgid "Taken off, everyone else"
+msgstr "扣减额：其他人"
+
+msgid "Taken off, married filing jointly"
+msgstr "扣减额：夫妻联合报税"
+
 msgid "Tap Share, then Add to Home Screen."
 msgstr "点按“共享”，然后点按“添加到主屏幕”。"
 
@@ -26331,15 +26966,43 @@ msgstr "税号末四位：{0}"
 msgid "Tax ID: {0}"
 msgstr "税号：{0}"
 
+#. Label of the tax_table (Link) field in DocType 'Cit Pay Run'
+msgid "Tax Table"
+msgstr "税率表"
+
+#, python-brace-format
+msgid "Tax Table {0}"
+msgstr "{0}年税率表"
+
+#. Label of a Sidebar Item
+msgid "Tax Tables"
+msgstr "税率表"
+
+msgid "Tax Year"
+msgstr "纳税年度"
+
 #. Label of the tax_year_starts_on (Date) field in DocType 'Cit Payroll
 #. Employer'
 #. Title of a step in the Form Tour 'Payroll Employer'
 msgid "Tax Year Starts On"
 msgstr "纳税年度开始日"
 
+#, python-brace-format
+msgid "Tax rates: {0}."
+msgstr "税率：{0}。"
+
 #. Label of the taxable_base (Currency) field in DocType 'Cit Pay Slip Line'
 msgid "Taxable Base"
 msgstr "计税基数"
+
+#. Label of the taxable_pay (Currency) field in DocType 'Cit Pay Slip'
+msgid "Taxable Pay"
+msgstr "应税薪酬"
+
+#. Label of the tax_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Taxes"
+msgstr "税款"
 
 #. Group in Cit Ministry's connections
 msgid "Team"
@@ -26821,6 +27484,10 @@ msgstr "教会通讯录不会列出未勾选<b>在通讯录中显示</b>的小�
 msgid "The Church Manager and Church Finance roles alone don't give access to pay. A System Manager can still read pay in the database."
 msgstr "教会管理员和教会财务角色本身不能查看薪资。系统管理员仍可以在数据库中读取薪资。"
 
+#. Label of the us_pays_irs (Select) field in DocType 'Cit Payroll Employer'
+msgid "The Church Pays the IRS"
+msgstr "教会向IRS缴款的频率"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
 msgstr "教会记录保存您教会的详细信息：名称和缩写、地址、电话和邮箱、简介文字、使命宣言、经节、图片，以及默认圣经译本等设置。Churchit 会在网站、周报、教会通讯录、奉献明细和邮件中使用这些信息。设置向导会询问教会的名称、邮箱和电话，并用名称的首字母生成缩写。之后请打开教会记录，填写其余内容。要了解每个字段的含义，请在教会表单上点击<b>...</b>，再点击<b>开始导览</b>。"
@@ -26892,6 +27559,9 @@ msgstr "网站的“寻找小组”页面列出来访者可以加入的小组（
 msgid "The Follow-up Cards list opens with the open cards, soonest due first. Clear the Status filter to see closed cards. If a Connection Card started the card, its reason shows the interests the guest ticked and their message."
 msgstr "跟进卡列表打开时显示未关闭的卡片，最先到期的排在前面。清除状态过滤条件即可查看已关闭的卡片。由联络卡开启的卡片会把访客勾选的兴趣和访客的留言显示为原因。"
 
+msgid "The Form W-4 can't be signed on a day to come."
+msgstr "Form W-4的签署日期不能是将来的日期。"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Foundations module holds what your church is and believes: the Church record with its name, address and settings, your statement of beliefs, and the weekly numbers of church life. It also explains how Churchit works when one organization has more than one church, how to send records to other systems, and how Churchit uses AI when your church turns it on."
 msgstr "“根基”模块保存您教会的身份和信仰：包含名称、地址和设置的教会记录，您的信条，以及教会生活的每周统计数字。它还说明当一个机构有多个教会时Churchit如何运作、如何把记录发送到其他系统，以及当您的教会开启AI时Churchit如何使用AI。"
@@ -26938,6 +27608,10 @@ msgstr "家庭主要联系人成为该家庭的主要联系人。标记为孩子
 #. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
 msgid "The ID of the reply in another app, such as Evangelizeit, that sent this card."
 msgstr "发送此卡的其他应用（例如 Evangelizeit）中的回复编号。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
+msgstr "IRS每年订定新税率。Churchit会在十二月自动获取，<b>税率表</b>（在“设置”文件夹中）显示已有哪些年份。您可以在<b>薪资设置</b>中关闭此功能。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -26988,6 +27662,14 @@ msgstr "总务模块帮助您管理教会建筑和教会办公室。用它来预
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Operations workspace starts with the work that's waiting for you. <b>Open Tasks</b> shows how many tasks aren't Completed. <b>Booking Requests</b> shows how many room bookings are waiting for a decision (Requested or Conflict) and opens them as a table. <b>Tasks Board</b> shows the open tasks as cards, with a column for each status."
 msgstr "总务工作区首先显示等您处理的工作。<b>未关闭的任务</b>显示有多少任务尚未完成。<b>预订申请</b>显示有多少房间预订在等待决定（已申请或冲突），并以表格打开它们。<b>任务看板</b>以卡片形式显示未关闭的任务，每个状态一列。"
+
+#. Label of the own_social_security (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "The Pastor's Own Social Security"
+msgstr "牧师本人的社安税"
+
+msgid "The Payroll Register has the numbers. Wait until after the last payday of the quarter."
+msgstr "薪资汇总表中有这些数字。请等到本季度最后一个发薪日之后再办理。"
 
 msgid "The Payroll Register is not made in the background, because other users could open the copy. Untick Export in Background and download it again."
 msgstr "薪资汇总表不在后台生成，因为其他用户可能打开那份副本。请取消勾选“后台导出”后重新下载。"
@@ -27158,6 +27840,10 @@ msgstr "回答中省略了{0}。"
 msgid "The answers could not be read."
 msgstr "无法读取答案。"
 
+#. Description of the 'From Date' (Date) field in DocType 'Cit US Tax Answers'
+msgid "The answers count for each payday from this day on."
+msgstr "这些信息适用于从这一天起的每个发薪日。"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The app can also end the connection itself. The site then shows <b>Stopped by the app</b>, and the people who can approve it get a notice."
 msgstr "应用也可以自行结束连接。此时网站会显示<b>已被应用停止</b>，可以批准它的人会收到通知。"
@@ -27212,9 +27898,18 @@ msgstr "生成此奉献批次的奉献导入批次。"
 msgid "The birth date a member gives on the Personal Details page. Saving it records or changes the Birth life event."
 msgstr "会友在个人资料页面上填写的出生日期。保存后会记录或更改“出生”人生大事。"
 
+#. Description of the 'Two Jobs' (Check) field in DocType 'Cit US Tax Answers'
+msgid "The box in Step 2(c) of the form."
+msgstr "表格Step 2(c)中的方框。"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "<b>我想要</b>下面的勾选框来自联络卡兴趣列表，默认有：加入小组、在团队中服事、了解得救、了解受洗、了解会籍和与牧师交谈。您可以重命名、删除或添加自己的选项。要在访客勾选某一项时启动跟进流程，请在该流程中添加带有此兴趣的“联络卡”触发条件。"
+
+#. Description of the 'All Rates' (Section Break) field in DocType 'Cit Tax
+#. Table'
+msgid "The calculation reads these. The numbers above come from them."
+msgstr "计算时读取这些内容。上面的数字由此得出。"
 
 msgid "The call is not valid."
 msgstr "该调用无效。"
@@ -27284,6 +27979,10 @@ msgstr "该孩子也不会得到新的登录帐号：您不能邀请该孩子加
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "受限制人员不得接走的孩子。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The church also registers with the state, sends it the tax and files the state's returns. The state's website tells you when."
+msgstr "教会还要向州政府登记、缴纳税款并申报州的报税表。州的网站会告诉您时间。"
 
 #. Description of a DocType
 msgid "The church as an employer: its country, who works out the tax, and the expense types that pay comes from."
@@ -27366,6 +28065,11 @@ msgstr "共享此记录的教会。如果关闭共享，此记录将归还给该
 
 msgid "The church uses AI now."
 msgstr "教会目前使用AI。"
+
+#. Description of the 'The Pastor's Own Social Security' (Select) field in
+#. DocType 'Cit US Tax Answers'
+msgid "The church withholds none either way."
+msgstr "两种情况下教会都不代扣。"
 
 #. Description of the 'Legal Name' (Data) field in DocType 'Cit Payroll
 #. Employer'
@@ -27469,6 +28173,11 @@ msgstr "任务到期的前一天，分配给该任务的每个人都会收到一
 msgid "The day the Status changed to Inactive."
 msgstr "状态变为“不活跃”的日期。"
 
+#. Description of the 'Approved On' (Date) field in DocType 'Cit Pay Slip Line'
+#. Description of the 'Approved On' (Date) field in DocType 'Cit Regular Pay'
+msgid "The day the church approved this amount, if the tax depends on it."
+msgstr "教会批准这笔金额的日期（如果税额取决于它）。"
+
 #. Description of the 'Date' (Datetime) field in DocType 'Cit Collection'
 msgid "The day the gifts were received. Giving statements count gifts by this day."
 msgstr "收到奉献款的日期。奉献明细按此日期统计奉献款。"
@@ -27560,6 +28269,14 @@ msgstr "家庭勾选要签到的人，有多个聚会时选择一个聚会，然
 #. Description of a step in the Form Tour 'Family'
 msgid "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. If the Primary Contact changes, so does the first name after the dash."
 msgstr "家庭名称，通常是主要联系人的姓和名，例如“Doe - John”。如果主要联系人变更，短横线后的名字也会随之变更。"
+
+#, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for: {1}."
+msgstr "联邦税依据{0}年IRS税表中的这一类别：{1}。"
+
+#, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for: {1}. It includes {2} more on each payday, as the worker asked."
+msgstr "联邦税依据{0}年IRS税表中的这一类别：{1}。其中按同工的要求，每个发薪日多扣{2}。"
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The feed holds the published events from one month ago to six months ahead, with their address, description and online meeting link. It covers the church that the page shows, but not its branch churches."
@@ -28056,6 +28773,10 @@ msgstr "教会给此记录打电话或发短信时使用的号码。"
 msgid "The office has not answered yet. You will get a message when it does."
 msgstr "办公室尚未回复。回复后您会收到消息。"
 
+#, python-brace-format
+msgid "The official page did not give the tables for {0}. Type each amount from them."
+msgstr "官方页面没有给出{0}年的税表。请照税表逐一填写金额。"
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The official registered name of the church, if it's different from the common name. It shows in the header of each church card on the public Locations page and on the home page."
 msgstr "教会正式注册的名称（如果与常用名称不同）。它显示在公开的“地点”页面上每张教会卡片的标题处，以及主页上。"
@@ -28123,6 +28844,10 @@ msgstr "此邮箱的密码。Gmail、Google Workspace 和 Yahoo 只接受<strong
 #. Paragraph text in the Manual: People Workspace
 msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. This also gives the desk to a leader who is only a member, and it opens on the Discipline Case list."
 msgstr "牧师、长老和执事通过其岗位获得教会惩戒角色配置。当有登录帐号的人在其人员记录的<b>岗位</b>表中担任<b>Pastor</b>、<b>Elder</b>或<b>Deacon</b>岗位时，其登录帐号获得该配置。岗位结束时，登录帐号失去该配置。只是会友的领袖也可以这样获得工作台权限，并且会直接打开惩戒个案列表。"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The pay run shows the tax of each worker in columns. Click a name to see why the amounts are what they are. There you can also add <b>One-Time Pay and Corrections</b>, such as a Christmas gift. A gift from the church to the pastor is taxed like other pay. Add it to a regular payday: on a pay run of its own, the federal tax can come out too low."
+msgstr "发薪批次分栏显示每位同工的税款。点击姓名可以查看金额为何如此。您还可以在那里添加<b>一次性薪酬和更正</b>，例如圣诞礼金。教会给牧师的礼金要像其他薪酬一样征税。请把它加到常规发薪日：如果单独做一个发薪批次，算出的联邦税可能偏低。"
 
 #. Description of the 'Taxable Base' (Currency) field in DocType 'Cit Pay Slip
 #. Line'
@@ -28432,6 +29157,9 @@ msgstr "预置网页“我们如何使用AI”用浅白的话告诉教会您如�
 msgid "The state of a prayer request: for example Requested or Answered."
 msgstr "代祷事项的状态：例如已申请或已蒙应允。"
 
+msgid "The state tax is the amount that somebody looked up and typed."
+msgstr "州税是有人查出并填写的金额。"
+
 #, python-brace-format
 msgid "The suggestion adds: {0}."
 msgstr "建议添加了：{0}。"
@@ -28495,6 +29223,11 @@ msgstr "诗歌标题。此项必填。"
 #. Description of the 'Pledged Amount' (Currency) field in DocType 'Cit Pledge'
 msgid "The total amount promised for the whole campaign."
 msgstr "整个认献计划承诺的总金额。"
+
+#. Description of the 'Credits for a Year' (Currency) field in DocType 'Cit US
+#. Tax Answers'
+msgid "The total of Step 3 of the form."
+msgstr "表格Step 3的合计。"
 
 #. Description of a DocType
 msgid "The total that one collection gave to one fund."
@@ -28664,6 +29397,10 @@ msgid "There is a Correction for this payday. Cancel that one first."
 msgstr "这个发薪日有一个更正批次。请先取消它。"
 
 #, python-brace-format
+msgid "There is a final pay slip of {0}, so the answers of that day stay. Add new answers from {1} or later."
+msgstr "{0}已有一张定稿的工资单，所以那天的税务信息保持不变。请从{1}或更晚的日期起添加新信息。"
+
+#, python-brace-format
 msgid "There is already a belief called {0}. Give this belief another name."
 msgstr "已有名为{0}的信条。请为此信条另取一个名称。"
 
@@ -28688,24 +29425,16 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "已有一位名为{0}的宣教士。请给这位宣教士另取一个名称。"
 
 #, python-brace-format
-msgid "There is already a pay run for this payday: {0}. Open that one."
-msgstr "该发薪日已有一个发薪批次：{0}。请打开它。"
-
-#, python-brace-format
 msgid "There is already a pathway called {0}. Give this pathway another name."
 msgstr "已有名为{0}的成长路径。请为此路径另取一个名称。"
 
 #, python-brace-format
+msgid "There is already a pay run for this payday: {0}. Open that one."
+msgstr "该发薪日已有一个发薪批次：{0}。请打开它。"
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "已经有名为{0}的房间。请给此房间另取一个名称。"
-
-#, python-brace-format
-msgid "There is already an Opening run for this month: {0}. Open that one."
-msgstr "该月已有一个期初批次：{0}。请打开它。"
-
-#, python-brace-format
-msgid "There is already an employer called {0}."
-msgstr "已经有一个名为{0}的雇主。"
 
 #, python-brace-format
 msgid "There is already a sermon series called {0}. Give this series another name."
@@ -28714,6 +29443,14 @@ msgstr "已有名为{0}的讲道系列。请为此系列另取一个名称。"
 #, python-brace-format
 msgid "There is already a vendor called {0}. Give this vendor another name."
 msgstr "已有名为{0}的收款方。请为此收款方另取一个名称。"
+
+#, python-brace-format
+msgid "There is already an Opening run for this month: {0}. Open that one."
+msgstr "该月已有一个期初批次：{0}。请打开它。"
+
+#, python-brace-format
+msgid "There is already an employer called {0}."
+msgstr "已经有一个名为{0}的雇主。"
 
 msgid "There is no church yet. Create the church record first."
 msgstr "还没有教会。请先创建教会记录。"
@@ -28727,6 +29464,9 @@ msgstr "您的资料中没有电子邮箱，因此无法在此选择邮件。请
 #, python-brace-format
 msgid "There is no guide on that topic. The topics are: {0}."
 msgstr "没有关于该主题的指南。可用主题有：{0}。"
+
+msgid "There is no pay this time, so there is no pay slip."
+msgstr "本次没有薪酬，因此没有工资单。"
 
 #, python-brace-format
 msgid "There is nothing to print. {0} was not paid on this payday."
@@ -28755,6 +29495,10 @@ msgstr "这些金额已定稿。如有错误，请在下一个批次中更正。
 #, python-brace-format
 msgid "These are not questions of this Question Set: {0}"
 msgstr "以下不是此问题集中的问题：{0}"
+
+#, python-brace-format
+msgid "These are the same rates as in {0}. Use them all the same?"
+msgstr "这些税率与{0}相同。仍要使用吗？"
 
 #, python-brace-format
 msgid "These dates overlap {0}. Budget reports show one budget at a time, so spending is split across them."
@@ -28836,6 +29580,12 @@ msgstr "第三"
 
 msgid "This Payday"
 msgstr "本次发薪"
+
+msgid "This Run"
+msgstr "本批次"
+
+msgid "This Table"
+msgstr "本表"
 
 msgid "This Year"
 msgstr "本年度"
@@ -29316,6 +30066,10 @@ msgid "This will permanently delete <strong>ALL</strong> records in:"
 msgstr "这将永久删除以下各项中的<strong>所有</strong>记录："
 
 #, python-brace-format
+msgid "This worker already has tax answers from {0}. Change those."
+msgstr "这位同工已有从{0}起的税务信息。请修改那一份。"
+
+#, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "此{0}属于另一个教会。"
 
@@ -29378,6 +30132,11 @@ msgstr "勾选要保存的每项修正。每个人员的保存方式与在表单
 
 msgid "Tick everyone who came. The rest are marked absent."
 msgstr "请勾选所有到场的人。其余的人会标记为缺席。"
+
+#. Description of the 'Filed Form 941 Before' (Check) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Tick it if the church has filed this quarterly form at any time."
+msgstr "如果教会任何时候申报过这张季度表格，请勾选。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Tick people in the Person list or a saved list, then open <b>Actions</b>:"
@@ -29887,6 +30646,13 @@ msgstr "预算总计"
 msgid "Total Cost"
 msgstr "总成本"
 
+msgid "Total Due"
+msgstr "应付总额"
+
+#, python-brace-format
+msgid "Total Due includes {0}."
+msgstr "应付总额包括{0}。"
+
 #. Label of the total_expenses (Currency) field in DocType 'Cit Ministry'
 msgid "Total Expenses"
 msgstr "总支出"
@@ -30080,6 +30846,10 @@ msgstr "开启或关闭公开 /give 网页上的奉献表单。关闭时，访�
 msgid "Twice a Month"
 msgstr "每月两次"
 
+#. Label of the has_two_jobs (Check) field in DocType 'Cit US Tax Answers'
+msgid "Two Jobs"
+msgstr "两份工作"
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "详细信息标签页上的两个勾选框决定公众能看到什么："
@@ -30167,6 +30937,9 @@ msgstr "只填写其税号的最后四位。完整号码请保存在签过名的
 msgid "Type only the last {0} digits of the tax ID."
 msgstr "只填写税号的最后{0}位。"
 
+msgid "Type the day the Form W-4 was signed, and the filing status on it."
+msgstr "请填写Form W-4的签署日期，以及表上的报税身份。"
+
 msgid "Type the day you paid or filed it first."
 msgstr "请先填写您付款或申报的日期。"
 
@@ -30193,6 +30966,14 @@ msgstr "类型："
 #. Label of the is_typed (Check) field in DocType 'Cit Pay Slip Line'
 msgid "Typed for This Payday"
 msgstr "为本次发薪填写"
+
+#. Label of the us_state (Autocomplete) field in DocType 'Cit Payroll Employer'
+msgid "US State"
+msgstr "美国州"
+
+#. Label of a Sidebar Item
+msgid "US Tax Answers"
+msgstr "美国税务信息"
 
 #, python-brace-format
 msgid "Un-published {0}"
@@ -30230,6 +31011,11 @@ msgstr "撤销"
 
 msgid "Undo check-in"
 msgstr "撤销签到"
+
+#. Label of the us_section (Section Break) field in DocType 'Cit Payroll
+#. Employer'
+msgid "United States"
+msgstr "美国"
 
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #. Option for the 'Gender' (Select) field in DocType 'Cit Rock RMS Import'
@@ -30430,6 +31216,9 @@ msgstr "在Churchit中使用AI"
 msgid "Use Category"
 msgstr "采用类别"
 
+msgid "Use EFTPS, IRS Direct Pay or the IRS business tax account."
+msgstr "请使用EFTPS、IRS Direct Pay或IRS企业税务账户。"
+
 #. Title of a step in the Form Tour 'Email Domain Setup'
 msgid "Use IMAP"
 msgstr "使用IMAP"
@@ -30449,6 +31238,9 @@ msgstr "使用TLS"
 
 msgid "Use These Lines on Every Payday"
 msgstr "每个发薪日都使用这些明细行"
+
+msgid "Use These Rates"
+msgstr "使用这些税率"
 
 msgid "Use This Mapping"
 msgstr "使用此映射"
@@ -30504,6 +31296,9 @@ msgstr "使用推荐列表"
 
 msgid "Use the pickup code on the name tag to collect your children."
 msgstr "请用名牌上的接送码接孩子。"
+
+msgid "Use the state's own website."
+msgstr "请使用该州自己的网站。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Use this for gifts made on Stripe's own pages, such as recurring gifts. Churchit already has the gifts from your Give page."
@@ -30716,6 +31511,10 @@ msgstr "志愿者报名"
 msgid "Volunteers who can't come can ask someone else to take their place. On the Serving page, or on the page the request email opens, they click <b>Ask someone else</b> and choose a person. The list shows only people in that position who are free then."
 msgstr "不能前来的义工可以请别人代替。在“服事”页面上，或在邀请邮件打开的页面上，点击<b>请其他人代替</b>并选择一个人。列表只显示该岗位中当时有空的人员。"
 
+#. Label of the w4_signed_on (Date) field in DocType 'Cit US Tax Answers'
+msgid "W-4 Signed On"
+msgstr "W-4签署日期"
+
 #. Description of a step in the Form Tour 'Payroll Employer'
 msgid "Wages and salaries leave the fund of this expense type, such as Salaries and Wages.<br><br><b>Select an Expense Type to continue.</b>"
 msgstr "工资和薪金从此支出类型的基金中支出，例如“工资薪金”。<br><br><b>请选择支出类型以继续。</b>"
@@ -30803,6 +31602,10 @@ msgstr "观看直播"
 
 msgid "Watch the video"
 msgstr "观看视频"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "We checked these pages and rules in December 2026. States change them, so confirm yours."
+msgstr "我们在2026年12月核对过这些网页和规则。各州可能会改动，请您自行确认。"
 
 msgid "We commend them to your fellowship and care, and pray that the Lord may bless your ministry together. Please receive them with the love of Christ."
 msgstr "我们将这位肢体托付给贵教会的团契与关怀，并祈求主赐福你们今后一同的服事。请以基督的爱接纳他/她。"
@@ -30993,6 +31796,10 @@ msgstr "做得好！您的教会设置已经顺利起步。"
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers can read it. AI never changes the request; a person decides."
 msgstr "AI对新代祷事项或关怀请求给出的建议：其类型、紧急程度、发现的标记，以及（对于代祷事项）面向全教会的措辞。只有教会牧养关怀、教会管理员和系统管理员可以阅读。AI从不更改请求，由人来决定。"
 
+#. Description of a DocType
+msgid "What Churchit has to know to work out the tax of one worker in the United States. A change is a new record with a later From Date, so an old payday keeps its answers."
+msgstr "Churchit计算美国一位同工的税款所需的信息。任何更改都是一条开始日期更晚的新记录，所以以前的发薪日保留原来的信息。"
+
 #. Title of a step in the Form Tour 'Care Request'
 msgid "What Is Needed"
 msgstr "需要什么帮助"
@@ -31020,6 +31827,9 @@ msgstr "以计薪期间的最后一天为准，而不是发薪日。如果您在
 
 msgid "What happened, for whoever reads this card later."
 msgstr "发生了什么，供以后查看此卡片的人参考。"
+
+msgid "What is owed changed while this page was open. Reload it and try again."
+msgstr "本页打开期间，应付金额已发生变化。请重新加载后再试。"
 
 msgid "What is the need?"
 msgstr "有什么需要？"
@@ -31356,6 +32166,10 @@ msgstr "教会取得该资产的时间。可用于折旧和保险记录。"
 msgid "When the gateway confirms a payment, Churchit checks what the gateway charged against the Online Donation:"
 msgstr "支付网关确认付款时，Churchit会将网关扣款的金额与在线奉献记录进行比较："
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "When the pastor gives you a new Form W-4, open the worker, then <b>US Tax Answers</b>. Click <b>Change from a Later Day</b>, type the day from which the new answers count, change them and save. Paydays before that day keep the old answers."
+msgstr "当牧师交给您新的Form W-4时，打开同工记录，再打开<b>美国税务信息</b>。点击<b>从以后某日起更改</b>，填写新信息开始生效的日期，修改后保存。在那天之前的发薪日仍按旧信息。"
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -31516,6 +32330,11 @@ msgstr "税率的公布出处。"
 #. Description of the 'License' (Data) field in DocType 'Cit Bible Translation'
 msgid "Where the translation's terms of use are published."
 msgstr "该译本使用条款的发布地址。"
+
+#. Description of the 'US State' (Autocomplete) field in DocType 'Cit Payroll
+#. Employer'
+msgid "Where the workers do their work."
+msgstr "同工工作的地点。"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Where these details show:"
@@ -31743,6 +32562,9 @@ msgstr "原因"
 msgid "Why It Failed"
 msgstr "失败原因"
 
+msgid "Why These Amounts"
+msgstr "为什么是这些金额"
+
 #. Description of the 'Override Reason' (Small Text) field in DocType 'Cit
 #. Event Check-In'
 msgid "Why a Church Manager released the person to someone a Pickup Restriction names."
@@ -31794,6 +32616,11 @@ msgstr "已撤回"
 #. Option for the 'Kind' (Select) field in DocType 'Cit Regular Pay'
 msgid "Withheld"
 msgstr "代扣"
+
+#. Label of the withhold_federal_tax (Check) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Withhold Federal Income Tax"
+msgstr "代扣联邦所得税"
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
 msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
@@ -32131,6 +32958,9 @@ msgstr "如果某一行有误，您可以更正。"
 msgid "You can do the same on the payment's own page. Open it from the <b>Payments and Forms</b> list."
 msgstr "在该付款自己的页面上也可以这样做。请从<b>付款与表格</b>列表中打开它。"
 
+msgid "You can enter the rates of last year, this year or next year."
+msgstr "您可以输入去年、今年或明年的税率。"
+
 msgid "You can only open a group you belong to."
 msgstr "您只能打开您所属的小组。"
 
@@ -32223,6 +33053,9 @@ msgstr "您没有带领小组"
 
 msgid "You find it in the letter or on the website of whoever gets the money."
 msgstr "您可以在收款方的信件或网站上找到。"
+
+msgid "You have the newest rates that Churchit published."
+msgstr "您已有Churchit发布的最新税率。"
 
 #, python-brace-format
 msgid "You joined {0}."
@@ -32639,6 +33472,9 @@ msgstr "另一个报名"
 msgid "another {0} record"
 msgstr "另一条{0}记录"
 
+msgid "answer the tax questions first."
+msgstr "请先回答税务问题。"
+
 msgid "attendance"
 msgstr "出席记录"
 
@@ -32682,6 +33518,10 @@ msgstr "不包含"
 
 msgid "email address"
 msgstr "电子邮箱"
+
+#, python-brace-format
+msgid "end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
+msgstr "请在这位同工的固定薪酬中结束{0}这一行。传道人的税由Churchit计算。"
 
 #, python-brace-format
 msgid "for {0}"
@@ -32808,6 +33648,22 @@ msgstr "名相似"
 msgid "status"
 msgstr "状态"
 
+#, python-brace-format
+msgid "take off the line {0}. Churchit works out the tax of a minister."
+msgstr "请删去{0}这一行。传道人的税由Churchit计算。"
+
+msgid "the Local Tax is the usual amount, but the pay is not the usual one. Check it."
+msgstr "Local Tax是平常的金额，但本次薪酬与平常不同。请核对。"
+
+msgid "the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
+msgstr "联邦税可能偏低，因为这张工资单上没有固定薪酬。请改为把礼金加到常规发薪日。"
+
+msgid "the housing is taxed like other pay, because no approval before this payday is recorded."
+msgstr "住房部分按其他薪酬一样征税，因为没有记录显示它在本次发薪日之前获批。"
+
+msgid "the pay is not the usual one. Type the state tax for this payday."
+msgstr "本次薪酬与平常不同。请填写这个发薪日的州税。"
+
 msgid "the pay period is longer than usual. Check the amounts."
 msgstr "计薪期间比平时长。请核对金额。"
 
@@ -32815,15 +33671,32 @@ msgid "the pay period is shorter than usual. Check the amounts."
 msgstr "计薪期间比平时短。请核对金额。"
 
 #, python-brace-format
+msgid "the state tax was last looked up on {0}. The year, the pay or the tax answers changed since."
+msgstr "州税上次查询是在{0}。此后年份、薪酬或税务信息有了变化。"
+
+#, python-brace-format
 msgid "the {0} {1}"
 msgstr "{0}{1}"
+
+msgid "there is no pay yet. Open the worker and add their regular pay."
+msgstr "还没有薪酬。请打开同工记录，添加固定薪酬。"
 
 #, python-brace-format
 msgid "these lines were last checked in {0}. Tax tables can change in {1}."
 msgstr "这些明细行上次核对是在{0}年。税率表可能在{1}发生变化。"
 
+msgid "this is the church's first federal tax. From now on, it files Form 941 each quarter."
+msgstr "这是教会第一次代扣联邦税。从现在起，教会每季度要申报Form 941。"
+
 msgid "type the amounts."
 msgstr "请填写金额。"
+
+msgid "type the state tax, or tick No State Tax."
+msgstr "请填写州税，或勾选“不代扣州税”。"
+
+#, python-brace-format
+msgid "type who gets the {0}, in Owed To."
+msgstr "请在“应付给”中填写{0}的收款方。"
 
 msgid "via Data Import"
 msgstr "通过数据导入"
@@ -32854,6 +33727,10 @@ msgstr "{0}（已选择）"
 #, python-brace-format
 msgid "{0} ({1})"
 msgstr "{0}（{1}）"
+
+#, python-brace-format
+msgid "{0} ({1}) is not a pay item. Choose one from the list."
+msgstr "{0}（{1}）不是薪酬项目。请从列表中选择。"
 
 #, python-brace-format
 msgid "{0} ({1}, required)"
@@ -32974,6 +33851,10 @@ msgstr "{0}属于另一个教会，因此只有该教会可以向其中添加人
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add positions to it."
 msgstr "{0}属于另一个教会，因此只有该教会可以为它添加岗位。"
+
+#, python-brace-format
+msgid "{0} belongs to another church, so only that church can add tax answers."
+msgstr "{0}属于另一个教会，因此只有那个教会可以添加税务信息。"
 
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add workers to it."
@@ -33343,6 +34224,10 @@ msgid "{0} is a single-person role currently held by {1}."
 msgstr "{0}是单人岗位，目前由{1}担任。"
 
 #, python-brace-format
+msgid "{0} is added."
+msgstr "已添加{0}。"
+
+#, python-brace-format
 msgid "{0} is already assigned to this position at this event."
 msgstr "{0}已被安排在此聚会的这个岗位上。"
 
@@ -33397,6 +34282,10 @@ msgstr "{0}已满。"
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0}已满。请提高其人数上限，或拒绝此申请。"
+
+#, python-brace-format
+msgid "{0} is housing that the church approved before the payday, so it is not taxed."
+msgstr "{0}是教会在发薪日之前批准的住房津贴，因此不征税。"
 
 msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
 msgstr "{0}在孩子的家庭中，因此Churchit已将此人设为受限制人员。"
@@ -33686,6 +34575,10 @@ msgid "{0} of {1}"
 msgstr "{0}/{1}"
 
 #, python-brace-format
+msgid "{0} of {1} numbers differ from {2}."
+msgstr "{1}个数字中有{0}个与{2}不同。"
+
+#, python-brace-format
 msgid "{0} of {1} signed up so far"
 msgstr "目前已报名{0}/{1}"
 
@@ -33898,6 +34791,10 @@ msgstr "{0} {1}对照了多个科目：{2}和{3}。"
 msgid "{0} {1} not found"
 msgstr "{0} {1}未找到"
 
+#, python-brace-format
+msgid "{0} {1}, entered by hand"
+msgstr "{0}{1}年（手动输入）"
+
 #, python-brace-format, python-format
 msgid "{0}% learned"
 msgstr "已学会{0}%"
@@ -33905,6 +34802,10 @@ msgstr "已学会{0}%"
 #, python-brace-format, python-format
 msgid "{0}% of the period elapsed"
 msgstr "期间已过{0}%"
+
+#, python-brace-format, python-format
+msgid "{0}% starts at"
+msgstr "{0}%税率起点"
 
 #, python-brace-format
 msgid "{0}, 1 book"
@@ -33951,8 +34852,24 @@ msgid "{0}, {1} perfect runs"
 msgstr "{0}，{1}次全对"
 
 #, python-brace-format
+msgid "{0}, {1}: the amount must be higher than {2}."
+msgstr "{0}，{1}：金额必须高于{2}。"
+
+#, python-brace-format
+msgid "{0}. A large change: check it."
+msgstr "{0}。变化很大，请核对。"
+
+#, python-brace-format
 msgid "{0}: Presentation"
 msgstr "{0}：投影"
+
+#, python-brace-format
+msgid "{0}: Standard Withholding"
+msgstr "{0}：标准代扣"
+
+#, python-brace-format
+msgid "{0}: Step 2 Box Checked"
+msgstr "{0}：已勾选Step 2方框"
 
 #, python-brace-format
 msgid "{0}: card {1}"

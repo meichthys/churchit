@@ -13,6 +13,8 @@ An employer is your church as the tax office knows it: its legal name, its count
 
 4. If your tax year doesn't start on January 1, set **Tax Year Starts On**. Only the day and month count. The yearly totals on the pay slips and the quarters in the [Payroll Register](payroll-register.md) follow it.
 
-5. Save.
+5. Leave **Tax Amounts** at **Record Only** if you type the tax. For a church in the United States you can choose **Calculate** (see [Pastors in the United States](us-pastors.md)).
+
+6. Save.
 
 Once an employer has workers, it stays with its church. Add another employer for the other church.

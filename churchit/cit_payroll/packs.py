@@ -35,6 +35,37 @@ class Problem:
 	message: str
 	is_stop: bool = True
 	can_mark_as_checked: bool = False
+	# True when a tax table for the payday would settle it.
+	needs_tax_table: bool = False
+	# The page that settles it, and the words of its button.
+	route: str = ""
+	button: str = ""
+
+
+@dataclass(frozen=True)
+class AskedAmount:
+	"""An amount that a pack cannot work out, so the window of a pay slip asks for it."""
+
+	item: str
+	owed_to: str
+	# False while the regular pay has it, and no other pay on the slip makes that amount wrong.
+	is_needed: bool
+	# What to type, and where to look it up.
+	note: str = ""
+	address: str = ""
+
+
+@dataclass(frozen=True)
+class Form:
+	"""A form that the church files with somebody, whatever number of pay runs it is about. Only one is open for
+	each *key*. A form that was filed before *filed_since* was an earlier one."""
+
+	key: str
+	title: str
+	due_date: date
+	note: str = ""
+	is_needed: bool = True
+	filed_since: date | None = None
 
 
 class RecordOnly:
@@ -42,6 +73,12 @@ class RecordOnly:
 
 	# The currency a pack calculates in. Empty: the lines are typed, so any currency will do.
 	currency = ""
+	# The `tax_tables.TaxRates` of a pack that works out tax from yearly rates.
+	tax_rates = None
+	# The columns of the workers table for what a pack withholds: the label, and the items that add up in it.
+	withheld_columns: tuple[tuple[str, tuple[str, ...]], ...] = ()
+	# Whether one payment covers what all runs owe to the same payee for the same day.
+	combines_payments = False
 
 	def __init__(self, employer: Document):
 		self.employer = employer
@@ -52,12 +89,40 @@ class RecordOnly:
 		start = getdate(add_years(first, day.year - first.year))
 		return start if start <= day else getdate(add_years(first, day.year - first.year - 1))
 
+	def is_calculated(self, slip: Document, worker: Document) -> bool:
+		"""True when this pack works out the lines of *slip*, and the treasurer types only what comes once."""
+		return False
+
+	def get_items(self, worker: Document | None = None) -> dict[str, tuple[str, ...]]:
+		"""{item: its kinds} to choose from for *worker*'s pay. Empty: any name will do."""
+		return {}
+
+	def get_kind_of_worker(self, slip: Document, worker: Document) -> str:
+		"""What the workers table says of *worker*, such as "Staff"."""
+		return ""
+
+	def get_asked_amounts(self, slip: Document, worker: Document) -> list[AskedAmount]:
+		"""The amounts that the window of a calculated *slip* asks for."""
+		return []
+
+	def get_reasons(self, slip: Document, worker: Document) -> list[str]:
+		"""Why the amounts of a calculated *slip* are what they are, a sentence for each."""
+		return []
+
+	def get_tax_table(self, payday: date) -> str | None:
+		"""The name of the tax table that a run on *payday* uses."""
+		return None
+
 	def get_lines(self, slip: Document, worker: Document) -> list[dict]:
 		"""The lines of a draft *slip*: the ones typed for this payday, else *worker*'s regular pay."""
 		typed = [line.as_dict() for line in slip.lines if line.is_typed]
 		if typed or slip.no_regular_pay or slip.run_type != REGULAR:
 			return typed
 		return get_regular_lines(worker, getdate(slip.period_to))
+
+	def get_taxable_pay(self, slip: Document, worker: Document) -> float:
+		"""The part of the pay on *slip* that income tax is taken from, or 0 when the pack does not know it."""
+		return 0
 
 	def get_problems(self, slip: Document, worker: Document) -> list[Problem]:
 		"""What stops *slip*, and what the treasurer should know about it."""
@@ -74,32 +139,54 @@ class RecordOnly:
 		that nobody checked since this tax year started."""
 		if any(line.is_typed for line in slip.lines):
 			return []
-		reminders = []
+		return [*self.get_period_reminders(slip, worker), *self.get_amount_reminders(slip, worker)]
+
+	def get_period_reminders(self, slip: Document, worker: Document) -> list[Problem]:
+		"""A reminder that *slip* pays for fewer or more days than usual."""
 		usual_end = get_next_period(worker.pay_frequency, add_days(getdate(slip.period_from), -1))[1]
 		extra_days = date_diff(slip.period_to, usual_end)
 		if extra_days < 0:
-			message = _("the pay period is shorter than usual. Check the amounts.")
-			reminders.append(Problem(message, is_stop=False))
-		elif extra_days > DAYS_THAT_MONTHS_DIFFER:
-			message = _("the pay period is longer than usual. Check the amounts.")
-			reminders.append(Problem(message, is_stop=False))
+			return [Problem(_("the pay period is shorter than usual. Check the amounts."), is_stop=False)]
+		if extra_days > DAYS_THAT_MONTHS_DIFFER:
+			return [Problem(_("the pay period is longer than usual. Check the amounts."), is_stop=False)]
+		return []
 
+	def get_amount_reminders(self, slip: Document, worker: Document) -> list[Problem]:
+		"""A reminder that nobody checked the typed taxes on *slip* since this tax year started."""
 		year_start = self.get_year_start(getdate(slip.payday))
-		if unchecked := get_unchecked_lines(worker, slip, year_start):
-			last_checked = min(getdate(row.checked_on or row.from_date) for row in unchecked)
-			message = _("these lines were last checked in {0}. Tax tables can change in {1}.").format(
-				last_checked.year, formatdate(year_start, "MMMM")
-			)
-			reminders.append(Problem(message, is_stop=False, can_mark_as_checked=True))
-		return reminders
+		unchecked = get_unchecked_lines(worker, slip, year_start)
+		if not unchecked:
+			return []
+		last_checked = min(getdate(row.checked_on or row.from_date) for row in unchecked)
+		message = _("these lines were last checked in {0}. Tax tables can change in {1}.").format(
+			last_checked.year, formatdate(year_start, "MMMM")
+		)
+		return [Problem(message, is_stop=False, can_mark_as_checked=True)]
 
 	def get_due_items(self, run: Document, slips: list[Document]) -> list[dict]:
-		"""The payments and forms that submitting *run* adds to the Payments and Forms list."""
+		"""The payments, and the forms about this run alone, that submitting *run* adds to Payments and Forms."""
 		return [
-			{"item_type": "Payment", "title": owed_to, "amount": amount}
+			{
+				"item_type": "Payment",
+				"title": owed_to,
+				"amount": amount,
+				**self.get_payment_help(owed_to, run),
+			}
 			for owed_to, amount in get_owed(slips).items()
 			if amount
 		]
+
+	def get_payment_help(self, payee: str, run: Document) -> dict:
+		"""How to pay *payee* what *run* owes them, as `note`, and by when, as `due_date`, if the pack knows it."""
+		return {}
+
+	def get_forms_of_run(self, run: Document) -> list[Form]:
+		"""The forms that *run* and others are about. They are looked at again when a run is submitted or canceled."""
+		return []
+
+	def get_forms_of_worker(self, worker: Document) -> list[Form]:
+		"""The forms about *worker*, such as one that says that they started."""
+		return []
 
 
 def get_pack_classes() -> dict[str, type[RecordOnly]]:

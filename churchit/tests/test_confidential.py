@@ -26,7 +26,15 @@ from frappe.www.printview import get_html_and_style
 
 from churchit.confidential import DOCTYPES, ROLES, SUBJECT_FIELDS
 from churchit.tests.helpers import RollbackEachTest, ensure_user, force_single_church, make_person
-from churchit.tests.payroll_helpers import INCOME_TAX, WAGES, make_employer, make_run, make_worker, submit_run
+from churchit.tests.payroll_helpers import (
+	INCOME_TAX,
+	WAGES,
+	make_answers,
+	make_employer,
+	make_run,
+	make_worker,
+	submit_run,
+)
 
 CASE = "Cit Discipline Case"
 # Frappe skips Version rows while it runs tests, unless a save asks for them.
@@ -71,6 +79,7 @@ class ConfidentialRecordsTest(RollbackEachTest):
 			"Cit Payroll Due Item": frappe.db.get_value("Cit Payroll Due Item", {"pay_run": run.name}),
 			"Cit Payroll Employer": employer.name,
 			"Cit Payroll Worker": worker.name,
+			"Cit US Tax Answers": make_answers(worker, from_date="2026-12-01").name,
 		}
 		cls.outsiders = {role: make_holder(role) for role in get_outsider_roles()}
 		cls.system_manager = cls.outsiders["System Manager"]
@@ -400,6 +409,7 @@ class TestTraces(ConfidentialRecordsTest):
 			CASE: {"summary": "Unrepentant after two private meetings"},
 			"Cit Payroll Employer": {"tax_year_starts_on": "2026-07-01"},
 			"Cit Payroll Worker": {"city": "Ephesus"},
+			"Cit US Tax Answers": {"extra_withholding": 100},
 		}
 		for doctype, values in changes.items():
 			record = frappe.get_doc(doctype, self.records[doctype])
@@ -462,7 +472,14 @@ class TestTraces(ConfidentialRecordsTest):
 				comment = frappe.get_doc(doctype, name).add_comment("Comment", SECRET)
 				frappe.delete_doc("Comment", comment.name)
 			frappe.get_doc("Cit Pay Run", self.records["Cit Pay Run"]).cancel()
-			for doctype in ("Cit Pay Run", "Cit Payroll Worker", "Cit Payroll Employer", CASE):
+			doctypes = (
+				"Cit Pay Run",
+				"Cit US Tax Answers",
+				"Cit Payroll Worker",
+				"Cit Payroll Employer",
+				CASE,
+			)
+			for doctype in doctypes:
 				frappe.delete_doc(doctype, self.records[doctype])
 
 		left = {doctype for doctype, name in self.records.items() if frappe.db.exists(doctype, name)}

@@ -26,6 +26,7 @@
   "lines",
   "section_break_2",
   "gross_pay",
+  "taxable_pay",
   "withheld",
   "column_break_2",
   "take_home_pay",
@@ -178,6 +179,13 @@
    "read_only": 1
   },
   {
+   "depends_on": "taxable_pay",
+   "fieldname": "taxable_pay",
+   "fieldtype": "Currency",
+   "label": "Taxable Pay",
+   "read_only": 1
+  },
+  {
    "fieldname": "withheld",
    "fieldtype": "Currency",
    "in_list_view": 1,
@@ -225,7 +233,7 @@
  "index_web_pages_for_search": 0,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-12-23 23:56:24.597219",
+ "modified": "2026-12-24 08:12:29.506268",
  "modified_by": "Administrator",
  "module": "Cit Payroll",
  "name": "Cit Pay Slip",

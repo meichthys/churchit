@@ -20,6 +20,8 @@ You can do the same on the payment's own page. Open it from the **Payments and F
 
 **Good to know**
 
+- Churchit reminds Church Payroll Editors by email and by the bell, five days before the due date. If the date passes and nothing is recorded, it also tells Church Finance and Church Managers. The reminders hold no names and no amounts.
+
 - Recording a payment takes no money out of a fund, because the pay run already did.
 
 - **Payroll Money Owed** on the workspace adds up what's still to pay. That money is in your bank account, but no longer in your funds.

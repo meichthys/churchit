@@ -155,6 +155,8 @@ doctype_js = {
 doctype_list_js = {
 	# Names each notification as the manuals do, not by its subject template.
 	"Notification": "public/js/notification_list.js",
+	# Asks for a worker and their US tax answers in one window.
+	"Cit Payroll Worker": "cit_payroll_us/add_worker.js",
 }
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
@@ -302,6 +304,9 @@ jinja = {
 	]
 }
 
+# Who works out the pay slips of an employer, by the code of its country (cit_payroll/packs.py).
+churchit_payroll_packs = {"us": "churchit.cit_payroll_us.pack.UnitedStates"}
+
 # Installation
 # ------------
 
@@ -330,6 +335,7 @@ after_migrate = [
 	"churchit.cit_website.published_fields.clear_published_field_cache",
 	# After the fixtures, so a role profile that a patch gave a Position Type exists for its holders.
 	"churchit.cit_people.position_profiles.sync_all_role_profiles",
+	"churchit.cit_payroll.tax_tables.load_shipped_tables",
 ]
 
 # `migrate --skip-failing` would go on after a failed rename, and the model sync would then make new,
@@ -485,6 +491,7 @@ permission_query_conditions = {
 	"Cit Payroll Due Item": "churchit.confidential.reader_query_conditions",
 	"Cit Payroll Employer": "churchit.confidential.reader_query_conditions",
 	"Cit Payroll Worker": "churchit.confidential.reader_query_conditions",
+	"Cit US Tax Answers": "churchit.confidential.reader_query_conditions",
 	"Comment": "churchit.annotations.annotation_query_conditions",
 	"Communication": "churchit.annotations.annotation_query_conditions",
 	"Dashboard Chart": "churchit.confidential.subject_query_conditions",
@@ -776,6 +783,7 @@ scheduler_events = {
 		"churchit.cit_summary.metrics.record_recent_weeks",
 		"churchit.cit_people.connected_sites.remove_unused_registrations",
 	],
+	"daily_long": ["churchit.cit_payroll.tax_tables.get_new_rates_daily"],
 	"weekly_long": ["churchit.cit_people.duplicates.scan"],
 	"cron": {
 		# Scheduled and stalled Church Emails, and expired sign-up holds.

@@ -2,12 +2,21 @@
 // and is licensed under MIT No Attribution (MIT-0).
 
 // Record Payment, which the Pay Run form and the Payment or Form form share. An *item* has the `name`,
-// `item_type` and `title` of a Payment or Form.
+// `item_type` and `title` of a Payment or Form, and in `together` what the same payment covers of other runs.
 frappe.provide("churchit.payroll");
 
+churchit.payroll.get_total = (item) =>
+	(item.together || []).reduce(
+		(total, other) => total + other.amount,
+		item.amount,
+	);
+
+churchit.payroll.get_names_together = (item) =>
+	(item.together || []).map((other) => other.name);
+
 churchit.payroll.get_item_title = (item) => {
-	if (item.item_type === "Form") return item.title;
-	return item.amount < 0
+	if (item.item_type === "Form") return __("File {0}", [item.title]);
+	return churchit.payroll.get_total(item) < 0
 		? __("Take this off your next payment to {0}", [item.title])
 		: __("Pay {0}", [item.title]);
 };
@@ -40,6 +49,7 @@ churchit.payroll.record_as_done = (item, on_done) =>
 				// the church's own day, which the server compares it with
 				default: frappe.datetime.system_datetime().split(" ")[0],
 				reqd: 1,
+				description: get_total_note(item),
 			},
 			{
 				fieldtype: "Data",
@@ -55,7 +65,26 @@ churchit.payroll.record_as_done = (item, on_done) =>
 			frappe
 				.xcall(
 					"churchit.cit_payroll.doctype.cit_payroll_due_item.cit_payroll_due_item.record_as_done",
-					{ due_item: item.name, ...values },
+					{
+						due_item: item.name,
+						together: churchit.payroll.get_names_together(item),
+						...values,
+					},
 				)
 				.then(on_done),
+	);
+
+// For a payment that covers more than one run.
+function get_total_note(item) {
+	const { get_total, money, format_paydays } = churchit.payroll;
+	if (!item.together?.length) return "";
+	return __("One payment of {0}. It includes {1}.", [
+		money(Math.abs(get_total(item))),
+		format_paydays(item.together),
+	]);
+}
+
+churchit.payroll.format_paydays = (items) =>
+	frappe.utils.comma_and(
+		items.map((item) => churchit.payroll.format_day(item.payday)),
 	);

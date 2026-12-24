@@ -1,13 +1,17 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
+from dataclasses import replace
+
 import frappe
 from frappe import _
 from frappe.model.document import Document
 from frappe.utils import formatdate, getdate
 
 from churchit.church_scope import refuse_another_churches_parent
+from churchit.cit_payroll.due_items import update_forms
 from churchit.cit_payroll.lines import clean_text
+from churchit.cit_payroll.packs import get_pack
 from churchit.cit_payroll.posting import refuse_another_churches_funds
 from churchit.cit_payroll.regular_pay import get_checked_on, get_key, get_newest_rows, part_renamed_rows
 from churchit.cit_people.contact_cards import get_address_holder
@@ -43,6 +47,15 @@ class CitPayrollWorker(Document):
 			part_renamed_rows(self, {row.name: get_key(row) for row in before.regular_pay})
 		self.refuse_two_rows_from_one_day()
 		self.note_checked_rows()
+
+	def on_update(self):
+		if self.has_value_changed("start_date") or self.has_value_changed("legal_name"):
+			update_forms(self.employer, get_pack(self.employer).get_forms_of_worker(self))
+
+	def on_trash(self):
+		"""Take what the church would still have to file about this worker off the list."""
+		forms = get_pack(self.employer).get_forms_of_worker(self)
+		update_forms(self.employer, [replace(form, is_needed=False) for form in forms])
 
 	def refuse_an_end_before_the_start(self):
 		is_changed = self.has_value_changed("start_date") or self.has_value_changed("end_date")
@@ -98,3 +111,13 @@ def get_name_and_address(person: str) -> dict:
 	if not address:
 		del values["country"]  # the form already has the country of the church
 	return {"legal_name": " ".join(name for name in names if name), **values}
+
+
+@frappe.whitelist(methods=["GET"])
+def get_pay_items(employer: str, worker: str | None = None) -> dict[str, tuple[str, ...]]:
+	"""{pay item: its kinds} for the Regular Pay of a worker of *employer*. Empty when any name will do. Reads only."""
+	frappe.has_permission("Cit Payroll Employer", "read", employer, throw=True)
+	if worker:
+		worker = frappe.get_doc("Cit Payroll Worker", worker)
+		worker.check_permission("read")
+	return get_pack(employer).get_items(worker)

@@ -21,6 +21,7 @@
   "money",
   "totals_section",
   "total_cost",
+  "tax_table",
   "amended_from"
  ],
  "fields": [
@@ -127,6 +128,16 @@
    "read_only": 1
   },
   {
+   "fieldname": "tax_table",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Tax Table",
+   "no_copy": 1,
+   "options": "Cit Tax Table",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
    "fieldname": "amended_from",
    "fieldtype": "Link",
    "label": "Amended From",
@@ -141,7 +152,7 @@
  "index_web_pages_for_search": 0,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-12-22 18:50:28.826261",
+ "modified": "2026-12-24 07:42:32.000000",
  "modified_by": "Administrator",
  "module": "Cit Payroll",
  "name": "Cit Pay Run",

@@ -107,6 +107,7 @@ SENSITIVE_DOCTYPES = (
 	"Cit Payroll Due Item",
 	"Cit Payroll Employer",
 	"Cit Payroll Worker",
+	"Cit US Tax Answers",
 	"Cit People Import",
 	"Cit Planning Center Import",
 	"Cit Rock RMS Import",

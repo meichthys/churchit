@@ -136,6 +136,7 @@ _DELETE_STEPS = [
 	(True, "Cit Payroll Due Item", {}),
 	(True, "Cit Pay Run", {}),
 	(False, "Cit Pay Slip", {}),
+	(False, "Cit US Tax Answers", {}),
 	(False, "Cit Payroll Worker", {}),
 	(False, "Cit Payroll Employer", {}),
 	(True, "Cit Expense", {}),

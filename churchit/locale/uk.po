@@ -558,6 +558,10 @@ msgstr "- <b>Ім’я екстреного контакту</b> і <b>Теле�
 msgid "- <b>End Date</b> (in the Listing and Expiry section): the last date and time the request stays on the prayer lists. Leave it blank to keep the request until its status changes."
 msgstr "- <b>Дата завершення</b> (у розділі «Показ і строк дії»): остання дата й час, до яких потреба залишається у списках молитви. Залиште порожнім, щоб зберегти потребу, доки не зміниться її статус."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Federal Income Tax</b> goes on line 3."
+msgstr "- <b>Федеральний податок на доходи</b> іде в рядок 3."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Finances manual</b>: Suggest Type."
 msgstr "- <b>Посібник «Фінанси»</b>: Запропонувати тип."
@@ -685,6 +689,10 @@ msgstr "- <b>Сховати з довідника та бюлетеня</b> не
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Hide me from the member directory</b> leaves them out of the member directory, the printed Church Directory and the bulletin's birthdays and anniversaries."
 msgstr "- <b>Сховати мене з довідника членів</b> не вносить їх до довідника членів, друкованого довідника церкви та днів народження й річниць у бюлетені."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Housing.</b> The church has to approve the housing allowance before the payday. An allowance that's approved later is taxed like other pay, and the pay run says so. The pastor reports the part that they didn't spend on their home."
+msgstr "- <b>Житло.</b> Церква має схвалити виплату на житло до дня виплати. Виплата, схвалена пізніше, оподатковується, як інша зарплата, і платіжна відомість про це повідомляє. Про ту частину, яку пастор не витратив на своє житло, він звітує сам."
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>I prayed</b>: a member taps it after praying for a request. The button then shows <b>You prayed</b> for the rest of the day. On the request's own page, the member can add a short note with the prayer."
@@ -975,6 +983,10 @@ msgstr "- <b>Номери сторінок</b>: нумерує кожну сто
 msgid "- <b>Page parents</b> (the bell): sends a short message to each Adult of the child's household. Adults who said yes to texts for Child Safety get a text, and the others get an email. An Adult named in a Pickup Restriction for the child gets nothing. The station then shows the names of the parents it reached. If it shows <b>No parent reached</b>, send a runner to find them. You can page a child's parents once every 2 minutes."
 msgstr "- <b>Викликати батьків</b> (дзвіночок): надсилає коротке повідомлення кожному дорослому з домогосподарства дитини. Дорослий, який погодився на текстові повідомлення про безпеку дітей, отримує текстове повідомлення, а інші отримують лист. Дорослий, якого Обмеження забирання називає для цієї дитини, не отримує нічого. Станція показує імена батьків, до яких вдалося дістатися. Якщо вона показує <b>Батьків не знайдено</b>, надішліть помічника, щоб їх знайшов. Батьків однієї дитини можна викликати раз на 2 хвилини."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Parsonage.</b> If the pastor lives in the church's house, add a row <b>Parsonage Value</b> with what the rent would be. It's printed on the pay slip and changes no amount."
+msgstr "- <b>Пасторський будинок.</b> Якщо пастор живе в будинку церкви, додайте рядок <b>Parsonage Value</b> із сумою, скільки коштувала б оренда. Вона друкується в розрахунковому листку і не змінює жодної суми."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Payment</b>: the Email Template <b>Sign-Up Payment Due</b> holds the text of the email with the Pay now link."
 msgstr "- <b>Оплата</b>: шаблон листа <b>Оплата реєстрації</b> містить текст листа з посиланням Pay now."
@@ -1095,6 +1107,10 @@ msgstr "- <b>QZ Tray</b>: тихий друк на будь-якому прин�
 msgid "- <b>Question</b>: the question as people read it, such as T-shirt size."
 msgstr "- <b>Питання</b>: питання в тому вигляді, як його читають люди, наприклад розмір футболки."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Rare cases.</b> Tick <b>Religious Order, Form 4029, Visa or Overseas Work</b> if it fits. You then type this worker's tax yourself."
+msgstr "- <b>Рідкісні випадки.</b> Позначте <b>Релігійний орден, Form 4029, віза або робота за кордоном</b>, якщо це той випадок. Тоді податок цього працівника ви вводите самі."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Raven AI</b>: keep it off (see <a href=\"/desk/manual%3A-communications\">Staff Chat</a> in the Communications manual)."
 msgstr "- <b>Raven AI</b>: тримайте вимкненим (див. <a href=\"/desk/manual%3A-communications\">Чат працівників</a> у посібнику «Комунікації»)."
@@ -1130,6 +1146,10 @@ msgstr "- <b>Потрібне схвалення</b>: член, який нат�
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- <b>Requires Approval</b>: tick this when someone must approve each booking. Without it, every booking is approved at once."
 msgstr "- <b>Потребує погодження</b>: позначте, якщо кожне бронювання має хтось погодити. Без цього кожне бронювання схвалюється одразу."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Retirement.</b> What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in <b>Owed To</b>."
+msgstr "- <b>Пенсійні заощадження.</b> Те, що пастор відкладає в план 403(b), це рядок у постійних нарахуваннях, а план вказують у полі <b>Кому винні</b>."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Role</b>: what a login may see and do, such as Church Staff or Church Finance. A <b>Role Profile</b> is a set of roles for one job (see <a href=\"/desk/manual%3A-people\">Logins</a> in the People manual)."
@@ -1227,6 +1247,10 @@ msgstr "- <b>Розумний список</b>: люди зі збережено
 msgid "- <b>Snooze</b>: hide a card until a date, 7 days at first. It comes back by itself."
 msgstr "- <b>Відкласти</b>: ховає картку до певної дати, спочатку на 7 днів. Вона повертається сама."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Social Security.</b> A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it."
+msgstr "- <b>Social Security.</b> Церква не утримує Social Security і Medicare зі служителя. Пастори сплачують їх самі за своєю податковою декларацією, якщо вони не мають схваленої Form 4361. Багато хто просить додаткове утримання, щоб покрити цю суму."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state the country doesn't have. For addresses in other countries, you can type any text."
 msgstr "- <b>Штат або область</b> в адресі в Сполучених Штатах, Канаді чи Австралії: виберіть її зі списку або введіть її код. Churchit зберігає повну назву, тож IL стає Illinois, і відмовляє, якщо такого штату немає в країні. В адресах інших країн можна вводити будь-який текст."
@@ -1282,6 +1306,10 @@ msgstr "- <b>Відмітити присутність</b>: позначте в�
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Tax ID Ending</b> holds the last four digits only. Keep the full number on the signed paper."
 msgstr "- У полі <b>Останні цифри податкового номера</b> зберігаються лише чотири останні цифри. Повний номер тримайте на підписаному паперовому бланку."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Taxable Pay</b> goes on line 2 of the form. It leaves out the approved housing and what is withheld before tax."
+msgstr "- <b>Оподатковувані нарахування</b> ідуть у рядок 2 форми. До них не входять схвалена виплата на житло та те, що утримується до податку."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Team Notes</b> are only for the people who serve. They see them on the <b>Serving</b> page of the member portal, and the bulletin never prints them."
@@ -1537,6 +1565,10 @@ msgid "- A child with an active Pickup Restriction gets no login either way. Som
 msgstr "- Дитина з активним обмеженням на забирання не отримує логіна жодним із цих способів. Хто входить з електронною поштою дитини, отримує власний запис відвідувача, а відвідувача, у якого заповнено поле <b>Користувач порталу</b>, не можна об’єднати з дитиною, доки обмеження не закінчиться."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A church that pays only pastors, withholds nothing and never filed Form 941 doesn't have to file it."
+msgstr "- Церква, яка платить лише пасторам, нічого не утримує і ніколи не подавала Form 941, не мусить її подавати."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- A comment on a pay record can @mention only people who can open that record."
 msgstr "- У коментарі до запису про зарплату через @ можна згадати лише людей, які можуть відкрити цей запис."
 
@@ -1575,6 +1607,10 @@ msgstr "- Позиція в команді служіння або група м
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- A non-cash gift shows its description instead of an amount, and the total only counts money."
 msgstr "- Негрошова пожертва показує свій опис замість суми, а підсумок враховує лише гроші."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A pastor who also does ordinary work for the church, for less than half of their time, is treated as a minister for all of it."
+msgstr "- Пастор, який виконує для церкви і звичайну роботу, менше половини свого часу, вважається служителем щодо всієї цієї роботи."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
@@ -1688,6 +1724,10 @@ msgstr "- Дорослий, якого названо в активному об
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Застосунок, що реєструється сам, отримує ці три ролі як свої дозволені ролі. Застосунок, який ви додаєте вручну в OAuth Client, зберігає ролі, які ви йому дали. Старіші застосунки можуть дозволяти входити кожному користувачеві робочого місця: панель «Доступ ШІ» їх перелічує. Якщо один із них є застосунком ШІ, задайте його дозволені ролі: адміністратор церкви, менеджер системи та користувач ШІ церкви."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- An approved Form 4361 changes nothing on the church's side, only on the pastor's own tax return."
+msgstr "- Схвалена Form 4361 нічого не змінює для церкви, а лише в податковій декларації самого пастора."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- An email or phone number can be on only one person, so the same person isn't entered twice. Churchit matches phone numbers however they are written: (202) 555-0147 and 202.555.0147 are the same."
 msgstr "- Електронна пошта чи номер телефону можуть належати лише одній особі, щоб ту саму особу не вводили двічі. Churchit зіставляє номери телефонів незалежно від запису: (202) 555-0147 і 202.555.0147 вважаються однаковими."
@@ -1779,6 +1819,10 @@ msgstr "- Churchit створює перші повторення одразу �
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
 msgstr "- Churchit не приймає коментар, у якому через @ згадано користувача, що не може відкрити справу."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Churchit reminds Church Payroll Editors by email and by the bell, five days before the due date. If the date passes and nothing is recorded, it also tells Church Finance and Church Managers. The reminders hold no names and no amounts."
+msgstr "- Churchit нагадує редакторам зарплати церкви ел. поштою та через дзвіночок за п’ять днів до терміну. Якщо термін минув і нічого не записано, він повідомляє про це також ролям «Фінанси церкви» та «Адміністратор церкви». У нагадуваннях немає ні імен, ні сум."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -1980,6 +2024,10 @@ msgstr "- Якщо людина ділиться своєю електронно
 msgid "- If the caregiver has a desk login, the request goes on their To Do list with its due date, and they get an email. Choose a new caregiver and the request moves to that person's list. Once you resolve or close it, it leaves the list."
 msgstr "- Коли опікун має логін на робочому місці, запит потрапляє до його списку ToDo з датою строку, і він отримує лист. Коли ви вибираєте нового опікуна, запит переходить до списку цієї особи. Коли ви вирішуєте чи закриваєте його, він зникає зі списку."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
+msgstr "- Якщо церква платить лише пасторам, позначте поле в рядку 4, бо жодна з виплат не обкладається Social Security і Medicare."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- If the event won't happen on a certain day, add that date to <b>Skip Dates</b>. When you delete an occurrence, its room bookings are deleted and its date is added to Skip Dates, so it isn't made again."
 msgstr "- Додайте дату до <b>Пропущені дати</b>, коли захід у цей день не відбувається. Коли ви видаляєте повторення, його бронювання приміщень видаляються, а його дата додається до пропущених дат, тож воно не створюється знову."
@@ -2171,6 +2219,10 @@ msgstr "- Відкрийте рядок, щоб побачити його <b>Н�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Other churches can still read the people of a church in the shared People directory. To stop that, tick Keep People and Families Private to Each Church in Churchit Features."
 msgstr "- Інші церкви все ще можуть читати людей церкви у спільному довіднику людей. Щоб це зупинити, позначте «Тримати людей і сім’ї приватними для кожної церкви» в можливостях Churchit."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Pastors go on new hire reports, like other workers."
+msgstr "- Пастори входять до звітів про нових працівників, як і інші працівники."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- PayPal Settings holds one PayPal account for the whole site. With Stripe, each church can have its own account: add one Stripe Settings record for each account."
@@ -2941,6 +2993,10 @@ msgstr "1. Натисніть <b>Чернетка за допомогою ШІ</
 msgid "1. Click <b>Verify Pickup</b> at the top of the Check-In Station."
 msgstr "1. Угорі станції чек-іну натисніть <b>Перевірити забирання</b>."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Find your state in the table below. Many states ask for no tax from a pastor. If yours doesn't, and the pastor doesn't want it, tick <b>No State Tax Withheld</b> in the tax answers."
+msgstr "1. Знайдіть свій штат у таблиці нижче. Багато штатів не вимагають податку з пастора. Якщо ваш штат не вимагає і пастор цього не хоче, позначте <b>Податок штату не утримується</b> в податкових відповідях."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Get a separate phone number for giving from your text provider, such as Twilio. Don't use the number that sends your Church Emails, because the reply goes to every text that comes in."
 msgstr "1. Отримайте в постачальника текстових повідомлень, наприклад Twilio, окремий номер телефону для пожертв. Не використовуйте номер, з якого надсилаються листи церкви, бо відповідь піде на кожне вхідне текстове повідомлення."
@@ -3153,6 +3209,10 @@ msgstr "1. Відкрийте <b>налаштування веб-сайту</b> 
 msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>."
 msgstr "1. Відкрийте <b>Працівники</b> і натисніть <b>Додати Працівник</b>."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. To fill in the name and address, choose the person in <b>Copy from a Person</b>."
+msgstr "1. Відкрийте <b>Працівники</b> і натисніть <b>Додати Працівник</b>. Щоб заповнити ім’я та адресу, виберіть особу в полі <b>Скопіювати з картки особи</b>."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Open AI Settings."
 msgstr "1. Відкрийте налаштування ШІ."
@@ -3176,6 +3236,10 @@ msgstr "1. Відкрийте вигляд «Звіт про людей». Ві�
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open the Person or the Missionary and add a row to <b>Letters to the Church</b>. The row starts with today's date."
 msgstr "1. Відкрийте особу або місіонера й додайте рядок до <b>Листи до церкви</b>. Рядок починається з сьогоднішньої дати."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open your employer and set <b>Tax Amounts</b> to <b>Calculate</b>."
+msgstr "1. Відкрийте свого роботодавця і в полі <b>Суми податків</b> виберіть <b>Розраховувати</b>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Pick the <b>Child</b>.<br>2. Pick the <b>Restricted Person</b>, or type their name in <b>Restricted Name</b> when they have no Person record.<br>3. In <b>What the Volunteer Sees</b>, write what the check-in volunteer must know, such as how to recognize the person and whom to call.<br>4. Set <b>Valid Until</b> to the last day, or leave it empty.<br>5. Write the <b>Reason</b> and attach the <b>Court Order</b> as a private file."
@@ -3227,6 +3291,10 @@ msgstr "2. Менеджер системи позначає <b>Увімкнут�
 msgid "2. Add these fields, with each <b>Column Header</b> set to the name here: Id, Family Id (the Primary Family Id field), Family Name, Family Role (the Age Classification field), Title, First Name, Nick Name, Middle Name, Last Name, Suffix, Gender, Birthdate, Anniversary Date, Marital Status, Connection Status, Record Status, Inactive Reason, Is Deceased, Email, Mobile Phone, Home Phone, Work Phone, Home Address Street 1, Home Address Street 2, Home Address City, Home Address State, Home Address Postal Code and Home Address Country. Id, Family Id and First Name are required."
 msgstr "2. Додайте ці поля, задавши кожному <b>Заголовок стовпця</b> із назвою звідси: Id, Family Id (поле Primary Family Id), Family Name, Family Role (поле Age Classification), Title, First Name, Nick Name, Middle Name, Last Name, Suffix, Gender, Birthdate, Anniversary Date, Marital Status, Connection Status, Record Status, Inactive Reason, Is Deceased, Email, Mobile Phone, Home Phone, Work Phone, Home Address Street 1, Home Address Street 2, Home Address City, Home Address State, Home Address Postal Code і Home Address Country. Id, Family Id та First Name обов’язкові."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Ask the worker to fill in the state's form, and keep the signed paper."
+msgstr "2. Попросіть працівника заповнити форму штату і збережіть підписаний аркуш."
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "2. Attach the letter in <b>File</b>, or click the pencil icon at the end of the row and type or paste the text in <b>Content</b>."
 msgstr "2. Додайте листа у полі <b>Файл</b> або натисніть значок олівця в кінці рядка та введіть чи вставте текст у <b>Зміст</b>."
@@ -3251,6 +3319,10 @@ msgstr "2. Виберіть <b>Частоту повторення</b>: щодн
 msgid "2. Choose the <b>Event</b> where you took the collection. Today's services are at the top of the list. Churchit sets the <b>Date</b> to the day and time of that service. Even if you enter the collection days later, keep the date the gifts were received, because giving statements count each gift by this date."
 msgstr "2. Виберіть <b>Захід</b>, на якому ви зібрали пожертви. Сьогоднішні богослужіння розташовані вгорі списку. Churchit установлює <b>Дату</b> на день і час цього богослужіння. Залишайте дату дня, коли пожертви було отримано, також якщо вводите збір через кілька днів: довідки про пожертви враховують кожну пожертву за цією датою."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Choose the <b>US State</b>."
+msgstr "2. Виберіть <b>Штат США</b>."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "2. Click <b>Add a passage</b>, type the reference, such as John 3:16-18, choose a translation and click <b>Add</b>. You'll only be offered translations that are ready."
 msgstr "2. Натисніть <b>Додати уривок</b>, введіть посилання, наприклад John 3:16-18, виберіть переклад і натисніть <b>Додати</b>. Пропонуються лише переклади, які доступні."
@@ -3274,6 +3346,10 @@ msgstr "2. Заповніть <b>Мету</b>, потім виберіть <b>П
 #. Paragraph text in the Manual: Finances Workspace
 msgid "2. Get the link: your site address followed by /give, for example https://yourchurch.org/give, or a fund's Give Link."
 msgstr "2. Отримайте посилання: адреса вашого сайту та /give, наприклад https://yourchurch.org/give, або посилання на пожертву фонду."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. In <b>Kind of Worker</b>, choose <b>Pastor or Other Minister</b>. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting."
+msgstr "2. У полі <b>Категорія працівника</b> виберіть <b>Пастор або інший служитель</b>. Це людина, яку висвячено, яка має ліцензію або поставлена на служіння та виконує обов’язки служителя. Напишіть, хто це вирішив і коли, наприклад зібрання пресвітерів."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
@@ -3396,6 +3472,10 @@ msgid "3. Click <b>Record Payment</b>. Type the day in <b>Paid On</b> and the <b
 msgstr "3. Натисніть <b>Записати платіж</b>. Вкажіть день у полі <b>Дата оплати</b>, впишіть <b>Номер підтвердження</b> і знову натисніть <b>Записати платіж</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Click the state in the table and look for its withholding tables or its calculator. Check that they're for the year of the payday."
+msgstr "3. Натисніть на штат у таблиці та знайдіть його таблиці утримання або калькулятор. Перевірте, що вони стосуються року дня виплати."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "3. Correct the <b>Full Legal Name</b> if the worker's tax papers show another one."
 msgstr "3. Виправте <b>Повне ім’я за документами</b>, якщо в податкових документах працівника вказано інше ім’я."
 
@@ -3443,9 +3523,17 @@ msgstr "3. У полі <b>Підпис</b> введіть назву для ме
 msgid "3. In <b>Purpose</b>, choose what the message is about, such as Church News or Pastoral Care. Only people who allow that purpose get it (see Consent). A new Church Email starts with Church News, and one started from a Group has Group Messages."
 msgstr "3. У <b>Мета</b> виберіть, про що повідомлення, наприклад «Новини церкви» чи «Пасторська опіка». Його отримують лише ті, хто дозволяє цю мету (див. «Згода»). Нова розсилка церкви має «Новини церкви». Повідомлення, розпочате з групи, має «Повідомлення групи»."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. In <b>Regular Pay</b>, type the amounts for each payday. For the housing allowance, type in <b>Approved On</b> the day when the church approved it."
+msgstr "3. У розділі <b>Постійні нарахування</b> введіть суми на кожен день виплати. Для виплати на житло вкажіть у полі <b>Дата схвалення</b> день, коли церква її схвалила."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "3. In the Copyright section, type the <b>Copyright</b> line as the publisher gives it. Tick <b>Public Domain</b> only when the words and the music are free of copyright."
 msgstr "3. У розділі «Авторське право» введіть рядок <b>Авторське право</b> так, як його дає видавець. Позначте <b>Суспільне надбання</b> лише тоді, коли слова й музика вільні від авторського права."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Leave <b>The Church Pays the IRS</b> at <b>Each Month</b>, as most small churches do. If the IRS told you to pay more often, or to file Form 944 once a year, choose <b>Another Way</b>. Churchit then shows no dates for the IRS."
+msgstr "3. Залиште в полі <b>Як церква платить IRS</b> значення <b>Щомісяця</b>, як роблять більшість невеликих церков. Якщо IRS велів вам платити частіше або подавати Form 944 раз на рік, виберіть <b>Інакше</b>. Тоді Churchit не показує термінів для IRS."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "3. Make sure the person who connects is a Church Manager or a System Manager, or has the Church AI User role. (The Flow User role is for Flow in the desk, not for outside apps.)"
@@ -3587,9 +3675,17 @@ msgstr "4. Ідіть за списком <b>Що зробити зараз</b>:
 msgid "4. For Monthly, choose <b>Repeat Monthly By</b>. With <b>Day of Month</b>, type the day, such as the 15th (if a month is too short to have that day, its last day is used). With <b>Weekday</b>, choose the week and the day, such as the <b>Second Sunday</b> or the <b>Last Friday</b>."
 msgstr "4. Для щомісячного повторення виберіть <b>Повторювати щомісяця за</b>. За <b>Днем місяця</b> введіть день, наприклад 15-те (день після кінця короткого місяця переноситься на його останній день). За <b>Днем тижня</b> виберіть тиждень і день, наприклад <b>Друга неділя</b> або <b>Остання п’ятниця</b>."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. If the church has ever filed Form 941, tick <b>Filed Form 941 Before</b>. Then save."
+msgstr "4. Якщо церква коли-небудь подавала Form 941, позначте <b>Form 941 уже подавали</b>. Потім збережіть."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "4. If the meeting was recorded, attach the audio file in the <b>Recording</b> section. Only audio files are accepted, and you can play the recording right from the form."
 msgstr "4. Якщо зустріч записували, додайте аудіофайл у розділі <b>Запис</b>. Його можна відтворити з форми. Приймаються лише аудіофайли."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. If the pastor gave you a signed Form W-4 and asks for federal tax to be withheld, tick <b>Withhold Federal Income Tax</b> and copy the answers from the form."
+msgstr "4. Якщо пастор дав вам підписану Form W-4 і просить утримувати федеральний податок, позначте <b>Утримувати федеральний податок на доходи</b> і перепишіть відповіді з форми."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "4. If your tax year doesn't start on January 1, set <b>Tax Year Starts On</b>. Only the day and month count. The yearly totals on the pay slips and the quarters in the Payroll Register follow it."
@@ -3618,6 +3714,10 @@ msgstr "4. У застосунку додайте конектор або сер
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. Look over the preview. Correct any rows that can't be imported, or click <b>Skip Row</b>."
 msgstr "4. Перегляньте попередній перегляд. Виправте рядки, які неможливо імпортувати, або натисніть <b>Пропустити рядок</b>."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. Look up the tax for one payday, with the pay that's taxed and how often you pay."
+msgstr "4. Знайдіть податок на одну виплату, знаючи оподатковувану суму та як часто ви платите."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. On each Fund that people can give to, tick <b>Allow giving to this fund</b>."
@@ -3731,9 +3831,18 @@ msgstr "5. У застосунку введіть ID клієнта, секре�
 msgid "5. Keep a tick beside each child the adult is taking, and click <b>Release</b> beside the adult. Churchit records on each child's check-in who collected them, when, and which volunteer released them."
 msgstr "5. Залиште позначку біля кожної дитини, яку забирає дорослий, і натисніть <b>Видати</b> біля дорослого. Churchit записує в чек-іні кожної дитини, хто її забрав, коли і який волонтер її видав."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States)."
+msgstr "5. Залиште в полі <b>Суми податків</b> значення <b>Лише записувати</b>, якщо вводите податок самі. Для церкви в США можна вибрати <b>Розраховувати</b> (див. Пастори в США)."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "5. Map any values Churchit doesn't know, such as the Connection Status Attendee to Regular Attender, and click <b>Import</b>."
 msgstr "5. Зіставте значення, яких Churchit не знає, наприклад статус зв’язку Attendee з «Постійний відвідувач», і натисніть <b>Імпортувати</b>."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#, python-format
+msgid "5. On the worker, add a row to <b>Regular Pay</b>: <b>State Tax</b> and the amount. In <b>How to Work Out the State Tax</b> on the tax answers, type how you found it, such as \"2.0% of pay, Form A-4\". The pay run shows it to whoever looks the amount up next time."
+msgstr "5. У картці працівника додайте рядок у <b>Постійні нарахування</b>: <b>Податок штату</b> і суму. У податкових відповідях у полі <b>Як розрахувати податок штату</b> напишіть, як ви знайшли цю суму, наприклад «2.0% від зарплати, Form A-4». Платіжна відомість покаже це тому, хто шукатиме суму наступного разу."
 
 #. Paragraph text in the Manual: Communications Workspace
 #. Paragraph text in the Manual: Operations Workspace
@@ -3747,6 +3856,10 @@ msgstr "5. Збережіть. Чернетка показує <b>Не збал�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "5. Tell the people the data was about, and your board. Say what AI read and what it did with it, as far as you know."
 msgstr "5. Повідомте людей, яких стосувалися дані, і вашу раду. Скажіть, що прочитав ШІ і що він з цим зробив, наскільки вам відомо."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Tick <b>No State Tax Withheld</b>, or add the state tax."
+msgstr "5. Позначте <b>Податок штату не утримується</b> або додайте податок штату."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "5. With more than one church, type <code>doc.church == \"CHURCH-ID\"</code> in <b>Condition</b>, with the ID of the church, so that only that church's records are sent."
@@ -3767,6 +3880,10 @@ msgstr "6. Натисніть <b>Імпортувати</b>."
 #. Paragraph text in the Manual: Website Workspace
 msgid "6. Drag the row up or down to move the item, then save."
 msgstr "6. Перетягніть рядок угору чи вниз, щоб перемістити елемент, потім збережіть."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "6. Look at <b>Each Payday</b> at the bottom, then click <b>Add Worker</b>."
+msgstr "6. Перегляньте розділ <b>За кожну виплату</b> внизу та натисніть <b>Додати працівника</b>."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "6. Save."
@@ -4547,6 +4664,10 @@ msgstr "<span class=\"h2\">✏️Як виправити помилку</span>"
 msgid "<span class=\"h2\">❓FAQ</span>"
 msgstr "<span class=\"h2\">❓Поширені запитання</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🇺🇸Pastors in the United States</span>"
+msgstr "<span class=\"h2\">🇺🇸Пастори в США</span>"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h2\">🈚Translations</span>"
 msgstr "<span class=\"h2\">🈚Переклади</span>"
@@ -4820,6 +4941,10 @@ msgstr "<span class=\"h2\">🗓️Якщо починаєте посеред р�
 msgid "<span class=\"h2\">🗺️Map of Addresses</span>"
 msgstr "<span class=\"h2\">🗺️Карта адрес</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🗺️State tax in the United States</span>"
+msgstr "<span class=\"h2\">🗺️Податок штату в США</span>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h2\">🙇Prayer Request</span>"
 msgstr "<span class=\"h2\">🙇Молитовна потреба</span>"
@@ -4975,6 +5100,10 @@ msgstr "<span class=\"h3\">Додавання групи</span>"
 #. Paragraph text in the Manual: Missions Workspace
 msgid "<span class=\"h3\">Add a missionary</span>"
 msgstr "<span class=\"h3\">Додайте місіонера</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Add a pastor</span>"
+msgstr "<span class=\"h3\">Додати пастора</span>"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Add a person</span>"
@@ -5141,6 +5270,10 @@ msgstr "<span class=\"h3\">Нотатки справи</span>"
 msgid "<span class=\"h3\">Change a page</span>"
 msgstr "<span class=\"h3\">Змініть сторінку</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Change the tax answers</span>"
+msgstr "<span class=\"h3\">Змінити податкові відповіді</span>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Check the Models</span>"
 msgstr "<span class=\"h3\">Перевірте моделі</span>"
@@ -5272,6 +5405,10 @@ msgstr "<span class=\"h3\">Пошук особи за телефоном або 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Find events and reports</span>"
 msgstr "<span class=\"h3\">Пошук заходів і звітів</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Find the amount</span>"
+msgstr "<span class=\"h3\">Знайти суму</span>"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Flow knowledge</span>"
@@ -5593,6 +5730,10 @@ msgstr "<span class=\"h3\">Паперові картки знайомства</s
 msgid "<span class=\"h3\">Pay that stays the same</span>"
 msgstr "<span class=\"h3\">Виплати, які не змінюються</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Pay the IRS and file Form 941</span>"
+msgstr "<span class=\"h3\">Заплатити IRS і подати Form 941</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Payments for sign-ups and forms</span>"
 msgstr "<span class=\"h3\">Оплата реєстрацій і форм</span>"
@@ -5628,6 +5769,10 @@ msgstr "<span class=\"h3\">Планування богослужіння</span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Plan who must serve</span>"
 msgstr "<span class=\"h3\">Планування, хто має служити</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Please confirm</span>"
+msgstr "<span class=\"h3\">Будь ласка, перевірте</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Pledge Progress</span>"
@@ -5945,6 +6090,10 @@ msgstr "<span class=\"h3\">Підтримка й автоматичні витр
 msgid "<span class=\"h3\">Tax Deductible</span>"
 msgstr "<span class=\"h3\">Звільнено від податку</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Tax tables</span>"
+msgstr "<span class=\"h3\">Податкові таблиці</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Team Schedule and Team Grid</span>"
 msgstr "<span class=\"h3\">Розклад команди та сітка команди</span>"
@@ -6020,6 +6169,10 @@ msgstr "<span class=\"h3\">Молитовна команда</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">The preview and after the import</span>"
 msgstr "<span class=\"h3\">Попередній перегляд і після імпорту</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">The states</span>"
+msgstr "<span class=\"h3\">Штати</span>"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Turn AI on or off</span>"
@@ -6269,6 +6422,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Приклад</span>
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A member asks for help with an electric bill of $180. The care team adds an alms request for the family and approves it after a visit. The treasurer gets an email, writes the check and clicks Create Expense. The money comes out of the benevolence fund, and the request now shows Distributed."
 msgstr "<span class=\"manual-callout manual-callout-note\">Приклад</span><br>Член просить допомогти з рахунком за електрику на 180 доларів. Команда опіки додає запит на матеріальну допомогу для сім’ї й схвалює його після візиту. Скарбник отримує лист, виписує чек і натискає «Створити витрату». Гроші виходять із фонду благодійності, а запит показує «Видано»."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A pastor gets $4,000 of ministry pay and $2,000 for housing each month. The elders approved the housing on December 14. On the Form W-4, the pastor is married and asks for $850 more on each payday, to cover their own Social Security. In 2027, the church withholds $973.33, and the pastor takes home $5,026.67."
+msgstr "<span class=\"manual-callout manual-callout-note\">Приклад</span><br>Пастор щомісяця отримує $4,000 за служіння та $2,000 на житло. Пресвітери схвалили виплату на житло 14 грудня. У Form W-4 пастор указав, що одружений, і просить утримувати ще $850 у кожен день виплати, щоб покрити свій Social Security. У 2027 році церква утримує $973.33, а пастор отримує на руки $5,026.67."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A prayer letter from the Smiths arrives by email. You attach it and tick Share With Church. On Sunday the pastor reads it from the pulpit. On Monday you type Sunday's date in Shared Date, and the letter leaves the Letters Not Yet Read list."
@@ -6643,6 +6800,10 @@ msgstr "<table class=\"manual-table\"><tr><th>Профіль ролі</th><th>Щ
 #. Paragraph text in the Manual: People Workspace
 msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
 msgstr "<table class=\"manual-table\"><tr><th>Етап</th><th>Значення</th></tr><tr><td><b>Приватна розмова</b></td><td>Одна людина розмовляє з іншою наодинці (Матвія 18:15).</td></tr><tr><td><b>Зі свідками</b></td><td>З нею йдуть ще одна або дві людини (Матвія 18:16).</td></tr><tr><td><b>Перед церквою</b></td><td>Лідери повідомляють про справу церкві (Матвія 18:17).</td></tr><tr><td><b>Відновлення</b></td><td>Особа кається, і церква знову приймає її (2 Коринтян 2:6-8).</td></tr></table>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Штат</th><th>Форма працівника</th><th>Корисно знати</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>Не утримується з виплат служителю за служіння.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Для служителя не обов’язково. Якщо утримуєте, працівник вибирає відсоток у формі.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>Зі служителя не утримується.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Лише якщо церква і служитель про це домовилися.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 або DR 0004</td><td>Ставки змінилися з 2027 року. Програма сімейної відпустки Colorado (FAMLI) поширюється на церкви та духовенство.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Церкви також утримують внески на оплачувану відпустку в Connecticut.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Оплачувана відпустка поширюється на церкви, де 10 і більше співробітників.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>Найновіші знайдені нами таблиці стосуються 2018 року. Запитайте чинні в податковій службі.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Для служителя не обов’язково, але церква може це робити. Ставки можуть змінюватися серед року.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Якщо у вас є співробітники, які не є служителями, запитайте в штаті про інші утримання.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>Таблиці можуть змінюватися серед року.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>Якщо служитель просив утримувати федеральний податок, Illinois може вимагати і свій податок. Запитайте в штаті.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Для служителя добровільно. Якщо утримуєте, понад це йде податок округу.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Для служителя не обов’язково.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Для служителя зазвичай добровільно, як і федеральний податок.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Лише якщо церква і служитель про це домовилися. Міста, округи та школи можуть мати власний податок.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>Не утримується з виплат служителю за служіння.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Церкви також утримують внески на оплачувану відпустку в Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>Податок округу вже входить до таблиць. Внески на сімейну відпустку починаються в січні 2027 року.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Не утримується з виплат служителю за служіння.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Деякі міста, зокрема Detroit, мають власний податок на доходи.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Оплачувана відпустка в Minnesota поширюється на церкви.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>Зі служителя не утримується.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis і Kansas City мають власний податок на заробіток.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>Для роботодавців із 25 і більше працівниками діє мінімум 1.5%.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Для духовенства не обов’язково.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Напишіть «For New Mexico» на Form W-4 працівника.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City і Yonkers мають власний податок.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Лише якщо церква і служитель про це домовилися. Ставка утримання трохи вища за ставку самого податку.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Для служителя не обов’язково, але він може про це попросити.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>Штат вимагає утримувати податок з пастора, який працює за наймом. Міста та шкільні округи можуть мати власний податок.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>Не утримується з виплат служителю за служіння.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Церкви також утримують внески на оплачувану відпустку.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>Немає</td><td>Єдина ставка 3.07%. Штат оподатковує і виплату на житло. Місцеві податки теж утримуються.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Лише якщо служитель про це просить.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>Не утримується з виплат служителю за служіння.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>Церква подає звіт щокварталу, навіть якщо нічого не утримала.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>У Vermont є також внесок на догляд за дітьми (Child Care Contribution).</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>Якщо ви утримуєте федеральний податок зі служителя, утримуйте й податок Virginia.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Деякі міста, зокрема Charleston, мають збір за міські послуги.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>Не утримується з виплат служителю за служіння. Надсилайте Form W-2 до штату, навіть якщо нічого не утримали.</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up is waiting for approval or payment, and holds its places in the meantime.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up is waiting for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -7030,13 +7191,13 @@ msgstr "Бюлетень належить одному заходу, і вибі
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
 msgstr "Картка запускається сама, коли з особою трапляється одне з цього. Особа має одну відкриту картку в процесі водночас."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
-msgstr "Картка, яку надіслав інший застосунок, може мати ще й статус <b>Відкликано</b>. Така картка порожня, тому що особа відкликала своє прохання або її персональні дані було видалено."
-
 #. Description of a DocType
 msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
 msgstr "Картка, яку гість заповнив на веб-сайті чи на папері або яку надіслав інший застосунок. Churchit знаходить або додає особу й розпочинає її супровід."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Картка, яку надіслав інший застосунок, може мати ще й статус <b>Відкликано</b>. Така картка порожня, тому що особа відкликала своє прохання або її персональні дані було видалено."
 
 #. Description of a DocType
 msgid "A category for Life Event (Birth, Death, Baptism, Wedding, etc.)"
@@ -7085,6 +7246,9 @@ msgstr "Церква або дочірня церква."
 #. Description of a DocType
 msgid "A church position printed in the leadership section of Bulletins."
 msgstr "Посада церкви, що друкується в розділі керівництва бюлетенів."
+
+msgid "A church takes no Social Security or Medicare from a minister."
+msgstr "Церква не утримує Social Security і Medicare зі служителя."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the <b>Consent Renewal</b> notification and turns the copy on (see Shipped notifications). Two years after a person last said yes to email, the copy emails them a <b>Yes, keep in touch</b> link, which works without a login."
@@ -7204,6 +7368,9 @@ msgstr "Процес супроводу: кроки, якими проходит
 #. Paragraph text in the Manual: Finances Workspace
 msgid "A fund belongs to one church until you tick <b>Shared with All Churches</b> on it. Every church can then give to it and spend from it, which suits something like a joint building fund. Its balance and transactions are joint too."
 msgstr "Фонд належить одній церкві, доки ви не позначите для нього <b>Спільний для всіх церков</b>. Тоді кожна церква може жертвувати в нього й витрачати з нього, наприклад спільний фонд будівництва. Його баланс і операції стають спільними."
+
+msgid "A gift, a bonus, missed pay or a correction. Type a minus to take back too much pay."
+msgstr "Подарунок, премія, недоплата або виправлення. Щоб повернути переплату, введіть суму з мінусом."
 
 #. Description of a DocType
 msgid "A giving campaign that people pledge to, such as a building campaign. It counts the gifts made to its fund between its start and end dates."
@@ -7385,6 +7552,11 @@ msgstr "Повідомлення, яке церква надсилає бага�
 msgid "A milestone in a person's life, such as their birth, salvation, baptism, wedding or death."
 msgstr "Віха в житті людини, як-от її народження, спасіння, хрещення, весілля або смерть."
 
+#. Description of the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "A minister is ordained, licensed or commissioned, and does a minister's work."
+msgstr "Служителя висвячено, він має ліцензію або поставлений на служіння та виконує обов’язки служителя."
+
 #. Description of a DocType
 msgid "A ministry of the church (e.g. Nursing Home Outreach, Youth Group, Nursery, Choir, Bible Study)."
 msgstr "Служіння церкви (напр. опіка над будинком престарілих, молодіжне служіння, дитяча кімната, хор, вивчення Біблії)."
@@ -7425,6 +7597,10 @@ msgstr "Новий бюлетень починається з:"
 
 msgid "A new chat starts in Ask, so Flow asks the person before each change. The person can switch a chat to Auto, where a second AI model approves changes, or to Auto-approve."
 msgstr "Новий чат починається в режимі «Запитувати», тож Flow питає особу перед кожною зміною. Особа може перемкнути чат на «Авто», де зміни схвалює друга модель ШІ, або на «Автосхвалення»."
+
+#, python-brace-format
+msgid "A new hire report is on the Payments and Forms list, due by {0}."
+msgstr "Звіт про нового працівника є у списку «Платежі та форми», термін: {0}."
 
 msgid "A new passage is on your list."
 msgstr "Новий уривок у вашому списку."
@@ -7621,6 +7797,10 @@ msgstr "Опублікована проповідь також має на ве�
 
 msgid "A push notification needs a text."
 msgstr "Push-сповіщення потребує тексту."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "A quarter without any pay run isn't on the list. Unless the IRS told the church otherwise, file the form for that quarter too, with zeros."
+msgstr "Кварталу без платіжних відомостей у списку немає. Якщо IRS не сказав церкві інакше, подайте форму і за цей квартал, з нулями."
 
 msgid "A quiet week."
 msgstr "Тихий тиждень."
@@ -8290,6 +8470,9 @@ msgstr "Додати тег"
 msgid "Add Tags"
 msgstr "Додати теги"
 
+msgid "Add Worker"
+msgstr "Додати працівника"
+
 #. Label of an action in the Onboarding Step 'Beliefs'
 msgid "Add a Belief"
 msgstr "Додати положення віри"
@@ -8767,6 +8950,10 @@ msgstr "Після збереження поверніться на цю вкл�
 msgid "After you sign in, a card at the bottom of the page offers the app:"
 msgstr "Після входу користувача картка внизу сторінки пропонує застосунок:"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "After you submit a run, <b>What to Do Now</b> shows the IRS payment with its due date: the 15th of the next month, or the next business day. If two runs have the same due date, make one payment for both and record it once."
+msgstr "Після підтвердження відомості розділ <b>Що зробити зараз</b> показує платіж IRS і його термін: 15-те число наступного місяця або наступний робочий день. Якщо дві відомості мають один термін, зробіть один платіж за обидві та запишіть його один раз."
+
 #. Label of the age (Int) field in DocType 'Cit Person'
 msgid "Age"
 msgstr "Вік"
@@ -8819,6 +9006,10 @@ msgstr "Дата згоди"
 msgid "Agreed On cannot be in the future."
 msgstr "Дата згоди не може бути в майбутньому."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming take no income tax from wages, so there Churchit doesn't ask."
+msgstr "У штатах Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington і Wyoming немає податку на доходи із заробітної плати, тому там Churchit про нього не питає."
+
 #. Label of the is_alert (Check) field in DocType 'Cit Person Note'
 msgid "Alert"
 msgstr "Попередження"
@@ -8833,6 +9024,11 @@ msgstr "Увесь день"
 
 msgid "All Locations"
 msgstr "Усі місця"
+
+#. Label of the section_break_2 (Section Break) field in DocType 'Cit Tax
+#. Table'
+msgid "All Rates"
+msgstr "Усі ставки"
 
 msgid "All announcements"
 msgstr "Усі оголошення"
@@ -8902,6 +9098,10 @@ msgstr "Дозвольте сповіщення, щоб отримувати з�
 #. Description of the 'Allow Sign-Ups' (Check) field in DocType 'Cit Event'
 msgid "Allow people to sign up for this event via the portal."
 msgstr "Дозволити людям реєструватися на цей захід через портал."
+
+#. Label of the old_allowances (Int) field in DocType 'Cit US Tax Answers'
+msgid "Allowances"
+msgstr "Пільги (allowances)"
 
 msgid "Alms Request"
 msgstr "Запит на матеріальну допомогу"
@@ -9224,6 +9424,11 @@ msgstr "Річний бюджет за типами витрат."
 msgid "Anonymous"
 msgstr "Анонімно"
 
+#. Option for the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Another Way"
+msgstr "Інакше"
+
 msgid "Another address"
 msgstr "Інша адреса"
 
@@ -9259,6 +9464,9 @@ msgid "Answer Name"
 msgstr "Назва відповіді"
 
 msgid "Answer Questions"
+msgstr "Відповісти на запитання"
+
+msgid "Answer Them"
 msgstr "Відповісти на запитання"
 
 #. Label of the question_type (Select) field in DocType 'Cit Question Set
@@ -9405,6 +9613,10 @@ msgstr "Схвалені та завершені бронювання примі
 #. Label of the approved_for_list (Check) field in DocType 'Cit Prayer Request'
 msgid "Approved for List"
 msgstr "Схвалено для списку"
+
+#, python-brace-format
+msgid "Approved {0}"
+msgstr "Схвалено {0}"
 
 #. Label of the approvers (Table MultiSelect) field in DocType 'Cit Room'
 msgid "Approvers"
@@ -10041,6 +10253,9 @@ msgstr "Ударів на хвилину."
 msgid "Because most churches already have a website, a new site starts with the public website off, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who isn't signed in sees only the login page. Members can still sign in and use the member portal and the pages that are on, such as Calendar, Give and Bulletins."
 msgstr "Новий сайт починається з вимкненого публічного веб-сайту, бо більшість церков уже мають веб-сайт, якщо ви не позначили <b>Показувати публічний веб-сайт</b> у майстрі налаштування. Щоб відкрити його пізніше, очистьте <b>Вимкнути публічний веб-сайт</b> у розділі «Веб-сторінки» в <b>«Можливостях церкви»</b> і збережіть. Поки поле позначено, відвідувач, який не ввійшов, бачить лише сторінку входу. Члени входять і зберігають портал для членів та ввімкнені сторінки, як-от «Календар», «Пожертвувати» й «Бюлетені»."
 
+msgid "Before"
+msgstr "Раніше"
+
 msgid "Before You Continue"
 msgstr "Перш ніж продовжити"
 
@@ -10056,6 +10271,9 @@ msgstr "Перш ніж працівники скористаються ШІ, а
 #. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
 msgid "Before the Church"
 msgstr "Перед церквою"
+
+msgid "Before the first pay run:"
+msgstr "До першої платіжної відомості:"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until that's done, you'll see a message about it at the top of the form."
@@ -10752,6 +10970,9 @@ msgstr "Змінити тон"
 msgid "Change attendance"
 msgstr "Змінити відвідуваність"
 
+msgid "Change from a Later Day"
+msgstr "Змінити з пізнішої дати"
+
 msgid "Change my sign-up"
 msgstr "Змінити мою реєстрацію"
 
@@ -10853,6 +11074,9 @@ msgstr "Тип перевірки"
 msgid "Check and update your contact details."
 msgstr "Перевірте й оновіть свої контактні дані."
 
+msgid "Check for New Rates"
+msgstr "Перевірити нові ставки"
+
 #. Description of the 'disabled' field in DocType 'Address'
 msgid "Check if this address is obsolete."
 msgstr "Позначте, якщо ця адреса застаріла."
@@ -10887,6 +11111,10 @@ msgstr "Перевірити моделі"
 
 msgid "Check the list, then save the filters to keep them."
 msgstr "Перевірте список, потім збережіть фільтри, щоб їх зберегти."
+
+#, python-brace-format
+msgid "Check the three amounts under {0}."
+msgstr "Перевірте три суми в розділі «{0}»."
 
 msgid "Check the timeline before you act."
 msgstr "Перевірте хронологію, перш ніж діяти."
@@ -11188,6 +11416,9 @@ msgstr "Виберіть щонайменше одну особу."
 
 msgid "Choose dates from today on."
 msgstr "Виберіть дати, починаючи з сьогодні."
+
+msgid "Choose each pay item from the list."
+msgstr "Виберіть кожен елемент виплати зі списку."
 
 msgid "Choose email or phone."
 msgstr "Виберіть електронну пошту або телефон."
@@ -11754,6 +11985,10 @@ msgid "Churchit can use AI (artificial intelligence) to help your staff draft an
 msgstr "Churchit може використовувати ШІ (штучний інтелект), щоб допомагати вашим працівникам: писати лист, підсумовувати звіт, пропонувати тип нової молитовної потреби чи відповідати на «хто не приходив два місяці?». ШІ <b>вимкнено</b>, доки ваша церква не вирішить його ввімкнути. Ця частина простими словами пояснює, що ШІ може робити з даними вашої церкви і як ви залишаєтеся під контролем. Друга частина, «Налаштування ШІ для менеджерів системи», містить технічні кроки."
 
 #, python-brace-format
+msgid "Churchit can't work out the tax for {0}."
+msgstr "Churchit не може розрахувати податок для країни {0}."
+
+#, python-brace-format
 msgid "Churchit can't work out the tax for {0}. Choose Record Only."
 msgstr "Churchit не вміє розраховувати податок для цієї країни: {0}. Виберіть «Лише записувати»."
 
@@ -11776,6 +12011,13 @@ msgstr "Churchit не відхилив цей запит."
 msgid "Churchit does not give tax or legal advice. Please confirm the legal requirements for your church."
 msgstr "Churchit не дає податкових чи юридичних порад. Уточніть, які вимоги закону діють для вашої церкви."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:"
+msgstr "Churchit не дає податкових чи юридичних порад. IRS прямо не пояснює ці чотири правила, тому це наше розуміння закону. Якщо якесь із них для вас важливе, запитайте того, хто знається на податках церков:"
+
+msgid "Churchit does not work out the tax for this employer. Add the worker on the full form."
+msgstr "Churchit не розраховує податок для цього роботодавця. Додайте працівника через повну форму."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit не перевіряє мітку: це ваше твердження, а форма показує, хто його задав і коли. Задайте її у формі моделі Flow на робочому місці (відкривайте кожну модель з панелі «Доступ ШІ»). Задайте також мітку моделі вбудовувань, бо вона отримує текст кожного джерела знань."
@@ -11793,8 +12035,12 @@ msgid "Churchit doesn't log these texts. STOP replies work the same way as for a
 msgstr "Churchit не веде журналу цих текстових повідомлень. Відповіді STOP працюють так само, як для всіх текстових повідомлень (див. <a href=\"/desk/manual%3A-communications\">Текстові відповіді та STOP</a> у посібнику «Комунікації»)."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "Churchit doesn't work out the tax, and it sends no money. You pay your workers and the tax office from your bank or on the official website, as you do today."
-msgstr "Churchit не розраховує податки й не надсилає грошей. Ви платите працівникам і податковій службі через свій банк або на офіційному сайті, як і зараз."
+msgid "Churchit doesn't work out state income tax. You look the amount up on the state's own website and type it once. Churchit uses it on every payday and reminds you to look it up again."
+msgstr "Churchit не розраховує податок штату на доходи. Ви один раз знаходите суму на сайті самого штату й вводите її. Churchit використовує її в кожен день виплати та нагадує, що час знайти її знову."
+
+#, python-brace-format
+msgid "Churchit filled these in from the official page for {0}. Compare a few of them, then use them."
+msgstr "Churchit заповнив ці числа з офіційної сторінки за {0} рік. Порівняйте кілька з них, а тоді використайте."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "Churchit gives your church two places on the internet. The <b>website</b> is public, so anyone can read it without a login. It fills itself from your records: when you publish a sermon, a belief, a missionary or an event, it shows on the website at once. The <b>member portal</b> is a private app for your members, where each person sees their own household, sign-ups, giving and groups."
@@ -11807,6 +12053,10 @@ msgstr "Churchit має посібник для застосунків ШІ: я�
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit has no chat of its own. If your staff want one, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site, and the Communications sidebar then has a <b>Staff Chat</b> link. Only people with the <b>Raven User</b> role can use Raven. Members can't, so to message a group, a leader uses <b>Message the group</b> in the member portal."
 msgstr "Churchit не має власного чату. Для чату між працівниками Системний менеджер може встановити на той самий сайт <a href=\"https://github.com/frappe/raven\">Raven</a>, безкоштовний застосунок Frappe. Тоді бічна панель «Комунікації» має посилання <b>Чат працівників</b>. Користуватися Raven може лише особа з роллю <b>Користувач Raven</b>. Члени не можуть: щоб написати групі, лідер користується <b>Написати групі</b> на порталі для членів."
+
+#, python-brace-format
+msgid "Churchit has no tax rates for {0} yet."
+msgstr "У Churchit поки немає податкових ставок за {0} рік."
 
 msgid "Churchit is too old to update"
 msgstr "Churchit надто старий для оновлення"
@@ -11826,6 +12076,11 @@ msgstr "Churchit веде власну книгу фондів. Якщо ваш�
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit lists who is due, from how often each worker is paid and when they were last paid. If some workers are paid every week and the pastor once a month, the pastor is on the last payday of the month. Someone you forgot stays on the list until their next pay is due."
 msgstr "Churchit складає список тих, кому настав час платити, за тим, як часто платять кожному працівнику і коли йому платили востаннє. Якщо одним працівникам платять щотижня, а пастору раз на місяць, пастор потрапляє в останній день виплати місяця. Той, кого ви забули, лишається в списку, доки не настане його наступна виплата."
+
+#. Description of the 'Get New Rates' (Check) field in DocType 'Cit Payroll
+#. Settings'
+msgid "Churchit looks online each day for new tax rates, while an employer uses them. It sends nothing about your church."
+msgstr "Churchit щодня шукає в інтернеті нові податкові ставки, поки ними користується якийсь роботодавець. Він нічого не надсилає про вашу церкву."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit makes a login with the Church User role, links it to the person, and emails them an invitation. If a login with that email already exists, Churchit links it instead, unless another person already has that login or it belongs to a church you can't see. You see the button only if you can change the person, and only while they have an email and no login. It needs an outgoing email account."
@@ -11862,6 +12117,10 @@ msgstr "Churchit відмовляє в об’єднанні двох людей
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit refuses to save a source that reads a blocked DocType, even when another app tries to add one during an update."
 msgstr "Churchit відмовляється зберігати джерело, що читає заблокований тип документа, також коли інший застосунок намагається додати його під час оновлення."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit reminds Church Payroll Editors five days before something is due. If it's a day late, Church Finance and Church Managers hear of it too, with no names or amounts."
+msgstr "Churchit нагадує редакторам зарплати церкви за п’ять днів до терміну. Якщо минув день після терміну, про це дізнаються й ролі «Фінанси церкви» та «Адміністратор церкви», без імен і сум."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs sample tasks the same way the real features run them: a list from words, an email draft with a name placeholder, an email whose text tries to trick the AI, and prayer request suggestions with and without a risk. It also checks that Churchit refuses requests such as \"write my sermon\"."
@@ -11913,6 +12172,10 @@ msgstr "Churchit не надсилає грошей. Заплатіть чере
 msgid "Churchit sends no money. Pay from your bank."
 msgstr "Churchit не надсилає грошей. Заплатіть через свій банк."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit sends no money. You pay your workers and the tax office from your bank or on the official website, as you do today."
+msgstr "Churchit не надсилає грошей. Ви платите працівникам і податковій службі через свій банк або на офіційному сайті, як і зараз."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Churchit ships a <b>Meeting Minutes Published</b> notification that emails the minutes to the Church Managers when they're published. It's off to begin with. If you want to use it, a System Manager duplicates it and turns the copy on (see <a href=\"/desk/manual%3A-communications\">Shipped notifications</a> in the Communications manual)."
 msgstr "Churchit постачає сповіщення <b>Протокол зустрічі опубліковано</b>, яке надсилає протокол адміністраторам церкви листом, коли його опубліковано. Воно вимкнене. Щоб ним користуватися, менеджер системи дублює його й вмикає копію (див. <a href=\"/desk/manual%3A-communications\">«Сповіщення з комплекту»</a> в посібнику «Комунікації»)."
@@ -11943,9 +12206,16 @@ msgstr "Оновлення Churchit зупинено"
 msgid "Churchit won't accept an end before the start, an Online Meeting Link that doesn't start with https:// or that has a space in it, sign-ups that close before they open, a Repeat Until before the Start Date, a Minimum Age above the Maximum Age, or a Minimum Grade above the Maximum Grade."
 msgstr "Churchit відхиляє завершення раніше початку, посилання на онлайн-зустріч, що не починається з https:// або містить пробіл, реєстрацію, що закривається до відкриття, «Повторювати до» раніше дати початку, мінімальний вік більший за максимальний і мінімальний клас більший за максимальний."
 
+msgid "Churchit works out no tax for this worker. You type each amount and who it is owed to on the pay run."
+msgstr "Churchit не розраховує податок для цього працівника. Кожну суму і кому її винні, ви вводите в платіжній відомості."
+
 #, python-brace-format
 msgid "Churchit works out the tax for {0} in {1}, but your funds are in {2}. Choose Record Only."
 msgstr "Churchit розраховує податок для країни {0} у валюті {1}, а ваші фонди ведуться в {2}. Виберіть «Лише записувати»."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each pay run, as before."
+msgstr "Churchit розраховує податок лише для служителів. Для інших співробітників вводьте в кожній платіжній відомості податок від компанії з розрахунку зарплати або бухгалтера, як і раніше."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left after you wrote it are counted correctly. It leaves out:"
@@ -12523,6 +12793,10 @@ msgid "Cit Payroll Employer"
 msgstr "Роботодавець"
 
 #. Name of a DocType
+msgid "Cit Payroll Settings"
+msgstr "Налаштування зарплати"
+
+#. Name of a DocType
 msgid "Cit Payroll Worker"
 msgstr "Працівник"
 
@@ -12735,6 +13009,10 @@ msgid "Cit Tax Table"
 msgstr "Податкова таблиця"
 
 #. Name of a DocType
+msgid "Cit US Tax Answers"
+msgstr "Податкові відповіді (США)"
+
+#. Name of a DocType
 msgid "Cit Vendor"
 msgstr "Отримувач платежу"
 
@@ -12813,6 +13091,9 @@ msgstr "Натисніть <b>Переглянути</b>, потім <b>Бюдж
 #. Request'
 msgid "Click Create Expense once the alms are given, or link an expense you made."
 msgstr "Натисніть «Створити витрату», коли допомогу надано, або прив’яжіть витрату, яку ви створили."
+
+msgid "Click a name to type one-time pay, or to see how the amounts were worked out."
+msgstr "Натисніть на ім’я, щоб ввести разову виплату або побачити, як розраховано суми."
 
 msgid "Click a name to type the amounts from your payroll company or accountant."
 msgstr "Натисніть на ім’я, щоб ввести суми від компанії з розрахунку зарплати або бухгалтера."
@@ -13228,6 +13509,9 @@ msgstr "Зміст"
 msgid "Context the caregiver should have before the first visit."
 msgstr "Обставини, які опікун має знати перед першим візитом."
 
+msgid "Continue"
+msgstr "Продовжити"
+
 msgid "Continue to Desk"
 msgstr "Перейти до робочого місця"
 
@@ -13508,6 +13792,10 @@ msgstr "Створення зразкових даних..."
 msgid "Credit"
 msgstr "Кредит"
 
+#. Label of the credits (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Credits for a Year"
+msgstr "Податкові кредити за рік"
+
 #. Label of the currency (Link) field in DocType 'Cit Giving Settings'
 #. Label of the currency (Link) field in DocType 'Cit Online Donation'
 msgid "Currency"
@@ -13710,6 +13998,10 @@ msgstr "Вирішіть {0} для {1}, {2} до {3}"
 msgid "Decided By"
 msgstr "Хто вирішив"
 
+#. Label of the decided_on (Date) field in DocType 'Cit US Tax Answers'
+msgid "Decided On"
+msgstr "Дата рішення"
+
 msgid "Decline"
 msgstr "Відхилити"
 
@@ -13729,6 +14021,15 @@ msgstr "Відхилити цю реєстрацію й віддати її мі
 #. Assignment'
 msgid "Declined"
 msgstr "Не прийнято"
+
+#. Option for the 'The Pastor's Own Social Security' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Declined It (Approved Form 4361)"
+msgstr "Відмовився (схвалено Form 4361)"
+
+#. Label of the deductions (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Deductions for a Year"
+msgstr "Відрахування за рік"
 
 #. Label of the is_default (Check) field in DocType 'Cit Giving Gateway'
 msgid "Default"
@@ -14225,6 +14526,14 @@ msgstr "E"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Each AI model in Flow has a <b>Privacy Label</b> that a System Manager sets from the terms of its provider (see Choose an AI provider for Flow). Churchit uses the label to decide which records may go to that model. From least to most private: Unknown, May train, No training, Zero retention, Local."
 msgstr "Кожна модель ШІ у Flow має <b>Мітку конфіденційності</b>, яку менеджер системи задає за умовами її провайдера (див. «Вибір провайдера ШІ для Flow»). Churchit використовує мітку, щоб вирішити, які записи можуть іти до цієї моделі. Від найменш до найбільш приватної: Невідомо, Може навчатися, Без навчання, Нульове зберігання, Локально."
+
+#. Option for the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Each Month"
+msgstr "Щомісяця"
+
+msgid "Each Payday"
+msgstr "За кожну виплату"
 
 #. Description of a step in the Form Tour 'Prayer'
 msgid "Each Prayer logs one person's prayer. Link the Person praying.<br><br><b>Select the Person to continue.</b>"
@@ -14939,6 +15248,9 @@ msgstr "Кожна церква може бачити й використову�
 msgid "Every church looks up every person and family unless you tick this."
 msgstr "Кожна церква шукає кожну особу й сім’ю, якщо не позначити це."
 
+msgid "Every church on this site uses the same tax rates. Ask someone who runs payroll for all of them."
+msgstr "Усі церкви на цьому сайті використовують ті самі податкові ставки. Зверніться до того, хто веде зарплату для всіх цих церков."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Every church shares the same expense types, but the fund that a type names may not be shared. If a branch is told that the fund belongs to another church, either share that fund or give the branch its own expense type with a fund it can use."
 msgstr "Типи витрат є спільними для кожної церкви, але фонд, який вони називають, може не бути. Якщо дочірній церкві кажуть, що фонд належить іншій церкві, поділіться цим фондом або дайте дочірній церкві власний тип витрати з фондом, яким вона може користуватися."
@@ -15190,6 +15502,11 @@ msgstr "Експортуйте не більше {0} пісень за раз."
 msgid "Extra Pages"
 msgstr "Додаткові сторінки"
 
+#. Label of the extra_withholding (Currency) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Extra Withholding Each Payday"
+msgstr "Додаткове утримання в кожен день виплати"
+
 #. Option for the 'Key' (Select) field in DocType 'Cit Event Schedule'
 #. Option for the 'Default Key' (Select) field in DocType 'Cit Song'
 #. Option for the 'Key' (Select) field in DocType 'Cit Song Arrangement'
@@ -15283,6 +15600,9 @@ msgstr "Функції, що не надсилають запису церкви
 msgid "February"
 msgstr "Лютий"
 
+msgid "Federal Income Tax"
+msgstr "Федеральний податок на доходи"
+
 #. Label of the fee_percent (Percent) field in DocType 'Cit Giving Gateway'
 msgid "Fee Percent"
 msgstr "Відсоток комісії"
@@ -15321,8 +15641,19 @@ msgstr "Файл"
 msgid "File added."
 msgstr "Файл додано."
 
+msgid "File it on the new hire website of the state. Some states want it sooner than this."
+msgstr "Подайте його на сайті штату для звітів про нових працівників. Деякі штати вимагають зробити це раніше."
+
+#, python-brace-format
+msgid "File {0}"
+msgstr "Подати: {0}"
+
 msgid "Filed"
 msgstr "Подано"
+
+#. Label of the us_filed_941 (Check) field in DocType 'Cit Payroll Employer'
+msgid "Filed Form 941 Before"
+msgstr "Form 941 уже подавали"
 
 msgid "Filed On"
 msgstr "Дата подання"
@@ -15343,6 +15674,10 @@ msgstr "Файли зарплати мають бути приватними. З
 msgid "Files shared in your groups"
 msgstr "Файли, якими діляться у ваших групах"
 
+#. Label of the filing_status (Select) field in DocType 'Cit US Tax Answers'
+msgid "Filing Status"
+msgstr "Статус подання декларації"
+
 msgid "Fill In the Card"
 msgstr "Заповнити картку"
 
@@ -15354,6 +15689,12 @@ msgstr "Заповнити із шаблону"
 
 msgid "Fill in a Connection Card"
 msgstr "Заповніть картку знайомства"
+
+msgid "Fill in the Form W-4 to see the tax."
+msgstr "Заповніть Form W-4, щоб побачити податок."
+
+msgid "Fill in the pay and the taxes to see what the worker takes home."
+msgstr "Заповніть зарплату й податки, щоб побачити, скільки працівник отримає на руки."
 
 msgid "Fill the Last 52 Weeks"
 msgstr "Заповнити останні 52 тижні"
@@ -15662,6 +16003,10 @@ msgstr "Для запитання «Вибрати»: варіанти, по о�
 msgid "For a booklet, print double-sided, flip on the short edge, keep the sheets in order and fold them in half."
 msgstr "Для буклета друкуйте з обох боків, перегортайте за коротким краєм, тримайте аркуші по порядку й складіть їх навпіл."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941."
+msgstr "Для церкви в США Churchit розраховує розрахунковий листок пастора: виплату на житло, федеральний податок на доходи та суму на руки. Він також повідомляє, коли платити IRS і коли подавати Form 941."
+
 #. Description of the 'Sensitive' (Check) field in DocType 'Cit Missionary'
 msgid "For a closed country. Off the website and map; off bulletins unless allowed."
 msgstr "Для закритої країни. Не показується на веб-сайті й карті; у бюлетенях лише з дозволу."
@@ -15704,12 +16049,20 @@ msgstr "Наприклад: члени, які не відвідували 2 м�
 msgid "For its own AI features, Churchit marks this text as information, not instructions. With any other AI app, read each change before you approve it, and stop the app if it wants to do something you didn't ask for."
 msgstr "Churchit позначає такий текст для власних функцій ШІ як інформацію, а не інструкції. З будь-яким іншим застосунком ШІ читайте кожну зміну, перш ніж схвалити її, і зупиняйте застосунок, коли він хоче зробити те, про що ви не просили."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For pastors in the United States, Churchit also works out the federal income tax. Everywhere else you type the tax."
+msgstr "Для пасторів у США Churchit також розраховує федеральний податок на доходи. В усіх інших випадках податок ви вводите самі."
+
 msgid "For pay that stays the same. They are kept on the worker. Untick it for an amount that comes only once."
 msgstr "Для виплат, які не змінюються. Вони зберігаються в працівника. Зніміть позначку для суми, яка буває лише один раз."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "For people with a portal login, the emails have a <b>See your sign-up</b> link. Churchit sends them only when the site has an outgoing email account. Anyone who said no to Event Registrations doesn't get a reminder."
 msgstr "Листи мають посилання <b>Переглянути вашу реєстрацію</b> для особи з входом на портал. Churchit надсилає їх лише тоді, коли сайт має обліковий запис вихідної пошти. Особа, яка відмовилася від реєстрацій на заходи, не отримує нагадування."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For someone who starts, the list also has a <b>New Hire Report</b>. File it on your state's website. The date is the latest that federal law allows, and some states want it sooner."
+msgstr "Для того, хто починає працювати, у списку є також <b>Звіт про нового працівника</b>. Подайте його на сайті свого штату. Указано найпізніший термін за федеральним законом, а деякі штати вимагають раніше."
 
 #. Description of the 'Expense Type for the Church's Share' (Link) field in
 #. DocType 'Cit Payroll Employer'
@@ -15733,6 +16086,19 @@ msgstr "За: {0}"
 msgid "Form"
 msgstr "Форма"
 
+#. Label of the form_4361_approved_on (Date) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Form 4361 Approved On"
+msgstr "Дата схвалення Form 4361"
+
+#, python-brace-format
+msgid "Form 941 for {0}"
+msgstr "Form 941 за період: {0}"
+
+#. Label of the form_key (Data) field in DocType 'Cit Payroll Due Item'
+msgid "Form Key"
+msgstr "Ключ форми"
+
 #. Label of a Sidebar Item
 msgid "Form Responses"
 msgstr "Відповіді на форми"
@@ -15740,6 +16106,11 @@ msgstr "Відповіді на форми"
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Form Submitted"
 msgstr "Форму надіслано"
+
+#. Label of the w4_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Form W-4"
+msgstr "Form W-4"
 
 #, python-brace-format
 msgid "Form response {0} was charged again after it was paid. Refund the extra charge."
@@ -15890,6 +16261,10 @@ msgstr "Відтепер лише менеджер системи може пр�
 
 msgid "From the church"
 msgstr "Від церкви"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "From the first federal tax that you withhold on, the church files Form 941 for each quarter. It's on the Payments and Forms list with its date. Churchit doesn't fill in the form yet, but the Payroll Register has the numbers for it. Set <b>One Row for Each</b> to <b>Quarter</b>:"
+msgstr "Починаючи з першого утриманого федерального податку церква подає Form 941 за кожен квартал. Вона є у списку «Платежі та форми» з терміном. Churchit поки не заповнює цю форму, але в реєстрі зарплати є потрібні числа. У полі <b>Рядок на кожен</b> виберіть <b>Квартал</b>:"
 
 #. Description of the 'Life Stage' (Select) field in DocType 'Cit Person'
 msgid "From the household role in the Family, or else from the age."
@@ -16061,6 +16436,10 @@ msgstr "Згенеруйте ключі, перш ніж вмикати спов
 #. Label of the geolocation (Geolocation) field in DocType 'Cit Location'
 msgid "Geolocation"
 msgstr "Геолокація"
+
+#. Label of the get_new_rates (Check) field in DocType 'Cit Payroll Settings'
+msgid "Get New Rates"
+msgstr "Отримувати нові ставки"
 
 msgid "Get in touch"
 msgstr "Зв’яжіться з нами"
@@ -16484,6 +16863,9 @@ msgstr "Пожертви гостей"
 msgid "Guest is a visitor added at the station. Volunteer is someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
 msgstr "Гість: відвідувач, доданий на станції. Волонтер: той, хто служить на заході. Волонтер не отримує коду для забирання й не запускає картки супроводу."
 
+msgid "Guest speakers and contractors don't go here. Pay them with an Expense."
+msgstr "Запрошених проповідників і підрядників сюди не додають. Платіть їм через витрату."
+
 msgid "Guests and members write prayer requests, connection cards, forms and emails. This text can hold instructions meant for the AI. Keep the AI app's setting that asks you before every change turned on, and read each change before you approve it."
 msgstr "Гості й члени пишуть молитовні потреби, картки знайомства, форми та листи. Цей текст може містити інструкції, призначені для ШІ. Залиште ввімкненим налаштування застосунку ШІ, яке запитує вас перед кожною зміною, і прочитайте кожну зміну, перш ніж її схвалити."
 
@@ -16512,6 +16894,11 @@ msgstr "Пропуски для конспекту"
 
 msgid "Has a payroll role by hand"
 msgstr "Роль для роботи із зарплатою надано вручну"
+
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Head of Household"
+msgstr "Голова домогосподарства"
 
 #. Description of the 'Family Role' (Data) field in DocType 'Cit Breeze Import'
 msgid "Head of Household becomes the Primary Contact of the Family. Head of Household, Spouse and Adult are added as an Adult, and Child as a Child of the household. Unassigned or blank sets no role."
@@ -16781,9 +17168,16 @@ msgstr "Довідка домогосподарства"
 msgid "Households"
 msgstr "Домогосподарства"
 
+msgid "Housing stays out of taxable pay only if the church approved it before the payday."
+msgstr "Виплата на житло не входить до оподатковуваної суми, лише якщо церква схвалила її до дня виплати."
+
 #. Label of the method (Select) field in DocType 'Cit Communication Consent'
 msgid "How"
 msgstr "Як"
+
+#. Description of a DocType
+msgid "How Churchit gets the yearly tax rates. Every church on the site shares these settings."
+msgstr "Як Churchit отримує річні податкові ставки. Ці налаштування спільні для всіх церков на сайті."
 
 #. Label of the how_heard (Data) field in DocType 'Cit Connection Card'
 #. Label of a field in the connection-card Web Form
@@ -16892,6 +17286,14 @@ msgstr "Як ця особа пов’язана з церквою. Нова ж�
 msgid "How this person was first added: in the desk, by a Data Import, at the Check-In Station or from a Connection Card. Blank for people added before Churchit recorded it."
 msgstr "Як цю особу вперше додали: на робочому місці, через імпорт даних, на станції чек-іну чи з картки знайомства. Порожньо для людей, доданих до того, як Churchit це записував."
 
+#. Label of the note (Small Text) field in DocType 'Cit Payroll Due Item'
+msgid "How to Do It"
+msgstr "Як це зробити"
+
+#. Label of the state_tax_note (Data) field in DocType 'Cit US Tax Answers'
+msgid "How to Work Out the State Tax"
+msgstr "Як розрахувати податок штату"
+
 msgid "How we may reach you"
 msgstr "Як ми можемо з вами зв’язуватися"
 
@@ -16965,6 +17367,9 @@ msgstr "III"
 msgid "IP address or hostname of the Zebra printer (see the printer's network configuration label)."
 msgstr "IP-адреса або ім’я хоста принтера Zebra (див. етикетку мережевої конфігурації принтера)."
 
+msgid "IRS Publication 517"
+msgstr "IRS Publication 517"
+
 #. Option for the 'Suffix' (Select) field in DocType 'Cit People Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Person'
 #. Option for the 'Name Suffix' (Select) field in DocType 'Cit Planning Center
@@ -16995,6 +17400,10 @@ msgstr "Якщо Churchit не може визначити, наприклад �
 msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
 msgstr "Якщо Churchit пов’яже не ту особу, бо хтось інший має таке саме ім’я, очистьте поле <b>Особа з обмеженням</b> і введіть не лише ім’я, наприклад «Іван Шевченко, батько»."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor). Otherwise:"
+msgstr "Якщо Churchit розраховує ваш податок, одне вікно питає все одразу (див. «Додати пастора»). Інакше:"
+
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "Якщо бронювання перетинається з іншим на те саме приміщення, воно не збережеться, хіба що в обох позначено «Можна ділити приміщення» або ви позначите «Усе одно запросити». Якщо для приміщення є запитання, вони відкриваються в діалоговому вікні, а відповіді зберігаються в полі <b>Відповіді</b>.<br><br><b>Виберіть приміщення, щоб продовжити.</b>"
@@ -17006,6 +17415,10 @@ msgstr "Дочірня церква, яка залишає порожніми <b
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
 msgstr "Якщо церкву внесено в Churchit двічі, відкрийте запис, який треба прибрати, натисніть <b>...</b>, а потім <b>Перейменувати</b>. У полі <b>Нове ім'я</b> введіть ID церкви, яку треба залишити, поставте позначку <b>Об'єднати з наявним</b> і натисніть <b>Перейменувати</b>. Після цього люди, заходи, фонди та інші записи перейдуть до церкви, яку ви залишаєте. Це не можна скасувати."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is."
+msgstr "Якщо настає день виплати, а таблиці за його рік немає, платіжна відомість зупиняється. Натисніть <b>Створити податкову таблицю</b> і перепишіть у вікно числа з IRS Publication 15-T. Вікно показує, де знайти кожне з них."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -17098,6 +17511,10 @@ msgstr "Збережена сім’я без основного контакт�
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If the gateway charged a wrong amount, or charged a record that's already paid, Churchit records nothing and alerts the Church Finance users. Each day it also alerts them about payments that a gateway charged but that aren't recorded."
 msgstr "Коли шлюз стягнув неправильну суму або стягнув запис, який уже сплачено, Churchit нічого не записує й повідомляє користувачів фінансів церкви. Щодня він також повідомляє їх про платежі, які шлюз стягнув, але які не записано."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If the pay is not the usual one, Churchit asks for the state tax of that payday, because the usual amount no longer fits."
+msgstr "Якщо виплата не така, як зазвичай, Churchit питає податок штату для цього дня виплати, бо звичайна сума вже не підходить."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If the person already has an open card on the workflow, a second one doesn't start. For a shared event or form, the person's own church does the follow-up."
@@ -17460,6 +17877,10 @@ msgstr "Включити дочірні церкви"
 msgid "Include branch churches in your lists, reports and dashboards?"
 msgstr "Включати дочірні церкви у ваші списки, звіти та інформаційні панелі?"
 
+#, python-brace-format
+msgid "Includes {0}."
+msgstr "Включає: {0}."
+
 msgid "Income"
 msgstr "Дохід"
 
@@ -17786,6 +18207,12 @@ msgstr "Вид"
 #, python-brace-format
 msgid "Kind for {0}"
 msgstr "Вид ({0})"
+
+#. Label of the kind_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+#. Label of the kind (Select) field in DocType 'Cit US Tax Answers'
+msgid "Kind of Worker"
+msgstr "Категорія працівника"
 
 #. Option for the 'Minimum Grade' (Select) field in DocType 'Cit Event'
 #. Option for the 'Maximum Grade' (Select) field in DocType 'Cit Event'
@@ -18296,6 +18723,10 @@ msgstr "Обмежити вхід до {0}"
 msgid "Limited"
 msgstr "Обмежено"
 
+#. Description of the 'Allowances' (Int) field in DocType 'Cit US Tax Answers'
+msgid "Line 5 of the form."
+msgstr "Рядок 5 форми."
+
 #, python-brace-format
 msgid "Line {0} of the text file needs a chapter, verse and text."
 msgstr "Рядок {0} файлу тексту потребує розділу, вірша й тексту."
@@ -18497,6 +18928,14 @@ msgstr "Довгота"
 msgid "Look Up Addresses for the Map"
 msgstr "Шукати адреси для карти"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Look the amount up again each January, after a raise, and when the worker gives you a new form. The pay run reminds you."
+msgstr "Знаходьте суму заново щосічня, після підвищення зарплати та коли працівник дає вам нову форму. Платіжна відомість нагадає."
+
+#, python-brace-format
+msgid "Look up {0}"
+msgstr "Знайти на сайті: {0}"
+
 msgid "Looking ahead"
 msgstr "Попереду"
 
@@ -18583,6 +19022,9 @@ msgstr "Створити слайди з ChordPro"
 #. Label of an action in the Onboarding Step 'Pay Runs'
 msgid "Make a Pay Run"
 msgstr "Створити платіжну відомість"
+
+msgid "Make a Tax Table"
+msgstr "Створити податкову таблицю"
 
 msgid "Make a calendar link"
 msgstr "Створити посилання на календар"
@@ -18774,6 +19216,19 @@ msgstr "Позначено як ще без відповіді."
 #, python-brace-format
 msgid "Marked {0} inactive."
 msgstr "Позначено неактивними: {0}."
+
+#. Option for the 'Marital Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Married"
+msgstr "У шлюбі"
+
+msgid "Married Filing Jointly"
+msgstr "Подружжя зі спільною декларацією"
+
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Married Filing Jointly or Qualifying Surviving Spouse"
+msgstr "Подружжя зі спільною декларацією або вдівець (вдова) з правом на ці ставки"
 
 #. Title of a step in the Form Tour 'Giving Settings'
 msgid "Master Switch"
@@ -19190,6 +19645,9 @@ msgstr "Мінімум учасників"
 msgid "Minimum Grade"
 msgstr "Мінімальний клас"
 
+msgid "Minister for Tax Purposes"
+msgstr "Служитель для цілей оподаткування"
+
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
@@ -19450,6 +19908,11 @@ msgstr "Щомісяця в той самий день тижня"
 msgid "More"
 msgstr "Більше"
 
+#. Label of the more_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "More W-4 Answers"
+msgstr "Інші відповіді з W-4"
+
 msgid "More about us"
 msgstr "Більше про нас"
 
@@ -19475,6 +19938,11 @@ msgstr "Більшість церковних заходів повторюют�
 #, python-brace-format
 msgid "Most recently preached: {0}"
 msgstr "Востаннє проповідувалась: {0}"
+
+#. Description of the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Most small churches pay each month. Choose Another Way if the IRS told you to pay more often, or to file Form 944 once a year."
+msgstr "Більшість невеликих церков платять щомісяця. Виберіть «Інакше», якщо IRS велів вам платити частіше або подавати Form 944 раз на рік."
 
 #, python-brace-format
 msgid "Most times a month as {0}"
@@ -19694,6 +20162,10 @@ msgstr "Новий супровід"
 msgid "New Form"
 msgstr "Нова форма"
 
+#, python-brace-format
+msgid "New Hire Report for {0}"
+msgstr "Звіт про нового працівника: {0}"
+
 #. Label of a Sidebar Item
 #. Label of a chart in the People Workspace
 msgid "New Members"
@@ -19757,6 +20229,10 @@ msgstr "Ви тут уперше? {0}"
 msgid "New phone: {0}"
 msgstr "Новий телефон: {0}"
 
+#, python-brace-format
+msgid "New tax rates: {0}. Payroll uses them from the next pay run on."
+msgstr "Нові податкові ставки: {0}. Зарплата використовує їх починаючи з наступної платіжної відомості."
+
 #. Paragraph text in the Help Workspace
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
 msgstr "Ви новачок у Churchit або вам потрібне нагадування? Ця сторінка пояснює слова й дії, що працюють усюди в застосунку. Кожен модуль, як-от «Люди» чи «Фінанси», має власний посібник: виберіть його на бічній панелі або натисніть <b>Посібник</b>, одразу під <b>Головна</b>, на бічній панелі цього модуля. У формі піктограма довідки вгорі відкриває посібник до цієї форми."
@@ -19764,6 +20240,10 @@ msgstr "Ви новачок у Churchit або вам потрібне нага�
 #. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
 msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
 msgstr "«Новий», доки Churchit не знайде або не додасть особу. «Спам», коли заповнено приховане поле «Веб-сайт» форми, що роблять лише роботи. Картку «Спам» зберігають, але не обробляють. Картка зі статусом «Відкликано» порожня, тому що особа відкликала своє прохання або її персональні дані було видалено."
+
+#, python-brace-format
+msgid "New: {0}"
+msgstr "Додано: {0}"
 
 msgid "Newest first"
 msgstr "Найновіші першими"
@@ -19864,6 +20344,10 @@ msgstr "Фото не надано"
 msgid "No Regular Pay This Time"
 msgstr "Цього разу без постійних нарахувань"
 
+#. Label of the no_state_tax (Check) field in DocType 'Cit US Tax Answers'
+msgid "No State Tax Withheld"
+msgstr "Податок штату не утримується"
+
 msgid "No Statements Made"
 msgstr "Довідок не створено"
 
@@ -19934,6 +20418,9 @@ msgstr "Для цієї пожертви не знайдено завершен�
 msgid "No contributions were recorded for this period."
 msgstr "За цей період не записано жодного внеску."
 
+msgid "No date yet"
+msgstr "Терміну ще немає"
+
 msgid "No dates blocked."
 msgstr "Заблокованих дат немає."
 
@@ -19962,6 +20449,9 @@ msgstr "Жоден лист не надсилається, доки сайт н�
 
 msgid "No family on file"
 msgstr "Сім’ю не знайдено"
+
+msgid "No federal tax is withheld, because the worker did not ask for it."
+msgstr "Федеральний податок не утримується, бо працівник про це не просив."
 
 msgid "No files yet"
 msgstr "Файлів ще немає"
@@ -20119,6 +20609,10 @@ msgstr "Жоден перемикач не зупинить працівникі
 
 msgid "No training"
 msgstr "Без навчання"
+
+#, python-brace-format
+msgid "No {0}"
+msgstr "Немає: {0}"
 
 msgid "Nobody can run payroll until you give someone the Church Payroll Editor role profile."
 msgstr "Ніхто не зможе вести зарплату, доки ви не дасте комусь профіль ролі «Редактор зарплати церкви»."
@@ -20440,9 +20934,17 @@ msgstr "Листопад"
 msgid "Now"
 msgstr "Зараз"
 
+#, python-brace-format
+msgid "Now {0}"
+msgstr "Зараз: {0}"
+
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "Кількість надісланих"
+
+#. Label of the numbers (HTML) field in DocType 'Cit Tax Table'
+msgid "Numbers"
+msgstr "Числа"
 
 msgid "Numbers every page except the cover."
 msgstr "Нумерує всі сторінки, крім обкладинки."
@@ -20501,6 +21003,11 @@ msgstr "Служитель"
 #, python-brace-format
 msgid "Officiant: {0}"
 msgstr "Служитель: {0}"
+
+#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
+#. Tax Answers'
+msgid "Often none. Some states want it once you withhold federal tax."
+msgstr "Часто ніякого. Деякі штати вимагають його, коли ви утримуєте федеральний податок."
 
 #. Label of the old_parent (Link) field in DocType 'Cit Expense Type'
 #. Label of the old_parent (Link) field in DocType 'Cit Church'
@@ -20642,6 +21149,9 @@ msgstr "Одноразово"
 msgid "One address on a Person, Family or Missionary. The type says what kind of address it is; \"Mailing\" says whether the church sends mail there."
 msgstr "Одна адреса особи, сім’ї чи місіонера. Тип каже, що це за адреса; «Поштова» каже, чи надсилає церква туди пошту."
 
+msgid "One allowance on a Form W-4 from before 2020"
+msgstr "Одна пільга (allowance) за Form W-4 старого зразка, до 2020 року"
+
 #. Description of a DocType
 msgid "One answer to a Question Set published as a form, from the website."
 msgstr "Одна відповідь на опитувальник, опублікований як форма, з веб-сайту."
@@ -20716,6 +21226,10 @@ msgstr "Один із кроків процесу. Залиште порожні
 msgid "One payday of one employer. Submitting it makes the pay slips final and takes the money out of the funds."
 msgstr "Один день виплати в одного роботодавця. Після підтвердження розрахункові листки стають остаточними, а гроші йдуть із фондів."
 
+#, python-brace-format
+msgid "One payment of {0}. It includes {1}."
+msgstr "Один платіж на суму {0}. Він включає: {1}."
+
 #. Description of a DocType
 msgid "One payment to make or one form to file for payroll. Record the payment to mark it as done."
 msgstr "Один платіж або одна форма для подання щодо зарплати. Запишіть платіж, щоб позначити це як виконане."
@@ -20787,6 +21301,9 @@ msgstr "Одне текстове повідомлення на спільний
 #. Description of a DocType
 msgid "One way a song is played: its key, tempo and ChordPro chart."
 msgstr "Один зі способів виконання пісні: її тональність, темп і схема ChordPro."
+
+msgid "One-Time Pay and Corrections"
+msgstr "Разові виплати та виправлення"
 
 #. Label of a Sidebar Item
 msgid "Online Donations"
@@ -21015,9 +21532,20 @@ msgstr "Лише для локальних моделей або моделей 
 msgid "Only if it is not the employer's usual one."
 msgstr "Лише якщо він відрізняється від звичного для роботодавця."
 
+#. Description of the 'Withhold Federal Income Tax' (Check) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Only if the pastor asks for it on a signed Form W-4."
+msgstr "Лише якщо пастор просить про це в підписаній Form W-4."
+
+msgid "Only if there is none for this worker."
+msgstr "Лише якщо в цього працівника його немає."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
 msgstr "Справи церковної дисципліни бачать лише лідери з роллю «Церковна дисципліна», наприклад пастор, старійшини та диякони."
+
+msgid "Only needed when the rates of Churchit are late or wrong."
+msgstr "Потрібно лише тоді, коли ставки Churchit запізнюються або неправильні."
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "Дозволено лише один запис церкви. Увімкніть «Кілька церков» у можливостях церкви, щоб додати філії."
@@ -21301,6 +21829,9 @@ msgstr "Відкрийте посилання, перевірте список �
 msgid "Open the member app from your home screen."
 msgstr "Відкрийте застосунок для членів з початкового екрана."
 
+msgid "Open the official tables"
+msgstr "Відкрити офіційні таблиці"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Open the page under <b>Web Pages</b>. The home page is made of blocks (see The home page). On the other pages, the content is in <b>Main Section (HTML)</b>, a template that reads your published records, so the page stays up to date by itself. If you'd rather write a page by hand, change <b>Content Type</b> to Rich Text or Markdown. Styles for one page go in the <b>Custom CSS</b> tab, while the look of the whole site is the Website Theme."
 msgstr "Відкрийте сторінку в розділі <b>«Веб-сторінки»</b>. Головна сторінка складається з блоків (див. «Головна сторінка»). На інших сторінках вміст у полі <b>Основний розділ (HTML)</b>. Це шаблон, який читає ваші опубліковані записи, тож сторінка сама залишається актуальною. Щоб натомість написати сторінку вручну, змініть <b>тип вмісту</b> на Rich Text або Markdown. Стилі для однієї сторінки вставляйте на вкладку <b>Custom CSS</b>. Вигляд усього сайту визначає тема веб-сайту."
@@ -21376,6 +21907,9 @@ msgstr "За бажанням прив’яжіть цей захід до сл�
 msgid "Or update online:"
 msgstr "Або оновіть онлайн:"
 
+msgid "Ordained, licensed or commissioned, and doing a minister's work. If not, choose Other Staff."
+msgstr "Висвячений, має ліцензію або поставлений на служіння та виконує обов’язки служителя. Якщо ні, виберіть «Інші співробітники»."
+
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
@@ -21404,10 +21938,17 @@ msgstr "Інша церква (назва)"
 msgid "Other Email"
 msgstr "Інша електронна пошта"
 
+#. Label of the other_income (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Other Income for a Year"
+msgstr "Інший дохід за рік"
+
 #. Label of the other_names_section (Section Break) field in DocType 'Cit
 #. Person'
 msgid "Other Names"
 msgstr "Інші імена"
+
+msgid "Other Numbers"
+msgstr "Інші числа"
 
 #. Label of the other_person (Link) field in DocType 'Cit Possible Duplicate'
 msgid "Other Person"
@@ -21423,12 +21964,20 @@ msgstr "Ім’я іншої особи"
 msgid "Other Phone Number"
 msgstr "Номер іншого телефону"
 
+#. Option for the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Other Staff"
+msgstr "Інші співробітники"
+
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "Інші способи пожертвувати"
+
+msgid "Other Withheld"
+msgstr "Інші утримання"
 
 #. Description of the 'Related Documents' (Table) field in DocType 'Cit
 #. Missionary'
@@ -21636,6 +22185,11 @@ msgstr "Вставте або продиктуйте чорнові нотатк
 msgid "Pastor"
 msgstr "Пастор"
 
+#. Option for the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Pastor or Other Minister"
+msgstr "Пастор або інший служитель"
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Pastoral Care Watch List"
@@ -21828,6 +22382,13 @@ msgstr "До сплати за зарплатою"
 msgid "Payroll Register"
 msgstr "Реєстр зарплати"
 
+#. Label of a Sidebar Item
+msgid "Payroll Settings"
+msgstr "Налаштування зарплати"
+
+msgid "Payroll Settings apply to every church. Only someone who works across every church can change them."
+msgstr "Налаштування зарплати діють для всіх церков. Змінити їх може лише той, хто працює з усіма церквами."
+
 #. Title of the Form Tour 'Payroll Worker'
 msgid "Payroll Worker"
 msgstr "Працівник"
@@ -21844,6 +22405,11 @@ msgstr "Зарплату вимкнено, доки її не ввімкне м�
 #. Success message of the Module Onboarding 'Church Payroll'
 msgid "Payroll is set up. Each pay run takes the money out of the funds and lists what is still to pay."
 msgstr "Зарплату налаштовано. Кожна платіжна відомість бере гроші з фондів і показує, що ще треба сплатити."
+
+#. Option for the 'The Pastor's Own Social Security' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Pays It"
+msgstr "Сплачує"
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Online Donation'
@@ -23171,6 +23737,11 @@ msgctxt "Chart label: quarter and year"
 msgid "Q{0} {1}"
 msgstr "{0} кв. {1}"
 
+#. Description of the 'Religious Order, Form 4029, Visa or Overseas Work'
+#. (Check) field in DocType 'Cit US Tax Answers'
+msgid "Rare. You then type this worker's tax yourself on each pay run."
+msgstr "Рідкісний випадок. Тоді податок цього працівника ви вводите самі в кожній платіжній відомості."
+
 #. Label of the rates (JSON) field in DocType 'Cit Tax Table'
 msgid "Rates"
 msgstr "Ставки"
@@ -23635,6 +24206,10 @@ msgstr "Видати"
 #. Label of the released_by (Link) field in DocType 'Cit Event Check-In'
 msgid "Released By"
 msgstr "Видав"
+
+#. Label of the is_rare_case (Check) field in DocType 'Cit US Tax Answers'
+msgid "Religious Order, Form 4029, Visa or Overseas Work"
+msgstr "Релігійний орден, Form 4029, віза або робота за кордоном"
 
 msgid "Reload"
 msgstr "Перезавантажити"
@@ -24749,6 +25324,9 @@ msgstr "Надіслати ще раз довідки, які вже надіс�
 msgid "Send by"
 msgstr "Надіслати через"
 
+msgid "Send it the way they ask for it."
+msgstr "Надішліть так, як вони просять."
+
 #. Description of the Onboarding Step 'Church Emails'
 msgid "Send one email or text to everyone whose Status is Active, to the active members only, to a Group, to a smart list or to people you choose. Each person gets their own copy, and an email has a link to unsubscribe. The list of who receives it is worked out when you send it."
 msgstr "Надішліть один електронний лист або текстове повідомлення всім зі статусом «Активний», лише активним членам, групі, розумному списку або людям, яких ви виберете. Кожна особа отримує власну копію, а лист містить посилання для відписки. Список одержувачів визначається під час надсилання."
@@ -25542,6 +26120,16 @@ msgstr "З"
 msgid "Since a Frappe 16 update in October 2026, Frappe turns on AI access (MCP) for every site. Churchit turned it off on this site and keeps it off until you turn on AI in Church AI Settings."
 msgstr "Після оновлення Frappe 16 у жовтні 2026 року Frappe вмикає доступ ШІ (MCP) для кожного сайту. Churchit вимкнув його на цьому сайті й тримає вимкненим, доки ви не ввімкнете ШІ в налаштуваннях ШІ церкви."
 
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Single or Married Filing Separately"
+msgstr "Не в шлюбі або в шлюбі з окремою декларацією"
+
+#. Option for the 'Marital Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Single, or Married at the Higher Single Rate"
+msgstr "Не в шлюбі, або в шлюбі за вищою ставкою для неодружених"
+
 #. Label of the site_key (Password) field in DocType 'Cit Connected Site'
 msgid "Site Key"
 msgstr "Ключ сайту"
@@ -25638,6 +26226,9 @@ msgstr "Отже:"
 msgid "Social Post"
 msgstr "Допис для соцмереж"
 
+msgid "Social Security and Medicare"
+msgstr "Social Security і Medicare"
+
 msgid "Some answers are for someone who is not on this registration."
 msgstr "Деякі відповіді призначені для того, кого немає в цій реєстрації."
 
@@ -25647,6 +26238,10 @@ msgstr "Деякі застосунки лише надсилають картк
 
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
 msgstr "Деякі церкви в цьому звіті тримають свої записи подалі від функцій ШІ churchit. У фільтрі «Церква» виберіть церкву, яка так не робить."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Some cities, counties and school districts have their own tax. Add it to Regular Pay as <b>Local Tax</b>, with the office that gets it in <b>Owed To</b>."
+msgstr "У деяких містах, округах і шкільних округах є власний податок. Додайте його до постійних нарахувань як <b>Місцевий податок</b>, а в полі <b>Кому винні</b> вкажіть установу, яка його отримує."
 
 msgid "Some events are open only to members who sign in."
 msgstr "Деякі заходи відкриті лише для членів, які ввійшли."
@@ -25809,6 +26404,9 @@ msgstr "Чоловік або дружина"
 msgid "Sr."
 msgstr "Sr."
 
+msgid "Staff"
+msgstr "Співробітник"
+
 #. Label of a Sidebar Item
 msgid "Staff Chat"
 msgstr "Чат працівників"
@@ -25880,6 +26478,9 @@ msgstr "Починається з першої особи, якій воно н�
 #. Label of the state (Data) field in DocType 'Cit People Import'
 msgid "State"
 msgstr "Область"
+
+msgid "State Tax"
+msgstr "Податок штату"
 
 #. Label of the state (Data) field in DocType 'Cit Payroll Worker'
 msgid "State or Province"
@@ -25978,6 +26579,21 @@ msgstr "Залишаймося на зв’язку"
 #. Label of the step (Data) field in DocType 'Cit Pathway Step'
 msgid "Step"
 msgstr "Крок"
+
+#. Description of the 'Other Income for a Year' (Currency) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Step 4(a) of the form."
+msgstr "Крок 4(a) форми."
+
+#. Description of the 'Deductions for a Year' (Currency) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Step 4(b) of the form."
+msgstr "Крок 4(b) форми."
+
+#. Description of the 'Extra Withholding Each Payday' (Currency) field in
+#. DocType 'Cit US Tax Answers'
+msgid "Step 4(c) of the form, or line 6 of a form from before 2020."
+msgstr "Крок 4(c) форми або рядок 6 форми старого зразка, до 2020 року."
 
 #. Option for the 'When' (Select) field in DocType 'Cit Follow-up Action'
 #. Option for the 'Event' (Select) field in DocType 'Cit Follow-up Action Run'
@@ -26095,6 +26711,9 @@ msgstr "Підписатися"
 msgid "Subscribe to the podcast"
 msgstr "Підписатися на подкаст"
 
+msgid "Such as Christmas gift"
+msgstr "Наприклад, подарунок на Різдво"
+
 msgid "Such as John 3:16-18"
 msgstr "Наприклад, John 3:16-18"
 
@@ -26102,6 +26721,16 @@ msgstr "Наприклад, John 3:16-18"
 #. Item'
 msgid "Such as John 3:16-18."
 msgstr "Наприклад, John 3:16-18."
+
+#. Description of the 'Decided By' (Data) field in DocType 'Cit US Tax Answers'
+msgid "Such as the elders' meeting."
+msgstr "Наприклад, зібрання пресвітерів."
+
+#. Description of the 'How to Work Out the State Tax' (Data) field in DocType
+#. 'Cit US Tax Answers'
+#, python-format
+msgid "Such as: 2.0% of pay, Form A-4. The pay run shows it beside the amount."
+msgstr "Наприклад: 2.0% від зарплати, Form A-4. Платіжна відомість показує це поруч із сумою."
 
 #. Label of the suffix (Select) field in DocType 'Cit People Import'
 #. Label of the suffix (Select) field in DocType 'Cit Person'
@@ -26264,6 +26893,12 @@ msgstr "Вирахуйте це з наступного платежу: {0}"
 msgid "Take-Home Pay"
 msgstr "На руки"
 
+msgid "Taken off, everyone else"
+msgstr "Віднімається, для всіх інших"
+
+msgid "Taken off, married filing jointly"
+msgstr "Віднімається, подружжя зі спільною декларацією"
+
 msgid "Tap Share, then Add to Home Screen."
 msgstr "Торкніться «Поділитися», потім «На початковий екран»."
 
@@ -26331,15 +26966,43 @@ msgstr "Останні цифри податкового номера: {0}"
 msgid "Tax ID: {0}"
 msgstr "Податковий ID: {0}"
 
+#. Label of the tax_table (Link) field in DocType 'Cit Pay Run'
+msgid "Tax Table"
+msgstr "Податкова таблиця"
+
+#, python-brace-format
+msgid "Tax Table {0}"
+msgstr "Податкова таблиця за {0} рік"
+
+#. Label of a Sidebar Item
+msgid "Tax Tables"
+msgstr "Податкові таблиці"
+
+msgid "Tax Year"
+msgstr "Податковий рік"
+
 #. Label of the tax_year_starts_on (Date) field in DocType 'Cit Payroll
 #. Employer'
 #. Title of a step in the Form Tour 'Payroll Employer'
 msgid "Tax Year Starts On"
 msgstr "Податковий рік починається"
 
+#, python-brace-format
+msgid "Tax rates: {0}."
+msgstr "Податкові ставки: {0}."
+
 #. Label of the taxable_base (Currency) field in DocType 'Cit Pay Slip Line'
 msgid "Taxable Base"
 msgstr "База оподаткування"
+
+#. Label of the taxable_pay (Currency) field in DocType 'Cit Pay Slip'
+msgid "Taxable Pay"
+msgstr "Оподатковувані нарахування"
+
+#. Label of the tax_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Taxes"
+msgstr "Податки"
 
 #. Group in Cit Ministry's connections
 msgid "Team"
@@ -26821,6 +27484,10 @@ msgstr "Довідник церкви пропускає кожну групу, 
 msgid "The Church Manager and Church Finance roles alone don't give access to pay. A System Manager can still read pay in the database."
 msgstr "Ролі «Адміністратор церкви» та «Фінанси церкви» самі по собі не дають доступу до зарплати. Менеджер системи все одно може прочитати дані про зарплату в базі даних."
 
+#. Label of the us_pays_irs (Select) field in DocType 'Cit Payroll Employer'
+msgid "The Church Pays the IRS"
+msgstr "Як церква платить IRS"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
 msgstr "Запис церкви містить дані вашої церкви: назву й абревіатуру, адресу, телефон і електронну пошту, текст «Про нас», місію, вірш, зображення та налаштування, як-от біблійний переклад за замовчуванням. Churchit використовує їх на веб-сайті, у бюлетені, довіднику церкви, довідках про пожертви й листах. Майстер налаштування просить назву вашої церкви, електронну пошту й телефон і робить абревіатуру з перших літер назви. Потім відкрийте церкву, щоб заповнити решту. Щоб побачити, що означає кожне поле, натисніть <b>...</b>, а потім <b>Пройти екскурсію</b> у формі церкви."
@@ -26892,6 +27559,9 @@ msgstr "Сторінка «Знайти групу» веб-сайту пере�
 msgid "The Follow-up Cards list opens with the open cards, soonest due first. Clear the Status filter to see closed cards. If a Connection Card started the card, its reason shows the interests the guest ticked and their message."
 msgstr "Список «Картки супроводу» відкривається на відкритих картках, спершу ті, строк яких ближчий. Зніміть фільтр за статусом, щоб побачити закриті картки. Картка, яку запустила картка знайомства, показує інтереси, які позначив гість, і повідомлення гостя як причину."
 
+msgid "The Form W-4 can't be signed on a day to come."
+msgstr "Дата підписання Form W-4 не може бути в майбутньому."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Foundations module holds what your church is and believes: the Church record with its name, address and settings, your statement of beliefs, and the weekly numbers of church life. It also explains how Churchit works when one organization has more than one church, how to send records to other systems, and how Churchit uses AI when your church turns it on."
 msgstr "Модуль «Основи» містить те, чим є ваша церква і у що вона вірить: запис церкви з назвою, адресою й налаштуваннями, ваше віросповідання та щотижневі числа церковного життя. Він також пояснює, як працює Churchit, коли в однієї організації більше однієї церкви, як надсилати записи до інших систем і як Churchit використовує ШІ, коли ваша церква його вмикає."
@@ -26938,6 +27608,10 @@ msgstr "Основний контакт домогосподарства ста�
 #. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
 msgid "The ID of the reply in another app, such as Evangelizeit, that sent this card."
 msgstr "ID відповіді в іншому застосунку, наприклад Evangelizeit, який надіслав цю картку."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
+msgstr "IRS щороку встановлює нові ставки. Churchit сам отримує їх у грудні, а <b>Податкові таблиці</b> (у папці «Налаштування») показують, які роки вже є. У розділі <b>Налаштування зарплати</b> це можна вимкнути."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -26988,6 +27662,14 @@ msgstr "Модуль «Господарство» допомагає керув�
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Operations workspace starts with the work that's waiting for you. <b>Open Tasks</b> shows how many tasks aren't Completed. <b>Booking Requests</b> shows how many room bookings are waiting for a decision (Requested or Conflict) and opens them as a table. <b>Tasks Board</b> shows the open tasks as cards, with a column for each status."
 msgstr "Робочий простір «Господарство» починається з роботи, яка на вас чекає. <b>Відкриті завдання</b> показує, скільки завдань не завершено. <b>Запити на бронювання</b> показує, скільки бронювань приміщень чекають рішення (запитані або з конфліктом), і відкриває їх як таблицю. <b>Дошка завдань</b> показує відкриті завдання як картки в колонці для кожного статусу."
+
+#. Label of the own_social_security (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "The Pastor's Own Social Security"
+msgstr "Social Security самого пастора"
+
+msgid "The Payroll Register has the numbers. Wait until after the last payday of the quarter."
+msgstr "Числа є в реєстрі зарплати. Дочекайтеся, поки мине останній день виплати у кварталі."
 
 msgid "The Payroll Register is not made in the background, because other users could open the copy. Untick Export in Background and download it again."
 msgstr "Реєстр зарплати не формується у фоні, бо копію могли б відкрити інші користувачі. Зніміть позначку «Експортувати у фоні» та завантажте його знову."
@@ -27158,6 +27840,10 @@ msgstr "У відповіді немає {0}."
 msgid "The answers could not be read."
 msgstr "Не вдалося прочитати відповіді."
 
+#. Description of the 'From Date' (Date) field in DocType 'Cit US Tax Answers'
+msgid "The answers count for each payday from this day on."
+msgstr "Ці відповіді діють для кожної виплати починаючи з цього дня."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The app can also end the connection itself. The site then shows <b>Stopped by the app</b>, and the people who can approve it get a notice."
 msgstr "Застосунок також може сам припинити з’єднання. Тоді сайт показує <b>Зупинено застосунком</b>, а ті, хто може його схвалити, отримують сповіщення."
@@ -27212,9 +27898,18 @@ msgstr "Пакет імпорту пожертв, який створив цей
 msgid "The birth date a member gives on the Personal Details page. Saving it records or changes the Birth life event."
 msgstr "Дата народження, яку член указує на сторінці «Особисті дані». Збереження записує або змінює життєву подію «Народження»."
 
+#. Description of the 'Two Jobs' (Check) field in DocType 'Cit US Tax Answers'
+msgid "The box in Step 2(c) of the form."
+msgstr "Поле в кроці 2(c) форми."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Поля в розділі <b>Я хотів би</b> беруться зі списку інтересів картки знайомства: спочатку «Долучитися до групи», «Служити в команді», «Дізнатися про спасіння», «Дізнатися про хрещення», «Дізнатися про членство» та «Поговорити з пастором». Ви можете перейменовувати, видаляти чи додавати власні. Щоб запустити процес, коли гість позначає один із них, додайте до процесу тригер картки знайомства з цим інтересом."
+
+#. Description of the 'All Rates' (Section Break) field in DocType 'Cit Tax
+#. Table'
+msgid "The calculation reads these. The numbers above come from them."
+msgstr "Розрахунок бере ці дані. Числа вище отримано з них."
 
 msgid "The call is not valid."
 msgstr "Виклик недійсний."
@@ -27284,6 +27979,10 @@ msgstr "Нового логіна дитина також не отримує: �
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "Дитина, яку особа з обмеженням не може забирати."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The church also registers with the state, sends it the tax and files the state's returns. The state's website tells you when."
+msgstr "Церква також реєструється у штаті, надсилає йому податок і подає звіти штату. Коли це робити, сказано на сайті штату."
 
 #. Description of a DocType
 msgid "The church as an employer: its country, who works out the tax, and the expense types that pay comes from."
@@ -27366,6 +28065,11 @@ msgstr "Церква, яка поділилася цим записом. Він 
 
 msgid "The church uses AI now."
 msgstr "Церква зараз використовує ШІ."
+
+#. Description of the 'The Pastor's Own Social Security' (Select) field in
+#. DocType 'Cit US Tax Answers'
+msgid "The church withholds none either way."
+msgstr "Церква не утримує його в жодному разі."
 
 #. Description of the 'Legal Name' (Data) field in DocType 'Cit Payroll
 #. Employer'
@@ -27469,6 +28173,11 @@ msgstr "За день до кінцевої дати завдання кожна
 msgid "The day the Status changed to Inactive."
 msgstr "День, коли статус змінився на «Неактивний»."
 
+#. Description of the 'Approved On' (Date) field in DocType 'Cit Pay Slip Line'
+#. Description of the 'Approved On' (Date) field in DocType 'Cit Regular Pay'
+msgid "The day the church approved this amount, if the tax depends on it."
+msgstr "День, коли церква схвалила цю суму, якщо від цього залежить податок."
+
 #. Description of the 'Date' (Datetime) field in DocType 'Cit Collection'
 msgid "The day the gifts were received. Giving statements count gifts by this day."
 msgstr "День, коли отримано пожертви. Довідки про пожертви враховують пожертви за цим днем."
@@ -27560,6 +28269,14 @@ msgstr "Сім’я позначає, хто прийде, вибирає зах
 #. Description of a step in the Form Tour 'Family'
 msgid "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. If the Primary Contact changes, so does the first name after the dash."
 msgstr "Назва сім’ї, зазвичай прізвище та ім’я основного контакту, наприклад «Doe - John». Якщо основний контакт змінюється, змінюється й ім’я після дефіса."
+
+#, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for: {1}."
+msgstr "Федеральний податок узято з таблиць IRS за {0} рік для статусу: {1}."
+
+#, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for: {1}. It includes {2} more on each payday, as the worker asked."
+msgstr "Федеральний податок узято з таблиць IRS за {0} рік для статусу: {1}. Він включає ще {2} у кожен день виплати, як просив працівник."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The feed holds the published events from one month ago to six months ahead, with their address, description and online meeting link. It covers the church that the page shows, but not its branch churches."
@@ -28056,6 +28773,10 @@ msgstr "Номер, який використовує церква, коли т�
 msgid "The office has not answered yet. You will get a message when it does."
 msgstr "Офіс ще не відповів. Ви отримаєте повідомлення, коли він відповість."
 
+#, python-brace-format
+msgid "The official page did not give the tables for {0}. Type each amount from them."
+msgstr "На офіційній сторінці не виявилося таблиць за {0} рік. Введіть з них кожну суму."
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The official registered name of the church, if it's different from the common name. It shows in the header of each church card on the public Locations page and on the home page."
 msgstr "Офіційна зареєстрована назва церкви, якщо вона відрізняється від звичної. Показується в заголовку картки кожної церкви на публічній сторінці «Місця» та на головній сторінці."
@@ -28123,6 +28844,10 @@ msgstr "Пароль цієї поштової скриньки. Gmail, Google W
 #. Paragraph text in the Manual: People Workspace
 msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. This also gives the desk to a leader who is only a member, and it opens on the Discipline Case list."
 msgstr "Пастор, старійшини та диякони отримують профіль ролі «Церковна дисципліна» завдяки своїм посадам. Коли особа з логіном обіймає посаду <b>Пастор</b>, <b>Старійшина</b> чи <b>Диякон</b> у таблиці <b>Посади</b> свого запису «Особа», її логін отримує цей профіль. Коли посада завершується, логін втрачає профіль. Так доступ до робочого місця отримує і лідер, який є лише членом церкви, і воно відкривається в нього на списку справ церковної дисципліни."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The pay run shows the tax of each worker in columns. Click a name to see why the amounts are what they are. There you can also add <b>One-Time Pay and Corrections</b>, such as a Christmas gift. A gift from the church to the pastor is taxed like other pay. Add it to a regular payday: on a pay run of its own, the federal tax can come out too low."
+msgstr "Платіжна відомість показує податок кожного працівника в стовпцях. Натисніть на ім’я, щоб побачити, чому суми саме такі. Там також можна додати <b>Разові виплати та виправлення</b>, наприклад подарунок на Різдво. Подарунок церкви пастору оподатковується, як інша зарплата. Додавайте його до звичайного дня виплати: в окремій відомості федеральний податок може вийти замалим."
 
 #. Description of the 'Taxable Base' (Currency) field in DocType 'Cit Pay Slip
 #. Line'
@@ -28432,6 +29157,9 @@ msgstr "Початкова веб-сторінка «Як ми використ�
 msgid "The state of a prayer request: for example Requested or Answered."
 msgstr "Стан молитовної потреби: наприклад, «Запитано» або «Відповідь отримано»."
 
+msgid "The state tax is the amount that somebody looked up and typed."
+msgstr "Податок штату: це сума, яку хтось знайшов і ввів."
+
 #, python-brace-format
 msgid "The suggestion adds: {0}."
 msgstr "Пропозиція додає: {0}."
@@ -28495,6 +29223,11 @@ msgstr "Назва пісні. Обов’язково."
 #. Description of the 'Pledged Amount' (Currency) field in DocType 'Cit Pledge'
 msgid "The total amount promised for the whole campaign."
 msgstr "Загальна сума, обіцяна на всю кампанію."
+
+#. Description of the 'Credits for a Year' (Currency) field in DocType 'Cit US
+#. Tax Answers'
+msgid "The total of Step 3 of the form."
+msgstr "Загальна сума з кроку 3 форми."
 
 #. Description of a DocType
 msgid "The total that one collection gave to one fund."
@@ -28664,6 +29397,10 @@ msgid "There is a Correction for this payday. Cancel that one first."
 msgstr "Для цього дня виплати є виправлення. Спочатку скасуйте його."
 
 #, python-brace-format
+msgid "There is a final pay slip of {0}, so the answers of that day stay. Add new answers from {1} or later."
+msgstr "Є остаточний розрахунковий листок за {0}, тому відповіді на той день залишаються. Додайте нові відповіді з {1} або пізніше."
+
+#, python-brace-format
 msgid "There is already a belief called {0}. Give this belief another name."
 msgstr "Положення віри з назвою {0} уже існує. Дайте цьому положенню іншу назву."
 
@@ -28688,24 +29425,16 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "Місіонер із назвою {0} уже є. Дайте цьому місіонеру іншу назву."
 
 #, python-brace-format
-msgid "There is already a pay run for this payday: {0}. Open that one."
-msgstr "Для цього дня виплати вже є платіжна відомість: {0}. Відкрийте її."
-
-#, python-brace-format
 msgid "There is already a pathway called {0}. Give this pathway another name."
 msgstr "Шлях з назвою {0} уже існує. Дайте цьому шляху іншу назву."
 
 #, python-brace-format
+msgid "There is already a pay run for this payday: {0}. Open that one."
+msgstr "Для цього дня виплати вже є платіжна відомість: {0}. Відкрийте її."
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "Приміщення з назвою {0} уже є. Дайте цьому приміщенню іншу назву."
-
-#, python-brace-format
-msgid "There is already an Opening run for this month: {0}. Open that one."
-msgstr "За цей місяць уже є відомість початкових даних: {0}. Відкрийте її."
-
-#, python-brace-format
-msgid "There is already an employer called {0}."
-msgstr "Роботодавець з назвою {0} уже є."
 
 #, python-brace-format
 msgid "There is already a sermon series called {0}. Give this series another name."
@@ -28714,6 +29443,14 @@ msgstr "Серія проповідей з назвою {0} уже існує. �
 #, python-brace-format
 msgid "There is already a vendor called {0}. Give this vendor another name."
 msgstr "Отримувач платежу з назвою {0} уже існує. Дайте цьому отримувачу іншу назву."
+
+#, python-brace-format
+msgid "There is already an Opening run for this month: {0}. Open that one."
+msgstr "За цей місяць уже є відомість початкових даних: {0}. Відкрийте її."
+
+#, python-brace-format
+msgid "There is already an employer called {0}."
+msgstr "Роботодавець з назвою {0} уже є."
 
 msgid "There is no church yet. Create the church record first."
 msgstr "Церкви ще немає. Спочатку створіть запис церкви."
@@ -28727,6 +29464,9 @@ msgstr "Для вас не вказано адреси електронної п
 #, python-brace-format
 msgid "There is no guide on that topic. The topics are: {0}."
 msgstr "Немає посібника на цю тему. Теми: {0}."
+
+msgid "There is no pay this time, so there is no pay slip."
+msgstr "Цього разу виплати немає, тому немає й розрахункового листка."
 
 #, python-brace-format
 msgid "There is nothing to print. {0} was not paid on this payday."
@@ -28755,6 +29495,10 @@ msgstr "Ці суми остаточні. Якщо щось неправильн
 #, python-brace-format
 msgid "These are not questions of this Question Set: {0}"
 msgstr "Це не запитання цього опитувальника: {0}"
+
+#, python-brace-format
+msgid "These are the same rates as in {0}. Use them all the same?"
+msgstr "Це ті самі ставки, що й у таблиці «{0}». Усе одно використати їх?"
 
 #, python-brace-format
 msgid "These dates overlap {0}. Budget reports show one budget at a time, so spending is split across them."
@@ -28836,6 +29580,12 @@ msgstr "Третій"
 
 msgid "This Payday"
 msgstr "Ця виплата"
+
+msgid "This Run"
+msgstr "Ця відомість"
+
+msgid "This Table"
+msgstr "Ця таблиця"
 
 msgid "This Year"
 msgstr "Цього року"
@@ -29316,6 +30066,10 @@ msgid "This will permanently delete <strong>ALL</strong> records in:"
 msgstr "Це остаточно видалить <strong>УСІ</strong> записи в:"
 
 #, python-brace-format
+msgid "This worker already has tax answers from {0}. Change those."
+msgstr "У цього працівника вже є податкові відповіді з {0}. Змініть їх."
+
+#, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "Цей {0} належить іншій церкві."
 
@@ -29378,6 +30132,11 @@ msgstr "Позначте кожне виправлення, яке потріб�
 
 msgid "Tick everyone who came. The rest are marked absent."
 msgstr "Позначте всіх, хто прийшов. Решту буде позначено відсутніми."
+
+#. Description of the 'Filed Form 941 Before' (Check) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Tick it if the church has filed this quarterly form at any time."
+msgstr "Позначте, якщо церква коли-небудь подавала цю квартальну форму."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Tick people in the Person list or a saved list, then open <b>Actions</b>:"
@@ -29887,6 +30646,13 @@ msgstr "Усього заплановано"
 msgid "Total Cost"
 msgstr "Загальна вартість"
 
+msgid "Total Due"
+msgstr "Усього до сплати"
+
+#, python-brace-format
+msgid "Total Due includes {0}."
+msgstr "Усього до сплати включає: {0}."
+
 #. Label of the total_expenses (Currency) field in DocType 'Cit Ministry'
 msgid "Total Expenses"
 msgstr "Загальні витрати"
@@ -30080,6 +30846,10 @@ msgstr "Вмикає або вимикає форму пожертв на пуб
 msgid "Twice a Month"
 msgstr "Двічі на місяць"
 
+#. Label of the has_two_jobs (Check) field in DocType 'Cit US Tax Answers'
+msgid "Two Jobs"
+msgstr "Дві роботи"
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "Два прапорці на вкладці «Деталі» керують тим, що бачить публіка:"
@@ -30167,6 +30937,9 @@ msgstr "Впишіть лише чотири останні цифри пода�
 msgid "Type only the last {0} digits of the tax ID."
 msgstr "Впишіть лише останні {0} цифри податкового номера."
 
+msgid "Type the day the Form W-4 was signed, and the filing status on it."
+msgstr "Введіть дату підписання Form W-4 і вказаний у ній статус подання декларації."
+
 msgid "Type the day you paid or filed it first."
 msgstr "Спочатку вкажіть день, коли ви заплатили або подали форму."
 
@@ -30193,6 +30966,14 @@ msgstr "Тип:"
 #. Label of the is_typed (Check) field in DocType 'Cit Pay Slip Line'
 msgid "Typed for This Payday"
 msgstr "Введено для цієї виплати"
+
+#. Label of the us_state (Autocomplete) field in DocType 'Cit Payroll Employer'
+msgid "US State"
+msgstr "Штат США"
+
+#. Label of a Sidebar Item
+msgid "US Tax Answers"
+msgstr "Податкові відповіді (США)"
 
 #, python-brace-format
 msgid "Un-published {0}"
@@ -30230,6 +31011,11 @@ msgstr "Скасувати"
 
 msgid "Undo check-in"
 msgstr "Скасувати чек-ін"
+
+#. Label of the us_section (Section Break) field in DocType 'Cit Payroll
+#. Employer'
+msgid "United States"
+msgstr "США"
 
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #. Option for the 'Gender' (Select) field in DocType 'Cit Rock RMS Import'
@@ -30430,6 +31216,9 @@ msgstr "Використовувати ШІ в Churchit"
 msgid "Use Category"
 msgstr "Використати категорію"
 
+msgid "Use EFTPS, IRS Direct Pay or the IRS business tax account."
+msgstr "Скористайтеся EFTPS, IRS Direct Pay або податковим кабінетом IRS для організацій."
+
 #. Title of a step in the Form Tour 'Email Domain Setup'
 msgid "Use IMAP"
 msgstr "Використовувати IMAP"
@@ -30449,6 +31238,9 @@ msgstr "Використовувати TLS"
 
 msgid "Use These Lines on Every Payday"
 msgstr "Використовувати ці рядки в кожен день виплати"
+
+msgid "Use These Rates"
+msgstr "Використати ці ставки"
 
 msgid "Use This Mapping"
 msgstr "Використати це зіставлення"
@@ -30504,6 +31296,9 @@ msgstr "Використати рекомендований список"
 
 msgid "Use the pickup code on the name tag to collect your children."
 msgstr "Використайте код для забирання з бейджа з ім’ям, щоб забрати своїх дітей."
+
+msgid "Use the state's own website."
+msgstr "Скористайтеся сайтом самого штату."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Use this for gifts made on Stripe's own pages, such as recurring gifts. Churchit already has the gifts from your Give page."
@@ -30716,6 +31511,10 @@ msgstr "Реєстрація волонтерів"
 msgid "Volunteers who can't come can ask someone else to take their place. On the Serving page, or on the page the request email opens, they click <b>Ask someone else</b> and choose a person. The list shows only people in that position who are free then."
 msgstr "Волонтер, який не може прийти, може попросити когось іншого замінити його. На сторінці «Служіння» або на сторінці, яку відкриває лист із запитом, він натискає <b>Попросити когось іншого</b> і вибирає особу. Список показує лише людей позиції, які вільні в цей час."
 
+#. Label of the w4_signed_on (Date) field in DocType 'Cit US Tax Answers'
+msgid "W-4 Signed On"
+msgstr "Дата підписання W-4"
+
 #. Description of a step in the Form Tour 'Payroll Employer'
 msgid "Wages and salaries leave the fund of this expense type, such as Salaries and Wages.<br><br><b>Select an Expense Type to continue.</b>"
 msgstr "Заробітна плата та оклади йдуть із фонду цього типу витрати, наприклад «Заробітна плата».<br><br><b>Виберіть тип витрати, щоб продовжити.</b>"
@@ -30803,6 +31602,10 @@ msgstr "Дивитися наживо"
 
 msgid "Watch the video"
 msgstr "Дивитися відео"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "We checked these pages and rules in December 2026. States change them, so confirm yours."
+msgstr "Ми перевірили ці сторінки та правила в грудні 2026 року. Штати їх змінюють, тому перевірте свої."
 
 msgid "We commend them to your fellowship and care, and pray that the Lord may bless your ministry together. Please receive them with the love of Christ."
 msgstr "Ми рекомендуємо цю особу вашому спілкуванню й опіці та молимося, щоб Господь благословив ваше спільне служіння. Прийміть її з любов’ю Христа."
@@ -30993,6 +31796,10 @@ msgstr "Молодець! Ви вже добре просунулися в на�
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers can read it. AI never changes the request; a person decides."
 msgstr "Що запропонував ШІ для нової молитовної потреби чи запиту на опіку: її тип, терміновість, знайдені позначки та, для молитовної потреби, текст для всієї церкви. Читають це лише користувачі «Пасторська опіка церкви», «Адміністратор церкви» та «Менеджер системи». ШІ ніколи не змінює потребу: рішення ухвалює людина."
 
+#. Description of a DocType
+msgid "What Churchit has to know to work out the tax of one worker in the United States. A change is a new record with a later From Date, so an old payday keeps its answers."
+msgstr "Що Churchit має знати, щоб розрахувати податок одного працівника в США. Зміна: це новий запис із пізнішою датою в полі «Від дати», тому в минулої виплати залишаються свої відповіді."
+
 #. Title of a step in the Form Tour 'Care Request'
 msgid "What Is Needed"
 msgstr "Що потрібно"
@@ -31020,6 +31827,9 @@ msgstr "Важливий останній день розрахункового 
 
 msgid "What happened, for whoever reads this card later."
 msgstr "Що сталося, для тих, хто читатиме цю картку пізніше."
+
+msgid "What is owed changed while this page was open. Reload it and try again."
+msgstr "Сума боргу змінилася, поки ця сторінка була відкрита. Оновіть її та спробуйте ще раз."
 
 msgid "What is the need?"
 msgstr "У чому потреба?"
@@ -31356,6 +32166,10 @@ msgstr "Коли церква отримала це майно. Корисно �
 msgid "When the gateway confirms a payment, Churchit checks what the gateway charged against the Online Donation:"
 msgstr "Коли шлюз підтверджує платіж, Churchit порівнює те, що стягнув шлюз, з онлайн-пожертвуванням:"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "When the pastor gives you a new Form W-4, open the worker, then <b>US Tax Answers</b>. Click <b>Change from a Later Day</b>, type the day from which the new answers count, change them and save. Paydays before that day keep the old answers."
+msgstr "Коли пастор дає вам нову Form W-4, відкрийте працівника, потім <b>Податкові відповіді (США)</b>. Натисніть <b>Змінити з пізнішої дати</b>, введіть день, з якого діють нові відповіді, змініть їх і збережіть. У виплат до цього дня залишаються старі відповіді."
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -31516,6 +32330,11 @@ msgstr "Де було опубліковано ставки."
 #. Description of the 'License' (Data) field in DocType 'Cit Bible Translation'
 msgid "Where the translation's terms of use are published."
 msgstr "Де опубліковано умови використання перекладу."
+
+#. Description of the 'US State' (Autocomplete) field in DocType 'Cit Payroll
+#. Employer'
+msgid "Where the workers do their work."
+msgstr "Де працівники виконують свою роботу."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Where these details show:"
@@ -31743,6 +32562,9 @@ msgstr "Чому"
 msgid "Why It Failed"
 msgstr "Чому не вдалося"
 
+msgid "Why These Amounts"
+msgstr "Чому такі суми"
+
 #. Description of the 'Override Reason' (Small Text) field in DocType 'Cit
 #. Event Check-In'
 msgid "Why a Church Manager released the person to someone a Pickup Restriction names."
@@ -31794,6 +32616,11 @@ msgstr "Відкликано"
 #. Option for the 'Kind' (Select) field in DocType 'Cit Regular Pay'
 msgid "Withheld"
 msgstr "Утримання"
+
+#. Label of the withhold_federal_tax (Check) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Withhold Federal Income Tax"
+msgstr "Утримувати федеральний податок на доходи"
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
 msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
@@ -32131,6 +32958,9 @@ msgstr "Ви можете виправити рядок, якщо він хиб�
 msgid "You can do the same on the payment's own page. Open it from the <b>Payments and Forms</b> list."
 msgstr "Те саме можна зробити на сторінці самого платежу. Відкрийте його зі списку <b>Платежі та форми</b>."
 
+msgid "You can enter the rates of last year, this year or next year."
+msgstr "Можна ввести ставки за минулий, цей або наступний рік."
+
 msgid "You can only open a group you belong to."
 msgstr "Ви можете відкрити лише групу, до якої належите."
 
@@ -32223,6 +33053,9 @@ msgstr "Ви не ведете групу"
 
 msgid "You find it in the letter or on the website of whoever gets the money."
 msgstr "Це можна знайти в листі або на сайті того, кому йдуть гроші."
+
+msgid "You have the newest rates that Churchit published."
+msgstr "У вас найновіші ставки з тих, що опублікував Churchit."
 
 #, python-brace-format
 msgid "You joined {0}."
@@ -32639,6 +33472,9 @@ msgstr "інша реєстрація"
 msgid "another {0} record"
 msgstr "інший запис {0}"
 
+msgid "answer the tax questions first."
+msgstr "спочатку дайте відповіді на податкові запитання."
+
 msgid "attendance"
 msgstr "відвідуваність"
 
@@ -32682,6 +33518,10 @@ msgstr "не містить"
 
 msgid "email address"
 msgstr "адреса електронної пошти"
+
+#, python-brace-format
+msgid "end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
+msgstr "завершіть рядок {0} у постійних нарахуваннях цього працівника. Churchit сам розраховує податок служителя."
 
 #, python-brace-format
 msgid "for {0}"
@@ -32808,6 +33648,22 @@ msgstr "схоже ім’я"
 msgid "status"
 msgstr "статус"
 
+#, python-brace-format
+msgid "take off the line {0}. Churchit works out the tax of a minister."
+msgstr "приберіть рядок {0}. Churchit сам розраховує податок служителя."
+
+msgid "the Local Tax is the usual amount, but the pay is not the usual one. Check it."
+msgstr "місцевий податок узято у звичайній сумі, але виплата не така, як зазвичай. Перевірте його."
+
+msgid "the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
+msgstr "федеральний податок може бути замалим, бо в цьому розрахунковому листку немає постійних нарахувань. Краще додайте подарунок до звичайного дня виплати."
+
+msgid "the housing is taxed like other pay, because no approval before this payday is recorded."
+msgstr "виплата на житло оподатковується, як інша зарплата, бо не записано схвалення до цього дня виплати."
+
+msgid "the pay is not the usual one. Type the state tax for this payday."
+msgstr "виплата не така, як зазвичай. Введіть податок штату для цього дня виплати."
+
 msgid "the pay period is longer than usual. Check the amounts."
 msgstr "розрахунковий період довший, ніж зазвичай. Перевірте суми."
 
@@ -32815,15 +33671,32 @@ msgid "the pay period is shorter than usual. Check the amounts."
 msgstr "розрахунковий період коротший, ніж зазвичай. Перевірте суми."
 
 #, python-brace-format
+msgid "the state tax was last looked up on {0}. The year, the pay or the tax answers changed since."
+msgstr "податок штату востаннє шукали {0}. Відтоді змінилися рік, зарплата або податкові відповіді."
+
+#, python-brace-format
 msgid "the {0} {1}"
 msgstr "{0} {1}"
+
+msgid "there is no pay yet. Open the worker and add their regular pay."
+msgstr "поки немає жодних виплат. Відкрийте працівника та додайте постійні нарахування."
 
 #, python-brace-format
 msgid "these lines were last checked in {0}. Tax tables can change in {1}."
 msgstr "ці рядки востаннє перевіряли в {0} році. Податкові таблиці можуть змінитися з {1}."
 
+msgid "this is the church's first federal tax. From now on, it files Form 941 each quarter."
+msgstr "це перший федеральний податок церкви. Відтепер вона подає Form 941 за кожен квартал."
+
 msgid "type the amounts."
 msgstr "введіть суми."
+
+msgid "type the state tax, or tick No State Tax."
+msgstr "введіть податок штату або позначте «Немає: Податок штату»."
+
+#, python-brace-format
+msgid "type who gets the {0}, in Owed To."
+msgstr "вкажіть у полі «Кому винні», хто отримує {0}."
 
 msgid "via Data Import"
 msgstr "через імпорт даних"
@@ -32854,6 +33727,10 @@ msgstr "{0} (вибрано)"
 #, python-brace-format
 msgid "{0} ({1})"
 msgstr "{0} ({1})"
+
+#, python-brace-format
+msgid "{0} ({1}) is not a pay item. Choose one from the list."
+msgstr "{0} ({1}) не є елементом виплати. Виберіть елемент зі списку."
 
 #, python-brace-format
 msgid "{0} ({1}, required)"
@@ -32974,6 +33851,10 @@ msgstr "{0} належить до іншої церкви, тож лише ця 
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add positions to it."
 msgstr "{0} належить до іншої церкви, тож лише ця церква може додавати до неї позиції."
+
+#, python-brace-format
+msgid "{0} belongs to another church, so only that church can add tax answers."
+msgstr "{0}: цей працівник належить до іншої церкви, тому лише та церква може додати податкові відповіді."
 
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add workers to it."
@@ -33343,6 +34224,10 @@ msgid "{0} is a single-person role currently held by {1}."
 msgstr "{0} це роль для однієї особи, яку наразі обіймає {1}."
 
 #, python-brace-format
+msgid "{0} is added."
+msgstr "{0}: працівника додано."
+
+#, python-brace-format
 msgid "{0} is already assigned to this position at this event."
 msgstr "{0} уже призначено на цю позицію на цьому заході."
 
@@ -33397,6 +34282,10 @@ msgstr "{0} заповнена."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} заповнена. Збільште місткість або відмовте в запиті."
+
+#, python-brace-format
+msgid "{0} is housing that the church approved before the payday, so it is not taxed."
+msgstr "{0}: це виплата на житло, яку церква схвалила до дня виплати, тому вона не оподатковується."
 
 msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
 msgstr "{0} належить до домогосподарства дитини, тому Churchit вказав це ім’я в полі «Особа з обмеженням»."
@@ -33686,6 +34575,10 @@ msgid "{0} of {1}"
 msgstr "{0} з {1}"
 
 #, python-brace-format
+msgid "{0} of {1} numbers differ from {2}."
+msgstr "Чисел, що відрізняються від таблиці «{2}»: {0} з {1}."
+
+#, python-brace-format
 msgid "{0} of {1} signed up so far"
 msgstr "Зареєструвалося: {0} з {1}"
 
@@ -33898,6 +34791,10 @@ msgstr "{0} {1} зіставлено з більш ніж одним рахун�
 msgid "{0} {1} not found"
 msgstr "{0} {1} не знайдено"
 
+#, python-brace-format
+msgid "{0} {1}, entered by hand"
+msgstr "{0} {1}, введено вручну"
+
 #, python-brace-format, python-format
 msgid "{0}% learned"
 msgstr "Вивчено {0}%"
@@ -33905,6 +34802,10 @@ msgstr "Вивчено {0}%"
 #, python-brace-format, python-format
 msgid "{0}% of the period elapsed"
 msgstr "Минуло {0}% періоду"
+
+#, python-brace-format, python-format
+msgid "{0}% starts at"
+msgstr "Ставка {0}% починається з"
 
 #, python-brace-format
 msgid "{0}, 1 book"
@@ -33951,8 +34852,24 @@ msgid "{0}, {1} perfect runs"
 msgstr "{0}, бездоганних підходів: {1}"
 
 #, python-brace-format
+msgid "{0}, {1}: the amount must be higher than {2}."
+msgstr "{0}, {1}: сума має бути більшою за {2}."
+
+#, python-brace-format
+msgid "{0}. A large change: check it."
+msgstr "{0}. Велика зміна: перевірте."
+
+#, python-brace-format
 msgid "{0}: Presentation"
 msgstr "{0}: презентація"
+
+#, python-brace-format
+msgid "{0}: Standard Withholding"
+msgstr "{0}: звичайне утримання"
+
+#, python-brace-format
+msgid "{0}: Step 2 Box Checked"
+msgstr "{0}: позначено поле в кроці 2"
 
 #, python-brace-format
 msgid "{0}: card {1}"
