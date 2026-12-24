@@ -65,6 +65,10 @@ class PastorTest(RollbackEachTest):
 		run = submit_run(run)
 		return {line.item: (line.amount, line.taxable_base) for line in get_slip(run, worker).lines}
 
+	def get_payments(self, run) -> list[tuple]:
+		items = get_run_view(run)["due_items"]
+		return [(item.title, item.amount) for item in items if item.item_type == "Payment"]
+
 	def get_messages(self, view, is_stop: bool) -> str:
 		return " ".join(row["message"] for row in view["problems"] if bool(row["is_stop"]) == is_stop)
 
@@ -136,7 +140,7 @@ class TestUnitedStates(PastorTest):
 		pastor.save()
 		run = submit_run(frappe.get_doc("Cit Pay Run", {"employer": self.employer.name}))
 		self.assertEqual(
-			[(row["owed_to"], row["amount"]) for row in get_run_view(run)["owed"]],
+			self.get_payments(run),
 			[("IRS", 973.33), ("Arizona", 80)],
 		)
 
@@ -184,9 +188,7 @@ class TestUnitedStates(PastorTest):
 			("Medicare", "Withheld", 21.75),
 			("Medicare", "Church's Share", 21.75),
 		)
-		self.assertEqual(
-			[(row["owed_to"], row["amount"]) for row in get_run_view(run)["owed"]], [("IRS", 129.83)]
-		)
+		self.assertEqual(self.get_payments(run), [("IRS", 129.83)])
 
 	def test_the_first_withheld_tax_starts_the_quarterly_form(self):
 		self.make_pastor()

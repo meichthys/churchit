@@ -34,6 +34,7 @@ from churchit.cit_missions.doctype.cit_missionary_status.cit_missionary_status i
 )
 from churchit.cit_operations.doctype.cit_room_booking.cit_room_booking import create_decided_notification
 from churchit.cit_operations.doctype.cit_task.cit_task import create_due_notification
+from churchit.cit_payroll.reminders import create_reminders as create_payroll_reminders
 from churchit.cit_payroll.tax_tables import load_shipped_tables
 from churchit.cit_people.doctype.cit_background_check_type.cit_background_check_type import (
 	create_background_check_types,
@@ -94,6 +95,7 @@ def execute():
 	create_unsynced_records()
 	create_decided_notification()
 	create_due_notification()
+	create_payroll_reminders()
 	create_new_prayer_request_notifications()
 	create_new_alms_request_notification()
 	create_alms_request_approved_notification()

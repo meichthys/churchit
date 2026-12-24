@@ -55,6 +55,19 @@ class AskedAmount:
 	address: str = ""
 
 
+@dataclass(frozen=True)
+class Form:
+	"""A form that the church files with somebody, whatever number of pay runs it is about. Only one is open for
+	each *key*. A form that was filed before *filed_since* was an earlier one."""
+
+	key: str
+	title: str
+	due_date: date
+	note: str = ""
+	is_needed: bool = True
+	filed_since: date | None = None
+
+
 class RecordOnly:
 	"""The treasurer types each line, from a payroll company or an accountant. A country's pack extends this."""
 
@@ -64,6 +77,8 @@ class RecordOnly:
 	tax_rates = None
 	# The columns of the workers table for what a pack withholds: the label, and the items that add up in it.
 	withheld_columns: tuple[tuple[str, tuple[str, ...]], ...] = ()
+	# Whether one payment covers what all runs owe to the same payee for the same day.
+	combines_payments = False
 
 	def __init__(self, employer: Document):
 		self.employer = employer
@@ -145,12 +160,20 @@ class RecordOnly:
 		return [Problem(message, is_stop=False, can_mark_as_checked=True)]
 
 	def get_due_items(self, run: Document, slips: list[Document]) -> list[dict]:
-		"""The payments and forms that submitting *run* adds to the Payments and Forms list."""
+		"""The payments, and the forms about this run alone, that submitting *run* adds to Payments and Forms."""
 		return [
 			{"item_type": "Payment", "title": owed_to, "amount": amount}
 			for owed_to, amount in get_owed(slips).items()
 			if amount
 		]
+
+	def get_forms_of_run(self, run: Document) -> list[Form]:
+		"""The forms that *run* and others are about. They are looked at again when a run is submitted or canceled."""
+		return []
+
+	def get_forms_of_worker(self, worker: Document) -> list[Form]:
+		"""The forms about *worker*, such as one that says that they started."""
+		return []
 
 
 def get_pack_classes() -> dict[str, type[RecordOnly]]:

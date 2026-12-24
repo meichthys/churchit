@@ -1,18 +1,20 @@
 // This source code is freely given for the sake of the gospel (Matthew 10:8)
 // and is licensed under MIT No Attribution (MIT-0).
 
-// Frappe puts this file in the place of the comment when it loads the form.
+// Frappe puts these files in the place of the comments when it loads the form.
+// {% include "churchit/cit_payroll/doctype/cit_pay_run/run_tables.js" %}
 // {% include "churchit/cit_payroll/doctype/cit_pay_run/record_payment.js" %}
 
 frappe.ui.form.on("Cit Payroll Due Item", {
 	refresh(frm) {
 		frm.layout.show_message(); // takes away Frappe's own "Submit this document to confirm"
 		const { docstatus } = frm.doc;
+		const item = { ...frm.doc, together: frm.doc.__onload?.together };
 		if (docstatus === 0 && frm.has_perm("submit") && !frm.is_dirty())
 			frm.page.set_primary_action(
 				churchit.payroll.get_record_label(frm.doc),
 				() =>
-					churchit.payroll.record_as_done(frm.doc, () =>
+					churchit.payroll.record_as_done(item, () =>
 						frm.reload_doc(),
 					),
 			);

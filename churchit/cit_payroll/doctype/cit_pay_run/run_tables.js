@@ -22,6 +22,9 @@ churchit.payroll.format_day = (date, more = {}) => {
 	return /M\d/.test(text) ? frappe.datetime.str_to_user(date) : text;
 };
 
+churchit.payroll.format_long_day = (date) =>
+	churchit.payroll.format_day(date, { weekday: "long" });
+
 churchit.payroll.format_long_date = (date) =>
 	churchit.payroll.format_day(date, { weekday: "long", year: "numeric" });
 
@@ -203,15 +206,29 @@ churchit.payroll.get_funds_table = (view) =>
 		amounts: [2],
 	});
 
-churchit.payroll.get_owed_table = (view) =>
-	churchit.payroll.make_table({
-		head: [__("Owed To"), __("Amount")],
+churchit.payroll.get_owed_table = (view) => {
+	const { make_table, money, format_long_day } = churchit.payroll;
+	const escape = frappe.utils.escape_html;
+	if (!view.withheld_columns.length)
+		return make_table({
+			head: [__("Owed To"), __("Amount")],
+			rows: view.owed.map((row) => [
+				escape(row.owed_to),
+				money(row.amount),
+			]),
+			amounts: [1],
+		});
+	return make_table({
+		head: [__("Owed To"), __("This Run"), __("Total Due"), __("Due Date")],
 		rows: view.owed.map((row) => [
-			frappe.utils.escape_html(row.owed_to),
-			churchit.payroll.money(row.amount),
+			escape(row.owed_to),
+			money(row.amount),
+			money(row.total_due),
+			row.due_date ? format_long_day(row.due_date) : __("No date yet"),
 		]),
-		amounts: [1],
+		amounts: [1, 2],
 	});
+};
 
 // What is left to do for a submitted run. *may* says which buttons its reader gets.
 churchit.payroll.get_todo_table = (frm, view, may) => {
@@ -268,12 +285,16 @@ function get_due_item_row(item, may) {
 	const title = frappe.utils.escape_html(
 		churchit.payroll.get_item_title(item),
 	);
-	const note = __("From this pay run.");
 	const is_form = item.item_type === "Form";
-	const can_record = item.docstatus === 0 && may.record;
+	// A form about more than one run is filed later, from the Payments and Forms list.
+	const can_record = item.docstatus === 0 && may.record && !item.form_key;
 	return [
-		`${title}<small>${note}</small>`,
-		is_form ? "" : churchit.payroll.money(Math.abs(item.amount)),
+		`${title}<small>${get_item_note(item)}</small>`,
+		is_form
+			? ""
+			: churchit.payroll.money(
+					Math.abs(churchit.payroll.get_total(item)),
+				),
 		get_due_cell(item, can_record),
 		can_record
 			? churchit.payroll.action_button(
@@ -286,6 +307,15 @@ function get_due_item_row(item, may) {
 				)
 			: "",
 	];
+}
+
+function get_item_note(item) {
+	const note = item.note
+		? frappe.utils.escape_html(item.note)
+		: __("From this pay run.");
+	if (!item.together?.length) return note;
+	const paydays = churchit.payroll.format_paydays(item.together);
+	return `${note} ${__("Includes {0}.", [paydays])}`;
 }
 
 // When an item is due, or when it was done.
@@ -309,7 +339,7 @@ function get_due_cell(item, can_record) {
 
 // A phone shows no column heads, so there the date says what it is.
 function get_due_text(date) {
-	const day = churchit.payroll.format_day(date, { weekday: "long" });
+	const day = churchit.payroll.format_long_day(date);
 	const labeled_day = __("Due {0}", [day]);
 	return `<span class="payroll-phone">${labeled_day}</span><span class="payroll-wide">${day}</span>`;
 }

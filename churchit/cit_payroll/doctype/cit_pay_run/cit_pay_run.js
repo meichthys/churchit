@@ -238,8 +238,19 @@ function get_owed(view) {
 	const note = __("It goes on the {0} list when you submit.", [
 		churchit.payroll.due_list_link(),
 	]);
+	const days = [...new Set(view.owed.flatMap((row) => row.paydays))].sort();
+	const paydays = churchit.payroll.format_paydays(
+		days.map((payday) => ({ payday })),
+	);
+	const total_note = days.length
+		? __("Total Due includes {0}.", [paydays])
+		: "";
 	const table = churchit.payroll.get_owed_table(view);
-	return get_part(__("Money Owed"), note, `${table}<p>${text}</p>`);
+	return get_part(
+		__("Money Owed"),
+		`${note} ${total_note}`,
+		`${table}<p>${text}</p>`,
+	);
 }
 
 const ACTIONS = {
@@ -347,7 +358,11 @@ function set_due_date(frm, item) {
 			frappe
 				.xcall(
 					"churchit.cit_payroll.doctype.cit_payroll_due_item.cit_payroll_due_item.set_due_date",
-					{ due_item: item.name, due_date },
+					{
+						due_item: item.name,
+						together: churchit.payroll.get_names_together(item),
+						due_date,
+					},
 				)
 				.then(() => frm.reload_doc()),
 	);

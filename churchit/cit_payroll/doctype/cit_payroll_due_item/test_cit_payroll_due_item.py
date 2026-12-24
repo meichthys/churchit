@@ -52,7 +52,7 @@ class TestPayrollDueItem(RollbackEachTest):
 		view = get_run_view(run)
 		run = submit_run(run)
 
-		self.assertEqual(view["owed"], [{"owed_to": "Tax Office", "amount": 320}])
+		self.assertEqual([(row["owed_to"], row["amount"]) for row in view["owed"]], [("Tax Office", 320)])
 		self.assertEqual(view["already_paid"], 52.5)
 		item = self.get_item(run)
 		self.assertEqual((item.item_type, item.title, item.amount), ("Payment", "Tax Office", 320))

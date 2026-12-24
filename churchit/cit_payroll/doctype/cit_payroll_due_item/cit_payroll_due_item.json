@@ -9,6 +9,8 @@
  "field_order": [
   "item_type",
   "title",
+  "note",
+  "form_key",
   "employer",
   "church",
   "column_break_1",
@@ -40,6 +42,23 @@
    "read_only": 1,
    "reqd": 1,
    "width": "220px"
+  },
+  {
+   "depends_on": "note",
+   "fieldname": "note",
+   "fieldtype": "Small Text",
+   "label": "How to Do It",
+   "read_only": 1
+  },
+  {
+   "fieldname": "form_key",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Form Key",
+   "no_copy": 0,
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
   },
   {
    "fieldname": "employer",
@@ -131,7 +150,7 @@
  "index_web_pages_for_search": 0,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-12-22 19:47:33.329184",
+ "modified": "2026-12-24 07:51:54.000000",
  "modified_by": "Administrator",
  "module": "Cit Payroll",
  "name": "Cit Payroll Due Item",

@@ -16,17 +16,24 @@ from datetime import date
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import flt, fmt_money, formatdate, getdate
+from frappe.utils import add_days, flt, fmt_money, formatdate, getdate
 
 from churchit.cit_payroll.doctype.cit_tax_table.cit_tax_table import get_table
 from churchit.cit_payroll.lines import OWED_KINDS, PAY, WITHHELD, clean_text, round_amount
-from churchit.cit_payroll.packs import AskedAmount, Problem, RecordOnly
+from churchit.cit_payroll.packs import AskedAmount, Form, Problem, RecordOnly
 from churchit.cit_payroll.periods import EVERY_OTHER_WEEK, MONTHLY, REGULAR, TWICE_A_MONTH, WEEKLY
 from churchit.cit_payroll.regular_pay import get_newest_rows, get_regular_lines
 from churchit.cit_payroll_us.doctype.cit_us_tax_answers.cit_us_tax_answers import (
 	NEW_FORM_SINCE,
 	CitUSTaxAnswers,
 	get_answers,
+)
+from churchit.cit_payroll_us.due_dates import (
+	NEW_HIRE_DAYS,
+	REHIRE_DAYS,
+	get_deposit_day,
+	get_filing_day,
+	get_quarter,
 )
 from churchit.cit_payroll_us.items import (
 	HOUSING,
@@ -44,12 +51,14 @@ from churchit.cit_payroll_us.tax_rates import UnitedStatesRates
 from churchit.cit_payroll_us.withholding import get_income_tax, to_decimal
 from churchit.utils import LONG_DATE_FORMAT
 
+EACH_MONTH = "Each Month"
 PAYDAYS_IN_A_YEAR = {MONTHLY: 12, TWICE_A_MONTH: 24, EVERY_OTHER_WEEK: 26, WEEKLY: 52}
 
 
 class UnitedStates(RecordOnly):
 	currency = "USD"
 	tax_rates = UnitedStatesRates
+	combines_payments = True
 
 	def __init__(self, employer: Document):
 		super().__init__(employer)
@@ -261,16 +270,17 @@ class UnitedStates(RecordOnly):
 		"""A note on the first federal tax that the church ever withholds: a quarterly form starts with it."""
 		if self.employer.us_filed_941 or not any(line.item == INCOME_TAX for line in slip.lines):
 			return []
-		if self.has_withheld_before():
+		if self.has_withheld():
 			return []
 		message = _("this is the church's first federal tax. From now on, it files Form 941 each quarter.")
 		return [Problem(message, is_stop=False)]
 
-	def has_withheld_before(self) -> bool:
+	def has_withheld(self, until: date | None = None) -> bool:
+		"""True when the church took money for the IRS on a payday, or on one *until* that day."""
 		# church-scope: the slips of this pack's own employer
 		Slip = frappe.qb.DocType("Cit Pay Slip")
 		Line = frappe.qb.DocType("Cit Pay Slip Line")
-		return bool(
+		query = (
 			frappe.qb.from_(Slip)
 			.join(Line)
 			.on((Line.parent == Slip.name) & (Line.parenttype == "Cit Pay Slip"))
@@ -278,8 +288,58 @@ class UnitedStates(RecordOnly):
 			.where((Slip.employer == self.employer.name) & (Slip.docstatus == 1))
 			.where((Line.owed_to == IRS) & (Line.amount != 0))
 			.limit(1)
-			.run()
 		)
+		if until:
+			query = query.where(Slip.payday <= until)
+		return bool(query.run())
+
+	def get_due_items(self, run: Document, slips: list[Document]) -> list[dict]:
+		return [
+			{**item, **self.get_payment_help(item["title"], getdate(run.payday))}
+			for item in super().get_due_items(run, slips)
+		]
+
+	def get_payment_help(self, payee: str, payday: date) -> dict:
+		"""How to pay *payee*, and by when, if Churchit knows it."""
+		if payee == IRS:
+			return {
+				"note": _("Use EFTPS, IRS Direct Pay or the IRS business tax account."),
+				"due_date": get_deposit_day(payday) if self.employer.us_pays_irs == EACH_MONTH else None,
+			}
+		if payee == self.employer.us_state:
+			return {"note": _("Use the state's own website.")}
+		return {"note": _("Send it the way they ask for it.")}
+
+	def get_forms_of_run(self, run: Document) -> list[Form]:
+		"""Form 941 for the quarter of *run*, from the first tax that the church ever withheld on."""
+		if self.employer.us_pays_irs != EACH_MONTH:
+			return []
+		first, last = get_quarter(getdate(run.payday))
+		months = _("{0} to {1}").format(formatdate(first, "MMMM"), formatdate(last, "MMMM yyyy"))
+		return [
+			Form(
+				key=f"941 {last}",
+				title=_("Form 941 for {0}").format(months),
+				due_date=get_filing_day(last),
+				note=_(
+					"The Payroll Register has the numbers. Wait until after the last payday of the quarter."
+				),
+				is_needed=bool(self.employer.us_filed_941) or self.has_withheld(until=last),
+			)
+		]
+
+	def get_forms_of_worker(self, worker: Document) -> list[Form]:
+		"""The report to the state that *worker* started, which it wants for a pastor too."""
+		started_on = getdate(worker.start_date)
+		return [
+			Form(
+				key=f"new hire {worker.name}",
+				title=_("New Hire Report for {0}").format(worker.legal_name),
+				due_date=getdate(add_days(started_on, NEW_HIRE_DAYS)),
+				note=_("File it on the new hire website of the state. Some states want it sooner than this."),
+				filed_since=getdate(add_days(started_on, -REHIRE_DAYS)),
+			)
+		]
 
 	def get_asked_amounts(self, slip: Document, worker: Document) -> list[AskedAmount]:
 		"""The state's income tax, where there is one and the worker's answers do not rule it out."""

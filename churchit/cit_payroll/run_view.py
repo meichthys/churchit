@@ -12,7 +12,7 @@ from frappe.model.document import Document
 from frappe.utils import flt, getdate, sha256_hash
 from frappe.utils.pdf import get_wkhtmltopdf_version
 
-from churchit.cit_payroll.due_items import get_items
+from churchit.cit_payroll.due_items import get_items, get_money_owed_rows
 from churchit.cit_payroll.lines import WITHHELD, get_already_paid, get_owed, get_sum, round_amount
 from churchit.cit_payroll.packs import RecordOnly
 from churchit.cit_payroll.periods import OPENING, REGULAR
@@ -51,9 +51,9 @@ def get_run_view(run: Document) -> dict:
 		"can_submit": is_paid and not any(problem["is_stop"] for problem in problems),
 		"not_listed": get_not_listed(roster, slips),
 		"expenses": get_expenses(run, slips, employer),
-		"owed": [{"owed_to": payee, "amount": amount} for payee, amount in get_owed(slips).items() if amount],
+		"owed": [] if run.docstatus else get_money_owed_rows(run, slips, pack),
 		"already_paid": get_already_paid(slips),
-		"due_items": get_items(run) if run.docstatus == 1 else [],
+		"due_items": get_items(run, pack) if run.docstatus == 1 else [],
 		"can_cancel": run.docstatus == 1 and not run.get_cancel_refusal(),
 		# None is Frappe's own choice, which prints an empty file on a server without wkhtmltopdf
 		"pdf_generator": "chrome" if get_wkhtmltopdf_version() == "0" else None,
