@@ -230,7 +230,7 @@ function show_result(dialog, result) {
 }
 
 function get_result(result) {
-	const { make_table, amount_or_none } = churchit.payroll;
+	const { amount_or_none } = churchit.payroll;
 	const escape = frappe.utils.escape_html;
 	const make_list = (lines) =>
 		`<ul>${lines.map((line) => `<li>${escape(line)}</li>`).join("")}</ul>`;
@@ -255,11 +255,11 @@ function get_result(result) {
 	const missing = result.problems.length
 		? `<p>${__("Before the first pay run:")}</p>${make_list(result.problems)}`
 		: "";
-	return `${make_table({
-		head: columns,
-		rows: [amounts.map(amount_or_none)],
-		amounts: columns.map((_label, index) => index),
-	})}${missing}${make_list(result.reasons)}`;
+	const boxes = columns.map(
+		(label, index) =>
+			`<div><small class="text-muted">${escape(label)}</small><br><b>${amount_or_none(amounts[index])}</b></div>`,
+	);
+	return `<div style="display: flex; flex-wrap: wrap; gap: 15px 25px; margin-bottom: 15px">${boxes.join("")}</div>${missing}${make_list(result.reasons)}`;
 }
 
 function save_worker(dialog) {
