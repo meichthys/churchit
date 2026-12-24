@@ -49,7 +49,7 @@ A pastor gets $4,000 of ministry pay and $2,000 for housing each month. The elde
 
 ## Run a payday
 
-The [pay run](pay-runs.md) shows the tax of each worker in columns. Click a name to see why the amounts are what they are. There you can also add **One-Time Pay and Corrections**, such as a Christmas gift. A gift from the church to the pastor is taxed like other pay.
+The [pay run](pay-runs.md) shows the tax of each worker in columns. Click a name to see why the amounts are what they are. There you can also add **One-Time Pay and Corrections**, such as a Christmas gift. A gift from the church to the pastor is taxed like other pay. Add it to a regular payday: on a pay run of its own, the federal tax can come out too low.
 
 If the pay is not the usual one, Churchit asks for the state tax of that payday, because the usual amount no longer fits.
 

@@ -172,10 +172,21 @@ class TestUnitedStates(PastorTest):
 		message = self.get_messages(self.get_view(), is_stop=True)
 		for words in (
 			"Salary (Pay) is not a pay item",
-			"take off the line Social Security",
+			"end the line Social Security in the Regular Pay",
 			"who gets the 403(b) Roth",
 		):
 			self.assertIn(words, message)
+
+	def test_a_federal_tax_in_the_regular_pay_is_not_withheld_a_second_time(self):
+		pastor = self.make_pastor(MINISTRY_PAY, ("Federal Income Tax", "Withheld", 400))
+		view = self.get_view()
+		self.assertFalse(view["can_submit"])
+		self.assertIn("end the line Federal Income Tax", self.get_messages(view, is_stop=True))
+
+		pastor.regular_pay[1].amount = 0
+		pastor.save()
+		view = self.get_view("2027-02-26")
+		self.assertEqual((view["can_submit"], view["totals"]["withheld"]), (True, 973.33))
 
 	def test_other_staff_are_typed_by_hand_and_owed_to_the_irs(self):
 		clerk = make_worker(self.employer, "_Test Naomi")
@@ -263,6 +274,23 @@ class TestTheWindow(PastorTest):
 		window = self.type_in_window(run, pastor, one_time=gift, asked={"State Tax": {"is_none": 1}})
 		self.assertEqual(window["asked"][0]["is_none"], 1)
 		self.assertTrue(get_run_view(run)["can_submit"])
+
+	def test_a_gift_on_a_payday_of_its_own_takes_no_extra_tax(self):
+		"""The $850 more that the pastor asked for is taken on the regular payday."""
+		pastor = self.make_pastor()
+		run = make_run(self.employer, "2027-01-29")
+		gift = [{"item": "Ministry Pay", "amount": 4000}]
+		window = self.type_in_window(run, pastor, one_time=gift, no_regular_pay=1)
+		self.assertEqual([row["amount"] for row in window["lines"]], [4000, 123.33])
+		self.assertNotIn("more on each payday", " ".join(window["reasons"]))
+		self.assertIn("can be too low", self.get_messages(get_run_view(run), is_stop=False))
+
+	def test_other_pay_brings_a_note_on_the_local_tax(self):
+		pastor = self.make_pastor(MINISTRY_PAY, ("Local Tax", "Withheld", 40, "City"))
+		run = make_run(self.employer, "2027-01-29")
+		self.assertNotIn("Local Tax", self.get_messages(get_run_view(run), is_stop=False))
+		self.type_in_window(run, pastor, one_time=[{"item": "Ministry Pay", "amount": 500}])
+		self.assertIn("the Local Tax is the usual", self.get_messages(get_run_view(run), is_stop=False))
 
 	def test_no_regular_pay_leaves_no_line(self):
 		pastor = self.make_pastor()
