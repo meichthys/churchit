@@ -120,6 +120,10 @@ class RecordOnly:
 			return typed
 		return get_regular_lines(worker, getdate(slip.period_to))
 
+	def get_taxable_pay(self, slip: Document, worker: Document) -> float:
+		"""The part of the pay on *slip* that income tax is taken from, or 0 when the pack does not know it."""
+		return 0
+
 	def get_problems(self, slip: Document, worker: Document) -> list[Problem]:
 		"""What stops *slip*, and what the treasurer should know about it."""
 		if slip.no_regular_pay and not slip.lines:

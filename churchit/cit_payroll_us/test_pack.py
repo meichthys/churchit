@@ -7,6 +7,7 @@ import frappe
 
 from churchit.cit_payroll.doctype.cit_payroll_worker.cit_payroll_worker import get_pay_items
 from churchit.cit_payroll.packs import CALCULATE
+from churchit.cit_payroll.report.payroll_register.payroll_register import execute
 from churchit.cit_payroll.roster import Roster
 from churchit.cit_payroll.run_view import get_run_view
 from churchit.cit_payroll.slip_window import get_pay_slip, preview_pay_slip, save_pay_slip
@@ -200,6 +201,21 @@ class TestUnitedStates(PastorTest):
 			("Medicare", "Church's Share", 21.75),
 		)
 		self.assertEqual(self.get_payments(run), [("IRS", 129.83)])
+
+	def test_the_register_shows_the_taxable_pay(self):
+		"""Form 941 asks for it, and it is neither the pay nor one of the items."""
+		self.make_pastor(MINISTRY_PAY, HOUSING, ("403(b) Before Tax", "Withheld", 300, "Plan"))
+		clerk = make_worker(self.employer, "_Test Naomi")
+		make_answers(clerk, kind="Other Staff")
+		typed = [("Ordinary Wages", "Pay", 1500), ("403(b) Before Tax", "Withheld", 100, "Plan")]
+		pay(clerk, "2027-01-29", *typed)
+
+		columns, rows = execute({"employer": self.employer.name, "show": "Quarter"})[:2]
+		self.assertEqual([column["label"] for column in columns[2:4]], ["Pay", "Taxable Pay"])
+		self.assertEqual(
+			{row["worker_name"]: row["taxable_pay"] for row in rows},
+			{"_Test Aquila": 3700, "_Test Naomi": 1400},
+		)
 
 	def test_the_first_withheld_tax_starts_the_quarterly_form(self):
 		self.make_pastor()

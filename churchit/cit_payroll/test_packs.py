@@ -147,13 +147,16 @@ class TestInventedCountry(RollbackEachTest):
 
 class TestNoCountryInTheCore(FrappeTestCase):
 	def test_no_file_of_the_core_names_a_thing_of_one_country(self):
-		"""The rules and forms of one country belong in its pack, so the core works in every country."""
+		"""The rules and forms of one country belong in its pack, so the core works in every country. The page of the
+		manual has a chapter for each."""
 		app = Path(frappe.get_app_path("churchit"))
+		manual = app / "cit_payroll/workspace/manual:_church_payroll"
 		pay_slip = app / "templates/print_formats/pay_slip.html"
 		found = [
 			f"{path.relative_to(app)}: {match}"
 			for path in (*(app / "cit_payroll").rglob("*"), pay_slip)
 			if path.is_file() and "__pycache__" not in path.parts and not path.name.startswith("test_")
+			if manual not in path.parents
 			for match in ONE_COUNTRYS_WORDS.findall(path.read_text())
 		]
 

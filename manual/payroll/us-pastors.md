@@ -57,7 +57,15 @@ If the pay is not the usual one, Churchit asks for the state tax of that payday,
 
 After you submit a run, **What to Do Now** shows the IRS payment with its due date: the 15th of the next month, or the next business day. If two runs have the same due date, make one payment for both and record it once.
 
-From the first federal tax that you withhold on, the church files Form 941 for each quarter. It's on the [Payments and Forms](payments-and-forms.md) list with its date. The [Payroll Register](payroll-register.md) has the numbers for it. Churchit doesn't fill in the form yet.
+From the first federal tax that you withhold on, the church files Form 941 for each quarter. It's on the [Payments and Forms](payments-and-forms.md) list with its date. Churchit doesn't fill in the form yet, but the [Payroll Register](payroll-register.md) has the numbers for it. Set **One Row for Each** to **Quarter**:
+
+- **Taxable Pay** goes on line 2 of the form. It leaves out the approved housing and what is withheld before tax.
+
+- **Federal Income Tax** goes on line 3.
+
+- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare.
+
+A quarter without any pay run isn't on the list. Unless the IRS told the church otherwise, file the form for that quarter too, with zeros.
 
 For someone who starts, the list also has a **New Hire Report**. File it on your state's website. The date is the latest that federal law allows, and some states want it sooner.
 

@@ -88,6 +88,7 @@
   },
   {
    "bold": 1,
+   "depends_on": "eval:doc.item_type === \"Payment\"",
    "fieldname": "amount",
    "fieldtype": "Currency",
    "in_list_view": 1,
@@ -150,7 +151,7 @@
  "index_web_pages_for_search": 0,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-12-24 07:51:54.000000",
+ "modified": "2026-12-24 08:12:29.506738",
  "modified_by": "Administrator",
  "module": "Cit Payroll",
  "name": "Cit Payroll Due Item",

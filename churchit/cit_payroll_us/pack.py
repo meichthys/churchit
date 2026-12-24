@@ -142,6 +142,21 @@ class UnitedStates(RecordOnly):
 		is_in_time = bool(approved_on) and getdate(approved_on) < getdate(slip.payday)
 		return not (line["item"] == HOUSING and is_in_time)
 
+	def get_taxable_pay(self, slip: Document, worker: Document) -> float:
+		return self.add_up_taxable(slip.lines, self.is_calculated(slip, worker))
+
+	def add_up_taxable(self, lines: list, is_calculated: bool) -> float:
+		"""The pay of *lines* that federal income tax is taken from. Typed lines do not say whether the church approved
+		the housing, so there none of it is taxed."""
+		total = 0
+		for line in lines:
+			item = ITEMS.get(line.get("item"))
+			if item and is_calculated and line.get("kind") == PAY:
+				total += flt(line.get("taxable_base"))
+			elif item and item.name != HOUSING:
+				total += flt(line.get("amount")) * item.income_tax
+		return round_amount(total)
+
 	def get_income_tax_lines(self, lines: list[dict], slip: Document, worker: Document) -> list[dict]:
 		"""The federal income tax of *lines*, when there is pay, the minister asked for it and the rates are there."""
 		answers, table = self.get_answers(slip, worker), self.get_table(getdate(slip.payday))
@@ -149,15 +164,7 @@ class UnitedStates(RecordOnly):
 		if not (is_paid and answers.withhold_federal_tax and table):
 			return []
 
-		taxable = round_amount(
-			sum(
-				flt(line["taxable_base"])
-				if line["kind"] == PAY
-				else flt(line["amount"]) * ITEMS[line["item"]].income_tax
-				for line in lines
-				if line["item"] in ITEMS
-			)
-		)
+		taxable = self.add_up_taxable(lines, is_calculated=True)
 		w4 = answers.get_w4(table.rates)
 		if slip.no_regular_pay:
 			# The regular payday takes the extra amount that the minister asked for.
