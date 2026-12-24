@@ -1785,6 +1785,10 @@ msgstr "- Nie wpisuj wierszy w Księdze ręcznie: saldo wynika z wierszy. Użyj 
 msgid "- Drag the pin to the exact spot on the map."
 msgstr "- Przeciągnij pinezkę na dokładne miejsce na mapie."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- Each church picks its own names for records such as ministries, vendors and sermon series, so two churches can each have a sermon series called Easter. One church can't have two, and a shared one can't repeat a name that any church uses. An ID can end with the church's <b>Abbreviation</b>, such as Easter - BC, but the name shows as you typed it."
+msgstr "- Każdy kościół sam wybiera nazwy rekordów, takich jak służby, odbiorcy płatności i serie kazań, więc dwa kościoły mogą mieć po jednej serii kazań o nazwie Wielkanoc. Jeden kościół nie może mieć dwóch, a udostępniona seria nie może powtarzać nazwy, której używa którykolwiek kościół. Identyfikator może kończyć się polem <b>Skrót</b> danego kościoła, na przykład Wielkanoc - BC, ale nazwa wyświetla się tak, jak ją wpisano."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, just as they got it. The Church Email lists its copies in its own timeline."
 msgstr "- Każda kopia pokazuje się na osi czasu formularza Osoby, w takiej postaci, w jakiej ją dostała. E-mail kościoła wymienia swoje kopie na własnej osi czasu."
@@ -2880,8 +2884,8 @@ msgid "1. Open <b>Background Checks</b> and click <b>Add Background Check</b>.<b
 msgstr "1. Otwórz <b>Sprawdzenia niekaralności</b> i kliknij <b>Dodaj sprawdzenie niekaralności</b>.<br>2. Wybierz osobę i typ sprawdzenia: Niekaralność, Rejestr przestępców seksualnych, Zaświadczenie o niekaralności za krzywdzenie dzieci, Rejestr kierowcy, Szkolenie z ochrony dzieci albo własny typ.<br>3. Zapisz dostawcę i jego numer referencyjny oraz dołącz raport, jeśli go masz.<br>4. Zmień <b>Status</b> z <b>Zgłoszone</b> na <b>Oczekujące</b>, a potem na <b>Bez zastrzeżeń</b> lub <b>Z zastrzeżeniami</b>. Wynik wymaga daty <b>Zakończono dnia</b>."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
-msgstr "1. Otwórz <b>Zasady wiary</b> i kliknij <b>Dodaj zasadę wiary</b>.<br>2. Wpisz <b>Tytuł</b> i <b>Treść zasady wiary</b>. Każdy tytuł musi być unikalny.<br>3. Wpisz <b>Odniesienia biblijne</b>, na przykład Rzymian 3,23; Efezjan 2,8-9. Pokazują się pod treścią na stronie internetowej.<br>4. Zaznacz <b>Opublikuj</b>, aby pokazać ją na stronie internetowej, i zapisz."
+msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs in the same church can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
+msgstr "1. Otwórz <b>Zasady wiary</b> i kliknij <b>Dodaj zasadę wiary</b>.<br>2. Wpisz <b>Tytuł</b> i <b>Treść zasady wiary</b>. Każdy tytuł musi być unikalny w obrębie jednego kościoła.<br>3. Wpisz <b>Odniesienia biblijne</b>, na przykład Rzymian 3,23; Efezjan 2,8-9. Pokazują się pod treścią na stronie internetowej.<br>4. Zaznacz <b>Opublikuj</b>, aby pokazać ją na stronie internetowej, i zapisz."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "1. Open <b>Bible Memory Items</b> and click <b>Assign a Passage</b>.<br>2. Type the passage and choose its translation. You can only choose a translation that you can read.<br>3. Pick a <a href=\"/desk/manual%3A-people\">Group</a>, a <b>User</b>, or both, and click <b>Assign</b>."
@@ -3210,8 +3214,8 @@ msgid "2. Type the <b>Client ID</b> and <b>Client Secret</b> the other system gi
 msgstr "2. Wpisz <b>ID klienta</b> i <b>Sekret klienta</b>, które poda drugi system. Dla Keycloak wpisz adres realm w polu <b>Podstawowy adres URL</b>. Dla Custom wpisz jednowyrazową <b>Nazwę dostawcy</b>, na przykład authentik, a także <b>Adres autoryzacji</b>, <b>Adres tokenu dostępu</b> i <b>Punkt końcowy API</b>, i ustaw <b>Adres przekierowania</b> na /api/method/frappe.integrations.oauth2_logins.custom/authentik."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "2. Type the <b>Title</b>. Two sermons can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
-msgstr "2. Wpisz <b>Tytuł</b>. Dwa kazania nie mogą mieć tego samego tytułu. Aby wygłosić kazanie ponownie, dodaj nową datę do jego Historii prezentacji albo dodaj rok lub serię do nowego tytułu."
+msgid "2. Type the <b>Title</b>. Two sermons in the same church can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
+msgstr "2. Wpisz <b>Tytuł</b>. Dwa kazania w tym samym kościele nie mogą mieć tego samego tytułu. Aby wygłosić kazanie ponownie, dodaj nową datę do jego Historii prezentacji albo dodaj rok lub serię do nowego tytułu."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Type the title, the <b>CCLI</b> number if you know it, and the <b>Authors</b> (the writers of the words and the music)."
@@ -27371,6 +27375,14 @@ msgid "There are two other statuses. <b>Cancelled</b> frees the room, and anyone
 msgstr "Inne statusy: <b>Anulowano</b> zwalnia salę i może go ustawić każdy, kto może zmienić rezerwację. <b>Zakończono</b> oznacza rezerwację, która już minęła. Rezerwację ze statusem Odmówiono może ponownie otworzyć tylko osoba aprobująca."
 
 #, python-brace-format
+msgid "There is already a belief called {0}. Give this belief another name."
+msgstr "Zasada wiary o nazwie {0} już istnieje. Nadaj tej zasadzie wiary inną nazwę."
+
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "Proces dalszego kontaktu o nazwie {0} już istnieje. Nadaj temu procesowi inną nazwę."
+
+#, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
 msgstr "Fundusz o nazwie {0} już istnieje. Nadaj temu funduszowi inną nazwę."
 
@@ -27387,8 +27399,20 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "Misjonarz o nazwie {0} już istnieje. Nadaj temu misjonarzowi inną nazwę."
 
 #, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "Ścieżka o nazwie {0} już istnieje. Nadaj tej ścieżce inną nazwę."
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "Sala o nazwie {0} już istnieje. Nadaj tej sali inną nazwę."
+
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "Seria kazań o nazwie {0} już istnieje. Nadaj tej serii inną nazwę."
+
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "Odbiorca płatności o nazwie {0} już istnieje. Nadaj temu odbiorcy inną nazwę."
 
 msgid "There is no church yet. Create the church record first."
 msgstr "Nie ma jeszcze kościoła. Najpierw utwórz rekord kościoła."

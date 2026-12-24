@@ -264,15 +264,17 @@ def get_card_prompt(doc: Document) -> str:
 	workflows = frappe.get_list(
 		WORKFLOW,
 		filters=church_filters(doc.church, is_active=1),
-		fields=["name", "description"],
-		order_by="name asc",
+		fields=["workflow_name", "description"],
+		order_by="workflow_name asc",
 		limit=MAX_CHOICES,
 	)
 	instructions = CARD_INSTRUCTIONS.format(
 		source=doc.source_type.removeprefix("Cit ").lower(),
-		workflow=json.dumps(doc.workflow),
+		workflow=json.dumps(doc.workflow_name),
 		json_only=JSON_ONLY,
-		workflows="\n".join(f"- {json.dumps(row.name)}: {get_line(row.description)}" for row in workflows),
+		workflows="\n".join(
+			f"- {json.dumps(row.workflow_name)}: {get_line(row.description)}" for row in workflows
+		),
 	)
 	sent = {"reason": doc.reason}
 	if doc.source_type == CONNECTION_CARD:
@@ -411,7 +413,7 @@ def store_card(doc: Document, answer) -> None:
 
 def get_card_suggestion(doc: Document, answer: dict) -> dict | None:
 	"""A workflow of the card's church, a reason and an email that keeps only the person placeholders."""
-	workflows = get_choices(WORKFLOW, **church_filters(doc.church, is_active=1))
+	workflows = get_choices(WORKFLOW, pluck="workflow_name", **church_filters(doc.church, is_active=1))
 	workflow = answer.get("workflow") if answer.get("workflow") in workflows else None
 	reason = get_line(get_text(answer.get("reason"), MAX_LINE))
 	message = get_text(answer.get("email"), check=check_message)
@@ -489,11 +491,11 @@ def get_suggested_email(card: Document) -> dict | None:
 	return {"subject": subject.get_text() if subject else None, "message": message.decode_contents()}
 
 
-def get_choices(doctype: str, **filters) -> list[str]:
-	"""The names of *doctype* the reviewer may pick, the only values a suggestion may name."""
+def get_choices(doctype: str, pluck: str = "name", **filters) -> list[str]:
+	"""The *pluck* of each *doctype* the reviewer may pick, the only values a suggestion may name."""
 	if not frappe.has_permission(doctype, "select"):
 		return []
-	return frappe.get_list(doctype, filters=filters, pluck="name", order_by="name asc", limit=MAX_CHOICES)
+	return frappe.get_list(doctype, filters=filters, pluck=pluck, order_by=f"{pluck} asc", limit=MAX_CHOICES)
 
 
 def get_options(doctype: str, fieldname: str) -> list[str]:

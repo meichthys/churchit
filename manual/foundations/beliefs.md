@@ -11,7 +11,7 @@ A Belief is one statement of what your church believes, such as "Salvation by gr
 </picture>
 
 1. Open **Beliefs** and click **Add Belief**.
-2. Type the **Title** and the **Belief Statement**. No two beliefs can have the same title.
+2. Type the **Title** and the **Belief Statement**. No two beliefs in the same church can have the same title.
 3. Type the **Bible References**, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.
 4. Tick **Publish** to show it on the website, and save.
 

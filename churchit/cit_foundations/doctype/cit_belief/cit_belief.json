@@ -26,8 +26,7 @@
    "in_list_view": 1,
    "in_standard_filter": 1,
    "label": "Title",
-   "reqd": 1,
-   "unique": 1
+   "reqd": 1
   },
   {
    "depends_on": "eval:!doc.is_shared && !(frappe.boot.churchit && frappe.boot.churchit.single_church)",
@@ -83,7 +82,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-11 15:28:05.546984",
+ "modified": "2026-12-23 00:01:58.255238",
  "modified_by": "Administrator",
  "module": "Cit Foundations",
  "name": "Cit Belief",

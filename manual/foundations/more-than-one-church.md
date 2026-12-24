@@ -26,6 +26,8 @@ With more than one church, each church-specific record, such as a Person, Family
 
 - You can add a record like that only for a record of your own church or a shared one, so you can't book another church's room, spend from its fund, or record a care request or a prayer for its people.
 
+- Each church picks its own names for records such as ministries, vendors and sermon series, so two churches can each have a sermon series called Easter. One church can't have two, and a shared one can't repeat a name that any church uses. An ID can end with the church's **Abbreviation**, such as Easter - BC, but the name shows as you typed it.
+
 - Single-church sites never see the Church field.
 
 ## Share a record with every church

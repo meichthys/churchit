@@ -1785,6 +1785,10 @@ msgstr "- 不要手動在帳簿中輸入列：餘額會依列自動計算。請�
 msgid "- Drag the pin to the exact spot on the map."
 msgstr "- 將圖釘拖曳到地圖上的確切位置。"
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- Each church picks its own names for records such as ministries, vendors and sermon series, so two churches can each have a sermon series called Easter. One church can't have two, and a shared one can't repeat a name that any church uses. An ID can end with the church's <b>Abbreviation</b>, such as Easter - BC, but the name shows as you typed it."
+msgstr "- 每間教會自行為事工、收款對象和講道系列等紀錄取名，因此兩間教會可以各有一個名為「復活節」的講道系列。同一間教會不能有兩個，共用的系列也不能與任何教會正在使用的名稱重複。ID 可能以教會的<b>簡稱</b>結尾，例如「復活節 - BC」，但名稱會依您輸入的樣子顯示。"
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, just as they got it. The Church Email lists its copies in its own timeline."
 msgstr "- 每一份副本都會依該人員收到的樣子，顯示在其人員表單的時間軸上。教會郵件會在自己的時間軸列出它的副本。"
@@ -2880,8 +2884,8 @@ msgid "1. Open <b>Background Checks</b> and click <b>Add Background Check</b>.<b
 msgstr "1. 開啟<b>背景查核</b>，點選<b>新增背景查核</b>。<br>2. 選擇人員和背景查核類型：犯罪背景、性犯罪者登記、兒童虐待查核、駕駛記錄、兒童安全訓練，或您自訂的類型。<br>3. 記下提供者及其參考編號，若有報告請附上。<br>4. 將<b>狀態</b>從<b>已申請</b>改為<b>待處理</b>，再改為<b>已通過</b>或<b>未通過</b>。填寫結果需要<b>完成日期</b>。"
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
-msgstr "1. 開啟<b>信條</b>並點選<b>新增信條</b>。<br>2. 輸入<b>標題</b>和<b>信條內容</b>。每個標題都必須是唯一的。<br>3. 輸入<b>聖經經文出處</b>，例如羅馬書 3:23；以弗所書 2:8-9。它們會顯示在網站的信條內容下方。<br>4. 勾選<b>發佈</b>以在網站上顯示，然後儲存。"
+msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs in the same church can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
+msgstr "1. 開啟<b>信條</b>並點選<b>新增信條</b>。<br>2. 輸入<b>標題</b>和<b>信條內容</b>。在同一間教會中，每個標題都必須是唯一的。<br>3. 輸入<b>聖經經文出處</b>，例如羅馬書 3:23；以弗所書 2:8-9。它們會顯示在網站的信條內容下方。<br>4. 勾選<b>發佈</b>以在網站上顯示，然後儲存。"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "1. Open <b>Bible Memory Items</b> and click <b>Assign a Passage</b>.<br>2. Type the passage and choose its translation. You can only choose a translation that you can read.<br>3. Pick a <a href=\"/desk/manual%3A-people\">Group</a>, a <b>User</b>, or both, and click <b>Assign</b>."
@@ -3210,8 +3214,8 @@ msgid "2. Type the <b>Client ID</b> and <b>Client Secret</b> the other system gi
 msgstr "2. 輸入另一個系統給您的<b>用戶端 ID</b>和<b>用戶端密鑰</b>。使用 Keycloak 時，請在<b>基底網址</b>輸入 realm 的網址。使用自訂時，請輸入一個單字的<b>提供者名稱</b>，例如 authentik，以及<b>授權網址</b>、<b>存取權杖網址</b>和 <b>API 端點</b>，並將<b>重新導向網址</b>設為 /api/method/frappe.integrations.oauth2_logins.custom/authentik。"
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "2. Type the <b>Title</b>. Two sermons can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
-msgstr "2. 輸入<b>標題</b>。兩篇講道不能有相同的標題。要再次宣講同一篇講道，請把新日期新增到它的宣講記錄，或在新標題加上年份或系列。"
+msgid "2. Type the <b>Title</b>. Two sermons in the same church can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
+msgstr "2. 輸入<b>標題</b>。同一間教會的兩篇講道不能有相同的標題。要再次宣講同一篇講道，請把新日期新增到它的宣講記錄，或在新標題加上年份或系列。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Type the title, the <b>CCLI</b> number if you know it, and the <b>Authors</b> (the writers of the words and the music)."
@@ -27373,6 +27377,14 @@ msgid "There are two other statuses. <b>Cancelled</b> frees the room, and anyone
 msgstr "其他狀態：<b>已取消</b>會釋出場地，任何可以變更該預約的人都可以設定。<b>已完成</b>標示已結束的預約。已拒絕的預約只有核准人可以重新開啟。"
 
 #, python-brace-format
+msgid "There is already a belief called {0}. Give this belief another name."
+msgstr "已經有名為 {0} 的信條。請為此信條取另一個名稱。"
+
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "已經有名為 {0} 的跟進流程。請為此流程取另一個名稱。"
+
+#, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
 msgstr "已經有名為 {0} 的基金。請為此基金取另一個名稱。"
 
@@ -27389,8 +27401,20 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "已有名為 {0} 的宣教士。請為這位宣教士取另一個名稱。"
 
 #, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "已經有名為 {0} 的成長路徑。請為此路徑取另一個名稱。"
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "已有名為 {0} 的場地。請為這個場地取另一個名稱。"
+
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "已經有名為 {0} 的講道系列。請為此系列取另一個名稱。"
+
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "已經有名為 {0} 的收款對象。請為此收款對象取另一個名稱。"
 
 msgid "There is no church yet. Create the church record first."
 msgstr "還沒有教會。請先建立教會記錄。"
